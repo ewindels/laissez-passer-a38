@@ -18,7 +18,7 @@ import subprocess
 import sys
 
 from . import attentes as attentes_mod
-from . import depot
+from . import depot, sortie
 
 
 def _short(v, n=110):
@@ -96,7 +96,7 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
         print(f"  (suite de {b['id']}, commencé page {b['page']})")
     for b in here:
         if b["type"] == "tableau":
-            t = json.load(open(os.path.join(out_dir, "tableaux", f"{b['id']}.json")))
+            t = sortie.load_tables(out_dir)[b["id"]]
             pages = f" pages {t['pages'][0]}-{t['pages'][-1]}" if len(t["pages"]) > 1 else ""
             print(f"  {b['id']:9s} tableau {len(t['lignes'])} lignes{pages}"
                   + (f", {len(t['groupes'])} groupes" if t.get("groupes") else "")
@@ -175,6 +175,9 @@ def diff_corpus(entries, root, doc_dir, limit=40):
         old = {b["id"]: b for b in map(json.loads, old_blocks.splitlines()) if b}
         new = {b["id"]: b for b in map(json.loads, open(os.path.join(d, "blocs.jsonl")))}
         out, added_vals = [], 0
+        old_tables_txt = _git_show(root, f"{rel}/{sortie.TABLES}")
+        old_tables = sortie.parse_tables(old_tables_txt) if old_tables_txt is not None else None
+        new_tables = sortie.load_tables(d)
         for i in sorted(set(old) - set(new)):
             out.append(f"  - {i} retiré ({old[i]['type']}) : {_short(old[i].get('texte', ''), 80)}")
         for i in sorted(set(new) - set(old)):
@@ -182,9 +185,12 @@ def diff_corpus(entries, root, doc_dir, limit=40):
         for i in sorted(set(old) & set(new)):
             a, b = old[i], new[i]
             if b["type"] == "tableau":
-                ta = _git_show(root, f"{rel}/tableaux/{i}.json")
-                tb_path = os.path.join(d, "tableaux", f"{i}.json")
-                ta, tb = json.loads(ta) if ta else {}, json.load(open(tb_path))
+                if old_tables is not None:
+                    ta = old_tables.get(i, {})
+                else:  # ancienne disposition : un fichier par tableau
+                    ta = _git_show(root, f"{rel}/tableaux/{i}.json")
+                    ta = json.loads(ta) if ta else {}
+                tb = new_tables[i]
                 if ta != tb:
                     sub = []
                     for k in sorted(set(ta) | set(tb)):
@@ -307,9 +313,10 @@ ROW_PATH = re.compile(r"^lignes\[(\d+)\]\[(\d+)\](.*)$")
 def _load_doc(root, entry):
     out = os.path.join(root, "corpus", entry["collection"], entry["id"])
     blocks = [json.loads(l) for l in open(os.path.join(out, "blocs.jsonl"))]
+    tables = sortie.load_tables(out)
     for b in blocks:
         if b["type"] == "tableau":
-            b["tableau"] = json.load(open(os.path.join(out, "tableaux", f"{b['id']}.json")))
+            b["tableau"] = tables[b["id"]]
     rp = os.path.join(out, "enregistrements.jsonl")
     return blocks, ([json.loads(l) for l in open(rp)] if os.path.exists(rp) else [])
 

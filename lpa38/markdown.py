@@ -103,7 +103,7 @@ def _md_text(b):
 def render_markdown(meta, blocks, records=(), ids=False):
     """La vue Markdown d'un document.
 
-    Un tableau porte son identifiant dans sa légende : il mène à `tableaux/<id>.json` et `.csv`. Les
+    Un tableau porte son identifiant dans sa légende : il mène à sa ligne de `tableaux.jsonl`. Les
     chiffrages des fiches n'en ont pas, leurs valeurs sont dans les enregistrements. Avec `ids`, chaque
     bloc finit en plus par `{#id}` : c'est la forme que lisent les relecteurs (`revue.py`).
     """

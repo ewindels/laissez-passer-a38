@@ -21,9 +21,7 @@ corpus/
       document.json      métadonnées, provenance, état de vérification
       blocs.jsonl        source canonique : un bloc de texte par ligne
       texte.md           vue Markdown, générée depuis les blocs
-      tableaux/
-        <tableau-id>.json   tableau structuré (cellules, en-têtes, position)
-        <tableau-id>.csv    même tableau, à plat
+      tableaux.jsonl     un tableau structuré par ligne (cellules, en-têtes, position)
       enregistrements.jsonl données structurées propres au type de document (optionnel)
       entites.jsonl      mentions d'entités reconnues (optionnel)
 referentiels/
@@ -46,7 +44,7 @@ signalements/
 
 `corpus/` est entièrement généré : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, attentes) vit à côté, et survit à chaque reconstruction.
 
-Toute la sortie normalisée (blocs, Markdown, tableaux, enregistrements, séries) est versionnée dans git : c'est ce qui permet à n'importe quel lecteur de proposer une correction par une simple modification de fichier.
+Toute la sortie normalisée (blocs, Markdown, tableaux, enregistrements, séries) est versionnée dans git : c'est ce qui permet de relire, à chaque changement du parseur, ce que la sortie a changé (`lpa38 diff-corpus`). Un fichier par sorte de contenu, pas un par tableau : le dépôt reste lisible. Le CSV de chaque tableau se tire du JSON ; il n'est pas versionné, le site le publie (`fichiers/tableaux/<tableau-id>.csv`).
 
 ### Les fichiers d'origine
 
@@ -255,7 +253,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 ```
 
 - Les marqueurs `<!-- page N -->` signalent les changements de page.
-- Les blocs n'ont pas d'identifiant. Seul un tableau porte le sien, dans sa légende (`Tableau p015-t1`) : il mène à `tableaux/p015-t1.json` et `.csv`. Les chiffrages des fiches n'en ont pas : leurs valeurs sont dans `enregistrements.jsonl`, sous le numéro de la fiche.
+- Les blocs n'ont pas d'identifiant. Seul un tableau porte le sien, dans sa légende (`Tableau p015-t1`) : il mène à sa ligne de `tableaux.jsonl` (`grep '"id": "p015-t1"'`, ou `lpa38 voir <doc-id> p015-t1`). Les chiffrages des fiches n'en ont pas : leurs valeurs sont dans `enregistrements.jsonl`, sous le numéro de la fiche.
 - Pour citer un bloc précis, on cherche son texte dans `blocs.jsonl`.
 - Pas de liens internes : ils servent à la lecture en HTML, et le site les construit à partir des blocs.
 - Les en-têtes et pieds de page répétés sont retirés de cette vue.
@@ -264,7 +262,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 
 ## 7. Tableaux
 
-`tableaux/p015-t1.json` (extrait) :
+Une ligne de `tableaux.jsonl` (extrait, mise en forme pour la lecture) :
 
 ```json
 {

@@ -7,7 +7,7 @@ import shutil
 
 import pymupdf
 
-from . import depot, series
+from . import depot, series, sortie
 from .markdown import apply_marks
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
@@ -22,10 +22,7 @@ def esc(s):
 def _load(out):
     meta = json.load(open(os.path.join(out, "document.json")))
     blocks = [json.loads(l) for l in open(os.path.join(out, "blocs.jsonl"))]
-    tables = {}
-    for b in blocks:
-        if b["type"] == "tableau":
-            tables[b["id"]] = json.load(open(os.path.join(out, "tableaux", f"{b['id']}.json")))
+    tables = sortie.load_tables(out)
     rec_path = os.path.join(out, "enregistrements.jsonl")
     records = [json.loads(l) for l in open(rec_path)] if os.path.exists(rec_path) else []
     return meta, blocks, tables, records
@@ -271,9 +268,14 @@ def build_site(entries, root):
         os.makedirs(os.path.join(d, "fichiers"), exist_ok=True)
         src = depot.source_path(root, e["fichier_local"])
         shutil.copyfile(src, os.path.join(d, "source.pdf"))
-        for name in ("texte.md", "blocs.jsonl", "document.json", "enregistrements.jsonl"):
+        for name in ("texte.md", "blocs.jsonl", "document.json", "enregistrements.jsonl", sortie.TABLES):
             if os.path.exists(os.path.join(out, name)):
                 shutil.copyfile(os.path.join(out, name), os.path.join(d, "fichiers", name))
+        csv_dir = os.path.join(d, "fichiers", "tableaux")
+        shutil.rmtree(csv_dir, ignore_errors=True)
+        os.makedirs(csv_dir)
+        for tid, t in tables.items():
+            sortie.write_csv(t, os.path.join(csv_dir, f"{tid}.csv"))
         doc = pymupdf.open(src)
         sizes = {p.number + 1: [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc}
         serie = series.get(e.get("parseur"))

@@ -29,7 +29,7 @@
 6. `liens.resolve_links` : le sommaire vers les titres, les appels vers les notes.
 7. Les contrôles de couverture, les corrections (`corrections.apply`), les contrôles déterministes (`controles.py`), puis les attentes (`attentes.check`).
    Juste après les corrections, `controles.table_values` calcule les `valeurs` de chaque tableau.
-8. L'écriture de `corpus/…` : `blocs.jsonl`, `tableaux/`, `enregistrements.jsonl`, `texte.md` (`markdown.py`), `controles.json`, `document.json`.
+8. L'écriture de `corpus/…` : `blocs.jsonl`, `tableaux.jsonl` (`sortie.py`), `enregistrements.jsonl`, `texte.md` (`markdown.py`), `controles.json`, `document.json`.
 
 ## Où vit chaque règle
 

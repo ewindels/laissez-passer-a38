@@ -66,6 +66,8 @@ import re
 import sys
 import time
 
+from . import sortie
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -82,9 +84,10 @@ def load_output(entry):
     """Blocs (avec leurs tableaux) et enregistrements tels que publiés dans corpus/."""
     out = doc_dir(entry)
     blocks = [json.loads(l) for l in open(os.path.join(out, "blocs.jsonl"))]
+    tables = sortie.load_tables(out)
     for b in blocks:
         if b["type"] == "tableau":
-            b["tableau"] = json.load(open(os.path.join(out, "tableaux", f"{b['id']}.json")))
+            b["tableau"] = tables[b["id"]]
     rp = os.path.join(out, "enregistrements.jsonl")
     records = [json.loads(l) for l in open(rp)] if os.path.exists(rp) else []
     return blocks, records

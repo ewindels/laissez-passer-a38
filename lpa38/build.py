@@ -9,7 +9,7 @@ import shutil
 
 import pymupdf
 
-from . import __version__, acceptation, attentes, controles, corrections, depot, series, signalements
+from . import __version__, acceptation, attentes, controles, corrections, depot, series, signalements, sortie
 from .markdown import render_markdown
 from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
 
@@ -261,7 +261,7 @@ def build(entry, root, voisins=None):
     out = os.path.join(root, "corpus", entry["collection"], entry["id"])
     if os.path.isdir(out):
         shutil.rmtree(out)
-    os.makedirs(os.path.join(out, "tableaux"))
+    os.makedirs(out)
     with open(os.path.join(out, "document.json"), "w") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)
     with open(os.path.join(out, "blocs.jsonl"), "w") as f:
@@ -274,6 +274,7 @@ def build(entry, root, voisins=None):
             if b.get("suite"):
                 row["suite"] = b["suite"]
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    tables = []
     for b in blocks:
         if b["type"] != "tableau":
             continue
@@ -282,15 +283,8 @@ def build(entry, root, voisins=None):
             t["suite"] = b["suite"]
         if b.get("unite_bbox"):
             t["unite_position"] = b["unite_bbox"]
-        with open(os.path.join(out, "tableaux", f"{b['id']}.json"), "w") as f:
-            json.dump(t, f, ensure_ascii=False, indent=1)
-        with open(os.path.join(out, "tableaux", f"{b['id']}.csv"), "w", newline="") as f:
-            import csv
-            w = csv.writer(f)
-            if t["colonnes"]:
-                w.writerow(t["colonnes"])
-            for r in t["lignes"]:
-                w.writerow(r)
+        tables.append(t)
+    sortie.write_tables(out, tables)
     if records:
         with open(os.path.join(out, "enregistrements.jsonl"), "w") as f:
             for r in records:
