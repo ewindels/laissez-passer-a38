@@ -365,6 +365,8 @@ def toc_items(lines, width, styles):
 
 NOTE_START = re.compile(r"^\[?(\d{1,3})\]?\s")
 NOTE_SEARCH_PAGES = 12  # une note peut être regroupée en fin de partie, quelques pages plus loin
+# appel de note « [1] » collé au mot, imprimé à la taille du corps (export de traitement de texte)
+BRACKET_CALL = re.compile(r"(?<=[^\s\[(])\[(\d{1,2})\]")
 
 
 def _block_items(lines, styles, page_height):
@@ -613,7 +615,7 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
     hs, vs = segments or _thin_segments(page)
     spans = collections.defaultdict(list)
     for r in hs:
-        if r.x1 > bx0 - 2 and r.x0 < bx1 + 2 and r.y1 < by1 + 3:
+        if r.x1 > bx0 - 2 and r.x0 < bx1 + 2:
             spans[round((r.y0 + r.y1) / 2)].append((max(r.x0, bx0), min(r.x1, bx1)))
 
     def covered(iv):
@@ -657,12 +659,59 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
         low = up
     top = low
 
+    # Symétrique : une rangée de groupe a pu couper la grille et laisser le morceau du bas hors du
+    # tableau. On descend depuis un filet au ras du bas, par rangées de la grille, rangées de groupe,
+    # ou rangées de total (filets verticaux sur les dernières séparations seulement).
+    start = [y for y in full if abs(y - by1) <= 3]
+    below, high = [], (start[-1] if start else inside[-1])
+    for down in ([y for y in full if y > high + 3] if start else []):
+        if down - high > GRID_MAX_GAP:
+            break
+        if any(o.intersects(pymupdf.Rect(bx0 + 1, high + 1, bx1 - 1, down - 1)) for o in others):
+            break
+        lines = band_lines(high, down)
+        pr = present(high, down)
+        if not lines and len(pr) == len(seps):
+            high = down  # rangée vide de la grille
+            continue
+        if not lines:
+            break
+        group = not pr and down - high <= GROUP_ROW_MAX_HEIGHT \
+            and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12
+        if not (group or (pr and pr == seps[len(seps) - len(pr):])):
+            break
+        below.append(_band_row(page, lines, cols, pr))
+        high = down
+    if below and not any(len(r) == len(seps) + 1 and all(r) for r in below):
+        below = []  # aucune vraie rangée de la grille : ce n'est pas la suite du tableau
+    if start and (below or high == start[-1]) and not [y for y in full if y > high + 3]:
+        # En bas de page, la dernière rangée n'a pas de filet dessous (le tableau continue page
+        # suivante) : une rangée de la grille bornée par ses filets verticaux, ou une rangée de
+        # groupe qui est la dernière ligne de la page.
+        tops = [v for v in vs if v.y0 <= high + 2 and v.y1 > high + 5 and any(abs((v.x0 + v.x1) / 2 - x) <= 1.5 for x in seps)]
+        if len({round((v.x0 + v.x1) / 2) for v in tops}) == len(seps):
+            end = min(v.y1 for v in tops)
+            lines = band_lines(high, end)
+            if lines and end - high <= GRID_MAX_GAP:
+                below.append(_band_row(page, lines, cols, present(high, end)))
+                high = end
+        lines = band_lines(high, high + GROUP_ROW_MAX_HEIGHT)
+        if lines and not tops and not present(high, high + GROUP_ROW_MAX_HEIGHT) \
+                and not any(TABLE_NOTE.match(l["text"].strip()) for l in lines) \
+                and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12 \
+                and not any(mid(l) > high for l in body_lines if l not in lines):
+            below.append(_band_row(page, lines, cols, []))
+            high = max(l["bbox"][3] for l in lines)
+
     edges = ([by0] if inside[0] > by0 + 3 else []) + inside + ([by1] if by1 > inside[-1] + 3 else [])
     rows = []
     for a, b in zip(edges, edges[1:]):
         lines = band_lines(a, b) if b - a >= 3 else []
         if lines:
             rows.append(_band_row(page, lines, cols, present(a, b)))
+    if below:
+        return {"rows": above + rows + below,
+                "rect": pymupdf.Rect(bx0, min(top, by0), bx1, max(high, by1))}
     if not above:
         # Un filet partiel dans une bande sépare des sous-rangées voulues : PyMuPDF a raison.
         if any(r.width >= 30 and r.x0 >= bx0 - 2 and r.x1 <= bx1 + 2 and a + 2 < (r.y0 + r.y1) / 2 < b - 2
@@ -986,18 +1035,45 @@ def resolve_links(blocks, offset):
                     next((x for x in cands if key and (norm(x["texte"]).startswith(key) or key.startswith(norm(x["texte"])))), None)
                 e["page_pdf"] = target
                 e["cible"] = hit["id"] if hit else f"page-{target}"
+    def notes_at(p, num):
+        return [x for x in by_page.get(p, []) if x["type"] == "note" and x.get("numero") == num]
+
+    # Les appels : exposants numériques, et appels « [n] » imprimés à la taille du corps.
+    calls = []
+    for b in blocks:
         for m in b.get("marques", []):
             if m["type"] != "exposant":
                 continue
             num = b["texte"][m["debut"]:m["fin"]].strip()
-            if not num.isdigit():
-                continue
-            for p in range(b["page"], b["page"] + NOTE_SEARCH_PAGES):
-                note = next((x for x in by_page.get(p, []) if x["type"] == "note" and x.get("numero") == num), None)
-                if note:
-                    m["note"] = note["id"]
-                    note.setdefault("appels", []).append(b["id"])
-                    break
+            if num.isdigit():
+                calls.append((b, m, num))
+        if b["type"] in ("paragraphe", "liste"):
+            taken = [(m["debut"], m["fin"]) for m in b.get("marques", []) if m["type"] == "exposant"]
+            for g in BRACKET_CALL.finditer(b["texte"]):
+                if any(d < g.end() and g.start() < f for d, f in taken):
+                    continue
+                if any(notes_at(p, g.group(1)) for p in range(b["page"], b["page"] + NOTE_SEARCH_PAGES)):
+                    m = {"type": "exposant", "debut": g.start(), "fin": g.end()}
+                    b.setdefault("marques", []).append(m)
+                    b["marques"].sort(key=lambda x: (x["debut"], -x["fin"]))
+                    calls.append((b, m, g.group(1)))
+    # Chaque appel va à la note la plus proche, de préférence à une note pas encore prise :
+    # deux séries de notes « [1] [2] » sur une même page (bas de page, puis fin de partie)
+    # vont chacune à leurs appels.
+    # On ne cherche que sur la page de la note la plus proche : un second appel vers une note
+    # déjà prise y reste relié, au lieu d'aller à une note de même numéro plus loin.
+    located = []
+    for b, m, num in calls:
+        p = next((p for p in range(b["page"], b["page"] + NOTE_SEARCH_PAGES) if notes_at(p, num)), None)
+        if p is not None:
+            located.append((p - b["page"], p, b, m, num))
+    claimed = set()
+    for _, p, b, m, num in sorted(located, key=lambda c: c[0]):
+        cands = notes_at(p, num)
+        note = next((x for x in cands if x["id"] not in claimed), cands[0])
+        claimed.add(note["id"])
+        m["note"] = note["id"]
+        note.setdefault("appels", []).append(b["id"])
 
 
 def continues(prev, cur):
@@ -1030,8 +1106,23 @@ def merge_within_page(body):
             _merge_into(prev, b)
             prev["bbox"] = union([prev["bbox"], b["bbox"]])
             continue
+        if prev is not None and continues_heading(prev, b):
+            prev["texte"] = prev["texte"].rstrip() + " " + b["texte"].lstrip()
+            prev["bbox"] = union([prev["bbox"], b["bbox"]])
+            continue
         out.append(b)
     return out
+
+
+def continues_heading(prev, cur):
+    """Vrai si le titre `cur` est la fin du titre `prev`, renvoyée à la ligne avec un retrait
+    (« P169 – … avec la » / « Nation ») : même niveau, juste en dessous, plus à droite."""
+    if prev["type"] != "titre" or cur["type"] != "titre" or prev.get("niveau") != cur.get("niveau"):
+        return False
+    if prev["texte"].rstrip().endswith(TERMINAL):
+        return False
+    gap = cur["bbox"][1] - prev["bbox"][3]
+    return -1 <= gap < 4 and cur["bbox"][0] > prev["bbox"][0] + 5 and cur["bbox"][0] < prev["bbox"][2]
 
 
 def _first_body(items):

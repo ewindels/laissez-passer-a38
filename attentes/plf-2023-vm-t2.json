@@ -1,0 +1,315 @@
+{
+  "document": "plf-2023-vm-t2",
+  "ecarts_reconnus": [
+    {
+      "controle": "coherence-chiffrages",
+      "numero": "320119",
+      "tableau": "p023-t1",
+      "pourquoi": "Incohérence de la source, extraite fidèlement : le tableau « Chiffrage pour 2023 » (p. 23) imprime 3 810, la fiche (p. 122) imprime « nc » pour la prévision 2023 et 3 810 pour la prévision 2022."
+    }
+  ],
+  "attentes": [
+    {
+      "compte": {
+        "type": "sommaire"
+      },
+      "egal": 1,
+      "pourquoi": "Un seul sommaire."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees",
+      "longueur": 22,
+      "pourquoi": "Toutes les entrées du sommaire sont lues."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees[1].cible",
+      "egal": "p006-b02",
+      "pourquoi": "Chaque entrée du sommaire renvoie à son titre."
+    },
+    {
+      "enregistrement": "800201",
+      "champ": "references[0].texte",
+      "egal": "code des douanes",
+      "pourquoi": "Référence au CIBS reconnue sous son intitulé exact (« biens et les services »)."
+    },
+    {
+      "compte": "enregistrements",
+      "egal": 465,
+      "pourquoi": "Toutes les fiches de dépenses fiscales sont lues."
+    },
+    {
+      "enregistrement": "100102",
+      "champ": "beneficiaires.nombre",
+      "egal": 4284,
+      "pourquoi": "Titre de fiche sur plusieurs lignes : la fiche n'est pas vidée par une ligne de titre prise pour un titre de section."
+    },
+    {
+      "enregistrement": "100102",
+      "champ": "chiffrages[2].valeur",
+      "egal": 18,
+      "pourquoi": "Idem : la grille du coût de la fiche est lue (prévision 2024)."
+    },
+    {
+      "enregistrement": "800201",
+      "champ": "chiffrages[0].valeur",
+      "egal": 1115,
+      "pourquoi": "Montant de fiche lu dans la grille d'impact budgétaire."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Présentation générale"
+      },
+      "egal": 0,
+      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Liste des dépenses fiscales"
+      },
+      "egal": 0,
+      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Annexes"
+      },
+      "egal": 0,
+      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "fiscales"
+      },
+      "egal": 0,
+      "pourquoi": "Pages 40-42 : la suite de l'en-tête sur 4 lignes (« fiscales ») n'est pas un paragraphe isolé."
+    },
+    {
+      "bloc": "p032-t1",
+      "champ": "pages",
+      "egal": [
+        32
+      ],
+      "pourquoi": "Tableau recollé sur deux pages."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "colonnes",
+      "egal": [
+        "Impôt",
+        "Coût 2021",
+        "Coût 2022",
+        "Coût 2023"
+      ],
+      "pourquoi": "Tableau de synthèse par impôt : coûts sur trois années."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "lignes[18]",
+      "egal": [
+        "Total",
+        "89 586",
+        "94 230",
+        "89 078"
+      ],
+      "pourquoi": "Total de la synthèse."
+    },
+    {
+      "bloc": "p216-t1",
+      "champ": "pages",
+      "egal": [
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226
+      ],
+      "pourquoi": "Correspondance juridique recollée sur onze pages : un seul tableau."
+    },
+    {
+      "bloc": "p216-t1",
+      "champ": "colonnes",
+      "egal": [
+        "Code général des impôts",
+        "Dépense fiscale"
+      ],
+      "pourquoi": "Tableau de l'annexe finale, sans données dans l'en-tête."
+    },
+    {
+      "bloc": "p024-t1",
+      "champ": "lignes[1=220107][2]",
+      "contient": "2020-317",
+      "pourquoi": "Règle clean_cell : une coupure de ligne après un tiret collé au mot ne laisse pas d'espace (« 2020-317 »)."
+    },
+    {
+      "bloc": "p014-t1",
+      "champ": "lignes[0=Engagements financiers de l’État][1]",
+      "egal": "5 789",
+      "pourquoi": "Nombre imprimé sans espace de millier : la cellule garde le texte du PDF, et sa valeur numérique est lue dans valeurs."
+    },
+    {
+      "bloc": "p014-t1",
+      "champ": "valeurs[0=Engagements financiers de l’État][1]",
+      "egal": 5789,
+      "pourquoi": "La valeur numérique d'une cellule sans espace de millier est lue."
+    },
+    {
+      "bloc": "p211-t2",
+      "champ": "lignes[0=320115][1]",
+      "contient": "L. 5132-7",
+      "pourquoi": "Règle clean_cell : même coupure après un tiret, « L. 5132-7 »."
+    },
+    {
+      "bloc": "p010-t1",
+      "champ": "pages",
+      "egal": [
+        10,
+        11
+      ],
+      "pourquoi": "Tableau coupé entre les pages 10 et 11 : un seul tableau (bandeau d'en-tête rattaché, suite de cellule recollée)."
+    },
+    {
+      "bloc": "p010-t1",
+      "champ": "lignes",
+      "longueur": 23,
+      "pourquoi": "22 rangées, comme en 2025."
+    },
+    {
+      "enregistrement": "100101",
+      "champ": "references[0].entite",
+      "egal": "cgi:156-II-5°",
+      "pourquoi": "Référence écrite avec des espaces insécables (« code général des impôts ») : le code est reconnu."
+    },
+    {
+      "enregistrement": "130218",
+      "champ": "references[0].entite",
+      "egal": "cgi:31-I-1°-o",
+      "pourquoi": "La citation imprimée « 31-I-1°o » n’est pas corrigée ; seule l’entité est normalisée."
+    },
+    {
+      "enregistrement": "130218",
+      "champ": "references[0].article",
+      "egal": "31-I-1°o",
+      "pourquoi": "Citation juridique gardée telle qu’imprimée (format, section 12)."
+    },
+    {
+      "bloc": "p024-t1",
+      "champ": "pages",
+      "egal": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "pourquoi": "Tableau sur plusieurs pages recollé (Impôt | Numéro | Dépenses fiscales bo)."
+    },
+    {
+      "bloc": "p029-t1",
+      "champ": "pages",
+      "egal": [
+        29,
+        30
+      ],
+      "pourquoi": "Tableau sur plusieurs pages recollé (Impôt | Numéro | Dépenses fiscales pa)."
+    },
+    {
+      "trouver": "En outre, existent des modulat",
+      "type": "paragraphe",
+      "champ": "marques[0].note",
+      "egal": "p012-b07",
+      "pourquoi": "Appel « [1] » collé au mot, à la taille du corps : relié à sa note."
+    },
+    {
+      "trouver": "En outre, existent des modulat",
+      "type": "paragraphe",
+      "champ": "marques[1].note",
+      "egal": "p012-b08",
+      "pourquoi": "Appel « [2] » relié à sa note, pas à celle de la série voisine."
+    },
+    {
+      "trouver": "Dès 1967, l’Allemagne publie u",
+      "type": "paragraphe",
+      "champ": "marques[3].note",
+      "egal": "p012-b09",
+      "pourquoi": "Appels 1, 2, 3 reliés aux notes 1, 2, 3 de la page 12 (règle resolve_links)."
+    },
+    {
+      "trouver": "Indispensable pour améliorer l",
+      "type": "paragraphe",
+      "champ": "marques[0].note",
+      "egal": "p046-b05",
+      "pourquoi": "Appel « [1] » relié à la note de la page suivante."
+    },
+    {
+      "trouver": "P169 – Reconnaissance et répar",
+      "type": "titre",
+      "champ": "texte",
+      "egal": "P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation",
+      "pourquoi": "Titre long sur deux lignes recollé en un seul titre."
+    },
+    {
+      "trouver": "P217 – Conduite et pilotage de",
+      "type": "titre",
+      "champ": "texte",
+      "egal": "P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables",
+      "pourquoi": "Titre long sur deux lignes recollé en un seul titre."
+    },
+    {
+      "bloc": "p022-t1",
+      "champ": "lignes",
+      "longueur": 12,
+      "pourquoi": "Tableau coupé par une rangée de groupe : le bas de la grille est repris."
+    },
+    {
+      "bloc": "p022-t1",
+      "champ": "lignes[0=Augmentations proposées en PLF 2023][0]",
+      "egal": "Augmentations proposées en PLF 2023",
+      "pourquoi": "Rangée de groupe pleine largeur conservée."
+    },
+    {
+      "bloc": "p022-t1",
+      "champ": "lignes[1=430101][0]",
+      "egal": "RAS",
+      "pourquoi": "Rangée sous le groupe, reprise par grid_rows."
+    },
+    {
+      "bloc": "p022-t1",
+      "champ": "lignes[0=SOLDE**][4]",
+      "egal": "+884",
+      "pourquoi": "Rangée SOLDE** lue avec +428 et +884."
+    },
+    {
+      "bloc": "p018-t1",
+      "champ": "lignes[1=320147][0]",
+      "egal": "IS",
+      "pourquoi": "Dernière rangée de la page reprise (sans filet dessous)."
+    },
+    {
+      "bloc": "p028-t1",
+      "champ": "lignes[0=Total][5]",
+      "egal": "-152",
+      "pourquoi": "Total imprimé -152 alors que les lignes valent 150 et 2 : écart de la source, non corrigé."
+    },
+    {
+      "trouver": "pour les handicapés",
+      "type": "tableau",
+      "champ": "pages",
+      "egal": [
+        10,
+        11
+      ],
+      "pourquoi": "Tableau coupé entre les pages 10 et 11, suite de cellule recollée."
+    }
+  ]
+}

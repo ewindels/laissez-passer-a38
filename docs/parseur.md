@@ -25,9 +25,10 @@
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `pdf.py` |
 | Une puce ou une note mal reconnue | `_block_items`, `BULLETS` | `pdf.py` |
 | Un paragraphe coupé en deux sur une page | `merge_within_page`, `continues` | `pdf.py` |
+| Un titre long coupé en deux titres (fin renvoyée à la ligne avec un retrait) | `merge_within_page`, `continues_heading` | `pdf.py` |
 | Un paragraphe coupé par un changement de page | `merge_across_pages`, `continues` | `pdf.py` |
 | Sommaire non reconnu, ou entrées sans cible | `is_toc_page`, `toc_items`, `resolve_links` | `pdf.py` |
-| Appel de note non relié | `resolve_links` | `pdf.py` |
+| Appel de note non relié, appel « [1] » à la taille du corps, deux séries de notes sur une page | `resolve_links`, `BRACKET_CALL` | `pdf.py` |
 | Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `generic_page` | `pdf.py` |
 | Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_horizontal_rules`, `_columns` | `pdf.py` |
 | Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row`, `_thin_segments` | `pdf.py` |
