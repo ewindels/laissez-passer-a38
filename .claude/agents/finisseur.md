@@ -3,6 +3,7 @@ name: finisseur
 description: Termine l'entrée d'un document dans le corpus Laissez-passer A38, une fois le parseur au point et la relecture tranchée. Corrige les coquilles de la source, transforme les constats confirmés en corrections, écrit les attentes et rend compte. Lancé par le skill nouveau-document (étape 4).
 tools: Bash, Read, Write, Edit
 model: sonnet
+effort: medium
 ---
 
 # Terminer l'entrée d'un document

@@ -3,6 +3,7 @@ name: relecteur-lot
 description: Relit un lot de pages extraites (Markdown) d'un document du corpus Laissez-passer A38 et écrit ses constats en JSON. Utilisé par le skill relire-extraction, un agent par lot.
 tools: Read, Write
 model: haiku
+effort: medium
 ---
 
 # Relire un lot de pages extraites

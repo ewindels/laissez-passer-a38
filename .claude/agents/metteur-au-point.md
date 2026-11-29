@@ -3,6 +3,7 @@ name: metteur-au-point
 description: Construit un document du corpus Laissez-passer A38 déjà inscrit au catalogue, lit ses contrôles, écrit les règles du parseur, fait relire un échantillon par des agents Haiku et tranche les constats. Rend un relais pour l'agent finisseur. Lancé par le skill nouveau-document (étape 3).
 tools: Bash, Read, Write, Edit, Agent
 model: opus
+effort: medium
 ---
 
 # Mettre le parseur au point pour un document
