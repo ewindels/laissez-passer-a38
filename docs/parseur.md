@@ -1,0 +1,57 @@
+# Carte du parseur
+
+*À lire avant de modifier `lpa38/`. Elle dit où vit chaque règle, pour aller droit à la bonne fonction au lieu de parcourir les 1 000 lignes de `pdf.py`. Les numéros de ligne bougent : cherche le nom de la fonction (`grep -n "^def nom" lpa38/pdf.py`).*
+
+## Le chemin d'une construction
+
+`build.py` › `build()` fait, dans l'ordre :
+
+1. `pdf.page_lines` sur chaque page : les lignes, leurs spans et leur style.
+2. `parseur.is_card_page` : les pages de fiches (parseur de série, par exemple `vm_t2`).
+3. `pdf.page_tables` sur les autres pages : les tableaux de PyMuPDF. **C'est l'étape lente.** Elle est gardée en cache sur disque (`dist/cache/tables/`).
+4. `pdf.heading_styles` : la taille du corps et les tailles de titres, mesurées sur tout le document.
+5. Page par page : `parseur.parse_page` (fiches) ou `pdf.generic_page` (le reste). Puis `merge_tables_across_pages` et `merge_across_pages` recollent ce qu'un changement de page a coupé.
+6. `pdf.resolve_links` : le sommaire vers les titres, les appels vers les notes.
+7. Les contrôles de couverture, les corrections (`corrections.apply`), les contrôles déterministes (`controles.py`), puis les attentes (`attentes.check`).
+8. L'écriture de `corpus/…` : `blocs.jsonl`, `tableaux/`, `enregistrements.jsonl`, `texte.md` (`markdown.py`), `controles.json`, `document.json`.
+
+## Où vit chaque règle
+
+| Symptôme dans la sortie | Fonction | Fichier |
+| --- | --- | --- |
+| Tout le texte gras passe pour un titre ; aucun titre reconnu | `heading_styles` (taille du corps), `HeadingStyles` | `pdf.py` |
+| Un titre rendu comme paragraphe, ou l'inverse | `_block_items`, `HeadingStyles.is_heading_line` | `pdf.py` |
+| Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `pdf.py` |
+| Une puce ou une note mal reconnue | `_block_items`, `BULLETS` | `pdf.py` |
+| Un paragraphe coupé en deux sur une page | `merge_within_page`, `continues` | `pdf.py` |
+| Un paragraphe coupé par un changement de page | `merge_across_pages`, `continues` | `pdf.py` |
+| Sommaire non reconnu, ou entrées sans cible | `is_toc_page`, `toc_items`, `resolve_links` | `pdf.py` |
+| Appel de note non relié | `resolve_links` | `pdf.py` |
+| Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `generic_page` | `pdf.py` |
+| Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_horizontal_rules`, `_columns` | `pdf.py` |
+| Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row`, `_thin_segments` | `pdf.py` |
+| En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `pdf.py` |
+| Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `pdf.py` |
+| Unité « (en millions d'euros) » perdue | `attach_units`, `set_unit`, `merge_tables_across_pages` | `pdf.py` |
+| Tableau sur plusieurs pages non recollé, ou recollé à tort | `merge_tables_across_pages`, `is_continuation_row` | `pdf.py` |
+| Numéros de page imprimés décalés | `page_offset` | `pdf.py` |
+| Champ de fiche mal lu, libellé séparé de sa valeur | `_parse_card`, `_rows` | `vm_t2.py` |
+| Montant, année, bénéficiaires mal interprétés | `parse_amount`, `parse_year`, `parse_beneficiaires` | `vm_t2.py` |
+| Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes | `vm_t2.py` |
+| Rendu Markdown (alignement, légende, liens de note) | `render_markdown`, `_table`, `table_caption` | `markdown.py` |
+
+## Contrôles et outils
+
+| Besoin | Où |
+| --- | --- |
+| Contrôles `totaux-tableaux`, `continuite-serie` | `controles.py` |
+| Coquilles de forme (millier, zéro de tête, virgule, n°, point) | `coquilles.py` (`lpa38 coquilles`) |
+| Corrections (surcouche), chemins `lignes[1=040101][2]` | `corrections.py` |
+| Commandes `page`, `diff-corpus`, `catalogue-ajouter`, `attentes-proposer` | `outils.py` |
+| Relecture : lots, constats, verdicts | `revue.py` |
+
+## Avant de toucher à `pdf.py`
+
+- `page_tables` renvoie des `CachedTable` : `bbox`, `cells`, `extract()`, `header.external`, `header.names`, `row_count`, `col_count`. Si une règle a besoin d'un autre attribut de PyMuPDF, ajoute-le à `CachedTable.dump` et augmente `TABLES_CACHE_VERSION`.
+- Pour essayer une règle sur toutes les pages des deux éditions, passe par `pdf.page_tables` (en cache), pas par `page.find_tables()` (≈ 30 s par document).
+- Après la modification : `python -m lpa38 build` (quelques secondes avec le cache), puis `python -m lpa38 diff-corpus`.

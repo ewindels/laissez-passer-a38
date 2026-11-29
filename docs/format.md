@@ -428,9 +428,12 @@ Un document passe en `controle` quand ces vérifications passent :
 | `attentes` | Toutes les attentes écrites à la main pour ce document sont vérifiées. |
 | `pagination` | Chaque page du PDF a au moins un bloc, ou est déclarée vide. |
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
-| `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près. |
+| `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » ne comptent pas ; la somme part du dernier groupe ou du dernier total. Une colonne avec « nc » ou « nd » n'est pas vérifiable. Les écarts sont dans `controles.json` (`totaux`). |
 | `schema` | Chaque fichier est conforme à son schéma JSON. |
-| `continuite-serie` | Pour une collection annuelle, les numéros présents d'une édition à l'autre s'expliquent (créations, suppressions, renumérotations). |
+| `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît dans `ecarts_reconnus` (section 12). Les écarts sont dans `controles.json` (`chiffrages`). |
+| `continuite-serie` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `serie`). Avertissement si un code de tableau n'est un numéro de la série qu'avec un zéro de tête (« 40101 » pour « 040101 »), ou si un numéro de fiche n'a pas la longueur habituelle. Les éditions voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. |
+
+`controles.json` donne aussi la couverture page par page. Quand une page perd ou gagne des caractères, `manquants_car` et `en_trop_car` les listent (« é×3 1×2 ) »), pour trouver le passage sans script.
 
 ## 12. Corrections, attentes et relecture
 
@@ -453,14 +456,19 @@ Les corrections vivent hors du dossier généré, dans `corrections/<doc-id>.jso
 ```
 
 - `bloc` (un identifiant) ou `enregistrement` (un numéro de fiche) : la cible.
-- `champ` : un chemin dans la cible (`texte`, `niveau`, `colonnes[2]`, `lignes[3][1]`, `entrees[4].texte`, `chiffrages[0].valeur`). Pour un tableau, le chemin part du tableau.
+- `champ` : un chemin dans la cible (`texte`, `niveau`, `colonnes[2]`, `lignes[3][1]`, `entrees[4].texte`, `chiffrages[0].valeur`). Pour un tableau, le chemin part du tableau. Une rangée peut aussi se désigner par le contenu d'une de ses cellules : `lignes[1=040101][2]` est la troisième cellule de la rangée dont la colonne 1 vaut « 040101 ». Cette forme survit à une règle du parseur qui ajoute ou retire des rangées au-dessus ; elle doit désigner exactement une rangée, sinon la correction est `introuvable`.
 - `avant` : **le garde-fou.** La correction ne s'applique que si le parseur produit encore exactement cette valeur. Sinon elle est déclarée `obsolete` (le parseur a changé, ou réglé le cas) ou `introuvable` (le bloc n'existe plus), et le contrôle `corrections` le signale. Une correction n'est jamais appliquée à l'aveugle.
 - Un bloc corrigé porte la liste de ses corrections (`corrections`), et le site l'affiche.
 - **Remplacement ciblé** : pour une coquille au milieu d'un long texte, on ne remplace qu'un passage, avec `chercher` et `remplacer` au lieu de `avant` et `apres`. Le garde-fou devient : le passage doit apparaître **exactement une fois**. Les marques (gras, italique…) sont recalées sur le nouveau texte. Remplacer un `texte` en entier, en revanche, retire ses marques.
   ```json
   {"id": 16, "bloc": "p007-b09", "champ": "texte", "chercher": "».Toute", "remplacer": "». Toute", "nature": "coquille-source", "motif": "Espace absente après le point dans le PDF."}
   ```
-- **`nature`** : `extraction` quand l'outil s'est trompé ; `coquille-source` quand le PDF imprime bien cela (chiffre sans espace de millier, virgule absente, en-tête ambigu) et qu'on le corrige pour la lecture.
+- **`nature`** :
+  - `extraction` quand l'outil s'est trompé ;
+  - `coquille-source` quand le PDF imprime une coquille de forme (chiffre sans espace de millier, virgule absente, en-tête ambigu) et qu'on la corrige pour la lecture ;
+  - `orthographe-source` quand le PDF imprime une faute de frappe évidente, et qu'on la corrige pour la lecture (voir plus bas).
+
+Les coquilles de forme courantes (nombre sans espace de millier, code sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) se repèrent avec `python -m lpa38 coquilles <doc-id>`, qui les ajoute aux corrections avec `--ecrire`, de nature `coquille-source` et avec un motif type.
 
 Pour enregistrer une correction, sans recopier la valeur actuelle à la main :
 
@@ -470,6 +478,31 @@ python -m lpa38 corriger plf-2026-vm-t2 p017-t1 'colonnes[2]' 'Dépenses fiscale
 
 **Corriger les coquilles de la source fait partie de la valeur ajoutée**, à une condition : la correction n'est jamais silencieuse. Le bloc garde la liste de ses corrections, avec le texte imprimé (`avant`) et le texte retenu (`apres`), et le site affiche « le PDF imprime « -0 1 Md€ », on lit « -0,1 Md€ » ». Le lecteur qui compare au PDF voit donc l'écart, et sa raison. On ne corrige pas le fond : une valeur étonnante mais imprimée telle quelle reste telle quelle.
 
+### Les fautes de frappe de la source
+
+**Une faute apparente se signale toujours**, car elle vient souvent de l'extraction : une ligature perdue (« ecace » pour « efficace »), un accent perdu par l'encodage d'une police, une coupure de fin de ligne restée (« dé-penses »), deux mots collés. On regarde le texte brut du PDF. Si le PDF imprime bien le mot correct, c'est l'extraction : une règle du parseur, ou une correction de nature `extraction`.
+
+Si le PDF imprime bien la faute, on la corrige (`--nature orthographe-source`) **seulement si elle est évidente** :
+- le mot imprimé n'existe pas (« dépenes », « fiscalles ») ;
+- il n'a qu'une correction possible : une lettre manquante, doublée ou inversée ;
+- le sens ne change pas.
+
+On ne touche jamais :
+- à l'accord, à la grammaire, à la ponctuation discutable, au style ;
+- à une citation juridique (un article de loi cité), à un intitulé officiel (le nom d'un dispositif, d'un programme), même fautifs : on les cite, on les cherche, on les compare d'une édition à l'autre ;
+- aux noms propres, aux sigles, aux codes.
+
+Le site affiche « le PDF écrit « dépenes », on lit « dépenses » ». La nature distincte permet de compter ces corrections, de les afficher à part, ou de les retirer si la règle change.
+
+### Les incohérences de la source
+
+Le document peut se contredire. Par exemple, le tableau des dépenses les plus coûteuses imprime 1 836 M€ pour une mesure dont la fiche imprime « nc ». Le contrôle `coherence-chiffrages` compare ainsi le chiffrage de chaque fiche avec les tableaux « Chiffrage <année> ». Un écart vient de l'extraction (on la répare) ou de la source. **Une incohérence de la source ne se corrige pas** : c'est le fond. On la reconnaît dans `attentes/<doc-id>.json`, pour que le contrôle la liste sans en faire un avertissement :
+
+```json
+"ecarts_reconnus": [{"controle": "coherence-chiffrages", "numero": "130201", "tableau": "p023-t1",
+                     "pourquoi": "Le tableau imprime 1 836 (réalisation n-2), la fiche « nc »."}]
+```
+
 ### Les attentes : contre les régressions
 
 `attentes/<doc-id>.json` liste ce que la sortie doit contenir : un nombre de fiches, les colonnes d'un tableau, un titre reconnu, une phrase qui reste dans son paragraphe. Chaque attente dit `pourquoi`, c'est-à-dire le cas qu'elle protège. Elles sont vérifiées à chaque construction (contrôle `attentes`).
@@ -478,7 +511,7 @@ Comme toute la sortie est dans git, la vraie revue d'un changement du parseur re
 
 ### La relecture par un modèle
 
-Le skill `relire-extraction` fait relire `texte.md` par des agents légers, qui signalent ce qui *a l'air* d'un défaut, puis fait vérifier ces constats sur l'image des pages. Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. La relecture ne modifie jamais le corpus : c'est l'humain qui transforme un constat en règle, en correction, ou l'écarte.
+Le skill `relire-extraction` fait relire `texte.md` par des agents légers (`relecteur-lot`), qui signalent ce qui *a l'air* d'un défaut. Chaque constat est ensuite tranché sur le texte brut du PDF (`lpa38 revue-constats`, puis `lpa38 revue-verdict`). Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. Ce qu'un outil vérifie sans modèle (couverture, totaux, chiffrages, codes de la série, coquilles de forme) n'est pas demandé aux relecteurs. On leur demande ce qu'un outil voit mal : une incohérence interne, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice` : ce qui, dans le texte, fait penser à un défaut. La relecture ne modifie jamais le corpus : c'est l'humain qui transforme un constat en règle, en correction, ou l'écarte.
 
 ## 13. Sources HTML
 

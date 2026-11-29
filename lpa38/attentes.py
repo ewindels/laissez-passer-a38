@@ -33,6 +33,19 @@ def load(doc_id, root):
         return json.load(f)["attentes"]
 
 
+def load_known(doc_id, root):
+    """Écarts de la source vus et reconnus : un contrôle les liste sans en faire un avertissement.
+
+        "ecarts_reconnus": [{"controle": "coherence-chiffrages", "numero": "130201", "tableau": "p023-t1",
+                             "pourquoi": "Le PDF imprime 1 836 dans le tableau et « nc » dans la fiche."}]
+    """
+    p = path_for(doc_id, root)
+    if not os.path.exists(p):
+        return []
+    with open(p) as f:
+        return json.load(f).get("ecarts_reconnus", [])
+
+
 def _target(e, blocks, records):
     if "bloc" in e:
         return next((b for b in blocks if b["id"] == e["bloc"]), None), f"bloc {e['bloc']}"

@@ -12,3 +12,6 @@ archive/
 
 # Relectures en cours (lots, images, constats bruts)
 # dist/ est déjà ignoré ; revues/ est versionné
+
+# Worktrees des sessions Claude Code
+.claude/worktrees/

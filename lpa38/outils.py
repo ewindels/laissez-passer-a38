@@ -1,0 +1,256 @@
+"""Outils de diagnostic et de préparation, pour éviter les scripts écrits à la volée.
+
+    page <doc-id> <n> [--pdf] [--complet]       une page : couverture, blocs, tableaux (et texte brut du PDF)
+    diff-corpus [<doc-id>…] [--max 40]          ce que la sortie a changé depuis le dernier commit, bloc par bloc
+    catalogue-ajouter <nouvel-id> --depuis <id> une entrée du catalogue, sur le modèle d'une autre édition
+    attentes-proposer <doc-id> --depuis <id>    un brouillon d'attentes, repris d'une autre édition et vérifié
+"""
+
+import difflib
+import json
+import os
+import re
+import subprocess
+import sys
+
+from . import attentes as attentes_mod
+from . import pdf
+
+
+def _short(v, n=110):
+    s = v if isinstance(v, str) else json.dumps(v, ensure_ascii=False)
+    s = s.replace("\n", " ")
+    return s if len(s) <= n else s[:n - 1] + "…"
+
+
+# ---------------------------------------------------------------- page
+
+def page(entry, root, out_dir, n, show_pdf=False, full=False):
+    blocks = [json.loads(l) for l in open(os.path.join(out_dir, "blocs.jsonl"))]
+    ctrl = json.load(open(os.path.join(out_dir, "controles.json")))
+    cov = next((c for c in ctrl["couverture_par_page"] if c["page"] == n), None)
+    print(f"{entry['id']} · page {n}")
+    if cov:
+        print(f"  couverture : {cov['caracteres']} car., {cov['manquants']} manquant(s), {cov['en_trop']} en trop"
+              + (f"\n    manquants : {cov['manquants_car']}" if cov.get("manquants_car") else "")
+              + (f"\n    en trop   : {cov['en_trop_car']}" if cov.get("en_trop_car") else ""))
+    here = [b for b in blocks if b["page"] == n]
+    cont = [b for b in blocks if any(s["page"] == n for s in b.get("suite", []))]
+    for b in cont:
+        print(f"  (suite de {b['id']}, commencé page {b['page']})")
+    for b in here:
+        if b["type"] == "tableau":
+            t = json.load(open(os.path.join(out_dir, "tableaux", f"{b['id']}.json")))
+            pages = f" pages {t['pages'][0]}-{t['pages'][-1]}" if len(t["pages"]) > 1 else ""
+            print(f"  {b['id']:9s} tableau {len(t['lignes'])} lignes{pages}"
+                  + (f", {len(t['groupes'])} groupes" if t.get("groupes") else "")
+                  + (f", unité {t['unite']}" if t.get("unite") else ""))
+            print(f"      colonnes : {[_short(c, 40) for c in t['colonnes']] or 'SANS EN-TÊTE'}")
+            rows = t["lignes"] if full else t["lignes"][:3]
+            for i, r in enumerate(rows):
+                print(f"      [{i}] {[_short(c, 40) for c in r]}")
+            if not full and len(t["lignes"]) > 3:
+                print(f"      … {len(t['lignes']) - 3} lignes de plus (--complet)")
+        else:
+            txt = b.get("texte") or (f"{len(b.get('entrees', []))} entrées" if b["type"] == "sommaire" else
+                                     " ; ".join(f"{c['libelle']} : {c['valeur']}" for c in b.get("champs", [])))
+            extra = f" n{b['niveau']}" if b.get("niveau") else ""
+            corr = f" ({len(b['corrections'])} corr.)" if b.get("corrections") else ""
+            print(f"  {b['id']:9s} {b['type']}{extra}{corr} : {txt if full else _short(txt)}")
+    if show_pdf:
+        import pymupdf
+        doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"]))
+        print("\n---- texte brut du PDF ----")
+        print(doc[n - 1].get_text())
+    return 0
+
+
+# ---------------------------------------------------------------- diff-corpus
+
+def _window(a, b, before=30, after=50):
+    """Les deux textes autour de leur premier écart, pour qu'un long paragraphe reste lisible."""
+    p = 0
+    while p < min(len(a), len(b)) and a[p] == b[p]:
+        p += 1
+    start = max(0, p - before)
+    pre = "…" if start else ""
+    return pre + a[start:p + after], pre + b[start:p + after]
+
+
+def _git_show(root, rel):
+    r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=root, capture_output=True, text=True)
+    return r.stdout if r.returncode == 0 else None
+
+
+def _rows_diff(old, new, label, out, limit):
+    if old == new:
+        return
+    if len(old) == len(new):
+        for i, (a, b) in enumerate(zip(old, new)):
+            if a != b:
+                cells = [f"[{j}] « {_short(x, 50)} » -> « {_short(y, 50)} »"
+                         for j, (x, y) in enumerate(zip(a, b)) if x != y] if len(a) == len(b) else \
+                    [f"{_short(a, 80)} -> {_short(b, 80)}"]
+                out.append(f"    {label} ligne {i} : " + " ; ".join(cells))
+        return
+    sm = difflib.SequenceMatcher(None, [tuple(r) for r in old], [tuple(r) for r in new], autojunk=False)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            continue
+        out.append(f"    {label} lignes {i1}-{i2} -> {j1}-{j2} ({tag}) : "
+                   f"{[_short(list(r), 60) for r in old[i1:i2]][:3]} -> {[_short(list(r), 60) for r in new[j1:j2]][:3]}")
+
+
+def diff_corpus(entries, root, doc_dir, limit=40):
+    for entry in entries:
+        d = doc_dir(entry)
+        rel = os.path.relpath(d, root)
+        old_blocks = _git_show(root, f"{rel}/blocs.jsonl")
+        if old_blocks is None:
+            print(f"{entry['id']} : nouveau document (pas dans le dernier commit)")
+            continue
+        old = {b["id"]: b for b in map(json.loads, old_blocks.splitlines()) if b}
+        new = {b["id"]: b for b in map(json.loads, open(os.path.join(d, "blocs.jsonl")))}
+        out = []
+        for i in sorted(set(old) - set(new)):
+            out.append(f"  - {i} retiré ({old[i]['type']}) : {_short(old[i].get('texte', ''), 80)}")
+        for i in sorted(set(new) - set(old)):
+            out.append(f"  + {i} ajouté ({new[i]['type']}) : {_short(new[i].get('texte', ''), 80)}")
+        for i in sorted(set(old) & set(new)):
+            a, b = old[i], new[i]
+            if b["type"] == "tableau":
+                ta = _git_show(root, f"{rel}/tableaux/{i}.json")
+                tb_path = os.path.join(d, "tableaux", f"{i}.json")
+                ta, tb = json.loads(ta) if ta else {}, json.load(open(tb_path))
+                if ta != tb:
+                    sub = []
+                    for k in sorted(set(ta) | set(tb)):
+                        if k in ("lignes", "en_tetes") and isinstance(ta.get(k), list) and isinstance(tb.get(k), list):
+                            _rows_diff(ta[k], tb[k], k, sub, limit)
+                        elif ta.get(k) != tb.get(k):
+                            sub.append(f"    {k} : {_short(ta.get(k), 90)} -> {_short(tb.get(k), 90)}")
+                    out.append(f"  ~ {i} tableau :")
+                    out.extend(sub)
+            if a != b:
+                for k in sorted(set(a) | set(b)):
+                    if a.get(k) != b.get(k) and k not in ("bbox",):
+                        x, y = a.get(k), b.get(k)
+                        if isinstance(x, str) and isinstance(y, str):
+                            x, y = _window(x, y)
+                        out.append(f"  ~ {i} {k} : {_short(x, 90)} -> {_short(y, 90)}")
+        rp = "enregistrements.jsonl"
+        old_r = _git_show(root, f"{rel}/{rp}")
+        if old_r is not None and os.path.exists(os.path.join(d, rp)):
+            ra = {r["numero"]: r for r in map(json.loads, old_r.splitlines()) if r}
+            rb = {r["numero"]: r for r in map(json.loads, open(os.path.join(d, rp)))}
+            for num in sorted(set(ra) | set(rb)):
+                if ra.get(num) != rb.get(num):
+                    if num not in ra or num not in rb:
+                        out.append(f"  {'+' if num in rb else '-'} fiche {num}")
+                        continue
+                    for k in sorted(set(ra[num]) | set(rb[num])):
+                        if ra[num].get(k) != rb[num].get(k):
+                            out.append(f"  ~ fiche {num} {k} : {_short(ra[num].get(k), 80)} -> {_short(rb[num].get(k), 80)}")
+        print(f"{entry['id']} : {len(out)} changement(s)" + (" (aucun)" if not out else ""))
+        for line in out[:limit]:
+            print(line)
+        if len(out) > limit:
+            print(f"  … {len(out) - limit} de plus (--max {len(out)})")
+    return 0
+
+
+# ---------------------------------------------------------------- catalogue
+
+def _dump(v, indent=0):
+    """JSON au style du catalogue : les petits objets et listes de valeurs simples tiennent sur une ligne."""
+    pad, inner = " " * indent, " " * (indent + 2)
+    simple = lambda x: not isinstance(x, (dict, list))
+    if isinstance(v, dict):
+        if v and all(simple(x) for x in v.values()):
+            one = "{ " + ", ".join(f"{json.dumps(k, ensure_ascii=False)}: {json.dumps(x, ensure_ascii=False)}"
+                                   for k, x in v.items()) + " }"
+            if len(one) + indent <= 100 and indent >= 8:
+                return one
+        if not v:
+            return "{}"
+        return "{\n" + ",\n".join(f"{inner}{json.dumps(k, ensure_ascii=False)}: {_dump(x, indent + 2)}"
+                                  for k, x in v.items()) + f"\n{pad}}}"
+    if isinstance(v, list):
+        if all(simple(x) for x in v):
+            return "[" + ", ".join(json.dumps(x, ensure_ascii=False) for x in v) + "]"
+        return "[\n" + ",\n".join(f"{inner}{_dump(x, indent + 2)}" for x in v) + f"\n{pad}]"
+    return json.dumps(v, ensure_ascii=False)
+
+
+def dump_catalogue(c):
+    return _dump(c) + "\n"
+
+
+def catalogue_ajouter(root, new_id, from_id):
+    path = os.path.join(root, "catalogue.json")
+    raw = open(path).read()
+    cat = json.loads(raw)
+    if dump_catalogue(cat) != raw:
+        sys.exit("catalogue.json n'est pas au format attendu : ajoute l'entrée à la main.")
+    docs = {d["id"]: d for d in cat["documents"]}
+    if new_id in docs:
+        sys.exit(f"{new_id} est déjà au catalogue.")
+    src = docs.get(from_id)
+    if not src:
+        sys.exit(f"{from_id} n'est pas au catalogue.")
+    y_old = src.get("millesime")
+    m = re.search(r"(19|20)\d\d", new_id)
+    if not (y_old and m):
+        sys.exit("les deux identifiants doivent porter un millésime (ex. plf-2024-vm-t2).")
+    y_new = int(m.group(0))
+    shift = lambda s, d: re.sub(r"(19|20)\d\d", lambda x: str(int(x.group(0)) + d), s)
+    e = json.loads(json.dumps(src))
+    e["id"] = new_id
+    e["millesime"] = y_new
+    for k in ("titre", "sous_titre", "fichier_local"):
+        if isinstance(e.get(k), str):
+            e[k] = e[k].replace(str(y_old), str(y_new))
+    for k in ("date_publication", "page_publication", "url_pdf", "recupere_le"):
+        e[k] = None
+    e["a_completer"] = ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    e["liens"] = [dict(l, cible=shift(l["cible"], y_new - y_old)) for l in src.get("liens", [])]
+    cat["documents"].append(e)
+    with open(path, "w") as f:
+        f.write(dump_catalogue(cat))
+    print(f"{new_id} ajouté au catalogue, sur le modèle de {from_id}.")
+    print(f"  fichier_local : {e['fichier_local']}")
+    local = pdf.source_path(root, e["fichier_local"])
+    if os.path.exists(local):
+        print(f"  le fichier existe ; SHA-256 {pdf.sha256(local)}")
+    else:
+        print("  ATTENTION : le fichier n'existe pas. Corrige fichier_local, ou dépose le PDF.")
+    print("  à compléter (vérifie chaque URL avec curl -sIL) : " + ", ".join(e["a_completer"]))
+    return 0
+
+
+# ---------------------------------------------------------------- attentes
+
+def attentes_proposer(root, entry, from_id, blocks, records, force=False):
+    dest = attentes_mod.path_for(entry["id"], root)
+    if os.path.exists(dest) and not force:
+        sys.exit(f"{os.path.relpath(dest, root)} existe déjà (--forcer pour l'écraser).")
+    src = attentes_mod.load(from_id, root)
+    if not src:
+        sys.exit(f"pas d'attentes pour {from_id}.")
+    res = attentes_mod.check(src, blocks, records)
+    keep, review = [], []
+    for e, r in zip(src, res):
+        if r["ok"]:
+            keep.append(e)
+        else:
+            review.append(dict(e, a_revoir=r["detail"]))
+    with open(dest, "w") as f:
+        json.dump({"document": entry["id"], "attentes": keep + review}, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print(f"{os.path.relpath(dest, root)} : {len(keep)} attente(s) reprise(s) de {from_id} et vérifiées,"
+          f" {len(review)} à revoir (champ « a_revoir »).")
+    for e in review:
+        cible = e.get("bloc") or e.get("enregistrement") or e.get("trouver") or e.get("compte")
+        print(f"  à revoir : {_short(cible, 50)} {e.get('champ', '')} — {e['a_revoir'][:120]}")
+    print("Adapte ou retire chaque attente à revoir, enlève « a_revoir », puis ajoute les attentes propres à ce document.")
+    return 0

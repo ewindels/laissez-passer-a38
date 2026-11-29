@@ -8,7 +8,7 @@ import shutil
 
 import pymupdf
 
-from . import __version__, attentes, corrections, pdf, vm_t2
+from . import __version__, attentes, controles, corrections, pdf, vm_t2
 from .markdown import render_markdown
 
 PARSERS = {"voies-et-moyens-t2@2021": vm_t2}
@@ -34,6 +34,12 @@ def block_text(b):
     return (b.get("puce") or "") + " " + b.get("texte", "")
 
 
+def _show(counter, limit=60):
+    """Les caractères d'un écart de couverture, du plus fréquent au moins fréquent : « é×3 1×2 ) »."""
+    parts = [c if n == 1 else f"{c}×{n}" for c, n in counter.most_common(limit)]
+    return " ".join(parts) + (" …" if len(counter) > limit else "")
+
+
 def assign_ids(items, pno):
     nb = nt = 0
     for it in items:
@@ -46,8 +52,9 @@ def assign_ids(items, pno):
         it["page"] = pno
 
 
-def build(entry, root):
-    src = os.path.join(root, entry["fichier_local"])
+def build(entry, root, voisins=None):
+    """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de série)."""
+    src = pdf.source_path(root, entry["fichier_local"])
     doc = pymupdf.open(src)
     parser = PARSERS.get(entry.get("parseur"))
     heights = [p.rect.height for p in doc]
@@ -93,7 +100,12 @@ def build(entry, root):
         missing = sum((orig - got).values())
         extra = sum((got - orig).values())
         total = sum(orig.values())
-        coverage.append({"page": pno, "caracteres": total, "manquants": missing, "en_trop": extra})
+        cov = {"page": pno, "caracteres": total, "manquants": missing, "en_trop": extra}
+        if missing:
+            cov["manquants_car"] = _show(orig - got)
+        if extra:
+            cov["en_trop_car"] = _show(got - orig)
+        coverage.append(cov)
 
     blocks = [b for b in blocks if not b.get("_drop")]
     pdf.resolve_links(blocks, offset)
@@ -143,6 +155,12 @@ def build(entry, root):
     checks.append({"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
                    "detail": f"{len(corr_res) - len(stale)} appliquée(s) sur {len(corr_res)}"
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
+    tot_check, tot_ecarts = controles.totaux_tableaux(blocks)
+    checks.append(tot_check)
+    serie_check, serie = controles.continuite_serie(entry, records, blocks, voisins or {})
+    checks.append(serie_check)
+    coh_check, coh_ecarts = controles.coherence_chiffrages(records, blocks, attentes.load_known(entry["id"], root))
+    checks.append(coh_check)
     att = attentes.load(entry["id"], root)
     att_res = attentes.check(att, blocks, records)
     failed = [r for r in att_res if not r["ok"]]
@@ -226,7 +244,10 @@ def build(entry, root):
         f.write(render_markdown(meta, blocks))
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
-                   "corrections": corr_res, "attentes": att_res}, f, ensure_ascii=False, indent=1)
+                   "corrections": corr_res, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,
+                   "chiffrages": coh_ecarts},
+                  f, ensure_ascii=False, indent=1)
+    pdf.flush_table_cache()
     return out, meta, blocks, records, warnings + [
         f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in stale] + [
         f"attente {r['n']} ({r['cible']}) : {r['detail']}" for r in failed]

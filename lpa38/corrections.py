@@ -14,19 +14,38 @@ Deux formes :
 - remplacement ciblé dans un texte : `chercher` (doit apparaître exactement une fois) et
   `remplacer`. Les marques (gras, italique…) du texte sont décalées en conséquence.
 
-Deux natures (`nature`) :
+Trois natures (`nature`) :
 - `extraction` (par défaut) : l'outil s'est trompé ;
-- `coquille-source` : le PDF imprime bien cela, on le corrige pour la lecture. L'original reste
-  noté dans le bloc et affiché.
+- `coquille-source` : le PDF imprime une coquille de forme (espace de millier, virgule, zéro de
+  tête…), on la corrige pour la lecture ;
+- `orthographe-source` : le PDF imprime une faute de frappe évidente (mot inexistant, une seule
+  correction possible, sens inchangé), hors citation juridique, intitulé officiel, nom propre,
+  sigle ou code. Jamais l'accord ni la grammaire.
+Dans les deux derniers cas, l'original reste noté dans le bloc et affiché.
 """
 
-NATURES = ("extraction", "coquille-source")
+NATURES = ("extraction", "coquille-source", "orthographe-source")
 
 import json
 import os
 import re
 
-TOKEN = re.compile(r"\.?([A-Za-z_][A-Za-z0-9_]*)|\[(\d+)\]")
+TOKEN = re.compile(r"\.?([A-Za-z_][A-Za-z0-9_]*)|\[(\d+)\]|\[(\d+)=([^\]]*)\]")
+
+
+class Key(tuple):
+    """Une rangée désignée par le contenu d'une de ses cellules : `lignes[1=040101]` est la rangée
+    dont la colonne 1 vaut « 040101 ». Elle résiste à l'ajout ou au retrait d'autres rangées."""
+
+    def __new__(cls, col, val):
+        return super().__new__(cls, (col, val))
+
+    def index(self, rows):
+        col, val = self
+        hits = [i for i, r in enumerate(rows) if isinstance(r, list) and col < len(r) and r[col] == val]
+        if len(hits) != 1:
+            raise KeyError(f"[{col}={val}] désigne {len(hits)} rangée(s), il en faut une")
+        return hits[0]
 
 
 def parse_path(path):
@@ -34,7 +53,12 @@ def parse_path(path):
     for m in TOKEN.finditer(path):
         if m.start() != pos:
             raise ValueError(f"chemin invalide : {path!r}")
-        toks.append(m.group(1) if m.group(1) is not None else int(m.group(2)))
+        if m.group(1) is not None:
+            toks.append(m.group(1))
+        elif m.group(2) is not None:
+            toks.append(int(m.group(2)))
+        else:
+            toks.append(Key(int(m.group(3)), m.group(4)))
         pos = m.end()
     if pos != len(path) or not toks:
         raise ValueError(f"chemin invalide : {path!r}")
@@ -49,16 +73,20 @@ def _root(target, toks):
     return target
 
 
+def _step(obj, t):
+    return t.index(obj) if isinstance(t, Key) else t
+
+
 def get_path(obj, toks):
     for t in toks:
-        obj = obj[t]
+        obj = obj[_step(obj, t)]
     return obj
 
 
 def set_path(obj, toks, value):
     for t in toks[:-1]:
-        obj = obj[t]
-    obj[toks[-1]] = value
+        obj = obj[_step(obj, t)]
+    obj[_step(obj, toks[-1])] = value
 
 
 def path_for(doc_id, root):

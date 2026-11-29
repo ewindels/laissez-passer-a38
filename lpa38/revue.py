@@ -5,8 +5,8 @@ règle du parseur, correction à la main, ou faux positif.
 
     dist/revue/<doc-id>/lots/lot-001.md          un lot de pages en Markdown, à relire
     dist/revue/<doc-id>/constats/lot-001.json    les constats du relecteur pour ce lot
-    dist/revue/<doc-id>/pages/061.png            l'image d'une page à vérifier (passe 2)
-    dist/revue/<doc-id>/verifs/page-061.json     les verdicts sur les constats de cette page
+    dist/revue/<doc-id>/pages/061.png            l'image d'une page, au besoin (revue-pages)
+    dist/revue/<doc-id>/verifs/page-061.json     les verdicts sur les constats de cette page (revue-verdict)
     revues/<doc-id>.jsonl                        les constats fusionnés et vérifiés (versionné)
 """
 
@@ -16,6 +16,8 @@ import glob
 import json
 import os
 import re
+
+from . import pdf
 
 TYPES = {
     "phrase-coupee": "un paragraphe s'arrête au milieu d'une phrase, ou une phrase est coupée en deux blocs",
@@ -29,11 +31,15 @@ TYPES = {
     "texte-manquant": "il semble manquer du texte (phrase sans fin, liste interrompue, total sans lignes)",
     "valeur-suspecte": "un nombre ou une date paraît mal lu (chiffres collés, signe perdu, unité absente)",
     "note-ou-renvoi": "un appel de note, une note ou un renvoi du sommaire semble mal relié",
+    "incoherence": "le document se contredit, un nombre est hors d'échelle, ou une phrase n'a pas de sens",
+    "faute-apparente": "un mot qui n'existe pas : faute de frappe du PDF, ou ligature, accent ou coupure perdus",
     "coquille-source": "une coquille de forme du document lui-même, à corriger pour la lecture",
     "autre": "toute autre chose qui ressemble à un défaut d'extraction",
 }
 GRAVITES = ("haute", "moyenne", "basse")
 VERDICTS = ("confirme", "infirme", "incertain")
+PISTES = ("regle-parseur", "correction-a-la-main", "coquille-source", "orthographe-source", "incoherence-source",
+          "a-trancher")
 
 
 def _paths(root, doc_id):
@@ -112,7 +118,7 @@ def _load_json(path):
 
 
 def merge(entry, root, modele):
-    """Valide les constats des lots et les verdicts de la passe 2, et écrit revues/<doc-id>.jsonl."""
+    """Valide les constats des lots et leurs verdicts, et écrit revues/<doc-id>.jsonl."""
     from .__main__ import doc_dir, load_output
     p = _paths(root, entry["id"])
     blocks, _ = load_output(entry)
@@ -147,7 +153,8 @@ def merge(entry, root, modele):
             findings.append({
                 "id": fid, "lot": lot["lot"], "page": page, "bloc": c.get("bloc"), "type": c["type"],
                 "gravite": c["gravite"], "constat": c.get("constat", ""), "extrait": c.get("extrait", ""),
-                "proposition": c.get("proposition"), "repete_dans_le_lot": bool(c.get("repete_dans_le_lot")),
+                "proposition": c.get("proposition"), "indice": c.get("indice"),
+                "repete_dans_le_lot": bool(c.get("repete_dans_le_lot")),
                 "anomalies_de_forme": err, "verdict": None,
                 "contexte": {"version_parseur": meta["extraction"]["version"], "date_extraction": meta["extraction"]["date"],
                              "debut_texte_bloc": texte_bloc[:80]},
@@ -164,7 +171,7 @@ def merge(entry, root, modele):
             if f and v.get("verdict") in VERDICTS:
                 f["verdict"] = v["verdict"]
                 f["verification"] = v.get("explication", "")
-                if v.get("piste") in ("regle-parseur", "correction-a-la-main", "coquille-source", "a-trancher"):
+                if v.get("piste") in PISTES:
                     f["piste"] = v["piste"]
     run = {"revue": datetime.datetime.now().isoformat(timespec="minutes"), "modele": modele,
            "document": entry["id"], "lots": len(index), "pages": sum(len(l["pages"]) for l in index)}
@@ -177,11 +184,84 @@ def merge(entry, root, modele):
     return run, findings, problems, out
 
 
+def _pdf_context(text, extrait, width=90):
+    """Le passage du texte brut du PDF qui ressemble le plus à l'extrait cité par le relecteur."""
+    norm = lambda x: re.sub(r"[*_`|<>]|\{#[^}]*\}", " ", x)
+    toks = {t.strip(".,") for t in re.findall(r"[\wÀ-ÿ°’'.,-]{4,}", norm(extrait or ""))}
+    word = lambda t: re.compile(r"(?<![\w])" + re.escape(t) + r"(?![\w])")
+    found = [(len(word(t).findall(text)), not any(ch.isdigit() for ch in t), -len(t), t) for t in toks if len(t) >= 4]
+    found = [f for f in found if f[0]]
+    if not found:
+        return None
+    best = min(found)  # le mot le plus rare de la page, puis le plus long : il situe l'extrait
+    t = best[3]
+    i = word(t).search(text).start()
+    a = max(0, i - width)
+    return best[:3], text[a:i + len(t) + width].replace("\n", " ⏎ ")
+
+
+def constats(entry, root, only_open=True):
+    """Chaque constat, avec la sortie du bloc et le passage correspondant du texte brut du PDF."""
+    import pymupdf
+    from .__main__ import load_output
+    path = os.path.join(root, "revues", f"{entry['id']}.jsonl")
+    rows = [json.loads(l) for l in open(path)][1:]
+    blocks, _ = load_output(entry)
+    ids = {b["id"]: b for b in blocks}
+    doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"]))
+    shown = 0
+    for f in rows:
+        if only_open and f.get("verdict"):
+            continue
+        shown += 1
+        print(f"== {f['id']} · page {f['page']} · {f['bloc']} · {f['type']} ({f['gravite']})")
+        print(f"   constat : {f['constat']}")
+        print(f"   extrait : {f['extrait']}")
+        if f.get("indice"):
+            print(f"   indice  : {f['indice']}")
+        b = ids.get(f["bloc"])
+        pages = [f["page"]] + ([s["page"] for s in b.get("suite", [])] if b else [])
+        hits = []
+        for pg in pages:
+            if pg and 1 <= pg <= doc.page_count:
+                r = _pdf_context(doc[pg - 1].get_text(), f["extrait"])
+                if r:
+                    hits.append((r[0], pg, r[1]))
+        if hits:
+            _, pg, ctx = min(hits)
+            print(f"   PDF p.{pg} : …{ctx}…")
+        else:
+            print("   PDF : extrait introuvable tel quel ; regarde la page (lpa38 page … --pdf) ou son image (revue-pages)")
+    print(f"{shown} constat(s) à trancher" if only_open else f"{shown} constat(s)")
+    return 0
+
+
+def verdict(entry, root, fid, value, explication, piste=None):
+    """Enregistre le verdict d'un constat dans verifs/page-NNN.json, puis il suffit de refusionner."""
+    if value not in VERDICTS:
+        raise SystemExit(f"verdict inconnu : {value} ({', '.join(VERDICTS)})")
+    path = os.path.join(root, "revues", f"{entry['id']}.jsonl")
+    rows = {r.get("id"): r for r in map(json.loads, open(path))}
+    if fid not in rows:
+        raise SystemExit(f"constat inconnu : {fid}")
+    p = _paths(root, entry["id"])
+    os.makedirs(p["verifs"], exist_ok=True)
+    page = rows[fid]["page"]
+    vpath = os.path.join(p["verifs"], f"page-{int(page):03d}.json")
+    data = _load_json(vpath) if os.path.exists(vpath) else {"page": page, "verdicts": []}
+    data["verdicts"] = [v for v in data["verdicts"] if v.get("id") != fid]
+    data["verdicts"].append({"id": fid, "verdict": value, "piste": piste, "explication": explication})
+    with open(vpath, "w") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    print(f"{fid} : {value}" + (f" ({piste})" if piste else "") + f" -> {os.path.relpath(vpath, root)}")
+    return 0
+
+
 def render_pages(entry, root, pages):
     import pymupdf
     p = _paths(root, entry["id"])
     os.makedirs(p["pages"], exist_ok=True)
-    doc = pymupdf.open(os.path.join(root, entry["fichier_local"]))
+    doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"]))
     out = []
     for n in sorted(pages):
         path = os.path.join(p["pages"], f"{n:03d}.png")
@@ -221,7 +301,19 @@ def main(cmd, rest, cat, root):
         print("  verdicts :", verdicts)
         pages = sorted({f["page"] for f in findings if f["verdict"] is None and f["page"]})
         if pages:
-            print("  pages à vérifier (passe 2) :", ",".join(map(str, pages)))
+            print("  pages à vérifier :", ",".join(map(str, pages)),
+                  f"\n  -> python -m lpa38 revue-constats {a.doc_id}, puis revue-verdict pour chaque constat")
+    elif cmd == "revue-constats":
+        return constats(cat[rest[0]], root, only_open="--tous" not in rest)
+    elif cmd == "revue-verdict":
+        ap = argparse.ArgumentParser(prog="lpa38 revue-verdict")
+        ap.add_argument("doc_id")
+        ap.add_argument("id")
+        ap.add_argument("verdict", choices=VERDICTS)
+        ap.add_argument("explication")
+        ap.add_argument("--piste", default=None, choices=list(PISTES))
+        a = ap.parse_args(rest)
+        return verdict(cat[a.doc_id], root, a.id, a.verdict, a.explication, a.piste)
     elif cmd == "revue-pages":
         doc_id, spec = rest[0], rest[1]
         for path in render_pages(cat[doc_id], root, _pages_spec(spec)):

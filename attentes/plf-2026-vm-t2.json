@@ -200,6 +200,65 @@
       "champ": "marques",
       "existe": true,
       "pourquoi": "La correction ciblée ne fait pas perdre le gras et l'italique."
+    },
+    {
+      "bloc": "p252-t2",
+      "champ": "lignes[1=170107][0]",
+      "commence_par": "Loi n° 2023-1322",
+      "pourquoi": "Coquille « n°2023 » corrigée ; la correction vise la rangée par son numéro, pas par son rang."
+    },
+    {
+      "bloc": "p217-t3",
+      "champ": "pages",
+      "egal": [
+        217,
+        218,
+        219,
+        220
+      ],
+      "pourquoi": "Tableau coupé par la page : l'en-tête répété en haut de page est reconnu, et la fin de la cellule commencée en bas de la page précédente (120131) y est recollée au lieu d'entrer dans l'en-tête."
+    },
+    {
+      "bloc": "p217-t3",
+      "champ": "colonnes[1]",
+      "egal": "Dépense fiscale",
+      "pourquoi": "Idem : l'en-tête ne reçoit pas la fin de la cellule."
+    },
+    {
+      "bloc": "p217-t3",
+      "champ": "lignes[7][1]",
+      "contient": "dirigeants de la Chambre de commerce internationale",
+      "pourquoi": "Idem : la dépense 120131 est entière."
+    },
+    {
+      "bloc": "p234-t4",
+      "champ": "pages",
+      "egal": [
+        234,
+        235,
+        236
+      ],
+      "pourquoi": "Tableau coupé par la page : l'en-tête répété en haut de page est reconnu, et la fin de la cellule commencée en bas de la page précédente (110252) y est recollée au lieu d'entrer dans l'en-tête."
+    },
+    {
+      "bloc": "p234-t4",
+      "champ": "colonnes[1]",
+      "egal": "Dépense fiscale",
+      "pourquoi": "Idem : l'en-tête ne reçoit pas la fin de la cellule."
+    },
+    {
+      "bloc": "p234-t4",
+      "champ": "lignes[6][1]",
+      "contient": "Dispositif SCELLIER intermédiaire",
+      "pourquoi": "Idem : la dépense 110252 est entière."
+    }
+  ],
+  "ecarts_reconnus": [
+    {
+      "controle": "coherence-chiffrages",
+      "numero": "130201",
+      "tableau": "p025-t1",
+      "pourquoi": "Incohérence de la source, extraite fidèlement : le tableau des dépenses les plus coûteuses imprime 1 990 (la réalisation de l’année n-2), la fiche imprime « nc » pour l’année du PLF."
     }
   ]
 }

@@ -1,7 +1,10 @@
 """Extraction générique d'un PDF : lignes, styles de titres, blocs, marques, notes, tableaux, sommaire."""
 
+import atexit
 import collections
 import hashlib
+import json
+import os
 import re
 import unicodedata
 
@@ -13,6 +16,30 @@ BULLETS = {"•", "▪", "◦", "", "", "■", "□", "➢", "►"}
 MAX_HEADING_CHARS = 300
 MAX_HEADING_LINES = 3
 TERMINAL = tuple(".:;!?»)…")
+
+
+def main_root(root):
+    """Racine du dépôt principal, quand `root` est un worktree git (sinon `root` lui-même).
+
+    `archive/` (les PDF), `.venv/` et `dist/` sont ignorés par git : un worktree neuf ne les a pas.
+    """
+    import subprocess
+    try:
+        common = subprocess.run(["git", "rev-parse", "--git-common-dir"], cwd=root,
+                                capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return root
+    common = os.path.abspath(os.path.join(root, common))
+    return os.path.dirname(common) if os.path.basename(common) == ".git" else root
+
+
+def source_path(root, rel):
+    """Chemin d'un PDF de `archive/` : dans le dépôt, sinon dans le dépôt principal (worktree)."""
+    p = os.path.join(root, rel)
+    if os.path.exists(p):
+        return p
+    alt = os.path.join(main_root(root), rel)
+    return alt if os.path.exists(alt) else p
 
 
 def sha256(path):
@@ -739,21 +766,100 @@ def furniture(lines, kind):
 
 _TABLES = {}
 
+# Cache sur disque des tableaux repérés par PyMuPDF. `find_tables` fait l'essentiel du temps de
+# construction, et son résultat ne dépend que du PDF et de PyMuPDF : une règle du parseur, qui
+# travaille après lui, ne l'invalide pas. Clé : SHA-256 du PDF, version de PyMuPDF, version du
+# format du cache. Pour s'en passer : LPA38_SANS_CACHE=1.
+TABLES_CACHE_VERSION = 1
+# Le cache est partagé avec le dépôt principal quand on travaille dans un worktree.
+CACHE_DIR = os.environ.get("LPA38_CACHE") or os.path.join(
+    main_root(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "dist", "cache", "tables")
+_DISK = {}
+
+
+class CachedHeader:
+    def __init__(self, external, names):
+        self.external, self.names = external, names
+
+
+class CachedTable:
+    """Ce que le parseur lit d'un tableau PyMuPDF : cadre, cellules, texte, en-tête externe."""
+
+    def __init__(self, d):
+        self.bbox = tuple(d["bbox"])
+        self.cells = [tuple(c) if c else None for c in d["cells"]]
+        self.row_count, self.col_count = d["row_count"], d["col_count"]
+        self.header = CachedHeader(d["header_external"], d["header_names"])
+        self._rows = d["rows"]
+
+    def extract(self):
+        return [list(r) for r in self._rows]
+
+    @staticmethod
+    def dump(t):
+        return {"bbox": list(t.bbox), "cells": [list(c) if c else None for c in t.cells],
+                "row_count": t.row_count, "col_count": t.col_count,
+                "header_external": bool(t.header.external), "header_names": list(t.header.names),
+                "rows": t.extract()}
+
+
+def _disk(doc):
+    if os.environ.get("LPA38_SANS_CACHE"):
+        return None
+    name = doc.name
+    if name not in _DISK:
+        key = f"{sha256(name)[:20]}-pymupdf{pymupdf.VersionBind}-v{TABLES_CACHE_VERSION}.json"
+        path = os.path.join(CACHE_DIR, key)
+        data = {}
+        if os.path.exists(path):
+            try:
+                with open(path) as f:
+                    data = json.load(f)
+            except (OSError, ValueError):
+                data = {}
+        _DISK[name] = {"path": path, "pages": data, "dirty": False}
+    return _DISK[name]
+
+
+def flush_table_cache():
+    """Écrit sur disque les pages calculées depuis le dernier appel (appelé aussi à la sortie)."""
+    for entry in _DISK.values():
+        if entry["dirty"]:
+            os.makedirs(os.path.dirname(entry["path"]), exist_ok=True)
+            tmp = entry["path"] + f".{os.getpid()}.tmp"
+            with open(tmp, "w") as f:
+                json.dump(entry["pages"], f)
+            os.replace(tmp, entry["path"])
+            entry["dirty"] = False
+
+
+atexit.register(flush_table_cache)
+
 
 def page_tables(page):
     """Tableaux repérés par PyMuPDF sur une page, d'au moins deux rangées et deux colonnes.
 
-    Le calcul est coûteux : il est fait une fois par page et gardé en mémoire, avec
-    la page elle-même (les tableaux n'en gardent qu'une référence faible).
+    Le calcul est coûteux : il est gardé en mémoire et sur disque (voir CACHE_DIR).
     """
     key = (page.parent.name, page.number)
     if key not in _TABLES:
-        try:
-            tabs = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
-        except Exception:
-            tabs = []
-        _TABLES[key] = (page, tabs)
-    return _TABLES[key][1]
+        disk = _disk(page.parent)
+        pkey = str(page.number)
+        if disk is not None and pkey in disk["pages"]:
+            tabs = [CachedTable(d) for d in disk["pages"][pkey]]
+        else:
+            try:
+                raw = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
+                dumped = [CachedTable.dump(t) for t in raw]
+            except Exception:
+                dumped = []
+            # on relit toujours la forme sérialisée : avec ou sans cache, le parseur voit la même chose
+            tabs = [CachedTable(json.loads(json.dumps(d))) for d in dumped]
+            if disk is not None:
+                disk["pages"][pkey] = dumped
+                disk["dirty"] = True
+        _TABLES[key] = tabs
+    return _TABLES[key]
 
 
 def generic_page(page, lines, styles):
@@ -880,7 +986,8 @@ def merge_tables_across_pages(prev_items, items):
     - Un paragraphe d'unité en fin de page précédente va au tableau qui ouvre la page suivante.
     - Un tableau qui ouvre la page continue celui qui finit la page précédente s'il a le même
       nombre de colonnes et pas d'en-tête, ou le même en-tête répété (mêmes libellés de colonnes,
-      même si leur découpe en rangées diffère).
+      même si leur découpe en rangées diffère). Une rangée qui suit l'en-tête répété et finit une
+      cellule de la page précédente (`is_continuation_row`) est rendue aux lignes.
     Le bloc rattaché est marqué `_drop` (page précédente) ou retiré (page courante).
     """
     i = _first_body(items)
@@ -905,6 +1012,16 @@ def merge_tables_across_pages(prev_items, items):
         return items
     rows = list(ct["lignes"])
     same_head = bool(ct["en_tetes"]) and ct["colonnes"] == pt["colonnes"]
+    if ct["en_tetes"] and not same_head:
+        # En-tête répété suivi de la fin d'une cellule de la page précédente, prise à tort pour une
+        # rangée d'en-tête : on garde l'en-tête répété, la suite retourne aux lignes.
+        for k in range(1, len(ct["en_tetes"])):
+            if merge_header(ct["en_tetes"][:k], width(ct)) == pt["colonnes"] \
+                    and is_continuation_row(ct["en_tetes"][k]):
+                rows = ct["en_tetes"][k:] + rows
+                ct["en_tetes"] = ct["en_tetes"][:k]
+                same_head = True
+                break
     if ct["en_tetes"] and not same_head:
         # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un.
         if not is_continuation_row(ct["en_tetes"][0]):

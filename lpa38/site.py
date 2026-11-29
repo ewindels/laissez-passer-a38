@@ -8,6 +8,7 @@ import shutil
 
 import pymupdf
 
+from . import pdf
 from .markdown import apply_marks
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
@@ -140,7 +141,8 @@ def _block_html(b, tables, in_card, rec_by_champs, doc_id):
     if b.get("corrections"):
         items = []
         for c in b["corrections"]:
-            kind = "Coquille du PDF corrigée" if c.get("nature") == "coquille-source" else "Erreur d'extraction corrigée"
+            kind = {"coquille-source": "Coquille du PDF corrigée",
+                    "orthographe-source": "Faute de frappe du PDF corrigée"}.get(c.get("nature"), "Erreur d'extraction corrigée")
             items.append(f'<li>{kind} : le PDF imprime « {esc(c.get("avant"))} », '
                          f'on lit « {esc(c.get("apres"))} ». <span class="motif">{esc(c.get("motif") or "")}</span></li>')
         inner += f'<details class="corr"><summary>Corrigé à la main ({len(items)})</summary><ul>{"".join(items)}</ul></details>'
@@ -334,7 +336,7 @@ def build_site(entries, root):
         d = os.path.join(dist, "d", e["id"])
         shutil.rmtree(os.path.join(d, "pages"), ignore_errors=True)
         os.makedirs(os.path.join(d, "fichiers"), exist_ok=True)
-        src = os.path.join(root, e["fichier_local"])
+        src = pdf.source_path(root, e["fichier_local"])
         shutil.copyfile(src, os.path.join(d, "source.pdf"))
         for name in ("texte.md", "blocs.jsonl", "document.json", "enregistrements.jsonl"):
             if os.path.exists(os.path.join(out, name)):

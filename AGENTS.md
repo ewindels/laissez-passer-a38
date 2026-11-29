@@ -11,6 +11,8 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | `docs/format.md` | Le format commun : identifiants, blocs, tableaux, enregistrements, corrections, contrôles. |
 | `.claude/skills/nouveau-document/SKILL.md` | La procédure pour faire entrer un document, pas à pas. |
 | `.claude/skills/relire-extraction/SKILL.md` | La relecture d'une extraction par des agents légers. |
+| `.claude/agents/` | Les sous-agents : `finisseur` (fin de l'entrée d'un document), `relecteur-lot` (relecture d'un lot). |
+| `docs/parseur.md` | La carte du parseur : quelle fonction gère quoi. À lire avant de modifier `lpa38/`. |
 | `catalogue.json` | Les documents du corpus et leur provenance. |
 | `attentes/<doc-id>.json` | Ce que la sortie de chaque document doit contenir. |
 
@@ -20,9 +22,13 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 
 - **`corpus/` est généré.** On n'y modifie rien à la main : on passe par `corrections/` (surcouche) ou par le parseur (`lpa38/`).
 - **Règle du parseur ou correction ?** Un défaut qui reviendra dans d'autres documents devient une règle, avec une attente. Un accident propre à un document devient une correction. Voir `docs/format.md`, section 12.
-- **Toute modification du parseur** : reconstruire tous les documents (`.venv/bin/python -m lpa38 build`), vérifier que toutes les attentes passent, relire `git diff corpus/`.
-- **Une coquille de la source se corrige**, avec `--nature coquille-source`. La correction n'est jamais silencieuse. On ne corrige ni le fond, ni la langue du document.
+- **Toute modification du parseur** : reconstruire tous les documents (`.venv/bin/python -m lpa38 build`), vérifier que toutes les attentes passent, relire `.venv/bin/python -m lpa38 diff-corpus`.
+- **Une coquille de la source se corrige**, avec `--nature coquille-source`. La correction n'est jamais silencieuse.
+- **On ne corrige jamais le fond.** Une incohérence de la source (deux chiffres qui se contredisent) se signale et se reconnaît (`ecarts_reconnus`), elle ne se corrige pas.
+- **Une faute de frappe évidente de la source se corrige**, avec `--nature orthographe-source` : mot inexistant, une seule correction possible, sens inchangé. Jamais l'accord ni la grammaire, ni une citation juridique, un intitulé officiel, un nom propre, un sigle ou un code. Voir `docs/format.md`, section 12.
+- **Une faute apparente se signale toujours** : elle vient souvent de l'extraction (ligature, accent ou coupure perdus).
 - **Sources bloquées** : si un site bloque un téléchargement, ne le contourne pas (ni archive web, ni miroir, ni navigateur pour forcer). Demande à l'humain de déposer le fichier, avec le titre exact et l'URL de la page de publication officielle. Ne reconstruis jamais une URL de mémoire.
 - **Installer** : seulement dans `.venv/`, à partir de `requirements.txt`.
+- **Dans un worktree** (`.claude/worktrees/…`), `.venv/`, `archive/` et `dist/` n'existent pas : ils sont ignorés par git. Lance les commandes depuis la racine du worktree avec le Python du dépôt principal : `"$(dirname "$(git rev-parse --git-common-dir)")"/.venv/bin/python -m lpa38 …`. Les PDF et le cache des tableaux sont lus dans le dépôt principal. Ne crée pas de liens, n'installe rien. Un worktree part du dernier commit : ce qui n'est pas commité dans le dépôt principal n'y est pas.
 - **Un document par session. Pas de commit** : l'humain relit et commite.
 - **Écriture** : français courant, phrases courtes.

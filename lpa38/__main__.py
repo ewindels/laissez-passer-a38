@@ -1,18 +1,39 @@
 """Ligne de commande.
 
-    python -m lpa38 build [<doc-id>…]       construit les documents dans corpus/
+    python -m lpa38 build [<doc-id>…] [--details]
+                                            construit les documents dans corpus/, en parallèle ; sortie
+                                            courte (contrôles non « ok » seulement), sauf avec --details
     python -m lpa38 site [<doc-id>…]        génère le site HTML dans dist/site/
-    python -m lpa38 resume <doc-id>         structure d'un document construit : plan, tableaux, notes, contrôles
+    python -m lpa38 resume <doc-id> [--anomalies]
+                                            structure d'un document construit : plan, tableaux, notes, contrôles ;
+                                            avec --anomalies, seulement ce qui demande un examen
+    python -m lpa38 page <doc-id> <n> [--pdf] [--complet]
+                                            une page : couverture (caractères manquants ou en trop), blocs,
+                                            tableaux ; --pdf ajoute le texte brut du PDF
+    python -m lpa38 diff-corpus [<doc-id>…] [--max 40]
+                                            ce que la sortie a changé depuis le dernier commit, bloc par bloc
+                                            et cellule par cellule (à lire après une règle du parseur)
+    python -m lpa38 coquilles <doc-id> [--ecrire]
+                                            repère les coquilles de forme de la source (millier, zéro de tête,
+                                            virgule, n°, point) ; --ecrire les ajoute aux corrections
+    python -m lpa38 catalogue-ajouter <nouvel-id> --depuis <doc-id>
+                                            ajoute une entrée au catalogue sur le modèle d'une autre édition
+    python -m lpa38 attentes-proposer <doc-id> --depuis <doc-id> [--forcer]
+                                            brouillon d'attentes repris d'une autre édition, vérifié sur la sortie
     python -m lpa38 voir <doc-id> <cible> [<champ>]
                                             affiche un bloc (ou un enregistrement) et un de ses champs
     python -m lpa38 corriger <doc-id> <cible> <champ> <nouvelle valeur> --motif "…"
-                             [--chercher "passage"] [--nature extraction|coquille-source] [--auteur "…"]
+                             [--chercher "passage"] [--nature extraction|coquille-source|orthographe-source] [--auteur "…"]
                                             enregistre une correction à la main dans corrections/<doc-id>.jsonl ;
                                             avec --chercher, ne remplace que ce passage (qui doit être unique)
     python -m lpa38 revue-preparer <doc-id> [--pages 1-40,61] [--par-lot 4]
                                             découpe le Markdown en lots pour la relecture par un modèle
     python -m lpa38 revue-fusionner <doc-id>
                                             vérifie et rassemble les constats des lots dans revues/<doc-id>.jsonl
+    python -m lpa38 revue-constats <doc-id> [--tous]
+                                            chaque constat de la relecture, avec le passage du texte brut du PDF
+    python -m lpa38 revue-verdict <doc-id> <constat> confirme|infirme|incertain "explication" [--piste …]
+                                            enregistre ton verdict sur un constat (puis revue-fusionner)
     python -m lpa38 revue-pages <doc-id> <pages>
                                             produit les images des pages à revoir (dist/revue/<doc-id>/pages/)
 
@@ -60,39 +81,91 @@ def resolve(entry, cible, champ):
         sys.exit(f"cible introuvable : {cible}")
     if not champ:
         return is_block, target, None
-    toks = parse_path(champ)
-    return is_block, target, get_path(_root(target, toks), toks)
+    try:
+        toks = parse_path(champ)
+        return is_block, target, get_path(_root(target, toks), toks)
+    except (KeyError, IndexError, TypeError, ValueError) as e:
+        sys.exit(f"champ introuvable dans {cible} : {champ} ({e})")
 
 
-def cmd_build(ids, cat):
+def voisins(entry, cat):
+    """Numéros des fiches des éditions liées, tels qu'ils sont dans corpus/ (avant cette construction)."""
+    out = {}
+    for lien in entry.get("liens", []):
+        other = cat.get(lien["cible"])
+        if not other:
+            continue
+        rp = os.path.join(doc_dir(other), "enregistrements.jsonl")
+        if os.path.exists(rp):
+            with open(rp) as f:
+                out[other["id"]] = {json.loads(l).get("numero") for l in f if l.strip()} - {None}
+    return out
+
+
+def _build_one(args):
+    entry, nb = args
     from .build import build
-    for doc_id in ids:
-        t = time.time()
-        out, meta, blocks, records, warnings = build(cat[doc_id], ROOT)
-        print(f"{doc_id}: {len(blocks)} blocs, {len(records)} enregistrements, "
-              f"{len(warnings)} avertissements, {time.time() - t:.1f}s -> {os.path.relpath(out, ROOT)}")
-        for c in meta["verification"]["controles"]:
-            print(f"  [{c['resultat']}] {c['nom']} : {c['detail']}")
-        for w in warnings[:20]:
+    t = time.time()
+    out, meta, blocks, records, warnings = build(entry, ROOT, nb)
+    return {"id": entry["id"], "blocs": len(blocks), "enregistrements": len(records), "warnings": warnings,
+            "controles": meta["verification"]["controles"], "statut": meta["verification"]["statut"],
+            "duree": time.time() - t, "out": os.path.relpath(out, ROOT)}
+
+
+def cmd_build(ids, cat, details=False):
+    """Construit les documents, en parallèle (un processus par document).
+
+    Sortie courte par défaut : une ligne par document, puis les seuls contrôles qui ne sont pas
+    « ok » et les premiers avertissements. `--details` affiche tout.
+    """
+    t0 = time.time()
+    jobs = [(cat[i], voisins(cat[i], cat)) for i in ids]
+    if len(jobs) > 1:
+        import concurrent.futures
+        import multiprocessing
+        ctx = multiprocessing.get_context("fork")
+        with concurrent.futures.ProcessPoolExecutor(max_workers=min(len(jobs), os.cpu_count() or 1),
+                                                    mp_context=ctx) as ex:
+            results = list(ex.map(_build_one, jobs))
+    else:
+        results = [_build_one(j) for j in jobs]
+    for r in results:
+        print(f"{r['id']}: {r['statut']} · {r['blocs']} blocs, {r['enregistrements']} enregistrements, "
+              f"{len(r['warnings'])} avertissements, {r['duree']:.1f}s -> {r['out']}")
+        for c in r["controles"]:
+            if details or c["resultat"] not in ("ok", "non-lance"):
+                print(f"  [{c['resultat']}] {c['nom']} : {c['detail']}")
+        shown = r["warnings"] if details else r["warnings"][:5]
+        for w in shown:
             print("   ·", w)
+        if len(shown) < len(r["warnings"]):
+            print(f"   · … {len(r['warnings']) - len(shown)} de plus (--details)")
+    if len(results) > 1:
+        print(f"{len(results)} documents en {time.time() - t0:.1f}s")
 
 
-def cmd_resume(entry):
-    """Vue d'ensemble d'un document construit, pour repérer vite ce qui cloche."""
+def cmd_resume(entry, anomalies=False):
+    """Vue d'ensemble d'un document construit, pour repérer vite ce qui cloche.
+
+    Avec `anomalies`, n'affiche que ce qui demande un examen : contrôles non « ok », tableaux sans
+    en-tête ou sur plusieurs pages, entrées de sommaire sans cible, notes sans appel.
+    """
     import collections
     out = doc_dir(entry)
     meta = json.load(open(os.path.join(out, "document.json")))
     blocks, records = load_output(entry)
     print(f"{entry['id']} · {meta['provenance']['pages']} pages · statut {meta['verification']['statut']}")
     for c in meta["verification"]["controles"]:
-        print(f"  [{c['resultat']}] {c['nom']} : {c['detail']}")
+        if not anomalies or c["resultat"] not in ("ok", "non-lance"):
+            print(f"  [{c['resultat']}] {c['nom']} : {c['detail']}")
     if meta.get("a_completer"):
         print("  à compléter :", ", ".join(meta["a_completer"]))
     print("\nBlocs par type :", dict(collections.Counter(b["type"] for b in blocks).most_common()))
     print(f"Enregistrements : {len(records)}")
-    print("\nPlan (titres de niveau 1 à 3) :")
+    if not anomalies:
+        print("\nPlan (titres de niveau 1 à 3) :")
     for b in blocks:
-        if b["type"] == "titre" and b["niveau"] <= 3:
+        if not anomalies and b["type"] == "titre" and b["niveau"] <= 3:
             print(f"  {'  ' * (b['niveau'] - 1)}{b['texte'][:90]}  [{b['id']}]")
     tables = [b for b in blocks if b["type"] == "tableau"]
     print(f"\nTableaux : {len(tables)} (dont {sum(1 for b in tables if len(b['tableau']['pages']) > 1)} sur plusieurs pages,"
@@ -108,6 +181,8 @@ def cmd_resume(entry):
             flags.append(t["unite"])
         if t.get("groupes"):
             flags.append(f"{len(t['groupes'])} groupes")
+        if anomalies and not (len(t["pages"]) > 1 or not t["colonnes"]):
+            continue
         print(f"  {b['id']:9s} {len(t['lignes']):4d} lignes  {' | '.join(c[:18] for c in t['colonnes'][:5])}"
               + (f"   ({', '.join(flags)})" if flags else ""))
     som = [e for b in blocks if b["type"] == "sommaire" for e in b["entrees"]]
@@ -115,6 +190,13 @@ def cmd_resume(entry):
         bad = [e for e in som if e["cible"].startswith("page-")]
         print(f"\nSommaire : {len(som)} entrées, {len(bad)} sans titre retrouvé"
               + (" : " + "; ".join(e["texte"][:40] for e in bad[:8]) if bad else ""))
+    if anomalies:
+        orphans = [b["id"] for b in blocks if b["type"] == "note" and not b.get("appels")]
+        unlinked = [b["id"] for b in blocks for m in b.get("marques", []) if m["type"] == "exposant" and not m.get("note")]
+        if orphans:
+            print(f"Notes sans appel relié : {orphans[:15]}")
+        if unlinked:
+            print(f"Blocs avec un exposant non relié : {sorted(set(unlinked))[:15]}")
     notes = [b for b in blocks if b["type"] == "note"]
     calls = sum(1 for b in blocks for m in b.get("marques", []) if m["type"] == "exposant")
     linked = sum(1 for b in blocks for m in b.get("marques", []) if m.get("note"))
@@ -132,19 +214,43 @@ def main(argv):
     cat = catalogue()
     cmd, rest = argv[1], argv[2:]
     if cmd == "build":
-        cmd_build(rest or list(cat), cat)
+        details = "--details" in rest
+        ids = [r for r in rest if not r.startswith("--")]
+        cmd_build(ids or list(cat), cat, details)
     elif cmd == "site":
         from .site import build_site
         build_site([cat[i] for i in (rest or list(cat))], ROOT)
     elif cmd == "resume":
-        return cmd_resume(cat[rest[0]])
+        return cmd_resume(cat[rest[0]], "--anomalies" in rest)
+    elif cmd == "page":
+        from . import outils
+        entry = cat[rest[0]]
+        return outils.page(entry, ROOT, doc_dir(entry), int(rest[1]), "--pdf" in rest, "--complet" in rest)
+    elif cmd == "diff-corpus":
+        from . import outils
+        limit = int(rest[rest.index("--max") + 1]) if "--max" in rest else 40
+        ids = [r for i, r in enumerate(rest) if not r.startswith("--") and (i == 0 or rest[i - 1] != "--max")]
+        return outils.diff_corpus([cat[i] for i in (ids or list(cat))], ROOT, doc_dir, limit)
+    elif cmd == "catalogue-ajouter":
+        from . import outils
+        if "--depuis" not in rest:
+            sys.exit("usage : catalogue-ajouter <nouvel-id> --depuis <doc-id>")
+        return outils.catalogue_ajouter(ROOT, rest[0], rest[rest.index("--depuis") + 1])
+    elif cmd == "attentes-proposer":
+        from . import outils
+        if "--depuis" not in rest:
+            sys.exit("usage : attentes-proposer <doc-id> --depuis <doc-id>")
+        entry = cat[rest[0]]
+        blocks, records = load_output(entry)
+        return outils.attentes_proposer(ROOT, entry, rest[rest.index("--depuis") + 1], blocks, records,
+                                        "--forcer" in rest)
     elif cmd == "voir":
         doc_id, cible = rest[0], rest[1]
         champ = rest[2] if len(rest) > 2 else None
         _, target, value = resolve(cat[doc_id], cible, champ)
         print(json.dumps(value if champ else target, ensure_ascii=False, indent=1))
     elif cmd == "corriger":
-        from .corrections import append
+        from .corrections import NATURES, append
         p = argparse.ArgumentParser(prog="lpa38 corriger")
         p.add_argument("doc_id")
         p.add_argument("cible")
@@ -153,7 +259,7 @@ def main(argv):
         p.add_argument("--motif", required=True)
         p.add_argument("--auteur", default=None)
         p.add_argument("--chercher", default=None)
-        p.add_argument("--nature", default="extraction", choices=["extraction", "coquille-source"])
+        p.add_argument("--nature", default="extraction", choices=list(NATURES))
         a = p.parse_args(rest)
         is_block, _, avant = resolve(cat[a.doc_id], a.cible, a.champ)
         key = "bloc" if is_block else "enregistrement"
@@ -180,7 +286,12 @@ def main(argv):
         print(f"  avant : {json.dumps(avant, ensure_ascii=False)}")
         print(f"  après : {json.dumps(apres, ensure_ascii=False)}")
         print("Reconstruisez le document pour l'appliquer : python -m lpa38 build " + a.doc_id)
-    elif cmd in ("revue-preparer", "revue-fusionner", "revue-pages"):
+    elif cmd == "coquilles":
+        from . import coquilles
+        entry = cat[rest[0]]
+        blocks, records = load_output(entry)
+        return coquilles.main(entry, ROOT, blocks, records, voisins(entry, cat), "--ecrire" in rest)
+    elif cmd in ("revue-preparer", "revue-fusionner", "revue-pages", "revue-constats", "revue-verdict"):
         from . import revue
         return revue.main(cmd, rest, cat, ROOT)
     else:
