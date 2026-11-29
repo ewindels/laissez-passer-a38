@@ -82,7 +82,7 @@
       "pourquoi": "Pages 40-42 : la suite de l'en-tête sur 4 lignes (« fiscales ») n'est pas un paragraphe isolé."
     },
     {
-      "bloc": "p025-t2",
+      "bloc": "p025-t1",
       "champ": "pages",
       "egal": [
         25,
@@ -91,19 +91,19 @@
       "pourquoi": "Tableau des 15 dépenses les plus coûteuses recollé sur deux pages, grâce à l'en-tête courant reconnu."
     },
     {
-      "bloc": "p025-t2",
+      "bloc": "p025-t1",
       "champ": "lignes",
       "longueur": 16,
       "pourquoi": "15 dépenses et la ligne Total."
     },
     {
-      "bloc": "p025-t2",
+      "bloc": "p025-t1",
       "champ": "lignes[15][3]",
       "egal": "40 021",
       "pourquoi": "La ligne Total « 40 021 » est lue, et la somme des lignes retombe dessus."
     },
     {
-      "bloc": "p025-t1",
+      "bloc": "p016-t2",
       "champ": "colonnes",
       "egal": [
         "Impôt",
@@ -242,13 +242,39 @@
       "champ": "references[0].article",
       "egal": "31-I-1°o",
       "pourquoi": "Citation juridique gardée telle qu’imprimée (format, section 12)."
+    },
+    {
+      "bloc": "p016-t2",
+      "champ": "pages",
+      "egal": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "pourquoi": "Bilan des mesures recollé sur dix pages malgré la légende réimprimée sur chaque page (repeated_caption)."
+    },
+    {
+      "bloc": "p036-t1",
+      "champ": "pages",
+      "egal": [
+        36,
+        37
+      ],
+      "pourquoi": "Tableau des suppressions proposées recollé : la légende est réimprimée en haut de la page 37."
     }
   ],
   "ecarts_reconnus": [
     {
       "controle": "coherence-chiffrages",
       "numero": "130201",
-      "tableau": "p025-t2",
+      "tableau": "p025-t1",
       "pourquoi": "Incohérence de la source, extraite fidèlement : le tableau des dépenses les plus coûteuses imprime 1 650 pour 2024 (la réalisation 2022 de la fiche), la fiche imprime « nc » pour 2023 et 2024."
     }
   ]

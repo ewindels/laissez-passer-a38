@@ -193,6 +193,13 @@
       "champ": "references[0].entite",
       "egal": "cgi:31-I-1°-o",
       "pourquoi": "Même article que « 31-I-1°-o » des lignes voisines : entité normalisée, citation gardée."
+    },
+    {
+      "trouver": "la mesure peut être assimilée",
+      "type": "liste",
+      "champ": "type",
+      "egal": "liste",
+      "pourquoi": "Élément de liste à tiret « – la mesure peut être assimilée au barème… » : une liste, pas un paragraphe (is_dash_item)."
     }
   ],
   "ecarts_reconnus": [

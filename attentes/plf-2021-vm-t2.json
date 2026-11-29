@@ -4,13 +4,13 @@
     {
       "controle": "coherence-chiffrages",
       "numero": "070101",
-      "tableau": "p019-t2",
+      "tableau": "p019-t1",
       "pourquoi": "Incohérence de la source, extraite fidèlement : le tableau « Dépenses fiscales les plus coûteuses » (p. 19-20) imprime 1 944 pour 2021, la fiche (p. 211) imprime 1 838 en 2019, 1 944 en 2020 et « nc » en 2021. La note du tableau retient le dernier coût connu."
     },
     {
       "controle": "coherence-chiffrages",
       "numero": "130201",
-      "tableau": "p019-t2",
+      "tableau": "p019-t1",
       "pourquoi": "Incohérence de la source, extraite fidèlement : le tableau imprime 1 650 pour 2021, la fiche (p. 84) imprime 1 650 en 2019 et « nc » en 2020 et 2021. La note du tableau retient le dernier coût connu."
     }
   ],
@@ -192,7 +192,7 @@
       "pourquoi": "L'en-tête est une seule cellule dans le PDF ; le groupe pleine largeur n'y reste pas collé."
     },
     {
-      "bloc": "p016-t1",
+      "bloc": "p014-t1",
       "champ": "lignes[1=040101][0]",
       "egal": "CVAE",
       "pourquoi": "La dernière rangée de la page 16, sous le groupe « Augmentations votées », était perdue hors du tableau."
@@ -211,6 +211,33 @@
         "150704"
       ],
       "pourquoi": "La dernière référence BOFIP et l'en-tête « Lois » étaient fondus dans une seule rangée."
+    },
+    {
+      "bloc": "p014-t1",
+      "champ": "pages",
+      "egal": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "pourquoi": "Bilan des mesures recollé sur six pages : la légende « Augmentation (+) ou diminution (-)… » réimprimée au-dessus du tableau sur chaque page ne l’empêche plus d’ouvrir la page (repeated_caption)."
+    },
+    {
+      "trouver": "des mécanismes de décote, intr",
+      "type": "liste",
+      "champ": "type",
+      "egal": "liste",
+      "pourquoi": "Élément de liste à tiret « – des mécanismes de décote… » : une liste, pas un paragraphe (is_dash_item)."
+    },
+    {
+      "trouver": "des mécanismes de décote, intr",
+      "type": "liste",
+      "champ": "puce",
+      "egal": "–",
+      "pourquoi": "Le tiret imprimé est gardé comme puce, hors du texte."
     }
   ]
 }

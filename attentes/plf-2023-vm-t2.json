@@ -225,31 +225,31 @@
       "pourquoi": "Titre long sur deux lignes recollé en un seul titre."
     },
     {
-      "bloc": "p022-t1",
+      "bloc": "p016-t2",
       "champ": "lignes",
-      "longueur": 12,
-      "pourquoi": "Tableau coupé par une rangée de groupe : le bas de la grille est repris."
+      "longueur": 108,
+      "pourquoi": "Bilan des mesures recollé sur les pages 16 à 22 malgré la légende réimprimée sur chaque page : 108 rangées, la somme des sept morceaux de page. Le morceau de la page 22, coupé par une rangée de groupe, garde le bas de sa grille."
     },
     {
-      "bloc": "p022-t1",
+      "bloc": "p016-t2",
       "champ": "lignes[0=Augmentations proposées en PLF 2023][0]",
       "egal": "Augmentations proposées en PLF 2023",
       "pourquoi": "Rangée de groupe pleine largeur conservée."
     },
     {
-      "bloc": "p022-t1",
+      "bloc": "p016-t2",
       "champ": "lignes[1=430101][0]",
       "egal": "RAS",
       "pourquoi": "Rangée sous le groupe, reprise par grid_rows."
     },
     {
-      "bloc": "p022-t1",
+      "bloc": "p016-t2",
       "champ": "lignes[0=SOLDE**][4]",
       "egal": "+884",
       "pourquoi": "Rangée SOLDE** lue avec +428 et +884."
     },
     {
-      "bloc": "p018-t1",
+      "bloc": "p016-t2",
       "champ": "lignes[1=320147][0]",
       "egal": "IS",
       "pourquoi": "Dernière rangée de la page reprise (sans filet dessous)."

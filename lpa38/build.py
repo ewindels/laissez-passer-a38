@@ -28,6 +28,7 @@ def block_text(b):
         repeated = [r for rep in t.get("repetes", []) for r in rep.get("en_tetes", [])]
         parts = [t.get("titre") or "", t.get("unite_brut") or ""] + t.get("notes", []) \
             + [rep["unite_brut"] for rep in t.get("repetes", []) if rep.get("unite_brut")] \
+            + [rep["legende"] for rep in t.get("repetes", []) if rep.get("legende")] \
             + [c for r in t["en_tetes"] + t["lignes"] + repeated for c in r]
         return " ".join(parts)
     if b["type"] == "champs":

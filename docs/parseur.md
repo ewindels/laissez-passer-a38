@@ -24,6 +24,7 @@
 | Un titre rendu comme paragraphe, ou l'inverse | `_block_items`, `HeadingStyles.is_heading_line` | `pdf.py` |
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `pdf.py` |
 | Une puce ou une note mal reconnue ; plusieurs notes « [n] » dans un seul bloc | `_block_items`, `BULLETS` | `pdf.py` |
+| Tiret de liste « – … » ou « - … » resté en paragraphe | `is_dash_item`, `DASH_ITEM` | `pdf.py` |
 | Un paragraphe coupé en deux sur une page | `merge_within_page`, `continues` | `pdf.py` |
 | Un titre long coupé en deux titres (fin renvoyée à la ligne avec un retrait) | `merge_within_page`, `continues_heading` | `pdf.py` |
 | Un paragraphe coupé par un changement de page | `merge_across_pages`, `continues` | `pdf.py` |
@@ -40,6 +41,8 @@
 | Deux tableaux superposés, de mêmes colonnes, lus comme un seul (filets verticaux interrompus) | `split_at_rule_break` | `pdf.py` |
 | Unité « (en millions d'euros) » perdue | `attach_units`, `set_unit`, `merge_tables_across_pages` | `pdf.py` |
 | Tableau sur plusieurs pages non recollé, ou recollé à tort | `merge_tables_across_pages`, `is_continuation_row` | `pdf.py` |
+| Tableau non recollé parce que sa légende est réimprimée au-dessus, sur chaque page | `repeated_caption`, `merge_tables_across_pages` | `pdf.py` |
+| Rangée coupée en deux en haut de page : son début (une seule cellule) pris pour l'en-tête ou recollé à la page précédente | `starts_split_row`, `merge_tables_across_pages` | `pdf.py` |
 | En-tête courant sur plusieurs lignes resté dans le corps | `mark_running_header`, `zone` | `pdf.py` |
 | Numéros de page imprimés décalés | `page_offset` | `pdf.py` |
 | Champ de fiche mal lu, libellé séparé de sa valeur | `_parse_card`, `_rows` | `vm_t2.py` |

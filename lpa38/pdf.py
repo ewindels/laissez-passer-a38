@@ -13,6 +13,8 @@ import pymupdf
 HEADER_MARGIN = 55.0  # points depuis le haut : en-tête de page
 FOOTER_MARGIN = 40.0  # points depuis le bas : pied de page
 BULLETS = {"•", "▪", "◦", "", "", "■", "□", "➢", "►"}
+# Tiret de liste : un tiret suivi d'une espace en début de ligne (« – la mesure… »). Jamais « -0,6 ».
+DASH_ITEM = re.compile(r"^[–-]\s+\S")
 MAX_HEADING_CHARS = 300
 MAX_HEADING_LINES = 3
 TERMINAL = tuple(".:;!?»)…")
@@ -298,6 +300,20 @@ def clean_cell(c):
     return re.sub(r"\s+", " ", c.replace("\n", " ")).strip()
 
 
+def is_dash_item(txt, cur):
+    """Vrai si la ligne `txt` ouvre un élément de liste à tiret.
+
+    Elle commence par un tiret et une espace, et ne continue pas une phrase : c'est la première ligne
+    du bloc, ou la ligne d'avant finit par « : », « ; » ou « . ». Sinon « … de 2018\\n– 2020 » serait
+    pris pour une puce.
+    """
+    if not DASH_ITEM.match(txt):
+        return False
+    if cur is None or not cur["_lines"]:
+        return True
+    return cur["_lines"][-1]["text"].rstrip().endswith((":", ";", "."))
+
+
 def _text_block(kind, lines, **extra):
     texte, marks = join_rich(lines, with_marks=kind != "titre")
     b = {"type": kind, "texte": texte, "bbox": union([l["bbox"] for l in lines]), **extra}
@@ -411,7 +427,7 @@ def _block_items(lines, styles, page_height):
             pending_bullet = ln
             continue
         lead = txt[:1]
-        if pending_bullet is not None or (lead in BULLETS and len(txt) > 1):
+        if pending_bullet is not None or (lead in BULLETS and len(txt) > 1) or is_dash_item(txt, cur):
             if pending_bullet is None:
                 # retire la puce du premier span qui la porte
                 ln = dict(ln, spans=[dict(s) for s in ln["spans"]])
@@ -1254,16 +1270,22 @@ def merge_tables_across_pages(prev_items, items):
       nombre de colonnes et pas d'en-tête, ou le même en-tête répété (mêmes libellés de colonnes,
       même si leur découpe en rangées diffère). Une rangée qui suit l'en-tête répété et finit une
       cellule de la page précédente (`is_continuation_row`) est rendue aux lignes.
+    - Une légende réimprimée au-dessus du tableau qui ouvre la page (`repeated_caption`) ne
+      l'empêche pas d'ouvrir la page : elle sort du corps et va dans `repetes`.
     Le bloc rattaché est marqué `_drop` (page précédente) ou retiré (page courante).
     """
     i = _first_body(items)
     if i is None:
         return items
-    cur = items[i]
-    if cur["type"] != "tableau":
-        return items
     prev = _last_body(prev_items)
     if prev is None:
+        return items
+    caption = None
+    if items[i]["type"] == "paragraphe" and i + 1 < len(items) and items[i + 1]["type"] == "tableau" \
+            and repeated_caption(prev_items, prev, items[i]):
+        caption, i = items[i], i + 1
+    cur = items[i]
+    if cur["type"] != "tableau":
         return items
     if prev["type"] == "paragraphe" and is_unit(prev["texte"]) and not cur["tableau"]["unite_brut"]:
         set_unit(cur, prev)
@@ -1293,8 +1315,16 @@ def merge_tables_across_pages(prev_items, items):
         if not is_continuation_row(ct["en_tetes"][0]):
             return items
         rows = ct["en_tetes"] + rows
+    # La première rangée peut être le haut de la rangée suivante, coupée en deux : une seule cellule,
+    # qui commence par une majuscule, et que la rangée suivante continue par une minuscule.
+    if len(rows) > 1 and is_continuation_row(rows[0]) and len(rows[0]) > 1 and starts_split_row(rows[0], rows[1]):
+        k = next(n for n, c in enumerate(rows[0]) if c)
+        rows[1] = list(rows[1])
+        rows[1][k] = join_lines([rows[0][k], rows[1][k]])
+        pt["rangees_recollees"] = pt.get("rangees_recollees", 0) + 1
+        rows = rows[1:]
     # La première rangée peut finir une cellule de la dernière rangée de la page précédente.
-    if rows and is_continuation_row(rows[0]) and pt["lignes"]:
+    elif rows and is_continuation_row(rows[0]) and pt["lignes"]:
         last = pt["lignes"][-1]
         for k, c in enumerate(rows[0]):
             if c and k < len(last):
@@ -1309,6 +1339,8 @@ def merge_tables_across_pages(prev_items, items):
     set_groups(pt)
     # Ce qui est réimprimé en haut de page (en-tête, unité) sort du tableau, mais reste noté avec sa page.
     rep = {}
+    if caption is not None:
+        rep["legende"] = caption["texte"]
     if same_head:
         rep["en_tetes"] = ct["en_tetes"]
     if ct.get("unite_brut"):
@@ -1318,7 +1350,36 @@ def merge_tables_across_pages(prev_items, items):
     if rep:
         pt.setdefault("repetes", []).append({"page": cur["page"], **rep})
     prev.setdefault("suite", []).append({"page": cur["page"], "bbox": cur["bbox"], "ligne": first_new_row})
-    return items[:i] + items[i + 1:]
+    start = i - 1 if caption is not None else i
+    return items[:start] + items[i + 1:]
+
+
+def starts_split_row(top, nxt):
+    """Vrai si `top` (une seule cellule remplie) est le début de la rangée `nxt` : la cellule de `top`
+    commence par une majuscule et celle de `nxt`, dans la même colonne, par une minuscule."""
+    k = next((n for n, c in enumerate(top) if c), None)
+    if k is None or k >= len(nxt) or not nxt[k]:
+        return False
+    return top[k][:1].isupper() and nxt[k][:1].islower() and sum(1 for c in nxt if c) > 1
+
+
+def _norm_text(s):
+    return " ".join((s or "").replace("\xa0", " ").replace(" ", " ").split())
+
+
+def repeated_caption(prev_items, prev, para):
+    """Vrai si `para` réimprime la légende du tableau `prev` : le paragraphe qui précède `prev` sur sa page.
+
+    Exemple (PLF 2021 à 2024, bilan des mesures) : « Augmentation (+) ou diminution (-) des recettes
+    fiscales de l'État en conséquence de la mesure (en M€) » au-dessus du tableau, sur chaque page.
+    """
+    if prev["type"] != "tableau":
+        return False
+    k = next((n for n, b in enumerate(prev_items) if b is prev), None)
+    before = next((b for b in reversed(prev_items[:k] if k is not None else [])
+                   if b["type"] not in ("entete-page", "pied-page")), None)
+    return before is not None and before["type"] == "paragraphe" \
+        and _norm_text(before["texte"]) == _norm_text(para["texte"])
 
 
 def merge_across_pages(prev_items, items):

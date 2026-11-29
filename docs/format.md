@@ -165,6 +165,7 @@ Une ligne par bloc, dans l'ordre de lecture :
 ```
 
 - `type` : `titre`, `paragraphe`, `liste`, `tableau`, `champs`, `sommaire`, `note`, `legende`, `entete-page`, `pied-page`.
+- Un bloc `liste` est un élément de liste. Sa `puce` est le signe imprimé (« • », « ▪ », « – », « - »…), retiré de `texte`. Un tiret n'est une puce que s'il est suivi d'une espace et ouvre une ligne qui ne continue pas une phrase (« -0,6 Md€ » reste du texte).
 - `bbox` : position en points PDF `[x0, y0, x1, y1]`, origine en haut à gauche. C'est elle qui permet de surligner le passage sur la page.
 - Les en-têtes et pieds de page répétés sont gardés avec leur type, pour pouvoir les masquer dans les vues.
 
@@ -313,7 +314,7 @@ Un tableau devient un tableau GFM. La légende (titre, unité, pages) passe en i
 
 ### Ce qui est réimprimé en haut de page
 
-Quand un tableau continue sur une autre page, le PDF réimprime souvent son en-tête et son unité. On les retire des lignes, mais on les garde, page par page, dans `repetes` : rien de ce qui est imprimé ne disparaît sans trace.
+Quand un tableau continue sur une autre page, le PDF réimprime souvent son en-tête et son unité, parfois aussi la légende qui le précède (« Augmentation (+) ou diminution (-) des recettes fiscales… (en M€) »). On les retire des lignes et du corps de la page, mais on les garde, page par page, dans `repetes` (`en_tetes`, `unite_brut`, `legende`) : rien de ce qui est imprimé ne disparaît sans trace. Une légende ne compte comme réimprimée que si elle reprend mot pour mot le paragraphe qui précède le tableau sur sa première page.
 
 ```json
 "repetes": [{"page": 215, "en_tetes": [["Numéro", "Dépense fiscale", "Chiffrage 2026"]], "unite_brut": "(en millions d'euros)"}]
