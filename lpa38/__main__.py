@@ -37,6 +37,12 @@
                                             enregistre une correction à la main dans corrections/<doc-id>.jsonl ;
                                             avec --chercher, ne remplace que ce passage (qui doit être unique) ;
                                             l'auteur par défaut est $LPA38_AUTEUR, sinon « agent »
+    python -m lpa38 signaler <doc-id> '<json>' […] | --lot fichier.jsonl | --retirer 3,4
+                                            enregistre ce qu'aucun autre outil ne garde (incohérence de la
+                                            source hors contrôle, particularité, limite du format, défaut non
+                                            réglé) dans signalements/<doc-id>.jsonl, cible vérifiée
+    python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]
+                                            tous les signalements du corpus, par nature et par étiquette
     python -m lpa38 revue-preparer <doc-id> [--pages 1-40,61] [--par-lot 4]
                                             découpe le Markdown en lots pour la relecture par un modèle
     python -m lpa38 revue-fusionner <doc-id>
@@ -388,6 +394,24 @@ def main(argv):
         print(json.dumps(value if champ else target, ensure_ascii=False, indent=1))
     elif cmd == "corriger":
         return cmd_corriger(rest, cat)
+    elif cmd == "signaler":
+        from . import signalements
+        entry = cat[rest[0]]
+        if "--retirer" in rest:
+            from .outils import _ranges
+            return signalements.remove(ROOT, entry, set(_ranges(rest[rest.index("--retirer") + 1])))
+        blocks, records = load_output(entry)
+        if "--lot" in rest:
+            specs = [json.loads(l) for l in open(rest[rest.index("--lot") + 1]) if l.strip()]
+        else:
+            specs = [json.loads(x) for x in rest[1:]]
+        return signalements.add(ROOT, entry, specs, blocks, records)
+    elif cmd == "signalements":
+        from . import signalements
+        opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
+        skip = {opt("--nature"), opt("--etiquette")}
+        ids = [r for r in rest if not r.startswith("--") and r not in skip]
+        return signalements.listing(ROOT, [cat[i] for i in (ids or list(cat))], opt("--nature"), opt("--etiquette"))
     elif cmd == "coquilles":
         from . import coquilles
         entry = cat[rest[0]]

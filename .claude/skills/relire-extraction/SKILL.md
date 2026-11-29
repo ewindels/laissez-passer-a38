@@ -59,13 +59,15 @@ Verdicts : `confirme`, `infirme`, `incertain`. Pistes : `regle-parseur`, `correc
 - `coquille-source` : `confirme` veut dire que le PDF imprime bien la coquille. On la corrigera pour la lecture.
 - Une forme imprimée de la même façon à deux endroits, ou une citation juridique de forme inhabituelle : `confirme`, sans piste de correction (`docs/format.md`, section 12).
 - `faute-apparente` : regarde d'abord le texte brut. Si le PDF imprime le mot correct, c'est l'extraction (`regle-parseur` ou `correction-a-la-main`). S'il imprime la faute et qu'elle est évidente (`docs/format.md`, section 12), la piste est `orthographe-source`. Sinon, `infirme` : on ne touche pas à la langue.
-- `incoherence` : si le PDF imprime bien les deux valeurs qui se contredisent, la piste est `incoherence-source`. Elle ne se corrige pas, elle se reconnaît (`ecarts_reconnus`). Sinon, c'est l'extraction.
+- `incoherence` : si le PDF imprime bien les deux valeurs qui se contredisent, la piste est `incoherence-source`. Elle ne se corrige pas. Elle se reconnaît dans `ecarts_reconnus` si un contrôle l'a levée, sinon elle devient un signalement (`lpa38 signaler`, `docs/format.md`, section 12). Sinon, c'est l'extraction.
+- Un défaut d'extraction **déjà vu** (dans une autre édition, ou dans un signalement `defaut-extraction`) se confirme comme les autres, avec sa piste `regle-parseur` : il est à régler, pas à reconduire. Dis dans quels autres documents il est aussi.
 
 ## Étape 5 : rendre compte
 
 Présente :
 - le nombre de pages relues, de constats, et leur répartition par verdict ;
 - **les constats confirmés**, regroupés par piste (`regle-parseur` d'abord), avec bloc, extrait et ce qu'il faudrait faire ;
+- ce qui est à signaler (`incoherence-source` sans contrôle, particularité de la source, limite du format, défaut qu'on ne règle pas tout de suite), avec la `nature` et l'`etiquette` proposées : rien ne doit rester seulement dans ton rapport ;
 - la part de constats infirmés : c'est le taux de fausses alertes. S'il dépasse la moitié, dis-le, et propose d'ajouter des exemples tirés des faux positifs à la liste « À ne pas signaler » de `.claude/agents/relecteur-lot.md`.
 
 Ne corrige rien sans l'accord du skill appelant ou de l'humain. Pour une correction : `python -m lpa38 corriger <doc-id> <bloc> <champ> <valeur> --motif "…"` (ou `--chercher "passage" --remplacer "…"` pour un passage d'un long texte, `--lot fichier.jsonl` pour plusieurs ; `--nature coquille-source` pour une coquille du PDF, `--nature orthographe-source` pour une faute de frappe évidente). Pour une règle du parseur, ajoute aussi une attente (`lpa38 attentes-ajouter`), pour que le cas reste réglé.

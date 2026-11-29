@@ -15,6 +15,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | `docs/parseur.md` | La carte du parseur : quelle fonction gère quoi. À lire avant de modifier `lpa38/`. |
 | `catalogue.json` | Les documents du corpus et leur provenance. |
 | `attentes/<doc-id>.json` | Ce que la sortie de chaque document doit contenir. |
+| `signalements/<doc-id>.jsonl` | Ce qu'on a vu et qu'aucun autre fichier ne garde : défaut non réglé, incohérence hors contrôle, particularité de la source, limite du format. `lpa38 signalements` les regroupe pour tout le corpus. |
 
 > **Démarrage économe :** pour traiter un document, lis d'abord **uniquement** `.claude/skills/nouveau-document/SKILL.md`. Il dit quand lire quoi.
 
@@ -27,8 +28,10 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 - **On ne corrige jamais le fond.** Une incohérence de la source (deux chiffres qui se contredisent) se signale et se reconnaît (`ecarts_reconnus`), elle ne se corrige pas.
 - **Une faute de frappe évidente de la source se corrige**, avec `--nature orthographe-source` : mot inexistant, une seule correction possible, sens inchangé. Jamais l'accord ni la grammaire, ni une citation juridique, un intitulé officiel, un nom propre, un sigle ou un code. Voir `docs/format.md`, section 12.
 - **Une faute apparente se signale toujours** : elle vient souvent de l'extraction (ligature, accent ou coupure perdus).
+- **Un défaut déjà vu se règle.** « Même défaut que l'édition précédente » n'est pas une raison de le laisser : c'est une règle à écrire, vérifiée sur tous les documents. On peut changer la sortie des documents déjà entrés pour l'améliorer, en mettant à jour leurs attentes, corrections et signalements. Voir `docs/format.md`, section 12.
+- **Rien ne reste seulement dans un rapport.** Un défaut non réglé, une incohérence qu'aucun contrôle ne voit, une particularité de la source, une limite du format : tout va dans `signalements/<doc-id>.jsonl` (`lpa38 signaler`), dans chaque document touché.
 - **Sources bloquées** : si un site bloque un téléchargement, ne le contourne pas (ni archive web, ni miroir, ni navigateur pour forcer). Demande à l'humain de déposer le fichier, avec le titre exact et l'URL de la page de publication officielle. Ne reconstruis jamais une URL de mémoire.
 - **Installer** : seulement dans `.venv/`, à partir de `requirements.txt`.
 - **Dans un worktree** (`.claude/worktrees/…`), `.venv/`, `archive/` et `dist/` n'existent pas : ils sont ignorés par git. Lance les commandes depuis la racine du worktree avec le Python du dépôt principal : `"$(dirname "$(git rev-parse --git-common-dir)")"/.venv/bin/python -m lpa38 …`. Les PDF et le cache des tableaux sont lus dans le dépôt principal. Ne crée pas de liens, n'installe rien. Un worktree part du dernier commit : ce qui n'est pas commité dans le dépôt principal n'y est pas.
-- **Un document par session. Pas de commit** : l'humain relit et commite.
+- **Un document par session. Pas de commit** : l'humain relit et commite. Régler dans les autres documents un défaut trouvé dans celui-ci reste dans le cadre de la session.
 - **Écriture** : français courant, phrases courtes.

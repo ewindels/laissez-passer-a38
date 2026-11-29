@@ -5,7 +5,7 @@ description: Faire entrer un nouveau document public (PDF) dans le corpus Laisse
 
 # Faire entrer un document dans le corpus
 
-**Un document par session.** Tu touches à son entrée dans `catalogue.json`, à `corrections/<doc-id>.jsonl`, `attentes/<doc-id>.json`, `revues/<doc-id>.jsonl` et à sa sortie dans `corpus/`. **Pas de commit** : l'humain relit et commite.
+**Un document par session.** Tu touches à son entrée dans `catalogue.json`, à `corrections/<doc-id>.jsonl`, `attentes/<doc-id>.json`, `revues/<doc-id>.jsonl`, `signalements/<doc-id>.jsonl` et à sa sortie dans `corpus/`. Une exception, voulue : **un défaut trouvé ici qui existait déjà ailleurs se règle partout.** Les agents changent alors aussi la sortie et les fichiers des autres documents. **Pas de commit** : l'humain relit et commite.
 
 **Tu orchestres, tu ne fais pas le gros du travail.** Ton contexte porte toutes les consignes de l'application (outils, connecteurs, skills) : chaque tour le relit en entier. Le travail long se fait donc dans deux agents au contexte léger, qui lisent leurs consignes eux-mêmes :
 
@@ -51,7 +51,9 @@ Lance **un** agent, outil Agent, `subagent_type: "metteur-au-point"`, au premier
 
 > Document : `<doc-id>`. Édition voisine : `<doc-id>` (ou aucune). Ce que je sais déjà : … (rien, en général).
 
-Il construit le document, lit les contrôles, écrit les règles du parseur, fait relire un échantillon par des agents Haiku et tranche les constats. Il écrit un **relais** pour le finisseur dans `dist/revue/<doc-id>/relais.md` : les règles ajoutées et l'attente de chacune, les constats confirmés à transformer en corrections, les défauts connus non réglés, l'effet sur les autres documents. Son dernier message en donne le résumé en quelques lignes.
+Il construit le document, lit les contrôles, écrit les règles du parseur, fait relire un échantillon par des agents Haiku et tranche les constats. Il règle aussi les défauts déjà connus (signalements `defaut-extraction`, défauts des éditions voisines) au lieu de les reconduire. Il écrit un **relais** pour le finisseur dans `dist/revue/<doc-id>/relais.md` : les règles ajoutées et l'attente de chacune, les constats confirmés à transformer en corrections, ce qui est à signaler, l'effet sur les autres documents. Son dernier message en donne le résumé en quelques lignes.
+
+Si le résumé laisse un défaut « comme dans l'édition précédente » sans raison solide, renvoie-le avec SendMessage : il doit le régler, ou dire pourquoi c'est hors de portée.
 
 S'il s'arrête sur une question qui revient à l'humain (une source, un choix de format), pose-la, puis reprends-le avec SendMessage : il garde son contexte.
 
@@ -72,7 +74,8 @@ Reconstruis une dernière fois (`.venv/bin/python -m lpa38 build`) et vérifie q
 - les règles du parseur ajoutées, et leur effet sur les autres documents ;
 - les corrections, par nature ;
 - la relecture : pages relues, constats, confirmés, faux positifs ;
-- ce que la méthode ou le format ne permettent pas d'exprimer, s'il y a lieu ;
+- les signalements ajoutés et retirés, par nature (`.venv/bin/python -m lpa38 signalements <doc-id>`). Les défauts non réglés sont dedans, avec leur raison : aucun ne doit figurer seulement dans ton rapport ;
+- les étiquettes qui reviennent dans plusieurs documents (`lpa38 signalements`) : propose de les reclasser en règle, en contrôle ou en champ du format (`docs/format.md`, section 12) ;
 - les fichiers à relire avant le commit.
 
 Ne commite pas.

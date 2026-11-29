@@ -63,6 +63,7 @@
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Commandes `page`, `diff-corpus`, `catalogue-ajouter`, `attentes-proposer`, `attentes-trier`, `attentes-ajouter` | `outils.py` |
 | Relecture : lots, constats, verdicts | `revue.py` |
+| Signalements (`signaler`, `signalements`) et leur contrôle | `signalements.py` |
 
 ## Avant de toucher à `pdf.py`
 

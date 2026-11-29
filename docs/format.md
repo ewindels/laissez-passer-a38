@@ -39,6 +39,9 @@ attentes/
   <doc-id>.json         ce que la sortie doit contenir, vérifié à chaque construction (section 12)
 revues/
   <doc-id>.jsonl        constats de la relecture par un modèle, et leurs verdicts (section 12)
+signalements/
+  <doc-id>.jsonl        ce qu'on a vu et qu'aucun autre fichier ne garde : incohérence hors contrôle,
+                        particularité de la source, limite du format, défaut non réglé (section 12)
 ```
 
 `corpus/` est entièrement généré : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, attentes) vit à côté, et survit à chaque reconstruction.
@@ -448,6 +451,8 @@ On se pose une question : **ce cas reviendra-t-il dans un autre document ?**
 - **Correction à la main** quand c'est un accident propre à un document : une cellule mal rangée, un en-tête ambigu dans la source, un défaut d'extraction sur une page. Si la règle ne se justifie que par « page 17 de ce PDF… », c'est une correction.
 - **Entre les deux**, un cas vu une seule fois mais qui pourrait revenir : on le corrige à la main, et on en fait une règle la deuxième fois qu'on le croise.
 
+**Un défaut déjà vu se règle, il ne se reconduit pas.** « Même défaut qu'en 2022 » n'est pas une raison de le laisser : c'est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on met à jour ce qui, dans ces documents, cite un identifiant qui a bougé (attentes, corrections, `ecarts_reconnus`, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut-extraction`, dans **chaque** document touché, et on le retire quand il est réglé.
+
 Toute nouvelle règle du parseur s'accompagne d'une **attente**, pour que le cas reste réglé.
 
 ### Les corrections : une surcouche
@@ -518,6 +523,44 @@ Le document peut se contredire. Par exemple, le tableau des dépenses les plus c
 "ecarts_reconnus": [{"controle": "coherence-chiffrages", "numero": "130201", "tableau": "p023-t1",
                      "pourquoi": "Le tableau imprime 1 836 (réalisation n-2), la fiche « nc »."}]
 ```
+
+`ecarts_reconnus` ne vaut que pour un écart qu'un contrôle a levé. Une incohérence qu'aucun contrôle ne voit (un texte qui annonce − 0,6 Md€ quand ses parties font − 1,6 Md€, deux dates d'une fiche dans le désordre) devient un **signalement**.
+
+### Les signalements : ce qui ne rentre nulle part ailleurs
+
+Ce qu'on a vu dans un document, et qu'aucune correction, attente ou écart reconnu ne garde, va dans `signalements/<doc-id>.jsonl`, un par ligne. Rien ne reste seulement dans le rapport d'une session.
+
+```json
+{"id": 3, "trouver": "à hauteur de - 0,6 Md€", "type": "liste", "nature": "incoherence-source",
+ "etiquette": "total-different-de-la-somme",
+ "constat": "Le texte annonce - 0,6 Md€, ses composantes font - 1,6 Md€. Le PDF imprime bien ces chiffres.",
+ "auteur": "agent", "date": "2026-11-29"}
+```
+
+- La cible, comme pour une attente : `trouver` (avec `type`), `bloc` ou `enregistrement`. Elle est facultative pour un constat sur tout le document.
+- `nature` dit ce qu'on en fera :
+  - `incoherence-source` : le PDF se contredit, aucun contrôle ne le détecte. On ne corrige pas le fond.
+  - `particularite-source` : le PDF imprime quelque chose d'inhabituel, et l'extraction le rend fidèlement (une note sans appel, des appels sans notes).
+  - `limite-format` : le PDF porte une information que le format ne rend pas (un fond grisé, une couleur qui a un sens).
+  - `defaut-extraction` : la sortie s'écarte du PDF, et ce n'est pas encore réglé. À retirer quand c'est réglé.
+  - `a-classer` : rien de ce qui précède.
+- `etiquette` est libre, en minuscules et tirets (`note-sans-appel`). Avant d'en créer une, regarde celles qui existent (`lpa38 signalements`) et reprends-la si le cas est le même : c'est elle qui regroupe les cas d'un document à l'autre.
+
+```bash
+python -m lpa38 signaler <doc-id> '{"trouver": "…", "type": "note", "nature": "particularite-source", "etiquette": "note-sans-appel", "constat": "…"}'
+python -m lpa38 signaler <doc-id> --lot signalements.jsonl     # plusieurs d'un coup, tout ou rien
+python -m lpa38 signaler <doc-id> --retirer 4
+python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]   # tout le corpus, regroupé
+```
+
+`signaler` refuse une cible introuvable, une nature inconnue ou un constat vide. À chaque construction, le contrôle `signalements` vérifie que chaque cible existe encore : une cible perdue veut dire qu'un identifiant a bougé, ou que le défaut est réglé. Le contrôle passe alors en avertissement, jusqu'à ce qu'on mette le signalement à jour ou qu'on le retire. Les signalements et leur cible sont recopiés dans `controles.json`.
+
+**Les reclasser de temps en temps.** `lpa38 signalements` regroupe les cas par nature, puis par étiquette, avec le nombre de documents. Une étiquette qui revient dans plusieurs documents demande mieux qu'un signalement :
+- un `defaut-extraction` récurrent : une règle du parseur ;
+- une `incoherence-source` d'un même genre : un contrôle déterministe, avec ses `ecarts_reconnus` ;
+- une `limite-format` : un champ du format (section 14) ;
+- une `particularite-source` : un champ ou un drapeau sur le bloc, si le lecteur en a besoin.
+On retire alors les signalements que le nouvel outil couvre.
 
 ### Les attentes : contre les régressions
 

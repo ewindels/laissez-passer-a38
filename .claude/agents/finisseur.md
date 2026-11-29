@@ -14,7 +14,8 @@ Tu reprends un document déjà construit, avec son parseur au point et sa relect
 - une coquille de la source se corrige avec `--nature coquille-source`, jamais en silence. **Jamais** une espace de millier (la cellule garde le texte, sa valeur est dans `valeurs`), **ni** une citation juridique au-delà d'une espace absente, **ni** une forme imprimée de la même façon à deux endroits, **ni** un signe imprimé à retirer (parenthèse orpheline, mot répété) : une coquille ajoute ce qui manque ou retire une espace en trop, rien d'autre (`docs/format.md`, section 12) ;
 - la mise en forme du PDF (un passage en exposant, en gras) n'est pas une erreur d'extraction : on n'y touche pas ;
 - une faute de frappe évidente de la source (mot inexistant, une seule correction possible, sens inchangé) se corrige avec `--nature orthographe-source`. Jamais l'accord ni la grammaire, ni une citation juridique, un intitulé officiel, un nom propre, un sigle ou un code ;
-- tu ne corriges jamais le fond : une incohérence de la source se reconnaît dans `ecarts_reconnus` ;
+- tu ne corriges jamais le fond : une incohérence de la source se reconnaît dans `ecarts_reconnus` si un contrôle l'a levée, sinon elle devient un signalement ;
+- rien ne reste seulement dans ton rapport : ce qui n'est ni correction, ni attente, ni écart reconnu devient un signalement (étape 2) ;
 - tu ne commites pas.
 
 Si un défaut demande une règle du parseur, ne l'écris pas : décris-le dans ton rapport (bloc, extrait, ce qu'il faudrait), et arrête-toi là. On te renverra la suite.
@@ -44,6 +45,17 @@ La commande lit la valeur actuelle dans la sortie et refuse tout le lot si une l
 
 Un écart de la source (`coherence-chiffrages`) que le PDF imprime bien : ajoute-le à `ecarts_reconnus` dans `attentes/<doc-id>.json` (après l'étape 3, qui crée le fichier), avec son `pourquoi`.
 
+Le reste de la section « À signaler » du relais devient des **signalements**, dans **chaque** document qu'il touche, en un appel par document :
+
+```bash
+cat > dist/tmp/sig-<doc-id>.jsonl <<'J'
+{"trouver": "Cf. Rapport d’information", "type": "note", "nature": "particularite-source", "etiquette": "note-sans-appel", "constat": "La note [1] n'a pas d'appel : le PDF n'en imprime pas."}
+J
+.venv/bin/python -m lpa38 signaler <doc-id> --lot dist/tmp/sig-<doc-id>.jsonl
+```
+
+Reprends une étiquette existante quand le cas est le même (`lpa38 signalements` les liste). Retire les signalements que le relais dit réglés : `lpa38 signaler <doc-id> --retirer 3,4`.
+
 Reconstruis : `.venv/bin/python -m lpa38 build <doc-id>`.
 
 ## 3. Attentes
@@ -54,7 +66,7 @@ Une attente vaut par son `pourquoi` : elle protège une règle du parseur, ou un
 .venv/bin/python -m lpa38 attentes-proposer <doc-id> --depuis <édition voisine>
 ```
 
-La commande écrit les attentes de départ : celles de l'édition voisine qui passent (même sur un bloc renuméroté), le nombre de fiches et les entrées du sommaire. **Vérifie ces deux nombres sur le PDF.** Elle liste aussi les attentes non reprises. Parmi elles, regarde seulement celles qui protégeaient une règle du parseur : si le cas existe dans ce document et que la sortie est juste, réécris l'attente avec la valeur de ce document et un `pourquoi` vrai pour lui ; si la sortie est fausse, c'est un défaut à signaler. Les autres s'oublient.
+La commande écrit les attentes de départ : celles de l'édition voisine qui passent (même sur un bloc renuméroté), le nombre de fiches et les entrées du sommaire. **Vérifie ces deux nombres sur le PDF.** Elle liste aussi les attentes non reprises. Parmi elles, regarde seulement celles qui protégeaient une règle du parseur : si le cas existe dans ce document et que la sortie est juste, réécris l'attente avec la valeur de ce document et un `pourquoi` vrai pour lui ; si la sortie est fausse, c'est un défaut à faire régler (décris-le dans ton rapport, pour le metteur-au-point), même s'il existait déjà avant. Les autres s'oublient.
 
 Ajoute ensuite une attente par règle du parseur citée dans le relais, en un appel :
 
@@ -72,5 +84,6 @@ Ton dernier message est ton rapport, en français, phrases courtes :
 - le statut et les contrôles du document ;
 - les corrections ajoutées, par nature, et celles qui restent à trancher ;
 - les écarts de la source reconnus ;
+- les signalements ajoutés et retirés, par document et par nature ;
 - les attentes : combien, combien reprises de l'édition voisine, combien ajoutées pour les règles ;
-- les défauts qui demandent une règle du parseur, avec bloc, extrait et ce qu'il faudrait.
+- les défauts qui demandent une règle du parseur, avec bloc, extrait et ce qu'il faudrait, **y compris ceux qui existaient déjà** dans ce document ou dans une autre édition.

@@ -9,7 +9,7 @@ import shutil
 
 import pymupdf
 
-from . import __version__, attentes, controles, corrections, pdf, vm_t2
+from . import __version__, attentes, controles, corrections, pdf, signalements, vm_t2
 from .markdown import render_markdown
 
 PARSERS = {"voies-et-moyens-t2@2021": vm_t2}
@@ -174,6 +174,8 @@ def build(entry, root, voisins=None):
     checks.append({"nom": "attentes", "resultat": ("ok" if not failed else "avertissement") if att_res else "non-lance",
                    "detail": f"{len(att_res) - len(failed)} sur {len(att_res)} vérifiée(s)"
                              + (f" ; en échec : {[r['n'] for r in failed]}" if failed else "")})
+    sig_check, sig_res, sig_lost = signalements.check(signalements.load(entry["id"], root), blocks, records)
+    checks.append(sig_check)
     statut = "controle" if all(c["resultat"] in ("ok", "non-lance") for c in checks) else "brut"
 
     meta = {
@@ -252,9 +254,10 @@ def build(entry, root, voisins=None):
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
                    "corrections": corr_res, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,
-                   "chiffrages": coh_ecarts},
+                   "chiffrages": coh_ecarts, "signalements": sig_res},
                   f, ensure_ascii=False, indent=1)
     pdf.flush_table_cache()
     return out, meta, blocks, records, warnings + [
         f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in stale] + [
-        f"attente {r['n']} ({r['cible']}) : {r['detail']}" for r in failed]
+        f"attente {r['n']} ({r['cible']}) : {r['detail']}" for r in failed] + [
+        f"signalement {r['id']} ({r.get('etiquette')}) : cible introuvable" for r in sig_lost]

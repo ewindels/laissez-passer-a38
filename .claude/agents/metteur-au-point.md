@@ -20,7 +20,10 @@ Si tu bloques sur une question qui revient à l'humain (source, choix de format)
 ```bash
 .venv/bin/python -m lpa38 build <doc-id>
 .venv/bin/python -m lpa38 resume <doc-id> --anomalies
+.venv/bin/python -m lpa38 signalements --nature defaut-extraction
 ```
+
+La dernière commande liste les défauts d'extraction vus et pas encore réglés, dans tout le corpus. Ceux de la série sont presque toujours dans ce document aussi : **ils font partie de ton travail** (étape 2).
 
 `build` n'affiche que les contrôles qui ne sont pas `ok`. Tout `avertissement` s'explique avant d'aller plus loin :
 
@@ -28,6 +31,7 @@ Si tu bloques sur une question qui revient à l'humain (source, choix de format)
 - `pagination` : une page sans bloc.
 - `totaux-tableaux` : un total imprimé ne retombe pas sur la somme de ses lignes. C'est souvent une valeur mal rangée, ou un tableau coupé.
 - `coherence-chiffrages` : le chiffrage d'une fiche diffère de celui d'un tableau. Regarde les deux valeurs dans le PDF. Si l'extraction s'est trompée, c'est une règle ou une correction. Si le PDF imprime bien les deux, c'est une incohérence de la source : note-la dans ton relais, le finisseur la reconnaîtra.
+- `signalements` : la cible d'un signalement a disparu. Un identifiant a bougé (mets la cible à jour), ou le défaut est réglé (retire le signalement : `lpa38 signaler <doc-id> --retirer <id>`).
 - `continuite-serie` : un code qui ne devient un numéro de la série qu'avec un zéro de tête (une coquille, pour le finisseur), ou un numéro de longueur inhabituelle.
 - Dans `resume`, regarde aussi les tableaux **SANS EN-TÊTE**, les tableaux sur plusieurs pages, les entrées de sommaire sans cible, les notes et les exposants non reliés, et le plan.
 
@@ -43,6 +47,8 @@ Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère
   3. Reconstruis **tous** les documents (`lpa38 build`) : leurs attentes doivent rester vertes.
   4. Lis ce qui a changé ailleurs : `lpa38 diff-corpus`. Une règle qui change un autre document doit l'améliorer ; sinon, resserre-la.
 - **Correction à la main**, **coquille**, **faute de frappe** : n'y touche pas. Note-les pour le relais.
+
+**Un défaut déjà vu se règle, il ne se reconduit pas.** S'il est déjà dans une autre édition, dans un signalement `defaut-extraction`, ou dans le rapport d'une session précédente, « même défaut qu'en 2022 » n'est pas une raison de le laisser : c'est la preuve qu'il revient, donc qu'il faut une règle. Écris-la pour tous les documents qu'il touche. Changer la sortie des documents déjà entrés est normal, si c'est pour l'améliorer. Quand ta règle déplace un identifiant cité ailleurs (un tableau recollé, un bloc renuméroté), **mets à jour les fichiers des autres documents** : attentes, corrections, `ecarts_reconnus`, signalements, pour qu'ils visent le même cas sous sa nouvelle cible. C'est de l'entretien, pas une nouvelle correction. Retire aussi, dans chaque document, les signalements des défauts que tu as réglés. Ne laisse un défaut que s'il est vraiment hors de portée (un choix de format, un chantier à part), et dis pourquoi dans le relais.
 
 ## 3. Relecture, dès que les contrôles sont propres
 
@@ -74,6 +80,11 @@ La relecture trouve des défauts du parseur que les contrôles ne voient pas (un
 - **Règles du parseur ajoutées** : pour chacune, la fonction, ce qu'elle fait, et l'attente à écrire (passage ou bloc, champ, valeur, et un `pourquoi` vrai pour ce document).
 - **Constats confirmés à traiter**, par piste : identifiant du constat, bloc, extrait, correction proposée.
 - **Écarts de la source** vus (`coherence-chiffrages`), avec les deux valeurs et leurs pages.
-- **Défauts connus non réglés**, et pourquoi.
+- **À signaler** : tout ce qui ne devient ni règle, ni correction, ni écart reconnu. Pour chacun : la cible (passage ou bloc), la `nature`, une `etiquette` (reprends une étiquette existante si le cas est le même : `lpa38 signalements`), le constat, et **les documents touchés**. Les natures (`docs/format.md`, section 12) :
+  - `defaut-extraction` : un défaut que tu n'as pas pu régler, et pourquoi ;
+  - `incoherence-source` : une contradiction du PDF qu'aucun contrôle ne voit ;
+  - `particularite-source` : une forme inhabituelle fidèlement extraite (note sans appel) ;
+  - `limite-format` : ce que le format ne sait pas rendre (un fond grisé).
+- **Signalements réglés** : ceux que tes règles ont rendus inutiles, retirés ou à retirer, par document.
 - **Relecture** : pages relues, constats, confirmés, infirmés.
 - **Effet sur les autres documents** (`diff-corpus`), en deux lignes.
