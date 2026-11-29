@@ -107,16 +107,28 @@ class HeadingStyles:
         return {"taille_corps": self.body, "tailles_titres": self.sizes}
 
 
-def heading_styles(all_lines, heights, exclude_pages=()):
+def _inside(ln, rects):
+    b = ln["bbox"]
+    centre = pymupdf.Point((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
+    return any(r.contains(centre) for r in rects)
+
+
+def heading_styles(all_lines, heights, exclude_pages=(), table_rects=None):
     # Taille du corps : mesurée sur le texte courant (blocs d'au moins trois lignes larges),
     # pour que les cellules de tableaux, courtes et nombreuses, ne l'emportent pas.
+    # Les lignes situées dans un tableau repéré (table_rects : page -> rectangles) sont
+    # écartées : des cellules larges, sur plusieurs lignes, imitent sinon du texte courant.
+    table_rects = table_rects or {}
     chars = collections.Counter()
     for pno, lines in enumerate(all_lines):
         if pno in exclude_pages:
             continue
         per_block = collections.Counter(ln["block"] for ln in lines)
+        rects = table_rects.get(pno, ())
         for ln in lines:
             if zone(ln, heights[pno]) != "corps" or ln["bold"] or ln["italic"]:
+                continue
+            if rects and _inside(ln, rects):
                 continue
             if per_block[ln["block"]] >= 3 and ln["bbox"][2] - ln["bbox"][0] > 350:
                 chars[ln["size"]] += len(ln["text"].strip())
@@ -369,11 +381,17 @@ def is_continuation_row(r):
     return len(r) > 1 and not r[0] and len(filled) == 1
 
 
+def is_code(cell):
+    """Un code seul (numéro de mesure, cinq chiffres ou plus) : une donnée, jamais un libellé d'en-tête."""
+    return bool(re.fullmatch(r"\d{5,}", (cell or "").strip()))
+
+
 def header_row_count(rows):
-    """Nombre de rangées d'en-tête : les premières rangées sans valeur, jusqu'à une rangée de regroupement."""
+    """Nombre de rangées d'en-tête : les premières rangées sans valeur ni code, jusqu'à une rangée de
+    regroupement."""
     n = 0
     for r in rows[:MAX_HEADER_ROWS]:
-        if any(is_value(c) for c in r):
+        if any(is_value(c) or is_code(c) for c in r):
             break
         if n and is_group_row(r):
             break
@@ -428,11 +446,151 @@ def set_groups(t):
         t.pop("groupes", None)
 
 
-def table_item(t):
+def table_item(t, grid=None):
+    """Bloc tableau d'un tableau PyMuPDF, ou des rangées refaites sur ses filets (`grid_rows`)."""
+    if grid:
+        return {"type": "tableau", "bbox": [round(v, 1) for v in grid["rect"]], "tableau": make_table(grid["rows"])}
     rows = [[clean_cell(c) for c in r] for r in t.extract()]
     if t.header.external:
         rows = [[clean_cell(n) for n in t.header.names]] + rows
     return {"type": "tableau", "bbox": [round(v, 1) for v in t.bbox], "tableau": make_table(rows)}
+
+
+GRID_MAX_GAP = 120.0         # au-delà, deux filets ne bornent pas une même rangée
+GROUP_ROW_MAX_HEIGHT = 30.0
+GRID_MAX_MERGE = 2.0         # au plus, en moyenne, rangées PyMuPDF fondues en une rangée refaite
+
+
+def _thin_segments(page):
+    """Filets du dessin de la page : (horizontaux, verticaux), en rectangles."""
+    hs, vs = [], []
+    for d in page.get_drawings():
+        paint = d.get("fill") or d.get("color")
+        if paint and min(paint) > 0.8:  # fond clair : le bord d'un bandeau, pas un filet
+            continue
+        for it in d["items"]:
+            if it[0] == "re":
+                r = pymupdf.Rect(it[1])
+            elif it[0] == "l":
+                r = pymupdf.Rect(it[1], it[2])
+                r.normalize()
+            else:
+                continue
+            if r.height <= RULE_MAX_HEIGHT and r.width > r.height:
+                hs.append(r)
+            elif r.width <= RULE_MAX_HEIGHT and r.height > r.width:
+                vs.append(r)
+    return hs, vs
+
+
+def _band_row(page, lines, cols, present):
+    """Une rangée : le texte de chaque cellule. `present` : les séparations de colonnes qui ont un
+    filet vertical dans cette bande. Une cellule qui en couvre plusieurs va dans la première."""
+    bounds = [cols[0]] + present + [cols[-1]]
+    pieces = []
+    for l in lines:
+        b = l["bbox"]
+        if any(b[0] + 1 < x < b[2] - 1 for x in present):
+            # une ligne qui franchit un filet vertical (« 2024 2025 ») se coupe par mots
+            words = [w for w in page.get_text("words", clip=pymupdf.Rect(b)) if b[1] <= (w[1] + w[3]) / 2 <= b[3]]
+            for c0, c1 in zip(bounds, bounds[1:]):
+                ws = [w for w in words if c0 <= (w[0] + w[2]) / 2 < c1]
+                if ws:
+                    pieces.append(([min(w[0] for w in ws), b[1], max(w[2] for w in ws), b[3]],
+                                   " ".join(w[4] for w in ws)))
+        else:
+            pieces.append((b, l["text"]))
+    row = [""] * (len(cols) - 1)
+    for c0, c1 in zip(bounds, bounds[1:]):
+        cell = sorted((pc for pc in pieces if c0 - 1 <= (pc[0][0] + pc[0][2]) / 2 < c1 + 1),
+                      key=lambda pc: (round(pc[0][1]), pc[0][0]))
+        row[cols.index(c0)] = clean_cell(join_lines(pc[1] for pc in cell))
+    return row
+
+
+def grid_rows(page, t, body_lines, segments=None, others=()):
+    """Les rangées d'un tableau à filets, refaites sur ses filets horizontaux pleine largeur.
+
+    PyMuPDF se trompe sur deux mises en page de grille :
+    - une rangée de groupe pleine largeur (« Suppressions votées »), sans filets verticaux, coupe
+      la grille : PyMuPDF ne garde que le morceau du bas, et prend parfois la rangée de groupe pour
+      un en-tête « externe » ;
+    - dans une cellule à plusieurs paragraphes (intitulé, puis fondement juridique), il voit
+      plusieurs rangées. S'ils sont séparés par un filet partiel, ce sont de vraies sous-rangées :
+      on garde alors la lecture de PyMuPDF.
+    On découpe alors le tableau en bandes, d'un filet pleine largeur au suivant. Au-dessus du
+    tableau, on remonte tant que chaque bande est une rangée de la grille (un filet vertical à
+    chaque séparation de colonnes) ou une rangée de groupe (aucun filet vertical, une ligne,
+    peu haute), sans jamais entrer dans un autre tableau (`others`). Renvoie None si PyMuPDF
+    avait déjà raison, ou si les filets ne bornent pas les rangées (filets d'en-tête seulement).
+    """
+    bx0, by0, bx1, by1 = t.bbox
+    width = bx1 - bx0
+    seps = sorted({round(c[0], 1) for c in t.cells if c and c[0] > bx0 + 2})
+    if not seps:
+        return None
+    hs, vs = segments or _thin_segments(page)
+    spans = collections.defaultdict(list)
+    for r in hs:
+        if r.x1 > bx0 - 2 and r.x0 < bx1 + 2 and r.y1 < by1 + 3:
+            spans[round((r.y0 + r.y1) / 2)].append((max(r.x0, bx0), min(r.x1, bx1)))
+
+    def covered(iv):
+        total, end = 0.0, bx0
+        for a, b in sorted(iv):
+            if b > end:
+                total += b - max(a, end)
+                end = b
+        return total
+
+    full = sorted(y for y, iv in spans.items() if covered(iv) >= 0.95 * width)
+    inside = [y for y in full if by0 - 2 <= y <= by1 + 2]
+    if not inside:
+        return None
+    cols = [bx0] + seps + [bx1]
+    mid = lambda l: (l["bbox"][1] + l["bbox"][3]) / 2
+
+    def band_lines(a, b):
+        return [l for l in body_lines if a <= mid(l) < b and bx0 - 3 <= l["bbox"][0] and l["bbox"][2] <= bx1 + 3]
+
+    def present(a, b):
+        ym = (a + b) / 2
+        return [x for x in seps if any(abs((v.x0 + v.x1) / 2 - x) <= 1.5 and v.y0 <= ym <= v.y1 for v in vs)]
+
+    above, low = [], inside[0]
+    # on ne remonte que depuis un filet au ras du haut du tableau
+    for up in reversed([y for y in full if y < inside[0] - 3] if inside[0] <= by0 + 3 else []):
+        if low - up > GRID_MAX_GAP:
+            break
+        if any(o.intersects(pymupdf.Rect(bx0 + 1, up + 1, bx1 - 1, low - 1)) for o in others):
+            break
+        lines = band_lines(up, low)
+        pr = present(up, low)
+        if not lines:
+            break
+        group = not pr and low - up <= GROUP_ROW_MAX_HEIGHT \
+            and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12
+        if len(pr) != len(seps) and not group:
+            break
+        above.insert(0, _band_row(page, lines, cols, pr))
+        low = up
+    top = low
+
+    edges = ([by0] if inside[0] > by0 + 3 else []) + inside + ([by1] if by1 > inside[-1] + 3 else [])
+    rows = []
+    for a, b in zip(edges, edges[1:]):
+        lines = band_lines(a, b) if b - a >= 3 else []
+        if lines:
+            rows.append(_band_row(page, lines, cols, present(a, b)))
+    if not above:
+        # Un filet partiel dans une bande sépare des sous-rangées voulues : PyMuPDF a raison.
+        if any(r.width >= 30 and r.x0 >= bx0 - 2 and r.x1 <= bx1 + 2 and a + 2 < (r.y0 + r.y1) / 2 < b - 2
+               for r in hs for a, b in zip(edges, edges[1:])):
+            return None
+        native = [r for r in t.extract() if any(r)]
+        if not (len(native) <= GRID_MAX_MERGE * len(rows) and len(rows) < len(native)):
+            return None
+    return {"rows": above + rows, "rect": pymupdf.Rect(bx0, min(top, by0), bx1, by1)}
 
 
 def attach_units(body):
@@ -579,6 +737,25 @@ def furniture(lines, kind):
              "texte": join_lines(l["text"] for l in sorted(lines, key=lambda l: l["bbox"][0]))}]
 
 
+_TABLES = {}
+
+
+def page_tables(page):
+    """Tableaux repérés par PyMuPDF sur une page, d'au moins deux rangées et deux colonnes.
+
+    Le calcul est coûteux : il est fait une fois par page et gardé en mémoire, avec
+    la page elle-même (les tableaux n'en gardent qu'une référence faible).
+    """
+    key = (page.parent.name, page.number)
+    if key not in _TABLES:
+        try:
+            tabs = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
+        except Exception:
+            tabs = []
+        _TABLES[key] = (page, tabs)
+    return _TABLES[key][1]
+
+
 def generic_page(page, lines, styles):
     """Blocs d'une page sans parseur dédié, dans l'ordre de lecture."""
     h, w = page.rect.height, page.rect.width
@@ -587,11 +764,11 @@ def generic_page(page, lines, styles):
     body_lines = [l for l in lines if zone(l, h) == "corps"]
     if is_toc_page(body_lines, w, page.parent.page_count):
         return furniture(head, "entete-page") + toc_items(body_lines, w, styles) + furniture(foot, "pied-page")
-    try:
-        tabs = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
-    except Exception:
-        tabs = []
-    rects = [pymupdf.Rect(t.bbox) for t in tabs]
+    tabs = page_tables(page)
+    segments = _thin_segments(page) if tabs else None
+    grids = [grid_rows(page, t, body_lines, segments, [pymupdf.Rect(o.bbox) for o in tabs if o is not t])
+             for t in tabs]
+    rects = [g["rect"] if g else pymupdf.Rect(t.bbox) for t, g in zip(tabs, grids)]
     ruled = ruled_tables(page, body_lines, rects)
     rects += [pymupdf.Rect(r["bbox"]) for r in ruled]
     groups = collections.OrderedDict()
@@ -604,7 +781,7 @@ def generic_page(page, lines, styles):
     body = []
     for grp in groups.values():
         body.extend(_block_items(grp, styles, h))
-    body.extend(table_item(t) for t in tabs)
+    body.extend(table_item(t, g) for t, g in zip(tabs, grids))
     body.extend(ruled)
     body.sort(key=lambda it: (it["type"] == "note", round(it["bbox"][1] / 3), it["bbox"][0]))
     body = attach_units(merge_within_page(body))
@@ -702,7 +879,8 @@ def merge_tables_across_pages(prev_items, items):
 
     - Un paragraphe d'unité en fin de page précédente va au tableau qui ouvre la page suivante.
     - Un tableau qui ouvre la page continue celui qui finit la page précédente s'il a le même
-      nombre de colonnes et pas d'en-tête, ou le même en-tête répété.
+      nombre de colonnes et pas d'en-tête, ou le même en-tête répété (mêmes libellés de colonnes,
+      même si leur découpe en rangées diffère).
     Le bloc rattaché est marqué `_drop` (page précédente) ou retiré (page courante).
     """
     i = _first_body(items)
@@ -726,7 +904,8 @@ def merge_tables_across_pages(prev_items, items):
     if width(pt) != width(ct):
         return items
     rows = list(ct["lignes"])
-    if ct["en_tetes"] and ct["en_tetes"] != pt["en_tetes"]:
+    same_head = bool(ct["en_tetes"]) and ct["colonnes"] == pt["colonnes"]
+    if ct["en_tetes"] and not same_head:
         # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un.
         if not is_continuation_row(ct["en_tetes"][0]):
             return items
@@ -747,7 +926,7 @@ def merge_tables_across_pages(prev_items, items):
     set_groups(pt)
     # Ce qui est réimprimé en haut de page (en-tête, unité) sort du tableau, mais reste noté avec sa page.
     rep = {}
-    if ct["en_tetes"] and ct["en_tetes"] == pt["en_tetes"]:
+    if same_head:
         rep["en_tetes"] = ct["en_tetes"]
     if ct.get("unite_brut"):
         rep["unite_brut"] = ct["unite_brut"]

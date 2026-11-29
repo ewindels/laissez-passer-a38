@@ -53,7 +53,9 @@ def build(entry, root):
     heights = [p.rect.height for p in doc]
     all_lines = [pdf.page_lines(p) for p in doc]
     card_pages = {i for i, ls in enumerate(all_lines) if parser and parser.is_card_page(ls)}
-    styles = pdf.heading_styles(all_lines, heights, exclude_pages=card_pages)
+    table_rects = {i: [pymupdf.Rect(t.bbox) for t in pdf.page_tables(doc[i])]
+                   for i in range(len(doc)) if i not in card_pages}
+    styles = pdf.heading_styles(all_lines, heights, exclude_pages=card_pages, table_rects=table_rects)
     offset = pdf.page_offset(all_lines, heights)
 
     blocks, records, warnings = [], [], []

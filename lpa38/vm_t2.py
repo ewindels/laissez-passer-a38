@@ -38,7 +38,7 @@ CODES = [
     (r"code général des impôts", "cgi"),
     (r"livre des procédures fiscales", "lpf"),
     (r"code des douanes", "cdouanes"),
-    (r"code des impositions sur les biens et services", "cibs"),
+    (r"code des impositions sur les biens et (?:les )?services", "cibs"),
     (r"code de la sécurité sociale", "css"),
 ]
 

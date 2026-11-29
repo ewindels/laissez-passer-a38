@@ -24,6 +24,31 @@
         { "type": "edition-suivante", "cible": "plf-2027-vm-t2" }
       ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2025-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-finances-les/documents-annexes-plf-2025",
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2025-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2021",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2024-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2026-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "url_pdf", "recupere_le"]
     }
   ]
 }

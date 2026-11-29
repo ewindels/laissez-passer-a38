@@ -1,0 +1,180 @@
+{
+  "document": "plf-2025-vm-t2",
+  "attentes": [
+    {
+      "compte": "enregistrements",
+      "egal": 474,
+      "pourquoi": "Toutes les fiches de dépenses fiscales sont lues."
+    },
+    {
+      "enregistrement": "100102",
+      "champ": "beneficiaires.nombre",
+      "egal": 6558,
+      "pourquoi": "Titre de fiche sur trois lignes : la fiche n'est pas vidée par une ligne de titre prise pour un titre de section (taille du corps mesurée hors tableaux)."
+    },
+    {
+      "enregistrement": "100102",
+      "champ": "chiffrages[2].valeur",
+      "egal": 28,
+      "pourquoi": "Idem : la grille du coût de la fiche est lue (prévision 2025)."
+    },
+    {
+      "trouver_exact": "Le tableau ci-dessous détaille l’ensemble des créations, augmentations, suppressions et diminutions de dépenses fiscales adoptées depuis le dépôt du projet de loi de finances pour 2024 ou présentées dans le présent projet de loi de finances pour 2025 (en millions d’euros). Concernant les mesures adoptées en loi de finances pour 2024, les mesures présentées en article initial étant présentées en PLF 2024, seules sont ici prises en compte les mesures adoptées par voie d’amendement.",
+      "champ": "type",
+      "egal": "paragraphe",
+      "pourquoi": "Le texte courant en 9 pt reste un paragraphe : la taille du corps n'est pas prise sur les cellules en 7 pt des tableaux d'annexe."
+    },
+    {
+      "enregistrement": "140127",
+      "champ": "finalite",
+      "commence_par": "Orienter l’épargne",
+      "pourquoi": "Finalité imprimée sans le libellé « Finalité : »."
+    },
+    {
+      "enregistrement": "800201",
+      "champ": "chiffrages[0].valeur",
+      "egal": 1238,
+      "pourquoi": "Montant avec espace de millier dans une fiche."
+    },
+    {
+      "compte": {
+        "type": "sommaire"
+      },
+      "egal": 1,
+      "pourquoi": "Un seul sommaire."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees",
+      "longueur": 22,
+      "pourquoi": "Toutes les entrées du sommaire sont lues."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees[1].cible",
+      "egal": "p006-b02",
+      "pourquoi": "Chaque entrée du sommaire renvoie à son titre."
+    },
+    {
+      "trouver": "[4] Ces tarifs réduits peuvent être mis en place",
+      "champ": "appels",
+      "egal": [
+        "p011-b06"
+      ],
+      "pourquoi": "Une note de bas de page est reliée à son appel."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "colonnes",
+      "egal": [
+        "Impôt",
+        "Numéro",
+        "Dépenses fiscales Fondement juridique",
+        "2024",
+        "2025"
+      ],
+      "pourquoi": "Haut de grille coupé par une rangée de groupe sans filets verticaux : l'en-tête est retrouvé au-dessus du morceau détecté par PyMuPDF, et « 2024 2025 » est coupé selon les filets."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "lignes[1][1]",
+      "egal": "230604",
+      "pourquoi": "Idem : la première dépense, au-dessus de « Réductions votées », n'est pas perdue."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "groupes",
+      "longueur": 7,
+      "pourquoi": "Rangées de groupe (Suppressions votées… Augmentations proposées) rangées en première colonne, pas dans la colonne du milieu."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "lignes",
+      "longueur": 123,
+      "pourquoi": "Une rangée par dépense : l'intitulé et le fondement juridique d'une même cellule ne sont pas coupés en deux rangées (rangées refaites sur les filets pleine largeur)."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "pages",
+      "egal": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "pourquoi": "Tableau sur huit pages : un seul tableau."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "lignes[3][2]",
+      "contient": "plan d’épargne en actions Article 8 de la loi n° 2023-1322",
+      "pourquoi": "Le fondement juridique reste dans la cellule de sa dépense (150708), page 16."
+    },
+    {
+      "bloc": "p023-t1",
+      "champ": "lignes[6][2]",
+      "egal": "Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit)",
+      "pourquoi": "Une ligne coupée par mots selon les filets ne reprend pas un mot de la ligne suivante."
+    },
+    {
+      "bloc": "p015-t1",
+      "champ": "colonnes",
+      "egal": [
+        "Impôt",
+        "Coût 2023",
+        "Coût 2024",
+        "Coût 2025"
+      ],
+      "pourquoi": "En-tête imprimé sur trois rangées, fusionné en une."
+    },
+    {
+      "bloc": "p015-t1",
+      "champ": "lignes[12][2]",
+      "egal": "2 775",
+      "pourquoi": "Coquille de la source corrigée : espace de millier absente."
+    },
+    {
+      "bloc": "p235-t1",
+      "champ": "pages",
+      "egal": [
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245
+      ],
+      "pourquoi": "Correspondance juridique recollée sur onze pages : une rangée qui commence par un code (« 320103 ») n'est pas prise pour un en-tête, et l'en-tête répété est reconnu."
+    },
+    {
+      "bloc": "p235-t1",
+      "champ": "colonnes",
+      "egal": [
+        "Code général des impôts",
+        "Dépense fiscale"
+      ],
+      "pourquoi": "Idem : pas de données dans l'en-tête."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "lignes[100][1]",
+      "egal": "040101",
+      "pourquoi": "Coquille de la source corrigée : zéro de tête du numéro absent dans le PDF."
+    },
+    {
+      "enregistrement": "800201",
+      "champ": "references[0].texte",
+      "egal": "code des impositions sur les biens et les services",
+      "pourquoi": "Référence au CIBS reconnue sous son intitulé exact (« biens et les services »)."
+    }
+  ]
+}
