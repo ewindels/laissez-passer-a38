@@ -375,6 +375,8 @@ Certains documents sont des suites de fiches de même forme. Leur parseur en tir
 
 Un champ absent d'une édition (la finalité avant 2021, par exemple) est simplement omis : il ne vaut pas « inconnu ».
 
+**`sources`** : le bloc d'où vient chaque partie de la fiche, par rôle : `titre`, `finalite`, `chiffrages` (la grille du coût), `champs` (les couples libellé / valeur). Une fiche coupée par un changement de page (PLF 2020) finit en haut de la page suivante : ses derniers champs forment un bloc `champs` sur cette page, et leurs valeurs vont dans la fiche commencée plus haut. Ce bloc est sa source `champs_suite` (et `autres_suite` pour des lignes qu'il n'a pas reconnues).
+
 **Références juridiques.** `brut` et `article` gardent le texte imprimé, même d'une forme inhabituelle (« 31-I-1°o », « et; 223 O 1 b bis »). Seul `entite` est normalisé, pour rapprocher les éditions et les fiches : espaces et tirets deviennent un tiret, un point-virgule une virgule (qui sépare deux articles), et un tiret sépare « 1° » de la lettre qui suit (`cgi:31-I-1°-o`). On ne corrige donc jamais une citation pour la rendre comparable : c'est le rôle d'`entite`.
 
 ## 9. Séries : agréger d'un document à l'autre
@@ -433,7 +435,7 @@ Un document passe en `controle` quand ces vérifications passent :
 | `couverture-finale` | Sur tout le document, après les recollements de paragraphes et de tableaux : aucun caractère du PDF n'a disparu, aucun n'a été ajouté. C'est lui qui attrape ce qu'un recollement perdrait. |
 | `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable). |
 | `attentes` | Toutes les attentes écrites à la main pour ce document sont vérifiées. |
-| `pagination` | Chaque page du PDF a au moins un bloc, ou est déclarée vide. |
+| `pagination` | Chaque page du PDF a au moins un bloc, ou est blanche dans le PDF. Une page dont le contenu n'est pas extractible (un tableau en image, sans couche texte) se reconnaît dans `ecarts_reconnus` (section 12) ; le détail cite ces pages, dont le contenu manque à la sortie. |
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
 | `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » ne comptent pas ; la somme part du dernier groupe ou du dernier total. Une colonne avec « nc » ou « nd » n'est pas vérifiable. Les écarts sont dans `controles.json` (`totaux`). |
 | `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît dans `ecarts_reconnus` (section 12). Les écarts sont dans `controles.json` (`chiffrages`). |
@@ -467,6 +469,7 @@ Les corrections vivent hors du dossier généré, dans `corrections/<doc-id>.jso
 - `champ` : un chemin dans la cible (`texte`, `niveau`, `colonnes[2]`, `lignes[3][1]`, `entrees[4].texte`, `chiffrages[0].valeur`). Pour un tableau, le chemin part du tableau. Une rangée peut aussi se désigner par le contenu d'une de ses cellules : `lignes[1=040101][2]` est la troisième cellule de la rangée dont la colonne 1 vaut « 040101 ». Cette forme survit à une règle du parseur qui ajoute ou retire des rangées au-dessus ; elle doit désigner exactement une rangée, sinon la correction est `introuvable`.
 - `avant` : **le garde-fou.** La correction ne s'applique que si le parseur produit encore exactement cette valeur. Sinon elle est déclarée `obsolete` (le parseur a changé, ou réglé le cas) ou `introuvable` (le bloc n'existe plus), et le contrôle `corrections` le signale. Une correction n'est jamais appliquée à l'aveugle.
 - Un bloc corrigé porte la liste de ses corrections (`corrections`), et le site l'affiche.
+- Une correction du `texte` d'un titre de fiche (la source `titre` d'un enregistrement) vaut aussi pour l'`intitule` de la fiche, qui en est tiré : le même passage y est remplacé, s'il y apparaît une seule fois. L'enregistrement note la correction, avec `report_de` (le bloc corrigé). On ne corrige donc pas l'`intitule` à part.
 - **Remplacement ciblé** : pour une coquille au milieu d'un long texte, on ne remplace qu'un passage, avec `chercher` et `remplacer` au lieu de `avant` et `apres`. Le garde-fou devient : le passage doit apparaître **exactement une fois**. Les marques (gras, italique…) sont recalées sur le nouveau texte. Remplacer un `texte` en entier, en revanche, retire ses marques.
   ```json
   {"id": 16, "bloc": "p007-b09", "champ": "texte", "chercher": "».Toute", "remplacer": "». Toute", "nature": "coquille-source", "motif": "Espace absente après le point dans le PDF."}
@@ -523,6 +526,15 @@ Le document peut se contredire. Par exemple, le tableau des dépenses les plus c
 "ecarts_reconnus": [{"controle": "coherence-chiffrages", "numero": "130201", "tableau": "p023-t1",
                      "pourquoi": "Le tableau imprime 1 836 (réalisation n-2), la fiche « nc »."}]
 ```
+
+Une page sans bloc parce que la source n'a pas de texte à extraire (un tableau imprimé en image, sans couche texte) se reconnaît de même, par sa liste de pages, quand l'humain a choisi de ne pas faire d'OCR :
+
+```json
+"ecarts_reconnus": [{"controle": "pagination", "pages": [17, 18, 19],
+                     "pourquoi": "Tableaux en image, sans couche texte : contenu non extrait."}]
+```
+
+Seules les pages listées sont reconnues : une autre page sans bloc reste un avertissement. Le contrôle `pagination` les cite (« contenu non extrait, absent de la sortie »), et un signalement `limite-format` dit ce qui manque. Comme tout écart reconnu, une page listée qui a retrouvé un bloc ne lève rien ; le détail la cite comme écart sans objet, à retirer.
 
 `ecarts_reconnus` ne vaut que pour un écart qu'un contrôle a levé. Une incohérence qu'aucun contrôle ne voit (un texte qui annonce − 0,6 Md€ quand ses parties font − 1,6 Md€, deux dates d'une fiche dans le désordre) devient un **signalement**.
 

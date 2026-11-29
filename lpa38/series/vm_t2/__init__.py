@@ -12,6 +12,7 @@ import re
 import unicodedata
 
 from ...parseur.geometrie import rows_by_y
+from ...parseur.regles import compte
 from ...parseur.texte import join_lines, union
 from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone
@@ -63,7 +64,7 @@ def is_title(ln):
     return bool(pat.match(ln["text"].strip()))
 
 
-def side_titles(lines):
+def side_titles(lines, compter=True):
     """Recolle les titres latéraux (PLF 2022) : le numéro, seul en gras à gauche, est centré
     verticalement sur un intitulé en gras de une ou plusieurs lignes, aligné à sa droite, et la
     grille « Impact budgétaire » suit (ce qui écarte les rangées de tableau numéro | intitulé).
@@ -94,7 +95,14 @@ def side_titles(lines):
         chain = col[lo:hi + 1]
         mid = (chain[0]["bbox"][1] + chain[-1]["bbox"][3]) / 2
         if abs(mid - cy) > 3:
-            continue
+            # Numéro aligné en haut sur un intitulé de plusieurs lignes (PLF 2020) : la chaîne
+            # part de la ligne du numéro.
+            if len(chain) > 1 and abs(chain[k - lo]["bbox"][1] - ln["bbox"][1]) <= 1.5:
+                chain = chain[k - lo:]
+                if compter:
+                    compte("vm-titre-lateral-aligne-en-haut")
+            else:
+                continue
         # Une fiche, pas une rangée de tableau : la grille du coût suit, avant tout autre gras.
         bottom = chain[-1]["bbox"][3]
         below = sorted((x for x in lines if bottom - 1 < x["bbox"][1] < bottom + 120),
@@ -128,7 +136,7 @@ def side_titles(lines):
 
 
 def is_card_page(lines):
-    return any(is_title(ln) for ln in side_titles(lines))
+    return any(is_title(ln) for ln in side_titles(lines, compter=False))
 
 
 def parse_amount(raw):
@@ -336,6 +344,10 @@ def _parse_card(title_rows, rows, level, rubriques, warnings):
     grid_rows = _rows(grid)
     chiffrages = []
     table = None
+    if len(grid_rows) == 2 and all(parse_year(y["text"]) for y in grid_rows[1]):
+        # Natures et années, sans rangée de valeurs : le PDF laisse les cellules vides (PLF 2020).
+        grid_rows = grid_rows + [[]]
+        compte("vm-grille-sans-valeurs")
     if len(grid_rows) >= 3:
         natures, years, values = grid_rows[0], grid_rows[1], grid_rows[2]
         extra = grid_rows[3:]
@@ -346,6 +358,22 @@ def _parse_card(title_rows, rows, level, rubriques, warnings):
             return min(range(len(cols)), key=lambda i: abs(cols[i][0] - cx))
 
         nat_by_col = {col_of(n): n["text"].strip() for n in natures}
+        nat_printed = dict(nat_by_col)  # `en_tetes` garde l'en-tête tel qu'imprimé
+        # Nature imprimée dans une cellule fusionnée sur deux années (PLF 2020 : « Prévision »
+        # au-dessus de 2019 et 2020) : son centre tombe entre les deux colonnes, et la colonne
+        # restée sans nature la reçoit aussi, dans `colonnes` et `chiffrages`.
+        for i in range(len(cols)):
+            if i in nat_by_col:
+                continue
+            for j in (i - 1, i + 1):
+                if not 0 <= j < len(cols) or j not in nat_by_col:
+                    continue
+                lo, hi = sorted((cols[i][0], cols[j][0]))
+                if any(lo < (n["bbox"][0] + n["bbox"][2]) / 2 < hi and col_of(n) == j
+                       and n["text"].strip() == nat_by_col[j] for n in natures):
+                    nat_by_col[i] = nat_by_col[j]
+                    compte("vm-nature-sur-deux-annees")
+                    break
         val_by_col = {}
         for v in values + [x for r in extra for x in r]:
             val_by_col.setdefault(col_of(v), []).append(v["text"].strip())
@@ -363,7 +391,7 @@ def _parse_card(title_rows, rows, level, rubriques, warnings):
         unite = re.search(r"\((en [^)]+)\)", titre or "")
         table = {"titre": titre, "unite": unite.group(1)[3:] if unite else None, "unite_brut": None,
                  "colonnes": head,
-                 "en_tetes": [[nat_by_col.get(i, "") for i in range(len(cols))], [y["text"].strip() for _, y in cols]],
+                 "en_tetes": [[nat_printed.get(i, "") for i in range(len(cols))], [y["text"].strip() for _, y in cols]],
                  "lignes": [cells]}
         bb = [ln["bbox"] for ln in grid] + ([grid_head["bbox"]] if grid_head else [])
         blocks.append({"type": "tableau", "tableau": table, "bbox": union(bb), "_role": "chiffrages"})
@@ -388,6 +416,30 @@ def _parse_card(title_rows, rows, level, rubriques, warnings):
         fin = join_lines(ln["text"] for ln in finalite)
         rec["finalite"] = re.sub(r"^Finalité\s*:\s*", "", fin)
     rec["chiffrages"] = chiffrages
+    _fill(rec, f)
+    if finalite and not finalite[0]["text"].strip().startswith("Finalité"):
+        rec.setdefault("notes", []).append("Le PDF n'imprime pas le libellé « Finalité » pour cette fiche.")
+    _warn_missing(rec, warnings)
+    rec["_blocks"] = {b["_role"]: b for b in blocks}
+    return blocks, rec
+
+
+REQUIRED = ("fiabilite", "methode_chiffrage", "beneficiaires")
+
+
+def _missing_warning(rec):
+    missing = [k for k in REQUIRED if k not in rec]
+    return f"{rec['numero']} : champs absents : {', '.join(missing)}" if missing else None
+
+
+def _warn_missing(rec, warnings):
+    w = _missing_warning(rec)
+    if w:
+        warnings.append(w)
+
+
+def _fill(rec, f):
+    """Les champs libellé / valeur d'une fiche, interprétés, dans son enregistrement."""
     for key in ("creation", "derniere_modification", "fin_fait_generateur", "fin_incidence_budgetaire"):
         if key in f:
             y = parse_year(f[key])
@@ -407,13 +459,52 @@ def _parse_card(title_rows, rows, level, rubriques, warnings):
     if "changement_methode" in f:
         rec["changement_methode"] = {"brut": f["changement_methode"],
                                      "valeur": f["changement_methode"].strip().lower() == "x"}
-    if finalite and not finalite[0]["text"].strip().startswith("Finalité"):
-        rec.setdefault("notes", []).append("Le PDF n'imprime pas le libellé « Finalité » pour cette fiche.")
-    missing = [k for k in ("fiabilite", "methode_chiffrage", "beneficiaires") if k not in f]
-    if missing:
-        warnings.append(f"{numero} : champs absents : {', '.join(missing)}")
+
+
+def _is_field_label(t):
+    return t in LEFT_LABELS or t.startswith(CHANGE_LABEL) or CHANGE_LABEL.startswith(t) and len(t) > 10
+
+
+def _card_continuation(rows, warnings):
+    """Haut d'une page de fiches : la fin d'une fiche commencée à la page précédente (PLF 2020).
+
+    Ce sont des couples libellé / valeur, avant le premier titre de la page. Ils deviennent un bloc
+    `champs` sur cette page, et un enregistrement « suite » que `suite_fiche` verse dans la fiche
+    précédente. Renvoie (blocs, enregistrement) ou (None, None) si la page ne commence pas ainsi."""
+    lines = [ln for r in rows for ln in r]
+    if not lines or not any(_is_field_label(ln["text"].strip()) and ln["bbox"][0] < VALUE_X
+                            for ln in lines):
+        return None, None
+    value_x = VALUE_X
+    vx = [r[i + 1]["bbox"][0] for r in rows for i, ln in enumerate(r)
+          if ln["text"].strip() in LEFT_LABELS and i + 1 < len(r)]
+    if vx:
+        value_x = min(vx) - 3
+    fields, unknown = _left_fields(lines, value_x)
+    blocks = []
+    rec = {"_suite": True, "_champs": {c["cle"]: c["valeur"] for c in fields}}
+    if fields:
+        ls = [ln for c in fields for ln in c["_lines"]]
+        blocks.append({"type": "champs", "bbox": union([ln["bbox"] for ln in ls]), "_role": "champs_suite",
+                       "champs": [{"libelle": c["libelle"], "valeur": c["valeur"]} for c in fields]})
+    if unknown:
+        warnings.append(f"suite de fiche : {len(unknown)} ligne(s) non reconnue(s) : "
+                        + " | ".join(ln["text"].strip()[:40] for ln in unknown[:3]))
+        blocks.append({"type": "paragraphe", "texte": join_lines(ln["text"] for ln in unknown),
+                       "bbox": union([ln["bbox"] for ln in unknown]), "_role": "autres_suite"})
+    compte("vm-fiche-continuee-page-suivante")
     rec["_blocks"] = {b["_role"]: b for b in blocks}
     return blocks, rec
+
+
+def suite_fiche(prev, suite, sources, warnings):
+    """Verse la fin d'une fiche, lue en haut de page (`_card_continuation`), dans son enregistrement."""
+    before = _missing_warning(prev)
+    _fill(prev, suite["_champs"])
+    prev["sources"].update(sources)
+    if before and before in warnings:
+        warnings.remove(before)
+        _warn_missing(prev, warnings)
 
 
 def parse_page(page, lines, styles, heading_stack, warnings):
@@ -429,6 +520,15 @@ def parse_page(page, lines, styles, heading_stack, warnings):
     items.extend(furniture(head, "entete-page"))
 
     i = 0
+    while i < len(rows) and not (len(rows[i]) == 1 and is_title(rows[i][0])) \
+            and not all(styles.is_heading_line(x) for x in rows[i]):
+        i += 1
+    blocks, rec = _card_continuation(rows[:i], warnings)
+    if rec:
+        items.extend(blocks)
+        records.append(rec)
+    else:
+        i = 0
     while i < len(rows):
         r = rows[i]
         first = r[0]

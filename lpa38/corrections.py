@@ -126,6 +126,11 @@ def apply(corrections, blocks, records):
     """Applique les corrections. Renvoie un état par correction : appliquee, obsolete, introuvable."""
     by_id = {b["id"]: b for b in blocks}
     by_num = {r["numero"]: r for r in records if "numero" in r}
+    title_of = {}  # bloc de titre -> fiches dont il est le titre
+    for r in records:
+        src = (r.get("sources") or {}).get("titre")
+        if src and "#" in src:
+            title_of.setdefault(src.split("#", 1)[1], []).append(r)
     results = []
     for c in corrections:
         res = {"id": c["id"], "cible": c.get("bloc") or c.get("enregistrement"), "champ": c["champ"]}
@@ -164,8 +169,30 @@ def apply(corrections, blocks, records):
             avant, apres = c["avant"], c["apres"]
         target.setdefault("corrections", []).append({"id": c["id"], "champ": c["champ"], "nature": nature,
                                                      "avant": avant, "apres": apres, "motif": c.get("motif")})
-        results.append(dict(res, etat="appliquee", nature=nature))
+        res = dict(res, etat="appliquee", nature=nature)
+        if "bloc" in c and toks == ["texte"]:
+            reports = _report_on_records(c, nature, avant, apres, title_of.get(c["bloc"], []))
+            if reports:
+                res["reportee_sur"] = reports
+        results.append(res)
     return results
+
+
+def _report_on_records(c, nature, avant, apres, recs):
+    """Une correction du texte d'un titre de fiche vaut aussi pour l'`intitule` de la fiche : le
+    titre (`sources.titre`) imprime l'intitulé, qui en est tiré par le parseur. Le même passage
+    y est remplacé, s'il y apparaît une seule fois ; la correction est notée dans l'enregistrement."""
+    out = []
+    for r in recs:
+        cur = r.get("intitule")
+        if not isinstance(cur, str) or cur.count(avant) != 1 or avant == apres:
+            continue
+        r["intitule"] = cur.replace(avant, apres)
+        r.setdefault("corrections", []).append({"id": c["id"], "champ": "intitule", "nature": nature,
+                                                "avant": avant, "apres": apres, "motif": c.get("motif"),
+                                                "report_de": c["bloc"]})
+        out.append(r["numero"])
+    return out
 
 
 def shift_marks(marks, pos, old, new):

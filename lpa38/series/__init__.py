@@ -9,6 +9,9 @@ Et, si la série en a besoin :
 - `controles(entry, records, blocks, root)` : ses contrôles, en liste de (contrôle, clé, détails) ;
   les détails vont dans `controles.json` sous la clé ;
 - `site(dossier, meta, records)` : ses pages du site (données, CSV), dans le dossier du document.
+- `suite_fiche(prec, suite, sources, warnings)` : si `parse_page` renvoie un enregistrement marqué
+  `_suite` (la fin d'une fiche commencée à la page précédente), `build` le lui passe avec
+  l'enregistrement précédent, pour qu'elle l'y verse.
 
 Chaque enregistrement a un `numero` unique dans le document : corrections, attentes et
 signalements le visent par lui.

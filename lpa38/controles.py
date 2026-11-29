@@ -182,3 +182,26 @@ def continuite_serie(entry, records, blocks, voisins):
     check = {"nom": "continuite-serie", "resultat": "avertissement" if zero or bad_len else "ok",
              "detail": " ; ".join(parts)}
     return check, details
+
+
+def pagination(empty_pages, blank_pages, known=()):
+    """Contrôle `pagination` : chaque page du PDF a au moins un bloc.
+
+    Une page sans bloc dont le contenu n'est pas extractible (un tableau en image, sans couche
+    texte) se reconnaît dans `ecarts_reconnus` : {"controle": "pagination", "pages": [17, 18],
+    "pourquoi": "…"}. Seules les pages listées sont reconnues ; une autre page sans bloc reste un
+    avertissement. Une page listée qui a retrouvé des blocs est ignorée, comme tout écart reconnu
+    qui ne correspond plus à rien, et le détail la cite."""
+    ok_pages = {p for k in known if k.get("controle") == "pagination" for p in k.get("pages", [])}
+    reconnues = [p for p in empty_pages if p in ok_pages]
+    open_ = [p for p in empty_pages if p not in ok_pages]
+    sans_objet = sorted(p for p in ok_pages if p not in empty_pages)
+    parts = [f"pages sans bloc : {open_}" if open_ else "chaque page a au moins un bloc"
+             + (", hors pages reconnues" if reconnues else "")]
+    if reconnues:
+        parts.append(f"pages sans bloc reconnues (contenu non extrait, absent de la sortie) : {reconnues}")
+    if sans_objet:
+        parts.append(f"pages reconnues qui ont un bloc (écart sans objet) : {sans_objet}")
+    if blank_pages:
+        parts.append(f"pages blanches dans le PDF : {blank_pages}")
+    return {"nom": "pagination", "resultat": "ok" if not open_ else "avertissement", "detail": " ; ".join(parts)}

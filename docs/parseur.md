@@ -66,7 +66,9 @@
 | Numéros de page imprimés décalés | `page_offset` | `parseur/zones.py` |
 | Champ de fiche mal lu, libellé séparé de sa valeur | `_parse_card`, `_rows` | `series/vm_t2/__init__.py` |
 | Libellé centré sur une valeur de plusieurs lignes, libellé sur deux lignes | `_left_fields`, `_blocks_by_gap` | `series/vm_t2/__init__.py` |
-| Fiche non reconnue : numéro seul à gauche, intitulé à sa droite (PLF 2022) | `side_titles`, `is_title` | `series/vm_t2/__init__.py` |
+| Fiche non reconnue : numéro seul à gauche, intitulé à sa droite (PLF 2022), ou aligné en haut sur un intitulé de plusieurs lignes (PLF 2020) | `side_titles`, `is_title` | `series/vm_t2/__init__.py` |
+| Fiche coupée par un changement de page : ses derniers champs, en haut de la page suivante, restés en paragraphes (PLF 2020) | `_card_continuation`, `suite_fiche` (appelé dans `build.py`) | `series/vm_t2/__init__.py` |
+| Grille du coût : nature imprimée dans une cellule fusionnée sur deux années, ou grille sans rangée de valeurs (PLF 2020) | `_parse_card` | `series/vm_t2/__init__.py` |
 | Montant, année, bénéficiaires mal interprétés | `parse_amount`, `parse_year`, `parse_beneficiaires` | `series/vm_t2/__init__.py` |
 | Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes (`CODES`) | `series/vm_t2/__init__.py` |
 | Même article, deux `entite` différentes | `entity_article` | `series/vm_t2/__init__.py` |
@@ -77,9 +79,10 @@
 
 | Besoin | Où |
 | --- | --- |
-| Contrôles `totaux-tableaux`, `continuite-serie` | `controles.py` |
+| Contrôles `totaux-tableaux`, `continuite-serie`, `pagination` (et ses pages reconnues) | `controles.py` |
 | Coquilles de forme (zéro de tête, virgule, n°, point), avec le passage du PDF | `coquilles.py` (`lpa38 coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
+| Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
 | Commandes `page`, `diff-corpus`, `regles`, `catalogue-ajouter`, `attentes-proposer`, `attentes-trier`, `attentes-ajouter` | `outils.py` |
 | Relecture : lots, constats, verdicts | `revue.py` |
 | Signalements (`signaler`, `signalements`) et leur contrôle | `signalements.py` |

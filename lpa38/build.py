@@ -94,10 +94,20 @@ def build(entry, root, voisins=None):
         # Si tout le contenu de la page a rejoint un bloc d'une page précédente, ce bloc reste le précédent.
         if any(b["type"] not in ("entete-page", "pied-page") for b in items):
             prev_items = items
+        kept = []
         for rec in recs:
             roles = rec.pop("_blocks")
-            rec["sources"] = {role: f"{entry['id']}#{b['id']}" for role, b in roles.items()}
+            sources = {role: f"{entry['id']}#{b['id']}" for role, b in roles.items()}
+            if rec.get("_suite"):
+                # Fin d'une fiche commencée plus haut : la série la verse dans la fiche précédente.
+                prev = kept[-1] if kept else (records[-1] if records else None)
+                if prev is not None:
+                    parser.suite_fiche(prev, rec, sources, warnings)
+                continue
+            rec["sources"] = sources
             rec["page"] = pno
+            kept.append(rec)
+        recs = kept
         for it in items:
             it.pop("_role", None)
         blocks.extend(items)
@@ -147,9 +157,7 @@ def build(entry, root, voisins=None):
                    f"pages sous 99 % : {bad_pages[:20] if bad_pages else 'aucune'}"},
         {"nom": "couverture-finale", "resultat": "ok" if final_missing == 0 and final_extra == 0 else "avertissement",
          "detail": f"après recollements : {final_missing} caractère(s) manquant(s), {final_extra} en trop"},
-        {"nom": "pagination", "resultat": "ok" if not empty_pages else "avertissement",
-         "detail": (f"pages sans bloc : {empty_pages}" if empty_pages else "chaque page a au moins un bloc")
-                   + (f" ; pages blanches dans le PDF : {blank_pages}" if blank_pages else "")},
+        controles.pagination(empty_pages, blank_pages, attentes.load_known(entry["id"], root)),
         {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
          "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"},
     ]
