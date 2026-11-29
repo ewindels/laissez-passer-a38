@@ -7,7 +7,7 @@ description: Faire relire l'extraction d'un document du corpus par des agents l�
 
 Une passe de lecture, puis un tri :
 
-1. **Lecture.** Des agents Haiku (`relecteur-lot`) relisent `texte.md`, par lots de pages, et signalent ce qui *a l'air* d'un défaut d'extraction. Ils ne voient pas le PDF.
+1. **Lecture.** Des agents Haiku (`relecteur-lot`) relisent le Markdown du document, avec les identifiants des blocs, par lots de pages, et signalent ce qui *a l'air* d'un défaut d'extraction. Ils ne voient pas le PDF.
 2. **Tri.** Tu tranches chaque constat sur le texte brut du PDF, que `revue-constats` met en face de l'extrait. Chaque constat confirmé devient une règle du parseur, une correction, ou est écarté. La relecture ne décide rien elle-même.
 
 **Ce que la relecture ne cherche plus**, parce que des outils le font sans modèle : les coquilles de forme (`lpa38 coquilles`), les totaux (contrôle `totaux-tableaux`), les chiffrages des fiches face aux tableaux (`coherence-chiffrages`), les codes inconnus de la série (contrôle `continuite-serie`), le texte manquant ou en trop (contrôles de couverture). Lance-les **avant** la relecture. La relecture cherche ce qu'un outil voit mal : une incohérence interne au document, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice`, qui dit ce qui, dans le texte, fait penser à un défaut.

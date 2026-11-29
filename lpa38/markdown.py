@@ -69,7 +69,7 @@ def table_caption(t, pages, suite=None):
     return " · ".join(parts)
 
 
-def _table(t, pages, suite=None):
+def _table(t, pages, suite=None, label=None):
     from .parseur.tableaux import is_group_row
     head = t.get("colonnes") or []
     rows = t["lignes"]
@@ -79,7 +79,7 @@ def _table(t, pages, suite=None):
     num = numeric_columns(t)
     head = list(head) + [""] * (width - len(head))
     out = []
-    cap = table_caption(t, pages, suite)
+    cap = " · ".join(x for x in (label, table_caption(t, pages, suite)) if x)
     if cap:
         out.append(f"_{cap}_\n")
     out.append("| " + " | ".join(_cell(c) for c in head) + " |")
@@ -96,16 +96,18 @@ def _table(t, pages, suite=None):
     return "\n".join(out)
 
 
-def _note_link(m):
-    # un appel de note renvoie à sa note, même si elle est imprimée plusieurs pages plus loin
-    return ("[", f"](#{m['note']})") if m.get("note") else None
-
-
 def _md_text(b):
-    return apply_marks(b.get("texte", ""), b.get("marques"), MD, link=_note_link)
+    return apply_marks(b.get("texte", ""), b.get("marques"), MD)
 
 
-def render_markdown(meta, blocks):
+def render_markdown(meta, blocks, records=(), ids=False):
+    """La vue Markdown d'un document.
+
+    Un tableau porte son identifiant dans sa légende : il mène à `tableaux/<id>.json` et `.csv`. Les
+    chiffrages des fiches n'en ont pas, leurs valeurs sont dans les enregistrements. Avec `ids`, chaque
+    bloc finit en plus par `{#id}` : c'est la forme que lisent les relecteurs (`revue.py`).
+    """
+    chiffrages = {r["sources"]["chiffrages"].split("#", 1)[1] for r in records if r["sources"].get("chiffrages")}
     fm = {
         "id": meta["id"],
         "titre": meta["titre"],
@@ -127,23 +129,26 @@ def render_markdown(meta, blocks):
         bid = b["id"]
         t = b["type"]
         if t == "titre":
-            out.append(f"{'#' * min(6, b['niveau'] + 1)} {b['texte']} {{#{bid}}}\n")
+            lines = [f"{'#' * min(6, b['niveau'] + 1)} {b['texte']}"]
         elif t == "liste":
-            out.append(f"- {_md_text(b)} {{#{bid}}}\n")
+            lines = [f"- {_md_text(b)}"]
         elif t == "note":
-            out.append(f"> {_md_text(b)} {{#{bid}}}\n")
+            lines = [f"> {_md_text(b)}"]
         elif t == "sommaire":
-            for e in b["entrees"]:
-                out.append(f"{'  ' * (e['niveau'] - 1)}- [{e['texte']}](#{e['cible']}) — p. {e['page']}")
-            out.append(f"{{#{bid}}}\n")
+            lines = [f"{'  ' * (e['niveau'] - 1)}- {e['texte']} — p. {e['page']}" for e in b["entrees"]]
         elif t == "tableau":
             pages = [b["page"]] + [x["page"] for x in b.get("suite", [])]
-            out.append(_table(b["tableau"], pages, b.get("suite")))
-            out.append(f"{{#{bid}}}\n")
+            label = None if bid in chiffrages else f"Tableau {bid}"
+            lines = [_table(b["tableau"], pages, b.get("suite"), label)]
         elif t == "champs":
-            for c in b["champs"]:
-                out.append(f"- **{c['libelle']}** : {c['valeur']}")
-            out.append(f"{{#{bid}}}\n")
+            lines = [f"- **{c['libelle']}** : {c['valeur']}" for c in b["champs"]]
         else:
-            out.append(f"{_md_text(b)} {{#{bid}}}\n")
+            lines = [_md_text(b)]
+        if ids:
+            # après une liste ou un tableau, l'identifiant a sa propre ligne
+            if t in ("sommaire", "tableau", "champs"):
+                lines.append(f"{{#{bid}}}")
+            else:
+                lines[-1] += f" {{#{bid}}}"
+        out.append("\n".join(lines) + "\n")
     return "\n".join(out) + "\n"

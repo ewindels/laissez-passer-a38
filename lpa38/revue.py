@@ -18,6 +18,7 @@ import os
 import re
 
 from . import depot
+from .markdown import render_markdown
 
 TYPES = {
     "phrase-coupee": "un paragraphe s'arrête au milieu d'une phrase, ou une phrase est coupée en deux blocs",
@@ -77,7 +78,7 @@ def prepare(entry, root, pages_spec=None, max_chars=12000, mode=None):
     la suite (une seconde passe sur d'autres pages), `mode="nouvelle"` repart de zéro (lots, constats
     et verdicts effacés).
     """
-    from .__main__ import doc_dir
+    from .__main__ import doc_dir, load_output
     p = _paths(root, entry["id"])
     for k in ("lots", "constats", "pages", "verifs"):
         os.makedirs(p[k], exist_ok=True)
@@ -91,7 +92,10 @@ def prepare(entry, root, pages_spec=None, max_chars=12000, mode=None):
         for f in glob.glob(os.path.join(p["lots"], "*.md")) + glob.glob(os.path.join(p["constats"], "*.json")) \
                 + glob.glob(os.path.join(p["verifs"], "*.json")):
             os.remove(f)
-    md = open(os.path.join(doc_dir(entry), "texte.md")).read()
+    blocks, records = load_output(entry)
+    meta = _load_json(os.path.join(doc_dir(entry), "document.json"))
+    # les relecteurs citent les blocs : leurs lots portent les identifiants, que texte.md n'a pas
+    md = render_markdown(meta, blocks, records, ids=True)
     _, pages = split_pages(md)
     wanted = _pages_spec(pages_spec) or set(pages)
     lots, cur, size = [], [], 0

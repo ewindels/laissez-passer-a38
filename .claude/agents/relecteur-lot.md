@@ -20,7 +20,7 @@ Tu relis la transcription Markdown de quelques pages d'un document public franç
 - Un tableau est précédé d'une légende en italique (unité, pages). Une rangée en gras (`| **Suppressions votées** | | |`) est un regroupement de lignes, pas une erreur.
 - `- **Création** : 2009` dans une fiche : un couple libellé / valeur.
 - Un tableau peut couvrir plusieurs pages (« tableau sur les pages 214 à 215 · page 215 à partir de la ligne 19 ») : c'est voulu. **Toutes ses lignes sont rangées sous sa première page**, même celles imprimées sur les pages suivantes. Sous le marqueur de la page suivante, tu ne vois que ce qui vient après le tableau : ce n'est pas un manque.
-- Un appel de note est un lien vers sa note : `<sup>[1](#p011-b17)</sup>`. La note peut être imprimée plusieurs pages plus loin, hors de ton lot : ce n'est pas un manque.
+- Un appel de note est en exposant (`<sup>1</sup>`), et sa note porte le même numéro. La note peut être imprimée plusieurs pages plus loin, hors de ton lot : ce n'est pas un manque.
 
 ## À signaler
 

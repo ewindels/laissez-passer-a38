@@ -257,7 +257,7 @@ def build(entry, root, voisins=None):
             for r in records:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
     with open(os.path.join(out, "texte.md"), "w") as f:
-        f.write(render_markdown(meta, blocks))
+        f.write(render_markdown(meta, blocks, records))
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
                    "corrections": corr_res, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,

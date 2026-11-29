@@ -229,7 +229,7 @@ Une fiche de formulaire (libellé et valeur) se transcrit en couples, dans l'ord
 
 ## 6. `texte.md`
 
-Markdown courant (CommonMark + tableaux GFM), lisible tel quel par un humain ou un agent :
+Markdown courant (CommonMark + tableaux GFM). Il sert d'abord aux agents : on le lit tel quel, ou on y cherche avec `grep`. Il ne porte que ce qui aide à le lire. Les adresses des blocs sont dans `blocs.jsonl`.
 
 ```markdown
 ---
@@ -244,20 +244,21 @@ statut: controle
 
 <!-- page 61 -->
 
-### 110256 – Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie {#p061-b03}
+### 110256 – Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie
 
-Finalité : Aider certains espaces géographiques (Outre-mer) {#p061-b04}
+Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | | Réalisation 2024 | Prévision 2025 | Prévision 2026 |
 | --- | --- | --- | --- |
 | Impact budgétaire (M€) | 15 | 12 | 12 |
-{#p061-t1}
 ```
 
 - Les marqueurs `<!-- page N -->` signalent les changements de page.
-- Les identifiants suivent la syntaxe d'attributs `{#id}` (comprise par Pandoc et markdown-it-attrs).
+- Les blocs n'ont pas d'identifiant. Seul un tableau porte le sien, dans sa légende (`Tableau p015-t1`) : il mène à `tableaux/p015-t1.json` et `.csv`. Les chiffrages des fiches n'en ont pas : leurs valeurs sont dans `enregistrements.jsonl`, sous le numéro de la fiche.
+- Pour citer un bloc précis, on cherche son texte dans `blocs.jsonl`.
+- Pas de liens internes : ils servent à la lecture en HTML, et le site les construit à partir des blocs.
 - Les en-têtes et pieds de page répétés sont retirés de cette vue.
-- Les marques deviennent `**gras**`, `*italique*` et `<sup>1</sup>`. Le sommaire devient une liste de liens `[Introduction](#p006-b02) — p. 6`, et une note une citation (`> [1] …`).
+- Les marques deviennent `**gras**`, `*italique*` et `<sup>1</sup>`. Le sommaire devient une liste (`Introduction — p. 6`), et une note une citation (`> [1] …`). Un appel de note reste en exposant : sa note porte le même numéro, parfois plusieurs pages plus loin, et un numéro peut resservir dans le document.
 - Un fichier `llms.txt` à la racine du site listera les collections et l'adresse de chaque `texte.md`.
 
 ## 7. Tableaux
@@ -304,15 +305,14 @@ Si la première rangée de la page suivante ne remplit qu'une cellule, et pas la
 
 ### En Markdown
 
-Un tableau devient un tableau GFM. La légende (titre, unité, pages) passe en italique au-dessus, et l'en-tête vient de `colonnes`. Les colonnes de nombres sont alignées à droite, une rangée de regroupement est en gras, et les notes suivent le tableau :
+Un tableau devient un tableau GFM. La légende (identifiant, titre, unité, pages) passe en italique au-dessus, et l'en-tête vient de `colonnes`. Les colonnes de nombres sont alignées à droite, une rangée de regroupement est en gras, et les notes suivent le tableau :
 
 ```markdown
-*(en millions d’euros) · tableau sur les pages 15 à 16*
+_Tableau p015-t1 · (en millions d’euros) · tableau sur les pages 15 à 16_
 
 | Missions | Prévision PLF 2025 | Exécution PLF 2026 | Évolution spontanée | Changement de méthode | Commentaire |
 | --- | ---: | ---: | ---: | ---: | --- |
 | Action extérieure de l’État | 0 | 0 | 0 | 0 |  |
-{#p015-t1}
 ```
 
 ### Ce qui est réimprimé en haut de page
@@ -584,7 +584,7 @@ Comme toute la sortie est dans git, la vraie revue d'un changement du parseur re
 
 ### La relecture par un modèle
 
-Le skill `relire-extraction` fait relire `texte.md` par des agents légers (`relecteur-lot`), qui signalent ce qui *a l'air* d'un défaut. Chaque constat est ensuite tranché sur le texte brut du PDF (`lpa38 revue-constats`, puis `lpa38 revue-verdict`). Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. Ce qu'un outil vérifie sans modèle (couverture, totaux, chiffrages, codes de la série, coquilles de forme) n'est pas demandé aux relecteurs. On leur demande ce qu'un outil voit mal : une incohérence interne, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice` : ce qui, dans le texte, fait penser à un défaut. La relecture ne modifie jamais le corpus : c'est l'humain qui transforme un constat en règle, en correction, ou l'écarte.
+Le skill `relire-extraction` fait relire le Markdown du document, avec en plus l'identifiant `{#id}` à la fin de chaque bloc (dans les lots seulement, pas dans `texte.md`), par des agents légers (`relecteur-lot`), qui signalent ce qui *a l'air* d'un défaut. Chaque constat est ensuite tranché sur le texte brut du PDF (`lpa38 revue-constats`, puis `lpa38 revue-verdict`). Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. Ce qu'un outil vérifie sans modèle (couverture, totaux, chiffrages, codes de la série, coquilles de forme) n'est pas demandé aux relecteurs. On leur demande ce qu'un outil voit mal : une incohérence interne, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice` : ce qui, dans le texte, fait penser à un défaut. La relecture ne modifie jamais le corpus : c'est l'humain qui transforme un constat en règle, en correction, ou l'écarte.
 
 ## 13. Sources HTML
 
