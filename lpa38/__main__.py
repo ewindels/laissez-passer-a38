@@ -3,6 +3,14 @@
     python -m lpa38 build [<doc-id>…] [--details]
                                             construit les documents dans corpus/, en parallèle ; sortie
                                             courte (contrôles non « ok » seulement), sauf avec --details
+    python -m lpa38 ingerer <doc-id>… [--depuis <doc-id>]
+                                            fait entrer un ou plusieurs documents, sans agent : entrée du
+                                            catalogue sur le modèle de l'édition construite la plus proche
+                                            (ou de --depuis), construction, coquilles de la source que le PDF
+                                            imprime bien, attentes reprises de l'édition voisine, acceptation ;
+                                            puis dit s'il faut un agent. Une série : plf-{2006..2019}-vm-t2
+    python -m lpa38 accepter [<doc-id>…]    signale (nature controle-accepte) chaque contrôle en avertissement
+                                            sous son seuil, retire ceux qui n'ont plus lieu, puis reconstruit
     python -m lpa38 site [<doc-id>…]        génère le site HTML dans dist/site/
     python -m lpa38 resume <doc-id> [--anomalies]
                                             structure d'un document construit : plan, tableaux, notes, contrôles ;
@@ -16,14 +24,6 @@
                                             ce que la sortie a changé depuis le dernier commit, bloc par bloc
                                             et cellule par cellule (à lire après une règle du parseur)
     python -m lpa38 regles [<doc-id>…]          combien de fois chaque règle du parseur a agi, par document
-    python -m lpa38 coquilles <doc-id> [--ecrire]
-                                            repère les coquilles de forme de la source (millier, zéro de tête,
-                                            virgule, n°, point) ; --ecrire les ajoute aux corrections
-    python -m lpa38 catalogue-ajouter <nouvel-id> --depuis <doc-id>
-                                            ajoute une entrée au catalogue sur le modèle d'une autre édition
-    python -m lpa38 attentes-proposer <doc-id> [--depuis <doc-id>] [--forcer]
-                                            attentes de départ : celles de l'édition voisine qui passent (même
-                                            sur un bloc renuméroté), le nombre de fiches et le sommaire
     python -m lpa38 attentes-trier <doc-id> [--retirer 2,4-5]
                                             liste les attentes numérotées, en retire
     python -m lpa38 attentes-ajouter <doc-id> '<json>' […] | --lot fichier.jsonl
@@ -62,6 +62,7 @@ import argparse
 import datetime
 import json
 import os
+import re
 import sys
 import time
 
@@ -107,16 +108,26 @@ def resolve(entry, cible, champ):
 
 
 def voisins(entry, cat):
-    """Numéros des fiches des éditions liées, tels qu'ils sont dans corpus/ (avant cette construction)."""
+    """Numéros des fiches des éditions liées, tels qu'ils sont dans corpus/ (avant cette construction).
+
+    Une édition liée sans fiche lue (son parseur ne la reconnaît pas encore) ne sert pas de repère :
+    on suit le lien dans la même direction jusqu'à une édition qui en a.
+    """
     out = {}
     for lien in entry.get("liens", []):
-        other = cat.get(lien["cible"])
-        if not other:
-            continue
-        rp = os.path.join(doc_dir(other), "enregistrements.jsonl")
-        if os.path.exists(rp):
-            with open(rp) as f:
-                out[other["id"]] = {json.loads(l).get("numero") for l in f if l.strip()} - {None}
+        other, vus = cat.get(lien["cible"]), set()
+        while other and other["id"] not in vus:
+            vus.add(other["id"])
+            rp = os.path.join(doc_dir(other), "enregistrements.jsonl")
+            nums = set()
+            if os.path.exists(rp):
+                with open(rp) as f:
+                    nums = {json.loads(l).get("numero") for l in f if l.strip()} - {None}
+            if nums:
+                out[other["id"]] = nums
+                break
+            suite = next((l["cible"] for l in other.get("liens", []) if l["type"] == lien["type"]), None)
+            other = cat.get(suite)
     return out
 
 
@@ -336,6 +347,149 @@ def cmd_corriger(rest, cat):
     return 0
 
 
+def _statut_actuel(entry):
+    p = os.path.join(doc_dir(entry), "document.json")
+    return json.load(open(p))["verification"]["statut"] if os.path.exists(p) else None
+
+
+def _quiet(fn, *a):
+    """Lance fn en gardant sa sortie ; rend (résultat, lignes de sortie)."""
+    import contextlib
+    import io
+    buf = io.StringIO()
+    with contextlib.redirect_stdout(buf):
+        r = fn(*a)
+    return r, buf.getvalue().splitlines()
+
+
+def cmd_accepter(ids, cat):
+    """Met à jour les signalements `controle-accepte` de chaque document, puis le reconstruit."""
+    from . import acceptation
+    for i in ids:
+        acceptation.accepter(ROOT, cat[i], doc_dir(cat[i]))
+    _, lines = _quiet(cmd_build, ids, cat)
+    for l in lines:
+        if not l.startswith("   ·"):
+            print(l)
+    return 0
+
+
+def _source_voisine(doc_id, cat):
+    """L'édition construite la plus proche de `doc_id` dans la même série (même identifiant, autre millésime)."""
+    m = re.search(r"(19|20)\d\d", doc_id)
+    if not m:
+        return None
+    forme = re.compile(re.escape(doc_id[:m.start()]) + r"((?:19|20)\d\d)" + re.escape(doc_id[m.end():]) + "$")
+    annee = int(m.group(0))
+    proches = sorted((abs(int(f.group(1)) - annee), i) for i in cat if i != doc_id and (f := forme.match(i))
+                     and os.path.exists(os.path.join(doc_dir(cat[i]), "document.json")))
+    return proches[0][1] if proches else None
+
+
+def _ingerer_un(doc_id, src, cat):
+    """Fait entrer un document ; rend (statut, catalogue à jour, lignes du compte rendu)."""
+    from . import acceptation, attentes, coquilles, outils
+    out = []
+    if doc_id not in cat:
+        src = src or _source_voisine(doc_id, cat)
+        if not src:
+            raise SystemExit(f"{doc_id} n'est pas au catalogue, et aucune édition de sa série n'est construite : "
+                             "ajoute son entrée à la main, ou donne --depuis <édition voisine>.")
+        _quiet(outils.catalogue_ajouter, ROOT, doc_id, src)
+        cat = catalogue()
+        from . import depot
+        if not os.path.exists(depot.source_path(ROOT, cat[doc_id]["fichier_local"])):
+            raise SystemExit(f"{doc_id} : PDF absent ({cat[doc_id]['fichier_local']}). "
+                             "Dépose-le, ou corrige fichier_local dans catalogue.json.")
+        out.append(f"inscrit au catalogue sur le modèle de {src}")
+    entry = cat[doc_id]
+    linked = [l["cible"] for l in entry.get("liens", [])
+              if l["cible"] in cat and os.path.exists(os.path.join(doc_dir(cat[l["cible"]]), "document.json"))]
+    src = src or _source_voisine(doc_id, cat)
+    before = {i: _statut_actuel(cat[i]) for i in linked}
+
+    _quiet(cmd_build, [doc_id], cat)
+    blocks, records = load_output(entry)
+    n, ecartees = coquilles.ecrire(entry, ROOT, blocks, records, voisins(entry, cat))
+    out.append(f"coquilles de la source : {n} écrite(s)" + (f", {ecartees} écartée(s) (passage introuvable dans le PDF)"
+                                                            if ecartees else ""))
+    if src and not os.path.exists(attentes.path_for(doc_id, ROOT)) and attentes.load(src, ROOT):
+        _quiet(cmd_build, [doc_id], cat)
+        blocks, records = load_output(entry)
+        _, lines = _quiet(outils.attentes_proposer, ROOT, entry, src, blocks, records)
+        out.append(f"attentes reprises de {src} : " + (lines[0] if lines else "aucune"))
+    _quiet(cmd_build, [doc_id], cat)
+    _quiet(acceptation.accepter, ROOT, entry, doc_dir(entry))
+    _quiet(cmd_build, [doc_id] + linked, cat)
+    # une édition liée qui était acceptée peut voir changer un détail (codes connus de la série)
+    redo = [i for i in linked if before[i] == "accepte" and _statut_actuel(cat[i]) == "brut"]
+    if redo:
+        _quiet(cmd_accepter, redo, cat)
+
+    meta = json.load(open(os.path.join(doc_dir(entry), "document.json")))
+    v = meta["verification"]
+    out.insert(0, f"{doc_id} : {v['statut']} · {meta['provenance']['pages']} pages, {len(blocks)} blocs, "
+                  f"{len(records)} enregistrements")
+    for c in v["controles"]:
+        if c["resultat"] not in ("ok", "non-lance"):
+            out.append(f"  [{c['resultat']}] {c['nom']} : {c['detail'][:200]}")
+    if meta.get("a_completer"):
+        out.append("  à compléter : " + ", ".join(meta["a_completer"]))
+    for i in redo:
+        out.append(f"  édition liée {i} : acceptation refaite, {_statut_actuel(cat[i])}")
+    return v["statut"], cat, out
+
+
+def cmd_ingerer(rest, cat):
+    """Fait entrer une ou plusieurs éditions, sans agent.
+
+    Pour chaque document : 1. catalogue, sur le modèle de `--depuis` ou de l'édition construite la plus
+    proche de la même série ; 2. construction ; 3. coquilles de la source, enregistrées d'office
+    (`coquille-source`, jamais silencieuses) ; 4. attentes de départ reprises de l'édition voisine, si le
+    document n'en a pas ; 5. acceptation : les contrôles en avertissement sous leur seuil deviennent des
+    signalements `controle-accepte` ; 6. reconstruction du document et de ses éditions liées.
+    Plusieurs documents se traitent en partant des éditions déjà construites : chacun sert de modèle au
+    suivant. Un échec (PDF absent) n'arrête pas les autres. Sortie : le statut de chacun, puis le bilan.
+    """
+    src = rest[rest.index("--depuis") + 1] if "--depuis" in rest else None
+    ids = [r for r in rest if not r.startswith("--") and r != src]
+    if not ids:
+        sys.exit("usage : lpa38 ingerer <doc-id>… [--depuis <doc-id>]")
+
+    def distance(i):
+        voisine = _source_voisine(i, cat)
+        if i in cat or not voisine:
+            return 0
+        an = lambda x: int(re.search(r"(19|20)\d\d", x).group(0))
+        return abs(an(i) - an(voisine))
+
+    statuts, echecs, reste = {}, {}, list(ids)
+    while reste:
+        doc_id = min(reste, key=distance)  # l'édition la plus proche d'une édition construite d'abord
+        reste.remove(doc_id)
+        try:
+            statuts[doc_id], cat, lines = _ingerer_un(doc_id, src if len(ids) == 1 else None, cat)
+        except SystemExit as e:
+            echecs[doc_id] = str(e)
+            print(f"{doc_id} : échec · {e}")
+            continue
+        print("\n".join(lines if len(ids) == 1 else [l for l in lines if not l.startswith(("coquilles", "attentes", "inscrit"))]))
+    if len(ids) > 1:
+        par = {}
+        for i, s in statuts.items():
+            par.setdefault(s, []).append(i)
+        print("\nBilan : " + " · ".join(f"{s} {len(v)}" for s, v in sorted(par.items()))
+              + (f" · échec {len(echecs)}" if echecs else ""))
+        if par.get("brut"):
+            print("brut : " + " ".join(sorted(par["brut"])))
+    bruts = [i for i, s in statuts.items() if s == "brut"]
+    if bruts:
+        print("Au-dessus des seuils : il faut un agent (skill nouveau-document, étape 3).")
+    elif not echecs:
+        print("Rien d'autre à faire. Ce qui reste est dans les signalements, pour la revue de série.")
+    return 1 if bruts or echecs else 0
+
+
 def main(argv):
     if len(argv) < 2:
         print(__doc__)
@@ -346,6 +500,10 @@ def main(argv):
         details = "--details" in rest
         ids = [r for r in rest if not r.startswith("--")]
         cmd_build(ids or list(cat), cat, details)
+    elif cmd == "ingerer":
+        return cmd_ingerer(rest, cat)
+    elif cmd == "accepter":
+        return cmd_accepter(rest or [i for i in cat if os.path.exists(os.path.join(doc_dir(cat[i]), "document.json"))], cat)
     elif cmd == "site":
         from .site import build_site
         build_site([cat[i] for i in (rest or list(cat))], ROOT)
@@ -367,17 +525,6 @@ def main(argv):
     elif cmd == "regles":
         from . import outils
         return outils.regles([cat[i] for i in (rest or list(cat))], doc_dir)
-    elif cmd == "catalogue-ajouter":
-        from . import outils
-        if "--depuis" not in rest:
-            sys.exit("usage : catalogue-ajouter <nouvel-id> --depuis <doc-id>")
-        return outils.catalogue_ajouter(ROOT, rest[0], rest[rest.index("--depuis") + 1])
-    elif cmd == "attentes-proposer":
-        from . import outils
-        entry = cat[rest[0]]
-        blocks, records = load_output(entry)
-        src = rest[rest.index("--depuis") + 1] if "--depuis" in rest else None
-        return outils.attentes_proposer(ROOT, entry, src, blocks, records, "--forcer" in rest)
     elif cmd == "attentes-trier":
         from . import outils
         opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
@@ -416,11 +563,6 @@ def main(argv):
         skip = {opt("--nature"), opt("--etiquette")}
         ids = [r for r in rest if not r.startswith("--") and r not in skip]
         return signalements.listing(ROOT, [cat[i] for i in (ids or list(cat))], opt("--nature"), opt("--etiquette"))
-    elif cmd == "coquilles":
-        from . import coquilles
-        entry = cat[rest[0]]
-        blocks, records = load_output(entry)
-        return coquilles.main(entry, ROOT, blocks, records, voisins(entry, cat), "--ecrire" in rest)
     elif cmd in ("revue-preparer", "revue-fusionner", "revue-pages", "revue-constats", "revue-verdict"):
         from . import revue
         return revue.main(cmd, rest, cat, ROOT)

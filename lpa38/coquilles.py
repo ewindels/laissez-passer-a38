@@ -1,24 +1,20 @@
-"""Repérer les coquilles de forme de la source, et proposer leurs corrections.
+"""Repérer les coquilles de forme de la source, et les enregistrer comme corrections.
 
-    python -m lpa38 coquilles <doc-id> [--ecrire]
-
-Ce que l'outil cherche (des écarts de forme, jamais le fond) :
+Appelé par `lpa38 ingerer`. Ce que l'outil cherche (des écarts de forme, jamais le fond) :
 - `zero-de-tete` : un code de cinq chiffres (« 40101 ») qui n'existe que précédé d'un zéro
   (« 040101 ») dans les fiches du document ou des éditions voisines ;
 - `virgule` : une virgule collée entre deux mots (« alinéa,156 bis ») ;
 - `numero` : « n°2023 » pour « n° 2023 » ;
 - `point` : un point collé à la phrase suivante (« ».Toute »).
 
-Un nombre sans espace de millier (« 6589 ») n'est plus une coquille à corriger : la cellule garde le
+Un nombre sans espace de millier (« 6589 ») n'est pas une coquille à corriger : la cellule garde le
 texte imprimé, et sa valeur numérique est dans `valeurs` (tableaux) ou `valeur` (enregistrements).
 
-Chaque proposition est suivie du passage du texte brut du PDF où elle se trouve (⏎ marque un saut
-de ligne) : on vérifie sans relancer `lpa38 page … --pdf`.
-
-Sans `--ecrire`, l'outil liste ses propositions. Avec `--ecrire`, il les ajoute à
-`corrections/<doc-id>.jsonl`, de nature `coquille-source`, avec un motif type : la correction reste
-visible, jamais silencieuse. Les propositions déjà enregistrées sont ignorées. Relis la liste
-avant d'écrire : un faux positif se retire ensuite de corrections/ à la main.
+Une proposition n'est écrite que si le texte brut du PDF imprime bien le passage : c'est la preuve
+que la coquille vient de la source, pas de l'extraction. Elle va dans `corrections/<doc-id>.jsonl`,
+de nature `coquille-source`, avec un motif type et l'auteur « lpa38 coquilles » : la correction
+reste visible, jamais silencieuse. Les propositions déjà enregistrées sont ignorées ; un faux
+positif se retire en revue de série (`lpa38 corriger <doc-id> --retirer <id>`).
 
 Une cellule est désignée par sa rangée (`lignes[0=Total][2]`) quand une colonne la désigne sans
 ambiguïté, pour que la correction survive à un changement du nombre de rangées.
@@ -26,7 +22,6 @@ ambiguïté, pour que la correction survive à un changement du nombre de rangé
 
 import collections
 import datetime
-import json
 import re
 
 from . import controles, corrections
@@ -140,22 +135,17 @@ def pdf_excerpt(pages_text, needle, width=60):
     return None
 
 
-def main(entry, root, blocks, records, voisins, write):
+def ecrire(entry, root, blocks, records, voisins):
+    """Enregistre les coquilles que le PDF imprime bien. Rend (écrites, écartées)."""
     import pymupdf
     from . import depot
-    props = find(blocks, records, voisins)
-    existing = corrections.load(entry["id"], root)
-    props = [p for p in props if not _already(existing, p)]
-    by_type = collections.Counter(p["type"] for p in props)
-    print(f"{entry['id']} : {len(props)} coquille(s) proposée(s) {dict(by_type)}")
-    doc = pymupdf.open(depot.source_path(root, entry["fichier_local"])) if props else None
+    props = [p for p in find(blocks, records, voisins) if not _already(corrections.load(entry["id"], root), p)]
+    if not props:
+        return 0, 0
+    doc = pymupdf.open(depot.source_path(root, entry["fichier_local"]))
     by_id = {b["id"]: b for b in blocks}
-    cache = {}
+    cache, today, n = {}, datetime.date.today().isoformat(), 0
     for p in props:
-        if "chercher" in p:
-            print(f"  [{p['type']}] {p['bloc']} texte : « {p['chercher']} » -> « {p['remplacer']} »")
-        else:
-            print(f"  [{p['type']}] {p['bloc']} {p['champ']} : « {p['avant']} » -> « {p['apres']} »")
         b = by_id.get(p["bloc"], {})
         pages = [b.get("page")] + [x["page"] for x in b.get("suite", [])]
         texts = [(pg, cache.setdefault(pg, doc[pg - 1].get_text())) for pg in pages if pg]
@@ -169,19 +159,14 @@ def main(entry, root, blocks, records, voisins, write):
             while z < len(needle) and not needle[z].isspace():
                 z += 1
             needle = needle[a:z]
-        hit = pdf_excerpt(texts, needle)
-        print(f"      PDF p.{hit[0]} : …{hit[1]}…" if hit else "      PDF : passage introuvable tel quel (lpa38 page … --pdf)")
-    if write and props:
-        today = datetime.date.today().isoformat()
-        for p in props:
-            c = {"bloc": p["bloc"], "champ": p["champ"]}
-            if "chercher" in p:
-                c.update(chercher=p["chercher"], remplacer=p["remplacer"])
-            else:
-                c.update(avant=p["avant"], apres=p["apres"])
-            c.update(nature="coquille-source", motif=p["motif"], auteur="lpa38 coquilles", date=today)
-            corrections.append(entry["id"], root, c)
-        print(f"{len(props)} correction(s) ajoutée(s) à corrections/{entry['id']}.jsonl ; reconstruis le document.")
-    elif props:
-        print("Relis la liste, puis relance avec --ecrire pour les enregistrer.")
-    return 0
+        if not pdf_excerpt(texts, needle):
+            continue
+        c = {"bloc": p["bloc"], "champ": p["champ"]}
+        if "chercher" in p:
+            c.update(chercher=p["chercher"], remplacer=p["remplacer"])
+        else:
+            c.update(avant=p["avant"], apres=p["apres"])
+        c.update(nature="coquille-source", motif=p["motif"], auteur="lpa38 coquilles", date=today)
+        corrections.append(entry["id"], root, c)
+        n += 1
+    return n, len(props) - n

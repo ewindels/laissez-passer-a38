@@ -83,7 +83,10 @@
 | Coquilles de forme (zéro de tête, virgule, n°, point), avec le passage du PDF | `coquilles.py` (`lpa38 coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
-| Commandes `page`, `diff-corpus`, `regles`, `catalogue-ajouter`, `attentes-proposer`, `attentes-trier`, `attentes-ajouter` | `outils.py` |
+| Commandes `page`, `diff-corpus`, `regles`, `attentes-trier`, `attentes-ajouter` ; entrée du catalogue et attentes de départ pour `ingerer` | `outils.py` |
+| Commandes `ingerer` et `accepter` | `__main__.py` (`cmd_ingerer`, `cmd_accepter`) |
+| Statut `accepte` : seuils des contrôles, signalements `controle-accepte` | `acceptation.py` |
+| Coquilles de la source, écrites par `ingerer` | `coquilles.py` |
 | Relecture : lots, constats, verdicts | `revue.py` |
 | Signalements (`signaler`, `signalements`) et leur contrôle | `signalements.py` |
 

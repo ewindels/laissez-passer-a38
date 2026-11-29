@@ -153,8 +153,9 @@ https://laissez-passer-a38.fr/d/plf-2026-vm-t2#p061-b04
 - `cite-seulement` : document protégé (étude universitaire, think tank sans licence libre). On publie les métadonnées et les courts extraits nécessaires à une citation, pas le texte intégral.
 
 **`verification.statut`**, du plus faible au plus fort :
-- `brut` : extrait, aucun contrôle passé.
-- `controle` : tous les contrôles automatiques passent, ou leurs avertissements sont listés.
+- `brut` : extrait ; au moins un contrôle en avertissement au-dessus de son seuil (section 11).
+- `accepte` : les contrôles en avertissement restent sous leur seuil, et chacun a son signalement `controle-accepte` (section 11). Publiable : le défaut est rare, et il est noté pour la revue de série.
+- `controle` : tous les contrôles automatiques passent (les écarts de la source reconnus sont listés).
 - `relu` : un humain a comparé l'extraction au PDF. On note qui et quand.
 
 ## 5. `blocs.jsonl`
@@ -426,7 +427,7 @@ Les référentiels donnent un identifiant à ce qui revient d'un document à l'a
 
 ## 11. Contrôles automatiques
 
-Un document passe en `controle` quand ces vérifications passent :
+Un document passe en `controle` quand toutes ces vérifications passent, en `accepte` quand celles qui échouent restent sous leur seuil (plus bas) :
 
 | Contrôle | Ce qu'il vérifie |
 | --- | --- |
@@ -439,7 +440,21 @@ Un document passe en `controle` quand ces vérifications passent :
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
 | `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » ne comptent pas ; la somme part du dernier groupe ou du dernier total. Une colonne avec « nc » ou « nd » n'est pas vérifiable. Les écarts sont dans `controles.json` (`totaux`). |
 | `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît dans `ecarts_reconnus` (section 12). Les écarts sont dans `controles.json` (`chiffrages`). |
-| `continuite-serie` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `serie`). Avertissement si un code de tableau n'est un numéro de la série qu'avec un zéro de tête (« 40101 » pour « 040101 »), ou si un numéro de fiche n'a pas la longueur habituelle. Les éditions voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. |
+| `continuite-serie` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `serie`). Avertissement si un code de tableau n'est un numéro de la série qu'avec un zéro de tête (« 40101 » pour « 040101 »), si un numéro de fiche n'a pas la longueur habituelle, ou si l'édition lit moins de 80 % des fiches de ses voisines (le parseur ne reconnaît pas ses fiches : jamais accepté). Les éditions voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. |
+
+**Accepter un avertissement rare.** Un document n'attend pas d'être parfait pour entrer : un défaut rare se note, et se règle plus tard avec ceux des autres éditions (revue de série, skill `revue-serie`). Un contrôle en avertissement est accepté s'il reste strictement sous son seuil (`lpa38/acceptation.py`, `SEUILS`) :
+
+| Contrôle | Mesure | Seuil |
+| --- | --- | --- |
+| `couverture-texte` | caractères du PDF manquants / caractères du PDF | 0,1 % |
+| `couverture-finale` | caractères manquants ou en trop après recollements / caractères du PDF | 0,1 % |
+| `pagination` | pages sans bloc non reconnues / pages | 1 % |
+| `ordre-lecture` | avertissements de lecture / fiches | 1 % |
+| `totaux-tableaux` | tableaux dont un total ne retombe pas / tableaux | 1 % |
+| `continuite-serie` | codes sans zéro de tête et numéros de longueur inhabituelle / fiches | 1 % |
+| `coherence-chiffrages` | écarts non reconnus / fiches | 1 % |
+
+`empreinte`, `corrections`, `attentes` et `signalements` ne s'acceptent jamais : ils gardent la surcouche du dépôt. `lpa38 accepter <doc-id>` écrit un signalement `controle-accepte` par contrôle accepté, avec son `detail` exact, et retire ceux qui n'ont plus lieu. Si le détail change (une régression, ou un défaut en partie réglé), le document repasse en `brut` jusqu'à ce qu'on relance `lpa38 accepter` : le signalement dit toujours ce qui reste. Le contrôle `acceptation` résume ce qui est accepté, et ce qui ne l'est pas.
 
 `controles.json` donne aussi la couverture page par page. Quand une page perd ou gagne des caractères, `manquants_car` et `en_trop_car` les listent (« é×3 1×2 ) »), pour trouver le passage sans script.
 
@@ -453,7 +468,7 @@ On se pose une question : **ce cas reviendra-t-il dans un autre document ?**
 - **Correction à la main** quand c'est un accident propre à un document : une cellule mal rangée, un en-tête ambigu dans la source, un défaut d'extraction sur une page. Si la règle ne se justifie que par « page 17 de ce PDF… », c'est une correction.
 - **Entre les deux**, un cas vu une seule fois mais qui pourrait revenir : on le corrige à la main, et on en fait une règle la deuxième fois qu'on le croise.
 
-**Un défaut déjà vu se règle, il ne se reconduit pas.** « Même défaut qu'en 2022 » n'est pas une raison de le laisser : c'est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on met à jour ce qui, dans ces documents, cite un identifiant qui a bougé (attentes, corrections, `ecarts_reconnus`, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut-extraction`, dans **chaque** document touché, et on le retire quand il est réglé.
+**Un défaut déjà vu se règle, il ne se reconduit pas, mais en revue de série.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant : c'est moins cher de régler un défaut une fois pour dix éditions que dix fois. La revue de série (skill `revue-serie`) reprend les signalements de tout le corpus : « même défaut qu'en 2022 » y est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on met à jour ce qui, dans ces documents, cite un identifiant qui a bougé (attentes, corrections, `ecarts_reconnus`, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut-extraction`, dans **chaque** document touché, et on le retire quand il est réglé.
 
 Toute nouvelle règle du parseur s'accompagne d'une **attente**, pour que le cas reste réglé.
 
@@ -479,7 +494,7 @@ Les corrections vivent hors du dossier généré, dans `corrections/<doc-id>.jso
   - `coquille-source` quand le PDF imprime une coquille de forme (virgule ou espace absente, virgule décimale perdue, numéro de la série sans son zéro de tête, en-tête ambigu) et qu'on la corrige pour la lecture ;
   - `orthographe-source` quand le PDF imprime une faute de frappe évidente, et qu'on la corrige pour la lecture (voir plus bas).
 
-Les coquilles de forme courantes (numéro de la série sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) se repèrent avec `python -m lpa38 coquilles <doc-id>`. L'outil montre, pour chacune, le passage du texte brut du PDF, puis les ajoute aux corrections avec `--ecrire`, de nature `coquille-source` et avec un motif type.
+Les coquilles de forme courantes (numéro de la série sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) sont écrites d'office par `lpa38 ingerer` (`lpa38/coquilles.py`), de nature `coquille-source`, avec un motif type et l'auteur « lpa38 coquilles ». Une proposition n'est écrite que si le texte brut du PDF imprime bien le passage. Un faux positif se retire en revue de série.
 
 **Ce qu'une `coquille-source` ne touche pas :**
 - **un nombre sans espace de millier** : la cellule garde « 6589 », et sa valeur est dans `valeurs` (section 7) ;
@@ -555,6 +570,8 @@ Ce qu'on a vu dans un document, et qu'aucune correction, attente ou écart recon
   - `particularite-source` : le PDF imprime quelque chose d'inhabituel, et l'extraction le rend fidèlement (une note sans appel, des appels sans notes).
   - `limite-format` : le PDF porte une information que le format ne rend pas (un fond grisé, une couleur qui a un sens).
   - `defaut-extraction` : la sortie s'écarte du PDF, et ce n'est pas encore réglé. À retirer quand c'est réglé.
+  - `controle-accepte` : un contrôle en avertissement, sous son seuil (section 11). Écrit par `lpa38 accepter`, jamais à la main ; il porte `controle` et `detail` au lieu d'une cible.
+  - `a-trancher` : une décision qui revient à l'humain (un choix de format, une politique de correction). On ne l'attend pas pour finir le document : la question est notée ici, et tranchée en revue de série.
   - `a-classer` : rien de ce qui précède.
 - `etiquette` est libre, en minuscules et tirets (`note-sans-appel`). Avant d'en créer une, regarde celles qui existent (`lpa38 signalements`) et reprends-la si le cas est le même : c'est elle qui regroupe les cas d'un document à l'autre.
 
@@ -567,7 +584,7 @@ python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]   # 
 
 `signaler` refuse une cible introuvable, une nature inconnue ou un constat vide. À chaque construction, le contrôle `signalements` vérifie que chaque cible existe encore : une cible perdue veut dire qu'un identifiant a bougé, ou que le défaut est réglé. Le contrôle passe alors en avertissement, jusqu'à ce qu'on mette le signalement à jour ou qu'on le retire. Les signalements et leur cible sont recopiés dans `controles.json`.
 
-**Les reclasser de temps en temps.** `lpa38 signalements` regroupe les cas par nature, puis par étiquette, avec le nombre de documents. Une étiquette qui revient dans plusieurs documents demande mieux qu'un signalement :
+**Les reclasser en revue de série** (skill `revue-serie`). `lpa38 signalements` regroupe les cas par nature, puis par étiquette, avec le nombre de documents. Une étiquette qui revient dans plusieurs documents demande mieux qu'un signalement :
 - un `defaut-extraction` récurrent : une règle du parseur ;
 - une `incoherence-source` d'un même genre : un contrôle déterministe, avec ses `ecarts_reconnus` ;
 - une `limite-format` : un champ du format (section 14) ;
@@ -582,21 +599,20 @@ On retire alors les signalements que le nouvel outil couvre.
 
 **Ce qui mérite une attente.** Une attente vaut par son `pourquoi` : elle protège une règle du parseur, ou un fait vérifié sur le PDF (le nombre de fiches, le sommaire). Une photo de la sortie sans raison n'en est pas une : `diff-corpus` voit déjà tout changement. Un `pourquoi` doit être vrai pour ce document : celui d'une autre édition ne se recopie pas.
 
-**Écrire les attentes d'un nouveau document**, sans script :
+**Les attentes d'un nouveau document.** `lpa38 ingerer` écrit les attentes de départ. Une règle du parseur ajoute la sienne :
 
 ```bash
-python -m lpa38 attentes-proposer <doc-id> --depuis <édition voisine>   # attentes de départ
 python -m lpa38 attentes-ajouter <doc-id> '{"trouver": "…", "type": "tableau", "champ": "pages", "egal": [10, 11], "pourquoi": "…"}'
 python -m lpa38 attentes-trier <doc-id> [--retirer 4,6]                  # lister, retirer
 ```
 
-`attentes-proposer` reprend les attentes de l'édition voisine qui passent telles quelles, ou sur le bloc le plus ressemblant quand l'identifiant a changé. Les autres ne sont pas reprises : leur valeur et leur `pourquoi` décrivent l'autre édition. La commande les liste : une attente qui protégeait une règle du parseur et qui échoue ici signale peut-être un défaut de ce document, ou demande d'être réécrite avec la valeur de ce document. S'y ajoutent le nombre de fiches et les entrées du sommaire, à vérifier sur le PDF. `attentes-ajouter` refuse une attente qui ne passe pas sur la sortie actuelle.
+Les attentes de départ sont celles de l'édition voisine qui passent telles quelles, ou sur le bloc le plus ressemblant quand l'identifiant a changé. Les autres ne sont pas reprises : leur valeur et leur `pourquoi` décrivent l'autre édition. S'y ajoutent le nombre de fiches et les entrées du sommaire. `attentes-ajouter` refuse une attente qui ne passe pas sur la sortie actuelle.
 
 Comme toute la sortie est dans git, la vraie revue d'un changement du parseur reste `git diff corpus/` après avoir tout reconstruit : chaque bloc modifié, dans chaque document, y apparaît.
 
 ### La relecture par un modèle
 
-Le skill `relire-extraction` fait relire le Markdown du document, avec en plus l'identifiant `{#id}` à la fin de chaque bloc (dans les lots seulement, pas dans `texte.md`), par des agents légers (`relecteur-lot`), qui signalent ce qui *a l'air* d'un défaut. Chaque constat est ensuite tranché sur le texte brut du PDF (`lpa38 revue-constats`, puis `lpa38 revue-verdict`). Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. Ce qu'un outil vérifie sans modèle (couverture, totaux, chiffrages, codes de la série, coquilles de forme) n'est pas demandé aux relecteurs. On leur demande ce qu'un outil voit mal : une incohérence interne, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice` : ce qui, dans le texte, fait penser à un défaut. La relecture ne modifie jamais le corpus : c'est l'humain qui transforme un constat en règle, en correction, ou l'écarte.
+La revue de série (skill `revue-serie`) fait relire le Markdown d'un échantillon de pages, avec en plus l'identifiant `{#id}` à la fin de chaque bloc (dans les lots seulement, pas dans `texte.md`), par des agents légers (`relecteur-lot`), qui signalent ce qui *a l'air* d'un défaut. Chaque constat est ensuite tranché sur le texte brut du PDF (`lpa38 revue-constats`, puis `lpa38 revue-verdict`). Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. Ce qu'un outil vérifie sans modèle (couverture, totaux, chiffrages, codes de la série, coquilles de forme) n'est pas demandé aux relecteurs. On leur demande ce qu'un outil voit mal : une incohérence interne, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice` : ce qui, dans le texte, fait penser à un défaut. Les pages viennent de plusieurs éditions : on relit une série, pas chaque document à son entrée. La relecture ne modifie pas le corpus : l'agent `finisseur` transforme ensuite les constats confirmés en corrections et en signalements. Un genre de constat qui revient devient, si possible, un contrôle déterministe : il vérifie alors chaque document sans modèle.
 
 ## 13. Sources HTML
 

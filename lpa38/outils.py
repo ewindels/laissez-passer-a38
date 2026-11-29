@@ -4,10 +4,10 @@
                                                 une page : couverture, blocs, tableaux ; texte brut, lignes avec
                                                 position et style, filets dessinés (pour une règle du parseur)
     diff-corpus [<doc-id>…] [--max 40]          ce que la sortie a changé depuis le dernier commit, bloc par bloc
-    catalogue-ajouter <nouvel-id> --depuis <id> une entrée du catalogue, sur le modèle d'une autre édition
-    attentes-proposer <doc-id> [--depuis <id>]  attentes de départ : celles de l'édition voisine qui passent, et les minimales
     attentes-trier <doc-id> [--retirer …]       lister les attentes numérotées, en retirer
     attentes-ajouter <doc-id> '<json>'… | --lot f.jsonl     ajouter des attentes vérifiées sur la sortie
+
+`catalogue_ajouter` et `attentes_proposer` servent à `lpa38 ingerer`.
 """
 
 import difflib
@@ -390,7 +390,7 @@ def _minimales(blocks, records, have):
     return out
 
 
-def attentes_proposer(root, entry, from_id, blocks, records, force=False):
+def attentes_proposer(root, entry, from_id, blocks, records):
     """Attentes de départ d'un document : celles de l'édition voisine qui passent, et les minimales.
 
     Une attente de l'édition voisine est reprise si elle passe telle quelle, ou si elle passe sur le
@@ -399,8 +399,6 @@ def attentes_proposer(root, entry, from_id, blocks, records, force=False):
     règle du parseur et qui échoue ici peut signaler un défaut de ce document.
     """
     dest = attentes_mod.path_for(entry["id"], root)
-    if os.path.exists(dest) and not force:
-        sys.exit(f"{os.path.relpath(dest, root)} existe déjà (--forcer pour l'écraser).")
     src = attentes_mod.load(from_id, root) if from_id else []
     if from_id and not src:
         sys.exit(f"pas d'attentes pour {from_id}.")

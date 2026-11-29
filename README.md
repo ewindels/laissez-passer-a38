@@ -49,9 +49,10 @@ Les documents à construire sont décrits dans `catalogue.json`. Les PDF sources
   ```
 - **Attentes** : `attentes/<doc-id>.json`, ce que la sortie doit contenir. Vérifiées à chaque construction, elles protègent les cas réglés.
 - **Après un changement du parseur** : tout reconstruire, puis relire `git diff corpus/`.
-- **Relecture par un modèle** : le skill `.claude/skills/relire-extraction/` fait relire le Markdown par des agents légers, puis vérifier leurs constats sur l'image des pages. Les constats vont dans `revues/<doc-id>.jsonl`, sans jamais toucher au corpus.
+- **Faire entrer un document ou une série** : `.venv/bin/python -m lpa38 ingerer plf-{2006..2019}-vm-t2`, sans modèle (chaque édition prend pour modèle l'édition construite la plus proche). Le document finit `controle`, `accepte` (ses avertissements restent sous des seuils, et sont signalés) ou `brut` (il faut écrire une règle du parseur). Procédure complète : skill `.claude/skills/nouveau-document/`.
+- **Revue de série** : le skill `.claude/skills/revue-serie/` règle ensemble les défauts signalés dans plusieurs documents, et fait relire un échantillon de pages par des agents légers. Les constats vont dans `revues/<doc-id>.jsonl`.
 
-Règle de partage, détaillée dans `docs/format.md` (section 12) : un défaut qui reviendra dans d'autres documents devient une règle du parseur, avec une attente ; un accident propre à un document devient une correction à la main.
+Règle de partage, détaillée dans `docs/format.md` (section 12) : un défaut qui reviendra dans d'autres documents devient une règle du parseur, avec une attente, en revue de série ; un accident propre à un document devient une correction ou un signalement.
 
 ## Licences
 

@@ -12,7 +12,7 @@ from .markdown import apply_marks
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
 ASSETS = os.path.join(os.path.dirname(__file__), "assets")
-STATUTS = {"brut": "Brut", "controle": "Contrôlé", "relu": "Relu"}
+STATUTS = {"brut": "Brut", "accepte": "Accepté", "controle": "Contrôlé", "relu": "Relu"}
 
 
 def esc(s):

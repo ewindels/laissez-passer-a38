@@ -9,7 +9,7 @@ import shutil
 
 import pymupdf
 
-from . import __version__, attentes, controles, corrections, depot, series, signalements
+from . import __version__, acceptation, attentes, controles, corrections, depot, series, signalements
 from .markdown import render_markdown
 from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
 
@@ -188,9 +188,25 @@ def build(entry, root, voisins=None):
     checks.append({"nom": "attentes", "resultat": ("ok" if not failed else "avertissement") if att_res else "non-lance",
                    "detail": f"{len(att_res) - len(failed)} sur {len(att_res)} vérifiée(s)"
                              + (f" ; en échec : {[r['n'] for r in failed]}" if failed else "")})
-    sig_check, sig_res, sig_lost = signalements.check(signalements.load(entry["id"], root), blocks, records)
+    sigs = signalements.load(entry["id"], root)
+    sig_check, sig_res, sig_lost = signalements.check(sigs, blocks, records)
     checks.append(sig_check)
-    statut = "controle" if all(c["resultat"] in ("ok", "non-lance") for c in checks) else "brut"
+    known_pages = {p for k in attentes.load_known(entry["id"], root) if k.get("controle") == "pagination"
+                   for p in k.get("pages", [])}
+    mesures = {
+        "couverture-texte": (missing, total),
+        "couverture-finale": (final_missing + final_extra, sum(doc_orig.values())),
+        "pagination": (len([p for p in empty_pages if p not in known_pages]), doc.page_count),
+        "ordre-lecture": (len(card_warn), len(records)),
+        "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts}), sum(1 for b in blocks if b["type"] == "tableau")),
+        "continuite-serie": (1, 0) if serie.get("trop_peu") else
+            (len(serie.get("zero_de_tete", [])) + len(serie.get("longueur_anormale", [])), len(records)),
+        "coherence-chiffrages": (len([e for e in serie_details.get("chiffrages", []) if not e.get("reconnu")]),
+                                 len(records)),
+    }
+    statut, acc_check = acceptation.statut(checks, mesures, sigs)
+    if acc_check:
+        checks.append(acc_check)
 
     meta = {
         "id": entry["id"],

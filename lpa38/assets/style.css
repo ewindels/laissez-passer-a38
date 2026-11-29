@@ -58,6 +58,7 @@ a { color: var(--accent); }
 .badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .8em; font-weight: 600; border: 1px solid currentColor; }
 .badge-controle { color: var(--ok); }
 .badge-brut { color: var(--warn); }
+.badge-accepte { color: var(--muted); }
 .badge-relu { color: var(--accent); }
 .prov { margin-top: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; }
 .prov summary { cursor: pointer; font-weight: 600; }

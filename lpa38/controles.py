@@ -148,6 +148,13 @@ def continuite_serie(entry, records, blocks, voisins):
       deviennent avec un zéro de tête (« 40101 » pour « 040101 ») : une coquille de la source.
     """
     nums = {r["numero"] for r in records if r.get("numero")}
+    # Une édition qui lit bien moins de fiches que ses voisines a un parseur qui ne la reconnaît pas :
+    # aucun autre contrôle ne le voit (pas de fiche, pas d'avertissement de lecture).
+    voisines = [len(v) for v in voisins.values() if v]
+    if voisines and len(nums) < 0.8 * min(voisines):
+        return {"nom": "continuite-serie", "resultat": "avertissement",
+                "detail": f"{len(nums)} fiche(s) lue(s), contre {min(voisines)} au moins dans les éditions voisines : "
+                          "le parseur ne reconnaît sans doute pas les fiches de cette édition"}, {"trop_peu": True}
     if not nums:
         return {"nom": "continuite-serie", "resultat": "non-lance", "detail": "pas d'enregistrements numérotés"}, {}
     known = set(nums).union(*voisins.values()) if voisins else set(nums)

@@ -26,6 +26,8 @@ NATURES = {
     "particularite-source": "le PDF imprime quelque chose d'inhabituel, fidèlement extrait (note sans appel…)",
     "limite-format": "le PDF porte une information que le format ne sait pas rendre (grisé, couleur…)",
     "defaut-extraction": "la sortie s'écarte du PDF, et ce n'est pas encore réglé",
+    "controle-accepte": "un contrôle en avertissement sous son seuil, à trier en revue de série (lpa38 accepter)",
+    "a-trancher": "une décision qui revient à l'humain (choix de format, politique de correction)",
     "a-classer": "rien de ce qui précède",
 }
 ETIQUETTE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
