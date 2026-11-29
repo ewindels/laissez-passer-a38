@@ -3,11 +3,15 @@
 import atexit
 import json
 import os
+import re
+import statistics
 
 import pymupdf
 
 from ..depot import main_root, sha256
 from .profil import actif
+from .regles import compte
+from .texte import union
 
 
 def _span(s):
@@ -22,21 +26,76 @@ def _span(s):
     }
 
 
+# Cinq lettres isolées de suite : un texte peut-être imprimé en lettres espacées.
+SPACED_LETTERS = re.compile(r"(?<!\S)(?:[^\W\d_] ){4,}[^\W\d_](?!\S)")
+
+
+def _close_letter_spacing(spans, raw_spans):
+    """Une ligne en lettres espacées (« A N N E X E A U ») : PyMuPDF met une espace entre toutes les
+    lettres et les mots se confondent. On les retrouve à la position des lettres : l'écart entre deux
+    mots est au moins le double de l'écart courant entre deux lettres."""
+    chars = [(i, c) for i, s in enumerate(raw_spans) for c in s["chars"] if not c["c"].isspace()]
+    gaps = [b["bbox"][0] - a["bbox"][2] for (_, a), (_, b) in zip(chars, chars[1:])]
+    usual = statistics.median(gaps)
+    if usual <= 0:
+        return False
+    texts = [""] * len(spans)
+    for n, (i, c) in enumerate(chars):
+        if n and gaps[n - 1] > 2 * usual:
+            texts[i] += " "
+        texts[i] += c["c"]
+    for span, t in zip(spans, texts):
+        span["t"] = t
+    return True
+
+
+VERTICAL_YEAR_MAX_GAP = 12  # entre la fin de la ligne et l'année posée à sa droite
+
+
+def _attach_vertical_year(lines):
+    """Une année écrite à la verticale, juste à droite d'une ligne et à sa hauteur, la termine
+    (« … LOI DE FINANCES POUR 2021 »). La ligne prend le corps de l'année : l'ensemble se lit comme un titre."""
+    for year in [l for l in lines if l["vertical"] and re.fullmatch(r"(?:19|20)\d\d", l["text"].strip())]:
+        x0, y0, _, y1 = year["bbox"]
+        before = [l for l in lines if not l["vertical"]
+                  and 0 <= x0 - l["bbox"][2] <= VERTICAL_YEAR_MAX_GAP
+                  and y0 <= (l["bbox"][1] + l["bbox"][3]) / 2 <= y1]
+        if len(before) != 1:
+            continue
+        ln = before[0]
+        last = ln["spans"][-1]
+        last["t"] = last["t"].rstrip() + " "
+        ln["spans"].append(dict(last, t=year["text"].strip()))
+        ln["text"] = "".join(s["t"] for s in ln["spans"])
+        ln["bbox"] = union([ln["bbox"], year["bbox"]])
+        ln["size"] = year["size"]
+        lines.remove(year)
+        compte("annee-verticale")
+
+
 def page_lines(page):
     """Toutes les lignes non vides d'une page, avec position, spans et style dominant."""
     out = []
+    raw = None  # le détail par caractère, lu seulement si une ligne en a besoin
     for b in page.get_text("dict")["blocks"]:
         if b["type"] != 0:
             continue
-        for l in b["lines"]:
+        for n, l in enumerate(b["lines"]):
             spans = [_span(s) for s in l["spans"]]
             text = "".join(s["t"] for s in spans)
+            if SPACED_LETTERS.search(text):
+                if raw is None:
+                    raw = {r["number"]: r for r in page.get_text("rawdict")["blocks"]}
+                if _close_letter_spacing(spans, raw[b["number"]]["lines"][n]["spans"]):
+                    compte("lettres-espacees")
+                    text = "".join(s["t"] for s in spans)
             if not text.strip():
                 continue
             best = max(spans, key=lambda s: len(s["t"].strip()))
             out.append({
                 "block": b["number"],
                 "bbox": [round(v, 1) for v in l["bbox"]],
+                "vertical": abs(l["dir"][1]) > 0.9,
                 "text": text,
                 "spans": spans,
                 "size": best["size"],
@@ -44,6 +103,7 @@ def page_lines(page):
                 "italic": best["i"],
                 "colored": best["color"] not in actif().text_colors,
             })
+    _attach_vertical_year(out)
     return out
 
 

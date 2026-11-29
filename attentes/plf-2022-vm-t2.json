@@ -204,6 +204,18 @@
       "champ": "id",
       "egal": "p015-t2",
       "pourquoi": "En haut de la page 16, la rangée 300111 était coupée en deux : son début passait dans l’en-tête. Il est rendu à sa rangée (starts_split_row), d’une seule cellule."
+    },
+    {
+      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022",
+      "champ": "texte",
+      "egal": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022",
+      "pourquoi": "Règle lettres-espacees : sur la couverture, la ligne en lettres espacées retrouve ses mots, séparés d’après la position des lettres. Règle annee-verticale : l’année écrite à la verticale à sa droite la termine."
+    },
+    {
+      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022",
+      "champ": "niveau",
+      "egal": 1,
+      "pourquoi": "Couverture : la ligne et son année forment un titre de premier niveau, comme sur la page."
     }
   ]
 }

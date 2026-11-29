@@ -246,6 +246,18 @@
         "* Dernier coût connu retenu pour les dépenses fiscales n° 070101 et 130201."
       ],
       "pourquoi": "Note « * » imprimée page 20, sous la fin du tableau des dépenses les plus coûteuses commencé page 19 : elle va au tableau, qui porte l’appel « Chiffrage pour 2021* » (attach_table_notes)."
+    },
+    {
+      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021",
+      "champ": "texte",
+      "egal": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021",
+      "pourquoi": "Règle lettres-espacees : sur la couverture, la ligne en lettres espacées retrouve ses mots, séparés d’après la position des lettres. Règle annee-verticale : l’année écrite à la verticale à sa droite la termine."
+    },
+    {
+      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021",
+      "champ": "niveau",
+      "egal": 1,
+      "pourquoi": "Couverture : la ligne et son année forment un titre de premier niveau, comme sur la page."
     }
   ]
 }

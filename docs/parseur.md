@@ -38,6 +38,8 @@
 | Tout le texte gras passe pour un titre ; aucun titre reconnu | `heading_styles` (taille du corps), `HeadingStyles` | `parseur/titres.py` |
 | Un titre rendu comme paragraphe, ou l'inverse | `block_items`, `HeadingStyles.is_heading_line` | `parseur/blocs.py`, `parseur/titres.py` |
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `parseur/texte.py` |
+| Année écrite à la verticale au bout d'une ligne (couverture « … POUR 2021 ») | `_attach_vertical_year` | `parseur/source.py` |
+| Ligne en lettres espacées (« A N N E X E ») : les mots retrouvés à la position des lettres | `_close_letter_spacing` | `parseur/source.py` |
 | Une puce ou une note mal reconnue ; plusieurs notes « [n] » dans un seul bloc | `block_items`, `BULLETS` | `parseur/blocs.py` |
 | Tiret de liste « – … » ou « - … » resté en paragraphe | `is_dash_item`, `DASH_ITEM` | `parseur/blocs.py` |
 | Un paragraphe coupé en deux sur une page | `merge_within_page`, `continues` | `parseur/blocs.py` |

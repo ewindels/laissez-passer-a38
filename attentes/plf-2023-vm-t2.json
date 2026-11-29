@@ -259,6 +259,18 @@
       "champ": "lignes[0=Total][5]",
       "egal": "-152",
       "pourquoi": "Total imprimé -152 alors que les lignes valent 150 et 2 : écart de la source, non corrigé."
+    },
+    {
+      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023",
+      "champ": "texte",
+      "egal": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023",
+      "pourquoi": "Règle lettres-espacees : sur la couverture, la ligne en lettres espacées retrouve ses mots, séparés d’après la position des lettres. Règle annee-verticale : l’année écrite à la verticale à sa droite la termine."
+    },
+    {
+      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023",
+      "champ": "niveau",
+      "egal": 1,
+      "pourquoi": "Couverture : la ligne et son année forment un titre de premier niveau, comme sur la page."
     }
   ]
 }
