@@ -113,6 +113,7 @@ def build(entry, root, voisins=None):
         coverage.append(cov)
 
     blocks = [b for b in blocks if not b.get("_drop")]
+    blocks = pdf.attach_table_notes(blocks)
     pdf.resolve_links(blocks, offset)
     for b in blocks:
         if b["type"] == "tableau":

@@ -238,6 +238,14 @@
       "champ": "puce",
       "egal": "–",
       "pourquoi": "Le tiret imprimé est gardé comme puce, hors du texte."
+    },
+    {
+      "bloc": "p019-t1",
+      "champ": "notes",
+      "egal": [
+        "* Dernier coût connu retenu pour les dépenses fiscales n° 070101 et 130201."
+      ],
+      "pourquoi": "Note « * » imprimée page 20, sous la fin du tableau des dépenses les plus coûteuses commencé page 19 : elle va au tableau, qui porte l’appel « Chiffrage pour 2021* » (attach_table_notes)."
     }
   ]
 }

@@ -294,7 +294,7 @@ Finalité : Aider certains espaces géographiques (Outre-mer) {#p061-b04}
   ```json
   "groupes": [{"ligne": 3, "libelle": "Suppressions votées"}, {"ligne": 8, "libelle": "Suppressions proposées en PLF 2026"}]
   ```
-- **`notes`** : les lignes de note propres au tableau (« * Un signe positif représente une économie… »), sorties des lignes.
+- **`notes`** : les lignes de note propres au tableau (« * Un signe positif représente une économie… »), sorties des lignes. Une note « * … » imprimée juste sous le tableau, hors de sa grille, y va aussi, si elle est sur la dernière page du tableau et si le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** … »).
 
 ### Tableau coupé par un changement de page
 

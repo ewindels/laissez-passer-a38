@@ -268,6 +268,15 @@
         37
       ],
       "pourquoi": "Tableau des suppressions proposées recollé : la légende est réimprimée en haut de la page 37."
+    },
+    {
+      "bloc": "p016-t2",
+      "champ": "notes",
+      "egal": [
+        "* Ne correspond pas à une augmentation de recettes fiscales",
+        "** Un signe positif représente une économie ; un signe négatif représente un coût"
+      ],
+      "pourquoi": "Les notes « * » et « ** » imprimées sous le bilan des mesures, hors de sa grille, vont dans les notes du tableau, qui porte les appels « 146* » et « SOLDE ** » (attach_table_notes)."
     }
   ],
   "ecarts_reconnus": [

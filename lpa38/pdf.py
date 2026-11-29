@@ -1354,6 +1354,46 @@ def merge_tables_across_pages(prev_items, items):
     return items[:start] + items[i + 1:]
 
 
+STAR_NOTE = re.compile(r"^(\*+)\s*\S")
+
+
+def _has_star_mark(t, stars):
+    """Vrai si le tableau porte l'appel « * » (exactement ce nombre d'étoiles) dans un titre, une colonne
+    ou une cellule : « SOLDE* », « 620* », « Chiffrage pour 2021* »."""
+    mark = re.compile(r"(?<!\*)" + re.escape(stars) + r"(?!\*)")
+    cells = [t.get("titre") or ""] + (t.get("colonnes") or []) + [c for r in t["en_tetes"] + t["lignes"] for c in r]
+    return any(mark.search(c or "") for c in cells)
+
+
+def attach_table_notes(blocks):
+    """Rend à son tableau une note « * … » imprimée juste sous lui, hors de sa grille.
+
+    Le paragraphe suit le tableau (ou une autre note du même tableau), sur la dernière page du tableau,
+    et le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** Un signe… »).
+    La note va dans `notes`, et le paragraphe sort du corps. Les identifiants des autres blocs ne
+    bougent pas.
+    """
+    out, table = [], None
+    for b in blocks:
+        if b["type"] in ("entete-page", "pied-page"):
+            out.append(b)
+            continue
+        if b["type"] == "tableau":
+            table = b
+            out.append(b)
+            continue
+        m = STAR_NOTE.match(b.get("texte") or "") if b["type"] == "paragraphe" else None
+        if table is not None and m:
+            t = table["tableau"]
+            last_page = (table.get("suite") or [{"page": table["page"]}])[-1]["page"]
+            if b["page"] == last_page and _has_star_mark(t, m.group(1)):
+                t.setdefault("notes", []).append(b["texte"])
+                continue
+        table = None
+        out.append(b)
+    return out
+
+
 def starts_split_row(top, nxt):
     """Vrai si `top` (une seule cellule remplie) est le début de la rangée `nxt` : la cellule de `top`
     commence par une majuscule et celle de `nxt`, dans la même colonne, par une minuscule."""
