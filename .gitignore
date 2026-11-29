@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+dist/
+.DS_Store
+
+# PDF bruts : récupérés à la demande, non versionnés
+*.pdf
+
+# Archive locale des PDF sources (non versionnée)
+archive/
+
+# Relectures en cours (lots, images, constats bruts)
+# dist/ est déjà ignoré ; revues/ est versionné

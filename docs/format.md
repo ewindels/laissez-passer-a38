@@ -1,0 +1,502 @@
+# Format commun des documents
+
+*Brouillon v0. Ce document décrit comment un PDF officiel devient un document Laissez-passer A38 : où il est rangé, comment on le cite, ce qu'on garde de sa provenance, et comment on en tire des données.*
+
+*Les exemples montrent la forme des fichiers. Seule la fiche 110256 reprend des valeurs réellement lues dans l'édition PLF 2026 ; les dates, positions, résultats de contrôle et identifiants de blocs sont illustratifs.*
+
+## 1. Principes
+
+1. **Le PDF d'origine fait foi.** Il n'est jamais modifié. On enregistre son empreinte SHA-256 : tout ce qu'on publie en dérive et y renvoie.
+2. **Une seule source structurée, plusieurs vues.** La source canonique d'un document, ce sont ses **blocs** (`blocs.jsonl`). Le Markdown (pour les agents) et le HTML (pour les humains) sont générés à partir des blocs, jamais retouchés à la main.
+3. **Tout passage a une adresse.** Chaque bloc et chaque tableau a un identifiant stable, qui renvoie à une page du PDF.
+4. **Toute donnée a une source.** Une valeur extraite (un coût, une date, un nombre de bénéficiaires) porte toujours l'adresse du passage qui la contient.
+5. **On garde le brut.** « ε », « nc », « nd », « - » ne sont pas des zéros. On conserve la valeur telle qu'imprimée à côté de sa version normalisée.
+
+## 2. Arborescence
+
+```
+corpus/
+  <collection>/
+    <doc-id>/
+      document.json      métadonnées, provenance, état de vérification
+      blocs.jsonl        source canonique : un bloc de texte par ligne
+      texte.md           vue Markdown, générée depuis les blocs
+      tableaux/
+        <tableau-id>.json   tableau structuré (cellules, en-têtes, position)
+        <tableau-id>.csv    même tableau, à plat
+      enregistrements.jsonl données structurées propres au type de document (optionnel)
+      entites.jsonl      mentions d'entités reconnues (optionnel)
+referentiels/
+  emetteurs.json        institutions qui publient (Cour des comptes, DGFiP…)
+  collections.json      séries de documents (Voies et moyens tome 2…)
+  entites/              dispositifs, textes de loi, articles de code…
+series/
+  <serie>/<cle>.json    données agrégées d'un document à l'autre
+schemas/                schémas JSON de chaque fichier ci-dessus
+corrections/
+  <doc-id>.jsonl        corrections à la main, appliquées après le parseur (section 12)
+attentes/
+  <doc-id>.json         ce que la sortie doit contenir, vérifié à chaque construction (section 12)
+revues/
+  <doc-id>.jsonl        constats de la relecture par un modèle, et leurs verdicts (section 12)
+```
+
+`corpus/` est entièrement généré : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, attentes) vit à côté, et survit à chaque reconstruction.
+
+Toute la sortie normalisée (blocs, Markdown, tableaux, enregistrements, séries) est versionnée dans git : c'est ce qui permet à n'importe quel lecteur de proposer une correction par une simple modification de fichier.
+
+### Les fichiers d'origine
+
+Les PDF et les instantanés HTML ne sont pas versionnés dans git : ils sont lourds, binaires et ne changent jamais. Mais on ne compte pas seulement sur le lien officiel, car les sites publics déplacent souvent leurs fichiers (performance-publique.budget.gouv.fr a ainsi été remplacé par budget.gouv.fr). Chaque fichier d'origine est donc :
+
+1. **cité par son lien officiel**, qui reste la référence affichée au lecteur ;
+2. **archivé dans un miroir** hors git (publication de version GitHub ou stockage objet), sous le nom `<doc-id>.pdf`. La Licence Ouverte autorise cette rediffusion ;
+3. **vérifié par son empreinte**, qui prouve que le miroir et le lien officiel renvoient au même fichier.
+
+Le miroir ne sert de secours que si le lien officiel casse ou si le fichier officiel change. Dans ce cas, on le signale sur la page du document.
+
+### Images des pages
+
+Le site affiche, à côté du texte, la page du PDF d'où il vient, avec le passage surligné grâce à la position du bloc. C'est la preuve visuelle que la transcription est fidèle.
+
+On ne produit pas d'images des pages : elles pèseraient une vingtaine de fois le PDF (35 Mo pour un PDF de 1,5 Mo). Le navigateur dessine la page à la demande à partir du PDF du miroir, avec PDF.js. Rien n'est stocké en plus du miroir.
+
+## 3. Identifiants
+
+### Documents
+
+Un `doc-id` est court, lisible, en minuscules, et ne change jamais :
+
+| Document | `doc-id` | Collection |
+| --- | --- | --- |
+| PLF 2026, Voies et moyens tome 2 | `plf-2026-vm-t2` | `plf/voies-et-moyens-t2` |
+| PLF 2026, Évaluations préalables | `plf-2026-evaluations-prealables` | `plf/evaluations-prealables` |
+| Cour des comptes, rapport 2025 sur le DPE | `ccomptes-2025-dpe` | `cour-des-comptes/rapports-publics` |
+| PLFSS 2026, annexe 3 | `plfss-2026-a3` | `plfss/annexe-3` |
+
+Forme générale : `<emetteur>-<millésime>-<sujet>`. Pour une série annuelle, le millésime est celui du texte (PLF 2026), pas l'année de publication (octobre 2025).
+
+### Blocs et tableaux
+
+- Bloc : `p<page sur 3 chiffres>-b<rang sur la page>`, par exemple `p061-b04`.
+- Tableau : `p<page>-t<rang>`, par exemple `p021-t1`. Un tableau qui continue sur plusieurs pages garde l'identifiant de sa première page et liste ses pages.
+
+Comme le PDF est figé, une adresse liée à la page reste stable. Si une nouvelle version du parseur découpe une page autrement, elle publie une table de correspondance (`redirections.json`) des anciens identifiants vers les nouveaux. Aucune citation ne doit casser.
+
+### Citer un passage
+
+```
+plf-2026-vm-t2#p061-b04
+https://laissez-passer-a38.fr/d/plf-2026-vm-t2#p061-b04
+```
+
+## 4. `document.json`
+
+```json
+{
+  "id": "plf-2026-vm-t2",
+  "collection": "plf/voies-et-moyens-t2",
+  "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+  "sous_titre": "Annexe au projet de loi de finances pour 2026",
+  "emetteur": "direction-legislation-fiscale",
+  "millesime": 2026,
+  "type": "annexe-budgetaire",
+  "date_publication": "2025-10-14",
+  "langue": "fr",
+
+  "provenance": {
+    "page_publication": "https://www.budget.gouv.fr/…",
+    "url_pdf": "https://www.budget.gouv.fr/….pdf",
+    "recupere_le": "2025-11-02",
+    "sha256": "…",
+    "octets": 3912345,
+    "pages": 252,
+    "producteur_pdf": "Acrobat Distiller 25.0 (Windows)"
+  },
+
+  "reutilisation": {
+    "regime": "information-publique",
+    "licence": "licence-ouverte-2.0",
+    "texte_integral": true
+  },
+
+  "extraction": {
+    "parseur": "voies-et-moyens-t2@2021",
+    "version": "0.1.0",
+    "outils": ["pymupdf 2.2"],
+    "date": "2026-11-29"
+  },
+
+  "verification": {
+    "statut": "controle",
+    "controles": [
+      { "nom": "couverture-texte", "resultat": "ok", "detail": "99,7 % des caractères du PDF retrouvés dans les blocs" },
+      { "nom": "pagination", "resultat": "ok" },
+      { "nom": "totaux-tableaux", "resultat": "avertissement", "detail": "2 tableaux sur 41 ne retombent pas sur le total imprimé" }
+    ],
+    "relu_par": []
+  },
+
+  "liens": [
+    { "type": "edition-precedente", "cible": "plf-2025-vm-t2" },
+    { "type": "edition-suivante", "cible": "plf-2027-vm-t2" }
+  ]
+}
+```
+
+**`reutilisation.regime`** :
+- `information-publique` : document d'une administration, librement réutilisable (CRPA, art. L321-1 et suivants). Publié en entier.
+- `sous-licence` : document publié par son éditeur sous une licence libre (CC BY…). Publié en entier, avec la licence indiquée.
+- `cite-seulement` : document protégé (étude universitaire, think tank sans licence libre). On publie les métadonnées et les courts extraits nécessaires à une citation, pas le texte intégral.
+
+**`verification.statut`**, du plus faible au plus fort :
+- `brut` : extrait, aucun contrôle passé.
+- `controle` : tous les contrôles automatiques passent, ou leurs avertissements sont listés.
+- `relu` : un humain a comparé l'extraction au PDF. On note qui et quand.
+
+## 5. `blocs.jsonl`
+
+Une ligne par bloc, dans l'ordre de lecture :
+
+```json
+{"id": "p061-b03", "page": 61, "type": "titre", "niveau": 3, "texte": "110256 – Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie", "bbox": [57.0, 96.2, 538.4, 121.0]}
+{"id": "p061-b04", "page": 61, "type": "paragraphe", "texte": "Finalité : Aider certains espaces géographiques (Outre-mer)", "bbox": [57.0, 124.5, 402.1, 134.3]}
+{"id": "p061-t1", "page": 61, "type": "tableau", "tableau": "p061-t1", "bbox": [57.0, 137.0, 538.4, 220.6]}
+```
+
+- `type` : `titre`, `paragraphe`, `liste`, `tableau`, `champs`, `sommaire`, `note`, `legende`, `entete-page`, `pied-page`.
+- `bbox` : position en points PDF `[x0, y0, x1, y1]`, origine en haut à gauche. C'est elle qui permet de surligner le passage sur la page.
+- Les en-têtes et pieds de page répétés sont gardés avec leur type, pour pouvoir les masquer dans les vues.
+
+### Mise en forme dans le texte : `marques`
+
+`texte` reste du texte brut, pour la recherche et les agents. La mise en forme qui porte du sens (une phrase en gras qui résume un paragraphe, un titre d'ouvrage en italique, un appel de note en exposant) est notée à part, par positions dans `texte` :
+
+```json
+{"id": "p007-b06", "type": "paragraphe", "texte": "… le premier rapport sur les dépenses fiscales1. Depuis 1980, …",
+ "marques": [{"type": "exposant", "debut": 268, "fin": 269, "note": "p011-b17"},
+             {"type": "gras", "debut": 271, "fin": 362}]}
+```
+
+- `type` : `gras`, `italique`, `exposant`.
+- Un `exposant` qui est un appel de note porte `note` : l'identifiant du bloc de la note.
+- Les titres n'ont pas de marques : leur style est déjà dit par leur niveau.
+
+### Notes : `note`
+
+```json
+{"id": "p011-b17", "page": 11, "type": "note", "numero": "1", "texte": "[1] Quatrième rapport au Président de la République …", "appels": ["p007-b06"]}
+```
+
+Une note peut être en bas de page ou regroupée en fin de partie, quelques pages après son appel. `appels` liste les blocs qui y renvoient.
+
+### Sommaire : `sommaire`
+
+Le sommaire n'est pas un tableau : c'est une liste de renvois vers des parties du document.
+
+```json
+{"id": "p003-b02", "page": 3, "type": "sommaire", "entrees": [
+  {"texte": "Présentation générale", "page": 5, "niveau": 1, "page_pdf": 5, "cible": "p005-b01"},
+  {"texte": "Introduction", "page": 6, "niveau": 2, "page_pdf": 6, "cible": "p006-b02"}]}
+```
+
+- `page` : le numéro imprimé dans le sommaire. `page_pdf` : la page correspondante du PDF. Le décalage entre les deux est lu dans les numéros des en-têtes et pieds de page, et noté dans `document.json` (`extraction.decalage_pages`).
+- `cible` : le titre visé, retrouvé par son libellé sur cette page. Sinon, `page-<n>`.
+- `niveau` : la profondeur de l'entrée, lue d'après son retrait.
+
+### Paragraphe coupé par un changement de page : `suite`
+
+Un paragraphe qui commence sur une page et finit sur la suivante reste un seul bloc. Il garde l'identifiant de sa première page et note où il continue :
+
+```json
+{"id": "p012-b09", "page": 12, "type": "paragraphe", "texte": "…", "bbox": [79.3, 690.0, 551.0, 748.0],
+ "suite": [{"page": 13, "bbox": [79.3, 60.1, 551.0, 95.4]}]}
+```
+
+On rattache un bloc au précédent quand celui-ci ne finit pas par une ponctuation finale et que le suivant commence par une minuscule. La même règle sert à recoller un paragraphe que la mise en page coupe au milieu d'une page.
+
+### Champs : `champs`
+
+Une fiche de formulaire (libellé et valeur) se transcrit en couples, dans l'ordre de la page :
+
+```json
+{"id": "p061-b04", "type": "champs", "champs": [{"libelle": "Création", "valeur": "2009"}, {"libelle": "Bénéficiaires", "valeur": "891 Ménages"}]}
+```
+
+## 6. `texte.md`
+
+Markdown courant (CommonMark + tableaux GFM), lisible tel quel par un humain ou un agent :
+
+```markdown
+---
+id: plf-2026-vm-t2
+titre: "Évaluation des voies et moyens, tome II : dépenses fiscales"
+emetteur: direction-legislation-fiscale
+millesime: 2026
+source: https://www.budget.gouv.fr/….pdf
+sha256: …
+statut: controle
+---
+
+<!-- page 61 -->
+
+### 110256 – Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie {#p061-b03}
+
+Finalité : Aider certains espaces géographiques (Outre-mer) {#p061-b04}
+
+| | Réalisation 2024 | Prévision 2025 | Prévision 2026 |
+| --- | --- | --- | --- |
+| Impact budgétaire (M€) | 15 | 12 | 12 |
+{#p061-t1}
+```
+
+- Les marqueurs `<!-- page N -->` signalent les changements de page.
+- Les identifiants suivent la syntaxe d'attributs `{#id}` (comprise par Pandoc et markdown-it-attrs).
+- Les en-têtes et pieds de page répétés sont retirés de cette vue.
+- Les marques deviennent `**gras**`, `*italique*` et `<sup>1</sup>`. Le sommaire devient une liste de liens `[Introduction](#p006-b02) — p. 6`, et une note une citation (`> [1] …`).
+- Un fichier `llms.txt` à la racine du site listera les collections et l'adresse de chaque `texte.md`.
+
+## 7. Tableaux
+
+`tableaux/p015-t1.json` (extrait) :
+
+```json
+{
+  "id": "p015-t1",
+  "pages": [15, 16],
+  "bbox": [79.3, 107.3, 559.4, 745.5],
+  "suite": [{"page": 16, "bbox": [63.4, 106.8, 543.4, 269.0]}],
+  "titre": null,
+  "unite": "millions d’euros",
+  "unite_brut": "(en millions d’euros)",
+  "unite_position": {"page": 14, "bbox": [469.8, 745.9, 542.7, 756.3]},
+  "colonnes": ["Missions", "Prévision PLF 2025", "Exécution PLF 2026", "Évolution spontanée", "Changement de méthode", "Commentaire"],
+  "en_tetes": [["", "Prévision", "Exécution", "Évolution", "Changement", ""],
+               ["Missions", "", "", "", "", "Commentaire"],
+               ["", "PLF 2025", "PLF 2026", "spontanée", "de méthode", ""]],
+  "lignes": [
+    ["Action extérieure de l’État", "0", "0", "0", "0", ""],
+    ["Agriculture, alimentation, forêt et affaires rurales", "2 542", "3 391", "184", "665", "Évolution spontanée principalement pour la 060201. …"]
+  ]
+}
+```
+
+- **Les cellules restent du texte brut.** L'interprétation (nombres, signes, « nc ») se fait dans les enregistrements, pas dans le tableau.
+- **`colonnes`** : un libellé par colonne, à utiliser pour lire le tableau. Quand l'en-tête imprimé tient sur plusieurs rangées (un libellé coupé en deux lignes, par exemple), elles sont fusionnées colonne par colonne.
+- **`en_tetes`** : les rangées d'en-tête telles qu'imprimées, pour vérifier la fusion. Une rangée fait partie de l'en-tête tant qu'elle ne contient aucune valeur, et qu'elle n'est pas une rangée de regroupement.
+- **`unite`** et **`unite_brut`** : la mention « (en millions d'euros) » imprimée au-dessus du tableau, rattachée au tableau, même quand elle est restée en bas de la page précédente (`unite_position` dit où elle est imprimée). `unite` est la forme courte, `unite_brut` le texte exact.
+- **`groupes`** : les rangées de regroupement, c'est-à-dire celles dont seule la première cellule est remplie (« Suppressions votées », une année…). Elles restent dans `lignes`, à leur place. `groupes` donne leur rang et leur libellé ; un groupe s'applique aux lignes qui le suivent, jusqu'au suivant.
+  ```json
+  "groupes": [{"ligne": 3, "libelle": "Suppressions votées"}, {"ligne": 8, "libelle": "Suppressions proposées en PLF 2026"}]
+  ```
+- **`notes`** : les lignes de note propres au tableau (« * Un signe positif représente une économie… »), sorties des lignes.
+
+### Tableau coupé par un changement de page
+
+Un tableau qui continue sur la page suivante reste **un seul tableau**. Il garde l'identifiant de sa première page, liste ses `pages` et note où il continue dans `suite`. On recolle deux morceaux quand le second ouvre la page suivante, a le même nombre de colonnes, et n'a pas d'en-tête, ou le même en-tête répété (`en_tetes_repetes` compte les répétitions retirées).
+
+Si la première rangée de la page suivante ne remplit qu'une cellule, et pas la première, c'est la fin d'une cellule commencée en bas de la page précédente : elle est recollée à cette cellule (`rangees_recollees` les compte).
+
+### En Markdown
+
+Un tableau devient un tableau GFM. La légende (titre, unité, pages) passe en italique au-dessus, et l'en-tête vient de `colonnes`. Les colonnes de nombres sont alignées à droite, une rangée de regroupement est en gras, et les notes suivent le tableau :
+
+```markdown
+*(en millions d’euros) · tableau sur les pages 15 à 16*
+
+| Missions | Prévision PLF 2025 | Exécution PLF 2026 | Évolution spontanée | Changement de méthode | Commentaire |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Action extérieure de l’État | 0 | 0 | 0 | 0 |  |
+{#p015-t1}
+```
+
+### Ce qui est réimprimé en haut de page
+
+Quand un tableau continue sur une autre page, le PDF réimprime souvent son en-tête et son unité. On les retire des lignes, mais on les garde, page par page, dans `repetes` : rien de ce qui est imprimé ne disparaît sans trace.
+
+```json
+"repetes": [{"page": 215, "en_tetes": [["Numéro", "Dépense fiscale", "Chiffrage 2026"]], "unite_brut": "(en millions d'euros)"}]
+```
+
+### Tableau à filets horizontaux
+
+Certains tableaux n'ont pas de filets verticaux : des filets horizontaux de même largeur séparent les rangées, sous un bandeau de fond qui porte l'en-tête. Ils sont reconnus à partir d'au moins trois filets empilés. Chaque bande entre deux filets est une rangée ; le bandeau, s'il touche le premier filet, est l'en-tête ; la dernière rangée, sans filet en dessous, va jusqu'à la fin du texte qui suit. Les colonnes viennent des blancs verticaux du texte.
+
+### Un en-tête ambigu dans le PDF même
+
+Page 17, le PDF imprime « Fondement juridique » sous « Dépenses fiscales », au-dessus de la troisième colonne. Pourtant, ce libellé chapeaute logiquement les colonnes Nature, Article et Texte. L'extraction est fidèle à la page : c'est la source qui est ambiguë. Ce cas relève d'une correction à la main (section 12), pas d'une règle du parseur.
+
+## 8. Enregistrements : les données propres à un type de document
+
+**Blocs et enregistrements ne jouent pas le même rôle.** Les blocs disent *ce qui est écrit*, dans l'ordre, pour tout document. Les enregistrements disent *ce que valent les champs*, pour un type de document connu. Ils sont tirés des blocs par un parseur dédié et renvoient toujours à eux. Une erreur de transcription se corrige dans les blocs ; une erreur d'interprétation (une valeur rangée dans la mauvaise année, un « nc » lu comme un zéro) se corrige dans le parseur ou dans l'enregistrement.
+
+Certains documents sont des suites de fiches de même forme. Leur parseur en tire des **enregistrements** typés, chacun avec ses sources. Premier type : la fiche de dépense fiscale de *Voies et moyens* tome 2.
+
+```json
+{
+  "type": "depense-fiscale",
+  "numero": "110256",
+  "intitule": "Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie",
+  "impot": "impot-sur-le-revenu",
+  "finalite": "Aider certains espaces géographiques (Outre-mer)",
+  "chiffrages": [
+    { "annee": 2024, "nature": "realisation", "brut": "15", "valeur": 15, "etat": "chiffre", "unite": "M€" },
+    { "annee": 2025, "nature": "prevision",   "brut": "12", "valeur": 12, "etat": "chiffre", "unite": "M€" },
+    { "annee": 2026, "nature": "prevision",   "brut": "12", "valeur": 12, "etat": "chiffre", "unite": "M€" }
+  ],
+  "creation": 2009,
+  "derniere_modification": 2024,
+  "fin_fait_generateur": 2029,
+  "fin_incidence_budgetaire": 2030,
+  "beneficiaires": { "brut": "891 Ménages", "nombre": 891, "type": "menages" },
+  "fiabilite": "tres-bonne",
+  "norme_reference": "Absence de réduction d'impôt",
+  "methode_chiffrage": "Simulation",
+  "references": [{ "texte": "code general des impots", "article": "199 undecies C", "entite": "cgi:199-undecies-C" }],
+  "mission_programme": { "mission": "Outre-mer", "programme": "P123", "intitule_programme": "Conditions de vie outre-mer" },
+  "sources": { "*": "plf-2026-vm-t2#p061-b03", "chiffrages": "plf-2026-vm-t2#p061-t1" }
+}
+```
+
+**`etat` d'une valeur** :
+
+| Imprimé | `etat` | `valeur` |
+| --- | --- | --- |
+| `15` | `chiffre` | `15` |
+| `ε` | `epsilon` (moins de 0,5 M€) | `null` |
+| `nc` | `non-chiffre` | `null` |
+| `nd` | `non-disponible` | `null` |
+| `-` | `sans-objet` | `null` |
+
+Un champ absent d'une édition (la finalité avant 2021, par exemple) est simplement omis : il ne vaut pas « inconnu ».
+
+## 9. Séries : agréger d'un document à l'autre
+
+`series/depenses-fiscales/110256.json` rassemble toutes les éditions d'une même mesure :
+
+```json
+{
+  "serie": "depenses-fiscales",
+  "cle": "110256",
+  "intitule_courant": "Réduction d'impôt au titre des investissements … en Nouvelle-Calédonie",
+  "anciens_numeros": [],
+  "points": [
+    { "annee": 2024, "nature": "realisation", "valeur": 15, "etat": "chiffre", "edition": "plf-2026-vm-t2", "source": "plf-2026-vm-t2#p061-t1" },
+    { "annee": 2024, "nature": "prevision",   "valeur": 14, "etat": "chiffre", "edition": "plf-2025-vm-t2", "source": "plf-2025-vm-t2#p…" }
+  ]
+}
+```
+
+- Une même année a plusieurs points : la prévision des éditions successives, puis la réalisation. On garde tout. L'écart entre ce qui était prévu et ce qui a été constaté est une information en soi.
+- Les renumérotations sont tenues dans `referentiels/entites/correspondances-depenses-fiscales.json`, avec leur source.
+- Une série n'est jamais saisie à la main : elle est recalculée à partir des enregistrements.
+
+*(Le point 2024 « prévision » ci-dessus est un exemple de forme, pas une valeur vérifiée.)*
+
+## 10. Entités
+
+Les référentiels donnent un identifiant à ce qui revient d'un document à l'autre :
+
+| Préfixe | Exemple | Contenu |
+| --- | --- | --- |
+| `org:` | `org:cour-des-comptes` | Institutions, administrations, autorités |
+| `df:` | `df:110256` | Dépenses fiscales, par numéro |
+| `dispositif:` | `dispositif:credit-impot-recherche` | Dispositifs publics, alignés sur les identifiants de Service après-vote quand ils existent |
+| `cgi:`, `css:`, `ct:`… | `cgi:199-undecies-C` | Articles de code, avec leur identifiant Légifrance (LEGIARTI) quand on l'a |
+| `loi:` | `loi:2024-1167` | Lois et ordonnances, par numéro |
+| `mission:`, `programme:` | `programme:123` | Nomenclature budgétaire |
+
+`entites.jsonl` liste les mentions trouvées dans un document :
+
+```json
+{"entite": "cgi:199-undecies-C", "bloc": "p061-b07", "debut": 26, "fin": 40, "methode": "regle", "confiance": 1.0}
+{"entite": "org:cour-des-comptes", "bloc": "p012-b02", "debut": 0, "fin": 17, "methode": "modele", "confiance": 0.93}
+```
+
+`methode` distingue ce qui est sûr (`regle` : motif exact, numéro de mesure, article de code) de ce qui vient d'un modèle (`modele`). Seules les mentions `regle`, ou celles relues par un humain, servent à créer des liens dans les vues.
+
+## 11. Contrôles automatiques
+
+Un document passe en `controle` quand ces vérifications passent :
+
+| Contrôle | Ce qu'il vérifie |
+| --- | --- |
+| `empreinte` | Le PDF a bien le SHA-256 déclaré. |
+| `couverture-texte` | Page par page, avant tout recollement : les caractères des blocs couvrent ceux du PDF (seuil de 99 %). |
+| `couverture-finale` | Sur tout le document, après les recollements de paragraphes et de tableaux : aucun caractère du PDF n'a disparu, aucun n'a été ajouté. C'est lui qui attrape ce qu'un recollement perdrait. |
+| `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable). |
+| `attentes` | Toutes les attentes écrites à la main pour ce document sont vérifiées. |
+| `pagination` | Chaque page du PDF a au moins un bloc, ou est déclarée vide. |
+| `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
+| `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près. |
+| `schema` | Chaque fichier est conforme à son schéma JSON. |
+| `continuite-serie` | Pour une collection annuelle, les numéros présents d'une édition à l'autre s'expliquent (créations, suppressions, renumérotations). |
+
+## 12. Corrections, attentes et relecture
+
+### Règle du parseur ou correction à la main ?
+
+On se pose une question : **ce cas reviendra-t-il dans un autre document ?**
+
+- **Règle du parseur** quand le défaut vient d'une convention : une convention typographique générale (gras dans un paragraphe, tableau coupé par une page, notes entre crochets), ou la mise en page de toute une série (les fiches des *Voies et moyens*). Le test : on peut décrire la règle sans nommer le document.
+- **Correction à la main** quand c'est un accident propre à un document : une cellule mal rangée, un en-tête ambigu dans la source, un défaut d'extraction sur une page. Si la règle ne se justifie que par « page 17 de ce PDF… », c'est une correction.
+- **Entre les deux**, un cas vu une seule fois mais qui pourrait revenir : on le corrige à la main, et on en fait une règle la deuxième fois qu'on le croise.
+
+Toute nouvelle règle du parseur s'accompagne d'une **attente**, pour que le cas reste réglé.
+
+### Les corrections : une surcouche
+
+Les corrections vivent hors du dossier généré, dans `corrections/<doc-id>.jsonl`, une par ligne. Elles sont appliquées après le parseur, à chaque construction :
+
+```json
+{"id": 1, "bloc": "p017-t1", "champ": "colonnes[2]", "avant": "Dépenses fiscales Fondement juridique", "apres": "Dépenses fiscales", "motif": "…", "auteur": "…", "date": "2026-11-29"}
+```
+
+- `bloc` (un identifiant) ou `enregistrement` (un numéro de fiche) : la cible.
+- `champ` : un chemin dans la cible (`texte`, `niveau`, `colonnes[2]`, `lignes[3][1]`, `entrees[4].texte`, `chiffrages[0].valeur`). Pour un tableau, le chemin part du tableau.
+- `avant` : **le garde-fou.** La correction ne s'applique que si le parseur produit encore exactement cette valeur. Sinon elle est déclarée `obsolete` (le parseur a changé, ou réglé le cas) ou `introuvable` (le bloc n'existe plus), et le contrôle `corrections` le signale. Une correction n'est jamais appliquée à l'aveugle.
+- Un bloc corrigé porte la liste de ses corrections (`corrections`), et le site l'affiche.
+- **Remplacement ciblé** : pour une coquille au milieu d'un long texte, on ne remplace qu'un passage, avec `chercher` et `remplacer` au lieu de `avant` et `apres`. Le garde-fou devient : le passage doit apparaître **exactement une fois**. Les marques (gras, italique…) sont recalées sur le nouveau texte. Remplacer un `texte` en entier, en revanche, retire ses marques.
+  ```json
+  {"id": 16, "bloc": "p007-b09", "champ": "texte", "chercher": "».Toute", "remplacer": "». Toute", "nature": "coquille-source", "motif": "Espace absente après le point dans le PDF."}
+  ```
+- **`nature`** : `extraction` quand l'outil s'est trompé ; `coquille-source` quand le PDF imprime bien cela (chiffre sans espace de millier, virgule absente, en-tête ambigu) et qu'on le corrige pour la lecture.
+
+Pour enregistrer une correction, sans recopier la valeur actuelle à la main :
+
+```bash
+python -m lpa38 corriger plf-2026-vm-t2 p017-t1 'colonnes[2]' 'Dépenses fiscales' --motif "…"
+```
+
+**Corriger les coquilles de la source fait partie de la valeur ajoutée**, à une condition : la correction n'est jamais silencieuse. Le bloc garde la liste de ses corrections, avec le texte imprimé (`avant`) et le texte retenu (`apres`), et le site affiche « le PDF imprime « -0 1 Md€ », on lit « -0,1 Md€ » ». Le lecteur qui compare au PDF voit donc l'écart, et sa raison. On ne corrige pas le fond : une valeur étonnante mais imprimée telle quelle reste telle quelle.
+
+### Les attentes : contre les régressions
+
+`attentes/<doc-id>.json` liste ce que la sortie doit contenir : un nombre de fiches, les colonnes d'un tableau, un titre reconnu, une phrase qui reste dans son paragraphe. Chaque attente dit `pourquoi`, c'est-à-dire le cas qu'elle protège. Elles sont vérifiées à chaque construction (contrôle `attentes`).
+
+Comme toute la sortie est dans git, la vraie revue d'un changement du parseur reste `git diff corpus/` après avoir tout reconstruit : chaque bloc modifié, dans chaque document, y apparaît.
+
+### La relecture par un modèle
+
+Le skill `relire-extraction` fait relire `texte.md` par des agents légers, qui signalent ce qui *a l'air* d'un défaut, puis fait vérifier ces constats sur l'image des pages. Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. La relecture ne modifie jamais le corpus : c'est l'humain qui transforme un constat en règle, en correction, ou l'écarte.
+
+## 13. Sources HTML
+
+Certaines sources n'existent qu'en HTML, ou mieux en HTML qu'en PDF : rapports parlementaires récents, publications de l'Insee, pages de la Cour des comptes. Le format est le même, avec trois différences.
+
+1. **On archive un instantané.** Une page web change sans prévenir, contrairement à un PDF. On enregistre donc le HTML brut tel que récupéré (`<doc-id>.html` dans le miroir), avec son empreinte et sa date. C'est l'instantané qui fait foi, pas la page en ligne.
+2. **Les adresses suivent les sections, pas les pages.** Un bloc s'écrit `s<rang de la section>-b<rang dans la section>`, par exemple `s04-b12`, où une section commence à chaque titre de premier ou deuxième niveau. Le marqueur de page du Markdown devient `<!-- section 4 : titre -->`.
+3. **La position devient un sélecteur.** À la place de `page` et `bbox`, un bloc porte `selecteur` : le chemin CSS de l'élément dans l'instantané, et `ancre_origine` quand la page officielle a déjà un `id` qu'on peut viser.
+
+```json
+{"id": "s04-b12", "section": 4, "type": "paragraphe", "texte": "…", "selecteur": "main > article > section:nth-of-type(4) > p:nth-of-type(3)", "ancre_origine": "#ref-2-3"}
+```
+
+Dans `document.json`, `provenance.pages` devient `provenance.sections`, et `producteur_pdf` disparaît. Le site affiche un lien vers le passage dans la page officielle quand `ancre_origine` existe, et sinon vers l'instantané archivé.
+
+Un document qui existe dans les deux formats est pris dans sa version PDF quand c'est elle qui fait référence (une annexe budgétaire), et dans sa version HTML quand le PDF n'en est qu'une impression.
+
+## 14. Questions ouvertes
+
+1. **Identifiants Légifrance.** Les rapprocher automatiquement demande l'API Légifrance (PISTE), qui exige une inscription. Reporté.
+2. **Taille du dépôt.** Toute la sortie est versionnée. À environ 45 000 pages, on parle de quelques centaines de Mo de texte : à surveiller, mais acceptable pour git.

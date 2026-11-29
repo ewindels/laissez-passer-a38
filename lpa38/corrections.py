@@ -1,0 +1,174 @@
+"""Corrections à la main : une surcouche appliquée après le parseur.
+
+Les corrections vivent dans `corrections/<doc-id>.jsonl`, hors du dossier généré, pour
+survivre à chaque reconstruction. Chaque ligne vise un champ d'un bloc (ou d'un
+enregistrement) et donne la valeur attendue avant correction (`avant`). Si le parseur ne
+produit plus exactement cette valeur, la correction n'est pas appliquée : elle est
+signalée comme obsolète, pour qu'un humain la revoie.
+
+    {"id": 1, "bloc": "p017-t1", "champ": "colonnes[2]", "avant": "…", "apres": "…",
+     "motif": "…", "auteur": "…", "date": "2026-11-29"}
+
+Deux formes :
+- remplacement du champ entier : `avant` (valeur exacte attendue) et `apres` ;
+- remplacement ciblé dans un texte : `chercher` (doit apparaître exactement une fois) et
+  `remplacer`. Les marques (gras, italique…) du texte sont décalées en conséquence.
+
+Deux natures (`nature`) :
+- `extraction` (par défaut) : l'outil s'est trompé ;
+- `coquille-source` : le PDF imprime bien cela, on le corrige pour la lecture. L'original reste
+  noté dans le bloc et affiché.
+"""
+
+NATURES = ("extraction", "coquille-source")
+
+import json
+import os
+import re
+
+TOKEN = re.compile(r"\.?([A-Za-z_][A-Za-z0-9_]*)|\[(\d+)\]")
+
+
+def parse_path(path):
+    toks, pos = [], 0
+    for m in TOKEN.finditer(path):
+        if m.start() != pos:
+            raise ValueError(f"chemin invalide : {path!r}")
+        toks.append(m.group(1) if m.group(1) is not None else int(m.group(2)))
+        pos = m.end()
+    if pos != len(path) or not toks:
+        raise ValueError(f"chemin invalide : {path!r}")
+    return toks
+
+
+def _root(target, toks):
+    """Un champ de tableau (`colonnes`, `lignes`…) se cherche dans `bloc.tableau`."""
+    if isinstance(toks[0], str) and toks[0] not in target and isinstance(target.get("tableau"), dict) \
+            and toks[0] in target["tableau"]:
+        return target["tableau"]
+    return target
+
+
+def get_path(obj, toks):
+    for t in toks:
+        obj = obj[t]
+    return obj
+
+
+def set_path(obj, toks, value):
+    for t in toks[:-1]:
+        obj = obj[t]
+    obj[toks[-1]] = value
+
+
+def path_for(doc_id, root):
+    return os.path.join(root, "corrections", f"{doc_id}.jsonl")
+
+
+def load(doc_id, root):
+    p = path_for(doc_id, root)
+    if not os.path.exists(p):
+        return []
+    out = []
+    with open(p) as f:
+        for n, line in enumerate(f, 1):
+            line = line.strip()
+            if line:
+                c = json.loads(line)
+                c.setdefault("id", n)
+                out.append(c)
+    return out
+
+
+def find_target(c, blocks_by_id, records_by_num):
+    if "bloc" in c:
+        return blocks_by_id.get(c["bloc"])
+    if "enregistrement" in c:
+        return records_by_num.get(str(c["enregistrement"]))
+    return None
+
+
+def apply(corrections, blocks, records):
+    """Applique les corrections. Renvoie un état par correction : appliquee, obsolete, introuvable."""
+    by_id = {b["id"]: b for b in blocks}
+    by_num = {r["numero"]: r for r in records if "numero" in r}
+    results = []
+    for c in corrections:
+        res = {"id": c["id"], "cible": c.get("bloc") or c.get("enregistrement"), "champ": c["champ"]}
+        target = find_target(c, by_id, by_num)
+        if target is None:
+            results.append(dict(res, etat="introuvable", detail="bloc ou enregistrement absent de la sortie"))
+            continue
+        try:
+            toks = parse_path(c["champ"])
+            obj = _root(target, toks)
+            current = get_path(obj, toks)
+        except (KeyError, IndexError, TypeError, ValueError) as e:
+            results.append(dict(res, etat="introuvable", detail=f"champ absent : {e}"))
+            continue
+        nature = c.get("nature", "extraction")
+        if "chercher" in c:
+            if not isinstance(current, str) or current.count(c["chercher"]) != 1:
+                n = current.count(c["chercher"]) if isinstance(current, str) else 0
+                results.append(dict(res, etat="obsolete",
+                                    detail=f"« {c['chercher']} » apparaît {n} fois (attendu : une fois)"))
+                continue
+            pos = current.index(c["chercher"])
+            set_path(obj, toks, current[:pos] + c["remplacer"] + current[pos + len(c["chercher"]):])
+            if toks == ["texte"] and target.get("marques"):
+                target["marques"] = shift_marks(target["marques"], pos, c["chercher"], c["remplacer"])
+            avant, apres = c["chercher"], c["remplacer"]
+        else:
+            if current != c["avant"]:
+                results.append(dict(res, etat="obsolete", detail="le parseur ne produit plus la valeur « avant »",
+                                    valeur_actuelle=current))
+                continue
+            set_path(obj, toks, c["apres"])
+            if toks == ["texte"] and target.get("marques"):
+                # les positions des marques ne valent plus pour un texte remplacé en entier
+                target.pop("marques")
+            avant, apres = c["avant"], c["apres"]
+        target.setdefault("corrections", []).append({"id": c["id"], "champ": c["champ"], "nature": nature,
+                                                     "avant": avant, "apres": apres, "motif": c.get("motif")})
+        results.append(dict(res, etat="appliquee", nature=nature))
+    return results
+
+
+def shift_marks(marks, pos, old, new):
+    """Décale les marques après le remplacement, à `pos`, du passage `old` par `new`.
+
+    Les positions à l'intérieur du passage suivent un alignement caractère par caractère
+    entre l'ancien et le nouveau passage : une marque qui commence sur « Toute » y reste.
+    """
+    import difflib
+    sm = difflib.SequenceMatcher(None, old, new, autojunk=False)
+    inner = {len(old): len(new)}
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        for k in range(i1, i2):  # un insert (i1 == i2) ne déplace aucune position de l'ancien texte
+            inner[k] = j1 + (k - i1) if tag == "equal" else j1 + min(k - i1, j2 - j1)
+    delta = len(new) - len(old)
+
+    def move(i):
+        if i <= pos:
+            return i
+        if i >= pos + len(old):
+            return i + delta
+        return pos + inner.get(i - pos, len(new))
+
+    out = []
+    for m in marks:
+        # la fin d'une marque suit son dernier caractère, pas le suivant (sinon elle avalerait un ajout)
+        d, f = move(m["debut"]), move(m["fin"] - 1) + 1
+        if f > d:
+            out.append(dict(m, debut=d, fin=f))
+    return out
+
+
+def append(doc_id, root, correction):
+    p = path_for(doc_id, root)
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    existing = load(doc_id, root)
+    correction["id"] = max([c["id"] for c in existing] or [0]) + 1
+    with open(p, "a") as f:
+        f.write(json.dumps(correction, ensure_ascii=False) + "\n")
+    return correction

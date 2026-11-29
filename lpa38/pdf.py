@@ -1,0 +1,777 @@
+"""Extraction générique d'un PDF : lignes, styles de titres, blocs, marques, notes, tableaux, sommaire."""
+
+import collections
+import hashlib
+import re
+import unicodedata
+
+import pymupdf
+
+HEADER_MARGIN = 55.0  # points depuis le haut : en-tête de page
+FOOTER_MARGIN = 40.0  # points depuis le bas : pied de page
+BULLETS = {"•", "▪", "◦", "", "", "■", "□", "➢", "►"}
+MAX_HEADING_CHARS = 300
+MAX_HEADING_LINES = 3
+TERMINAL = tuple(".:;!?»)…")
+
+
+def sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def norm(s):
+    """Texte normalisé pour comparer deux libellés (casse, accents, espaces, ponctuation)."""
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+# ---------------------------------------------------------------- lignes et styles
+
+def _span(s):
+    f = s["flags"]
+    return {
+        "t": s["text"],
+        "b": bool(f & 16) or "bold" in s["font"].lower(),
+        "i": bool(f & 2) or "italic" in s["font"].lower(),
+        "sup": bool(f & 1),
+        "size": round(s["size"], 1),
+        "color": s["color"],
+    }
+
+
+def page_lines(page):
+    """Toutes les lignes non vides d'une page, avec position, spans et style dominant."""
+    out = []
+    for b in page.get_text("dict")["blocks"]:
+        if b["type"] != 0:
+            continue
+        for l in b["lines"]:
+            spans = [_span(s) for s in l["spans"]]
+            text = "".join(s["t"] for s in spans)
+            if not text.strip():
+                continue
+            best = max(spans, key=lambda s: len(s["t"].strip()))
+            out.append({
+                "block": b["number"],
+                "bbox": [round(v, 1) for v in l["bbox"]],
+                "text": text,
+                "spans": spans,
+                "size": best["size"],
+                "bold": best["b"],
+                "italic": best["i"],
+                "colored": best["color"] not in (0, 0x231F20, 0x1D1D1B),
+            })
+    return out
+
+
+def zone(line, page_height):
+    if line["bbox"][3] <= HEADER_MARGIN:
+        return "entete"
+    if line["bbox"][1] >= page_height - FOOTER_MARGIN:
+        return "pied"
+    return "corps"
+
+
+class HeadingStyles:
+    """Reconnaît les titres et leur niveau.
+
+    Une ligne a un style de titre si elle est plus grande que le corps de texte, ou
+    à taille égale mais en gras ou en couleur. Un bloc n'est un titre que si
+    toutes ses lignes ont un style de titre et qu'il est court : une phrase en
+    gras au milieu d'un paragraphe reste dans le paragraphe.
+    Le niveau dépend de la taille : la plus grande taille de titre est le niveau 1.
+    """
+
+    def __init__(self, body, sizes):
+        self.body = body
+        self.sizes = sizes  # tailles de titres, de la plus grande à la plus petite
+
+    def is_heading_line(self, ln):
+        if ln["size"] >= self.body + 0.7:
+            return True
+        return ln["size"] >= self.body - 0.05 and (ln["bold"] or ln["colored"])
+
+    def level(self, ln):
+        if not self.is_heading_line(ln):
+            return None
+        for i, s in enumerate(self.sizes):
+            if ln["size"] >= s - 0.05:
+                return i + 1
+        return len(self.sizes) or 1
+
+    def as_dict(self):
+        return {"taille_corps": self.body, "tailles_titres": self.sizes}
+
+
+def heading_styles(all_lines, heights, exclude_pages=()):
+    # Taille du corps : mesurée sur le texte courant (blocs d'au moins trois lignes larges),
+    # pour que les cellules de tableaux, courtes et nombreuses, ne l'emportent pas.
+    chars = collections.Counter()
+    for pno, lines in enumerate(all_lines):
+        if pno in exclude_pages:
+            continue
+        per_block = collections.Counter(ln["block"] for ln in lines)
+        for ln in lines:
+            if zone(ln, heights[pno]) != "corps" or ln["bold"] or ln["italic"]:
+                continue
+            if per_block[ln["block"]] >= 3 and ln["bbox"][2] - ln["bbox"][0] > 350:
+                chars[ln["size"]] += len(ln["text"].strip())
+    body = max(chars, key=chars.get)
+    probe = HeadingStyles(body, [])
+    pages_by_size = collections.defaultdict(set)
+    for pno, lines in enumerate(all_lines):
+        blocks = collections.defaultdict(list)
+        for ln in lines:
+            if zone(ln, heights[pno]) == "corps":
+                blocks[ln["block"]].append(ln)
+        for grp in blocks.values():
+            if len(grp) <= MAX_HEADING_LINES and all(probe.is_heading_line(l) for l in grp):
+                pages_by_size[grp[0]["size"]].add(pno)
+    sizes = sorted((s for s, p in pages_by_size.items() if len(p) >= 2), reverse=True)
+    return HeadingStyles(body, sizes or [body])
+
+
+# ---------------------------------------------------------------- texte et marques
+
+MARK_KEYS = (("b", "gras"), ("i", "italique"), ("sup", "exposant"))
+
+
+def _line_chars(ln):
+    chars = []
+    for s in ln["spans"]:
+        st = (s["b"], s["i"], s["sup"])
+        chars.extend((c, st) for c in s["t"])
+    while chars and chars[0][0].isspace():
+        chars.pop(0)
+    while chars and chars[-1][0].isspace():
+        chars.pop()
+    return chars
+
+
+def join_rich(lines, with_marks=True):
+    """Assemble des lignes en un texte, avec les marques de mise en forme (gras, italique, exposant)."""
+    out = []
+    for ln in lines:
+        ch = _line_chars(ln)
+        if not ch:
+            continue
+        if out:
+            if not (out[-1][0] == "-" and (len(out) < 2 or out[-2][0] != " ")):
+                same = out[-1][1] if out[-1][1] == ch[0][1] else (False, False, False)
+                out.append((" ", same))
+        out.extend(ch)
+    text = "".join(c for c, _ in out)
+    if not with_marks:
+        return text, []
+    marks = []
+    for idx, (_, name) in enumerate(MARK_KEYS):
+        start = None
+        for pos, (c, st) in enumerate(out + [("", (False, False, False))]):
+            if st[idx] and start is None:
+                start = pos
+            elif not st[idx] and start is not None:
+                a, b = start, pos
+                while a < b and text[a].isspace():
+                    a += 1
+                while b > a and text[b - 1].isspace():
+                    b -= 1
+                if b > a:
+                    marks.append({"type": name, "debut": a, "fin": b})
+                start = None
+    marks.sort(key=lambda m: (m["debut"], m["type"]))
+    return text, marks
+
+
+def join_lines(texts):
+    out = ""
+    for t in texts:
+        t = t.strip()
+        if not t:
+            continue
+        if not out:
+            out = t
+        elif out.endswith("-") and not out.endswith(" -"):
+            out += t
+        else:
+            out += " " + t
+    return out
+
+
+def union(bboxes):
+    return [round(min(b[0] for b in bboxes), 1), round(min(b[1] for b in bboxes), 1),
+            round(max(b[2] for b in bboxes), 1), round(max(b[3] for b in bboxes), 1)]
+
+
+def clean_cell(c):
+    return re.sub(r"\s+", " ", (c or "").replace("\n", " ")).strip()
+
+
+def _text_block(kind, lines, **extra):
+    texte, marks = join_rich(lines, with_marks=kind != "titre")
+    b = {"type": kind, "texte": texte, "bbox": union([l["bbox"] for l in lines]), **extra}
+    if marks:
+        b["marques"] = marks
+    return b
+
+
+# ---------------------------------------------------------------- sommaire
+
+def page_number_rows(lines, width):
+    """Rangées d'une page de sommaire : (lignes du libellé, numéro de page, ligne du numéro)."""
+    rows = []
+    for ln in sorted(lines, key=lambda l: (l["bbox"][1], l["bbox"][0])):
+        if rows and abs(ln["bbox"][1] - rows[-1][0]["bbox"][1]) <= 3:
+            rows[-1].append(ln)
+        else:
+            rows.append([ln])
+    out = []
+    for r in rows:
+        r.sort(key=lambda l: l["bbox"][0])
+        last = r[-1]
+        if len(r) >= 2 and re.fullmatch(r"\d{1,4}", last["text"].strip()) and last["bbox"][0] > width * 0.75:
+            out.append((r[:-1], int(last["text"].strip()), last))
+        else:
+            out.append((r, None, None))
+    return out
+
+
+def is_toc_page(lines, width, n_pages):
+    """Sommaire : au moins six libellés suivis d'un numéro de page, croissants et dans le document."""
+    nums = [n for _, n, _ in page_number_rows(lines, width) if n is not None]
+    return len(nums) >= 6 and nums == sorted(nums) and max(nums) <= n_pages + 20
+
+
+def toc_items(lines, width, styles):
+    """Un titre « Sommaire » éventuel, puis un bloc `sommaire` avec ses entrées."""
+    rows = page_number_rows(lines, width)
+    items, entries, pending = [], [], []
+    for label, num, numline in rows:
+        if num is None:
+            if not entries and len(label) == 1 and styles.level(label[0]):
+                items.append(_text_block("titre", label, niveau=styles.level(label[0])))
+            else:
+                pending.extend(label)
+            continue
+        lab = pending + label
+        pending = []
+        entries.append({"texte": join_lines(l["text"] for l in lab), "page": num,
+                        "_x": min(l["bbox"][0] for l in lab), "_bold": any(l["bold"] for l in lab),
+                        "_lines": lab + [numline]})
+    xs = sorted({round(e["_x"] / 4) for e in entries})
+    for e in entries:
+        e["niveau"] = xs.index(round(e["_x"] / 4)) + 1
+    all_lines = [l for e in entries for l in e["_lines"]] + pending
+    if entries:
+        items.append({"type": "sommaire", "bbox": union([l["bbox"] for l in all_lines]),
+                      "entrees": [{"texte": e["texte"], "page": e["page"], "niveau": e["niveau"]} for e in entries]})
+    if pending:
+        items.append(_text_block("paragraphe", pending))
+    return items
+
+
+# ---------------------------------------------------------------- blocs
+
+NOTE_START = re.compile(r"^\[?(\d{1,3})\]?\s")
+NOTE_SEARCH_PAGES = 12  # une note peut être regroupée en fin de partie, quelques pages plus loin
+
+
+def _block_items(lines, styles, page_height):
+    """Transforme les lignes d'un bloc PyMuPDF en titres, paragraphes, puces ou notes."""
+    if (len(lines) <= MAX_HEADING_LINES and all(styles.is_heading_line(l) for l in lines)):
+        b = _text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
+        if len(b["texte"]) <= MAX_HEADING_CHARS:
+            return [b]
+    first = lines[0]
+    # Note de bas de page : petit corps, bas de page, commence par un numéro en exposant ou suivi d'une espace.
+    # La forme « [n] » est assez distinctive pour être acceptée partout sur la page.
+    bracketed = re.match(r"^\[\d{1,3}\]", first["text"].strip())
+    if first["size"] < styles.body - 0.5 and (bracketed or first["bbox"][1] > page_height * 0.6):
+        lead = next((s for s in first["spans"] if s["t"].strip()), None)
+        m = NOTE_START.match(first["text"].strip())
+        if lead and (lead["sup"] and lead["t"].strip().isdigit() or m):
+            numero = lead["t"].strip() if lead["sup"] and lead["t"].strip().isdigit() else m.group(1)
+            return [_text_block("note", lines, numero=numero)]
+    items, cur, pending_bullet = [], None, None
+    for ln in lines:
+        txt = ln["text"].strip()
+        if txt in BULLETS:
+            pending_bullet = ln
+            continue
+        lead = txt[:1]
+        if pending_bullet is not None or (lead in BULLETS and len(txt) > 1):
+            if pending_bullet is None:
+                # retire la puce du premier span qui la porte
+                ln = dict(ln, spans=[dict(s) for s in ln["spans"]])
+                for s in ln["spans"]:
+                    if s["t"].strip():
+                        s["t"] = s["t"].replace(lead, "", 1)
+                        break
+            cur = {"type": "liste", "puce": pending_bullet["text"].strip() if pending_bullet else lead,
+                   "_lines": [ln], "_extra": [pending_bullet] if pending_bullet else []}
+            items.append(cur)
+            pending_bullet = None
+            continue
+        if cur is None:
+            cur = {"type": "paragraphe", "_lines": [], "_extra": []}
+            items.append(cur)
+        cur["_lines"].append(ln)
+    if pending_bullet is not None:
+        items.append({"type": "paragraphe", "_lines": [pending_bullet], "_extra": []})
+    out = []
+    for it in items:
+        b = _text_block(it["type"], it["_lines"])
+        if it["_extra"]:
+            b["bbox"] = union([b["bbox"]] + [l["bbox"] for l in it["_extra"]])
+        if it["type"] == "liste":
+            b["puce"] = it["puce"]
+        out.append(b)
+    return out
+
+
+UNIT = re.compile(r"^\(\s*en\s+[^()]{1,50}\)$", re.I)
+VALUE = re.compile(r"^[-+–]?\s*(\d{1,3}(?:[ \u202f\xa0]\d{3})+|\d+)(?:[,.]\d+)?\s*(%|M€|Md€|€)?$")
+NON_VALUES = {"nc", "nd", "ε", "-nc", "n.c.", "n.d.", "-", "–", "—"}
+MAX_HEADER_ROWS = 5
+
+
+def is_unit(text):
+    return bool(UNIT.match((text or "").strip()))
+
+
+def unit_label(raw):
+    """« (en millions d’euros) » -> « millions d’euros »."""
+    return re.sub(r"^\(\s*en\s+|\)$", "", raw.strip(), flags=re.I).strip()
+
+
+def is_value(cell):
+    c = (cell or "").strip()
+    if not c:
+        return False
+    if c.lower() in NON_VALUES:
+        return True
+    # Une année seule est un libellé ; cinq chiffres ou plus sans espace, un code (numéro de mesure) :
+    # en français, un montant de 10 000 ou plus s'écrit avec des espaces.
+    return bool(VALUE.match(c)) and not re.fullmatch(r"(19|20)\d{2}|\d{5,}", c)
+
+
+def is_group_row(r):
+    """Rangée de regroupement : seule la première cellule est remplie (« Suppressions votées », « 1996 »)."""
+    return len(r) > 1 and bool(r[0]) and not any(r[1:])
+
+
+def is_continuation_row(r):
+    """Fin d'une cellule commencée à la page précédente : une seule cellule remplie, pas la première."""
+    filled = [c for c in r if c]
+    return len(r) > 1 and not r[0] and len(filled) == 1
+
+
+def header_row_count(rows):
+    """Nombre de rangées d'en-tête : les premières rangées sans valeur, jusqu'à une rangée de regroupement."""
+    n = 0
+    for r in rows[:MAX_HEADER_ROWS]:
+        if any(is_value(c) for c in r):
+            break
+        if n and is_group_row(r):
+            break
+        n += 1
+    if not any(is_value(c) for r in rows for c in r):  # tableau sans valeurs : seule la première rangée est un en-tête
+        n = min(1, len(rows))
+    return n
+
+
+def merge_header(rows, width):
+    """Fusionne des rangées d'en-tête colonne par colonne : un libellé par colonne."""
+    return [join_lines(r[i] for r in rows if i < len(r)) for i in range(width)]
+
+
+def make_table(rows, header_rows=None):
+    """`header_rows` impose le nombre de rangées d'en-tête quand la mise en page le dit (bandeau de fond)."""
+    rows = [r for r in rows if any(r)]
+    unit = None
+    if rows and sum(1 for c in rows[0] if c) == 1 and is_unit(next(c for c in rows[0] if c)):
+        unit = next(c for c in rows[0] if c)
+        rows = rows[1:]
+    width = max((len(r) for r in rows), default=0)
+    n = header_row_count(rows) if header_rows is None else min(header_rows, len(rows))
+    head, body = rows[:n], rows[n:]
+    t = {"titre": None, "unite": unit_label(unit) if unit else None, "unite_brut": unit,
+         "colonnes": merge_header(head, width) if head else [], "en_tetes": head, "lignes": body}
+    set_groups(t)
+    return t
+
+
+TABLE_NOTE = re.compile(r"^(\*|\(\d+\)|\d+\s|Source|Note|Lecture|Champ)", re.I)
+
+
+def set_groups(t):
+    """Sépare les notes du tableau, puis liste les rangées de regroupement.
+
+    Une rangée à une seule cellule qui commence par « * », « Source », « Note »… est une note du
+    tableau, pas un groupe : elle sort des lignes et va dans `notes`.
+    Une rangée de regroupement s'applique aux lignes qui la suivent, jusqu'à la suivante.
+    """
+    keep = []
+    for r in t["lignes"]:
+        if is_group_row(r) and TABLE_NOTE.match(r[0]):
+            t.setdefault("notes", []).append(r[0])
+        else:
+            keep.append(r)
+    t["lignes"] = keep
+    groups = [{"ligne": i, "libelle": r[0]} for i, r in enumerate(t["lignes"]) if is_group_row(r)]
+    if groups:
+        t["groupes"] = groups
+    else:
+        t.pop("groupes", None)
+
+
+def table_item(t):
+    rows = [[clean_cell(c) for c in r] for r in t.extract()]
+    if t.header.external:
+        rows = [[clean_cell(n) for n in t.header.names]] + rows
+    return {"type": "tableau", "bbox": [round(v, 1) for v in t.bbox], "tableau": make_table(rows)}
+
+
+def attach_units(body):
+    """Rattache un paragraphe « (en millions d’euros) » au tableau qu'il précède sur la page."""
+    out = []
+    for i, b in enumerate(body):
+        if b["type"] == "paragraphe" and is_unit(b["texte"]):
+            nxt = next((x for x in body[i + 1:] if x["type"] != "note"), None)
+            if nxt and nxt["type"] == "tableau" and 0 <= nxt["bbox"][1] - b["bbox"][3] < 30 \
+                    and not nxt["tableau"]["unite_brut"]:
+                set_unit(nxt, b)
+                continue
+        out.append(b)
+    return out
+
+
+def set_unit(table_block, unit_block):
+    t = table_block["tableau"]
+    t["unite_brut"] = unit_block["texte"]
+    t["unite"] = unit_label(unit_block["texte"])
+    table_block["unite_bbox"] = {"page": unit_block.get("page"), "bbox": unit_block["bbox"]}
+
+
+RULE_MAX_HEIGHT = 1.5   # un filet : un trait ou un rectangle très plat
+RULE_MIN_WIDTH = 150.0
+RULE_MAX_GAP = 120.0    # au-delà, deux filets n'appartiennent pas au même tableau
+COLUMN_GAP = 10.0       # largeur minimale d'une colonne vide entre deux colonnes de texte
+
+
+def _horizontal_rules(page):
+    rules, bars = [], []
+    for d in page.get_drawings():
+        for it in d["items"]:
+            if it[0] == "re":
+                r = pymupdf.Rect(it[1])
+            elif it[0] == "l":
+                r = pymupdf.Rect(it[1], it[2])
+                r.normalize()
+            else:
+                continue
+            if r.width >= RULE_MIN_WIDTH and r.height <= RULE_MAX_HEIGHT:
+                rules.append(r)
+            elif r.width >= RULE_MIN_WIDTH and 6 <= r.height <= 40 and d.get("fill"):
+                bars.append(r)
+    # les bords d'un bandeau (souvent de fins rectangles) font partie du bandeau, pas des filets
+    rules = [r for r in rules if not any(b.y0 - 1 <= r.y0 and r.y1 <= b.y1 + 0.2 and abs(b.x0 - r.x0) <= 4
+                                         for b in bars)]
+    return rules, bars
+
+
+def _columns(lines, x0, x1):
+    """Bornes des colonnes : les bandes verticales où aucune ligne de texte n'est imprimée."""
+    covered = []
+    for ln in lines:
+        covered.append((ln["bbox"][0], ln["bbox"][2]))
+    covered.sort()
+    cols, start, end = [], None, None
+    for a, b in covered:
+        if start is None:
+            start, end = a, b
+        elif a - end >= COLUMN_GAP:
+            cols.append((start, end))
+            start, end = a, b
+        else:
+            end = max(end, b)
+    if start is not None:
+        cols.append((start, end))
+    return cols or [(x0, x1)]
+
+
+def ruled_tables(page, body_lines, taken):
+    """Tableaux sans filets verticaux : des filets horizontaux de même largeur, empilés.
+
+    Chaque bande entre deux filets est une rangée. Un bandeau de fond juste au-dessus du premier
+    filet est l'en-tête. La dernière rangée, sans filet en dessous, s'étend tant que le texte suit
+    dans la largeur du tableau. Les colonnes se déduisent des blancs verticaux du texte.
+    """
+    rules, bars = _horizontal_rules(page)
+    spans = collections.defaultdict(list)
+    for r in rules:
+        spans[(round(r.x0 / 3), round(r.x1 / 3))].append(r)
+    out = []
+    for group in spans.values():
+        ys = sorted({round((r.y0 + r.y1) / 2, 1) for r in group})
+        runs, cur = [], [ys[0]] if ys else []
+        for y in ys[1:]:
+            if y - cur[-1] <= RULE_MAX_GAP:
+                cur.append(y)
+            else:
+                runs.append(cur)
+                cur = [y]
+        if cur:
+            runs.append(cur)
+        x0, x1 = min(r.x0 for r in group), max(r.x1 for r in group)
+        for ys_run in runs:
+            if len(ys_run) < 3 or ys_run[0] < HEADER_MARGIN:
+                continue
+            inside = lambda ln: ln["bbox"][0] >= x0 - 3 and ln["bbox"][2] <= x1 + 3
+            bands = []
+            bar = next((b for b in bars if abs(b.y1 - ys_run[0]) <= 3 and abs(b.x0 - x0) <= 4), None)
+            if bar is not None:
+                bands.append((bar.y0, ys_run[0], True))
+            bands += [(a, b, False) for a, b in zip(ys_run, ys_run[1:])]
+            # rangée finale sans filet en dessous : le texte qui suit sans blanc, dans la largeur du tableau
+            after = sorted((l for l in body_lines if inside(l) and l["bbox"][1] >= ys_run[-1] - 1),
+                           key=lambda l: l["bbox"][1])
+            bottom, last = ys_run[-1], ys_run[-1]
+            for l in after:
+                if l["bbox"][1] - last > 6:
+                    break
+                last = bottom = l["bbox"][3]
+            if bottom > ys_run[-1]:
+                bands.append((ys_run[-1], bottom + 0.5, False))
+            top = bands[0][0]
+            region = pymupdf.Rect(x0, top, x1, bands[-1][1])
+            if any(region.intersects(t) for t in taken):
+                continue
+            mid = lambda l: (l["bbox"][1] + l["bbox"][3]) / 2
+            lines = [l for l in body_lines if inside(l) and top <= mid(l) <= region.y1]
+            if not lines:
+                continue
+            cols = _columns(lines, x0, x1)
+            rows, n_head = [], 0
+            for a, b, is_head in bands:
+                band = [l for l in lines if a <= mid(l) < b]
+                if not band:
+                    continue
+                row = []
+                for c0, c1 in cols:
+                    cell = sorted((l for l in band if l["bbox"][0] >= c0 - 1 and l["bbox"][2] <= c1 + 1),
+                                  key=lambda l: (l["bbox"][1], l["bbox"][0]))
+                    row.append(join_lines(l["text"] for l in cell))
+                rows.append(row)
+                n_head += is_head
+            out.append({"type": "tableau", "bbox": [round(v, 1) for v in region],
+                        "tableau": make_table(rows, header_rows=n_head)})
+    return out
+
+
+def furniture(lines, kind):
+    if not lines:
+        return []
+    return [{"type": kind, "bbox": union([l["bbox"] for l in lines]),
+             "texte": join_lines(l["text"] for l in sorted(lines, key=lambda l: l["bbox"][0]))}]
+
+
+def generic_page(page, lines, styles):
+    """Blocs d'une page sans parseur dédié, dans l'ordre de lecture."""
+    h, w = page.rect.height, page.rect.width
+    head = [l for l in lines if zone(l, h) == "entete"]
+    foot = [l for l in lines if zone(l, h) == "pied"]
+    body_lines = [l for l in lines if zone(l, h) == "corps"]
+    if is_toc_page(body_lines, w, page.parent.page_count):
+        return furniture(head, "entete-page") + toc_items(body_lines, w, styles) + furniture(foot, "pied-page")
+    try:
+        tabs = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
+    except Exception:
+        tabs = []
+    rects = [pymupdf.Rect(t.bbox) for t in tabs]
+    ruled = ruled_tables(page, body_lines, rects)
+    rects += [pymupdf.Rect(r["bbox"]) for r in ruled]
+    groups = collections.OrderedDict()
+    for ln in body_lines:
+        b = ln["bbox"]
+        centre = pymupdf.Point((b[0] + b[2]) / 2, (b[1] + b[3]) / 2)
+        if any(r.contains(centre) for r in rects):
+            continue
+        groups.setdefault(ln["block"], []).append(ln)
+    body = []
+    for grp in groups.values():
+        body.extend(_block_items(grp, styles, h))
+    body.extend(table_item(t) for t in tabs)
+    body.extend(ruled)
+    body.sort(key=lambda it: (it["type"] == "note", round(it["bbox"][1] / 3), it["bbox"][0]))
+    body = attach_units(merge_within_page(body))
+    return furniture(head, "entete-page") + body + furniture(foot, "pied-page")
+
+
+# ---------------------------------------------------------------- liens dans le document
+
+def page_offset(all_lines, heights):
+    """Décalage entre numéro imprimé et numéro de page du PDF, lu dans les en-têtes et pieds de page."""
+    votes = collections.Counter()
+    for pno, lines in enumerate(all_lines):
+        for ln in lines:
+            if zone(ln, heights[pno]) != "corps" and re.fullmatch(r"\d{1,4}", ln["text"].strip()):
+                votes[pno + 1 - int(ln["text"].strip())] += 1
+    return votes.most_common(1)[0][0] if votes else 0
+
+
+def resolve_links(blocks, offset):
+    """Relie les entrées du sommaire à leurs titres, et les appels de note à leurs notes."""
+    by_page = collections.defaultdict(list)
+    for b in blocks:
+        by_page[b["page"]].append(b)
+        for s in b.get("suite", []):
+            by_page[s["page"]].append(b)
+    for b in blocks:
+        if b["type"] == "sommaire":
+            for e in b["entrees"]:
+                target = e["page"] + offset
+                key = norm(e["texte"])
+                cands = [x for x in by_page.get(target, []) if x["type"] == "titre"]
+                hit = next((x for x in cands if norm(x["texte"]) == key), None) or \
+                    next((x for x in cands if key and (norm(x["texte"]).startswith(key) or key.startswith(norm(x["texte"])))), None)
+                e["page_pdf"] = target
+                e["cible"] = hit["id"] if hit else f"page-{target}"
+        for m in b.get("marques", []):
+            if m["type"] != "exposant":
+                continue
+            num = b["texte"][m["debut"]:m["fin"]].strip()
+            if not num.isdigit():
+                continue
+            for p in range(b["page"], b["page"] + NOTE_SEARCH_PAGES):
+                note = next((x for x in by_page.get(p, []) if x["type"] == "note" and x.get("numero") == num), None)
+                if note:
+                    m["note"] = note["id"]
+                    note.setdefault("appels", []).append(b["id"])
+                    break
+
+
+def continues(prev, cur):
+    """Vrai si le paragraphe `cur` est la suite de `prev` (coupé par la mise en page)."""
+    if prev["type"] not in ("paragraphe", "liste") or cur["type"] != "paragraphe":
+        return False
+    a, b = prev["texte"].rstrip(), cur["texte"].lstrip()
+    if not b:
+        return False
+    starts_low = b[:1].islower() or (b[:1] == "(" and b[1:2].islower())
+    if not starts_low:
+        return False
+    return not a.endswith(TERMINAL) or (a.endswith("»") and b[:1] == "(")
+
+
+def _merge_into(prev, cur):
+    shift = len(prev["texte"]) + 1
+    prev["texte"] = prev["texte"] + " " + cur["texte"]
+    if cur.get("marques"):
+        prev.setdefault("marques", []).extend(
+            dict(m, debut=m["debut"] + shift, fin=m["fin"] + shift) for m in cur["marques"])
+
+
+def merge_within_page(body):
+    out = []
+    for b in body:
+        prev = out[-1] if out else None
+        if prev is not None and continues(prev, b) and abs(prev["bbox"][0] - b["bbox"][0]) < 6 \
+                and 0 <= b["bbox"][1] - prev["bbox"][3] < 12:
+            _merge_into(prev, b)
+            prev["bbox"] = union([prev["bbox"], b["bbox"]])
+            continue
+        out.append(b)
+    return out
+
+
+def _first_body(items):
+    return next((i for i, b in enumerate(items) if b["type"] not in ("entete-page", "pied-page")), None)
+
+
+def _last_body(items):
+    return next((b for b in reversed(items) if b["type"] not in ("entete-page", "pied-page", "note")
+                 and not b.get("_drop")), None)
+
+
+def merge_tables_across_pages(prev_items, items):
+    """Recolle un tableau coupé par un changement de page, et rattache une unité restée en bas de page.
+
+    - Un paragraphe d'unité en fin de page précédente va au tableau qui ouvre la page suivante.
+    - Un tableau qui ouvre la page continue celui qui finit la page précédente s'il a le même
+      nombre de colonnes et pas d'en-tête, ou le même en-tête répété.
+    Le bloc rattaché est marqué `_drop` (page précédente) ou retiré (page courante).
+    """
+    i = _first_body(items)
+    if i is None:
+        return items
+    cur = items[i]
+    if cur["type"] != "tableau":
+        return items
+    prev = _last_body(prev_items)
+    if prev is None:
+        return items
+    if prev["type"] == "paragraphe" and is_unit(prev["texte"]) and not cur["tableau"]["unite_brut"]:
+        set_unit(cur, prev)
+        prev["_drop"] = True
+        prev = _last_body(prev_items)
+        return items
+    if prev["type"] != "tableau":
+        return items
+    pt, ct = prev["tableau"], cur["tableau"]
+    width = lambda t: max([len(r) for r in t["en_tetes"] + t["lignes"]] or [0])
+    if width(pt) != width(ct):
+        return items
+    rows = list(ct["lignes"])
+    if ct["en_tetes"] and ct["en_tetes"] != pt["en_tetes"]:
+        # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un.
+        if not is_continuation_row(ct["en_tetes"][0]):
+            return items
+        rows = ct["en_tetes"] + rows
+    # La première rangée peut finir une cellule de la dernière rangée de la page précédente.
+    if rows and is_continuation_row(rows[0]) and pt["lignes"]:
+        last = pt["lignes"][-1]
+        for k, c in enumerate(rows[0]):
+            if c and k < len(last):
+                last[k] = join_lines([last[k], c])
+        pt["rangees_recollees"] = pt.get("rangees_recollees", 0) + 1
+        rows = rows[1:]
+    first_new_row = len(pt["lignes"])
+    pt["lignes"].extend(rows)
+    pt.setdefault("notes", []).extend(ct.get("notes", []))
+    if not pt["notes"]:
+        pt.pop("notes")
+    set_groups(pt)
+    # Ce qui est réimprimé en haut de page (en-tête, unité) sort du tableau, mais reste noté avec sa page.
+    rep = {}
+    if ct["en_tetes"] and ct["en_tetes"] == pt["en_tetes"]:
+        rep["en_tetes"] = ct["en_tetes"]
+    if ct.get("unite_brut"):
+        rep["unite_brut"] = ct["unite_brut"]
+        if not pt.get("unite_brut"):
+            pt["unite_brut"], pt["unite"] = ct["unite_brut"], ct["unite"]
+    if rep:
+        pt.setdefault("repetes", []).append({"page": cur["page"], **rep})
+    prev.setdefault("suite", []).append({"page": cur["page"], "bbox": cur["bbox"], "ligne": first_new_row})
+    return items[:i] + items[i + 1:]
+
+
+def merge_across_pages(prev_items, items):
+    """Rattache au dernier paragraphe de la page précédente un paragraphe qui le continue.
+
+    Condition : le paragraphe précédent ne finit pas par une ponctuation finale et le
+    suivant commence par une minuscule. Renvoie les blocs restants de la nouvelle page.
+    """
+    prev = _last_body(prev_items)
+    first_i = next((i for i, b in enumerate(items) if b["type"] not in ("entete-page", "pied-page")), None)
+    if prev is None or first_i is None:
+        return items
+    cur = items[first_i]
+    if not continues(prev, cur):
+        return items
+    _merge_into(prev, cur)
+    prev.setdefault("suite", []).append({"page": cur["page"], "bbox": cur["bbox"]})
+    return items[:first_i] + items[first_i + 1:]
