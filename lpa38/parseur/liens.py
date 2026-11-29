@@ -3,6 +3,7 @@
 import collections
 import re
 
+from .regles import compte
 from .texte import norm
 
 
@@ -52,6 +53,7 @@ def resolve_links(blocks, offset):
                     b.setdefault("marques", []).append(m)
                     b["marques"].sort(key=lambda x: (x["debut"], -x["fin"]))
                     calls.append((b, m, g.group(1)))
+                    compte("appel-de-note-entre-crochets")
     # Chaque appel va à la note la plus proche, de préférence à une note pas encore prise :
     # deux séries de notes « [1] [2] » sur une même page (bas de page, puis fin de partie)
     # vont chacune à leurs appels.

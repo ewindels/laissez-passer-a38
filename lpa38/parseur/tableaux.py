@@ -2,6 +2,7 @@
 
 import re
 
+from .regles import compte
 from .texte import join_lines
 
 
@@ -127,6 +128,7 @@ def attach_units(body):
             if nxt and nxt["type"] == "tableau" and 0 <= nxt["bbox"][1] - b["bbox"][3] < 30 \
                     and not nxt["tableau"]["unite_brut"]:
                 set_unit(nxt, b)
+                compte("unite-rattachee")
                 continue
         out.append(b)
     return out

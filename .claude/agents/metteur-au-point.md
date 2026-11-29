@@ -43,10 +43,11 @@ La dernière commande liste les défauts d'extraction vus et pas encore réglés
 Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère quoi. Lis `docs/format.md`, section 12, pour le tri. La question : **ce cas reviendra-t-il dans un autre document ?**
 
 - **Règle du parseur** : une convention typographique ou une mise en page de série, qu'on peut décrire sans nommer le document.
-  1. Écris-la de façon générale dans `lpa38/parseur/` si elle ne parle que de position et de typographie, sinon dans le parseur de la série (`lpa38/series/`). Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
+  1. Écris-la de façon générale, à l'endroit que dit `docs/parseur.md` (« Où mettre une nouvelle règle ») : `lpa38/parseur/` si elle ne parle que de position et de typographie, le parseur de la série (`lpa38/series/`) sinon, le profil si seule une mesure change. Jamais une condition sur un document précis. Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
   2. Note l'attente qui la protégera, pour le relais.
   3. Reconstruis **tous** les documents (`lpa38 build`) : leurs attentes doivent rester vertes.
   4. Lis ce qui a changé ailleurs : `lpa38 diff-corpus`. Une règle qui change un autre document doit l'améliorer ; sinon, resserre-la.
+  5. Regarde `lpa38 regles` : une règle qui n'agit qu'une fois dans tout le corpus est sans doute une correction. Dis-le dans le relais.
 - **Correction à la main**, **coquille**, **faute de frappe** : n'y touche pas. Note-les pour le relais.
 
 **Un défaut déjà vu se règle, il ne se reconduit pas.** S'il est déjà dans une autre édition, dans un signalement `defaut-extraction`, ou dans le rapport d'une session précédente, « même défaut qu'en 2022 » n'est pas une raison de le laisser : c'est la preuve qu'il revient, donc qu'il faut une règle. Écris-la pour tous les documents qu'il touche. Changer la sortie des documents déjà entrés est normal, si c'est pour l'améliorer. Quand ta règle déplace un identifiant cité ailleurs (un tableau recollé, un bloc renuméroté), **mets à jour les fichiers des autres documents** : attentes, corrections, `ecarts_reconnus`, signalements, pour qu'ils visent le même cas sous sa nouvelle cible. C'est de l'entretien, pas une nouvelle correction. Retire aussi, dans chaque document, les signalements des défauts que tu as réglés. Ne laisse un défaut que s'il est vraiment hors de portée (un choix de format, un chantier à part), et dis pourquoi dans le relais.

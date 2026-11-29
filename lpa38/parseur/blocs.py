@@ -2,6 +2,7 @@
 
 import re
 
+from .regles import compte
 from .texte import TERMINAL, join_rich, union
 from .titres import MAX_HEADING_CHARS, MAX_HEADING_LINES
 
@@ -128,10 +129,12 @@ def merge_within_page(body):
         if prev is not None and continues(prev, b) and abs(prev["bbox"][0] - b["bbox"][0]) < 6 \
                 and 0 <= b["bbox"][1] - prev["bbox"][3] < 12:
             merge_into(prev, b)
+            compte("paragraphe-recolle-dans-la-page")
             prev["bbox"] = union([prev["bbox"], b["bbox"]])
             continue
         if prev is not None and continues_heading(prev, b):
             prev["texte"] = prev["texte"].rstrip() + " " + b["texte"].lstrip()
+            compte("titre-recolle")
             prev["bbox"] = union([prev["bbox"], b["bbox"]])
             continue
         out.append(b)

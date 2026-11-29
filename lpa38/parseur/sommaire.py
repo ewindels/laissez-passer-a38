@@ -4,6 +4,7 @@ import re
 
 from .blocs import text_block
 from .geometrie import rows_by_y
+from .profil import actif
 from .texte import join_lines, union
 
 
@@ -17,9 +18,9 @@ def page_number_rows(lines, width):
     for r in rows_by_y(lines):
         last = r[-1]
         lead = LEADER_ENTRY.match(last["text"])
-        if len(r) >= 2 and re.fullmatch(r"\d{1,4}", last["text"].strip()) and last["bbox"][0] > width * 0.75:
+        if len(r) >= 2 and re.fullmatch(r"\d{1,4}", last["text"].strip()) and last["bbox"][0] > width * actif().toc_number_x:
             out.append((r[:-1], int(last["text"].strip()), last))
-        elif lead and last["bbox"][2] > width * 0.75:
+        elif lead and last["bbox"][2] > width * actif().toc_number_x:
             # Libellé, points de conduite et numéro dans une seule ligne : « Introduction.....6 ».
             out.append((r[:-1] + [dict(last, text=lead.group(1))], int(lead.group(2)), last))
         else:

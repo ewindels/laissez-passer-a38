@@ -3,6 +3,7 @@
 import collections
 
 from .geometrie import centre_in
+from .profil import actif
 from .zones import zone
 
 
@@ -60,7 +61,7 @@ def heading_styles(all_lines, heights, exclude_pages=(), table_rects=None):
                 continue
             if rects and centre_in(ln, rects):
                 continue
-            if per_block[ln["block"]] >= 3 and ln["bbox"][2] - ln["bbox"][0] > 350:
+            if per_block[ln["block"]] >= 3 and ln["bbox"][2] - ln["bbox"][0] > actif().body_line_min_width:
                 chars[ln["size"]] += len(ln["text"].strip())
     body = max(chars, key=chars.get)
     probe = HeadingStyles(body, [])

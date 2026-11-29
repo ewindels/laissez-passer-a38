@@ -7,6 +7,7 @@ import os
 import pymupdf
 
 from ..depot import main_root, sha256
+from .profil import actif
 
 
 def _span(s):
@@ -41,7 +42,7 @@ def page_lines(page):
                 "size": best["size"],
                 "bold": best["b"],
                 "italic": best["i"],
-                "colored": best["color"] not in (0, 0x231F20, 0x1D1D1B),
+                "colored": best["color"] not in actif().text_colors,
             })
     return out
 
@@ -49,7 +50,6 @@ def page_lines(page):
 RULE_MAX_HEIGHT = 1.5   # un filet : un trait ou un rectangle très plat
 
 
-RULE_MIN_WIDTH = 150.0
 
 
 _SHAPES = {}
@@ -92,12 +92,13 @@ def thin_segments(page):
 
 
 def horizontal_rules(page):
-    """Filets horizontaux longs (au moins RULE_MIN_WIDTH) et bandeaux de fond (rectangles pleins de 6 à 40 points)."""
+    """Filets horizontaux longs (au moins `rule_min_width` du profil) et bandeaux de fond (rectangles pleins de 6 à 40 points)."""
     rules, bars = [], []
+    min_width = actif().rule_min_width
     for r, _, fill in shapes(page):
-        if r.width >= RULE_MIN_WIDTH and r.height <= RULE_MAX_HEIGHT:
+        if r.width >= min_width and r.height <= RULE_MAX_HEIGHT:
             rules.append(r)
-        elif r.width >= RULE_MIN_WIDTH and 6 <= r.height <= 40 and fill:
+        elif r.width >= min_width and 6 <= r.height <= 40 and fill:
             bars.append(r)
     # les bords d'un bandeau (souvent de fins rectangles) font partie du bandeau, pas des filets
     rules = [r for r in rules if not any(b.y0 - 1 <= r.y0 and r.y1 <= b.y1 + 0.2 and abs(b.x0 - r.x0) <= 4

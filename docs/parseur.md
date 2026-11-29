@@ -4,9 +4,18 @@
 
 ## Organisation
 
-- `lpa38/parseur/` : le parseur générique. Il ne connaît aucune série. `source.py` (lecture PyMuPDF, filets, cache des tableaux), `geometrie.py` (rangées, filets verticaux, séparations de colonnes), `texte.py`, `zones.py` (en-tête, pied, décalage des pages), `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py` (le modèle de tableau), `grilles.py` (repérer un tableau et lire ses rangées), `page.py` (`generic_page`), `recollement.py` (ce qu'un changement de page coupe), `liens.py`.
+- `lpa38/parseur/` : le parseur générique. Il ne connaît aucune série. `source.py` (lecture PyMuPDF, filets, cache des tableaux), `geometrie.py` (rangées, filets verticaux, séparations de colonnes), `texte.py`, `zones.py` (en-tête, pied, décalage des pages), `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py` (le modèle de tableau), `grilles.py` (repérer un tableau et lire ses rangées), `page.py` (`generic_page`), `recollement.py` (ce qu'un changement de page coupe), `liens.py`, `profil.py` (les mesures de mise en page), `regles.py` (le compteur des règles).
 - `lpa38/series/` : les parseurs de série, avec leurs contrôles et leurs pages du site. L'interface est décrite dans `lpa38/series/__init__.py`. Ce qui ne vaut que pour une famille de documents va ici, pas dans `parseur/`.
 - `lpa38/depot.py` : chemins des PDF et empreintes.
+
+## Où mettre une nouvelle règle
+
+- **Dans `parseur/`**, seulement si elle se décrit par la position, la taille, le style ou les filets, sans nommer un document ni citer son texte. Elle appelle `compte("nom-de-la-regle")` là où elle agit.
+- **Dans `series/<série>/`**, si elle tient à une famille de documents : ses libellés, la mise en page de ses fiches, ses contrôles.
+- **Dans le profil**, si seule une mesure change (en-tête plus haut, filets plus courts, autre couleur de texte) : `PROFIL = {...}` dans la série, ou `"profil": {...}` dans l'entrée du catalogue. Jamais une condition sur un document dans le code, jamais une constante changée pour tout le corpus. Les champs sont dans `parseur/profil.py`.
+- **Dans `corrections/`**, si c'est un accident d'un seul document.
+
+`lpa38 regles` montre combien de fois chaque règle a agi, par document. Une règle marquée « ? » n'a agi qu'une ou deux fois dans tout le corpus : vérifie qu'elle est bien générale, sinon fais-en une correction.
 
 ## Le chemin d'une construction
 
@@ -37,7 +46,8 @@
 | Sommaire non reconnu, ou entrées sans cible | `is_toc_page`, `toc_items`, `resolve_links` | `parseur/liens.py`, `parseur/sommaire.py` |
 | Entrée de sommaire « Libellé.....6 » en une seule ligne ; niveau des entrées (retrait, puis corps) | `page_number_rows`, `LEADER_ENTRY` (et `_chars` de `build.py`, qui ignore les points de conduite) | `parseur/sommaire.py` |
 | Appel de note non relié, appel « [1] » à la taille du corps, deux séries de notes sur une page | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
-| Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `generic_page` | `parseur/page.py`, `parseur/source.py` |
+| Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `read_tables`, `generic_page` | `parseur/source.py`, `parseur/grilles.py`, `parseur/page.py` |
+| Rangées d'une grille refaite sur ses filets (bandes, colonnes) | `band_rows`, `band_lines`, `_band_row` | `parseur/grilles.py` |
 | Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_horizontal_rules`, `_columns` | `parseur/grilles.py` |
 | Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row`, `_thin_segments` | `parseur/grilles.py` |
 | En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `parseur/tableaux.py` |
@@ -68,7 +78,7 @@
 | Contrôles `totaux-tableaux`, `continuite-serie` | `controles.py` |
 | Coquilles de forme (zéro de tête, virgule, n°, point), avec le passage du PDF | `coquilles.py` (`lpa38 coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
-| Commandes `page`, `diff-corpus`, `catalogue-ajouter`, `attentes-proposer`, `attentes-trier`, `attentes-ajouter` | `outils.py` |
+| Commandes `page`, `diff-corpus`, `regles`, `catalogue-ajouter`, `attentes-proposer`, `attentes-trier`, `attentes-ajouter` | `outils.py` |
 | Relecture : lots, constats, verdicts | `revue.py` |
 | Signalements (`signaler`, `signalements`) et leur contrôle | `signalements.py` |
 
@@ -77,4 +87,4 @@
 - `page_tables` renvoie des `CachedTable` : `bbox`, `cells`, `extract()`, `header.external`, `header.names`, `row_count`, `col_count`. Si une règle a besoin d'un autre attribut de PyMuPDF, ajoute-le à `CachedTable.dump` et augmente `TABLES_CACHE_VERSION`.
 - Pour voir ce que la règle voit, n'écris pas de script PyMuPDF : `lpa38 page <doc> <n> --spans` donne les lignes avec leur position, leur taille et leur police ; `--filets` donne les traits dessinés (horizontaux par y, verticaux par x) ; `--y 300-520` limite les deux à une bande de la page.
 - Pour essayer une règle sur toutes les pages des deux éditions, passe par `source.page_tables` (en cache), pas par `page.find_tables()` (≈ 30 s par document).
-- Après la modification : `python -m lpa38 build` (quelques secondes avec le cache), puis `python -m lpa38 diff-corpus`.
+- Après la modification : `python -m lpa38 build` (quelques secondes avec le cache), puis `python -m lpa38 diff-corpus`, puis `python -m lpa38 regles`.

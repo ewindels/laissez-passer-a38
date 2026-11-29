@@ -3,6 +3,7 @@
 import re
 
 from .blocs import continues, merge_into
+from .regles import compte
 from .tableaux import is_continuation_row, is_unit, merge_header, set_groups, set_unit, starts_split_row
 from .texte import join_lines, squash
 
@@ -38,11 +39,13 @@ def merge_tables_across_pages(prev_items, items):
     if items[i]["type"] == "paragraphe" and i + 1 < len(items) and items[i + 1]["type"] == "tableau" \
             and repeated_caption(prev_items, prev, items[i]):
         caption, i = items[i], i + 1
+        compte("legende-repetee")
     cur = items[i]
     if cur["type"] != "tableau":
         return items
     if prev["type"] == "paragraphe" and is_unit(prev["texte"]) and not cur["tableau"]["unite_brut"]:
         set_unit(cur, prev)
+        compte("unite-en-bas-de-page-precedente")
         prev["_drop"] = True
         prev = _last_body(prev_items)
         return items
@@ -63,12 +66,14 @@ def merge_tables_across_pages(prev_items, items):
                 rows = ct["en_tetes"][k:] + rows
                 ct["en_tetes"] = ct["en_tetes"][:k]
                 same_head = True
+                compte("suite-de-cellule-sous-entete-repete")
                 break
     if ct["en_tetes"] and not same_head:
         # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un.
         if not is_continuation_row(ct["en_tetes"][0]):
             return items
         rows = ct["en_tetes"] + rows
+        compte("faux-entete-suite-de-cellule")
     # La première rangée peut être le haut de la rangée suivante, coupée en deux : une seule cellule,
     # qui commence par une majuscule, et que la rangée suivante continue par une minuscule.
     if len(rows) > 1 and is_continuation_row(rows[0]) and len(rows[0]) > 1 and starts_split_row(rows[0], rows[1]):
@@ -76,6 +81,7 @@ def merge_tables_across_pages(prev_items, items):
         rows[1] = list(rows[1])
         rows[1][k] = join_lines([rows[0][k], rows[1][k]])
         pt["rangees_recollees"] = pt.get("rangees_recollees", 0) + 1
+        compte("rangee-coupee-en-haut-de-page")
         rows = rows[1:]
     # La première rangée peut finir une cellule de la dernière rangée de la page précédente.
     elif rows and is_continuation_row(rows[0]) and pt["lignes"]:
@@ -84,6 +90,7 @@ def merge_tables_across_pages(prev_items, items):
             if c and k < len(last):
                 last[k] = join_lines([last[k], c])
         pt["rangees_recollees"] = pt.get("rangees_recollees", 0) + 1
+        compte("cellule-continuee-page-suivante")
         rows = rows[1:]
     first_new_row = len(pt["lignes"])
     pt["lignes"].extend(rows)
@@ -103,6 +110,7 @@ def merge_tables_across_pages(prev_items, items):
             pt["unite_brut"], pt["unite"] = ct["unite_brut"], ct["unite"]
     if rep:
         pt.setdefault("repetes", []).append({"page": cur["page"], **rep})
+    compte("tableau-recolle-entre-pages")
     prev.setdefault("suite", []).append({"page": cur["page"], "bbox": cur["bbox"], "ligne": first_new_row})
     start = i - 1 if caption is not None else i
     return items[:start] + items[i + 1:]
@@ -137,6 +145,7 @@ def merge_across_pages(prev_items, items):
     if not continues(prev, cur):
         return items
     merge_into(prev, cur)
+    compte("paragraphe-recolle-entre-pages")
     prev.setdefault("suite", []).append({"page": cur["page"], "bbox": cur["bbox"]})
     return items[:first_i] + items[first_i + 1:]
 
@@ -175,6 +184,7 @@ def attach_table_notes(blocks):
             last_page = (table.get("suite") or [{"page": table["page"]}])[-1]["page"]
             if b["page"] == last_page and _has_star_mark(t, m.group(1)):
                 t.setdefault("notes", []).append(b["texte"])
+                compte("note-etoile-sous-tableau")
                 continue
         table = None
         out.append(b)

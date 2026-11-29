@@ -500,3 +500,31 @@ def attentes_ajouter(root, entry, specs, blocks, records):
         print(f"  + {json.dumps(e, ensure_ascii=False)[:160]}")
     print(f"{len(good)} attente(s) ajoutée(s) ; {len(data['attentes'])} au total.")
     return 0
+
+
+def regles(entries, doc_dir):
+    """Combien de fois chaque règle du parseur a agi, document par document (`controles.json`, `regles`).
+
+    Une règle qui n'agit qu'une ou deux fois dans tout le corpus est marquée « ? » : c'est peut-être
+    une correction propre à un document plutôt qu'une règle (docs/format.md, section 12).
+    """
+    counts = {}
+    for e in entries:
+        path = os.path.join(doc_dir(e), "controles.json")
+        if os.path.exists(path):
+            with open(path) as f:
+                counts[e["id"]] = json.load(f).get("regles") or {}
+    if not counts:
+        print("aucun document construit")
+        return 1
+    names = sorted({n for c in counts.values() for n in c})
+    ids = list(counts)
+    short = [i.split("-")[1] if i.count("-") >= 1 else i for i in ids]
+    width = max(len(n) for n in names) if names else 10
+    print(" " * (width + 2) + " ".join(f"{s:>6}" for s in short) + "   total")
+    for n in names:
+        row = [counts[i].get(n, 0) for i in ids]
+        flag = " ?" if sum(row) <= 2 else ""
+        print(f"{n:<{width}}  " + " ".join(f"{v or '·':>6}" for v in row) + f"   {sum(row):>5}{flag}")
+    return 0
+

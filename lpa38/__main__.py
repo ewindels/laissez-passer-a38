@@ -15,6 +15,7 @@
     python -m lpa38 diff-corpus [<doc-id>…] [--max 40]
                                             ce que la sortie a changé depuis le dernier commit, bloc par bloc
                                             et cellule par cellule (à lire après une règle du parseur)
+    python -m lpa38 regles [<doc-id>…]          combien de fois chaque règle du parseur a agi, par document
     python -m lpa38 coquilles <doc-id> [--ecrire]
                                             repère les coquilles de forme de la source (millier, zéro de tête,
                                             virgule, n°, point) ; --ecrire les ajoute aux corrections
@@ -363,6 +364,9 @@ def main(argv):
         limit = int(rest[rest.index("--max") + 1]) if "--max" in rest else 40
         ids = [r for i, r in enumerate(rest) if not r.startswith("--") and (i == 0 or rest[i - 1] != "--max")]
         return outils.diff_corpus([cat[i] for i in (ids or list(cat))], ROOT, doc_dir, limit)
+    elif cmd == "regles":
+        from . import outils
+        return outils.regles([cat[i] for i in (rest or list(cat))], doc_dir)
     elif cmd == "catalogue-ajouter":
         from . import outils
         if "--depuis" not in rest:

@@ -11,7 +11,7 @@ import pymupdf
 
 from . import __version__, attentes, controles, corrections, depot, series, signalements
 from .markdown import render_markdown
-from .parseur import liens, page as generic, recollement, source, titres, zones
+from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
 
 
 def _chars(text):
@@ -58,8 +58,10 @@ def assign_ids(items, pno):
 def build(entry, root, voisins=None):
     """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de série)."""
     src = depot.source_path(root, entry["fichier_local"])
+    regles.releve()  # remet le compteur à zéro
     doc = pymupdf.open(src)
     parser = series.get(entry.get("parseur"))
+    profil_change = profil.choisir(getattr(parser, "PROFIL", None), entry.get("profil"))
     heights = [p.rect.height for p in doc]
     all_lines = [source.page_lines(p) for p in doc]
     zones.mark_running_header(all_lines, heights)
@@ -152,6 +154,8 @@ def build(entry, root, voisins=None):
          "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"},
     ]
 
+    regles_res = regles.releve()  # avant les corrections : ce que le parseur a fait seul
+
     # Corrections à la main (surcouche), puis attentes : les deux après tout le travail du parseur.
     corr = corrections.load(entry["id"], root)
     corr_res = corrections.apply(corr, blocks, records)
@@ -208,6 +212,7 @@ def build(entry, root, voisins=None):
             "date": datetime.date.today().isoformat(),
             **styles.as_dict(),
             "decalage_pages": offset,
+            **({"profil": profil_change} if profil_change else {}),
         },
         "verification": {"statut": statut, "controles": checks, "relu_par": []},
         "liens": entry.get("liens", []),
@@ -256,7 +261,7 @@ def build(entry, root, voisins=None):
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
                    "corrections": corr_res, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,
-                   **serie_details, "signalements": sig_res},
+                   **serie_details, "signalements": sig_res, "regles": regles_res},
                   f, ensure_ascii=False, indent=1)
     source.flush_table_cache()
     return out, meta, blocks, records, warnings + [
