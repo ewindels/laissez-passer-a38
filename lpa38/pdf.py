@@ -308,6 +308,10 @@ def _text_block(kind, lines, **extra):
 
 # ---------------------------------------------------------------- sommaire
 
+# Entrée de sommaire en une ligne : libellé, points de conduite, numéro de page.
+LEADER_ENTRY = re.compile(r"^\s*(\S.*?)\s*\.{4,}\s*(\d{1,4})\s*$")
+
+
 def page_number_rows(lines, width):
     """Rangées d'une page de sommaire : (lignes du libellé, numéro de page, ligne du numéro)."""
     rows = []
@@ -320,8 +324,12 @@ def page_number_rows(lines, width):
     for r in rows:
         r.sort(key=lambda l: l["bbox"][0])
         last = r[-1]
+        lead = LEADER_ENTRY.match(last["text"])
         if len(r) >= 2 and re.fullmatch(r"\d{1,4}", last["text"].strip()) and last["bbox"][0] > width * 0.75:
             out.append((r[:-1], int(last["text"].strip()), last))
+        elif lead and last["bbox"][2] > width * 0.75:
+            # Libellé, points de conduite et numéro dans une seule ligne : « Introduction.....6 ».
+            out.append((r[:-1] + [dict(last, text=lead.group(1))], int(lead.group(2)), last))
         else:
             out.append((r, None, None))
     return out
@@ -348,10 +356,12 @@ def toc_items(lines, width, styles):
         pending = []
         entries.append({"texte": join_lines(l["text"] for l in lab), "page": num,
                         "_x": min(l["bbox"][0] for l in lab), "_bold": any(l["bold"] for l in lab),
+                        "_size": max(l["size"] for l in lab),
                         "_lines": lab + [numline]})
-    xs = sorted({round(e["_x"] / 4) for e in entries})
+    # Niveau : le retrait, puis, à retrait égal, le corps (une partie en 10 pt, ses entrées en 9 pt).
+    keys = sorted({(round(e["_x"] / 4), -e["_size"]) for e in entries})
     for e in entries:
-        e["niveau"] = xs.index(round(e["_x"] / 4)) + 1
+        e["niveau"] = keys.index((round(e["_x"] / 4), -e["_size"])) + 1
     all_lines = [l for e in entries for l in e["_lines"]] + pending
     if entries:
         items.append({"type": "sommaire", "bbox": union([l["bbox"] for l in all_lines]),
@@ -384,7 +394,16 @@ def _block_items(lines, styles, page_height):
         m = NOTE_START.match(first["text"].strip())
         if lead and (lead["sup"] and lead["t"].strip().isdigit() or m):
             numero = lead["t"].strip() if lead["sup"] and lead["t"].strip().isdigit() else m.group(1)
-            return [_text_block("note", lines, numero=numero)]
+            if not bracketed:
+                return [_text_block("note", lines, numero=numero)]
+            # Notes « [1] … [2] … » d'un même bloc : chaque ligne qui commence par « [n] » ouvre une note.
+            groups = []
+            for ln in lines:
+                if not groups or re.match(r"^\[\d{1,3}\]", ln["text"].strip()):
+                    groups.append([ln])
+                else:
+                    groups[-1].append(ln)
+            return [_text_block("note", g, numero=NOTE_START.match(g[0]["text"].strip()).group(1)) for g in groups]
     items, cur, pending_bullet = [], None, None
     for ln in lines:
         txt = ln["text"].strip()

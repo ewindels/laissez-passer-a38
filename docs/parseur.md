@@ -23,11 +23,12 @@
 | Tout le texte gras passe pour un titre ; aucun titre reconnu | `heading_styles` (taille du corps), `HeadingStyles` | `pdf.py` |
 | Un titre rendu comme paragraphe, ou l'inverse | `_block_items`, `HeadingStyles.is_heading_line` | `pdf.py` |
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `pdf.py` |
-| Une puce ou une note mal reconnue | `_block_items`, `BULLETS` | `pdf.py` |
+| Une puce ou une note mal reconnue ; plusieurs notes « [n] » dans un seul bloc | `_block_items`, `BULLETS` | `pdf.py` |
 | Un paragraphe coupé en deux sur une page | `merge_within_page`, `continues` | `pdf.py` |
 | Un titre long coupé en deux titres (fin renvoyée à la ligne avec un retrait) | `merge_within_page`, `continues_heading` | `pdf.py` |
 | Un paragraphe coupé par un changement de page | `merge_across_pages`, `continues` | `pdf.py` |
 | Sommaire non reconnu, ou entrées sans cible | `is_toc_page`, `toc_items`, `resolve_links` | `pdf.py` |
+| Entrée de sommaire « Libellé.....6 » en une seule ligne ; niveau des entrées (retrait, puis corps) | `page_number_rows`, `LEADER_ENTRY` (et `_chars` de `build.py`, qui ignore les points de conduite) | `pdf.py` |
 | Appel de note non relié, appel « [1] » à la taille du corps, deux séries de notes sur une page | `resolve_links`, `BRACKET_CALL` | `pdf.py` |
 | Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `generic_page` | `pdf.py` |
 | Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_horizontal_rules`, `_columns` | `pdf.py` |
@@ -39,6 +40,8 @@
 | En-tête courant sur plusieurs lignes resté dans le corps | `mark_running_header`, `zone` | `pdf.py` |
 | Numéros de page imprimés décalés | `page_offset` | `pdf.py` |
 | Champ de fiche mal lu, libellé séparé de sa valeur | `_parse_card`, `_rows` | `vm_t2.py` |
+| Libellé centré sur une valeur de plusieurs lignes, libellé sur deux lignes | `_left_fields`, `_blocks_by_gap` | `vm_t2.py` |
+| Fiche non reconnue : numéro seul à gauche, intitulé à sa droite (PLF 2022) | `side_titles`, `is_title` | `vm_t2.py` |
 | Montant, année, bénéficiaires mal interprétés | `parse_amount`, `parse_year`, `parse_beneficiaires` | `vm_t2.py` |
 | Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes (`CODES`) | `vm_t2.py` |
 | Même article, deux `entite` différentes | `entity_article` | `vm_t2.py` |

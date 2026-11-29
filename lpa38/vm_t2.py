@@ -14,6 +14,9 @@ import unicodedata
 from .pdf import join_lines, union, zone
 
 TITLE = re.compile(r"^(\d{6})\s*[–-]\s*(.*)$")
+# Titre « latéral » (PLF 2022) : le numéro seul à gauche, l'intitulé en colonne à sa droite.
+NUMERO = re.compile(r"^\d{6}$")
+TITLE_SIDE = re.compile(r"^(\d{6})\s+(.*)$")
 LEFT_LABELS = {
     "Bénéficiaires": "beneficiaires",
     "Fiabilité du réalisé": "fiabilite",
@@ -48,8 +51,80 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def is_title(ln):
+    """Une ligne de titre de fiche : « 110256 – Intitulé », ou un titre latéral recollé."""
+    if not ln["bold"]:
+        return False
+    pat = TITLE_SIDE if ln.get("titre_lateral") else TITLE
+    return bool(pat.match(ln["text"].strip()))
+
+
+def side_titles(lines):
+    """Recolle les titres latéraux (PLF 2022) : le numéro, seul en gras à gauche, est centré
+    verticalement sur un intitulé en gras de une ou plusieurs lignes, aligné à sa droite, et la
+    grille « Impact budgétaire » suit (ce qui écarte les rangées de tableau numéro | intitulé).
+    Le numéro et l'intitulé deviennent une seule ligne « 110265 Intitulé », sans tiret ajouté."""
+    used = set()
+    merged = {}
+    for ln in lines:
+        if not (ln["bold"] and NUMERO.match(ln["text"].strip())):
+            continue
+        x1 = ln["bbox"][2]
+        cy = (ln["bbox"][1] + ln["bbox"][3]) / 2
+        cand = [x for x in lines if x is not ln and id(x) not in used and x["bold"]
+                and abs(x["size"] - ln["size"]) < 0.3 and x1 < x["bbox"][0] < x1 + 80
+                and not NUMERO.match(x["text"].strip())]
+        if not cand:
+            continue
+        near = min(cand, key=lambda x: abs((x["bbox"][1] + x["bbox"][3]) / 2 - cy))
+        if abs((near["bbox"][1] + near["bbox"][3]) / 2 - cy) > 12:
+            continue
+        col = sorted([x for x in cand if abs(x["bbox"][0] - near["bbox"][0]) <= 1.5],
+                     key=lambda x: x["bbox"][1])
+        k = col.index(near)
+        lo = hi = k
+        while lo > 0 and col[lo]["bbox"][1] - col[lo - 1]["bbox"][3] < 3:
+            lo -= 1
+        while hi + 1 < len(col) and col[hi + 1]["bbox"][1] - col[hi]["bbox"][3] < 3:
+            hi += 1
+        chain = col[lo:hi + 1]
+        mid = (chain[0]["bbox"][1] + chain[-1]["bbox"][3]) / 2
+        if abs(mid - cy) > 3:
+            continue
+        # Une fiche, pas une rangée de tableau : la grille du coût suit, avant tout autre gras.
+        bottom = chain[-1]["bbox"][3]
+        below = sorted((x for x in lines if bottom - 1 < x["bbox"][1] < bottom + 120),
+                       key=lambda x: x["bbox"][1])
+        grille = False
+        for x in below:
+            if x["text"].strip().startswith("Impact budgétaire"):
+                grille = True
+                break
+            if x["bold"]:
+                break
+        if not grille:
+            continue
+        new = dict(chain[0])
+        new["text"] = ln["text"].strip() + " " + join_lines(x["text"] for x in chain)
+        new["spans"] = list(ln["spans"]) + [s for x in chain for s in x["spans"]]
+        new["bbox"] = union([ln["bbox"]] + [x["bbox"] for x in chain])
+        new["titre_lateral"] = True
+        used.add(id(ln))
+        used.update(id(x) for x in chain)
+        merged[id(chain[0])] = new
+    if not used:
+        return lines
+    out = []
+    for ln in lines:
+        if id(ln) in merged:
+            out.append(merged[id(ln)])
+        elif id(ln) not in used:
+            out.append(ln)
+    return out
+
+
 def is_card_page(lines):
-    return any(ln["bold"] and TITLE.match(ln["text"].strip()) for ln in lines)
+    return any(is_title(ln) for ln in side_titles(lines))
 
 
 def parse_amount(raw):
@@ -135,11 +210,65 @@ def _rows(lines):
     return rows
 
 
+def _blocks_by_gap(lines, gap=1.5):
+    """Lignes d'une même colonne regroupées en paquets jointifs (interligne d'un même texte)."""
+    out = []
+    for ln in sorted(lines, key=lambda l: (l["bbox"][1], l["bbox"][0])):
+        if out and ln["bbox"][1] - max(x["bbox"][3] for x in out[-1]) < gap:
+            out[-1].append(ln)
+        else:
+            out.append([ln])
+    return out
+
+
+def _left_fields(lines, value_x):
+    """Couples libellé / valeur sous la grille du coût.
+
+    Un libellé (x < value_x) et sa valeur peuvent tenir sur plusieurs lignes. La valeur est
+    alignée en haut sur son libellé (PLF 2023 et suivants) ou centrée verticalement sur lui
+    (PLF 2022). Chaque paquet de valeur va au libellé le plus proche, par le haut ou par le centre.
+    Renvoie les champs reconnus et les lignes restées sans libellé connu."""
+    labels = _blocks_by_gap([ln for ln in lines if ln["bbox"][0] < value_x])
+    values = _blocks_by_gap([ln for ln in lines if ln["bbox"][0] >= value_x])
+
+    def span(b):
+        return min(x["bbox"][1] for x in b), max(x["bbox"][3] for x in b)
+
+    assigned = [[] for _ in labels]
+    unknown = []
+    for vb in values:
+        if not labels:
+            unknown.extend(vb)
+            continue
+        v0, v1 = span(vb)
+
+        def dist(lb):
+            l0, l1 = span(lb)
+            return min(abs(l0 - v0), abs((l0 + l1) - (v0 + v1)) / 2)
+
+        k = min(range(len(labels)), key=lambda i: dist(labels[i]))
+        assigned[k].extend(vb)
+    fields = []
+    for lb, vals in zip(labels, assigned):
+        vals = sorted(vals, key=lambda l: (l["bbox"][1], l["bbox"][0]))
+        t = join_lines(x["text"] for x in lb)
+        if t.startswith(CHANGE_LABEL):
+            valeur = join_lines([t[len(CHANGE_LABEL):]] + [v["text"] for v in vals])
+            fields.append({"cle": "changement_methode", "libelle": CHANGE_LABEL, "valeur": valeur,
+                           "_lines": lb + vals})
+        elif t in LEFT_LABELS:
+            fields.append({"cle": LEFT_LABELS[t], "libelle": t, "valeur": join_lines(v["text"] for v in vals),
+                           "_lines": lb + vals})
+        else:
+            unknown.extend(lb + vals)
+    return fields, unknown
+
+
 def _parse_card(title_rows, rows, level, rubriques, warnings):
     """Transforme les rangées d'une fiche en blocs et en enregistrement."""
     title_lines = [ln for r in title_rows for ln in r]
     title_text = join_lines(ln["text"] for ln in title_lines)
-    m = TITLE.match(title_text)
+    m = TITLE.match(title_text) or TITLE_SIDE.match(title_text)
     numero, intitule = m.group(1), m.group(2).strip()
     blocks = [{"type": "titre", "niveau": level, "texte": title_text,
                "bbox": union([ln["bbox"] for ln in title_lines]), "_role": "titre"}]
@@ -165,8 +294,8 @@ def _parse_card(title_rows, rows, level, rubriques, warnings):
         right_value_x = min(rvx) - 3
 
     finalite, grid_head, grid, champs, autres = [], None, [], [], []
+    pool = []
     mode = None
-    last_left = None
     for r in rows:
         texts = [ln["text"].strip() for ln in r]
         if any(t.startswith("Impact budgétaire") for t in texts):
@@ -177,47 +306,31 @@ def _parse_card(title_rows, rows, level, rubriques, warnings):
             mode = "finalite"
             finalite.extend(r)
             continue
+        if any((t in LEFT_LABELS or t.startswith(CHANGE_LABEL)) and ln["bbox"][0] < value_x
+               for t, ln in zip(texts, r)):
+            mode = "champs"
         consumed = set()
         for i, ln in enumerate(r):
             t = texts[i]
-            if t.startswith(CHANGE_LABEL) and ln["bbox"][0] < value_x:
-                vals = [x for x in r if x is not ln and x["bbox"][0] >= value_x]
-                rest_txt = t[len(CHANGE_LABEL):].strip()
-                valeur = join_lines([rest_txt] + [v["text"] for v in vals])
-                champs.append({"cle": "changement_methode", "libelle": CHANGE_LABEL, "valeur": valeur,
-                               "_lines": [ln] + vals})
-                consumed.update(id(x) for x in [ln] + vals)
-                mode = "champs"
-                last_left = None
-                continue
             if t in RIGHT_LABELS and right_x <= ln["bbox"][0] < right_value_x:
                 vals = [x for x in r if x["bbox"][0] >= right_value_x]
                 champs.append({"cle": RIGHT_LABELS[t], "libelle": t, "valeur": join_lines(v["text"] for v in vals),
                                "_lines": [ln] + vals})
                 consumed.update(id(x) for x in [ln] + vals)
-            elif t in LEFT_LABELS and ln["bbox"][0] < value_x:
-                vals = [x for x in r if x["bbox"][0] >= value_x]
-                last_left = {"cle": LEFT_LABELS[t], "libelle": t, "valeur": join_lines(v["text"] for v in vals),
-                             "_lines": [ln] + vals}
-                champs.append(last_left)
-                consumed.update(id(x) for x in [ln] + vals)
-                mode = "champs"
         rest = [ln for ln in r if id(ln) not in consumed]
-        if not rest:
+        if mode == "champs":
+            pool.extend(rest)
             continue
-        if mode == "grille":
-            for ln in rest:
-                if ln["text"].strip().startswith("Impact budgétaire"):
-                    grid_head = ln
-                elif ln["bbox"][0] < right_x:
-                    grid.append(ln)
-                else:
-                    autres.append(ln)
-        elif mode == "champs" and last_left and all(ln["bbox"][0] >= value_x for ln in rest):
-            last_left["valeur"] = join_lines([last_left["valeur"]] + [ln["text"] for ln in rest])
-            last_left["_lines"].extend(rest)
-        else:
-            autres.extend(rest)
+        for ln in rest:
+            if ln["text"].strip().startswith("Impact budgétaire"):
+                grid_head = ln
+            elif ln["bbox"][0] < right_x:
+                grid.append(ln)
+            else:
+                autres.append(ln)
+    left, unknown = _left_fields(pool, value_x)
+    champs.extend(left)
+    autres.extend(unknown)
 
     if finalite:
         blocks.append({"type": "paragraphe", "texte": join_lines(ln["text"] for ln in finalite),
@@ -320,6 +433,7 @@ def push_heading(stack, level, texte):
 def parse_page(page, lines, styles, heading_stack, warnings):
     """Blocs et enregistrements d'une page de fiches."""
     h = page.rect.height
+    lines = side_titles(lines)
     head = [ln for ln in lines if zone(ln, h) == "entete"]
     foot = [ln for ln in lines if zone(ln, h) == "pied"]
     body = [ln for ln in lines if zone(ln, h) == "corps"]
@@ -335,18 +449,18 @@ def parse_page(page, lines, styles, heading_stack, warnings):
         r = rows[i]
         first = r[0]
         level = styles.level(first) if all(styles.is_heading_line(x) for x in r) else None
-        if len(r) == 1 and first["bold"] and TITLE.match(first["text"].strip()):
+        if len(r) == 1 and is_title(first):
             title_rows = [r]
             j = i + 1
             while (j < len(rows) and len(rows[j]) == 1 and rows[j][0]["bold"]
-                   and rows[j][0]["size"] == first["size"] and not TITLE.match(rows[j][0]["text"].strip())
+                   and rows[j][0]["size"] == first["size"] and not is_title(rows[j][0])
                    and styles.level(rows[j][0]) is None):
                 title_rows.append(rows[j])
                 j += 1
             k = j
             while k < len(rows):
                 f = rows[k][0]
-                if (len(rows[k]) == 1 and f["bold"] and TITLE.match(f["text"].strip())) or \
+                if (len(rows[k]) == 1 and is_title(f)) or \
                         all(styles.is_heading_line(x) for x in rows[k]):
                     break
                 k += 1

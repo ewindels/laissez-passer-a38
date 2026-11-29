@@ -4,6 +4,7 @@ import collections
 import datetime
 import json
 import os
+import re
 import shutil
 
 import pymupdf
@@ -15,6 +16,8 @@ PARSERS = {"voies-et-moyens-t2@2021": vm_t2}
 
 
 def _chars(text):
+    # Les points de conduite (« Introduction.....6 ») sont de la mise en page, pas du texte.
+    text = re.sub(r"\.{4,}", " ", text)
     return collections.Counter(c for c in text if not c.isspace())
 
 
