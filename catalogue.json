@@ -174,6 +174,359 @@
         { "type": "edition-suivante", "cible": "plf-2021-vm-t2" }
       ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2019-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2019",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2019-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2018-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2020-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2018-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2018-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2017-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2019-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2017-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2017",
+      "emetteur": "gouvernement",
+      "millesime": 2017,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2017-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2016-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2018-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2016-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2016",
+      "emetteur": "gouvernement",
+      "millesime": 2016,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2016-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2015-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2017-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2015-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2015",
+      "emetteur": "gouvernement",
+      "millesime": 2015,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2015-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2014-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2016-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2014-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2014",
+      "emetteur": "gouvernement",
+      "millesime": 2014,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2014-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2013-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2015-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2013-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2013",
+      "emetteur": "gouvernement",
+      "millesime": 2013,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2013-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2012-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2014-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2012-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2012",
+      "emetteur": "gouvernement",
+      "millesime": 2012,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2012-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2011-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2013-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2011-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2011",
+      "emetteur": "gouvernement",
+      "millesime": 2011,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2011-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2010-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2012-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2010-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2010",
+      "emetteur": "gouvernement",
+      "millesime": 2010,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2010-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2009-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2011-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2009-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2009",
+      "emetteur": "gouvernement",
+      "millesime": 2009,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2009-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2008-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2010-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2008-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2008",
+      "emetteur": "gouvernement",
+      "millesime": 2008,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2008-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "profil": {"header_margin": 85.0},
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2007-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2009-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2007-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2007",
+      "emetteur": "gouvernement",
+      "millesime": 2007,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2007-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "profil": {"header_margin": 85.0},
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2006-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2008-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2006-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2006",
+      "emetteur": "gouvernement",
+      "millesime": 2006,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2006-vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2009",
+      "profil": {"header_margin": 85.0},
+      "liens": [
+        { "type": "edition-precedente", "cible": "plf-2005-vm-t2" },
+        { "type": "edition-suivante", "cible": "plf-2007-vm-t2" }
+      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     }
   ]
 }

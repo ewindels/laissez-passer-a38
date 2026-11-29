@@ -1,0 +1,67 @@
+{
+  "document": "plf-2007-vm-t2",
+  "attentes": [
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Présentation générale"
+      },
+      "egal": 0,
+      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Liste des dépenses fiscales"
+      },
+      "egal": 0,
+      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
+    },
+    {
+      "enregistrement": "110225",
+      "champ": "derniere_modification",
+      "egal": 2005,
+      "pourquoi": "Libellé « Année de dernière modification / substantielle de la dépense : » sur deux lignes, valeur entre les deux."
+    },
+    {
+      "enregistrement": "110225",
+      "champ": "chiffrages[0].annee",
+      "egal": 2005,
+      "pourquoi": "Années lues au milieu de l’intitulé des colonnes (« Résultat estimé pour 2005 (en M€) »)."
+    },
+    {
+      "enregistrement": "110225",
+      "champ": "nombre_beneficiaires.nombre",
+      "egal": 6200,
+      "pourquoi": "« 6.200 » : le point sépare les milliers."
+    },
+    {
+      "compte": "enregistrements",
+      "egal": 483,
+      "pourquoi": "Numéros imprimés « 11 02 25 » : toutes les mesures sont lues."
+    },
+    {
+      "trouver": "Détermination du résultat imposable",
+      "type": "tableau",
+      "champ": "colonnes[0]",
+      "egal": "080203",
+      "pourquoi": "L en-tête externe de PyMuPDF (« 800404 080203 ») est la dernière rangée du tableau qui précède : ignoré (external_header_in_other), pas de texte en double."
+    },
+    {
+      "compte": {
+        "type": "tableau",
+        "page": 217
+      },
+      "egal": 1,
+      "pourquoi": "Morceau du grand tableau relu comme second tableau, contenu dans le premier : ignoré (read_tables)."
+    },
+    {
+      "compte": {
+        "type": "entete-page",
+        "texte": "Articles du CGI"
+      },
+      "egal": 0,
+      "pourquoi": "En-tête de colonnes des articles du CGI imprimé dans la marge d’en-tête et lu dans le tableau : il reste au tableau, pas en double dans l’entete-page (generic_page, entete-page-dans-tableau)."
+    }
+  ]
+}

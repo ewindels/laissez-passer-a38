@@ -20,9 +20,9 @@ Le parseur générique ne connaît aucune série. Ce qui ne vaut que pour une fa
 (libellés, mise en page d'une fiche, contrôle entre fiches et tableaux) vit ici.
 """
 
-from . import vm_t2
+from . import vm_t2, vm_t2_liste
 
-SERIES = {"voies-et-moyens-t2@2021": vm_t2}
+SERIES = {"voies-et-moyens-t2@2021": vm_t2, "voies-et-moyens-t2@2009": vm_t2_liste}
 
 
 def get(name):

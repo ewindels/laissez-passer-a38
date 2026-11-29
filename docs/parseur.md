@@ -22,7 +22,7 @@
 `build.py` › `build()` fait, dans l'ordre :
 
 1. `source.page_lines` sur chaque page : les lignes, leurs spans et leur style.
-2. `parseur.is_card_page` : les pages de fiches (parseur de série, par exemple `vm_t2`).
+2. `parseur.is_card_page` : les pages de fiches (parseur de série : `vm_t2` pour les fiches depuis le PLF 2020, `vm_t2_liste` pour les listes des PLF 2006 à 2019).
 3. `source.page_tables` sur les autres pages : les tableaux de PyMuPDF. **C'est l'étape lente.** Elle est gardée en cache sur disque (`dist/cache/tables/`).
 4. `titres.heading_styles` : la taille du corps et les tailles de titres, mesurées sur tout le document.
 5. Page par page : `parseur.parse_page` (fiches) ou `page.generic_page` (le reste). Puis `merge_tables_across_pages` et `merge_across_pages` recollent ce qu'un changement de page a coupé.
@@ -49,13 +49,18 @@
 | Entrée de sommaire « Libellé.....6 » en une seule ligne ; niveau des entrées (retrait, puis corps) | `page_number_rows`, `LEADER_ENTRY` (et `_chars` de `build.py`, qui ignore les points de conduite) | `parseur/sommaire.py` |
 | Appel de note non relié, appel « [1] » à la taille du corps, deux séries de notes sur une page | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
 | Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `read_tables`, `generic_page` | `parseur/source.py`, `parseur/grilles.py`, `parseur/page.py` |
+| Colonne vide alors que le PDF y imprime du texte (PyMuPDF borne les rangées par la colonne de gauche, sans cellule à droite) | `fill_missing_cells` | `parseur/grilles.py` |
+| Texte d'un tableau en double : un tableau PyMuPDF contenu dans un autre, ou un en-tête « externe » qui est la dernière rangée du tableau précédent | `read_tables`, `external_header_in_other` | `parseur/grilles.py` |
+| En-tête « externe » fait de restes (rangées d'un autre tableau, intertitre plus grand que le texte) : liste sans filets découpée en petits tableaux | `external_header_is_leftover` | `parseur/grilles.py` |
+| Ligne de la marge d'en-tête lue aussi dans un tableau (en-tête de colonnes haut sur la page) : laissée au tableau | `generic_page` | `parseur/page.py` |
+| Titres soulignés (filets plus étroits que le texte) pris pour un tableau à filets horizontaux | `ruled_tables` | `parseur/grilles.py` |
 | Rangées d'une grille refaite sur ses filets (bandes, colonnes) | `band_rows`, `band_lines`, `_band_row` | `parseur/grilles.py` |
 | Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_horizontal_rules`, `_columns` | `parseur/grilles.py` |
 | Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row`, `_thin_segments` | `parseur/grilles.py` |
 | En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `parseur/tableaux.py` |
 | Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `parseur/tableaux.py` |
 | Note « * … » imprimée sous le tableau, hors de sa grille, restée en paragraphe | `attach_table_notes`, `STAR_NOTE` (appelé dans `build.py`) | `parseur/recollement.py` |
-| Fin d'un titre (« scales par impôt ») prise pour l'en-tête « externe » d'un tableau | `external_header_is_title`, `table_item` | `parseur/grilles.py` |
+| Fin d'un titre (« scales par impôt »), ou titre imprimé plus grand que le tableau, pris pour l'en-tête « externe » d'un tableau | `external_header_is_title`, `table_item` | `parseur/grilles.py` |
 | Rangée de groupe pleine largeur rangée dans une colonne du milieu, ou restée dans l'en-tête | `spanning_group_rows` | `parseur/grilles.py` |
 | Deux tableaux superposés, de mêmes colonnes, lus comme un seul (filets verticaux interrompus) | `split_at_rule_break` | `parseur/grilles.py` |
 | Unité « (en millions d'euros) » perdue | `attach_units`, `set_unit`, `merge_tables_across_pages` | `parseur/recollement.py`, `parseur/tableaux.py` |
@@ -72,6 +77,11 @@
 | Montant, année, bénéficiaires mal interprétés | `parse_amount`, `parse_year`, `parse_beneficiaires` | `series/vm_t2/__init__.py` |
 | Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes (`CODES`) | `series/vm_t2/__init__.py` |
 | Même article, deux `entite` différentes | `entity_article` | `series/vm_t2/__init__.py` |
+| Mesures en liste (PLF 2006 à 2019, série `voies-et-moyens-t2@2009`) : pages reconnues (y compris sous un en-tête réimprimé réduit aux colonnes d'années), mesure mal découpée, ligne « non reconnue » | `is_card_page`, `parse_page`, `_close` | `series/vm_t2_liste/__init__.py` |
+| En-tête de colonnes réimprimé (rubrique, années, « N° de la mesure ») : années lues seules ou dans l'intitulé de colonne (PLF 2006 à 2008), rubrique sur deux lignes | `_is_header_row`, `_header` | `series/vm_t2_liste/__init__.py` |
+| Libellé de mesure non reconnu, libellé sur deux lignes (« Missions et programmes / à titre subsidiaire : »), valeur mal interprétée | `LABELS`, `TWO_LINES`, `_fill` | `series/vm_t2_liste/__init__.py` |
+| Mesure sans méthode ni fiabilité imprimées : note de l'enregistrement, pas un avertissement | `_note_missing`, `_missing_warning` | `series/vm_t2_liste/__init__.py` |
+| Page qui n'imprime que son en-tête courant comptée « sans bloc » | `build` (`seulement_entete`) | `build.py` |
 | `valeurs` d'un tableau (nombre ou `null` par cellule) | `table_values` | `controles.py` |
 | Rendu Markdown (alignement, légende, liens de note) | `render_markdown`, `_table`, `table_caption` | `markdown.py` |
 

@@ -43,6 +43,14 @@ def _show(counter, limit=60):
     return " ".join(parts) + (" …" if len(counter) > limit else "")
 
 
+def _image_in_body(page):
+    """Une image couvre plus de 2 % de la page, hors marges haute et basse."""
+    r = page.rect
+    body = pymupdf.Rect(r.x0, r.y0 + r.height * 0.12, r.x1, r.y0 + r.height * 0.92)
+    area = sum(abs((pymupdf.Rect(i["bbox"]) & body).get_area()) for i in page.get_image_info())
+    return area > 0.02 * body.get_area()
+
+
 def assign_ids(items, pno):
     nb = nt = 0
     for it in items:
@@ -88,6 +96,10 @@ def build(entry, root, voisins=None):
             it["page"] = pno
         orig = _chars(page.get_text())
         got = _chars(" ".join(block_text(b) for b in items))
+        # Page qui n'imprime que son en-tête ou son pied (page laissée blanche) : rien n'y manque.
+        only_furniture = bool(items) and all(it["type"] in ("entete-page", "pied-page") for it in items)
+        # Sauf si une image occupe le corps de la page (tableau sans couche texte) : ce contenu manque.
+        only_furniture = only_furniture and not _image_in_body(page)
         items = recollement.merge_tables_across_pages(prev_items, items)
         items = recollement.merge_across_pages(prev_items, items)
         assign_ids(items, pno)
@@ -117,6 +129,9 @@ def build(entry, root, voisins=None):
         extra = sum((got - orig).values())
         total = sum(orig.values())
         cov = {"page": pno, "caracteres": total, "manquants": missing, "en_trop": extra}
+        if only_furniture and not missing:
+            cov["seulement_entete"] = True
+            regles.compte("page-blanche-sous-entete")
         if missing:
             cov["manquants_car"] = _show(orig - got)
         if extra:
@@ -147,7 +162,7 @@ def build(entry, root, voisins=None):
     bad_pages = [c["page"] for c in coverage if c["caracteres"] and c["manquants"] / c["caracteres"] > 0.01]
     pages_with_body = {b["page"] for b in blocks if b["type"] not in ("entete-page", "pied-page")}
     pages_with_body |= {s["page"] for b in blocks for s in b.get("suite", [])}
-    blank_pages = [c["page"] for c in coverage if c["caracteres"] == 0]
+    blank_pages = [c["page"] for c in coverage if c["caracteres"] == 0 or c.get("seulement_entete")]
     empty_pages = [p for p in range(1, doc.page_count + 1) if p not in pages_with_body and p not in blank_pages]
     card_warn = [w for w in warnings]
     checks = [

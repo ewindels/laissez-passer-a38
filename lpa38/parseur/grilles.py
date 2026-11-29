@@ -15,11 +15,17 @@ from .texte import clean_cell, join_lines
 def external_header_is_title(t, body_lines):
     """L'en-tête « externe » que PyMuPDF lit au-dessus du cadre est un morceau du titre qui précède
     le tableau quand la ligne d'où il vient déborde le cadre à gauche ou à droite (« Dépenses
-    fi|scales par impôt », coupé au bord du tableau)."""
-    bx0, by0, bx1, _ = t.bbox
+    fi|scales par impôt », coupé au bord du tableau), ou quand elle est imprimée plus grande que
+    tout le texte du tableau (titre centré au-dessus d'un tableau sans filets verticaux)."""
+    bx0, by0, bx1, by1 = t.bbox
     above = [l for l in body_lines if by0 - 30 <= l["bbox"][3] <= by0 + 2
              and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
-    return bool(above) and all(l["bbox"][0] < bx0 - 3 or l["bbox"][2] > bx1 + 3 for l in above)
+    if not above:
+        return False
+    if all(l["bbox"][0] < bx0 - 3 or l["bbox"][2] > bx1 + 3 for l in above):
+        return True
+    inside = [l["size"] for l in body_lines if by0 + 2 <= mid_y(l) <= by1]
+    return bool(inside) and min(l["size"] for l in above) > max(inside) + 0.5
 
 
 def spanning_group_rows(t, rows, body_lines, segments):
@@ -112,17 +118,81 @@ def split_at_rule_break(page, t, body_lines, segments):
     return out
 
 
-def table_item(t, grid=None, body_lines=(), segments=None):
-    """Bloc tableau d'un tableau PyMuPDF, ou des rangées refaites sur ses filets (`grid_rows`)."""
+def external_header_in_other(t, body_lines, others):
+    """L'en-tête « externe » est la dernière rangée du tableau qui précède : les lignes au-dessus
+    du cadre sont toutes dans un autre tableau de la page."""
+    bx0, by0, bx1, _ = t.bbox
+    above = [l for l in body_lines if by0 - 30 <= l["bbox"][3] <= by0 + 2
+             and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
+    return bool(above) and all(any(pymupdf.Point((l["bbox"][0] + l["bbox"][2]) / 2, mid_y(l)) in o for o in others)
+                               for l in above)
+
+
+def external_header_is_leftover(t, body_lines, others):
+    """L'en-tête « externe » n'est fait que de restes : chaque ligne au-dessus du cadre est dans un
+    autre tableau de la page, ou est un intertitre imprimé plus grand que le texte courant du
+    tableau (liste sans filets découpée par PyMuPDF en petits tableaux, entre deux intertitres).
+    Ces lignes sont déjà lues ailleurs : l'en-tête les mettrait en double."""
+    bx0, by0, bx1, by1 = t.bbox
+    above = [l for l in body_lines if by0 - 30 <= l["bbox"][3] <= by0 + 2
+             and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
+    inside = sorted(l["size"] for l in body_lines if by0 + 2 <= mid_y(l) <= by1)
+    if not above or not inside:
+        return False
+    body = inside[len(inside) // 2]
+    return all(l["size"] > body + 0.5 or
+               any(pymupdf.Point((l["bbox"][0] + l["bbox"][2]) / 2, mid_y(l)) in o for o in others)
+               for l in above)
+
+
+def table_item(t, grid=None, body_lines=(), segments=None, others=()):
+    """Bloc tableau d'un tableau PyMuPDF, ou des rangées refaites sur ses filets (`grid_rows`).
+    `others` : les cadres des autres tableaux de la page."""
     if grid:
         return {"type": "tableau", "bbox": [round(v, 1) for v in grid["rect"]], "tableau": make_table(grid["rows"])}
-    rows = spanning_group_rows(t, [[clean_cell(c) for c in r] for r in t.extract()], body_lines, segments)
+    rows = spanning_group_rows(t, fill_missing_cells(t, [[clean_cell(c) for c in r] for r in t.extract()], body_lines),
+                               body_lines, segments)
     if t.header.external:
         if external_header_is_title(t, body_lines):
             compte("entete-externe-pris-pour-titre")
+        elif external_header_in_other(t, body_lines, others):
+            compte("entete-externe-dans-autre-tableau")
+        elif external_header_is_leftover(t, body_lines, others):
+            compte("entete-externe-restes")
         else:
             rows = [[clean_cell(n) for n in t.header.names]] + rows
     return {"type": "tableau", "bbox": [round(v, 1) for v in t.bbox], "tableau": make_table(rows)}
+
+
+def fill_missing_cells(t, rows, body_lines):
+    """Cellules que PyMuPDF n'a pas vues : il borne les rangées par la colonne de gauche et laisse
+    la colonne voisine sans cellule (pas de filet vertical, filet du haut seul). Le texte imprimé
+    dans la colonne (le milieu de la ligne), à la hauteur de la rangée, y est remis. On ne remplit
+    que si la colonne de gauche a une cellule par rangée, si les cellules donnent un bord par
+    colonne, et si aucune cellule de la rangée ne couvre déjà la colonne."""
+    cells = [c for c in t.cells if c]
+    xs = sorted({round(c[0], 1) for c in cells})
+    if len(xs) != t.col_count or any(len(r) != t.col_count for r in rows):
+        return rows
+    # les rangées : bornées par les cellules de la colonne de gauche, une par rangée
+    bands = sorted((c[1], c[3]) for c in cells if round(c[0], 1) == xs[0])
+    if len(bands) != len(rows) or any(b[0] < a[1] - 1 for a, b in zip(bands, bands[1:])):
+        return rows
+    edges = xs + [round(t.bbox[2], 1)]
+    filled = 0
+    for i, (y0, y1) in enumerate(bands):
+        own = [c for c in cells if min(c[3], y1) - max(c[1], y0) > 1]
+        for j, (x0, x1) in enumerate(zip(edges, edges[1:])):
+            if rows[i][j] or any(c[0] < x1 - 1 and c[2] > x0 + 1 for c in own):
+                continue
+            lines = sorted((l for l in body_lines if y0 <= mid_y(l) < y1 and x0 <= (l["bbox"][0] + l["bbox"][2]) / 2 < x1
+                            and l["bbox"][0] >= x0 - 3), key=lambda l: (round(l["bbox"][1]), l["bbox"][0]))
+            if lines:
+                rows[i][j] = clean_cell(join_lines(l["text"] for l in lines))
+                filled += 1
+    if filled:
+        compte("cellules-absentes-remplies")
+    return [list(r) for r in rows]
 
 
 GRID_MAX_GAP = 120.0         # au-delà, deux filets ne bornent pas une même rangée
@@ -322,7 +392,8 @@ def ruled_tables(page, body_lines, taken):
 
     Chaque bande entre deux filets est une rangée. Un bandeau de fond juste au-dessus du premier
     filet est l'en-tête. La dernière rangée, sans filet en dessous, s'étend tant que le texte suit
-    dans la largeur du tableau. Les colonnes se déduisent des blancs verticaux du texte.
+    dans la largeur du tableau. Les colonnes se déduisent des blancs verticaux du texte. Si du
+    texte entre les filets déborde de leur largeur, ce n'est pas un tableau (titres soulignés).
     """
     rules, bars = horizontal_rules(page)
     spans = collections.defaultdict(list)
@@ -375,6 +446,11 @@ def ruled_tables(page, body_lines, taken):
             lines = [l for l in body_lines if inside(l) and top <= mid_y(l) <= region.y1]
             if not lines:
                 continue
+            if any(top <= mid_y(l) <= region.y1 and not inside(l) and l["bbox"][2] > x0 and l["bbox"][0] < x1
+                   for l in body_lines):
+                # du texte déborde des filets : ce sont des soulignés (titres), pas un tableau
+                compte("filets-deborde-pas-un-tableau")
+                continue
             cols = _columns(lines, x0, x1)
             rows, n_head = [], 0
             for a, b, is_head in bands:
@@ -397,6 +473,7 @@ def read_tables(page, body_lines):
     """Les tableaux de la page, chacun lu de la meilleure façon. Renvoie [(bloc tableau, rectangle occupé)].
 
     Pour chaque tableau repéré par PyMuPDF, dans l'ordre :
+    0. un tableau contenu dans un autre (PyMuPDF relit parfois un morceau du grand) : ignoré ;
     1. plusieurs tableaux superposés lus comme un seul : chacun est refait sur ses filets (`split_at_rule_break`) ;
     2. une grille mal lue par PyMuPDF : ses rangées sont refaites sur ses filets (`grid_rows`) ;
     3. sinon, la lecture de PyMuPDF (`table_item`).
@@ -406,6 +483,10 @@ def read_tables(page, body_lines):
     segments = thin_segments(page) if tabs else None
     found = []  # (tableau PyMuPDF, rangées refaites ou None)
     for t in tabs:
+        if any(o is not t and pymupdf.Rect(t.bbox) in pymupdf.Rect(o.bbox) + (-2, -2, 2, 2)
+               and pymupdf.Rect(t.bbox).get_area() < pymupdf.Rect(o.bbox).get_area() for o in tabs):
+            compte("tableau-inclus-ignore")  # un morceau d'un tableau plus grand, lu une seconde fois
+            continue
         parts = split_at_rule_break(page, t, body_lines, segments)
         if parts:
             compte("tableaux-superposes-separes")
@@ -415,7 +496,9 @@ def read_tables(page, body_lines):
         if grid:
             compte("grille-refaite-sur-filets")
         found.append((t, grid))
-    out = [(table_item(t, g, body_lines, segments), g["rect"] if g else pymupdf.Rect(t.bbox)) for t, g in found]
+    rects = [g["rect"] if g else pymupdf.Rect(t.bbox) for t, g in found]
+    out = [(table_item(t, g, body_lines, segments, [r for r in rects if r is not rect]), rect)
+           for (t, g), rect in zip(found, rects)]
     ruled = ruled_tables(page, body_lines, [r for _, r in out])
     compte("tableau-a-filets-horizontaux", len(ruled))
     return out + [(b, pymupdf.Rect(b["bbox"])) for b in ruled]

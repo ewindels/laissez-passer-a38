@@ -1,0 +1,65 @@
+{
+  "document": "plf-2019-vm-t2",
+  "attentes": [
+    {
+      "compte": {
+        "type": "sommaire"
+      },
+      "egal": 1,
+      "pourquoi": "Un seul sommaire."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees[1].cible",
+      "egal": "p006-b02",
+      "pourquoi": "Chaque entrée du sommaire renvoie à son titre."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees[0].niveau",
+      "egal": 1,
+      "pourquoi": "Même retrait que l’entrée suivante, corps différent (10 pt contre 9 pt) : le niveau se lit au corps."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Présentation générale"
+      },
+      "egal": 0,
+      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Liste des dépenses fiscales"
+      },
+      "egal": 0,
+      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
+    },
+    {
+      "compte": "enregistrements",
+      "egal": 552,
+      "pourquoi": "Les mesures de la liste (PLF 2009 à 2019 : numéro, intitulé, chiffrage, puis lignes « Libellé : valeur ») sont lues par la série voies-et-moyens-t2@2009."
+    },
+    {
+      "enregistrement": "120113",
+      "champ": "missions_subsidiaires.brut",
+      "egal": "Écologie, développement et mobilité durables / Infrastructures et services de transports (P203)",
+      "pourquoi": "Libellé « Missions et programmes / à titre subsidiaire : » sur deux lignes, valeur sur la première."
+    },
+    {
+      "enregistrement": "120402",
+      "champ": "notes[0]",
+      "egal": "Le PDF n'imprime pas : fiabilite, methode_chiffrage.",
+      "pourquoi": "Mesure sans méthode ni fiabilité dans le PDF : une note, pas un avertissement."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "ÉNERGÉTIQUES"
+      },
+      "egal": 0,
+      "pourquoi": "Fin de l’en-tête courant sur deux lignes (page 163), restée dans le corps : rangée en entete-page."
+    }
+  ]
+}

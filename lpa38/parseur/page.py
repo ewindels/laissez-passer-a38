@@ -22,6 +22,12 @@ def generic_page(page, lines, styles):
         return furniture(head, "entete-page") + toc_items(body_lines, w, styles) + furniture(foot, "pied-page")
     tables = read_tables(page, body_lines)
     rects = [r for _, r in tables]
+    # Ligne de la marge d'en-tête lue aussi dans un tableau (en-tête de colonnes réimprimé
+    # haut sur la page) : elle reste au tableau, pas en double dans l'en-tête de page.
+    inside = [l for l in head if centre_in(l, rects)]
+    if inside:
+        compte("entete-page-dans-tableau")
+        head = [l for l in head if l not in inside]
     groups = collections.OrderedDict()
     for ln in body_lines:
         if centre_in(ln, rects):

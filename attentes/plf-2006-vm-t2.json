@@ -1,0 +1,60 @@
+{
+  "document": "plf-2006-vm-t2",
+  "attentes": [
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Présentation générale"
+      },
+      "egal": 0,
+      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Liste des dépenses fiscales"
+      },
+      "egal": 0,
+      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
+    },
+    {
+      "compte": {
+        "type": "titre",
+        "texte": "Impôt sur le revenu"
+      },
+      "egal": 1,
+      "pourquoi": "Titre de l’impôt réimprimé en haut de chaque page de la liste : un seul titre, les autres en entete-page."
+    },
+    {
+      "compte": "enregistrements",
+      "egal": 419,
+      "pourquoi": "Toutes les mesures de la liste sont lues."
+    },
+    {
+      "compte": {
+        "type": "tableau",
+        "page": 145
+      },
+      "egal": 1,
+      "pourquoi": "PyMuPDF relit un morceau du grand tableau de la page comme un second tableau, contenu dans le premier : ignoré (read_tables)."
+    },
+    {
+      "compte": {
+        "type": "entete-page",
+        "texte": "Articles du CGI"
+      },
+      "egal": 0,
+      "pourquoi": "En-tête de colonnes des articles du CGI imprimé dans la marge d’en-tête et lu dans le tableau : il reste au tableau, pas en double dans l’entete-page (generic_page, entete-page-dans-tableau)."
+    },
+    {
+      "trouver": "Majoration de l'amortissement dégressif pour certains matériels",
+      "type": "tableau",
+      "champ": "colonnes",
+      "egal": [
+        "110226",
+        "Réduction d'impôt sur le revenu pour investissement forestier : 1 million €."
+      ],
+      "pourquoi": "Liste sans filets découpée en petits tableaux : l’en-tête externe fait des restes du tableau précédent et de l’intertitre « Forêt » n’est pas repris (external_header_is_leftover)."
+    }
+  ]
+}
