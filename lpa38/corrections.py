@@ -16,8 +16,9 @@ Deux formes :
 
 Trois natures (`nature`) :
 - `extraction` (par défaut) : l'outil s'est trompé ;
-- `coquille-source` : le PDF imprime une coquille de forme (espace de millier, virgule, zéro de
-  tête…), on la corrige pour la lecture ;
+- `coquille-source` : le PDF imprime une coquille de forme (virgule, zéro de tête d'un numéro de la
+  série, espace absente…), on la corrige pour la lecture. Jamais une espace de millier (la valeur est
+  dans `valeurs`), ni une citation juridique au-delà d'une espace absente ;
 - `orthographe-source` : le PDF imprime une faute de frappe évidente (mot inexistant, une seule
   correction possible, sens inchangé), hors citation juridique, intitulé officiel, nom propre,
   sigle ou code. Jamais l'accord ni la grammaire.
@@ -78,6 +79,11 @@ def _step(obj, t):
 
 
 def get_path(obj, toks):
+    # `valeurs[0=Total][3]` : la rangée se désigne par le texte de `lignes`, dont `valeurs` est le reflet
+    if len(toks) > 1 and toks[0] == "valeurs" and isinstance(toks[1], Key) and isinstance(obj, dict) \
+            and "lignes" in obj:
+        return get_path(obj["valeurs"][toks[1].index(obj["lignes"])], toks[2:]) if len(toks) > 2 \
+            else obj["valeurs"][toks[1].index(obj["lignes"])]
     for t in toks:
         obj = obj[_step(obj, t)]
     return obj

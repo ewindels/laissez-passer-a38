@@ -13,6 +13,7 @@
 5. Page par page : `parseur.parse_page` (fiches) ou `pdf.generic_page` (le reste). Puis `merge_tables_across_pages` et `merge_across_pages` recollent ce qu'un changement de page a coupé.
 6. `pdf.resolve_links` : le sommaire vers les titres, les appels vers les notes.
 7. Les contrôles de couverture, les corrections (`corrections.apply`), les contrôles déterministes (`controles.py`), puis les attentes (`attentes.check`).
+   Juste après les corrections, `controles.table_values` calcule les `valeurs` de chaque tableau.
 8. L'écriture de `corpus/…` : `blocs.jsonl`, `tableaux/`, `enregistrements.jsonl`, `texte.md` (`markdown.py`), `controles.json`, `document.json`.
 
 ## Où vit chaque règle
@@ -34,10 +35,13 @@
 | Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `pdf.py` |
 | Unité « (en millions d'euros) » perdue | `attach_units`, `set_unit`, `merge_tables_across_pages` | `pdf.py` |
 | Tableau sur plusieurs pages non recollé, ou recollé à tort | `merge_tables_across_pages`, `is_continuation_row` | `pdf.py` |
+| En-tête courant sur plusieurs lignes resté dans le corps | `mark_running_header`, `zone` | `pdf.py` |
 | Numéros de page imprimés décalés | `page_offset` | `pdf.py` |
 | Champ de fiche mal lu, libellé séparé de sa valeur | `_parse_card`, `_rows` | `vm_t2.py` |
 | Montant, année, bénéficiaires mal interprétés | `parse_amount`, `parse_year`, `parse_beneficiaires` | `vm_t2.py` |
-| Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes | `vm_t2.py` |
+| Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes (`CODES`) | `vm_t2.py` |
+| Même article, deux `entite` différentes | `entity_article` | `vm_t2.py` |
+| `valeurs` d'un tableau (nombre ou `null` par cellule) | `table_values` | `controles.py` |
 | Rendu Markdown (alignement, légende, liens de note) | `render_markdown`, `_table`, `table_caption` | `markdown.py` |
 
 ## Contrôles et outils
@@ -45,9 +49,10 @@
 | Besoin | Où |
 | --- | --- |
 | Contrôles `totaux-tableaux`, `continuite-serie` | `controles.py` |
-| Coquilles de forme (millier, zéro de tête, virgule, n°, point) | `coquilles.py` (`lpa38 coquilles`) |
-| Corrections (surcouche), chemins `lignes[1=040101][2]` | `corrections.py` |
-| Commandes `page`, `diff-corpus`, `catalogue-ajouter`, `attentes-proposer` | `outils.py` |
+| Coquilles de forme (zéro de tête, virgule, n°, point), avec le passage du PDF | `coquilles.py` (`lpa38 coquilles`) |
+| Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
+| Commandes `page`, `diff-corpus`, `catalogue-ajouter`, `attentes-proposer`, `attentes-trier`, `attentes-ajouter` | `outils.py` |
+| Cache des tableaux rempli d'avance (`cache-tableaux`) | `build.py` (`prefill_table_cache`) |
 | Relecture : lots, constats, verdicts | `revue.py` |
 
 ## Avant de toucher à `pdf.py`

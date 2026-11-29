@@ -5,14 +5,24 @@ protègent les cas déjà réglés contre une régression du parseur.
 
 Cible (une seule par attente) :
 - "bloc": "p015-t1"                       un bloc par son identifiant
-- "trouver": "A des fins d’incitation"    le premier bloc dont le texte contient ce passage
+- "trouver": "A des fins d’incitation"    le premier bloc dont le texte contient ce passage ; pour un
+                                          tableau, ses colonnes ou une de ses cellules
 - "trouver_exact": "Le concept"           le premier bloc dont le texte est exactement celui-ci
+  (avec "type": "tableau", "note"… pour ne chercher que ces blocs)
 - "enregistrement": "110256"              un enregistrement par son numéro
 - "compte": {"type": "sommaire"}          le nombre de blocs ayant ces valeurs (ou "enregistrements")
 
 Champ (facultatif) : "champ": "colonnes[2]", comme pour les corrections.
 
 Vérification (une ou plusieurs) : "egal", "contient", "commence_par", "longueur", "existe".
+
+Préférer une cible qui survit à une renumérotation : "trouver" plutôt qu'un identifiant de bloc
+(« p011-b06 » change dès qu'une règle fusionne un bloc au-dessus), et une rangée désignée par sa clé
+(`lignes[0=Total][3]`) plutôt que par son rang (`lignes[15][3]`).
+
+Une attente qui porte encore `a_revoir` ou `a_confirmer` (brouillon d'`attentes-proposer`) est
+en échec tant que le champ n'est pas retiré : le document ne passe pas au statut « controle »
+sur des attentes que personne n'a vérifiées.
 """
 
 import json
@@ -46,11 +56,21 @@ def load_known(doc_id, root):
         return json.load(f).get("ecarts_reconnus", [])
 
 
+def searchable(b):
+    """Le texte où `trouver` cherche : le texte du bloc, ou les colonnes et cellules d'un tableau."""
+    if b["type"] == "tableau" and isinstance(b.get("tableau"), dict):
+        t = b["tableau"]
+        return "\n".join(["\t".join(t.get("colonnes") or [])] + ["\t".join(r) for r in t["lignes"]])
+    return b.get("texte", "") or ""
+
+
 def _target(e, blocks, records):
+    if "type" in e and ("trouver" in e or "trouver_exact" in e):
+        blocks = [b for b in blocks if b["type"] == e["type"]]
     if "bloc" in e:
         return next((b for b in blocks if b["id"] == e["bloc"]), None), f"bloc {e['bloc']}"
     if "trouver" in e:
-        return next((b for b in blocks if e["trouver"] in b.get("texte", "")), None), f"bloc contenant « {e['trouver']} »"
+        return next((b for b in blocks if e["trouver"] in searchable(b)), None), f"bloc contenant « {e['trouver']} »"
     if "trouver_exact" in e:
         return next((b for b in blocks if b.get("texte", "").strip() == e["trouver_exact"]), None), \
             f"bloc « {e['trouver_exact']} »"
@@ -72,6 +92,10 @@ def check(expectations, blocks, records):
         label = e.get("pourquoi") or ""
         target, where = _target(e, blocks, records)
         res = {"n": i, "cible": where, "pourquoi": label}
+        draft = e.get("a_revoir") or e.get("a_confirmer")
+        if draft:
+            results.append(dict(res, ok=False, detail=f"brouillon non vérifié : {draft}"))
+            continue
         if target is None:
             results.append(dict(res, ok=False, detail="cible introuvable"))
             continue

@@ -3,13 +3,17 @@
     python -m lpa38 coquilles <doc-id> [--ecrire]
 
 Ce que l'outil cherche (des écarts de forme, jamais le fond) :
-- `millier` : un nombre sans espace de millier (« 1289 ») dans une colonne de nombres qui en a
-  ailleurs (« 41 762 ») ;
 - `zero-de-tete` : un code de cinq chiffres (« 40101 ») qui n'existe que précédé d'un zéro
   (« 040101 ») dans les fiches du document ou des éditions voisines ;
 - `virgule` : une virgule collée entre deux mots (« alinéa,156 bis ») ;
 - `numero` : « n°2023 » pour « n° 2023 » ;
 - `point` : un point collé à la phrase suivante (« ».Toute »).
+
+Un nombre sans espace de millier (« 6589 ») n'est plus une coquille à corriger : la cellule garde le
+texte imprimé, et sa valeur numérique est dans `valeurs` (tableaux) ou `valeur` (enregistrements).
+
+Chaque proposition est suivie du passage du texte brut du PDF où elle se trouve (⏎ marque un saut
+de ligne) : on vérifie sans relancer `lpa38 page … --pdf`.
 
 Sans `--ecrire`, l'outil liste ses propositions. Avec `--ecrire`, il les ajoute à
 `corrections/<doc-id>.jsonl`, de nature `coquille-source`, avec un motif type : la correction reste
@@ -27,10 +31,6 @@ import re
 
 from . import controles, corrections
 
-SPACED = re.compile(r"^[-−–+]?\d{1,3}(?:[   ]\d{3})+(?:,\d+)?$")
-BARE = re.compile(r"^([-−–+]?)(\d{4,})(,\d+)?$")
-YEAR = re.compile(r"^(19|20)\d\d$")
-AMOUNT_HEADER = re.compile(r"(?i)r[ée]alisation|pr[ée]vision|chiffrage|co[uû]t")
 TEXT_RULES = [
     ("virgule", re.compile(r"(?<=[a-zà-ÿ]{2}),(?=[0-9]|[A-Za-zÀ-ÿ]{2})"), ", ",
      "Espace absente après la virgule dans le PDF."),
@@ -39,17 +39,8 @@ TEXT_RULES = [
     ("point", re.compile(r"(?<=[a-zà-ÿ»)])\.(?=[A-ZÀ-Ý][a-zà-ÿ])"), ". ",
      "Espace absente après le point dans le PDF."),
 ]
-MOTIF_MILLIER = "Espace de millier absente dans le PDF, ajoutée pour la cohérence avec les autres cellules du tableau."
 MOTIF_ZERO = ("Zéro de tête absent dans le PDF : les numéros de dépense fiscale ont six chiffres "
               "(« {attendu} » dans les fiches).")
-
-
-def _group(digits):
-    out = ""
-    while len(digits) > 3:
-        out = " " + digits[-3:] + out
-        digits = digits[:-3]
-    return digits + out
 
 
 def _row_path(rows, i, j, skip=()):
@@ -63,59 +54,15 @@ def _row_path(rows, i, j, skip=()):
     return f"lignes[{i}][{j}]"
 
 
-def _numeric_columns(rows, width, short=False, headers=()):
-    """Colonnes où les cellules non vides sont surtout des nombres, et ne sont pas des années.
-
-    `short` : un tableau de une ou deux rangées (l'impact budgétaire d'une fiche). Une colonne y est
-    numérique si toutes ses cellules remplies sont des nombres ou « nc », « - », « ε ».
-    """
-    cols = []
-    for j in range(width):
-        cells = [r[j].strip() for r in rows if j < len(r) and r[j].strip()]
-        nums = [c for c in cells if controles.value(c) is not None]
-        amounts = j < len(headers) and bool(AMOUNT_HEADER.search(headers[j] or ""))
-        if all(controles.CODE.match(c) for c in nums):
-            continue  # une colonne de codes (« 230604 ») : pas des montants
-        if short:
-            if nums and all(controles.value(c) is not None or c in ("nc", "nd", "-", "ε") for c in cells) \
-                    and (amounts or not all(YEAR.match(c) for c in nums)):
-                cols.append(j)
-            continue
-        if len(cells) >= 3 and len(nums) >= 0.6 * len(cells) and not all(YEAR.match(c) for c in nums) \
-                and not all(controles.CODE.match(c) for c in nums):
-            cols.append(j)
-    return cols
-
-
 def find(blocks, records, voisins):
     props = []
     nums = {r["numero"] for r in records if r.get("numero")}
     known = set(nums).union(*voisins.values()) if voisins else set(nums)
     width6 = collections.Counter(len(n) for n in nums).most_common(1)[0][0] if nums else 6
-    # le document écrit-il ses milliers avec une espace ? (pour les tableaux trop courts pour le dire)
-    doc_spaced = sum(1 for b in blocks if b["type"] == "tableau"
-                     for r in b["tableau"]["lignes"] for c in r if SPACED.match((c or "").strip()))
     for b in blocks:
         if b["type"] == "tableau":
             t = b["tableau"]
             rows = t["lignes"]
-            width = max((len(r) for r in rows), default=0)
-            short = len(rows) <= 2
-            spaced = doc_spaced >= 20 if short else any(SPACED.match((c or "").strip()) for r in rows for c in r)
-            numeric = _numeric_columns(rows, width, short, t["colonnes"]) if spaced else []
-            for i, r in enumerate(rows):
-                for j in numeric:
-                    c = r[j].strip() if j < len(r) else ""
-                    m = BARE.match(c)
-                    if m:
-                        amounts = j < len(t["colonnes"]) and AMOUNT_HEADER.search(t["colonnes"][j] or "")
-                        if m.group(2) in known:
-                            continue  # un numéro de fiche, pas un montant
-                        if YEAR.match(m.group(2)) and not m.group(1) and not amounts:
-                            continue  # « 2024 » seul : une année aussi bien qu'un montant, on ne tranche pas
-                        new = m.group(1) + _group(m.group(2)) + (m.group(3) or "")
-                        props.append({"type": "millier", "bloc": b["id"], "champ": _row_path(rows, i, j),
-                                      "avant": r[j], "apres": new, "motif": MOTIF_MILLIER})
             for tid, i, j, code in controles.table_codes([b]):
                 if code not in known and code.zfill(width6) in known:
                     props.append({"type": "zero-de-tete", "bloc": b["id"],
@@ -162,17 +109,68 @@ def _already(existing, p):
     return False
 
 
+def _passage(p):
+    """Le texte de la coquille, tel que l'outil le voit (sans espaces de début ou de fin)."""
+    if "chercher" in p:
+        return p["chercher"]
+    return p["avant"]
+
+
+def pdf_excerpt(pages_text, needle, width=60):
+    """(page, passage) du texte brut du PDF où se trouve `needle`, sauts de ligne compris, ou None.
+
+    La recherche tolère un saut de ligne ou une espace là où la sortie n'en a pas, et inversement :
+    le passage montré dit ce que le PDF imprime vraiment.
+    """
+    toks = [t for t in re.split(r"\s+", needle.strip()) if t]
+    if not toks:
+        return None
+    # dans un mot : un saut de ligne facultatif (pas dans un nombre) ; entre deux mots : des blancs facultatifs
+    parts = [(r"" if t.isdigit() else r"\n?").join(re.escape(ch) for ch in t) for t in toks]
+    body = r"\s*".join(parts)
+    pre = r"(?<![\w])" if needle.strip()[0].isalnum() else ""
+    post = r"(?![\w])" if needle.strip()[-1].isalnum() else ""
+    rx = re.compile(pre + body + post)
+    for pg, text in pages_text:
+        m = rx.search(text)
+        if m:
+            a, z = max(0, m.start() - width), min(len(text), m.end() + width)
+            show = lambda x: x.replace("\n", "⏎")
+            return pg, show(text[a:m.start()]) + "【" + show(m.group(0)) + "】" + show(text[m.end():z])
+    return None
+
+
 def main(entry, root, blocks, records, voisins, write):
+    import pymupdf
+    from . import pdf
     props = find(blocks, records, voisins)
     existing = corrections.load(entry["id"], root)
     props = [p for p in props if not _already(existing, p)]
     by_type = collections.Counter(p["type"] for p in props)
     print(f"{entry['id']} : {len(props)} coquille(s) proposée(s) {dict(by_type)}")
+    doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"])) if props else None
+    by_id = {b["id"]: b for b in blocks}
+    cache = {}
     for p in props:
         if "chercher" in p:
             print(f"  [{p['type']}] {p['bloc']} texte : « {p['chercher']} » -> « {p['remplacer']} »")
         else:
             print(f"  [{p['type']}] {p['bloc']} {p['champ']} : « {p['avant']} » -> « {p['apres']} »")
+        b = by_id.get(p["bloc"], {})
+        pages = [b.get("page")] + [x["page"] for x in b.get("suite", [])]
+        texts = [(pg, cache.setdefault(pg, doc[pg - 1].get_text())) for pg in pages if pg]
+        needle = _passage(p)
+        # pour une cellule longue, le voisinage de la coquille suffit
+        if len(needle) > 60 and "apres" in p:
+            k = next((i for i, (x, y) in enumerate(zip(needle, p["apres"])) if x != y), 0)
+            a, z = max(0, k - 25), min(len(needle), k + 25)
+            while a > 0 and not needle[a - 1].isspace():
+                a -= 1
+            while z < len(needle) and not needle[z].isspace():
+                z += 1
+            needle = needle[a:z]
+        hit = pdf_excerpt(texts, needle)
+        print(f"      PDF p.{hit[0]} : …{hit[1]}…" if hit else "      PDF : passage introuvable tel quel (lpa38 page … --pdf)")
     if write and props:
         today = datetime.date.today().isoformat()
         for p in props:

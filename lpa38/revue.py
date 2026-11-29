@@ -70,13 +70,27 @@ def split_pages(markdown):
     return head, pages
 
 
-def prepare(entry, root, pages_spec=None, max_chars=12000):
+def prepare(entry, root, pages_spec=None, max_chars=12000, mode=None):
+    """Découpe le Markdown en lots.
+
+    Une relecture déjà préparée n'est jamais effacée en silence : `mode="ajouter"` ajoute des lots à
+    la suite (une seconde passe sur d'autres pages), `mode="nouvelle"` repart de zéro (lots, constats
+    et verdicts effacés).
+    """
     from .__main__ import doc_dir
     p = _paths(root, entry["id"])
     for k in ("lots", "constats", "pages", "verifs"):
         os.makedirs(p[k], exist_ok=True)
-    for f in glob.glob(os.path.join(p["lots"], "*.md")) + glob.glob(os.path.join(p["constats"], "*.json")):
-        os.remove(f)
+    index_path = os.path.join(p["base"], "lots.json")
+    previous = _load_json(index_path)["lots"] if os.path.exists(index_path) else []
+    if previous and mode is None:
+        raise SystemExit(f"une relecture est déjà préparée ({len(previous)} lot(s)) : --ajouter pour une passe de plus,"
+                         " --nouvelle pour tout effacer.")
+    if mode != "ajouter":
+        previous = []
+        for f in glob.glob(os.path.join(p["lots"], "*.md")) + glob.glob(os.path.join(p["constats"], "*.json")) \
+                + glob.glob(os.path.join(p["verifs"], "*.json")):
+            os.remove(f)
     md = open(os.path.join(doc_dir(entry), "texte.md")).read()
     _, pages = split_pages(md)
     wanted = _pages_spec(pages_spec) or set(pages)
@@ -92,8 +106,11 @@ def prepare(entry, root, pages_spec=None, max_chars=12000):
         size += len(text)
     if cur:
         lots.append(cur)
-    index = []
-    for i, lot in enumerate(lots, 1):
+    done = {n for l in previous for n in l["pages"]}
+    lots = [[n for n in lot if n not in done] for lot in lots]
+    lots = [lot for lot in lots if lot]
+    index = list(previous)
+    for i, lot in enumerate(lots, len(previous) + 1):
         name = f"lot-{i:03d}"
         body = [f"<!-- document {entry['id']} · {name} · pages {lot[0]} à {lot[-1]} -->", ""]
         for n in lot:
@@ -104,9 +121,9 @@ def prepare(entry, root, pages_spec=None, max_chars=12000):
         index.append({"lot": name, "pages": lot, "fichier": os.path.relpath(path, root),
                       "constats": os.path.relpath(os.path.join(p["constats"], f"{name}.json"), root),
                       "caracteres": sum(len(pages[n]) for n in lot)})
-    with open(os.path.join(p["base"], "lots.json"), "w") as f:
+    with open(index_path, "w") as f:
         json.dump({"document": entry["id"], "lots": index, "types": TYPES}, f, ensure_ascii=False, indent=1)
-    return index
+    return index[len(previous):]
 
 
 def _load_json(path):
@@ -117,7 +134,7 @@ def _load_json(path):
     return json.loads(txt)
 
 
-def merge(entry, root, modele):
+def merge(entry, root, modele, force=False):
     """Valide les constats des lots et leurs verdicts, et écrit revues/<doc-id>.jsonl."""
     from .__main__ import doc_dir, load_output
     p = _paths(root, entry["id"])
@@ -177,6 +194,11 @@ def merge(entry, root, modele):
            "document": entry["id"], "lots": len(index), "pages": sum(len(l["pages"]) for l in index)}
     os.makedirs(os.path.join(root, "revues"), exist_ok=True)
     out = os.path.join(root, "revues", f"{entry['id']}.jsonl")
+    if os.path.exists(out) and not force:
+        before = sum(1 for l in open(out) if l.strip()) - 1
+        if len(findings) < before:
+            raise SystemExit(f"{os.path.relpath(out, root)} a {before} constat(s), la fusion n'en trouve que {len(findings)}"
+                             f" (lots effacés ?) : rien n'est écrit. --forcer pour écraser.")
     with open(out, "w") as f:
         f.write(json.dumps({"_revue": run}, ensure_ascii=False) + "\n")
         for x in findings:
@@ -276,8 +298,12 @@ def main(cmd, rest, cat, root):
         ap.add_argument("doc_id")
         ap.add_argument("--pages", default=None, help="par exemple 5-16,21,48-49")
         ap.add_argument("--max-car", type=int, default=12000, help="taille maximale d'un lot, en caractères")
+        g = ap.add_mutually_exclusive_group()
+        g.add_argument("--ajouter", action="store_true", help="ajouter des lots à une relecture déjà préparée")
+        g.add_argument("--nouvelle", action="store_true", help="effacer la relecture préparée et repartir de zéro")
         a = ap.parse_args(rest)
-        index = prepare(cat[a.doc_id], root, a.pages, a.max_car)
+        index = prepare(cat[a.doc_id], root, a.pages, a.max_car,
+                        "ajouter" if a.ajouter else "nouvelle" if a.nouvelle else None)
         print(f"{len(index)} lot(s), {sum(len(l['pages']) for l in index)} page(s)")
         for l in index:
             print(f"  {l['lot']}  pages {l['pages'][0]}-{l['pages'][-1]}  {l['caracteres']} car.  -> {l['constats']}")
@@ -285,8 +311,9 @@ def main(cmd, rest, cat, root):
         ap = argparse.ArgumentParser(prog="lpa38 revue-fusionner")
         ap.add_argument("doc_id")
         ap.add_argument("--modele", default="haiku")
+        ap.add_argument("--forcer", action="store_true")
         a = ap.parse_args(rest)
-        run, findings, problems, out = merge(cat[a.doc_id], root, a.modele)
+        run, findings, problems, out = merge(cat[a.doc_id], root, a.modele, a.forcer)
         print(f"{len(findings)} constat(s) sur {run['pages']} page(s) -> {os.path.relpath(out, root)}")
         for pb in problems:
             print("  ! " + pb)

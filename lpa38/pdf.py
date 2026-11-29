@@ -96,11 +96,57 @@ def page_lines(page):
 
 
 def zone(line, page_height):
+    if line.get("zone"):
+        return line["zone"]
     if line["bbox"][3] <= HEADER_MARGIN:
         return "entete"
     if line["bbox"][1] >= page_height - FOOTER_MARGIN:
         return "pied"
     return "corps"
+
+
+RUNNING_HEADER_LIMIT = 100.0  # points depuis le haut : limite basse d'un en-tête courant sur plusieurs lignes
+RUNNING_HEADER_GAP = 4.0  # interligne maximal entre deux lignes d'un même en-tête courant
+
+
+def mark_running_header(all_lines, heights):
+    """Prolonge l'en-tête de page vers le bas quand l'en-tête courant tient sur plusieurs lignes.
+
+    Une ligne du corps appartient à l'en-tête si elle colle à l'en-tête (interligne d'au plus
+    RUNNING_HEADER_GAP), finit avant RUNNING_HEADER_LIMIT, et si son rang sous l'en-tête et sa
+    taille se retrouvent sur au moins un quart des pages (un titre courant, pas le début du texte).
+    La suite d'une ligne d'en-tête trop longue (même taille, juste dessous) en fait aussi partie.
+    Ces lignes sont marquées `zone = "entete"`, que `zone` respecte.
+    """
+    def chain(lines, h):
+        """Lignes du corps accrochées à l'en-tête, de haut en bas."""
+        head = [l for l in lines if zone(l, h) == "entete"]
+        if not head:
+            return []
+        bottom = max(l["bbox"][3] for l in head)
+        out, rank, top = [], -1, None
+        for l in sorted((l for l in lines if zone(l, h) == "corps"), key=lambda l: l["bbox"][1]):
+            if l["bbox"][1] - bottom > RUNNING_HEADER_GAP or l["bbox"][3] > RUNNING_HEADER_LIMIT:
+                break
+            if top is None or l["bbox"][1] - top > 1:  # nouvelle rangée de l'en-tête
+                rank, top = rank + 1, l["bbox"][1]
+            out.append(((rank, round(l["size"], 1)), l))
+            bottom = max(bottom, l["bbox"][3])
+        return out
+
+    seen = collections.Counter()
+    for lines, h in zip(all_lines, heights):
+        seen.update({k for k, _ in chain(lines, h)})
+    minimum = max(3, len(all_lines) / 4)
+    for lines, h in zip(all_lines, heights):
+        prev = None
+        for k, l in chain(lines, h):
+            # une ligne d'en-tête trop longue passe à la ligne : sa suite a la même taille
+            wrapped = prev is not None and k[1] == prev[1]
+            if seen[k] < minimum and not wrapped:
+                break
+            l["zone"] = "entete"
+            prev = k
 
 
 class HeadingStyles:
@@ -246,7 +292,10 @@ def union(bboxes):
 
 
 def clean_cell(c):
-    return re.sub(r"\s+", " ", (c or "").replace("\n", " ")).strip()
+    """Une cellule sur une ligne. Comme `join_lines`, une coupure après un tiret collé au mot ne laisse pas
+    d'espace (« 2020-\n317 » donne « 2020-317 »)."""
+    c = re.sub(r"(?<=\S)-[ \t]*\n\s*", "-", c or "")
+    return re.sub(r"\s+", " ", c.replace("\n", " ")).strip()
 
 
 def _text_block(kind, lines, **extra):
@@ -403,7 +452,12 @@ def is_group_row(r):
 
 
 def is_continuation_row(r):
-    """Fin d'une cellule commencée à la page précédente : une seule cellule remplie, pas la première."""
+    """Fin d'une cellule commencée à la page précédente : une seule cellule remplie, pas la première.
+
+    Dans un tableau d'une seule colonne, c'est une cellule qui commence par une minuscule.
+    """
+    if len(r) == 1:
+        return bool(r[0]) and r[0][0].islower()
     filled = [c for c in r if c]
     return len(r) > 1 and not r[0] and len(filled) == 1
 
@@ -643,6 +697,7 @@ def set_unit(table_block, unit_block):
 
 RULE_MAX_HEIGHT = 1.5   # un filet : un trait ou un rectangle très plat
 RULE_MIN_WIDTH = 150.0
+BAR_ROW_MAX = 60.0     # hauteur maximale d'une rangée entre un bandeau d'en-tête et le premier filet
 RULE_MAX_GAP = 120.0    # au-delà, deux filets n'appartiennent pas au même tableau
 COLUMN_GAP = 10.0       # largeur minimale d'une colonne vide entre deux colonnes de texte
 
@@ -720,6 +775,14 @@ def ruled_tables(page, body_lines, taken):
             bar = next((b for b in bars if abs(b.y1 - ys_run[0]) <= 3 and abs(b.x0 - x0) <= 4), None)
             if bar is not None:
                 bands.append((bar.y0, ys_run[0], True))
+            else:
+                # bandeau d'en-tête sans filet dessous : la première rangée va du bandeau au premier filet
+                bar = next((b for b in bars if 0 < ys_run[0] - b.y1 <= BAR_ROW_MAX
+                            and abs(b.x0 - x0) <= 4 and abs(b.x1 - x1) <= 4), None)
+                between = [l for l in body_lines if bar is not None
+                           and bar.y1 - 1 <= l["bbox"][1] and l["bbox"][3] <= ys_run[0] + 1]
+                if between and all(inside(l) for l in between):
+                    bands += [(bar.y0, bar.y1, True), (bar.y1, ys_run[0], False)]
             bands += [(a, b, False) for a, b in zip(ys_run, ys_run[1:])]
             # rangée finale sans filet en dessous : le texte qui suit sans blanc, dans la largeur du tableau
             after = sorted((l for l in body_lines if inside(l) and l["bbox"][1] >= ys_run[-1] - 1),

@@ -11,7 +11,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | `docs/format.md` | Le format commun : identifiants, blocs, tableaux, enregistrements, corrections, contrôles. |
 | `.claude/skills/nouveau-document/SKILL.md` | La procédure pour faire entrer un document, pas à pas. |
 | `.claude/skills/relire-extraction/SKILL.md` | La relecture d'une extraction par des agents légers. |
-| `.claude/agents/` | Les sous-agents : `finisseur` (fin de l'entrée d'un document), `relecteur-lot` (relecture d'un lot). |
+| `.claude/agents/` | Les sous-agents : `metteur-au-point` (construction, règles du parseur, relecture), `finisseur` (coquilles, constats, attentes), `relecteur-lot` (relecture d'un lot). |
 | `docs/parseur.md` | La carte du parseur : quelle fonction gère quoi. À lire avant de modifier `lpa38/`. |
 | `catalogue.json` | Les documents du corpus et leur provenance. |
 | `attentes/<doc-id>.json` | Ce que la sortie de chaque document doit contenir. |
@@ -23,7 +23,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 - **`corpus/` est généré.** On n'y modifie rien à la main : on passe par `corrections/` (surcouche) ou par le parseur (`lpa38/`).
 - **Règle du parseur ou correction ?** Un défaut qui reviendra dans d'autres documents devient une règle, avec une attente. Un accident propre à un document devient une correction. Voir `docs/format.md`, section 12.
 - **Toute modification du parseur** : reconstruire tous les documents (`.venv/bin/python -m lpa38 build`), vérifier que toutes les attentes passent, relire `.venv/bin/python -m lpa38 diff-corpus`.
-- **Une coquille de la source se corrige**, avec `--nature coquille-source`. La correction n'est jamais silencieuse.
+- **Une coquille de la source se corrige**, avec `--nature coquille-source`. La correction n'est jamais silencieuse. Jamais un nombre sans espace de millier (sa valeur est dans `valeurs`), ni une citation juridique au-delà d'une espace absente, ni une forme imprimée de la même façon à deux endroits. Voir `docs/format.md`, section 12.
 - **On ne corrige jamais le fond.** Une incohérence de la source (deux chiffres qui se contredisent) se signale et se reconnaît (`ecarts_reconnus`), elle ne se corrige pas.
 - **Une faute de frappe évidente de la source se corrige**, avec `--nature orthographe-source` : mot inexistant, une seule correction possible, sens inchangé. Jamais l'accord ni la grammaire, ni une citation juridique, un intitulé officiel, un nom propre, un sigle ou un code. Voir `docs/format.md`, section 12.
 - **Une faute apparente se signale toujours** : elle vient souvent de l'extraction (ligature, accent ou coupure perdus).

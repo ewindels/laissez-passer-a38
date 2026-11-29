@@ -3,6 +3,7 @@
     python -m lpa38 build [<doc-id>…] [--details]
                                             construit les documents dans corpus/, en parallèle ; sortie
                                             courte (contrôles non « ok » seulement), sauf avec --details
+    python -m lpa38 cache-tableaux [<doc-id>…]  remplit le cache des tableaux (lancé par catalogue-ajouter)
     python -m lpa38 site [<doc-id>…]        génère le site HTML dans dist/site/
     python -m lpa38 resume <doc-id> [--anomalies]
                                             structure d'un document construit : plan, tableaux, notes, contrôles ;
@@ -18,14 +19,23 @@
                                             virgule, n°, point) ; --ecrire les ajoute aux corrections
     python -m lpa38 catalogue-ajouter <nouvel-id> --depuis <doc-id>
                                             ajoute une entrée au catalogue sur le modèle d'une autre édition
-    python -m lpa38 attentes-proposer <doc-id> --depuis <doc-id> [--forcer]
-                                            brouillon d'attentes repris d'une autre édition, vérifié sur la sortie
+    python -m lpa38 attentes-proposer <doc-id> [--depuis <doc-id>] [--forcer]
+                                            brouillon d'attentes : celles de l'édition voisine adaptées (bloc
+                                            retrouvé, valeur proposée avec le passage du PDF) et les minimales
+    python -m lpa38 attentes-trier <doc-id> [--confirmer 1,3-5] [--retirer 2]
+                                            confirme ou retire des attentes du brouillon, par numéro
+    python -m lpa38 attentes-ajouter <doc-id> '<json>' […] | --lot fichier.jsonl
+                                            ajoute des attentes, vérifiées sur la sortie (tout ou rien)
     python -m lpa38 voir <doc-id> <cible> [<champ>]
                                             affiche un bloc (ou un enregistrement) et un de ses champs
     python -m lpa38 corriger <doc-id> <cible> <champ> <nouvelle valeur> --motif "…"
-                             [--chercher "passage"] [--nature extraction|coquille-source|orthographe-source] [--auteur "…"]
+                             [--nature extraction|coquille-source|orthographe-source] [--auteur "…"]
+    python -m lpa38 corriger <doc-id> <cible> <champ> --chercher "passage" --remplacer "…" --motif "…"
+    python -m lpa38 corriger <doc-id> --lot fichier.jsonl     plusieurs corrections d'un coup (tout ou rien)
+    python -m lpa38 corriger <doc-id> --retirer 6,7           retire des corrections
                                             enregistre une correction à la main dans corrections/<doc-id>.jsonl ;
-                                            avec --chercher, ne remplace que ce passage (qui doit être unique)
+                                            avec --chercher, ne remplace que ce passage (qui doit être unique) ;
+                                            l'auteur par défaut est $LPA38_AUTEUR, sinon « agent »
     python -m lpa38 revue-preparer <doc-id> [--pages 1-40,61] [--par-lot 4]
                                             découpe le Markdown en lots pour la relecture par un modèle
     python -m lpa38 revue-fusionner <doc-id>
@@ -207,6 +217,117 @@ def cmd_resume(entry, anomalies=False):
     return 0
 
 
+AUTEUR_DEFAUT = os.environ.get("LPA38_AUTEUR") or "agent"
+
+
+def _make_correction(entry, spec):
+    """Une correction prête à écrire, à partir de {cible, champ, apres | chercher+remplacer, nature, motif}.
+
+    La valeur actuelle est lue dans la sortie : on ne la recopie jamais à la main. Lève ValueError
+    si la cible, le champ ou le passage ne conviennent pas.
+    """
+    from .corrections import NATURES
+    for k in ("cible", "champ", "motif"):
+        if not spec.get(k):
+            raise ValueError(f"« {k} » manque")
+    nature = spec.get("nature") or "extraction"
+    if nature not in NATURES:
+        raise ValueError(f"nature inconnue : {nature}")
+    try:
+        is_block, _, avant = resolve(entry, spec["cible"], spec["champ"])
+    except SystemExit as e:
+        raise ValueError(str(e))
+    key = "bloc" if is_block else "enregistrement"
+    c = {key: spec["cible"], "champ": spec["champ"]}
+    if spec.get("chercher") is not None:
+        if spec.get("remplacer") is None:
+            raise ValueError("--chercher demande --remplacer")
+        n = avant.count(spec["chercher"]) if isinstance(avant, str) else 0
+        if n != 1:
+            raise ValueError(f"« {spec['chercher']} » apparaît {n} fois dans {spec['cible']} {spec['champ']} :"
+                             " il faut un passage unique")
+        c.update(chercher=spec["chercher"], remplacer=spec["remplacer"])
+    else:
+        if "apres" not in spec:
+            raise ValueError("il faut une nouvelle valeur, ou --chercher et --remplacer")
+        apres = spec["apres"]
+        if isinstance(apres, str) and not isinstance(avant, str):
+            try:
+                apres = json.loads(apres)
+            except json.JSONDecodeError:
+                pass
+        c.update(avant=avant, apres=apres)
+    c.update(nature=nature, motif=spec["motif"], auteur=spec.get("auteur") or AUTEUR_DEFAUT,
+             date=datetime.date.today().isoformat())
+    return c
+
+
+def cmd_corriger(rest, cat):
+    """Enregistre une ou plusieurs corrections, ou en retire.
+
+        corriger <doc> <cible> <champ> <valeur> --motif "…"
+        corriger <doc> <cible> <champ> --chercher "…" --remplacer "…" --motif "…"
+        corriger <doc> --lot corrections.jsonl      une correction par ligne (mêmes clés) ; tout ou rien
+        corriger <doc> --retirer 6,7                retire des corrections par identifiant
+    """
+    from .corrections import NATURES, append, load, path_for
+    p = argparse.ArgumentParser(prog="lpa38 corriger")
+    p.add_argument("doc_id")
+    p.add_argument("cible", nargs="?")
+    p.add_argument("champ", nargs="?")
+    p.add_argument("apres", nargs="?")
+    p.add_argument("--motif")
+    p.add_argument("--auteur", default=None)
+    p.add_argument("--chercher", default=None)
+    p.add_argument("--remplacer", default=None)
+    p.add_argument("--nature", default="extraction", choices=list(NATURES))
+    p.add_argument("--lot", default=None, help="fichier JSONL : cible, champ, apres ou chercher/remplacer, nature, motif")
+    p.add_argument("--retirer", default=None, help="identifiants séparés par des virgules")
+    a = p.parse_args(rest)
+    entry = cat[a.doc_id]
+    if a.retirer:
+        ids = {int(x) for x in a.retirer.split(",") if x.strip()}
+        existing = load(a.doc_id, ROOT)
+        missing = ids - {c["id"] for c in existing}
+        if missing:
+            sys.exit(f"corrections inconnues : {sorted(missing)}")
+        with open(path_for(a.doc_id, ROOT), "w") as f:
+            for c in existing:
+                if c["id"] not in ids:
+                    f.write(json.dumps(c, ensure_ascii=False) + "\n")
+        print(f"{len(ids)} correction(s) retirée(s) : {sorted(ids)}. Reconstruis : python -m lpa38 build {a.doc_id}")
+        return 0
+    if a.lot:
+        specs = [json.loads(l) for l in open(a.lot) if l.strip()]
+    else:
+        if not (a.cible and a.champ and a.motif):
+            sys.exit("usage : corriger <doc> <cible> <champ> (<valeur> | --chercher … --remplacer …) --motif …")
+        spec = {"cible": a.cible, "champ": a.champ, "motif": a.motif, "nature": a.nature, "auteur": a.auteur}
+        if a.chercher is not None:
+            spec.update(chercher=a.chercher, remplacer=a.remplacer if a.remplacer is not None else a.apres)
+        elif a.apres is not None:
+            spec["apres"] = a.apres
+        specs = [spec]
+    made, errors = [], []
+    for n, spec in enumerate(specs, 1):
+        try:
+            made.append(_make_correction(entry, spec))
+        except ValueError as e:
+            errors.append(f"  ligne {n} ({spec.get('cible')} {spec.get('champ')}) : {e}")
+    if errors:
+        sys.exit("aucune correction enregistrée :\n" + "\n".join(errors))
+    for c in made:
+        c = append(a.doc_id, ROOT, c)
+        cible = c.get("bloc") or c.get("enregistrement")
+        if "chercher" in c:
+            print(f"correction {c['id']} ({c['nature']}) : {cible} {c['champ']} « {c['chercher']} » -> « {c['remplacer']} »")
+        else:
+            print(f"correction {c['id']} ({c['nature']}) : {cible} {c['champ']} "
+                  f"{json.dumps(c['avant'], ensure_ascii=False)[:80]} -> {json.dumps(c['apres'], ensure_ascii=False)[:80]}")
+    print(f"Reconstruis pour les appliquer : python -m lpa38 build {a.doc_id}")
+    return 0
+
+
 def main(argv):
     if len(argv) < 2:
         print(__doc__)
@@ -217,6 +338,10 @@ def main(argv):
         details = "--details" in rest
         ids = [r for r in rest if not r.startswith("--")]
         cmd_build(ids or list(cat), cat, details)
+    elif cmd == "cache-tableaux":
+        from .build import prefill_table_cache
+        for i in rest or list(cat):
+            prefill_table_cache(cat[i], ROOT)
     elif cmd == "site":
         from .site import build_site
         build_site([cat[i] for i in (rest or list(cat))], ROOT)
@@ -238,54 +363,30 @@ def main(argv):
         return outils.catalogue_ajouter(ROOT, rest[0], rest[rest.index("--depuis") + 1])
     elif cmd == "attentes-proposer":
         from . import outils
-        if "--depuis" not in rest:
-            sys.exit("usage : attentes-proposer <doc-id> --depuis <doc-id>")
         entry = cat[rest[0]]
         blocks, records = load_output(entry)
-        return outils.attentes_proposer(ROOT, entry, rest[rest.index("--depuis") + 1], blocks, records,
-                                        "--forcer" in rest)
+        src = rest[rest.index("--depuis") + 1] if "--depuis" in rest else None
+        return outils.attentes_proposer(ROOT, entry, src, blocks, records, "--forcer" in rest)
+    elif cmd == "attentes-trier":
+        from . import outils
+        opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
+        return outils.attentes_trier(ROOT, cat[rest[0]], opt("--confirmer"), opt("--retirer"))
+    elif cmd == "attentes-ajouter":
+        from . import outils
+        entry = cat[rest[0]]
+        blocks, records = load_output(entry)
+        if "--lot" in rest:
+            specs = [json.loads(l) for l in open(rest[rest.index("--lot") + 1]) if l.strip()]
+        else:
+            specs = [json.loads(x) for x in rest[1:]]
+        return outils.attentes_ajouter(ROOT, entry, specs, blocks, records)
     elif cmd == "voir":
         doc_id, cible = rest[0], rest[1]
         champ = rest[2] if len(rest) > 2 else None
         _, target, value = resolve(cat[doc_id], cible, champ)
         print(json.dumps(value if champ else target, ensure_ascii=False, indent=1))
     elif cmd == "corriger":
-        from .corrections import NATURES, append
-        p = argparse.ArgumentParser(prog="lpa38 corriger")
-        p.add_argument("doc_id")
-        p.add_argument("cible")
-        p.add_argument("champ")
-        p.add_argument("apres")
-        p.add_argument("--motif", required=True)
-        p.add_argument("--auteur", default=None)
-        p.add_argument("--chercher", default=None)
-        p.add_argument("--nature", default="extraction", choices=list(NATURES))
-        a = p.parse_args(rest)
-        is_block, _, avant = resolve(cat[a.doc_id], a.cible, a.champ)
-        key = "bloc" if is_block else "enregistrement"
-        if a.chercher is not None:
-            n = avant.count(a.chercher) if isinstance(avant, str) else 0
-            if n != 1:
-                sys.exit(f"« {a.chercher} » apparaît {n} fois dans {a.cible} {a.champ} : il faut un passage unique.")
-            c = {key: a.cible, "champ": a.champ, "chercher": a.chercher, "remplacer": a.apres, "nature": a.nature,
-                 "motif": a.motif, "auteur": a.auteur, "date": datetime.date.today().isoformat()}
-            c = append(a.doc_id, ROOT, c)
-            print(f"correction {c['id']} enregistrée ({a.nature}) : {a.cible} {a.champ}")
-            print(f"  « {a.chercher} » -> « {a.apres} »")
-            return 0
-        try:
-            apres = json.loads(a.apres)
-        except json.JSONDecodeError:
-            apres = a.apres
-        if isinstance(avant, str) and not isinstance(apres, str):
-            apres = a.apres
-        c = {key: a.cible, "champ": a.champ, "avant": avant, "apres": apres, "nature": a.nature,
-             "motif": a.motif, "auteur": a.auteur, "date": datetime.date.today().isoformat()}
-        c = append(a.doc_id, ROOT, c)
-        print(f"correction {c['id']} enregistrée : {a.cible} {a.champ}")
-        print(f"  avant : {json.dumps(avant, ensure_ascii=False)}")
-        print(f"  après : {json.dumps(apres, ensure_ascii=False)}")
-        print("Reconstruisez le document pour l'appliquer : python -m lpa38 build " + a.doc_id)
+        return cmd_corriger(rest, cat)
     elif cmd == "coquilles":
         from . import coquilles
         entry = cat[rest[0]]

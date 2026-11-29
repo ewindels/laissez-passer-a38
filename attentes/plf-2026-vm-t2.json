@@ -186,8 +186,14 @@
     {
       "bloc": "p015-t1",
       "champ": "lignes[9][3]",
-      "egal": "4 567",
-      "pourquoi": "Coquille du PDF (espace de millier) corrigée par la surcouche."
+      "egal": "4567",
+      "pourquoi": "Nombre imprimé sans espace de millier : la cellule garde le texte du PDF, et sa valeur numérique est lue dans valeurs."
+    },
+    {
+      "bloc": "p015-t1",
+      "champ": "valeurs[9][3]",
+      "egal": 4567,
+      "pourquoi": "La valeur numérique d'une cellule sans espace de millier est lue."
     },
     {
       "trouver": "Les dépenses fiscales s’analysent comme",

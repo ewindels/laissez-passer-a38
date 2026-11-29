@@ -88,13 +88,29 @@ def parse_beneficiaires(raw):
     return {"brut": raw.strip(), "nombre": None, "unite": None}
 
 
+def entity_article(art):
+    """Forme normalisée d'un article pour son identifiant d'entité, sans toucher au texte imprimé.
+
+    Les éditions et les fiches écrivent le même article de plusieurs façons : « 31-I-1°o » et
+    « 31-I-1°-o », « et; 223 » et « et ; 223 », « 278-0 bis - M ». Un tiret sépare « 1° » de la
+    lettre qui suit, un point-virgule vaut une virgule (qui sépare deux articles et reste), et
+    espaces et tirets deviennent un seul tiret.
+    """
+    a = re.sub(r"\s*[;,]", ",", art.strip())
+    a = re.sub(r"°(?=[A-Za-z])", "°-", a)
+    return re.sub(r"[\s\-]+", "-", a).strip("-")
+
+
 def parse_reference(raw):
+    """Une référence de fiche : le code cité et l'article. Les espaces insécables (« code\xa0général
+    \xa0des\xa0impôts », PLF 2024) comptent comme des espaces ; `brut` garde le texte imprimé."""
+    flat = re.sub(r"[\xa0\u202f]", " ", raw.strip())
     for pat, prefix in CODES:
-        m = re.match(rf"({pat})\s+(.+)$", raw.strip(), re.I)
+        m = re.match(rf"({pat})\s+(.+)$", flat, re.I)
         if m:
             art = m.group(2).strip()
             return [{"brut": raw.strip(), "texte": m.group(1), "article": art,
-                     "entite": f"{prefix}:{art.replace(' ', '-')}"}]
+                     "entite": f"{prefix}:{entity_article(art)}"}]
     return [{"brut": raw.strip()}]
 
 

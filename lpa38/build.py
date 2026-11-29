@@ -52,6 +52,22 @@ def assign_ids(items, pno):
         it["page"] = pno
 
 
+def prefill_table_cache(entry, root):
+    """Remplit le cache disque des tableaux d'un PDF (l'étape lente d'une première construction).
+
+    Lancé en arrière-plan par `catalogue-ajouter` : la première construction trouve le cache prêt.
+    """
+    src = pdf.source_path(root, entry["fichier_local"])
+    doc = pymupdf.open(src)
+    parser = PARSERS.get(entry.get("parseur"))
+    all_lines = [pdf.page_lines(p) for p in doc]
+    pdf.mark_running_header(all_lines, [p.rect.height for p in doc])
+    for i, ls in enumerate(all_lines):
+        if not (parser and parser.is_card_page(ls)):
+            pdf.page_tables(doc[i])
+    pdf.flush_table_cache()
+
+
 def build(entry, root, voisins=None):
     """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de série)."""
     src = pdf.source_path(root, entry["fichier_local"])
@@ -59,6 +75,7 @@ def build(entry, root, voisins=None):
     parser = PARSERS.get(entry.get("parseur"))
     heights = [p.rect.height for p in doc]
     all_lines = [pdf.page_lines(p) for p in doc]
+    pdf.mark_running_header(all_lines, heights)
     card_pages = {i for i, ls in enumerate(all_lines) if parser and parser.is_card_page(ls)}
     table_rects = {i: [pymupdf.Rect(t.bbox) for t in pdf.page_tables(doc[i])]
                    for i in range(len(doc)) if i not in card_pages}
@@ -151,6 +168,9 @@ def build(entry, root, voisins=None):
     # Corrections à la main (surcouche), puis attentes : les deux après tout le travail du parseur.
     corr = corrections.load(entry["id"], root)
     corr_res = corrections.apply(corr, blocks, records)
+    for b in blocks:
+        if b["type"] == "tableau":
+            b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
     stale = [r for r in corr_res if r["etat"] != "appliquee"]
     checks.append({"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
                    "detail": f"{len(corr_res) - len(stale)} appliquée(s) sur {len(corr_res)}"

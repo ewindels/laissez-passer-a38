@@ -1,6 +1,6 @@
 ---
 name: relire-extraction
-description: Faire relire l'extraction d'un document du corpus par des agents légers (Haiku, agent relecteur-lot) pour repérer ce qui ressemble à une erreur d'extraction, puis trancher chaque constat sur le texte brut du PDF. À utiliser après la construction d'un document (python -m lpa38 build), pour un premier tri avant relecture humaine. Ne modifie jamais le corpus.
+description: Faire relire l'extraction d'un document du corpus par des agents légers (Haiku, agent relecteur-lot) pour repérer ce qui ressemble à une erreur d'extraction, puis trancher chaque constat sur le texte brut du PDF. Pour une relecture à part, hors de l'entrée d'un document (l'agent metteur-au-point fait déjà la sienne). Ne modifie jamais le corpus.
 ---
 
 # Relire une extraction
@@ -17,10 +17,10 @@ Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/pyt
 ## Étape 1 : préparer les lots
 
 ```bash
-.venv/bin/python -m lpa38 revue-preparer <doc-id> [--pages 5-16,48-49] [--max-car 12000]
+.venv/bin/python -m lpa38 revue-preparer <doc-id> [--pages 5-16,48-49] [--max-car 12000] --nouvelle
 ```
 
-Sans `--pages`, tout le document est relu. Pour un premier essai, ou après une modification du parseur, choisis un échantillon varié : texte courant, tableaux, fiches, annexes. La commande écrit les lots dans `dist/revue/<doc-id>/lots/` et liste, pour chacun, le fichier de constats attendu.
+`--nouvelle` efface une relecture déjà préparée (lots, constats, verdicts) ; `--ajouter` ajoute des lots à la suite, pour une seconde passe sur d'autres pages. Sans l'un des deux, la commande refuse de toucher à une relecture existante. De même, `revue-fusionner` refuse d'écrire moins de constats qu'il n'y en a déjà dans `revues/<doc-id>.jsonl`. Sans `--pages`, tout le document est relu. Pour un premier essai, ou après une modification du parseur, choisis un échantillon varié : texte courant, tableaux, fiches, annexes. La commande écrit les lots dans `dist/revue/<doc-id>/lots/` et liste, pour chacun, le fichier de constats attendu.
 
 ## Étape 2 : un agent `relecteur-lot` par lot, tous dans le même message
 
@@ -57,6 +57,7 @@ Enregistre chaque verdict, puis refusionne :
 Verdicts : `confirme`, `infirme`, `incertain`. Pistes : `regle-parseur`, `correction-a-la-main`, `coquille-source`, `orthographe-source`, `incoherence-source`, `a-trancher`.
 
 - `coquille-source` : `confirme` veut dire que le PDF imprime bien la coquille. On la corrigera pour la lecture.
+- Une forme imprimée de la même façon à deux endroits, ou une citation juridique de forme inhabituelle : `confirme`, sans piste de correction (`docs/format.md`, section 12).
 - `faute-apparente` : regarde d'abord le texte brut. Si le PDF imprime le mot correct, c'est l'extraction (`regle-parseur` ou `correction-a-la-main`). S'il imprime la faute et qu'elle est évidente (`docs/format.md`, section 12), la piste est `orthographe-source`. Sinon, `infirme` : on ne touche pas à la langue.
 - `incoherence` : si le PDF imprime bien les deux valeurs qui se contredisent, la piste est `incoherence-source`. Elle ne se corrige pas, elle se reconnaît (`ecarts_reconnus`). Sinon, c'est l'extraction.
 
@@ -64,7 +65,7 @@ Verdicts : `confirme`, `infirme`, `incertain`. Pistes : `regle-parseur`, `correc
 
 Présente :
 - le nombre de pages relues, de constats, et leur répartition par verdict ;
-- **les constats confirmés**, regroupés par piste (`regle-parseur` d'abord), avec bloc, extrait et proposition ;
+- **les constats confirmés**, regroupés par piste (`regle-parseur` d'abord), avec bloc, extrait et ce qu'il faudrait faire ;
 - la part de constats infirmés : c'est le taux de fausses alertes. S'il dépasse la moitié, dis-le, et propose d'ajouter des exemples tirés des faux positifs à la liste « À ne pas signaler » de `.claude/agents/relecteur-lot.md`.
 
-Ne corrige rien sans l'accord du skill appelant ou de l'humain. Pour une correction : `python -m lpa38 corriger <doc-id> <bloc> <champ> <valeur> --motif "…"` (avec `--chercher "passage"` pour ne remplacer qu'un passage d'un long texte, `--nature coquille-source` pour une coquille du PDF, `--nature orthographe-source` pour une faute de frappe évidente du PDF). Pour une règle du parseur, ajoute aussi une attente dans `attentes/<doc-id>.json`, pour que le cas reste réglé.
+Ne corrige rien sans l'accord du skill appelant ou de l'humain. Pour une correction : `python -m lpa38 corriger <doc-id> <bloc> <champ> <valeur> --motif "…"` (ou `--chercher "passage" --remplacer "…"` pour un passage d'un long texte, `--lot fichier.jsonl` pour plusieurs ; `--nature coquille-source` pour une coquille du PDF, `--nature orthographe-source` pour une faute de frappe évidente). Pour une règle du parseur, ajoute aussi une attente (`lpa38 attentes-ajouter`), pour que le cas reste réglé.

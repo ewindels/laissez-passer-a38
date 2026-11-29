@@ -281,7 +281,8 @@ Finalité : Aider certains espaces géographiques (Outre-mer) {#p061-b04}
 }
 ```
 
-- **Les cellules restent du texte brut.** L'interprétation (nombres, signes, « nc ») se fait dans les enregistrements, pas dans le tableau.
+- **Les cellules restent du texte brut**, tel qu'imprimé : « 6589 » reste « 6589 » même si ses voisines écrivent « 1 289 ». On ne corrige pas une espace de millier.
+- **`valeurs`** : le reflet numérique de `lignes`, rangée par rangée et cellule par cellule. Une cellule faite d'un seul nombre (« 1 289 », « 6589 », « -0,5 ») donne ce nombre ; tout le reste donne `null` : « nc », « ε », « - », un pourcentage, du texte, et les codes (colonne « Numéro… », ou nombre à zéro de tête comme « 040101 »). L'unité est celle du tableau (`unite`). On lit donc les montants dans `valeurs`, sans réinterpréter le texte. Une attente ou un chemin peut désigner une rangée par sa clé : `valeurs[0=Total][3]`.
 - **`colonnes`** : un libellé par colonne, à utiliser pour lire le tableau. Quand l'en-tête imprimé tient sur plusieurs rangées (un libellé coupé en deux lignes, par exemple), elles sont fusionnées colonne par colonne.
 - **`en_tetes`** : les rangées d'en-tête telles qu'imprimées, pour vérifier la fusion. Une rangée fait partie de l'en-tête tant qu'elle ne contient aucune valeur, et qu'elle n'est pas une rangée de regroupement.
 - **`unite`** et **`unite_brut`** : la mention « (en millions d'euros) » imprimée au-dessus du tableau, rattachée au tableau, même quand elle est restée en bas de la page précédente (`unite_position` dit où elle est imprimée). `unite` est la forme courte, `unite_brut` le texte exact.
@@ -352,7 +353,7 @@ Certains documents sont des suites de fiches de même forme. Leur parseur en tir
   "fiabilite": "tres-bonne",
   "norme_reference": "Absence de réduction d'impôt",
   "methode_chiffrage": "Simulation",
-  "references": [{ "texte": "code general des impots", "article": "199 undecies C", "entite": "cgi:199-undecies-C" }],
+  "references": [{ "brut": "code général des impôts 199 undecies C", "texte": "code général des impôts", "article": "199 undecies C", "entite": "cgi:199-undecies-C" }],
   "mission_programme": { "mission": "Outre-mer", "programme": "P123", "intitule_programme": "Conditions de vie outre-mer" },
   "sources": { "*": "plf-2026-vm-t2#p061-b03", "chiffrages": "plf-2026-vm-t2#p061-t1" }
 }
@@ -369,6 +370,8 @@ Certains documents sont des suites de fiches de même forme. Leur parseur en tir
 | `-` | `sans-objet` | `null` |
 
 Un champ absent d'une édition (la finalité avant 2021, par exemple) est simplement omis : il ne vaut pas « inconnu ».
+
+**Références juridiques.** `brut` et `article` gardent le texte imprimé, même d'une forme inhabituelle (« 31-I-1°o », « et; 223 O 1 b bis »). Seul `entite` est normalisé, pour rapprocher les éditions et les fiches : espaces et tirets deviennent un tiret, un point-virgule une virgule (qui sépare deux articles), et un tiret sépare « 1° » de la lettre qui suit (`cgi:31-I-1°-o`). On ne corrige donc jamais une citation pour la rendre comparable : c'est le rôle d'`entite`.
 
 ## 9. Séries : agréger d'un document à l'autre
 
@@ -465,16 +468,26 @@ Les corrections vivent hors du dossier généré, dans `corrections/<doc-id>.jso
   ```
 - **`nature`** :
   - `extraction` quand l'outil s'est trompé ;
-  - `coquille-source` quand le PDF imprime une coquille de forme (chiffre sans espace de millier, virgule absente, en-tête ambigu) et qu'on la corrige pour la lecture ;
+  - `coquille-source` quand le PDF imprime une coquille de forme (virgule ou espace absente, virgule décimale perdue, numéro de la série sans son zéro de tête, en-tête ambigu) et qu'on la corrige pour la lecture ;
   - `orthographe-source` quand le PDF imprime une faute de frappe évidente, et qu'on la corrige pour la lecture (voir plus bas).
 
-Les coquilles de forme courantes (nombre sans espace de millier, code sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) se repèrent avec `python -m lpa38 coquilles <doc-id>`, qui les ajoute aux corrections avec `--ecrire`, de nature `coquille-source` et avec un motif type.
+Les coquilles de forme courantes (numéro de la série sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) se repèrent avec `python -m lpa38 coquilles <doc-id>`. L'outil montre, pour chacune, le passage du texte brut du PDF, puis les ajoute aux corrections avec `--ecrire`, de nature `coquille-source` et avec un motif type.
+
+**Ce qu'une `coquille-source` ne touche pas :**
+- **un nombre sans espace de millier** : la cellule garde « 6589 », et sa valeur est dans `valeurs` (section 7) ;
+- **une citation juridique** (un article, une loi, une référence de fiche) : on peut y ajouter une espace absente (« alinéa,156 » → « alinéa, 156 », « n°2009 » → « n° 2009 »), rien d'autre. Ni tiret, ni lettre, ni ponctuation ajoutés ou retirés : « 31-I-1°o » reste « 31-I-1°o », même si les lignes voisines écrivent « 1°-a ». Pour rapprocher deux formes, c'est `entite` qui est normalisé (section 8) ;
+- **une forme imprimée de la même façon à deux endroits** (le tableau et la fiche, par exemple) : c'est la notation de la source, pas un accident. On la signale dans la relecture, on ne la corrige pas.
 
 Pour enregistrer une correction, sans recopier la valeur actuelle à la main :
 
 ```bash
 python -m lpa38 corriger plf-2026-vm-t2 p017-t1 'colonnes[2]' 'Dépenses fiscales' --motif "…"
+python -m lpa38 corriger plf-2026-vm-t2 p007-b09 texte --chercher "».Toute" --remplacer "». Toute" --nature coquille-source --motif "…"
+python -m lpa38 corriger plf-2026-vm-t2 --lot corrections-a-ajouter.jsonl   # plusieurs d'un coup, tout ou rien
+python -m lpa38 corriger plf-2026-vm-t2 --retirer 6,7
 ```
+
+Une ligne de `--lot` a les mêmes clés : `{"cible": "p026-t1", "champ": "lignes[1=220107][2]", "chercher": "…", "remplacer": "…", "nature": "coquille-source", "motif": "…"}` (ou `apres` au lieu de `chercher` et `remplacer`). L'auteur vaut `$LPA38_AUTEUR`, sinon « agent ».
 
 **Corriger les coquilles de la source fait partie de la valeur ajoutée**, à une condition : la correction n'est jamais silencieuse. Le bloc garde la liste de ses corrections, avec le texte imprimé (`avant`) et le texte retenu (`apres`), et le site affiche « le PDF imprime « -0 1 Md€ », on lit « -0,1 Md€ » ». Le lecteur qui compare au PDF voit donc l'écart, et sa raison. On ne corrige pas le fond : une valeur étonnante mais imprimée telle quelle reste telle quelle.
 
@@ -506,6 +519,18 @@ Le document peut se contredire. Par exemple, le tableau des dépenses les plus c
 ### Les attentes : contre les régressions
 
 `attentes/<doc-id>.json` liste ce que la sortie doit contenir : un nombre de fiches, les colonnes d'un tableau, un titre reconnu, une phrase qui reste dans son paragraphe. Chaque attente dit `pourquoi`, c'est-à-dire le cas qu'elle protège. Elles sont vérifiées à chaque construction (contrôle `attentes`).
+
+**Des cibles qui survivent au parseur.** Une règle qui fusionne un bloc renumérote ceux qui suivent : `p011-b06` devient `p011-b05`. On désigne donc un paragraphe ou une note par un passage (`"trouver": "…", "type": "note"`), et une rangée de tableau par sa clé (`lignes[0=Total][3]`) plutôt que par son rang. `trouver` cherche aussi dans les colonnes et les cellules des tableaux. Les commandes d'attentes récrivent d'elles-mêmes une cible dans cette forme quand c'est possible.
+
+**Écrire les attentes d'un nouveau document**, sans script :
+
+```bash
+python -m lpa38 attentes-proposer <doc-id> --depuis <édition voisine>   # brouillon
+python -m lpa38 attentes-trier <doc-id> --confirmer 1-3,6 --retirer 4   # trier le brouillon
+python -m lpa38 attentes-ajouter <doc-id> '{"trouver": "…", "type": "tableau", "champ": "pages", "egal": [10, 11], "pourquoi": "…"}'
+```
+
+`attentes-proposer` reprend les attentes de l'édition voisine. Celle qui passe est gardée. Celle dont le bloc a changé d'identifiant suit le bloc le plus ressemblant. Celle dont la valeur diffère reçoit la valeur de ce document, avec le passage du PDF où elle est imprimée, et le champ `a_confirmer`. Celle dont la cible n'existe plus reçoit `a_revoir`. S'y ajoutent les attentes minimales (nombre de fiches, sommaire, tableaux sur plusieurs pages, note reliée), elles aussi `a_confirmer`. **Une attente qui porte `a_confirmer` ou `a_revoir` est en échec** : le document ne passe pas en `controle` sur des attentes que personne n'a vérifiées. `attentes-ajouter` refuse une attente qui ne passe pas sur la sortie actuelle.
 
 Comme toute la sortie est dans git, la vraie revue d'un changement du parseur reste `git diff corpus/` après avoir tout reconstruit : chaque bloc modifié, dans chaque document, y apparaît.
 

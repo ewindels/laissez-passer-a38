@@ -22,6 +22,28 @@ def value(cell):
     return float(re.sub(r"[\s  ]", "", c).replace(",", "."))
 
 
+def table_values(t):
+    """`valeurs` d'un tableau : la valeur numérique de chaque cellule, ou None.
+
+    Une cellule est un nombre si elle n'est faite que d'un nombre (« 1 289 », « 6589 », « -0,5 »).
+    Un code (colonne « Numéro… », ou nombre à zéro de tête comme « 040101 ») n'est pas un nombre :
+    il garde son zéro dans `lignes`. « nc », « ε », « - », un pourcentage, du texte : None.
+    """
+    code_cols = {j for j, c in enumerate(t.get("colonnes") or []) if CODE_HEADER.match(c or "")}
+    out = []
+    for r in t["lignes"]:
+        row = []
+        for j, c in enumerate(r):
+            s = (c or "").strip()
+            if j in code_cols or re.match(r"^0\d", s):
+                row.append(None)
+                continue
+            v = value(s)
+            row.append(int(v) if v is not None and v.is_integer() and "," not in s else v)
+        out.append(row)
+    return out
+
+
 def _label(row):
     return next((c for c in row if c and c.strip()), "").strip()
 

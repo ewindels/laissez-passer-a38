@@ -134,8 +134,14 @@
     {
       "bloc": "p015-t1",
       "champ": "lignes[12][2]",
-      "egal": "2 775",
-      "pourquoi": "Coquille de la source corrigée : espace de millier absente."
+      "egal": "2775",
+      "pourquoi": "Nombre imprimé sans espace de millier : la cellule garde le texte du PDF, et sa valeur numérique est lue dans valeurs."
+    },
+    {
+      "bloc": "p015-t1",
+      "champ": "valeurs[12][2]",
+      "egal": 2775,
+      "pourquoi": "La valeur numérique d'une cellule sans espace de millier est lue."
     },
     {
       "bloc": "p235-t1",
@@ -181,6 +187,12 @@
       "champ": "lignes[0][1]",
       "egal": "040101",
       "pourquoi": "Coquille de la source (zéro de tête absent), repérée par lpa38 coquilles et corrigée."
+    },
+    {
+      "enregistrement": "130218",
+      "champ": "references[0].entite",
+      "egal": "cgi:31-I-1°-o",
+      "pourquoi": "Même article que « 31-I-1°-o » des lignes voisines : entité normalisée, citation gardée."
     }
   ],
   "ecarts_reconnus": [
