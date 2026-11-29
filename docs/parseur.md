@@ -35,6 +35,9 @@
 | Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row`, `_thin_segments` | `pdf.py` |
 | En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `pdf.py` |
 | Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `pdf.py` |
+| Fin d'un titre (« scales par impôt ») prise pour l'en-tête « externe » d'un tableau | `external_header_is_title`, `table_item` | `pdf.py` |
+| Rangée de groupe pleine largeur rangée dans une colonne du milieu, ou restée dans l'en-tête | `spanning_group_rows` | `pdf.py` |
+| Deux tableaux superposés, de mêmes colonnes, lus comme un seul (filets verticaux interrompus) | `split_at_rule_break` | `pdf.py` |
 | Unité « (en millions d'euros) » perdue | `attach_units`, `set_unit`, `merge_tables_across_pages` | `pdf.py` |
 | Tableau sur plusieurs pages non recollé, ou recollé à tort | `merge_tables_across_pages`, `is_continuation_row` | `pdf.py` |
 | En-tête courant sur plusieurs lignes resté dans le corps | `mark_running_header`, `zone` | `pdf.py` |

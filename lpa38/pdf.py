@@ -548,12 +548,98 @@ def set_groups(t):
         t.pop("groupes", None)
 
 
-def table_item(t, grid=None):
+def external_header_is_title(t, body_lines):
+    """L'en-tête « externe » que PyMuPDF lit au-dessus du cadre est un morceau du titre qui précède
+    le tableau quand la ligne d'où il vient déborde le cadre à gauche ou à droite (« Dépenses
+    fi|scales par impôt », coupé au bord du tableau)."""
+    bx0, by0, bx1, _ = t.bbox
+    above = [l for l in body_lines if by0 - 30 <= l["bbox"][3] <= by0 + 2
+             and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
+    return bool(above) and all(l["bbox"][0] < bx0 - 3 or l["bbox"][2] > bx1 + 3 for l in above)
+
+
+def spanning_group_rows(t, rows, body_lines, segments):
+    """Une rangée de regroupement pleine largeur (« Suppressions proposées en PLF 2021 ») que PyMuPDF
+    a rangée dans la colonne de son centre : une seule cellule remplie, pas la première, et aucun
+    filet vertical ne traverse sa ligne. On la remet dans la première cellule, comme les autres
+    rangées de groupe ; sinon elle reste dans l'en-tête ou passe pour une ligne vide."""
+    if not segments:
+        return rows
+    bx0, by0, bx1, by1 = t.bbox
+    seps = sorted({round(c[0], 1) for c in t.cells if c and c[0] > bx0 + 2})
+    vs = segments[1]
+    if not seps or not any(abs((v.x0 + v.x1) / 2 - x) <= 1.5 for v in vs for x in seps):
+        return rows
+    inside = [l for l in body_lines if bx0 - 3 <= l["bbox"][0] and l["bbox"][2] <= bx1 + 3
+              and by0 - 2 <= (l["bbox"][1] + l["bbox"][3]) / 2 <= by1 + 2]
+    out = []
+    for r in rows:
+        filled = [i for i, c in enumerate(r) if c]
+        if len(r) > 1 and len(filled) == 1 and filled[0] > 0:
+            same = [l for l in inside if clean_cell(l["text"]) == r[filled[0]]]
+            if len(same) == 1:
+                ym = (same[0]["bbox"][1] + same[0]["bbox"][3]) / 2
+                if not any(abs((v.x0 + v.x1) / 2 - x) <= 1.5 and v.y0 <= ym <= v.y1 for v in vs for x in seps):
+                    r = [r[filled[0]]] + [""] * (len(r) - 1)
+        out.append(r)
+    return out
+
+
+RULE_BREAK_MIN = 15.0  # un blanc d'au moins cette hauteur dans les filets verticaux sépare deux tableaux
+
+
+def split_at_rule_break(page, t, body_lines, segments):
+    """Deux tableaux superposés, de mêmes colonnes, que PyMuPDF a lus comme un seul (« Bulletin
+    Officiel des Finances Publiques », puis « Lois ») : chaque filet vertical de séparation
+    s'interrompt sur un même blanc, et un bandeau de fond ouvre le second tableau juste en dessous.
+    On refait alors chaque tableau sur ses filets : bandes entre le haut des filets verticaux, les
+    filets horizontaux pleine largeur et leur bas. Renvoie la liste des tableaux refaits, ou None."""
+    if not segments:
+        return None
+    hs, vs = segments
+    bx0, by0, bx1, by1 = t.bbox
+    seps = sorted({round(c[0], 1) for c in t.cells if c and c[0] > bx0 + 2})
+    if not seps:
+        return None
+    runs = []
+    for x in seps:
+        segs = sorted((v.y0, v.y1) for v in vs if abs((v.x0 + v.x1) / 2 - x) <= 1.5
+                      and v.y1 > by0 + 5 and v.y0 < by1 - 5)
+        if len(segs) != 2 or segs[1][0] - segs[0][1] < RULE_BREAK_MIN:
+            return None
+        runs.append(segs)
+    if any(abs(r[0][1] - runs[0][0][1]) > 1 or abs(r[1][0] - runs[0][1][0]) > 1 for r in runs):
+        return None
+    _, bars = _horizontal_rules(page)
+    gap_end = runs[0][1][0]
+    if not any(abs(b.y0 - gap_end) <= 2 and b.x1 > bx0 and b.x0 < bx1 for b in bars):
+        return None
+    xs0 = min(r.x0 for r in hs if r.width > (bx1 - bx0) * 0.8 and by0 - 30 < r.y0 < by1 + 30)
+    xs1 = max(r.x1 for r in hs if r.width > (bx1 - bx0) * 0.8 and by0 - 30 < r.y0 < by1 + 30)
+    cols = [xs0] + seps + [xs1]
+    mid = lambda l: (l["bbox"][1] + l["bbox"][3]) / 2
+    out = []
+    for top, bottom in runs[0]:
+        ys = sorted({round((r.y0 + r.y1) / 2, 1) for r in hs
+                     if r.width >= 0.95 * (xs1 - xs0) and top + 2 < (r.y0 + r.y1) / 2 < bottom - 2})
+        edges = [top] + ys + [bottom]
+        rows = []
+        for a, b in zip(edges, edges[1:]):
+            lines = [l for l in body_lines if a <= mid(l) < b and xs0 - 3 <= l["bbox"][0] and l["bbox"][2] <= xs1 + 3]
+            if lines:
+                rows.append(_band_row(page, lines, cols, seps))
+        if len(rows) < 2:
+            return None
+        out.append({"rows": rows, "rect": pymupdf.Rect(xs0, top, xs1, bottom)})
+    return out
+
+
+def table_item(t, grid=None, body_lines=(), segments=None):
     """Bloc tableau d'un tableau PyMuPDF, ou des rangées refaites sur ses filets (`grid_rows`)."""
     if grid:
         return {"type": "tableau", "bbox": [round(v, 1) for v in grid["rect"]], "tableau": make_table(grid["rows"])}
-    rows = [[clean_cell(c) for c in r] for r in t.extract()]
-    if t.header.external:
+    rows = spanning_group_rows(t, [[clean_cell(c) for c in r] for r in t.extract()], body_lines, segments)
+    if t.header.external and not external_header_is_title(t, body_lines):
         rows = [[clean_cell(n) for n in t.header.names]] + rows
     return {"type": "tableau", "bbox": [round(v, 1) for v in t.bbox], "tableau": make_table(rows)}
 
@@ -701,8 +787,7 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
             break
         below.append(_band_row(page, lines, cols, pr))
         high = down
-    if below and not any(len(r) == len(seps) + 1 and all(r) for r in below):
-        below = []  # aucune vraie rangée de la grille : ce n'est pas la suite du tableau
+    descended = len(below)
     if start and (below or high == start[-1]) and not [y for y in full if y > high + 3]:
         # En bas de page, la dernière rangée n'a pas de filet dessous (le tableau continue page
         # suivante) : une rangée de la grille bornée par ses filets verticaux, ou une rangée de
@@ -722,6 +807,10 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
             below.append(_band_row(page, lines, cols, []))
             high = max(l["bbox"][3] for l in lines)
 
+    # Vérifié après le bas de page : une rangée de groupe en bas de page peut précéder la dernière
+    # rangée de la grille, qui n'a pas de filet dessous.
+    if descended and not any(len(r) == len(seps) + 1 and all(r) for r in below):
+        below = []  # aucune vraie rangée de la grille : ce n'est pas la suite du tableau
     edges = ([by0] if inside[0] > by0 + 3 else []) + inside + ([by1] if by1 > inside[-1] + 3 else [])
     rows = []
     for a, b in zip(edges, edges[1:]):
@@ -1003,8 +1092,12 @@ def generic_page(page, lines, styles):
         return furniture(head, "entete-page") + toc_items(body_lines, w, styles) + furniture(foot, "pied-page")
     tabs = page_tables(page)
     segments = _thin_segments(page) if tabs else None
+    split = [split_at_rule_break(page, t, body_lines, segments) if tabs else None for t in tabs]
     grids = [grid_rows(page, t, body_lines, segments, [pymupdf.Rect(o.bbox) for o in tabs if o is not t])
-             for t in tabs]
+             if sp is None else None for t, sp in zip(tabs, split)]
+    # un tableau PyMuPDF qui en recouvrait deux devient deux tableaux refaits sur leurs filets
+    tabs = [t for t, sp in zip(tabs, split) for _ in (sp or [None])]
+    grids = [g for g, sp in zip(grids, split) for g in (sp or [g])]
     rects = [g["rect"] if g else pymupdf.Rect(t.bbox) for t, g in zip(tabs, grids)]
     ruled = ruled_tables(page, body_lines, rects)
     rects += [pymupdf.Rect(r["bbox"]) for r in ruled]
@@ -1018,7 +1111,7 @@ def generic_page(page, lines, styles):
     body = []
     for grp in groups.values():
         body.extend(_block_items(grp, styles, h))
-    body.extend(table_item(t, g) for t, g in zip(tabs, grids))
+    body.extend(table_item(t, g, body_lines, segments) for t, g in zip(tabs, grids))
     body.extend(ruled)
     body.sort(key=lambda it: (it["type"] == "note", round(it["bbox"][1] / 3), it["bbox"][0]))
     body = attach_units(merge_within_page(body))

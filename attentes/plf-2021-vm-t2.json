@@ -1,0 +1,216 @@
+{
+  "document": "plf-2021-vm-t2",
+  "ecarts_reconnus": [
+    {
+      "controle": "coherence-chiffrages",
+      "numero": "070101",
+      "tableau": "p019-t2",
+      "pourquoi": "Incohérence de la source, extraite fidèlement : le tableau « Dépenses fiscales les plus coûteuses » (p. 19-20) imprime 1 944 pour 2021, la fiche (p. 211) imprime 1 838 en 2019, 1 944 en 2020 et « nc » en 2021. La note du tableau retient le dernier coût connu."
+    },
+    {
+      "controle": "coherence-chiffrages",
+      "numero": "130201",
+      "tableau": "p019-t2",
+      "pourquoi": "Incohérence de la source, extraite fidèlement : le tableau imprime 1 650 pour 2021, la fiche (p. 84) imprime 1 650 en 2019 et « nc » en 2020 et 2021. La note du tableau retient le dernier coût connu."
+    }
+  ],
+  "attentes": [
+    {
+      "compte": {
+        "type": "sommaire"
+      },
+      "egal": 1,
+      "pourquoi": "Un seul sommaire."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees[1].cible",
+      "egal": "p006-b02",
+      "pourquoi": "Chaque entrée du sommaire renvoie à son titre."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Présentation générale"
+      },
+      "egal": 0,
+      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Liste des dépenses fiscales"
+      },
+      "egal": 0,
+      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "Annexes"
+      },
+      "egal": 0,
+      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
+    },
+    {
+      "compte": {
+        "type": "paragraphe",
+        "texte": "fiscales"
+      },
+      "egal": 0,
+      "pourquoi": "Pages 40-42 : la suite de l'en-tête sur 4 lignes (« fiscales ») n'est pas un paragraphe isolé."
+    },
+    {
+      "bloc": "p241-t1",
+      "champ": "colonnes",
+      "egal": [
+        "Code général des impôts",
+        "Dépense fiscale"
+      ],
+      "pourquoi": "Tableau de l'annexe finale, sans données dans l'en-tête."
+    },
+    {
+      "bloc": "p010-t1",
+      "champ": "pages",
+      "egal": [
+        10,
+        11
+      ],
+      "pourquoi": "Tableau coupé entre les pages 10 et 11 : un seul tableau (bandeau d'en-tête rattaché, suite de cellule recollée)."
+    },
+    {
+      "enregistrement": "100101",
+      "champ": "references[0].entite",
+      "egal": "cgi:156-II-5°",
+      "pourquoi": "Référence écrite avec des espaces insécables (« code général des impôts ») : le code est reconnu."
+    },
+    {
+      "enregistrement": "130218",
+      "champ": "references[0].entite",
+      "egal": "cgi:31-I-1°-o",
+      "pourquoi": "La citation imprimée « 31-I-1°o » n’est pas corrigée ; seule l’entité est normalisée."
+    },
+    {
+      "enregistrement": "130218",
+      "champ": "references[0].article",
+      "egal": "31-I-1°o",
+      "pourquoi": "Citation juridique gardée telle qu’imprimée (format, section 12)."
+    },
+    {
+      "trouver": "P217 – Conduite et pilotage de",
+      "type": "titre",
+      "champ": "texte",
+      "egal": "P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables",
+      "pourquoi": "Titre long sur deux lignes recollé en un seul titre."
+    },
+    {
+      "trouver": "110265 Réduction d'impôt en fa",
+      "type": "titre",
+      "champ": "texte",
+      "egal": "110265 Réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie)",
+      "pourquoi": "En 2022 le numéro est imprimé à part, à gauche de l’intitulé sur deux lignes : la règle side_titles les recolle."
+    },
+    {
+      "enregistrement": "120203",
+      "champ": "mission_programme.brut",
+      "egal": "Cohésion des territoires/ P177 Hébergement, parcours vers le logement et insertion des personnes vulnérables",
+      "pourquoi": "Le libellé « Mission et programme » est centré sur une valeur de deux lignes : la valeur va au libellé le plus proche par le centre."
+    },
+    {
+      "enregistrement": "120203",
+      "champ": "references[0].brut",
+      "egal": "code général des impôts 81-9° et 81-9° quinquies",
+      "pourquoi": "La première ligne de la mission ne doit plus s’ajouter à la référence."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees",
+      "longueur": 21,
+      "pourquoi": "Les entrées « Introduction.....6 » tiennent en une ligne (points de conduite) : 21 entrées en 2022."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees[0].niveau",
+      "egal": 1,
+      "pourquoi": "Même retrait que l’entrée suivante, corps différent (10 pt contre 9 pt) : le niveau se lit au corps."
+    },
+    {
+      "bloc": "p003-b02",
+      "champ": "entrees[1].niveau",
+      "egal": 2,
+      "pourquoi": "Même retrait que la partie, corps plus petit : sous-entrée."
+    },
+    {
+      "trouver": "[2] En application de l’articl",
+      "type": "note",
+      "champ": "numero",
+      "egal": "2",
+      "pourquoi": "Trois notes imprimées à la suite dans un même bloc du PDF : chaque « [n] » ouvre une note."
+    },
+    {
+      "trouver": "[3] En application de la loi o",
+      "type": "note",
+      "champ": "numero",
+      "egal": "3",
+      "pourquoi": "Trois notes imprimées à la suite dans un même bloc du PDF : chaque « [n] » ouvre une note."
+    },
+    {
+      "compte": "enregistrements",
+      "egal": 475,
+      "pourquoi": "Toutes les fiches sont lues."
+    },
+    {
+      "bloc": "p013-t2",
+      "champ": "colonnes",
+      "egal": [
+        "Impôt",
+        "Coût 2019",
+        "Coût 2020",
+        "Coût 2021"
+      ],
+      "pourquoi": "La fin du titre « Dépenses fiscales par impôt » entrait dans l'en-tête externe ; le tableau coupé ne retombait pas sur son total (99 888)."
+    },
+    {
+      "bloc": "p013-t2",
+      "champ": "pages",
+      "egal": [
+        13,
+        14
+      ],
+      "pourquoi": "Le tableau p. 13 se recolle à sa suite p. 14 une fois le faux en-tête écarté."
+    },
+    {
+      "bloc": "p014-t1",
+      "champ": "lignes[0][0]",
+      "egal": "Suppressions proposées en PLF 2021",
+      "pourquoi": "Le premier groupe du bilan des mesures était fondu dans l'en-tête de la colonne « Dépenses fiscales »."
+    },
+    {
+      "bloc": "p014-t1",
+      "champ": "colonnes[2]",
+      "egal": "Dépenses fiscales Fondement juridique",
+      "pourquoi": "L'en-tête est une seule cellule dans le PDF ; le groupe pleine largeur n'y reste pas collé."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "lignes[1=040101][0]",
+      "egal": "CVAE",
+      "pourquoi": "La dernière rangée de la page 16, sous le groupe « Augmentations votées », était perdue hors du tableau."
+    },
+    {
+      "bloc": "p252-t2",
+      "champ": "colonnes[0]",
+      "egal": "Lois",
+      "pourquoi": "Deux tableaux superposés (BOFIP et Lois) étaient lus comme un seul."
+    },
+    {
+      "bloc": "p252-t1",
+      "champ": "lignes[3]",
+      "egal": [
+        "BOI-RPPM-PVBMI-10-30-10",
+        "150704"
+      ],
+      "pourquoi": "La dernière référence BOFIP et l'en-tête « Lois » étaient fondus dans une seule rangée."
+    }
+  ]
+}
