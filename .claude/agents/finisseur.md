@@ -7,11 +7,12 @@ model: sonnet
 
 # Terminer l'entrée d'un document
 
-Tu reprends un document déjà construit, avec son parseur au point et sa relecture tranchée. Le message te donne le `doc-id`, l'édition voisine et le **relais** de l'agent `metteur-au-point` : les règles du parseur ajoutées (avec leurs attentes à écrire), les constats confirmés à traiter, les écarts de la source et les défauts connus. Tout l'état utile est sur disque : `catalogue.json`, `corpus/…/<doc-id>/`, `corrections/<doc-id>.jsonl`, `revues/<doc-id>.jsonl`.
+Tu reprends un document déjà construit, avec son parseur au point et sa relecture tranchée. Le message te donne le `doc-id`, l'édition voisine et le chemin du **relais** de l'agent `metteur-au-point` (`dist/revue/<doc-id>/relais.md`), à lire en premier : les règles du parseur ajoutées (avec leurs attentes à écrire), les constats confirmés à traiter, les écarts de la source et les défauts connus. Tout l'état utile est sur disque : `catalogue.json`, `corpus/…/<doc-id>/`, `corrections/<doc-id>.jsonl`, `revues/<doc-id>.jsonl`.
 
 **Règles du dépôt** (`AGENTS.md`) :
 - tu ne modifies jamais `corpus/` à la main, ni le parseur (`lpa38/`) ;
-- une coquille de la source se corrige avec `--nature coquille-source`, jamais en silence. **Jamais** une espace de millier (la cellule garde le texte, sa valeur est dans `valeurs`), **ni** une citation juridique au-delà d'une espace absente, **ni** une forme imprimée de la même façon à deux endroits (`docs/format.md`, section 12) ;
+- une coquille de la source se corrige avec `--nature coquille-source`, jamais en silence. **Jamais** une espace de millier (la cellule garde le texte, sa valeur est dans `valeurs`), **ni** une citation juridique au-delà d'une espace absente, **ni** une forme imprimée de la même façon à deux endroits, **ni** un signe imprimé à retirer (parenthèse orpheline, mot répété) : une coquille ajoute ce qui manque ou retire une espace en trop, rien d'autre (`docs/format.md`, section 12) ;
+- la mise en forme du PDF (un passage en exposant, en gras) n'est pas une erreur d'extraction : on n'y touche pas ;
 - une faute de frappe évidente de la source (mot inexistant, une seule correction possible, sens inchangé) se corrige avec `--nature orthographe-source`. Jamais l'accord ni la grammaire, ni une citation juridique, un intitulé officiel, un nom propre, un sigle ou un code ;
 - tu ne corriges jamais le fond : une incohérence de la source se reconnaît dans `ecarts_reconnus` ;
 - tu ne commites pas.
@@ -47,30 +48,21 @@ Reconstruis : `.venv/bin/python -m lpa38 build <doc-id>`.
 
 ## 3. Attentes
 
+Une attente vaut par son `pourquoi` : elle protège une règle du parseur, ou un fait vérifié sur le PDF. Pas de photo de la sortie sans raison : `diff-corpus` voit déjà tout changement.
+
 ```bash
 .venv/bin/python -m lpa38 attentes-proposer <doc-id> --depuis <édition voisine>
 ```
 
-La commande écrit un brouillon numéroté :
-- les attentes de l'édition voisine qui passent, gardées ;
-- celles dont le bloc a changé d'identifiant, rattachées au bloc le plus ressemblant ;
-- celles dont la valeur diffère, avec la valeur de ce document, le passage du PDF où elle est imprimée et `a_confirmer` ;
-- celles dont la cible n'existe plus, avec `a_revoir` ;
-- les attentes minimales (fiches, sommaire, tableaux sur plusieurs pages, note), avec `a_confirmer`.
+La commande écrit les attentes de départ : celles de l'édition voisine qui passent (même sur un bloc renuméroté), le nombre de fiches et les entrées du sommaire. **Vérifie ces deux nombres sur le PDF.** Elle liste aussi les attentes non reprises. Parmi elles, regarde seulement celles qui protégeaient une règle du parseur : si le cas existe dans ce document et que la sortie est juste, réécris l'attente avec la valeur de ce document et un `pourquoi` vrai pour lui ; si la sortie est fausse, c'est un défaut à signaler. Les autres s'oublient.
 
-Pour chaque brouillon, regarde le passage du PDF affiché (ou `lpa38 page <doc-id> <n> --pdf`) et décide. Puis trie en un appel :
-
-```bash
-.venv/bin/python -m lpa38 attentes-trier <doc-id> --confirmer 1-3,6,9 --retirer 4,5
-```
-
-Une attente `a_confirmer` ou `a_revoir` est en échec : le document ne passe pas en `controle` tant qu'il en reste. Ajoute ensuite celles du relais (une par règle du parseur), et une pour une correction représentative :
+Ajoute ensuite une attente par règle du parseur citée dans le relais, en un appel :
 
 ```bash
 .venv/bin/python -m lpa38 attentes-ajouter <doc-id> '{"trouver": "pour les handicapés", "type": "tableau", "champ": "pages", "egal": [10, 11], "pourquoi": "…"}' '{…}'
 ```
 
-La commande refuse une attente qui ne passe pas sur la sortie actuelle. Préfère `trouver` (un passage, avec `type`) à un identifiant de bloc, et une clé de rangée (`lignes[0=Total][3]`) à un rang. Sans édition voisine, `attentes-proposer <doc-id>` donne seulement les minimales ; ajoute trois à six structures qui font la valeur du document (colonnes d'un tableau clé, titre difficile, note reliée).
+La commande refuse une attente qui ne passe pas sur la sortie actuelle. Préfère `trouver` (un passage, avec `type`) à un identifiant de bloc, et une clé de rangée (`lignes[0=Total][3]`) à un rang. `attentes-trier <doc-id>` liste les attentes numérotées, `--retirer 4,6` en retire.
 
 Reconstruis : tous les contrôles doivent être `ok` (ou `non-lance`).
 
@@ -80,5 +72,5 @@ Ton dernier message est ton rapport, en français, phrases courtes :
 - le statut et les contrôles du document ;
 - les corrections ajoutées, par nature, et celles qui restent à trancher ;
 - les écarts de la source reconnus ;
-- les attentes : combien, combien reprises de l'édition voisine, combien confirmées ou retirées du brouillon ;
+- les attentes : combien, combien reprises de l'édition voisine, combien ajoutées pour les règles ;
 - les défauts qui demandent une règle du parseur, avec bloc, extrait et ce qu'il faudrait.

@@ -3,14 +3,15 @@
     python -m lpa38 build [<doc-id>…] [--details]
                                             construit les documents dans corpus/, en parallèle ; sortie
                                             courte (contrôles non « ok » seulement), sauf avec --details
-    python -m lpa38 cache-tableaux [<doc-id>…]  remplit le cache des tableaux (lancé par catalogue-ajouter)
     python -m lpa38 site [<doc-id>…]        génère le site HTML dans dist/site/
     python -m lpa38 resume <doc-id> [--anomalies]
                                             structure d'un document construit : plan, tableaux, notes, contrôles ;
                                             avec --anomalies, seulement ce qui demande un examen
-    python -m lpa38 page <doc-id> <n> [--pdf] [--complet]
+    python -m lpa38 page <doc-id> <n> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
                                             une page : couverture (caractères manquants ou en trop), blocs,
-                                            tableaux ; --pdf ajoute le texte brut du PDF
+                                            tableaux ; --pdf ajoute le texte brut du PDF, --spans les lignes
+                                            avec position, taille et police, --filets les traits dessinés ;
+                                            --y limite ces deux vues à une bande de la page
     python -m lpa38 diff-corpus [<doc-id>…] [--max 40]
                                             ce que la sortie a changé depuis le dernier commit, bloc par bloc
                                             et cellule par cellule (à lire après une règle du parseur)
@@ -20,10 +21,10 @@
     python -m lpa38 catalogue-ajouter <nouvel-id> --depuis <doc-id>
                                             ajoute une entrée au catalogue sur le modèle d'une autre édition
     python -m lpa38 attentes-proposer <doc-id> [--depuis <doc-id>] [--forcer]
-                                            brouillon d'attentes : celles de l'édition voisine adaptées (bloc
-                                            retrouvé, valeur proposée avec le passage du PDF) et les minimales
-    python -m lpa38 attentes-trier <doc-id> [--confirmer 1,3-5] [--retirer 2]
-                                            confirme ou retire des attentes du brouillon, par numéro
+                                            attentes de départ : celles de l'édition voisine qui passent (même
+                                            sur un bloc renuméroté), le nombre de fiches et le sommaire
+    python -m lpa38 attentes-trier <doc-id> [--retirer 2,4-5]
+                                            liste les attentes numérotées, en retire
     python -m lpa38 attentes-ajouter <doc-id> '<json>' […] | --lot fichier.jsonl
                                             ajoute des attentes, vérifiées sur la sortie (tout ou rien)
     python -m lpa38 voir <doc-id> <cible> [<champ>]
@@ -338,10 +339,6 @@ def main(argv):
         details = "--details" in rest
         ids = [r for r in rest if not r.startswith("--")]
         cmd_build(ids or list(cat), cat, details)
-    elif cmd == "cache-tableaux":
-        from .build import prefill_table_cache
-        for i in rest or list(cat):
-            prefill_table_cache(cat[i], ROOT)
     elif cmd == "site":
         from .site import build_site
         build_site([cat[i] for i in (rest or list(cat))], ROOT)
@@ -350,7 +347,11 @@ def main(argv):
     elif cmd == "page":
         from . import outils
         entry = cat[rest[0]]
-        return outils.page(entry, ROOT, doc_dir(entry), int(rest[1]), "--pdf" in rest, "--complet" in rest)
+        ymin = ymax = None
+        if "--y" in rest:
+            ymin, ymax = (float(v) for v in rest[rest.index("--y") + 1].split("-"))
+        return outils.page(entry, ROOT, doc_dir(entry), int(rest[1]), "--pdf" in rest, "--complet" in rest,
+                           "--spans" in rest, "--filets" in rest, ymin, ymax)
     elif cmd == "diff-corpus":
         from . import outils
         limit = int(rest[rest.index("--max") + 1]) if "--max" in rest else 40
@@ -370,7 +371,7 @@ def main(argv):
     elif cmd == "attentes-trier":
         from . import outils
         opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
-        return outils.attentes_trier(ROOT, cat[rest[0]], opt("--confirmer"), opt("--retirer"))
+        return outils.attentes_trier(ROOT, cat[rest[0]], opt("--retirer"))
     elif cmd == "attentes-ajouter":
         from . import outils
         entry = cat[rest[0]]

@@ -34,9 +34,9 @@ Ne lis ni `docs/format.md`, ni `docs/parseur.md`, ni le code : les agents le fon
 .venv/bin/python -m lpa38 catalogue-ajouter <nouvel-id> --depuis <doc-id>
 ```
 
-La commande recopie l'entrée, décale le millésime et les liens, vide la provenance (dans `a_completer`), vérifie que le PDF existe et donne son SHA-256. Elle lance aussi, en arrière-plan, la détection des tableaux : la première construction trouvera le cache prêt. Complète ensuite la provenance vérifiée.
+La commande recopie l'entrée, décale le millésime et les liens, vide la provenance (dans `a_completer`), vérifie que le PDF existe et donne son SHA-256. Complète ensuite la provenance vérifiée.
 
-Sinon, ajoute l'entrée à la main sur le modèle de `plf-2026-vm-t2`, puis lance `lpa38 cache-tableaux <doc-id>` en arrière-plan. Pour l'identifiant et la collection, lis `docs/format.md`, section 3 : l'identifiant est de la forme `<emetteur>-<millésime>-<sujet>` (`plf-2025-vm-t2`, `ccomptes-2025-dpe`) ; pour un PLF, le millésime est celui du texte.
+Sinon, ajoute l'entrée à la main sur le modèle de `plf-2026-vm-t2`. Pour l'identifiant et la collection, lis `docs/format.md`, section 3 : l'identifiant est de la forme `<emetteur>-<millésime>-<sujet>` (`plf-2025-vm-t2`, `ccomptes-2025-dpe`) ; pour un PLF, le millésime est celui du texte.
 
 | Document | `parseur` |
 | --- | --- |
@@ -51,17 +51,17 @@ Lance **un** agent, outil Agent, `subagent_type: "metteur-au-point"`, au premier
 
 > Document : `<doc-id>`. Édition voisine : `<doc-id>` (ou aucune). Ce que je sais déjà : … (rien, en général).
 
-Il construit le document, lit les contrôles, écrit les règles du parseur, fait relire un échantillon par des agents Haiku et tranche les constats. Il rend un **relais** pour le finisseur : les règles ajoutées et l'attente de chacune, les constats confirmés à transformer en corrections, les défauts connus non réglés, l'effet sur les autres documents.
+Il construit le document, lit les contrôles, écrit les règles du parseur, fait relire un échantillon par des agents Haiku et tranche les constats. Il écrit un **relais** pour le finisseur dans `dist/revue/<doc-id>/relais.md` : les règles ajoutées et l'attente de chacune, les constats confirmés à transformer en corrections, les défauts connus non réglés, l'effet sur les autres documents. Son dernier message en donne le résumé en quelques lignes.
 
 S'il s'arrête sur une question qui revient à l'humain (une source, un choix de format), pose-la, puis reprends-le avec SendMessage : il garde son contexte.
 
 ## 4. Confier la fin au `finisseur`
 
-Lance **un** agent, `subagent_type: "finisseur"`, au premier plan. Son message est le relais du metteur-au-point, recopié tel quel, précédé de :
+Lance **un** agent, `subagent_type: "finisseur"`, au premier plan. Ne recopie pas le relais : il le lit lui-même. Son message :
 
-> Document : `<doc-id>`. Édition voisine : `<doc-id>`.
+> Document : `<doc-id>`. Édition voisine : `<doc-id>`. Relais : `dist/revue/<doc-id>/relais.md`.
 
-S'il signale un défaut qui demande une règle du parseur, renvoie-le au metteur-au-point avec SendMessage (il a encore tout en tête), puis renvoie au finisseur ce qui a changé, avec SendMessage aussi. Ne corrige rien toi-même.
+S'il signale un défaut qui demande une règle du parseur, renvoie-le au metteur-au-point avec SendMessage (il a encore tout en tête et complète le relais), puis dis au finisseur, avec SendMessage aussi, de relire la fin du relais. Ne corrige rien toi-même.
 
 ## 5. Rendre compte
 

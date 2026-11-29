@@ -52,22 +52,6 @@ def assign_ids(items, pno):
         it["page"] = pno
 
 
-def prefill_table_cache(entry, root):
-    """Remplit le cache disque des tableaux d'un PDF (l'étape lente d'une première construction).
-
-    Lancé en arrière-plan par `catalogue-ajouter` : la première construction trouve le cache prêt.
-    """
-    src = pdf.source_path(root, entry["fichier_local"])
-    doc = pymupdf.open(src)
-    parser = PARSERS.get(entry.get("parseur"))
-    all_lines = [pdf.page_lines(p) for p in doc]
-    pdf.mark_running_header(all_lines, [p.rect.height for p in doc])
-    for i, ls in enumerate(all_lines):
-        if not (parser and parser.is_card_page(ls)):
-            pdf.page_tables(doc[i])
-    pdf.flush_table_cache()
-
-
 def build(entry, root, voisins=None):
     """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de série)."""
     src = pdf.source_path(root, entry["fichier_local"])
@@ -162,7 +146,6 @@ def build(entry, root, voisins=None):
                    + (f" ; pages blanches dans le PDF : {blank_pages}" if blank_pages else "")},
         {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
          "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"},
-        {"nom": "schema", "resultat": "non-lance", "detail": "schémas JSON pas encore écrits"},
     ]
 
     # Corrections à la main (surcouche), puis attentes : les deux après tout le travail du parseur.

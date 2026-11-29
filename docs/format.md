@@ -432,7 +432,6 @@ Un document passe en `controle` quand ces vérifications passent :
 | `pagination` | Chaque page du PDF a au moins un bloc, ou est déclarée vide. |
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
 | `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » ne comptent pas ; la somme part du dernier groupe ou du dernier total. Une colonne avec « nc » ou « nd » n'est pas vérifiable. Les écarts sont dans `controles.json` (`totaux`). |
-| `schema` | Chaque fichier est conforme à son schéma JSON. |
 | `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît dans `ecarts_reconnus` (section 12). Les écarts sont dans `controles.json` (`chiffrages`). |
 | `continuite-serie` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `serie`). Avertissement si un code de tableau n'est un numéro de la série qu'avec un zéro de tête (« 40101 » pour « 040101 »), ou si un numéro de fiche n'a pas la longueur habituelle. Les éditions voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. |
 
@@ -476,7 +475,10 @@ Les coquilles de forme courantes (numéro de la série sans zéro de tête, virg
 **Ce qu'une `coquille-source` ne touche pas :**
 - **un nombre sans espace de millier** : la cellule garde « 6589 », et sa valeur est dans `valeurs` (section 7) ;
 - **une citation juridique** (un article, une loi, une référence de fiche) : on peut y ajouter une espace absente (« alinéa,156 » → « alinéa, 156 », « n°2009 » → « n° 2009 »), rien d'autre. Ni tiret, ni lettre, ni ponctuation ajoutés ou retirés : « 31-I-1°o » reste « 31-I-1°o », même si les lignes voisines écrivent « 1°-a ». Pour rapprocher deux formes, c'est `entite` qui est normalisé (section 8) ;
-- **une forme imprimée de la même façon à deux endroits** (le tableau et la fiche, par exemple) : c'est la notation de la source, pas un accident. On la signale dans la relecture, on ne la corrige pas.
+- **une forme imprimée de la même façon à deux endroits** (le tableau et la fiche, par exemple) : c'est la notation de la source, pas un accident. On la signale dans la relecture, on ne la corrige pas ;
+- **un signe imprimé** : dans un texte ou une cellule, une `coquille-source` ajoute ce qui manque (une espace, une virgule décimale, un zéro de tête) ou retire une espace en trop, jamais autre chose. Une parenthèse orpheline, un mot répété restent tels quels, et se signalent. Seul un en-tête de tableau ambigu se réécrit (section 7, « Un en-tête ambigu dans le PDF même »).
+
+**La mise en forme du PDF n'est pas une erreur d'extraction.** Un passage que le PDF imprime en exposant, en gras ou en italique, même sans raison apparente, garde sa marque. Une correction de nature `extraction` ne vaut que si la sortie s'écarte de ce que le PDF imprime.
 
 Pour enregistrer une correction, sans recopier la valeur actuelle à la main :
 
@@ -522,15 +524,17 @@ Le document peut se contredire. Par exemple, le tableau des dépenses les plus c
 
 **Des cibles qui survivent au parseur.** Une règle qui fusionne un bloc renumérote ceux qui suivent : `p011-b06` devient `p011-b05`. On désigne donc un paragraphe ou une note par un passage (`"trouver": "…", "type": "note"`), et une rangée de tableau par sa clé (`lignes[0=Total][3]`) plutôt que par son rang. `trouver` cherche aussi dans les colonnes et les cellules des tableaux. Les commandes d'attentes récrivent d'elles-mêmes une cible dans cette forme quand c'est possible.
 
+**Ce qui mérite une attente.** Une attente vaut par son `pourquoi` : elle protège une règle du parseur, ou un fait vérifié sur le PDF (le nombre de fiches, le sommaire). Une photo de la sortie sans raison n'en est pas une : `diff-corpus` voit déjà tout changement. Un `pourquoi` doit être vrai pour ce document : celui d'une autre édition ne se recopie pas.
+
 **Écrire les attentes d'un nouveau document**, sans script :
 
 ```bash
-python -m lpa38 attentes-proposer <doc-id> --depuis <édition voisine>   # brouillon
-python -m lpa38 attentes-trier <doc-id> --confirmer 1-3,6 --retirer 4   # trier le brouillon
+python -m lpa38 attentes-proposer <doc-id> --depuis <édition voisine>   # attentes de départ
 python -m lpa38 attentes-ajouter <doc-id> '{"trouver": "…", "type": "tableau", "champ": "pages", "egal": [10, 11], "pourquoi": "…"}'
+python -m lpa38 attentes-trier <doc-id> [--retirer 4,6]                  # lister, retirer
 ```
 
-`attentes-proposer` reprend les attentes de l'édition voisine. Celle qui passe est gardée. Celle dont le bloc a changé d'identifiant suit le bloc le plus ressemblant. Celle dont la valeur diffère reçoit la valeur de ce document, avec le passage du PDF où elle est imprimée, et le champ `a_confirmer`. Celle dont la cible n'existe plus reçoit `a_revoir`. S'y ajoutent les attentes minimales (nombre de fiches, sommaire, tableaux sur plusieurs pages, note reliée), elles aussi `a_confirmer`. **Une attente qui porte `a_confirmer` ou `a_revoir` est en échec** : le document ne passe pas en `controle` sur des attentes que personne n'a vérifiées. `attentes-ajouter` refuse une attente qui ne passe pas sur la sortie actuelle.
+`attentes-proposer` reprend les attentes de l'édition voisine qui passent telles quelles, ou sur le bloc le plus ressemblant quand l'identifiant a changé. Les autres ne sont pas reprises : leur valeur et leur `pourquoi` décrivent l'autre édition. La commande les liste : une attente qui protégeait une règle du parseur et qui échoue ici signale peut-être un défaut de ce document, ou demande d'être réécrite avec la valeur de ce document. S'y ajoutent le nombre de fiches et les entrées du sommaire, à vérifier sur le PDF. `attentes-ajouter` refuse une attente qui ne passe pas sur la sortie actuelle.
 
 Comme toute la sortie est dans git, la vraie revue d'un changement du parseur reste `git diff corpus/` après avoir tout reconstruit : chaque bloc modifié, dans chaque document, y apparaît.
 

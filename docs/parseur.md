@@ -53,11 +53,11 @@
 | Coquilles de forme (zéro de tête, virgule, n°, point), avec le passage du PDF | `coquilles.py` (`lpa38 coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Commandes `page`, `diff-corpus`, `catalogue-ajouter`, `attentes-proposer`, `attentes-trier`, `attentes-ajouter` | `outils.py` |
-| Cache des tableaux rempli d'avance (`cache-tableaux`) | `build.py` (`prefill_table_cache`) |
 | Relecture : lots, constats, verdicts | `revue.py` |
 
 ## Avant de toucher à `pdf.py`
 
 - `page_tables` renvoie des `CachedTable` : `bbox`, `cells`, `extract()`, `header.external`, `header.names`, `row_count`, `col_count`. Si une règle a besoin d'un autre attribut de PyMuPDF, ajoute-le à `CachedTable.dump` et augmente `TABLES_CACHE_VERSION`.
+- Pour voir ce que la règle voit, n'écris pas de script PyMuPDF : `lpa38 page <doc> <n> --spans` donne les lignes avec leur position, leur taille et leur police ; `--filets` donne les traits dessinés (horizontaux par y, verticaux par x) ; `--y 300-520` limite les deux à une bande de la page.
 - Pour essayer une règle sur toutes les pages des deux éditions, passe par `pdf.page_tables` (en cache), pas par `page.find_tables()` (≈ 30 s par document).
 - Après la modification : `python -m lpa38 build` (quelques secondes avec le cache), puis `python -m lpa38 diff-corpus`.

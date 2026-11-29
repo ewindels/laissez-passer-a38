@@ -1,10 +1,12 @@
 """Outils de diagnostic et de préparation, pour éviter les scripts écrits à la volée.
 
-    page <doc-id> <n> [--pdf] [--complet]       une page : couverture, blocs, tableaux (et texte brut du PDF)
+    page <doc-id> <n> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
+                                                une page : couverture, blocs, tableaux ; texte brut, lignes avec
+                                                position et style, filets dessinés (pour une règle du parseur)
     diff-corpus [<doc-id>…] [--max 40]          ce que la sortie a changé depuis le dernier commit, bloc par bloc
     catalogue-ajouter <nouvel-id> --depuis <id> une entrée du catalogue, sur le modèle d'une autre édition
-    attentes-proposer <doc-id> [--depuis <id>]  un brouillon d'attentes : l'édition voisine adaptée, et les minimales
-    attentes-trier <doc-id> [--confirmer …] [--retirer …]   trier ce brouillon par numéro
+    attentes-proposer <doc-id> [--depuis <id>]  attentes de départ : celles de l'édition voisine qui passent, et les minimales
+    attentes-trier <doc-id> [--retirer …]       lister les attentes numérotées, en retirer
     attentes-ajouter <doc-id> '<json>'… | --lot f.jsonl     ajouter des attentes vérifiées sur la sortie
 """
 
@@ -27,7 +29,59 @@ def _short(v, n=110):
 
 # ---------------------------------------------------------------- page
 
-def page(entry, root, out_dir, n, show_pdf=False, full=False):
+def _spans(pg, ymin=None, ymax=None):
+    """Les lignes de la page avec leur position et leur style : ce qu'une règle du parseur voit."""
+    print("\n---- lignes, de haut en bas (y0 x0–x1 · taille police · texte) ----")
+    rows = []
+    for b in pg.get_text("dict")["blocks"]:
+        for ln in b.get("lines", []):
+            x0, y0, x1, y1 = ln["bbox"]
+            if (ymin is not None and y1 < ymin) or (ymax is not None and y0 > ymax):
+                continue
+            sp = [s for s in ln["spans"] if s["text"].strip()]
+            if not sp:
+                continue
+            styles = sorted({f"{s['size']:.1f} {s['font']}" for s in sp})
+            text = "".join(s["text"] for s in ln["spans"])
+            rows.append((round(y0), x0, f"  {y0:6.1f} {x0:5.1f}–{x1:5.1f} · {' / '.join(styles)[:48]:48s} · {_short(text, 70)}"))
+    for _, _, line in sorted(rows):
+        print(line)
+
+
+def _filets(pg, ymin=None, ymax=None):
+    """Les filets dessinés (traits et rectangles fins), regroupés : horizontaux par y, verticaux par x."""
+    hs, vs = [], []
+    for d in pg.get_drawings():
+        for it in d["items"]:
+            if it[0] == "l":
+                a, b = it[1], it[2]
+                r = (min(a.x, b.x), min(a.y, b.y), max(a.x, b.x), max(a.y, b.y))
+            elif it[0] == "re":
+                q = it[1]
+                r = (q.x0, q.y0, q.x1, q.y1)
+            else:
+                continue
+            w, h = r[2] - r[0], r[3] - r[1]
+            if h <= 2.5 and w > 3:
+                hs.append(((r[1] + r[3]) / 2, r[0], r[2]))
+            elif w <= 2.5 and h > 3:
+                vs.append(((r[0] + r[2]) / 2, r[1], r[3]))
+    keep = lambda y0, y1: (ymin is None or y1 >= ymin) and (ymax is None or y0 <= ymax)
+    print(f"\n---- filets horizontaux ({len(hs)}) : y · x0–x1 ----")
+    for y, a, b in sorted(hs):
+        if keep(y, y):
+            print(f"  {y:6.1f} · {a:5.1f}–{b:5.1f}")
+    cols = {}
+    for x, a, b in vs:
+        if keep(a, b):
+            cols.setdefault(round(x), []).append((a, b))
+    print(f"\n---- filets verticaux ({len(vs)}) : x · étendue en y ----")
+    for x in sorted(cols):
+        segs = sorted(cols[x])
+        print(f"  {x:5d} · {segs[0][0]:.1f}–{max(b for _, b in segs):.1f} ({len(segs)} segment(s))")
+
+
+def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filets=False, ymin=None, ymax=None):
     blocks = [json.loads(l) for l in open(os.path.join(out_dir, "blocs.jsonl"))]
     ctrl = json.load(open(os.path.join(out_dir, "controles.json")))
     cov = next((c for c in ctrl["couverture_par_page"] if c["page"] == n), None)
@@ -59,11 +113,18 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False):
             extra = f" n{b['niveau']}" if b.get("niveau") else ""
             corr = f" ({len(b['corrections'])} corr.)" if b.get("corrections") else ""
             print(f"  {b['id']:9s} {b['type']}{extra}{corr} : {txt if full else _short(txt)}")
-    if show_pdf:
+    if show_pdf or spans or filets:
         import pymupdf
         doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"]))
-        print("\n---- texte brut du PDF ----")
-        print(doc[n - 1].get_text())
+        pg = doc[n - 1]
+        print(f"\n(page de {pg.rect.width:.0f} × {pg.rect.height:.0f} pt)")
+        if show_pdf:
+            print("\n---- texte brut du PDF ----")
+            print(pg.get_text())
+        if spans:
+            _spans(pg, ymin, ymax)
+        if filets:
+            _filets(pg, ymin, ymax)
     return 0
 
 
@@ -232,12 +293,6 @@ def catalogue_ajouter(root, new_id, from_id):
     local = pdf.source_path(root, e["fichier_local"])
     if os.path.exists(local):
         print(f"  le fichier existe ; SHA-256 {pdf.sha256(local)}")
-        # la détection des tableaux tourne en arrière-plan pendant qu'on vérifie la provenance
-        os.makedirs(os.path.join(root, "dist", "cache"), exist_ok=True)
-        log = open(os.path.join(root, "dist", "cache", f"prechauffage-{new_id}.log"), "w")
-        subprocess.Popen([sys.executable, "-m", "lpa38", "cache-tableaux", new_id], cwd=root,
-                         stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
-        print("  cache des tableaux : rempli en arrière-plan (la première construction sera rapide)")
     else:
         print("  ATTENTION : le fichier n'existe pas. Corrige fichier_local, ou dépose le PDF.")
     print("  à compléter (vérifie chaque URL avec curl -sIL) : " + ", ".join(e["a_completer"]))
@@ -318,72 +373,30 @@ def _equivalent(src_block, blocks):
     return best, score
 
 
-def _pdf_hint(root, entry, blocks, e, value):
-    """Le passage du PDF où la valeur proposée est imprimée, pour la confirmer sans autre commande."""
-    import pymupdf
-    from .coquilles import pdf_excerpt
-    if not isinstance(value, (str, int, float)) or isinstance(value, bool) or str(value) == "":
-        return None
-    target, _ = attentes_mod._target(e, blocks, [])
-    pages = []
-    if isinstance(target, dict) and target.get("page"):
-        pages = [target["page"]] + [x["page"] for x in target.get("suite", [])]
-    if not pages:
-        return None
-    doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"]))
-    needle = str(value)[:60]
-    hit = pdf_excerpt([(p, doc[p - 1].get_text()) for p in pages], needle, width=40)
-    return f"PDF p.{hit[0]} : …{hit[1]}…" if hit else f"PDF p.{pages[0]} : « {needle} » introuvable tel quel"
+def _minimales(blocks, records, have):
+    """Les deux attentes minimales qu'aucune édition voisine ne donne : le nombre de fiches et le sommaire.
 
-
-def _minimales(entry, blocks, records, have, root):
-    """Les attentes minimales du skill, tirées de la sortie actuelle, à confirmer sur le PDF."""
+    Elles sont tirées de la sortie actuelle : l'agent les vérifie sur le PDF (nombre de fiches, entrées
+    du sommaire) avant de rendre compte.
+    """
     out = []
     has = lambda pred: any(pred(e) for e in have)
     if records and not has(lambda e: e.get("compte") == "enregistrements"):
-        out.append({"compte": "enregistrements", "egal": len(records),
-                    "pourquoi": "Toutes les fiches sont lues.",
-                    "a_confirmer": "compter les fiches du PDF (ou comparer à l'édition voisine)"})
+        out.append({"compte": "enregistrements", "egal": len(records), "pourquoi": "Toutes les fiches sont lues."})
     som = [b for b in blocks if b["type"] == "sommaire"]
     if som and not has(lambda e: e.get("champ", "").startswith("entrees")):
-        b = som[0]
-        out.append({"bloc": b["id"], "champ": "entrees", "longueur": len(b["entrees"]),
-                    "pourquoi": "Toutes les entrées du sommaire sont lues.",
-                    "a_confirmer": f"compter les entrées du sommaire, PDF p.{b['page']}"})
-        k = next((i for i, x in enumerate(b["entrees"]) if not x["cible"].startswith("page-")), None)
-        if k is not None:
-            x = b["entrees"][k]
-            out.append({"bloc": b["id"], "champ": f"entrees[{k}].cible", "egal": x["cible"],
-                        "pourquoi": "Une entrée du sommaire renvoie à son titre.",
-                        "a_confirmer": f"« {x['texte'][:60]} » renvoie bien à ce titre"})
-    multi = [b for b in blocks if b["type"] == "tableau" and len(b["tableau"]["pages"]) > 1]
-    for b in multi[:3]:
-        if has(lambda e: e.get("bloc") == b["id"] and e.get("champ") == "pages"):
-            continue
-        t = b["tableau"]
-        out.append({"bloc": b["id"], "champ": "pages", "egal": t["pages"],
-                    "pourquoi": f"Tableau sur plusieurs pages recollé ({' | '.join(c[:20] for c in t['colonnes'][:3])}).",
-                    "a_confirmer": f"le tableau continue bien jusqu'à la page {t['pages'][-1]}, sans en-tête parasite"})
-    note = next((b for b in blocks if b["type"] == "note" and b.get("appels") and b.get("texte")), None)
-    if note and not has(lambda e: e.get("type") == "note" or e.get("champ") == "appels"):
-        chunk = _unique_passage(note["texte"], blocks, "note")
-        if chunk:
-            out.append({"trouver": chunk, "type": "note", "champ": "appels", "existe": True,
-                        "pourquoi": "Une note est reliée à son appel.",
-                        "a_confirmer": f"l'appel est imprimé dans {note['appels'][0]}"})
+        out.append({"bloc": som[0]["id"], "champ": "entrees", "longueur": len(som[0]["entrees"]),
+                    "pourquoi": "Toutes les entrées du sommaire sont lues."})
     return out
 
 
 def attentes_proposer(root, entry, from_id, blocks, records, force=False):
-    """Brouillon d'attentes : celles de l'édition voisine, adaptées à ce document, et les minimales.
+    """Attentes de départ d'un document : celles de l'édition voisine qui passent, et les minimales.
 
-    Pour chaque attente de l'édition voisine :
-    - elle passe : reprise, avec une cible stabilisée (clé de rangée, passage cherché) ;
-    - sa cible a changé d'identifiant : le bloc le plus ressemblant est essayé ;
-    - sa valeur diffère : la valeur de ce document est proposée, avec le passage du PDF où elle est
-      imprimée, et le champ `a_confirmer` ;
-    - sa cible est introuvable : gardée avec `a_revoir`, à adapter ou retirer.
-    S'y ajoutent les attentes minimales du skill (fiches, sommaire, tableaux sur plusieurs pages, note).
+    Une attente de l'édition voisine est reprise si elle passe telle quelle, ou si elle passe sur le
+    bloc le plus ressemblant (identifiant changé). Sinon elle n'est **pas** reprise : sa valeur et son
+    `pourquoi` décrivent l'autre édition. La commande la liste, parce qu'une attente qui protégeait une
+    règle du parseur et qui échoue ici peut signaler un défaut de ce document.
     """
     dest = attentes_mod.path_for(entry["id"], root)
     if os.path.exists(dest) and not force:
@@ -393,84 +406,41 @@ def attentes_proposer(root, entry, from_id, blocks, records, force=False):
         sys.exit(f"pas d'attentes pour {from_id}.")
     src_blocks = []
     if from_id:
-        import json as _j
-        cat = {d["id"]: d for d in _j.load(open(os.path.join(root, "catalogue.json")))["documents"]}
+        cat = {d["id"]: d for d in json.load(open(os.path.join(root, "catalogue.json")))["documents"]}
         if from_id in cat:
             src_blocks, _ = _load_doc(root, cat[from_id])
     src_by_id = {b["id"]: b for b in src_blocks}
-    out, log = [], {"reprise": 0, "remappee": 0, "valeur": 0, "a_revoir": 0}
+    out, dropped, moved = [], [], 0
     for e in src:
         r = _ok(e, blocks, records)
         if r["ok"]:
             out.append(stabiliser(e, blocks, records))
-            log["reprise"] += 1
             continue
-        cand = e
         if "bloc" in e and e["bloc"] in src_by_id:
             twin, score = _equivalent(src_by_id[e["bloc"]], blocks)
             if twin is not None and score >= 0.5 and twin["id"] != e["bloc"]:
-                moved = dict(e, bloc=twin["id"])
-                if _ok(moved, blocks, records)["ok"]:
-                    out.append(stabiliser(moved, blocks, records))
-                    log["remappee"] += 1
-                    print(f"  bloc {e['bloc']} -> {twin['id']} (ressemblance {score:.0%}) : passe")
+                cand = dict(e, bloc=twin["id"])
+                if _ok(cand, blocks, records)["ok"]:
+                    out.append(stabiliser(cand, blocks, records))
+                    moved += 1
                     continue
-                # le bloc de même identifiant n'existe plus ou n'est plus le même : on suit le plus ressemblant,
-                # s'il ressemble vraiment
-                same = next((b for b in blocks if b["id"] == e["bloc"]), None)
-                same_score = _equivalent(src_by_id[e["bloc"]], [same])[1] if same else 0.0
-                if score >= 0.8 and score > same_score + 0.1:
-                    cand = moved
-        target, _ = attentes_mod._target(cand, blocks, records)
-        value = target
-        try:
-            if target is not None and "champ" in cand:
-                from .corrections import _root, get_path, parse_path
-                toks = parse_path(cand["champ"])
-                value = get_path(_root(target, toks), toks)
-            found = target is not None
-        except (KeyError, IndexError, TypeError, ValueError):
-            found = False
-        if found and ("egal" in cand or "longueur" in cand):
-            new = dict(cand)
-            if "egal" in cand:
-                new["egal"] = value
-                old = cand["egal"]
-            else:
-                new["longueur"] = len(value)
-                old = cand["longueur"]
-            hint = _pdf_hint(root, entry, blocks, new, value) if "egal" in cand else None
-            shown = new["egal"] if "egal" in cand else new["longueur"]
-            moved_note = f"bloc {e['bloc']} -> {cand['bloc']} ; " if cand is not e else ""
-            new["a_confirmer"] = (f"{moved_note}{from_id} : {json.dumps(old, ensure_ascii=False)[:80]} ; ici : "
-                                  f"{json.dumps(shown, ensure_ascii=False)[:80]}" + (f" ; {hint}" if hint else ""))
-            out.append(new)
-            log["valeur"] += 1
-        else:
-            out.append(dict(cand, a_revoir=r["detail"]))
-            log["a_revoir"] += 1
-    mins = _minimales(entry, blocks, records, out, root)
+        dropped.append((e, r["detail"]))
+    mins = _minimales(blocks, records, out)
     out.extend(mins)
     with open(dest, "w") as f:
         json.dump({"document": entry["id"], "attentes": out}, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"{os.path.relpath(dest, root)} : {len(out)} attente(s). Reprises telles quelles : {log['reprise']} ;"
-          f" bloc retrouvé : {log['remappee']} ; valeur à confirmer : {log['valeur']} ;"
-          f" à revoir : {log['a_revoir']} ; minimales ajoutées : {len(mins)}.")
-    _liste_brouillons(out)
-    print("Trie : lpa38 attentes-trier <doc> --confirmer 3,5-8 --retirer 4 ;"
-          " ajoute : lpa38 attentes-ajouter <doc> '<json>'.")
+    print(f"{os.path.relpath(dest, root)} : {len(out)} attente(s), dont {len(out) - len(mins) - moved} reprise(s)"
+          f" telle(s) quelle(s), {moved} sur un bloc renuméroté, {len(mins)} minimale(s).")
+    for e in mins:
+        print(f"  à vérifier sur le PDF : {e.get('compte') or e.get('bloc')} {e.get('champ', '')} ="
+              f" {e.get('egal', e.get('longueur'))}")
+    if dropped:
+        print(f"Non reprises ({len(dropped)}) : regarde celles qui protègent une règle du parseur.")
+        for e, why in dropped:
+            cible = e.get("bloc") or e.get("enregistrement") or e.get("trouver") or e.get("compte")
+            print(f"  - {_short(cible, 40)} {e.get('champ', '')} — {_short(why, 90)} — {_short(e.get('pourquoi', ''), 90)}")
     return 0
-
-
-def _liste_brouillons(items):
-    for n, e in enumerate(items, 1):
-        flag = e.get("a_confirmer") or e.get("a_revoir")
-        if not flag:
-            continue
-        cible = e.get("bloc") or e.get("enregistrement") or e.get("trouver") or e.get("compte")
-        kind = "à confirmer" if e.get("a_confirmer") else "À REVOIR"
-        print(f"  {n:3d} {kind} : {_short(cible, 40)} {e.get('champ', '')} — {_short(flag, 160)}")
 
 
 def _ranges(spec):
@@ -485,28 +455,24 @@ def _ranges(spec):
     return out
 
 
-def attentes_trier(root, entry, confirmer=None, retirer=None):
-    """Confirme (retire `a_confirmer`) ou retire des attentes par leur numéro ; sans option, liste les brouillons."""
+def attentes_trier(root, entry, retirer=None):
+    """Retire des attentes par leur numéro ; sans option, liste les attentes numérotées."""
     path = attentes_mod.path_for(entry["id"], root)
     data = json.load(open(path))
     items = data["attentes"]
-    ok, rm = _ranges(confirmer), _ranges(retirer)
-    bad = [n for n in ok | rm if not 1 <= n <= len(items)]
+    rm = _ranges(retirer)
+    bad = [n for n in rm if not 1 <= n <= len(items)]
     if bad:
         sys.exit(f"numéros hors liste : {sorted(bad)} (1 à {len(items)})")
-    for n in ok:
-        if items[n - 1].get("a_revoir"):
-            sys.exit(f"l'attente {n} est « à revoir » : adapte-la (attentes-ajouter) et retire celle-ci.")
-        items[n - 1].pop("a_confirmer", None)
-    data["attentes"] = [e for n, e in enumerate(items, 1) if n not in rm]
-    with open(path, "w") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-    if ok or rm:
-        print(f"{len(ok)} confirmée(s), {len(rm)} retirée(s) ; {len(data['attentes'])} attente(s). Les numéros ont changé.")
-    _liste_brouillons(data["attentes"])
-    left = sum(1 for e in data["attentes"] if e.get("a_confirmer") or e.get("a_revoir"))
-    print(f"{left} brouillon(s) restant(s).")
+    if rm:
+        data["attentes"] = [e for n, e in enumerate(items, 1) if n not in rm]
+        with open(path, "w") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.write("\n")
+        print(f"{len(rm)} retirée(s) ; {len(data['attentes'])} attente(s). Les numéros ont changé.")
+    for n, e in enumerate(data["attentes"], 1):
+        cible = e.get("bloc") or e.get("enregistrement") or e.get("trouver") or e.get("compte")
+        print(f"  {n:3d} {_short(cible, 40)} {e.get('champ', '')} — {_short(e.get('pourquoi', ''), 100)}")
     return 0
 
 

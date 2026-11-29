@@ -31,7 +31,7 @@ Si tu bloques sur une question qui revient à l'humain (source, choix de format)
 - `continuite-serie` : un code qui ne devient un numéro de la série qu'avec un zéro de tête (une coquille, pour le finisseur), ou un numéro de longueur inhabituelle.
 - Dans `resume`, regarde aussi les tableaux **SANS EN-TÊTE**, les tableaux sur plusieurs pages, les entrées de sommaire sans cible, les notes et les exposants non reliés, et le plan.
 
-**Pour examiner une page**, n'écris pas de script : `lpa38 page <doc-id> <n> [--pdf] [--complet]` (couverture, blocs, tableaux, et le texte brut du PDF). Pour un bloc : `lpa38 voir <doc-id> <bloc> [champ]`. Pour l'image : `lpa38 revue-pages <doc-id> <n>`, puis lis le PNG.
+**Pour examiner une page**, n'écris pas de script : `lpa38 page <doc-id> <n> [--pdf] [--complet]` (couverture, blocs, tableaux, et le texte brut du PDF). Pour une règle du parseur, `--spans` donne chaque ligne avec sa position, sa taille et sa police, `--filets` les traits dessinés, et `--y 300-520` limite les deux à une bande de la page. Pour un bloc : `lpa38 voir <doc-id> <bloc> [champ]`. Pour l'image : `lpa38 revue-pages <doc-id> <n>`, puis lis le PNG.
 
 ## 2. Règles du parseur
 
@@ -64,14 +64,14 @@ La relecture trouve des défauts du parseur que les contrôles ne voient pas (un
    .venv/bin/python -m lpa38 revue-verdict <doc-id> lot-001-01 confirme "Tableau coupé entre les pages 10 et 11." --piste regle-parseur
    .venv/bin/python -m lpa38 revue-verdict <doc-id> lot-005-01 infirme "Le PDF imprime « A compter » sans accent."
    ```
-   Pistes : `regle-parseur`, `correction-a-la-main`, `coquille-source`, `orthographe-source`, `incoherence-source`, `a-trancher`. Une `faute-apparente` que le PDF imprime correctement vient de l'extraction. Une forme imprimée de la même façon à deux endroits, ou une citation juridique de forme inhabituelle, se confirme **sans piste de correction** (`docs/format.md`, section 12).
+   Pistes : `regle-parseur`, `correction-a-la-main`, `coquille-source`, `orthographe-source`, `incoherence-source`, `a-trancher`. Une `faute-apparente` que le PDF imprime correctement vient de l'extraction. Se confirment **sans piste de correction** (`docs/format.md`, section 12) : une forme imprimée de la même façon à deux endroits, une citation juridique de forme inhabituelle, un signe en trop que le PDF imprime (parenthèse orpheline, mot répété), une mise en forme du PDF (un passage en exposant).
 4. Un constat `regle-parseur` confirmé : retourne à l'étape 2.
 
-## 4. Rendre le relais
+## 4. Écrire le relais
 
-Ton dernier message est le relais du finisseur, en français, phrases courtes, sans rien d'autre :
+Écris le relais du finisseur dans `dist/revue/<doc-id>/relais.md`, en français, phrases courtes. Ton dernier message en donne seulement le résumé (règles ajoutées, constats confirmés, défauts restants), en cinq lignes au plus. Si on te renvoie un défaut plus tard, complète le relais par une section « Suite ». Le relais contient :
 
-- **Règles du parseur ajoutées** : pour chacune, la fonction, ce qu'elle fait, et l'attente à écrire (bloc ou passage, champ, valeur).
+- **Règles du parseur ajoutées** : pour chacune, la fonction, ce qu'elle fait, et l'attente à écrire (passage ou bloc, champ, valeur, et un `pourquoi` vrai pour ce document).
 - **Constats confirmés à traiter**, par piste : identifiant du constat, bloc, extrait, correction proposée.
 - **Écarts de la source** vus (`coherence-chiffrages`), avec les deux valeurs et leurs pages.
 - **Défauts connus non réglés**, et pourquoi.

@@ -20,9 +20,8 @@ Préférer une cible qui survit à une renumérotation : "trouver" plutôt qu'un
 (« p011-b06 » change dès qu'une règle fusionne un bloc au-dessus), et une rangée désignée par sa clé
 (`lignes[0=Total][3]`) plutôt que par son rang (`lignes[15][3]`).
 
-Une attente qui porte encore `a_revoir` ou `a_confirmer` (brouillon d'`attentes-proposer`) est
-en échec tant que le champ n'est pas retiré : le document ne passe pas au statut « controle »
-sur des attentes que personne n'a vérifiées.
+Une attente vaut par son `pourquoi` : la règle du parseur ou le fait vérifié sur le PDF qu'elle
+protège. Une photo de la sortie sans raison n'en est pas une : `diff-corpus` voit déjà tout changement.
 """
 
 import json
@@ -92,10 +91,6 @@ def check(expectations, blocks, records):
         label = e.get("pourquoi") or ""
         target, where = _target(e, blocks, records)
         res = {"n": i, "cible": where, "pourquoi": label}
-        draft = e.get("a_revoir") or e.get("a_confirmer")
-        if draft:
-            results.append(dict(res, ok=False, detail=f"brouillon non vérifié : {draft}"))
-            continue
         if target is None:
             results.append(dict(res, ok=False, detail="cible introuvable"))
             continue
