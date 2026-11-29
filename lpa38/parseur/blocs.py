@@ -1,0 +1,149 @@
+"""Blocs de texte d'une page : titres, paragraphes, listes, notes ; recollement dans la page."""
+
+import re
+
+from .texte import TERMINAL, join_rich, union
+from .titres import MAX_HEADING_CHARS, MAX_HEADING_LINES
+
+
+BULLETS = {"•", "▪", "◦", "", "", "■", "□", "➢", "►"}
+
+
+# Tiret de liste : un tiret suivi d'une espace en début de ligne (« – la mesure… »). Jamais « -0,6 ».
+DASH_ITEM = re.compile(r"^[–-]\s+\S")
+
+
+def is_dash_item(txt, cur):
+    """Vrai si la ligne `txt` ouvre un élément de liste à tiret.
+
+    Elle commence par un tiret et une espace, et ne continue pas une phrase : c'est la première ligne
+    du bloc, ou la ligne d'avant finit par « : », « ; » ou « . ». Sinon « … de 2018\\n– 2020 » serait
+    pris pour une puce.
+    """
+    if not DASH_ITEM.match(txt):
+        return False
+    if cur is None or not cur["_lines"]:
+        return True
+    return cur["_lines"][-1]["text"].rstrip().endswith((":", ";", "."))
+
+
+def text_block(kind, lines, **extra):
+    texte, marks = join_rich(lines, with_marks=kind != "titre")
+    b = {"type": kind, "texte": texte, "bbox": union([l["bbox"] for l in lines]), **extra}
+    if marks:
+        b["marques"] = marks
+    return b
+
+
+NOTE_START = re.compile(r"^\[?(\d{1,3})\]?\s")
+
+
+def block_items(lines, styles, page_height):
+    """Transforme les lignes d'un bloc PyMuPDF en titres, paragraphes, puces ou notes."""
+    if (len(lines) <= MAX_HEADING_LINES and all(styles.is_heading_line(l) for l in lines)):
+        b = text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
+        if len(b["texte"]) <= MAX_HEADING_CHARS:
+            return [b]
+    first = lines[0]
+    # Note de bas de page : petit corps, bas de page, commence par un numéro en exposant ou suivi d'une espace.
+    # La forme « [n] » est assez distinctive pour être acceptée partout sur la page.
+    bracketed = re.match(r"^\[\d{1,3}\]", first["text"].strip())
+    if first["size"] < styles.body - 0.5 and (bracketed or first["bbox"][1] > page_height * 0.6):
+        lead = next((s for s in first["spans"] if s["t"].strip()), None)
+        m = NOTE_START.match(first["text"].strip())
+        if lead and (lead["sup"] and lead["t"].strip().isdigit() or m):
+            numero = lead["t"].strip() if lead["sup"] and lead["t"].strip().isdigit() else m.group(1)
+            if not bracketed:
+                return [text_block("note", lines, numero=numero)]
+            # Notes « [1] … [2] … » d'un même bloc : chaque ligne qui commence par « [n] » ouvre une note.
+            groups = []
+            for ln in lines:
+                if not groups or re.match(r"^\[\d{1,3}\]", ln["text"].strip()):
+                    groups.append([ln])
+                else:
+                    groups[-1].append(ln)
+            return [text_block("note", g, numero=NOTE_START.match(g[0]["text"].strip()).group(1)) for g in groups]
+    items, cur, pending_bullet = [], None, None
+    for ln in lines:
+        txt = ln["text"].strip()
+        if txt in BULLETS:
+            pending_bullet = ln
+            continue
+        lead = txt[:1]
+        if pending_bullet is not None or (lead in BULLETS and len(txt) > 1) or is_dash_item(txt, cur):
+            if pending_bullet is None:
+                # retire la puce du premier span qui la porte
+                ln = dict(ln, spans=[dict(s) for s in ln["spans"]])
+                for s in ln["spans"]:
+                    if s["t"].strip():
+                        s["t"] = s["t"].replace(lead, "", 1)
+                        break
+            cur = {"type": "liste", "puce": pending_bullet["text"].strip() if pending_bullet else lead,
+                   "_lines": [ln], "_extra": [pending_bullet] if pending_bullet else []}
+            items.append(cur)
+            pending_bullet = None
+            continue
+        if cur is None:
+            cur = {"type": "paragraphe", "_lines": [], "_extra": []}
+            items.append(cur)
+        cur["_lines"].append(ln)
+    if pending_bullet is not None:
+        items.append({"type": "paragraphe", "_lines": [pending_bullet], "_extra": []})
+    out = []
+    for it in items:
+        b = text_block(it["type"], it["_lines"])
+        if it["_extra"]:
+            b["bbox"] = union([b["bbox"]] + [l["bbox"] for l in it["_extra"]])
+        if it["type"] == "liste":
+            b["puce"] = it["puce"]
+        out.append(b)
+    return out
+
+
+def continues(prev, cur):
+    """Vrai si le paragraphe `cur` est la suite de `prev` (coupé par la mise en page)."""
+    if prev["type"] not in ("paragraphe", "liste") or cur["type"] != "paragraphe":
+        return False
+    a, b = prev["texte"].rstrip(), cur["texte"].lstrip()
+    if not b:
+        return False
+    starts_low = b[:1].islower() or (b[:1] == "(" and b[1:2].islower())
+    if not starts_low:
+        return False
+    return not a.endswith(TERMINAL) or (a.endswith("»") and b[:1] == "(")
+
+
+def merge_into(prev, cur):
+    shift = len(prev["texte"]) + 1
+    prev["texte"] = prev["texte"] + " " + cur["texte"]
+    if cur.get("marques"):
+        prev.setdefault("marques", []).extend(
+            dict(m, debut=m["debut"] + shift, fin=m["fin"] + shift) for m in cur["marques"])
+
+
+def merge_within_page(body):
+    out = []
+    for b in body:
+        prev = out[-1] if out else None
+        if prev is not None and continues(prev, b) and abs(prev["bbox"][0] - b["bbox"][0]) < 6 \
+                and 0 <= b["bbox"][1] - prev["bbox"][3] < 12:
+            merge_into(prev, b)
+            prev["bbox"] = union([prev["bbox"], b["bbox"]])
+            continue
+        if prev is not None and continues_heading(prev, b):
+            prev["texte"] = prev["texte"].rstrip() + " " + b["texte"].lstrip()
+            prev["bbox"] = union([prev["bbox"], b["bbox"]])
+            continue
+        out.append(b)
+    return out
+
+
+def continues_heading(prev, cur):
+    """Vrai si le titre `cur` est la fin du titre `prev`, renvoyée à la ligne avec un retrait
+    (« P169 – … avec la » / « Nation ») : même niveau, juste en dessous, plus à droite."""
+    if prev["type"] != "titre" or cur["type"] != "titre" or prev.get("niveau") != cur.get("niveau"):
+        return False
+    if prev["texte"].rstrip().endswith(TERMINAL):
+        return False
+    gap = cur["bbox"][1] - prev["bbox"][3]
+    return -1 <= gap < 4 and cur["bbox"][0] > prev["bbox"][0] + 5 and cur["bbox"][0] < prev["bbox"][2]

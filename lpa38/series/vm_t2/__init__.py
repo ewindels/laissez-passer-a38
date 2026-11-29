@@ -11,7 +11,11 @@ Une fiche se lit par la position de ses lignes :
 import re
 import unicodedata
 
-from .pdf import join_lines, union, zone
+from ...parseur.geometrie import rows_by_y
+from ...parseur.texte import join_lines, union
+from ...parseur.titres import push_heading
+from ...parseur.zones import furniture, zone
+from .coherence import controles  # noqa: F401  (contrôles de la série)
 
 TITLE = re.compile(r"^(\d{6})\s*[–-]\s*(.*)$")
 # Titre « latéral » (PLF 2022) : le numéro seul à gauche, l'intitulé en colonne à sa droite.
@@ -199,15 +203,7 @@ def parse_mission(raw):
 
 def _rows(lines):
     """Regroupe les lignes en rangées visuelles, triées de haut en bas puis de gauche à droite."""
-    rows = []
-    for ln in sorted(lines, key=lambda l: (l["bbox"][1], l["bbox"][0])):
-        if rows and abs(ln["bbox"][1] - rows[-1][0]["bbox"][1]) <= ROW_TOL:
-            rows[-1].append(ln)
-        else:
-            rows.append([ln])
-    for r in rows:
-        r.sort(key=lambda l: l["bbox"][0])
-    return rows
+    return rows_by_y(lines, ROW_TOL)
 
 
 def _blocks_by_gap(lines, gap=1.5):
@@ -420,16 +416,6 @@ def _parse_card(title_rows, rows, level, rubriques, warnings):
     return blocks, rec
 
 
-def push_heading(stack, level, texte):
-    """Met à jour la pile des titres en cours (index 0 = niveau 1)."""
-    while len(stack) < 6:
-        stack.append(None)
-    lv = min(level, 6)
-    stack[lv - 1] = texte
-    for n in range(lv, 6):
-        stack[n] = None
-
-
 def parse_page(page, lines, styles, heading_stack, warnings):
     """Blocs et enregistrements d'une page de fiches."""
     h = page.rect.height
@@ -440,9 +426,7 @@ def parse_page(page, lines, styles, heading_stack, warnings):
     rows = _rows(body)
 
     items, records = [], []
-    if head:
-        items.append({"type": "entete-page", "bbox": union([l["bbox"] for l in head]),
-                      "texte": join_lines(l["text"] for l in sorted(head, key=lambda l: l["bbox"][0]))})
+    items.extend(furniture(head, "entete-page"))
 
     i = 0
     while i < len(rows):
@@ -487,7 +471,11 @@ def parse_page(page, lines, styles, heading_stack, warnings):
             items.append({"type": "paragraphe", "texte": join_lines(x["text"] for x in r),
                           "bbox": union([x["bbox"] for x in r])})
             i += 1
-    if foot:
-        items.append({"type": "pied-page", "bbox": union([l["bbox"] for l in foot]),
-                      "texte": join_lines(l["text"] for l in foot)})
+    items.extend(furniture(foot, "pied-page"))
     return items, records
+
+
+def site(d, meta, records):
+    """Pages du site de la série : le tableau des fiches et son CSV (`pages.py`)."""
+    from .pages import site as write  # import tardif : `pages` importe `lpa38.site`
+    write(d, meta, records)

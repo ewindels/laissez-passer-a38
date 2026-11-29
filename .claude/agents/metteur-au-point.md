@@ -43,7 +43,7 @@ La dernière commande liste les défauts d'extraction vus et pas encore réglés
 Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère quoi. Lis `docs/format.md`, section 12, pour le tri. La question : **ce cas reviendra-t-il dans un autre document ?**
 
 - **Règle du parseur** : une convention typographique ou une mise en page de série, qu'on peut décrire sans nommer le document.
-  1. Écris-la de façon générale dans `lpa38/pdf.py` (ou dans le parseur de la série). Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
+  1. Écris-la de façon générale dans `lpa38/parseur/` si elle ne parle que de position et de typographie, sinon dans le parseur de la série (`lpa38/series/`). Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
   2. Note l'attente qui la protégera, pour le relais.
   3. Reconstruis **tous** les documents (`lpa38 build`) : leurs attentes doivent rester vertes.
   4. Lis ce qui a changé ailleurs : `lpa38 diff-corpus`. Une règle qui change un autre document doit l'améliorer ; sinon, resserre-la.

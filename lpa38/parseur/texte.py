@@ -1,0 +1,93 @@
+"""Texte : normalisation, assemblage de lignes, marques de mise en forme (gras, italique, exposant)."""
+
+import re
+import unicodedata
+
+
+TERMINAL = tuple(".:;!?»)…")
+
+
+def norm(s):
+    """Texte normalisé pour comparer deux libellés (casse, accents, espaces, ponctuation)."""
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+def squash(s):
+    return " ".join((s or "").split())  # split() coupe aussi aux espaces insécables
+
+
+MARK_KEYS = (("b", "gras"), ("i", "italique"), ("sup", "exposant"))
+
+
+def _line_chars(ln):
+    chars = []
+    for s in ln["spans"]:
+        st = (s["b"], s["i"], s["sup"])
+        chars.extend((c, st) for c in s["t"])
+    while chars and chars[0][0].isspace():
+        chars.pop(0)
+    while chars and chars[-1][0].isspace():
+        chars.pop()
+    return chars
+
+
+def join_rich(lines, with_marks=True):
+    """Assemble des lignes en un texte, avec les marques de mise en forme (gras, italique, exposant)."""
+    out = []
+    for ln in lines:
+        ch = _line_chars(ln)
+        if not ch:
+            continue
+        if out:
+            if not (out[-1][0] == "-" and (len(out) < 2 or out[-2][0] != " ")):
+                same = out[-1][1] if out[-1][1] == ch[0][1] else (False, False, False)
+                out.append((" ", same))
+        out.extend(ch)
+    text = "".join(c for c, _ in out)
+    if not with_marks:
+        return text, []
+    marks = []
+    for idx, (_, name) in enumerate(MARK_KEYS):
+        start = None
+        for pos, (c, st) in enumerate(out + [("", (False, False, False))]):
+            if st[idx] and start is None:
+                start = pos
+            elif not st[idx] and start is not None:
+                a, b = start, pos
+                while a < b and text[a].isspace():
+                    a += 1
+                while b > a and text[b - 1].isspace():
+                    b -= 1
+                if b > a:
+                    marks.append({"type": name, "debut": a, "fin": b})
+                start = None
+    marks.sort(key=lambda m: (m["debut"], m["type"]))
+    return text, marks
+
+
+def join_lines(texts):
+    out = ""
+    for t in texts:
+        t = t.strip()
+        if not t:
+            continue
+        if not out:
+            out = t
+        elif out.endswith("-") and not out.endswith(" -"):
+            out += t
+        else:
+            out += " " + t
+    return out
+
+
+def union(bboxes):
+    return [round(min(b[0] for b in bboxes), 1), round(min(b[1] for b in bboxes), 1),
+            round(max(b[2] for b in bboxes), 1), round(max(b[3] for b in bboxes), 1)]
+
+
+def clean_cell(c):
+    """Une cellule sur une ligne. Comme `join_lines`, une coupure après un tiret collé au mot ne laisse pas
+    d'espace (« 2020-\n317 » donne « 2020-317 »)."""
+    c = re.sub(r"(?<=\S)-[ \t]*\n\s*", "-", c or "")
+    return re.sub(r"\s+", " ", c.replace("\n", " ")).strip()

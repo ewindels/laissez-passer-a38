@@ -1,6 +1,5 @@
 """Site HTML statique, généré depuis le corpus."""
 
-import csv
 import html
 import json
 import os
@@ -8,13 +7,12 @@ import shutil
 
 import pymupdf
 
-from . import pdf
+from . import depot, series
 from .markdown import apply_marks
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
 ASSETS = os.path.join(os.path.dirname(__file__), "assets")
 STATUTS = {"brut": "Brut", "controle": "Contrôlé", "relu": "Relu"}
-ETAT_LABEL = {"epsilon": "ε", "non-chiffre": "nc", "non-disponible": "nd", "sans-objet": "–"}
 
 
 def esc(s):
@@ -57,7 +55,7 @@ def _layout(title, body, depth, extra_head=""):
 
 def _table_html(t, pages, suite=None):
     from .markdown import numeric_columns, table_caption
-    from .pdf import is_group_row
+    from .parseur.tableaux import is_group_row
     head = t.get("colonnes") or []
     rows = t["lignes"]
     width = max([len(head)] + [len(r) for r in rows] or [0])
@@ -149,7 +147,7 @@ def _block_html(b, tables, in_card, rec_by_champs, doc_id):
     return f'<div {attrs}>{gutter}{inner}</div>'
 
 
-def _reader(meta, blocks, tables, records, page_sizes):
+def _reader(meta, blocks, tables, records, page_sizes, has_data=False):
     doc_id = meta["id"]
     rec_by_champs = {}
     for r in records:
@@ -186,7 +184,7 @@ def _reader(meta, blocks, tables, records, page_sizes):
                 else '<span class="missing" title="Lien officiel à compléter dans catalogue.json">PDF officiel : lien à compléter</span>')
     todo = (f'<p class="todo">À compléter : {esc(", ".join(meta["a_completer"]))}</p>' if meta.get("a_completer") else "")
     n_rec = len(records)
-    data_link = f'<a href="donnees.html">Données : {n_rec} fiches</a>' if n_rec else ""
+    data_link = f'<a href="donnees.html">Données : {n_rec} fiches</a>' if has_data else ""
 
     head = f"""
 <section class="doc-head">
@@ -260,71 +258,6 @@ def _reader(meta, blocks, tables, records, page_sizes):
     return _layout(meta["titre"], body_html, 2)
 
 
-def _fmt_amount(c):
-    if c["etat"] == "chiffre":
-        return f'{c["valeur"]:,}'.replace(",", " ")
-    return ETAT_LABEL.get(c["etat"], c.get("brut", ""))
-
-
-def _data_page(meta, records):
-    years = []
-    for r in records:
-        for c in r["chiffrages"]:
-            k = (c["annee"], c["nature"])
-            if k not in years:
-                years.append(k)
-    head = "".join(f'<th class="num" data-k="n">{"Réalisé" if n == "realisation" else "Prévu"} {y}</th>'
-                   for y, n in years)
-    rows = []
-    for r in records:
-        anchor = r["sources"]["titre"].split("#", 1)[1]
-        by = {(c["annee"], c["nature"]): c for c in r["chiffrages"]}
-        cells = []
-        for k in years:
-            c = by.get(k)
-            if not c:
-                cells.append('<td class="num"></td>')
-                continue
-            sort = c["valeur"] if c["etat"] == "chiffre" else -1
-            cells.append(f'<td class="num etat-{esc(c["etat"])}" data-s="{sort}">{esc(_fmt_amount(c))}</td>')
-        ben = r.get("beneficiaires", {})
-        rows.append(
-            f'<tr><td class="mono"><a href="index.html#{anchor}">{esc(r["numero"])}</a></td>'
-            f'<td>{esc(r["intitule"])}</td><td>{esc(r["rubriques"][0] if r["rubriques"] else "")}</td>'
-            + "".join(cells)
-            + f'<td>{esc(r.get("fiabilite") or "")}</td><td>{esc(ben.get("brut", ""))}</td></tr>')
-    body = f"""
-<main class="data">
-  <p class="kicker"><a href="index.html">← {esc(meta["titre"])}</a></p>
-  <h1>Dépenses fiscales : {len(records)} fiches, PLF {esc(meta.get("millesime"))}</h1>
-  <p class="intro">En millions d'euros. « ε » : moins de 0,5 M€ ; « nc » : non chiffré ; « – » : sans objet.
-  Chaque numéro renvoie à la fiche dans le document. <a href="depenses-fiscales.csv">Télécharger en CSV</a> ·
-  <a href="fichiers/enregistrements.jsonl">JSONL</a></p>
-  <input type="search" id="filter" placeholder="Filtrer : numéro, intitulé, impôt…" aria-label="Filtrer les fiches">
-  <div class="table-wrap"><table id="data">
-    <thead><tr><th data-k="t">Numéro</th><th data-k="t">Intitulé</th><th data-k="t">Impôt</th>{head}<th data-k="t">Fiabilité</th><th data-k="t">Bénéficiaires</th></tr></thead>
-    <tbody>{''.join(rows)}</tbody>
-  </table></div>
-</main>
-<script src="../../assets/donnees.js"></script>"""
-    return _layout("Données · " + meta["titre"], body, 2), years
-
-
-def _write_csv(path, records, years):
-    with open(path, "w", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(["numero", "intitule", "impot"]
-                   + [f"{n}_{y}" for y, n in years] + [f"etat_{n}_{y}" for y, n in years]
-                   + ["fiabilite", "beneficiaires", "methode_chiffrage", "creation", "source"])
-        for r in records:
-            by = {(c["annee"], c["nature"]): c for c in r["chiffrages"]}
-            w.writerow([r["numero"], r["intitule"], r["rubriques"][0] if r["rubriques"] else ""]
-                       + [by[k]["valeur"] if k in by else "" for k in years]
-                       + [by[k]["etat"] if k in by else "" for k in years]
-                       + [r.get("fiabilite") or "", (r.get("beneficiaires") or {}).get("brut", ""),
-                          r.get("methode_chiffrage") or "", r.get("creation") or "", r["sources"]["titre"]])
-
-
 def build_site(entries, root):
     dist = os.path.join(root, "dist", "site")
     os.makedirs(dist, exist_ok=True)
@@ -336,20 +269,19 @@ def build_site(entries, root):
         d = os.path.join(dist, "d", e["id"])
         shutil.rmtree(os.path.join(d, "pages"), ignore_errors=True)
         os.makedirs(os.path.join(d, "fichiers"), exist_ok=True)
-        src = pdf.source_path(root, e["fichier_local"])
+        src = depot.source_path(root, e["fichier_local"])
         shutil.copyfile(src, os.path.join(d, "source.pdf"))
         for name in ("texte.md", "blocs.jsonl", "document.json", "enregistrements.jsonl"):
             if os.path.exists(os.path.join(out, name)):
                 shutil.copyfile(os.path.join(out, name), os.path.join(d, "fichiers", name))
         doc = pymupdf.open(src)
         sizes = {p.number + 1: [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc}
+        serie = series.get(e.get("parseur"))
+        has_data = bool(records) and hasattr(serie, "site")
+        if has_data:
+            serie.site(d, meta, records)
         with open(os.path.join(d, "index.html"), "w") as f:
-            f.write(_reader(meta, blocks, tables, records, sizes))
-        if records:
-            page, years = _data_page(meta, records)
-            with open(os.path.join(d, "donnees.html"), "w") as f:
-                f.write(page)
-            _write_csv(os.path.join(d, "depenses-fiscales.csv"), records, years)
+            f.write(_reader(meta, blocks, tables, records, sizes, has_data))
         cards.append(
             f'<li><a href="d/{esc(e["id"])}/index.html"><strong>{esc(meta["titre"])}</strong></a>'
             f'<br><span>{esc(meta.get("sous_titre") or "")} · {meta["provenance"]["pages"]} pages · '

@@ -17,7 +17,7 @@ import json
 import os
 import re
 
-from . import pdf
+from . import depot
 
 TYPES = {
     "phrase-coupee": "un paragraphe s'arrête au milieu d'une phrase, ou une phrase est coupée en deux blocs",
@@ -230,7 +230,7 @@ def constats(entry, root, only_open=True):
     rows = [json.loads(l) for l in open(path)][1:]
     blocks, _ = load_output(entry)
     ids = {b["id"]: b for b in blocks}
-    doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"]))
+    doc = pymupdf.open(depot.source_path(root, entry["fichier_local"]))
     shown = 0
     for f in rows:
         if only_open and f.get("verdict"):
@@ -283,7 +283,7 @@ def render_pages(entry, root, pages):
     import pymupdf
     p = _paths(root, entry["id"])
     os.makedirs(p["pages"], exist_ok=True)
-    doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"]))
+    doc = pymupdf.open(depot.source_path(root, entry["fichier_local"]))
     out = []
     for n in sorted(pages):
         path = os.path.join(p["pages"], f"{n:03d}.png")

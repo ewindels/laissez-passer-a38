@@ -1,0 +1,181 @@
+"""Ce qu'un changement de page a coupé : paragraphes, tableaux, unités, légendes et notes de tableau."""
+
+import re
+
+from .blocs import continues, merge_into
+from .tableaux import is_continuation_row, is_unit, merge_header, set_groups, set_unit, starts_split_row
+from .texte import join_lines, squash
+
+
+def _first_body(items):
+    return next((i for i, b in enumerate(items) if b["type"] not in ("entete-page", "pied-page")), None)
+
+
+def _last_body(items):
+    return next((b for b in reversed(items) if b["type"] not in ("entete-page", "pied-page", "note")
+                 and not b.get("_drop")), None)
+
+
+def merge_tables_across_pages(prev_items, items):
+    """Recolle un tableau coupé par un changement de page, et rattache une unité restée en bas de page.
+
+    - Un paragraphe d'unité en fin de page précédente va au tableau qui ouvre la page suivante.
+    - Un tableau qui ouvre la page continue celui qui finit la page précédente s'il a le même
+      nombre de colonnes et pas d'en-tête, ou le même en-tête répété (mêmes libellés de colonnes,
+      même si leur découpe en rangées diffère). Une rangée qui suit l'en-tête répété et finit une
+      cellule de la page précédente (`is_continuation_row`) est rendue aux lignes.
+    - Une légende réimprimée au-dessus du tableau qui ouvre la page (`repeated_caption`) ne
+      l'empêche pas d'ouvrir la page : elle sort du corps et va dans `repetes`.
+    Le bloc rattaché est marqué `_drop` (page précédente) ou retiré (page courante).
+    """
+    i = _first_body(items)
+    if i is None:
+        return items
+    prev = _last_body(prev_items)
+    if prev is None:
+        return items
+    caption = None
+    if items[i]["type"] == "paragraphe" and i + 1 < len(items) and items[i + 1]["type"] == "tableau" \
+            and repeated_caption(prev_items, prev, items[i]):
+        caption, i = items[i], i + 1
+    cur = items[i]
+    if cur["type"] != "tableau":
+        return items
+    if prev["type"] == "paragraphe" and is_unit(prev["texte"]) and not cur["tableau"]["unite_brut"]:
+        set_unit(cur, prev)
+        prev["_drop"] = True
+        prev = _last_body(prev_items)
+        return items
+    if prev["type"] != "tableau":
+        return items
+    pt, ct = prev["tableau"], cur["tableau"]
+    width = lambda t: max([len(r) for r in t["en_tetes"] + t["lignes"]] or [0])
+    if width(pt) != width(ct):
+        return items
+    rows = list(ct["lignes"])
+    same_head = bool(ct["en_tetes"]) and ct["colonnes"] == pt["colonnes"]
+    if ct["en_tetes"] and not same_head:
+        # En-tête répété suivi de la fin d'une cellule de la page précédente, prise à tort pour une
+        # rangée d'en-tête : on garde l'en-tête répété, la suite retourne aux lignes.
+        for k in range(1, len(ct["en_tetes"])):
+            if merge_header(ct["en_tetes"][:k], width(ct)) == pt["colonnes"] \
+                    and is_continuation_row(ct["en_tetes"][k]):
+                rows = ct["en_tetes"][k:] + rows
+                ct["en_tetes"] = ct["en_tetes"][:k]
+                same_head = True
+                break
+    if ct["en_tetes"] and not same_head:
+        # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un.
+        if not is_continuation_row(ct["en_tetes"][0]):
+            return items
+        rows = ct["en_tetes"] + rows
+    # La première rangée peut être le haut de la rangée suivante, coupée en deux : une seule cellule,
+    # qui commence par une majuscule, et que la rangée suivante continue par une minuscule.
+    if len(rows) > 1 and is_continuation_row(rows[0]) and len(rows[0]) > 1 and starts_split_row(rows[0], rows[1]):
+        k = next(n for n, c in enumerate(rows[0]) if c)
+        rows[1] = list(rows[1])
+        rows[1][k] = join_lines([rows[0][k], rows[1][k]])
+        pt["rangees_recollees"] = pt.get("rangees_recollees", 0) + 1
+        rows = rows[1:]
+    # La première rangée peut finir une cellule de la dernière rangée de la page précédente.
+    elif rows and is_continuation_row(rows[0]) and pt["lignes"]:
+        last = pt["lignes"][-1]
+        for k, c in enumerate(rows[0]):
+            if c and k < len(last):
+                last[k] = join_lines([last[k], c])
+        pt["rangees_recollees"] = pt.get("rangees_recollees", 0) + 1
+        rows = rows[1:]
+    first_new_row = len(pt["lignes"])
+    pt["lignes"].extend(rows)
+    pt.setdefault("notes", []).extend(ct.get("notes", []))
+    if not pt["notes"]:
+        pt.pop("notes")
+    set_groups(pt)
+    # Ce qui est réimprimé en haut de page (en-tête, unité) sort du tableau, mais reste noté avec sa page.
+    rep = {}
+    if caption is not None:
+        rep["legende"] = caption["texte"]
+    if same_head:
+        rep["en_tetes"] = ct["en_tetes"]
+    if ct.get("unite_brut"):
+        rep["unite_brut"] = ct["unite_brut"]
+        if not pt.get("unite_brut"):
+            pt["unite_brut"], pt["unite"] = ct["unite_brut"], ct["unite"]
+    if rep:
+        pt.setdefault("repetes", []).append({"page": cur["page"], **rep})
+    prev.setdefault("suite", []).append({"page": cur["page"], "bbox": cur["bbox"], "ligne": first_new_row})
+    start = i - 1 if caption is not None else i
+    return items[:start] + items[i + 1:]
+
+
+def repeated_caption(prev_items, prev, para):
+    """Vrai si `para` réimprime la légende du tableau `prev` : le paragraphe qui précède `prev` sur sa page.
+
+    Exemple (PLF 2021 à 2024, bilan des mesures) : « Augmentation (+) ou diminution (-) des recettes
+    fiscales de l'État en conséquence de la mesure (en M€) » au-dessus du tableau, sur chaque page.
+    """
+    if prev["type"] != "tableau":
+        return False
+    k = next((n for n, b in enumerate(prev_items) if b is prev), None)
+    before = next((b for b in reversed(prev_items[:k] if k is not None else [])
+                   if b["type"] not in ("entete-page", "pied-page")), None)
+    return before is not None and before["type"] == "paragraphe" \
+        and squash(before["texte"]) == squash(para["texte"])
+
+
+def merge_across_pages(prev_items, items):
+    """Rattache au dernier paragraphe de la page précédente un paragraphe qui le continue.
+
+    Condition : le paragraphe précédent ne finit pas par une ponctuation finale et le
+    suivant commence par une minuscule. Renvoie les blocs restants de la nouvelle page.
+    """
+    prev = _last_body(prev_items)
+    first_i = _first_body(items)
+    if prev is None or first_i is None:
+        return items
+    cur = items[first_i]
+    if not continues(prev, cur):
+        return items
+    merge_into(prev, cur)
+    prev.setdefault("suite", []).append({"page": cur["page"], "bbox": cur["bbox"]})
+    return items[:first_i] + items[first_i + 1:]
+
+
+STAR_NOTE = re.compile(r"^(\*+)\s*\S")
+
+
+def _has_star_mark(t, stars):
+    """Vrai si le tableau porte l'appel « * » (exactement ce nombre d'étoiles) dans un titre, une colonne
+    ou une cellule : « SOLDE* », « 620* », « Chiffrage pour 2021* »."""
+    mark = re.compile(r"(?<!\*)" + re.escape(stars) + r"(?!\*)")
+    cells = [t.get("titre") or ""] + (t.get("colonnes") or []) + [c for r in t["en_tetes"] + t["lignes"] for c in r]
+    return any(mark.search(c or "") for c in cells)
+
+
+def attach_table_notes(blocks):
+    """Rend à son tableau une note « * … » imprimée juste sous lui, hors de sa grille.
+
+    Le paragraphe suit le tableau (ou une autre note du même tableau), sur la dernière page du tableau,
+    et le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** Un signe… »).
+    La note va dans `notes`, et le paragraphe sort du corps. Les identifiants des autres blocs ne
+    bougent pas.
+    """
+    out, table = [], None
+    for b in blocks:
+        if b["type"] in ("entete-page", "pied-page"):
+            out.append(b)
+            continue
+        if b["type"] == "tableau":
+            table = b
+            out.append(b)
+            continue
+        m = STAR_NOTE.match(b.get("texte") or "") if b["type"] == "paragraphe" else None
+        if table is not None and m:
+            t = table["tableau"]
+            last_page = (table.get("suite") or [{"page": table["page"]}])[-1]["page"]
+            if b["page"] == last_page and _has_star_mark(t, m.group(1)):
+                t.setdefault("notes", []).append(b["texte"])
+                continue
+        table = None
+        out.append(b)
+    return out

@@ -48,7 +48,7 @@ def _cell(c):
 
 def numeric_columns(t):
     """Colonnes dont la plupart des cellules remplies sont des valeurs : alignées à droite."""
-    from .pdf import is_group_row, is_value
+    from .parseur.tableaux import is_group_row, is_value
     rows = [r for r in t["lignes"] if not is_group_row(r)]
     width = max([len(t.get("colonnes") or [])] + [len(r) for r in rows] or [0])
     out = set()
@@ -70,7 +70,7 @@ def table_caption(t, pages, suite=None):
 
 
 def _table(t, pages, suite=None):
-    from .pdf import is_group_row
+    from .parseur.tableaux import is_group_row
     head = t.get("colonnes") or []
     rows = t["lignes"]
     width = max([len(head)] + [len(r) for r in rows]) if (head or rows) else 0

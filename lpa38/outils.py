@@ -18,7 +18,7 @@ import subprocess
 import sys
 
 from . import attentes as attentes_mod
-from . import pdf
+from . import depot
 
 
 def _short(v, n=110):
@@ -115,7 +115,7 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
             print(f"  {b['id']:9s} {b['type']}{extra}{corr} : {txt if full else _short(txt)}")
     if show_pdf or spans or filets:
         import pymupdf
-        doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"]))
+        doc = pymupdf.open(depot.source_path(root, entry["fichier_local"]))
         pg = doc[n - 1]
         print(f"\n(page de {pg.rect.width:.0f} × {pg.rect.height:.0f} pt)")
         if show_pdf:
@@ -290,9 +290,9 @@ def catalogue_ajouter(root, new_id, from_id):
         f.write(dump_catalogue(cat))
     print(f"{new_id} ajouté au catalogue, sur le modèle de {from_id}.")
     print(f"  fichier_local : {e['fichier_local']}")
-    local = pdf.source_path(root, e["fichier_local"])
+    local = depot.source_path(root, e["fichier_local"])
     if os.path.exists(local):
-        print(f"  le fichier existe ; SHA-256 {pdf.sha256(local)}")
+        print(f"  le fichier existe ; SHA-256 {depot.sha256(local)}")
     else:
         print("  ATTENTION : le fichier n'existe pas. Corrige fichier_local, ou dépose le PDF.")
     print("  à compléter (vérifie chaque URL avec curl -sIL) : " + ", ".join(e["a_completer"]))

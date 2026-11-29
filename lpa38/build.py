@@ -9,10 +9,9 @@ import shutil
 
 import pymupdf
 
-from . import __version__, attentes, controles, corrections, pdf, signalements, vm_t2
+from . import __version__, attentes, controles, corrections, depot, series, signalements
 from .markdown import render_markdown
-
-PARSERS = {"voies-et-moyens-t2@2021": vm_t2}
+from .parseur import liens, page as generic, recollement, source, titres, zones
 
 
 def _chars(text):
@@ -58,17 +57,17 @@ def assign_ids(items, pno):
 
 def build(entry, root, voisins=None):
     """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de série)."""
-    src = pdf.source_path(root, entry["fichier_local"])
+    src = depot.source_path(root, entry["fichier_local"])
     doc = pymupdf.open(src)
-    parser = PARSERS.get(entry.get("parseur"))
+    parser = series.get(entry.get("parseur"))
     heights = [p.rect.height for p in doc]
-    all_lines = [pdf.page_lines(p) for p in doc]
-    pdf.mark_running_header(all_lines, heights)
+    all_lines = [source.page_lines(p) for p in doc]
+    zones.mark_running_header(all_lines, heights)
     card_pages = {i for i, ls in enumerate(all_lines) if parser and parser.is_card_page(ls)}
-    table_rects = {i: [pymupdf.Rect(t.bbox) for t in pdf.page_tables(doc[i])]
+    table_rects = {i: [pymupdf.Rect(t.bbox) for t in source.page_tables(doc[i])]
                    for i in range(len(doc)) if i not in card_pages}
-    styles = pdf.heading_styles(all_lines, heights, exclude_pages=card_pages, table_rects=table_rects)
-    offset = pdf.page_offset(all_lines, heights)
+    styles = titres.heading_styles(all_lines, heights, exclude_pages=card_pages, table_rects=table_rects)
+    offset = zones.page_offset(all_lines, heights)
 
     blocks, records, warnings = [], [], []
     stack = [None] * 6
@@ -79,16 +78,16 @@ def build(entry, root, voisins=None):
         if i in card_pages:
             items, recs = parser.parse_page(page, all_lines[i], styles, stack, warnings)
         else:
-            items, recs = pdf.generic_page(page, all_lines[i], styles), []
+            items, recs = generic.generic_page(page, all_lines[i], styles), []
             for it in items:
                 if it["type"] == "titre":
-                    vm_t2.push_heading(stack, it["niveau"], it["texte"])
+                    titres.push_heading(stack, it["niveau"], it["texte"])
         for it in items:
             it["page"] = pno
         orig = _chars(page.get_text())
         got = _chars(" ".join(block_text(b) for b in items))
-        items = pdf.merge_tables_across_pages(prev_items, items)
-        items = pdf.merge_across_pages(prev_items, items)
+        items = recollement.merge_tables_across_pages(prev_items, items)
+        items = recollement.merge_across_pages(prev_items, items)
         assign_ids(items, pno)
         # Si tout le contenu de la page a rejoint un bloc d'une page précédente, ce bloc reste le précédent.
         if any(b["type"] not in ("entete-page", "pied-page") for b in items):
@@ -113,8 +112,8 @@ def build(entry, root, voisins=None):
         coverage.append(cov)
 
     blocks = [b for b in blocks if not b.get("_drop")]
-    blocks = pdf.attach_table_notes(blocks)
-    pdf.resolve_links(blocks, offset)
+    blocks = recollement.attach_table_notes(blocks)
+    liens.resolve_links(blocks, offset)
     for b in blocks:
         if b["type"] == "tableau":
             b["tableau"]["pages"] = [b["page"]] + [x["page"] for x in b.get("suite", [])]
@@ -167,8 +166,10 @@ def build(entry, root, voisins=None):
     checks.append(tot_check)
     serie_check, serie = controles.continuite_serie(entry, records, blocks, voisins or {})
     checks.append(serie_check)
-    coh_check, coh_ecarts = controles.coherence_chiffrages(records, blocks, attentes.load_known(entry["id"], root))
-    checks.append(coh_check)
+    serie_details = {}
+    for check, key, details in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
+        checks.append(check)
+        serie_details[key] = details
     att = attentes.load(entry["id"], root)
     att_res = attentes.check(att, blocks, records)
     failed = [r for r in att_res if not r["ok"]]
@@ -193,7 +194,7 @@ def build(entry, root, voisins=None):
             "page_publication": entry.get("page_publication"),
             "url_pdf": entry.get("url_pdf"),
             "recupere_le": entry.get("recupere_le"),
-            "sha256": pdf.sha256(src),
+            "sha256": depot.sha256(src),
             "octets": os.path.getsize(src),
             "pages": doc.page_count,
             "producteur_pdf": doc.metadata.get("producer") or None,
@@ -255,9 +256,9 @@ def build(entry, root, voisins=None):
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
                    "corrections": corr_res, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,
-                   "chiffrages": coh_ecarts, "signalements": sig_res},
+                   **serie_details, "signalements": sig_res},
                   f, ensure_ascii=False, indent=1)
-    pdf.flush_table_cache()
+    source.flush_table_cache()
     return out, meta, blocks, records, warnings + [
         f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in stale] + [
         f"attente {r['n']} ({r['cible']}) : {r['detail']}" for r in failed] + [

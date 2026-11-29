@@ -1,0 +1,148 @@
+"""Le modèle de tableau : en-têtes, valeurs, groupes, notes, unité. Indépendant de la façon dont le tableau a été repéré."""
+
+import re
+
+from .texte import join_lines
+
+
+UNIT = re.compile(r"^\(\s*en\s+[^()]{1,50}\)$", re.I)
+
+
+VALUE = re.compile(r"^[-+–]?\s*(\d{1,3}(?:[ \u202f\xa0]\d{3})+|\d+)(?:[,.]\d+)?\s*(%|M€|Md€|€)?$")
+
+
+NON_VALUES = {"nc", "nd", "ε", "-nc", "n.c.", "n.d.", "-", "–", "—"}
+
+
+MAX_HEADER_ROWS = 5
+
+
+def is_unit(text):
+    return bool(UNIT.match((text or "").strip()))
+
+
+def unit_label(raw):
+    """« (en millions d’euros) » -> « millions d’euros »."""
+    return re.sub(r"^\(\s*en\s+|\)$", "", raw.strip(), flags=re.I).strip()
+
+
+def is_value(cell):
+    c = (cell or "").strip()
+    if not c:
+        return False
+    if c.lower() in NON_VALUES:
+        return True
+    # Une année seule est un libellé ; cinq chiffres ou plus sans espace, un code (numéro de mesure) :
+    # en français, un montant de 10 000 ou plus s'écrit avec des espaces.
+    return bool(VALUE.match(c)) and not re.fullmatch(r"(19|20)\d{2}|\d{5,}", c)
+
+
+def is_group_row(r):
+    """Rangée de regroupement : seule la première cellule est remplie (« Suppressions votées », « 1996 »)."""
+    return len(r) > 1 and bool(r[0]) and not any(r[1:])
+
+
+def is_continuation_row(r):
+    """Fin d'une cellule commencée à la page précédente : une seule cellule remplie, pas la première.
+
+    Dans un tableau d'une seule colonne, c'est une cellule qui commence par une minuscule.
+    """
+    if len(r) == 1:
+        return bool(r[0]) and r[0][0].islower()
+    filled = [c for c in r if c]
+    return len(r) > 1 and not r[0] and len(filled) == 1
+
+
+def is_code(cell):
+    """Un code seul (numéro de mesure, cinq chiffres ou plus) : une donnée, jamais un libellé d'en-tête."""
+    return bool(re.fullmatch(r"\d{5,}", (cell or "").strip()))
+
+
+def header_row_count(rows):
+    """Nombre de rangées d'en-tête : les premières rangées sans valeur ni code, jusqu'à une rangée de
+    regroupement."""
+    n = 0
+    for r in rows[:MAX_HEADER_ROWS]:
+        if any(is_value(c) or is_code(c) for c in r):
+            break
+        if n and is_group_row(r):
+            break
+        n += 1
+    if not any(is_value(c) for r in rows for c in r):  # tableau sans valeurs : seule la première rangée est un en-tête
+        n = min(1, len(rows))
+    return n
+
+
+def merge_header(rows, width):
+    """Fusionne des rangées d'en-tête colonne par colonne : un libellé par colonne."""
+    return [join_lines(r[i] for r in rows if i < len(r)) for i in range(width)]
+
+
+def make_table(rows, header_rows=None):
+    """`header_rows` impose le nombre de rangées d'en-tête quand la mise en page le dit (bandeau de fond)."""
+    rows = [r for r in rows if any(r)]
+    unit = None
+    if rows and sum(1 for c in rows[0] if c) == 1 and is_unit(next(c for c in rows[0] if c)):
+        unit = next(c for c in rows[0] if c)
+        rows = rows[1:]
+    width = max((len(r) for r in rows), default=0)
+    n = header_row_count(rows) if header_rows is None else min(header_rows, len(rows))
+    head, body = rows[:n], rows[n:]
+    t = {"titre": None, "unite": unit_label(unit) if unit else None, "unite_brut": unit,
+         "colonnes": merge_header(head, width) if head else [], "en_tetes": head, "lignes": body}
+    set_groups(t)
+    return t
+
+
+TABLE_NOTE = re.compile(r"^(\*|\(\d+\)|\d+\s|Source|Note|Lecture|Champ)", re.I)
+
+
+def set_groups(t):
+    """Sépare les notes du tableau, puis liste les rangées de regroupement.
+
+    Une rangée à une seule cellule qui commence par « * », « Source », « Note »… est une note du
+    tableau, pas un groupe : elle sort des lignes et va dans `notes`.
+    Une rangée de regroupement s'applique aux lignes qui la suivent, jusqu'à la suivante.
+    """
+    keep = []
+    for r in t["lignes"]:
+        if is_group_row(r) and TABLE_NOTE.match(r[0]):
+            t.setdefault("notes", []).append(r[0])
+        else:
+            keep.append(r)
+    t["lignes"] = keep
+    groups = [{"ligne": i, "libelle": r[0]} for i, r in enumerate(t["lignes"]) if is_group_row(r)]
+    if groups:
+        t["groupes"] = groups
+    else:
+        t.pop("groupes", None)
+
+
+def attach_units(body):
+    """Rattache un paragraphe « (en millions d’euros) » au tableau qu'il précède sur la page."""
+    out = []
+    for i, b in enumerate(body):
+        if b["type"] == "paragraphe" and is_unit(b["texte"]):
+            nxt = next((x for x in body[i + 1:] if x["type"] != "note"), None)
+            if nxt and nxt["type"] == "tableau" and 0 <= nxt["bbox"][1] - b["bbox"][3] < 30 \
+                    and not nxt["tableau"]["unite_brut"]:
+                set_unit(nxt, b)
+                continue
+        out.append(b)
+    return out
+
+
+def set_unit(table_block, unit_block):
+    t = table_block["tableau"]
+    t["unite_brut"] = unit_block["texte"]
+    t["unite"] = unit_label(unit_block["texte"])
+    table_block["unite_bbox"] = {"page": unit_block.get("page"), "bbox": unit_block["bbox"]}
+
+
+def starts_split_row(top, nxt):
+    """Vrai si `top` (une seule cellule remplie) est le début de la rangée `nxt` : la cellule de `top`
+    commence par une majuscule et celle de `nxt`, dans la même colonne, par une minuscule."""
+    k = next((n for n, c in enumerate(top) if c), None)
+    if k is None or k >= len(nxt) or not nxt[k]:
+        return False
+    return top[k][:1].isupper() and nxt[k][:1].islower() and sum(1 for c in nxt if c) > 1

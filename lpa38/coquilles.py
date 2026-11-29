@@ -142,13 +142,13 @@ def pdf_excerpt(pages_text, needle, width=60):
 
 def main(entry, root, blocks, records, voisins, write):
     import pymupdf
-    from . import pdf
+    from . import depot
     props = find(blocks, records, voisins)
     existing = corrections.load(entry["id"], root)
     props = [p for p in props if not _already(existing, p)]
     by_type = collections.Counter(p["type"] for p in props)
     print(f"{entry['id']} : {len(props)} coquille(s) proposée(s) {dict(by_type)}")
-    doc = pymupdf.open(pdf.source_path(root, entry["fichier_local"])) if props else None
+    doc = pymupdf.open(depot.source_path(root, entry["fichier_local"])) if props else None
     by_id = {b["id"]: b for b in blocks}
     cache = {}
     for p in props:

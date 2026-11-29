@@ -1,0 +1,63 @@
+"""Pages de sommaire : entrées, numéros de page, niveaux."""
+
+import re
+
+from .blocs import text_block
+from .geometrie import rows_by_y
+from .texte import join_lines, union
+
+
+# Entrée de sommaire en une ligne : libellé, points de conduite, numéro de page.
+LEADER_ENTRY = re.compile(r"^\s*(\S.*?)\s*\.{4,}\s*(\d{1,4})\s*$")
+
+
+def page_number_rows(lines, width):
+    """Rangées d'une page de sommaire : (lignes du libellé, numéro de page, ligne du numéro)."""
+    out = []
+    for r in rows_by_y(lines):
+        last = r[-1]
+        lead = LEADER_ENTRY.match(last["text"])
+        if len(r) >= 2 and re.fullmatch(r"\d{1,4}", last["text"].strip()) and last["bbox"][0] > width * 0.75:
+            out.append((r[:-1], int(last["text"].strip()), last))
+        elif lead and last["bbox"][2] > width * 0.75:
+            # Libellé, points de conduite et numéro dans une seule ligne : « Introduction.....6 ».
+            out.append((r[:-1] + [dict(last, text=lead.group(1))], int(lead.group(2)), last))
+        else:
+            out.append((r, None, None))
+    return out
+
+
+def is_toc_page(lines, width, n_pages):
+    """Sommaire : au moins six libellés suivis d'un numéro de page, croissants et dans le document."""
+    nums = [n for _, n, _ in page_number_rows(lines, width) if n is not None]
+    return len(nums) >= 6 and nums == sorted(nums) and max(nums) <= n_pages + 20
+
+
+def toc_items(lines, width, styles):
+    """Un titre « Sommaire » éventuel, puis un bloc `sommaire` avec ses entrées."""
+    rows = page_number_rows(lines, width)
+    items, entries, pending = [], [], []
+    for label, num, numline in rows:
+        if num is None:
+            if not entries and len(label) == 1 and styles.level(label[0]):
+                items.append(text_block("titre", label, niveau=styles.level(label[0])))
+            else:
+                pending.extend(label)
+            continue
+        lab = pending + label
+        pending = []
+        entries.append({"texte": join_lines(l["text"] for l in lab), "page": num,
+                        "_x": min(l["bbox"][0] for l in lab), "_bold": any(l["bold"] for l in lab),
+                        "_size": max(l["size"] for l in lab),
+                        "_lines": lab + [numline]})
+    # Niveau : le retrait, puis, à retrait égal, le corps (une partie en 10 pt, ses entrées en 9 pt).
+    keys = sorted({(round(e["_x"] / 4), -e["_size"]) for e in entries})
+    for e in entries:
+        e["niveau"] = keys.index((round(e["_x"] / 4), -e["_size"])) + 1
+    all_lines = [l for e in entries for l in e["_lines"]] + pending
+    if entries:
+        items.append({"type": "sommaire", "bbox": union([l["bbox"] for l in all_lines]),
+                      "entrees": [{"texte": e["texte"], "page": e["page"], "niveau": e["niveau"]} for e in entries]})
+    if pending:
+        items.append(text_block("paragraphe", pending))
+    return items
