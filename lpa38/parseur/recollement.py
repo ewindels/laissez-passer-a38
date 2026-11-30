@@ -164,7 +164,8 @@ def _has_star_mark(t, stars):
 def attach_table_notes(blocks):
     """Rend à son tableau une note « * … » imprimée juste sous lui, hors de sa grille.
 
-    Le paragraphe suit le tableau (ou une autre note du même tableau), sur la dernière page du tableau,
+    Le paragraphe suit le tableau (ou une autre note du même tableau, ou un renvoi en bas d'une page
+    que le tableau traverse, quand il continue page suivante), sur la dernière page du tableau,
     et le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** Un signe… »).
     La note va dans `notes`, et le paragraphe sort du corps. Les identifiants des autres blocs ne
     bougent pas.
@@ -172,6 +173,11 @@ def attach_table_notes(blocks):
     out, table = [], None
     for b in blocks:
         if b["type"] in ("entete-page", "pied-page"):
+            out.append(b)
+            continue
+        if b["type"] == "note" and table is not None and b["page"] < table["page"] + len(table.get("suite") or []):
+            # renvoi en bas d'une page que le tableau traverse : il ne sépare pas le tableau de sa note
+            compte("renvoi-entre-tableau-et-note")
             out.append(b)
             continue
         if b["type"] == "tableau":

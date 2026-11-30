@@ -35,6 +35,12 @@
       },
       "egal": 0,
       "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
+    },
+    {
+      "bloc": "p013-t1",
+      "champ": "lignes[0=Santé][1]",
+      "egal": "2 892",
+      "pourquoi": "Règle separation-recalee-sur-filet : PyMuPDF place la séparation à 332,5, le filet est à 330 ; recalée sur le filet, la colonne Coût ne se colle plus au nom de la mission (« Santé 2 892 »)."
     }
   ],
   "ecarts_reconnus": [

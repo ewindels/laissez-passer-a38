@@ -59,10 +59,13 @@
 | Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row`, `_thin_segments` | `parseur/grilles.py` |
 | En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `parseur/tableaux.py` |
 | Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `parseur/tableaux.py` |
-| Note « * … » imprimée sous le tableau, hors de sa grille, restée en paragraphe | `attach_table_notes`, `STAR_NOTE` (appelé dans `build.py`) | `parseur/recollement.py` |
+| Note « * … » imprimée sous le tableau, hors de sa grille, restée en paragraphe ; un renvoi en bas d'une page que le tableau traverse ne l'en sépare pas (`renvoi-entre-tableau-et-note`) | `attach_table_notes`, `STAR_NOTE` (appelé dans `build.py`) | `parseur/recollement.py` |
 | Fin d'un titre (« scales par impôt »), ou titre imprimé plus grand que le tableau, pris pour l'en-tête « externe » d'un tableau | `external_header_is_title`, `table_item` | `parseur/grilles.py` |
 | Rangée de groupe pleine largeur rangée dans une colonne du milieu, ou restée dans l'en-tête | `spanning_group_rows` | `parseur/grilles.py` |
 | Deux tableaux superposés, de mêmes colonnes, lus comme un seul (filets verticaux interrompus) | `split_at_rule_break` | `parseur/grilles.py` |
+| Plusieurs rangées imprimées dans une seule rangée de la grille, sans filet entre elles (« Impôt sur le revenu / dont crédit d'impôt / dont réduction d'impôt », montants empilés ; « Fiabilité / Très bonne / Bonne… ») : une rangée par hauteur de ligne (règle `rangees-empilees-separees`) | `stacked_rows`, `split_stacked`, `band_rows` | `parseur/grilles.py` |
+| Libellé d'en-tête imprimé dans le cadre mais dans aucune cellule PyMuPDF (« Mission ») : perdu, et le tableau ne se recolle plus à sa suite (règle `entete-hors-cellule-remis`) | `fill_header_cells` | `parseur/grilles.py` |
+| Séparation de colonnes placée par PyMuPDF à 2-3 points du filet vertical : la colonne passe pour n'avoir aucun filet, ses montants se collent au libellé (« Santé 1 696 ») (règle `separation-recalee-sur-filet`) | `snap_separators` (dans `grid_rows`) | `parseur/grilles.py` |
 | Unité « (en millions d'euros) » perdue | `attach_units`, `set_unit`, `merge_tables_across_pages` | `parseur/recollement.py`, `parseur/tableaux.py` |
 | Tableau sur plusieurs pages non recollé, ou recollé à tort | `merge_tables_across_pages`, `is_continuation_row` | `parseur/recollement.py`, `parseur/tableaux.py` |
 | Tableau non recollé parce que sa légende est réimprimée au-dessus, sur chaque page | `repeated_caption`, `merge_tables_across_pages` | `parseur/recollement.py` |
@@ -107,10 +110,14 @@
 
 | Besoin | Où |
 | --- | --- |
-| Commande `series` (recalcul, `--anomalies`, `--type`) | `__main__.py` (`cmd_series`) |
+| Commande `series` (recalcul de toutes les séries, `--anomalies`, `--serie`, `--type`) | `__main__.py` (`cmd_series`) |
 | Série `depenses-fiscales` : lecture des éditions (`charger`), identité et ruptures (`rupture_regle`, `diverge`), clés, points, natures avant 2020 (`NATURES`, `regime`), écriture (`ecrire`) | `series/depenses_fiscales.py` |
 | Anomalies : `aberrants` (isolé ou `revision-forte`), trous, `renumerotations_candidates` ; écarts reconnus par le référentiel (`reconnaitre`) | `series/depenses_fiscales.py` |
 | Renumérotations, ruptures, continuités, fusions, scissions, écarts reconnus (écrits à la main, avec leur source) | `referentiels/entites/correspondances-depenses-fiscales.json` |
+| Tableaux agrégés : reconnaître une famille par ses colonnes (`famille`), lire ses rangées sans les colonnes vides (`rangees`), les tableaux d'une édition avant la première fiche (`tableaux`), clé d'un libellé (`slug`) | `series/agregats.py` |
+| Séries `depenses-fiscales-par-impot`, `-par-mission`, `-par-fiabilite`, `-plus-couteuses` : lecture d'un tableau en points (`lire`), renommages (`Renommages`), construction (`construire`), écriture (`ecrire`) | `series/indicateurs.py` |
+| Contrôles entre séries : `somme-impot` (rattachement d'une fiche à une ligne d'impôt : `rattacher`), `total-impot-mission`, `ecart-fiche`, `renommage-candidat` (`_candidats`) ; reconnaissance (`reconnaitre`) | `series/indicateurs.py` (`_controles`) |
+| Renommages, fusions, correspondances de rubriques, numéros imprimés faux, écarts reconnus des indicateurs | `referentiels/entites/indicateurs-depenses-fiscales.json` |
 
 Une série se recalcule après toute reconstruction : `python -m lpa38 build`, puis `python -m lpa38 series`, puis `git diff series/`.
 

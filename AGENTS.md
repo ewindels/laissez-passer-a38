@@ -15,8 +15,9 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | `docs/parseur.md` | La carte du parseur : quelle fonction gère quoi. À lire avant de modifier `lpa38/`. |
 | `catalogue.json` | Les documents du corpus et leur provenance. |
 | `attentes/<doc-id>.json` | Ce que la sortie de chaque document doit contenir. |
-| `series/<serie>/` | Les données suivies d'une édition à l'autre (coût de chaque dépense fiscale), recalculées par `lpa38 series`. Voir `docs/format.md`, section 9. |
+| `series/<serie>/` | Les données suivies d'une édition à l'autre (coût de chaque dépense fiscale ; coût par impôt, par mission, par fiabilité ; mesures les plus coûteuses), recalculées par `lpa38 series`. Voir `docs/format.md`, section 9. |
 | `referentiels/entites/correspondances-depenses-fiscales.json` | Renumérotations, ruptures, fusions des dépenses fiscales, écrites à la main avec leur source. |
+| `referentiels/entites/indicateurs-depenses-fiscales.json` | Renommages d'impôts et de missions, correspondances de rubriques, écarts reconnus des indicateurs agrégés (`series/depenses-fiscales-par-*`), écrits à la main avec leur source. |
 | `signalements/<doc-id>.jsonl` | Ce qu'on a vu et qu'aucun autre fichier ne garde : défaut non réglé, incohérence hors contrôle, particularité de la source, limite du format. `lpa38 signalements` les regroupe pour tout le corpus. |
 
 > **Démarrage économe :** pour traiter un document ou une collection, lis d'abord **uniquement** `.claude/skills/nouveau-document/SKILL.md`. Il dit quand lire quoi.

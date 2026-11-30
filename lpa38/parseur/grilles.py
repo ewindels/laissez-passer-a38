@@ -4,11 +4,11 @@ import collections
 
 import pymupdf
 
-from .geometrie import column_separators, mid_y, on_x, vertical_at
+from .geometrie import VERTICAL_TOL, column_separators, mid_y, on_x, vertical_at
 from .profil import actif
 from .regles import compte
 from .source import horizontal_rules, page_tables, thin_segments
-from .tableaux import TABLE_NOTE, make_table
+from .tableaux import TABLE_NOTE, is_value, make_table
 from .texte import clean_cell, join_lines
 
 
@@ -69,8 +69,69 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0):
     for a, b in zip(edges, edges[1:]):
         lines = band_lines(body_lines, a, b, cols[0], cols[-1]) if b - a >= min_height else []
         if lines:
-            rows.append(_band_row(page, lines, cols, present(a, b)))
+            split = stacked_rows(lines, cols, present(a, b))
+            if split:
+                compte("rangees-empilees-separees")
+                rows += split
+            else:
+                rows.append(_band_row(page, lines, cols, present(a, b)))
     return rows
+
+
+def stacked_rows(lines, cols, present=None):
+    """Plusieurs rangées imprimées dans une seule rangée de la grille, sans filet entre elles : une
+    ligne d'impôt et ses lignes « dont » (« Impôt sur le revenu / dont crédit d'impôt / dont
+    réduction d'impôt », avec trois montants empilés dans chaque colonne). On les sépare quand
+    chaque colonne remplie a exactement une ligne à chaque hauteur, et qu'au moins une colonne,
+    hors de la première, n'a que des nombres (sauf à la première hauteur, qui peut être un en-tête
+    pris dans la même cellule : « Fiabilité / Très bonne / Bonne… »). Sinon (un libellé sur deux lignes à côté d'un seul
+    montant), renvoie None. `present` : comme pour `_band_row`, les séparations qui ont un filet
+    vertical ; une cellule qui en couvre plusieurs va dans la première."""
+    bounds = cols if present is None else [cols[0]] + present + [cols[-1]]
+    levels = []
+    for l in sorted(lines, key=lambda l: l["bbox"][1]):
+        if levels and abs(l["bbox"][1] - levels[-1][0]["bbox"][1]) <= 2:
+            levels[-1].append(l)
+        else:
+            levels.append([l])
+    if len(levels) < 2:
+        return None
+    rows = [[""] * (len(cols) - 1) for _ in levels]
+    filled = set()
+    for k, level in enumerate(levels):
+        for l in level:
+            xm = (l["bbox"][0] + l["bbox"][2]) / 2
+            j = next((cols.index(a) for a, b in zip(bounds, bounds[1:]) if a - 1 <= xm < b + 1), None)
+            if j is None or rows[k][j]:
+                return None
+            rows[k][j] = clean_cell(l["text"])
+            filled.add(j)
+    if len(filled) < 2 or any(not r[j] for r in rows for j in filled):
+        return None
+    # la première rangée peut être l'en-tête (« Fiabilité / PLF 2016 », puis les montants)
+    if not any(all(is_value(r[j]) for r in rows[1:]) for j in filled if j > 0):
+        return None
+    return rows
+
+
+def split_stacked(t, rows, body_lines):
+    """`stacked_rows` sur les rangées lues par PyMuPDF : chaque rangée est bornée par ses cellules."""
+    cells = [c for c in t.cells if c]
+    bands = sorted({(round(c[1], 1), round(c[3], 1)) for c in cells})
+    xs = sorted({round(c[0], 1) for c in cells})
+    if len(bands) != len(rows) or len(xs) != t.col_count or any(len(r) != t.col_count for r in rows) \
+            or any(b[0] < a[1] - 1 for a, b in zip(bands, bands[1:])):
+        return rows
+    cols = xs + [round(t.bbox[2], 1)]
+    out = []
+    for r, (a, b) in zip(rows, bands):
+        split = stacked_rows(band_lines(body_lines, a, b, cols[0], cols[-1]), cols) if any(r) else None
+        if split:
+            compte("rangees-empilees-separees")
+            out += split
+        else:
+            out.append(r)
+    return out
 
 
 RULE_BREAK_MIN = 15.0  # un blanc d'au moins cette hauteur dans les filets verticaux sépare deux tableaux
@@ -150,7 +211,8 @@ def table_item(t, grid=None, body_lines=(), segments=None, others=()):
     `others` : les cadres des autres tableaux de la page."""
     if grid:
         return {"type": "tableau", "bbox": [round(v, 1) for v in grid["rect"]], "tableau": make_table(grid["rows"])}
-    rows = spanning_group_rows(t, fill_missing_cells(t, [[clean_cell(c) for c in r] for r in t.extract()], body_lines),
+    rows = spanning_group_rows(t, split_stacked(t, fill_header_cells(t, fill_missing_cells(t, [[clean_cell(c) for c in r] for r in t.extract()],
+                                                                      body_lines), body_lines), body_lines),
                                body_lines, segments)
     if t.header.external:
         if external_header_is_title(t, body_lines):
@@ -194,6 +256,34 @@ def fill_missing_cells(t, rows, body_lines):
         compte("cellules-absentes-remplies")
     return [list(r) for r in rows]
 
+def fill_header_cells(t, rows, body_lines):
+    """Libellé d'en-tête imprimé dans le cadre, mais dans aucune cellule de PyMuPDF (« Mission »
+    centré au-dessus de la première colonne, sans cellule d'en-tête à cet endroit) : il est perdu.
+    Le texte dont le milieu tombe dans la bande de la première rangée, dans une colonne vide de
+    cette rangée et hors de toute cellule, y est remis."""
+    cells = [c for c in t.cells if c]
+    xs = sorted({round(c[0], 1) for c in cells})
+    if not rows or len(xs) != t.col_count or len(rows[0]) != t.col_count:
+        return rows
+    tops = sorted({round(c[1], 1) for c in cells})
+    if len(tops) < 2:
+        return rows
+    y0, y1 = t.bbox[1], tops[1]
+    edges = xs + [t.bbox[2]]
+    head = list(rows[0])
+    for l in body_lines:
+        xm, ym = (l["bbox"][0] + l["bbox"][2]) / 2, mid_y(l)
+        if not (y0 <= ym < y1) or any(c[0] <= xm <= c[2] and c[1] <= ym <= c[3] for c in cells):
+            continue
+        j = next((j for j, (a, b) in enumerate(zip(edges, edges[1:])) if a <= xm < b), None)
+        if j is not None and not head[j] and l["bbox"][0] >= edges[j] - 3 and l["bbox"][2] <= edges[j + 1] + 3:
+            head[j] = clean_cell(l["text"])
+    if head != rows[0]:
+        compte("entete-hors-cellule-remis")
+        return [head] + rows[1:]
+    return rows
+
+
 
 GRID_MAX_GAP = 120.0         # au-delà, deux filets ne bornent pas une même rangée
 
@@ -228,6 +318,31 @@ def _band_row(page, lines, cols, present):
         row[cols.index(c0)] = clean_cell(join_lines(pc[1] for pc in cell))
     return row
 
+SNAP_MAX = 4.0  # au plus, écart entre une séparation de PyMuPDF et le filet vertical sur lequel on la recale
+
+
+def snap_separators(seps, vs, y0, y1):
+    """Séparations de colonnes recalées sur le filet vertical imprimé : PyMuPDF place parfois la
+    séparation au bord du texte, à 2 ou 3 points du filet (332,5 pour un filet à 330). Hors de la
+    tolérance de `vertical_at`, la colonne passe pour n'avoir aucun filet, et ses montants se
+    collent au libellé (« Santé 1 696 »)."""
+    inside = [v for v in vs if v.y1 > y0 and v.y0 < y1]
+    out = []
+    for x in seps:
+        near = sorted({round((v.x0 + v.x1) / 2, 1) for v in inside if abs((v.x0 + v.x1) / 2 - x) <= SNAP_MAX},
+                      key=lambda m: abs(m - x))
+        if near and not vertical_at(inside, x) and not any(vertical_at(inside, o) and on_x_value(near[0], o)
+                                                           for o in seps if o != x) and near[0] not in out:
+            compte("separation-recalee-sur-filet")
+            x = near[0]
+        out.append(x)
+    return sorted(out)
+
+
+def on_x_value(a, b):
+    return abs(a - b) <= VERTICAL_TOL
+
+
 
 def grid_rows(page, t, body_lines, segments=None, others=()):
     """Les rangées d'un tableau à filets, refaites sur ses filets horizontaux pleine largeur.
@@ -251,6 +366,7 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
     if not seps:
         return None
     hs, vs = segments or thin_segments(page)
+    seps = snap_separators(seps, vs, by0, by1)
     spans = collections.defaultdict(list)
     for r in hs:
         if r.x1 > bx0 - 2 and r.x0 < bx1 + 2:

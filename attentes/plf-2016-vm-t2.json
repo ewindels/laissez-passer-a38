@@ -58,6 +58,18 @@
       "champ": "references",
       "longueur": 1,
       "pourquoi": "references_tables : la table de correspondance imprime la même liste d articles tournée sur quatre lignes ; une seule référence."
+    },
+    {
+      "bloc": "p035-t1",
+      "champ": "lignes[0=Ordre de grandeur][1]",
+      "egal": "182",
+      "pourquoi": "Règle rangees-empilees-separees : l’en-tête et les quatre fiabilités sont dans une seule cellule de la grille ; elles redeviennent des rangées."
+    },
+    {
+      "bloc": "p016-t1",
+      "champ": "lignes[0=dont crédit d’impôt][1]",
+      "egal": "7 246",
+      "pourquoi": "Règle rangees-empilees-separees : ligne de l’impôt sur le revenu et ses lignes « dont » dans une seule rangée."
     }
   ]
 }

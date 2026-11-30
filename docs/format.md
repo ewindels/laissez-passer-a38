@@ -410,7 +410,7 @@ series/<serie>/
   points.jsonl     une ligne par point : clé, grandeur, année, nature, valeur, édition, source
 ```
 
-Un fichier par sorte de contenu, pas un par clé (section 2) : un chiffre qui change bouge une ligne de `points.jsonl`. Un dossier n'a qu'un type de clé. Une autre entité (un impôt, une mission) aura son propre dossier.
+Un fichier par sorte de contenu, pas un par clé (section 2) : un chiffre qui change bouge une ligne de `points.jsonl`. Un dossier n'a qu'un type de clé : un impôt, une mission ont chacun le leur (plus bas, « Les indicateurs agrégés »). Le fichier des entités s'appelle `mesures.jsonl` pour la série `depenses-fiscales`, `entites.jsonl` pour les autres.
 
 ### La série `depenses-fiscales`
 
@@ -482,6 +482,30 @@ Un numéro du tableau de renumérotation qui ne désigne pas la bonne fiche ne s
 Pour information, sans examen : `revision-forte` (une édition révise d'un facteur 10 toute l'estimation d'une fiche, qui reste cohérente avec elle-même : le fond) et `rupture-regle` (les ruptures que la règle a faites).
 
 Chaque anomalie se traite comme une autre erreur (section 12) : un défaut de lecture qui revient devient une règle du parseur ; un accident, une correction ; une faute de la source prouvée par une autre édition, une correction `orthographe-source` ; le fond, une entrée `ecarts_reconnus` du référentiel ; le reste, un signalement. On ne recopie jamais une valeur d'une édition dans une autre.
+
+### Les indicateurs agrégés
+
+Chaque édition depuis le PLF 2009 imprime, dans sa présentation générale, des tableaux récapitulatifs. Leur intitulé et leurs colonnes changent d'une édition à l'autre : on les reconnaît à leurs colonnes, sans nommer de document (`lpa38/series/agregats.py`, `famille`), et seulement avant la première fiche. Chaque famille donne une série, dans son dossier (`serie.json`, `entites.jsonl`, `points.jsonl`) :
+
+| Série | Famille de tableaux (colonnes) | Clé | Grandeurs |
+| --- | --- | --- | --- |
+| `depenses-fiscales-par-impot` | Impôt · Coût N-2 · Coût N-1 · Coût N | `impot:<libellé>` ; une ligne « dont » : `impot:<impôt>/<ligne>` | `cout` (N-2, N-1, N) |
+| `depenses-fiscales-par-mission` | Mission · Coût · Nombre (depuis 2023 : · CP · Ratio) ; depuis 2023, un second tableau : Mission · Prévision PLF N-1 · Exécution PLF N · Évolution spontanée · Changement de méthode · Commentaire | `mission:<libellé>` | `cout` (N), `nombre`, `credits-paiement`, `ratio` ; pour l'année N-2 : `cout` prévu (`rappel`) et exécuté (`commentaire`), `ecart-evolution-spontanee`, `ecart-changement-methode` |
+| `depenses-fiscales-par-fiabilite` | Fiabilité · PLF N | `fiabilite:<libellé>` | `nombre` |
+| `depenses-fiscales-plus-couteuses` | Ordre · Numéro de la mesure · Mesure · Chiffrage pour N | `df:<numéro courant>` (la clé de `depenses-fiscales`) | `cout` (N), avec `rang` et le numéro imprimé |
+
+- **Ce que vaut une colonne** est prouvé dans `serie.json`, édition par édition. Une colonne de coût sans année (« Coût en millions d'euros ») vaut pour l'année du PLF : `preuve_annee` cite le titre qui le dit (« COÛT DES DÉPENSES FISCALES POUR 2009 »). L'année du tableau d'écart vient du paragraphe qui le précède (« L'évaluation de l'année 2024 est ainsi présentée »). La nature d'un coût suit la table des natures plus haut ; depuis le PLF 2021, le tableau n'imprime que « Coût N », et la nature est celle que la grille des fiches de la même édition imprime (`nature_lue` : `grille-des-fiches`). Le tableau d'écart imprime la sienne (`imprimee`).
+- **Périmètre.** Les coûts N-2 et N-1 du tableau par impôt sont calculés au périmètre des mesures de l'édition N (note sous le tableau) : ce ne sont pas les totaux publiés les années précédentes. Jusqu'au PLF 2019, le tableau par mission liste toutes les missions du budget, même sans dépense fiscale ; depuis le PLF 2021, seulement celles qui en ont.
+- **Identité d'une entité** : son libellé imprimé, sans typographie (ni accents, ni casse, ni marque d'appel). Un changement de libellé ne relie deux entités que si le référentiel `referentiels/entites/indicateurs-depenses-fiscales.json` le dit, avec sa source et son pourquoi : `renommages` (`de`, `vers`, `millesime` ; la clé prend le dernier libellé), `fusions` (annotation seulement : les points restent à leur entité), `distinctes` (deux libellés qu'aucun candidat ne doit plus relier). La construction propose les candidats (`renommage-candidat`) : une entité disparaît, une autre apparaît, et la plupart des fiches de la première sont rattachées à la seconde dans l'édition suivante (par la série `depenses-fiscales`, leur rubrique ou leur mission).
+- **Trous.** Les PLF 2006 à 2008 n'impriment aucun tableau agrégé, et ceux du PLF 2020 sont des images sans couche texte : `trou-edition`, reconnu dans le référentiel. On ne comble rien.
+
+**Contrôles entre séries** (`lpa38 series --anomalies`) :
+- `somme-impot` : pour chaque édition, impôt et année, la somme des chiffrages des fiches de l'édition rattachées à cet impôt est comparée au coût imprimé. Une fiche se rattache par sa rubrique la plus fine qui est une ligne du tableau (« Impôts locaux » › « Taxe d'habitation »), ou par une correspondance du référentiel (`impots.rubriques` : « Électricité », sous « Accise sur les énergies », est la ligne « Accise sur l'électricité »). Les mesures considérées comme des modalités de calcul de l'impôt sont hors du total. Tolérance : une demi-unité par fiche. Le tableau retient, pour une fiche « nc », son **dernier chiffrage connu** : la règle n'est écrite qu'aux PLF 2009 et 2010, mais toutes les éditions la suivent. `serie.json` dit, édition par édition, combien de lignes retombent sur chacune des deux sommes (`somme_des_fiches`). Une fiche qu'aucune ligne ne reçoit : `rubrique-sans-ligne` ;
+- `total-impot-mission` : le total du tableau par impôt et celui du tableau par mission, pour l'année du PLF ;
+- `ecart-fiche` : le coût d'une mesure parmi les plus coûteuses et le chiffrage de sa fiche (une fiche « nc » qui a un chiffrage connu plus tôt est acceptée, et le point le dit : `fiche`) ; `numero-introuvable` : un numéro imprimé qui n'est celui d'aucune fiche. Un tel numéro est un code : il ne se corrige pas, il se signale, et le référentiel désigne la fiche (`plus_couteuses.numeros`) ;
+- `trou-edition`, `annee-sans-preuve`.
+
+Un écart se règle comme une autre anomalie : un défaut de lecture devient une règle du parseur (la ligne de l'impôt sur le revenu et ses lignes « dont », imprimées dans une seule rangée de la grille, a été la première), le fond se reconnaît dans `ecarts_reconnus` (`serie`, `type`, `cle` ou `numero`, `edition` ou `editions`, `annee`), et jamais on ne recopie une valeur.
 
 ## 10. Entités
 
@@ -748,5 +772,9 @@ Un document qui existe dans les deux formats est pris dans sa version PDF quand 
 ## 14. Questions ouvertes
 
 1. **Identifiants Légifrance.** Les rapprocher automatiquement demande l'API Légifrance (PISTE), qui exige une inscription. Reporté.
-2. **Suite des séries.** Hors de la série `depenses-fiscales` pour l'instant : les indicateurs agrégés des *Voies et moyens* (coût par impôt, par mission, les quinze mesures les plus coûteuses), qui demandent de reconnaître des familles de tableaux, chacun dans son propre dossier de `series/` ; les chiffres cités dans le texte (« 93,4 Md€ en 2017 ») ; le nombre de bénéficiaires, comme deuxième `grandeur` de la série.
+2. **Suite des séries.** Faits : la série `depenses-fiscales` et les indicateurs agrégés (par impôt, par mission, par fiabilité, les mesures les plus coûteuses : section 9). Reste :
+   - les chiffres cités dans le texte (« 93,4 Md€ en 2017 »), avec leur bloc ;
+   - le nombre de bénéficiaires, comme deuxième `grandeur` de la série `depenses-fiscales` ;
+   - un contrôle `somme-mission`, comme `somme-impot`, par la mission de chaque fiche (`mission_programme`) ;
+   - le tableau du PLF 2009 qui répartit le coût et le nombre de mesures selon leur origine (existantes, créées, proposées, modifiées), imprimé une seule fois : non repris.
 3. **Taille du dépôt.** Toute la sortie est versionnée. À environ 45 000 pages, on parle de quelques centaines de Mo de texte : à surveiller, mais acceptable pour git.

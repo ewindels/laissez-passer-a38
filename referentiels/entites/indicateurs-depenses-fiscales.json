@@ -1,0 +1,451 @@
+{
+ "description": "Correspondances des séries d'indicateurs agrégés des dépenses fiscales (Voies et moyens tome II), écrites à la main avec leur source. Lues par lpa38 series (series/depenses-fiscales-par-*). Voir docs/format.md, section 9.",
+ "impots": {
+  "renommages": [
+   {
+    "de": "contribution-locale-d-activite",
+    "vers": "cotisation-fonciere-des-entreprises",
+    "millesime": 2011,
+    "origine": "fiches",
+    "source": [
+     "plf-2010-vm-t2#p015-t1",
+     "plf-2011-vm-t2#p012-t1"
+    ],
+    "pourquoi": "La ligne « Contribution locale d'activité » n'est imprimée qu'au PLF 2010 ; au PLF 2011, les mêmes fiches (numéros en 09) sont sous « Cotisation foncière des entreprises ». 9 des 9 fiches rattachées à « contribution-locale-d-activite » au PLF 2010 le sont à « cotisation-fonciere-des-entreprises » au PLF 2011.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "taxe-interieure-de-consommation-sur-les-produits-energetiques",
+    "vers": "accise-sur-les-produits-energetiques-autres-que-les-gaz-naturels-et-les-charbons",
+    "millesime": 2023,
+    "origine": "fiches",
+    "source": [
+     "plf-2022-vm-t2#p015-t1",
+     "plf-2023-vm-t2#p016-t1"
+    ],
+    "pourquoi": "Recodification des taxes intérieures de consommation en accises sur les énergies (PLF 2023). 21 des 22 fiches rattachées à « taxe-interieure-de-consommation-sur-les-produits-energetiques » au PLF 2022 le sont à « accise-sur-les-produits-energetiques-autres-que-les-gaz-naturels-et-les-charbons » au PLF 2023.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "taxe-interieure-de-consommation-sur-la-fourniture-d-electricite",
+    "vers": "accise-sur-l-electricite",
+    "millesime": 2023,
+    "origine": "fiches",
+    "source": [
+     "plf-2022-vm-t2#p015-t1",
+     "plf-2023-vm-t2#p016-t1"
+    ],
+    "pourquoi": "Recodification des taxes intérieures de consommation en accises sur les énergies (PLF 2023). 8 des 8 fiches rattachées à « taxe-interieure-de-consommation-sur-la-fourniture-d-electricite » au PLF 2022 le sont à « accise-sur-l-electricite » au PLF 2023.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "taxe-interieure-de-consommation-sur-le-gaz-naturel",
+    "vers": "accise-sur-les-gaz-naturels",
+    "millesime": 2023,
+    "origine": "fiches",
+    "source": [
+     "plf-2022-vm-t2#p015-t1",
+     "plf-2023-vm-t2#p016-t1"
+    ],
+    "pourquoi": "Recodification des taxes intérieures de consommation en accises sur les énergies (PLF 2023). 5 des 5 fiches rattachées à « taxe-interieure-de-consommation-sur-le-gaz-naturel » au PLF 2022 le sont à « accise-sur-les-gaz-naturels » au PLF 2023.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "taxe-interieure-de-consommation-sur-les-charbons",
+    "vers": "accise-sur-les-charbons",
+    "millesime": 2023,
+    "origine": "fiches",
+    "source": [
+     "plf-2022-vm-t2#p015-t1",
+     "plf-2023-vm-t2#p016-t1"
+    ],
+    "pourquoi": "Recodification des taxes intérieures de consommation en accises sur les énergies (PLF 2023). 3 des 3 fiches rattachées à « taxe-interieure-de-consommation-sur-les-charbons » au PLF 2022 le sont à « accise-sur-les-charbons » au PLF 2023.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "droits-d-enregistrement-et-de-timbre",
+    "vers": "droits-d-enregistrement-et-de-timbre-et-taxes-d-urbanisme",
+    "millesime": 2024,
+    "origine": "fiches",
+    "source": [
+     "plf-2023-vm-t2#p016-t1",
+     "plf-2024-vm-t2#p016-t1"
+    ],
+    "pourquoi": "La ligne s'élargit aux taxes d'urbanisme au PLF 2024 : même impôt, périmètre plus large ; la rupture de périmètre se lit dans le libellé de chaque point. 41 des 45 fiches rattachées à « droits-d-enregistrement-et-de-timbre » au PLF 2023 le sont à « droits-d-enregistrement-et-de-timbre-et-taxes-d-urbanisme » au PLF 2024.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   }
+  ],
+  "distinctes": [],
+  "rubriques": [
+   {
+    "rubrique": "produits-energetiques-autres-que-les-gaz-naturels-et-les-charbons",
+    "ligne": "accise-sur-les-produits-energetiques-autres-que-les-gaz-naturels-et-les-charbons",
+    "source": [
+     "plf-2023-vm-t2#p016-t1",
+     "plf-2023-vm-t2#p159-b03"
+    ],
+    "pourquoi": "Depuis le PLF 2023, les fiches sont rangées sous « Accise sur les énergies », puis par produit ; le tableau par impôt imprime une ligne par accise (« Accise sur les produits énergétiques autres que les gaz naturels et les charbons »)."
+   },
+   {
+    "rubrique": "electricite",
+    "ligne": "accise-sur-l-electricite",
+    "source": [
+     "plf-2023-vm-t2#p016-t1",
+     "plf-2023-vm-t2#p165-b02"
+    ],
+    "pourquoi": "Rubrique « Électricité » sous « Accise sur les énergies » ; ligne « Accise sur l'électricité » du tableau par impôt."
+   },
+   {
+    "rubrique": "gaz-naturels",
+    "ligne": "accise-sur-les-gaz-naturels",
+    "source": [
+     "plf-2023-vm-t2#p016-t1",
+     "plf-2023-vm-t2#p167-b08"
+    ],
+    "pourquoi": "Rubrique « Gaz naturels » sous « Accise sur les énergies » ; ligne « Accise sur les gaz naturels » du tableau par impôt."
+   },
+   {
+    "rubrique": "charbons",
+    "ligne": "accise-sur-les-charbons",
+    "source": [
+     "plf-2023-vm-t2#p016-t1",
+     "plf-2023-vm-t2#p169-b05"
+    ],
+    "pourquoi": "Rubrique « Charbons » sous « Accise sur les énergies » ; ligne « Accise sur les charbons » du tableau par impôt."
+   },
+   {
+    "rubrique": "droits-d-enregistrement-et-de-timbre",
+    "ligne": "droits-d-enregistrement-et-de-timbre-et-taxes-d-urbanisme",
+    "source": [
+     "plf-2024-vm-t2#p016-t1",
+     "plf-2024-vm-t2#p147-b02"
+    ],
+    "pourquoi": "Depuis le PLF 2024, le tableau par impôt imprime « Droits d'enregistrement et de timbre et Taxes d'urbanisme » ; les fiches restent sous la rubrique « Droits d'enregistrement et de timbre » (avec la taxe d'archéologie préventive)."
+   }
+  ]
+ },
+ "missions": {
+  "renommages": [
+   {
+    "de": "avances-a-l-audiovisuel",
+    "vers": "avances-a-l-audiovisuel-public",
+    "millesime": 2010,
+    "origine": "fiches",
+    "source": [
+     "plf-2009-vm-t2#p011-t2",
+     "plf-2010-vm-t2#p013-t1"
+    ],
+    "pourquoi": "Même compte de concours financiers, renommé. 3 des 3 fiches rattachées à « avances-a-l-audiovisuel » au PLF 2009 le sont à « avances-a-l-audiovisuel-public » au PLF 2010.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "medias",
+    "vers": "medias-livre-et-industries-culturelles",
+    "millesime": 2011,
+    "origine": "fiches",
+    "source": [
+     "plf-2010-vm-t2#p013-t1",
+     "plf-2011-vm-t2#p011-t1"
+    ],
+    "pourquoi": "La mission Médias devient Médias, livre et industries culturelles. 5 des 5 fiches rattachées à « medias » au PLF 2010 le sont à « medias-livre-et-industries-culturelles » au PLF 2011.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "ville-et-logement",
+    "vers": "egalite-des-territoires-logement-et-ville",
+    "millesime": 2013,
+    "origine": "fiches",
+    "source": [
+     "plf-2012-vm-t2#p015-t1",
+     "plf-2013-vm-t2#p013-t1"
+    ],
+    "pourquoi": "La mission Ville et logement devient Égalité des territoires, logement et ville. 60 des 68 fiches rattachées à « ville-et-logement » au PLF 2012 le sont à « egalite-des-territoires-logement-et-ville » au PLF 2013.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "agriculture-peche-alimentation-foret-et-affaires-rurales",
+    "vers": "agriculture-alimentation-foret-et-affaires-rurales",
+    "millesime": 2013,
+    "origine": "fiches",
+    "source": [
+     "plf-2012-vm-t2#p015-t1",
+     "plf-2013-vm-t2#p013-t1"
+    ],
+    "pourquoi": "La pêche sort de l'intitulé de la mission. 37 des 44 fiches rattachées à « agriculture-peche-alimentation-foret-et-affaires-rurales » au PLF 2012 le sont à « agriculture-alimentation-foret-et-affaires-rurales » au PLF 2013.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "ecologie-developpement-et-amenagement-durables",
+    "vers": "ecologie-developpement-et-mobilite-durables",
+    "millesime": 2014,
+    "origine": "fiches",
+    "source": [
+     "plf-2013-vm-t2#p013-t1",
+     "plf-2014-vm-t2#p015-t1"
+    ],
+    "pourquoi": "« aménagement » devient « mobilité » dans l'intitulé de la mission. 42 des 44 fiches rattachées à « ecologie-developpement-et-amenagement-durables » au PLF 2013 le sont à « ecologie-developpement-et-mobilite-durables » au PLF 2014.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "egalite-des-territoires-logement-et-ville",
+    "vers": "egalite-des-territoires-et-logement",
+    "millesime": 2015,
+    "origine": "fiches",
+    "source": [
+     "plf-2014-vm-t2#p015-t1",
+     "plf-2015-vm-t2#p015-t1"
+    ],
+    "pourquoi": "La ville sort de l'intitulé ; une partie des fiches passe à une autre mission. 48 des 63 fiches rattachées à « egalite-des-territoires-logement-et-ville » au PLF 2014 le sont à « egalite-des-territoires-et-logement » au PLF 2015.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "egalite-des-territoires-et-logement",
+    "vers": "cohesion-des-territoires",
+    "millesime": 2018,
+    "origine": "fiches",
+    "source": [
+     "plf-2017-vm-t2#p014-t1",
+     "plf-2018-vm-t2#p014-t1"
+    ],
+    "pourquoi": "La mission Égalité des territoires et logement devient Cohésion des territoires, qui absorbe aussi Politique des territoires (voir fusions). 53 des 53 fiches rattachées à « egalite-des-territoires-et-logement » au PLF 2017 le sont à « cohesion-des-territoires » au PLF 2018.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "travail-et-emploi",
+    "vers": "travail-emploi-et-administration-des-ministeres-sociaux",
+    "millesime": 2025,
+    "origine": "fiches",
+    "source": [
+     "plf-2024-vm-t2#p014-t1",
+     "plf-2025-vm-t2#p014-t1"
+    ],
+    "pourquoi": "La mission Travail et emploi devient Travail, emploi et administration des ministères sociaux. 19 des 19 fiches rattachées à « travail-et-emploi » au PLF 2024 le sont à « travail-emploi-et-administration-des-ministeres-sociaux » au PLF 2025.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "anciens-combattants-memoire-et-liens-avec-la-nation",
+    "vers": "monde-combattant-memoire-et-liens-avec-la-nation",
+    "millesime": 2026,
+    "origine": "fiches",
+    "source": [
+     "plf-2025-vm-t2#p014-t1",
+     "plf-2026-vm-t2#p014-t1"
+    ],
+    "pourquoi": "La mission Anciens combattants, mémoire et liens avec la nation devient Monde combattant, mémoire et liens avec la nation. 6 des 6 fiches rattachées à « anciens-combattants-memoire-et-liens-avec-la-nation » au PLF 2025 le sont à « monde-combattant-memoire-et-liens-avec-la-nation » au PLF 2026.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "gestion-des-finances-publiques-et-des-ressources-humaines",
+    "vers": "gestion-des-finances-publiques",
+    "millesime": 2022,
+    "origine": "rapprochement",
+    "source": [
+     "plf-2021-vm-t2#p013-t1",
+     "plf-2022-vm-t2#p014-t1"
+    ],
+    "pourquoi": "Le tableau du PLF 2021 imprime encore « Gestion des finances publiques et des ressources humaines », celui du PLF 2022 « Gestion des finances publiques » ; les deux fiches rattachées impriment déjà « Gestion des finances publiques » au PLF 2021 (trop peu pour un candidat de la construction).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   }
+  ],
+  "distinctes": [],
+  "fusions": [
+   {
+    "absorbee": "politique-des-territoires",
+    "dans": "cohesion-des-territoires",
+    "millesime": 2018,
+    "origine": "fiches",
+    "source": [
+     "plf-2017-vm-t2#p014-t1",
+     "plf-2018-vm-t2#p014-t1"
+    ],
+    "pourquoi": "34 des 34 fiches de Politique des territoires au PLF 2017 sont rattachées à Cohésion des territoires au PLF 2018, qui prend la suite d'Égalité des territoires et logement (renommage). Annotation seulement : les points restent à leur mission.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "absorbee": "securite-civile",
+    "dans": "securites",
+    "millesime": 2014,
+    "origine": "fiches",
+    "source": [
+     "plf-2013-vm-t2#p013-t1",
+     "plf-2014-vm-t2#p015-t1"
+    ],
+    "pourquoi": "Les missions Sécurité et Sécurité civile font place à la mission Sécurités au PLF 2014 ; les 2 fiches de Sécurité civile au PLF 2013 y sont rattachées. Annotation seulement.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "absorbee": "securite",
+    "dans": "securites",
+    "millesime": 2014,
+    "origine": "rapprochement",
+    "source": [
+     "plf-2013-vm-t2#p013-t1",
+     "plf-2014-vm-t2#p015-t1"
+    ],
+    "pourquoi": "Les missions Sécurité et Sécurité civile font place à la mission Sécurités au PLF 2014. Annotation seulement.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   }
+  ]
+ },
+ "ecarts_reconnus": [
+  {
+   "serie": "depenses-fiscales-par-impot",
+   "type": "rubrique-sans-ligne",
+   "numero": "430101",
+   "editions": [
+    "plf-2016-vm-t2",
+    "plf-2017-vm-t2",
+    "plf-2018-vm-t2",
+    "plf-2019-vm-t2",
+    "plf-2021-vm-t2"
+   ],
+   "source": [
+    "plf-2016-vm-t2#p016-t1",
+    "plf-2021-vm-t2#p013-t2"
+   ],
+   "pourquoi": "Le tableau par impôt n'a pas de ligne « Retenues à la source » avant le PLF 2022 ; la mesure 430101 n'est pas chiffrée (« nc ») dans ces éditions, elle ne pèse sur aucun total."
+  },
+  {
+   "serie": "depenses-fiscales-par-impot",
+   "type": "trou-edition",
+   "editions": [
+    "plf-2006-vm-t2",
+    "plf-2007-vm-t2",
+    "plf-2008-vm-t2"
+   ],
+   "source": [
+    "plf-2006-vm-t2#p008-t1",
+    "plf-2008-vm-t2#p012-t1"
+   ],
+   "pourquoi": "Les PLF 2006 à 2008 n'impriment aucun tableau récapitulatif dans leur présentation générale : seulement la liste des missions et programmes, et des tables de correspondance des articles. Le premier tableau de cette famille est au PLF 2009.",
+   "auteur": "agent",
+   "date": "2026-11-30"
+  },
+  {
+   "serie": "depenses-fiscales-par-impot",
+   "type": "trou-edition",
+   "edition": "plf-2020-vm-t2",
+   "source": [
+    "signalements/plf-2020-vm-t2.jsonl#1"
+   ],
+   "pourquoi": "Au PLF 2020, les tableaux de la présentation générale (pages 11, 14 à 25, 27 à 33, 36, 37) sont des images sans couche texte ; l'humain a choisi de ne pas faire d'OCR (signalement tableau-en-image). Trou réel de l'édition, rien n'est recopié d'une autre.",
+   "auteur": "agent",
+   "date": "2026-11-30"
+  },
+  {
+   "serie": "depenses-fiscales-par-mission",
+   "type": "trou-edition",
+   "editions": [
+    "plf-2006-vm-t2",
+    "plf-2007-vm-t2",
+    "plf-2008-vm-t2"
+   ],
+   "source": [
+    "plf-2006-vm-t2#p008-t1",
+    "plf-2008-vm-t2#p012-t1"
+   ],
+   "pourquoi": "Les PLF 2006 à 2008 n'impriment aucun tableau récapitulatif dans leur présentation générale : seulement la liste des missions et programmes, et des tables de correspondance des articles. Le premier tableau de cette famille est au PLF 2009.",
+   "auteur": "agent",
+   "date": "2026-11-30"
+  },
+  {
+   "serie": "depenses-fiscales-par-mission",
+   "type": "trou-edition",
+   "edition": "plf-2020-vm-t2",
+   "source": [
+    "signalements/plf-2020-vm-t2.jsonl#1"
+   ],
+   "pourquoi": "Au PLF 2020, les tableaux de la présentation générale (pages 11, 14 à 25, 27 à 33, 36, 37) sont des images sans couche texte ; l'humain a choisi de ne pas faire d'OCR (signalement tableau-en-image). Trou réel de l'édition, rien n'est recopié d'une autre.",
+   "auteur": "agent",
+   "date": "2026-11-30"
+  },
+  {
+   "serie": "depenses-fiscales-par-fiabilite",
+   "type": "trou-edition",
+   "editions": [
+    "plf-2006-vm-t2",
+    "plf-2007-vm-t2",
+    "plf-2008-vm-t2"
+   ],
+   "source": [
+    "plf-2006-vm-t2#p008-t1",
+    "plf-2008-vm-t2#p012-t1"
+   ],
+   "pourquoi": "Les PLF 2006 à 2008 n'impriment aucun tableau récapitulatif dans leur présentation générale : seulement la liste des missions et programmes, et des tables de correspondance des articles. Le premier tableau de cette famille est au PLF 2009.",
+   "auteur": "agent",
+   "date": "2026-11-30"
+  },
+  {
+   "serie": "depenses-fiscales-par-fiabilite",
+   "type": "trou-edition",
+   "edition": "plf-2020-vm-t2",
+   "source": [
+    "signalements/plf-2020-vm-t2.jsonl#1"
+   ],
+   "pourquoi": "Au PLF 2020, les tableaux de la présentation générale (pages 11, 14 à 25, 27 à 33, 36, 37) sont des images sans couche texte ; l'humain a choisi de ne pas faire d'OCR (signalement tableau-en-image). Trou réel de l'édition, rien n'est recopié d'une autre.",
+   "auteur": "agent",
+   "date": "2026-11-30"
+  },
+  {
+   "serie": "depenses-fiscales-plus-couteuses",
+   "type": "trou-edition",
+   "editions": [
+    "plf-2006-vm-t2",
+    "plf-2007-vm-t2",
+    "plf-2008-vm-t2"
+   ],
+   "source": [
+    "plf-2006-vm-t2#p008-t1",
+    "plf-2008-vm-t2#p012-t1"
+   ],
+   "pourquoi": "Les PLF 2006 à 2008 n'impriment aucun tableau récapitulatif dans leur présentation générale : seulement la liste des missions et programmes, et des tables de correspondance des articles. Le premier tableau de cette famille est au PLF 2009.",
+   "auteur": "agent",
+   "date": "2026-11-30"
+  },
+  {
+   "serie": "depenses-fiscales-plus-couteuses",
+   "type": "trou-edition",
+   "edition": "plf-2020-vm-t2",
+   "source": [
+    "signalements/plf-2020-vm-t2.jsonl#1"
+   ],
+   "pourquoi": "Au PLF 2020, les tableaux de la présentation générale (pages 11, 14 à 25, 27 à 33, 36, 37) sont des images sans couche texte ; l'humain a choisi de ne pas faire d'OCR (signalement tableau-en-image). Trou réel de l'édition, rien n'est recopié d'une autre.",
+   "auteur": "agent",
+   "date": "2026-11-30"
+  }
+ ],
+ "plus_couteuses": {
+  "numeros": [
+   {
+    "edition": "plf-2015-vm-t2",
+    "imprime": "201324",
+    "fiche": "210324",
+    "source": [
+     "plf-2015-vm-t2#p021-t1"
+    ],
+    "pourquoi": "Le tableau des dépenses les plus coûteuses imprime 201324 pour le « Crédit d'impôt en faveur de la compétitivité et de l'emploi », dont la fiche porte le numéro 210324 (chiffres intervertis ; 201324 n'est le numéro d'aucune fiche). Un numéro est un code : il ne se corrige pas, la série suit la fiche.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   }
+  ]
+ }
+}

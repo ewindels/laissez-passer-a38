@@ -60,7 +60,7 @@
     python -m lpa38 revue-pages <doc-id> <pages>
                                             produit les images des pages à revoir (dist/revue/<doc-id>/pages/)
 
-    python -m lpa38 series [--anomalies] [--type aberrant|trou|…] [--max 50]
+    python -m lpa38 series [--anomalies] [--serie <serie>] [--type aberrant|trou|somme-impot|…] [--max 50]
                                             recalcule les séries (series/<serie>/) à partir des enregistrements
                                             et des référentiels ; --anomalies liste ce que la construction
                                             fait apparaître (point aberrant, trou, rupture, renumérotation)
@@ -570,6 +570,11 @@ def cmd_series(rest, cat):
     mesures, points, anomalies = df.construire(eds, ref)
     sans_objet = df.reconnaitre(anomalies, ref)
     out = df.ecrire(ROOT, eds, mesures, points)
+    from .series import indicateurs as ind
+    for e in eds:
+        e["path"] = doc_dir(cat[e["id"]])
+    iref = ind.charger_referentiel(ROOT)
+    aggr = ind.construire(eds, points, iref)
     sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
     print(f"{os.path.relpath(out, ROOT)} : {len(mesures)} mesure(s), {len(points)} point(s), "
           f"{len(eds)} édition(s)")
@@ -578,6 +583,19 @@ def cmd_series(rest, cat):
     if sans_objet:
         print("  écarts reconnus sans objet (à retirer du référentiel) : "
               + ", ".join(" ".join(str(x) for x in k) for k in sans_objet))
+    for serie, (ents, pts, an, meta) in aggr.items():
+        d = ind.ecrire(ROOT, serie, ents, pts, meta)
+        ouv = collections.Counter(a["type"] for a in an if not a.get("reconnu"))
+        print(f"{os.path.relpath(d, ROOT)} : {len(ents)} entité(s), {len(pts)} point(s) ; anomalies : "
+              + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
+              + f" ; reconnues {sum(1 for a in an if a.get('reconnu'))}")
+        anomalies = anomalies + an
+    isans = ind.sans_objet(iref)
+    if isans:
+        print("  écarts reconnus sans objet (indicateurs, à retirer du référentiel) : "
+              + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
+    if "--serie" in rest:
+        anomalies = [a for a in anomalies if a.get("serie", df.SERIE) == opt("--serie")]
     info = {"revision-forte", "rupture-regle"}
     ouvertes = [a for a in anomalies if not a.get("reconnu") and a["type"] not in info]
     par_type = collections.Counter(a["type"] for a in ouvertes)
@@ -588,7 +606,7 @@ def cmd_series(rest, cat):
         t, limit = opt("--type"), int(opt("--max") or 50)
         sel = [a for a in anomalies if (a["type"] == t if t else a in ouvertes)]
         for a in sel[:limit]:
-            head = a.get("cle") or a.get("numero") or ""
+            head = (a["serie"] + " " if a.get("serie") else "") + (a.get("cle") or a.get("numero") or "")
             where = " ".join(str(a[k]) for k in ("annee", "millesime", "avant", "apres", "edition") if k in a)
             print(f"  [{a['type']}] {head} {where} : {a['constat']}")
         if len(sel) > limit:
