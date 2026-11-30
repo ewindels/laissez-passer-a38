@@ -175,6 +175,12 @@
       "champ": "intitule",
       "contient": "terrorisme, de la ",
       "pourquoi": "La correction du titre de la fiche (p181-b07) se reporte sur son intitulé."
+    },
+    {
+      "enregistrement": "800111",
+      "champ": "references[0].entite",
+      "egal": "cdouanes:265-ter",
+      "pourquoi": "entity_article : la mention de gabarit « \"Non codifié\" » entre guillemets devant le numéro d’article ne compte pas dans l’entité ; brut et article la gardent."
     }
   ],
   "ecarts_reconnus": [

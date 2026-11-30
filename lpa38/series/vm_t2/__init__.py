@@ -181,9 +181,11 @@ def entity_article(art):
     Les éditions et les fiches écrivent le même article de plusieurs façons : « 31-I-1°o » et
     « 31-I-1°-o », « et; 223 » et « et ; 223 », « 278-0 bis - M ». Un tiret sépare « 1° » de la
     lettre qui suit, un point-virgule vaut une virgule (qui sépare deux articles et reste), et
-    espaces et tirets deviennent un seul tiret.
+    espaces et tirets deviennent un seul tiret. La mention « "Non codifié" » entre guillemets, laissée
+    par le gabarit devant un vrai numéro d'article (PLF 2020, code des douanes), ne compte pas.
     """
-    a = re.sub(r"\s*[;,]", ",", art.strip())
+    a = re.sub(r'^["“«]\s*Non[\s-]+codifié\s*["”»]\s*(?=\S)', "", art.strip())
+    a = re.sub(r"\s*[;,]", ",", a)
     a = re.sub(r"°(?=[A-Za-z])", "°-", a)
     return re.sub(r"[\s\-]+", "-", a).strip("-")
 
