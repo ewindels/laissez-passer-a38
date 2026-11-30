@@ -311,6 +311,44 @@ def _close(m, years, warnings):
     return blocks, rec
 
 
+# Tables de correspondance en fin de document : « Articles du Code général des impôts… » |
+# « Numéro de la dépense fiscale » (ou « de la mesure considérée comme une modalité… »).
+CORRESPONDANCE = re.compile(r"^\s*Articles? du (Code général des impôts|Code des [Dd]ouanes)")
+CORRESPONDANCE_CODES = {"code général des impôts": "cgi", "code des douanes": "cdouanes"}
+
+
+def references_tables(records, blocks, doc_id):
+    """Mesure dont la fiche n'imprime aucune référence (PLF 2016, modalités de calcul) : ses articles
+    sont lus dans les tables de correspondance du même document. Une ligne par article de la liste,
+    la liste tournée à chaque fois : une seule référence par liste, la première lue."""
+    sans = {r["numero"]: r for r in records if not r.get("references") and r.get("numero")}
+    if not sans:
+        return
+    vus = {}
+    for b in blocks:
+        t = b.get("tableau") if b["type"] == "tableau" else None
+        m = CORRESPONDANCE.match((t or {}).get("colonnes", [""])[0] or "") if t else None
+        if not m:
+            continue
+        prefix = CORRESPONDANCE_CODES[m.group(1).lower()]
+        for row in t["lignes"]:
+            art = (row[0] or "").strip()
+            if not art:
+                continue
+            for n in re.findall(r"\b\d{6}\b", " ".join(c or "" for c in row[1:])):
+                rec = sans.get(n)
+                # même liste tournée : mêmes mots, dans un autre ordre (« et » ou virgule)
+                cle = tuple(sorted(w for w in re.findall(r"\w+", art.lower()) if w != "et"))
+                if rec is None or cle in vus.setdefault(n, set()):
+                    continue
+                vus[n].add(cle)
+                rec.setdefault("references", []).append(
+                    {"brut": art, "texte": t["colonnes"][0], "article": art,
+                     "entite": f"{prefix}:{entity_article(art)}"})
+                rec.setdefault("sources", {})["references"] = f"{doc_id}#{b['id']}"
+                compte("vm-liste-reference-table-correspondance")
+
+
 def suite_fiche(prev, suite, sources, warnings):
     """Verse la fin d'une mesure, lue en haut de page, dans son enregistrement."""
     before = _missing_warning(prev)

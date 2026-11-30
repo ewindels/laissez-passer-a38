@@ -80,6 +80,7 @@
 | Mesures en liste (PLF 2006 à 2019, série `voies-et-moyens-t2@2009`) : pages reconnues (y compris sous un en-tête réimprimé réduit aux colonnes d'années), mesure mal découpée, ligne « non reconnue » | `is_card_page`, `parse_page`, `_close` | `series/vm_t2_liste/__init__.py` |
 | En-tête de colonnes réimprimé (rubrique, années, « N° de la mesure ») : années lues seules ou dans l'intitulé de colonne (PLF 2006 à 2008), rubrique sur deux lignes | `_is_header_row`, `_header` | `series/vm_t2_liste/__init__.py` |
 | Libellé de mesure non reconnu, libellé sur deux lignes (« Missions et programmes / à titre subsidiaire : »), valeur mal interprétée | `LABELS`, `TWO_LINES`, `_fill` | `series/vm_t2_liste/__init__.py` |
+| Mesure dont la fiche n'imprime aucune référence (PLF 2016, modalités de calcul) : articles lus dans les tables de correspondance « Articles du Code… » du document, une référence par liste (lignes tournées fusionnées) ; appelée dans `build.py` | `references_tables` | `series/vm_t2_liste/__init__.py` |
 | Mesure sans méthode ni fiabilité imprimées : note de l'enregistrement, pas un avertissement | `_note_missing`, `_missing_warning` | `series/vm_t2_liste/__init__.py` |
 | Page qui n'imprime que son en-tête courant comptée « sans bloc » | `build` (`seulement_entete`) | `build.py` |
 | `valeurs` d'un tableau (nombre ou `null` par cellule) | `table_values` | `controles.py` |

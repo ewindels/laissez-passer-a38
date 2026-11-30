@@ -146,6 +146,8 @@ def build(entry, root, voisins=None, fiches_voisines=None):
     blocks = [b for b in blocks if not b.get("_drop")]
     blocks = recollement.attach_table_notes(blocks)
     liens.resolve_links(blocks, offset)
+    if hasattr(parser, "references_tables"):
+        parser.references_tables(records, blocks, entry["id"])
     for b in blocks:
         if b["type"] == "tableau":
             b["tableau"]["pages"] = [b["page"]] + [x["page"] for x in b.get("suite", [])]
