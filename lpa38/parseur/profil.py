@@ -3,7 +3,7 @@
 Les valeurs par défaut viennent des documents déjà entrés. Quand un nouveau format ne s'y plie pas
 (en-tête plus haut, filets plus courts, texte d'une autre couleur), on ne change ni la constante,
 qui vaut pour tout le corpus, ni le code par une condition sur ce document : on donne la valeur au
-profil, dans le parseur de série (`PROFIL = {...}`) ou dans l'entrée du catalogue (`"profil": {...}`).
+profil, dans le parseur de collection (`PROFIL = {...}`) ou dans l'entrée du catalogue (`"profil": {...}`).
 L'entrée du catalogue l'emporte. Les valeurs changées sont notées dans `document.json`
 (`extraction.profil`).
 
@@ -33,7 +33,7 @@ def actif():
 
 
 def choisir(*overrides):
-    """Le profil par défaut, modifié par chaque dictionnaire de `overrides`, dans l'ordre (série,
+    """Le profil par défaut, modifié par chaque dictionnaire de `overrides`, dans l'ordre (collection,
     puis catalogue). Renvoie les valeurs changées, pour `document.json`. Une clé inconnue est une erreur."""
     global _ACTIF
     changes = {}

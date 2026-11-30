@@ -1,4 +1,4 @@
-"""Contrôles déterministes sur la sortie : totaux des tableaux, continuité d'une série annuelle.
+"""Contrôles déterministes sur la sortie : totaux des tableaux, continuité d'une collection annuelle.
 
 Ils ne corrigent rien. Ils disent ce qu'un relecteur aurait à vérifier, sans modèle de langue.
 """
@@ -138,12 +138,12 @@ def table_codes(blocks):
     return out
 
 
-def continuite_serie(entry, records, blocks, voisins):
+def continuite_collection(entry, records, blocks, voisins):
     """Continuité d'une collection annuelle.
 
     `voisins` : {doc-id: ensemble des numéros} pour les éditions liées déjà construites.
     - Compte les numéros apparus et disparus depuis l'édition précédente (pour information).
-    - Signale les numéros de fiche dont la longueur s'écarte de celle de la série.
+    - Signale les numéros de fiche dont la longueur s'écarte de celle de la collection.
     - Signale les codes cités dans un tableau qui ne sont connus d'aucune édition, mais le
       deviennent avec un zéro de tête (« 40101 » pour « 040101 ») : une coquille de la source.
     """
@@ -152,11 +152,11 @@ def continuite_serie(entry, records, blocks, voisins):
     # aucun autre contrôle ne le voit (pas de fiche, pas d'avertissement de lecture).
     voisines = [len(v) for v in voisins.values() if v]
     if voisines and len(nums) < 0.8 * min(voisines):
-        return {"nom": "continuite-serie", "resultat": "avertissement",
+        return {"nom": "continuite-collection", "resultat": "avertissement",
                 "detail": f"{len(nums)} fiche(s) lue(s), contre {min(voisines)} au moins dans les éditions voisines : "
                           "le parseur ne reconnaît sans doute pas les fiches de cette édition"}, {"trop_peu": True}
     if not nums:
-        return {"nom": "continuite-serie", "resultat": "non-lance", "detail": "pas d'enregistrements numérotés"}, {}
+        return {"nom": "continuite-collection", "resultat": "non-lance", "detail": "pas d'enregistrements numérotés"}, {}
     known = set(nums).union(*voisins.values()) if voisins else set(nums)
     lengths = {}
     for n in nums:
@@ -180,13 +180,13 @@ def continuite_serie(entry, records, blocks, voisins):
         parts.append(f"depuis {prev} : {len(new)} numéro(s) apparu(s), {len(gone)} disparu(s)")
     else:
         parts.append("édition précédente non construite")
-    parts.append(f"{len(unknown)} code(s) de tableau inconnu(s) de la série")
+    parts.append(f"{len(unknown)} code(s) de tableau inconnu(s) de la collection")
     if zero:
         parts.append(f"{len(zero)} code(s) sans zéro de tête : "
                      + ", ".join(f"{z['tableau']} ligne {z['ligne']} « {z['code']} »" for z in zero[:6]))
     if bad_len:
         parts.append(f"numéros de longueur inhabituelle : {bad_len[:6]}")
-    check = {"nom": "continuite-serie", "resultat": "avertissement" if zero or bad_len else "ok",
+    check = {"nom": "continuite-collection", "resultat": "avertissement" if zero or bad_len else "ok",
              "detail": " ; ".join(parts)}
     return check, details
 

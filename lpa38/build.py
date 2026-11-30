@@ -9,7 +9,7 @@ import shutil
 
 import pymupdf
 
-from . import __version__, acceptation, attentes, controles, coquilles, corrections, depot, rapprochements, series, \
+from . import __version__, admission, attentes, controles, coquilles, corrections, depot, rapprochements, collection, \
     signalements, sortie
 from .markdown import render_markdown
 from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
@@ -65,12 +65,12 @@ def assign_ids(items, pno):
 
 
 def build(entry, root, voisins=None, fiches_voisines=None):
-    """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de série).
+    """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de collection).
     `fiches_voisines` : les fiches des éditions précédente et suivante (rapprochement des éditions)."""
     src = depot.source_path(root, entry["fichier_local"])
     regles.releve()  # remet le compteur à zéro
     doc = pymupdf.open(src)
-    parser = series.get(entry.get("parseur"))
+    parser = collection.get(entry.get("parseur"))
     profil_change = profil.choisir(getattr(parser, "PROFIL", None), entry.get("profil"))
     heights = [p.rect.height for p in doc]
     all_lines = [source.page_lines(p) for p in doc]
@@ -116,7 +116,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
             roles = rec.pop("_blocks")
             sources = {role: f"{entry['id']}#{b['id']}" for role, b in roles.items()}
             if rec.get("_suite"):
-                # Fin d'une fiche commencée plus haut : la série la verse dans la fiche précédente.
+                # Fin d'une fiche commencée plus haut : le parseur de collection la verse dans la fiche précédente.
                 prev = kept[-1] if kept else (records[-1] if records else None)
                 if prev is not None:
                     parser.suite_fiche(prev, rec, sources, warnings)
@@ -205,16 +205,16 @@ def build(entry, root, voisins=None, fiches_voisines=None):
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
     tot_check, tot_ecarts = controles.totaux_tableaux(blocks)
     checks.append(tot_check)
-    serie_check, serie = controles.continuite_serie(entry, records, blocks, voisins or {})
-    checks.append(serie_check)
+    continuite_check, continuite = controles.continuite_collection(entry, records, blocks, voisins or {})
+    checks.append(continuite_check)
     rap_check, rap = rapprochements.rapprochement_editions(
         entry, records, blocks, fiches_voisines or {}, getattr(parser, "CHAMPS_STABLES", None),
         attentes.load_known(entry["id"], root))
     checks.append(rap_check)
-    serie_details = {}
+    details_parseur = {}
     for check, key, details in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
         checks.append(check)
-        serie_details[key] = details
+        details_parseur[key] = details
     att = attentes.load(entry["id"], root)
     att_res = attentes.check(att, blocks, records)
     failed = [r for r in att_res if not r["ok"]]
@@ -232,13 +232,13 @@ def build(entry, root, voisins=None, fiches_voisines=None):
         "pagination": (len([p for p in empty_pages if p not in known_pages]), doc.page_count),
         "ordre-lecture": (len(card_warn), len(records)),
         "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts}), sum(1 for b in blocks if b["type"] == "tableau")),
-        "continuite-serie": (1, 0) if serie.get("trop_peu") else
-            (len(serie.get("zero_de_tete", [])) + len(serie.get("longueur_anormale", [])), len(records)),
+        "continuite-collection": (1, 0) if continuite.get("trop_peu") else
+            (len(continuite.get("zero_de_tete", [])) + len(continuite.get("longueur_anormale", [])), len(records)),
         "rapprochement-editions": rapprochements.mesure(rap),
-        "coherence-chiffrages": (len([e for e in serie_details.get("chiffrages", []) if not e.get("reconnu")]),
+        "coherence-chiffrages": (len([e for e in details_parseur.get("chiffrages", []) if not e.get("reconnu")]),
                                  len(records)),
     }
-    statut, acc_check = acceptation.statut(checks, mesures, sigs)
+    statut, acc_check = admission.statut(checks, mesures, sigs)
     if acc_check:
         checks.append(acc_check)
 
@@ -312,9 +312,9 @@ def build(entry, root, voisins=None, fiches_voisines=None):
         f.write(render_markdown(meta, blocks, records))
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
-                   "corrections": corr_res, "coquilles": coq, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,
+                   "corrections": corr_res, "coquilles": coq, "attentes": att_res, "totaux": tot_ecarts, "continuite": continuite,
                    "rapprochements": rap,
-                   **serie_details, "signalements": sig_res, "regles": regles_res},
+                   **details_parseur, "signalements": sig_res, "regles": regles_res},
                   f, ensure_ascii=False, indent=1)
     source.flush_table_cache()
     return out, meta, blocks, records, warnings + [

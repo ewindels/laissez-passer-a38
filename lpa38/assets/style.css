@@ -56,9 +56,9 @@ a { color: var(--accent); }
 .meta-row, .links { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; margin: 6px 0; color: var(--muted); font-size: .9em; }
 .missing { color: var(--warn); }
 .badge { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .8em; font-weight: 600; border: 1px solid currentColor; }
-.badge-controle { color: var(--ok); }
+.badge-conforme { color: var(--ok); }
 .badge-brut { color: var(--warn); }
-.badge-accepte { color: var(--muted); }
+.badge-admis { color: var(--muted); }
 .badge-relu { color: var(--accent); }
 .prov { margin-top: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; }
 .prov summary { cursor: pointer; font-weight: 600; }

@@ -9,17 +9,17 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | Document | Rôle |
 | --- | --- |
 | `docs/format.md` | Le format commun : identifiants, blocs, tableaux, enregistrements, corrections, contrôles. |
-| `.claude/skills/nouveau-document/SKILL.md` | La procédure pour faire entrer un document, ou toute une série d'éditions : `lpa38 ingerer` d'abord, des agents seulement pour ce qui reste `brut`, un par contrôle pour toutes les éditions. |
-| `.claude/skills/revue-serie/SKILL.md` | La revue de série : régler ensemble les défauts signalés dans plusieurs documents, et relire un échantillon. |
-| `.claude/agents/` | Les sous-agents : `metteur-au-point` (règles du parseur, jusqu'aux seuils), `finisseur` (constats de relecture en corrections, en revue de série), `relecteur-lot` (relecture d'un lot). |
+| `.claude/skills/nouveau-document/SKILL.md` | La procédure pour faire entrer un document, ou toute une collection : `lpa38 ingerer` d'abord, des agents seulement pour ce qui reste `brut`, un par contrôle pour toutes les éditions. |
+| `.claude/skills/revue-collection/SKILL.md` | La revue de collection : régler ensemble les défauts signalés dans plusieurs documents, et relire un échantillon. |
+| `.claude/agents/` | Les sous-agents : `metteur-au-point` (règles du parseur, jusqu'aux seuils), `finisseur` (constats de relecture en corrections, en revue de collection), `relecteur-lot` (relecture d'un lot). |
 | `docs/parseur.md` | La carte du parseur : quelle fonction gère quoi. À lire avant de modifier `lpa38/`. |
 | `catalogue.json` | Les documents du corpus et leur provenance. |
 | `attentes/<doc-id>.json` | Ce que la sortie de chaque document doit contenir. |
 | `signalements/<doc-id>.jsonl` | Ce qu'on a vu et qu'aucun autre fichier ne garde : défaut non réglé, incohérence hors contrôle, particularité de la source, limite du format. `lpa38 signalements` les regroupe pour tout le corpus. |
 
-> **Démarrage économe :** pour traiter un document ou une série, lis d'abord **uniquement** `.claude/skills/nouveau-document/SKILL.md`. Il dit quand lire quoi.
+> **Démarrage économe :** pour traiter un document ou une collection, lis d'abord **uniquement** `.claude/skills/nouveau-document/SKILL.md`. Il dit quand lire quoi.
 
-> **Le coût se règle par série, pas par document.** Une édition d'une série connue entre sans modèle (`lpa38 ingerer`) : statut `controle`, ou `accepte` si ses avertissements restent sous les seuils (`docs/format.md`, section 11). Un agent ne travaille que sur ce qui dépasse les seuils. Tout le reste est signalé, et se règle en revue de série, une fois pour toutes les éditions.
+> **Le coût se règle par collection, pas par document.** Une édition d'une collection connue entre sans modèle (`lpa38 ingerer`) : statut `conforme`, ou `admis` si ses avertissements restent sous les seuils (`docs/format.md`, section 11). Un agent ne travaille que sur ce qui dépasse les seuils. Tout le reste est signalé, et se règle en revue de collection, une fois pour toutes les éditions.
 
 ## Règles du dépôt
 
@@ -31,11 +31,11 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 - **On ne corrige jamais le fond.** Une incohérence de la source (deux chiffres qui se contredisent) se signale et se reconnaît (`ecarts_reconnus`), elle ne se corrige pas.
 - **Une faute de frappe sûre de la source se corrige**, avec `--nature orthographe-source` : mot inexistant ou répété, une seule correction possible, sens inchangé. Un intitulé officiel, un nom propre ou une citation juridique aussi, quand la forme correcte est prouvée (imprimée ailleurs dans le document ou dans une autre édition). Jamais le style, un sigle ni un code. Voir `docs/format.md`, section 12.
 - **Une faute apparente se signale toujours** : elle vient souvent de l'extraction (ligature, accent ou coupure perdus).
-- **Un défaut déjà vu se règle, en revue de série.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant. La revue de série (skill `revue-serie`) reprend les signalements de tout le corpus : « même défaut que l'édition précédente » y devient une règle, vérifiée sur tous les documents. On peut changer la sortie des documents déjà entrés pour l'améliorer, en mettant à jour leurs attentes, corrections et signalements. Voir `docs/format.md`, section 12.
-- **Rien ne reste seulement dans un rapport.** Un défaut non réglé, une incohérence qu'aucun contrôle ne voit, une particularité de la source, une limite du format, une question pour l'humain (`a-trancher`) : tout va dans `signalements/<doc-id>.jsonl` (`lpa38 signaler`). À l'entrée d'un document, signale-le dans ce document seulement ; la revue de série l'étend aux autres.
-- **On n'attend pas l'humain pour finir.** Une question qui lui revient (OCR, politique de correction) devient un signalement `a-trancher`, et le document finit `accepte` ou `brut`. On ne garde pas un agent en attente de la réponse.
+- **Un défaut déjà vu se règle, en revue de collection.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant. La revue de collection (skill `revue-collection`) reprend les signalements de tout le corpus : « même défaut que l'édition précédente » y devient une règle, vérifiée sur tous les documents. On peut changer la sortie des documents déjà entrés pour l'améliorer, en mettant à jour leurs attentes, corrections et signalements. Voir `docs/format.md`, section 12.
+- **Rien ne reste seulement dans un rapport.** Un défaut non réglé, une incohérence qu'aucun contrôle ne voit, une particularité de la source, une limite du format, une question pour l'humain (`a-trancher`) : tout va dans `signalements/<doc-id>.jsonl` (`lpa38 signaler`). À l'entrée d'un document, signale-le dans ce document seulement ; la revue de collection l'étend aux autres.
+- **On n'attend pas l'humain pour finir.** Une question qui lui revient (OCR, politique de correction) devient un signalement `a-trancher`, et le document finit `admis` ou `brut`. On ne garde pas un agent en attente de la réponse.
 - **Sources bloquées** : si un site bloque un téléchargement, ne le contourne pas (ni archive web, ni miroir, ni navigateur pour forcer). Demande à l'humain de déposer le fichier, avec le titre exact et l'URL de la page de publication officielle. Ne reconstruis jamais une URL de mémoire.
 - **Installer** : seulement dans `.venv/`, à partir de `requirements.txt`.
 - **Dans un worktree** (`.claude/worktrees/…`), `.venv/`, `archive/` et `dist/` n'existent pas : ils sont ignorés par git. Lance les commandes depuis la racine du worktree avec le Python du dépôt principal : `"$(dirname "$(git rev-parse --git-common-dir)")"/.venv/bin/python -m lpa38 …`. Les PDF et le cache des tableaux sont lus dans le dépôt principal. Ne crée pas de liens, n'installe rien. Un worktree part du dernier commit : ce qui n'est pas commité dans le dépôt principal n'y est pas.
-- **Un document ou une série par session, ou une revue de série. Pas de commit** : l'humain relit et commite. Une session d'entrée ne règle que ce qui dépasse les seuils dans les documents qu'elle fait entrer : le reste est signalé pour la revue de série. Seule exception : une erreur précise qu'on croise se corrige à la main sur place.
+- **Un document ou une collection par session, ou une revue de collection. Pas de commit** : l'humain relit et commite. Une session d'entrée ne règle que ce qui dépasse les seuils dans les documents qu'elle fait entrer : le reste est signalé pour la revue de collection. Seule exception : une erreur précise qu'on croise se corrige à la main sur place.
 - **Écriture** : français courant, phrases courtes.

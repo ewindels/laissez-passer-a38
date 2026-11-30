@@ -16,7 +16,7 @@ from ...parseur.regles import compte
 from ...parseur.texte import join_lines, union
 from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone
-from .coherence import CHAMPS_STABLES, controles  # noqa: F401  (contrôles de la série)
+from .coherence import CHAMPS_STABLES, controles  # noqa: F401  (contrôles de la collection)
 
 TITLE = re.compile(r"^(\d{6})\s*[–-]\s*(.*)$")
 # Titre « latéral » (PLF 2022) : le numéro seul à gauche, l'intitulé en colonne à sa droite.
@@ -597,6 +597,6 @@ def parse_page(page, lines, styles, heading_stack, warnings):
 
 
 def site(d, meta, records):
-    """Pages du site de la série : le tableau des fiches et son CSV (`pages.py`)."""
+    """Pages du site de la collection : le tableau des fiches et son CSV (`pages.py`)."""
     from .pages import site as write  # import tardif : `pages` importe `lpa38.site`
     write(d, meta, records)

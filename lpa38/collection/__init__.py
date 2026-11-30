@@ -1,11 +1,11 @@
-"""Parseurs de série : ce qu'une famille de documents ajoute au parseur générique (`lpa38/parseur/`).
+"""Parseurs de collection : ce qu'une famille de documents ajoute au parseur générique (`lpa38/parseur/`).
 
-Une série est un module, inscrit dans `SERIES` sous le nom que le catalogue donne dans `parseur`.
+Une collection est un module, inscrit dans `PARSEURS` sous le nom que le catalogue donne dans `parseur`.
 Il fournit :
-- `is_card_page(lines)` : vrai si la page est une page de fiches, que la série lit elle-même ;
+- `is_card_page(lines)` : vrai si la page est une page de fiches, que le parseur lit lui-même ;
 - `parse_page(page, lines, styles, heading_stack, warnings)` : les blocs et les enregistrements
   d'une page de fiches. `heading_stack` est la pile des titres en cours (`parseur.titres.push_heading`).
-Et, si la série en a besoin :
+Et, si le parseur en a besoin :
 - `controles(entry, records, blocks, root)` : ses contrôles, en liste de (contrôle, clé, détails) ;
   les détails vont dans `controles.json` sous la clé ;
 - `site(dossier, meta, records)` : ses pages du site (données, CSV), dans le dossier du document.
@@ -25,19 +25,19 @@ Et, si la série en a besoin :
 Chaque enregistrement a un `numero` unique dans le document : corrections, attentes et
 signalements le visent par lui.
 
-Le parseur générique ne connaît aucune série. Ce qui ne vaut que pour une famille de documents
+Le parseur générique ne connaît aucune collection. Ce qui ne vaut que pour une famille de documents
 (libellés, mise en page d'une fiche, contrôle entre fiches et tableaux) vit ici.
 """
 
 from . import vm_t2, vm_t2_liste
 
-SERIES = {"voies-et-moyens-t2@2021": vm_t2, "voies-et-moyens-t2@2009": vm_t2_liste}
+PARSEURS = {"voies-et-moyens-t2@2021": vm_t2, "voies-et-moyens-t2@2009": vm_t2_liste}
 
 
 def get(name):
-    """La série inscrite sous `name`, ou None pour un document sans parseur de série."""
+    """Le parseur de collection inscrit sous `name`, ou None pour un document sans parseur de collection."""
     if not name:
         return None
-    if name not in SERIES:
-        raise KeyError(f"parseur de série inconnu : {name} (connus : {', '.join(SERIES)})")
-    return SERIES[name]
+    if name not in PARSEURS:
+        raise KeyError(f"parseur de collection inconnu : {name} (connus : {', '.join(PARSEURS)})")
+    return PARSEURS[name]

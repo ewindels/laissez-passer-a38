@@ -177,7 +177,7 @@ def appliquer(blocks, records, voisins, page_texts, refus=(), rederiver=None):
     une correction à la main, avec le nom de la règle (`regle`) au lieu d'un numéro. Plusieurs coquilles
     dans le même champ se corrigent en plusieurs tours, jusqu'à ce qu'il n'y en ait plus.
 
-    `page_texts` : {page: texte brut du PDF}. `rederiver` : la fonction de la série qui recalcule ce
+    `page_texts` : {page: texte brut du PDF}. `rederiver` : la fonction du parseur de collection qui recalcule ce
     qu'un enregistrement tire d'un champ corrigé (`corrections.apply`). Rend (corrections appliquées,
     refus sans objet).
     """

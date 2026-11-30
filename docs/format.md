@@ -13,6 +13,21 @@
 5. **On garde le brut.** « ε », « nc », « nd », « - » ne sont pas des zéros. On conserve la valeur telle qu'imprimée à côté de sa version normalisée.
 6. **On publie le texte le plus juste qu'on puisse établir, pas une copie des erreurs.** Toute erreur de la source dont on est sûr se corrige : sinon, qui cherche dans le corpus doit deviner les fautes que son `grep` a manquées. Aucune correction n'est silencieuse : chaque bloc corrigé garde ce que le PDF imprime, et renvoie à sa page. On ne corrige jamais le fond (section 12).
 
+### Vocabulaire
+
+Un mot, un sens, dans la doc comme dans le code :
+
+| Mot | Sens | Exemple |
+| --- | --- | --- |
+| **document** | Un PDF publié, et ce qu'on en tire. | `plf-2026-vm-t2` |
+| **édition** | Un document d'une collection, pour un millésime. | l'édition PLF 2026 |
+| **collection** | Les documents de même nature d'un émetteur, le plus souvent les éditions successives d'une publication annuelle. Une **revue de collection** traite ensemble ses éditions. | `plf/voies-et-moyens-t2` |
+| **parseur de collection** | Ce qu'une collection ajoute au parseur générique (`lpa38/parseur/`) : ses fiches, ses contrôles. Inscrit dans `lpa38/collection/`, désigné par `parseur` dans le catalogue, avec la mise en page qu'il lit. | `voies-et-moyens-t2@2021` |
+| **fiche**, **enregistrement** | Une fiche est imprimée dans le document ; son enregistrement en donne les champs typés (section 8). | la fiche 110256 |
+| **série** | Une donnée suivie d'un document à l'autre, recalculée à partir des enregistrements (section 9). Jamais un ensemble de documents. | le coût de la mesure 110256, de 2004 à 2026 |
+
+Les valeurs du format (statuts, natures, états, noms de contrôle) s'écrivent en ASCII, en minuscules, avec des tirets : `non-chiffre`, `controle-admis`. On les tape dans un shell, on les cherche avec `grep`. On choisit donc des mots qui se lisent sans leurs accents : `admis`, `conforme`, pas « accepte » ni « controle », qu'on lirait comme des verbes.
+
 ## 2. Arborescence
 
 ```
@@ -27,7 +42,7 @@ corpus/
       entites.jsonl      mentions d'entités reconnues (optionnel)
 referentiels/
   emetteurs.json        institutions qui publient (Cour des comptes, DGFiP…)
-  collections.json      séries de documents (Voies et moyens tome 2…)
+  collections.json      collections de documents (Voies et moyens tome 2…)
   entites/              dispositifs, textes de loi, articles de code…
 series/
   <serie>/<cle>.json    données agrégées d'un document à l'autre
@@ -76,7 +91,7 @@ Un `doc-id` est court, lisible, en minuscules, et ne change jamais :
 | Cour des comptes, rapport 2025 sur le DPE | `ccomptes-2025-dpe` | `cour-des-comptes/rapports-publics` |
 | PLFSS 2026, annexe 3 | `plfss-2026-a3` | `plfss/annexe-3` |
 
-Forme générale : `<emetteur>-<millésime>-<sujet>`. Pour une série annuelle, le millésime est celui du texte (PLF 2026), pas l'année de publication (octobre 2025).
+Forme générale : `<emetteur>-<millésime>-<sujet>`. Pour une collection annuelle, le millésime est celui du texte (PLF 2026), pas l'année de publication (octobre 2025).
 
 ### Blocs et tableaux
 
@@ -130,7 +145,7 @@ https://laissez-passer-a38.fr/d/plf-2026-vm-t2#p061-b04
   },
 
   "verification": {
-    "statut": "controle",
+    "statut": "conforme",
     "controles": [
       { "nom": "couverture-texte", "resultat": "ok", "detail": "99,7 % des caractères du PDF retrouvés dans les blocs" },
       { "nom": "pagination", "resultat": "ok" },
@@ -153,8 +168,8 @@ https://laissez-passer-a38.fr/d/plf-2026-vm-t2#p061-b04
 
 **`verification.statut`**, du plus faible au plus fort :
 - `brut` : extrait ; au moins un contrôle en avertissement au-dessus de son seuil (section 11).
-- `accepte` : les contrôles en avertissement restent sous leur seuil, et chacun a son signalement `controle-accepte` (section 11). Publiable : le défaut est rare, et il est noté pour la revue de série.
-- `controle` : tous les contrôles automatiques passent (les écarts de la source reconnus sont listés).
+- `admis` : les contrôles en avertissement restent sous leur seuil, et chacun a son signalement `controle-admis` (section 11). Publiable : le défaut est rare, et il est noté pour la revue de collection.
+- `conforme` : tous les contrôles automatiques passent (les écarts de la source reconnus sont listés).
 - `relu` : un humain a comparé l'extraction au PDF. On note qui et quand.
 
 ## 5. `blocs.jsonl`
@@ -239,7 +254,7 @@ emetteur: direction-legislation-fiscale
 millesime: 2026
 source: https://www.budget.gouv.fr/….pdf
 sha256: …
-statut: controle
+statut: conforme
 ---
 
 <!-- page 61 -->
@@ -426,7 +441,7 @@ Les référentiels donnent un identifiant à ce qui revient d'un document à l'a
 
 ## 11. Contrôles automatiques
 
-Un document passe en `controle` quand toutes ces vérifications passent, en `accepte` quand celles qui échouent restent sous leur seuil (plus bas) :
+Un document passe en `conforme` quand toutes ces vérifications passent, en `admis` quand celles qui échouent restent sous leur seuil (plus bas) :
 
 | Contrôle | Ce qu'il vérifie |
 | --- | --- |
@@ -439,10 +454,10 @@ Un document passe en `controle` quand toutes ces vérifications passent, en `acc
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
 | `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » ne comptent pas ; la somme part du dernier groupe ou du dernier total. Une colonne avec « nc » ou « nd » n'est pas vérifiable. Les écarts sont dans `controles.json` (`totaux`). |
 | `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît dans `ecarts_reconnus` (section 12). Les écarts sont dans `controles.json` (`chiffrages`). |
-| `continuite-serie` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `serie`). Avertissement si un code de tableau n'est un numéro de la série qu'avec un zéro de tête (« 40101 » pour « 040101 »), si un numéro de fiche n'a pas la longueur habituelle, ou si l'édition lit moins de 80 % des fiches de ses voisines (le parseur ne reconnaît pas ses fiches : jamais accepté). Les éditions voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. |
-| `rapprochement-editions` | Pour une collection annuelle, l'édition comparée à la précédente et à la suivante. Deux défauts : une **fiche absente** (la mesure est dans les deux voisines, le document cite son numéro, mais aucune fiche n'est lue ; une mesure citée dans la section « Déclassements » du document est sortie de la liste cette année-là : elle est comptée à part, pour information) et un **champ isolé** (un champ stable, donné par la série dans `CHAMPS_STABLES`, diffère ici alors que les deux voisines s'accordent). Les intitulés se comparent sans leur typographie (casse, accent d'une majuscule, apostrophes, « oe », ponctuation, espaces), mais avec leur orthographe : une lettre ou un accent qui diffère est un écart. Un écart mal lu se règle dans le parseur, jamais en recopiant la valeur des voisines. Une faute de la source dans un texte, quand les voisines impriment la bonne forme, se corrige (section 12) : l'écart disparaît. Le fond (une année, un programme) et un vrai changement d'une seule édition ne se corrigent pas : ils se reconnaissent dans `ecarts_reconnus` (`numero`, `champ`, `"fiche"` pour une fiche absente). Une édition au bout de la série n'est pas contrôlée. Les écarts sont dans `controles.json` (`rapprochements`). |
+| `continuite-collection` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `continuite`). Avertissement si un code de tableau n'est un numéro de la collection qu'avec un zéro de tête (« 40101 » pour « 040101 »), si un numéro de fiche n'a pas la longueur habituelle, ou si l'édition lit moins de 80 % des fiches de ses voisines (le parseur ne reconnaît pas ses fiches : jamais admis). Les éditions voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. |
+| `rapprochement-editions` | Pour une collection annuelle, l'édition comparée à la précédente et à la suivante. Deux défauts : une **fiche absente** (la mesure est dans les deux voisines, le document cite son numéro, mais aucune fiche n'est lue ; une mesure citée dans la section « Déclassements » du document est sortie de la liste cette année-là : elle est comptée à part, pour information) et un **champ isolé** (un champ stable, donné par la collection dans `CHAMPS_STABLES`, diffère ici alors que les deux voisines s'accordent). Les intitulés se comparent sans leur typographie (casse, accent d'une majuscule, apostrophes, « oe », ponctuation, espaces), mais avec leur orthographe : une lettre ou un accent qui diffère est un écart. Un écart mal lu se règle dans le parseur, jamais en recopiant la valeur des voisines. Une faute de la source dans un texte, quand les voisines impriment la bonne forme, se corrige (section 12) : l'écart disparaît. Le fond (une année, un programme) et un vrai changement d'une seule édition ne se corrigent pas : ils se reconnaissent dans `ecarts_reconnus` (`numero`, `champ`, `"fiche"` pour une fiche absente). Une édition au bout de la collection n'est pas contrôlée. Les écarts sont dans `controles.json` (`rapprochements`). |
 
-**Accepter un avertissement rare.** Un document n'attend pas d'être parfait pour entrer : un défaut rare se note, et se règle plus tard avec ceux des autres éditions (revue de série, skill `revue-serie`). Un contrôle en avertissement est accepté s'il reste strictement sous son seuil (`lpa38/acceptation.py`, `SEUILS`) :
+**Admettre un avertissement rare.** Un document n'attend pas d'être parfait pour entrer : un défaut rare se note, et se règle plus tard avec ceux des autres éditions (revue de collection, skill `revue-collection`). Un contrôle en avertissement est admis s'il reste strictement sous son seuil (`lpa38/admission.py`, `SEUILS`) :
 
 | Contrôle | Mesure | Seuil |
 | --- | --- | --- |
@@ -451,11 +466,11 @@ Un document passe en `controle` quand toutes ces vérifications passent, en `acc
 | `pagination` | pages sans bloc non reconnues / pages | 1 % |
 | `ordre-lecture` | avertissements de lecture / fiches | 1 % |
 | `totaux-tableaux` | tableaux dont un total ne retombe pas / tableaux | 1 % |
-| `continuite-serie` | codes sans zéro de tête et numéros de longueur inhabituelle / fiches | 1 % |
+| `continuite-collection` | codes sans zéro de tête et numéros de longueur inhabituelle / fiches | 1 % |
 | `coherence-chiffrages` | écarts non reconnus / fiches | 1 % |
 | `rapprochement-editions` | fiches absentes citées et champs isolés non reconnus / fiches présentes dans les trois éditions | 1 % |
 
-`empreinte`, `corrections`, `attentes` et `signalements` ne s'acceptent jamais : ils gardent la surcouche du dépôt. `lpa38 accepter <doc-id>` écrit un signalement `controle-accepte` par contrôle accepté, avec son `detail` exact, et retire ceux qui n'ont plus lieu. Si le détail change (une régression, ou un défaut en partie réglé), le document repasse en `brut` jusqu'à ce qu'on relance `lpa38 accepter` : le signalement dit toujours ce qui reste. Le contrôle `acceptation` résume ce qui est accepté, et ce qui ne l'est pas.
+`empreinte`, `corrections`, `attentes` et `signalements` ne s'admettent jamais : ils gardent la surcouche du dépôt. `lpa38 admettre <doc-id>` écrit un signalement `controle-admis` par contrôle admis, avec son `detail` exact, et retire ceux qui n'ont plus lieu. Si le détail change (une régression, ou un défaut en partie réglé), le document repasse en `brut` jusqu'à ce qu'on relance `lpa38 admettre` : le signalement dit toujours ce qui reste. Le contrôle `admission` résume ce qui est admis, et ce qui ne l'est pas.
 
 `controles.json` donne aussi la couverture page par page. Quand une page perd ou gagne des caractères, `manquants_car` et `en_trop_car` les listent (« é×3 1×2 ) »), pour trouver le passage sans script.
 
@@ -463,8 +478,8 @@ Un document passe en `controle` quand toutes ces vérifications passent, en `acc
 
 ### Corriger au fil de l'eau
 
-On ne lance pas de relecture pour chercher les fautes de la source. On corrige celles qu'on croise : en construisant un document, en revue de série, en rapprochant deux éditions. Celui qui en voit une la règle sur place, de l'une de deux façons :
-- **une règle**, si l'erreur revient (même forme dans plusieurs passages ou plusieurs éditions) et se décrit sans nommer le document. Elle s'applique d'office à chaque construction, comme les coquilles de forme (plus bas). Une règle de portée large se vérifie sur tous les documents : on l'écrit plutôt en revue de série ;
+On ne lance pas de relecture pour chercher les fautes de la source. On corrige celles qu'on croise : en construisant un document, en revue de collection, en rapprochant deux éditions. Celui qui en voit une la règle sur place, de l'une de deux façons :
+- **une règle**, si l'erreur revient (même forme dans plusieurs passages ou plusieurs éditions) et se décrit sans nommer le document. Elle s'applique d'office à chaque construction, comme les coquilles de forme (plus bas). Une règle de portée large se vérifie sur tous les documents : on l'écrit plutôt en revue de collection ;
 - **une correction à la main**, si le cas est précis. Elle coûte une commande, autant qu'un signalement : on la fait tout de suite, même dans une session d'entrée.
 
 Croiser les éditions est la meilleure preuve : quand l'édition 2015 imprime correctement l'intitulé que l'édition 2016 écorche, la correction est sûre. Ce qu'on n'est pas sûr de corriger se signale.
@@ -473,11 +488,11 @@ Croiser les éditions est la meilleure preuve : quand l'édition 2015 imprime co
 
 On se pose une question : **ce cas reviendra-t-il dans un autre document ?**
 
-- **Règle du parseur** quand le défaut vient d'une convention : une convention typographique générale (gras dans un paragraphe, tableau coupé par une page, notes entre crochets), ou la mise en page de toute une série (les fiches des *Voies et moyens*). Le test : on peut décrire la règle sans nommer le document.
+- **Règle du parseur** quand le défaut vient d'une convention : une convention typographique générale (gras dans un paragraphe, tableau coupé par une page, notes entre crochets), ou la mise en page de toute une collection (les fiches des *Voies et moyens*). Le test : on peut décrire la règle sans nommer le document.
 - **Correction à la main** quand c'est un accident propre à un document : une cellule mal rangée, un en-tête ambigu dans la source, un défaut d'extraction sur une page. Si la règle ne se justifie que par « page 17 de ce PDF… », c'est une correction.
 - **Entre les deux**, un cas vu une seule fois mais qui pourrait revenir : on le corrige à la main, et on en fait une règle la deuxième fois qu'on le croise.
 
-**Un défaut déjà vu se règle, il ne se reconduit pas, mais en revue de série.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant : c'est moins cher de régler un défaut une fois pour dix éditions que dix fois. La revue de série (skill `revue-serie`) reprend les signalements de tout le corpus : « même défaut qu'en 2022 » y est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on met à jour ce qui, dans ces documents, cite un identifiant qui a bougé (attentes, corrections, `ecarts_reconnus`, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut-extraction`, dans **chaque** document touché, et on le retire quand il est réglé.
+**Un défaut déjà vu se règle, il ne se reconduit pas, mais en revue de collection.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant : c'est moins cher de régler un défaut une fois pour dix éditions que dix fois. La revue de collection (skill `revue-collection`) reprend les signalements de tout le corpus : « même défaut qu'en 2022 » y est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on met à jour ce qui, dans ces documents, cite un identifiant qui a bougé (attentes, corrections, `ecarts_reconnus`, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut-extraction`, dans **chaque** document touché, et on le retire quand il est réglé.
 
 Toute nouvelle règle du parseur s'accompagne d'une **attente**, pour que le cas reste réglé.
 
@@ -500,7 +515,7 @@ Les corrections vivent hors du dossier généré, dans `corrections/<doc-id>.jso
   ```
 - **`nature`** :
   - `extraction` quand l'outil s'est trompé ;
-  - `coquille-source` quand le PDF imprime une coquille de forme (virgule ou espace absente, virgule décimale perdue, numéro de la série sans son zéro de tête, en-tête ambigu) et qu'on la corrige pour la lecture ;
+  - `coquille-source` quand le PDF imprime une coquille de forme (virgule ou espace absente, virgule décimale perdue, numéro de la collection sans son zéro de tête, en-tête ambigu) et qu'on la corrige pour la lecture ;
   - `orthographe-source` quand le PDF imprime une faute de frappe évidente, et qu'on la corrige pour la lecture (voir plus bas).
 
 **Ce qu'une `coquille-source` ne touche pas :**
@@ -527,13 +542,13 @@ Une ligne de `--lot` a les mêmes clés : `{"cible": "p026-t1", "champ": "lignes
 
 ### Les coquilles corrigées d'office
 
-Les coquilles de forme courantes (numéro de la série sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante, « œ » imprimé avec un autre glyphe) sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main. Rien n'est écrit dans `corrections/` : une règle améliorée vaut aussitôt pour tout le corpus. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/virgule"`) au lieu d'un numéro. Elles portent sur le texte, les cellules des tableaux et les champs des fiches.
+Les coquilles de forme courantes (numéro de la collection sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante, « œ » imprimé avec un autre glyphe) sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main. Rien n'est écrit dans `corrections/` : une règle améliorée vaut aussitôt pour tout le corpus. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/virgule"`) au lieu d'un numéro. Elles portent sur le texte, les cellules des tableaux et les champs des fiches.
 
-**Une correction d'un champ de fiche** (à la main ou d'office) vaut aussi pour l'enregistrement qui en est tiré : le passage changé est remplacé dans chaque texte de la fiche qui le contient (`beneficiaires.brut`, `references[0].article`…), et la fiche note la correction, avec `report_de`. Ce qui dérive du texte se recalcule (`rederiver` de la série) : l'`entite` d'une référence suit son article corrigé, elle ne se corrige pas.
+**Une correction d'un champ de fiche** (à la main ou d'office) vaut aussi pour l'enregistrement qui en est tiré : le passage changé est remplacé dans chaque texte de la fiche qui le contient (`beneficiaires.brut`, `references[0].article`…), et la fiche note la correction, avec `report_de`. Ce qui dérive du texte se recalcule (`rederiver` du parseur de collection) : l'`entite` d'une référence suit son article corrigé, elle ne se corrige pas.
 
 Un changement des règles qui touche les fiches change aussi les comparaisons entre éditions (`rapprochement-editions` lit les éditions voisines dans `corpus/`) : reconstruis **deux fois** avant de lire les statuts.
 
-On ne relit pas ces corrections une à une. `lpa38 coquilles` les relève sur tout le corpus, par règle et par forme (la classe des mots autour du signe : `a,Aa`, `A.A`), **les formes rares d'abord** : une forme vue une fois est plus suspecte qu'une forme vue quarante fois. En revue de série, on lit le haut de la liste. Un faux positif s'écarte par un **refus**, dans `corrections/<doc-id>.jsonl` :
+On ne relit pas ces corrections une à une. `lpa38 coquilles` les relève sur tout le corpus, par règle et par forme (la classe des mots autour du signe : `a,Aa`, `A.A`), **les formes rares d'abord** : une forme vue une fois est plus suspecte qu'une forme vue quarante fois. En revue de collection, on lit le haut de la liste. Un faux positif s'écarte par un **refus**, dans `corrections/<doc-id>.jsonl` :
 
 ```json
 {"id": 4, "refuser": "point", "bloc": "p012-b03", "passage": "M.Dupont", "motif": "Initiale d'un nom, pas une fin de phrase."}
@@ -556,7 +571,7 @@ Si le PDF imprime bien la faute, on la corrige (`--nature orthographe-source`) *
 - le mot imprimé n'existe pas (« dépenes », « fiscalles »), ou un mot est répété (« de de ») ;
 - il n'a qu'une correction possible, et le sens ne change pas.
 
-Cela vaut aussi pour un intitulé officiel (le nom d'un dispositif, d'un programme), un nom propre ou une citation juridique, **quand la forme correcte est prouvée** : imprimée ailleurs dans le document, ou dans une autre édition de la série. C'est là que la correction sert le plus : on cherche ces intitulés, on les compare d'une édition à l'autre, et une faute casse le rapprochement. Sans forme prouvée, ils restent tels quels, et se signalent.
+Cela vaut aussi pour un intitulé officiel (le nom d'un dispositif, d'un programme), un nom propre ou une citation juridique, **quand la forme correcte est prouvée** : imprimée ailleurs dans le document, ou dans une autre édition de la collection. C'est là que la correction sert le plus : on cherche ces intitulés, on les compare d'une édition à l'autre, et une faute casse le rapprochement. Sans forme prouvée, ils restent tels quels, et se signalent.
 
 On ne touche jamais :
 - au style, à une tournure, à la ponctuation discutable ;
@@ -604,8 +619,8 @@ Ce qu'on a vu dans un document, et qu'aucune correction, attente ou écart recon
   - `particularite-source` : le PDF imprime quelque chose d'inhabituel, et l'extraction le rend fidèlement (une note sans appel, des appels sans notes).
   - `limite-format` : le PDF porte une information que le format ne rend pas (un fond grisé, une couleur qui a un sens).
   - `defaut-extraction` : la sortie s'écarte du PDF, et ce n'est pas encore réglé. À retirer quand c'est réglé.
-  - `controle-accepte` : un contrôle en avertissement, sous son seuil (section 11). Écrit par `lpa38 accepter`, jamais à la main ; il porte `controle` et `detail` au lieu d'une cible.
-  - `a-trancher` : une décision qui revient à l'humain (un choix de format, une politique de correction). On ne l'attend pas pour finir le document : la question est notée ici, et tranchée en revue de série.
+  - `controle-admis` : un contrôle en avertissement, sous son seuil (section 11). Écrit par `lpa38 admettre`, jamais à la main ; il porte `conforme` et `detail` au lieu d'une cible.
+  - `a-trancher` : une décision qui revient à l'humain (un choix de format, une politique de correction). On ne l'attend pas pour finir le document : la question est notée ici, et tranchée en revue de collection.
   - `a-classer` : rien de ce qui précède.
 - `etiquette` est libre, en minuscules et tirets (`note-sans-appel`). Avant d'en créer une, regarde celles qui existent (`lpa38 signalements`) et reprends-la si le cas est le même : c'est elle qui regroupe les cas d'un document à l'autre.
 
@@ -618,7 +633,7 @@ python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]   # 
 
 `signaler` refuse une cible introuvable, une nature inconnue ou un constat vide. À chaque construction, le contrôle `signalements` vérifie que chaque cible existe encore : une cible perdue veut dire qu'un identifiant a bougé, ou que le défaut est réglé. Le contrôle passe alors en avertissement, jusqu'à ce qu'on mette le signalement à jour ou qu'on le retire. Les signalements et leur cible sont recopiés dans `controles.json`.
 
-**Les reclasser en revue de série** (skill `revue-serie`). `lpa38 signalements` regroupe les cas par nature, puis par étiquette, avec le nombre de documents. Une étiquette qui revient dans plusieurs documents demande mieux qu'un signalement :
+**Les reclasser en revue de collection** (skill `revue-collection`). `lpa38 signalements` regroupe les cas par nature, puis par étiquette, avec le nombre de documents. Une étiquette qui revient dans plusieurs documents demande mieux qu'un signalement :
 - un `defaut-extraction` récurrent : une règle du parseur ;
 - une `incoherence-source` d'un même genre : un contrôle déterministe, avec ses `ecarts_reconnus` ;
 - une `limite-format` : un champ du format (section 14) ;
@@ -646,7 +661,7 @@ Comme toute la sortie est dans git, la vraie revue d'un changement du parseur re
 
 ### La relecture par un modèle
 
-La revue de série (skill `revue-serie`) fait relire le Markdown d'un échantillon de pages, avec en plus l'identifiant `{#id}` à la fin de chaque bloc (dans les lots seulement, pas dans `texte.md`), par des agents légers (`relecteur-lot`), qui signalent ce qui *a l'air* d'un défaut. Chaque constat est ensuite tranché sur le texte brut du PDF (`lpa38 revue-constats`, puis `lpa38 revue-verdict`). Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. Ce qu'un outil vérifie sans modèle (couverture, totaux, chiffrages, codes de la série, coquilles de forme) n'est pas demandé aux relecteurs. On leur demande ce qu'un outil voit mal : une incohérence interne, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice` : ce qui, dans le texte, fait penser à un défaut. Les pages viennent de plusieurs éditions : on relit une série, pas chaque document à son entrée. La relecture ne modifie pas le corpus : l'agent `finisseur` transforme ensuite les constats confirmés en corrections et en signalements. Un genre de constat qui revient devient, si possible, un contrôle déterministe : il vérifie alors chaque document sans modèle.
+La revue de collection (skill `revue-collection`) fait relire le Markdown d'un échantillon de pages, avec en plus l'identifiant `{#id}` à la fin de chaque bloc (dans les lots seulement, pas dans `texte.md`), par des agents légers (`relecteur-lot`), qui signalent ce qui *a l'air* d'un défaut. Chaque constat est ensuite tranché sur le texte brut du PDF (`lpa38 revue-constats`, puis `lpa38 revue-verdict`). Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. Ce qu'un outil vérifie sans modèle (couverture, totaux, chiffrages, codes de la collection, coquilles de forme) n'est pas demandé aux relecteurs. On leur demande ce qu'un outil voit mal : une incohérence interne, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice` : ce qui, dans le texte, fait penser à un défaut. Les pages viennent de plusieurs éditions : on relit une collection, pas chaque document à son entrée. La relecture ne modifie pas le corpus : l'agent `finisseur` transforme ensuite les constats confirmés en corrections et en signalements. Un genre de constat qui revient devient, si possible, un contrôle déterministe : il vérifie alors chaque document sans modèle.
 
 ## 13. Sources HTML
 

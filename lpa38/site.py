@@ -7,12 +7,12 @@ import shutil
 
 import pymupdf
 
-from . import depot, series, sortie
+from . import collection, depot, sortie
 from .markdown import apply_marks
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
 ASSETS = os.path.join(os.path.dirname(__file__), "assets")
-STATUTS = {"brut": "Brut", "accepte": "Accepté", "controle": "Contrôlé", "relu": "Relu"}
+STATUTS = {"brut": "Brut", "admis": "Admis", "conforme": "Conforme", "relu": "Relu"}
 
 
 def esc(s):
@@ -281,10 +281,10 @@ def build_site(entries, root):
             sortie.write_csv(t, os.path.join(csv_dir, f"{tid}.csv"))
         doc = pymupdf.open(src)
         sizes = {p.number + 1: [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc}
-        serie = series.get(e.get("parseur"))
-        has_data = bool(records) and hasattr(serie, "site")
+        parseur_c = collection.get(e.get("parseur"))
+        has_data = bool(records) and hasattr(parseur_c, "site")
         if has_data:
-            serie.site(d, meta, records)
+            parseur_c.site(d, meta, records)
         with open(os.path.join(d, "index.html"), "w") as f:
             f.write(_reader(meta, blocks, tables, records, sizes, has_data))
         cards.append(

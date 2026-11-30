@@ -17,7 +17,7 @@ Deux formes :
 Trois natures (`nature`) :
 - `extraction` (par défaut) : l'outil s'est trompé ;
 - `coquille-source` : le PDF imprime une coquille de forme (virgule, zéro de tête d'un numéro de la
-  série, espace absente…), on la corrige pour la lecture. Jamais une espace de millier (la valeur est
+  collection, espace absente…), on la corrige pour la lecture. Jamais une espace de millier (la valeur est
   dans `valeurs`), ni une notation constante de la source ;
 - `orthographe-source` : le PDF imprime une faute de frappe sûre (mot inexistant ou répété, une seule
   correction possible, sens inchangé). Un intitulé officiel, un nom propre ou une citation juridique
@@ -25,8 +25,8 @@ Trois natures (`nature`) :
 Dans les deux derniers cas, l'original reste noté dans le bloc et affiché.
 
 Une correction du titre d'une fiche vaut aussi pour son `intitule`, une correction d'un de ses champs
-(`champs[2].valeur`) pour les textes de l'enregistrement qui en sont tirés (`_report_champs`) ; la
-série recalcule ensuite ce qui en dérive (`rederiver`).
+(`champs[2].valeur`) pour les textes de l'enregistrement qui en sont tirés (`_report_champs`) ; le
+parseur de collection recalcule ensuite ce qui en dérive (`rederiver`).
 
 Le même fichier garde les refus des coquilles corrigées d'office au build (`coquilles.py`) : une ligne
 `{"refuser": "point", "bloc": "p007-b09", "passage": "M.Dupont", "motif": "…"}` empêche la règle
@@ -138,7 +138,7 @@ def find_target(c, blocks_by_id, records_by_num):
 def apply(corrections, blocks, records, rederiver=None):
     """Applique les corrections. Renvoie un état par correction : appliquee, obsolete, introuvable.
 
-    `rederiver(fiche)` (facultatif, fourni par la série) recalcule ce qu'un enregistrement tire d'un
+    `rederiver(fiche)` (facultatif, fourni par le parseur de collection) recalcule ce qu'un enregistrement tire d'un
     champ corrigé (l'`entite` d'une référence, par exemple)."""
     by_id = {b["id"]: b for b in blocks}
     by_num = {r["numero"]: r for r in records if "numero" in r}
@@ -241,7 +241,7 @@ def _passage_change(avant, apres):
 def _report_champs(c, nature, avant, apres, recs, rederiver):
     """Une correction d'un champ de fiche vaut aussi pour l'enregistrement qui en est tiré : le passage
     changé est remplacé dans chaque texte de la fiche qui le contient une fois (`brut`, `article`…),
-    puis la série recalcule ce qui en dérive. La fiche note la correction, avec `report_de`."""
+    puis le parseur de collection recalcule ce qui en dérive. La fiche note la correction, avec `report_de`."""
     if not isinstance(avant, str) or not isinstance(apres, str):
         return []
     old, new = _passage_change(avant, apres)

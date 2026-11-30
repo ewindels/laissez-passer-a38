@@ -1,13 +1,13 @@
 ---
 name: nouveau-document
-description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus Laissez-passer A38, un document seul ou toute une série d'éditions (« plf-2006 à 2019 vm-t2 », « plf*-vm-t2 ») : retrouver leur source officielle, puis `lpa38 ingerer` (catalogue, construction, coquilles, attentes, acceptation, sans agent). Des agents metteur-au-point ne servent que pour les documents qui restent `brut`, un par contrôle, pour toutes les éditions à la fois. À utiliser dès qu'on demande d'ajouter, d'intégrer ou de traiter un ou des documents dans laissez-passer-a38.
+description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus Laissez-passer A38, un document seul ou toute une collection (« plf-2006 à 2019 vm-t2 », « plf*-vm-t2 ») : retrouver leur source officielle, puis `lpa38 ingerer` (catalogue, construction, coquilles, attentes, admission, sans agent). Des agents metteur-au-point ne servent que pour les documents qui restent `brut`, un par contrôle, pour toutes les éditions à la fois. À utiliser dès qu'on demande d'ajouter, d'intégrer ou de traiter un ou des documents dans laissez-passer-a38.
 ---
 
 # Faire entrer des documents dans le corpus
 
-**Le coût se règle par série, pas par document.** Une édition d'une série connue entre sans modèle : `lpa38 ingerer` fait tout. Un agent ne travaille que sur ce qui dépasse les seuils (`docs/format.md`, section 11), et pour **toutes les éditions à la fois** : une règle vue dans dix éditions se compte, une règle vue dans une seule se devine. Ce qui reste sous les seuils est signalé, et se règle en **revue de série** (skill `revue-serie`).
+**Le coût se règle par collection, pas par document.** Une édition d'une collection connue entre sans modèle : `lpa38 ingerer` fait tout. Un agent ne travaille que sur ce qui dépasse les seuils (`docs/format.md`, section 11), et pour **toutes les éditions à la fois** : une règle vue dans dix éditions se compte, une règle vue dans une seule se devine. Ce qui reste sous les seuils est signalé, et se règle en **revue de collection** (skill `revue-collection`).
 
-**Un document ou une série par session. Pas de commit** : l'humain relit et commite. Tu ne lis ni `docs/format.md`, ni `docs/parseur.md`, ni le code. Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python` (à créer au besoin : `python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt`). Ce skill ne demande que des commandes : un modèle léger suffit pour la session.
+**Un document ou une collection par session. Pas de commit** : l'humain relit et commite. Tu ne lis ni `docs/format.md`, ni `docs/parseur.md`, ni le code. Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python` (à créer au besoin : `python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt`). Ce skill ne demande que des commandes : un modèle léger suffit pour la session.
 
 ## 1. Retrouver les PDF et leur source officielle
 
@@ -18,32 +18,32 @@ description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus
 
 ## 2. `lpa38 ingerer`
 
-**Une autre édition de la même série est déjà au catalogue ?** Donne tous les identifiants en une commande :
+**Une autre édition de la même collection est déjà au catalogue ?** Donne tous les identifiants en une commande :
 
 ```bash
 .venv/bin/python -m lpa38 ingerer plf-{2006..2019}-vm-t2
 ```
 
-Chaque document s'inscrit au catalogue sur le modèle de l'édition construite la plus proche de sa série ; la commande part des éditions déjà construites, et chaque document sert de modèle au suivant. Pour un document seul, tu peux nommer le modèle : `--depuis <doc-id>`. **La première lecture d'un PDF prend environ deux minutes** (ses tableaux sont ensuite en cache) : pour plus de trois documents, lance la commande en arrière-plan (Bash, `run_in_background`) et attends sa fin, sans la sonder.
+Chaque document s'inscrit au catalogue sur le modèle de l'édition construite la plus proche de sa collection ; la commande part des éditions déjà construites, et chaque document sert de modèle au suivant. Pour un document seul, tu peux nommer le modèle : `--depuis <doc-id>`. **La première lecture d'un PDF prend environ deux minutes** (ses tableaux sont ensuite en cache) : pour plus de trois documents, lance la commande en arrière-plan (Bash, `run_in_background`) et attends sa fin, sans la sonder.
 
-Sinon (première édition d'une série), ajoute d'abord l'entrée à la main sur le modèle de `plf-2026-vm-t2` (identifiant et collection : `docs/format.md`, section 3 ; `parseur` vide pour le parseur générique), puis `lpa38 ingerer <doc-id>`. Une série de fiches sans parseur dédié se construit d'abord en générique : propose à l'humain d'écrire le parseur dans une session à part.
+Sinon (première édition d'une collection), ajoute d'abord l'entrée à la main sur le modèle de `plf-2026-vm-t2` (identifiant et collection : `docs/format.md`, section 3 ; `parseur` vide pour le parseur générique), puis `lpa38 ingerer <doc-id>`. Une série de fiches sans parseur dédié se construit d'abord en générique : propose à l'humain d'écrire le parseur dans une session à part.
 
-Pour chaque document, la commande le construit (la construction corrige d'office les coquilles de la source), reprend les attentes de l'édition voisine, signale chaque contrôle en avertissement sous son seuil (`controle-accepte`), et reconstruit les éditions liées. Elle rend le statut de chacun et un bilan. Complète ensuite la provenance vérifiée dans `catalogue.json`, puis reconstruis (`lpa38 build <doc-id>…`).
+Pour chaque document, la commande le construit (la construction corrige d'office les coquilles de la source), reprend les attentes de l'édition voisine, signale chaque contrôle en avertissement sous son seuil (`controle-admis`), et reconstruit les éditions liées. Elle rend le statut de chacun et un bilan. Complète ensuite la provenance vérifiée dans `catalogue.json`, puis reconstruis (`lpa38 build <doc-id>…`).
 
-- **Tous `controle` ou `accepte`** : c'est fini. Passe à l'étape 4.
+- **Tous `conforme` ou `admis`** : c'est fini. Passe à l'étape 4.
 - **Des `brut`** : un contrôle dépasse son seuil. Étape 3.
 
 ## 3. Seulement pour les documents `brut` : les `metteur-au-point`
 
-**Regroupe par contrôle**, pas par document : pour chaque contrôle au-dessus de son seuil (la ligne `acceptation` de chaque document `brut`), la liste des documents touchés. Traite d'abord `continuite-serie` (des fiches non lues changent tous les autres contrôles), puis les autres, du contrôle qui touche le plus de documents au moins.
+**Regroupe par contrôle**, pas par document : pour chaque contrôle au-dessus de son seuil (la ligne `admission` de chaque document `brut`), la liste des documents touchés. Traite d'abord `continuite-collection` (des fiches non lues changent tous les autres contrôles), puis les autres, du contrôle qui touche le plus de documents au moins.
 
 Pour chaque groupe, lance **un** agent neuf, outil Agent, `subagent_type: "metteur-au-point"`, au premier plan, **l'un après l'autre** (deux agents en même temps se gêneraient dans `lpa38/`). Son message, en quelques lignes :
 
 > Contrôle : `<nom>`. Documents au-dessus du seuil : `<doc-id>` (<détail>), `<doc-id>` (<détail>)… Éditions au point les plus proches : `<doc-id>`.
 
-Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, avec leurs attentes, et signale le reste. Quand il a rendu la main, relance `lpa38 ingerer` sur **tous** les documents encore `brut` (la commande refait l'acceptation sur la nouvelle sortie), puis refais les groupes : une règle en règle souvent plusieurs.
+Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, avec leurs attentes, et signale le reste. Quand il a rendu la main, relance `lpa38 ingerer` sur **tous** les documents encore `brut` (la commande refait l'admission sur la nouvelle sortie), puis refais les groupes : une règle en règle souvent plusieurs.
 
-**Ne reprends jamais un agent** avec SendMessage. Un groupe qu'un agent n'a pas fait baisser ne se relance pas : ses documents restent `brut`, avec la raison qu'il donne. Ce qu'un agent laisse (une question pour l'humain, un chantier du format, un défaut non réglé) est dans les signalements (`a-trancher`, `defaut-extraction`) : la revue de série s'en chargera.
+**Ne reprends jamais un agent** avec SendMessage. Un groupe qu'un agent n'a pas fait baisser ne se relance pas : ses documents restent `brut`, avec la raison qu'il donne. Ce qu'un agent laisse (une question pour l'humain, un chantier du format, un défaut non réglé) est dans les signalements (`a-trancher`, `defaut-extraction`) : la revue de collection s'en chargera.
 
 ## 4. Rendre compte
 
@@ -51,11 +51,11 @@ En quelques lignes, à partir de la sortie de `ingerer` :
 
 - le statut de chaque document (le bilan) ; pour un document seul, ses nombres : pages, blocs, enregistrements ;
 - ce qui reste dans `a_completer` ;
-- les contrôles acceptés, et ce qui dépasse encore les seuils ;
+- les contrôles admis, et ce qui dépasse encore les seuils ;
 - le nombre de coquilles corrigées d'office ;
 - s'il y a eu des agents : leurs règles, les documents qu'elles ont fait passer, leur effet sur les autres documents ;
 - les signalements `a-trancher` : les questions pour l'humain ;
-- pour une série : propose la revue de série (skill `revue-serie`) dans une session à part ;
+- pour une collection : propose la revue de collection (skill `revue-collection`) dans une session à part ;
 - les fichiers à relire avant le commit (`git status --short`).
 
 Ne commite pas.

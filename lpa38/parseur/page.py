@@ -1,4 +1,4 @@
-"""Une page sans parseur de série : sommaire, ou blocs et tableaux dans l'ordre de lecture."""
+"""Une page sans parseur de collection : sommaire, ou blocs et tableaux dans l'ordre de lecture."""
 
 import collections
 

@@ -4,15 +4,15 @@
 
 ## Organisation
 
-- `lpa38/parseur/` : le parseur générique. Il ne connaît aucune série. `source.py` (lecture PyMuPDF, filets, cache des tableaux), `geometrie.py` (rangées, filets verticaux, séparations de colonnes), `texte.py`, `zones.py` (en-tête, pied, décalage des pages), `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py` (le modèle de tableau), `grilles.py` (repérer un tableau et lire ses rangées), `page.py` (`generic_page`), `recollement.py` (ce qu'un changement de page coupe), `liens.py`, `profil.py` (les mesures de mise en page), `regles.py` (le compteur des règles).
-- `lpa38/series/` : les parseurs de série, avec leurs contrôles et leurs pages du site. L'interface est décrite dans `lpa38/series/__init__.py`. Ce qui ne vaut que pour une famille de documents va ici, pas dans `parseur/`.
+- `lpa38/parseur/` : le parseur générique. Il ne connaît aucune collection. `source.py` (lecture PyMuPDF, filets, cache des tableaux), `geometrie.py` (rangées, filets verticaux, séparations de colonnes), `texte.py`, `zones.py` (en-tête, pied, décalage des pages), `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py` (le modèle de tableau), `grilles.py` (repérer un tableau et lire ses rangées), `page.py` (`generic_page`), `recollement.py` (ce qu'un changement de page coupe), `liens.py`, `profil.py` (les mesures de mise en page), `regles.py` (le compteur des règles).
+- `lpa38/collection/` : les parseurs de collection, avec leurs contrôles et leurs pages du site. L'interface est décrite dans `lpa38/collection/__init__.py`. Ce qui ne vaut que pour une famille de documents va ici, pas dans `parseur/`.
 - `lpa38/depot.py` : chemins des PDF et empreintes.
 
 ## Où mettre une nouvelle règle
 
 - **Dans `parseur/`**, seulement si elle se décrit par la position, la taille, le style ou les filets, sans nommer un document ni citer son texte. Elle appelle `compte("nom-de-la-regle")` là où elle agit.
-- **Dans `series/<série>/`**, si elle tient à une famille de documents : ses libellés, la mise en page de ses fiches, ses contrôles.
-- **Dans le profil**, si seule une mesure change (en-tête plus haut, filets plus courts, autre couleur de texte) : `PROFIL = {...}` dans la série, ou `"profil": {...}` dans l'entrée du catalogue. Jamais une condition sur un document dans le code, jamais une constante changée pour tout le corpus. Les champs sont dans `parseur/profil.py`.
+- **Dans `collection/<collection>/`**, si elle tient à une famille de documents : ses libellés, la mise en page de ses fiches, ses contrôles.
+- **Dans le profil**, si seule une mesure change (en-tête plus haut, filets plus courts, autre couleur de texte) : `PROFIL = {...}` dans le parseur de collection, ou `"profil": {...}` dans l'entrée du catalogue. Jamais une condition sur un document dans le code, jamais une constante changée pour tout le corpus. Les champs sont dans `parseur/profil.py`.
 - **Dans `corrections/`**, si c'est un accident d'un seul document.
 
 `lpa38 regles` montre combien de fois chaque règle a agi, par document. Une règle marquée « ? » n'a agi qu'une ou deux fois dans tout le corpus : vérifie qu'elle est bien générale, sinon fais-en une correction.
@@ -22,7 +22,7 @@
 `build.py` › `build()` fait, dans l'ordre :
 
 1. `source.page_lines` sur chaque page : les lignes, leurs spans et leur style.
-2. `parseur.is_card_page` : les pages de fiches (parseur de série : `vm_t2` pour les fiches depuis le PLF 2020, `vm_t2_liste` pour les listes des PLF 2006 à 2019).
+2. `parseur.is_card_page` : les pages de fiches (parseur de collection : `vm_t2` pour les fiches depuis le PLF 2020, `vm_t2_liste` pour les listes des PLF 2006 à 2019).
 3. `source.page_tables` sur les autres pages : les tableaux de PyMuPDF. **C'est l'étape lente** (≈ 0,5 s par page). Elle est gardée en cache sur disque (`dist/cache/tables/`), et `source.prefetch_tables` calcule d'abord en parallèle, un processus par cœur, les pages qui n'y sont pas. Le modèle ONNX que `find_tables` fait tourner est limité à un fil (`_UnFil`) : sinon chaque page prend tous les cœurs sans aller plus vite.
 4. `titres.heading_styles` : la taille du corps et les tailles de titres, mesurées sur tout le document.
 5. Page par page : `parseur.parse_page` (fiches) ou `page.generic_page` (le reste). Puis `merge_tables_across_pages` et `merge_across_pages` recollent ce qu'un changement de page a coupé.
@@ -69,20 +69,20 @@
 | Rangée coupée en deux en haut de page : son début (une seule cellule) pris pour l'en-tête ou recollé à la page précédente | `starts_split_row`, `merge_tables_across_pages` | `parseur/recollement.py`, `parseur/tableaux.py` |
 | En-tête courant sur plusieurs lignes resté dans le corps | `mark_running_header`, `zone` | `parseur/zones.py` |
 | Numéros de page imprimés décalés | `page_offset` | `parseur/zones.py` |
-| Champ de fiche mal lu, libellé séparé de sa valeur | `_parse_card`, `_rows` | `series/vm_t2/__init__.py` |
-| Libellé centré sur une valeur de plusieurs lignes, libellé sur deux lignes | `_left_fields`, `_blocks_by_gap` | `series/vm_t2/__init__.py` |
-| Fiche non reconnue : numéro seul à gauche, intitulé à sa droite (PLF 2022), ou aligné en haut sur un intitulé de plusieurs lignes (PLF 2020) | `side_titles`, `is_title` | `series/vm_t2/__init__.py` |
-| Fiche coupée par un changement de page : ses derniers champs, en haut de la page suivante, restés en paragraphes (PLF 2020) | `_card_continuation`, `suite_fiche` (appelé dans `build.py`) | `series/vm_t2/__init__.py` |
-| Grille du coût : nature imprimée dans une cellule fusionnée sur deux années, ou grille sans rangée de valeurs (PLF 2020) | `_parse_card` | `series/vm_t2/__init__.py` |
-| Montant, année, bénéficiaires mal interprétés | `parse_amount`, `parse_year`, `parse_beneficiaires` | `series/vm_t2/__init__.py` |
-| Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes (`CODES`) | `series/vm_t2/__init__.py` |
-| Même article, deux `entite` différentes (dont la subdivision entre parenthèses « 150-0 A (I,§3) », PLF 2006 et 2007) | `entity_article`, `_subdivision` | `series/vm_t2/__init__.py` |
-| Mesures en liste (PLF 2006 à 2019, série `voies-et-moyens-t2@2009`) : pages reconnues (y compris sous un en-tête réimprimé réduit aux colonnes d'années), mesure mal découpée, ligne « non reconnue » | `is_card_page`, `parse_page`, `_close` | `series/vm_t2_liste/__init__.py` |
-| En-tête de colonnes réimprimé (rubrique, années, « N° de la mesure ») : années lues seules ou dans l'intitulé de colonne (PLF 2006 à 2008), rubrique sur deux lignes | `_is_header_row`, `_header` | `series/vm_t2_liste/__init__.py` |
-| Mesure dont les montants ressemblent à des années (« 11 02 14 … 1860 1970 2000 ») lue comme un en-tête réimprimé : une rangée qui commence par un numéro de mesure n'est jamais un en-tête | `_is_header_row` | `series/vm_t2_liste/__init__.py` |
-| Libellé de mesure non reconnu, libellé sur deux lignes (« Missions et programmes / à titre subsidiaire : »), valeur mal interprétée | `LABELS`, `TWO_LINES`, `_fill` | `series/vm_t2_liste/__init__.py` |
-| Mesure dont la fiche n'imprime aucune référence (PLF 2016, modalités de calcul) : articles lus dans les tables de correspondance « Articles du Code… » du document, une référence par liste (lignes tournées fusionnées) ; appelée dans `build.py` | `references_tables` | `series/vm_t2_liste/__init__.py` |
-| Mesure sans méthode ni fiabilité imprimées : note de l'enregistrement, pas un avertissement | `_note_missing`, `_missing_warning` | `series/vm_t2_liste/__init__.py` |
+| Champ de fiche mal lu, libellé séparé de sa valeur | `_parse_card`, `_rows` | `collection/vm_t2/__init__.py` |
+| Libellé centré sur une valeur de plusieurs lignes, libellé sur deux lignes | `_left_fields`, `_blocks_by_gap` | `collection/vm_t2/__init__.py` |
+| Fiche non reconnue : numéro seul à gauche, intitulé à sa droite (PLF 2022), ou aligné en haut sur un intitulé de plusieurs lignes (PLF 2020) | `side_titles`, `is_title` | `collection/vm_t2/__init__.py` |
+| Fiche coupée par un changement de page : ses derniers champs, en haut de la page suivante, restés en paragraphes (PLF 2020) | `_card_continuation`, `suite_fiche` (appelé dans `build.py`) | `collection/vm_t2/__init__.py` |
+| Grille du coût : nature imprimée dans une cellule fusionnée sur deux années, ou grille sans rangée de valeurs (PLF 2020) | `_parse_card` | `collection/vm_t2/__init__.py` |
+| Montant, année, bénéficiaires mal interprétés | `parse_amount`, `parse_year`, `parse_beneficiaires` | `collection/vm_t2/__init__.py` |
+| Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes (`CODES`) | `collection/vm_t2/__init__.py` |
+| Même article, deux `entite` différentes (dont la subdivision entre parenthèses « 150-0 A (I,§3) », PLF 2006 et 2007) | `entity_article`, `_subdivision` | `collection/vm_t2/__init__.py` |
+| Mesures en liste (PLF 2006 à 2019, parseur `voies-et-moyens-t2@2009`) : pages reconnues (y compris sous un en-tête réimprimé réduit aux colonnes d'années), mesure mal découpée, ligne « non reconnue » | `is_card_page`, `parse_page`, `_close` | `collection/vm_t2_liste/__init__.py` |
+| En-tête de colonnes réimprimé (rubrique, années, « N° de la mesure ») : années lues seules ou dans l'intitulé de colonne (PLF 2006 à 2008), rubrique sur deux lignes | `_is_header_row`, `_header` | `collection/vm_t2_liste/__init__.py` |
+| Mesure dont les montants ressemblent à des années (« 11 02 14 … 1860 1970 2000 ») lue comme un en-tête réimprimé : une rangée qui commence par un numéro de mesure n'est jamais un en-tête | `_is_header_row` | `collection/vm_t2_liste/__init__.py` |
+| Libellé de mesure non reconnu, libellé sur deux lignes (« Missions et programmes / à titre subsidiaire : »), valeur mal interprétée | `LABELS`, `TWO_LINES`, `_fill` | `collection/vm_t2_liste/__init__.py` |
+| Mesure dont la fiche n'imprime aucune référence (PLF 2016, modalités de calcul) : articles lus dans les tables de correspondance « Articles du Code… » du document, une référence par liste (lignes tournées fusionnées) ; appelée dans `build.py` | `references_tables` | `collection/vm_t2_liste/__init__.py` |
+| Mesure sans méthode ni fiabilité imprimées : note de l'enregistrement, pas un avertissement | `_note_missing`, `_missing_warning` | `collection/vm_t2_liste/__init__.py` |
 | Page qui n'imprime que son en-tête courant comptée « sans bloc » | `build` (`seulement_entete`) | `build.py` |
 | `valeurs` d'un tableau (nombre ou `null` par cellule) | `table_values` | `controles.py` |
 | Rendu Markdown (alignement, légende, liens de note) | `render_markdown`, `_table`, `table_caption` | `markdown.py` |
@@ -91,15 +91,15 @@
 
 | Besoin | Où |
 | --- | --- |
-| Contrôles `totaux-tableaux`, `continuite-serie`, `pagination` (et ses pages reconnues) | `controles.py` |
-| Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; fiches voisines lues par `fiches_voisines` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py`, `__main__.py` ; champs comparés : `CHAMPS_STABLES` de la série (`series/vm_t2/coherence.py`) |
+| Contrôles `totaux-tableaux`, `continuite-collection`, `pagination` (et ses pages reconnues) | `controles.py` |
+| Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; fiches voisines lues par `fiches_voisines` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py`, `__main__.py` ; champs comparés : `CHAMPS_STABLES` du parseur de collection (`collection/vm_t2/coherence.py`) |
 | Coquilles de forme (zéro de tête, virgule, n°, point, œ mal encodé), corrigées d'office au build si le PDF imprime le passage ; refus (`refuser`) ; relevé par forme (`lpa38 coquilles`) | `coquilles.py` (`appliquer`, `forme`), `build.py`, `outils.py` (`coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
-| Correction d'un champ de fiche reportée sur l'enregistrement (`sources.champs`, `champs_suite`), puis `entite` recalculée | `corrections.py` (`_report_champs`), série : `rederiver` (`series/vm_t2/__init__.py`) |
+| Correction d'un champ de fiche reportée sur l'enregistrement (`sources.champs`, `champs_suite`), puis `entite` recalculée | `corrections.py` (`_report_champs`), parseur de collection : `rederiver` (`collection/vm_t2/__init__.py`) |
 | Commandes `page`, `diff-corpus`, `regles`, `attentes-trier`, `attentes-ajouter` ; entrée du catalogue et attentes de départ pour `ingerer` | `outils.py` |
-| Commandes `ingerer` et `accepter` | `__main__.py` (`cmd_ingerer`, `cmd_accepter`) |
-| Statut `accepte` : seuils des contrôles, signalements `controle-accepte` | `acceptation.py` |
+| Commandes `ingerer` et `admettre` | `__main__.py` (`cmd_ingerer`, `cmd_admettre`) |
+| Statut `admis` : seuils des contrôles, signalements `controle-admis` | `admission.py` |
 | Relecture : lots, constats, verdicts | `revue.py` |
 | Signalements (`signaler`, `signalements`) et leur contrôle | `signalements.py` |
 

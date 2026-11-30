@@ -21,8 +21,8 @@ from ...parseur.texte import join_lines, union
 from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone
 from ..vm_t2 import parse_beneficiaires, parse_year, \
-    parse_amount, slug, entity_article, rederiver  # noqa: F401 (rederiver : interface de série)
-from ..vm_t2 import CHAMPS_STABLES, controles, site  # noqa: F401  (contrôles et pages du site de la série)
+    parse_amount, slug, entity_article, rederiver  # noqa: F401 (rederiver : interface de collection)
+from ..vm_t2 import CHAMPS_STABLES, controles, site  # noqa: F401  (contrôles et pages du site de la collection)
 
 # Numéro de la mesure : « 120101 », ou « 12 01 01 » (PLF 2006 à 2008).
 NUMERO = re.compile(r"^\s*(\d{6}|\d\d \d\d \d\d)(?:\s+(.*))?$")
@@ -61,7 +61,7 @@ YEAR_HEAD = re.compile(r"^\s*(?:(?:Résultat|[EÉ]valuation|Chiffrage|estimé|po
 # Références : abréviations imprimées dans « Réf. CGI : 81-19° bis »
 REF_CODES = {"CGI": "cgi", "LPF": "lpf", "CD": "cdouanes", "CSS": "css"}
 
-# Ce que la série a mis dans la pile des titres (rubriques, intertitres) : la profondeur des titres
+# Ce que le parseur a mis dans la pile des titres (rubriques, intertitres) : la profondeur des titres
 # du document se mesure sans eux.
 _MINE = set()
 _INTER = set()

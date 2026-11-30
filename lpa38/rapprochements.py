@@ -20,13 +20,13 @@ Ce qu'on fait d'un écart dépend de sa cause (docs/format.md, sections 11 et 12
   pas, on le reconnaît dans `ecarts_reconnus` (`{"controle": "rapprochement-editions",
   "numero": "…", "champ": "…", "pourquoi": "…"}` ; `"champ": "fiche"` pour une fiche absente).
 
-Les champs comparés sont donnés par la série (`CHAMPS_STABLES` : nom → fonction (fiche,
+Les champs comparés sont donnés par le parseur de collection (`CHAMPS_STABLES` : nom → fonction (fiche,
 millésime) → valeur comparable, ou None si le champ manque). Ils effacent la typographie
 (casse, apostrophe, « oe », ponctuation), jamais l'orthographe : une lettre ou un accent qui
 diffère reste un écart.
 
 Les voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. Une
-édition au bout de la série (une seule voisine) n'est pas contrôlée : on ne saurait pas laquelle
+édition au bout de la collection (une seule voisine) n'est pas contrôlée : on ne saurait pas laquelle
 des deux se trompe.
 """
 
@@ -87,7 +87,7 @@ def rapprochement_editions(entry, records, blocks, fiches_voisines, champs, know
         return {"nom": NOM, "resultat": "non-lance", "detail": "pas de fiches à rapprocher"}, {}
     if not prec or not suiv:
         return {"nom": NOM, "resultat": "non-lance",
-                "detail": "il faut les deux éditions voisines construites (édition au bout de la série)"}, {}
+                "detail": "il faut les deux éditions voisines construites (édition au bout de la collection)"}, {}
     mill = entry.get("millesime")
     fp, fs = prec["fiches"], suiv["fiches"]
     nums = {r["numero"] for r in records if r.get("numero")}
@@ -148,7 +148,7 @@ def rapprochement_editions(entry, records, blocks, fiches_voisines, champs, know
 
 
 def mesure(details):
-    """(défauts non reconnus, fiches comparées) pour l'acceptation."""
+    """(défauts non reconnus, fiches comparées) pour l'admission."""
     if not details:
         return None
     d = sum(1 for e in details["fiches_absentes"] + details["champs_isoles"] if not e["reconnu"])

@@ -1,6 +1,6 @@
 ---
 name: finisseur
-description: Tranche les constats d'une relecture par des modèles (Haiku) pour un ou plusieurs documents du corpus Laissez-passer A38, sur le texte brut du PDF, et les transforme en corrections et en signalements. Rend la liste des défauts qui demandent une règle du parseur. Lancé par le skill revue-serie (étape 3).
+description: Tranche les constats d'une relecture par des modèles (Haiku) pour un ou plusieurs documents du corpus Laissez-passer A38, sur le texte brut du PDF, et les transforme en corrections et en signalements. Rend la liste des défauts qui demandent une règle du parseur. Lancé par le skill revue-collection (étape 3).
 tools: Bash, Read, Write, Edit
 model: sonnet
 effort: medium
@@ -55,7 +55,7 @@ Désigne une rangée par sa clé (`lignes[1=130302][0]`), pas par son rang. Une 
 
 Le reste devient des **signalements**, en un appel par document (`lpa38 signaler <doc-id> --lot …`) : `incoherence-source` sans contrôle, `particularite-source`, `limite-format`, `a-trancher`, et **`defaut-extraction` pour chaque constat `regle-parseur`**, avec une étiquette qui décrit le défaut sans nommer le document. Reprends une étiquette existante quand le cas est le même (`lpa38 signalements | grep -i <mot>`).
 
-Reconstruis : `.venv/bin/python -m lpa38 build <doc-id>…`, puis `.venv/bin/python -m lpa38 accepter <doc-id>…`.
+Reconstruis : `.venv/bin/python -m lpa38 build <doc-id>…`, puis `.venv/bin/python -m lpa38 admettre <doc-id>…`.
 
 ## 3. Rendre compte
 

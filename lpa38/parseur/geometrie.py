@@ -1,6 +1,6 @@
 """Géométrie de la page : positions des lignes, rangées visuelles, filets verticaux, séparations de colonnes.
 
-Des outils sans règle de lecture : ils servent aux blocs, aux tableaux et aux parseurs de série.
+Des outils sans règle de lecture : ils servent aux blocs, aux tableaux et aux parseurs de collection.
 """
 
 import pymupdf

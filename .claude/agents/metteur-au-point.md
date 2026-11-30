@@ -1,6 +1,6 @@
 ---
 name: metteur-au-point
-description: Écrit les règles du parseur de Laissez-passer A38 pour un défaut précis donné dans le message : un contrôle qui dépasse son seuil dans un ou plusieurs documents (skill nouveau-document, étape 3), ou une étiquette de signalement qui revient dans plusieurs documents (skill revue-serie). Écrit les attentes de ses règles, signale le reste, rend la main en cinq lignes.
+description: Écrit les règles du parseur de Laissez-passer A38 pour un défaut précis donné dans le message : un contrôle qui dépasse son seuil dans un ou plusieurs documents (skill nouveau-document, étape 3), ou une étiquette de signalement qui revient dans plusieurs documents (skill revue-collection). Écrit les attentes de ses règles, signale le reste, rend la main en cinq lignes.
 tools: Bash, Read, Write, Edit
 model: opus
 effort: medium
@@ -8,7 +8,7 @@ effort: medium
 
 # Écrire les règles du parseur pour un défaut précis
 
-Le message te donne le travail : soit un contrôle au-dessus de son seuil dans un ou plusieurs documents, soit une étiquette de signalement à régler dans plusieurs documents. **Tu ne fais que ça.** Pas de relecture par des modèles, pas de coquilles, pas de corrections à la main, pas de polissage : sous les seuils, un défaut se signale et attend la revue de série (`docs/format.md`, section 11).
+Le message te donne le travail : soit un contrôle au-dessus de son seuil dans un ou plusieurs documents, soit une étiquette de signalement à régler dans plusieurs documents. **Tu ne fais que ça.** Pas de relecture par des modèles, pas de coquilles, pas de corrections à la main, pas de polissage : sous les seuils, un défaut se signale et attend la revue de collection (`docs/format.md`, section 11).
 
 **Règles du dépôt** (`AGENTS.md`) : `corpus/` est généré, on n'y touche pas à la main. Toute modification du parseur se vérifie sur **tous** les documents. Pas de commit.
 
@@ -26,7 +26,7 @@ Les contrôles, leur sens et leurs seuils : `docs/format.md`, section 11 (lis se
 
 **Pour examiner une page**, n'écris pas de script : `lpa38 page <doc-id> <n> [--pdf] [--complet]`. `--spans` donne chaque ligne avec sa position, sa taille et sa police, `--filets` les traits dessinés, et `--y 300-520` limite les deux à une bande. Pour un bloc : `lpa38 voir <doc-id> <bloc> [champ]`. L'image (`lpa38 revue-pages <doc-id> <n>`, puis lis le PNG) seulement si le texte ne suffit pas.
 
-**Plusieurs éditions d'une série ?** Commence par l'édition la plus proche d'une édition au point : sa mise en page diffère le moins. Après chaque règle, regarde ce qu'elle fait aux autres (`lpa38 build <doc-id>… | grep -v "^   ·"`) avant d'ouvrir leurs pages. Si un groupe d'éditions a une autre mise en page, la règle peut être une mesure de profil (`docs/parseur.md`), une variante de la série, ou une nouvelle série inscrite dans `lpa38/series/__init__.py` et donnée dans le champ `parseur` de ces éditions du catalogue.
+**Plusieurs éditions d'une collection ?** Commence par l'édition la plus proche d'une édition au point : sa mise en page diffère le moins. Après chaque règle, regarde ce qu'elle fait aux autres (`lpa38 build <doc-id>… | grep -v "^   ·"`) avant d'ouvrir leurs pages. Si un groupe d'éditions a une autre mise en page, la règle peut être une mesure de profil (`docs/parseur.md`), une variante de la collection, ou une nouvelle collection inscrite dans `lpa38/collection/__init__.py` et donnée dans le champ `parseur` de ces éditions du catalogue.
 
 ## 2. Une règle, seulement si elle agit souvent
 
@@ -41,7 +41,7 @@ Pour chaque règle :
 4. `lpa38 regles` : une règle qui n'agit qu'une fois dans tout le corpus (marquée `?`) se retire.
 5. Écris son attente, toi-même, en un appel : `lpa38 attentes-ajouter <doc-id> '{"trouver": "…", "type": "tableau", "champ": "pages", "egal": [10, 11], "pourquoi": "…"}'`. Préfère `trouver` à un identifiant de bloc, une clé de rangée (`lignes[0=Total][3]`) à un rang. Le `pourquoi` dit la règle qu'elle protège.
 
-**Arrête-toi dès que le contrôle est sous son seuil dans tes documents** : `lpa38 accepter <doc-id>…` le dit (il signale ce qui reste et reconstruit). Si une édition résiste après tes règles, signale-la et rends la main : un agent neuf reprendra le groupe. En revue de série, arrête-toi quand l'étiquette est réglée partout où elle agit.
+**Arrête-toi dès que le contrôle est sous son seuil dans tes documents** : `lpa38 admettre <doc-id>…` le dit (il signale ce qui reste et reconstruit). Si une édition résiste après tes règles, signale-la et rends la main : un agent neuf reprendra le groupe. En revue de collection, arrête-toi quand l'étiquette est réglée partout où elle agit.
 
 ## 3. Signaler le reste
 
