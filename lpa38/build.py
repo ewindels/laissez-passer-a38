@@ -187,8 +187,9 @@ def build(entry, root, voisins=None, fiches_voisines=None):
     # Coquilles de la source, corrigées d'office (une règle, comptée à part), puis corrections à la main
     # (surcouche), puis attentes : toutes après le travail du parseur.
     corr, refus = corrections.split(corrections.load(entry["id"], root))
-    coq, refus_vides = coquilles.appliquer(blocks, records, voisins or {}, page_texts, refus)
-    corr_res = corrections.apply(corr, blocks, records)
+    rederiver = getattr(parser, "rederiver", None)
+    coq, refus_vides = coquilles.appliquer(blocks, records, voisins or {}, page_texts, refus, rederiver)
+    corr_res = corrections.apply(corr, blocks, records, rederiver)
     for b in blocks:
         if b["type"] == "tableau":
             b["tableau"]["valeurs"] = controles.table_values(b["tableau"])

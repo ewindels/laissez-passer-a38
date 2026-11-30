@@ -24,6 +24,10 @@ Trois natures (`nature`) :
   seulement quand la forme correcte est prouvée ailleurs. Jamais le style, un sigle ni un code.
 Dans les deux derniers cas, l'original reste noté dans le bloc et affiché.
 
+Une correction du titre d'une fiche vaut aussi pour son `intitule`, une correction d'un de ses champs
+(`champs[2].valeur`) pour les textes de l'enregistrement qui en sont tirés (`_report_champs`) ; la
+série recalcule ensuite ce qui en dérive (`rederiver`).
+
 Le même fichier garde les refus des coquilles corrigées d'office au build (`coquilles.py`) : une ligne
 `{"refuser": "point", "bloc": "p007-b09", "passage": "M.Dupont", "motif": "…"}` empêche la règle
 d'agir sur ce passage. Un refus qui ne vise plus rien est signalé, comme une correction obsolète.
@@ -131,8 +135,11 @@ def find_target(c, blocks_by_id, records_by_num):
     return None
 
 
-def apply(corrections, blocks, records):
-    """Applique les corrections. Renvoie un état par correction : appliquee, obsolete, introuvable."""
+def apply(corrections, blocks, records, rederiver=None):
+    """Applique les corrections. Renvoie un état par correction : appliquee, obsolete, introuvable.
+
+    `rederiver(fiche)` (facultatif, fourni par la série) recalcule ce qu'un enregistrement tire d'un
+    champ corrigé (l'`entite` d'une référence, par exemple)."""
     by_id = {b["id"]: b for b in blocks}
     by_num = {r["numero"]: r for r in records if "numero" in r}
     title_of = {}  # bloc de titre -> fiches dont il est le titre
@@ -140,6 +147,12 @@ def apply(corrections, blocks, records):
         src = (r.get("sources") or {}).get("titre")
         if src and "#" in src:
             title_of.setdefault(src.split("#", 1)[1], []).append(r)
+    champs_of = {}  # bloc de champs -> fiches qu'il remplit
+    for r in records:
+        for role in ("champs", "champs_suite"):
+            src = (r.get("sources") or {}).get(role)
+            if src and "#" in src:
+                champs_of.setdefault(src.split("#", 1)[1], []).append(r)
     results = []
     for c in corrections:
         res = {"id": c.get("id"), "cible": c.get("bloc") or c.get("enregistrement"), "champ": c["champ"]}
@@ -184,6 +197,10 @@ def apply(corrections, blocks, records):
             reports = _report_on_records(c, nature, avant, apres, title_of.get(c["bloc"], []))
             if reports:
                 res["reportee_sur"] = reports
+        if "bloc" in c and toks[0] == "champs":
+            reports = _report_champs(c, nature, avant, apres, champs_of.get(c["bloc"], []), rederiver)
+            if reports:
+                res["reportee_sur"] = reports
         results.append(res)
     return results
 
@@ -202,6 +219,58 @@ def _report_on_records(c, nature, avant, apres, recs):
         r.setdefault("corrections", []).append({**note, "champ": "intitule", "nature": nature,
                                                 "avant": avant, "apres": apres, "motif": c.get("motif"),
                                                 "report_de": c["bloc"]})
+        out.append(r["numero"])
+    return out
+
+
+def _passage_change(avant, apres):
+    """Le plus petit passage, en mots entiers, qui distingue `avant` de `apres` : (ancien, nouveau)."""
+    i = 0
+    while i < min(len(avant), len(apres)) and avant[i] == apres[i]:
+        i += 1
+    j = 0
+    while j < min(len(avant), len(apres)) - i and avant[-1 - j] == apres[-1 - j]:
+        j += 1
+    while i > 0 and not avant[i - 1].isspace():
+        i -= 1
+    while j > 0 and not avant[len(avant) - j].isspace():
+        j -= 1
+    return avant[i:len(avant) - j], apres[i:len(apres) - j]
+
+
+def _report_champs(c, nature, avant, apres, recs, rederiver):
+    """Une correction d'un champ de fiche vaut aussi pour l'enregistrement qui en est tiré : le passage
+    changé est remplacé dans chaque texte de la fiche qui le contient une fois (`brut`, `article`…),
+    puis la série recalcule ce qui en dérive. La fiche note la correction, avec `report_de`."""
+    if not isinstance(avant, str) or not isinstance(apres, str):
+        return []
+    old, new = _passage_change(avant, apres)
+    if not old or old == new:
+        return []
+    out = []
+    for r in recs:
+        paths = []
+
+        def walk(obj, path):
+            items = obj.items() if isinstance(obj, dict) else enumerate(obj) if isinstance(obj, list) else ()
+            for k, v in items:
+                if path == "" and k in ("sources", "corrections", "intitule", "numero") or k == "entite":
+                    continue  # l'`entite` se recalcule (`rederiver`), elle ne se corrige pas
+                p = f"{path}.{k}" if isinstance(k, str) and path else (k if isinstance(k, str) else f"{path}[{k}]")
+                if isinstance(v, str) and v.count(old) == 1:
+                    obj[k] = v.replace(old, new)
+                    paths.append(p)
+                elif isinstance(v, (dict, list)):
+                    walk(v, p)
+        walk(r, "")
+        if not paths:
+            continue
+        if rederiver:
+            rederiver(r)
+        note = {"id": c["id"]} if "id" in c else {"regle": c["regle"]}
+        for p in paths:
+            r.setdefault("corrections", []).append({**note, "champ": p, "nature": nature, "avant": old,
+                                                    "apres": new, "motif": c.get("motif"), "report_de": c["bloc"]})
         out.append(r["numero"])
     return out
 

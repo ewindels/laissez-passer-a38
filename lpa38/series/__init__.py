@@ -15,6 +15,9 @@ Et, si la série en a besoin :
 - `suite_fiche(prec, suite, sources, warnings)` : si `parse_page` renvoie un enregistrement marqué
   `_suite` (la fin d'une fiche commencée à la page précédente), `build` le lui passe avec
   l'enregistrement précédent, pour qu'elle l'y verse.
+- `rederiver(fiche)` : recalcule ce qu'un enregistrement tire d'un champ de fiche, après qu'une
+  correction (à la main, ou une coquille corrigée d'office) a changé ce champ et son texte dans la
+  fiche (`corrections._report_champs`) : l'`entite` d'une référence, par exemple.
 
 Chaque enregistrement a un `numero` unique dans le document : corrections, attentes et
 signalements le visent par lui.

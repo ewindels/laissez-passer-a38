@@ -94,6 +94,7 @@
 | Coquilles de forme (zéro de tête, virgule, n°, point), corrigées d'office au build si le PDF imprime le passage ; refus (`refuser`) ; relevé par forme (`lpa38 coquilles`) | `coquilles.py` (`appliquer`, `forme`), `build.py`, `outils.py` (`coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
+| Correction d'un champ de fiche reportée sur l'enregistrement (`sources.champs`, `champs_suite`), puis `entite` recalculée | `corrections.py` (`_report_champs`), série : `rederiver` (`series/vm_t2/__init__.py`) |
 | Commandes `page`, `diff-corpus`, `regles`, `attentes-trier`, `attentes-ajouter` ; entrée du catalogue et attentes de départ pour `ingerer` | `outils.py` |
 | Commandes `ingerer` et `accepter` | `__main__.py` (`cmd_ingerer`, `cmd_accepter`) |
 | Statut `accepte` : seuils des contrôles, signalements `controle-accepte` | `acceptation.py` |

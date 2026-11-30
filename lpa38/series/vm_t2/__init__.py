@@ -188,6 +188,14 @@ def entity_article(art):
     return re.sub(r"[\s\-]+", "-", a).strip("-")
 
 
+def rederiver(rec):
+    """Après la correction d'un champ (`corrections.apply`) : l'`entite` de chaque référence suit son
+    `article` corrigé. Le code (« cgi: ») ne change pas."""
+    for ref in rec.get("references") or []:
+        if ref.get("article") and ref.get("entite") and ":" in ref["entite"]:
+            ref["entite"] = ref["entite"].split(":", 1)[0] + ":" + entity_article(ref["article"])
+
+
 def parse_reference(raw):
     """Une référence de fiche : le code cité et l'article. Les espaces insécables (« code\xa0général
     \xa0des\xa0impôts », PLF 2024) comptent comme des espaces ; `brut` garde le texte imprimé."""

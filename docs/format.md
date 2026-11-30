@@ -527,7 +527,11 @@ Une ligne de `--lot` a les mêmes clés : `{"cible": "p026-t1", "champ": "lignes
 
 ### Les coquilles corrigées d'office
 
-Les coquilles de forme courantes (numéro de la série sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main. Rien n'est écrit dans `corrections/` : une règle améliorée vaut aussitôt pour tout le corpus. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/virgule"`) au lieu d'un numéro.
+Les coquilles de forme courantes (numéro de la série sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main. Rien n'est écrit dans `corrections/` : une règle améliorée vaut aussitôt pour tout le corpus. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/virgule"`) au lieu d'un numéro. Elles portent sur le texte, les cellules des tableaux et les champs des fiches.
+
+**Une correction d'un champ de fiche** (à la main ou d'office) vaut aussi pour l'enregistrement qui en est tiré : le passage changé est remplacé dans chaque texte de la fiche qui le contient (`beneficiaires.brut`, `references[0].article`…), et la fiche note la correction, avec `report_de`. Ce qui dérive du texte se recalcule (`rederiver` de la série) : l'`entite` d'une référence suit son article corrigé, elle ne se corrige pas.
+
+Un changement des règles qui touche les fiches change aussi les comparaisons entre éditions (`rapprochement-editions` lit les éditions voisines dans `corpus/`) : reconstruis **deux fois** avant de lire les statuts.
 
 On ne relit pas ces corrections une à une. `lpa38 coquilles` les relève sur tout le corpus, par règle et par forme (la classe des mots autour du signe : `a,Aa`, `A.A`), **les formes rares d'abord** : une forme vue une fois est plus suspecte qu'une forme vue quarante fois. En revue de série, on lit le haut de la liste. Un faux positif s'écarte par un **refus**, dans `corrections/<doc-id>.jsonl` :
 

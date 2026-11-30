@@ -21,7 +21,7 @@ from ...parseur.texte import join_lines, union
 from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone
 from ..vm_t2 import parse_beneficiaires, parse_year, \
-    parse_amount, slug, entity_article
+    parse_amount, slug, entity_article, rederiver  # noqa: F401 (rederiver : interface de série)
 from ..vm_t2 import CHAMPS_STABLES, controles, site  # noqa: F401  (contrôles et pages du site de la série)
 
 # Numéro de la mesure : « 120101 », ou « 12 01 01 » (PLF 2006 à 2008).

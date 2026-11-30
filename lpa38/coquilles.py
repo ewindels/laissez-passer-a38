@@ -70,6 +70,15 @@ def find(blocks, records, voisins):
                         if c and rx.search(c) and controles.value(c) is None:
                             props.append({"type": kind, "bloc": b["id"], "champ": _row_path(rows, i, j),
                                           "avant": c, "apres": rx.sub(repl, c), "motif": motif})
+        elif b.get("champs"):
+            # champs d'une fiche : la valeur entière, que la correction reporte sur l'enregistrement
+            for i, c in enumerate(b["champs"]):
+                v = c.get("valeur")
+                for kind, rx, repl, motif in TEXT_RULES:
+                    if isinstance(v, str) and rx.search(v) and controles.value(v) is None:
+                        props.append({"type": kind, "bloc": b["id"], "champ": f"champs[{i}].valeur",
+                                      "avant": v, "apres": rx.sub(repl, v), "motif": motif})
+                        break
         elif isinstance(b.get("texte"), str) and b["type"] not in ("entete-page", "pied-page"):
             text = b["texte"]
             for kind, rx, repl, motif in TEXT_RULES:
@@ -154,7 +163,7 @@ def _key(p):
     return (p["bloc"], p["champ"], p["type"], _passage(p))
 
 
-def appliquer(blocks, records, voisins, page_texts, refus=()):
+def appliquer(blocks, records, voisins, page_texts, refus=(), rederiver=None):
     """Applique les coquilles de la source, comme une règle du parseur, à chaque construction.
 
     Une proposition n'est appliquée que si le texte brut du PDF imprime bien le passage, et qu'aucun
@@ -162,7 +171,9 @@ def appliquer(blocks, records, voisins, page_texts, refus=()):
     une correction à la main, avec le nom de la règle (`regle`) au lieu d'un numéro. Plusieurs coquilles
     dans le même champ se corrigent en plusieurs tours, jusqu'à ce qu'il n'y en ait plus.
 
-    `page_texts` : {page: texte brut du PDF}. Rend (corrections appliquées, refus sans objet).
+    `page_texts` : {page: texte brut du PDF}. `rederiver` : la fonction de la série qui recalcule ce
+    qu'un enregistrement tire d'un champ corrigé (`corrections.apply`). Rend (corrections appliquées,
+    refus sans objet).
     """
     by_id = {b["id"]: b for b in blocks}
     done, seen, used = [], set(), set()
@@ -187,7 +198,7 @@ def appliquer(blocks, records, voisins, page_texts, refus=()):
             todo.append(c)
         if not todo:
             break
-        for c, res in zip(todo, corrections.apply(todo, blocks, records)):
+        for c, res in zip(todo, corrections.apply(todo, blocks, records, rederiver)):
             if res["etat"] == "appliquee":
                 b = by_id[c["bloc"]]
                 done.append({"bloc": c["bloc"], "page": b.get("page"), "champ": c["champ"], "regle": c["regle"],
