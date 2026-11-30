@@ -1,0 +1,11 @@
+{
+  "document": "plf-2015-vm-t1",
+  "attentes": [],
+  "ecarts_reconnus": [
+    {
+      "controle": "pagination",
+      "pages": [146, 147, 148, 149],
+      "pourquoi": "Ces pages n'impriment, sous leur en-tête courant, qu'un tableau en image (plafonnement des taxes affectées, imprimé à la verticale), sans couche texte (vérifié sur le PDF) : leur contenu n'est pas extrait. Comme pour plf-2020-vm-t2 : reconnaître, sans OCR. Voir le signalement tableau-en-image."
+    }
+  ]
+}

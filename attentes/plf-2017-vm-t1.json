@@ -1,0 +1,20 @@
+{
+  "document": "plf-2017-vm-t1",
+  "attentes": [],
+  "ecarts_reconnus": [
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p148-t1",
+      "ligne": 34,
+      "colonne": 4,
+      "pourquoi": "Sous-total des mesures de la LFR 2015 et de la LFI 2016, colonne Plafond 2016 : le PDF imprime 2 702 413 ; la somme des lignes fait 2 434 163. La case Plafond de la ligne « Taxe sur les transactions financières » est vide dans le PDF (273 250 est dans la colonne Prévision, vérifié sur les positions)."
+    },
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p193-t1",
+      "ligne": 25,
+      "colonne": 6,
+      "pourquoi": "Total TVA : le PDF imprime 316 678 ; la somme des tranches fait 316 378 (un chiffre diffère)."
+    }
+  ]
+}

@@ -203,7 +203,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
                              f"appliquée(s) sur {len(corr_res)} ; coquilles de la source : {len(coq)} corrigée(s)"
                              + (f", {len(refus) - len(refus_vides)} refusée(s)" if refus else "")
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
-    tot_check, tot_ecarts = controles.totaux_tableaux(blocks)
+    tot_check, tot_ecarts = controles.totaux_tableaux(blocks, attentes.load_known(entry["id"], root))
     checks.append(tot_check)
     continuite_check, continuite = controles.continuite_collection(entry, records, blocks, voisins or {})
     checks.append(continuite_check)
@@ -231,7 +231,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
         "couverture-finale": (final_missing + final_extra, sum(doc_orig.values())),
         "pagination": (len([p for p in empty_pages if p not in known_pages]), doc.page_count),
         "ordre-lecture": (len(card_warn), len(records)),
-        "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts}), sum(1 for b in blocks if b["type"] == "tableau")),
+        "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts if not e.get("reconnu")}), sum(1 for b in blocks if b["type"] == "tableau")),
         "continuite-collection": (1, 0) if continuite.get("trop_peu") else
             (len(continuite.get("zero_de_tete", [])) + len(continuite.get("longueur_anormale", [])), len(records)),
         "rapprochement-editions": rapprochements.mesure(rap),

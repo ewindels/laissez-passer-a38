@@ -9,6 +9,7 @@ NUM = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[   ]\d{3})*(?:,\d+)?$|^[-−–+
 ZERO_LIKE = {"", "-", "–", "ε"}
 TOTAL = re.compile(r"(?i)^(sous-)?total")
 DONT = re.compile(r"(?i)^dont\b")
+RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
 CODE = re.compile(r"^\d{5,7}$")
 CODE_HEADER = re.compile(r"(?i)^num[ée]ro")
 
@@ -67,12 +68,77 @@ def _sum(rows, j):
     return total, n
 
 
-def totaux_tableaux(blocks):
+def _close(a, b, n):
+    return abs(a - b) <= max(1.0, 0.5 * n)
+
+
+def _collapse(seg, cols, sans_zeros=False):
+    """Les rangées qui ne sont pas des sous-totaux implicites d'une nomenclature.
+
+    Une rangée dont chaque montant (colonnes `cols`) est la somme des rangées qui la suivent
+    (« 200 » puis « 11 », « 12 », « 13 » ; une rubrique en gras puis ses lignes) est un
+    sous-total : ses lignes ne comptent pas dans le total général. On lit de bas en haut,
+    pour replier d'abord les niveaux les plus profonds ; à chaque rangée, on garde la suite de
+    lignes qui retombe le plus près de son montant. Plusieurs lignes filles doivent compter au
+    moins deux montants non nuls, et leur écart à la rangée (somme des carrés sur toutes les
+    colonnes) rester dans ce que l'arrondi explique. Une rubrique à une seule ligne (deux
+    rangées égales qui se suivent) est ambiguë : elle ne se replie que quand aucune rubrique à
+    plusieurs lignes ne le peut plus. Une rangée nulle peut être une ligne fille (« 5 » puis
+    « 0 » et « 5 ») ou séparer deux lignes égales par hasard : `sans_zeros` les retire avant de
+    replier, et le contrôle essaie les deux lectures.
+    """
+    vecs = []
+    for r in seg:
+        v = []
+        for j in cols:
+            c = r[j] if j < len(r) else ""
+            x = value(c)
+            v.append(x if x is not None else (0.0 if (c or "").strip() in ZERO_LIKE else None))
+        if not (sans_zeros and all(x == 0 for x in v)):
+            vecs.append(v)
+
+    def sweep(unique):
+        done = False
+        for k in range(len(vecs) - 2, -1, -1):
+            head = vecs[k]
+            if k + 1 >= len(vecs) or any(x is None for x in head) or not any(head):
+                continue
+            if unique:
+                if all(x is not None and abs(x - h) <= 0.5 for x, h in zip(vecs[k + 1], head)):
+                    del vecs[k + 1]
+                    done = True
+                continue
+            acc, fit, nonzero = [0.0] * len(cols), None, 0
+            for m in range(k + 1, len(vecs)):
+                if any(x is None for x in vecs[m]):
+                    break
+                acc = [a + x for a, x in zip(acc, vecs[m])]
+                nonzero += any(vecs[m])
+                err = sum((a - h) ** 2 for a, h in zip(acc, head))
+                # écart quadratique attendu de l'arrondi : (termes + 1) / 12 par colonne
+                if m > k + 1 and nonzero >= 2 and err <= (nonzero + 1) / 12 * (3 * len(cols) + 2):
+                    if fit is None or err < fit[0]:
+                        fit = (err, m)
+            if fit is not None:
+                del vecs[k + 1:fit[1] + 1]
+                done = True
+        return done
+
+    while sweep(False) or sweep(True):
+        pass
+    return vecs
+
+
+def totaux_tableaux(blocks, known=()):
     """Pour chaque rangée « Total », la somme des lignes au-dessus doit retomber dessus.
 
-    Les lignes « dont … » sont des détails, pas des termes de la somme. La somme se prend depuis
-    la dernière rangée de regroupement, ou depuis le dernier total (un total général couvre
-    plusieurs groupes). Une colonne qui contient « nc » ou « nd » n'est pas vérifiable.
+    Les lignes « dont … » et les lignes en pourcentage (« en % ») sont des détails, pas des termes
+    de la somme. La somme se prend depuis la dernière rangée de regroupement, ou depuis le dernier
+    total (un total général couvre plusieurs groupes). Deux autres lectures sont admises : le
+    total précédent plus les lignes qui suivent (tableau d'évolution : « Total 2025 », mesures,
+    « Total 2026 »), et la somme sans les lignes de détail d'un sous-total implicite
+    (`_collapse`), ou le double ou le triple du total imprimé (une nomenclature à deux ou trois
+    niveaux complets, où chaque ligne est comptée une fois par niveau). Une colonne qui contient « nc » ou « nd » n'est pas vérifiable.
     Tolérance : une demi-unité par terme (arrondis), au moins une unité.
     """
     verifies, ecarts = 0, []
@@ -83,6 +149,9 @@ def totaux_tableaux(blocks):
         since_group = since_total = 0
         for i, r in enumerate(rows):
             if TOTAL.match(_label(r)):
+                cols = [j for j in range(1, len(r)) if value(r[j]) is not None]
+                prev = rows[since_total - 1] if since_total and TOTAL.match(_label(rows[since_total - 1])) else None
+                collapsed = {}
                 for j in range(1, len(r)):
                     tv = value(r[j])
                     if tv is None:
@@ -90,14 +159,28 @@ def totaux_tableaux(blocks):
                     best, unverifiable = None, False
                     for start in sorted({since_group, since_total}):
                         seg = [x for x in rows[start:i] if not TOTAL.match(_label(x)) and not DONT.match(_label(x))
-                               and not _is_group(x)]
+                               and not RATIO.search(_label(x)) and not _is_group(x)]
                         s, n = _sum(seg, j)
                         if s is None:
                             unverifiable = True
                             continue
-                        if n < 2:
+                        ok = n >= 2 and _close(s, tv, n)
+                        if not ok and prev is not None and start == since_total and n >= 1:
+                            pv = value(prev[j]) if j < len(prev) else None
+                            if pv is not None and _close(s + pv, tv, n + 1):
+                                ok = True
+                        if not ok and n >= 4 and any(_close(s, d * tv, d * n) for d in (2, 3)):
+                            ok = True  # nomenclature à niveaux complets : chaque montant compté par niveau
+                        if not ok and n >= 2 and j in cols:
+                            for sz in (False, True):
+                                if (start, sz) not in collapsed:
+                                    collapsed[start, sz] = _collapse(seg, cols, sz)
+                                vs = [v[cols.index(j)] for v in collapsed[start, sz]]
+                                if len(vs) < n and None not in vs and _close(sum(vs), tv, len(vs)):
+                                    ok = True
+                                    break
+                        if n < 2 and not ok:
                             continue
-                        ok = abs(s - tv) <= max(1.0, 0.5 * n)
                         if best is None or ok:
                             best = (ok, s, n)
                         if ok:
@@ -112,12 +195,27 @@ def totaux_tableaux(blocks):
                 since_total = since_group = i + 1
             elif _is_group(r):
                 since_group = i + 1
+    # Un total faux dans la source (on ne corrige pas le fond) se reconnaît dans `ecarts_reconnus` :
+    # {"controle": "totaux-tableaux", "tableau": "p148-t1", "ligne": 12, "colonne": 1, "pourquoi": "…"}.
+    # Sans "colonne", toute la ligne est reconnue. Un écart reconnu reste listé, mais ne compte plus.
+    ks = [k for k in known if k.get("controle") == "totaux-tableaux"]
+    match = lambda k, e: (k.get("tableau") == e["tableau"] and k.get("ligne") == e["ligne"]
+                          and k.get("colonne", e["colonne"]) == e["colonne"])
+    for e in ecarts:
+        if any(match(k, e) for k in ks):
+            e["reconnu"] = True
+    sans_objet = [k for k in ks if not any(match(k, e) for e in ecarts)]
+    ouverts = [e for e in ecarts if not e.get("reconnu")]
+    reconnus = len(ecarts) - len(ouverts)
     check = {"nom": "totaux-tableaux",
-             "resultat": "non-lance" if not verifies else ("ok" if not ecarts else "avertissement"),
-             "detail": f"{verifies} total(s) vérifié(s), {len(ecarts)} écart(s)"
+             "resultat": "non-lance" if not verifies else ("ok" if not ouverts else "avertissement"),
+             "detail": f"{verifies} total(s) vérifié(s), {len(ouverts)} écart(s)"
                        + (" : " + ", ".join(f"{e['tableau']} ligne {e['ligne']} col. {e['colonne']} "
-                                             f"({e['total']} imprimé, {e['somme']:g} calculé)" for e in ecarts[:8])
-                          if ecarts else "")}
+                                             f"({e['total']} imprimé, {e['somme']:g} calculé)" for e in ouverts[:8])
+                          if ouverts else "")
+                       + (f" ; {reconnus} écart(s) de la source reconnu(s)" if reconnus else "")
+                       + (" ; écarts reconnus sans objet : "
+                          + ", ".join(f"{k['tableau']} ligne {k['ligne']}" for k in sans_objet) if sans_objet else "")}
     return check, ecarts
 
 

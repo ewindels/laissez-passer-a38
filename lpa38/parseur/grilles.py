@@ -206,6 +206,22 @@ def external_header_is_leftover(t, body_lines, others):
                for l in above)
 
 
+def external_header_repeats_first_row(t, rows):
+    """L'en-tête « externe » répète la première rangée : PyMuPDF y met les lignes au-dessus du
+    cadre (déjà lues en paragraphe) suivies du début de la première rangée, avec ses montants.
+    Chaque cellule non vide de l'en-tête est la cellule de la première rangée, ou en contient le
+    début (liste de mesures sans filets horizontaux, sous un intertitre ou une fin de paragraphe)."""
+    names = [clean_cell(n) for n in t.header.names]
+    if not rows or len(rows[0]) != len(names) or not any(len(n) >= 20 for n in names):
+        return False
+    for n, c in zip(names, rows[0]):
+        if not n:
+            continue
+        if not c or not (n == c or (len(c) >= 20 and c[:20] in n)):
+            return False
+    return True
+
+
 def table_item(t, grid=None, body_lines=(), segments=None, others=()):
     """Bloc tableau d'un tableau PyMuPDF, ou des rangées refaites sur ses filets (`grid_rows`).
     `others` : les cadres des autres tableaux de la page."""
@@ -221,6 +237,8 @@ def table_item(t, grid=None, body_lines=(), segments=None, others=()):
             compte("entete-externe-dans-autre-tableau")
         elif external_header_is_leftover(t, body_lines, others):
             compte("entete-externe-restes")
+        elif external_header_repeats_first_row(t, rows):
+            compte("entete-externe-repete-premiere-rangee")
         else:
             rows = [[clean_cell(n) for n in t.header.names]] + rows
     return {"type": "tableau", "bbox": [round(v, 1) for v in t.bbox], "tableau": make_table(rows)}

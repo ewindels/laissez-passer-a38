@@ -51,6 +51,7 @@
 | Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `read_tables`, `generic_page` | `parseur/source.py`, `parseur/grilles.py`, `parseur/page.py` |
 | Colonne vide alors que le PDF y imprime du texte (PyMuPDF borne les rangées par la colonne de gauche, sans cellule à droite) | `fill_missing_cells` | `parseur/grilles.py` |
 | Texte d'un tableau en double : un tableau PyMuPDF contenu dans un autre, ou un en-tête « externe » qui est la dernière rangée du tableau précédent | `read_tables`, `external_header_in_other` | `parseur/grilles.py` |
+| En-tête « externe » qui répète la première rangée (lignes au-dessus du cadre, déjà en paragraphe, suivies du début de la première mesure et de ses montants) : non gardé (règle `entete-externe-repete-premiere-rangee`) | `external_header_repeats_first_row` | `parseur/grilles.py` |
 | En-tête « externe » fait de restes (rangées d'un autre tableau, intertitre plus grand que le texte) : liste sans filets découpée en petits tableaux | `external_header_is_leftover` | `parseur/grilles.py` |
 | Ligne de la marge d'en-tête lue aussi dans un tableau (en-tête de colonnes haut sur la page) : laissée au tableau | `generic_page` | `parseur/page.py` |
 | Titres soulignés (filets plus étroits que le texte) pris pour un tableau à filets horizontaux | `ruled_tables` | `parseur/grilles.py` |
@@ -94,7 +95,8 @@
 
 | Besoin | Où |
 | --- | --- |
-| Contrôles `totaux-tableaux`, `continuite-collection`, `pagination` (et ses pages reconnues) | `controles.py` |
+| Contrôles `totaux-tableaux` (et ses totaux reconnus), `continuite-collection`, `pagination` (et ses pages reconnues) | `controles.py` |
+| `totaux-tableaux` : sous-totaux implicites d'une nomenclature (rangée égale à la somme des suivantes), repliés avant de sommer | `_collapse` dans `controles.py` |
 | Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; fiches voisines lues par `fiches_voisines` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py`, `__main__.py` ; champs comparés : `CHAMPS_STABLES` du parseur de collection (`collection/vm_t2/coherence.py`) |
 | Coquilles de forme (zéro de tête, virgule, n°, point, œ et ε mal encodés), corrigées d'office au build si le PDF imprime le passage ; refus (`refuser`) ; relevé par forme (`lpa38 coquilles`) | `coquilles.py` (`appliquer`, `forme`), `build.py`, `outils.py` (`coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |

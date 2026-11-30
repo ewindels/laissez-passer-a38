@@ -1,0 +1,20 @@
+{
+  "document": "plf-2022-vm-t1",
+  "attentes": [],
+  "ecarts_reconnus": [
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p154-t1",
+      "ligne": 10,
+      "colonne": 2,
+      "pourquoi": "Affectataires des ressources de vente de biens confisqués : le PDF imprime un TOTAL de 150,9 ; ses dix lignes, toutes extraites, font 141,5."
+    },
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p157-t1",
+      "ligne": 82,
+      "colonne": 5,
+      "pourquoi": "Ligne Total, colonne Produit 2022 : le PDF imprime 19 568 184 ; la colonne fait 19 651 488 (nomenclature à deux niveaux). Les cinq autres colonnes retombent exactement : aucune case déplacée à l'extraction."
+    }
+  ]
+}

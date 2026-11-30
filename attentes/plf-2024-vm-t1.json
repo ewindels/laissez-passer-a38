@@ -1,0 +1,13 @@
+{
+  "document": "plf-2024-vm-t1",
+  "attentes": [],
+  "ecarts_reconnus": [
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p099-t1",
+      "ligne": 3,
+      "colonne": 1,
+      "pourquoi": "Évolution des plafonds des taxes affectées : 20 218 + 0 − 1 = 20 217, alors que la ligne « Total des plafonds … LFI 2023 format 2024 » imprime 20 219."
+    }
+  ]
+}

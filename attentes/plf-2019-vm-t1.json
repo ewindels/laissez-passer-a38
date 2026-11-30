@@ -1,0 +1,13 @@
+{
+  "document": "plf-2019-vm-t1",
+  "attentes": [],
+  "ecarts_reconnus": [
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p191-t1",
+      "ligne": 25,
+      "colonne": 8,
+      "pourquoi": "Total TVA : le PDF imprime 1 986 230 ; la somme des tranches fait 1 966 230 (un chiffre diffère)."
+    }
+  ]
+}
