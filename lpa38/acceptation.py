@@ -35,6 +35,7 @@ SEUILS = {
     "continuite-serie": 0.01,       # codes sans zéro de tête et numéros de longueur inhabituelle / fiches
                                     # (une édition qui lit bien moins de fiches que ses voisines : jamais)
     "coherence-chiffrages": 0.01,   # écarts non reconnus / fiches
+    "rapprochement-editions": 0.01,  # fiches absentes citées et champs isolés non reconnus / fiches comparées
 }
 
 

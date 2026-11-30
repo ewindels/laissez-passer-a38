@@ -16,7 +16,7 @@ from ...parseur.regles import compte
 from ...parseur.texte import join_lines, union
 from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone
-from .coherence import controles  # noqa: F401  (contrôles de la série)
+from .coherence import CHAMPS_STABLES, controles  # noqa: F401  (contrôles de la série)
 
 TITLE = re.compile(r"^(\d{6})\s*[–-]\s*(.*)$")
 # Titre « latéral » (PLF 2022) : le numéro seul à gauche, l'intitulé en colonne à sa droite.

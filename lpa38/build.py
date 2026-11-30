@@ -9,7 +9,8 @@ import shutil
 
 import pymupdf
 
-from . import __version__, acceptation, attentes, controles, corrections, depot, series, signalements, sortie
+from . import __version__, acceptation, attentes, controles, corrections, depot, rapprochements, series, \
+    signalements, sortie
 from .markdown import render_markdown
 from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
 
@@ -63,8 +64,9 @@ def assign_ids(items, pno):
         it["page"] = pno
 
 
-def build(entry, root, voisins=None):
-    """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de série)."""
+def build(entry, root, voisins=None, fiches_voisines=None):
+    """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de série).
+    `fiches_voisines` : les fiches des éditions précédente et suivante (rapprochement des éditions)."""
     src = depot.source_path(root, entry["fichier_local"])
     regles.releve()  # remet le compteur à zéro
     doc = pymupdf.open(src)
@@ -194,6 +196,10 @@ def build(entry, root, voisins=None):
     checks.append(tot_check)
     serie_check, serie = controles.continuite_serie(entry, records, blocks, voisins or {})
     checks.append(serie_check)
+    rap_check, rap = rapprochements.rapprochement_editions(
+        entry, records, blocks, fiches_voisines or {}, getattr(parser, "CHAMPS_STABLES", None),
+        attentes.load_known(entry["id"], root))
+    checks.append(rap_check)
     serie_details = {}
     for check, key, details in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
         checks.append(check)
@@ -217,6 +223,7 @@ def build(entry, root, voisins=None):
         "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts}), sum(1 for b in blocks if b["type"] == "tableau")),
         "continuite-serie": (1, 0) if serie.get("trop_peu") else
             (len(serie.get("zero_de_tete", [])) + len(serie.get("longueur_anormale", [])), len(records)),
+        "rapprochement-editions": rapprochements.mesure(rap),
         "coherence-chiffrages": (len([e for e in serie_details.get("chiffrages", []) if not e.get("reconnu")]),
                                  len(records)),
     }
@@ -295,6 +302,7 @@ def build(entry, root, voisins=None):
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
                    "corrections": corr_res, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,
+                   "rapprochements": rap,
                    **serie_details, "signalements": sig_res, "regles": regles_res},
                   f, ensure_ascii=False, indent=1)
     source.flush_table_cache()

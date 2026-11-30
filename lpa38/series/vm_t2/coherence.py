@@ -1,6 +1,8 @@
 """Contrôle propre aux Voies et moyens tome 2 : le chiffrage des fiches et celui des tableaux récapitulatifs."""
 
+import json
 import re
+import unicodedata
 
 from ... import attentes
 from ...controles import CODE, CODE_HEADER, value
@@ -72,3 +74,41 @@ def coherence_chiffrages(records, blocks, known=()):
                        + (" : " + ", ".join(f"{e['numero']} ({e['tableau']} « {e['tableau_imprime']} », "
                                              f"fiche « {e['fiche_imprime']} »)" for e in open_[:6]) if open_ else "")}
     return check, ecarts
+
+
+def _norm_text(s):
+    """Forme comparable d'un intitulé : casse, accents, apostrophes, « oe », espaces, « euros »."""
+    s = s.replace("œ", "oe").replace("Œ", "oe").replace("’", "'")
+    s = unicodedata.normalize("NFKD", s.lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = re.sub(r"\beuros?\b", "€", s)
+    s = re.sub(r"[^\w€%¿]+", " ", s)
+    return " ".join(s.split())
+
+
+def _creation(r, _):
+    c = r.get("creation")
+    return None if c is None else json.dumps(c, ensure_ascii=False, sort_keys=True)
+
+
+def _references(r, _):
+    ents = sorted({x["entite"] for x in r.get("references", []) if x.get("entite")})
+    return " | ".join(ents) if ents else None
+
+
+def _annees(r, mill):
+    """Les années chiffrées, relatives au millésime : (-2, -1, 0) d'une édition à l'autre."""
+    if mill is None or not r.get("chiffrages"):
+        return None
+    return " ".join(str(c["annee"] - mill) for c in r["chiffrages"] if isinstance(c.get("annee"), int))
+
+
+# Champs qui changent rarement d'une édition à l'autre (contrôle `rapprochement-editions`).
+CHAMPS_STABLES = {
+    "intitule": lambda r, _: _norm_text(r["intitule"]) if r.get("intitule") else None,
+    "creation": _creation,
+    "references": _references,
+    "impot": lambda r, _: (r.get("rubriques") or [None])[0],
+    "programme": lambda r, _: (r.get("mission_programme") or {}).get("programme"),
+    "annees": _annees,
+}

@@ -110,35 +110,51 @@ def resolve(entry, cible, champ):
         sys.exit(f"champ introuvable dans {cible} : {champ} ({e})")
 
 
-def voisins(entry, cat):
-    """Numéros des fiches des éditions liées, tels qu'ils sont dans corpus/ (avant cette construction).
+def _editions_liees(entry, cat):
+    """(type de lien, entrée, fiches {numéro: fiche}) des éditions liées, telles qu'elles sont dans corpus/
+    (avant cette construction).
 
     Une édition liée sans fiche lue (son parseur ne la reconnaît pas encore) ne sert pas de repère :
     on suit le lien dans la même direction jusqu'à une édition qui en a.
     """
-    out = {}
     for lien in entry.get("liens", []):
         other, vus = cat.get(lien["cible"]), set()
         while other and other["id"] not in vus:
             vus.add(other["id"])
             rp = os.path.join(doc_dir(other), "enregistrements.jsonl")
-            nums = set()
+            fiches = {}
             if os.path.exists(rp):
                 with open(rp) as f:
-                    nums = {json.loads(l).get("numero") for l in f if l.strip()} - {None}
-            if nums:
-                out[other["id"]] = nums
+                    for line in f:
+                        if line.strip():
+                            r = json.loads(line)
+                            if r.get("numero"):
+                                fiches[r["numero"]] = r
+            if fiches:
+                yield lien["type"], other, fiches
                 break
             suite = next((l["cible"] for l in other.get("liens", []) if l["type"] == lien["type"]), None)
             other = cat.get(suite)
-    return out
+
+
+def voisins(entry, cat):
+    """Numéros des fiches des éditions liées : {doc-id: ensemble des numéros}."""
+    return {other["id"]: set(fiches) for _, other, fiches in _editions_liees(entry, cat)}
+
+
+def fiches_voisines(entry, cat):
+    """Fiches des éditions précédente et suivante (contrôle `rapprochement-editions`) :
+    {type de lien: {"id", "millesime", "fiches"}}."""
+    return {t: {"id": other["id"], "millesime": other.get("millesime"), "fiches": fiches}
+            for t, other, fiches in _editions_liees(entry, cat)
+            if t in ("edition-precedente", "edition-suivante")}
 
 
 def _build_one(args):
-    entry, nb = args
+    entry, nb, fv = args
     from .build import build
     t = time.time()
-    out, meta, blocks, records, warnings = build(entry, ROOT, nb)
+    out, meta, blocks, records, warnings = build(entry, ROOT, nb, fv)
     return {"id": entry["id"], "blocs": len(blocks), "enregistrements": len(records), "warnings": warnings,
             "controles": meta["verification"]["controles"], "statut": meta["verification"]["statut"],
             "duree": time.time() - t, "out": os.path.relpath(out, ROOT)}
@@ -151,7 +167,7 @@ def cmd_build(ids, cat, details=False):
     « ok » et les premiers avertissements. `--details` affiche tout.
     """
     t0 = time.time()
-    jobs = [(cat[i], voisins(cat[i], cat)) for i in ids]
+    jobs = [(cat[i], voisins(cat[i], cat), fiches_voisines(cat[i], cat)) for i in ids]
     if len(jobs) > 1:
         import concurrent.futures
         import multiprocessing

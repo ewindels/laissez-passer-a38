@@ -90,6 +90,7 @@
 | Besoin | Où |
 | --- | --- |
 | Contrôles `totaux-tableaux`, `continuite-serie`, `pagination` (et ses pages reconnues) | `controles.py` |
+| Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; fiches voisines lues par `fiches_voisines` | `rapprochements.py`, `__main__.py` ; champs comparés : `CHAMPS_STABLES` de la série (`series/vm_t2/coherence.py`) |
 | Coquilles de forme (zéro de tête, virgule, n°, point), avec le passage du PDF | `coquilles.py` (`lpa38 coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
