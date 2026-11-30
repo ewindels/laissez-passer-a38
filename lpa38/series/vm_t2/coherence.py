@@ -77,10 +77,12 @@ def coherence_chiffrages(records, blocks, known=()):
 
 
 def _norm_text(s):
-    """Forme comparable d'un intitulé : casse, accents, apostrophes, « oe », espaces, « euros »."""
-    s = s.replace("œ", "oe").replace("Œ", "oe").replace("’", "'")
-    s = unicodedata.normalize("NFKD", s.lower())
-    s = "".join(c for c in s if not unicodedata.combining(c))
+    """Forme comparable d'un intitulé : seule la typographie s'efface (casse, accent d'une majuscule,
+    apostrophes, « oe », ponctuation, espaces, « euros »). Une lettre ou un accent de minuscule qui
+    diffère reste un écart : c'est de l'orthographe, une faute à corriger quand l'autre édition
+    prouve la bonne forme (docs/format.md, section 12)."""
+    s = s.replace("œ", "oe").replace("Œ", "Oe").replace("’", "'")
+    s = "".join(unicodedata.normalize("NFD", c)[0] if c.isupper() else c for c in s).lower()
     s = re.sub(r"\beuros?\b", "€", s)
     s = re.sub(r"[^\w€%¿]+", " ", s)
     return " ".join(s.split())

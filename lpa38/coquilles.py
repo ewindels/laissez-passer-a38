@@ -7,6 +7,9 @@ pour les erreurs de la source. Ce que l'outil cherche (des écarts de forme, jam
 - `virgule` : une virgule collée entre deux mots (« alinéa,156 bis ») ;
 - `numero` : « n°2023 » pour « n° 2023 » ;
 - `point` : un point collé à la phrase suivante (« ».Toute »).
+- `oe` : un « œ » imprimé avec le glyphe d'un autre caractère (« d'ſuvres », « des ¿uvres ») : la
+  police grasse de certaines éditions l'encode mal, et le PDF imprime bien ce glyphe. Seulement devant
+  « u » et une lettre (œuvre, sœur, cœur, vœu, nœud).
 
 Un nombre sans espace de millier (« 6589 ») n'est pas une coquille à corriger : la cellule garde le
 texte imprimé, et sa valeur numérique est dans `valeurs` (tableaux) ou `valeur` (enregistrements).
@@ -34,6 +37,9 @@ TEXT_RULES = [
      "Espace absente après « n° » dans le PDF."),
     ("point", re.compile(r"(?<=[a-zà-ÿ»)])\.(?=[A-ZÀ-Ý][a-zà-ÿ])"), ". ",
      "Espace absente après le point dans le PDF."),
+    ("oe", re.compile(r"[ſ¿](?=u[a-zà-ÿ])"), "œ",
+     "Le PDF imprime « ſ » ou « ¿ » à la place de « œ » (police mal encodée) ; "
+     "les autres éditions impriment « œuvres », « sœurs »."),
 ]
 MOTIF_ZERO = ("Zéro de tête absent dans le PDF : les numéros de dépense fiscale ont six chiffres "
               "(« {attendu} » dans les fiches).")

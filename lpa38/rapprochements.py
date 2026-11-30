@@ -9,13 +9,19 @@ voisines, et que celles-ci s'accordent, c'est le plus souvent cette édition qui
 - **champ isolé** : la valeur d'un champ diffère ici, alors qu'elle est la même dans les deux
   voisines (référence perdue ou mal coupée, intitulé abîmé par l'extraction, rubrique mal lue).
 
-Un champ isolé peut aussi être un vrai changement, annulé l'année suivante, ou une incohérence de la
-source : il se reconnaît alors dans `ecarts_reconnus` (`{"controle": "rapprochement-editions",
-"numero": "…", "champ": "…", "pourquoi": "…"}` ; `"champ": "fiche"` pour une fiche absente).
+Ce qu'on fait d'un écart dépend de sa cause (docs/format.md, sections 11 et 12) :
+- **mal lu** (parseur, extraction) : une règle du parseur, ou une correction `extraction`. On ne
+  recopie jamais la valeur des voisines : la donnée doit venir du PDF de cette édition ;
+- **faute de la source dans un texte** (intitulé), quand les voisines impriment la bonne forme :
+  c'est la preuve qu'il faut, on corrige (`orthographe-source`), et l'écart disparaît ;
+- **fond** (année, programme, montant) ou **vrai changement** d'une seule édition : on ne corrige
+  pas, on le reconnaît dans `ecarts_reconnus` (`{"controle": "rapprochement-editions",
+  "numero": "…", "champ": "…", "pourquoi": "…"}` ; `"champ": "fiche"` pour une fiche absente).
 
 Les champs comparés sont donnés par la série (`CHAMPS_STABLES` : nom → fonction (fiche,
-millésime) → valeur comparable, ou None si le champ manque). Ils comparent des formes
-normalisées : une différence de typographie (apostrophe, « oe ») n'est pas un écart.
+millésime) → valeur comparable, ou None si le champ manque). Ils effacent la typographie
+(casse, apostrophe, « oe », ponctuation), jamais l'orthographe : une lettre ou un accent qui
+diffère reste un écart.
 
 Les voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. Une
 édition au bout de la série (une seule voisine) n'est pas contrôlée : on ne saurait pas laquelle
