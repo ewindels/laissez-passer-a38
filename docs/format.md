@@ -408,6 +408,7 @@ series/<serie>/
   serie.json       ce que vaut chaque colonne, édition par édition, et la preuve dans le PDF
   mesures.jsonl    une ligne par entité suivie : clé, numéros, intitulés, éditions, trous, ruptures
   points.jsonl     une ligne par point : clé, grandeur, année, nature, valeur, édition, source
+  etats.jsonl      (depenses-fiscales) une ligne par mesure et par édition : ses attributs, sous une forme commune
 ```
 
 Un fichier par sorte de contenu, pas un par clé (section 2) : un chiffre qui change bouge une ligne de `points.jsonl`. Un dossier n'a qu'un type de clé : un impôt, une mission ont chacun le leur (plus bas, « Les indicateurs agrégés »). Le fichier des entités s'appelle `mesures.jsonl` pour la série `depenses-fiscales`, `entites.jsonl` pour les autres.
@@ -468,6 +469,38 @@ Chaque fiche donne un point de grandeur `beneficiaires`, dans le même `points.j
 | depuis le PLF 2020 | La méthodologie dit : « Ce nombre concerne la dépense fiscale pour la première année chiffrée ». | `texte` | N-2 |
 
 - **Le fond reste tel quel.** Quelques nombres s'écartent de leurs voisins d'un facteur 100 ou plus. Tous ceux qu'on a vérifiés sont imprimés ainsi. Quand une seule édition s'écarte, c'est signalé (`beneficiaires-isole`). On ne recopie rien, et il n'y a pas de contrôle `aberrant` pour cette grandeur.
+
+### L'état d'une mesure, édition par édition
+
+`etats.jsonl` a une ligne par mesure et par édition : ce que la fiche imprime, sous une forme commune d'une édition à l'autre. Il est fait pour croiser les éditions sans relire 21 fichiers d'enregistrements.
+
+```json
+{"cle": "df:100101", "millesime": 2024, "edition": "plf-2024-vm-t2", "numero": "100101", "perimetre": "depense-fiscale",
+ "intitule": "Déduction des versements effectués en vue de la retraite mutualiste du combattant",
+ "impot": {"cle": "impot:impot-sur-le-revenu", "libelle": "Impôt sur le revenu"},
+ "rubriques": ["Impôt sur le revenu", "Déductions et abattements pratiqués sur le revenu global", "Déductions"],
+ "finalite": {"texte": "Aider les anciens combattants", "libelle": "finalite"},
+ "mission": {"cle": "mission:monde-combattant-memoire-et-liens-avec-la-nation", "libelle": "Anciens combattants, mémoire et liens avec la Nation", "programme": "P169", "intitule_programme": "Reconnaissance et réparation …"},
+ "missions_subsidiaires": [], "fiabilite": "bonne",
+ "methode_chiffrage": "Reconstitution de base taxable à partir de données autres que fiscales", "changement_methode": false,
+ "norme_reference": "Impôt sur le revenu au barème progressif sans application de la déduction",
+ "creation": 1941, "derniere_modification": 2001,
+ "fin_fait_generateur": {"annee": null, "bornee": false}, "fin_incidence_budgetaire": {"annee": null, "bornee": false},
+ "references": [{"entite": "cgi:156-II-5°", "texte": "code général des impôts", "article": "156-II-5°"}],
+ "categorie_beneficiaires": "menages", "observations": null, "source": "plf-2024-vm-t2#p052-b05"}
+```
+
+- **`perimetre`** : `depense-fiscale`, ou `modalite-calcul` pour une fiche de l'annexe « Chiffrages des mesures considérées comme des modalités de calcul de l'impôt » (PLF 2009 à 2019). Une modalité n'est pas une dépense fiscale : elle est hors des totaux. Ses points de coût et de bénéficiaires portent aussi `"perimetre": "modalite-calcul"` (le champ n'existe que sur eux), et la mesure liste ces éditions (`mesures.jsonl`, `modalite_calcul`). Aux PLF 2006 à 2008, les modalités sont des tableaux ; depuis le PLF 2020, des lignes grisées de la table de correspondance : jamais des fiches.
+- **`impot`** : `libelle`, la première rubrique imprimée (la casse varie d'une édition à l'autre) ; `cle`, la ligne de `depenses-fiscales-par-impot` qui reçoit la fiche, comme le contrôle `somme-impot` : la rubrique la plus fine qui est une ligne, ou la correspondance du référentiel, renommages suivis jusqu'au dernier libellé. `cle` vaut null quand aucune ligne ne convient : 162 états des PLF 2006 à 2008 (« Impôts locaux » sans sous-rubrique, « Autres impôts directs », « Autres droits indirects »). `impot` vaut null pour une modalité : l'annexe n'imprime que la sous-rubrique.
+- **`mission`** : la mission principale. `cle` est celle de `depenses-fiscales-par-mission`, renommages suivis. Le référentiel relie aussi les missions des PLF 2006 à 2008 (réorganisations de 2008 et 2009, lues sur les fiches). `programme` vaut null aux PLF 2006 à 2008, qui n'impriment pas le code. `missions_subsidiaires` : même forme (PLF 2006 à 2019).
+- **`fiabilite`** : `tres-bonne`, `bonne`, `ordre-de-grandeur` ; le masculin des PLF 2006 à 2008 (« bon ») est ramené au féminin. null quand la fiche ne l'imprime pas.
+- **`finalite`** : le texte et le libellé qui le précède (`objectif` aux PLF 2009 à 2017, `finalite` depuis le PLF 2021). Les autres éditions ne l'impriment pas.
+- **`changement_methode`** : `true` quand la fiche signale un changement de méthode de chiffrage (PLF 2008 : « Oui » ; PLF 2009 à 2019 : le libellé seul ; depuis le PLF 2020 : « x »), `false` sinon, null aux PLF 2006 et 2007 (« Depuis le PLF 2008, les dépenses concernées … sont signalées »).
+- **`fin_fait_generateur`**, **`fin_incidence_budgetaire`** : `{annee, bornee}`. « non borné », « dépense fiscale non-bornée » donnent `bornee: false`. Une forme non lue garde son `brut`, avec `bornee: null` (« NB », non défini dans le texte).
+- **`creation`**, **`derniere_modification`** : l'année, ou null.
+- **`categorie_beneficiaires`** : celle du point `beneficiaires` de la même édition. Le nombre reste dans `points.jsonl`.
+
+Rien n'y est interprété au-delà de la forme : `methode_chiffrage` et `norme_reference` restent le texte imprimé (« données DGI » aux PLF 2006 à 2008, « données déclaratives fiscales » ensuite : on ne les identifie pas).
 
 ### Identité d'une mesure
 

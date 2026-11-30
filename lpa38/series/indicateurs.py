@@ -200,6 +200,29 @@ class Renommages:
         return s
 
 
+def cle_mission(ref):
+    """La clé d'une mission lue dans une fiche : celle de la série `depenses-fiscales-par-mission` (libellé sans
+    typographie, renommages du référentiel suivis jusqu'au dernier libellé)."""
+    ren = Renommages(ref[SERIES["depenses-fiscales-par-mission"]["renommages"]]["renommages"])
+    return lambda libelle, millesime: "mission:" + ren.canon(ag.slug(ag.libelle(libelle)), millesime)
+
+
+def lignes_impot_des_etats(etats, eds, ref, entites):
+    """Remplit `impot.cle` de chaque état : la ligne de la série `depenses-fiscales-par-impot` qui reçoit la fiche,
+    comme `rattacher` (la rubrique la plus fine qui est une ligne, ou la correspondance du référentiel), mais
+    pour toutes les éditions, renommages suivis. None si aucune ligne ne convient."""
+    ren = Renommages(ref["impots"]["renommages"])
+    rub_ref = {e["rubrique"]: e["ligne"] for e in ref["impots"]["rubriques"]}
+    cles = {e["cle"] for e in entites}
+    fiche = {(ed["id"], r.get("numero")): r for ed in eds for r in ed["records"]}
+    for e in etats:
+        if not e.get("impot"):
+            continue
+        rubs = [ag.slug(x) for x in fiche[(e["edition"], e["numero"])].get("rubriques") or []]
+        e["impot"]["cle"] = next((k for x in reversed(rubs) for y in (x, rub_ref.get(x)) if y
+                                  for k in ["impot:" + ren.canon(y, e["millesime"])] if k in cles), None)
+
+
 def construire(eds, df_points, ref):
     """{serie: (entites, points, anomalies, meta)}. `eds` : les éditions (`depenses_fiscales.charger`, avec
     `path`), `df_points` : les points de la série `depenses-fiscales`."""

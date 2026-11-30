@@ -52,6 +52,12 @@
       "champ": "notes",
       "contient": "*NB : à noter que ce chiffre de 506 prend en compte l’ensemble des dépenses fiscales recensées dans la partie V de la présente annexe et inclut donc :",
       "pourquoi": "Règle renvoi-entre-tableau-et-note : le renvoi 8 en bas de la page 13 ne sépare pas le tableau par mission, recollé sur la page 14, de sa note « *NB » (appel « 506* »)."
+    },
+    {
+      "enregistrement": "110201",
+      "champ": "missions_subsidiaires.missions[1].programme",
+      "egal": "P177",
+      "pourquoi": "Les missions subsidiaires sont séparées par « ; » : parse_missions_subsidiaires lit chacune comme une mission principale, code de programme compris."
     }
   ]
 }

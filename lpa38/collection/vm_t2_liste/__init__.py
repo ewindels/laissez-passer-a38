@@ -174,12 +174,27 @@ def _parse_field(text):
 
 
 def parse_mission(raw):
-    """« Mission / Intitulé du programme (P134) »."""
+    """« Mission / Intitulé du programme (P134) » ; sans code de programme aux PLF 2006 à 2008."""
     m = re.match(r"^(.*?)\s*/\s*(.*?)\s*\(\s*P\s?(\d+)\s*\)\s*$", raw.strip())
     if m:
         return {"brut": raw.strip(), "mission": m.group(1), "programme": f"P{m.group(3)}",
                 "intitule_programme": m.group(2) or None}
+    m = re.fullmatch(r"([^/]+?)\s*/\s*([^/]+)", raw.strip())
+    if m:
+        compte("vm-liste-mission-sans-code-programme")
+        return {"brut": raw.strip(), "mission": re.sub(r"\s+", " ", m.group(1)), "programme": None,
+                "intitule_programme": re.sub(r"\s+", " ", m.group(2)).strip()}
     return {"brut": raw.strip()}
+
+
+def parse_missions_subsidiaires(raw):
+    """Plusieurs « Mission / programme », séparées par « ; »."""
+    out = {"brut": raw}
+    parts = [x for x in (p.strip() for p in raw.split(";")) if x]
+    lues = [parse_mission(x) for x in parts]
+    if lues and all(x.get("mission") for x in lues):
+        out["missions"] = [{k: v for k, v in x.items() if k != "brut"} for x in lues]
+    return out
 
 
 def _reference(label, raw):
@@ -231,7 +246,7 @@ def _fill(rec, champs):
         elif key == "mission_programme":
             rec["mission_programme"] = parse_mission(v)
         elif key == "missions_subsidiaires":
-            rec["missions_subsidiaires"] = {"brut": v}
+            rec["missions_subsidiaires"] = parse_missions_subsidiaires(v)
         elif key == "changement_methode":
             rec["changement_methode"] = {"brut": v, "valeur": v.strip().lower() == "x" or None}
         else:

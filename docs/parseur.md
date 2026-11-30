@@ -111,11 +111,12 @@
 | Besoin | Où |
 | --- | --- |
 | Commande `series` (recalcul de toutes les séries, `--anomalies`, `--serie`, `--type`) | `__main__.py` (`cmd_series`) |
-| Série `depenses-fiscales` : lecture des éditions (`charger`), identité et ruptures (`rupture_regle`, `diverge`), clés, points, natures avant 2020 (`NATURES`, `regime`), bénéficiaires (`BENEFICIAIRES`, `point_beneficiaires`, `categorie`), écriture (`ecrire`) | `series/depenses_fiscales.py` |
+| Série `depenses-fiscales` : lecture des éditions (`charger`), identité et ruptures (`rupture_regle`, `diverge`), clés, points, natures avant 2020 (`NATURES`, `regime`), bénéficiaires (`BENEFICIAIRES`, `point_beneficiaires`, `categorie`), état par édition (`etat`, `modalite`, `_fin`, `_changement_methode`), écriture (`ecrire`) | `series/depenses_fiscales.py` |
 | Anomalies : `aberrants` (isolé ou `revision-forte`), trous, `renumerotations_candidates` ; écarts reconnus par le référentiel (`reconnaitre`) | `series/depenses_fiscales.py` |
 | Renumérotations, ruptures, continuités, fusions, scissions, écarts reconnus (écrits à la main, avec leur source) | `referentiels/entites/correspondances-depenses-fiscales.json` |
 | Tableaux agrégés : reconnaître une famille par ses colonnes (`famille`), lire ses rangées sans les colonnes vides (`rangees`), les tableaux d'une édition avant la première fiche (`tableaux`), clé d'un libellé (`slug`) | `series/agregats.py` |
 | Séries `depenses-fiscales-par-impot`, `-par-mission`, `-par-fiabilite`, `-plus-couteuses` : lecture d'un tableau en points (`lire`), renommages (`Renommages`), construction (`construire`), écriture (`ecrire`) | `series/indicateurs.py` |
+| Clés de mission et d'impôt d'un état (`cle_mission`, `lignes_impot_des_etats`) | `series/indicateurs.py` |
 | Contrôles entre séries : `somme-impot` (rattachement d'une fiche à une ligne d'impôt : `rattacher`), `total-impot-mission`, `ecart-fiche`, `renommage-candidat` (`_candidats`) ; reconnaissance (`reconnaitre`) | `series/indicateurs.py` (`_controles`) |
 | Renommages, fusions, correspondances de rubriques, numéros imprimés faux, écarts reconnus des indicateurs | `referentiels/entites/indicateurs-depenses-fiscales.json` |
 

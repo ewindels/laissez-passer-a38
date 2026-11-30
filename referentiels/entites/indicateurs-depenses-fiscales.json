@@ -3,6 +3,19 @@
  "impots": {
   "renommages": [
    {
+    "de": "taxe-interieure-de-consommation-sur-les-produits-petroliers",
+    "vers": "taxe-interieure-de-consommation-sur-les-produits-energetiques",
+    "millesime": 2009,
+    "origine": "fiches",
+    "source": [
+     "plf-2008-vm-t2#p197-b09",
+     "plf-2009-vm-t2#p135-b06"
+    ],
+    "pourquoi": "La taxe intérieure de consommation sur les produits pétroliers devient « sur les produits énergétiques ». 17 des 20 fiches sous « taxe-interieure-de-consommation-sur-les-produits-petroliers » au PLF 2008 sont sous « taxe-interieure-de-consommation-sur-les-produits-energetiques » au PLF 2009 (aucun tableau par impôt avant le PLF 2009 : lu sur les fiches).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
     "de": "contribution-locale-d-activite",
     "vers": "cotisation-fonciere-des-entreprises",
     "millesime": 2011,
@@ -12,19 +25,6 @@
      "plf-2011-vm-t2#p012-t1"
     ],
     "pourquoi": "La ligne « Contribution locale d'activité » n'est imprimée qu'au PLF 2010 ; au PLF 2011, les mêmes fiches (numéros en 09) sont sous « Cotisation foncière des entreprises ». 9 des 9 fiches rattachées à « contribution-locale-d-activite » au PLF 2010 le sont à « cotisation-fonciere-des-entreprises » au PLF 2011.",
-    "auteur": "agent",
-    "date": "2026-11-30"
-   },
-   {
-    "de": "taxe-interieure-de-consommation-sur-les-produits-energetiques",
-    "vers": "accise-sur-les-produits-energetiques-autres-que-les-gaz-naturels-et-les-charbons",
-    "millesime": 2023,
-    "origine": "fiches",
-    "source": [
-     "plf-2022-vm-t2#p015-t1",
-     "plf-2023-vm-t2#p016-t1"
-    ],
-    "pourquoi": "Recodification des taxes intérieures de consommation en accises sur les énergies (PLF 2023). 21 des 22 fiches rattachées à « taxe-interieure-de-consommation-sur-les-produits-energetiques » au PLF 2022 le sont à « accise-sur-les-produits-energetiques-autres-que-les-gaz-naturels-et-les-charbons » au PLF 2023.",
     "auteur": "agent",
     "date": "2026-11-30"
    },
@@ -64,6 +64,19 @@
      "plf-2023-vm-t2#p016-t1"
     ],
     "pourquoi": "Recodification des taxes intérieures de consommation en accises sur les énergies (PLF 2023). 3 des 3 fiches rattachées à « taxe-interieure-de-consommation-sur-les-charbons » au PLF 2022 le sont à « accise-sur-les-charbons » au PLF 2023.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "taxe-interieure-de-consommation-sur-les-produits-energetiques",
+    "vers": "accise-sur-les-produits-energetiques-autres-que-les-gaz-naturels-et-les-charbons",
+    "millesime": 2023,
+    "origine": "fiches",
+    "source": [
+     "plf-2022-vm-t2#p015-t1",
+     "plf-2023-vm-t2#p016-t1"
+    ],
+    "pourquoi": "Recodification des taxes intérieures de consommation en accises sur les énergies (PLF 2023). 21 des 22 fiches rattachées à « taxe-interieure-de-consommation-sur-les-produits-energetiques » au PLF 2022 le sont à « accise-sur-les-produits-energetiques-autres-que-les-gaz-naturels-et-les-charbons » au PLF 2023.",
     "auteur": "agent",
     "date": "2026-11-30"
    },
@@ -133,6 +146,84 @@
  "missions": {
   "renommages": [
    {
+    "de": "ecologie-et-developpement-durable",
+    "vers": "ecologie-developpement-et-amenagement-durables",
+    "millesime": 2008,
+    "origine": "fiches",
+    "source": [
+     "plf-2007-vm-t2#p040-b04",
+     "plf-2008-vm-t2#p042-b04"
+    ],
+    "pourquoi": "Écologie et développement durable devient Écologie, développement et aménagement durables. 19 des 19 fiches rattachées à « ecologie-et-developpement-durable » au PLF 2007 le sont à « ecologie-developpement-et-amenagement-durables » au PLF 2008 (aucun tableau par mission avant le PLF 2009 : lu sur les fiches).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "gestion-et-controle-des-finances-publiques",
+    "vers": "gestion-des-finances-publiques-et-des-ressources-humaines",
+    "millesime": 2008,
+    "origine": "fiches",
+    "source": [
+     "plf-2007-vm-t2#p036-b08",
+     "plf-2008-vm-t2#p038-b08"
+    ],
+    "pourquoi": "Gestion et contrôle des finances publiques devient Gestion des finances publiques et des ressources humaines. 3 des 4 fiches rattachées à « gestion-et-controle-des-finances-publiques » au PLF 2007 le sont à « gestion-des-finances-publiques-et-des-ressources-humaines » au PLF 2008 (aucun tableau par mission avant le PLF 2009 : lu sur les fiches).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "solidarite-et-integration",
+    "vers": "solidarite-insertion-et-egalite-des-chances",
+    "millesime": 2008,
+    "origine": "fiches",
+    "source": [
+     "plf-2007-vm-t2#p029-b10",
+     "plf-2008-vm-t2#p031-b10"
+    ],
+    "pourquoi": "Solidarité et intégration devient Solidarité, insertion et égalité des chances. 34 des 35 fiches rattachées à « solidarite-et-integration » au PLF 2007 le sont à « solidarite-insertion-et-egalite-des-chances » au PLF 2008 (aucun tableau par mission avant le PLF 2009 : lu sur les fiches).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "strategie-economique-et-pilotage-des-finances-publiques",
+    "vers": "pilotage-de-l-economie-francaise",
+    "millesime": 2008,
+    "origine": "fiches",
+    "source": [
+     "plf-2007-vm-t2#p042-b04",
+     "plf-2008-vm-t2#p044-b04"
+    ],
+    "pourquoi": "Stratégie économique et pilotage des finances publiques devient Pilotage de l’économie française. 11 des 11 fiches rattachées à « strategie-economique-et-pilotage-des-finances-publiques » au PLF 2007 le sont à « pilotage-de-l-economie-francaise » au PLF 2008 (aucun tableau par mission avant le PLF 2009 : lu sur les fiches).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "agriculture-peche-foret-et-affaires-rurales",
+    "vers": "agriculture-peche-alimentation-foret-et-affaires-rurales",
+    "millesime": 2009,
+    "origine": "fiches",
+    "source": [
+     "plf-2008-vm-t2#p032-b08",
+     "plf-2009-vm-t2#p041-b14"
+    ],
+    "pourquoi": "Agriculture, pêche, forêt et affaires rurales devient Agriculture, pêche, alimentation, forêt et affaires rurales. 45 des 51 fiches rattachées à « agriculture-peche-foret-et-affaires-rurales » au PLF 2008 le sont à « agriculture-peche-alimentation-foret-et-affaires-rurales » au PLF 2009 (aucun tableau par mission avant le PLF 2009 : lu sur les fiches).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "developpement-et-regulation-economiques",
+    "vers": "economie",
+    "millesime": 2009,
+    "origine": "fiches",
+    "source": [
+     "plf-2008-vm-t2#p032-b06",
+     "plf-2009-vm-t2#p041-b12"
+    ],
+    "pourquoi": "Développement et régulation économiques devient Économie. 72 des 96 fiches rattachées à « developpement-et-regulation-economiques » au PLF 2008 le sont à « economie » au PLF 2009 (aucun tableau par mission avant le PLF 2009 : lu sur les fiches).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
     "de": "avances-a-l-audiovisuel",
     "vers": "avances-a-l-audiovisuel-public",
     "millesime": 2010,
@@ -159,19 +250,6 @@
     "date": "2026-11-30"
    },
    {
-    "de": "ville-et-logement",
-    "vers": "egalite-des-territoires-logement-et-ville",
-    "millesime": 2013,
-    "origine": "fiches",
-    "source": [
-     "plf-2012-vm-t2#p015-t1",
-     "plf-2013-vm-t2#p013-t1"
-    ],
-    "pourquoi": "La mission Ville et logement devient Égalité des territoires, logement et ville. 60 des 68 fiches rattachées à « ville-et-logement » au PLF 2012 le sont à « egalite-des-territoires-logement-et-ville » au PLF 2013.",
-    "auteur": "agent",
-    "date": "2026-11-30"
-   },
-   {
     "de": "agriculture-peche-alimentation-foret-et-affaires-rurales",
     "vers": "agriculture-alimentation-foret-et-affaires-rurales",
     "millesime": 2013,
@@ -181,6 +259,19 @@
      "plf-2013-vm-t2#p013-t1"
     ],
     "pourquoi": "La pêche sort de l'intitulé de la mission. 37 des 44 fiches rattachées à « agriculture-peche-alimentation-foret-et-affaires-rurales » au PLF 2012 le sont à « agriculture-alimentation-foret-et-affaires-rurales » au PLF 2013.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "de": "ville-et-logement",
+    "vers": "egalite-des-territoires-logement-et-ville",
+    "millesime": 2013,
+    "origine": "fiches",
+    "source": [
+     "plf-2012-vm-t2#p015-t1",
+     "plf-2013-vm-t2#p013-t1"
+    ],
+    "pourquoi": "La mission Ville et logement devient Égalité des territoires, logement et ville. 60 des 68 fiches rattachées à « ville-et-logement » au PLF 2012 le sont à « egalite-des-territoires-logement-et-ville » au PLF 2013.",
     "auteur": "agent",
     "date": "2026-11-30"
    },
@@ -224,6 +315,19 @@
     "date": "2026-11-30"
    },
    {
+    "de": "gestion-des-finances-publiques-et-des-ressources-humaines",
+    "vers": "gestion-des-finances-publiques",
+    "millesime": 2022,
+    "origine": "rapprochement",
+    "source": [
+     "plf-2021-vm-t2#p013-t1",
+     "plf-2022-vm-t2#p014-t1"
+    ],
+    "pourquoi": "Le tableau du PLF 2021 imprime encore « Gestion des finances publiques et des ressources humaines », celui du PLF 2022 « Gestion des finances publiques » ; les deux fiches rattachées impriment déjà « Gestion des finances publiques » au PLF 2021 (trop peu pour un candidat de la construction).",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
     "de": "travail-et-emploi",
     "vers": "travail-emploi-et-administration-des-ministeres-sociaux",
     "millesime": 2025,
@@ -246,19 +350,6 @@
      "plf-2026-vm-t2#p014-t1"
     ],
     "pourquoi": "La mission Anciens combattants, mémoire et liens avec la nation devient Monde combattant, mémoire et liens avec la nation. 6 des 6 fiches rattachées à « anciens-combattants-memoire-et-liens-avec-la-nation » au PLF 2025 le sont à « monde-combattant-memoire-et-liens-avec-la-nation » au PLF 2026.",
-    "auteur": "agent",
-    "date": "2026-11-30"
-   },
-   {
-    "de": "gestion-des-finances-publiques-et-des-ressources-humaines",
-    "vers": "gestion-des-finances-publiques",
-    "millesime": 2022,
-    "origine": "rapprochement",
-    "source": [
-     "plf-2021-vm-t2#p013-t1",
-     "plf-2022-vm-t2#p014-t1"
-    ],
-    "pourquoi": "Le tableau du PLF 2021 imprime encore « Gestion des finances publiques et des ressources humaines », celui du PLF 2022 « Gestion des finances publiques » ; les deux fiches rattachées impriment déjà « Gestion des finances publiques » au PLF 2021 (trop peu pour un candidat de la construction).",
     "auteur": "agent",
     "date": "2026-11-30"
    }
@@ -301,6 +392,45 @@
      "plf-2014-vm-t2#p015-t1"
     ],
     "pourquoi": "Les missions Sécurité et Sécurité civile font place à la mission Sécurités au PLF 2014. Annotation seulement.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "absorbee": "transports",
+    "dans": "ecologie-developpement-et-amenagement-durables",
+    "millesime": 2008,
+    "origine": "fiches",
+    "source": [
+     "plf-2007-vm-t2#p115-b10",
+     "plf-2008-vm-t2#p126-b10"
+    ],
+    "pourquoi": "La mission Transports rejoint Écologie, développement et aménagement durables. 9 des 10 fiches de « transports » au PLF 2007 sont rattachées à « ecologie-developpement-et-amenagement-durables » au PLF 2008. Annotation seulement : les points restent à leur mission.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "absorbee": "cinema-audiovisuel-et-expression-radiophonique-locale",
+    "dans": "culture",
+    "millesime": 2009,
+    "origine": "fiches",
+    "source": [
+     "plf-2008-vm-t2#p048-b06",
+     "plf-2009-vm-t2#p050-b05"
+    ],
+    "pourquoi": "La mission Cinéma, audiovisuel et expression radiophonique locale rejoint Culture. 5 des 6 fiches de « cinema-audiovisuel-et-expression-radiophonique-locale » au PLF 2008 sont rattachées à « culture » au PLF 2009. Annotation seulement : les points restent à leur mission.",
+    "auteur": "agent",
+    "date": "2026-11-30"
+   },
+   {
+    "absorbee": "pilotage-de-l-economie-francaise",
+    "dans": "economie",
+    "millesime": 2009,
+    "origine": "fiches",
+    "source": [
+     "plf-2008-vm-t2#p077-b08",
+     "plf-2009-vm-t2#p067-b05"
+    ],
+    "pourquoi": "La mission Pilotage de l’économie française rejoint Économie. 4 des 12 fiches de « pilotage-de-l-economie-francaise » au PLF 2008 sont rattachées à « economie » au PLF 2009. Annotation seulement : les points restent à leur mission.",
     "auteur": "agent",
     "date": "2026-11-30"
    }

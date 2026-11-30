@@ -567,17 +567,18 @@ def cmd_series(rest, cat):
     opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
     eds = df.charger(cat, doc_dir, load_output)
     ref = df.charger_referentiel(ROOT)
-    mesures, points, anomalies = df.construire(eds, ref)
-    sans_objet = df.reconnaitre(anomalies, ref)
-    out = df.ecrire(ROOT, eds, mesures, points)
     from .series import indicateurs as ind
+    iref = ind.charger_referentiel(ROOT)
+    mesures, points, etats, anomalies = df.construire(eds, ref, ind.cle_mission(iref))
+    sans_objet = df.reconnaitre(anomalies, ref)
     for e in eds:
         e["path"] = doc_dir(cat[e["id"]])
-    iref = ind.charger_referentiel(ROOT)
     aggr = ind.construire(eds, points, iref)
+    ind.lignes_impot_des_etats(etats, eds, iref, aggr["depenses-fiscales-par-impot"][0])
+    out = df.ecrire(ROOT, eds, mesures, points, etats)
     sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
     print(f"{os.path.relpath(out, ROOT)} : {len(mesures)} mesure(s), {len(points)} point(s), "
-          f"{len(eds)} édition(s)")
+          f"{len(etats)} état(s), {len(eds)} édition(s)")
     if sans_preuve:
         print("  nature sans preuve trouvée dans : " + ", ".join(sans_preuve))
     if sans_objet:

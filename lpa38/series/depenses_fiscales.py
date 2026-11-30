@@ -1,10 +1,11 @@
 """Série `depenses-fiscales` : le coût de chaque mesure, et son nombre de bénéficiaires, d'une édition des *Voies et moyens* tome II à l'autre.
 
 Recalculée à partir des enregistrements (`corpus/plf/voies-et-moyens-t2/*/enregistrements.jsonl`) et du
-référentiel `referentiels/entites/correspondances-depenses-fiscales.json`. Trois fichiers :
+référentiel `referentiels/entites/correspondances-depenses-fiscales.json`. Quatre fichiers :
 - `serie.json` : ce que vaut chaque colonne de chiffrage, édition par édition, et la preuve dans le PDF ;
 - `mesures.jsonl` : une ligne par mesure (clé, numéros, intitulés, éditions, trous, ruptures) ;
-- `points.jsonl` : une ligne par point (clé, grandeur, année, nature, valeur, édition, source).
+- `points.jsonl` : une ligne par point (clé, grandeur, année, nature, valeur, édition, source) ;
+- `etats.jsonl` : une ligne par mesure et par édition (ses attributs, sous une forme commune).
 
 **Un numéro n'est pas une identité.** Une mesure est une suite d'occurrences d'un numéro, d'une édition à
 l'autre. La suite se coupe (rupture) quand, entre deux occurrences :
@@ -164,6 +165,92 @@ def rupture_regle(a, ma, b, mb, millesimes):
     return None
 
 
+FIABILITE = {"bon": "bonne", "tres-bon": "tres-bonne"}  # PLF 2006 à 2008 : au masculin
+
+
+# L'annexe des PLF 2009 à 2019 : « Chiffrages des mesures considérées comme des modalités de calcul de l'impôt »
+MODALITES = re.compile(r"(?i)^chiffrages? des mesures consid[ée]r[ée]es comme des modalit[ée]s")
+
+
+def modalite(r):
+    """La fiche est celle d'une modalité de calcul de l'impôt (annexe des PLF 2009 à 2019), pas d'une dépense
+    fiscale. Ailleurs, les modalités ne sont pas des fiches (tableaux en 2006 à 2008, table de correspondance
+    depuis 2020)."""
+    return bool(MODALITES.match((r.get("rubriques") or [""])[0]))
+
+
+def _rubrique(r):
+    if modalite(r):
+        return None  # l'annexe n'imprime que la sous-rubrique (« PLUS-VALUES DES PARTICULIERS »), pas l'impôt
+    return next((x for x in r.get("rubriques") or [] if not re.match(r"(?i)d[ée]penses fiscales", x)), None)
+
+
+def _fin(v):
+    """Fin du fait générateur ou de l'incidence budgétaire : {annee, bornee} (et `brut` s'il n'est pas lu)."""
+    if v is None:
+        return None
+    if isinstance(v, int):
+        return {"annee": v, "bornee": True}
+    brut = (v.get("brut") or "").strip()
+    if re.search(r"(?i)\bnon[- ]born[ée]e?\b", brut):
+        return {"annee": None, "bornee": False}
+    return {"annee": None, "bornee": None, "brut": brut}
+
+
+def _annee(v):
+    return v if isinstance(v, int) else None
+
+
+def _mission(x, cle_mission, m):
+    if not x or not x.get("mission"):
+        return None
+    out = {"cle": cle_mission(x["mission"], m) if cle_mission else None, "libelle": x["mission"],
+           "programme": x.get("programme"), "intitule_programme": x.get("intitule_programme")}
+    return out
+
+
+def _changement_methode(r, m):
+    """Signalé depuis le PLF 2008 : « Oui » / « Non » (2008), le libellé seul (2009 à 2019), « x » (depuis 2020).
+    Une fiche qui ne l'imprime pas n'a pas changé de méthode."""
+    if m < 2008:
+        return None
+    c = r.get("changement_methode")
+    if c is None:
+        return False
+    brut = (c.get("brut") or "").strip().lower()
+    if m == 2008:
+        return {"oui": True, "non": False}.get(brut)
+    return True if brut in ("", "x") else None
+
+
+def etat(r, m, ed, cle, cle_mission=None):
+    """L'état d'une mesure dans une édition : ses attributs imprimés, sous une forme commune."""
+    fin = r.get("finalite") or r.get("objectif")
+    ms = (r.get("missions_subsidiaires") or {}).get("missions") or []
+    return {
+        "cle": cle, "millesime": m, "edition": ed, "numero": r["numero"],
+        "perimetre": "modalite-calcul" if modalite(r) else "depense-fiscale",
+        "intitule": r.get("intitule"),
+        "impot": {"cle": None, "libelle": _rubrique(r)} if _rubrique(r) else None,  # cle : `indicateurs`
+        "rubriques": r.get("rubriques") or [],
+        "finalite": ({"texte": fin, "libelle": "finalite" if r.get("finalite") else "objectif"} if fin else None),
+        "mission": _mission(r.get("mission_programme"), cle_mission, m),
+        "missions_subsidiaires": [_mission(x, cle_mission, m) for x in ms],
+        "fiabilite": FIABILITE.get(r.get("fiabilite"), r.get("fiabilite")),
+        "methode_chiffrage": r.get("methode_chiffrage"),
+        "changement_methode": _changement_methode(r, m),
+        "norme_reference": r.get("norme_reference"),
+        "creation": _annee(r.get("creation")),
+        "derniere_modification": _annee(r.get("derniere_modification")),
+        "fin_fait_generateur": _fin(r.get("fin_fait_generateur")),
+        "fin_incidence_budgetaire": _fin(r.get("fin_incidence_budgetaire")),
+        "references": [{k: x.get(k) for k in ("entite", "texte", "article")} for x in r.get("references") or []],
+        "categorie_beneficiaires": None,  # rempli plus bas, depuis le point `beneficiaires`
+        "observations": r.get("observations") or None,
+        "source": (r.get("sources") or {}).get("titre"),
+    }
+
+
 def charger_referentiel(root):
     path = os.path.join(root, REFERENTIEL)
     if not os.path.exists(path):
@@ -194,8 +281,10 @@ def charger(cat, doc_dir, load_output):
     return sorted(eds, key=lambda x: x["millesime"])
 
 
-def construire(eds, ref):
-    """(mesures, points, anomalies). Une mesure : liste ordonnée d'occurrences (millesime, édition, fiche)."""
+def construire(eds, ref, cle_mission=None):
+    """(mesures, points, etats, anomalies). Une mesure : liste ordonnée d'occurrences (millesime, édition,
+    fiche). `cle_mission(libellé, millésime)` : la clé de la mission dans `depenses-fiscales-par-mission` ; la
+    clé de l'impôt est remplie après la série par impôt (`indicateurs.lignes_impot_des_etats`)."""
     millesimes = [e["millesime"] for e in eds]
     by_m = {e["millesime"]: e for e in eds}
     anomalies = []
@@ -283,7 +372,7 @@ def construire(eds, ref):
         s["cle"] = f"df:{n}" + (f"-{fu}" if before else "")
 
     # 4. Mesures et points.
-    mesures, points = [], []
+    mesures, points, etats = [], [], []
     for s in sorted(segments, key=lambda s: s["cle"]):
         cle, o = s["cle"], s["occ"]
         presentes = [m for m, _, _ in o]
@@ -309,7 +398,8 @@ def construire(eds, ref):
             g["intitule"] = r.get("intitule")
             g["editions"].append(m)
         last = o[-1][2]
-        rub = next((x for x in last.get("rubriques") or [] if not re.match(r"(?i)d[ée]penses fiscales", x)), None)
+        rub = next((_rubrique(r) for _, _, r in reversed(o) if not modalite(r)), None)
+        modalites = [mm for mm, _, r in o if modalite(r)]
         mesure = {"serie": SERIE, "cle": cle,
                   "intitule_courant": last.get("intitule"),
                   "rubrique": rub,
@@ -318,6 +408,8 @@ def construire(eds, ref):
                   "editions": {"premiere": presentes[0], "derniere": presentes[-1],
                                "presentes": presentes, "trous": trous},
                   "intitules": sorted(groupes.values(), key=lambda g: g["editions"][0])}
+        if modalites:
+            mesure["modalite_calcul"] = modalites  # éditions où la fiche est dans l'annexe des modalités de calcul
         if s["ruptures"]:
             mesure["ruptures"] = s["ruptures"]
         if s.get("renumerotations"):
@@ -336,6 +428,7 @@ def construire(eds, ref):
                 mesure.setdefault("scissions", []).append(dict(_annot(x), role="issue"))
         mesures.append(mesure)
         for m, ed, r in o:
+            etats.append(etat(r, m, ed, cle, cle_mission))
             src = (r.get("sources") or {}).get("chiffrages")
             for c in r.get("chiffrages") or []:
                 a = c.get("annee")
@@ -347,19 +440,24 @@ def construire(eds, ref):
                      "etat": c.get("etat"), "valeur": c.get("valeur"), "brut": c.get("brut"),
                      "unite": c.get("unite"), "edition": ed, "millesime": m, "numero": r["numero"],
                      "source": src}
+                if modalite(r):
+                    p["perimetre"] = "modalite-calcul"
                 points.append(p)
                 if c.get("etat") == "autre":
                     anomalies.append({"type": "etat-autre", "cle": cle, "numero": r["numero"], "edition": ed,
                                       "annee": a, "constat": f"valeur imprimée « {c.get('brut')} » non reconnue"})
             b = point_beneficiaires(r, m, by_m[m]["beneficiaires_lue"])
             if b is not None:
-                a, etat, valeur, brut, unite = b
+                a, etat_b, valeur, brut, unite = b
                 points.append({"cle": cle, "grandeur": "beneficiaires", "annee": a, "nature": None,
-                               "annee_lue": by_m[m]["beneficiaires_lue"], "etat": etat, "valeur": valeur,
+                               "annee_lue": by_m[m]["beneficiaires_lue"], "etat": etat_b, "valeur": valeur,
                                "brut": brut, "unite": unite, "categorie": categorie(unite), "edition": ed,
                                "millesime": m, "numero": r["numero"],
                                "source": (r.get("sources") or {}).get("champs")})
-                if etat == "autre":
+                if modalite(r):
+                    points[-1]["perimetre"] = "modalite-calcul"
+                etats[-1]["categorie_beneficiaires"] = categorie(unite)
+                if etat_b == "autre":
                     anomalies.append({"type": "etat-autre", "cle": cle, "numero": r["numero"], "edition": ed,
                                       "annee": a, "constat": f"bénéficiaires « {brut} » non reconnus"})
     points.sort(key=lambda p: (p["cle"], p["grandeur"] != "cout", p["annee"] if isinstance(p["annee"], int) else 0,
@@ -367,7 +465,8 @@ def construire(eds, ref):
 
     anomalies += aberrants([p for p in points if p["grandeur"] == "cout"])
     anomalies += renumerotations_candidates(mesures, by_m, millesimes, ref, occ)
-    return mesures, points, anomalies
+    etats.sort(key=lambda e: (e["cle"], e["millesime"]))
+    return mesures, points, etats, anomalies
 
 
 def aberrants(points, facteur=10, plancher=5):
@@ -473,7 +572,7 @@ def _dump(obj):
     return json.dumps(obj, ensure_ascii=False)
 
 
-def ecrire(root, eds, mesures, points):
+def ecrire(root, eds, mesures, points, etats):
     out = os.path.join(root, "series", SERIE)
     os.makedirs(out, exist_ok=True)
     meta = {
@@ -502,4 +601,6 @@ def ecrire(root, eds, mesures, points):
         f.writelines(_dump(m) + "\n" for m in mesures)
     with open(os.path.join(out, "points.jsonl"), "w") as f:
         f.writelines(_dump(p) + "\n" for p in points)
+    with open(os.path.join(out, "etats.jsonl"), "w") as f:
+        f.writelines(_dump(e) + "\n" for e in etats)
     return out
