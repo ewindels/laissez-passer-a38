@@ -43,9 +43,11 @@ corpus/
 referentiels/
   emetteurs.json        institutions qui publient (Cour des comptes, DGFiP…)
   collections.json      collections de documents (Voies et moyens tome 2…)
-  entites/              dispositifs, textes de loi, articles de code…
+  entites/              dispositifs, textes de loi, articles de code… ; correspondances entre numéros
+                        (correspondances-depenses-fiscales.json, écrit à la main, section 9)
 series/
-  <serie>/<cle>.json    données agrégées d'un document à l'autre
+  <serie>/              données suivies d'un document à l'autre, recalculées (lpa38 series, section 9) :
+                        serie.json, mesures.jsonl, points.jsonl
 schemas/                schémas JSON de chaque fichier ci-dessus
 corrections/
   <doc-id>.jsonl        corrections à la main et refus des coquilles corrigées d'office (section 12)
@@ -387,6 +389,9 @@ Certains documents sont des suites de fiches de même forme. Leur parseur en tir
 | `nc` | `non-chiffre` | `null` |
 | `nd` | `non-disponible` | `null` |
 | `-` | `sans-objet` | `null` |
+| `_` (PLF 2006 à 2008, à la place du « - » des éditions suivantes ; la légende ne le définit pas) | `sans-objet` | `null` |
+
+Au PLF 2006, une police symbole mal encodée dessine « ε » mais le texte brut porte « đ » : la fiche lit `epsilon` (`brut` : « ε »), et la coquille `epsilon` corrige la cellule (section 12).
 
 Un champ absent d'une édition (la finalité avant 2021, par exemple) est simplement omis : il ne vaut pas « inconnu ».
 
@@ -396,26 +401,87 @@ Un champ absent d'une édition (la finalité avant 2021, par exemple) est simple
 
 ## 9. Séries : agréger d'un document à l'autre
 
-`series/depenses-fiscales/110256.json` rassemble toutes les éditions d'une même mesure :
+Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir des enregistrements (`corpus/`) et d'un référentiel écrit à la main. Comme `corpus/`, elle est versionnée : `git diff series/` montre ce qu'un changement du parseur ou du référentiel lui a fait.
 
-```json
-{
-  "serie": "depenses-fiscales",
-  "cle": "110256",
-  "intitule_courant": "Réduction d'impôt au titre des investissements … en Nouvelle-Calédonie",
-  "anciens_numeros": [],
-  "points": [
-    { "annee": 2024, "nature": "realisation", "valeur": 15, "etat": "chiffre", "edition": "plf-2026-vm-t2", "source": "plf-2026-vm-t2#p061-t1" },
-    { "annee": 2024, "nature": "prevision",   "valeur": 14, "etat": "chiffre", "edition": "plf-2025-vm-t2", "source": "plf-2025-vm-t2#p…" }
-  ]
-}
+```
+series/<serie>/
+  serie.json       ce que vaut chaque colonne, édition par édition, et la preuve dans le PDF
+  mesures.jsonl    une ligne par entité suivie : clé, numéros, intitulés, éditions, trous, ruptures
+  points.jsonl     une ligne par point : clé, grandeur, année, nature, valeur, édition, source
 ```
 
-- Une même année a plusieurs points : la prévision des éditions successives, puis la réalisation. On garde tout. L'écart entre ce qui était prévu et ce qui a été constaté est une information en soi.
-- Les renumérotations sont tenues dans `referentiels/entites/correspondances-depenses-fiscales.json`, avec leur source.
-- Une série n'est jamais saisie à la main : elle est recalculée à partir des enregistrements.
+Un fichier par sorte de contenu, pas un par clé (section 2) : un chiffre qui change bouge une ligne de `points.jsonl`. Un dossier n'a qu'un type de clé. Une autre entité (un impôt, une mission) aura son propre dossier.
 
-*(Le point 2024 « prévision » ci-dessus est un exemple de forme, pas une valeur vérifiée.)*
+### La série `depenses-fiscales`
+
+Le coût de chaque dépense fiscale, d'une édition des *Voies et moyens* tome II à l'autre (PLF 2006 à 2026). Une ligne de `mesures.jsonl` :
+
+```json
+{"serie": "depenses-fiscales", "cle": "df:110256",
+ "intitule_courant": "Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d'outre-mer et en Nouvelle-Calédonie",
+ "rubrique": "Impôt sur le revenu",
+ "numeros": [{"numero": "110256", "de": 2010, "a": 2026}], "anciens_numeros": [],
+ "editions": {"premiere": 2010, "derniere": 2026, "presentes": [2010, 2011, …, 2026], "trous": []},
+ "intitules": [{"intitule": "Réduction d’impôt sur le revenu à raison des investissements dans le logement social et intermédiaire …", "editions": [2010]}, …]}
+```
+
+Les trois points de l'année 2024 dans `points.jsonl` (valeurs lues dans les éditions 2024, 2025 et 2026) :
+
+```json
+{"cle": "df:110256", "grandeur": "cout", "annee": 2024, "nature": "prevision",   "nature_lue": "imprimee", "etat": "chiffre", "valeur": 17, "brut": "17", "unite": "M€", "edition": "plf-2024-vm-t2", "millesime": 2024, "numero": "110256", "source": "plf-2024-vm-t2#p066-t2"}
+{"cle": "df:110256", "grandeur": "cout", "annee": 2024, "nature": "prevision",   "nature_lue": "imprimee", "etat": "chiffre", "valeur": 17, "brut": "17", "unite": "M€", "edition": "plf-2025-vm-t2", "millesime": 2025, "numero": "110256", "source": "plf-2025-vm-t2#p057-t3"}
+{"cle": "df:110256", "grandeur": "cout", "annee": 2024, "nature": "realisation", "nature_lue": "imprimee", "etat": "chiffre", "valeur": 15, "brut": "15", "unite": "M€", "edition": "plf-2026-vm-t2", "millesime": 2026, "numero": "110256", "source": "plf-2026-vm-t2#p061-t1"}
+```
+
+- **On garde tous les points.** Une année reçoit en général trois points, de trois éditions : la prévision (`millesime` = année), la prévision révisée (`millesime` = année + 1), la réalisation (`millesime` = année + 2). L'écart entre ce qui était prévu et ce qui a été constaté est une information en soi.
+- **`grandeur`** : `cout` seulement, pour l'instant. Le nombre de bénéficiaires, suivi lui aussi d'une édition à l'autre, viendra dans le même fichier, avec sa propre grandeur.
+- **`numero`** : le numéro imprimé dans cette édition. Après une renumérotation, il diffère de la clé.
+
+**Nature d'un point.** Depuis le PLF 2020, la grille de chaque fiche imprime la nature de chaque année (`nature_lue` : `imprimee`). Avant, l'enregistrement garde `nature: null`, puisque la grille n'imprime rien. La série applique alors cette table, avec, pour chaque édition, le bloc qui la prouve (`serie.json`, `editions[].preuve`) :
+
+| Éditions | Ce que dit le PDF | `nature_lue` |
+| --- | --- | --- |
+| PLF 2006 à 2008 | L'en-tête de colonnes imprime « Résultat estimé pour N-2 », puis « Évaluation » (2008 : « Chiffrage ») « pour N-1 » et « pour N ». | `en-tete` |
+| PLF 2009 à 2017 | L'en-tête n'imprime que les années ; le texte dit seulement « Les montants indiqués sont soit des résultats constatés, soit des estimations ». | `interpretee` |
+| PLF 2018 et 2019 | L'en-tête n'imprime que les années ; les chiffres-clés appellent le total de N-2 « montant définitif ». | `texte` |
+| depuis le PLF 2020 | La grille imprime « Réalisation », « Prévision ». | `imprimee` |
+
+N-2 vaut `realisation`, N-1 et N `prevision`. Pour 2009 à 2017, c'est une **interprétation**, par analogie avec les éditions qui l'impriment : `nature_lue` le dit sur chaque point. Le PLF 2006 nomme N-2 « résultat estimé » : la réalisation de ces années est elle-même une estimation.
+
+### Identité d'une mesure
+
+**Un numéro n'est pas une identité.** Une mesure est une suite d'occurrences d'un numéro, d'une édition à l'autre. La suite se coupe (rupture) quand, entre deux occurrences, il y a les trois à la fois :
+- les intitulés normalisés (`_norm_text`, celle de `CHAMPS_STABLES` : la typographie s'efface, pas l'orthographe) se ressemblent à moins de 50 % ;
+- les références n'ont aucune `entite` commune ;
+- le numéro a sauté au moins une édition, ou l'année de création imprimée diffère.
+
+Sans trou ni création différente, l'intitulé et les références changent souvent ensemble pour une simple recodification (TICPE au PLF 2019, accises au PLF 2023) : la suite continue. Quand l'année de création manque d'un côté (PLF 2006 à 2008), le cas est listé à vérifier.
+
+**Clé** : `df:<numéro courant>`, le dernier numéro de la mesure. Si une autre mesure a porté ce numéro avant elle, la clé prend le millésime où la mesure le reçoit : `df:920301` (2010 à 2014), puis `df:920301-2020`. Une clé peut donc changer quand le référentiel relie une renumérotation : c'est une sortie recalculée, comme un identifiant de bloc.
+
+**Le référentiel** `referentiels/entites/correspondances-depenses-fiscales.json` est écrit à la main. Chaque entrée a sa `source` (un bloc, ou deux fiches) et son `pourquoi` :
+
+| Clé | Ce qu'elle dit | Effet |
+| --- | --- | --- |
+| `renumerotations` | `ancien` devient `nouveau` au `millesime` ; `origine` : `tableau` (tableau « Reclassement de dépenses fiscales par renumérotation » de l'édition), `image` (le même tableau, imprimé en image : lu sur la page), `rapprochement` (l'édition ne le dit pas : même intitulé, même référence, un numéro disparaît quand l'autre apparaît) | les deux suites n'en font qu'une ; `anciens_numeros` |
+| `ruptures` | `numero`, entre `avant` et `apres` : deux mesures que la règle ne sépare pas | coupe la suite |
+| `continuites` | la même mesure, que la règle ou la liste à vérifier séparerait | annule la rupture |
+| `fusions` | `absorbee` fusionnée `dans` une autre, au `millesime` | annotation des deux mesures, rien ne se recopie |
+| `scissions` | `numero` décomposé, au `millesime`, en `nouveaux` numéros | idem |
+| `ecarts_reconnus` | une anomalie vérifiée sur le PDF, qui est le fond : un `trou` réel (`annees`), un point `aberrant` imprimé tel quel (`annee`) | l'anomalie est comptée « reconnue » |
+
+Un numéro du tableau de renumérotation qui ne désigne pas la bonne fiche ne se corrige pas (c'est un code) : il se signale, et le référentiel suit la fiche (PLF 2017 : 230302 → 210204, le tableau imprime 220104).
+
+### Ce que la construction fait apparaître
+
+`lpa38 series --anomalies` liste ce qui demande un examen :
+- `aberrant` : une année dont les points s'écartent d'un facteur 10 ou plus (au-dessus de 5 M€), et dont un point s'écarte aussi, du même facteur, des autres années de sa propre fiche. C'est la forme d'un chiffre mal lu ; on le vérifie sur la ligne du PDF ;
+- `trou` : une mesure absente d'une édition, présente avant et après, sans être citée dans la section « Déclassements » (2009 a déclassé 37 mesures : `editions.trous[].declassee`) ;
+- `rupture-a-verifier`, `renumerotation-candidate`, `doublon`, `etat-autre`, `referentiel-introuvable`.
+
+Pour information, sans examen : `revision-forte` (une édition révise d'un facteur 10 toute l'estimation d'une fiche, qui reste cohérente avec elle-même : le fond) et `rupture-regle` (les ruptures que la règle a faites).
+
+Chaque anomalie se traite comme une autre erreur (section 12) : un défaut de lecture qui revient devient une règle du parseur ; un accident, une correction ; une faute de la source prouvée par une autre édition, une correction `orthographe-source` ; le fond, une entrée `ecarts_reconnus` du référentiel ; le reste, un signalement. On ne recopie jamais une valeur d'une édition dans une autre.
 
 ## 10. Entités
 
@@ -542,7 +608,7 @@ Une ligne de `--lot` a les mêmes clés : `{"cible": "p026-t1", "champ": "lignes
 
 ### Les coquilles corrigées d'office
 
-Les coquilles de forme courantes (numéro de la collection sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante, « œ » imprimé avec un autre glyphe) sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main. Rien n'est écrit dans `corrections/` : une règle améliorée vaut aussitôt pour tout le corpus. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/virgule"`) au lieu d'un numéro. Elles portent sur le texte, les cellules des tableaux et les champs des fiches.
+Les coquilles de forme courantes (numéro de la collection sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante, « œ » ou « ε » imprimés avec un autre glyphe) sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main. Rien n'est écrit dans `corrections/` : une règle améliorée vaut aussitôt pour tout le corpus. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/virgule"`) au lieu d'un numéro. Elles portent sur le texte, les cellules des tableaux et les champs des fiches.
 
 **Une correction d'un champ de fiche** (à la main ou d'office) vaut aussi pour l'enregistrement qui en est tiré : le passage changé est remplacé dans chaque texte de la fiche qui le contient (`beneficiaires.brut`, `references[0].article`…), et la fiche note la correction, avec `report_de`. Ce qui dérive du texte se recalcule (`rederiver` du parseur de collection) : l'`entite` d'une référence suit son article corrigé, elle ne se corrige pas.
 
@@ -682,4 +748,5 @@ Un document qui existe dans les deux formats est pris dans sa version PDF quand 
 ## 14. Questions ouvertes
 
 1. **Identifiants Légifrance.** Les rapprocher automatiquement demande l'API Légifrance (PISTE), qui exige une inscription. Reporté.
-2. **Taille du dépôt.** Toute la sortie est versionnée. À environ 45 000 pages, on parle de quelques centaines de Mo de texte : à surveiller, mais acceptable pour git.
+2. **Suite des séries.** Hors de la série `depenses-fiscales` pour l'instant : les indicateurs agrégés des *Voies et moyens* (coût par impôt, par mission, les quinze mesures les plus coûteuses), qui demandent de reconnaître des familles de tableaux, chacun dans son propre dossier de `series/` ; les chiffres cités dans le texte (« 93,4 Md€ en 2017 ») ; le nombre de bénéficiaires, comme deuxième `grandeur` de la série.
+3. **Taille du dépôt.** Toute la sortie est versionnée. À environ 45 000 pages, on parle de quelques centaines de Mo de texte : à surveiller, mais acceptable pour git.

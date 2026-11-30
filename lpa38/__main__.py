@@ -60,6 +60,11 @@
     python -m lpa38 revue-pages <doc-id> <pages>
                                             produit les images des pages à revoir (dist/revue/<doc-id>/pages/)
 
+    python -m lpa38 series [--anomalies] [--type aberrant|trou|…] [--max 50]
+                                            recalcule les séries (series/<serie>/) à partir des enregistrements
+                                            et des référentiels ; --anomalies liste ce que la construction
+                                            fait apparaître (point aberrant, trou, rupture, renumérotation)
+
 Une cible est un identifiant de bloc (p015-t1) ou un numéro d'enregistrement (110256).
 """
 
@@ -555,6 +560,42 @@ def cmd_ingerer(rest, cat):
     return 1 if bruts or echecs else 0
 
 
+def cmd_series(rest, cat):
+    """Recalcule les séries ; avec --anomalies, liste ce que leur construction fait apparaître."""
+    import collections
+    from .series import depenses_fiscales as df
+    opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
+    eds = df.charger(cat, doc_dir, load_output)
+    ref = df.charger_referentiel(ROOT)
+    mesures, points, anomalies = df.construire(eds, ref)
+    sans_objet = df.reconnaitre(anomalies, ref)
+    out = df.ecrire(ROOT, eds, mesures, points)
+    sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
+    print(f"{os.path.relpath(out, ROOT)} : {len(mesures)} mesure(s), {len(points)} point(s), "
+          f"{len(eds)} édition(s)")
+    if sans_preuve:
+        print("  nature sans preuve trouvée dans : " + ", ".join(sans_preuve))
+    if sans_objet:
+        print("  écarts reconnus sans objet (à retirer du référentiel) : "
+              + ", ".join(" ".join(str(x) for x in k) for k in sans_objet))
+    info = {"revision-forte", "rupture-regle"}
+    ouvertes = [a for a in anomalies if not a.get("reconnu") and a["type"] not in info]
+    par_type = collections.Counter(a["type"] for a in ouvertes)
+    print("  anomalies : " + (", ".join(f"{k} {v}" for k, v in sorted(par_type.items())) or "aucune")
+          + f" ; reconnues {sum(1 for a in anomalies if a.get('reconnu'))}"
+          + "".join(f" ; {k} {sum(1 for a in anomalies if a['type'] == k)} (pour information)" for k in sorted(info)))
+    if "--anomalies" in rest:
+        t, limit = opt("--type"), int(opt("--max") or 50)
+        sel = [a for a in anomalies if (a["type"] == t if t else a in ouvertes)]
+        for a in sel[:limit]:
+            head = a.get("cle") or a.get("numero") or ""
+            where = " ".join(str(a[k]) for k in ("annee", "millesime", "avant", "apres", "edition") if k in a)
+            print(f"  [{a['type']}] {head} {where} : {a['constat']}")
+        if len(sel) > limit:
+            print(f"  … {len(sel) - limit} de plus (--max)")
+    return 0
+
+
 def main(argv):
     if len(argv) < 2:
         print(__doc__)
@@ -633,6 +674,8 @@ def main(argv):
         skip = {opt("--nature"), opt("--etiquette")}
         ids = [r for r in rest if not r.startswith("--") and r not in skip]
         return signalements.listing(ROOT, [cat[i] for i in (ids or list(cat))], opt("--nature"), opt("--etiquette"))
+    elif cmd == "series":
+        return cmd_series(rest, cat)
     elif cmd in ("revue-preparer", "revue-fusionner", "revue-pages", "revue-constats", "revue-verdict"):
         from . import revue
         return revue.main(cmd, rest, cat, ROOT)

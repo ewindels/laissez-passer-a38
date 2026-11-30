@@ -15,6 +15,8 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | `docs/parseur.md` | La carte du parseur : quelle fonction gère quoi. À lire avant de modifier `lpa38/`. |
 | `catalogue.json` | Les documents du corpus et leur provenance. |
 | `attentes/<doc-id>.json` | Ce que la sortie de chaque document doit contenir. |
+| `series/<serie>/` | Les données suivies d'une édition à l'autre (coût de chaque dépense fiscale), recalculées par `lpa38 series`. Voir `docs/format.md`, section 9. |
+| `referentiels/entites/correspondances-depenses-fiscales.json` | Renumérotations, ruptures, fusions des dépenses fiscales, écrites à la main avec leur source. |
 | `signalements/<doc-id>.jsonl` | Ce qu'on a vu et qu'aucun autre fichier ne garde : défaut non réglé, incohérence hors contrôle, particularité de la source, limite du format. `lpa38 signalements` les regroupe pour tout le corpus. |
 
 > **Démarrage économe :** pour traiter un document ou une collection, lis d'abord **uniquement** `.claude/skills/nouveau-document/SKILL.md`. Il dit quand lire quoi.
@@ -25,7 +27,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 
 - **`corpus/` est généré.** On n'y modifie rien à la main : on passe par `corrections/` (surcouche) ou par le parseur (`lpa38/`).
 - **Règle du parseur ou correction ?** Un défaut qui reviendra dans d'autres documents devient une règle, avec une attente. Un accident propre à un document devient une correction, ou un signalement. Avant d'écrire une règle, vérifie qu'elle agira plus d'une fois (`lpa38 regles`) : une règle qui n'agit que sur une page ne vaut pas son coût. Voir `docs/format.md`, section 12.
-- **Toute modification du parseur** : reconstruire tous les documents (`.venv/bin/python -m lpa38 build`), vérifier que toutes les attentes passent, relire `.venv/bin/python -m lpa38 diff-corpus`.
+- **Toute modification du parseur** : reconstruire tous les documents (`.venv/bin/python -m lpa38 build`), vérifier que toutes les attentes passent, relire `.venv/bin/python -m lpa38 diff-corpus`, puis recalculer les séries (`lpa38 series --anomalies`).
 - **On publie le texte le plus juste, pas une copie des erreurs.** Toute erreur de la source dont on est sûr se corrige, jamais en silence : le bloc garde ce que le PDF imprime. On ne cherche pas les fautes : on corrige celles qu'on croise (construction, revue, rapprochement de deux éditions). Si elle revient, une règle qui s'applique d'office au build ; si le cas est précis, une correction à la main, tout de suite, même en session d'entrée. Voir `docs/format.md`, section 12.
 - **Les coquilles de forme se corrigent d'office au build** (`lpa38/coquilles.py`), si le PDF imprime bien le passage. Rien à écrire. `lpa38 coquilles` les relève, les formes rares d'abord ; un faux positif s'écarte par un refus (`{"refuser": …}` dans `corrections/<doc-id>.jsonl`). Jamais un nombre sans espace de millier (sa valeur est dans `valeurs`), ni une notation constante de la source (même forme à deux endroits).
 - **On ne corrige jamais le fond.** Une incohérence de la source (deux chiffres qui se contredisent) se signale et se reconnaît (`ecarts_reconnus`), elle ne se corrige pas.

@@ -10,6 +10,8 @@ pour les erreurs de la source. Ce que l'outil cherche (des écarts de forme, jam
 - `oe` : un « œ » imprimé avec le glyphe d'un autre caractère (« d'ſuvres », « des ¿uvres ») : la
   police grasse de certaines éditions l'encode mal, et le PDF imprime bien ce glyphe. Seulement devant
   « u » et une lettre (œuvre, sœur, cœur, vœu, nœud).
+- `epsilon` : un « ε » imprimé avec le glyphe « đ » (police symbole mal encodée, PLF 2006), seul
+  entre deux séparateurs : une cellule de chiffrage, ou la légende « La lettre (ε) ».
 
 Un nombre sans espace de millier (« 6589 ») n'est pas une coquille à corriger : la cellule garde le
 texte imprimé, et sa valeur numérique est dans `valeurs` (tableaux) ou `valeur` (enregistrements).
@@ -40,6 +42,9 @@ TEXT_RULES = [
     ("oe", re.compile(r"[ſ¿](?=u[a-zà-ÿ])"), "œ",
      "Le PDF imprime « ſ » ou « ¿ » à la place de « œ » (police mal encodée) ; "
      "les autres éditions impriment « œuvres », « sœurs »."),
+    ("epsilon", re.compile(r"(?<![^\W\d_])đ(?![^\W\d_])"), "ε",
+     "Le PDF dessine « ε » avec une police mal encodée (« đ » dans le texte brut) ; "
+     "la légende définit « ε » (moins de 0,5 M€), et les éditions suivantes l'impriment."),
 ]
 MOTIF_ZERO = ("Zéro de tête absent dans le PDF : les numéros de dépense fiscale ont six chiffres "
               "(« {attendu} » dans les fiches).")

@@ -143,13 +143,23 @@ def parse_amount(raw):
     r = raw.replace(" ", " ").replace("\xa0", " ").strip()
     low = r.lower()
     out = {"brut": raw.strip(), "valeur": None}
-    if r in ("ε", "-ε"):
+    if r == "đ":
+        # PLF 2006 : le PDF dessine « ε » avec une police mal encodée (« đ » dans le texte brut),
+        # comme dans sa légende. La coquille `epsilon` le corrige dans la cellule ; la fiche suit.
+        compte("epsilon-mal-encode")
+        out["brut"], out["etat"] = "ε", "epsilon"
+    elif r in ("ε", "-ε"):
         out["etat"] = "epsilon"
     elif low in ("nc", "-nc", "n.c."):
         out["etat"] = "non-chiffre"
     elif low in ("nd", "n.d.", "-nd"):
         out["etat"] = "non-disponible"
     elif r in ("-", "–", "—", ""):
+        out["etat"] = "sans-objet"
+    elif r == "_":
+        # PLF 2006 à 2008 : un trait bas tient la place du « - » des éditions suivantes (mesure pas encore
+        # créée, ou supprimée) ; la légende ne le définit pas, celle du PLF 2009 définit « - ».
+        compte("trait-bas-sans-objet")
         out["etat"] = "sans-objet"
     else:
         m = re.fullmatch(r"(-?)\s*(\d{1,3}(?: \d{3})*|\d+)(?:,(\d+))?", r)

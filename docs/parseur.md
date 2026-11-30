@@ -74,7 +74,7 @@
 | Fiche non reconnue : numéro seul à gauche, intitulé à sa droite (PLF 2022), ou aligné en haut sur un intitulé de plusieurs lignes (PLF 2020) | `side_titles`, `is_title` | `collection/vm_t2/__init__.py` |
 | Fiche coupée par un changement de page : ses derniers champs, en haut de la page suivante, restés en paragraphes (PLF 2020) | `_card_continuation`, `suite_fiche` (appelé dans `build.py`) | `collection/vm_t2/__init__.py` |
 | Grille du coût : nature imprimée dans une cellule fusionnée sur deux années, ou grille sans rangée de valeurs (PLF 2020) | `_parse_card` | `collection/vm_t2/__init__.py` |
-| Montant, année, bénéficiaires mal interprétés | `parse_amount`, `parse_year`, `parse_beneficiaires` | `collection/vm_t2/__init__.py` |
+| Montant, année, bénéficiaires mal interprétés ; « _ » des PLF 2006 à 2008 (`sans-objet`, règle `trait-bas-sans-objet`) ; « đ » pour « ε » au PLF 2006 (`epsilon-mal-encode`) | `parse_amount`, `parse_year`, `parse_beneficiaires` | `collection/vm_t2/__init__.py` |
 | Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes (`CODES`) | `collection/vm_t2/__init__.py` |
 | Même article, deux `entite` différentes (dont la subdivision entre parenthèses « 150-0 A (I,§3) », PLF 2006 et 2007) | `entity_article`, `_subdivision` | `collection/vm_t2/__init__.py` |
 | Mesures en liste (PLF 2006 à 2019, parseur `voies-et-moyens-t2@2009`) : pages reconnues (y compris sous un en-tête réimprimé réduit aux colonnes d'années), mesure mal découpée, ligne « non reconnue » | `is_card_page`, `parse_page`, `_close` | `collection/vm_t2_liste/__init__.py` |
@@ -93,7 +93,7 @@
 | --- | --- |
 | Contrôles `totaux-tableaux`, `continuite-collection`, `pagination` (et ses pages reconnues) | `controles.py` |
 | Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; fiches voisines lues par `fiches_voisines` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py`, `__main__.py` ; champs comparés : `CHAMPS_STABLES` du parseur de collection (`collection/vm_t2/coherence.py`) |
-| Coquilles de forme (zéro de tête, virgule, n°, point, œ mal encodé), corrigées d'office au build si le PDF imprime le passage ; refus (`refuser`) ; relevé par forme (`lpa38 coquilles`) | `coquilles.py` (`appliquer`, `forme`), `build.py`, `outils.py` (`coquilles`) |
+| Coquilles de forme (zéro de tête, virgule, n°, point, œ et ε mal encodés), corrigées d'office au build si le PDF imprime le passage ; refus (`refuser`) ; relevé par forme (`lpa38 coquilles`) | `coquilles.py` (`appliquer`, `forme`), `build.py`, `outils.py` (`coquilles`) |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
 | Correction d'un champ de fiche reportée sur l'enregistrement (`sources.champs`, `champs_suite`), puis `entite` recalculée | `corrections.py` (`_report_champs`), parseur de collection : `rederiver` (`collection/vm_t2/__init__.py`) |
@@ -102,6 +102,17 @@
 | Statut `admis` : seuils des contrôles, signalements `controle-admis` | `admission.py` |
 | Relecture : lots, constats, verdicts | `revue.py` |
 | Signalements (`signaler`, `signalements`) et leur contrôle | `signalements.py` |
+
+## Séries
+
+| Besoin | Où |
+| --- | --- |
+| Commande `series` (recalcul, `--anomalies`, `--type`) | `__main__.py` (`cmd_series`) |
+| Série `depenses-fiscales` : lecture des éditions (`charger`), identité et ruptures (`rupture_regle`, `diverge`), clés, points, natures avant 2020 (`NATURES`, `regime`), écriture (`ecrire`) | `series/depenses_fiscales.py` |
+| Anomalies : `aberrants` (isolé ou `revision-forte`), trous, `renumerotations_candidates` ; écarts reconnus par le référentiel (`reconnaitre`) | `series/depenses_fiscales.py` |
+| Renumérotations, ruptures, continuités, fusions, scissions, écarts reconnus (écrits à la main, avec leur source) | `referentiels/entites/correspondances-depenses-fiscales.json` |
+
+Une série se recalcule après toute reconstruction : `python -m lpa38 build`, puis `python -m lpa38 series`, puis `git diff series/`.
 
 ## Avant de toucher au parseur
 

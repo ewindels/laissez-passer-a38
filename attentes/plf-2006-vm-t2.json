@@ -55,6 +55,25 @@
         "Réduction d'impôt sur le revenu pour investissement forestier : 1 million €."
       ],
       "pourquoi": "Liste sans filets découpée en petits tableaux : l’en-tête externe fait des restes du tableau précédent et de l’intertitre « Forêt » n’est pas repris (external_header_is_leftover)."
+    },
+    {
+      "enregistrement": "110229",
+      "champ": "chiffrages[0].etat",
+      "egal": "epsilon",
+      "pourquoi": "Le PDF dessine « ε » avec une police mal encodée (« đ » dans le texte brut, page 36) : parse_amount le lit comme epsilon, et la coquille epsilon le corrige dans la cellule."
+    },
+    {
+      "trouver": "La lettre (ε) signifie",
+      "type": "paragraphe",
+      "champ": "texte",
+      "contient": "La lettre (ε)",
+      "pourquoi": "La légende imprime « ε » avec la même police mal encodée (« đ ») : la coquille epsilon le corrige."
+    },
+    {
+      "enregistrement": "110230",
+      "champ": "chiffrages[0].etat",
+      "egal": "sans-objet",
+      "pourquoi": "Les PLF 2006 à 2008 impriment « _ » là où les éditions suivantes impriment « - » (mesure pas encore créée) : parse_amount le lit comme sans-objet."
     }
   ]
 }

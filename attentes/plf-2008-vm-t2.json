@@ -48,6 +48,12 @@
       "champ": "texte",
       "commence_par": "Pour chaque dépense chiffrée, la fiabilité",
       "pourquoi": "Titres soulignés par des filets plus étroits que le texte : pas un tableau à filets horizontaux (ruled_tables)."
+    },
+    {
+      "enregistrement": "100106",
+      "champ": "chiffrages[1].etat",
+      "egal": "sans-objet",
+      "pourquoi": "Le PDF imprime « 20 _ _ » (page 32) : le trait bas tient la place du « - » des éditions suivantes, lu comme sans-objet."
     }
   ],
   "ecarts_reconnus": [
