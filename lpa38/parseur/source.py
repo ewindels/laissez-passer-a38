@@ -6,12 +6,27 @@ import os
 import re
 import statistics
 
+import onnxruntime
 import pymupdf
 
 from ..depot import main_root, sha256
 from .profil import actif
 from .regles import compte
 from .texte import union
+
+
+class _UnFil(onnxruntime.SessionOptions):
+    """Le modèle de mise en page que `find_tables` fait tourner (pymupdf_layout, ONNX) prend par défaut
+    tous les cœurs pour chaque page, sans aller plus vite : on lui en laisse un seul, et on répartit
+    les pages entre processus (`prefetch_tables`). Mesuré : même durée par page, sept fois moins de calcul."""
+
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        self.intra_op_num_threads = 1
+        self.inter_op_num_threads = 1
+
+
+onnxruntime.SessionOptions = _UnFil
 
 
 def _span(s):
@@ -243,27 +258,68 @@ def flush_table_cache():
 atexit.register(flush_table_cache)
 
 
+def _find_tables(page):
+    """Le calcul lui-même, sous la forme sérialisée."""
+    try:
+        raw = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
+        return [CachedTable.dump(t) for t in raw]
+    except Exception:
+        return []
+
+
+def _find_tables_worker(args):
+    path, pnos = args
+    with pymupdf.open(path) as doc:
+        return [(pno, _find_tables(doc[pno])) for pno in pnos]
+
+
+# Nombre de processus pour les pages hors cache. `cmd_build` le divise quand il construit plusieurs
+# documents à la fois. 1 : tout dans le processus courant.
+WORKERS = os.cpu_count() or 1
+
+
+def _store(page_key, disk, pno, dumped):
+    # on relit toujours la forme sérialisée : avec ou sans cache, le parseur voit la même chose
+    _TABLES[page_key] = [CachedTable(json.loads(json.dumps(d))) for d in dumped]
+    if disk is not None:
+        disk["pages"][str(pno)] = dumped
+        disk["dirty"] = True
+
+
+def prefetch_tables(doc, pnos):
+    """Calcule d'un coup, en parallèle, les tableaux des pages `pnos` qui ne sont pas en cache.
+
+    Le résultat est le même qu'avec `page_tables` page par page : seul le temps change.
+    """
+    disk = _disk(doc)
+    todo = [p for p in pnos if (doc.name, p) not in _TABLES and (disk is None or str(p) not in disk["pages"])]
+    workers = min(WORKERS, len(todo))
+    if workers <= 1:
+        return
+    import concurrent.futures
+    import multiprocessing
+    # des paquets de pages contiguës, plus nombreux que les processus : la charge s'équilibre
+    size = max(1, len(todo) // (workers * 4))
+    chunks = [todo[i:i + size] for i in range(0, len(todo), size)]
+    with concurrent.futures.ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("fork")) as ex:
+        for part in ex.map(_find_tables_worker, [(doc.name, c) for c in chunks]):
+            for pno, dumped in part:
+                _store((doc.name, pno), disk, pno, dumped)
+    flush_table_cache()
+
+
 def page_tables(page):
     """Tableaux repérés par PyMuPDF sur une page, d'au moins deux rangées et deux colonnes.
 
-    Le calcul est coûteux : il est gardé en mémoire et sur disque (voir CACHE_DIR).
+    Le calcul est coûteux : il est gardé en mémoire et sur disque (voir CACHE_DIR). Pour beaucoup de
+    pages, appeler d'abord `prefetch_tables`, qui les calcule en parallèle.
     """
     key = (page.parent.name, page.number)
     if key not in _TABLES:
         disk = _disk(page.parent)
         pkey = str(page.number)
         if disk is not None and pkey in disk["pages"]:
-            tabs = [CachedTable(d) for d in disk["pages"][pkey]]
+            _TABLES[key] = [CachedTable(d) for d in disk["pages"][pkey]]
         else:
-            try:
-                raw = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
-                dumped = [CachedTable.dump(t) for t in raw]
-            except Exception:
-                dumped = []
-            # on relit toujours la forme sérialisée : avec ou sans cache, le parseur voit la même chose
-            tabs = [CachedTable(json.loads(json.dumps(d))) for d in dumped]
-            if disk is not None:
-                disk["pages"][pkey] = dumped
-                disk["dirty"] = True
-        _TABLES[key] = tabs
+            _store(key, disk, page.number, _find_tables(page))
     return _TABLES[key]

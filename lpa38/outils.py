@@ -176,7 +176,7 @@ def diff_corpus(entries, root, doc_dir, limit=40):
         new = {b["id"]: b for b in map(json.loads, open(os.path.join(d, "blocs.jsonl")))}
         out, added_vals = [], 0
         old_tables_txt = _git_show(root, f"{rel}/{sortie.TABLES}")
-        old_tables = sortie.parse_tables(old_tables_txt) if old_tables_txt is not None else None
+        old_tables = sortie.parse_tables(old_tables_txt) if old_tables_txt is not None else {}
         new_tables = sortie.load_tables(d)
         for i in sorted(set(old) - set(new)):
             out.append(f"  - {i} retiré ({old[i]['type']}) : {_short(old[i].get('texte', ''), 80)}")
@@ -185,12 +185,7 @@ def diff_corpus(entries, root, doc_dir, limit=40):
         for i in sorted(set(old) & set(new)):
             a, b = old[i], new[i]
             if b["type"] == "tableau":
-                if old_tables is not None:
-                    ta = old_tables.get(i, {})
-                else:  # ancienne disposition : un fichier par tableau
-                    ta = _git_show(root, f"{rel}/tableaux/{i}.json")
-                    ta = json.loads(ta) if ta else {}
-                tb = new_tables[i]
+                ta, tb = old_tables.get(i, {}), new_tables[i]
                 if ta != tb:
                     sub = []
                     for k in sorted(set(ta) | set(tb)):

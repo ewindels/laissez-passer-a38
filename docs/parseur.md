@@ -23,7 +23,7 @@
 
 1. `source.page_lines` sur chaque page : les lignes, leurs spans et leur style.
 2. `parseur.is_card_page` : les pages de fiches (parseur de série : `vm_t2` pour les fiches depuis le PLF 2020, `vm_t2_liste` pour les listes des PLF 2006 à 2019).
-3. `source.page_tables` sur les autres pages : les tableaux de PyMuPDF. **C'est l'étape lente.** Elle est gardée en cache sur disque (`dist/cache/tables/`).
+3. `source.page_tables` sur les autres pages : les tableaux de PyMuPDF. **C'est l'étape lente** (≈ 0,5 s par page). Elle est gardée en cache sur disque (`dist/cache/tables/`), et `source.prefetch_tables` calcule d'abord en parallèle, un processus par cœur, les pages qui n'y sont pas. Le modèle ONNX que `find_tables` fait tourner est limité à un fil (`_UnFil`) : sinon chaque page prend tous les cœurs sans aller plus vite.
 4. `titres.heading_styles` : la taille du corps et les tailles de titres, mesurées sur tout le document.
 5. Page par page : `parseur.parse_page` (fiches) ou `page.generic_page` (le reste). Puis `merge_tables_across_pages` et `merge_across_pages` recollent ce qu'un changement de page a coupé.
 6. `liens.resolve_links` : le sommaire vers les titres, les appels vers les notes.

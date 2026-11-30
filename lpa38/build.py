@@ -74,6 +74,7 @@ def build(entry, root, voisins=None):
     all_lines = [source.page_lines(p) for p in doc]
     zones.mark_running_header(all_lines, heights)
     card_pages = {i for i, ls in enumerate(all_lines) if parser and parser.is_card_page(ls)}
+    source.prefetch_tables(doc, [i for i in range(len(doc)) if i not in card_pages])
     table_rects = {i: [pymupdf.Rect(t.bbox) for t in source.page_tables(doc[i])]
                    for i in range(len(doc)) if i not in card_pages}
     styles = titres.heading_styles(all_lines, heights, exclude_pages=card_pages, table_rects=table_rects)

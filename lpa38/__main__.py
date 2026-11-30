@@ -155,10 +155,16 @@ def cmd_build(ids, cat, details=False):
     if len(jobs) > 1:
         import concurrent.futures
         import multiprocessing
+        from .parseur import source
+        # les pages hors cache de chaque document se répartissent entre les cœurs restants
+        workers, source.WORKERS = source.WORKERS, max(1, (os.cpu_count() or 1) // len(jobs))
         ctx = multiprocessing.get_context("fork")
-        with concurrent.futures.ProcessPoolExecutor(max_workers=min(len(jobs), os.cpu_count() or 1),
-                                                    mp_context=ctx) as ex:
-            results = list(ex.map(_build_one, jobs))
+        try:
+            with concurrent.futures.ProcessPoolExecutor(max_workers=min(len(jobs), os.cpu_count() or 1),
+                                                        mp_context=ctx) as ex:
+                results = list(ex.map(_build_one, jobs))
+        finally:
+            source.WORKERS = workers
     else:
         results = [_build_one(j) for j in jobs]
     for r in results:
