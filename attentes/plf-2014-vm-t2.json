@@ -36,5 +36,19 @@
       "egal": 0,
       "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
     }
+  ],
+  "ecarts_reconnus": [
+    {
+      "controle": "rapprochement-editions",
+      "numero": "730203",
+      "champ": "intitule",
+      "pourquoi": "Vrai changement de l'intitulé dans cette seule édition : le PDF imprime bien ce texte, différent de celui des éditions voisines. (taux de 5 % à compter du 1er janvier 2014)"
+    },
+    {
+      "controle": "rapprochement-editions",
+      "numero": "730218",
+      "champ": "intitule",
+      "pourquoi": "Vrai changement de l'intitulé dans cette seule édition : le PDF imprime bien ce texte, différent de celui des éditions voisines. (taux de 5 % à compter du 1er janvier 2014)"
+    }
   ]
 }

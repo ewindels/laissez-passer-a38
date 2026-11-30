@@ -36,5 +36,13 @@
       "egal": 0,
       "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
     }
+  ],
+  "ecarts_reconnus": [
+    {
+      "controle": "rapprochement-editions",
+      "numero": "130204",
+      "champ": "creation",
+      "pourquoi": "Le PDF 2013 imprime 1999 comme année de création ; 2012 et 2014 impriment 1996. Incohérence de la source (fond) : on ne la corrige pas."
+    }
   ]
 }

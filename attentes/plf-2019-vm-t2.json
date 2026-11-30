@@ -61,5 +61,19 @@
       "egal": 0,
       "pourquoi": "Fin de l’en-tête courant sur deux lignes (page 163), restée dans le corps : rangée en entete-page."
     }
+  ],
+  "ecarts_reconnus": [
+    {
+      "controle": "rapprochement-editions",
+      "numero": "800403",
+      "champ": "intitule",
+      "pourquoi": "Vrai changement de l'intitulé dans cette seule édition : le PDF imprime bien ce texte, différent de celui des éditions voisines."
+    },
+    {
+      "controle": "rapprochement-editions",
+      "numero": "120203",
+      "champ": "programme",
+      "pourquoi": "Le PDF 2019 rattache la mesure au programme 304 ; 2018 et 2020 au programme 177. Imprimé tel quel (fond) : on ne le corrige pas."
+    }
   ]
 }

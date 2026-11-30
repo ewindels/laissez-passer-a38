@@ -200,6 +200,12 @@
         37
       ],
       "pourquoi": "Ces pages n'impriment qu'un tableau en image, sans couche texte (vérifié sur le PDF) : leur contenu n'est pas extrait. Choix de l'humain : reconnaître, sans OCR. Voir le signalement tableau-en-image."
+    },
+    {
+      "controle": "rapprochement-editions",
+      "numero": "060105",
+      "champ": "programme",
+      "pourquoi": "Le PDF 2020 imprime « P138 Emploi outre-mer » ; 2019 et 2021 impriment P113. Imprimé tel quel (fond) : on ne le corrige pas."
     }
   ]
 }

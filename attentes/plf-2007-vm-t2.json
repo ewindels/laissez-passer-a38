@@ -75,5 +75,13 @@
       "egal": "cgi:150-0-A-I-3",
       "pourquoi": "Subdivision entre parenthèses « 150-0 A (I,§3) » normalisée comme « 150-0 A-I-3 » dans l entite (entity_article), brut inchangé."
     }
+  ],
+  "ecarts_reconnus": [
+    {
+      "controle": "rapprochement-editions",
+      "numero": "410110",
+      "champ": "intitule",
+      "pourquoi": "Vrai changement de l'intitulé dans cette seule édition : le PDF imprime bien ce texte, différent de celui des éditions voisines."
+    }
   ]
 }
