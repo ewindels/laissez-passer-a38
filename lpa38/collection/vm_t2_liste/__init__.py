@@ -212,7 +212,16 @@ def _fill(rec, champs):
         elif key == "nombre_beneficiaires":
             # « 6.200 » : le point sépare les milliers (PLF 2006 à 2008)
             m = re.fullmatch(r"\s*(\d{1,3}(?:[. \xa0\u202f]\d{3})*|\d+)\s*", v)
-            rec["nombre_beneficiaires"] = {"brut": v, "nombre": int(re.sub(r"\D", "", m.group(1))) if m else None}
+            # \u00ab 1,27 Millions \u00bb : la virgule est d\u00e9cimale, l'unit\u00e9 est le million (PLF 2006 \u00e0 2008)
+            mm = re.fullmatch(r"\s*(\d+(?:,\d+)?)\s*[Mm]illions?\s*", v)
+            if m:
+                nombre = int(re.sub(r"\D", "", m.group(1)))
+            elif mm:
+                compte("vm-liste-beneficiaires-millions")
+                nombre = round(float(mm.group(1).replace(",", ".")) * 1_000_000)
+            else:
+                nombre = None
+            rec["nombre_beneficiaires"] = {"brut": v, "nombre": nombre}
         elif key == "fiabilite":
             rec["fiabilite"] = slug(v) or None
         elif key == "methode_chiffrage":

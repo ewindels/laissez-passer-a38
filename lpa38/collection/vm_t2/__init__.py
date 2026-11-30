@@ -182,6 +182,10 @@ def parse_beneficiaires(raw):
     m = re.fullmatch(r"([\d \xa0 ]+)\s+(.+)", raw.strip())
     if m:
         return {"brut": raw.strip(), "nombre": int(re.sub(r"\D", "", m.group(1))), "unite": m.group(2).strip()}
+    if re.fullmatch(r"\d+", raw.strip()):
+        # « 0 » sans catégorie (PLF 2013, 2016, 2017)
+        compte("vm-beneficiaires-sans-categorie")
+        return {"brut": raw.strip(), "nombre": int(raw.strip()), "unite": None}
     return {"brut": raw.strip(), "nombre": None, "unite": None}
 
 

@@ -1,4 +1,4 @@
-"""Série `depenses-fiscales` : le coût de chaque mesure, d'une édition des *Voies et moyens* tome II à l'autre.
+"""Série `depenses-fiscales` : le coût de chaque mesure, et son nombre de bénéficiaires, d'une édition des *Voies et moyens* tome II à l'autre.
 
 Recalculée à partir des enregistrements (`corpus/plf/voies-et-moyens-t2/*/enregistrements.jsonl`) et du
 référentiel `referentiels/entites/correspondances-depenses-fiscales.json`. Trois fichiers :
@@ -28,6 +28,7 @@ import json
 import os
 import re
 import statistics
+import unicodedata
 
 from ..collection.vm_t2.coherence import _norm_text
 from ..rapprochements import declassed_codes
@@ -53,6 +54,65 @@ NATURES = [
 ]
 NATURE_PAR_RANG = {-2: "realisation", -1: "prevision", 0: "prevision"}
 
+# L'année du nombre de bénéficiaires : (premier millésime, dernier, annee_lue, motif de la preuve, explication).
+BENEFICIAIRES = [
+    (2006, 2008, "non-imprimee", r"^Nombre de b[ée]n[ée]ficiaires\W*$",
+     "Le libellé « Nombre de bénéficiaires » n'imprime pas d'année, et le texte ne la dit pas : `annee` vaut "
+     "null. La catégorie (ménages, entreprises) est imprimée dans un champ à part, « Bénéficiaires »."),
+    (2009, 2019, "libelle", r"B[ée]n[ée]ficiaires (?:19|20)\d\d",
+     "Le libellé du champ imprime l'année (« Bénéficiaires 2017 : ») : toujours N-2."),
+    (2020, 9999, "texte", r"premi[èe]re ann[ée]e chiffr[ée]e",
+     "Le libellé n'imprime pas l'année ; la méthodologie dit « Ce nombre concerne la dépense fiscale pour la "
+     "première année chiffrée », c'est-à-dire N-2."),
+]
+
+
+def regime_beneficiaires(millesime):
+    return next((lue, motif, pourquoi) for a, z, lue, motif, pourquoi in BENEFICIAIRES if a <= millesime <= z)
+
+
+def categorie(unite):
+    """Catégorie de bénéficiaires, sans typographie : « Entreprises, Ménages » → entreprises-et-menages."""
+    if not unite:
+        return None
+    t = "".join(c for c in unicodedata.normalize("NFD", unite) if not unicodedata.combining(c)).lower()
+    t = re.sub(r"\s*(?:,|\bet\b)\s*", " et ", t.replace("\xa0", " "))
+    return re.sub(r"\W+", "-", t).strip("-") or None
+
+
+def point_beneficiaires(r, m, lue):
+    """(annee, etat, valeur, brut, unite) du nombre de bénéficiaires d'une fiche, ou None sans champ."""
+    if "nombre_beneficiaires" in r or m <= 2008:  # PLF 2006 à 2008 : deux champs, nombre et catégorie
+        nb = r.get("nombre_beneficiaires")
+        cat = (r.get("beneficiaires") or {}).get("brut") or None
+        if nb is None:
+            return None, "absent", None, None, cat
+        brut, valeur = nb.get("brut"), nb.get("nombre")
+        unite = cat
+    else:
+        b = r.get("beneficiaires")
+        if b is None:
+            return None
+        brut, valeur, unite = b.get("brut"), b.get("nombre"), b.get("unite")
+        if valeur is None and brut:
+            # « (nombre non déterminé) entreprises » : la catégorie suit la mention
+            mc = re.fullmatch(r"\(?\s*(?:nombre\s+)?non\s+d[ée]termin[ée]\s*\)?\s*(.*)", brut, re.I)
+            unite = (mc.group(1) if mc else brut) or None
+    annee = r.get("beneficiaires", {}).get("annee") if lue == "libelle" else None
+    if lue == "texte":
+        annee = m - 2
+    if valeur is not None:
+        etat = "chiffre"
+    elif not (brut or "").strip():
+        etat = "vide"
+    elif re.search(r"(?i)^\(?\s*(?:nd|(?:nombre\s+)?non\s+d[ée]termin[ée])\b", brut):
+        etat = "non-determine"
+    elif re.fullmatch(r"(?i)[^\d]+", brut):
+        etat = "sans-nombre"
+    else:
+        etat = "autre"
+    return annee, etat, valeur, brut, unite
+
 
 def regime(millesime):
     for a, z, lue, motif, pourquoi in NATURES:
@@ -66,7 +126,8 @@ def _preuve(doc_id, blocks, motif):
         return None
     rx = re.compile(motif, re.I)
     for b in blocks:
-        if rx.search(b.get("texte") or ""):
+        textes = [b.get("texte") or ""] + [c.get("libelle") or "" for c in b.get("champs") or []]
+        if any(rx.search(t) for t in textes):
             return f"{doc_id}#{b['id']}"
     return None
 
@@ -125,9 +186,11 @@ def charger(cat, doc_dir, load_output):
             continue
         blocks, records = load_output(e)
         lue, motif, _ = regime(e["millesime"])
+        blue, bmotif, _ = regime_beneficiaires(e["millesime"])
         eds.append({"id": e["id"], "millesime": e["millesime"], "records": records,
                     "declassees": declassed_codes(blocks), "nature_lue": lue,
-                    "preuve": _preuve(e["id"], blocks, motif)})
+                    "preuve": _preuve(e["id"], blocks, motif),
+                    "beneficiaires_lue": blue, "preuve_beneficiaires": _preuve(e["id"], blocks, bmotif)})
     return sorted(eds, key=lambda x: x["millesime"])
 
 
@@ -288,9 +351,21 @@ def construire(eds, ref):
                 if c.get("etat") == "autre":
                     anomalies.append({"type": "etat-autre", "cle": cle, "numero": r["numero"], "edition": ed,
                                       "annee": a, "constat": f"valeur imprimée « {c.get('brut')} » non reconnue"})
-    points.sort(key=lambda p: (p["cle"], p["annee"] if isinstance(p["annee"], int) else 0, p["millesime"]))
+            b = point_beneficiaires(r, m, by_m[m]["beneficiaires_lue"])
+            if b is not None:
+                a, etat, valeur, brut, unite = b
+                points.append({"cle": cle, "grandeur": "beneficiaires", "annee": a, "nature": None,
+                               "annee_lue": by_m[m]["beneficiaires_lue"], "etat": etat, "valeur": valeur,
+                               "brut": brut, "unite": unite, "categorie": categorie(unite), "edition": ed,
+                               "millesime": m, "numero": r["numero"],
+                               "source": (r.get("sources") or {}).get("champs")})
+                if etat == "autre":
+                    anomalies.append({"type": "etat-autre", "cle": cle, "numero": r["numero"], "edition": ed,
+                                      "annee": a, "constat": f"bénéficiaires « {brut} » non reconnus"})
+    points.sort(key=lambda p: (p["cle"], p["grandeur"] != "cout", p["annee"] if isinstance(p["annee"], int) else 0,
+                               p["millesime"]))
 
-    anomalies += aberrants(points)
+    anomalies += aberrants([p for p in points if p["grandeur"] == "cout"])
     anomalies += renumerotations_candidates(mesures, by_m, millesimes, ref, occ)
     return mesures, points, anomalies
 
@@ -406,13 +481,20 @@ def ecrire(root, eds, mesures, points):
         "description": "Coût de chaque dépense fiscale, d'une édition des Voies et moyens tome II à l'autre. "
                        "Recalculée à partir des enregistrements (lpa38 series) ; ne pas modifier à la main.",
         "cle": "df:<numéro courant>, suffixée du millésime où la mesure prend ce numéro si une autre l'a porté avant",
-        "grandeurs": {"cout": "coût de la mesure pour l'année, en M€, tel que l'édition le chiffre"},
+        "grandeurs": {"cout": "coût de la mesure pour l'année, en M€, tel que l'édition le chiffre",
+                      "beneficiaires": "nombre de bénéficiaires de la mesure, dans la catégorie imprimée "
+                                       "(`unite`, `categorie`) ; `annee` : voir `annee_lue`"},
+        "etats_beneficiaires": {"chiffre": "un nombre imprimé", "non-determine": "« nd », « non déterminé »",
+                                "sans-nombre": "la catégorie seule", "vide": "libellé imprimé sans valeur",
+                                "absent": "pas de champ « Nombre de bénéficiaires » (PLF 2006 à 2008)"},
+        "annee_lue": {lue: pourquoi for _, _, lue, _, pourquoi in BENEFICIAIRES},
         "natures": {"realisation": "année N-2 de l'édition", "prevision": "années N-1 (prévision révisée) et N"},
         "nature_lue": {"imprimee": "imprimée dans la grille de la fiche",
                        **{lue: pourquoi for _, _, lue, _, pourquoi in NATURES}},
         "referentiel": REFERENTIEL,
         "editions": [{"id": e["id"], "millesime": e["millesime"], "nature_lue": e["nature_lue"],
-                      "preuve": e["preuve"]} for e in eds],
+                      "preuve": e["preuve"], "beneficiaires_lue": e["beneficiaires_lue"],
+                      "preuve_beneficiaires": e["preuve_beneficiaires"]} for e in eds],
     }
     with open(os.path.join(out, "serie.json"), "w") as f:
         f.write(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")

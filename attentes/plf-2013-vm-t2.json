@@ -41,6 +41,12 @@
       "champ": "lignes[0=Santé][1]",
       "egal": "2 892",
       "pourquoi": "Règle separation-recalee-sur-filet : PyMuPDF place la séparation à 332,5, le filet est à 330 ; recalée sur le filet, la colonne Coût ne se colle plus au nom de la mission (« Santé 2 892 »)."
+    },
+    {
+      "enregistrement": "210323",
+      "champ": "beneficiaires.nombre",
+      "egal": 0,
+      "pourquoi": "Le PDF imprime « 0 » sans catégorie (PLF 2013, 2016, 2017) : parse_beneficiaires le lit en nombre, règle vm-beneficiaires-sans-categorie."
     }
   ],
   "ecarts_reconnus": [

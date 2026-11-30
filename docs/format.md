@@ -414,7 +414,7 @@ Un fichier par sorte de contenu, pas un par clé (section 2) : un chiffre qui ch
 
 ### La série `depenses-fiscales`
 
-Le coût de chaque dépense fiscale, d'une édition des *Voies et moyens* tome II à l'autre (PLF 2006 à 2026). Une ligne de `mesures.jsonl` :
+Le coût de chaque dépense fiscale, et son nombre de bénéficiaires, d'une édition des *Voies et moyens* tome II à l'autre (PLF 2006 à 2026). Une ligne de `mesures.jsonl` :
 
 ```json
 {"serie": "depenses-fiscales", "cle": "df:110256",
@@ -434,7 +434,7 @@ Les trois points de l'année 2024 dans `points.jsonl` (valeurs lues dans les éd
 ```
 
 - **On garde tous les points.** Une année reçoit en général trois points, de trois éditions : la prévision (`millesime` = année), la prévision révisée (`millesime` = année + 1), la réalisation (`millesime` = année + 2). L'écart entre ce qui était prévu et ce qui a été constaté est une information en soi.
-- **`grandeur`** : `cout` seulement, pour l'instant. Le nombre de bénéficiaires, suivi lui aussi d'une édition à l'autre, viendra dans le même fichier, avec sa propre grandeur.
+- **`grandeur`** : `cout`, ou `beneficiaires` (plus bas).
 - **`numero`** : le numéro imprimé dans cette édition. Après une renumérotation, il diffère de la clé.
 
 **Nature d'un point.** Depuis le PLF 2020, la grille de chaque fiche imprime la nature de chaque année (`nature_lue` : `imprimee`). Avant, l'enregistrement garde `nature: null`, puisque la grille n'imprime rien. La série applique alors cette table, avec, pour chaque édition, le bloc qui la prouve (`serie.json`, `editions[].preuve`) :
@@ -447,6 +447,27 @@ Les trois points de l'année 2024 dans `points.jsonl` (valeurs lues dans les éd
 | depuis le PLF 2020 | La grille imprime « Réalisation », « Prévision ». | `imprimee` |
 
 N-2 vaut `realisation`, N-1 et N `prevision`. Pour 2009 à 2017, c'est une **interprétation**, par analogie avec les éditions qui l'impriment : `nature_lue` le dit sur chaque point. Le PLF 2006 nomme N-2 « résultat estimé » : la réalisation de ces années est elle-même une estimation.
+
+### Le nombre de bénéficiaires
+
+Chaque fiche donne un point de grandeur `beneficiaires`, dans le même `points.jsonl` :
+
+```json
+{"cle": "df:100101", "grandeur": "beneficiaires", "annee": 2022, "nature": null, "annee_lue": "texte", "etat": "chiffre", "valeur": 124000, "brut": "124 000 Ménages", "unite": "Ménages", "categorie": "menages", "edition": "plf-2024-vm-t2", "millesime": 2024, "numero": "100101", "source": "plf-2024-vm-t2#p052-b07"}
+```
+
+- **Une édition, un point.** Le nombre vaut pour l'année N-2 de l'édition, sauf aux PLF 2006 à 2008. Chaque année reçoit donc un seul point, et non trois comme le coût.
+- **`unite`** : la catégorie imprimée (« Ménages », « entreprises et ménages », « Locaux »). **`categorie`** : la même, sans typographie (`menages`, `entreprises`, `entreprises-et-menages`, `locaux`, `parcelles`, `vehicules`). Aux PLF 2006 à 2008, elle vient du champ « Bénéficiaires », imprimé à part du champ « Nombre de bénéficiaires ».
+- **`etat`** : `chiffre` ; `non-determine` (« nd », « (nombre non déterminé) », « Non déterminé ») ; `sans-nombre` (la catégorie seule) ; `vide` (libellé imprimé sans valeur, PLF 2020) ; `absent` (pas de champ « Nombre de bénéficiaires », PLF 2006 à 2008). Un autre état est une anomalie `etat-autre`.
+- **L'année**, prouvée édition par édition dans `serie.json` (`editions[].preuve_beneficiaires`) :
+
+| Éditions | Ce que dit le PDF | `annee_lue` | `annee` |
+| --- | --- | --- | --- |
+| PLF 2006 à 2008 | Le libellé « Nombre de bénéficiaires » n'imprime pas d'année, et le texte ne la dit pas. | `non-imprimee` | `null` |
+| PLF 2009 à 2019 | Le libellé l'imprime : « Bénéficiaires 2017 : ». Toujours N-2. | `libelle` | celle du libellé |
+| depuis le PLF 2020 | La méthodologie dit : « Ce nombre concerne la dépense fiscale pour la première année chiffrée ». | `texte` | N-2 |
+
+- **Le fond reste tel quel.** Quelques nombres s'écartent de leurs voisins d'un facteur 100 ou plus. Tous ceux qu'on a vérifiés sont imprimés ainsi. Quand une seule édition s'écarte, c'est signalé (`beneficiaires-isole`). On ne recopie rien, et il n'y a pas de contrôle `aberrant` pour cette grandeur.
 
 ### Identité d'une mesure
 

@@ -111,7 +111,7 @@
 | Besoin | Où |
 | --- | --- |
 | Commande `series` (recalcul de toutes les séries, `--anomalies`, `--serie`, `--type`) | `__main__.py` (`cmd_series`) |
-| Série `depenses-fiscales` : lecture des éditions (`charger`), identité et ruptures (`rupture_regle`, `diverge`), clés, points, natures avant 2020 (`NATURES`, `regime`), écriture (`ecrire`) | `series/depenses_fiscales.py` |
+| Série `depenses-fiscales` : lecture des éditions (`charger`), identité et ruptures (`rupture_regle`, `diverge`), clés, points, natures avant 2020 (`NATURES`, `regime`), bénéficiaires (`BENEFICIAIRES`, `point_beneficiaires`, `categorie`), écriture (`ecrire`) | `series/depenses_fiscales.py` |
 | Anomalies : `aberrants` (isolé ou `revision-forte`), trous, `renumerotations_candidates` ; écarts reconnus par le référentiel (`reconnaitre`) | `series/depenses_fiscales.py` |
 | Renumérotations, ruptures, continuités, fusions, scissions, écarts reconnus (écrits à la main, avec leur source) | `referentiels/entites/correspondances-depenses-fiscales.json` |
 | Tableaux agrégés : reconnaître une famille par ses colonnes (`famille`), lire ses rangées sans les colonnes vides (`rangees`), les tableaux d'une édition avant la première fiche (`tableaux`), clé d'un libellé (`slug`) | `series/agregats.py` |

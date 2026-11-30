@@ -74,6 +74,12 @@
       "champ": "chiffrages[0].etat",
       "egal": "sans-objet",
       "pourquoi": "Les PLF 2006 à 2008 impriment « _ » là où les éditions suivantes impriment « - » (mesure pas encore créée) : parse_amount le lit comme sans-objet."
+    },
+    {
+      "enregistrement": "100112",
+      "champ": "nombre_beneficiaires.nombre",
+      "egal": 1270000,
+      "pourquoi": "La forme « 1,27 Millions » (virgule décimale, unité le million) des PLF 2006 à 2008 se lit en nombre : règle vm-liste-beneficiaires-millions."
     }
   ]
 }
