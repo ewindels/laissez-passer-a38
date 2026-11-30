@@ -10,6 +10,7 @@
 `catalogue_ajouter` et `attentes_proposer` servent à `lpa38 ingerer`.
 """
 
+import collections
 import difflib
 import json
 import os
@@ -528,3 +529,42 @@ def regles(entries, doc_dir):
         print(f"{n:<{width}}  " + " ".join(f"{v or '·':>6}" for v in row) + f"   {sum(row):>5}{flag}")
     return 0
 
+
+
+def coquilles(entries, doc_dir, limit=30):
+    """Les coquilles de la source corrigées d'office au build, sur tout le corpus (`controles.json`).
+
+    Elles sont groupées par règle, puis par forme (la classe des mots autour du signe, `coquilles.forme`),
+    les formes rares d'abord : une forme vue une ou deux fois dans le corpus est la plus suspecte. Un
+    faux positif s'écarte par un refus (`{"refuser": …}` dans `corrections/<doc-id>.jsonl`).
+    """
+    from .coquilles import forme
+    groups = {}
+    for e in entries:
+        path = os.path.join(doc_dir(e), "controles.json")
+        if not os.path.exists(path):
+            continue
+        with open(path) as f:
+            for c in json.load(f).get("coquilles") or []:
+                groups.setdefault((c["regle"], forme(c)), []).append((e["id"], c))
+    if not groups:
+        print("aucune coquille corrigée")
+        return 0
+    par_regle = collections.Counter()
+    for (regle, _), cs in groups.items():
+        par_regle[regle] += len(cs)
+    print("Par règle : " + " · ".join(f"{r} {n}" for r, n in par_regle.most_common()))
+    print(f"\nFormes, les plus rares d'abord ({len(groups)} formes) :")
+    for (regle, f), cs in sorted(groups.items(), key=lambda kv: (len(kv[1]), kv[0]))[:limit]:
+        docs = len({d for d, _ in cs})
+        print(f"\n{regle}  « {f} »  {len(cs)} fois, {docs} document(s)")
+        for d, c in cs[:3]:
+            a, z = c["avant"], c["apres"]
+            k = next((i for i, (x, y) in enumerate(zip(a, z)) if x != y), min(len(a), len(z)))
+            cut = lambda t: ("…" if k > 30 else "") + t[max(0, k - 30):k + 30] + ("…" if len(t) > k + 30 else "")
+            champ = c["champ"] if len(c["champ"]) <= 40 else c["champ"][:37] + "…"
+            print(f"  {d} {c['bloc']} {champ} : « {cut(a)} » → « {cut(z)} »")
+    rest = len(groups) - limit
+    if rest > 0:
+        print(f"\n… {rest} forme(s) plus fréquentes non montrées (--max).")
+    return 0

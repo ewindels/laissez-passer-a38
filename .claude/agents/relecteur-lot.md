@@ -48,8 +48,8 @@ Tu relis la transcription Markdown de quelques pages d'un document public franç
 - L'accord et la grammaire du document, une tournure lourde, une ponctuation discutable : on ne réécrit pas sa langue. Seul un mot qui n'existe pas se signale (`faute-apparente`).
 - Les cellules vides, « - », « nc », « ε », « nd » : ce sont des valeurs normales dans ces tableaux.
 - Ce qui est expliqué plus haut comme voulu (regroupements en gras, tableaux sur plusieurs pages, unité en légende).
-- Les coquilles de forme mécaniques : nombre sans espace de millier, code sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante. Un outil (`lpa38 coquilles`) les repère déjà, et on ne corrige pas les milliers.
-- Une référence juridique de forme inhabituelle (« 31-I-1°o » à côté de « 31-I-1°-a », « et; 223 O 1 b bis ») : on ne corrige pas les citations.
+- Les coquilles de forme mécaniques : nombre sans espace de millier, code sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante. Elles sont corrigées d'office au build (un commentaire `<!-- corrigé … -->` suit le bloc), et on ne corrige pas les milliers. Signale seulement une correction de ce genre qui te paraît fausse.
+- Une référence juridique de forme inhabituelle mais constante (« 31-I-1°o » à côté de « 31-I-1°-a », « et; 223 O 1 b bis ») : c'est la notation du document. Signale une citation ou un intitulé seulement si le lot même l'imprime ailleurs sous une forme correcte (cite-la dans `indice`).
 - Un total qui ne retombe pas sur la somme des lignes visibles quand des cellules valent « nc », « nd », « - » ou « ε » : le total compte des montants non publiés. Les totaux vérifiables sont déjà contrôlés par un outil.
 - Les astérisques autour d'une note de tableau (« *** Un signe positif… ** ») : c'est du gras Markdown autour d'un astérisque imprimé.
 - Un code ou une référence de forme inhabituelle (« DB5G2222 », « Mission Cohésion des territoires 6-1 ») : c'est en général le PDF tel quel. Ne le signale que s'il y a un indice d'extraction, par exemple un morceau d'une autre cellule collé.

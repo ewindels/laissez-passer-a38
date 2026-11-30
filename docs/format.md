@@ -11,6 +11,7 @@
 3. **Tout passage a une adresse.** Chaque bloc et chaque tableau a un identifiant stable, qui renvoie à une page du PDF.
 4. **Toute donnée a une source.** Une valeur extraite (un coût, une date, un nombre de bénéficiaires) porte toujours l'adresse du passage qui la contient.
 5. **On garde le brut.** « ε », « nc », « nd », « - » ne sont pas des zéros. On conserve la valeur telle qu'imprimée à côté de sa version normalisée.
+6. **On publie le texte le plus juste qu'on puisse établir, pas une copie des erreurs.** Toute erreur de la source dont on est sûr se corrige : sinon, qui cherche dans le corpus doit deviner les fautes que son `grep` a manquées. Aucune correction n'est silencieuse : chaque bloc corrigé garde ce que le PDF imprime, et renvoie à sa page. On ne corrige jamais le fond (section 12).
 
 ## 2. Arborescence
 
@@ -32,7 +33,7 @@ series/
   <serie>/<cle>.json    données agrégées d'un document à l'autre
 schemas/                schémas JSON de chaque fichier ci-dessus
 corrections/
-  <doc-id>.jsonl        corrections à la main, appliquées après le parseur (section 12)
+  <doc-id>.jsonl        corrections à la main et refus des coquilles corrigées d'office (section 12)
 attentes/
   <doc-id>.json         ce que la sortie doit contenir, vérifié à chaque construction (section 12)
 revues/
@@ -432,7 +433,7 @@ Un document passe en `controle` quand toutes ces vérifications passent, en `acc
 | `empreinte` | Le PDF a bien le SHA-256 déclaré. |
 | `couverture-texte` | Page par page, avant tout recollement : les caractères des blocs couvrent ceux du PDF (seuil de 99 %). |
 | `couverture-finale` | Sur tout le document, après les recollements de paragraphes et de tableaux : aucun caractère du PDF n'a disparu, aucun n'a été ajouté. C'est lui qui attrape ce qu'un recollement perdrait. |
-| `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable). |
+| `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable), et chaque refus d'une coquille corrigée d'office vise encore une coquille. Le détail compte les coquilles corrigées d'office. |
 | `attentes` | Toutes les attentes écrites à la main pour ce document sont vérifiées. |
 | `pagination` | Chaque page du PDF a au moins un bloc, ou est blanche dans le PDF. Une page dont le contenu n'est pas extractible (un tableau en image, sans couche texte) se reconnaît dans `ecarts_reconnus` (section 12) ; le détail cite ces pages, dont le contenu manque à la sortie. |
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
@@ -459,6 +460,14 @@ Un document passe en `controle` quand toutes ces vérifications passent, en `acc
 `controles.json` donne aussi la couverture page par page. Quand une page perd ou gagne des caractères, `manquants_car` et `en_trop_car` les listent (« é×3 1×2 ) »), pour trouver le passage sans script.
 
 ## 12. Corrections, attentes et relecture
+
+### Corriger au fil de l'eau
+
+On ne lance pas de relecture pour chercher les fautes de la source. On corrige celles qu'on croise : en construisant un document, en revue de série, en rapprochant deux éditions. Celui qui en voit une la règle sur place, de l'une de deux façons :
+- **une règle**, si l'erreur revient (même forme dans plusieurs passages ou plusieurs éditions) et se décrit sans nommer le document. Elle s'applique d'office à chaque construction, comme les coquilles de forme (plus bas). Une règle de portée large se vérifie sur tous les documents : on l'écrit plutôt en revue de série ;
+- **une correction à la main**, si le cas est précis. Elle coûte une commande, autant qu'un signalement : on la fait tout de suite, même dans une session d'entrée.
+
+Croiser les éditions est la meilleure preuve : quand l'édition 2015 imprime correctement l'intitulé que l'édition 2016 écorche, la correction est sûre. Ce qu'on n'est pas sûr de corriger se signale.
 
 ### Règle du parseur ou correction à la main ?
 
@@ -494,13 +503,12 @@ Les corrections vivent hors du dossier généré, dans `corrections/<doc-id>.jso
   - `coquille-source` quand le PDF imprime une coquille de forme (virgule ou espace absente, virgule décimale perdue, numéro de la série sans son zéro de tête, en-tête ambigu) et qu'on la corrige pour la lecture ;
   - `orthographe-source` quand le PDF imprime une faute de frappe évidente, et qu'on la corrige pour la lecture (voir plus bas).
 
-Les coquilles de forme courantes (numéro de la série sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) sont écrites d'office par `lpa38 ingerer` (`lpa38/coquilles.py`), de nature `coquille-source`, avec un motif type et l'auteur « lpa38 coquilles ». Une proposition n'est écrite que si le texte brut du PDF imprime bien le passage. Un faux positif se retire en revue de série.
-
 **Ce qu'une `coquille-source` ne touche pas :**
-- **un nombre sans espace de millier** : la cellule garde « 6589 », et sa valeur est dans `valeurs` (section 7) ;
-- **une citation juridique** (un article, une loi, une référence de fiche) : on peut y ajouter une espace absente (« alinéa,156 » → « alinéa, 156 », « n°2009 » → « n° 2009 »), rien d'autre. Ni tiret, ni lettre, ni ponctuation ajoutés ou retirés : « 31-I-1°o » reste « 31-I-1°o », même si les lignes voisines écrivent « 1°-a ». Pour rapprocher deux formes, c'est `entite` qui est normalisé (section 8) ;
-- **une forme imprimée de la même façon à deux endroits** (le tableau et la fiche, par exemple) : c'est la notation de la source, pas un accident. On la signale dans la relecture, on ne la corrige pas ;
-- **un signe imprimé** : dans un texte ou une cellule, une `coquille-source` ajoute ce qui manque (une espace, une virgule décimale, un zéro de tête) ou retire une espace en trop, jamais autre chose. Une parenthèse orpheline, un mot répété restent tels quels, et se signalent. Seul un en-tête de tableau ambigu se réécrit (section 7, « Un en-tête ambigu dans le PDF même »).
+- **un nombre sans espace de millier** : la cellule garde « 6589 », et sa valeur est dans `valeurs` (section 7). Ce n'est pas une erreur, c'est une notation ;
+- **une notation constante de la source** : une forme imprimée de la même façon à deux endroits (le tableau et la fiche), ou dans toutes les éditions (« 31-I-1°o »), est la notation du document. Elle reste ; pour rapprocher deux formes, c'est `entite` qui est normalisé (section 8) ;
+- **un signe dont la place n'est pas sûre** : une parenthèse orpheline dont on ne sait pas où elle s'ouvre reste telle quelle, et se signale. Quand la place est sûre (le passage voisin ou l'autre édition la montre), on la corrige.
+
+Une citation juridique se corrige comme le reste, quand l'erreur est sûre : une espace absente (« alinéa,156 » → « alinéa, 156 »), mais aussi un numéro d'article écorché que le même document ou une autre édition imprime correctement. Une variante qui n'a pas de forme correcte prouvée reste telle quelle.
 
 **La mise en forme du PDF n'est pas une erreur d'extraction.** Un passage que le PDF imprime en exposant, en gras ou en italique, même sans raison apparente, garde sa marque. Une correction de nature `extraction` ne vaut que si la sortie s'écarte de ce que le PDF imprime.
 
@@ -515,21 +523,43 @@ python -m lpa38 corriger plf-2026-vm-t2 --retirer 6,7
 
 Une ligne de `--lot` a les mêmes clés : `{"cible": "p026-t1", "champ": "lignes[1=220107][2]", "chercher": "…", "remplacer": "…", "nature": "coquille-source", "motif": "…"}` (ou `apres` au lieu de `chercher` et `remplacer`). L'auteur vaut `$LPA38_AUTEUR`, sinon « agent ».
 
-**Corriger les coquilles de la source fait partie de la valeur ajoutée**, à une condition : la correction n'est jamais silencieuse. Le bloc garde la liste de ses corrections, avec le texte imprimé (`avant`) et le texte retenu (`apres`), et le site affiche « le PDF imprime « -0 1 Md€ », on lit « -0,1 Md€ » ». Le lecteur qui compare au PDF voit donc l'écart, et sa raison. On ne corrige pas le fond : une valeur étonnante mais imprimée telle quelle reste telle quelle.
+**Corriger les erreurs de la source fait partie de la valeur ajoutée**, à une condition : la correction n'est jamais silencieuse. Le bloc garde la liste de ses corrections, avec le texte imprimé (`avant`) et le texte retenu (`apres`), et le site affiche « le PDF imprime « -0 1 Md€ », on lit « -0,1 Md€ » ». Le lecteur qui compare au PDF voit donc l'écart, et sa raison, à côté de la page du PDF. Dans `texte.md`, chaque bloc corrigé est suivi d'un commentaire par correction (`<!-- corrigé (coquille-source) texte : le PDF imprime « … », on lit « … » -->`), sous le commentaire de sa page. On ne corrige pas le fond : une valeur étonnante mais imprimée telle quelle reste telle quelle.
+
+### Les coquilles corrigées d'office
+
+Les coquilles de forme courantes (numéro de la série sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante) sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main. Rien n'est écrit dans `corrections/` : une règle améliorée vaut aussitôt pour tout le corpus. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/virgule"`) au lieu d'un numéro.
+
+On ne relit pas ces corrections une à une. `lpa38 coquilles` les relève sur tout le corpus, par règle et par forme (la classe des mots autour du signe : `a,Aa`, `A.A`), **les formes rares d'abord** : une forme vue une fois est plus suspecte qu'une forme vue quarante fois. En revue de série, on lit le haut de la liste. Un faux positif s'écarte par un **refus**, dans `corrections/<doc-id>.jsonl` :
+
+```json
+{"id": 4, "refuser": "point", "bloc": "p012-b03", "passage": "M.Dupont", "motif": "Initiale d'un nom, pas une fin de phrase."}
+```
+
+`refuser` nomme la règle (`zero-de-tete`, `virgule`, `numero`, `point`, ou `*`), `champ` et `passage` restreignent la cible. La commande vérifie que le refus vise une coquille corrigée aujourd'hui :
+
+```bash
+python -m lpa38 coquilles [<doc-id>…] [--max 30]
+python -m lpa38 corriger <doc-id> p012-b03 --refuser point --passage "M.Dupont" --motif "…"
+```
+
+ Un refus qui ne vise plus rien est signalé par le contrôle `corrections` (`refus-sans-objet`). Un faux positif qui revient se règle dans la règle, pas par dix refus.
 
 ### Les fautes de frappe de la source
 
 **Une faute apparente se signale toujours**, car elle vient souvent de l'extraction : une ligature perdue (« ecace » pour « efficace »), un accent perdu par l'encodage d'une police, une coupure de fin de ligne restée (« dé-penses »), deux mots collés. On regarde le texte brut du PDF. Si le PDF imprime bien le mot correct, c'est l'extraction : une règle du parseur, ou une correction de nature `extraction`.
 
-Si le PDF imprime bien la faute, on la corrige (`--nature orthographe-source`) **seulement si elle est évidente** :
-- le mot imprimé n'existe pas (« dépenes », « fiscalles ») ;
-- il n'a qu'une correction possible : une lettre manquante, doublée ou inversée ;
-- le sens ne change pas.
+Si le PDF imprime bien la faute, on la corrige (`--nature orthographe-source`) **dès qu'elle est sûre** :
+- le mot imprimé n'existe pas (« dépenes », « fiscalles »), ou un mot est répété (« de de ») ;
+- il n'a qu'une correction possible, et le sens ne change pas.
+
+Cela vaut aussi pour un intitulé officiel (le nom d'un dispositif, d'un programme), un nom propre ou une citation juridique, **quand la forme correcte est prouvée** : imprimée ailleurs dans le document, ou dans une autre édition de la série. C'est là que la correction sert le plus : on cherche ces intitulés, on les compare d'une édition à l'autre, et une faute casse le rapprochement. Sans forme prouvée, ils restent tels quels, et se signalent.
 
 On ne touche jamais :
-- à l'accord, à la grammaire, à la ponctuation discutable, au style ;
-- à une citation juridique (un article de loi cité), à un intitulé officiel (le nom d'un dispositif, d'un programme), même fautifs : on les cite, on les cherche, on les compare d'une édition à l'autre ;
-- aux noms propres, aux sigles, aux codes.
+- au style, à une tournure, à la ponctuation discutable ;
+- à un sigle ou à un code : sa forme fait foi, même étonnante (c'est `entite` qui rapproche) ;
+- au fond (plus bas).
+
+Une faute d'accord évidente peut se corriger, mais on ne la cherche pas : elle gêne rarement une recherche.
 
 Le site affiche « le PDF écrit « dépenes », on lit « dépenses » ». La nature distincte permet de compter ces corrections, de les afficher à part, ou de les retirer si la règle change.
 

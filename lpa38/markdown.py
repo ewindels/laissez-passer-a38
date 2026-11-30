@@ -100,12 +100,22 @@ def _md_text(b):
     return apply_marks(b.get("texte", ""), b.get("marques"), MD)
 
 
+def _ecart(a, z, width=30):
+    """Le passage autour du premier écart entre deux textes (pour une cellule longue), sans « -- »."""
+    if len(a) > 2 * width + 10 or len(z) > 2 * width + 10:
+        k = next((i for i, (x, y) in enumerate(zip(a, z)) if x != y), min(len(a), len(z)))
+        cut = lambda t: ("…" if k > width else "") + t[max(0, k - width):k + width] + ("…" if len(t) > k + width else "")
+        a, z = cut(a), cut(z)
+    return a.replace("--", "‑‑"), z.replace("--", "‑‑")
+
+
 def render_markdown(meta, blocks, records=(), ids=False):
     """La vue Markdown d'un document.
 
     Un tableau porte son identifiant dans sa légende : il mène à sa ligne de `tableaux.jsonl`. Les
     chiffrages des fiches n'en ont pas, leurs valeurs sont dans les enregistrements. Avec `ids`, chaque
-    bloc finit en plus par `{#id}` : c'est la forme que lisent les relecteurs (`revue.py`).
+    bloc finit en plus par `{#id}` : c'est la forme que lisent les relecteurs (`revue.py`). Un bloc corrigé
+    est suivi d'un commentaire par correction : ce que le PDF imprime, ce qu'on lit.
     """
     chiffrages = {r["sources"]["chiffrages"].split("#", 1)[1] for r in records if r["sources"].get("chiffrages")}
     fm = {
@@ -150,5 +160,9 @@ def render_markdown(meta, blocks, records=(), ids=False):
                 lines.append(f"{{#{bid}}}")
             else:
                 lines[-1] += f" {{#{bid}}}"
+        for c in b.get("corrections", []):
+            # chaque écart avec le PDF reste lisible : la page est donnée par le commentaire « page » au-dessus
+            a, z = _ecart(str(c.get("avant")), str(c.get("apres")))
+            lines.append(f"<!-- corrigé ({c.get('nature')}) {c.get('champ')} : le PDF imprime « {a} », on lit « {z} » -->")
         out.append("\n".join(lines) + "\n")
     return "\n".join(out) + "\n"

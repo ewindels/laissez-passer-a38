@@ -6,8 +6,8 @@
     python -m lpa38 ingerer <doc-id>… [--depuis <doc-id>]
                                             fait entrer un ou plusieurs documents, sans agent : entrée du
                                             catalogue sur le modèle de l'édition construite la plus proche
-                                            (ou de --depuis), construction, coquilles de la source que le PDF
-                                            imprime bien, attentes reprises de l'édition voisine, acceptation ;
+                                            (ou de --depuis), construction (qui corrige d'office les coquilles
+                                            de la source), attentes reprises de l'édition voisine, acceptation ;
                                             puis dit s'il faut un agent. Une série : plf-{2006..2019}-vm-t2
     python -m lpa38 accepter [<doc-id>…]    signale (nature controle-accepte) chaque contrôle en avertissement
                                             sous son seuil, retire ceux qui n'ont plus lieu, puis reconstruit
@@ -24,6 +24,9 @@
                                             ce que la sortie a changé depuis le dernier commit, bloc par bloc
                                             et cellule par cellule (à lire après une règle du parseur)
     python -m lpa38 regles [<doc-id>…]          combien de fois chaque règle du parseur a agi, par document
+    python -m lpa38 coquilles [<doc-id>…] [--max 30]
+                                            les coquilles de la source corrigées d'office au build, par règle
+                                            et par forme, les plus rares (les plus suspectes) d'abord
     python -m lpa38 attentes-trier <doc-id> [--retirer 2,4-5]
                                             liste les attentes numérotées, en retire
     python -m lpa38 attentes-ajouter <doc-id> '<json>' […] | --lot fichier.jsonl
@@ -33,6 +36,8 @@
     python -m lpa38 corriger <doc-id> <cible> <champ> <nouvelle valeur> --motif "…"
                              [--nature extraction|coquille-source|orthographe-source] [--auteur "…"]
     python -m lpa38 corriger <doc-id> <cible> <champ> --chercher "passage" --remplacer "…" --motif "…"
+    python -m lpa38 corriger <doc-id> <cible> --refuser <règle> [--passage "…"] --motif "…"
+                                            écarte une coquille corrigée d'office au build (faux positif)
     python -m lpa38 corriger <doc-id> --lot fichier.jsonl     plusieurs corrections d'un coup (tout ou rien)
     python -m lpa38 corriger <doc-id> --retirer 6,7           retire des corrections
                                             enregistre une correction à la main dans corrections/<doc-id>.jsonl ;
@@ -264,6 +269,29 @@ def cmd_resume(entry, anomalies=False):
 AUTEUR_DEFAUT = os.environ.get("LPA38_AUTEUR") or "agent"
 
 
+def _make_refus(entry, spec):
+    """Un refus prêt à écrire, à partir de {cible, refuser, champ?, passage?, motif} : il écarte une coquille
+    que la construction corrige d'office (`coquilles.py`). Il doit viser une coquille corrigée aujourd'hui."""
+    for k in ("cible", "motif"):
+        if not spec.get(k):
+            raise ValueError(f"« {k} » manque")
+    blocks, _ = load_output(entry)
+    b = next((x for x in blocks if x["id"] == spec["cible"]), None)
+    if b is None:
+        raise ValueError(f"bloc introuvable : {spec['cible']}")
+    hits = [c for c in b.get("corrections", []) if c.get("regle")
+            and spec["refuser"] in (c["regle"].split("/", 1)[1], "*")
+            and (not spec.get("champ") or c["champ"] == spec["champ"])
+            and (not spec.get("passage") or spec["passage"] in str(c.get("avant")))]
+    if not hits:
+        raise ValueError(f"aucune coquille « {spec['refuser']} » corrigée d'office dans {spec['cible']}"
+                         + (f" sur « {spec['passage']} »" if spec.get("passage") else ""))
+    c = {"bloc": spec["cible"], "refuser": spec["refuser"]}
+    c.update({k: spec[k] for k in ("champ", "passage") if spec.get(k)})
+    c.update(motif=spec["motif"], auteur=spec.get("auteur") or AUTEUR_DEFAUT, date=datetime.date.today().isoformat())
+    return c
+
+
 def _make_correction(entry, spec):
     """Une correction prête à écrire, à partir de {cible, champ, apres | chercher+remplacer, nature, motif}.
 
@@ -271,6 +299,8 @@ def _make_correction(entry, spec):
     si la cible, le champ ou le passage ne conviennent pas.
     """
     from .corrections import NATURES
+    if spec.get("refuser"):
+        return _make_refus(entry, spec)
     for k in ("cible", "champ", "motif"):
         if not spec.get(k):
             raise ValueError(f"« {k} » manque")
@@ -311,6 +341,8 @@ def cmd_corriger(rest, cat):
 
         corriger <doc> <cible> <champ> <valeur> --motif "…"
         corriger <doc> <cible> <champ> --chercher "…" --remplacer "…" --motif "…"
+        corriger <doc> <cible> --refuser point [--passage "M.Dupont"] [--champ texte] --motif "…"
+                                                    écarte une coquille corrigée d'office au build
         corriger <doc> --lot corrections.jsonl      une correction par ligne (mêmes clés) ; tout ou rien
         corriger <doc> --retirer 6,7                retire des corrections par identifiant
     """
@@ -325,7 +357,10 @@ def cmd_corriger(rest, cat):
     p.add_argument("--chercher", default=None)
     p.add_argument("--remplacer", default=None)
     p.add_argument("--nature", default="extraction", choices=list(NATURES))
-    p.add_argument("--lot", default=None, help="fichier JSONL : cible, champ, apres ou chercher/remplacer, nature, motif")
+    p.add_argument("--refuser", default=None, help="règle des coquilles à écarter (zero-de-tete, virgule, numero, point, *)")
+    p.add_argument("--passage", default=None, help="avec --refuser : le passage visé")
+    p.add_argument("--lot", default=None, help="fichier JSONL : cible, champ, apres ou chercher/remplacer, nature, motif"
+                                              " (ou cible, refuser, passage, motif)")
     p.add_argument("--retirer", default=None, help="identifiants séparés par des virgules")
     a = p.parse_args(rest)
     entry = cat[a.doc_id]
@@ -343,6 +378,11 @@ def cmd_corriger(rest, cat):
         return 0
     if a.lot:
         specs = [json.loads(l) for l in open(a.lot) if l.strip()]
+    elif a.refuser:
+        if not (a.cible and a.motif):
+            sys.exit("usage : corriger <doc> <cible> --refuser <règle> [--passage …] --motif …")
+        specs = [{"cible": a.cible, "refuser": a.refuser, "champ": a.champ, "passage": a.passage,
+                  "motif": a.motif, "auteur": a.auteur}]
     else:
         if not (a.cible and a.champ and a.motif):
             sys.exit("usage : corriger <doc> <cible> <champ> (<valeur> | --chercher … --remplacer …) --motif …")
@@ -363,7 +403,10 @@ def cmd_corriger(rest, cat):
     for c in made:
         c = append(a.doc_id, ROOT, c)
         cible = c.get("bloc") or c.get("enregistrement")
-        if "chercher" in c:
+        if "refuser" in c:
+            print(f"refus {c['id']} : coquille « {c['refuser']} » écartée dans {cible}"
+                  + (f" sur « {c['passage']} »" if c.get("passage") else ""))
+        elif "chercher" in c:
             print(f"correction {c['id']} ({c['nature']}) : {cible} {c['champ']} « {c['chercher']} » -> « {c['remplacer']} »")
         else:
             print(f"correction {c['id']} ({c['nature']}) : {cible} {c['champ']} "
@@ -413,7 +456,7 @@ def _source_voisine(doc_id, cat):
 
 def _ingerer_un(doc_id, src, cat):
     """Fait entrer un document ; rend (statut, catalogue à jour, lignes du compte rendu)."""
-    from . import acceptation, attentes, coquilles, outils
+    from . import acceptation, attentes, outils
     out = []
     if doc_id not in cat:
         src = src or _source_voisine(doc_id, cat)
@@ -435,12 +478,9 @@ def _ingerer_un(doc_id, src, cat):
 
     _quiet(cmd_build, [doc_id], cat)
     blocks, records = load_output(entry)
-    n, ecartees = coquilles.ecrire(entry, ROOT, blocks, records, voisins(entry, cat))
-    out.append(f"coquilles de la source : {n} écrite(s)" + (f", {ecartees} écartée(s) (passage introuvable dans le PDF)"
-                                                            if ecartees else ""))
+    n = sum(1 for b in blocks for c in b.get("corrections", []) if c.get("regle", "").startswith("coquilles/"))
+    out.append(f"coquilles de la source : {n} corrigée(s) d'office")
     if src and not os.path.exists(attentes.path_for(doc_id, ROOT)) and attentes.load(src, ROOT):
-        _quiet(cmd_build, [doc_id], cat)
-        blocks, records = load_output(entry)
         _, lines = _quiet(outils.attentes_proposer, ROOT, entry, src, blocks, records)
         out.append(f"attentes reprises de {src} : " + (lines[0] if lines else "aucune"))
     _quiet(cmd_build, [doc_id], cat)
@@ -469,10 +509,10 @@ def cmd_ingerer(rest, cat):
     """Fait entrer une ou plusieurs éditions, sans agent.
 
     Pour chaque document : 1. catalogue, sur le modèle de `--depuis` ou de l'édition construite la plus
-    proche de la même série ; 2. construction ; 3. coquilles de la source, enregistrées d'office
-    (`coquille-source`, jamais silencieuses) ; 4. attentes de départ reprises de l'édition voisine, si le
-    document n'en a pas ; 5. acceptation : les contrôles en avertissement sous leur seuil deviennent des
-    signalements `controle-accepte` ; 6. reconstruction du document et de ses éditions liées.
+    proche de la même série ; 2. construction, qui corrige d'office les coquilles de la source
+    (`coquille-source`, jamais silencieuses) ; 3. attentes de départ reprises de l'édition voisine, si le
+    document n'en a pas ; 4. acceptation : les contrôles en avertissement sous leur seuil deviennent des
+    signalements `controle-accepte` ; 5. reconstruction du document et de ses éditions liées.
     Plusieurs documents se traitent en partant des éditions déjà construites : chacun sert de modèle au
     suivant. Un échec (PDF absent) n'arrête pas les autres. Sortie : le statut de chacun, puis le bilan.
     """
@@ -550,6 +590,11 @@ def main(argv):
     elif cmd == "regles":
         from . import outils
         return outils.regles([cat[i] for i in (rest or list(cat))], doc_dir)
+    elif cmd == "coquilles":
+        from . import outils
+        limit = int(rest[rest.index("--max") + 1]) if "--max" in rest else 30
+        ids = [r for i, r in enumerate(rest) if not r.startswith("--") and (i == 0 or rest[i - 1] != "--max")]
+        return outils.coquilles([cat[i] for i in (ids or list(cat))], doc_dir, limit)
     elif cmd == "attentes-trier":
         from . import outils
         opt = lambda k: rest[rest.index(k) + 1] if k in rest else None

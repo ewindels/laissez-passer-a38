@@ -1,2 +1,0 @@
-{"bloc": "p031-b06", "champ": "texte", "chercher": "rapport n°946,", "remplacer": "rapport n° 946,", "nature": "coquille-source", "motif": "Espace absente après « n° » dans le PDF.", "auteur": "lpa38 coquilles", "date": "2026-11-29", "id": 1}
-{"bloc": "p181-b07", "champ": "texte", "chercher": "terrorisme,de la", "remplacer": "terrorisme, de la", "nature": "coquille-source", "motif": "Espace absente après la virgule dans le PDF.", "auteur": "lpa38 coquilles", "date": "2026-11-29", "id": 2}

@@ -43,7 +43,8 @@ La relecture par des modèles trouve ce qu'aucun contrôle ne voit. Elle se fait
 2. Lance **tous** les lots de toutes les éditions **dans un seul message** : un appel Agent par lot, `subagent_type: "relecteur-lot"`, au premier plan. Le message, en chemins absolus : « Lot : `/…/dist/revue/<doc-id>/lots/lot-NNN.md`. Constats : `/…/dist/revue/<doc-id>/constats/lot-NNN.json`. » Attends qu'ils aient tous rendu ; relance une fois un lot en échec.
 3. Lance **un** agent `finisseur`, au premier plan : « Revue de série. Constats à trancher : `<doc-id>`, `<doc-id>`… ». Il tranche chaque constat sur le texte brut du PDF, écrit les corrections et les signalements, et rend la liste des défauts qui demandent une règle.
 4. Un défaut qui demande une règle **et revient** (plusieurs pages, plusieurs éditions) : un agent `metteur-au-point` neuf, comme à l'étape 2. Sinon, il reste signalé.
-5. **Un genre de constat qui revient d'une revue à l'autre** devrait devenir un contrôle déterministe : il vérifierait alors chaque document sans modèle. Propose-le à l'humain dans ton rapport.
+5. **Les coquilles corrigées d'office** : lis le haut de `lpa38 coquilles <doc-id>… --max 15` (les formes rares, donc suspectes). Un faux positif s'écarte par un refus (`docs/format.md`, section 12) ; un faux positif qui revient se règle dans `lpa38/coquilles.py`. Une erreur que tu croises et qui revient dans plusieurs éditions devient une règle de `coquilles.py` (un agent `metteur-au-point`) ; un cas précis, une correction à la main.
+6. **Un genre de constat qui revient d'une revue à l'autre** devrait devenir un contrôle déterministe : il vérifierait alors chaque document sans modèle. Propose-le à l'humain dans ton rapport.
 
 ## 4. Remettre les acceptations à jour
 

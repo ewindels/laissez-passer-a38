@@ -28,7 +28,7 @@ Chaque document s'inscrit au catalogue sur le modèle de l'édition construite l
 
 Sinon (première édition d'une série), ajoute d'abord l'entrée à la main sur le modèle de `plf-2026-vm-t2` (identifiant et collection : `docs/format.md`, section 3 ; `parseur` vide pour le parseur générique), puis `lpa38 ingerer <doc-id>`. Une série de fiches sans parseur dédié se construit d'abord en générique : propose à l'humain d'écrire le parseur dans une session à part.
 
-Pour chaque document, la commande le construit, écrit d'office les coquilles de la source, reprend les attentes de l'édition voisine, signale chaque contrôle en avertissement sous son seuil (`controle-accepte`), et reconstruit les éditions liées. Elle rend le statut de chacun et un bilan. Complète ensuite la provenance vérifiée dans `catalogue.json`, puis reconstruis (`lpa38 build <doc-id>…`).
+Pour chaque document, la commande le construit (la construction corrige d'office les coquilles de la source), reprend les attentes de l'édition voisine, signale chaque contrôle en avertissement sous son seuil (`controle-accepte`), et reconstruit les éditions liées. Elle rend le statut de chacun et un bilan. Complète ensuite la provenance vérifiée dans `catalogue.json`, puis reconstruis (`lpa38 build <doc-id>…`).
 
 - **Tous `controle` ou `accepte`** : c'est fini. Passe à l'étape 4.
 - **Des `brut`** : un contrôle dépasse son seuil. Étape 3.
@@ -41,7 +41,7 @@ Pour chaque groupe, lance **un** agent neuf, outil Agent, `subagent_type: "mette
 
 > Contrôle : `<nom>`. Documents au-dessus du seuil : `<doc-id>` (<détail>), `<doc-id>` (<détail>)… Éditions au point les plus proches : `<doc-id>`.
 
-Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, avec leurs attentes, et signale le reste. Quand il a rendu la main, relance `lpa38 ingerer` sur **tous** les documents encore `brut` (la commande refait les coquilles et l'acceptation sur la nouvelle sortie), puis refais les groupes : une règle en règle souvent plusieurs.
+Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, avec leurs attentes, et signale le reste. Quand il a rendu la main, relance `lpa38 ingerer` sur **tous** les documents encore `brut` (la commande refait l'acceptation sur la nouvelle sortie), puis refais les groupes : une règle en règle souvent plusieurs.
 
 **Ne reprends jamais un agent** avec SendMessage. Un groupe qu'un agent n'a pas fait baisser ne se relance pas : ses documents restent `brut`, avec la raison qu'il donne. Ce qu'un agent laisse (une question pour l'humain, un chantier du format, un défaut non réglé) est dans les signalements (`a-trancher`, `defaut-extraction`) : la revue de série s'en chargera.
 
@@ -52,7 +52,7 @@ En quelques lignes, à partir de la sortie de `ingerer` :
 - le statut de chaque document (le bilan) ; pour un document seul, ses nombres : pages, blocs, enregistrements ;
 - ce qui reste dans `a_completer` ;
 - les contrôles acceptés, et ce qui dépasse encore les seuils ;
-- le nombre de coquilles écrites ;
+- le nombre de coquilles corrigées d'office ;
 - s'il y a eu des agents : leurs règles, les documents qu'elles ont fait passer, leur effet sur les autres documents ;
 - les signalements `a-trancher` : les questions pour l'humain ;
 - pour une série : propose la revue de série (skill `revue-serie`) dans une session à part ;

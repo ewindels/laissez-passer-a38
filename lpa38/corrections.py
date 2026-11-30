@@ -18,11 +18,15 @@ Trois natures (`nature`) :
 - `extraction` (par défaut) : l'outil s'est trompé ;
 - `coquille-source` : le PDF imprime une coquille de forme (virgule, zéro de tête d'un numéro de la
   série, espace absente…), on la corrige pour la lecture. Jamais une espace de millier (la valeur est
-  dans `valeurs`), ni une citation juridique au-delà d'une espace absente ;
-- `orthographe-source` : le PDF imprime une faute de frappe évidente (mot inexistant, une seule
-  correction possible, sens inchangé), hors citation juridique, intitulé officiel, nom propre,
-  sigle ou code. Jamais l'accord ni la grammaire.
+  dans `valeurs`), ni une notation constante de la source ;
+- `orthographe-source` : le PDF imprime une faute de frappe sûre (mot inexistant ou répété, une seule
+  correction possible, sens inchangé). Un intitulé officiel, un nom propre ou une citation juridique
+  seulement quand la forme correcte est prouvée ailleurs. Jamais le style, un sigle ni un code.
 Dans les deux derniers cas, l'original reste noté dans le bloc et affiché.
+
+Le même fichier garde les refus des coquilles corrigées d'office au build (`coquilles.py`) : une ligne
+`{"refuser": "point", "bloc": "p007-b09", "passage": "M.Dupont", "motif": "…"}` empêche la règle
+d'agir sur ce passage. Un refus qui ne vise plus rien est signalé, comme une correction obsolète.
 """
 
 NATURES = ("extraction", "coquille-source", "orthographe-source")
@@ -114,6 +118,11 @@ def load(doc_id, root):
     return out
 
 
+def split(lines):
+    """Les lignes d'un fichier de corrections : (corrections, refus des coquilles automatiques)."""
+    return [c for c in lines if "refuser" not in c], [c for c in lines if "refuser" in c]
+
+
 def find_target(c, blocks_by_id, records_by_num):
     if "bloc" in c:
         return blocks_by_id.get(c["bloc"])
@@ -133,7 +142,7 @@ def apply(corrections, blocks, records):
             title_of.setdefault(src.split("#", 1)[1], []).append(r)
     results = []
     for c in corrections:
-        res = {"id": c["id"], "cible": c.get("bloc") or c.get("enregistrement"), "champ": c["champ"]}
+        res = {"id": c.get("id"), "cible": c.get("bloc") or c.get("enregistrement"), "champ": c["champ"]}
         target = find_target(c, by_id, by_num)
         if target is None:
             results.append(dict(res, etat="introuvable", detail="bloc ou enregistrement absent de la sortie"))
@@ -167,7 +176,8 @@ def apply(corrections, blocks, records):
                 # les positions des marques ne valent plus pour un texte remplacé en entier
                 target.pop("marques")
             avant, apres = c["avant"], c["apres"]
-        target.setdefault("corrections", []).append({"id": c["id"], "champ": c["champ"], "nature": nature,
+        note = {"id": c["id"]} if "id" in c else {"regle": c["regle"]}
+        target.setdefault("corrections", []).append({**note, "champ": c["champ"], "nature": nature,
                                                      "avant": avant, "apres": apres, "motif": c.get("motif")})
         res = dict(res, etat="appliquee", nature=nature)
         if "bloc" in c and toks == ["texte"]:
@@ -188,7 +198,8 @@ def _report_on_records(c, nature, avant, apres, recs):
         if not isinstance(cur, str) or cur.count(avant) != 1 or avant == apres:
             continue
         r["intitule"] = cur.replace(avant, apres)
-        r.setdefault("corrections", []).append({"id": c["id"], "champ": "intitule", "nature": nature,
+        note = {"id": c["id"]} if "id" in c else {"regle": c["regle"]}
+        r.setdefault("corrections", []).append({**note, "champ": "intitule", "nature": nature,
                                                 "avant": avant, "apres": apres, "motif": c.get("motif"),
                                                 "report_de": c["bloc"]})
         out.append(r["numero"])

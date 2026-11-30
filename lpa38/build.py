@@ -9,7 +9,7 @@ import shutil
 
 import pymupdf
 
-from . import __version__, acceptation, attentes, controles, corrections, depot, rapprochements, series, \
+from . import __version__, acceptation, attentes, controles, coquilles, corrections, depot, rapprochements, series, \
     signalements, sortie
 from .markdown import render_markdown
 from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
@@ -86,6 +86,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
     stack = [None] * 6
     prev_items = []
     coverage = []
+    page_texts = {}  # texte brut du PDF, par page : la preuve des coquilles de la source
     for i, page in enumerate(doc):
         pno = i + 1
         if i in card_pages:
@@ -97,7 +98,8 @@ def build(entry, root, voisins=None, fiches_voisines=None):
                     titres.push_heading(stack, it["niveau"], it["texte"])
         for it in items:
             it["page"] = pno
-        orig = _chars(page.get_text())
+        page_texts[pno] = page.get_text()
+        orig = _chars(page_texts[pno])
         got = _chars(" ".join(block_text(b) for b in items))
         # Page qui n'imprime que son en-tête ou son pied (page laissée blanche) : rien n'y manque.
         only_furniture = bool(items) and all(it["type"] in ("entete-page", "pied-page") for it in items)
@@ -151,8 +153,8 @@ def build(entry, root, voisins=None, fiches_voisines=None):
     # Couverture finale : sur tout le document, après les recollements (avant les corrections).
     # Elle attrape ce qu'un recollement perdrait, que le contrôle page par page ne voit pas.
     doc_orig = collections.Counter()
-    for page in doc:
-        doc_orig.update(_chars(page.get_text()))
+    for t in page_texts.values():
+        doc_orig.update(_chars(t))
     doc_got = _chars(" ".join(block_text(b) for b in blocks))
     final_missing = sum((doc_orig - doc_got).values())
     final_extra = sum((doc_got - doc_orig).values())
@@ -182,15 +184,21 @@ def build(entry, root, voisins=None, fiches_voisines=None):
 
     regles_res = regles.releve()  # avant les corrections : ce que le parseur a fait seul
 
-    # Corrections à la main (surcouche), puis attentes : les deux après tout le travail du parseur.
-    corr = corrections.load(entry["id"], root)
+    # Coquilles de la source, corrigées d'office (une règle, comptée à part), puis corrections à la main
+    # (surcouche), puis attentes : toutes après le travail du parseur.
+    corr, refus = corrections.split(corrections.load(entry["id"], root))
+    coq, refus_vides = coquilles.appliquer(blocks, records, voisins or {}, page_texts, refus)
     corr_res = corrections.apply(corr, blocks, records)
     for b in blocks:
         if b["type"] == "tableau":
             b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
     stale = [r for r in corr_res if r["etat"] != "appliquee"]
+    stale += [{"id": r["id"], "cible": r.get("bloc"), "champ": r.get("champ", ""), "etat": "refus-sans-objet"}
+              for r in refus_vides]
     checks.append({"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
-                   "detail": f"{len(corr_res) - len(stale)} appliquée(s) sur {len(corr_res)}"
+                   "detail": f"{len(corr_res) - len([r for r in stale if r['etat'] != 'refus-sans-objet'])} "
+                             f"appliquée(s) sur {len(corr_res)} ; coquilles de la source : {len(coq)} corrigée(s)"
+                             + (f", {len(refus) - len(refus_vides)} refusée(s)" if refus else "")
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
     tot_check, tot_ecarts = controles.totaux_tableaux(blocks)
     checks.append(tot_check)
@@ -301,7 +309,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
         f.write(render_markdown(meta, blocks, records))
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
-                   "corrections": corr_res, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,
+                   "corrections": corr_res, "coquilles": coq, "attentes": att_res, "totaux": tot_ecarts, "serie": serie,
                    "rapprochements": rap,
                    **serie_details, "signalements": sig_res, "regles": regles_res},
                   f, ensure_ascii=False, indent=1)

@@ -138,9 +138,12 @@ def _block_html(b, tables, in_card, rec_by_champs, doc_id):
         for c in b["corrections"]:
             kind = {"coquille-source": "Coquille du PDF corrigée",
                     "orthographe-source": "Faute de frappe du PDF corrigée"}.get(c.get("nature"), "Erreur d'extraction corrigée")
-            items.append(f'<li>{kind} : le PDF imprime « {esc(c.get("avant"))} », '
+            par = f' (règle <code>{esc(c["regle"])}</code>)' if c.get("regle") else ""
+            items.append(f'<li>{kind}{par} : le PDF imprime « {esc(c.get("avant"))} », '
                          f'on lit « {esc(c.get("apres"))} ». <span class="motif">{esc(c.get("motif") or "")}</span></li>')
-        inner += f'<details class="corr"><summary>Corrigé à la main ({len(items)})</summary><ul>{"".join(items)}</ul></details>'
+        auto = sum(1 for c in b["corrections"] if c.get("regle"))
+        label = ("Corrigé d'office" if auto == len(items) else "Corrigé à la main" if not auto else "Corrigé")
+        inner += f'<details class="corr"><summary>{label} ({len(items)})</summary><ul>{"".join(items)}</ul></details>'
     return f'<div {attrs}>{gutter}{inner}</div>'
 
 
