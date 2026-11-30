@@ -29,6 +29,19 @@
       },
       "egal": 0,
       "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
+    },
+    {
+      "trouver": "AUTRES DÉPENSES FISCALES DÉCLASSÉES",
+      "type": "titre",
+      "champ": "niveau",
+      "egal": 4,
+      "pourquoi": "Titre de la section des déclassements : declassed_codes (rapprochement-editions) y lit les mesures sorties de la liste en 2009 (350101, 430101, 200306), qui ne sont pas des fiches manquées."
+    },
+    {
+      "bloc": "p028-b02",
+      "champ": "texte",
+      "egal": "DÉCLASSEMENTS",
+      "pourquoi": "Titre « Déclassements » (p. 28) : declassed_codes (rapprochement-editions) y lit les mesures déclassées en 2009, présentes en 2008 et 2010 mais sans fiche ici."
     }
   ]
 }

@@ -5,7 +5,9 @@ pas (année de création, références juridiques, intitulé). Quand une éditio
 voisines, et que celles-ci s'accordent, c'est le plus souvent cette édition qui est mal lue :
 
 - **fiche absente** : la mesure est dans l'édition précédente et dans la suivante, le document cite
-  son numéro, mais aucune fiche n'est lue sous ce numéro (le parseur ne l'a pas reconnue) ;
+  son numéro, mais aucune fiche n'est lue sous ce numéro (le parseur ne l'a pas reconnue). Une
+  mesure citée dans la section « Déclassements » du document n'en est pas une : elle est sortie de
+  la liste dans cette édition (`declassed_codes`), elle est comptée à part, pour information ;
 - **champ isolé** : la valeur d'un champ diffère ici, alors qu'elle est la même dans les deux
   voisines (référence perdue ou mal coupée, intitulé abîmé par l'extraction, rubrique mal lue).
 
@@ -48,6 +50,30 @@ def cited_codes(blocks):
     return set(CODE_IN_TEXT.findall(" ".join(p or "" for p in parts)))
 
 
+DECLASS_OPEN = re.compile(r"^\s*D[ÉE]CLASSEMENTS?\b|\bD[ÉE]CLASS[ÉE]ES?\b", re.I)
+DECLASS_PEER = re.compile(r"^\s*(RE)?CLASSEMENTS?\b", re.I)
+
+
+def declassed_codes(blocks):
+    """Les codes cités dans une section « Déclassements » (« Autres dépenses fiscales déclassées ») :
+    des mesures sorties de la liste dans cette édition, qui n'y ont plus de fiche. La section s'ouvre
+    sur un titre « Déclassements » (pas « Classements et déclassements ») et se ferme au titre de rang
+    supérieur suivant, ou au titre de même rang « Classements » / « Reclassement »."""
+    codes, level = set(), None
+    for b in blocks:
+        if b["type"] == "titre":
+            t, n = b.get("texte") or "", b.get("niveau") or 9
+            if DECLASS_OPEN.search(t) and not re.search(r"\bCLASSEMENTS?\s+ET\b", t, re.I):
+                level = n if level is None else min(level, n)
+                continue
+            if level is not None and (n < level or (n == level and DECLASS_PEER.search(t))):
+                level = None
+            continue
+        if level is not None:
+            codes |= cited_codes([b])
+    return codes
+
+
 def _short(v, n=80):
     s = v if isinstance(v, str) else repr(v)
     return s if len(s) <= n else s[:n - 1] + "…"
@@ -66,13 +92,16 @@ def rapprochement_editions(entry, records, blocks, fiches_voisines, champs, know
     fp, fs = prec["fiches"], suiv["fiches"]
     nums = {r["numero"] for r in records if r.get("numero")}
     cited = cited_codes(blocks)
+    declassees = declassed_codes(blocks)
     ok = {(k.get("numero"), k.get("champ")) for k in known if k.get("controle") == NOM}
 
     absentes = []
-    for n in sorted(set(fp) & set(fs) - nums):
+    manque = set(fp) & set(fs) - nums
+    declassees = sorted(manque & declassees)
+    for n in sorted(manque - set(declassees)):
         if n in cited:
             absentes.append({"numero": n, "champ": "fiche", "reconnu": (n, "fiche") in ok})
-    non_citees = sorted(n for n in set(fp) & set(fs) - nums if n not in cited)
+    non_citees = sorted(n for n in manque if n not in cited)
 
     compared, isoles = 0, []
     for r in records:
@@ -104,12 +133,15 @@ def rapprochement_editions(entry, records, blocks, fiches_voisines, champs, know
                     if open_iso else ""))
     if n_known:
         parts.append(f"{n_known} écart(s) reconnu(s)")
+    if declassees:
+        parts.append(f"{len(declassees)} fiche(s) des deux voisines déclassée(s) dans ce document (pour information)")
     if non_citees:
         parts.append(f"{len(non_citees)} fiche(s) des deux voisines absente(s) et non citée(s) (pour information)")
     check = {"nom": NOM, "resultat": "ok" if not open_abs and not open_iso else "avertissement",
              "detail": " ; ".join(parts)}
     details = {"precedente": prec["id"], "suivante": suiv["id"], "comparees": compared,
                "fiches_absentes": absentes, "absentes_non_citees": non_citees,
+               "declassees": declassees,
                "champs_isoles": [dict(e, ici=_short(e["ici"], 300), voisines=_short(e["voisines"], 300))
                                  for e in isoles]}
     return check, details
