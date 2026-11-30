@@ -175,6 +175,16 @@ def parse_beneficiaires(raw):
     return {"brut": raw.strip(), "nombre": None, "unite": None}
 
 
+# « 150-0 A (I,§3) », « 150-0 D (§8) », « 200 A (6) » (PLF 2006 et 2007) : la subdivision entre
+# parenthèses, que les autres éditions écrivent « 150-0 A-I-3 ».
+_SUBDIVISION_ENTRE_PARENTHESES = re.compile(r"\s*\(\s*((?:[IVX]+\s*,\s*)?§\s*[^()]+|\d+)\s*\)")
+
+
+def _subdivision(m):
+    compte("vm-reference-subdivision-entre-parentheses")
+    return "-" + re.sub(r"\s*,\s*", "-", m.group(1).replace("§", "")).strip()
+
+
 def entity_article(art):
     """Forme normalisée d'un article pour son identifiant d'entité, sans toucher au texte imprimé.
 
@@ -185,6 +195,7 @@ def entity_article(art):
     par le gabarit devant un vrai numéro d'article (PLF 2020, code des douanes), ne compte pas.
     """
     a = re.sub(r'^["“«]\s*Non[\s-]+codifié\s*["”»]\s*(?=\S)', "", art.strip())
+    a = _SUBDIVISION_ENTRE_PARENTHESES.sub(_subdivision, a)
     a = re.sub(r"\s*[;,]", ",", a)
     a = re.sub(r"°(?=[A-Za-z])", "°-", a)
     return re.sub(r"[\s\-]+", "-", a).strip("-")

@@ -37,7 +37,7 @@
     },
     {
       "compte": "enregistrements",
-      "egal": 483,
+      "egal": 484,
       "pourquoi": "Numéros imprimés « 11 02 25 » : toutes les mesures sont lues."
     },
     {
@@ -62,6 +62,18 @@
       },
       "egal": 0,
       "pourquoi": "En-tête de colonnes des articles du CGI imprimé dans la marge d’en-tête et lu dans le tableau : il reste au tableau, pas en double dans l’entete-page (generic_page, entete-page-dans-tableau)."
+    },
+    {
+      "enregistrement": "110214",
+      "champ": "chiffrages[0].valeur",
+      "egal": 1860,
+      "pourquoi": "Mesure dont les montants ressemblent à des années (1860 1970 2000) : une rangée qui commence par un numéro de mesure n est jamais un en-tête de colonnes (_is_header_row)."
+    },
+    {
+      "enregistrement": "150709",
+      "champ": "references[0].entite",
+      "egal": "cgi:150-0-A-I-3",
+      "pourquoi": "Subdivision entre parenthèses « 150-0 A (I,§3) » normalisée comme « 150-0 A-I-3 » dans l entite (entity_article), brut inchangé."
     }
   ]
 }

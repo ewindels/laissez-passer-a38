@@ -102,6 +102,12 @@ def _is_head_line(ln, page_w):
 
 
 def _is_header_row(r, page_w):
+    # Une mesure dont les montants ressemblent à des années (« 11 02 14 … 1860 1970 2000 »)
+    # n'est pas un en-tête : il ne commence jamais par un numéro de mesure.
+    if _is_number_row(r, page_w):
+        if len(_year_lines(r, page_w)) >= 2:
+            compte("vm-liste-montants-comme-annees")
+        return False
     return len(_year_lines(r, page_w)) >= 2 or all(_is_head_line(ln, page_w) for ln in r)
 
 
