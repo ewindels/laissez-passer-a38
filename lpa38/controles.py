@@ -6,7 +6,8 @@ Ils ne corrigent rien. Ils disent ce qu'un relecteur aurait à vérifier, sans m
 import re
 
 NUM = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[   ]\d{3})*(?:,\d+)?$|^[-−–+]?\d+(?:,\d+)?$")
-ZERO_LIKE = {"", "-", "–", "ε"}
+ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
+MOYENNE = re.compile(r"(?i)\bmoyen")  # colonne de moyennes : son total n'est pas une somme
 TOTAL = re.compile(r"(?i)^(sous-)?total")
 DONT = re.compile(r"(?i)^dont\b")
 RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
@@ -81,6 +82,33 @@ def _formula_rows(rows, i):
     if any(tags.get(n) is None for n in terms):
         return None
     return [tags[n] for n in terms]
+
+
+def _key_rows(rows, i):
+    """Rangées d'un total qualifié par ses autres cellules de texte, ou None.
+
+    Un total dont l'intitulé n'est pas en première colonne clôt le groupe ouvert par la
+    première colonne (« 2014 », puis « 12 % », « 18 % », « Total ») ; un total qui porte une
+    autre cellule de texte (« Total période » | « IR ») somme les rangées qui la partagent.
+    Une cellule vide reprend la valeur de la rangée au-dessus (cellule fusionnée).
+    """
+    r = rows[i]
+    lead = next((j for j in range(len(r)) if value(r[j]) is not None), len(r))
+    at = next((j for j in range(lead) if TOTAL.match((r[j] or "").strip())), None)
+    if at is None:
+        return None
+    keys = [j for j in range(lead) if j != at and (j < at or (r[j] or "").strip())]
+    if not keys:
+        return None
+
+    def filled(k, j):
+        return next(((x[j] or "").strip() for x in reversed(rows[:k + 1]) if j < len(x) and (x[j] or "").strip()), "")
+
+    want = [filled(i, j) for j in keys]
+    if not all(want):
+        return None
+    return [x for k, x in enumerate(rows[:i]) if [filled(k, j) for j in keys] == want
+            and not TOTAL.match(_label(x)) and not DONT.match(_label(x)) and not RATIO.search(_label(x))]
 
 
 def _sum(rows, j):
@@ -203,6 +231,7 @@ def totaux_tableaux(blocks, known=()):
     tables = [b for b in blocks if b["type"] == "tableau"]
     for k, b in enumerate(tables):
         rows = b["tableau"]["lignes"]
+        cols_titres = b["tableau"].get("colonnes") or []
         since_group = since_total = 0
         for i, r in enumerate(rows):
             if TOTAL.match(_label(r)):
@@ -210,14 +239,21 @@ def totaux_tableaux(blocks, known=()):
                 prev = rows[since_total - 1] if since_total and TOTAL.match(_label(rows[since_total - 1])) else None
                 collapsed = {}
                 formula = _formula_rows(rows, i)
+                keyed = _key_rows(rows, i)
                 for j in range(1, len(r)):
                     tv = value(r[j])
-                    if tv is None:
+                    if tv is None or MOYENNE.search(cols_titres[j] if j < len(cols_titres) else ""):
                         continue
                     if formula is not None:
                         # total à formule : la somme des rangées qu'il nomme
                         s, n = _sum(formula, j)
                         if s is not None and _close(s, tv, max(n, 1)):
+                            verifies += 1
+                            continue
+                    if keyed:
+                        # total qualifié : la somme des rangées de son groupe ou de sa catégorie
+                        s, n = _sum(keyed, j)
+                        if s is not None and n >= 2 and _close(s, tv, n):
                             verifies += 1
                             continue
                     best, unverifiable = None, False
