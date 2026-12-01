@@ -1,65 +1,25 @@
-"""Ligne de commande.
-
-    python -m lpa38 build [<doc-id>…] [--details]
-                                            construit les documents dans corpus/, en parallèle, puis la passe
-                                            de collection (contrôles entre éditions, statut) ; sortie
-                                            courte (contrôles non « ok » seulement), sauf avec --details
-    python -m lpa38 ingerer <doc-id>… [--depuis <doc-id>]
-                                            fait entrer un ou plusieurs documents, sans agent : entrée du
-                                            catalogue sur le modèle de l'édition construite la plus proche
-                                            (ou de --depuis), construction (qui corrige d'office les coquilles
-                                            de la source), passe de collection (statut) ; puis dit s'il faut
-                                            un agent.
-                                            Une collection : plf-{2006..2019}-vm-t2
-    python -m lpa38 site [<doc-id>…]        génère le site HTML dans dist/site/
-    python -m lpa38 resume <doc-id> [--anomalies]
-                                            structure d'un document construit : plan, tableaux, notes, contrôles ;
-                                            avec --anomalies, seulement ce qui demande un examen
-    python -m lpa38 page <doc-id> <n> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
-                                            une page : couverture (caractères manquants ou en trop), blocs,
-                                            tableaux ; --pdf ajoute le texte brut du PDF, --spans les lignes
-                                            avec position, taille et police, --filets les traits dessinés ;
-                                            --y limite ces deux vues à une bande de la page
-    python -m lpa38 diff-corpus [<doc-id>…] [--max n]
-                                            ce que la sortie a changé depuis le dernier commit, bloc par bloc
-                                            et cellule par cellule ; blocs appariés par contenu (une
-                                            renumérotation n'est que comptée). À lire en entier après
-                                            toute modification du parseur : la sortie commitée fait foi
-    python -m lpa38 regles [<doc-id>…]          combien de fois chaque règle du parseur a agi, par document
-    python -m lpa38 voir <doc-id> <cible> [<champ>]
-                                            affiche un bloc (ou un enregistrement) et un de ses champs
-    python -m lpa38 corriger <doc-id> <cible> <champ> <nouvelle valeur> --motif "…"
-                             [--nature extraction|coquille-source|orthographe-source] [--auteur "…"]
-    python -m lpa38 corriger <doc-id> <cible> <champ> --chercher "passage" --remplacer "…" --motif "…"
-    python -m lpa38 corriger <doc-id> --lot fichier.jsonl     plusieurs corrections d'un coup (tout ou rien)
-    python -m lpa38 corriger <doc-id> --retirer 6,7           retire des corrections
-                                            enregistre une correction à la main dans corrections/<doc-id>.jsonl ;
-                                            avec --chercher, ne remplace que ce passage (qui doit être unique) ;
-                                            l'auteur par défaut est $LPA38_AUTEUR, sinon « agent »
-    python -m lpa38 signaler <doc-id> '<json>' […] | --lot fichier.jsonl | --retirer 3,4
-                                            enregistre ce qu'aucun autre outil ne garde (défaut non réglé,
-                                            incohérence ou écart reconnu de la source, question pour l'humain)
-                                            dans signalements/<doc-id>.jsonl, cible vérifiée
-    python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]
-                                            tous les signalements du corpus, par nature et par étiquette
-
-    python -m lpa38 series [--anomalies] [--serie <serie>] [--type aberrant|trou|somme-impot|…] [--max 50]
-                                            recalcule les séries (series/<serie>/) à partir des enregistrements
-                                            et des référentiels ; --anomalies liste ce que la construction
-                                            fait apparaître (point aberrant, trou, rupture, renumérotation)
-
-Une cible est un identifiant de bloc (p015-t1) ou un numéro d'enregistrement (110256).
-"""
+"""Ligne de commande : `python -m lpa38 -h`, puis `python -m lpa38 <commande> -h`."""
 
 import argparse
+import collections
+import concurrent.futures
+import contextlib
 import datetime
+import io
 import json
+import multiprocessing
 import os
 import re
 import sys
 import time
 
-from . import sortie
+from . import depot, outils, rapprochements, signalements, sortie
+from .build import build
+from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
+from .parseur import source
+from .series import depenses_fiscales as df
+from .series import indicateurs as ind
+from .site import build_site
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -87,7 +47,6 @@ def load_output(entry):
 
 
 def resolve(entry, cible, champ):
-    from .corrections import _root, get_path, parse_path
     blocks, records = load_output(entry)
     is_block = cible.startswith("p") and "-" in cible
     target = next((b for b in blocks if b["id"] == cible), None) if is_block else \
@@ -104,7 +63,6 @@ def resolve(entry, cible, champ):
 
 
 def _build_one(entry):
-    from .build import build
     t = time.time()
     out, meta, blocks, records, warnings = build(entry, ROOT)
     return {"id": entry["id"], "blocs": len(blocks), "enregistrements": len(records), "warnings": warnings,
@@ -119,13 +77,9 @@ def cmd_build(ids, cat, details=False):
     puis les seuls contrôles qui ne sont pas « ok » et les premiers avertissements. `--details` affiche
     tout. Rend {doc-id: (statut avant, statut après)} pour toutes les éditions des collections touchées.
     """
-    from . import rapprochements
     t0 = time.time()
     jobs = [cat[i] for i in ids]
     if len(jobs) > 1:
-        import concurrent.futures
-        import multiprocessing
-        from .parseur import source
         # les pages hors cache de chaque document se répartissent entre les cœurs restants
         workers, source.WORKERS = source.WORKERS, max(1, (os.cpu_count() or 1) // len(jobs))
         ctx = multiprocessing.get_context("fork")
@@ -168,7 +122,6 @@ def cmd_resume(entry, anomalies=False):
     Avec `anomalies`, n'affiche que ce qui demande un examen : contrôles non « ok », tableaux sans
     en-tête ou sur plusieurs pages, entrées de sommaire sans cible, notes sans appel.
     """
-    import collections
     out = doc_dir(entry)
     meta = json.load(open(os.path.join(out, "document.json")))
     blocks, records = load_output(entry)
@@ -234,7 +187,6 @@ def _make_correction(entry, spec):
     La valeur actuelle est lue dans la sortie : on ne la recopie jamais à la main. Lève ValueError
     si la cible, le champ ou le passage ne conviennent pas.
     """
-    from .corrections import NATURES
     for k in ("cible", "champ", "motif"):
         if not spec.get(k):
             raise ValueError(f"« {k} » manque")
@@ -270,31 +222,11 @@ def _make_correction(entry, spec):
     return c
 
 
-def cmd_corriger(rest, cat):
-    """Enregistre une ou plusieurs corrections, ou en retire.
-
-        corriger <doc> <cible> <champ> <valeur> --motif "…"
-        corriger <doc> <cible> <champ> --chercher "…" --remplacer "…" --motif "…"
-        corriger <doc> --lot corrections.jsonl      une correction par ligne (mêmes clés) ; tout ou rien
-        corriger <doc> --retirer 6,7                retire des corrections par identifiant
-    """
-    from .corrections import NATURES, append, load, path_for
-    p = argparse.ArgumentParser(prog="lpa38 corriger")
-    p.add_argument("doc_id")
-    p.add_argument("cible", nargs="?")
-    p.add_argument("champ", nargs="?")
-    p.add_argument("apres", nargs="?")
-    p.add_argument("--motif")
-    p.add_argument("--auteur", default=None)
-    p.add_argument("--chercher", default=None)
-    p.add_argument("--remplacer", default=None)
-    p.add_argument("--nature", default="extraction", choices=list(NATURES))
-    p.add_argument("--lot", default=None, help="fichier JSONL : cible, champ, apres ou chercher/remplacer, nature, motif")
-    p.add_argument("--retirer", default=None, help="identifiants séparés par des virgules")
-    a = p.parse_args(rest)
+def cmd_corriger(a, cat):
+    """Enregistre une ou plusieurs corrections (`--lot` : tout ou rien), ou en retire (`--retirer`)."""
     entry = cat[a.doc_id]
     if a.retirer:
-        ids = {int(x) for x in a.retirer.split(",") if x.strip()}
+        ids = outils._ranges(a.retirer)
         existing = load(a.doc_id, ROOT)
         missing = ids - {c["id"] for c in existing}
         if missing:
@@ -338,8 +270,6 @@ def cmd_corriger(rest, cat):
 
 def _quiet(fn, *a):
     """Lance fn en gardant sa sortie ; rend (résultat, lignes de sortie)."""
-    import contextlib
-    import io
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf):
         r = fn(*a)
@@ -361,7 +291,6 @@ def _source_voisine(doc_id, cat):
 def _inscrire(doc_id, src, cat):
     """Inscrit `doc_id` au catalogue, sur le modèle de `src` ou de l'édition construite la plus proche ;
     rend (catalogue à jour, modèle)."""
-    from . import depot, outils
     src = src or _source_voisine(doc_id, cat)
     if not src:
         raise SystemExit(f"{doc_id} n'est pas au catalogue, et aucune édition de sa collection n'est construite : "
@@ -391,7 +320,7 @@ def _compte_rendu(entry):
     return v["statut"], out
 
 
-def cmd_ingerer(rest, cat):
+def cmd_ingerer(a, cat):
     """Fait entrer une ou plusieurs éditions, sans agent.
 
     1. catalogue : chaque nouvelle édition sur le modèle de `--depuis`, ou de l'édition construite la
@@ -400,11 +329,7 @@ def cmd_ingerer(rest, cat):
     calcule le statut de chaque édition (et celui des voisines). Un échec (PDF absent) n'arrête pas les
     autres. Sortie : le statut de chacun, puis le bilan.
     """
-    src = rest[rest.index("--depuis") + 1] if "--depuis" in rest else None
-    ids = [r for r in rest if not r.startswith("--") and r != src]
-    if not ids:
-        sys.exit("usage : lpa38 ingerer <doc-id>… [--depuis <doc-id>]")
-
+    ids, src = a.doc_ids, a.depuis
     echecs = {}
     for doc_id in ids:
         if doc_id in cat:
@@ -441,14 +366,10 @@ def cmd_ingerer(rest, cat):
     return 1 if bruts or echecs else 0
 
 
-def cmd_series(rest, cat):
+def cmd_series(a, cat):
     """Recalcule les séries ; avec --anomalies, liste ce que leur construction fait apparaître."""
-    import collections
-    from .series import depenses_fiscales as df
-    opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
     eds = df.charger(cat, doc_dir, load_output)
     ref = df.charger_referentiel(ROOT)
-    from .series import indicateurs as ind
     iref = ind.charger_referentiel(ROOT)
     mesures, points, etats, anomalies = df.construire(eds, ref, ind.cle_mission(iref))
     sans_objet = df.reconnaitre(anomalies, ref)
@@ -476,17 +397,17 @@ def cmd_series(rest, cat):
     if isans:
         print("  écarts reconnus sans objet (indicateurs, à retirer du référentiel) : "
               + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
-    if "--serie" in rest:
-        anomalies = [a for a in anomalies if a.get("serie", df.SERIE) == opt("--serie")]
+    if a.serie:
+        anomalies = [x for x in anomalies if x.get("serie", df.SERIE) == a.serie]
     info = {"revision-forte", "rupture-regle"}
     ouvertes = [a for a in anomalies if not a.get("reconnu") and a["type"] not in info]
     par_type = collections.Counter(a["type"] for a in ouvertes)
     print("  anomalies : " + (", ".join(f"{k} {v}" for k, v in sorted(par_type.items())) or "aucune")
           + f" ; reconnues {sum(1 for a in anomalies if a.get('reconnu'))}"
           + "".join(f" ; {k} {sum(1 for a in anomalies if a['type'] == k)} (pour information)" for k in sorted(info)))
-    if "--anomalies" in rest:
-        t, limit = opt("--type"), int(opt("--max") or 50)
-        sel = [a for a in anomalies if (a["type"] == t if t else a in ouvertes)]
+    if a.anomalies:
+        t, limit = a.type, a.max
+        sel = [x for x in anomalies if (x["type"] == t if t else x in ouvertes)]
         for a in sel[:limit]:
             head = (a["serie"] + " " if a.get("serie") else "") + (a.get("cle") or a.get("numero") or "")
             where = " ".join(str(a[k]) for k in ("annee", "millesime", "avant", "apres", "edition") if k in a)
@@ -496,71 +417,105 @@ def cmd_series(rest, cat):
     return 0
 
 
-def main(argv):
-    if len(argv) < 2:
-        print(__doc__)
-        return 2
-    cat = catalogue()
-    cmd, rest = argv[1], argv[2:]
-    if cmd == "build":
-        details = "--details" in rest
-        ids = [r for r in rest if not r.startswith("--")]
-        cmd_build(ids or list(cat), cat, details)
-    elif cmd == "ingerer":
-        return cmd_ingerer(rest, cat)
-    elif cmd == "site":
-        from .site import build_site
-        build_site([cat[i] for i in (rest or list(cat))], ROOT)
-    elif cmd == "resume":
-        return cmd_resume(cat[rest[0]], "--anomalies" in rest)
-    elif cmd == "page":
-        from . import outils
-        entry = cat[rest[0]]
-        ymin = ymax = None
-        if "--y" in rest:
-            ymin, ymax = (float(v) for v in rest[rest.index("--y") + 1].split("-"))
-        return outils.page(entry, ROOT, doc_dir(entry), int(rest[1]), "--pdf" in rest, "--complet" in rest,
-                           "--spans" in rest, "--filets" in rest, ymin, ymax)
-    elif cmd == "diff-corpus":
-        from . import outils
-        limit = int(rest[rest.index("--max") + 1]) if "--max" in rest else None
-        ids = [r for i, r in enumerate(rest) if not r.startswith("--") and (i == 0 or rest[i - 1] != "--max")]
-        return outils.diff_corpus([cat[i] for i in (ids or list(cat))], ROOT, doc_dir, limit)
-    elif cmd == "regles":
-        from . import outils
-        return outils.regles([cat[i] for i in (rest or list(cat))], doc_dir)
-    elif cmd == "voir":
-        doc_id, cible = rest[0], rest[1]
-        champ = rest[2] if len(rest) > 2 else None
-        _, target, value = resolve(cat[doc_id], cible, champ)
-        print(json.dumps(value if champ else target, ensure_ascii=False, indent=1))
-    elif cmd == "corriger":
-        return cmd_corriger(rest, cat)
-    elif cmd == "signaler":
-        from . import signalements
-        entry = cat[rest[0]]
-        if "--retirer" in rest:
-            from .outils import _ranges
-            return signalements.remove(ROOT, entry, set(_ranges(rest[rest.index("--retirer") + 1])))
-        blocks, records = load_output(entry)
-        if "--lot" in rest:
-            specs = [json.loads(l) for l in open(rest[rest.index("--lot") + 1]) if l.strip()]
-        else:
-            specs = [json.loads(x) for x in rest[1:]]
-        return signalements.add(ROOT, entry, specs, blocks, records)
-    elif cmd == "signalements":
-        from . import signalements
-        opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
-        skip = {opt("--nature"), opt("--etiquette")}
-        ids = [r for r in rest if not r.startswith("--") and r not in skip]
-        return signalements.listing(ROOT, [cat[i] for i in (ids or list(cat))], opt("--nature"), opt("--etiquette"))
-    elif cmd == "series":
-        return cmd_series(rest, cat)
-    else:
-        print(__doc__)
-        return 2
-    return 0
+def cmd_page(a, cat):
+    entry = cat[a.doc_id]
+    ymin, ymax = (float(v) for v in a.y.split("-")) if a.y else (None, None)
+    return outils.page(entry, ROOT, doc_dir(entry), a.n, a.pdf, a.complet, a.spans, a.filets, ymin, ymax)
+
+
+def cmd_voir(a, cat):
+    _, target, value = resolve(cat[a.doc_id], a.cible, a.champ)
+    print(json.dumps(value if a.champ else target, ensure_ascii=False, indent=1))
+
+
+def cmd_signaler(a, cat):
+    entry = cat[a.doc_id]
+    if a.retirer:
+        return signalements.remove(ROOT, entry, outils._ranges(a.retirer))
+    specs = [json.loads(l) for l in open(a.lot) if l.strip()] if a.lot else [json.loads(x) for x in a.json]
+    return signalements.add(ROOT, entry, specs, *load_output(entry))
+
+
+def main(argv=None):
+    p = argparse.ArgumentParser(prog="lpa38", epilog="Une cible est un identifiant de bloc (p015-t1) "
+                                "ou un numéro d'enregistrement (110256).")
+    sub = p.add_subparsers(metavar="<commande>", required=True)
+
+    def cmd(nom, aide, fn, docs=None):
+        """Une sous-commande ; `docs` : '*' (tous si vide), '+' (au moins un) ou '1' (un seul)."""
+        c = sub.add_parser(nom, help=aide, description=aide)
+        c.set_defaults(fn=fn)
+        if docs == "1":
+            c.add_argument("doc_id", metavar="doc-id")
+        elif docs:
+            c.add_argument("doc_ids", nargs=docs, metavar="doc-id")
+        return c
+
+    def tous(f):
+        """f(entrées, a) qui reçoit les entrées des documents nommés, ou de tout le catalogue."""
+        return lambda a, cat: f([cat[i] for i in a.doc_ids or cat], a)
+
+    c = cmd("build", "construit les documents dans corpus/ (en parallèle), puis la passe de collection "
+            "(contrôles entre éditions, statut) ; n'affiche que les contrôles non « ok »",
+            lambda a, cat: cmd_build(a.doc_ids or list(cat), cat, a.details) and 0, "*")
+    c.add_argument("--details", action="store_true", help="tous les contrôles et avertissements")
+    c = cmd("ingerer", "fait entrer des documents sans agent : catalogue (sur le modèle de l'édition "
+            "construite la plus proche), construction, statut ; puis dit s'il faut un agent. "
+            "Une collection : plf-{2006..2019}-vm-t2", cmd_ingerer, "+")
+    c.add_argument("--depuis", metavar="doc-id", help="l'édition qui sert de modèle au catalogue")
+    cmd("site", "génère le site HTML dans dist/site/",
+        tous(lambda es, a: build_site(es, ROOT)), "*")
+    c = cmd("resume", "structure d'un document construit : plan, tableaux, notes, contrôles",
+            lambda a, cat: cmd_resume(cat[a.doc_id], a.anomalies), "1")
+    c.add_argument("--anomalies", action="store_true", help="seulement ce qui demande un examen")
+    c = cmd("page", "une page : couverture (caractères manquants ou en trop), blocs, tableaux", cmd_page, "1")
+    c.add_argument("n", type=int)
+    c.add_argument("--pdf", action="store_true", help="ajoute le texte brut du PDF")
+    c.add_argument("--complet", action="store_true", help="n'abrège pas les blocs ni les tableaux")
+    c.add_argument("--spans", action="store_true", help="les lignes avec position, taille et police")
+    c.add_argument("--filets", action="store_true", help="les traits dessinés")
+    c.add_argument("--y", metavar="300-520", help="limite --spans et --filets à une bande de la page")
+    c = cmd("diff-corpus", "ce que la sortie a changé depuis le dernier commit, bloc par bloc et cellule par "
+            "cellule (blocs appariés par contenu) ; à lire en entier après toute modification du parseur",
+            tous(lambda es, a: outils.diff_corpus(es, ROOT, doc_dir, a.max)), "*")
+    c.add_argument("--max", type=int, metavar="n")
+    cmd("regles", "combien de fois chaque règle du parseur a agi, par document",
+        tous(lambda es, a: outils.regles(es, doc_dir)), "*")
+    c = cmd("voir", "affiche un bloc (ou un enregistrement), ou un de ses champs", cmd_voir, "1")
+    c.add_argument("cible")
+    c.add_argument("champ", nargs="?")
+    c = cmd("corriger", "enregistre une correction à la main dans corrections/<doc-id>.jsonl (la valeur "
+            "actuelle est lue dans la sortie)", cmd_corriger, "1")
+    c.add_argument("cible", nargs="?")
+    c.add_argument("champ", nargs="?")
+    c.add_argument("apres", nargs="?", metavar="valeur", help="la nouvelle valeur du champ")
+    c.add_argument("--motif")
+    c.add_argument("--nature", default="extraction", choices=NATURES)
+    c.add_argument("--auteur", help="par défaut $LPA38_AUTEUR, sinon « agent »")
+    c.add_argument("--chercher", metavar="passage", help="ne remplace que ce passage, qui doit être unique")
+    c.add_argument("--remplacer", metavar="texte")
+    c.add_argument("--lot", metavar="fichier.jsonl", help="une correction par ligne (mêmes clés) ; tout ou rien")
+    c.add_argument("--retirer", metavar="6,7", help="retire des corrections par identifiant")
+    c = cmd("signaler", "enregistre ce qu'aucun autre fichier ne garde (défaut non réglé, écart de la source, "
+            "question pour l'humain) dans signalements/<doc-id>.jsonl, cible vérifiée", cmd_signaler, "1")
+    c.add_argument("json", nargs="*", metavar="'<json>'")
+    c.add_argument("--lot", metavar="fichier.jsonl")
+    c.add_argument("--retirer", metavar="3,4")
+    c = cmd("signalements", "tous les signalements du corpus, par nature et par étiquette",
+            tous(lambda es, a: signalements.listing(
+                ROOT, es, a.nature, a.etiquette)), "*")
+    c.add_argument("--nature")
+    c.add_argument("--etiquette")
+    c = cmd("series", "recalcule les séries (series/<serie>/) à partir des enregistrements et des référentiels",
+            cmd_series)
+    c.add_argument("--anomalies", action="store_true", help="liste ce que la construction fait apparaître "
+                   "(point aberrant, trou, rupture, renumérotation)")
+    c.add_argument("--serie")
+    c.add_argument("--type", help="aberrant, trou, somme-impot…")
+    c.add_argument("--max", type=int, default=50)
+    a = p.parse_args(argv)
+    return a.fn(a, catalogue()) or 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv))
+    sys.exit(main())
