@@ -21,6 +21,12 @@ MAX_HEADER_ROWS = 5
 IDEM = re.compile(r"^(idem|id\.)$", re.I)
 
 
+# Les territoires d'outre-mer, libellés des rangées des tableaux d'application outre-mer.
+TERRITOIRE = re.compile(r"^(Guadeloupe|Guyane|Martinique|(La )?R[ée]union|Mayotte|Saint-Barth[ée]lemy|Saint-Martin"
+                        r"|Saint-Pierre-et-Miquelon|Wallis[- ]et[- ]Futuna|Polyn[ée]sie fran[çc]aise|Nouvelle-Cal[ée]donie"
+                        r"|Terres australes)\b")
+
+
 def is_unit(text):
     return bool(UNIT.match((text or "").strip()))
 
@@ -47,19 +53,19 @@ def is_group_row(r):
 
 
 def is_continuation_row(r):
-    """Fin d'une cellule commencée à la page précédente : une seule cellule remplie, pas la première.
-
-    Dans un tableau d'une seule colonne, c'est une cellule qui commence par une minuscule.
-    """
-    if len(r) == 1:
-        return bool(r[0]) and r[0][0].islower()
+    """Fin d'une cellule commencée à la page précédente : une seule cellule remplie, pas la première,
+    ou des cellules qui commencent toutes par une minuscule (« maladies « longues et coûteuses » »),
+    sauf une valeur (« nc ») ou une énumération (« b) Droits simples rappelés »)."""
     filled = [c for c in r if c]
-    return len(r) > 1 and not r[0] and len(filled) == 1
+    if len(r) > 1 and not r[0] and len(filled) == 1:
+        return True
+    return bool(filled) and all(c[0].islower() and not is_value(c) and not re.match(r"[a-z]\)", c)
+                                for c in filled)
 
 
 def is_code(cell):
-    """Un code seul (numéro de mesure, cinq chiffres ou plus) : une donnée, jamais un libellé d'en-tête."""
-    return bool(re.fullmatch(r"\d{5,}", (cell or "").strip()))
+    """Un code seul (numéro de mesure, cinq chiffres ou plus ; rubrique « 200-11-01 ») : une donnée, jamais un libellé d'en-tête."""
+    return bool(re.fullmatch(r"\d{5,}|\d{3}(-\d{2})+", (cell or "").strip()))
 
 
 def header_row_count(rows):
@@ -91,7 +97,8 @@ def repeats_in_body(rows):
     """La première rangée est une rangée de données comme les suivantes, et le tableau n'a pas d'en-tête,
     quand chacune de ses cellules, hors de la première colonne, est redite dans la même colonne plus bas
     (« NON », « Application de plein droit »), reprise juste dessous par « Idem », ou seule dans sa
-    colonne (cellule fusionnée sur toutes les rangées, à côté de libellés seuls)."""
+    colonne (cellule fusionnée sur toutes les rangées, à côté de libellés seuls). Elle l'est aussi quand
+    elle nomme un territoire d'outre-mer, comme d'autres rangées plus bas : chaque rangée est un territoire."""
     cells = [(i, c) for i, c in enumerate(rows[0]) if i and c]
     body = rows[1:]
 
@@ -104,6 +111,8 @@ def repeats_in_body(rows):
     # cellule fusionnée : un libellé et une seule autre cellule, puis des libellés seuls
     merged = (rows[0][0] and len(cells) == 1 and len(body) > 1
               and all(r[0] and not any(r[1:]) for r in body))
+    if TERRITOIRE.match(rows[0][0] or "") and any(TERRITOIRE.match(r[0] or "") for r in body if r):
+        return True
     return bool(cells) and (merged or all(data(i, c) for i, c in cells))
 
 

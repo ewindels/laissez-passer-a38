@@ -68,7 +68,7 @@
 | Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_columns` ; `horizontal_rules` | `parseur/grilles.py` ; `parseur/source.py` |
 | Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row` ; `thin_segments` | `parseur/grilles.py` ; `parseur/source.py` |
 | En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `parseur/tableaux.py` |
-| Tableau sans valeurs ni en-tête imprimé (application outre-mer) : sa première rangée lue comme en-tête ; elle est une rangée de données quand ses cellules sont redites plus bas, reprises par « Idem », ou fusionnées à côté de libellés seuls (règle `premiere-rangee-repetee-sans-entete`) | `repeats_in_body` | `parseur/tableaux.py` |
+| Tableau sans valeurs ni en-tête imprimé (application outre-mer) : sa première rangée lue comme en-tête ; elle est une rangée de données quand ses cellules sont redites plus bas, reprises par « Idem », fusionnées à côté de libellés seuls, ou quand elle nomme un territoire d'outre-mer comme les suivantes (règle `premiere-rangee-repetee-sans-entete`) | `repeats_in_body` | `parseur/tableaux.py` |
 | Tableau sans valeurs dont la première rangée porte un code (numéro de mesure : liste de mesures, suite d'un tableau) : pas d'en-tête (règle `code-en-premiere-rangee-sans-entete`) | `header_row_count` | `parseur/tableaux.py` |
 | Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `parseur/tableaux.py` |
 | Note « * … » imprimée sous le tableau, hors de sa grille, restée en paragraphe | `attach_table_notes`, `STAR_NOTE` (appelé dans `build.py`) | `parseur/recollement.py` |
@@ -79,7 +79,7 @@
 | Libellé d'en-tête imprimé dans le cadre mais dans aucune cellule PyMuPDF (« Mission ») : perdu, et le tableau ne se recolle plus à sa suite (règle `entete-hors-cellule-remis`) | `fill_header_cells` | `parseur/grilles.py` |
 | Séparation de colonnes placée par PyMuPDF à 2-3 points du filet vertical : la colonne passe pour n'avoir aucun filet, ses montants se collent au libellé (« Santé 1 696 ») (règle `separation-recalee-sur-filet`) | `snap_separators` (dans `grid_rows`) | `parseur/grilles.py` |
 | Unité « (en millions d'euros) » perdue ; unité « (Montants en M€) », ou coupée sur plusieurs cellules de la première rangée (`unite-coupee-en-cellules`) | `UNIT`, `make_table`, `attach_units`, `set_unit` | `parseur/tableaux.py` |
-| Tableau sur plusieurs pages non recollé, ou recollé à tort | `merge_tables_across_pages`, `is_continuation_row` | `parseur/recollement.py`, `parseur/tableaux.py` |
+| Tableau sur plusieurs pages non recollé, ou recollé à tort (une rangée dont les cellules commencent par une minuscule finit une cellule de la page précédente) | `merge_tables_across_pages`, `is_continuation_row` | `parseur/recollement.py`, `parseur/tableaux.py` |
 | Tableau non recollé parce que sa légende est réimprimée au-dessus, sur chaque page | `repeated_caption`, `merge_tables_across_pages` | `parseur/recollement.py` |
 | En-tête courant sur plusieurs lignes resté dans le corps | `mark_running_header`, `zone` | `parseur/zones.py` |
 | Numéros de page imprimés décalés | `page_offset` | `parseur/zones.py` |
