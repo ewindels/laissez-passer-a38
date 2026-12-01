@@ -81,16 +81,8 @@ def _numero(text):
 
 
 def is_card_page(lines):
-    """Une page de la liste : des champs de mesure (« Fiabilité : ») sous l'en-tête « Mesure »."""
-    if not any(CARD_LABEL.match(ln["text"]) for ln in lines):
-        return False
-    if any(ln["text"].strip() in ("Mesure", "N° de la mesure") for ln in lines):
-        return True
-    # en-tête réimprimé sans « Numéro de la mesure » ni « Mesure » : les seules colonnes d'années
-    if any(ln["text"].strip() == "Résultat" for ln in lines):
-        compte("liste-entete-sans-mesure")
-        return True
-    return False
+    """Une page de la liste : des champs de mesure (« Fiabilité : »)."""
+    return any(CARD_LABEL.match(ln["text"]) for ln in lines)
 
 
 def _year_lines(r, page_w):

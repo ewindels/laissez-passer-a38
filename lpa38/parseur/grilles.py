@@ -268,51 +268,6 @@ def split_stacked(t, rows, body_lines):
     return out
 
 
-RULE_BREAK_MIN = 15.0  # un blanc d'au moins cette hauteur dans les filets verticaux sépare deux tableaux
-
-
-def split_at_rule_break(page, t, body_lines, segments):
-    """Plusieurs tableaux superposés, de mêmes colonnes, que PyMuPDF a lus comme un seul : chaque
-    filet vertical de séparation s'interrompt sur les mêmes blancs (au moins RULE_BREAK_MIN), et un
-    bandeau de fond ouvre chaque nouveau tableau juste sous un blanc. Sans bandeau, le blanc est
-    une rangée de groupe pleine largeur, et c'est `grid_rows` qui la lit.
-    On refait alors chaque tableau sur ses filets : bandes entre le haut des filets verticaux, les
-    filets horizontaux pleine largeur et leur bas. Renvoie la liste des tableaux refaits, ou None."""
-    if not segments:
-        return None
-    hs, vs = segments
-    bx0, by0, bx1, by1 = t.bbox
-    seps = column_separators(t)
-    if not seps:
-        return None
-    runs = []
-    for x in seps:
-        segs = sorted((v.y0, v.y1) for v in vs if on_x(v, x)
-                      and v.y1 > by0 + 5 and v.y0 < by1 - 5)
-        if len(segs) < 2 or any(b[0] - a[1] < RULE_BREAK_MIN for a, b in zip(segs, segs[1:])):
-            return None
-        runs.append(segs)
-    if any(len(r) != len(runs[0]) or any(abs(a[0] - b[0]) > 1 or abs(a[1] - b[1]) > 1
-                                         for a, b in zip(r, runs[0])) for r in runs):
-        return None
-    _, bars = horizontal_rules(page)
-    for _, (gap_end, _) in zip(runs[0], runs[0][1:]):
-        if not any(abs(b.y0 - gap_end) <= 2 and b.x1 > bx0 and b.x0 < bx1 for b in bars):
-            return None
-    xs0 = min(r.x0 for r in hs if r.width > (bx1 - bx0) * 0.8 and by0 - 30 < r.y0 < by1 + 30)
-    xs1 = max(r.x1 for r in hs if r.width > (bx1 - bx0) * 0.8 and by0 - 30 < r.y0 < by1 + 30)
-    cols = [xs0] + seps + [xs1]
-    out = []
-    for top, bottom in runs[0]:
-        ys = sorted({round((r.y0 + r.y1) / 2, 1) for r in hs
-                     if r.width >= 0.95 * (xs1 - xs0) and top + 2 < (r.y0 + r.y1) / 2 < bottom - 2})
-        rows = band_rows(page, body_lines, [top] + ys + [bottom], cols, lambda a, b: seps)
-        if len(rows) < 2:
-            return None
-        out.append({"rows": rows, "rect": pymupdf.Rect(xs0, top, xs1, bottom)})
-    return out
-
-
 def external_header_in_other(t, body_lines, others):
     """L'en-tête « externe » est la dernière rangée du tableau qui précède : les lignes au-dessus
     du cadre sont toutes dans un autre tableau de la page."""
@@ -846,9 +801,8 @@ def read_tables(page, body_lines):
 
     Pour chaque tableau repéré par PyMuPDF, dans l'ordre :
     0. un tableau contenu dans un autre (PyMuPDF relit parfois un morceau du grand) : ignoré ;
-    1. plusieurs tableaux superposés lus comme un seul : chacun est refait sur ses filets (`split_at_rule_break`) ;
-    2. une grille mal lue par PyMuPDF : ses rangées sont refaites sur ses filets (`grid_rows`) ;
-    3. sinon, la lecture de PyMuPDF (`table_item`).
+    1. une grille mal lue par PyMuPDF : ses rangées sont refaites sur ses filets (`grid_rows`) ;
+    2. sinon, la lecture de PyMuPDF (`table_item`).
     Puis les tableaux sans filets verticaux, hors des précédents (`ruled_tables`).
     """
     tabs = page_tables(page)
@@ -858,11 +812,6 @@ def read_tables(page, body_lines):
         if any(o is not t and pymupdf.Rect(t.bbox) in pymupdf.Rect(o.bbox) + (-2, -2, 2, 2)
                and pymupdf.Rect(t.bbox).get_area() < pymupdf.Rect(o.bbox).get_area() for o in tabs):
             compte("tableau-inclus-ignore")  # un morceau d'un tableau plus grand, lu une seconde fois
-            continue
-        parts = split_at_rule_break(page, t, body_lines, segments)
-        if parts:
-            compte("tableaux-superposes-separes")
-            found += [(t, part) for part in parts]
             continue
         grid = grid_rows(page, t, body_lines, segments, [pymupdf.Rect(o.bbox) for o in tabs if o is not t])
         if grid:

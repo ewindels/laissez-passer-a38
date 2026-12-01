@@ -4,7 +4,7 @@ import re
 
 from .blocs import continues, merge_into
 from .regles import compte
-from .tableaux import is_continuation_row, is_unit, merge_header, set_groups, set_unit, starts_split_row
+from .tableaux import is_continuation_row, merge_header, set_groups
 from .texte import join_lines, squash
 
 
@@ -13,21 +13,19 @@ def _first_body(items):
 
 
 def _last_body(items):
-    return next((b for b in reversed(items) if b["type"] not in ("entete-page", "pied-page", "note")
-                 and not b.get("_drop")), None)
+    return next((b for b in reversed(items) if b["type"] not in ("entete-page", "pied-page", "note")), None)
 
 
 def merge_tables_across_pages(prev_items, items):
-    """Recolle un tableau coupé par un changement de page, et rattache une unité restée en bas de page.
+    """Recolle un tableau coupé par un changement de page.
 
-    - Un paragraphe d'unité en fin de page précédente va au tableau qui ouvre la page suivante.
     - Un tableau qui ouvre la page continue celui qui finit la page précédente s'il a le même
       nombre de colonnes et pas d'en-tête, ou le même en-tête répété (mêmes libellés de colonnes,
       même si leur découpe en rangées diffère). Une rangée qui suit l'en-tête répété et finit une
       cellule de la page précédente (`is_continuation_row`) est rendue aux lignes.
     - Une légende réimprimée au-dessus du tableau qui ouvre la page (`repeated_caption`) ne
       l'empêche pas d'ouvrir la page : elle sort du corps et va dans `repetes`.
-    Le bloc rattaché est marqué `_drop` (page précédente) ou retiré (page courante).
+    Le bloc rattaché est retiré (page courante).
     """
     i = _first_body(items)
     if i is None:
@@ -42,12 +40,6 @@ def merge_tables_across_pages(prev_items, items):
         compte("legende-repetee")
     cur = items[i]
     if cur["type"] != "tableau":
-        return items
-    if prev["type"] == "paragraphe" and is_unit(prev["texte"]) and not cur["tableau"]["unite_brut"]:
-        set_unit(cur, prev)
-        compte("unite-en-bas-de-page-precedente")
-        prev["_drop"] = True
-        prev = _last_body(prev_items)
         return items
     if prev["type"] != "tableau":
         return items
@@ -74,17 +66,8 @@ def merge_tables_across_pages(prev_items, items):
             return items
         rows = ct["en_tetes"] + rows
         compte("faux-entete-suite-de-cellule")
-    # La première rangée peut être le haut de la rangée suivante, coupée en deux : une seule cellule,
-    # qui commence par une majuscule, et que la rangée suivante continue par une minuscule.
-    if len(rows) > 1 and is_continuation_row(rows[0]) and len(rows[0]) > 1 and starts_split_row(rows[0], rows[1]):
-        k = next(n for n, c in enumerate(rows[0]) if c)
-        rows[1] = list(rows[1])
-        rows[1][k] = join_lines([rows[0][k], rows[1][k]])
-        pt["rangees_recollees"] = pt.get("rangees_recollees", 0) + 1
-        compte("rangee-coupee-en-haut-de-page")
-        rows = rows[1:]
     # La première rangée peut finir une cellule de la dernière rangée de la page précédente.
-    elif rows and is_continuation_row(rows[0]) and pt["lignes"]:
+    if rows and is_continuation_row(rows[0]) and pt["lignes"]:
         last = pt["lignes"][-1]
         for k, c in enumerate(rows[0]):
             if c and k < len(last):
@@ -164,8 +147,7 @@ def _has_star_mark(t, stars):
 def attach_table_notes(blocks):
     """Rend à son tableau une note « * … » imprimée juste sous lui, hors de sa grille.
 
-    Le paragraphe suit le tableau (ou une autre note du même tableau, ou un renvoi en bas d'une page
-    que le tableau traverse, quand il continue page suivante), sur la dernière page du tableau,
+    Le paragraphe suit le tableau (ou une autre note du même tableau), sur la dernière page du tableau,
     et le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** Un signe… »).
     La note va dans `notes`, et le paragraphe sort du corps. Les identifiants des autres blocs ne
     bougent pas.
@@ -173,11 +155,6 @@ def attach_table_notes(blocks):
     out, table = [], None
     for b in blocks:
         if b["type"] in ("entete-page", "pied-page"):
-            out.append(b)
-            continue
-        if b["type"] == "note" and table is not None and b["page"] < table["page"] + len(table.get("suite") or []):
-            # renvoi en bas d'une page que le tableau traverse : il ne sépare pas le tableau de sa note
-            compte("renvoi-entre-tableau-et-note")
             out.append(b)
             continue
         if b["type"] == "tableau":

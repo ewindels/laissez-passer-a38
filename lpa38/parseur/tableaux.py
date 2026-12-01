@@ -146,12 +146,3 @@ def set_unit(table_block, unit_block):
     t["unite_brut"] = unit_block["texte"]
     t["unite"] = unit_label(unit_block["texte"])
     table_block["unite_bbox"] = {"page": unit_block.get("page"), "bbox": unit_block["bbox"]}
-
-
-def starts_split_row(top, nxt):
-    """Vrai si `top` (une seule cellule remplie) est le début de la rangée `nxt` : la cellule de `top`
-    commence par une majuscule et celle de `nxt`, dans la même colonne, par une minuscule."""
-    k = next((n for n, c in enumerate(top) if c), None)
-    if k is None or k >= len(nxt) or not nxt[k]:
-        return False
-    return top[k][:1].isupper() and nxt[k][:1].islower() and sum(1 for c in nxt if c) > 1

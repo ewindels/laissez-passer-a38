@@ -142,7 +142,6 @@ def build(entry, root):
             cov["en_trop_car"] = _show(got - orig)
         coverage.append(cov)
 
-    blocks = [b for b in blocks if not b.get("_drop")]
     blocks = recollement.attach_table_notes(blocks)
     liens.resolve_links(blocks, offset)
     if hasattr(parser, "references_tables"):
