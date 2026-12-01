@@ -28,14 +28,14 @@ L'idée d'ensemble : une encyclopédie du budget. Une page par document, mais au
 
 ### Faisable avec le corpus actuel
 
-État au 1er décembre 2026 : trois collections (VM tome I, 22 éditions ; VM tome II, 21 ; évaluations préalables, 18), toutes `admis` ou `conforme`. Le site n'a qu'un index et une page par document. Par ordre d'effort :
+État au 1er décembre 2026 : trois collections (VM tome I, 22 éditions ; VM tome II, 21 ; évaluations préalables, 18), toutes `admis` ou `conforme`. Le site a une page par document, et des pages tirées des séries (`lpa38/site_series.py`, `docs/format.md` section 3) : une par dépense fiscale (923), mission (67), impôt (24) et collection (3). Par ordre d'effort :
 
-1. **Des pages tirées des séries, sans nouvelle donnée.** Les clés existent déjà, avec leur historique de libellés :
-   - une page par dépense fiscale (`df:`, 923 mesures) : intitulés successifs, coût et bénéficiaires édition par édition (prévu, révisé, constaté), état de la fiche, lien vers chaque fiche ;
-   - une page par mission (`mission:`, 67 avec les renommages) : coût total par année, ses dépenses fiscales, ses libellés successifs ;
-   - une page par impôt (`impot:`, 24) : même forme ;
-   - une page par collection, tirée de `catalogue.json` et des `liens` : éditions, statut, période couverte.
-   C'est du travail de site (`lpa38/site.py`), pas de format : aucun référentiel d'émetteurs ou de collections n'est nécessaire tant qu'il n'y a qu'un émetteur.
+1. **Fait : les pages tirées des séries.** Ce qui reste :
+   - `mission:transports`, la mission de 18 fiches des PLF 2006 et 2007, n'a pas de ligne dans `depenses-fiscales-par-mission` (pas de tableau agrégé avant 2009) : ces fiches nomment leur mission en texte, sans lien. Une page faite des seules fiches serait possible, sans chiffre agrégé ;
+   - les fiches dont l'impôt n'a pas de ligne (`impot.cle` null, 1 004 états, surtout PLF 2006 à 2008) ne sont rattachées à aucune page d'impôt ;
+   - les pages ne listent que la mission principale d'une fiche, pas ses `missions_subsidiaires` ;
+   - pas encore de lien d'une page de collection vers les séries qu'elle nourrit, ni de page par programme (le code `P123` des états, depuis le PLF 2009), sans série agrégée qui la chiffre ;
+   - les sommaires de 13 documents (12 VM tome I, `plf-2026-ep`) ont une entrée vers `#page-0` : un tableau lu comme sommaire. `lpa38 site` les compte parmi les liens cassés.
 2. **Les évaluations préalables découpées par article.** Environ 900 évaluations de 2010 à 2027, au plan fixé par la LOLF : titre « Article n : intitulé », puis les mêmes sections numérotées (1.2 dispositifs en vigueur, 3.2 dispositions à modifier, 4.2.1 incidences budgétaires). Un enregistrement `evaluation-prealable` par article (numéro, intitulé, bloc de chaque section, tableau des incidences) donne une page par article, et une adresse stable pour le citer.
 3. **Le lien entre une évaluation préalable et les dépenses fiscales qu'elle touche**, par une mention sûre (motif exact) :
    - l'article du CGI : les fiches du VM tome II ont déjà leur `entite` (`cgi:199-undecies-C`) ; les évaluations citent « l'article 199 undecies C du code général des impôts ». Un premier comptage, grossier, trouve de 5 à 12 articles par édition cités des deux côtés ;
