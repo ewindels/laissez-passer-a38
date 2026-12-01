@@ -22,12 +22,19 @@ def generic_page(page, lines, styles):
         return furniture(head, "entete-page") + toc_items(body_lines, w, styles) + furniture(foot, "pied-page")
     tables = read_tables(page, body_lines)
     rects = [r for _, r in tables]
-    # Ligne de la marge d'en-tête lue aussi dans un tableau (en-tête de colonnes réimprimé
-    # haut sur la page) : elle reste au tableau, pas en double dans l'en-tête de page.
-    inside = [l for l in head if centre_in(l, rects)]
+    # Ligne de la marge d'en-tête ou de pied lue aussi dans un tableau (en-tête de colonnes
+    # réimprimé haut sur la page, dernière rangée basse sur la page) : elle reste au tableau,
+    # pas en double dans l'en-tête ou le pied de page. Dans le pied, seulement si les cellules du
+    # tableau ont bien lu chaque ligne à cette hauteur (sinon la rangée manque au tableau).
+    cells = [" ".join(c.split()) for b, _ in tables for r in b["tableau"]["en_tetes"] + b["tableau"]["lignes"]
+             for c in r]
+    read = lambda l: centre_in(l, rects) and any(" ".join(l["text"].split()) in c for c in cells)
+    inside = [l for l in head if centre_in(l, rects)] + \
+        [l for l in foot if centre_in(l, rects) and all(read(o) for o in foot if abs(o["bbox"][1] - l["bbox"][1]) <= 2)]
     if inside:
-        compte("entete-page-dans-tableau")
+        compte("marge-dans-tableau")
         head = [l for l in head if l not in inside]
+        foot = [l for l in foot if l not in inside]
     groups = collections.OrderedDict()
     for ln in body_lines:
         if centre_in(ln, rects):

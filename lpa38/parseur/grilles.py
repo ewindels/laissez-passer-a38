@@ -260,12 +260,43 @@ def table_item(t, grid=None, body_lines=(), segments=None):
     d'un autre tableau). Le garder les mettrait en double."""
     if grid:
         return {"type": "tableau", "bbox": [round(v, 1) for v in grid["rect"]], "tableau": make_table(grid["rows"])}
-    raw = [[clean_cell(c) for c in r] for r in t.extract()]
+    raw = nested_cells(t, [[clean_cell(c) for c in r] for r in t.extract()])
     rows = split_amount_column(t, raw, body_lines)
     if rows is raw:
         rows = spanning_group_rows(t, split_stacked(t, fill_header_cells(t, fill_missing_cells(t, raw, body_lines), body_lines),
                                                     body_lines), body_lines, segments)
     return {"type": "tableau", "bbox": [round(v, 1) for v in t.bbox], "tableau": make_table(rows)}
+
+
+def nested_cells(t, rows):
+    """Cellule fusionnée relue : PyMuPDF voit parfois, dans une cellule fusionnée sur deux colonnes
+    ou deux rangées, une seconde cellule plus petite, et y recopie des lignes du texte. Une cellule
+    contenue dans une autre, dont les lignes sont des lignes entières de l'autre, est vidée (une
+    partie de ligne, comme les millésimes d'un intitulé trop haut, reste en place)."""
+    cells = [c for c in t.cells if c]
+    xs = sorted({round(c[0], 1) for c in cells})
+    ys = sorted({round(c[1], 1) for c in cells})
+    raw = t.extract()
+    if len(xs) != t.col_count or len(ys) != len(rows) or any(len(r) != t.col_count for r in rows):
+        return rows
+    at = {(ys.index(round(c[1], 1)), xs.index(round(c[0], 1))): c for c in cells}
+    lines = lambda i, j: [" ".join(l.split()) for l in (raw[i][j] or "").split("\n") if l.strip()]
+    emptied = 0
+    for (i, j), c in at.items():
+        inner = lines(i, j)
+        if not rows[i][j] or not inner:
+            continue
+        for (h, k), o in at.items():
+            outer = lines(h, k)
+            if (h, k) != (i, j) and o != c and rows[h][k] \
+                    and any(outer[n:n + len(inner)] == inner for n in range(len(outer))) \
+                    and o[0] <= c[0] + 1 and o[2] >= c[2] - 1 and o[1] <= c[1] + 1 and o[3] >= c[3] - 1:
+                rows[i][j] = ""
+                emptied += 1
+                break
+    if emptied:
+        compte("cellule-fusionnee-relue", emptied)
+    return rows
 
 
 def fill_missing_cells(t, rows, body_lines):

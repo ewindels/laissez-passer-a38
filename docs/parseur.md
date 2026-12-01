@@ -54,7 +54,8 @@
 | Colonne vide alors que le PDF y imprime du texte (PyMuPDF borne les rangées par la colonne de gauche, sans cellule à droite) | `fill_missing_cells` | `parseur/grilles.py` |
 | Montant lu dans la cellule du libellé, ou au milieu d'un libellé sur deux lignes (« à la -1 272 000 suite ») : colonne des montants sans filet vertical, que PyMuPDF n'a pas séparée ; les lignes qui ne sont qu'un montant, alignées sur le bord droit à droite d'un libellé, passent dans une colonne ajoutée (règle `colonne-des-montants-separee`) | `split_amount_column` (dans `table_item`) | `parseur/grilles.py` |
 | Texte d'un tableau en double : un tableau PyMuPDF contenu dans un autre ; l'en-tête « externe » de PyMuPDF (lignes au-dessus du cadre : titre, légende, intertitre, rangée d'un autre tableau) n'est jamais gardé, ces lignes sont déjà dans le texte courant | `read_tables`, `table_item` | `parseur/grilles.py` |
-| Ligne de la marge d'en-tête lue aussi dans un tableau (en-tête de colonnes haut sur la page) : laissée au tableau | `generic_page` | `parseur/page.py` |
+| Ligne de la marge d'en-tête ou de pied lue aussi dans un tableau (en-tête de colonnes haut sur la page, dernière rangée basse) : laissée au tableau ; dans le pied, seulement si ses cellules ont lu toute la ligne | `generic_page` | `parseur/page.py` |
+| Texte d'une cellule fusionnée recopié dans une cellule plus petite que PyMuPDF voit dedans (colonne ou rangée voisine) | `nested_cells` | `parseur/grilles.py` |
 | Titres soulignés (filets plus étroits que le texte) pris pour un tableau à filets horizontaux | `ruled_tables` | `parseur/grilles.py` |
 | Rangées d'une grille refaite sur ses filets (bandes, colonnes) | `band_rows`, `band_lines`, `_band_row` | `parseur/grilles.py` |
 | Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_columns` ; `horizontal_rules` | `parseur/grilles.py` ; `parseur/source.py` |
