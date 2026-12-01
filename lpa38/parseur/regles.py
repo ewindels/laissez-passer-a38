@@ -3,7 +3,7 @@
 Chaque règle qui modifie la lecture par défaut (recoller, refaire une grille, rattacher une unité…)
 appelle `compte(nom)` là où elle agit. Les comptes vont dans `controles.json` (`regles`), et
 `lpa38 regles` les montre pour tout le corpus. Une règle qui n'agit qu'une ou deux fois, dans un
-seul document, est sans doute une correction déguisée : voir `docs/format.md`, section 12.
+seul document, est sans doute une correction déguisée : voir `docs/format.md`, section 11.
 """
 
 import collections

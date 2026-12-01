@@ -11,7 +11,7 @@ voisines, et que celles-ci s'accordent, c'est le plus souvent cette édition qui
 - **champ isolé** : la valeur d'un champ diffère ici, alors qu'elle est la même dans les deux
   voisines (référence perdue ou mal coupée, intitulé abîmé par l'extraction, rubrique mal lue).
 
-Ce qu'on fait d'un écart dépend de sa cause (docs/format.md, sections 11 et 12) :
+Ce qu'on fait d'un écart dépend de sa cause (docs/format.md, sections 10 et 11) :
 - **mal lu** (parseur, extraction) : une règle du parseur, ou une correction `extraction`. On ne
   recopie jamais la valeur des voisines : la donnée doit venir du PDF de cette édition ;
 - **faute de la source dans un texte** (intitulé), quand les voisines impriment la bonne forme :

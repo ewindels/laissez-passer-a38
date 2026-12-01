@@ -5,7 +5,7 @@ description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus
 
 # Faire entrer des documents dans le corpus
 
-**Le coût se règle par collection, pas par document.** Une édition d'une collection connue entre sans modèle : `lpa38 ingerer` fait tout. Un agent ne travaille que sur ce qui dépasse les seuils (`docs/format.md`, section 11), et pour **toutes les éditions à la fois** : une règle vue dans dix éditions se compte, une règle vue dans une seule se devine. Ce qui reste sous les seuils est signalé, et se règle en **revue de collection** (skill `revue-collection`).
+**Le coût se règle par collection, pas par document.** Une édition d'une collection connue entre sans modèle : `lpa38 ingerer` fait tout. Un agent ne travaille que sur ce qui dépasse les seuils (`docs/format.md`, section 10), et pour **toutes les éditions à la fois** : une règle vue dans dix éditions se compte, une règle vue dans une seule se devine. Ce qui reste sous les seuils est signalé, et se règle en **revue de collection** (skill `revue-collection`).
 
 **Un document ou une collection par session.** Tu ne lis ni `docs/format.md`, ni `docs/parseur.md`, ni le code. Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python` (à créer au besoin : `python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt`). Ce skill ne demande que des commandes : un modèle léger suffit pour la session.
 

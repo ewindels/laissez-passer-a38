@@ -434,7 +434,7 @@ def regles(entries, doc_dir):
     """Combien de fois chaque règle du parseur a agi, document par document (`controles.json`, `regles`).
 
     Une règle qui n'agit qu'une ou deux fois dans tout le corpus est marquée « ? » : c'est peut-être
-    une correction propre à un document plutôt qu'une règle (docs/format.md, section 12).
+    une correction propre à un document plutôt qu'une règle (docs/format.md, section 11).
     """
     counts = {}
     for e in entries:

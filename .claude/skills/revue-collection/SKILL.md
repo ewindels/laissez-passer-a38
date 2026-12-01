@@ -57,7 +57,7 @@ Tous les documents doivent finir `conforme` ou `admis`. Un document `brut` : dis
 
 ## 5. Les réponses de l'humain
 
-Une réponse à une `question` qui demande du code (un nouveau champ du format, un écart reconnu d'un nouveau genre) : un agent `metteur-au-point` neuf, avec la réponse et les documents touchés. Une réponse qui ne demande qu'une correction ou une reconnaissance : `lpa38 corriger`, ou un écart reconnu (`lpa38 signaler`, nature `source` avec `controle` : `docs/format.md`, section 12). Retire ensuite la question (`lpa38 signaler <doc-id> --retirer <id>`), puis reconstruis.
+Une réponse à une `question` qui demande du code (un nouveau champ du format, un écart reconnu d'un nouveau genre) : un agent `metteur-au-point` neuf, avec la réponse et les documents touchés. Une réponse qui ne demande qu'une correction ou une reconnaissance : `lpa38 corriger`, ou un écart reconnu (`lpa38 signaler`, nature `source` avec `controle` : `docs/format.md`, section 11). Retire ensuite la question (`lpa38 signaler <doc-id> --retirer <id>`), puis reconstruis.
 
 ## 6. Rendre compte
 

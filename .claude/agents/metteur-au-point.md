@@ -8,7 +8,7 @@ effort: medium
 
 # Écrire les règles du parseur pour un défaut précis
 
-Le message te donne le travail : soit un contrôle au-dessus de son seuil dans un ou plusieurs documents, soit une étiquette de signalement à régler dans plusieurs documents. **Tu ne fais que ça.** Pas de relecture de pages, pas de corrections à la main, pas de polissage : sous les seuils, un défaut se signale et attend la revue de collection (`docs/format.md`, section 11).
+Le message te donne le travail : soit un contrôle au-dessus de son seuil dans un ou plusieurs documents, soit une étiquette de signalement à régler dans plusieurs documents. **Tu ne fais que ça.** Pas de relecture de pages, pas de corrections à la main, pas de polissage : sous les seuils, un défaut se signale et attend la revue de collection (`docs/format.md`, section 10).
 
 **Règles du dépôt** (`AGENTS.md`) : `corpus/` est généré, on n'y touche pas à la main. Toute modification du parseur se vérifie sur **tous** les documents. Avant de rendre la main, commite ton travail sur master, sans pousser.
 
@@ -22,9 +22,9 @@ Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/pyt
 .venv/bin/python -m lpa38 resume <doc-id> --anomalies | head -60
 ```
 
-Les contrôles, leur sens et leurs seuils : `docs/format.md`, section 11 (lis seulement cette section). `controles.json` donne, page par page, les caractères manquants (`manquants_car`) et en trop (`en_trop_car`).
+Les contrôles, leur sens et leurs seuils : `docs/format.md`, section 10 (lis seulement cette section). `controles.json` donne, page par page, les caractères manquants (`manquants_car`) et en trop (`en_trop_car`).
 
-**Pour examiner une page**, n'écris pas de script : `lpa38 page <doc-id> <n> [--pdf] [--complet]`. `--spans` donne chaque ligne avec sa position, sa taille et sa police, `--filets` les traits dessinés, et `--y 300-520` limite les deux à une bande. Pour un bloc : `lpa38 voir <doc-id> <bloc> [champ]`. L'image (`lpa38 revue-pages <doc-id> <n>`, puis lis le PNG) seulement si le texte ne suffit pas.
+**Pour examiner une page**, n'écris pas de script : `lpa38 page <doc-id> <n> [--pdf] [--complet]`. `--spans` donne chaque ligne avec sa position, sa taille et sa police, `--filets` les traits dessinés, et `--y 300-520` limite les deux à une bande. Pour un bloc : `lpa38 voir <doc-id> <bloc> [champ]`.
 
 **Plusieurs éditions d'une collection ?** Commence par l'édition la plus proche d'une édition au point : sa mise en page diffère le moins. Après chaque règle, regarde ce qu'elle fait aux autres (`lpa38 build <doc-id>… | grep -v "^   ·"`) avant d'ouvrir leurs pages. Si un groupe d'éditions a une autre mise en page, la règle peut être une mesure de profil (`docs/parseur.md`), une variante de la collection, ou une nouvelle collection inscrite dans `lpa38/collection/__init__.py` et donnée dans le champ `parseur` de ces éditions du catalogue.
 

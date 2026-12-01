@@ -8,7 +8,7 @@ Un par ligne, dans `signalements/<doc-id>.jsonl` :
 
 `nature` dit quoi en faire (`NATURES`) ; `etiquette` est libre, pour regrouper les cas semblables d'un
 document à l'autre (`lpa38 signalements`). Quand une étiquette revient assez souvent, elle devient un
-contrôle, un champ du format ou une règle du parseur (`docs/format.md`, section 12).
+contrôle, un champ du format ou une règle du parseur (`docs/format.md`, section 11).
 
 Écart reconnu : un signalement `source` qui porte un champ `controle` reconnaît un écart de la source
 levé par ce contrôle. Le contrôle le liste sans en faire un avertissement. Clés selon le contrôle :

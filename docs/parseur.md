@@ -57,8 +57,8 @@
 | Ligne de la marge d'en-tête lue aussi dans un tableau (en-tête de colonnes haut sur la page) : laissée au tableau | `generic_page` | `parseur/page.py` |
 | Titres soulignés (filets plus étroits que le texte) pris pour un tableau à filets horizontaux | `ruled_tables` | `parseur/grilles.py` |
 | Rangées d'une grille refaite sur ses filets (bandes, colonnes) | `band_rows`, `band_lines`, `_band_row` | `parseur/grilles.py` |
-| Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_horizontal_rules`, `_columns` | `parseur/grilles.py` |
-| Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row`, `_thin_segments` | `parseur/grilles.py` |
+| Tableau sans filets verticaux (filets horizontaux seulement) | `ruled_tables`, `_columns` ; `horizontal_rules` | `parseur/grilles.py` ; `parseur/source.py` |
+| Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row` ; `thin_segments` | `parseur/grilles.py` ; `parseur/source.py` |
 | En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `parseur/tableaux.py` |
 | Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `parseur/tableaux.py` |
 | Note « * … » imprimée sous le tableau, hors de sa grille, restée en paragraphe | `attach_table_notes`, `STAR_NOTE` (appelé dans `build.py`) | `parseur/recollement.py` |

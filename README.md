@@ -10,11 +10,7 @@ Laissez-passer A38 les récupère, les met dans un format commun et les publie :
 - **pour les agents** : du Markdown et du JSON structurés, faciles à lire par une machine ;
 - **avec leur provenance** : l'URL officielle, la date de récupération et l'empreinte du PDF d'origine, pour vérifier chaque passage en un clic.
 
-Au-delà du texte, le projet relie ce qui est dispersé :
-
-- les **séries de données** qui courent d'un document à l'autre (par exemple, le coût de chaque niche fiscale d'une édition à l'autre de l'annexe *Voies et moyens*) ;
-- les **liens entre documents** (un rapport qui en cite un autre, une loi et son évaluation) ;
-- les **entités** reconnues dans les textes : institutions (Cour des comptes, Insee…), dispositifs, textes de loi.
+Au-delà du texte, le projet suit les **séries de données** qui courent d'un document à l'autre : par exemple, le coût de chaque niche fiscale d'une édition à l'autre de l'annexe *Voies et moyens*. Les liens entre documents et les entités reconnues dans les textes sont à venir ([docs/projet.md](docs/projet.md)).
 
 ## Principes
 
@@ -26,7 +22,7 @@ Au-delà du texte, le projet relie ce qui est dispersé :
 
 ## État du projet
 
-Démarrage. Le format commun est décrit, à l'état de brouillon, dans [docs/format.md](docs/format.md). Premier périmètre : l'annexe *Voies et moyens* tome 2 (dépenses fiscales), éditions PLF 2006 à PLF 2027.
+Démarrage. Le format commun est décrit, à l'état de brouillon, dans [docs/format.md](docs/format.md). Premier périmètre : l'annexe *Voies et moyens*, tome 1 (PLF 2006 à 2027) et tome 2 (dépenses fiscales, PLF 2006 à 2026). Ce qui reste à faire : [docs/projet.md](docs/projet.md).
 
 ## Construire
 
@@ -51,7 +47,7 @@ Les documents à construire sont décrits dans `catalogue.json`. Les PDF sources
 - **Faire entrer un document ou une collection** : `.venv/bin/python -m lpa38 ingerer plf-{2006..2019}-vm-t2`, sans modèle (chaque édition prend pour modèle l'édition construite la plus proche). Le document finit `conforme`, `admis` (ses avertissements restent sous des seuils) ou `brut` (il faut écrire une règle du parseur). Procédure complète : skill `.claude/skills/nouveau-document/`.
 - **Revue de collection** : le skill `.claude/skills/revue-collection/` règle ensemble les défauts signalés dans plusieurs documents, et relit un échantillon de pages pris dans plusieurs éditions (`lpa38 page <doc-id> <n> --pdf`).
 
-Règle de partage, détaillée dans `docs/format.md` (section 12) : un défaut qui reviendra dans d'autres documents devient une règle du parseur, en revue de collection ; un accident propre à un document devient une correction ou un signalement.
+Règle de partage, détaillée dans `docs/format.md` (section 11) : un défaut qui reviendra dans d'autres documents devient une règle du parseur, en revue de collection ; un accident propre à un document devient une correction ou un signalement.
 
 ## Licences
 
