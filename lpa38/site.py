@@ -154,7 +154,8 @@ def _reader(meta, blocks, tables, records, page_sizes, has_data=False, fiche_lie
         src = r["sources"].get("champs")
         if src:
             rec_by_champs[src.split("#", 1)[1]] = r
-    card_titles = {r["sources"]["titre"].split("#", 1)[1] for r in records}
+    # Les fiches de dépense fiscale seulement : un article évalué n'a pas de numéro de fiche à mettre en avant.
+    card_titles = {r["sources"]["titre"].split("#", 1)[1] for r in records if r.get("type") == "depense-fiscale"}
 
     toc, body = [], []
     page = None

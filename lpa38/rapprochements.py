@@ -88,7 +88,8 @@ def rapprochement_editions(entry, records, blocks, fiches_voisines, champs, know
     {"id", "millesime", "fiches": {numéro: fiche}}}."""
     prec, suiv = fiches_voisines.get("edition-precedente"), fiches_voisines.get("edition-suivante")
     if not champs or not records:
-        return {"nom": NOM, "resultat": "non-lance", "detail": "pas de fiches à rapprocher"}, {}
+        return {"nom": NOM, "resultat": "non-lance",
+                "detail": "pas de fiches à rapprocher" if not records else "aucun champ suivi d'une édition à l'autre"}, {}
     if not prec or not suiv:
         return {"nom": NOM, "resultat": "non-lance",
                 "detail": "il faut les deux éditions voisines construites (édition au bout de la collection)"}, {}
@@ -187,11 +188,17 @@ def passe(entries, root, load):
         blocks = load(e)[0] if recs else []
         reconnus = [s for s in signalements.load(e["id"], root) if s.get("controle")]
         voisins = {x[0]["id"]: set(x[3]) for x in (prec, suiv) if x}
-        cont_check, cont = controles.continuite_collection(recs, blocks, voisins, prec and prec[0]["id"])
+        champs = getattr(collection.get(e.get("parseur")), "CHAMPS_STABLES", None)
+        if recs and champs is None:
+            # Une collection sans champ stable ne suit pas ses enregistrements d'une édition à
+            # l'autre : l'« article 2 » d'un PLF n'est pas celui du suivant.
+            cont_check, cont = {"nom": "continuite-collection", "resultat": "non-lance",
+                                "detail": "numéros propres à chaque édition, qui ne suivent pas une entité"}, {}
+        else:
+            cont_check, cont = controles.continuite_collection(recs, blocks, voisins, prec and prec[0]["id"])
         fv = {t: {"id": x[0]["id"], "millesime": x[0].get("millesime"), "fiches": x[3]}
               for t, x in (("edition-precedente", prec), ("edition-suivante", suiv)) if x}
-        rap_check, rap = rapprochement_editions(
-            e, recs, blocks, fv, getattr(collection.get(e.get("parseur")), "CHAMPS_STABLES", None), reconnus)
+        rap_check, rap = rapprochement_editions(e, recs, blocks, fv, champs, reconnus)
 
         with open(os.path.join(out, "document.json")) as f:
             meta = json.load(f)

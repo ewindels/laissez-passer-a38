@@ -208,7 +208,7 @@ Le sommaire n'est pas un tableau : c'est une liste de renvois vers des parties d
 ```
 
 - `page` : le numéro imprimé dans le sommaire. `page_pdf` : la page correspondante du PDF. Le décalage entre les deux est lu dans les numéros des en-têtes et pieds de page, et noté dans `document.json` (`extraction.decalage_pages`).
-- `cible` : le titre visé, retrouvé par son libellé sur cette page. Sinon, `page-<n>`.
+- `cible` : le titre visé, retrouvé par son libellé sur cette page ; sinon, le titre de même libellé ailleurs dans le document, s'il est unique (un sommaire qui renvoie à une autre pagination) ; sinon, `page-<n>`.
 - `niveau` : la profondeur de l'entrée, lue d'après son retrait.
 
 ### Paragraphe coupé par un changement de page : `suite`
@@ -385,6 +385,40 @@ Un champ absent d'une édition (la finalité avant 2021, par exemple) est simple
 
 **Références juridiques.** `brut` et `article` gardent le texte imprimé, même d'une forme inhabituelle (« 31-I-1°o », « et; 223 O 1 b bis »). Seul `entite` est normalisé, pour rapprocher les éditions et les fiches : espaces et tirets deviennent un tiret, un point-virgule une virgule (qui sépare deux articles), et un tiret sépare « 1° » de la lettre qui suit (`cgi:31-I-1°-o`). On ne corrige donc jamais une citation pour la rendre comparable : c'est le rôle d'`entite`.
 
+### L'évaluation préalable d'un article (`evaluation-prealable`)
+
+Deuxième type : un article du projet de loi de finances et son évaluation préalable (annexe « Évaluations préalables des articles du projet de loi », PLF 2010 et suivants, parseur `evaluations-prealables@2010`). Le document est lu par le parseur générique, comme un document sans fiches ; ses enregistrements sont tirés ensuite de ses blocs, après les corrections (`lpa38/collection/evaluations_prealables.py`). Un titre ou une section mal lu se corrige donc dans les blocs (règle du parseur ou `corrections/`), jamais dans l'enregistrement.
+
+```json
+{
+  "type": "evaluation-prealable",
+  "numero": "4",
+  "article": "Article 4",
+  "intitule": "Aménagement de l'assiette de taux réduit de TVA applicable aux services de presse en ligne",
+  "dispositif": ["p026-b03", "p026-b04", "p026-b05", "p026-b06"],
+  "sections": [
+    { "numero": "1", "titre": "Diagnostic des difficultés à résoudre et objectifs de la réforme envisagée", "blocs": ["p026-b08"] },
+    { "numero": "1.1", "titre": "Situation actuelle", "blocs": ["p026-b09", "p026-b10", "p026-b11", "p026-b12"] },
+    …
+    { "numero": "4.2.1", "titre": "Incidences budgétaires (coûts/économies nets de la mesure proposée)", "blocs": ["p029-b11", "p029-b12", "p029-t1"] },
+    …
+    { "numero": "6.3", "titre": "Modalités de suivi de la disposition (durée d’application, évaluation)", "blocs": ["p030-b04", "p030-b05"] }
+  ],
+  "incidences_budgetaires": ["p029-t1"],
+  "sources": { "titre": "plf-2018-ep#p026-b02", "dispositif": "plf-2018-ep#p026-b03", "incidences_budgetaires": "plf-2018-ep#p029-b11" },
+  "page": 26
+}
+```
+
+- **`numero`** : le numéro de l'article, normalisé (« Article 1er » donne `1`), unique dans le document : corrections et signalements visent l'enregistrement par lui. **`article`** garde le texte imprimé (« Article 4 », « ARTICLE 4 » depuis le PLF 2023). Un numéro d'article ne suit pas une entité d'une édition à l'autre : l'article 4 du PLF 2018 n'a rien à voir avec celui du PLF 2019.
+- **Le titre** : « Article n : intitulé », au niveau de titre le plus fréquent pour cette forme dans le document. Quand le titre n'imprime que « Article 30 : », l'intitulé est dans les titres de même niveau qui suivent (PLF 2010) : `sources.titre_suite` désigne le dernier.
+- **`dispositif`** : les blocs du texte de l'article, entre son titre et le titre « Évaluation préalable de l'article ».
+- **`sections`** : les sections du plan fixé par l'article 51 de la LOLF, dans l'ordre : `1` à `1.4`, `2` à `2.3`, `3` à `3.4`, `4`, `4.1` et ses `4.1.x`, `4.2`, `4.2.1`, `4.2.2`, `4.3`, `5` à `5.2`, `6` à `6.3` (les éditions anciennes en ont moins). Une section est un titre numéroté à un ou deux rangs, ou à trois sous `4.1` et `4.2`, dont le numéro suit celui de la section précédente : un « 1. » ou un « 1.1.1 » à l'intérieur d'une section reste un de ses blocs. `titre` est le titre imprimé, sans son numéro. `blocs` : du titre de la section (compris) jusqu'à la section suivante, sans en-têtes ni pieds de page. Un article sans plan (évaluation renvoyée à une autre annexe, article 1er obligatoire) a une seule section, de `numero` `null`, qui commence au titre « Évaluation préalable de l'article ».
+- **`incidences_budgetaires`** : les tableaux de la section 4.2.1, désignés et non interprétés : on n'en tire aucun montant.
+- **`sources`** : `titre`, `dispositif` (son premier bloc), `incidences_budgetaires` (le titre de la section 4.2.1). `page` est la page du titre.
+
+Le contrôle propre à ce type, `coherence-sommaire` (section 10), compare les articles lus à ceux du sommaire du document.
+
 ## 9. Séries : agréger d'un document à l'autre
 
 Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir des enregistrements (`corpus/`) et d'un référentiel écrit à la main. Comme `corpus/`, elle est versionnée : `git diff series/` montre ce qu'un changement du parseur ou du référentiel lui a fait.
@@ -557,12 +591,13 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `couverture-finale` | Sur tout le document, après les recollements de paragraphes et de tableaux : aucun caractère du PDF n'a disparu, aucun n'a été ajouté. C'est lui qui attrape ce qu'un recollement perdrait. |
 | `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable). Le détail compte les coquilles corrigées d'office. |
 | `pagination` | Chaque page du PDF a au moins un bloc, ou est blanche dans le PDF. Une page dont le contenu n'est pas extractible (un tableau en image, sans couche texte) se reconnaît par un écart reconnu (section 11) ; le détail cite ces pages, dont le contenu manque à la sortie. |
-| `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
+| `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches ; pour les évaluations préalables, un article lu deux fois). |
 | `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont », les lignes en pourcentage (« en % ») et une rangée d'en-tête restée dans les lignes (sans intitulé, des millésimes, aucun montant) ne comptent pas ; la somme part du dernier groupe ou du dernier total. Un total à formule (« Total pour l'État : CP [4] = [1]+[3] ») peut aussi se lire comme la somme des rangées qu'il nomme. Trois autres lectures sont admises : le total précédent plus les lignes qui suivent (tableau d'évolution : « Total », mesures, « Total ») ; la somme sans les lignes d'un sous-total implicite (une rangée égale à la somme des rangées qui la suivent : nomenclature « 200 / 11 / 01 », rubrique en gras puis ses lignes) ; le double ou le triple du total (nomenclature à deux ou trois niveaux complets). Un total qualifié par une autre cellule de texte se lit aussi comme la somme des rangées qui la partagent : intitulé « Total » hors de la première colonne (le groupe ouvert par la première colonne : « 2014 », « 12 % », « 18 % », « Total »), ou « Total période » | « IR » (les rangées « IR »). Une colonne avec « nc » ou « nd » n'est pas vérifiable, ni une colonne de moyennes (« Gain moyen ») ; « Aucun » compte pour zéro. Un total faux dans la source, vérifié sur le PDF, se reconnaît par un écart reconnu (section 11). Les écarts sont dans `controles.json` (`totaux`). |
 | `intertitres-numerotes` | Un intertitre numéroté (« 3.1 Rattachement au domaine de la loi de finances », « 4.1.2. Coûts… ») est un `titre`, pas un `paragraphe`. Parmi les blocs qui commencent par un numéro à deux niveaux au moins suivi d'une majuscule (ni un montant « 1.500 », ni une date, ni une liste « 1. »), un paragraphe est un intertitre manqué s'il en a l'air (120 caractères au plus, sans ponctuation finale), ou si son plus proche frère (« n.n-1 » avant lui, « n.n+1 » après) est un titre et qu'il ne finit pas par « ; » ou « : » (un alinéa de loi numéroté) : ce second cas attrape l'intertitre collé à sa première phrase. Le détail cite les blocs. |
 | `en-tete-tableaux` | L'en-tête d'un tableau n'est pas une rangée de données (tableau sans en-tête imprimé, suite d'un tableau de la page précédente). Un en-tête d'une seule rangée est une rangée de données quand chacune de ses cellules, hors de la première colonne et hors unité (« En milliers d'euros »), a la forme la plus fréquente de sa colonne (millésime, nombre ou texte) et le même premier mot qu'une cellule de cette colonne, sur une rangée dont l'intitulé est autre (« Mayotte \| NON » au-dessus de « Saint-Barthélemy \| NON »). Un en-tête redit en suite de tableau (même intitulé, ou sur une rangée de chiffres) n'est pas levé. Le détail cite les tableaux. |
+| `coherence-sommaire` | (Évaluations préalables.) Chaque article du sommaire du document a un enregistrement, et chaque enregistrement est au sommaire, numéro par numéro. Un écart vient d'un titre d'article mal lu, d'une entrée de sommaire mal lue, ou de la source (un sommaire qui omet un article, ou le numérote autrement que le corps) : celle-ci se reconnaît par un écart reconnu (`controle`, `numero` ; section 11). Les écarts sont dans `controles.json` (`sommaire`). |
 | `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît par un écart reconnu (section 11). Les écarts sont dans `controles.json` (`chiffrages`). |
-| `continuite-collection` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `continuite`). Avertissement si un code de tableau n'est un numéro de la collection qu'avec un zéro de tête (« 40101 » pour « 040101 »), si un numéro de fiche n'a pas la longueur habituelle, ou si l'édition lit moins de 80 % des fiches de ses voisines (le parseur ne reconnaît pas ses fiches : jamais admis). |
+| `continuite-collection` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `continuite`). Avertissement si un code de tableau n'est un numéro de la collection qu'avec un zéro de tête (« 40101 » pour « 040101 »), si un numéro de fiche n'a pas la longueur habituelle, ou si l'édition lit moins de 80 % des fiches de ses voisines (le parseur ne reconnaît pas ses fiches : jamais admis). Non lancé pour une collection sans champ suivi d'une édition à l'autre (pas de `CHAMPS_STABLES` : les évaluations préalables, dont les numéros d'article sont propres à chaque édition), comme `rapprochement-editions`. |
 | `rapprochement-editions` | Pour une collection annuelle, l'édition comparée à la précédente et à la suivante. Deux défauts : une **fiche absente** (la mesure est dans les deux voisines, le document cite son numéro, mais aucune fiche n'est lue ; une mesure citée dans la section « Déclassements » du document est sortie de la liste cette année-là : elle est comptée à part, pour information) et un **champ isolé** (un champ stable, donné par la collection dans `CHAMPS_STABLES`, diffère ici alors que les deux voisines s'accordent). Les intitulés se comparent sans leur typographie (casse, accent d'une majuscule, apostrophes, « oe », ponctuation, espaces), mais avec leur orthographe : une lettre ou un accent qui diffère est un écart. Un écart mal lu se règle dans le parseur, jamais en recopiant la valeur des voisines. Une faute de la source dans un texte, quand les voisines impriment la bonne forme, se corrige (section 11) : l'écart disparaît. Le fond (une année, un programme) et un vrai changement d'une seule édition ne se corrigent pas : ils se reconnaissent par un écart reconnu (`numero`, `champ`, `"fiche"` pour une fiche absente). Une édition au bout de la collection n'est pas contrôlée. Les écarts sont dans `controles.json` (`rapprochements`). |
 
 **Admettre un avertissement rare.** Un document n'attend pas d'être parfait pour entrer : un défaut rare se note, et se règle plus tard avec ceux des autres éditions (revue de collection, skill `revue-collection`). Un contrôle en avertissement est admis s'il reste strictement sous son seuil (`lpa38/admission.py`, `SEUILS`) :
@@ -578,6 +613,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `intertitres-numerotes` | intertitres numérotés lus comme paragraphes / blocs `titre` et `paragraphe` numérotés « n.n » | 1 % |
 | `en-tete-tableaux` | tableaux dont l'en-tête est une rangée de données / tableaux | 1 % |
 | `coherence-chiffrages` | écarts non reconnus / fiches | 1 % |
+| `coherence-sommaire` | articles du sommaire sans enregistrement, et enregistrements hors du sommaire, non reconnus / articles | 1 % |
 | `rapprochement-editions` | fiches absentes citées et champs isolés non reconnus / fiches présentes dans les trois éditions | 1 % |
 
 **Un défaut isolé.** Pour `intertitres-numerotes` et `en-tete-tableaux`, un seul défaut est toujours admis, quelle que soit la base : un document qui n'a que 26 intertitres numérotés ou 30 tableaux passerait sinon `brut` pour un seul intertitre ou un seul en-tête mal lu, sans gêner sa lecture. Les autres contrôles touchent le texte ou les chiffres : ils n'ont pas cette marge.

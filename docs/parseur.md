@@ -22,13 +22,13 @@
 `build.py` › `build()` fait, dans l'ordre :
 
 1. `source.page_lines` sur chaque page : les lignes, leurs spans et leur style.
-2. `parseur.is_card_page` : les pages de fiches (parseur de collection : `vm_t2` pour les fiches depuis le PLF 2020, `vm_t2_liste` pour les listes des PLF 2006 à 2019).
+2. `parseur.is_card_page` : les pages de fiches (parseur de collection : `vm_t2` pour les fiches depuis le PLF 2020, `vm_t2_liste` pour les listes des PLF 2006 à 2019 ; aucune pour `evaluations_prealables`, qui tire ses enregistrements des blocs à l'étape 7).
 3. `source.page_tables` sur les autres pages : les tableaux de PyMuPDF. **C'est l'étape lente** (≈ 0,5 s par page). Elle est gardée en cache sur disque (`dist/cache/tables/`), et `source.prefetch_tables` calcule d'abord en parallèle, un processus par cœur, les pages qui n'y sont pas. Le modèle ONNX que `find_tables` fait tourner est limité à un fil (`_UnFil`) : sinon chaque page prend tous les cœurs sans aller plus vite.
 4. `titres.heading_styles` : la taille du corps et les tailles de titres, mesurées sur tout le document.
 5. Page par page : `parseur.parse_page` (fiches) ou `page.generic_page` (le reste). Puis `merge_tables_across_pages` et `merge_across_pages` recollent ce qu'un changement de page a coupé.
 6. `liens.resolve_links` : le sommaire vers les titres, les appels vers les notes.
 7. Les contrôles de couverture, les coquilles de la source (`coquilles.appliquer`, avec le texte brut de chaque page), les corrections à la main (`corrections.apply`), les contrôles déterministes (`controles.py`), puis le statut (`admission.statut`).
-   Juste après les corrections, `controles.table_values` calcule les `valeurs` de chaque tableau.
+   Juste après les corrections, `controles.table_values` calcule les `valeurs` de chaque tableau, puis un parseur de collection sans pages de fiches tire ses enregistrements des blocs (`enregistrements` : évaluations préalables).
 8. L'écriture de `corpus/…` : `blocs.jsonl`, `tableaux.jsonl` (`sortie.py`), `enregistrements.jsonl`, `texte.md` (`markdown.py`), `controles.json`, `document.json`.
 
 `build()` ne lit que le PDF et la surcouche, jamais les autres documents. Après les constructions, `lpa38 build` lance la passe de collection (`rapprochements.passe`) sur chaque collection touchée : `continuite-collection`, `rapprochement-editions`, les `liens` et le statut final, réécrits dans `document.json`, `controles.json` et `texte.md` de chaque édition.
@@ -39,6 +39,8 @@
 | --- | --- | --- |
 | Tout le texte gras passe pour un titre ; aucun titre reconnu ; une rangée de tableau hors grille en gras (« Évolution spontanée 12 000 », des pourcentages de graphique) lue comme titre | `heading_styles` (taille du corps), `HeadingStyles`, `amount_row` (`parseur/blocs.py`) | `parseur/titres.py` |
 | Un titre rendu comme paragraphe, ou l'inverse | `block_items`, `HeadingStyles.is_heading_line` | `parseur/blocs.py`, `parseur/titres.py` |
+| Titre long (« Article 14 : » et un intitulé de trois lignes ou plus) resté en paragraphe : de 4 à 6 lignes (`MAX_LONG_HEADING_LINES`) et jusqu'à 450 caractères (`MAX_LONG_HEADING_CHARS`) si toutes ses lignes sont au-dessus du corps, la première en gras, sans phrase terminée à l'intérieur (pas une légende de graphique, ni un paragraphe en gras collé à l'intertitre suivant) (règle `titre-long`) | `block_items`, `SENTENCE_END` | `parseur/blocs.py`, `parseur/titres.py` |
+| Titre encadré (« Article 2 : … » dans un cadre, PLF 2016, 2018, 2019) lu comme un tableau d'une cellule : un cadre d'une seule cellule, sans en-tête, dont toutes les lignes ont le style d'un titre, redevient du texte (règle `titre-encadre`) | `framed_heading` (dans `generic_page`) | `parseur/page.py` |
 | Intertitre au corps du texte, sans gras : souligné (« 1.1 Situation actuelle », lignes marquées `underlined` par `_mark_underlined`, le numéro de tête pouvant rester hors du soulignement) ou numéroté, sur deux rangs ou plus en italique (« 1.1. Assiette »), sur trois rangs ou plus en romain sans ponctuation finale (« 4.1.2 … », « 4.1.1.1.Modernisation ») ; à la taille du corps ou d'un second corps plus petit (`heading_styles`, `others` : une partie du document en 8 pt, le reste en 9 pt, dont les lignes en gras sont aussi des titres) ; lignes comptées à l'œil (`rows`) ; intertitre souligné ou en italique collé à sa première phrase dans un bloc, détaché (`minor_prefix`) ; un titre coupé par la page ou par PyMuPDF recollé à sa suite (`continues`) | `HeadingStyles.minor_level`, `HeadingStyles.minor_prefix`, `rows`, `_mark_underlined`, `continues` | `parseur/titres.py`, `parseur/source.py`, `parseur/blocs.py` |
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `parseur/texte.py` |
 | Année écrite à la verticale au bout d'une ligne (couverture « … POUR 2021 ») | `_attach_vertical_year` | `parseur/source.py` |
@@ -49,8 +51,11 @@
 | Un titre long coupé en deux titres (fin renvoyée à la ligne avec un retrait) | `merge_within_page`, `continues_heading` | `parseur/blocs.py` |
 | Un paragraphe coupé par un changement de page | `merge_across_pages`, `continues` | `parseur/blocs.py`, `parseur/recollement.py` |
 | Sommaire non reconnu, ou entrées sans cible | `is_toc_page`, `toc_items`, `resolve_links` | `parseur/liens.py`, `parseur/sommaire.py` |
+| Entrée de sommaire sans titre à sa page (sommaire d'une autre pagination, numéros décalés) : le titre de même libellé, s'il est unique dans le document (règle `sommaire-cible-ailleurs`) | `resolve_links` | `parseur/liens.py` |
+| Dernière page d'un sommaire, avec moins de six entrées (ou des numéros au-delà du nombre de pages) restée en paragraphes : reconnue après une page de sommaire, si ses numéros continuent les siens (règle `fin-de-sommaire` ; `build` passe le dernier numéro de la page précédente) | `is_toc_page` (`suite_de`), `generic_page` (`suite_sommaire`) | `parseur/sommaire.py`, `parseur/page.py` |
+| Deux entrées de sommaire fusionnées : numéro imprimé seul sous la fin d'un libellé qui va jusqu'au bord droit (`numero-de-page-sous-le-libelle`), ou collé au libellé dans la même ligne, sans points de conduite ou après un ou deux points (« … développement.188 », `numero-de-page-colle-au-libelle` : la ligne finit au bord droit de la colonne des numéros) | `page_number_rows`, `TRAILING_NUMBER` | `parseur/sommaire.py` |
 | Tableau dont la dernière colonne imprime des « 0 » lu comme sommaire (entrées « … — p. 0 », liens vers `#page-0`) : aucune page n'est numérotée 0 (règle `zero-pas-un-numero-de-page`) | `page_number_rows`, `is_toc_page` | `parseur/sommaire.py` |
-| Entrée de sommaire « Libellé.....6 » en une seule ligne ; niveau des entrées (retrait, puis corps) | `page_number_rows`, `LEADER_ENTRY` (et `_chars` de `build.py`, qui ignore les points de conduite) | `parseur/sommaire.py` |
+| Entrée de sommaire « Libellé.....6 » (trois points au moins) en une seule ligne ; niveau des entrées (retrait, puis corps) | `page_number_rows`, `LEADER_ENTRY` (et `_chars` de `build.py`, qui ignore les points de conduite) | `parseur/sommaire.py` |
 | Appel de note non relié, appel « [1] » à la taille du corps, deux séries de notes sur une page | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
 | Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `read_tables`, `generic_page` | `parseur/source.py`, `parseur/grilles.py`, `parseur/page.py` |
 | Colonne vide alors que le PDF y imprime du texte (PyMuPDF borne les rangées par la colonne de gauche, sans cellule à droite) | `fill_missing_cells` | `parseur/grilles.py` |
@@ -92,6 +97,7 @@
 | Libellé de mesure non reconnu, libellé sur deux lignes (« Missions et programmes / à titre subsidiaire : »), valeur mal interprétée | `LABELS`, `TWO_LINES`, `_fill` | `collection/vm_t2_liste/__init__.py` |
 | Mesure dont la fiche n'imprime aucune référence (PLF 2016, modalités de calcul) : articles lus dans les tables de correspondance « Articles du Code… » du document, une référence par liste (lignes tournées fusionnées) ; appelée dans `build.py` | `references_tables` | `collection/vm_t2_liste/__init__.py` |
 | Mesure sans méthode ni fiabilité imprimées : note de l'enregistrement, pas un avertissement | `_note_missing`, `_missing_warning` | `collection/vm_t2_liste/__init__.py` |
+| Évaluations préalables (parseur `evaluations-prealables@2010`) : article non reconnu ou intitulé incomplet (titre « Article n : » seul, intitulé dans les titres suivants), dispositif, sections du plan (numéro du plan, ordre croissant), tableaux de la section 4.2.1 | `enregistrements`, `_niveau_article`, `_article`, `_du_plan`, `SECTION` | `collection/evaluations_prealables.py` |
 | Page qui n'imprime que son en-tête courant comptée « sans bloc » | `build` (`seulement_entete`) | `build.py` |
 | `valeurs` d'un tableau (nombre ou `null` par cellule) | `table_values` | `controles.py` |
 | Rendu Markdown (alignement, légende, liens de note) | `render_markdown`, `_table`, `table_caption` | `markdown.py` |
@@ -107,6 +113,8 @@
 | `totaux-tableaux` : total à formule (« CP [4] = [1]+[3] »), lu comme la somme des rangées qui portent ces repères ; rangée d'en-tête de millésimes restée dans les lignes, hors de la somme | `_formula_rows`, `_is_header` dans `controles.py` |
 | `totaux-tableaux` : total qualifié par une autre cellule de texte (groupe de la première colonne, catégorie « IR »), lu comme la somme des rangées qui la partagent ; colonnes de moyennes non vérifiées | `_key_rows`, `MOYENNE` dans `controles.py` |
 | `totaux-tableaux` : total de section imprimé sur plusieurs pages (« Total Divers »), lu comme la somme des intitulés en capitales des tableaux précédents jusqu'au dernier total | `_section_rows`, `_is_heading` dans `controles.py` |
+| Contrôle `coherence-sommaire` (évaluations préalables) : articles lus contre articles du sommaire | `coherence_sommaire` dans `collection/evaluations_prealables.py` |
+| `continuite-collection` et `rapprochement-editions` non lancés pour une collection sans `CHAMPS_STABLES` (numéros propres à chaque édition) | `passe` dans `rapprochements.py` |
 | Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; passe de collection, après les constructions : `passe` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py` ; champs comparés : `CHAMPS_STABLES` du parseur de collection (`collection/vm_t2/coherence.py`) |
 | Coquilles de forme (zéro de tête, œ et ε mal encodés), corrigées d'office au build si le PDF imprime le passage | `coquilles.py` (`appliquer`), `build.py` |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |

@@ -4,7 +4,7 @@ Une collection est un module, inscrit dans `PARSEURS` sous le nom que le catalog
 Il fournit :
 - `is_card_page(lines)` : vrai si la page est une page de fiches, que le parseur lit lui-même ;
 - `parse_page(page, lines, styles, heading_stack, warnings)` : les blocs et les enregistrements
-  d'une page de fiches. `heading_stack` est la pile des titres en cours (`parseur.titres.push_heading`).
+  d'une page de fiches (inutile si `is_card_page` est toujours faux). `heading_stack` est la pile des titres en cours (`parseur.titres.push_heading`).
 Et, si le parseur en a besoin :
 - `controles(entry, records, blocks, root)` : ses contrôles, en liste de (contrôle, clé, détails) ;
   les détails vont dans `controles.json` sous la clé ;
@@ -18,6 +18,8 @@ Et, si le parseur en a besoin :
 - `references_tables(records, blocks, doc_id)` : complète, après la lecture de toutes les pages,
   les enregistrements à partir des tableaux du document (références lues dans une table de
   correspondance, quand la fiche n'en imprime pas) ;
+- `enregistrements(blocks, doc_id, warnings)` : les enregistrements tirés des blocs du parseur
+  générique, après les corrections (un document sans page de fiches : évaluations préalables) ;
 - `rederiver(fiche)` : recalcule ce qu'un enregistrement tire d'un champ de fiche, après qu'une
   correction (à la main, ou une coquille corrigée d'office) a changé ce champ et son texte dans la
   fiche (`corrections._report_champs`) : l'`entite` d'une référence, par exemple.
@@ -29,9 +31,10 @@ Le parseur générique ne connaît aucune collection. Ce qui ne vaut que pour un
 (libellés, mise en page d'une fiche, contrôle entre fiches et tableaux) vit ici.
 """
 
-from . import vm_t2, vm_t2_liste
+from . import evaluations_prealables, vm_t2, vm_t2_liste
 
-PARSEURS = {"voies-et-moyens-t2@2021": vm_t2, "voies-et-moyens-t2@2009": vm_t2_liste}
+PARSEURS = {"voies-et-moyens-t2@2021": vm_t2, "voies-et-moyens-t2@2009": vm_t2_liste,
+            "evaluations-prealables@2010": evaluations_prealables}
 
 
 def get(name):

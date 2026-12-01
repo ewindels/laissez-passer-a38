@@ -174,7 +174,6 @@ def build(entry, root):
     pages_with_body |= {s["page"] for b in blocks for s in b.get("suite", [])}
     blank_pages = [c["page"] for c in coverage if c["caracteres"] == 0 or c.get("seulement_entete")]
     empty_pages = [p for p in range(1, doc.page_count + 1) if p not in pages_with_body and p not in blank_pages]
-    card_warn = [w for w in warnings]
     sigs = signalements.load(entry["id"], root)
     reconnus = [s for s in sigs if s.get("controle")]
     checks = [
@@ -184,8 +183,7 @@ def build(entry, root):
         {"nom": "couverture-finale", "resultat": "ok" if final_missing == 0 and final_extra == 0 else "avertissement",
          "detail": f"après recollements : {final_missing} caractère(s) manquant(s), {final_extra} en trop"},
         controles.pagination(empty_pages, blank_pages, reconnus),
-        {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
-         "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"},
+        None,  # ordre-lecture : après les enregistrements tirés des blocs (plus bas)
     ]
 
     regles_res = regles.releve()  # avant les corrections : ce que le parseur a fait seul
@@ -199,6 +197,12 @@ def build(entry, root):
     for b in blocks:
         if b["type"] == "tableau":
             b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
+    if hasattr(parser, "enregistrements"):
+        # Enregistrements tirés des blocs, après les corrections : ils renvoient aux blocs publiés.
+        records.extend(parser.enregistrements(blocks, entry["id"], warnings))
+    card_warn = list(warnings)
+    checks[checks.index(None)] = {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
+                                  "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"}
     stale = [r for r in corr_res if r["etat"] != "appliquee"]
     checks.append({"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
                    "detail": f"{len(corr_res) - len(stale)} "
@@ -228,6 +232,7 @@ def build(entry, root):
         "en-tete-tableaux": entetes_mesure,
         "coherence-chiffrages": (len([e for e in details_parseur.get("chiffrages", []) if not e.get("reconnu")]),
                                  len(records)),
+        "coherence-sommaire": tuple(details_parseur.get("sommaire", {}).get("mesure", (0, 0))),
     }
     statut, acc_check = admission.statut(checks, mesures)
     if acc_check:
