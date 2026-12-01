@@ -199,19 +199,13 @@ CACHE_DIR = os.environ.get("LPA38_CACHE") or os.path.join(
 _DISK = {}
 
 
-class CachedHeader:
-    def __init__(self, external, names):
-        self.external, self.names = external, names
-
-
 class CachedTable:
-    """Ce que le parseur lit d'un tableau PyMuPDF : cadre, cellules, texte, en-tête externe."""
+    """Ce que le parseur lit d'un tableau PyMuPDF : cadre, cellules, texte."""
 
     def __init__(self, d):
         self.bbox = tuple(d["bbox"])
         self.cells = [tuple(c) if c else None for c in d["cells"]]
         self.row_count, self.col_count = d["row_count"], d["col_count"]
-        self.header = CachedHeader(d["header_external"], d["header_names"])
         self._rows = d["rows"]
 
     def extract(self):
@@ -221,7 +215,6 @@ class CachedTable:
     def dump(t):
         return {"bbox": list(t.bbox), "cells": [list(c) if c else None for c in t.cells],
                 "row_count": t.row_count, "col_count": t.col_count,
-                "header_external": bool(t.header.external), "header_names": list(t.header.names),
                 "rows": t.extract()}
 
 

@@ -53,9 +53,7 @@
 | Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `read_tables`, `generic_page` | `parseur/source.py`, `parseur/grilles.py`, `parseur/page.py` |
 | Colonne vide alors que le PDF y imprime du texte (PyMuPDF borne les rangées par la colonne de gauche, sans cellule à droite) | `fill_missing_cells` | `parseur/grilles.py` |
 | Montant lu dans la cellule du libellé, ou au milieu d'un libellé sur deux lignes (« à la -1 272 000 suite ») : colonne des montants sans filet vertical, que PyMuPDF n'a pas séparée ; les lignes qui ne sont qu'un montant, alignées sur le bord droit à droite d'un libellé, passent dans une colonne ajoutée (règle `colonne-des-montants-separee`) | `split_amount_column` (dans `table_item`) | `parseur/grilles.py` |
-| Texte d'un tableau en double : un tableau PyMuPDF contenu dans un autre, ou un en-tête « externe » qui est la dernière rangée du tableau précédent | `read_tables`, `external_header_in_other` | `parseur/grilles.py` |
-| En-tête « externe » qui répète la première rangée (lignes au-dessus du cadre, déjà en paragraphe, suivies du début de la première mesure et de ses montants) : non gardé (règle `entete-externe-repete-premiere-rangee`) | `external_header_repeats_first_row` | `parseur/grilles.py` |
-| En-tête « externe » fait de restes (rangées d'un autre tableau, intertitre plus grand que le texte) : liste sans filets découpée en petits tableaux | `external_header_is_leftover` | `parseur/grilles.py` |
+| Texte d'un tableau en double : un tableau PyMuPDF contenu dans un autre ; l'en-tête « externe » de PyMuPDF (lignes au-dessus du cadre : titre, légende, intertitre, rangée d'un autre tableau) n'est jamais gardé, ces lignes sont déjà dans le texte courant | `read_tables`, `table_item` | `parseur/grilles.py` |
 | Ligne de la marge d'en-tête lue aussi dans un tableau (en-tête de colonnes haut sur la page) : laissée au tableau | `generic_page` | `parseur/page.py` |
 | Titres soulignés (filets plus étroits que le texte) pris pour un tableau à filets horizontaux | `ruled_tables` | `parseur/grilles.py` |
 | Rangées d'une grille refaite sur ses filets (bandes, colonnes) | `band_rows`, `band_lines`, `_band_row` | `parseur/grilles.py` |
@@ -64,14 +62,12 @@
 | En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `parseur/tableaux.py` |
 | Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `parseur/tableaux.py` |
 | Note « * … » imprimée sous le tableau, hors de sa grille, restée en paragraphe | `attach_table_notes`, `STAR_NOTE` (appelé dans `build.py`) | `parseur/recollement.py` |
-| Fin d'un titre (« scales par impôt »), ou titre imprimé plus grand que le tableau, pris pour l'en-tête « externe » d'un tableau | `external_header_is_title`, `table_item` | `parseur/grilles.py` |
 | Rangée de groupe pleine largeur rangée dans une colonne du milieu, ou restée dans l'en-tête | `spanning_group_rows` | `parseur/grilles.py` |
 | Plusieurs rangées imprimées dans une seule rangée de la grille, sans filet entre elles (« Impôt sur le revenu / dont crédit d'impôt / dont réduction d'impôt », montants empilés ; « Fiabilité / Très bonne / Bonne… ») : une rangée par hauteur de ligne (règle `rangees-empilees-separees`) | `stacked_rows`, `split_stacked`, `band_rows` | `parseur/grilles.py` |
 | Plusieurs rangées dans une seule rangée de la grille, avec des intertitres sans montant (« A. Contrôle sur place », « b. Résultats : ») ou des libellés sur plusieurs lignes centrés sur leur montant (résultats du contrôle fiscal, missions et programmes, taxes et bénéficiaires) : une rangée par hauteur de montant, les lignes du libellé groupées par leur interligne ou par leur écart au montant ; l'en-tête pris dans la même cellule devient la première rangée (règle `rangees-par-montants`) ; libellé sur deux lignes dont le pourcentage est sur la première et les montants entre les deux : une seule rangée (règle `montants-decales-meme-rangee`). `grid_rows` décide de refaire la grille sans elle | `labelled_rows` (appelée par `band_rows` et `split_stacked`) | `parseur/grilles.py` |
 | Rangée sans montant qui ressemble à une note (« 1 Droits simples rappelés : », « 1409 Taxe sur les salaires ») : une note seulement si aucune rangée à montants ne la suit | `set_groups` | `parseur/tableaux.py` |
 | Libellé d'en-tête imprimé dans le cadre mais dans aucune cellule PyMuPDF (« Mission ») : perdu, et le tableau ne se recolle plus à sa suite (règle `entete-hors-cellule-remis`) | `fill_header_cells` | `parseur/grilles.py` |
 | Séparation de colonnes placée par PyMuPDF à 2-3 points du filet vertical : la colonne passe pour n'avoir aucun filet, ses montants se collent au libellé (« Santé 1 696 ») (règle `separation-recalee-sur-filet`) | `snap_separators` (dans `grid_rows`) | `parseur/grilles.py` |
-| En-tête « externe » qui n'est que la légende au-dessus du cadre (« Création de taxe affectée », « (Montants en millions €) »), déjà en paragraphe : non gardé (règle `entete-externe-deja-en-paragraphe`) | `external_header_is_caption` | `parseur/grilles.py` |
 | Unité « (en millions d'euros) » perdue ; unité « (Montants en M€) », ou coupée sur plusieurs cellules de la première rangée (`unite-coupee-en-cellules`) | `UNIT`, `make_table`, `attach_units`, `set_unit` | `parseur/tableaux.py` |
 | Tableau sur plusieurs pages non recollé, ou recollé à tort | `merge_tables_across_pages`, `is_continuation_row` | `parseur/recollement.py`, `parseur/tableaux.py` |
 | Tableau non recollé parce que sa légende est réimprimée au-dessus, sur chaque page | `repeated_caption`, `merge_tables_across_pages` | `parseur/recollement.py` |
@@ -130,7 +126,7 @@ Une série se recalcule après toute reconstruction : `python -m lpa38 build`, p
 
 ## Avant de toucher au parseur
 
-- `page_tables` renvoie des `CachedTable` : `bbox`, `cells`, `extract()`, `header.external`, `header.names`, `row_count`, `col_count`. Si une règle a besoin d'un autre attribut de PyMuPDF, ajoute-le à `CachedTable.dump` et augmente `TABLES_CACHE_VERSION`.
+- `page_tables` renvoie des `CachedTable` : `bbox`, `cells`, `extract()`, `row_count`, `col_count`. Si une règle a besoin d'un autre attribut de PyMuPDF, ajoute-le à `CachedTable.dump` et augmente `TABLES_CACHE_VERSION`.
 - Pour voir ce que la règle voit, n'écris pas de script PyMuPDF : `lpa38 page <doc> <n> --spans` donne les lignes avec leur position, leur taille et leur police ; `--filets` donne les traits dessinés (horizontaux par y, verticaux par x) ; `--y 300-520` limite les deux à une bande de la page.
 - Pour essayer une règle sur toutes les pages des deux éditions, passe par `source.page_tables` (en cache), pas par `page.find_tables()` (≈ 30 s par document).
 - Après la modification : `python -m lpa38 build` (quelques secondes avec le cache), puis `python -m lpa38 diff-corpus`, lu en entier (la sortie commitée fait foi), puis `python -m lpa38 regles`.

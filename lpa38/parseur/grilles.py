@@ -13,22 +13,6 @@ from .tableaux import TABLE_NOTE, is_value, make_table
 from .texte import clean_cell, join_lines
 
 
-def external_header_is_title(t, body_lines):
-    """L'en-tête « externe » que PyMuPDF lit au-dessus du cadre est un morceau du titre qui précède
-    le tableau quand la ligne d'où il vient déborde le cadre à gauche ou à droite (« Dépenses
-    fi|scales par impôt », coupé au bord du tableau), ou quand elle est imprimée plus grande que
-    tout le texte du tableau (titre centré au-dessus d'un tableau sans filets verticaux)."""
-    bx0, by0, bx1, by1 = t.bbox
-    above = [l for l in body_lines if by0 - 30 <= l["bbox"][3] <= by0 + 2
-             and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
-    if not above:
-        return False
-    if all(l["bbox"][0] < bx0 - 3 or l["bbox"][2] > bx1 + 3 for l in above):
-        return True
-    inside = [l["size"] for l in body_lines if by0 + 2 <= mid_y(l) <= by1]
-    return bool(inside) and min(l["size"] for l in above) > max(inside) + 0.5
-
-
 def spanning_group_rows(t, rows, body_lines, segments):
     """Une rangée de regroupement pleine largeur (« Suppressions proposées en PLF 2021 ») que PyMuPDF
     a rangée dans la colonne de son centre : une seule cellule remplie, pas la première, et aucun
@@ -268,97 +252,19 @@ def split_stacked(t, rows, body_lines):
     return out
 
 
-def external_header_in_other(t, body_lines, others):
-    """L'en-tête « externe » est la dernière rangée du tableau qui précède : les lignes au-dessus
-    du cadre sont toutes dans un autre tableau de la page."""
-    bx0, by0, bx1, _ = t.bbox
-    above = [l for l in body_lines if by0 - 30 <= l["bbox"][3] <= by0 + 2
-             and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
-    return bool(above) and all(any(pymupdf.Point((l["bbox"][0] + l["bbox"][2]) / 2, mid_y(l)) in o for o in others)
-                               for l in above)
-
-
-def external_header_is_leftover(t, body_lines, others):
-    """L'en-tête « externe » n'est fait que de restes : chaque ligne au-dessus du cadre est dans un
-    autre tableau de la page, ou est un intertitre imprimé plus grand que le texte courant du
-    tableau (liste sans filets découpée par PyMuPDF en petits tableaux, entre deux intertitres).
-    Ces lignes sont déjà lues ailleurs : l'en-tête les mettrait en double."""
-    bx0, by0, bx1, by1 = t.bbox
-    above = [l for l in body_lines if by0 - 30 <= l["bbox"][3] <= by0 + 2
-             and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
-    inside = sorted(l["size"] for l in body_lines if by0 + 2 <= mid_y(l) <= by1)
-    if not above or not inside:
-        return False
-    body = inside[len(inside) // 2]
-    return all(l["size"] > body + 0.5 or
-               any(pymupdf.Point((l["bbox"][0] + l["bbox"][2]) / 2, mid_y(l)) in o for o in others)
-               for l in above)
-
-
-def external_header_repeats_first_row(t, rows):
-    """L'en-tête « externe » répète la première rangée : PyMuPDF y met les lignes au-dessus du
-    cadre (déjà lues en paragraphe) suivies du début de la première rangée, avec ses montants.
-    Chaque cellule non vide de l'en-tête est la cellule de la première rangée, ou en contient le
-    début (liste de mesures sans filets horizontaux, sous un intertitre ou une fin de paragraphe)."""
-    names = [clean_cell(n) for n in t.header.names]
-    if not rows or len(rows[0]) != len(names) or not any(len(n) >= 20 for n in names):
-        return False
-    for n, c in zip(names, rows[0]):
-        if not n:
-            continue
-        if not c or not (n == c or (len(c) >= 20 and c[:20] in n)):
-            return False
-    return True
-
-
-def external_header_is_caption(t, rows, body_lines):
-    """L'en-tête « externe » n'est que la légende imprimée au-dessus du cadre (« Création de taxe
-    affectée », « (Montants en millions €) »), déjà lue en paragraphe : chaque cellule non vide est
-    un morceau d'une ligne au-dessus du cadre (son milieu hors du cadre), ou répète la cellule de
-    la première rangée dans sa colonne. L'en-tête mettrait la légende en double."""
-    bx0, by0, bx1, _ = t.bbox
-    above = [clean_cell(l["text"]) for l in body_lines if by0 - 30 <= l["bbox"][3] and mid_y(l) < by0
-             and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
-    names = [clean_cell(n) for n in t.header.names]
-    if not above or not any(names):
-        return False
-    first = rows[0] if rows else []
-    seen = False
-    for j, n in enumerate(names):
-        if not n or (j < len(first) and n == first[j]):
-            continue
-        if not any(n in a for a in above):
-            return False
-        seen = True
-    return seen
-
-
-def table_item(t, grid=None, body_lines=(), segments=None, others=()):
+def table_item(t, grid=None, body_lines=(), segments=None):
     """Bloc tableau d'un tableau PyMuPDF, ou des rangées refaites sur ses filets (`grid_rows`).
-    `others` : les cadres des autres tableaux de la page."""
+
+    L'en-tête « externe » de PyMuPDF (les lignes au-dessus du cadre) n'est jamais gardé : ces lignes
+    sont hors du cadre, donc déjà lues dans le texte courant (titre, légende, intertitre, rangée
+    d'un autre tableau). Le garder les mettrait en double."""
     if grid:
         return {"type": "tableau", "bbox": [round(v, 1) for v in grid["rect"]], "tableau": make_table(grid["rows"])}
     raw = [[clean_cell(c) for c in r] for r in t.extract()]
     rows = split_amount_column(t, raw, body_lines)
-    widened = rows is not raw  # colonne des montants ajoutée : l'en-tête externe se juge sur les rangées lues
-    if not widened:
+    if rows is raw:
         rows = spanning_group_rows(t, split_stacked(t, fill_header_cells(t, fill_missing_cells(t, raw, body_lines), body_lines),
                                                     body_lines), body_lines, segments)
-    ref = raw if widened else rows
-    if t.header.external:
-        if external_header_is_title(t, body_lines):
-            compte("entete-externe-pris-pour-titre")
-        elif external_header_in_other(t, body_lines, others):
-            compte("entete-externe-dans-autre-tableau")
-        elif external_header_is_leftover(t, body_lines, others):
-            compte("entete-externe-restes")
-        elif external_header_repeats_first_row(t, ref):
-            compte("entete-externe-repete-premiere-rangee")
-        elif external_header_is_caption(t, ref, body_lines):
-            compte("entete-externe-deja-en-paragraphe")
-        else:
-            names = [clean_cell(n) for n in t.header.names]
-            rows = [names + [""] * (len(rows[0]) - len(names)) if rows else names] + rows
     return {"type": "tableau", "bbox": [round(v, 1) for v in t.bbox], "tableau": make_table(rows)}
 
 
@@ -818,8 +724,7 @@ def read_tables(page, body_lines):
             compte("grille-refaite-sur-filets")
         found.append((t, grid))
     rects = [g["rect"] if g else pymupdf.Rect(t.bbox) for t, g in found]
-    out = [(table_item(t, g, body_lines, segments, [r for r in rects if r is not rect]), rect)
-           for (t, g), rect in zip(found, rects)]
+    out = [(table_item(t, g, body_lines, segments), rect) for (t, g), rect in zip(found, rects)]
     ruled = ruled_tables(page, body_lines, [r for _, r in out])
     compte("tableau-a-filets-horizontaux", len(ruled))
     return out + [(b, pymupdf.Rect(b["bbox"])) for b in ruled]
