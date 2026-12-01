@@ -27,7 +27,7 @@
 4. `titres.heading_styles` : la taille du corps et les tailles de titres, mesurées sur tout le document.
 5. Page par page : `parseur.parse_page` (fiches) ou `page.generic_page` (le reste). Puis `merge_tables_across_pages` et `merge_across_pages` recollent ce qu'un changement de page a coupé.
 6. `liens.resolve_links` : le sommaire vers les titres, les appels vers les notes.
-7. Les contrôles de couverture, les coquilles de la source (`coquilles.appliquer`, avec le texte brut de chaque page), les corrections à la main (`corrections.apply`), les contrôles déterministes (`controles.py`), puis les attentes (`attentes.check`).
+7. Les contrôles de couverture, les coquilles de la source (`coquilles.appliquer`, avec le texte brut de chaque page), les corrections à la main (`corrections.apply`), les contrôles déterministes (`controles.py`), puis les attentes, faits du PDF (`attentes.check`).
    Juste après les corrections, `controles.table_values` calcule les `valeurs` de chaque tableau.
 8. L'écriture de `corpus/…` : `blocs.jsonl`, `tableaux.jsonl` (`sortie.py`), `enregistrements.jsonl`, `texte.md` (`markdown.py`), `controles.json`, `document.json`.
 
@@ -107,7 +107,7 @@
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
 | Correction d'un champ de fiche reportée sur l'enregistrement (`sources.champs`, `champs_suite`), puis `entite` recalculée | `corrections.py` (`_report_champs`), parseur de collection : `rederiver` (`collection/vm_t2/__init__.py`) |
-| Commandes `page`, `diff-corpus`, `regles`, `attentes-trier`, `attentes-ajouter` ; entrée du catalogue et attentes de départ pour `ingerer` | `outils.py` |
+| Commandes `page`, `diff-corpus`, `regles` ; entrée du catalogue et attentes minimales pour `ingerer` | `outils.py` |
 | Commandes `ingerer` et `admettre` | `__main__.py` (`cmd_ingerer`, `cmd_admettre`) |
 | Statut `admis` : seuils des contrôles, signalements `controle-admis` | `admission.py` |
 | Relecture : lots, constats, verdicts | `revue.py` |
@@ -134,4 +134,4 @@ Une série se recalcule après toute reconstruction : `python -m lpa38 build`, p
 - `page_tables` renvoie des `CachedTable` : `bbox`, `cells`, `extract()`, `header.external`, `header.names`, `row_count`, `col_count`. Si une règle a besoin d'un autre attribut de PyMuPDF, ajoute-le à `CachedTable.dump` et augmente `TABLES_CACHE_VERSION`.
 - Pour voir ce que la règle voit, n'écris pas de script PyMuPDF : `lpa38 page <doc> <n> --spans` donne les lignes avec leur position, leur taille et leur police ; `--filets` donne les traits dessinés (horizontaux par y, verticaux par x) ; `--y 300-520` limite les deux à une bande de la page.
 - Pour essayer une règle sur toutes les pages des deux éditions, passe par `source.page_tables` (en cache), pas par `page.find_tables()` (≈ 30 s par document).
-- Après la modification : `python -m lpa38 build` (quelques secondes avec le cache), puis `python -m lpa38 diff-corpus`, puis `python -m lpa38 regles`.
+- Après la modification : `python -m lpa38 build` (quelques secondes avec le cache), puis `python -m lpa38 diff-corpus`, lu en entier (la sortie commitée fait foi), puis `python -m lpa38 regles`.

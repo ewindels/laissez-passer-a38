@@ -2,96 +2,9 @@
   "document": "plf-2006-vm-t2",
   "attentes": [
     {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Présentation générale"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Liste des dépenses fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "compte": {
-        "type": "titre",
-        "texte": "Impôt sur le revenu"
-      },
-      "egal": 1,
-      "pourquoi": "Titre de l’impôt réimprimé en haut de chaque page de la liste : un seul titre, les autres en entete-page."
-    },
-    {
       "compte": "enregistrements",
       "egal": 419,
       "pourquoi": "Toutes les mesures de la liste sont lues."
-    },
-    {
-      "compte": {
-        "type": "tableau",
-        "page": 145
-      },
-      "egal": 1,
-      "pourquoi": "PyMuPDF relit un morceau du grand tableau de la page comme un second tableau, contenu dans le premier : ignoré (read_tables)."
-    },
-    {
-      "compte": {
-        "type": "entete-page",
-        "texte": "Articles du CGI"
-      },
-      "egal": 0,
-      "pourquoi": "En-tête de colonnes des articles du CGI imprimé dans la marge d’en-tête et lu dans le tableau : il reste au tableau, pas en double dans l’entete-page (generic_page, entete-page-dans-tableau)."
-    },
-    {
-      "trouver": "Majoration de l'amortissement dégressif pour certains matériels",
-      "type": "tableau",
-      "champ": "colonnes",
-      "egal": [
-        "110226",
-        "Réduction d'impôt sur le revenu pour investissement forestier : 1 million €."
-      ],
-      "pourquoi": "Liste sans filets découpée en petits tableaux : l’en-tête externe fait des restes du tableau précédent et de l’intertitre « Forêt » n’est pas repris (external_header_is_leftover)."
-    },
-    {
-      "enregistrement": "110229",
-      "champ": "chiffrages[0].etat",
-      "egal": "epsilon",
-      "pourquoi": "Le PDF dessine « ε » avec une police mal encodée (« đ » dans le texte brut, page 36) : parse_amount le lit comme epsilon, et la coquille epsilon le corrige dans la cellule."
-    },
-    {
-      "trouver": "La lettre (ε) signifie",
-      "type": "paragraphe",
-      "champ": "texte",
-      "contient": "La lettre (ε)",
-      "pourquoi": "La légende imprime « ε » avec la même police mal encodée (« đ ») : la coquille epsilon le corrige."
-    },
-    {
-      "enregistrement": "110230",
-      "champ": "chiffrages[0].etat",
-      "egal": "sans-objet",
-      "pourquoi": "Les PLF 2006 à 2008 impriment « _ » là où les éditions suivantes impriment « - » (mesure pas encore créée) : parse_amount le lit comme sans-objet."
-    },
-    {
-      "enregistrement": "100112",
-      "champ": "nombre_beneficiaires.nombre",
-      "egal": 1270000,
-      "pourquoi": "La forme « 1,27 Millions » (virgule décimale, unité le million) des PLF 2006 à 2008 se lit en nombre : règle vm-liste-beneficiaires-millions."
-    },
-    {
-      "enregistrement": "100106",
-      "champ": "mission_programme.mission",
-      "egal": "Cinéma, audiovisuel et expression radiophonique locale",
-      "pourquoi": "Les PLF 2006 à 2008 impriment « Mission / Programme » sans code de programme : parse_mission (vm_t2_liste) les sépare, règle vm-liste-mission-sans-code-programme."
-    },
-    {
-      "enregistrement": "100106",
-      "champ": "missions_subsidiaires.missions[1].intitule_programme",
-      "egal": "Industries audiovisuelles",
-      "pourquoi": "Les missions subsidiaires sont séparées par « ; » : parse_missions_subsidiaires lit chacune comme une mission principale."
     }
   ]
 }

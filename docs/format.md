@@ -52,7 +52,7 @@ schemas/                schémas JSON de chaque fichier ci-dessus
 corrections/
   <doc-id>.jsonl        corrections à la main et refus des coquilles corrigées d'office (section 12)
 attentes/
-  <doc-id>.json         ce que la sortie doit contenir, vérifié à chaque construction (section 12)
+  <doc-id>.json         faits du PDF (nombre de fiches, sommaire) et écarts reconnus de la source (section 12)
 revues/
   <doc-id>.jsonl        constats de la relecture par un modèle, et leurs verdicts (section 12)
 signalements/
@@ -60,9 +60,9 @@ signalements/
                         particularité de la source, limite du format, défaut non réglé (section 12)
 ```
 
-`corpus/` est entièrement généré : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, attentes) vit à côté, et survit à chaque reconstruction.
+`corpus/` est entièrement généré : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, écarts reconnus, signalements) vit à côté, et survit à chaque reconstruction.
 
-Toute la sortie normalisée (blocs, Markdown, tableaux, enregistrements, séries) est versionnée dans git : c'est ce qui permet de relire, à chaque changement du parseur, ce que la sortie a changé (`lpa38 diff-corpus`). Un fichier par sorte de contenu, pas un par tableau : le dépôt reste lisible. Le CSV de chaque tableau se tire du JSON ; il n'est pas versionné, le site le publie (`fichiers/tableaux/<tableau-id>.csv`).
+Toute la sortie normalisée (blocs, Markdown, tableaux, enregistrements, séries) est versionnée dans git : la version commitée est la référence, et chaque changement du parseur se juge sur ce qu'il change dans la sortie (`lpa38 diff-corpus`, section 12). Un fichier par sorte de contenu, pas un par tableau : le dépôt reste lisible. Le CSV de chaque tableau se tire du JSON ; il n'est pas versionné, le site le publie (`fichiers/tableaux/<tableau-id>.csv`).
 
 ### Les fichiers d'origine
 
@@ -304,7 +304,7 @@ Une ligne de `tableaux.jsonl` (extrait, mise en forme pour la lecture) :
 ```
 
 - **Les cellules restent du texte brut**, tel qu'imprimé : « 6589 » reste « 6589 » même si ses voisines écrivent « 1 289 ». On ne corrige pas une espace de millier.
-- **`valeurs`** : le reflet numérique de `lignes`, rangée par rangée et cellule par cellule. Une cellule faite d'un seul nombre (« 1 289 », « 6589 », « -0,5 ») donne ce nombre ; tout le reste donne `null` : « nc », « ε », « - », un pourcentage, du texte, et les codes (colonne « Numéro… », ou nombre à zéro de tête comme « 040101 »). L'unité est celle du tableau (`unite`). On lit donc les montants dans `valeurs`, sans réinterpréter le texte. Une attente ou un chemin peut désigner une rangée par sa clé : `valeurs[0=Total][3]`.
+- **`valeurs`** : le reflet numérique de `lignes`, rangée par rangée et cellule par cellule. Une cellule faite d'un seul nombre (« 1 289 », « 6589 », « -0,5 ») donne ce nombre ; tout le reste donne `null` : « nc », « ε », « - », un pourcentage, du texte, et les codes (colonne « Numéro… », ou nombre à zéro de tête comme « 040101 »). L'unité est celle du tableau (`unite`). On lit donc les montants dans `valeurs`, sans réinterpréter le texte. Un chemin peut désigner une rangée par sa clé : `valeurs[0=Total][3]`.
 - **`colonnes`** : un libellé par colonne, à utiliser pour lire le tableau. Quand l'en-tête imprimé tient sur plusieurs rangées (un libellé coupé en deux lignes, par exemple), elles sont fusionnées colonne par colonne.
 - **`en_tetes`** : les rangées d'en-tête telles qu'imprimées, pour vérifier la fusion. Une rangée fait partie de l'en-tête tant qu'elle ne contient aucune valeur, et qu'elle n'est pas une rangée de regroupement.
 - **`unite`** et **`unite_brut`** : la mention « (en millions d'euros) » imprimée au-dessus du tableau, rattachée au tableau, même quand elle est restée en bas de la page précédente (`unite_position` dit où elle est imprimée). `unite` est la forme courte, `unite_brut` le texte exact.
@@ -593,7 +593,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `couverture-texte` | Page par page, avant tout recollement : les caractères des blocs couvrent ceux du PDF (seuil de 99 %). |
 | `couverture-finale` | Sur tout le document, après les recollements de paragraphes et de tableaux : aucun caractère du PDF n'a disparu, aucun n'a été ajouté. C'est lui qui attrape ce qu'un recollement perdrait. |
 | `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable), et chaque refus d'une coquille corrigée d'office vise encore une coquille. Le détail compte les coquilles corrigées d'office. |
-| `attentes` | Toutes les attentes écrites à la main pour ce document sont vérifiées. |
+| `attentes` | Les faits du PDF notés pour ce document (nombre de fiches, entrées du sommaire) sont vérifiés. |
 | `pagination` | Chaque page du PDF a au moins un bloc, ou est blanche dans le PDF. Une page dont le contenu n'est pas extractible (un tableau en image, sans couche texte) se reconnaît dans `ecarts_reconnus` (section 12) ; le détail cite ces pages, dont le contenu manque à la sortie. |
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
 | `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » et les lignes en pourcentage (« en % ») ne comptent pas ; la somme part du dernier groupe ou du dernier total. Trois autres lectures sont admises : le total précédent plus les lignes qui suivent (tableau d'évolution : « Total », mesures, « Total ») ; la somme sans les lignes d'un sous-total implicite (une rangée égale à la somme des rangées qui la suivent : nomenclature « 200 / 11 / 01 », rubrique en gras puis ses lignes) ; le double ou le triple du total (nomenclature à deux ou trois niveaux complets). Une colonne avec « nc » ou « nd » n'est pas vérifiable. Un total faux dans la source, vérifié sur le PDF, se reconnaît dans `ecarts_reconnus` (section 12). Les écarts sont dans `controles.json` (`totaux`). |
@@ -618,7 +618,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 
 `controles.json` donne aussi la couverture page par page. Quand une page perd ou gagne des caractères, `manquants_car` et `en_trop_car` les listent (« é×3 1×2 ) »), pour trouver le passage sans script.
 
-## 12. Corrections, attentes et relecture
+## 12. Corrections, référence et relecture
 
 ### Corriger au fil de l'eau
 
@@ -636,9 +636,9 @@ On se pose une question : **ce cas reviendra-t-il dans un autre document ?**
 - **Correction à la main** quand c'est un accident propre à un document : une cellule mal rangée, un en-tête ambigu dans la source, un défaut d'extraction sur une page. Si la règle ne se justifie que par « page 17 de ce PDF… », c'est une correction.
 - **Entre les deux**, un cas vu une seule fois mais qui pourrait revenir : on le corrige à la main, et on en fait une règle la deuxième fois qu'on le croise.
 
-**Un défaut déjà vu se règle, il ne se reconduit pas, mais en revue de collection.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant : c'est moins cher de régler un défaut une fois pour dix éditions que dix fois. La revue de collection (skill `revue-collection`) reprend les signalements de tout le corpus : « même défaut qu'en 2022 » y est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on met à jour ce qui, dans ces documents, cite un identifiant qui a bougé (attentes, corrections, `ecarts_reconnus`, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut-extraction`, dans **chaque** document touché, et on le retire quand il est réglé.
+**Un défaut déjà vu se règle, il ne se reconduit pas, mais en revue de collection.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant : c'est moins cher de régler un défaut une fois pour dix éditions que dix fois. La revue de collection (skill `revue-collection`) reprend les signalements de tout le corpus : « même défaut qu'en 2022 » y est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on relit tout ce qu'elle change (`lpa38 diff-corpus`), et on met à jour ce qui cite un identifiant qui a bougé (corrections, `ecarts_reconnus`, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut-extraction`, dans **chaque** document touché, et on le retire quand il est réglé.
 
-Toute nouvelle règle du parseur s'accompagne d'une **attente**, pour que le cas reste réglé.
+Une règle du parseur ne s'accompagne pas d'une attente : la sortie commitée fait foi, et tout changement se relit (plus bas).
 
 ### Les corrections : une surcouche
 
@@ -757,7 +757,7 @@ Le détail du contrôle compte les écarts reconnus à part, et cite ceux qui ne
 
 ### Les signalements : ce qui ne rentre nulle part ailleurs
 
-Ce qu'on a vu dans un document, et qu'aucune correction, attente ou écart reconnu ne garde, va dans `signalements/<doc-id>.jsonl`, un par ligne. Rien ne reste seulement dans le rapport d'une session.
+Ce qu'on a vu dans un document, et qu'aucune correction ni écart reconnu ne garde, va dans `signalements/<doc-id>.jsonl`, un par ligne. Rien ne reste seulement dans le rapport d'une session.
 
 ```json
 {"id": 3, "trouver": "à hauteur de - 0,6 Md€", "type": "liste", "nature": "incoherence-source",
@@ -766,7 +766,7 @@ Ce qu'on a vu dans un document, et qu'aucune correction, attente ou écart recon
  "auteur": "agent", "date": "2026-11-29"}
 ```
 
-- La cible, comme pour une attente : `trouver` (avec `type`), `bloc` ou `enregistrement`. Elle est facultative pour un constat sur tout le document.
+- La cible : `trouver` (avec `type`), `bloc` ou `enregistrement`. Préfère `trouver` : un identifiant change dès qu'une règle fusionne un bloc au-dessus. Une rangée de tableau se désigne par sa clé (`lignes[0=Total][3]`). Elle est facultative pour un constat sur tout le document.
 - `nature` dit ce qu'on en fera :
   - `incoherence-source` : le PDF se contredit, aucun contrôle ne le détecte. On ne corrige pas le fond.
   - `particularite-source` : le PDF imprime quelque chose d'inhabituel, et l'extraction le rend fidèlement (une note sans appel, des appels sans notes).
@@ -793,24 +793,19 @@ python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]   # 
 - une `particularite-source` : un champ ou un drapeau sur le bloc, si le lecteur en a besoin.
 On retire alors les signalements que le nouvel outil couvre.
 
-### Les attentes : contre les régressions
+### La sortie commitée fait foi
 
-`attentes/<doc-id>.json` liste ce que la sortie doit contenir : un nombre de fiches, les colonnes d'un tableau, un titre reconnu, une phrase qui reste dans son paragraphe. Chaque attente dit `pourquoi`, c'est-à-dire le cas qu'elle protège. Elles sont vérifiées à chaque construction (contrôle `attentes`).
+Toute la sortie est dans git. La dernière version commitée est la référence : c'est la meilleure qu'on ait, sinon on aurait gardé une version antérieure. **Tout changement de la sortie se relit** : on ne laisse passer aucune régression, qu'un test la couvre ou non.
 
-**Des cibles qui survivent au parseur.** Une règle qui fusionne un bloc renumérote ceux qui suivent : `p011-b06` devient `p011-b05`. On désigne donc un paragraphe ou une note par un passage (`"trouver": "…", "type": "note"`), et une rangée de tableau par sa clé (`lignes[0=Total][3]`) plutôt que par son rang. `trouver` cherche aussi dans les colonnes et les cellules des tableaux. Les commandes d'attentes récrivent d'elles-mêmes une cible dans cette forme quand c'est possible.
-
-**Ce qui mérite une attente.** Une attente vaut par son `pourquoi` : elle protège une règle du parseur, ou un fait vérifié sur le PDF (le nombre de fiches, le sommaire). Une photo de la sortie sans raison n'en est pas une : `diff-corpus` voit déjà tout changement. Un `pourquoi` doit être vrai pour ce document : celui d'une autre édition ne se recopie pas.
-
-**Les attentes d'un nouveau document.** `lpa38 ingerer` écrit les attentes de départ. Une règle du parseur ajoute la sienne :
+Après toute modification du parseur, on reconstruit tout, puis on lit `lpa38 diff-corpus` **en entier**. La commande apparie les blocs par leur contenu, pas par leur identifiant : une règle qui fusionne un bloc renumérote ceux qui suivent (`p011-b06` devient `p011-b05`), et ces blocs-là sont seulement comptés. Il ne reste que les vrais changements, bloc par bloc et cellule par cellule. Chacun doit améliorer la sortie ; sinon, on resserre la règle. En cas de doute, `lpa38 page <doc-id> <n> --pdf` montre le texte du PDF.
 
 ```bash
-python -m lpa38 attentes-ajouter <doc-id> '{"trouver": "…", "type": "tableau", "champ": "pages", "egal": [10, 11], "pourquoi": "…"}'
-python -m lpa38 attentes-trier <doc-id> [--retirer 4,6]                  # lister, retirer
+python -m lpa38 diff-corpus [<doc-id>…] [--max n]
 ```
 
-Les attentes de départ sont celles de l'édition voisine qui passent telles quelles, ou sur le bloc le plus ressemblant quand l'identifiant a changé. Les autres ne sont pas reprises : leur valeur et leur `pourquoi` décrivent l'autre édition. S'y ajoutent le nombre de fiches et les entrées du sommaire. `attentes-ajouter` refuse une attente qui ne passe pas sur la sortie actuelle.
+### Les attentes : des faits du PDF
 
-Comme toute la sortie est dans git, la vraie revue d'un changement du parseur reste `git diff corpus/` après avoir tout reconstruit : chaque bloc modifié, dans chaque document, y apparaît.
+`attentes/<doc-id>.json` ne garde que des faits vérifiés sur le PDF, et les écarts reconnus de la source (plus haut). `lpa38 ingerer` écrit deux attentes pour un document qui entre : le nombre de fiches et le nombre d'entrées du sommaire. On les vérifie sur le PDF. Elles servent surtout à l'entrée, quand le document n'a pas encore de version commitée à comparer. Elles sont vérifiées à chaque construction (contrôle `attentes`). On n'écrit pas d'attente pour protéger une règle du parseur : `diff-corpus` voit tout changement.
 
 ### La relecture par un modèle
 

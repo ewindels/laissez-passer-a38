@@ -7,7 +7,7 @@
                                             fait entrer un ou plusieurs documents, sans agent : entrée du
                                             catalogue sur le modèle de l'édition construite la plus proche
                                             (ou de --depuis), construction (qui corrige d'office les coquilles
-                                            de la source), attentes reprises de l'édition voisine, admission ;
+                                            de la source), attentes minimales (fiches, sommaire), admission ;
                                             puis dit s'il faut un agent. Une collection : plf-{2006..2019}-vm-t2
     python -m lpa38 admettre [<doc-id>…]    signale (nature controle-admis) chaque contrôle en avertissement
                                             sous son seuil, retire ceux qui n'ont plus lieu, puis reconstruit
@@ -20,17 +20,15 @@
                                             tableaux ; --pdf ajoute le texte brut du PDF, --spans les lignes
                                             avec position, taille et police, --filets les traits dessinés ;
                                             --y limite ces deux vues à une bande de la page
-    python -m lpa38 diff-corpus [<doc-id>…] [--max 40]
+    python -m lpa38 diff-corpus [<doc-id>…] [--max n]
                                             ce que la sortie a changé depuis le dernier commit, bloc par bloc
-                                            et cellule par cellule (à lire après une règle du parseur)
+                                            et cellule par cellule ; blocs appariés par contenu (une
+                                            renumérotation n'est que comptée). À lire en entier après
+                                            toute modification du parseur : la sortie commitée fait foi
     python -m lpa38 regles [<doc-id>…]          combien de fois chaque règle du parseur a agi, par document
     python -m lpa38 coquilles [<doc-id>…] [--max 30]
                                             les coquilles de la source corrigées d'office au build, par règle
                                             et par forme, les plus rares (les plus suspectes) d'abord
-    python -m lpa38 attentes-trier <doc-id> [--retirer 2,4-5]
-                                            liste les attentes numérotées, en retire
-    python -m lpa38 attentes-ajouter <doc-id> '<json>' […] | --lot fichier.jsonl
-                                            ajoute des attentes, vérifiées sur la sortie (tout ou rien)
     python -m lpa38 voir <doc-id> <cible> [<champ>]
                                             affiche un bloc (ou un enregistrement) et un de ses champs
     python -m lpa38 corriger <doc-id> <cible> <champ> <nouvelle valeur> --motif "…"
@@ -485,9 +483,9 @@ def _ingerer_un(doc_id, src, cat):
     blocks, records = load_output(entry)
     n = sum(1 for b in blocks for c in b.get("corrections", []) if c.get("regle", "").startswith("coquilles/"))
     out.append(f"coquilles de la source : {n} corrigée(s) d'office")
-    if src and not os.path.exists(attentes.path_for(doc_id, ROOT)) and attentes.load(src, ROOT):
-        _, lines = _quiet(outils.attentes_proposer, ROOT, entry, src, blocks, records)
-        out.append(f"attentes reprises de {src} : " + (lines[0] if lines else "aucune"))
+    if not os.path.exists(attentes.path_for(doc_id, ROOT)):
+        _, lines = _quiet(outils.attentes_minimales, ROOT, entry, blocks, records)
+        out.extend(f"attentes : {l}" for l in lines)
     _quiet(cmd_build, [doc_id], cat)
     _quiet(admission.admettre, ROOT, entry, doc_dir(entry))
     _quiet(cmd_build, [doc_id] + linked, cat)
@@ -515,8 +513,8 @@ def cmd_ingerer(rest, cat):
 
     Pour chaque document : 1. catalogue, sur le modèle de `--depuis` ou de l'édition construite la plus
     proche de la même collection ; 2. construction, qui corrige d'office les coquilles de la source
-    (`coquille-source`, jamais silencieuses) ; 3. attentes de départ reprises de l'édition voisine, si le
-    document n'en a pas ; 4. admission : les contrôles en avertissement sous leur seuil deviennent des
+    (`coquille-source`, jamais silencieuses) ; 3. attentes minimales (nombre de fiches, entrées du
+    sommaire), si le document n'en a pas ; 4. admission : les contrôles en avertissement sous leur seuil deviennent des
     signalements `controle-admis` ; 5. reconstruction du document et de ses éditions liées.
     Plusieurs documents se traitent en partant des éditions déjà construites : chacun sert de modèle au
     suivant. Un échec (PDF absent) n'arrête pas les autres. Sortie : le statut de chacun, puis le bilan.
@@ -644,7 +642,7 @@ def main(argv):
                            "--spans" in rest, "--filets" in rest, ymin, ymax)
     elif cmd == "diff-corpus":
         from . import outils
-        limit = int(rest[rest.index("--max") + 1]) if "--max" in rest else 40
+        limit = int(rest[rest.index("--max") + 1]) if "--max" in rest else None
         ids = [r for i, r in enumerate(rest) if not r.startswith("--") and (i == 0 or rest[i - 1] != "--max")]
         return outils.diff_corpus([cat[i] for i in (ids or list(cat))], ROOT, doc_dir, limit)
     elif cmd == "regles":
@@ -655,19 +653,6 @@ def main(argv):
         limit = int(rest[rest.index("--max") + 1]) if "--max" in rest else 30
         ids = [r for i, r in enumerate(rest) if not r.startswith("--") and (i == 0 or rest[i - 1] != "--max")]
         return outils.coquilles([cat[i] for i in (ids or list(cat))], doc_dir, limit)
-    elif cmd == "attentes-trier":
-        from . import outils
-        opt = lambda k: rest[rest.index(k) + 1] if k in rest else None
-        return outils.attentes_trier(ROOT, cat[rest[0]], opt("--retirer"))
-    elif cmd == "attentes-ajouter":
-        from . import outils
-        entry = cat[rest[0]]
-        blocks, records = load_output(entry)
-        if "--lot" in rest:
-            specs = [json.loads(l) for l in open(rest[rest.index("--lot") + 1]) if l.strip()]
-        else:
-            specs = [json.loads(x) for x in rest[1:]]
-        return outils.attentes_ajouter(ROOT, entry, specs, blocks, records)
     elif cmd == "voir":
         doc_id, cible = rest[0], rest[1]
         champ = rest[2] if len(rest) > 2 else None

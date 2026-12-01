@@ -2,13 +2,6 @@
   "document": "plf-2016-vm-t2",
   "attentes": [
     {
-      "compte": {
-        "type": "sommaire"
-      },
-      "egal": 1,
-      "pourquoi": "Un seul sommaire."
-    },
-    {
       "bloc": "p003-b02",
       "champ": "entrees[1].cible",
       "egal": "p006-b02",
@@ -21,55 +14,9 @@
       "pourquoi": "Même retrait que l’entrée suivante, corps différent (10 pt contre 9 pt) : le niveau se lit au corps."
     },
     {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Présentation générale"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Liste des dépenses fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "enregistrement": "110109",
-      "champ": "sources.champs_suite",
-      "egal": "plf-2016-vm-t2#p068-b03",
-      "pourquoi": "Mesure coupée par un changement de page : ses derniers champs, en haut de la page 68, vont dans son enregistrement."
-    },
-    {
       "compte": "enregistrements",
       "egal": 525,
       "pourquoi": "Toutes les mesures de la liste sont lues."
-    },
-    {
-      "enregistrement": "100112",
-      "champ": "references[0].entite",
-      "egal": "cgi:163-quatervicies",
-      "pourquoi": "references_tables : la fiche 2016 (modalités de calcul) n imprime pas de Réf. CGI ; l article est lu dans la table de correspondance p. 240-242."
-    },
-    {
-      "enregistrement": "190205",
-      "champ": "references",
-      "longueur": 1,
-      "pourquoi": "references_tables : la table de correspondance imprime la même liste d articles tournée sur quatre lignes ; une seule référence."
-    },
-    {
-      "bloc": "p035-t1",
-      "champ": "lignes[0=Ordre de grandeur][1]",
-      "egal": "182",
-      "pourquoi": "Règle rangees-empilees-separees : l’en-tête et les quatre fiabilités sont dans une seule cellule de la grille ; elles redeviennent des rangées."
-    },
-    {
-      "bloc": "p016-t1",
-      "champ": "lignes[0=dont crédit d’impôt][1]",
-      "egal": "7 246",
-      "pourquoi": "Règle rangees-empilees-separees : ligne de l’impôt sur le revenu et ses lignes « dont » dans une seule rangée."
     }
   ]
 }

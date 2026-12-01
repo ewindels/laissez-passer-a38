@@ -2,61 +2,10 @@
   "document": "plf-2009-vm-t2",
   "attentes": [
     {
-      "compte": {
-        "type": "sommaire"
-      },
-      "egal": 1,
-      "pourquoi": "Un seul sommaire."
-    },
-    {
       "bloc": "p003-b02",
       "champ": "entrees[0].niveau",
       "egal": 1,
       "pourquoi": "Même retrait que l’entrée suivante, corps différent (10 pt contre 9 pt) : le niveau se lit au corps."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Présentation générale"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Liste des dépenses fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "trouver": "AUTRES DÉPENSES FISCALES DÉCLASSÉES",
-      "type": "titre",
-      "champ": "niveau",
-      "egal": 4,
-      "pourquoi": "Titre de la section des déclassements : declassed_codes (rapprochement-editions) y lit les mesures sorties de la liste en 2009 (350101, 430101, 200306), qui ne sont pas des fiches manquées."
-    },
-    {
-      "bloc": "p028-b02",
-      "champ": "texte",
-      "egal": "DÉCLASSEMENTS",
-      "pourquoi": "Titre « Déclassements » (p. 28) : declassed_codes (rapprochement-editions) y lit les mesures déclassées en 2009, présentes en 2008 et 2010 mais sans fiche ici."
-    },
-    {
-      "bloc": "p012-t1",
-      "champ": "valeurs[1=Impôt sur le revenu][4]",
-      "egal": 32003,
-      "pourquoi": "Règle rangees-empilees-separees : la ligne de l’impôt sur le revenu et ses deux lignes « dont » sont imprimées dans une seule rangée de la grille, sans filet entre elles ; elles redeviennent trois rangées."
-    },
-    {
-      "bloc": "p011-t2",
-      "champ": "pages",
-      "egal": [
-        11,
-        12
-      ],
-      "pourquoi": "Règle entete-hors-cellule-remis : « Mission », imprimé dans le cadre hors de toute cellule PyMuPDF, revient dans l’en-tête ; les deux morceaux du tableau par mission ont alors le même en-tête et se recollent."
     }
   ],
   "ecarts_reconnus": [

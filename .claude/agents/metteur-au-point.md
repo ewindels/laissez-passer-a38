@@ -1,6 +1,6 @@
 ---
 name: metteur-au-point
-description: Écrit les règles du parseur de Laissez-passer A38 pour un défaut précis donné dans le message : un contrôle qui dépasse son seuil dans un ou plusieurs documents (skill nouveau-document, étape 3), ou une étiquette de signalement qui revient dans plusieurs documents (skill revue-collection). Écrit les attentes de ses règles, signale le reste, rend la main en cinq lignes.
+description: Écrit les règles du parseur de Laissez-passer A38 pour un défaut précis donné dans le message : un contrôle qui dépasse son seuil dans un ou plusieurs documents (skill nouveau-document, étape 3), ou une étiquette de signalement qui revient dans plusieurs documents (skill revue-collection). Relit tout ce que ses règles changent, signale le reste, rend la main en cinq lignes.
 tools: Bash, Read, Write, Edit
 model: opus
 effort: medium
@@ -36,10 +36,9 @@ Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère
 
 Pour chaque règle :
 1. Écris-la de façon générale, à l'endroit que dit `docs/parseur.md`. Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
-2. Reconstruis **tous** les documents (`lpa38 build`) : leurs attentes doivent rester vertes.
-3. Lis `lpa38 diff-corpus | head -60` : une règle qui change un autre document doit l'améliorer ; sinon, resserre-la. Quand elle déplace un identifiant cité ailleurs, mets à jour les fichiers des autres documents (attentes, corrections, `ecarts_reconnus`, signalements) : c'est de l'entretien.
+2. Reconstruis **tous** les documents (`lpa38 build`).
+3. Lis `lpa38 diff-corpus` **en entier** : la sortie commitée fait foi. Chaque changement, dans chaque document, doit améliorer la sortie ; sinon, resserre la règle. Les blocs seulement renumérotés sont comptés, pas listés. Quand la règle déplace un identifiant cité ailleurs, mets à jour les fichiers des autres documents (corrections, `ecarts_reconnus`, signalements) : c'est de l'entretien.
 4. `lpa38 regles` : une règle qui n'agit qu'une fois dans tout le corpus (marquée `?`) se retire.
-5. Écris son attente, toi-même, en un appel : `lpa38 attentes-ajouter <doc-id> '{"trouver": "…", "type": "tableau", "champ": "pages", "egal": [10, 11], "pourquoi": "…"}'`. Préfère `trouver` à un identifiant de bloc, une clé de rangée (`lignes[0=Total][3]`) à un rang. Le `pourquoi` dit la règle qu'elle protège.
 
 **Arrête-toi dès que le contrôle est sous son seuil dans tes documents** : `lpa38 admettre <doc-id>…` le dit (il signale ce qui reste et reconstruit). Si une édition résiste après tes règles, signale-la et rends la main : un agent neuf reprendra le groupe. En revue de collection, arrête-toi quand l'étiquette est réglée partout où elle agit.
 

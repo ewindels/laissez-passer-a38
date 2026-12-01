@@ -1,7 +1,9 @@
-"""Attentes écrites à la main : ce que la sortie d'un document doit contenir.
+"""Attentes : les faits du PDF qu'un document doit garder, et les écarts de la source reconnus.
 
-Elles vivent dans `attentes/<doc-id>.json` et sont vérifiées à chaque construction. Elles
-protègent les cas déjà réglés contre une régression du parseur.
+Elles vivent dans `attentes/<doc-id>.json` et sont vérifiées à chaque construction. Ce ne sont pas
+des tests de non-régression : la sortie commitée fait foi, et `lpa38 diff-corpus` montre tout
+changement, à relire. Une attente garde un fait vérifié sur le PDF (le nombre de fiches, les entrées
+du sommaire), utile surtout quand un document entre et n'a pas encore de version commitée.
 
 Cible (une seule par attente) :
 - "bloc": "p015-t1"                       un bloc par son identifiant
@@ -12,16 +14,11 @@ Cible (une seule par attente) :
 - "enregistrement": "110256"              un enregistrement par son numéro
 - "compte": {"type": "sommaire"}          le nombre de blocs ayant ces valeurs (ou "enregistrements")
 
+Les signalements désignent leur cible de la même façon.
+
 Champ (facultatif) : "champ": "colonnes[2]", comme pour les corrections.
 
 Vérification (une ou plusieurs) : "egal", "contient", "commence_par", "longueur", "existe".
-
-Préférer une cible qui survit à une renumérotation : "trouver" plutôt qu'un identifiant de bloc
-(« p011-b06 » change dès qu'une règle fusionne un bloc au-dessus), et une rangée désignée par sa clé
-(`lignes[0=Total][3]`) plutôt que par son rang (`lignes[15][3]`).
-
-Une attente vaut par son `pourquoi` : la règle du parseur ou le fait vérifié sur le PDF qu'elle
-protège. Une photo de la sortie sans raison n'en est pas une : `diff-corpus` voit déjà tout changement.
 """
 
 import json
@@ -39,7 +36,7 @@ def load(doc_id, root):
     if not os.path.exists(p):
         return []
     with open(p) as f:
-        return json.load(f)["attentes"]
+        return json.load(f).get("attentes", [])
 
 
 def load_known(doc_id, root):

@@ -1,6 +1,5 @@
 {
   "document": "plf-2018-vm-t1",
-  "attentes": [],
   "ecarts_reconnus": [
     {
       "controle": "totaux-tableaux",

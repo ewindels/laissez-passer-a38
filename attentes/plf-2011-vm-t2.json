@@ -2,13 +2,6 @@
   "document": "plf-2011-vm-t2",
   "attentes": [
     {
-      "compte": {
-        "type": "sommaire"
-      },
-      "egal": 1,
-      "pourquoi": "Un seul sommaire."
-    },
-    {
       "bloc": "p003-b02",
       "champ": "entrees[1].cible",
       "egal": "p006-b02",
@@ -19,28 +12,6 @@
       "champ": "entrees[0].niveau",
       "egal": 1,
       "pourquoi": "Même retrait que l’entrée suivante, corps différent (10 pt contre 9 pt) : le niveau se lit au corps."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Présentation générale"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Liste des dépenses fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "enregistrement": "220101",
-      "champ": "rubriques[1]",
-      "egal": "DISPOSITIONS COMMUNES À L’IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX ET BÉNÉFICES NON COMMERCIAUX) ET À L’IMPÔT SUR LES SOCIÉTÉS",
-      "pourquoi": "Titre sur deux lignes recollé ; rubrique de l’en-tête sur deux lignes (à côté de « de la ») reconnue comme réimprimée."
     },
     {
       "compte": "enregistrements",

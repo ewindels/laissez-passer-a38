@@ -2,35 +2,10 @@
   "document": "plf-2020-vm-t2",
   "attentes": [
     {
-      "compte": {
-        "type": "sommaire"
-      },
-      "egal": 1,
-      "pourquoi": "Un seul sommaire."
-    },
-    {
       "bloc": "p003-b02",
       "champ": "entrees[1].cible",
       "egal": "p006-b02",
       "pourquoi": "Chaque entrée du sommaire renvoie à son titre."
-    },
-    {
-      "enregistrement": "100101",
-      "champ": "references[0].entite",
-      "egal": "cgi:156-II-5°",
-      "pourquoi": "Référence écrite avec des espaces insécables (« code général des impôts ») : le code est reconnu."
-    },
-    {
-      "enregistrement": "130218",
-      "champ": "references[0].entite",
-      "egal": "cgi:31-I-1°-o",
-      "pourquoi": "La citation imprimée « 31-I-1°o » n’est pas corrigée ; seule l’entité est normalisée."
-    },
-    {
-      "enregistrement": "130218",
-      "champ": "references[0].article",
-      "egal": "31-I-1°o",
-      "pourquoi": "Citation juridique gardée telle qu’imprimée (format, section 12)."
     },
     {
       "bloc": "p003-b02",
@@ -45,142 +20,15 @@
       "pourquoi": "Même retrait que la partie, corps plus petit : sous-entrée."
     },
     {
-      "trouver": "des mécanismes de décote, intr",
-      "type": "liste",
-      "champ": "type",
-      "egal": "liste",
-      "pourquoi": "Élément de liste à tiret « – des mécanismes de décote… » : une liste, pas un paragraphe (is_dash_item)."
-    },
-    {
-      "trouver": "des mécanismes de décote, intr",
-      "type": "liste",
-      "champ": "puce",
-      "egal": "–",
-      "pourquoi": "Le tiret imprimé est gardé comme puce, hors du texte."
-    },
-    {
       "compte": "enregistrements",
       "egal": 468,
       "pourquoi": "Toutes les fiches sont lues."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Présentation générale"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Liste des dépenses fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "trouver": "110265 Réduction d",
-      "type": "titre",
-      "champ": "texte",
-      "egal": "110265 Réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie)",
-      "pourquoi": "Page 55 : le numéro est imprimé à part, à gauche de l’intitulé : side_titles les recolle en un titre."
-    },
-    {
-      "enregistrement": "100101",
-      "champ": "mission_programme.brut",
-      "egal": "Anciens combattants, mémoire et liens avec la nation/ P169 Reconnaissance et réparation en faveur du monde combattant",
-      "pourquoi": "Page 40 : le libellé « Mission et programme » est centré sur une valeur de deux lignes ; la valeur va au libellé le plus proche par le centre."
-    },
-    {
-      "enregistrement": "100101",
-      "champ": "references[0].article",
-      "egal": "156-II-5°",
-      "pourquoi": "Page 40 : la première ligne de la mission, plus haute que son libellé, ne s’ajoute pas à la référence."
-    },
-    {
-      "trouver": "[2] En application de l’articl",
-      "type": "note",
-      "champ": "numero",
-      "egal": "2",
-      "pourquoi": "Page 12 : trois notes imprimées à la suite ; chaque « [n] » ouvre une note."
-    },
-    {
-      "trouver": "[3] En application de la loi o",
-      "type": "note",
-      "champ": "numero",
-      "egal": "3",
-      "pourquoi": "Page 12 : trois notes imprimées à la suite ; chaque « [n] » ouvre une note."
     },
     {
       "bloc": "p003-b02",
       "champ": "entrees",
       "longueur": 17,
       "pourquoi": "La table des matières de la page 3 imprime 17 entrées (vérifié sur le PDF)."
-    },
-    {
-      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020",
-      "champ": "texte",
-      "egal": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020",
-      "pourquoi": "Couverture. Règle lettres-espacees : la ligne en lettres espacées retrouve ses mots. Règle annee-verticale : l’année écrite à la verticale à sa droite la termine."
-    },
-    {
-      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020",
-      "champ": "niveau",
-      "egal": 1,
-      "pourquoi": "Couverture : la ligne et son année forment un titre de premier niveau, comme sur la page."
-    },
-    {
-      "enregistrement": "100102",
-      "champ": "intitule",
-      "egal": "Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine et non productifs de revenus",
-      "pourquoi": "Page 40 : le numéro est aligné en haut sur l’intitulé de deux lignes (side_titles, vm-titre-lateral-aligne-en-haut) ; sans la règle, la fiche disparaissait dans la précédente."
-    },
-    {
-      "enregistrement": "100101",
-      "champ": "chiffrages[1].nature",
-      "egal": "prevision",
-      "pourquoi": "vm-nature-sur-deux-annees : « Prévision » est fusionné au-dessus de 2019 et 2020 ; 2019 reçoit cette nature."
-    },
-    {
-      "bloc": "p040-t1",
-      "champ": "colonnes",
-      "egal": [
-        "Réalisation 2018",
-        "Prévision 2019",
-        "Prévision 2020"
-      ],
-      "pourquoi": "vm-nature-sur-deux-annees, page 40 : la nature fusionnée est reportée dans les deux colonnes."
-    },
-    {
-      "enregistrement": "140127",
-      "champ": "chiffrages[0].brut",
-      "egal": "",
-      "pourquoi": "vm-grille-sans-valeurs : page 80, la grille n’a pas de rangée de valeurs ; elle est lue avec des cellules vides au lieu d’être rejetée."
-    },
-    {
-      "enregistrement": "110201",
-      "champ": "methode_chiffrage",
-      "egal": "Simulation",
-      "pourquoi": "vm-fiche-continuee-page-suivante : la fiche commence page 43 et finit page 44 ; la fin de la fiche lui est rattachée."
-    },
-    {
-      "enregistrement": "110201",
-      "champ": "references[0].article",
-      "egal": "200",
-      "pourquoi": "vm-fiche-continuee-page-suivante : la référence, imprimée page 44, va à la fiche de la page 43."
-    },
-    {
-      "enregistrement": "070204",
-      "champ": "intitule",
-      "contient": "terrorisme, de la ",
-      "pourquoi": "La correction du titre de la fiche (p181-b07) se reporte sur son intitulé."
-    },
-    {
-      "enregistrement": "800111",
-      "champ": "references[0].entite",
-      "egal": "cdouanes:265-ter",
-      "pourquoi": "entity_article : la mention de gabarit « \"Non codifié\" » entre guillemets devant le numéro d’article ne compte pas dans l’entité ; brut et article la gardent."
     }
   ],
   "ecarts_reconnus": [

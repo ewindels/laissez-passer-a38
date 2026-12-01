@@ -31,7 +31,7 @@ Montre cette liste à l'humain en quelques lignes, avec ce que tu comptes traite
 
 Pour chaque défaut des listes 0 et 1, lance **un** agent, outil Agent, `subagent_type: "metteur-au-point"`, au premier plan, **l'un après l'autre** (deux règles en même temps se gêneraient dans `lpa38/`). Un agent neuf à chaque fois : **ne reprends jamais** un agent qui a rendu la main. Son message :
 
-> Revue de collection. Étiquette (ou contrôle) : `<étiquette>`. Documents : `<doc-id>` (signalements #3, #7), `<doc-id>` (#2). Règle-le partout où il agit, avec une attente dans chaque document, et retire les signalements réglés.
+> Revue de collection. Étiquette (ou contrôle) : `<étiquette>`. Documents : `<doc-id>` (signalements #3, #7), `<doc-id>` (#2). Règle-le partout où il agit, relis tout `diff-corpus`, et retire les signalements réglés.
 
 Après chaque agent, lis son résumé. S'il n'a pas pu régler le défaut, passe au suivant : le signalement reste.
 
@@ -52,7 +52,7 @@ Les règles ont changé la sortie : des contrôles admis ont changé de détail,
 
 ```bash
 .venv/bin/python -m lpa38 admettre
-.venv/bin/python -m lpa38 diff-corpus | head -60
+.venv/bin/python -m lpa38 diff-corpus
 ```
 
 Tous les documents doivent finir `conforme` ou `admis`. Un document `brut` : dis pourquoi dans ton rapport.

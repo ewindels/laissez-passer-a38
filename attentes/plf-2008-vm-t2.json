@@ -2,64 +2,9 @@
   "document": "plf-2008-vm-t2",
   "attentes": [
     {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Présentation générale"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Liste des dépenses fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
       "compte": "enregistrements",
       "egal": 509,
       "pourquoi": "Toutes les mesures de la liste sont lues."
-    },
-    {
-      "trouver": "Exonération partielle des titres détenus par les salariés",
-      "type": "tableau",
-      "champ": "lignes[0=400112][1]",
-      "commence_par": "Exonération partielle des titres",
-      "pourquoi": "Colonne « Mesure et évaluation » sans cellules chez PyMuPDF (pas de filet vertical) : fill_missing_cells remet le texte de la colonne à la hauteur de la rangée."
-    },
-    {
-      "trouver": "Exonération partielle des titres détenus par les salariés",
-      "type": "tableau",
-      "champ": "colonnes[1]",
-      "egal": "Mesure et évaluation pour 2008",
-      "pourquoi": "Le titre « Mesures par missions… », imprimé plus grand que le tableau, n est pas son en-tête externe (external_header_is_title)."
-    },
-    {
-      "enregistrement": "560104",
-      "champ": "numero",
-      "egal": "560104",
-      "pourquoi": "Dernière page de la liste, en-tête réimprimé sans « Numéro de la mesure » ni « Mesure » : reconnue comme page de fiches (is_card_page)."
-    },
-    {
-      "trouver": "Pour chaque dépense chiffrée, la fiabilité",
-      "type": "paragraphe",
-      "champ": "texte",
-      "commence_par": "Pour chaque dépense chiffrée, la fiabilité",
-      "pourquoi": "Titres soulignés par des filets plus étroits que le texte : pas un tableau à filets horizontaux (ruled_tables)."
-    },
-    {
-      "enregistrement": "100106",
-      "champ": "chiffrages[1].etat",
-      "egal": "sans-objet",
-      "pourquoi": "Le PDF imprime « 20 _ _ » (page 32) : le trait bas tient la place du « - » des éditions suivantes, lu comme sans-objet."
-    },
-    {
-      "enregistrement": "100112",
-      "champ": "nombre_beneficiaires.nombre",
-      "egal": 1180000,
-      "pourquoi": "La forme « 1,27 Millions » (virgule décimale, unité le million) des PLF 2006 à 2008 se lit en nombre : règle vm-liste-beneficiaires-millions."
     }
   ],
   "ecarts_reconnus": [

@@ -10,147 +10,15 @@
   ],
   "attentes": [
     {
-      "compte": {
-        "type": "sommaire"
-      },
-      "egal": 1,
-      "pourquoi": "Un seul sommaire."
-    },
-    {
       "bloc": "p003-b02",
       "champ": "entrees[1].cible",
       "egal": "p006-b02",
       "pourquoi": "Chaque entrée du sommaire renvoie à son titre."
     },
     {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Présentation générale"
-      },
-      "egal": 0,
-      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Liste des dépenses fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Annexes"
-      },
-      "egal": 0,
-      "pourquoi": "L'en-tête courant (3 ou 4 lignes, jusqu'à y = 75 pt) est marqué entete-page : aucune ligne d'en-tête ne reste en paragraphe en haut de page."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "Pages 40-42 : la suite de l'en-tête sur 4 lignes (« fiscales ») n'est pas un paragraphe isolé."
-    },
-    {
-      "bloc": "p244-t1",
-      "champ": "colonnes",
-      "egal": [
-        "Code général des impôts",
-        "Dépense fiscale"
-      ],
-      "pourquoi": "Tableau de l'annexe finale, sans données dans l'en-tête."
-    },
-    {
-      "bloc": "p238-t3",
-      "champ": "lignes[0=320115][1]",
-      "contient": "L. 5132-7",
-      "pourquoi": "Règle clean_cell : même coupure après un tiret, « L. 5132-7 »."
-    },
-    {
-      "bloc": "p010-t1",
-      "champ": "pages",
-      "egal": [
-        10,
-        11
-      ],
-      "pourquoi": "Tableau coupé entre les pages 10 et 11 : un seul tableau (bandeau d'en-tête rattaché, suite de cellule recollée)."
-    },
-    {
-      "enregistrement": "100101",
-      "champ": "references[0].entite",
-      "egal": "cgi:156-II-5°",
-      "pourquoi": "Référence écrite avec des espaces insécables (« code général des impôts ») : le code est reconnu."
-    },
-    {
-      "enregistrement": "130218",
-      "champ": "references[0].entite",
-      "egal": "cgi:31-I-1°-o",
-      "pourquoi": "La citation imprimée « 31-I-1°o » n’est pas corrigée ; seule l’entité est normalisée."
-    },
-    {
-      "enregistrement": "130218",
-      "champ": "references[0].article",
-      "egal": "31-I-1°o",
-      "pourquoi": "Citation juridique gardée telle qu’imprimée (format, section 12)."
-    },
-    {
-      "trouver": "P169 – Reconnaissance et répar",
-      "type": "titre",
-      "champ": "texte",
-      "egal": "P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation",
-      "pourquoi": "Titre long sur deux lignes recollé en un seul titre."
-    },
-    {
-      "trouver": "P217 – Conduite et pilotage de",
-      "type": "titre",
-      "champ": "texte",
-      "egal": "P217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables",
-      "pourquoi": "Titre long sur deux lignes recollé en un seul titre."
-    },
-    {
       "compte": "enregistrements",
       "egal": 471,
       "pourquoi": "Toutes les fiches sont lues."
-    },
-    {
-      "trouver": "110265 Réduction d'impôt en fa",
-      "type": "titre",
-      "champ": "texte",
-      "egal": "110265 Réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie)",
-      "pourquoi": "En 2022 le numéro est imprimé à part, à gauche de l’intitulé sur deux lignes : la règle side_titles les recolle."
-    },
-    {
-      "bloc": "p041-t1",
-      "champ": "pages",
-      "egal": [
-        41,
-        42,
-        43,
-        44,
-        45
-      ],
-      "pourquoi": "Les rangées « 120201 | Exonération… » du tableau des indicateurs ne sont pas prises pour des fiches : le tableau reste un seul tableau."
-    },
-    {
-      "enregistrement": "120203",
-      "champ": "mission_programme.brut",
-      "egal": "Cohésion des territoires/ P177 Hébergement, parcours vers le logement et insertion des personnes vulnérables",
-      "pourquoi": "Le libellé « Mission et programme » est centré sur une valeur de deux lignes : la valeur va au libellé le plus proche par le centre."
-    },
-    {
-      "enregistrement": "120203",
-      "champ": "references[0].brut",
-      "egal": "code général des impôts 81-9° et 81-9° quinquies",
-      "pourquoi": "La première ligne de la mission ne doit plus s’ajouter à la référence."
-    },
-    {
-      "enregistrement": "120203",
-      "champ": "changement_methode.brut",
-      "egal": "x",
-      "pourquoi": "Le libellé est coupé sur deux lignes, la valeur est entre les deux."
     },
     {
       "bloc": "p003-b02",
@@ -169,53 +37,6 @@
       "champ": "entrees[1].niveau",
       "egal": 2,
       "pourquoi": "Même retrait que la partie, corps plus petit : sous-entrée."
-    },
-    {
-      "trouver": "[2] En application de l’articl",
-      "type": "note",
-      "champ": "numero",
-      "egal": "2",
-      "pourquoi": "Trois notes imprimées à la suite dans un même bloc du PDF : chaque « [n] » ouvre une note."
-    },
-    {
-      "trouver": "[3] En application de la loi o",
-      "type": "note",
-      "champ": "numero",
-      "egal": "3",
-      "pourquoi": "Trois notes imprimées à la suite dans un même bloc du PDF : chaque « [n] » ouvre une note."
-    },
-    {
-      "bloc": "p015-t2",
-      "champ": "pages",
-      "egal": [
-        15,
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22
-      ],
-      "pourquoi": "Bilan des mesures recollé sur huit pages malgré la légende réimprimée sur chaque page (repeated_caption)."
-    },
-    {
-      "trouver": "suivant leur création, par les sociétés créées entre le 1er juillet 2007",
-      "champ": "id",
-      "egal": "p015-t2",
-      "pourquoi": "En haut de la page 16, la rangée 300111 était coupée en deux : son début passait dans l’en-tête. Il est rendu à sa rangée (starts_split_row), d’une seule cellule."
-    },
-    {
-      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022",
-      "champ": "texte",
-      "egal": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022",
-      "pourquoi": "Règle lettres-espacees : sur la couverture, la ligne en lettres espacées retrouve ses mots, séparés d’après la position des lettres. Règle annee-verticale : l’année écrite à la verticale à sa droite la termine."
-    },
-    {
-      "trouver_exact": "ANNEXE AU PROJET DE LOI DE FINANCES POUR 2022",
-      "champ": "niveau",
-      "egal": 1,
-      "pourquoi": "Couverture : la ligne et son année forment un titre de premier niveau, comme sur la page."
     }
   ]
 }

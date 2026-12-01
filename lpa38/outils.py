@@ -3,11 +3,9 @@
     page <doc-id> <n> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
                                                 une page : couverture, blocs, tableaux ; texte brut, lignes avec
                                                 position et style, filets dessinés (pour une règle du parseur)
-    diff-corpus [<doc-id>…] [--max 40]          ce que la sortie a changé depuis le dernier commit, bloc par bloc
-    attentes-trier <doc-id> [--retirer …]       lister les attentes numérotées, en retirer
-    attentes-ajouter <doc-id> '<json>'… | --lot f.jsonl     ajouter des attentes vérifiées sur la sortie
+    diff-corpus [<doc-id>…] [--max n]           ce que la sortie a changé depuis le dernier commit, blocs appariés par contenu
 
-`catalogue_ajouter` et `attentes_proposer` servent à `lpa38 ingerer`.
+`catalogue_ajouter` et `attentes_minimales` servent à `lpa38 ingerer`.
 """
 
 import collections
@@ -165,7 +163,72 @@ def _rows_diff(old, new, label, out, limit):
                    f"{[_short(list(r), 60) for r in old[i1:i2]][:3]} -> {[_short(list(r), 60) for r in new[j1:j2]][:3]}")
 
 
-def diff_corpus(entries, root, doc_dir, limit=40):
+_ID = re.compile(r"^p\d{3}-[a-z]\d+$")
+
+
+def _ids(v, f):
+    """`v` où chaque identifiant de bloc passe par `f` (cible d'un sommaire, tableau d'un bloc…)."""
+    if isinstance(v, str):
+        return f(v) if _ID.match(v) else v
+    if isinstance(v, list):
+        return [_ids(x, f) for x in v]
+    if isinstance(v, dict):
+        return {k: _ids(x, f) for k, x in v.items()}
+    return v
+
+
+def _contenu(b, tables):
+    """Le bloc sans sa place (id, bbox), avec son tableau : ce qui doit rester stable."""
+    c = {k: v for k, v in b.items() if k not in ("id", "bbox")}
+    if b["type"] == "tableau":
+        t = {k: v for k, v in tables.get(b["id"], {}).items() if k not in ("id", "bbox")}
+        c = {k: v for k, v in c.items() if k not in t}  # un champ du tableau ne se lit qu'une fois
+        c["_tableau"] = t
+    return c
+
+
+def _apparier(old, new, old_tables, new_tables):
+    """Apparie les blocs par contenu, dans l'ordre : une renumérotation n'est pas un changement.
+    Rend les paires (ancien, nouveau), les retirés et les ajoutés."""
+    sig = lambda b, t: json.dumps(_ids(_contenu(b, t), lambda _: "#"), ensure_ascii=False, sort_keys=True)
+    sa, sb = [sig(b, old_tables) for b in old], [sig(b, new_tables) for b in new]
+    pairs, gone, added = [], [], []
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, sa, sb, autojunk=False).get_opcodes():
+        if tag == "equal":
+            pairs += zip(old[i1:i2], new[j1:j2])
+            continue
+        # Bloc modifié : on l'apparie à un bloc du même type, au même rang dans le passage.
+        ta, tb = [b["type"] for b in old[i1:i2]], [b["type"] for b in new[j1:j2]]
+        for t2, k1, k2, l1, l2 in difflib.SequenceMatcher(None, ta, tb, autojunk=False).get_opcodes():
+            a, b = old[i1 + k1:i1 + k2], new[j1 + l1:j1 + l2]
+            n = min(len(a), len(b)) if t2 in ("equal", "replace") else 0
+            pairs += zip(a[:n], b[:n])
+            gone += a[n:]
+            added += b[n:]
+    return pairs, gone, added
+
+
+def _diff_tableau(label, ta, tb, out, counts):
+    sub = []
+    for k in sorted(set(ta) | set(tb)):
+        if k == "valeurs" and k not in ta:
+            counts["valeurs"] += 1  # champ nouveau : résumé en une ligne, pas tableau par tableau
+            continue
+        if k == "valeurs" and ta.get("lignes") != tb.get("lignes"):
+            continue  # reflet des cellules : le changement de `lignes` le dit déjà
+        if k in ("lignes", "en_tetes") and isinstance(ta.get(k), list) and isinstance(tb.get(k), list):
+            _rows_diff(ta[k], tb[k], k, sub, None)
+        elif ta.get(k) != tb.get(k):
+            sub.append(f"    {k} : {_short(ta.get(k), 90)} -> {_short(tb.get(k), 90)}")
+    if sub:
+        out.append(f"  ~ {label} tableau :")
+        out.extend(sub)
+
+
+def diff_corpus(entries, root, doc_dir, limit=None):
+    """Ce que la sortie a changé depuis le dernier commit. Les blocs sont appariés par contenu :
+    une renumérotation seule est comptée, pas listée. Tout le reste est à relire."""
+    total = 0
     for entry in entries:
         d = doc_dir(entry)
         rel = os.path.relpath(d, root)
@@ -173,42 +236,33 @@ def diff_corpus(entries, root, doc_dir, limit=40):
         if old_blocks is None:
             print(f"{entry['id']} : nouveau document (pas dans le dernier commit)")
             continue
-        old = {b["id"]: b for b in map(json.loads, old_blocks.splitlines()) if b}
-        new = {b["id"]: b for b in map(json.loads, open(os.path.join(d, "blocs.jsonl")))}
-        out, added_vals = [], 0
+        old = [json.loads(l) for l in old_blocks.splitlines() if l]
+        new = [json.loads(l) for l in open(os.path.join(d, "blocs.jsonl"))]
         old_tables_txt = _git_show(root, f"{rel}/{sortie.TABLES}")
         old_tables = sortie.parse_tables(old_tables_txt) if old_tables_txt is not None else {}
         new_tables = sortie.load_tables(d)
-        for i in sorted(set(old) - set(new)):
-            out.append(f"  - {i} retiré ({old[i]['type']}) : {_short(old[i].get('texte', ''), 80)}")
-        for i in sorted(set(new) - set(old)):
-            out.append(f"  + {i} ajouté ({new[i]['type']}) : {_short(new[i].get('texte', ''), 80)}")
-        for i in sorted(set(old) & set(new)):
-            a, b = old[i], new[i]
+        pairs, gone, added = _apparier(old, new, old_tables, new_tables)
+        idmap = {a["id"]: b["id"] for a, b in pairs}
+        out, counts = [], collections.Counter()
+        for b in gone:
+            out.append(f"  - {b['id']} retiré ({b['type']}) : {_short(b.get('texte', ''), 80)}")
+        for b in added:
+            out.append(f"  + {b['id']} ajouté ({b['type']}) : {_short(b.get('texte', ''), 80)}")
+        for a, b in pairs:
+            label = b["id"] if a["id"] == b["id"] else f"{a['id']}->{b['id']}"
+            ca = _ids(_contenu(a, old_tables), lambda i: idmap.get(i, i))
+            cb = _contenu(b, new_tables)
+            if ca == cb:
+                counts["renumerotes"] += a["id"] != b["id"]
+                continue
             if b["type"] == "tableau":
-                ta, tb = old_tables.get(i, {}), new_tables[i]
-                if ta != tb:
-                    sub = []
-                    for k in sorted(set(ta) | set(tb)):
-                        if k == "valeurs" and k not in ta:
-                            added_vals += 1  # champ nouveau : résumé en une ligne, pas tableau par tableau
-                            continue
-                        if k == "valeurs" and ta.get("lignes") != tb.get("lignes"):
-                            continue  # reflet des cellules : le changement de `lignes` le dit déjà
-                        if k in ("lignes", "en_tetes") and isinstance(ta.get(k), list) and isinstance(tb.get(k), list):
-                            _rows_diff(ta[k], tb[k], k, sub, limit)
-                        elif ta.get(k) != tb.get(k):
-                            sub.append(f"    {k} : {_short(ta.get(k), 90)} -> {_short(tb.get(k), 90)}")
-                    if sub:
-                        out.append(f"  ~ {i} tableau :")
-                        out.extend(sub)
-            if a != b:
-                for k in sorted(set(a) | set(b)):
-                    if a.get(k) != b.get(k) and k not in ("bbox",):
-                        x, y = a.get(k), b.get(k)
-                        if isinstance(x, str) and isinstance(y, str):
-                            x, y = _window(x, y)
-                        out.append(f"  ~ {i} {k} : {_short(x, 90)} -> {_short(y, 90)}")
+                _diff_tableau(label, ca.pop("_tableau", {}), cb.pop("_tableau", {}), out, counts)
+            for k in sorted(set(ca) | set(cb)):
+                x, y = ca.get(k), cb.get(k)
+                if x != y and k != "_tableau":
+                    if isinstance(x, str) and isinstance(y, str):
+                        x, y = _window(x, y)
+                    out.append(f"  ~ {label} {k} : {_short(x, 90)} -> {_short(y, 90)}")
         rp = "enregistrements.jsonl"
         old_r = _git_show(root, f"{rel}/{rp}")
         if old_r is not None and os.path.exists(os.path.join(d, rp)):
@@ -222,13 +276,20 @@ def diff_corpus(entries, root, doc_dir, limit=40):
                     for k in sorted(set(ra[num]) | set(rb[num])):
                         if ra[num].get(k) != rb[num].get(k):
                             out.append(f"  ~ fiche {num} {k} : {_short(ra[num].get(k), 80)} -> {_short(rb[num].get(k), 80)}")
-        if added_vals:
-            out.insert(0, f"  (champ « valeurs » ajouté à {added_vals} tableau(x))")
-        print(f"{entry['id']} : {len(out)} changement(s)" + (" (aucun)" if not out else ""))
+        notes = []
+        if counts["renumerotes"]:
+            notes.append(f"{counts['renumerotes']} bloc(s) renuméroté(s) sans autre changement")
+        if counts["valeurs"]:
+            notes.append(f"champ « valeurs » ajouté à {counts['valeurs']} tableau(x)")
+        total += len(out)
+        if not out and not notes:
+            continue
+        print(f"{entry['id']} : {len(out)} changement(s) à relire" + (f" ({' ; '.join(notes)})" if notes else ""))
         for line in out[:limit]:
             print(line)
-        if len(out) > limit:
-            print(f"  … {len(out) - limit} de plus (--max {len(out)})")
+        if limit is not None and len(out) > limit:
+            print(f"  … {len(out) - limit} de plus (sans --max : tout)")
+    print(f"Total : {total} changement(s) à relire, dans {len(entries)} document(s) comparés.")
     return 0
 
 
@@ -301,20 +362,9 @@ def catalogue_ajouter(root, new_id, from_id):
     return 0
 
 
-# ---------------------------------------------------------------- attentes
+# ---------------------------------------------------------------- attentes et cibles
 
 ROW_PATH = re.compile(r"^lignes\[(\d+)\]\[(\d+)\](.*)$")
-
-
-def _load_doc(root, entry):
-    out = os.path.join(root, "corpus", entry["collection"], entry["id"])
-    blocks = [json.loads(l) for l in open(os.path.join(out, "blocs.jsonl"))]
-    tables = sortie.load_tables(out)
-    for b in blocks:
-        if b["type"] == "tableau":
-            b["tableau"] = tables[b["id"]]
-    rp = os.path.join(out, "enregistrements.jsonl")
-    return blocks, ([json.loads(l) for l in open(rp)] if os.path.exists(rp) else [])
 
 
 def _ok(e, blocks, records):
@@ -360,87 +410,26 @@ def stabiliser(e, blocks, records):
     return new if _ok(new, blocks, records)["ok"] else e
 
 
-def _equivalent(src_block, blocks):
-    """Le bloc du nouveau document qui ressemble le plus à `src_block` (même type), et la ressemblance."""
-    ref = attentes_mod.searchable(src_block)[:400]
-    best, score = None, 0.0
-    for b in blocks:
-        if b["type"] != src_block["type"]:
-            continue
-        sm = difflib.SequenceMatcher(None, ref, attentes_mod.searchable(b)[:400], autojunk=False)
-        if sm.quick_ratio() <= score:
-            continue
-        r = sm.ratio()
-        if r > score:
-            best, score = b, r
-    return best, score
+def attentes_minimales(root, entry, blocks, records):
+    """Écrit les attentes d'un document qui entre : le nombre de fiches et le nombre d'entrées du sommaire.
 
-
-def _minimales(blocks, records, have):
-    """Les deux attentes minimales qu'aucune édition voisine ne donne : le nombre de fiches et le sommaire.
-
-    Elles sont tirées de la sortie actuelle : l'agent les vérifie sur le PDF (nombre de fiches, entrées
-    du sommaire) avant de rendre compte.
+    Ce sont des faits du PDF, pas une photo de la sortie : l'agent les vérifie sur le PDF. Après
+    l'entrée, la sortie commitée fait foi, et `diff-corpus` montre tout changement.
     """
     out = []
-    has = lambda pred: any(pred(e) for e in have)
-    if records and not has(lambda e: e.get("compte") == "enregistrements"):
+    if records:
         out.append({"compte": "enregistrements", "egal": len(records), "pourquoi": "Toutes les fiches sont lues."})
     som = [b for b in blocks if b["type"] == "sommaire"]
-    if som and not has(lambda e: e.get("champ", "").startswith("entrees")):
-        out.append({"bloc": som[0]["id"], "champ": "entrees", "longueur": len(som[0]["entrees"]),
-                    "pourquoi": "Toutes les entrées du sommaire sont lues."})
-    return out
-
-
-def attentes_proposer(root, entry, from_id, blocks, records):
-    """Attentes de départ d'un document : celles de l'édition voisine qui passent, et les minimales.
-
-    Une attente de l'édition voisine est reprise si elle passe telle quelle, ou si elle passe sur le
-    bloc le plus ressemblant (identifiant changé). Sinon elle n'est **pas** reprise : sa valeur et son
-    `pourquoi` décrivent l'autre édition. La commande la liste, parce qu'une attente qui protégeait une
-    règle du parseur et qui échoue ici peut signaler un défaut de ce document.
-    """
-    dest = attentes_mod.path_for(entry["id"], root)
-    src = attentes_mod.load(from_id, root) if from_id else []
-    if from_id and not src:
-        sys.exit(f"pas d'attentes pour {from_id}.")
-    src_blocks = []
-    if from_id:
-        cat = {d["id"]: d for d in json.load(open(os.path.join(root, "catalogue.json")))["documents"]}
-        if from_id in cat:
-            src_blocks, _ = _load_doc(root, cat[from_id])
-    src_by_id = {b["id"]: b for b in src_blocks}
-    out, dropped, moved = [], [], 0
-    for e in src:
-        r = _ok(e, blocks, records)
-        if r["ok"]:
-            out.append(stabiliser(e, blocks, records))
-            continue
-        if "bloc" in e and e["bloc"] in src_by_id:
-            twin, score = _equivalent(src_by_id[e["bloc"]], blocks)
-            if twin is not None and score >= 0.5 and twin["id"] != e["bloc"]:
-                cand = dict(e, bloc=twin["id"])
-                if _ok(cand, blocks, records)["ok"]:
-                    out.append(stabiliser(cand, blocks, records))
-                    moved += 1
-                    continue
-        dropped.append((e, r["detail"]))
-    mins = _minimales(blocks, records, out)
-    out.extend(mins)
-    with open(dest, "w") as f:
+    if som:
+        out.append({"bloc": som[0]["id"], "champ": "entrees",
+                    "longueur": len(som[0]["entrees"]), "pourquoi": "Toutes les entrées du sommaire sont lues."})
+    if not out:
+        return 0
+    with open(attentes_mod.path_for(entry["id"], root), "w") as f:
         json.dump({"document": entry["id"], "attentes": out}, f, ensure_ascii=False, indent=2)
         f.write("\n")
-    print(f"{os.path.relpath(dest, root)} : {len(out)} attente(s), dont {len(out) - len(mins) - moved} reprise(s)"
-          f" telle(s) quelle(s), {moved} sur un bloc renuméroté, {len(mins)} minimale(s).")
-    for e in mins:
-        print(f"  à vérifier sur le PDF : {e.get('compte') or e.get('bloc')} {e.get('champ', '')} ="
-              f" {e.get('egal', e.get('longueur'))}")
-    if dropped:
-        print(f"Non reprises ({len(dropped)}) : regarde celles qui protègent une règle du parseur.")
-        for e, why in dropped:
-            cible = e.get("bloc") or e.get("enregistrement") or e.get("trouver") or e.get("compte")
-            print(f"  - {_short(cible, 40)} {e.get('champ', '')} — {_short(why, 90)} — {_short(e.get('pourquoi', ''), 90)}")
+    for e in out:
+        print(f"à vérifier sur le PDF : {e.get('compte') or 'sommaire'} = {e.get('egal', e.get('longueur'))}")
     return 0
 
 
@@ -454,53 +443,6 @@ def _ranges(spec):
         elif part:
             out.add(int(part))
     return out
-
-
-def attentes_trier(root, entry, retirer=None):
-    """Retire des attentes par leur numéro ; sans option, liste les attentes numérotées."""
-    path = attentes_mod.path_for(entry["id"], root)
-    data = json.load(open(path))
-    items = data["attentes"]
-    rm = _ranges(retirer)
-    bad = [n for n in rm if not 1 <= n <= len(items)]
-    if bad:
-        sys.exit(f"numéros hors liste : {sorted(bad)} (1 à {len(items)})")
-    if rm:
-        data["attentes"] = [e for n, e in enumerate(items, 1) if n not in rm]
-        with open(path, "w") as f:
-            json.dump(data, f, ensure_ascii=False, indent=2)
-            f.write("\n")
-        print(f"{len(rm)} retirée(s) ; {len(data['attentes'])} attente(s). Les numéros ont changé.")
-    for n, e in enumerate(data["attentes"], 1):
-        cible = e.get("bloc") or e.get("enregistrement") or e.get("trouver") or e.get("compte")
-        print(f"  {n:3d} {_short(cible, 40)} {e.get('champ', '')} — {_short(e.get('pourquoi', ''), 100)}")
-    return 0
-
-
-def attentes_ajouter(root, entry, specs, blocks, records):
-    """Ajoute des attentes, après les avoir vérifiées sur la sortie actuelle (tout ou rien)."""
-    errors, good = [], []
-    for n, e in enumerate(specs, 1):
-        if not e.get("pourquoi"):
-            errors.append(f"  {n} : « pourquoi » manque")
-            continue
-        r = _ok(e, blocks, records)
-        if not r["ok"]:
-            errors.append(f"  {n} : {r['cible']} — {r['detail']}")
-        else:
-            good.append(stabiliser(e, blocks, records))
-    if errors:
-        sys.exit("aucune attente ajoutée :\n" + "\n".join(errors))
-    path = attentes_mod.path_for(entry["id"], root)
-    data = json.load(open(path)) if os.path.exists(path) else {"document": entry["id"], "attentes": []}
-    data["attentes"].extend(good)
-    with open(path, "w") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-    for e in good:
-        print(f"  + {json.dumps(e, ensure_ascii=False)[:160]}")
-    print(f"{len(good)} attente(s) ajoutée(s) ; {len(data['attentes'])} au total.")
-    return 0
 
 
 def regles(entries, doc_dir):

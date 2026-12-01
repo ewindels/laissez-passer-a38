@@ -2,62 +2,15 @@
   "document": "plf-2010-vm-t2",
   "attentes": [
     {
-      "compte": {
-        "type": "sommaire"
-      },
-      "egal": 1,
-      "pourquoi": "Un seul sommaire."
-    },
-    {
       "bloc": "p003-b02",
       "champ": "entrees[0].niveau",
       "egal": 1,
       "pourquoi": "Même retrait que l’entrée suivante, corps différent (10 pt contre 9 pt) : le niveau se lit au corps."
     },
     {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Présentation générale"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages 5 à 37) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
-      "compte": {
-        "type": "paragraphe",
-        "texte": "Liste des dépenses fiscales"
-      },
-      "egal": 0,
-      "pourquoi": "L’en-tête courant sur plusieurs lignes (pages des fiches) est marqué entete-page : aucune de ses lignes ne reste en paragraphe."
-    },
-    {
       "compte": "enregistrements",
       "egal": 586,
       "pourquoi": "Libellé et valeur sur deux lignes distinctes (libellé en italique à gauche) : toutes les mesures sont lues."
-    },
-    {
-      "enregistrement": "100105",
-      "champ": "references[0].entite",
-      "egal": "cgi:156-II-2°-ter",
-      "pourquoi": "« Réf. CGI : » imprimé après sa valeur dans le PDF : la rangée se lit de gauche à droite."
-    },
-    {
-      "enregistrement": "100105",
-      "champ": "chiffrages[2].annee",
-      "egal": 2010,
-      "pourquoi": "Années lues dans l’en-tête de colonnes réimprimé sur chaque page."
-    },
-    {
-      "bloc": "p013-t1",
-      "champ": "notes",
-      "contient": "*NB : à noter que ce chiffre de 506 prend en compte l’ensemble des dépenses fiscales recensées dans la partie V de la présente annexe et inclut donc :",
-      "pourquoi": "Règle renvoi-entre-tableau-et-note : le renvoi 8 en bas de la page 13 ne sépare pas le tableau par mission, recollé sur la page 14, de sa note « *NB » (appel « 506* »)."
-    },
-    {
-      "enregistrement": "110201",
-      "champ": "missions_subsidiaires.missions[1].programme",
-      "egal": "P177",
-      "pourquoi": "Les missions subsidiaires sont séparées par « ; » : parse_missions_subsidiaires lit chacune comme une mission principale, code de programme compris."
     }
   ]
 }
