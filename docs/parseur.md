@@ -63,6 +63,7 @@
 | Rangées mal découpées, groupe pleine largeur qui coupe la grille | `grid_rows`, `_band_row` ; `thin_segments` | `parseur/grilles.py` ; `parseur/source.py` |
 | En-tête trop long ou trop court, colonnes mal nommées | `header_row_count`, `merge_header`, `make_table` | `parseur/tableaux.py` |
 | Tableau sans valeurs ni en-tête imprimé (application outre-mer) : sa première rangée lue comme en-tête ; elle est une rangée de données quand ses cellules sont redites plus bas, reprises par « Idem », ou fusionnées à côté de libellés seuls (règle `premiere-rangee-repetee-sans-entete`) | `repeats_in_body` | `parseur/tableaux.py` |
+| Tableau sans valeurs dont la première rangée porte un code (numéro de mesure : liste de mesures, suite d'un tableau) : pas d'en-tête (règle `code-en-premiere-rangee-sans-entete`) | `header_row_count` | `parseur/tableaux.py` |
 | Rangée de groupe, note de tableau | `is_group_row`, `set_groups`, `TABLE_NOTE` | `parseur/tableaux.py` |
 | Note « * … » imprimée sous le tableau, hors de sa grille, restée en paragraphe | `attach_table_notes`, `STAR_NOTE` (appelé dans `build.py`) | `parseur/recollement.py` |
 | Rangée de groupe pleine largeur rangée dans une colonne du milieu, ou restée dans l'en-tête | `spanning_group_rows` | `parseur/grilles.py` |
