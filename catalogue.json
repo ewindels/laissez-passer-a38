@@ -911,6 +911,384 @@
       },
       "parseur": "",
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2027-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2027-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2010-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2010",
+      "emetteur": "gouvernement",
+      "millesime": 2010,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2010-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2011-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2011",
+      "emetteur": "gouvernement",
+      "millesime": 2011,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2011-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2012-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2012",
+      "emetteur": "gouvernement",
+      "millesime": 2012,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2012-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2013-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2013",
+      "emetteur": "gouvernement",
+      "millesime": 2013,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2013-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2014-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2014",
+      "emetteur": "gouvernement",
+      "millesime": 2014,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2014-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2015-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2015",
+      "emetteur": "gouvernement",
+      "millesime": 2015,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2015-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2016-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2016",
+      "emetteur": "gouvernement",
+      "millesime": 2016,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2016-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2017-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2017",
+      "emetteur": "gouvernement",
+      "millesime": 2017,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2017-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2018-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2018-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2019-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2019",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2019-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2020-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2020",
+      "emetteur": "gouvernement",
+      "millesime": 2020,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2020-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2021-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2021",
+      "emetteur": "gouvernement",
+      "millesime": 2021,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2021-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2022-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2022",
+      "emetteur": "gouvernement",
+      "millesime": 2022,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2022-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2023-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2023-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2024-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2024-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2025-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2025-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "plf-2026-ep",
+      "collection": "plf/evaluations-prealables",
+      "titre": "Évaluations préalables des articles du projet de loi",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sources/_communes/budget-etat/plf2026-ep.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     }
   ]
 }
