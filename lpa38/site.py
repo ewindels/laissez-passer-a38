@@ -147,7 +147,7 @@ def _block_html(b, tables, in_card, rec_by_champs, doc_id):
     return f'<div {attrs}>{gutter}{inner}</div>'
 
 
-def _reader(meta, blocks, tables, records, page_sizes, has_data=False):
+def _reader(meta, blocks, tables, records, page_sizes, has_data=False, fiche_liens=None):
     doc_id = meta["id"]
     rec_by_champs = {}
     for r in records:
@@ -170,6 +170,8 @@ def _reader(meta, blocks, tables, records, page_sizes, has_data=False):
         elif in_card and b["type"] not in ("entete-page", "pied-page"):
             flag = True
         body.append(_block_html(b, tables, flag, rec_by_champs, doc_id))
+        if flag == "title" and fiche_liens and b["id"] in fiche_liens:
+            body.append(fiche_liens[b["id"]])
         if b["type"] == "titre" and b["id"] not in card_titles and b["niveau"] <= 4:
             toc.append(f'<li class="toc-l{b["niveau"]}"><a href="#{b["id"]}">{esc(b["texte"])}</a></li>')
 
@@ -195,6 +197,7 @@ def _reader(meta, blocks, tables, records, page_sizes, has_data=False):
     <span>{p["pages"]} pages</span>
     <span>Émetteur : {esc(meta["emetteur"])}</span>
     <span class="mono">{esc(doc_id)}</span>
+    <a href="../../c/{esc(meta["collection"])}/index.html">Collection</a>
   </p>
   <p class="links">
     {official}
@@ -259,9 +262,11 @@ def _reader(meta, blocks, tables, records, page_sizes, has_data=False):
 
 
 def build_site(entries, root):
+    from . import site_series  # import tardif : `site_series` importe `lpa38.site`
     dist = os.path.join(root, "dist", "site")
     os.makedirs(dist, exist_ok=True)
     shutil.copytree(ASSETS, os.path.join(dist, "assets"), dirs_exist_ok=True)
+    series = site_series.charger(root)
     cards = []
     for e in entries:
         out = os.path.join(root, "corpus", e["collection"], e["id"])
@@ -286,18 +291,26 @@ def build_site(entries, root):
         if has_data:
             parseur_c.site(d, meta, records)
         with open(os.path.join(d, "index.html"), "w") as f:
-            f.write(_reader(meta, blocks, tables, records, sizes, has_data))
+            f.write(_reader(meta, blocks, tables, records, sizes, has_data,
+                            site_series.liens_fiches(series, e["id"])))
         cards.append(
             f'<li><a href="d/{esc(e["id"])}/index.html"><strong>{esc(meta["titre"])}</strong></a>'
             f'<br><span>{esc(meta.get("sous_titre") or "")} · {meta["provenance"]["pages"]} pages · '
             f'{len(records)} fiches · <span class="badge badge-{esc(meta["verification"]["statut"])}">'
             f'{esc(STATUTS.get(meta["verification"]["statut"]))}</span></span></li>')
         print(f"site : {e['id']} -> {os.path.relpath(d, root)}")
+    entites = site_series.build(dist, root, series)
     index = f"""
 <main class="home">
-  <h1>Documents</h1>
-  <p class="intro">Prototype. Chaque document est transcrit depuis son PDF officiel, avec l'adresse de chaque passage et l'image de la page d'origine.</p>
+  <h1>Laissez-passer A38</h1>
+  <p class="intro">Prototype. Chaque document est transcrit depuis son PDF officiel, avec l'adresse de chaque passage et l'image de la page d'origine. Les séries suivent chaque dépense fiscale, mission et impôt d'une édition à l'autre ; chaque chiffre renvoie à son passage.</p>
+  {entites}
+  <h2>Documents</h2>
   <ul class="doc-list">{''.join(cards)}</ul>
 </main>"""
     with open(os.path.join(dist, "index.html"), "w") as f:
-        f.write(_layout("Documents", index, 0))
+        f.write(_layout("Accueil", index, 0))
+    casses = site_series.verifier_liens(dist)
+    print(f"site : {len(casses)} liens internes cassés")
+    for page, lien in casses[:20]:
+        print(f"  {page} -> {lien}")

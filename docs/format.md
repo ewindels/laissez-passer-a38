@@ -89,6 +89,10 @@ plf-2026-vm-t2#p061-b04
 
 Sur le site : `d/plf-2026-vm-t2/#p061-b04`.
 
+### Les pages tirées des séries
+
+Le site a aussi une page par clé de série (section 9), à une adresse dérivée de la clé : `df/<numéro-clé>/` (`df:920301-2020` → `df/920301-2020/`), `mission/<libellé>/`, `impot/<libellé>/` (une ligne « dont » garde son `/` : `impot/impot-sur-le-revenu/dont-credit-d-impot/`), et une page par collection, `c/<collection>/`. Comme la clé, l'adresse d'une dépense fiscale peut changer quand le référentiel relie une renumérotation. Chaque chiffre de ces pages renvoie à son tableau ou à son bloc dans la page du document ; chaque fiche du VM tome II renvoie à sa dépense fiscale, sa mission et son impôt. `lpa38 site` vérifie, à la fin, que chaque lien interne mène à un fichier et à une ancre qui existent.
+
 ## 4. `document.json`
 
 ```json
