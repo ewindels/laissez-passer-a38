@@ -31,6 +31,8 @@
    Juste après les corrections, `controles.table_values` calcule les `valeurs` de chaque tableau.
 8. L'écriture de `corpus/…` : `blocs.jsonl`, `tableaux.jsonl` (`sortie.py`), `enregistrements.jsonl`, `texte.md` (`markdown.py`), `controles.json`, `document.json`.
 
+`build()` ne lit que le PDF et la surcouche, jamais les autres documents. Après les constructions, `lpa38 build` lance la passe de collection (`rapprochements.passe`) sur chaque collection touchée : `continuite-collection`, `rapprochement-editions`, les `liens` et le statut final, réécrits dans `document.json`, `controles.json` et `texte.md` de chaque édition.
+
 ## Où vit chaque règle
 
 | Symptôme dans la sortie | Fonction | Fichier |
@@ -102,7 +104,7 @@
 | Contrôles `totaux-tableaux` (et ses totaux reconnus), `continuite-collection`, `pagination` (et ses pages reconnues) | `controles.py` |
 | `totaux-tableaux` : sous-totaux implicites d'une nomenclature (rangée égale à la somme des suivantes), repliés avant de sommer | `_collapse` dans `controles.py` |
 | `totaux-tableaux` : total de section imprimé sur plusieurs pages (« Total Divers »), lu comme la somme des intitulés en capitales des tableaux précédents jusqu'au dernier total | `_section_rows`, `_is_heading` dans `controles.py` |
-| Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; fiches voisines lues par `fiches_voisines` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py`, `__main__.py` ; champs comparés : `CHAMPS_STABLES` du parseur de collection (`collection/vm_t2/coherence.py`) |
+| Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; passe de collection, après les constructions : `passe` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py` ; champs comparés : `CHAMPS_STABLES` du parseur de collection (`collection/vm_t2/coherence.py`) |
 | Coquilles de forme (zéro de tête, œ et ε mal encodés), corrigées d'office au build si le PDF imprime le passage | `coquilles.py` (`appliquer`), `build.py` |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |

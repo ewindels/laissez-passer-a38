@@ -8,7 +8,7 @@ import shutil
 
 import pymupdf
 
-from . import __version__, admission, controles, coquilles, corrections, depot, rapprochements, collection, \
+from . import __version__, admission, controles, coquilles, corrections, depot, collection, \
     signalements, sortie
 from .markdown import render_markdown
 from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
@@ -63,9 +63,9 @@ def assign_ids(items, pno):
         it["page"] = pno
 
 
-def build(entry, root, voisins=None, fiches_voisines=None):
-    """`voisins` : {doc-id: numéros des fiches} des éditions liées, lus dans corpus/ (continuité de collection).
-    `fiches_voisines` : les fiches des éditions précédente et suivante (rapprochement des éditions)."""
+def build(entry, root):
+    """Ne lit que le PDF et la surcouche (`corrections/`, `signalements/`), jamais les autres documents :
+    les contrôles entre éditions viennent après, dans la passe de collection (`rapprochements.passe`)."""
     src = depot.source_path(root, entry["fichier_local"])
     regles.releve()  # remet le compteur à zéro
     doc = pymupdf.open(src)
@@ -190,7 +190,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
     # (surcouche) : toutes après le travail du parseur.
     corr = corrections.load(entry["id"], root)
     rederiver = getattr(parser, "rederiver", None)
-    coq = coquilles.appliquer(blocks, records, voisins or {}, page_texts, rederiver)
+    coq = coquilles.appliquer(blocks, records, page_texts, rederiver)
     corr_res = corrections.apply(corr, blocks, records, rederiver)
     for b in blocks:
         if b["type"] == "tableau":
@@ -202,12 +202,6 @@ def build(entry, root, voisins=None, fiches_voisines=None):
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
     tot_check, tot_ecarts = controles.totaux_tableaux(blocks, reconnus)
     checks.append(tot_check)
-    continuite_check, continuite = controles.continuite_collection(entry, records, blocks, voisins or {})
-    checks.append(continuite_check)
-    rap_check, rap = rapprochements.rapprochement_editions(
-        entry, records, blocks, fiches_voisines or {}, getattr(parser, "CHAMPS_STABLES", None),
-        reconnus)
-    checks.append(rap_check)
     details_parseur = {}
     for check, key, details in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
         checks.append(check)
@@ -222,9 +216,6 @@ def build(entry, root, voisins=None, fiches_voisines=None):
         "pagination": (len([p for p in empty_pages if p not in known_pages]), doc.page_count),
         "ordre-lecture": (len(card_warn), len(records)),
         "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts if not e.get("reconnu")}), sum(1 for b in blocks if b["type"] == "tableau")),
-        "continuite-collection": (1, 0) if continuite.get("trop_peu") else
-            (len(continuite.get("zero_de_tete", [])) + len(continuite.get("longueur_anormale", [])), len(records)),
-        "rapprochement-editions": rapprochements.mesure(rap),
         "coherence-chiffrages": (len([e for e in details_parseur.get("chiffrages", []) if not e.get("reconnu")]),
                                  len(records)),
     }
@@ -262,7 +253,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
             **({"profil": profil_change} if profil_change else {}),
         },
         "verification": {"statut": statut, "controles": checks},
-        "liens": entry.get("liens", []),
+        "liens": [],  # éditions voisines : passe de collection
         "a_completer": entry.get("a_completer", []),
     }
 
@@ -301,8 +292,8 @@ def build(entry, root, voisins=None, fiches_voisines=None):
         f.write(render_markdown(meta, blocks, records))
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
-                   "corrections": corr_res, "coquilles": coq, "totaux": tot_ecarts, "continuite": continuite,
-                   "rapprochements": rap,
+                   "corrections": corr_res, "coquilles": coq, "totaux": tot_ecarts, "continuite": {},
+                   "rapprochements": {},  # passe de collection
                    **details_parseur, "signalements": sig_res, "regles": regles_res},
                   f, ensure_ascii=False, indent=1)
     source.flush_table_cache()

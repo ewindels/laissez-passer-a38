@@ -19,10 +19,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2025-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2027-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -44,10 +40,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2024-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2026-vm-t2" }
-      ],
       "a_completer": ["date_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -69,10 +61,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2023-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2025-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -94,10 +82,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2022-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2024-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -119,10 +103,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2021-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2023-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -144,10 +124,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2020-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2022-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -169,10 +145,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2019-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2021-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -194,10 +166,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2018-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2020-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -219,10 +187,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2017-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2019-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -244,10 +208,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2016-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2018-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -269,10 +229,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2015-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2017-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -294,10 +250,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2014-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2016-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -319,10 +271,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2013-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2015-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -344,10 +292,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2012-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2014-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -369,10 +313,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2011-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2013-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -394,10 +334,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2010-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2012-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -419,10 +355,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2009-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2011-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -444,10 +376,6 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2008-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2010-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -472,10 +400,6 @@
       "profil": {
         "header_margin": 85.0
       },
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2007-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2009-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -500,10 +424,6 @@
       "profil": {
         "header_margin": 85.0
       },
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2006-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2008-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -528,10 +448,6 @@
       "profil": {
         "header_margin": 85.0
       },
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2005-vm-t2" },
-        { "type": "edition-suivante", "cible": "plf-2007-vm-t2" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -553,10 +469,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2025-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2027-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -578,10 +490,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2026-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2028-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -603,10 +511,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2024-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2026-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -628,10 +532,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2023-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2025-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -653,10 +553,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2022-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2024-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -678,10 +574,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2021-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2023-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -703,10 +595,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2020-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2022-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -728,10 +616,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2019-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2021-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -753,10 +637,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2018-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2020-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -778,10 +658,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2017-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2019-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -803,10 +679,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2016-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2018-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -828,10 +700,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2015-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2017-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -853,10 +721,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2014-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2016-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -878,10 +742,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2013-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2015-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -903,10 +763,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2012-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2014-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -928,10 +784,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2011-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2013-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -953,10 +805,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2010-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2012-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -978,10 +826,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2009-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2011-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -1003,10 +847,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2008-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2010-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -1028,10 +868,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2007-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2009-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -1053,10 +889,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2006-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2008-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -1078,10 +910,6 @@
         "texte_integral": true
       },
       "parseur": "",
-      "liens": [
-        { "type": "edition-precedente", "cible": "plf-2005-vm-t1" },
-        { "type": "edition-suivante", "cible": "plf-2007-vm-t1" }
-      ],
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     }
   ]

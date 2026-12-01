@@ -1,13 +1,15 @@
 """Ligne de commande.
 
     python -m lpa38 build [<doc-id>…] [--details]
-                                            construit les documents dans corpus/, en parallèle ; sortie
+                                            construit les documents dans corpus/, en parallèle, puis la passe
+                                            de collection (contrôles entre éditions, statut) ; sortie
                                             courte (contrôles non « ok » seulement), sauf avec --details
     python -m lpa38 ingerer <doc-id>… [--depuis <doc-id>]
                                             fait entrer un ou plusieurs documents, sans agent : entrée du
                                             catalogue sur le modèle de l'édition construite la plus proche
                                             (ou de --depuis), construction (qui corrige d'office les coquilles
-                                            de la source et calcule le statut) ; puis dit s'il faut un agent.
+                                            de la source), passe de collection (statut) ; puis dit s'il faut
+                                            un agent.
                                             Une collection : plf-{2006..2019}-vm-t2
     python -m lpa38 site [<doc-id>…]        génère le site HTML dans dist/site/
     python -m lpa38 resume <doc-id> [--anomalies]
@@ -101,64 +103,25 @@ def resolve(entry, cible, champ):
         sys.exit(f"champ introuvable dans {cible} : {champ} ({e})")
 
 
-def _editions_liees(entry, cat):
-    """(type de lien, entrée, fiches {numéro: fiche}) des éditions liées, telles qu'elles sont dans corpus/
-    (avant cette construction).
-
-    Une édition liée sans fiche lue (son parseur ne la reconnaît pas encore) ne sert pas de repère :
-    on suit le lien dans la même direction jusqu'à une édition qui en a.
-    """
-    for lien in entry.get("liens", []):
-        other, vus = cat.get(lien["cible"]), set()
-        while other and other["id"] not in vus:
-            vus.add(other["id"])
-            rp = os.path.join(doc_dir(other), "enregistrements.jsonl")
-            fiches = {}
-            if os.path.exists(rp):
-                with open(rp) as f:
-                    for line in f:
-                        if line.strip():
-                            r = json.loads(line)
-                            if r.get("numero"):
-                                fiches[r["numero"]] = r
-            if fiches:
-                yield lien["type"], other, fiches
-                break
-            suite = next((l["cible"] for l in other.get("liens", []) if l["type"] == lien["type"]), None)
-            other = cat.get(suite)
-
-
-def voisins(entry, cat):
-    """Numéros des fiches des éditions liées : {doc-id: ensemble des numéros}."""
-    return {other["id"]: set(fiches) for _, other, fiches in _editions_liees(entry, cat)}
-
-
-def fiches_voisines(entry, cat):
-    """Fiches des éditions précédente et suivante (contrôle `rapprochement-editions`) :
-    {type de lien: {"id", "millesime", "fiches"}}."""
-    return {t: {"id": other["id"], "millesime": other.get("millesime"), "fiches": fiches}
-            for t, other, fiches in _editions_liees(entry, cat)
-            if t in ("edition-precedente", "edition-suivante")}
-
-
-def _build_one(args):
-    entry, nb, fv = args
+def _build_one(entry):
     from .build import build
     t = time.time()
-    out, meta, blocks, records, warnings = build(entry, ROOT, nb, fv)
+    out, meta, blocks, records, warnings = build(entry, ROOT)
     return {"id": entry["id"], "blocs": len(blocks), "enregistrements": len(records), "warnings": warnings,
-            "controles": meta["verification"]["controles"], "statut": meta["verification"]["statut"],
             "duree": time.time() - t, "out": os.path.relpath(out, ROOT)}
 
 
 def cmd_build(ids, cat, details=False):
     """Construit les documents, en parallèle (un processus par document).
 
-    Sortie courte par défaut : une ligne par document, puis les seuls contrôles qui ne sont pas
-    « ok » et les premiers avertissements. `--details` affiche tout.
+    Puis la passe de collection (`rapprochements.passe`) sur les collections touchées : les contrôles
+    entre éditions et le statut de chaque édition. Sortie courte par défaut : une ligne par document,
+    puis les seuls contrôles qui ne sont pas « ok » et les premiers avertissements. `--details` affiche
+    tout. Rend {doc-id: (statut avant, statut après)} pour toutes les éditions des collections touchées.
     """
+    from . import rapprochements
     t0 = time.time()
-    jobs = [(cat[i], voisins(cat[i], cat), fiches_voisines(cat[i], cat)) for i in ids]
+    jobs = [cat[i] for i in ids]
     if len(jobs) > 1:
         import concurrent.futures
         import multiprocessing
@@ -174,7 +137,13 @@ def cmd_build(ids, cat, details=False):
             source.WORKERS = workers
     else:
         results = [_build_one(j) for j in jobs]
+    statuts = {}
+    for col in sorted({cat[i]["collection"] for i in ids}):
+        statuts.update(rapprochements.passe([e for e in cat.values() if e["collection"] == col], ROOT,
+                                            load_output))
     for r in results:
+        v = json.load(open(os.path.join(ROOT, r["out"], "document.json")))["verification"]
+        r["statut"], r["controles"] = v["statut"], v["controles"]
         print(f"{r['id']}: {r['statut']} · {r['blocs']} blocs, {r['enregistrements']} enregistrements, "
               f"{len(r['warnings'])} avertissements, {r['duree']:.1f}s -> {r['out']}")
         for c in r["controles"]:
@@ -185,8 +154,12 @@ def cmd_build(ids, cat, details=False):
             print("   ·", w)
         if len(shown) < len(r["warnings"]):
             print(f"   · … {len(r['warnings']) - len(shown)} de plus (--details)")
+    for i, (avant, apres) in sorted(statuts.items()):
+        if i not in ids and avant != apres:
+            print(f"édition voisine {i} : {avant} -> {apres}")
     if len(results) > 1:
         print(f"{len(results)} documents en {time.time() - t0:.1f}s")
+    return statuts
 
 
 def cmd_resume(entry, anomalies=False):
@@ -363,11 +336,6 @@ def cmd_corriger(rest, cat):
     return 0
 
 
-def _statut_actuel(entry):
-    p = os.path.join(doc_dir(entry), "document.json")
-    return json.load(open(p))["verification"]["statut"] if os.path.exists(p) else None
-
-
 def _quiet(fn, *a):
     """Lance fn en gardant sa sortie ; rend (résultat, lignes de sortie)."""
     import contextlib
@@ -390,79 +358,73 @@ def _source_voisine(doc_id, cat):
     return proches[0][1] if proches else None
 
 
-def _ingerer_un(doc_id, src, cat):
-    """Fait entrer un document ; rend (statut, catalogue à jour, lignes du compte rendu)."""
-    from . import outils
-    out = []
-    if doc_id not in cat:
-        src = src or _source_voisine(doc_id, cat)
-        if not src:
-            raise SystemExit(f"{doc_id} n'est pas au catalogue, et aucune édition de sa collection n'est construite : "
-                             "ajoute son entrée à la main, ou donne --depuis <édition voisine>.")
-        _quiet(outils.catalogue_ajouter, ROOT, doc_id, src)
-        cat = catalogue()
-        from . import depot
-        if not os.path.exists(depot.source_path(ROOT, cat[doc_id]["fichier_local"])):
-            raise SystemExit(f"{doc_id} : PDF absent ({cat[doc_id]['fichier_local']}). "
-                             "Dépose-le, ou corrige fichier_local dans catalogue.json.")
-        out.append(f"inscrit au catalogue sur le modèle de {src}")
-    entry = cat[doc_id]
-    linked = [l["cible"] for l in entry.get("liens", [])
-              if l["cible"] in cat and os.path.exists(os.path.join(doc_dir(cat[l["cible"]]), "document.json"))]
+def _inscrire(doc_id, src, cat):
+    """Inscrit `doc_id` au catalogue, sur le modèle de `src` ou de l'édition construite la plus proche ;
+    rend (catalogue à jour, modèle)."""
+    from . import depot, outils
+    src = src or _source_voisine(doc_id, cat)
+    if not src:
+        raise SystemExit(f"{doc_id} n'est pas au catalogue, et aucune édition de sa collection n'est construite : "
+                         "ajoute son entrée à la main, ou donne --depuis <édition voisine>.")
+    _quiet(outils.catalogue_ajouter, ROOT, doc_id, src)
+    cat = catalogue()
+    if not os.path.exists(depot.source_path(ROOT, cat[doc_id]["fichier_local"])):
+        raise SystemExit(f"{doc_id} : PDF absent ({cat[doc_id]['fichier_local']}). "
+                         "Dépose-le, ou corrige fichier_local dans catalogue.json.")
+    return cat, src
 
-    _quiet(cmd_build, [doc_id], cat)
-    if linked:  # elles comparent leurs fiches à celles de ce document
-        _quiet(cmd_build, linked, cat)
+
+def _compte_rendu(entry):
+    """(statut, lignes du compte rendu) d'un document construit."""
     blocks, records = load_output(entry)
-    n = sum(1 for b in blocks for c in b.get("corrections", []) if c.get("regle", "").startswith("coquilles/"))
-    out.append(f"coquilles de la source : {n} corrigée(s) d'office")
-
     meta = json.load(open(os.path.join(doc_dir(entry), "document.json")))
     v = meta["verification"]
-    out.insert(0, f"{doc_id} : {v['statut']} · {meta['provenance']['pages']} pages, {len(blocks)} blocs, "
-                  f"{len(records)} enregistrements")
+    out = [f"{entry['id']} : {v['statut']} · {meta['provenance']['pages']} pages, {len(blocks)} blocs, "
+           f"{len(records)} enregistrements"]
     for c in v["controles"]:
         if c["resultat"] not in ("ok", "non-lance"):
             out.append(f"  [{c['resultat']}] {c['nom']} : {c['detail'][:200]}")
     if meta.get("a_completer"):
         out.append("  à compléter : " + ", ".join(meta["a_completer"]))
-    for i in linked:
-        out.append(f"  édition liée {i} : {_statut_actuel(cat[i])}")
-    return v["statut"], cat, out
+    n = sum(1 for b in blocks for c in b.get("corrections", []) if c.get("regle", "").startswith("coquilles/"))
+    out.append(f"coquilles de la source : {n} corrigée(s) d'office")
+    return v["statut"], out
 
 
 def cmd_ingerer(rest, cat):
     """Fait entrer une ou plusieurs éditions, sans agent.
 
-    Pour chaque document : 1. catalogue, sur le modèle de `--depuis` ou de l'édition construite la plus
-    proche de la même collection ; 2. construction, qui corrige d'office les coquilles de la source
-    (`coquille-source`, jamais silencieuses) et calcule le statut, avec celle des éditions liées.
-    Plusieurs documents se traitent en partant des éditions déjà construites : chacun sert de modèle au
-    suivant. Un échec (PDF absent) n'arrête pas les autres. Sortie : le statut de chacun, puis le bilan.
+    1. catalogue : chaque nouvelle édition sur le modèle de `--depuis`, ou de l'édition construite la
+    plus proche de la même collection ; 2. construction de toutes, en parallèle, qui corrige d'office les
+    coquilles de la source (`coquille-source`, jamais silencieuses), puis la passe de collection, qui
+    calcule le statut de chaque édition (et celui des voisines). Un échec (PDF absent) n'arrête pas les
+    autres. Sortie : le statut de chacun, puis le bilan.
     """
     src = rest[rest.index("--depuis") + 1] if "--depuis" in rest else None
     ids = [r for r in rest if not r.startswith("--") and r != src]
     if not ids:
         sys.exit("usage : lpa38 ingerer <doc-id>… [--depuis <doc-id>]")
 
-    def distance(i):
-        voisine = _source_voisine(i, cat)
-        if i in cat or not voisine:
-            return 0
-        an = lambda x: int(re.search(r"(19|20)\d\d", x).group(0))
-        return abs(an(i) - an(voisine))
-
-    statuts, echecs, reste = {}, {}, list(ids)
-    while reste:
-        doc_id = min(reste, key=distance)  # l'édition la plus proche d'une édition construite d'abord
-        reste.remove(doc_id)
+    echecs = {}
+    for doc_id in ids:
+        if doc_id in cat:
+            continue
         try:
-            statuts[doc_id], cat, lines = _ingerer_un(doc_id, src if len(ids) == 1 else None, cat)
+            cat, modele = _inscrire(doc_id, src, cat)
+            if len(ids) == 1:
+                print(f"inscrit au catalogue sur le modèle de {modele}")
         except SystemExit as e:
             echecs[doc_id] = str(e)
             print(f"{doc_id} : échec · {e}")
-            continue
-        print("\n".join(lines if len(ids) == 1 else [l for l in lines if not l.startswith(("coquilles", "inscrit"))]))
+    ok = [i for i in ids if i not in echecs]
+    changes = _quiet(cmd_build, ok, cat)[0] if ok else {}
+    statuts = {}
+    for doc_id in ok:
+        statuts[doc_id], lines = _compte_rendu(cat[doc_id])
+        print("\n".join(lines if len(ids) == 1 else [l for l in lines if not l.startswith("coquilles")]))
+    for i, (avant, apres) in sorted(changes.items()):
+        if i not in statuts and avant != apres:
+            print(f"  édition voisine {i} : {avant} -> {apres}")
     if len(ids) > 1:
         par = {}
         for i, s in statuts.items():

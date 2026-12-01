@@ -336,7 +336,6 @@ def catalogue_ajouter(root, new_id, from_id):
     if not (y_old and m):
         sys.exit("les deux identifiants doivent porter un millésime (ex. plf-2024-vm-t2).")
     y_new = int(m.group(0))
-    shift = lambda s, d: re.sub(r"(19|20)\d\d", lambda x: str(int(x.group(0)) + d), s)
     e = json.loads(json.dumps(src))
     e["id"] = new_id
     e["millesime"] = y_new
@@ -346,7 +345,6 @@ def catalogue_ajouter(root, new_id, from_id):
     for k in ("date_publication", "page_publication", "url_pdf", "recupere_le"):
         e[k] = None
     e["a_completer"] = ["date_publication", "page_publication", "url_pdf", "recupere_le"]
-    e["liens"] = [dict(l, cible=shift(l["cible"], y_new - y_old)) for l in src.get("liens", [])]
     cat["documents"].append(e)
     with open(path, "w") as f:
         f.write(dump_catalogue(cat))

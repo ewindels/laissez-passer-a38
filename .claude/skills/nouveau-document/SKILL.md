@@ -24,11 +24,11 @@ description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus
 .venv/bin/python -m lpa38 ingerer plf-{2006..2019}-vm-t2
 ```
 
-Chaque document s'inscrit au catalogue sur le modèle de l'édition construite la plus proche de sa collection ; la commande part des éditions déjà construites, et chaque document sert de modèle au suivant. Pour un document seul, tu peux nommer le modèle : `--depuis <doc-id>`. **La première lecture d'un PDF prend environ deux minutes** (ses tableaux sont ensuite en cache) : pour plus de trois documents, lance la commande en arrière-plan (Bash, `run_in_background`) et attends sa fin, sans la sonder.
+Chaque document s'inscrit au catalogue sur le modèle de l'édition construite la plus proche de sa collection. Pour un document seul, tu peux nommer le modèle : `--depuis <doc-id>`. **La première lecture d'un PDF prend environ deux minutes** (ses tableaux sont ensuite en cache) : pour plus de trois documents, lance la commande en arrière-plan (Bash, `run_in_background`) et attends sa fin, sans la sonder.
 
 Sinon (première édition d'une collection), ajoute d'abord l'entrée à la main sur le modèle de `plf-2026-vm-t2` (identifiant et collection : `docs/format.md`, section 3 ; `parseur` vide pour le parseur générique), puis `lpa38 ingerer <doc-id>`. Une série de fiches sans parseur dédié se construit d'abord en générique : propose à l'humain d'écrire le parseur dans une session à part.
 
-Pour chaque document, la commande le construit (la construction corrige d'office les coquilles de la source et calcule le statut à partir des seuils), et reconstruit les éditions liées. Elle rend le statut de chacun et un bilan. Complète ensuite la provenance vérifiée dans `catalogue.json`, puis reconstruis (`lpa38 build <doc-id>…`).
+Pour chaque document, la commande le construit (la construction corrige d'office les coquilles de la source), puis lance la passe de collection (contrôles entre éditions, statut à partir des seuils, pour toutes les éditions de la collection). Elle rend le statut de chacun et un bilan. Complète ensuite la provenance vérifiée dans `catalogue.json`, puis reconstruis (`lpa38 build <doc-id>…`).
 
 - **Tous `conforme` ou `admis`** : c'est fini. Passe à l'étape 4.
 - **Des `brut`** : un contrôle dépasse son seuil. Étape 3.

@@ -270,10 +270,10 @@ def table_codes(blocks):
     return out
 
 
-def continuite_collection(entry, records, blocks, voisins):
-    """Continuité d'une collection annuelle.
+def continuite_collection(records, blocks, voisins, prev):
+    """Continuité d'une collection annuelle (passe de collection, `rapprochements.passe`).
 
-    `voisins` : {doc-id: ensemble des numéros} pour les éditions liées déjà construites.
+    `voisins` : {doc-id: ensemble des numéros} des éditions voisines ; `prev` : l'édition précédente.
     - Compte les numéros apparus et disparus depuis l'édition précédente (pour information).
     - Signale les numéros de fiche dont la longueur s'écarte de celle de la collection.
     - Signale les codes cités dans un tableau qui ne sont connus d'aucune édition, mais le
@@ -303,7 +303,6 @@ def continuite_collection(entry, records, blocks, voisins):
             zero.append({"tableau": tid, "ligne": i, "colonne": j, "code": c, "attendu": c.zfill(usual)})
         else:
             unknown.append({"tableau": tid, "ligne": i, "colonne": j, "code": c})
-    prev = next((l["cible"] for l in entry.get("liens", []) if l["type"] == "edition-precedente"), None)
     parts = []
     details = {"zero_de_tete": zero, "codes_inconnus": unknown, "longueur_anormale": bad_len}
     if prev in voisins:

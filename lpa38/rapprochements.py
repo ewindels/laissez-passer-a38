@@ -25,12 +25,16 @@ millésime) → valeur comparable, ou None si le champ manque). Ils effacent la 
 (casse, apostrophe, « oe », ponctuation), jamais l'orthographe : une lettre ou un accent qui
 diffère reste un écart.
 
-Les voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. Une
-édition au bout de la collection (une seule voisine) n'est pas contrôlée : on ne saurait pas laquelle
-des deux se trompe.
+Ce contrôle et `continuite-collection` forment la passe de collection (`passe`), lancée après les
+constructions : la construction d'un document ne lit jamais les autres. Une édition au bout de la
+collection (une seule voisine) n'est pas contrôlée : on ne saurait pas laquelle des deux se trompe.
 """
 
+import json
+import os
 import re
+
+from . import admission, collection, controles, signalements
 
 NOM = "rapprochement-editions"
 CODE_IN_TEXT = re.compile(r"(?<!\d)\d{5,7}(?!\d)")
@@ -153,3 +157,68 @@ def mesure(details):
         return None
     d = sum(1 for e in details["fiches_absentes"] + details["champs_isoles"] if not e["reconnu"])
     return d, details["comparees"]
+
+
+ENTRE_EDITIONS = ("continuite-collection", NOM, "admission")
+
+
+def passe(entries, root, load):
+    """Passe de collection : les contrôles entre éditions, après les constructions.
+
+    `entries` : les entrées du catalogue d'une collection ; `load(entry)` : (blocs, enregistrements)
+    lus dans `corpus/`. Les voisines d'une édition : même collection, millésimes adjacents ; une
+    édition sans fiche lue ne sert pas de repère, on passe à la suivante. Écrit dans chaque édition
+    construite les contrôles `continuite-collection` et `rapprochement-editions`, les liens vers les
+    éditions précédente et suivante, et le statut (`document.json`, `controles.json`, `texte.md`).
+    Rend {doc-id: (statut avant, statut après)}.
+    """
+    eds = []
+    for e in sorted(entries, key=lambda e: e.get("millesime") or 0):
+        out = os.path.join(root, "corpus", e["collection"], e["id"])
+        if not os.path.exists(os.path.join(out, "document.json")):
+            continue
+        rp = os.path.join(out, "enregistrements.jsonl")
+        recs = [json.loads(l) for l in open(rp) if l.strip()] if os.path.exists(rp) else []
+        eds.append((e, out, recs, {r["numero"]: r for r in recs if r.get("numero")}))
+    res = {}
+    for k, (e, out, recs, fiches) in enumerate(eds):
+        prec = next((x for x in reversed(eds[:k]) if x[3]), None)
+        suiv = next((x for x in eds[k + 1:] if x[3]), None)
+        blocks = load(e)[0] if recs else []
+        reconnus = [s for s in signalements.load(e["id"], root) if s.get("controle")]
+        voisins = {x[0]["id"]: set(x[3]) for x in (prec, suiv) if x}
+        cont_check, cont = controles.continuite_collection(recs, blocks, voisins, prec and prec[0]["id"])
+        fv = {t: {"id": x[0]["id"], "millesime": x[0].get("millesime"), "fiches": x[3]}
+              for t, x in (("edition-precedente", prec), ("edition-suivante", suiv)) if x}
+        rap_check, rap = rapprochement_editions(
+            e, recs, blocks, fv, getattr(collection.get(e.get("parseur")), "CHAMPS_STABLES", None), reconnus)
+
+        with open(os.path.join(out, "document.json")) as f:
+            meta = json.load(f)
+        avant = meta["verification"]["statut"]
+        checks = [c for c in meta["verification"]["controles"] if c["nom"] not in ENTRE_EDITIONS]
+        mesures = {c["nom"]: (c["mesure"]["defauts"], c["mesure"]["base"]) for c in checks if c.get("mesure")}
+        mesures["continuite-collection"] = (1, 0) if cont.get("trop_peu") else \
+            (len(cont.get("zero_de_tete", [])) + len(cont.get("longueur_anormale", [])), len(recs))
+        mesures[NOM] = mesure(rap)
+        i = next((i + 1 for i, c in enumerate(checks) if c["nom"] == "totaux-tableaux"), len(checks))
+        checks[i:i] = [cont_check, rap_check]
+        statut, acc = admission.statut(checks, mesures)
+        meta["verification"] = {"statut": statut, "controles": checks + ([acc] if acc else [])}
+        meta["liens"] = [{"type": t, "cible": eds[j][0]["id"]}
+                         for t, j in (("edition-precedente", k - 1), ("edition-suivante", k + 1)) if 0 <= j < len(eds)]
+        with open(os.path.join(out, "document.json"), "w") as f:
+            json.dump(meta, f, ensure_ascii=False, indent=2)
+
+        with open(os.path.join(out, "controles.json")) as f:
+            ctl = json.load(f)
+        ctl.update(continuite=cont, rapprochements=rap)
+        with open(os.path.join(out, "controles.json"), "w") as f:
+            json.dump(ctl, f, ensure_ascii=False, indent=1)
+        md = os.path.join(out, "texte.md")
+        with open(md) as f:
+            text = f.read()
+        with open(md, "w") as f:
+            f.write(re.sub(r"^statut: .*$", "statut: " + json.dumps(statut), text, count=1, flags=re.M))
+        res[e["id"]] = (avant, statut)
+    return res

@@ -3,7 +3,7 @@
 Appelé par `build` (`appliquer`), juste avant les corrections à la main : c'est une règle du parseur
 pour les erreurs de la source. Ce que l'outil cherche (des écarts de forme, jamais le fond) :
 - `zero-de-tete` : un code de cinq chiffres (« 40101 ») qui n'existe que précédé d'un zéro
-  (« 040101 ») dans les fiches du document ou des éditions voisines ;
+  (« 040101 ») dans les fiches du document ;
 - `oe` : un « œ » imprimé avec le glyphe d'un autre caractère (« d'ſuvres », « des ¿uvres ») : la
   police grasse de certaines éditions l'encode mal, et le PDF imprime bien ce glyphe. Seulement devant
   « u » et une lettre (œuvre, sœur, cœur, vœu, nœud).
@@ -52,17 +52,16 @@ def _row_path(rows, i, j, skip=()):
     return f"lignes[{i}][{j}]"
 
 
-def find(blocks, records, voisins):
+def find(blocks, records):
     props = []
     nums = {r["numero"] for r in records if r.get("numero")}
-    known = set(nums).union(*voisins.values()) if voisins else set(nums)
     width6 = collections.Counter(len(n) for n in nums).most_common(1)[0][0] if nums else 6
     for b in blocks:
         if b["type"] == "tableau":
             t = b["tableau"]
             rows = t["lignes"]
             for tid, i, j, code in controles.table_codes([b]):
-                if code not in known and code.zfill(width6) in known:
+                if code not in nums and code.zfill(width6) in nums:
                     props.append({"type": "zero-de-tete", "bloc": b["id"],
                                   "champ": _row_path(rows, i, j, skip=(j,)), "avant": rows[i][j],
                                   "apres": code.zfill(width6), "motif": MOTIF_ZERO.format(attendu=code.zfill(width6))})
@@ -154,7 +153,7 @@ def _key(p):
     return (p["bloc"], p["champ"], p["type"], _passage(p))
 
 
-def appliquer(blocks, records, voisins, page_texts, rederiver=None):
+def appliquer(blocks, records, page_texts, rederiver=None):
     """Applique les coquilles de la source, comme une règle du parseur, à chaque construction.
 
     Une proposition n'est appliquée que si le texte brut du PDF imprime bien le passage. Elle est notée dans le bloc, comme
@@ -168,7 +167,7 @@ def appliquer(blocks, records, voisins, page_texts, rederiver=None):
     done, seen = [], set()
     for _ in range(6):
         todo = []
-        for p in find(blocks, records, voisins):
+        for p in find(blocks, records):
             if _key(p) in seen:
                 continue
             seen.add(_key(p))
