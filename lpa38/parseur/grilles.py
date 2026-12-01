@@ -1,6 +1,7 @@
 """Repérer un tableau et lire ses rangées : tableaux PyMuPDF, grilles refaites sur leurs filets, tableaux à filets horizontaux."""
 
 import collections
+import re
 
 import pymupdf
 
@@ -61,17 +62,22 @@ def band_lines(body_lines, a, b, x0, x1):
     return [l for l in body_lines if a <= mid_y(l) < b and x0 - 3 <= l["bbox"][0] and l["bbox"][2] <= x1 + 3]
 
 
-def band_rows(page, body_lines, edges, cols, present, min_height=0.0):
+def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=True):
     """Les rangées d'une grille : une par bande entre deux bords consécutifs (`edges`), découpée en
     colonnes sur `cols`. `present(a, b)` : les séparations qui ont un filet vertical dans la bande.
-    Une bande sans texte, ou plus basse que `min_height`, ne donne pas de rangée."""
+    Une bande sans texte, ou plus basse que `min_height`, ne donne pas de rangée. `labelled` : essayer
+    aussi `labelled_rows` (sans compter la règle si False)."""
     rows = []
     for a, b in zip(edges, edges[1:]):
         lines = band_lines(body_lines, a, b, cols[0], cols[-1]) if b - a >= min_height else []
         if lines:
             split = stacked_rows(lines, cols, present(a, b))
             if split:
-                compte("rangees-empilees-separees")
+                if labelled:
+                    compte("rangees-empilees-separees")
+                rows += split
+            elif labelled and (split := labelled_rows(lines, cols, present(a, b))):
+                compte("rangees-par-montants")
                 rows += split
             else:
                 rows.append(_band_row(page, lines, cols, present(a, b)))
@@ -114,6 +120,130 @@ def stacked_rows(lines, cols, present=None):
     return rows
 
 
+LABEL_LEADING = 1.4  # deux lignes d'un même libellé : au plus cet interligne (en tailles de police)
+LABEL_CENTER = 0.75  # une ligne d'un libellé centré sur son montant : au plus cet écart (en tailles de police)
+
+
+def labelled_rows(lines, cols, present=None):
+    """Plusieurs rangées imprimées dans une seule rangée de la grille, quand `stacked_rows` ne peut
+    pas les séparer : des libellés sans montant (« A. Contrôle sur place », « b. Résultats : ») et
+    des libellés sur plusieurs lignes, centrés sur leur montant (« dont vérifications-diagnostics /
+    arrêtées »). Les montants donnent les rangées : chaque hauteur où une colonne de valeurs, hors
+    de la première, a une ligne. Les lignes de la première colonne se groupent en libellés par leur
+    interligne serré (`LABEL_LEADING`) ; un libellé prend le montant compris dans sa hauteur, ou
+    reste seul (rangée de groupe). Renvoie None si une colonne de valeurs a autre chose qu'un
+    nombre, si un libellé couvre deux montants, si un montant n'a pas de libellé, ou si les
+    libellés sans montant sont plus nombreux que les rangées à montants. Un en-tête pris dans la
+    même cellule (texte au-dessus de tout montant, dans les colonnes de valeurs) devient la première
+    rangée."""
+    bounds = cols if present is None else [cols[0]] + present + [cols[-1]]
+
+    def column(l):
+        xm = (l["bbox"][0] + l["bbox"][2]) / 2
+        return next((cols.index(a) for a, b in zip(bounds, bounds[1:]) if a - 1 <= xm < b + 1), None)
+
+    labels, values = [], []
+    for l in lines:
+        j = column(l)
+        if j is None:
+            return None
+        (labels if j == 0 else values).append((j, l))
+    number = lambda l: is_value(clean_cell(l["text"])) or re.fullmatch(r"\d{5,}", clean_cell(l["text"]))
+    # l'en-tête pris dans la même cellule (« 2009 », « % Evolution ») : au-dessus de tout montant
+    first = min((l["bbox"][1] for _, l in values if number(l)), default=None)
+    if first is None:
+        return None
+    head = [(j, l) for j, l in values if not number(l) and l["bbox"][3] <= first + 1]
+    if head:
+        bottom = max(l["bbox"][3] for _, l in head)
+        head += [(j, l) for j, l in labels if l["bbox"][1] < bottom]
+        values = [v for v in values if v not in head]
+        labels = [v for v in labels if v not in head]
+    if not labels:
+        return None
+    levels = []  # [y, {colonne: texte}] : une hauteur par montant
+    for j, l in sorted((v for v in values if number(v[1])), key=lambda v: v[1]["bbox"][1]):
+        if levels and abs(l["bbox"][1] - levels[-1][0]) <= 2:
+            if j in levels[-1][1]:
+                return None
+            levels[-1][1][j] = clean_cell(l["text"])
+        else:
+            levels.append([l["bbox"][1], {j: clean_cell(l["text"])}])
+    # un texte dans une colonne de valeurs (« 1bis ») n'est admis qu'à la hauteur d'un montant
+    for j, l in values:
+        if not number(l):
+            level = next((v for v in levels if abs(l["bbox"][1] - v[0]) <= 2), None)
+            if level is None or j in level[1]:
+                return None
+            level[1][j] = clean_cell(l["text"])
+    # Deux hauteurs proches, sans colonne commune, la première faite de pourcentages : une seule
+    # rangée dont le libellé tient sur deux lignes, le pourcentage sur la première, les montants
+    # centrés entre les deux (règle
+    # `montants-decales-meme-rangee`).
+    size = max(l["size"] for _, l in values)
+    merged = []
+    for v in levels:
+        if merged and v[0] - merged[-1][0] <= LABEL_CENTER * size and not set(v[1]) & set(merged[-1][1]) \
+                and all(t.endswith("%") for t in merged[-1][1].values()):
+            compte("montants-decales-meme-rangee")
+            merged[-1][1].update(v[1])
+            merged[-1][0] = v[0]  # la hauteur des montants, au centre du libellé
+        else:
+            merged.append(v)
+    levels = merged
+    if len(levels) < 2:
+        return None
+    clusters = []
+    for l in sorted((l for _, l in labels), key=lambda l: l["bbox"][1]):
+        if clusters and l["bbox"][1] - clusters[-1][-1]["bbox"][1] <= LABEL_LEADING * l["size"]:
+            clusters[-1].append(l)
+        else:
+            clusters.append([l])
+    # Interligne régulier (libellés et rangées au même pas) : un groupe couvre plusieurs montants.
+    # Chaque ligne va alors au montant à moins de `LABEL_CENTER` tailles de police (libellé centré sur
+    # son montant) ; les autres sont des intertitres, une ligne qui commence par une minuscule
+    # continuant la précédente.
+    groups = []  # (lignes, hauteur de montant ou None)
+    taken = set()
+    for c in clusters:
+        top, bottom = min(l["bbox"][1] for l in c), max(l["bbox"][1] for l in c)
+        tol = LABEL_CENTER * max(l["size"] for l in c)  # un montant un peu décalé de son libellé
+        inside = [v for v in levels if top - tol <= v[0] <= bottom + tol and id(v) not in taken]
+        taken |= {id(v) for v in inside}
+        if len(inside) <= 1:
+            groups.append((c, inside[0] if inside else None))
+            continue
+        start = len(groups)
+        for l in c:
+            near = min(inside, key=lambda v: abs(v[0] - l["bbox"][1]))
+            near = near if abs(near[0] - l["bbox"][1]) <= LABEL_CENTER * l["size"] else None
+            if groups and groups[-1][1] is near and (near is not None or clean_cell(l["text"])[:1].islower()):
+                groups[-1][0].append(l)
+            else:
+                groups.append(([l], near))
+        got = [id(g[1]) for g in groups[start:] if g[1] is not None]
+        if len(got) != len(inside) or len(set(got)) != len(got):
+            return None  # un montant sans libellé, ou un libellé coupé par un intertitre
+    rows, used = [], 0
+    for c, level in groups:
+        used += level is not None
+        text = join_lines(clean_cell(l["text"]) for l in sorted(c, key=lambda l: (round(l["bbox"][0] / 3), l["bbox"][1])))
+        row = [text] + [""] * (len(cols) - 2)
+        for j, v in (level[1].items() if level else ()):
+            row[j] = v
+        rows.append(row)
+    # les rangées sans montant sont des intertitres : moins nombreuses que les rangées à montants
+    # (sinon, ce sont les paragraphes d'une description : « Textes législatifs », « Organismes… »)
+    if used != len(levels) or len(rows) - used > used:
+        return None
+    if head:
+        top = [""] * (len(cols) - 1)
+        for j, l in sorted(head, key=lambda v: v[1]["bbox"][1]):
+            top[j] = join_lines([top[j], clean_cell(l["text"])]) if top[j] else clean_cell(l["text"])
+        rows.insert(0, top)
+    return rows
+
+
 def split_stacked(t, rows, body_lines):
     """`stacked_rows` sur les rangées lues par PyMuPDF : chaque rangée est bornée par ses cellules."""
     cells = [c for c in t.cells if c]
@@ -125,9 +255,13 @@ def split_stacked(t, rows, body_lines):
     cols = xs + [round(t.bbox[2], 1)]
     out = []
     for r, (a, b) in zip(rows, bands):
-        split = stacked_rows(band_lines(body_lines, a, b, cols[0], cols[-1]), cols) if any(r) else None
+        lines = band_lines(body_lines, a, b, cols[0], cols[-1]) if any(r) else []
+        split = stacked_rows(lines, cols) if lines else None
         if split:
             compte("rangees-empilees-separees")
+            out += split
+        elif lines and (split := labelled_rows(lines, cols)):
+            compte("rangees-par-montants")
             out += split
         else:
             out.append(r)
@@ -222,14 +356,40 @@ def external_header_repeats_first_row(t, rows):
     return True
 
 
+def external_header_is_caption(t, rows, body_lines):
+    """L'en-tête « externe » n'est que la légende imprimée au-dessus du cadre (« Création de taxe
+    affectée », « (Montants en millions €) »), déjà lue en paragraphe : chaque cellule non vide est
+    un morceau d'une ligne au-dessus du cadre (son milieu hors du cadre), ou répète la cellule de
+    la première rangée dans sa colonne. L'en-tête mettrait la légende en double."""
+    bx0, by0, bx1, _ = t.bbox
+    above = [clean_cell(l["text"]) for l in body_lines if by0 - 30 <= l["bbox"][3] and mid_y(l) < by0
+             and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
+    names = [clean_cell(n) for n in t.header.names]
+    if not above or not any(names):
+        return False
+    first = rows[0] if rows else []
+    seen = False
+    for j, n in enumerate(names):
+        if not n or (j < len(first) and n == first[j]):
+            continue
+        if not any(n in a for a in above):
+            return False
+        seen = True
+    return seen
+
+
 def table_item(t, grid=None, body_lines=(), segments=None, others=()):
     """Bloc tableau d'un tableau PyMuPDF, ou des rangées refaites sur ses filets (`grid_rows`).
     `others` : les cadres des autres tableaux de la page."""
     if grid:
         return {"type": "tableau", "bbox": [round(v, 1) for v in grid["rect"]], "tableau": make_table(grid["rows"])}
-    rows = spanning_group_rows(t, split_stacked(t, fill_header_cells(t, fill_missing_cells(t, [[clean_cell(c) for c in r] for r in t.extract()],
-                                                                      body_lines), body_lines), body_lines),
-                               body_lines, segments)
+    raw = [[clean_cell(c) for c in r] for r in t.extract()]
+    rows = split_amount_column(t, raw, body_lines)
+    widened = rows is not raw  # colonne des montants ajoutée : l'en-tête externe se juge sur les rangées lues
+    if not widened:
+        rows = spanning_group_rows(t, split_stacked(t, fill_header_cells(t, fill_missing_cells(t, raw, body_lines), body_lines),
+                                                    body_lines), body_lines, segments)
+    ref = raw if widened else rows
     if t.header.external:
         if external_header_is_title(t, body_lines):
             compte("entete-externe-pris-pour-titre")
@@ -237,10 +397,13 @@ def table_item(t, grid=None, body_lines=(), segments=None, others=()):
             compte("entete-externe-dans-autre-tableau")
         elif external_header_is_leftover(t, body_lines, others):
             compte("entete-externe-restes")
-        elif external_header_repeats_first_row(t, rows):
+        elif external_header_repeats_first_row(t, ref):
             compte("entete-externe-repete-premiere-rangee")
+        elif external_header_is_caption(t, ref, body_lines):
+            compte("entete-externe-deja-en-paragraphe")
         else:
-            rows = [[clean_cell(n) for n in t.header.names]] + rows
+            names = [clean_cell(n) for n in t.header.names]
+            rows = [names + [""] * (len(rows[0]) - len(names)) if rows else names] + rows
     return {"type": "tableau", "bbox": [round(v, 1) for v in t.bbox], "tableau": make_table(rows)}
 
 
@@ -273,6 +436,78 @@ def fill_missing_cells(t, rows, body_lines):
     if filled:
         compte("cellules-absentes-remplies")
     return [list(r) for r in rows]
+
+AMOUNT_MIN_GAP = 30.0        # au moins, entre le bord gauche de la cellule et un montant aligné à droite
+
+
+def split_amount_column(t, rows, body_lines):
+    """Colonne des montants que PyMuPDF n'a pas séparée (pas de filet vertical) : le montant,
+    imprimé à droite du libellé, aligné sur le bord droit du tableau, est lu dans la cellule du
+    libellé (« Effet de l'évolution spontanée -132 000 », ou au milieu d'un libellé sur deux
+    lignes, « à la -1 272 000 suite »). Les lignes qui ne sont qu'un montant, alignées sur le bord
+    droit, à droite d'un libellé (de la même cellule dans au moins la moitié des rangées), en au moins
+    deux rangées, passent dans une colonne ajoutée à
+    droite ; la légende alignée à droite (« En milliers d'euros ») aussi. On ne sépare pas si une
+    autre ligne traverse la séparation."""
+    cells = [c for c in t.cells if c]
+    xs = sorted({round(c[0], 1) for c in cells})
+    if not rows or len(xs) != t.col_count or any(len(r) != t.col_count for r in rows):
+        return rows
+    bands = sorted({(round(c[1], 1), round(c[3], 1)) for c in cells})
+    if len(bands) != len(rows) or any(b[0] < a[1] - 1 for a, b in zip(bands, bands[1:])):
+        return rows
+    right = t.bbox[2]
+    per_row = []  # (colonne de la cellule de droite, lignes de la cellule)
+    for y0, y1 in bands:
+        cell = next((c for c in cells if abs(c[2] - right) <= 1 and min(c[3], y1) - max(c[1], y0) > 1), None)
+        if cell is None:
+            return rows
+        lines = [l for l in body_lines if cell[1] <= mid_y(l) < cell[3] and cell[0] <= (l["bbox"][0] + l["bbox"][2]) / 2 < cell[2]]
+        per_row.append((xs.index(round(cell[0], 1)) if round(cell[0], 1) in xs else None, cell, lines))
+
+    def amount(l, cell):
+        s = l["text"].strip()
+        return (is_value(s) and any(ch.isdigit() for ch in s) and abs(l["bbox"][2] - right) <= 3
+                and l["bbox"][0] - cell[0] >= AMOUNT_MIN_GAP)
+
+    found = [[l for l in lines if amount(l, cell)] for _, cell, lines in per_row]
+    if sum(1 for a in found if a) < 2 or any(j is None for j, _, _ in per_row):
+        return rows
+    split = min(l["bbox"][0] for a in found for l in a) - 1
+    # le montant est à droite d'un libellé de sa rangée ; dans au moins la moitié des rangées, de la même cellule
+    same = [any(l not in a and l["bbox"][2] <= split for l in lines) for (_, _, lines), a in zip(per_row, found) if a]
+    beside = [any(y0 <= mid_y(l) < y1 and l["bbox"][2] <= split and l not in a for l in body_lines)
+              for (y0, y1), a in zip(bands, found) if a]
+    if not all(beside) or 2 * sum(same) < len(same):
+        return rows
+    moved = []
+    for (j, cell, lines), a in zip(per_row, found):
+        out = list(a)
+        for l in lines:
+            if l in a or l["bbox"][2] <= split:
+                continue
+            if l["bbox"][0] >= split or abs(l["bbox"][2] - right) <= 3:
+                out.append(l)  # légende alignée à droite
+            else:
+                return rows
+        moved.append(out)
+    new = []
+    for r, (j, cell, lines), out in zip(rows, per_row, moved):
+        r = list(r)
+        text = r[j]
+        for l in out:
+            s = clean_cell(l["text"])
+            if text.count(s) == 1:
+                text = text.replace(s, " ", 1)
+            else:
+                keep = sorted((l2 for l2 in lines if l2 not in out), key=lambda l2: (round(l2["bbox"][1]), l2["bbox"][0]))
+                text = join_lines(l2["text"] for l2 in keep)
+                break
+        r[j] = clean_cell(text)
+        new.append(r + [clean_cell(" ".join(l["text"] for l in sorted(out, key=lambda l: l["bbox"][1])))])
+    compte("colonne-des-montants-separee")
+    return new
+
 
 def fill_header_cells(t, rows, body_lines):
     """Libellé d'en-tête imprimé dans le cadre, mais dans aucune cellule de PyMuPDF (« Mission »
@@ -478,8 +713,9 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
     if descended and not any(len(r) == len(seps) + 1 and all(r) for r in below):
         below = []  # aucune vraie rangée de la grille : ce n'est pas la suite du tableau
     edges = ([by0] if inside[0] > by0 + 3 else []) + inside + ([by1] if by1 > inside[-1] + 3 else [])
-    rows = band_rows(page, body_lines, edges, cols, present, min_height=3)
+    rows = band_rows(page, body_lines, edges, cols, present, min_height=3, labelled=False)
     if below:
+        rows = band_rows(page, body_lines, edges, cols, present, min_height=3)
         return {"rows": above + rows + below,
                 "rect": pymupdf.Rect(bx0, min(top, by0), bx1, max(high, by1))}
     if not above:
@@ -488,8 +724,10 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
                for r in hs for a, b in zip(edges, edges[1:])):
             return None
         native = [r for r in t.extract() if any(r)]
+        # jugé sans `labelled_rows` : elle ne décide pas de refaire la grille
         if not (len(native) <= GRID_MAX_MERGE * len(rows) and len(rows) < len(native)):
             return None
+    rows = band_rows(page, body_lines, edges, cols, present, min_height=3)
     return {"rows": above + rows, "rect": pymupdf.Rect(bx0, min(top, by0), bx1, by1)}
 
 

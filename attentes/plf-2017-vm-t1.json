@@ -15,6 +15,12 @@
       "ligne": 25,
       "colonne": 6,
       "pourquoi": "Total TVA : le PDF imprime 316 678 ; la somme des tranches fait 316 378 (un chiffre diffère)."
+    },
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p190-t1",
+      "ligne": 42,
+      "pourquoi": "Ligne 25 bis « Total des droits et pénalités du contrôle sur place et sur pièces » : un total par formule (ligne 25 + pénalités du contrôle sur place, ligne 17, + pénalités du contrôle sur pièces), pas la somme des lignes au-dessus. Vérifié : 2008 : 12 738 + 2 445 + 450 = 15 633."
     }
   ]
 }

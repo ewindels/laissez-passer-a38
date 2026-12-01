@@ -6,7 +6,7 @@ from .regles import compte
 from .texte import join_lines
 
 
-UNIT = re.compile(r"^\(\s*en\s+[^()]{1,50}\)$", re.I)
+UNIT = re.compile(r"^\(\s*(?:montants?\s+)?en\s+[^()]{1,50}\)$", re.I)
 
 
 VALUE = re.compile(r"^[-+–]?\s*(\d{1,3}(?:[ \u202f\xa0]\d{3})+|\d+)(?:[,.]\d+)?\s*(%|M€|Md€|€)?$")
@@ -24,7 +24,7 @@ def is_unit(text):
 
 def unit_label(raw):
     """« (en millions d’euros) » -> « millions d’euros »."""
-    return re.sub(r"^\(\s*en\s+|\)$", "", raw.strip(), flags=re.I).strip()
+    return re.sub(r"^\(\s*(?:montants?\s+)?en\s+|\)$", "", raw.strip(), flags=re.I).strip()
 
 
 def is_value(cell):
@@ -83,8 +83,11 @@ def make_table(rows, header_rows=None):
     """`header_rows` impose le nombre de rangées d'en-tête quand la mise en page le dit (bandeau de fond)."""
     rows = [r for r in rows if any(r)]
     unit = None
-    if rows and sum(1 for c in rows[0] if c) == 1 and is_unit(next(c for c in rows[0] if c)):
-        unit = next(c for c in rows[0] if c)
+    # première rangée qui n'est que l'unité, dans une cellule ou coupée sur plusieurs (« (en » | « milliers d'euros) »)
+    if rows and is_unit(" ".join(c for c in rows[0] if c)):
+        unit = " ".join(c for c in rows[0] if c)
+        if sum(1 for c in rows[0] if c) > 1:
+            compte("unite-coupee-en-cellules")
         rows = rows[1:]
     width = max((len(r) for r in rows), default=0)
     n = header_row_count(rows) if header_rows is None else min(header_rows, len(rows))
@@ -102,12 +105,16 @@ def set_groups(t):
     """Sépare les notes du tableau, puis liste les rangées de regroupement.
 
     Une rangée à une seule cellule qui commence par « * », « Source », « Note »… est une note du
-    tableau, pas un groupe : elle sort des lignes et va dans `notes`.
+    tableau, pas un groupe : elle sort des lignes et va dans `notes`, si aucune rangée de montants
+    ne la suit.
     Une rangée de regroupement s'applique aux lignes qui la suivent, jusqu'à la suivante.
     """
     keep = []
-    for r in t["lignes"]:
-        if is_group_row(r) and TABLE_NOTE.match(r[0]):
+    rows = t["lignes"]
+    # une rangée suivie de montants est un intitulé numéroté (« 1 Droits simples rappelés : »), pas une note
+    last = max((i for i, r in enumerate(rows) if any(is_value(c) for c in r[1:])), default=-1)
+    for i, r in enumerate(rows):
+        if is_group_row(r) and TABLE_NOTE.match(r[0]) and i > last:
             t.setdefault("notes", []).append(r[0])
         else:
             keep.append(r)

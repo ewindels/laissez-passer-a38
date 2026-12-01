@@ -1,0 +1,24 @@
+{
+  "document": "plf-2018-vm-t1",
+  "attentes": [],
+  "ecarts_reconnus": [
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p181-t1",
+      "ligne": 3,
+      "pourquoi": "Ligne 25 bis « Total des droits et pénalités du contrôle sur place et sur pièces » : un total par formule (ligne 25 + pénalités du contrôle sur place, ligne 17, + pénalités du contrôle sur pièces), pas la somme des lignes au-dessus. Vérifié : 2008 : 12 738 + 2 445 + 450 = 15 633."
+    },
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p186-t1",
+      "ligne": 15,
+      "pourquoi": "Interrégions, ligne 10 « Total des droits simples » : le PDF imprime 220 (SUD-OUEST) ; la somme des lignes 4 à 9 fait 275. Écart dans toutes les colonnes, extraction vérifiée sur les positions : incohérence de la source."
+    },
+    {
+      "controle": "totaux-tableaux",
+      "tableau": "p187-t1",
+      "ligne": 15,
+      "pourquoi": "Interrégions, ligne 10 « Total des droits simples » : le PDF imprime 151 (CENTRE ANTILLES GUYANE) ; la somme des lignes 4 à 9 fait 192. Écart dans toutes les colonnes, extraction vérifiée sur les positions : incohérence de la source."
+    }
+  ]
+}

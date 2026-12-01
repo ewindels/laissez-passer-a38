@@ -68,6 +68,32 @@ def _sum(rows, j):
     return total, n
 
 
+def _is_heading(row):
+    """Rangée d'intitulé de section en capitales (« SECTEUR AGRICOLE », « DIVERS »)."""
+    lettres = [c for c in _label(row) if c.isalpha()]
+    return len(lettres) >= 4 and all(c.isupper() for c in lettres)
+
+
+def _section_rows(tables, k):
+    """Rangées d'une section qui commence avant le tableau k : les tableaux qui le précèdent,
+    sur les pages juste avant et avec le même nombre de colonnes, jusqu'au dernier total."""
+    t = tables[k]["tableau"]
+    width, first = len(t["colonnes"]), (t.get("pages") or [tables[k]["page"]])[0]
+    out = []
+    for b in reversed(tables[:k]):
+        pt = b["tableau"]
+        pages = pt.get("pages") or [b["page"]]
+        if len(pt["colonnes"]) != width or pages[-1] not in (first, first - 1):
+            break
+        rows = pt["lignes"]
+        last = max((i for i, r in enumerate(rows) if TOTAL.match(_label(r))), default=None)
+        out = rows[(last + 1) if last is not None else 0:] + out
+        if last is not None:
+            break
+        first = pages[0]
+    return out
+
+
 def _close(a, b, n):
     return abs(a - b) <= max(1.0, 0.5 * n)
 
@@ -138,13 +164,14 @@ def totaux_tableaux(blocks, known=()):
     total précédent plus les lignes qui suivent (tableau d'évolution : « Total 2025 », mesures,
     « Total 2026 »), et la somme sans les lignes de détail d'un sous-total implicite
     (`_collapse`), ou le double ou le triple du total imprimé (une nomenclature à deux ou trois
-    niveaux complets, où chaque ligne est comptée une fois par niveau). Une colonne qui contient « nc » ou « nd » n'est pas vérifiable.
+    niveaux complets, où chaque ligne est comptée une fois par niveau). Un premier total qui
+    ne retombe pas se lit aussi comme la somme des intitulés de section en capitales, depuis le
+    dernier total des tableaux qui le précèdent (`_section_rows` : section sur plusieurs pages). Une colonne qui contient « nc » ou « nd » n'est pas vérifiable.
     Tolérance : une demi-unité par terme (arrondis), au moins une unité.
     """
     verifies, ecarts = 0, []
-    for b in blocks:
-        if b["type"] != "tableau":
-            continue
+    tables = [b for b in blocks if b["type"] == "tableau"]
+    for k, b in enumerate(tables):
         rows = b["tableau"]["lignes"]
         since_group = since_total = 0
         for i, r in enumerate(rows):
@@ -185,6 +212,13 @@ def totaux_tableaux(blocks, known=()):
                             best = (ok, s, n)
                         if ok:
                             break
+                    if (best is None or not best[0]) and not since_total:
+                        # total de section imprimé sur plusieurs pages : somme des intitulés de
+                        # section en capitales, depuis le dernier total des tableaux précédents
+                        heads = [x for x in _section_rows(tables, k) + rows[:i] if _is_heading(x)]
+                        s, n = _sum(heads, j)
+                        if s is not None and n >= 2 and _close(s, tv, n):
+                            best = (True, s, n)
                     # un écart n'est sûr que si toutes les lectures possibles du total sont vérifiables
                     if best is None or (not best[0] and unverifiable):
                         continue
