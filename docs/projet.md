@@ -5,13 +5,12 @@
 ## Corpus
 
 - **D'autres collections**, par ordre de priorité. On classe par questions débloquées pour l'effort : une série longue au format stable d'abord. Même forme d'identifiant (`plf-2026-ep`, `ccomptes-2025-neb-travail`, `plfss-2026-a5`).
-  1. **Évaluations préalables du PLF** (2010 à 2027, toutes dans `archive/`). Pourquoi une mesure, son coût annoncé. Croisées avec les VM tome II suivants : le coût prévu face au coût constaté.
-  2. **Crédits par mission, programme et action**, pris dans les tableurs publiés (data.gouv.fr, data.economie.gouv.fr), pas dans les tableaux des PAP. Où va l'argent, sur toute la période. Années couvertes à vérifier.
-  3. **PAP et RAP**, d'abord leurs indicateurs de performance : objectif prévu, puis réalisé. Est-ce que ça marche. Quelques missions sur dix ans avant toutes les missions sur deux ans.
-  4. **Notes d'exécution budgétaire de la Cour des comptes**, une par mission et par an : l'avis indépendant, rattaché aux mêmes missions.
-  5. **Jaunes à tableaux récurrents** : opérateurs, aides publiques aux entreprises, associations, relations avec l'Union européenne, État actionnaire, collectivités, pensions. Qui reçoit l'argent.
-  6. **Annexe du PLFSS sur les exonérations sociales** : les niches sociales, absentes des dépenses fiscales. Format proche du VM tome II.
-  7. **Contexte** : RESF, rapport sur la dette, budget vert (déjà en tableur), documents de politique transversale (oranges).
+  1. **Crédits par mission, programme et action**, pris dans les tableurs publiés (data.gouv.fr, data.economie.gouv.fr), pas dans les tableaux des PAP. Où va l'argent, sur toute la période. Années couvertes à vérifier.
+  2. **PAP et RAP**, d'abord leurs indicateurs de performance : objectif prévu, puis réalisé. Est-ce que ça marche. Quelques missions sur dix ans avant toutes les missions sur deux ans.
+  3. **Notes d'exécution budgétaire de la Cour des comptes**, une par mission et par an : l'avis indépendant, rattaché aux mêmes missions.
+  4. **Jaunes à tableaux récurrents** : opérateurs, aides publiques aux entreprises, associations, relations avec l'Union européenne, État actionnaire, collectivités, pensions. Qui reçoit l'argent.
+  5. **Annexe du PLFSS sur les exonérations sociales** : les niches sociales, absentes des dépenses fiscales. Format proche du VM tome II.
+  6. **Contexte** : RESF, rapport sur la dette, budget vert (déjà en tableur), documents de politique transversale (oranges).
   - Plus tard : projet de loi face à la loi votée (ce qu'a changé le Parlement). Les revues de dépenses de l'IGF et les rapports du Conseil des prélèvements obligatoires se rangent dans les dossiers thématiques, pas en collections. Dossiers de presse, chiffres clés et discours : archivés, non ingérés.
 - **Sources HTML** : certains documents n'existent qu'en HTML (rapports parlementaires, Insee). On archiverait un instantané daté, avec son empreinte ; les blocs auraient une adresse par section (`s04-b12`) et un sélecteur CSS à la place de la page et de la position.
 
@@ -25,11 +24,34 @@
 
 ## Entités et liens
 
-- **Des référentiels** d'émetteurs (Cour des comptes, DGFiP…) et de collections.
-- **Un référentiel de la nomenclature budgétaire** : missions, programmes et actions, avec leurs renommages d'une édition à l'autre, écrits à la main avec leur source, comme `correspondances-depenses-fiscales.json`. Sans lui, les collections 2 à 4 ne se croisent pas entre années.
-- **Des entités reconnues dans le texte**, avec un identifiant commun d'un document à l'autre : institutions (`org:`), dispositifs (`dispositif:`, alignés sur Service après-vote), articles de code (`cgi:`, avec leur identifiant Légifrance), lois (`loi:`), nomenclature budgétaire. Une mention sûre (motif exact) se distinguerait d'une mention devinée par un modèle. Aujourd'hui, seules les références juridiques des fiches ont une `entite`.
+L'idée d'ensemble : une encyclopédie du budget. Une page par document, mais aussi par collection, par mission, par impôt, par dépense fiscale, par article de loi évalué, avec les liens de l'une à l'autre. Chaque affirmation d'une page renvoie à son bloc.
+
+### Faisable avec le corpus actuel
+
+État au 1er décembre 2026 : trois collections (VM tome I, 22 éditions ; VM tome II, 21 ; évaluations préalables, 18), toutes `admis` ou `conforme`. Le site n'a qu'un index et une page par document. Par ordre d'effort :
+
+1. **Des pages tirées des séries, sans nouvelle donnée.** Les clés existent déjà, avec leur historique de libellés :
+   - une page par dépense fiscale (`df:`, 923 mesures) : intitulés successifs, coût et bénéficiaires édition par édition (prévu, révisé, constaté), état de la fiche, lien vers chaque fiche ;
+   - une page par mission (`mission:`, 67 avec les renommages) : coût total par année, ses dépenses fiscales, ses libellés successifs ;
+   - une page par impôt (`impot:`, 24) : même forme ;
+   - une page par collection, tirée de `catalogue.json` et des `liens` : éditions, statut, période couverte.
+   C'est du travail de site (`lpa38/site.py`), pas de format : aucun référentiel d'émetteurs ou de collections n'est nécessaire tant qu'il n'y a qu'un émetteur.
+2. **Les évaluations préalables découpées par article.** Environ 900 évaluations de 2010 à 2027, au plan fixé par la LOLF : titre « Article n : intitulé », puis les mêmes sections numérotées (1.2 dispositifs en vigueur, 3.2 dispositions à modifier, 4.2.1 incidences budgétaires). Un enregistrement `evaluation-prealable` par article (numéro, intitulé, bloc de chaque section, tableau des incidences) donne une page par article, et une adresse stable pour le citer.
+3. **Le lien entre une évaluation préalable et les dépenses fiscales qu'elle touche**, par une mention sûre (motif exact) :
+   - l'article du CGI : les fiches du VM tome II ont déjà leur `entite` (`cgi:199-undecies-C`) ; les évaluations citent « l'article 199 undecies C du code général des impôts ». Un premier comptage, grossier, trouve de 5 à 12 articles par édition cités des deux côtés ;
+   - le numéro de la dépense fiscale, cité tel quel dans les évaluations des PLF 2019 à 2023 (18 mesures).
+   C'est le croisement prévu à l'entrée de la collection : le coût annoncé (section 4.2.1) face au coût constaté dans les VM tome II suivants (série `depenses-fiscales`). L'année de `derniere_modification` d'une fiche désigne le PLF à chercher.
+4. **Une page par article du CGI** (`cgi:`) : les fiches qui le citent, les évaluations qui le modifient. Sans Légifrance : l'identifiant reste le nôtre.
+5. **Les annexes d'un même PLF** (VM tome I et II, évaluations préalables du même millésime) se lient entre elles. Le site peut le calculer depuis l'identifiant ; rien à stocker.
+
+### Plus tard
+
+- **Un référentiel de la nomenclature budgétaire** : missions, programmes et actions, avec leurs renommages, écrits à la main avec leur source. Il part des renommages de missions déjà écrits dans `indicateurs-depenses-fiscales.json`, sans les recopier. Il ne devient nécessaire qu'avec les collections 1 à 3 : sans lui, elles ne se croisent pas entre années.
+- **Des référentiels** d'émetteurs (Cour des comptes, DGFiP…) et de collections, quand un second émetteur entre.
+- **D'autres entités reconnues dans le texte**, avec un identifiant commun d'un document à l'autre : institutions (`org:`), dispositifs (`dispositif:`, alignés sur Service après-vote), lois (`loi:`). Une mention sûre (motif exact) se distinguerait d'une mention devinée par un modèle. Aujourd'hui, seules les références juridiques des fiches ont une `entite`.
 - **Les identifiants Légifrance** : ils demandent l'API Légifrance (PISTE), avec inscription.
-- **Les liens entre documents** : un rapport qui en cite un autre, une loi et son évaluation.
+- **Les citations entre documents** : un rapport qui en cite un autre (« l'annexe Voies et moyens tome II »), une loi votée et son évaluation.
+- **Les recettes par impôt** du VM tome I, en série, pour compléter la page de chaque impôt : ses tableaux ne donnent pas encore d'enregistrements.
 
 ## Séries
 
