@@ -7,7 +7,7 @@ description: Revue de collection du corpus Laissez-passer A38 : reprendre ensemb
 
 À l'entrée d'un document, on ne règle que ce qui dépasse les seuils (skill `nouveau-document`). Le reste est signalé. Ici, on le règle **une fois pour toutes les éditions** : une règle qui agit dans dix documents coûte autant qu'une règle qui n'agit que dans un, et elle vaut dix fois plus.
 
-**Pas de commit** : l'humain relit et commite. Tu orchestres : les règles se font dans des agents `metteur-au-point`, un par défaut, au contexte neuf ; la relecture, tu la fais toi-même. Ne lis ni le code, ni `docs/parseur.md`. Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python -m lpa38 …`.
+Tu orchestres : les règles se font dans des agents `metteur-au-point`, un par défaut, au contexte neuf ; la relecture, tu la fais toi-même. Ne lis ni le code, ni `docs/parseur.md`. Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python -m lpa38 …`.
 
 ## 1. L'inventaire
 
@@ -68,4 +68,6 @@ En quelques lignes :
 - les questions posées à l'humain, et ce qui a été fait de ses réponses ;
 - le statut de chaque document ;
 - les contrôles déterministes à créer ;
-- les fichiers à relire avant le commit.
+- les commits faits.
+
+Commite ton travail sur master, en commits cohérents, sans pousser. Chaque agent `metteur-au-point` commite ses règles.

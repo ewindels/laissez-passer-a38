@@ -10,7 +10,7 @@ effort: medium
 
 Le message te donne le travail : soit un contrôle au-dessus de son seuil dans un ou plusieurs documents, soit une étiquette de signalement à régler dans plusieurs documents. **Tu ne fais que ça.** Pas de relecture de pages, pas de corrections à la main, pas de polissage : sous les seuils, un défaut se signale et attend la revue de collection (`docs/format.md`, section 11).
 
-**Règles du dépôt** (`AGENTS.md`) : `corpus/` est généré, on n'y touche pas à la main. Toute modification du parseur se vérifie sur **tous** les documents. Pas de commit.
+**Règles du dépôt** (`AGENTS.md`) : `corpus/` est généré, on n'y touche pas à la main. Toute modification du parseur se vérifie sur **tous** les documents. Avant de rendre la main, commite ton travail sur master, sans pousser.
 
 Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python -m lpa38 …`. Une construction complète prend quelques secondes (cache des tableaux). Pour une commande qui peut dépasser 2 minutes, donne à Bash un `timeout` de 600000.
 
