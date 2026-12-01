@@ -36,6 +36,10 @@ def text_block(kind, lines, **extra):
     return b
 
 
+# Énumération en tête de bloc : « a) », « b. », « iv) »
+ENUMERATOR = re.compile(r"^[a-z]{1,4}[).]\s")
+
+
 NOTE_START = re.compile(r"^\[?(\d{1,3})\]?\s")
 
 
@@ -44,6 +48,12 @@ def block_items(lines, styles, page_height):
     if (len(lines) <= MAX_HEADING_LINES and all(styles.is_heading_line(l) for l in lines)):
         b = text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
         if len(b["texte"]) <= MAX_HEADING_CHARS:
+            return [b]
+    minor = styles.minor_level(lines)
+    if minor:
+        b = text_block("titre", lines, niveau=minor)
+        if len(b["texte"]) <= MAX_HEADING_CHARS:
+            compte("intertitre-souligne-ou-numerote")
             return [b]
     first = lines[0]
     # Note de bas de page : petit corps, bas de page, commence par un numéro en exposant ou suivi d'une espace.
@@ -102,8 +112,18 @@ def block_items(lines, styles, page_height):
 
 
 def continues(prev, cur):
-    """Vrai si le paragraphe `cur` est la suite de `prev` (coupé par la mise en page)."""
-    if prev["type"] not in ("paragraphe", "liste") or cur["type"] != "paragraphe":
+    """Vrai si le paragraphe (ou le titre) `cur` est la suite de `prev` (coupé par la mise en page)."""
+    if prev["type"] == "titre":
+        # titre coupé par la page ou par PyMuPDF : la suite, en minuscule, est un titre du même niveau,
+        # ou un court paragraphe tout en italique ou sans ponctuation finale (fin d'un intertitre) ;
+        # jamais « a) … »
+        t = (cur.get("texte") or "").rstrip()
+        same = cur["type"] == "titre" and prev.get("niveau") == cur.get("niveau")
+        tail = cur["type"] == "paragraphe" and len(t) <= MAX_HEADING_CHARS and (not t.endswith(TERMINAL) or
+            [(m["type"], m["debut"], m["fin"]) for m in cur.get("marques") or []] == [("italique", 0, len(cur["texte"]))])
+        if not (same or tail) or ENUMERATOR.match(cur["texte"].lstrip()):
+            return False
+    elif prev["type"] not in ("paragraphe", "liste") or cur["type"] != "paragraphe":
         return False
     a, b = prev["texte"].rstrip(), cur["texte"].lstrip()
     if not b:
@@ -117,7 +137,7 @@ def continues(prev, cur):
 def merge_into(prev, cur):
     shift = len(prev["texte"]) + 1
     prev["texte"] = prev["texte"] + " " + cur["texte"]
-    if cur.get("marques"):
+    if cur.get("marques") and prev["type"] != "titre":
         prev.setdefault("marques", []).extend(
             dict(m, debut=m["debut"] + shift, fin=m["fin"] + shift) for m in cur["marques"])
 

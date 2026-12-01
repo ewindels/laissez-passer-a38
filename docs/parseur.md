@@ -39,6 +39,7 @@
 | --- | --- | --- |
 | Tout le texte gras passe pour un titre ; aucun titre reconnu | `heading_styles` (taille du corps), `HeadingStyles` | `parseur/titres.py` |
 | Un titre rendu comme paragraphe, ou l'inverse | `block_items`, `HeadingStyles.is_heading_line` | `parseur/blocs.py`, `parseur/titres.py` |
+| Intertitre au corps du texte, sans gras : souligné (« 1.1 Situation actuelle », lignes marquées `underlined` par `_mark_underlined`) ou en italique et numéroté sur trois rangs (« 4.1.2 … ») ; un titre coupé par la page ou par PyMuPDF recollé à sa suite (`continues`) | `HeadingStyles.minor_level`, `_mark_underlined`, `continues` | `parseur/titres.py`, `parseur/source.py`, `parseur/blocs.py` |
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `parseur/texte.py` |
 | Année écrite à la verticale au bout d'une ligne (couverture « … POUR 2021 ») | `_attach_vertical_year` | `parseur/source.py` |
 | Ligne en lettres espacées (« A N N E X E ») : les mots retrouvés à la position des lettres | `_close_letter_spacing` | `parseur/source.py` |

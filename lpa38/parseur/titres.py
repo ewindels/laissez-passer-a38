@@ -1,6 +1,7 @@
 """Styles de titres : taille du corps, tailles et niveaux des titres, mesurés sur tout le document."""
 
 import collections
+import re
 
 from .geometrie import centre_in
 from .profil import actif
@@ -11,6 +12,10 @@ MAX_HEADING_CHARS = 300
 
 
 MAX_HEADING_LINES = 3
+
+
+# Numéro d'intertitre à trois rangs ou plus : « 4.1.2 », « 1.2.1. »
+SUBSECTION_NUMBER = re.compile(r"^\d{1,2}(\.\d{1,2}){2,}\.?\s")
 
 
 class HeadingStyles:
@@ -39,6 +44,25 @@ class HeadingStyles:
             if ln["size"] >= s - 0.05:
                 return i + 1
         return len(self.sizes) or 1
+
+    def minor_level(self, lines):
+        """Niveau d'un intertitre au corps du texte, sans gras ni couleur, sous les titres repérés
+        par leur taille : toutes ses lignes soulignées (« 1.1 Situation actuelle »), un niveau sous le
+        plus petit titre ; ou en italique et numéroté sur trois rangs (« 4.1.2 Coûts et bénéfices »),
+        deux niveaux sous lui. None sinon."""
+        if len(lines) > MAX_HEADING_LINES or any(abs(l["size"] - self.body) > 0.6 for l in lines):
+            return None
+        first = lines[0]["text"].strip()
+        # une puce, un tiret de liste, une minuscule (suite d'une phrase), un guillemet seul : pas un intertitre
+        if first[:1] in "•▪◦■□➢►–-" or first[:1].islower() or sum(c.isalpha() for l in lines for c in l["text"]) < 3:
+            return None
+        # une phrase soulignée pour l'insister (finie par un point, sans numéro) reste du texte
+        sentence = lines[-1]["text"].rstrip().endswith(".") and not re.match(r"^(\d|[a-z]\W)", first)
+        if all(l.get("underlined") for l in lines) and not sentence:
+            return min(6, len(self.sizes) + 1)
+        if all(l["italic"] for l in lines) and SUBSECTION_NUMBER.match(first):
+            return min(6, len(self.sizes) + 2)
+        return None
 
     def as_dict(self):
         return {"taille_corps": self.body, "tailles_titres": self.sizes}

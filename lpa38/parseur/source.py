@@ -119,7 +119,21 @@ def page_lines(page):
                 "colored": best["color"] not in actif().text_colors,
             })
     _attach_vertical_year(out)
+    _mark_underlined(page, out)
     return out
+
+
+def _mark_underlined(page, lines):
+    """Marque `underlined` les lignes soulignées : des filets fins, juste sous la ligne, en couvrent
+    presque toute la largeur (intertitres soulignés « 1.1 Situation actuelle »)."""
+    hs = thin_segments(page)[0]
+    if not hs:
+        return
+    for ln in lines:
+        x0, _, x1, y1 = ln["bbox"]
+        cover = sum(max(0, min(r.x1, x1) - max(r.x0, x0)) for r in hs if y1 - 3 <= r.y0 <= y1 + 2)
+        if x1 - x0 > 0 and cover >= 0.85 * (x1 - x0):
+            ln["underlined"] = True
 
 
 RULE_MAX_HEIGHT = 1.5   # un filet : un trait ou un rectangle très plat
