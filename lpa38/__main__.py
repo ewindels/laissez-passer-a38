@@ -7,10 +7,8 @@
                                             fait entrer un ou plusieurs documents, sans agent : entrée du
                                             catalogue sur le modèle de l'édition construite la plus proche
                                             (ou de --depuis), construction (qui corrige d'office les coquilles
-                                            de la source), attentes minimales (fiches, sommaire), admission ;
-                                            puis dit s'il faut un agent. Une collection : plf-{2006..2019}-vm-t2
-    python -m lpa38 admettre [<doc-id>…]    signale (nature controle-admis) chaque contrôle en avertissement
-                                            sous son seuil, retire ceux qui n'ont plus lieu, puis reconstruit
+                                            de la source et calcule le statut) ; puis dit s'il faut un agent.
+                                            Une collection : plf-{2006..2019}-vm-t2
     python -m lpa38 site [<doc-id>…]        génère le site HTML dans dist/site/
     python -m lpa38 resume <doc-id> [--anomalies]
                                             structure d'un document construit : plan, tableaux, notes, contrôles ;
@@ -42,9 +40,9 @@
                                             avec --chercher, ne remplace que ce passage (qui doit être unique) ;
                                             l'auteur par défaut est $LPA38_AUTEUR, sinon « agent »
     python -m lpa38 signaler <doc-id> '<json>' […] | --lot fichier.jsonl | --retirer 3,4
-                                            enregistre ce qu'aucun autre outil ne garde (incohérence de la
-                                            source hors contrôle, particularité, limite du format, défaut non
-                                            réglé) dans signalements/<doc-id>.jsonl, cible vérifiée
+                                            enregistre ce qu'aucun autre outil ne garde (défaut non réglé,
+                                            incohérence ou écart reconnu de la source, question pour l'humain)
+                                            dans signalements/<doc-id>.jsonl, cible vérifiée
     python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]
                                             tous les signalements du corpus, par nature et par étiquette
     python -m lpa38 revue-preparer <doc-id> [--pages 1-40,61] [--par-lot 4]
@@ -433,18 +431,6 @@ def _quiet(fn, *a):
     return r, buf.getvalue().splitlines()
 
 
-def cmd_admettre(ids, cat):
-    """Met à jour les signalements `controle-admis` de chaque document, puis le reconstruit."""
-    from . import admission
-    for i in ids:
-        admission.admettre(ROOT, cat[i], doc_dir(cat[i]))
-    _, lines = _quiet(cmd_build, ids, cat)
-    for l in lines:
-        if not l.startswith("   ·"):
-            print(l)
-    return 0
-
-
 def _source_voisine(doc_id, cat):
     """L'édition construite la plus proche de `doc_id` dans la même collection (même identifiant, autre millésime)."""
     m = re.search(r"(19|20)\d\d", doc_id)
@@ -459,7 +445,7 @@ def _source_voisine(doc_id, cat):
 
 def _ingerer_un(doc_id, src, cat):
     """Fait entrer un document ; rend (statut, catalogue à jour, lignes du compte rendu)."""
-    from . import admission, attentes, outils
+    from . import outils
     out = []
     if doc_id not in cat:
         src = src or _source_voisine(doc_id, cat)
@@ -476,23 +462,13 @@ def _ingerer_un(doc_id, src, cat):
     entry = cat[doc_id]
     linked = [l["cible"] for l in entry.get("liens", [])
               if l["cible"] in cat and os.path.exists(os.path.join(doc_dir(cat[l["cible"]]), "document.json"))]
-    src = src or _source_voisine(doc_id, cat)
-    before = {i: _statut_actuel(cat[i]) for i in linked}
 
     _quiet(cmd_build, [doc_id], cat)
+    if linked:  # elles comparent leurs fiches à celles de ce document
+        _quiet(cmd_build, linked, cat)
     blocks, records = load_output(entry)
     n = sum(1 for b in blocks for c in b.get("corrections", []) if c.get("regle", "").startswith("coquilles/"))
     out.append(f"coquilles de la source : {n} corrigée(s) d'office")
-    if not os.path.exists(attentes.path_for(doc_id, ROOT)):
-        _, lines = _quiet(outils.attentes_minimales, ROOT, entry, blocks, records)
-        out.extend(f"attentes : {l}" for l in lines)
-    _quiet(cmd_build, [doc_id], cat)
-    _quiet(admission.admettre, ROOT, entry, doc_dir(entry))
-    _quiet(cmd_build, [doc_id] + linked, cat)
-    # une édition liée qui était admise peut voir changer un détail (codes connus de la collection)
-    redo = [i for i in linked if before[i] == "admis" and _statut_actuel(cat[i]) == "brut"]
-    if redo:
-        _quiet(cmd_admettre, redo, cat)
 
     meta = json.load(open(os.path.join(doc_dir(entry), "document.json")))
     v = meta["verification"]
@@ -503,8 +479,8 @@ def _ingerer_un(doc_id, src, cat):
             out.append(f"  [{c['resultat']}] {c['nom']} : {c['detail'][:200]}")
     if meta.get("a_completer"):
         out.append("  à compléter : " + ", ".join(meta["a_completer"]))
-    for i in redo:
-        out.append(f"  édition liée {i} : admission refaite, {_statut_actuel(cat[i])}")
+    for i in linked:
+        out.append(f"  édition liée {i} : {_statut_actuel(cat[i])}")
     return v["statut"], cat, out
 
 
@@ -513,9 +489,7 @@ def cmd_ingerer(rest, cat):
 
     Pour chaque document : 1. catalogue, sur le modèle de `--depuis` ou de l'édition construite la plus
     proche de la même collection ; 2. construction, qui corrige d'office les coquilles de la source
-    (`coquille-source`, jamais silencieuses) ; 3. attentes minimales (nombre de fiches, entrées du
-    sommaire), si le document n'en a pas ; 4. admission : les contrôles en avertissement sous leur seuil deviennent des
-    signalements `controle-admis` ; 5. reconstruction du document et de ses éditions liées.
+    (`coquille-source`, jamais silencieuses) et calcule le statut, avec celle des éditions liées.
     Plusieurs documents se traitent en partant des éditions déjà construites : chacun sert de modèle au
     suivant. Un échec (PDF absent) n'arrête pas les autres. Sortie : le statut de chacun, puis le bilan.
     """
@@ -541,7 +515,7 @@ def cmd_ingerer(rest, cat):
             echecs[doc_id] = str(e)
             print(f"{doc_id} : échec · {e}")
             continue
-        print("\n".join(lines if len(ids) == 1 else [l for l in lines if not l.startswith(("coquilles", "attentes", "inscrit"))]))
+        print("\n".join(lines if len(ids) == 1 else [l for l in lines if not l.startswith(("coquilles", "inscrit"))]))
     if len(ids) > 1:
         par = {}
         for i, s in statuts.items():
@@ -625,8 +599,6 @@ def main(argv):
         cmd_build(ids or list(cat), cat, details)
     elif cmd == "ingerer":
         return cmd_ingerer(rest, cat)
-    elif cmd == "admettre":
-        return cmd_admettre(rest or [i for i in cat if os.path.exists(os.path.join(doc_dir(cat[i]), "document.json"))], cat)
     elif cmd == "site":
         from .site import build_site
         build_site([cat[i] for i in (rest or list(cat))], ROOT)

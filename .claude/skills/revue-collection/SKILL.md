@@ -1,6 +1,6 @@
 ---
 name: revue-collection
-description: Revue de collection du corpus Laissez-passer A38 : reprendre ensemble les signalements de plusieurs documents (contrôles admis, défauts d'extraction, questions pour l'humain), écrire les règles du parseur pour ce qui revient, faire relire un échantillon de pages pris dans plusieurs éditions, puis remettre les admissions à jour. À lancer quand une collection a reçu plusieurs nouveaux documents, ou quand on demande de régler les défauts restants du corpus.
+description: Revue de collection du corpus Laissez-passer A38 : reprendre ensemble les signalements de plusieurs documents (contrôles admis, défauts d'extraction, questions pour l'humain), écrire les règles du parseur pour ce qui revient, faire relire un échantillon de pages pris dans plusieurs éditions, puis vérifier les statuts. À lancer quand une collection a reçu plusieurs nouveaux documents, ou quand on demande de régler les défauts restants du corpus.
 ---
 
 # Revue de collection
@@ -12,17 +12,16 @@ description: Revue de collection du corpus Laissez-passer A38 : reprendre ensemb
 ## 1. L'inventaire
 
 ```bash
-.venv/bin/python -m lpa38 build | grep -v "^   ·" | tail -20
-.venv/bin/python -m lpa38 signalements <doc-id>… --nature controle-admis
-.venv/bin/python -m lpa38 signalements <doc-id>… --nature defaut-extraction
-.venv/bin/python -m lpa38 signalements <doc-id>… --nature a-trancher
+.venv/bin/python -m lpa38 build | grep -v "^   ·"
+.venv/bin/python -m lpa38 signalements <doc-id>… --nature defaut
+.venv/bin/python -m lpa38 signalements <doc-id>… --nature question
 ```
 
-Sans `<doc-id>`, tout le corpus. Fais la liste du travail, du plus rentable au moins rentable :
+`build` donne le statut de chaque document et ses contrôles en avertissement : ceux d'un document `admis` sont les contrôles admis. Sans `<doc-id>`, tout le corpus. Fais la liste du travail, du plus rentable au moins rentable :
 
 0. **Les documents `brut`** que l'entrée a laissés : leurs contrôles au-dessus des seuils (ligne `admission`), regroupés par contrôle. Chaque groupe est un défaut qui revient.
-1. **Ce qui revient** : une étiquette `defaut-extraction`, ou un même contrôle admis, dans **plusieurs documents**. C'est le cœur de la revue.
-2. **Les questions `a-trancher`** : regroupe-les et pose-les à l'humain **en une seule fois**, avec, pour chacune, les documents touchés et les options. N'attends pas sa réponse pour avancer : traite ses réponses à la fin (étape 5).
+1. **Ce qui revient** : une étiquette `defaut`, ou un même contrôle admis, dans **plusieurs documents**. C'est le cœur de la revue.
+2. **Les questions** (nature `question`) : regroupe-les et pose-les à l'humain **en une seule fois**, avec, pour chacune, les documents touchés et les options. N'attends pas sa réponse pour avancer : traite ses réponses à la fin (étape 5).
 3. **Ce qui n'agit qu'une fois** (une page, un tableau) : on le laisse signalé. On n'écrit une règle que la deuxième fois qu'on croise un cas.
 
 Montre cette liste à l'humain en quelques lignes, avec ce que tu comptes traiter, avant de lancer les agents.
@@ -46,12 +45,12 @@ La relecture par des modèles trouve ce qu'aucun contrôle ne voit. Elle se fait
 5. **Les coquilles corrigées d'office** : lis le haut de `lpa38 coquilles <doc-id>… --max 15` (les formes rares, donc suspectes). Un faux positif s'écarte par un refus (`docs/format.md`, section 12) ; un faux positif qui revient se règle dans `lpa38/coquilles.py`. Une erreur que tu croises et qui revient dans plusieurs éditions devient une règle de `coquilles.py` (un agent `metteur-au-point`) ; un cas précis, une correction à la main.
 6. **Un genre de constat qui revient d'une revue à l'autre** devrait devenir un contrôle déterministe : il vérifierait alors chaque document sans modèle. Propose-le à l'humain dans ton rapport.
 
-## 4. Remettre les admissions à jour
+## 4. Vérifier les statuts
 
-Les règles ont changé la sortie : des contrôles admis ont changé de détail, ou sont revenus à `ok`.
+Les règles ont changé la sortie. Le statut se recalcule à chaque construction : rien à écrire.
 
 ```bash
-.venv/bin/python -m lpa38 admettre
+.venv/bin/python -m lpa38 build | grep -v "^   ·"
 .venv/bin/python -m lpa38 diff-corpus
 ```
 
@@ -59,7 +58,7 @@ Tous les documents doivent finir `conforme` ou `admis`. Un document `brut` : dis
 
 ## 5. Les réponses de l'humain
 
-Une réponse à une question `a-trancher` qui demande du code (un nouveau champ du format, un `ecarts_reconnus` d'un nouveau genre) : un agent `metteur-au-point` neuf, avec la réponse et les documents touchés. Une réponse qui ne demande qu'une correction ou une reconnaissance : `lpa38 corriger`, ou `ecarts_reconnus` dans `attentes/<doc-id>.json`. Retire ensuite le signalement `a-trancher` (`lpa38 signaler <doc-id> --retirer <id>`), puis `lpa38 admettre`.
+Une réponse à une `question` qui demande du code (un nouveau champ du format, un écart reconnu d'un nouveau genre) : un agent `metteur-au-point` neuf, avec la réponse et les documents touchés. Une réponse qui ne demande qu'une correction ou une reconnaissance : `lpa38 corriger`, ou un écart reconnu (`lpa38 signaler`, nature `source` avec `controle` : `docs/format.md`, section 12). Retire ensuite la question (`lpa38 signaler <doc-id> --retirer <id>`), puis reconstruis.
 
 ## 6. Rendre compte
 

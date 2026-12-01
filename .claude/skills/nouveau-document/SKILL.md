@@ -1,6 +1,6 @@
 ---
 name: nouveau-document
-description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus Laissez-passer A38, un document seul ou toute une collection (« plf-2006 à 2019 vm-t2 », « plf*-vm-t2 ») : retrouver leur source officielle, puis `lpa38 ingerer` (catalogue, construction, coquilles, admission, sans agent). Des agents metteur-au-point ne servent que pour les documents qui restent `brut`, un par contrôle, pour toutes les éditions à la fois. À utiliser dès qu'on demande d'ajouter, d'intégrer ou de traiter un ou des documents dans laissez-passer-a38.
+description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus Laissez-passer A38, un document seul ou toute une collection (« plf-2006 à 2019 vm-t2 », « plf*-vm-t2 ») : retrouver leur source officielle, puis `lpa38 ingerer` (catalogue, construction, coquilles, statut, sans agent). Des agents metteur-au-point ne servent que pour les documents qui restent `brut`, un par contrôle, pour toutes les éditions à la fois. À utiliser dès qu'on demande d'ajouter, d'intégrer ou de traiter un ou des documents dans laissez-passer-a38.
 ---
 
 # Faire entrer des documents dans le corpus
@@ -28,7 +28,7 @@ Chaque document s'inscrit au catalogue sur le modèle de l'édition construite l
 
 Sinon (première édition d'une collection), ajoute d'abord l'entrée à la main sur le modèle de `plf-2026-vm-t2` (identifiant et collection : `docs/format.md`, section 3 ; `parseur` vide pour le parseur générique), puis `lpa38 ingerer <doc-id>`. Une série de fiches sans parseur dédié se construit d'abord en générique : propose à l'humain d'écrire le parseur dans une session à part.
 
-Pour chaque document, la commande le construit (la construction corrige d'office les coquilles de la source), écrit ses attentes minimales (nombre de fiches et entrées du sommaire, à vérifier sur le PDF), signale chaque contrôle en avertissement sous son seuil (`controle-admis`), et reconstruit les éditions liées. Elle rend le statut de chacun et un bilan. Complète ensuite la provenance vérifiée dans `catalogue.json`, puis reconstruis (`lpa38 build <doc-id>…`).
+Pour chaque document, la commande le construit (la construction corrige d'office les coquilles de la source et calcule le statut à partir des seuils), et reconstruit les éditions liées. Elle rend le statut de chacun et un bilan. Complète ensuite la provenance vérifiée dans `catalogue.json`, puis reconstruis (`lpa38 build <doc-id>…`).
 
 - **Tous `conforme` ou `admis`** : c'est fini. Passe à l'étape 4.
 - **Des `brut`** : un contrôle dépasse son seuil. Étape 3.
@@ -41,9 +41,9 @@ Pour chaque groupe, lance **un** agent neuf, outil Agent, `subagent_type: "mette
 
 > Contrôle : `<nom>`. Documents au-dessus du seuil : `<doc-id>` (<détail>), `<doc-id>` (<détail>)… Éditions au point les plus proches : `<doc-id>`.
 
-Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, et signale le reste. Quand il a rendu la main, relance `lpa38 ingerer` sur **tous** les documents encore `brut` (la commande refait l'admission sur la nouvelle sortie), puis refais les groupes : une règle en règle souvent plusieurs.
+Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, et signale le reste. Quand il a rendu la main, regarde le statut de **tous** les documents encore `brut` (la construction le recalcule), puis refais les groupes : une règle en règle souvent plusieurs.
 
-**Ne reprends jamais un agent** avec SendMessage. Un groupe qu'un agent n'a pas fait baisser ne se relance pas : ses documents restent `brut`, avec la raison qu'il donne. Ce qu'un agent laisse (une question pour l'humain, un chantier du format, un défaut non réglé) est dans les signalements (`a-trancher`, `defaut-extraction`) : la revue de collection s'en chargera.
+**Ne reprends jamais un agent** avec SendMessage. Un groupe qu'un agent n'a pas fait baisser ne se relance pas : ses documents restent `brut`, avec la raison qu'il donne. Ce qu'un agent laisse (une question pour l'humain, un chantier du format, un défaut non réglé) est dans les signalements (`question`, `defaut`) : la revue de collection s'en chargera.
 
 ## 4. Rendre compte
 
@@ -54,7 +54,7 @@ En quelques lignes, à partir de la sortie de `ingerer` :
 - les contrôles admis, et ce qui dépasse encore les seuils ;
 - le nombre de coquilles corrigées d'office ;
 - s'il y a eu des agents : leurs règles, les documents qu'elles ont fait passer, leur effet sur les autres documents ;
-- les signalements `a-trancher` : les questions pour l'humain ;
+- les signalements `question` : les questions pour l'humain ;
 - pour une collection : propose la revue de collection (skill `revue-collection`) dans une session à part ;
 - les fichiers à relire avant le commit (`git status --short`).
 

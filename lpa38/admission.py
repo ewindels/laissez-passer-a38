@@ -1,29 +1,18 @@
-"""Statut `admis` : un document dont les avertissements restent sous des seuils, et sont signalés.
+"""Statut d'un document : `conforme`, `admis` ou `brut`, calculé à la construction.
 
 Un contrôle en avertissement n'empêche pas de publier un document si son défaut est rare : moins
-de 0,1 % du texte manquant, moins de 1 % des fiches mal lues, etc. (`SEUILS`). Le défaut n'est pas
-oublié pour autant : `lpa38 admettre <doc-id>` écrit, pour chaque contrôle admis, un signalement
-de nature `controle-admis` qui recopie son détail. La revue de collection (skill `revue-collection`) les
-reprend tous ensemble, pour en faire des règles du parseur là où ils reviennent.
+de 0,1 % du texte manquant, moins de 1 % des fiches mal lues, etc. (`SEUILS`). Le détail du contrôle,
+dans `document.json`, dit ce qui reste. La revue de collection (skill `revue-collection`) reprend
+ensemble les contrôles admis de tous les documents, pour en faire des règles du parseur là où ils
+reviennent.
 
-Le statut se calcule à la construction :
 - `conforme` : tous les contrôles sont `ok` (ou `non-lance`) ;
-- `admis` : chaque contrôle en avertissement est sous son seuil, et un signalement
-  `controle-admis` porte exactement son détail actuel ;
-- `brut` sinon. Un détail qui a changé (régression, ou défaut en partie réglé) demande de relancer
-  `lpa38 admettre`, pour que le signalement dise ce qui reste.
+- `admis` : chaque contrôle en avertissement est sous son seuil ;
+- `brut` sinon.
 
-Les contrôles qui gardent la surcouche (`corrections`, `attentes`, `signalements`) et l'`empreinte`
-ne s'admettent jamais : un avertissement y veut dire qu'un fichier du dépôt est à mettre à jour.
+Les contrôles qui gardent la surcouche (`corrections`, `signalements`) ne s'admettent jamais : un
+avertissement y veut dire qu'un fichier du dépôt est à mettre à jour.
 """
-
-import datetime
-import json
-import os
-
-from . import signalements
-
-NATURE = "controle-admis"
 
 # contrôle : part maximale de défauts (défauts / base), strictement en dessous
 SEUILS = {
@@ -39,16 +28,11 @@ SEUILS = {
 }
 
 
-def ouverts(checks):
-    return [c for c in checks if c["resultat"] not in ("ok", "non-lance")]
-
-
-def statut(checks, mesures, sigs):
+def statut(checks, mesures):
     """(statut, contrôle `admission` ou None). Ajoute `mesure` aux contrôles en avertissement."""
-    open_ = ouverts(checks)
+    open_ = [c for c in checks if c["resultat"] not in ("ok", "non-lance")]
     if not open_:
         return "conforme", None
-    admis_ = {s["controle"]: s for s in sigs if s.get("nature") == NATURE and s.get("controle")}
     problemes, ok = [], []
     for c in open_:
         nom, seuil, m = c["nom"], SEUILS.get(c["nom"]), mesures.get(c["nom"])
@@ -59,51 +43,8 @@ def statut(checks, mesures, sigs):
         c["mesure"] = {"defauts": d, "base": base, "seuil": seuil}
         if not base or d / base >= seuil:
             problemes.append(f"{nom} : {d}/{base}, au-dessus du seuil de {seuil:.1%}")
-        elif nom not in admis_:
-            problemes.append(f"{nom} : sous le seuil, pas encore signalé (lpa38 admettre)")
-        elif admis_[nom].get("detail") != c["detail"]:
-            problemes.append(f"{nom} : le détail a changé depuis le signalement (lpa38 admettre)")
         else:
             ok.append(f"{nom} ({d}/{base})")
     check = {"nom": "admission", "resultat": "ok" if not problemes else "avertissement",
              "detail": "; ".join(([f"admis sous les seuils : {', '.join(ok)}"] if ok else []) + problemes)}
     return ("admis" if not problemes else "brut"), check
-
-
-def admettre(root, entry, out_dir):
-    """Met les signalements `controle-admis` d'un document au niveau de sa dernière construction.
-
-    Retire ceux des contrôles revenus à `ok` ou dont le détail a changé, ajoute ceux des contrôles
-    en avertissement sous leur seuil. Rend la liste des contrôles au-dessus du seuil (à régler)."""
-    meta = json.load(open(os.path.join(out_dir, "document.json")))
-    checks = meta["verification"]["controles"]
-    items = signalements.load(entry["id"], root)
-    keep = [s for s in items if s.get("nature") != NATURE]
-    old = {s["controle"]: s for s in items if s.get("nature") == NATURE and s.get("controle")}
-    nxt = max([s["id"] for s in items] or [0]) + 1
-    trop, ajoutes, gardes = [], [], []
-    for c in ouverts(checks):
-        m = c.get("mesure")
-        if c["nom"] not in SEUILS or not m:
-            continue
-        if not m["base"] or m["defauts"] / m["base"] >= m["seuil"]:
-            trop.append(f"{c['nom']} ({m['defauts']}/{m['base']})")
-            continue
-        prev = old.get(c["nom"])
-        if prev and prev.get("detail") == c["detail"]:
-            keep.append(prev)
-            gardes.append(c["nom"])
-            continue
-        keep.append({"id": nxt, "controle": c["nom"], "nature": NATURE, "etiquette": f"controle-{c['nom']}",
-                     "constat": f"Contrôle « {c['nom']} » en avertissement, admis sous le seuil "
-                                f"({m['defauts']}/{m['base']}, seuil {m['seuil']:.1%}). À trier lors de la "
-                                f"revue de collection : règle du parseur, correction, écart de la source.",
-                     "detail": c["detail"], "auteur": "lpa38 admettre",
-                     "date": datetime.date.today().isoformat()})
-        ajoutes.append(c["nom"])
-        nxt += 1
-    retires = sorted(set(old) - set(ajoutes) - set(gardes))
-    signalements._write(entry["id"], root, sorted(keep, key=lambda s: s["id"]))
-    print(f"{entry['id']} : admission — ajoutés {ajoutes or 'aucun'}, gardés {gardes or 'aucun'}, "
-          f"retirés {retires or 'aucun'}" + (f" ; au-dessus du seuil : {trop}" if trop else ""))
-    return trop

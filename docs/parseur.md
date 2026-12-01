@@ -27,7 +27,7 @@
 4. `titres.heading_styles` : la taille du corps et les tailles de titres, mesurées sur tout le document.
 5. Page par page : `parseur.parse_page` (fiches) ou `page.generic_page` (le reste). Puis `merge_tables_across_pages` et `merge_across_pages` recollent ce qu'un changement de page a coupé.
 6. `liens.resolve_links` : le sommaire vers les titres, les appels vers les notes.
-7. Les contrôles de couverture, les coquilles de la source (`coquilles.appliquer`, avec le texte brut de chaque page), les corrections à la main (`corrections.apply`), les contrôles déterministes (`controles.py`), puis les attentes, faits du PDF (`attentes.check`).
+7. Les contrôles de couverture, les coquilles de la source (`coquilles.appliquer`, avec le texte brut de chaque page), les corrections à la main (`corrections.apply`), les contrôles déterministes (`controles.py`), puis le statut (`admission.statut`).
    Juste après les corrections, `controles.table_values` calcule les `valeurs` de chaque tableau.
 8. L'écriture de `corpus/…` : `blocs.jsonl`, `tableaux.jsonl` (`sortie.py`), `enregistrements.jsonl`, `texte.md` (`markdown.py`), `controles.json`, `document.json`.
 
@@ -107,11 +107,11 @@
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
 | Correction d'un champ de fiche reportée sur l'enregistrement (`sources.champs`, `champs_suite`), puis `entite` recalculée | `corrections.py` (`_report_champs`), parseur de collection : `rederiver` (`collection/vm_t2/__init__.py`) |
-| Commandes `page`, `diff-corpus`, `regles` ; entrée du catalogue et attentes minimales pour `ingerer` | `outils.py` |
-| Commandes `ingerer` et `admettre` | `__main__.py` (`cmd_ingerer`, `cmd_admettre`) |
-| Statut `admis` : seuils des contrôles, signalements `controle-admis` | `admission.py` |
+| Commandes `page`, `diff-corpus`, `regles` ; entrée du catalogue pour `ingerer` | `outils.py` |
+| Commande `ingerer` | `__main__.py` (`cmd_ingerer`) |
+| Statut (`conforme`, `admis`, `brut`) : seuils des contrôles | `admission.py` |
 | Relecture : lots, constats, verdicts | `revue.py` |
-| Signalements (`signaler`, `signalements`) et leur contrôle | `signalements.py` |
+| Signalements (`signaler`, `signalements`), leur contrôle, écarts reconnus (`reconnus`) | `signalements.py` |
 
 ## Séries
 

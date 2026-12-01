@@ -229,8 +229,8 @@ def totaux_tableaux(blocks, known=()):
                 since_total = since_group = i + 1
             elif _is_group(r):
                 since_group = i + 1
-    # Un total faux dans la source (on ne corrige pas le fond) se reconnaît dans `ecarts_reconnus` :
-    # {"controle": "totaux-tableaux", "tableau": "p148-t1", "ligne": 12, "colonne": 1, "pourquoi": "…"}.
+    # Un total faux dans la source (on ne corrige pas le fond) se reconnaît par un signalement `source` :
+    # {"controle": "totaux-tableaux", "tableau": "p148-t1", "ligne": 12, "colonne": 1, "constat": "…"}.
     # Sans "colonne", toute la ligne est reconnue. Un écart reconnu reste listé, mais ne compte plus.
     ks = [k for k in known if k.get("controle") == "totaux-tableaux"]
     match = lambda k, e: (k.get("tableau") == e["tableau"] and k.get("ligne") == e["ligne"]
@@ -327,8 +327,8 @@ def pagination(empty_pages, blank_pages, known=()):
     """Contrôle `pagination` : chaque page du PDF a au moins un bloc.
 
     Une page sans bloc dont le contenu n'est pas extractible (un tableau en image, sans couche
-    texte) se reconnaît dans `ecarts_reconnus` : {"controle": "pagination", "pages": [17, 18],
-    "pourquoi": "…"}. Seules les pages listées sont reconnues ; une autre page sans bloc reste un
+    texte) se reconnaît par un signalement `source` : {"controle": "pagination", "pages": [17, 18],
+    "constat": "…"}. Seules les pages listées sont reconnues ; une autre page sans bloc reste un
     avertissement. Une page listée qui a retrouvé des blocs est ignorée, comme tout écart reconnu
     qui ne correspond plus à rien, et le détail la cite."""
     ok_pages = {p for k in known if k.get("controle") == "pagination" for p in k.get("pages", [])}

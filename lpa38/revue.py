@@ -39,8 +39,7 @@ TYPES = {
 }
 GRAVITES = ("haute", "moyenne", "basse")
 VERDICTS = ("confirme", "infirme", "incertain")
-PISTES = ("regle-parseur", "correction-a-la-main", "coquille-source", "orthographe-source", "incoherence-source",
-          "a-trancher")
+PISTES = ("regle-parseur", "correction-a-la-main", "coquille-source", "orthographe-source", "source", "question")
 
 
 def _paths(root, doc_id):
@@ -177,8 +176,7 @@ def merge(entry, root, modele, force=False):
                 "proposition": c.get("proposition"), "indice": c.get("indice"),
                 "repete_dans_le_lot": bool(c.get("repete_dans_le_lot")),
                 "anomalies_de_forme": err, "verdict": None,
-                "contexte": {"version_parseur": meta["extraction"]["version"], "date_extraction": meta["extraction"]["date"],
-                             "debut_texte_bloc": texte_bloc[:80]},
+                "contexte": {"version_parseur": meta["extraction"]["version"], "debut_texte_bloc": texte_bloc[:80]},
             })
     by_id = {f["id"]: f for f in findings}
     for vpath in sorted(glob.glob(os.path.join(p["verifs"], "page-*.json"))):

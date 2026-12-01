@@ -4,13 +4,13 @@ import json
 import re
 import unicodedata
 
-from ... import attentes
+from ... import signalements
 from ...controles import CODE, CODE_HEADER, value
 
 
 def controles(entry, records, blocks, root):
     """Les contrôles de la collection, sous la forme (contrôle, clé dans controles.json, détails)."""
-    check, ecarts = coherence_chiffrages(records, blocks, attentes.load_known(entry["id"], root))
+    check, ecarts = coherence_chiffrages(records, blocks, signalements.reconnus(entry["id"], root))
     return [(check, "chiffrages", ecarts)]
 
 

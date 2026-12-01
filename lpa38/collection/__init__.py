@@ -22,7 +22,7 @@ Et, si le parseur en a besoin :
   correction (à la main, ou une coquille corrigée d'office) a changé ce champ et son texte dans la
   fiche (`corrections._report_champs`) : l'`entite` d'une référence, par exemple.
 
-Chaque enregistrement a un `numero` unique dans le document : corrections, attentes et
+Chaque enregistrement a un `numero` unique dans le document : corrections et
 signalements le visent par lui.
 
 Le parseur générique ne connaît aucune collection. Ce qui ne vaut que pour une famille de documents

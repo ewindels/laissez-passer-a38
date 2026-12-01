@@ -1,7 +1,6 @@
 """Construit un document du corpus : blocs, tableaux, enregistrements, Markdown, contrôles."""
 
 import collections
-import datetime
 import json
 import os
 import re
@@ -9,7 +8,7 @@ import shutil
 
 import pymupdf
 
-from . import __version__, admission, attentes, controles, coquilles, corrections, depot, rapprochements, collection, \
+from . import __version__, admission, controles, coquilles, corrections, depot, rapprochements, collection, \
     signalements, sortie
 from .markdown import render_markdown
 from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
@@ -172,14 +171,15 @@ def build(entry, root, voisins=None, fiches_voisines=None):
     blank_pages = [c["page"] for c in coverage if c["caracteres"] == 0 or c.get("seulement_entete")]
     empty_pages = [p for p in range(1, doc.page_count + 1) if p not in pages_with_body and p not in blank_pages]
     card_warn = [w for w in warnings]
+    sigs = signalements.load(entry["id"], root)
+    reconnus = [s for s in sigs if s.get("controle")]
     checks = [
-        {"nom": "empreinte", "resultat": "ok", "detail": "SHA-256 calculé sur le fichier local"},
         {"nom": "couverture-texte", "resultat": "ok" if ratio >= 0.99 and not bad_pages else "avertissement",
          "detail": f"{ratio:.2%} des caractères du PDF retrouvés ({missing} manquants, {extra} en trop) ; "
                    f"pages sous 99 % : {bad_pages[:20] if bad_pages else 'aucune'}"},
         {"nom": "couverture-finale", "resultat": "ok" if final_missing == 0 and final_extra == 0 else "avertissement",
          "detail": f"après recollements : {final_missing} caractère(s) manquant(s), {final_extra} en trop"},
-        controles.pagination(empty_pages, blank_pages, attentes.load_known(entry["id"], root)),
+        controles.pagination(empty_pages, blank_pages, reconnus),
         {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
          "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"},
     ]
@@ -187,7 +187,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
     regles_res = regles.releve()  # avant les corrections : ce que le parseur a fait seul
 
     # Coquilles de la source, corrigées d'office (une règle, comptée à part), puis corrections à la main
-    # (surcouche), puis attentes : toutes après le travail du parseur.
+    # (surcouche) : toutes après le travail du parseur.
     corr, refus = corrections.split(corrections.load(entry["id"], root))
     rederiver = getattr(parser, "rederiver", None)
     coq, refus_vides = coquilles.appliquer(blocks, records, voisins or {}, page_texts, refus, rederiver)
@@ -203,28 +203,21 @@ def build(entry, root, voisins=None, fiches_voisines=None):
                              f"appliquée(s) sur {len(corr_res)} ; coquilles de la source : {len(coq)} corrigée(s)"
                              + (f", {len(refus) - len(refus_vides)} refusée(s)" if refus else "")
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
-    tot_check, tot_ecarts = controles.totaux_tableaux(blocks, attentes.load_known(entry["id"], root))
+    tot_check, tot_ecarts = controles.totaux_tableaux(blocks, reconnus)
     checks.append(tot_check)
     continuite_check, continuite = controles.continuite_collection(entry, records, blocks, voisins or {})
     checks.append(continuite_check)
     rap_check, rap = rapprochements.rapprochement_editions(
         entry, records, blocks, fiches_voisines or {}, getattr(parser, "CHAMPS_STABLES", None),
-        attentes.load_known(entry["id"], root))
+        reconnus)
     checks.append(rap_check)
     details_parseur = {}
     for check, key, details in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
         checks.append(check)
         details_parseur[key] = details
-    att = attentes.load(entry["id"], root)
-    att_res = attentes.check(att, blocks, records)
-    failed = [r for r in att_res if not r["ok"]]
-    checks.append({"nom": "attentes", "resultat": ("ok" if not failed else "avertissement") if att_res else "non-lance",
-                   "detail": f"{len(att_res) - len(failed)} sur {len(att_res)} vérifiée(s)"
-                             + (f" ; en échec : {[r['n'] for r in failed]}" if failed else "")})
-    sigs = signalements.load(entry["id"], root)
     sig_check, sig_res, sig_lost = signalements.check(sigs, blocks, records)
     checks.append(sig_check)
-    known_pages = {p for k in attentes.load_known(entry["id"], root) if k.get("controle") == "pagination"
+    known_pages = {p for k in reconnus if k["controle"] == "pagination"
                    for p in k.get("pages", [])}
     mesures = {
         "couverture-texte": (missing, total),
@@ -238,7 +231,7 @@ def build(entry, root, voisins=None, fiches_voisines=None):
         "coherence-chiffrages": (len([e for e in details_parseur.get("chiffrages", []) if not e.get("reconnu")]),
                                  len(records)),
     }
-    statut, acc_check = admission.statut(checks, mesures, sigs)
+    statut, acc_check = admission.statut(checks, mesures)
     if acc_check:
         checks.append(acc_check)
 
@@ -267,12 +260,11 @@ def build(entry, root, voisins=None, fiches_voisines=None):
             "parseur": entry.get("parseur") or "generique",
             "version": __version__,
             "outils": [f"pymupdf {pymupdf.VersionBind}"],
-            "date": datetime.date.today().isoformat(),
             **styles.as_dict(),
             "decalage_pages": offset,
             **({"profil": profil_change} if profil_change else {}),
         },
-        "verification": {"statut": statut, "controles": checks, "relu_par": []},
+        "verification": {"statut": statut, "controles": checks},
         "liens": entry.get("liens", []),
         "a_completer": entry.get("a_completer", []),
     }
@@ -312,12 +304,11 @@ def build(entry, root, voisins=None, fiches_voisines=None):
         f.write(render_markdown(meta, blocks, records))
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
-                   "corrections": corr_res, "coquilles": coq, "attentes": att_res, "totaux": tot_ecarts, "continuite": continuite,
+                   "corrections": corr_res, "coquilles": coq, "totaux": tot_ecarts, "continuite": continuite,
                    "rapprochements": rap,
                    **details_parseur, "signalements": sig_res, "regles": regles_res},
                   f, ensure_ascii=False, indent=1)
     source.flush_table_cache()
     return out, meta, blocks, records, warnings + [
         f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in stale] + [
-        f"attente {r['n']} ({r['cible']}) : {r['detail']}" for r in failed] + [
         f"signalement {r['id']} ({r.get('etiquette')}) : cible introuvable" for r in sig_lost]

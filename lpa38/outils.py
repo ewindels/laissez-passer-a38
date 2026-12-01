@@ -5,7 +5,7 @@
                                                 position et style, filets dessinés (pour une règle du parseur)
     diff-corpus [<doc-id>…] [--max n]           ce que la sortie a changé depuis le dernier commit, blocs appariés par contenu
 
-`catalogue_ajouter` et `attentes_minimales` servent à `lpa38 ingerer`.
+`catalogue_ajouter` sert à `lpa38 ingerer`.
 """
 
 import collections
@@ -16,8 +16,7 @@ import re
 import subprocess
 import sys
 
-from . import attentes as attentes_mod
-from . import depot, sortie
+from . import depot, signalements, sortie
 
 
 def _short(v, n=110):
@@ -362,18 +361,29 @@ def catalogue_ajouter(root, new_id, from_id):
     return 0
 
 
-# ---------------------------------------------------------------- attentes et cibles
+# ---------------------------------------------------------------- cibles
 
 ROW_PATH = re.compile(r"^lignes\[(\d+)\]\[(\d+)\](.*)$")
 
 
 def _ok(e, blocks, records):
-    return attentes_mod.check([e], blocks, records)[0]
+    """La cible existe, et son champ aussi s'il y en a un."""
+    from .corrections import _root, get_path, parse_path
+    target = signalements._target(e, blocks, records)[0]
+    if target is None:
+        return False
+    if "champ" in e:
+        try:
+            toks = parse_path(e["champ"])
+            get_path(_root(target, toks), toks)
+        except (KeyError, IndexError, TypeError, ValueError):
+            return False
+    return True
 
 
 def _unique_passage(text, blocks, kind):
     """Le plus court début de `text` (30 à 80 caractères) qui ne se trouve que dans un bloc de ce type."""
-    same = [attentes_mod.searchable(b) for b in blocks if b["type"] == kind]
+    same = [signalements.searchable(b) for b in blocks if b["type"] == kind]
     for n in range(30, 81, 10):
         chunk = text[:n].strip()
         if len(chunk) >= 12 and sum(1 for t in same if chunk in t) == 1:
@@ -382,7 +392,7 @@ def _unique_passage(text, blocks, kind):
 
 
 def stabiliser(e, blocks, records):
-    """Récrit une attente avec une cible qui survit à une renumérotation, si elle passe toujours.
+    """Récrit un signalement avec une cible qui survit à une renumérotation, si elle passe toujours.
 
     - rangée d'un tableau : `lignes[15][3]` devient `lignes[0=Total][3]` ;
     - paragraphe, titre ou note désigné par son identifiant : `bloc` devient `trouver` + `type`.
@@ -407,30 +417,7 @@ def stabiliser(e, blocks, records):
         if chunk:
             new.pop("bloc")
             new = {"trouver": chunk, "type": b["type"], **new}
-    return new if _ok(new, blocks, records)["ok"] else e
-
-
-def attentes_minimales(root, entry, blocks, records):
-    """Écrit les attentes d'un document qui entre : le nombre de fiches et le nombre d'entrées du sommaire.
-
-    Ce sont des faits du PDF, pas une photo de la sortie : l'agent les vérifie sur le PDF. Après
-    l'entrée, la sortie commitée fait foi, et `diff-corpus` montre tout changement.
-    """
-    out = []
-    if records:
-        out.append({"compte": "enregistrements", "egal": len(records), "pourquoi": "Toutes les fiches sont lues."})
-    som = [b for b in blocks if b["type"] == "sommaire"]
-    if som:
-        out.append({"bloc": som[0]["id"], "champ": "entrees",
-                    "longueur": len(som[0]["entrees"]), "pourquoi": "Toutes les entrées du sommaire sont lues."})
-    if not out:
-        return 0
-    with open(attentes_mod.path_for(entry["id"], root), "w") as f:
-        json.dump({"document": entry["id"], "attentes": out}, f, ensure_ascii=False, indent=2)
-        f.write("\n")
-    for e in out:
-        print(f"à vérifier sur le PDF : {e.get('compte') or 'sommaire'} = {e.get('egal', e.get('longueur'))}")
-    return 0
+    return new if _ok(new, blocks, records) else e
 
 
 def _ranges(spec):

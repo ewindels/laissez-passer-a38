@@ -37,10 +37,10 @@ Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère
 Pour chaque règle :
 1. Écris-la de façon générale, à l'endroit que dit `docs/parseur.md`. Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
 2. Reconstruis **tous** les documents (`lpa38 build`).
-3. Lis `lpa38 diff-corpus` **en entier** : la sortie commitée fait foi. Chaque changement, dans chaque document, doit améliorer la sortie ; sinon, resserre la règle. Les blocs seulement renumérotés sont comptés, pas listés. Quand la règle déplace un identifiant cité ailleurs, mets à jour les fichiers des autres documents (corrections, `ecarts_reconnus`, signalements) : c'est de l'entretien.
+3. Lis `lpa38 diff-corpus` **en entier** : la sortie commitée fait foi. Chaque changement, dans chaque document, doit améliorer la sortie ; sinon, resserre la règle. Les blocs seulement renumérotés sont comptés, pas listés. Quand la règle déplace un identifiant cité ailleurs, mets à jour les fichiers des autres documents (corrections, signalements) : c'est de l'entretien.
 4. `lpa38 regles` : une règle qui n'agit qu'une fois dans tout le corpus (marquée `?`) se retire.
 
-**Arrête-toi dès que le contrôle est sous son seuil dans tes documents** : `lpa38 admettre <doc-id>…` le dit (il signale ce qui reste et reconstruit). Si une édition résiste après tes règles, signale-la et rends la main : un agent neuf reprendra le groupe. En revue de collection, arrête-toi quand l'étiquette est réglée partout où elle agit.
+**Arrête-toi dès que le contrôle est sous son seuil dans tes documents** : `lpa38 build <doc-id>…` le dit (statut et ligne `admission`). Si une édition résiste après tes règles, signale-la et rends la main : un agent neuf reprendra le groupe. En revue de collection, arrête-toi quand l'étiquette est réglée partout où elle agit.
 
 ## 3. Signaler le reste
 
@@ -48,12 +48,12 @@ Ce que tu ne règles pas va dans `signalements/<doc-id>.jsonl`, dans le document
 
 ```bash
 mkdir -p dist/tmp && cat > dist/tmp/sig-<doc-id>.jsonl <<'J'
-{"bloc": "p252-t1", "nature": "defaut-extraction", "etiquette": "tableaux-superposes", "constat": "Deux tableaux superposés lus comme un seul. Une page : pas de règle."}
+{"bloc": "p252-t1", "nature": "defaut", "etiquette": "tableaux-superposes", "constat": "Deux tableaux superposés lus comme un seul. Une page : pas de règle."}
 J
 .venv/bin/python -m lpa38 signaler <doc-id> --lot dist/tmp/sig-<doc-id>.jsonl
 ```
 
-Reprends une étiquette existante si le cas est le même (`lpa38 signalements | grep -i <mot>`). Une question qui revient à l'humain (un choix de format, une politique de correction, un OCR) est un signalement `a-trancher` : **ne t'arrête pas pour l'attendre**. Retire les signalements que tes règles ont réglés : `lpa38 signaler <doc-id> --retirer 3,4`.
+Reprends une étiquette existante si le cas est le même (`lpa38 signalements | grep -i <mot>`). Une question qui revient à l'humain (un choix de format, une politique de correction, un OCR) est un signalement `question` : **ne t'arrête pas pour l'attendre**. Retire les signalements que tes règles ont réglés : `lpa38 signaler <doc-id> --retirer 3,4`.
 
 ## 4. Rendre la main
 

@@ -26,7 +26,7 @@ Un mot, un sens, dans la doc comme dans le code :
 | **fiche**, **enregistrement** | Une fiche est imprimée dans le document ; son enregistrement en donne les champs typés (section 8). | la fiche 110256 |
 | **série** | Une donnée suivie d'un document à l'autre, recalculée à partir des enregistrements (section 9). Jamais un ensemble de documents. | le coût de la mesure 110256, de 2004 à 2026 |
 
-Les valeurs du format (statuts, natures, états, noms de contrôle) s'écrivent en ASCII, en minuscules, avec des tirets : `non-chiffre`, `controle-admis`. On les tape dans un shell, on les cherche avec `grep`. On choisit donc des mots qui se lisent sans leurs accents : `admis`, `conforme`, pas « accepte » ni « controle », qu'on lirait comme des verbes.
+Les valeurs du format (statuts, natures, états, noms de contrôle) s'écrivent en ASCII, en minuscules, avec des tirets : `non-chiffre`, `rapprochement-editions`. On les tape dans un shell, on les cherche avec `grep`. On choisit donc des mots qui se lisent sans leurs accents : `admis`, `conforme`, pas « accepte » ni « controle », qu'on lirait comme des verbes.
 
 ## 2. Arborescence
 
@@ -51,13 +51,11 @@ series/
 schemas/                schémas JSON de chaque fichier ci-dessus
 corrections/
   <doc-id>.jsonl        corrections à la main et refus des coquilles corrigées d'office (section 12)
-attentes/
-  <doc-id>.json         faits du PDF (nombre de fiches, sommaire) et écarts reconnus de la source (section 12)
 revues/
   <doc-id>.jsonl        constats de la relecture par un modèle, et leurs verdicts (section 12)
 signalements/
-  <doc-id>.jsonl        ce qu'on a vu et qu'aucun autre fichier ne garde : incohérence hors contrôle,
-                        particularité de la source, limite du format, défaut non réglé (section 12)
+  <doc-id>.jsonl        ce qu'on a vu et qu'aucun autre fichier ne garde : défaut non réglé, incohérence
+                        ou écart reconnu de la source, question pour l'humain (section 12)
 ```
 
 `corpus/` est entièrement généré : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, écarts reconnus, signalements) vit à côté, et survit à chaque reconstruction.
@@ -142,8 +140,7 @@ https://laissez-passer-a38.fr/d/plf-2026-vm-t2#p061-b04
   "extraction": {
     "parseur": "voies-et-moyens-t2@2021",
     "version": "0.1.0",
-    "outils": ["pymupdf 2.2"],
-    "date": "2026-11-29"
+    "outils": ["pymupdf 2.2"]
   },
 
   "verification": {
@@ -152,8 +149,7 @@ https://laissez-passer-a38.fr/d/plf-2026-vm-t2#p061-b04
       { "nom": "couverture-texte", "resultat": "ok", "detail": "99,7 % des caractères du PDF retrouvés dans les blocs" },
       { "nom": "pagination", "resultat": "ok" },
       { "nom": "totaux-tableaux", "resultat": "avertissement", "detail": "2 tableaux sur 41 ne retombent pas sur le total imprimé" }
-    ],
-    "relu_par": []
+    ]
   },
 
   "liens": [
@@ -170,9 +166,9 @@ https://laissez-passer-a38.fr/d/plf-2026-vm-t2#p061-b04
 
 **`verification.statut`**, du plus faible au plus fort :
 - `brut` : extrait ; au moins un contrôle en avertissement au-dessus de son seuil (section 11).
-- `admis` : les contrôles en avertissement restent sous leur seuil, et chacun a son signalement `controle-admis` (section 11). Publiable : le défaut est rare, et il est noté pour la revue de collection.
+- `admis` : les contrôles en avertissement restent sous leur seuil (section 11). Publiable : le défaut est rare, et son détail reste dans `document.json` pour la revue de collection.
 - `conforme` : tous les contrôles automatiques passent (les écarts de la source reconnus sont listés).
-- `relu` : un humain a comparé l'extraction au PDF. On note qui et quand.
+- `relu` : un humain a comparé l'extraction au PDF.
 
 ## 5. `blocs.jsonl`
 
@@ -589,17 +585,15 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 
 | Contrôle | Ce qu'il vérifie |
 | --- | --- |
-| `empreinte` | Le PDF a bien le SHA-256 déclaré. |
 | `couverture-texte` | Page par page, avant tout recollement : les caractères des blocs couvrent ceux du PDF (seuil de 99 %). |
 | `couverture-finale` | Sur tout le document, après les recollements de paragraphes et de tableaux : aucun caractère du PDF n'a disparu, aucun n'a été ajouté. C'est lui qui attrape ce qu'un recollement perdrait. |
 | `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable), et chaque refus d'une coquille corrigée d'office vise encore une coquille. Le détail compte les coquilles corrigées d'office. |
-| `attentes` | Les faits du PDF notés pour ce document (nombre de fiches, entrées du sommaire) sont vérifiés. |
-| `pagination` | Chaque page du PDF a au moins un bloc, ou est blanche dans le PDF. Une page dont le contenu n'est pas extractible (un tableau en image, sans couche texte) se reconnaît dans `ecarts_reconnus` (section 12) ; le détail cite ces pages, dont le contenu manque à la sortie. |
+| `pagination` | Chaque page du PDF a au moins un bloc, ou est blanche dans le PDF. Une page dont le contenu n'est pas extractible (un tableau en image, sans couche texte) se reconnaît par un écart reconnu (section 12) ; le détail cite ces pages, dont le contenu manque à la sortie. |
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
-| `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » et les lignes en pourcentage (« en % ») ne comptent pas ; la somme part du dernier groupe ou du dernier total. Trois autres lectures sont admises : le total précédent plus les lignes qui suivent (tableau d'évolution : « Total », mesures, « Total ») ; la somme sans les lignes d'un sous-total implicite (une rangée égale à la somme des rangées qui la suivent : nomenclature « 200 / 11 / 01 », rubrique en gras puis ses lignes) ; le double ou le triple du total (nomenclature à deux ou trois niveaux complets). Une colonne avec « nc » ou « nd » n'est pas vérifiable. Un total faux dans la source, vérifié sur le PDF, se reconnaît dans `ecarts_reconnus` (section 12). Les écarts sont dans `controles.json` (`totaux`). |
-| `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît dans `ecarts_reconnus` (section 12). Les écarts sont dans `controles.json` (`chiffrages`). |
+| `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » et les lignes en pourcentage (« en % ») ne comptent pas ; la somme part du dernier groupe ou du dernier total. Trois autres lectures sont admises : le total précédent plus les lignes qui suivent (tableau d'évolution : « Total », mesures, « Total ») ; la somme sans les lignes d'un sous-total implicite (une rangée égale à la somme des rangées qui la suivent : nomenclature « 200 / 11 / 01 », rubrique en gras puis ses lignes) ; le double ou le triple du total (nomenclature à deux ou trois niveaux complets). Une colonne avec « nc » ou « nd » n'est pas vérifiable. Un total faux dans la source, vérifié sur le PDF, se reconnaît par un écart reconnu (section 12). Les écarts sont dans `controles.json` (`totaux`). |
+| `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît par un écart reconnu (section 12). Les écarts sont dans `controles.json` (`chiffrages`). |
 | `continuite-collection` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `continuite`). Avertissement si un code de tableau n'est un numéro de la collection qu'avec un zéro de tête (« 40101 » pour « 040101 »), si un numéro de fiche n'a pas la longueur habituelle, ou si l'édition lit moins de 80 % des fiches de ses voisines (le parseur ne reconnaît pas ses fiches : jamais admis). Les éditions voisines sont lues dans `corpus/` telles qu'elles sont au lancement de la construction. |
-| `rapprochement-editions` | Pour une collection annuelle, l'édition comparée à la précédente et à la suivante. Deux défauts : une **fiche absente** (la mesure est dans les deux voisines, le document cite son numéro, mais aucune fiche n'est lue ; une mesure citée dans la section « Déclassements » du document est sortie de la liste cette année-là : elle est comptée à part, pour information) et un **champ isolé** (un champ stable, donné par la collection dans `CHAMPS_STABLES`, diffère ici alors que les deux voisines s'accordent). Les intitulés se comparent sans leur typographie (casse, accent d'une majuscule, apostrophes, « oe », ponctuation, espaces), mais avec leur orthographe : une lettre ou un accent qui diffère est un écart. Un écart mal lu se règle dans le parseur, jamais en recopiant la valeur des voisines. Une faute de la source dans un texte, quand les voisines impriment la bonne forme, se corrige (section 12) : l'écart disparaît. Le fond (une année, un programme) et un vrai changement d'une seule édition ne se corrigent pas : ils se reconnaissent dans `ecarts_reconnus` (`numero`, `champ`, `"fiche"` pour une fiche absente). Une édition au bout de la collection n'est pas contrôlée. Les écarts sont dans `controles.json` (`rapprochements`). |
+| `rapprochement-editions` | Pour une collection annuelle, l'édition comparée à la précédente et à la suivante. Deux défauts : une **fiche absente** (la mesure est dans les deux voisines, le document cite son numéro, mais aucune fiche n'est lue ; une mesure citée dans la section « Déclassements » du document est sortie de la liste cette année-là : elle est comptée à part, pour information) et un **champ isolé** (un champ stable, donné par la collection dans `CHAMPS_STABLES`, diffère ici alors que les deux voisines s'accordent). Les intitulés se comparent sans leur typographie (casse, accent d'une majuscule, apostrophes, « oe », ponctuation, espaces), mais avec leur orthographe : une lettre ou un accent qui diffère est un écart. Un écart mal lu se règle dans le parseur, jamais en recopiant la valeur des voisines. Une faute de la source dans un texte, quand les voisines impriment la bonne forme, se corrige (section 12) : l'écart disparaît. Le fond (une année, un programme) et un vrai changement d'une seule édition ne se corrigent pas : ils se reconnaissent par un écart reconnu (`numero`, `champ`, `"fiche"` pour une fiche absente). Une édition au bout de la collection n'est pas contrôlée. Les écarts sont dans `controles.json` (`rapprochements`). |
 
 **Admettre un avertissement rare.** Un document n'attend pas d'être parfait pour entrer : un défaut rare se note, et se règle plus tard avec ceux des autres éditions (revue de collection, skill `revue-collection`). Un contrôle en avertissement est admis s'il reste strictement sous son seuil (`lpa38/admission.py`, `SEUILS`) :
 
@@ -614,7 +608,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `coherence-chiffrages` | écarts non reconnus / fiches | 1 % |
 | `rapprochement-editions` | fiches absentes citées et champs isolés non reconnus / fiches présentes dans les trois éditions | 1 % |
 
-`empreinte`, `corrections`, `attentes` et `signalements` ne s'admettent jamais : ils gardent la surcouche du dépôt. `lpa38 admettre <doc-id>` écrit un signalement `controle-admis` par contrôle admis, avec son `detail` exact, et retire ceux qui n'ont plus lieu. Si le détail change (une régression, ou un défaut en partie réglé), le document repasse en `brut` jusqu'à ce qu'on relance `lpa38 admettre` : le signalement dit toujours ce qui reste. Le contrôle `admission` résume ce qui est admis, et ce qui ne l'est pas.
+`corrections` et `signalements` ne s'admettent jamais : ils gardent la surcouche du dépôt. Le statut se calcule à chaque construction, à partir des seuils seuls : rien à écrire pour admettre un contrôle. Le contrôle `admission` résume ce qui est admis, et ce qui ne l'est pas ; le détail de chaque contrôle dit ce qui reste.
 
 `controles.json` donne aussi la couverture page par page. Quand une page perd ou gagne des caractères, `manquants_car` et `en_trop_car` les listent (« é×3 1×2 ) »), pour trouver le passage sans script.
 
@@ -636,9 +630,9 @@ On se pose une question : **ce cas reviendra-t-il dans un autre document ?**
 - **Correction à la main** quand c'est un accident propre à un document : une cellule mal rangée, un en-tête ambigu dans la source, un défaut d'extraction sur une page. Si la règle ne se justifie que par « page 17 de ce PDF… », c'est une correction.
 - **Entre les deux**, un cas vu une seule fois mais qui pourrait revenir : on le corrige à la main, et on en fait une règle la deuxième fois qu'on le croise.
 
-**Un défaut déjà vu se règle, il ne se reconduit pas, mais en revue de collection.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant : c'est moins cher de régler un défaut une fois pour dix éditions que dix fois. La revue de collection (skill `revue-collection`) reprend les signalements de tout le corpus : « même défaut qu'en 2022 » y est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on relit tout ce qu'elle change (`lpa38 diff-corpus`), et on met à jour ce qui cite un identifiant qui a bougé (corrections, `ecarts_reconnus`, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut-extraction`, dans **chaque** document touché, et on le retire quand il est réglé.
+**Un défaut déjà vu se règle, il ne se reconduit pas, mais en revue de collection.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant : c'est moins cher de régler un défaut une fois pour dix éditions que dix fois. La revue de collection (skill `revue-collection`) reprend les signalements de tout le corpus : « même défaut qu'en 2022 » y est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on relit tout ce qu'elle change (`lpa38 diff-corpus`), et on met à jour ce qui cite un identifiant qui a bougé (corrections, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut`, dans **chaque** document touché, et on le retire quand il est réglé.
 
-Une règle du parseur ne s'accompagne pas d'une attente : la sortie commitée fait foi, et tout changement se relit (plus bas).
+Une règle du parseur ne s'accompagne pas d'un test : la sortie commitée fait foi, et tout changement se relit (plus bas).
 
 ### Les corrections : une surcouche
 
@@ -728,39 +722,42 @@ Le site affiche « le PDF écrit « dépenes », on lit « dépenses » ». La n
 
 ### Les incohérences de la source
 
-Le document peut se contredire. Par exemple, le tableau des dépenses les plus coûteuses imprime 1 836 M€ pour une mesure dont la fiche imprime « nc ». Le contrôle `coherence-chiffrages` compare ainsi le chiffrage de chaque fiche avec les tableaux « Chiffrage <année> ». Un écart vient de l'extraction (on la répare) ou de la source. **Une incohérence de la source ne se corrige pas** : c'est le fond. On la reconnaît dans `attentes/<doc-id>.json`, pour que le contrôle la liste sans en faire un avertissement :
+Le document peut se contredire. Par exemple, le tableau des dépenses les plus coûteuses imprime 1 836 M€ pour une mesure dont la fiche imprime « nc ». Le contrôle `coherence-chiffrages` compare ainsi le chiffrage de chaque fiche avec les tableaux « Chiffrage <année> ». Un écart vient de l'extraction (on la répare) ou de la source. **Une incohérence de la source ne se corrige pas** : c'est le fond. On la reconnaît par un signalement `source` qui porte le nom du `controle`, pour que le contrôle la liste sans en faire un avertissement :
 
 ```json
-"ecarts_reconnus": [{"controle": "coherence-chiffrages", "numero": "130201", "tableau": "p023-t1",
-                     "pourquoi": "Le tableau imprime 1 836 (réalisation n-2), la fiche « nc »."}]
+{"id": 4, "nature": "source", "etiquette": "coherence-chiffrages", "controle": "coherence-chiffrages",
+ "numero": "130201", "tableau": "p023-t1", "constat": "Le tableau imprime 1 836 (réalisation n-2), la fiche « nc »."}
 ```
 
 Une page sans bloc parce que la source n'a pas de texte à extraire (un tableau imprimé en image, sans couche texte) se reconnaît de même, par sa liste de pages, quand l'humain a choisi de ne pas faire d'OCR :
 
 ```json
-"ecarts_reconnus": [{"controle": "pagination", "pages": [17, 18, 19],
-                     "pourquoi": "Tableaux en image, sans couche texte : contenu non extrait."}]
+{"id": 5, "nature": "source", "etiquette": "pagination", "controle": "pagination", "pages": [17, 18, 19],
+ "constat": "Tableaux en image, sans couche texte : contenu non extrait."}
 ```
 
-Seules les pages listées sont reconnues : une autre page sans bloc reste un avertissement. Le contrôle `pagination` les cite (« contenu non extrait, absent de la sortie »), et un signalement `limite-format` dit ce qui manque. Comme tout écart reconnu, une page listée qui a retrouvé un bloc ne lève rien ; le détail la cite comme écart sans objet, à retirer.
+Seules les pages listées sont reconnues : une autre page sans bloc reste un avertissement. Le contrôle `pagination` les cite (« contenu non extrait, absent de la sortie »), et un signalement `defaut` dit ce qui manque. Comme tout écart reconnu, une page listée qui a retrouvé un bloc ne lève rien ; le détail la cite comme écart sans objet, à retirer.
 
 Un total imprimé qui ne retombe pas sur ses lignes, alors que toutes sont bien lues (vérifié sur le PDF : aucune case vide ni déplacée à l'extraction), est le fond : il se reconnaît par son tableau, sa ligne et sa colonne (sans `colonne`, toute la ligne) :
 
 ```json
-"ecarts_reconnus": [{"controle": "totaux-tableaux", "tableau": "p193-t1", "ligne": 25, "colonne": 6,
-                     "pourquoi": "Total TVA : le PDF imprime 316 678 ; la somme des tranches fait 316 378."}]
+{"id": 6, "nature": "source", "etiquette": "totaux-tableaux", "controle": "totaux-tableaux",
+ "tableau": "p193-t1", "ligne": 25, "colonne": 6,
+ "constat": "Total TVA : le PDF imprime 316 678 ; la somme des tranches fait 316 378."}
 ```
+
+Pour `rapprochement-editions` : `numero` et `champ` (`"fiche"` pour une fiche absente).
 
 Le détail du contrôle compte les écarts reconnus à part, et cite ceux qui ne correspondent plus à rien. Un tableau mal lu ne se reconnaît jamais : c'est un défaut d'extraction.
 
-`ecarts_reconnus` ne vaut que pour un écart qu'un contrôle a levé. Une incohérence qu'aucun contrôle ne voit (un texte qui annonce − 0,6 Md€ quand ses parties font − 1,6 Md€, deux dates d'une fiche dans le désordre) devient un **signalement**.
+Le champ `controle` ne vaut que pour un écart qu'un contrôle a levé. Une incohérence qu'aucun contrôle ne voit (un texte qui annonce − 0,6 Md€ quand ses parties font − 1,6 Md€, deux dates d'une fiche dans le désordre) est un signalement `source` sans `controle`.
 
 ### Les signalements : ce qui ne rentre nulle part ailleurs
 
 Ce qu'on a vu dans un document, et qu'aucune correction ni écart reconnu ne garde, va dans `signalements/<doc-id>.jsonl`, un par ligne. Rien ne reste seulement dans le rapport d'une session.
 
 ```json
-{"id": 3, "trouver": "à hauteur de - 0,6 Md€", "type": "liste", "nature": "incoherence-source",
+{"id": 3, "trouver": "à hauteur de - 0,6 Md€", "type": "liste", "nature": "source",
  "etiquette": "total-different-de-la-somme",
  "constat": "Le texte annonce - 0,6 Md€, ses composantes font - 1,6 Md€. Le PDF imprime bien ces chiffres.",
  "auteur": "agent", "date": "2026-11-29"}
@@ -768,17 +765,15 @@ Ce qu'on a vu dans un document, et qu'aucune correction ni écart reconnu ne gar
 
 - La cible : `trouver` (avec `type`), `bloc` ou `enregistrement`. Préfère `trouver` : un identifiant change dès qu'une règle fusionne un bloc au-dessus. Une rangée de tableau se désigne par sa clé (`lignes[0=Total][3]`). Elle est facultative pour un constat sur tout le document.
 - `nature` dit ce qu'on en fera :
-  - `incoherence-source` : le PDF se contredit, aucun contrôle ne le détecte. On ne corrige pas le fond.
-  - `particularite-source` : le PDF imprime quelque chose d'inhabituel, et l'extraction le rend fidèlement (une note sans appel, des appels sans notes).
-  - `limite-format` : le PDF porte une information que le format ne rend pas (un fond grisé, une couleur qui a un sens).
-  - `defaut-extraction` : la sortie s'écarte du PDF, et ce n'est pas encore réglé. À retirer quand c'est réglé.
-  - `controle-admis` : un contrôle en avertissement, sous son seuil (section 11). Écrit par `lpa38 admettre`, jamais à la main ; il porte `conforme` et `detail` au lieu d'une cible.
-  - `a-trancher` : une décision qui revient à l'humain (un choix de format, une politique de correction). On ne l'attend pas pour finir le document : la question est notée ici, et tranchée en revue de collection.
-  - `a-classer` : rien de ce qui précède.
-- `etiquette` est libre, en minuscules et tirets (`note-sans-appel`). Avant d'en créer une, regarde celles qui existent (`lpa38 signalements`) et reprends-la si le cas est le même : c'est elle qui regroupe les cas d'un document à l'autre.
+  - `defaut` : la sortie s'écarte du PDF, et ce n'est pas encore réglé (défaut d'extraction, ou information que le format ne rend pas : un fond grisé, une couleur qui a un sens). À retirer quand c'est réglé.
+  - `source` : le PDF se contredit. On ne corrige pas le fond. Avec `controle`, c'est un écart reconnu (plus haut).
+  - `question` : une décision qui revient à l'humain (un choix de format, une politique de correction). On ne l'attend pas pour finir le document : la question est notée ici, et tranchée en revue de collection.
+
+  Ce que le PDF imprime d'inhabituel et que la sortie rend fidèlement ne se signale pas.
+- `etiquette` est libre, en minuscules et tirets (`tableaux-superposes`). Avant d'en créer une, regarde celles qui existent (`lpa38 signalements`) et reprends-la si le cas est le même : c'est elle qui regroupe les cas d'un document à l'autre.
 
 ```bash
-python -m lpa38 signaler <doc-id> '{"trouver": "…", "type": "note", "nature": "particularite-source", "etiquette": "note-sans-appel", "constat": "…"}'
+python -m lpa38 signaler <doc-id> '{"trouver": "…", "type": "tableau", "nature": "defaut", "etiquette": "tableaux-superposes", "constat": "…"}'
 python -m lpa38 signaler <doc-id> --lot signalements.jsonl     # plusieurs d'un coup, tout ou rien
 python -m lpa38 signaler <doc-id> --retirer 4
 python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]   # tout le corpus, regroupé
@@ -787,10 +782,8 @@ python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]   # 
 `signaler` refuse une cible introuvable, une nature inconnue ou un constat vide. À chaque construction, le contrôle `signalements` vérifie que chaque cible existe encore : une cible perdue veut dire qu'un identifiant a bougé, ou que le défaut est réglé. Le contrôle passe alors en avertissement, jusqu'à ce qu'on mette le signalement à jour ou qu'on le retire. Les signalements et leur cible sont recopiés dans `controles.json`.
 
 **Les reclasser en revue de collection** (skill `revue-collection`). `lpa38 signalements` regroupe les cas par nature, puis par étiquette, avec le nombre de documents. Une étiquette qui revient dans plusieurs documents demande mieux qu'un signalement :
-- un `defaut-extraction` récurrent : une règle du parseur ;
-- une `incoherence-source` d'un même genre : un contrôle déterministe, avec ses `ecarts_reconnus` ;
-- une `limite-format` : un champ du format (section 14) ;
-- une `particularite-source` : un champ ou un drapeau sur le bloc, si le lecteur en a besoin.
+- un `defaut` récurrent : une règle du parseur, ou un champ du format (section 14) ;
+- une incohérence `source` d'un même genre : un contrôle déterministe, avec ses écarts reconnus.
 On retire alors les signalements que le nouvel outil couvre.
 
 ### La sortie commitée fait foi
@@ -802,10 +795,6 @@ Après toute modification du parseur, on reconstruit tout, puis on lit `lpa38 di
 ```bash
 python -m lpa38 diff-corpus [<doc-id>…] [--max n]
 ```
-
-### Les attentes : des faits du PDF
-
-`attentes/<doc-id>.json` ne garde que des faits vérifiés sur le PDF, et les écarts reconnus de la source (plus haut). `lpa38 ingerer` écrit deux attentes pour un document qui entre : le nombre de fiches et le nombre d'entrées du sommaire. On les vérifie sur le PDF. Elles servent surtout à l'entrée, quand le document n'a pas encore de version commitée à comparer. Elles sont vérifiées à chaque construction (contrôle `attentes`). On n'écrit pas d'attente pour protéger une règle du parseur : `diff-corpus` voit tout changement.
 
 ### La relecture par un modèle
 

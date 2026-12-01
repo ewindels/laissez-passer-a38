@@ -1,15 +1,30 @@
 """Signalements : ce qu'on a vu dans un document et qu'aucun autre outil ne garde.
 
-Une incohérence de la source qu'aucun contrôle ne détecte, une particularité du PDF, une limite du
-format, un défaut d'extraction qu'on n'a pas su régler. Un par ligne, dans `signalements/<doc-id>.jsonl` :
+Un par ligne, dans `signalements/<doc-id>.jsonl` :
 
-    {"id": 1, "trouver": "Total", "type": "tableau", "nature": "incoherence-source",
+    {"id": 1, "trouver": "Total", "type": "tableau", "nature": "source",
      "etiquette": "total-different-de-la-somme", "constat": "Le total imprime -152, les lignes 150 et 2.",
      "auteur": "agent", "date": "2026-11-29"}
 
-`nature` dit quoi en faire ; `etiquette` est libre, pour regrouper les cas semblables d'un document à
-l'autre (`lpa38 signalements`). Quand une étiquette revient assez souvent, elle devient un contrôle, un
-champ du format ou une règle du parseur (`docs/format.md`, section 12).
+`nature` dit quoi en faire (`NATURES`) ; `etiquette` est libre, pour regrouper les cas semblables d'un
+document à l'autre (`lpa38 signalements`). Quand une étiquette revient assez souvent, elle devient un
+contrôle, un champ du format ou une règle du parseur (`docs/format.md`, section 12).
+
+Écart reconnu : un signalement `source` qui porte un champ `controle` reconnaît un écart de la source
+levé par ce contrôle. Le contrôle le liste sans en faire un avertissement. Clés selon le contrôle :
+
+    {"controle": "totaux-tableaux", "tableau": "p148-t1", "ligne": 12, "colonne": 1, ...}
+    {"controle": "coherence-chiffrages", "numero": "130201", "tableau": "p023-t1", ...}
+    {"controle": "rapprochement-editions", "numero": "…", "champ": "…", ...}  ("champ": "fiche" : fiche absente)
+    {"controle": "pagination", "pages": [17, 18], ...}
+
+Cible (facultative, une seule) :
+- "bloc": "p015-t1"                       un bloc par son identifiant
+- "trouver": "A des fins d’incitation"    le premier bloc dont le texte contient ce passage ; pour un
+                                          tableau, ses colonnes ou une de ses cellules
+- "trouver_exact": "Le concept"           le premier bloc dont le texte est exactement celui-ci
+  (avec "type": "tableau", "note"… pour ne chercher que ces blocs)
+- "enregistrement": "110256"              un enregistrement par son numéro
 """
 
 import collections
@@ -19,16 +34,10 @@ import os
 import re
 import sys
 
-from . import attentes
-
 NATURES = {
-    "incoherence-source": "le PDF se contredit, et aucun contrôle ne le détecte (sinon : ecarts_reconnus)",
-    "particularite-source": "le PDF imprime quelque chose d'inhabituel, fidèlement extrait (note sans appel…)",
-    "limite-format": "le PDF porte une information que le format ne sait pas rendre (grisé, couleur…)",
-    "defaut-extraction": "la sortie s'écarte du PDF, et ce n'est pas encore réglé",
-    "controle-admis": "un contrôle en avertissement sous son seuil, à trier en revue de collection (lpa38 admettre)",
-    "a-trancher": "une décision qui revient à l'humain (choix de format, politique de correction)",
-    "a-classer": "rien de ce qui précède",
+    "defaut": "la sortie s'écarte du PDF, à régler (règle du parseur, correction, format)",
+    "source": "le PDF se contredit ; ou, avec `controle`, un écart levé par ce contrôle est reconnu",
+    "question": "une décision qui revient à l'humain",
 }
 ETIQUETTE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
@@ -53,13 +62,43 @@ def _write(doc_id, root, items):
             f.write(json.dumps(s, ensure_ascii=False) + "\n")
 
 
+def reconnus(doc_id, root):
+    """Les écarts de la source reconnus : les signalements qui portent un champ `controle`."""
+    return [s for s in load(doc_id, root) if s.get("controle")]
+
+
+def searchable(b):
+    """Le texte où `trouver` cherche : le texte du bloc, ou les colonnes et cellules d'un tableau."""
+    if b["type"] == "tableau" and isinstance(b.get("tableau"), dict):
+        t = b["tableau"]
+        return "\n".join(["\t".join(t.get("colonnes") or [])] + ["\t".join(r) for r in t["lignes"]])
+    return b.get("texte", "") or ""
+
+
+def _target(e, blocks, records):
+    """La cible désignée par `e` : (bloc ou enregistrement, ou None ; description)."""
+    if "type" in e and ("trouver" in e or "trouver_exact" in e):
+        blocks = [b for b in blocks if b["type"] == e["type"]]
+    if "bloc" in e:
+        return next((b for b in blocks if b["id"] == e["bloc"]), None), f"bloc {e['bloc']}"
+    if "trouver" in e:
+        return next((b for b in blocks if e["trouver"] in searchable(b)), None), f"bloc contenant « {e['trouver']} »"
+    if "trouver_exact" in e:
+        return next((b for b in blocks if b.get("texte", "").strip() == e["trouver_exact"]), None), \
+            f"bloc « {e['trouver_exact']} »"
+    if "enregistrement" in e:
+        return next((r for r in records if r.get("numero") == str(e["enregistrement"])), None), \
+            f"enregistrement {e['enregistrement']}"
+    return None, "cible non reconnue"
+
+
 def has_target(s):
     return any(k in s for k in ("bloc", "trouver", "trouver_exact", "enregistrement"))
 
 
 def resolve(s, blocks, records):
     """La cible du signalement dans la sortie : (identifiant ou None, description)."""
-    target, where = attentes._target(s, blocks, records)
+    target, where = _target(s, blocks, records)
     if target is None:
         return None, where
     return target.get("id") or target.get("numero"), where
@@ -95,8 +134,10 @@ def validate(s, blocks, records):
         return "etiquette manquante ou mal formée (minuscules et tirets : « note-sans-appel »)"
     if not (s.get("constat") or "").strip():
         return "constat manquant"
+    if s.get("controle") and s["nature"] != "source":
+        return "un écart reconnu (champ controle) est de nature « source »"
     if has_target(s) and resolve(s, blocks, records)[0] is None:
-        return f"cible introuvable ({attentes._target(s, blocks, records)[1]})"
+        return f"cible introuvable ({_target(s, blocks, records)[1]})"
     return None
 
 
@@ -155,6 +196,7 @@ def listing(root, entries, nature=None, etiquette=None):
             docs = sorted({d for d, _ in groups[k]})
             print(f"\n  {k[1]} : {len(groups[k])} cas, {len(docs)} document(s)")
             for d, s in groups[k]:
-                where = s.get("bloc") or s.get("trouver") or s.get("trouver_exact") or s.get("enregistrement") or "—"
+                where = s.get("bloc") or s.get("trouver") or s.get("trouver_exact") or s.get("enregistrement") \
+                    or s.get("numero") or s.get("tableau") or "—"
                 print(f"    {d} #{s['id']} [{str(where)[:40]}] {s['constat'][:110]}")
     return 0

@@ -212,7 +212,7 @@ def _reader(meta, blocks, tables, records, page_sizes, has_data=False):
       <dt>Producteur du PDF</dt><dd>{esc(p.get("producteur_pdf"))}</dd>
       <dt>Date interne du PDF</dt><dd>{esc(p.get("date_pdf"))}</dd>
       <dt>Réutilisation</dt><dd>{esc(meta["reutilisation"]["regime"])}, {esc(meta["reutilisation"]["licence"])}</dd>
-      <dt>Extraction</dt><dd>{esc(meta["extraction"]["parseur"])} v{esc(meta["extraction"]["version"])}, {esc(", ".join(meta["extraction"]["outils"]))}, le {esc(meta["extraction"]["date"])}</dd>
+      <dt>Extraction</dt><dd>{esc(meta["extraction"]["parseur"])} v{esc(meta["extraction"]["version"])}, {esc(", ".join(meta["extraction"]["outils"]))}</dd>
     </dl>
     <ul class="checks">{checks}</ul>
     {todo}
