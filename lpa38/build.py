@@ -203,6 +203,8 @@ def build(entry, root):
     checks.append(tot_check)
     titres_check, titres_mesure = controles.intertitres_numerotes(blocks)
     checks.append(titres_check)
+    entetes_check, entetes_mesure = controles.en_tete_tableaux(blocks)
+    checks.append(entetes_check)
     details_parseur = {}
     for check, key, details in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
         checks.append(check)
@@ -218,6 +220,7 @@ def build(entry, root):
         "ordre-lecture": (len(card_warn), len(records)),
         "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts if not e.get("reconnu")}), sum(1 for b in blocks if b["type"] == "tableau")),
         "intertitres-numerotes": titres_mesure,
+        "en-tete-tableaux": entetes_mesure,
         "coherence-chiffrages": (len([e for e in details_parseur.get("chiffrages", []) if not e.get("reconnu")]),
                                  len(records)),
     }

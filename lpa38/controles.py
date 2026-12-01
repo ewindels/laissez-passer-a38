@@ -1,4 +1,5 @@
-"""Contrôles déterministes sur la sortie : totaux des tableaux, continuité d'une collection annuelle, intertitres numérotés.
+"""Contrôles déterministes sur la sortie : totaux des tableaux, continuité d'une collection annuelle, intertitres numérotés,
+en-têtes de tableaux.
 
 Ils ne corrigent rien. Ils disent ce qu'un relecteur aurait à vérifier, sans modèle de langue.
 """
@@ -456,3 +457,52 @@ def intertitres_numerotes(blocks):
                + (" …" if len(defauts) > 12 else "") if defauts else "aucun intertitre lu comme paragraphe"))
     return ({"nom": "intertitres-numerotes", "resultat": "avertissement" if defauts else "ok", "detail": detail},
             (len(defauts), len(nums)))
+
+
+UNITE = re.compile(r"(?i)^\(?en (?:milliers|millions|milliards|euros|M€|k€|%)")
+MOT = re.compile(r"[^\W\d_]{2,}")
+
+
+def _forme(c):
+    """Forme d'une cellule : millésime, nombre, ou texte."""
+    return "annee" if ANNEE.match(c) else "nombre" if value(c) is not None else "texte"
+
+
+def en_tete_donnees(t):
+    """L'en-tête d'un tableau est une rangée de données : chacune de ses cellules, hors de la première
+    colonne et hors unité (« En milliers d'euros »), a la forme de sa colonne (millésime, nombre ou texte,
+    la plus fréquente dans le corps) et le même premier mot qu'une cellule de cette colonne, sur une rangée
+    dont l'intitulé est autre (« NON5 » sur « Saint-Martin », « NON » sur « Wallis et Futuna »)."""
+    head, rows = t.get("colonnes") or [], t["lignes"]
+    if len(t.get("en_tetes") or []) != 1 or len(rows) < 2:
+        return False
+    cells = [(j, c.strip()) for j, c in enumerate(head) if j and (c or "").strip()]
+    if not cells or any(UNITE.match(c) for _, c in cells):
+        return False
+    h0 = (head[0] or "").strip()
+
+    def mot(c):
+        m = MOT.search(c)
+        return m and m.start() == 0 and m.group(0).lower()
+
+    def redite(j, c):
+        col = [(r[j] or "").strip() for r in rows if j < len(r) and (r[j] or "").strip()]
+        formes = [_forme(v) for v in col]
+        if max(set(formes), key=formes.count, default=None) != _forme(c):
+            return False
+        return any(j < len(r) and (r[0] or "").strip() not in ("", h0)
+                   and ((r[j] or "").strip() == c or (mot(c) and mot((r[j] or "").strip()) == mot(c)))
+                   for r in rows)
+    return all(redite(j, c) for j, c in cells)
+
+
+def en_tete_tableaux(blocks):
+    """Contrôle `en-tete-tableaux` : l'en-tête d'un tableau n'est pas une rangée de données
+    (`en_tete_donnees`). Rend (contrôle, (défauts, tableaux))."""
+    tables = [b for b in blocks if b["type"] == "tableau"]
+    defauts = [b["id"] for b in tables if en_tete_donnees(b["tableau"])]
+    detail = (f"{len(tables)} tableaux ; " +
+              (f"{len(defauts)} en-tête(s) lu(s) dans une rangée de données : {defauts[:12]}"
+               + (" …" if len(defauts) > 12 else "") if defauts else "aucun en-tête lu dans une rangée de données"))
+    return ({"nom": "en-tete-tableaux", "resultat": "avertissement" if defauts else "ok", "detail": detail},
+            (len(defauts), len(tables)))
