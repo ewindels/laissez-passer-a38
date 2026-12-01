@@ -10,8 +10,5 @@ dist/
 # Archive locale des PDF sources (non versionnée)
 archive/
 
-# Relectures en cours (lots, images, constats bruts)
-# dist/ est déjà ignoré ; revues/ est versionné
-
 # Worktrees des sessions Claude Code
 .claude/worktrees/

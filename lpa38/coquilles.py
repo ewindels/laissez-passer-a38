@@ -4,24 +4,21 @@ Appelé par `build` (`appliquer`), juste avant les corrections à la main : c'es
 pour les erreurs de la source. Ce que l'outil cherche (des écarts de forme, jamais le fond) :
 - `zero-de-tete` : un code de cinq chiffres (« 40101 ») qui n'existe que précédé d'un zéro
   (« 040101 ») dans les fiches du document ou des éditions voisines ;
-- `virgule` : une virgule collée entre deux mots (« alinéa,156 bis ») ;
-- `numero` : « n°2023 » pour « n° 2023 » ;
-- `point` : un point collé à la phrase suivante (« ».Toute »).
 - `oe` : un « œ » imprimé avec le glyphe d'un autre caractère (« d'ſuvres », « des ¿uvres ») : la
   police grasse de certaines éditions l'encode mal, et le PDF imprime bien ce glyphe. Seulement devant
   « u » et une lettre (œuvre, sœur, cœur, vœu, nœud).
 - `epsilon` : un « ε » imprimé avec le glyphe « đ » (police symbole mal encodée, PLF 2006), seul
   entre deux séparateurs : une cellule de chiffrage, ou la légende « La lettre (ε) ».
 
-Un nombre sans espace de millier (« 6589 ») n'est pas une coquille à corriger : la cellule garde le
+La ponctuation se publie telle qu'imprimée : une espace absente après une virgule, un point ou
+« n° » n'est pas corrigée. Un nombre sans espace de millier (« 6589 ») n'est pas une coquille à corriger : la cellule garde le
 texte imprimé, et sa valeur numérique est dans `valeurs` (tableaux) ou `valeur` (enregistrements).
 
 Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage : c'est la preuve
 qu'elle vient de la source, pas de l'extraction. La correction est notée dans le bloc, de nature
 `coquille-source`, avec le nom de la règle (`regle`) : visible, jamais silencieuse. Rien n'est écrit
-dans `corrections/`. Un faux positif s'écarte par un refus dans `corrections/<doc-id>.jsonl` :
-`{"refuser": "point", "bloc": "p007-b09", "passage": "M.Dupont", "motif": "…"}`. `lpa38 coquilles`
-relève les corrections de tout le corpus, les formes rares d'abord, pour repérer les cas suspects.
+dans `corrections/`. Les règles sont étroites (un glyphe précis, un code connu) : un faux positif se
+règle dans la règle elle-même.
 
 Une cellule est désignée par sa rangée (`lignes[0=Total][2]`) quand une colonne la désigne sans
 ambiguïté, pour que la correction survive à un changement du nombre de rangées.
@@ -33,12 +30,6 @@ import re
 from . import controles, corrections
 
 TEXT_RULES = [
-    ("virgule", re.compile(r"(?<=[a-zà-ÿ]{2}),(?=[0-9]|[A-Za-zÀ-ÿ]{2})"), ", ",
-     "Espace absente après la virgule dans le PDF."),
-    ("numero", re.compile(r"n°(?=\d)"), "n° ",
-     "Espace absente après « n° » dans le PDF."),
-    ("point", re.compile(r"(?<=[a-zà-ÿ»)])\.(?=[A-ZÀ-Ý][a-zà-ÿ])"), ". ",
-     "Espace absente après le point dans le PDF."),
     ("oe", re.compile(r"[ſ¿](?=u[a-zà-ÿ])"), "œ",
      "Le PDF imprime « ſ » ou « ¿ » à la place de « œ » (police mal encodée) ; "
      "les autres éditions impriment « œuvres », « sœurs »."),
@@ -145,8 +136,6 @@ def pdf_excerpt(pages_text, needle, width=60):
     return None
 
 
-
-
 def _needle(p):
     """Le passage à retrouver dans le PDF : pour une cellule longue, le voisinage de la coquille suffit."""
     needle = _passage(p)
@@ -161,43 +150,28 @@ def _needle(p):
     return needle
 
 
-def _refuse(r, p):
-    """Un refus (`{"refuser": "point", "bloc": …, "champ"?: …, "passage"?: …}`) vise-t-il cette proposition ?"""
-    if r["refuser"] not in (p["type"], "*") or r.get("bloc") != p["bloc"]:
-        return False
-    if r.get("champ") and r["champ"] != p["champ"]:
-        return False
-    return not r.get("passage") or r["passage"] in _passage(p)
-
-
 def _key(p):
     return (p["bloc"], p["champ"], p["type"], _passage(p))
 
 
-def appliquer(blocks, records, voisins, page_texts, refus=(), rederiver=None):
+def appliquer(blocks, records, voisins, page_texts, rederiver=None):
     """Applique les coquilles de la source, comme une règle du parseur, à chaque construction.
 
-    Une proposition n'est appliquée que si le texte brut du PDF imprime bien le passage, et qu'aucun
-    refus (`corrections/<doc-id>.jsonl`, clé `refuser`) ne la vise. Elle est notée dans le bloc, comme
+    Une proposition n'est appliquée que si le texte brut du PDF imprime bien le passage. Elle est notée dans le bloc, comme
     une correction à la main, avec le nom de la règle (`regle`) au lieu d'un numéro. Plusieurs coquilles
     dans le même champ se corrigent en plusieurs tours, jusqu'à ce qu'il n'y en ait plus.
 
     `page_texts` : {page: texte brut du PDF}. `rederiver` : la fonction du parseur de collection qui recalcule ce
-    qu'un enregistrement tire d'un champ corrigé (`corrections.apply`). Rend (corrections appliquées,
-    refus sans objet).
+    qu'un enregistrement tire d'un champ corrigé (`corrections.apply`). Rend les corrections appliquées.
     """
     by_id = {b["id"]: b for b in blocks}
-    done, seen, used = [], set(), set()
+    done, seen = [], set()
     for _ in range(6):
         todo = []
         for p in find(blocks, records, voisins):
             if _key(p) in seen:
                 continue
             seen.add(_key(p))
-            hit = next((i for i, r in enumerate(refus) if _refuse(r, p)), None)
-            if hit is not None:
-                used.add(hit)
-                continue
             b = by_id.get(p["bloc"], {})
             pages = [b.get("page")] + [x["page"] for x in b.get("suite", [])]
             if not pdf_excerpt([(pg, page_texts.get(pg, "")) for pg in pages if pg], _needle(p)):
@@ -214,21 +188,6 @@ def appliquer(blocks, records, voisins, page_texts, refus=(), rederiver=None):
                 b = by_id[c["bloc"]]
                 done.append({"bloc": c["bloc"], "page": b.get("page"), "champ": c["champ"], "regle": c["regle"],
                              "avant": c.get("chercher", c.get("avant")), "apres": c.get("remplacer", c.get("apres"))})
-    stale = [r for i, r in enumerate(refus) if i not in used]
-    return done, stale
+    return done
 
 
-def forme(c):
-    """La forme d'une coquille corrigée : la classe des mots autour du signe (`Aa.Aa`, `a,9`…).
-
-    Une forme rare dans tout le corpus est plus suspecte qu'une forme fréquente : c'est par elle que
-    `lpa38 coquilles` trie le relevé.
-    """
-    a, z = c["avant"], c["apres"]
-    k = next((i for i, (x, y) in enumerate(zip(a, z)) if x != y), min(len(a), len(z)))
-    left = re.search(r"(\S*)$", a[:k]).group(1)
-    right = re.match(r"(\S*)", a[k:]).group(1)
-
-    def cls(w):
-        return re.sub(r"[a-zà-ÿ]+", "a", re.sub(r"[A-ZÀ-Ý]+", "A", re.sub(r"\d+", "9", w)))
-    return cls(left[-6:]) + cls(right[:6])

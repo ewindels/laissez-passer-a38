@@ -8,7 +8,7 @@ effort: medium
 
 # Écrire les règles du parseur pour un défaut précis
 
-Le message te donne le travail : soit un contrôle au-dessus de son seuil dans un ou plusieurs documents, soit une étiquette de signalement à régler dans plusieurs documents. **Tu ne fais que ça.** Pas de relecture par des modèles, pas de coquilles, pas de corrections à la main, pas de polissage : sous les seuils, un défaut se signale et attend la revue de collection (`docs/format.md`, section 11).
+Le message te donne le travail : soit un contrôle au-dessus de son seuil dans un ou plusieurs documents, soit une étiquette de signalement à régler dans plusieurs documents. **Tu ne fais que ça.** Pas de relecture de pages, pas de corrections à la main, pas de polissage : sous les seuils, un défaut se signale et attend la revue de collection (`docs/format.md`, section 11).
 
 **Règles du dépôt** (`AGENTS.md`) : `corpus/` est généré, on n'y touche pas à la main. Toute modification du parseur se vérifie sur **tous** les documents. Pas de commit.
 

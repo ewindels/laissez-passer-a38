@@ -206,9 +206,13 @@ def entity_article(art):
     « 31-I-1°-o », « et; 223 » et « et ; 223 », « 278-0 bis - M ». Un tiret sépare « 1° » de la
     lettre qui suit, un point-virgule vaut une virgule (qui sépare deux articles et reste), et
     espaces et tirets deviennent un seul tiret. La mention « "Non codifié" » entre guillemets, laissée
-    par le gabarit devant un vrai numéro d'article (PLF 2020, code des douanes), ne compte pas.
+    par le gabarit devant un vrai numéro d'article (PLF 2020, code des douanes), ne compte pas. Une
+    espace absente après une virgule ou « n° » (« alinéa,156 », « n°2009 »), que le texte garde telle
+    qu'imprimée, compte comme présente.
     """
     a = re.sub(r'^["“«]\s*Non[\s-]+codifié\s*["”»]\s*(?=\S)', "", art.strip())
+    a = re.sub(r"(?<=[a-zà-ÿ]{2}),(?=[0-9]|[A-Za-zÀ-ÿ]{2})", ", ", a)
+    a = re.sub(r"n°(?=\d)", "n° ", a)
     a = _SUBDIVISION_ENTRE_PARENTHESES.sub(_subdivision, a)
     a = re.sub(r"\s*[;,]", ",", a)
     a = re.sub(r"°(?=[A-Za-z])", "°-", a)

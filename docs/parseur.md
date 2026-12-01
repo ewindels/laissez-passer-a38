@@ -103,14 +103,13 @@
 | `totaux-tableaux` : sous-totaux implicites d'une nomenclature (rangée égale à la somme des suivantes), repliés avant de sommer | `_collapse` dans `controles.py` |
 | `totaux-tableaux` : total de section imprimé sur plusieurs pages (« Total Divers »), lu comme la somme des intitulés en capitales des tableaux précédents jusqu'au dernier total | `_section_rows`, `_is_heading` dans `controles.py` |
 | Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; fiches voisines lues par `fiches_voisines` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py`, `__main__.py` ; champs comparés : `CHAMPS_STABLES` du parseur de collection (`collection/vm_t2/coherence.py`) |
-| Coquilles de forme (zéro de tête, virgule, n°, point, œ et ε mal encodés), corrigées d'office au build si le PDF imprime le passage ; refus (`refuser`) ; relevé par forme (`lpa38 coquilles`) | `coquilles.py` (`appliquer`, `forme`), `build.py`, `outils.py` (`coquilles`) |
+| Coquilles de forme (zéro de tête, œ et ε mal encodés), corrigées d'office au build si le PDF imprime le passage | `coquilles.py` (`appliquer`), `build.py` |
 | Corrections (surcouche), chemins `lignes[1=040101][2]`, commande `corriger` | `corrections.py`, `__main__.py` (`cmd_corriger`) |
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
 | Correction d'un champ de fiche reportée sur l'enregistrement (`sources.champs`, `champs_suite`), puis `entite` recalculée | `corrections.py` (`_report_champs`), parseur de collection : `rederiver` (`collection/vm_t2/__init__.py`) |
 | Commandes `page`, `diff-corpus`, `regles` ; entrée du catalogue pour `ingerer` | `outils.py` |
 | Commande `ingerer` | `__main__.py` (`cmd_ingerer`) |
 | Statut (`conforme`, `admis`, `brut`) : seuils des contrôles | `admission.py` |
-| Relecture : lots, constats, verdicts | `revue.py` |
 | Signalements (`signaler`, `signalements`), leur contrôle, écarts reconnus (`reconnus`) | `signalements.py` |
 
 ## Séries

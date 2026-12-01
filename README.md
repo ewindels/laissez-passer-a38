@@ -49,7 +49,7 @@ Les documents à construire sont décrits dans `catalogue.json`. Les PDF sources
   ```
 - **Après un changement du parseur** : tout reconstruire, puis relire `lpa38 diff-corpus`. Contre les régressions, la sortie commitée fait foi.
 - **Faire entrer un document ou une collection** : `.venv/bin/python -m lpa38 ingerer plf-{2006..2019}-vm-t2`, sans modèle (chaque édition prend pour modèle l'édition construite la plus proche). Le document finit `conforme`, `admis` (ses avertissements restent sous des seuils) ou `brut` (il faut écrire une règle du parseur). Procédure complète : skill `.claude/skills/nouveau-document/`.
-- **Revue de collection** : le skill `.claude/skills/revue-collection/` règle ensemble les défauts signalés dans plusieurs documents, et fait relire un échantillon de pages par des agents légers. Les constats vont dans `revues/<doc-id>.jsonl`.
+- **Revue de collection** : le skill `.claude/skills/revue-collection/` règle ensemble les défauts signalés dans plusieurs documents, et relit un échantillon de pages pris dans plusieurs éditions (`lpa38 page <doc-id> <n> --pdf`).
 
 Règle de partage, détaillée dans `docs/format.md` (section 12) : un défaut qui reviendra dans d'autres documents devient une règle du parseur, en revue de collection ; un accident propre à un document devient une correction ou un signalement.
 

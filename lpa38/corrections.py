@@ -16,9 +16,9 @@ Deux formes :
 
 Trois natures (`nature`) :
 - `extraction` (par défaut) : l'outil s'est trompé ;
-- `coquille-source` : le PDF imprime une coquille de forme (virgule, zéro de tête d'un numéro de la
-  collection, espace absente…), on la corrige pour la lecture. Jamais une espace de millier (la valeur est
-  dans `valeurs`), ni une notation constante de la source ;
+- `coquille-source` : le PDF imprime une coquille de forme (glyphe mal encodé, zéro de tête d'un numéro
+  de la collection), on la corrige pour la lecture. Jamais la ponctuation (publiée telle qu'imprimée), ni
+  une espace de millier (la valeur est dans `valeurs`), ni une notation constante de la source ;
 - `orthographe-source` : le PDF imprime une faute de frappe sûre (mot inexistant ou répété, une seule
   correction possible, sens inchangé). Un intitulé officiel, un nom propre ou une citation juridique
   seulement quand la forme correcte est prouvée ailleurs. Jamais le style, un sigle ni un code.
@@ -27,10 +27,6 @@ Dans les deux derniers cas, l'original reste noté dans le bloc et affiché.
 Une correction du titre d'une fiche vaut aussi pour son `intitule`, une correction d'un de ses champs
 (`champs[2].valeur`) pour les textes de l'enregistrement qui en sont tirés (`_report_champs`) ; le
 parseur de collection recalcule ensuite ce qui en dérive (`rederiver`).
-
-Le même fichier garde les refus des coquilles corrigées d'office au build (`coquilles.py`) : une ligne
-`{"refuser": "point", "bloc": "p007-b09", "passage": "M.Dupont", "motif": "…"}` empêche la règle
-d'agir sur ce passage. Un refus qui ne vise plus rien est signalé, comme une correction obsolète.
 """
 
 NATURES = ("extraction", "coquille-source", "orthographe-source")
@@ -120,11 +116,6 @@ def load(doc_id, root):
                 c.setdefault("id", n)
                 out.append(c)
     return out
-
-
-def split(lines):
-    """Les lignes d'un fichier de corrections : (corrections, refus des coquilles automatiques)."""
-    return [c for c in lines if "refuser" not in c], [c for c in lines if "refuser" in c]
 
 
 def find_target(c, blocks_by_id, records_by_num):

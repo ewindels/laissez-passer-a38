@@ -109,12 +109,11 @@ def _ecart(a, z, width=30):
     return a.replace("--", "‑‑"), z.replace("--", "‑‑")
 
 
-def render_markdown(meta, blocks, records=(), ids=False):
+def render_markdown(meta, blocks, records=()):
     """La vue Markdown d'un document.
 
     Un tableau porte son identifiant dans sa légende : il mène à sa ligne de `tableaux.jsonl`. Les
-    chiffrages des fiches n'en ont pas, leurs valeurs sont dans les enregistrements. Avec `ids`, chaque
-    bloc finit en plus par `{#id}` : c'est la forme que lisent les relecteurs (`revue.py`). Un bloc corrigé
+    chiffrages des fiches n'en ont pas, leurs valeurs sont dans les enregistrements. Un bloc corrigé
     est suivi d'un commentaire par correction : ce que le PDF imprime, ce qu'on lit.
     """
     chiffrages = {r["sources"]["chiffrages"].split("#", 1)[1] for r in records if r["sources"].get("chiffrages")}
@@ -154,12 +153,6 @@ def render_markdown(meta, blocks, records=(), ids=False):
             lines = [f"- **{c['libelle']}** : {c['valeur']}" for c in b["champs"]]
         else:
             lines = [_md_text(b)]
-        if ids:
-            # après une liste ou un tableau, l'identifiant a sa propre ligne
-            if t in ("sommaire", "tableau", "champs"):
-                lines.append(f"{{#{bid}}}")
-            else:
-                lines[-1] += f" {{#{bid}}}"
         for c in b.get("corrections", []):
             # chaque écart avec le PDF reste lisible : la page est donnée par le commentaire « page » au-dessus
             a, z = _ecart(str(c.get("avant")), str(c.get("apres")))

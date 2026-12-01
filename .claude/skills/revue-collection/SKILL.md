@@ -7,7 +7,7 @@ description: Revue de collection du corpus Laissez-passer A38 : reprendre ensemb
 
 À l'entrée d'un document, on ne règle que ce qui dépasse les seuils (skill `nouveau-document`). Le reste est signalé. Ici, on le règle **une fois pour toutes les éditions** : une règle qui agit dans dix documents coûte autant qu'une règle qui n'agit que dans un, et elle vaut dix fois plus.
 
-**Pas de commit** : l'humain relit et commite. Tu orchestres : les règles se font dans des agents `metteur-au-point`, un par défaut, au contexte neuf ; le tri de la relecture dans un agent `finisseur`. Ne lis ni le code, ni `docs/parseur.md`. Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python -m lpa38 …`.
+**Pas de commit** : l'humain relit et commite. Tu orchestres : les règles se font dans des agents `metteur-au-point`, un par défaut, au contexte neuf ; la relecture, tu la fais toi-même. Ne lis ni le code, ni `docs/parseur.md`. Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python -m lpa38 …`.
 
 ## 1. L'inventaire
 
@@ -36,14 +36,13 @@ Après chaque agent, lis son résumé. S'il n'a pas pu régler le défaut, passe
 
 ## 3. Relire un échantillon, par collection
 
-La relecture par des modèles trouve ce qu'aucun contrôle ne voit. Elle se fait ici, une fois par collection, pas à l'entrée de chaque document. L'échantillon : **une vingtaine de pages en tout**, prises dans trois à cinq éditions, en privilégiant les éditions entrées depuis la dernière revue et les pages touchées par les nouvelles règles (texte courant, tableaux, une suite de tableau, fiches, annexes).
+La relecture trouve ce qu'aucun contrôle ne voit. Elle se fait ici, une fois par collection, pas à l'entrée de chaque document. Tu la fais toi-même, sans agent. L'échantillon : **une vingtaine de pages en tout**, prises dans trois à cinq éditions, en privilégiant les éditions entrées depuis la dernière revue et les pages touchées par les nouvelles règles (texte courant, tableaux, une suite de tableau, fiches, annexes).
 
-1. Pour chaque édition retenue : `lpa38 revue-preparer <doc-id> --pages … --nouvelle` (ou `--ajouter`).
-2. Lance **tous** les lots de toutes les éditions **dans un seul message** : un appel Agent par lot, `subagent_type: "relecteur-lot"`, au premier plan. Le message, en chemins absolus : « Lot : `/…/dist/revue/<doc-id>/lots/lot-NNN.md`. Constats : `/…/dist/revue/<doc-id>/constats/lot-NNN.json`. » Attends qu'ils aient tous rendu ; relance une fois un lot en échec.
-3. Lance **un** agent `finisseur`, au premier plan : « Revue de collection. Constats à trancher : `<doc-id>`, `<doc-id>`… ». Il tranche chaque constat sur le texte brut du PDF, écrit les corrections et les signalements, et rend la liste des défauts qui demandent une règle.
+1. Pour chaque page : `lpa38 page <doc-id> <n> --pdf`. La sortie (blocs, avec leur identifiant) et le texte brut du PDF sont côte à côte. `lpa38 voir <doc-id> <bloc>` donne un bloc en entier.
+2. Cherche ce qu'un contrôle voit mal : un mot qui n'existe pas, une phrase coupée ou sans sens, une cellule déplacée, un titre lu comme un paragraphe. La ponctuation imprimée reste telle quelle.
+3. Ce que tu trouves s'écrit tout de suite : une correction (`lpa38 corriger`, nature `extraction` ou `orthographe-source`), ou un signalement (`lpa38 signaler`).
 4. Un défaut qui demande une règle **et revient** (plusieurs pages, plusieurs éditions) : un agent `metteur-au-point` neuf, comme à l'étape 2. Sinon, il reste signalé.
-5. **Les coquilles corrigées d'office** : lis le haut de `lpa38 coquilles <doc-id>… --max 15` (les formes rares, donc suspectes). Un faux positif s'écarte par un refus (`docs/format.md`, section 12) ; un faux positif qui revient se règle dans `lpa38/coquilles.py`. Une erreur que tu croises et qui revient dans plusieurs éditions devient une règle de `coquilles.py` (un agent `metteur-au-point`) ; un cas précis, une correction à la main.
-6. **Un genre de constat qui revient d'une revue à l'autre** devrait devenir un contrôle déterministe : il vérifierait alors chaque document sans modèle. Propose-le à l'humain dans ton rapport.
+5. **Un genre de défaut qui revient d'une revue à l'autre** devrait devenir un contrôle déterministe : il vérifierait alors chaque document sans modèle. Propose-le à l'humain dans ton rapport.
 
 ## 4. Vérifier les statuts
 
@@ -65,7 +64,7 @@ Une réponse à une `question` qui demande du code (un nouveau champ du format, 
 En quelques lignes :
 - les règles ajoutées, avec le nombre de cas dans le corpus (`lpa38 regles`) et les documents touchés ;
 - les signalements réglés et retirés, ceux qui restent, par nature ;
-- la relecture : pages relues, constats, confirmés, faux positifs ;
+- la relecture : pages relues, corrections et signalements écrits ;
 - les questions posées à l'humain, et ce qui a été fait de ses réponses ;
 - le statut de chaque document ;
 - les contrôles déterministes à créer ;

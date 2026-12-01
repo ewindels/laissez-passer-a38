@@ -188,20 +188,17 @@ def build(entry, root, voisins=None, fiches_voisines=None):
 
     # Coquilles de la source, corrigées d'office (une règle, comptée à part), puis corrections à la main
     # (surcouche) : toutes après le travail du parseur.
-    corr, refus = corrections.split(corrections.load(entry["id"], root))
+    corr = corrections.load(entry["id"], root)
     rederiver = getattr(parser, "rederiver", None)
-    coq, refus_vides = coquilles.appliquer(blocks, records, voisins or {}, page_texts, refus, rederiver)
+    coq = coquilles.appliquer(blocks, records, voisins or {}, page_texts, rederiver)
     corr_res = corrections.apply(corr, blocks, records, rederiver)
     for b in blocks:
         if b["type"] == "tableau":
             b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
     stale = [r for r in corr_res if r["etat"] != "appliquee"]
-    stale += [{"id": r["id"], "cible": r.get("bloc"), "champ": r.get("champ", ""), "etat": "refus-sans-objet"}
-              for r in refus_vides]
     checks.append({"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
-                   "detail": f"{len(corr_res) - len([r for r in stale if r['etat'] != 'refus-sans-objet'])} "
+                   "detail": f"{len(corr_res) - len(stale)} "
                              f"appliquée(s) sur {len(corr_res)} ; coquilles de la source : {len(coq)} corrigée(s)"
-                             + (f", {len(refus) - len(refus_vides)} refusée(s)" if refus else "")
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
     tot_check, tot_ecarts = controles.totaux_tableaux(blocks, reconnus)
     checks.append(tot_check)

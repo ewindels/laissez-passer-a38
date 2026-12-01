@@ -50,9 +50,7 @@ series/
                         serie.json, mesures.jsonl, points.jsonl
 schemas/                schémas JSON de chaque fichier ci-dessus
 corrections/
-  <doc-id>.jsonl        corrections à la main et refus des coquilles corrigées d'office (section 12)
-revues/
-  <doc-id>.jsonl        constats de la relecture par un modèle, et leurs verdicts (section 12)
+  <doc-id>.jsonl        corrections à la main (section 12)
 signalements/
   <doc-id>.jsonl        ce qu'on a vu et qu'aucun autre fichier ne garde : défaut non réglé, incohérence
                         ou écart reconnu de la source, question pour l'humain (section 12)
@@ -587,7 +585,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | --- | --- |
 | `couverture-texte` | Page par page, avant tout recollement : les caractères des blocs couvrent ceux du PDF (seuil de 99 %). |
 | `couverture-finale` | Sur tout le document, après les recollements de paragraphes et de tableaux : aucun caractère du PDF n'a disparu, aucun n'a été ajouté. C'est lui qui attrape ce qu'un recollement perdrait. |
-| `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable), et chaque refus d'une coquille corrigée d'office vise encore une coquille. Le détail compte les coquilles corrigées d'office. |
+| `corrections` | Toutes les corrections à la main s'appliquent (aucune obsolète ni introuvable). Le détail compte les coquilles corrigées d'office. |
 | `pagination` | Chaque page du PDF a au moins un bloc, ou est blanche dans le PDF. Une page dont le contenu n'est pas extractible (un tableau en image, sans couche texte) se reconnaît par un écart reconnu (section 12) ; le détail cite ces pages, dont le contenu manque à la sortie. |
 | `ordre-lecture` | Aucun libellé n'est séparé de sa valeur (contrôle propre à chaque parseur de fiches). |
 | `totaux-tableaux` | Quand un total est imprimé, la somme des lignes retombe dessus, à l'arrondi près (une demi-unité par terme). Les lignes « dont » et les lignes en pourcentage (« en % ») ne comptent pas ; la somme part du dernier groupe ou du dernier total. Trois autres lectures sont admises : le total précédent plus les lignes qui suivent (tableau d'évolution : « Total », mesures, « Total ») ; la somme sans les lignes d'un sous-total implicite (une rangée égale à la somme des rangées qui la suivent : nomenclature « 200 / 11 / 01 », rubrique en gras puis ses lignes) ; le double ou le triple du total (nomenclature à deux ou trois niveaux complets). Une colonne avec « nc » ou « nd » n'est pas vérifiable. Un total faux dans la source, vérifié sur le PDF, se reconnaît par un écart reconnu (section 12). Les écarts sont dans `controles.json` (`totaux`). |
@@ -649,19 +647,20 @@ Les corrections vivent hors du dossier généré, dans `corrections/<doc-id>.jso
 - Une correction du `texte` d'un titre de fiche (la source `titre` d'un enregistrement) vaut aussi pour l'`intitule` de la fiche, qui en est tiré : le même passage y est remplacé, s'il y apparaît une seule fois. L'enregistrement note la correction, avec `report_de` (le bloc corrigé). On ne corrige donc pas l'`intitule` à part.
 - **Remplacement ciblé** : pour une coquille au milieu d'un long texte, on ne remplace qu'un passage, avec `chercher` et `remplacer` au lieu de `avant` et `apres`. Le garde-fou devient : le passage doit apparaître **exactement une fois**. Les marques (gras, italique…) sont recalées sur le nouveau texte. Remplacer un `texte` en entier, en revanche, retire ses marques.
   ```json
-  {"id": 16, "bloc": "p007-b09", "champ": "texte", "chercher": "».Toute", "remplacer": "». Toute", "nature": "coquille-source", "motif": "Espace absente après le point dans le PDF."}
+  {"id": 16, "bloc": "p007-b09", "champ": "texte", "chercher": "dépenes", "remplacer": "dépenses", "nature": "orthographe-source", "motif": "Lettre absente dans le PDF."}
   ```
 - **`nature`** :
   - `extraction` quand l'outil s'est trompé ;
-  - `coquille-source` quand le PDF imprime une coquille de forme (virgule ou espace absente, virgule décimale perdue, numéro de la collection sans son zéro de tête, en-tête ambigu) et qu'on la corrige pour la lecture ;
+  - `coquille-source` quand le PDF imprime une coquille de forme (virgule décimale perdue, numéro de la collection sans son zéro de tête, en-tête ambigu) et qu'on la corrige pour la lecture ;
   - `orthographe-source` quand le PDF imprime une faute de frappe évidente, et qu'on la corrige pour la lecture (voir plus bas).
 
 **Ce qu'une `coquille-source` ne touche pas :**
+- **la ponctuation** : une espace absente après une virgule, un point ou « n° » reste telle qu'imprimée ;
 - **un nombre sans espace de millier** : la cellule garde « 6589 », et sa valeur est dans `valeurs` (section 7). Ce n'est pas une erreur, c'est une notation ;
 - **une notation constante de la source** : une forme imprimée de la même façon à deux endroits (le tableau et la fiche), ou dans toutes les éditions (« 31-I-1°o »), est la notation du document. Elle reste ; pour rapprocher deux formes, c'est `entite` qui est normalisé (section 8) ;
 - **un signe dont la place n'est pas sûre** : une parenthèse orpheline dont on ne sait pas où elle s'ouvre reste telle quelle, et se signale. Quand la place est sûre (le passage voisin ou l'autre édition la montre), on la corrige.
 
-Une citation juridique se corrige comme le reste, quand l'erreur est sûre : une espace absente (« alinéa,156 » → « alinéa, 156 »), mais aussi un numéro d'article écorché que le même document ou une autre édition imprime correctement. Une variante qui n'a pas de forme correcte prouvée reste telle quelle.
+Une citation juridique se corrige comme le reste, quand l'erreur est sûre : un numéro d'article écorché que le même document ou une autre édition imprime correctement. Une variante qui n'a pas de forme correcte prouvée reste telle quelle.
 
 **La mise en forme du PDF n'est pas une erreur d'extraction.** Un passage que le PDF imprime en exposant, en gras ou en italique, même sans raison apparente, garde sa marque. Une correction de nature `extraction` ne vaut que si la sortie s'écarte de ce que le PDF imprime.
 
@@ -669,7 +668,7 @@ Pour enregistrer une correction, sans recopier la valeur actuelle à la main :
 
 ```bash
 python -m lpa38 corriger plf-2026-vm-t2 p017-t1 'colonnes[2]' 'Dépenses fiscales' --motif "…"
-python -m lpa38 corriger plf-2026-vm-t2 p007-b09 texte --chercher "».Toute" --remplacer "». Toute" --nature coquille-source --motif "…"
+python -m lpa38 corriger plf-2026-vm-t2 p007-b09 texte --chercher "dépenes" --remplacer "dépenses" --nature orthographe-source --motif "…"
 python -m lpa38 corriger plf-2026-vm-t2 --lot corrections-a-ajouter.jsonl   # plusieurs d'un coup, tout ou rien
 python -m lpa38 corriger plf-2026-vm-t2 --retirer 6,7
 ```
@@ -680,26 +679,13 @@ Une ligne de `--lot` a les mêmes clés : `{"cible": "p026-t1", "champ": "lignes
 
 ### Les coquilles corrigées d'office
 
-Les coquilles de forme courantes (numéro de la collection sans zéro de tête, virgule ou « n° » collés, point collé à la phrase suivante, « œ » ou « ε » imprimés avec un autre glyphe) sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main. Rien n'est écrit dans `corrections/` : une règle améliorée vaut aussitôt pour tout le corpus. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/virgule"`) au lieu d'un numéro. Elles portent sur le texte, les cellules des tableaux et les champs des fiches.
+Deux coquilles de forme sont corrigées **à chaque construction**, comme une règle du parseur (`lpa38/coquilles.py`), juste avant les corrections à la main : un numéro de la collection imprimé sans son zéro de tête (`zero-de-tete`), et un « œ » ou un « ε » imprimés avec le glyphe d'une police mal encodée (`oe`, `epsilon`). Rien n'est écrit dans `corrections/`. Une coquille n'est corrigée que si le texte brut du PDF imprime bien le passage (sinon, c'est l'extraction). Le bloc la note comme une autre correction, de nature `coquille-source`, avec le nom de la règle (`"regle": "coquilles/oe"`) au lieu d'un numéro. Elles portent sur le texte, les cellules des tableaux et les champs des fiches. Ces règles sont étroites : un faux positif se règle dans la règle elle-même.
+
+**La ponctuation se publie telle qu'imprimée.** Une espace absente après une virgule, un point ou « n° » (« alinéa,156 », « n°2023 ») ne se corrige pas : ni d'office, ni à la main.
 
 **Une correction d'un champ de fiche** (à la main ou d'office) vaut aussi pour l'enregistrement qui en est tiré : le passage changé est remplacé dans chaque texte de la fiche qui le contient (`beneficiaires.brut`, `references[0].article`…), et la fiche note la correction, avec `report_de`. Ce qui dérive du texte se recalcule (`rederiver` du parseur de collection) : l'`entite` d'une référence suit son article corrigé, elle ne se corrige pas.
 
 Un changement des règles qui touche les fiches change aussi les comparaisons entre éditions (`rapprochement-editions` lit les éditions voisines dans `corpus/`) : reconstruis **deux fois** avant de lire les statuts.
-
-On ne relit pas ces corrections une à une. `lpa38 coquilles` les relève sur tout le corpus, par règle et par forme (la classe des mots autour du signe : `a,Aa`, `A.A`), **les formes rares d'abord** : une forme vue une fois est plus suspecte qu'une forme vue quarante fois. En revue de collection, on lit le haut de la liste. Un faux positif s'écarte par un **refus**, dans `corrections/<doc-id>.jsonl` :
-
-```json
-{"id": 4, "refuser": "point", "bloc": "p012-b03", "passage": "M.Dupont", "motif": "Initiale d'un nom, pas une fin de phrase."}
-```
-
-`refuser` nomme la règle (`zero-de-tete`, `virgule`, `numero`, `point`, `oe`, ou `*`), `champ` et `passage` restreignent la cible. La commande vérifie que le refus vise une coquille corrigée aujourd'hui :
-
-```bash
-python -m lpa38 coquilles [<doc-id>…] [--max 30]
-python -m lpa38 corriger <doc-id> p012-b03 --refuser point --passage "M.Dupont" --motif "…"
-```
-
- Un refus qui ne vise plus rien est signalé par le contrôle `corrections` (`refus-sans-objet`). Un faux positif qui revient se règle dans la règle, pas par dix refus.
 
 ### Les fautes de frappe de la source
 
@@ -796,9 +782,9 @@ Après toute modification du parseur, on reconstruit tout, puis on lit `lpa38 di
 python -m lpa38 diff-corpus [<doc-id>…] [--max n]
 ```
 
-### La relecture par un modèle
+### La relecture
 
-La revue de collection (skill `revue-collection`) fait relire le Markdown d'un échantillon de pages, avec en plus l'identifiant `{#id}` à la fin de chaque bloc (dans les lots seulement, pas dans `texte.md`), par des agents légers (`relecteur-lot`), qui signalent ce qui *a l'air* d'un défaut. Chaque constat est ensuite tranché sur le texte brut du PDF (`lpa38 revue-constats`, puis `lpa38 revue-verdict`). Les constats et leurs verdicts vont dans `revues/<doc-id>.jsonl`. Ce qu'un outil vérifie sans modèle (couverture, totaux, chiffrages, codes de la collection, coquilles de forme) n'est pas demandé aux relecteurs. On leur demande ce qu'un outil voit mal : une incohérence interne, une phrase qui n'a pas de sens, un mot qui n'existe pas. Chaque constat porte un `indice` : ce qui, dans le texte, fait penser à un défaut. Les pages viennent de plusieurs éditions : on relit une collection, pas chaque document à son entrée. La relecture ne modifie pas le corpus : l'agent `finisseur` transforme ensuite les constats confirmés en corrections et en signalements. Un genre de constat qui revient devient, si possible, un contrôle déterministe : il vérifie alors chaque document sans modèle.
+La revue de collection (skill `revue-collection`) relit une vingtaine de pages prises dans plusieurs éditions, avec `lpa38 page <doc-id> <n> --pdf` : la sortie et le texte brut du PDF côte à côte. On y cherche ce qu'un contrôle voit mal : une phrase qui n'a pas de sens, un mot qui n'existe pas, une cellule déplacée. Ce qu'on trouve s'écrit aussitôt : une correction (`lpa38 corriger`), un signalement (`lpa38 signaler`), ou une règle du parseur si le défaut revient. Un genre de défaut qui revient d'une revue à l'autre devient, si possible, un contrôle déterministe.
 
 ## 13. Sources HTML
 
