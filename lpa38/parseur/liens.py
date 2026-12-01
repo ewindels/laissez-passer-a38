@@ -21,6 +21,11 @@ def resolve_links(blocks, offset):
         by_page[b["page"]].append(b)
         for s in b.get("suite", []):
             by_page[s["page"]].append(b)
+    # Un titre par texte, s'il est unique dans le document.
+    titles = collections.defaultdict(list)
+    for b in blocks:
+        if b["type"] == "titre":
+            titles[norm(b["texte"])].append(b)
     for b in blocks:
         if b["type"] == "sommaire":
             for e in b["entrees"]:
@@ -29,6 +34,10 @@ def resolve_links(blocks, offset):
                 cands = [x for x in by_page.get(target, []) if x["type"] == "titre"]
                 hit = next((x for x in cands if norm(x["texte"]) == key), None) or \
                     next((x for x in cands if key and (norm(x["texte"]).startswith(key) or key.startswith(norm(x["texte"])))), None)
+                if not hit and key and len(titles.get(key, [])) == 1:
+                    # Sommaire qui renvoie à une autre pagination : le titre, unique, est ailleurs.
+                    hit = titles[key][0]
+                    compte("sommaire-cible-ailleurs")
                 e["page_pdf"] = target
                 e["cible"] = hit["id"] if hit else f"page-{target}"
     def notes_at(p, num):

@@ -11,16 +11,31 @@ from .tableaux import attach_units
 from .zones import furniture, zone
 
 
-def generic_page(page, lines, styles):
-    """Blocs d'une page sans parseur dédié, dans l'ordre de lecture."""
+def framed_heading(table, body_lines, styles):
+    """Un titre encadré (« Article 2 : Indexation du barème… ») : un cadre d'une seule cellule, sans
+    en-tête, dont chaque ligne a le style d'un titre. Ses lignes redeviennent du texte courant."""
+    b, rect = table
+    t = b["tableau"]
+    if t["en_tetes"] or len(t["lignes"]) != 1 or len(t["lignes"][0]) != 1:
+        return False
+    inside = [l for l in body_lines if centre_in(l, [rect])]
+    if not inside or not all(styles.is_heading_line(l) for l in inside):
+        return False
+    compte("titre-encadre")
+    return True
+
+
+def generic_page(page, lines, styles, suite_sommaire=None):
+    """Blocs d'une page sans parseur dédié, dans l'ordre de lecture. `suite_sommaire` : le dernier
+    numéro de page du sommaire de la page précédente, s'il y en a un (`is_toc_page`)."""
     h, w = page.rect.height, page.rect.width
     head = [l for l in lines if zone(l, h) == "entete"]
     foot = [l for l in lines if zone(l, h) == "pied"]
     body_lines = [l for l in lines if zone(l, h) == "corps"]
-    if is_toc_page(body_lines, w, page.parent.page_count):
+    if is_toc_page(body_lines, w, page.parent.page_count, suite_sommaire):
         compte("sommaire")
         return furniture(head, "entete-page") + toc_items(body_lines, w, styles) + furniture(foot, "pied-page")
-    tables = read_tables(page, body_lines)
+    tables = [t for t in read_tables(page, body_lines) if not framed_heading(t, body_lines, styles)]
     rects = [r for _, r in tables]
     # Ligne de la marge d'en-tête ou de pied lue aussi dans un tableau (en-tête de colonnes
     # réimprimé haut sur la page, dernière rangée basse sur la page) : elle reste au tableau,

@@ -12,6 +12,9 @@ MAX_HEADING_CHARS = 300
 
 
 MAX_HEADING_LINES = 3
+# Un titre plus long, si toutes ses lignes sont au-dessus de la taille du corps et la première en gras (`block_items`).
+MAX_LONG_HEADING_LINES = 6
+MAX_LONG_HEADING_CHARS = 450
 
 
 def rows(lines):

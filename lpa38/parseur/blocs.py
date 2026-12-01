@@ -4,7 +4,7 @@ import re
 
 from .regles import compte
 from .texte import TERMINAL, join_rich, union
-from .titres import MAX_HEADING_CHARS, MAX_HEADING_LINES
+from .titres import MAX_HEADING_CHARS, MAX_HEADING_LINES, MAX_LONG_HEADING_CHARS, MAX_LONG_HEADING_LINES
 
 
 BULLETS = {"•", "▪", "◦", "", "", "■", "□", "➢", "►"}
@@ -56,12 +56,25 @@ def amount_row(lines):
                                                        for m in lines) for l in lines)
 
 
+# Fin de phrase suivie d'une autre phrase : « … en 2025. Ce coût … ».
+SENTENCE_END = re.compile(r"[a-zà-ÿ0-9)»][.!?]\s*[A-ZÀ-Ý]")
+
+
 def block_items(lines, styles, page_height):
     """Transforme les lignes d'un bloc PyMuPDF en titres, paragraphes, puces ou notes."""
-    if (len(lines) <= MAX_HEADING_LINES and all(styles.is_heading_line(l) for l in lines)
+    # Un titre long (« Article 14 : » puis un intitulé sur trois lignes) : au-delà de
+    # MAX_HEADING_LINES, toutes ses lignes au-dessus du corps et la première en gras ; pas une
+    # légende de graphique, au corps plus grand mais sans gras (règle `titre-long`).
+    # Ni une phrase terminée à l'intérieur : un paragraphe en gras collé à l'intertitre suivant.
+    long_ok = (len(lines) <= MAX_LONG_HEADING_LINES and lines[0]["bold"]
+               and all(l["size"] >= styles.body + 0.7 for l in lines)
+               and not SENTENCE_END.search(" ".join(l["text"] for l in lines)))
+    if ((len(lines) <= MAX_HEADING_LINES or long_ok) and all(styles.is_heading_line(l) for l in lines)
             and not amount_row(lines)):
         b = text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
-        if len(b["texte"]) <= MAX_HEADING_CHARS:
+        if len(b["texte"]) <= MAX_HEADING_CHARS or long_ok and len(b["texte"]) <= MAX_LONG_HEADING_CHARS:
+            if len(lines) > MAX_HEADING_LINES or len(b["texte"]) > MAX_HEADING_CHARS:
+                compte("titre-long")
             return [b]
     minor = styles.minor_level(lines)
     if minor:

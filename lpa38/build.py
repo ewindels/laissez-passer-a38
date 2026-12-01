@@ -16,7 +16,9 @@ from .parseur import liens, page as generic, profil, recollement, regles, source
 
 def _chars(text):
     # Les points de conduite (« Introduction.....6 ») sont de la mise en page, pas du texte.
-    text = re.sub(r"\.{4,}", " ", text)
+    # Trois points seulement devant un numéro en fin de ligne (« … 2010 ...261 ») : ailleurs, ce sont
+    # des points de suspension, qui comptent.
+    text = re.sub(r"\.{4,}|\.{3}(?=\s*\d{1,4}\s*$)", " ", text, flags=re.M)
     return collections.Counter(c for c in text if not c.isspace())
 
 
@@ -84,6 +86,7 @@ def build(entry, root):
     blocks, records, warnings = [], [], []
     stack = [None] * 6
     prev_items = []
+    suite_sommaire = None  # dernier numéro du sommaire de la page précédente
     coverage = []
     page_texts = {}  # texte brut du PDF, par page : la preuve des coquilles de la source
     for i, page in enumerate(doc):
@@ -91,12 +94,14 @@ def build(entry, root):
         if i in card_pages:
             items, recs = parser.parse_page(page, all_lines[i], styles, stack, warnings)
         else:
-            items, recs = generic.generic_page(page, all_lines[i], styles), []
+            items, recs = generic.generic_page(page, all_lines[i], styles, suite_sommaire), []
             for it in items:
                 if it["type"] == "titre":
                     titres.push_heading(stack, it["niveau"], it["texte"])
         for it in items:
             it["page"] = pno
+        toc = [e["page"] for it in items if it["type"] == "sommaire" for e in it["entrees"]]
+        suite_sommaire = toc[-1] if toc else None
         page_texts[pno] = page.get_text()
         orig = _chars(page_texts[pno])
         got = _chars(" ".join(block_text(b) for b in items))
