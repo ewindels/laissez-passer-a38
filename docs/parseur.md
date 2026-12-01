@@ -49,6 +49,7 @@
 | Un titre long coupé en deux titres (fin renvoyée à la ligne avec un retrait) | `merge_within_page`, `continues_heading` | `parseur/blocs.py` |
 | Un paragraphe coupé par un changement de page | `merge_across_pages`, `continues` | `parseur/blocs.py`, `parseur/recollement.py` |
 | Sommaire non reconnu, ou entrées sans cible | `is_toc_page`, `toc_items`, `resolve_links` | `parseur/liens.py`, `parseur/sommaire.py` |
+| Tableau dont la dernière colonne imprime des « 0 » lu comme sommaire (entrées « … — p. 0 », liens vers `#page-0`) : aucune page n'est numérotée 0 (règle `zero-pas-un-numero-de-page`) | `page_number_rows`, `is_toc_page` | `parseur/sommaire.py` |
 | Entrée de sommaire « Libellé.....6 » en une seule ligne ; niveau des entrées (retrait, puis corps) | `page_number_rows`, `LEADER_ENTRY` (et `_chars` de `build.py`, qui ignore les points de conduite) | `parseur/sommaire.py` |
 | Appel de note non relié, appel « [1] » à la taille du corps, deux séries de notes sur une page | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
 | Tableau non détecté, ou texte d'un tableau pris pour des paragraphes | `page_tables`, `read_tables`, `generic_page` | `parseur/source.py`, `parseur/grilles.py`, `parseur/page.py` |

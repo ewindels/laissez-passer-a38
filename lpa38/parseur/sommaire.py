@@ -5,6 +5,7 @@ import re
 from .blocs import text_block
 from .geometrie import rows_by_y
 from .profil import actif
+from .regles import compte
 from .texte import join_lines, union
 
 
@@ -18,7 +19,8 @@ def page_number_rows(lines, width):
     for r in rows_by_y(lines):
         last = r[-1]
         lead = LEADER_ENTRY.match(last["text"])
-        if len(r) >= 2 and re.fullmatch(r"\d{1,4}", last["text"].strip()) and last["bbox"][0] > width * actif().toc_number_x:
+        # Aucune page n'est numérotée 0 : un « 0 » au bout de la rangée est un montant nul.
+        if len(r) >= 2 and re.fullmatch(r"[1-9]\d{0,3}", last["text"].strip()) and last["bbox"][0] > width * actif().toc_number_x:
             out.append((r[:-1], int(last["text"].strip()), last))
         elif lead and last["bbox"][2] > width * actif().toc_number_x:
             # Libellé, points de conduite et numéro dans une seule ligne : « Introduction.....6 ».
@@ -30,8 +32,15 @@ def page_number_rows(lines, width):
 
 def is_toc_page(lines, width, n_pages):
     """Sommaire : au moins six libellés suivis d'un numéro de page, croissants et dans le document."""
-    nums = [n for _, n, _ in page_number_rows(lines, width) if n is not None]
-    return len(nums) >= 6 and nums == sorted(nums) and max(nums) <= n_pages + 20
+    looks = lambda ns: len(ns) >= 6 and ns == sorted(ns) and max(ns) <= n_pages + 20
+    rows = page_number_rows(lines, width)
+    if looks([n for _, n, _ in rows if n is not None]):
+        return True
+    # Tableau dont la dernière colonne porte des montants nuls : pas un sommaire.
+    zero = lambda r: len(r) >= 2 and r[-1]["text"].strip() == "0" and r[-1]["bbox"][0] > width * actif().toc_number_x
+    if looks([0 if zero(r) else n for r, n, _ in rows if n is not None or zero(r)]):
+        compte("zero-pas-un-numero-de-page")
+    return False
 
 
 def toc_items(lines, width, styles):
