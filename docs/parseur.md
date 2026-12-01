@@ -97,6 +97,7 @@
 | --- | --- |
 | Contrôles `totaux-tableaux` (et ses totaux reconnus), `continuite-collection`, `pagination` (et ses pages reconnues) | `controles.py` |
 | `totaux-tableaux` : sous-totaux implicites d'une nomenclature (rangée égale à la somme des suivantes), repliés avant de sommer | `_collapse` dans `controles.py` |
+| `totaux-tableaux` : total à formule (« CP [4] = [1]+[3] »), lu comme la somme des rangées qui portent ces repères ; rangée d'en-tête de millésimes restée dans les lignes, hors de la somme | `_formula_rows`, `_is_header` dans `controles.py` |
 | `totaux-tableaux` : total de section imprimé sur plusieurs pages (« Total Divers »), lu comme la somme des intitulés en capitales des tableaux précédents jusqu'au dernier total | `_section_rows`, `_is_heading` dans `controles.py` |
 | Contrôle `rapprochement-editions` (fiches absentes, champs isolés entre deux éditions voisines) ; passe de collection, après les constructions : `passe` ; mesures citées sous un titre « Déclassements », comptées à part : `declassed_codes` | `rapprochements.py` ; champs comparés : `CHAMPS_STABLES` du parseur de collection (`collection/vm_t2/coherence.py`) |
 | Coquilles de forme (zéro de tête, œ et ε mal encodés), corrigées d'office au build si le PDF imprime le passage | `coquilles.py` (`appliquer`), `build.py` |

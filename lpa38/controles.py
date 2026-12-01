@@ -12,6 +12,9 @@ DONT = re.compile(r"(?i)^dont\b")
 RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
 CODE = re.compile(r"^\d{5,7}$")
 CODE_HEADER = re.compile(r"(?i)^num[ée]ro")
+FORMULE = re.compile(r"\[\d+\](?:\s*\+\s*\[\d+\])+")
+REPERE = re.compile(r"\[(\d+)\]")
+ANNEE = re.compile(r"^(?:19|20)\d\d$")
 
 
 def value(cell):
@@ -51,6 +54,33 @@ def _label(row):
 
 def _is_group(row):
     return len(row) > 1 and bool(row[0]) and not any(row[1:])
+
+
+def _is_header(row):
+    """Rangée d'en-tête restée dans les lignes : sans intitulé, des millésimes et du texte, aucun montant."""
+    cells = [c.strip() for c in row if c and c.strip()]
+    return (bool(row) and not (row[0] or "").strip() and any(ANNEE.match(c) for c in cells)
+            and all(ANNEE.match(c) or value(c) is None for c in cells))
+
+
+def _formula_rows(rows, i):
+    """Rangées que somme un total à formule (« Total pour l'État : CP [4] = [1]+[3] »), ou None.
+
+    Chaque terme [n] est la seule rangée qui porte ce repère, et un seul, hors de sa propre
+    formule. Des rangées fondues à la lecture (« … [5] Sécurité sociale [6] … ») : pas de formule.
+    """
+    label = rows[i][0] or ""
+    if len(FORMULE.findall(label)) != 1:
+        return None
+    tags = {}
+    for x in rows:
+        found = REPERE.findall(FORMULE.sub("", x[0] or "")) if x else []
+        for n in found:
+            tags[n] = x if len(found) == 1 and n not in tags else None
+    terms = REPERE.findall(FORMULE.search(label).group())
+    if any(tags.get(n) is None for n in terms):
+        return None
+    return [tags[n] for n in terms]
 
 
 def _sum(rows, j):
@@ -179,14 +209,21 @@ def totaux_tableaux(blocks, known=()):
                 cols = [j for j in range(1, len(r)) if value(r[j]) is not None]
                 prev = rows[since_total - 1] if since_total and TOTAL.match(_label(rows[since_total - 1])) else None
                 collapsed = {}
+                formula = _formula_rows(rows, i)
                 for j in range(1, len(r)):
                     tv = value(r[j])
                     if tv is None:
                         continue
+                    if formula is not None:
+                        # total à formule : la somme des rangées qu'il nomme
+                        s, n = _sum(formula, j)
+                        if s is not None and _close(s, tv, max(n, 1)):
+                            verifies += 1
+                            continue
                     best, unverifiable = None, False
                     for start in sorted({since_group, since_total}):
                         seg = [x for x in rows[start:i] if not TOTAL.match(_label(x)) and not DONT.match(_label(x))
-                               and not RATIO.search(_label(x)) and not _is_group(x)]
+                               and not RATIO.search(_label(x)) and not _is_group(x) and not _is_header(x)]
                         s, n = _sum(seg, j)
                         if s is None:
                             unverifiable = True
@@ -227,7 +264,7 @@ def totaux_tableaux(blocks, known=()):
                         ecarts.append({"tableau": b["id"], "ligne": i, "colonne": j, "total": r[j],
                                        "somme": round(best[1], 3), "termes": best[2]})
                 since_total = since_group = i + 1
-            elif _is_group(r):
+            elif _is_group(r) or _is_header(r):
                 since_group = i + 1
     # Un total faux dans la source (on ne corrige pas le fond) se reconnaît par un signalement `source` :
     # {"controle": "totaux-tableaux", "tableau": "p148-t1", "ligne": 12, "colonne": 1, "constat": "…"}.
