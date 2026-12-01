@@ -43,9 +43,23 @@ ENUMERATOR = re.compile(r"^[a-z]{1,4}[).]\s")
 NOTE_START = re.compile(r"^\[?(\d{1,3})\]?\s")
 
 
+# Montants seuls : « 12 000 », « - 780 000 », « 16,8% 14,5% »
+AMOUNT = re.compile(r"^([-–]?\s*\d[\d\s]*([,.]\d+)?\s*%?\s*)+$")
+
+
+def amount_row(lines):
+    """Rangée d'un tableau hors grille : des montants seuls, ou à côté d'un libellé à la même hauteur."""
+    texts = [l["text"].strip() for l in lines]
+    if all(AMOUNT.match(t) for t in texts) and not all(re.fullmatch(r"(19|20)\d\d", t) for t in texts):
+        return True  # une année seule (« 2021 » en couverture) reste un titre
+    return any(AMOUNT.match(l["text"].strip()) and any(m is not l and abs(m["bbox"][1] - l["bbox"][1]) <= 2
+                                                       for m in lines) for l in lines)
+
+
 def block_items(lines, styles, page_height):
     """Transforme les lignes d'un bloc PyMuPDF en titres, paragraphes, puces ou notes."""
-    if (len(lines) <= MAX_HEADING_LINES and all(styles.is_heading_line(l) for l in lines)):
+    if (len(lines) <= MAX_HEADING_LINES and all(styles.is_heading_line(l) for l in lines)
+            and not amount_row(lines)):
         b = text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
         if len(b["texte"]) <= MAX_HEADING_CHARS:
             return [b]
