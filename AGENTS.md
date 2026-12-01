@@ -26,6 +26,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 
 ## Règles du dépôt
 
+- **Retrancher avant d'ajouter.** Avant d'ajouter un fichier, une commande, une nature, un champ, un contrôle ou une étape de procédure, montre qu'aucun existant ne suffit. Un mécanisme répond à un problème vu plusieurs fois, pas à un problème prévu. Si tu peux régler le cas en retirant ou en généralisant, fais-le.
 - **`corpus/` est généré.** On n'y modifie rien à la main : on passe par `corrections/` (surcouche) ou par le parseur (`lpa38/`).
 - **Règle du parseur ou correction ?** Un défaut qui reviendra dans d'autres documents devient une règle, si elle agit plus d'une fois (`lpa38 regles`). Un accident propre à un document devient une correction, ou un signalement. Voir `docs/format.md`, section 11.
 - **La sortie commitée fait foi.** Toute modification du parseur : reconstruire tous les documents (`.venv/bin/python -m lpa38 build`), relire **en entier** `lpa38 diff-corpus` (chaque changement doit améliorer la sortie, sinon on resserre la règle), puis recalculer les séries (`lpa38 series --anomalies`).

@@ -21,7 +21,7 @@ Tu orchestres : les règles se font dans des agents `metteur-au-point`, un par d
 
 0. **Les documents `brut`** que l'entrée a laissés : leurs contrôles au-dessus des seuils (ligne `admission`), regroupés par contrôle. Chaque groupe est un défaut qui revient.
 1. **Ce qui revient** : une étiquette `defaut`, ou un même contrôle admis, dans **plusieurs documents**. C'est le cœur de la revue.
-2. **Les questions** (nature `question`) : regroupe-les et pose-les à l'humain **en une seule fois**, avec, pour chacune, les documents touchés et les options. N'attends pas sa réponse pour avancer : traite ses réponses à la fin (étape 5).
+2. **Les questions** (nature `question`) : regroupe-les et pose-les à l'humain **en une seule fois**, avec, pour chacune, les documents touchés et les options. N'attends pas sa réponse pour avancer : traite ses réponses à la fin (étape 6).
 3. **Ce qui n'agit qu'une fois** (une page, un tableau) : on le laisse signalé. On n'écrit une règle que la deuxième fois qu'on croise un cas.
 
 Montre cette liste à l'humain en quelques lignes, avec ce que tu comptes traiter, avant de lancer les agents.
@@ -44,7 +44,13 @@ La relecture trouve ce qu'aucun contrôle ne voit. Elle se fait ici, une fois pa
 4. Un défaut qui demande une règle **et revient** (plusieurs pages, plusieurs éditions) : un agent `metteur-au-point` neuf, comme à l'étape 2. Sinon, il reste signalé.
 5. **Un genre de défaut qui revient d'une revue à l'autre** devrait devenir un contrôle déterministe : il vérifierait alors chaque document sans modèle. Propose-le à l'humain dans ton rapport.
 
-## 4. Vérifier les statuts
+## 4. Retrancher
+
+Seule la revue voit plusieurs documents à la fois : c'est ici qu'on retire.
+- `lpa38 regles` : une règle marquée `?` (une ou deux actions dans tout le corpus) se retire, remplacée au besoin par une correction ou un signalement `defaut`. Plusieurs règles pour un même concept : un agent `metteur-au-point` neuf les fond en une seule.
+- Un signalement sur lequel personne ne peut agir (ni règle, ni correction, ni question) se retire.
+
+## 5. Vérifier les statuts
 
 Les règles ont changé la sortie. Le statut se recalcule à chaque construction : rien à écrire.
 
@@ -55,14 +61,14 @@ Les règles ont changé la sortie. Le statut se recalcule à chaque construction
 
 Tous les documents doivent finir `conforme` ou `admis`. Un document `brut` : dis pourquoi dans ton rapport.
 
-## 5. Les réponses de l'humain
+## 6. Les réponses de l'humain
 
 Une réponse à une `question` qui demande du code (un nouveau champ du format, un écart reconnu d'un nouveau genre) : un agent `metteur-au-point` neuf, avec la réponse et les documents touchés. Une réponse qui ne demande qu'une correction ou une reconnaissance : `lpa38 corriger`, ou un écart reconnu (`lpa38 signaler`, nature `source` avec `controle` : `docs/format.md`, section 11). Retire ensuite la question (`lpa38 signaler <doc-id> --retirer <id>`), puis reconstruis.
 
-## 6. Rendre compte
+## 7. Rendre compte
 
 En quelques lignes :
-- les règles ajoutées, avec le nombre de cas dans le corpus (`lpa38 regles`) et les documents touchés ;
+- les règles ajoutées et retirées, avec le nombre de cas dans le corpus (`lpa38 regles`), les documents touchés, et les lignes nettes dans `lpa38/` ;
 - les signalements réglés et retirés, ceux qui restent, par nature ;
 - la relecture : pages relues, corrections et signalements écrits ;
 - les questions posées à l'humain, et ce qui a été fait de ses réponses ;

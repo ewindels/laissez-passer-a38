@@ -34,6 +34,8 @@ Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère
 
 **Avant d'écrire une règle, compte les cas.** Le défaut touche-t-il plusieurs pages, plusieurs fiches, plusieurs éditions ? Si c'est une page ou un tableau, ce n'est pas une règle : signale-le (étape 3) et passe au défaut suivant. Une règle se décrit sans nommer le document, et n'a jamais de condition sur un document précis.
 
+**Généralise plutôt qu'ajouter.** Cherche d'abord dans `lpa38 regles` et `docs/parseur.md` une règle voisine qui traite la même classe de cas : élargis-la plutôt que de lui ajouter une sœur. Une famille de règles pour un même concept est le signe qu'il manque une seule décision.
+
 Pour chaque règle :
 1. Écris-la de façon générale, à l'endroit que dit `docs/parseur.md`. Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
 2. Reconstruis **tous** les documents (`lpa38 build`).
@@ -57,4 +59,4 @@ Reprends une étiquette existante si le cas est le même (`lpa38 signalements | 
 
 ## 4. Rendre la main
 
-Ton dernier message, en cinq lignes au plus : les règles ajoutées (fonction, nombre de cas dans le corpus), les documents qu'elles ont fait passer sous le seuil, leur effet sur les autres documents, ce qui reste au-dessus des seuils et pourquoi, les signalements ajoutés. Pas de rapport détaillé : tout est sur disque.
+Ton dernier message, en cinq lignes au plus : les règles ajoutées ou élargies (fonction, nombre de cas dans le corpus), les lignes ajoutées et retirées dans `lpa38/` (`git diff --shortstat -- lpa38`), les documents qu'elles ont fait passer sous le seuil, leur effet sur les autres documents, ce qui reste au-dessus des seuils et pourquoi, les signalements ajoutés. Pas de rapport détaillé : tout est sur disque.
