@@ -1162,6 +1162,9 @@
         "texte_integral": true
       },
       "parseur": "",
+      "profil": {
+        "footer_margin": 20
+      },
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
