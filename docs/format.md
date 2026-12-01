@@ -576,6 +576,8 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `coherence-chiffrages` | écarts non reconnus / fiches | 1 % |
 | `rapprochement-editions` | fiches absentes citées et champs isolés non reconnus / fiches présentes dans les trois éditions | 1 % |
 
+**Un défaut isolé.** Pour `intertitres-numerotes` et `en-tete-tableaux`, un seul défaut est toujours admis, quelle que soit la base : un document qui n'a que 26 intertitres numérotés ou 30 tableaux passerait sinon `brut` pour un seul intertitre ou un seul en-tête mal lu, sans gêner sa lecture. Les autres contrôles touchent le texte ou les chiffres : ils n'ont pas cette marge.
+
 **La passe de collection.** La construction d'un document ne lit que son PDF et sa surcouche (`corrections/`, `signalements/`), jamais les autres documents : sa sortie ne dépend pas de l'ordre des constructions. `continuite-collection` et `rapprochement-editions` comparent les éditions entre elles : ils viennent après, dans la passe de collection (`rapprochements.passe`), que `lpa38 build` lance à la fin sur chaque collection touchée. Elle lit toutes les éditions construites de la collection dans `corpus/`, et écrit dans chacune ces deux contrôles, les `liens` et le statut. Les voisines d'une édition : même collection, millésimes adjacents ; une édition sans fiche lue ne sert pas de repère, on passe à la suivante.
 
 `corrections` et `signalements` ne s'admettent jamais : ils gardent la surcouche du dépôt. Le statut se calcule à chaque construction (passe de collection comprise), à partir des seuils seuls : rien à écrire pour admettre un contrôle. Le contrôle `admission` résume ce qui est admis, et ce qui ne l'est pas ; le détail de chaque contrôle dit ce qui reste.

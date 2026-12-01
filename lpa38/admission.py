@@ -7,7 +7,8 @@ ensemble les contrôles admis de tous les documents, pour en faire des règles d
 reviennent.
 
 - `conforme` : tous les contrôles sont `ok` (ou `non-lance`) ;
-- `admis` : chaque contrôle en avertissement est sous son seuil ;
+- `admis` : chaque contrôle en avertissement est sous son seuil (ou n'a qu'un défaut, pour les
+  contrôles de mise en forme d'`ISOLE_ADMIS`) ;
 - `brut` sinon.
 
 Les contrôles qui gardent la surcouche (`corrections`, `signalements`) ne s'admettent jamais : un
@@ -29,6 +30,11 @@ SEUILS = {
     "rapprochement-editions": 0.01,  # fiches absentes citées et champs isolés non reconnus / fiches comparées
 }
 
+# contrôles de mise en forme où un défaut isolé est toujours admis : leur base peut être petite
+# (26 intertitres numérotés, 30 tableaux), et un seul intertitre ou en-tête mal lu n'empêche pas de lire
+# le document. Les contrôles du texte et des chiffres n'ont pas cette marge.
+ISOLE_ADMIS = {"intertitres-numerotes", "en-tete-tableaux"}
+
 
 def statut(checks, mesures):
     """(statut, contrôle `admission` ou None). Ajoute `mesure` aux contrôles en avertissement."""
@@ -43,7 +49,7 @@ def statut(checks, mesures):
             continue
         d, base = m
         c["mesure"] = {"defauts": d, "base": base, "seuil": seuil}
-        if not base or d / base >= seuil:
+        if not base or (d / base >= seuil and not (d == 1 and nom in ISOLE_ADMIS)):
             problemes.append(f"{nom} : {d}/{base}, au-dessus du seuil de {seuil:.1%}")
         else:
             ok.append(f"{nom} ({d}/{base})")
