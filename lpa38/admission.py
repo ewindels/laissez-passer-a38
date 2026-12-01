@@ -23,6 +23,7 @@ SEUILS = {
     "totaux-tableaux": 0.01,        # tableaux dont un total ne retombe pas / tableaux
     "continuite-collection": 0.01,  # codes sans zéro de tête et numéros de longueur inhabituelle / fiches
                                     # (une édition qui lit bien moins de fiches que ses voisines : jamais)
+    "intertitres-numerotes": 0.01,  # intertitres « n.n » lus comme paragraphes / blocs numérotés « n.n »
     "coherence-chiffrages": 0.01,   # écarts non reconnus / fiches
     "rapprochement-editions": 0.01,  # fiches absentes citées et champs isolés non reconnus / fiches comparées
 }

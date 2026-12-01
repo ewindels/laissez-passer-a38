@@ -201,6 +201,8 @@ def build(entry, root):
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
     tot_check, tot_ecarts = controles.totaux_tableaux(blocks, reconnus)
     checks.append(tot_check)
+    titres_check, titres_mesure = controles.intertitres_numerotes(blocks)
+    checks.append(titres_check)
     details_parseur = {}
     for check, key, details in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
         checks.append(check)
@@ -215,6 +217,7 @@ def build(entry, root):
         "pagination": (len([p for p in empty_pages if p not in known_pages]), doc.page_count),
         "ordre-lecture": (len(card_warn), len(records)),
         "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts if not e.get("reconnu")}), sum(1 for b in blocks if b["type"] == "tableau")),
+        "intertitres-numerotes": titres_mesure,
         "coherence-chiffrages": (len([e for e in details_parseur.get("chiffrages", []) if not e.get("reconnu")]),
                                  len(records)),
     }

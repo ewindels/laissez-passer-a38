@@ -1,4 +1,4 @@
-"""Contrôles déterministes sur la sortie : totaux des tableaux, continuité d'une collection annuelle.
+"""Contrôles déterministes sur la sortie : totaux des tableaux, continuité d'une collection annuelle, intertitres numérotés.
 
 Ils ne corrigent rien. Ils disent ce qu'un relecteur aurait à vérifier, sans modèle de langue.
 """
@@ -416,3 +416,43 @@ def pagination(empty_pages, blank_pages, known=()):
     if blank_pages:
         parts.append(f"pages blanches dans le PDF : {blank_pages}")
     return {"nom": "pagination", "resultat": "ok" if not open_ else "avertissement", "detail": " ; ".join(parts)}
+
+
+# Numéro d'intertitre à deux niveaux au moins (« 3.1 », « 4.1.2. »), suivi d'une majuscule. Un montant
+# (« 1.500 »), une date (« 12.03.2015 ») ou une liste « 1. » n'y répondent pas.
+INTERTITRE = re.compile(r"^(\d{1,2}(?:\.\d{1,2})+)\.?\s*[A-ZÀÂÇÉÈÊÎÔÛ]")
+FIN_PHRASE = re.compile(r"[.;:,]\s*$")
+
+
+def intertitres_numerotes(blocks):
+    """Contrôle `intertitres-numerotes` : un intertitre numéroté n'est pas lu comme un paragraphe.
+
+    Parmi les blocs `titre` et `paragraphe` qui commencent par un numéro « n.n », un paragraphe est
+    un intertitre manqué s'il en a l'air (120 caractères au plus, sans ponctuation finale), ou si le
+    plus proche de ses frères (« n.n-1 » avant lui, « n.n+1 » après lui) est un titre et qu'il ne
+    finit pas par « ; » ou « : » (alinéa de loi numéroté). Le second cas attrape l'intertitre collé à
+    sa première phrase. Rend (contrôle, (défauts, blocs numérotés))."""
+    nums = []
+    for b in blocks:
+        m = b["type"] in ("titre", "paragraphe") and INTERTITRE.match(b.get("texte") or "")
+        if m:
+            nums.append((tuple(int(x) for x in m.group(1).split(".")), b))
+    defauts = []
+    for j, (k, b) in enumerate(nums):
+        t = b["texte"]
+        if b["type"] != "paragraphe" or len(t) > 200:
+            continue
+        manque = len(t) <= 120 and not FIN_PHRASE.search(t)
+        if not manque and not re.search(r"[;:]\s*$", t):
+            freres = {k[:-1] + (k[-1] - 1,), k[:-1] + (k[-1] + 1,)}
+            for autres in (reversed(nums[:j]), nums[j + 1:]):
+                f = next((x for x in autres if x[0] in freres), None)
+                if f and f[1]["type"] == "titre":
+                    manque = True
+        if manque:
+            defauts.append(b["id"])
+    detail = (f"{len(nums)} blocs numérotés « n.n » ; " +
+              (f"{len(defauts)} intertitre(s) lu(s) comme paragraphe : {defauts[:12]}"
+               + (" …" if len(defauts) > 12 else "") if defauts else "aucun intertitre lu comme paragraphe"))
+    return ({"nom": "intertitres-numerotes", "resultat": "avertissement" if defauts else "ok", "detail": detail},
+            (len(defauts), len(nums)))

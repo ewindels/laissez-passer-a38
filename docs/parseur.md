@@ -99,6 +99,7 @@
 | Besoin | Où |
 | --- | --- |
 | Contrôles `totaux-tableaux` (et ses totaux reconnus), `continuite-collection`, `pagination` (et ses pages reconnues) | `controles.py` |
+| Contrôle `intertitres-numerotes` : intertitre « n.n » lu comme paragraphe (court sans ponctuation finale, ou frère d'un titre) | `intertitres_numerotes` dans `controles.py` |
 | `totaux-tableaux` : sous-totaux implicites d'une nomenclature (rangée égale à la somme des suivantes), repliés avant de sommer | `_collapse` dans `controles.py` |
 | `totaux-tableaux` : total à formule (« CP [4] = [1]+[3] »), lu comme la somme des rangées qui portent ces repères ; rangée d'en-tête de millésimes restée dans les lignes, hors de la somme | `_formula_rows`, `_is_header` dans `controles.py` |
 | `totaux-tableaux` : total qualifié par une autre cellule de texte (groupe de la première colonne, catégorie « IR »), lu comme la somme des rangées qui la partagent ; colonnes de moyennes non vérifiées | `_key_rows`, `MOYENNE` dans `controles.py` |
