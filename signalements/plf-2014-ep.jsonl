@@ -1,0 +1,1 @@
+{"id": 1, "bloc": "p411-t1", "nature": "defaut", "etiquette": "fausse-ligne-en-tete", "constat": "Tableau d'application outre-mer sans en-tête imprimé : sa première rangée (un territoire) est lue comme en-tête. La règle premiere-rangee-repetee-sans-entete ne la reconnaît pas ici (deux tableaux superposés, « Idem » en tête).", "auteur": "agent", "date": "2026-12-01"}

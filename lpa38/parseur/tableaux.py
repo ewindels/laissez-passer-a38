@@ -18,6 +18,9 @@ NON_VALUES = {"nc", "nd", "ε", "-nc", "n.c.", "n.d.", "-", "–", "—"}
 MAX_HEADER_ROWS = 5
 
 
+IDEM = re.compile(r"^(idem|id\.)$", re.I)
+
+
 def is_unit(text):
     return bool(UNIT.match((text or "").strip()))
 
@@ -71,7 +74,30 @@ def header_row_count(rows):
         n += 1
     if not any(is_value(c) for r in rows for c in r):  # tableau sans valeurs : seule la première rangée est un en-tête
         n = min(1, len(rows))
+        if n and repeats_in_body(rows):
+            compte("premiere-rangee-repetee-sans-entete")
+            n = 0
     return n
+
+
+def repeats_in_body(rows):
+    """La première rangée est une rangée de données comme les suivantes, et le tableau n'a pas d'en-tête,
+    quand chacune de ses cellules, hors de la première colonne, est redite dans la même colonne plus bas
+    (« NON », « Application de plein droit »), reprise juste dessous par « Idem », ou seule dans sa
+    colonne (cellule fusionnée sur toutes les rangées, à côté de libellés seuls)."""
+    cells = [(i, c) for i, c in enumerate(rows[0]) if i and c]
+    body = rows[1:]
+
+    def at(r, i):
+        return r[i] if i < len(r) else ""
+
+    def data(i, c):
+        return any(at(r, i) == c for r in body) or (body and IDEM.match(at(body[0], i)))
+
+    # cellule fusionnée : un libellé et une seule autre cellule, puis des libellés seuls
+    merged = (rows[0][0] and len(cells) == 1 and len(body) > 1
+              and all(r[0] and not any(r[1:]) for r in body))
+    return bool(cells) and (merged or all(data(i, c) for i, c in cells))
 
 
 def merge_header(rows, width):
