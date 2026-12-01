@@ -14,8 +14,18 @@ MAX_HEADING_CHARS = 300
 MAX_HEADING_LINES = 3
 
 
+def rows(lines):
+    """Nombre de lignes visuelles : PyMuPDF coupe parfois une ligne en plusieurs (« 3.3 », puis le libellé,
+    puis sa fin soulignée à part) à la même hauteur."""
+    tops = sorted(l["bbox"][1] for l in lines)
+    return sum(1 for i, y in enumerate(tops) if i == 0 or y - tops[i - 1] > 2)
+
+
 # Numéro d'intertitre à trois rangs ou plus : « 4.1.2 », « 1.2.1. »
-SUBSECTION_NUMBER = re.compile(r"^\d{1,2}(\.\d{1,2}){2,}\.?\s")
+# (la majuscule peut suivre le numéro sans espace : « 4.1.1.1.Modernisation »)
+SUBSECTION_NUMBER = re.compile(r"^\d{1,2}(\.\d{1,2}){2,}\.?(\s|(?=[A-ZÀÂÇÉÈÊÎÔÛ]))")
+# Numéro d'intertitre à deux rangs ou plus, suivi d'une majuscule : « 6.2 Le cas échéant… »
+SECTION_NUMBER = re.compile(r"^\d{1,2}(\.\d{1,2})+\.?\s*[A-ZÀÂÇÉÈÊÎÔÛ]")
 
 
 class HeadingStyles:
@@ -48,9 +58,10 @@ class HeadingStyles:
     def minor_level(self, lines):
         """Niveau d'un intertitre au corps du texte, sans gras ni couleur, sous les titres repérés
         par leur taille : toutes ses lignes soulignées (« 1.1 Situation actuelle »), un niveau sous le
-        plus petit titre ; ou en italique et numéroté sur trois rangs (« 4.1.2 Coûts et bénéfices »),
-        deux niveaux sous lui. None sinon."""
-        if len(lines) > MAX_HEADING_LINES or any(abs(l["size"] - self.body) > 0.6 for l in lines):
+        plus petit titre ; ou numéroté sur trois rangs ou plus (« 4.1.2 Coûts et bénéfices »), en
+        italique ou en romain sans ponctuation finale, un niveau sous lui par rang au-delà du premier.
+        Les lignes se comptent à l'œil (`rows`). None sinon."""
+        if rows(lines) > MAX_HEADING_LINES or any(abs(l["size"] - self.body) > 0.6 for l in lines):
             return None
         first = lines[0]["text"].strip()
         # une puce, un tiret de liste, une minuscule (suite d'une phrase), un guillemet seul : pas un intertitre
@@ -60,8 +71,38 @@ class HeadingStyles:
         sentence = lines[-1]["text"].rstrip().endswith(".") and not re.match(r"^(\d|[a-z]\W)", first)
         if all(l.get("underlined") for l in lines) and not sentence:
             return min(6, len(self.sizes) + 1)
-        if all(l["italic"] for l in lines) and SUBSECTION_NUMBER.match(first):
-            return min(6, len(self.sizes) + 2)
+        # numéroté sur trois rangs ou plus : en italique, ou en romain sans ponctuation finale ni deux-points
+        # (un alinéa de loi « 3.1.2.2 Au deuxième alinéa, le mot : « deux »… » coupé par la page) ;
+        # un rang de numéro de plus, un niveau de plus (« 4.1.2 » deux niveaux sous le plus petit titre)
+        num = SUBSECTION_NUMBER.match(first)
+        plain = not any(l["italic"] or l.get("underlined") for l in lines)
+        if num and (all(l["italic"] for l in lines) or plain and not re.search(r"[.;:,!?]\s*$", lines[-1]["text"])
+                    and not any(":" in l["text"] for l in lines)):
+            return min(6, len(self.sizes) + num.group(0).count(".") - num.group(0).rstrip().endswith("."))
+        return None
+
+    def minor_prefix(self, lines):
+        """Intertitre numéroté collé à sa première phrase dans un même bloc : ses lignes entières,
+        soulignées ou en italique, précèdent du texte sans ce style, à la ligne. Si ce texte ne commence
+        pas par une majuscule et tient sur une ligne, c'est la fin de l'intertitre, restée sans le style :
+        tout le bloc est l'intertitre. Rend (nombre de lignes de l'intertitre, niveau) ou None."""
+        if not SECTION_NUMBER.match(" ".join(l["text"].strip() for l in lines[:3])):
+            return None
+        styled = {"underlined": lambda l: l.get("underlined"),
+                  "italic": lambda l: all(s["i"] for s in l["spans"] if s["t"].strip())}
+        for has in styled.values():
+            k = next((i for i, l in enumerate(lines) if not has(l)), 0)
+            if not 0 < k < len(lines) or rows(lines[:k]) > MAX_HEADING_LINES:
+                continue
+            if lines[k]["bbox"][1] - lines[k - 1]["bbox"][1] <= 2:
+                continue  # le style s'arrête au milieu d'une ligne
+            level = self.minor_level(lines[:k])
+            if not level:
+                continue
+            if re.match(r"[A-ZÀÂÇÉÈÊÎÔÛ«]", lines[k]["text"].strip()):
+                return k, level
+            if rows(lines[k:]) == 1:
+                return len(lines), level
         return None
 
     def as_dict(self):

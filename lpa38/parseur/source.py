@@ -131,9 +131,18 @@ def _mark_underlined(page, lines):
         return
     for ln in lines:
         x0, _, x1, y1 = ln["bbox"]
-        cover = sum(max(0, min(r.x1, x1) - max(r.x0, x0)) for r in hs if y1 - 3 <= r.y0 <= y1 + 2)
+        under = [r for r in hs if y1 - 3 <= r.y0 <= y1 + 2 and r.x1 > x0 and r.x0 < x1]
+        if not under:
+            continue
+        # le numéro de tête (« 1.1. ») peut rester hors du soulignement : seul le libellé est souligné
+        if LEADING_NUMBER.match(ln["text"].strip()) and 0 < min(r.x0 for r in under) - x0 <= 40:
+            x0 = min(r.x0 for r in under)
+        cover = sum(max(0, min(r.x1, x1) - max(r.x0, x0)) for r in under)
         if x1 - x0 > 0 and cover >= 0.85 * (x1 - x0):
             ln["underlined"] = True
+
+
+LEADING_NUMBER = re.compile(r"^\d{1,2}(\.\d{1,2})*\.?\s")
 
 
 RULE_MAX_HEIGHT = 1.5   # un filet : un trait ou un rectangle très plat

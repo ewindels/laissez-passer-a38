@@ -445,9 +445,8 @@ def intertitres_numerotes(blocks):
             continue
         manque = len(t) <= 120 and not FIN_PHRASE.search(t)
         if not manque and not re.search(r"[;:]\s*$", t):
-            freres = {k[:-1] + (k[-1] - 1,), k[:-1] + (k[-1] + 1,)}
-            for autres in (reversed(nums[:j]), nums[j + 1:]):
-                f = next((x for x in autres if x[0] in freres), None)
+            for autres, frere in ((reversed(nums[:j]), k[:-1] + (k[-1] - 1,)), (nums[j + 1:], k[:-1] + (k[-1] + 1,))):
+                f = next((x for x in autres if x[0] == frere), None)
                 if f and f[1]["type"] == "titre":
                     manque = True
         if manque:

@@ -55,6 +55,12 @@ def block_items(lines, styles, page_height):
         if len(b["texte"]) <= MAX_HEADING_CHARS:
             compte("intertitre-souligne-ou-numerote")
             return [b]
+    prefix = styles.minor_prefix(lines)
+    if prefix:
+        k, niveau = prefix
+        compte("intertitre-souligne-ou-numerote")
+        rest = block_items(lines[k:], styles, page_height) if k < len(lines) else []
+        return [text_block("titre", lines[:k], niveau=niveau)] + rest
     first = lines[0]
     # Note de bas de page : petit corps, bas de page, commence par un numéro en exposant ou suivi d'une espace.
     # La forme « [n] » est assez distinctive pour être acceptée partout sur la page.
