@@ -4,7 +4,15 @@
 
 ## Corpus
 
-- **D'autres collections** : rapports de la Cour des comptes, évaluations préalables du PLF, annexes du PLFSS. Même forme d'identifiant (`ccomptes-2025-dpe`, `plfss-2026-a3`).
+- **D'autres collections**, par ordre de priorité. On classe par questions débloquées pour l'effort : une série longue au format stable d'abord. Même forme d'identifiant (`plf-2026-ep`, `ccomptes-2025-neb-travail`, `plfss-2026-a5`).
+  1. **Évaluations préalables du PLF** (2010 à 2027, toutes dans `archive/`). Pourquoi une mesure, son coût annoncé. Croisées avec les VM tome II suivants : le coût prévu face au coût constaté.
+  2. **Crédits par mission, programme et action**, pris dans les tableurs publiés (data.gouv.fr, data.economie.gouv.fr), pas dans les tableaux des PAP. Où va l'argent, sur toute la période. Années couvertes à vérifier.
+  3. **PAP et RAP**, d'abord leurs indicateurs de performance : objectif prévu, puis réalisé. Est-ce que ça marche. Quelques missions sur dix ans avant toutes les missions sur deux ans.
+  4. **Notes d'exécution budgétaire de la Cour des comptes**, une par mission et par an : l'avis indépendant, rattaché aux mêmes missions.
+  5. **Jaunes à tableaux récurrents** : opérateurs, aides publiques aux entreprises, associations, relations avec l'Union européenne, État actionnaire, collectivités, pensions. Qui reçoit l'argent.
+  6. **Annexe du PLFSS sur les exonérations sociales** : les niches sociales, absentes des dépenses fiscales. Format proche du VM tome II.
+  7. **Contexte** : RESF, rapport sur la dette, budget vert (déjà en tableur), documents de politique transversale (oranges).
+  - Plus tard : projet de loi face à la loi votée (ce qu'a changé le Parlement). Les revues de dépenses de l'IGF et les rapports du Conseil des prélèvements obligatoires se rangent dans les dossiers thématiques, pas en collections. Dossiers de presse, chiffres clés et discours : archivés, non ingérés.
 - **Sources HTML** : certains documents n'existent qu'en HTML (rapports parlementaires, Insee). On archiverait un instantané daté, avec son empreinte ; les blocs auraient une adresse par section (`s04-b12`) et un sélecteur CSS à la place de la page et de la position.
 
 ## Publication
@@ -18,6 +26,7 @@
 ## Entités et liens
 
 - **Des référentiels** d'émetteurs (Cour des comptes, DGFiP…) et de collections.
+- **Un référentiel de la nomenclature budgétaire** : missions, programmes et actions, avec leurs renommages d'une édition à l'autre, écrits à la main avec leur source, comme `correspondances-depenses-fiscales.json`. Sans lui, les collections 2 à 4 ne se croisent pas entre années.
 - **Des entités reconnues dans le texte**, avec un identifiant commun d'un document à l'autre : institutions (`org:`), dispositifs (`dispositif:`, alignés sur Service après-vote), articles de code (`cgi:`, avec leur identifiant Légifrance), lois (`loi:`), nomenclature budgétaire. Une mention sûre (motif exact) se distinguerait d'une mention devinée par un modèle. Aujourd'hui, seules les références juridiques des fiches ont une `entite`.
 - **Les identifiants Légifrance** : ils demandent l'API Légifrance (PISTE), avec inscription.
 - **Les liens entre documents** : un rapport qui en cite un autre, une loi et son évaluation.
