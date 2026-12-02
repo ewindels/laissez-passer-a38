@@ -11,6 +11,22 @@ ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : r
 MOYENNE = re.compile(r"(?i)\bmoyen")  # colonne de moyennes : son total n'est pas une somme
 TOTAL = re.compile(r"(?i)^(sous-)?total")
 DONT = re.compile(r"(?i)^dont\b")
+DASH_SUB = re.compile(r"^[-–—•]\s*\S")
+
+
+def _without_dont(seq, row_label):
+    """Retire les rangées « dont … » et leurs sous-lignes immédiates à tiret (« - Personnel … »)."""
+    out, in_dont = [], False
+    for x in seq:
+        lbl = row_label(x)
+        if DONT.match(lbl):
+            in_dont = True
+            continue
+        if in_dont and DASH_SUB.match(lbl):
+            continue
+        in_dont = False
+        out.append(x)
+    return out
 INCLUS = re.compile(r"(?i)\(\s*inclus(?:es?)?\b")
 RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
 TOTAL_CAT = re.compile(r"(?i)^(?:sous-)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
@@ -401,7 +417,7 @@ def totaux_tableaux(blocks, known=()):
                             continue
                     best, unverifiable = None, False
                     for start in sorted({since_group, since_total}):
-                        seg = [x for x in rows[start:i] if not TOTAL.match(row_label(x)) and not DONT.match(row_label(x))
+                        seg = [x for x in _without_dont(rows[start:i], row_label) if not TOTAL.match(row_label(x))
                                and not INCLUS.search(row_label(x)) and not RATIO.search(row_label(x))
                                and not _is_group(x) and not _is_header(x)]
                         s, n = _sum(seg, j)
@@ -477,20 +493,23 @@ def totaux_tableaux(blocks, known=()):
                                         and not _is_group(x) and not _is_header(x)]
                             cands = [(seg, "")] + ([(seg_dont, "dont")] if len(seg_dont) > len(seg) else [])
                             for cand, tag in cands:
-                                for sz in (False, True):
-                                    key = (start, tuple(side_cols), sz, tag)
-                                    if key not in collapsed:
-                                        collapsed[key] = _collapse(cand, side_cols, sz)
-                                    vs = [v[side_cols.index(j)] for v in collapsed[key]]
-                                    if None not in vs and sum(1 for x in vs if x) < len(cand):
-                                        if _close(sum(vs), tv, max(sum(1 for x in vs if x), 1)):
-                                            ok = True
-                                            break
-                                        if prev is not None and start == since_total:
-                                            pv = value(prev[j]) if j < len(prev) else None
-                                            if pv is not None and _close(sum(vs) + pv, tv, max(sum(1 for x in vs if x), 1) + 1):
+                                for ccols in ([side_cols, [j]] if len(side_cols) >= 2 else [side_cols]):
+                                    for sz in (False, True):
+                                        key = (start, tuple(ccols), sz, tag)
+                                        if key not in collapsed:
+                                            collapsed[key] = _collapse(cand, ccols, sz)
+                                        vs = [v[ccols.index(j)] for v in collapsed[key]]
+                                        if None not in vs and sum(1 for x in vs if x) < len(cand):
+                                            if _close(sum(vs), tv, max(sum(1 for x in vs if x), 1)):
                                                 ok = True
                                                 break
+                                            if prev is not None and start == since_total:
+                                                pv = value(prev[j]) if j < len(prev) else None
+                                                if pv is not None and _close(sum(vs) + pv, tv, max(sum(1 for x in vs if x), 1) + 1):
+                                                    ok = True
+                                                    break
+                                    if ok:
+                                        break
                                 if ok:
                                     break
                         if n < 2 and not ok:

@@ -51,7 +51,7 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
     colonnes sur `cols`. `present(a, b)` : les séparations qui ont un filet vertical dans la bande.
     Une bande sans texte, ou plus basse que `min_height`, ne donne pas de rangée. `labelled` : essayer
     aussi `labelled_rows` (sans compter la règle si False)."""
-    rows = []
+    rows, pending, any_labelled = [], [], False
     for a, b in zip(edges, edges[1:]):
         lines = band_lines(body_lines, a, b, cols[0], cols[-1]) if b - a >= min_height else []
         if lines:
@@ -60,12 +60,28 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
             if split:
                 if labelled:
                     compte("rangees-empilees-separees")
+                    if len(pres) < len(cols) - 2 and pres:
+                        pending.append((len(rows), len(rows) + len(split), lines, True))
                 rows += split
             elif labelled and (split := labelled_rows(lines, cols, pres)):
                 compte("rangees-par-montants")
+                any_labelled = True
                 rows += split
             else:
+                if pres:
+                    pending.append((len(rows), len(rows) + 1, lines, False))
                 rows.append(_band_row(page, lines, cols, pres))
+    if labelled and not any_labelled:
+        for lo, hi, lines, was_stacked in reversed(pending):
+            if split := stacked_rows(lines, cols):
+                if not was_stacked:
+                    compte("rangees-empilees-separees")
+                rows[lo:hi] = split
+            elif not was_stacked and (split := labelled_rows(lines, cols)):
+                compte("rangees-par-montants")
+                rows[lo:hi] = split
+            elif not was_stacked:
+                rows[lo] = _unmerge_numbers(rows[lo], lines, cols, page, start_col=1)
     return rows
 
 
@@ -284,6 +300,87 @@ def labelled_rows(lines, cols, present=None):
     return rows
 
 
+def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
+    """Montants dans des colonnes voisines sans filet vertical (rangée Total grisée, ou cellule
+    vide à gauche d'un montant) que PyMuPDF a fondus dans une cellule suivie de cellules vides :
+    chacun retrouve sa colonne (y compris derrière un libellé en colonne 0)."""
+    if not ls or "" not in r:
+        return r
+    nr, changed = list(r), False
+    k = start_col
+    while k < len(nr):
+        if nr[k] and k + 1 < len(nr) and nr[k + 1] == "":
+            m = k + 1
+            while m < len(nr) and nr[m] == "":
+                m += 1
+            sub = [l for l in ls if l["bbox"][2] > cols[k] + 2 and l["bbox"][0] < cols[m] - 2]
+            if sub and page is not None:
+                # une ligne qui franchit une séparation de colonnes (« 201 746 1 229 700 1 193 886 »)
+                # se coupe par mots sur les bornes des colonnes `k..m`
+                parts = []
+                for l in sub:
+                    b = l["bbox"]
+                    if not is_value(clean_cell(l["text"])) and any(b[0] + 1 < cols[c] < b[2] - 1 for c in range(k, m + 1)):
+                        words = [w for w in page.get_text("words", clip=pymupdf.Rect(b))
+                                 if b[1] <= (w[1] + w[3]) / 2 <= b[3]]
+                        for c in range(k, m):
+                            ws = [w for w in words if cols[c] - 1 <= (w[0] + w[2]) / 2 < cols[c + 1] + 1]
+                            if ws:
+                                parts.append({"bbox": [min(w[0] for w in ws), b[1], max(w[2] for w in ws), b[3]],
+                                              "text": " ".join(w[4] for w in ws)})
+                    elif l["bbox"][0] >= cols[k] - 2 and cols[k] - 2 <= (b[0] + b[2]) / 2 < cols[m] + 2:
+                        parts.append(l)
+                sub = parts
+            else:
+                sub = [l for l in sub if cols[k] - 2 <= (l["bbox"][0] + l["bbox"][2]) / 2 < cols[m] + 2]
+            if sub:
+                placed, lbls = {}, []
+                ok = True
+                for l in sub:
+                    xm = (l["bbox"][0] + l["bbox"][2]) / 2
+                    c = next((c for c in range(k, m) if cols[c] - 1 <= xm < cols[c + 1] + 1), None)
+                    txt = clean_cell(l["text"])
+                    if c is None:
+                        ok = False
+                        break
+                    if k == 0 and c == 0 and not is_value(txt):
+                        lbls.append(l)
+                        continue
+                    if not is_value(txt) or c in placed or l["bbox"][0] + 8 < cols[c] or l["bbox"][2] - 8 > cols[c + 1]:
+                        ok = False
+                        break
+                    placed[c] = txt
+                if ok and any(c > k for c in placed) and (not lbls or 0 not in placed) \
+                        and (len(placed) >= 2 or lbls or all(cols[c + 1] - cols[c] >= 20 for c in placed)):
+                    for c in range(k, m):
+                        nr[c] = placed.get(c, "")
+                    if lbls:
+                        nr[0] = clean_cell(join_lines(l["text"] for l in sorted(lbls, key=lambda l: (round(l["bbox"][1]), l["bbox"][0]))))
+                    changed = True
+            k = m
+        else:
+            k += 1
+    # Montant d'une colonne vide à gauche collé au texte de la colonne suivante dans la même
+    # ligne PyMuPDF (ex. « 4 916 Ressources de l’État » dans un tableau à deux volets)
+    if page is not None:
+        for c in range(1, len(nr)):
+            if nr[c] and not nr[c - 1]:
+                cross = [l for l in ls if l["bbox"][0] + 1 < cols[c] < l["bbox"][2] - 1
+                         and l["bbox"][0] >= cols[c - 1] - 2 and l["bbox"][2] <= cols[c + 1] + 2]
+                if len(cross) == 1 and not is_value(clean_cell(cross[0]["text"])):
+                    b = cross[0]["bbox"]
+                    words = [w for w in page.get_text("words", clip=pymupdf.Rect(b))
+                             if b[1] <= (w[1] + w[3]) / 2 <= b[3]]
+                    left = clean_cell(" ".join(w[4] for w in words if (w[0] + w[2]) / 2 < cols[c]))
+                    right = clean_cell(" ".join(w[4] for w in words if (w[0] + w[2]) / 2 >= cols[c]))
+                    if left and right and is_value(left):
+                        nr[c - 1], nr[c] = left, right
+                        changed = True
+    if changed:
+        compte("montants-fusionnes-separes")
+    return nr
+
+
 def split_stacked(t, rows, body_lines, page=None, right=None):
     """`stacked_rows` sur les rangées lues par PyMuPDF : chaque rangée est bornée par ses cellules.
     Les rangées liées par une cellule fusionnée en hauteur forment un bloc découpé d'un seul tenant
@@ -307,86 +404,6 @@ def split_stacked(t, rows, body_lines, page=None, right=None):
     cuts = [i for i, y in enumerate(ys) if not any(c[1] < y - 1.5 and c[3] > y + 1.5 for c in cells)]
     def _nchars(rs):
         return sum(len(re.sub(r"\s+", "", c or "")) for r in rs for c in r)
-
-    def _unmerge_numbers(r, ls):
-        """Montants dans des colonnes voisines sans filet vertical (rangée Total grisée, ou cellule
-        vide à gauche d'un montant) que PyMuPDF a fondus dans une cellule suivie de cellules vides :
-        chacun retrouve sa colonne (y compris derrière un libellé en colonne 0)."""
-        if not ls or "" not in r:
-            return r
-        nr, changed = list(r), False
-        k = 0
-        while k < len(nr):
-            if nr[k] and k + 1 < len(nr) and nr[k + 1] == "":
-                m = k + 1
-                while m < len(nr) and nr[m] == "":
-                    m += 1
-                sub = [l for l in ls if l["bbox"][2] > cols[k] + 2 and l["bbox"][0] < cols[m] - 2]
-                if sub and page is not None:
-                    # une ligne qui franchit une séparation de colonnes (« 201 746 1 229 700 1 193 886 »)
-                    # se coupe par mots sur les bornes des colonnes `k..m`
-                    parts = []
-                    for l in sub:
-                        b = l["bbox"]
-                        if not is_value(clean_cell(l["text"])) and any(b[0] + 1 < cols[c] < b[2] - 1 for c in range(k, m + 1)):
-                            words = [w for w in page.get_text("words", clip=pymupdf.Rect(b))
-                                     if b[1] <= (w[1] + w[3]) / 2 <= b[3]]
-                            for c in range(k, m):
-                                ws = [w for w in words if cols[c] - 1 <= (w[0] + w[2]) / 2 < cols[c + 1] + 1]
-                                if ws:
-                                    parts.append({"bbox": [min(w[0] for w in ws), b[1], max(w[2] for w in ws), b[3]],
-                                                  "text": " ".join(w[4] for w in ws)})
-                        elif l["bbox"][0] >= cols[k] - 2 and cols[k] - 2 <= (b[0] + b[2]) / 2 < cols[m] + 2:
-                            parts.append(l)
-                    sub = parts
-                else:
-                    sub = [l for l in sub if cols[k] - 2 <= (l["bbox"][0] + l["bbox"][2]) / 2 < cols[m] + 2]
-                if sub:
-                    placed, lbls = {}, []
-                    ok = True
-                    for l in sub:
-                        xm = (l["bbox"][0] + l["bbox"][2]) / 2
-                        c = next((c for c in range(k, m) if cols[c] - 1 <= xm < cols[c + 1] + 1), None)
-                        txt = clean_cell(l["text"])
-                        if c is None:
-                            ok = False
-                            break
-                        if k == 0 and c == 0 and not is_value(txt):
-                            lbls.append(l)
-                            continue
-                        if not is_value(txt) or c in placed or l["bbox"][0] + 8 < cols[c] or l["bbox"][2] - 8 > cols[c + 1]:
-                            ok = False
-                            break
-                        placed[c] = txt
-                    if ok and any(c > k for c in placed) and (not lbls or 0 not in placed) \
-                            and (len(placed) >= 2 or lbls or all(cols[c + 1] - cols[c] >= 20 for c in placed)):
-                        for c in range(k, m):
-                            nr[c] = placed.get(c, "")
-                        if lbls:
-                            nr[0] = clean_cell(join_lines(l["text"] for l in sorted(lbls, key=lambda l: (round(l["bbox"][1]), l["bbox"][0]))))
-                        changed = True
-                k = m
-            else:
-                k += 1
-        # Montant d'une colonne vide à gauche collé au texte de la colonne suivante dans la même
-        # ligne PyMuPDF (ex. « 4 916 Ressources de l’État » dans un tableau à deux volets)
-        if page is not None:
-            for c in range(1, len(nr)):
-                if nr[c] and not nr[c - 1]:
-                    cross = [l for l in ls if l["bbox"][0] + 1 < cols[c] < l["bbox"][2] - 1
-                             and l["bbox"][0] >= cols[c - 1] - 2 and l["bbox"][2] <= cols[c + 1] + 2]
-                    if len(cross) == 1:
-                        b = cross[0]["bbox"]
-                        words = [w for w in page.get_text("words", clip=pymupdf.Rect(b))
-                                 if b[1] <= (w[1] + w[3]) / 2 <= b[3]]
-                        left = clean_cell(" ".join(w[4] for w in words if (w[0] + w[2]) / 2 < cols[c]))
-                        right = clean_cell(" ".join(w[4] for w in words if (w[0] + w[2]) / 2 >= cols[c]))
-                        if left and right and is_value(left):
-                            nr[c - 1], nr[c] = left, right
-                            changed = True
-        if changed:
-            compte("montants-fusionnes-separes")
-        return nr
 
     def _split_crossing(ls):
         if page is None:
@@ -424,7 +441,7 @@ def split_stacked(t, rows, body_lines, page=None, right=None):
             compte("rangees-par-montants")
             out += split
         elif len(chunk) == 1:
-            nr = _unmerge_numbers(chunk[0], lines)
+            nr = _unmerge_numbers(chunk[0], lines, cols, page)
             if extended and lines:
                 last = sorted((l for l in lines if cols[-2] - 1 <= (l["bbox"][0] + l["bbox"][2]) / 2 <= cols[-1] + 2),
                               key=lambda l: (round(l["bbox"][1]), l["bbox"][0]))
@@ -631,8 +648,23 @@ GRID_MAX_MERGE = 2.0         # au plus, en moyenne, rangées PyMuPDF fondues en 
 
 def _band_row(page, lines, cols, present):
     """Une rangée : le texte de chaque cellule. `present` : les séparations de colonnes qui ont un
-    filet vertical dans cette bande. Une cellule qui en couvre plusieurs va dans la première."""
-    bounds = [cols[0]] + present + [cols[-1]]
+    filet vertical dans cette bande. Une cellule qui en couvre plusieurs va dans la première ; dans
+    une bande sans montant (en-tête), une séparation sans filet vertical reste active si des textes
+    distincts se font face de part et d'autre sans la traverser."""
+    eff = list(present)
+    if present:
+        for c0, c1 in zip([cols[0]] + present, present + [cols[-1]]):
+            sub = [l for l in lines if c0 - 1 <= (l["bbox"][0] + l["bbox"][2]) / 2 < c1 + 1]
+            if any(is_value(clean_cell(l["text"])) for l in sub):
+                continue
+            for x in cols[1:-1]:
+                if c0 < x < c1 and not any(l["bbox"][0] + 1 < x < l["bbox"][2] - 1 for l in sub):
+                    left = [l for l in sub if (l["bbox"][0] + l["bbox"][2]) / 2 < x]
+                    right = [l for l in sub if (l["bbox"][0] + l["bbox"][2]) / 2 >= x]
+                    if left and right and any(abs(a["bbox"][1] - b["bbox"][1]) <= 2 for a in left for b in right):
+                        eff.append(x)
+        eff = sorted(set(eff))
+    bounds = [cols[0]] + eff + [cols[-1]]
     pieces = []
     for l in lines:
         b = l["bbox"]
@@ -656,11 +688,11 @@ def _band_row(page, lines, cols, present):
 SNAP_MAX = 4.0  # au plus, écart entre une séparation de PyMuPDF et le filet vertical sur lequel on la recale
 
 
-def snap_separators(seps, vs, y0, y1):
+def snap_separators(seps, vs, y0, y1, lines=(), bx0=None, bx1=None):
     """Séparations de colonnes recalées sur le filet vertical imprimé : PyMuPDF place parfois la
-    séparation au bord du texte, à 2 ou 3 points du filet (332,5 pour un filet à 330). Hors de la
-    tolérance de `vertical_at`, la colonne passe pour n'avoir aucun filet, et ses montants se
-    collent au libellé (« Santé 1 696 »)."""
+    séparation au bord du texte, à 2 ou 3 points du filet (332,5 pour un filet à 330), ou sur un
+    trait de hachure à l'intérieur d'une colonne, en travers du texte, à côté d'un filet pleine
+    hauteur ignoré. Renvoie `(seps, moved_far)`."""
     inside = [v for v in vs if v.y1 > y0 and v.y0 < y1]
     out = []
     for x in seps:
@@ -671,7 +703,43 @@ def snap_separators(seps, vs, y0, y1):
             compte("separation-recalee-sur-filet")
             x = near[0]
         out.append(x)
-    return sorted(out)
+    out = sorted(out)
+    moved_far = False
+    if lines and bx0 is not None and bx1 is not None:
+        full_v = sorted({round((v.x0 + v.x1) / 2, 1) for v in inside
+                         if bx0 + 5 < (v.x0 + v.x1) / 2 < bx1 - 5 and v.y0 <= y0 + 5 and v.y1 >= y1 - 5})
+        unused = [fv for fv in full_v if all(abs(fv - o) > SNAP_MAX for o in out)]
+        tlines = [l for l in lines if y0 - 2 <= mid_y(l) <= y1 + 2 and l["bbox"][2] > bx0 and l["bbox"][0] < bx1]
+        for idx, x in enumerate(list(out)):
+            if any(abs(fv - x) <= SNAP_MAX for fv in full_v):
+                continue
+            crossed = [l for l in tlines if l["bbox"][0] + 1 < x < l["bbox"][2] - 1]
+            if not crossed:
+                continue
+            lo = out[idx - 1] + SNAP_MAX if idx > 0 else bx0 + 5
+            hi = out[idx + 1] - SNAP_MAX if idx + 1 < len(out) else bx1 - 5
+            cands = [fv for fv in unused if lo < fv < hi
+                     and not any(l["bbox"][0] + 1 < fv < l["bbox"][2] - 1 for l in tlines)]
+            if len(cands) == 1:
+                compte("separation-recalee-sur-filet")
+                out[idx] = cands[0]
+                unused.remove(cands[0])
+                moved_far = True
+            elif not vertical_at(inside, x):
+                vals = [l for l in crossed if is_value(clean_cell(l["text"]))]
+                if len(vals) >= 2:
+                    mx = max(l["bbox"][2] for l in vals)
+                    after = [l for l in tlines if l["bbox"][0] > mx]
+                    if after:
+                        mn = min(l["bbox"][0] for l in after)
+                        mid = round((mx + mn) / 2, 1)
+                        if mn - mx >= 4 and lo < mid < hi \
+                                and not any(l["bbox"][0] + 1 < mid < l["bbox"][2] - 1 for l in tlines):
+                            compte("separation-recalee-sur-filet")
+                            out[idx] = mid
+                            moved_far = True
+        out = sorted(out)
+    return out, moved_far
 
 
 def on_x_value(a, b):
@@ -696,12 +764,16 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
     avait déjà raison, ou si les filets ne bornent pas les rangées (filets d'en-tête seulement).
     """
     bx0, by0, bx1, by1 = t.bbox
+    hs, vs = segments or thin_segments(page)
+    ext = [h.x1 for h in hs if by0 - 2 <= (h.y0 + h.y1) / 2 <= by1 + 2
+           and h.x0 >= bx0 - 3 and h.x0 <= bx1 and 2 < h.x1 - bx1 <= 40]
+    if len(ext) >= 2:
+        bx1 = max(ext)
     width = bx1 - bx0
     seps = column_separators(t)
     if not seps:
         return None
-    hs, vs = segments or thin_segments(page)
-    seps = snap_separators(seps, vs, by0, by1)
+    seps, moved_far = snap_separators(seps, vs, by0, by1, body_lines, bx0, bx1)
     spans = collections.defaultdict(list)
     for r in hs:
         if r.x1 > bx0 - 2 and r.x0 < bx1 + 2:
@@ -801,7 +873,7 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
         rows = band_rows(page, body_lines, edges, cols, present, min_height=3)
         return {"rows": above + rows + below,
                 "rect": pymupdf.Rect(bx0, min(top, by0), bx1, max(high, by1))}
-    if not above:
+    if not above and not moved_far:
         # Un filet partiel dans une bande sépare des sous-rangées voulues : PyMuPDF a raison.
         if any(r.width >= 30 and r.x0 >= bx0 - 2 and r.x1 <= bx1 + 2 and a + 2 < (r.y0 + r.y1) / 2 < b - 2
                for r in hs for a, b in zip(edges, edges[1:])):
@@ -811,14 +883,14 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
         if not (len(native) <= GRID_MAX_MERGE * len(rows) and len(rows) < len(native)):
             return None
     rows = band_rows(page, body_lines, edges, cols, present, min_height=3)
-    if not above:
+    if not above and not moved_far:
         n_nat = sum(1 for r in native if any(is_value(c) for c in r[1:]))
         n_grd = sum(1 for r in rows if any(is_value(c) for c in r[1:]))
         if n_nat >= 3 and 2 * n_grd <= n_nat:
             return None
         clean_nat = nested_cells(t, [[clean_cell(c) for c in r] for r in native])
-        if any(sum(1 for r in clean_nat if c < len(r) and is_value(r[c])) >= 3
-               and not any(c < len(r) and is_value(r[c]) for r in rows)
+        if any((n_c := sum(1 for r in clean_nat if c < len(r) and is_value(r[c]))) >= 3
+               and 2 * sum(1 for r in rows if c < len(r) and is_value(r[c])) < n_c
                for c in range(1, len(cols) - 1)):
             return None
     return {"rows": above + rows, "rect": pymupdf.Rect(bx0, min(top, by0), bx1, by1)}
