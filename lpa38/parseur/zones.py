@@ -42,13 +42,16 @@ def mark_running_header(all_lines, heights):
         if not head:
             return []
         bottom = max(l["bbox"][3] for l in head)
-        out, rank, top = [], -1, None
+        out, rank, top, prev_sz = [], -1, None, None
         for l in sorted((l for l in lines if zone(l, h) == "corps"), key=lambda l: l["bbox"][1]):
             if l["bbox"][1] - bottom > RUNNING_HEADER_GAP or l["bbox"][3] > actif().running_header_limit:
                 break
+            sz = round(l["size"], 1)
             if top is None or l["bbox"][1] - top > 1:  # nouvelle rangée de l'en-tête
-                rank, top = rank + 1, l["bbox"][1]
-            out.append(((rank, round(l["size"], 1)), l))
+                if sz != prev_sz:  # suite d'une ligne trop longue : même niveau d'en-tête
+                    rank += 1
+                top, prev_sz = l["bbox"][1], sz
+            out.append(((rank, sz), l))
             bottom = max(bottom, l["bbox"][3])
         return out
 

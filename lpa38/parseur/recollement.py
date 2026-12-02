@@ -45,10 +45,23 @@ def merge_tables_across_pages(prev_items, items):
         return items
     pt, ct = prev["tableau"], cur["tableau"]
     width = lambda t: max([len(r) for r in t["en_tetes"] + t["lignes"]] or [0])
+    same_cols = lambda a, b: a == b or (len(a) == len(b) and all(sorted(x.split()) == sorted(y.split()) for x, y in zip(a, b)))
     if width(pt) != width(ct):
-        return items
+        # une colonne entièrement vide (artefact de grille) sur une des deux pages empêche le recollement
+        keep = lambda t: [j for j in range(width(t)) if any(r[j] for r in t["en_tetes"] + t["lignes"] if j < len(r))]
+        kp, kc = keep(pt), keep(ct)
+        if len(kp) != len(kc) or not kp:
+            return items
+        pcols = [pt["colonnes"][j] for j in kp if j < len(pt["colonnes"])]
+        ccols = [ct["colonnes"][j] for j in kc if j < len(ct["colonnes"])]
+        if not (ct["en_tetes"] and pcols and same_cols(ccols, pcols)):
+            return items
+        for t, ks in ((pt, kp), (ct, kc)):
+            t["en_tetes"] = [[r[j] if j < len(r) else "" for j in ks] for r in t["en_tetes"]]
+            t["lignes"] = [[r[j] if j < len(r) else "" for j in ks] for r in t["lignes"]]
+            t["colonnes"] = [t["colonnes"][j] if j < len(t["colonnes"]) else "" for j in ks]
     rows = list(ct["lignes"])
-    same_head = bool(ct["en_tetes"]) and ct["colonnes"] == pt["colonnes"]
+    same_head = bool(ct["en_tetes"]) and same_cols(ct["colonnes"], pt["colonnes"])
     if ct["en_tetes"] and not same_head:
         # En-tête répété suivi de la fin d'une cellule de la page précédente, prise à tort pour une
         # rangée d'en-tête : on garde l'en-tête répété, la suite retourne aux lignes.

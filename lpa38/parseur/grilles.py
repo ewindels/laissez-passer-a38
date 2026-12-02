@@ -55,16 +55,17 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
     for a, b in zip(edges, edges[1:]):
         lines = band_lines(body_lines, a, b, cols[0], cols[-1]) if b - a >= min_height else []
         if lines:
-            split = stacked_rows(lines, cols, present(a, b))
+            pres = present(a, b)
+            split = stacked_rows(lines, cols, pres)
             if split:
                 if labelled:
                     compte("rangees-empilees-separees")
                 rows += split
-            elif labelled and (split := labelled_rows(lines, cols, present(a, b))):
+            elif labelled and (split := labelled_rows(lines, cols, pres)):
                 compte("rangees-par-montants")
                 rows += split
             else:
-                rows.append(_band_row(page, lines, cols, present(a, b)))
+                rows.append(_band_row(page, lines, cols, pres))
     return rows
 
 
@@ -126,13 +127,45 @@ def labelled_rows(lines, cols, present=None):
         xm = (l["bbox"][0] + l["bbox"][2]) / 2
         return next((cols.index(a) for a, b in zip(bounds, bounds[1:]) if a - 1 <= xm < b + 1), None)
 
-    labels, values = [], []
+    number = lambda l: is_value(clean_cell(l["text"])) or re.fullmatch(r"\d{5,}", clean_cell(l["text"]))
+    by_col = {}
     for l in lines:
         j = column(l)
         if j is None:
             return None
-        (labels if j == 0 else values).append((j, l))
-    number = lambda l: is_value(clean_cell(l["text"])) or re.fullmatch(r"\d{5,}", clean_cell(l["text"]))
+        by_col.setdefault(j, []).append(l)
+    # tableau à deux volets (Charges / Produits, Dépenses / Recettes) : une colonne de libellés au
+    # milieu, encadrée de colonnes de montants ; chaque volet se découpe indépendamment
+    ncols = len(cols) - 1
+    mids = [j for j in range(1, ncols - 1) if j in by_col and not any(number(l) for l in by_col[j])
+            and (present is None or cols[j] in present)
+            and any(any(number(l) for l in by_col.get(c, ())) for c in range(1, j))
+            and any(any(number(l) for l in by_col.get(c, ())) for c in range(j + 1, ncols))]
+    if len(mids) == 1:
+        mid = mids[0]
+        l_lines = [l for j, ls in by_col.items() if j < mid for l in ls]
+        r_lines = [l for j, ls in by_col.items() if j >= mid for l in ls]
+        lcols, rcols = cols[:mid + 1], cols[mid:]
+        lpres = [x for x in present if x < cols[mid]] if present is not None else None
+        rpres = [x for x in present if x > cols[mid]] if present is not None else None
+        lrows = stacked_rows(l_lines, lcols, lpres) or labelled_rows(l_lines, lcols, lpres)
+        rrows = stacked_rows(r_lines, rcols, rpres) or labelled_rows(r_lines, rcols, rpres)
+        if not lrows and not rrows:
+            return None
+        def single(start, width):
+            row = [""] * width
+            for j in range(start, start + width):
+                if j in by_col:
+                    row[j - start] = join_lines(clean_cell(l["text"]) for l in sorted(by_col[j], key=lambda l: l["bbox"][1]))
+            return [row]
+        lrows = lrows or single(0, mid)
+        rrows = rrows or single(mid, ncols - mid)
+        n = max(len(lrows), len(rrows))
+        return [(lrows[k] if k < len(lrows) else [""] * mid)
+                + (rrows[k] if k < len(rrows) else [""] * (ncols - mid)) for k in range(n)]
+
+    labels = [(0, l) for l in by_col.get(0, ())]
+    values = [(j, l) for j, ls in by_col.items() if j > 0 for l in ls]
     # l'en-tête pris dans la même cellule (« 2009 », « % Evolution ») : au-dessus de tout montant
     first = min((l["bbox"][1] for _, l in values if number(l)), default=None)
     if first is None:
@@ -207,7 +240,8 @@ def labelled_rows(lines, cols, present=None):
                 groups.append(([l], near))
         got = [id(g[1]) for g in groups[start:] if g[1] is not None]
         if len(got) != len(inside) or len(set(got)) != len(got):
-            return None  # un montant sans libellé, ou un libellé coupé par un intertitre
+            groups = []  # un montant sans libellé, ou un libellé coupé par un intertitre
+            break
     rows, used = [], 0
     for c, level in groups:
         used += level is not None
@@ -219,6 +253,22 @@ def labelled_rows(lines, cols, present=None):
     # les rangées sans montant sont des intertitres : moins nombreuses que les rangées à montants
     # (sinon, ce sont les paragraphes d'une description : « Textes législatifs », « Organismes… »)
     if used != len(levels) or len(rows) - used > used:
+        # un seul libellé (ex. une action) en face de plusieurs hauteurs de montants empilés
+        # (Prévision / Consommation) : on sépare par hauteur de montant
+        if not head and len(labels) < len(levels) and all(number(l) for _, l in values) \
+                and any(sum(1 for j2, _ in values if j2 == j) >= 2 for j, _ in values):
+            by_lvl = [[] for _ in levels]
+            for _, l in sorted(labels, key=lambda v: v[1]["bbox"][1]):
+                k = 0 if len(labels) == 1 else min(range(len(levels)), key=lambda m: abs(levels[m][0] - l["bbox"][1]))
+                by_lvl[k].append(l)
+            rows = []
+            for k, level in enumerate(levels):
+                text = join_lines(clean_cell(l["text"]) for l in sorted(by_lvl[k], key=lambda l: (round(l["bbox"][0] / 3), l["bbox"][1])))
+                row = [text] + [""] * (len(cols) - 2)
+                for j, v in level[1].items():
+                    row[j] = v
+                rows.append(row)
+            return rows
         return None
     if head:
         top = [""] * (len(cols) - 1)
@@ -229,26 +279,75 @@ def labelled_rows(lines, cols, present=None):
 
 
 def split_stacked(t, rows, body_lines):
-    """`stacked_rows` sur les rangées lues par PyMuPDF : chaque rangée est bornée par ses cellules."""
+    """`stacked_rows` sur les rangées lues par PyMuPDF : chaque rangée est bornée par ses cellules.
+    Les rangées liées par une cellule fusionnée en hauteur forment un bloc découpé d'un seul tenant
+    s'il donne plus de rangées que PyMuPDF n'en a lu."""
     cells = [c for c in t.cells if c]
-    bands = sorted({(round(c[1], 1), round(c[3], 1)) for c in cells})
-    xs = sorted({round(c[0], 1) for c in cells})
-    if len(bands) != len(rows) or len(xs) != t.col_count or any(len(r) != t.col_count for r in rows) \
-            or any(b[0] < a[1] - 1 for a, b in zip(bands, bands[1:])):
+    ys, xs = [], []
+    for c in cells:
+        for y in (c[1], c[3]):
+            if not any(abs(y - u) <= 1.5 for u in ys):
+                ys.append(y)
+        if not any(abs(c[0] - u) <= 1.5 for u in xs):
+            xs.append(c[0])
+    ys.sort()
+    xs.sort()
+    if len(ys) - 1 != len(rows) or len(xs) != t.col_count or any(len(r) != t.col_count for r in rows):
         return rows
     cols = xs + [round(t.bbox[2], 1)]
+    cuts = [i for i, y in enumerate(ys) if not any(c[1] < y - 1.5 and c[3] > y + 1.5 for c in cells)]
+    def _nchars(rs):
+        return sum(len(re.sub(r"\s+", "", c or "")) for r in rs for c in r)
+
+    def _unmerge_numbers(r, ls):
+        """Deux montants dans des colonnes voisines sans filet vertical (rangée Total grisée) que
+        PyMuPDF a fondus dans une cellule suivie de cellules vides : chacun retrouve sa colonne."""
+        if not ls or "" not in r:
+            return r
+        nr, changed = list(r), False
+        k = 0
+        while k < len(nr):
+            if nr[k] and k + 1 < len(nr) and nr[k + 1] == "":
+                m = k + 1
+                while m < len(nr) and nr[m] == "":
+                    m += 1
+                sub = [l for l in ls if cols[k] - 2 <= (l["bbox"][0] + l["bbox"][2]) / 2 < cols[m] + 2]
+                if len(sub) >= 2 and all(is_value(clean_cell(l["text"])) for l in sub):
+                    placed = {}
+                    for l in sub:
+                        xm = (l["bbox"][0] + l["bbox"][2]) / 2
+                        c = next((c for c in range(k, m) if cols[c] - 1 <= xm < cols[c + 1] + 1), None)
+                        if c is None or c in placed or l["bbox"][0] + 3 < cols[c] or l["bbox"][2] - 3 > cols[c + 1]:
+                            placed = None
+                            break
+                        placed[c] = clean_cell(l["text"])
+                    if placed and len(placed) >= 2:
+                        for c in range(k, m):
+                            nr[c] = placed.get(c, "")
+                        changed = True
+                k = m
+            else:
+                k += 1
+        if changed:
+            compte("montants-fusionnes-separes")
+        return nr
+
     out = []
-    for r, (a, b) in zip(rows, bands):
-        lines = band_lines(body_lines, a, b, cols[0], cols[-1]) if any(r) else []
+    for i, j in zip(cuts, cuts[1:]):
+        chunk = rows[i:j]
+        lines = band_lines(body_lines, ys[i], ys[j], cols[0], cols[-1]) if any(any(r) for r in chunk) else []
+        need = _nchars(chunk) - 2
         split = stacked_rows(lines, cols) if lines else None
-        if split:
+        if split and len(split) > len(chunk) and _nchars(split) >= need:
             compte("rangees-empilees-separees")
             out += split
-        elif lines and (split := labelled_rows(lines, cols)):
+        elif lines and (split := labelled_rows(lines, cols)) and len(split) > len(chunk) and _nchars(split) >= need:
             compte("rangees-par-montants")
             out += split
+        elif len(chunk) == 1:
+            out.append(_unmerge_numbers(chunk[0], lines))
         else:
-            out.append(r)
+            out += chunk
     return out
 
 
