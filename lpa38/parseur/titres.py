@@ -5,6 +5,7 @@ import re
 
 from .geometrie import centre_in
 from .profil import actif
+from .regles import compte
 from .zones import zone
 
 
@@ -33,6 +34,36 @@ SECTION_RANKS = re.compile(r"^\d{1,2}(\.\d{1,2})+\.?(\s|(?=[A-ZÀÂÇÉÈÊÎÔ�
 SECTION_NUMBER = re.compile(r"^\d{1,2}(\.\d{1,2})+\.?\s*[A-ZÀÂÇÉÈÊÎÔÛ]")
 
 
+def _small_caps_size(ln):
+    """Taille nominale d'une ligne en petites capitales (initiales et espaces à la taille nominale,
+    lettres en capitales réduites ~80 %), quand le plus long span de la ligne est réduit ; sinon None."""
+    spans = ln.get("spans")
+    if not spans or len(spans) < 2:
+        return None
+    best = max(spans, key=lambda s: len(s["t"].strip()))
+    small = best["size"]
+    if best["sup"] or small != ln["size"] or not any(c.isupper() for c in best["t"]) or any(c.islower() for c in best["t"]):
+        return None
+    style = (best["b"], best["i"], best["color"])
+    bigs = [s["size"] for s in spans
+            if not s["sup"] and (s["b"], s["i"], s["color"]) == style
+            and s["size"] > small and 0.65 <= small / s["size"] <= 0.88]
+    if not bigs:
+        return None
+    for a, b in zip(spans, spans[1:]):
+        if (b["size"] == small and not a["sup"] and not b["sup"]
+                and (a["b"], a["i"], a["color"]) == (b["b"], b["i"], b["color"]) == style
+                and a["size"] > small and 0.65 <= small / a["size"] <= 0.88
+                and a["t"][-1:].isupper() and b["t"][:1].isupper()
+                and not any(c.islower() for c in b["t"])):
+            return a["size"]
+    if (len(bigs) >= 2 and len(set(bigs)) == 1
+            and all(not any(c.islower() for c in s["t"]) for s in spans if s["size"] == small)
+            and any(s["t"] == " " for s in spans if s["size"] == bigs[0])):
+        return bigs[0]
+    return None
+
+
 class HeadingStyles:
     """Reconnaît les titres et leur niveau.
 
@@ -48,16 +79,29 @@ class HeadingStyles:
         self.others = others  # autres tailles de corps, plus petites (`heading_styles`)
         self.sizes = sizes  # tailles de titres, de la plus grande à la plus petite
 
-    def is_heading_line(self, ln):
-        if ln["size"] >= self.body + 0.7:
+    def _size_matches(self, size, ln):
+        if size >= self.body + 0.7:
             return True
-        return ln["size"] >= min((self.body, *self.others)) - 0.05 and (ln["bold"] or ln["colored"])
+        return size >= min((self.body, *self.others)) - 0.05 and (ln["bold"] or ln["colored"])
+
+    def is_heading_line(self, ln):
+        if self._size_matches(ln["size"], ln):
+            return True
+        sc = _small_caps_size(ln)
+        if sc is not None and self._size_matches(sc, ln):
+            if self.sizes:
+                compte("titre-petites-capitales")
+            return True
+        return False
 
     def level(self, ln):
-        if not self.is_heading_line(ln):
-            return None
+        size = ln["size"]
+        if not self._size_matches(size, ln):
+            size = _small_caps_size(ln)
+            if size is None or not self._size_matches(size, ln):
+                return None
         for i, s in enumerate(self.sizes):
-            if ln["size"] >= s - 0.05:
+            if size >= s - 0.05:
                 return i + 1
         return len(self.sizes) or 1
 
