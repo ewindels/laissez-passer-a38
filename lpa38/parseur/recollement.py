@@ -45,7 +45,9 @@ def merge_tables_across_pages(prev_items, items):
         return items
     pt, ct = prev["tableau"], cur["tableau"]
     width = lambda t: max([len(r) for r in t["en_tetes"] + t["lignes"]] or [0])
-    same_cols = lambda a, b: a == b or (len(a) == len(b) and all(sorted(x.split()) == sorted(y.split()) for x, y in zip(a, b)))
+    same_cols = lambda a, b: a == b or (len(a) == len(b) and (
+        all(sorted(x.split()) == sorted(y.split()) for x, y in zip(a, b))
+        or (any(a) and " ".join(x for x in a if x) == " ".join(y for y in b if y))))
     if width(pt) != width(ct):
         # une colonne entièrement vide (artefact de grille) sur une des deux pages empêche le recollement
         keep = lambda t: [j for j in range(width(t)) if any(r[j] for r in t["en_tetes"] + t["lignes"] if j < len(r))]

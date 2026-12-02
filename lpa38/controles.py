@@ -61,10 +61,22 @@ def _is_group(row):
 
 
 def _is_header(row):
-    """Rangée d'en-tête restée dans les lignes : sans intitulé, des millésimes et du texte, aucun montant."""
+    """Rangée d'en-tête restée dans les lignes : sans intitulé, des millésimes (ou numéros de
+    colonnes 1..9 accompagnés d'un libellé/formule) et du texte, aucun montant ; ou, même avec un
+    intitulé en colonne 0, au moins deux millésimes et aucun montant dans les colonnes de valeurs."""
+    if not row:
+        return False
+    vals = [c.strip() for c in row[1:] if c and c.strip()]
+    if sum(1 for c in vals if ANNEE.match(c)) >= 2 and all(ANNEE.match(c) or value(c) is None for c in vals):
+        return True
     cells = [c.strip() for c in row if c and c.strip()]
-    return (bool(row) and not (row[0] or "").strip() and any(ANNEE.match(c) for c in cells)
-            and all(ANNEE.match(c) or value(c) is None for c in cells))
+    if (row[0] or "").strip() or not cells:
+        return False
+    if any(ANNEE.match(c) for c in cells) and all(ANNEE.match(c) or value(c) is None for c in cells):
+        return True
+    col_idx = lambda c: c.isdigit() and 1 <= int(c) <= 9
+    return (any(col_idx(c) for c in cells) and any(value(c) is None for c in cells)
+            and all(col_idx(c) or value(c) is None for c in cells))
 
 
 def _formula_rows(rows, i):
@@ -228,6 +240,9 @@ def _has_text(cell):
     return bool(c) and c not in ZERO_LIKE and value(c) is None
 
 
+TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
+
+
 def _paired_rows(seg, cols, rows, i):
     """Rangées groupées par 2 (Prévision / Consommation) ou par 3 (Réalisation N-1 / Prévision N /
     Réalisation N) : si les premières de chaque groupe retombent sur `rows[i]` dans au moins deux
@@ -274,6 +289,21 @@ def _paired_rows(seg, cols, rows, i):
                         matched += 1
                 if matched >= 2:
                     return vecs
+    # Tableaux à nomenclature numérotée (actions « 10 », « 15 – … », programmes « 150 / … ») avec
+    # sous-actions (« 10-01 », « 17.02 ») et/ou rangées paires incomplètes : les rangées de premier
+    # niveau (code à 2 ou 3 chiffres sans subdivision) somment au total dans au moins deux colonnes.
+    tops = [x for x in num_rows if TOP_CODE.match((x[0] or "").strip())]
+    if 2 <= len(tops) < len(num_rows):
+        matched = 0
+        for c in cols:
+            tv = value(total_row[c]) if c < len(total_row) else None
+            if tv is None:
+                continue
+            s, n = _sum(tops, c)
+            if s is not None and n >= 2 and _close(s, tv, n):
+                matched += 1
+        if matched >= 2:
+            return tops
     return None
 
 
@@ -289,6 +319,11 @@ def _detail_prefix(seg, row_label):
     prefix = " ".join(words[:3])
     rest = [clean(row_label(x)) for x in seg[1:] if row_label(x).strip()]
     return bool(rest) and all(s.startswith(prefix) for s in rest)
+
+
+ECART = re.compile(r"(?i)\bécarts?\b")
+Y_C_FDC = re.compile(r"(?i)y\.?\s*c\.?\s*fdc")
+PREVU_LFI = re.compile(r"(?i)pr[ée]vue?s?\s+en\s+lfi")
 
 
 def totaux_tableaux(blocks, known=()):
@@ -312,7 +347,8 @@ def totaux_tableaux(blocks, known=()):
         cols_titres = b["tableau"].get("colonnes") or []
         since_group = since_total = 0
         for i, r in enumerate(rows):
-            if TOTAL.match(_label(r)):
+            if TOTAL.match(_label(r)) and not ECART.search(_label(r)):
+                lbl_tot = _label(r)
                 cols = [j for j in range(1, len(r)) if value(r[j]) is not None
                         and not MOYENNE.search(cols_titres[j] if j < len(cols_titres) else "")
                         and not RATIO.search(cols_titres[j] if j < len(cols_titres) else "")]
@@ -324,7 +360,9 @@ def totaux_tableaux(blocks, known=()):
                 for j in range(1, len(r)):
                     tv = value(r[j])
                     col_title = cols_titres[j] if j < len(cols_titres) else ""
-                    if tv is None or MOYENNE.search(col_title) or RATIO.search(col_title):
+                    fdc_title = col_title or (cols_titres[j - 1] if j > 0 and j - 1 < len(cols_titres) else "")
+                    if tv is None or MOYENNE.search(col_title) or RATIO.search(col_title) \
+                            or (PREVU_LFI.search(lbl_tot) and not Y_C_FDC.search(lbl_tot) and Y_C_FDC.search(fdc_title)):
                         continue
                     if formula is not None:
                         # total à formule : la somme des rangées qu'il nomme
@@ -375,11 +413,17 @@ def totaux_tableaux(blocks, known=()):
                             pv = value(prev[j]) if j < len(prev) else None
                             if pv is not None and _close(s + pv, tv, n + 1):
                                 ok = True
-                            elif pv is not None:
+                            elif pv is not None and len(seg) >= 2 and (lv := value(seg[-1][j])) is not None \
+                                    and _close(s, 2 * lv, n) and _close(pv + lv, tv, 2):
+                                ok = True  # dernière rangée du segment = sous-total des précédentes, ajouté au total précédent
+                            else:
                                 # cellule fusionnée horizontalement (ex. « hors titre 2 » couvrant les titres 3 à 7)
+                                beg = j
+                                while beg > 1 and not (r[beg - 1] or "").strip():
+                                    beg -= 1
                                 end = next((c for c in range(j + 1, len(r)) if (r[c] or "").strip()), len(r))
-                                if end > j + 1:
-                                    pvals = [value(prev[c]) for c in range(j, min(end, len(prev))) if value(prev[c]) is not None]
+                                if end > beg + 1:
+                                    pvals = [value(prev[c]) for c in range(beg, min(end, len(prev))) if value(prev[c]) is not None]
                                     if len(pvals) >= 2 and _close(s + sum(pvals), tv, n + len(pvals)):
                                         ok = True
                         if not ok and prev is not None and start == since_total and _detail_prefix(seg, row_label):
@@ -403,21 +447,52 @@ def totaux_tableaux(blocks, known=()):
                                     sp, np = _sum(pr, j)
                                     if sp is not None and _close(sp, tv, max(np, 1)):
                                         ok = True
-                        if not ok and n >= 2 and j in side_cols:
-                            for sz in (False, True):
-                                key = (start, tuple(side_cols), sz)
-                                if key not in collapsed:
-                                    collapsed[key] = _collapse(seg, side_cols, sz)
-                                vs = [v[side_cols.index(j)] for v in collapsed[key]]
-                                if None not in vs and sum(1 for x in vs if x) < n:
-                                    if _close(sum(vs), tv, max(sum(1 for x in vs if x), 1)):
-                                        ok = True
+                        if not ok and len(side_cols) >= 2 and j in side_cols:
+                            ptkey = ("paired_tot", start, tuple(side_cols))
+                            if ptkey not in collapsed:
+                                mate = None
+                                for i2 in range(i + 1, min(i + 6, len(rows))):
+                                    lbl2 = (rows[i2][0] or "").strip()
+                                    if lbl2 and not TOTAL.search(lbl2):
+                                        continue
+                                    matched = 0
+                                    for c in side_cols:
+                                        tv1 = value(r[c]) if c < len(r) else None
+                                        tv2 = value(rows[i2][c]) if c < len(rows[i2]) else None
+                                        sc, nc = _sum(seg, c)
+                                        if tv1 is not None and tv2 is not None and sc is not None and nc >= 2 and _close(sc, tv1 + tv2, nc):
+                                            matched += 1
+                                    if matched >= 2:
+                                        mate = rows[i2]
                                         break
-                                    if prev is not None and start == since_total:
-                                        pv = value(prev[j]) if j < len(prev) else None
-                                        if pv is not None and _close(sum(vs) + pv, tv, max(sum(1 for x in vs if x), 1) + 1):
+                                collapsed[ptkey] = mate
+                            mate = collapsed[ptkey]
+                            if mate is not None:
+                                tv2 = value(mate[j]) if j < len(mate) else None
+                                if tv2 is not None and _close(s, tv + tv2, n):
+                                    ok = True
+                        if not ok and n >= 2 and j in side_cols:
+                            seg_dont = [x for x in rows[start:i] if not TOTAL.match(row_label(x))
+                                        and not INCLUS.search(row_label(x)) and not RATIO.search(row_label(x))
+                                        and not _is_group(x) and not _is_header(x)]
+                            cands = [(seg, "")] + ([(seg_dont, "dont")] if len(seg_dont) > len(seg) else [])
+                            for cand, tag in cands:
+                                for sz in (False, True):
+                                    key = (start, tuple(side_cols), sz, tag)
+                                    if key not in collapsed:
+                                        collapsed[key] = _collapse(cand, side_cols, sz)
+                                    vs = [v[side_cols.index(j)] for v in collapsed[key]]
+                                    if None not in vs and sum(1 for x in vs if x) < len(cand):
+                                        if _close(sum(vs), tv, max(sum(1 for x in vs if x), 1)):
                                             ok = True
                                             break
+                                        if prev is not None and start == since_total:
+                                            pv = value(prev[j]) if j < len(prev) else None
+                                            if pv is not None and _close(sum(vs) + pv, tv, max(sum(1 for x in vs if x), 1) + 1):
+                                                ok = True
+                                                break
+                                if ok:
+                                    break
                         if n < 2 and not ok:
                             continue
                         if best is None or ok:
