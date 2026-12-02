@@ -129,7 +129,7 @@ def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, d
     if not local_only:
         flags = ["--checksum", "--progress"] + (["--dry-run"] if dry_run else [])
         uploads = [
-            (os.path.join(main, "archive"), f"{remote}/archive", []),
+            (os.path.join(main, "archive"), f"{remote}/archive", ["--exclude", "**/.env", "--exclude", "**/.DS_Store"]),
             (os.path.join(root, "corpus"), f"{remote}/corpus", []),
             (os.path.join(root, "series"), f"{remote}/series", []),
             (os.path.join(root, "dist", "site"), remote,
