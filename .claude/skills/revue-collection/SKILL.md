@@ -76,4 +76,4 @@ En quelques lignes :
 - les contrôles déterministes à créer ;
 - les commits faits.
 
-Commite ton travail sur master, en commits cohérents, sans pousser. Chaque agent `metteur-au-point` commite ses règles.
+Commite ton travail sur master, en commits cohérents, sans pousser. Chaque agent `metteur-au-point` commite ses règles. Rappelle à l'humain de lancer `lpa38 publier` une fois la revue validée pour publier sur R2 et mettre à jour `.cache/ref/` et `etat-corpus.jsonl`.

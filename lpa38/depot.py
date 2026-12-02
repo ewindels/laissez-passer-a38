@@ -98,7 +98,7 @@ def _rclone(root, args):
 
 
 def sync(root, remote=R2_DEFAUT, dry_run=False):
-    """Synchronise `archive/` et `.cache/ref/` (corpus et séries de référence) depuis R2."""
+    """Synchronise `archive/` et `.cache/ref/` depuis R2, puis aligne `corpus/` et `series/` locaux."""
     main = main_root(root)
     ref = ref_root(root)
     flags = ["--checksum", "--progress"] + (["--dry-run"] if dry_run else [])
@@ -110,6 +110,9 @@ def sync(root, remote=R2_DEFAUT, dry_run=False):
         os.makedirs(dst, exist_ok=True)
         print(f"sync : {src} -> {os.path.relpath(dst, main)}")
         _rclone(root, ["sync"] + flags + [src, dst])
+    if not dry_run:
+        _mirror_local(os.path.join(ref, "corpus"), os.path.join(root, "corpus"))
+        _mirror_local(os.path.join(ref, "series"), os.path.join(root, "series"))
 
 
 def _mirror_local(src, dst):

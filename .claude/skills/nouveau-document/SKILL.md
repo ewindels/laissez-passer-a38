@@ -58,4 +58,4 @@ En quelques lignes, à partir de la sortie de `ingerer` :
 - pour une collection : propose la revue de collection (skill `revue-collection`) dans une session à part ;
 - les commits faits.
 
-Commite ton travail sur master, en commits cohérents (le catalogue et la sortie des documents entrés, puis les corrections), sans pousser.
+Commite ton travail sur master, en commits cohérents (catalogue, corrections, signalements, règles éventuelles), sans pousser. `corpus/` et `series/` ne sont pas versionnés dans git : rappelle à l'humain de lancer `lpa38 publier` (pousse sur R2 et met à jour `.cache/ref/` et `etat-corpus.jsonl`) une fois la session validée.
