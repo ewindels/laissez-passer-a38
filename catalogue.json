@@ -1342,7 +1342,8 @@
         "texte_integral": true
       },
       "parseur": "",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "repere": true
     },
     {
       "id": "plr-2025-rap-recherche",
@@ -1363,7 +1364,8 @@
         "texte_integral": true
       },
       "parseur": "",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "repere": true
     },
     {
       "id": "plf-2006-pap-recherche",
@@ -1489,7 +1491,8 @@
         "texte_integral": true
       },
       "parseur": "",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "repere": true
     },
     {
       "id": "plf-2012-pap-recherche",
@@ -1930,7 +1933,8 @@
         "texte_integral": true
       },
       "parseur": "",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "repere": true
     },
     {
       "id": "plr-2012-rap-recherche",
