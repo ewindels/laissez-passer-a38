@@ -1292,6 +1292,27 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+    },
+    {
+      "id": "france-strategie-2021-cnepi-cir",
+      "collection": "france-strategie/cnepi",
+      "titre": "Évaluation du crédit d'impôt recherche",
+      "sous_titre": "Avis de la Commission nationale d'évaluation des politiques d'innovation (CNEPI)",
+      "emetteur": "france-strategie",
+      "millesime": 2021,
+      "type": "rapport-evaluation",
+      "date_publication": "2021-06-01",
+      "page_publication": "https://www.strategie-plan.gouv.fr/publications/evaluation-credit-dimpot-recherche-rapport-cnepi-2021",
+      "url_pdf": "https://www.strategie-plan.gouv.fr/files/files/Publications/2021/0601%20CNEPI/fs-2021-rapport-cnepi-cir-juin.pdf",
+      "recupere_le": "2026-12-02",
+      "fichier_local": "archive/sources/credit-impot-recherche/fs-2021-rapport-cnepi-cir.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }
