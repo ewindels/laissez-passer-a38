@@ -3,7 +3,8 @@
     page <doc-id> <n> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
                                                 une page : couverture, blocs, tableaux ; texte brut, lignes avec
                                                 position et style, filets dessinés (pour une règle du parseur)
-    diff-corpus [<doc-id>…] [--max n]           ce que la sortie a changé depuis le dernier commit, blocs appariés par contenu
+    diff-corpus [<doc-id>…] [--repere] [--max n]
+                                                ce que la sortie a changé depuis la référence (.cache/ref/), blocs appariés par contenu
 
 `catalogue_ajouter` sert à `lpa38 ingerer`.
 """
@@ -13,7 +14,6 @@ import difflib
 import json
 import os
 import re
-import subprocess
 import sys
 
 from . import depot, signalements, sortie
@@ -139,12 +139,9 @@ def _window(a, b, before=30, after=50):
 
 
 def _ref_read(root, rel):
-    """Lit un fichier de référence dans `.cache/ref/` (sinon `git show HEAD:` en secours)."""
+    """Lit un fichier de référence dans `.cache/ref/`."""
     p = os.path.join(depot.ref_root(root), rel)
-    if os.path.exists(p):
-        return open(p).read()
-    r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=root, capture_output=True, text=True)
-    return r.stdout if r.returncode == 0 else None
+    return open(p).read() if os.path.exists(p) else None
 
 
 def _rows_diff(old, new, label, out, limit):
@@ -166,7 +163,7 @@ def _rows_diff(old, new, label, out, limit):
                    f"{[_short(list(r), 60) for r in old[i1:i2]][:3]} -> {[_short(list(r), 60) for r in new[j1:j2]][:3]}")
 
 
-_ID = re.compile(r"^p\d{3}-[a-z]\d+(?:-x\d+(?:-\d+)?)?$")
+_ID = re.compile(r"^p\d{3}-[yt]\d+(?:-x\d+(?:-\d+)?)?$")
 
 
 def _ids(v, f):
@@ -229,7 +226,7 @@ def _diff_tableau(label, ta, tb, out, counts):
 
 
 def diff_corpus(entries, root, doc_dir, limit=None):
-    """Ce que la sortie a changé depuis la référence (`.cache/ref/`, sinon dernier commit). Les blocs sont
+    """Ce que la sortie a changé depuis la référence (`.cache/ref/`). Les blocs sont
     appariés par contenu : une renumérotation seule est comptée, pas listée. Tout le reste est à relire."""
     total = 0
     for entry in entries:

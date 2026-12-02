@@ -39,7 +39,7 @@ Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère
 Pour chaque règle :
 1. Écris-la de façon générale, à l'endroit que dit `docs/parseur.md`. Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
 2. Reconstruis **tous** les documents (`lpa38 build`).
-3. Lis `lpa38 diff-corpus` **en entier** : la sortie commitée fait foi. Chaque changement, dans chaque document, doit améliorer la sortie ; sinon, resserre la règle. Les blocs seulement renumérotés sont comptés, pas listés. Quand la règle déplace un identifiant cité ailleurs, mets à jour les fichiers des autres documents (corrections, signalements) : c'est de l'entretien.
+3. Lis `lpa38 diff-corpus` **en entier** : la sortie de référence fait foi. Chaque changement, dans chaque document, doit améliorer la sortie ; sinon, resserre la règle. Les blocs seulement renumérotés sont comptés, pas listés. Quand la règle déplace un identifiant cité ailleurs, mets à jour les fichiers des autres documents (corrections, signalements) : c'est de l'entretien.
 4. `lpa38 regles` : une règle qui n'agit qu'une fois dans tout le corpus (marquée `?`) se retire.
 
 **Arrête-toi dès que le contrôle est sous son seuil dans tes documents** : `lpa38 build <doc-id>…` le dit (statut et ligne `admission`). Si une édition résiste après tes règles, signale-la et rends la main : un agent neuf reprendra le groupe. En revue de collection, arrête-toi quand l'étiquette est réglée partout où elle agit.

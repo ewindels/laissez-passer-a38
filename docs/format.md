@@ -421,7 +421,7 @@ Le contrôle propre à ce type, `coherence-sommaire` (section 10), compare les a
 
 ## 9. Séries : agréger d'un document à l'autre
 
-Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir des enregistrements (`corpus/`) et d'un référentiel écrit à la main. Comme `corpus/`, elle est versionnée : `git diff series/` montre ce qu'un changement du parseur ou du référentiel lui a fait.
+Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir des enregistrements (`corpus/`) et d'un référentiel écrit à la main. Comme `corpus/`, elle est publiée sur R2 et suivie par empreinte dans `etat-corpus.jsonl`.
 
 ```
 series/<serie>/
@@ -644,7 +644,7 @@ On se pose une question : **ce cas reviendra-t-il dans un autre document ?**
 
 **Un défaut déjà vu se règle, il ne se reconduit pas, mais en revue de collection.** À l'entrée d'un document, un défaut sous les seuils se signale, et on passe au suivant : c'est moins cher de régler un défaut une fois pour dix éditions que dix fois. La revue de collection (skill `revue-collection`) reprend les signalements de tout le corpus : « même défaut qu'en 2022 » y est la preuve qu'il revient, donc qu'il faut une règle. On la vérifie sur tous les documents qu'elle touche, et on relit tout ce qu'elle change (`lpa38 diff-corpus`), et on met à jour ce qui cite un identifiant qui a bougé (corrections, signalements). Changer la sortie d'un document déjà entré est normal, si c'est pour l'améliorer. Un défaut qu'on ne sait pas régler maintenant (trop gros, ou qui demande un choix de format) ne disparaît pas dans un rapport : il devient un signalement `defaut`, dans **chaque** document touché, et on le retire quand il est réglé.
 
-Une règle du parseur ne s'accompagne pas d'un test : la sortie commitée fait foi, et tout changement se relit (plus bas).
+Une règle du parseur ne s'accompagne pas d'un test : la sortie de référence fait foi, et tout changement se relit (plus bas).
 
 ### Les corrections : une surcouche
 

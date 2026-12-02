@@ -437,7 +437,7 @@ def cmd_signaler(a, cat):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="lpa38", epilog="Une cible est un identifiant de bloc (p015-t1) "
+    p = argparse.ArgumentParser(prog="lpa38", epilog="Une cible est un identifiant de bloc (p015-t107) "
                                 "ou un numéro d'enregistrement (110256).")
     sub = p.add_subparsers(metavar="<commande>", required=True)
 
@@ -481,7 +481,7 @@ def main(argv=None):
     c.add_argument("--spans", action="store_true", help="les lignes avec position, taille et police")
     c.add_argument("--filets", action="store_true", help="les traits dessinés")
     c.add_argument("--y", metavar="300-520", help="limite --spans et --filets à une bande de la page")
-    c = cmd("diff-corpus", "ce que la sortie a changé depuis la référence (.cache/ref/, sinon dernier commit), "
+    c = cmd("diff-corpus", "ce que la sortie a changé depuis la référence (.cache/ref/), "
             "bloc par bloc et cellule par cellule (blocs appariés par contenu) ; à lire en entier après toute modification du parseur",
             tous(lambda es, a: outils.diff_corpus(es, ROOT, doc_dir, a.max)), "*")
     c.add_argument("--max", type=int, metavar="n")

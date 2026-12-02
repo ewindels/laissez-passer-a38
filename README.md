@@ -43,7 +43,7 @@ Les documents à construire sont décrits dans `catalogue.json`. Les PDF sources
   .venv/bin/python -m lpa38 voir plf-2026-vm-t2 p017-t1 colonnes
   .venv/bin/python -m lpa38 corriger plf-2026-vm-t2 p017-t1 'colonnes[2]' 'Dépenses fiscales' --motif "…"
   ```
-- **Après un changement du parseur** : tout reconstruire, puis relire `lpa38 diff-corpus`. Contre les régressions, la sortie commitée fait foi.
+- **Après un changement du parseur** : itérer avec `--repere`, puis tout reconstruire et relire `lpa38 diff-corpus`. Contre les régressions, la sortie de référence (`.cache/ref/`) fait foi.
 - **Faire entrer un document ou une collection** : `.venv/bin/python -m lpa38 ingerer plf-{2006..2019}-vm-t2`, sans modèle (chaque édition prend pour modèle l'édition construite la plus proche). Le document finit `conforme`, `admis` (ses avertissements restent sous des seuils) ou `brut` (il faut écrire une règle du parseur). Procédure complète : skill `.claude/skills/nouveau-document/`.
 - **Revue de collection** : le skill `.claude/skills/revue-collection/` règle ensemble les défauts signalés dans plusieurs documents, et relit un échantillon de pages pris dans plusieurs éditions (`lpa38 page <doc-id> <n> --pdf`).
 

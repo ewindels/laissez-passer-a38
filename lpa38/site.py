@@ -274,10 +274,6 @@ def build_site(entries, root):
         out = os.path.join(root, "corpus", e["collection"], e["id"])
         meta, blocks, tables, records = _load(out)
         d = os.path.join(dist, "d", e["id"])
-        shutil.rmtree(os.path.join(d, "pages"), ignore_errors=True)
-        shutil.rmtree(os.path.join(d, "fichiers"), ignore_errors=True)
-        if os.path.exists(os.path.join(d, "source.pdf")):
-            os.remove(os.path.join(d, "source.pdf"))
         os.makedirs(d, exist_ok=True)
         src = depot.source_path(root, e["fichier_local"])
         pdf_url = "../../" + e["fichier_local"]

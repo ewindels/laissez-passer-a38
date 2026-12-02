@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   var PAGES = window.PAGES || {};
-  var PDF_URL = window.PDF_URL || "source.pdf";
+  var PDF_URL = window.PDF_URL;
   var DOC_ID = window.DOC_ID || "tableau";
   var maxPage = Object.keys(PAGES).length;
   var viewer = document.getElementById("viewer");
