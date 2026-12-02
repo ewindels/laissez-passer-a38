@@ -87,10 +87,12 @@ def ecrire_etat(root, cat):
     return path, len(rows)
 
 
-def _rclone(args):
+def _rclone(root, args):
     if not shutil.which("rclone"):
-        sys.exit("rclone est introuvable (ex. `brew install rclone` puis `rclone config` pour le remote R2).")
-    r = subprocess.run(["rclone"] + args)
+        sys.exit("rclone est introuvable (ex. `brew install rclone`).")
+    cfg = os.path.join(main_root(root), ".rclone.conf")
+    cmd = ["rclone"] + (["--config", cfg] if os.path.exists(cfg) else []) + args
+    r = subprocess.run(cmd)
     if r.returncode != 0:
         sys.exit(r.returncode)
 
@@ -107,7 +109,7 @@ def sync(root, remote=R2_DEFAUT, dry_run=False):
     ]:
         os.makedirs(dst, exist_ok=True)
         print(f"sync : {src} -> {os.path.relpath(dst, main)}")
-        _rclone(["sync"] + flags + [src, dst])
+        _rclone(root, ["sync"] + flags + [src, dst])
 
 
 def _mirror_local(src, dst):
@@ -137,7 +139,7 @@ def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, d
             if not os.path.isdir(src):
                 continue
             print(f"publier : {os.path.relpath(src, root)} -> {dst}")
-            _rclone(["sync"] + flags + extra + [src, dst])
+            _rclone(root, ["sync"] + flags + extra + [src, dst])
     if dry_run:
         return 0
     _mirror_local(os.path.join(root, "corpus"), os.path.join(ref, "corpus"))

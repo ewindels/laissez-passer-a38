@@ -13,6 +13,9 @@ archive/
 # Miroir local de référence pour diff-corpus (synchronisé depuis R2)
 .cache/
 
+# Configuration locale rclone pour Cloudflare R2 (secrets, non versionnée)
+.rclone.conf
+
 # Sorties générées (publiées sur R2, non versionnées dans git)
 corpus/
 series/
