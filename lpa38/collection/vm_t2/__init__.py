@@ -227,17 +227,75 @@ def rederiver(rec):
             ref["entite"] = ref["entite"].split(":", 1)[0] + ":" + entity_article(ref["article"])
 
 
+_NON_CODIFIE_DEBUT = re.compile(r"^(?:Loi\b|C du IV|III et C|IV de l|Taux de )", re.I)
+_SEP_ARTICLES = re.compile(r"(?:\s*[,;]\s*(?:et\s+)?|\s+et\s*[,;]?\s+)")
+_DEBUT_ART_CODE_L = re.compile(r"^(?:(?:Article|article|art\.?)\s+)?[LRDA]\.?\s*\d+")
+_DEBUT_ART_NUM = re.compile(r"^(?:(?:Article|article|art\.?)\s+)?(\d+)(?![°.]|(?:er|e|è|ème)\b)")
+
+
+def split_articles(art, prefix):
+    """Découpe une liste d'articles d'un même code (« 244 quater B, 199 ter B, 220 B »,
+    « L. 312-48 et L. 312-54 ») en une chaîne par article, sans couper les subdivisions
+    (« 150 VJ-1°, 2° et 3° », « 81-4° (a, b, c, d et e) », « 278 sexies-I-2, 3 et 4 »)."""
+    s = art.strip()
+    if not s or _NON_CODIFIE_DEBUT.match(s):
+        return [s]
+    if re.search(r"\bde la loi\b", s, re.I) and not re.match(r"^\d+", s):
+        return [s]
+    next_art = _DEBUT_ART_CODE_L if prefix in ("cibs", "lpf", "css") else _DEBUT_ART_NUM
+    depth = []
+    d = 0
+    for ch in s:
+        if ch == "(":
+            d += 1
+        depth.append(d)
+        if ch == ")" and d > 0:
+            d -= 1
+    cuts = []
+    for m in _SEP_ARTICLES.finditer(s):
+        if depth[m.start()] > 0:
+            continue
+        left, rest = s[:m.start()], s[m.end():]
+        if re.search(r"\(abrog[ée]s?\)", left, re.I):
+            continue
+        nm = next_art.match(rest)
+        if not nm:
+            continue
+        if next_art is _DEBUT_ART_NUM and int(nm.group(1)) < 14:
+            continue
+        if re.search(r"Loi\s+n°", left, re.I):
+            continue
+        cuts.append((m.start(), m.end()))
+    if not cuts:
+        return [s]
+    parts, prev = [], 0
+    for a, b in cuts:
+        part = s[prev:a].strip()
+        if part:
+            parts.append(part)
+        prev = b
+    last = s[prev:].strip()
+    if last:
+        parts.append(last)
+    if len(parts) > 1:
+        compte("vm-reference-multi-articles")
+    return parts
+
+
 def parse_reference(raw):
-    """Une référence de fiche : le code cité et l'article. Les espaces insécables (« code\xa0général
-    \xa0des\xa0impôts », PLF 2024) comptent comme des espaces ; `brut` garde le texte imprimé."""
-    flat = re.sub(r"[\xa0\u202f]", " ", raw.strip())
+    """Une référence de fiche : le code cité et un ou plusieurs articles. Les espaces insécables
+    (« code\xa0général\xa0des\xa0impôts », PLF 2024) comptent comme des espaces ; `brut` garde
+    le texte imprimé."""
+    raw = raw.strip()
+    flat = re.sub(r"[\xa0\u202f]", " ", raw)
     for pat, prefix in CODES:
         m = re.match(rf"({pat})\s+(.+)$", flat, re.I)
         if m:
-            art = m.group(2).strip()
-            return [{"brut": raw.strip(), "texte": m.group(1), "article": art,
-                     "entite": f"{prefix}:{entity_article(art)}"}]
-    return [{"brut": raw.strip()}]
+            texte = m.group(1)
+            return [{"brut": raw, "texte": texte, "article": a,
+                     "entite": f"{prefix}:{entity_article(a)}"}
+                    for a in split_articles(m.group(2), prefix)]
+    return [{"brut": raw}]
 
 
 def parse_mission(raw):

@@ -89,7 +89,7 @@
 | Fiche coupée par un changement de page : ses derniers champs, en haut de la page suivante, restés en paragraphes (PLF 2020) | `_card_continuation`, `suite_fiche` (appelé dans `build.py`) | `collection/vm_t2/__init__.py` |
 | Grille du coût : nature imprimée dans une cellule fusionnée sur deux années, ou grille sans rangée de valeurs (PLF 2020) | `_parse_card` | `collection/vm_t2/__init__.py` |
 | Montant, année, bénéficiaires mal interprétés ; « _ » des PLF 2006 à 2008 (`sans-objet`, règle `trait-bas-sans-objet`) ; « đ » pour « ε » au PLF 2006 (`epsilon-mal-encode`) | `parse_amount`, `parse_year`, `parse_beneficiaires` | `collection/vm_t2/__init__.py` |
-| Référence juridique non reconnue (`entite` absente) | `parse_reference` et sa table de codes (`CODES`) | `collection/vm_t2/__init__.py` |
+| Référence juridique non reconnue (`entite` absente) ; liste de plusieurs articles d'un même code découpée en une entrée par article (règle `vm-reference-multi-articles`) | `parse_reference`, `split_articles` et `CODES` | `collection/vm_t2/__init__.py` |
 | Même article, deux `entite` différentes (dont la subdivision entre parenthèses « 150-0 A (I,§3) », PLF 2006 et 2007) | `entity_article`, `_subdivision` | `collection/vm_t2/__init__.py` |
 | Mesures en liste (PLF 2006 à 2019, parseur `voies-et-moyens-t2@2009`) : pages reconnues (un champ « Fiabilité : », « Chiffrage : »… suffit), mesure mal découpée, ligne « non reconnue » | `is_card_page`, `parse_page`, `_close` | `collection/vm_t2_liste/__init__.py` |
 | En-tête de colonnes réimprimé (rubrique, années, « N° de la mesure ») : années lues seules ou dans l'intitulé de colonne (PLF 2006 à 2008), rubrique sur deux lignes | `_is_header_row`, `_header` | `collection/vm_t2_liste/__init__.py` |

@@ -21,7 +21,7 @@ from ...parseur.texte import join_lines, union
 from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone
 from ..vm_t2 import parse_beneficiaires, parse_year, \
-    parse_amount, slug, entity_article, rederiver  # noqa: F401 (rederiver : interface de collection)
+    parse_amount, slug, entity_article, rederiver, split_articles  # noqa: F401 (rederiver : interface de collection)
 from ..vm_t2 import CHAMPS_STABLES, controles, site  # noqa: F401  (contrôles et pages du site de la collection)
 
 # Numéro de la mesure : « 120101 », ou « 12 01 01 » (PLF 2006 à 2008).
@@ -189,14 +189,15 @@ def parse_missions_subsidiaires(raw):
     return out
 
 
-def _reference(label, raw):
+def _references(label, raw):
     m = re.match(r"Réf\. (\S+)", label)
     prefix = REF_CODES.get(m.group(1)) if m else ("cdouanes" if label.startswith("Code des") else None)
     texte = label.rstrip(" :")
-    out = {"brut": raw.strip(), "texte": texte, "article": raw.strip()}
-    if prefix and raw.strip():
-        out["entite"] = f"{prefix}:{entity_article(raw)}"
-    return out
+    raw = raw.strip()
+    if prefix and raw:
+        return [{"brut": raw, "texte": texte, "article": a, "entite": f"{prefix}:{entity_article(a)}"}
+                for a in split_articles(raw, prefix)]
+    return [{"brut": raw, "texte": texte, "article": raw}]
 
 
 def _fill(rec, champs):
@@ -234,7 +235,7 @@ def _fill(rec, champs):
         elif key == "methode_chiffrage":
             rec["methode_chiffrage"] = v or None
         elif key == "reference":
-            rec.setdefault("references", []).append(_reference(c["libelle"], v))
+            rec.setdefault("references", []).extend(_references(c["libelle"], v))
         elif key == "mission_programme":
             rec["mission_programme"] = parse_mission(v)
         elif key == "missions_subsidiaires":
@@ -366,9 +367,10 @@ def references_tables(records, blocks, doc_id):
                 if rec is None or cle in vus.setdefault(n, set()):
                     continue
                 vus[n].add(cle)
-                rec.setdefault("references", []).append(
-                    {"brut": art, "texte": t["colonnes"][0], "article": art,
-                     "entite": f"{prefix}:{entity_article(art)}"})
+                rec.setdefault("references", []).extend(
+                    {"brut": art, "texte": t["colonnes"][0], "article": a,
+                     "entite": f"{prefix}:{entity_article(a)}"}
+                    for a in split_articles(art, prefix))
                 rec.setdefault("sources", {})["references"] = f"{doc_id}#{b['id']}"
                 compte("vm-liste-reference-table-correspondance")
 
