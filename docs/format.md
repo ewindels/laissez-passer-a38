@@ -51,15 +51,15 @@ signalements/
                         ou écart reconnu de la source, question pour l'humain (section 11)
 ```
 
-`corpus/` est entièrement généré : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, écarts reconnus, signalements) vit à côté, et survit à chaque reconstruction.
+`corpus/` et `series/` sont entièrement générés : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, écarts reconnus, signalements, référentiels) vit à côté dans git, et survit à chaque reconstruction.
 
-Toute la sortie normalisée (blocs, Markdown, tableaux, enregistrements, séries) est versionnée dans git : la version commitée est la référence, et chaque changement du parseur se juge sur ce qu'il change dans la sortie (`lpa38 diff-corpus`, section 11). Un fichier par sorte de contenu, pas un par tableau : le dépôt reste lisible. Le CSV de chaque tableau se tire du JSON ; il n'est pas versionné, le site le publie (`fichiers/tableaux/<tableau-id>.csv`).
+Les sorties générées (`corpus/`, `series/`, site HTML) et les PDF (`archive/`) sont publiés dans un même stockage objet (Cloudflare R2, synchronisé par `lpa38 sync` / `lpa38 publier`). Git ne garde que le code, les fichiers écrits à la main, et **`etat-corpus.jsonl`** (une ligne par document et par série : statut, avertissements, empreinte SHA-256). Chaque poste garde un miroir local de référence (`.cache/ref/`), contre lequel `lpa38 diff-corpus` vérifie chaque modification du parseur (section 11). Un fichier par sorte de contenu, pas un par tableau ; le CSV de chaque tableau est généré côté client depuis le HTML.
 
 ### Les fichiers d'origine
 
-Les PDF ne sont pas versionnés dans git : ils sont lourds, binaires et ne changent jamais. Ils sont rangés dans `archive/` (`fichier_local` du catalogue). Chacun est cité par son lien officiel, et vérifié par son empreinte SHA-256.
+Les PDF ne sont pas versionnés dans git : ils sont lourds, binaires et ne changent jamais. Ils sont rangés dans `archive/` (`fichier_local` du catalogue), synchronisés avec R2. Chacun est cité par son lien officiel, et vérifié par son empreinte SHA-256.
 
-Le site copie le PDF à côté de chaque document (`source.pdf`). À côté du texte, il dessine la page d'où vient un passage, avec PDF.js, et surligne le passage grâce à la position du bloc. On ne produit pas d'images des pages.
+Le site sert directement les PDF depuis `archive/` et les fichiers de données depuis `corpus/`, sans les dupliquer. À côté du texte, il dessine la page d'où vient un passage, avec PDF.js, et surligne le passage grâce à la position du bloc. On ne produit pas d'images des pages.
 
 ## 3. Identifiants
 
@@ -76,18 +76,18 @@ Forme générale : `<emetteur>-<millésime>-<sujet>`. Pour une collection annuel
 
 ### Blocs et tableaux
 
-- Bloc : `p<page sur 3 chiffres>-b<rang sur la page>`, par exemple `p061-b04`.
-- Tableau : `p<page>-t<rang>`, par exemple `p021-t1`. Un tableau qui continue sur plusieurs pages garde l'identifiant de sa première page et liste ses pages.
+- Bloc : `p<page sur 3 chiffres>-y<ordonnée arrondie>`, par exemple `p061-y124` (avec `-x<abscisse>` uniquement si deux blocs démarrent au même `y` sur la page).
+- Tableau : `p<page>-t<ordonnée arrondie>`, par exemple `p021-t137`. Un tableau qui continue sur plusieurs pages garde l'identifiant de sa première page et liste ses pages.
 
-Comme le PDF est figé, une adresse liée à la page reste stable, tant que le parseur découpe la page de la même façon.
+Comme le PDF est figé, une adresse liée à sa géométrie reste stable même si le parseur fusionne ou découpe des blocs au-dessus. Même si un bloc fusionne dans celui du dessus, l'ancre `#p061-y124` encode encore la page et la hauteur verticale, et permet au lecteur d'ouvrir la page au bon endroit sans table de redirection.
 
 ### Citer un passage
 
 ```
-plf-2026-vm-t2#p061-b04
+plf-2026-vm-t2#p061-y124
 ```
 
-Sur le site : `d/plf-2026-vm-t2/#p061-b04`.
+Sur le site : `d/plf-2026-vm-t2/#p061-y124`.
 
 ### Les pages tirées des séries
 
@@ -782,14 +782,14 @@ python -m lpa38 signalements [<doc-id>…] [--nature …] [--etiquette …]   # 
 - une incohérence `source` d'un même genre : un contrôle déterministe, avec ses écarts reconnus.
 On retire alors les signalements que le nouvel outil couvre.
 
-### La sortie commitée fait foi
+### La sortie de référence fait foi
 
-Toute la sortie est dans git. La dernière version commitée est la référence : c'est la meilleure qu'on ait, sinon on aurait gardé une version antérieure. **Tout changement de la sortie se relit** : on ne laisse passer aucune régression, qu'un test la couvre ou non.
+Le dernier état publié, synchronisé en local dans `.cache/ref/` (`lpa38 sync`), est la référence (et `etat-corpus.jsonl` en garde les statuts et empreintes dans git). **Tout changement de la sortie se relit** : on ne laisse passer aucune régression, qu'un test la couvre ou non.
 
-Après toute modification du parseur, on reconstruit tout, puis on lit `lpa38 diff-corpus` **en entier**. La commande apparie les blocs par leur contenu, pas par leur identifiant : une règle qui fusionne un bloc renumérote ceux qui suivent (`p011-b06` devient `p011-b05`), et ces blocs-là sont seulement comptés. Il ne reste que les vrais changements, bloc par bloc et cellule par cellule. Chacun doit améliorer la sortie ; sinon, on resserre la règle. En cas de doute, `lpa38 page <doc-id> <n> --pdf` montre le texte du PDF.
+Pour itérer vite sur une règle du parseur, on commence par les documents repères du catalogue (`"repere": true`) : `lpa38 build --repere` puis `lpa38 diff-corpus --repere`. Avant de publier, on reconstruit tout, puis on lit `lpa38 diff-corpus` **en entier**. La commande apparie les blocs par leur contenu, pas par leur identifiant : un bloc qui change d'identifiant sans autre changement est seulement compté. Il ne reste que les vrais changements, bloc par bloc et cellule par cellule. Chacun doit améliorer la sortie ; sinon, on resserre la règle. En cas de doute, `lpa38 page <doc-id> <n> --pdf` montre le texte du PDF. Une fois validé, `lpa38 publier` pousse les deltas sur R2 et met à jour `.cache/ref/` et `etat-corpus.jsonl`.
 
 ```bash
-python -m lpa38 diff-corpus [<doc-id>…] [--max n]
+python -m lpa38 diff-corpus [<doc-id>…] [--repere] [--max n]
 ```
 
 La relecture d'un échantillon de pages se fait en revue de collection (skill `revue-collection`).

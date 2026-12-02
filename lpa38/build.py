@@ -54,14 +54,25 @@ def _image_in_body(page):
 
 
 def assign_ids(items, pno):
-    nb = nt = 0
+    seen = set()
     for it in items:
-        if it["type"] == "tableau":
-            nt += 1
-            it["id"] = f"p{pno:03d}-t{nt}"
+        bb = it.get("bbox") or [0, 0, 0, 0]
+        y, x = max(0, round(bb[1])), max(0, round(bb[0]))
+        kind = "t" if it["type"] == "tableau" else "y"
+        base = f"p{pno:03d}-{kind}{y:03d}"
+        if base not in seen:
+            bid = base
         else:
-            nb += 1
-            it["id"] = f"p{pno:03d}-b{nb:02d}"
+            cand = f"{base}-x{x:03d}"
+            if cand not in seen:
+                bid = cand
+            else:
+                k = 2
+                while f"{cand}-{k}" in seen:
+                    k += 1
+                bid = f"{cand}-{k}"
+        seen.add(bid)
+        it["id"] = bid
         it["page"] = pno
 
 

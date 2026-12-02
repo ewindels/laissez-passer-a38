@@ -16,9 +16,7 @@
 
 ## Publication
 
-- **Un site public**, avec une adresse stable par passage (`…/d/plf-2026-vm-t2#p061-b04`) et un `llms.txt` qui liste les collections et chaque `texte.md`.
-- **Un miroir des PDF** hors git (publication GitHub ou stockage objet), sous le nom `<doc-id>.pdf`, vérifié par l'empreinte : un secours si le lien officiel casse.
-- **Des redirections d'identifiants** (`redirections.json`), quand une version du parseur découpe une page autrement : aucune citation ne doit casser.
+- **Un site public**, avec une adresse stable par passage (`…/d/plf-2026-vm-t2/#p061-y124`) et un `llms.txt` qui liste les collections et chaque `texte.md`.
 - **Un statut `relu`** : un humain a comparé l'extraction au PDF. Le site connaît le libellé ; rien ne le produit.
 - **Des schémas JSON** de chaque fichier du format.
 
@@ -62,7 +60,3 @@ L'idée d'ensemble : une encyclopédie du budget. Une page par document, mais au
 - Les chiffres cités dans le texte (« 93,4 Md€ en 2017 »), avec leur bloc.
 - Un contrôle `somme-mission`, comme `somme-impot`, par la mission de chaque fiche.
 - Le tableau du PLF 2009 qui répartit le coût et le nombre de mesures selon leur origine (existantes, créées, proposées, modifiées), imprimé une seule fois : non repris.
-
-## Questions
-
-- **Taille du dépôt.** Toute la sortie est versionnée. À environ 45 000 pages, quelques centaines de Mo de texte : à surveiller.

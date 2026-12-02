@@ -1,9 +1,7 @@
 """Lire et écrire les tableaux d'un document construit (`corpus/<collection>/<doc-id>/tableaux.jsonl`).
 
-Un tableau par ligne, dans l'ordre des blocs. Le CSV n'est pas versionné : il se tire du JSON
-(`write_csv`), pour le site (`dist/site/d/<doc-id>/fichiers/tableaux/`).
+Un tableau par ligne, dans l'ordre des blocs. Sur le site, le CSV se génère côté client depuis le HTML.
 """
-import csv
 import json
 import os
 
@@ -28,12 +26,3 @@ def write_tables(out, tables):
     with open(os.path.join(out, TABLES), "w") as f:
         for t in tables:
             f.write(json.dumps(t, ensure_ascii=False) + "\n")
-
-
-def write_csv(t, path):
-    with open(path, "w", newline="") as f:
-        w = csv.writer(f)
-        if t["colonnes"]:
-            w.writerow(t["colonnes"])
-        for r in t["lignes"]:
-            w.writerow(r)

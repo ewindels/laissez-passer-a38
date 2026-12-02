@@ -60,8 +60,8 @@ def _table_html(t, pages, suite=None):
     cls = lambda i: ' class="num"' if i in num else ""
     out = ['<div class="table-wrap"><table>']
     cap = table_caption(t, pages, suite)
-    if cap:
-        out.append(f"<caption>{esc(cap)}</caption>")
+    btn = f' <button type="button" class="csv-btn" data-id="{esc(t["id"])}" title="Télécharger en CSV">CSV</button>'
+    out.append(f"<caption>{esc(cap) if cap else ''}{btn}</caption>")
     if head:
         out.append("<thead><tr>" + "".join(f"<th{cls(i)}>{esc(c)}</th>" for i, c in enumerate(head)) + "</tr></thead>")
     out.append("<tbody>")
@@ -147,8 +147,9 @@ def _block_html(b, tables, in_card, rec_by_champs, doc_id):
     return f'<div {attrs}>{gutter}{inner}</div>'
 
 
-def _reader(meta, blocks, tables, records, page_sizes, has_data=False, fiche_liens=None):
+def _reader(meta, blocks, tables, records, page_sizes, pdf_url, has_data=False, fiche_liens=None):
     doc_id = meta["id"]
+    corpus_base = f'../../corpus/{esc(meta["collection"])}/{esc(doc_id)}'
     rec_by_champs = {}
     for r in records:
         src = r["sources"].get("champs")
@@ -202,10 +203,10 @@ def _reader(meta, blocks, tables, records, page_sizes, has_data=False, fiche_lie
   </p>
   <p class="links">
     {official}
-    <a href="source.pdf">PDF archivé</a>
-    <a href="fichiers/texte.md">Markdown</a>
-    <a href="fichiers/blocs.jsonl">Blocs (JSONL)</a>
-    <a href="fichiers/document.json">Métadonnées</a>
+    <a href="{esc(pdf_url)}">PDF archivé</a>
+    <a href="{corpus_base}/texte.md">Markdown</a>
+    <a href="{corpus_base}/blocs.jsonl">Blocs (JSONL)</a>
+    <a href="{corpus_base}/document.json">Métadonnées</a>
     {data_link}
   </p>
   <details class="prov">
@@ -223,13 +224,13 @@ def _reader(meta, blocks, tables, records, page_sizes, has_data=False, fiche_lie
   </details>
 </section>"""
 
-    viewer = """
+    viewer = f"""
 <aside class="viewer" id="viewer" aria-label="Page du PDF d'origine">
   <div class="viewer-bar">
     <button type="button" id="v-prev" aria-label="Page précédente">‹</button>
     <span id="v-label">Cliquez un passage pour voir sa page</span>
     <button type="button" id="v-next" aria-label="Page suivante">›</button>
-    <a id="v-pdf" href="source.pdf" target="_blank" rel="noopener">PDF</a>
+    <a id="v-pdf" href="{esc(pdf_url)}" target="_blank" rel="noopener">PDF</a>
     <button type="button" id="v-close" class="v-close" aria-label="Fermer">×</button>
   </div>
   <div class="viewer-page" id="v-page">
@@ -255,7 +256,7 @@ def _reader(meta, blocks, tables, records, page_sizes, has_data=False, fiche_lie
   </div>
   <button type="button" class="show-page" id="show-page" hidden>Voir la page</button>
 </main>
-<script>window.PAGES = {json.dumps(page_sizes)};</script>
+<script>window.PAGES = {json.dumps(page_sizes)}; window.PDF_URL = {json.dumps(pdf_url)}; window.DOC_ID = {json.dumps(doc_id)};</script>
 <script src="{PDFJS}pdf.min.js"></script>
 <script>if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = "{PDFJS}pdf.worker.min.js";</script>
 <script src="../../assets/lecteur.js"></script>"""
@@ -274,17 +275,12 @@ def build_site(entries, root):
         meta, blocks, tables, records = _load(out)
         d = os.path.join(dist, "d", e["id"])
         shutil.rmtree(os.path.join(d, "pages"), ignore_errors=True)
-        os.makedirs(os.path.join(d, "fichiers"), exist_ok=True)
+        shutil.rmtree(os.path.join(d, "fichiers"), ignore_errors=True)
+        if os.path.exists(os.path.join(d, "source.pdf")):
+            os.remove(os.path.join(d, "source.pdf"))
+        os.makedirs(d, exist_ok=True)
         src = depot.source_path(root, e["fichier_local"])
-        shutil.copyfile(src, os.path.join(d, "source.pdf"))
-        for name in ("texte.md", "blocs.jsonl", "document.json", "enregistrements.jsonl", sortie.TABLES):
-            if os.path.exists(os.path.join(out, name)):
-                shutil.copyfile(os.path.join(out, name), os.path.join(d, "fichiers", name))
-        csv_dir = os.path.join(d, "fichiers", "tableaux")
-        shutil.rmtree(csv_dir, ignore_errors=True)
-        os.makedirs(csv_dir)
-        for tid, t in tables.items():
-            sortie.write_csv(t, os.path.join(csv_dir, f"{tid}.csv"))
+        pdf_url = "../../" + e["fichier_local"]
         doc = pymupdf.open(src)
         sizes = {p.number + 1: [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc}
         parseur_c = collection.get(e.get("parseur"))
@@ -292,7 +288,7 @@ def build_site(entries, root):
         if has_data:
             parseur_c.site(d, meta, records)
         with open(os.path.join(d, "index.html"), "w") as f:
-            f.write(_reader(meta, blocks, tables, records, sizes, has_data,
+            f.write(_reader(meta, blocks, tables, records, sizes, pdf_url, has_data,
                             site_series.liens_fiches(series, e["id"])))
         cards.append(
             f'<li><a href="d/{esc(e["id"])}/index.html"><strong>{esc(meta["titre"])}</strong></a>'
@@ -311,7 +307,7 @@ def build_site(entries, root):
 </main>"""
     with open(os.path.join(dist, "index.html"), "w") as f:
         f.write(_layout("Accueil", index, 0))
-    casses = site_series.verifier_liens(dist)
+    casses = site_series.verifier_liens(dist, root)
     print(f"site : {len(casses)} liens internes cassés")
     for page, lien in casses[:20]:
         print(f"  {page} -> {lien}")

@@ -1,1 +1,1 @@
-{"bloc": "p009-b04", "champ": "texte", "chercher": "33, 1/3", "remplacer": "33,1/3", "nature": "coquille-source", "motif": "Espace en trop dans la fraction ; le PDF imprime 33,1/3 % en p009-b03.", "auteur": "agent", "date": "2026-11-29", "id": 9}
+{"bloc": "p009-y222", "champ": "texte", "chercher": "33, 1/3", "remplacer": "33,1/3", "nature": "coquille-source", "motif": "Espace en trop dans la fraction ; le PDF imprime 33,1/3 % en p009-b03.", "auteur": "agent", "date": "2026-11-29", "id": 9}

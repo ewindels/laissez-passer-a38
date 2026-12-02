@@ -55,7 +55,7 @@ def _data_page(meta, records):
   <h1>Dépenses fiscales : {len(records)} fiches, PLF {esc(meta.get("millesime"))}</h1>
   <p class="intro">En millions d'euros. « ε » : moins de 0,5 M€ ; « nc » : non chiffré ; « – » : sans objet.
   Chaque numéro renvoie à la fiche dans le document. <a href="depenses-fiscales.csv">Télécharger en CSV</a> ·
-  <a href="fichiers/enregistrements.jsonl">JSONL</a></p>
+  <a href="../../corpus/{esc(meta["collection"])}/{esc(meta["id"])}/enregistrements.jsonl">JSONL</a></p>
   <input type="search" id="filter" placeholder="Filtrer : numéro, intitulé, impôt…" aria-label="Filtrer les fiches">
   <div class="table-wrap"><table id="data">
     <thead><tr><th data-k="t">Numéro</th><th data-k="t">Intitulé</th><th data-k="t">Impôt</th>{head}<th data-k="t">Fiabilité</th><th data-k="t">Bénéficiaires</th></tr></thead>

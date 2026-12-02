@@ -451,14 +451,20 @@ def main(argv=None):
             c.add_argument("doc_ids", nargs=docs, metavar="doc-id")
         return c
 
+    def sel_ids(a, cat):
+        if getattr(a, "repere", False):
+            return [i for i, e in cat.items() if e.get("repere")]
+        return a.doc_ids or list(cat)
+
     def tous(f):
         """f(entrées, a) qui reçoit les entrées des documents nommés, ou de tout le catalogue."""
-        return lambda a, cat: f([cat[i] for i in a.doc_ids or cat], a)
+        return lambda a, cat: f([cat[i] for i in sel_ids(a, cat)], a)
 
     c = cmd("build", "construit les documents dans corpus/ (en parallèle), puis la passe de collection "
             "(contrôles entre éditions, statut) ; n'affiche que les contrôles non « ok »",
-            lambda a, cat: cmd_build(a.doc_ids or list(cat), cat, a.details) and 0, "*")
+            lambda a, cat: cmd_build(sel_ids(a, cat), cat, a.details) and 0, "*")
     c.add_argument("--details", action="store_true", help="tous les contrôles et avertissements")
+    c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     c = cmd("ingerer", "fait entrer des documents sans agent : catalogue (sur le modèle de l'édition "
             "construite la plus proche), construction, statut ; puis dit s'il faut un agent. "
             "Une collection : plf-{2006..2019}-vm-t2", cmd_ingerer, "+")
@@ -475,10 +481,11 @@ def main(argv=None):
     c.add_argument("--spans", action="store_true", help="les lignes avec position, taille et police")
     c.add_argument("--filets", action="store_true", help="les traits dessinés")
     c.add_argument("--y", metavar="300-520", help="limite --spans et --filets à une bande de la page")
-    c = cmd("diff-corpus", "ce que la sortie a changé depuis le dernier commit, bloc par bloc et cellule par "
-            "cellule (blocs appariés par contenu) ; à lire en entier après toute modification du parseur",
+    c = cmd("diff-corpus", "ce que la sortie a changé depuis la référence (.cache/ref/, sinon dernier commit), "
+            "bloc par bloc et cellule par cellule (blocs appariés par contenu) ; à lire en entier après toute modification du parseur",
             tous(lambda es, a: outils.diff_corpus(es, ROOT, doc_dir, a.max)), "*")
     c.add_argument("--max", type=int, metavar="n")
+    c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     cmd("regles", "combien de fois chaque règle du parseur a agi, par document",
         tous(lambda es, a: outils.regles(es, doc_dir)), "*")
     c = cmd("voir", "affiche un bloc (ou un enregistrement), ou un de ses champs", cmd_voir, "1")
@@ -513,6 +520,18 @@ def main(argv=None):
     c.add_argument("--serie")
     c.add_argument("--type", help="aberrant, trou, somme-impot…")
     c.add_argument("--max", type=int, default=50)
+    c = cmd("sync", "synchronise archive/ et .cache/ref/ depuis R2 (via rclone)",
+            lambda a, cat: depot.sync(ROOT, a.remote, a.dry_run))
+    c.add_argument("--remote", default=depot.R2_DEFAUT, help="remote rclone (défaut : $LPA38_R2 ou r2:lpa38)")
+    c.add_argument("--dry-run", action="store_true", help="affiche sans transférer")
+    c = cmd("publier", "publie archive/, corpus/, series/ et le site sur R2, met à jour .cache/ref/ et etat-corpus.jsonl",
+            lambda a, cat: depot.publier(ROOT, cat, a.remote,
+                                         None if a.sans_site else (lambda: build_site(list(cat.values()), ROOT)),
+                                         a.local, a.dry_run))
+    c.add_argument("--remote", default=depot.R2_DEFAUT, help="remote rclone (défaut : $LPA38_R2 ou r2:lpa38)")
+    c.add_argument("--local", action="store_true", help="met à jour .cache/ref/ et etat-corpus.jsonl sans pousser sur R2")
+    c.add_argument("--sans-site", action="store_true", help="ne régénère pas le site avant publication")
+    c.add_argument("--dry-run", action="store_true", help="affiche sans transférer")
     a = p.parse_args(argv)
     return a.fn(a, catalogue()) or 0
 

@@ -1,6 +1,8 @@
 (function () {
   "use strict";
   var PAGES = window.PAGES || {};
+  var PDF_URL = window.PDF_URL || "source.pdf";
+  var DOC_ID = window.DOC_ID || "tableau";
   var maxPage = Object.keys(PAGES).length;
   var viewer = document.getElementById("viewer");
   var canvas = document.getElementById("v-canvas");
@@ -18,7 +20,7 @@
     if (state.loading) return state.loading;
     if (!window.pdfjsLib) return Promise.reject(new Error("PDF.js indisponible"));
     label.textContent = "chargement du PDF…";
-    state.loading = pdfjsLib.getDocument("source.pdf").promise.then(function (pdf) {
+    state.loading = pdfjsLib.getDocument(PDF_URL).promise.then(function (pdf) {
       state.pdf = pdf;
       return pdf;
     });
@@ -45,7 +47,7 @@
   function showPage(page) {
     page = Math.max(1, Math.min(maxPage, page));
     state.page = page;
-    pdfLink.href = "source.pdf#page=" + page;
+    pdfLink.href = PDF_URL + "#page=" + page;
     loadPdf().then(function (pdf) {
       return pdf.getPage(page);
     }).then(function (p) {
@@ -93,7 +95,24 @@
   }
 
   document.getElementById("content").addEventListener("click", function (e) {
-    if (e.target.closest("summary, pre, a")) return;
+    var btn = e.target.closest(".csv-btn");
+    if (btn) {
+      var tbl = btn.closest("table");
+      if (!tbl) return;
+      var csv = Array.from(tbl.querySelectorAll("tr")).map(function (tr) {
+        return Array.from(tr.children).map(function (td) {
+          var s = td.textContent.replace(/\r?\n/g, " ").trim();
+          return /[",;\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+        }).join(",");
+      }).join("\n") + "\n";
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+      a.download = DOC_ID + "-" + (btn.dataset.id || "tableau") + ".csv";
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+      return;
+    }
+    if (e.target.closest("summary, pre, a, button")) return;
     var el = e.target.closest(".blk");
     if (!el) return;
     select(el, false);
@@ -118,8 +137,15 @@
     var id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
     var el = document.getElementById(id);
-    if (el && el.classList.contains("blk")) select(el, true);
-    else if (/^page-\d+$/.test(id)) { state.zones = []; showPage(Number(id.slice(5))); }
+    if (el && el.classList.contains("blk")) { select(el, true); return; }
+    var m = /^p(\d+)-[yt](\d+)/.exec(id);
+    if (m) {
+      var pg = Number(m[1]), y = Number(m[2]), sz = PAGES[pg];
+      var pm = document.getElementById("page-" + pg);
+      if (pm) pm.scrollIntoView({ block: "start" });
+      state.zones = sz ? [{ page: pg, bbox: [0, y, sz[0], Math.min(sz[1], y + 18)] }] : [];
+      showPage(pg);
+    } else if (/^page-\d+$/.test(id)) { state.zones = []; showPage(Number(id.slice(5))); }
   }
   window.addEventListener("hashchange", fromHash);
   fromHash();

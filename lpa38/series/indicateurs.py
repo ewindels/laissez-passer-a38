@@ -520,7 +520,7 @@ def ecrire(root, serie, entites, points, meta):
     }
     if conf["prefixe"] == "impot":
         doc["perimetre"] = ("Les coûts N-2 et N-1 sont calculés au périmètre des dépenses fiscales de l'édition N "
-                            "(note sous le tableau, par exemple plf-2016-vm-t2#p016-b03) : ce ne sont pas les totaux "
+                            "(note sous le tableau, par exemple plf-2016-vm-t2#p016-y597) : ce ne sont pas les totaux "
                             "publiés par les éditions précédentes.")
     if conf["prefixe"] == "impot":
         doc["somme_des_fiches"] = (
@@ -530,7 +530,7 @@ def ecrire(root, serie, entites, points, meta):
             "par édition (editions[].somme_des_fiches), dit quelle somme retombe sur le total : « fiches-chiffrees » "
             "(les fiches chiffrées seules) ou « dernier-chiffrage-connu » (une fiche « nc » compte pour son dernier "
             "chiffrage connu dans la même fiche). Cette convention n'est écrite qu'aux PLF 2009 et 2010 "
-            "(plf-2009-vm-t2#p011-b05 : « lorsqu'une dépense fiscale est non chiffrable, le montant pris en compte "
+            "(plf-2009-vm-t2#p011-y341 : « lorsqu'une dépense fiscale est non chiffrable, le montant pris en compte "
             "dans le total correspond au dernier chiffrage connu ») ; les tableaux de toutes les éditions la suivent.")
     if conf["prefixe"] == "df":
         doc["dernier_chiffrage_connu"] = (

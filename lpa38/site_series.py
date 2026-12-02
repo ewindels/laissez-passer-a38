@@ -646,9 +646,11 @@ HREF = re.compile(r'(?:href|src)="([^"]+)"')
 ID = re.compile(r'\bid="([^"]+)"')
 
 
-def verifier_liens(dist):
+def verifier_liens(dist, root=None):
     """Chaque lien relatif du site mène à un fichier qui existe, et chaque ancre à un `id` de la page.
+    Les liens vers `archive/` et `corpus/` (servis sur le même bucket) sont vérifiés depuis `root`.
     Rend la liste des liens cassés : (page, lien)."""
+    from . import depot
     ids, casses = {}, []
     for dossier, _, fichiers in os.walk(dist):
         for f in fichiers:
@@ -664,6 +666,11 @@ def verifier_liens(dist):
                 if os.path.isdir(cible):
                     cible = os.path.join(cible, "index.html")
                 if not os.path.exists(cible):
+                    rel = os.path.relpath(cible, dist)
+                    if root and (rel.startswith("archive/") or rel.startswith("corpus/") or rel.startswith("series/")):
+                        alt = depot.source_path(root, rel) if rel.startswith("archive/") else os.path.join(root, rel)
+                        if os.path.exists(alt):
+                            continue
                     casses.append((os.path.relpath(page, dist), h))
                     continue
                 if ancre and cible.endswith(".html"):

@@ -138,7 +138,11 @@ def _window(a, b, before=30, after=50):
     return pre + a[start:p + after], pre + b[start:p + after]
 
 
-def _git_show(root, rel):
+def _ref_read(root, rel):
+    """Lit un fichier de référence dans `.cache/ref/` (sinon `git show HEAD:` en secours)."""
+    p = os.path.join(depot.ref_root(root), rel)
+    if os.path.exists(p):
+        return open(p).read()
     r = subprocess.run(["git", "show", f"HEAD:{rel}"], cwd=root, capture_output=True, text=True)
     return r.stdout if r.returncode == 0 else None
 
@@ -162,7 +166,7 @@ def _rows_diff(old, new, label, out, limit):
                    f"{[_short(list(r), 60) for r in old[i1:i2]][:3]} -> {[_short(list(r), 60) for r in new[j1:j2]][:3]}")
 
 
-_ID = re.compile(r"^p\d{3}-[a-z]\d+$")
+_ID = re.compile(r"^p\d{3}-[a-z]\d+(?:-x\d+(?:-\d+)?)?$")
 
 
 def _ids(v, f):
@@ -225,19 +229,19 @@ def _diff_tableau(label, ta, tb, out, counts):
 
 
 def diff_corpus(entries, root, doc_dir, limit=None):
-    """Ce que la sortie a changé depuis le dernier commit. Les blocs sont appariés par contenu :
-    une renumérotation seule est comptée, pas listée. Tout le reste est à relire."""
+    """Ce que la sortie a changé depuis la référence (`.cache/ref/`, sinon dernier commit). Les blocs sont
+    appariés par contenu : une renumérotation seule est comptée, pas listée. Tout le reste est à relire."""
     total = 0
     for entry in entries:
         d = doc_dir(entry)
         rel = os.path.relpath(d, root)
-        old_blocks = _git_show(root, f"{rel}/blocs.jsonl")
+        old_blocks = _ref_read(root, f"{rel}/blocs.jsonl")
         if old_blocks is None:
-            print(f"{entry['id']} : nouveau document (pas dans le dernier commit)")
+            print(f"{entry['id']} : nouveau document (absent de la référence)")
             continue
         old = [json.loads(l) for l in old_blocks.splitlines() if l]
         new = [json.loads(l) for l in open(os.path.join(d, "blocs.jsonl"))]
-        old_tables_txt = _git_show(root, f"{rel}/{sortie.TABLES}")
+        old_tables_txt = _ref_read(root, f"{rel}/{sortie.TABLES}")
         old_tables = sortie.parse_tables(old_tables_txt) if old_tables_txt is not None else {}
         new_tables = sortie.load_tables(d)
         pairs, gone, added = _apparier(old, new, old_tables, new_tables)
@@ -263,7 +267,7 @@ def diff_corpus(entries, root, doc_dir, limit=None):
                         x, y = _window(x, y)
                     out.append(f"  ~ {label} {k} : {_short(x, 90)} -> {_short(y, 90)}")
         rp = "enregistrements.jsonl"
-        old_r = _git_show(root, f"{rel}/{rp}")
+        old_r = _ref_read(root, f"{rel}/{rp}")
         if old_r is not None and os.path.exists(os.path.join(d, rp)):
             ra = {r["numero"]: r for r in map(json.loads, old_r.splitlines()) if r}
             rb = {r["numero"]: r for r in map(json.loads, open(os.path.join(d, rp)))}

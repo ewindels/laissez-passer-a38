@@ -10,5 +10,12 @@ dist/
 # Archive locale des PDF sources (non versionnée)
 archive/
 
+# Miroir local de référence pour diff-corpus (synchronisé depuis R2)
+.cache/
+
+# Sorties générées (publiées sur R2, non versionnées dans git)
+corpus/
+series/
+
 # Worktrees des sessions Claude Code
 .claude/worktrees/
