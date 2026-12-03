@@ -419,6 +419,56 @@ Deuxième type : un article du projet de loi de finances et son évaluation pré
 
 Le contrôle propre à ce type, `coherence-sommaire` (section 10), compare les articles lus à ceux du sommaire du document.
 
+### L'indicateur de performance d'un PAP ou d'un RAP (`indicateur-performance`)
+
+Troisième type : un indicateur de performance d'un projet ou d'un rapport annuel de performances (collections `plf/pap-*` et `plr/rap-*`, parseur commun `pap-rap@2006`). Comme les évaluations préalables, le document est lu par le parseur générique ; ses enregistrements sont tirés ensuite de ses blocs, après les corrections (`lpa38/collection/pap_rap.py`), en reconnaissant la structure par la forme des titres et des en-têtes de colonnes sur toutes les époques (2006 à aujourd'hui).
+
+```json
+{
+  "type": "indicateur-performance",
+  "numero": "P150:1.1",
+  "numero_imprime": "1.1",
+  "niveau": "programme",
+  "mission": "Recherche et enseignement supérieur",
+  "programme": "P150",
+  "intitule_programme": "Formations supérieures et recherche universitaire",
+  "objectif": { "numero": "1", "intitule": "Améliorer la réussite des étudiants" },
+  "intitule": "Mesures de la réussite étudiante",
+  "point_de_vue": "citoyen",
+  "repris_de": null,
+  "sous_indicateurs": [
+    {
+      "intitule": "Taux de réussite en L1",
+      "unite": "%",
+      "unite_brut": "%",
+      "atteinte_cible": null,
+      "valeurs": [
+        { "annee": 2023, "nature": null, "reference": null, "brut": "44,7", "valeur": 44.7, "etat": "chiffre" },
+        { "annee": 2024, "nature": null, "reference": null, "brut": "Non connu", "valeur": null, "etat": "non-connu" },
+        { "annee": 2025, "nature": "cible", "reference": "PAP 2025", "brut": "50", "valeur": 50, "etat": "chiffre" }
+      ]
+    }
+  ],
+  "sources": {
+    "programme": "plf-2026-pap-recherche#p037-y090",
+    "objectif": "plf-2026-pap-recherche#p041-y150",
+    "titre": "plf-2026-pap-recherche#p042-y110",
+    "tableau": "plf-2026-pap-recherche#p042-t230",
+    "methodologie": ["plf-2026-pap-recherche#p042-y410"],
+    "analyse": []
+  },
+  "page": 42
+}
+```
+
+- **`numero`** : unique dans le document (`P150:1.1`, ou `mission:1.1` au niveau mission). **`numero_imprime`** garde la forme imprimée (`1.1`, `MRA.1.1`, `P150.1.1`). Comme pour les articles d'évaluation préalable, le numéro d'un indicateur change d'une édition à l'autre dès qu'un objectif est déplacé ou supprimé.
+- **`niveau`** : `mission` (section « Objectifs et indicateurs [les plus représentatifs] de la mission ») ou `programme` (section « Objectifs et indicateurs [de performance] » d'un programme). Quand un indicateur de mission reprend un indicateur de programme (`P150.1.1`, `150-1.1`), **`repris_de`** le désigne (`P150:1.1`).
+- **`point_de_vue`** : `citoyen`, `usager`, `contribuable`, ou `null`.
+- **`sous_indicateurs`** : une entrée par ligne du tableau (ou plusieurs tableaux consécutifs sous le même indicateur, alors notés dans `sources.tableaux_suite`). Chaque valeur porte **`annee`**, **`nature`** (`realisation`, `realisation-provisoire`, `prevision`, `prevision-actualisee`, `cible`, ou `null` quand l'en-tête n'imprime que l'année), **`reference`** (`PAP 2025`, `mi 2008`…), **`brut`**, **`valeur`** et **`etat`** (`chiffre`, `vide`, `non-determine`, `non-connu`, `non-disponible`, `sans-objet`, `non-significatif`, `renvoi`, `seuil`, `intervalle`, `autre`). Dans les RAP récents, **`atteinte_cible`** rend la colonne qualitative (`cible-atteinte`, `amelioration`, `absence-amelioration`, `non-renseignee`, `non-retenue`).
+- **`sources`** : `programme`, `objectif`, `titre`, `tableau`, `tableaux_suite` (optionnel), `methodologie` (blocs de précisions méthodologiques / commentaires techniques) et `analyse` (blocs d'analyse des résultats en RAP).
+
+Le contrôle propre à ce type, `couverture-indicateurs` (section 10), vérifie que chaque tableau d'indicateur en section performance est couvert par un enregistrement.
+
 ## 9. Séries : agréger d'un document à l'autre
 
 Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir des enregistrements (`corpus/`) et d'un référentiel écrit à la main. Comme `corpus/`, elle est publiée sur R2 et suivie par empreinte dans `etat-corpus.jsonl`.
@@ -596,6 +646,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `intertitres-numerotes` | Un intertitre numéroté (« 3.1 Rattachement au domaine de la loi de finances », « 4.1.2. Coûts… ») est un `titre`, pas un `paragraphe`. Parmi les blocs qui commencent par un numéro à deux niveaux au moins suivi d'une majuscule (ni un montant « 1.500 », ni une date, ni une liste « 1. »), un paragraphe est un intertitre manqué s'il en a l'air (120 caractères au plus, sans ponctuation finale), ou si son plus proche frère (« n.n-1 » avant lui, « n.n+1 » après) est un titre et qu'il ne finit pas par « ; » ou « : » (un alinéa de loi numéroté) : ce second cas attrape l'intertitre collé à sa première phrase. Le détail cite les blocs. |
 | `en-tete-tableaux` | L'en-tête d'un tableau n'est pas une rangée de données (tableau sans en-tête imprimé, suite d'un tableau de la page précédente). Un en-tête d'une seule rangée est une rangée de données quand chacune de ses cellules, hors de la première colonne et hors unité (« En milliers d'euros »), a la forme la plus fréquente de sa colonne (millésime, nombre ou texte) et le même premier mot qu'une cellule de cette colonne, sur une rangée dont l'intitulé est autre (« Mayotte \| NON » au-dessus de « Saint-Barthélemy \| NON »). Un en-tête redit en suite de tableau (même intitulé, ou sur une rangée de chiffres) n'est pas levé. Le détail cite les tableaux. |
 | `coherence-sommaire` | (Évaluations préalables.) Chaque article du sommaire du document a un enregistrement, et chaque enregistrement est au sommaire, numéro par numéro. Un écart vient d'un titre d'article mal lu, d'une entrée de sommaire mal lue, ou de la source (un sommaire qui omet un article, ou le numérote autrement que le corps) : celle-ci se reconnaît par un écart reconnu (`controle`, `numero` ; section 11). Les écarts sont dans `controles.json` (`sommaire`). |
+| `couverture-indicateurs` | (PAP et RAP.) Chaque tableau d'indicateur en section performance (mission ou programme) est couvert par un enregistrement. Un tableau non rattaché (absence de titre `INDICATEUR` dans la source, ou tableau hors indicateur) se reconnaît par un écart reconnu (`controle`, `tableau` ; section 11). Les écarts sont dans `controles.json` (`indicateurs`). |
 | `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît par un écart reconnu (section 11). Les écarts sont dans `controles.json` (`chiffrages`). |
 | `continuite-collection` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `continuite`). Avertissement si un code de tableau n'est un numéro de la collection qu'avec un zéro de tête (« 40101 » pour « 040101 »), si un numéro de fiche n'a pas la longueur habituelle, ou si l'édition lit moins de 80 % des fiches de ses voisines (le parseur ne reconnaît pas ses fiches : jamais admis). Non lancé pour une collection sans champ suivi d'une édition à l'autre (pas de `CHAMPS_STABLES` : les évaluations préalables, dont les numéros d'article sont propres à chaque édition), comme `rapprochement-editions`. |
 | `rapprochement-editions` | Pour une collection annuelle, l'édition comparée à la précédente et à la suivante. Deux défauts : une **fiche absente** (la mesure est dans les deux voisines, le document cite son numéro, mais aucune fiche n'est lue ; une mesure citée dans la section « Déclassements » du document est sortie de la liste cette année-là : elle est comptée à part, pour information) et un **champ isolé** (un champ stable, donné par la collection dans `CHAMPS_STABLES`, diffère ici alors que les deux voisines s'accordent). Les intitulés se comparent sans leur typographie (casse, accent d'une majuscule, apostrophes, « oe », ponctuation, espaces), mais avec leur orthographe : une lettre ou un accent qui diffère est un écart. Un écart mal lu se règle dans le parseur, jamais en recopiant la valeur des voisines. Une faute de la source dans un texte, quand les voisines impriment la bonne forme, se corrige (section 11) : l'écart disparaît. Le fond (une année, un programme) et un vrai changement d'une seule édition ne se corrigent pas : ils se reconnaissent par un écart reconnu (`numero`, `champ`, `"fiche"` pour une fiche absente). Une édition au bout de la collection n'est pas contrôlée. Les écarts sont dans `controles.json` (`rapprochements`). |
@@ -614,6 +665,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `en-tete-tableaux` | tableaux dont l'en-tête est une rangée de données / tableaux | 1 % |
 | `coherence-chiffrages` | écarts non reconnus / fiches | 1 % |
 | `coherence-sommaire` | articles du sommaire sans enregistrement, et enregistrements hors du sommaire, non reconnus / articles | 1 % |
+| `couverture-indicateurs` | tableaux d'indicateurs en section performance non couverts, non reconnus / tableaux d'indicateurs | 1 % |
 | `rapprochement-editions` | fiches absentes citées et champs isolés non reconnus / fiches présentes dans les trois éditions | 1 % |
 
 **Un défaut isolé.** Pour `intertitres-numerotes` et `en-tete-tableaux`, un seul défaut est toujours admis, quelle que soit la base : un document qui n'a que 26 intertitres numérotés ou 30 tableaux passerait sinon `brut` pour un seul intertitre ou un seul en-tête mal lu, sans gêner sa lecture. Les autres contrôles touchent le texte ou les chiffres : ils n'ont pas cette marge.

@@ -28,6 +28,7 @@ SEUILS = {
     "en-tete-tableaux": 0.01,       # tableaux dont l'en-tête est une rangée de données / tableaux
     "coherence-chiffrages": 0.01,   # écarts non reconnus / fiches
     "coherence-sommaire": 0.01,     # articles du sommaire sans enregistrement, et l'inverse, non reconnus / articles
+    "couverture-indicateurs": 0.01, # tableaux d'indicateurs sans enregistrement, non reconnus / tableaux d'indicateurs
     "rapprochement-editions": 0.01,  # fiches absentes citées et champs isolés non reconnus / fiches comparées
 }
 

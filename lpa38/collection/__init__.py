@@ -31,10 +31,10 @@ Le parseur générique ne connaît aucune collection. Ce qui ne vaut que pour un
 (libellés, mise en page d'une fiche, contrôle entre fiches et tableaux) vit ici.
 """
 
-from . import evaluations_prealables, vm_t2, vm_t2_liste
+from . import evaluations_prealables, pap_rap, vm_t2, vm_t2_liste
 
 PARSEURS = {"voies-et-moyens-t2@2021": vm_t2, "voies-et-moyens-t2@2009": vm_t2_liste,
-            "evaluations-prealables@2010": evaluations_prealables}
+            "evaluations-prealables@2010": evaluations_prealables, "pap-rap@2006": pap_rap}
 
 
 def get(name):

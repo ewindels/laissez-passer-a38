@@ -245,6 +245,7 @@ def build(entry, root):
         "coherence-chiffrages": (len([e for e in details_parseur.get("chiffrages", []) if not e.get("reconnu")]),
                                  len(records)),
         "coherence-sommaire": tuple(details_parseur.get("sommaire", {}).get("mesure", (0, 0))),
+        "couverture-indicateurs": tuple(details_parseur.get("indicateurs", {}).get("mesure", (0, 0))),
     }
     statut, acc_check = admission.statut(checks, mesures)
     if acc_check:
