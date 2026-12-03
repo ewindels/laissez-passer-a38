@@ -1,5 +1,5 @@
 {
-  "description": "Correspondances de la série indicateurs-performance (PAP et RAP), écrites à la main avec leur source : renommages de sous-indicateurs, migrations entre programme et mission, ruptures, écarts reconnus (rapprochement-pap-rap). Lues par lpa38 series. Voir docs/format.md, section 9.",
+  "description": "Correspondances de la série indicateurs-performance (PAP et RAP), écrites à la main avec leur source : renommages de sous-indicateurs, migrations entre programme et mission, ruptures, écarts reconnus (rapprochement-pap-rap, valeurs-non-lues). Lues par lpa38 series. Voir docs/format.md, section 9.",
   "renommages": [],
   "migrations": [
     {
@@ -501,6 +501,54 @@
       "millesime": 2021,
       "constat": "PAP 2021 imprime 20,8 (plf-2021-pap-recherche#p021-t164), RAP 2021 rappelle 19,7 (plr-2021-rap-recherche#p016-t164).",
       "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "valeurs-non-lues",
+      "cle": "(<N>)",
+      "constat": "12 points dans 6 éditions : ex. « (1) », « (5,6) », « (10) ».",
+      "pourquoi": "Motif ambigu entre appel de note seul (« (1) » dans les PAP/RAP 2006-2007) et valeur provisoire entre parenthèses (« (5,6) », « (10) » dans les PAP/RAP 2007-2009) : laissé en état « autre » pour ne pas fausser l'un ou l'autre.",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "valeurs-non-lues",
+      "cle": "<N> / <N>",
+      "constat": "7 points dans 4 éditions : ex. « 34 / 9,8 », « 23 / 10,2 », « 0,6 / 49,1 ».",
+      "pourquoi": "Double valeur imprimée dans une même cellule, non réductible à un nombre unique.",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "valeurs-non-lues",
+      "cle": "RAP <AAAA>",
+      "constat": "6 points dans 3 éditions : ex. « RAP 2014 », « RAP 2015 ».",
+      "pourquoi": "Renvoi au rapport annuel de performances suivant où la donnée sera publiée ; pas de valeur numérique.",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "valeurs-non-lues",
+      "cle": "Revue à <N> dans le PAP <AAAA>",
+      "constat": "5 points dans 1 édition (plr-2007-rap-recherche) : ex. « Revue à 395 dans le PAP 2008 ».",
+      "pourquoi": "Mention rédactionnelle de révision de prévision imprimée dans la cellule.",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "valeurs-non-lues",
+      "cle": "<N> <AAAA> réalisation",
+      "constat": "13 points dans 3 éditions : ex. « 10,7 2002 réalisation », « 10,1 2012 réalisation ».",
+      "pourquoi": "Défaut d'extraction générique : dernière ligne de données collée à l'en-tête d'un second sous-tableau (unité « % Unité »), à traiter en revue de collection plutôt que par heuristique dans pap_rap.py.",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "valeurs-non-lues",
+      "cle": "<N> <AAAA> Réalisatio n",
+      "constat": "10 points dans 1 édition (plr-2022-rap-recherche#p016-t119) : ex. « 4,1 2015 Réalisatio n ».",
+      "pourquoi": "Défaut d'extraction générique : dernière ligne de données collée à l'en-tête du sous-tableau « Part européenne » (unité « % Unité »), à traiter en revue de collection plutôt que par heuristique dans pap_rap.py.",
       "auteur": "agent",
       "date": "2026-12-03"
     }

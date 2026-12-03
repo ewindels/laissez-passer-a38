@@ -78,7 +78,9 @@ ANALYSE_RE = re.compile(r"^\s*analyse\s+des\s+r[ée]sultats\b", re.I)
 # Colonnes et valeurs
 ANNEE_RE = re.compile(r"\b((?:19|20)\d{2})\b")
 REF_PAP_RE = re.compile(r"\b(PAP\s+20\d{2}|PAP|mi\s+20\d{2}|LFI\s+20\d{2})\b", re.I)
-NUM_RE = re.compile(r"^([+-]?)\s*(\d[\d\s\u00a0\u202f]*(?:[.,]\d+)?)\s*%?$")
+NUM_RE = re.compile(r"^([+-]?)\s*(\d[\d\s\u00a0\u202f]*(?:,\s*\d+|\.\d+)?)\s*%?$")
+NUM_MILLE_POINTS_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:\.\d{3}){2,})\s*%?$")
+DUREE_RE = re.compile(r"^(\d+)\s*[hH]\s*(\d{2})$")
 SEUIL_RE = re.compile(
     r"^(?:>=|<=|≥|≤|⩾|⩽|>|<|>\s*ou\s*=|<\s*ou\s*=)\s*[+-]?\s*\d[\d\s\u00a0]*(?:[.,]\d+)?\s*%?$",
     re.I,
@@ -88,8 +90,11 @@ INTERVALLE_RE = re.compile(
     re.I,
 )
 ANNOT_DEBUT_RE = re.compile(r"^\(([^)]+)\)\s+(.+)$")
+ANNOT_PREFIXE_COLON_RE = re.compile(r"^([^:]{1,40}):\s*(.+)$")
 ANNOT_FIN_PAREN_RE = re.compile(r"^(.*?)\s*(\([^)]*\)\)?|\([^)]+)$")
+ANNOT_FIN_ETOILE_TXT_RE = re.compile(r"^(.*\d\s*%?)\s*(\*+\s*\S.*)$")
 ANNOT_FIN_ETOILE_RE = re.compile(r"^(.*?)\s*(\*+)$")
+ANNOT_FIN_PCRD_RE = re.compile(r"^(.*?)\s+((?:actualisation\s+)?\d+[èe]me\s+PCRD\b.*)$", re.I)
 ANNOT_FIN_P_RE = re.compile(r"^(.*\d)\s*([pP])$")
 RENVOI_ANNOT_RE = re.compile(r"^(?:[\s()*]+|\(\s*\d+\s*\))$")
 SEMI_DEF_RE = re.compile(r"\b(?:semi|quasi)[\s-]+definiti")
@@ -198,6 +203,10 @@ def _extraire_annotations(brut):
     if m:
         annots.append(f"({m.group(1).strip()})")
         corps = m.group(2).strip()
+    m = ANNOT_PREFIXE_COLON_RE.match(corps)
+    if m and any(ch.isalpha() for ch in m.group(1)):
+        annots.append(m.group(1).strip())
+        corps = m.group(2).strip()
     fin = []
     while corps:
         m = ANNOT_FIN_PAREN_RE.match(corps)
@@ -205,7 +214,17 @@ def _extraire_annotations(brut):
             fin.append(m.group(2).strip())
             corps = m.group(1).strip()
             continue
+        m = ANNOT_FIN_ETOILE_TXT_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append(m.group(2).strip())
+            corps = m.group(1).strip()
+            continue
         m = ANNOT_FIN_ETOILE_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append(m.group(2).strip())
+            corps = m.group(1).strip()
+            continue
+        m = ANNOT_FIN_PCRD_RE.match(corps)
         if m and m.group(1).strip():
             fin.append(m.group(2).strip())
             corps = m.group(1).strip()
@@ -249,6 +268,15 @@ def _parse_corps_valeur(texte):
         f = float(signe + num_s)
         val = int(f) if "." not in num_s and f.is_integer() else f
         return val, "chiffre"
+    m = NUM_MILLE_POINTS_RE.match(texte)
+    if m:
+        signe, corps = m.group(1), m.group(2)
+        return int(signe + corps.replace(".", "")), "chiffre"
+    m = DUREE_RE.match(texte)
+    if m:
+        h, mn = int(m.group(1)), int(m.group(2))
+        if mn < 60:
+            return (h if mn == 0 else round(h + mn / 60, 4)), "chiffre"
     norm = _norm_ascii(texte)
     if norm in ETATS_EXACTS:
         return None, ETATS_EXACTS[norm]
@@ -411,6 +439,11 @@ def _parse_sous_indicateurs(tab, uidx, fallback_intitule):
         if not any(c.strip() for c in row):
             continue
         unite_brut = " ".join(row[uidx].split()) if uidx < len(row) else ""
+        # Ignore une ligne d'en-tête répétée dans le corps du tableau (sans écarter l'unité « unité »)
+        if unite_brut.lower() in ("unité", "unités"):
+            cell_hdrs = [row[ci] for ci, _ in specs if ci < len(row) and row[ci].strip()]
+            if cell_hdrs and all(_parse_col_spec(c) is not None and _parse_valeur(c)[1] == "autre" for c in cell_hdrs):
+                continue
         intit = " ".join(row[0].split()) if uidx >= 1 and row else fallback_intitule
         # Ignore une ligne d'en-tête ou de regroupement sans unité ni valeur
         valeurs = []
@@ -430,6 +463,23 @@ def _parse_sous_indicateurs(tab, uidx, fallback_intitule):
                 "precision": precision,
             })
         if not unite_brut and not has_val:
+            continue
+        # Recolle une ligne de suite sans unité sur le sous-indicateur précédent si elle complète ses cellules
+        if not unite_brut and sous and all(
+            v["etat"] == "vide" or pv["etat"] in ("vide", "autre")
+            for v, pv in zip(valeurs, sous[-1]["valeurs"])
+        ):
+            prev = sous[-1]
+            if uidx >= 1 and row and row[0].strip():
+                prev["intitule"] = f"{prev['intitule']} {' '.join(row[0].split())}".strip()
+            for v, pv in zip(valeurs, prev["valeurs"]):
+                if v["etat"] != "vide":
+                    joint = f"{pv['brut']} {v['brut']}".strip() if pv["brut"] else v["brut"]
+                    val, etat, brut, precision = _parse_valeur(joint)
+                    pv["brut"] = brut
+                    pv["valeur"] = val
+                    pv["etat"] = etat
+                    pv["precision"] = precision
             continue
         att = _parse_atteinte(row[att_idx]) if att_idx is not None and att_idx < len(row) else None
         sous.append({
