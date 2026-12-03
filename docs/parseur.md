@@ -13,7 +13,7 @@
 - **Dans `parseur/`** (ou une nouvelle passe dans `parseur/passes/`), seulement si elle se décrit par la position, la taille, le style ou les filets, sans nommer un document ni citer son texte. Elle appelle `compte("nom-de-la-passe")` là où elle agit. Avant d'empiler un pansement de plus sur la sortie de `find_tables()`, vérifie la donnée brute (`lpa38 page <doc> <n> --spans --filets`) : si l'extracteur sous-jacent rate la structure, préfère une primitive PDF plus propre ou un extracteur alternatif.
 - **Dans `collection/<collection>/`**, si elle tient à une famille de documents : ses libellés, la mise en page de ses fiches, ses contrôles.
 - **Dans un gabarit (`parseur/gabarits.py`)**, si seule une mesure change (en-tête plus haut, filets plus courts, autre couleur de texte) ou si une passe du gabarit `defaut` doit être désactivée pour une famille : `GABARIT = "…"` / `PROFIL = {...}` dans le parseur de collection, ou `"gabarit"` / `"profil"` dans l'entrée du catalogue. Jamais une condition sur un document dans le code, jamais une constante changée pour tout le corpus.
-- **Dans `corrections/`**, si c'est un accident d'un seul document.
+- **Dans `corrections/`**, si c'est un accident d'un seul document, ou un cas rare (< 10 documents) qui demanderait une heuristique fragile (> 50 lignes) : préfère alors une correction directe (par exemple en lisant la page en vision), vérifiée automatiquement par `couverture-finale` et `totaux-tableaux`. On ne promeut en passe du parseur que les motifs récurrents constatés en revue de collection.
 
 `lpa38 regles` montre combien de fois chaque règle a agi, par document. Une règle marquée « ? » n'a agi qu'une ou deux fois dans tout le corpus : vérifie qu'elle est bien générale, sinon fais-en une correction.
 

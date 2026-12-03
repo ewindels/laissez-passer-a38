@@ -32,7 +32,7 @@ Les contrôles, leur sens et leurs seuils : `docs/format.md`, section 10 (lis se
 
 Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère quoi, et où mettre une nouvelle règle.
 
-**Avant d'écrire une règle, compte les cas.** Le défaut touche-t-il plusieurs pages, plusieurs fiches, plusieurs éditions ? Si c'est une page ou un tableau, ce n'est pas une règle : signale-le (étape 3) et passe au défaut suivant. Une règle se décrit sans nommer le document, et n'a jamais de condition sur un document précis.
+**Avant d'écrire une règle, compte les cas.** Le défaut touche-t-il une dizaine de documents ou toute une collection ? Si c'est un cas rare (< 10 documents) ou qu'il demanderait plus de ~50 lignes d'heuristique fragile, **ne touche pas au parseur** : passe par la vision sur la page du PDF pour écrire une correction dans `corrections/<doc-id>.jsonl` (validée automatiquement par `couverture-finale` et `totaux-tableaux`), ou signale-le (étape 3). On promeut en règle seulement lors d'une revue de collection, quand les corrections/signalements prouvent qu'un motif revient massivement. Une règle se décrit sans nommer le document, et n'a jamais de condition sur un document précis.
 
 **Regarde la donnée brute avant de patcher.** Si un défaut vient de ce que l'extracteur sous-jacent (`PyMuPDF.find_tables()`) ne voit pas la structure du PDF (ex. fonds colorés alternés sans filets, colonnes implicites), **n'empile pas un pansement de plus** dans une passe qui dépasse déjà ~60–80 lignes. Vérifie les primitives du PDF (`--spans`, `--filets`, rectangles de fond) et évalue un extracteur alternatif dans `lpa38/parseur/passes/` ou un gabarit distinct (`lpa38/parseur/gabarits.py`).
 

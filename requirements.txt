@@ -1,4 +1,2 @@
-pdfplumber==0.11.11
 pymupdf==2.2
-pymupdf4llm==2.2
 pymupdf_layout==2.2
