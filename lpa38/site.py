@@ -172,7 +172,7 @@ def _reader(meta, blocks, tables, records, page_sizes, pdf_url, has_data=False, 
         elif in_card and b["type"] not in ("entete-page", "pied-page"):
             flag = True
         body.append(_block_html(b, tables, flag, rec_by_champs, doc_id))
-        if flag == "title" and fiche_liens and b["id"] in fiche_liens:
+        if b["type"] == "titre" and fiche_liens and b["id"] in fiche_liens:
             body.append(fiche_liens[b["id"]])
         if b["type"] == "titre" and b["id"] not in card_titles and b["niveau"] <= 4:
             toc.append(f'<li class="toc-l{b["niveau"]}"><a href="#{b["id"]}">{esc(b["texte"])}</a></li>')

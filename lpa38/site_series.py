@@ -30,6 +30,13 @@ def charger(root):
     d["points"] = defaultdict(list)
     for p in _jsonl(os.path.join(s, "depenses-fiscales", "points.jsonl")):
         d["points"][p["cle"]].append(p)
+    d["evaluations"] = defaultdict(list)
+    d["evaluations_par_source"] = defaultdict(list)
+    for ev in _jsonl(os.path.join(s, "depenses-fiscales", "evaluations.jsonl")):
+        d["evaluations"][ev["cle"]].append(ev)
+        titre_src = (ev.get("sources") or {}).get("titre")
+        if titre_src:
+            d["evaluations_par_source"][titre_src].append(ev)
     d["couteuses"] = defaultdict(list)
     for p in _jsonl(os.path.join(s, "depenses-fiscales-plus-couteuses", "points.jsonl")):
         d["couteuses"][p["cle"]].append(p)
@@ -324,6 +331,44 @@ def page_df(m, d, trouve):
         rang_html = ('<h2>Parmi les plus coûteuses</h2><p>' + " · ".join(
             f'PLF {p["millesime"]} : rang {p["rang"]}, {cellule_point(p, up)} M€' for p in rangs) + "</p>")
 
+    evals = sorted(d["evaluations"].get(cle, []),
+                   key=lambda ev: (ev["millesime"], int(re.match(r"\d+", str(ev["numero"])).group()), str(ev["numero"])))
+    eval_html = ""
+    if evals:
+        e_rows = []
+        for ev in evals:
+            src = ev.get("sources") or {}
+            art_label = f"{ev.get('article') or ('Article ' + str(ev['numero']))} — {ev.get('intitule') or ''}".strip(" —")
+            art_h = f'<a href="{href_source(src["titre"], up)}">{esc(art_label)}</a>' if src.get("titre") else esc(art_label)
+            passages = []
+            if src.get("dispositif"):
+                passages.append(f'<a href="{href_source(src["dispositif"], up)}">Dispositif</a>')
+            if src.get("incidences_budgetaires"):
+                passages.append(f'<a href="{href_source(src["incidences_budgetaires"], up)}">4.2.1 Incidences</a>')
+            tabs = src.get("tableaux_incidences") or []
+            for idx, tid in enumerate(tabs, 1):
+                lbl = f"Tableau {idx}" if len(tabs) > 1 else "Tableau 4.2.1"
+                passages.append(f'<a href="{href_source(tid, up)}">{lbl}</a>')
+            motifs_h = []
+            for mo in ev.get("motifs") or []:
+                lbl = mo["entite"] if mo.get("type") == "reference" else f'n° {mo.get("numero")}'
+                if mo.get("zones"):
+                    lbl += f' ({", ".join(mo["zones"])})'
+                elif mo.get("section"):
+                    lbl += f' ({mo["section"]})'
+                msrc = mo.get("source")
+                motifs_h.append(f'<a class="mono" href="{href_source(msrc, up)}">{esc(lbl)}</a>' if msrc else f'<span class="mono">{esc(lbl)}</span>')
+            e_rows.append(
+                f'<tr><th>PLF {ev["millesime"]}</th><td>{art_h}</td>'
+                f'<td>{" · ".join(passages) or EN_ATTENTE}</td>'
+                f'<td>{", ".join(motifs_h)}</td></tr>')
+        eval_html = (
+            '<h2>Évaluations préalables</h2>'
+            '<p class="intro">Articles du projet de loi de finances (PLF 2010–2027) reliés par référence juridique '
+            'ou numéro de dépense fiscale (<code>series/depenses-fiscales/evaluations.jsonl</code>).</p>'
+            '<div class="table-wrap"><table class="serie"><thead><tr><th>Édition</th><th>Article</th>'
+            f'<th>Passages</th><th>Lien</th></tr></thead><tbody>{"".join(e_rows)}</tbody></table></div>')
+
     body = f"""
 <main class="entite">
   <p class="kicker"><a href="{up}df/index.html">Dépenses fiscales</a> · <span class="df-num">{esc(numero)}</span></p>
@@ -337,6 +382,7 @@ def page_df(m, d, trouve):
   {table_cout(couts, up)}
   <h2>Bénéficiaires</h2>
   {b_html or '<p class="intro">Aucun nombre.</p>'}
+  {eval_html}
   <h2>La fiche, édition par édition</h2>
   {etat_html}
   {ref_html}
@@ -623,7 +669,7 @@ def build(dist, root, d=None):
 
 
 def liens_fiches(d, doc_id, up="../../"):
-    """Bloc titre d'une fiche → liens vers sa dépense fiscale et sa mission (pour la page du document)."""
+    """Bloc titre d'une fiche ou d'un article évalué → liens vers ses entités (pour la page du document)."""
     out = {}
     prefixe = doc_id + "#"
     for src, e in d["par_source"].items():
@@ -637,6 +683,20 @@ def liens_fiches(d, doc_id, up="../../"):
         if imp.get("cle") in d["pages"]:
             liens.append("impôt " + lien_cle(imp["cle"], up, imp["libelle"]))
         out[src[len(prefixe):]] = f'<p class="fiche-liens">{" · ".join(liens)}</p>'
+    for src, evs in d.get("evaluations_par_source", {}).items():
+        if not src.startswith(prefixe):
+            continue
+        liens = []
+        for ev in sorted(evs, key=lambda x: x["cle"]):
+            cle = ev["cle"]
+            if cle not in d["pages"]:
+                continue
+            m = d["mesures"].get(cle)
+            num = m["numeros"][-1]["numero"] if m else cle[3:]
+            titre = m["intitule_courant"] if m else cle
+            liens.append(f'<a href="{up}{chemin(cle)}/index.html" title="{esc(titre)}">{esc(num)}</a>')
+        if liens:
+            out[src[len(prefixe):]] = f'<p class="fiche-liens">Dépenses fiscales liées : {", ".join(liens)}</p>'
     return out
 
 

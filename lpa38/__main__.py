@@ -378,10 +378,12 @@ def cmd_series(a, cat):
         e["path"] = doc_dir(cat[e["id"]])
     aggr = ind.construire(eds, points, iref)
     ind.lignes_impot_des_etats(etats, eds, iref, aggr["depenses-fiscales-par-impot"][0])
-    out = df.ecrire(ROOT, eds, mesures, points, etats)
+    eval_eds = df.charger_evaluations(cat, doc_dir)
+    evaluations = df.lier_evaluations(mesures, etats, eval_eds)
+    out = df.ecrire(ROOT, eds, mesures, points, etats, evaluations, eval_eds)
     sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
     print(f"{os.path.relpath(out, ROOT)} : {len(mesures)} mesure(s), {len(points)} point(s), "
-          f"{len(etats)} état(s), {len(eds)} édition(s)")
+          f"{len(etats)} état(s), {len(evaluations)} lien(s) d'évaluation ({len(eval_eds)} EP), {len(eds)} édition(s)")
     if sans_preuve:
         print("  nature sans preuve trouvée dans : " + ", ".join(sans_preuve))
     if sans_objet:

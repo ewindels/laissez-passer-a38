@@ -92,7 +92,7 @@ Sur le site : `d/plf-2026-vm-t2/#p061-y124`.
 
 ### Les pages tirées des séries
 
-Le site a aussi une page par clé de série (section 9), à une adresse dérivée de la clé : `df/<numéro-clé>/` (`df:920301-2020` → `df/920301-2020/`), `mission/<libellé>/`, `impot/<libellé>/` (une ligne « dont » garde son `/` : `impot/impot-sur-le-revenu/dont-credit-d-impot/`), et une page par collection, `c/<collection>/`. Comme la clé, l'adresse d'une dépense fiscale peut changer quand le référentiel relie une renumérotation. Chaque chiffre de ces pages renvoie à son tableau ou à son bloc dans la page du document ; chaque fiche du VM tome II renvoie à sa dépense fiscale, sa mission et son impôt. `lpa38 site` vérifie, à la fin, que chaque lien interne mène à un fichier et à une ancre qui existent.
+Le site a aussi une page par clé de série (section 9), à une adresse dérivée de la clé : `df/<numéro-clé>/` (`df:920301-2020` → `df/920301-2020/`), `mission/<libellé>/`, `impot/<libellé>/` (une ligne « dont » garde son `/` : `impot/impot-sur-le-revenu/dont-credit-d-impot/`), et une page par collection, `c/<collection>/`. Comme la clé, l'adresse d'une dépense fiscale peut changer quand le référentiel relie une renumérotation. Chaque chiffre de ces pages renvoie à son tableau ou à son bloc dans la page du document ; chaque fiche du VM tome II renvoie à sa dépense fiscale, sa mission et son impôt ; chaque page de dépense fiscale renvoie aux articles d'évaluations préalables qui la créent ou la modifient (titre, dispositif, section 4.2.1 et ses tableaux), et réciproquement. `lpa38 site` vérifie, à la fin, que chaque lien interne mène à un fichier et à une ancre qui existent.
 
 ## 4. `document.json`
 
@@ -406,6 +406,8 @@ Deuxième type : un article du projet de loi de finances et son évaluation pré
     { "numero": "6.3", "titre": "Modalités de suivi de la disposition (durée d’application, évaluation)", "blocs": ["p030-b04", "p030-b05"] }
   ],
   "incidences_budgetaires": ["p029-t1"],
+  "references": [{ "entite": "cgi:298-septies", "zones": ["dispositif", "3.2"], "source": "plf-2018-ep#p026-b03" }],
+  "depenses_fiscales": [],
   "sources": { "titre": "plf-2018-ep#p026-b02", "dispositif": "plf-2018-ep#p026-b03", "incidences_budgetaires": "plf-2018-ep#p029-b11" },
   "page": 26
 }
@@ -416,6 +418,8 @@ Deuxième type : un article du projet de loi de finances et son évaluation pré
 - **`dispositif`** : les blocs du texte de l'article, entre son titre et le titre « Évaluation préalable de l'article ».
 - **`sections`** : les sections du plan fixé par l'article 51 de la LOLF, dans l'ordre : `1` à `1.4`, `2` à `2.3`, `3` à `3.4`, `4`, `4.1` et ses `4.1.x`, `4.2`, `4.2.1`, `4.2.2`, `4.3`, `5` à `5.2`, `6` à `6.3` (les éditions anciennes en ont moins). Une section est un titre numéroté à un ou deux rangs, ou à trois sous `4.1` et `4.2`, dont le numéro suit celui de la section précédente : un « 1. » ou un « 1.1.1 » à l'intérieur d'une section reste un de ses blocs. `titre` est le titre imprimé, sans son numéro. `blocs` : du titre de la section (compris) jusqu'à la section suivante, sans en-têtes ni pieds de page. Un article sans plan (évaluation renvoyée à une autre annexe, article 1er obligatoire) a une seule section, de `numero` `null`, qui commence au titre « Évaluation préalable de l'article ».
 - **`incidences_budgetaires`** : les tableaux de la section 4.2.1, désignés et non interprétés : on n'en tire aucun montant.
+- **`references`** : les articles juridiques (`cgi:`, `cibs:`, `cdouanes:`, même forme d'`entite` que les fiches) modifiés, créés ou abrogés dans le dispositif (hors texte cité entre guillemets `« … »`, sauf en-têtes `« Art. X. »`, et hors ancres positionnelles « Après/Avant l'article X, il est inséré… ») ou dans la section « Liste des dispositions… » (`3.2`, ou `3.1` au PLF 2010, hors indexations induites et versions consolidées). Chaque entrée porte `entite`, `zones` (`dispositif`, `3.2`) et `source` (le premier bloc `doc-id#bloc-id`).
+- **`depenses_fiscales`** : les numéros de dépenses fiscales (6 chiffres) explicitement cités dans un bloc ou tableau à contexte explicite (« dépense fiscale », « DF », « VMT2 »…) des sections `3.2` (Liste des dispositions), `4.2.1` (Incidences budgétaires) ou `4.3` (Méthode d'évaluation), avec `numero`, `section` et `source`.
 - **`sources`** : `titre`, `dispositif` (son premier bloc), `incidences_budgetaires` (le titre de la section 4.2.1). `page` est la page du titre.
 
 Le contrôle propre à ce type, `coherence-sommaire` (section 10), compare les articles lus à ceux du sommaire du document.
@@ -476,10 +480,11 @@ Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie �
 
 ```
 series/<serie>/
-  serie.json       ce que vaut chaque colonne, édition par édition, et la preuve dans le PDF
-  mesures.jsonl    une ligne par entité suivie : clé, numéros, intitulés, éditions, trous, ruptures
-  points.jsonl     une ligne par point : clé, grandeur, année, nature, valeur, édition, source
-  etats.jsonl      (depenses-fiscales) une ligne par mesure et par édition : ses attributs, sous une forme commune
+  serie.json         ce que vaut chaque colonne, édition par édition, et la preuve dans le PDF
+  mesures.jsonl      une ligne par entité suivie : clé, numéros, intitulés, éditions, trous, ruptures
+  points.jsonl       une ligne par point : clé, grandeur, année, nature, valeur, édition, source
+  etats.jsonl        (depenses-fiscales) une ligne par mesure et par édition : ses attributs, sous une forme commune
+  evaluations.jsonl  (depenses-fiscales) une ligne par lien (mesure, article d'évaluation préalable)
 ```
 
 Un fichier par sorte de contenu, pas un par clé (section 2) : un chiffre qui change bouge une ligne de `points.jsonl`. Un dossier n'a qu'un type de clé : un impôt, une mission ont chacun le leur (plus bas, « Les indicateurs agrégés »). Le fichier des entités s'appelle `mesures.jsonl` pour la série `depenses-fiscales`, `entites.jsonl` pour les autres.
@@ -572,6 +577,19 @@ Chaque fiche donne un point de grandeur `beneficiaires`, dans le même `points.j
 - **`categorie_beneficiaires`** : celle du point `beneficiaires` de la même édition. Le nombre reste dans `points.jsonl`.
 
 Rien n'y est interprété au-delà de la forme : `methode_chiffrage` et `norme_reference` restent le texte imprimé (« données DGI » aux PLF 2006 à 2008, « données déclaratives fiscales » ensuite : on ne les identifie pas).
+
+### Liens avec les évaluations préalables
+
+`evaluations.jsonl` relie chaque dépense fiscale (`cle`) aux articles des évaluations préalables (`plf/evaluations-prealables`) qui la créent ou la modifient, par deux motifs déterministes tirés des enregistrements `evaluation-prealable` :
+- **référence juridique** (`type: "reference"`) : un article `cgi:`, `cibs:` ou `cdouanes:` modifié, créé ou abrogé dans le dispositif ou la section `3.2` qui correspond à une fiche de la mesure sur l'article entier (dès lors qu'au plus 5 mesures du corpus le citent, ce qui écarte les articles-conteneurs comme `cgi:81`, `cgi:223-O`, `cgi:157`, `cgi:261`), ou sur un article subdivisé lorsqu'une seule mesure du corpus le cite ;
+- **numéro de dépense fiscale** (`type: "numero"`) : un numéro à 6 chiffres explicitement cité dans les sections `3.2`, `4.2.1` ou `4.3`, résolu vers sa clé au millésime de l'évaluation.
+
+```json
+{"cle": "df:200302", "millesime": 2015, "edition": "plf-2015-ep", "numero": "44", "article": "Article 44",
+ "intitule": "Taux majoré de crédit d’impôt recherche en faveur des entreprises exposant des dépenses de recherche dans les départements d’outre-mer",
+ "motifs": [{"type": "reference", "entite": "cgi:244-quater-B", "zones": ["dispositif", "3.2"], "source": "plf-2015-ep#p255-y229"}],
+ "sources": {"titre": "plf-2015-ep#p255-y129", "dispositif": "plf-2015-ep#p255-y229", "incidences_budgetaires": "plf-2015-ep#p257-y298", "tableaux_incidences": ["plf-2015-ep#p257-t330"]}}
+```
 
 ### Identité d'une mesure
 

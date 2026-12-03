@@ -36,8 +36,10 @@ from ..rapprochements import declassed_codes
 
 SERIE = "depenses-fiscales"
 COLLECTION = "plf/voies-et-moyens-t2"
+COLLECTION_EP = "plf/evaluations-prealables"
 REFERENTIEL = os.path.join("referentiels", "entites", "correspondances-depenses-fiscales.json")
 SEUIL_INTITULE = 0.5
+SEUIL_ARTICLE_PARTAGE = 5
 
 # Ce que vaut une colonne quand la grille n'imprime pas la nature : (premier millésime, dernier,
 # nature_lue, motif de la preuve dans le document, explication).
@@ -568,11 +570,164 @@ def reconnaitre(anomalies, ref):
     return [k for k in keys if k not in vus]
 
 
+# --- Liens avec les évaluations préalables -------------------------------------------------------
+
+_ADVERBES_LATINS = re.compile(
+    r"^(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|"
+    r"undecies|duodecies|terdecies|quaterdecies|quindecies|sexdecies|septdecies|octodecies|novodecies|"
+    r"vicies|unvicies|duovicies|tervicies|quatervicies|quinvicies|sexvicies|septvicies|octovicies|novovicies|tricies)$",
+    re.I,
+)
+_ART_I_CGI = {150, 199, 200, 220, 223, 244, 990, 1383, 1384, 1466}
+
+
+def entite_article_base(ent):
+    """(prefixe, article_base, a_subdivision) d'une `entite` de fiche (`cgi:`, `cibs:`, `cdouanes:`), ou None."""
+    if not ent or ":" not in ent:
+        return None
+    prefix, rest = ent.split(":", 1)
+    if prefix not in ("cgi", "cibs", "cdouanes"):
+        return None
+    r = re.sub(r"^Article-", "", rest)
+    if prefix == "cibs":
+        m = re.match(r"^(L\.?-\d+-\d+(?:-\d+)?)(.*)$", r)
+        if not m:
+            return None
+        return prefix, re.sub(r"^L\.?-", "L.-", m.group(1)), bool(m.group(2).strip("-"))
+    toks = r.split("-")
+    if not toks or not re.fullmatch(r"\d{1,4}", toks[0]):
+        return None
+    art = [toks[0]]
+    i = 1
+    while i < len(toks):
+        t = toks[i]
+        if t in ("0", "00"):
+            art.append(t)
+        elif _ADVERBES_LATINS.fullmatch(t):
+            art.append(t.lower())
+        elif re.fullmatch(r"[A-Z]{1,2}", t):
+            if t in ("II", "III", "IV", "VI", "VII", "VIII", "IX"):
+                break
+            if t in ("I", "V", "X") and i + 1 < len(toks) and not _ADVERBES_LATINS.fullmatch(toks[i + 1]):
+                break
+            if t == "I" and len(art) >= 2 and re.fullmatch(r"[A-Z]{1,2}", art[-1]):
+                break
+            if t == "I" and int(art[0]) not in _ART_I_CGI:
+                break
+            art.append(t)
+        else:
+            break
+        i += 1
+    return prefix, "-".join(art), bool("-".join(toks[i:]))
+
+
+def charger_evaluations(cat, doc_dir):
+    """Les éditions construites de `plf/evaluations-prealables` : [{id, millesime, records}]."""
+    eds = []
+    for e in cat.values():
+        if e.get("collection") != COLLECTION_EP or not e.get("millesime"):
+            continue
+        rp = os.path.join(doc_dir(e), "enregistrements.jsonl")
+        if not os.path.exists(rp):
+            continue
+        with open(rp) as f:
+            records = [json.loads(l) for l in f]
+        eds.append({"id": e["id"], "millesime": e["millesime"], "records": records})
+    return sorted(eds, key=lambda x: x["millesime"])
+
+
+def lier_evaluations(mesures, etats, eval_eds):
+    """Relie chaque dépense fiscale (`cle`) aux articles d'évaluations préalables qui la créent ou la modifient.
+
+    Deux motifs déterministes :
+    - une référence juridique (`cgi:`, `cibs:`, `cdouanes:`) modifiée/créée/abrogée dans le dispositif ou la
+      section 3.2 : correspondance sur l'article entier si ≤ `SEUIL_ARTICLE_PARTAGE` mesures le citent (ou sur
+      un article subdivisé quand une seule mesure du corpus le cite), ce qui exclut les articles-conteneurs
+      (`cgi:81`, `cgi:223-O`, `cgi:157`, `cgi:261`, …) ;
+    - un numéro de dépense fiscale (6 chiffres) explicitement cité dans les sections 3.2, 4.2.1 ou 4.3.
+    """
+    exact_par_ent, tous_par_ent = {}, {}
+    for e in etats:
+        for ref in e.get("references") or []:
+            p = entite_article_base(ref.get("entite"))
+            if not p:
+                continue
+            k = f"{p[0]}:{p[1]}"
+            tous_par_ent.setdefault(k, set()).add(e["cle"])
+            if not p[2]:
+                exact_par_ent.setdefault(k, set()).add(e["cle"])
+
+    num_vers_mesures = {}
+    for m in mesures:
+        for n in m["numeros"]:
+            num_vers_mesures.setdefault(n["numero"], []).append((n["de"], n["a"], m["cle"]))
+
+    def cle_du_numero(num, millesime):
+        cands = num_vers_mesures.get(num)
+        if not cands:
+            return None
+        return min(cands, key=lambda t: 0 if t[0] <= millesime <= t[1]
+                   else min(abs(millesime - t[0]), abs(millesime - t[1])))[2]
+
+    liens = []
+    for ed in eval_eds:
+        doc_id, mil = ed["id"], ed["millesime"]
+        for r in ed["records"]:
+            par_cle = {}
+            for ref in r.get("references") or []:
+                ent = ref.get("entite")
+                tous = tous_par_ent.get(ent)
+                if not tous:
+                    continue
+                if len(tous) == 1:
+                    cands = tous
+                elif len(tous) <= SEUIL_ARTICLE_PARTAGE:
+                    cands = exact_par_ent.get(ent, set())
+                else:
+                    cands = set()
+                for cle in cands:
+                    par_cle.setdefault(cle, []).append({
+                        "type": "reference", "entite": ent,
+                        "zones": ref.get("zones") or [], "source": ref.get("source"),
+                    })
+            for df_ref in r.get("depenses_fiscales") or []:
+                cle = cle_du_numero(df_ref.get("numero"), mil)
+                if cle:
+                    par_cle.setdefault(cle, []).append({
+                        "type": "numero", "numero": df_ref["numero"],
+                        "section": df_ref.get("section") or "", "source": df_ref.get("source"),
+                    })
+            if not par_cle:
+                continue
+            src = r.get("sources") or {}
+            sources = {"titre": src.get("titre")}
+            if src.get("dispositif"):
+                sources["dispositif"] = src["dispositif"]
+            if src.get("incidences_budgetaires"):
+                sources["incidences_budgetaires"] = src["incidences_budgetaires"]
+            tableaux = [f"{doc_id}#{tid}" for tid in (r.get("incidences_budgetaires") or [])]
+            if tableaux:
+                sources["tableaux_incidences"] = tableaux
+            for cle, motifs in par_cle.items():
+                liens.append({
+                    "cle": cle,
+                    "millesime": mil,
+                    "edition": doc_id,
+                    "numero": r["numero"],
+                    "article": r.get("article"),
+                    "intitule": r.get("intitule"),
+                    "motifs": motifs,
+                    "sources": sources,
+                })
+    liens.sort(key=lambda x: (x["cle"], x["millesime"], int(re.match(r"\d+", str(x["numero"])).group()), str(x["numero"])))
+    return liens
+
+
 def _dump(obj):
     return json.dumps(obj, ensure_ascii=False)
 
 
-def ecrire(root, eds, mesures, points, etats):
+def ecrire(root, eds, mesures, points, etats, evaluations=None, eval_eds=None):
     out = os.path.join(root, "series", SERIE)
     os.makedirs(out, exist_ok=True)
     meta = {
@@ -595,6 +750,8 @@ def ecrire(root, eds, mesures, points, etats):
                       "preuve": e["preuve"], "beneficiaires_lue": e["beneficiaires_lue"],
                       "preuve_beneficiaires": e["preuve_beneficiaires"]} for e in eds],
     }
+    if eval_eds is not None:
+        meta["evaluations_prealables"] = [{"id": e["id"], "millesime": e["millesime"]} for e in eval_eds]
     with open(os.path.join(out, "serie.json"), "w") as f:
         f.write(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")
     with open(os.path.join(out, "mesures.jsonl"), "w") as f:
@@ -603,4 +760,7 @@ def ecrire(root, eds, mesures, points, etats):
         f.writelines(_dump(p) + "\n" for p in points)
     with open(os.path.join(out, "etats.jsonl"), "w") as f:
         f.writelines(_dump(e) + "\n" for e in etats)
+    if evaluations is not None:
+        with open(os.path.join(out, "evaluations.jsonl"), "w") as f:
+            f.writelines(_dump(ev) + "\n" for ev in evaluations)
     return out

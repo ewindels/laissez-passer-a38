@@ -28,7 +28,251 @@ SECTION = re.compile(r"^\s*(?:[ÉE]valuation préalable de l.article\s*:?\s*)?([
 TITRE_ARTICLE = re.compile(r"^\s*articles?\s+\d+(?:er)?\s*:", re.I)
 EVALUATION = re.compile(r"^\s*[ÉE]valuation préalable de l.article", re.I)
 INCIDENCES_BUDGETAIRES = "4.2.1"
+SECTIONS_DF = {"3.2", "4.2.1", "4.3"}
 HORS_TEXTE = ("entete-page", "pied-page")
+
+# --- Extraction déterministe des références juridiques et numéros de dépenses fiscales -------------
+
+_ADVERBES = (
+    r"bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|"
+    r"undecies|duodecies|terdecies|quaterdecies|quindecies|sexdecies|septdecies|octodecies|novodecies|"
+    r"vicies|unvicies|duovicies|tervicies|quatervicies|quinvicies|sexvicies|septvicies|octovicies|novovicies|tricies"
+)
+_ADV_RX = re.compile(rf"^(?:{_ADVERBES})$", re.I)
+_ADV_CI = rf"(?i:{_ADVERBES})"
+
+_CODE_PATS = [
+    (re.compile(r"\b(?:code\s+g[ée]n[ée]ral\s+des\s+imp[ôo]ts|CGI)\b", re.I), "cgi"),
+    (re.compile(r"\b(?:code\s+des\s+impositions\s+sur\s+les\s+biens\s+et\s+(?:les\s+)?services|CIBS)\b", re.I), "cibs"),
+    (re.compile(r"\bcode\s+des\s+douanes\b", re.I), "cdouanes"),
+]
+_AUTRE_CODE = re.compile(
+    r"\b(?:livre\s+des\s+proc[ée]dures\s+fiscales|LPF|"
+    r"code\s+(?:de\s+la\s+s[ée]curit[ée]\s+sociale|g[ée]n[ée]ral\s+des\s+collectivit[ée]s\s+territoriales|"
+    r"de\s+commerce|mon[ée]taire\s+et\s+financier|de\s+la\s+construction|de\s+l['’]environnement|"
+    r"rural|du\s+travail|de\s+l['’][ée]nergie|des\s+transports|de\s+l['’]action\s+sociale|"
+    r"du\s+patrimoine|de\s+la\s+sant[ée]|de\s+l['’][ée]ducation|p[ée]nal|civil|des\s+postes|"
+    r"de\s+la\s+d[ée]fense|forestier|minier|des\s+juridictions|des\s+relations|de\s+la\s+consommation|"
+    r"de\s+la\s+propri[ée]t[ée]|de\s+l['’]urbanisme|du\s+cin[ée]ma|du\s+sport|du\s+tourisme|"
+    r"de\s+la\s+recherche|de\s+l['’]entr[ée]e|de\s+proc[ée]dure|d['’]organisation|des\s+communes)|"
+    r"annexe\s+(?:I|II|III|IV)\s+(?:au|du)\s+(?:code\s+g[ée]n[ée]ral\s+des\s+imp[ôo]ts|CGI))\b",
+    re.I,
+)
+_ANNEXE_CGI = re.compile(r"\bannexe\s+(?:I|II|III|IV)\b", re.I)
+
+# Numéro d'article CGI / code des douanes (sensible à la casse sur [A-Z]{1,2} pour ne pas avaler « du »).
+_ART_CGI = (
+    r"\d{1,4}"
+    r"(?:(?:\s*-\s*0{1,2}|\s+" + _ADV_CI + r"))*"
+    r"(?:\s+(?!(?:I{1,3}|IV|VI{0,3}|IX|X|L|M)\b)[A-Z]{1,2}(?:\s+" + _ADV_CI + r")?)?"
+    r"(?:\s*-\s*0{1,2}\s+[A-Z]{1,2}(?:\s+" + _ADV_CI + r")?)?"
+)
+_ART_CIBS = r"L\.?\s*\d+-\d+(?:-\d+)?"
+
+_QUOTED_ART_HEAD = re.compile(r"^\s*(?:\(\d+\)\s*)?«\s*Art\.\s+(" + _ART_CIBS + r"|" + _ART_CGI + r")\s*\.")
+_ANCRE_POSITION = re.compile(
+    r"\b(?i:Apr[èe]s|Avant)\s+(?i:l['’]article)\s+(?:" + _ART_CIBS + r"|" + _ART_CGI + r")"
+    r"(?:\s+(?i:du)\s+(?i:m[êe]me\s+code|code\s+g[ée]n[ée]ral\s+des\s+imp[ôo]ts|CGI|code\s+des\s+douanes|"
+    r"code\s+des\s+impositions[^,]*))?"
+    r"\s*,\s*(?i:il\s+est\s+ins[ée]r[ée])",
+)
+_LISTE_ARTICLES = re.compile(
+    r"\b(?i:articles?)\s+((?:" + _ART_CIBS + r"|" + _ART_CGI + r")"
+    r"(?:\s*(?:,|(?i:et))\s*(?:" + _ART_CIBS + r"|" + _ART_CGI + r"))*)"
+    r"(?:\s+(?i:du|au|dans\s+le)\s+([^.;:\n]+))?",
+)
+_STOP_32 = re.compile(r"^\s*(?:Par\s+ailleurs\s*,\s*plusieurs\s+dispositifs|Version\s+consolid[ée]e)", re.I)
+_TRANSITION_CODE = re.compile(
+    r"(?:est\s+ainsi\s+modifi[ée]|sont\s+supprim[ée]s|au\s+code\s+g[ée]n[ée]ral|"
+    r"^\s*(?:[IVX]+\.\s*[-–]?\s*)?(?:Le\s+)?(?:code|livre)\b|du\s+CGI\s*:|"
+    r"(?:Apr[èe]s|Avant)\s+l['’]article\b.*?\bil\s+est\s+ins[ée]r[ée])",
+    re.I,
+)
+_NUM_DF = re.compile(r"(?<![\d,.])(\d{6})(?![\d,.])")
+_INDICE_DF = re.compile(r"d[ée]pense|vmt2|voies\s+et\s+moyens|\bDF\b|n°\s*\d{6}|num[ée]ro", re.I)
+
+
+def _norm_cgi(s):
+    s = re.sub(r"\s+", "-", re.sub(r"\s*-\s*", "-", s.strip()))
+    return "-".join(t.lower() if _ADV_RX.fullmatch(t) else t for t in s.split("-"))
+
+
+def _norm_cibs(s):
+    return re.sub(r"\s+", "-", re.sub(r"^L\.?\s*", "L.-", s.strip()))
+
+
+def _detecter_code(text):
+    if _ANNEXE_CGI.search(text):
+        return "other"
+    for rx, pref in _CODE_PATS:
+        if rx.search(text):
+            return pref
+    if _AUTRE_CODE.search(text):
+        return "other"
+    return None
+
+
+def _hors_guillemets(blocs_texte):
+    """Texte du dispositif hors citations « … », plus les articles créés en tête de citation (« Art. X. »)."""
+    in_quote = False
+    for bid, text in blocs_texte:
+        created = []
+        t_strip = re.sub(r"^\s*\(\d+\)\s*", "", text)
+        if t_strip.startswith("«"):
+            m = _QUOTED_ART_HEAD.match(text)
+            if m:
+                created.append(m.group(1))
+            if "»" in t_strip:
+                in_quote = False
+                yield bid, t_strip.rsplit("»", 1)[1], created
+            else:
+                in_quote = True
+                yield bid, "", created
+            continue
+        if in_quote:
+            if "»" in text:
+                in_quote = False
+                yield bid, text.rsplit("»", 1)[1], created
+            else:
+                yield bid, "", created
+            continue
+        out, i = [], 0
+        while i < len(text):
+            if text[i] == "«":
+                j = text.find("»", i + 1)
+                if j != -1:
+                    out.append(" ")
+                    i = j + 1
+                else:
+                    in_quote = True
+                    break
+            else:
+                out.append(text[i])
+                i += 1
+        yield bid, "".join(out), created
+
+
+def _extraire_refs_zone(blocs_texte, est_dispositif=True):
+    """Références juridiques (`cgi:`, `cibs:`, `cdouanes:`) d'une zone : {entite: premier_bloc_id}."""
+    found = {}
+    active_code = None
+    stream = _hors_guillemets(blocs_texte) if est_dispositif else ((bid, txt, []) for bid, txt in blocs_texte)
+    for bid, txt, created in stream:
+        if not est_dispositif and _STOP_32.match(txt):
+            break
+        txt = txt.replace("\xa0", " ").replace("\u202f", " ")
+        code_blk = _detecter_code(txt)
+        if code_blk and _TRANSITION_CODE.search(txt):
+            active_code = None if code_blk == "other" else code_blk
+        elif not est_dispositif and code_blk and len(txt.strip()) < 60:
+            active_code = None if code_blk == "other" else code_blk
+
+        if created and active_code:
+            for c in created:
+                c = c.replace("\xa0", " ").replace("\u202f", " ")
+                if active_code == "cibs" and c.startswith("L"):
+                    ent = f"cibs:{_norm_cibs(c)}"
+                elif active_code in ("cgi", "cdouanes") and not c.startswith("L"):
+                    ent = f"{active_code}:{_norm_cgi(c)}"
+                else:
+                    continue
+                found.setdefault(ent, bid)
+
+        clean = _ANCRE_POSITION.sub("il est inséré", txt)
+        for m in _LISTE_ARTICLES.finditer(clean):
+            art_list, trailing = m.group(1), m.group(2) or ""
+            code = _detecter_code(trailing)
+            if code == "other":
+                continue
+            if code is None:
+                if re.search(r"\bm[êe]me\s+code\b", trailing, re.I):
+                    code = active_code
+                elif re.search(r"\bde\s+la\s+loi\b|\bdu\s+pr[ée]sent\b|\bde\s+l['’]ordonnance\b", trailing, re.I):
+                    continue
+                elif re.search(r"\bdu\s+CGI\b|\bdu\s+code\s+g[ée]n[ée]ral", txt[max(0, m.start() - 80):m.start()], re.I):
+                    code = "cgi"
+                else:
+                    code = active_code
+            if not code or code == "other":
+                continue
+            if _ANNEXE_CGI.search(clean[max(0, m.start() - 40):m.start()]):
+                continue
+            if _detecter_code(trailing) in ("cgi", "cibs", "cdouanes"):
+                active_code = code
+            for item in re.split(r"\s*(?:,|(?i:et))\s*", art_list):
+                item = item.strip()
+                if not item:
+                    continue
+                if code == "cibs":
+                    if not item.startswith("L"):
+                        continue
+                    ent = f"cibs:{_norm_cibs(item)}"
+                else:
+                    if item.startswith("L"):
+                        continue
+                    if int(re.match(r"(\d+)", item).group(1)) >= 1970:
+                        continue
+                    ent = f"{code}:{_norm_cgi(item)}"
+                found.setdefault(ent, bid)
+    return found
+
+
+def _texte_bloc(b):
+    if b.get("type") == "tableau":
+        t = b.get("tableau")
+        if isinstance(t, dict):
+            parts = list(t.get("colonnes") or [])
+            for row in t.get("lignes") or []:
+                parts.extend(row)
+            return " | ".join(parts)
+        return ""
+    return b.get("texte") or ""
+
+
+def _est_liste_dispositions(section):
+    return "liste des dispositions" in (section.get("titre") or "").lower()
+
+
+def _references_article(corps, dispositif, sections, doc_id):
+    """Références juridiques (`cgi:`, `cibs:`, `cdouanes:`) modifiées/créées/abrogées et numéros de DF cités."""
+    par_id = {b["id"]: b for b in corps}
+    disp_blks = [(bid, _texte_bloc(par_id[bid])) for bid in dispositif if bid in par_id]
+    s32_blks = []
+    for s in sections:
+        if _est_liste_dispositions(s):
+            s32_blks.extend((bid, _texte_bloc(par_id[bid])) for bid in s["blocs"][1:] if bid in par_id)
+    r_disp = _extraire_refs_zone(disp_blks, est_dispositif=True)
+    r_s32 = _extraire_refs_zone(s32_blks, est_dispositif=False)
+    refs = []
+    vus = {}
+    for ent, bid in r_disp.items():
+        vus[ent] = {"entite": ent, "zones": ["dispositif"], "source": f"{doc_id}#{bid}"}
+        refs.append(vus[ent])
+    for ent, bid in r_s32.items():
+        if ent in vus:
+            vus[ent]["zones"].append("3.2")
+        else:
+            vus[ent] = {"entite": ent, "zones": ["3.2"], "source": f"{doc_id}#{bid}"}
+            refs.append(vus[ent])
+
+    # Numéros de dépenses fiscales (6 chiffres) explicitement cités dans les sections 3.2, 4.2.1 ou 4.3.
+    dfs, vus_num = [], set()
+    for s in sections:
+        if not (_est_liste_dispositions(s) or s.get("numero") in SECTIONS_DF):
+            continue
+        sec_num = s.get("numero") or ""
+        for bid in s.get("blocs") or []:
+            if bid not in par_id:
+                continue
+            txt = _texte_bloc(par_id[bid])
+            if not _INDICE_DF.search(txt):
+                continue
+            for m in _NUM_DF.finditer(txt):
+                code = m.group(1)
+                if code not in vus_num:
+                    vus_num.add(code)
+                    dfs.append({"numero": code, "section": sec_num, "source": f"{doc_id}#{bid}"})
+    return refs, dfs
 
 
 def is_card_page(lines):
@@ -126,6 +370,7 @@ def _article(blocks, i, fin, niveau, doc_id):
     s421 = next((s for s in sections if s["numero"] == INCIDENCES_BUDGETAIRES), None)
     if s421:
         sources["incidences_budgetaires"] = f"{doc_id}#{s421['blocs'][0]}"
+    refs, dfs = _references_article(corps, dispositif, sections, doc_id)
     rec = {
         "type": TYPE,
         "numero": m.group(2),
@@ -134,6 +379,8 @@ def _article(blocks, i, fin, niveau, doc_id):
         "dispositif": dispositif,
         "sections": sections,
         "incidences_budgetaires": tableaux,
+        "references": refs,
+        "depenses_fiscales": dfs,
         "sources": sources,
         "page": tete["page"],
     }
