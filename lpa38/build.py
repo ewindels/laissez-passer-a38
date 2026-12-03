@@ -312,13 +312,30 @@ def build(entry, root):
         if b.get("unite_bbox"):
             t["unite_position"] = b["unite_bbox"]
         tables.append(t)
-    sortie.write_tables(out, tables)
+    table_offsets = sortie.write_tables(out, tables)
     if records:
         with open(os.path.join(out, "enregistrements.jsonl"), "w") as f:
             for r in records:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    md, sections = render_markdown(meta, blocks, records)
     with open(os.path.join(out, "texte.md"), "w") as f:
-        f.write(render_markdown(meta, blocks, records))
+        f.write(md)
+    plan = {
+        "id": meta["id"],
+        "collection": meta["collection"],
+        "titre": meta["titre"],
+        "pages": meta["provenance"]["pages"],
+        "octets_md": len(md.encode("utf-8")),
+        "sections": sections,
+        "tableaux": [
+            {"id": t["id"], "pages": t["pages"], "titre": t.get("titre"), "unite": t.get("unite"),
+             "colonnes": t.get("colonnes") or [], "lignes": len(t.get("lignes") or []),
+             "octets": table_offsets[t["id"]]}
+            for t in tables
+        ],
+    }
+    with open(os.path.join(out, "plan.json"), "w") as f:
+        json.dump(plan, f, ensure_ascii=False, indent=1)
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "avertissements": warnings,
                    "corrections": corr_res, "coquilles": coq, "totaux": tot_ecarts, "continuite": {},

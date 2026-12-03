@@ -128,16 +128,21 @@ def render_markdown(meta, blocks, records=()):
         "statut": meta["verification"]["statut"],
     }
     out = ["---"] + [f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fm.items()] + ["---", ""]
+    pos = len(("\n".join(out) + "\n").encode("utf-8"))
+    sections = []
     page = None
     for b in blocks:
         if b["type"] in ("entete-page", "pied-page"):
             continue
         if b["page"] != page:
             page = b["page"]
-            out.append(f"<!-- page {page} -->\n")
+            chunk = f"<!-- page {page} -->\n"
+            out.append(chunk)
+            pos += len((chunk + "\n").encode("utf-8"))
         bid = b["id"]
         t = b["type"]
         if t == "titre":
+            sections.append({"id": bid, "page": b["page"], "niveau": b["niveau"], "titre": b["texte"], "octets": [pos, 0]})
             lines = [f"{'#' * min(6, b['niveau'] + 1)} {b['texte']}"]
         elif t == "liste":
             lines = [f"- {_md_text(b)}"]
@@ -157,5 +162,16 @@ def render_markdown(meta, blocks, records=()):
             # chaque écart avec le PDF reste lisible : la page est donnée par le commentaire « page » au-dessus
             a, z = _ecart(str(c.get("avant")), str(c.get("apres")))
             lines.append(f"<!-- corrigé ({c.get('nature')}) {c.get('champ')} : le PDF imprime « {a} », on lit « {z} » -->")
-        out.append("\n".join(lines) + "\n")
-    return "\n".join(out) + "\n"
+        chunk = "\n".join(lines) + "\n"
+        out.append(chunk)
+        pos += len((chunk + "\n").encode("utf-8"))
+    md = "\n".join(out) + "\n"
+    total = len(md.encode("utf-8"))
+    for i, s in enumerate(sections):
+        end = total
+        for nxt in sections[i + 1:]:
+            if nxt["niveau"] <= s["niveau"]:
+                end = nxt["octets"][0]
+                break
+        s["octets"][1] = end
+    return md, sections

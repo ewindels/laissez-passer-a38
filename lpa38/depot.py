@@ -150,3 +150,99 @@ def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, d
     path, n = ecrire_etat(root, cat)
     print(f"état : {os.path.relpath(path, root)} ({n} entrées) ; référence locale mise à jour dans .cache/ref/")
     return 0
+
+
+def servir(root, host="127.0.0.1", port=8787):
+    """Sert le bucket public en local (avec HTTP Range 206, comme Cloudflare R2) pour tester l'interface agent."""
+    import http.server
+    import mimetypes
+    import re
+    import urllib.parse
+
+    main = main_root(root)
+    ref = ref_root(root)
+    site_dir = os.path.join(root, "dist", "site")
+
+    def resolve_path(url_path):
+        rel = urllib.parse.unquote(url_path.split("?", 1)[0]).lstrip("/")
+        parts = [p for p in rel.split("/") if p]
+        if any(p == ".." for p in parts):
+            return None
+        if parts and parts[0] == "archive":
+            base, sub = main, rel
+        elif parts and parts[0] in ("corpus", "series"):
+            cand = os.path.join(ref, rel)
+            base, sub = (ref, rel) if os.path.exists(cand) else (root, rel)
+        elif rel in ("catalogue.json", "etat-corpus.jsonl"):
+            base, sub = root, rel
+        else:
+            base, sub = site_dir, rel or "index.html"
+        p = os.path.join(base, sub)
+        if os.path.isdir(p):
+            p = os.path.join(p, "index.html")
+        return p if os.path.isfile(p) else None
+
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def _send(self, head_only=False):
+            p = resolve_path(self.path)
+            if not p:
+                self.send_error(404)
+                return
+            size = os.path.getsize(p)
+            ctype = mimetypes.guess_type(p)[0] or ("text/plain; charset=utf-8" if p.endswith((".jsonl", ".md", ".txt")) else "application/octet-stream")
+            if p.endswith((".json", ".jsonl")):
+                ctype = "application/json; charset=utf-8"
+            elif p.endswith((".md", ".txt")):
+                ctype = "text/plain; charset=utf-8"
+            rng = self.headers.get("Range")
+            m = re.match(r"^bytes=(\d*)-(\d*)$", rng.strip()) if rng else None
+            if m and (m.group(1) or m.group(2)):
+                start = int(m.group(1)) if m.group(1) else max(0, size - int(m.group(2)))
+                end = int(m.group(2)) if m.group(2) else size - 1
+                end = min(end, size - 1)
+                if start > end or start >= size:
+                    self.send_response(416)
+                    self.send_header("Content-Range", f"bytes */{size}")
+                    self.end_headers()
+                    return
+                length = end - start + 1
+                self.send_response(206)
+                self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
+            else:
+                start, length = 0, size
+                self.send_response(200)
+            self.send_header("Content-Type", ctype)
+            self.send_header("Content-Length", str(length))
+            self.send_header("Accept-Ranges", "bytes")
+            self.send_header("Access-Control-Allow-Origin", "*")
+            self.end_headers()
+            if head_only:
+                return
+            with open(p, "rb") as f:
+                f.seek(start)
+                rem = length
+                while rem > 0:
+                    chunk = f.read(min(65536, rem))
+                    if not chunk:
+                        break
+                    self.wfile.write(chunk)
+                    rem -= len(chunk)
+
+        def do_GET(self):
+            self._send(False)
+
+        def do_HEAD(self):
+            self._send(True)
+
+        def log_message(self, fmt, *args):
+            pass
+
+    srv = http.server.ThreadingHTTPServer((host, port), Handler)
+    print(f"A38 servi sur http://{host}:{port}/ (llms.txt, catalogue.json, corpus/, series/, archive/, site)")
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        srv.server_close()
+    return 0

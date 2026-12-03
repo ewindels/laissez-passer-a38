@@ -16,7 +16,7 @@
 
 ## Publication
 
-- **Un site public**, avec une adresse stable par passage (`…/d/plf-2026-vm-t2/#p061-y124`) et un `llms.txt` qui liste les collections et chaque `texte.md`.
+- **Un site public**, avec une adresse stable par passage (`…/d/plf-2026-vm-t2/#p061-y124`) ; `/llms.txt`, `/catalogue.json` et `plan.json` (avec plages d'octets HTTP `Range:`) sont générés.
 - **Un statut `relu`** : un humain a comparé l'extraction au PDF. Le site connaît le libellé ; rien ne le produit.
 - **Des schémas JSON** de chaque fichier du format.
 

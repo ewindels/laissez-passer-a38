@@ -21,8 +21,15 @@ def parse_tables(text):
 
 
 def write_tables(out, tables):
+    """Écrit `tableaux.jsonl` et rend les plages d'octets UTF-8 `{id: [debut, fin]}`."""
+    offsets = {}
     if not tables:
-        return
-    with open(os.path.join(out, TABLES), "w") as f:
+        return offsets
+    pos = 0
+    with open(os.path.join(out, TABLES), "wb") as f:
         for t in tables:
-            f.write(json.dumps(t, ensure_ascii=False) + "\n")
+            raw = (json.dumps(t, ensure_ascii=False) + "\n").encode("utf-8")
+            f.write(raw)
+            offsets[t["id"]] = [pos, pos + len(raw)]
+            pos += len(raw)
+    return offsets

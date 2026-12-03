@@ -573,6 +573,10 @@ def main(argv=None):
     c.add_argument("--local", action="store_true", help="met à jour .cache/ref/ et etat-corpus.jsonl sans pousser sur R2")
     c.add_argument("--sans-site", action="store_true", help="ne régénère pas le site avant publication")
     c.add_argument("--dry-run", action="store_true", help="affiche sans transférer")
+    c = cmd("servir", "sert l'interface publique A38 en local (HTTP avec Range, comme R2)",
+            lambda a, cat: depot.servir(ROOT, a.host, a.port))
+    c.add_argument("--host", default="127.0.0.1")
+    c.add_argument("--port", type=int, default=8787)
     a = p.parse_args(argv)
     return a.fn(a, catalogue()) or 0
 

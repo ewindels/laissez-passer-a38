@@ -303,7 +303,55 @@ def build_site(entries, root):
 </main>"""
     with open(os.path.join(dist, "index.html"), "w") as f:
         f.write(_layout("Accueil", index, 0))
+    for fn in ("catalogue.json", "etat-corpus.jsonl"):
+        p = os.path.join(root, fn)
+        if os.path.exists(p):
+            shutil.copyfile(p, os.path.join(dist, fn))
+    _write_llms_txt(dist, root, entries)
     casses = site_series.verifier_liens(dist, root)
     print(f"site : {len(casses)} liens internes cassés")
     for page, lien in casses[:20]:
         print(f"  {page} -> {lien}")
+
+
+def _write_llms_txt(dist, root, entries):
+    """Point d'entrée concis pour les agents (`/llms.txt`)."""
+    cols = {}
+    for e in entries:
+        cols.setdefault(e["collection"], []).append(e["id"])
+    sroot = os.path.join(root, "series")
+    s_names = sorted(d for d in os.listdir(sroot) if os.path.isdir(os.path.join(sroot, d))
+                     and os.path.exists(os.path.join(sroot, d, "serie.json"))) if os.path.isdir(sroot) else []
+    lines = [
+        "# Laissez-passer A38",
+        "",
+        "> Documents publics français (PDF officiels) transcrits en blocs adressables, tableaux structurés, Markdown et séries temporelles vérifiées.",
+        "",
+        "## Index",
+        "- `/catalogue.json` : liste complète des documents (id, collection, titre, millésime, émetteur, provenance).",
+        "- `/etat-corpus.jsonl` : statut de vérification (`conforme`, `admis`, `brut`) et empreinte SHA-256 par document et série.",
+        "",
+        "## Séries temporelles (`/series/<serie>/`)",
+        "Chaque série expose `serie.json` (métadonnées et preuves), `points.jsonl`, et `mesures.jsonl` ou `entites.jsonl` (plus `etats.jsonl` si applicable) :",
+    ] + [f"- `/series/{s}/`" for s in s_names] + [
+        "",
+        "## Collections (`/corpus/<collection>/<doc-id>/`)",
+    ] + [f"- `{c}` ({len(ids)} document(s) : {', '.join(sorted(ids)[:3])}{'…' if len(ids) > 3 else ''})"
+         for c, ids in sorted(cols.items())] + [
+        "",
+        "## Lire un document sans tout télécharger",
+        "Chaque dossier `/corpus/<collection>/<doc-id>/` contient :",
+        "- `plan.json` : carte légère du document (sections avec `octets: [debut, fin]` dans `texte.md`, tableaux avec colonnes, nb de lignes et `octets: [debut, fin]` dans `tableaux.jsonl`).",
+        "- `texte.md` : texte intégral Markdown (supporte `Range: bytes=<debut>-<fin-1>` pour lire un seul chapitre).",
+        "- `tableaux.jsonl` : un tableau JSON par ligne (supporte `Range: bytes=<debut>-<fin-1>` pour lire un seul tableau).",
+        "- `blocs.jsonl` : source canonique bloc par bloc (`id`, `page`, `type`, `texte`, `bbox`).",
+        "- `enregistrements.jsonl` : fiches ou indicateurs typés (quand la collection a un parseur dédié).",
+        "- `document.json` : métadonnées, provenance et résultats de contrôles.",
+        "",
+        "## Citer un passage",
+        "- Identifiant géométrique stable : `<doc-id>#p<page sur 3 chiffres>-y<ordonnée>` (ou `-t<ordonnée>` pour un tableau), ex. `plf-2026-vm-t2#p106-y247`.",
+        "- Lien public : `/d/<doc-id>/#p106-y247`.",
+        "",
+    ]
+    with open(os.path.join(dist, "llms.txt"), "w") as f:
+        f.write("\n".join(lines))

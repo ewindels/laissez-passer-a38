@@ -39,6 +39,7 @@ corpus/
       texte.md           vue Markdown, générée depuis les blocs
       tableaux.jsonl     un tableau structuré par ligne (cellules, en-têtes, position)
       enregistrements.jsonl données structurées propres au type de document (optionnel)
+      plan.json          carte légère du document : sections, tableaux et plages d'octets UTF-8 (HTTP Range)
       controles.json     détail des contrôles : couverture page par page, écarts, règles appliquées
 referentiels/
   entites/              correspondances entre numéros et libellés, écrites à la main (section 9)
