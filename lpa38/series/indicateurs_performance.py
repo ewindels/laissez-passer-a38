@@ -128,9 +128,12 @@ def construire(eds, ref, nomenclature, cle_mission):
             m_slug = m_cle.split(":", 1)[1] if m_cle else "inconnu"
             scope = prog_code.lower() if prog_code else m_slug
 
+            occ_in_rec = defaultdict(int)
             for si in r.get("sous_indicateurs", []):
                 intit_si = si["intitule"]
-                slug_si = _slug_court(intit_si)
+                slug_base = _slug_court(intit_si)
+                occ_in_rec[slug_base] += 1
+                slug_si = slug_base if occ_in_rec[slug_base] == 1 else f"{slug_base}-{occ_in_rec[slug_base]}"
                 cle_brute = f"ind:{scope}:{slug_si}"
                 cle = resoudre(cle_brute)
 

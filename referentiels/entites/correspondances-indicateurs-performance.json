@@ -1,7 +1,553 @@
 {
   "description": "Correspondances de la série indicateurs-performance (PAP et RAP), écrites à la main avec leur source : renommages de sous-indicateurs, migrations entre programme et mission, ruptures, écarts reconnus (rapprochement-pap-rap). Lues par lpa38 series. Voir docs/format.md, section 9.",
   "renommages": [],
-  "migrations": [],
+  "migrations": [
+    {
+      "de": "ind:p150:des-titulaires-de-d-employes-au-niveau-cadre-ou-profession-intermediaire-00e3a5",
+      "vers": "ind:recherche-et-enseignement-superieur:des-titulaires-de-d-employes-au-niveau-cadre-ou-profession-intermediaire-00e3a5",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2007-2010) vers le niveau mission (2010-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:des-titulaires-de-l-employes-au-niveau-cadre-ou-profession-intermediaire-f7de60",
+      "vers": "ind:recherche-et-enseignement-superieur:des-titulaires-de-l-employes-au-niveau-cadre-ou-profession-intermediaire-f7de60",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2007-2010) vers le niveau mission (2010-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-0b37ba",
+      "vers": "ind:recherche-et-enseignement-superieur:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-0b37ba",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2007-2010) vers le niveau mission (2010-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-14806e",
+      "vers": "ind:recherche-et-enseignement-superieur:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-14806e",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2007-2010) vers le niveau mission (2010-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-17a767",
+      "vers": "ind:recherche-et-enseignement-superieur:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-17a767",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2007-2010) vers le niveau mission (2010-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-4020c0",
+      "vers": "ind:recherche-et-enseignement-superieur:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-4020c0",
+      "millesime": 2011,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2011-2012) vers le niveau mission (2011-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-f080cf",
+      "vers": "ind:recherche-et-enseignement-superieur:des-titulaires-de-l-m-et-d-employes-au-niveau-cadre-ou-profession-interme-f080cf",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2007-2010) vers le niveau mission (2010-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:des-titulaires-de-m-employes-au-niveau-cadre-ou-profession-intermediaire-4c9c0f",
+      "vers": "ind:recherche-et-enseignement-superieur:des-titulaires-de-m-employes-au-niveau-cadre-ou-profession-intermediaire-4c9c0f",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2008-2010) vers le niveau mission (2010-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:domaine-de-formation-droit-eco-et-gestion-tous-niveaux-l-m-d",
+      "vers": "ind:recherche-et-enseignement-superieur:domaine-de-formation-droit-eco-et-gestion-tous-niveaux-l-m-d",
+      "millesime": 2011,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2011-2012) vers le niveau mission (2011-2017).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:domaine-de-formation-lettres-et-sciences-humaines-tous-niveaux-l-m-d",
+      "vers": "ind:recherche-et-enseignement-superieur:domaine-de-formation-lettres-et-sciences-humaines-tous-niveaux-l-m-d",
+      "millesime": 2011,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2011-2012) vers le niveau mission (2011-2017).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:domaine-de-formation-sciences-et-techniques-tous-niveaux-l-m-d",
+      "vers": "ind:recherche-et-enseignement-superieur:domaine-de-formation-sciences-et-techniques-tous-niveaux-l-m-d",
+      "millesime": 2011,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2011-2012) vers le niveau mission (2011-2016).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:dont-cdi",
+      "vers": "ind:recherche-et-enseignement-superieur:dont-cdi",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2007-2012) vers le niveau mission (2010-2017).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p231:employes-ouvriers",
+      "vers": "ind:recherche-et-enseignement-superieur:employes-ouvriers",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2006-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p231:employeurs-cadres-professions-intermediaires",
+      "vers": "ind:recherche-et-enseignement-superieur:employeurs-cadres-professions-intermediaires",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2006-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p231:ensemble-des-jeunes-de-20-21-ans",
+      "vers": "ind:recherche-et-enseignement-superieur:ensemble-des-jeunes-de-20-21-ans",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2006-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:inscrits-en-doctorat",
+      "vers": "ind:recherche-et-enseignement-superieur:inscrits-en-doctorat",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2006-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:inscrits-en-licence",
+      "vers": "ind:recherche-et-enseignement-superieur:inscrits-en-licence",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2021-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:inscrits-en-master",
+      "vers": "ind:recherche-et-enseignement-superieur:inscrits-en-master",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2006-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:niveau-doctorat-tous-domaines-de-formation",
+      "vers": "ind:recherche-et-enseignement-superieur:niveau-doctorat-tous-domaines-de-formation",
+      "millesime": 2011,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2011-2012) vers le niveau mission (2011-2024).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:niveau-licence-tous-domaines-de-formation",
+      "vers": "ind:recherche-et-enseignement-superieur:niveau-licence-tous-domaines-de-formation",
+      "millesime": 2011,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2011-2012) vers le niveau mission (2011-2024).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:niveau-master-tous-domaines-de-formation",
+      "vers": "ind:recherche-et-enseignement-superieur:niveau-master-tous-domaines-de-formation",
+      "millesime": 2011,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2011-2012) vers le niveau mission (2011-2024).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:part-des-neo-bacheliers-ayant-obtenu-au-moins-une-proposition-a-la-fermet-c52af9",
+      "vers": "ind:recherche-et-enseignement-superieur:part-des-neo-bacheliers-ayant-obtenu-au-moins-une-proposition-a-la-fermet-c52af9",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2023-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p193:part-francaise-des-publications-de-reference-internationale-liees-a-la-re-44b845",
+      "vers": "ind:recherche-et-enseignement-superieur:part-francaise-des-publications-de-reference-internationale-liees-a-la-re-44b845",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2006-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p193:part-francaise-des-publications-de-reference-internationale-liees-a-la-re-808563",
+      "vers": "ind:recherche-et-enseignement-superieur:part-francaise-des-publications-de-reference-internationale-liees-a-la-re-808563",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2010-2015) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:pourcentage-d-une-classe-d-age-obtenant-un-diplome-de-l-enseignement-supe-42a104",
+      "vers": "ind:recherche-et-enseignement-superieur:pourcentage-d-une-classe-d-age-obtenant-un-diplome-de-l-enseignement-supe-42a104",
+      "millesime": 2015,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2014-2024) vers le niveau mission (2015-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:pourcentage-d-une-classe-d-age-titulaire-d-un-diplome-de-l-enseignement-s-c4812e",
+      "vers": "ind:recherche-et-enseignement-superieur:pourcentage-d-une-classe-d-age-titulaire-d-un-diplome-de-l-enseignement-s-c4812e",
+      "millesime": 2010,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2006-2012) vers le niveau mission (2010-2014).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:pourcentage-d-une-classe-d-age-titulaire-d-un-diplome-de-l-enseignement-s-c4812e-2",
+      "vers": "ind:recherche-et-enseignement-superieur:pourcentage-d-une-classe-d-age-titulaire-d-un-diplome-de-l-enseignement-s-c4812e-2",
+      "millesime": 2011,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2009-2012) vers le niveau mission (2011-2011).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:realisation",
+      "vers": "ind:recherche-et-enseignement-superieur:realisation",
+      "millesime": 2020,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2015-2021) vers le niveau mission (2020-2024).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:titulaire-de-bts",
+      "vers": "ind:recherche-et-enseignement-superieur:titulaire-de-bts",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2013-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:titulaire-de-licence-professionnelle",
+      "vers": "ind:recherche-et-enseignement-superieur:titulaire-de-licence-professionnelle",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2013-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:titulaire-de-master",
+      "vers": "ind:recherche-et-enseignement-superieur:titulaire-de-master",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2013-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "de": "ind:p150:titulaire-du-doctorat",
+      "vers": "ind:recherche-et-enseignement-superieur:titulaire-du-doctorat",
+      "millesime": 2025,
+      "pourquoi": "Sous-indicateur repris ou migré du niveau programme (2013-2024) vers le niveau mission (2025-2027).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    }
+  ],
   "ruptures": [],
-  "ecarts_reconnus": []
+  "ecarts_reconnus": [
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p150:mesure-des-usages-virtuels-des-bibliotheques",
+      "millesime": 2022,
+      "constat": "PAP 2022 imprime 103 (plf-2022-pap-recherche#p060-t385), RAP 2022 rappelle 86,8 (plr-2022-rap-recherche#p056-t167).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p150:part-de-la-frequentation-physique-des-bibliotheques-dans-la-population-et-866835",
+      "millesime": 2022,
+      "constat": "PAP 2022 imprime 39,2 (plf-2022-pap-recherche#p060-t385), RAP 2022 rappelle 38,4 (plr-2022-rap-recherche#p056-t167).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p172:nombre-de-dossiers-erc-deposes",
+      "millesime": 2024,
+      "constat": "PAP 2024 imprime 820 (plf-2024-pap-recherche#p203-t298), RAP 2024 rappelle 845 (plr-2024-rap-recherche#p250-t393).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p172:nombre-de-laureats-erc",
+      "millesime": 2024,
+      "constat": "PAP 2024 imprime 155 (plf-2024-pap-recherche#p203-t298), RAP 2024 rappelle 160 (plr-2024-rap-recherche#p250-t393).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p172:part-des-entreprises-francaises-dans-le-pcri",
+      "millesime": 2024,
+      "constat": "PAP 2024 imprime 14,5 (plf-2024-pap-recherche#p201-t434), RAP 2024 rappelle 38,4 (plr-2024-rap-recherche#p248-t316).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p172:taux-de-chercheurs-etrangers-dans-les-recrutements",
+      "millesime": 2019,
+      "constat": "PAP 2019 imprime 34 (plf-2019-pap-recherche#p180-t171), RAP 2019 rappelle 18 (plr-2019-rap-recherche#p233-t208).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p172:taux-de-selection-des-projets-des-equipes-francaises",
+      "millesime": 2024,
+      "constat": "PAP 2024 imprime 24 (plf-2024-pap-recherche#p199-t206), RAP 2024 rappelle 23 (plr-2024-rap-recherche#p247-t204).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:part-des-contrats-de-recherche-sur-les-recettes-totales-des-organismes-lc-0575da",
+      "millesime": 2010,
+      "constat": "PAP 2010 imprime 15,55 (plf-2010-pap-recherche#p448-t425), RAP 2010 rappelle 13,02 (plr-2010-rap-recherche#p502-t458).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:part-des-contrats-des-partenaires-economiques-dans-les-recettes-totales-d-930cbd",
+      "millesime": 2010,
+      "constat": "PAP 2010 imprime 8,34 (plf-2010-pap-recherche#p448-t425), RAP 2010 rappelle 4,12 (plr-2010-rap-recherche#p502-t458).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:part-des-contrats-europeens-sur-les-recettes-totales-de-recherche-des-organismes",
+      "millesime": 2023,
+      "constat": "PAP 2023 imprime 2,25 (plf-2023-pap-recherche#p328-t188), RAP 2023 rappelle 2,43 (plr-2023-rap-recherche#p420-t192).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:part-des-contrats-passes-avec-les-industriels-et-les-partenaires-dans-les-00bd4c",
+      "millesime": 2011,
+      "constat": "PAP 2011 imprime 39 (plf-2011-pap-recherche#p487-t682), RAP 2011 rappelle 19,21 (plr-2011-rap-recherche#p494-t610).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:part-des-contrats-passes-avec-les-industriels-et-les-partenaires-dans-les-00bd4c-2",
+      "millesime": 2011,
+      "constat": "PAP 2011 imprime 33 (plf-2011-pap-recherche#p487-t682), RAP 2011 rappelle 6,82 (plr-2011-rap-recherche#p494-t610).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:part-des-contrats-passes-avec-les-industriels-et-les-partenaires-dans-les-00bd4c-3",
+      "millesime": 2011,
+      "constat": "PAP 2011 imprime 13 (plf-2011-pap-recherche#p487-t682), RAP 2011 rappelle 39 (plr-2011-rap-recherche#p494-t610).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:part-des-contrats-passes-avec-les-industriels-et-les-partenaires-dans-les-00bd4c-4",
+      "millesime": 2011,
+      "constat": "PAP 2011 imprime 84 (plf-2011-pap-recherche#p487-t682), RAP 2011 rappelle 33 (plr-2011-rap-recherche#p494-t610).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:part-des-contrats-passes-avec-les-industriels-et-les-partenaires-dans-les-00bd4c-5",
+      "millesime": 2011,
+      "constat": "PAP 2011 imprime 51,6 (plf-2011-pap-recherche#p487-t682), RAP 2011 rappelle 13 (plr-2011-rap-recherche#p494-t610).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:ressources-propres-tirees-de-la-valorisation-de-la-recherche-dans-le-doma-45bde3",
+      "millesime": 2017,
+      "constat": "PAP 2017 imprime 72,5 (plf-2017-pap-recherche#p362-t638), RAP 2017 rappelle 50,6 (plr-2017-rap-recherche#p385-t256).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:taux-de-participation-des-industriels-au-financement-des-recherches-sur-l-5d29cb",
+      "millesime": 2017,
+      "constat": "PAP 2017 imprime 38 (plf-2017-pap-recherche#p358-t692), RAP 2017 rappelle 39 (plr-2017-rap-recherche#p380-t560).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:taux-de-participation-des-industriels-et-des-partenaires-au-financement-d-52f4ee",
+      "millesime": 2017,
+      "constat": "PAP 2017 imprime 15 (plf-2017-pap-recherche#p358-t692), RAP 2017 rappelle 30 (plr-2017-rap-recherche#p380-t560).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:taux-de-participation-des-industriels-et-des-partenaires-au-financement-d-5633e9",
+      "millesime": 2017,
+      "constat": "PAP 2017 imprime 46 (plf-2017-pap-recherche#p358-t692), RAP 2017 rappelle 45 (plr-2017-rap-recherche#p380-t560).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p190:taux-de-participation-des-industriels-et-des-partenaires-au-financement-d-d1ca2d",
+      "millesime": 2017,
+      "constat": "PAP 2017 imprime 86 (plf-2017-pap-recherche#p358-t692), RAP 2017 rappelle 83 (plr-2017-rap-recherche#p380-t560).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p192:feminisation-des-promotions-d-ingenieurs-au-genes",
+      "millesime": 2024,
+      "constat": "PAP 2024 imprime 27,9 (plf-2024-pap-recherche#p396-t761), RAP 2024 rappelle 28,9 (plr-2024-rap-recherche#p502-t178).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p192:genes",
+      "millesime": 2024,
+      "constat": "PAP 2024 imprime 1 183 (plf-2024-pap-recherche#p396-t761), RAP 2024 rappelle 1 283 (plr-2024-rap-recherche#p502-t178).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p192:gmt",
+      "millesime": 2024,
+      "constat": "PAP 2024 imprime 11 319 (plf-2024-pap-recherche#p396-t761), RAP 2024 rappelle 11 759 (plr-2024-rap-recherche#p502-t178).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:p193:rapport-du-budget-pondere-alloue-par-le-cnes-aux-projets-europeens-sur-le-d542cf",
+      "millesime": 2007,
+      "constat": "PAP 2007 imprime 0,59 (plf-2007-pap-recherche#p313-t155), RAP 2007 rappelle 59 (plr-2007-rap-recherche#p370-t221).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:recherche-et-enseignement-superieur:alimentation-bioeconomie-ressources-naturelles-agriculture-et-environnement-2",
+      "millesime": 2022,
+      "constat": "PAP 2022 imprime 2,2 (plf-2022-pap-recherche#p017-t256), RAP 2022 rappelle 21,1 (plr-2022-rap-recherche#p015-t607).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:recherche-et-enseignement-superieur:climat-energie-et-mobilite-2",
+      "millesime": 2021,
+      "constat": "PAP 2021 imprime 2,0 (plf-2021-pap-recherche#p021-t164), RAP 2021 rappelle 1,5 (plr-2021-rap-recherche#p016-t164).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:recherche-et-enseignement-superieur:climat-energie-et-mobilite-3",
+      "millesime": 2021,
+      "constat": "PAP 2021 imprime 8,2 (plf-2021-pap-recherche#p021-t164), RAP 2021 rappelle 17,5 (plr-2021-rap-recherche#p016-t164).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:recherche-et-enseignement-superieur:culture-creativite-et-societe-inclusive-4",
+      "millesime": 2021,
+      "constat": "PAP 2021 imprime 8,4 (plf-2021-pap-recherche#p021-t164), RAP 2021 rappelle 6,9 (plr-2021-rap-recherche#p016-t164).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:recherche-et-enseignement-superieur:numerique-industrie-et-espace-2",
+      "millesime": 2021,
+      "constat": "PAP 2021 imprime 2,3 (plf-2021-pap-recherche#p021-t164), RAP 2021 rappelle 1,7 (plr-2021-rap-recherche#p016-t164).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:recherche-et-enseignement-superieur:numerique-industrie-et-espace-3",
+      "millesime": 2021,
+      "constat": "PAP 2021 imprime 9,6 (plf-2021-pap-recherche#p021-t164), RAP 2021 rappelle 19,2 (plr-2021-rap-recherche#p016-t164).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:recherche-et-enseignement-superieur:sante-2",
+      "millesime": 2021,
+      "constat": "PAP 2021 imprime 3,1 (plf-2021-pap-recherche#p021-t164), RAP 2021 rappelle 2,7 (plr-2021-rap-recherche#p016-t164).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "type": "rapprochement-pap-rap",
+      "cle": "ind:recherche-et-enseignement-superieur:sante-4",
+      "millesime": 2021,
+      "constat": "PAP 2021 imprime 20,8 (plf-2021-pap-recherche#p021-t164), RAP 2021 rappelle 19,7 (plr-2021-rap-recherche#p016-t164).",
+      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    }
+  ]
 }
