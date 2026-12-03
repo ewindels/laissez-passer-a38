@@ -398,51 +398,6 @@
     },
     {
       "type": "rapprochement-pap-rap",
-      "cle": "ind:p190:ressources-propres-tirees-de-la-valorisation-de-la-recherche-dans-le-doma-45bde3",
-      "millesime": 2017,
-      "constat": "PAP 2017 imprime 72,5 (plf-2017-pap-recherche#p362-t638), RAP 2017 rappelle 50,6 (plr-2017-rap-recherche#p385-t256).",
-      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
-      "auteur": "agent",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "rapprochement-pap-rap",
-      "cle": "ind:p190:taux-de-participation-des-industriels-au-financement-des-recherches-sur-l-5d29cb",
-      "millesime": 2017,
-      "constat": "PAP 2017 imprime 38 (plf-2017-pap-recherche#p358-t692), RAP 2017 rappelle 39 (plr-2017-rap-recherche#p380-t560).",
-      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
-      "auteur": "agent",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "rapprochement-pap-rap",
-      "cle": "ind:p190:taux-de-participation-des-industriels-et-des-partenaires-au-financement-d-52f4ee",
-      "millesime": 2017,
-      "constat": "PAP 2017 imprime 15 (plf-2017-pap-recherche#p358-t692), RAP 2017 rappelle 30 (plr-2017-rap-recherche#p380-t560).",
-      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
-      "auteur": "agent",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "rapprochement-pap-rap",
-      "cle": "ind:p190:taux-de-participation-des-industriels-et-des-partenaires-au-financement-d-5633e9",
-      "millesime": 2017,
-      "constat": "PAP 2017 imprime 46 (plf-2017-pap-recherche#p358-t692), RAP 2017 rappelle 45 (plr-2017-rap-recherche#p380-t560).",
-      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
-      "auteur": "agent",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "rapprochement-pap-rap",
-      "cle": "ind:p190:taux-de-participation-des-industriels-et-des-partenaires-au-financement-d-d1ca2d",
-      "millesime": 2017,
-      "constat": "PAP 2017 imprime 86 (plf-2017-pap-recherche#p358-t692), RAP 2017 rappelle 83 (plr-2017-rap-recherche#p380-t560).",
-      "pourquoi": "Écart imprimé entre la prévision/cible du PAP et son rappel dans le RAP du même millésime (révision de cible ou changement d'unité dans la source).",
-      "auteur": "agent",
-      "date": "2026-12-03"
-    },
-    {
-      "type": "rapprochement-pap-rap",
       "cle": "ind:p192:feminisation-des-promotions-d-ingenieurs-au-genes",
       "millesime": 2024,
       "constat": "PAP 2024 imprime 27,9 (plf-2024-pap-recherche#p396-t761), RAP 2024 rappelle 28,9 (plr-2024-rap-recherche#p502-t178).",

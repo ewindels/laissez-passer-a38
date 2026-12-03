@@ -87,6 +87,12 @@ INTERVALLE_RE = re.compile(
     r"^(?:entre\s+)?\d[\d\s\u00a0]*(?:[.,]\d+)?\s*(?:-|–|—|à|et)\s*\d[\d\s\u00a0]*(?:[.,]\d+)?\s*%?$",
     re.I,
 )
+ANNOT_DEBUT_RE = re.compile(r"^\(([^)]+)\)\s+(.+)$")
+ANNOT_FIN_PAREN_RE = re.compile(r"^(.*?)\s*(\([^)]*\)\)?|\([^)]+)$")
+ANNOT_FIN_ETOILE_RE = re.compile(r"^(.*?)\s*(\*+)$")
+ANNOT_FIN_P_RE = re.compile(r"^(.*\d)\s*([pP])$")
+RENVOI_ANNOT_RE = re.compile(r"^(?:[\s()*]+|\(\s*\d+\s*\))$")
+SEMI_DEF_RE = re.compile(r"\b(?:semi|quasi)[\s-]+definiti")
 
 ETATS_EXACTS = {
     "nd": "non-determine",
@@ -184,26 +190,89 @@ def _parse_col_spec(header):
     return {"kind": "valeur", "annee": annee, "nature": nature, "reference": ref}
 
 
-def _parse_valeur(cell):
-    """Interprète une cellule de valeur : (valeur numérique ou None, état, brut)."""
-    brut = " ".join(cell.split())
-    if not brut:
-        return None, "vide", ""
-    m = NUM_RE.match(brut)
+def _extraire_annotations(brut):
+    """Sépare une cellule en (corps, liste d'annotations structurées)."""
+    corps = brut
+    annots = []
+    m = ANNOT_DEBUT_RE.match(corps)
+    if m:
+        annots.append(f"({m.group(1).strip()})")
+        corps = m.group(2).strip()
+    fin = []
+    while corps:
+        m = ANNOT_FIN_PAREN_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append(m.group(2).strip())
+            corps = m.group(1).strip()
+            continue
+        m = ANNOT_FIN_ETOILE_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append(m.group(2).strip())
+            corps = m.group(1).strip()
+            continue
+        m = ANNOT_FIN_P_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append("p")
+            corps = m.group(1).strip()
+            continue
+        break
+    annots.extend(reversed(fin))
+    return corps, annots
+
+
+def _classifier_precision(annots):
+    """Classe une ou plusieurs annotations de cellule dans le vocabulaire fermé `precision`."""
+    if not annots:
+        return None
+    norm = " ".join(_norm_ascii(a) for a in annots)
+    if "simulation" in norm:
+        return "simulation"
+    if "projection" in norm or "prevision" in norm:
+        return "prevision"
+    if "estim" in norm:
+        return "estime"
+    if "provisoire" in norm or any(_norm_ascii(a) in ("p", "(p)") for a in annots):
+        return "provisoire"
+    if SEMI_DEF_RE.search(norm):
+        return "semi-definitif"
+    if all(RENVOI_ANNOT_RE.match(a.strip()) for a in annots):
+        return "renvoi"
+    return "autre"
+
+
+def _parse_corps_valeur(texte):
+    """Interprète un corps de valeur sans annotation : (valeur numérique ou None, état ou None)."""
+    m = NUM_RE.match(texte)
     if m:
         signe, corps = m.group(1), m.group(2)
         num_s = re.sub(r"[\s\u00a0\u202f]", "", corps).replace(",", ".")
         f = float(signe + num_s)
         val = int(f) if "." not in num_s and f.is_integer() else f
-        return val, "chiffre", brut
-    norm = _norm_ascii(brut)
+        return val, "chiffre"
+    norm = _norm_ascii(texte)
     if norm in ETATS_EXACTS:
-        return None, ETATS_EXACTS[norm], brut
-    if SEUIL_RE.match(brut):
-        return None, "seuil", brut
-    if INTERVALLE_RE.match(brut):
-        return None, "intervalle", brut
-    return None, "autre", brut
+        return None, ETATS_EXACTS[norm]
+    if SEUIL_RE.match(texte):
+        return None, "seuil"
+    if INTERVALLE_RE.match(texte):
+        return None, "intervalle"
+    return None, None
+
+
+def _parse_valeur(cell):
+    """Interprète une cellule de valeur : (valeur numérique ou None, état, brut, precision)."""
+    brut = " ".join(cell.split())
+    if not brut:
+        return None, "vide", "", None
+    val, etat = _parse_corps_valeur(brut)
+    if etat is not None:
+        return val, etat, brut, None
+    corps, annots = _extraire_annotations(brut)
+    if annots:
+        val, etat = _parse_corps_valeur(corps)
+        if etat is not None:
+            return val, etat, brut, _classifier_precision(annots)
+    return None, "autre", brut, None
 
 
 def _parse_atteinte(cell):
@@ -348,7 +417,7 @@ def _parse_sous_indicateurs(tab, uidx, fallback_intitule):
         has_val = False
         for ci, sp in specs:
             cell = row[ci] if ci < len(row) else ""
-            val, etat, brut = _parse_valeur(cell)
+            val, etat, brut, precision = _parse_valeur(cell)
             if etat != "vide":
                 has_val = True
             valeurs.append({
@@ -358,6 +427,7 @@ def _parse_sous_indicateurs(tab, uidx, fallback_intitule):
                 "brut": brut,
                 "valeur": val,
                 "etat": etat,
+                "precision": precision,
             })
         if not unite_brut and not has_val:
             continue
