@@ -34,11 +34,13 @@ Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère
 
 **Avant d'écrire une règle, compte les cas.** Le défaut touche-t-il plusieurs pages, plusieurs fiches, plusieurs éditions ? Si c'est une page ou un tableau, ce n'est pas une règle : signale-le (étape 3) et passe au défaut suivant. Une règle se décrit sans nommer le document, et n'a jamais de condition sur un document précis.
 
-**Généralise plutôt qu'ajouter.** Cherche d'abord dans `lpa38 regles` et `docs/parseur.md` une règle voisine qui traite la même classe de cas : élargis-la plutôt que de lui ajouter une sœur. Une famille de règles pour un même concept est le signe qu'il manque une seule décision.
+**Regarde la donnée brute avant de patcher.** Si un défaut vient de ce que l'extracteur sous-jacent (`PyMuPDF.find_tables()`) ne voit pas la structure du PDF (ex. fonds colorés alternés sans filets, colonnes implicites), **n'empile pas un pansement de plus** dans une passe qui dépasse déjà ~60–80 lignes. Vérifie les primitives du PDF (`--spans`, `--filets`, rectangles de fond) et évalue un extracteur alternatif dans `lpa38/parseur/passes/` ou un gabarit distinct (`lpa38/parseur/gabarits.py`).
 
-Pour chaque règle :
-1. Écris-la de façon générale, à l'endroit que dit `docs/parseur.md`. Ajoute une ligne à `docs/parseur.md` si elle crée une fonction.
-2. Itère vite sur le jeu repère (`lpa38 build --repere` puis `lpa38 diff-corpus --repere`), puis reconstruis **tous** les documents (`lpa38 build`) avant de conclure.
+**Généralise plutôt qu'ajouter.** Cherche d'abord dans `lpa38 regles` et `docs/parseur.md` une passe voisine qui traite la même classe de cas : élargis-la si le mécanisme est le même, sinon isole une passe dédiée dans `parseur/passes/`.
+
+Pour chaque passe ou règle :
+1. Écris-la de façon générale, à l'endroit que dit `docs/parseur.md`. Ajoute une ligne à `docs/parseur.md` si elle crée une fonction ou une passe.
+2. Itère d'abord sur **tous les documents touchés** par la passe (`lpa38 build --passe <nom>` puis `lpa38 diff-corpus --passe <nom>`, ou `--gabarit <nom>` / `--repere` pour une nouvelle passe), puis reconstruis **tous** les documents (`lpa38 build`) avant de conclure.
 3. Lis `lpa38 diff-corpus` **en entier** : la sortie de référence fait foi. Chaque changement, dans chaque document, doit améliorer la sortie ; sinon, resserre la règle. Les blocs seulement renumérotés sont comptés, pas listés. Quand la règle déplace un identifiant cité ailleurs, mets à jour les fichiers des autres documents (corrections, signalements) : c'est de l'entretien.
 4. `lpa38 regles` : une règle qui n'agit qu'une fois dans tout le corpus (marquée `?`) se retire.
 

@@ -4,8 +4,8 @@ import collections
 
 from .blocs import block_items, merge_within_page
 from .geometrie import centre_in
-from .grilles import read_tables
-from .regles import compte
+from .passes.tableaux import read_tables
+from .pipeline import compte
 from .sommaire import is_toc_page, toc_items
 from .tableaux import attach_units
 from .zones import furniture, zone

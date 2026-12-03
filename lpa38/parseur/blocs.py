@@ -2,7 +2,7 @@
 
 import re
 
-from .regles import compte
+from .pipeline import compte
 from .texte import TERMINAL, join_rich, union
 from .titres import MAX_HEADING_CHARS, MAX_HEADING_LINES, MAX_LONG_HEADING_CHARS, MAX_LONG_HEADING_LINES
 

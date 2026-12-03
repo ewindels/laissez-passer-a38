@@ -16,7 +16,7 @@ import time
 from . import depot, outils, rapprochements, signalements, sortie
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
-from .parseur import source
+from .parseur import gabarits, source
 from .series import depenses_fiscales as df
 from .series import indicateurs as ind
 from .site import build_site
@@ -452,6 +452,24 @@ def main(argv=None):
         return c
 
     def sel_ids(a, cat):
+        if getattr(a, "passe", None):
+            noms = {n.strip() for p in a.passe for n in p.split(",") if n.strip()}
+            ids = []
+            for i, e in cat.items():
+                ctrl = os.path.join(doc_dir(e), "controles.json")
+                if os.path.isfile(ctrl):
+                    reg = json.load(open(ctrl)).get("regles") or {}
+                    if any(reg.get(n) for n in noms):
+                        ids.append(i)
+            if not ids:
+                sys.exit(f"aucun document touché par la passe : {', '.join(sorted(noms))}")
+            return ids
+        if getattr(a, "gabarit", None):
+            nom = a.gabarit
+            if nom not in gabarits.GABARITS:
+                sys.exit(f"gabarit inconnu : {nom} (connus : {', '.join(gabarits.GABARITS)})")
+            return [i for i, e in cat.items()
+                    if gabarits.nom_gabarit(e, collection.get(e.get("parseur"))) == nom]
         if getattr(a, "repere", False):
             return [i for i, e in cat.items() if e.get("repere")]
         return a.doc_ids or list(cat)
@@ -465,6 +483,9 @@ def main(argv=None):
             lambda a, cat: cmd_build(sel_ids(a, cat), cat, a.details) and 0, "*")
     c.add_argument("--details", action="store_true", help="tous les contrôles et avertissements")
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
+    c.add_argument("--passe", action="append", metavar="nom",
+                   help="seulement les documents où cette passe a agi (répétable ou séparé par virgules)")
+    c.add_argument("--gabarit", metavar="nom", help="seulement les documents de ce gabarit")
     c = cmd("ingerer", "fait entrer des documents sans agent : catalogue (sur le modèle de l'édition "
             "construite la plus proche), construction, statut ; puis dit s'il faut un agent. "
             "Une collection : plf-{2006..2019}-vm-t2", cmd_ingerer, "+")
@@ -486,6 +507,9 @@ def main(argv=None):
             tous(lambda es, a: outils.diff_corpus(es, ROOT, doc_dir, a.max)), "*")
     c.add_argument("--max", type=int, metavar="n")
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
+    c.add_argument("--passe", action="append", metavar="nom",
+                   help="seulement les documents où cette passe a agi")
+    c.add_argument("--gabarit", metavar="nom", help="seulement les documents de ce gabarit")
     cmd("regles", "combien de fois chaque règle du parseur a agi, par document",
         tous(lambda es, a: outils.regles(es, doc_dir)), "*")
     c = cmd("voir", "affiche un bloc (ou un enregistrement), ou un de ses champs", cmd_voir, "1")

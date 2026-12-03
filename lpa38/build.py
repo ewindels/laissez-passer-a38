@@ -11,7 +11,7 @@ import pymupdf
 from . import __version__, admission, controles, coquilles, corrections, depot, collection, \
     signalements, sortie
 from .markdown import render_markdown
-from .parseur import liens, page as generic, profil, recollement, regles, source, titres, zones
+from .parseur import gabarits, liens, page as generic, pipeline, recollement, source, titres, zones
 
 
 def _chars(text):
@@ -80,10 +80,11 @@ def build(entry, root):
     """Ne lit que le PDF et la surcouche (`corrections/`, `signalements/`), jamais les autres documents :
     les contrôles entre éditions viennent après, dans la passe de collection (`rapprochements.passe`)."""
     src = depot.source_path(root, entry["fichier_local"])
-    regles.releve()  # remet le compteur à zéro
+    pipeline.releve()  # remet le compteur à zéro
     doc = pymupdf.open(src)
     parser = collection.get(entry.get("parseur"))
-    profil_change = profil.choisir(getattr(parser, "PROFIL", None), entry.get("profil"))
+    gabarit_nom = gabarits.nom_gabarit(entry, parser)
+    profil_change = gabarits.choisir(gabarit_nom, getattr(parser, "PROFIL", None), entry.get("profil"))
     heights = [p.rect.height for p in doc]
     all_lines = [source.page_lines(p) for p in doc]
     zones.mark_running_header(all_lines, heights)
@@ -151,7 +152,7 @@ def build(entry, root):
         cov = {"page": pno, "caracteres": total, "manquants": missing, "en_trop": extra}
         if only_furniture and not missing:
             cov["seulement_entete"] = True
-            regles.compte("page-blanche-sous-entete")
+            pipeline.compte("page-blanche-sous-entete")
         if missing:
             cov["manquants_car"] = _show(orig - got)
         if extra:
@@ -197,7 +198,7 @@ def build(entry, root):
         None,  # ordre-lecture : après les enregistrements tirés des blocs (plus bas)
     ]
 
-    regles_res = regles.releve()  # avant les corrections : ce que le parseur a fait seul
+    regles_res = pipeline.releve()  # avant les corrections : ce que le parseur a fait seul
 
     # Coquilles de la source, corrigées d'office (une règle, comptée à part), puis corrections à la main
     # (surcouche) : toutes après le travail du parseur.
@@ -276,6 +277,7 @@ def build(entry, root):
             "outils": [f"pymupdf {pymupdf.VersionBind}"],
             **styles.as_dict(),
             "decalage_pages": offset,
+            **({"gabarit": gabarit_nom} if gabarit_nom != "defaut" else {}),
             **({"profil": profil_change} if profil_change else {}),
         },
         "verification": {"statut": statut, "controles": checks},

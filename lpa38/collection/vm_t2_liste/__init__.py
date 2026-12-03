@@ -16,7 +16,7 @@ ses champs vont dans l'enregistrement commencé plus haut (`suite_fiche`).
 import re
 
 from ...parseur.geometrie import rows_by_y
-from ...parseur.regles import compte
+from ...parseur.pipeline import compte
 from ...parseur.texte import join_lines, union
 from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone

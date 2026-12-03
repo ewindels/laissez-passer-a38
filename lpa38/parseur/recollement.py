@@ -3,7 +3,7 @@
 import re
 
 from .blocs import continues, merge_into
-from .regles import compte
+from .pipeline import compte
 from .tableaux import is_continuation_row, merge_header, set_groups
 from .texte import join_lines, squash
 

@@ -10,8 +10,8 @@ import onnxruntime
 import pymupdf
 
 from ..depot import main_root, sha256
-from .profil import actif
-from .regles import compte
+from .gabarits import actif
+from .pipeline import compte
 from .texte import union
 
 

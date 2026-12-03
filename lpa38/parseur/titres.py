@@ -4,8 +4,8 @@ import collections
 import re
 
 from .geometrie import centre_in
-from .profil import actif
-from .regles import compte
+from .gabarits import actif
+from .pipeline import compte
 from .zones import zone
 
 

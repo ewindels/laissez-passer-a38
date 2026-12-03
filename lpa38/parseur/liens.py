@@ -3,7 +3,7 @@
 import collections
 import re
 
-from .regles import compte
+from .pipeline import compte
 from .texte import norm
 
 

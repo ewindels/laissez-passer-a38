@@ -3,8 +3,8 @@
 import collections
 import re
 
-from .profil import actif
-from .regles import compte
+from .gabarits import actif
+from .pipeline import compte
 from .texte import join_lines, union
 
 
