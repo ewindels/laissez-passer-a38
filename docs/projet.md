@@ -5,12 +5,11 @@
 ## Corpus
 
 - **D'autres collections**, par ordre de priorité. On classe par questions débloquées pour l'effort : une série longue au format stable d'abord. Même forme d'identifiant (`plf-2026-ep`, `ccomptes-2025-neb-travail`, `plfss-2026-a5`).
-  1. **Crédits par mission, programme et action**, pris dans les tableurs publiés (data.gouv.fr, data.economie.gouv.fr), pas dans les tableaux des PAP. Où va l'argent, sur toute la période. Années couvertes à vérifier.
-  2. **PAP et RAP**, d'abord leurs indicateurs de performance : objectif prévu, puis réalisé. Est-ce que ça marche. Quelques missions sur dix ans avant toutes les missions sur deux ans.
-  3. **Notes d'exécution budgétaire de la Cour des comptes**, une par mission et par an : l'avis indépendant, rattaché aux mêmes missions.
-  4. **Jaunes à tableaux récurrents** : opérateurs, aides publiques aux entreprises, associations, relations avec l'Union européenne, État actionnaire, collectivités, pensions. Qui reçoit l'argent.
-  5. **Annexe du PLFSS sur les exonérations sociales** : les niches sociales, absentes des dépenses fiscales. Format proche du VM tome II.
-  6. **Contexte** : RESF, rapport sur la dette, budget vert (déjà en tableur), documents de politique transversale (oranges).
+  1. **PAP et RAP**, mission par mission (sur dix ans avant toutes les missions sur deux ans) : **indicateurs de performance** (objectif prévu, puis réalisé) et **crédits par mission, programme et action (AE/CP)**. Seuls les PDF officiels annexés au PLF/PLR font foi : on extrait les crédits directement de ces PDF (avec ancre géométrique vérifiable), pas de tableurs tiers.
+  2. **Notes d'exécution budgétaire de la Cour des comptes**, une par mission et par an : l'avis indépendant, rattaché aux mêmes missions.
+  3. **Jaunes à tableaux récurrents** : opérateurs, aides publiques aux entreprises, associations, relations avec l'Union européenne, État actionnaire, collectivités, pensions. Qui reçoit l'argent.
+  4. **Annexe du PLFSS sur les exonérations sociales** : les niches sociales, absentes des dépenses fiscales. Format proche du VM tome II.
+  5. **Contexte** : RESF, rapport sur la dette, budget vert, documents de politique transversale (oranges).
   - Plus tard : projet de loi face à la loi votée (ce qu'a changé le Parlement). Les revues de dépenses de l'IGF et les rapports du Conseil des prélèvements obligatoires se rangent dans les dossiers thématiques, pas en collections. Dossiers de presse, chiffres clés et discours : archivés, non ingérés.
 - **Sources HTML** : certains documents n'existent qu'en HTML (rapports parlementaires, Insee). On archiverait un instantané daté, avec son empreinte ; les blocs auraient une adresse par section (`s04-b12`) et un sélecteur CSS à la place de la page et de la position.
 
