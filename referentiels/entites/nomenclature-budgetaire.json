@@ -1,0 +1,141 @@
+{
+  "description": "Référentiel de la nomenclature budgétaire (programmes et rattachements aux missions), écrit à la main avec sa source. Les renommages de missions restent dans indicateurs-depenses-fiscales.json (sans duplication). Permet de croiser dépenses fiscales, indicateurs de performance PAP/RAP et futures séries de crédits sur les mêmes clés mission:<slug> et programme:PNNN.",
+  "missions_source": "referentiels/entites/indicateurs-depenses-fiscales.json",
+  "programmes": [
+    {
+      "cle": "programme:P142",
+      "code": "P142",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Enseignement supérieur et recherche agricoles",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-recherche#p012-y114"]
+    },
+    {
+      "cle": "programme:P150",
+      "code": "P150",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Formations supérieures et recherche universitaire",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-recherche#p037-y090"]
+    },
+    {
+      "cle": "programme:P172",
+      "code": "P172",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherches scientifiques et technologiques pluridisciplinaires",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-recherche#p161-y090"]
+    },
+    {
+      "cle": "programme:P186",
+      "code": "P186",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherche culturelle et culture scientifique",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2020,
+      "source": ["plf-2020-pap-recherche"]
+    },
+    {
+      "cle": "programme:P187",
+      "code": "P187",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherche dans le domaine de la gestion des milieux et des ressources",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2014,
+      "source": ["plf-2014-pap-recherche"]
+    },
+    {
+      "cle": "programme:P188",
+      "code": "P188",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherche dans le domaine de l'énergie",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2009,
+      "absorbe_dans": "programme:P190",
+      "source": ["plf-2009-pap-recherche"]
+    },
+    {
+      "cle": "programme:P189",
+      "code": "P189",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherche dans le domaine des risques et des pollutions",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2009,
+      "absorbe_dans": "programme:P190",
+      "source": ["plf-2009-pap-recherche"]
+    },
+    {
+      "cle": "programme:P190",
+      "code": "P190",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherche dans les domaines de l'énergie, du développement et de la mobilité durables",
+      "anciens_intitules": [
+        "Recherche dans les domaines de l'énergie, du développement et de l'aménagement durables",
+        "Recherche dans les domaines des transports, de l'équipement et de l'habitat"
+      ],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-recherche#p012-y114"]
+    },
+    {
+      "cle": "programme:P191",
+      "code": "P191",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherche duale (civile et militaire)",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2026,
+      "source": ["plf-2026-pap-recherche#p012-y114"]
+    },
+    {
+      "cle": "programme:P192",
+      "code": "P192",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherche et enseignement supérieur en matière économique et industrielle",
+      "anciens_intitules": ["Recherche industrielle"],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-recherche#p012-y114"]
+    },
+    {
+      "cle": "programme:P193",
+      "code": "P193",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Recherche spatiale",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-recherche"]
+    },
+    {
+      "cle": "programme:P194",
+      "code": "P194",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Orientation et pilotage de la recherche",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2007,
+      "source": ["plf-2007-pap-recherche"]
+    },
+    {
+      "cle": "programme:P231",
+      "code": "P231",
+      "mission": "mission:recherche-et-enseignement-superieur",
+      "intitule_courant": "Vie étudiante",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-recherche"]
+    }
+  ]
+}

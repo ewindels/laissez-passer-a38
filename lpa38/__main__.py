@@ -19,6 +19,7 @@ from .corrections import NATURES, _root, append, get_path, load, parse_path, pat
 from .parseur import gabarits, source
 from .series import depenses_fiscales as df
 from .series import indicateurs as ind
+from .series import indicateurs_performance as ip
 from .site import build_site
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -397,6 +398,22 @@ def cmd_series(a, cat):
     if isans:
         print("  écarts reconnus sans objet (indicateurs, à retirer du référentiel) : "
               + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
+    ip_eds = ip.charger(cat, doc_dir)
+    if ip_eds:
+        ip_ref = ip.charger_referentiel(ROOT)
+        nom = ip.charger_nomenclature(ROOT)
+        ip_ents, ip_pts, ip_etats, ip_an, ip_meta = ip.construire(ip_eds, ip_ref, nom, ind.cle_mission(iref))
+        ip_sans = ip.reconnaitre(ip_an, ip_ref)
+        ip_out = ip.ecrire(ROOT, ip_ents, ip_pts, ip_etats, ip_meta)
+        ouv = collections.Counter(x["type"] for x in ip_an if not x.get("reconnu"))
+        print(f"{os.path.relpath(ip_out, ROOT)} : {len(ip_ents)} entité(s), {len(ip_pts)} point(s), "
+              f"{len(ip_etats)} état(s), {len(ip_eds)} édition(s) ; anomalies : "
+              + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
+              + f" ; reconnues {sum(1 for x in ip_an if x.get('reconnu'))}")
+        if ip_sans:
+            print("  écarts reconnus sans objet (indicateurs-performance) : "
+                  + "; ".join(" ".join(str(x) for x in k if x) for k in ip_sans))
+        anomalies = anomalies + ip_an
     if a.serie:
         anomalies = [x for x in anomalies if x.get("serie", df.SERIE) == a.serie]
     info = {"revision-forte", "rupture-regle"}

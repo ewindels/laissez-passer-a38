@@ -1,0 +1,7 @@
+{
+  "description": "Correspondances de la série indicateurs-performance (PAP et RAP), écrites à la main avec leur source : renommages de sous-indicateurs, migrations entre programme et mission, ruptures, écarts reconnus (rapprochement-pap-rap). Lues par lpa38 series. Voir docs/format.md, section 9.",
+  "renommages": [],
+  "migrations": [],
+  "ruptures": [],
+  "ecarts_reconnus": []
+}

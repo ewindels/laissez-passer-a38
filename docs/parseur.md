@@ -142,6 +142,8 @@
 | Clés de mission et d'impôt d'un état (`cle_mission`, `lignes_impot_des_etats`) | `series/indicateurs.py` |
 | Contrôles entre séries : `somme-impot` (rattachement d'une fiche à une ligne d'impôt : `rattacher`), `total-impot-mission`, `ecart-fiche`, `renommage-candidat` (`_candidats`) ; reconnaissance (`reconnaitre`) | `series/indicateurs.py` (`_controles`) |
 | Renommages, fusions, correspondances de rubriques, numéros imprimés faux, écarts reconnus des indicateurs | `referentiels/entites/indicateurs-depenses-fiscales.json` |
+| Série `indicateurs-performance` (PAP/RAP) : chargement (`charger`), clés `ind:<programme\|mission>:<slug>`, construction (`construire`), contrôles `rapprochement-pap-rap` et `migration-candidate`, écriture (`ecrire`) | `series/indicateurs_performance.py` |
+| Nomenclature budgétaire (programmes `programme:PNNN`, missions partagées) et correspondances des indicateurs de performance | `referentiels/entites/nomenclature-budgetaire.json`, `referentiels/entites/correspondances-indicateurs-performance.json` |
 
 Une série se recalcule après toute reconstruction : `python -m lpa38 build`, puis `python -m lpa38 series`, puis `git diff series/`.
 

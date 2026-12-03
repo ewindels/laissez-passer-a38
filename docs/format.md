@@ -631,6 +631,17 @@ Chaque édition depuis le PLF 2009 imprime, dans sa présentation générale, de
 
 Un écart se règle comme une autre anomalie : un défaut de lecture devient une règle du parseur (la ligne de l'impôt sur le revenu et ses lignes « dont », imprimées dans une seule rangée de la grille, a été la première), le fond se reconnaît dans `ecarts_reconnus` (`serie`, `type`, `cle` ou `numero`, `edition` ou `editions`, `annee`), et jamais on ne recopie une valeur.
 
+### La série `indicateurs-performance` et la nomenclature budgétaire
+
+Les indicateurs de performance des PAP et des RAP (parseur `pap-rap@2006`) nourrissent une série globale unique `series/indicateurs-performance/` (`serie.json`, `entites.jsonl`, `points.jsonl`, `etats.jsonl`), filtrable par mission et par programme :
+
+- **Clé d'un sous-indicateur** : `ind:<programme|mission>:<slug>`, où `<programme>` est `p150`, `p172`… (ou le slug de la mission au niveau mission) et `<slug>` le libellé normalisé du sous-indicateur. Une clé correspond à une courbe unitaire (prévisions/cibles PAP face aux réalisations RAP).
+- **Nomenclature budgétaire partagée** : `referentiels/entites/nomenclature-budgetaire.json` recense les programmes (`programme:P150`, `programme:P172`…), leurs anciens intitulés et leur mission (`mission:<slug>`, sans dupliquer les renommages de missions de `indicateurs-depenses-fiscales.json`). Les séries `depenses-fiscales` et `indicateurs-performance` partagent ainsi les mêmes clés de mission et de programme.
+- **Nature d'un point** : `nature_lue` vaut `imprimee` quand l'en-tête de colonne nomme la nature (`Réalisation`, `Prévision`, `Cible`…), et `interpretee` quand l'en-tête n'imprime que l'année (PAP récents : toute année antérieure au millésime vaut `realisation`).
+- **Correspondances et contrôles** (`referentiels/entites/correspondances-indicateurs-performance.json`, `lpa38 series --anomalies`) :
+  - `rapprochement-pap-rap` : pour un millésime N présent en PAP et en RAP, compare la prévision/cible N imprimée dans le PAP N à celle rappelée dans le RAP N ;
+  - `migration-candidate` : signale un même sous-indicateur repéré à la fois au niveau programme et au niveau mission (candidat pour `migrations`).
+
 ## 10. Contrôles automatiques
 
 Un document passe en `conforme` quand toutes ces vérifications passent, en `admis` quand celles qui échouent restent sous leur seuil (plus bas) :
