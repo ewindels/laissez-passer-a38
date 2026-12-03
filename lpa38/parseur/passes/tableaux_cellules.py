@@ -4,7 +4,7 @@ Chaque passe prend une `Grille` et modifie `g.rows` en place (ou met `g.stop = T
 remplace la suite du pipeline).
 """
 
-from ..geometrie import column_separators, mid_y, vertical_at
+from ..geometrie import cell_columns, column_separators, mid_x, mid_y, vertical_at
 from ..pipeline import compte
 from ..tableaux import is_value
 from ..texte import clean_cell, join_lines
@@ -13,25 +13,25 @@ AMOUNT_MIN_GAP = 30.0  # au moins, entre le bord gauche de la cellule et un mont
 
 
 def nested_cells(t, rows):
-    """Cellule fusionnée relue : PyMuPDF voit parfois, dans une cellule fusionnée sur deux colonnes
-    ou deux rangées, une seconde cellule plus petite, et y recopie des lignes du texte. Une cellule
-    contenue dans une autre, dont les lignes sont des lignes entières de l'autre, est vidée (une
-    partie de ligne, comme les millésimes d'un intitulé trop haut, reste en place)."""
-    cells = [c for c in t.cells if c]
-    xs = sorted({round(c[0], 1) for c in cells})
-    ys = sorted({round(c[1], 1) for c in cells})
-    raw = t.extract()
-    if len(xs) != t.col_count or len(ys) != len(rows) or any(len(r) != t.col_count for r in rows):
+    """Cellule fusionnée relue : vide une cellule contenue dans une cellule plus grande dont elle
+    recopie des lignes entières."""
+    grid = cell_columns(t, rows)
+    if grid is None:
         return rows
+    cells, xs = grid
+    ys = sorted({round(c[1], 1) for c in cells})
+    if len(ys) != len(rows):
+        return rows
+    raw = t.extract()
     at = {(ys.index(round(c[1], 1)), xs.index(round(c[0], 1))): c for c in cells}
-    lines = lambda i, j: [" ".join(l.split()) for l in (raw[i][j] or "").split("\n") if l.strip()]
+    cell_lines = lambda i, j: [" ".join(l.split()) for l in (raw[i][j] or "").split("\n") if l.strip()]
     emptied = 0
     for (i, j), c in at.items():
-        inner = lines(i, j)
+        inner = cell_lines(i, j)
         if not rows[i][j] or not inner:
             continue
         for (h, k), o in at.items():
-            outer = lines(h, k)
+            outer = cell_lines(h, k)
             if (h, k) != (i, j) and o != c and rows[h][k] \
                     and any(outer[n:n + len(inner)] == inner for n in range(len(outer))) \
                     and o[0] <= c[0] + 1 and o[2] >= c[2] - 1 and o[1] <= c[1] + 1 and o[3] >= c[3] - 1:
@@ -44,35 +44,31 @@ def nested_cells(t, rows):
 
 
 def split_amount_column(t, rows, body_lines):
-    """Colonne des montants que PyMuPDF n'a pas séparée (pas de filet vertical) : le montant,
-    imprimé à droite du libellé, aligné sur le bord droit du tableau, est lu dans la cellule du
-    libellé (« Effet de l'évolution spontanée -132 000 », ou au milieu d'un libellé sur deux
-    lignes, « à la -1 272 000 suite »). Les lignes qui ne sont qu'un montant, alignées sur le bord
-    droit, à droite d'un libellé (de la même cellule dans au moins la moitié des rangées), en au moins
-    deux rangées, passent dans une colonne ajoutée à droite ; la légende alignée à droite
-    (« En milliers d'euros ») aussi. On ne sépare pas si une autre ligne traverse la séparation."""
-    cells = [c for c in t.cells if c]
-    xs = sorted({round(c[0], 1) for c in cells})
-    if not rows or len(xs) != t.col_count or any(len(r) != t.col_count for r in rows):
+    """Colonne des montants sans filet vertical que PyMuPDF a lue dans la cellule du libellé :
+    les montants alignés sur le bord droit passent dans une colonne ajoutée à droite."""
+    grid = cell_columns(t, rows)
+    if not rows or grid is None:
         return rows
+    cells, xs = grid
     bands = sorted({(round(c[1], 1), round(c[3], 1)) for c in cells})
     if len(bands) != len(rows) or any(b[0] < a[1] - 1 for a, b in zip(bands, bands[1:])):
         return rows
     right = t.bbox[2]
-    per_row = []  # (colonne de la cellule de droite, cellule, lignes de la cellule)
+    per_row = []
     for y0, y1 in bands:
         cell = next((c for c in cells if abs(c[2] - right) <= 1 and min(c[3], y1) - max(c[1], y0) > 1), None)
         if cell is None:
             return rows
-        lines = [l for l in body_lines if cell[1] <= mid_y(l) < cell[3] and cell[0] <= (l["bbox"][0] + l["bbox"][2]) / 2 < cell[2]]
-        per_row.append((xs.index(round(cell[0], 1)) if round(cell[0], 1) in xs else None, cell, lines))
+        lines = [l for l in body_lines if cell[1] <= mid_y(l) < cell[3] and cell[0] <= mid_x(l) < cell[2]]
+        col = xs.index(round(cell[0], 1)) if round(cell[0], 1) in xs else None
+        per_row.append((col, cell, lines))
 
-    def amount(l, cell):
+    def is_amount(l, cell):
         s = l["text"].strip()
         return (is_value(s) and any(ch.isdigit() for ch in s) and abs(l["bbox"][2] - right) <= 3
                 and l["bbox"][0] - cell[0] >= AMOUNT_MIN_GAP)
 
-    found = [[l for l in lines if amount(l, cell)] for _, cell, lines in per_row]
+    found = [[l for l in lines if is_amount(l, cell)] for _, cell, lines in per_row]
     if sum(1 for a in found if a) < 2 or any(j is None for j, _, _ in per_row):
         return rows
     split = min(l["bbox"][0] for a in found for l in a) - 1
@@ -83,7 +79,7 @@ def split_amount_column(t, rows, body_lines):
     if not all(beside) or 2 * sum(same) < len(same):
         return rows
     moved = []
-    for (j, cell, lines), a in zip(per_row, found):
+    for (_, _, lines), a in zip(per_row, found):
         out = list(a)
         for l in lines:
             if l in a or l["bbox"][2] <= split:
@@ -94,7 +90,7 @@ def split_amount_column(t, rows, body_lines):
                 return rows
         moved.append(out)
     new = []
-    for r, (j, cell, lines), out in zip(rows, per_row, moved):
+    for r, (j, _, lines), out in zip(rows, per_row, moved):
         r = list(r)
         text = r[j]
         for l in out:
@@ -112,15 +108,12 @@ def split_amount_column(t, rows, body_lines):
 
 
 def fill_missing_cells(t, rows, body_lines):
-    """Cellules que PyMuPDF n'a pas vues : il borne les rangées par la colonne de gauche et laisse
-    la colonne voisine sans cellule (pas de filet vertical, filet du haut seul). Le texte imprimé
-    dans la colonne (le milieu de la ligne), à la hauteur de la rangée, y est remis. On ne remplit
-    que si la colonne de gauche a une cellule par rangée, si les cellules donnent un bord par
-    colonne, et si aucune cellule de la rangée ne couvre déjà la colonne."""
-    cells = [c for c in t.cells if c]
-    xs = sorted({round(c[0], 1) for c in cells})
-    if len(xs) != t.col_count or any(len(r) != t.col_count for r in rows):
+    """Cellules que PyMuPDF n'a pas vues (colonne voisine sans filet vertical) : remet le texte
+    imprimé dans la colonne, à la hauteur de la rangée."""
+    grid = cell_columns(t, rows)
+    if grid is None:
         return rows
+    cells, xs = grid
     bands = sorted((c[1], c[3]) for c in cells if round(c[0], 1) == xs[0])
     if len(bands) != len(rows) or any(b[0] < a[1] - 1 for a, b in zip(bands, bands[1:])):
         return rows
@@ -131,7 +124,7 @@ def fill_missing_cells(t, rows, body_lines):
         for j, (x0, x1) in enumerate(zip(edges, edges[1:])):
             if rows[i][j] or any(c[0] < x1 - 1 and c[2] > x0 + 1 for c in own):
                 continue
-            lines = sorted((l for l in body_lines if y0 <= mid_y(l) < y1 and x0 <= (l["bbox"][0] + l["bbox"][2]) / 2 < x1
+            lines = sorted((l for l in body_lines if y0 <= mid_y(l) < y1 and x0 <= mid_x(l) < x1
                             and l["bbox"][0] >= x0 - 3), key=lambda l: (round(l["bbox"][1]), l["bbox"][0]))
             if lines:
                 rows[i][j] = clean_cell(join_lines(l["text"] for l in lines))
@@ -142,14 +135,14 @@ def fill_missing_cells(t, rows, body_lines):
 
 
 def fill_header_cells(t, rows, body_lines):
-    """Libellé d'en-tête imprimé dans le cadre, mais dans aucune cellule de PyMuPDF (« Mission »
-    centré au-dessus de la première colonne, sans cellule d'en-tête à cet endroit) : il est perdu.
-    Le texte dont le milieu tombe dans la bande de la première rangée, dans une colonne vide de
-    cette rangée et hors de toute cellule, y est remis."""
-    cells = [c for c in t.cells if c]
-    xs = sorted({round(c[0], 1) for c in cells})
-    if not rows or len(xs) != t.col_count or len(rows[0]) != t.col_count:
+    """Libellé d'en-tête imprimé dans le cadre mais hors de toute cellule PyMuPDF : remis dans
+    la colonne vide correspondante de la première rangée."""
+    if not rows:
         return rows
+    grid = cell_columns(t, [rows[0]])
+    if grid is None:
+        return rows
+    cells, xs = grid
     tops = sorted({round(c[1], 1) for c in cells})
     if len(tops) < 2:
         return rows
@@ -157,7 +150,7 @@ def fill_header_cells(t, rows, body_lines):
     edges = xs + [t.bbox[2]]
     head = list(rows[0])
     for l in body_lines:
-        xm, ym = (l["bbox"][0] + l["bbox"][2]) / 2, mid_y(l)
+        xm, ym = mid_x(l), mid_y(l)
         if not (y0 <= ym < y1) or any(c[0] <= xm <= c[2] and c[1] <= ym <= c[3] for c in cells):
             continue
         j = next((j for j, (a, b) in enumerate(zip(edges, edges[1:])) if a <= xm < b), None)
@@ -170,10 +163,8 @@ def fill_header_cells(t, rows, body_lines):
 
 
 def spanning_group_rows(t, rows, body_lines, segments):
-    """Une rangée de regroupement pleine largeur (« Suppressions proposées en PLF 2021 ») que PyMuPDF
-    a rangée dans la colonne de son centre : une seule cellule remplie, pas la première, et aucun
-    filet vertical ne traverse sa ligne. On la remet dans la première cellule, comme les autres
-    rangées de groupe ; sinon elle reste dans l'en-tête ou passe pour une ligne vide."""
+    """Rangée de regroupement pleine largeur rangée par PyMuPDF dans la colonne de son centre :
+    remise dans la première cellule quand aucun filet vertical ne la traverse."""
     if not segments:
         return rows
     bx0, by0, bx1, by1 = t.bbox
@@ -182,17 +173,15 @@ def spanning_group_rows(t, rows, body_lines, segments):
     if not seps or not any(vertical_at(vs, x) for x in seps):
         return rows
     inside = [l for l in body_lines if bx0 - 3 <= l["bbox"][0] and l["bbox"][2] <= bx1 + 3
-              and by0 - 2 <= (l["bbox"][1] + l["bbox"][3]) / 2 <= by1 + 2]
+              and by0 - 2 <= mid_y(l) <= by1 + 2]
     out = []
     for r in rows:
         filled = [i for i, c in enumerate(r) if c]
         if len(r) > 1 and len(filled) == 1 and filled[0] > 0:
             same = [l for l in inside if clean_cell(l["text"]) == r[filled[0]]]
-            if len(same) == 1:
-                ym = (same[0]["bbox"][1] + same[0]["bbox"][3]) / 2
-                if not any(vertical_at(vs, x, ym) for x in seps):
-                    r = [r[filled[0]]] + [""] * (len(r) - 1)
-                    compte("rangee-de-groupe-pleine-largeur")
+            if len(same) == 1 and not any(vertical_at(vs, x, mid_y(same[0])) for x in seps):
+                r = [r[filled[0]]] + [""] * (len(r) - 1)
+                compte("rangee-de-groupe-pleine-largeur")
         out.append(r)
     return out
 

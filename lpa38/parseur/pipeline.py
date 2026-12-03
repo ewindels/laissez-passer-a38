@@ -1,6 +1,6 @@
 """Pipeline des passes du parseur : exécution ordonnée et comptage.
 
-Remplace `regles.py`. Chaque passe (ou règle) qui modifie la lecture par défaut appelle
+Chaque passe (ou règle) qui modifie la lecture par défaut appelle
 `compte(nom)` là où elle agit. Les comptes vont dans `controles.json` (`regles`), et
 `lpa38 regles` les montre pour tout le corpus.
 

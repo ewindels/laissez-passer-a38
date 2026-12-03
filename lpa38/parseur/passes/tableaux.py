@@ -9,6 +9,7 @@ Puis `tableau-a-filets-horizontaux` hors des rectangles déjà pris (`ruled_tabl
 
 import pymupdf
 
+from ..geometrie import extended_right
 from ..modele import Grille
 from ..pipeline import Passe, active, compte, executer
 from ..source import page_tables, thin_segments
@@ -76,17 +77,8 @@ def read_tables(page, body_lines):
                 compte("grille-refaite-sur-filets")
         found.append((t, grid))
     hs = segments[0] if segments else ()
-    rects = []
-    for t, g in found:
-        if g:
-            rects.append(g["rect"])
-        else:
-            r = pymupdf.Rect(t.bbox)
-            ext = [h.x1 for h in hs if r.y0 - 2 <= (h.y0 + h.y1) / 2 <= r.y1 + 2
-                   and h.x0 >= r.x0 - 3 and h.x0 <= r.x1 and 2 < h.x1 - r.x1 <= 40]
-            if len(ext) >= 2:
-                r = pymupdf.Rect(r.x0, r.y0, max(ext), r.y1)
-            rects.append(r)
+    rects = [g["rect"] if g else pymupdf.Rect(t.bbox[0], t.bbox[1], extended_right(t.bbox, hs), t.bbox[3])
+             for t, g in found]
     out = [(table_item(t, g, body_lines, segments, page, None if g else rect.x1), rect)
            for (t, g), rect in zip(found, rects)]
     if active("tableau-a-filets-horizontaux"):

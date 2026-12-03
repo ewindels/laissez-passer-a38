@@ -1,6 +1,6 @@
 """Gabarits de mise en page : mesures et passes actives par famille de documents.
 
-Remplace `profil.py`. Un gabarit regroupe :
+Un gabarit regroupe :
 - les mesures que le parseur ne sait pas encore déduire du document ;
 - les passes désactivées (`desactivees`), si une famille de mise en page ne suit pas une passe
   du gabarit `defaut`.

@@ -8,7 +8,7 @@ import collections
 import pymupdf
 
 from ..gabarits import actif
-from ..geometrie import VERTICAL_TOL, column_separators, mid_y, on_x, vertical_at
+from ..geometrie import VERTICAL_TOL, column_separators, extended_right, mid_y, on_x, vertical_at
 from ..pipeline import compte
 from ..source import horizontal_rules, thin_segments
 from ..tableaux import TABLE_NOTE, is_value, make_table
@@ -29,10 +29,8 @@ def on_x_value(a, b):
 
 
 def snap_separators(seps, vs, y0, y1, lines=(), bx0=None, bx1=None):
-    """Séparations de colonnes recalées sur le filet vertical imprimé : PyMuPDF place parfois la
-    séparation au bord du texte, à 2 ou 3 points du filet (332,5 pour un filet à 330), ou sur un
-    trait de hachure à l'intérieur d'une colonne, en travers du texte, à côté d'un filet pleine
-    hauteur ignoré. Renvoie `(seps, moved_far)`."""
+    """Recale les séparations de colonnes PyMuPDF sur le filet vertical imprimé (ou sur une
+    gouttière libre si la séparation coupe des montants). Renvoie `(seps, moved_far)`."""
     inside = [v for v in vs if v.y1 > y0 and v.y0 < y1]
     out = []
     for x in seps:
@@ -82,14 +80,80 @@ def snap_separators(seps, vs, y0, y1, lines=(), bx0=None, bx1=None):
     return out, moved_far
 
 
+def _is_group_band(lines, pr, height):
+    return not pr and height <= GROUP_ROW_MAX_HEIGHT \
+        and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12
+
+
+def _extend_above(page, body_lines, full, inside, bx0, by0, bx1, cols, seps, present, others):
+    """Remonte au-dessus du haut du tableau tant que les bandes prolongent la grille."""
+    above, low = [], inside[0]
+    for up in reversed([y for y in full if y < inside[0] - 3] if inside[0] <= by0 + 3 else []):
+        if low - up > GRID_MAX_GAP or any(o.intersects(pymupdf.Rect(bx0 + 1, up + 1, bx1 - 1, low - 1)) for o in others):
+            break
+        lines = band_lines(body_lines, up, low, bx0, bx1)
+        pr = present(up, low)
+        if not lines or (len(pr) != len(seps) and not _is_group_band(lines, pr, low - up)):
+            break
+        above.insert(0, _band_row(page, lines, cols, pr))
+        low = up
+    return above, low
+
+
+def _extend_below(page, body_lines, full, inside, bx0, by1, bx1, cols, seps, vs, present, others):
+    """Descend sous le bas du tableau quand une rangée de groupe a coupé la grille."""
+    start = [y for y in full if abs(y - by1) <= 3]
+    below, high = [], (start[-1] if start else inside[-1])
+    for down in ([y for y in full if y > high + 3] if start else []):
+        if down - high > GRID_MAX_GAP or any(o.intersects(pymupdf.Rect(bx0 + 1, high + 1, bx1 - 1, down - 1)) for o in others):
+            break
+        lines = band_lines(body_lines, high, down, bx0, bx1)
+        pr = present(high, down)
+        if not lines and len(pr) == len(seps):
+            high = down
+            continue
+        if not lines or not (_is_group_band(lines, pr, down - high) or (pr and pr == seps[len(seps) - len(pr):])):
+            break
+        below.append(_band_row(page, lines, cols, pr))
+        high = down
+    descended = len(below)
+    if start and (below or high == start[-1]) and not [y for y in full if y > high + 3]:
+        tops = [v for v in vs if v.y0 <= high + 2 and v.y1 > high + 5 and any(on_x(v, x) for x in seps)]
+        if len({round((v.x0 + v.x1) / 2) for v in tops}) == len(seps):
+            end = min(v.y1 for v in tops)
+            lines = band_lines(body_lines, high, end, bx0, bx1)
+            if lines and end - high <= GRID_MAX_GAP:
+                below.append(_band_row(page, lines, cols, present(high, end)))
+                high = end
+        lines = band_lines(body_lines, high, high + GROUP_ROW_MAX_HEIGHT, bx0, bx1)
+        if lines and not tops and not present(high, high + GROUP_ROW_MAX_HEIGHT) \
+                and not any(TABLE_NOTE.match(l["text"].strip()) for l in lines) \
+                and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12 \
+                and not any(mid_y(l) > high for l in body_lines if l not in lines):
+            below.append(_band_row(page, lines, cols, []))
+            high = max(l["bbox"][3] for l in lines)
+    if descended and not any(len(r) == len(seps) + 1 and all(r) for r in below):
+        below = []
+    return below, high
+
+
+def _grid_loses_values(t, native, rows, ncols):
+    """Vrai si la grille refaite perd au moins la moitié des montants lus par PyMuPDF."""
+    n_nat = sum(1 for r in native if any(is_value(c) for c in r[1:]))
+    n_grd = sum(1 for r in rows if any(is_value(c) for c in r[1:]))
+    if n_nat >= 3 and 2 * n_grd <= n_nat:
+        return True
+    clean_nat = nested_cells(t, [[clean_cell(c) for c in r] for r in native])
+    return any((n_c := sum(1 for r in clean_nat if c < len(r) and is_value(r[c]))) >= 3
+               and 2 * sum(1 for r in rows if c < len(r) and is_value(r[c])) < n_c
+               for c in range(1, ncols))
+
+
 def grid_rows(page, t, body_lines, segments=None, others=()):
     """Les rangées d'un tableau à filets, refaites sur ses filets horizontaux pleine largeur."""
     bx0, by0, bx1, by1 = t.bbox
     hs, vs = segments or thin_segments(page)
-    ext = [h.x1 for h in hs if by0 - 2 <= (h.y0 + h.y1) / 2 <= by1 + 2
-           and h.x0 >= bx0 - 3 and h.x0 <= bx1 and 2 < h.x1 - bx1 <= 40]
-    if len(ext) >= 2:
-        bx1 = max(ext)
+    bx1 = extended_right((bx0, by0, bx1, by1), hs)
     width = bx1 - bx0
     seps = column_separators(t)
     if not seps:
@@ -114,71 +178,13 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
         return None
     cols = [bx0] + seps + [bx1]
 
-    def lines_in(a, b):
-        return band_lines(body_lines, a, b, bx0, bx1)
-
     def present(a, b):
         ym = (a + b) / 2
         return [x for x in seps if vertical_at(vs, x, ym)
                 or (vertical_at(vs, x, (a + ym) / 2) and vertical_at(vs, x, (ym + b) / 2))]
 
-    above, low = [], inside[0]
-    for up in reversed([y for y in full if y < inside[0] - 3] if inside[0] <= by0 + 3 else []):
-        if low - up > GRID_MAX_GAP:
-            break
-        if any(o.intersects(pymupdf.Rect(bx0 + 1, up + 1, bx1 - 1, low - 1)) for o in others):
-            break
-        lines = lines_in(up, low)
-        pr = present(up, low)
-        if not lines:
-            break
-        group = not pr and low - up <= GROUP_ROW_MAX_HEIGHT \
-            and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12
-        if len(pr) != len(seps) and not group:
-            break
-        above.insert(0, _band_row(page, lines, cols, pr))
-        low = up
-    top = low
-
-    start = [y for y in full if abs(y - by1) <= 3]
-    below, high = [], (start[-1] if start else inside[-1])
-    for down in ([y for y in full if y > high + 3] if start else []):
-        if down - high > GRID_MAX_GAP:
-            break
-        if any(o.intersects(pymupdf.Rect(bx0 + 1, high + 1, bx1 - 1, down - 1)) for o in others):
-            break
-        lines = lines_in(high, down)
-        pr = present(high, down)
-        if not lines and len(pr) == len(seps):
-            high = down
-            continue
-        if not lines:
-            break
-        group = not pr and down - high <= GROUP_ROW_MAX_HEIGHT \
-            and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12
-        if not (group or (pr and pr == seps[len(seps) - len(pr):])):
-            break
-        below.append(_band_row(page, lines, cols, pr))
-        high = down
-    descended = len(below)
-    if start and (below or high == start[-1]) and not [y for y in full if y > high + 3]:
-        tops = [v for v in vs if v.y0 <= high + 2 and v.y1 > high + 5 and any(on_x(v, x) for x in seps)]
-        if len({round((v.x0 + v.x1) / 2) for v in tops}) == len(seps):
-            end = min(v.y1 for v in tops)
-            lines = lines_in(high, end)
-            if lines and end - high <= GRID_MAX_GAP:
-                below.append(_band_row(page, lines, cols, present(high, end)))
-                high = end
-        lines = lines_in(high, high + GROUP_ROW_MAX_HEIGHT)
-        if lines and not tops and not present(high, high + GROUP_ROW_MAX_HEIGHT) \
-                and not any(TABLE_NOTE.match(l["text"].strip()) for l in lines) \
-                and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12 \
-                and not any(mid_y(l) > high for l in body_lines if l not in lines):
-            below.append(_band_row(page, lines, cols, []))
-            high = max(l["bbox"][3] for l in lines)
-
-    if descended and not any(len(r) == len(seps) + 1 and all(r) for r in below):
-        below = []
+    above, top = _extend_above(page, body_lines, full, inside, bx0, by0, bx1, cols, seps, present, others)
+    below, high = _extend_below(page, body_lines, full, inside, bx0, by1, bx1, cols, seps, vs, present, others)
     edges = ([by0] if inside[0] > by0 + 3 else []) + inside + ([by1] if by1 > inside[-1] + 3 else [])
     rows = band_rows(page, body_lines, edges, cols, present, min_height=3, labelled=False)
     if below:
@@ -193,16 +199,8 @@ def grid_rows(page, t, body_lines, segments=None, others=()):
         if not (len(native) <= GRID_MAX_MERGE * len(rows) and len(rows) < len(native)):
             return None
     rows = band_rows(page, body_lines, edges, cols, present, min_height=3)
-    if not above and not moved_far:
-        n_nat = sum(1 for r in native if any(is_value(c) for c in r[1:]))
-        n_grd = sum(1 for r in rows if any(is_value(c) for c in r[1:]))
-        if n_nat >= 3 and 2 * n_grd <= n_nat:
-            return None
-        clean_nat = nested_cells(t, [[clean_cell(c) for c in r] for r in native])
-        if any((n_c := sum(1 for r in clean_nat if c < len(r) and is_value(r[c]))) >= 3
-               and 2 * sum(1 for r in rows if c < len(r) and is_value(r[c])) < n_c
-               for c in range(1, len(cols) - 1)):
-            return None
+    if not above and not moved_far and _grid_loses_values(t, native, rows, len(cols) - 1):
+        return None
     return {"rows": above + rows, "rect": pymupdf.Rect(bx0, min(top, by0), bx1, by1)}
 
 
