@@ -106,4 +106,5 @@
 {"serie": "depenses-fiscales-par-fiabilite", "sha256": "16b5303df85bb065194700201087ec69c7be09c82993bb2e15e9f3cb5e176456"}
 {"serie": "depenses-fiscales-par-impot", "sha256": "ec418565ea6d86a502401756c09b3f04836d1743a35cab3d1f6150d3bee8e188"}
 {"serie": "depenses-fiscales-par-mission", "sha256": "aab928a8ff0596e391555b13a543fd24319406a4cfac55c279e3cd21e9cf9a26"}
-{"serie": "depenses-fiscales-plus-couteuses", "sha256": "da604f322f566d991ae2a4884ec79cc870d8c9e1fabb7af1029faad3b84b8e7f"}
+{"serie": "depenses-fiscales-plus-couteuses", "sha256": "851071083861c22f049be34c18838c28b5624bdc8fdd42ab15faf457d9c6287e"}
+{"serie": "indicateurs-performance", "sha256": "70998381ca4dd099ce15bf79835e3c255b261bb1597c38793080e2ec029a7015"}
