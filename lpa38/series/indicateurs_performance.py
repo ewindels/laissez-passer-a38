@@ -10,12 +10,15 @@ Contrôles :
   imprimée dans le PAP N est comparée à celle rappelée dans le RAP N.
 - `migration-candidate` : même sous-indicateur repéré au niveau programme et au niveau mission
   sur des éditions adjacentes, sans entrée dans `correspondances-indicateurs-performance.json`.
+- `valeurs-non-lues` : motifs récurrents (>= 5 points) de cellules en état `autre` contenant au
+  moins un chiffre, signe d'une forme numérique ou d'un en-tête non reconnu par le parseur.
 """
 
 import hashlib
 import json
 import os
-from collections import defaultdict
+import re
+from collections import Counter, defaultdict
 
 from . import agregats
 
@@ -23,6 +26,17 @@ SERIE = "indicateurs-performance"
 REFERENTIEL = "referentiels/entites/correspondances-indicateurs-performance.json"
 NOMENCLATURE = "referentiels/entites/nomenclature-budgetaire.json"
 PARSEUR = "pap-rap@2006"
+SEUIL_MOTIF_NON_LU = 5
+
+_ANNEE_MOTIF_RE = re.compile(r"\b(?:19|20)\d{2}\b")
+_NUM_MOTIF_RE = re.compile(r"\d+(?:[\s\u00a0\u202f]\d+)*(?:[.,]\d+)?")
+
+
+def _motif_brut(brut):
+    """Forme structurelle d'une cellule non lue : années -> <AAAA>, nombres -> <N>."""
+    s = _ANNEE_MOTIF_RE.sub("<AAAA>", brut)
+    s = _NUM_MOTIF_RE.sub("<N>", s)
+    return " ".join(s.split())
 
 
 def charger_referentiel(root):
@@ -317,8 +331,29 @@ def construire(eds, ref, nomenclature, cle_mission):
                 "constat": f"Même libellé de sous-indicateur sous programme ({cp}) et sous mission ({cm}).",
             })
 
+    # Valeurs non lues : motifs récurrents en état `autre` contenant au moins un chiffre
+    par_motif = defaultdict(list)
+    for pt in points:
+        if pt["etat"] == "autre" and any(ch.isdigit() for ch in (pt.get("brut") or "")):
+            par_motif[_motif_brut(pt["brut"])].append(pt)
+    for motif, pts_m in sorted(par_motif.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        if len(pts_m) < SEUIL_MOTIF_NON_LU:
+            continue
+        eds_m = {p["edition"] for p in pts_m}
+        ex = ", ".join(f"« {k} »" for k, _ in Counter(p["brut"] for p in pts_m).most_common(3))
+        anomalies.append({
+            "serie": SERIE,
+            "type": "valeurs-non-lues",
+            "cle": motif,
+            "occurrences": len(pts_m),
+            "editions": len(eds_m),
+            "constat": f"{len(pts_m)} point(s) dans {len(eds_m)} édition(s) en état « autre » avec chiffres ; ex. {ex}.",
+        })
+
+    etats_pts = dict(sorted(Counter(p["etat"] for p in points).items()))
     meta = {
         "editions": meta_editions,
+        "etats_points": etats_pts,
         "rapprochement_pap_rap": {"compares": n_compares},
     }
     return entites, points, etats, anomalies, meta
@@ -361,6 +396,7 @@ def ecrire(root, entites, points, etats, meta):
         },
         "referentiel": REFERENTIEL,
         "nomenclature": NOMENCLATURE,
+        "etats_points": meta["etats_points"],
         "rapprochement_pap_rap": meta["rapprochement_pap_rap"],
         "editions": meta["editions"],
     }

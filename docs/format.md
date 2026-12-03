@@ -641,7 +641,8 @@ Les indicateurs de performance des PAP et des RAP (parseur `pap-rap@2006`) nourr
 - **Nature d'un point** : `nature_lue` vaut `imprimee` quand l'en-tête de colonne nomme la nature (`Réalisation`, `Prévision`, `Cible`…), et `interpretee` quand l'en-tête n'imprime que l'année (PAP récents : toute année antérieure au millésime vaut `realisation`).
 - **Correspondances et contrôles** (`referentiels/entites/correspondances-indicateurs-performance.json`, `lpa38 series --anomalies`) :
   - `rapprochement-pap-rap` : pour un millésime N présent en PAP et en RAP, compare la prévision/cible N imprimée dans le PAP N à celle rappelée dans le RAP N ;
-  - `migration-candidate` : signale un même sous-indicateur repéré à la fois au niveau programme et au niveau mission (candidat pour `migrations`).
+  - `migration-candidate` : signale un même sous-indicateur repéré à la fois au niveau programme et au niveau mission (candidat pour `migrations`) ;
+  - `valeurs-non-lues` : regroupe par motif structurel (`<N>`, `<AAAA>`) les cellules restées en `etat: "autre"` tout en contenant un chiffre, dès qu'un motif revient au moins 5 fois dans la série. Un motif assumé non typé peut être reconnu dans `ecarts_reconnus` (`type: "valeurs-non-lues"`, `cle: "<motif>"`). `serie.json` publie aussi `etats_points` (décompte par `etat`).
 
 ## 10. Contrôles automatiques
 
