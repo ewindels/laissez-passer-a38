@@ -20,6 +20,7 @@ from .parseur import gabarits, source
 from .series import depenses_fiscales as df
 from .series import indicateurs as ind
 from .series import indicateurs_performance as ip
+from .series import recettes_fiscales as rf
 from .site import build_site
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -416,6 +417,21 @@ def cmd_series(a, cat):
             print("  écarts reconnus sans objet (indicateurs-performance) : "
                   + "; ".join(" ".join(str(x) for x in k if x) for k in ip_sans))
         anomalies = anomalies + ip_an
+    rf_eds = rf.charger(cat, doc_dir)
+    if rf_eds:
+        rf_ref = rf.charger_referentiel(ROOT)
+        rf_ents, rf_pts, rf_etats, rf_an, rf_meta = rf.construire(rf_eds, rf_ref)
+        rf_sans = rf.reconnaitre(rf_an, rf_ref)
+        rf_out = rf.ecrire(ROOT, rf_ents, rf_pts, rf_etats, rf_meta)
+        ouv = collections.Counter(x["type"] for x in rf_an if not x.get("reconnu") and x["type"] != "revision-forte")
+        print(f"{os.path.relpath(rf_out, ROOT)} : {len(rf_ents)} entité(s), {len(rf_pts)} point(s), "
+              f"{len(rf_etats)} état(s), {len(rf_eds)} édition(s) ; anomalies : "
+              + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
+              + f" ; reconnues {sum(1 for x in rf_an if x.get('reconnu'))}")
+        if rf_sans:
+            print("  écarts reconnus sans objet (recettes-fiscales) : "
+                  + "; ".join(" ".join(str(x) for x in k if x) for k in rf_sans))
+        anomalies = anomalies + rf_an
     if a.serie:
         anomalies = [x for x in anomalies if x.get("serie", df.SERIE) == a.serie]
     info = {"revision-forte", "rupture-regle"}

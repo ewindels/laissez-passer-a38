@@ -101,6 +101,7 @@
 | Mesure sans méthode ni fiabilité imprimées : note de l'enregistrement, pas un avertissement | `_note_missing`, `_missing_warning` | `collection/vm_t2_liste/__init__.py` |
 | Évaluations préalables (parseur `evaluations-prealables@2010`) : article non reconnu ou intitulé incomplet (titre « Article n : » seul, intitulé dans les titres suivants), dispositif, sections du plan (numéro du plan, ordre croissant), tableaux de la section 4.2.1, références juridiques (`cgi:`, `cibs:`, `cdouanes:`) hors guillemets et numéros de dépenses fiscales cités | `enregistrements`, `_niveau_article`, `_article`, `_du_plan`, `_references_article`, `_extraire_refs_zone`, `SECTION` | `collection/evaluations_prealables.py` |
 | PAP et RAP (parseur `pap-rap@2006`) : indicateurs de performance (niveau mission et programme), sous-indicateurs, valeurs (année, nature imprimée ou `null`, référence, état, `atteinte_cible`), pointeurs `methodologie` et `analyse` | `enregistrements`, `_match_indicateur_bloc`, `_parse_sous_indicateurs`, `_parse_col_spec`, `_parse_valeur` | `collection/pap_rap.py` |
+| Voies et moyens tome I (parseur `voies-et-moyens-t1@2006`) : recettes fiscales de synthèse (tableaux M€ 2006–2022, synthèse Md€ et sous-tableaux 2023–2027) et lignes budgétaires à 4 chiffres (tableaux k€ 2006–2022, sous-sections structurées « (ligne XXXX) » 2023–2027) | `enregistrements`, `_col_specs`, `_merge_logical_rows`, `_extract_recap_me`, `_extract_recap_mde`, `_extract_detail_ke`, `_extract_prose_lines_2023` | `collection/vm_t1.py` |
 | Page qui n'imprime que son en-tête courant comptée « sans bloc » | `build` (`seulement_entete`) | `build.py` |
 | `valeurs` d'un tableau (nombre ou `null` par cellule) | `table_values` | `controles.py` |
 | Rendu Markdown (alignement, légende, liens de note) | `render_markdown`, `_table`, `table_caption` | `markdown.py` |
@@ -144,6 +145,8 @@
 | Renommages, fusions, correspondances de rubriques, numéros imprimés faux, écarts reconnus des indicateurs | `referentiels/entites/indicateurs-depenses-fiscales.json` |
 | Série `indicateurs-performance` (PAP/RAP) : chargement (`charger`), clés `ind:<programme\|mission>:<slug>`, construction (`construire`), contrôles `rapprochement-pap-rap`, `migration-candidate` et `valeurs-non-lues`, écriture (`ecrire`) | `series/indicateurs_performance.py` |
 | Nomenclature budgétaire (programmes `programme:PNNN`, missions partagées) et correspondances des indicateurs de performance | `referentiels/entites/nomenclature-budgetaire.json`, `referentiels/entites/correspondances-indicateurs-performance.json` |
+| Série `recettes-fiscales` (VM tome I) : chargement (`charger`), résolution des renommages, construction (`construire`), contrôles `somme-recettes-fiscales`, `coherence-ligne-synthese`, `rupture-intitule`, `aberrant` et `etat-autre`, écriture (`ecrire`) | `series/recettes_fiscales.py` |
+| Renommages d'impôts, changements de périmètre (ISF/IFI, accises, réutilisations de lignes) et écarts reconnus des recettes fiscales | `referentiels/entites/correspondances-recettes-fiscales.json` |
 
 Une série se recalcule après toute reconstruction : `python -m lpa38 build`, puis `python -m lpa38 series`, puis `git diff series/`.
 

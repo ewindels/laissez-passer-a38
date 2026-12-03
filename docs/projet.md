@@ -49,7 +49,7 @@ L'idée d'ensemble : une encyclopédie du budget. Une page par document, mais au
 - **D'autres entités reconnues dans le texte**, avec un identifiant commun d'un document à l'autre : institutions (`org:`), dispositifs (`dispositif:`, alignés sur Service après-vote), lois (`loi:`). Une mention sûre (motif exact) se distinguerait d'une mention devinée par un modèle. Aujourd'hui, seules les références juridiques des fiches ont une `entite`.
 - **Les identifiants Légifrance** : ils demandent l'API Légifrance (PISTE), avec inscription.
 - **Les citations entre documents** : un rapport qui en cite un autre (« l'annexe Voies et moyens tome II »), une loi votée et son évaluation.
-- **Les recettes par impôt** du VM tome I, en série, pour compléter la page de chaque impôt : ses tableaux ne donnent pas encore d'enregistrements.
+- **Les recettes par impôt** du VM tome I : la série `series/recettes-fiscales/` (22 éditions, PLF 2006–2027, 146 entités, 6 488 points) est construite ; reste à l'afficher sur la page HTML de chaque impôt.
 
 ## Séries
 

@@ -1,0 +1,427 @@
+{
+ "description": "Correspondances de la série recettes-fiscales (Voies et moyens tome I, PLF 2006–2027), écrites à la main avec leur source. Lues par lpa38 series. Voir docs/format.md, section 9.",
+ "renommages": [
+  {
+   "de": "recette:impot-sur-le-revenu-net",
+   "vers": "recette:impot-net-sur-le-revenu",
+   "millesime": 2023,
+   "source": [
+    "plf-2022-vm-t1#p014-t198",
+    "plf-2023-vm-t1#p008-t450"
+   ],
+   "pourquoi": "Refonte de la synthèse du VM tome I au PLF 2023 : « Impôt sur le revenu net » devient « Impôt net sur le revenu ».",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:impot-sur-le-revenu-brut",
+   "vers": "recette:impot-brut-sur-le-revenu",
+   "millesime": 2020,
+   "source": [
+    "plf-2019-vm-t1#p015-t200",
+    "plf-2020-vm-t1#p014-t198"
+   ],
+   "pourquoi": "« Impôt sur le revenu » (section A, brut) devient « Impôt brut sur le revenu » à partir du PLF 2020.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:impot-sur-les-societes-net-des-restitutions",
+   "vers": "recette:impot-net-sur-les-societes",
+   "millesime": 2009,
+   "source": [
+    "plf-2008-vm-t1#p010-t114",
+    "plf-2009-vm-t1#p015-t198"
+   ],
+   "pourquoi": "« Impôt sur les sociétés net des restitutions » (PLF 2006–2008) devient « Impôt sur les sociétés net » (2009–2022) puis « Impôt net sur les sociétés » (2023–2027).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:impot-sur-les-societes-net",
+   "vers": "recette:impot-net-sur-les-societes",
+   "millesime": 2023,
+   "source": [
+    "plf-2022-vm-t1#p014-t198",
+    "plf-2023-vm-t1#p008-t450"
+   ],
+   "pourquoi": "Refonte de la synthèse du VM tome I au PLF 2023 : « Impôt sur les sociétés net » devient « Impôt net sur les sociétés ».",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:impot-sur-les-societes-et-csb-brut",
+   "vers": "recette:impot-brut-sur-les-societes",
+   "millesime": 2009,
+   "source": [
+    "plf-2008-vm-t1#p010-t114",
+    "plf-2009-vm-t1#p015-t198"
+   ],
+   "pourquoi": "« Impôt sur les sociétés et CSB » (PLF 2006–2008) devient « Impôt sur les sociétés » (2009–2019) puis « Impôt brut sur les sociétés » (2020–2022).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:impot-sur-les-societes-brut",
+   "vers": "recette:impot-brut-sur-les-societes",
+   "millesime": 2020,
+   "source": [
+    "plf-2019-vm-t1#p015-t200",
+    "plf-2020-vm-t1#p014-t198"
+   ],
+   "pourquoi": "« Impôt sur les sociétés » (section A, brut) devient « Impôt brut sur les sociétés » au PLF 2020.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:taxe-sur-la-valeur-ajoutee-nette-des-remboursements",
+   "vers": "recette:taxe-sur-la-valeur-ajoutee-nette",
+   "millesime": 2009,
+   "source": [
+    "plf-2008-vm-t1#p010-t114",
+    "plf-2009-vm-t1#p015-t198"
+   ],
+   "pourquoi": "« Taxe sur la valeur ajoutée nette des remboursements » (PLF 2006–2008) devient « Taxe sur la valeur ajoutée nette » à partir du PLF 2009.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:taxe-interieure-sur-les-produits-petroliers-brut",
+   "vers": "recette:ticpe-brute-etat",
+   "millesime": 2013,
+   "source": [
+    "plf-2012-vm-t1#p014-t198",
+    "plf-2013-vm-t1#p016-t154"
+   ],
+   "pourquoi": "La TIPP (PLF 2006–2012) devient TICPE (2013–2022), puis « TICPE brute État » / « Accise brute sur les carburants - part État » (2023–2027).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:taxe-interieure-de-consommation-sur-les-produits-energetiques-brut",
+   "vers": "recette:ticpe-brute-etat",
+   "millesime": 2023,
+   "source": [
+    "plf-2022-vm-t1#p014-t198",
+    "plf-2023-vm-t1#p037-t170"
+   ],
+   "pourquoi": "À partir du PLF 2023, la part État brute de la TICPE / accise sur les carburants figure dans le sous-tableau dédié.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:tipp",
+   "vers": "recette:accises-sur-les-energies-nettes",
+   "millesime": 2011,
+   "source": [
+    "plf-2010-vm-t1#p017-t198",
+    "plf-2011-vm-t1#p014-t198"
+   ],
+   "pourquoi": "Ligne de la section C (recettes fiscales nettes) : TIPP (2010) -> TIPP brute A5 (2011–2012) -> TICPE brute A5 (2013–2020) -> TICPE nette (2021–2025) -> Accises sur les énergies nettes (2026–2027).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:tipp-brute-a5",
+   "vers": "recette:accises-sur-les-energies-nettes",
+   "millesime": 2013,
+   "source": [
+    "plf-2012-vm-t1#p014-t198",
+    "plf-2013-vm-t1#p016-t154"
+   ],
+   "pourquoi": "La TIPP devient TICPE au PLF 2013.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:ticpe-brute-a5",
+   "vers": "recette:accises-sur-les-energies-nettes",
+   "millesime": 2021,
+   "source": [
+    "plf-2020-vm-t1#p014-t198",
+    "plf-2021-vm-t1#p014-t198"
+   ],
+   "pourquoi": "À partir du PLF 2021, les remboursements et dégrèvements de TICPE sont déduits sur la ligne de synthèse (TICPE nette = A5 - B4).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:ticpe-nette",
+   "vers": "recette:accises-sur-les-energies-nettes",
+   "millesime": 2023,
+   "source": [
+    "plf-2022-vm-t1#p014-t198",
+    "plf-2023-vm-t1#p008-t450"
+   ],
+   "pourquoi": "« TICPE nette » (2021–2022) devient « Taxe intérieure de consommation sur les produits énergétiques nette » (2023–2025) puis « Accises sur les énergies nettes » (2026–2027).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:taxe-interieure-de-consommation-sur-les-produits-energetiques-nette",
+   "vers": "recette:accises-sur-les-energies-nettes",
+   "millesime": 2026,
+   "source": [
+    "plf-2025-vm-t1#p008-t454",
+    "plf-2026-vm-t1#p006-t454"
+   ],
+   "pourquoi": "Au PLF 2026, la ligne « TICPE nette » est élargie aux accises sur le gaz et l'électricité sous l'intitulé « Accises sur les énergies nettes » (changement de périmètre documenté).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:restitutions-d-impot-sur-les-societes",
+   "vers": "recette:rd-impot-sur-les-societes",
+   "millesime": 2009,
+   "source": [
+    "plf-2008-vm-t1#p010-t114",
+    "plf-2009-vm-t1#p015-t198"
+   ],
+   "pourquoi": "« Restitutions d'impôt sur les sociétés » (2006–2008) devient « B.2 Impôt sur les sociétés » (remboursements et dégrèvements) à partir du PLF 2009.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:remboursements-de-tva",
+   "vers": "recette:rd-taxe-sur-la-valeur-ajoutee",
+   "millesime": 2009,
+   "source": [
+    "plf-2008-vm-t1#p010-t114",
+    "plf-2009-vm-t1#p015-t198"
+   ],
+   "pourquoi": "« Remboursements de TVA » (2006–2008) devient « B.3 Taxe sur la valeur ajoutée » (remboursements et dégrèvements) à partir du PLF 2009.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:rd-taxe-interieure-sur-les-produits-petroliers",
+   "vers": "recette:rd-ticpe",
+   "millesime": 2021,
+   "source": [
+    "plf-2010-vm-t1#p017-t198",
+    "plf-2023-vm-t1#p037-t170"
+   ],
+   "pourquoi": "Remboursements et dégrèvements de TIPP / TICPE / accise sur les carburants.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:rd-taxe-interiere-de-consommation-sur-les-produits-energetiques",
+   "vers": "recette:rd-ticpe",
+   "millesime": 2022,
+   "source": [
+    "plf-2021-vm-t1#p014-t198",
+    "plf-2022-vm-t1#p014-t198"
+   ],
+   "pourquoi": "Coquille « intériere » imprimée au PLF 2021 pour la ligne R&D TICPE.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:rd-taxe-interieure-de-consommation-sur-les-produits-energetiques",
+   "vers": "recette:rd-ticpe",
+   "millesime": 2023,
+   "source": [
+    "plf-2022-vm-t1#p014-t198",
+    "plf-2023-vm-t1#p037-t170"
+   ],
+   "pourquoi": "Même ligne R&D TICPE / accise sur les carburants.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:contribution-sociale-sur-les-benefices",
+   "vers": "recette:contribution-sociale-nette-sur-les-benefices-des-societes",
+   "millesime": 2020,
+   "source": [
+    "plf-2019-vm-t1#p015-t200",
+    "plf-2020-vm-t1#p014-t198"
+   ],
+   "pourquoi": "Ligne 3bis : « Contribution sociale sur les bénéfices » devient « Contribution sociale nette sur les bénéfices des sociétés » au PLF 2020.",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:recettes-de-l-etat",
+   "vers": "recette:recettes-totales-de-l-etat",
+   "millesime": 2026,
+   "source": [
+    "plf-2025-vm-t1#p008-t454",
+    "plf-2026-vm-t1#p006-t454"
+   ],
+   "pourquoi": "« Recettes de l'État » (2023–2025) devient « Recettes totales de l'État » (2026–2027).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  },
+  {
+   "de": "recette:fonds-de-concours-et-recettes-assimilees",
+   "vers": "recette:fonds-de-concours-et-attributions-de-produits",
+   "millesime": 2020,
+   "source": [
+    "plf-2019-vm-t1#p015-t200",
+    "plf-2020-vm-t1#p014-t198"
+   ],
+   "pourquoi": "« Fonds de concours et recettes assimilées » (2006–2019) devient « Fonds de concours et attributions de produits » (2020–2022).",
+   "auteur": "agent",
+   "date": "2026-12-03"
+  }
+ ],
+ "changements_perimetre": [
+  {
+   "cle": "recette:ligne-1406",
+   "millesime": 2018,
+   "source": [
+    "plf-2017-vm-t1#p052-t186",
+    "plf-2018-vm-t1#p047-t186"
+   ],
+   "pourquoi": "Remplacement de l'impôt de solidarité sur la fortune (ISF) par l'impôt sur la fortune immobilière (IFI) à compter du PLF 2018 sur la même ligne budgétaire 1406."
+  },
+  {
+   "cle": "recette:accises-sur-les-energies-nettes",
+   "millesime": 2021,
+   "source": [
+    "plf-2020-vm-t1#p014-t198",
+    "plf-2021-vm-t1#p014-t198"
+   ],
+   "pourquoi": "Passage de la TICPE brute (A5) à la TICPE nette des remboursements et dégrèvements (A5 - B4) dans la synthèse des recettes fiscales nettes."
+  },
+  {
+   "cle": "recette:accises-sur-les-energies-nettes",
+   "millesime": 2026,
+   "source": [
+    "plf-2025-vm-t1#p008-t454",
+    "plf-2026-vm-t1#p006-t454"
+   ],
+   "pourquoi": "Élargissement de la ligne « TICPE nette » (carburants) à « Accises sur les énergies nettes » (carburants, gaz naturel et électricité) à compter du PLF 2026."
+  },
+  {
+   "cle": "recette:ligne-1303",
+   "millesime": 2021,
+   "source": [
+    "plf-2014-vm-t1#p043-t212",
+    "plf-2021-vm-t1#p032-t215"
+   ],
+   "pourquoi": "Réutilisation de la ligne 1303 : Contribution sur l'EBE des entreprises (PLF 2014) puis Contribution de la CDC représentative de l'IS (à compter du PLF 2021)."
+  },
+  {
+   "cle": "recette:ligne-1411",
+   "millesime": 2009,
+   "source": [
+    "plf-2007-vm-t1#p036-t122",
+    "plf-2009-vm-t1#p033-t198"
+   ],
+   "pourquoi": "Réutilisation de la ligne 1411 : Taxe d'apprentissage (2006–2007) puis Cotisations perçues au titre de la participation des employeurs à l'effort de construction (à compter du PLF 2009)."
+  },
+  {
+   "cle": "recette:ligne-1416",
+   "millesime": 2009,
+   "source": [
+    "plf-2007-vm-t1#p036-t122",
+    "plf-2009-vm-t1#p033-t198"
+   ],
+   "pourquoi": "Réutilisation de la ligne 1416 : Prélèvement sur les entreprises de production pétrolière (2006–2007) puis Taxe d'aide au commerce et à l'artisanat (PLF 2009)."
+  },
+  {
+   "cle": "recette:ligne-1416",
+   "millesime": 2010,
+   "source": [
+    "plf-2009-vm-t1#p033-t198",
+    "plf-2010-vm-t1#p039-t198"
+   ],
+   "pourquoi": "La Taxe d'aide au commerce et à l'artisanat (TACA, PLF 2009) devient Taxe sur les surfaces commerciales (TASCOM, à compter du PLF 2010) sur la ligne 1416."
+  },
+  {
+   "cle": "recette:ligne-1429",
+   "millesime": 2027,
+   "source": [
+    "plf-2019-vm-t1#p045-t188",
+    "plf-2027-vm-t1#p029-y198"
+   ],
+   "pourquoi": "Réutilisation de la ligne 1429 : Prélèvement social sur les produits de placement (2019) puis Taxe sur les gestionnaires d'infrastructures de transport (écrêtement, PLF 2027)."
+  },
+  {
+   "cle": "recette:ligne-1714",
+   "millesime": 2015,
+   "source": [
+    "plf-2014-vm-t1#p058-t212",
+    "plf-2015-vm-t1#p063-t212"
+   ],
+   "pourquoi": "Réutilisation de la ligne 1714 : Taxe spéciale sur les conventions d'assurance (2006–2014) puis Prélèvement sur les sommes versées par les organismes d'assurances en cas de décès (à compter du PLF 2015)."
+  },
+  {
+   "cle": "recette:ligne-1752",
+   "millesime": 2024,
+   "source": [
+    "plf-2007-vm-t1#p046-t104",
+    "plf-2024-vm-t1#p035-y608"
+   ],
+   "pourquoi": "Réutilisation de la ligne 1752 : Prélèvements et taxes compensatoires sur divers produits (2006–2007) puis Contribution sur la rente infra-marginale de la production d'électricité (à compter du PLF 2024)."
+  }
+ ],
+ "ecarts_reconnus": [
+  {
+   "type": "somme-recettes-fiscales",
+   "cle": "recette:recettes-fiscales",
+   "edition": "plf-2020-vm-t1",
+   "annee": 2019,
+   "source": "plf-2020-vm-t1#p014-t198",
+   "pourquoi": "Erreur d'addition dans le PDF du PLF 2020 : en évaluation révisée pour 2019, le total B (Remboursements et dégrèvements) imprime 135 404 M€ alors que ses cinq sous-lignes (B1 à B5) font 143 034 M€ ; le total C (Recettes fiscales nettes = 278 126 M€) retombe bien sur 421 160 − 143 034."
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1404",
+   "annee": 2016,
+   "source": "plf-2018-vm-t1#p047-t186",
+   "pourquoi": "Précompte mobilier (ligne 1404) : 780 M€ inscrits en prévision 2016 au titre de recouvrements contentieux attendus, exécution constatée 47 k€ (0,047 M€) imprimée telle quelle."
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1404",
+   "annee": 2018,
+   "source": "plf-2020-vm-t1#p031-t201",
+   "pourquoi": "Précompte mobilier (ligne 1404) : 780 M€ inscrits en prévision 2018, exécution constatée 8 k€ (0,008 M€) imprimée telle quelle."
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1404",
+   "annee": 2019,
+   "source": "plf-2021-vm-t1#p033-t201",
+   "pourquoi": "Précompte mobilier (ligne 1404) : 780 M€ en révisé 2019, exécution constatée 323 k€ (0,323 M€) imprimée telle quelle."
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1752",
+   "annee": 2025,
+   "source": "plf-2026-vm-t1#p034-y785",
+   "pourquoi": "Contribution sur la rente infra-marginale de la production d'électricité (ligne 1752) : prévision initiale PLF 2025 de 40 M€ révisée à 677 M€ au PLF 2026 puis exécutée à 683 M€ au PLF 2027 (prolongation/rattrapage de perception)."
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1769",
+   "annee": 2007,
+   "source": "plf-2009-vm-t1#p040-t212",
+   "pourquoi": "Autres droits et recettes à différents titres (ligne 1769) : prévision 3 M€ pour 2007, exécution constatée 314 M€ au PLF 2009 (recette ponctuelle)."
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1769",
+   "annee": 2017,
+   "source": "plf-2019-vm-t1#p054-t201",
+   "pourquoi": "Autres droits et recettes à différents titres (ligne 1769) : révisé 2017 à 27,584 M€, exécution constatée 2,344 M€ au PLF 2019."
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1769",
+   "annee": 2020,
+   "source": "plf-2022-vm-t1#p054-t215",
+   "pourquoi": "Autres droits et recettes à différents titres (ligne 1769) : prévision LFI 2020 à 76 M€, révisé 11,048 M€, exécution constatée 0,934 M€ au PLF 2022."
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1774",
+   "annee": 2019,
+   "source": "plf-2021-vm-t1#p051-t215",
+   "pourquoi": "Taxe spéciale sur la publicité télévisée (ligne 1774) : PLF 2019 à 3 M€, révisé 2019 à 85 M€, exécution constatée 47,46 M€ au PLF 2021."
+  }
+ ]
+}

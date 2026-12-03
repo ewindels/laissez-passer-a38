@@ -474,6 +474,39 @@ Troisième type : un indicateur de performance d'un projet ou d'un rapport annue
 
 Le contrôle propre à ce type, `couverture-indicateurs` (section 10), vérifie que chaque tableau d'indicateur en section performance est couvert par un enregistrement.
 
+### La recette fiscale du *Voies et moyens* tome I (`recette-fiscale`)
+
+Quatrième type : un agrégat ou une ligne budgétaire de recette fiscale de l'État, tiré de *Voies et moyens* tome I (collection `plf/voies-et-moyens-t1`, PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`). Comme les évaluations préalables et les PAP/RAP, le document est lu par le parseur générique ; ses enregistrements sont tirés ensuite de ses blocs et tableaux, après les corrections (`lpa38/collection/vm_t1.py`).
+
+```json
+{
+  "type": "recette-fiscale",
+  "numero": "synthese:recettes-fiscales-nettes",
+  "niveau": "synthese",
+  "categorie": "net",
+  "code_ligne": null,
+  "intitule": "Recettes fiscales nettes",
+  "libelle_brut": "Recettes fiscales nettes",
+  "unite": "M€",
+  "unite_brut": "En Md€",
+  "extraction": "tableau",
+  "valeurs": [
+    { "annee": 2024, "nature": "realisation", "reference": "execution", "brut": "325,7", "valeur": 325700, "etat": "chiffre" },
+    { "annee": 2025, "nature": "prevision", "reference": "lfi", "brut": "349,6", "valeur": 349600, "etat": "chiffre" },
+    { "annee": 2025, "nature": "prevision", "reference": "revise", "brut": "353,8", "valeur": 353800, "etat": "chiffre" },
+    { "annee": 2026, "nature": "prevision", "reference": "plf", "brut": "372,9", "valeur": 372900, "etat": "chiffre" }
+  ],
+  "sources": { "tableau": "plf-2026-vm-t1#p006-t454" },
+  "page": 6
+}
+```
+
+- **`numero`** : unique dans le document (`synthese:<slug>` pour un agrégat de synthèse, `ligne:<NNNN>` pour une ligne budgétaire à 4 chiffres `1xxx`).
+- **`niveau`** : `synthese` (tableau récapitulatif en M€ de 2006 à 2022, tableau de synthèse en Md€ et sous-tableaux IR/TICPE/TVA depuis 2023) ou `ligne` (tableaux détaillés en milliers d'euros de 2006 à 2022 ; depuis 2023, en l'absence de tableaux détaillés, sous-sections structurées « (ligne XXXX) » avec `extraction: "texte"`).
+- **`categorie`** : `brut`, `net`, `remboursements-degrevements`, `non-fiscal`, `prelevement` ou `autre`.
+- **`valeurs`** : toutes les valeurs numériques sont ramenées en millions d'euros (`unite: "M€"`), tandis que `brut` et `unite_brut` conservent exactement la forme imprimée (milliers, millions ou milliards d'euros). Chaque point porte **`annee`**, **`nature`** (`realisation` pour l'exécution N-2, `prevision` pour LFI, LFR, révisé N-1 et PLF N), **`reference`** (`execution`, `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`), **`brut`**, **`valeur`** et **`etat`**.
+- **`sources`** : `tableau` (`doc-id#pXXX-tYYY`) pour une extraction tabulaire, ou `titre` (`doc-id#pXXX-yYYY`) et `valeurs[].source` (bloc exact de chaque montant) pour une extraction en sous-section structurée (2023–2027).
+
 ## 9. Séries : agréger d'un document à l'autre
 
 Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir des enregistrements (`corpus/`) et d'un référentiel écrit à la main. Comme `corpus/`, elle est publiée sur R2 et suivie par empreinte dans `etat-corpus.jsonl`.
@@ -661,6 +694,19 @@ Les indicateurs de performance des PAP et des RAP (parseur `pap-rap@2006`) nourr
   - `rapprochement-pap-rap` : pour un millésime N présent en PAP et en RAP, compare la prévision/cible N imprimée dans le PAP N à celle rappelée dans le RAP N ;
   - `migration-candidate` : signale un même sous-indicateur repéré à la fois au niveau programme et au niveau mission (candidat pour `migrations`) ;
   - `valeurs-non-lues` : regroupe par motif structurel (`<N>`, `<AAAA>`) les cellules restées en `etat: "autre"` tout en contenant un chiffre, dès qu'un motif revient au moins 5 fois dans la série. Un motif assumé non typé peut être reconnu dans `ecarts_reconnus` (`type: "valeurs-non-lues"`, `cle: "<motif>"`). `serie.json` publie aussi `etats_points` (décompte par `etat`).
+
+### La série `recettes-fiscales`
+
+Les recettes fiscales de l'État extraites des 22 éditions de *Voies et moyens* tome I (PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`) nourrissent `series/recettes-fiscales/` (`serie.json`, `entites.jsonl`, `points.jsonl`, `etats.jsonl`) :
+
+- **Clés** : `recette:<slug>` pour un agrégat de synthèse (renommages suivis : `recette:recettes-fiscales-nettes`, `recette:impot-net-sur-le-revenu`, `recette:impot-net-sur-les-societes`, `recette:taxe-sur-la-valeur-ajoutee-nette`, `recette:accises-sur-les-energies-nettes`, etc.), et `recette:ligne-<NNNN>` pour une ligne budgétaire à 4 chiffres (`recette:ligne-1406` ISF/IFI, `recette:ligne-1706` droits de succession, `recette:ligne-1705` donations, etc.).
+- **Unité et natures** : toutes les valeurs sont converties en `M€` (`brut` et `unite_brut` conservent l'unité imprimée) ; `nature` distingue `realisation` (`reference: "execution"`) et `prevision` (`reference`: `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`).
+- **Référentiel et contrôles** (`referentiels/entites/correspondances-recettes-fiscales.json`, `lpa38 series --anomalies`) :
+  - `renommages` (TIPP → TICPE → Accises sur les énergies, « Impôt sur le revenu net » → « Impôt net sur le revenu », etc.) et `changements_perimetre` (ISF → IFI sur la ligne 1406 au PLF 2018, TICPE nette → Accises sur les énergies nettes au PLF 2026, réutilisations de codes à 4 chiffres) ;
+  - `somme-recettes-fiscales` : vérifie par édition, année et référence que la somme des grands impôts nets retombe sur « Recettes fiscales nettes » (2009–2027) et que « Brut − Remboursements et dégrèvements » retombe sur « Net » (2006–2022) ;
+  - `coherence-ligne-synthese` : compare les lignes détaillées uniques (`1101`, `1501`, `1601`) à la synthèse brute (2006–2022) ;
+  - `rupture-intitule` : signale tout changement brusque d'intitulé (similarité < 0,5) sur un même code à 4 chiffres hors `changements_perimetre` ;
+  - `aberrant` / `revision-forte` et `etat-autre` : mêmes principes que pour `depenses-fiscales`.
 
 ## 10. Contrôles automatiques
 
