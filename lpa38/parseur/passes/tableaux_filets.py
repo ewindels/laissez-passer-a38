@@ -8,7 +8,7 @@ import collections
 import pymupdf
 
 from ..gabarits import actif
-from ..geometrie import VERTICAL_TOL, column_separators, extended_right, mid_y, on_x, vertical_at
+from ..geometrie import VERTICAL_TOL, column_separators, extended_right, mid_x, mid_y, on_x, rows_by_y, vertical_at
 from ..pipeline import compte
 from ..source import horizontal_rules, thin_segments
 from ..tableaux import TABLE_NOTE, is_value, make_table
@@ -147,6 +147,140 @@ def _grid_loses_values(t, native, rows, ncols):
     return any((n_c := sum(1 for r in clean_nat if c < len(r) and is_value(r[c]))) >= 3
                and 2 * sum(1 for r in rows if c < len(r) and is_value(r[c])) < n_c
                for c in range(1, ncols))
+
+
+def _aligned_verticals(vs, bx0, by0, bx1, by1):
+    """Filets verticaux intérieurs alignés sur une même hauteur `[y_top, y_bot]` dans le cadre du
+    tableau, et filets de bordure éventuels. Renvoie `(seps, y_top, y_bot, outer)` ou `None`."""
+    inside = [v for v in vs if bx0 - 2 <= (v.x0 + v.x1) / 2 <= bx1 + 2 and v.y1 > by0 - 2 and v.y0 < by1 + 2]
+    clusters = []
+    for v in sorted(inside, key=lambda r: (r.x0 + r.x1) / 2):
+        xm = (v.x0 + v.x1) / 2
+        if clusters and abs(xm - clusters[-1][0]) <= VERTICAL_TOL:
+            clusters[-1][1].append(v)
+        else:
+            clusters.append([xm, [v]])
+    interior, outer = [], []
+    for xm, segs in clusters:
+        runs = []
+        for s in sorted(segs, key=lambda r: r.y0):
+            if runs and s.y0 <= runs[-1][1] + 6.0:
+                runs[-1][1] = max(runs[-1][1], s.y1)
+            else:
+                runs.append([s.y0, s.y1])
+        r0, r1 = max(runs, key=lambda r: r[1] - r[0])
+        if r1 - r0 < 15.0:
+            continue
+        xm = sum((s.x0 + s.x1) / 2 for s in segs) / len(segs)
+        (interior if bx0 + 5 < xm < bx1 - 5 else outer).append((xm, r0, r1))
+    best = []
+    for _, a0, b0 in interior:
+        grp = [m for m in interior if abs(m[1] - a0) <= 3.0 and abs(m[2] - b0) <= 3.0]
+        if len(grp) > len(best):
+            best = grp
+    if len(best) < 3:
+        return None
+    y_top, y_bot = min(m[1] for m in best), max(m[2] for m in best)
+    if y_bot - y_top < 20.0:
+        return None
+    return sorted(round(m[0], 1) for m in best), y_top, y_bot, outer
+
+
+def _full_horizontals(hs, bx0, bx1, y0, y1, min_ratio=0.75):
+    """Abscisses y des filets horizontaux couvrant au moins `min_ratio` de `[bx0, bx1]` entre `y0` et `y1`."""
+    spans = collections.defaultdict(list)
+    for r in hs:
+        ym = (r.y0 + r.y1) / 2
+        if y0 < ym < y1 and r.x1 > bx0 - 2 and r.x0 < bx1 + 2:
+            spans[round(ym, 1)].append((max(r.x0, bx0), min(r.x1, bx1)))
+    width = bx1 - bx0
+    out = []
+    for y, iv in sorted(spans.items()):
+        total, end = 0.0, bx0
+        for a, b in sorted(iv):
+            if b > end:
+                total += b - max(a, end)
+                end = b
+        if total >= min_ratio * width:
+            if not out or y - out[-1] > 2.5:
+                out.append(y)
+    return out
+
+
+def vertical_grid_rows(page, t, body_lines, segments=None):
+    """Reconstruit un tableau sur ses filets verticaux et horizontaux fins quand PyMuPDF a avalé un
+    bandeau hors grille, créé des colonnes fantômes (fonds colorés) ou coupé des libellés sur deux
+    rangées."""
+    bx0, by0, bx1, by1 = t.bbox
+    hs, vs = segments or thin_segments(page)
+    found = _aligned_verticals(vs, bx0, by0, bx1, by1)
+    if found is None:
+        return None
+    seps, y_top, y_bot, outer = found
+    ext = [h.x1 for h in hs if y_top - 2 <= (h.y0 + h.y1) / 2 <= y_bot + 2
+           and h.x0 >= bx0 - 3 and h.x0 <= bx1 and 2 < h.x1 - bx1 <= 40
+           and min(h.x1, bx1) - max(h.x0, bx0) >= 0.75 * (bx1 - bx0)]
+    if ext:
+        bx1 = max(bx1, max(ext))
+    cols = [bx0] + seps + [bx1]
+
+    def col_idx(l):
+        xm = mid_x(l)
+        return next((i for i, (a, b) in enumerate(zip(cols, cols[1:])) if a - 1 <= xm < b + 1), None)
+
+    boxed_top = any(r0 <= by0 + 3 and r1 >= y_bot - 3 for _, r0, r1 in outer)
+    trim_top = False
+    if y_top > by0 + 8 and not boxed_top:
+        above = [l for l in body_lines if by0 - 2 <= mid_y(l) < y_top - 1
+                 and bx0 - 3 <= l["bbox"][0] and l["bbox"][2] <= bx1 + 3]
+        trim_top = not any(
+            len({col_idx(l) for l in vr if col_idx(l) is not None}) >= 2
+            and any(vr[i + 1]["bbox"][0] - vr[i]["bbox"][2] >= 6.0 for i in range(len(vr) - 1))
+            for vr in rows_by_y(above, tol=2.5)
+        )
+
+    boxed_bot = any(r1 >= by1 - 3 and r0 <= y_top + 3 for _, r0, r1 in outer)
+    trim_bot = False
+    if by1 > y_bot + 8 and not boxed_bot:
+        below = [l for l in body_lines if y_bot + 1 <= mid_y(l) <= by1 + 2
+                 and bx0 - 3 <= l["bbox"][0] and l["bbox"][2] <= bx1 + 3]
+        trim_bot = not any(mid_x(l) >= seps[0] - 1 and is_value(clean_cell(l["text"])) for l in below)
+
+    top = y_top if trim_top else min(y_top, by0)
+    bot = y_bot if trim_bot else max(y_bot, by1)
+    inside_hs = _full_horizontals(hs, bx0, bx1, top + 2, bot - 2)
+    if not inside_hs:
+        return None
+    edges = [top] + inside_hs + [bot]
+
+    extra_cols = len(column_separators(t)) > len(seps)
+    native = [r for r in t.extract() if any(r)]
+    extra_rows = not trim_top and not trim_bot and len(native) > len(edges) - 1
+    if not (trim_top or trim_bot or extra_cols or extra_rows):
+        return None
+    if any(r.width >= 30 and r.x0 >= bx0 - 2 and r.x1 <= bx1 + 2 and a + 2 < (r.y0 + r.y1) / 2 < b - 2
+           for r in hs for a, b in zip(edges, edges[1:])):
+        return None
+
+    for a, b in zip(edges, edges[1:]):
+        bl = band_lines(body_lines, a, b, bx0, bx1)
+        if not any(is_value(clean_cell(l["text"])) for l in bl):
+            continue
+        for c0, c1 in zip(cols, cols[1:]):
+            cl = [l for l in bl if c0 - 1 <= mid_x(l) < c1 + 1]
+            for vr in rows_by_y(cl, tol=2.5):
+                if len(vr) >= 2 and any(vr[i + 1]["bbox"][0] - vr[i]["bbox"][2] >= 4.0 for i in range(len(vr) - 1)):
+                    return None
+
+    def present(a, b):
+        ym = (a + b) / 2
+        return [x for x in seps if vertical_at(vs, x, ym)
+                or (vertical_at(vs, x, (a + ym) / 2) and vertical_at(vs, x, (ym + b) / 2))]
+
+    rows = band_rows(page, body_lines, edges, cols, present, min_height=3)
+    if not rows:
+        return None
+    return {"rows": rows, "rect": pymupdf.Rect(bx0, top, bx1, bot)}
 
 
 def grid_rows(page, t, body_lines, segments=None, others=()):

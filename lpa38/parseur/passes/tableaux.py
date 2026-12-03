@@ -2,8 +2,9 @@
 
 Pour chaque tableau PyMuPDF, dans l'ordre :
 1. `tableau-inclus-ignore` : tableau contenu dans un plus grand ;
-2. `grille-refaite-sur-filets` : rangées refaites sur les filets pleine largeur (`grid_rows`) ;
-3. sinon, pipeline ordonné `PASSES_CELLULES` sur une `Grille`.
+2. `grille-filets-verticaux` : grille reconstruite sur les filets verticaux et horizontaux fins (`vertical_grid_rows`) ;
+3. `grille-refaite-sur-filets` : rangées refaites sur les filets pleine largeur (`grid_rows`) ;
+4. sinon, pipeline ordonné `PASSES_CELLULES` sur une `Grille`.
 Puis `tableau-a-filets-horizontaux` hors des rectangles déjà pris (`ruled_tables`).
 """
 
@@ -22,7 +23,7 @@ from .tableaux_cellules import (
     passe_entete_hors_cellule,
     passe_groupes_pleine_largeur,
 )
-from .tableaux_filets import grid_rows, ruled_tables
+from .tableaux_filets import grid_rows, ruled_tables, vertical_grid_rows
 from .tableaux_rangees import passe_rangees
 
 PASSES_CELLULES = (
@@ -71,7 +72,11 @@ def read_tables(page, body_lines):
             compte("tableau-inclus-ignore")
             continue
         grid = None
-        if active("grille-refaite-sur-filets"):
+        if active("grille-filets-verticaux"):
+            grid = vertical_grid_rows(page, t, body_lines, segments)
+            if grid:
+                compte("grille-filets-verticaux")
+        if grid is None and active("grille-refaite-sur-filets"):
             grid = grid_rows(page, t, body_lines, segments, [pymupdf.Rect(o.bbox) for o in tabs if o is not t])
             if grid:
                 compte("grille-refaite-sur-filets")
