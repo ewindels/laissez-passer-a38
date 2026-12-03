@@ -5,7 +5,7 @@
 ## Corpus
 
 - **D'autres collections**, par ordre de priorité. On classe par questions débloquées pour l'effort : une série longue au format stable d'abord. Même forme d'identifiant (`plf-2026-ep`, `ccomptes-2025-neb-travail`, `plfss-2026-a5`).
-  1. **PAP et RAP**, mission par mission (sur dix ans avant toutes les missions sur deux ans) : **indicateurs de performance** (objectif prévu, puis réalisé) et **crédits par mission, programme et action (AE/CP)**. Seuls les PDF officiels annexés au PLF/PLR font foi : on extrait les crédits directement de ces PDF (avec ancre géométrique vérifiable), pas de tableurs tiers.
+  1. **PAP et RAP**, mission par mission (sur dix ans avant toutes les missions sur deux ans) : **indicateurs de performance** (`series/indicateurs-performance/`, déjà en place) et **crédits par mission, programme et action (AE/CP)** (`series/credits-budgetaires/`, déjà en place sur Recherche 2006–2027 et générique pour toutes les futures missions `pap-rap@2006`). Seuls les PDF officiels annexés au PLF/PLR font foi : on extrait les crédits directement de ces PDF (avec ancre géométrique vérifiable), pas de tableurs tiers. Reste à étendre à d'autres missions et à publier les pages HTML des programmes et crédits sur le site.
   2. **Notes d'exécution budgétaire de la Cour des comptes**, une par mission et par an : l'avis indépendant, rattaché aux mêmes missions.
   3. **Jaunes à tableaux récurrents** : opérateurs, aides publiques aux entreprises, associations, relations avec l'Union européenne, État actionnaire, collectivités, pensions. Qui reçoit l'argent.
   4. **Annexe du PLFSS sur les exonérations sociales** : les niches sociales, absentes des dépenses fiscales. Format proche du VM tome II.

@@ -1,0 +1,62 @@
+{
+  "description": "Correspondances et changements de périmètre de la série credits-budgetaires (PAP et RAP, toutes missions), écrits à la main avec leur source. Lues par lpa38 series. Voir docs/format.md, section 9.",
+  "changements_perimetre": [
+    {
+      "cle": "programme:P172",
+      "millesime": 2008,
+      "source": ["plf-2007-pap-recherche#p011-t170", "plf-2008-pap-recherche#p010-t227"],
+      "pourquoi": "Fusion de P194 (« Recherches scientifiques et technologiques pluridisciplinaires ») et de P172 (« Orientation et pilotage de la recherche ») au PLF 2008 sous le code P172 avec l'intitulé « Recherches scientifiques et technologiques pluridisciplinaires ».",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "cle": "programme:P192",
+      "millesime": 2009,
+      "source": ["plf-2008-pap-recherche#p010-t227", "plf-2009-pap-recherche#p013-t242"],
+      "pourquoi": "P192 « Recherche industrielle » est renommé « Recherche et enseignement supérieur en matière économique et industrielle » au PLF 2009 (mention « libellé modifié » imprimée).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "cle": "action:P172-02",
+      "millesime": 2009,
+      "source": ["plf-2008-pap-recherche#p010-t227", "plf-2009-pap-recherche#p013-t242"],
+      "pourquoi": "L'action 02 de P172 « Actions incitatives et soutien à l'innovation » devient « Agence nationale de la recherche » au PLF 2009 (mention « libellé modifié » imprimée).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "cle": "action:P172-03",
+      "millesime": 2007,
+      "source": ["plf-2006-pap-recherche#p260-t222", "plf-2007-pap-recherche#p013-t113"],
+      "pourquoi": "L'action 03 de P172 « Formations à et par la recherche (allocataires, CIFRE, CORTECHS, postdoctorants) » devient « Dispositifs d'aide à la formation à et par la recherche » au PLF 2007 (mention « libellé modifié » imprimée).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "cle": "action:P187-07",
+      "millesime": 2007,
+      "source": ["plf-2006-pap-recherche#p185-t222", "plf-2007-pap-recherche#p012-t113"],
+      "pourquoi": "L'action 07 de P187 « Conception et gestion d'infrastructures pour la recherche et l'appui aux politiques publiques » devient « Grandes infrastructures de recherche » au PLF 2007 (mention « libellé modifié » imprimée).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "cle": "action:P192-01",
+      "millesime": 2009,
+      "source": ["plf-2008-pap-recherche#p010-t227", "plf-2009-pap-recherche#p013-t242"],
+      "pourquoi": "L'action 01 de P192 « Recherche publique sur les technologies de base » devient « Organismes de formation supérieure et de recherche » au PLF 2009 (mention « libellé modifié » imprimée).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    },
+    {
+      "cle": "action:P194-08",
+      "millesime": 2007,
+      "source": ["plf-2006-pap-recherche#p136-t222", "plf-2007-pap-recherche#p012-t113"],
+      "pourquoi": "L'action 08 de P194 « Information scientifique et technique » devient « Diffusion, valorisation et transfert des connaissances et des technologies » au PLF 2007 (mention « libellé modifié » imprimée).",
+      "auteur": "agent",
+      "date": "2026-12-03"
+    }
+  ],
+  "ecarts_reconnus": []
+}

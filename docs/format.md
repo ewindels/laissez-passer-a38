@@ -507,6 +507,38 @@ Quatrième type : un agrégat ou une ligne budgétaire de recette fiscale de l'�
 - **`valeurs`** : toutes les valeurs numériques sont ramenées en millions d'euros (`unite: "M€"`), tandis que `brut` et `unite_brut` conservent exactement la forme imprimée (milliers, millions ou milliards d'euros). Chaque point porte **`annee`**, **`nature`** (`realisation` pour l'exécution N-2, `prevision` pour LFI, LFR, révisé N-1 et PLF N), **`reference`** (`execution`, `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`), **`brut`**, **`valeur`** et **`etat`**.
 - **`sources`** : `tableau` (`doc-id#pXXX-tYYY`) pour une extraction tabulaire, ou `titre` (`doc-id#pXXX-yYYY`) et `valeurs[].source` (bloc exact de chaque montant) pour une extraction en sous-section structurée (2023–2027).
 
+### Le crédit budgétaire d'un PAP ou d'un RAP (`credit-budgetaire`)
+
+Cinquième type : les autorisations d'engagement (AE) et crédits de paiement (CP) d'une mission, d'un programme ou d'une action, tirés des tableaux récapitulatifs des PAP et des RAP (collections `plf/pap-*` et `plr/rap-*`, parseur commun `pap-rap@2006`, fonction `extraire_credits` dans `lpa38/collection/pap_rap.py`).
+
+```json
+{
+  "type": "credit-budgetaire",
+  "numero": "credit:P150:A01",
+  "niveau": "action",
+  "mission": "Recherche et enseignement supérieur",
+  "programme": "P150",
+  "intitule_programme": "Formations supérieures et recherche universitaire",
+  "action": "01",
+  "intitule": "Formation initiale et continue du baccalauréat à la licence",
+  "unite": "€",
+  "unite_brut": null,
+  "valeurs": [
+    { "grandeur": "ae", "annee": 2024, "nature": "prevision", "reference": "lfi", "brut": "3 920 780 830", "valeur": 3920780830, "etat": "chiffre" },
+    { "grandeur": "ae", "annee": 2025, "nature": "prevision", "reference": "plf", "brut": "3 956 349 840", "valeur": 3956349840, "etat": "chiffre" },
+    { "grandeur": "cp", "annee": 2024, "nature": "prevision", "reference": "lfi", "brut": "3 920 780 830", "valeur": 3920780830, "etat": "chiffre" },
+    { "grandeur": "cp", "annee": 2025, "nature": "prevision", "reference": "plf", "brut": "3 956 349 840", "valeur": 3956349840, "etat": "chiffre" }
+  ],
+  "sources": { "tableau": "plf-2025-pap-recherche#p028-t239" },
+  "page": 28
+}
+```
+
+- **`numero`** : unique dans le document (`credit:mission`, `credit:PNNN` ou `credit:PNNN:ANN`).
+- **`niveau`** : `mission`, `programme` ou `action` (les sous-actions `NN-MM` imprimées dans les PAP depuis 2023 ne sont pas retenues pour éviter tout double compte et rester homogène avec les RAP).
+- **`valeurs`** : montants exacts en euros (`unite: "€"`). Chaque entrée porte **`grandeur`** (`ae` ou `cp`), **`annee`**, **`nature`** (`prevision` ou `realisation`), **`reference`** (`plf` pour les crédits demandés au PAP N hors FdC/AdP ; `lfi` pour la LFI N-1 rappelée au PAP N ; `lfi-yc-fdc` pour la prévision LFI y.c. FdC et AdP rappelée au RAP ; `prevision-rap` pour la prévision totale en gestion au tableau par programme du RAP ; `execution` pour la consommation constatée au RAP), **`brut`**, **`valeur`** et **`etat`** (`chiffre`, `sans-objet`, `autre`).
+- **`sources`** : `tableau` (`doc-id#pXXX-tYYY`), ancre exacte du tableau récapitulatif (ou, en secours lorsque les actions d'un programme sont fusionnées dans le récapitulatif mission comme au PAP 2006, du tableau « Présentation par action des crédits demandés » du programme).
+
 ## 9. Séries : agréger d'un document à l'autre
 
 Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir des enregistrements (`corpus/`) et d'un référentiel écrit à la main. Comme `corpus/`, elle est publiée sur R2 et suivie par empreinte dans `etat-corpus.jsonl`.
@@ -707,6 +739,18 @@ Les recettes fiscales de l'État extraites des 22 éditions de *Voies et moyens*
   - `coherence-ligne-synthese` : compare les lignes détaillées uniques (`1101`, `1501`, `1601`) à la synthèse brute (2006–2022) ;
   - `rupture-intitule` : signale tout changement brusque d'intitulé (similarité < 0,5) sur un même code à 4 chiffres hors `changements_perimetre` ;
   - `aberrant` / `revision-forte` et `etat-autre` : mêmes principes que pour `depenses-fiscales`.
+
+### La série `credits-budgetaires`
+
+Les crédits budgétaires (`credit-budgetaire`) extraits de toutes les collections PAP et RAP (`pap-rap@2006`) nourrissent une série globale unique `series/credits-budgetaires/` (`serie.json`, `entites.jsonl`, `points.jsonl`, `etats.jsonl`), filtrable par mission, programme et action :
+
+- **Clés** (alignées sur `nomenclature-budgetaire.json`, `depenses-fiscales` et `indicateurs-performance`) : `mission:<slug>`, `programme:PNNN`, `action:PNNN-NN`.
+- **Grandeurs, natures et unité** : `grandeur` vaut `ae` (autorisations d'engagement) ou `cp` (crédits de paiement) ; `unite` vaut `€` (euros exacts) ; `nature` distingue `prevision` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`) et `realisation` (`execution`). Chaque point porte son ancre PDF exacte `doc-id#pXXX-tYYY`.
+- **Référentiel et contrôles** (`referentiels/entites/correspondances-credits-budgetaires.json`, `lpa38 series --anomalies`) :
+  - `somme-actions-programme` : vérifie par édition, programme, année, grandeur et référence que la somme des actions retombe sur le montant du programme (à une demi-unité par terme près, pour l'arrondi à l'euro des comptes exécutés en centimes) ;
+  - `somme-programmes-mission` : vérifie que la somme des programmes retombe sur le total imprimé de la mission ;
+  - `rupture-intitule` : signale tout changement brusque d'intitulé (similarité < 0,5, hors mentions `(ancien)`, `(nouveau)`, `(libellé modifié)`) sur un même code programme ou action, hors `changements_perimetre` déclarés ;
+  - `etat-autre` : signale toute cellule non reconnue.
 
 ## 10. Contrôles automatiques
 

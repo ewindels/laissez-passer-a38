@@ -17,6 +17,7 @@ from . import depot, outils, rapprochements, signalements, sortie
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
 from .parseur import gabarits, source
+from .series import credits_budgetaires as cb
 from .series import depenses_fiscales as df
 from .series import indicateurs as ind
 from .series import indicateurs_performance as ip
@@ -417,6 +418,22 @@ def cmd_series(a, cat):
             print("  écarts reconnus sans objet (indicateurs-performance) : "
                   + "; ".join(" ".join(str(x) for x in k if x) for k in ip_sans))
         anomalies = anomalies + ip_an
+    cb_eds = cb.charger(cat, doc_dir)
+    if cb_eds:
+        cb_ref = cb.charger_referentiel(ROOT)
+        nom = cb.charger_nomenclature(ROOT)
+        cb_ents, cb_pts, cb_etats, cb_an, cb_meta = cb.construire(cb_eds, cb_ref, nom, ind.cle_mission(iref))
+        cb_sans = cb.reconnaitre(cb_an, cb_ref)
+        cb_out = cb.ecrire(ROOT, cb_ents, cb_pts, cb_etats, cb_meta)
+        ouv = collections.Counter(x["type"] for x in cb_an if not x.get("reconnu"))
+        print(f"{os.path.relpath(cb_out, ROOT)} : {len(cb_ents)} entité(s), {len(cb_pts)} point(s), "
+              f"{len(cb_etats)} état(s), {len(cb_eds)} édition(s) ; anomalies : "
+              + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
+              + f" ; reconnues {sum(1 for x in cb_an if x.get('reconnu'))}")
+        if cb_sans:
+            print("  écarts reconnus sans objet (credits-budgetaires) : "
+                  + "; ".join(" ".join(str(x) for x in k if x) for k in cb_sans))
+        anomalies = anomalies + cb_an
     rf_eds = rf.charger(cat, doc_dir)
     if rf_eds:
         rf_ref = rf.charger_referentiel(ROOT)
