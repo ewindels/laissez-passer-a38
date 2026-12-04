@@ -362,6 +362,36 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
     return rows
 
 
+_HEAD_NUM = re.compile(r"-?\s?\d+(?: \d{3})*")
+_TAIL_NUM = re.compile(r"\d{3}(?: \d{3})*")
+
+
+def _wrapped_number(lines, cols):
+    """Vrai si un montant est coupé sur deux lignes dans sa cellule trop étroite (« 1 265 880 » puis
+    « 460 ») : deux lignes qui se suivent dans une même colonne, la seconde faite de groupes de trois
+    chiffres, et qui ensemble rempliraient au moins les trois quarts de la colonne. La cellule n'a que
+    ces deux lignes, aucune colonne de la rangée n'a plus de trois lignes de montants, et un montant d'une autre colonne
+    est imprimé à mi-hauteur des deux (centré sur la rangée)."""
+    by_col = [sorted((l for l in lines if c0 - 1 <= mid_x(l) < c1 + 1), key=lambda l: l["bbox"][1])
+              for c0, c1 in zip(cols, cols[1:])]
+    if any(sum(1 for l in cl if _is_number_line(l)) > 3 for cl in by_col):
+        return False
+    for (c0, c1), cl in zip(zip(cols, cols[1:]), by_col):
+        if len(cl) != 2:
+            continue
+        for a, b in zip(cl, cl[1:]):
+            ta, tb = clean_cell(a["text"]), clean_cell(b["text"])
+            size = a.get("size") or (a["bbox"][3] - a["bbox"][1])
+            if (_HEAD_NUM.fullmatch(ta) and _TAIL_NUM.fullmatch(tb)
+                    and 0 < b["bbox"][1] - a["bbox"][1] <= LABEL_LEADING * size
+                    and (a["bbox"][2] - a["bbox"][0]) + (b["bbox"][2] - b["bbox"][0]) + 0.3 * size
+                    >= 0.75 * (c1 - c0)
+                    and any(is_value(clean_cell(l["text"])) and abs(mid_y(l) - (mid_y(a) + mid_y(b)) / 2) <= 1.5
+                            and not c0 - 1 <= mid_x(l) < c1 + 1 for l in lines)):
+                return True
+    return False
+
+
 def split_stacked(t, rows, body_lines, page=None, right=None):
     """`stacked_rows`, `labelled_rows` et `_unmerge_numbers` sur les rangées lues par PyMuPDF."""
     cells = [c for c in t.cells if c]
@@ -404,11 +434,14 @@ def split_stacked(t, rows, body_lines, page=None, right=None):
         if lines:
             lines = split_crossing(lines)
         need = nchars(chunk) - 2
-        split = stacked_rows(lines, cols) if lines else None
+        wrapped = len(chunk) == 1 and lines and _wrapped_number(lines, cols)
+        if wrapped:
+            compte("montant-coupe-meme-rangee")
+        split = stacked_rows(lines, cols) if lines and not wrapped else None
         if split and len(split) > len(chunk) and nchars(split) >= need:
             compte("rangees-empilees-separees")
             out += split
-        elif lines and (split := labelled_rows(lines, cols)) and len(split) > len(chunk) and nchars(split) >= need:
+        elif lines and not wrapped and (split := labelled_rows(lines, cols)) and len(split) > len(chunk) and nchars(split) >= need:
             compte("rangees-par-montants")
             out += split
         elif len(chunk) == 1:
