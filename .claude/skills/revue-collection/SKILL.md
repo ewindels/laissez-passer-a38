@@ -52,11 +52,11 @@ Seule la revue voit plusieurs documents à la fois : c'est ici qu'on retire.
 
 ## 5. Vérifier les statuts
 
-Les règles ont changé la sortie. Le statut se recalcule à chaque construction : rien à écrire.
+Les règles ont changé la sortie. Le statut se recalcule à chaque construction : rien à écrire. Après chaque agent `metteur-au-point`, garde son travail (`lpa38 accepter`) : l'agent suivant ne verra dans `diff-corpus` que ses propres changements. À la fin, relis tout ce que la revue a changé depuis la publication :
 
 ```bash
 .venv/bin/python -m lpa38 build
-.venv/bin/python -m lpa38 diff-corpus
+.venv/bin/python -m lpa38 diff-corpus --publie
 ```
 
 Tous les documents doivent finir `conforme` ou `admis`. Un document `brut` : dis pourquoi dans ton rapport.

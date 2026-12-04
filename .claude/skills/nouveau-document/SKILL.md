@@ -41,7 +41,14 @@ Pour chaque document, la commande le construit (la construction corrige d'office
 
 N'écris pas de script pour lire les statuts : la sortie d'`ingerer` les donne. Pour chaque groupe, lance **un** agent neuf, outil Agent, `subagent_type: "metteur-au-point"`, au premier plan, **l'un après l'autre** (deux agents en même temps se gêneraient dans `lpa38/`), avec ce message tel quel.
 
-Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, et signale le reste. Quand il a rendu la main, reconstruis **tous** les documents encore `brut` (`lpa38 build <doc-id>…`) : la sortie redonne les groupes, car une règle en règle souvent plusieurs.
+Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, relit ce qu'elles changent (`diff-corpus`), et signale le reste. Quand il a rendu la main, garde son travail comme état accepté, puis reconstruis **tous** les documents encore `brut` : la sortie redonne les groupes, car une règle en règle souvent plusieurs.
+
+```bash
+.venv/bin/python -m lpa38 accepter
+.venv/bin/python -m lpa38 build <doc-id>…
+```
+
+`ingerer` a déjà accepté la première construction des éditions nouvelles. `diff-corpus` compare à l'état accepté : chaque agent ne voit que ce que ses propres règles changent, y compris dans les éditions qui ne sont pas encore publiées.
 
 **Ne reprends jamais un agent** avec SendMessage : son contexte est plein, un agent neuf coûte moins. Un agent s'arrête à deux mécanismes (son budget) : si un groupe a baissé (moins de documents, ou moins de défauts) mais reste au-dessus du seuil, lance un agent neuf avec le message que la reconstruction redonne. Un groupe qu'un agent n'a pas fait baisser ne se relance pas : ses documents restent `brut`, avec la raison qu'il donne. Un agent qui laisse des éditions au-dessus du seuil sans signalement n'a pas fini : vérifie (`lpa38 signalements <doc-id>…`) et, au besoin, signale toi-même avec sa raison. Ce qu'un agent laisse (une question pour l'humain, un chantier du format, un défaut non réglé) est dans les signalements (`question`, `defaut`) : la revue de collection s'en chargera.
 

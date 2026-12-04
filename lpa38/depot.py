@@ -1,5 +1,6 @@
 """Fichiers du dépôt : chemins des PDF (y compris depuis un worktree), empreintes, sync et publication R2."""
 
+import filecmp
 import hashlib
 import json
 import os
@@ -36,6 +37,45 @@ def source_path(root, rel):
 def ref_root(root):
     """Miroir local du dernier état publié (`.cache/ref/`), partagé avec les worktrees."""
     return os.path.join(main_root(root), ".cache", "ref")
+
+
+def accepte_root(root):
+    """État accepté (`.cache/accepte/`) : la sortie relue et gardée depuis la dernière publication.
+    Seuls les documents qui diffèrent de la référence publiée y ont un dossier."""
+    return os.path.join(root, ".cache", "accepte")
+
+
+# ce que `diff-corpus` compare
+ACCEPTE_FICHIERS = ("blocs.jsonl", "tableaux.jsonl", "enregistrements.jsonl")
+
+
+def base_doc(root, rel, publie=False):
+    """Dossier contre lequel comparer le document `rel` (`corpus/…`) : son état accepté, sinon la
+    référence publiée (seulement celle-ci avec `publie`)."""
+    acc = os.path.join(accepte_root(root), rel)
+    return acc if not publie and os.path.isdir(acc) else os.path.join(ref_root(root), rel)
+
+
+def _meme(a, b):
+    return os.path.exists(a) == os.path.exists(b) and (not os.path.exists(a) or filecmp.cmp(a, b, shallow=False))
+
+
+def accepter(root, rels):
+    """Garde la sortie actuelle de ces documents comme état accepté. Rend le nombre de ceux qui
+    diffèrent de la référence publiée (les seuls copiés)."""
+    n = 0
+    for rel in rels:
+        src, dst, pub = (os.path.join(b, rel) for b in (root, accepte_root(root), ref_root(root)))
+        if os.path.exists(dst):
+            shutil.rmtree(dst)
+        if all(_meme(os.path.join(src, f), os.path.join(pub, f)) for f in ACCEPTE_FICHIERS):
+            continue
+        os.makedirs(dst)
+        for f in ACCEPTE_FICHIERS:
+            if os.path.exists(os.path.join(src, f)):
+                shutil.copy2(os.path.join(src, f), os.path.join(dst, f))
+        n += 1
+    return n
 
 
 def sha256(path):
@@ -113,6 +153,7 @@ def sync(root, remote=R2_DEFAUT, dry_run=False):
     if not dry_run:
         _mirror_local(os.path.join(ref, "corpus"), os.path.join(root, "corpus"))
         _mirror_local(os.path.join(ref, "series"), os.path.join(root, "series"))
+        shutil.rmtree(accepte_root(root), ignore_errors=True)
 
 
 def _mirror_local(src, dst):
@@ -147,6 +188,7 @@ def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, d
         return 0
     _mirror_local(os.path.join(root, "corpus"), os.path.join(ref, "corpus"))
     _mirror_local(os.path.join(root, "series"), os.path.join(ref, "series"))
+    shutil.rmtree(accepte_root(root), ignore_errors=True)  # la référence est désormais l'état accepté
     path, n = ecrire_etat(root, cat)
     print(f"état : {os.path.relpath(path, root)} ({n} entrées) ; référence locale mise à jour dans .cache/ref/")
     return 0

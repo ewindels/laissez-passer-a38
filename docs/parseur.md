@@ -20,7 +20,7 @@
 
 - `lpa38/parseur/` : le parseur générique. Il ne connaît aucune collection. `source.py` (lecture PyMuPDF, filets, cache des tableaux), `modele.py` (`Grille`), `gabarits.py` (mesures de mise en page et passes désactivées par famille), `pipeline.py` (exécution ordonnée des passes et compteur), `geometrie.py` (rangées, filets verticaux, séparations de colonnes), `texte.py`, `zones.py` (en-tête, pied, décalage des pages), `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py` (le modèle de tableau), `passes/` (`tableaux.py` orchestre `PASSES_CELLULES` et les moteurs d'extraction ; `tableaux_cellules.py`, `tableaux_rangees.py`, `tableaux_filets.py`), `page.py` (`generic_page`), `recollement.py` (ce qu'un changement de page coupe), `liens.py`.
 - `lpa38/collection/` : les parseurs de collection, avec leurs contrôles et leurs pages du site. L'interface est décrite dans `lpa38/collection/__init__.py`. Ce qui ne vaut que pour une famille de documents va ici, pas dans `parseur/`.
-- `lpa38/depot.py` : chemins des PDF et empreintes.
+- `lpa38/depot.py` : chemins des PDF et empreintes ; état accepté (`accepter`, `base_doc`), contre lequel `diff-corpus` compare avant la référence publiée.
 
 ## Où mettre une nouvelle règle
 

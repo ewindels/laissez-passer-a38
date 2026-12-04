@@ -3,8 +3,9 @@
     page <doc-id> <n> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
                                                 une page : couverture, blocs, tableaux ; texte brut, lignes avec
                                                 position et style, filets dessinés (pour une règle du parseur)
-    diff-corpus [<doc-id>…] [--repere] [--max n]
-                                                ce que la sortie a changé depuis la référence (.cache/ref/), blocs appariés par contenu
+    diff-corpus [<doc-id>…] [--repere] [--max n] [--publie]
+                                                ce que la sortie a changé depuis l'état accepté (.cache/accepte/),
+                                                sinon depuis la référence publiée (.cache/ref/), blocs appariés par contenu
 
 `catalogue_ajouter` sert à `lpa38 ingerer`.
 """
@@ -138,9 +139,8 @@ def _window(a, b, before=30, after=50):
     return pre + a[start:p + after], pre + b[start:p + after]
 
 
-def _ref_read(root, rel):
-    """Lit un fichier de référence dans `.cache/ref/`."""
-    p = os.path.join(depot.ref_root(root), rel)
+def _ref_read(base, f):
+    p = os.path.join(base, f)
     return open(p).read() if os.path.exists(p) else None
 
 
@@ -225,20 +225,24 @@ def _diff_tableau(label, ta, tb, out, counts):
         out.extend(sub)
 
 
-def diff_corpus(entries, root, doc_dir, limit=None):
-    """Ce que la sortie a changé depuis la référence (`.cache/ref/`). Les blocs sont
-    appariés par contenu : une renumérotation seule est comptée, pas listée. Tout le reste est à relire."""
-    total = 0
+def diff_corpus(entries, root, doc_dir, limit=None, publie=False):
+    """Ce que la sortie a changé depuis l'état accepté (`lpa38 accepter`), ou depuis la référence publiée
+    pour un document sans état accepté (toujours avec `publie`). Les blocs sont appariés par contenu :
+    une renumérotation seule est comptée, pas listée. Tout le reste est à relire."""
+    total, acceptes = 0, 0
     for entry in entries:
         d = doc_dir(entry)
         rel = os.path.relpath(d, root)
-        old_blocks = _ref_read(root, f"{rel}/blocs.jsonl")
+        base = depot.base_doc(root, rel, publie)
+        acceptes += base.startswith(depot.accepte_root(root))
+        old_blocks = _ref_read(base, "blocs.jsonl")
         if old_blocks is None:
-            print(f"{entry['id']} : nouveau document (absent de la référence)")
+            print(f"{entry['id']} : nouveau document (absent de la publication)" if publie else
+                  f"{entry['id']} : nouveau document (ni publié, ni accepté : lpa38 accepter {entry['id']})")
             continue
         old = [json.loads(l) for l in old_blocks.splitlines() if l]
         new = [json.loads(l) for l in open(os.path.join(d, "blocs.jsonl"))]
-        old_tables_txt = _ref_read(root, f"{rel}/{sortie.TABLES}")
+        old_tables_txt = _ref_read(base, sortie.TABLES)
         old_tables = sortie.parse_tables(old_tables_txt) if old_tables_txt is not None else {}
         new_tables = sortie.load_tables(d)
         pairs, gone, added = _apparier(old, new, old_tables, new_tables)
@@ -264,7 +268,7 @@ def diff_corpus(entries, root, doc_dir, limit=None):
                         x, y = _window(x, y)
                     out.append(f"  ~ {label} {k} : {_short(x, 90)} -> {_short(y, 90)}")
         rp = "enregistrements.jsonl"
-        old_r = _ref_read(root, f"{rel}/{rp}")
+        old_r = _ref_read(base, rp)
         if old_r is not None and os.path.exists(os.path.join(d, rp)):
             ra = {r["numero"]: r for r in map(json.loads, old_r.splitlines()) if r}
             rb = {r["numero"]: r for r in map(json.loads, open(os.path.join(d, rp)))}
@@ -289,7 +293,8 @@ def diff_corpus(entries, root, doc_dir, limit=None):
             print(line)
         if limit is not None and len(out) > limit:
             print(f"  … {len(out) - limit} de plus (sans --max : tout)")
-    print(f"Total : {total} changement(s) à relire, dans {len(entries)} document(s) comparés.")
+    print(f"Total : {total} changement(s) à relire, dans {len(entries)} document(s) comparés"
+          + (f" ({acceptes} à leur état accepté, les autres à la publication)." if acceptes else " à la publication."))
     return 0
 
 

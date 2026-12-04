@@ -959,10 +959,13 @@ On retire alors les signalements que le nouvel outil couvre.
 
 Le dernier état publié, synchronisé en local dans `.cache/ref/` (`lpa38 sync`), est la référence (et `etat-corpus.jsonl` en garde les statuts et empreintes dans git). **Tout changement de la sortie se relit** : on ne laisse passer aucune régression, qu'un test la couvre ou non.
 
-Pour itérer vite sur une règle du parseur, on commence par les documents repères du catalogue (`"repere": true`) : `lpa38 build --repere` puis `lpa38 diff-corpus --repere`. Avant de publier, on reconstruit tout, puis on lit `lpa38 diff-corpus` **en entier**. La commande apparie les blocs par leur contenu, pas par leur identifiant : un bloc qui change d'identifiant sans autre changement est seulement compté. Il ne reste que les vrais changements, bloc par bloc et cellule par cellule. Chacun doit améliorer la sortie ; sinon, on resserre la règle. En cas de doute, `lpa38 page <doc-id> <n> --pdf` montre le texte du PDF. Une fois validé, `lpa38 publier` pousse les deltas sur R2 et met à jour `.cache/ref/` et `etat-corpus.jsonl`.
+Entre deux publications, la sortie relue se garde comme **état accepté** (`lpa38 accepter`, dans `.cache/accepte/`, pour les seuls documents qui diffèrent de la publication) : `diff-corpus` compare à cet état, sinon à la publication. Ainsi chaque modification du parseur se relit seule, même quand d'autres, relues avant elle, ne sont pas encore publiées, et même dans une édition nouvelle : `lpa38 ingerer` accepte sa première construction. `diff-corpus --publie` compare tout à la publication. `lpa38 publier` et `lpa38 sync` effacent l'état accepté : la référence le remplace.
+
+Pour itérer vite sur une règle du parseur, on commence par les documents repères du catalogue (`"repere": true`) : `lpa38 build --repere` puis `lpa38 diff-corpus --repere`. Avant de publier, on reconstruit tout, puis on lit `lpa38 diff-corpus --publie` **en entier**. La commande apparie les blocs par leur contenu, pas par leur identifiant : un bloc qui change d'identifiant sans autre changement est seulement compté. Il ne reste que les vrais changements, bloc par bloc et cellule par cellule. Chacun doit améliorer la sortie ; sinon, on resserre la règle. En cas de doute, `lpa38 page <doc-id> <n> --pdf` montre le texte du PDF. Une fois validé, `lpa38 publier` pousse les deltas sur R2 et met à jour `.cache/ref/` et `etat-corpus.jsonl`.
 
 ```bash
-python -m lpa38 diff-corpus [<doc-id>…] [--repere] [--max n]
+python -m lpa38 diff-corpus [<doc-id>…] [--repere] [--max n] [--publie]
+python -m lpa38 accepter [<doc-id>…]
 ```
 
 La relecture d'un échantillon de pages se fait en revue de collection (skill `revue-collection`).

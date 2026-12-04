@@ -474,6 +474,12 @@ def cmd_ingerer(a, cat):
             print(f"{doc_id} : échec · {e}")
     ok = [i for i in ids if i not in echecs]
     changes = _quiet(cmd_build, ok, cat)[0] if ok else {}
+    # la première construction d'une édition nouvelle est son état accepté : diff-corpus montrera
+    # ce que chaque règle y change ensuite
+    sans_base = [e for e in (cat[i] for i in ok) if not os.path.exists(
+        os.path.join(depot.base_doc(ROOT, os.path.relpath(doc_dir(e), ROOT)), "blocs.jsonl"))]
+    depot.accepter(ROOT, [os.path.relpath(doc_dir(e), ROOT) for e in sans_base
+                          if os.path.exists(os.path.join(doc_dir(e), "blocs.jsonl"))])
     statuts = {}
     a_completer = collections.defaultdict(list)
     for doc_id in ok:
@@ -506,6 +512,13 @@ def cmd_ingerer(a, cat):
     elif not echecs:
         print("Rien d'autre à faire. Ce qui reste est dans les signalements, pour la revue de collection.")
     return 1 if bruts or echecs else 0
+
+
+def cmd_accepter(entries):
+    """`diff-corpus` comparera désormais ces documents à leur sortie actuelle."""
+    rels = [os.path.relpath(doc_dir(e), ROOT) for e in entries if os.path.exists(os.path.join(doc_dir(e), "blocs.jsonl"))]
+    n = depot.accepter(ROOT, rels)
+    print(f"État accepté : {len(rels)} document(s), dont {n} différent(s) de la publication.")
 
 
 def cmd_series(a, cat):
@@ -698,14 +711,21 @@ def main(argv=None):
     c.add_argument("--spans", action="store_true", help="les lignes avec position, taille et police")
     c.add_argument("--filets", action="store_true", help="les traits dessinés")
     c.add_argument("--y", metavar="300-520", help="limite --spans et --filets à une bande de la page")
-    c = cmd("diff-corpus", "ce que la sortie a changé depuis la référence (.cache/ref/), "
-            "bloc par bloc et cellule par cellule (blocs appariés par contenu) ; à lire en entier après toute modification du parseur",
-            tous(lambda es, a: outils.diff_corpus(es, ROOT, doc_dir, a.max)), "*")
+    c = cmd("diff-corpus", "ce que la sortie a changé depuis l'état accepté (lpa38 accepter), sinon depuis "
+            "la référence publiée (.cache/ref/), bloc par bloc et cellule par cellule (blocs appariés par contenu) ; "
+            "à lire en entier après toute modification du parseur",
+            tous(lambda es, a: outils.diff_corpus(es, ROOT, doc_dir, a.max, a.publie)), "*")
     c.add_argument("--max", type=int, metavar="n")
+    c.add_argument("--publie", action="store_true", help="contre la référence publiée seulement, "
+                   "même pour les documents qui ont un état accepté (relecture avant publication)")
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     c.add_argument("--passe", action="append", metavar="nom",
                    help="seulement les documents où cette passe a agi")
     c.add_argument("--gabarit", metavar="nom", help="seulement les documents de ce gabarit")
+    c = cmd("accepter", "garde la sortie actuelle comme état accepté, contre lequel diff-corpus compare "
+            "jusqu'à la prochaine publication (après relecture de diff-corpus)",
+            tous(lambda es, a: cmd_accepter(es)), "*")
+    c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     cmd("regles", "combien de fois chaque règle du parseur a agi, par document",
         tous(lambda es, a: outils.regles(es, doc_dir)), "*")
     c = cmd("voir", "affiche un bloc (ou un enregistrement), ou un de ses champs", cmd_voir, "1")
