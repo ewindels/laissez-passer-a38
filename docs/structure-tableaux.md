@@ -63,37 +63,100 @@ L'échantillon est petit : compter ±15 points sur chaque part.
 
 **Au total.** Avec une structure lue par le parseur, on attend sur les 387 : environ 100 écarts qui disparaissent (la structure dit quelles rangées le total couvre), environ 76 fautes de la source, environ 206 défauts d'extraction (les 173 plus 33 aujourd'hui pris pour fidèles). Chacun tombe dans l'une des deux causes, sans troisième.
 
-## Le modèle
+### Ce qu'un lecteur trouve aujourd'hui
 
-### Ce qui est publié : `structure`
+Sur les 81 211 tableaux du corpus (1 691 604 cellules numériques) :
 
-`lignes` ne change pas : les rangées restent telles qu'imprimées, une par ligne visuelle. Les chemins `lignes[3][1]` des corrections et les `ligne` des signalements restent valables.
+- **4 % ont un titre** (`titre`), **24 % une unité**. Pourtant 81 % des tableaux suivent de près (moins de 40 pt) un titre (39 %) ou un paragraphe (42 %) qui est le plus souvent leur légende.
+- **Les enregistrements ne couvrent qu'environ 2 % des nombres** : 25 412 valeurs de crédits budgétaires et 6 488 de recettes fiscales. Le reste n'existe que sous forme de grille à décoder.
+- **Les familles sont nombreuses, mais concentrées.** En regroupant les tableaux dont l'en-tête a les mêmes mots (millésimes et chiffres retirés, Jaccard ≥ 0,7), on obtient 3 007 groupes. 28 groupes portent la moitié des nombres du corpus, 82 en portent 70 %, 143 en portent 80 %, et 299 en portent 90 %. Le premier groupe (crédits par action : « Numéro et intitulé de l'action… Titre 2… Autres titres… ») porte à lui seul 8 % des nombres, et ses en-têtes s'écrivent de 111 façons différentes d'une édition et d'une collection à l'autre.
+- Par collection, les tableaux dont l'en-tête exact revient dans au moins trois éditions portent 64 % des nombres en PAP Défense, 51 % en RAP Défense, 64 % en RAP Recherche, 63 % en VM tome II, 31 % dans les évaluations préalables (où 59 % des nombres sont dans des tableaux uniques).
 
-Un nouveau champ `structure`, parallèle à `lignes`, dit pour chaque rangée ce qu'elle est. Les valeurs par défaut sont omises (une rangée de détail de niveau 0 sans parent s'écrit `{}`).
+Conséquence : un schéma écrit à la main pour chaque famille ne couvrira jamais tout. Une trentaine de schémas couvrent la moitié des nombres ; le reste doit se lire sans schéma. Il faut donc une lecture générique pour tous les tableaux, et des schémas par-dessus pour les familles qui comptent.
+
+## Le modèle, en trois couches
+
+Pour un lecteur, et d'abord pour un agent, la question n'est pas « comment le tableau est-il imprimé » mais « que vaut ce nombre ». Il veut, pour chaque nombre : ce qu'il mesure (le chemin des libellés de sa rangée et de sa colonne), son unité, s'il est un agrégat (pour ne pas compter deux fois), et d'où il vient (document, page, tableau, rangée). Il veut aussi trouver le tableau : un titre, sa place dans le plan du document.
+
+D'où trois couches :
+
+| Couche | Pour qui | Publiée ? |
+| --- | --- | --- |
+| **`lignes`** : la grille telle qu'imprimée | lecture humaine, provenance, corrections | oui, inchangée |
+| **la structure** : cellules à morceaux, rôles, niveaux, termes, invariants | le parseur et ses contrôles | non (sauf les écarts, dans `controles.json`) |
+| **la lecture** : pour chaque rangée et chaque colonne, ce qu'elle mesure | les lecteurs | oui, générique pour tous les tableaux, puis typée par un schéma pour les familles qui en ont un |
+
+### La lecture générique (publiée, tous les tableaux)
+
+Trois champs s'ajoutent à chaque tableau de `tableaux.jsonl`. Les nombres restent dans `valeurs` : un nombre est désigné par sa rangée et sa colonne, et la lecture dit ce qu'elles mesurent. Rien n'est recopié.
 
 ```json
-"structure": [
-  {"niveau": 1, "parent": 12, "bbox": [54.9, 172.7, 548.2, 180.1]},
-  {"role": "sous-ligne", "de": 0, "rang": 1, "nom": "Consommation", "bbox": [54.9, 182.8, 548.2, 190.0]},
-  {"role": "total", "termes": [0, 2, 4], "bbox": [54.9, 241.5, 548.3, 249.0]}
-]
+"titre": "Récapitulation des crédits par action",
+"rangees": [
+  {"chemin": ["05 – Logistique et soutien interarmées", "05-83 Soutiens complémentaires"], "ligne": "Prévision LFI"},
+  {"chemin": ["05 – Logistique et soutien interarmées", "05-83 Soutiens complémentaires"], "ligne": "Consommation"},
+  {"chemin": ["06 – Surcoûts liés aux opérations extérieures"], "ligne": "Prévision LFI"},
+  {"chemin": ["06 – Surcoûts liés aux opérations extérieures"], "ligne": "Consommation"},
+  {"chemin": ["Total des crédits prévus en LFI"], "agregat": true}
+],
+"colonnes_chemins": [["Numéro et intitulé de l'action / sous-action"], null,
+                     ["Autorisations d'engagement", "Titre 2 Dépenses de personnel (*)"], …]
 ```
 
-- **`role`** : `detail` (par défaut), `total`, `groupe` (intitulé sans montant, ou cellule fusionnée en hauteur qui regroupe des rangées), `dont`, `sous-ligne` (deuxième ou troisième ligne d'une rangée), `calcul` (rangée qui n'est pas un terme : « Écart (d-c) », « en % », « Crédits consommés - crédits ouverts »).
-- **`niveau`** et **`parent`** : la hiérarchie (programme, action, sous-action ; « Civils », « Catégorie A »). `parent` est le rang de la rangée parente dans `lignes`.
-- **`termes`** : pour un total, et pour un parent qui vaut la somme de ses enfants, les rangs des rangées qu'il somme. La liste est explicite. Un total qui somme les lignes de prévision vise ces lignes ; une sous-ligne de total vise les sous-lignes de même rang. Un total sans `termes` n'est pas vérifiable (chiffre rapporté).
-- **`de`**, **`rang`**, **`nom`** : pour une sous-ligne, la rangée qu'elle complète, sa place (1, 2), et son nom quand la légende de l'en-tête le donne par son style (« Prévision LFI » en italique, « Consommation » en romain). La première ligne porte `"rang": 0` et `nom` quand il est connu.
-- **`bbox`** : la bande de la rangée sur sa page (`page` ajouté si le tableau est sur plusieurs pages). C'est la provenance au niveau de la rangée, pour le site et pour citer un montant.
+- **`rangees`**, une entrée par rangée de `lignes` :
+  - `chemin` : les libellés de la rangée et de ses parents, du plus haut au plus bas, libellé complet (« Surcoûts liés aux opérations » et « extérieures », imprimés sur deux lignes, ne font qu'un) ;
+  - `ligne` : pour une rangée imprimée sur plusieurs lignes, le nom de la ligne (« Prévision LFI », « Consommation »), quand l'en-tête le donne ; sinon son rang ;
+  - `agregat` : `true` pour un total ou un sous-total, y compris un parent qui vaut la somme de ses enfants ;
+  - `role` seulement quand la rangée n'est pas une donnée : `groupe` (intitulé sans montant), `calcul` (« Écart (d-c) », « en % »), `dont`.
+  Les valeurs par défaut sont omises.
+- **`colonnes_chemins`** : pour chaque colonne, les libellés d'en-tête du plus général au plus précis (« Autorisations d'engagement » couvre trois colonnes : il est en tête du chemin des trois). `null` pour une colonne de libellés. Cela demande l'étendue des cellules d'en-tête fusionnées, que la couche structure garde.
+- **`titre`** : la légende imprimée juste au-dessus quand il y en a une, sinon rien. Le chemin du tableau dans le plan du document (`plan.json`) est déjà connu par `id` ; l'API peut le joindre.
 
-Un tableau à deux volets (Charges / Produits) a une `structure` par volet : `"volets": [{"colonnes": [0, 1, 2], "structure": […]}, {"colonnes": [3, 4, 5], "structure": […]}]`, sans `structure` au niveau du tableau.
+Un nombre se lit alors sans décoder la grille : `valeurs[3][5]` = consommation, crédits de paiement, titre 2, de l'action 06, en euros, pas un agrégat. Une forme à plat (une ligne par nombre, en CSV ou JSON) se calcule à partir de ces champs. Elle n'est pas stockée : l'API ou `lpa38 voir --a-plat` la produisent.
 
-`groupes` devient redondant (les rangées `groupe`). Il reste une étape pour les lecteurs, puis disparaît.
+Réponse aux questions de la première version :
 
-Taille : environ 25 octets par rangée avec les défauts omis, soit +12 % sur `tableaux.jsonl` (116 Mo pour 563 590 rangées aujourd'hui).
+- **Une rangée sur deux lignes** reste deux rangées dans `lignes` (telles qu'imprimées) ; `rangees` leur donne le même `chemin` et deux `ligne`. On a les deux lectures sans recopier de texte dans `lignes`.
+- **Les positions** (bbox de rangée, de cellule) ne sont pas publiées. Elles restent dans la couche structure. La provenance publiée s'arrête à la rangée (document, page, tableau, rang). Le site les demandera le jour où il surlignera une rangée dans le PDF.
 
-### Ce qui reste interne : la cellule
+### Les schémas de famille (publiés, plus tard)
 
-Dans le parseur, une cellule n'est plus une chaîne : `Cellule(texte, morceaux, bbox)`. `morceaux` sont les lignes du PDF (ou leurs fragments, quand `split_line_by_cols` coupe une ligne) qui la composent, avec leur style. `texte` se calcule toujours à partir des morceaux (`join_lines`, `clean_cell`). `Grille.rows` devient une grille de `Cellule`. Le style (gras, italique, taille) et la place de chaque cellule ne sont pas publiés : ils servent à lire la structure.
+Un schéma déclare, une fois pour une famille de tableaux, les dimensions nommées et comment la lecture générique s'y range. Par exemple, crédits par action en PAP et RAP :
+
+```json
+{
+  "famille": "credits-par-action",
+  "reconnaitre": {"colonnes": ["intitulé de l'action", "titre 2", "autres titres"]},
+  "dimensions": {
+    "programme": "rangee.niveau-0.code", "action": "rangee.code", "sous_action": "rangee.code",
+    "nature": "colonne[0]",     "titre": "colonne[1]",
+    "mesure": "rangee.ligne"
+  },
+  "attendu": {"lignes_par_rangee": ["Prévision LFI", "Consommation"], "niveaux": "code"}
+}
+```
+
+Il sert trois fois :
+
+1. **au lecteur** : des données nommées et stables d'une édition à l'autre (`programme`, `action`, `titre`, `mesure`), là où les 111 façons d'écrire l'en-tête deviennent une seule famille ;
+2. **au parseur** : `attendu` dit ce que la structure doit être (deux lignes par rangée, niveaux par les codes). Un tableau de la famille qui ne s'y range pas a un défaut de structure : une devinette de moins, une erreur de plus vue tout de suite. C'est le coût réglé par collection, pas par document ;
+3. **aux séries** : `credits-budgetaires` part des observations typées, au lieu d'un parseur écrit à la main.
+
+Les schémas généralisent les enregistrements : `credit-budgetaire` est aujourd'hui un schéma écrit en code (`_classify_credit_row`, `_credit_action_table_schema`). On ne les écrit que pour les familles qui portent beaucoup de nombres ou qui nourrissent une série, une à une, et chacune doit remplacer du code existant ou servir une série. On commence par les crédits par action, qui remplacent le code de `pap_rap`.
+
+Hors de ces familles, la lecture générique suffit : chemins et agrégats, sans noms de dimensions.
+
+## La couche structure (interne)
+
+### La cellule
+
+Dans le parseur, une cellule n'est plus une chaîne : `Cellule(texte, morceaux, bbox)`. `morceaux` sont les lignes du PDF (ou leurs fragments, quand `split_line_by_cols` coupe une ligne) qui la composent, avec leur style. `texte` se calcule toujours à partir des morceaux (`join_lines`, `clean_cell`). `Grille.rows` devient une grille de `Cellule`. Les cellules d'en-tête gardent aussi leur étendue (une cellule « Autorisations d'engagement » qui couvre trois colonnes).
+
+### La structure de chaque rangée
+
+`rôle` (`detail`, `total`, `groupe`, `dont`, `sous-ligne`, `calcul`), `niveau`, `parent`, `termes` (les rangs des rangées qu'un total somme, liste explicite), pour une sous-ligne `de` et `rang`. C'est d'elle que se déduisent `chemin`, `ligne` et `agregat` de la lecture publiée.
+
+Elle n'est pas publiée, mais elle reste corrigeable : la surcouche `corrections/` peut viser `structure[6].termes` d'un tableau, appliquée dans le parseur avant les contrôles.
 
 ### Invariants
 
@@ -104,7 +167,7 @@ Avec les morceaux, le parseur vérifie lui-même son extraction, sans relire le 
 3. une cellule de montants porte un seul montant (deux montants sur deux lignes : deux rangées lues en une) ;
 4. un tableau qui commence par une sous-ligne, ou par une rangée de niveau 1 sans parent, sous un tableau de la page précédente qui a les mêmes colonnes, n'a pas été recollé.
 
-Une rangée qui viole un invariant est marquée dans `structure` (`"defaut": "hors-colonne"`, `"saute"`, `"deux-montants"`, `"non-recolle"`). Ces marques remplacent `lecture_tableau`.
+Une rangée qui viole un invariant porte un défaut (`hors-colonne`, `saute`, `deux-montants`, `non-recolle`). Ces défauts remplacent `lecture_tableau`.
 
 ## Les passes
 
@@ -131,7 +194,7 @@ Un seul module (`parseur/structure.py`) lit la structure, une fois, après `make
 
 Une collection peut préciser une lecture que le texte générique ne connaît pas, dans son gabarit : par exemple, en PAP et RAP, « Total dépense constatée » n'a pas de `termes`.
 
-Les lectures 5 et 6 reprennent les lectures du contrôle actuel. Elles ne disparaissent pas : elles quittent le contrôle pour le parseur, s'appuient sur la géométrie, et leur résultat est publié, donc relu et corrigeable.
+Les lectures 5 et 6 reprennent les lectures du contrôle actuel. Elles ne disparaissent pas : elles quittent le contrôle pour le parseur, s'appuient sur la géométrie, et leur résultat se voit dans la lecture publiée (`agregat`, `chemin`), donc relu et corrigeable.
 
 ## Le contrôle `totaux-tableaux`
 
@@ -150,7 +213,7 @@ Les colonnes de moyennes et de pourcentages restent écartées par leur titre (`
 
 Chaque écart a une cause, et une seule des deux :
 
-- **`structure`** : une rangée du total ou de ses termes porte un `defaut` (invariants), ou la structure vient de la lecture 6 (par les valeurs). C'est le parseur : un agent `metteur-au-point`.
+- **`structure`** : une rangée du total ou de ses termes porte un défaut (invariants), ou la structure vient de la lecture 6 (par les valeurs). C'est le parseur : un agent `metteur-au-point`.
 - **`source`** : la structure est lue sur des indices imprimés et les cellules respectent les invariants. C'est une faute probable de la source, à vérifier sur le PDF puis à reconnaître par un signalement `source`, ou une structure mal lue que la relecture renvoie au parseur.
 
 `forme_ecart` peut rester comme aide à la relecture ; `lecture_tableau` disparaît. `_groupes` (`__main__.py`) route les écarts `structure` vers les agents, les écarts `source` vers la revue de collection.
@@ -159,30 +222,31 @@ Ce qui sort de `controles.py` : `_formula_rows`, `_key_rows`, `_collapse`, `_pai
 
 ## Les autres lecteurs
 
-- **`pap_rap`** : `_classify_credit_row` lit `role`, `niveau` et le code au lieu de les deviner. `suite` devient `sous-ligne` ; `merged-actions` est un `defaut` (`deux-montants`), vu par le parseur. `_credit_action_table_schema` prend la prévision et la consommation dans `nom` des sous-lignes. Les enregistrements ne changent pas de forme : la sortie de `enregistrements.jsonl` doit rester identique, ou s'améliorer.
-- **Les séries** lisent des enregistrements : rien ne change pour elles. `series/agregats.py` peut lire `structure` pour reconnaître un total au lieu de son libellé, plus tard.
+- **`pap_rap`** : d'abord, `_classify_credit_row` lit le rôle, le niveau et le code dans la structure au lieu de les deviner ; `suite` devient une sous-ligne, `merged-actions` un défaut `deux-montants` vu par le parseur. Ensuite, le schéma `credits-par-action` remplace `_classify_credit_row` et `_credit_action_table_schema`. Les enregistrements `credit-budgetaire` gardent leur forme : `enregistrements.jsonl` doit rester identique, ou s'améliorer.
+- **Les séries** lisent des enregistrements : rien ne change pour elles. `series/agregats.py` peut lire `agregat` au lieu de reconnaître un total à son libellé, plus tard.
 
 ## Effets sur le reste
 
-- **`corrections/`** : les chemins actuels restent valables. Une structure mal lue sur un seul document se corrige comme une cellule : `structure[6].termes`, `structure[3].parent`.
-- **`diff-corpus`** : l'étape qui publie `structure` change tous les tableaux. `diff-corpus` doit résumer un champ ajouté (« 81 211 tableaux reçoivent `structure` ») au lieu de le lister, puis, à partir de l'état accepté, montrer chaque changement de `structure` comme un changement de cellule. La relecture se fait sur un tirage de tableaux et sur les chiffres de `totaux-tableaux`.
-- **`texte.md`** : rien ne change d'abord. Plus tard, et seulement si on le décide : totaux en gras, libellés des enfants en retrait.
-- **Site** : la `bbox` de rangée permet de surligner une rangée dans le PDF ; `role` et `niveau` donnent des classes CSS. Plus tard.
+- **`corrections/`** : les chemins actuels (`lignes[3][1]`, `colonnes[2]`) restent valables. Une structure mal lue sur un seul document se corrige dans la surcouche (`structure[6].termes`), appliquée avant les contrôles ; la lecture publiée en découle.
+- **`diff-corpus`** : l'étape qui publie `rangees` et `colonnes_chemins` change tous les tableaux. `diff-corpus` doit résumer un champ ajouté (« 81 211 tableaux reçoivent `rangees` ») au lieu de le lister, puis, à partir de l'état accepté, montrer chaque changement de `rangees` comme un changement de cellule. La relecture se fait sur un tirage de tableaux, rendus à plat.
+- **Taille** : `rangees` répète le chemin des parents à chaque rangée. Environ 60 octets par rangée, soit +30 % sur `tableaux.jsonl` (116 Mo aujourd'hui) ; à mesurer à l'étape 4, et à réduire (chemin donné par le rang du parent) seulement si c'est gênant.
+- **`texte.md`** : rien ne change d'abord. Plus tard, et seulement si on le décide : totaux en gras, libellés des enfants en retrait, titre en légende.
+- **Site et API** : la forme à plat et le titre servent à chercher et télécharger un tableau. Les positions viendront de la couche structure le jour où le site surlignera une rangée.
 
 ## Étapes
 
 Chaque étape : `lpa38 build` complet, `lpa38 diff-corpus` lu en entier, `lpa38 accepter` après relecture, `lpa38 regles`, un commit.
 
-1. **Cellules à morceaux.** `Cellule` dans `Grille`, passes et recollement. Aucun changement de sortie attendu ; tout changement dans `diff-corpus` doit être une amélioration (texte refait sur les lignes du PDF). Les invariants sont calculés et comptés, pas publiés.
-2. **Structure calculée, contrôle en double.** `parseur/structure.py`, `structure` publiée, `diff-corpus` qui résume le champ ajouté. Le nouveau contrôle tourne à côté de l'ancien et affiche les deux comptes. Critère : sur tout le corpus, au moins autant de totaux vérifiés qu'aujourd'hui, et les écarts de RAP Défense répartis entre `structure` et `source`.
+1. **Cellules à morceaux.** `Cellule` dans `Grille`, passes et recollement, étendue des cellules d'en-tête. Aucun changement de sortie attendu ; tout changement dans `diff-corpus` doit être une amélioration (texte refait sur les lignes du PDF). Les invariants sont calculés et comptés, pas publiés.
+2. **Structure interne, contrôle en double.** `parseur/structure.py`. Le nouveau contrôle tourne à côté de l'ancien et affiche les deux comptes. Critère : sur tout le corpus, au moins autant de totaux vérifiés qu'aujourd'hui, et les écarts de RAP Défense répartis entre `structure` et `source`.
 3. **Le contrôle bascule.** L'ancien `totaux_tableaux` et ses lectures sortent de `controles.py`, `lecture_tableau` de `outils.py`. `_groupes` route par cause. Les signalements `source` devenus sans objet sont relus.
-4. **`pap_rap` sur la structure.** Enregistrements identiques ou meilleurs.
-5. **Ménage.** `groupes` retiré ; `docs/format.md` et `docs/parseur.md` à jour ; ce fichier supprimé.
+4. **La lecture publiée.** `rangees`, `colonnes_chemins`, `titre` tiré de la légende ; forme à plat dans `lpa38 voir`. `groupes` retiré (les rangées `groupe` le remplacent).
+5. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs.
+6. **Les schémas suivants**, un à la fois, par poids des nombres ou par besoin d'une série. Puis `docs/format.md` et `docs/parseur.md` à jour, et ce fichier supprimé.
 
-Les étapes 1 à 3 sont le cœur. On peut s'arrêter après la 3 et décider de la suite au vu des chiffres.
+Les étapes 1 à 3 ne publient rien de neuf : elles servent quel que soit le format choisi. On peut s'arrêter après la 3 et revoir la suite au vu des chiffres.
 
 ## À trancher
 
-1. Publier `structure` dans `tableaux.jsonl` (proposé), ou la garder interne et ne publier que les écarts ?
-2. Garder `lignes` telles qu'imprimées, avec des sous-lignes (proposé), ou fondre chaque rangée sur deux lignes en une rangée par mesure, libellé recopié (données plus faciles à lire, mais du texte ajouté, et `couverture-finale` à adapter) ?
-3. Publier la `bbox` de chaque rangée (proposé), de chaque cellule (+40 % environ), ou aucune ?
+1. Le format de la lecture publiée (`rangees` avec `chemin`, `ligne`, `agregat` ; `colonnes_chemins` ; `titre`), avant l'étape 4.
+2. Où vivent les schémas : des fichiers déclarés (`referentiels/schemas/<famille>.json`, relus comme les correspondances) ou du code par collection, avant l'étape 5.
