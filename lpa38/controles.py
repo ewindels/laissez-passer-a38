@@ -282,6 +282,24 @@ def _paired_rows(seg, cols, rows, i):
     recopient les `step` rangées au-dessus), renvoie ces premières rangées."""
     num_rows = [x for x in seg if any(c < len(x) and value(x[c]) is not None for c in cols)]
     total_row = rows[i]
+
+    def simple_matches(firsts):
+        matched = 0
+        for c in cols:
+            tv = value(total_row[c]) if c < len(total_row) else None
+            if tv is None:
+                continue
+            s, n = _sum(firsts, c)
+            if s is not None and n >= 2 and _close(s, tv, n):
+                matched += 1
+        return matched
+
+    # groupes par 2 ou par 3 : le pas qui retombe dans le plus de colonnes (la tolérance
+    # d'arrondi laisse retomber par hasard une colonne de petits nombres)
+    scored = [(simple_matches(num_rows[0::step]), -step, step) for step in (2, 3)
+              if len(num_rows) >= 2 * step and not len(num_rows) % step]
+    if scored and max(scored)[0] >= 2:
+        return num_rows[0::max(scored)[2]]
     for step in (2, 3):
         if len(num_rows) < step or len(num_rows) % step:
             continue
@@ -406,7 +424,8 @@ def totaux_tableaux(blocks, known=()):
                     if keyed:
                         # total qualifié : la somme des rangées de son groupe ou de sa catégorie
                         s, n = _sum(keyed, j)
-                        if s is not None and n >= 2 and _close(s, tv, n):
+                        # une seule cellule remplie parmi les rangées de la catégorie : elle est le total
+                        if s is not None and (n >= 2 or (n == 1 and len(keyed) >= 2)) and _close(s, tv, max(n, 1)):
                             verifies += 1
                             continue
                     # tableau à deux volets (Charges / Produits, Dépenses / Recettes) : chaque volet a son libellé et ses colonnes
