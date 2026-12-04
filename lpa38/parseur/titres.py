@@ -27,11 +27,11 @@ def rows(lines):
 
 # Numéro d'intertitre à trois rangs ou plus : « 4.1.2 », « 1.2.1. »
 # (la majuscule peut suivre le numéro sans espace : « 4.1.1.1.Modernisation »)
-SUBSECTION_NUMBER = re.compile(r"^\d{1,2}(\.\d{1,2}){2,}\.?(\s|(?=[A-ZÀÂÇÉÈÊÎÔÛ]))")
+SUBSECTION_NUMBER = re.compile(r"^(\d{1,2}(?:\.\d{1,2}){2,})\.?(?:\s|(?=[A-ZÀÂÇÉÈÊÎÔÛ]))")
 # Numéro d'intertitre à deux rangs ou plus : « 1.1. Assiette », « 1.1 Situation »
-SECTION_RANKS = re.compile(r"^\d{1,2}(\.\d{1,2})+\.?(\s|(?=[A-ZÀÂÇÉÈÊÎÔÛ]))")
+SECTION_RANKS = re.compile(r"^(\d{1,2}(?:\.\d{1,2})+)\.?(?:\s|(?=[A-ZÀÂÇÉÈÊÎÔÛ]))")
 # Numéro d'intertitre à deux rangs ou plus, suivi d'une majuscule : « 6.2 Le cas échéant… »
-SECTION_NUMBER = re.compile(r"^\d{1,2}(\.\d{1,2})+\.?\s*[A-ZÀÂÇÉÈÊÎÔÛ]")
+SECTION_NUMBER = re.compile(r"^(\d{1,2}(?:\.\d{1,2})+)\.?\s*[A-ZÀÂÇÉÈÊÎÔÛ]")
 
 
 def _small_caps_size(ln):
@@ -108,8 +108,9 @@ class HeadingStyles:
     def minor_level(self, lines):
         """Niveau d'un intertitre au corps du texte, sans gras ni couleur, sous les titres repérés
         par leur taille : toutes ses lignes soulignées (« 1.1 Situation actuelle »), un niveau sous le
-        plus petit titre ; ou numéroté, sur deux rangs ou plus en italique (« 1.1. Assiette »), sur trois
-        rangs ou plus en romain sans ponctuation finale (« 4.1.2 Coûts et bénéfices »), un niveau sous lui par rang au-delà du premier.
+        plus petit titre ; ou numéroté sur deux rangs ou plus, en italique (« 1.1. Assiette ») ou en
+        romain suivi d'une majuscule sans ponctuation finale ni deux-points (« 5.2 Autorisations… »,
+        « 4.1.2 Coûts et bénéfices »), un niveau sous lui par rang au-delà du premier.
         Les lignes se comptent à l'œil (`rows`). None sinon."""
         if rows(lines) > MAX_HEADING_LINES or any(min(abs(l["size"] - b) for b in (self.body, *self.others)) > 0.6 for l in lines):
             return None
@@ -121,17 +122,18 @@ class HeadingStyles:
         sentence = lines[-1]["text"].rstrip().endswith(".") and not re.match(r"^(\d|[a-z]\W)", first)
         if all(l.get("underlined") for l in lines) and not sentence:
             return min(6, len(self.sizes) + 1)
-        # numéroté sur trois rangs ou plus : en italique, ou en romain sans ponctuation finale ni deux-points
-        # (un alinéa de loi « 3.1.2.2 Au deuxième alinéa, le mot : « deux »… » coupé par la page) ;
-        # un rang de numéro de plus, un niveau de plus (« 4.1.2 » deux niveaux sous le plus petit titre)
-        # en italique, deux rangs suffisent (« 1.1. Assiette ») ; en romain, il en faut trois
-        num = SUBSECTION_NUMBER.match(first)
+        # numéroté sur deux rangs ou plus : en italique, ou en romain suivi d'une majuscule
+        # sans ponctuation finale ni deux-points (un alinéa de loi « 3.1.2.2 Au deuxième alinéa,
+        # le mot : « deux »… » coupé par la page) ; un rang de numéro de plus, un niveau de plus
         plain = not any(l["italic"] or l.get("underlined") for l in lines)
         if all(l["italic"] for l in lines):
             num = SECTION_RANKS.match(first)
-        if num and (all(l["italic"] for l in lines) or plain and not re.search(r"[.;:,!?]\s*$", lines[-1]["text"])
-                    and not any(":" in l["text"] for l in lines)):
-            return min(6, len(self.sizes) + num.group(0).count(".") - num.group(0).rstrip().endswith("."))
+        elif plain and not re.search(r"[.;:,!?]\s*$", lines[-1]["text"]) and not any(":" in l["text"] for l in lines):
+            num = SUBSECTION_NUMBER.match(first) or SECTION_NUMBER.match(" ".join(l["text"].strip() for l in lines))
+        else:
+            num = None
+        if num:
+            return min(6, len(self.sizes) + num.group(1).count("."))
         return None
 
     def minor_prefix(self, lines):
