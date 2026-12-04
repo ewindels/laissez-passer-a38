@@ -79,7 +79,7 @@ def _is_group(row):
 
 def _is_header(row, cols_titres=()):
     """Rangée d'en-tête restée dans les lignes : sans intitulé, des millésimes (ou au moins deux numéros de
-    colonnes 1..9 accompagnés d'un libellé/formule) et du texte, aucun montant ; ou, même avec un
+    colonnes 1..9 (ou -1..-9, (1)..(9)) accompagnés d'un libellé/formule) et du texte, aucun montant ; ou, même avec un
     intitulé en colonne 0, au moins deux millésimes distincts (ou un millésime répété de l'en-tête
     de sa colonne) et aucun montant dans les colonnes de valeurs."""
     if not row:
@@ -102,7 +102,8 @@ def _is_header(row, cols_titres=()):
         return False
     if any(ANNEE.match(c) for c in cells) and all(ANNEE.match(c) or value(c) is None for c in cells):
         return True
-    col_idx = lambda c: c.isdigit() and 1 <= int(c) <= 9
+    # « 1 », « (1) », ou « -1 » (le « (1) » d'un tableur lu comme négatif).
+    col_idx = lambda c: bool(re.fullmatch(r"-?[1-9]|\([1-9]\)", c))
     return (len({c for c in cells if col_idx(c)}) >= 2 and any(value(c) is None for c in cells)
             and all(col_idx(c) or value(c) is None for c in cells))
 
