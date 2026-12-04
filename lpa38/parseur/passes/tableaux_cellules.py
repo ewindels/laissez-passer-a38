@@ -140,6 +140,11 @@ def fill_missing_cells(t, rows, body_lines):
         return rows
     cells, xs = grid
     bands = sorted((c[1], c[3]) for c in cells if round(c[0], 1) == xs[0])
+    if len(bands) != len(rows):
+        # Première colonne sans filets entre ses cellules (pas de filet vertical à gauche) : les
+        # rangées que dessinent les bords des autres cellules.
+        ys = sorted({round(v, 1) for c in cells for v in (c[1], c[3])})
+        bands = list(zip(ys, ys[1:]))
     if len(bands) != len(rows) or any(b[0] < a[1] - 1 for a, b in zip(bands, bands[1:])):
         return rows
     edges = xs + [round(t.bbox[2], 1)]

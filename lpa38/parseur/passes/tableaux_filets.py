@@ -379,8 +379,11 @@ def ruled_tables(page, body_lines, taken):
     spans = collections.defaultdict(list)
     for r in rules:
         spans[(round(r.x0 / 3), round(r.x1 / 3))].append(r)
-    out = []
-    for group in spans.values():
+    n_taken = len(taken)
+    out, taken = [], list(taken)
+    # Les filets les plus larges d'abord : des filets plus courts sous le même cadre (en-tête à deux
+    # niveaux) ne refont pas un second tableau dans le premier.
+    for group in sorted(spans.values(), key=lambda g: -(max(r.x1 for r in g) - min(r.x0 for r in g))):
         ys = sorted({round((r.y0 + r.y1) / 2, 1) for r in group})
         runs, cur = [], [ys[0]] if ys else []
         for y in ys[1:]:
@@ -420,6 +423,8 @@ def ruled_tables(page, body_lines, taken):
             top = bands[0][0]
             region = pymupdf.Rect(x0, top, x1, bands[-1][1])
             if any(region.intersects(t) for t in taken):
+                if any(region.intersects(t) for t in taken[n_taken:]):
+                    compte("filets-sous-un-tableau-voisin")
                 continue
             lines = [l for l in body_lines if inside(l) and top <= mid_y(l) <= region.y1]
             if not lines:
@@ -441,6 +446,7 @@ def ruled_tables(page, body_lines, taken):
                     row.append(join_lines(l["text"] for l in cell))
                 rows.append(row)
                 n_head += is_head
+            taken.append(region)
             out.append({"type": "tableau", "bbox": [round(v, 1) for v in region],
                         "tableau": make_table(rows, header_rows=n_head)})
     return out
