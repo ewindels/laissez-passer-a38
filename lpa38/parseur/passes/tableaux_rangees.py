@@ -126,6 +126,19 @@ def _extract_value_levels(values, labels):
         labels = [v for v in labels if v not in head]
     if not labels:
         return None
+    if not head and len(labels) == 1:
+        # Un seul libellé en face d'un nombre coupé sur deux lignes (« 1 » / « 672 020 194 ») : une seule rangée.
+        by_c = {}
+        for j, l in values:
+            by_c.setdefault(j, []).append(l)
+        if any(len(ls) == 1 for ls in by_c.values()):
+            for ls in by_c.values():
+                ls.sort(key=lambda l: l["bbox"][1])
+                for a, b in zip(ls, ls[1:]):
+                    if b["bbox"][1] - a["bbox"][1] <= 2.5 * a["size"] \
+                            and re.match(r"^[-−–+]?\d{1,3}$", clean_cell(a["text"])) \
+                            and re.match(r"^\d{3}(?:(?:[ \u00a0\u202f]\d{3})+(?:,\d+)?|,\d+)$", clean_cell(b["text"])):
+                        return None
     levels = []
     for j, l in sorted((v for v in values if _is_number_line(v[1])), key=lambda v: v[1]["bbox"][1]):
         if levels and abs(l["bbox"][1] - levels[-1][0]) <= 2:

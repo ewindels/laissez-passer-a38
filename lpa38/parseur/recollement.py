@@ -56,7 +56,7 @@ def merge_tables_across_pages(prev_items, items):
             return items
         pcols = [pt["colonnes"][j] for j in kp if j < len(pt["colonnes"])]
         ccols = [ct["colonnes"][j] for j in kc if j < len(ct["colonnes"])]
-        if not (ct["en_tetes"] and pcols and same_cols(ccols, pcols)):
+        if ct["en_tetes"] and not (pcols and same_cols(ccols, pcols)):
             return items
         for t, ks in ((pt, kp), (ct, kc)):
             t["en_tetes"] = [[r[j] if j < len(r) else "" for j in ks] for r in t["en_tetes"]]
@@ -65,13 +65,28 @@ def merge_tables_across_pages(prev_items, items):
     rows = list(ct["lignes"])
     same_head = bool(ct["en_tetes"]) and same_cols(ct["colonnes"], pt["colonnes"])
     if ct["en_tetes"] and not same_head:
-        # En-tête répété suivi de la fin d'une cellule de la page précédente, prise à tort pour une
-        # rangée d'en-tête : on garde l'en-tête répété, la suite retourne aux lignes.
+        # En-tête répété suivi d'une rangée sans montants (suite de cellule ou rangée de groupe),
+        # prise à tort pour une rangée d'en-tête : on garde l'en-tête répété, la suite retourne aux lignes.
         for k in range(1, len(ct["en_tetes"])):
-            if merge_header(ct["en_tetes"][:k], width(ct)) == pt["colonnes"] \
-                    and is_continuation_row(ct["en_tetes"][k]):
+            if same_cols(merge_header(ct["en_tetes"][:k], width(ct)), pt["colonnes"]):
                 rows = ct["en_tetes"][k:] + rows
                 ct["en_tetes"] = ct["en_tetes"][:k]
+                same_head = True
+                compte("suite-de-cellule-sous-entete-repete")
+                break
+    if ct["en_tetes"] and not same_head and len(pt["en_tetes"]) > 1:
+        # Même cas sur la page précédente (rangée sans montants avalée dans son en-tête),
+        # ou en-tête multi-rangées répété partiellement sur la page suivante.
+        for k in range(1, len(pt["en_tetes"])):
+            head_k = merge_header(pt["en_tetes"][:k], width(pt))
+            if same_cols(head_k, ct["colonnes"]):
+                n_head = sum(1 for c in head_k if c)
+                n_next = sum(1 for c in pt["en_tetes"][k] if c)
+                if n_head > n_next and len(pt["en_tetes"]) - k <= 2 \
+                        and not any(pt["en_tetes"][k][j] for j in range(len(head_k) // 2, len(head_k))):
+                    pt["lignes"] = pt["en_tetes"][k:] + pt["lignes"]
+                    pt["en_tetes"] = pt["en_tetes"][:k]
+                    pt["colonnes"] = head_k
                 same_head = True
                 compte("suite-de-cellule-sous-entete-repete")
                 break

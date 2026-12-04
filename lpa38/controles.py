@@ -9,8 +9,8 @@ import re
 NUM = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[   ]\d{3})*(?:,\d+)?$|^[-−–+]?\d+(?:,\d+)?$")
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
 MOYENNE = re.compile(r"(?i)\bmoyen")  # colonne de moyennes : son total n'est pas une somme
-TOTAL = re.compile(r"(?i)^(sous-)?total")
-DONT = re.compile(r"(?i)^dont\b")
+TOTAL = re.compile(r"(?i)^(sous-|s/)?total")
+DONT = re.compile(r"(?i)^(?:[-–—•]\s*)?dont\b")
 DASH_SUB = re.compile(r"^[-–—•]\s*\S")
 
 
@@ -29,12 +29,13 @@ def _without_dont(seq, row_label):
     return out
 INCLUS = re.compile(r"(?i)\(\s*inclus(?:es?)?\b")
 RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
-TOTAL_CAT = re.compile(r"(?i)^(?:sous-)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
+TOTAL_CAT = re.compile(r"(?i)^(?:sous-|s/)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
 CODE = re.compile(r"^\d{5,7}$")
 CODE_HEADER = re.compile(r"(?i)^num[ée]ro")
 FORMULE = re.compile(r"\[\d+\](?:\s*\+\s*\[\d+\])+")
 REPERE = re.compile(r"\[(\d+)\]")
 ANNEE = re.compile(r"^(?:19|20)\d\d$")
+ANNEE_ESP = re.compile(r"^2[ \u00a0\u202f]0[0-3]\d$")
 
 
 def value(cell):
@@ -76,14 +77,25 @@ def _is_group(row):
     return len(row) > 1 and bool(row[0]) and not any(row[1:])
 
 
-def _is_header(row):
+def _is_header(row, cols_titres=()):
     """Rangée d'en-tête restée dans les lignes : sans intitulé, des millésimes (ou numéros de
     colonnes 1..9 accompagnés d'un libellé/formule) et du texte, aucun montant ; ou, même avec un
-    intitulé en colonne 0, au moins deux millésimes et aucun montant dans les colonnes de valeurs."""
+    intitulé en colonne 0, au moins deux millésimes distincts (ou un millésime répété de l'en-tête
+    de sa colonne) et aucun montant dans les colonnes de valeurs."""
     if not row:
         return False
     vals = [c.strip() for c in row[1:] if c and c.strip()]
-    if sum(1 for c in vals if ANNEE.match(c)) >= 2 and all(ANNEE.match(c) or value(c) is None for c in vals):
+    years = [c for c in vals if ANNEE.match(c)]
+    if all(ANNEE.match(c) or value(c) is None for c in vals):
+        if len(set(years)) >= 2:
+            return True
+        if years and cols_titres and any(
+                ANNEE.match((row[j] or "").strip()) and (row[j] or "").strip() in (cols_titres[j] if j < len(cols_titres) else "")
+                for j in range(1, len(row))):
+            return True
+    esp = [int(re.sub(r"[\s\u00a0\u202f]", "", c)) for c in vals if ANNEE_ESP.match(c)]
+    if len(esp) >= 3 and all(b == a + 1 for a, b in zip(esp, esp[1:])) \
+            and all(ANNEE_ESP.match(c) or value(c) is None for c in vals):
         return True
     cells = [c.strip() for c in row if c and c.strip()]
     if (row[0] or "").strip() or not cells:
@@ -128,19 +140,22 @@ def _key_rows(rows, i):
     at = next((j for j in range(lead) if TOTAL.match((r[j] or "").strip())), None)
     if at is None:
         return None
+    def filled(k, j):
+        return next(((x[j] or "").strip() for x in reversed(rows[:k + 1]) if j < len(x) and (x[j] or "").strip()), "")
+
     keys = [j for j in range(lead) if j != at and (j < at or (r[j] or "").strip())]
     if not keys:
-        # total par catégorie nommée dans son libellé (« Total des subventions pour charges de service public »)
+        # total par catégorie nommée dans son libellé (« Total des subventions… », « Sous-total FAS »)
         m = TOTAL_CAT.match((r[at] or "").strip())
         if m:
             cat = m.group(1).strip().lower()
             matched = [x for x in rows[:i] if _label(x).lower() == cat]
+            if len(matched) < 2 and at == 0:
+                matched = [x for k, x in enumerate(rows[:i]) if filled(k, 0).lower() == cat
+                           and not TOTAL.match(_label(x)) and not DONT.match(_label(x)) and not RATIO.search(_label(x))]
             if len(matched) >= 2:
                 return matched
         return None
-
-    def filled(k, j):
-        return next(((x[j] or "").strip() for x in reversed(rows[:k + 1]) if j < len(x) and (x[j] or "").strip()), "")
 
     want = [filled(i, j) for j in keys]
     if not all(want):
@@ -363,8 +378,9 @@ def totaux_tableaux(blocks, known=()):
         cols_titres = b["tableau"].get("colonnes") or []
         since_group = since_total = 0
         for i, r in enumerate(rows):
-            if TOTAL.match(_label(r)) and not ECART.search(_label(r)):
-                lbl_tot = _label(r)
+            lead = next((c for c in range(len(r)) if value(r[c]) is not None), len(r))
+            lbl_tot = next(((r[c] or "").strip() for c in range(lead) if TOTAL.match((r[c] or "").strip())), "")
+            if lbl_tot and not ECART.search(lbl_tot):
                 cols = [j for j in range(1, len(r)) if value(r[j]) is not None
                         and not MOYENNE.search(cols_titres[j] if j < len(cols_titres) else "")
                         and not RATIO.search(cols_titres[j] if j < len(cols_titres) else "")]
@@ -419,7 +435,7 @@ def totaux_tableaux(blocks, known=()):
                     for start in sorted({since_group, since_total}):
                         seg = [x for x in _without_dont(rows[start:i], row_label) if not TOTAL.match(row_label(x))
                                and not INCLUS.search(row_label(x)) and not RATIO.search(row_label(x))
-                               and not _is_group(x) and not _is_header(x)]
+                               and not _is_group(x) and not _is_header(x, cols_titres)]
                         s, n = _sum(seg, j)
                         if s is None:
                             unverifiable = True
@@ -490,7 +506,7 @@ def totaux_tableaux(blocks, known=()):
                         if not ok and n >= 2 and j in side_cols:
                             seg_dont = [x for x in rows[start:i] if not TOTAL.match(row_label(x))
                                         and not INCLUS.search(row_label(x)) and not RATIO.search(row_label(x))
-                                        and not _is_group(x) and not _is_header(x)]
+                                        and not _is_group(x) and not _is_header(x, cols_titres)]
                             cands = [(seg, "")] + ([(seg_dont, "dont")] if len(seg_dont) > len(seg) else [])
                             for cand, tag in cands:
                                 for ccols in ([side_cols, [j]] if len(side_cols) >= 2 else [side_cols]):
@@ -519,12 +535,32 @@ def totaux_tableaux(blocks, known=()):
                         if ok:
                             break
                     if (best is None or not best[0]) and since_total:
-                        # total général : somme des sous-totaux (« Total … ») au-dessus
+                        # total général : somme des sous-totaux (« Total … ») au-dessus,
+                        # éventuellement augmentée des rangées sans sous-total depuis le dernier total
                         prev_tots = [x for x in rows[:i] if TOTAL.match(row_label(x))]
                         if len(prev_tots) >= 2:
                             st, nt = _sum(prev_tots, j)
                             if st is not None and nt >= 2 and _close(st, tv, nt):
                                 best = (True, st, nt)
+                            elif st is not None:
+                                tail = [x for x in _without_dont(rows[since_total:i], row_label)
+                                        if not TOTAL.match(row_label(x)) and not INCLUS.search(row_label(x))
+                                        and not RATIO.search(row_label(x)) and not _is_group(x) and not _is_header(x, cols_titres)]
+                                s_tail, n_tail = _sum(tail, j)
+                                if s_tail is not None and n_tail >= 1 and _close(st + s_tail, tv, nt + n_tail):
+                                    best = (True, st + s_tail, nt + n_tail)
+                    if best is None or not best[0]:
+                        # total en tête de groupe (« Total civils », « Total militaires » suivis de leurs lignes)
+                        below_grp = []
+                        for x in rows[i + 1:]:
+                            if TOTAL.match(row_label(x)) or _is_group(x) or _is_header(x, cols_titres):
+                                break
+                            below_grp.append(x)
+                        below_grp = [x for x in _without_dont(below_grp, row_label)
+                                     if not INCLUS.search(row_label(x)) and not RATIO.search(row_label(x))]
+                        sb, nb = _sum(below_grp, j)
+                        if sb is not None and nb >= 2 and _close(sb, tv, nb):
+                            best = (True, sb, nb)
                     if (best is None or not best[0]) and not since_total:
                         # total de section imprimé sur plusieurs pages : somme des intitulés de
                         # section en capitales, depuis le dernier total des tableaux précédents
@@ -540,7 +576,7 @@ def totaux_tableaux(blocks, known=()):
                         ecarts.append({"tableau": b["id"], "ligne": i, "colonne": j, "total": r[j],
                                        "somme": round(best[1], 3), "termes": best[2]})
                 since_total = since_group = i + 1
-            elif _is_group(r) or _is_header(r):
+            elif _is_group(r) or _is_header(r, cols_titres):
                 since_group = i + 1
     # Un total faux dans la source (on ne corrige pas le fond) se reconnaît par un signalement `source` :
     # {"controle": "totaux-tableaux", "tableau": "p148-t1", "ligne": 12, "colonne": 1, "constat": "…"}.

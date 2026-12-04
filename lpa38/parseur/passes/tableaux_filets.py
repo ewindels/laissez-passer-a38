@@ -178,12 +178,19 @@ def _aligned_verticals(vs, bx0, by0, bx1, by1):
         grp = [m for m in interior if abs(m[1] - a0) <= 3.0 and abs(m[2] - b0) <= 3.0]
         if len(grp) > len(best):
             best = grp
+    relaxed = False
+    for _, a0, b0 in interior:
+        if by1 - b0 > 30.0 or a0 > by0 + 0.65 * (by1 - by0):
+            continue
+        grp = [m for m in interior if m[1] <= a0 + 3.0 and m[2] >= b0 - 3.0]
+        if len(grp) > len(best):
+            best, relaxed = grp, True
     if len(best) < 3:
         return None
     y_top, y_bot = min(m[1] for m in best), max(m[2] for m in best)
     if y_bot - y_top < 20.0:
         return None
-    return sorted(round(m[0], 1) for m in best), y_top, y_bot, outer
+    return sorted(round(m[0], 1) for m in best), y_top, y_bot, outer, relaxed
 
 
 def _full_horizontals(hs, bx0, bx1, y0, y1, min_ratio=0.75):
@@ -216,7 +223,10 @@ def vertical_grid_rows(page, t, body_lines, segments=None):
     found = _aligned_verticals(vs, bx0, by0, bx1, by1)
     if found is None:
         return None
-    seps, y_top, y_bot, outer = found
+    seps, y_top, y_bot, outer, relaxed = found
+    extra_cols = len(column_separators(t)) > len(seps)
+    if relaxed and not extra_cols:
+        return None
     ext = [h.x1 for h in hs if y_top - 2 <= (h.y0 + h.y1) / 2 <= y_bot + 2
            and h.x0 >= bx0 - 3 and h.x0 <= bx1 and 2 < h.x1 - bx1 <= 40
            and min(h.x1, bx1) - max(h.x0, bx0) >= 0.75 * (bx1 - bx0)]
@@ -253,23 +263,31 @@ def vertical_grid_rows(page, t, body_lines, segments=None):
         return None
     edges = [top] + inside_hs + [bot]
 
-    extra_cols = len(column_separators(t)) > len(seps)
     native = [r for r in t.extract() if any(r)]
     extra_rows = not trim_top and not trim_bot and len(native) > len(edges) - 1
     if not (trim_top or trim_bot or extra_cols or extra_rows):
         return None
-    if any(r.width >= 30 and r.x0 >= bx0 - 2 and r.x1 <= bx1 + 2 and a + 2 < (r.y0 + r.y1) / 2 < b - 2
-           for r in hs for a, b in zip(edges, edges[1:])):
-        return None
+    has_partial_h = lambda ed: any(
+        r.width >= 30 and r.x0 >= bx0 - 2 and r.x1 <= bx1 + 2 and a + 2 < (r.y0 + r.y1) / 2 < b - 2
+        for r in hs for a, b in zip(ed, ed[1:]))
+    if has_partial_h(edges):
+        if not extra_cols:
+            return None
+        inside_hs = _full_horizontals(hs, bx0, bx1, top + 2, bot - 2, min_ratio=0.60)
+        edges = [top] + inside_hs + [bot]
+        if not inside_hs or has_partial_h(edges):
+            return None
 
     for a, b in zip(edges, edges[1:]):
         bl = band_lines(body_lines, a, b, bx0, bx1)
-        if not any(is_value(clean_cell(l["text"])) for l in bl):
+        has_val = any(is_value(clean_cell(l["text"])) for l in bl)
+        if not has_val and not relaxed:
             continue
+        gap = 4.0 if has_val else 10.0
         for c0, c1 in zip(cols, cols[1:]):
             cl = [l for l in bl if c0 - 1 <= mid_x(l) < c1 + 1]
             for vr in rows_by_y(cl, tol=2.5):
-                if len(vr) >= 2 and any(vr[i + 1]["bbox"][0] - vr[i]["bbox"][2] >= 4.0 for i in range(len(vr) - 1)):
+                if len(vr) >= 2 and any(vr[i + 1]["bbox"][0] - vr[i]["bbox"][2] >= gap for i in range(len(vr) - 1)):
                     return None
 
     def present(a, b):
