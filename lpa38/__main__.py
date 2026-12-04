@@ -13,7 +13,7 @@ import re
 import sys
 import time
 
-from . import admission, depot, outils, rapprochements, signalements, sortie
+from . import admission, controles, depot, outils, rapprochements, signalements, sortie
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
 from .parseur import gabarits, source
@@ -89,8 +89,11 @@ def _groupes(ids, cat):
     """Les messages des agents metteur-au-point (skill nouveau-document, étape 3), un par contrôle au-dessus
     de son seuil dans les documents `brut` de `ids` : `continuite-collection` d'abord, puis du contrôle qui
     touche le plus de documents au moins. Les éditions au point : `conforme` ou `admis`, même collection,
-    millésimes les plus proches."""
-    groupes = {}
+    millésimes les plus proches.
+
+    `totaux-tableaux` ne compte que les tableaux mal extraits (`outils.lecture_tableau`) : un document dont
+    les autres totaux sont fidèles au PDF n'a pas d'agent, il va à la revue de collection (dernière ligne)."""
+    groupes, fideles, causes = {}, [], collections.Counter()
     for i in ids:
         v = _verification(cat[i])
         if not v or v["statut"] != "brut":
@@ -99,10 +102,19 @@ def _groupes(ids, cat):
             if c["resultat"] in ("ok", "non-lance") or c["nom"] == "admission":
                 continue
             m = c.get("mesure")
-            if admission.au_dessus(c["nom"], m and (m["defauts"], m["base"])):
-                groupes.setdefault(c["nom"], []).append((i, f"{m['defauts']}/{m['base']}" if m else "jamais admis"))
-    if not groupes:
-        return []
+            if not admission.au_dessus(c["nom"], m and (m["defauts"], m["base"])):
+                continue
+            detail = f"{m['defauts']}/{m['base']}" if m else "jamais admis"
+            if c["nom"] == "totaux-tableaux" and m:
+                diag = _diagnostic_totaux(cat[i])
+                mal = [l for l, _ in diag.values() if l]
+                if len(diag) - len(mal):
+                    fideles.append((i, len(diag) - len(mal)))
+                if not admission.au_dessus(c["nom"], (len(mal), m["base"])):
+                    continue
+                causes.update(n for l in mal for n, k in zip(("sautes", "ailleurs", "colonnes"), l) if k)
+                detail = f"{len(mal)} mal extrait(s) sur {m['base']}"
+            groupes.setdefault(c["nom"], []).append((i, detail))
     out = []
     for nom, docs in sorted(groupes.items(), key=lambda g: (g[0] != "continuite-collection", -len(g[1]), g[0])):
         ans = [cat[i].get("millesime") or 0 for i, _ in docs]
@@ -112,16 +124,34 @@ def _groupes(ids, cat):
                        and (_verification(e) or {}).get("statut") in ("conforme", "admis"))
         out.append(f"Contrôle : `{nom}`. Documents au-dessus du seuil : "
                    + ", ".join(f"`{i}` ({d})" for i, d in docs) + "."
+                   + (" Seuls les tableaux mal extraits relèvent du parseur (`resume <doc-id>… --controle "
+                      "totaux-tableaux` les marque) : " + ", ".join(
+                          f"{causes[k]} avec {nom_}" for k, nom_ in (
+                              ("sautes", "des nombres du PDF sautés"), ("ailleurs", "des cellules absentes du PDF ou déplacées"),
+                              ("colonnes", "des cellules hors de leur colonne")) if causes[k]) + "."
+                      if nom == "totaux-tableaux" else "")
                    + (" Éditions au point les plus proches : " + ", ".join(f"`{j}`" for _, j in prets[:3]) + "."
                       if prets else ""))
+    if fideles:
+        out.append("Sans agent, pour la revue de collection : totaux qui ne retombent pas mais fidèles au PDF "
+                   "(faute de la source à reconnaître, ou tableau que le contrôle lit mal) : "
+                   + ", ".join(f"`{i}` ({n})" for i, n in fideles) + ".")
     return out
+
+
+def _diagnostic_totaux(entry):
+    """{tableau: (lecture, forme)} des totaux qui ne retombent pas (`outils.diagnostic_totaux`)."""
+    ctrl = json.load(open(os.path.join(doc_dir(entry), "controles.json")))
+    return outils.diagnostic_totaux(entry, ROOT, sortie.load_tables(doc_dir(entry)), ctrl.get("totaux", []),
+                                    controles.value)
 
 
 def _print_groupes(ids, cat):
     groupes = _groupes(ids, cat)
     if groupes:
-        print(f"\nAu-dessus des seuils, par contrôle : {len(groupes)} groupe(s), chacun le message d'un agent "
-              "metteur-au-point (skill nouveau-document, étape 3) :")
+        agents = [g for g in groupes if g.startswith("Contrôle")]
+        print(f"\nAu-dessus des seuils, par contrôle : {len(agents)} groupe(s), chacun le message d'un agent "
+              "metteur-au-point (skill nouveau-document, étape 3) :" if agents else "\nAucun groupe d'agent.")
         for g in groupes:
             print("  " + g)
     return groupes
@@ -222,10 +252,15 @@ def _resume_controle(entry, nom, n_max):
     lines = []
     if nom == "totaux-tableaux":
         tables = sortie.load_tables(doc_dir(entry))
+        diag = _diagnostic_totaux(entry)
         par = {}
         for e in ctrl.get("totaux", []):
-            par.setdefault(e["tableau"], []).append(e)
-        for tid, es in par.items():
+            if not e.get("reconnu"):
+                par.setdefault(e["tableau"], []).append(e)
+        mal = sum(1 for l, _ in diag.values() if l)
+        print(f"  lecture : {mal} tableau(x) mal extrait(s) (le parseur), {len(diag) - mal} fidèle(s) au PDF "
+              "(faute de la source, ou tableau que le contrôle lit mal)")
+        for tid, es in sorted(par.items(), key=lambda p: diag.get(p[0], (None,))[0] is None):
             t, e = tables.get(tid, {}), es[0]
             rows, cols = t.get("lignes", []), t.get("colonnes", [])
             row = rows[e["ligne"]] if e["ligne"] < len(rows) else []
@@ -234,7 +269,10 @@ def _resume_controle(entry, nom, n_max):
             lines.append(f"  {tid} ×{len(es)} · ligne {e['ligne']} « {lab} » · col. {e['colonne']} « {col} » : "
                          f"{e['total']} imprimé, {_nombre(e['somme'])} calculé ({e['termes']} termes)"
                          + (f" · {len(rows)} lignes, {len(t.get('en_tetes', []))} rangée(s) d'en-tête,"
-                            f" pages {t['pages'][0]}-{t['pages'][-1]}" if len(t.get("pages", [])) > 1 else ""))
+                            f" pages {t['pages'][0]}-{t['pages'][-1]}" if len(t.get("pages", [])) > 1 else "")
+                         + (f" · {outils.dire_lecture(diag[tid][0])} · écart : {diag[tid][1]}"
+                            + (" (faute probable de la source)" if diag[tid][0] is None and diag[tid][1] in outils.SOURCE_PROBABLE
+                               else "") if tid in diag else ""))
     elif nom.startswith("couverture-") and ctrl.get("couverture_par_page"):
         pages = sorted((p for p in ctrl["couverture_par_page"] if p["manquants"] or p["en_trop"]),
                        key=lambda p: -(p["manquants"] + p["en_trop"]))

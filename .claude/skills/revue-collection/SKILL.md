@@ -48,6 +48,7 @@ La relecture trouve ce qu'aucun contrôle ne voit. Elle se fait ici, une fois pa
 
 Seule la revue voit plusieurs documents à la fois : c'est ici qu'on retire.
 - `lpa38 regles` : une règle marquée `?` (une ou deux actions dans tout le corpus) se retire, remplacée au besoin par une correction ou un signalement `defaut`. Plusieurs règles pour un même concept : un agent `metteur-au-point` neuf les fond en une seule.
+- Les totaux fidèles au PDF qui ne retombent pas (dernière ligne de `build`, et `resume <doc-id>… --controle totaux-tableaux`) : une forme d'écart de la source (`un-chiffre`, `chiffres-intervertis`, `un-signe`, `arrondi`) se vérifie sur la page puis se reconnaît (`lpa38 signaler`, nature `source` avec `controle`) ; une forme de lecture (`une-ligne-en-trop`, `une-ligne-en-moins`, `une-ligne-sur-deux`, `multiple`) qui revient dans plusieurs éditions est un tableau que le contrôle lit mal : un agent `metteur-au-point` neuf, sur `lpa38/controles.py`, avec le compte des écarts qu'il reclasse.
 - Un signalement sur lequel personne ne peut agir (ni règle, ni correction, ni question) se retire.
 
 ## 5. Vérifier les statuts

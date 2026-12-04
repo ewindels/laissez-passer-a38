@@ -24,7 +24,7 @@ Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/pyt
 .venv/bin/python -m lpa38 resume <doc-id>… --controle <nom>
 ```
 
-Une commande pour toutes les éditions du groupe : la mesure de chacune face au seuil, puis ses défauts, un par ligne (`--max 30` par document). Pour `totaux-tableaux`, un tableau par ligne : intitulé de la ligne, en-tête de la colonne, total imprimé et calculé ; pour `couverture-*`, les pages qui perdent ou ajoutent le plus de caractères. **N'écris pas de script pour lire `controles.json` ou `tableaux.jsonl`** : si `resume --controle` ne suffit pas, dis-le dans ton dernier message. Les contrôles, leur sens et leurs seuils : `docs/format.md`, section 10 (lis seulement cette section).
+Une commande pour toutes les éditions du groupe : la mesure de chacune face au seuil, puis ses défauts, un par ligne (`--max 30` par document). Pour `totaux-tableaux`, un tableau par ligne : intitulé de la ligne, en-tête de la colonne, total imprimé et calculé, puis sa **lecture** (mal extrait : nombres du PDF sautés, cellules absentes ou déplacées, hors de leur colonne ; ou fidèle au PDF) et la forme de l'écart (`un-chiffre`, `un-signe`, `une-ligne-en-trop`…). Les tableaux mal extraits viennent d'abord : ce sont les seuls qui relèvent du parseur. **Laisse les tableaux fidèles au PDF** : ni règle, ni signalement, la revue de collection les reprend ; pour `couverture-*`, les pages qui perdent ou ajoutent le plus de caractères. **N'écris pas de script pour lire `controles.json` ou `tableaux.jsonl`** : si `resume --controle` ne suffit pas, dis-le dans ton dernier message. Les contrôles, leur sens et leurs seuils : `docs/format.md`, section 10 (lis seulement cette section).
 
 **Pour examiner une page**, n'écris pas de script : `lpa38 page <doc-id> <n> [--pdf] [--complet]`. `--spans` donne chaque ligne avec sa position, sa taille et sa police, `--filets` les traits dessinés, et `--y 300-520` limite les deux à une bande. Pour un bloc : `lpa38 voir <doc-id> <bloc> [champ]`.
 
@@ -50,7 +50,7 @@ Pour chaque passe ou règle :
 
 ## 3. Signaler le reste
 
-Ce que tu ne règles pas va dans `signalements/<doc-id>.jsonl`, dans le document que tu traites. **Chaque édition que tu laisses au-dessus du seuil a au moins un signalement** qui dit pourquoi : `defaut` pour un mécanisme que tu n'as pas eu le temps de régler, `source` pour une faute d'addition de la source (le total imprimé ne retombe pas, et les cellules sont celles du PDF). Rien ne reste seulement dans ton dernier message. Un appel par document :
+Ce que tu ne règles pas va dans `signalements/<doc-id>.jsonl`, dans le document que tu traites. **Chaque édition que tu laisses au-dessus du seuil a au moins un signalement** qui dit pourquoi : `defaut` pour un mécanisme que tu n'as pas eu le temps de régler, `source` pour une faute d'addition de la source que tu as vérifiée sur la page. Rien ne reste seulement dans ton dernier message. Un appel par document :
 
 ```bash
 mkdir -p dist/tmp && cat > dist/tmp/sig-<doc-id>.jsonl <<'J'

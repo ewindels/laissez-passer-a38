@@ -127,6 +127,123 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
     return 0
 
 
+# ---------------------------------------------------------------- totaux qui ne retombent pas
+
+_MOINS = str.maketrans({"\u2212": "-", "\u2013": "-"})
+_NOMBRE = re.compile(r"[+\-\u2212\u2013]?\s?(?:\d{1,3}(?:\s\d{3})+|\d+)(?:,\d+)?")
+
+
+def _chiffres(x):
+    """Un nombre écrit réduit à ses chiffres, sans signe (« - 1 234,5 » -> « 1234.5 ») ; None sous deux chiffres."""
+    x = re.sub(r"[\s\u00a0\u202f]", "", x.translate(_MOINS)).lstrip("+-").replace(",", ".")
+    return x if sum(ch.isdigit() for ch in x) >= 2 else None
+
+
+def _nombres_pdf(page, rect):
+    """Les nombres seuls dans leur cellule du PDF, dans l'ordre de lecture : (chiffres, x0, x1). Une cellule :
+    les mots d'une même ligne à moins de 4,5 pt l'un de l'autre (« SA 81 » n'est pas un nombre)."""
+    import pymupdf
+    words = sorted((w for w in page.get_text("words") if pymupdf.Rect(w[:4]).intersects(rect)),
+                   key=lambda w: (round(w[3]), w[0]))
+    cellules, last = [], None
+    for w in words:
+        if last and abs(w[3] - last[3]) < 1.5 and w[0] - last[2] < 4.5:
+            cellules[-1].append(w)
+        else:
+            cellules.append([w])
+        last = w
+    return [(v, c[0][0], c[-1][2]) for c in cellules
+            if _NOMBRE.fullmatch(x := " ".join(w[4] for w in c)) and (v := _chiffres(x))]
+
+
+def lecture_tableau(t, doc):
+    """Les nombres des cellules de `t` sont-ils ceux du PDF, dans le même ordre et dans leur colonne ?
+    None si oui ; sinon (nombres du PDF sautés au milieu du tableau, cellules absentes du PDF ou pas à leur
+    place, cellules hors de l'alignement de leur colonne). Un tableau sur plusieurs pages se lit jusqu'en bas
+    de sa première page, puis sur les pages suivantes, sans leur haut ni leur bas (en-tête, numéro de page)."""
+    import pymupdf
+    pdf = []
+    for k, p in enumerate(t.get("pages") or []):
+        pg = doc[p - 1]
+        r = pymupdf.Rect(t["bbox"]) if k == 0 else pymupdf.Rect(0, pg.rect.y1 * 0.06, pg.rect.x1, pg.rect.y1)
+        if k or len(t["pages"]) > 1:
+            r.y1 = pg.rect.y1 * 0.94
+        pdf += _nombres_pdf(pg, r)
+    cel = [(v, i, j) for i, r in enumerate(t["lignes"]) for j, c in enumerate(r)
+           if _NOMBRE.fullmatch(x := (c or "").strip()) and (v := _chiffres(x))]
+    blocs = [m for m in difflib.SequenceMatcher(None, [x[0] for x in pdf], [x[0] for x in cel],
+                                                autojunk=False).get_matching_blocks() if m.size]
+    if not blocs:
+        return (0, len(cel), 0) if cel else None
+    vus = sum(m.size for m in blocs)
+    sautes, ailleurs = (blocs[-1].a + blocs[-1].size - blocs[0].a) - vus, len(cel) - vus
+    cols = collections.defaultdict(list)
+    for m in blocs:
+        for k in range(m.size):
+            cols[cel[m.b + k][2]].append(pdf[m.a + k][1:])
+    decales = 0
+    for xs in cols.values():
+        if len(xs) >= 3:
+            x0, x1 = sorted(x[0] for x in xs)[len(xs) // 2], sorted(x[1] for x in xs)[len(xs) // 2]
+            decales += sum(1 for a, b in xs if b < x0 - 1 or a > x1 + 1)
+    return (sautes, ailleurs, decales) if sautes or ailleurs or decales else None
+
+
+def forme_ecart(e, t, value):
+    """La forme de l'écart entre le total imprimé et la somme calculée, qui oriente vers sa cause :
+    une faute de la source (`arrondi`, `un-chiffre`, `chiffres-intervertis`, `un-signe`) ou une lecture du
+    tableau par le contrôle (`une-ligne-en-trop`, `une-ligne-en-moins`, `une-ligne-sur-deux`, `multiple`)."""
+    tv, s, j = value(e["total"]), e["somme"], e["colonne"]
+    d = tv - s
+    col = [value(r[j]) if j < len(r) else None for r in t["lignes"]]
+    vals = [v for k, v in enumerate(col) if v and k != e["ligne"]]
+    if abs(d) <= max(3, e["termes"]):
+        return "arrondi"
+    if any(abs(abs(d) - 2 * abs(v)) <= 1 for v in vals):
+        return "un-signe"
+    if any(abs(abs(d) - abs(v)) <= 1 for v in vals):
+        return "une-ligne-en-trop" if d < 0 else "une-ligne-en-moins"
+    dessus = col[:e["ligne"]]
+    for par in (0, 1):
+        vs = [v for k, v in enumerate(dessus) if (e["ligne"] - 1 - k) % 2 == par and v is not None]
+        if len(vs) >= 2 and abs(sum(vs) - tv) <= max(1, len(vs) / 2):
+            return "une-ligne-sur-deux"
+    for a, b in ((tv, s), (s, tv)):
+        if b and round(a / b) >= 2 and abs(a / b - round(a / b)) < 1e-3:
+            return "multiple"
+    ad = abs(round(d))
+    if ad and len(str(ad).rstrip("0")) == 1:
+        return "un-chiffre"
+    if sorted(str(abs(round(tv)))) == sorted(str(abs(round(s)))):
+        return "chiffres-intervertis"
+    return "autre"
+
+
+SOURCE_PROBABLE = {"arrondi", "un-chiffre", "chiffres-intervertis", "un-signe"}
+
+
+def diagnostic_totaux(entry, root, tables, ecarts, value):
+    """Pour chaque tableau dont un total ne retombe pas (écarts non reconnus) : {tableau: (lecture, forme)},
+    `lecture` celle de `lecture_tableau`, `forme` celle du premier écart du tableau. Un tableau fidèle au PDF
+    (lecture None) ne relève pas du parseur : faute de la source, ou tableau que le contrôle lit mal."""
+    import pymupdf
+    doc = pymupdf.open(depot.source_path(root, entry["fichier_local"]))
+    out = {}
+    for e in ecarts:
+        if e.get("reconnu") or e["tableau"] in out or e["tableau"] not in tables:
+            continue
+        t = tables[e["tableau"]]
+        out[e["tableau"]] = (lecture_tableau(t, doc), forme_ecart(e, t, value))
+    return out
+
+
+def dire_lecture(l):
+    if l is None:
+        return "fidèle au PDF"
+    noms = ("nombre(s) du PDF sauté(s)", "cellule(s) absente(s) du PDF ou déplacée(s)", "cellule(s) hors de leur colonne")
+    return "mal extrait : " + ", ".join(f"{n} {nom}" for n, nom in zip(l, noms) if n)
+
+
 # ---------------------------------------------------------------- diff-corpus
 
 def _window(a, b, before=30, after=50):
