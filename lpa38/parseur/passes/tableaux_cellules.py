@@ -12,9 +12,18 @@ from ..texte import clean_cell, join_lines
 AMOUNT_MIN_GAP = 30.0  # au moins, entre le bord gauche de la cellule et un montant aligné à droite
 
 
-def nested_cells(t, rows):
-    """Cellule fusionnée relue : vide une cellule contenue dans une cellule plus grande dont elle
-    recopie des lignes entières."""
+def _contains(o, c):
+    return o != c and o[0] <= c[0] + 1 and o[2] >= c[2] - 1 and o[1] <= c[1] + 1 and o[3] >= c[3] - 1
+
+
+def _in_box(box, x, y):
+    return box[0] - 1 <= x <= box[2] + 1 and box[1] - 1 <= y <= box[3] + 1
+
+
+def nested_cells(t, rows, body_lines=()):
+    """Cellule fusionnée relue : quand une cellule englobe plusieurs sous-cellules remplies, ne garde
+    dans l'englobante que le texte hors des sous-cellules ; sinon, vide une cellule contenue dans une
+    cellule plus grande dont elle recopie des lignes entières."""
     grid = cell_columns(t, rows)
     if grid is None:
         return rows
@@ -26,15 +35,31 @@ def nested_cells(t, rows):
     at = {(ys.index(round(c[1], 1)), xs.index(round(c[0], 1))): c for c in cells}
     cell_lines = lambda i, j: [" ".join(l.split()) for l in (raw[i][j] or "").split("\n") if l.strip()]
     emptied = 0
+    trimmed = set()
+    if body_lines:
+        for (h, k), o in at.items():
+            if not rows[h][k]:
+                continue
+            inners = [(i, j, c) for (i, j), c in at.items() if (i, j) != (h, k) and rows[i][j] and _contains(o, c)]
+            if len({j for _, j, _ in inners}) >= 2:
+                kept = [l for l in body_lines
+                        if _in_box(o, mid_x(l), mid_y(l))
+                        and not any(_in_box(c, mid_x(l), mid_y(l)) for _, _, c in inners)]
+                text = clean_cell(join_lines([l["text"] for l in kept]))
+                if text != rows[h][k]:
+                    rows[h][k] = text
+                    trimmed.add((h, k))
+                    emptied += 1
     for (i, j), c in at.items():
         inner = cell_lines(i, j)
         if not rows[i][j] or not inner:
             continue
         for (h, k), o in at.items():
+            if (h, k) in trimmed:
+                continue
             outer = cell_lines(h, k)
-            if (h, k) != (i, j) and o != c and rows[h][k] \
-                    and any(outer[n:n + len(inner)] == inner for n in range(len(outer))) \
-                    and o[0] <= c[0] + 1 and o[2] >= c[2] - 1 and o[1] <= c[1] + 1 and o[3] >= c[3] - 1:
+            if (h, k) != (i, j) and rows[h][k] and _contains(o, c) \
+                    and any(outer[n:n + len(inner)] == inner for n in range(len(outer))):
                 rows[i][j] = ""
                 emptied += 1
                 break
@@ -189,7 +214,7 @@ def spanning_group_rows(t, rows, body_lines, segments):
 # Adaptateurs de passes sur `Grille`
 
 def passe_cellules_fusionnees(g):
-    g.rows = nested_cells(g.table, g.rows)
+    g.rows = nested_cells(g.table, g.rows, g.body_lines)
 
 
 def passe_colonne_montants(g):
