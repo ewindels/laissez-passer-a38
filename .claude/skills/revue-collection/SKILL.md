@@ -12,14 +12,14 @@ Tu orchestres : les règles se font dans des agents `metteur-au-point`, un par d
 ## 1. L'inventaire
 
 ```bash
-.venv/bin/python -m lpa38 build | grep -v "^   ·"
+.venv/bin/python -m lpa38 build <doc-id>…
 .venv/bin/python -m lpa38 signalements <doc-id>… --nature defaut
 .venv/bin/python -m lpa38 signalements <doc-id>… --nature question
 ```
 
-`build` donne le statut de chaque document et ses contrôles en avertissement : ceux d'un document `admis` sont les contrôles admis. Sans `<doc-id>`, tout le corpus. Fais la liste du travail, du plus rentable au moins rentable :
+`build` donne en entier les documents `brut` (et ceux dont le statut a changé), puis, pour les autres, chaque contrôle admis avec la liste de ses documents ; il finit par les groupes des documents `brut`, par contrôle. Le détail d'un contrôle, pour plusieurs documents : `resume <doc-id>… --controle <nom>`. Sans `<doc-id>`, tout le corpus. Fais la liste du travail, du plus rentable au moins rentable :
 
-0. **Les documents `brut`** que l'entrée a laissés : leurs contrôles au-dessus des seuils (ligne `admission`), regroupés par contrôle. Chaque groupe est un défaut qui revient.
+0. **Les documents `brut`** que l'entrée a laissés : les groupes par contrôle à la fin de `build`. Chaque groupe est un défaut qui revient.
 1. **Ce qui revient** : une étiquette `defaut`, ou un même contrôle admis, dans **plusieurs documents**. C'est le cœur de la revue.
 2. **Les questions** (nature `question`) : regroupe-les et pose-les à l'humain **en une seule fois**, avec, pour chacune, les documents touchés et les options. N'attends pas sa réponse pour avancer : traite ses réponses à la fin (étape 6).
 3. **Ce qui n'agit qu'une fois** (une page, un tableau) : on le laisse signalé. On n'écrit une règle que la deuxième fois qu'on croise un cas.
@@ -55,7 +55,7 @@ Seule la revue voit plusieurs documents à la fois : c'est ici qu'on retire.
 Les règles ont changé la sortie. Le statut se recalcule à chaque construction : rien à écrire.
 
 ```bash
-.venv/bin/python -m lpa38 build | grep -v "^   ·"
+.venv/bin/python -m lpa38 build
 .venv/bin/python -m lpa38 diff-corpus
 ```
 

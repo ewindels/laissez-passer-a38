@@ -2,6 +2,20 @@
 
 *À lire avant de modifier `lpa38/`. Elle dit où vit chaque règle, pour aller droit à la bonne fonction au lieu de parcourir tout `lpa38/parseur/`. Les numéros de ligne bougent : cherche le nom de la fonction (`grep -rn "^def nom" lpa38/`).*
 
+## Par contrôle : où regarder d'abord
+
+*Pour un agent qui part d'un contrôle au-dessus de son seuil : lis seulement cette section (`sed -n '/^## Par contrôle/,/^## Organisation/p' docs/parseur.md`), puis la ligne de la fonction choisie dans les tables plus bas (`grep -n "nom_de_fonction" docs/parseur.md`).*
+
+| Contrôle | D'abord | Puis, selon ce qu'on voit |
+| --- | --- | --- |
+| `totaux-tableaux` | `resume <doc>… --controle totaux-tableaux`, puis `voir <doc> <tableau>` : les cellules sont-elles celles du PDF ? | **Cellules justes** : le contrôle lit mal le tableau (`totaux_tableaux`, `_is_header`, `_key_rows`, `_collapse`, `_without_dont`, `_formula_rows`, `_section_rows`, dans `controles.py`), ou la source se trompe (signalement `source`). **Cellules fausses** : grille (`vertical_grid_rows`, `grid_rows`, `snap_separators` : `passes/tableaux_filets.py`), rangées (`band_rows`, `labelled_rows`, `stacked_rows`, `_extract_value_levels` : `passes/tableaux_rangees.py`), cellules (`nested_cells`, `fill_missing_cells`, `split_amount_column` : `passes/tableaux_cellules.py`), tableau sur plusieurs pages (`merge_tables_across_pages` : `recollement.py`) |
+| `couverture-texte`, `couverture-finale` | `resume <doc>… --controle couverture-finale`, puis `page <doc> <n>` sur les pages en tête | **Manquants** dans un tableau : `nested_cells`, `fill_header_cells`, `fill_missing_cells` ; hors tableau : `generic_page`, `mark_running_header` (`zones.py`). **En trop** (texte en double) : `read_tables`, `table_item` (`passes/tableaux.py`), `nested_cells`, `generic_page` (marges) |
+| `intertitres-numerotes` | `resume <doc>… --controle intertitres-numerotes` (les blocs en cause), puis `page <doc> <n> --spans` | `HeadingStyles.minor_level`, `minor_prefix`, `is_heading_line` (`titres.py`), `block_items` (`blocs.py`) ; le contrôle : `intertitres_numerotes` (`controles.py`) |
+| `en-tete-tableaux` | `resume <doc>… --controle en-tete-tableaux`, puis `voir <doc> <tableau>` | `header_row_count`, `merge_header`, `repeats_in_body` (`tableaux.py`) ; le contrôle : `en_tete_donnees` (`controles.py`) |
+| `pagination` | `page <doc> <n>` sur les pages sans bloc | `mark_running_header`, `page_offset` (`zones.py`) ; `seulement_entete` (`build.py`) |
+| `ordre-lecture`, `continuite-collection`, `rapprochement-editions` | `resume <doc>… --controle <nom>` | le parseur de collection (`collection/<collection>/`, par ex. `_parse_card`) ; la passe de collection : `passe` (`rapprochements.py`) |
+| `couverture-indicateurs` | `resume <doc>… --controle couverture-indicateurs` | `couverture_indicateurs`, `_match_indicateur_bloc` (`collection/pap_rap.py`) |
+
 ## Organisation
 
 - `lpa38/parseur/` : le parseur générique. Il ne connaît aucune collection. `source.py` (lecture PyMuPDF, filets, cache des tableaux), `modele.py` (`Grille`), `gabarits.py` (mesures de mise en page et passes désactivées par famille), `pipeline.py` (exécution ordonnée des passes et compteur), `geometrie.py` (rangées, filets verticaux, séparations de colonnes), `texte.py`, `zones.py` (en-tête, pied, décalage des pages), `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py` (le modèle de tableau), `passes/` (`tableaux.py` orchestre `PASSES_CELLULES` et les moteurs d'extraction ; `tableaux_cellules.py`, `tableaux_rangees.py`, `tableaux_filets.py`), `page.py` (`generic_page`), `recollement.py` (ce qu'un changement de page coupe), `liens.py`.

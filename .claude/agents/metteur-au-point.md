@@ -14,7 +14,9 @@ Le message te donne le travail : soit un contrôle au-dessus de son seuil dans u
 
 Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python -m lpa38 …`. Une construction complète prend quelques secondes (cache des tableaux). Pour une commande qui peut dépasser 2 minutes, donne à Bash un `timeout` de 600000.
 
-**Ton contexte coûte à chaque tour.** Chaque appel relit tout ce que tu as déjà vu. Coupe les sorties (`| head -40`, `--y 300-520`), ne lis pas un fichier en entier quand `docs/parseur.md` te dit quelle fonction lire (`sed -n '/^def nom/,/^def /p'`), ne relis pas ce que tu as déjà lu, et regroupe les commandes indépendantes dans un seul appel.
+**Ton contexte coûte à chaque tour.** Chaque appel relit tout ce que tu as déjà vu : un agent à 300 000 jetons de contexte paie dix fois plus par tour qu'un agent neuf. Coupe les sorties (`| head -40`, `--y 300-520`), ne lis pas un fichier en entier quand `docs/parseur.md` te dit quelle fonction lire (`sed -n '/^def nom/,/^def /p'`), ne relis pas ce que tu as déjà lu, et regroupe les commandes indépendantes dans un seul appel.
+
+**Ton budget : deux mécanismes, ou 40 appels d'outils.** Un mécanisme, c'est une cause du défaut (« S/Total » non reconnu, colonne fantôme, montant coupé sur deux lignes) et la règle qui la règle. Commence par celui qui touche le plus d'éditions. Au-delà du budget, même si des éditions restent au-dessus du seuil : reconstruis tout, commite, signale ce qui reste (étape 3) et rends la main. Un agent neuf reprendra le groupe, avec un contexte vide.
 
 ## 1. Voir le défaut
 
@@ -30,7 +32,7 @@ Une commande pour toutes les éditions du groupe : la mesure de chacune face au 
 
 ## 2. Une règle, seulement si elle agit souvent
 
-Avant de modifier `lpa38/`, lis `docs/parseur.md` : il dit quelle fonction gère quoi, et où mettre une nouvelle règle.
+Avant de modifier `lpa38/`, lis la section « Par contrôle » de `docs/parseur.md` (`sed -n '/^## Par contrôle/,/^## Organisation/p' docs/parseur.md`) : elle dit quelle fonction regarder pour ton contrôle. Ne lis le reste du fichier que par `grep -n` sur un nom de fonction ; « Où mettre une nouvelle règle » seulement si tu crées une passe.
 
 **Avant d'écrire une règle, compte les cas.** Le défaut touche-t-il une dizaine de documents ou toute une collection ? Si c'est un cas rare (< 10 documents) ou qu'il demanderait plus de ~50 lignes d'heuristique fragile, **ne touche pas au parseur** : passe par la vision sur la page du PDF pour écrire une correction dans `corrections/<doc-id>.jsonl` (validée automatiquement par `couverture-finale` et `totaux-tableaux`), ou signale-le (étape 3). On promeut en règle seulement lors d'une revue de collection, quand les corrections/signalements prouvent qu'un motif revient massivement. Une règle se décrit sans nommer le document, et n'a jamais de condition sur un document précis.
 
@@ -44,11 +46,11 @@ Pour chaque passe ou règle :
 3. Lis `lpa38 diff-corpus` **en entier** : la sortie de référence fait foi. Chaque changement, dans chaque document, doit améliorer la sortie ; sinon, resserre la règle. Les blocs seulement renumérotés sont comptés, pas listés. Quand la règle déplace un identifiant cité ailleurs, mets à jour les fichiers des autres documents (corrections, signalements) : c'est de l'entretien.
 4. `lpa38 regles` : une règle qui n'agit qu'une fois dans tout le corpus (marquée `?`) se retire.
 
-**Arrête-toi dès que le contrôle est sous son seuil dans tes documents** : `lpa38 build <doc-id>…` le dit (statut et ligne `admission`). Si une édition résiste après tes règles, signale-la et rends la main : un agent neuf reprendra le groupe. En revue de collection, arrête-toi quand l'étiquette est réglée partout où elle agit.
+**Arrête-toi dès que le contrôle est sous son seuil dans tes documents** : `lpa38 build <doc-id>…` le dit (statut et ligne `admission`), ou dès que ton budget est atteint. Si une édition résiste après tes règles, signale-la et rends la main : un agent neuf reprendra le groupe. En revue de collection, arrête-toi quand l'étiquette est réglée partout où elle agit.
 
 ## 3. Signaler le reste
 
-Ce que tu ne règles pas va dans `signalements/<doc-id>.jsonl`, dans le document que tu traites. Un appel par document :
+Ce que tu ne règles pas va dans `signalements/<doc-id>.jsonl`, dans le document que tu traites. **Chaque édition que tu laisses au-dessus du seuil a au moins un signalement** qui dit pourquoi : `defaut` pour un mécanisme que tu n'as pas eu le temps de régler, `source` pour une faute d'addition de la source (le total imprimé ne retombe pas, et les cellules sont celles du PDF). Rien ne reste seulement dans ton dernier message. Un appel par document :
 
 ```bash
 mkdir -p dist/tmp && cat > dist/tmp/sig-<doc-id>.jsonl <<'J'
@@ -61,4 +63,4 @@ Reprends une étiquette existante si le cas est le même (`lpa38 signalements | 
 
 ## 4. Rendre la main
 
-Ton dernier message, en cinq lignes au plus : les règles ajoutées ou élargies (fonction, nombre de cas dans le corpus), les lignes ajoutées et retirées dans `lpa38/` (`git diff --shortstat -- lpa38`), les documents qu'elles ont fait passer sous le seuil, leur effet sur les autres documents, ce qui reste au-dessus des seuils et pourquoi, les signalements ajoutés. Pas de rapport détaillé : tout est sur disque.
+Ton dernier message, en cinq lignes au plus : les règles ajoutées ou élargies (fonction, nombre de cas dans le corpus), les lignes ajoutées et retirées dans `lpa38/` (`git diff --shortstat -- lpa38`), les documents qu'elles ont fait passer sous le seuil, leur effet sur les autres documents, ce qui reste au-dessus des seuils et pourquoi (budget atteint, ou faute de la source), les signalements ajoutés. Pas de rapport détaillé : tout est sur disque.

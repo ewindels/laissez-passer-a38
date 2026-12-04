@@ -133,7 +133,7 @@ def cmd_build(ids, cat, details=False):
     Puis la passe de collection (`rapprochements.passe`) sur les collections touchées : les contrôles
     entre éditions et le statut de chaque édition. Sortie courte par défaut : les documents `brut` ou dont
     le statut diffère du corpus publié (`etat-corpus.jsonl`), avec leurs contrôles non « ok » abrégés, puis
-    le compte des autres, et les messages des agents s'il en faut. `--details` affiche tout, document par
+    le compte des autres et leurs contrôles admis, et les messages des agents s'il en faut. `--details` affiche tout, document par
     document. Rend {doc-id: (statut avant, statut après)} pour toutes les éditions des collections touchées.
     """
     t0 = time.time()
@@ -155,13 +155,16 @@ def cmd_build(ids, cat, details=False):
         statuts.update(rapprochements.passe([e for e in cat.values() if e["collection"] == col], ROOT,
                                             load_output))
     ref = _statuts_ref()
-    calmes = collections.Counter()
+    calmes, admis = collections.Counter(), {}
     for r in results:
         v = json.load(open(os.path.join(ROOT, r["out"], "document.json")))["verification"]
         r["statut"], r["controles"] = v["statut"], v["controles"]
         change = ref.get(r["id"], r["statut"]) != r["statut"]
         if not details and len(results) > 1 and r["statut"] != "brut" and not change:
             calmes[r["statut"]] += 1
+            for c in r["controles"]:
+                if c["resultat"] not in ("ok", "non-lance") and c["nom"] != "admission":
+                    admis.setdefault(c["nom"], []).append(r["id"])
             continue
         print(f"{r['id']}: {r['statut']}" + (f" (publié : {ref[r['id']]})" if change else "")
               + f" · {r['blocs']} blocs, {r['enregistrements']} enregistrements, "
@@ -176,7 +179,10 @@ def cmd_build(ids, cat, details=False):
                 print("   ·", w)
     if calmes:
         print(f"{sum(calmes.values())} autre(s) document(s), statut inchangé ("
-              + ", ".join(f"{s} {n}" for s, n in sorted(calmes.items())) + ")")
+              + ", ".join(f"{s} {n}" for s, n in sorted(calmes.items())) + ")"
+              + (" ; leurs contrôles admis (détail : resume <doc-id>… --controle <nom>) :" if admis else ""))
+        for nom, docs in sorted(admis.items(), key=lambda x: (-len(x[1]), x[0])):
+            print(f"  {nom} ({len(docs)}) : {' '.join(docs)}")
     for i, (avant, apres) in sorted(statuts.items()):
         if i not in ids and avant != apres:
             print(f"édition voisine {i} : {avant} -> {apres}")
