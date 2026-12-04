@@ -13,7 +13,7 @@ import re
 import sys
 import time
 
-from . import depot, outils, rapprochements, signalements, sortie
+from . import admission, depot, outils, rapprochements, signalements, sortie
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
 from .parseur import gabarits, source
@@ -72,13 +72,69 @@ def _build_one(entry):
             "duree": time.time() - t, "out": os.path.relpath(out, ROOT)}
 
 
+def _statuts_ref():
+    """{doc-id: statut} du corpus publié (`etat-corpus.jsonl`)."""
+    p = os.path.join(ROOT, "etat-corpus.jsonl")
+    if not os.path.exists(p):
+        return {}
+    return {d["id"]: d["statut"] for d in map(json.loads, open(p)) if "statut" in d and "id" in d}
+
+
+def _verification(entry):
+    p = os.path.join(doc_dir(entry), "document.json")
+    return json.load(open(p))["verification"] if os.path.exists(p) else None
+
+
+def _groupes(ids, cat):
+    """Les messages des agents metteur-au-point (skill nouveau-document, étape 3), un par contrôle au-dessus
+    de son seuil dans les documents `brut` de `ids` : `continuite-collection` d'abord, puis du contrôle qui
+    touche le plus de documents au moins. Les éditions au point : `conforme` ou `admis`, même collection,
+    millésimes les plus proches."""
+    groupes = {}
+    for i in ids:
+        v = _verification(cat[i])
+        if not v or v["statut"] != "brut":
+            continue
+        for c in v["controles"]:
+            if c["resultat"] in ("ok", "non-lance") or c["nom"] == "admission":
+                continue
+            m = c.get("mesure")
+            if admission.au_dessus(c["nom"], m and (m["defauts"], m["base"])):
+                groupes.setdefault(c["nom"], []).append((i, f"{m['defauts']}/{m['base']}" if m else "jamais admis"))
+    if not groupes:
+        return []
+    out = []
+    for nom, docs in sorted(groupes.items(), key=lambda g: (g[0] != "continuite-collection", -len(g[1]), g[0])):
+        ans = [cat[i].get("millesime") or 0 for i, _ in docs]
+        cols = {cat[i]["collection"] for i, _ in docs}
+        prets = sorted((min(abs((e.get("millesime") or 0) - a) for a in ans), j) for j, e in cat.items()
+                       if e["collection"] in cols and j not in dict(docs)
+                       and (_verification(e) or {}).get("statut") in ("conforme", "admis"))
+        out.append(f"Contrôle : `{nom}`. Documents au-dessus du seuil : "
+                   + ", ".join(f"`{i}` ({d})" for i, d in docs) + "."
+                   + (" Éditions au point les plus proches : " + ", ".join(f"`{j}`" for _, j in prets[:3]) + "."
+                      if prets else ""))
+    return out
+
+
+def _print_groupes(ids, cat):
+    groupes = _groupes(ids, cat)
+    if groupes:
+        print(f"\nAu-dessus des seuils, par contrôle : {len(groupes)} groupe(s), chacun le message d'un agent "
+              "metteur-au-point (skill nouveau-document, étape 3) :")
+        for g in groupes:
+            print("  " + g)
+    return groupes
+
+
 def cmd_build(ids, cat, details=False):
     """Construit les documents, en parallèle (un processus par document).
 
     Puis la passe de collection (`rapprochements.passe`) sur les collections touchées : les contrôles
-    entre éditions et le statut de chaque édition. Sortie courte par défaut : une ligne par document,
-    puis les seuls contrôles qui ne sont pas « ok » et les premiers avertissements. `--details` affiche
-    tout. Rend {doc-id: (statut avant, statut après)} pour toutes les éditions des collections touchées.
+    entre éditions et le statut de chaque édition. Sortie courte par défaut : les documents `brut` ou dont
+    le statut diffère du corpus publié (`etat-corpus.jsonl`), avec leurs contrôles non « ok » abrégés, puis
+    le compte des autres, et les messages des agents s'il en faut. `--details` affiche tout, document par
+    document. Rend {doc-id: (statut avant, statut après)} pour toutes les éditions des collections touchées.
     """
     t0 = time.time()
     jobs = [cat[i] for i in ids]
@@ -98,25 +154,91 @@ def cmd_build(ids, cat, details=False):
     for col in sorted({cat[i]["collection"] for i in ids}):
         statuts.update(rapprochements.passe([e for e in cat.values() if e["collection"] == col], ROOT,
                                             load_output))
+    ref = _statuts_ref()
+    calmes = collections.Counter()
     for r in results:
         v = json.load(open(os.path.join(ROOT, r["out"], "document.json")))["verification"]
         r["statut"], r["controles"] = v["statut"], v["controles"]
-        print(f"{r['id']}: {r['statut']} · {r['blocs']} blocs, {r['enregistrements']} enregistrements, "
+        change = ref.get(r["id"], r["statut"]) != r["statut"]
+        if not details and len(results) > 1 and r["statut"] != "brut" and not change:
+            calmes[r["statut"]] += 1
+            continue
+        print(f"{r['id']}: {r['statut']}" + (f" (publié : {ref[r['id']]})" if change else "")
+              + f" · {r['blocs']} blocs, {r['enregistrements']} enregistrements, "
               f"{len(r['warnings'])} avertissements, {r['duree']:.1f}s -> {r['out']}")
         for c in r["controles"]:
             if details or c["resultat"] not in ("ok", "non-lance"):
-                print(f"  [{c['resultat']}] {c['nom']} : {c['detail']}")
-        shown = r["warnings"] if details else r["warnings"][:5]
-        for w in shown:
-            print("   ·", w)
-        if len(shown) < len(r["warnings"]):
-            print(f"   · … {len(r['warnings']) - len(shown)} de plus (--details)")
+                d = c["detail"] if details or c["nom"] == "admission" or len(c["detail"]) <= 160 else \
+                    c["detail"][:160] + f"… (resume <doc-id> --controle {c['nom']})"
+                print(f"  [{c['resultat']}] {c['nom']} : {d}")
+        if details:
+            for w in r["warnings"]:
+                print("   ·", w)
+    if calmes:
+        print(f"{sum(calmes.values())} autre(s) document(s), statut inchangé ("
+              + ", ".join(f"{s} {n}" for s, n in sorted(calmes.items())) + ")")
     for i, (avant, apres) in sorted(statuts.items()):
         if i not in ids and avant != apres:
             print(f"édition voisine {i} : {avant} -> {apres}")
     if len(results) > 1:
         print(f"{len(results)} documents en {time.time() - t0:.1f}s")
+    _print_groupes(list(ids) + [i for i, (avant, apres) in sorted(statuts.items())
+                                if apres == "brut" != avant and i not in ids], cat)
     return statuts
+
+
+def _nombre(x):
+    """Un nombre calculé, écrit comme un montant imprimé : « 171 131 025 », « 190,65 »."""
+    s = f"{x:,.2f}".replace(",", " ").replace(".", ",")
+    return s[:-3] if s.endswith(",00") else s
+
+
+def _resume_controle(entry, nom, n_max):
+    """Un contrôle d'un document : sa mesure et son seuil, puis ses défauts. `totaux-tableaux` : un tableau
+    par ligne, avec l'intitulé de la ligne et l'en-tête de la colonne du premier écart ; `couverture-*` :
+    les pages qui perdent ou ajoutent le plus de caractères ; les autres : le détail du contrôle."""
+    v = _verification(entry)
+    if v is None:
+        print(f"{entry['id']} : pas construit")
+        return
+    c = next((c for c in v["controles"] if c["nom"] == nom), None)
+    if c is None:
+        sys.exit(f"contrôle inconnu : {nom} (connus : {', '.join(x['nom'] for x in v['controles'])})")
+    m = c.get("mesure")
+    mesure = "" if c["resultat"] in ("ok", "non-lance") else " · " + (
+        f"{m['defauts']}/{m['base']}, seuil {m['seuil']:.1%}, "
+        + ("au-dessus" if admission.au_dessus(nom, (m["defauts"], m["base"])) else "sous le seuil")
+        if m else "jamais admis")
+    print(f"{entry['id']} · {v['statut']} · {nom} : {c['resultat']}{mesure}")
+    if c["resultat"] in ("ok", "non-lance"):
+        return
+    ctrl = json.load(open(os.path.join(doc_dir(entry), "controles.json")))
+    lines = []
+    if nom == "totaux-tableaux":
+        tables = sortie.load_tables(doc_dir(entry))
+        par = {}
+        for e in ctrl.get("totaux", []):
+            par.setdefault(e["tableau"], []).append(e)
+        for tid, es in par.items():
+            t, e = tables.get(tid, {}), es[0]
+            rows, cols = t.get("lignes", []), t.get("colonnes", [])
+            row = rows[e["ligne"]] if e["ligne"] < len(rows) else []
+            lab = next((x for x in row if x), "")[:40]
+            col = cols[e["colonne"]][:30] if e["colonne"] < len(cols) else ""
+            lines.append(f"  {tid} ×{len(es)} · ligne {e['ligne']} « {lab} » · col. {e['colonne']} « {col} » : "
+                         f"{e['total']} imprimé, {_nombre(e['somme'])} calculé ({e['termes']} termes)"
+                         + (f" · {len(rows)} lignes, {len(t.get('en_tetes', []))} rangée(s) d'en-tête,"
+                            f" pages {t['pages'][0]}-{t['pages'][-1]}" if len(t.get("pages", [])) > 1 else ""))
+    elif nom.startswith("couverture-") and ctrl.get("couverture_par_page"):
+        pages = sorted((p for p in ctrl["couverture_par_page"] if p["manquants"] or p["en_trop"]),
+                       key=lambda p: -(p["manquants"] + p["en_trop"]))
+        lines = [f"  p{p['page']} : {p['manquants']} manquant(s), {p['en_trop']} en trop sur {p['caracteres']}"
+                 for p in pages]
+    else:
+        lines = ["  " + c["detail"]]
+    print("\n".join(lines[:n_max]))
+    if len(lines) > n_max:
+        print(f"  … {len(lines) - n_max} de plus (--max)")
 
 
 def cmd_resume(entry, anomalies=False):
@@ -347,9 +469,20 @@ def cmd_ingerer(a, cat):
     ok = [i for i in ids if i not in echecs]
     changes = _quiet(cmd_build, ok, cat)[0] if ok else {}
     statuts = {}
+    a_completer = collections.defaultdict(list)
     for doc_id in ok:
         statuts[doc_id], lines = _compte_rendu(cat[doc_id])
-        print("\n".join(lines if len(ids) == 1 else [l for l in lines if not l.startswith("coquilles")]))
+        if len(ids) == 1:
+            print("\n".join(lines))
+            continue
+        # plusieurs éditions : la ligne du document et celle de l'admission ; « à compléter » à la fin
+        for l in lines:
+            if l.startswith("  à compléter : "):
+                a_completer[l[len("  à compléter : "):]].append(doc_id)
+            elif not l.startswith(("coquilles", "  [")) or l.startswith("  [avertissement] admission"):
+                print(l)
+    for champs, docs in sorted(a_completer.items()):
+        print(f"à compléter : {champs} ({len(docs)} document(s)" + (f" : {' '.join(docs)})" if len(docs) < len(ok) else ")"))
     for i, (avant, apres) in sorted(changes.items()):
         if i not in statuts and avant != apres:
             print(f"  édition voisine {i} : {avant} -> {apres}")
@@ -363,7 +496,7 @@ def cmd_ingerer(a, cat):
             print("brut : " + " ".join(sorted(par["brut"])))
     bruts = [i for i, s in statuts.items() if s == "brut"]
     if bruts:
-        print("Au-dessus des seuils : il faut un agent (skill nouveau-document, étape 3).")
+        _print_groupes(bruts, cat)
     elif not echecs:
         print("Rien d'autre à faire. Ce qui reste est dans les signalements, pour la revue de collection.")
     return 1 if bruts or echecs else 0
@@ -544,9 +677,14 @@ def main(argv=None):
     c.add_argument("--depuis", metavar="doc-id", help="l'édition qui sert de modèle au catalogue")
     cmd("site", "génère le site HTML dans dist/site/",
         tous(lambda es, a: build_site(es, ROOT)), "*")
-    c = cmd("resume", "structure d'un document construit : plan, tableaux, notes, contrôles",
-            lambda a, cat: cmd_resume(cat[a.doc_id], a.anomalies), "1")
+    c = cmd("resume", "structure d'un ou plusieurs documents construits : plan, tableaux, notes, contrôles ; "
+            "avec --controle, un seul contrôle et ses défauts, pour toutes les éditions d'un groupe",
+            lambda a, cat: [_resume_controle(cat[i], a.controle, a.max) if a.controle
+                            else cmd_resume(cat[i], a.anomalies) for i in a.doc_ids] and 0, "+")
     c.add_argument("--anomalies", action="store_true", help="seulement ce qui demande un examen")
+    c.add_argument("--controle", metavar="nom", help="un contrôle (totaux-tableaux, couverture-finale…) : "
+                   "sa mesure, et ses défauts un par ligne")
+    c.add_argument("--max", type=int, default=30, metavar="n", help="avec --controle : lignes par document")
     c = cmd("page", "une page : couverture (caractères manquants ou en trop), blocs, tableaux", cmd_page, "1")
     c.add_argument("n", type=int)
     c.add_argument("--pdf", action="store_true", help="ajoute le texte brut du PDF")

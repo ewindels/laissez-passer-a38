@@ -126,8 +126,9 @@
 | Correction d'un titre de fiche reportée sur l'`intitule` de l'enregistrement (`sources.titre`) | `corrections.py` (`apply`, `_report_on_records`) |
 | Correction d'un champ de fiche reportée sur l'enregistrement (`sources.champs`, `champs_suite`), puis `entite` recalculée | `corrections.py` (`_report_champs`), parseur de collection : `rederiver` (`collection/vm_t2/__init__.py`) |
 | Commandes `page`, `diff-corpus`, `regles` ; entrée du catalogue pour `ingerer` | `outils.py` |
-| Commande `ingerer` | `__main__.py` (`cmd_ingerer`) |
-| Statut (`conforme`, `admis`, `brut`) : seuils des contrôles | `admission.py` |
+| Commande `ingerer` ; sortie courte de `build` (statut comparé à `etat-corpus.jsonl`) ; groupes par contrôle, messages des agents metteur-au-point (`_groupes`) | `__main__.py` (`cmd_ingerer`, `cmd_build`, `_groupes`) |
+| Commande `resume`, et `--controle` : un contrôle et ses défauts, pour plusieurs documents | `__main__.py` (`cmd_resume`, `_resume_controle`) |
+| Statut (`conforme`, `admis`, `brut`) : seuils des contrôles, contrôle au-dessus de son seuil (`au_dessus`) | `admission.py` |
 | Signalements (`signaler`, `signalements`), leur contrôle, écarts reconnus (`reconnus`) | `signalements.py` |
 
 ## Séries

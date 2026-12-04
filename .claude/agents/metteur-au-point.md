@@ -19,14 +19,14 @@ Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/pyt
 ## 1. Voir le défaut
 
 ```bash
-.venv/bin/python -m lpa38 resume <doc-id> --anomalies | head -60
+.venv/bin/python -m lpa38 resume <doc-id>… --controle <nom>
 ```
 
-Les contrôles, leur sens et leurs seuils : `docs/format.md`, section 10 (lis seulement cette section). `controles.json` donne, page par page, les caractères manquants (`manquants_car`) et en trop (`en_trop_car`).
+Une commande pour toutes les éditions du groupe : la mesure de chacune face au seuil, puis ses défauts, un par ligne (`--max 30` par document). Pour `totaux-tableaux`, un tableau par ligne : intitulé de la ligne, en-tête de la colonne, total imprimé et calculé ; pour `couverture-*`, les pages qui perdent ou ajoutent le plus de caractères. **N'écris pas de script pour lire `controles.json` ou `tableaux.jsonl`** : si `resume --controle` ne suffit pas, dis-le dans ton dernier message. Les contrôles, leur sens et leurs seuils : `docs/format.md`, section 10 (lis seulement cette section).
 
 **Pour examiner une page**, n'écris pas de script : `lpa38 page <doc-id> <n> [--pdf] [--complet]`. `--spans` donne chaque ligne avec sa position, sa taille et sa police, `--filets` les traits dessinés, et `--y 300-520` limite les deux à une bande. Pour un bloc : `lpa38 voir <doc-id> <bloc> [champ]`.
 
-**Plusieurs éditions d'une collection ?** Commence par l'édition la plus proche d'une édition au point : sa mise en page diffère le moins. Après chaque règle, regarde ce qu'elle fait aux autres (`lpa38 build <doc-id>… | grep -v "^   ·"`) avant d'ouvrir leurs pages. Si un groupe d'éditions a une autre mise en page, la règle peut être une mesure de profil (`docs/parseur.md`), une variante de la collection, ou une nouvelle collection inscrite dans `lpa38/collection/__init__.py` et donnée dans le champ `parseur` de ces éditions du catalogue.
+**Plusieurs éditions d'une collection ?** Commence par l'édition la plus proche d'une édition au point : sa mise en page diffère le moins. Après chaque règle, regarde ce qu'elle fait aux autres (`lpa38 build <doc-id>…`) avant d'ouvrir leurs pages. `build` n'affiche en entier que les documents `brut` ou dont le statut a changé par rapport au corpus publié ; les autres tiennent en une ligne. Si un groupe d'éditions a une autre mise en page, la règle peut être une mesure de profil (`docs/parseur.md`), une variante de la collection, ou une nouvelle collection inscrite dans `lpa38/collection/__init__.py` et donnée dans le champ `parseur` de ces éditions du catalogue.
 
 ## 2. Une règle, seulement si elle agit souvent
 

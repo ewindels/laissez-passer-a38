@@ -38,6 +38,15 @@ SEUILS = {
 ISOLE_ADMIS = {"intertitres-numerotes", "en-tete-tableaux"}
 
 
+def au_dessus(nom, m):
+    """Le contrôle `nom` en avertissement, de mesure (défauts, base) ou None, empêche-t-il l'admission ?"""
+    seuil = SEUILS.get(nom)
+    if seuil is None or m is None:
+        return True
+    d, base = m
+    return not base or (d / base >= seuil and not (d == 1 and nom in ISOLE_ADMIS))
+
+
 def statut(checks, mesures):
     """(statut, contrôle `admission` ou None). Ajoute `mesure` aux contrôles en avertissement."""
     open_ = [c for c in checks if c["resultat"] not in ("ok", "non-lance")]
@@ -51,7 +60,7 @@ def statut(checks, mesures):
             continue
         d, base = m
         c["mesure"] = {"defauts": d, "base": base, "seuil": seuil}
-        if not base or (d / base >= seuil and not (d == 1 and nom in ISOLE_ADMIS)):
+        if au_dessus(nom, m):
             problemes.append(f"{nom} : {d}/{base}, au-dessus du seuil de {seuil:.1%}")
         else:
             ok.append(f"{nom} ({d}/{base})")

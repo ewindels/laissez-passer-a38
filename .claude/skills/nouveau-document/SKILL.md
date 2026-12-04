@@ -35,13 +35,13 @@ Pour chaque document, la commande le construit (la construction corrige d'office
 
 ## 3. Seulement pour les documents `brut` : les `metteur-au-point`
 
-**Regroupe par contrôle**, pas par document : pour chaque contrôle au-dessus de son seuil (la ligne `admission` de chaque document `brut`), la liste des documents touchés. Traite d'abord `continuite-collection` (des fiches non lues changent tous les autres contrôles), puis les autres, du contrôle qui touche le plus de documents au moins.
-
-Pour chaque groupe, lance **un** agent neuf, outil Agent, `subagent_type: "metteur-au-point"`, au premier plan, **l'un après l'autre** (deux agents en même temps se gêneraient dans `lpa38/`). Son message, en quelques lignes :
+`ingerer` (et `build`) finit par les groupes, **par contrôle** et non par document, dans l'ordre où les traiter (`continuite-collection` d'abord : des fiches non lues changent tous les autres contrôles ; puis du contrôle qui touche le plus de documents au moins). Chaque groupe est déjà le message de son agent :
 
 > Contrôle : `<nom>`. Documents au-dessus du seuil : `<doc-id>` (<détail>), `<doc-id>` (<détail>)… Éditions au point les plus proches : `<doc-id>`.
 
-Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, et signale le reste. Quand il a rendu la main, regarde le statut de **tous** les documents encore `brut` (la construction le recalcule), puis refais les groupes : une règle en règle souvent plusieurs.
+N'écris pas de script pour lire les statuts : la sortie d'`ingerer` les donne. Pour chaque groupe, lance **un** agent neuf, outil Agent, `subagent_type: "metteur-au-point"`, au premier plan, **l'un après l'autre** (deux agents en même temps se gêneraient dans `lpa38/`), avec ce message tel quel.
+
+Il écrit les règles qui ramènent ce contrôle sous son seuil dans ces documents, et signale le reste. Quand il a rendu la main, reconstruis **tous** les documents encore `brut` (`lpa38 build <doc-id>…`) : la sortie redonne les groupes, car une règle en règle souvent plusieurs.
 
 **Ne reprends jamais un agent** avec SendMessage. Un groupe qu'un agent n'a pas fait baisser ne se relance pas : ses documents restent `brut`, avec la raison qu'il donne. Ce qu'un agent laisse (une question pour l'humain, un chantier du format, un défaut non réglé) est dans les signalements (`question`, `defaut`) : la revue de collection s'en chargera.
 
