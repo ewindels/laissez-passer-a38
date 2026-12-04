@@ -1,6 +1,43 @@
 {
   "description": "Correspondances de la série indicateurs-performance (PAP et RAP), écrites à la main avec leur source : renommages de sous-indicateurs, migrations entre programme et mission, ruptures, écarts reconnus (rapprochement-pap-rap, valeurs-non-lues). Lues par lpa38 series. Voir docs/format.md, section 9.",
-  "renommages": [],
+  "renommages": [
+    {
+      "de": "ind:p172:depense-de-r-d-privee-supplementaire-par-euro-de-credit-d-impot-recherche",
+      "vers": "ind:p172:depenses-de-r-d-privee-supplementaires-par-euro-de-credit-d-impot-recherche",
+      "millesime": 2009,
+      "source": [
+        "plf-2008-pap-recherche#p215-t669",
+        "plf-2012-pap-recherche#p257-t627"
+      ],
+      "pourquoi": "Variante singulier/pluriel du même sous-indicateur du P172 (« Dépense … supplémentaire » en 2008, « Dépenses … supplémentaires » à partir de 2012).",
+      "auteur": "agent",
+      "date": "2026-12-04"
+    },
+    {
+      "de": "ind:p172:depense-de-r-d-privee-supplementaires-par-euro-de-credit-d-impot-recherche",
+      "vers": "ind:p172:depenses-de-r-d-privee-supplementaires-par-euro-de-credit-d-impot-recherche",
+      "millesime": 2012,
+      "source": [
+        "plf-2009-pap-recherche#p227-t452",
+        "plf-2012-pap-recherche#p257-t627"
+      ],
+      "pourquoi": "Coquille d'accord dans la source (« Dépense … supplémentaires » en 2009–2011) corrigée en « Dépenses … supplémentaires » à partir de 2012.",
+      "auteur": "agent",
+      "date": "2026-12-04"
+    },
+    {
+      "de": "ind:p172:depenses-de-r-d-privee-supplementaires-par-euro-de-credit-d-impot-recherche-2",
+      "vers": "ind:p172:depenses-de-r-d-privee-supplementaires-par-euro-de-credit-d-impot-recherche",
+      "millesime": 2013,
+      "source": [
+        "plr-2013-rap-recherche#p243-t264",
+        "plr-2013-rap-recherche#p243-t632"
+      ],
+      "pourquoi": "Deuxième tableau (volet A2, nouvelle étude d'impact) imprimé sous le même intitulé dans le même indicateur 3.3 du RAP 2013.",
+      "auteur": "agent",
+      "date": "2026-12-04"
+    }
+  ],
   "migrations": [
     {
       "de": "ind:p150:des-titulaires-de-d-employes-au-niveau-cadre-ou-profession-intermediaire-00e3a5",
