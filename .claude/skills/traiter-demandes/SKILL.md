@@ -32,7 +32,7 @@ Pour chaque issue retenue, **l'une après l'autre**, lance un sous-agent neuf (d
 - **Selon le label** :
   - **`demande-document`** : suivre `.claude/skills/nouveau-document/SKILL.md`.
     - Vérifier d'abord si le PDF est déjà dans `archive/` ; sinon tenter le téléchargement depuis l'URL officielle.
-    - **Si un site bloque le téléchargement** (anti-robots, 403, CAPTCHA, certificat) : **ne pas contourner et ne pas fermer l'issue**. Poster un commentaire sur l'issue (`./scripts/gh-a38.sh issue comment <n> --body "..."`) indiquant le titre exact, l'URL de la page officielle HTML et le chemin cible dans `archive/sources/<sujet>/`, puis renvoyer le statut `bloque-telechargement` avec ces 3 infos.
+    - **Si un site bloque le téléchargement** (anti-robots, 403, CAPTCHA, certificat) : **ne pas contourner et ne pas fermer l'issue**. Poster un commentaire sur l'issue (`./scripts/gh-a38.sh issue comment <n> --body "..."`) indiquant le titre exact, l'URL de la page officielle HTML et le chemin cible dans `archive/<famille>/<millesime>/<fichier>.pdf`, puis renvoyer le statut `bloque-telechargement` avec ces 3 infos.
     - Si le document est protégé sans licence libre (`cite-seulement`), l'enregistrer selon `docs/format.md` sans publier le texte intégral.
   - **`anomalie`** : lire `docs/parseur.md` (ou le référentiel concerné), corriger proprement, reconstruire (`.venv/bin/python -m lpa38 build`), relire `lpa38 diff-corpus` et recalculer `lpa38 series --anomalies`.
   - **`demande-collection`** (seulement si demandée explicitement) : suivre `.claude/skills/nouveau-document/SKILL.md` par collection.

@@ -12,19 +12,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2026-vm-t2.pdf",
+      "fichier_local": "archive/plf/2026/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -39,18 +34,14 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-finances-les/documents-annexes-plf-2025",
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2025-vm-t2.pdf",
+      "fichier_local": "archive/plf/2025/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2024-vm-t2",
@@ -64,19 +55,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2024-vm-t2.pdf",
+      "fichier_local": "archive/plf/2024/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2023-vm-t2",
@@ -90,19 +76,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2023-vm-t2.pdf",
+      "fichier_local": "archive/plf/2023/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2022-vm-t2",
@@ -116,19 +97,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2022-vm-t2.pdf",
+      "fichier_local": "archive/plf/2022/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2021-vm-t2",
@@ -142,19 +118,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2021-vm-t2.pdf",
+      "fichier_local": "archive/plf/2021/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2020-vm-t2",
@@ -168,19 +139,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2020-vm-t2.pdf",
+      "fichier_local": "archive/plf/2020/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -195,19 +161,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2019-vm-t2.pdf",
+      "fichier_local": "archive/plf/2019/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -222,19 +183,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2018-vm-t2.pdf",
+      "fichier_local": "archive/plf/2018/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2017-vm-t2",
@@ -248,19 +204,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2017-vm-t2.pdf",
+      "fichier_local": "archive/plf/2017/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2016-vm-t2",
@@ -274,19 +225,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2016-vm-t2.pdf",
+      "fichier_local": "archive/plf/2016/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2015-vm-t2",
@@ -300,19 +246,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2015-vm-t2.pdf",
+      "fichier_local": "archive/plf/2015/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2014-vm-t2",
@@ -326,19 +267,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2014-vm-t2.pdf",
+      "fichier_local": "archive/plf/2014/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2013-vm-t2",
@@ -352,19 +288,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2013-vm-t2.pdf",
+      "fichier_local": "archive/plf/2013/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2012-vm-t2",
@@ -378,19 +309,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2012-vm-t2.pdf",
+      "fichier_local": "archive/plf/2012/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2011-vm-t2",
@@ -404,19 +330,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2011-vm-t2.pdf",
+      "fichier_local": "archive/plf/2011/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2010-vm-t2",
@@ -430,19 +351,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2010-vm-t2.pdf",
+      "fichier_local": "archive/plf/2010/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2009-vm-t2",
@@ -456,19 +372,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2009-vm-t2.pdf",
+      "fichier_local": "archive/plf/2009/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2008-vm-t2",
@@ -482,7 +393,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2008-vm-t2.pdf",
+      "fichier_local": "archive/plf/2008/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -492,12 +403,7 @@
       "profil": {
         "header_margin": 85.0
       },
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2007-vm-t2",
@@ -511,7 +417,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2007-vm-t2.pdf",
+      "fichier_local": "archive/plf/2007/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -521,12 +427,7 @@
       "profil": {
         "header_margin": 85.0
       },
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2006-vm-t2",
@@ -540,7 +441,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2006-vm-t2.pdf",
+      "fichier_local": "archive/plf/2006/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -550,12 +451,7 @@
       "profil": {
         "header_margin": 85.0
       },
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -570,19 +466,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2026-vm-t1.pdf",
+      "fichier_local": "archive/plf/2026/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -597,19 +488,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2027-vm-t1.pdf",
+      "fichier_local": "archive/plf/2027/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2025-vm-t1",
@@ -623,19 +509,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2025-vm-t1.pdf",
+      "fichier_local": "archive/plf/2025/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2024-vm-t1",
@@ -649,19 +530,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2024-vm-t1.pdf",
+      "fichier_local": "archive/plf/2024/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2023-vm-t1",
@@ -675,19 +551,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2023-vm-t1.pdf",
+      "fichier_local": "archive/plf/2023/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2022-vm-t1",
@@ -701,19 +572,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2022-vm-t1.pdf",
+      "fichier_local": "archive/plf/2022/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2021-vm-t1",
@@ -727,19 +593,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2021-vm-t1.pdf",
+      "fichier_local": "archive/plf/2021/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2020-vm-t1",
@@ -753,19 +614,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2020-vm-t1.pdf",
+      "fichier_local": "archive/plf/2020/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2019-vm-t1",
@@ -779,19 +635,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2019-vm-t1.pdf",
+      "fichier_local": "archive/plf/2019/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2018-vm-t1",
@@ -805,19 +656,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2018-vm-t1.pdf",
+      "fichier_local": "archive/plf/2018/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2017-vm-t1",
@@ -831,19 +677,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2017-vm-t1.pdf",
+      "fichier_local": "archive/plf/2017/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2016-vm-t1",
@@ -857,19 +698,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2016-vm-t1.pdf",
+      "fichier_local": "archive/plf/2016/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2015-vm-t1",
@@ -883,19 +719,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2015-vm-t1.pdf",
+      "fichier_local": "archive/plf/2015/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2014-vm-t1",
@@ -909,19 +740,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2014-vm-t1.pdf",
+      "fichier_local": "archive/plf/2014/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2013-vm-t1",
@@ -935,19 +761,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2013-vm-t1.pdf",
+      "fichier_local": "archive/plf/2013/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2012-vm-t1",
@@ -961,19 +782,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2012-vm-t1.pdf",
+      "fichier_local": "archive/plf/2012/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2011-vm-t1",
@@ -987,19 +803,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2011-vm-t1.pdf",
+      "fichier_local": "archive/plf/2011/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2010-vm-t1",
@@ -1013,19 +824,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2010-vm-t1.pdf",
+      "fichier_local": "archive/plf/2010/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2009-vm-t1",
@@ -1039,19 +845,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2009-vm-t1.pdf",
+      "fichier_local": "archive/plf/2009/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -1066,19 +867,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2008-vm-t1.pdf",
+      "fichier_local": "archive/plf/2008/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2007-vm-t1",
@@ -1092,19 +888,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2007-vm-t1.pdf",
+      "fichier_local": "archive/plf/2007/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2006-vm-t1",
@@ -1118,19 +909,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2006-vm-t1.pdf",
+      "fichier_local": "archive/plf/2006/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2027-ep",
@@ -1144,19 +930,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2027-ep.pdf",
+      "fichier_local": "archive/plf/2027/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2010-ep",
@@ -1170,19 +951,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2010-ep.pdf",
+      "fichier_local": "archive/plf/2010/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -1197,19 +973,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2011-ep.pdf",
+      "fichier_local": "archive/plf/2011/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2012-ep",
@@ -1223,19 +994,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2012-ep.pdf",
+      "fichier_local": "archive/plf/2012/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2013-ep",
@@ -1249,19 +1015,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2013-ep.pdf",
+      "fichier_local": "archive/plf/2013/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2014-ep",
@@ -1275,19 +1036,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2014-ep.pdf",
+      "fichier_local": "archive/plf/2014/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2015-ep",
@@ -1301,19 +1057,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2015-ep.pdf",
+      "fichier_local": "archive/plf/2015/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2016-ep",
@@ -1327,19 +1078,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2016-ep.pdf",
+      "fichier_local": "archive/plf/2016/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2017-ep",
@@ -1353,19 +1099,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2017-ep.pdf",
+      "fichier_local": "archive/plf/2017/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2018-ep",
@@ -1379,19 +1120,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2018-ep.pdf",
+      "fichier_local": "archive/plf/2018/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2019-ep",
@@ -1405,19 +1141,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2019-ep.pdf",
+      "fichier_local": "archive/plf/2019/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2020-ep",
@@ -1431,7 +1162,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2020-ep.pdf",
+      "fichier_local": "archive/plf/2020/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -1441,12 +1172,7 @@
       "profil": {
         "footer_margin": 20
       },
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2021-ep",
@@ -1460,19 +1186,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2021-ep.pdf",
+      "fichier_local": "archive/plf/2021/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2022-ep",
@@ -1486,19 +1207,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2022-ep.pdf",
+      "fichier_local": "archive/plf/2022/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2023-ep",
@@ -1512,19 +1228,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2023-ep.pdf",
+      "fichier_local": "archive/plf/2023/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2024-ep",
@@ -1538,19 +1249,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2024-ep.pdf",
+      "fichier_local": "archive/plf/2024/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2025-ep",
@@ -1564,19 +1270,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2025-ep.pdf",
+      "fichier_local": "archive/plf/2025/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2026-ep",
@@ -1590,19 +1291,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/plf2026-ep.pdf",
+      "fichier_local": "archive/plf/2026/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -1617,7 +1313,7 @@
       "page_publication": "https://www.strategie-plan.gouv.fr/publications/evaluation-credit-dimpot-recherche-rapport-cnepi-2021",
       "url_pdf": "https://www.strategie-plan.gouv.fr/files/files/Publications/2021/0601%20CNEPI/fs-2021-rapport-cnepi-cir-juin.pdf",
       "recupere_le": "2026-12-02",
-      "fichier_local": "archive/sources/credit-impot-recherche/fs-2021-rapport-cnepi-cir.pdf",
+      "fichier_local": "archive/france-strategie/2021/cnepi-cir.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -1639,19 +1335,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2027-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2027/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -1666,19 +1357,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2025-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2025/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -1693,19 +1379,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2006-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2006/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2007-pap-recherche",
@@ -1719,19 +1400,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2007-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2007/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2008-pap-recherche",
@@ -1745,19 +1421,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2008-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2008/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2009-pap-recherche",
@@ -1771,19 +1442,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2009-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2009/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2010-pap-recherche",
@@ -1797,19 +1463,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2010-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2010/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2011-pap-recherche",
@@ -1823,19 +1484,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2011-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2011/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -1850,19 +1506,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2012-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2012/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2013-pap-recherche",
@@ -1876,19 +1527,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2013-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2013/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2014-pap-recherche",
@@ -1902,19 +1548,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2014-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2014/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2015-pap-recherche",
@@ -1928,19 +1569,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2015-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2015/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2016-pap-recherche",
@@ -1954,19 +1590,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2016-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2016/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2017-pap-recherche",
@@ -1980,19 +1611,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2017-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2017/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2018-pap-recherche",
@@ -2006,19 +1632,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2018-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2018/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2019-pap-recherche",
@@ -2032,19 +1653,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2019-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2019/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2020-pap-recherche",
@@ -2058,19 +1674,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2020-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2020/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2021-pap-recherche",
@@ -2084,19 +1695,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2021-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2021/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2022-pap-recherche",
@@ -2110,19 +1716,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2022-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2022/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2023-pap-recherche",
@@ -2136,19 +1737,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2023-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2023/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2024-pap-recherche",
@@ -2162,19 +1758,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2024-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2024/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2025-pap-recherche",
@@ -2188,19 +1779,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2025-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2025/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plf-2026-pap-recherche",
@@ -2214,19 +1800,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/pap2026-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plf/2026/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2006-rap-recherche",
@@ -2240,19 +1821,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2006-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2006/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2007-rap-recherche",
@@ -2266,19 +1842,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2007-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2007/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2008-rap-recherche",
@@ -2292,19 +1863,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2008-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2008/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2009-rap-recherche",
@@ -2318,19 +1884,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2009-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2009/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2010-rap-recherche",
@@ -2344,19 +1905,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2010-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2010/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2011-rap-recherche",
@@ -2370,19 +1926,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2011-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2011/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
       "repere": true
     },
     {
@@ -2397,19 +1948,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2012-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2012/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2013-rap-recherche",
@@ -2423,19 +1969,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2013-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2013/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2014-rap-recherche",
@@ -2449,19 +1990,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2014-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2014/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2015-rap-recherche",
@@ -2475,19 +2011,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2015-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2015/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2016-rap-recherche",
@@ -2501,19 +2032,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2016-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2016/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2017-rap-recherche",
@@ -2527,19 +2053,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2017-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2017/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2018-rap-recherche",
@@ -2553,19 +2074,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2018-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2018/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2019-rap-recherche",
@@ -2579,19 +2095,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2019-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2019/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2020-rap-recherche",
@@ -2605,19 +2116,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2020-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2020/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2021-rap-recherche",
@@ -2631,19 +2137,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2021-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2021/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2022-rap-recherche",
@@ -2657,19 +2158,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2022-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2022/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2023-rap-recherche",
@@ -2683,19 +2179,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2023-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2023/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
       "id": "plr-2024-rap-recherche",
@@ -2709,19 +2200,14 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/sources/_communes/budget-etat/rap2024-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/plr/2024/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     }
   ]
 }

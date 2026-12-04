@@ -58,7 +58,7 @@ Les sorties générées (`corpus/`, `series/`, site HTML) et les PDF (`archive/`
 
 ### Les fichiers d'origine
 
-Les PDF ne sont pas versionnés dans git : ils sont lourds, binaires et ne changent jamais. Ils sont rangés dans `archive/` (`fichier_local` du catalogue), synchronisés avec R2. Chacun est cité par son lien officiel, et vérifié par son empreinte SHA-256.
+Les PDF ne sont pas versionnés dans git : ils sont lourds, binaires et ne changent jamais. Ils sont rangés dans `archive/<famille>/<millesime>/<fichier>.pdf` (`fichier_local` du catalogue, ex. `archive/plf/2027/vm-t2.pdf`, `archive/plr/2025/rap-recherche-enseignement-superieur.pdf`), synchronisés avec R2. Chacun est cité par son lien officiel, et vérifié par son empreinte SHA-256.
 
 Le site sert directement les PDF depuis `archive/` et les fichiers de données depuis `corpus/`, sans les dupliquer. À côté du texte, il dessine la page d'où vient un passage, avec PDF.js, et surligne le passage grâce à la position du bloc. On ne produit pas d'images des pages.
 
