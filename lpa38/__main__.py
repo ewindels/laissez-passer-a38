@@ -416,9 +416,14 @@ def cmd_corriger(a, cat):
         missing = ids - {c["id"] for c in existing}
         if missing:
             sys.exit(f"corrections inconnues : {sorted(missing)}")
-        with open(path_for(a.doc_id, ROOT), "w") as f:
-            for c in existing:
-                if c["id"] not in ids:
+        keep = [c for c in existing if c["id"] not in ids]
+        p = path_for(a.doc_id, ROOT)
+        if not keep:
+            if os.path.exists(p):
+                os.remove(p)
+        else:
+            with open(p, "w") as f:
+                for c in keep:
                     f.write(json.dumps(c, ensure_ascii=False) + "\n")
         print(f"{len(ids)} correction(s) retirée(s) : {sorted(ids)}. Reconstruis : python -m lpa38 build {a.doc_id}")
         return 0

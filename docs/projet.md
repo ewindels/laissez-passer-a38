@@ -20,6 +20,7 @@
 - **Des schémas JSON** de chaque fichier du format.
 - **Le rapprochement avec les données ouvertes de l'État.** Le ministère publie, pour certaines années, les crédits par mission, programme, action et titre, votés et exécutés (par exemple [PLF 2017](https://data.economie.gouv.fr/explore/dataset/projet-de-loi-de-finances-pour-2017-plf-2017), [PLF 2025 par destination](https://www.data.gouv.fr/datasets/plf-2025-depenses-2025-selon-destination), [PLR 2013](https://www.data.gouv.fr/en/datasets/execution-du-budget-de-letat-2013-en-autorisations-dengagement-ae-et-des-credits-de-paiement-cp-plr-2013/), [PLR 2018](https://www.data.gouv.fr/datasets/projet-de-loi-de-reglement-2018-plr-2018), [PLR 2020](https://www.data.gouv.fr/datasets/projet-de-loi-de-reglement-2020-plr-2020)). Un contrôle de plus pour `credits-par-action`, contre une source extérieure ; la couverture année par année reste à relever. Notre apport reste ailleurs : la provenance jusqu'à la cellule, et la moitié des nombres qui ne sont dans aucun jeu de données.
 - **Corriger le tableau abstrait par la surcouche** (`calculs[2].somme`, `rangees[6].chemin`), et vérifier dans `totaux-tableaux` qu'un parent vaut la somme de ses enfants : pas encore fait.
+- **Fond grisé des rangées de tableau** : limite connue du format, non conservée (par exemple les modalités de calcul de l'impôt grisées dans la table de correspondance juridique des VM tome II).
 
 ## Entités et liens
 

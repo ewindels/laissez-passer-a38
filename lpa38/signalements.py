@@ -56,6 +56,10 @@ def load(doc_id, root):
 
 def _write(doc_id, root, items):
     p = path_for(doc_id, root)
+    if not items:
+        if os.path.exists(p):
+            os.remove(p)
+        return
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w") as f:
         for s in items:
