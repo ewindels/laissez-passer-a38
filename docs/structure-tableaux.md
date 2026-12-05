@@ -72,7 +72,28 @@ Sur les 81 211 tableaux du corpus (1 691 604 cellules numériques) :
 - **Les familles sont nombreuses, mais concentrées.** En regroupant les tableaux dont l'en-tête a les mêmes mots (millésimes et chiffres retirés, Jaccard ≥ 0,7), on obtient 3 007 groupes. 28 groupes portent la moitié des nombres du corpus, 82 en portent 70 %, 143 en portent 80 %, et 299 en portent 90 %. Le premier groupe (crédits par action : « Numéro et intitulé de l'action… Titre 2… Autres titres… ») porte à lui seul 8 % des nombres, et ses en-têtes s'écrivent de 111 façons différentes d'une édition et d'une collection à l'autre.
 - Par collection, les tableaux dont l'en-tête exact revient dans au moins trois éditions portent 64 % des nombres en PAP Défense, 51 % en RAP Défense, 64 % en RAP Recherche, 63 % en VM tome II, 31 % dans les évaluations préalables (où 59 % des nombres sont dans des tableaux uniques).
 
-Conséquence : un schéma écrit à la main pour chaque famille ne couvrira jamais tout. Une trentaine de schémas couvrent la moitié des nombres ; le reste doit se lire sans schéma. Il faut donc une lecture générique pour tous les tableaux, et des schémas par-dessus pour les familles qui comptent.
+Conséquence : un schéma écrit à la main pour chaque famille ne couvrira jamais tout. Une trentaine de schémas couvrent la moitié des nombres ; le reste doit se lire sans schéma. Il faut donc une représentation générique pour tous les tableaux, et des schémas par-dessus pour les familles qui comptent.
+
+## Ce qui existe ailleurs
+
+Le problème est connu, en trois couches de maturité inégale :
+
+1. **La structure physique** (où sont les cellules) : outils établis, imparfaits. C'est ce que font `find_tables` de PyMuPDF, Camelot, Tabula, Docling ou Table Transformer. Nos 173 tableaux mal extraits sont à ce niveau.
+2. **La structure logique** (quels en-têtes s'appliquent à une cellule, quelles rangées sont des totaux) : le modèle est classique, sa lecture automatique reste un sujet de recherche.
+   - Xinxin Wang ([*Tabular Abstraction, Editing, and Formatting*](https://uwspace.uwaterloo.ca/handle/10012/10962), thèse, Waterloo, 1996) sépare la structure logique d'un tableau de sa mise en page. Le *tableau abstrait* décrit les catégories d'en-tête sous forme d'arbres, un pour les rangées, un pour les colonnes (parfois plus). Chaque valeur est désignée par un chemin dans chaque arbre. La page imprimée n'est qu'un dessin parmi d'autres de ce tableau abstrait.
+   - HiTab ([Cheng et al., ACL 2022](https://aclanthology.org/2022.acl-long.78)) réunit 3 597 tableaux hiérarchiques de rapports statistiques, avec leurs en-têtes en arbre et les calculs implicites entre cellules (sommes, différences). Ce sont nos tableaux. Leur lecture automatique y est traitée comme un problème ouvert.
+3. **La sémantique** (ce que les dimensions veulent dire) : réglée par des normes, pas par des algorithmes.
+   - Les données « rangées » (*tidy data*, Wickham 2014) : une observation par ligne, une variable par colonne.
+   - Les cubes statistiques : SDMX et le vocabulaire RDF Data Cube du W3C. Une observation a des *dimensions* (programme, année, phase), une *mesure* (le montant) et des *attributs* (unité, statut).
+   - Pour les budgets, le [Fiscal Data Package](https://specs.frictionlessdata.io/fiscal-data-package/) (Open Knowledge, OpenSpending ; version 1.0-rc.1 de 2018) : classifications administrative, fonctionnelle et économique, et une dimension de [phase](https://docs.openspending.org/en/latest/contributors/package/) (proposé, voté, ajusté, exécuté). C'est notre « Prévision LFI » / « Consommation ».
+
+Nous n'avons donc rien à inventer. La représentation générique suit le tableau abstrait de Wang, avec les calculs explicites de HiTab. Les schémas de famille suivent le Fiscal Data Package, et nomment dimensions, mesure et attributs comme un cube.
+
+### Ce que l'État publie déjà
+
+Le ministère publie en données ouvertes, pour certaines années, les crédits par mission, programme, action et titre, votés et exécutés : par exemple [PLF 2017](https://data.economie.gouv.fr/explore/dataset/projet-de-loi-de-finances-pour-2017-plf-2017), [PLF 2025 par destination](https://www.data.gouv.fr/datasets/plf-2025-depenses-2025-selon-destination) (jusqu'à la sous-action), [PLR 2013](https://www.data.gouv.fr/en/datasets/execution-du-budget-de-letat-2013-en-autorisations-dengagement-ae-et-des-credits-de-paiement-cp-plr-2013/), [PLR 2018](https://www.data.gouv.fr/datasets/projet-de-loi-de-reglement-2018-plr-2018), [PLR 2020](https://www.data.gouv.fr/datasets/projet-de-loi-de-reglement-2020-plr-2020) (avec une synthèse des RAP : crédits, emplois, performance). La couverture année par année reste à relever.
+
+Conséquence : pour la plus grosse famille (crédits par action), nos chiffres ont une référence officielle à côté, quand elle existe. Le schéma `credits-par-action` sert d'abord à rapprocher nos tableaux de ces données (un contrôle de plus, contre une source extérieure), et à couvrir les années et le détail qu'elles n'ont pas. Notre apport propre est ailleurs : la provenance de chaque chiffre jusqu'à la page, et les 50 % des nombres qui ne sont dans aucun jeu de données (indicateurs détaillés, opérations, opérateurs, effectifs, dépenses fiscales).
 
 ## Le modèle, en trois couches
 
@@ -82,13 +103,13 @@ D'où trois couches :
 
 | Couche | Pour qui | Publiée ? |
 | --- | --- | --- |
-| **`lignes`** : la grille telle qu'imprimée | lecture humaine, provenance, corrections | oui, inchangée |
-| **la structure** : cellules à morceaux, rôles, niveaux, termes, invariants | le parseur et ses contrôles | non (sauf les écarts, dans `controles.json`) |
-| **la lecture** : pour chaque rangée et chaque colonne, ce qu'elle mesure | les lecteurs | oui, générique pour tous les tableaux, puis typée par un schéma pour les familles qui en ont un |
+| **`lignes`** : la grille telle qu'imprimée (la mise en page, au sens de Wang) | lecture humaine, provenance, corrections | oui, inchangée |
+| **la structure** : cellules à morceaux, style, positions, invariants | le parseur et ses contrôles | non (sauf les écarts, dans `controles.json`) |
+| **le tableau abstrait** : arbres des rangées et des colonnes, calculs entre cellules | les lecteurs | oui, pour tous les tableaux ; typé par un schéma pour les familles qui en ont un |
 
-### La lecture générique (publiée, tous les tableaux)
+### Le tableau abstrait (publié, tous les tableaux)
 
-Trois champs s'ajoutent à chaque tableau de `tableaux.jsonl`. Les nombres restent dans `valeurs` : un nombre est désigné par sa rangée et sa colonne, et la lecture dit ce qu'elles mesurent. Rien n'est recopié.
+Quatre champs s'ajoutent à chaque tableau de `tableaux.jsonl`. Les nombres restent dans `valeurs` : un nombre est désigné par sa rangée et sa colonne, et le tableau abstrait dit ce qu'elles mesurent. Rien n'est recopié.
 
 ```json
 "titre": "Récapitulation des crédits par action",
@@ -100,19 +121,34 @@ Trois champs s'ajoutent à chaque tableau de `tableaux.jsonl`. Les nombres reste
   {"chemin": ["Total des crédits prévus en LFI"], "agregat": true}
 ],
 "colonnes_chemins": [["Numéro et intitulé de l'action / sous-action"], null,
-                     ["Autorisations d'engagement", "Titre 2 Dépenses de personnel (*)"], …]
+                     ["Autorisations d'engagement", "Titre 2 Dépenses de personnel (*)"],
+                     ["Autorisations d'engagement", "Autres titres (*)"],
+                     ["Autorisations d'engagement", "Total y.c. FDC et ADP"], …],
+"calculs": [
+  {"rangee": 10, "somme": [0, 2, 4, 6, 8]},
+  {"rangee": 13, "somme": [10, 11]},
+  {"colonne": 4, "somme": [2, 3]},
+  {"rangee": 15, "difference": [14, 13]}
+]
 ```
 
-- **`rangees`**, une entrée par rangée de `lignes` :
+- **`rangees`** : l'arbre des rangées, une entrée par rangée de `lignes`.
   - `chemin` : les libellés de la rangée et de ses parents, du plus haut au plus bas, libellé complet (« Surcoûts liés aux opérations » et « extérieures », imprimés sur deux lignes, ne font qu'un) ;
-  - `ligne` : pour une rangée imprimée sur plusieurs lignes, le nom de la ligne (« Prévision LFI », « Consommation »), quand l'en-tête le donne ; sinon son rang ;
-  - `agregat` : `true` pour un total ou un sous-total, y compris un parent qui vaut la somme de ses enfants ;
-  - `role` seulement quand la rangée n'est pas une donnée : `groupe` (intitulé sans montant), `calcul` (« Écart (d-c) », « en % »), `dont`.
+  - `ligne` : pour une rangée imprimée sur plusieurs lignes, le nom de la ligne (« Prévision LFI », « Consommation ») quand l'en-tête le donne, sinon son rang ;
+  - `agregat` : `true` pour une rangée qui est le résultat d'un calcul de `calculs` (pour ne pas la compter deux fois) ;
+  - `role` seulement quand la rangée n'est pas une donnée : `groupe` (intitulé sans montant), `dont`.
   Les valeurs par défaut sont omises.
-- **`colonnes_chemins`** : pour chaque colonne, les libellés d'en-tête du plus général au plus précis (« Autorisations d'engagement » couvre trois colonnes : il est en tête du chemin des trois). `null` pour une colonne de libellés. Cela demande l'étendue des cellules d'en-tête fusionnées, que la couche structure garde.
+- **`colonnes_chemins`** : l'arbre des colonnes. Pour chaque colonne, les libellés d'en-tête du plus général au plus précis (« Autorisations d'engagement » couvre trois colonnes : il est en tête du chemin des trois). `null` pour une colonne de libellés. Cela demande l'étendue des cellules d'en-tête fusionnées, que la couche structure garde.
+- **`calculs`** : les relations entre cellules, explicites et typées, sur une rangée (toutes les colonnes de montants) ou sur une colonne (toutes les rangées) :
+  - `somme` : la rangée (ou colonne) vaut la somme des rangées (ou colonnes) citées. Elle couvre le total, le sous-total, le parent qui vaut la somme de ses enfants, le total général (somme des sous-totaux), le total cumulé (« Total des crédits ouverts » = total voté + ouvertures) ;
+  - `difference` : la première moins la seconde (« Écart (b) – (a) », « Crédits consommés - crédits ouverts ») ;
+  - un total sans calcul est un chiffre rapporté (« Total dépense constatée INDI ») : on ne le vérifie pas.
+  Un simple arbre de parents ne suffirait pas : le total cumulé, la différence et les colonnes de total sortent d'un arbre. HiTab fait le même choix.
 - **`titre`** : la légende imprimée juste au-dessus quand il y en a une, sinon rien. Le chemin du tableau dans le plan du document (`plan.json`) est déjà connu par `id` ; l'API peut le joindre.
 
-Un nombre se lit alors sans décoder la grille : `valeurs[3][5]` = consommation, crédits de paiement, titre 2, de l'action 06, en euros, pas un agrégat. Une forme à plat (une ligne par nombre, en CSV ou JSON) se calcule à partir de ces champs. Elle n'est pas stockée : l'API ou `lpa38 voir --a-plat` la produisent.
+Un tableau à deux volets (Charges | Produits) est deux tableaux abstraits côte à côte : `volets`, chacun avec ses colonnes, ses `rangees` et ses `calculs`.
+
+Un nombre se lit alors sans décoder la grille : `valeurs[3][5]` = consommation, crédits de paiement, titre 2, de l'action 06, en euros, pas un agrégat. Une forme à plat (une ligne par nombre, en CSV ou JSON, *tidy*) se calcule à partir de ces champs. Elle n'est pas stockée : l'API ou `lpa38 voir --a-plat` la produisent.
 
 Réponse aux questions de la première version :
 
@@ -121,30 +157,34 @@ Réponse aux questions de la première version :
 
 ### Les schémas de famille (publiés, plus tard)
 
-Un schéma déclare, une fois pour une famille de tableaux, les dimensions nommées et comment la lecture générique s'y range. Par exemple, crédits par action en PAP et RAP :
+Un schéma déclare, une fois pour une famille de tableaux, comment le tableau abstrait se range dans un cube : dimensions, mesure, attributs, avec les noms du Fiscal Data Package quand il en a. Par exemple, crédits par action en PAP et RAP :
 
 ```json
 {
   "famille": "credits-par-action",
   "reconnaitre": {"colonnes": ["intitulé de l'action", "titre 2", "autres titres"]},
   "dimensions": {
-    "programme": "rangee.niveau-0.code", "action": "rangee.code", "sous_action": "rangee.code",
-    "nature": "colonne[0]",     "titre": "colonne[1]",
-    "mesure": "rangee.ligne"
+    "administrative": {"programme": "rangee.niveau-0.code", "action": "rangee.code", "sous_action": "rangee.code"},
+    "economique": {"titre": "colonne[1]"},
+    "nature": "colonne[0]",
+    "phase": {"rangee.ligne": {"Prévision LFI": "voté", "Consommation": "exécuté"}}
   },
+  "mesure": "montant",
+  "attributs": {"unite": "€"},
   "attendu": {"lignes_par_rangee": ["Prévision LFI", "Consommation"], "niveaux": "code"}
 }
 ```
 
-Il sert trois fois :
+Il sert quatre fois :
 
-1. **au lecteur** : des données nommées et stables d'une édition à l'autre (`programme`, `action`, `titre`, `mesure`), là où les 111 façons d'écrire l'en-tête deviennent une seule famille ;
+1. **au lecteur** : des données nommées et stables d'une édition à l'autre, dans un vocabulaire connu, là où les 111 façons d'écrire l'en-tête deviennent une seule famille ;
 2. **au parseur** : `attendu` dit ce que la structure doit être (deux lignes par rangée, niveaux par les codes). Un tableau de la famille qui ne s'y range pas a un défaut de structure : une devinette de moins, une erreur de plus vue tout de suite. C'est le coût réglé par collection, pas par document ;
-3. **aux séries** : `credits-budgetaires` part des observations typées, au lieu d'un parseur écrit à la main.
+3. **aux séries** : `credits-budgetaires` part des observations typées, au lieu d'un parseur écrit à la main ;
+4. **au rapprochement** avec les données ouvertes de l'État, quand elles existent pour l'année.
 
 Les schémas généralisent les enregistrements : `credit-budgetaire` est aujourd'hui un schéma écrit en code (`_classify_credit_row`, `_credit_action_table_schema`). On ne les écrit que pour les familles qui portent beaucoup de nombres ou qui nourrissent une série, une à une, et chacune doit remplacer du code existant ou servir une série. On commence par les crédits par action, qui remplacent le code de `pap_rap`.
 
-Hors de ces familles, la lecture générique suffit : chemins et agrégats, sans noms de dimensions.
+Hors de ces familles, le tableau abstrait suffit : chemins, calculs et agrégats, sans noms de dimensions.
 
 ## La couche structure (interne)
 
@@ -154,9 +194,7 @@ Dans le parseur, une cellule n'est plus une chaîne : `Cellule(texte, morceaux, 
 
 ### La structure de chaque rangée
 
-`rôle` (`detail`, `total`, `groupe`, `dont`, `sous-ligne`, `calcul`), `niveau`, `parent`, `termes` (les rangs des rangées qu'un total somme, liste explicite), pour une sous-ligne `de` et `rang`. C'est d'elle que se déduisent `chemin`, `ligne` et `agregat` de la lecture publiée.
-
-Elle n'est pas publiée, mais elle reste corrigeable : la surcouche `corrections/` peut viser `structure[6].termes` d'un tableau, appliquée dans le parseur avant les contrôles.
+`rôle` (`detail`, `total`, `groupe`, `dont`, `sous-ligne`, `calcul`), `niveau`, `parent`, pour une sous-ligne `de` et `rang`, et les indices qui les ont fait lire (style, retrait, cellule fusionnée, valeurs). C'est d'elle que se déduisent `rangees` et `calculs` du tableau abstrait. Elle n'est pas publiée ; ce qui compte pour un lecteur l'est, dans le tableau abstrait.
 
 ### Invariants
 
@@ -189,31 +227,34 @@ Un seul module (`parseur/structure.py`) lit la structure, une fois, après `make
 2. **rôles par le texte** : « Total », « Sous-total », « S/Total », « dont », « Écart », « en % », formules (« [4] = [1]+[3] ») ;
 3. **groupes** : intitulé seul, cellule fusionnée en hauteur ;
 4. **niveaux** : profondeur du code, sinon rang du retrait de la première ligne, sinon gras parmi des rangées de même retrait ;
-5. **termes** : un total somme les rangées de plus haut niveau de sa portée (depuis le groupe ou le total précédent du même niveau) ; un total en tête de groupe somme les rangées qui le suivent ; un total général somme les sous-totaux ; un total cumulé (« Total des crédits ouverts ») somme le total précédent et les rangées entre eux ; un total sur sous-ligne somme les sous-lignes de même rang ;
-6. **en dernier recours, par les valeurs** : une rangée de détail égale à la somme des rangées suivantes devient leur parent (ce que fait `_collapse` aujourd'hui), seulement quand aucun indice imprimé ne dit le contraire.
+5. **calculs** : un total somme les rangées de plus haut niveau de sa portée (depuis le groupe ou le total précédent du même niveau) ; un total en tête de groupe somme les rangées qui le suivent ; un total général somme les sous-totaux ; un total cumulé (« Total des crédits ouverts ») somme le total précédent et les rangées entre eux ; un total sur sous-ligne somme les sous-lignes de même rang ;
+6. **calculs de colonnes et différences** : une colonne « Total » qui vaut la somme des colonnes de son groupe d'en-tête ; une rangée ou une colonne « Écart (b) – (a) » dont la formule est imprimée ;
+7. **en dernier recours, par les valeurs** : une rangée de détail égale à la somme des rangées suivantes devient leur parent (ce que fait `_collapse` aujourd'hui), seulement quand aucun indice imprimé ne dit le contraire.
 
-Une collection peut préciser une lecture que le texte générique ne connaît pas, dans son gabarit : par exemple, en PAP et RAP, « Total dépense constatée » n'a pas de `termes`.
+Une collection peut préciser une lecture que le texte générique ne connaît pas, dans son gabarit : par exemple, en PAP et RAP, « Total dépense constatée » n'a pas de calcul.
 
-Les lectures 5 et 6 reprennent les lectures du contrôle actuel. Elles ne disparaissent pas : elles quittent le contrôle pour le parseur, s'appuient sur la géométrie, et leur résultat se voit dans la lecture publiée (`agregat`, `chemin`), donc relu et corrigeable.
+Les lectures 5 et 7 reprennent les lectures du contrôle actuel. Elles ne disparaissent pas : elles quittent le contrôle pour le parseur, s'appuient sur la géométrie, et leur résultat est publié dans `calculs`, donc relu et corrigeable. La lecture 6 est nouvelle : le contrôle actuel ne vérifie pas les colonnes de total.
 
 ## Le contrôle `totaux-tableaux`
 
 Il devient une somme :
 
 ```python
-for i, s in enumerate(structure):
-    for j in colonnes_de_montants:
-        if s.get("termes") and valeurs[i][j] is not None:
-            termes = [valeurs[t][j] for t in s["termes"] if valeurs[t][j] is not None]
-            if termes and not proche(sum(termes), valeurs[i][j], len(termes)):
+for c in calculs:
+    for (i, j), termes in cellules(c, valeurs):   # rangée × colonnes de montants, ou colonne × rangées
+        if valeurs[i][j] is not None and termes:
+            attendu = sum(termes) if "somme" in c else termes[0] - termes[1]
+            if not proche(attendu, valeurs[i][j], len(termes)):
                 ecart(i, j, cause)
 ```
+
+Il lit les `calculs` publiés : ce que le contrôle vérifie est ce que le lecteur voit.
 
 Les colonnes de moyennes et de pourcentages restent écartées par leur titre (`MOYENNE`, `RATIO`), comme aujourd'hui.
 
 Chaque écart a une cause, et une seule des deux :
 
-- **`structure`** : une rangée du total ou de ses termes porte un défaut (invariants), ou la structure vient de la lecture 6 (par les valeurs). C'est le parseur : un agent `metteur-au-point`.
+- **`structure`** : une rangée du total ou de ses termes porte un défaut (invariants), ou le calcul vient de la lecture 7 (par les valeurs). C'est le parseur : un agent `metteur-au-point`.
 - **`source`** : la structure est lue sur des indices imprimés et les cellules respectent les invariants. C'est une faute probable de la source, à vérifier sur le PDF puis à reconnaître par un signalement `source`, ou une structure mal lue que la relecture renvoie au parseur.
 
 `forme_ecart` peut rester comme aide à la relecture ; `lecture_tableau` disparaît. `_groupes` (`__main__.py`) route les écarts `structure` vers les agents, les écarts `source` vers la revue de collection.
@@ -227,8 +268,8 @@ Ce qui sort de `controles.py` : `_formula_rows`, `_key_rows`, `_collapse`, `_pai
 
 ## Effets sur le reste
 
-- **`corrections/`** : les chemins actuels (`lignes[3][1]`, `colonnes[2]`) restent valables. Une structure mal lue sur un seul document se corrige dans la surcouche (`structure[6].termes`), appliquée avant les contrôles ; la lecture publiée en découle.
-- **`diff-corpus`** : l'étape qui publie `rangees` et `colonnes_chemins` change tous les tableaux. `diff-corpus` doit résumer un champ ajouté (« 81 211 tableaux reçoivent `rangees` ») au lieu de le lister, puis, à partir de l'état accepté, montrer chaque changement de `rangees` comme un changement de cellule. La relecture se fait sur un tirage de tableaux, rendus à plat.
+- **`corrections/`** : les chemins actuels (`lignes[3][1]`, `colonnes[2]`) restent valables. Un calcul ou un chemin mal lu sur un seul document se corrige comme une cellule, dans la surcouche : `calculs[2].somme`, `rangees[6].chemin`.
+- **`diff-corpus`** : l'étape qui publie le tableau abstrait change tous les tableaux. `diff-corpus` doit résumer un champ ajouté (« 81 211 tableaux reçoivent `rangees` ») au lieu de le lister, puis, à partir de l'état accepté, montrer chaque changement de `rangees` ou de `calculs` comme un changement de cellule. La relecture se fait sur un tirage de tableaux, rendus à plat.
 - **Taille** : `rangees` répète le chemin des parents à chaque rangée. Environ 60 octets par rangée, soit +30 % sur `tableaux.jsonl` (116 Mo aujourd'hui) ; à mesurer à l'étape 4, et à réduire (chemin donné par le rang du parent) seulement si c'est gênant.
 - **`texte.md`** : rien ne change d'abord. Plus tard, et seulement si on le décide : totaux en gras, libellés des enfants en retrait, titre en légende.
 - **Site et API** : la forme à plat et le titre servent à chercher et télécharger un tableau. Les positions viendront de la couche structure le jour où le site surlignera une rangée.
@@ -240,13 +281,13 @@ Chaque étape : `lpa38 build` complet, `lpa38 diff-corpus` lu en entier, `lpa38 
 1. **Cellules à morceaux.** `Cellule` dans `Grille`, passes et recollement, étendue des cellules d'en-tête. Aucun changement de sortie attendu ; tout changement dans `diff-corpus` doit être une amélioration (texte refait sur les lignes du PDF). Les invariants sont calculés et comptés, pas publiés.
 2. **Structure interne, contrôle en double.** `parseur/structure.py`. Le nouveau contrôle tourne à côté de l'ancien et affiche les deux comptes. Critère : sur tout le corpus, au moins autant de totaux vérifiés qu'aujourd'hui, et les écarts de RAP Défense répartis entre `structure` et `source`.
 3. **Le contrôle bascule.** L'ancien `totaux_tableaux` et ses lectures sortent de `controles.py`, `lecture_tableau` de `outils.py`. `_groupes` route par cause. Les signalements `source` devenus sans objet sont relus.
-4. **La lecture publiée.** `rangees`, `colonnes_chemins`, `titre` tiré de la légende ; forme à plat dans `lpa38 voir`. `groupes` retiré (les rangées `groupe` le remplacent).
-5. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs.
+4. **Le tableau abstrait publié.** `rangees`, `colonnes_chemins`, `calculs`, `titre` tiré de la légende ; forme à plat dans `lpa38 voir`. Le contrôle lit désormais `calculs`. `groupes` retiré (les rangées `groupe` le remplacent).
+5. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs. Rapprochement avec les données ouvertes de l'État pour les années où elles existent (couverture à relever d'abord).
 6. **Les schémas suivants**, un à la fois, par poids des nombres ou par besoin d'une série. Puis `docs/format.md` et `docs/parseur.md` à jour, et ce fichier supprimé.
 
 Les étapes 1 à 3 ne publient rien de neuf : elles servent quel que soit le format choisi. On peut s'arrêter après la 3 et revoir la suite au vu des chiffres.
 
 ## À trancher
 
-1. Le format de la lecture publiée (`rangees` avec `chemin`, `ligne`, `agregat` ; `colonnes_chemins` ; `titre`), avant l'étape 4.
+1. Le format du tableau abstrait publié (`rangees` avec `chemin`, `ligne`, `agregat` ; `colonnes_chemins` ; `calculs` ; `titre`), avant l'étape 4.
 2. Où vivent les schémas : des fichiers déclarés (`referentiels/schemas/<famille>.json`, relus comme les correspondances) ou du code par collection, avant l'étape 5.
