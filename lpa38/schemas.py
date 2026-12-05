@@ -90,7 +90,9 @@ def _forme(schema, t, titres):
     """La forme du tableau `t`, sous les titres `titres` (le plus récent en dernier), ou None. `titre` : des
     motifs que doit tous imprimer le titre juste au-dessus ; `contexte` : un motif que doit imprimer l'un des
     trois derniers titres (la partie du document où est le tableau) ; `libelles` : un motif que doit imprimer
-    l'en-tête entier, ses libellés de colonnes dans l'ordre joints par « | » (une colonne à son rang)."""
+    l'en-tête entier, ses libellés de colonnes dans l'ordre joints par « | » (une colonne à son rang) ;
+    `unite` : un motif que doit imprimer l'unité du tableau ; `rangee` : un motif que doit imprimer l'une de ses
+    rangées, dans l'une de ses trois premières cellules (un code de ligne budgétaire)."""
     cols = [norm(c) for c in t.get("colonnes") or []]
     if not cols:
         return None
@@ -103,6 +105,11 @@ def _forme(schema, t, titres):
         if "colonne_0" in r and not (re.search(r["colonne_0"], cols[0]) and "programme" not in cols[0]):
             continue
         if "libelles" in r and not re.search(r["libelles"], "|".join(cols)):
+            continue
+        if "unite" in r and not re.search(r["unite"], norm(t.get("unite"))):
+            continue
+        if "rangee" in r and not any(re.search(r["rangee"], norm(c)) for ligne in t.get("lignes") or []
+                                     for c in ligne[:3]):
             continue
         motifs = [r["colonnes"]] if isinstance(r.get("colonnes"), str) else r.get("colonnes") or []
         if not all(any(re.search(m, c) for c in cols[1:]) for m in motifs):
@@ -288,19 +295,126 @@ def colonne(forme, libelle):
     return next((c for c in forme["colonnes"] if re.search(c["motif"], lib)), None)
 
 
+def _propre(s):
+    """Le libellé d'une rangée, espaces compactés, sans étoile d'appel en fin (« Total* »)."""
+    return re.sub(r"\s*\*+\s*$", "", " ".join((s or "").split()))
+
+
+def _assembler(forme, t, mesures, empilees):
+    """Les rangées d'une forme dont une rangée peut tenir sur plusieurs lignes (`"rangees": "assemblees"`),
+    [[i, dims]…]. Son libellé : le texte des colonnes avant la première colonne lue. Une ligne sans montant dans
+    les colonnes lues, dont le libellé ne commence pas une rangée (`nouvelle`, sur le texte imprimé), finit le
+    libellé de la rangée du dessus. Une colonne empilée (`empilee`) imprime deux montants d'une rangée l'un sous
+    l'autre (LFI, puis LFI+LFR) : la rangée s'étend sur les lignes suivantes qui n'ont de montant que dans
+    cette colonne, ou que leur libellé continue, et le premier montant de ces lignes prend les dimensions
+    d'`empilee` ; quand la rangée imprime son montant empilé seul sur sa première ligne, ses autres montants
+    sont sur la ligne suivante, sans libellé. Chaque ligne lue porte son rang dans la rangée (`ligne`, à
+    partir de 1). Puis le libellé se lit : son code en tête (`code`, le premier groupe du motif ; le libellé est
+    ce qui suit), son intitulé (`intitule` : les motifs qu'on en retire), ses dimensions (`sections` : la
+    première dont le motif reconnaît le libellé vaut pour sa rangée et les suivantes, à partir de `defaut` ;
+    `motifs` : la première vaut pour sa rangée seule) et son groupe (`groupe` : le libellé de la dernière
+    rangée sans code au-dessus). Une rangée sans libellé ni code n'est pas lue."""
+    lignes = t.get("lignes") or []
+    fin = min(mesures) if mesures else len(t.get("colonnes") or [])
+    nouvelle = re.compile(forme.get("nouvelle") or r"(?!)")
+
+    def texte(r):
+        return " ".join(c.strip() for c in r[:fin] if c and c.strip())
+
+    def cellule(r, j):
+        return (r[j] or "").strip() if j < len(r) else ""
+
+    def montant(r, cols):
+        return any(cellule(r, j) for j in cols)
+
+    rangs = []  # [libellé, [(ligne, dimensions propres à la ligne)…]]
+    if not empilees:
+        for k, r in enumerate(lignes):
+            lab = texte(r)
+            if lab and rangs and not montant(r, mesures) and not nouvelle.match(lab):
+                rangs[-1][0] = (rangs[-1][0] + " " + lab).strip()
+                continue
+            rangs.append([lab, [(k, {})]])
+    else:
+        sc, autres = next(iter(empilees)), [j for j in mesures if j not in empilees]
+        i = 0
+        while i < len(lignes):
+            r = lignes[i]
+            lab = texte(r)
+            if lab and cellule(r, sc) and not montant(r, autres) and i + 1 < len(lignes):
+                r1 = lignes[i + 1]
+                if not texte(r1) and not cellule(r1, sc) and montant(r1, autres):
+                    rang, pas = [lab, [(i, {}), (i + 1, {})]], 2
+                    if i + 2 < len(lignes):
+                        r2 = lignes[i + 2]
+                        lab2, v2 = texte(r2), cellule(r2, sc)
+                        if not montant(r2, autres) and (v2 or lab2 and not nouvelle.match(lab2)):
+                            if v2:
+                                rang[1].append((i + 2, empilees[sc]))
+                            if lab2:
+                                rang[0] = (rang[0] + " " + lab2).strip()
+                            pas = 3
+                    rangs.append(rang)
+                    i += pas
+                    continue
+            rang, pas = [lab, [(i, {})]], 1
+            while i + pas < len(lignes):
+                rn = lignes[i + pas]
+                labn = texte(rn)
+                if montant(rn, autres) or nouvelle.match(labn):
+                    break
+                if cellule(rn, sc) and len(rang[1]) == 1:
+                    rang[1].append((i + pas, empilees[sc]))
+                if labn:
+                    rang[0] = (rang[0] + " " + labn).strip()
+                pas += 1
+            if lab or montant(r, mesures):
+                rangs.append(rang)
+            i += pas
+    out, section, groupe = [], dict(forme.get("defaut") or {}), None
+    for lab, lignes_rang in rangs:
+        lab, d = _propre(lab), {}
+        m = re.match(forme["code"], lab) if forme.get("code") else None
+        if m:
+            d["code"], lab = m.group(1), lab[m.end():].strip()
+        if not lab and not m:
+            continue
+        intitule = lab
+        for motif in forme.get("intitule") or ():
+            intitule = re.sub(motif, "", intitule)
+        cle = norm(lab)
+        section = next((dict(section, **dims) for motif, dims in forme.get("sections") or () if re.search(motif, cle)),
+                       section)
+        d.update(section, **next((dims for motif, dims in forme.get("motifs") or () if re.search(motif, cle)), {}))
+        d[forme["libelle"]], d["intitule"] = lab, intitule.strip()
+        if forme.get("groupe") and groupe and m:
+            d[forme["groupe"]] = groupe
+        if forme.get("groupe") and not m and lab:
+            groupe = lab
+        out += [[k, dict(d, ligne=n, **propres)] for n, (k, propres) in enumerate(lignes_rang, 1)]
+    return out
+
+
 def _lire_libelles(schema, forme, t, doc):
     """La lecture d'une forme par libellé : une rangée par libellé non vide de la première colonne (par ligne
-    non vide, `"rangees": "toutes"`), ses colonnes de texte (`dimension`) en dimensions de la rangée ; une
-    colonne par libellé reconnu (`colonne`). La première colonne est le libellé de la rangée, sans sa marque
-    d'appel de note (telle qu'imprimée, `libelle_brut`), sauf si elle est une colonne de texte (une colonne
-    Unité en tête) : la rangée n'a alors pas de libellé. Une colonne de mesure prend les dimensions de sa
-    spécification, celles que son libellé imprime (`lus` : nom → motif, son premier groupe lu dans le libellé
-    tel qu'imprimé), et l'exercice imprimé dans son libellé hors de ces mentions (`exercice` : sinon N, ou
-    rien avec `imprime`)."""
+    non vide, `"rangees": "toutes"` ; sur plusieurs lignes, `"rangees": "assemblees"`, `_assembler`), ses
+    colonnes de texte (`dimension`) en dimensions de la rangée ; une colonne par libellé reconnu (`colonne`).
+    La première colonne est le libellé de la rangée, sans sa marque d'appel de note (telle qu'imprimée,
+    `libelle_brut`), sauf si elle est une colonne de texte (une colonne Unité en tête) : la rangée n'a alors
+    pas de libellé. Une colonne reconnue sans grandeur ni dimension n'est pas lue (« Écarts… »). Une colonne de
+    mesure prend les dimensions de sa spécification, celles que son libellé imprime (`lus` : nom → motif, son
+    premier groupe lu dans le libellé tel qu'imprimé), l'exercice imprimé dans son libellé hors de ces mentions
+    (`exercice` : sinon N, N-1, ou rien avec `imprime` ; avec `requis`, une seule année imprimée, sinon la
+    colonne n'est pas lue), les dimensions que fixe son exercice par rapport à l'année du document
+    (`selon_exercice` : « Prévision 2025 » au PLF 2026 est la prévision révisée), et l'unité imprimée en tête
+    de la première colonne (`unite_colonne_0` : « En Md€ »). Dans une forme assemblée, une colonne qui redit les
+    dimensions d'une colonne précédente n'est pas lue : un en-tête qui déborde sur la suivante."""
     cols = [norm(c) for c in t.get("colonnes") or []]
     lus = forme.get("lus") or {}
     debut = 0 if cols and "dimension" in (colonne(forme, cols[0]) or {}) else 1
-    colonnes, textes = {}, {}
+    unite = " ".join(t["colonnes"][0].split()) if forme.get("unite_colonne_0") and cols and \
+        re.search(forme["unite_colonne_0"], cols[0]) else None
+    colonnes, textes, empilees = {}, {}, {}
     for j in range(debut, len(cols)):
         spec = colonne(forme, cols[j])
         if spec is None:
@@ -308,7 +422,9 @@ def _lire_libelles(schema, forme, t, doc):
         if "dimension" in spec:
             textes[j] = spec["dimension"]
             continue
-        d = {k: v for k, v in spec.items() if k not in ("motif", "exercice")}
+        if "grandeur" not in spec:
+            continue
+        d = {k: v for k, v in spec.items() if k not in ("motif", "exercice", "selon_exercice", "empilee")}
         reste, brut = cols[j], " ".join(t["colonnes"][j].split())
         for nom, motif in lus.items():
             m = re.search(motif, brut, re.I)
@@ -316,9 +432,23 @@ def _lire_libelles(schema, forme, t, doc):
                 d[nom] = " ".join(m.group(1).split())
             reste = re.sub(motif, "", reste, flags=re.I)
         if "exercice" in spec:
-            m = ANNEE.search(reste)
-            d["exercice"] = _exercice(spec, int(m.group(1)) if m else None, doc, None)
+            annees = ANNEE.findall(reste)
+            if spec["exercice"] == "requis" and len(set(annees)) != 1:
+                continue  # aucune année, ou plusieurs (des en-têtes fondus) : on ne sait ce qu'elle mesure
+            d["exercice"] = _exercice(spec, int(annees[0]) if annees else None, doc, None)
+            if spec.get("selon_exercice") and doc["annee"] and d["exercice"]:
+                ecart = d["exercice"] - doc["annee"]
+                d.update(spec["selon_exercice"].get(f"N{ecart:+d}" if ecart else "N", {}))
+        if unite:
+            d["unite"] = unite
+        if forme.get("rangees") == "assemblees" and d in colonnes.values():
+            continue
         colonnes[j] = d
+        if "empilee" in spec:
+            empilees[j] = spec["empilee"]
+    if forme.get("rangees") == "assemblees":
+        return {"nom": schema["famille"], "forme": forme["nom"], "rangees": _assembler(forme, t, sorted(colonnes), empilees),
+                "colonnes": sorted(colonnes.items()), "ecarts": []}
     rangees = []
     for i, r in enumerate(t.get("lignes") or []):
         lab = "" if not debut or not r else r[0].strip() if forme.get("libelle_brut") else libelle(r[0])

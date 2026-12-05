@@ -1,0 +1,519 @@
+{
+  "famille": "recettes-fiscales",
+  "titre": "Recettes fiscales de l'État (Voies et moyens tome I)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Il dit comment les tableaux des recettes fiscales du Voies et moyens tome I (PLF 2006 à aujourd'hui) se rangent en dimensions nommées : le tableau récapitulatif en millions d'euros (jusqu'au PLF 2022), le tableau de synthèse en milliards d'euros (depuis le PLF 2020) et les tableaux de détail d'un impôt (« En Md€ », « en M€ », depuis le PLF 2019), les tableaux par ligne budgétaire en milliers d'euros (jusqu'au PLF 2022). Une rangée peut tenir sur plusieurs lignes (libellé coupé, montants LFI et LFI+LFR empilés aux PLF 2021 et 2022) : elle se lit par son libellé, son code de ligne budgétaire, sa catégorie (brut, remboursements et dégrèvements, net…) ; une colonne par sa référence (exécution N-2, LFI, LFR, révisé N-1, PLF N) et son exercice. Les sous-sections en texte « (ligne XXXX) » des éditions depuis le PLF 2023 ne sont pas des tableaux : elles restent des enregistrements (lpa38/collection/vm_t1.py). La série recettes-fiscales (lpa38/series/recettes_fiscales.py) lit les deux. Voir docs/format.md, section 7.",
+  "parseurs": [
+    "voies-et-moyens-t1@2006"
+  ],
+  "auteur": "agent",
+  "date": "2026-12-05",
+  "source": [
+    "plf-2006-vm-t1#p009-t114",
+    "plf-2015-vm-t1#p017-t198",
+    "plf-2021-vm-t1#p014-t198",
+    "plf-2026-vm-t1#p006-t454",
+    "plf-2026-vm-t1#p016-t113",
+    "plf-2006-vm-t1#p036-t122",
+    "plf-2021-vm-t1#p051-t215"
+  ],
+  "unite": "millions d'euros",
+  "formes": [
+    {
+      "nom": "synthese",
+      "sens": "Le tableau récapitulatif des recettes du budget général, en millions d'euros (PLF 2006 à 2022) : Désignation des recettes · [Exécution N-2] · Évaluation initiale (ou LFR) N-1 · Évaluation révisée N-1 · Écarts… · Évaluation proposée N. Ses rangées se rangent par section, de la rangée qui l'ouvre aux suivantes : A. recettes fiscales (brutes), B. remboursements et dégrèvements (« A déduire » aux PLF 2006 à 2008), C. (ou A'.) recettes fiscales nettes, D. recettes non fiscales, E. prélèvements, F. fonds de concours et totaux. L'intitulé est le libellé sans son rang (« A. », « 3bis ») ni sa formule (« (A.1 – B.1) »).",
+      "reconnaitre": {
+        "unite": "millions",
+        "libelles": "designation des recettes"
+      },
+      "libelle": "libelle",
+      "rangees": "assemblees",
+      "nouvelle": "^(?:1\\d{3}\\b|[A-F][.'’]?\\s|\\d+[a-z]*\\s|Recettes\\b)",
+      "code": "^(1\\d{3})\\b(?:\\s*[–\\-:]\\s*|\\s+)?",
+      "intitule": [
+        "^(?:[A-F]['’]?\\s*\\.?\\s+|\\d+(?:bis|ter)?\\s*\\.?\\s+|-\\s*)",
+        "\\s*\\((?:[A-F]\\d?[^)]*)\\)\\s*$"
+      ],
+      "defaut": {
+        "categorie": "brut"
+      },
+      "sections": [
+        [
+          "^a'\\.?\\s|^c\\.?\\s+recettes fiscales nettes",
+          {
+            "categorie": "net"
+          }
+        ],
+        [
+          "^a\\.?\\s+recettes fiscales",
+          {
+            "categorie": "brut"
+          }
+        ],
+        [
+          "^(?=.*remboursements et degrevements)(?:b\\.?\\s|a deduire)",
+          {
+            "categorie": "remboursements-degrevements"
+          }
+        ],
+        [
+          "^(?:d|b'?)\\.?\\s+recettes non fiscales",
+          {
+            "categorie": "non-fiscal"
+          }
+        ],
+        [
+          "^(?:e|c)\\.?\\s+prelevements",
+          {
+            "categorie": "prelevement"
+          }
+        ],
+        [
+          "^(?:f|d)\\.?\\s+fonds de concours|^recettes totales|^recettes nettes totales",
+          {
+            "categorie": "autre"
+          }
+        ]
+      ],
+      "motifs": [
+        [
+          "net des restitutions|nette des remboursements",
+          {
+            "categorie": "net"
+          }
+        ]
+      ],
+      "colonnes": [
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis",
+          "empilee": {
+            "reference": "lfi-lfr"
+          }
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "requis"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nom": "synthese-md",
+      "sens": "Le tableau de synthèse des recettes nettes, en milliards d'euros (depuis le PLF 2020) : En Md€ · Exécution N-2 · LFI N-1 · [LFR N-1] · Révisé N-1 · Écart · PLF N · Écart. Une rangée par grand impôt net, puis les recettes non fiscales et les recettes de l'État. Les tableaux des PLF 2015 à 2018, aux en-têtes fondus (« LFR 2014 Révisé 2014 Écarts LFR »), ne sont pas lus.",
+      "reconnaitre": {
+        "colonne_0": "md€",
+        "colonnes": [
+          "^exec",
+          "^revise (?:19|20)\\d{2}$",
+          "^plf"
+        ],
+        "rangee": "recettes fiscales nettes"
+      },
+      "libelle": "libelle",
+      "rangees": "assemblees",
+      "nouvelle": "^(?:1\\d{3}\\b|[A-F][.'’]?\\s|\\d+[a-z]*\\s|Recettes\\b)",
+      "code": "^(1\\d{3})\\b(?:\\s*[–\\-:]\\s*|\\s+)?",
+      "unite_colonne_0": "m(?:d)?€",
+      "defaut": {
+        "categorie": "net"
+      },
+      "motifs": [
+        [
+          "non fiscales",
+          {
+            "categorie": "non-fiscal"
+          }
+        ],
+        [
+          "^recettes de l|^recettes totales",
+          {
+            "categorie": "autre"
+          }
+        ]
+      ],
+      "colonnes": [
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis",
+          "empilee": {
+            "reference": "lfi-lfr"
+          }
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "requis"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nom": "sous-tableau",
+      "sens": "Le tableau de détail d'un impôt (impôt sur le revenu, TICPE ou accises, TVA…), depuis le PLF 2019 : En Md€ (ou en M€) · Exécution N-2 · Prévision N-1 · Prévision N. La prévision N-1 est la prévision révisée, la prévision N celle du PLF. Sa catégorie : brut, remboursements et dégrèvements (« R&D IR », « Remboursements et dégrèvements de TICPE »), net, par le libellé.",
+      "reconnaitre": {
+        "colonne_0": "^en m(?:d)?€$",
+        "colonnes": [
+          "^exec",
+          "^prev"
+        ]
+      },
+      "libelle": "libelle",
+      "rangees": "assemblees",
+      "nouvelle": "^(?:1\\d{3}\\b|[A-F][.'’]?\\s|\\d+[a-z]*\\s|Recettes\\b)",
+      "code": "^(1\\d{3})\\b(?:\\s*[–\\-:]\\s*|\\s+)?",
+      "unite_colonne_0": "m(?:d)?€",
+      "motifs": [
+        [
+          "^(?:r&d|remboursements)",
+          {
+            "categorie": "remboursements-degrevements"
+          }
+        ],
+        [
+          "\\bbrute?\\b",
+          {
+            "categorie": "brut"
+          }
+        ],
+        [
+          "\\bnette?\\b",
+          {
+            "categorie": "net"
+          }
+        ]
+      ],
+      "colonnes": [
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis",
+          "empilee": {
+            "reference": "lfi-lfr"
+          }
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "requis"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "nom": "ligne",
+      "sens": "Le tableau des recettes par ligne budgétaire, en milliers d'euros (PLF 2006 à 2022) : [Numéro de ligne ·] Désignation des recettes · [Exécution N-2] · Évaluation initiale N-1 · Évaluation révisée N-1 · Écarts… · Évaluation proposée N. Une rangée par ligne budgétaire (code à quatre chiffres 1xxx, en tête du libellé ou dans sa propre colonne), sous l'intitulé du groupe sans code au-dessus (« Impôt net sur le revenu »). L'intitulé est le libellé sans ce que la cellule a pris de la rangée suivante (« Remboursements et dégrèvements… », PLF 2012 à 2015).",
+      "reconnaitre": {
+        "unite": "milliers",
+        "libelles": "^(?!.*(?:identifiant|categorie juridique|secteur|mission / programme)).*(?:designation des recettes|evaluation)",
+        "rangee": "^1\\d{3}\\b"
+      },
+      "libelle": "libelle",
+      "rangees": "assemblees",
+      "nouvelle": "^(?:1\\d{3}\\b|[A-F][.'’]?\\s|\\d+[a-z]*\\s|Recettes\\b)",
+      "code": "^(1\\d{3})\\b(?:\\s*[–\\-:]\\s*|\\s+)?",
+      "groupe": "groupe",
+      "intitule": [
+        "(?i)\\s+Remboursements\\s+et\\s+d[ée]gr[èe]vements\\b.*$",
+        "(?i)\\s+Remboursements\\s+de\\s+prime\\b.*$"
+      ],
+      "defaut": {
+        "categorie": "brut"
+      },
+      "colonnes": [
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis",
+          "empilee": {
+            "reference": "lfi-lfr"
+          }
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "requis"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "champs": [
+    [
+      "doc",
+      "string",
+      "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"
+    ],
+    [
+      "tableau",
+      "string",
+      "identifiant du tableau dans le document"
+    ],
+    [
+      "rangee",
+      "integer",
+      "rang de la rangée dans les lignes du tableau"
+    ],
+    [
+      "colonne",
+      "integer",
+      "rang de la colonne"
+    ],
+    [
+      "forme",
+      "string",
+      "la forme du tableau dans la famille : synthese, synthese-md, sous-tableau, ligne"
+    ],
+    [
+      "libelle",
+      "string",
+      "le libellé imprimé de la rangée, toutes ses lignes, sans son code ni marque d'appel"
+    ],
+    [
+      "intitule",
+      "string",
+      "le libellé sans son rang ni sa formule (« A. », « 3bis », « (A.1 – B.1) »)"
+    ],
+    [
+      "code",
+      "string",
+      "le numéro de la ligne budgétaire (quatre chiffres, 1xxx)"
+    ],
+    [
+      "groupe",
+      "string",
+      "l'intitulé du groupe de lignes budgétaires au-dessus (« Impôt net sur le revenu »)"
+    ],
+    [
+      "categorie",
+      "string",
+      "brut, remboursements-degrevements, net, non-fiscal, prelevement ou autre"
+    ],
+    [
+      "ligne",
+      "integer",
+      "le rang de la ligne dans la rangée, à partir de 1 (une rangée sur plusieurs lignes)"
+    ],
+    [
+      "grandeur",
+      "string",
+      "recette"
+    ],
+    [
+      "exercice",
+      "integer",
+      "l'année du montant, imprimée dans le libellé de la colonne (N-1 pour une LFR qui n'en imprime pas)"
+    ],
+    [
+      "nature",
+      "string",
+      "realisation (exécution) ou prevision"
+    ],
+    [
+      "reference",
+      "string",
+      "execution, lfi, lfi-lfr, lfr, revise, plf"
+    ],
+    [
+      "montant",
+      "number",
+      "le montant ; vide quand la cellule dit qu'il manque, ou qu'elle n'est pas lue comme un nombre (points de milliers des PLF 2006 à 2008)"
+    ],
+    [
+      "etat",
+      "string",
+      "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"
+    ],
+    [
+      "unite",
+      "string",
+      "l'unité du montant : celle du tableau, ou celle qu'imprime l'en-tête de la première colonne (« En Md€ »)"
+    ]
+  ]
+}

@@ -1,8 +1,12 @@
 """Série `recettes-fiscales` : recettes fiscales de l'État par grand impôt et par ligne budgétaire,
 d'une édition des *Voies et moyens* tome I à l'autre (PLF 2006–2027).
 
-Recalculée à partir des enregistrements (`corpus/plf/voies-et-moyens-t1/*/enregistrements.jsonl`) et du
-référentiel `referentiels/entites/correspondances-recettes-fiscales.json`. Écrite par `series.ecrire` :
+Recalculée à partir des tableaux que le schéma `recettes-fiscales` a nommés (`famille` dans `tableaux.jsonl`,
+`series.tableaux`), des enregistrements tirés des sous-sections en texte (`enregistrements.jsonl`, PLF 2023 et
+suivants) et du référentiel `referentiels/entites/correspondances-recettes-fiscales.json`. Le schéma dit ce que
+vaut chaque cellule (libellé, code, catégorie de la rangée ; référence, exercice, unité de la colonne) ; la
+série dit quels tableaux nourrissent quelles clés (`lignes_tableaux`), lit le montant d'une cellule (`montant`,
+celui du lecteur du texte) et le ramène en millions d'euros (`facteur`). Écrite par `series.ecrire` :
 `serie.json` (métadonnées, unités, natures, éditions couvertes, synthèse des contrôles), et une ligne par impôt
 ou ligne budgétaire suivi (clé, intitulés, éditions, changements de périmètre), avec ses `etats` (un par
 édition : intitulé, niveau, catégorie, unité imprimée, source) et ses `points` (année, nature, référence,
@@ -26,9 +30,11 @@ Contrôles (`lpa38 series --anomalies`) :
 import difflib
 import json
 import os
+import re
 import statistics
 from collections import Counter, defaultdict
 
+from ..collection.vm_t1 import montant
 from ..collection.vm_t2.coherence import _norm_text
 from .. import series
 
@@ -49,17 +55,154 @@ def charger_referentiel(root):
     return ref
 
 
+def facteur(unite):
+    """Le facteur qui ramène un montant de l'unité imprimée (« milliers d'euros », « En Md€ ») en M€."""
+    u = (unite or "").lower()
+    return 0.001 if "millier" in u or "k€" in u else 1000.0 if "milliard" in u or "md€" in u else 1.0
+
+
+# Les lignes des tableaux de détail d'un impôt (forme `sous-tableau`) que suit la série, par libellé : leur clé.
+SOUS_TABLEAUX = [
+    (r"^imp[ôo]t brut sur le revenu$", "synthese:impot-brut-sur-le-revenu"),
+    (r"^r&d ir$", "synthese:rd-impot-sur-le-revenu"),
+    (r"^(?:ticpe brute [ée]tat|accise brute sur les carburants\s*[-–]\s*part [ée]tat|accise sur les produits "
+     r"[ée]nerg[ée]tiques \(ex-ticpe\) brute [ée]tat)$", "synthese:ticpe-brute-etat"),
+    (r"^remboursements et d[ée]gr[èe]vements (?:de ticpe|de l['’]ex-ticpe|d['’]accise sur les carburants)$",
+     "synthese:rd-ticpe"),
+    (r"^tva brute totale", "synthese:tva-brute-totale"),
+    (r"^tva nette totale", "synthese:tva-nette-totale"),
+]
+# Les impôts dont la synthèse en M€ imprime le brut sous le nom de l'impôt (section A) : leur clé dit `-brut`.
+BRUTS = ("impot-sur-le-revenu", "impot-sur-les-societes", "impot-sur-les-societes-et-csb", "taxe-sur-la-valeur-ajoutee",
+         "taxe-interieure-sur-les-produits-petroliers", "taxe-interieure-de-consommation-sur-les-produits-energetiques")
+
+
+def _rangees(t):
+    """Les rangées que le schéma a nommées dans `t`, [(dimensions, [(ligne, dimensions de la ligne)…])] : une
+    rangée commence à sa première ligne (`ligne` 1)."""
+    out = []
+    for k, d in t["famille"]["rangees"]:
+        if d["ligne"] == 1 or not out:
+            out.append((d, []))
+        out[-1][1].append((k, d))
+    return out
+
+
+def _unite(t):
+    """L'unité imprimée des montants de `t` : celle de ses colonnes (l'en-tête de la première, « En Md€ »), sinon
+    celle du tableau."""
+    return next((d["unite"] for _, d in t["famille"]["colonnes"] if d.get("unite")), None) \
+        or t.get("unite_brut") or t.get("unite")
+
+
+def _valeurs(t, lignes):
+    """Les montants d'une rangée : une cellule non vide par ligne et par colonne nommées, en M€."""
+    out = []
+    for k, dl in lignes:
+        r = t["lignes"][k]
+        for j, dc in t["famille"]["colonnes"]:
+            brut = (r[j] if j < len(r) else "").strip()
+            d = {**dc, **dl}
+            val, etat = montant(brut, facteur(d.get("unite") or t.get("unite")))
+            if etat != "vide":
+                out.append({"annee": d["exercice"], "nature": d["nature"], "reference": d["reference"],
+                            "brut": brut, "valeur": val, "etat": etat})
+    return out
+
+
+def _cle_synthese(d, _):
+    """La clé d'un agrégat du tableau récapitulatif en M€ : son intitulé, avec ce qu'il ne dit pas (`rd-` pour un
+    remboursement, `-brut` pour un impôt de la section A ; au PLF 2021, la section A imprime « Impôt net » pour
+    le brut)."""
+    if not d.get("libelle") or not d.get("intitule"):
+        return None
+    base, cat = series.slug(d["intitule"]), d.get("categorie")
+    if cat == "remboursements-degrevements" and not base.startswith(("remboursements", "restitutions",
+                                                                       "autres-remboursements")):
+        return f"synthese:rd-{base}"
+    if cat == "brut" and base in ("impot-net-sur-le-revenu", "impot-net-sur-les-societes"):
+        return "synthese:" + base.replace("-net-", "-brut-")
+    if cat == "brut" and not any(k in base for k in ("brut", "recettes-fiscales")) and base in BRUTS:
+        return f"synthese:{base}-brut"
+    return f"synthese:{base}"
+
+
+def _cle_synthese_md(d, _):
+    """La clé d'un agrégat de la synthèse en Md€ : son libellé."""
+    return f"synthese:{series.slug(d['libelle'])}" if d.get("libelle") else None
+
+
+def _cle_sous_tableau(d, rangees):
+    """La clé d'une ligne d'un tableau de détail d'un impôt que la synthèse n'imprime pas (`SOUS_TABLEAUX` ;
+    « Remboursements et dégrèvements » seul, dans le tableau de la TVA), ou None."""
+    lab = (d.get("libelle") or "").lower()
+    num = next((n for motif, n in SOUS_TABLEAUX if re.search(motif, lab)), None)
+    if num is None and lab == "remboursements et dégrèvements" and \
+            any("tva brute totale" in (x.get("libelle") or "").lower() for x, _ in rangees):
+        num = "synthese:rd-taxe-sur-la-valeur-ajoutee"
+    return num
+
+
+def _cle_ligne(d, _):
+    return f"ligne:{d['code']}" if d.get("code") else None
+
+
+def _lues(t, vus, cle, niveau="synthese", redite=False):
+    """Les rangées de `t` que `cle` nomme, sous la forme des enregistrements tirés du texte : une clé par
+    rangée chiffrée, la première imprimée dans l'édition (`vus`) ; avec `redite`, une rangée qui redit une clé
+    prend `-2`, `-3`…"""
+    out, rangees = [], _rangees(t)
+    for d, lignes in rangees:
+        num = cle(d, rangees)
+        valeurs = _valeurs(t, lignes) if num and (redite or num not in vus) else None
+        if not valeurs:
+            continue
+        numero, n = num, 2
+        while numero in vus:
+            numero, n = f"{num}-{n}", n + 1
+        vus.add(numero)
+        out.append({"type": "recette-fiscale", "numero": numero, "niveau": niveau, "categorie": d.get("categorie"),
+                    "code_ligne": d.get("code"), "groupe": d.get("groupe"), "intitule": d["intitule"],
+                    "libelle_brut": d["libelle"], "unite": "M€", "unite_brut": _unite(t), "extraction": "tableau",
+                    "valeurs": valeurs, "sources": {"tableau": f"{t['doc']}#{t['id']}"}})
+    return out
+
+
+def lignes_tableaux(tableaux):
+    """Les agrégats et lignes budgétaires d'une édition tirés des tableaux que le schéma a nommés, dans l'ordre :
+    le premier tableau récapitulatif en M€, sinon la synthèse en Md€ et les tableaux de détail d'un impôt ; puis
+    les tableaux par ligne budgétaire. Sous la forme des enregistrements tirés du texte, que lit `construire`."""
+    par = defaultdict(list)
+    for t in tableaux:
+        par[t["famille"]["forme"]].append(t)
+    vus, out = set(), []
+    if par["synthese"]:
+        out = _lues(par["synthese"][0], vus, _cle_synthese, redite=True)
+    elif par["synthese-md"]:
+        out = _lues(par["synthese-md"][0], vus, _cle_synthese_md)
+        for t in par["sous-tableau"]:
+            out += _lues(t, vus, _cle_sous_tableau)
+    for t in par["ligne"]:
+        out += _lues(t, vus, _cle_ligne, "ligne")
+    return out
+
+
 def charger(cat, doc_dir):
-    """Les éditions construites de `plf/voies-et-moyens-t1` ayant un `enregistrements.jsonl`, triées par millésime."""
+    """Les éditions construites de `plf/voies-et-moyens-t1`, triées par millésime : les lignes tirées de leurs
+    tableaux (`lignes_tableaux`), puis leurs enregistrements tirés du texte."""
     eds = []
     for e in cat.values():
         if e.get("collection") != COLLECTION or not e.get("millesime"):
             continue
-        rp = os.path.join(doc_dir(e), "enregistrements.jsonl")
-        if not os.path.exists(rp):
+        d = doc_dir(e)
+        if not os.path.exists(os.path.join(d, "tableaux.jsonl")):
             continue
-        with open(rp) as f:
-            records = [json.loads(l) for l in f if l.strip()]
+        tabs = [t for t, _ in series.tableaux(d, lambda t: (t.get("famille") or {}).get("nom") == SERIE)]
+        records = lignes_tableaux(tabs)
+        rp = os.path.join(d, "enregistrements.jsonl")
+        if os.path.exists(rp):
+            with open(rp) as f:
+                records += [json.loads(l) for l in f if l.strip()]
         eds.append({"id": e["id"], "millesime": e["millesime"], "records": records})
     return sorted(eds, key=lambda x: x["millesime"])
 
@@ -447,7 +590,8 @@ def ecrire(root, entites, points, etats, meta):
         "description": (
             "Recettes fiscales de l'État par grand impôt (synthèse) et par ligne budgétaire (4 chiffres), "
             "d'une édition des Voies et moyens tome I à l'autre (PLF 2006–2027). "
-            "Recalculée à partir des enregistrements (lpa38 series) ; ne pas modifier à la main."
+            "Recalculée par lpa38 series, à partir des tableaux lus par le schéma recettes-fiscales et des "
+            "sous-sections en texte ; ne pas modifier à la main."
         ),
         "cle": (
             "recette:<slug> pour un agrégat de synthèse (renommages suivis) ; "

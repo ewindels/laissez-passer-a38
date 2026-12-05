@@ -189,9 +189,10 @@ def passe(entries, root, load):
         reconnus = [s for s in signalements.load(e["id"], root) if s.get("controle")]
         voisins = {x[0]["id"]: set(x[3]) for x in (prec, suiv) if x}
         champs = getattr(collection.get(e.get("parseur")), "CHAMPS_STABLES", None)
-        if recs and champs is None:
+        if champs is None and (recs or voisins):
             # Une collection sans champ stable ne suit pas ses enregistrements d'une édition à
-            # l'autre : l'« article 2 » d'un PLF n'est pas celui du suivant.
+            # l'autre : l'« article 2 » d'un PLF n'est pas celui du suivant. Ni leur nombre : une
+            # édition dont tout se lit dans les tableaux (VM tome I avant 2023) n'en a pas.
             cont_check, cont = {"nom": "continuite-collection", "resultat": "non-lance",
                                 "detail": "numéros propres à chaque édition, qui ne suivent pas une entité"}, {}
         else:

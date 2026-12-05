@@ -377,7 +377,16 @@ Un **schéma de famille** dit, une fois pour une famille de tableaux, comment se
 - **par niveaux** (`niveaux`, `lectures`) : la rangée se nomme par son code (programme, action…), la colonne par son rang dans un groupe ou par son libellé ;
 - **par libellé** (`libelle`) : chaque rangée est l'entité que nomme sa première colonne (sans marque d'appel de note : « Total* » donne « Total » ; telle qu'imprimée avec `libelle_brut`), sous le nom de dimension que donne `libelle` ; chaque colonne est nommée par le premier de ses `colonnes` dont le `motif` reconnaît son libellé : une `grandeur` et ses dimensions fixes (`nature`, `unite`), celles que le libellé imprime (`lus` : un motif par dimension, son premier groupe lu dans le libellé tel qu'imprimé), et `exercice` quand elle en a un (l'année imprimée dans le libellé, hors des mentions `lus` ; sinon celle du document, `N`, ou aucune, `imprime`). Une colonne de texte (`dimension`) n'est pas une mesure : son texte devient une dimension de la rangée (le numéro d'une mesure, un commentaire, une unité). Quand la première colonne est elle-même une colonne de texte, la rangée n'a pas de libellé. Une rangée par libellé non vide, ou par ligne non vide (`"rangees": "toutes"`).
 
-`reconnaitre` dit aussi `libelles` : un motif sur l'en-tête entier, ses libellés de colonnes (normalisés) dans l'ordre, joints par « | ». Il fixe le rang d'une colonne (« Unité » parmi les trois premières).
+`reconnaitre` dit aussi `libelles` : un motif sur l'en-tête entier, ses libellés de colonnes (normalisés) dans l'ordre, joints par « | ». Il fixe le rang d'une colonne (« Unité » parmi les trois premières). Et encore `unite`, un motif sur l'unité du tableau (« millions », « milliers »), et `rangee`, un motif que doit imprimer l'une des rangées dans l'une de ses trois premières cellules (un code de ligne budgétaire).
+
+Une colonne reconnue sans grandeur ni dimension n'est pas lue : c'est ainsi qu'on écarte « Écarts… », « Mesures nouvelles… ». Son exercice peut être `requis` : une seule année imprimée, sinon la colonne n'est pas lue (aucune année, ou deux en-têtes fondus, « Prévision 2019 Prévision 2020 »). `selon_exercice` fixe des dimensions par l'écart de l'exercice à l'année du document (« Prévision 2025 » au PLF 2026 est la prévision révisée : `"N-1": {"reference": "revise"}`). `unite_colonne_0` lit l'unité dans l'en-tête de la première colonne (« En Md€ ») : c'est celle de toutes les colonnes lues (`unite`).
+
+Quand une rangée tient sur plusieurs lignes, la forme les assemble (`"rangees": "assemblees"`) :
+- **le libellé** est le texte des colonnes avant la première colonne lue ; une ligne sans montant dans les colonnes lues, dont le libellé ne commence pas une rangée (`nouvelle`, un motif sur le texte imprimé), en finit le libellé ;
+- **une colonne empilée** (`empilee`) imprime deux montants de la rangée l'un sous l'autre (LFI, puis LFI+LFR) : la rangée s'étend sur les lignes suivantes qui n'ont de montant que dans cette colonne, et le second montant prend les dimensions d'`empilee` (`"reference": "lfi-lfr"`) ;
+- **chaque ligne lue** porte son rang dans la rangée (`ligne`, à partir de 1) : une rangée commence à sa ligne 1 ;
+- **puis le libellé se lit** : son code en tête (`code`, le premier groupe du motif ; `libelle` est ce qui suit), son intitulé (`intitule` : les motifs qu'on en retire, un rang « A. », une formule « (A.1 – B.1) »), ses dimensions par motif (`sections` : la première qui reconnaît le libellé vaut pour sa rangée et les suivantes, à partir de `defaut` ; `motifs` : pour elle seule) et son groupe (`groupe` : le libellé de la dernière rangée sans code au-dessus). Une rangée sans libellé ni code n'est pas lue ;
+- **une colonne qui redit les dimensions d'une précédente** n'est pas lue : un en-tête qui déborde sur la suivante (« évaluations révisées pour 2005 », sous « Écarts entre les évaluations… »).
 
 Les schémas :
 
@@ -402,6 +411,17 @@ Les schémas :
 
   L'exercice d'une colonne est l'année que son libellé imprime, sinon celle du PLF (« Coût en millions d'euros », « Nombre »). Le tableau d'écart n'en a pas : ses coûts sont ceux de l'année N-2, que seul le paragraphe au-dessus imprime (« L'évaluation de l'année 2024… »). La nature d'un coût n'est une dimension que si l'en-tête l'imprime. Ce que le tableau ne dit pas, la série le lit ailleurs, et le prouve (section 9, « Les indicateurs agrégés »).
 - **`indicateurs-performance`** (PAP et RAP, 2006 à aujourd'hui, niveaux mission et programme) : le tableau d'un indicateur de performance. Une forme, `indicateur`, reconnue à une colonne « Unité » parmi les trois premières, suivie d'une colonne qui imprime une année ou « Cible » (`libelles`), où qu'il soit dans le document. Elle se lit par libellé, une rangée par ligne non vide : `intitule` (le sous-indicateur, tel qu'imprimé, marques d'appel comprises), `unite`, et aux RAP récents `atteinte_cible` (colonnes de texte). Quand l'unité est la première colonne, la rangée n'a pas d'`intitule` : c'est l'indicateur, dont le titre est au-dessus du tableau. Chaque colonne datée a la grandeur `valeur`, sa `nature` quand l'en-tête l'imprime (`realisation`, `realisation-provisoire`, `prevision`, `prevision-actualisee` — « actualisée », ou « Prévision mi 2008 » —, `cible`), sa `reference` (« PAP 2025 », « mi 2008 », « LFI 2008 ») et son `exercice`, l'année imprimée hors de la référence (`imprime` : « Prévision PAP 2025 » n'en a pas). Une colonne qui n'imprime ni nature ni année n'est pas lue (« Périmètre »). Le tableau ne dit ni l'indicateur, ni l'objectif, ni le programme, ni ce que vaut une cellule (un nombre, une durée « 5h05 », « nd », un seuil, une précision « (p) ») : la série les lit (section 9, « La série `indicateurs-performance` »).
+
+- **`recettes-fiscales`** (*Voies et moyens* tome I, PLF 2006 à aujourd'hui) : les tableaux des recettes de l'État. Quatre formes, lues par libellé, aux rangées assemblées (une rangée peut tenir sur plusieurs lignes). Chaque colonne lue a la grandeur `recette`, sa `nature` (`realisation` pour l'exécution, `prevision` sinon), sa `reference` (`execution`, `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`) et son `exercice`, l'année imprimée (une seule ; une LFR qui n'en imprime pas, « LFR 1 », vaut pour N-1). Les colonnes d'écart, de variation et de mesures ne sont pas lues.
+
+  | Forme | Reconnue à | Rangée | Colonnes |
+  | --- | --- | --- | --- |
+  | `synthese` : le tableau récapitulatif des recettes du budget général, PLF 2006 à 2022 | l'unité « millions » et une colonne « Désignation des recettes » | `libelle`, `intitule` (sans le rang « A. », « 3bis », ni la formule), `categorie` par section : A. brut, B. (ou « A déduire ») `remboursements-degrevements`, C. (ou A'.) `net`, D. `non-fiscal`, E. `prelevement`, F. et totaux `autre` ; « … net des restitutions » est net | Exécution N-2 (depuis 2009), Évaluation initiale ou LFR N-1, révisée N-1, proposée N ; LFI et LFI+LFR empilés aux PLF 2021 et 2022 (`empilee`) |
+  | `synthese-md` : la synthèse des recettes nettes, depuis le PLF 2020 | « Md€ » en tête, des colonnes « Exécution », « Révisé AAAA », « PLF », une rangée « Recettes fiscales nettes » (les tableaux fondus des PLF 2015 à 2018 ne sont pas lus) | `libelle`, `categorie` (`net` ; `non-fiscal`, `autre` pour les recettes de l'État) | Exécution N-2, LFI N-1, LFR N-1, Révisé N-1, PLF N ; `unite` lue en tête (« En Md€ ») |
+  | `sous-tableau` : le détail d'un impôt (IR, TICPE ou accises, TVA…), depuis le PLF 2019 | « En Md€ » ou « en M€ » en tête, des colonnes « Exécution » et « Prévision » | `libelle`, `categorie` par le libellé (brut, net, remboursements) | Exécution N-2, Prévision N-1 (`revise`), Prévision N (`plf`) ; `unite` lue en tête |
+  | `ligne` : les recettes par ligne budgétaire, PLF 2006 à 2022 | l'unité « milliers », une colonne « Désignation des recettes » ou « Évaluation », une rangée de code 1xxx | `code` (la ligne budgétaire), `libelle`, `intitule` (sans ce que la cellule a pris de la rangée suivante, « Remboursements et dégrèvements… »), `groupe`, `categorie` `brut` | comme `synthese` |
+
+  Les montants des PLF 2006 à 2008 s'impriment avec un point de milliers (« 340.289 ») : `valeurs` ne les lit pas, la série si. Ce que le tableau ne dit pas (quelle clé suit une rangée d'une édition à l'autre, quelles lignes d'un tableau de détail la série retient) est dans la série (section 9, « La série `recettes-fiscales` ») ; les sous-sections en texte des éditions depuis le PLF 2023 restent des enregistrements (section 8).
 
 Un tableau lu par un schéma reçoit **`famille`** :
 
@@ -569,36 +589,35 @@ Le contrôle propre à ce type, `coherence-sommaire` (section 10), compare les a
 
 ### La recette fiscale du *Voies et moyens* tome I (`recette-fiscale`)
 
-Troisième type : un agrégat ou une ligne budgétaire de recette fiscale de l'État, tiré de *Voies et moyens* tome I (collection `plf/voies-et-moyens-t1`, PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`). Comme les évaluations préalables, le document est lu par le parseur générique ; ses enregistrements sont tirés ensuite de ses blocs et tableaux, après les corrections (`lpa38/collection/vm_t1.py`).
+Troisième type : une ligne budgétaire de recette fiscale de l'État que seul le texte imprime (collection `plf/voies-et-moyens-t1`, parseur `voies-et-moyens-t1@2006`). Les tableaux du tome I sont lus par le schéma `recettes-fiscales` (section 7) ; depuis le PLF 2023, l'édition n'imprime plus de tableau par ligne budgétaire, mais une sous-section structurée par ligne, « <Intitulé> (ligne XXXX) », en trois parties (RETOUR SUR N-2, LA RÉVISION… POUR N-1, L'ÉVALUATION PROPOSÉE POUR N). Comme les évaluations préalables, le document est lu par le parseur générique ; ses enregistrements sont tirés ensuite de ses blocs, après les corrections, et seulement quand aucun tableau par ligne budgétaire n'est lu (`lpa38/collection/vm_t1.py`).
 
 ```json
 {
   "type": "recette-fiscale",
-  "numero": "synthese:recettes-fiscales-nettes",
-  "niveau": "synthese",
-  "categorie": "net",
-  "code_ligne": null,
-  "intitule": "Recettes fiscales nettes",
-  "libelle_brut": "Recettes fiscales nettes",
+  "numero": "ligne:1406",
+  "niveau": "ligne",
+  "categorie": "brut",
+  "code_ligne": "1406",
+  "groupe": "Autres impôts directs et taxes assimilées",
+  "intitule": "Impôt sur la fortune immobilière",
   "unite": "M€",
-  "unite_brut": "En Md€",
-  "extraction": "tableau",
+  "unite_brut": "texte",
+  "extraction": "texte",
   "valeurs": [
-    { "annee": 2024, "nature": "realisation", "reference": "execution", "brut": "325,7", "valeur": 325700, "etat": "chiffre" },
-    { "annee": 2025, "nature": "prevision", "reference": "lfi", "brut": "349,6", "valeur": 349600, "etat": "chiffre" },
-    { "annee": 2025, "nature": "prevision", "reference": "revise", "brut": "353,8", "valeur": 353800, "etat": "chiffre" },
-    { "annee": 2026, "nature": "prevision", "reference": "plf", "brut": "372,9", "valeur": 372900, "etat": "chiffre" }
+    { "annee": 2024, "nature": "realisation", "reference": "execution", "brut": "2 739 M€", "valeur": 2739, "etat": "chiffre", "source": "plf-2026-vm-t1#p023-y196" },
+    { "annee": 2025, "nature": "prevision", "reference": "revise", "brut": "2 965 M€", "valeur": 2965, "etat": "chiffre", "source": "plf-2026-vm-t1#p023-y252" },
+    { "annee": 2026, "nature": "prevision", "reference": "plf", "brut": "3 095 M€", "valeur": 3095, "etat": "chiffre", "source": "plf-2026-vm-t1#p023-y308" }
   ],
-  "sources": { "tableau": "plf-2026-vm-t1#p006-t454" },
-  "page": 6
+  "sources": { "titre": "plf-2026-vm-t1#p023-y153" },
+  "page": 23
 }
 ```
 
-- **`numero`** : unique dans le document (`synthese:<slug>` pour un agrégat de synthèse, `ligne:<NNNN>` pour une ligne budgétaire à 4 chiffres `1xxx`).
-- **`niveau`** : `synthese` (tableau récapitulatif en M€ de 2006 à 2022, tableau de synthèse en Md€ et sous-tableaux IR/TICPE/TVA depuis 2023) ou `ligne` (tableaux détaillés en milliers d'euros de 2006 à 2022 ; depuis 2023, en l'absence de tableaux détaillés, sous-sections structurées « (ligne XXXX) » avec `extraction: "texte"`).
-- **`categorie`** : `brut`, `net`, `remboursements-degrevements`, `non-fiscal`, `prelevement` ou `autre`.
-- **`valeurs`** : toutes les valeurs numériques sont ramenées en millions d'euros (`unite: "M€"`), tandis que `brut` et `unite_brut` conservent exactement la forme imprimée (milliers, millions ou milliards d'euros). Chaque point porte **`annee`**, **`nature`** (`realisation` pour l'exécution N-2, `prevision` pour LFI, LFR, révisé N-1 et PLF N), **`reference`** (`execution`, `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`), **`brut`**, **`valeur`** et **`etat`**.
-- **`sources`** : `tableau` (`doc-id#pXXX-tYYY`) pour une extraction tabulaire, ou `titre` (`doc-id#pXXX-yYYY`) et `valeurs[].source` (bloc exact de chaque montant) pour une extraction en sous-section structurée (2023–2027).
+- **`numero`** : `ligne:<NNNN>`, la ligne budgétaire à quatre chiffres que le titre de la sous-section imprime ; une sous-section de deux lignes (« (lignes 1705-1706) », donations et successions) en donne deux.
+- **`groupe`** : le titre de niveau 1 ou 2 au-dessus (« Autres impôts directs et taxes assimilées »).
+- **`valeurs`** : le premier montant de chaque partie (« 2 739 M€ », « 4,9 Md€ »), en millions d'euros ; `brut` garde le montant tel qu'imprimé, `source` le bloc qui l'imprime. Chaque point porte **`annee`** (celle du titre de la partie), **`nature`** (`realisation` pour le retour sur N-2, `prevision` sinon) et **`reference`** (`execution`, `revise`, `plf`). Une partie qui dit le montant « au même niveau » que la précédente le reprend (`brut` : « =… »).
+- **`sources`** : `titre`, le titre de la sous-section.
+- Le contrôle `ordre-lecture` avertit quand aucun tableau récapitulatif (formes `synthese` ou `synthese-md` du schéma) n'est lu.
 
 ## 9. Séries : agréger d'un document à l'autre
 
@@ -800,7 +819,10 @@ Le même lecteur sert le contrôle `couverture-indicateurs` de la construction (
 
 ### La série `recettes-fiscales`
 
-Les recettes fiscales de l'État extraites des 22 éditions de *Voies et moyens* tome I (PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`) nourrissent `series/recettes-fiscales/` (avec `etats`) :
+Les recettes fiscales de l'État extraites des 22 éditions de *Voies et moyens* tome I (PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`) nourrissent `series/recettes-fiscales/` (avec `etats`). Elle lit les tableaux que le schéma `recettes-fiscales` a nommés (section 7, `series.tableaux`) et les enregistrements tirés des sous-sections en texte (section 8), sous la même forme (`lpa38/series/recettes_fiscales.py`, `lignes_tableaux`) :
+
+- **D'où viennent les points.** Le premier tableau récapitulatif en M€ (forme `synthese`) ; à défaut (depuis le PLF 2023), la synthèse en Md€ (`synthese-md`) et, des tableaux de détail d'un impôt (`sous-tableau`), les seules lignes que la synthèse n'imprime pas : impôt brut sur le revenu, « R&D IR », TICPE (ou accise sur les carburants) brute État et ses remboursements, TVA brute et nette totales et ses remboursements (`SOUS_TABLEAUX`). Puis les tableaux par ligne budgétaire (`ligne`), une ligne par code, la première imprimée ; à défaut (depuis le PLF 2023), les sous-sections en texte. Le montant d'une cellule se lit sur son texte (`montant`, celui du lecteur du texte : `valeurs` ne lit pas les points de milliers des PLF 2006 à 2008), ramené en M€ par l'unité que le schéma déclare (`facteur`). Chaque point cite son tableau (`doc-id#pXXX-tYYY`) ou, pour le texte, son bloc.
+- **La clé d'un agrégat** se tire de son intitulé, avec ce qu'il ne dit pas : `rd-` pour un remboursement, `-brut` pour un grand impôt de la section A, et au PLF 2021 « Impôt net sur le revenu » imprimé à la place du brut en section A ; un second agrégat du même intitulé prend `-2`.
 
 - **Clés** : `recette:<slug>` pour un agrégat de synthèse (renommages suivis : `recette:recettes-fiscales-nettes`, `recette:impot-net-sur-le-revenu`, `recette:impot-net-sur-les-societes`, `recette:taxe-sur-la-valeur-ajoutee-nette`, `recette:accises-sur-les-energies-nettes`, etc.), et `recette:ligne-<NNNN>` pour une ligne budgétaire à 4 chiffres (`recette:ligne-1406` ISF/IFI, `recette:ligne-1706` droits de succession, `recette:ligne-1705` donations, etc.).
 - **Unité et natures** : toutes les valeurs sont converties en `M€` (`brut` et `unite_brut` conservent l'unité imprimée) ; `nature` distingue `realisation` (`reference: "execution"`) et `prevision` (`reference`: `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`).
