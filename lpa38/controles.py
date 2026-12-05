@@ -290,7 +290,8 @@ def en_tete_donnees(t):
     def redite(j, c):
         col = [(r[j] or "").strip() for r in rows if j < len(r) and (r[j] or "").strip()]
         formes = [_forme(v) for v in col]
-        if max(set(formes), key=formes.count, default=None) != _forme(c):
+        # à égalité, la première forme dans l'ordre du tableau (l'ordre d'un `set` change d'une exécution à l'autre)
+        if max(dict.fromkeys(formes), key=formes.count, default=None) != _forme(c):
             return False
         return any(j < len(r) and (r[0] or "").strip() not in ("", h0)
                    and ((r[j] or "").strip() == c or (mot(c) and mot((r[j] or "").strip()) == mot(c)))
