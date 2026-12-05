@@ -13,7 +13,7 @@ import re
 import sys
 import time
 
-from . import admission, depot, outils, rapprochements, series, signalements, sortie, structure
+from . import admission, collection, depot, outils, rapprochements, series, signalements, sortie, structure
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
 from .parseur import gabarits, source
