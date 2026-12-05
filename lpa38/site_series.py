@@ -15,37 +15,39 @@ EN_ATTENTE = '<span class="vide">—</span>'
 
 # --- Lecture -------------------------------------------------------------------------------------
 
-def _jsonl(path):
-    return [json.loads(l) for l in open(path)] if os.path.exists(path) else []
+def _entites(s, serie):
+    """{clé: ligne d'`entites.jsonl`} d'une série ; ses `points`, `etats` et `evaluations` reprennent leur `cle`."""
+    p = os.path.join(s, serie, "entites.jsonl")
+    d = {}
+    for l in (open(p) if os.path.exists(p) else ()):
+        e = json.loads(l)
+        for k in ("points", "etats", "evaluations"):
+            if k in e:
+                e[k] = [{"cle": e["cle"], **x} for x in e[k]]
+        d[e["cle"]] = e
+    return d
 
 
 def charger(root):
     """Les séries utiles au site, indexées par clé."""
     s = os.path.join(root, SERIES)
     d = {}
-    d["mesures"] = {m["cle"]: m for m in _jsonl(os.path.join(s, "depenses-fiscales", "mesures.jsonl"))}
-    d["etats"] = defaultdict(list)
-    for e in _jsonl(os.path.join(s, "depenses-fiscales", "etats.jsonl")):
-        d["etats"][e["cle"]].append(e)
-    d["points"] = defaultdict(list)
-    for p in _jsonl(os.path.join(s, "depenses-fiscales", "points.jsonl")):
-        d["points"][p["cle"]].append(p)
-    d["evaluations"] = defaultdict(list)
+    df = _entites(s, "depenses-fiscales")
+    d["mesures"] = {c: {k: v for k, v in m.items() if k not in ("points", "etats", "evaluations")} for c, m in df.items()}
+    d["etats"] = {c: m["etats"] for c, m in df.items()}
+    d["points"] = {c: m["points"] for c, m in df.items()}
+    d["evaluations"] = {c: m["evaluations"] for c, m in df.items()}
     d["evaluations_par_source"] = defaultdict(list)
-    for ev in _jsonl(os.path.join(s, "depenses-fiscales", "evaluations.jsonl")):
-        d["evaluations"][ev["cle"]].append(ev)
-        titre_src = (ev.get("sources") or {}).get("titre")
-        if titre_src:
-            d["evaluations_par_source"][titre_src].append(ev)
-    d["couteuses"] = defaultdict(list)
-    for p in _jsonl(os.path.join(s, "depenses-fiscales-plus-couteuses", "points.jsonl")):
-        d["couteuses"][p["cle"]].append(p)
+    for evs in d["evaluations"].values():
+        for ev in evs:
+            titre_src = (ev.get("sources") or {}).get("titre")
+            if titre_src:
+                d["evaluations_par_source"][titre_src].append(ev)
+    d["couteuses"] = {c: e["points"] for c, e in _entites(s, "depenses-fiscales-plus-couteuses").items()}
     for nom, serie in (("missions", "depenses-fiscales-par-mission"), ("impots", "depenses-fiscales-par-impot")):
-        d[nom] = {e["cle"]: e for e in _jsonl(os.path.join(s, serie, "entites.jsonl"))}
-        pts = defaultdict(list)
-        for p in _jsonl(os.path.join(s, serie, "points.jsonl")):
-            pts[p["cle"]].append(p)
-        d["points_" + nom] = pts
+        ents = _entites(s, serie)
+        d["points_" + nom] = {c: e.pop("points") for c, e in ents.items()}
+        d[nom] = ents
     d["pages"] = set(d["mesures"]) | set(d["missions"]) | set(d["impots"])
     # Par source de fiche (le bloc titre), pour les liens inverses depuis le document.
     d["par_source"] = {e["source"]: e for es in d["etats"].values() for e in es}
@@ -365,7 +367,7 @@ def page_df(m, d, trouve):
         eval_html = (
             '<h2>Évaluations préalables</h2>'
             '<p class="intro">Articles du projet de loi de finances (PLF 2010–2027) reliés par référence juridique '
-            'ou numéro de dépense fiscale (<code>series/depenses-fiscales/evaluations.jsonl</code>).</p>'
+            'ou numéro de dépense fiscale (<code>evaluations</code>, dans <code>series/depenses-fiscales/entites.jsonl</code>).</p>'
             '<div class="table-wrap"><table class="serie"><thead><tr><th>Édition</th><th>Article</th>'
             f'<th>Passages</th><th>Lien</th></tr></thead><tbody>{"".join(e_rows)}</tbody></table></div>')
 
@@ -512,7 +514,7 @@ def page_entite(e, d, nom):
   <h2>Ses dépenses fiscales</h2>
   {_liste_df(d, cle, up)}
   <p class="sources">Série <code>{"depenses-fiscales-par-mission" if mission else "depenses-fiscales-par-impot"}</code>,
-  et <code>series/depenses-fiscales/etats.jsonl</code> pour les mesures rattachées.</p>
+  et les <code>etats</code> de <code>series/depenses-fiscales/entites.jsonl</code> pour les mesures rattachées.</p>
 </main>"""
     return _layout(e["libelle_courant"], body, _profondeur(chem))
 

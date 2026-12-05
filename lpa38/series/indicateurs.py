@@ -8,8 +8,8 @@ moyens* tome II (familles de tableaux : `agregats.py`). Une série par type de c
 - `depenses-fiscales-plus-couteuses` : `df:<numéro courant>` (la clé de la série `depenses-fiscales`), rang
   et coût N.
 
-Trois fichiers par dossier : `serie.json` (ce que vaut chaque colonne, édition par édition, avec le bloc qui
-le prouve), `entites.jsonl` (une ligne par entité), `points.jsonl` (une ligne par point).
+Chaque dossier est écrit par `series.ecrire` : `serie.json` (ce que vaut chaque colonne, édition par édition,
+avec le bloc qui le prouve), et une ligne par entité avec ses `points`.
 
 **Identité d'une entité.** Son libellé imprimé, sans typographie (`agregats.slug`). Un changement de libellé
 ne relie deux entités que si le référentiel `referentiels/entites/indicateurs-depenses-fiscales.json` le
@@ -29,6 +29,7 @@ import re
 
 from . import agregats as ag
 from . import depenses_fiscales as df
+from .. import series
 
 REFERENTIEL = os.path.join("referentiels", "entites", "indicateurs-depenses-fiscales.json")
 SERIES = {
@@ -504,7 +505,6 @@ def sans_objet(ref):
 
 def ecrire(root, serie, entites, points, meta):
     d = os.path.join(root, "series", serie)
-    os.makedirs(d, exist_ok=True)
     conf = SERIES[serie]
     doc = {
         "serie": serie,
@@ -540,10 +540,4 @@ def ecrire(root, serie, entites, points, meta):
         doc["perimetre"] = ("Jusqu'au PLF 2019, le tableau liste toutes les missions du budget, même sans dépense "
                             "fiscale (coût et nombre nuls) ; depuis le PLF 2021, seulement celles qui en ont. "
                             "Une mission absente d'une édition récente n'a donc pas de dépense fiscale rattachée.")
-    with open(os.path.join(d, "serie.json"), "w") as f:
-        f.write(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
-    with open(os.path.join(d, "entites.jsonl"), "w") as f:
-        f.writelines(json.dumps(e, ensure_ascii=False) + "\n" for e in entites)
-    with open(os.path.join(d, "points.jsonl"), "w") as f:
-        f.writelines(json.dumps(p, ensure_ascii=False) + "\n" for p in points)
-    return d
+    return series.ecrire(d, doc, entites, points)

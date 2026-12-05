@@ -2,11 +2,11 @@
 d'une édition des *Voies et moyens* tome I à l'autre (PLF 2006–2027).
 
 Recalculée à partir des enregistrements (`corpus/plf/voies-et-moyens-t1/*/enregistrements.jsonl`) et du
-référentiel `referentiels/entites/correspondances-recettes-fiscales.json`. Quatre fichiers :
-- `serie.json` : métadonnées, unités, natures, éditions couvertes et synthèse des contrôles ;
-- `entites.jsonl` : une ligne par impôt ou ligne budgétaire suivi (clé, intitulés, éditions, changements de périmètre) ;
-- `points.jsonl` : une ligne par point (clé, année, nature, référence, valeur en M€, brut, édition, source) ;
-- `etats.jsonl` : une ligne par entité et par édition (intitulé, niveau, catégorie, unité imprimée, source).
+référentiel `referentiels/entites/correspondances-recettes-fiscales.json`. Écrite par `series.ecrire` :
+`serie.json` (métadonnées, unités, natures, éditions couvertes, synthèse des contrôles), et une ligne par impôt
+ou ligne budgétaire suivi (clé, intitulés, éditions, changements de périmètre), avec ses `etats` (un par
+édition : intitulé, niveau, catégorie, unité imprimée, source) et ses `points` (année, nature, référence,
+valeur en M€, brut, édition, source).
 
 Clés :
 - `recette:<slug>` pour un agrégat de synthèse (`niveau: "synthese"`), renommages suivis ;
@@ -30,6 +30,7 @@ import statistics
 from collections import Counter, defaultdict
 
 from ..collection.vm_t2.coherence import _norm_text
+from .. import series
 
 SERIE = "recettes-fiscales"
 COLLECTION = "plf/voies-et-moyens-t1"
@@ -441,7 +442,6 @@ def reconnaitre(anomalies, ref):
 
 def ecrire(root, entites, points, etats, meta):
     out = os.path.join(root, "series", SERIE)
-    os.makedirs(out, exist_ok=True)
     doc = {
         "serie": SERIE,
         "description": (
@@ -471,12 +471,4 @@ def ecrire(root, entites, points, etats, meta):
         "controles": meta["controles"],
         "editions": meta["editions"],
     }
-    with open(os.path.join(out, "serie.json"), "w") as f:
-        f.write(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
-    with open(os.path.join(out, "entites.jsonl"), "w") as f:
-        f.writelines(json.dumps(e, ensure_ascii=False) + "\n" for e in entites)
-    with open(os.path.join(out, "points.jsonl"), "w") as f:
-        f.writelines(json.dumps(p, ensure_ascii=False) + "\n" for p in points)
-    with open(os.path.join(out, "etats.jsonl"), "w") as f:
-        f.writelines(json.dumps(e, ensure_ascii=False) + "\n" for e in etats)
-    return out
+    return series.ecrire(out, doc, entites, points, etats)

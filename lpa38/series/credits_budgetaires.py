@@ -5,12 +5,11 @@ Générique pour toutes les collections utilisant le parseur `pap-rap@2006` (tou
 époques depuis 2006). Recalculée à partir des enregistrements `credit-budgetaire` de `corpus/` et
 des référentiels `nomenclature-budgetaire.json` et `correspondances-credits-budgetaires.json`.
 
-Quatre fichiers dans `series/credits-budgetaires/` :
-- `serie.json` : métadonnées, références, éditions couvertes et synthèse des contrôles ;
-- `entites.jsonl` : une ligne par mission, programme ou action suivi ;
-- `points.jsonl` : une ligne par point (clé, grandeur `ae`/`cp`, année, nature `prevision`/`realisation`,
-  référence, valeur en €, brut, édition, ancre PDF exacte `doc-id#pXXX-tYYY`) ;
-- `etats.jsonl` : une ligne par entité et par édition (intitulé, niveau, mission, programme, action, source).
+Écrite par `series.ecrire` dans `series/credits-budgetaires/` : `serie.json` (métadonnées, références,
+éditions couvertes, synthèse des contrôles), et une ligne par mission, programme ou action suivi, avec ses
+`etats` (un par édition : intitulé, niveau, mission, programme, action, source) et ses `points` (grandeur
+`ae`/`cp`, année, nature `prevision`/`realisation`, référence, valeur en €, brut, édition, ancre PDF exacte
+`doc-id#pXXX-tYYY`).
 
 Clés (alignées sur `nomenclature-budgetaire.json`, `depenses-fiscales` et `indicateurs-performance`) :
 - `mission:<slug>` (niveau `mission`) ;
@@ -32,6 +31,7 @@ import re
 from collections import Counter, defaultdict
 
 from ..collection.vm_t2.coherence import _norm_text
+from .. import series
 
 SERIE = "credits-budgetaires"
 PARSEUR = "pap-rap@2006"
@@ -408,7 +408,6 @@ def reconnaitre(anomalies, ref):
 
 def ecrire(root, entites, points, etats, meta):
     d = os.path.join(root, "series", SERIE)
-    os.makedirs(d, exist_ok=True)
     doc = {
         "serie": SERIE,
         "description": "Crédits budgétaires (AE et CP en €) par mission, programme et action, prévu en PAP et exécuté en RAP.",
@@ -431,12 +430,4 @@ def ecrire(root, entites, points, etats, meta):
         "controles": meta["controles"],
         "editions": meta["editions"],
     }
-    with open(os.path.join(d, "serie.json"), "w") as f:
-        f.write(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
-    with open(os.path.join(d, "entites.jsonl"), "w") as f:
-        f.writelines(json.dumps(e, ensure_ascii=False) + "\n" for e in entites)
-    with open(os.path.join(d, "points.jsonl"), "w") as f:
-        f.writelines(json.dumps(p, ensure_ascii=False) + "\n" for p in points)
-    with open(os.path.join(d, "etats.jsonl"), "w") as f:
-        f.writelines(json.dumps(e, ensure_ascii=False) + "\n" for e in etats)
-    return d
+    return series.ecrire(d, doc, entites, points, etats)

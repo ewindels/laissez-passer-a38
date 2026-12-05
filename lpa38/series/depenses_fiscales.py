@@ -1,11 +1,11 @@
 """Série `depenses-fiscales` : le coût de chaque mesure, et son nombre de bénéficiaires, d'une édition des *Voies et moyens* tome II à l'autre.
 
 Recalculée à partir des enregistrements (`corpus/plf/voies-et-moyens-t2/*/enregistrements.jsonl`) et du
-référentiel `referentiels/entites/correspondances-depenses-fiscales.json`. Quatre fichiers :
-- `serie.json` : ce que vaut chaque colonne de chiffrage, édition par édition, et la preuve dans le PDF ;
-- `mesures.jsonl` : une ligne par mesure (clé, numéros, intitulés, éditions, trous, ruptures) ;
-- `points.jsonl` : une ligne par point (clé, grandeur, année, nature, valeur, édition, source) ;
-- `etats.jsonl` : une ligne par mesure et par édition (ses attributs, sous une forme commune).
+référentiel `referentiels/entites/correspondances-depenses-fiscales.json`. Écrite par `series.ecrire` :
+`serie.json` (ce que vaut chaque colonne de chiffrage, édition par édition, et la preuve dans le PDF), et une
+ligne par mesure (clé, numéros, intitulés, éditions, trous, ruptures), avec ses `etats` (un par édition : ses
+attributs, sous une forme commune), ses `evaluations` (liens aux évaluations préalables) et ses `points`
+(grandeur, année, nature, valeur, édition, source).
 
 **Un numéro n'est pas une identité.** Une mesure est une suite d'occurrences d'un numéro, d'une édition à
 l'autre. La suite se coupe (rupture) quand, entre deux occurrences :
@@ -33,6 +33,7 @@ import unicodedata
 
 from ..collection.vm_t2.coherence import _norm_text
 from ..rapprochements import declassed_codes
+from .. import series
 
 SERIE = "depenses-fiscales"
 COLLECTION = "plf/voies-et-moyens-t2"
@@ -723,13 +724,8 @@ def lier_evaluations(mesures, etats, eval_eds):
     return liens
 
 
-def _dump(obj):
-    return json.dumps(obj, ensure_ascii=False)
-
-
 def ecrire(root, eds, mesures, points, etats, evaluations=None, eval_eds=None):
     out = os.path.join(root, "series", SERIE)
-    os.makedirs(out, exist_ok=True)
     meta = {
         "serie": SERIE,
         "description": "Coût de chaque dépense fiscale, d'une édition des Voies et moyens tome II à l'autre. "
@@ -752,15 +748,4 @@ def ecrire(root, eds, mesures, points, etats, evaluations=None, eval_eds=None):
     }
     if eval_eds is not None:
         meta["evaluations_prealables"] = [{"id": e["id"], "millesime": e["millesime"]} for e in eval_eds]
-    with open(os.path.join(out, "serie.json"), "w") as f:
-        f.write(json.dumps(meta, ensure_ascii=False, indent=1) + "\n")
-    with open(os.path.join(out, "mesures.jsonl"), "w") as f:
-        f.writelines(_dump(m) + "\n" for m in mesures)
-    with open(os.path.join(out, "points.jsonl"), "w") as f:
-        f.writelines(_dump(p) + "\n" for p in points)
-    with open(os.path.join(out, "etats.jsonl"), "w") as f:
-        f.writelines(_dump(e) + "\n" for e in etats)
-    if evaluations is not None:
-        with open(os.path.join(out, "evaluations.jsonl"), "w") as f:
-            f.writelines(_dump(ev) + "\n" for ev in evaluations)
-    return out
+    return series.ecrire(out, meta, mesures, points, etats, evaluations)

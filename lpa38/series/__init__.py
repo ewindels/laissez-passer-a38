@@ -1,13 +1,97 @@
 """Séries : des données suivies d'un document à l'autre, recalculées à partir des enregistrements.
 
-Une série vit dans `series/<serie>/`, en deux fichiers versionnés (docs/format.md, section 9) :
-- `mesures.jsonl` : une ligne par entité suivie (sa clé, ses numéros, ses intitulés, ses éditions) ;
-- `points.jsonl` : une ligne par point chiffré (clé, grandeur, année, nature, valeur, édition, source).
+Une série vit dans `series/<serie>/`, toujours sous la même forme (docs/format.md, section 9) :
+- `serie.json` : métadonnées, preuves, contrôles, et `cles` (clé, intitulé courant, anciens intitulés) ;
+- `entites.jsonl` : une ligne par entité suivie, avec ses `etats` (si la série en a) et tous ses `points` ;
+- `entites.octets.json` : la plage d'octets de chaque ligne, d'où `entites/<clé>.json` (Worker, `lpa38 servir`) ;
+- `points.parquet` : tous les points, pour l'analyse (SQL, DuckDB).
 
 Un dossier n'a qu'un type de clé. Rien n'y est saisi à la main : `lpa38 series` réécrit tout à partir
 de `corpus/` et des référentiels (`referentiels/entites/`).
 """
+import json
+import os
 
-SERIES = {
-    "depenses-fiscales": "lpa38.series.depenses_fiscales",
-}
+ENTITES = "entites.jsonl"
+OCTETS = "entites.octets.json"  # {clé: [debut, fin]} : ce que lit le Worker
+POINTS = "points.parquet"
+ADRESSE = "entites/<clé encodée comme par encodeURIComponent>.json"  # servie, non stockée : la ligne de la clé
+
+
+def _rang(v):
+    return (v is not None, v if v is not None else 0)
+
+
+def ordre_point(p):
+    """Ordre stable des points d'une entité : année, grandeur, nature, référence, édition."""
+    return tuple(_rang(p.get(k)) for k in ("annee", "grandeur", "nature", "reference", "millesime", "edition"))
+
+
+def _intitules(e):
+    """(intitulé courant, anciens intitulés) d'une entité, quelle que soit la série."""
+    for champ, liste in (("intitule", "intitules"), ("libelle", "libelles")):
+        if f"{champ}_courant" in e:
+            cour = e[f"{champ}_courant"]
+            return cour, list(dict.fromkeys(x[champ] for x in e.get(liste) or () if x[champ] != cour))
+    return None, []
+
+
+def ecrire(d, meta, entites, points, etats=None, liens=None):
+    """Écrit la série dans `d`. Chaque ligne d'`entites.jsonl` est l'entité, puis ses `etats` (si `etats`
+    est donné), ses `evaluations` (si `liens` est donné) et ses `points`, sans leur `cle` : la ligne la
+    porte. Retire du dossier tout autre fichier. Rend `d`."""
+    os.makedirs(d, exist_ok=True)
+    par = {}
+    for nom, lignes in (("etats", etats), ("evaluations", liens), ("points", points)):
+        if lignes is not None:
+            par[nom] = {}
+            for x in lignes:
+                par[nom].setdefault(x["cle"], []).append({k: v for k, v in x.items() if k != "cle"})
+    cles = []
+    for e in entites:
+        cour, anciens = _intitules(e)
+        cles.append({"cle": e["cle"], "intitule": cour, **({"anciens": anciens} if anciens else {})})
+    tete = json.dumps({k: v for k, v in meta.items() if k != "cles"}, ensure_ascii=False, indent=1)
+    with open(os.path.join(d, "serie.json"), "w") as f:  # une clé par ligne : la liste reste légère
+        f.write(tete[:-2] + f',\n "adresse_entite": {json.dumps(ADRESSE, ensure_ascii=False)},\n "cles": [\n'
+                + ",\n".join("  " + json.dumps(c, ensure_ascii=False, separators=(",", ":")) for c in cles)
+                + "\n ]\n}\n")
+    octets, pos = {}, 0
+    with open(os.path.join(d, ENTITES), "wb") as f:
+        for e in entites:
+            ligne = {**e, **{nom: groupes.get(e["cle"], []) for nom, groupes in par.items()}}
+            ligne["points"].sort(key=ordre_point)
+            raw = (json.dumps(ligne, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
+            f.write(raw)
+            octets[e["cle"]] = [pos, pos + len(raw)]
+            pos += len(raw)
+    with open(os.path.join(d, OCTETS), "w") as f:
+        json.dump(octets, f, ensure_ascii=False, separators=(",", ":"))
+    _parquet(os.path.join(d, POINTS), points)
+    for fn in os.listdir(d):
+        if fn not in ("serie.json", ENTITES, OCTETS, POINTS):
+            os.remove(os.path.join(d, fn))
+    return d
+
+
+def _parquet(path, points):
+    """Tous les points, une colonne par champ (dans l'ordre où ils apparaissent), typée par ses valeurs."""
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    cols, types = {}, []
+    for n in dict.fromkeys(k for p in points for k in p):
+        vals = [p.get(n) for p in points]
+        vus = {type(v) for v in vals if v is not None}
+        if vus <= {bool}:
+            t = pa.bool_()
+        elif vus <= {int}:
+            t = pa.int64()
+        elif vus <= {int, float}:
+            t, vals = pa.float64(), [None if v is None else float(v) for v in vals]
+        elif vus <= {str}:
+            t = pa.string()
+        else:
+            raise ValueError(f"{path} : champ {n} de types mêlés {sorted(x.__name__ for x in vus)}")
+        cols[n] = vals
+        types.append((n, t))
+    pq.write_table(pa.table(cols, schema=pa.schema(types)), path, compression="zstd")

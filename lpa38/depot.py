@@ -201,8 +201,6 @@ def servir(root, host="127.0.0.1", port=8787):
     import re
     import urllib.parse
 
-    from . import sortie
-
     main = main_root(root)
     ref = ref_root(root)
     site_dir = os.path.join(root, "dist", "site")
@@ -226,23 +224,23 @@ def servir(root, host="127.0.0.1", port=8787):
             p = os.path.join(p, "index.html")
         return p if os.path.isfile(p) else None
 
-    def resolve_table(url_path):
-        """`corpus/…/<doc-id>/tableaux/<id>.json`, que rien ne stocke : sa ligne de `tableaux.jsonl`, lue
-        par ses octets dans `tableaux.octets.json`, comme le fait le Worker (`worker/index.js`). Rend
-        (chemin, début, taille), ou None."""
-        rel = urllib.parse.unquote(url_path.split("?", 1)[0]).lstrip("/")
-        m = re.match(r"^(corpus/.+)/tableaux/([^/]+)\.json$", rel)
-        idx = m and resolve_path(f"/{m.group(1)}/{sortie.OCTETS}")
+    def resolve_ligne(url_path):
+        """`<dossier>/<nom>/<id>.json`, que rien ne stocke : la ligne de `<dossier>/<nom>.jsonl`, lue par ses
+        octets dans `<dossier>/<nom>.octets.json`, comme le fait le Worker (`worker/index.js`). Sert les
+        tableaux (`tableaux/<id>.json`) et les entités des séries (`entites/<clé>.json`, clé encodée).
+        Rend (chemin, début, taille), ou None."""
+        m = re.match(r"^/*(.+)/([^/]+)/([^/]+)\.json$", url_path.split("?", 1)[0])
+        idx = m and resolve_path(f"/{m.group(1)}/{m.group(2)}.octets.json")
         if not idx:
             return None
-        plage = json.load(open(idx)).get(m.group(2))
-        return plage and (os.path.join(os.path.dirname(idx), sortie.TABLES), plage[0], plage[1] - plage[0])
+        plage = json.load(open(idx)).get(urllib.parse.unquote(m.group(3)))
+        return plage and (idx[: -len(".octets.json")] + ".jsonl", plage[0], plage[1] - plage[0])
 
     class Handler(http.server.BaseHTTPRequestHandler):
         def _send(self, head_only=False):
             p = resolve_path(self.path)
             base, size = 0, p and os.path.getsize(p)
-            if not p and (t := resolve_table(self.path)):
+            if not p and (t := resolve_ligne(self.path)):
                 p, base, size = t
             if not p:
                 self.send_error(404)

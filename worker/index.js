@@ -1,11 +1,14 @@
 // Sert le bucket R2 public de Laissez-passer A38 (docs/format.md, section 2, « Servir un tableau »).
 //
-// Tout chemin est un objet du bucket, servi tel quel (Range, en-têtes conditionnels), sauf un :
-// `corpus/…/<doc-id>/tableaux/<id>.json`, que rien ne stocke. C'est la ligne du tableau dans
-// `tableaux.jsonl`, trouvée par ses octets dans `tableaux.octets.json` (lpa38/sortie.py). Le Worker ne
-// met rien en forme : la ligne est déjà ce qu'on sert. `lpa38 servir` fait la même chose en local.
+// Tout chemin est un objet du bucket, servi tel quel (Range, en-têtes conditionnels), sauf une règle :
+// `<dossier>/<nom>/<id>.json`, que rien ne stocke, est la ligne de `<dossier>/<nom>.jsonl` dont
+// `<dossier>/<nom>.octets.json` donne les octets. Elle sert les tableaux (`corpus/…/<doc-id>/tableaux/<id>.json`,
+// lpa38/sortie.py) et les entités des séries (`series/<serie>/entites/<clé>.json`, lpa38/series). L'id est
+// encodé (`encodeURIComponent`) : une clé de série contient `:` et parfois `/`. Le Worker ne met rien en
+// forme : la ligne est déjà ce qu'on sert. `lpa38 servir` fait la même chose en local.
 
-const TABLEAU = /^(corpus\/.+)\/tableaux\/([^/]+)\.json$/;
+// Sur le chemin encore encodé : un `/` de l'id reste `%2F`.
+const LIGNE = /^(.+)\/([^/]+)\/([^/]+)\.json$/;
 
 // Pour un objet envoyé sans type (rclone le déduit de l'extension, sauf pour .jsonl et .md).
 const TYPES = {
@@ -20,38 +23,45 @@ export default {
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Méthode non permise\n", { status: 405, headers: { Allow: "GET, HEAD" } });
     }
-    let key = decodeURIComponent(new URL(request.url).pathname).replace(/^\/+/, "");
+    const brut = new URL(request.url).pathname.replace(/^\/+/, "");
+    let key, m;
+    try {
+      key = decodeURIComponent(brut);
+      m = brut.match(LIGNE);
+      if (m) m = [decodeURIComponent(`${m[1]}/${m[2]}`), decodeURIComponent(m[3])];
+    } catch {
+      return new Response("Chemin mal encodé\n", { status: 400 });
+    }
     if (key === "" || key.endsWith("/")) key += "index.html";
-    const m = key.match(TABLEAU);
     if (m) {
-      const r = await tableau(env.BUCKET, m[1], m[2], request);
+      const r = await ligne(env.BUCKET, ...m, request);
       if (r) return r;
     }
     return objet(env.BUCKET, key, request);
   },
 };
 
-// La ligne d'un tableau, ou null si le document n'a pas de `tableaux.octets.json` (publication d'avant
-// le Worker, où le fichier du tableau est stocké) ou ne connaît pas ce tableau.
-async function tableau(bucket, doc, id, request) {
-  const index = await bucket.get(`${doc}/tableaux.octets.json`);
+// La ligne `id` de `<base>.jsonl`, ou null si `<base>.octets.json` n'existe pas (ce n'est pas une adresse
+// de ligne, ou une publication d'avant le Worker, où le fichier est stocké) ou ne connaît pas cet id.
+async function ligne(bucket, base, id, request) {
+  const index = await bucket.get(`${base}.octets.json`);
   if (index === null) return null;
   const plage = (await index.json())[id];
   if (!plage) return null;
   const [debut, fin] = plage;
-  const ligne = await bucket.get(`${doc}/tableaux.jsonl`, { range: { offset: debut, length: fin - debut } });
-  if (ligne === null) return null;
+  const corps = await bucket.get(`${base}.jsonl`, { range: { offset: debut, length: fin - debut } });
+  if (corps === null) return null;
   const headers = new Headers({
     "Content-Type": TYPES.json,
     "Content-Length": String(fin - debut),
     "Cache-Control": "public, max-age=300",
     "Access-Control-Allow-Origin": "*",
-    ETag: `"${ligne.etag}-${id}"`,
+    ETag: `"${corps.etag}-${encodeURIComponent(id)}"`,
   });
   if (request.headers.get("If-None-Match") === headers.get("ETag")) {
     return new Response(null, { status: 304, headers });
   }
-  return new Response(request.method === "HEAD" ? null : ligne.body, { headers });
+  return new Response(request.method === "HEAD" ? null : corps.body, { headers });
 }
 
 async function objet(bucket, key, request) {

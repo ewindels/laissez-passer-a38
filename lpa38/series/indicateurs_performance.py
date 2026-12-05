@@ -21,6 +21,7 @@ import re
 from collections import Counter, defaultdict
 
 from . import agregats
+from .. import series
 
 SERIE = "indicateurs-performance"
 REFERENTIEL = "referentiels/entites/correspondances-indicateurs-performance.json"
@@ -375,7 +376,6 @@ def reconnaitre(anomalies, ref):
 
 def ecrire(root, entites, points, etats, meta):
     d = os.path.join(root, "series", SERIE)
-    os.makedirs(d, exist_ok=True)
     doc = {
         "serie": SERIE,
         "description": "Indicateurs et sous-indicateurs de performance des PAP et RAP, suivis d'une édition à l'autre.",
@@ -400,12 +400,4 @@ def ecrire(root, entites, points, etats, meta):
         "rapprochement_pap_rap": meta["rapprochement_pap_rap"],
         "editions": meta["editions"],
     }
-    with open(os.path.join(d, "serie.json"), "w") as f:
-        f.write(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
-    with open(os.path.join(d, "entites.jsonl"), "w") as f:
-        f.writelines(json.dumps(e, ensure_ascii=False) + "\n" for e in entites)
-    with open(os.path.join(d, "points.jsonl"), "w") as f:
-        f.writelines(json.dumps(p, ensure_ascii=False) + "\n" for p in points)
-    with open(os.path.join(d, "etats.jsonl"), "w") as f:
-        f.writelines(json.dumps(e, ensure_ascii=False) + "\n" for e in etats)
-    return d
+    return series.ecrire(d, doc, entites, points, etats)
