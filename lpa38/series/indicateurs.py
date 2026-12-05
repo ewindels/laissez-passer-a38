@@ -103,26 +103,6 @@ def _point(cle, grandeur, annee, cell, ed, t, libelle, nature=None, lue=None, un
     return {k: v for k, v in p.items() if v is not None or k in ("valeur", "nature")}
 
 
-def tableaux(doc_path):
-    """Les tableaux d'une édition qu'un schéma de famille a lus (`famille`), dans l'ordre :
-    [(forme, tableau, blocs qui le précèdent)]. `blocs qui le précèdent` : les titres et paragraphes imprimés
-    avant lui, le plus proche en dernier (la preuve de ce que valent ses colonnes, quand le tableau ne le dit
-    pas)."""
-    with open(os.path.join(doc_path, "tableaux.jsonl")) as f:
-        tabs = {t["id"]: t for t in (json.loads(l) for l in f if l.strip())}
-    out, before = [], []
-    with open(os.path.join(doc_path, "blocs.jsonl")) as f:
-        for line in f:
-            b = json.loads(line)
-            if b["type"] == "tableau":
-                t = tabs.get(b.get("tableau") or b["id"])
-                if t and t.get("famille") and t["famille"]["nom"] in SERIES:
-                    out.append((t["famille"]["forme"], t, list(before)))
-            elif b["type"] in ("titre", "paragraphe"):
-                before.append(b)
-    return out
-
-
 def _cellule(t, i, j):
     """(libellé de la colonne, texte imprimé, valeur, état) de la cellule (i, j)."""
     r = t["lignes"][i]
@@ -243,7 +223,8 @@ def lignes_impot_des_etats(etats, eds, ref, entites):
 def construire(eds, df_points, ref):
     """{serie: (entites, points, anomalies, meta)}. `eds` : les éditions (`depenses_fiscales.charger`, avec
     `path`), `df_points` : les points de la série `depenses-fiscales`."""
-    tabs = {e["id"]: tableaux(e["path"]) for e in eds}
+    tabs = {e["id"]: [(t["famille"]["forme"], t, avant) for t, avant in series.tableaux(
+        e["path"], lambda t: t.get("famille") and t["famille"]["nom"] in SERIES)] for e in eds}
     cle_df = {(p["edition"], p["numero"]): p["cle"] for p in df_points}
     # un numéro imprimé qui ne désigne pas la bonne fiche : c'est un code, il ne se corrige pas ; la série suit
     # la fiche que le référentiel désigne (le point garde le numéro imprimé)

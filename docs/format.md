@@ -431,7 +431,7 @@ Le paquet de la collection reçoit une ressource par famille, **`<famille>.parqu
 | `intitule` | l'intitulé imprimé de la rangée, sans son code |
 | `montant`, `etat`, `unite` | le montant (vide quand la cellule dit qu'il manque : `etat`), son unité (`€`) |
 
-Pour suivre une action d'une édition à l'autre : `SELECT exercice, phase, reference, montant FROM 'credits-par-action.parquet' WHERE action = 'P178-06' AND grandeur = 'cp' AND titre = 'total'`. Les crédits budgétaires (section 8) sont lus dans la forme `programme-et-action` de ce schéma.
+Pour suivre une action d'une édition à l'autre : `SELECT exercice, phase, reference, montant FROM 'credits-par-action.parquet' WHERE action = 'P178-06' AND grandeur = 'cp' AND titre = 'total'`. La série `credits-budgetaires` (section 9) lit la forme `programme-et-action` de ce schéma.
 
 ### Tableau coupé par un changement de page
 
@@ -640,41 +640,9 @@ Quatrième type : un agrégat ou une ligne budgétaire de recette fiscale de l'�
 - **`valeurs`** : toutes les valeurs numériques sont ramenées en millions d'euros (`unite: "M€"`), tandis que `brut` et `unite_brut` conservent exactement la forme imprimée (milliers, millions ou milliards d'euros). Chaque point porte **`annee`**, **`nature`** (`realisation` pour l'exécution N-2, `prevision` pour LFI, LFR, révisé N-1 et PLF N), **`reference`** (`execution`, `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`), **`brut`**, **`valeur`** et **`etat`**.
 - **`sources`** : `tableau` (`doc-id#pXXX-tYYY`) pour une extraction tabulaire, ou `titre` (`doc-id#pXXX-yYYY`) et `valeurs[].source` (bloc exact de chaque montant) pour une extraction en sous-section structurée (2023–2027).
 
-### Le crédit budgétaire d'un PAP ou d'un RAP (`credit-budgetaire`)
-
-Cinquième type : les autorisations d'engagement (AE) et crédits de paiement (CP) d'une mission, d'un programme ou d'une action, tirés des tableaux récapitulatifs des PAP et des RAP (collections `plf/pap-*` et `plr/rap-*`, parseur commun `pap-rap@2006`, fonction `extraire_credits` dans `lpa38/collection/pap_rap.py`). Ces tableaux sont lus par le schéma de famille `credits-par-action` (section 7, « Schémas de famille ») : un enregistrement par rangée de mission, de programme ou d'action de la forme `programme-et-action`, ses `valeurs` dans les cellules de la famille ; `nature` vaut `prevision` pour les phases `propose` et `vote`, `realisation` pour `execute`.
-
-```json
-{
-  "type": "credit-budgetaire",
-  "numero": "credit:P150:A01",
-  "niveau": "action",
-  "mission": "Recherche et enseignement supérieur",
-  "programme": "P150",
-  "intitule_programme": "Formations supérieures et recherche universitaire",
-  "action": "01",
-  "intitule": "Formation initiale et continue du baccalauréat à la licence",
-  "unite": "€",
-  "unite_brut": null,
-  "valeurs": [
-    { "grandeur": "ae", "annee": 2024, "nature": "prevision", "reference": "lfi", "brut": "3 920 780 830", "valeur": 3920780830, "etat": "chiffre" },
-    { "grandeur": "ae", "annee": 2025, "nature": "prevision", "reference": "plf", "brut": "3 956 349 840", "valeur": 3956349840, "etat": "chiffre" },
-    { "grandeur": "cp", "annee": 2024, "nature": "prevision", "reference": "lfi", "brut": "3 920 780 830", "valeur": 3920780830, "etat": "chiffre" },
-    { "grandeur": "cp", "annee": 2025, "nature": "prevision", "reference": "plf", "brut": "3 956 349 840", "valeur": 3956349840, "etat": "chiffre" }
-  ],
-  "sources": { "tableau": "plf-2025-pap-recherche#p028-t239" },
-  "page": 28
-}
-```
-
-- **`numero`** : unique dans le document (`credit:mission`, `credit:PNNN` ou `credit:PNNN:ANN`).
-- **`niveau`** : `mission`, `programme` ou `action` (les sous-actions `NN-MM` imprimées dans les PAP depuis 2023 ne sont pas retenues pour éviter tout double compte et rester homogène avec les RAP).
-- **`valeurs`** : montants exacts en euros (`unite: "€"`). Chaque entrée porte **`grandeur`** (`ae` ou `cp`), **`annee`**, **`nature`** (`prevision` ou `realisation`), **`reference`** (`plf` pour les crédits demandés au PAP N hors FdC/AdP ; `lfi` pour la LFI N-1 rappelée au PAP N ; `lfi-yc-fdc` pour la prévision LFI y.c. FdC et AdP rappelée au RAP ; `prevision-rap` pour la prévision totale en gestion au tableau par programme du RAP ; `execution` pour la consommation constatée au RAP), **`brut`**, **`valeur`** et **`etat`** (`chiffre`, `sans-objet`, `autre`).
-- **`sources`** : `tableau` (`doc-id#pXXX-tYYY`), ancre exacte du tableau récapitulatif (ou, en secours lorsque les actions d'un programme sont fusionnées dans le récapitulatif mission comme au PAP 2006, du tableau « Présentation par action des crédits demandés » du programme).
-
 ## 9. Séries : agréger d'un document à l'autre
 
-Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir des enregistrements (`corpus/`) et d'un référentiel écrit à la main. Comme `corpus/`, elle est publiée sur R2 et suivie par empreinte dans `etat-corpus.jsonl`.
+Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie à la main : `lpa38 series` la recalcule à partir de `corpus/` (les enregistrements, ou les tableaux qu'un schéma de famille a nommés, section 7) et d'un référentiel écrit à la main. Comme `corpus/`, elle est publiée sur R2 et suivie par empreinte dans `etat-corpus.jsonl`.
 
 ```
 series/<serie>/
@@ -876,10 +844,11 @@ Les recettes fiscales de l'État extraites des 22 éditions de *Voies et moyens*
 
 ### La série `credits-budgetaires`
 
-Les crédits budgétaires (`credit-budgetaire`) extraits de toutes les collections PAP et RAP (`pap-rap@2006`) nourrissent une série globale unique `series/credits-budgetaires/` (avec `etats`), filtrable par mission, programme et action :
+Les crédits budgétaires de toutes les collections PAP et RAP (`pap-rap@2006`) nourrissent une série globale unique `series/credits-budgetaires/` (avec `etats`), filtrable par mission, programme et action. Elle n'a pas d'enregistrement : elle lit les tableaux que le schéma `credits-par-action` a nommés (section 7, `famille` dans `tableaux.jsonl`), ce que font aussi les indicateurs agrégés (`series.tableaux`).
 
+- **D'où viennent les points** (`lpa38/series/credits_budgetaires.py`, `lignes_credits`). La récapitulation de la mission par programme et action (forme `programme-et-action`) d'abord : une ligne par entité nommée dans les rangées d'un tableau (mission, programme, action ; les sous-actions `NN-MM` des PAP depuis 2023 ne sont pas retenues, pour éviter tout double compte et rester homogène avec les RAP), ses montants dans les cellules de la famille. Ce qu'elle n'imprime pas vient d'ailleurs, en secours : le total de la mission, au PAP dans la récapitulation par programme et titre (forme `programme-et-titre`), au RAP dans « Total Exécution » et « Total Prévision » de la récapitulation des crédits et des emplois par programme ; les actions d'un programme que la récapitulation fond dans son total (PAP 2006), dans la « Présentation par action des crédits demandés » du programme. Ces deux tableaux de secours ne sont pas encore lus par un schéma : la série les lit elle-même.
 - **Clés** (alignées sur `nomenclature-budgetaire.json`, `depenses-fiscales` et `indicateurs-performance`) : `mission:<slug>`, `programme:PNNN`, `action:PNNN-NN`.
-- **Grandeurs, natures et unité** : `grandeur` vaut `ae` (autorisations d'engagement) ou `cp` (crédits de paiement) ; `unite` vaut `€` (euros exacts) ; `nature` distingue `prevision` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`) et `realisation` (`execution`). Chaque point porte son ancre PDF exacte `doc-id#pXXX-tYYY`.
+- **Grandeurs, natures et unité** : `grandeur` vaut `ae` (autorisations d'engagement) ou `cp` (crédits de paiement) ; `unite` vaut `€` (euros exacts, l'unité du schéma) ; `nature` vaut `prevision` pour les phases `propose` et `vote` du schéma, `realisation` pour `execute`. `reference` dit quel montant : `plf` (crédits demandés au PAP N, hors FdC et AdP), `lfi` (LFI N-1 rappelée au PAP N), `lfi-yc-fdc` (prévision LFI y.c. FdC et AdP rappelée au RAP), `prevision-rap` (prévision totale en gestion, au tableau par programme du RAP), `execution` (consommation constatée au RAP). `brut` garde la cellule imprimée, `etat` vaut `chiffre`, `sans-objet` (« - ») ou `autre`. Chaque point porte son ancre PDF exacte `doc-id#pXXX-tYYY`.
 - **Référentiel et contrôles** (`referentiels/entites/correspondances-credits-budgetaires.json`, `lpa38 series --anomalies`) :
   - `somme-actions-programme` : vérifie par édition, programme, année, grandeur et référence que la somme des actions retombe sur le montant du programme (à une demi-unité par terme près, pour l'arrondi à l'euro des comptes exécutés en centimes) ;
   - `somme-programmes-mission` : vérifie que la somme des programmes retombe sur le total imprimé de la mission ;

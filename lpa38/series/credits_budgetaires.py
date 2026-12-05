@@ -2,8 +2,9 @@
 d'une édition des PAP (prévision) et RAP (réalisation) à l'autre.
 
 Générique pour toutes les collections utilisant le parseur `pap-rap@2006` (toutes missions, toutes
-époques depuis 2006). Recalculée à partir des enregistrements `credit-budgetaire` de `corpus/` et
-des référentiels `nomenclature-budgetaire.json` et `correspondances-credits-budgetaires.json`.
+époques depuis 2006). Recalculée à partir des tableaux que le schéma `credits-par-action` a nommés
+(`famille`, dans `tableaux.jsonl` de `corpus/`) et des référentiels `nomenclature-budgetaire.json` et
+`correspondances-credits-budgetaires.json`. Quelle forme nourrit quel point : `lignes_credits`.
 
 Écrite par `series.ecrire` dans `series/credits-budgetaires/` : `serie.json` (métadonnées, références,
 éditions couvertes, synthèse des contrôles), et une ligne par mission, programme ou action suivi, avec ses
@@ -30,15 +31,21 @@ import os
 import re
 from collections import Counter, defaultdict
 
+from ..collection import pap_rap
 from ..collection.vm_t2.coherence import _norm_text
-from .. import series
+from .. import schemas, series
 
 SERIE = "credits-budgetaires"
 PARSEUR = "pap-rap@2006"
-TYPE_ENREGISTREMENT = "credit-budgetaire"
+SCHEMA = "credits-par-action"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NOMENCLATURE = "referentiels/entites/nomenclature-budgetaire.json"
 REFERENTIEL = "referentiels/entites/correspondances-credits-budgetaires.json"
 SEUIL_SIM_INTITULE = 0.5
+_INT_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:[\s\u00a0\u202f]\d{3})*|\d+)$")
+_POINTS_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:\.\d{3})+)$")
+_MONTANT_FIN_RE = re.compile(r"^(.*\S)\s+(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:[\s\u00a0\u202f]\d{3})+)$")
+_CODE_ACTION_RE = re.compile(r"^(\d{2})\s*(?:[–\-:]\s*|\s+)(.+)$")
 
 _ANNOT_LIBELLE_RE = re.compile(
     r"\s*\((?:ancien|nouveau|supprim[ée]|libell[ée]\s+modifi[ée]|cr[ée][ée]e?)\)\s*",
@@ -71,32 +78,182 @@ def charger_nomenclature(root):
 
 
 def charger(cat, doc_dir):
-    """Toutes les éditions construites avec le parseur PAP/RAP ayant des enregistrements `credit-budgetaire`."""
+    """Toutes les éditions construites avec le parseur PAP/RAP dont le schéma `credits-par-action` a lu des
+    crédits (`lignes`)."""
+    schema = schemas.charger(SCHEMA, ROOT)
     eds = []
     for entry in cat.values():
         if entry.get("parseur") != PARSEUR:
             continue
         out = doc_dir(entry)
-        rp = os.path.join(out, "enregistrements.jsonl")
-        if not os.path.exists(rp):
+        if not os.path.exists(os.path.join(out, "tableaux.jsonl")):
             continue
         with open(os.path.join(out, "document.json")) as f:
             meta = json.load(f)
-        with open(rp) as f:
-            records = [r for l in f if l.strip() and (r := json.loads(l)).get("type") == TYPE_ENREGISTREMENT]
-        if not records:
-            continue
         coll = entry.get("collection", "")
         dtype = "pap" if ("/pap-" in coll or "-pap-" in entry["id"]) else "rap"
+        lignes = lignes_credits(series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") in (None, SCHEMA)),
+                                entry["id"], dtype, schema["phases"])
+        if not lignes:
+            continue
         eds.append({
             "id": entry["id"],
             "collection": coll,
             "millesime": meta["millesime"],
             "document_type": dtype,
-            "records": records,
+            "lignes": lignes,
+            "unite": schema["unite"],
         })
     eds.sort(key=lambda e: (e["millesime"], 0 if e["document_type"] == "pap" else 1, e["id"]))
     return eds
+
+
+def montant(cell):
+    """Un montant de crédits en euros : (int | None, etat, brut)."""
+    brut = " ".join((cell or "").split())
+    if not brut:
+        return None, "vide", ""
+    if brut in ("-", "–", "—"):
+        return None, "sans-objet", brut
+    m = _INT_RE.match(brut)
+    if m:
+        return int(m.group(1) + re.sub(r"[\s\u00a0\u202f]", "", m.group(2))), "chiffre", brut
+    m = _POINTS_RE.match(brut)
+    if m:
+        return int(m.group(1) + m.group(2).replace(".", "")), "chiffre", brut
+    return None, "autre", brut
+
+
+def _ligne(niveau, mission, prog, action, intitule, valeurs, src):
+    return {"niveau": niveau, "mission": mission, "programme": prog, "action": action, "intitule": intitule,
+            "valeurs": valeurs, "source": src}
+
+
+def _valeur(grandeur, annee, nature, reference, cell):
+    val, etat, brut = montant(cell)
+    return None if etat == "vide" else {"grandeur": grandeur, "annee": annee, "nature": nature,
+                                        "reference": reference, "brut": brut, "valeur": val, "etat": etat}
+
+
+def _lignes_famille(t, src, phases):
+    """Les crédits (mission, programme, action) d'un tableau que le schéma a lu : une ligne par entité nommée
+    dans ses rangées, ses montants dans les cellules de la famille, rangée par rangée. Les sous-actions ne sont
+    pas retenues."""
+    f = t["famille"]
+    idx, mission, entites = schemas.index(f), f.get("mission"), {}
+    for i, d in f["rangees"]:
+        if d["niveau"] == "sous_action":
+            continue
+        e = entites.setdefault((d["niveau"], d.get("programme"), d.get("action")), {"d": d, "valeurs": []})
+        for j, _ in f["colonnes"]:
+            dims = schemas.dimensions(idx, i, j)
+            if dims is None:
+                continue
+            v = _valeur(dims["grandeur"], dims.get("exercice"), phases[dims["phase"]]["nature"], dims["reference"],
+                        t["lignes"][i][j] if j < len(t["lignes"][i]) else "")
+            if v:
+                e["valeurs"].append(v)
+    return [_ligne(niv, mission, prog, action.split("-")[-1] if action else None,
+                   (mission or e["d"]["intitule"]) if niv == "mission" else e["d"]["intitule"], e["valeurs"], src)
+            for (niv, prog, action), e in entites.items()]
+
+
+def _secours_actions(tabs, doc_id, mission, annee, progs):
+    """Secours (PAP 2006) : les actions des programmes `progs`, absentes de la récapitulation, lues dans la
+    première « Présentation par action des crédits demandés » de chaque programme. Ces tableaux sortent mal de
+    l'extraction (en-tête fondu dans les libellés, montants hors de leur colonne) : aucun schéma ne les lit."""
+    out, vus = [], set()
+    for t, avant in tabs:
+        titres = [" ".join(b.get("texte", "").split()) for b in avant if b["type"] == "titre"]
+        prog = next((f"P{m.group(1)}" for x in reversed(titres) if (m := pap_rap.PROG_RE.match(x)) and len(x) < 200),
+                    None)
+        if prog not in progs or prog in vus or not titres \
+                or "presentation par action des credits demandes" not in schemas.norm(titres[-1]):
+            continue
+        cols = [schemas.norm(c) for c in t.get("colonnes", [])]
+        ae = next((i for i, h in enumerate(cols) if "autorisations" in h), None)
+        cp = next((i for i, h in enumerate(cols) if "credits" in h or "paiement" in h), None)
+        lib = next((i for i, h in enumerate(cols) if "action" in h), 0)
+        if ae is None or cp is None:
+            continue
+        lu = False
+        for row in t.get("lignes", []):
+            m = _CODE_ACTION_RE.match(" ".join(row[lib].split()) if lib < len(row) else "")
+            if not m:
+                continue
+            intitule, ae_cell = m.group(2).strip(), row[ae] if ae < len(row) else ""
+            if ae == lib:  # l'en-tête des AE fondu dans celui des libellés : le montant finit le libellé
+                m_fin = _MONTANT_FIN_RE.match(intitule)
+                intitule, ae_cell = (m_fin.group(1).strip(), m_fin.group(2).strip()) if m_fin else (intitule, "")
+            valeurs = [v for cell, g in ((ae_cell, "ae"), (row[cp] if cp < len(row) else "", "cp"))
+                       if (v := _valeur(g, annee, "prevision", "plf", cell))]
+            if valeurs:
+                lu = True
+                out.append(_ligne("action", mission, prog, m.group(1), intitule, valeurs, f"{doc_id}#{t['id']}"))
+        if lu:
+            vus.add(prog)
+    return out
+
+
+def _secours_total_rap(tabs, doc_id, mission, annee):
+    """Secours (RAP) : le total de la mission, absent de la récapitulation par action, lu dans « Total
+    Exécution » et « Total Prévision » de la récapitulation des crédits et des emplois par programme. Aucun
+    schéma ne lit encore ce tableau."""
+    ae = cp = None
+    for t, avant in tabs:
+        titres = [b for b in avant if b["type"] == "titre"]
+        if not titres or "emplois par programme" not in schemas.norm(" ".join(titres[-1].get("texte", "").split())):
+            continue
+        cols = [schemas.norm(c) for c in t.get("colonnes", [])]
+        a = next((i for i, h in enumerate(cols)
+                  if "autorisations d'engagement" in h and "loi de reglement" not in h and "ecart" not in h), None)
+        c = next((i for i, h in enumerate(cols) if "credits de paiement" in h), None)
+        if a is not None and c is not None:
+            ae, cp = a, c
+        if ae is None or cp is None:
+            continue
+        valeurs = []
+        for row in t.get("lignes", []):
+            r0 = schemas.norm(" ".join(row[:2]))
+            if re.match(r"^(?:total|totaux)\s+(?:d['’])?execution\b", r0):
+                nature, ref = "realisation", "execution"
+            elif re.match(r"^(?:total|totaux)\s+(?:de\s+)?prevision\b", r0):
+                nature, ref = "prevision", "prevision-rap"
+            else:
+                continue
+            valeurs += [v for ci, g in ((ae, "ae"), (cp, "cp"))
+                        if (v := _valeur(g, annee, nature, ref, row[ci] if ci < len(row) else ""))]
+        if valeurs:
+            return _ligne("mission", mission, None, None, mission or "Mission", valeurs, f"{doc_id}#{t['id']}")
+    return None
+
+
+def lignes_credits(tabs, doc_id, dtype, phases):
+    """Les crédits d'une édition, une ligne par entité et par tableau : ceux de la récapitulation de la mission
+    par programme et action (schéma `credits-par-action`, forme `programme-et-action`). Ce qu'elle n'imprime
+    pas vient d'ailleurs : les actions d'un programme (secours PAP 2006), le total de la mission (au PAP, la
+    récapitulation par programme et titre ; au RAP, celle des crédits et des emplois par programme)."""
+    lus = [(t, a) for t, a in tabs if t.get("famille")]
+    recap = [t for t, _ in lus if t["famille"]["forme"] == "programme-et-action"]
+    if not recap:
+        return []
+    mission = recap[0]["famille"].get("mission")
+    annee = int(schemas.ANNEE.search(doc_id).group(1))
+    lignes = [l for t in recap for l in _lignes_famille(t, f"{doc_id}#{t['id']}", phases)]
+    progs = {l["programme"] for l in lignes if l["niveau"] == "programme"} \
+        - {l["programme"] for l in lignes if l["niveau"] == "action"}
+    if progs and dtype == "pap":
+        lignes += _secours_actions(tabs, doc_id, mission, annee, progs)
+    if not any(l["niveau"] == "mission" for l in lignes):
+        total = None
+        if dtype == "rap":
+            total = _secours_total_rap(tabs, doc_id, mission, annee)
+        else:
+            total = next((l for t, _ in lus if t["famille"]["forme"] == "programme-et-titre"
+                          for l in _lignes_famille(t, f"{doc_id}#{t['id']}", phases) if l["valeurs"]), None)
+        if total is not None:
+            lignes.append(total)
+    return [l for l in lignes if l["valeurs"]]
 
 
 def _cle_record(r, m_cle):
@@ -143,7 +300,7 @@ def construire(eds, ref, nomenclature, cle_mission):
         # act_sums[(p_code, annee, grandeur, reference)] = [sum, count]
         act_sums = defaultdict(lambda: [0, 0])
 
-        for r in ed["records"]:
+        for r in ed["lignes"]:
             niv = r["niveau"]
             m_cle = cle_mission(r["mission"], mil) if r.get("mission") else None
             prog_code = r.get("programme")
@@ -152,7 +309,7 @@ def construire(eds, ref, nomenclature, cle_mission):
                 m_cle = prog_info[prog_code]["mission"]
             act_code = r.get("action")
             cle = _cle_record(r, m_cle)
-            src = r["sources"]["tableau"]
+            src = r["source"]
             intit = r["intitule"]
 
             if niv == "mission":
@@ -172,7 +329,7 @@ def construire(eds, ref, nomenclature, cle_mission):
                 "programme": p_cle,
                 "action": act_code,
                 "intitule": intit,
-                "unite": r.get("unite", "€"),
+                "unite": ed["unite"],
                 "source": src,
             })
 
@@ -215,7 +372,7 @@ def construire(eds, ref, nomenclature, cle_mission):
                     "etat": v["etat"],
                     "valeur": v["valeur"],
                     "brut": v["brut"],
-                    "unite": r.get("unite", "€"),
+                    "unite": ed["unite"],
                     "document_type": dtype,
                     "edition": ed_id,
                     "millesime": mil,

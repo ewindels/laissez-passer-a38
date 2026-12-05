@@ -29,6 +29,26 @@ def slug(s):
     return s.strip("-")
 
 
+def tableaux(doc_path, garder):
+    """Les tableaux d'une édition que `garder` retient (par exemple ceux qu'un schéma de famille a lus,
+    `famille`), dans l'ordre : [(tableau, blocs qui le précèdent)]. `blocs qui le précèdent` : les titres et
+    paragraphes imprimés avant lui, le plus proche en dernier (ce qui dit ce que valent ses colonnes, quand le
+    tableau ne le dit pas)."""
+    with open(os.path.join(doc_path, "tableaux.jsonl")) as f:
+        tabs = {t["id"]: t for t in (json.loads(l) for l in f if l.strip())}
+    out, avant = [], []
+    with open(os.path.join(doc_path, "blocs.jsonl")) as f:
+        for line in f:
+            b = json.loads(line)
+            if b["type"] == "tableau":
+                t = tabs.get(b.get("tableau") or b["id"])
+                if t and garder(t):
+                    out.append((t, list(avant)))
+            elif b["type"] in ("titre", "paragraphe"):
+                avant.append(b)
+    return out
+
+
 def _rang(v):
     return (v is not None, v if v is not None else 0)
 
