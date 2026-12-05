@@ -23,6 +23,7 @@ import unicodedata
 from collections import Counter, defaultdict
 
 from ..collection.vm_t2.coherence import _norm_text
+from ..parseur.tableaux import deux_montants_lus
 
 ENTITES = "entites.jsonl"
 OCTETS = "entites.octets.json"  # {clé: [debut, fin]} : ce que lit le Worker
@@ -178,9 +179,16 @@ def tableaux(doc_path, garder, avant=False):
     """Les tableaux d'une édition que `garder` retient (par exemple ceux qu'un schéma de famille a lus, `famille`),
     dans l'ordre de `tableaux.jsonl`. Avec `avant`, [(tableau, blocs qui le précèdent)] : les titres et paragraphes
     imprimés avant lui, le plus proche en dernier (ce qui dit ce que valent ses colonnes, quand ni le tableau ni
-    son schéma ne le disent)."""
+    son schéma ne le disent). Deux montants lus comme un seul nombre (`defauts`, « deux-montants » ;
+    `deux_montants_lus`) y sont une cellule vide : aucun point n'en vient. Une autre cellule `deux-montants` reste
+    lue : un montant coupé sur deux lignes (« 163 788 » / « 024 »), ou suivi d'une précision (« 1,46 actualisation
+    7ème PCRD -2012 »), y est juste."""
     with open(os.path.join(doc_path, "tableaux.jsonl")) as f:
         tabs = [t for t in (json.loads(l) for l in f if l.strip()) if garder(t)]
+    for t in tabs:
+        for i, j, d in t.get("defauts", ()):
+            if d == "deux-montants" and deux_montants_lus(t["lignes"][i][j]):
+                t["lignes"][i][j] = ""
     if not avant:
         return tabs
     par_id, out, vus = {t["id"]: t for t in tabs}, [], []

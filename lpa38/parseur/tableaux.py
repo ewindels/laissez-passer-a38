@@ -161,6 +161,14 @@ def set_notes(t):
     t["lignes"] = keep
 
 
+def deux_montants_lus(cell):
+    """Deux montants côte à côte lus comme un seul nombre (« 622 723 215 676 589 340 ») : cinq groupes de chiffres
+    séparés par des espaces ou plus, quand aucun montant des documents n'atteint 10^12. Deux montants de deux
+    groupes (« 166 296 166 296 ») ne se voient pas ainsi."""
+    m = VALUE.match((cell or "").strip())
+    return bool(m) and len(re.split(r"[ \u202f\xa0]", m.group(1))) >= 5
+
+
 def defauts_grille(rows, rect, body_lines):
     """Ce que les morceaux des cellules disent de l'extraction, compté sans rien changer :
     - `invariant-ligne-non-lue` : une ligne du PDF dans le cadre du tableau n'est dans aucune cellule ;
@@ -168,8 +176,10 @@ def defauts_grille(rows, rect, body_lines):
     - `invariant-texte-hors-morceaux` : le texte d'une cellule n'est pas fait de ses morceaux (texte
       PyMuPDF coupé entre deux cellules, ou pris ailleurs) ;
     - `invariant-deux-montants` : une cellule porte deux montants imprimés à deux hauteurs (deux rangées lues en une) ;
+    - `invariant-deux-montants-groupes` : deux montants côte à côte, dans une seule ligne du PDF, lus comme un seul
+      nombre (`deux_montants_lus`) ;
     - `invariant-hors-colonne` : un montant imprimé hors de l'alignement des autres montants de sa colonne
-      (au moins trois), sans les recouvrir.
+      (au moins trois), sans les recouvrir ; deux montants dans une cellule restent `deux-montants`.
     Une cellule en défaut le porte (`defaut`) : le contrôle `totaux-tableaux` en tire la cause d'un écart."""
     x0, y0, x1, y1 = rect
     cells = [c for r in rows for c in r if c]
@@ -184,13 +194,16 @@ def defauts_grille(rows, rect, body_lines):
         if len({round(m["bbox"][1]) for m in morceaux(c) if is_value(m["text"])}) >= 2:
             c.defaut = "deux-montants"
             compte("invariant-deux-montants")
+        elif morceaux(c) and deux_montants_lus(c):
+            c.defaut = "deux-montants"
+            compte("invariant-deux-montants-groupes")
     for j in range(max((len(r) for r in rows), default=0)):
         xs = [(c, (min(m["bbox"][0] for m in morceaux(c)), max(m["bbox"][2] for m in morceaux(c))))
               for c in (r[j] for r in rows if j < len(r)) if c and is_value(c) and morceaux(c)]
         if len(xs) >= 3:
             a, b = sorted(x[0] for _, x in xs)[len(xs) // 2], sorted(x[1] for _, x in xs)[len(xs) // 2]
             for c, (x0_, x1_) in xs:
-                if x1_ < a - 1 or x0_ > b + 1:
+                if (x1_ < a - 1 or x0_ > b + 1) and getattr(c, "defaut", None) != "deux-montants":
                     c.defaut = "hors-colonne"
                     compte("invariant-hors-colonne")
 

@@ -12,6 +12,7 @@ from . import __version__, admission, controles, coquilles, corrections, depot, 
     schemas, signalements, sortie, structure
 from .markdown import render_markdown
 from .parseur import gabarits, liens, page as generic, pipeline, recollement, source, titres, zones
+from .parseur.tableaux import deux_montants_lus
 
 
 def _chars(text):
@@ -240,11 +241,17 @@ def build(entry, root):
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
     tot_check, tot_ecarts = controles.totaux_tableaux(blocks, reconnus)
     for b in tables:
-        # les cellules qui violent un invariant de l'extraction (`defauts_grille`), publiées avec le tableau
+        # les cellules qui violent un invariant de l'extraction (`defauts_grille`), publiées avec le tableau ;
+        # deux montants lus comme un seul nombre (`deux_montants_lus`) ne sont pas un nombre : `valeurs` les
+        # laisse vides, une fois la structure et les schémas lus (ils y cherchent les colonnes de montants).
+        # Un montant coupé sur deux lignes (« 163 788 » / « 024 ») est aussi `deux-montants`, mais il reste lu.
         defauts = [[i, j, c.defaut] for i, r in enumerate(b["tableau"]["lignes"]) for j, c in enumerate(r)
                    if getattr(c, "defaut", None)]
         if defauts:
             b["tableau"]["defauts"] = defauts
+        for i, j, d in defauts:
+            if d == "deux-montants" and deux_montants_lus(b["tableau"]["lignes"][i][j]):
+                b["tableau"]["valeurs"][i][j] = None
     checks.append(tot_check)
     titres_check, titres_mesure = controles.intertitres_numerotes(blocks)
     checks.append(titres_check)
