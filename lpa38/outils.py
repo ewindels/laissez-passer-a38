@@ -276,9 +276,10 @@ def diff_corpus(entries, root, doc_dir, limit=None, publie=False):
                     out.append(f"  ~ {label} {k} : {_short(x, 90)} -> {_short(y, 90)}")
         rp = "enregistrements.jsonl"
         old_r = _ref_read(base, rp)
-        if old_r is not None and os.path.exists(os.path.join(d, rp)):
+        if old_r is not None:  # un fichier disparu : toutes ses fiches retirées
             ra = {r["numero"]: r for r in map(json.loads, old_r.splitlines()) if r}
-            rb = {r["numero"]: r for r in map(json.loads, open(os.path.join(d, rp)))}
+            rb = {r["numero"]: r for r in map(json.loads, open(os.path.join(d, rp)))} \
+                if os.path.exists(os.path.join(d, rp)) else {}
             for num in sorted(set(ra) | set(rb)):
                 if ra.get(num) != rb.get(num):
                     if num not in ra or num not in rb:
