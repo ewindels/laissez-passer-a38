@@ -336,6 +336,7 @@ def _write_llms_txt(dist, root, entries):
     ] + [f"- `/series/{s}/`" for s in s_names] + [
         "",
         "## Collections (`/corpus/<collection>/<doc-id>/`)",
+        "Chaque collection a aussi un paquet Frictionless : `/corpus/<collection>/datapackage.json` (schéma) et `/corpus/<collection>/observations.parquet` (toutes les observations de ses tableaux, une par nombre ; interrogeable à distance, par exemple avec DuckDB).",
     ] + [f"- `{c}` ({len(ids)} document(s) : {', '.join(sorted(ids)[:3])}{'…' if len(ids) > 3 else ''})"
          for c, ids in sorted(cols.items())] + [
         "",
@@ -343,7 +344,8 @@ def _write_llms_txt(dist, root, entries):
         "Chaque dossier `/corpus/<collection>/<doc-id>/` contient :",
         "- `plan.json` : carte légère du document (sections avec `octets: [debut, fin]` dans `texte.md`, tableaux avec colonnes, nb de lignes et `octets: [debut, fin]` dans `tableaux.jsonl`).",
         "- `texte.md` : texte intégral Markdown (supporte `Range: bytes=<debut>-<fin-1>` pour lire un seul chapitre).",
-        "- `tableaux.jsonl` : un tableau JSON par ligne (supporte `Range: bytes=<debut>-<fin-1>` pour lire un seul tableau).",
+        "- `tableaux/<tableau>.json` : un tableau, lu par un simple GET (chemin donné par `fichier` dans `plan.json`) : sa grille telle qu'imprimée (`lignes`, `valeurs`), ce que mesure chaque rangée et chaque colonne (`rangees`, `colonnes_chemins`), les rangées que somme chaque total (`calculs`), et `observations` : une ligne par nombre (valeur, unité, chemin de la rangée et de la colonne, agrégat ou non, contrôle des totaux).",
+        "- `tableaux.jsonl` : les mêmes tableaux, un par ligne, sans `observations` (supporte `Range: bytes=<debut>-<fin-1>`).",
         "- `blocs.jsonl` : source canonique bloc par bloc (`id`, `page`, `type`, `texte`, `bbox`).",
         "- `enregistrements.jsonl` : fiches ou indicateurs typés (quand la collection a un parseur dédié).",
         "- `document.json` : métadonnées, provenance et résultats de contrôles.",

@@ -29,6 +29,7 @@ section commencée dans un tableau précédent.
 import re
 
 from .parseur.modele import morceaux
+from .parseur.tableaux import is_unit, unit_label
 from .parseur.texte import join_lines
 
 NUM = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[ \u00a0\u202f]\d{3})*(?:,\d+)?$|^[-−–+]?\d+(?:,\d+)?$")
@@ -50,6 +51,11 @@ RAPPORTE = re.compile(r"(?i)\bconstat[ée]e?s?\b")  # « Total dépense constat�
 Y_C_FDC = re.compile(r"(?i)y\.?\s*c\.?\s*fdc")
 PREVU_LFI = re.compile(r"(?i)pr[ée]vue?s?\s+en\s+lfi")
 TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
+# le code en tête d'un libellé : « 06 », « 05-83 », « 11.01 », « 178_06 », « P178 », « 200-03-01 »,
+# « Action n° 02 : … », « Programme 113 : … »
+CODE_LIBELLE = re.compile(r"^(?:(?:Action|Programme)\s+(?:n°\s*)?)?(P?\d{2,3}(?:[.\-–_]\d{2})*)(?=\s|$|\s?[:–—-])")
+# le nom d'une ligne d'une rangée sur plusieurs lignes, imprimé en légende dans l'en-tête
+PHASE = re.compile(r"(?i)pr[ée]vision|consommation|r[ée]alis|ex[ée]cution|\bLFI\b|\bPLF\b|\bPAP\b|\bRAP\b|ouverts|engag|pay")
 CODE_NIVEAU = re.compile(r"^(\d{2,3})((?:[.\-–]\d{2})*)(?=\s|$)")
 
 
@@ -641,10 +647,27 @@ def _colonnes_libelle(rows):
     return min(firsts) if firsts else max((len(r) for r in rows), default=1)
 
 
+def _noms_de_lignes(t, nl, cles, n):
+    """Les noms des n lignes d'une rangée imprimée sur plusieurs lignes, quand l'en-tête des colonnes de
+    libellés les imprime en légende, une par ligne, sous son intitulé (« Numéro et intitulé de l'action »,
+    puis « Prévision LFI », « Consommation ») : les n dernières lignes du PDF de cette cellule, courtes, et
+    qui nomment une phase du budget. Sinon aucun nom."""
+    if n < 2:
+        return []
+    ms = sorted((m for r in t["en_tetes"] for j, c in enumerate(r[:nl]) if j not in cles for m in morceaux(c)),
+                key=lambda m: (m["bbox"][1], m["bbox"][0]))
+    noms = [" ".join(m["text"].split()) for m in ms[-n:]]
+    if len(ms) <= n or len(set(noms)) < n or not all(len(x) <= 40 and PHASE.search(x) for x in noms):
+        return []
+    return noms
+
+
 def rangees(t, calc):
     """Ce que chaque rangée de `t["lignes"]` mesure : `chemin` (ses clés de groupe, les libellés de ses
     parents, puis son libellé complet : code et fin de libellé imprimée sur la ligne suivante compris),
-    `ligne` (rang de la ligne d'une rangée imprimée sur plusieurs lignes, à partir de 1), `agregat` (total,
+    `code` (le code en tête du libellé : « 06 », « 05-83 », « Action n° 02 » donne « 02 »), `ligne` (rang de la
+    ligne d'une rangée imprimée sur plusieurs lignes, à partir de 1) et `ligne_nom` (son nom, quand l'en-tête
+    l'imprime en légende : « Prévision LFI », « Consommation »), `agregat` (total,
     sous-total, ou parent qui somme ses enfants), `role` (`groupe`, `dont`, `entete`, `ecart`, `suite` : une
     rangée qui n'est pas une donnée). Les valeurs par défaut sont omises.
 
@@ -682,6 +705,7 @@ def rangees(t, calc):
         tete[i] = i
     multi = sum(1 for i in range(len(rows)) if tete[i] == i and any(tete[x] == i for x in range(i + 1, len(rows))))
     heads = [i for i in range(len(rows)) if tete[i] == i]
+    noms = _noms_de_lignes(t, nl, cles, max((sum(1 for x in tete if x == h) for h in heads), default=1))
     agregats = {c["rangee"] for c in calc}
     parent = {}
     groupe = None
@@ -761,8 +785,12 @@ def rangees(t, calc):
             p = parent.get(p)
         chemin = [c for c in [v[h] for v in valeurs_cles] + chemin if c]
         out[i]["chemin"] = [c for n, c in enumerate(chemin) if not n or chemin[n - 1] != c]
+        if (m := CODE_LIBELLE.match(libelles[h])) and not out[i].get("role"):
+            out[i]["code"] = m.group(1)
         if multi >= 2 and any(tete[x] == h for x in range(len(rows)) if x != h) and out[i].get("role") != "suite":
             out[i]["ligne"] = 1 + sum(1 for x in range(h, i) if tete[x] == h and out[x].get("role") != "suite")
+            if out[i]["ligne"] <= len(noms):
+                out[i]["ligne_nom"] = noms[out[i]["ligne"] - 1]
         if h in agregats:
             out[i]["agregat"] = True
     return out
@@ -796,7 +824,8 @@ def colonnes_chemins(t):
 
 def calculs_publies(tables, k, calc):
     """Les calculs tels que publiés : les rangs des termes (un objet pour un terme retranché, sur une cellule
-    fusionnée, ou d'un autre tableau), les colonnes, la lecture."""
+    fusionnée, ou d'un autre tableau), les colonnes, celles où le contrôle a pu sommer (`verifiees` : le total
+    et ses termes y sont lisibles), la lecture."""
     def terme(t):
         if t[0] != k:
             return {"tableau": tables[t[0]]["id"], "rangee": t[1]}
@@ -806,6 +835,7 @@ def calculs_publies(tables, k, calc):
             return {"rangee": t[1], "etendue": "large" if t[2] == "etendue-large" else "droite"}
         return t[1]
     return [{"rangee": c["rangee"], "termes": [terme(t) for t in c["termes"]], "colonnes": c["colonnes"],
+             "verifiees": [j for j in c["colonnes"] if retombe(tables, k, c, j) is not None],
              "lecture": c["lecture"], **({"diviseur": c["diviseur"]} if c.get("diviseur") else {})} for c in calc]
 
 
@@ -821,17 +851,50 @@ def legende(blocks, b):
     return p["id"]
 
 
-def a_plat(t):
-    """Le tableau à plat : une observation par nombre de `valeurs`, avec ce que mesurent sa rangée et sa
-    colonne. Calculée à la demande, jamais écrite."""
+ETATS = {"nc": "nc", "n.c.": "nc", "-nc": "nc", "nd": "nd", "n.d.": "nd", "-": "neant", "–": "neant", "—": "neant",
+         "ε": "neant"}
+
+
+def observations(t, ecarts=()):
+    """Le tableau en format long : une observation par nombre de `valeurs`, et par cellule d'une colonne de
+    montants qui dit qu'un nombre manque (« nc », « nd », « - », « ε » : `etat`). Chacune dit ce que mesurent
+    sa rangée et sa colonne, son unité, et ce qu'en dit le contrôle `totaux-tableaux` (`ecarts` : ceux du
+    tableau dans `controles.json`) : `verifie` (un total qui retombe, ou un terme d'un total qui retombe),
+    `ecart-structure`, `ecart-source`, `ecart-reconnu`, ou rien si aucun total vérifiable ne la couvre."""
+    lignes, valeurs, rangees_ = t["lignes"], t.get("valeurs", []), t.get("rangees", [])
+    cols = t.get("colonnes_chemins", [])
+    montants = {j for r in valeurs for j, v in enumerate(r) if v is not None}
+    unites = [next((unit_label(x) for x in c if is_unit(x)), None) for c in cols]
+    pages = [(0, t["pages"][0] if t.get("pages") else None)] + [(s.get("ligne", 0), s["page"]) for s in t.get("suite", [])]
+    defauts = {(i, j): d for i, j, d in t.get("defauts", [])}
+    etat_ecart = {(e["ligne"], e["colonne"]): "ecart-reconnu" if e.get("reconnu") else f"ecart-{e['cause']}"
+                  for e in ecarts}
+    controle = {}
+    for c in t.get("calculs", []):
+        termes = [x if isinstance(x, int) else x["rangee"] for x in c["termes"] if isinstance(x, int) or "tableau" not in x]
+        for j in c.get("verifiees", []):
+            etat = etat_ecart.get((c["rangee"], j), "verifie")
+            for i in [c["rangee"]] + termes:
+                if controle.get((i, j), "verifie") == "verifie":
+                    controle[(i, j)] = etat
     out = []
-    for i, (vals, r) in enumerate(zip(t.get("valeurs", []), t.get("rangees", []))):
-        if r.get("role"):
+    for i, (row, vals) in enumerate(zip(lignes, valeurs)):
+        r = rangees_[i] if i < len(rangees_) else {}
+        if r.get("role") in ("groupe", "entete", "suite"):
             continue
+        chemin = r.get("chemin", [])
         for j, v in enumerate(vals):
-            if v is None:
+            texte = (row[j] if j < len(row) else "") or ""
+            etat = ETATS.get(texte.strip().lower()) if v is None and j in montants else None
+            if v is None and etat is None:
                 continue
-            col = t["colonnes_chemins"][j] if j < len(t.get("colonnes_chemins", [])) else []
-            out.append({"rangee": i, "colonne": j, "chemin": r.get("chemin", []), "ligne": r.get("ligne"),
-                        "colonne_chemin": col, "valeur": v, "unite": t.get("unite"), "agregat": r.get("agregat", False)})
+            col = cols[j] if j < len(cols) else []
+            out.append({"rangee": i, "colonne": j, "page": next(p for k, p in reversed(pages) if k <= i),
+                        "valeur": v, "etat": etat, "texte": " ".join(texte.split()),
+                        "unite": t.get("unite") or (unites[j] if j < len(unites) else None),
+                        "rangee_code": r.get("code"), "rangee_libelle": chemin[-1] if chemin else None,
+                        "rangee_chemin": chemin, "ligne": r.get("ligne"), "ligne_nom": r.get("ligne_nom"),
+                        "colonne_libelle": col[-1] if col else None, "colonne_chemin": col,
+                        "agregat": bool(r.get("agregat")), "role": r.get("role"),
+                        "controle": controle.get((i, j)), "defaut": defauts.get((i, j))})
     return out

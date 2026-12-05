@@ -233,6 +233,12 @@ def build(entry, root):
                              f"appliquée(s) sur {len(corr_res)} ; coquilles de la source : {len(coq)} corrigée(s)"
                              + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
     tot_check, tot_ecarts = controles.totaux_tableaux(blocks, reconnus)
+    for b in tables:
+        # les cellules qui violent un invariant de l'extraction (`defauts_grille`), publiées avec le tableau
+        defauts = [[i, j, c.defaut] for i, r in enumerate(b["tableau"]["lignes"]) for j, c in enumerate(r)
+                   if getattr(c, "defaut", None)]
+        if defauts:
+            b["tableau"]["defauts"] = defauts
     checks.append(tot_check)
     titres_check, titres_mesure = controles.intertitres_numerotes(blocks)
     checks.append(titres_check)
@@ -325,6 +331,7 @@ def build(entry, root):
             t["unite_position"] = b["unite_bbox"]
         tables.append(t)
     table_offsets = sortie.write_tables(out, tables)
+    sortie.write_table_files(out, entry["id"], tables, tot_ecarts)
     if records:
         with open(os.path.join(out, "enregistrements.jsonl"), "w") as f:
             for r in records:
@@ -342,7 +349,7 @@ def build(entry, root):
         "tableaux": [
             {"id": t["id"], "pages": t["pages"], "titre": t.get("titre"), "unite": t.get("unite"),
              "colonnes": t.get("colonnes") or [], "lignes": len(t.get("lignes") or []),
-             "octets": table_offsets[t["id"]]}
+             "octets": table_offsets[t["id"]], "fichier": sortie.table_file(t["id"])}
             for t in tables
         ],
     }

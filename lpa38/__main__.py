@@ -185,6 +185,7 @@ def cmd_build(ids, cat, details=False):
     for col in sorted({cat[i]["collection"] for i in ids}):
         statuts.update(rapprochements.passe([e for e in cat.values() if e["collection"] == col], ROOT,
                                             load_output))
+        sortie.write_package(ROOT, col, [e for e in cat.values() if e["collection"] == col])
     ref = _statuts_ref()
     calmes, admis = collections.Counter(), {}
     for r in results:
@@ -686,10 +687,13 @@ def cmd_voir(a, cat):
         if not target.get("tableau"):
             print(f"{a.cible} n'est pas un tableau", file=sys.stderr)
             return 1
-        for o in structure.a_plat(target["tableau"]):
-            ligne = f" [{o['ligne']}]" if o["ligne"] else ""
-            print(f"{o['rangee']:3d} {' › '.join(o['chemin'])}{ligne} | {' › '.join(o['colonne_chemin'])} = {o['valeur']}"
-                  + (f" {o['unite']}" if o["unite"] else "") + (" (agrégat)" if o["agregat"] else ""))
+        ctrl = json.load(open(os.path.join(doc_dir(cat[a.doc_id]), "controles.json")))
+        for o in structure.observations(target["tableau"], [e for e in ctrl.get("totaux", []) if e["tableau"] == a.cible]):
+            ligne = f" [{o['ligne_nom'] or o['ligne']}]" if o["ligne"] else ""
+            print(f"{o['rangee']:3d} {' › '.join(o['rangee_chemin'])}{ligne} | {' › '.join(o['colonne_chemin'])} = "
+                  + (str(o["valeur"]) if o["valeur"] is not None else o["etat"])
+                  + (f" {o['unite']}" if o["unite"] else "") + (" (agrégat)" if o["agregat"] else "")
+                  + (f" · {o['controle']}" if o["controle"] else "") + (f" · {o['defaut']}" if o["defaut"] else ""))
         return 0
     print(json.dumps(value if a.champ else target, ensure_ascii=False, indent=1))
 

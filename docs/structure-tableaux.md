@@ -188,9 +188,9 @@ Les schémas généralisent les enregistrements : `credit-budgetaire` est aujour
 
 Hors de ces familles, le tableau abstrait suffit : chemins, calculs et agrégats, sans noms de dimensions.
 
-## Les observations : le format long (proposition)
+## Les observations : le format long
 
-*Proposition, pas encore dans le code (étape 4).*
+*Fait (étape 4) ; le format publié est dans `docs/format.md`, section 7. Ci-dessous, la proposition telle qu'écrite avant.*
 
 ### Pourquoi deux formats
 
@@ -205,7 +205,7 @@ Deux besoins, deux formats :
 | Format | JSON propre au projet, décrit par un JSON Schema | un fichier JSON par tableau (lecture d'un tableau) ; un **Parquet par collection**, décrit par un `datapackage.json` **Frictionless** (analyse) |
 | Rôle | la preuve | le produit |
 
-Le long se calcule entièrement à partir du large (`structure.a_plat`) : rien n'est lu deux fois, et les deux ne peuvent pas diverger. Une clé relie chaque observation à sa cellule, donc à la page du PDF.
+Le long se calcule entièrement à partir du large (`structure.observations`) : rien n'est lu deux fois, et les deux ne peuvent pas diverger. Une clé relie chaque observation à sa cellule, donc à la page du PDF.
 
 ### Pourquoi Frictionless
 
@@ -274,10 +274,9 @@ Un schéma de famille (section précédente) n'ajoute pas un autre format : il a
 
 C'est cette ressource, et non l'observation générique, qui permet de croiser les éditions : ses dimensions sont des codes et des noms stables, quand l'observation générique ne porte que des chemins de texte libre (« 06 Surcoûts… », « 178_06 - Surcoûts… »).
 
-### Ce qui reste à trancher
+### Ce qui a été tranché
 
-1. `etat` : garder les cellules « nc », « nd », « - » comme observations sans valeur (proposé), ou seulement les nombres.
-2. Les quatre améliorations qui rendent les colonnes plus utiles : un `code` séparé du libellé, `ligne_nom`, l'unité restée dans un en-tête de colonne, et `controle` (qui demande de garder, à la construction, ce que le contrôle dit de chaque cellule). Elles se font avant ou avec l'étape 4.
+Les cellules « nc », « nd », « - », « ε » sont gardées comme observations sans valeur (`etat`) ; Parquet par collection, sans CSV par document ; les quatre améliorations faites avec l'étape 4.
 
 ## La couche structure (interne)
 
@@ -377,7 +376,7 @@ Chaque étape : `lpa38 build` complet, `lpa38 diff-corpus` lu en entier, `lpa38 
 2. **Structure interne et contrôle qui somme.** *Fait, en une fois (sans faire tourner l'ancien contrôle à côté).* `lpa38/structure.py` (pas `parseur/` : il lit les cellules après les corrections) dit, pour chaque total, quelles rangées il somme (`calculs`, gardés dans le bloc, pas écrits). Il reprend les lectures de l'ancien contrôle, une par une et nommées, plus le niveau imprimé (code, retrait, gras, sur les morceaux), les rangées « Écart (…) » hors des sommes, « Total dépense constatée » hors des totaux. Pour chaque total, la lecture qui retombe dans le plus de colonnes ; les autres colonnes prennent la lecture qui y retombe (cellule fusionnée sur plusieurs colonnes), sinon la portée. `totaux_tableaux` ne fait plus que sommer, et donne à chaque écart sa lecture, ses rangées, sa forme et sa cause (`structure` ou `source`). `lecture_tableau` et `diagnostic_totaux` sont retirés ; `_groupes` et `resume` lisent la cause.
    *Mesure, tout le corpus (146 documents)* : 119 635 totaux vérifiés au lieu de 108 481 ; 536 tableaux en écart au lieu de 629 (RAP Défense : 314 au lieu de 387), dont 450 de cause `structure` et 86 de cause `source` (RAP Défense : 258 et 56) ; 3 tableaux en écart qui ne l'étaient pas (2 relus : une cellule à deux montants fondus, un total de colonne vide), 96 qui ne le sont plus. Statuts : 2 documents montent (`plr-2010-rap-defense` brut → admis, `plf-2021-vm-t1` admis → conforme), aucun ne descend. Deux signalements `source` de RAP Recherche 2022 ne visaient plus un écart : le total est juste (somme des titres lue par niveau imprimé), c'est le détail d'un titre qui ne retombe pas ; ils visent désormais le tableau, sans contrôle. Limite connue : un écart aux cellules saines qui n'a pas la forme d'une faute de frappe est rangé `structure` (797 écarts de forme `autre`) ; une faute de la source de forme inhabituelle (« 7 000 001 ») part donc à un agent, qui la reconnaît.
 3. **Le tableau abstrait publié.** *Fait.* `rangees` (avec `chemin` complet à chaque rangée plutôt qu'un rang de parent : plus simple à lire, et la taille reste gérable), `colonnes_chemins`, `calculs`, `bloc_legende` (l'identifiant du bloc de légende : son texte, déjà compté par la couverture, n'est pas recopié dans `titre`) ; forme à plat dans `lpa38 voir --a-plat`. `groupes` est retiré (les rangées `groupe`). Le format est dans `docs/format.md`, section 7. *Mesure* : sur 563 590 rangées, 154 079 ont un chemin à plusieurs niveaux, 80 410 sont des lignes d'une rangée sur plusieurs lignes, 63 938 sont des agrégats ; 38 393 groupes ; 46 537 calculs ; 60 225 tableaux sur 81 211 ont une légende. `tableaux.jsonl` passe de 116 à 187 Mo (+61 %) : le site et l'API lisent un tableau à la fois par plage d'octets, et `corpus/` n'est pas versionné. Les parents restent prudents : une clé de groupe imprimée au milieu de son bloc sans cadre PyMuPDF, ou un intitulé sans montant que rien ne place au-dessus de la rangée suivante, ne fait pas de parent (un chemin incomplet plutôt que faux). Pas encore fait : corriger `calculs` ou `rangees` par la surcouche, et vérifier qu'un parent vaut la somme de ses enfants dans `totaux-tableaux`.
-4. **Les observations (format long).** Un fichier JSON par tableau (large et long, lu par un simple GET), un Parquet par collection décrit par un `datapackage.json` Frictionless ; avec les quatre améliorations (`code`, `ligne_nom`, unité, `controle`). Voir « Les observations : le format long ».
+4. **Les observations (format long).** *Fait.* Un fichier JSON par tableau (`tableaux/<id>.json`, le tableau et ses observations, lu par un simple GET ; `fichier` dans `plan.json`, annoncé par `llms.txt`), un Parquet par collection décrit par un `datapackage.json` Frictionless (écrits après la passe de collection), `pyarrow` ajouté à `requirements.txt`. Avec les quatre améliorations : `code` (121 190 rangées), `ligne_nom` (16 051 lignes), l'unité lue dans l'en-tête d'une colonne, `controle` et `defaut` par cellule (`defauts` et `calculs[].verifiees` publiés dans `tableaux.jsonl`). Les cellules « nc », « nd », « - », « ε » sont des observations sans valeur (`etat`). *Mesure* : 1,59 million d'observations ; Parquet : 18 Mo pour tout le corpus (5,6 Mo pour RAP Défense, 506 947 observations) ; fichiers par tableau : 690 Mo (81 211 fichiers, champs vides omis). Le reste de `tableaux.jsonl` est inchangé (vérifié : sans les champs ajoutés, la sortie est identique à l'état accepté). Limite vérifiée : dans le Parquet de RAP Défense, le code « 06 » avec la ligne « Consommation » renvoie à la fois « 06 Diplomatie de défense » (programme 144) et « 06 Surcoûts liés aux opérations extérieures » (programme 178) : sans le programme, l'observation générique ne fait pas une série ; c'est l'étape 5.
 5. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs. Rapprochement avec les données ouvertes de l'État pour les années où elles existent (couverture à relever d'abord).
 6. **Les schémas suivants**, un à la fois, par poids des nombres ou par besoin d'une série. Puis `docs/format.md` et `docs/parseur.md` à jour, et ce fichier supprimé.
 
@@ -386,5 +385,5 @@ Les étapes 1 et 2 ne publient rien de neuf : elles servent quel que soit le for
 ## À trancher
 
 1. *Tranché (étape 3)* : le format du tableau abstrait publié, avec `chemin` complet et sans positions.
-2. Les points de « Les observations : le format long », avant l'étape 4.
+2. *Tranché (étape 4)* : les points de « Les observations : le format long ».
 3. Où vivent les schémas : des fichiers déclarés (`referentiels/schemas/<famille>.json`, relus comme les correspondances) ou du code par collection, avant l'étape 5.

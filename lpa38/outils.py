@@ -210,7 +210,7 @@ def _apparier(old, new, old_tables, new_tables):
 
 # Champs dérivés des cellules : ajoutés ou retirés d'un coup à tous les tableaux, résumés en une ligne
 # par document au lieu d'être listés tableau par tableau. Un changement ensuite se lit comme une cellule.
-CHAMPS_DERIVES = ("valeurs", "rangees", "colonnes_chemins", "calculs", "bloc_legende", "groupes")
+CHAMPS_DERIVES = ("valeurs", "rangees", "colonnes_chemins", "calculs", "bloc_legende", "groupes", "defauts")
 
 
 def _diff_tableau(label, ta, tb, out, counts):

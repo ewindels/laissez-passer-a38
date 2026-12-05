@@ -33,11 +33,14 @@ Les valeurs du format (statuts, natures, états, noms de contrôle) s'écrivent 
 ```
 corpus/
   <collection>/
+    datapackage.json     paquet Frictionless de la collection : le schéma des observations (section 7)
+    observations.parquet les observations de tous les tableaux de la collection, une par nombre
     <doc-id>/
       document.json      métadonnées, provenance, état de vérification
       blocs.jsonl        source canonique : un bloc de texte par ligne
       texte.md           vue Markdown, générée depuis les blocs
       tableaux.jsonl     un tableau structuré par ligne (cellules, en-têtes, position)
+      tableaux/<id>.json un fichier par tableau : le même tableau, et ses observations (lu par un simple GET)
       enregistrements.jsonl données structurées propres au type de document (optionnel)
       plan.json          carte légère du document : sections, tableaux et plages d'octets UTF-8 (HTTP Range)
       controles.json     détail des contrôles : couverture page par page, écarts, règles appliquées
@@ -54,7 +57,7 @@ signalements/
 
 `corpus/` et `series/` sont entièrement générés : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, écarts reconnus, signalements, référentiels) vit à côté dans git, et survit à chaque reconstruction.
 
-Les sorties générées (`corpus/`, `series/`, site HTML) et les PDF (`archive/`) sont publiés dans un même stockage objet (Cloudflare R2, synchronisé par `lpa38 sync` / `lpa38 publier`). Git ne garde que le code, les fichiers écrits à la main, et **`etat-corpus.jsonl`** (une ligne par document et par série : statut, avertissements, empreinte SHA-256). Chaque poste garde un miroir local de référence (`.cache/ref/`), contre lequel `lpa38 diff-corpus` vérifie chaque modification du parseur (section 11). Un fichier par sorte de contenu, pas un par tableau ; le CSV de chaque tableau est généré côté client depuis le HTML.
+Les sorties générées (`corpus/`, `series/`, site HTML) et les PDF (`archive/`) sont publiés dans un même stockage objet (Cloudflare R2, synchronisé par `lpa38 sync` / `lpa38 publier`). Git ne garde que le code, les fichiers écrits à la main, et **`etat-corpus.jsonl`** (une ligne par document et par série : statut, avertissements, empreinte SHA-256). Chaque poste garde un miroir local de référence (`.cache/ref/`), contre lequel `lpa38 diff-corpus` vérifie chaque modification du parseur (section 11). Un fichier par sorte de contenu, sauf les tableaux : un agent lit un tableau par un simple GET (beaucoup d'outils de lecture web ne savent pas envoyer d'en-tête `Range`), d'où un fichier par tableau à côté de `tableaux.jsonl`. Le CSV de chaque tableau est généré côté client depuis le HTML.
 
 ### Les fichiers d'origine
 
@@ -310,6 +313,36 @@ Une ligne de `tableaux.jsonl` (extrait, mise en forme pour la lecture) :
   Un nombre se lit alors sans décoder la grille : `valeurs[3][2]` est la consommation (ligne 2) de l'action 06, en autorisations d'engagement, titre 2. `lpa38 voir <doc-id> <tableau> --a-plat` en donne une ligne par nombre.
 - **`calculs`** : les rangées que somme chaque total, telles que le contrôle `totaux-tableaux` les vérifie (section 10) : `rangee` (le total), `termes` (les rangs des rangées sommées ; un objet pour un terme retranché, `"signe": -1`, pour les cellules d'une rangée sous une cellule du total fusionnée sur plusieurs colonnes, `"etendue"`, ou pour une rangée d'un autre tableau, `"tableau"`), `colonnes` (où ce calcul vaut), `lecture` (comment la structure l'a lu : `portee`, `niveau-imprime`, `paires`, `sous-totaux-implicites`, `total-cumule`…), et `diviseur` (2 ou 3) pour une nomenclature à niveaux complets. Absent d'un tableau sans total.
 - **`bloc_legende`** : l'identifiant du bloc qui sert de légende au tableau : un titre, ou un paragraphe de 200 caractères au plus, imprimé juste au-dessus (moins de 40 points) sur la même page. Le texte reste dans ce bloc.
+- **`defauts`** : les cellules qui violent un invariant de l'extraction, `[rangée, colonne, défaut]` (`deux-montants` : deux montants imprimés à deux hauteurs lus dans une cellule ; `hors-colonne` : un montant hors de l'alignement des autres montants de sa colonne). Absent d'un tableau sans défaut.
+- Dans `rangees`, deux champs encore : **`code`**, le code en tête du libellé (« 06 », « 05-83 », « 11.01 », « 178_06 » ; « Action n° 02 : … » donne « 02 ») ; **`ligne_nom`**, le nom d'une ligne d'une rangée sur plusieurs lignes, quand l'en-tête des libellés l'imprime en légende (« Prévision LFI », « Consommation »). Dans `calculs`, **`verifiees`** : les colonnes où le contrôle a pu sommer (le total et ses termes y sont lisibles).
+
+### Observations : le format long
+
+Chaque tableau donne aussi ses **observations** : une par nombre de `valeurs`, et une par cellule d'une colonne de montants qui dit qu'un nombre manque (« nc », « nd », « - », « ε »). Elles se calculent entièrement à partir du tableau et de `controles.json` (`structure.observations`) : elles ne peuvent pas diverger de la grille. On les lit à deux endroits :
+
+- dans **`tableaux/<id>.json`**, le fichier d'un tableau (son chemin est `fichier` dans `plan.json`) : le tableau tel que dans `tableaux.jsonl`, plus `observations` (un champ vide y est omis) ;
+- dans **`observations.parquet`**, toutes les observations d'une collection, décrites par son **`datapackage.json`** (Frictionless Data Package : schéma, clé primaire, licence, sources). Parquet est typé, compressé et rangé par colonnes : pandas, R ou DuckDB le lisent tel quel, et DuckDB l'interroge à distance par HTTP.
+
+| Champ | Type | Sens |
+| --- | --- | --- |
+| `doc`, `tableau` | texte | le document et le tableau (dans le Parquet ; une fois en tête du fichier d'un tableau) |
+| `rangee`, `colonne` | entier | la cellule dans `lignes` ; avec `doc` et `tableau`, la clé de l'observation |
+| `page` | entier | la page du PDF où la rangée est imprimée |
+| `valeur` | nombre | le nombre ; vide quand la cellule dit qu'il manque |
+| `etat` | texte | `nc`, `nd` ou `neant` (« - », « ε ») quand le nombre manque |
+| `texte` | texte | la cellule telle qu'imprimée |
+| `unite` | texte | l'unité du tableau, ou celle que l'en-tête de la colonne imprime (« (en millions d'euros) ») |
+| `rangee_code`, `rangee_libelle`, `rangee_chemin` | texte, texte, liste | le `code` et le dernier élément du `chemin` de la rangée, puis le `chemin` entier |
+| `ligne`, `ligne_nom` | entier, texte | la ligne d'une rangée imprimée sur plusieurs lignes, et son nom |
+| `colonne_libelle`, `colonne_chemin` | texte, liste | le dernier élément du chemin de la colonne, puis le chemin entier |
+| `agregat` | booléen | total, sous-total ou parent : ne pas l'additionner avec ses termes |
+| `role` | texte | `dont` (une partie d'une autre rangée) ou `ecart` (une différence), vide pour une donnée |
+| `controle` | texte | ce qu'en dit `totaux-tableaux` : `verifie` (un total qui retombe, ou un de ses termes), `ecart-structure`, `ecart-source`, `ecart-reconnu` (faute de la source vérifiée et signalée) ; vide si aucun total vérifiable ne couvre la cellule |
+| `defaut` | texte | l'invariant de l'extraction que la cellule viole (`defauts`) |
+
+Pas d'observation pour une rangée de rôle `groupe`, `entete` ou `suite`, ni pour un pourcentage ou un code (ils sont `null` dans `valeurs`).
+
+Une observation générique ne suffit pas à croiser des éditions : son chemin est du texte libre, et un même code désigne des rangées différentes selon le programme (« 06 Diplomatie de défense » au programme 144, « 06 Surcoûts liés aux opérations extérieures » au programme 178). Les schémas de famille, à venir, ajouteront au paquet de leur collection des dimensions nommées et stables (programme, action, titre, phase).
 - **`notes`** : les lignes de note propres au tableau (« * Un signe positif représente une économie… »), sorties des lignes. Une note « * … » imprimée juste sous le tableau, hors de sa grille, y va aussi, si elle est sur la dernière page du tableau et si le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** … »).
 
 ### Tableau coupé par un changement de page
