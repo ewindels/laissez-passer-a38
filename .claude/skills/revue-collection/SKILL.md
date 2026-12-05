@@ -1,13 +1,13 @@
 ---
 name: revue-collection
-description: Revue de collection du corpus Laissez-passer A38 : reprendre ensemble les signalements de plusieurs documents (contrôles admis, défauts d'extraction, questions pour l'humain), écrire les règles du parseur pour ce qui revient, faire relire un échantillon de pages pris dans plusieurs éditions, puis vérifier les statuts. À lancer quand une collection a reçu plusieurs nouveaux documents, ou quand on demande de régler les défauts restants du corpus.
+description: Revue de collection du corpus Laissez-passer A38 : reprendre ensemble les signalements et corrections manuelles de plusieurs documents (contrôles admis, défauts d'extraction, questions pour l'humain), promouvoir en règle du parseur ce qui revient assez souvent, faire relire un échantillon de pages pris dans plusieurs éditions, puis vérifier les statuts. À lancer quand une collection a reçu plusieurs nouveaux documents, ou quand on demande de régler les défauts restants du corpus.
 ---
 
 # Revue de collection
 
-À l'entrée d'un document, on ne règle que ce qui dépasse les seuils (skill `nouveau-document`). Le reste est signalé. Ici, on le règle **une fois pour toutes les éditions** : une règle qui agit dans dix documents coûte autant qu'une règle qui n'agit que dans un, et elle vaut dix fois plus.
+À l'entrée d'un document (`nouveau-document`), on ne règle que ce qui bloque l'admission. Ici, on traite ensemble les défauts récurrents, on évalue la promotion des corrections manuelles répétées (seuils dans `AGENTS.md`), et on relit un échantillon de pages.
 
-Tu orchestres : les règles se font dans des agents `metteur-au-point`, un par défaut, au contexte neuf ; la relecture, tu la fais toi-même. Ne lis ni le code, ni `docs/parseur.md`. Toutes les commandes se lancent depuis la racine du dépôt, avec `.venv/bin/python -m lpa38 …`.
+Tu orchestres : les modifications du parseur passent par des agents `metteur-au-point` neufs ; tu fais la relecture toi-même. Ne lis ni le code ni `docs/parseur.md`. Commandes depuis la racine avec `.venv/bin/python -m lpa38 …`.
 
 ## 1. L'inventaire
 
@@ -17,64 +17,52 @@ Tu orchestres : les règles se font dans des agents `metteur-au-point`, un par d
 .venv/bin/python -m lpa38 signalements <doc-id>… --nature question
 ```
 
-`build` donne en entier les documents `brut` (et ceux dont le statut a changé), puis, pour les autres, chaque contrôle admis avec la liste de ses documents ; il finit par les groupes des documents `brut`, par contrôle. Le détail d'un contrôle, pour plusieurs documents : `resume <doc-id>… --controle <nom>`. Sans `<doc-id>`, tout le corpus. Fais la liste du travail, du plus rentable au moins rentable :
+Inspecte aussi les motifs répétés dans `corrections/<doc-id>.jsonl` des documents concernés. Classe le travail par rentabilité :
 
-0. **Les documents `brut`** que l'entrée a laissés : les groupes par contrôle à la fin de `build`. Chaque groupe est un défaut qui revient.
-1. **Ce qui revient** : une étiquette `defaut`, ou un même contrôle admis, dans **plusieurs documents**. C'est le cœur de la revue.
-2. **Les questions** (nature `question`) : regroupe-les et pose-les à l'humain **en une seule fois**, avec, pour chacune, les documents touchés et les options. N'attends pas sa réponse pour avancer : traite ses réponses à la fin (étape 6).
-3. **Ce qui n'agit qu'une fois** (une page, un tableau) : on le laisse signalé. On n'écrit une règle que la deuxième fois qu'on croise un cas.
+0. **Les documents `brut`** restants (groupes par contrôle en fin de `build`).
+1. **Les défauts qui reviennent** : étiquette `defaut` ou contrôle admis touchant plusieurs documents, ou motif dans `corrections/` présent dans ≥ 5 documents (ou ≥ 10–15 corrections) éligible à une promotion en règle (`AGENTS.md`).
+2. **Les questions** (`nature: question`) : regroupe-les et pose-les à l'humain **en une seule fois** (documents touchés et options). Continue sans attendre sa réponse ; traite ses réponses à l'étape 6.
+3. **Les cas rares** : laisse-les en correction manuelle ou signalés.
 
-Montre cette liste à l'humain en quelques lignes, avec ce que tu comptes traiter, avant de lancer les agents.
+Présente brièvement ce plan à l'humain avant de lancer les agents.
 
-## 2. Une règle par défaut qui revient
+## 2. Une règle par défaut récurrent
 
-Pour chaque défaut des listes 0 et 1, lance **un** agent, outil Agent, `subagent_type: "metteur-au-point"`, au premier plan, **l'un après l'autre** (deux règles en même temps se gêneraient dans `lpa38/`). Un agent neuf à chaque fois : **ne reprends jamais** un agent qui a rendu la main. Son message :
+Pour chaque défaut des listes 0 et 1, lance **un** agent neuf (`subagent_type: "metteur-au-point"`), au premier plan, **l'un après l'autre** (ne reprends jamais un agent qui a rendu la main) :
 
-> Revue de collection. Étiquette (ou contrôle) : `<étiquette>`. Documents : `<doc-id>` (signalements #3, #7), `<doc-id>` (#2). Règle-le partout où il agit, relis tout `diff-corpus`, et retire les signalements réglés.
+> Revue de collection. Étiquette (ou contrôle / motif de correction) : `<étiquette>`. Documents : `<doc-id>` (signalements #3, #7), `<doc-id>` (#2). Règle-le partout où il agit (ou garde les corrections manuelles si la règle dépasserait ~50 lignes), relis tout `diff-corpus`, et retire les signalements ou corrections devenus obsolètes.
 
-Après chaque agent, lis son résumé. S'il n'a pas pu régler le défaut, passe au suivant : le signalement reste.
+Après chaque agent relu, enregistre son travail (`lpa38 accepter`) avant de lancer le suivant.
 
 ## 3. Relire un échantillon, par collection
 
-La relecture trouve ce qu'aucun contrôle ne voit. Elle se fait ici, une fois par collection, pas à l'entrée de chaque document. Tu la fais toi-même, sans agent. L'échantillon : **une vingtaine de pages en tout**, prises dans trois à cinq éditions, en privilégiant les éditions entrées depuis la dernière revue et les pages touchées par les nouvelles règles (texte courant, tableaux, une suite de tableau, fiches, annexes).
+Tu la fais toi-même, sans agent : **une vingtaine de pages en tout**, prises dans trois à cinq éditions (en privilégiant les éditions récentes et les pages touchées par de nouvelles règles : texte, tableaux, suites de tableaux, fiches, annexes).
 
-1. Pour chaque page : `lpa38 page <doc-id> <n> --pdf`. La sortie (blocs, avec leur identifiant) et le texte brut du PDF sont côte à côte. `lpa38 voir <doc-id> <bloc>` donne un bloc en entier.
-2. Cherche ce qu'un contrôle voit mal : un mot qui n'existe pas, une phrase coupée ou sans sens, une cellule déplacée, un titre lu comme un paragraphe. La ponctuation imprimée reste telle quelle.
-3. Ce que tu trouves s'écrit tout de suite : une correction (`lpa38 corriger`, nature `extraction` ou `orthographe-source`), ou un signalement (`lpa38 signaler`).
-4. Un défaut qui demande une règle **et revient** (plusieurs pages, plusieurs éditions) : un agent `metteur-au-point` neuf, comme à l'étape 2. Sinon, il reste signalé.
-5. **Un genre de défaut qui revient d'une revue à l'autre** devrait devenir un contrôle déterministe : il vérifierait alors chaque document sans modèle. Propose-le à l'humain dans ton rapport.
+1. `lpa38 page <doc-id> <n> --pdf` (et `lpa38 voir <doc-id> <bloc>` pour un bloc entier).
+2. Repère ce qu'un contrôle voit mal : mot tronqué, phrase coupée, cellule déplacée, titre lu comme paragraphe (la ponctuation imprimée reste telle quelle).
+3. Écris tout de suite une correction (`lpa38 corriger`, `extraction` ou `orthographe-source`, `motif` court et homogène) ou un signalement (`lpa38 signaler`).
+4. Si un même défaut revient massivement (seuils de `AGENTS.md`), lance un agent `metteur-au-point` neuf.
+5. Propose un nouveau contrôle déterministe si une même classe de défaut revient d'une revue à l'autre.
 
 ## 4. Retrancher
 
-Seule la revue voit plusieurs documents à la fois : c'est ici qu'on retire.
-- `lpa38 regles` : une règle marquée `?` (une ou deux actions dans tout le corpus) se retire, remplacée au besoin par une correction ou un signalement `defaut`. Plusieurs règles pour un même concept : un agent `metteur-au-point` neuf les fond en une seule.
-- Les totaux de cause `source` qui ne retombent pas (dernière ligne de `build`, et `resume <doc-id>… --controle totaux-tableaux`) : la faute probable (`un-chiffre`, `chiffres-intervertis`, `un-signe`, `arrondi`) se vérifie sur la page puis se reconnaît (`lpa38 signaler`, nature `source` avec `controle`) ; si la page montre que la structure a mal lu le total (une lecture qui revient dans plusieurs éditions), un agent `metteur-au-point` neuf, sur `lpa38/structure.py`, avec le compte des écarts qu'il fait disparaître.
-- Un signalement sur lequel personne ne peut agir (ni règle, ni correction, ni question) se retire.
+- `lpa38 regles` : une règle marquée `?` (1 ou 2 actions dans tout le corpus) se retire, remplacée au besoin par une correction ou un signalement. Plusieurs règles pour un même concept se fusionnent via un agent `metteur-au-point`.
+- Totaux de cause `source` (`resume <doc-id>… --controle totaux-tableaux`) : vérifie sur la page ; reconnais les fautes de la source (`lpa38 signaler`, nature `source` avec `controle`), ou confie à un agent `metteur-au-point` une lecture manquante dans `lpa38/structure.py` si elle revient dans plusieurs éditions.
+- Retire tout signalement sur lequel personne ne peut agir.
 
 ## 5. Vérifier les statuts
-
-Les règles ont changé la sortie. Le statut se recalcule à chaque construction : rien à écrire. Après chaque agent `metteur-au-point`, garde son travail (`lpa38 accepter`) : l'agent suivant ne verra dans `diff-corpus` que ses propres changements. À la fin, relis tout ce que la revue a changé depuis la publication :
 
 ```bash
 .venv/bin/python -m lpa38 build
 .venv/bin/python -m lpa38 diff-corpus --publie
 ```
 
-Tous les documents doivent finir `conforme` ou `admis`. Un document `brut` : dis pourquoi dans ton rapport.
+Tous les documents doivent finir `conforme` ou `admis` (sinon explique pourquoi).
 
 ## 6. Les réponses de l'humain
 
-Une réponse à une `question` qui demande du code (un nouveau champ du format, un écart reconnu d'un nouveau genre) : un agent `metteur-au-point` neuf, avec la réponse et les documents touchés. Une réponse qui ne demande qu'une correction ou une reconnaissance : `lpa38 corriger`, ou un écart reconnu (`lpa38 signaler`, nature `source` avec `controle` : `docs/format.md`, section 11). Retire ensuite la question (`lpa38 signaler <doc-id> --retirer <id>`), puis reconstruis.
+Une réponse qui demande du code passe par un agent `metteur-au-point` neuf ; sinon `lpa38 corriger` ou écart reconnu (`lpa38 signaler`, `docs/format.md`, section 11). Retire ensuite la question (`lpa38 signaler <doc-id> --retirer <id>`) et reconstruis.
 
 ## 7. Rendre compte
 
-En quelques lignes :
-- les règles ajoutées et retirées, avec le nombre de cas dans le corpus (`lpa38 regles`), les documents touchés, et les lignes nettes dans `lpa38/` ;
-- les signalements réglés et retirés, ceux qui restent, par nature ;
-- la relecture : pages relues, corrections et signalements écrits ;
-- les questions posées à l'humain, et ce qui a été fait de ses réponses ;
-- le statut de chaque document ;
-- les contrôles déterministes à créer ;
-- les commits faits.
-
-Commite ton travail sur master, en commits cohérents, sans pousser. Chaque agent `metteur-au-point` commite ses règles. Rappelle à l'humain de lancer `lpa38 publier` une fois la revue validée pour publier sur R2 et mettre à jour `.cache/ref/` et `etat-corpus.jsonl`.
+En quelques lignes : règles ajoutées/retirées (`lpa38 regles`, lignes nettes dans `lpa38/`), corrections promues ou ajoutées, signalements réglés/restants, échantillon relu, réponses de l'humain traitées, statuts finaux, contrôles à créer, commits faits sur `master` (sans pousser) et rappel de `lpa38 publier`.
