@@ -88,9 +88,9 @@ Hors de cette proposition : les fiches et listes de dépenses fiscales (`vm_t2`,
 
 Les étapes 2 à 5 ne changent rien à ce qu'on publie, sauf la `source` des points, qui gagne la cellule. On peut s'arrêter après n'importe laquelle.
 
-## À trancher
+## Tranché
 
-1. **La liste légère des clés** : dans `serie.json` (923 clés pour `depenses-fiscales`, environ 90 Ko de plus ; 1 848 pour `indicateurs-performance`, environ 280 Ko), ou dans un fichier à part. Proposition : dans `serie.json`, pour ne pas ajouter de fichier, tant qu'il reste lisible par un simple GET.
-2. **Les crédits** (étape 3) : la récapitulation de la mission nourrit aujourd'hui toute la série. Les présentations par action et titre ont dix fois plus de nombres, mais pas l'exécution N-1 des RAP, ni le PAP 2006, ni la RAP Défense 2007 à 2013 (`docs/structure-tableaux.md`, étape 5). Proposition : la récapitulation d'abord, la présentation par action seulement pour le détail par titre, qui n'existe pas ailleurs.
-3. **La forme commune des lignes** que lit une série (étape 6) : les colonnes du Parquet d'un schéma (`doc`, `tableau`, `rangee`, `colonne`, dimensions, `montant`, `etat`, `unite`), plus un identifiant de source pour ce qui vient du texte. Proposition : celle-là, puisqu'elle existe déjà.
-4. **Un Parquet par série, ou un pour toutes.** Proposition : un par série, comme un par collection pour les observations ; les clés partagées suffisent pour les joindre.
+1. **La liste légère des clés** est dans `serie.json` (clé, intitulé courant, anciens intitulés), pour ne pas ajouter de fichier, tant qu'il reste lisible par un simple GET.
+2. **Les crédits** (étape 3) : la récapitulation de la mission nourrit la série d'abord ; la présentation par action et titre seulement pour le détail par titre, qui n'existe pas ailleurs.
+3. **La forme commune des lignes** que lit une série (étape 6) : les colonnes du Parquet d'un schéma (`doc`, `tableau`, `rangee`, `colonne`, dimensions, `montant`, `etat`, `unite`), plus un identifiant de source pour ce qui vient du texte.
+4. **Un Parquet par série**, comme un par collection pour les observations ; les clés partagées suffisent pour les joindre.
