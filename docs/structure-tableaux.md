@@ -202,16 +202,16 @@ Deux besoins, deux formats :
 | --- | --- | --- |
 | Ce que c'est | la grille telle qu'imprimée, et sa structure (`rangees`, `colonnes_chemins`, `calculs`) | une ligne par nombre, avec ce qu'il mesure |
 | Pour qui | relire, citer, corriger ; le contrôle de couverture ; les tableaux sans nombres | analyser : pandas, DuckDB, R, un tableur, un agent |
-| Format | JSON propre au projet, décrit par un JSON Schema | **Frictionless Data Package** : CSV décrits par un `datapackage.json`, plus Parquet |
+| Format | JSON propre au projet, décrit par un JSON Schema | un fichier JSON par tableau (lecture d'un tableau) ; un **Parquet par collection**, décrit par un `datapackage.json` **Frictionless** (analyse) |
 | Rôle | la preuve | le produit |
 
 Le long se calcule entièrement à partir du large (`structure.a_plat`) : rien n'est lu deux fois, et les deux ne peuvent pas diverger. Une clé relie chaque observation à sa cellule, donc à la page du PDF.
 
 ### Pourquoi Frictionless
 
-- C'est le standard le plus répandu de l'open data pour des tableaux de données : un CSV ordinaire, plus un fichier JSON qui dit le type, le sens et l'unité de chaque colonne, la clé primaire et les clés étrangères. Un humain lit le CSV dans un tableur ; un programme valide le tout (`frictionless validate`).
+- C'est le standard le plus répandu de l'open data pour des tableaux de données : un CSV ordinaire, plus un fichier JSON qui dit le type, le sens et l'unité de chaque colonne, la clé primaire et les clés étrangères. Un humain lit le CSV dans un tableur ; un programme valide le tout (`frictionless validate`). Le schéma vaut pour d'autres formats que le CSV : ici, il décrit un Parquet (les outils Frictionless le lisent par une extension).
 - Le **Fiscal Data Package**, fait pour les budgets publics, en est un profil : les schémas de famille (crédits par action) s'y rangent sans changer de format.
-- Les autres options : SDMX (la norme des instituts statistiques, trop lourde ici), RDF Data Cube (web sémantique, trop de friction pour l'usage courant), CSV on the Web (W3C, proche, moins utilisé). Parquet n'est pas une norme de sens, mais un format de fichier compact et rapide : publié à côté du CSV, avec le même schéma.
+- Les autres options : SDMX (la norme des instituts statistiques, trop lourde ici), RDF Data Cube (web sémantique, trop de friction pour l'usage courant), CSV on the Web (W3C, proche, moins utilisé). Parquet n'est pas une norme de sens, mais un format de fichier compact et rapide : le `datapackage.json` en décrit le schéma.
 - Pour le large, il n'existe pas de norme répandue d'un « tableau de PDF fidèle, avec sa structure » : les sorties de Docling ou de Table Transformer décrivent la mise en page, pas la structure logique. Il reste propre au projet, mais décrit par un JSON Schema publié.
 
 ### Une observation
@@ -240,9 +240,9 @@ Une ligne par cellule numérique de `valeurs`, et par cellule qui dit qu'un nomb
 | `controle` | string | ce que `totaux-tableaux` dit de cette cellule : `verifie` (total qui retombe, ou terme d'un total qui retombe), `ecart-structure`, `ecart-source`, `ecart-reconnu` (faute de la source vérifiée et signalée), vide si aucun total ne la couvre |
 | `defaut` | string | un invariant de l'extraction que la cellule viole (`deux-montants`, `hors-colonne`), vide sinon |
 
-Clé primaire : (`doc`, `tableau`, `rangee`, `colonne`). Les tableaux en `array` sont écrits en JSON dans le CSV (`["06 Surcoûts…"]`), comme le prévoit Table Schema ; `rangee_libelle` et `colonne_libelle` évitent de les décoder pour l'usage courant.
+Clé primaire : (`doc`, `tableau`, `rangee`, `colonne`). Les chemins sont des listes (`array`), natives en JSON comme en Parquet ; `rangee_libelle` et `colonne_libelle` évitent de les parcourir pour l'usage courant.
 
-Exemple (RAP Défense 2008, p. 127) :
+Exemple (RAP Défense 2008, p. 127), affiché en CSV pour la lecture :
 
 ```csv
 doc,tableau,rangee,colonne,page,valeur,etat,texte,unite,rangee_libelle,rangee_chemin,ligne,ligne_nom,colonne_libelle,colonne_chemin,agregat,role,controle,defaut
@@ -255,14 +255,18 @@ plr-2008-rap-defense,p127-t113,6,2,127,15242481280,,15 242 481 280,,Total des cr
 
 Pas d'observation pour une rangée de rôle `groupe`, `entete` ou `suite` (pas de nombre), ni pour un pourcentage ou un code (ils sont `null` dans `valeurs`). Les pourcentages pourront entrer plus tard, avec `unite` = `%`, si un besoin le demande.
 
-### Les fichiers
+### Comment on les lit : un tableau, ou toute une collection
 
-- `corpus/<collection>/<doc-id>/observations.csv` : les observations d'un document.
-- `corpus/<collection>/datapackage.json` : un paquet par collection. Une ressource `observations`, dont les fichiers sont ceux de chaque édition (un `path` en liste : Frictionless lit les parties comme un seul tableau), avec son schéma ; une ressource `observations-parquet` qui réunit toute la collection dans un fichier Parquet (`corpus/<collection>/observations.parquet`).
-- `tableaux.jsonl` ne change pas. Son JSON Schema est publié dans le paquet, comme ressource de documentation.
-- Le site et l'API offrent le CSV d'un tableau (déjà généré côté client) et celui d'un document.
+Deux usages, et un format pour chacun :
 
-Taille : 340 Mo de JSON pour les 1,59 million d'observations ; à mesurer en CSV et en Parquet (qui factorise les libellés répétés), à la construction.
+- **Lire un tableau** : c'est l'usage d'un agent, et de la plupart des lecteurs. Aujourd'hui, il faut lire `plan.json`, y trouver les octets du tableau, puis lire `tableaux.jsonl` avec un en-tête `Range` : deux requêtes, et beaucoup d'outils de lecture web d'agents ne font qu'un simple GET. D'où **un fichier JSON par tableau**, `corpus/<collection>/<doc-id>/tableaux/<tableau>.json`, lu par un simple GET. Il contient le tableau large (`lignes`, `valeurs`, `rangees`, `colonnes_chemins`, `calculs`), ses `observations` au format long (les colonnes ci-dessus, sans `doc` ni `tableau`, redits une fois en tête), et sa provenance (document, pages, `bloc_legende`, contrôle du tableau). C'est l'« endpoint » des agents, sans serveur : 81 211 petits fichiers statiques sur R2, que la publication par deltas ne renvoie que s'ils changent. `plan.json` et `llms.txt` pointent vers eux. Le CSV d'un tableau reste généré par le site, côté client.
+- **Analyser toute une collection** : **un fichier Parquet par collection**, `corpus/<collection>/observations.parquet`, décrit par `corpus/<collection>/datapackage.json` (Frictionless : une ressource `observations`, son schéma, sa clé primaire). Parquet est typé, compressé, et rangé par colonnes : pandas, R ou DuckDB le lisent tel quel, et DuckDB l'interroge à distance par HTTP en ne lisant que les octets utiles (une requête SQL sur toute une collection posée sur R2, sans rien télécharger d'avance, ni serveur).
+
+Pas de CSV par document : personne ne veut le CSV d'un document entier, mais un tableau (JSON, ou CSV du site) ou une collection (Parquet). `tableaux.jsonl` reste la sortie de référence (`diff-corpus`, corrections, `plan.json`) ; son JSON Schema est publié dans le paquet, comme documentation.
+
+Taille : 340 Mo de JSON pour les 1,59 million d'observations, réparties dans les fichiers par tableau ; le Parquet, qui factorise les libellés répétés, est à mesurer à la construction.
+
+Plus tard, et seulement si le besoin se confirme : un index de ce que mesurent les tableaux (chemins de rangées et de colonnes, légendes, codes), pour qu'un agent trouve le bon tableau sans parcourir les `plan.json` ; et une API dynamique (un Worker, par exemple « l'action 06 en exécuté, toutes années »), qui n'a de sens qu'au-dessus des schémas de famille. D'ici là, les séries statiques (`/series/…`) et le Parquet interrogeable couvrent ce besoin.
 
 ### Les schémas de famille sur ce format
 
@@ -273,8 +277,7 @@ C'est cette ressource, et non l'observation générique, qui permet de croiser l
 ### Ce qui reste à trancher
 
 1. `etat` : garder les cellules « nc », « nd », « - » comme observations sans valeur (proposé), ou seulement les nombres.
-2. Parquet par collection en plus du CSV par document (proposé), ou CSV seul.
-3. Les quatre améliorations qui rendent les colonnes plus utiles : un `code` séparé du libellé, `ligne_nom`, l'unité restée dans un en-tête de colonne, et `controle` (qui demande de garder, à la construction, ce que le contrôle dit de chaque cellule). Elles se font avant ou avec l'étape 4.
+2. Les quatre améliorations qui rendent les colonnes plus utiles : un `code` séparé du libellé, `ligne_nom`, l'unité restée dans un en-tête de colonne, et `controle` (qui demande de garder, à la construction, ce que le contrôle dit de chaque cellule). Elles se font avant ou avec l'étape 4.
 
 ## La couche structure (interne)
 
@@ -374,7 +377,7 @@ Chaque étape : `lpa38 build` complet, `lpa38 diff-corpus` lu en entier, `lpa38 
 2. **Structure interne et contrôle qui somme.** *Fait, en une fois (sans faire tourner l'ancien contrôle à côté).* `lpa38/structure.py` (pas `parseur/` : il lit les cellules après les corrections) dit, pour chaque total, quelles rangées il somme (`calculs`, gardés dans le bloc, pas écrits). Il reprend les lectures de l'ancien contrôle, une par une et nommées, plus le niveau imprimé (code, retrait, gras, sur les morceaux), les rangées « Écart (…) » hors des sommes, « Total dépense constatée » hors des totaux. Pour chaque total, la lecture qui retombe dans le plus de colonnes ; les autres colonnes prennent la lecture qui y retombe (cellule fusionnée sur plusieurs colonnes), sinon la portée. `totaux_tableaux` ne fait plus que sommer, et donne à chaque écart sa lecture, ses rangées, sa forme et sa cause (`structure` ou `source`). `lecture_tableau` et `diagnostic_totaux` sont retirés ; `_groupes` et `resume` lisent la cause.
    *Mesure, tout le corpus (146 documents)* : 119 635 totaux vérifiés au lieu de 108 481 ; 536 tableaux en écart au lieu de 629 (RAP Défense : 314 au lieu de 387), dont 450 de cause `structure` et 86 de cause `source` (RAP Défense : 258 et 56) ; 3 tableaux en écart qui ne l'étaient pas (2 relus : une cellule à deux montants fondus, un total de colonne vide), 96 qui ne le sont plus. Statuts : 2 documents montent (`plr-2010-rap-defense` brut → admis, `plf-2021-vm-t1` admis → conforme), aucun ne descend. Deux signalements `source` de RAP Recherche 2022 ne visaient plus un écart : le total est juste (somme des titres lue par niveau imprimé), c'est le détail d'un titre qui ne retombe pas ; ils visent désormais le tableau, sans contrôle. Limite connue : un écart aux cellules saines qui n'a pas la forme d'une faute de frappe est rangé `structure` (797 écarts de forme `autre`) ; une faute de la source de forme inhabituelle (« 7 000 001 ») part donc à un agent, qui la reconnaît.
 3. **Le tableau abstrait publié.** *Fait.* `rangees` (avec `chemin` complet à chaque rangée plutôt qu'un rang de parent : plus simple à lire, et la taille reste gérable), `colonnes_chemins`, `calculs`, `bloc_legende` (l'identifiant du bloc de légende : son texte, déjà compté par la couverture, n'est pas recopié dans `titre`) ; forme à plat dans `lpa38 voir --a-plat`. `groupes` est retiré (les rangées `groupe`). Le format est dans `docs/format.md`, section 7. *Mesure* : sur 563 590 rangées, 154 079 ont un chemin à plusieurs niveaux, 80 410 sont des lignes d'une rangée sur plusieurs lignes, 63 938 sont des agrégats ; 38 393 groupes ; 46 537 calculs ; 60 225 tableaux sur 81 211 ont une légende. `tableaux.jsonl` passe de 116 à 187 Mo (+61 %) : le site et l'API lisent un tableau à la fois par plage d'octets, et `corpus/` n'est pas versionné. Les parents restent prudents : une clé de groupe imprimée au milieu de son bloc sans cadre PyMuPDF, ou un intitulé sans montant que rien ne place au-dessus de la rangée suivante, ne fait pas de parent (un chemin incomplet plutôt que faux). Pas encore fait : corriger `calculs` ou `rangees` par la surcouche, et vérifier qu'un parent vaut la somme de ses enfants dans `totaux-tableaux`.
-4. **Les observations (format long).** Le paquet Frictionless de chaque collection : `observations.csv` par document, Parquet par collection, `datapackage.json` ; avec les quatre améliorations (`code`, `ligne_nom`, unité, `controle`). Voir « Les observations : le format long ».
+4. **Les observations (format long).** Un fichier JSON par tableau (large et long, lu par un simple GET), un Parquet par collection décrit par un `datapackage.json` Frictionless ; avec les quatre améliorations (`code`, `ligne_nom`, unité, `controle`). Voir « Les observations : le format long ».
 5. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs. Rapprochement avec les données ouvertes de l'État pour les années où elles existent (couverture à relever d'abord).
 6. **Les schémas suivants**, un à la fois, par poids des nombres ou par besoin d'une série. Puis `docs/format.md` et `docs/parseur.md` à jour, et ce fichier supprimé.
 
