@@ -132,10 +132,13 @@ def _ligne(niveau, mission, prog, action, intitule, valeurs, src):
             "valeurs": valeurs, "source": src}
 
 
-def _valeur(grandeur, annee, nature, reference, cell):
-    val, etat, brut = montant(cell)
+def _valeur(grandeur, annee, nature, reference, t, i, j, texte=None):
+    """Le montant de la cellule (i, j) de `t` (ou `texte`, qui y est imprimé), ou None si elle est vide."""
+    r = t["lignes"][i]
+    val, etat, brut = montant((r[j] if j < len(r) else "") if texte is None else texte)
     return None if etat == "vide" else {"grandeur": grandeur, "annee": annee, "nature": nature,
-                                        "reference": reference, "brut": brut, "valeur": val, "etat": etat}
+                                        "reference": reference, "brut": brut, "valeur": val, "etat": etat,
+                                        "cellule": series.cellule(t, i, j)}
 
 
 def _lignes_famille(t, src, phases):
@@ -153,7 +156,7 @@ def _lignes_famille(t, src, phases):
             if dims is None:
                 continue
             v = _valeur(dims["grandeur"], dims.get("exercice"), phases[dims["phase"]]["nature"], dims["reference"],
-                        t["lignes"][i][j] if j < len(t["lignes"][i]) else "")
+                        t, i, j)
             if v:
                 e["valeurs"].append(v)
     return [_ligne(niv, mission, prog, action.split("-")[-1] if action else None,
@@ -180,16 +183,16 @@ def _secours_actions(tabs, doc_id, mission, annee, progs):
         if ae is None or cp is None:
             continue
         lu = False
-        for row in t.get("lignes", []):
+        for i, row in enumerate(t.get("lignes", [])):
             m = _CODE_ACTION_RE.match(" ".join(row[lib].split()) if lib < len(row) else "")
             if not m:
                 continue
-            intitule, ae_cell = m.group(2).strip(), row[ae] if ae < len(row) else ""
+            intitule, ae_cell = m.group(2).strip(), None
             if ae == lib:  # l'en-tête des AE fondu dans celui des libellés : le montant finit le libellé
                 m_fin = _MONTANT_FIN_RE.match(intitule)
                 intitule, ae_cell = (m_fin.group(1).strip(), m_fin.group(2).strip()) if m_fin else (intitule, "")
-            valeurs = [v for cell, g in ((ae_cell, "ae"), (row[cp] if cp < len(row) else "", "cp"))
-                       if (v := _valeur(g, annee, "prevision", "plf", cell))]
+            valeurs = [v for v in (_valeur("ae", annee, "prevision", "plf", t, i, ae, ae_cell),
+                                   _valeur("cp", annee, "prevision", "plf", t, i, cp)) if v]
             if valeurs:
                 lu = True
                 out.append(_ligne("action", mission, prog, m.group(1), intitule, valeurs, f"{doc_id}#{t['id']}"))
@@ -214,7 +217,7 @@ def _lignes_titres(t, src, phases):
             if dims is None or dims["titre"] == "total":
                 continue
             v = _valeur(dims["grandeur"], dims.get("exercice"), phases[dims["phase"]]["nature"], dims["reference"],
-                        t["lignes"][i][j] if j < len(t["lignes"][i]) else "")
+                        t, i, j)
             if v:
                 e["valeurs"].append(dict(v, titre=dims["titre"]))
     return [_ligne(niv, f.get("mission"), prog, action.split("-")[-1] if action else None, e["d"]["intitule"],
@@ -385,6 +388,7 @@ def construire(eds, ref, nomenclature, cle_mission):
                     "edition": ed_id,
                     "millesime": mil,
                     "source": src,
+                    "cellule": v["cellule"],
                 }
                 points.append(pt)
                 n_pts += 1
@@ -497,6 +501,7 @@ def construire(eds, ref, nomenclature, cle_mission):
                     "edition": ed_id,
                     "millesime": mil,
                     "source": r["source"],
+                    "cellule": v["cellule"],
                 })
 
         meta_editions.append({

@@ -334,7 +334,7 @@ def _write_llms_txt(dist, root, entries):
         "## Séries temporelles (`/series/<serie>/`)",
         "Chaque série expose :",
         "- `serie.json` : métadonnées, preuves, contrôles, et `cles` : chaque clé avec son intitulé courant et ses anciens intitulés (pour trouver une clé).",
-        "- `entites/<clé>.json` : une entité, lue par un simple GET, sans `Range` : ses champs, ses `etats` édition par édition (si la série en a), ses `evaluations` (depenses-fiscales) et tous ses `points` (année, nature, valeur, édition, `source` vers le passage cité). La clé s'écrit encodée, comme par `encodeURIComponent` (`:` → `%3A`, `/` → `%2F`) : `/series/depenses-fiscales-par-impot/entites/impot%3Aimpot-sur-le-revenu%2Fdont-credit-d-impot.json`.",
+        "- `entites/<clé>.json` : une entité, lue par un simple GET, sans `Range` : ses champs, ses `etats` édition par édition (si la série en a), ses `evaluations` (depenses-fiscales) et tous ses `points` (année, nature, valeur, édition, `source` vers le passage cité ; pour un point lu dans un tableau, `cellule` : `tableau`, `rangee`, `colonne`, la clé de son observation dans l'édition). La clé s'écrit encodée, comme par `encodeURIComponent` (`:` → `%3A`, `/` → `%2F`) : `/series/depenses-fiscales-par-impot/entites/impot%3Aimpot-sur-le-revenu%2Fdont-credit-d-impot.json`.",
         "- `entites.jsonl` : les mêmes entités, une par ligne ; `entites.octets.json` donne la plage d'octets de chaque ligne (`Range: bytes=<debut>-<fin-1>`).",
         "- `points.parquet` : tous les points de la série, une colonne par champ, pour l'analyse (SQL, par exemple DuckDB à distance).",
         "",

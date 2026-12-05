@@ -95,22 +95,23 @@ def _ratio(brut):
 
 
 def _point(cle, grandeur, annee, cell, ed, t, libelle, nature=None, lue=None, unite="M€", **extra):
-    col, brut, v, etat = cell
+    col, brut, v, etat, cel = cell
     p = {"cle": cle, "grandeur": grandeur, "annee": annee, "nature": nature, "nature_lue": lue,
          "etat": etat, "valeur": v, "brut": brut, "unite": unite, "edition": ed["id"],
-         "millesime": ed["millesime"], "libelle": libelle, "colonne": col, "source": f"{ed['id']}#{t['id']}"}
+         "millesime": ed["millesime"], "libelle": libelle, "colonne": col, "source": f"{ed['id']}#{t['id']}",
+         "cellule": cel}
     p.update(extra)
     return {k: v for k, v in p.items() if v is not None or k in ("valeur", "nature")}
 
 
 def _cellule(t, i, j):
-    """(libellé de la colonne, texte imprimé, valeur, état) de la cellule (i, j)."""
+    """(libellé de la colonne, texte imprimé, valeur, état, clé de l'observation) de la cellule (i, j)."""
     r = t["lignes"][i]
     brut = (r[j] if j < len(r) else "") or ""
     vals = t.get("valeurs") or []
     v = vals[i][j] if i < len(vals) and j < len(vals[i]) else None
     etat = "vide" if not brut.strip() else ("chiffre" if v is not None else parse_amount(brut).get("etat"))
-    return t["colonnes"][j] or "", brut.strip(), v, etat
+    return t["colonnes"][j] or "", brut.strip(), v, etat, series.cellule(t, i, j)
 
 
 def lire(ed, fam, t, before):
@@ -155,7 +156,7 @@ def lire(ed, fam, t, before):
                 nature, lue = None, None
             extra = {}
             if g == "ratio":
-                c = (c[0], c[1], _ratio(c[1]), "chiffre" if _ratio(c[1]) is not None else c[3])
+                c = (c[0], c[1], _ratio(c[1]), "chiffre" if _ratio(c[1]) is not None else c[3], c[4])
             if fam == "ecart-mission" and nature == "prevision":
                 extra = {"rappel": c[0]}
             elif fam == "ecart-mission" and nature == "realisation":

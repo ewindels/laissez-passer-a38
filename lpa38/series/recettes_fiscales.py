@@ -112,7 +112,7 @@ def _valeurs(t, lignes):
             if etat != "vide":
                 out.append({"annee": d["exercice"], "nature": d["nature"], "reference": d["reference"], "brut": brut,
                             "valeur": None if val is None else _m(val, d.get("unite") or t.get("unite")),
-                            "etat": ETATS.get(etat, etat)})
+                            "etat": ETATS.get(etat, etat), "cellule": series.cellule(t, k, j)})
     return out
 
 
@@ -483,6 +483,8 @@ def construire(eds, ref):
                     "numero": r["numero"],
                     "source": pt_src,
                 }
+                if v.get("cellule"):
+                    pt["cellule"] = v["cellule"]
                 points.append(pt)
                 n_pts += 1
                 if v.get("etat") == "autre":

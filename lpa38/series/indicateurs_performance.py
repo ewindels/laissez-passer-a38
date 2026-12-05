@@ -200,7 +200,8 @@ def _sous_indicateurs(t, titre):
     """Les sous-indicateurs d'un tableau que le schéma a lu : une rangée par sous-indicateur (son libellé, ou
     `titre`, celui de l'indicateur, quand le tableau n'en imprime pas), ses valeurs dans les colonnes nommées. Une
     rangée sur plusieurs lignes (le schéma donne aux suivantes leur rang, `ligne`) joint leurs libellés et,
-    colonne par colonne, le texte de leurs cellules."""
+    colonne par colonne, le texte de leurs cellules ; la `cellule` d'une valeur est la ligne qui imprime son
+    nombre, sinon la première qui imprime quelque chose."""
     f, lignes = t["famille"], t.get("lignes") or []
     sous = []
     for i, d in f["rangees"]:
@@ -211,16 +212,19 @@ def _sous_indicateurs(t, titre):
             prev = sous[-1]
             if intit:
                 prev["intitule"] = f"{prev['intitule']} {intit}".strip()
-            for c, pv in zip(cells, prev["valeurs"]):
+            for c, pv, (j, _) in zip(cells, prev["valeurs"], f["colonnes"]):
                 if c:
                     val, etat, brut, precision = _parse_valeur(f"{pv['brut']} {c}".strip() if pv["brut"] else c)
-                    pv.update(brut=brut, valeur=val, etat=etat, precision=precision)
+                    ici = not pv["brut"] or val is not None and pv["valeur"] is None and _parse_valeur(c)[0] == val
+                    pv.update(brut=brut, valeur=val, etat=etat, precision=precision,
+                              cellule=series.cellule(t, i, j) if ici else pv["cellule"])
             continue
         valeurs = []
-        for c, (_, dc) in zip(cells, f["colonnes"]):
+        for c, (j, dc) in zip(cells, f["colonnes"]):
             val, etat, brut, precision = _parse_valeur(c)
             valeurs.append({"annee": dc.get("exercice"), "nature": dc.get("nature"), "reference": dc.get("reference"),
-                            "brut": brut, "valeur": val, "etat": etat, "precision": precision})
+                            "brut": brut, "valeur": val, "etat": etat, "precision": precision,
+                            "cellule": series.cellule(t, i, j)})
         sous.append({
             "intitule": intit or titre,
             "unite": " ".join(d.get("unite", "").split()),
@@ -485,6 +489,7 @@ def construire(eds, ref, nomenclature, cle_mission):
                         "niveau": r["niveau"],
                         "numero_imprime": r["numero_imprime"],
                         "source": r["sources"]["tableau"],
+                        "cellule": v["cellule"],
                     }
                     points.append(pt)
                     n_pts += 1

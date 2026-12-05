@@ -29,6 +29,12 @@ def slug(s):
     return s.strip("-")
 
 
+def cellule(t, i, j):
+    """La clé de l'observation (i, j) du tableau `t` dans son édition (`docs/format.md`, section 7) : ce que le
+    point d'une série tiré d'un schéma porte à côté de sa `source`."""
+    return {"tableau": t["id"], "rangee": i, "colonne": j}
+
+
 def tableaux(doc_path, garder, avant=False):
     """Les tableaux d'une édition que `garder` retient (par exemple ceux qu'un schéma de famille a lus, `famille`),
     dans l'ordre de `tableaux.jsonl`. Avec `avant`, [(tableau, blocs qui le précèdent)] : les titres et paragraphes
@@ -123,6 +129,9 @@ def _parquet(path, points):
             t, vals = pa.float64(), [None if v is None else float(v) for v in vals]
         elif vus <= {str}:
             t = pa.string()
+        elif vus <= {dict}:  # `cellule` : {tableau, rangee, colonne}, typés par leurs valeurs
+            champs = {k: x for v in vals if v for k, x in v.items()}
+            t = pa.struct([(k, pa.int64() if isinstance(x, int) else pa.string()) for k, x in champs.items()])
         else:
             raise ValueError(f"{path} : champ {n} de types mêlés {sorted(x.__name__ for x in vus)}")
         cols[n] = vals
