@@ -23,6 +23,7 @@ Contrôles :
   moins un chiffre, signe d'une forme numérique ou d'un en-tête non reconnu par le parseur.
 """
 
+import functools
 import hashlib
 import os
 import re
@@ -63,7 +64,10 @@ ANNOT_FIN_P_RE = re.compile(r"^(.*\d)\s*([pP])$")
 RENVOI_ANNOT_RE = re.compile(r"^(?:[\s()*]+|\(\s*\d+\s*\))$")
 SEMI_DEF_RE = re.compile(r"\b(?:semi|quasi)[\s-]+definiti")
 
-ETATS_EXACTS = schemas.charger(SCHEMA, ROOT)["etats"]  # « nd », « sans objet »… : les états que déclare le schéma
+@functools.lru_cache(maxsize=1)
+def _etats_exacts():
+    """« nd », « sans objet »… : les états que déclare le schéma."""
+    return schemas.charger(SCHEMA, ROOT)["etats"]
 
 ATTEINTE_MAP = {
     "cible atteinte": "cible-atteinte",
@@ -157,8 +161,9 @@ def _parse_corps_valeur(texte):
         if mn < 60:
             return (h if mn == 0 else round(h + mn / 60, 4)), "chiffre"
     norm = schemas.norm(texte)
-    if norm in ETATS_EXACTS:
-        return None, ETATS_EXACTS[norm]
+    etats = _etats_exacts()
+    if norm in etats:
+        return None, etats[norm]
     if SEUIL_RE.match(texte):
         return None, "seuil"
     if INTERVALLE_RE.match(texte):

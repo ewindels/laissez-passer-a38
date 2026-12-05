@@ -213,8 +213,8 @@ def servir(root, host="127.0.0.1", port=8787):
         if parts and parts[0] == "archive":
             base, sub = main, rel
         elif parts and parts[0] in ("corpus", "series"):
-            cand = os.path.join(ref, rel)
-            base, sub = (ref, rel) if os.path.exists(cand) else (root, rel)
+            cand = os.path.join(root, rel)
+            base, sub = (root, rel) if os.path.exists(cand) else (ref, rel)
         elif rel in ("catalogue.json", "etat-corpus.jsonl"):
             base, sub = root, rel
         else:
@@ -245,7 +245,7 @@ def servir(root, host="127.0.0.1", port=8787):
             if not p:
                 self.send_error(404)
                 return
-            ctype = mimetypes.guess_type(p)[0] or ("text/plain; charset=utf-8" if p.endswith((".jsonl", ".md", ".txt")) else "application/octet-stream")
+            ctype = mimetypes.guess_type(p)[0] or "application/octet-stream"
             if p.endswith((".json", ".jsonl")):
                 ctype = "application/json; charset=utf-8"
             elif p.endswith((".md", ".txt")):

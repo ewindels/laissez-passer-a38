@@ -604,7 +604,7 @@ def suite_fiche(prev, suite, sources, warnings):
         _warn_missing(prev, warnings)
 
 
-def parse_page(page, lines, styles, heading_stack, warnings):
+def parse_page(page, lines, styles, heading_stack, warnings, etat=None):
     """Blocs et enregistrements d'une page de fiches."""
     h = page.rect.height
     lines = side_titles(lines)

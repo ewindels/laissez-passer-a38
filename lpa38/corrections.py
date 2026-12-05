@@ -94,6 +94,14 @@ def get_path(obj, toks):
 
 
 def set_path(obj, toks, value):
+    if len(toks) > 1 and toks[0] == "valeurs" and isinstance(toks[1], Key) and isinstance(obj, dict) \
+            and "lignes" in obj:
+        idx = toks[1].index(obj["lignes"])
+        if len(toks) > 2:
+            set_path(obj["valeurs"][idx], toks[2:], value)
+        else:
+            obj["valeurs"][idx] = value
+        return
     for t in toks[:-1]:
         obj = obj[_step(obj, t)]
     obj[_step(obj, toks[-1])] = value

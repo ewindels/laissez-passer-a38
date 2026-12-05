@@ -90,9 +90,9 @@ def milliers_points(t):
     return any(NUM_POINTS.match(c) for c in cells) or bool(MONNAIE.search(t.get("unite") or ""))
 
 
-def lisible(cell):
+def lisible(cell, points=False):
     """Une cellule qui compte dans une somme : un nombre, ou un zéro écrit autrement (« - », « Aucun »)."""
-    return value(cell) is not None or (cell or "").strip() in ZERO_LIKE
+    return value(cell, points) is not None or (cell or "").strip() in ZERO_LIKE
 
 
 def _label(row):
@@ -103,12 +103,12 @@ def _is_group(row):
     return len(row) > 1 and bool(row[0]) and not any(row[1:])
 
 
-def _has_text(cell):
+def _has_text(cell, points=False):
     c = (cell or "").strip()
-    return bool(c) and c not in ZERO_LIKE and value(c) is None
+    return bool(c) and c not in ZERO_LIKE and value(c, points) is None
 
 
-def _is_header(row, cols_titres=()):
+def _is_header(row, cols_titres=(), points=False):
     """Rangée d'en-tête restée dans les lignes : sans intitulé, des millésimes (ou au moins deux numéros de
     colonnes 1..9, -1..-9, (1)..(9), avec un libellé ou une formule) et du texte, aucun montant ; ou, même
     avec un intitulé en colonne 0, au moins deux millésimes distincts (ou un millésime répété de l'en-tête
@@ -117,7 +117,7 @@ def _is_header(row, cols_titres=()):
         return False
     vals = [c.strip() for c in row[1:] if c and c.strip()]
     years = [c for c in vals if ANNEE.match(c)]
-    if all(ANNEE.match(c) or value(c) is None for c in vals):
+    if all(ANNEE.match(c) or value(c, points) is None for c in vals):
         if len(set(years)) >= 2:
             return True
         if years and cols_titres and any(
@@ -126,17 +126,17 @@ def _is_header(row, cols_titres=()):
             return True
     esp = [int(re.sub(r"[\s  ]", "", c)) for c in vals if ANNEE_ESP.match(c)]
     if len(esp) >= 3 and all(b == a + 1 for a, b in zip(esp, esp[1:])) \
-            and all(ANNEE_ESP.match(c) or value(c) is None for c in vals):
+            and all(ANNEE_ESP.match(c) or value(c, points) is None for c in vals):
         return True
     cells = [c.strip() for c in row if c and c.strip()]
     if (row[0] or "").strip() or not cells:
         return False
-    if any(ANNEE.match(c) for c in cells) and all(ANNEE.match(c) or value(c) is None for c in cells):
+    if any(ANNEE.match(c) for c in cells) and all(ANNEE.match(c) or value(c, points) is None for c in cells):
         return True
     # « 1 », « (1) », ou « -1 » (le « (1) » d'un tableur lu comme négatif).
     col_idx = lambda c: bool(re.fullmatch(r"-?[1-9]|\([1-9]\)", c))
-    return (len({c for c in cells if col_idx(c)}) >= 2 and any(value(c) is None for c in cells)
-            and all(col_idx(c) or value(c) is None for c in cells))
+    return (len({c for c in cells if col_idx(c)}) >= 2 and any(value(c, points) is None for c in cells)
+            and all(col_idx(c) or value(c, points) is None for c in cells))
 
 
 def _is_heading(row):
@@ -180,7 +180,7 @@ def _formula_rows(rows, i):
     return [tags[n] for n in terms]
 
 
-def _key_rows(rows, i):
+def _key_rows(rows, i, points=False):
     """Rangées d'un total qualifié par ses autres cellules de texte, ou None.
 
     Un total dont l'intitulé n'est pas en première colonne clôt le groupe ouvert par la
@@ -189,7 +189,7 @@ def _key_rows(rows, i):
     Une cellule vide reprend la valeur de la rangée au-dessus (cellule fusionnée).
     """
     r = rows[i]
-    lead = next((j for j in range(len(r)) if value(r[j]) is not None), len(r))
+    lead = next((j for j in range(len(r)) if value(r[j], points) is not None), len(r))
     at = next((j for j in range(lead) if TOTAL.match((r[j] or "").strip())), None)
     if at is None:
         return None
@@ -220,7 +220,7 @@ def _close(a, b, n):
     return abs(a - b) <= max(1.0, 0.5 * n)
 
 
-def _collapse(rows, idx, cols, sans_zeros=False):
+def _collapse(rows, idx, cols, sans_zeros=False, points=False):
     """Les rangées de `idx` qui ne sont pas les lignes d'un sous-total implicite d'une nomenclature.
 
     Une rangée dont chaque montant (colonnes `cols`) est la somme des rangées qui la suivent
@@ -238,7 +238,7 @@ def _collapse(rows, idx, cols, sans_zeros=False):
         r, v = rows[i], []
         for j in cols:
             c = r[j] if j < len(r) else ""
-            x = value(c)
+            x = value(c, points)
             v.append(x if x is not None else (0.0 if (c or "").strip() in ZERO_LIKE else None))
         if not (sans_zeros and all(x == 0 for x in v)):
             vecs.append((i, v))
@@ -284,13 +284,13 @@ def _niveau(cell):
             round(ms[0]["bbox"][0]) if ms else None, 0 if ms and ms[0].get("bold") else 1)
 
 
-def _top_level(rows, idx, side):
+def _top_level(rows, idx, side, points=False):
     """Les rangées de plus haut niveau parmi `idx`, si leurs libellés impriment des niveaux différents
     (code, retrait, gras), ou None."""
     keys = {}
     for i in idx:
         r = rows[i]
-        cell = r[side] if side < len(r) and (r[side] or "").strip() else next((c for c in r if _has_text(c)), "")
+        cell = r[side] if side < len(r) and (r[side] or "").strip() else next((c for c in r if _has_text(c, points)), "")
         if cell:
             keys[i] = _niveau(cell)
     if len(keys) < 2:
@@ -307,22 +307,22 @@ def _top_level(rows, idx, side):
     return out if 2 <= len(out) < len(keys) else None
 
 
-def _num_rows(rows, idx, cols):
-    return [i for i in idx if any(c < len(rows[i]) and value(rows[i][c]) is not None for c in cols)]
+def _num_rows(rows, idx, cols, points=False):
+    return [i for i in idx if any(c < len(rows[i]) and value(rows[i][c], points) is not None for c in cols)]
 
 
-def _paired(rows, idx, cols):
+def _paired(rows, idx, cols, points=False):
     """Rangées en paires (Prévision / Consommation) ou en trios : les premières de chaque groupe ; dans des
     paires à deux niveaux (action, sous-action), celles qui ne sont pas des sous-totaux implicites ; et les
     rangées d'une nomenclature numérotée de premier niveau (« 10 », « 15 – … », « 150 / … »)."""
-    num = _num_rows(rows, idx, cols)
+    num = _num_rows(rows, idx, cols, points)
     out = []
     for step in (2, 3):
         if len(num) >= step and not len(num) % step:
             firsts = num[0::step]
             out.append(("paires", firsts))
             for sz in (False, True):
-                kept = _collapse(rows, firsts, cols, sz)
+                kept = _collapse(rows, firsts, cols, sz, points)
                 if len(kept) < len(firsts):
                     out.append(("paires-a-niveaux", kept))
     tops = [i for i in num if TOP_CODE.match((rows[i][0] or "").strip())]
@@ -365,7 +365,7 @@ def _section_rows(tables, k):
     return out
 
 
-def _sous_lignes(rows, i, cols):
+def _sous_lignes(rows, i, cols, points=False):
     """Total d'un rang de ligne (« Total des crédits consommés » sous des actions imprimées sur deux lignes,
     Prévision / Consommation) : pour chaque rang, les lignes de ce rang des rangées de premier niveau
     au-dessus. Une rangée sur plusieurs lignes : une rangée à libellé suivie de rangées à montants sans
@@ -374,12 +374,12 @@ def _sous_lignes(rows, i, cols):
     for k in range(i):
         r = rows[k]
         lbl = _label(r)
-        has = any(c < len(r) and value(r[c]) is not None for c in cols)
+        has = any(c < len(r) and value(r[c], points) is not None for c in cols)
         if TOTAL.match(lbl) or DIFFERENCE.match(lbl):
             groups.append(None)
             continue
         if has and groups and groups[-1] and not any(
-                _has_text(c) and not c.strip()[:1].islower() for c in r[:min(cols, default=1)]):
+                _has_text(c, points) and not c.strip()[:1].islower() for c in r[:min(cols, default=1)]):
             groups[-1].append(k)
         elif has:
             groups.append([k])
@@ -387,31 +387,31 @@ def _sous_lignes(rows, i, cols):
     if sum(1 for g in groups if len(g) >= 2) < 2:
         return []
     firsts = [g[0] for g in groups]
-    top = set(_top_level(rows, firsts, 0) or firsts)
+    top = set(_top_level(rows, firsts, 0, points) or firsts)
     return [(f"lignes-de-rang-{n + 1}", [g[n] for g in groups if g[0] in top and n < len(g)])
             for n in range(max(len(g) for g in groups))]
 
 
-def _sous_total(rows, seg, cols):
+def _sous_total(rows, seg, cols, points=False):
     """La dernière rangée de `seg` vaut la somme des précédentes, dans chaque colonne où elle a un montant."""
     last, ok = rows[seg[-1]], False
     for c in cols:
-        lv = value(last[c]) if c < len(last) else None
+        lv = value(last[c], points) if c < len(last) else None
         if lv is None:
             continue
-        vs = [value(rows[x][c]) for x in seg[:-1] if c < len(rows[x])]
+        vs = [value(rows[x][c], points) for x in seg[:-1] if c < len(rows[x])]
         if not _close(sum(v for v in vs if v is not None), lv, len(vs)):
             return False
         ok = True
     return ok
 
 
-def _mate(rows, i, seg, cols):
+def _mate(rows, i, seg, cols, points=False):
     """Le total qui se partage avec `rows[i]` les rangées `seg` (« Total AE » puis « Total CP » sous les mêmes
     lignes) : une rangée sans libellé, ou un total, dans les cinq qui suivent, telle que les deux totaux
     ensemble valent la somme de `seg` dans au moins deux colonnes."""
     def s(c):
-        vs = [value(rows[x][c]) for x in seg if c < len(rows[x])]
+        vs = [value(rows[x][c], points) for x in seg if c < len(rows[x])]
         return sum(v for v in vs if v is not None), sum(1 for v in vs if v is not None)
     for i2 in range(i + 1, min(i + 6, len(rows))):
         lbl = (rows[i2][0] or "").strip()
@@ -419,8 +419,8 @@ def _mate(rows, i, seg, cols):
             continue
         matched = 0
         for c in cols:
-            tv1 = value(rows[i][c]) if c < len(rows[i]) else None
-            tv2 = value(rows[i2][c]) if c < len(rows[i2]) else None
+            tv1 = value(rows[i][c], points) if c < len(rows[i]) else None
+            tv2 = value(rows[i2][c], points) if c < len(rows[i2]) else None
             sc, nc = s(c)
             if tv1 is not None and tv2 is not None and nc >= 2 and _close(sc, tv1 + tv2, nc):
                 matched += 1
@@ -429,14 +429,14 @@ def _mate(rows, i, seg, cols):
     return None
 
 
-def _cols(r, cols_titres, lbl_tot):
+def _cols(r, cols_titres, lbl_tot, points=False):
     """Les colonnes de montants d'un total : ni moyennes, ni pourcentages ; un total « prévu en LFI » hors
     fonds de concours ne se lit pas dans une colonne « y.c. FDC »."""
     out = []
     for j in range(1, len(r)):
         title = cols_titres[j] if j < len(cols_titres) else ""
         fdc = title or (cols_titres[j - 1] if j - 1 < len(cols_titres) else "")
-        if value(r[j]) is None or MOYENNE.search(title) or RATIO.search(title) \
+        if value(r[j], points) is None or MOYENNE.search(title) or RATIO.search(title) \
                 or (PREVU_LFI.search(lbl_tot) and not Y_C_FDC.search(lbl_tot) and Y_C_FDC.search(fdc)):
             continue
         out.append(j)
@@ -462,18 +462,23 @@ def somme(tables, c, j):
     """La somme des termes du calcul `c` dans la colonne j, et le nombre de termes remplis ; None si un
     terme n'est pas lisible (« nc », « nd »)."""
     total = tables[c["table"]]["tableau"]["lignes"][c["rangee"]]
-    cells = [(cellule(tables, t[0], t[1], col), -1 if t[2:] == ("-",) else 1) for t in c["termes"]
-             for col in (_etendue(total, j, t[2] == "etendue-large") if t[2:3] in (("etendue",), ("etendue-large",)) else [j])]
-    if any(not lisible(x) for x, _ in cells):
+    pts = {}
+    cells = []
+    for t in c["termes"]:
+        p = pts.setdefault(t[0], milliers_points(tables[t[0]]["tableau"]))
+        sign = -1 if t[2:] == ("-",) else 1
+        for col in (_etendue(total, j, t[2] == "etendue-large") if t[2:3] in (("etendue",), ("etendue-large",)) else [j]):
+            cells.append((cellule(tables, t[0], t[1], col), sign, p))
+    if any(not lisible(x, p) for x, _, p in cells):
         return None, 0
-    nums = [sign * value(x) for x, sign in cells if value(x) is not None]
+    nums = [sign * v for x, sign, p in cells if (v := value(x, p)) is not None]
     return sum(nums) / c.get("diviseur", 1), len(nums)
 
 
 def retombe(tables, k, c, j):
     """La somme du calcul retombe-t-elle sur son total dans la colonne j ? None si ce n'est pas vérifiable
     (total ou terme illisible, moins de `min` termes remplis)."""
-    tv = value(cellule(tables, k, c["rangee"], j))
+    tv = value(cellule(tables, k, c["rangee"], j), milliers_points(tables[k]["tableau"]))
     s, n = somme(tables, c, j)
     if tv is None or s is None:
         return None
@@ -484,21 +489,22 @@ def retombe(tables, k, c, j):
 
 def calculs(tables, k):
     """Les calculs du tableau k (dans `tables`, les blocs tableau du document) : un par total et par volet."""
-    rows, cols_titres = tables[k]["tableau"]["lignes"], tables[k]["tableau"].get("colonnes") or []
+    t = tables[k]["tableau"]
+    rows, cols_titres, points = t["lignes"], t.get("colonnes") or [], milliers_points(t)
     out = []
     since_group = since_total = 0
     for i, r in enumerate(rows):
-        lead = next((c for c in range(len(r)) if value(r[c]) is not None), len(r))
+        lead = next((c for c in range(len(r)) if value(r[c], points) is not None), len(r))
         lbl_tot = next(((r[c] or "").strip() for c in range(lead) if TOTAL.match((r[c] or "").strip())), "")
         if not lbl_tot or ECART.search(lbl_tot):
-            if _is_group(r) or _is_header(r, cols_titres):
+            if _is_group(r) or _is_header(r, cols_titres, points):
                 since_group = i + 1
             continue
         if RAPPORTE.search(lbl_tot):
             since_total = since_group = i + 1
             continue
-        cols = _cols(r, cols_titres, lbl_tot)
-        text_cols = [c for c in range(len(r)) if _has_text(r[c])]
+        cols = _cols(r, cols_titres, lbl_tot, points)
+        text_cols = [c for c in range(len(r)) if _has_text(r[c], points)]
         prev = since_total - 1 if since_total and TOTAL.match(_label(rows[since_total - 1])) else None
         # tableau à deux volets (Charges / Produits) : chaque volet a son libellé et ses colonnes
         sides = {}
@@ -514,12 +520,12 @@ def calculs(tables, k):
                 label = lambda x: _label(rows[x])
             here = lambda idx: [(k, x) for x in idx]
             keep = lambda x: not TOTAL.match(label(x)) and not INCLUS.search(label(x)) and not RATIO.search(label(x)) \
-                and not DIFFERENCE.match(label(x)) and not _is_group(rows[x]) and not _is_header(rows[x], cols_titres)
+                and not DIFFERENCE.match(label(x)) and not _is_group(rows[x]) and not _is_header(rows[x], cols_titres, points)
             cands = []
             formula = _formula_rows(rows, i)
             if formula is not None:
                 cands.append(("formule", here(formula), 1))
-            keyed = _key_rows(rows, i)
+            keyed = _key_rows(rows, i, points)
             if keyed:
                 cands.append(("categorie", here(keyed), 1 if len(keyed) >= 2 else 2))
             below = []
@@ -534,10 +540,10 @@ def calculs(tables, k):
                 if not seg:
                     continue
                 cands.append(("portee", here(seg), 2))
-                top = _top_level(rows, seg, side)
+                top = _top_level(rows, seg, side, points)
                 if top:
                     cands.append(("niveau-imprime", here(top), 2))
-                for name, idx in _paired(rows, seg, side_cols):
+                for name, idx in _paired(rows, seg, side_cols, points):
                     cands.append((name, here(idx), 1))
                 seg_dont = [x for x in range(start, i) if keep(x)]
                 for cand in ([seg, seg_dont] if len(seg_dont) > len(seg) else [seg]):
@@ -545,7 +551,7 @@ def calculs(tables, k):
                     # ne replie pas comme les autres)
                     for ccols in [side_cols] + ([[j] for j in side_cols] if len(side_cols) > 1 else []):
                         for sz in (False, True):
-                            kept = _collapse(rows, cand, ccols, sz)
+                            kept = _collapse(rows, cand, ccols, sz, points)
                             if len(kept) < len(cand):  # repliées sur `ccols` : elles ne valent que là
                                 cands.append(("sous-totaux-implicites", here(kept), 1, None, ccols))
                                 if prev is not None and start == since_total:
@@ -559,12 +565,12 @@ def calculs(tables, k):
                                           [(k, prev, "etendue-large" if large else "etendue")] + here(seg), 3))
                     if _detail_prefix(rows, seg, label):
                         cands.append(("total-precedent-et-detail", here([prev, seg[0]]), 2))
-                    if len(seg) >= 2 and _sous_total(rows, seg, side_cols):
+                    if len(seg) >= 2 and _sous_total(rows, seg, side_cols, points):
                         cands.append(("total-precedent-et-dernier-sous-total", here([prev, seg[-1]]), 2))
                 if len(seg) >= 4:
                     for d in (2, 3):
                         cands.append(("nomenclature-a-niveaux-complets", here(seg), 4, d, None))
-                mate = _mate(rows, i, seg, side_cols)
+                mate = _mate(rows, i, seg, side_cols, points)
                 if mate is not None:
                     cands.append(("total-apparie", here(seg) + [(k, mate, "-")], 3))
             if since_total:
@@ -577,13 +583,13 @@ def calculs(tables, k):
                         cands.append(("sous-totaux-et-queue", here(prev_tots + tail), 3))
             below_grp = []
             for x in range(i + 1, len(rows)):
-                if TOTAL.match(label(x)) or _is_group(rows[x]) or _is_header(rows[x], cols_titres):
+                if TOTAL.match(label(x)) or _is_group(rows[x]) or _is_header(rows[x], cols_titres, points):
                     break
                 below_grp.append(x)
             below_grp = [x for x in _without_dont(below_grp, label) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]
             if below_grp:
                 cands.append(("total-en-tete-de-groupe", here(below_grp), 2))
-            for name, idx in _sous_lignes(rows, i, side_cols):
+            for name, idx in _sous_lignes(rows, i, side_cols, points):
                 if idx:
                     cands.append((name, here(idx), 2))
             if not since_total:
@@ -624,12 +630,12 @@ def _libelle(r, cols):
     return join_lines(r[j] for j in cols if j < len(r) and (r[j] or "").strip())
 
 
-def _colonnes_cles(rows, nl):
+def _colonnes_cles(rows, nl, points=False):
     """Les colonnes de libellés qui sont des clés de groupe (« AOP », « FAS », « AE » : une cellule
     fusionnée en hauteur, lue dans une seule rangée) : les premières colonnes de libellés, avant la
     dernière, remplies dans au plus la moitié des rangées à montants, et pas des codes. Une colonne plus à
     droite, remplie par endroits, porte des fins de libellés coupés (« Enseignants du » | « 1er degré »)."""
-    num = [r for r in rows if any(value(c) is not None for c in r[nl:])]
+    num = [r for r in rows if any(value(c, points) is not None for c in r[nl:])]
     out = []
     for j in range(nl - 1):
         cells = [(r[j] or "").strip() for r in rows if j < len(r) and (r[j] or "").strip()]
@@ -662,15 +668,15 @@ def _cles(rows, j):
     return out
 
 
-def _colonnes_libelle(rows, valeurs=None):
+def _colonnes_libelle(rows, valeurs=None, points=False):
     """Nombre de colonnes de libellés : celles qui précèdent la première colonne où une rangée a un montant.
     Avec `valeurs`, un code n'est pas un montant (« 144 » dans la colonne « Numéro… »)."""
-    firsts = [next((j for j, c in enumerate(r) if value(c) is not None
+    firsts = [next((j for j, c in enumerate(r) if value(c, points) is not None
                     and (valeurs is None or i >= len(valeurs) or j >= len(valeurs[i]) or valeurs[i][j] is not None)),
                    None) for i, r in enumerate(rows)]
     firsts = [j for j in firsts if j]
     if not firsts and valeurs is not None:
-        return _colonnes_libelle(rows)  # aucun montant : les codes séparent les libellés des autres colonnes
+        return _colonnes_libelle(rows, points=points)  # aucun montant : les codes séparent les libellés des autres colonnes
     return min(firsts) if firsts else max((len(r) for r in rows), default=1)
 
 
@@ -703,16 +709,16 @@ def rangees(t, calc):
     son libellé. Une rangée sans montant dont le libellé finit celui du dessus (minuscule, parenthèse) en
     est la suite. Les parents : l'intitulé de groupe pour les rangées qui le suivent, puis, parmi elles,
     la rangée de niveau imprimé plus haut (code, retrait, gras : `_niveau`) qui précède."""
-    rows, cols_titres = t["lignes"], t.get("colonnes") or []
-    nl = _colonnes_libelle(rows, t.get("valeurs"))
-    cles = _colonnes_cles(rows, nl)
+    rows, cols_titres, points = t["lignes"], t.get("colonnes") or [], milliers_points(t)
+    nl = _colonnes_libelle(rows, t.get("valeurs"), points)
+    cles = _colonnes_cles(rows, nl, points)
     valeurs_cles = [_cles(rows, j) for j in cles]
     out = [{} for _ in rows]
     tete = [None] * len(rows)  # première ligne de la rangée dont chaque ligne fait partie
     libelles = [_libelle(r, [j for j in range(nl) if j not in cles]) or _libelle(r, cles) for r in rows]
     # une nomenclature codée dont les rangées tiennent sur deux lignes (Prévision / Consommation) : la fin
     # d'un libellé sans code ni montant (« France ») est la seconde ligne de la rangée, pas une rangée
-    chiffre = [any(value(c) is not None for c in r[nl:]) for r in rows]
+    chiffre = [any(value(c, points) is not None for c in r[nl:]) for r in rows]
     chiffrees = [i for i, lbl in enumerate(libelles)
                  if (lbl[:1].isupper() or lbl[:1].isdigit()) and not TOTAL.match(lbl) and chiffre[i]]
     codees = [i for i in chiffrees if CODE_LIBELLE.match(libelles[i])]
@@ -721,11 +727,11 @@ def rangees(t, calc):
         and (not libelles[i + 1] or libelles[i + 1][:1].islower())) >= 0.5 * len(codees)
     for i, r in enumerate(rows):
         lbl = libelles[i]
-        has = any(value(c) is not None for c in r[nl:])
+        has = any(value(c, points) is not None for c in r[nl:])
         h = i - 1 if i else None
         while h is not None and tete[h] is not None and tete[h] != h:
             h = tete[h]
-        prev_has = h is not None and any(value(c) is not None for c in rows[h][nl:])
+        prev_has = h is not None and any(value(c, points) is not None for c in rows[h][nl:])
         if has and h is not None and prev_has and libelles[h] and not TOTAL.match(libelles[h]) \
                 and (not lbl or lbl[:1].islower() or lbl[:1] in SUITE
                      or (codee and sum(1 for x in tete if x == h) == 1 and CODE_LIBELLE.match(libelles[h])
@@ -737,7 +743,7 @@ def rangees(t, calc):
                 libelles[h] = join_lines([libelles[h], lbl])
             continue
         if has and not lbl and h is not None and not prev_has and h == i - 1 and libelles[h] \
-                and not TOTAL.match(libelles[h]) and not DONT.match(libelles[h]) and not _is_header(rows[h], cols_titres):
+                and not TOTAL.match(libelles[h]) and not DONT.match(libelles[h]) and not _is_header(rows[h], cols_titres, points):
             tete[i] = h  # montants centrés sur un libellé imprimé sur deux lignes, au-dessus et au-dessous
             continue
         dessus_h = tete[i - 1] if i and tete[i - 1] is not None else i - 1
@@ -745,7 +751,7 @@ def rangees(t, calc):
                 lbl[:1].islower() or lbl[:1] in SUITE
                 or (codee and CODE_LIBELLE.match(libelles[dessus_h]) and not CODE_LIBELLE.match(lbl)
                     and not TOTAUX.match(lbl) and not DASH_SUB.match(lbl) and not DONT.match(lbl)
-                    and not LEGENDE.match(lbl) and not _is_header(r, cols_titres))):
+                    and not LEGENDE.match(lbl) and not _is_header(r, cols_titres, points))):
             out[i]["role"] = "suite"
             tete[i] = tete[i - 1] if tete[i - 1] is not None else i - 1
             libelles[tete[i]] = join_lines([libelles[tete[i]], lbl])
@@ -761,7 +767,7 @@ def rangees(t, calc):
     agregats = {c["rangee"] for c in calc}
     parent = {}
     groupe = None
-    texte = lambda i: next((c for j, c in enumerate(rows[i][:nl]) if j not in cles and _has_text(c)), "")
+    texte = lambda i: next((c for j, c in enumerate(rows[i][:nl]) if j not in cles and _has_text(c, points)), "")
 
     def dessus(a, b):
         """Le libellé de la rangée a est imprimé au-dessus de celui de b (code moins profond, moins en retrait,
@@ -775,7 +781,7 @@ def rangees(t, calc):
 
     for n, i in enumerate(heads):
         r, lbl = rows[i], libelles[i]
-        if _is_header(r, cols_titres):
+        if _is_header(r, cols_titres, points):
             out[i]["role"] = "entete"
             groupe = None
             continue
@@ -821,8 +827,8 @@ def rangees(t, calc):
         if parent.get(i) in niv:
             enfants.setdefault(parent[i], []).append(i)
     for p, fils in enfants.items():
-        cols = [j for j in range(nl, len(rows[p])) if value(rows[p][j]) is not None]
-        juste = [_close(sum(value(rows[f][j]) or 0 for f in fils if j < len(rows[f])), value(rows[p][j]), len(fils))
+        cols = [j for j in range(nl, len(rows[p])) if value(rows[p][j], points) is not None]
+        juste = [_close(sum(value(rows[f][j], points) or 0 for f in fils if j < len(rows[f])), value(rows[p][j], points), len(fils))
                  for j in cols]
         if juste and sum(juste) * 2 >= len(juste):
             agregats.add(p)

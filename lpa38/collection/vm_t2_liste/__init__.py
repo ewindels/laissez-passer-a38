@@ -61,13 +61,6 @@ YEAR_HEAD = re.compile(r"^\s*(?:(?:Résultat|[EÉ]valuation|Chiffrage|estimé|po
 # Références : abréviations imprimées dans « Réf. CGI : 81-19° bis »
 REF_CODES = {"CGI": "cgi", "LPF": "lpf", "CD": "cdouanes", "CSS": "css"}
 
-# Ce que le parseur a mis dans la pile des titres (rubriques, intertitres) : la profondeur des titres
-# du document se mesure sans eux.
-_MINE = set()
-_INTER = set()
-_YEARS = []
-
-
 def _row_text(r):
     return join_lines(ln["text"] for ln in r)
 
@@ -140,13 +133,13 @@ def _header(rows, page_w):
     return n, years, rubrique
 
 
-def _base_level(stack):
-    return max((i + 1 for i, x in enumerate(stack) if x and (i + 1, x) not in _MINE), default=0)
+def _base_level(stack, mine):
+    return max((i + 1 for i, x in enumerate(stack) if x and (i + 1, x) not in mine), default=0)
 
 
-def _push(stack, level, texte):
+def _push(stack, level, texte, mine):
     push_heading(stack, level, texte)
-    _MINE.add((level, texte))
+    mine.add((level, texte))
 
 
 def _same(a, b):
@@ -386,8 +379,13 @@ def suite_fiche(prev, suite, sources, warnings):
         _warn_missing(prev, warnings)
 
 
-def parse_page(page, lines, styles, heading_stack, warnings):
+def parse_page(page, lines, styles, heading_stack, warnings, etat=None):
     """Blocs et enregistrements d'une page de la liste des dépenses fiscales."""
+    if etat is None:
+        etat = {}
+    mine = etat.setdefault("mine", set())
+    inter = etat.setdefault("inter", set())
+    years = etat.setdefault("years", [])
     h, w = page.rect.height, page.rect.width
     head = [ln for ln in lines if zone(ln, h) == "entete"]
     foot = [ln for ln in lines if zone(ln, h) == "pied"]
@@ -401,7 +399,6 @@ def parse_page(page, lines, styles, heading_stack, warnings):
         compte("vm-liste-entete-courant-deux-lignes")
     items.extend(furniture(head, "entete-page"))
 
-    years = _YEARS
     amount_x = min((y["bbox"][0] for y in years), default=w * 0.7) - 15
 
     def deepest():
@@ -426,11 +423,11 @@ def parse_page(page, lines, styles, heading_stack, warnings):
             n, ys, rubrique = _header(rows[k:], w)
             head_lines = [ln for rr in rows[k:k + n] for ln in rr]
             if ys:
-                years = _YEARS[:] = ys
+                years[:] = ys
                 amount_x = min(y["bbox"][0] for y in years) - 15
             if rubrique:
                 head_lines = [ln for ln in head_lines if ln not in rubrique]
-                base = _base_level(heading_stack)
+                base = _base_level(heading_stack, mine)
                 texte = _row_text(rubrique)
                 if _same(texte, heading_stack[base - 1] if base else None) or \
                         (base < 6 and _same(texte, heading_stack[base])):
@@ -438,7 +435,7 @@ def parse_page(page, lines, styles, heading_stack, warnings):
                 else:
                     items.append({"type": "titre", "niveau": min(6, base + 1), "texte": texte,
                                   "bbox": union([x["bbox"] for x in rubrique])})
-                    _push(heading_stack, min(6, base + 1), texte)
+                    _push(heading_stack, min(6, base + 1), texte, mine)
             head_lines.sort(key=lambda ln: (ln["bbox"][1], ln["bbox"][0]))
             items.append({"type": "entete-page", "texte": join_lines(ln["text"] for ln in head_lines),
                           "bbox": union([ln["bbox"] for ln in head_lines])})
@@ -512,9 +509,9 @@ def parse_page(page, lines, styles, heading_stack, warnings):
                 push_heading(heading_stack, level, text)
             else:
                 d = deepest()
-                level = min(6, d if d and (d, heading_stack[d - 1]) in _INTER else d + 1)
-                _push(heading_stack, level, text)
-                _INTER.add((level, text))
+                level = min(6, d if d and (d, heading_stack[d - 1]) in inter else d + 1)
+                _push(heading_stack, level, text, mine)
+                inter.add((level, text))
                 compte("vm-liste-intertitre")
             items.append({"type": "titre", "niveau": level, "texte": text, "bbox": union([x["bbox"] for x in group])})
             continue

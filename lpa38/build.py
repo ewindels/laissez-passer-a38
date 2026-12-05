@@ -98,6 +98,7 @@ def build(entry, root):
 
     blocks, records, warnings = [], [], []
     stack = [None] * 6
+    etat_parseur = {}
     prev_items = []
     suite_sommaire = None  # dernier numéro du sommaire de la page précédente
     coverage = []
@@ -105,7 +106,7 @@ def build(entry, root):
     for i, page in enumerate(doc):
         pno = i + 1
         if i in card_pages:
-            items, recs = parser.parse_page(page, all_lines[i], styles, stack, warnings)
+            items, recs = parser.parse_page(page, all_lines[i], styles, stack, warnings, etat_parseur)
         else:
             items, recs = generic.generic_page(page, all_lines[i], styles, suite_sommaire), []
             for it in items:

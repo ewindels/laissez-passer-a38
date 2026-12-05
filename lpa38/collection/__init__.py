@@ -3,8 +3,8 @@
 Une collection est un module, inscrit dans `PARSEURS` sous le nom que le catalogue donne dans `parseur`.
 Il fournit :
 - `is_card_page(lines)` : vrai si la page est une page de fiches, que le parseur lit lui-même ;
-- `parse_page(page, lines, styles, heading_stack, warnings)` : les blocs et les enregistrements
-  d'une page de fiches (inutile si `is_card_page` est toujours faux). `heading_stack` est la pile des titres en cours (`parseur.titres.push_heading`).
+- `parse_page(page, lines, styles, heading_stack, warnings, etat=None)` : les blocs et les enregistrements
+  d'une page de fiches (inutile si `is_card_page` est toujours faux). `heading_stack` est la pile des titres en cours (`parseur.titres.push_heading`), `etat` un dictionnaire propre au document.
 Et, si le parseur en a besoin :
 - `controles(entry, records, blocks, root)` : ses contrôles, en liste de (contrôle, clé, détails) ;
   les détails vont dans `controles.json` sous la clé ;
