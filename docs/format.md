@@ -24,9 +24,22 @@ Un mot, un sens, dans la doc comme dans le code :
 | **collection** | Les documents de même nature d'un émetteur, le plus souvent les éditions successives d'une publication annuelle. Une **revue de collection** traite ensemble ses éditions. | `plf/voies-et-moyens-t2` |
 | **parseur de collection** | Ce qu'une collection ajoute au parseur générique (`lpa38/parseur/`) : ses fiches, ses contrôles. Inscrit dans `lpa38/collection/`, désigné par `parseur` dans le catalogue, avec la mise en page qu'il lit. | `voies-et-moyens-t2@2021` |
 | **fiche**, **enregistrement** | Une fiche est imprimée dans le document ; son enregistrement en donne les champs typés (section 8). | la fiche 110256 |
-| **série** | Une donnée suivie d'un document à l'autre, recalculée à partir des enregistrements (section 9). Jamais un ensemble de documents. | le coût de la mesure 110256, de 2004 à 2026 |
+| **observation** | Une cellule d'un tableau d'une édition : sa valeur, le chemin de sa rangée et de sa colonne, son contrôle (section 7). | `plf-2026-vm-t2`, `p015-t107`, rangée 17, colonne 4 |
+| **schéma de famille** | Ce que valent les cellules d'une famille de tableaux, en dimensions nommées, dans une édition (section 7). Le mot « famille » ne désigne que lui. | `credits-par-action` |
+| **série** | Une donnée suivie d'un document à l'autre, recalculée à partir des enregistrements et des tableaux qu'un schéma a lus (section 9). Jamais un ensemble de documents. | le coût de la mesure 110256, de 2004 à 2026 |
 
 Les valeurs du format (statuts, natures, états, noms de contrôle) s'écrivent en ASCII, en minuscules, avec des tirets : `non-chiffre`, `rapprochement-editions`. On les tape dans un shell, on les cherche avec `grep`. On choisit donc des mots qui se lisent sans leurs accents : `admis`, `conforme`, pas « accepte » ni « controle », qu'on lirait comme des verbes.
+
+### Les données, en quatre couches
+
+Un nombre publié passe par quatre couches, une par travail :
+
+1. **L'observation** (section 7) : une cellule d'une édition, avec sa valeur, sa rangée et sa colonne, son contrôle. Tout tableau en a, sans rien savoir de sa famille.
+2. **Le schéma de famille** (section 7) : ce que vaut une cellule *dans une édition*, en dimensions nommées. Tout ce qui se lit dans un tableau d'une famille connue passe par un schéma déclaré, et seulement par lui.
+3. **L'enregistrement** (section 8) : ce qui ne se lit pas dans un tableau (fiches, listes lues par la position des lignes, articles, sous-sections en texte). Il garde le lecteur de sa collection.
+4. **La série** (section 9) : qu'une cellule d'une édition et une cellule d'une autre sont *la même chose*. Elle donne la clé, suit les renumérotations et les renommages (`referentiels/entites/`), garde l'état de l'entité édition par édition, et lance les contrôles d'une édition à l'autre. Elle ne lit aucun tableau : elle lit des lignes à dimensions nommées, venues d'un schéma (`doc`, `tableau`, `rangee`, `colonne`, dimensions, montant, état, unité) ou d'un enregistrement (avec l'identifiant de sa source), sous une même forme.
+
+Schéma et série restent deux choses : l'un range une édition, l'autre relie les éditions. Un point de série tiré d'un schéma nomme sa cellule (`cellule`) : on vérifie un chiffre de série jusqu'à sa cellule, donc jusqu'à sa page.
 
 ## 2. Arborescence
 
@@ -369,6 +382,8 @@ Chaque tableau donne aussi ses **observations** : une par nombre de `valeurs`, e
 Pas d'observation pour une rangée de rôle `groupe`, `entete` ou `suite`, ni pour un pourcentage ou un code (ils sont `null` dans `valeurs`).
 
 Une observation générique ne suffit pas à croiser des éditions : son chemin est du texte libre, et un même code désigne des rangées différentes selon le programme (« 06 Diplomatie de défense » au programme 144, « 06 Surcoûts liés aux opérations extérieures » au programme 178). C'est le rôle des schémas de famille.
+
+**D'où vient ce modèle.** Le problème a trois couches de maturité inégale. La structure physique (où sont les cellules) a ses outils, imparfaits (`find_tables` de PyMuPDF, Camelot, Docling). La structure logique suit le *tableau abstrait* de Xinxin Wang ([thèse, Waterloo, 1996](https://uwspace.uwaterloo.ca/handle/10012/10962)) : un arbre pour les rangées, un pour les colonnes, chaque valeur désignée par un chemin dans chacun (`rangees`, `colonnes_chemins`), avec les calculs explicites entre cellules de HiTab ([Cheng et al., ACL 2022](https://aclanthology.org/2022.acl-long.78) ; `calculs`). La sémantique est réglée par des normes : une observation par ligne (*tidy data*), des dimensions, une mesure et des attributs comme un cube SDMX ou RDF Data Cube, et pour les budgets le [Fiscal Data Package](https://specs.frictionlessdata.io/fiscal-data-package/) (classifications, phase `propose`, `vote`, `execute`), dont les schémas de famille reprennent les noms. Pourquoi des observations pour tous les tableaux et des schémas seulement pour certains : les familles sont nombreuses mais concentrées. Sur 81 211 tableaux (mesure de 2026), en regroupant ceux dont l'en-tête a les mêmes mots, 3 007 groupes ; 28 portent la moitié des nombres, 299 en portent 90 %, et la plus grosse (crédits par action, 8 % des nombres) s'écrit de 111 façons. Un schéma par famille ne couvrira jamais tout ; le reste se lit sans schéma.
 
 ### Schémas de famille : des dimensions nommées
 
