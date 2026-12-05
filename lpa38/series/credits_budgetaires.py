@@ -198,39 +198,6 @@ def _secours_actions(tabs, doc_id, mission, annee, progs):
     return out
 
 
-def _secours_total_rap(tabs, doc_id, mission, annee):
-    """Secours (RAP) : le total de la mission, absent de la récapitulation par action, lu dans « Total
-    Exécution » et « Total Prévision » de la récapitulation des crédits et des emplois par programme. Aucun
-    schéma ne lit encore ce tableau."""
-    ae = cp = None
-    for t, avant in tabs:
-        titres = [b for b in avant if b["type"] == "titre"]
-        if not titres or "emplois par programme" not in schemas.norm(" ".join(titres[-1].get("texte", "").split())):
-            continue
-        cols = [schemas.norm(c) for c in t.get("colonnes", [])]
-        a = next((i for i, h in enumerate(cols)
-                  if "autorisations d'engagement" in h and "loi de reglement" not in h and "ecart" not in h), None)
-        c = next((i for i, h in enumerate(cols) if "credits de paiement" in h), None)
-        if a is not None and c is not None:
-            ae, cp = a, c
-        if ae is None or cp is None:
-            continue
-        valeurs = []
-        for row in t.get("lignes", []):
-            r0 = schemas.norm(" ".join(row[:2]))
-            if re.match(r"^(?:total|totaux)\s+(?:d['’])?execution\b", r0):
-                nature, ref = "realisation", "execution"
-            elif re.match(r"^(?:total|totaux)\s+(?:de\s+)?prevision\b", r0):
-                nature, ref = "prevision", "prevision-rap"
-            else:
-                continue
-            valeurs += [v for ci, g in ((ae, "ae"), (cp, "cp"))
-                        if (v := _valeur(g, annee, nature, ref, row[ci] if ci < len(row) else ""))]
-        if valeurs:
-            return _ligne("mission", mission, None, None, mission or "Mission", valeurs, f"{doc_id}#{t['id']}")
-    return None
-
-
 def _lignes_titres(t, src, phases):
     """Le détail par titre budgétaire d'un tableau lu par action et titre (formes `action-et-titre` et
     `premier-euro`) : une ligne par action, et une pour le total du programme, ses montants titre par titre
@@ -257,8 +224,9 @@ def _lignes_titres(t, src, phases):
 def lignes_credits(tabs, doc_id, dtype, phases):
     """Les crédits d'une édition, une ligne par entité et par tableau : ceux de la récapitulation de la mission
     par programme et action (schéma `credits-par-action`, forme `programme-et-action`). Ce qu'elle n'imprime
-    pas vient d'ailleurs : les actions d'un programme (secours PAP 2006), le total de la mission (au PAP, la
-    récapitulation par programme et titre ; au RAP, celle des crédits et des emplois par programme). À part,
+    pas vient d'ailleurs : les actions d'un programme (secours PAP 2006, `_secours_actions`), le total de la
+    mission (au PAP, la récapitulation par programme et titre ; au RAP, les totaux de la récapitulation des crédits
+    et des emplois par programme, forme `total-mission`). À part,
     le détail par titre budgétaire, que seule la présentation de chaque programme par action et titre imprime
     (`_lignes_titres`, forme `action-et-titre`) ; la justification au premier euro la redit (forme
     `premier-euro`, titre 2 et autres titres) : elle ne sert que pour une entité (action ou
@@ -276,12 +244,9 @@ def lignes_credits(tabs, doc_id, dtype, phases):
     if progs and dtype == "pap":
         lignes += _secours_actions(tabs, doc_id, mission, annee, progs)
     if not any(l["niveau"] == "mission" for l in lignes):
-        total = None
-        if dtype == "rap":
-            total = _secours_total_rap(tabs, doc_id, mission, annee)
-        else:
-            total = next((l for t, _ in lus if t["famille"]["forme"] == "programme-et-titre"
-                          for l in _lignes_famille(t, f"{doc_id}#{t['id']}", phases) if l["valeurs"]), None)
+        forme = "total-mission" if dtype == "rap" else "programme-et-titre"
+        total = next((l for t, _ in lus if t["famille"]["forme"] == forme
+                      for l in _lignes_famille(t, f"{doc_id}#{t['id']}", phases) if l["valeurs"]), None)
         if total is not None:
             lignes.append(total)
     titres = [l for t, _ in lus if t["famille"]["forme"] == "action-et-titre"

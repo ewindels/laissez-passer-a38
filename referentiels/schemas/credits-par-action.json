@@ -207,6 +207,22 @@
           "colonnes": [{"phase": "propose", "reference": "plf", "exercice": "N"}]
         }
       ]
+    },
+    {
+      "nom": "total-mission",
+      "sens": "RAP : le total de la mission, que la récapitulation par action n'imprime pas, lu dans la récapitulation des crédits et des emplois par programme : les rangées « Total exécution » et « Total prévision » (« Totaux d'exécution », « Totaux de prévision » en 2006 et 2007), les colonnes AE et CP de l'exercice ; « AE Loi de règlement » et l'écart entre AE LR et AE RAP (2006 à 2010) ne sont pas lues. Le PAP n'imprime pas ces rangées.",
+      "reconnaitre": {"titre": ["emplois par programme"], "colonnes": ["autorisations d'engagement", "credits de paiement"]},
+      "libelle": "intitule",
+      "rangees": "motifs",
+      "motifs": [
+        ["^(?:total|totaux)\\s+(?:d')?execution\\b", {"niveau": "mission", "phase": "execute", "reference": "execution"}],
+        ["^(?:total|totaux)\\s+(?:de\\s+)?prevision\\b", {"niveau": "mission", "phase": "vote", "reference": "prevision-rap"}]
+      ],
+      "colonnes": [
+        {"motif": "loi de reglement|ecart"},
+        {"motif": "autorisations d'engagement", "grandeur": "ae", "titre": "total", "exercice": "N"},
+        {"motif": "credits de paiement", "grandeur": "cp", "titre": "total", "exercice": "N"}
+      ]
     }
   ],
   "champs": [
@@ -214,10 +230,10 @@
     ["tableau", "string", "identifiant du tableau dans le document"],
     ["rangee", "integer", "rang de la rangée dans les lignes du tableau"],
     ["colonne", "integer", "rang de la colonne"],
-    ["forme", "string", "la forme du tableau dans la famille : programme-et-action, programme-et-titre, premier-euro, action-et-titre"],
+    ["forme", "string", "la forme du tableau dans la famille : programme-et-action, programme-et-titre, premier-euro, action-et-titre, total-mission"],
     ["exercice", "integer", "l'année budgétaire du montant (Fiscal Data Package : fiscalPeriod)"],
     ["phase", "string", "propose (PLF), vote (LFI), execute (consommation) (Fiscal Data Package : proposed, approved, executed)"],
-    ["reference", "string", "le montant précis : plf, lfi (hors fonds de concours), lfi-yc-fdc (y compris fonds de concours et attributions de produits), execution"],
+    ["reference", "string", "le montant précis : plf, lfi (hors fonds de concours), lfi-yc-fdc (y compris fonds de concours et attributions de produits), prevision-rap (la prévision totale en gestion rappelée au RAP, total-mission), execution"],
     ["grandeur", "string", "ae (autorisations d'engagement) ou cp (crédits de paiement)"],
     ["niveau", "string", "mission (total de la récapitulation), programme (total d'une présentation par action et titre), action ou sous_action : ne pas additionner deux niveaux"],
     ["mission", "string", "la mission, telle que le document la nomme"],

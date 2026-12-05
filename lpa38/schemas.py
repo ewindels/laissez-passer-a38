@@ -421,7 +421,8 @@ def _assembler(forme, t, mesures, empilees):
 def _lire_libelles(schema, forme, t, doc):
     """La lecture d'une forme par libellé : une rangée par libellé non vide de la première colonne (par ligne
     non vide, `"rangees": "toutes"`, avec en-têtes redits et lignes de suite, `_suites` ; sur plusieurs lignes,
-    `"rangees": "assemblees"`, `_assembler`), ses
+    `"rangees": "assemblees"`, `_assembler` ; seulement les libellés que reconnaît l'un des `motifs`, qui donne
+    ses dimensions à la rangée, `"rangees": "motifs"` : un tableau sans aucune n'est pas de la forme), ses
     colonnes de texte (`dimension`) en dimensions de la rangée ; une colonne par libellé reconnu (`colonne`).
     La première colonne est le libellé de la rangée, sans sa marque d'appel de note (telle qu'imprimée,
     `libelle_brut`), sauf si elle est une colonne de texte (une colonne Unité en tête) : la rangée n'a alors
@@ -476,11 +477,18 @@ def _lire_libelles(schema, forme, t, doc):
     rangees = []
     for i, r in enumerate(t.get("lignes") or []):
         lab = "" if not debut or not r else r[0].strip() if forme.get("libelle_brut") else libelle(r[0])
+        if forme.get("rangees") == "motifs":
+            dims = next((d for motif, d in forme["motifs"] if re.search(motif, norm(lab))), None)
+            if dims is not None:
+                rangees.append([i, {forme["libelle"]: lab, **dims}])
+            continue
         if lab or forme.get("rangees") == "toutes" and any(c.strip() for c in r):
             rangees.append([i, {**({forme["libelle"]: lab} if debut else {}),
                                 **{nom: (r[j] if j < len(r) else "").strip() for j, nom in textes.items()}}])
     if forme.get("suite"):
         rangees = _suites(schema, forme, t, rangees, sorted(colonnes))
+    if forme.get("rangees") == "motifs" and not rangees:
+        return None
     return {"nom": schema["famille"], "forme": forme["nom"], "rangees": rangees,
             "colonnes": sorted(colonnes.items()), "ecarts": []}
 
