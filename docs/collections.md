@@ -1,0 +1,191 @@
+# Collections, schémas, enregistrements et séries
+
+*Ce document décrit les règles métier propres aux collections actuelles du corpus. Le format générique est dans [docs/format.md](format.md).*
+
+## 1. Les 8 collections
+
+| Collection | Parseur (`catalogue.json`) | Éditions | Enregistrements | Schémas de famille | Séries alimentées |
+| --- | --- | --- | --- | --- | --- |
+| `plf/voies-et-moyens-t2` | `voies-et-moyens-t2@2009` (2006–2019), `voies-et-moyens-t2@2021` (2020–2026) | 21 | `depense-fiscale` | `depenses-fiscales-par-impot`, `-par-mission`, `-par-fiabilite`, `-plus-couteuses` | `depenses-fiscales` + 4 indicateurs agrégés |
+| `plf/voies-et-moyens-t1` | `voies-et-moyens-t1@2006` | 22 (2006–2027) | `recette-fiscale` (depuis 2023) | `recettes-fiscales` | `recettes-fiscales` |
+| `plf/evaluations-prealables` | `evaluations-prealables@2010` | 18 (2010–2027) | `evaluation-prealable` | — | liens vers `depenses-fiscales` |
+| `plf/pap-defense` | `pap-rap@2006` | 22 (2006–2027) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
+| `plf/pap-recherche` | `pap-rap@2006` | 22 (2006–2027) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
+| `plr/rap-defense` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
+| `plr/rap-recherche` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
+| `france-strategie/cnepi` | générique | 1 (2021) | — | — | — |
+
+## 2. Les 7 schémas de famille (`referentiels/schemas/`)
+
+### `credits-par-action` (PAP et RAP)
+
+Lu **par niveaux** (codes `P178`, `P178-06`, `P178-06-83` ; « Total » vaut `mission` en récapitulation, `programme` en présentation par action et titre). Cinq formes :
+
+- **`programme-et-action`** : récapitulation de la mission par programme et action (une rangée par entité avec exercices en colonnes, ou deux lignes par entité : LFI N-1 / PLF N aux PAP depuis 2023, prévision / consommation aux RAP depuis 2007).
+- **`programme-et-titre`** : récapitulation par programme et titre (seul le total de la mission est lu).
+- **`action-et-titre`** : présentation d'un programme par action et titre (programme dans l'en-tête de page, AE/CP et exercice souvent dans le titre au-dessus).
+- **`premier-euro`** : reprise dans la justification au premier euro (« Éléments transversaux au programme » / « Éléments de synthèse du programme » ; titre 2 et autres titres), reconnue en priorité via son titre au-dessus. Les tableaux de justification par action des RAP récents (colonnes décalées) ne sont pas lus.
+- **`total-mission`** : aux RAP, rangées « Total exécution » et « Total prévision » de la récapitulation des crédits et emplois par programme (lue par motifs ; « AE Loi de règlement » et écarts non lus).
+
+Les colonnes aux en-têtes fondus ou dupliqués (`en-tete-fondu`), les rangées avec montants dans le libellé (`plusieurs-montants`) et les rangées en double (`rangee-double`) sont écartées et consignées dans `famille.ecarts`. Les totaux « Crédits ouverts » n'ont pas de phase dans le schéma et ne sont pas lus.
+
+Champs de `credits-par-action.parquet` : `doc`, `tableau`, `rangee`, `colonne`, `forme`, `exercice`, `phase` (`propose`, `vote`, `execute`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `grandeur` (`ae`, `cp`), `niveau` (`mission`, `programme`, `action`, `sous_action`), `mission`, `programme`, `action`, `sous_action`, `titre` (`T2`, `T3`, `T5`, `T6`, `T7`, `hors-T2`, `total`), `intitule`, `montant`, `etat`, `unite` (`€`).
+
+### Tableaux récapitulatifs du *Voies et moyens* tome II (4 schémas)
+
+Imprimés dans la présentation générale depuis le PLF 2009 et lus **par libellé** :
+
+| Schéma | Formes et colonnes reconnues | Rangée | Colonnes lues |
+| --- | --- | --- | --- |
+| `depenses-fiscales-par-impot` | `par-impot` : Impôt · Coût N-2 · Coût N-1 · Coût N | `impot` (dont lignes « dont ») | `cout` |
+| `depenses-fiscales-par-mission` | `par-mission` : Mission · Coût · Nombre (depuis 2023 : · CP · Ratio) | `mission` | `cout`, `nombre` (`mesures`), `credits-paiement` (`prevision`), `ratio` (`%`) |
+| | `ecart-mission` (depuis 2023) : Mission · Prévision PLF N-1 · Exécution PLF N · Évolution spontanée · Changement de méthode · Commentaire | `mission`, `commentaire` | `cout` (`prevision`, `realisation`), `ecart-evolution-spontanee`, `ecart-changement-methode` |
+| `depenses-fiscales-par-fiabilite` | `par-fiabilite` : Fiabilité · PLF N | `fiabilite` | `nombre` (`mesures`) |
+| `depenses-fiscales-plus-couteuses` | `plus-couteuses` : Ordre · Numéro · Mesure · Chiffrage pour N | `rang`, `numero`, `intitule` | `cout` |
+
+### `indicateurs-performance` (PAP et RAP)
+
+Une forme (`indicateur`), reconnue à une colonne « Unité » parmi les trois premières suivie d'une colonne datée ou « Cible », lue **par libellé** (une rangée par ligne non vide) : `intitule` (brut, appels de note compris), `unite` et `atteinte_cible` aux RAP récents. Si « Unité » est la première colonne, la rangée représente l'indicateur entier. Les lignes d'en-tête répétées ou vides sont ignorées ; les lignes sans unité qui complètent des cellules vides continuent la rangée du dessus (`ligne`).
+
+Chaque colonne datée porte `grandeur: "valeur"`, `nature` si imprimée (`realisation`, `realisation-provisoire`, `prevision`, `prevision-actualisee`, `cible`), `reference` (« PAP 2025 », « LFI 2008 »…) et `exercice` (année hors référence). Le contexte (`famille.contexte`) lit autour du tableau, uniquement en section performance : `niveau` (`mission` ou `programme`), `programme`, `objectif_numero`, `objectif`, `indicateur_numero`, `indicateur`, `point_de_vue`, `methodologie`, `analyse`, ou `suite`.
+
+### `recettes-fiscales` (*Voies et moyens* tome I)
+
+Quatre formes lues **par libellé** avec rangées assemblées (grandeur `recette`, `nature` `realisation` ou `prevision`, `reference` parmi `execution`, `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`, `exercice` imprimé ; écarts et variations ignorés) :
+
+| Forme | Reconnue à | Rangée | Colonnes |
+| --- | --- | --- | --- |
+| `synthese` (PLF 2006–2022) | unité « millions », colonne « Désignation des recettes » | `libelle`, `intitule`, `categorie` par section (`brut`, `remboursements-degrevements`, `net`, `non-fiscal`, `prelevement`, `autre`) | Exécution N-2, initiale/LFR N-1, révisée N-1, proposée N (LFI et LFI+LFR empilés en 2021–2022) |
+| `synthese-md` (depuis PLF 2020) | « Md€ » en tête, « Exécution » / « Révisé » / « PLF », rangée « Recettes fiscales nettes » | `libelle`, `categorie` (`net`, `non-fiscal`, `autre`) | Exécution N-2, LFI/LFR/Révisé N-1, PLF N ; `unite` en tête |
+| `sous-tableau` (depuis PLF 2019) | « En Md€ » ou « en M€ » en tête, « Exécution » et « Prévision » | `libelle`, `categorie` par libellé (brut, net, remboursements) | Exécution N-2, Prévision N-1 (`revise`), Prévision N (`plf`) |
+| `ligne` (PLF 2006–2022) | unité « milliers », rangée de code `1xxx` | `code`, `libelle`, `intitule`, `groupe`, `categorie: "brut"` | comme `synthese` |
+
+## 3. Les 3 types d'enregistrements (`enregistrements.jsonl`)
+
+### `depense-fiscale` (*Voies et moyens* tome II)
+
+Produit par `voies-et-moyens-t2@2021` (fiches, depuis 2020) et `voies-et-moyens-t2@2009` (listes, 2006–2019).
+
+```json
+{
+  "type": "depense-fiscale",
+  "numero": "110256",
+  "intitule": "Réduction d'impôt au titre des investissements…",
+  "rubriques": ["Impôt sur le revenu", "Calcul de l'impôt", "Réductions d'impôt et crédits d'impôt"],
+  "finalite": "Aider certains espaces géographiques (Outre-mer)",
+  "chiffrages": [
+    { "annee": 2024, "nature": "realisation", "brut": "15", "valeur": 15, "etat": "chiffre", "unite": "M€" },
+    { "annee": 2025, "nature": "prevision",   "brut": "12", "valeur": 12, "etat": "chiffre", "unite": "M€" },
+    { "annee": 2026, "nature": "prevision",   "brut": "12", "valeur": 12, "etat": "chiffre", "unite": "M€" }
+  ],
+  "creation": 2009,
+  "derniere_modification": 2024,
+  "fin_fait_generateur": 2029,
+  "fin_incidence_budgetaire": 2030,
+  "beneficiaires": { "brut": "891 Ménages", "nombre": 891, "unite": "Ménages" },
+  "fiabilite": "tres-bonne",
+  "norme_reference": "Absence de réduction d'impôt",
+  "methode_chiffrage": "Simulation",
+  "references": [{ "brut": "code général des impôts 199 undecies C", "texte": "code général des impôts", "article": "199 undecies C", "entite": "cgi:199-undecies-C" }],
+  "mission_programme": { "brut": "Outre-mer/ P123 Conditions de vie outre-mer", "mission": "Outre-mer", "programme": "P123", "intitule_programme": "Conditions de vie outre-mer" },
+  "sources": { "titre": "plf-2026-vm-t2#p061-y096", "finalite": "plf-2026-vm-t2#p061-y124", "chiffrages": "plf-2026-vm-t2#p061-t137", "champs": "plf-2026-vm-t2#p061-y225" },
+  "page": 61
+}
+```
+
+- **États d'un chiffrage** : `chiffre`, `epsilon` (`ε`, < 0,5 M€), `non-chiffre` (`nc`), `non-disponible` (`nd`), `sans-objet` (`-`, ou `_` aux PLF 2006–2008). Les valeurs non chiffrées ont `valeur: null`.
+- **`sources`** : `titre`, `finalite`, `chiffrages`, `champs` (et `champs_suite` / `autres_suite` pour une fiche coupée par un saut de page).
+- **Références juridiques** : les listes d'articles d'un même code sont découpées en une entrée par article ; les subdivisions d'un même article restent groupées. `brut` et `article` gardent le texte imprimé ; seul `entite` est normalisé (`cgi:31-I-1°-o`, `cibs:…`, `cdouanes:…`).
+
+### `evaluation-prealable` (évaluations préalables du PLF)
+
+Tiré des blocs après corrections par `evaluations-prealables@2010` (`lpa38/collection/evaluations_prealables.py`).
+
+```json
+{
+  "type": "evaluation-prealable",
+  "numero": "4",
+  "article": "Article 4",
+  "intitule": "Aménagement de l'assiette de taux réduit de TVA applicable aux services de presse en ligne",
+  "dispositif": ["p026-y140", "p026-y185"],
+  "sections": [
+    { "numero": "1", "titre": "Diagnostic des difficultés à résoudre et objectifs de la réforme envisagée", "blocs": ["p026-y310"] },
+    { "numero": "4.2.1", "titre": "Incidences budgétaires (coûts/économies nets de la mesure proposée)", "blocs": ["p029-y240", "p029-t290"] }
+  ],
+  "incidences_budgetaires": ["p029-t290"],
+  "references": [{ "entite": "cgi:298-septies", "zones": ["dispositif", "3.2"], "source": "plf-2018-ep#p026-y140" }],
+  "depenses_fiscales": [],
+  "sources": { "titre": "plf-2018-ep#p026-y098", "dispositif": "plf-2018-ep#p026-y140", "incidences_budgetaires": "plf-2018-ep#p029-y240" },
+  "page": 26
+}
+```
+
+- **`numero`** : numéro d'article normalisé, propre à chaque édition (`sources.titre_suite` si l'intitulé continue dans les titres suivants).
+- **`dispositif`** : blocs entre le titre d'article et « Évaluation préalable de l'article ».
+- **`sections`** : sections du plan LOLF (`1` à `6.3`, ordre croissant ; `numero: null` pour un article sans plan).
+- **`incidences_budgetaires`** : ids des tableaux de la section `4.2.1` (non interprétés).
+- **`references`** : articles `cgi:`, `cibs:`, `cdouanes:` modifiés, créés ou abrogés dans le dispositif (hors citations entre guillemets et ancres positionnelles) et la section `3.2` (`3.1` au PLF 2010).
+- **`depenses_fiscales`** : numéros à 6 chiffres explicitement cités en sections `3.2`, `4.2.1` ou `4.3`.
+- Contrôle dédié : `coherence-sommaire`.
+
+### `recette-fiscale` (*Voies et moyens* tome I, depuis PLF 2023)
+
+Tiré des blocs après corrections par `voies-et-moyens-t1@2006` (`lpa38/collection/vm_t1.py`) lorsqu'aucun tableau `ligne` n'est présent : chaque sous-section « `<Intitulé>` (ligne `XXXX`) » donne un enregistrement `numero: "ligne:XXXX"` (deux pour une double ligne `1705-1706`) avec son `groupe` et les trois montants en M€ de ses parties (`execution` N-2, `revise` N-1, `plf` N). Le contrôle `ordre-lecture` vérifie qu'au moins un tableau récapitulatif est lu.
+
+## 4. Les 8 séries et leurs référentiels (`series/`, `referentiels/entites/`)
+
+### `depenses-fiscales`
+
+Suit le coût et le nombre de bénéficiaires de chaque dépense fiscale (PLF 2006–2026) ainsi que son état par édition (`etats`) et ses liens avec les évaluations préalables (`evaluations`).
+
+- **Clé** : `df:<numéro courant>` (avec `-<millésime>` si un numéro a été réutilisé pour une autre mesure). Une rupture coupe une suite lorsque l'intitulé diffère à plus de 50 %, qu'aucune `entite` juridique n'est commune, et qu'il y a un trou d'édition ou une année de création différente.
+- **Coût** (`grandeur: "cout"`) : on conserve tous les points (jusqu'à trois éditions par année : prévision N, révisée N+1, réalisation N+2). Avant 2020, la nature est déduite et prouvée dans `serie.json` (`en-tete` 2006–2008, `interpretee` 2009–2017, `texte` 2018–2019, `imprimee` depuis 2020).
+- **Bénéficiaires** (`grandeur: "beneficiaires"`) : un point par édition (année N-2, prouvée dans `serie.json`, `null` en 2006–2008) ; `categorie` normalisée (`menages`, `entreprises`, `entreprises-et-menages`, `locaux`, `parcelles`, `vehicules`) ; états `chiffre`, `non-determine`, `sans-nombre`, `vide`, `absent`.
+- **États** (`etats`) : vue homogène par édition (`perimetre` `depense-fiscale` ou `modalite-calcul` hors totaux, `impot`, `rubriques`, `finalite`, `mission`, `missions_subsidiaires`, `fiabilite`, `methode_chiffrage`, `changement_methode`, `norme_reference`, `creation`, `derniere_modification`, `fin_fait_generateur`, `fin_incidence_budgetaire`, `references`, `categorie_beneficiaires`).
+- **Liens `evaluations`** : relie chaque mesure aux articles `evaluation-prealable` par référence juridique commune (article entier cité par ≤ 5 mesures, ou subdivision unique) ou par numéro à 6 chiffres explicite.
+- **Référentiel** `referentiels/entites/correspondances-depenses-fiscales.json` : `renumerotations`, `ruptures`, `continuites`, `fusions`, `scissions`, `ecarts_reconnus` (chacun avec `source` et `pourquoi`).
+- **Anomalies** : `aberrant` (facteur ≥ 10 au-dessus de 5 M€, isolé dans sa fiche), `trou` (hors déclassements), `rupture-a-verifier`, `renumerotation-candidate`, `doublon`, `etat-autre`, `referentiel-introuvable`. Pour information : `revision-forte`, `rupture-regle`.
+
+### Indicateurs agrégés des dépenses fiscales (4 séries)
+
+Alimentées par les 4 schémas récapitulatifs du *Voies et moyens* tome II (PLF 2009–2026 ; 2006–2008 sans tableau agrégé et 2020 en images sont reconnus comme `trou-edition`) :
+
+| Série | Clé | Grandeurs |
+| --- | --- | --- |
+| `depenses-fiscales-par-impot` | `impot:<libellé>` (ou `impot:<impôt>/<ligne>`) | `cout` (N-2, N-1, N, au périmètre de l'édition N) |
+| `depenses-fiscales-par-mission` | `mission:<libellé>` | `cout` (N), `nombre`, `credits-paiement`, `ratio` ; pour N-2 : `cout` prévu/exécuté, `ecart-evolution-spontanee`, `ecart-changement-methode` |
+| `depenses-fiscales-par-fiabilite` | `fiabilite:<libellé>` | `nombre` |
+| `depenses-fiscales-plus-couteuses` | `df:<numéro courant>` | `cout` (N), `rang` |
+
+- **Référentiel** `referentiels/entites/indicateurs-depenses-fiscales.json` : `renommages`, `fusions`, `distinctes`, correspondances de rubriques (`impots.rubriques`), numéros imprimés faux (`plus_couteuses.numeros`), `ecarts_reconnus`.
+- **Contrôles** : `somme-impot` (somme des fiches rattachées, avec dernier chiffrage connu pour les fiches `nc`, tolérance ±0,5 par fiche), `rubrique-sans-ligne`, `total-impot-mission`, `ecart-fiche`, `numero-introuvable`, `renommage-candidat`, `trou-edition`, `annee-sans-preuve`.
+
+### `indicateurs-performance` et nomenclature budgétaire
+
+Série globale pour toutes les collections PAP/RAP (`pap-rap@2006`), alimentée par le schéma `indicateurs-performance` et son contexte (`famille.contexte`).
+
+- **Clé** : `ind:<programme|mission>:<slug>` (une courbe par sous-indicateur ; les indicateurs de mission qui reprennent un programme portent `repris_de`).
+- **Valeurs** : `etat` (`chiffre`, `vide`, `non-determine`, `non-connu`, `non-disponible`, `sans-objet`, `non-significatif`, `renvoi`, `seuil`, `intervalle`, `autre`), durées `HhMM` converties en heures décimales, `precision` (`provisoire`, `semi-definitif`, `estime`, `prevision`, `simulation`, `renvoi`, `autre`), `atteinte_cible` aux RAP récents. `nature_lue` vaut `imprimee` ou `interpretee`. Les `etats` gardent les liens `methodologie` et `analyse`.
+- **Référentiels** :
+  - `referentiels/entites/nomenclature-budgetaire.json` : programmes (`programme:PNNN`), anciens intitulés et rattachement aux missions (`mission:<slug>`), partagé entre `depenses-fiscales`, `indicateurs-performance` et `credits-budgetaires`.
+  - `referentiels/entites/correspondances-indicateurs-performance.json` : renommages, `migrations` programme/mission, `ecarts_reconnus`.
+- **Contrôles** : `rapprochement-pap-rap`, `migration-candidate`, `valeurs-non-lues` (motifs `etat: "autre"` contenant un chiffre, ≥ 5 occurrences).
+
+### `recettes-fiscales`
+
+Alimentée par le schéma `recettes-fiscales` et les enregistrements `recette-fiscale` (*Voies et moyens* tome I, PLF 2006–2027).
+
+- **Source des points** : `synthese` (ou, depuis 2023, `synthese-md` complétée par `sous-tableau` pour les lignes absentes de la synthèse), puis `ligne` (ou sous-sections en texte depuis 2023). Toutes les valeurs sont converties en `M€`.
+- **Clés** : `recette:<slug>` pour un agrégat de synthèse (`rd-` pour les remboursements, `-brut` en section A) ; `recette:ligne-<NNNN>` pour une ligne budgétaire à 4 chiffres.
+- **Référentiel** `referentiels/entites/correspondances-recettes-fiscales.json` : `renommages`, `changements_perimetre`, `ecarts_reconnus`.
+- **Contrôles** : `somme-recettes-fiscales`, `coherence-ligne-synthese`, `rupture-intitule`, `aberrant` / `revision-forte`, `etat-autre`.
+
+### `credits-budgetaires`
+
+Série globale pour toutes les collections PAP/RAP (`pap-rap@2006`), alimentée par le schéma `credits-par-action`.
+
+- **Source des points** : `programme-et-action` (missions, programmes, actions ; les sous-actions `NN-MM` des PAP depuis 2023 sont exclues pour rester homogène avec les RAP), complété par `programme-et-titre` (PAP) et `total-mission` (RAP) pour le total de mission, et par un lecteur de secours pour les actions regroupées du PAP 2006. Le détail par titre budgétaire (`titre` : `T2`, `T3`, `T5`, `T6`, `T7`, `hors-T2`) vient d'`action-et-titre`, complété par `premier-euro` en l'absence de présentation par titre ; un point sans `titre` vaut tous titres (ne pas additionner les deux).
+- **Clés** : `mission:<slug>`, `programme:PNNN`, `action:PNNN-NN`.
+- **Grandeurs et unité** : `ae` et `cp`, en euros exacts (`€`), `nature` (`prevision` ou `realisation`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `etat` (`chiffre`, `sans-objet`, `autre`).
+- **Référentiel** `referentiels/entites/correspondances-credits-budgetaires.json` : renommages, `changements_perimetre`, `ecarts_reconnus`.
+- **Contrôles** : `somme-actions-programme`, `somme-programmes-mission`, `point-double`, `rupture-intitule`, `etat-autre`.
