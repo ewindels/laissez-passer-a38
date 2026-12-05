@@ -223,7 +223,7 @@ L'étendue des cellules fusionnées en hauteur (une cellule PyMuPDF qui couvre p
 
 ## La lecture de la structure
 
-Un seul module (`parseur/structure.py`) lit la structure, une fois, après `make_table` et le recollement. Il lit dans cet ordre, et chaque lecture est une règle comptée (`lpa38 regles`) :
+*Fait (étape 2), dans `lpa38/structure.py`, après les corrections.* Un seul module lit la structure, une fois. Le plan d'origine, ci-dessous ; ce qui est fait est dans la docstring de `structure.py` et dans `docs/format.md` (section 10), et chaque écart dit sa lecture :
 
 1. **sous-lignes** : une rangée sans libellé, ou qui ne porte que la fin du libellé (minuscule, même x0 que la ligne précédente du libellé), et des montants dans les mêmes colonnes que la rangée du dessus ; le nom par le style de la légende de l'en-tête ;
 2. **rôles par le texte** : « Total », « Sous-total », « S/Total », « dont », « Écart », « en % », formules (« [4] = [1]+[3] ») ;
@@ -272,7 +272,7 @@ Ce qui sort de `controles.py` : `_formula_rows`, `_key_rows`, `_collapse`, `_pai
 
 - **`corrections/`** : les chemins actuels (`lignes[3][1]`, `colonnes[2]`) restent valables. Un calcul ou un chemin mal lu sur un seul document se corrige comme une cellule, dans la surcouche : `calculs[2].somme`, `rangees[6].chemin`.
 - **`diff-corpus`** : l'étape qui publie le tableau abstrait change tous les tableaux. `diff-corpus` doit résumer un champ ajouté (« 81 211 tableaux reçoivent `rangees` ») au lieu de le lister, puis, à partir de l'état accepté, montrer chaque changement de `rangees` ou de `calculs` comme un changement de cellule. La relecture se fait sur un tirage de tableaux, rendus à plat.
-- **Taille** : `rangees` répète le chemin des parents à chaque rangée. Environ 60 octets par rangée, soit +30 % sur `tableaux.jsonl` (116 Mo aujourd'hui) ; à mesurer à l'étape 4, et à réduire (chemin donné par le rang du parent) seulement si c'est gênant.
+- **Taille** : `rangees` répète le chemin des parents à chaque rangée. Environ 60 octets par rangée, soit +30 % sur `tableaux.jsonl` (116 Mo aujourd'hui) ; à mesurer à l'étape 3, et à réduire (chemin donné par le rang du parent) seulement si c'est gênant.
 - **`texte.md`** : rien ne change d'abord. Plus tard, et seulement si on le décide : totaux en gras, libellés des enfants en retrait, titre en légende.
 - **Site et API** : la forme à plat et le titre servent à chercher et télécharger un tableau. Les positions viendront de la couche structure le jour où le site surlignera une rangée.
 
@@ -281,15 +281,15 @@ Ce qui sort de `controles.py` : `_formula_rows`, `_key_rows`, `_collapse`, `_pai
 Chaque étape : `lpa38 build` complet, `lpa38 diff-corpus` lu en entier, `lpa38 accepter` après relecture, `lpa38 regles`, un commit.
 
 1. **Cellules à morceaux.** *Fait.* `Cellule` dans les passes et le recollement ; sortie inchangée ; invariants comptés (mesure plus haut).
-2. **Structure interne, contrôle en double.** `parseur/structure.py`. Le nouveau contrôle tourne à côté de l'ancien et affiche les deux comptes. Critère : sur tout le corpus, au moins autant de totaux vérifiés qu'aujourd'hui, et les écarts de RAP Défense répartis entre `structure` et `source`.
-3. **Le contrôle bascule.** L'ancien `totaux_tableaux` et ses lectures sortent de `controles.py`, `lecture_tableau` de `outils.py`. `_groupes` route par cause. Les signalements `source` devenus sans objet sont relus.
-4. **Le tableau abstrait publié.** `rangees`, `colonnes_chemins`, `calculs`, `titre` tiré de la légende ; forme à plat dans `lpa38 voir`. Le contrôle lit désormais `calculs`. `groupes` retiré (les rangées `groupe` le remplacent).
-5. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs. Rapprochement avec les données ouvertes de l'État pour les années où elles existent (couverture à relever d'abord).
-6. **Les schémas suivants**, un à la fois, par poids des nombres ou par besoin d'une série. Puis `docs/format.md` et `docs/parseur.md` à jour, et ce fichier supprimé.
+2. **Structure interne et contrôle qui somme.** *Fait, en une fois (sans faire tourner l'ancien contrôle à côté).* `lpa38/structure.py` (pas `parseur/` : il lit les cellules après les corrections) dit, pour chaque total, quelles rangées il somme (`calculs`, gardés dans le bloc, pas écrits). Il reprend les lectures de l'ancien contrôle, une par une et nommées, plus le niveau imprimé (code, retrait, gras, sur les morceaux), les rangées « Écart (…) » hors des sommes, « Total dépense constatée » hors des totaux. Pour chaque total, la lecture qui retombe dans le plus de colonnes ; les autres colonnes prennent la lecture qui y retombe (cellule fusionnée sur plusieurs colonnes), sinon la portée. `totaux_tableaux` ne fait plus que sommer, et donne à chaque écart sa lecture, ses rangées, sa forme et sa cause (`structure` ou `source`). `lecture_tableau` et `diagnostic_totaux` sont retirés ; `_groupes` et `resume` lisent la cause.
+   *Mesure, tout le corpus (146 documents)* : 119 635 totaux vérifiés au lieu de 108 481 ; 536 tableaux en écart au lieu de 629 (RAP Défense : 314 au lieu de 387), dont 450 de cause `structure` et 86 de cause `source` (RAP Défense : 258 et 56) ; 3 tableaux en écart qui ne l'étaient pas (2 relus : une cellule à deux montants fondus, un total de colonne vide), 96 qui ne le sont plus. Statuts : 2 documents montent (`plr-2010-rap-defense` brut → admis, `plf-2021-vm-t1` admis → conforme), aucun ne descend. Deux signalements `source` de RAP Recherche 2022 ne visaient plus un écart : le total est juste (somme des titres lue par niveau imprimé), c'est le détail d'un titre qui ne retombe pas ; ils visent désormais le tableau, sans contrôle. Limite connue : un écart aux cellules saines qui n'a pas la forme d'une faute de frappe est rangé `structure` (797 écarts de forme `autre`) ; une faute de la source de forme inhabituelle (« 7 000 001 ») part donc à un agent, qui la reconnaît.
+3. **Le tableau abstrait publié.** `rangees`, `colonnes_chemins`, `calculs`, `titre` tiré de la légende ; forme à plat dans `lpa38 voir`. Le contrôle lit désormais `calculs`. `groupes` retiré (les rangées `groupe` le remplacent).
+4. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs. Rapprochement avec les données ouvertes de l'État pour les années où elles existent (couverture à relever d'abord).
+5. **Les schémas suivants**, un à la fois, par poids des nombres ou par besoin d'une série. Puis `docs/format.md` et `docs/parseur.md` à jour, et ce fichier supprimé.
 
-Les étapes 1 à 3 ne publient rien de neuf : elles servent quel que soit le format choisi. On peut s'arrêter après la 3 et revoir la suite au vu des chiffres.
+Les étapes 1 et 2 ne publient rien de neuf : elles servent quel que soit le format choisi. On peut s'arrêter là et revoir la suite au vu des chiffres.
 
 ## À trancher
 
-1. Le format du tableau abstrait publié (`rangees` avec `chemin`, `ligne`, `agregat` ; `colonnes_chemins` ; `calculs` ; `titre`), avant l'étape 4.
-2. Où vivent les schémas : des fichiers déclarés (`referentiels/schemas/<famille>.json`, relus comme les correspondances) ou du code par collection, avant l'étape 5.
+1. Le format du tableau abstrait publié (`rangees` avec `chemin`, `ligne`, `agregat` ; `colonnes_chemins` ; `calculs` ; `titre`), avant l'étape 3.
+2. Où vivent les schémas : des fichiers déclarés (`referentiels/schemas/<famille>.json`, relus comme les correspondances) ou du code par collection, avant l'étape 4.

@@ -13,7 +13,7 @@ import re
 import sys
 import time
 
-from . import admission, controles, depot, outils, rapprochements, signalements, sortie
+from . import admission, depot, outils, rapprochements, signalements, sortie
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
 from .parseur import gabarits, source
@@ -91,9 +91,10 @@ def _groupes(ids, cat):
     touche le plus de documents au moins. Les éditions au point : `conforme` ou `admis`, même collection,
     millésimes les plus proches.
 
-    `totaux-tableaux` ne compte que les tableaux mal extraits (`outils.lecture_tableau`) : un document dont
-    les autres totaux sont fidèles au PDF n'a pas d'agent, il va à la revue de collection (dernière ligne)."""
-    groupes, fideles, causes = {}, [], collections.Counter()
+    `totaux-tableaux` ne compte que les tableaux dont un écart a pour cause la structure : un document dont
+    les autres écarts sont des fautes probables de la source n'a pas d'agent, il va à la revue de collection
+    (dernière ligne)."""
+    groupes, sources = {}, []
     for i in ids:
         v = _verification(cat[i])
         if not v or v["statut"] != "brut":
@@ -106,14 +107,13 @@ def _groupes(ids, cat):
                 continue
             detail = f"{m['defauts']}/{m['base']}" if m else "jamais admis"
             if c["nom"] == "totaux-tableaux" and m:
-                diag = _diagnostic_totaux(cat[i])
-                mal = [l for l, _ in diag.values() if l]
-                if len(diag) - len(mal):
-                    fideles.append((i, len(diag) - len(mal)))
+                causes = _causes_totaux(cat[i])
+                mal = [t for t, cause in causes.items() if cause == "structure"]
+                if len(causes) - len(mal):
+                    sources.append((i, len(causes) - len(mal)))
                 if not admission.au_dessus(c["nom"], (len(mal), m["base"])):
                     continue
-                causes.update(n for l in mal for n, k in zip(("sautes", "ailleurs", "colonnes"), l) if k)
-                detail = f"{len(mal)} mal extrait(s) sur {m['base']}"
+                detail = f"{len(mal)} tableau(x) à la structure en cause sur {m['base']}"
             groupes.setdefault(c["nom"], []).append((i, detail))
     out = []
     for nom, docs in sorted(groupes.items(), key=lambda g: (g[0] != "continuite-collection", -len(g[1]), g[0])):
@@ -124,26 +124,27 @@ def _groupes(ids, cat):
                        and (_verification(e) or {}).get("statut") in ("conforme", "admis"))
         out.append(f"Contrôle : `{nom}`. Documents au-dessus du seuil : "
                    + ", ".join(f"`{i}` ({d})" for i, d in docs) + "."
-                   + (" Seuls les tableaux mal extraits relèvent du parseur (`resume <doc-id>… --controle "
-                      "totaux-tableaux` les marque) : " + ", ".join(
-                          f"{causes[k]} avec {nom_}" for k, nom_ in (
-                              ("sautes", "des nombres du PDF sautés"), ("ailleurs", "des cellules absentes du PDF ou déplacées"),
-                              ("colonnes", "des cellules hors de leur colonne")) if causes[k]) + "."
+                   + (" Seuls les tableaux à la structure en cause relèvent du parseur (`resume <doc-id>… --controle "
+                      "totaux-tableaux` les marque, avec la lecture que la structure a faite de chaque total)."
                       if nom == "totaux-tableaux" else "")
                    + (" Éditions au point les plus proches : " + ", ".join(f"`{j}`" for _, j in prets[:3]) + "."
                       if prets else ""))
-    if fideles:
-        out.append("Sans agent, pour la revue de collection : totaux qui ne retombent pas mais fidèles au PDF "
-                   "(faute de la source à reconnaître, ou tableau que le contrôle lit mal) : "
-                   + ", ".join(f"`{i}` ({n})" for i, n in fideles) + ".")
+    if sources:
+        out.append("Sans agent, pour la revue de collection : totaux qui ne retombent pas, faute probable de la "
+                   "source (à vérifier sur le PDF, puis à reconnaître) : "
+                   + ", ".join(f"`{i}` ({n})" for i, n in sources) + ".")
     return out
 
 
-def _diagnostic_totaux(entry):
-    """{tableau: (lecture, forme)} des totaux qui ne retombent pas (`outils.diagnostic_totaux`)."""
+def _causes_totaux(entry):
+    """{tableau: cause} des totaux qui ne retombent pas (écarts non reconnus) : `structure` si l'un de ses
+    écarts a cette cause, sinon `source` (`controles.totaux_tableaux`)."""
     ctrl = json.load(open(os.path.join(doc_dir(entry), "controles.json")))
-    return outils.diagnostic_totaux(entry, ROOT, sortie.load_tables(doc_dir(entry)), ctrl.get("totaux", []),
-                                    controles.value)
+    out = {}
+    for e in ctrl.get("totaux", []):
+        if not e.get("reconnu"):
+            out[e["tableau"]] = "structure" if "structure" in (out.get(e["tableau"]), e["cause"]) else "source"
+    return out
 
 
 def _print_groupes(ids, cat):
@@ -229,6 +230,21 @@ def _nombre(x):
     return s[:-3] if s.endswith(",00") else s
 
 
+def _rangees(rs):
+    """Des rangs de rangées, en plages : [3, 4, 5, 9] -> « 3-5, 9 » (« p012-t3:4 » pour un autre tableau)."""
+    out, run = [], []
+    for r in rs + [None]:
+        if isinstance(r, int) and run and r == run[-1] + 1:
+            run.append(r)
+            continue
+        if run:
+            out.append(f"{run[0]}-{run[-1]}" if len(run) > 1 else str(run[0]))
+        run = [r] if isinstance(r, int) else []
+        if isinstance(r, str):
+            out.append(r)
+    return ", ".join(out)
+
+
 def _resume_controle(entry, nom, n_max):
     """Un contrôle d'un document : sa mesure et son seuil, puis ses défauts. `totaux-tableaux` : un tableau
     par ligne, avec l'intitulé de la ligne et l'en-tête de la colonne du premier écart ; `couverture-*` :
@@ -252,15 +268,15 @@ def _resume_controle(entry, nom, n_max):
     lines = []
     if nom == "totaux-tableaux":
         tables = sortie.load_tables(doc_dir(entry))
-        diag = _diagnostic_totaux(entry)
+        causes = _causes_totaux(entry)
         par = {}
         for e in ctrl.get("totaux", []):
             if not e.get("reconnu"):
                 par.setdefault(e["tableau"], []).append(e)
-        mal = sum(1 for l, _ in diag.values() if l)
-        print(f"  lecture : {mal} tableau(x) mal extrait(s) (le parseur), {len(diag) - mal} fidèle(s) au PDF "
-              "(faute de la source, ou tableau que le contrôle lit mal)")
-        for tid, es in sorted(par.items(), key=lambda p: diag.get(p[0], (None,))[0] is None):
+        mal = sum(1 for c in causes.values() if c == "structure")
+        print(f"  cause : {mal} tableau(x) à la structure en cause (le parseur), {len(causes) - mal} faute(s) "
+              "probable(s) de la source (à vérifier sur le PDF)")
+        for tid, es in sorted(par.items(), key=lambda p: causes[p[0]] != "structure"):
             t, e = tables.get(tid, {}), es[0]
             rows, cols = t.get("lignes", []), t.get("colonnes", [])
             row = rows[e["ligne"]] if e["ligne"] < len(rows) else []
@@ -270,9 +286,8 @@ def _resume_controle(entry, nom, n_max):
                          f"{e['total']} imprimé, {_nombre(e['somme'])} calculé ({e['termes']} termes)"
                          + (f" · {len(rows)} lignes, {len(t.get('en_tetes', []))} rangée(s) d'en-tête,"
                             f" pages {t['pages'][0]}-{t['pages'][-1]}" if len(t.get("pages", [])) > 1 else "")
-                         + (f" · {outils.dire_lecture(diag[tid][0])} · écart : {diag[tid][1]}"
-                            + (" (faute probable de la source)" if diag[tid][0] is None and diag[tid][1] in outils.SOURCE_PROBABLE
-                               else "") if tid in diag else ""))
+                         + f" · lecture : {e['lecture']}, rangées {_rangees(e['rangees'])} · écart : {e['forme']}"
+                         + f" · cause : {e['cause']}")
     elif nom.startswith("couverture-") and ctrl.get("couverture_par_page"):
         pages = sorted((p for p in ctrl["couverture_par_page"] if p["manquants"] or p["en_trop"]),
                        key=lambda p: -(p["manquants"] + p["en_trop"]))

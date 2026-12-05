@@ -178,7 +178,8 @@ def defauts_grille(rows, rect, body_lines):
       PyMuPDF coupé entre deux cellules, ou pris ailleurs) ;
     - `invariant-deux-montants` : une cellule porte deux montants imprimés à deux hauteurs (deux rangées lues en une) ;
     - `invariant-hors-colonne` : un montant imprimé hors de l'alignement des autres montants de sa colonne
-      (au moins trois), sans les recouvrir."""
+      (au moins trois), sans les recouvrir.
+    Une cellule en défaut le porte (`defaut`) : le contrôle `totaux-tableaux` en tire la cause d'un écart."""
     x0, y0, x1, y1 = rect
     cells = [c for r in rows for c in r if c]
     lues = {id(m.get("ligne", m)) for c in cells for m in morceaux(c)}
@@ -188,14 +189,19 @@ def defauts_grille(rows, rect, body_lines):
     chars = lambda t: sorted(ch for ch in t if not ch.isspace())
     compte("invariant-texte-hors-morceaux", sum(
         1 for c in cells if morceaux(c) and chars(c) != chars("".join(m["text"] for m in morceaux(c)))))
-    compte("invariant-deux-montants", sum(
-        1 for c in cells if len({round(m["bbox"][1]) for m in morceaux(c) if is_value(m["text"])}) >= 2))
+    for c in cells:
+        if len({round(m["bbox"][1]) for m in morceaux(c) if is_value(m["text"])}) >= 2:
+            c.defaut = "deux-montants"
+            compte("invariant-deux-montants")
     for j in range(max((len(r) for r in rows), default=0)):
-        xs = [(min(m["bbox"][0] for m in morceaux(c)), max(m["bbox"][2] for m in morceaux(c)))
+        xs = [(c, (min(m["bbox"][0] for m in morceaux(c)), max(m["bbox"][2] for m in morceaux(c))))
               for c in (r[j] for r in rows if j < len(r)) if c and is_value(c) and morceaux(c)]
         if len(xs) >= 3:
-            a, b = sorted(x[0] for x in xs)[len(xs) // 2], sorted(x[1] for x in xs)[len(xs) // 2]
-            compte("invariant-hors-colonne", sum(1 for x0_, x1_ in xs if x1_ < a - 1 or x0_ > b + 1))
+            a, b = sorted(x[0] for _, x in xs)[len(xs) // 2], sorted(x[1] for _, x in xs)[len(xs) // 2]
+            for c, (x0_, x1_) in xs:
+                if x1_ < a - 1 or x0_ > b + 1:
+                    c.defaut = "hors-colonne"
+                    compte("invariant-hors-colonne")
 
 
 def attach_units(body):

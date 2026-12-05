@@ -9,7 +9,7 @@ import shutil
 import pymupdf
 
 from . import __version__, admission, controles, coquilles, corrections, depot, collection, \
-    signalements, sortie
+    signalements, sortie, structure
 from .markdown import render_markdown
 from .parseur import gabarits, liens, page as generic, pipeline, recollement, source, titres, zones
 
@@ -206,9 +206,12 @@ def build(entry, root):
     rederiver = getattr(parser, "rederiver", None)
     coq = coquilles.appliquer(blocks, records, page_texts, rederiver)
     corr_res = corrections.apply(corr, blocks, records, rederiver)
-    for b in blocks:
-        if b["type"] == "tableau":
-            b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
+    tables = [b for b in blocks if b["type"] == "tableau"]
+    for b in tables:
+        b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
+    # La structure : quelles rangées somme chaque total, après les corrections (elle n'est pas écrite).
+    for k, b in enumerate(tables):
+        b["calculs"] = structure.calculs(tables, k)
     if hasattr(parser, "enregistrements"):
         # Enregistrements tirés des blocs, après les corrections : ils renvoient aux blocs publiés.
         records.extend(parser.enregistrements(blocks, entry["id"], warnings))

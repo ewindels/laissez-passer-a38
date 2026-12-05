@@ -39,7 +39,7 @@ Pour chaque document, la commande le construit (la construction corrige d'office
 
 > Contrôle : `<nom>`. Documents au-dessus du seuil : `<doc-id>` (<détail>), `<doc-id>` (<détail>)… Éditions au point les plus proches : `<doc-id>`.
 
-Pour `totaux-tableaux`, seuls comptent les tableaux **mal extraits** (leurs nombres ne sont pas ceux du PDF, ou pas à leur place) : un total fidèle au PDF qui ne retombe pas est une faute de la source, ou un tableau que le contrôle lit mal, et aucune règle du parseur n'y peut rien. La dernière ligne les liste, document par document, **sans agent** : ils restent `brut` et vont à la revue de collection.
+Pour `totaux-tableaux`, seuls comptent les tableaux dont un écart a pour cause la **structure** (une cellule mal extraite, ou un total que la structure ne sait pas lire) : un écart de cause `source` (cellules saines, forme d'une faute de frappe) est une faute probable de la source, et aucune règle du parseur n'y peut rien. La dernière ligne les liste, document par document, **sans agent** : ils restent `brut` et vont à la revue de collection.
 
 N'écris pas de script pour lire les statuts : la sortie d'`ingerer` les donne. Pour chaque groupe, lance **un** agent neuf, outil Agent, `subagent_type: "metteur-au-point"`, au premier plan, **l'un après l'autre** (deux agents en même temps se gêneraient dans `lpa38/`), avec ce message tel quel.
 
