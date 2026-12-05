@@ -75,7 +75,9 @@ Par document, un changement réécrit un fichier par document (146 aujourd'hui, 
 
 Pourquoi `tableaux.octets.json` à côté de `plan.json`, qui donne déjà les mêmes plages : `plan.json` pèse 460 Ko en médiane (900 Ko au plus). Le lire et le décoder à chaque requête est trop lourd pour un Worker. L'index des octets ne pèse que quelques dizaines de Ko.
 
-**Le Worker ne met rien en forme.** Il découpe, c'est tout : la mise en forme reste dans la construction (`sortie.write_tables`). Changer le format d'un tableau, c'est reconstruire et publier, sans redéployer le Worker. Il sert tout le bucket, avec `Range` et les en-têtes conditionnels, pour ne dépendre d'aucune règle de routage. Un seul chemin y est calculé. Coût : deux lectures R2 par tableau servi (0,36 $ le million) ; Workers est gratuit jusqu'à 100 000 requêtes par jour.
+**Une seule règle, pour les tableaux et les séries.** `<dossier>/<nom>/<id>.json` est la ligne de `<dossier>/<nom>.jsonl` dont `<dossier>/<nom>.octets.json` donne les octets (`{id: [debut, fin]}`). Elle sert `corpus/…/<doc-id>/tableaux/<id>.json` et `series/<serie>/entites/<clé>.json` (section 9). L'id s'écrit encodé, comme par `encodeURIComponent` : une clé de série contient `:` et parfois `/` (`impot:impot-sur-le-revenu/dont-credit-d-impot` → `impot%3Aimpot-sur-le-revenu%2Fdont-credit-d-impot.json`). Le Worker découpe le chemin avant de décoder l'id, pour qu'un `%2F` reste dans l'id. Sans index `<nom>.octets.json`, ou sans cet id dans l'index, le chemin est un objet ordinaire.
+
+**Le Worker ne met rien en forme.** Il découpe, c'est tout : la mise en forme reste dans la construction (`sortie.write_tables`, `series.ecrire`). Changer le format d'un tableau ou d'une série, c'est reconstruire et publier, sans redéployer le Worker. Il sert tout le bucket, avec `Range` et les en-têtes conditionnels, pour ne dépendre d'aucune règle de routage. Une seule règle y calcule un chemin. Coût : deux lectures R2 par ligne servie (0,36 $ le million), trois pour un `.json` ordinaire à au moins deux niveaux (l'index cherché en vain) ; Workers est gratuit jusqu'à 100 000 requêtes par jour.
 
 Ce qu'on accepte : c'est le seul code du projet qui tourne en ligne, et tout le domaine passe par lui. Il tient en une page et ne garde aucun état. `lpa38 servir` reproduit son comportement, pour le tester avant de le déployer.
 
@@ -651,18 +653,19 @@ Une série suit une donnée d'un document à l'autre. Elle n'est jamais saisie �
 
 ```
 series/<serie>/
-  serie.json         ce que vaut chaque colonne, édition par édition, et la preuve dans le PDF
-  mesures.jsonl      une ligne par entité suivie : clé, numéros, intitulés, éditions, trous, ruptures
-  points.jsonl       une ligne par point : clé, grandeur, année, nature, valeur, édition, source
-  etats.jsonl        (depenses-fiscales) une ligne par mesure et par édition : ses attributs, sous une forme commune
-  evaluations.jsonl  (depenses-fiscales) une ligne par lien (mesure, article d'évaluation préalable)
+  serie.json           ce que vaut chaque colonne, édition par édition, et la preuve dans le PDF ;
+                       `cles` : chaque clé, son intitulé courant et ses anciens intitulés, une par ligne
+  entites.jsonl        une ligne par entité suivie : clé, numéros, intitulés, éditions, ruptures ;
+                       `etats` (si la série en a), `evaluations` (depenses-fiscales), `points`
+  entites.octets.json  la plage d'octets de chaque ligne ; sert entites/<clé>.json
+  points.parquet       tous les points de la série, une colonne par champ
 ```
 
-Un fichier par sorte de contenu, pas un par clé (section 2) : un chiffre qui change bouge une ligne de `points.jsonl`. Un dossier n'a qu'un type de clé : un impôt, une mission ont chacun le leur (plus bas, « Les indicateurs agrégés »). Le fichier des entités s'appelle `mesures.jsonl` pour la série `depenses-fiscales`, `entites.jsonl` pour les autres.
+Les mêmes quatre fichiers pour chaque série, écrits par `lpa38/series/__init__.py` (`ecrire`). **Une adresse par clé, pas un fichier par clé** (section 2, « Servir un tableau ») : `series/<serie>/entites/<clé>.json`, clé encodée, est la ligne de l'entité, lue par un simple GET. C'est la question la plus courante (une entité dans le temps), et une ligne pèse quelques dizaines de Ko. `cles`, dans `serie.json`, sert à trouver la clé ; `adresse_entite` rappelle comment l'écrire. `points.parquet` sert aux questions sur toutes les clés à la fois (une année, un classement), en SQL. Dans une ligne, les `etats` et `evaluations` gardent l'ordre de la construction, les `points` sont rangés par année, grandeur, nature, référence, édition ; aucun ne redit la `cle`, que porte la ligne. Un dossier n'a qu'un type de clé : un impôt, une mission ont chacun le leur (plus bas, « Les indicateurs agrégés »).
 
 ### La série `depenses-fiscales`
 
-Le coût de chaque dépense fiscale, et son nombre de bénéficiaires, d'une édition des *Voies et moyens* tome II à l'autre (PLF 2006 à 2026). Une ligne de `mesures.jsonl` :
+Le coût de chaque dépense fiscale, et son nombre de bénéficiaires, d'une édition des *Voies et moyens* tome II à l'autre (PLF 2006 à 2026). Une ligne de `entites.jsonl`, sans ses `etats`, `evaluations` et `points` :
 
 ```json
 {"serie": "depenses-fiscales", "cle": "df:110256",
@@ -673,7 +676,7 @@ Le coût de chaque dépense fiscale, et son nombre de bénéficiaires, d'une éd
  "intitules": [{"intitule": "Réduction d’impôt sur le revenu à raison des investissements dans le logement social et intermédiaire …", "editions": [2010]}, …]}
 ```
 
-Les trois points de l'année 2024 dans `points.jsonl` (valeurs lues dans les éditions 2024, 2025 et 2026) :
+Les trois points de l'année 2024 (valeurs lues dans les éditions 2024, 2025 et 2026), avec leur `cle` comme dans `points.parquet` ; dans `points` de la ligne de l'entité, ils ne la redisent pas :
 
 ```json
 {"cle": "df:110256", "grandeur": "cout", "annee": 2024, "nature": "prevision",   "nature_lue": "imprimee", "etat": "chiffre", "valeur": 17, "brut": "17", "unite": "M€", "edition": "plf-2024-vm-t2", "millesime": 2024, "numero": "110256", "source": "plf-2024-vm-t2#p066-t2"}
@@ -698,7 +701,7 @@ N-2 vaut `realisation`, N-1 et N `prevision`. Pour 2009 à 2017, c'est une **int
 
 ### Le nombre de bénéficiaires
 
-Chaque fiche donne un point de grandeur `beneficiaires`, dans le même `points.jsonl` :
+Chaque fiche donne un point de grandeur `beneficiaires`, parmi les mêmes `points` :
 
 ```json
 {"cle": "df:100101", "grandeur": "beneficiaires", "annee": 2022, "nature": null, "annee_lue": "texte", "etat": "chiffre", "valeur": 124000, "brut": "124 000 Ménages", "unite": "Ménages", "categorie": "menages", "edition": "plf-2024-vm-t2", "millesime": 2024, "numero": "100101", "source": "plf-2024-vm-t2#p052-b07"}
@@ -719,10 +722,10 @@ Chaque fiche donne un point de grandeur `beneficiaires`, dans le même `points.j
 
 ### L'état d'une mesure, édition par édition
 
-`etats.jsonl` a une ligne par mesure et par édition : ce que la fiche imprime, sous une forme commune d'une édition à l'autre. Il est fait pour croiser les éditions sans relire 21 fichiers d'enregistrements.
+`etats`, dans la ligne de chaque mesure, a un état par édition : ce que la fiche imprime, sous une forme commune d'une édition à l'autre. Il est fait pour croiser les éditions sans relire 21 fichiers d'enregistrements.
 
 ```json
-{"cle": "df:100101", "millesime": 2024, "edition": "plf-2024-vm-t2", "numero": "100101", "perimetre": "depense-fiscale",
+{"millesime": 2024, "edition": "plf-2024-vm-t2", "numero": "100101", "perimetre": "depense-fiscale",
  "intitule": "Déduction des versements effectués en vue de la retraite mutualiste du combattant",
  "impot": {"cle": "impot:impot-sur-le-revenu", "libelle": "Impôt sur le revenu"},
  "rubriques": ["Impôt sur le revenu", "Déductions et abattements pratiqués sur le revenu global", "Déductions"],
@@ -737,7 +740,7 @@ Chaque fiche donne un point de grandeur `beneficiaires`, dans le même `points.j
  "categorie_beneficiaires": "menages", "observations": null, "source": "plf-2024-vm-t2#p052-b05"}
 ```
 
-- **`perimetre`** : `depense-fiscale`, ou `modalite-calcul` pour une fiche de l'annexe « Chiffrages des mesures considérées comme des modalités de calcul de l'impôt » (PLF 2009 à 2019). Une modalité n'est pas une dépense fiscale : elle est hors des totaux. Ses points de coût et de bénéficiaires portent aussi `"perimetre": "modalite-calcul"` (le champ n'existe que sur eux), et la mesure liste ces éditions (`mesures.jsonl`, `modalite_calcul`). Aux PLF 2006 à 2008, les modalités sont des tableaux ; depuis le PLF 2020, des lignes grisées de la table de correspondance : jamais des fiches.
+- **`perimetre`** : `depense-fiscale`, ou `modalite-calcul` pour une fiche de l'annexe « Chiffrages des mesures considérées comme des modalités de calcul de l'impôt » (PLF 2009 à 2019). Une modalité n'est pas une dépense fiscale : elle est hors des totaux. Ses points de coût et de bénéficiaires portent aussi `"perimetre": "modalite-calcul"` (le champ n'existe que sur eux), et la mesure liste ces éditions (`modalite_calcul`). Aux PLF 2006 à 2008, les modalités sont des tableaux ; depuis le PLF 2020, des lignes grisées de la table de correspondance : jamais des fiches.
 - **`impot`** : `libelle`, la première rubrique imprimée (la casse varie d'une édition à l'autre) ; `cle`, la ligne de `depenses-fiscales-par-impot` qui reçoit la fiche, comme le contrôle `somme-impot` : la rubrique la plus fine qui est une ligne, ou la correspondance du référentiel, renommages suivis jusqu'au dernier libellé. `cle` vaut null quand aucune ligne ne convient : 162 états des PLF 2006 à 2008 (« Impôts locaux » sans sous-rubrique, « Autres impôts directs », « Autres droits indirects »). `impot` vaut null pour une modalité : l'annexe n'imprime que la sous-rubrique.
 - **`mission`** : la mission principale. `cle` est celle de `depenses-fiscales-par-mission`, renommages suivis. Le référentiel relie aussi les missions des PLF 2006 à 2008 (réorganisations de 2008 et 2009, lues sur les fiches). `programme` vaut null aux PLF 2006 à 2008, qui n'impriment pas le code. `missions_subsidiaires` : même forme (PLF 2006 à 2019).
 - **`fiabilite`** : `tres-bonne`, `bonne`, `ordre-de-grandeur` ; le masculin des PLF 2006 à 2008 (« bon ») est ramené au féminin. null quand la fiche ne l'imprime pas.
@@ -745,18 +748,18 @@ Chaque fiche donne un point de grandeur `beneficiaires`, dans le même `points.j
 - **`changement_methode`** : `true` quand la fiche signale un changement de méthode de chiffrage (PLF 2008 : « Oui » ; PLF 2009 à 2019 : le libellé seul ; depuis le PLF 2020 : « x »), `false` sinon, null aux PLF 2006 et 2007 (« Depuis le PLF 2008, les dépenses concernées … sont signalées »).
 - **`fin_fait_generateur`**, **`fin_incidence_budgetaire`** : `{annee, bornee}`. « non borné », « dépense fiscale non-bornée » donnent `bornee: false`. Une forme non lue garde son `brut`, avec `bornee: null` (« NB », non défini dans le texte).
 - **`creation`**, **`derniere_modification`** : l'année, ou null.
-- **`categorie_beneficiaires`** : celle du point `beneficiaires` de la même édition. Le nombre reste dans `points.jsonl`.
+- **`categorie_beneficiaires`** : celle du point `beneficiaires` de la même édition. Le nombre reste dans les `points`.
 
 Rien n'y est interprété au-delà de la forme : `methode_chiffrage` et `norme_reference` restent le texte imprimé (« données DGI » aux PLF 2006 à 2008, « données déclaratives fiscales » ensuite : on ne les identifie pas).
 
 ### Liens avec les évaluations préalables
 
-`evaluations.jsonl` relie chaque dépense fiscale (`cle`) aux articles des évaluations préalables (`plf/evaluations-prealables`) qui la créent ou la modifient, par deux motifs déterministes tirés des enregistrements `evaluation-prealable` :
+`evaluations`, dans la ligne de chaque dépense fiscale, la relie aux articles des évaluations préalables (`plf/evaluations-prealables`) qui la créent ou la modifient, par deux motifs déterministes tirés des enregistrements `evaluation-prealable` :
 - **référence juridique** (`type: "reference"`) : un article `cgi:`, `cibs:` ou `cdouanes:` modifié, créé ou abrogé dans le dispositif ou la section `3.2` qui correspond à une fiche de la mesure sur l'article entier (dès lors qu'au plus 5 mesures du corpus le citent, ce qui écarte les articles-conteneurs comme `cgi:81`, `cgi:223-O`, `cgi:157`, `cgi:261`), ou sur un article subdivisé lorsqu'une seule mesure du corpus le cite ;
 - **numéro de dépense fiscale** (`type: "numero"`) : un numéro à 6 chiffres explicitement cité dans les sections `3.2`, `4.2.1` ou `4.3`, résolu vers sa clé au millésime de l'évaluation.
 
 ```json
-{"cle": "df:200302", "millesime": 2015, "edition": "plf-2015-ep", "numero": "44", "article": "Article 44",
+{"millesime": 2015, "edition": "plf-2015-ep", "numero": "44", "article": "Article 44",
  "intitule": "Taux majoré de crédit d’impôt recherche en faveur des entreprises exposant des dépenses de recherche dans les départements d’outre-mer",
  "motifs": [{"type": "reference", "entite": "cgi:244-quater-B", "zones": ["dispositif", "3.2"], "source": "plf-2015-ep#p255-y229"}],
  "sources": {"titre": "plf-2015-ep#p255-y129", "dispositif": "plf-2015-ep#p255-y229", "incidences_budgetaires": "plf-2015-ep#p257-y298", "tableaux_incidences": ["plf-2015-ep#p257-t330"]}}
@@ -799,7 +802,7 @@ Chaque anomalie se traite comme une autre erreur (section 11) : un défaut de le
 
 ### Les indicateurs agrégés
 
-Chaque édition depuis le PLF 2009 imprime, dans sa présentation générale, des tableaux récapitulatifs. Leur intitulé et leurs colonnes changent d'une édition à l'autre : on les reconnaît à leurs colonnes, sans nommer de document (`lpa38/series/agregats.py`, `famille`), et seulement avant la première fiche. Chaque famille donne une série, dans son dossier (`serie.json`, `entites.jsonl`, `points.jsonl`) :
+Chaque édition depuis le PLF 2009 imprime, dans sa présentation générale, des tableaux récapitulatifs. Leur intitulé et leurs colonnes changent d'une édition à l'autre : on les reconnaît à leurs colonnes, sans nommer de document (`lpa38/series/agregats.py`, `famille`), et seulement avant la première fiche. Chaque famille donne une série, dans son dossier :
 
 | Série | Famille de tableaux (colonnes) | Clé | Grandeurs |
 | --- | --- | --- | --- |
@@ -823,7 +826,7 @@ Un écart se règle comme une autre anomalie : un défaut de lecture devient une
 
 ### La série `indicateurs-performance` et la nomenclature budgétaire
 
-Les indicateurs de performance des PAP et des RAP (parseur `pap-rap@2006`) nourrissent une série globale unique `series/indicateurs-performance/` (`serie.json`, `entites.jsonl`, `points.jsonl`, `etats.jsonl`), filtrable par mission et par programme :
+Les indicateurs de performance des PAP et des RAP (parseur `pap-rap@2006`) nourrissent une série globale unique `series/indicateurs-performance/` (avec `etats`), filtrable par mission et par programme :
 
 - **Clé d'un sous-indicateur** : `ind:<programme|mission>:<slug>`, où `<programme>` est `p150`, `p172`… (ou le slug de la mission au niveau mission) et `<slug>` le libellé normalisé du sous-indicateur. Une clé correspond à une courbe unitaire (prévisions/cibles PAP face aux réalisations RAP).
 - **Nomenclature budgétaire partagée** : `referentiels/entites/nomenclature-budgetaire.json` recense les programmes (`programme:P150`, `programme:P172`…), leurs anciens intitulés et leur mission (`mission:<slug>`, sans dupliquer les renommages de missions de `indicateurs-depenses-fiscales.json`). Les séries `depenses-fiscales` et `indicateurs-performance` partagent ainsi les mêmes clés de mission et de programme.
@@ -835,7 +838,7 @@ Les indicateurs de performance des PAP et des RAP (parseur `pap-rap@2006`) nourr
 
 ### La série `recettes-fiscales`
 
-Les recettes fiscales de l'État extraites des 22 éditions de *Voies et moyens* tome I (PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`) nourrissent `series/recettes-fiscales/` (`serie.json`, `entites.jsonl`, `points.jsonl`, `etats.jsonl`) :
+Les recettes fiscales de l'État extraites des 22 éditions de *Voies et moyens* tome I (PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`) nourrissent `series/recettes-fiscales/` (avec `etats`) :
 
 - **Clés** : `recette:<slug>` pour un agrégat de synthèse (renommages suivis : `recette:recettes-fiscales-nettes`, `recette:impot-net-sur-le-revenu`, `recette:impot-net-sur-les-societes`, `recette:taxe-sur-la-valeur-ajoutee-nette`, `recette:accises-sur-les-energies-nettes`, etc.), et `recette:ligne-<NNNN>` pour une ligne budgétaire à 4 chiffres (`recette:ligne-1406` ISF/IFI, `recette:ligne-1706` droits de succession, `recette:ligne-1705` donations, etc.).
 - **Unité et natures** : toutes les valeurs sont converties en `M€` (`brut` et `unite_brut` conservent l'unité imprimée) ; `nature` distingue `realisation` (`reference: "execution"`) et `prevision` (`reference`: `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`).
@@ -848,7 +851,7 @@ Les recettes fiscales de l'État extraites des 22 éditions de *Voies et moyens*
 
 ### La série `credits-budgetaires`
 
-Les crédits budgétaires (`credit-budgetaire`) extraits de toutes les collections PAP et RAP (`pap-rap@2006`) nourrissent une série globale unique `series/credits-budgetaires/` (`serie.json`, `entites.jsonl`, `points.jsonl`, `etats.jsonl`), filtrable par mission, programme et action :
+Les crédits budgétaires (`credit-budgetaire`) extraits de toutes les collections PAP et RAP (`pap-rap@2006`) nourrissent une série globale unique `series/credits-budgetaires/` (avec `etats`), filtrable par mission, programme et action :
 
 - **Clés** (alignées sur `nomenclature-budgetaire.json`, `depenses-fiscales` et `indicateurs-performance`) : `mission:<slug>`, `programme:PNNN`, `action:PNNN-NN`.
 - **Grandeurs, natures et unité** : `grandeur` vaut `ae` (autorisations d'engagement) ou `cp` (crédits de paiement) ; `unite` vaut `€` (euros exacts) ; `nature` distingue `prevision` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`) et `realisation` (`execution`). Chaque point porte son ancre PDF exacte `doc-id#pXXX-tYYY`.

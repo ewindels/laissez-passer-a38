@@ -1,6 +1,6 @@
 # Schémas et séries : proposition
 
-*Proposition, pas encore dans le code. Elle prend la suite de l'étape 6 de `docs/structure-tableaux.md` (« les schémas suivants »). Quand une étape est faite, son contenu passe dans `docs/format.md` (sections 2, 7, 8, 9) et `docs/parseur.md`, et sort d'ici. Ce fichier disparaît avec la dernière étape.*
+*Proposition. L'étape 1 est faite ; les suivantes ne sont pas encore dans le code. Elle prend la suite de l'étape 6 de `docs/structure-tableaux.md` (« les schémas suivants »). Quand une étape est faite, son contenu passe dans `docs/format.md` (sections 2, 7, 8, 9) et `docs/parseur.md`, et sort d'ici. Ce fichier disparaît avec la dernière étape.*
 
 ## Le problème
 
@@ -48,6 +48,8 @@ Effet de bord utile : un point de série tiré d'un schéma porte la clé de son
 
 ## Servir une série comme un tableau
 
+*Fait (étape 1) ; le format publié est dans `docs/format.md`, sections 2 et 9. Ci-dessous, la proposition telle qu'écrite avant.*
+
 Les questions d'un agent, et la forme qui y répond :
 
 | Question | Exemple | Forme |
@@ -78,6 +80,8 @@ series/<serie>/
 Chaque étape : `lpa38 build`, `lpa38 series --anomalies`, la sortie comparée à l'état d'avant (`diff-corpus` pour `corpus/`, et une comparaison des points pour `series/`), relue en entier, puis un commit. Chaque étape dit ce qu'elle retire.
 
 1. **Servir les séries par clé.** Indépendante des autres, et la plus visible. Chaque série écrit `entites.jsonl` (une ligne par entité, avec ses états et ses points), `entites.octets.json` et `points.parquet`. Le Worker et `lpa38 servir` prennent la règle générale. `llms.txt` annonce `entites/<clé>.json`. *Retire* `points.jsonl`, `etats.jsonl`, `mesures.jsonl`, `evaluations.jsonl`. *Vérifie* : même ensemble de points, clé par clé ; chaque clé servie retombe sur sa ligne.
+
+   *Fait.* L'écriture est commune aux huit séries (`lpa38/series/__init__.py`, `ecrire`, 96 lignes) ; chaque constructeur l'appelle au lieu d'écrire ses fichiers. Le Worker et `lpa38 servir` n'ont plus qu'une règle (`<dossier>/<nom>/<id>.json`), qui sert aussi les tableaux. `serie.json` gagne `cles` (une clé par ligne) et `adresse_entite`. *Mesure* : 3 313 clés en tout ; même ensemble de points, clé par clé, dans les huit séries (147 423 points), mêmes états, entités et liens d'évaluation ; `points.parquet` redonne les mêmes points ; `lpa38 series --anomalies` inchangé ; chaque `entites/<clé>.json` servi (Worker sous Node, et `lpa38 servir`) égale sa ligne, `impot:impot-sur-le-revenu/dont-credit-d-impot` compris. Une ligne pèse, en médiane / au plus : 26 / 67 Ko (`depenses-fiscales`), 21 / 36 Ko (`recettes-fiscales`), 49 / 111 Ko (`credits-budgetaires`), 10 / 152 Ko (`indicateurs-performance`). `points.jsonl` pesait 12,6 Mo pour `depenses-fiscales` et 36,4 Mo pour `indicateurs-performance` (le tableau du début inverse les deux) ; `points.parquet` pèse 328 Ko et 379 Ko. Les huit dossiers passent de 94,7 à 82,1 Mo. Ce qui pèse : la liste des clés, 355 Ko dans `serie.json` pour `depenses-fiscales` et 370 Ko pour `indicateurs-performance` (intitulés longs et anciens intitulés) ; lisible par un GET, mais au-delà de ce que gardent certains outils de lecture web. Le site ne change que deux mentions de fichier.
 2. **Les tableaux récapitulatifs du VM tome II en schémas.** Les cinq familles d'`agregats.py` (`par-impot`, `par-mission`, `ecart-mission`, `plus-couteuses`, `par-fiabilite`) deviennent des fichiers de `referentiels/schemas/`. `indicateurs.py` lit leurs lignes au lieu des tableaux. *Retire* la reconnaissance et la lecture d'`agregats.py`, et le second sens de « famille ». *Vérifie* : les quatre séries `depenses-fiscales-par-*` identiques. Risque : une partie de leur lecture vient d'ailleurs que du tableau (l'année prouvée par le paragraphe qui précède, la nature lue dans la grille des fiches de la même édition). Si le format des schémas ne sait pas le dire, on l'étend, mais seulement de ce qu'au moins deux familles demandent ; le reste reste dans la série.
 3. **Les crédits sans enregistrement.** La série `credits-budgetaires` lit les lignes du schéma `credits-par-action`. *Retire* `_credit_records` et `extraire_credits` (`pap_rap.py`), et le type d'enregistrement `credit-budgetaire` (`docs/format.md`, section 8). *Vérifie* : les 25 412 points retrouvés, ou chaque écart relu. À trancher avant (plus bas) : quelle forme nourrit quel point.
 4. **Les indicateurs de performance en schéma.** Un schéma `indicateurs-performance` pour les tableaux d'indicateurs des PAP et RAP. *Retire* `_parse_sous_indicateurs` et ses aides (`pap_rap.py`), et le type `indicateur-performance`. *Vérifie* : la série identique, ou chaque écart relu.

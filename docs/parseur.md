@@ -151,6 +151,7 @@
 | Besoin | Où |
 | --- | --- |
 | Commande `series` (recalcul de toutes les séries, `--anomalies`, `--serie`, `--type`) | `__main__.py` (`cmd_series`) |
+| Écriture commune de toute série (`ecrire`) : `serie.json` et sa liste de clés, `entites.jsonl` (une ligne par entité, avec `etats`, `evaluations`, `points` ; `ordre_point`), `entites.octets.json`, `points.parquet` ; servir `<dossier>/<nom>/<id>.json` depuis `<nom>.octets.json` (`depot.servir`, `resolve_ligne` ; en ligne, `worker/index.js`) | `series/__init__.py`, `depot.py`, `worker/index.js` |
 | Série `depenses-fiscales` : lecture des éditions (`charger`), identité et ruptures (`rupture_regle`, `diverge`), clés, points, natures avant 2020 (`NATURES`, `regime`), bénéficiaires (`BENEFICIAIRES`, `point_beneficiaires`, `categorie`), état par édition (`etat`, `modalite`, `_fin`, `_changement_methode`), liens avec les évaluations préalables (`charger_evaluations`, `entite_article_base`, `lier_evaluations`), écriture (`ecrire`) | `series/depenses_fiscales.py` |
 | Anomalies : `aberrants` (isolé ou `revision-forte`), trous, `renumerotations_candidates` ; écarts reconnus par le référentiel (`reconnaitre`) | `series/depenses_fiscales.py` |
 | Renumérotations, ruptures, continuités, fusions, scissions, écarts reconnus (écrits à la main, avec leur source) | `referentiels/entites/correspondances-depenses-fiscales.json` |
