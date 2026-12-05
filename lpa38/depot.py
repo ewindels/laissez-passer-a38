@@ -201,6 +201,8 @@ def servir(root, host="127.0.0.1", port=8787):
     import re
     import urllib.parse
 
+    from . import sortie
+
     main = main_root(root)
     ref = ref_root(root)
     site_dir = os.path.join(root, "dist", "site")
@@ -224,13 +226,27 @@ def servir(root, host="127.0.0.1", port=8787):
             p = os.path.join(p, "index.html")
         return p if os.path.isfile(p) else None
 
+    def resolve_table(url_path):
+        """`corpus/…/<doc-id>/tableaux/<id>.json`, que rien ne stocke : sa ligne de `tableaux.jsonl`, lue
+        par ses octets dans `tableaux.octets.json`, comme le fait le Worker (`worker/index.js`). Rend
+        (chemin, début, taille), ou None."""
+        rel = urllib.parse.unquote(url_path.split("?", 1)[0]).lstrip("/")
+        m = re.match(r"^(corpus/.+)/tableaux/([^/]+)\.json$", rel)
+        idx = m and resolve_path(f"/{m.group(1)}/{sortie.OCTETS}")
+        if not idx:
+            return None
+        plage = json.load(open(idx)).get(m.group(2))
+        return plage and (os.path.join(os.path.dirname(idx), sortie.TABLES), plage[0], plage[1] - plage[0])
+
     class Handler(http.server.BaseHTTPRequestHandler):
         def _send(self, head_only=False):
             p = resolve_path(self.path)
+            base, size = 0, p and os.path.getsize(p)
+            if not p and (t := resolve_table(self.path)):
+                p, base, size = t
             if not p:
                 self.send_error(404)
                 return
-            size = os.path.getsize(p)
             ctype = mimetypes.guess_type(p)[0] or ("text/plain; charset=utf-8" if p.endswith((".jsonl", ".md", ".txt")) else "application/octet-stream")
             if p.endswith((".json", ".jsonl")):
                 ctype = "application/json; charset=utf-8"
@@ -261,7 +277,7 @@ def servir(root, host="127.0.0.1", port=8787):
             if head_only:
                 return
             with open(p, "rb") as f:
-                f.seek(start)
+                f.seek(base + start)
                 rem = length
                 while rem > 0:
                     chunk = f.read(min(65536, rem))

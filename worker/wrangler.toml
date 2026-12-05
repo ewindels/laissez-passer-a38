@@ -1,0 +1,12 @@
+# Le Worker qui sert le bucket public (index.js). Déploiement : `npx wrangler deploy`, depuis ce dossier.
+name = "lpa38"
+main = "index.js"
+compatibility_date = "2025-01-01"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "lpa38"
+
+# Le domaine public : on le retire du bucket (R2 > Settings > Custom Domains), puis on le donne au Worker.
+# Sans domaine, le Worker répond sur <name>.<compte>.workers.dev.
+# routes = [{ pattern = "<domaine public>", custom_domain = true }]

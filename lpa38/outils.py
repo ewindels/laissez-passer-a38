@@ -181,7 +181,9 @@ def _contenu(b, tables):
     """Le bloc sans sa place (id, bbox), avec son tableau : ce qui doit rester stable."""
     c = {k: v for k, v in b.items() if k not in ("id", "bbox")}
     if b["type"] == "tableau":
-        t = {k: v for k, v in tables.get(b["id"], {}).items() if k not in ("id", "bbox")}
+        # `doc` et `observations` se déduisent du reste du tableau (et du contrôle des totaux) : leur
+        # changement se lit déjà dans les autres champs.
+        t = {k: v for k, v in tables.get(b["id"], {}).items() if k not in ("id", "bbox", "doc", "observations")}
         c = {k: v for k, v in c.items() if k not in t}  # un champ du tableau ne se lit qu'une fois
         c["_tableau"] = t
     return c

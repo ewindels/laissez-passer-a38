@@ -333,8 +333,7 @@ def build(entry, root):
         if b.get("unite_bbox"):
             t["unite_position"] = b["unite_bbox"]
         tables.append(t)
-    table_offsets = sortie.write_tables(out, tables)
-    sortie.write_table_files(out, entry["id"], tables, tot_ecarts)
+    table_offsets = sortie.write_tables(out, entry["id"], tables, tot_ecarts)
     if records:
         with open(os.path.join(out, "enregistrements.jsonl"), "w") as f:
             for r in records:

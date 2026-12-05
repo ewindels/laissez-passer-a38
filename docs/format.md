@@ -39,8 +39,8 @@ corpus/
       document.json      métadonnées, provenance, état de vérification
       blocs.jsonl        source canonique : un bloc de texte par ligne
       texte.md           vue Markdown, générée depuis les blocs
-      tableaux.jsonl     un tableau structuré par ligne (cellules, en-têtes, position)
-      tableaux/<id>.json un fichier par tableau : le même tableau, et ses observations (lu par un simple GET)
+      tableaux.jsonl     un tableau par ligne : cellules, en-têtes, position, et ses observations
+      tableaux.octets.json la plage d'octets de chaque ligne de tableaux.jsonl ; sert tableaux/<id>.json
       enregistrements.jsonl données structurées propres au type de document (optionnel)
       plan.json          carte légère du document : sections, tableaux et plages d'octets UTF-8 (HTTP Range)
       controles.json     détail des contrôles : couverture page par page, écarts, règles appliquées
@@ -57,7 +57,29 @@ signalements/
 
 `corpus/` et `series/` sont entièrement générés : on n'y modifie rien à la main. Ce que les humains écrivent (corrections, écarts reconnus, signalements, référentiels) vit à côté dans git, et survit à chaque reconstruction.
 
-Les sorties générées (`corpus/`, `series/`, site HTML) et les PDF (`archive/`) sont publiés dans un même stockage objet (Cloudflare R2, synchronisé par `lpa38 sync` / `lpa38 publier`). Git ne garde que le code, les fichiers écrits à la main, et **`etat-corpus.jsonl`** (une ligne par document et par série : statut, avertissements, empreinte SHA-256). Chaque poste garde un miroir local de référence (`.cache/ref/`), contre lequel `lpa38 diff-corpus` vérifie chaque modification du parseur (section 11). Un fichier par sorte de contenu, sauf les tableaux : un agent lit un tableau par un simple GET (beaucoup d'outils de lecture web ne savent pas envoyer d'en-tête `Range`), d'où un fichier par tableau à côté de `tableaux.jsonl`. Le CSV de chaque tableau est généré côté client depuis le HTML.
+Les sorties générées (`corpus/`, `series/`, site HTML) et les PDF (`archive/`) sont publiés dans un même stockage objet (Cloudflare R2, synchronisé par `lpa38 sync` / `lpa38 publier`). Git ne garde que le code, les fichiers écrits à la main, et **`etat-corpus.jsonl`** (une ligne par document et par série : statut, avertissements, empreinte SHA-256). Chaque poste garde un miroir local de référence (`.cache/ref/`), contre lequel `lpa38 diff-corpus` vérifie chaque modification du parseur (section 11). Un fichier par sorte de contenu. Le CSV de chaque tableau est généré côté client depuis le HTML.
+
+### Servir un tableau
+
+Un agent lit un tableau par un simple GET, à `corpus/<collection>/<doc-id>/tableaux/<id>.json` (`fichier` dans `plan.json`). Beaucoup d'outils de lecture web n'envoient pas d'en-tête `Range`. Ils ne peuvent pas lire `tableaux.jsonl` en entier : 4,9 Mo en moyenne par document, trop pour leur contexte. Certains résument aussi une grande page, ce qui abîme les nombres. Chaque tableau a donc son adresse.
+
+**Une adresse par tableau, pas un fichier par tableau.** Rien n'est stocké à cette adresse. La ligne du tableau dans `tableaux.jsonl` est exactement la réponse : `doc`, le tableau, ses observations (section 7). `tableaux.octets.json` donne la plage d'octets de chaque ligne. Le Worker Cloudflare de `worker/` lit cette plage dans R2 et la rend telle quelle. `lpa38 servir` fait la même chose en local.
+
+Pourquoi pas un fichier par tableau :
+
+- **Le nombre de fichiers.** 81 163 tableaux aujourd'hui, environ 800 000 avec toutes les RAP et tous les PAP. Un changement de format, ou une règle du parseur qui touche tous les tableaux, réécrit chaque fichier.
+- **Le coût d'une écriture.** R2 facture chaque écriture (4,50 $ le million) : 3,60 $ pour 800 000 fichiers. C'est peu. Le vrai coût est ailleurs : des heures d'envoi par `rclone` à chaque changement, et des gigaoctets en double dans chaque copie locale (`corpus/`, `.cache/ref/`, l'état accepté), que `diff-corpus` et `publier` parcourent fichier par fichier.
+- **Le double.** Un fichier par tableau redisait tout `tableaux.jsonl` (713 Mo à côté de 205 Mo).
+
+Par document, un changement réécrit un fichier par document (146 aujourd'hui, environ 1 500 attendus), et chaque tableau n'existe qu'une fois.
+
+Pourquoi `tableaux.octets.json` à côté de `plan.json`, qui donne déjà les mêmes plages : `plan.json` pèse 460 Ko en médiane (900 Ko au plus). Le lire et le décoder à chaque requête est trop lourd pour un Worker. L'index des octets ne pèse que quelques dizaines de Ko.
+
+**Le Worker ne met rien en forme.** Il découpe, c'est tout : la mise en forme reste dans la construction (`sortie.write_tables`). Changer le format d'un tableau, c'est reconstruire et publier, sans redéployer le Worker. Il sert tout le bucket, avec `Range` et les en-têtes conditionnels, pour ne dépendre d'aucune règle de routage. Un seul chemin y est calculé. Coût : deux lectures R2 par tableau servi (0,36 $ le million) ; Workers est gratuit jusqu'à 100 000 requêtes par jour.
+
+Ce qu'on accepte : c'est le seul code du projet qui tourne en ligne, et tout le domaine passe par lui. Il tient en une page et ne garde aucun état. `lpa38 servir` reproduit son comportement, pour le tester avant de le déployer.
+
+**Déployer le Worker** (seulement quand `worker/index.js` change, ou à la première mise en place) : depuis `worker/`, `npx wrangler deploy`. La première fois, on retire le domaine public du bucket (R2 › Settings › Custom Domains), puis on le donne au Worker (`routes` dans `worker/wrangler.toml`). Quand un document n'a pas de `tableaux.octets.json`, le Worker sert le fichier stocké à ce chemin, s'il y en a un : le déployer avant de publier ne casse rien.
 
 ### Les fichiers d'origine
 
@@ -322,12 +344,12 @@ Une ligne de `tableaux.jsonl` (extrait, mise en forme pour la lecture) :
 
 Chaque tableau donne aussi ses **observations** : une par nombre de `valeurs`, et une par cellule d'une colonne de montants qui dit qu'un nombre manque (« nc », « nd », « - », « ε »). Elles se calculent entièrement à partir du tableau et de `controles.json` (`structure.observations`) : elles ne peuvent pas diverger de la grille. On les lit à deux endroits :
 
-- dans **`tableaux/<id>.json`**, le fichier d'un tableau (son chemin est `fichier` dans `plan.json`) : le tableau tel que dans `tableaux.jsonl`, plus `observations` (un champ vide y est omis) ;
+- dans **`tableaux.jsonl`**, sur la ligne de leur tableau (`observations`, un champ vide y est omis), servie seule à `tableaux/<id>.json` (son chemin est `fichier` dans `plan.json` ; section 2, « Servir un tableau ») ;
 - dans **`observations.parquet`**, toutes les observations d'une collection, décrites par son **`datapackage.json`** (Frictionless Data Package : schéma, clé primaire, licence, sources). Parquet est typé, compressé et rangé par colonnes : pandas, R ou DuckDB le lisent tel quel, et DuckDB l'interroge à distance par HTTP.
 
 | Champ | Type | Sens |
 | --- | --- | --- |
-| `doc`, `tableau` | texte | le document et le tableau (dans le Parquet ; une fois en tête du fichier d'un tableau) |
+| `doc`, `tableau` | texte | le document et le tableau (dans le Parquet ; une fois en tête de la ligne d'un tableau) |
 | `rangee`, `colonne` | entier | la cellule dans `lignes` ; avec `doc` et `tableau`, la clé de l'observation |
 | `page` | entier | la page du PDF où la rangée est imprimée |
 | `valeur` | nombre | le nombre ; vide quand la cellule dit qu'il manque |
