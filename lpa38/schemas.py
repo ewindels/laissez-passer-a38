@@ -420,7 +420,8 @@ def _assembler(forme, t, mesures, empilees):
 
 def _lire_libelles(schema, forme, t, doc):
     """La lecture d'une forme par libellé : une rangée par libellé non vide de la première colonne (par ligne
-    non vide, `"rangees": "toutes"` ; sur plusieurs lignes, `"rangees": "assemblees"`, `_assembler`), ses
+    non vide, `"rangees": "toutes"`, avec en-têtes redits et lignes de suite, `_suites` ; sur plusieurs lignes,
+    `"rangees": "assemblees"`, `_assembler`), ses
     colonnes de texte (`dimension`) en dimensions de la rangée ; une colonne par libellé reconnu (`colonne`).
     La première colonne est le libellé de la rangée, sans sa marque d'appel de note (telle qu'imprimée,
     `libelle_brut`), sauf si elle est une colonne de texte (une colonne Unité en tête) : la rangée n'a alors
@@ -478,8 +479,54 @@ def _lire_libelles(schema, forme, t, doc):
         if lab or forme.get("rangees") == "toutes" and any(c.strip() for c in r):
             rangees.append([i, {**({forme["libelle"]: lab} if debut else {}),
                                 **{nom: (r[j] if j < len(r) else "").strip() for j, nom in textes.items()}}])
+    if forme.get("suite"):
+        rangees = _suites(schema, forme, t, rangees, sorted(colonnes))
     return {"nom": schema["famille"], "forme": forme["nom"], "rangees": rangees,
             "colonnes": sorted(colonnes.items()), "ecarts": []}
+
+
+def _valeur(schema, texte, points=False):
+    """Vrai si le texte d'une cellule dit une valeur : un nombre (suivi ou non d'un appel de note), ou un état
+    que la famille déclare (`etats` : « sans objet », « ns ») ou que disent les observations (`structure.ETATS`)."""
+    s = " ".join((texte or "").split())
+    return structure.value(APPEL.sub("", s), points) is not None or norm(s) in (schema.get("etats") or {}) \
+        or s.lower() in structure.ETATS
+
+
+def _suites(schema, forme, t, rangees, mesures):
+    """Les rangées d'une forme lue ligne par ligne (`"rangees": "toutes"`) dont une rangée peut redire l'en-tête ou
+    tenir sur plusieurs lignes, selon la colonne de texte `suite` (l'unité des indicateurs). Une rangée qui redit
+    l'en-tête (`en_tete_repete` : cette colonne imprime son propre libellé, et chaque cellule non vide des colonnes
+    lues un libellé de colonne de la forme, `colonne`, qui n'est pas une valeur) n'est pas lue. Une ligne où cette
+    colonne est vide n'est pas lue sans valeur ; avec des valeurs qui ne tombent que sous des cellules de la
+    rangée du dessus vides ou sans valeur (`_valeur`, sur le texte de ses lignes jointes), elle la continue : elle
+    garde ses dimensions et prend son rang dans la rangée (`ligne`, à partir de 2)."""
+    lignes, dim, points = t.get("lignes") or [], forme["suite"], structure.milliers_points(t)
+
+    def cell(i, j):
+        return " ".join((lignes[i][j] if j < len(lignes[i]) else "").split())
+
+    out, rang = [], []  # rang : les lignes de la rangée en cours
+    for i, d in rangees:
+        if forme.get("en_tete_repete") == dim and d.get(dim) \
+                and "dimension" in (colonne(forme, d[dim]) or {}) and colonne(forme, d[dim])["dimension"] == dim:
+            entetes = [cell(i, j) for j in mesures if cell(i, j)]
+            if entetes and all(colonne(forme, c) is not None and not _valeur(schema, c, points) for c in entetes):
+                continue
+        if " ".join(d.get(dim, "").split()):
+            out.append([i, d])
+            rang = [i]
+            continue
+        if not any(cell(i, j) for j in mesures):
+            continue
+        if rang and all(not cell(i, j) or not _valeur(schema, " ".join(x for x in (cell(k, j) for k in rang) if x), points)
+                        for j in mesures):
+            rang.append(i)
+            out.append([i, dict(d, ligne=len(rang))])
+            continue
+        out.append([i, d])
+        rang = [i]
+    return out
 
 
 def lire(schema, forme, b, doc, titres, contexte):
@@ -607,4 +654,163 @@ def appliquer(schema, blocks, doc_id):
             continue
         b["tableau"]["famille"] = f
         lus.append(b)
+    if schema.get("contexte"):
+        contexte_tableaux(schema, blocks)
     return lus
+
+
+TEXTES = ("titre", "paragraphe", "liste", "note", "sommaire")  # les blocs que vise la source `texte`
+_RE = {}
+
+
+def _re(motif):
+    if motif not in _RE:
+        _RE[motif] = re.compile(motif)
+    return _RE[motif]
+
+
+def _rendu(modele, m, texte, b):
+    """Un modèle de dimension : « {1} » (un groupe du motif), « {texte} » (le texte du bloc), « {id} » (son
+    identifiant), « P{1} »… ; espaces de bord retirés. Un modèle fait seulement de groupes absents vaut None."""
+    if not isinstance(modele, str) or "{" not in modele:
+        return modele
+    vals = {k: b["id"] if k == "id" else texte if k == "texte" else m.group(int(k))
+            for k in re.findall(r"\{(\w+)\}", modele)}
+    if re.fullmatch(r"(?:\{\d+\})+", modele) and all(v is None for v in vals.values()):
+        return None
+    return re.sub(r"\{(\w+)\}", lambda x: vals[x.group(1)] or "", modele).strip()
+
+
+def _source(schema, b):
+    """(source, texte compacté, texte brut) d'un bloc pour les règles de contexte : un tableau que le schéma a lu
+    donne `en-tete`, l'en-tête de sa première colonne quand elle porte le libellé des rangées ; un autre tableau,
+    `cadre`, tout son texte (un titre ou un objectif encadré) ; un bloc de texte, son type."""
+    if b["type"] != "tableau":
+        return b["type"], " ".join((b.get("texte") or "").split()), b.get("texte") or ""
+    t = b["tableau"]
+    f = t.get("famille") or {}
+    if f.get("nom") != schema["famille"]:
+        parts = [c.strip() for c in t.get("colonnes") or [] if c.strip()]
+        parts += [c.strip() for r in t.get("lignes") or [] for c in r if c.strip()]
+        return "cadre", " ".join(" ".join(parts).split()), ""
+    forme = next(x for x in schema["formes"] if x["nom"] == f["forme"])
+    c0 = (t.get("colonnes") or [""])[0] or ""
+    return "en-tete", "" if "dimension" in (colonne(forme, c0) or {}) else " ".join(c0.split()), ""
+
+
+def _regle(r, source, texte, brut, vue, prec):
+    """La correspondance de la règle `r` sur un bloc, ou None : sa source (`blocs`, `texte` pour tout bloc de
+    texte, `sauf_blocs`), ce qu'elle exige du contexte (`si` ; `attente`, `courant` : vrai ou faux), la longueur
+    du texte (`longueur`, strictement moins), le bloc précédent (`precedent`, un motif), son motif (`motif`, au
+    début du texte, partout avec `cherche`, sur le texte brut avec `brut` ; aucun : tout bloc), ce qu'elle exclut
+    (`sauf`, des motifs) et les groupes qui doivent être lus (`plein`)."""
+    blocs = r.get("blocs")
+    if blocs and source not in blocs and not ("texte" in blocs and source in TEXTES) or source in r.get("sauf_blocs", ()):
+        return None
+    for k, v in (r.get("si") or {}).items():
+        if (vue.get(k) is not None) != v if isinstance(v, bool) else vue.get(k) != v:
+            return None
+    if "longueur" in r and len(texte) >= r["longueur"]:
+        return None
+    if "precedent" in r and not (prec is not None and _re(r["precedent"]).match(prec)):
+        return None
+    x = brut if r.get("brut") else texte
+    m = (_re(r["motif"]).search if r.get("cherche") else _re(r["motif"]).match)(x) if "motif" in r else re.match("", x)
+    if m is None or any(_re(sauf).search(x) for sauf in r.get("sauf", ())) \
+            or any(m.group(n) is None for n in r.get("plein", ())):
+        return None
+    return m
+
+
+def contexte_tableaux(schema, blocks):
+    """Ce qui entoure chaque tableau que le schéma a lu, en dimensions nommées (`famille.contexte`), selon les
+    règles du schéma (`contexte.regles`, dans l'ordre, sur chaque bloc hors `ignores`) : titres de partie, titre
+    au-dessus du tableau (et sa numérotation), en-tête, blocs de texte voisins. Une règle qui correspond
+    (`_regle` ; une seule par `groupe` et par bloc) efface (`efface` : des dimensions, `attente`, `courant`),
+    pose des dimensions (`pose`, des modèles `_rendu`), les lit dans le bloc suivant (`suivant` : `blocs`,
+    `motif`, `sauf`, `brut`, `pose`, `sinon`), coupe une dimension devant un motif (`coupe` : `champ`, `motif`,
+    et `attend` ses groupes), met en attente les dimensions que prendra le prochain tableau lu (`attend`, puis
+    `extrait` du schéma : le point de vue retiré de l'intitulé), complète celles qui attendent (`complete`,
+    `minuscules`), commente le tableau courant (`commente` : la première valeur gardée), puis arrête la lecture du
+    bloc (`arret`). Un tableau lu prend, s'il n'est pas arrêté, les dimensions gardées (`garde`) et celles qui
+    l'attendent, et devient courant ; sans rien qui l'attende, il continue le tableau courant (`suite`) ; sinon
+    son contexte est vide. Un tableau arrêté n'a pas de contexte."""
+    spec = schema["contexte"]
+    vus = [b for b in blocks if b["type"] not in spec.get("ignores", ())]
+    ctx, attente, courant = {}, None, None
+    ext = spec.get("extrait")
+
+    def attendre(modeles, m, texte, b):
+        d = {k: _rendu(v, m, texte, b) for k, v in modeles.items()}
+        if ext and isinstance(d.get(ext["de"]), str):
+            mm = _re(ext["motif"]).search(d[ext["de"]])
+            d[ext["vers"]] = mm.group(1).lower() if mm else None
+            if mm:
+                v = d[ext["de"]]
+                d[ext["de"]] = " ".join((v[:mm.start()] + " " + v[mm.end():]).split())
+        return d
+
+    def poser(d, k, v):
+        if v is None:
+            d.pop(k, None)
+        else:
+            d[k] = v
+
+    for n, b in enumerate(vus):
+        source, texte, brut = _source(schema, b)
+        prec = " ".join((vus[n - 1].get("texte") or "").split()) if n else None
+        groupes, arret = set(), False
+        for r in spec["regles"]:
+            if r.get("groupe") in groupes:
+                continue
+            m = _regle(r, source, texte, brut, {**ctx, **(attente or {}), "attente": attente, "courant": courant}, prec)
+            if m is None:
+                continue
+            if r.get("groupe"):
+                groupes.add(r["groupe"])
+            for k in r.get("efface", ()):
+                if k == "attente":
+                    attente = None
+                elif k == "courant":
+                    courant = None
+                else:
+                    ctx.pop(k, None)
+            for k, v in (r.get("pose") or {}).items():
+                poser(ctx, k, _rendu(v, m, texte, b))
+            if "suivant" in r and n + 1 < len(vus):
+                sv, nb = r["suivant"], vus[n + 1]
+                ntexte, nbrut = " ".join((nb.get("texte") or "").split()), nb.get("texte") or ""
+                if nb["type"] in sv["blocs"] or "texte" in sv["blocs"] and nb["type"] in TEXTES:
+                    x = nbrut if sv.get("brut") else ntexte
+                    if not any(_re(sauf).match(x) for sauf in sv.get("sauf", ())):
+                        mm = _re(sv["motif"]).match(ntexte) if "motif" in sv else re.match("", ntexte)
+                        for k, v in ((sv.get("pose") if mm else sv.get("sinon")) or {}).items():
+                            poser(ctx, k, _rendu(v, mm, ntexte, nb))
+            if "coupe" in r and isinstance(ctx.get(r["coupe"]["champ"]), str):
+                c = r["coupe"]
+                mm = _re(c["motif"]).search(ctx[c["champ"]])
+                if mm:
+                    ctx[c["champ"]] = ctx[c["champ"]][:mm.start()].strip()
+                    if "attend" in c:
+                        attente = attendre(c["attend"], mm, texte, b)
+            if "attend" in r:
+                attente = attendre(r["attend"], m, texte, b)
+            if "complete" in r and attente is not None:
+                for k, v in r["complete"].items():
+                    v = _rendu(v, m, texte, b)
+                    attente[k] = v.lower() if r.get("minuscules") and isinstance(v, str) else v
+            if "commente" in r and courant is not None:
+                for k, v in r["commente"].items():
+                    courant["contexte"].setdefault(k, _rendu(v, m, texte, b))
+            if r.get("arret"):
+                arret = True
+                break
+        if arret or source != "en-tete":
+            continue
+        f = b["tableau"]["famille"]
+        if attente is not None:
+            f["contexte"] = {**{k: ctx[k] for k in spec.get("garde", ()) if ctx.get(k) is not None},
+                             **{k: v for k, v in attente.items() if v is not None}}
+            courant, attente = f, None
+        else:
+            f["contexte"] = {spec["suite"]: True} if courant is not None else {}

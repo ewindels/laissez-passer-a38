@@ -203,7 +203,7 @@ def charger(cat, doc_dir):
         d = doc_dir(e)
         if not os.path.exists(os.path.join(d, "tableaux.jsonl")):
             continue
-        tabs = [t for t, _ in series.tableaux(d, lambda t: (t.get("famille") or {}).get("nom") == SERIE)]
+        tabs = series.tableaux(d, lambda t: (t.get("famille") or {}).get("nom") == SERIE)
         records = lignes_tableaux(tabs)
         rp = os.path.join(d, "enregistrements.jsonl")
         if os.path.exists(rp):

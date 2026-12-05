@@ -29,33 +29,25 @@ def slug(s):
     return s.strip("-")
 
 
-def blocs(doc_path):
-    """Les blocs d'une édition, dans l'ordre, comme à la construction : un bloc de tableau porte sa ligne de
-    `tableaux.jsonl` (`tableau`)."""
+def tableaux(doc_path, garder, avant=False):
+    """Les tableaux d'une édition que `garder` retient (par exemple ceux qu'un schéma de famille a lus, `famille`),
+    dans l'ordre de `tableaux.jsonl`. Avec `avant`, [(tableau, blocs qui le précèdent)] : les titres et paragraphes
+    imprimés avant lui, le plus proche en dernier (ce qui dit ce que valent ses colonnes, quand ni le tableau ni
+    son schéma ne le disent)."""
     with open(os.path.join(doc_path, "tableaux.jsonl")) as f:
-        tabs = {t["id"]: t for t in (json.loads(l) for l in f if l.strip())}
-    out = []
+        tabs = [t for t in (json.loads(l) for l in f if l.strip()) if garder(t)]
+    if not avant:
+        return tabs
+    par_id, out, vus = {t["id"]: t for t in tabs}, [], []
     with open(os.path.join(doc_path, "blocs.jsonl")) as f:
         for line in f:
             b = json.loads(line)
             if b["type"] == "tableau":
-                b["tableau"] = tabs.get(b.get("tableau") or b["id"])
-            out.append(b)
-    return out
-
-
-def tableaux(doc_path, garder):
-    """Les tableaux d'une édition que `garder` retient (par exemple ceux qu'un schéma de famille a lus,
-    `famille`), dans l'ordre : [(tableau, blocs qui le précèdent)]. `blocs qui le précèdent` : les titres et
-    paragraphes imprimés avant lui, le plus proche en dernier (ce qui dit ce que valent ses colonnes, quand le
-    tableau ne le dit pas)."""
-    out, avant = [], []
-    for b in blocs(doc_path):
-        if b["type"] == "tableau":
-            if b["tableau"] and garder(b["tableau"]):
-                out.append((b["tableau"], list(avant)))
-        elif b["type"] in ("titre", "paragraphe"):
-            avant.append(b)
+                t = par_id.get(b.get("tableau") or b["id"])
+                if t is not None:
+                    out.append((t, list(vus)))
+            elif b["type"] in ("titre", "paragraphe"):
+                vus.append(b)
     return out
 
 

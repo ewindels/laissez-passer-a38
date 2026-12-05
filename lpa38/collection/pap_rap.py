@@ -6,8 +6,8 @@ schémas de famille qui le nomment (`referentiels/schemas/credits-par-action.jso
 `indicateurs-performance.json`) ; ce parseur n'y ajoute que la mission, lue en tête du document
 (`famille.mission`). Aucun enregistrement : les séries lisent les tableaux nommés.
 
-Contrôle `couverture-indicateurs` : chaque tableau d'indicateur en section performance est rattaché
-à un indicateur (lu par la série, `series/indicateurs_performance.py`, `couverture`).
+Contrôle `couverture-indicateurs` : chaque tableau d'indicateur en section performance est rattaché à un
+indicateur (`couverture`, sur le contexte que le schéma `indicateurs-performance` lit autour du tableau).
 """
 
 import re
@@ -16,6 +16,7 @@ from .. import signalements
 
 SCHEMAS = ("credits-par-action", "indicateurs-performance")
 HORS_TEXTE = ("entete-page", "pied-page")
+COUVERTURE = "couverture-indicateurs"
 
 MISSION_TITRE_RE = re.compile(r"^\s*mission\s*[:–\-]\s*(.+)$", re.I)
 PROG_RE = re.compile(r"^\s*programme\s+(?:n°\s*)?(\d{3})\b\s*(?:[:–\-]\s*)?(.*)$", re.I)
@@ -65,9 +66,27 @@ def enregistrements(blocks, doc_id, warnings):
     return []
 
 
+def couverture(blocks, known=()):
+    """Contrôle `couverture-indicateurs` : chaque tableau que le schéma `indicateurs-performance` a lu en section
+    performance (il a un `contexte`) est rattaché à un indicateur : son contexte en nomme un, ou il continue le
+    tableau qui le précède (`suite`)."""
+    tous = [(b["id"], b["page"], b["tableau"]["famille"]["contexte"]) for b in blocks
+            if b["type"] == "tableau" and "contexte" in (b["tableau"].get("famille") or {})]
+    n_inds = sum("indicateur" in c for _, _, c in tous)
+    lus = {tid for tid, _, c in tous if "indicateur" in c or c.get("suite")}
+    ok = {k.get("tableau") for k in known if k.get("controle") == COUVERTURE}
+    manquants = [{"tableau": tid, "page": p, "reconnu": tid in ok} for tid, p, _ in tous if tid not in lus]
+    ouverts = [e for e in manquants if not e["reconnu"]]
+    parts = [f"{n_inds} indicateur(s) lu(s) ({len(lus)}/{len(tous)} tableaux)"]
+    if ouverts:
+        parts.append(f"non rattachés : {', '.join(e['tableau'] for e in ouverts[:10])}")
+    if len(manquants) > len(ouverts):
+        parts.append(f"{len(manquants) - len(ouverts)} écart(s) reconnu(s)")
+    check = {"nom": COUVERTURE, "resultat": "ok" if not ouverts else "avertissement", "detail": " ; ".join(parts)}
+    return check, {"manquants": manquants, "mesure": [len(ouverts), max(len(tous), 1)]}
+
+
 def controles(entry, records, blocks, root):
     """Contrôles de la collection PAP/RAP."""
-    from ..series import indicateurs_performance
-    known = signalements.reconnus(entry["id"], root)
-    check, details = indicateurs_performance.couverture(blocks, entry["id"], known)
+    check, details = couverture(blocks, signalements.reconnus(entry["id"], root))
     return [(check, "indicateurs", details)]

@@ -224,7 +224,7 @@ def construire(eds, df_points, ref):
     """{serie: (entites, points, anomalies, meta)}. `eds` : les éditions (`depenses_fiscales.charger`, avec
     `path`), `df_points` : les points de la série `depenses-fiscales`."""
     tabs = {e["id"]: [(t["famille"]["forme"], t, avant) for t, avant in series.tableaux(
-        e["path"], lambda t: t.get("famille") and t["famille"]["nom"] in SERIES)] for e in eds}
+        e["path"], lambda t: t.get("famille") and t["famille"]["nom"] in SERIES, True)] for e in eds}
     cle_df = {(p["edition"], p["numero"]): p["cle"] for p in df_points}
     # un numéro imprimé qui ne désigne pas la bonne fiche : c'est un code, il ne se corrige pas ; la série suit
     # la fiche que le référentiel désigne (le point garde le numéro imprimé)

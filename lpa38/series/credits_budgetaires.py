@@ -94,7 +94,7 @@ def charger(cat, doc_dir):
             meta = json.load(f)
         coll = entry.get("collection", "")
         dtype = "pap" if ("/pap-" in coll or "-pap-" in entry["id"]) else "rap"
-        lignes, titres = lignes_credits(series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") in (None, SCHEMA)),
+        lignes, titres = lignes_credits(series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") in (None, SCHEMA), True),
                                 entry["id"], dtype, schema["phases"])
         if not lignes:
             continue
