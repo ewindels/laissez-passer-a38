@@ -7,7 +7,7 @@ import os
 import re
 from collections import defaultdict
 
-from .site import STATUTS, _layout, esc
+from .site_commun import STATUTS, esc, layout as _layout
 
 SERIES = "series"
 EN_ATTENTE = '<span class="vide">—</span>'

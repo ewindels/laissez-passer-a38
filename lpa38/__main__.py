@@ -679,7 +679,7 @@ def main(argv=None):
             "Une collection : plf-{2006..2019}-vm-t2", cmd_ingerer, "+")
     c.add_argument("--depuis", metavar="doc-id", help="l'édition qui sert de modèle au catalogue")
     cmd("site", "génère le site HTML dans dist/site/",
-        tous(lambda es, a: build_site(es, ROOT)), "*")
+        tous(lambda es, a: build_site(es, ROOT, partiel=bool(a.doc_ids))), "*")
     c = cmd("resume", "structure d'un ou plusieurs documents construits : plan, tableaux, notes, contrôles ; "
             "avec --controle, un seul contrôle et ses défauts, pour toutes les éditions d'un groupe",
             lambda a, cat: [_resume_controle(cat[i], a.controle, a.max) if a.controle

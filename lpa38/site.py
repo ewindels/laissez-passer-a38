@@ -1,22 +1,15 @@
 """Site HTML statique, généré depuis le corpus."""
 
-import html
 import json
 import os
 import shutil
 
-import pymupdf
-
-from . import collection, depot, sortie
+from . import collection, depot, site_series, sortie
 from .markdown import apply_marks
+from .site_commun import STATUTS, esc, layout as _layout
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
 ASSETS = os.path.join(os.path.dirname(__file__), "assets")
-STATUTS = {"brut": "Brut", "admis": "Admis", "conforme": "Conforme"}
-
-
-def esc(s):
-    return html.escape(str(s if s is not None else ""), quote=True)
 
 
 def _load(out):
@@ -28,26 +21,16 @@ def _load(out):
     return meta, blocks, tables, records
 
 
-def _layout(title, body, depth, extra_head=""):
-    up = "../" * depth
-    return f"""<!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)} · Laissez-passer A38</title>
-<link rel="stylesheet" href="{up}assets/style.css">
-{extra_head}
-</head>
-<body>
-<header class="topbar">
-  <a class="brand" href="{up}index.html"><span class="stamp">A38</span> Laissez-passer A38</a>
-  <span class="tagline">Les documents publics, trouvables, lisibles et vérifiables</span>
-</header>
-{body}
-</body>
-</html>
-"""
+def _page_sizes(out, root, e):
+    plan_path = os.path.join(out, "plan.json")
+    if os.path.exists(plan_path):
+        tailles = json.load(open(plan_path)).get("pages_tailles")
+        if tailles:
+            return tailles
+    import pymupdf
+    src = depot.source_path(root, e["fichier_local"])
+    doc = pymupdf.open(src)
+    return {p.number + 1: [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc}
 
 
 def _table_html(t, pages, suite=None):
@@ -263,8 +246,7 @@ def _reader(meta, blocks, tables, records, page_sizes, pdf_url, has_data=False, 
     return _layout(meta["titre"], body_html, 2)
 
 
-def build_site(entries, root):
-    from . import site_series  # import tardif : `site_series` importe `lpa38.site`
+def build_site(entries, root, partiel=False):
     dist = os.path.join(root, "dist", "site")
     os.makedirs(dist, exist_ok=True)
     shutil.copytree(ASSETS, os.path.join(dist, "assets"), dirs_exist_ok=True)
@@ -275,10 +257,8 @@ def build_site(entries, root):
         meta, blocks, tables, records = _load(out)
         d = os.path.join(dist, "d", e["id"])
         os.makedirs(d, exist_ok=True)
-        src = depot.source_path(root, e["fichier_local"])
         pdf_url = "../../" + e["fichier_local"]
-        doc = pymupdf.open(src)
-        sizes = {p.number + 1: [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc}
+        sizes = _page_sizes(out, root, e)
         parseur_c = collection.get(e.get("parseur"))
         has_data = bool(records) and hasattr(parseur_c, "site")
         if has_data:
@@ -292,6 +272,8 @@ def build_site(entries, root):
             f'{len(records)} fiches · <span class="badge badge-{esc(meta["verification"]["statut"])}">'
             f'{esc(STATUTS.get(meta["verification"]["statut"]))}</span></span></li>')
         print(f"site : {e['id']} -> {os.path.relpath(d, root)}")
+    if partiel:
+        return
     entites = site_series.build(dist, root, series)
     index = f"""
 <main class="home">

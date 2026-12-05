@@ -6,7 +6,7 @@ Ils ne corrigent rien. Ils disent ce qu'un relecteur aurait à vérifier, sans m
 
 import re
 
-from . import structure
+from . import structure, totaux
 from .parseur.pipeline import compte
 from .structure import ANNEE, value
 
@@ -91,13 +91,13 @@ def totaux_tableaux(blocks, known=()):
         rows = b["tableau"]["lignes"]
         for c in b.get("calculs", ()):
             for j in c["colonnes"]:
-                ok = structure.retombe(tables, k, c, j)
+                ok = totaux.retombe(tables, k, c, j)
                 if ok is None:
                     continue
                 verifies += 1
                 if ok:
                     continue
-                s, n = structure.somme(tables, c, j)
+                s, n = totaux.somme(tables, c, j)
                 e = {"tableau": b["id"], "ligne": c["rangee"], "colonne": j, "total": rows[c["rangee"]][j],
                      "somme": round(s, 3), "termes": n, "lecture": c["lecture"],
                      "rangees": [t[1] if t[0] == k else f"{tables[t[0]]['id']}:{t[1]}" for t in c["termes"]]}

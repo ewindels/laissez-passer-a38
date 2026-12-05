@@ -9,7 +9,7 @@ import shutil
 import pymupdf
 
 from . import __version__, admission, controles, coquilles, corrections, depot, collection, \
-    schemas, signalements, sortie, structure
+    schemas, signalements, sortie, structure, totaux
 from .markdown import render_markdown
 from .parseur import gabarits, liens, page as generic, pipeline, recollement, source, titres, zones
 from .parseur.tableaux import deux_montants_lus
@@ -213,13 +213,13 @@ def build(entry, root):
     # La structure : quelles rangées somme chaque total (`calculs`, gardés aussi dans le bloc pour le
     # contrôle), ce que mesure chaque rangée et chaque colonne, la légende ; après les corrections.
     for k, b in enumerate(tables):
-        b["calculs"] = structure.calculs(tables, k)
+        b["calculs"] = totaux.calculs(tables, k)
     for k, b in enumerate(tables):
         t = b["tableau"]
         t["rangees"] = structure.rangees(t, b["calculs"])
         t["colonnes_chemins"] = structure.colonnes_chemins(t)
         if b["calculs"]:
-            t["calculs"] = structure.calculs_publies(tables, k, b["calculs"])
+            t["calculs"] = totaux.calculs_publies(tables, k, b["calculs"])
         if legende := structure.legende(blocks, b):
             t["bloc_legende"] = legende
     # les schémas de famille du parseur (`schemas.py`), lus sur la structure : `famille` sur leurs tableaux
@@ -355,6 +355,7 @@ def build(entry, root):
         "collection": meta["collection"],
         "titre": meta["titre"],
         "pages": meta["provenance"]["pages"],
+        "pages_tailles": {str(p.number + 1): [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc},
         "octets_md": len(md.encode("utf-8")),
         "sections": sections,
         "tableaux": [

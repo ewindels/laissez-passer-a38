@@ -13,6 +13,15 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
+def norm_libelle(s):
+    """Minuscules, espaces compactés, accents et apostrophe courbe ramenés (ponctuation conservée)."""
+    s = " ".join((s or "").split()).lower()
+    for a, b in (("é", "e"), ("è", "e"), ("ê", "e"), ("ë", "e"), ("à", "a"), ("â", "a"), ("î", "i"),
+                 ("ï", "i"), ("ô", "o"), ("ù", "u"), ("û", "u"), ("ç", "c"), ("’", "'"), ("œ", "oe")):
+        s = s.replace(a, b)
+    return s
+
+
 def slug(s):
     """Forme de clé d'un libellé : sans accents, ni casse, ni ponctuation, ni marque d'appel (« * »)."""
     s = (s or "").replace("œ", "oe").replace("Œ", "Oe").replace("’", "'")
