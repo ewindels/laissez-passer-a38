@@ -27,33 +27,19 @@ Contrôles (`lpa38 series --anomalies`) :
 - `etat-autre` : valeur imprimée non reconnue.
 """
 
-import difflib
 import json
 import os
 import re
-import statistics
-from collections import Counter, defaultdict
+from collections import defaultdict
 
-from ..collection.vm_t2.coherence import _norm_text
 from .. import schemas, series
 
 SERIE = "recettes-fiscales"
 COLLECTION = "plf/voies-et-moyens-t1"
 REFERENTIEL = os.path.join("referentiels", "entites", "correspondances-recettes-fiscales.json")
-SEUIL_SIM_INTITULE = 0.5
+LISTES = ("renommages", "changements_perimetre", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
 # l'état d'une cellule sans nombre (`schemas.cellule`, celui des observations), dans le vocabulaire de la série
 ETATS = {None: "chiffre", "neant": "sans-objet", "nc": "non-chiffre", "nd": "non-disponible"}
-
-
-def charger_referentiel(root):
-    p = os.path.join(root, REFERENTIEL)
-    if not os.path.exists(p):
-        return {"renommages": [], "changements_perimetre": [], "ecarts_reconnus": []}
-    with open(p) as f:
-        ref = json.load(f)
-    for k in ("renommages", "changements_perimetre", "ecarts_reconnus"):
-        ref.setdefault(k, [])
-    return ref
 
 
 def facteur(unite):
@@ -213,19 +199,6 @@ def charger(cat, doc_dir):
     return sorted(eds, key=lambda x: x["millesime"])
 
 
-def _resoudre_fn(ref):
-    liens = {r["de"]: r["vers"] for r in ref.get("renommages", [])}
-
-    def resoudre(cle):
-        vus = set()
-        while cle in liens and cle not in vus:
-            vus.add(cle)
-            cle = liens[cle]
-        return cle
-
-    return resoudre
-
-
 def _cle_brute(record):
     num = record.get("numero") or ""
     if num.startswith("synthese:"):
@@ -240,45 +213,14 @@ def _source_record(record):
     return src.get("tableau") or src.get("titre")
 
 
-def _aberrants(points, facteur=10, plancher=5):
-    """Détecte les écarts ≥ facteur 10 entre deux points chiffrés positifs d'une même (cle, annee)."""
-    groups = defaultdict(list)
-    par_fiche = defaultdict(list)
-    for p in points:
-        if p["etat"] == "chiffre" and isinstance(p["valeur"], (int, float)) and p["valeur"] > 0:
-            groups[(p["cle"], p["annee"])].append(p)
-            par_fiche[(p["cle"], p["edition"])].append(p)
-    out = []
-    for (cle, a), ps in sorted(groups.items()):
-        if len(ps) < 2:
-            continue
-        vs = [p["valeur"] for p in ps]
-        hi, lo = max(vs), min(vs)
-        if not (hi >= plancher and hi / lo >= facteur):
-            continue
-        isoles = []
-        for p in ps:
-            autres = [q["valeur"] for q in ps if q is not p]
-            meme = [q["valeur"] for q in par_fiche[(cle, p["edition"])] if q is not p]
-            med_a = statistics.median(autres)
-            r1 = max(p["valeur"], med_a) / min(p["valeur"], med_a)
-            r2 = (max(p["valeur"], statistics.median(meme)) / min(p["valeur"], statistics.median(meme))
-                  if meme else 0)
-            if max(p["valeur"], med_a) >= plancher and r1 >= facteur and r2 >= facteur:
-                isoles.append(p)
-        out.append({
-            "serie": SERIE,
-            "type": "aberrant" if isoles else "revision-forte",
-            "cle": cle,
-            "annee": a,
-            "rapport": round(hi / lo, 1),
-            "constat": " ; ".join(
-                f"{p['millesime']} {p['reference']} {p['valeur']} M€ ({p['brut']})"
-                + (" (isolé)" if p in isoles else "")
-                for p in ps
-            ),
-        })
-    return out
+def _aberrants(points):
+    """`aberrant` / `revision-forte` : les écarts d'un facteur 10 ou plus entre deux points d'une même année
+    (`series.ecarts_facteur`)."""
+    return [{"serie": SERIE, "type": "aberrant" if isoles else "revision-forte", "cle": cle, "annee": a,
+             "rapport": rapport,
+             "constat": " ; ".join(f"{p['millesime']} {p['reference']} {p['valeur']} M€ ({p['brut']})"
+                                   + (" (isolé)" if p in isoles else "") for p in ps)}
+            for cle, a, ps, isoles, rapport in series.ecarts_facteur(points)]
 
 
 def _verifier_sommes(eds, points):
@@ -398,7 +340,7 @@ def _verifier_sommes(eds, points):
 
 def construire(eds, ref):
     """Construit (entites, points, etats, anomalies, meta) pour `series/recettes-fiscales/`."""
-    resoudre = _resoudre_fn(ref)
+    resoudre = series.liens(ref["renommages"])
     perimetres_decl = defaultdict(list)
     perimetres_set = set()
     for ch in ref.get("changements_perimetre", []):
@@ -410,7 +352,7 @@ def construire(eds, ref):
     etats = []
     anomalies = []
     meta_editions = []
-    lignes_intitules = defaultdict(list)  # cle -> [(millesime, edition, intitule, source)]
+    lignes_intitules = defaultdict(list)  # cle -> [(millesime, intitule, edition, source)]
 
     for ed in eds:
         mil = ed["millesime"]
@@ -463,7 +405,7 @@ def construire(eds, ref):
                 ent["intitules"][r["intitule"]].add(mil)
 
             if niv == "ligne" and r.get("intitule"):
-                lignes_intitules[cle].append((mil, ed_id, r["intitule"], src_rec))
+                lignes_intitules[cle].append((mil, r["intitule"], ed_id, src_rec))
 
             for v in r.get("valeurs") or []:
                 pt_src = v.get("source") or src_rec
@@ -509,11 +451,8 @@ def construire(eds, ref):
     # Détection des ruptures d'intitulé sur les lignes budgétaires (même code 4 chiffres)
     for cle, occs in sorted(lignes_intitules.items()):
         occs.sort(key=lambda x: x[0])
-        for (ma, _, ta, sa), (mb, edb, tb, sb) in zip(occs, occs[1:]):
-            if (cle, mb) in perimetres_set:
-                continue
-            sim = difflib.SequenceMatcher(None, _norm_text(ta), _norm_text(tb)).ratio()
-            if sim < SEUIL_SIM_INTITULE:
+        for (ma, ta, _, _), (mb, tb, edb, _), sim in series.ruptures_intitule(occs):
+            if (cle, mb) not in perimetres_set:
                 anomalies.append({
                     "serie": SERIE,
                     "type": "rupture-intitule",
@@ -564,31 +503,22 @@ def construire(eds, ref):
 
     meta = {
         "editions": meta_editions,
-        "etats_points": dict(sorted(Counter(p["etat"] for p in points).items())),
+        "etats_points": series.etats_points(points),
         "controles": stats_sommes,
     }
     return entites, points, etats, anomalies, meta
 
 
 def reconnaitre(anomalies, ref):
-    """Marque `reconnu` les anomalies listées dans `ecarts_reconnus` ; renvoie celles sans objet."""
-    cles_ref = {}
-    for r in ref.get("ecarts_reconnus", []):
-        k = (r.get("type"), r.get("cle"), r.get("annee", r.get("millesime")), r.get("edition"))
-        cles_ref[k] = r
-    vus = set()
-    for a in anomalies:
-        for k in (
-            (a.get("type"), a.get("cle"), a.get("annee", a.get("millesime")), a.get("edition")),
-            (a.get("type"), a.get("cle"), a.get("annee", a.get("millesime")), None),
-            (a.get("type"), a.get("cle"), a.get("apres"), a.get("edition")),
-            (a.get("type"), a.get("cle"), a.get("apres"), None),
-        ):
-            if k in cles_ref:
-                a["reconnu"] = cles_ref[k].get("pourquoi", True)
-                vus.add(k)
-                break
-    return [k for k in cles_ref if k not in vus]
+    """Marque `reconnu` les anomalies listées dans `ecarts_reconnus` (type, clé, année ou millésime, édition ; une
+    rupture d'intitulé par son millésime `apres`) ; renvoie celles sans objet."""
+    def candidates(a):
+        t, c = a.get("type"), a.get("cle")
+        return [(t, c, y, ed) for y in (a.get("annee", a.get("millesime")), a.get("apres")) for ed in (a.get("edition"), None)]
+    return series.reconnaitre(
+        anomalies, ref["ecarts_reconnus"],
+        lambda e: [(e.get("type"), e.get("cle"), e.get("annee", e.get("millesime")), e.get("edition"))],
+        candidates, lambda e: e.get("pourquoi", True))
 
 
 def ecrire(root, entites, points, etats, meta):

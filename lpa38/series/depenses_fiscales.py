@@ -24,11 +24,9 @@ ce numéro (`df:920301-2020`) si une autre mesure l'a porté avant elle.
 n'imprime que les années ; la série applique la table `NATURES`, prouvée édition par édition (`serie.json`).
 """
 
-import difflib
 import json
 import os
 import re
-import statistics
 import unicodedata
 
 from ..collection.vm_t2.coherence import _norm_text
@@ -39,7 +37,7 @@ SERIE = "depenses-fiscales"
 COLLECTION = "plf/voies-et-moyens-t2"
 COLLECTION_EP = "plf/evaluations-prealables"
 REFERENTIEL = os.path.join("referentiels", "entites", "correspondances-depenses-fiscales.json")
-SEUIL_INTITULE = 0.5
+LISTES = ("renumerotations", "ruptures", "continuites", "fusions", "scissions", "ecarts_reconnus")  # du référentiel
 SEUIL_ARTICLE_PARTAGE = 5
 
 # Ce que vaut une colonne quand la grille n'imprime pas la nature : (premier millésime, dernier,
@@ -146,13 +144,12 @@ def _creation(r):
 
 
 def _sim(a, b):
-    return difflib.SequenceMatcher(None, _norm_text(a.get("intitule") or ""),
-                                   _norm_text(b.get("intitule") or "")).ratio()
+    return series.similarite(a.get("intitule"), b.get("intitule"))
 
 
 def diverge(a, b):
     """Intitulé normalisé et références divergent tous les deux."""
-    return _sim(a, b) < SEUIL_INTITULE and not (_refs(a) & _refs(b))
+    return _sim(a, b) < series.SEUIL_INTITULE and not (_refs(a) & _refs(b))
 
 
 def rupture_regle(a, ma, b, mb, millesimes):
@@ -252,18 +249,6 @@ def etat(r, m, ed, cle, cle_mission=None):
         "observations": r.get("observations") or None,
         "source": (r.get("sources") or {}).get("titre"),
     }
-
-
-def charger_referentiel(root):
-    path = os.path.join(root, REFERENTIEL)
-    if not os.path.exists(path):
-        return {"renumerotations": [], "ruptures": [], "continuites": [], "fusions": [], "scissions": [],
-                "ecarts_reconnus": []}
-    with open(path) as f:
-        ref = json.load(f)
-    for k in ("renumerotations", "ruptures", "continuites", "fusions", "scissions", "ecarts_reconnus"):
-        ref.setdefault(k, [])
-    return ref
 
 
 def charger(cat, doc_dir, load_output):
@@ -481,35 +466,12 @@ def aberrants(points, facteur=10, plancher=5):
     - `revision-forte` : la fiche est cohérente avec elle-même ; c'est l'édition qui révise toute son
       estimation (vérifié sur le PDF pour toutes celles des PLF 2006 à 2026). Le fond : pour information.
     """
-    groups, par_fiche = {}, {}
-    for p in points:
-        if p["etat"] == "chiffre" and isinstance(p["valeur"], (int, float)) and p["valeur"] > 0:
-            groups.setdefault((p["cle"], p["annee"]), []).append(p)
-            par_fiche.setdefault((p["cle"], p["edition"]), []).append(p)
-    out = []
-    for (cle, a), ps in sorted(groups.items()):
-        if len(ps) < 2:
-            continue
-        vs = [p["valeur"] for p in ps]
-        hi, lo = max(vs), min(vs)
-        if not (hi >= plancher and hi / lo >= facteur):
-            continue
-        isoles = []
-        for p in ps:
-            autres = [q["valeur"] for q in ps if q is not p]
-            meme = [q["valeur"] for q in par_fiche[(cle, p["edition"])] if q is not p]
-            r1 = max(p["valeur"], statistics.median(autres)) / min(p["valeur"], statistics.median(autres))
-            r2 = (max(p["valeur"], statistics.median(meme)) / min(p["valeur"], statistics.median(meme))
-                  if meme else 0)
-            if max(p["valeur"], statistics.median(autres)) >= plancher and r1 >= facteur and r2 >= facteur:
-                isoles.append(p)
-        out.append({"type": "aberrant" if isoles else "revision-forte", "cle": cle, "annee": a,
-                    "rapport": round(hi / lo, 1),
-                    "points": [{"edition": p["edition"], "nature": p["nature"], "brut": p["brut"],
-                                "source": p["source"], "isole": p in isoles} for p in ps],
-                    "constat": " ; ".join(f"{p['millesime']} {p['nature'] or '?'} {p['brut']}"
-                                          + (" (isolé)" if p in isoles else "") for p in ps)})
-    return out
+    return [{"type": "aberrant" if isoles else "revision-forte", "cle": cle, "annee": a, "rapport": rapport,
+             "points": [{"edition": p["edition"], "nature": p["nature"], "brut": p["brut"],
+                         "source": p["source"], "isole": p in isoles} for p in ps],
+             "constat": " ; ".join(f"{p['millesime']} {p['nature'] or '?'} {p['brut']}"
+                                   + (" (isolé)" if p in isoles else "") for p in ps)}
+            for cle, a, ps, isoles, rapport in series.ecarts_facteur(points, facteur, plancher)]
 
 
 def renumerotations_candidates(mesures, by_m, millesimes, ref, occ):
@@ -558,17 +520,10 @@ def _annot(x):
 def reconnaitre(anomalies, ref):
     """Marque `reconnu` les anomalies que le référentiel reconnaît (`ecarts_reconnus` : le fond, vérifié sur
     le PDF), par type, clé et année (`annee` pour un point, `millesime` pour un trou)."""
-    keys = {}
-    for e in ref["ecarts_reconnus"]:
-        for a in e.get("annees") or [e.get("annee")]:
-            keys[(e["type"], e["cle"], a)] = e
-    vus = set()
-    for a in anomalies:
-        k = (a["type"], a.get("cle"), a.get("annee", a.get("millesime")))
-        if k in keys:
-            a["reconnu"] = keys[k]["pourquoi"]
-            vus.add(k)
-    return [k for k in keys if k not in vus]
+    return series.reconnaitre(anomalies, ref["ecarts_reconnus"],
+                              lambda e: [(e["type"], e["cle"], a) for a in e.get("annees") or [e.get("annee")]],
+                              lambda a: [(a["type"], a.get("cle"), a.get("annee", a.get("millesime")))],
+                              lambda e: e["pourquoi"])
 
 
 # --- Liens avec les évaluations préalables -------------------------------------------------------

@@ -13,7 +13,7 @@ import re
 import sys
 import time
 
-from . import admission, depot, outils, rapprochements, signalements, sortie, structure
+from . import admission, depot, outils, rapprochements, series, signalements, sortie, structure
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
 from .parseur import gabarits, source
@@ -578,7 +578,7 @@ def cmd_accepter(entries):
 def cmd_series(a, cat):
     """Recalcule les séries ; avec --anomalies, liste ce que leur construction fait apparaître."""
     eds = df.charger(cat, doc_dir, load_output)
-    ref = df.charger_referentiel(ROOT)
+    ref = series.referentiel(ROOT, df.REFERENTIEL, df.LISTES)
     iref = ind.charger_referentiel(ROOT)
     mesures, points, etats, anomalies = df.construire(eds, ref, ind.cle_mission(iref))
     sans_objet = df.reconnaitre(anomalies, ref)
@@ -608,53 +608,26 @@ def cmd_series(a, cat):
     if isans:
         print("  écarts reconnus sans objet (indicateurs, à retirer du référentiel) : "
               + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
-    ip_eds = ip.charger(cat, doc_dir)
-    if ip_eds:
-        ip_ref = ip.charger_referentiel(ROOT)
-        nom = ip.charger_nomenclature(ROOT)
-        ip_ents, ip_pts, ip_etats, ip_an, ip_meta = ip.construire(ip_eds, ip_ref, nom, ind.cle_mission(iref))
-        ip_sans = ip.reconnaitre(ip_an, ip_ref)
-        ip_out = ip.ecrire(ROOT, ip_ents, ip_pts, ip_etats, ip_meta)
-        ouv = collections.Counter(x["type"] for x in ip_an if not x.get("reconnu"))
-        print(f"{os.path.relpath(ip_out, ROOT)} : {len(ip_ents)} entité(s), {len(ip_pts)} point(s), "
-              f"{len(ip_etats)} état(s), {len(ip_eds)} édition(s) ; anomalies : "
+    nom = series.referentiel(ROOT, series.NOMENCLATURE, ("programmes",))
+    for mod, construire in ((ip, lambda e, r: ip.construire(e, r, nom, ind.cle_mission(iref))),
+                            (cb, lambda e, r: cb.construire(e, r, nom, ind.cle_mission(iref))),
+                            (rf, rf.construire)):
+        s_eds = mod.charger(cat, doc_dir)
+        if not s_eds:
+            continue
+        s_ref = series.referentiel(ROOT, mod.REFERENTIEL, mod.LISTES)
+        s_ents, s_pts, s_etats, s_an, s_meta = construire(s_eds, s_ref)
+        s_sans = mod.reconnaitre(s_an, s_ref)
+        s_out = mod.ecrire(ROOT, s_ents, s_pts, s_etats, s_meta)
+        ouv = collections.Counter(x["type"] for x in s_an if not x.get("reconnu") and x["type"] != "revision-forte")
+        print(f"{os.path.relpath(s_out, ROOT)} : {len(s_ents)} entité(s), {len(s_pts)} point(s), "
+              f"{len(s_etats)} état(s), {len(s_eds)} édition(s) ; anomalies : "
               + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
-              + f" ; reconnues {sum(1 for x in ip_an if x.get('reconnu'))}")
-        if ip_sans:
-            print("  écarts reconnus sans objet (indicateurs-performance) : "
-                  + "; ".join(" ".join(str(x) for x in k if x) for k in ip_sans))
-        anomalies = anomalies + ip_an
-    cb_eds = cb.charger(cat, doc_dir)
-    if cb_eds:
-        cb_ref = cb.charger_referentiel(ROOT)
-        nom = cb.charger_nomenclature(ROOT)
-        cb_ents, cb_pts, cb_etats, cb_an, cb_meta = cb.construire(cb_eds, cb_ref, nom, ind.cle_mission(iref))
-        cb_sans = cb.reconnaitre(cb_an, cb_ref)
-        cb_out = cb.ecrire(ROOT, cb_ents, cb_pts, cb_etats, cb_meta)
-        ouv = collections.Counter(x["type"] for x in cb_an if not x.get("reconnu"))
-        print(f"{os.path.relpath(cb_out, ROOT)} : {len(cb_ents)} entité(s), {len(cb_pts)} point(s), "
-              f"{len(cb_etats)} état(s), {len(cb_eds)} édition(s) ; anomalies : "
-              + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
-              + f" ; reconnues {sum(1 for x in cb_an if x.get('reconnu'))}")
-        if cb_sans:
-            print("  écarts reconnus sans objet (credits-budgetaires) : "
-                  + "; ".join(" ".join(str(x) for x in k if x) for k in cb_sans))
-        anomalies = anomalies + cb_an
-    rf_eds = rf.charger(cat, doc_dir)
-    if rf_eds:
-        rf_ref = rf.charger_referentiel(ROOT)
-        rf_ents, rf_pts, rf_etats, rf_an, rf_meta = rf.construire(rf_eds, rf_ref)
-        rf_sans = rf.reconnaitre(rf_an, rf_ref)
-        rf_out = rf.ecrire(ROOT, rf_ents, rf_pts, rf_etats, rf_meta)
-        ouv = collections.Counter(x["type"] for x in rf_an if not x.get("reconnu") and x["type"] != "revision-forte")
-        print(f"{os.path.relpath(rf_out, ROOT)} : {len(rf_ents)} entité(s), {len(rf_pts)} point(s), "
-              f"{len(rf_etats)} état(s), {len(rf_eds)} édition(s) ; anomalies : "
-              + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
-              + f" ; reconnues {sum(1 for x in rf_an if x.get('reconnu'))}")
-        if rf_sans:
-            print("  écarts reconnus sans objet (recettes-fiscales) : "
-                  + "; ".join(" ".join(str(x) for x in k if x) for k in rf_sans))
-        anomalies = anomalies + rf_an
+              + f" ; reconnues {sum(1 for x in s_an if x.get('reconnu'))}")
+        if s_sans:
+            print(f"  écarts reconnus sans objet ({mod.SERIE}) : "
+                  + "; ".join(" ".join(str(x) for x in k if x) for k in s_sans))
+        anomalies = anomalies + s_an
     if a.serie:
         anomalies = [x for x in anomalies if x.get("serie", df.SERIE) == a.serie]
     info = {"revision-forte", "rupture-regle"}

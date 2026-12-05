@@ -24,7 +24,6 @@ recopiant une valeur.
 """
 
 import collections
-import json
 import os
 import re
 
@@ -61,11 +60,7 @@ LUE_TABLEAU = {
 
 
 def charger_referentiel(root):
-    path = os.path.join(root, REFERENTIEL)
-    ref = {}
-    if os.path.exists(path):
-        with open(path) as f:
-            ref = json.load(f)
+    ref = series.referentiel(root, REFERENTIEL, ("ecarts_reconnus",))
     for k in ("impots", "missions"):
         ref.setdefault(k, {})
         ref[k].setdefault("renommages", [])
@@ -73,7 +68,6 @@ def charger_referentiel(root):
     ref["impots"].setdefault("rubriques", [])
     ref["missions"].setdefault("fusions", [])
     ref.setdefault("plus_couteuses", {}).setdefault("numeros", [])
-    ref.setdefault("ecarts_reconnus", [])
     return ref
 
 
@@ -472,20 +466,20 @@ def _candidats(serie, ents, pts, an, eds, rattache, cle_df, ref):
 def reconnaitre(serie, anomalies, ref):
     """Marque `reconnu` les anomalies que le référentiel reconnaît (`ecarts_reconnus`, par série, type, clé,
     édition et année), et les renommages candidats que le référentiel a déjà écrits."""
-    keys = {}
-    for e in ref["ecarts_reconnus"]:
-        if e.get("serie") != serie:
-            continue
-        for ed in e.get("editions") or [e.get("edition")]:
-            for y in e.get("annees") or [e.get("annee")]:
-                keys[(e["type"], e.get("cle") or e.get("numero"), ed, y)] = e
+    ecarts = [e for e in ref["ecarts_reconnus"] if e.get("serie") == serie]
+
+    def cles(e):
+        return [(e["type"], e.get("cle") or e.get("numero"), ed, y)
+                for ed in e.get("editions") or [e.get("edition")] for y in e.get("annees") or [e.get("annee")]]
+    sans = set(series.reconnaitre(
+        anomalies, ecarts, cles, lambda a: [(a["type"], a.get("cle") or a.get("numero"), a.get("edition"),
+                                             a.get("annee"))], lambda e: e["pourquoi"]))
+    for e in ecarts:
+        if any(k not in sans for k in cles(e)):
+            e["_vu"] = True
     ren = {(e["vers"], e["millesime"]) for k in ("impots", "missions") for e in ref[k]["renommages"]}
     fus = {(e["absorbee"], e["dans"], e["millesime"]) for e in ref["missions"]["fusions"]}
     for a in anomalies:
-        k = (a["type"], a.get("cle") or a.get("numero"), a.get("edition"), a.get("annee"))
-        if k in keys:
-            a["reconnu"] = keys[k]["pourquoi"]
-            keys[k]["_vu"] = True
         if a["type"] == "renommage-candidat" and (a["cle"].split(":", 1)[1], a["millesime"]) in ren:
             a["reconnu"] = "renommage écrit dans le référentiel"
         if a["type"] == "renommage-candidat" and (a["de"].split(":", 1)[1], a["cle"].split(":", 1)[1],

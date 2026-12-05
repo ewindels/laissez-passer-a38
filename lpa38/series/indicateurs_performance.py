@@ -24,7 +24,6 @@ Contrôles :
 """
 
 import hashlib
-import json
 import os
 import re
 from collections import Counter, defaultdict
@@ -35,8 +34,7 @@ SERIE = "indicateurs-performance"
 SCHEMA = "indicateurs-performance"
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REFERENTIEL = "referentiels/entites/correspondances-indicateurs-performance.json"
-NOMENCLATURE = "referentiels/entites/nomenclature-budgetaire.json"
-PARSEUR = "pap-rap@2006"
+LISTES = ("renommages", "migrations", "ruptures", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
 SEUIL_MOTIF_NON_LU = 5
 
 _ANNEE_MOTIF_RE = re.compile(r"\b(?:19|20)\d{2}\b")
@@ -284,49 +282,17 @@ def _motif_brut(brut):
     return " ".join(s.split())
 
 
-def charger_referentiel(root):
-    p = os.path.join(root, REFERENTIEL)
-    if not os.path.exists(p):
-        return {"renommages": [], "migrations": [], "ruptures": [], "ecarts_reconnus": []}
-    with open(p) as f:
-        return json.load(f)
-
-
-def charger_nomenclature(root):
-    p = os.path.join(root, NOMENCLATURE)
-    if not os.path.exists(p):
-        return {"programmes": []}
-    with open(p) as f:
-        return json.load(f)
-
 def charger(cat, doc_dir):
     """Toutes les éditions construites avec le parseur PAP/RAP, triées par millésime et type : leurs indicateurs
     (`indicateurs`), tirés des tableaux que le schéma a nommés."""
-    eds = []
-    for entry in cat.values():
-        if entry.get("parseur") != PARSEUR:
-            continue
-        out = doc_dir(entry)
-        if not os.path.exists(os.path.join(out, "tableaux.jsonl")):
-            continue
-        with open(os.path.join(out, "document.json")) as f:
-            meta = json.load(f)
+    def lire(ed, out):
         tabs = series.tableaux(out, _lu)
         mission = next((t["famille"].get("mission") for t in tabs), None)
-        inds = indicateurs(tabs, entry["id"])
+        inds = indicateurs(tabs, ed["id"])
         for r in inds:
             r["mission"] = mission
-        coll = entry.get("collection", "")
-        dtype = "pap" if ("/pap-" in coll or "-pap-" in entry["id"]) else "rap"
-        eds.append({
-            "id": entry["id"],
-            "collection": coll,
-            "millesime": meta["millesime"],
-            "document_type": dtype,
-            "indicateurs": inds,
-        })
-    eds.sort(key=lambda e: (e["millesime"], 0 if e["document_type"] == "pap" else 1, e["id"]))
-    return eds
+        return {"indicateurs": inds}
+    return series.editions_pap_rap(cat, doc_dir, lire)
 
 
 def _slug_court(texte, max_len=80):
@@ -337,26 +303,9 @@ def _slug_court(texte, max_len=80):
     return f"{s[:max_len - 7].rstrip('-')}-{h}"
 
 
-def _table_liens(ref):
-    """Dictionnaire clé -> clé finale (renommages + migrations chaînés)."""
-    liens = {}
-    for k in ("renommages", "migrations"):
-        for r in ref.get(k, []):
-            liens[r["de"]] = r["vers"]
-
-    def resoudre(cle):
-        vus = set()
-        while cle in liens and cle not in vus:
-            vus.add(cle)
-            cle = liens[cle]
-        return cle
-
-    return resoudre
-
-
 def construire(eds, ref, nomenclature, cle_mission):
     """Construit (entites, points, etats, anomalies, meta) pour la série indicateurs-performance."""
-    resoudre = _table_liens(ref)
+    resoudre = series.liens(ref["renommages"] + ref["migrations"])  # renommages et migrations chaînés
     prog_info = {p["code"]: p for p in nomenclature.get("programmes", [])}
 
     entites_map = {}
@@ -378,11 +327,9 @@ def construire(eds, ref, nomenclature, cle_mission):
 
         for r in ed["indicateurs"]:
             n_ind += 1
-            m_cle = cle_mission(r["mission"], mil) if r.get("mission") else None
+            m_cle = series.mission_de(r, mil, cle_mission, prog_info)
             prog_code = r.get("programme")
             p_cle = f"programme:{prog_code}" if prog_code else None
-            if not m_cle and prog_code and prog_code in prog_info:
-                m_cle = prog_info[prog_code]["mission"]
 
             m_slug = m_cle.split(":", 1)[1] if m_cle else "inconnu"
             scope = prog_code.lower() if prog_code else m_slug
@@ -509,7 +456,7 @@ def construire(eds, ref, nomenclature, cle_mission):
     entites = []
     for cle in sorted(entites_map):
         e = entites_map[cle]
-        tous_mil = sorted(e["pap"] | e["rap"])
+        editions, intitules = series.suivi_pap_rap(e)
         entites.append({
             "serie": SERIE,
             "cle": cle,
@@ -523,13 +470,8 @@ def construire(eds, ref, nomenclature, cle_mission):
             "unite_courante": e["unite_courante"],
             "point_de_vue": e["point_de_vue"],
             "repris_de": e["repris_de"],
-            "editions": {
-                "premiere": tous_mil[0],
-                "derniere": tous_mil[-1],
-                "pap": sorted(e["pap"]),
-                "rap": sorted(e["rap"]),
-            },
-            "intitules": [{"intitule": k, "millesimes": sorted(v)} for k, v in e["intitules"].items()],
+            "editions": editions,
+            "intitules": intitules,
         })
 
     # Contrôles
@@ -594,27 +536,19 @@ def construire(eds, ref, nomenclature, cle_mission):
             "constat": f"{len(pts_m)} point(s) dans {len(eds_m)} édition(s) en état « autre » avec chiffres ; ex. {ex}.",
         })
 
-    etats_pts = dict(sorted(Counter(p["etat"] for p in points).items()))
     meta = {
         "editions": meta_editions,
-        "etats_points": etats_pts,
+        "etats_points": series.etats_points(points),
         "rapprochement_pap_rap": {"compares": n_compares},
     }
     return entites, points, etats, anomalies, meta
 
 
 def reconnaitre(anomalies, ref):
-    """Marque `reconnu: True` les anomalies listées dans `ecarts_reconnus` ; renvoie celles sans objet."""
-    cles_ref = {}
-    for r in ref.get("ecarts_reconnus", []):
-        k = (r.get("type"), r.get("cle"), r.get("millesime"))
-        cles_ref[k] = False
-    for a in anomalies:
-        k = (a.get("type"), a.get("cle"), a.get("millesime"))
-        if k in cles_ref:
-            a["reconnu"] = True
-            cles_ref[k] = True
-    return [k for k, vu in cles_ref.items() if not vu]
+    """Marque `reconnu: True` les anomalies listées dans `ecarts_reconnus` (type, clé, millésime) ; renvoie
+    celles sans objet."""
+    cles = lambda x: [(x.get("type"), x.get("cle"), x.get("millesime"))]
+    return series.reconnaitre(anomalies, ref["ecarts_reconnus"], cles, cles)
 
 
 def ecrire(root, entites, points, etats, meta):
@@ -638,7 +572,7 @@ def ecrire(root, entites, points, etats, meta):
             "autre": "Autre précision imprimée avec la valeur (périmètre, marge d'erreur, décomposition…).",
         },
         "referentiel": REFERENTIEL,
-        "nomenclature": NOMENCLATURE,
+        "nomenclature": series.NOMENCLATURE,
         "etats_points": meta["etats_points"],
         "rapprochement_pap_rap": meta["rapprochement_pap_rap"],
         "editions": meta["editions"],

@@ -27,8 +27,6 @@ Contrôles (`lpa38 series --anomalies`) :
 - `etat-autre` : valeur imprimée non reconnue.
 """
 
-import difflib
-import json
 import os
 import re
 from collections import Counter, defaultdict
@@ -38,12 +36,10 @@ from ..collection.vm_t2.coherence import _norm_text
 from .. import schemas, series
 
 SERIE = "credits-budgetaires"
-PARSEUR = "pap-rap@2006"
 SCHEMA = "credits-par-action"
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-NOMENCLATURE = "referentiels/entites/nomenclature-budgetaire.json"
 REFERENTIEL = "referentiels/entites/correspondances-credits-budgetaires.json"
-SEUIL_SIM_INTITULE = 0.5
+LISTES = ("changements_perimetre", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
 _INT_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:[\s\u00a0\u202f]\d{3})*|\d+)$")
 _POINTS_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:\.\d{3})+)$")
 _MONTANT_FIN_RE = re.compile(r"^(.*\S)\s+(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:[\s\u00a0\u202f]\d{3})+)$")
@@ -60,55 +56,16 @@ def _norm_intitule(texte):
     return _norm_text(sans_annot)
 
 
-def charger_referentiel(root):
-    p = os.path.join(root, REFERENTIEL)
-    if not os.path.exists(p):
-        return {"changements_perimetre": [], "ecarts_reconnus": []}
-    with open(p) as f:
-        ref = json.load(f)
-    for k in ("changements_perimetre", "ecarts_reconnus"):
-        ref.setdefault(k, [])
-    return ref
-
-
-def charger_nomenclature(root):
-    p = os.path.join(root, NOMENCLATURE)
-    if not os.path.exists(p):
-        return {"programmes": []}
-    with open(p) as f:
-        return json.load(f)
-
-
 def charger(cat, doc_dir):
     """Toutes les éditions construites avec le parseur PAP/RAP dont le schéma `credits-par-action` a lu des
     crédits (`lignes`)."""
     schema = schemas.charger(SCHEMA, ROOT)
-    eds = []
-    for entry in cat.values():
-        if entry.get("parseur") != PARSEUR:
-            continue
-        out = doc_dir(entry)
-        if not os.path.exists(os.path.join(out, "tableaux.jsonl")):
-            continue
-        with open(os.path.join(out, "document.json")) as f:
-            meta = json.load(f)
-        coll = entry.get("collection", "")
-        dtype = "pap" if ("/pap-" in coll or "-pap-" in entry["id"]) else "rap"
-        lignes, titres = lignes_credits(series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") in (None, SCHEMA), True),
-                                entry["id"], dtype, schema["phases"])
-        if not lignes:
-            continue
-        eds.append({
-            "id": entry["id"],
-            "collection": coll,
-            "millesime": meta["millesime"],
-            "document_type": dtype,
-            "lignes": lignes,
-            "titres": titres,
-            "unite": schema["unite"],
-        })
-    eds.sort(key=lambda e: (e["millesime"], 0 if e["document_type"] == "pap" else 1, e["id"]))
-    return eds
+
+    def lire(ed, out):
+        tabs = series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") in (None, SCHEMA), True)
+        lignes, titres = lignes_credits(tabs, ed["id"], ed["document_type"], schema["phases"])
+        return {"lignes": lignes, "titres": titres, "unite": schema["unite"]} if lignes else None
+    return series.editions_pap_rap(cat, doc_dir, lire)
 
 
 def montant(cell):
@@ -275,6 +232,27 @@ def _cle_record(r, m_cle):
     return f"action:{r['programme']}-{r['action']}"
 
 
+def _sommes(type_, termes, total, imprimes, sommes, debut, cle, ed_id, mil):
+    """Un contrôle de somme d'une édition : chaque montant imprimé (`imprimes` : {clé de groupe: (montant,
+    source)}) et la somme de ses termes (`sommes` : {clé[debut:]: [somme, nombre]}), à une demi-unité par terme
+    près (l'arrondi à l'euro des comptes exécutés en centimes). Rend (sommes comparées, anomalies)."""
+    n, out = 0, []
+    for k, (v, src) in sorted(imprimes.items()):
+        if k[debut:] not in sommes:
+            continue
+        s, nb = sommes[k[debut:]]
+        n += 1
+        annee, grandeur, reference = k[-3:]
+        diff = s - v
+        if abs(diff) > max(1, 0.5 * nb):
+            out.append({"serie": SERIE, "type": type_, "cle": cle(k), "edition": ed_id, "millesime": mil,
+                        "annee": annee, "grandeur": grandeur, "reference": reference, "somme": s, "imprime": v,
+                        "ecart": diff,
+                        "constat": (f"{ed_id} {grandeur.upper()} {annee} ({reference}) : somme des {nb} {termes} "
+                                    f"= {s:,} € vs {total} = {v:,} € (écart {diff:+,} €, {src}).").replace(",", " ")})
+    return n, out
+
+
 def construire(eds, ref, nomenclature, cle_mission):
     """Construit (entites, points, etats, anomalies, meta) pour la série credits-budgetaires."""
     prog_info = {p["code"]: p for p in nomenclature.get("programmes", [])}
@@ -313,11 +291,9 @@ def construire(eds, ref, nomenclature, cle_mission):
 
         for r in ed["lignes"]:
             niv = r["niveau"]
-            m_cle = cle_mission(r["mission"], mil) if r.get("mission") else None
+            m_cle = series.mission_de(r, mil, cle_mission, prog_info)
             prog_code = r.get("programme")
             p_cle = f"programme:{prog_code}" if prog_code else None
-            if not m_cle and prog_code and prog_code in prog_info:
-                m_cle = prog_info[prog_code]["mission"]
             act_code = r.get("action")
             cle = _cle_record(r, m_cle)
             src = r["source"]
@@ -421,66 +397,18 @@ def construire(eds, ref, nomenclature, cle_mission):
                     act_sums[(prog_code, *k_ag)][0] += val
                     act_sums[(prog_code, *k_ag)][1] += 1
 
-        # Contrôle 1 : somme des actions = programme
-        for (m_cle, prog_code, annee, grandeur, reference), (pv, psrc) in sorted(prog_vals.items()):
-            ak = (prog_code, annee, grandeur, reference)
-            if ak not in act_sums:
-                continue
-            asum, acnt = act_sums[ak]
-            n_verif_act += 1
-            tol = max(1, 0.5 * acnt)
-            diff = asum - pv
-            if abs(diff) > tol:
-                anomalies.append({
-                    "serie": SERIE,
-                    "type": "somme-actions-programme",
-                    "cle": f"programme:{prog_code}",
-                    "edition": ed_id,
-                    "millesime": mil,
-                    "annee": annee,
-                    "grandeur": grandeur,
-                    "reference": reference,
-                    "somme": asum,
-                    "imprime": pv,
-                    "ecart": diff,
-                    "constat": (
-                        f"{ed_id} {grandeur.upper()} {annee} ({reference}) : somme des {acnt} actions "
-                        f"= {asum:,} € vs programme = {pv:,} € (écart {diff:+,} €, {psrc})."
-                    ).replace(",", " "),
-                })
-
-        # Contrôle 2 : somme des programmes = mission
-        for (m_cle, annee, grandeur, reference), (mv, msrc) in sorted(mission_vals.items()):
-            pk = (m_cle, annee, grandeur, reference)
-            if pk not in prog_sums:
-                continue
-            psum, pcnt = prog_sums[pk]
-            n_verif_mis += 1
-            tol = max(1, 0.5 * pcnt)
-            diff = psum - mv
-            if abs(diff) > tol:
-                anomalies.append({
-                    "serie": SERIE,
-                    "type": "somme-programmes-mission",
-                    "cle": m_cle or "mission:inconnue",
-                    "edition": ed_id,
-                    "millesime": mil,
-                    "annee": annee,
-                    "grandeur": grandeur,
-                    "reference": reference,
-                    "somme": psum,
-                    "imprime": mv,
-                    "ecart": diff,
-                    "constat": (
-                        f"{ed_id} {grandeur.upper()} {annee} ({reference}) : somme des {pcnt} programmes "
-                        f"= {psum:,} € vs mission = {mv:,} € (écart {diff:+,} €, {msrc})."
-                    ).replace(",", " "),
-                })
+        # somme des actions = programme ; somme des programmes = mission
+        n, an = _sommes("somme-actions-programme", "actions", "programme", prog_vals, act_sums, 1,
+                        lambda k: f"programme:{k[1]}", ed_id, mil)
+        n_verif_act += n
+        anomalies += an
+        n, an = _sommes("somme-programmes-mission", "programmes", "mission", mission_vals, prog_sums, 0,
+                        lambda k: k[0] or "mission:inconnue", ed_id, mil)
+        n_verif_mis += n
+        anomalies += an
 
         for r in ed["titres"]:
-            m_cle = cle_mission(r["mission"], mil) if r.get("mission") else None
-            if not m_cle and r["programme"] in prog_info:
-                m_cle = prog_info[r["programme"]]["mission"]
+            m_cle = series.mission_de(r, mil, cle_mission, prog_info)
             for v in r["valeurs"]:
                 pts_titres.append({
                     "cle": _cle_record(r, m_cle),
@@ -555,35 +483,28 @@ def construire(eds, ref, nomenclature, cle_mission):
         par_mil = {}
         for mil, dtype, ed_id, intit, src in occs:
             if mil not in par_mil or dtype == "pap":
-                par_mil[mil] = (ed_id, intit, src)
-        mils = sorted(par_mil)
-        for m1, m2 in zip(mils, mils[1:]):
-            ed1, t1, _ = par_mil[m1]
-            ed2, t2, s2 = par_mil[m2]
-            n1, n2 = _norm_intitule(t1), _norm_intitule(t2)
-            if not n1 or not n2 or n1 == n2:
-                continue
-            sim = difflib.SequenceMatcher(None, n1, n2).ratio()
-            if sim < SEUIL_SIM_INTITULE:
-                ruptures_par_cle[cle].append({"de": m1, "a": m2, "avant": t1, "apres": t2, "similarite": round(sim, 2)})
-                if (cle, m2) not in changements_decl:
-                    anomalies.append({
-                        "serie": SERIE,
-                        "type": "rupture-intitule",
-                        "cle": cle,
-                        "avant": m1,
-                        "apres": m2,
-                        "millesime": m2,
-                        "edition": ed2,
-                        "similarite": round(sim, 2),
-                        "constat": f"« {t1} » ({ed1}) → « {t2} » ({ed2}, {s2}) ; similarité {sim:.2f}.",
-                    })
+                par_mil[mil] = (intit, ed_id, src)
+        for (m1, t1, ed1, _), (m2, t2, ed2, s2), sim in series.ruptures_intitule(
+                [(m, *par_mil[m]) for m in sorted(par_mil)], _norm_intitule):
+            ruptures_par_cle[cle].append({"de": m1, "a": m2, "avant": t1, "apres": t2, "similarite": round(sim, 2)})
+            if (cle, m2) not in changements_decl:
+                anomalies.append({
+                    "serie": SERIE,
+                    "type": "rupture-intitule",
+                    "cle": cle,
+                    "avant": m1,
+                    "apres": m2,
+                    "millesime": m2,
+                    "edition": ed2,
+                    "similarite": round(sim, 2),
+                    "constat": f"« {t1} » ({ed1}) → « {t2} » ({ed2}, {s2}) ; similarité {sim:.2f}.",
+                })
 
     # Finalisation des entités
     entites = []
     for cle in sorted(entites_map):
         e = entites_map[cle]
-        tous_mil = sorted(e["pap"] | e["rap"])
+        editions, intitules = series.suivi_pap_rap(e)
         item = {
             "serie": SERIE,
             "cle": cle,
@@ -592,22 +513,16 @@ def construire(eds, ref, nomenclature, cle_mission):
             "programme": e["programme"],
             "action": e["action"],
             "intitule_courant": e["intitule_courant"],
-            "editions": {
-                "premiere": tous_mil[0],
-                "derniere": tous_mil[-1],
-                "pap": sorted(e["pap"]),
-                "rap": sorted(e["rap"]),
-            },
-            "intitules": [{"intitule": k, "millesimes": sorted(v)} for k, v in e["intitules"].items()],
+            "editions": editions,
+            "intitules": intitules,
         }
         if cle in ruptures_par_cle:
             item["ruptures"] = ruptures_par_cle[cle]
         entites.append(item)
 
-    etats_pts = dict(sorted(Counter(p["etat"] for p in points).items()))
     meta = {
         "editions": meta_editions,
-        "etats_points": etats_pts,
+        "etats_points": series.etats_points(points),
         "controles": {
             "sommes_actions_verifiees": n_verif_act,
             "sommes_programmes_verifiees": n_verif_mis,
@@ -619,22 +534,14 @@ def construire(eds, ref, nomenclature, cle_mission):
 
 
 def reconnaitre(anomalies, ref):
-    """Marque `reconnu: True` les anomalies listées dans `ecarts_reconnus` ; renvoie celles sans objet."""
-    cles_ref = {}
-    for r in ref.get("ecarts_reconnus", []):
-        k = (r.get("type"), r.get("cle"), r.get("millesime"), r.get("edition"), r.get("grandeur"))
-        cles_ref[k] = False
-    for a in anomalies:
-        for cand in (
-            (a.get("type"), a.get("cle"), a.get("millesime"), a.get("edition"), a.get("grandeur")),
-            (a.get("type"), a.get("cle"), a.get("millesime"), None, None),
-            (a.get("type"), a.get("cle"), None, a.get("edition"), a.get("grandeur")),
-        ):
-            if cand in cles_ref:
-                a["reconnu"] = True
-                cles_ref[cand] = True
-                break
-    return [k for k, vu in cles_ref.items() if not vu]
+    """Marque `reconnu: True` les anomalies listées dans `ecarts_reconnus` (type, clé, millésime, édition,
+    grandeur ; ou sans les deux derniers, ou sans le millésime) ; renvoie celles sans objet."""
+    champs = ("type", "cle", "millesime", "edition", "grandeur")
+    return series.reconnaitre(
+        anomalies, ref["ecarts_reconnus"], lambda e: [tuple(e.get(k) for k in champs)],
+        lambda a: [(a.get("type"), a.get("cle"), a.get("millesime"), a.get("edition"), a.get("grandeur")),
+                   (a.get("type"), a.get("cle"), a.get("millesime"), None, None),
+                   (a.get("type"), a.get("cle"), None, a.get("edition"), a.get("grandeur"))])
 
 
 def ecrire(root, entites, points, etats, meta):
@@ -664,7 +571,7 @@ def ecrire(root, entites, points, etats, meta):
             "hors-T2": "Autres titres (tous sauf le titre 2)",
         },
         "referentiel": REFERENTIEL,
-        "nomenclature": NOMENCLATURE,
+        "nomenclature": series.NOMENCLATURE,
         "etats_points": meta["etats_points"],
         "controles": meta["controles"],
         "editions": meta["editions"],

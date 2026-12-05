@@ -8,11 +8,21 @@ Une série vit dans `series/<serie>/`, toujours sous la même forme (docs/format
 
 Un dossier n'a qu'un type de clé. Rien n'y est saisi à la main : `lpa38 series` réécrit tout à partir
 de `corpus/` et des référentiels (`referentiels/entites/`).
+
+Ce que font plusieurs constructeurs de la même façon est ici : lire un référentiel (`referentiel`, `liens`) et
+reconnaître ses écarts (`reconnaitre`), les éditions des PAP et RAP (`editions_pap_rap`, `mission_de`,
+`suivi_pap_rap`), la clé de l'observation d'un point (`cellule`), et les contrôles d'une édition à l'autre
+(`ruptures_intitule`, `ecarts_facteur`).
 """
+import difflib
 import json
 import os
 import re
+import statistics
 import unicodedata
+from collections import Counter, defaultdict
+
+from ..collection.vm_t2.coherence import _norm_text
 
 ENTITES = "entites.jsonl"
 OCTETS = "entites.octets.json"  # {clé: [debut, fin]} : ce que lit le Worker
@@ -29,10 +39,139 @@ def slug(s):
     return s.strip("-")
 
 
+SEUIL_INTITULE = 0.5  # en deçà, deux intitulés d'une même clé ne se ressemblent plus
+PAP_RAP = "pap-rap@2006"
+NOMENCLATURE = os.path.join("referentiels", "entites", "nomenclature-budgetaire.json")
+
+
+def referentiel(root, chemin, listes=()):
+    """Un référentiel écrit à la main (`referentiels/entites/…`), {} s'il n'existe pas ; chaque clé de `listes`
+    y vaut au moins []."""
+    p, ref = os.path.join(root, chemin), {}
+    if os.path.exists(p):
+        with open(p) as f:
+            ref = json.load(f)
+    for k in listes:
+        ref.setdefault(k, [])
+    return ref
+
+
+def liens(paires):
+    """La clé finale d'une clé : les liens `de` → `vers` de `paires` (renommages, migrations), suivis de proche
+    en proche ; le dernier écrit l'emporte."""
+    vers = {r["de"]: r["vers"] for r in paires}
+
+    def resoudre(cle):
+        vus = set()
+        while cle in vers and cle not in vus:
+            vus.add(cle)
+            cle = vers[cle]
+        return cle
+    return resoudre
+
+
+def reconnaitre(anomalies, ecarts, cles, candidates, marque=lambda e: True):
+    """Marque `reconnu` (`marque(e)`) les anomalies qu'un écart du référentiel reconnaît : `cles(e)`, les clés
+    d'un écart `e` de `ecarts` (`ecarts_reconnus`) ; `candidates(a)`, celles d'une anomalie, essayées dans
+    l'ordre. Rend les clés d'écart qu'aucune anomalie n'a vues (à retirer du référentiel)."""
+    par, vues = {}, set()
+    for e in ecarts:
+        for k in cles(e):
+            par[k] = e
+    for a in anomalies:
+        k = next((k for k in candidates(a) if k in par), None)
+        if k is not None:
+            a["reconnu"] = marque(par[k])
+            vues.add(k)
+    return [k for k in par if k not in vues]
+
+
 def cellule(t, i, j):
     """La clé de l'observation (i, j) du tableau `t` dans son édition (`docs/format.md`, section 7) : ce que le
     point d'une série tiré d'un schéma porte à côté de sa `source`."""
     return {"tableau": t["id"], "rangee": i, "colonne": j}
+
+
+def editions_pap_rap(cat, doc_dir, lire):
+    """Les éditions construites du parseur des PAP et RAP, dans l'ordre (millésime, PAP puis RAP, id) : {id,
+    collection, millesime, document_type} et ce que `lire(édition, dossier)` en tire (None l'écarte)."""
+    eds = []
+    for entry in cat.values():
+        if entry.get("parseur") != PAP_RAP:
+            continue
+        out = doc_dir(entry)
+        if not os.path.exists(os.path.join(out, "tableaux.jsonl")):
+            continue
+        with open(os.path.join(out, "document.json")) as f:
+            millesime = json.load(f)["millesime"]
+        coll = entry.get("collection", "")
+        ed = {"id": entry["id"], "collection": coll, "millesime": millesime,
+              "document_type": "pap" if ("/pap-" in coll or "-pap-" in entry["id"]) else "rap"}
+        lu = lire(ed, out)
+        if lu is not None:
+            eds.append({**ed, **lu})
+    eds.sort(key=lambda e: (e["millesime"], 0 if e["document_type"] == "pap" else 1, e["id"]))
+    return eds
+
+
+def mission_de(r, millesime, cle_mission, programmes):
+    """La clé de la mission d'une ligne des PAP et RAP : celle de son libellé (`cle_mission`), sinon celle que la
+    nomenclature donne à son programme."""
+    m = cle_mission(r["mission"], millesime) if r.get("mission") else None
+    return m or (programmes.get(r.get("programme")) or {}).get("mission")
+
+
+def suivi_pap_rap(e):
+    """(éditions, intitulés) d'une entité suivie dans les PAP et RAP (`pap`, `rap` : ses millésimes ;
+    `intitules` : {intitulé: millésimes})."""
+    tous = sorted(e["pap"] | e["rap"])
+    return ({"premiere": tous[0], "derniere": tous[-1], "pap": sorted(e["pap"]), "rap": sorted(e["rap"])},
+            [{"intitule": k, "millesimes": sorted(v)} for k, v in e["intitules"].items()])
+
+
+def etats_points(points):
+    """Le décompte des points par `etat`, dans l'ordre des états."""
+    return dict(sorted(Counter(p["etat"] for p in points).items()))
+
+
+def similarite(a, b, norm=_norm_text):
+    """La ressemblance de deux intitulés, de 0 à 1, une fois `norm` appliquée (la typographie s'efface)."""
+    return difflib.SequenceMatcher(None, norm(a or ""), norm(b or "")).ratio()
+
+
+def ruptures_intitule(occs, norm=_norm_text):
+    """Les changements brusques d'intitulé d'une clé : [(a, b, similarité)] pour deux occurrences consécutives de
+    `occs` ([(millésime, intitulé, …)], dans l'ordre) dont les intitulés, `norm` appliquée, diffèrent et se
+    ressemblent à moins de `SEUIL_INTITULE`."""
+    return [(a, b, s) for a, b in zip(occs, occs[1:]) if norm(a[1]) and norm(b[1]) and norm(a[1]) != norm(b[1])
+            and (s := similarite(a[1], b[1], norm)) < SEUIL_INTITULE]
+
+
+def ecarts_facteur(points, facteur=10, plancher=5):
+    """Les années d'une clé dont les points chiffrés positifs s'écartent d'un facteur `facteur` ou plus, au-dessus
+    de `plancher` : [(clé, année, points, isolés, rapport)]. Un point isolé s'écarte aussi, du même facteur, des
+    autres points de l'année et des autres années de sa propre édition : la forme d'un chiffre mal lu ; sans
+    point isolé, c'est l'édition qui révise toute son estimation."""
+    groupes, par_edition = defaultdict(list), defaultdict(list)
+    for p in points:
+        if p["etat"] == "chiffre" and isinstance(p["valeur"], (int, float)) and p["valeur"] > 0:
+            groupes[(p["cle"], p["annee"])].append(p)
+            par_edition[(p["cle"], p["edition"])].append(p)
+    out = []
+    for (cle, a), ps in sorted(groupes.items()):
+        vs = [p["valeur"] for p in ps]
+        hi, lo = max(vs), min(vs)
+        if len(ps) < 2 or not (hi >= plancher and hi / lo >= facteur):
+            continue
+        isoles = []
+        for p in ps:
+            v, med = p["valeur"], statistics.median([q["valeur"] for q in ps if q is not p])
+            meme = [q["valeur"] for q in par_edition[(cle, p["edition"])] if q is not p]
+            r2 = max(v, statistics.median(meme)) / min(v, statistics.median(meme)) if meme else 0
+            if max(v, med) >= plancher and max(v, med) / min(v, med) >= facteur and r2 >= facteur:
+                isoles.append(p)
+        out.append((cle, a, ps, isoles, round(hi / lo, 1)))
+    return out
 
 
 def tableaux(doc_path, garder, avant=False):
