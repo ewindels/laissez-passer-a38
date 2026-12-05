@@ -1,0 +1,167 @@
+{
+  "famille": "credits-par-action",
+  "titre": "Crédits par programme, action, sous-action et titre (PAP, RAP)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Il dit comment les tableaux de crédits des PAP et des RAP se rangent en dimensions nommées et stables (classification administrative : programme, action, sous-action ; économique : titre ; phase ; exercice), avec les noms du Fiscal Data Package quand il en a. Deux formes : la récapitulation de la mission (programme et action, ou programme et titre) et la présentation de chaque programme par action et titre. Il dit aussi la structure attendue : un tableau de la famille qui ne s'y range pas a un défaut de structure, publié dans `famille.ecarts`. Voir docs/format.md, section 7.",
+  "parseur": "pap-rap",
+  "auteur": "agent",
+  "date": "2026-12-05",
+  "source": [
+    "plf-2010-pap-defense#p014-t244",
+    "plf-2024-pap-defense#p013-t250",
+    "plr-2006-rap-defense#p008-t227",
+    "plr-2015-rap-defense#p012-t243",
+    "plr-2015-rap-defense#p032-t255",
+    "plf-2015-pap-defense#p025-t254"
+  ],
+  "rangees": {
+    "programme": "^P?(\\d{3})$",
+    "action": "^(?:(\\d{3})[_.\\-–])?(\\d{2})$",
+    "sous_action": "^(\\d{2})[.\\-–](\\d{2})$",
+    "total": "^(?:total|totaux)\\b"
+  },
+  "phases": {
+    "propose": {"nature": "prevision", "fdp": "proposed", "sens": "demandé au projet de loi de finances (PLF)"},
+    "vote": {"nature": "prevision", "fdp": "approved", "sens": "ouvert en loi de finances initiale (LFI), avec ou sans fonds de concours selon `reference`"},
+    "execute": {"nature": "realisation", "fdp": "executed", "sens": "consommé (exécution du RAP)"}
+  },
+  "grandeurs": {"ae": "autorisations", "cp": "credits de paiement|credits|paiement"},
+  "formes": [
+    {
+      "nom": "programme-et-action",
+      "sens": "Récapitulation des crédits de la mission par programme et action : le programme est une rangée du tableau.",
+      "reconnaitre": {"titre": ["recapitulation des credits|presentation des credits", "programme et action"]},
+      "niveaux": ["total", "programme", "action", "sous_action"],
+      "titre_budgetaire": "total",
+      "lectures": [
+        {
+          "nom": "pap-deux-lignes",
+          "sens": "PAP 2023 et après : chaque rangée sur deux lignes, LFI N-1 puis PLF N, années dans la légende des libellés.",
+          "document": "pap",
+          "colonne_0": "\\blfi\\s+(20\\d{2})\\s+plf\\s+(20\\d{2})\\b",
+          "colonnes": [{}],
+          "lignes": [
+            {"phase": "vote", "reference": "lfi", "exercice": "colonne_0:1"},
+            {"phase": "propose", "reference": "plf", "exercice": "colonne_0:2"}
+          ],
+          "une_ligne": {"ligne": 2, "sauf": {"texte": "-100(?:,0+)?\\s*%", "libelle": "\\(ancien\\)"}, "alors": 1}
+        },
+        {
+          "nom": "rap-une-ligne",
+          "sens": "RAP 2006 : une rangée par entité, exécution N-1 et N en colonnes.",
+          "document": "rap",
+          "en_tete": "execution",
+          "colonnes": [
+            {"phase": "execute", "reference": "execution", "exercice": "N-1"},
+            {"phase": "execute", "reference": "execution", "exercice": "N"}
+          ]
+        },
+        {
+          "nom": "rap-deux-lignes",
+          "sens": "RAP 2007 et après : chaque rangée sur deux lignes, prévision LFI y.c. FdC et AdP puis consommation ; N-1 et N en colonnes.",
+          "document": "rap",
+          "colonnes": [{"exercice": "N-1"}, {"exercice": "N"}],
+          "lignes": [
+            {"phase": "vote", "reference": "lfi-yc-fdc"},
+            {"phase": "execute", "reference": "execution"}
+          ],
+          "une_ligne": {"ligne": 1, "sauf": {"libelle": "\\((?:ancien|nouveau)\\)"}, "alors": 2, "ecart": true}
+        },
+        {
+          "nom": "pap-une-ligne",
+          "sens": "PAP 2006 à 2022 : une rangée par entité, LFI N-1 et PLF N en colonnes ; la colonne des fonds de concours n'est pas lue.",
+          "document": "pap",
+          "en_tete": "lfi",
+          "colonnes": [
+            {"phase": "vote", "reference": "lfi", "exercice": "N-1"},
+            {"phase": "propose", "reference": "plf", "exercice": "N"}
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "programme-et-titre",
+      "sens": "Récapitulation des crédits de la mission par programme et titre : seul le total de la mission est lu (secours, quand la récapitulation par action n'en imprime pas).",
+      "reconnaitre": {"titre": ["recapitulation des credits|presentation des credits", "programme et titre"]},
+      "niveaux": ["total"],
+      "partielle": true,
+      "total": "tota(?:l|ux) pour la mission",
+      "titre_budgetaire": "total",
+      "lectures": [
+        {
+          "nom": "pap-une-ligne",
+          "document": "pap",
+          "en_tete": "lfi",
+          "colonnes": [
+            {"phase": "vote", "reference": "lfi", "exercice": "N-1"},
+            {"phase": "propose", "reference": "plf", "exercice": "N"}
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "action-et-titre",
+      "sens": "Présentation des crédits d'un programme par action (ou sous-action) et titre : le programme est dans l'en-tête de page ; AE ou CP, l'exercice et la phase sont dans l'en-tête des colonnes ou dans le titre au-dessus du tableau.",
+      "reconnaitre": {"colonne_0": "intitule de l'action", "colonnes": "titre|autres titres"},
+      "niveaux": ["total", "action", "sous_action"],
+      "programme": "en-tete-de-page",
+      "titres_budgetaires": {
+        "^titre\\s*2\\b": "T2", "^titre\\s*3\\b": "T3", "^titre\\s*5\\b": "T5", "^titre\\s*6\\b": "T6", "^titre\\s*7\\b": "T7",
+        "^autres titres": "hors-T2", "^total\\b": "total"
+      },
+      "references": {"y\\.?\\s*c\\.?\\s*fdc": "lfi-yc-fdc", "hors fdc": "lfi"},
+      "lectures": [
+        {
+          "nom": "rap-deux-lignes",
+          "sens": "RAP 2007 et après : prévision LFI puis consommation, sur deux lignes.",
+          "document": "rap",
+          "contexte": "prevision|votes|ouverts",
+          "lignes": [
+            {"phase": "vote", "reference": "lfi"},
+            {"phase": "execute", "reference": "execution"}
+          ],
+          "une_ligne": {"ligne": 1, "sauf": {"libelle": "\\((?:ancien|nouveau)\\)"}, "alors": 2, "ecart": true}
+        },
+        {
+          "nom": "rap-une-ligne",
+          "sens": "RAP 2006 : la consommation seule.",
+          "document": "rap",
+          "colonnes": [{"phase": "execute", "reference": "execution"}]
+        },
+        {
+          "nom": "pap-votes",
+          "sens": "PAP : crédits votés en LFI N-1 (titre « … crédits votés (loi de finances initiale) »).",
+          "document": "pap",
+          "titre": "votes|loi de finances initiale",
+          "colonnes": [{"phase": "vote", "reference": "lfi", "exercice": "N-1"}]
+        },
+        {
+          "nom": "pap-demandes",
+          "sens": "PAP : crédits demandés pour N.",
+          "document": "pap",
+          "colonnes": [{"phase": "propose", "reference": "plf", "exercice": "N"}]
+        }
+      ]
+    }
+  ],
+  "champs": [
+    ["doc", "string", "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"],
+    ["tableau", "string", "identifiant du tableau dans le document"],
+    ["rangee", "integer", "rang de la rangée dans les lignes du tableau"],
+    ["colonne", "integer", "rang de la colonne"],
+    ["forme", "string", "la forme du tableau dans la famille : programme-et-action, programme-et-titre, action-et-titre"],
+    ["exercice", "integer", "l'année budgétaire du montant (Fiscal Data Package : fiscalPeriod)"],
+    ["phase", "string", "propose (PLF), vote (LFI), execute (consommation) (Fiscal Data Package : proposed, approved, executed)"],
+    ["reference", "string", "le montant précis : plf, lfi (hors fonds de concours), lfi-yc-fdc (y compris fonds de concours et attributions de produits), execution"],
+    ["grandeur", "string", "ae (autorisations d'engagement) ou cp (crédits de paiement)"],
+    ["niveau", "string", "mission (total), programme, action ou sous_action : ne pas additionner deux niveaux"],
+    ["mission", "string", "la mission, telle que le document la nomme"],
+    ["programme", "string", "le code du programme (« P178 »), clé programme:P178 de la nomenclature budgétaire (Fiscal Data Package : administrative)"],
+    ["action", "string", "l'action (« P178-06 »), clé action:P178-06"],
+    ["sous_action", "string", "la sous-action (« P178-06-83 »)"],
+    ["titre", "string", "le titre de la dépense (Fiscal Data Package : economic) : T2 (personnel), T3, T5, T6, T7, hors-T2 (« Autres titres »), total (tous titres)"],
+    ["intitule", "string", "l'intitulé imprimé de la rangée, sans son code"],
+    ["montant", "number", "le montant ; vide quand la cellule dit qu'il manque (Fiscal Data Package : amount)"],
+    ["etat", "string", "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"],
+    ["unite", "string", "l'unité du montant (« € », « millions d'euros »)"]
+  ]
+}

@@ -33,9 +33,12 @@ from .parseur.tableaux import is_unit, unit_label
 from .parseur.texte import join_lines
 
 NUM = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[ \u00a0\u202f]\d{3})*(?:,\d+)?$|^[-−–+]?\d+(?:,\d+)?$")
+NUM_POINTS = re.compile(r"^[-−–+]?\s?\d{1,3}(?:\.\d{3}){2,}$")  # milliers séparés par des points
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
 MOYENNE = re.compile(r"(?i)\bmoyen")  # colonne de moyennes : son total n'est pas une somme
 TOTAL = re.compile(r"(?i)^(sous-|s/)?total")
+LEGENDE = re.compile(r"(?i)pr[ée]vision|consommation")  # la légende des lignes, redite en haut de page
+TOTAUX = re.compile(r"(?i)^(sous-|s/)?tota(l|ux)")
 DONT = re.compile(r"(?i)^(?:[-–—•]\s*)?dont\b")
 DASH_SUB = re.compile(r"^[-–—•]\s*\S")
 INCLUS = re.compile(r"(?i)\(\s*inclus(?:es?)?\b")
@@ -56,13 +59,16 @@ TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
 CODE_LIBELLE = re.compile(r"^(?:(?:Action|Programme)\s+(?:n°\s*)?)?(P?\d{2,3}(?:[.\-–_]\d{2})*)(?=\s|$|\s?[:–—-])")
 # le nom d'une ligne d'une rangée sur plusieurs lignes, imprimé en légende dans l'en-tête
 PHASE = re.compile(r"(?i)pr[ée]vision|consommation|r[ée]alis|ex[ée]cution|\bLFI\b|\bPLF\b|\bPAP\b|\bRAP\b|ouverts|engag|pay")
+SUITE = ("(", '"', "«", "“")  # un libellé qui commence ainsi finit celui du dessus
 CODE_NIVEAU = re.compile(r"^(\d{2,3})((?:[.\-–]\d{2})*)(?=\s|$)")
 
 
 def value(cell):
-    """Nombre lu dans une cellule (« 1 289 », « -0,5 »), ou None."""
+    """Nombre lu dans une cellule (« 1 289 », « -0,5 », « 9.228.962.631 » au PAP 2006), ou None."""
     c = (cell or "").strip()
-    if not NUM.match(c):
+    if NUM_POINTS.match(c):
+        c = c.replace(".", "")
+    elif not NUM.match(c):
         return None
     c = c.replace("−", "-").replace("–", "-")
     return float(re.sub(r"[\s  ]", "", c).replace(",", "."))
@@ -640,10 +646,15 @@ def _cles(rows, j):
     return out
 
 
-def _colonnes_libelle(rows):
-    """Nombre de colonnes de libellés : celles qui précèdent la première colonne où une rangée a un montant."""
-    firsts = [next((j for j, c in enumerate(r) if value(c) is not None), None) for r in rows]
+def _colonnes_libelle(rows, valeurs=None):
+    """Nombre de colonnes de libellés : celles qui précèdent la première colonne où une rangée a un montant.
+    Avec `valeurs`, un code n'est pas un montant (« 144 » dans la colonne « Numéro… »)."""
+    firsts = [next((j for j, c in enumerate(r) if value(c) is not None
+                    and (valeurs is None or i >= len(valeurs) or j >= len(valeurs[i]) or valeurs[i][j] is not None)),
+                   None) for i, r in enumerate(rows)]
     firsts = [j for j in firsts if j]
+    if not firsts and valeurs is not None:
+        return _colonnes_libelle(rows)  # aucun montant : les codes séparent les libellés des autres colonnes
     return min(firsts) if firsts else max((len(r) for r in rows), default=1)
 
 
@@ -677,12 +688,21 @@ def rangees(t, calc):
     est la suite. Les parents : l'intitulé de groupe pour les rangées qui le suivent, puis, parmi elles,
     la rangée de niveau imprimé plus haut (code, retrait, gras : `_niveau`) qui précède."""
     rows, cols_titres = t["lignes"], t.get("colonnes") or []
-    nl = _colonnes_libelle(rows)
+    nl = _colonnes_libelle(rows, t.get("valeurs"))
     cles = _colonnes_cles(rows, nl)
     valeurs_cles = [_cles(rows, j) for j in cles]
     out = [{} for _ in rows]
     tete = [None] * len(rows)  # première ligne de la rangée dont chaque ligne fait partie
     libelles = [_libelle(r, [j for j in range(nl) if j not in cles]) or _libelle(r, cles) for r in rows]
+    # une nomenclature codée dont les rangées tiennent sur deux lignes (Prévision / Consommation) : la fin
+    # d'un libellé sans code ni montant (« France ») est la seconde ligne de la rangée, pas une rangée
+    chiffre = [any(value(c) is not None for c in r[nl:]) for r in rows]
+    chiffrees = [i for i, lbl in enumerate(libelles)
+                 if (lbl[:1].isupper() or lbl[:1].isdigit()) and not TOTAL.match(lbl) and chiffre[i]]
+    codees = [i for i in chiffrees if CODE_LIBELLE.match(libelles[i])]
+    codee = len(chiffrees) >= 3 and len(codees) >= 0.8 * len(chiffrees) and sum(
+        1 for i in codees if i + 1 < len(rows) and chiffre[i + 1]
+        and (not libelles[i + 1] or libelles[i + 1][:1].islower())) >= 0.5 * len(codees)
     for i, r in enumerate(rows):
         lbl = libelles[i]
         has = any(value(c) is not None for c in r[nl:])
@@ -691,20 +711,36 @@ def rangees(t, calc):
             h = tete[h]
         prev_has = h is not None and any(value(c) is not None for c in rows[h][nl:])
         if has and h is not None and prev_has and libelles[h] and not TOTAL.match(libelles[h]) \
-                and (not lbl or lbl[:1].islower() or lbl[:1] == "(") and not DONT.match(lbl) \
-                and sum(1 for x in tete if x == h) < 3:
+                and (not lbl or lbl[:1].islower() or lbl[:1] in SUITE
+                     or (codee and sum(1 for x in tete if x == h) == 1 and CODE_LIBELLE.match(libelles[h])
+                         and not CODE_LIBELLE.match(lbl) and not TOTAUX.match(lbl)
+                         and not re.search(r"\d[  ]\d{3}\b", lbl))) \
+                and not DONT.match(lbl) and sum(1 for x in tete if x == h) < 3:
             tete[i] = h
             if lbl:
                 libelles[h] = join_lines([libelles[h], lbl])
             continue
-        if not has and i and lbl and (lbl[:1].islower() or lbl[:1] == "(") and libelles[i - 1]:
+        if has and not lbl and h is not None and not prev_has and h == i - 1 and libelles[h] \
+                and not TOTAL.match(libelles[h]) and not DONT.match(libelles[h]) and not _is_header(rows[h], cols_titres):
+            tete[i] = h  # montants centrés sur un libellé imprimé sur deux lignes, au-dessus et au-dessous
+            continue
+        dessus_h = tete[i - 1] if i and tete[i - 1] is not None else i - 1
+        if not has and i and lbl and libelles[dessus_h] and (
+                lbl[:1].islower() or lbl[:1] in SUITE
+                or (codee and CODE_LIBELLE.match(libelles[dessus_h]) and not CODE_LIBELLE.match(lbl)
+                    and not TOTAUX.match(lbl) and not DASH_SUB.match(lbl) and not DONT.match(lbl)
+                    and not LEGENDE.match(lbl) and not _is_header(r, cols_titres))):
             out[i]["role"] = "suite"
             tete[i] = tete[i - 1] if tete[i - 1] is not None else i - 1
             libelles[tete[i]] = join_lines([libelles[tete[i]], lbl])
             continue
         tete[i] = i
-    multi = sum(1 for i in range(len(rows)) if tete[i] == i and any(tete[x] == i for x in range(i + 1, len(rows))))
     heads = [i for i in range(len(rows)) if tete[i] == i]
+    lignes_de = {h: [] for h in heads}
+    for x in range(len(rows)):
+        if tete[x] in lignes_de and chiffre[x] and out[x].get("role") != "suite":
+            lignes_de[tete[x]].append(x)
+    multi = sum(1 for h in heads if len(lignes_de[h]) >= 2)
     noms = _noms_de_lignes(t, nl, cles, max((sum(1 for x in tete if x == h) for h in heads), default=1))
     agregats = {c["rangee"] for c in calc}
     parent = {}
@@ -727,7 +763,7 @@ def rangees(t, calc):
             out[i]["role"] = "entete"
             groupe = None
             continue
-        if _is_group(r) or (lbl and not any(value(c) is not None for c in r[nl:]) and not TOTAL.match(lbl)):
+        if _is_group(r) and not lignes_de[i] or (lbl and not lignes_de[i] and not TOTAL.match(lbl)):
             # un intitulé sans montant n'ouvre un groupe que s'il est imprimé au-dessus de la rangée qui le
             # suit ; sinon c'est une rangée de données sans montant (« Dépenses de personnel [1] »)
             suivante = next((x for x in heads[n + 1:] if not TOTAL.match(libelles[x])), None)
@@ -787,8 +823,8 @@ def rangees(t, calc):
         out[i]["chemin"] = [c for n, c in enumerate(chemin) if not n or chemin[n - 1] != c]
         if (m := CODE_LIBELLE.match(libelles[h])) and not out[i].get("role"):
             out[i]["code"] = m.group(1)
-        if multi >= 2 and any(tete[x] == h for x in range(len(rows)) if x != h) and out[i].get("role") != "suite":
-            out[i]["ligne"] = 1 + sum(1 for x in range(h, i) if tete[x] == h and out[x].get("role") != "suite")
+        if multi >= 2 and len(lignes_de[h]) >= 2 and i in lignes_de[h]:
+            out[i]["ligne"] = 1 + lignes_de[h].index(i)
             if out[i]["ligne"] <= len(noms):
                 out[i]["ligne_nom"] = noms[out[i]["ligne"] - 1]
         if h in agregats:

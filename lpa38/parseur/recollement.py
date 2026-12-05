@@ -64,6 +64,22 @@ def merge_tables_across_pages(prev_items, items):
             t["lignes"] = [[r[j] if j < len(r) else "" for j in ks] for r in t["lignes"]]
             t["colonnes"] = [t["colonnes"][j] if j < len(t["colonnes"]) else "" for j in ks]
     rows = list(ct["lignes"])
+    _serre = lambda x: "".join((x or "").split())
+    if ct["en_tetes"] and len(ct["colonnes"]) == len(pt["colonnes"]) > 1 and ct["colonnes"][0] \
+            and same_cols(ct["colonnes"][1:], pt["colonnes"][1:]) \
+            and _serre(pt["colonnes"][0]).startswith(_serre(ct["colonnes"][0])):
+        # En-tête répété dont la légende de la colonne des libellés (« Prévision LFI », « Consommation »)
+        # est lue dans les premières rangées, sans montants : elle retourne à l'en-tête.
+        reste, k = _serre(pt["colonnes"][0])[len(_serre(ct["colonnes"][0])):], 0
+        while reste and k < len(rows) and (rows[k][0] or "").strip() and not any(rows[k][1:]) \
+                and reste.startswith(_serre(rows[k][0])):
+            reste = reste[len(_serre(rows[k][0])):]
+            k += 1
+        if k and not reste:
+            ct["en_tetes"] = ct["en_tetes"] + rows[:k]
+            ct["colonnes"] = list(pt["colonnes"])
+            rows = rows[k:]
+            compte("legende-de-colonne-lue-dans-les-rangees")
     same_head = bool(ct["en_tetes"]) and same_cols(ct["colonnes"], pt["colonnes"])
     if ct["en_tetes"] and not same_head:
         # En-tête répété suivi d'une rangée sans montants (suite de cellule ou rangée de groupe),

@@ -315,6 +315,8 @@ Une ligne de `tableaux.jsonl` (extrait, mise en forme pour la lecture) :
 - **`bloc_legende`** : l'identifiant du bloc qui sert de légende au tableau : un titre, ou un paragraphe de 200 caractères au plus, imprimé juste au-dessus (moins de 40 points) sur la même page. Le texte reste dans ce bloc.
 - **`defauts`** : les cellules qui violent un invariant de l'extraction, `[rangée, colonne, défaut]` (`deux-montants` : deux montants imprimés à deux hauteurs lus dans une cellule ; `hors-colonne` : un montant hors de l'alignement des autres montants de sa colonne). Absent d'un tableau sans défaut.
 - Dans `rangees`, deux champs encore : **`code`**, le code en tête du libellé (« 06 », « 05-83 », « 11.01 », « 178_06 » ; « Action n° 02 : … » donne « 02 ») ; **`ligne_nom`**, le nom d'une ligne d'une rangée sur plusieurs lignes, quand l'en-tête des libellés l'imprime en légende (« Prévision LFI », « Consommation »). Dans `calculs`, **`verifiees`** : les colonnes où le contrôle a pu sommer (le total et ses termes y sont lisibles).
+- **`notes`** : les lignes de note propres au tableau (« * Un signe positif représente une économie… »), sorties des lignes. Une note « * … » imprimée juste sous le tableau, hors de sa grille, y va aussi, si elle est sur la dernière page du tableau et si le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** … »).
+- **`famille`** : pour un tableau d'une famille qui a un schéma, ce que mesurent ses rangées et ses colonnes en dimensions nommées (plus bas, « Schémas de famille »).
 
 ### Observations : le format long
 
@@ -342,8 +344,45 @@ Chaque tableau donne aussi ses **observations** : une par nombre de `valeurs`, e
 
 Pas d'observation pour une rangée de rôle `groupe`, `entete` ou `suite`, ni pour un pourcentage ou un code (ils sont `null` dans `valeurs`).
 
-Une observation générique ne suffit pas à croiser des éditions : son chemin est du texte libre, et un même code désigne des rangées différentes selon le programme (« 06 Diplomatie de défense » au programme 144, « 06 Surcoûts liés aux opérations extérieures » au programme 178). Les schémas de famille, à venir, ajouteront au paquet de leur collection des dimensions nommées et stables (programme, action, titre, phase).
-- **`notes`** : les lignes de note propres au tableau (« * Un signe positif représente une économie… »), sorties des lignes. Une note « * … » imprimée juste sous le tableau, hors de sa grille, y va aussi, si elle est sur la dernière page du tableau et si le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** … »).
+Une observation générique ne suffit pas à croiser des éditions : son chemin est du texte libre, et un même code désigne des rangées différentes selon le programme (« 06 Diplomatie de défense » au programme 144, « 06 Surcoûts liés aux opérations extérieures » au programme 178). C'est le rôle des schémas de famille.
+
+### Schémas de famille : des dimensions nommées
+
+Un **schéma de famille** dit, une fois pour une famille de tableaux, comment ses rangées et ses colonnes se rangent en dimensions nommées et stables d'une édition à l'autre, avec les noms du [Fiscal Data Package](https://specs.frictionlessdata.io/fiscal-data-package/) quand il en a. C'est un fichier déclaré, écrit à la main avec ses sources et relu comme les correspondances : `referentiels/schemas/<famille>.json`. `lpa38/schemas.py` l'applique après la structure, sans relire la grille : il lit `rangees` (`code`, `ligne`, `chemin`) et `colonnes`. Il n'y en a qu'un pour l'instant :
+
+- **`credits-par-action`** (PAP et RAP). Trois formes : la récapitulation de la mission par programme et action (`programme-et-action` : le programme est une rangée), la même par programme et titre (`programme-et-titre` : seul le total de la mission est lu), et la présentation de chaque programme par action et titre (`action-et-titre` : le programme est dans l'en-tête de page, AE ou CP et l'exercice souvent dans le titre au-dessus du tableau). Chaque forme a ses lectures, choisies par le document (PAP ou RAP) et par l'en-tête : une rangée par entité et les exercices en colonnes (PAP 2006 à 2022, RAP 2006), ou chaque rangée sur deux lignes (LFI N-1 puis PLF N aux PAP depuis 2023 ; prévision puis consommation aux RAP depuis 2007).
+
+Un tableau lu par un schéma reçoit **`famille`** :
+
+```json
+"famille": {"nom": "credits-par-action", "forme": "programme-et-action", "lecture": "rap-deux-lignes", "mission": "Défense",
+  "rangees": [[1, {"niveau": "programme", "intitule": "Environnement et prospective de la politique de défense",
+                   "programme": "P144", "phase": "vote", "reference": "lfi-yc-fdc"}], …],
+  "colonnes": [[1, {"grandeur": "ae", "titre": "total", "exercice": 2014}], …],
+  "ecarts": [[96, "une-ligne"]]}
+```
+
+- **`rangees`** et **`colonnes`** : ce que chaque rangée et chaque colonne nommées mesurent. La cellule `[i, j]` est dans la famille quand sa rangée et sa colonne le sont ; ses dimensions sont celles de sa colonne, complétées par celles de sa rangée (une colonne « Total y.c. FdC et AdP » fixe la `reference` de la phase votée).
+- Les niveaux se lisent aux codes : trois chiffres pour un programme (`P178`), deux pour une action (`P178-06`, aussi « 178_06 »), deux et deux pour une sous-action (`P178-06-83`, « 06-83 » ou « 06.83 ») ; un « Total » est le niveau `mission`. Le programme d'une action vient de la rangée du programme au-dessus (forme `programme-et-action`, même dans un tableau qui en continue un autre) ou de l'en-tête de page (forme `action-et-titre`).
+- **`ecarts`** : ce que le schéma attend et que la structure ne donne pas, rangée par rangée : `rangee-sans-niveau` (une rangée chiffrée sans code ni total), `une-ligne` (une ligne là où il en faut deux, aux RAP, hors action « (ancien) » ou « (nouveau) »), `trop-de-lignes`, `sans-programme`, `plusieurs-montants` (des rangées fondues en une cellule : rien n'en est lu). Un écart est un défaut de structure, à régler dans le parseur ; il n'est jamais deviné. Ils sont comptés dans `lpa38 regles` (`schema-credits-par-action-<ecart>`).
+
+Le paquet de la collection reçoit une ressource par famille, **`<famille>.parquet`** (`credits-par-action.parquet`), une ligne par observation de la famille. Sa clé (`doc`, `tableau`, `rangee`, `colonne`) est aussi une clé étrangère vers `observations` : elle renvoie à la cellule, donc à la page.
+
+| Champ | Sens |
+| --- | --- |
+| `doc`, `tableau`, `rangee`, `colonne` | la clé de l'observation générique |
+| `forme` | `programme-et-action`, `programme-et-titre` ou `action-et-titre` |
+| `exercice` | l'année budgétaire du montant (FDP : *fiscalPeriod*) |
+| `phase` | `propose` (PLF), `vote` (LFI), `execute` (consommation) (FDP : *proposed*, *approved*, *executed*) |
+| `reference` | le montant précis : `plf`, `lfi` (hors fonds de concours), `lfi-yc-fdc` (y compris fonds de concours et attributions de produits), `execution` |
+| `grandeur` | `ae` ou `cp` |
+| `niveau` | `mission` (total), `programme`, `action`, `sous_action` : ne pas additionner deux niveaux |
+| `mission`, `programme`, `action`, `sous_action` | la classification administrative : la mission telle que le document la nomme, puis `P178`, `P178-06`, `P178-06-83` (les clés `programme:P178` et `action:P178-06` de la nomenclature budgétaire et des séries) |
+| `titre` | la classification économique : `T2` (personnel), `T3`, `T5`, `T6`, `T7`, `hors-T2` (« Autres titres »), `total` (tous titres) |
+| `intitule` | l'intitulé imprimé de la rangée, sans son code |
+| `montant`, `etat`, `unite` | le montant (vide quand la cellule dit qu'il manque : `etat`), son unité (`€`) |
+
+Pour suivre une action d'une édition à l'autre : `SELECT exercice, phase, reference, montant FROM 'credits-par-action.parquet' WHERE action = 'P178-06' AND grandeur = 'cp' AND titre = 'total'`. Les crédits budgétaires (section 8) sont lus dans la forme `programme-et-action` de ce schéma.
 
 ### Tableau coupé par un changement de page
 
@@ -554,7 +593,7 @@ Quatrième type : un agrégat ou une ligne budgétaire de recette fiscale de l'�
 
 ### Le crédit budgétaire d'un PAP ou d'un RAP (`credit-budgetaire`)
 
-Cinquième type : les autorisations d'engagement (AE) et crédits de paiement (CP) d'une mission, d'un programme ou d'une action, tirés des tableaux récapitulatifs des PAP et des RAP (collections `plf/pap-*` et `plr/rap-*`, parseur commun `pap-rap@2006`, fonction `extraire_credits` dans `lpa38/collection/pap_rap.py`).
+Cinquième type : les autorisations d'engagement (AE) et crédits de paiement (CP) d'une mission, d'un programme ou d'une action, tirés des tableaux récapitulatifs des PAP et des RAP (collections `plf/pap-*` et `plr/rap-*`, parseur commun `pap-rap@2006`, fonction `extraire_credits` dans `lpa38/collection/pap_rap.py`). Ces tableaux sont lus par le schéma de famille `credits-par-action` (section 7, « Schémas de famille ») : un enregistrement par rangée de mission, de programme ou d'action de la forme `programme-et-action`, ses `valeurs` dans les cellules de la famille ; `nature` vaut `prevision` pour les phases `propose` et `vote`, `realisation` pour `execute`.
 
 ```json
 {

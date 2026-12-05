@@ -15,12 +15,15 @@ Contrôle `couverture-indicateurs` : chaque tableau d'indicateur en section perf
 à un indicateur et chaque titre d'indicateur en section performance produit un enregistrement.
 """
 
+import os
 import re
 
-from .. import signalements
+from .. import schemas, signalements
 
 TYPE = "indicateur-performance"
 TYPE_CREDIT = "credit-budgetaire"
+SCHEMA_CREDITS = "credits-par-action"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NOM_COUVERTURE = "couverture-indicateurs"
 HORS_TEXTE = ("entete-page", "pied-page")
 
@@ -738,10 +741,6 @@ def enregistrements(blocks, doc_id, warnings):
 _CREDIT_INT_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:[\s\u00a0\u202f]\d{3})*|\d+)$")
 _CREDIT_DOT_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:\.\d{3})+)$")
 _CREDIT_TRAILING_NUM_RE = re.compile(r"^(.*\S)\s+(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:[\s\u00a0\u202f]\d{3})+)$")
-_CODE_PROG_ONLY_RE = re.compile(r"^(\d{3})$")
-_CODE_PROG_LABEL_RE = re.compile(r"^(\d{3})\s*(?:[–\-:]\s*|\s+)(.+)$")
-_CODE_SOUS_ACT_RE = re.compile(r"^(\d{2})\s*[-–]\s*(\d{2})\b")
-_CODE_ACT_ONLY_RE = re.compile(r"^(\d{2})$")
 _CODE_ACT_LABEL_RE = re.compile(r"^(\d{2})\s*(?:[–\-:]\s*|\s+)(.+)$")
 _TOTAL_MISSION_RE = re.compile(r"^(?:total|totaux)\b", re.I)
 _DOC_YEAR_RE = re.compile(r"(?:19|20)\d{2}")
@@ -788,142 +787,6 @@ def _is_rap_doc(doc_id, blocks):
     return False
 
 
-def _credit_action_table_schema(tab, is_rap, doc_year):
-    """Reconnaît le schéma de colonnes d'un tableau Récapitulation des crédits par programme et action."""
-    cols = [" ".join(c.split()) for c in tab.get("colonnes", [])]
-    norms = [_norm_ascii(c) for c in cols]
-    if not norms:
-        return None
-    c0 = norms[0]
-
-    # Mode 1 : PAP 2023+ à rangées appariées (col0 porte « LFI YYYY PLF ZZZZ »)
-    m_lfi_plf = re.search(r"\blfi\s+(20\d{2})\s+plf\s+(20\d{2})\b", c0)
-    if m_lfi_plf:
-        y_lfi, y_plf = int(m_lfi_plf.group(1)), int(m_lfi_plf.group(2))
-        ae_idx = next((i for i, h in enumerate(norms) if "autorisations d'engagement" in h), None)
-        cp_idx = next((i for i, h in enumerate(norms) if "credits de paiement" in h), None)
-        if ae_idx is not None and cp_idx is not None:
-            return {
-                "mode": "pap-paired",
-                "ae_col": ae_idx,
-                "cp_col": cp_idx,
-                "y_lfi": y_lfi,
-                "y_plf": y_plf,
-                "label_cols": 1,
-            }
-
-    # Mode 2 : RAP (2006 une rangée par entité ; 2007+ rangées appariées Prévision / Consommation)
-    if is_rap:
-        ae_start = next((i for i, h in enumerate(norms) if "autorisations d'engagement" in h), None)
-        cp_start = next((i for i, h in enumerate(norms) if "credits de paiement" in h), None)
-        if ae_start is not None and cp_start is not None and ae_start + 1 < cp_start and cp_start + 1 < len(norms):
-            y1_m = ANNEE_RE.search(norms[ae_start])
-            y2_m = ANNEE_RE.search(norms[ae_start + 1])
-            y1 = int(y1_m.group(1)) if y1_m else (doc_year - 1 if doc_year else None)
-            y2 = int(y2_m.group(1)) if y2_m else doc_year
-            if "execution" in norms[ae_start] or "execution" in norms[ae_start + 1]:
-                return {
-                    "mode": "rap-single",
-                    "specs": [
-                        (ae_start, "ae", y1, "realisation", "execution"),
-                        (ae_start + 1, "ae", y2, "realisation", "execution"),
-                        (cp_start, "cp", y1, "realisation", "execution"),
-                        (cp_start + 1, "cp", y2, "realisation", "execution"),
-                    ],
-                    "label_cols": 2 if ae_start >= 2 else 1,
-                }
-            return {
-                "mode": "rap-paired",
-                "ae_cols": (ae_start, ae_start + 1),
-                "cp_cols": (cp_start, cp_start + 1),
-                "years": (y1, y2),
-                "label_cols": 2 if ae_start >= 2 else 1,
-            }
-
-    # Mode 3 : PAP 2006–2022 à une rangée par entité (AE LFI N-1, AE PLF N, ..., CP LFI N-1, CP PLF N, ...)
-    ae_start = next((i for i, h in enumerate(norms) if "autorisations d'engagement" in h), None)
-    cp_start = next((i for i, h in enumerate(norms) if "credits de paiement" in h), None)
-    if ae_start is not None and cp_start is not None:
-        has_lfi = any("lfi" in h for h in norms[ae_start:])
-        if not has_lfi:
-            return None
-        ae_lfi_col = ae_start
-        ae_plf_col = ae_start + 1
-        cp_lfi_col = cp_start
-        cp_plf_col = cp_start + 1
-        y_lfi = None
-        y_plf = None
-        m_y1 = ANNEE_RE.search(norms[ae_lfi_col])
-        if m_y1:
-            y_lfi = int(m_y1.group(1))
-        m_y2 = ANNEE_RE.search(norms[ae_plf_col]) if ae_plf_col < len(norms) else None
-        if m_y2:
-            y_plf = int(m_y2.group(1))
-        else:
-            ys = ANNEE_RE.findall(norms[ae_lfi_col])
-            if len(ys) >= 2:
-                y_lfi, y_plf = int(ys[0]), int(ys[1])
-        if y_lfi is None and doc_year:
-            y_lfi = doc_year - 1
-        if y_plf is None and doc_year:
-            y_plf = doc_year
-        return {
-            "mode": "pap-single",
-            "specs": [
-                (ae_lfi_col, "ae", y_lfi, "prevision", "lfi"),
-                (ae_plf_col, "ae", y_plf, "prevision", "plf"),
-                (cp_lfi_col, "cp", y_lfi, "prevision", "lfi"),
-                (cp_plf_col, "cp", y_plf, "prevision", "plf"),
-            ],
-            "label_cols": 2 if ae_start >= 2 else 1,
-        }
-    return None
-
-
-def _classify_credit_row(row, label_cols):
-    """Identifie (kind, code, intitule) d'une rangée de tableau programme/action."""
-    c0 = " ".join(row[0].split()) if row else ""
-    c1 = " ".join(row[1].split()) if label_cols >= 2 and len(row) > 1 else ""
-
-    if not c0 and not c1:
-        return "suite", None, ""
-
-    first_txt = c0 or c1
-    if _TOTAL_MISSION_RE.match(first_txt):
-        return "mission", None, first_txt
-
-    if label_cols >= 2 and c0:
-        if _CODE_SOUS_ACT_RE.match(c0):
-            return "sous-action", c0, c1
-        if _CODE_PROG_ONLY_RE.match(c0):
-            return "programme", f"P{c0}", c1
-        if _CODE_ACT_ONLY_RE.match(c0):
-            return "action", c0, c1
-
-    if c0:
-        if _CODE_SOUS_ACT_RE.match(c0):
-            return "sous-action", c0.split()[0], c0
-        mp = _CODE_PROG_LABEL_RE.match(c0)
-        if mp:
-            return "programme", f"P{mp.group(1)}", mp.group(2).strip()
-        ma = _CODE_ACT_LABEL_RE.match(c0)
-        if ma:
-            if any(len(re.findall(r"\d{1,3}(?:\.\d{3})+", c)) >= 2 for c in row[1:]):
-                return "merged-actions", None, c0
-            return "action", ma.group(1), ma.group(2).strip()
-
-    return "suite", None, (c1 if (label_cols >= 2 and not c0) else c0)
-
-
-def _row_has_amounts(row, col_indices):
-    for ci in col_indices:
-        if ci < len(row) and row[ci].strip():
-            _, etat, _ = _parse_credit_amount(row[ci])
-            if etat in ("chiffre", "sans-objet"):
-                return True
-    return False
-
-
 def _make_credit_record(niveau, mission, prog_code, prog_intit, act_code, intitule, valeurs, tab_ref, page):
     if niveau == "mission":
         numero = "credit:mission"
@@ -946,31 +809,6 @@ def _make_credit_record(niveau, mission, prog_code, prog_intit, act_code, intitu
         "sources": {"tableau": tab_ref},
         "page": page,
     }
-
-
-def _extract_mission_total_from_titre_table(tab_id, tab_page, tab, doc_id, mission, doc_year):
-    """Extrait « Total(aux) pour la mission » du tableau Récapitulation par programme et titre (PAP 2006–2019)."""
-    schema = _credit_action_table_schema(tab, is_rap=False, doc_year=doc_year)
-    if not schema or schema["mode"] != "pap-single":
-        return None
-    for row in tab.get("lignes", []):
-        r0 = _norm_ascii(" ".join(row[:schema["label_cols"]]))
-        if "total pour la mission" in r0 or "totaux pour la mission" in r0:
-            valeurs = []
-            for ci, gr, yr, nat, ref in schema["specs"]:
-                cell = row[ci] if ci < len(row) else ""
-                val, etat, brut = _parse_credit_amount(cell)
-                if etat != "vide":
-                    valeurs.append({
-                        "grandeur": gr, "annee": yr, "nature": nat, "reference": ref,
-                        "brut": brut, "valeur": val, "etat": etat,
-                    })
-            if valeurs:
-                return _make_credit_record(
-                    "mission", mission, None, None, None, mission or "Mission",
-                    valeurs, f"{doc_id}#{tab_id}", tab_page,
-                )
-    return None
 
 
 def _extract_mission_total_from_rap_prog_table(tabs, doc_id, mission, doc_year):
@@ -1077,297 +915,65 @@ def _extract_per_prog_actions_fallback(blocks, doc_id, mission, doc_year, progs_
     return records
 
 
+def _credit_records(b, doc_id, prog_intits):
+    """Les crédits (mission, programme, action) d'un tableau lu par le schéma `credits-par-action` : une
+    entité par rangée nommée, ses montants dans les cellules de la famille, ligne par ligne. Les
+    sous-actions ne sont pas retenues (section 8). `prog_intits` garde l'intitulé de chaque programme, d'un
+    tableau à l'autre."""
+    t, f = b["tableau"], b["tableau"]["famille"]
+    phases = schemas.charger(SCHEMA_CREDITS, ROOT)["phases"]
+    colonnes, idx = [j for j, _ in f["colonnes"]], schemas.index(f)
+    entites = {}
+    for i, d in f["rangees"]:
+        if d["niveau"] == "sous_action":
+            continue
+        cle = (d["niveau"], d.get("programme"), d.get("action"))
+        e = entites.setdefault(cle, {"d": d, "valeurs": []})
+        for j in colonnes:
+            dims = schemas.dimensions(idx, i, j)
+            if dims is None:
+                continue
+            val, etat, brut = _parse_credit_amount(t["lignes"][i][j] if j < len(t["lignes"][i]) else "")
+            if etat != "vide":
+                e["valeurs"].append({"grandeur": dims["grandeur"], "annee": dims.get("exercice"),
+                                     "nature": phases[dims["phase"]]["nature"], "reference": dims["reference"],
+                                     "brut": brut, "valeur": val, "etat": etat})
+    records = []
+    for (niveau, prog, action), e in entites.items():
+        intitule = e["d"]["intitule"]
+        if niveau == "programme":
+            prog_intits[prog] = intitule
+        records.append(_make_credit_record(
+            niveau, f.get("mission"), prog, prog_intits.get(prog) if prog else None,
+            action.split("-")[-1] if action else None,
+            (f.get("mission") or intitule) if niveau == "mission" else intitule,
+            e["valeurs"], f"{doc_id}#{b['id']}", b["page"]))
+    return records
+
+
 def extraire_credits(blocks, doc_id, mission, warnings):
-    """Extrait les crédits budgétaires (mission, programme, action ; AE/CP en €) des tableaux récapitulatifs."""
+    """Les crédits budgétaires (mission, programme, action ; AE/CP en €) des récapitulations de la mission,
+    lues par le schéma `credits-par-action` (`referentiels/schemas/`). Secours : les actions d'un programme
+    absentes de la récapitulation (PAP 2006), le total de la mission absent de la récapitulation par action
+    (récapitulation par programme et titre au PAP, par programme au RAP)."""
     is_rap = _is_rap_doc(doc_id, blocks)
     doc_year = _doc_year(doc_id, blocks)
-
-    last_title = ""
-    act_tabs = []
-    titre_tabs = []
-    rap_prog_tabs = []
-    for b in blocks:
-        if b["type"] in HORS_TEXTE:
-            continue
-        if b["type"] == "titre":
-            last_title = " ".join(b.get("texte", "").split())
-            continue
-        if b["type"] == "tableau":
-            lt = _norm_ascii(last_title)
-            entry_t = (b["id"], b["page"], b["tableau"])
-            if ("recapitulation des credits" in lt or "presentation des credits" in lt) and "programme et action" in lt:
-                act_tabs.append(entry_t)
-            elif ("recapitulation des credits" in lt or "presentation des credits" in lt) and "programme et titre" in lt:
-                titre_tabs.append(entry_t)
-            elif "emplois par programme" in lt and is_rap:
-                rap_prog_tabs.append(entry_t)
-
+    lus = schemas.appliquer(schemas.charger(SCHEMA_CREDITS, ROOT), blocks, doc_id, mission)
+    act_tabs = [b for b in lus if b["tableau"]["famille"]["forme"] == "programme-et-action"]
     if not act_tabs:
         return []
+    rap_prog_tabs = []
+    last_title = ""
+    for b in blocks:
+        if b["type"] == "titre":
+            last_title = " ".join(b.get("texte", "").split())
+        elif b["type"] == "tableau" and is_rap and "emplois par programme" in _norm_ascii(last_title):
+            rap_prog_tabs.append((b["id"], b["page"], b["tableau"]))
 
-    records = []
-    cur_prog = None
-    cur_prog_intit = None
-    prog_intits = {}
-    progs_avec_actions = set()
-    has_mission_rec = False
-
-    for tab_id, tab_page, tab in act_tabs:
-        schema = _credit_action_table_schema(tab, is_rap, doc_year)
-        if schema is None:
-            continue
-        mode = schema["mode"]
-        label_cols = schema["label_cols"]
-        tab_ref = f"{doc_id}#{tab_id}"
-        rows = tab.get("lignes", [])
-
-        if mode in ("pap-single", "rap-single"):
-            val_cols = [ci for ci, *_ in schema["specs"]]
-            pending_rec = None
-            for row in rows:
-                kind, code, intit = _classify_credit_row(row, label_cols)
-                if kind in ("merged-actions", "sous-action"):
-                    pending_rec = None
-                    continue
-                if kind == "suite":
-                    if pending_rec is not None:
-                        if intit:
-                            pending_rec["intitule"] = f"{pending_rec['intitule']} {intit}".strip()
-                            if pending_rec["niveau"] == "programme":
-                                cur_prog_intit = pending_rec["intitule"]
-                                pending_rec["intitule_programme"] = cur_prog_intit
-                                prog_intits[pending_rec["programme"]] = cur_prog_intit
-                        if not pending_rec["valeurs"] and _row_has_amounts(row, val_cols):
-                            for ci, gr, yr, nat, ref in schema["specs"]:
-                                cell = row[ci] if ci < len(row) else ""
-                                val, etat, brut = _parse_credit_amount(cell)
-                                if etat != "vide":
-                                    pending_rec["valeurs"].append({
-                                        "grandeur": gr, "annee": yr, "nature": nat, "reference": ref,
-                                        "brut": brut, "valeur": val, "etat": etat,
-                                    })
-                    continue
-
-                valeurs = []
-                for ci, gr, yr, nat, ref in schema["specs"]:
-                    cell = row[ci] if ci < len(row) else ""
-                    val, etat, brut = _parse_credit_amount(cell)
-                    if etat != "vide":
-                        valeurs.append({
-                            "grandeur": gr, "annee": yr, "nature": nat, "reference": ref,
-                            "brut": brut, "valeur": val, "etat": etat,
-                        })
-                if kind == "mission":
-                    rec = _make_credit_record(
-                        "mission", mission, None, None, None, mission or intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                    has_mission_rec = True
-                elif kind == "programme":
-                    cur_prog = code
-                    cur_prog_intit = intit
-                    prog_intits[cur_prog] = cur_prog_intit
-                    rec = _make_credit_record(
-                        "programme", mission, cur_prog, cur_prog_intit, None, cur_prog_intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                elif kind == "action":
-                    if cur_prog is None:
-                        continue
-                    progs_avec_actions.add(cur_prog)
-                    rec = _make_credit_record(
-                        "action", mission, cur_prog, cur_prog_intit, code, intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                else:
-                    continue
-                records.append(rec)
-                pending_rec = rec
-
-        elif mode == "pap-paired":
-            ae_col, cp_col = schema["ae_col"], schema["cp_col"]
-            y_lfi, y_plf = schema["y_lfi"], schema["y_plf"]
-            val_cols = [ae_col, cp_col]
-            pending_rec = None
-            skip_sous_action = False
-            row_count = 0
-            saw_minus_100 = False
-
-            def _row_has_minus_100(r):
-                return any("-100" in c and "%" in c for c in r)
-
-            def _close_pap_paired(rec, rc, m100):
-                if rec is not None and rc == 1 and not m100 and "(ancien)" not in _norm_ascii(rec["intitule"]):
-                    for v in rec["valeurs"]:
-                        v["annee"] = y_plf
-                        v["reference"] = "plf"
-
-            for row in rows:
-                kind, code, intit = _classify_credit_row(row, label_cols)
-                has_amt = _row_has_amounts(row, val_cols)
-                if kind == "sous-action":
-                    _close_pap_paired(pending_rec, row_count, saw_minus_100)
-                    pending_rec = None
-                    skip_sous_action = True
-                    row_count = 0
-                    saw_minus_100 = False
-                    continue
-                if kind == "suite":
-                    if skip_sous_action or pending_rec is None:
-                        continue
-                    if _row_has_minus_100(row):
-                        saw_minus_100 = True
-                    if intit:
-                        pending_rec["intitule"] = f"{pending_rec['intitule']} {intit}".strip()
-                        if pending_rec["niveau"] == "programme":
-                            cur_prog_intit = pending_rec["intitule"]
-                            pending_rec["intitule_programme"] = cur_prog_intit
-                            prog_intits[pending_rec["programme"]] = cur_prog_intit
-                    if has_amt and row_count < 2:
-                        yr, ref = (y_lfi, "lfi") if row_count == 0 else (y_plf, "plf")
-                        for ci, gr in ((ae_col, "ae"), (cp_col, "cp")):
-                            cell = row[ci] if ci < len(row) else ""
-                            val, etat, brut = _parse_credit_amount(cell)
-                            if etat != "vide":
-                                pending_rec["valeurs"].append({
-                                    "grandeur": gr, "annee": yr, "nature": "prevision", "reference": ref,
-                                    "brut": brut, "valeur": val, "etat": etat,
-                                })
-                        row_count += 1
-                    continue
-
-                _close_pap_paired(pending_rec, row_count, saw_minus_100)
-                skip_sous_action = False
-                valeurs = []
-                row_count = 0
-                saw_minus_100 = _row_has_minus_100(row)
-                if has_amt:
-                    for ci, gr in ((ae_col, "ae"), (cp_col, "cp")):
-                        cell = row[ci] if ci < len(row) else ""
-                        val, etat, brut = _parse_credit_amount(cell)
-                        if etat != "vide":
-                            valeurs.append({
-                                "grandeur": gr, "annee": y_lfi, "nature": "prevision", "reference": "lfi",
-                                "brut": brut, "valeur": val, "etat": etat,
-                            })
-                    row_count = 1
-                if kind == "mission":
-                    rec = _make_credit_record(
-                        "mission", mission, None, None, None, mission or intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                    has_mission_rec = True
-                elif kind == "programme":
-                    cur_prog = code
-                    cur_prog_intit = intit
-                    prog_intits[cur_prog] = cur_prog_intit
-                    rec = _make_credit_record(
-                        "programme", mission, cur_prog, cur_prog_intit, None, cur_prog_intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                elif kind == "action":
-                    if cur_prog is None:
-                        continue
-                    progs_avec_actions.add(cur_prog)
-                    rec = _make_credit_record(
-                        "action", mission, cur_prog, cur_prog_intit, code, intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                else:
-                    continue
-                records.append(rec)
-                pending_rec = rec
-            _close_pap_paired(pending_rec, row_count, saw_minus_100)
-
-        elif mode == "rap-paired":
-            ae1, ae2 = schema["ae_cols"]
-            cp1, cp2 = schema["cp_cols"]
-            y1, y2 = schema["years"]
-            val_cols = [ae1, ae2, cp1, cp2]
-            pending_rec = None
-            skip_sous_action = False
-            row_count = 0
-
-            def _close_rap_paired(rec, rc):
-                if rec is not None and rc == 1:
-                    nl = _norm_ascii(rec["intitule"])
-                    if "(ancien)" in nl or "(nouveau)" in nl:
-                        for v in rec["valeurs"]:
-                            v["nature"] = "realisation"
-                            v["reference"] = "execution"
-
-            for row in rows:
-                kind, code, intit = _classify_credit_row(row, label_cols)
-                has_amt = _row_has_amounts(row, val_cols)
-                if kind == "sous-action":
-                    _close_rap_paired(pending_rec, row_count)
-                    pending_rec = None
-                    skip_sous_action = True
-                    row_count = 0
-                    continue
-                if kind == "suite":
-                    if skip_sous_action or pending_rec is None:
-                        continue
-                    if intit:
-                        pending_rec["intitule"] = f"{pending_rec['intitule']} {intit}".strip()
-                        if pending_rec["niveau"] == "programme":
-                            cur_prog_intit = pending_rec["intitule"]
-                            pending_rec["intitule_programme"] = cur_prog_intit
-                            prog_intits[pending_rec["programme"]] = cur_prog_intit
-                    if has_amt and row_count < 2:
-                        nat, ref = ("prevision", "lfi-yc-fdc") if row_count == 0 else ("realisation", "execution")
-                        for ci, gr, yr in ((ae1, "ae", y1), (ae2, "ae", y2), (cp1, "cp", y1), (cp2, "cp", y2)):
-                            cell = row[ci] if ci < len(row) else ""
-                            val, etat, brut = _parse_credit_amount(cell)
-                            if etat != "vide":
-                                pending_rec["valeurs"].append({
-                                    "grandeur": gr, "annee": yr, "nature": nat, "reference": ref,
-                                    "brut": brut, "valeur": val, "etat": etat,
-                                })
-                        row_count += 1
-                    continue
-
-                _close_rap_paired(pending_rec, row_count)
-                skip_sous_action = False
-                valeurs = []
-                row_count = 0
-                if has_amt:
-                    for ci, gr, yr in ((ae1, "ae", y1), (ae2, "ae", y2), (cp1, "cp", y1), (cp2, "cp", y2)):
-                        cell = row[ci] if ci < len(row) else ""
-                        val, etat, brut = _parse_credit_amount(cell)
-                        if etat != "vide":
-                            valeurs.append({
-                                "grandeur": gr, "annee": yr, "nature": "prevision", "reference": "lfi-yc-fdc",
-                                "brut": brut, "valeur": val, "etat": etat,
-                            })
-                    row_count = 1
-                if kind == "mission":
-                    rec = _make_credit_record(
-                        "mission", mission, None, None, None, mission or intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                    has_mission_rec = True
-                elif kind == "programme":
-                    cur_prog = code
-                    cur_prog_intit = intit
-                    prog_intits[cur_prog] = cur_prog_intit
-                    rec = _make_credit_record(
-                        "programme", mission, cur_prog, cur_prog_intit, None, cur_prog_intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                elif kind == "action":
-                    if cur_prog is None:
-                        continue
-                    progs_avec_actions.add(cur_prog)
-                    rec = _make_credit_record(
-                        "action", mission, cur_prog, cur_prog_intit, code, intit,
-                        valeurs, tab_ref, tab_page,
-                    )
-                else:
-                    continue
-                records.append(rec)
-                pending_rec = rec
-            _close_rap_paired(pending_rec, row_count)
+    records, prog_intits = [], {}
+    for b in act_tabs:
+        records.extend(_credit_records(b, doc_id, prog_intits))
+    progs_avec_actions = {r["programme"] for r in records if r["niveau"] == "action"}
 
     progs_sans_actions = set(prog_intits) - progs_avec_actions
     if progs_sans_actions and not is_rap:
@@ -1375,15 +981,16 @@ def extraire_credits(blocks, doc_id, mission, warnings):
             blocks, doc_id, mission, doc_year, progs_sans_actions, prog_intits,
         ))
 
-    if not has_mission_rec:
+    if not any(r["niveau"] == "mission" for r in records):
         m_rec = None
         if is_rap and rap_prog_tabs:
             m_rec = _extract_mission_total_from_rap_prog_table(rap_prog_tabs, doc_id, mission, doc_year)
-        elif not is_rap and titre_tabs:
-            for tab_id, tab_page, tab in titre_tabs:
-                m_rec = _extract_mission_total_from_titre_table(tab_id, tab_page, tab, doc_id, mission, doc_year)
-                if m_rec is not None:
-                    break
+        elif not is_rap:
+            for b in lus:
+                if b["tableau"]["famille"]["forme"] == "programme-et-titre":
+                    m_rec = next((r for r in _credit_records(b, doc_id, {}) if r["valeurs"]), None)
+                    if m_rec is not None:
+                        break
         if m_rec is not None:
             records.append(m_rec)
 

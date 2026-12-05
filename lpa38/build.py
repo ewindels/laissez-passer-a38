@@ -224,6 +224,9 @@ def build(entry, root):
     if hasattr(parser, "enregistrements"):
         # Enregistrements tirés des blocs, après les corrections : ils renvoient aux blocs publiés.
         records.extend(parser.enregistrements(blocks, entry["id"], warnings))
+        # les écarts des schémas de famille (`schemas.py`), lus sur la structure : comptés avec les règles
+        for nom, n in pipeline.releve().items():
+            regles_res[nom] = regles_res.get(nom, 0) + n
     card_warn = list(warnings)
     checks[checks.index(None)] = {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
                                   "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"}

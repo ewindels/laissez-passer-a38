@@ -6,7 +6,7 @@ Un tableau par ligne, dans l'ordre des blocs. Sur le site, le CSV se génère c�
 import json
 import os
 
-from . import structure
+from . import schemas, structure
 
 TABLES = "tableaux.jsonl"
 TABLES_DIR = "tableaux"  # un fichier par tableau, lu par un simple GET
@@ -55,7 +55,7 @@ def write_table_files(out, doc_id, tables, ecarts):
         par.setdefault(e["tableau"], []).append(e)
     for t in tables:
         with open(os.path.join(out, table_file(t["id"])), "w") as f:
-            obs = [{k: v for k, v in o.items() if v not in (None, False, [])}
+            obs = [{k: v for k, v in o.items() if v is not None and v is not False and v != []}  # 0 reste
                    for o in structure.observations(t, par.get(t["id"], []))]
             json.dump({"doc": doc_id, **t, "observations": obs}, f, ensure_ascii=False, separators=(",", ":"))
 
@@ -85,12 +85,32 @@ CHAMPS_OBSERVATIONS = (
 )
 
 
+def ligne_famille(t, idx, o):
+    """La ligne d'une observation `o` du tableau `t` dans la ressource de sa famille (`famille`, d'index
+    `idx`), ou None si sa cellule n'est pas dans la famille : ses dimensions nommées, son montant, et la clé
+    de l'observation."""
+    f = t["famille"]
+    dims = schemas.dimensions(idx, o["rangee"], o["colonne"])
+    if dims is None:
+        return None
+    return {"doc": t["doc"], "tableau": t["id"], "rangee": o["rangee"], "colonne": o["colonne"], "forme": f["forme"],
+            "mission": f.get("mission"), **dims, "montant": o.get("valeur"), "etat": o.get("etat"),
+            "unite": UNITES.get(o.get("unite"), o.get("unite")) or "€"}
+
+
+UNITES = {"euros": "€", "en euros": "€"}
+TYPES_PARQUET = {"string": "string", "integer": "int32", "number": "float64"}
+
+
 def write_package(root, collection, entries):
     """Le paquet Frictionless d'une collection : `observations.parquet` (les observations de toutes ses
-    éditions construites, lues dans leurs fichiers de tableaux) et `datapackage.json` (son schéma)."""
+    éditions construites, lues dans leurs fichiers de tableaux), une ressource par famille de tableaux qui
+    a un schéma (`<famille>.parquet`, ses observations avec leurs dimensions nommées, `schemas.py`), et
+    `datapackage.json` (leurs schémas)."""
     import pyarrow as pa
     import pyarrow.parquet as pq
     cols = {nom: [] for nom, *_ in CHAMPS_OBSERVATIONS}
+    familles = {}
     docs = []
     for e in sorted(entries, key=lambda e: (e.get("millesime") or 0, e["id"])):
         d = os.path.join(root, "corpus", collection, e["id"], TABLES_DIR)
@@ -99,10 +119,13 @@ def write_package(root, collection, entries):
         docs.append(e)
         for name in sorted(os.listdir(d)):
             t = json.load(open(os.path.join(d, name)))
+            idx = schemas.index(t["famille"]) if t.get("famille") else None
             for o in t["observations"]:
                 o = dict(o, doc=t["doc"], tableau=t["id"], valeur=float(o["valeur"]) if "valeur" in o else None)
                 for nom, tt, _, _ in CHAMPS_OBSERVATIONS:
                     cols[nom].append(o.get(nom, False if tt == "boolean" else [] if tt == "array" else None))
+                if idx and (ligne := ligne_famille(t, idx, o)) is not None:
+                    familles.setdefault(t["famille"]["nom"], []).append(ligne)
     if not docs:
         return
     types = {"string": pa.string(), "int32": pa.int32(), "float64": pa.float64(), "bool": pa.bool_(),
@@ -110,6 +133,24 @@ def write_package(root, collection, entries):
     schema = pa.schema([(nom, types[pt]) for nom, _, pt, _ in CHAMPS_OBSERVATIONS])
     base = os.path.join(root, "corpus", collection)
     pq.write_table(pa.table(cols, schema=schema), os.path.join(base, "observations.parquet"), compression="zstd")
+    ressources = []
+    for nom, lignes in sorted(familles.items()):
+        sch = schemas.charger(nom, root)
+        champs = sch["champs"]
+        pq.write_table(pa.table({c: [x.get(c) for x in lignes] for c, *_ in champs},
+                                schema=pa.schema([(c, getattr(pa, TYPES_PARQUET[tt])()) for c, tt, _ in champs])),
+                       os.path.join(base, f"{nom}.parquet"), compression="zstd")
+        cle = ["doc", "tableau", "rangee", "colonne"]
+        ressources.append({
+            "name": nom, "title": sch["titre"], "path": f"{nom}.parquet", "format": "parquet",
+            "mediatype": "application/vnd.apache.parquet",
+            "description": f"Les observations des tableaux de la famille {nom}, rangées en dimensions nommées et "
+                           f"stables par son schéma (referentiels/schemas/{nom}.json). Chaque ligne renvoie à son "
+                           "observation générique (doc, tableau, rangee, colonne).",
+            "schema": {"fields": [{"name": c, "type": tt, "description": sens} for c, tt, sens in champs],
+                       "primaryKey": cle,
+                       "foreignKeys": [{"fields": cle, "reference": {"resource": "observations", "fields": cle}}]},
+        })
     paquet = {
         "name": collection.replace("/", "-"),
         "title": f"{docs[0]['titre']} — observations des tableaux",
@@ -125,7 +166,7 @@ def write_package(root, collection, entries):
             "mediatype": "application/vnd.apache.parquet",
             "schema": {"fields": [{"name": nom, "type": tt, "description": sens} for nom, tt, _, sens in CHAMPS_OBSERVATIONS],
                        "primaryKey": ["doc", "tableau", "rangee", "colonne"]},
-        }],
+        }] + ressources,
     }
     with open(os.path.join(base, "datapackage.json"), "w") as f:
         json.dump(paquet, f, ensure_ascii=False, indent=1)
