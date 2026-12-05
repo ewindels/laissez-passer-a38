@@ -4,9 +4,9 @@ d'une édition des *Voies et moyens* tome I à l'autre (PLF 2006–2027).
 Recalculée à partir des tableaux que le schéma `recettes-fiscales` a nommés (`famille` dans `tableaux.jsonl`,
 `series.tableaux`), des enregistrements tirés des sous-sections en texte (`enregistrements.jsonl`, PLF 2023 et
 suivants) et du référentiel `referentiels/entites/correspondances-recettes-fiscales.json`. Le schéma dit ce que
-vaut chaque cellule (libellé, code, catégorie de la rangée ; référence, exercice, unité de la colonne) ; la
-série dit quels tableaux nourrissent quelles clés (`lignes_tableaux`), lit le montant d'une cellule (`montant`,
-celui du lecteur du texte) et le ramène en millions d'euros (`facteur`). Écrite par `series.ecrire` :
+vaut chaque cellule (libellé, code, catégorie de la rangée ; référence, exercice, unité de la colonne ; son
+montant, `schemas.cellule`) ; la série dit quels tableaux nourrissent quelles clés (`lignes_tableaux`) et ramène
+le montant en millions d'euros (`facteur`, par l'unité imprimée). Écrite par `series.ecrire` :
 `serie.json` (métadonnées, unités, natures, éditions couvertes, synthèse des contrôles), et une ligne par impôt
 ou ligne budgétaire suivi (clé, intitulés, éditions, changements de périmètre), avec ses `etats` (un par
 édition : intitulé, niveau, catégorie, unité imprimée, source) et ses `points` (année, nature, référence,
@@ -34,14 +34,15 @@ import re
 import statistics
 from collections import Counter, defaultdict
 
-from ..collection.vm_t1 import montant
 from ..collection.vm_t2.coherence import _norm_text
-from .. import series
+from .. import schemas, series
 
 SERIE = "recettes-fiscales"
 COLLECTION = "plf/voies-et-moyens-t1"
 REFERENTIEL = os.path.join("referentiels", "entites", "correspondances-recettes-fiscales.json")
 SEUIL_SIM_INTITULE = 0.5
+# l'état d'une cellule sans nombre (`schemas.cellule`, celui des observations), dans le vocabulaire de la série
+ETATS = {None: "chiffre", "neant": "sans-objet", "nc": "non-chiffre", "nd": "non-disponible"}
 
 
 def charger_referentiel(root):
@@ -95,18 +96,23 @@ def _unite(t):
         or t.get("unite_brut") or t.get("unite")
 
 
+def _m(valeur, unite):
+    """Un montant imprimé dans l'unité `unite`, en M€, arrondi au millier d'euros."""
+    r = round(valeur * facteur(unite), 3)
+    return int(r) if r == int(r) else r
+
+
 def _valeurs(t, lignes):
     """Les montants d'une rangée : une cellule non vide par ligne et par colonne nommées, en M€."""
     out = []
     for k, dl in lignes:
-        r = t["lignes"][k]
         for j, dc in t["famille"]["colonnes"]:
-            brut = (r[j] if j < len(r) else "").strip()
+            val, etat, brut = schemas.cellule(t, k, j)
             d = {**dc, **dl}
-            val, etat = montant(brut, facteur(d.get("unite") or t.get("unite")))
             if etat != "vide":
-                out.append({"annee": d["exercice"], "nature": d["nature"], "reference": d["reference"],
-                            "brut": brut, "valeur": val, "etat": etat})
+                out.append({"annee": d["exercice"], "nature": d["nature"], "reference": d["reference"], "brut": brut,
+                            "valeur": None if val is None else _m(val, d.get("unite") or t.get("unite")),
+                            "etat": ETATS.get(etat, etat)})
     return out
 
 

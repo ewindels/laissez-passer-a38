@@ -27,6 +27,7 @@ import os
 import re
 from collections import Counter
 
+from . import structure
 from .parseur.pipeline import compte
 
 ANNEE = re.compile(r"\b((?:19|20)\d{2})\b")
@@ -70,6 +71,28 @@ def libelle(s):
 def index(famille):
     """Les rangées et les colonnes nommées de `famille`, par rang : ce que lit `dimensions`."""
     return dict(famille["rangees"]), dict(famille["colonnes"])
+
+
+APPEL = re.compile(r"\s*(?:\*+|\(\d\))$")
+
+
+def cellule(t, i, j):
+    """Ce que vaut la cellule (i, j) du tableau `t` : (valeur, état, texte imprimé). La valeur est celle de
+    `valeurs` (`controles.table_values`) ; un nombre suivi d'un appel de note (« 84,8* ») vaut ce nombre, comme un
+    libellé se lit sans le sien (`libelle`). Sans nombre, l'état est celui des observations (`nc`, `nd`,
+    `neant` : `structure.ETATS`), sinon `autre` ; pour un nombre, None ; pour une cellule vide, `vide`."""
+    r = t["lignes"][i]
+    texte = (r[j] if j < len(r) else "").strip()
+    if not texte:
+        return None, "vide", ""
+    vals = t.get("valeurs") or []
+    v = vals[i][j] if i < len(vals) and j < len(vals[i]) else None
+    if v is None and APPEL.search(texte):
+        v = structure.value(APPEL.sub("", texte), structure.milliers_points(t))
+        v = int(v) if v is not None and v.is_integer() and "," not in texte else v
+    if v is not None:
+        return v, None, texte
+    return None, structure.ETATS.get(texte.lower(), "autre"), texte
 
 
 def dimensions(idx, i, j):

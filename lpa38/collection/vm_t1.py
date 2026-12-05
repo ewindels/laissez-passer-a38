@@ -42,9 +42,7 @@ def _round_me(val):
 
 
 def montant(brut, facteur=1.0):
-    """(valeur en M€, etat) d'un montant imprimé : dans le texte, ou dans une cellule (la série
-    `recettes-fiscales` lit ainsi les tableaux, dont `valeurs` ne lit pas les points de milliers des PLF 2006 à
-    2008, « 340.289 »)."""
+    """(valeur en M€, etat) d'un montant imprimé dans le texte."""
     s = (brut or "").strip()
     if not s:
         return None, "vide"

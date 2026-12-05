@@ -7,6 +7,7 @@ Ils ne corrigent rien. Ils disent ce qu'un relecteur aurait à vérifier, sans m
 import re
 
 from . import structure
+from .parseur.pipeline import compte
 from .structure import ANNEE, value
 
 CODE = re.compile(r"^\d{5,7}$")
@@ -18,9 +19,12 @@ def table_values(t):
 
     Une cellule est un nombre si elle n'est faite que d'un nombre (« 1 289 », « 6589 », « -0,5 »).
     Un code (colonne « Numéro… », ou nombre à zéro de tête comme « 040101 ») n'est pas un nombre :
-    il garde son zéro dans `lignes`. « nc », « ε », « - », un pourcentage, du texte : None.
+    il garde son zéro dans `lignes`. « nc », « ε », « - », un pourcentage, du texte : None. Un seul groupe
+    après un point (« 340.289 ») n'est lu en milliers que si le tableau sépare ainsi les milliers
+    (`structure.milliers_points`).
     """
     code_cols = {j for j, c in enumerate(t.get("colonnes") or []) if CODE_HEADER.match(c or "")}
+    points = structure.milliers_points(t)
     out = []
     for r in t["lignes"]:
         row = []
@@ -29,7 +33,9 @@ def table_values(t):
             if j in code_cols or re.match(r"^0\d", s):
                 row.append(None)
                 continue
-            v = value(s)
+            v = value(s, points)
+            if points and v is not None and structure.NUM_POINT.match(s):
+                compte("milliers-points-du-tableau")
             row.append(int(v) if v is not None and v.is_integer() and "," not in s else v)
         out.append(row)
     return out

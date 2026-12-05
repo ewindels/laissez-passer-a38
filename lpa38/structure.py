@@ -34,6 +34,9 @@ from .parseur.texte import join_lines
 
 NUM = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[ \u00a0\u202f]\d{3})*(?:,\d+)?$|^[-−–+]?\d+(?:,\d+)?$")
 NUM_POINTS = re.compile(r"^[-−–+]?\s?\d{1,3}(?:\.\d{3}){2,}$")  # milliers séparés par des points
+NUM_POINT = re.compile(r"^[-−–+]?\s?[1-9]\d{0,2}\.\d{3}$")  # « 340.289 » : milliers ou décimale, selon le tableau
+DECIMALE = re.compile(r"^[-−–+]?\s?(?:0\.\d+|\d+\.\d{1,2}|\d+\.\d{4,}|\d[\d   ]*,\d+\s*%?)$")  # « 0.644 », « +66,7 »
+MONNAIE = re.compile(r"(?i)\beuros?\b|€")
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
 MOYENNE = re.compile(r"(?i)\bmoyen")  # colonne de moyennes : son total n'est pas une somme
 TOTAL = re.compile(r"(?i)^(sous-|s/)?total")
@@ -63,15 +66,28 @@ SUITE = ("(", '"', "«", "“")  # un libellé qui commence ainsi finit celui du
 CODE_NIVEAU = re.compile(r"^(\d{2,3})((?:[.\-–]\d{2})*)(?=\s|$)")
 
 
-def value(cell):
-    """Nombre lu dans une cellule (« 1 289 », « -0,5 », « 9.228.962.631 » au PAP 2006), ou None."""
+def value(cell, points=False):
+    """Nombre lu dans une cellule (« 1 289 », « -0,5 », « 9.228.962.631 » au PAP 2006), ou None. Avec `points`
+    (le tableau sépare les milliers par des points, `milliers_points`), « 340.289 » vaut 340 289."""
     c = (cell or "").strip()
-    if NUM_POINTS.match(c):
+    if NUM_POINTS.match(c) or points and NUM_POINT.match(c):
         c = c.replace(".", "")
     elif not NUM.match(c):
         return None
     c = c.replace("−", "-").replace("–", "-")
     return float(re.sub(r"[\s  ]", "", c).replace(",", "."))
+
+
+def milliers_points(t):
+    """Vrai si le tableau `t` sépare les milliers par des points, ce qui tranche « 340.289 » (340 289, et non
+    340,289) : l'une de ses cellules imprime plusieurs groupes (« 9.228.962.631 »), ou son unité est une somme
+    d'argent (« millions d'euros », « M € ») ; et aucune n'imprime de décimale (« 0.644 », « 12.5 », « +66,7 ») :
+    un tableau qui en imprime peut aussi écrire « 5.283 » pour 5,283 millions (RAP 2006 Recherche, à côté de
+    « 5.550.000 »). Sinon un seul groupe après le point n'est pas lu."""
+    cells = [(c or "").strip() for r in t.get("lignes") or [] for c in r]
+    if any(DECIMALE.match(c) for c in cells):
+        return False
+    return any(NUM_POINTS.match(c) for c in cells) or bool(MONNAIE.search(t.get("unite") or ""))
 
 
 def lisible(cell):
