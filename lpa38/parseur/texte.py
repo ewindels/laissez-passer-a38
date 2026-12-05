@@ -13,6 +13,67 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
+def slug(s):
+    """Forme de clé d'un libellé : sans accents, ni casse, ni ponctuation, ni marque d'appel (« * »)."""
+    s = (s or "").replace("œ", "oe").replace("Œ", "Oe").replace("’", "'")
+    s = unicodedata.normalize("NFD", s)
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    return s.strip("-")
+
+
+def norm_text(s):
+    """Forme comparable d'un intitulé : seule la typographie s'efface (casse, accent d'une majuscule,
+    apostrophes, « oe », ponctuation, espaces, « euros »). Une lettre ou un accent de minuscule qui
+    diffère reste un écart : c'est de l'orthographe, une faute à corriger quand l'autre édition
+    prouve la bonne forme (docs/format.md, section 11)."""
+    s = (s or "").replace("œ", "oe").replace("Œ", "Oe").replace("’", "'")
+    s = "".join(unicodedata.normalize("NFD", c)[0] if c.isupper() else c for c in s).lower()
+    s = re.sub(r"\beuros?\b", "€", s)
+    s = re.sub(r"[^\w€%¿]+", " ", s)
+    return " ".join(s.split())
+
+
+NUM_FR = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[ \u00a0\u202f]\d{3})*(?:,\d+)?$|^[-−–+]?\d+(?:,\d+)?$")
+NUM_POINTS = re.compile(r"^[-−–+]?\s?\d{1,3}(?:\.\d{3}){2,}$")  # milliers séparés par des points
+NUM_POINT = re.compile(r"^[-−–+]?\s?[1-9]\d{0,2}\.\d{3}$")  # « 340.289 » : milliers ou décimale, selon le tableau
+NUM_DOT_DEC = re.compile(r"^[-−–+]?\s?\d+\.\d{1,2}$")  # « 12.5 » : décimale avec point
+
+
+def parse_nombre(cell, points=False, point_decimal=False):
+    """Nombre français lu dans une cellule (« 1 289 », « -0,5 », « 9.228.962.631 »), ou None.
+    Avec `points` (tableau à milliers séparés par des points), « 340.289 » vaut 340 289.
+    Avec `point_decimal`, un point suivi d'un ou deux chiffres (« 12.5 ») vaut une décimale."""
+    c = (cell or "").strip()
+    if NUM_POINTS.match(c) or (points and NUM_POINT.match(c)):
+        c = c.replace(".", "")
+    elif point_decimal and NUM_DOT_DEC.match(c):
+        pass
+    elif not NUM_FR.match(c):
+        return None
+    c = c.replace("−", "-").replace("–", "-")
+    return float(re.sub(r"[\s\u00a0\u202f]", "", c).replace(",", "."))
+
+
+ADVERBES_LATINS = (
+    r"bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|"
+    r"undecies|duodecies|terdecies|quaterdecies|quindecies|sexdecies|septdecies|octodecies|novodecies|"
+    r"vicies|unvicies|duovicies|tervicies|quatervicies|quinvicies|sexvicies|septvicies|octovicies|novovicies|tricies"
+)
+ADVERBE_LATIN_RE = re.compile(rf"^(?:{ADVERBES_LATINS})$", re.I)
+
+
+def norm_cgi(s):
+    """Forme normalisée d'un numéro d'article CGI / code des douanes (« 244 quater B » → « 244-quater-B »)."""
+    s = re.sub(r"\s+", "-", re.sub(r"\s*-\s*", "-", s.strip()))
+    return "-".join(t.lower() if ADVERBE_LATIN_RE.fullmatch(t) else t for t in s.split("-"))
+
+
+def norm_cibs(s):
+    """Forme normalisée d'un numéro d'article CIBS (« L. 312-48 » → « L.-312-48 »)."""
+    return re.sub(r"\s+", "-", re.sub(r"^L\.?\s*", "L.-", s.strip()))
+
+
 def squash(s):
     return " ".join((s or "").split())  # split() coupe aussi aux espaces insécables
 

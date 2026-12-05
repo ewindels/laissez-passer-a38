@@ -9,11 +9,10 @@ Une fiche se lit par la position de ses lignes :
 """
 
 import re
-import unicodedata
 
 from ...parseur.geometrie import rows_by_y
 from ...parseur.pipeline import compte
-from ...parseur.texte import join_lines, union
+from ...parseur.texte import join_lines, parse_nombre, slug, union
 from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone
 from .coherence import CHAMPS_STABLES, controles  # noqa: F401  (contrôles de la collection)
@@ -49,11 +48,6 @@ CODES = [
     (r"code des impositions sur les biens et (?:les )?services", "cibs"),
     (r"code de la sécurité sociale", "css"),
 ]
-
-
-def slug(s):
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
-    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
 def is_title(ln):
@@ -162,10 +156,8 @@ def parse_amount(raw):
         compte("trait-bas-sans-objet")
         out["etat"] = "sans-objet"
     else:
-        m = re.fullmatch(r"(-?)\s*(\d{1,3}(?: \d{3})*|\d+)(?:,(\d+))?", r)
-        if m:
-            v = float(m.group(2).replace(" ", "") + ("." + m.group(3) if m.group(3) else ""))
-            v = -v if m.group(1) else v
+        v = parse_nombre(r) if not r.startswith(("+", "−", "–")) and "." not in r else None
+        if v is not None:
             out["valeur"] = int(v) if v.is_integer() else v
             out["etat"] = "chiffre"
         else:

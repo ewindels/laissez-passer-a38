@@ -29,6 +29,7 @@ from collections import Counter
 
 from . import structure
 from .parseur.pipeline import compte
+from .parseur.tableaux import deux_montants_lus
 
 ANNEE = re.compile(r"\b((?:19|20)\d{2})\b")
 PROG = re.compile(r"programme\s*(?:n\s*°?\s*)?(\d{3})\b", re.I)
@@ -204,18 +205,6 @@ def _colonnes_recap(forme, lec, cols, doc):
     return out
 
 
-UN_MONTANT = re.compile(r"[+-]?\d{1,3}(?:[  ]\d{3})*")
-
-
-def _deux_montants(cellule):
-    """Vrai si la cellule imprime deux montants à la suite (« 0 3 088 167 542 »), et non un seul."""
-    s = " ".join((cellule or "").split())
-    if not s or UN_MONTANT.fullmatch(s):
-        return False
-    a, _, b = s.partition(" ")
-    return bool(UN_MONTANT.fullmatch(a) and UN_MONTANT.fullmatch(b))
-
-
 def _colonnes_detail(schema, lec, t, cols, doc, titres):
     """Les colonnes de la présentation d'un programme par action et titre : le titre budgétaire par le
     libellé de la colonne (toutes ses lignes, sans AE ou CP), AE ou CP par l'en-tête du groupe ou par le titre
@@ -245,7 +234,7 @@ def _colonnes_detail(schema, lec, t, cols, doc, titres):
         if titre is None:
             continue
         if any(MONTANT.search(c) for c in chemin) or \
-                titre != "total" and any(_deux_montants(r[j]) for r in lues if j < len(r)) or \
+                titre != "total" and any(deux_montants_lus(r[j], colles=True) for r in lues if j < len(r)) or \
                 len({v for motif, v in titres_b.items() if re.search(motif.replace("^", r"(?:^|\s)"), lib)}) > 1:
             fondu = True  # « Titre 2 Autres titres Total » dans une cellule, des montants dans l'en-tête, ou deux
             continue      # colonnes fondues (« 0 3 088 167 542 » : la colonne vide a pris les montants de sa voisine)
@@ -592,7 +581,7 @@ def lire(schema, forme, b, doc, titres, contexte):
                 d["action"] = f"{p}-{g[-1]}" if niv == "action" else f"{p}-{g[0]}"
             if niv == "sous_action":
                 d["sous_action"] = f"{p}-{g[0]}-{g[1]}"
-        if any(len(MONTANT.findall(t["lignes"][k][j] or "")) >= 2 or not recap and _deux_montants(t["lignes"][k][j])
+        if any(len(MONTANT.findall(t["lignes"][k][j] or "")) >= 2 or not recap and deux_montants_lus(t["lignes"][k][j], colles=True)
                for k in bloc for j in colonnes if j < len(t["lignes"][k])) or \
                 not recap and any(MONTANT.search(t["lignes"][k][0] or "") for k in bloc if t["lignes"][k]):
             # des rangées fondues en une, ou des montants dans le libellé (sortis de leur colonne) : rien n'est lu

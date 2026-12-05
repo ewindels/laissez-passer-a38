@@ -161,12 +161,22 @@ def set_notes(t):
     t["lignes"] = keep
 
 
-def deux_montants_lus(cell):
+UN_MONTANT = re.compile(r"[+-]?\d{1,3}(?:[ \u00a0\u202f]\d{3})*")
+
+
+def deux_montants_lus(cell, colles=False):
     """Deux montants côte à côte lus comme un seul nombre (« 622 723 215 676 589 340 ») : cinq groupes de chiffres
-    séparés par des espaces ou plus, quand aucun montant des documents n'atteint 10^12. Deux montants de deux
-    groupes (« 166 296 166 296 ») ne se voient pas ainsi."""
+    séparés par des espaces ou plus, quand aucun montant des documents n'atteint 10^12. Avec `colles=True`,
+    reconnaît aussi deux montants juxtaposés qui ne forment pas un seul nombre (« 0 3 088 167 542 »)."""
     m = VALUE.match((cell or "").strip())
-    return bool(m) and len(re.split(r"[ \u202f\xa0]", m.group(1))) >= 5
+    if m and len(re.split(r"[ \u202f\xa0]", m.group(1))) >= 5:
+        return True
+    if colles:
+        s = " ".join((cell or "").split())
+        if s and not UN_MONTANT.fullmatch(s):
+            a, _, b = s.partition(" ")
+            return bool(UN_MONTANT.fullmatch(a) and UN_MONTANT.fullmatch(b))
+    return False
 
 
 def defauts_grille(rows, rect, body_lines):

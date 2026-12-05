@@ -29,7 +29,7 @@ import os
 import re
 import unicodedata
 
-from ..collection.vm_t2.coherence import _norm_text
+from ..parseur.texte import ADVERBE_LATIN_RE, norm_text
 from ..rapprochements import declassed_codes
 from .. import series
 
@@ -381,7 +381,7 @@ def construire(eds, ref, cle_mission=None):
                 numeros.append({"numero": r["numero"], "de": m, "a": m})
         groupes = {}
         for m, _, r in o:
-            k = _norm_text(r.get("intitule") or "")
+            k = norm_text(r.get("intitule") or "")
             g = groupes.setdefault(k, {"intitule": r.get("intitule"), "editions": []})
             g["intitule"] = r.get("intitule")
             g["editions"].append(m)
@@ -502,7 +502,7 @@ def renumerotations_candidates(mesures, by_m, millesimes, ref, occ):
             a = last_rec[o["cle"]]
             if (a["numero"], b["numero"]) in declarees or a["numero"] == b["numero"]:
                 continue
-            same_title = _norm_text(a.get("intitule") or "") == _norm_text(b.get("intitule") or "")
+            same_title = norm_text(a.get("intitule") or "") == norm_text(b.get("intitule") or "")
             sim = _sim(a, b)
             if same_title or (_refs(a) & _refs(b) and _refs(a) == _refs(b) and sim >= 0.6):
                 out.append({"type": "renumerotation-candidate", "ancien": a["numero"], "nouveau": b["numero"],
@@ -528,12 +528,6 @@ def reconnaitre(anomalies, ref):
 
 # --- Liens avec les évaluations préalables -------------------------------------------------------
 
-_ADVERBES_LATINS = re.compile(
-    r"^(?:bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|"
-    r"undecies|duodecies|terdecies|quaterdecies|quindecies|sexdecies|septdecies|octodecies|novodecies|"
-    r"vicies|unvicies|duovicies|tervicies|quatervicies|quinvicies|sexvicies|septvicies|octovicies|novovicies|tricies)$",
-    re.I,
-)
 _ART_I_CGI = {150, 199, 200, 220, 223, 244, 990, 1383, 1384, 1466}
 
 
@@ -559,12 +553,12 @@ def entite_article_base(ent):
         t = toks[i]
         if t in ("0", "00"):
             art.append(t)
-        elif _ADVERBES_LATINS.fullmatch(t):
+        elif ADVERBE_LATIN_RE.fullmatch(t):
             art.append(t.lower())
         elif re.fullmatch(r"[A-Z]{1,2}", t):
             if t in ("II", "III", "IV", "VI", "VII", "VIII", "IX"):
                 break
-            if t in ("I", "V", "X") and i + 1 < len(toks) and not _ADVERBES_LATINS.fullmatch(toks[i + 1]):
+            if t in ("I", "V", "X") and i + 1 < len(toks) and not ADVERBE_LATIN_RE.fullmatch(toks[i + 1]):
                 break
             if t == "I" and len(art) >= 2 and re.fullmatch(r"[A-Z]{1,2}", art[-1]):
                 break

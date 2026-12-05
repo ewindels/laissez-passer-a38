@@ -14,13 +14,12 @@ Les montants sont ramenés en millions d'euros (`unite: "M€"`) ; `brut` garde 
 
 import re
 
+from ..parseur.texte import parse_nombre
+
 TYPE = "recette-fiscale"
 
 ANNEE_RE = re.compile(r"\b((?:19|20)\d{2})\b")
 LIGNE_TITRE_RE = re.compile(r"\(\s*(?:[^)]*?\s+)?lignes?\s+(\d{4})(?:\s*[-–/]\s*(\d{3,4}))?\s*\)", re.I)
-NUM_MILLE_DOT_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:\.\d{3})+)$")
-NUM_STD_RE = re.compile(r"^([+-]?)\s*(\d+(?:[\s\u00a0\u202f]\d{3})*)(?:,(\d+))?$")
-NUM_DOT_DEC_RE = re.compile(r"^([+-]?)\s*(\d+)\.(\d{1,2})$")
 MONTANT_TXT_RE = re.compile(
     r"([+-]?\d[\d\s\u00a0\u202f]*(?:,\d+)?)\s*(Md€|M€|milliards?\s+d['’]euros?|millions?\s+d['’]euros?)",
     re.I,
@@ -55,26 +54,8 @@ def montant(brut, facteur=1.0):
         return None, "epsilon"
     # Retire une étoile ou note éventuelle en fin de nombre
     s_clean = re.sub(r"\s*\*+$", "", s).strip()
-    s_clean = s_clean.replace("−", "-")
-    m = NUM_MILLE_DOT_RE.match(s_clean)
-    if m:
-        num = int(m.group(2).replace(".", ""))
-        if m.group(1) == "-":
-            num = -num
-        return _round_me(num * facteur), "chiffre"
-    m = NUM_STD_RE.match(s_clean)
-    if m:
-        ent = re.sub(r"[\s\u00a0\u202f]", "", m.group(2))
-        dec = m.group(3)
-        num = float(f"{ent}.{dec}") if dec is not None else float(ent)
-        if m.group(1) == "-":
-            num = -num
-        return _round_me(num * facteur), "chiffre"
-    m = NUM_DOT_DEC_RE.match(s_clean)
-    if m:
-        num = float(f"{m.group(2)}.{m.group(3)}")
-        if m.group(1) == "-":
-            num = -num
+    num = parse_nombre(s_clean, points=True, point_decimal=True)
+    if num is not None:
         return _round_me(num * facteur), "chiffre"
     return None, "autre"
 

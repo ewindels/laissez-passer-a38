@@ -30,11 +30,8 @@ import re
 
 from .parseur.modele import morceaux
 from .parseur.tableaux import is_unit, unit_label
-from .parseur.texte import join_lines
+from .parseur.texte import NUM_FR as NUM, NUM_POINT, NUM_POINTS, join_lines, parse_nombre
 
-NUM = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[ \u00a0\u202f]\d{3})*(?:,\d+)?$|^[-−–+]?\d+(?:,\d+)?$")
-NUM_POINTS = re.compile(r"^[-−–+]?\s?\d{1,3}(?:\.\d{3}){2,}$")  # milliers séparés par des points
-NUM_POINT = re.compile(r"^[-−–+]?\s?[1-9]\d{0,2}\.\d{3}$")  # « 340.289 » : milliers ou décimale, selon le tableau
 DECIMALE = re.compile(r"^[-−–+]?\s?(?:0\.\d+|\d+\.\d{1,2}|\d+\.\d{4,}|\d[\d   ]*,\d+\s*%?)$")  # « 0.644 », « +66,7 »
 MONNAIE = re.compile(r"(?i)\beuros?\b|€")
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
@@ -69,13 +66,7 @@ CODE_NIVEAU = re.compile(r"^(\d{2,3})((?:[.\-–]\d{2})*)(?=\s|$)")
 def value(cell, points=False):
     """Nombre lu dans une cellule (« 1 289 », « -0,5 », « 9.228.962.631 » au PAP 2006), ou None. Avec `points`
     (le tableau sépare les milliers par des points, `milliers_points`), « 340.289 » vaut 340 289."""
-    c = (cell or "").strip()
-    if NUM_POINTS.match(c) or points and NUM_POINT.match(c):
-        c = c.replace(".", "")
-    elif not NUM.match(c):
-        return None
-    c = c.replace("−", "-").replace("–", "-")
-    return float(re.sub(r"[\s  ]", "", c).replace(",", "."))
+    return parse_nombre(cell, points=points)
 
 
 def milliers_points(t):

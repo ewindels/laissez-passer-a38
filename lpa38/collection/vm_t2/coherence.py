@@ -2,10 +2,10 @@
 
 import json
 import re
-import unicodedata
 
 from ... import signalements
 from ...controles import CODE, CODE_HEADER, value
+from ...parseur.texte import norm_text
 
 
 def controles(entry, records, blocks, root):
@@ -76,18 +76,6 @@ def coherence_chiffrages(records, blocks, known=()):
     return check, ecarts
 
 
-def _norm_text(s):
-    """Forme comparable d'un intitulé : seule la typographie s'efface (casse, accent d'une majuscule,
-    apostrophes, « oe », ponctuation, espaces, « euros »). Une lettre ou un accent de minuscule qui
-    diffère reste un écart : c'est de l'orthographe, une faute à corriger quand l'autre édition
-    prouve la bonne forme (docs/format.md, section 11)."""
-    s = s.replace("œ", "oe").replace("Œ", "Oe").replace("’", "'")
-    s = "".join(unicodedata.normalize("NFD", c)[0] if c.isupper() else c for c in s).lower()
-    s = re.sub(r"\beuros?\b", "€", s)
-    s = re.sub(r"[^\w€%¿]+", " ", s)
-    return " ".join(s.split())
-
-
 def _creation(r, _):
     c = r.get("creation")
     return None if c is None else json.dumps(c, ensure_ascii=False, sort_keys=True)
@@ -107,7 +95,7 @@ def _annees(r, mill):
 
 # Champs qui changent rarement d'une édition à l'autre (contrôle `rapprochement-editions`).
 CHAMPS_STABLES = {
-    "intitule": lambda r, _: _norm_text(r["intitule"]) if r.get("intitule") else None,
+    "intitule": lambda r, _: norm_text(r["intitule"]) if r.get("intitule") else None,
     "creation": _creation,
     "references": _references,
     "impot": lambda r, _: (r.get("rubriques") or [None])[0],

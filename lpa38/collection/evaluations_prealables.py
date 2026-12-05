@@ -19,6 +19,7 @@ Contrôle `coherence-sommaire` : les articles lus sont ceux du sommaire du docum
 import re
 
 from .. import signalements
+from ..parseur.texte import ADVERBES_LATINS, norm_cgi, norm_cibs
 
 TYPE = "evaluation-prealable"
 # « Article 2 : … », « ARTICLE 38 Relèvement… » (PLF 2026, sans deux-points), « Article 1er : … »
@@ -33,13 +34,7 @@ HORS_TEXTE = ("entete-page", "pied-page")
 
 # --- Extraction déterministe des références juridiques et numéros de dépenses fiscales -------------
 
-_ADVERBES = (
-    r"bis|ter|quater|quinquies|sexies|septies|octies|nonies|decies|"
-    r"undecies|duodecies|terdecies|quaterdecies|quindecies|sexdecies|septdecies|octodecies|novodecies|"
-    r"vicies|unvicies|duovicies|tervicies|quatervicies|quinvicies|sexvicies|septvicies|octovicies|novovicies|tricies"
-)
-_ADV_RX = re.compile(rf"^(?:{_ADVERBES})$", re.I)
-_ADV_CI = rf"(?i:{_ADVERBES})"
+_ADV_CI = rf"(?i:{ADVERBES_LATINS})"
 
 _CODE_PATS = [
     (re.compile(r"\b(?:code\s+g[ée]n[ée]ral\s+des\s+imp[ôo]ts|CGI)\b", re.I), "cgi"),
@@ -90,15 +85,6 @@ _TRANSITION_CODE = re.compile(
 )
 _NUM_DF = re.compile(r"(?<![\d,.])(\d{6})(?![\d,.])")
 _INDICE_DF = re.compile(r"d[ée]pense|vmt2|voies\s+et\s+moyens|\bDF\b|n°\s*\d{6}|num[ée]ro", re.I)
-
-
-def _norm_cgi(s):
-    s = re.sub(r"\s+", "-", re.sub(r"\s*-\s*", "-", s.strip()))
-    return "-".join(t.lower() if _ADV_RX.fullmatch(t) else t for t in s.split("-"))
-
-
-def _norm_cibs(s):
-    return re.sub(r"\s+", "-", re.sub(r"^L\.?\s*", "L.-", s.strip()))
 
 
 def _detecter_code(text):
@@ -171,9 +157,9 @@ def _extraire_refs_zone(blocs_texte, est_dispositif=True):
             for c in created:
                 c = c.replace("\xa0", " ").replace("\u202f", " ")
                 if active_code == "cibs" and c.startswith("L"):
-                    ent = f"cibs:{_norm_cibs(c)}"
+                    ent = f"cibs:{norm_cibs(c)}"
                 elif active_code in ("cgi", "cdouanes") and not c.startswith("L"):
-                    ent = f"{active_code}:{_norm_cgi(c)}"
+                    ent = f"{active_code}:{norm_cgi(c)}"
                 else:
                     continue
                 found.setdefault(ent, bid)
@@ -206,13 +192,13 @@ def _extraire_refs_zone(blocs_texte, est_dispositif=True):
                 if code == "cibs":
                     if not item.startswith("L"):
                         continue
-                    ent = f"cibs:{_norm_cibs(item)}"
+                    ent = f"cibs:{norm_cibs(item)}"
                 else:
                     if item.startswith("L"):
                         continue
                     if int(re.match(r"(\d+)", item).group(1)) >= 1970:
                         continue
-                    ent = f"{code}:{_norm_cgi(item)}"
+                    ent = f"{code}:{norm_cgi(item)}"
                 found.setdefault(ent, bid)
     return found
 

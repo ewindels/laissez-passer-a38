@@ -17,28 +17,16 @@ reconnaître ses écarts (`reconnaitre`), les éditions des PAP et RAP (`edition
 import difflib
 import json
 import os
-import re
 import statistics
-import unicodedata
 from collections import Counter, defaultdict
 
-from ..collection.vm_t2.coherence import _norm_text
 from ..parseur.tableaux import deux_montants_lus
+from ..parseur.texte import norm_text, slug  # noqa: F401 (réexportés pour les constructeurs de séries)
 
 ENTITES = "entites.jsonl"
 OCTETS = "entites.octets.json"  # {clé: [debut, fin]} : ce que lit le Worker
 POINTS = "points.parquet"
 ADRESSE = "entites/<clé encodée comme par encodeURIComponent>.json"  # servie, non stockée : la ligne de la clé
-
-
-def slug(s):
-    """Forme de clé d'un libellé : sans accents, ni casse, ni ponctuation, ni marque d'appel (« * »)."""
-    s = (s or "").replace("œ", "oe").replace("Œ", "Oe").replace("’", "'")
-    s = unicodedata.normalize("NFD", s)
-    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
-    s = re.sub(r"[^a-z0-9]+", "-", s)
-    return s.strip("-")
-
 
 SEUIL_INTITULE = 0.5  # en deçà, deux intitulés d'une même clé ne se ressemblent plus
 PAP_RAP = "pap-rap@2006"
@@ -135,12 +123,12 @@ def etats_points(points):
     return dict(sorted(Counter(p["etat"] for p in points).items()))
 
 
-def similarite(a, b, norm=_norm_text):
+def similarite(a, b, norm=norm_text):
     """La ressemblance de deux intitulés, de 0 à 1, une fois `norm` appliquée (la typographie s'efface)."""
     return difflib.SequenceMatcher(None, norm(a or ""), norm(b or "")).ratio()
 
 
-def ruptures_intitule(occs, norm=_norm_text):
+def ruptures_intitule(occs, norm=norm_text):
     """Les changements brusques d'intitulé d'une clé : [(a, b, similarité)] pour deux occurrences consécutives de
     `occs` ([(millésime, intitulé, …)], dans l'ordre) dont les intitulés, `norm` appliquée, diffèrent et se
     ressemblent à moins de `SEUIL_INTITULE`."""

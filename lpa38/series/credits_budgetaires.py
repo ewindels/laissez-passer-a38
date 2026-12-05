@@ -32,7 +32,7 @@ import re
 from collections import Counter, defaultdict
 
 from ..collection import pap_rap
-from ..collection.vm_t2.coherence import _norm_text
+from ..parseur.texte import norm_text, parse_nombre
 from .. import schemas, series
 
 SERIE = "credits-budgetaires"
@@ -40,8 +40,6 @@ SCHEMA = "credits-par-action"
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REFERENTIEL = "referentiels/entites/correspondances-credits-budgetaires.json"
 LISTES = ("changements_perimetre", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
-_INT_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:[\s\u00a0\u202f]\d{3})*|\d+)$")
-_POINTS_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:\.\d{3})+)$")
 _MONTANT_FIN_RE = re.compile(r"^(.*\S)\s+(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:[\s\u00a0\u202f]\d{3})+)$")
 _CODE_ACTION_RE = re.compile(r"^(\d{2})\s*(?:[–\-:]\s*|\s+)(.+)$")
 
@@ -53,7 +51,7 @@ _ANNOT_LIBELLE_RE = re.compile(
 
 def _norm_intitule(texte):
     sans_annot = _ANNOT_LIBELLE_RE.sub(" ", texte or "")
-    return _norm_text(sans_annot)
+    return norm_text(sans_annot)
 
 
 def charger(cat, doc_dir):
@@ -75,12 +73,10 @@ def montant(cell):
         return None, "vide", ""
     if brut in ("-", "–", "—"):
         return None, "sans-objet", brut
-    m = _INT_RE.match(brut)
-    if m:
-        return int(m.group(1) + re.sub(r"[\s\u00a0\u202f]", "", m.group(2))), "chiffre", brut
-    m = _POINTS_RE.match(brut)
-    if m:
-        return int(m.group(1) + m.group(2).replace(".", "")), "chiffre", brut
+    if "," not in brut and not brut.startswith(("−", "–")):
+        v = parse_nombre(brut, points=True)
+        if v is not None:
+            return int(v), "chiffre", brut
     return None, "autre", brut
 
 
