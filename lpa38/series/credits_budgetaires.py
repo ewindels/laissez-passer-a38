@@ -21,6 +21,7 @@ Clés (alignées sur `nomenclature-budgetaire.json`, `depenses-fiscales` et `ind
 Contrôles (`lpa38 series --anomalies`) :
 - `somme-actions-programme` : somme des actions = montant du programme (par édition, année, grandeur, référence) ;
 - `somme-programmes-mission` : somme des programmes = total de la mission (par édition, année, grandeur, référence) ;
+- `point-double` : deux points aux mêmes coordonnées (clé, édition, grandeur, année, nature, référence, titre) ;
 - `rupture-intitule` : changement brusque d'intitulé (similarité < 0,5) sur un même code programme ou action
   entre deux éditions consécutives, hors `changements_perimetre` déclarés ;
 - `etat-autre` : valeur imprimée non reconnue.
@@ -231,37 +232,26 @@ def _secours_total_rap(tabs, doc_id, mission, annee):
 
 
 def _lignes_titres(t, src, phases):
-    """Le détail par titre budgétaire de la présentation d'un programme par action et titre (forme
-    `action-et-titre`) : une ligne par action, et une pour le total du programme, ses montants titre par titre
+    """Le détail par titre budgétaire d'un tableau lu par action et titre (formes `action-et-titre` et
+    `premier-euro`) : une ligne par action, et une pour le total du programme, ses montants titre par titre
     (`titre` : T2, T3, T5, T6, T7, hors-T2). La colonne du total tous titres n'est pas lue : la récapitulation de
-    la mission le donne déjà. Le programme est celui des actions du tableau. Deux colonnes du même titre et de la
-    même grandeur (un en-tête fondu, « Titre 2 Autres titres Total ») ne sont pas lues : on ne sait laquelle
-    dit vrai ; de même deux montants d'une entité pour le même titre."""
+    la mission le donne déjà."""
     f = t["famille"]
-    idx = schemas.index(f)
-    vus = Counter((d["grandeur"], d["titre"]) for _, d in f["colonnes"])
-    progs = {d["programme"] for _, d in f["rangees"] if d["niveau"] == "action"}
-    if len(progs) != 1:
-        return []
-    prog, entites = progs.pop(), {}
+    idx, entites = schemas.index(f), {}
     for i, d in f["rangees"]:
-        if d["niveau"] not in ("action", "mission"):
+        if d["niveau"] not in ("action", "programme"):
             continue
-        niv = "action" if d["niveau"] == "action" else "programme"
-        e = entites.setdefault((niv, d.get("action")), {"d": d, "valeurs": []})
+        e = entites.setdefault((d["niveau"], d["programme"], d.get("action")), {"d": d, "valeurs": []})
         for j, _ in f["colonnes"]:
             dims = schemas.dimensions(idx, i, j)
-            if dims is None or dims["titre"] == "total" or vus[(dims["grandeur"], dims["titre"])] > 1:
+            if dims is None or dims["titre"] == "total":
                 continue
             v = _valeur(dims["grandeur"], dims.get("exercice"), phases[dims["phase"]]["nature"], dims["reference"],
                         t["lignes"][i][j] if j < len(t["lignes"][i]) else "")
             if v:
                 e["valeurs"].append(dict(v, titre=dims["titre"]))
-    for e in entites.values():  # des totaux « prévus », « ouverts », « consommés » que la lecture ne distingue pas
-        n = Counter((v["grandeur"], v["annee"], v["reference"], v["titre"]) for v in e["valeurs"])
-        e["valeurs"] = [v for v in e["valeurs"] if n[(v["grandeur"], v["annee"], v["reference"], v["titre"])] == 1]
     return [_ligne(niv, f.get("mission"), prog, action.split("-")[-1] if action else None, e["d"]["intitule"],
-                   e["valeurs"], src) for (niv, action), e in entites.items() if e["valeurs"]]
+                   e["valeurs"], src) for (niv, prog, action), e in entites.items() if e["valeurs"]]
 
 
 def lignes_credits(tabs, doc_id, dtype, phases):
@@ -270,7 +260,10 @@ def lignes_credits(tabs, doc_id, dtype, phases):
     pas vient d'ailleurs : les actions d'un programme (secours PAP 2006), le total de la mission (au PAP, la
     récapitulation par programme et titre ; au RAP, celle des crédits et des emplois par programme). À part,
     le détail par titre budgétaire, que seule la présentation de chaque programme par action et titre imprime
-    (`_lignes_titres`). Rend (lignes, lignes du détail par titre)."""
+    (`_lignes_titres`, forme `action-et-titre`) ; la justification au premier euro la redit (forme
+    `premier-euro`, titre 2 et autres titres) : elle ne sert que pour une entité (action ou
+    programme), une grandeur, un exercice et une référence qu'aucune présentation de l'édition n'imprime. Rend
+    (lignes, lignes du détail par titre)."""
     lus = [(t, a) for t, a in tabs if t.get("famille")]
     recap = [t for t, _ in lus if t["famille"]["forme"] == "programme-et-action"]
     if not recap:
@@ -293,6 +286,15 @@ def lignes_credits(tabs, doc_id, dtype, phases):
             lignes.append(total)
     titres = [l for t, _ in lus if t["famille"]["forme"] == "action-et-titre"
               for l in _lignes_titres(t, f"{doc_id}#{t['id']}", phases)]
+    cle = lambda l, v: (l["niveau"], l["programme"], l["action"], v["grandeur"], v["annee"], v["reference"])
+    imprime = {cle(l, v) for l in titres for v in l["valeurs"]}
+    for t, _ in lus:
+        if t["famille"]["forme"] != "premier-euro":
+            continue
+        for l in _lignes_titres(t, f"{doc_id}#{t['id']}", phases):
+            l["valeurs"] = [v for v in l["valeurs"] if cle(l, v) not in imprime]
+            if l["valeurs"]:
+                titres.append(l)
     return [l for l in lignes if l["valeurs"]], titres
 
 
@@ -544,22 +546,39 @@ def construire(eds, ref, nomenclature, cle_mission):
         })
 
     # le détail par titre ne s'ajoute qu'aux entités que la récapitulation suit : il ne crée ni entité ni état.
-    # Une entité peut se lire dans plusieurs tableaux d'une édition (la présentation par action et titre, puis
-    # la justification au premier euro) : le premier dans l'ordre du document fait foi.
-    premier = {}
-    for p in pts_titres:
-        premier.setdefault((p["cle"], p["edition"], p["grandeur"], p["annee"], p["reference"]), p["source"])
-    par_ed = Counter(p["edition"] for p in pts_titres if p["cle"] in entites_map and premier[
-        (p["cle"], p["edition"], p["grandeur"], p["annee"], p["reference"])] == p["source"])
+    suivis = [p for p in pts_titres if p["cle"] in entites_map]
+    par_ed = Counter(p["edition"] for p in suivis)
     for m in meta_editions:
         m["points_titres"] = par_ed.get(m["id"], 0)
-    n_titres_redits = sum(1 for p in pts_titres if p["cle"] in entites_map and premier[
-        (p["cle"], p["edition"], p["grandeur"], p["annee"], p["reference"])] != p["source"])
-    points += [p for p in pts_titres if p["cle"] in entites_map and premier[
-        (p["cle"], p["edition"], p["grandeur"], p["annee"], p["reference"])] == p["source"]]
-    n_titres_sans_entite = sum(1 for p in pts_titres if p["cle"] not in entites_map)
+    points += suivis
+    n_titres_sans_entite = len(pts_titres) - len(suivis)
 
-    # Contrôle 3 : ruptures d'intitulé sur un même code programme ou action
+    # Contrôle 3 : deux points aux mêmes coordonnées (une cellule lue deux fois, ou deux cellules pour un montant)
+    memes = defaultdict(list)
+    for p in points:
+        k = (p["cle"], p["edition"], p["grandeur"], p["annee"], p["nature"], p["reference"], p.get("titre"))
+        memes[k].append(p)
+    n_doubles = 0
+    for (cle, ed_id, grandeur, annee, _, reference, titre), pts in memes.items():
+        if len(pts) < 2:
+            continue
+        n_doubles += 1
+        anomalies.append({
+            "serie": SERIE,
+            "type": "point-double",
+            "cle": cle,
+            "edition": ed_id,
+            "millesime": pts[0]["millesime"],
+            "annee": annee,
+            "grandeur": grandeur,
+            "reference": reference,
+            "titre": titre,
+            "constat": f"{len(pts)} points pour {grandeur.upper()} {annee} ({reference}"
+                       f"{', ' + titre if titre else ''}) : "
+                       + ", ".join(f"{p['brut']} ({p['source']})" for p in pts) + ".",
+        })
+
+    # Contrôle 4 : ruptures d'intitulé sur un même code programme ou action
     ruptures_par_cle = defaultdict(list)
     for cle, occs in sorted(hist_intit.items()):
         # Garde un intitulé par millésime (de préférence PAP puis RAP) pour éviter le bruit intra-année
@@ -623,7 +642,7 @@ def construire(eds, ref, nomenclature, cle_mission):
             "sommes_actions_verifiees": n_verif_act,
             "sommes_programmes_verifiees": n_verif_mis,
             "points_titres_sans_entite": n_titres_sans_entite,
-            "points_titres_redits": n_titres_redits,
+            "points_doubles": n_doubles,
         },
     }
     return entites, points, etats, anomalies, meta

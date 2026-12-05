@@ -5,8 +5,8 @@ Un schéma est un fichier déclaré, `referentiels/schemas/<famille>.json`, relu
 (`structure.py`) : il reconnaît la forme de chaque tableau (par le titre au-dessus, ou par ses colonnes), puis
 nomme ses rangées et ses colonnes. Une forme se lit de deux façons :
 - par ses niveaux (`niveaux`) : il choisit la lecture qui convient à l'en-tête, puis nomme chaque rangée par
-  son code (niveau, programme, action, sous-action ; la phase de chacune de ses lignes) et chaque colonne
-  (grandeur, exercice, phase, titre budgétaire) ;
+  son code (niveau, programme, action, sous-action ; la phase de chacune de ses lignes, ou d'un total par son
+  libellé, `totaux`) et chaque colonne (grandeur, exercice, phase, titre budgétaire) ;
 - par son libellé (`libelle`) : chaque rangée est l'entité que nomme sa première colonne, complétée par le
   texte des colonnes qui la décrivent (`dimension`), et chaque colonne est nommée par son libellé (`motif`).
 Il ne relit pas la grille : il lit `rangees` (`code`, `ligne`, `chemin`), `colonnes` et le texte des
@@ -24,6 +24,7 @@ rangée (`index`, `dimensions`).
 import json
 import os
 import re
+from collections import Counter
 
 from .parseur.pipeline import compte
 
@@ -85,13 +86,17 @@ def dimensions(idx, i, j):
 
 
 def _forme(schema, t, titres):
-    """La forme du tableau `t`, sous les titres `titres` (le plus récent en dernier), ou None."""
+    """La forme du tableau `t`, sous les titres `titres` (le plus récent en dernier), ou None. `titre` : des
+    motifs que doit tous imprimer le titre juste au-dessus ; `contexte` : un motif que doit imprimer l'un des
+    trois derniers titres (la partie du document où est le tableau)."""
     cols = [norm(c) for c in t.get("colonnes") or []]
     if not cols:
         return None
     for f in schema["formes"]:
         r = f["reconnaitre"]
         if "titre" in r and not (titres and all(re.search(m, norm(titres[-1])) for m in r["titre"])):
+            continue
+        if "contexte" in r and not re.search(r["contexte"], norm(" ".join(titres[-3:]))):
             continue
         if "colonne_0" in r and not (re.search(r["colonne_0"], cols[0]) and "programme" not in cols[0]):
             continue
@@ -164,35 +169,69 @@ def _colonnes_recap(forme, lec, cols, doc):
     return out
 
 
-def _colonnes_detail(schema, forme, lec, t, cols, doc, titres):
+UN_MONTANT = re.compile(r"[+-]?\d{1,3}(?:[  ]\d{3})*")
+
+
+def _deux_montants(cellule):
+    """Vrai si la cellule imprime deux montants à la suite (« 0 3 088 167 542 »), et non un seul."""
+    s = " ".join((cellule or "").split())
+    if not s or UN_MONTANT.fullmatch(s):
+        return False
+    a, _, b = s.partition(" ")
+    return bool(UN_MONTANT.fullmatch(a) and UN_MONTANT.fullmatch(b))
+
+
+def _colonnes_detail(schema, lec, t, cols, doc, titres):
     """Les colonnes de la présentation d'un programme par action et titre : le titre budgétaire par le
-    libellé de la colonne, AE ou CP par l'en-tête du groupe ou par le titre au-dessus du tableau, l'exercice
-    par ce titre ou par l'en-tête des libellés."""
+    libellé de la colonne (toutes ses lignes, sans AE ou CP), AE ou CP par l'en-tête du groupe ou par le titre
+    au-dessus du tableau, l'exercice par ce titre ou par l'en-tête des libellés, sauf si les lignes de la
+    rangée le disent. Une lecture sans colonnes (`"colonnes": []`) ne lit rien. Rend (colonnes, fondu) :
+    `fondu` si une colonne n'est pas lue faute de savoir quel titre elle mesure (un en-tête qui nomme
+    plusieurs titres ou imprime des montants, une cellule de deux montants, deux colonnes du même titre)."""
+    specs = lec.get("colonnes", [{}])
+    if not specs:
+        return {}, False
     chemins = t.get("colonnes_chemins") or []
     dessus = norm(titres[-1]) if titres else ""
     m = ANNEE.search(dessus) or ANNEE.search(cols[0])
-    spec = (lec.get("colonnes") or [{}])[0]
-    exercice = _exercice(spec, int(m.group(1)) if m else None, doc, None)
+    spec = specs[0]
+    exercice = None if any("exercice" in x for x in lec.get("lignes") or []) else \
+        _exercice(spec, int(m.group(1)) if m else None, doc, None)
     grandeur_dessus = next((g for g, mot in schema["grandeurs"].items() if re.search(mot, dessus)), None)
-    out = {}
+    titres_b = schema["titres_budgetaires"]
+    lues = [r for r, rg in zip(t.get("lignes") or [], t.get("rangees") or [])  # les rangées d'une entité ou d'un total
+            if rg.get("code") or re.match(schema["rangees"]["total"], norm((rg.get("chemin") or [""])[-1]))]
+    out, fondu = {}, False
     for j in range(1, len(cols)):
         chemin = [norm(x) for x in (chemins[j] if j < len(chemins) and chemins[j] else [cols[j]])]
-        lib = re.sub(r"^(?:autorisations d'engagement|credits de paiement)\s*", "", chemin[-1])
-        titre = next((v for motif, v in forme["titres_budgetaires"].items() if re.search(motif, lib)), None)
+        lib = " ".join(x for x in (re.sub(r"^(?:autorisations d'engagement|credits de paiement)\s*", "", c)
+                                   for c in chemin) if x)
+        titre = next((v for motif, v in titres_b.items() if re.search(motif, lib)), None)
         if titre is None:
             continue
+        if any(MONTANT.search(c) for c in chemin) or \
+                titre != "total" and any(_deux_montants(r[j]) for r in lues if j < len(r)) or \
+                len({v for motif, v in titres_b.items() if re.search(motif.replace("^", r"(?:^|\s)"), lib)}) > 1:
+            fondu = True  # « Titre 2 Autres titres Total » dans une cellule, des montants dans l'en-tête, ou deux
+            continue      # colonnes fondues (« 0 3 088 167 542 » : la colonne vide a pris les montants de sa voisine)
         haut = " ".join(chemin)
         grandeur = "ae" if "autorisations d'engagement" in haut else "cp" if "credits de paiement" in haut \
             else grandeur_dessus
         if grandeur is None:
             continue
-        d = {"grandeur": grandeur, "titre": titre, "exercice": exercice}
+        d = {"grandeur": grandeur, "titre": titre}
+        if exercice is not None:
+            d["exercice"] = exercice
         d.update({x: spec[x] for x in ("phase", "reference") if x in spec})
-        ref = next((v for motif, v in forme.get("references", {}).items() if re.search(motif, lib)), None)
+        ref = next((v for motif, v in schema.get("references", {}).items() if re.search(motif, lib)), None)
         if ref:
             d["reference_vote"] = ref
         out[j] = d
-    return out
+    n = Counter((d["grandeur"], d["titre"], d.get("reference_vote")) for d in out.values())
+    if any(v > 1 for v in n.values()):
+        fondu = True
+        out = {j: d for j, d in out.items() if n[(d["grandeur"], d["titre"], d.get("reference_vote"))] == 1}
+    return out, fondu
 
 
 def _niveau(schema, forme, code, libelle):
@@ -277,13 +316,13 @@ def lire(schema, forme, b, doc, titres, contexte):
     if lec is None:
         return None
     recap = forme.get("programme") != "en-tete-de-page"
-    colonnes = _colonnes_recap(forme, lec, cols, doc) if recap else \
-        _colonnes_detail(schema, forme, lec, t, cols, doc, titres)
-    if not colonnes:
+    colonnes, fondu = (_colonnes_recap(forme, lec, cols, doc), False) if recap else \
+        _colonnes_detail(schema, lec, t, cols, doc, titres)
+    if not colonnes and not fondu:
         return None
     col0 = re.search(lec["colonne_0"], cols[0]) if lec.get("colonne_0") else None
     rg, valeurs = t.get("rangees") or [], t.get("valeurs") or []
-    rangees, ecarts = [], []
+    rangees, ecarts = [], [[0, "en-tete-fondu"]] if fondu else []
     prog = contexte.get("programme") if recap else contexte.get("programme_page")
     if prog is None and not recap:
         ecarts.append([0, "sans-programme"])
@@ -304,22 +343,35 @@ def lire(schema, forme, b, doc, titres, contexte):
             if chiffre and not forme.get("partielle"):  # une forme partielle ne lit que certaines rangées
                 ecarts.append([bloc[0], "rangee-sans-niveau"])
             continue
-        d = {"niveau": "mission" if niv == "total" else niv, "intitule": _intitule(libelle, r.get("code"))}
+        # le total d'une récapitulation est celui de la mission ; celui d'une présentation, celui du programme
+        d = {"niveau": ("mission" if recap else "programme") if niv == "total" else niv,
+             "intitule": _intitule(libelle, r.get("code"))}
         if niv == "programme":
             prog = contexte["programme"] = "P" + g[0]
             d["programme"] = prog
-        elif niv in ("action", "sous_action"):
+        elif niv in ("action", "sous_action") or not recap:
             p = "P" + g[0] if niv == "action" and g[0] else prog
             if p is None:
                 ecarts.append([bloc[0], "sans-programme"])
                 continue
             d["programme"] = p
-            d["action"] = f"{p}-{g[-1]}" if niv == "action" else f"{p}-{g[0]}"
+            if niv != "total":
+                d["action"] = f"{p}-{g[-1]}" if niv == "action" else f"{p}-{g[0]}"
             if niv == "sous_action":
                 d["sous_action"] = f"{p}-{g[0]}-{g[1]}"
-        if any(len(MONTANT.findall(t["lignes"][k][j] or "")) >= 2 for k in bloc for j in colonnes
-               if j < len(t["lignes"][k])):
-            ecarts.append([bloc[0], "plusieurs-montants"])  # des rangées fondues en une : rien n'est lu
+        if any(len(MONTANT.findall(t["lignes"][k][j] or "")) >= 2 or not recap and _deux_montants(t["lignes"][k][j])
+               for k in bloc for j in colonnes if j < len(t["lignes"][k])) or \
+                not recap and any(MONTANT.search(t["lignes"][k][0] or "") for k in bloc if t["lignes"][k]):
+            # des rangées fondues en une, ou des montants dans le libellé (sortis de leur colonne) : rien n'est lu
+            ecarts.append([bloc[0], "plusieurs-montants"])
+            continue
+        totaux = [s for m, s in (lec.get("totaux") or {}).items() if re.search(m, norm(libelle))] \
+            if niv == "total" else []
+        if totaux:  # un total qui dit sa phase par son libellé (« … prévus en LFI ») ; null : il n'est pas lu
+            if totaux[0] and len(bloc) > 1:
+                ecarts.append([bloc[0], "trop-de-lignes"])
+            elif totaux[0]:
+                rangees.append([bloc[0], dict(d, **totaux[0])])
             continue
         if lec.get("lignes") and chiffre:
             if len(bloc) == 1 and (lec.get("une_ligne") or {}).get("ecart") and not _sauf(lec, libelle, textes):
@@ -334,6 +386,14 @@ def lire(schema, forme, b, doc, titres, contexte):
             if "exercice" in spec:
                 dk["exercice"] = _exercice(spec, None, doc, col0)
             rangees.append([k, dk])
+    # deux rangées d'une présentation aux mêmes dimensions (deux tableaux fondus, une légende de lignes perdue) :
+    # aucune n'est lue. Une récapitulation peut redire un programme d'un tableau à l'autre : elle n'est pas visée.
+    cle = lambda d: tuple(sorted((x, v) for x, v in d.items() if x != "intitule"))
+    memes = Counter() if recap else Counter(cle(d) for _, d in rangees)
+    doubles = [[k, "rangee-double"] for k, d in rangees if memes[cle(d)] > 1]
+    if doubles:
+        ecarts += doubles
+        rangees = [[k, d] for k, d in rangees if [k, "rangee-double"] not in doubles]
     for _, e in ecarts:
         compte(f"schema-{schema['famille']}-{e}")
     return {"nom": schema["famille"], "forme": forme["nom"], "lecture": lec["nom"],
