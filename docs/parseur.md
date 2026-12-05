@@ -8,13 +8,13 @@
 
 | Contrôle | D'abord | Puis, selon ce qu'on voit |
 | --- | --- | --- |
-| `totaux-tableaux` | `resume <doc>… --controle totaux-tableaux`, puis `voir <doc> <tableau>` | **Cellules justes** : `calculs` (`structure.py`), `totaux_tableaux` (`controles.py`), ou faute de la source (signalement `source`). **Cellules fausses** : grille (`vertical_grid_rows`, `grid_rows`, `snap_separators` : `parseur/passes/tableaux_filets.py`), rangées (`band_rows`, `labelled_rows`, `stacked_rows` : `parseur/passes/tableaux_rangees.py`), cellules (`nested_cells`, `fill_missing_cells`, `split_amount_column` : `parseur/passes/tableaux_cellules.py`), multipage (`merge_tables_across_pages` : `parseur/recollement.py`) |
+| `totaux-tableaux` | `resume <doc>… --controle totaux-tableaux`, puis `voir <doc> <tableau>` | **Cellules justes** : `calculs` (`totaux.py`), `totaux_tableaux` (`controles.py`), ou faute de la source (signalement `source`). **Cellules fausses** : grille (`vertical_grid_rows`, `grid_rows`, `snap_separators` : `parseur/passes/tableaux_filets.py`), rangées (`band_rows`, `labelled_rows`, `stacked_rows` : `parseur/passes/tableaux_rangees.py`), cellules (`nested_cells`, `fill_missing_cells`, `split_amount_column` : `parseur/passes/tableaux_cellules.py`), multipage (`merge_tables_across_pages` : `parseur/recollement.py`) |
 | `couverture-texte`, `couverture-finale` | `resume <doc>… --controle couverture-finale`, puis `page <doc> <n>` | **Manquants** dans un tableau : `nested_cells`, `fill_header_cells`, `fill_missing_cells` (`parseur/passes/tableaux_cellules.py`) ; hors tableau : `generic_page` (`parseur/page.py`), `mark_running_header` (`parseur/zones.py`). **En trop** : `read_tables`, `table_item` (`parseur/passes/tableaux.py`), `nested_cells`, `generic_page` |
 | `intertitres-numerotes` | `resume <doc>… --controle intertitres-numerotes`, puis `page <doc> <n> --spans` | `HeadingStyles.minor_level`, `minor_prefix`, `is_heading_line` (`parseur/titres.py`), `block_items` (`parseur/blocs.py`) ; contrôle : `intertitres_numerotes` (`controles.py`) |
 | `en-tete-tableaux` | `resume <doc>… --controle en-tete-tableaux`, puis `voir <doc> <tableau>` | `header_row_count`, `merge_header`, `repeats_in_body` (`parseur/tableaux.py`) ; contrôle : `en_tete_donnees` (`controles.py`) |
-| `pagination` | `page <doc> <n>` sur les pages sans bloc | `mark_running_header`, `page_offset` (`parseur/zones.py`) ; `seulement_entete` (`build.py`) |
+| `pagination` | `page <doc> <n>` sur les pages sans bloc | `mark_running_header`, `page_offset` (`parseur/zones.py`) ; `build` (`build.py`, champ `seulement_entete`) |
 | `ordre-lecture`, `continuite-collection`, `rapprochement-editions` | `resume <doc>… --controle <nom>` | parseur de collection (`collection/<collection>/`) ; passe de collection : `passe` (`rapprochements.py`) |
-| `couverture-indicateurs` | `resume <doc>… --controle couverture-indicateurs` | `couverture` (`collection/pap_rap.py`) ; `contexte_tableaux` (`schemas.py`) et `referentiels/schemas/indicateurs-performance.json` |
+| `couverture-indicateurs` | `resume <doc>… --controle couverture-indicateurs` | `couverture` (`collection/pap_rap.py`) ; `contexte_tableaux` (`schemas_specialises.py`) et `referentiels/schemas/indicateurs-performance.json` |
 
 ## Organisation
 
@@ -22,13 +22,15 @@
   - `source.py` (PyMuPDF, filets, cache des tableaux), `modele.py` (`Grille`, `Cellule`), `gabarits.py` (mesures de mise en page surchargeables par `profil`), `pipeline.py` (passes ordonnées `Passe` et comptage `compte()`), `geometrie.py`, `texte.py`, `zones.py`, `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py`, `page.py`, `recollement.py`, `liens.py` ;
   - `passes/` : `tableaux.py` (`PASSES_CELLULES` et moteurs), `tableaux_cellules.py`, `tableaux_rangees.py`, `tableaux_filets.py`.
 - `lpa38/collection/` : parseurs de collection, contrôles et pages de site dédiés (interface dans `lpa38/collection/__init__.py`).
+- `lpa38/structure.py`, `lpa38/totaux.py`, `lpa38/schemas.py`, `lpa38/schemas_specialises.py` : structure logique des tableaux, inférence des totaux, schémas de famille génériques et moteurs spécialisés.
+- `lpa38/site.py`, `lpa38/site_series.py`, `lpa38/site_commun.py` : génération du site HTML statique (documents, séries et gabarit commun).
 - `lpa38/depot.py` : chemins des PDF, empreintes, état accepté (`accepter`, `base_doc`), lecture par index d'octets (`servir`).
 
 ## Où mettre une nouvelle règle
 
 - **Dans `parseur/`** (ou `parseur/passes/`) : uniquement si la règle se décrit par la géométrie, le style ou les filets, sans nommer de document. Appelle `compte("nom-de-la-passe")` là où elle agit. Vérifie d'abord la donnée brute (`lpa38 page <doc> <n> --spans --filets`).
 - **Dans `collection/<collection>/`** : ce qui dépend d'une famille de documents (libellés, fiches, contrôles).
-- **Dans `profil` (`parseur/gabarits.py`)** : quand seule une mesure de mise en page change (`PROFIL = {...}` dans un parseur de collection, ou `"profil"` dans `catalogue.json`).
+- **Dans un profil (`parseur/gabarits.py`)** : quand seule une mesure de mise en page change (`PROFIL = {...}` dans un parseur de collection, ou `"profil"` dans `catalogue.json`, appliqué par `choisir`).
 - **Dans `corrections/`** : pour les cas rares, selon les seuils de `AGENTS.md`.
 
 `lpa38 regles` affiche le nombre d'actions par règle et par document ; une règle marquée `?` (1 ou 2 cas) est candidate au retrait.
@@ -43,7 +45,7 @@
 4. `titres.heading_styles` : corps du texte et tailles de titres sur tout le document.
 5. Page par page : `parseur.parse_page` ou `page.generic_page`, puis `merge_tables_across_pages` et `merge_across_pages`.
 6. `liens.resolve_links` (sommaire vers titres, appels vers notes).
-7. Contrôles de couverture, coquilles d'office (`coquilles.appliquer`), corrections manuelles (`corrections.apply`), structure des tableaux (`controles.table_values`, `structure.calculs`, `structure.rangees`, `colonnes_chemins`, `legende`), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), enregistrements tirés des blocs (`enregistrements`), contrôles déterministes (`controles.py`), puis statut (`admission.statut`).
+7. Contrôles de couverture, coquilles d'office (`coquilles.appliquer`), corrections manuelles (`corrections.apply`), structure des tableaux (`controles.table_values`, `totaux.calculs`, `structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`, `legende`), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), enrichissement de tableaux (`enrichir_tableaux`) et enregistrements tirés des blocs (`enregistrements`), contrôles déterministes (`controles.py`), puis statut (`admission.statut`).
 8. Écriture de `corpus/…` (`sortie.py`, `markdown.py`).
 
 Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque collection touchée (`continuite-collection`, `rapprochement-editions`, `liens`, statut final).
@@ -65,7 +67,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Paragraphe ou titre long coupé sur la page ou entre pages | `merge_within_page`, `continues`, `continues_heading`, `merge_across_pages` | `parseur/blocs.py`, `parseur/recollement.py` |
 | Sommaire : reconnaissance, fin de sommaire, liens (`sommaire-cible-ailleurs`, `fin-de-sommaire`, `zero-pas-un-numero-de-page`, numéros collés ou sous le libellé) | `is_toc_page`, `toc_items`, `page_number_rows`, `TRAILING_NUMBER`, `LEADER_ENTRY`, `resolve_links` | `parseur/sommaire.py`, `parseur/page.py`, `parseur/liens.py` |
 | Appels de note non reliés ou `[1]` au corps du texte | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
-| En-tête courant multiligne ou décalage de pagination | `mark_running_header`, `zone`, `page_offset` ; `seulement_entete` | `parseur/zones.py` ; `build.py` |
+| En-tête courant multiligne ou décalage de pagination | `mark_running_header`, `zone`, `page_offset`, `build` | `parseur/zones.py` ; `build.py` |
 | Rendu Markdown (alignement, légende, liens de note) | `render_markdown`, `_table`, `table_caption` | `markdown.py` |
 
 **Intertitres au corps du texte (`parseur/titres.py`, `parseur/source.py`, `parseur/blocs.py`) :**
@@ -91,14 +93,14 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 
 ### Structure logique des tableaux et schémas de famille
 
-- **Structure (`structure.py`, `sortie.py`)** :
-  - `rangees` et `colonnes_chemins` : colonnes de libellés (`_colonnes_libelle`) et de clés (`_colonnes_cles`), rangées multilignes (`_noms_de_lignes`, `SUITE`), codes (`CODE_LIBELLE`), groupes et parents validés par somme, en-têtes fusionnés (`Cellule.cadre`).
-  - `calculs_publies`, `legende`, `observations` (format long et `ETATS`), écriture `write_tables` (`tableaux.octets.json`) et paquet Frictionless `write_package` (`CHAMPS_OBSERVATIONS`).
-- **Schémas de famille (`schemas.py`, `sortie.py`, `referentiels/schemas/*.json`)** :
-  - `du_parseur` et `appliquer` sélectionnent et appliquent les schémas après `structure.py`.
+- **Structure et totaux (`structure.py`, `totaux.py`, `sortie.py`)** :
+  - `rangees` et `colonnes_chemins` (`structure.py`) : colonnes de libellés (`_colonnes_libelle`) et de clés (`_colonnes_cles`), rangées multilignes (`_noms_de_lignes`, `SUITE`), codes (`CODE_LIBELLE`), groupes et parents validés par somme, en-têtes fusionnés (`Cellule.cadre`).
+  - `calculs` et `calculs_publies` (`totaux.py`), `legende`, `observations` (`structure.py`, format long et `ETATS`), écriture `write_tables` (`tableaux.octets.json`) et paquet Frictionless `write_package` (`CHAMPS_OBSERVATIONS`).
+- **Schémas de famille (`schemas.py`, `schemas_specialises.py`, `sortie.py`, `referentiels/schemas/*.json`)** :
+  - `du_parseur` et `appliquer` (`schemas.py`) sélectionnent et appliquent les schémas après `structure.py`.
   - `_forme` reconnaît la forme (`contexte`, `colonne_0`, `colonnes`, `libelles`, `unite`, `rangee`).
-  - `_lire_libelles` (rangées simples, par motifs ou assemblées `_assembler`, colonnes empilées, `_suites`) et lecture par niveaux (`_lecture`, `_colonnes_recap`, `_colonnes_detail`, `_niveau`, `_ligne`, `totaux`).
-  - `contexte_tableaux` lit les blocs autour d'un tableau (`famille.contexte`) ; `dimensions`, `cellule`, `ecarts` et `ligne_famille` (`sortie.py`) produisent les ressources `<famille>.parquet`.
+  - `_lire_libelles` (`schemas.py`) lit les formes par libellé (rangées simples, par motifs ou `_suites`), et délègue à `schemas_specialises.py` l'assemblage multiligne (`assembler`), la lecture par niveaux (`lire_niveaux`, `_lecture`, `_colonnes_recap`, `_colonnes_detail`, `_niveau`, `_ligne`) et le contexte de blocs (`contexte_tableaux`).
+  - `dimensions`, `cellule` (`schemas.py`, avec `famille.ecarts`) et `ligne_famille` (`sortie.py`) produisent les ressources `<famille>.parquet`.
 
 ### Parseurs de collection
 
@@ -107,7 +109,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | `voies-et-moyens-t2@2021` (fiches, références, coupure de page, `trait-bas-sans-objet`, `epsilon-mal-encode`, `vm-reference-multi-articles`) | `_parse_card`, `_rows`, `_left_fields`, `side_titles`, `suite_fiche`, `parse_amount`, `parse_reference`, `split_articles`, `entity_article` | `collection/vm_t2/__init__.py` |
 | `voies-et-moyens-t2@2009` (listes 2006–2019, en-têtes répétés, tables de correspondance) | `is_card_page`, `parse_page`, `_close`, `_is_header_row`, `LABELS`, `_fill`, `references_tables` | `collection/vm_t2_liste/__init__.py` |
 | `evaluations-prealables@2010` (articles, dispositif, sections LOLF, références, dépenses fiscales) | `enregistrements`, `_niveau_article`, `_article`, `_du_plan`, `_references_article`, `coherence_sommaire` | `collection/evaluations_prealables.py` |
-| `pap-rap@2006` (détection de la mission, contrôle des indicateurs) | `enregistrements`, `_detect_mission`, `couverture` | `collection/pap_rap.py` |
+| `pap-rap@2006` (détection de la mission, contrôle des indicateurs) | `enrichir_tableaux`, `_detect_mission`, `couverture` | `collection/pap_rap.py` |
 | `voies-et-moyens-t1@2006` (sous-sections en texte depuis PLF 2023) | `enregistrements`, `_extract_prose_lines_2023`, `montant` | `collection/vm_t1.py` |
 
 ## Contrôles et outils
@@ -121,15 +123,15 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Seuils d'admission (`SEUILS`, `statut`, `au_dessus`) et signalements (`signaler`, `signalements`, `reconnus`) | `admission.py`, `signalements.py` |
 | Outils CLI (`page`, `diff-corpus`, `regles`, `ingerer`, `build`, `resume`, `corriger`) | `outils.py`, `__main__.py` |
 
-**Lectures de `totaux-tableaux` (`calculs` dans `structure.py`, contrôle dans `controles.py`) :**
-- Pour chaque total, `calculs` teste dans l'ordre et retient la lecture qui retombe dans le plus de colonnes : formule (`_formula_rows`), catégorie/clé (`_key_rows`), détail « dont », portée depuis le groupe ou total précédent (`_without_dont`, hors pourcentages, `DIFFERENCE`, `_is_header`), plus haut niveau imprimé (`_top_level`, `_niveau`), paires/trios (`_paired`), sous-totaux implicites (`_collapse`), total cumulé (`_etendue`), nomenclature à niveaux complets (`diviseur`), total apparié (`_mate`), sous-totaux, total en tête de groupe, sous-lignes de même rang (`_sous_lignes`), section sur plusieurs tableaux (`_section_rows`).
+**Lectures de `totaux-tableaux` (`calculs` dans `totaux.py`, contrôle dans `controles.py`) :**
+- Pour chaque total, `calculs` teste dans l'ordre et retient la lecture qui retombe dans le plus de colonnes : formule (`_formula_rows`), catégorie/clé (`_key_rows`), détail « dont », portée depuis le groupe ou total précédent (`_without_dont`, hors pourcentages, `DIFFERENCE`, `_is_header`), plus haut niveau imprimé (`_top_level`, `_niveau`), paires/trios (`_paired`), sous-totaux implicites (`_collapse`), total cumulé (`_etendue`), nomenclature à niveaux complets, total apparié (`_mate`), sous-totaux, total en tête de groupe, sous-lignes de même rang (`_sous_lignes`), section sur plusieurs tableaux (`_section_rows`).
 - « Total dépense constatée » (`RAPPORTE`), moyennes et pourcentages (`_cols`) sont exclus ; `forme_ecart` classe les écarts en cause `structure` ou `source`.
 
 ## Séries
 
 | Série / brique | Où |
 | --- | --- |
-| CLI `series` et écriture commune (`ecrire`, `tableaux`, `cellule`, `referentiel`, `liens`, `reconnaitre`, `ruptures_intitule`, `ecarts_facteur`) | `__main__.py`, `series/__init__.py`, `depot.py`, `worker/index.js` |
+| CLI `series` et écriture commune (`ecrire`, `tableaux`, `cellule`, `referentiel`, `liens`, `reconnaitre`, `ruptures_intitule`, `ecarts_facteur`, `anomalie`, `editions_collection`, `constructeurs`, `construire_toutes`) | `__main__.py`, `series/__init__.py`, `depot.py`, `worker/index.js` |
 | `depenses-fiscales` + référentiel | `series/depenses_fiscales.py`, `referentiels/entites/correspondances-depenses-fiscales.json` |
 | Indicateurs agrégés (`-par-impot`, `-par-mission`, `-par-fiabilite`, `-plus-couteuses`) + référentiel | `series/indicateurs.py`, `referentiels/entites/indicateurs-depenses-fiscales.json` |
 | `indicateurs-performance` + nomenclature et correspondances | `series/indicateurs_performance.py`, `referentiels/entites/nomenclature-budgetaire.json`, `referentiels/entites/correspondances-indicateurs-performance.json` |
