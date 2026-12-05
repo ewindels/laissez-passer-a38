@@ -29,6 +29,7 @@ section commencée dans un tableau précédent.
 import re
 
 from .parseur.modele import morceaux
+from .parseur.texte import join_lines
 
 NUM = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[ \u00a0\u202f]\d{3})*(?:,\d+)?$|^[-−–+]?\d+(?:,\d+)?$")
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
@@ -585,4 +586,252 @@ def calculs(tables, k):
             if reste and portee:
                 out.append(dict(portee, colonnes=reste))
         since_total = since_group = i + 1
+    return out
+
+
+# ---------------------------------------------------------------- le tableau abstrait publié
+
+def _libelle(r, cols):
+    """Le libellé d'une rangée : ses cellules dans les colonnes `cols` (code compris : « 06 »), jointes."""
+    return join_lines(r[j] for j in cols if j < len(r) and (r[j] or "").strip())
+
+
+def _colonnes_cles(rows, nl):
+    """Les colonnes de libellés qui sont des clés de groupe (« AOP », « FAS », « AE » : une cellule
+    fusionnée en hauteur, lue dans une seule rangée) : les premières colonnes de libellés, avant la
+    dernière, remplies dans au plus la moitié des rangées à montants, et pas des codes. Une colonne plus à
+    droite, remplie par endroits, porte des fins de libellés coupés (« Enseignants du » | « 1er degré »)."""
+    num = [r for r in rows if any(value(c) is not None for c in r[nl:])]
+    out = []
+    for j in range(nl - 1):
+        cells = [(r[j] or "").strip() for r in rows if j < len(r) and (r[j] or "").strip()]
+        filled = sum(1 for r in num if j < len(r) and (r[j] or "").strip())
+        if not (cells and filled <= len(num) / 2 and any(re.search(r"[^\W\d_]", c) for c in cells)
+                and not all(CODE_NIVEAU.match(c) for c in cells)):
+            break
+        out.append(j)
+    return out
+
+
+def _cles(rows, j):
+    """La clé de la colonne j pour chaque rangée : sa cellule, ou la cellule fusionnée en hauteur dont le
+    cadre PyMuPDF la couvre. Sans cadre, une clé ne s'étend pas : imprimée au milieu de son bloc (« AE » sur
+    la rangée de son total), on ne sait pas où le bloc commence. Un total dans la colonne n'est pas une clé."""
+    def y(r):
+        ms = [m for c in r for m in morceaux(c)]
+        return (min(m["bbox"][1] for m in ms) + max(m["bbox"][3] for m in ms)) / 2 if ms else None
+    hautes = [r[j] for r in rows if j < len(r) and (r[j] or "").strip() and getattr(r[j], "cadre", None)
+              and r[j].cadre[1] is not None]
+    out = []
+    for r in rows:
+        c = (r[j] or "").strip() if j < len(r) else ""
+        if c:
+            out.append(None if TOTAL.match(c) else c)
+            continue
+        ym = y(r)
+        haute = next((h for h in hautes if ym is not None and h.cadre[1] <= ym <= h.cadre[3]), None)
+        out.append(" ".join(haute.split()) if haute is not None else None)
+    return out
+
+
+def _colonnes_libelle(rows):
+    """Nombre de colonnes de libellés : celles qui précèdent la première colonne où une rangée a un montant."""
+    firsts = [next((j for j, c in enumerate(r) if value(c) is not None), None) for r in rows]
+    firsts = [j for j in firsts if j]
+    return min(firsts) if firsts else max((len(r) for r in rows), default=1)
+
+
+def rangees(t, calc):
+    """Ce que chaque rangée de `t["lignes"]` mesure : `chemin` (ses clés de groupe, les libellés de ses
+    parents, puis son libellé complet : code et fin de libellé imprimée sur la ligne suivante compris),
+    `ligne` (rang de la ligne d'une rangée imprimée sur plusieurs lignes, à partir de 1), `agregat` (total,
+    sous-total, ou parent qui somme ses enfants), `role` (`groupe`, `dont`, `entete`, `ecart`, `suite` : une
+    rangée qui n'est pas une donnée). Les valeurs par défaut sont omises.
+
+    Une rangée sur plusieurs lignes : une rangée à montants sans libellé, ou dont le libellé commence par
+    une minuscule, sous une rangée à montants ; elle prend le chemin de la première, qui reçoit la fin de
+    son libellé. Une rangée sans montant dont le libellé finit celui du dessus (minuscule, parenthèse) en
+    est la suite. Les parents : l'intitulé de groupe pour les rangées qui le suivent, puis, parmi elles,
+    la rangée de niveau imprimé plus haut (code, retrait, gras : `_niveau`) qui précède."""
+    rows, cols_titres = t["lignes"], t.get("colonnes") or []
+    nl = _colonnes_libelle(rows)
+    cles = _colonnes_cles(rows, nl)
+    valeurs_cles = [_cles(rows, j) for j in cles]
+    out = [{} for _ in rows]
+    tete = [None] * len(rows)  # première ligne de la rangée dont chaque ligne fait partie
+    libelles = [_libelle(r, [j for j in range(nl) if j not in cles]) or _libelle(r, cles) for r in rows]
+    for i, r in enumerate(rows):
+        lbl = libelles[i]
+        has = any(value(c) is not None for c in r[nl:])
+        h = i - 1 if i else None
+        while h is not None and tete[h] is not None and tete[h] != h:
+            h = tete[h]
+        prev_has = h is not None and any(value(c) is not None for c in rows[h][nl:])
+        if has and h is not None and prev_has and libelles[h] and not TOTAL.match(libelles[h]) \
+                and (not lbl or lbl[:1].islower() or lbl[:1] == "(") and not DONT.match(lbl) \
+                and sum(1 for x in tete if x == h) < 3:
+            tete[i] = h
+            if lbl:
+                libelles[h] = join_lines([libelles[h], lbl])
+            continue
+        if not has and i and lbl and (lbl[:1].islower() or lbl[:1] == "(") and libelles[i - 1]:
+            out[i]["role"] = "suite"
+            tete[i] = tete[i - 1] if tete[i - 1] is not None else i - 1
+            libelles[tete[i]] = join_lines([libelles[tete[i]], lbl])
+            continue
+        tete[i] = i
+    multi = sum(1 for i in range(len(rows)) if tete[i] == i and any(tete[x] == i for x in range(i + 1, len(rows))))
+    heads = [i for i in range(len(rows)) if tete[i] == i]
+    agregats = {c["rangee"] for c in calc}
+    parent = {}
+    groupe = None
+    texte = lambda i: next((c for j, c in enumerate(rows[i][:nl]) if j not in cles and _has_text(c)), "")
+
+    def dessus(a, b):
+        """Le libellé de la rangée a est imprimé au-dessus de celui de b (code moins profond, moins en retrait,
+        ou en gras sur un libellé maigre) ; None si les cellules ne le disent pas (pas de morceaux)."""
+        na, nb = (_niveau(libelles[a])[0],) + _niveau(texte(a))[1:], (_niveau(libelles[b])[0],) + _niveau(texte(b))[1:]
+        if na[0] is not None and nb[0] is not None and na[0] != nb[0]:
+            return na[0] < nb[0]
+        if na[1] is None or nb[1] is None:
+            return None
+        return na[1] < nb[1] - 2 or (abs(na[1] - nb[1]) <= 2 and na[2] < nb[2])
+
+    for n, i in enumerate(heads):
+        r, lbl = rows[i], libelles[i]
+        if _is_header(r, cols_titres):
+            out[i]["role"] = "entete"
+            groupe = None
+            continue
+        if _is_group(r) or (lbl and not any(value(c) is not None for c in r[nl:]) and not TOTAL.match(lbl)):
+            # un intitulé sans montant n'ouvre un groupe que s'il est imprimé au-dessus de la rangée qui le
+            # suit ; sinon c'est une rangée de données sans montant (« Dépenses de personnel [1] »)
+            suivante = next((x for x in heads[n + 1:] if not TOTAL.match(libelles[x])), None)
+            if suivante is None or dessus(i, suivante) is not False:
+                out[i]["role"] = "groupe"
+                groupe = i
+                continue
+        if DONT.match(lbl):
+            out[i]["role"] = "dont"
+        elif DIFFERENCE.match(lbl):
+            out[i]["role"] = "ecart"
+        if TOTAL.match(lbl) or RAPPORTE.search(lbl):
+            agregats.add(i)
+            groupe = None
+            continue  # un total n'a pas de parent : il clôt ce qui le précède, groupe compris
+        parent[i] = groupe
+    # parmi les rangées de détail d'un même groupe, entre deux totaux, la plus proche au-dessus de niveau
+    # imprimé plus haut : code du libellé, retrait et gras de sa cellule de texte
+    detail = [i for i in heads if i in parent and not out[i].get("role")]
+    niv = {i: (_niveau(libelles[i])[0],) + _niveau(texte(i))[1:] for i in detail}
+    codes = any(n[0] is not None for n in niv.values())
+    xs = sorted({n[1] for n in niv.values() if n[1] is not None})
+    rang_x = lambda x: next((n for n, v in enumerate(xs) if x is not None and abs(x - v) <= 2), 0)
+    gras = len({n[2] for n in niv.values()}) > 1
+    cle = lambda n: ((n[0] if n[0] is not None else 9) if codes else 0, rang_x(n[1]), n[2] if gras else 0)
+    pile = []
+    for i in detail:
+        if pile and any(TOTAL.match(libelles[x]) for x in range(pile[-1] + 1, i)):
+            pile = []
+        while pile and (parent[pile[-1]] != parent[i] or cle(niv[pile[-1]]) >= cle(niv[i])):
+            pile.pop()
+        if pile:
+            parent[i] = pile[-1]
+        pile.append(i)
+    # un parent imprimé vaut la somme de ses enfants : sinon (libellé en gras sous les rangées qu'il somme,
+    # « Subvention de l'État »), ses rangées suivantes ne sont pas ses enfants
+    enfants = {}
+    for i in detail:
+        if parent.get(i) in niv:
+            enfants.setdefault(parent[i], []).append(i)
+    for p, fils in enfants.items():
+        cols = [j for j in range(nl, len(rows[p])) if value(rows[p][j]) is not None]
+        juste = [_close(sum(value(rows[f][j]) or 0 for f in fils if j < len(rows[f])), value(rows[p][j]), len(fils))
+                 for j in cols]
+        if juste and sum(juste) * 2 >= len(juste):
+            agregats.add(p)
+        else:
+            for f in fils:
+                parent[f] = parent.get(p)
+    for i in range(len(rows)):
+        h = tete[i] if tete[i] is not None else i
+        chemin, p = [libelles[h]], parent.get(h)
+        while p is not None:
+            chemin.insert(0, libelles[p])
+            p = parent.get(p)
+        chemin = [c for c in [v[h] for v in valeurs_cles] + chemin if c]
+        out[i]["chemin"] = [c for n, c in enumerate(chemin) if not n or chemin[n - 1] != c]
+        if multi >= 2 and any(tete[x] == h for x in range(len(rows)) if x != h) and out[i].get("role") != "suite":
+            out[i]["ligne"] = 1 + sum(1 for x in range(h, i) if tete[x] == h and out[x].get("role") != "suite")
+        if h in agregats:
+            out[i]["agregat"] = True
+    return out
+
+
+def colonnes_chemins(t):
+    """Pour chaque colonne, ses libellés d'en-tête du plus général au plus précis. Une cellule d'en-tête
+    fusionnée sur plusieurs colonnes (« Autorisations d'engagement » au-dessus de « Titre 2 » et « Autres
+    titres ») est en tête du chemin de chacune : son cadre couvre le milieu de leurs cellules."""
+    head, rows = t["en_tetes"], t["lignes"]
+    width = max((len(r) for r in head + rows), default=0)
+    milieux = []
+    for j in range(width):
+        xs = sorted((c.cadre[0] + c.cadre[2]) / 2 for r in rows + head if j < len(r)
+                    for c in [r[j]] if getattr(c, "cadre", None))
+        milieux.append(xs[len(xs) // 2] if xs else None)
+    out = []
+    for j in range(width):
+        chemin = []
+        for r in head:
+            c = r[j] if j < len(r) else ""
+            if not (c or "").strip() and milieux[j] is not None:
+                c = next((r[k] for k in range(j - 1, -1, -1) if (r[k] or "").strip()
+                          and getattr(r[k], "cadre", None) and r[k].cadre[0] <= milieux[j] <= r[k].cadre[2]), "")
+            c = " ".join((c or "").split())
+            if c and (not chemin or chemin[-1] != c):
+                chemin.append(c)
+        out.append(chemin)
+    return out
+
+
+def calculs_publies(tables, k, calc):
+    """Les calculs tels que publiés : les rangs des termes (un objet pour un terme retranché, sur une cellule
+    fusionnée, ou d'un autre tableau), les colonnes, la lecture."""
+    def terme(t):
+        if t[0] != k:
+            return {"tableau": tables[t[0]]["id"], "rangee": t[1]}
+        if t[2:] == ("-",):
+            return {"rangee": t[1], "signe": -1}
+        if t[2:]:
+            return {"rangee": t[1], "etendue": "large" if t[2] == "etendue-large" else "droite"}
+        return t[1]
+    return [{"rangee": c["rangee"], "termes": [terme(t) for t in c["termes"]], "colonnes": c["colonnes"],
+             "lecture": c["lecture"], **({"diviseur": c["diviseur"]} if c.get("diviseur") else {})} for c in calc]
+
+
+def legende(blocks, b):
+    """L'identifiant du bloc qui sert de légende au tableau `b` : un titre, ou un paragraphe court (200
+    caractères au plus), imprimé juste au-dessus (moins de 40 points), sur la même page ; sinon None."""
+    i = next(n for n, x in enumerate(blocks) if x is b)
+    p = next((x for x in reversed(blocks[:i]) if x["type"] not in ("entete-page", "pied-page", "note")), None)
+    if p is None or p.get("page") != b.get("page") or p["type"] not in ("titre", "paragraphe") or not p.get("bbox"):
+        return None
+    if not 0 <= b["bbox"][1] - p["bbox"][3] < 40 or (p["type"] == "paragraphe" and len(p.get("texte", "")) > 200):
+        return None
+    return p["id"]
+
+
+def a_plat(t):
+    """Le tableau à plat : une observation par nombre de `valeurs`, avec ce que mesurent sa rangée et sa
+    colonne. Calculée à la demande, jamais écrite."""
+    out = []
+    for i, (vals, r) in enumerate(zip(t.get("valeurs", []), t.get("rangees", []))):
+        if r.get("role"):
+            continue
+        for j, v in enumerate(vals):
+            if v is None:
+                continue
+            col = t["colonnes_chemins"][j] if j < len(t.get("colonnes_chemins", [])) else []
+            out.append({"rangee": i, "colonne": j, "chemin": r.get("chemin", []), "ligne": r.get("ligne"),
+                        "colonne_chemin": col, "valeur": v, "unite": t.get("unite"), "agregat": r.get("agregat", False)})
     return out

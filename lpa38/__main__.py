@@ -13,7 +13,7 @@ import re
 import sys
 import time
 
-from . import admission, depot, outils, rapprochements, signalements, sortie
+from . import admission, depot, outils, rapprochements, signalements, sortie, structure
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
 from .parseur import gabarits, source
@@ -334,8 +334,8 @@ def cmd_resume(entry, anomalies=False):
             flags.append("SANS EN-TÊTE")
         if t.get("unite"):
             flags.append(t["unite"])
-        if t.get("groupes"):
-            flags.append(f"{len(t['groupes'])} groupes")
+        if n := sum(1 for r in t.get("rangees", []) if r.get("role") == "groupe"):
+            flags.append(f"{n} groupes")
         if anomalies and not (len(t["pages"]) > 1 or not t["colonnes"]):
             continue
         print(f"  {b['id']:9s} {len(t['lignes']):4d} lignes  {' | '.join(c[:18] for c in t['colonnes'][:5])}"
@@ -682,6 +682,15 @@ def cmd_page(a, cat):
 
 def cmd_voir(a, cat):
     _, target, value = resolve(cat[a.doc_id], a.cible, a.champ)
+    if a.a_plat:
+        if not target.get("tableau"):
+            print(f"{a.cible} n'est pas un tableau", file=sys.stderr)
+            return 1
+        for o in structure.a_plat(target["tableau"]):
+            ligne = f" [{o['ligne']}]" if o["ligne"] else ""
+            print(f"{o['rangee']:3d} {' › '.join(o['chemin'])}{ligne} | {' › '.join(o['colonne_chemin'])} = {o['valeur']}"
+                  + (f" {o['unite']}" if o["unite"] else "") + (" (agrégat)" if o["agregat"] else ""))
+        return 0
     print(json.dumps(value if a.champ else target, ensure_ascii=False, indent=1))
 
 
@@ -784,6 +793,8 @@ def main(argv=None):
     c = cmd("voir", "affiche un bloc (ou un enregistrement), ou un de ses champs", cmd_voir, "1")
     c.add_argument("cible")
     c.add_argument("champ", nargs="?")
+    c.add_argument("--a-plat", action="store_true", help="un tableau à plat : une ligne par nombre, avec le "
+                   "chemin de sa rangée et de sa colonne")
     c = cmd("corriger", "enregistre une correction à la main dans corrections/<doc-id>.jsonl (la valeur "
             "actuelle est lue dans la sortie)", cmd_corriger, "1")
     c.add_argument("cible", nargs="?")

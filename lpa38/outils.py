@@ -98,7 +98,7 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
             t = sortie.load_tables(out_dir)[b["id"]]
             pages = f" pages {t['pages'][0]}-{t['pages'][-1]}" if len(t["pages"]) > 1 else ""
             print(f"  {b['id']:9s} tableau {len(t['lignes'])} lignes{pages}"
-                  + (f", {len(t['groupes'])} groupes" if t.get("groupes") else "")
+                  + (f", {n} groupes" if (n := sum(1 for r in t.get("rangees", []) if r.get("role") == "groupe")) else "")
                   + (f", unité {t['unite']}" if t.get("unite") else ""))
             print(f"      colonnes : {[_short(c, 40) for c in t['colonnes']] or 'SANS EN-TÊTE'}")
             rows = t["lignes"] if full else t["lignes"][:3]
@@ -208,11 +208,16 @@ def _apparier(old, new, old_tables, new_tables):
     return pairs, gone, added
 
 
+# Champs dérivés des cellules : ajoutés ou retirés d'un coup à tous les tableaux, résumés en une ligne
+# par document au lieu d'être listés tableau par tableau. Un changement ensuite se lit comme une cellule.
+CHAMPS_DERIVES = ("valeurs", "rangees", "colonnes_chemins", "calculs", "bloc_legende", "groupes")
+
+
 def _diff_tableau(label, ta, tb, out, counts):
     sub = []
     for k in sorted(set(ta) | set(tb)):
-        if k == "valeurs" and k not in ta:
-            counts["valeurs"] += 1  # champ nouveau : résumé en une ligne, pas tableau par tableau
+        if k in CHAMPS_DERIVES and (k not in ta) != (k not in tb):
+            counts[("ajoute" if k in tb else "retire", k)] += 1
             continue
         if k == "valeurs" and ta.get("lignes") != tb.get("lignes"):
             continue  # reflet des cellules : le changement de `lignes` le dit déjà
@@ -283,8 +288,8 @@ def diff_corpus(entries, root, doc_dir, limit=None, publie=False):
         notes = []
         if counts["renumerotes"]:
             notes.append(f"{counts['renumerotes']} bloc(s) renuméroté(s) sans autre changement")
-        if counts["valeurs"]:
-            notes.append(f"champ « valeurs » ajouté à {counts['valeurs']} tableau(x)")
+        for (sens, k), n in sorted((c, n) for c, n in counts.items() if isinstance(c, tuple)):
+            notes.append(f"champ « {k} » {'ajouté à' if sens == 'ajoute' else 'retiré de'} {n} tableau(x)")
         total += len(out)
         if not out and not notes:
             continue

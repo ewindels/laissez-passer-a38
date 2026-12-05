@@ -294,10 +294,22 @@ Une ligne de `tableaux.jsonl` (extrait, mise en forme pour la lecture) :
 - **`colonnes`** : un libellé par colonne, à utiliser pour lire le tableau. Quand l'en-tête imprimé tient sur plusieurs rangées (un libellé coupé en deux lignes, par exemple), elles sont fusionnées colonne par colonne.
 - **`en_tetes`** : les rangées d'en-tête telles qu'imprimées, pour vérifier la fusion. Une rangée fait partie de l'en-tête tant qu'elle ne contient aucune valeur, et qu'elle n'est pas une rangée de regroupement.
 - **`unite`** et **`unite_brut`** : la mention « (en millions d'euros) » imprimée au-dessus du tableau, rattachée au tableau, même quand elle est restée en bas de la page précédente (`unite_position` dit où elle est imprimée). `unite` est la forme courte, `unite_brut` le texte exact.
-- **`groupes`** : les rangées de regroupement, c'est-à-dire celles dont seule la première cellule est remplie (« Suppressions votées », une année…). Elles restent dans `lignes`, à leur place. `groupes` donne leur rang et leur libellé ; un groupe s'applique aux lignes qui le suivent, jusqu'au suivant.
+- **`rangees`** : ce que mesure chaque rangée de `lignes`, une entrée par rangée (lue par `structure.py`, après les corrections). Les valeurs par défaut sont omises.
+  - `chemin` : ses clés de groupe (une colonne de clés fusionnée en hauteur : « AOP »), les libellés de ses parents, puis son libellé complet (code compris, et la fin du libellé imprimée sur la ligne suivante). Un parent : l'intitulé de groupe au-dessus (rangée sans montant imprimée plus haut que la suivante), ou la rangée de niveau imprimé plus haut qui la précède (code « 06 » au-dessus de « 06-83 », retrait, gras), si elle vaut la somme de ses enfants. Un total n'a pas de parent, et clôt le groupe en cours.
+  - `ligne` : pour une rangée imprimée sur plusieurs lignes (Prévision LFI puis Consommation, chacune avec ses montants), le rang de la ligne, à partir de 1 ; toutes ses lignes ont le même `chemin`.
+  - `agregat` : `true` pour un total, un sous-total, un chiffre rapporté (« Total dépense constatée »), ou un parent qui somme ses enfants : à ne pas additionner avec ses termes.
+  - `role`, pour une rangée qui n'est pas une donnée : `groupe` (intitulé sans montant), `dont`, `entete` (rangée d'en-tête restée dans les lignes), `ecart` (« Écart (d-c) »), `suite` (fin du libellé de la rangée du dessus, sans montant).
+- **`colonnes_chemins`** : pour chaque colonne, ses libellés d'en-tête du plus général au plus précis. Une cellule d'en-tête fusionnée sur plusieurs colonnes (« Autorisations d'engagement ») est en tête du chemin de chacune.
   ```json
-  "groupes": [{"ligne": 3, "libelle": "Suppressions votées"}, {"ligne": 8, "libelle": "Suppressions proposées en PLF 2026"}]
+  "rangees": [{"chemin": ["06 Surcoûts liés aux opérations extérieures"], "ligne": 1},
+              {"chemin": ["06 Surcoûts liés aux opérations extérieures"], "ligne": 2},
+              {"chemin": ["Total des crédits prévus en LFI"], "agregat": true}],
+  "colonnes_chemins": [["Numéro et intitulé de l’action / sous-action"], [],
+                       ["Autorisations d’engagement", "Titre 2 Dépenses de personnel (*)"]]
   ```
+  Un nombre se lit alors sans décoder la grille : `valeurs[3][2]` est la consommation (ligne 2) de l'action 06, en autorisations d'engagement, titre 2. `lpa38 voir <doc-id> <tableau> --a-plat` en donne une ligne par nombre.
+- **`calculs`** : les rangées que somme chaque total, telles que le contrôle `totaux-tableaux` les vérifie (section 10) : `rangee` (le total), `termes` (les rangs des rangées sommées ; un objet pour un terme retranché, `"signe": -1`, pour les cellules d'une rangée sous une cellule du total fusionnée sur plusieurs colonnes, `"etendue"`, ou pour une rangée d'un autre tableau, `"tableau"`), `colonnes` (où ce calcul vaut), `lecture` (comment la structure l'a lu : `portee`, `niveau-imprime`, `paires`, `sous-totaux-implicites`, `total-cumule`…), et `diviseur` (2 ou 3) pour une nomenclature à niveaux complets. Absent d'un tableau sans total.
+- **`bloc_legende`** : l'identifiant du bloc qui sert de légende au tableau : un titre, ou un paragraphe de 200 caractères au plus, imprimé juste au-dessus (moins de 40 points) sur la même page. Le texte reste dans ce bloc.
 - **`notes`** : les lignes de note propres au tableau (« * Un signe positif représente une économie… »), sorties des lignes. Une note « * … » imprimée juste sous le tableau, hors de sa grille, y va aussi, si elle est sur la dernière page du tableau et si le tableau porte l'appel avec le même nombre d'étoiles (« SOLDE** » pour « ** … »).
 
 ### Tableau coupé par un changement de page

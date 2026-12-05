@@ -21,11 +21,15 @@ class Cellule(str):
     ou leurs fragments quand `split_line_by_cols` coupe une ligne).
 
     C'est une chaîne : ce qui lit le texte d'une cellule le lit sans changement, et la sortie ne garde que
-    le texte. Les morceaux servent à vérifier l'extraction (`defauts_grille`)."""
+    le texte. Les morceaux servent à vérifier l'extraction (`defauts_grille`) et à lire la structure
+    (`structure.py`). `cadre` : (x0, y0, x1, y1) de la cellule quand on le connaît (cellule PyMuPDF ; pour la
+    bande d'une grille refaite, y0 et y1 sont None) ; une cellule fusionnée couvre toutes ses colonnes, ou
+    toutes ses rangées."""
 
-    def __new__(cls, texte, morceaux=()):
+    def __new__(cls, texte, morceaux=(), cadre=None):
         c = super().__new__(cls, texte)
         c.morceaux = tuple(morceaux)
+        c.cadre = cadre
         return c
 
 

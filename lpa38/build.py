@@ -209,9 +209,18 @@ def build(entry, root):
     tables = [b for b in blocks if b["type"] == "tableau"]
     for b in tables:
         b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
-    # La structure : quelles rangées somme chaque total, après les corrections (elle n'est pas écrite).
+    # La structure : quelles rangées somme chaque total (`calculs`, gardés aussi dans le bloc pour le
+    # contrôle), ce que mesure chaque rangée et chaque colonne, la légende ; après les corrections.
     for k, b in enumerate(tables):
         b["calculs"] = structure.calculs(tables, k)
+    for k, b in enumerate(tables):
+        t = b["tableau"]
+        t["rangees"] = structure.rangees(t, b["calculs"])
+        t["colonnes_chemins"] = structure.colonnes_chemins(t)
+        if b["calculs"]:
+            t["calculs"] = structure.calculs_publies(tables, k, b["calculs"])
+        if legende := structure.legende(blocks, b):
+            t["bloc_legende"] = legende
     if hasattr(parser, "enregistrements"):
         # Enregistrements tirés des blocs, après les corrections : ils renvoient aux blocs publiés.
         records.extend(parser.enregistrements(blocks, entry["id"], warnings))

@@ -5,7 +5,7 @@ import re
 from .blocs import continues, merge_into
 from .modele import joindre
 from .pipeline import compte
-from .tableaux import is_continuation_row, merge_header, set_groups
+from .tableaux import is_continuation_row, merge_header, set_notes
 from .texte import join_lines, squash
 
 
@@ -111,7 +111,7 @@ def merge_tables_across_pages(prev_items, items):
     pt.setdefault("notes", []).extend(ct.get("notes", []))
     if not pt["notes"]:
         pt.pop("notes")
-    set_groups(pt)
+    set_notes(pt)
     # Ce qui est réimprimé en haut de page (en-tête, unité) sort du tableau, mais reste noté avec sa page.
     rep = {}
     if caption is not None:

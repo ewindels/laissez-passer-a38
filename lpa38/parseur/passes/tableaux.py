@@ -44,6 +44,7 @@ def cellules_pymupdf(t, body_lines):
     ys, xs = sorted({round(c[1], 1) for c in cells}), sorted({round(c[0], 1) for c in cells})
     if len(ys) != len(rows) or any(len(r) != len(xs) for r in rows):
         return rows
+    cadres = {(ys.index(round(c[1], 1)), xs.index(round(c[0], 1))): tuple(c) for c in cells}
     lignes = {}
     for l in body_lines:
         xm, ym = mid_x(l), mid_y(l)
@@ -51,7 +52,8 @@ def cellules_pymupdf(t, body_lines):
         if inside:
             c = min(inside, key=lambda c: (c[2] - c[0]) * (c[3] - c[1]))
             lignes.setdefault((ys.index(round(c[1], 1)), xs.index(round(c[0], 1))), []).append(l)
-    return [[Cellule(c, lignes.get((i, j), ())) if c else c for j, c in enumerate(r)] for i, r in enumerate(rows)]
+    return [[Cellule(c, lignes.get((i, j), ()), cadres.get((i, j))) if c else c for j, c in enumerate(r)]
+            for i, r in enumerate(rows)]
 
 
 def table_item(t, grid=None, body_lines=(), segments=None, page=None, right=None):

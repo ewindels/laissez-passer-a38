@@ -47,7 +47,7 @@ def _band_row(page, lines, cols, present):
     for c0, c1 in zip(bounds, bounds[1:]):
         cell = sorted((pc for pc in pieces if c0 - 1 <= mid_x(pc) < c1 + 1),
                       key=lambda pc: (round(pc["bbox"][1]), pc["bbox"][0]))
-        row[cols.index(c0)] = Cellule(clean_cell(join_lines(pc["text"] for pc in cell)), cell)
+        row[cols.index(c0)] = Cellule(clean_cell(join_lines(pc["text"] for pc in cell)), cell, (c0, None, c1, None))
     return row
 
 

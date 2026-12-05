@@ -1,4 +1,4 @@
-"""Le modèle de tableau : en-têtes, valeurs, groupes, notes, unité. Indépendant de la façon dont le tableau a été repéré."""
+"""Le modèle de tableau : en-têtes, valeurs, notes, unité. Indépendant de la façon dont le tableau a été repéré."""
 
 import re
 
@@ -138,21 +138,17 @@ def make_table(rows, header_rows=None):
     head, body = rows[:n], rows[n:]
     t = {"titre": None, "unite": unit_label(unit) if unit else None, "unite_brut": unit,
          "colonnes": merge_header(head, width) if head else [], "en_tetes": head, "lignes": body}
-    set_groups(t)
+    set_notes(t)
     return t
 
 
 TABLE_NOTE = re.compile(r"^(\*|\(\d+\)|\d+\s|Source|Note|Lecture|Champ)", re.I)
 
 
-def set_groups(t):
-    """Sépare les notes du tableau, puis liste les rangées de regroupement.
-
-    Une rangée à une seule cellule qui commence par « * », « Source », « Note »… est une note du
-    tableau, pas un groupe : elle sort des lignes et va dans `notes`, si aucune rangée de montants
-    ne la suit.
-    Une rangée de regroupement s'applique aux lignes qui la suivent, jusqu'à la suivante.
-    """
+def set_notes(t):
+    """Sépare les notes du tableau : une rangée à une seule cellule qui commence par « * », « Source »,
+    « Note »… est une note du tableau, pas un groupe : elle sort des lignes et va dans `notes`, si aucune
+    rangée de montants ne la suit."""
     keep = []
     rows = t["lignes"]
     # une rangée suivie de montants est un intitulé numéroté (« 1 Droits simples rappelés : »), pas une note
@@ -163,11 +159,6 @@ def set_groups(t):
         else:
             keep.append(r)
     t["lignes"] = keep
-    groups = [{"ligne": i, "libelle": r[0]} for i, r in enumerate(t["lignes"]) if is_group_row(r)]
-    if groups:
-        t["groupes"] = groups
-    else:
-        t.pop("groupes", None)
 
 
 def defauts_grille(rows, rect, body_lines):
