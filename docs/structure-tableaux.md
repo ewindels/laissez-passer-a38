@@ -95,7 +95,7 @@ Le ministère publie en données ouvertes, pour certaines années, les crédits 
 
 Conséquence : pour la plus grosse famille (crédits par action), nos chiffres ont une référence officielle à côté, quand elle existe. Le schéma `credits-par-action` sert d'abord à rapprocher nos tableaux de ces données (un contrôle de plus, contre une source extérieure), et à couvrir les années et le détail qu'elles n'ont pas. Notre apport propre est ailleurs : la provenance de chaque chiffre jusqu'à la page, et les 50 % des nombres qui ne sont dans aucun jeu de données (indicateurs détaillés, opérations, opérateurs, effectifs, dépenses fiscales).
 
-## Le modèle, en trois couches
+## Le modèle, en trois couches (et le format long qui en découle)
 
 Pour un lecteur, et d'abord pour un agent, la question n'est pas « comment le tableau est-il imprimé » mais « que vaut ce nombre ». Il veut, pour chaque nombre : ce qu'il mesure (le chemin des libellés de sa rangée et de sa colonne), son unité, s'il est un agrégat (pour ne pas compter deux fois), et d'où il vient (document, page, tableau, rangée). Il veut aussi trouver le tableau : un titre, sa place dans le plan du document.
 
@@ -150,7 +150,7 @@ Quatre champs s'ajoutent à chaque tableau de `tableaux.jsonl`. Les nombres rest
 
 Un tableau à deux volets (Charges | Produits) est deux tableaux abstraits côte à côte : `volets`, chacun avec ses colonnes, ses `rangees` et ses `calculs`.
 
-Un nombre se lit alors sans décoder la grille : `valeurs[3][5]` = consommation, crédits de paiement, titre 2, de l'action 06, en euros, pas un agrégat. Une forme à plat (une ligne par nombre, en CSV ou JSON, *tidy*) se calcule à partir de ces champs. Elle n'est pas stockée : l'API ou `lpa38 voir --a-plat` la produisent.
+Un nombre se lit alors sans décoder la grille : `valeurs[3][5]` = consommation, crédits de paiement, titre 2, de l'action 06, en euros, pas un agrégat. Une forme à plat (une ligne par nombre) se calcule à partir de ces champs (`lpa38 voir --a-plat`) ; elle deviendra le produit publié, au standard Frictionless : voir « Les observations : le format long ».
 
 Réponse aux questions de la première version :
 
@@ -187,6 +187,94 @@ Il sert quatre fois :
 Les schémas généralisent les enregistrements : `credit-budgetaire` est aujourd'hui un schéma écrit en code (`_classify_credit_row`, `_credit_action_table_schema`). On ne les écrit que pour les familles qui portent beaucoup de nombres ou qui nourrissent une série, une à une, et chacune doit remplacer du code existant ou servir une série. On commence par les crédits par action, qui remplacent le code de `pap_rap`.
 
 Hors de ces familles, le tableau abstrait suffit : chemins, calculs et agrégats, sans noms de dimensions.
+
+## Les observations : le format long (proposition)
+
+*Proposition, pas encore dans le code (étape 4).*
+
+### Pourquoi deux formats
+
+Le corpus compte 2 506 358 cellules non vides, dont 1 586 159 nombres. Les 37 % restants sont du texte : libellés, commentaires, « nc », pourcentages, codes. Beaucoup de tableaux ne sont pas des cubes de données (listes de mesures, tableaux d'application outre-mer, tableaux de texte).
+
+Deux besoins, deux formats :
+
+| | `tableaux.jsonl` (large) | les observations (long) |
+| --- | --- | --- |
+| Ce que c'est | la grille telle qu'imprimée, et sa structure (`rangees`, `colonnes_chemins`, `calculs`) | une ligne par nombre, avec ce qu'il mesure |
+| Pour qui | relire, citer, corriger ; le contrôle de couverture ; les tableaux sans nombres | analyser : pandas, DuckDB, R, un tableur, un agent |
+| Format | JSON propre au projet, décrit par un JSON Schema | **Frictionless Data Package** : CSV décrits par un `datapackage.json`, plus Parquet |
+| Rôle | la preuve | le produit |
+
+Le long se calcule entièrement à partir du large (`structure.a_plat`) : rien n'est lu deux fois, et les deux ne peuvent pas diverger. Une clé relie chaque observation à sa cellule, donc à la page du PDF.
+
+### Pourquoi Frictionless
+
+- C'est le standard le plus répandu de l'open data pour des tableaux de données : un CSV ordinaire, plus un fichier JSON qui dit le type, le sens et l'unité de chaque colonne, la clé primaire et les clés étrangères. Un humain lit le CSV dans un tableur ; un programme valide le tout (`frictionless validate`).
+- Le **Fiscal Data Package**, fait pour les budgets publics, en est un profil : les schémas de famille (crédits par action) s'y rangent sans changer de format.
+- Les autres options : SDMX (la norme des instituts statistiques, trop lourde ici), RDF Data Cube (web sémantique, trop de friction pour l'usage courant), CSV on the Web (W3C, proche, moins utilisé). Parquet n'est pas une norme de sens, mais un format de fichier compact et rapide : publié à côté du CSV, avec le même schéma.
+- Pour le large, il n'existe pas de norme répandue d'un « tableau de PDF fidèle, avec sa structure » : les sorties de Docling ou de Table Transformer décrivent la mise en page, pas la structure logique. Il reste propre au projet, mais décrit par un JSON Schema publié.
+
+### Une observation
+
+Une ligne par cellule numérique de `valeurs`, et par cellule qui dit qu'un nombre manque (« nc », « nd », « ε », « - ») :
+
+| Colonne | Type | Sens |
+| --- | --- | --- |
+| `doc` | string | identifiant du document (`plr-2008-rap-defense`) |
+| `tableau` | string | identifiant du tableau (`p127-t113`) |
+| `rangee` | integer | rang de la rangée dans `lignes` |
+| `colonne` | integer | rang de la colonne |
+| `page` | integer | page du PDF où la rangée est imprimée (un tableau sur plusieurs pages a sa `suite`) |
+| `valeur` | number | le nombre ; vide quand la cellule dit qu'il manque |
+| `etat` | string | vide pour un nombre ; sinon ce que la cellule imprime à sa place, normalisé : `nc`, `nd`, `neant` (« - », « ε ») |
+| `texte` | string | la cellule telle qu'imprimée (« 370 547 409 ») |
+| `unite` | string | l'unité du tableau (`unite`), vide si le tableau ne la donne pas |
+| `rangee_libelle` | string | le dernier élément de `chemin` : le libellé complet de la rangée |
+| `rangee_chemin` | array | `chemin` de la rangée (clés de groupe, parents, libellé) |
+| `ligne` | integer | rang de la ligne d'une rangée imprimée sur plusieurs lignes, vide sinon |
+| `ligne_nom` | string | le nom de cette ligne quand l'en-tête le donne (« Consommation »), vide sinon |
+| `colonne_libelle` | string | le dernier élément du chemin de la colonne |
+| `colonne_chemin` | array | `colonnes_chemins` de la colonne |
+| `agregat` | boolean | total, sous-total ou parent : ne pas l'additionner avec ses termes |
+| `role` | string | vide pour une donnée ; `dont` (une partie d'une autre rangée), `ecart` (une différence) |
+| `controle` | string | ce que `totaux-tableaux` dit de cette cellule : `verifie` (total qui retombe, ou terme d'un total qui retombe), `ecart-structure`, `ecart-source`, `ecart-reconnu` (faute de la source vérifiée et signalée), vide si aucun total ne la couvre |
+| `defaut` | string | un invariant de l'extraction que la cellule viole (`deux-montants`, `hors-colonne`), vide sinon |
+
+Clé primaire : (`doc`, `tableau`, `rangee`, `colonne`). Les tableaux en `array` sont écrits en JSON dans le CSV (`["06 Surcoûts…"]`), comme le prévoit Table Schema ; `rangee_libelle` et `colonne_libelle` évitent de les décoder pour l'usage courant.
+
+Exemple (RAP Défense 2008, p. 127) :
+
+```csv
+doc,tableau,rangee,colonne,page,valeur,etat,texte,unite,rangee_libelle,rangee_chemin,ligne,ligne_nom,colonne_libelle,colonne_chemin,agregat,role,controle,defaut
+plr-2008-rap-defense,p127-t113,2,2,127,310000000,,310 000 000,,06 Surcoûts liés aux opérations extérieures,"[""06 Surcoûts liés aux opérations extérieures""]",1,,Titre 2 Dépenses de personnel (*),"[""Autorisations d’engagement"",""Titre 2 Dépenses de personnel (*)""]",false,,ecart-structure,
+plr-2008-rap-defense,p127-t113,3,2,127,370547409,,370 547 409,,06 Surcoûts liés aux opérations extérieures,"[""06 Surcoûts liés aux opérations extérieures""]",2,,Titre 2 Dépenses de personnel (*),"[""Autorisations d’engagement"",""Titre 2 Dépenses de personnel (*)""]",false,,ecart-structure,
+plr-2008-rap-defense,p127-t113,6,2,127,15242481280,,15 242 481 280,,Total des crédits prévus en LFI,"[""Total des crédits prévus en LFI""]",,,Titre 2 Dépenses de personnel (*),"[""Autorisations d’engagement"",""Titre 2 Dépenses de personnel (*)""]",true,,ecart-structure,
+```
+
+(Ici `controle` vaut `ecart-structure` : ce tableau n'est pas recollé avec le début de la page 126, et son total ne retombe pas. Un lecteur le voit sans ouvrir `controles.json`.)
+
+Pas d'observation pour une rangée de rôle `groupe`, `entete` ou `suite` (pas de nombre), ni pour un pourcentage ou un code (ils sont `null` dans `valeurs`). Les pourcentages pourront entrer plus tard, avec `unite` = `%`, si un besoin le demande.
+
+### Les fichiers
+
+- `corpus/<collection>/<doc-id>/observations.csv` : les observations d'un document.
+- `corpus/<collection>/datapackage.json` : un paquet par collection. Une ressource `observations`, dont les fichiers sont ceux de chaque édition (un `path` en liste : Frictionless lit les parties comme un seul tableau), avec son schéma ; une ressource `observations-parquet` qui réunit toute la collection dans un fichier Parquet (`corpus/<collection>/observations.parquet`).
+- `tableaux.jsonl` ne change pas. Son JSON Schema est publié dans le paquet, comme ressource de documentation.
+- Le site et l'API offrent le CSV d'un tableau (déjà généré côté client) et celui d'un document.
+
+Taille : 340 Mo de JSON pour les 1,59 million d'observations ; à mesurer en CSV et en Parquet (qui factorise les libellés répétés), à la construction.
+
+### Les schémas de famille sur ce format
+
+Un schéma de famille (section précédente) n'ajoute pas un autre format : il ajoute une ressource au paquet de sa collection, par exemple `credits-par-action`, une ligne par observation de la famille, avec les dimensions nommées du Fiscal Data Package (`administrative` : programme, action, sous-action ; `economique` : titre ; `phase` : voté, exécuté ; `exercice`), le montant et l'unité normalisée. Sa clé étrangère (`doc`, `tableau`, `rangee`, `colonne`) renvoie à l'observation générique, donc à la cellule et à la page.
+
+C'est cette ressource, et non l'observation générique, qui permet de croiser les éditions : ses dimensions sont des codes et des noms stables, quand l'observation générique ne porte que des chemins de texte libre (« 06 Surcoûts… », « 178_06 - Surcoûts… »).
+
+### Ce qui reste à trancher
+
+1. `etat` : garder les cellules « nc », « nd », « - » comme observations sans valeur (proposé), ou seulement les nombres.
+2. Parquet par collection en plus du CSV par document (proposé), ou CSV seul.
+3. Les quatre améliorations qui rendent les colonnes plus utiles : un `code` séparé du libellé, `ligne_nom`, l'unité restée dans un en-tête de colonne, et `controle` (qui demande de garder, à la construction, ce que le contrôle dit de chaque cellule). Elles se font avant ou avec l'étape 4.
 
 ## La couche structure (interne)
 
@@ -286,12 +374,14 @@ Chaque étape : `lpa38 build` complet, `lpa38 diff-corpus` lu en entier, `lpa38 
 2. **Structure interne et contrôle qui somme.** *Fait, en une fois (sans faire tourner l'ancien contrôle à côté).* `lpa38/structure.py` (pas `parseur/` : il lit les cellules après les corrections) dit, pour chaque total, quelles rangées il somme (`calculs`, gardés dans le bloc, pas écrits). Il reprend les lectures de l'ancien contrôle, une par une et nommées, plus le niveau imprimé (code, retrait, gras, sur les morceaux), les rangées « Écart (…) » hors des sommes, « Total dépense constatée » hors des totaux. Pour chaque total, la lecture qui retombe dans le plus de colonnes ; les autres colonnes prennent la lecture qui y retombe (cellule fusionnée sur plusieurs colonnes), sinon la portée. `totaux_tableaux` ne fait plus que sommer, et donne à chaque écart sa lecture, ses rangées, sa forme et sa cause (`structure` ou `source`). `lecture_tableau` et `diagnostic_totaux` sont retirés ; `_groupes` et `resume` lisent la cause.
    *Mesure, tout le corpus (146 documents)* : 119 635 totaux vérifiés au lieu de 108 481 ; 536 tableaux en écart au lieu de 629 (RAP Défense : 314 au lieu de 387), dont 450 de cause `structure` et 86 de cause `source` (RAP Défense : 258 et 56) ; 3 tableaux en écart qui ne l'étaient pas (2 relus : une cellule à deux montants fondus, un total de colonne vide), 96 qui ne le sont plus. Statuts : 2 documents montent (`plr-2010-rap-defense` brut → admis, `plf-2021-vm-t1` admis → conforme), aucun ne descend. Deux signalements `source` de RAP Recherche 2022 ne visaient plus un écart : le total est juste (somme des titres lue par niveau imprimé), c'est le détail d'un titre qui ne retombe pas ; ils visent désormais le tableau, sans contrôle. Limite connue : un écart aux cellules saines qui n'a pas la forme d'une faute de frappe est rangé `structure` (797 écarts de forme `autre`) ; une faute de la source de forme inhabituelle (« 7 000 001 ») part donc à un agent, qui la reconnaît.
 3. **Le tableau abstrait publié.** *Fait.* `rangees` (avec `chemin` complet à chaque rangée plutôt qu'un rang de parent : plus simple à lire, et la taille reste gérable), `colonnes_chemins`, `calculs`, `bloc_legende` (l'identifiant du bloc de légende : son texte, déjà compté par la couverture, n'est pas recopié dans `titre`) ; forme à plat dans `lpa38 voir --a-plat`. `groupes` est retiré (les rangées `groupe`). Le format est dans `docs/format.md`, section 7. *Mesure* : sur 563 590 rangées, 154 079 ont un chemin à plusieurs niveaux, 80 410 sont des lignes d'une rangée sur plusieurs lignes, 63 938 sont des agrégats ; 38 393 groupes ; 46 537 calculs ; 60 225 tableaux sur 81 211 ont une légende. `tableaux.jsonl` passe de 116 à 187 Mo (+61 %) : le site et l'API lisent un tableau à la fois par plage d'octets, et `corpus/` n'est pas versionné. Les parents restent prudents : une clé de groupe imprimée au milieu de son bloc sans cadre PyMuPDF, ou un intitulé sans montant que rien ne place au-dessus de la rangée suivante, ne fait pas de parent (un chemin incomplet plutôt que faux). Pas encore fait : corriger `calculs` ou `rangees` par la surcouche, et vérifier qu'un parent vaut la somme de ses enfants dans `totaux-tableaux`.
-4. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs. Rapprochement avec les données ouvertes de l'État pour les années où elles existent (couverture à relever d'abord).
-5. **Les schémas suivants**, un à la fois, par poids des nombres ou par besoin d'une série. Puis `docs/format.md` et `docs/parseur.md` à jour, et ce fichier supprimé.
+4. **Les observations (format long).** Le paquet Frictionless de chaque collection : `observations.csv` par document, Parquet par collection, `datapackage.json` ; avec les quatre améliorations (`code`, `ligne_nom`, unité, `controle`). Voir « Les observations : le format long ».
+5. **Premier schéma : crédits par action.** Il remplace le code de `pap_rap` qui lit ces tableaux. Enregistrements identiques ou meilleurs. Rapprochement avec les données ouvertes de l'État pour les années où elles existent (couverture à relever d'abord).
+6. **Les schémas suivants**, un à la fois, par poids des nombres ou par besoin d'une série. Puis `docs/format.md` et `docs/parseur.md` à jour, et ce fichier supprimé.
 
 Les étapes 1 et 2 ne publient rien de neuf : elles servent quel que soit le format choisi. On peut s'arrêter là et revoir la suite au vu des chiffres.
 
 ## À trancher
 
 1. *Tranché (étape 3)* : le format du tableau abstrait publié, avec `chemin` complet et sans positions.
-2. Où vivent les schémas : des fichiers déclarés (`referentiels/schemas/<famille>.json`, relus comme les correspondances) ou du code par collection, avant l'étape 4.
+2. Les points de « Les observations : le format long », avant l'étape 4.
+3. Où vivent les schémas : des fichiers déclarés (`referentiels/schemas/<famille>.json`, relus comme les correspondances) ou du code par collection, avant l'étape 5.
