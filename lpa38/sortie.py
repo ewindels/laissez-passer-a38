@@ -83,17 +83,18 @@ CHAMPS_OBSERVATIONS = (
 )
 
 
-def ligne_famille(t, idx, o):
+def ligne_famille(t, idx, o, unite=None):
     """La ligne d'une observation `o` du tableau `t` dans la ressource de sa famille (`famille`, d'index
     `idx`), ou None si sa cellule n'est pas dans la famille : ses dimensions nommées, son montant, et la clé
-    de l'observation."""
+    de l'observation. L'unité : celle que la colonne déclare, sinon celle de l'observation, sinon `unite`
+    (celle du schéma)."""
     f = t["famille"]
     dims = schemas.dimensions(idx, o["rangee"], o["colonne"])
     if dims is None:
         return None
+    u = dims.pop("unite", None) or UNITES.get(o.get("unite"), o.get("unite")) or unite
     return {"doc": t["doc"], "tableau": t["id"], "rangee": o["rangee"], "colonne": o["colonne"], "forme": f["forme"],
-            "mission": f.get("mission"), **dims, "montant": o.get("valeur"), "etat": o.get("etat"),
-            "unite": UNITES.get(o.get("unite"), o.get("unite")) or "€"}
+            "mission": f.get("mission"), **dims, "montant": o.get("valeur"), "etat": o.get("etat"), "unite": u}
 
 
 UNITES = {"euros": "€", "en euros": "€"}
@@ -116,12 +117,13 @@ def write_package(root, collection, entries):
             continue
         docs.append(e)
         for t in tables.values():
-            idx = schemas.index(t["famille"]) if t.get("famille") else None
+            f = t.get("famille")
+            idx, unite = (schemas.index(f), schemas.charger(f["nom"], root).get("unite")) if f else (None, None)
             for o in t.get("observations", ()):  # absent d'un document construit avant leur entrée dans tableaux.jsonl
                 o = dict(o, doc=t["doc"], tableau=t["id"], valeur=float(o["valeur"]) if "valeur" in o else None)
                 for nom, tt, _, _ in CHAMPS_OBSERVATIONS:
                     cols[nom].append(o.get(nom, False if tt == "boolean" else [] if tt == "array" else None))
-                if idx and (ligne := ligne_famille(t, idx, o)) is not None:
+                if idx and (ligne := ligne_famille(t, idx, o, unite)) is not None:
                     familles.setdefault(t["famille"]["nom"], []).append(ligne)
     if not docs:
         return

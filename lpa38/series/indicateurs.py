@@ -1,5 +1,6 @@
 """Séries d'indicateurs agrégés des dépenses fiscales, lues dans les tableaux récapitulatifs des *Voies et
-moyens* tome II (familles de tableaux : `agregats.py`). Une série par type de clé, chacune dans son dossier :
+moyens* tome II, tels que leurs schémas de famille les nomment (`referentiels/schemas/<serie>.json`, appliqués
+par `build` : `famille` sur chaque tableau). Une série par type de clé, chacune dans son dossier :
 
 - `depenses-fiscales-par-impot` : `impot:<libellé>` (et `impot:<parent>/<ligne « dont »>`), coût N-2, N-1, N ;
 - `depenses-fiscales-par-mission` : `mission:<libellé>`, coût N et nombre de mesures ; depuis le PLF 2023,
@@ -11,7 +12,7 @@ moyens* tome II (familles de tableaux : `agregats.py`). Une série par type de c
 Chaque dossier est écrit par `series.ecrire` : `serie.json` (ce que vaut chaque colonne, édition par édition,
 avec le bloc qui le prouve), et une ligne par entité avec ses `points`.
 
-**Identité d'une entité.** Son libellé imprimé, sans typographie (`agregats.slug`). Un changement de libellé
+**Identité d'une entité.** Son libellé imprimé, sans typographie (`series.slug`). Un changement de libellé
 ne relie deux entités que si le référentiel `referentiels/entites/indicateurs-depenses-fiscales.json` le
 dit (`renommages`, avec leur source) ; la construction propose les candidats (`renommage-candidat`) quand
 les fiches d'une entité qui disparaît passent, d'une édition à l'autre, à une entité qui apparaît.
@@ -27,11 +28,12 @@ import json
 import os
 import re
 
-from . import agregats as ag
 from . import depenses_fiscales as df
-from .. import series
+from .. import schemas, series
+from ..collection.vm_t2 import parse_amount
 
 REFERENTIEL = os.path.join("referentiels", "entites", "indicateurs-depenses-fiscales.json")
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SERIES = {
     "depenses-fiscales-par-impot": {
         "prefixe": "impot", "familles": ("par-impot",), "renommages": "impots",
@@ -101,81 +103,95 @@ def _point(cle, grandeur, annee, cell, ed, t, libelle, nature=None, lue=None, un
     return {k: v for k, v in p.items() if v is not None or k in ("valeur", "nature")}
 
 
+def tableaux(doc_path):
+    """Les tableaux d'une édition qu'un schéma de famille a lus (`famille`), dans l'ordre :
+    [(forme, tableau, blocs qui le précèdent)]. `blocs qui le précèdent` : les titres et paragraphes imprimés
+    avant lui, le plus proche en dernier (la preuve de ce que valent ses colonnes, quand le tableau ne le dit
+    pas)."""
+    with open(os.path.join(doc_path, "tableaux.jsonl")) as f:
+        tabs = {t["id"]: t for t in (json.loads(l) for l in f if l.strip())}
+    out, before = [], []
+    with open(os.path.join(doc_path, "blocs.jsonl")) as f:
+        for line in f:
+            b = json.loads(line)
+            if b["type"] == "tableau":
+                t = tabs.get(b.get("tableau") or b["id"])
+                if t and t.get("famille") and t["famille"]["nom"] in SERIES:
+                    out.append((t["famille"]["forme"], t, list(before)))
+            elif b["type"] in ("titre", "paragraphe"):
+                before.append(b)
+    return out
+
+
+def _cellule(t, i, j):
+    """(libellé de la colonne, texte imprimé, valeur, état) de la cellule (i, j)."""
+    r = t["lignes"][i]
+    brut = (r[j] if j < len(r) else "") or ""
+    vals = t.get("valeurs") or []
+    v = vals[i][j] if i < len(vals) and j < len(vals[i]) else None
+    etat = "vide" if not brut.strip() else ("chiffre" if v is not None else parse_amount(brut).get("etat"))
+    return t["colonnes"][j] or "", brut.strip(), v, etat
+
+
 def lire(ed, fam, t, before):
-    """Les occurrences d'un tableau : [(slug, libellé imprimé, parent, [points sans clé])], et ce que l'édition
-    dit de ses colonnes (pour `serie.json`)."""
+    """Les occurrences d'un tableau lu par son schéma (`famille` : ses rangées et ses colonnes nommées) :
+    [(slug, libellé imprimé, parent, [points sans clé])], et ce que l'édition dit de ses colonnes (pour
+    `serie.json`). Ce que le tableau ne dit pas vient d'ailleurs : l'année du tableau d'écart (le paragraphe
+    qui le précède), la nature d'un coût que l'en-tête n'imprime pas (la grille des fiches de l'édition)."""
     m, occ = ed["millesime"], []
     info = {"famille": fam, "tableau": f"{ed['id']}#{t['id']}", "unite_brut": t.get("unite_brut")}
-    rows = ag.rangees(t)
+    f = t["famille"]
+    nom_libelle = next(x["libelle"] for x in schemas.charger(f["nom"], ROOT)["formes"] if x["nom"] == fam)
     if fam == "par-mission":
-        cols = [c for c, *_ in rows[0][1]] if rows else []
-        if not any(ag.ANNEE.search(c) for c in cols if not c.lower().startswith(("cp", "ratio"))):
+        if not any(schemas.ANNEE.search(c or "") for c in t["colonnes"][1:]
+                   if not (c or "").lower().startswith(("cp", "ratio"))):
             info["preuve_annee"], _ = _preuve(ed["id"], before, rf"\bpour\s+{m}\b|\ben\s+{m}\b")
     if fam == "ecart-mission":
         info["preuve_annee"], b = _preuve(ed["id"], before, r"l.ann[ée]e\s+(19|20)\d{2}")
         y = re.search(r"l.ann[ée]e\s+((?:19|20)\d{2})", b["texte"]).group(1) if b else None
         info["annee"] = int(y) if y else None
     if fam == "plus-couteuses":
-        info["annee"] = ag.annee_colonne(t["colonnes"][-1], m)
+        info["annee"] = next((d["exercice"] for _, d in f["colonnes"] if d["grandeur"] == "cout"), m)
     parent = None
-    for label, cells in rows:
-        lab = ag.libelle(label)
-        if not lab:
+    for i, d in f["rangees"]:
+        lab = d[nom_libelle]
+        s = series.slug(lab)
+        cells = [(_cellule(t, i, j), dims) for j, dims in f["colonnes"]]
+        if fam == "plus-couteuses" and s == "total":
+            info["total"] = {"brut": cells[-1][0][1], "valeur": cells[-1][0][2]}
             continue
-        s = ag.slug(lab)
+        if fam == "plus-couteuses":
+            info.setdefault("rangs", 0)
+            info["rangs"] += 1
         pts = []
+        for c, dims in cells:
+            g = dims["grandeur"]
+            annee = info["annee"] if fam == "ecart-mission" else dims.get("exercice")
+            if "nature" in dims:
+                nature, lue = dims["nature"], "imprimee"
+            elif g == "cout":
+                nature, lue = df.NATURE_PAR_RANG.get(annee - m), _lue(m)
+            else:
+                nature, lue = None, None
+            extra = {}
+            if g == "ratio":
+                c = (c[0], c[1], _ratio(c[1]), "chiffre" if _ratio(c[1]) is not None else c[3])
+            if fam == "ecart-mission" and nature == "prevision":
+                extra = {"rappel": c[0]}
+            elif fam == "ecart-mission" and nature == "realisation":
+                extra = {"commentaire": d.get("commentaire") or None}
+            elif fam == "plus-couteuses":
+                extra = {"rang": int(lab) if lab.isdigit() else None, "numero": d["numero"], "intitule": d["intitule"]}
+            pts.append((g, annee, c, nature, lue, dims.get("unite") or "M€", extra))
         if fam == "par-impot":
             sub = lab.lower().startswith("dont ")
             if not sub:
                 parent = s
-            for c in cells:
-                y = ag.annee_colonne(c[0])
-                if y:
-                    pts.append(("cout", y, c, df.NATURE_PAR_RANG.get(y - m), _lue(m), "M€", {}))
             occ.append((s, lab, parent if sub else None, pts))
-            continue
-        if fam == "par-mission":
-            for c in cells:
-                low = c[0].lower()
-                if low.startswith("nombre"):
-                    pts.append(("nombre", m, c, None, None, "mesures", {}))
-                elif low.startswith("cp"):
-                    pts.append(("credits-paiement", m, c, "prevision", "imprimee", "M€", {}))
-                elif low.startswith("ratio"):
-                    cc = (c[0], c[1], _ratio(c[1]), "chiffre" if _ratio(c[1]) is not None else c[3])
-                    pts.append(("ratio", m, cc, None, None, "%", {}))
-                else:
-                    pts.append(("cout", ag.annee_colonne(c[0], m), c, "prevision", _lue(m), "M€", {}))
-        elif fam == "ecart-mission":
-            y = info.get("annee")
-            comment = next((c[1] for c in cells if c[0].lower().startswith("comment")), "")
-            for c in cells:
-                low = c[0].lower()
-                if low.startswith("prévision"):
-                    pts.append(("cout", y, c, "prevision", "imprimee", "M€", {"rappel": c[0]}))
-                elif low.startswith("exécut"):
-                    pts.append(("cout", y, c, "realisation", "imprimee", "M€",
-                                {"commentaire": comment or None}))
-                elif low.startswith("évolution") or low.startswith("evolution"):
-                    pts.append(("ecart-evolution-spontanee", y, c, None, None, "M€", {}))
-                elif low.startswith("changement"):
-                    pts.append(("ecart-changement-methode", y, c, None, None, "M€", {}))
-        elif fam == "par-fiabilite":
-            for c in cells:
-                pts.append(("nombre", ag.annee_colonne(c[0], m), c, None, None, "mesures", {}))
         elif fam == "plus-couteuses":
-            if s == "total":
-                info["total"] = {"brut": cells[-1][1], "valeur": cells[-1][2]}
-                continue
-            numero = cells[0][1]
-            info.setdefault("rangs", 0)
-            info["rangs"] += 1
-            rang = int(lab) if lab.isdigit() else None
-            pts.append(("cout", info["annee"], cells[2], "prevision", _lue(m), "M€",
-                        {"rang": rang, "numero": numero, "intitule": cells[1][1]}))
-            occ.append((numero, cells[1][1], None, pts))
-            continue
-        occ.append((s, lab, None, pts))
+            occ.append((d["numero"], d["intitule"], None, pts))
+        else:
+            occ.append((s, lab, None, pts))
     return occ, info
 
 
@@ -205,7 +221,7 @@ def cle_mission(ref):
     """La clé d'une mission lue dans une fiche : celle de la série `depenses-fiscales-par-mission` (libellé sans
     typographie, renommages du référentiel suivis jusqu'au dernier libellé)."""
     ren = Renommages(ref[SERIES["depenses-fiscales-par-mission"]["renommages"]]["renommages"])
-    return lambda libelle, millesime: "mission:" + ren.canon(ag.slug(ag.libelle(libelle)), millesime)
+    return lambda libelle, millesime: "mission:" + ren.canon(series.slug(schemas.libelle(libelle)), millesime)
 
 
 def lignes_impot_des_etats(etats, eds, ref, entites):
@@ -219,7 +235,7 @@ def lignes_impot_des_etats(etats, eds, ref, entites):
     for e in etats:
         if not e.get("impot"):
             continue
-        rubs = [ag.slug(x) for x in fiche[(e["edition"], e["numero"])].get("rubriques") or []]
+        rubs = [series.slug(x) for x in fiche[(e["edition"], e["numero"])].get("rubriques") or []]
         e["impot"]["cle"] = next((k for x in reversed(rubs) for y in (x, rub_ref.get(x)) if y
                                   for k in ["impot:" + ren.canon(y, e["millesime"])] if k in cles), None)
 
@@ -227,7 +243,7 @@ def lignes_impot_des_etats(etats, eds, ref, entites):
 def construire(eds, df_points, ref):
     """{serie: (entites, points, anomalies, meta)}. `eds` : les éditions (`depenses_fiscales.charger`, avec
     `path`), `df_points` : les points de la série `depenses-fiscales`."""
-    tabs = {e["id"]: ag.tableaux(e["path"]) for e in eds}
+    tabs = {e["id"]: tableaux(e["path"]) for e in eds}
     cle_df = {(p["edition"], p["numero"]): p["cle"] for p in df_points}
     # un numéro imprimé qui ne désigne pas la bonne fiche : c'est un code, il ne se corrige pas ; la série suit
     # la fiche que le référentiel désigne (le point garde le numéro imprimé)
@@ -301,14 +317,14 @@ def construire(eds, df_points, ref):
 
 def lignes_impot(points, edition):
     """Les lignes d'impôt du tableau d'une édition : {slug imprimé: clé}, hors « dont » et total."""
-    return {ag.slug(p["libelle"]): p["cle"] for p in points if p["edition"] == edition and "/" not in p["cle"] and p["cle"] != "impot:total"}
+    return {series.slug(p["libelle"]): p["cle"] for p in points if p["edition"] == edition and "/" not in p["cle"] and p["cle"] != "impot:total"}
 
 
 def rattacher(record, lignes, rubriques_ref):
     """La ligne d'impôt d'une fiche : la rubrique la plus fine qui est une ligne du tableau (« Impôts locaux »
     > « Taxe d'habitation »), ou la correspondance du référentiel. None pour une mesure considérée comme une
     modalité de calcul de l'impôt (hors du total), « ? » si aucune ligne ne convient."""
-    rubs = [ag.slug(r) for r in record.get("rubriques") or []]
+    rubs = [series.slug(r) for r in record.get("rubriques") or []]
     if rubs and rubs[0].startswith(MODALITES):
         return None
     for r in reversed(rubs):
@@ -407,7 +423,7 @@ def _controles(out, eds, cle_df, ref):
         for r in ed["records"]:
             mp = (r.get("mission_programme") or {}).get("mission")
             if mp:
-                mission_de[(ed["id"], r["numero"])] = "mission:" + ag.slug(ag.libelle(mp))
+                mission_de[(ed["id"], r["numero"])] = "mission:" + series.slug(schemas.libelle(mp))
     for serie, rattache, fam in (("depenses-fiscales-par-impot", ligne_de, "impots"),
                                  ("depenses-fiscales-par-mission", mission_de, "missions")):
         ents, pts, an, _ = out[serie]

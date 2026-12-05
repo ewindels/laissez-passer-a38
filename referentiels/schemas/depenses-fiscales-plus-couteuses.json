@@ -1,0 +1,114 @@
+{
+  "famille": "depenses-fiscales-plus-couteuses",
+  "titre": "Les dépenses fiscales les plus coûteuses (Voies et moyens tome II)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Il dit comment le tableau des dépenses fiscales les plus coûteuses, tableau récapitulatif de la présentation générale des Voies et moyens tome II (depuis le PLF 2009), se range en dimensions nommées : la rangée par son libellé, la colonne par le sien. Leur intitulé et leurs colonnes changent d'une édition à l'autre : on les reconnaît à leurs colonnes. Ce qui ne se lit pas dans le tableau (la nature d'un coût que seule la grille des fiches imprime, l'année d'un tableau dite par le paragraphe qui le précède) reste dans la série du même nom (lpa38/series/indicateurs.py). Voir docs/format.md, section 7.",
+  "parseurs": [
+    "voies-et-moyens-t2@2009",
+    "voies-et-moyens-t2@2021"
+  ],
+  "auteur": "agent",
+  "date": "2026-12-05",
+  "source": [
+    "plf-2009-vm-t2#p016-t223",
+    "plf-2021-vm-t2#p019-t632",
+    "plf-2026-vm-t2#p025-t181"
+  ],
+  "unite": "millions d'euros",
+  "formes": [
+    {
+      "nom": "plus-couteuses",
+      "sens": "Ordre · Numéro de la mesure · Mesure · Chiffrage pour N : une rangée par mesure, dans l'ordre de son coût, puis « Total ».",
+      "reconnaitre": {
+        "colonne_0": "^ordre$",
+        "colonnes": [
+          "^numero de la mesure$",
+          "^mesure$",
+          "^chiffrage pour"
+        ]
+      },
+      "libelle": "rang",
+      "colonnes": [
+        {
+          "motif": "^numero de la mesure$",
+          "dimension": "numero"
+        },
+        {
+          "motif": "^mesure$",
+          "dimension": "intitule"
+        },
+        {
+          "motif": "^chiffrage pour",
+          "grandeur": "cout",
+          "exercice": "N"
+        }
+      ]
+    }
+  ],
+  "champs": [
+    [
+      "doc",
+      "string",
+      "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"
+    ],
+    [
+      "tableau",
+      "string",
+      "identifiant du tableau dans le document"
+    ],
+    [
+      "rangee",
+      "integer",
+      "rang de la rangée dans les lignes du tableau"
+    ],
+    [
+      "colonne",
+      "integer",
+      "rang de la colonne"
+    ],
+    [
+      "forme",
+      "string",
+      "la forme du tableau dans la famille : plus-couteuses"
+    ],
+    [
+      "rang",
+      "string",
+      "le rang imprimé (« 1 »), ou « Total »"
+    ],
+    [
+      "numero",
+      "string",
+      "le numéro de la mesure, tel qu'imprimé (un code : il ne se corrige pas)"
+    ],
+    [
+      "intitule",
+      "string",
+      "l'intitulé imprimé de la mesure"
+    ],
+    [
+      "grandeur",
+      "string",
+      "cout"
+    ],
+    [
+      "exercice",
+      "integer",
+      "l'année du montant : imprimée dans le libellé de la colonne, sinon celle du PLF"
+    ],
+    [
+      "montant",
+      "number",
+      "le montant ; vide quand la cellule dit qu'il manque"
+    ],
+    [
+      "etat",
+      "string",
+      "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"
+    ],
+    [
+      "unite",
+      "string",
+      "l'unité du montant (« millions d'euros », « mesures »)"
+    ]
+  ]
+}

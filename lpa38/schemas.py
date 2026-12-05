@@ -1,17 +1,22 @@
 """Les schémas de famille : ranger les tableaux d'une famille en dimensions nommées et stables.
 
-Un schéma est un fichier déclaré, `referentiels/schemas/<famille>.json`, relu comme les correspondances. Ce
-module l'applique aux tableaux d'un document, après la structure (`structure.py`) : il reconnaît la forme
-de chaque tableau (par le titre au-dessus, ou par son en-tête), choisit la lecture qui convient à son
-en-tête, puis nomme chaque rangée (niveau, programme, action, sous-action ; la phase de chacune de ses
-lignes) et chaque colonne (grandeur, exercice, phase, titre budgétaire). Il ne relit pas la grille : il lit
-`rangees` (`code`, `ligne`, `chemin`) et `colonnes`. Ce que le schéma attend et que la structure ne donne pas
-(une rangée chiffrée sans niveau, une rangée sur une ligne là où il en faut deux, une action hors de tout
-programme) est un écart de structure : publié dans `famille.ecarts`, compté dans `lpa38 regles`
-(`schema-<famille>-<ecart>`), jamais deviné.
+Un schéma est un fichier déclaré, `referentiels/schemas/<famille>.json`, relu comme les correspondances.
+`build` l'applique aux tableaux de chaque document des parseurs qu'il nomme (`parseurs`), après la structure
+(`structure.py`) : il reconnaît la forme de chaque tableau (par le titre au-dessus, ou par ses colonnes), puis
+nomme ses rangées et ses colonnes. Une forme se lit de deux façons :
+- par ses niveaux (`niveaux`) : il choisit la lecture qui convient à l'en-tête, puis nomme chaque rangée par
+  son code (niveau, programme, action, sous-action ; la phase de chacune de ses lignes) et chaque colonne
+  (grandeur, exercice, phase, titre budgétaire) ;
+- par son libellé (`libelle`) : chaque rangée est l'entité que nomme sa première colonne, complétée par le
+  texte des colonnes qui la décrivent (`dimension`), et chaque colonne est nommée par son libellé (`motif`).
+Il ne relit pas la grille : il lit `rangees` (`code`, `ligne`, `chemin`), `colonnes` et le texte des
+cellules. Ce que le schéma attend et que la structure ne donne pas (une rangée chiffrée sans niveau, une
+rangée sur une ligne là où il en faut deux, une action hors de tout programme) est un écart de structure :
+publié dans `famille.ecarts`, compté dans `lpa38 regles` (`schema-<famille>-<ecart>`), jamais deviné.
 
-Le tableau reçoit `famille` : {"nom", "forme", "lecture", "mission", "rangees": [[i, dims]…],
-"colonnes": [[j, dims]…], "ecarts": [[i, ecart]…]}. Une cellule (i, j) dont la rangée et la colonne sont
+Le tableau reçoit `famille` : {"nom", "forme", "lecture" (lu par niveaux), "rangees": [[i, dims]…],
+"colonnes": [[j, dims]…], "ecarts": [[i, ecart]…]} ; un parseur de collection peut y ajouter ce qu'il
+sait du document (`mission`). Une cellule (i, j) dont la rangée et la colonne sont
 nommées appartient à la famille : ses dimensions sont celles de sa colonne, complétées par celles de sa
 rangée (`index`, `dimensions`).
 """
@@ -48,6 +53,18 @@ def charger(nom, root):
     return _CACHE[p]
 
 
+def du_parseur(parseur, root):
+    """Les schémas qui s'appliquent aux documents du parseur de collection `parseur`, par nom."""
+    d = os.path.join(root, REPERTOIRE)
+    noms = sorted(f[:-5] for f in os.listdir(d) if f.endswith(".json")) if parseur and os.path.isdir(d) else []
+    return [s for s in (charger(n, root) for n in noms) if parseur in s.get("parseurs", ())]
+
+
+def libelle(s):
+    """Le libellé d'une rangée, sans marque d'appel de note en fin (« Total* », « Outre-mer (1) »)."""
+    return re.sub(r"\s*(\*+|\(\d\))\s*$", "", (s or "").strip())
+
+
 def index(famille):
     """Les rangées et les colonnes nommées de `famille`, par rang : ce que lit `dimensions`."""
     return dict(famille["rangees"]), dict(famille["colonnes"])
@@ -64,7 +81,7 @@ def dimensions(idx, i, j):
     vote = out.pop("reference_vote", None)
     if vote and out.get("phase") == "vote":
         out["reference"] = vote
-    return out if out.get("phase") and out.get("grandeur") else None
+    return out if out.get("grandeur") else None
 
 
 def _forme(schema, t, titres):
@@ -78,7 +95,8 @@ def _forme(schema, t, titres):
             continue
         if "colonne_0" in r and not (re.search(r["colonne_0"], cols[0]) and "programme" not in cols[0]):
             continue
-        if "colonnes" in r and not any(re.search(r["colonnes"], c) for c in cols[1:]):
+        motifs = [r["colonnes"]] if isinstance(r.get("colonnes"), str) else r.get("colonnes") or []
+        if not all(any(re.search(m, c) for c in cols[1:]) for m in motifs):
             continue
         return f
     return None
@@ -219,11 +237,41 @@ def _ligne(lec, n, rangs, libelle, textes):
     return lignes[n - 1] if n <= len(lignes) else None
 
 
+def _lire_libelles(schema, forme, t, doc):
+    """La lecture d'une forme par libellé : une rangée par libellé non vide de la première colonne, ses
+    colonnes de texte (`dimension`) en dimensions de la rangée ; une colonne par libellé reconnu (`motif`),
+    l'exercice imprimé dans son libellé, sinon N (`exercice`)."""
+    cols = [norm(c) for c in t.get("colonnes") or []]
+    colonnes, textes = {}, {}
+    for j in range(1, len(cols)):
+        spec = next((c for c in forme["colonnes"] if re.search(c["motif"], cols[j])), None)
+        if spec is None:
+            continue
+        if "dimension" in spec:
+            textes[j] = spec["dimension"]
+            continue
+        d = {k: v for k, v in spec.items() if k not in ("motif", "exercice")}
+        if "exercice" in spec:
+            m = ANNEE.search(cols[j])
+            d["exercice"] = _exercice(spec, int(m.group(1)) if m else None, doc, None)
+        colonnes[j] = d
+    rangees = []
+    for i, r in enumerate(t.get("lignes") or []):
+        lab = libelle(r[0] if r else "")
+        if lab:
+            rangees.append([i, {forme["libelle"]: lab,
+                                **{nom: (r[j] if j < len(r) else "").strip() for j, nom in textes.items()}}])
+    return {"nom": schema["famille"], "forme": forme["nom"], "rangees": rangees,
+            "colonnes": sorted(colonnes.items()), "ecarts": []}
+
+
 def lire(schema, forme, b, doc, titres, contexte):
     """La lecture du tableau du bloc `b` dans la forme `forme`, ou None si aucune lecture ne convient.
     `contexte` porte le programme en cours d'une récapitulation à la suivante (un tableau qui commence au
     milieu d'un programme continue le précédent) et celui de l'en-tête de page."""
     t = b["tableau"]
+    if forme.get("libelle"):
+        return _lire_libelles(schema, forme, t, doc)
     cols = [norm(c) for c in t.get("colonnes") or []]
     lec = _lecture(forme, cols, doc, titres)
     if lec is None:
@@ -292,7 +340,7 @@ def lire(schema, forme, b, doc, titres, contexte):
             "rangees": rangees, "colonnes": sorted(colonnes.items()), "ecarts": ecarts}
 
 
-def appliquer(schema, blocks, doc_id, mission=None):
+def appliquer(schema, blocks, doc_id):
     """Applique le schéma aux tableaux du document : `famille` sur chaque tableau qu'il lit. Rend ces
     blocs, dans l'ordre du document."""
     annee = ANNEE.search(doc_id)
@@ -319,8 +367,6 @@ def appliquer(schema, blocks, doc_id, mission=None):
         f = lire(schema, forme, b, doc, titres, contexte)
         if f is None:
             continue
-        if mission:
-            f["mission"] = mission
         b["tableau"]["famille"] = f
         lus.append(b)
     return lus

@@ -1,0 +1,159 @@
+{
+  "famille": "depenses-fiscales-par-mission",
+  "titre": "Coût et nombre des dépenses fiscales par mission (Voies et moyens tome II)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Il dit comment le tableau des dépenses fiscales par mission du budget de l'État, et depuis le PLF 2023 celui de l'écart entre prévision et exécution par mission, tableaux récapitulatifs de la présentation générale des Voies et moyens tome II (depuis le PLF 2009), se rangent en dimensions nommées : la rangée par son libellé, la colonne par le sien. Leur intitulé et leurs colonnes changent d'une édition à l'autre : on les reconnaît à leurs colonnes. Ce qui ne se lit pas dans le tableau (la nature d'un coût que seule la grille des fiches imprime, l'année d'un tableau dite par le paragraphe qui le précède) reste dans la série du même nom (lpa38/series/indicateurs.py). Voir docs/format.md, section 7.",
+  "parseurs": [
+    "voies-et-moyens-t2@2009",
+    "voies-et-moyens-t2@2021"
+  ],
+  "auteur": "agent",
+  "date": "2026-12-05",
+  "source": [
+    "plf-2009-vm-t2#p011-t460",
+    "plf-2021-vm-t2#p013-t309",
+    "plf-2023-vm-t2#p014-t320",
+    "plf-2026-vm-t2#p014-t306",
+    "plf-2023-vm-t2#p015-t196",
+    "plf-2026-vm-t2#p015-t107"
+  ],
+  "unite": "millions d'euros",
+  "formes": [
+    {
+      "nom": "ecart-mission",
+      "sens": "Depuis le PLF 2023 : Mission · Prévision PLF N-1 · Exécution PLF N · Évolution spontanée · Changement de méthode · Commentaire. Les coûts sont ceux de l'année N-2, que le paragraphe au-dessus du tableau imprime (« L'évaluation de l'année 2024… ») : pas d'exercice ici, la série le lit.",
+      "reconnaitre": {
+        "colonne_0": "^missions?$",
+        "colonnes": [
+          "^prevision",
+          "^execut"
+        ]
+      },
+      "libelle": "mission",
+      "colonnes": [
+        {
+          "motif": "^prevision",
+          "grandeur": "cout",
+          "nature": "prevision"
+        },
+        {
+          "motif": "^execut",
+          "grandeur": "cout",
+          "nature": "realisation"
+        },
+        {
+          "motif": "^evolution",
+          "grandeur": "ecart-evolution-spontanee"
+        },
+        {
+          "motif": "^changement",
+          "grandeur": "ecart-changement-methode"
+        },
+        {
+          "motif": "^comment",
+          "dimension": "commentaire"
+        }
+      ]
+    },
+    {
+      "nom": "par-mission",
+      "sens": "Mission · Coût (« Coût en millions d'euros », « Coût N » ou « N ») · Nombre ; depuis le PLF 2023, · CP hors titre 2 · Ratio. Une colonne de coût sans année vaut pour l'année du PLF.",
+      "reconnaitre": {
+        "colonne_0": "^missions?$",
+        "colonnes": "^nombre"
+      },
+      "libelle": "mission",
+      "colonnes": [
+        {
+          "motif": "^nombre",
+          "grandeur": "nombre",
+          "exercice": "N",
+          "unite": "mesures"
+        },
+        {
+          "motif": "^cp",
+          "grandeur": "credits-paiement",
+          "exercice": "N",
+          "nature": "prevision"
+        },
+        {
+          "motif": "^ratio",
+          "grandeur": "ratio",
+          "exercice": "N",
+          "unite": "%"
+        },
+        {
+          "motif": "^(?:cout|(?:19|20)\\d{2}$)",
+          "grandeur": "cout",
+          "exercice": "N"
+        }
+      ]
+    }
+  ],
+  "champs": [
+    [
+      "doc",
+      "string",
+      "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"
+    ],
+    [
+      "tableau",
+      "string",
+      "identifiant du tableau dans le document"
+    ],
+    [
+      "rangee",
+      "integer",
+      "rang de la rangée dans les lignes du tableau"
+    ],
+    [
+      "colonne",
+      "integer",
+      "rang de la colonne"
+    ],
+    [
+      "forme",
+      "string",
+      "la forme du tableau dans la famille : par-mission, ecart-mission"
+    ],
+    [
+      "mission",
+      "string",
+      "le libellé imprimé de la rangée, sans marque d'appel de note : la mission, ou « Total »"
+    ],
+    [
+      "grandeur",
+      "string",
+      "cout, nombre (de mesures), credits-paiement (hors titre 2), ratio, ecart-evolution-spontanee, ecart-changement-methode"
+    ],
+    [
+      "exercice",
+      "integer",
+      "l'année du montant : imprimée dans le libellé de la colonne, sinon celle du PLF ; vide pour l'écart entre prévision et exécution (l'année est dans le paragraphe au-dessus)"
+    ],
+    [
+      "nature",
+      "string",
+      "prevision ou realisation, quand l'en-tête l'imprime"
+    ],
+    [
+      "commentaire",
+      "string",
+      "le commentaire imprimé sur la rangée (écart entre prévision et exécution)"
+    ],
+    [
+      "montant",
+      "number",
+      "le montant ; vide quand la cellule dit qu'il manque"
+    ],
+    [
+      "etat",
+      "string",
+      "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"
+    ],
+    [
+      "unite",
+      "string",
+      "l'unité du montant (« millions d'euros », « mesures »)"
+    ]
+  ]
+}

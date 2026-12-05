@@ -372,9 +372,26 @@ Une observation générique ne suffit pas à croiser des éditions : son chemin 
 
 ### Schémas de famille : des dimensions nommées
 
-Un **schéma de famille** dit, une fois pour une famille de tableaux, comment ses rangées et ses colonnes se rangent en dimensions nommées et stables d'une édition à l'autre, avec les noms du [Fiscal Data Package](https://specs.frictionlessdata.io/fiscal-data-package/) quand il en a. C'est un fichier déclaré, écrit à la main avec ses sources et relu comme les correspondances : `referentiels/schemas/<famille>.json`. `lpa38/schemas.py` l'applique après la structure, sans relire la grille : il lit `rangees` (`code`, `ligne`, `chemin`) et `colonnes`. Il n'y en a qu'un pour l'instant :
+Un **schéma de famille** dit, une fois pour une famille de tableaux, comment ses rangées et ses colonnes se rangent en dimensions nommées et stables d'une édition à l'autre, avec les noms du [Fiscal Data Package](https://specs.frictionlessdata.io/fiscal-data-package/) quand il en a. C'est un fichier déclaré, écrit à la main avec ses sources et relu comme les correspondances : `referentiels/schemas/<famille>.json`. Il nomme les parseurs de collection dont il lit les documents (`parseurs`) : `build` l'applique à chacun, après la structure (`lpa38/schemas.py`), sans relire la grille ; il lit `rangees` (`code`, `ligne`, `chemin`), `colonnes` et le texte des cellules. Chaque forme d'un schéma se reconnaît (`reconnaitre` : le titre au-dessus du tableau, sa première colonne `colonne_0`, et `colonnes`, un motif ou une liste de motifs que doit chacun imprimer l'une des colonnes suivantes), puis se lit de l'une de deux façons :
 
-- **`credits-par-action`** (PAP et RAP). Trois formes : la récapitulation de la mission par programme et action (`programme-et-action` : le programme est une rangée), la même par programme et titre (`programme-et-titre` : seul le total de la mission est lu), et la présentation de chaque programme par action et titre (`action-et-titre` : le programme est dans l'en-tête de page, AE ou CP et l'exercice souvent dans le titre au-dessus du tableau). Chaque forme a ses lectures, choisies par le document (PAP ou RAP) et par l'en-tête : une rangée par entité et les exercices en colonnes (PAP 2006 à 2022, RAP 2006), ou chaque rangée sur deux lignes (LFI N-1 puis PLF N aux PAP depuis 2023 ; prévision puis consommation aux RAP depuis 2007).
+- **par niveaux** (`niveaux`, `lectures`) : la rangée se nomme par son code (programme, action…), la colonne par son rang dans un groupe ou par son libellé ;
+- **par libellé** (`libelle`) : chaque rangée est l'entité que nomme sa première colonne (sans marque d'appel de note : « Total* » donne « Total »), sous le nom de dimension que donne `libelle` ; chaque colonne est nommée par le premier de ses `colonnes` dont le `motif` reconnaît son libellé : une `grandeur` et ses dimensions fixes (`nature`, `unite`), et `exercice` quand elle en a un (`N` : l'année imprimée dans le libellé, sinon celle du document). Une colonne de texte (`dimension`) n'est pas une mesure : son texte devient une dimension de la rangée (le numéro d'une mesure, un commentaire).
+
+Les schémas :
+
+
+- **`credits-par-action`** (PAP et RAP). Trois formes : la récapitulation de la mission par programme et action (`programme-et-action` : le programme est une rangée), la même par programme et titre (`programme-et-titre` : seul le total de la mission est lu), et la présentation de chaque programme par action et titre (`action-et-titre` : le programme est dans l'en-tête de page, AE ou CP et l'exercice souvent dans le titre au-dessus du tableau). Chaque forme a ses lectures, choisies par le document (PAP ou RAP) et par l'en-tête : une rangée par entité et les exercices en colonnes (PAP 2006 à 2022, RAP 2006), ou chaque rangée sur deux lignes (LFI N-1 puis PLF N aux PAP depuis 2023 ; prévision puis consommation aux RAP depuis 2007). Il se lit par niveaux.
+- **Les tableaux récapitulatifs des *Voies et moyens* tome II**, imprimés dans la présentation générale de chaque édition depuis le PLF 2009 : un schéma par série d'indicateurs agrégés (section 9, du même nom). Leur intitulé et leurs colonnes changent d'une édition à l'autre : on les reconnaît à leurs colonnes, sans nommer de document. Ils se lisent par libellé.
+
+  | Schéma | Forme : colonnes reconnues | Rangée | Colonnes |
+  | --- | --- | --- | --- |
+  | `depenses-fiscales-par-impot` | `par-impot` : Impôt · Coût N-2 · Coût N-1 · Coût N (une liste de mesures, « Impôt · Numéro · … · 2024 », n'imprime pas « Coût ») | `impot` (une ligne « dont » aussi) | `cout` |
+  | `depenses-fiscales-par-mission` | `par-mission` : Mission · Coût (« Coût en millions d'euros », « Coût N » ou « N ») · Nombre ; depuis le PLF 2023 : · CP · Ratio | `mission` | `cout`, `nombre` (`mesures`), `credits-paiement` (`nature` : `prevision`), `ratio` (`%`) |
+  | | `ecart-mission`, depuis le PLF 2023 : Mission · Prévision PLF N-1 · Exécution PLF N · Évolution spontanée · Changement de méthode · Commentaire | `mission`, `commentaire` | `cout` (`nature` : `prevision`, `realisation`), `ecart-evolution-spontanee`, `ecart-changement-methode`, sans `exercice` |
+  | `depenses-fiscales-par-fiabilite` | `par-fiabilite` : Fiabilité · PLF N | `fiabilite` | `nombre` (`mesures`) |
+  | `depenses-fiscales-plus-couteuses` | `plus-couteuses` : Ordre · Numéro de la mesure · Mesure · Chiffrage pour N | `rang`, `numero`, `intitule` | `cout` |
+
+  L'exercice d'une colonne est l'année que son libellé imprime, sinon celle du PLF (« Coût en millions d'euros », « Nombre »). Le tableau d'écart n'en a pas : ses coûts sont ceux de l'année N-2, que seul le paragraphe au-dessus imprime (« L'évaluation de l'année 2024… »). La nature d'un coût n'est une dimension que si l'en-tête l'imprime. Ce que le tableau ne dit pas, la série le lit ailleurs, et le prouve (section 9, « Les indicateurs agrégés »).
 
 Un tableau lu par un schéma reçoit **`famille`** :
 
@@ -386,11 +403,19 @@ Un tableau lu par un schéma reçoit **`famille`** :
   "ecarts": [[96, "une-ligne"]]}
 ```
 
+Et, lu par libellé :
+
+```json
+"famille": {"nom": "depenses-fiscales-plus-couteuses", "forme": "plus-couteuses",
+  "rangees": [[0, {"rang": "1", "numero": "200302", "intitule": "Crédit d’impôt en faveur de la recherche"}], …],
+  "colonnes": [[3, {"grandeur": "cout", "exercice": 2026}]], "ecarts": []}
+```
+
 - **`rangees`** et **`colonnes`** : ce que chaque rangée et chaque colonne nommées mesurent. La cellule `[i, j]` est dans la famille quand sa rangée et sa colonne le sont ; ses dimensions sont celles de sa colonne, complétées par celles de sa rangée (une colonne « Total y.c. FdC et AdP » fixe la `reference` de la phase votée).
 - Les niveaux se lisent aux codes : trois chiffres pour un programme (`P178`), deux pour une action (`P178-06`, aussi « 178_06 »), deux et deux pour une sous-action (`P178-06-83`, « 06-83 » ou « 06.83 ») ; un « Total » est le niveau `mission`. Le programme d'une action vient de la rangée du programme au-dessus (forme `programme-et-action`, même dans un tableau qui en continue un autre) ou de l'en-tête de page (forme `action-et-titre`).
 - **`ecarts`** : ce que le schéma attend et que la structure ne donne pas, rangée par rangée : `rangee-sans-niveau` (une rangée chiffrée sans code ni total), `une-ligne` (une ligne là où il en faut deux, aux RAP, hors action « (ancien) » ou « (nouveau) »), `trop-de-lignes`, `sans-programme`, `plusieurs-montants` (des rangées fondues en une cellule : rien n'en est lu). Un écart est un défaut de structure, à régler dans le parseur ; il n'est jamais deviné. Ils sont comptés dans `lpa38 regles` (`schema-credits-par-action-<ecart>`).
 
-Le paquet de la collection reçoit une ressource par famille, **`<famille>.parquet`** (`credits-par-action.parquet`), une ligne par observation de la famille. Sa clé (`doc`, `tableau`, `rangee`, `colonne`) est aussi une clé étrangère vers `observations` : elle renvoie à la cellule, donc à la page.
+Le paquet de la collection reçoit une ressource par famille, **`<famille>.parquet`** (`credits-par-action.parquet`, `depenses-fiscales-par-impot.parquet`…), une ligne par observation de la famille, avec les champs que le schéma déclare (`champs`, repris dans `datapackage.json`). Sa clé (`doc`, `tableau`, `rangee`, `colonne`) est aussi une clé étrangère vers `observations` : elle renvoie à la cellule, donc à la page. L'unité : celle que la colonne déclare (`mesures`), sinon celle de l'observation, sinon celle du schéma (`unite`). Pour `credits-par-action` :
 
 | Champ | Sens |
 | --- | --- |
@@ -802,14 +827,14 @@ Chaque anomalie se traite comme une autre erreur (section 11) : un défaut de le
 
 ### Les indicateurs agrégés
 
-Chaque édition depuis le PLF 2009 imprime, dans sa présentation générale, des tableaux récapitulatifs. Leur intitulé et leurs colonnes changent d'une édition à l'autre : on les reconnaît à leurs colonnes, sans nommer de document (`lpa38/series/agregats.py`, `famille`), et seulement avant la première fiche. Chaque famille donne une série, dans son dossier :
+Chaque édition depuis le PLF 2009 imprime, dans sa présentation générale, des tableaux récapitulatifs. Ils sont lus par leur schéma de famille (section 7, « Schémas de famille ») : chaque série lit les rangées et les colonnes nommées des tableaux de son schéma (`famille` dans `tableaux.jsonl`), dans son dossier. `familles`, dans `serie.json`, donne les formes lues.
 
-| Série | Famille de tableaux (colonnes) | Clé | Grandeurs |
+| Série | Formes | Clé | Grandeurs |
 | --- | --- | --- | --- |
-| `depenses-fiscales-par-impot` | Impôt · Coût N-2 · Coût N-1 · Coût N | `impot:<libellé>` ; une ligne « dont » : `impot:<impôt>/<ligne>` | `cout` (N-2, N-1, N) |
-| `depenses-fiscales-par-mission` | Mission · Coût · Nombre (depuis 2023 : · CP · Ratio) ; depuis 2023, un second tableau : Mission · Prévision PLF N-1 · Exécution PLF N · Évolution spontanée · Changement de méthode · Commentaire | `mission:<libellé>` | `cout` (N), `nombre`, `credits-paiement`, `ratio` ; pour l'année N-2 : `cout` prévu (`rappel`) et exécuté (`commentaire`), `ecart-evolution-spontanee`, `ecart-changement-methode` |
-| `depenses-fiscales-par-fiabilite` | Fiabilité · PLF N | `fiabilite:<libellé>` | `nombre` |
-| `depenses-fiscales-plus-couteuses` | Ordre · Numéro de la mesure · Mesure · Chiffrage pour N | `df:<numéro courant>` (la clé de `depenses-fiscales`) | `cout` (N), avec `rang` et le numéro imprimé |
+| `depenses-fiscales-par-impot` | `par-impot` | `impot:<libellé>` ; une ligne « dont » : `impot:<impôt>/<ligne>` | `cout` (N-2, N-1, N) |
+| `depenses-fiscales-par-mission` | `par-mission` ; depuis 2023, `ecart-mission` | `mission:<libellé>` | `cout` (N), `nombre`, `credits-paiement`, `ratio` ; pour l'année N-2 : `cout` prévu (`rappel`) et exécuté (`commentaire`), `ecart-evolution-spontanee`, `ecart-changement-methode` |
+| `depenses-fiscales-par-fiabilite` | `par-fiabilite` | `fiabilite:<libellé>` | `nombre` |
+| `depenses-fiscales-plus-couteuses` | `plus-couteuses` | `df:<numéro courant>` (la clé de `depenses-fiscales`) | `cout` (N), avec `rang` et le numéro imprimé |
 
 - **Ce que vaut une colonne** est prouvé dans `serie.json`, édition par édition. Une colonne de coût sans année (« Coût en millions d'euros ») vaut pour l'année du PLF : `preuve_annee` cite le titre qui le dit (« COÛT DES DÉPENSES FISCALES POUR 2009 »). L'année du tableau d'écart vient du paragraphe qui le précède (« L'évaluation de l'année 2024 est ainsi présentée »). La nature d'un coût suit la table des natures plus haut ; depuis le PLF 2021, le tableau n'imprime que « Coût N », et la nature est celle que la grille des fiches de la même édition imprime (`nature_lue` : `grille-des-fiches`). Le tableau d'écart imprime la sienne (`imprimee`).
 - **Périmètre.** Les coûts N-2 et N-1 du tableau par impôt sont calculés au périmètre des mesures de l'édition N (note sous le tableau) : ce ne sont pas les totaux publiés les années précédentes. Jusqu'au PLF 2019, le tableau par mission liste toutes les missions du budget, même sans dépense fiscale ; depuis le PLF 2021, seulement celles qui en ont.

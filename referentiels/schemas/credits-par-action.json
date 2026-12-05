@@ -2,7 +2,8 @@
   "famille": "credits-par-action",
   "titre": "Crédits par programme, action, sous-action et titre (PAP, RAP)",
   "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Il dit comment les tableaux de crédits des PAP et des RAP se rangent en dimensions nommées et stables (classification administrative : programme, action, sous-action ; économique : titre ; phase ; exercice), avec les noms du Fiscal Data Package quand il en a. Deux formes : la récapitulation de la mission (programme et action, ou programme et titre) et la présentation de chaque programme par action et titre. Il dit aussi la structure attendue : un tableau de la famille qui ne s'y range pas a un défaut de structure, publié dans `famille.ecarts`. Voir docs/format.md, section 7.",
-  "parseur": "pap-rap",
+  "parseurs": ["pap-rap@2006"],
+  "unite": "€",
   "auteur": "agent",
   "date": "2026-12-05",
   "source": [

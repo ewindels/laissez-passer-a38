@@ -11,11 +11,22 @@ de `corpus/` et des référentiels (`referentiels/entites/`).
 """
 import json
 import os
+import re
+import unicodedata
 
 ENTITES = "entites.jsonl"
 OCTETS = "entites.octets.json"  # {clé: [debut, fin]} : ce que lit le Worker
 POINTS = "points.parquet"
 ADRESSE = "entites/<clé encodée comme par encodeURIComponent>.json"  # servie, non stockée : la ligne de la clé
+
+
+def slug(s):
+    """Forme de clé d'un libellé : sans accents, ni casse, ni ponctuation, ni marque d'appel (« * »)."""
+    s = (s or "").replace("œ", "oe").replace("Œ", "Oe").replace("’", "'")
+    s = unicodedata.normalize("NFD", s)
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn").lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s)
+    return s.strip("-")
 
 
 def _rang(v):

@@ -953,12 +953,16 @@ def _credit_records(b, doc_id, prog_intits):
 
 def extraire_credits(blocks, doc_id, mission, warnings):
     """Les crédits budgétaires (mission, programme, action ; AE/CP en €) des récapitulations de la mission,
-    lues par le schéma `credits-par-action` (`referentiels/schemas/`). Secours : les actions d'un programme
+    lues par le schéma `credits-par-action` (`referentiels/schemas/`, appliqué par `build`). Secours : les actions d'un programme
     absentes de la récapitulation (PAP 2006), le total de la mission absent de la récapitulation par action
     (récapitulation par programme et titre au PAP, par programme au RAP)."""
     is_rap = _is_rap_doc(doc_id, blocks)
     doc_year = _doc_year(doc_id, blocks)
-    lus = schemas.appliquer(schemas.charger(SCHEMA_CREDITS, ROOT), blocks, doc_id, mission)
+    lus = [b for b in blocks if b["type"] == "tableau"
+           and (b["tableau"].get("famille") or {}).get("nom") == SCHEMA_CREDITS]
+    for b in lus:
+        if mission:
+            b["tableau"]["famille"]["mission"] = mission
     act_tabs = [b for b in lus if b["tableau"]["famille"]["forme"] == "programme-et-action"]
     if not act_tabs:
         return []

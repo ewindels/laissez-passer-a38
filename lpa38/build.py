@@ -9,7 +9,7 @@ import shutil
 import pymupdf
 
 from . import __version__, admission, controles, coquilles, corrections, depot, collection, \
-    signalements, sortie, structure
+    schemas, signalements, sortie, structure
 from .markdown import render_markdown
 from .parseur import gabarits, liens, page as generic, pipeline, recollement, source, titres, zones
 
@@ -221,12 +221,15 @@ def build(entry, root):
             t["calculs"] = structure.calculs_publies(tables, k, b["calculs"])
         if legende := structure.legende(blocks, b):
             t["bloc_legende"] = legende
+    # les schémas de famille du parseur (`schemas.py`), lus sur la structure : `famille` sur leurs tableaux
+    for sch in schemas.du_parseur(entry.get("parseur"), root):
+        schemas.appliquer(sch, blocks, entry["id"])
     if hasattr(parser, "enregistrements"):
         # Enregistrements tirés des blocs, après les corrections : ils renvoient aux blocs publiés.
         records.extend(parser.enregistrements(blocks, entry["id"], warnings))
-        # les écarts des schémas de famille (`schemas.py`), lus sur la structure : comptés avec les règles
-        for nom, n in pipeline.releve().items():
-            regles_res[nom] = regles_res.get(nom, 0) + n
+    # les écarts des schémas de famille : comptés avec les règles
+    for nom, n in pipeline.releve().items():
+        regles_res[nom] = regles_res.get(nom, 0) + n
     card_warn = list(warnings)
     checks[checks.index(None)] = {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
                                   "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"}

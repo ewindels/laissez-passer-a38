@@ -20,7 +20,6 @@ import os
 import re
 from collections import Counter, defaultdict
 
-from . import agregats
 from .. import series
 
 SERIE = "indicateurs-performance"
@@ -84,7 +83,7 @@ def charger(cat, doc_dir):
 
 
 def _slug_court(texte, max_len=80):
-    s = agregats.slug(texte)
+    s = series.slug(texte)
     if len(s) <= max_len:
         return s
     h = hashlib.sha1(s.encode()).hexdigest()[:6]

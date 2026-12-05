@@ -1,0 +1,92 @@
+{
+  "famille": "depenses-fiscales-par-fiabilite",
+  "titre": "Nombre de dépenses fiscales par fiabilité du chiffrage (Voies et moyens tome II)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Il dit comment le tableau du nombre de dépenses fiscales par fiabilité du chiffrage, tableau récapitulatif de la présentation générale des Voies et moyens tome II (depuis le PLF 2009), se range en dimensions nommées : la rangée par son libellé, la colonne par le sien. Leur intitulé et leurs colonnes changent d'une édition à l'autre : on les reconnaît à leurs colonnes. Ce qui ne se lit pas dans le tableau (la nature d'un coût que seule la grille des fiches imprime, l'année d'un tableau dite par le paragraphe qui le précède) reste dans la série du même nom (lpa38/series/indicateurs.py). Voir docs/format.md, section 7.",
+  "parseurs": [
+    "voies-et-moyens-t2@2009",
+    "voies-et-moyens-t2@2021"
+  ],
+  "auteur": "agent",
+  "date": "2026-12-05",
+  "source": [
+    "plf-2009-vm-t2#p037-t453",
+    "plf-2026-vm-t2#p036-t612"
+  ],
+  "unite": "millions d'euros",
+  "formes": [
+    {
+      "nom": "par-fiabilite",
+      "sens": "Fiabilité · PLF N : le nombre de mesures de chaque fiabilité.",
+      "reconnaitre": {
+        "colonne_0": "^fiabilite$",
+        "colonnes": "^plf (?:19|20)\\d{2}$"
+      },
+      "libelle": "fiabilite",
+      "colonnes": [
+        {
+          "motif": "^plf (?:19|20)\\d{2}$",
+          "grandeur": "nombre",
+          "exercice": "N",
+          "unite": "mesures"
+        }
+      ]
+    }
+  ],
+  "champs": [
+    [
+      "doc",
+      "string",
+      "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"
+    ],
+    [
+      "tableau",
+      "string",
+      "identifiant du tableau dans le document"
+    ],
+    [
+      "rangee",
+      "integer",
+      "rang de la rangée dans les lignes du tableau"
+    ],
+    [
+      "colonne",
+      "integer",
+      "rang de la colonne"
+    ],
+    [
+      "forme",
+      "string",
+      "la forme du tableau dans la famille : par-fiabilite"
+    ],
+    [
+      "fiabilite",
+      "string",
+      "le libellé imprimé de la rangée : la fiabilité, ou « Total »"
+    ],
+    [
+      "grandeur",
+      "string",
+      "nombre (de mesures)"
+    ],
+    [
+      "exercice",
+      "integer",
+      "l'année du montant : imprimée dans le libellé de la colonne, sinon celle du PLF"
+    ],
+    [
+      "montant",
+      "number",
+      "le montant ; vide quand la cellule dit qu'il manque"
+    ],
+    [
+      "etat",
+      "string",
+      "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"
+    ],
+    [
+      "unite",
+      "string",
+      "l'unité du montant (« millions d'euros », « mesures »)"
+    ]
+  ]
+}
