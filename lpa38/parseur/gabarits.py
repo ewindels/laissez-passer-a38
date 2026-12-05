@@ -1,14 +1,8 @@
-"""Gabarits de mise en page : mesures et passes actives par famille de documents.
+"""Mesures de mise en page du parseur, surchargeables par collection ou document.
 
-Un gabarit regroupe :
-- les mesures que le parseur ne sait pas encore déduire du document ;
-- les passes désactivées (`desactivees`), si une famille de mise en page ne suit pas une passe
-  du gabarit `defaut`.
-
-Un parseur de collection peut désigner un gabarit (`GABARIT = "…"`) et/ou surcharger des mesures
-(`PROFIL = {...}`), et une entrée du catalogue peut faire de même (`"gabarit"`, `"profil"`).
-L'entrée du catalogue l'emporte. `build` choisit le gabarit (`choisir`) avant la première page ;
-le parseur lit `actif()`.
+Un parseur de collection peut surcharger des mesures (`PROFIL = {...}`), et une entrée du catalogue
+peut faire de même (`"profil"`). L'entrée du catalogue l'emporte. `build` choisit le profil (`choisir`)
+avant la première page ; le parseur lit `actif()`.
 """
 
 import dataclasses
@@ -24,42 +18,25 @@ class Gabarit:
     toc_number_x: float = 0.75           # un numéro de page de sommaire commence au-delà de cette fraction de la largeur
     rule_min_width: float = 150.0        # longueur minimale d'un filet horizontal de tableau
     column_gap: float = 10.0             # largeur minimale d'un blanc entre deux colonnes de texte
-    desactivees: frozenset = frozenset() # noms de passes désactivées pour ce gabarit
-
-    def active(self, nom):
-        return nom not in self.desactivees
 
 
-GABARITS = {
-    "defaut": Gabarit(),
-}
-
-_ACTIF = GABARITS["defaut"]
+_DEFAUT = Gabarit()
+_ACTIF = _DEFAUT
 
 
 def actif():
     return _ACTIF
 
 
-def nom_gabarit(entry, parser=None):
-    return entry.get("gabarit") or getattr(parser, "GABARIT", None) or "defaut"
-
-
-def choisir(nom="defaut", *overrides):
-    """Choisit le gabarit nommé, modifié par chaque dictionnaire de `overrides` dans l'ordre
-    (collection, puis catalogue). Renvoie les valeurs surchargées, pour `document.json`.
-    Un nom de gabarit ou une clé inconnue est une erreur."""
+def choisir(*overrides):
+    """Applique chaque dictionnaire de `overrides` dans l'ordre (collection, puis catalogue) au profil
+    par défaut. Renvoie les valeurs surchargées, pour `document.json`. Une clé inconnue est une erreur."""
     global _ACTIF
-    if nom not in GABARITS:
-        raise KeyError(f"gabarit inconnu : {nom} (connus : {', '.join(GABARITS)})")
-    base = GABARITS[nom]
     changes = {}
     for o in overrides:
         changes.update(o or {})
     kwargs = dict(changes)
     if "text_colors" in kwargs:
         kwargs["text_colors"] = tuple(kwargs["text_colors"])
-    if "desactivees" in kwargs:
-        kwargs["desactivees"] = base.desactivees | frozenset(kwargs["desactivees"])
-    _ACTIF = dataclasses.replace(base, **kwargs)
+    _ACTIF = dataclasses.replace(_DEFAUT, **kwargs)
     return changes

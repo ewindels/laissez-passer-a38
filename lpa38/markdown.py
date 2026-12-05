@@ -25,7 +25,7 @@ def apply_marks(text, marks, wrap, escape=lambda s: s, link=None):
     out, stack = [], []
     pos = 0
     bounds = sorted(set([0, len(text)] + [m["debut"] for m in marks] + [m["fin"] for m in marks]))
-    for i, b in enumerate(bounds):
+    for b in bounds:
         if b > pos:
             out.append(escape(text[pos:b]))
             pos = b

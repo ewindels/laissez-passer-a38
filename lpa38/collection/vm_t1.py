@@ -79,11 +79,6 @@ def montant(brut, facteur=1.0):
     return None, "autre"
 
 
-def _millesime_from_doc_id(doc_id):
-    m = ANNEE_RE.search(doc_id or "")
-    return int(m.group(1)) if m else None
-
-
 def _parse_text_amount(texte):
     """Lit le premier montant (M€ ou Md€) dans une phrase, renvoie (brut, valeur_M€) ou None."""
     m = MONTANT_TXT_RE.search(texte or "")
@@ -98,7 +93,7 @@ def _parse_text_amount(texte):
     return f"{raw_num} {raw_u}", val
 
 
-def _extract_prose_lines_2023(blocks, doc_id, millesime):
+def _extract_prose_lines_2023(blocks, doc_id):
     """En 2023–2027 (en l'absence de tableaux détaillés en k€), extrait les montants des sous-sections
     structurées « <Intitulé> (ligne XXXX) » (RETOUR SUR N-2, LA RÉVISION… POUR N-1, L'ÉVALUATION PROPOSÉE POUR N).
     """
@@ -318,4 +313,4 @@ def enregistrements(blocks, doc_id, warnings):
         warnings.append(f"{doc_id} : aucun tableau récapitulatif des recettes fiscales trouvé")
     if "ligne" in formes:
         return []
-    return _extract_prose_lines_2023(blocks, doc_id, _millesime_from_doc_id(doc_id))
+    return _extract_prose_lines_2023(blocks, doc_id)

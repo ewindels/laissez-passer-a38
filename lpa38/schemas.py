@@ -690,27 +690,27 @@ def _rendu(modele, m, texte, b):
 
 
 def _source(schema, b):
-    """(source, texte compacté, texte brut) d'un bloc pour les règles de contexte : un tableau que le schéma a lu
+    """(source, texte compacté) d'un bloc pour les règles de contexte : un tableau que le schéma a lu
     donne `en-tete`, l'en-tête de sa première colonne quand elle porte le libellé des rangées ; un autre tableau,
     `cadre`, tout son texte (un titre ou un objectif encadré) ; un bloc de texte, son type."""
     if b["type"] != "tableau":
-        return b["type"], " ".join((b.get("texte") or "").split()), b.get("texte") or ""
+        return b["type"], " ".join((b.get("texte") or "").split())
     t = b["tableau"]
     f = t.get("famille") or {}
     if f.get("nom") != schema["famille"]:
         parts = [c.strip() for c in t.get("colonnes") or [] if c.strip()]
         parts += [c.strip() for r in t.get("lignes") or [] for c in r if c.strip()]
-        return "cadre", " ".join(" ".join(parts).split()), ""
+        return "cadre", " ".join(" ".join(parts).split())
     forme = next(x for x in schema["formes"] if x["nom"] == f["forme"])
     c0 = (t.get("colonnes") or [""])[0] or ""
-    return "en-tete", "" if "dimension" in (colonne(forme, c0) or {}) else " ".join(c0.split()), ""
+    return "en-tete", "" if "dimension" in (colonne(forme, c0) or {}) else " ".join(c0.split())
 
 
-def _regle(r, source, texte, brut, vue, prec):
+def _regle(r, source, texte, vue, prec):
     """La correspondance de la règle `r` sur un bloc, ou None : sa source (`blocs`, `texte` pour tout bloc de
     texte, `sauf_blocs`), ce qu'elle exige du contexte (`si` ; `attente`, `courant` : vrai ou faux), la longueur
     du texte (`longueur`, strictement moins), le bloc précédent (`precedent`, un motif), son motif (`motif`, au
-    début du texte, partout avec `cherche`, sur le texte brut avec `brut` ; aucun : tout bloc), ce qu'elle exclut
+    début du texte, partout avec `cherche` ; aucun : tout bloc), ce qu'elle exclut
     (`sauf`, des motifs) et les groupes qui doivent être lus (`plein`)."""
     blocs = r.get("blocs")
     if blocs and source not in blocs and not ("texte" in blocs and source in TEXTES) or source in r.get("sauf_blocs", ()):
@@ -722,9 +722,8 @@ def _regle(r, source, texte, brut, vue, prec):
         return None
     if "precedent" in r and not (prec is not None and _re(r["precedent"]).match(prec)):
         return None
-    x = brut if r.get("brut") else texte
-    m = (_re(r["motif"]).search if r.get("cherche") else _re(r["motif"]).match)(x) if "motif" in r else re.match("", x)
-    if m is None or any(_re(sauf).search(x) for sauf in r.get("sauf", ())) \
+    m = (_re(r["motif"]).search if r.get("cherche") else _re(r["motif"]).match)(texte) if "motif" in r else re.match("", texte)
+    if m is None or any(_re(sauf).search(texte) for sauf in r.get("sauf", ())) \
             or any(m.group(n) is None for n in r.get("plein", ())):
         return None
     return m
@@ -765,13 +764,13 @@ def contexte_tableaux(schema, blocks):
             d[k] = v
 
     for n, b in enumerate(vus):
-        source, texte, brut = _source(schema, b)
+        source, texte = _source(schema, b)
         prec = " ".join((vus[n - 1].get("texte") or "").split()) if n else None
         groupes, arret = set(), False
         for r in spec["regles"]:
             if r.get("groupe") in groupes:
                 continue
-            m = _regle(r, source, texte, brut, {**ctx, **(attente or {}), "attente": attente, "courant": courant}, prec)
+            m = _regle(r, source, texte, {**ctx, **(attente or {}), "attente": attente, "courant": courant}, prec)
             if m is None:
                 continue
             if r.get("groupe"):

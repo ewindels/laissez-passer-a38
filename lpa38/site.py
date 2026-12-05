@@ -12,7 +12,7 @@ from .markdown import apply_marks
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
 ASSETS = os.path.join(os.path.dirname(__file__), "assets")
-STATUTS = {"brut": "Brut", "admis": "Admis", "conforme": "Conforme", "relu": "Relu"}
+STATUTS = {"brut": "Brut", "admis": "Admis", "conforme": "Conforme"}
 
 
 def esc(s):
@@ -87,7 +87,7 @@ def _rich(b):
     return apply_marks(b.get("texte", ""), b.get("marques"), HTML_MARKS, escape=esc, link=link)
 
 
-def _block_html(b, tables, in_card, rec_by_champs, doc_id):
+def _block_html(b, tables, in_card, rec_by_champs):
     bid = b["id"]
     cls = ["blk", f"blk-{b['type']}"]
     if b["type"] in ("entete-page", "pied-page"):
@@ -171,7 +171,7 @@ def _reader(meta, blocks, tables, records, page_sizes, pdf_url, has_data=False, 
             flag = "title" if in_card else False
         elif in_card and b["type"] not in ("entete-page", "pied-page"):
             flag = True
-        body.append(_block_html(b, tables, flag, rec_by_champs, doc_id))
+        body.append(_block_html(b, tables, flag, rec_by_champs))
         if b["type"] == "titre" and fiche_liens and b["id"] in fiche_liens:
             body.append(fiche_liens[b["id"]])
         if b["type"] == "titre" and b["id"] not in card_titles and b["niveau"] <= 4:

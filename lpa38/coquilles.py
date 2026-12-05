@@ -41,11 +41,11 @@ MOTIF_ZERO = ("Zéro de tête absent dans le PDF : les numéros de dépense fisc
               "(« {attendu} » dans les fiches).")
 
 
-def _row_path(rows, i, j, skip=()):
+def _row_path(rows, i, j):
     """`lignes[c=valeur][j]` si une colonne c (autre que j) désigne la rangée i sans ambiguïté."""
     r = rows[i]
     for c in range(len(r)):
-        if c == j or c in skip or not r[c] or "]" in r[c] or len(r[c]) > 120:
+        if c == j or not r[c] or "]" in r[c] or len(r[c]) > 120:
             continue
         if sum(1 for x in rows if c < len(x) and x[c] == r[c]) == 1:
             return f"lignes[{c}={r[c]}][{j}]"
@@ -63,7 +63,7 @@ def find(blocks, records):
             for tid, i, j, code in controles.table_codes([b]):
                 if code not in nums and code.zfill(width6) in nums:
                     props.append({"type": "zero-de-tete", "bloc": b["id"],
-                                  "champ": _row_path(rows, i, j, skip=(j,)), "avant": rows[i][j],
+                                  "champ": _row_path(rows, i, j), "avant": rows[i][j],
                                   "apres": code.zfill(width6), "motif": MOTIF_ZERO.format(attendu=code.zfill(width6))})
             for i, r in enumerate(rows):
                 for j, c in enumerate(r):
@@ -111,28 +111,18 @@ def _passage(p):
     return p["avant"]
 
 
-def pdf_excerpt(pages_text, needle, width=60):
-    """(page, passage) du texte brut du PDF où se trouve `needle`, sauts de ligne compris, ou None.
-
-    La recherche tolère un saut de ligne ou une espace là où la sortie n'en a pas, et inversement :
-    le passage montré dit ce que le PDF imprime vraiment.
-    """
+def pdf_excerpt(pages_text, needle):
+    """Vrai si `needle` apparaît dans le texte brut du PDF (sauts de ligne et espaces tolérés)."""
     toks = [t for t in re.split(r"\s+", needle.strip()) if t]
     if not toks:
-        return None
+        return False
     # dans un mot : un saut de ligne facultatif (pas dans un nombre) ; entre deux mots : des blancs facultatifs
     parts = [(r"" if t.isdigit() else r"\n?").join(re.escape(ch) for ch in t) for t in toks]
     body = r"\s*".join(parts)
     pre = r"(?<![\w])" if needle.strip()[0].isalnum() else ""
     post = r"(?![\w])" if needle.strip()[-1].isalnum() else ""
     rx = re.compile(pre + body + post)
-    for pg, text in pages_text:
-        m = rx.search(text)
-        if m:
-            a, z = max(0, m.start() - width), min(len(text), m.end() + width)
-            show = lambda x: x.replace("\n", "⏎")
-            return pg, show(text[a:m.start()]) + "【" + show(m.group(0)) + "】" + show(text[m.end():z])
-    return None
+    return any(rx.search(text) for _, text in pages_text)
 
 
 def _needle(p):

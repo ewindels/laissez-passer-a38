@@ -12,7 +12,7 @@ import pymupdf
 
 from ..geometrie import extended_right, mid_x, mid_y
 from ..modele import Cellule, Grille
-from ..pipeline import Passe, active, compte, executer
+from ..pipeline import Passe, compte, executer
 from ..source import page_tables, thin_segments
 from ..tableaux import defauts_grille, make_table
 from ..texte import clean_cell
@@ -27,12 +27,12 @@ from .tableaux_filets import grid_rows, ruled_tables, vertical_grid_rows
 from .tableaux_rangees import passe_rangees
 
 PASSES_CELLULES = (
-    Passe("cellule-fusionnee-relue", "tableaux_cellules", passe_cellules_fusionnees),
-    Passe("colonne-des-montants-separee", "tableaux_cellules", passe_colonne_montants),
-    Passe("cellules-absentes-remplies", "tableaux_cellules", passe_cellules_absentes),
-    Passe("entete-hors-cellule-remis", "tableaux_cellules", passe_entete_hors_cellule),
-    Passe("rangees-empilees-separees", "tableaux_rangees", passe_rangees),
-    Passe("rangee-de-groupe-pleine-largeur", "tableaux_cellules", passe_groupes_pleine_largeur),
+    Passe("cellule-fusionnee-relue", passe_cellules_fusionnees),
+    Passe("colonne-des-montants-separee", passe_colonne_montants),
+    Passe("cellules-absentes-remplies", passe_cellules_absentes),
+    Passe("entete-hors-cellule-remis", passe_entete_hors_cellule),
+    Passe("rangees-empilees-separees", passe_rangees),
+    Passe("rangee-de-groupe-pleine-largeur", passe_groupes_pleine_largeur),
 )
 
 
@@ -87,18 +87,16 @@ def read_tables(page, body_lines):
     segments = thin_segments(page) if tabs else None
     found = []
     for t in tabs:
-        if active("tableau-inclus-ignore") and any(
+        if any(
             o is not t and pymupdf.Rect(t.bbox) in pymupdf.Rect(o.bbox) + (-2, -2, 2, 2)
             and pymupdf.Rect(t.bbox).get_area() < pymupdf.Rect(o.bbox).get_area() for o in tabs
         ):
             compte("tableau-inclus-ignore")
             continue
-        grid = None
-        if active("grille-filets-verticaux"):
-            grid = vertical_grid_rows(page, t, body_lines, segments)
-            if grid:
-                compte("grille-filets-verticaux")
-        if grid is None and active("grille-refaite-sur-filets"):
+        grid = vertical_grid_rows(page, t, body_lines, segments)
+        if grid:
+            compte("grille-filets-verticaux")
+        if grid is None:
             grid = grid_rows(page, t, body_lines, segments, [pymupdf.Rect(o.bbox) for o in tabs if o is not t])
             if grid:
                 compte("grille-refaite-sur-filets")
@@ -108,8 +106,7 @@ def read_tables(page, body_lines):
              for t, g in found]
     out = [(table_item(t, g, body_lines, segments, page, None if g else rect.x1), rect)
            for (t, g), rect in zip(found, rects)]
-    if active("tableau-a-filets-horizontaux"):
-        ruled = ruled_tables(page, body_lines, [r for _, r in out])
-        compte("tableau-a-filets-horizontaux", len(ruled))
-        out += [(b, pymupdf.Rect(b["bbox"])) for b in ruled]
+    ruled = ruled_tables(page, body_lines, [r for _, r in out])
+    compte("tableau-a-filets-horizontaux", len(ruled))
+    out += [(b, pymupdf.Rect(b["bbox"])) for b in ruled]
     return out

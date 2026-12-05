@@ -84,8 +84,7 @@ def build(entry, root):
     pipeline.releve()  # remet le compteur à zéro
     doc = pymupdf.open(src)
     parser = collection.get(entry.get("parseur"))
-    gabarit_nom = gabarits.nom_gabarit(entry, parser)
-    profil_change = gabarits.choisir(gabarit_nom, getattr(parser, "PROFIL", None), entry.get("profil"))
+    profil_change = gabarits.choisir(getattr(parser, "PROFIL", None), entry.get("profil"))
     heights = [p.rect.height for p in doc]
     all_lines = [source.page_lines(p) for p in doc]
     zones.mark_running_header(all_lines, heights)
@@ -310,7 +309,6 @@ def build(entry, root):
             "outils": [f"pymupdf {pymupdf.VersionBind}"],
             **styles.as_dict(),
             "decalage_pages": offset,
-            **({"gabarit": gabarit_nom} if gabarit_nom != "defaut" else {}),
             **({"profil": profil_change} if profil_change else {}),
         },
         "verification": {"statut": statut, "controles": checks},

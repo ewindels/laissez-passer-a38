@@ -144,7 +144,7 @@ def _ref_read(base, f):
     return open(p).read() if os.path.exists(p) else None
 
 
-def _rows_diff(old, new, label, out, limit):
+def _rows_diff(old, new, label, out):
     if old == new:
         return
     if len(old) == len(new):
@@ -224,7 +224,7 @@ def _diff_tableau(label, ta, tb, out, counts):
         if k == "valeurs" and ta.get("lignes") != tb.get("lignes"):
             continue  # reflet des cellules : le changement de `lignes` le dit déjà
         if k in ("lignes", "en_tetes") and isinstance(ta.get(k), list) and isinstance(tb.get(k), list):
-            _rows_diff(ta[k], tb[k], k, sub, None)
+            _rows_diff(ta[k], tb[k], k, sub)
         elif ta.get(k) != tb.get(k):
             sub.append(f"    {k} : {_short(ta.get(k), 90)} -> {_short(tb.get(k), 90)}")
     if sub:
@@ -375,22 +375,10 @@ def catalogue_ajouter(root, new_id, from_id):
 
 # ---------------------------------------------------------------- cibles
 
-ROW_PATH = re.compile(r"^lignes\[(\d+)\]\[(\d+)\](.*)$")
-
 
 def _ok(e, blocks, records):
-    """La cible existe, et son champ aussi s'il y en a un."""
-    from .corrections import _root, get_path, parse_path
-    target = signalements._target(e, blocks, records)[0]
-    if target is None:
-        return False
-    if "champ" in e:
-        try:
-            toks = parse_path(e["champ"])
-            get_path(_root(target, toks), toks)
-        except (KeyError, IndexError, TypeError, ValueError):
-            return False
-    return True
+    """La cible existe."""
+    return signalements._target(e, blocks, records)[0] is not None
 
 
 def _unique_passage(text, blocks, kind):
@@ -404,31 +392,19 @@ def _unique_passage(text, blocks, kind):
 
 
 def stabiliser(e, blocks, records):
-    """Récrit un signalement avec une cible qui survit à une renumérotation, si elle passe toujours.
-
-    - rangée d'un tableau : `lignes[15][3]` devient `lignes[0=Total][3]` ;
-    - paragraphe, titre ou note désigné par son identifiant : `bloc` devient `trouver` + `type`.
-    """
-    from .coquilles import _row_path
+    """Récrit un signalement avec une cible qui survit à une renumérotation, si elle passe toujours :
+    pour un paragraphe, titre ou note désigné par son identifiant, `bloc` devient `trouver` + `type`."""
     if "bloc" not in e:
         return e
     b = next((x for x in blocks if x["id"] == e["bloc"]), None)
-    if b is None:
+    if b is None or b["type"] == "tableau" or not b.get("texte"):
+        return e
+    chunk = _unique_passage(b["texte"], blocks, b["type"])
+    if not chunk:
         return e
     new = dict(e)
-    m = ROW_PATH.match(e.get("champ", ""))
-    if b["type"] == "tableau" and m:
-        i, j, rest = int(m.group(1)), int(m.group(2)), m.group(3)
-        rows = b["tableau"]["lignes"]
-        if i < len(rows):
-            path = _row_path(rows, i, j)
-            if not path.startswith(f"lignes[{i}]"):
-                new["champ"] = path + rest
-    elif b["type"] != "tableau" and b.get("texte"):
-        chunk = _unique_passage(b["texte"], blocks, b["type"])
-        if chunk:
-            new.pop("bloc")
-            new = {"trouver": chunk, "type": b["type"], **new}
+    new.pop("bloc")
+    new = {"trouver": chunk, "type": b["type"], **new}
     return new if _ok(new, blocks, records) else e
 
 

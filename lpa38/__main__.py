@@ -16,7 +16,7 @@ import time
 from . import admission, collection, depot, outils, rapprochements, series, signalements, sortie, structure
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
-from .parseur import gabarits, source
+from .parseur import source
 from .series import credits_budgetaires as cb
 from .series import depenses_fiscales as df
 from .series import indicateurs as ind
@@ -707,12 +707,6 @@ def main(argv=None):
             if not ids:
                 sys.exit(f"aucun document touché par la passe : {', '.join(sorted(noms))}")
             return ids
-        if getattr(a, "gabarit", None):
-            nom = a.gabarit
-            if nom not in gabarits.GABARITS:
-                sys.exit(f"gabarit inconnu : {nom} (connus : {', '.join(gabarits.GABARITS)})")
-            return [i for i, e in cat.items()
-                    if gabarits.nom_gabarit(e, collection.get(e.get("parseur"))) == nom]
         if getattr(a, "repere", False):
             return [i for i, e in cat.items() if e.get("repere")]
         return a.doc_ids or list(cat)
@@ -728,7 +722,6 @@ def main(argv=None):
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     c.add_argument("--passe", action="append", metavar="nom",
                    help="seulement les documents où cette passe a agi (répétable ou séparé par virgules)")
-    c.add_argument("--gabarit", metavar="nom", help="seulement les documents de ce gabarit")
     c = cmd("ingerer", "fait entrer des documents sans agent : catalogue (sur le modèle de l'édition "
             "construite la plus proche), construction, statut ; puis dit s'il faut un agent. "
             "Une collection : plf-{2006..2019}-vm-t2", cmd_ingerer, "+")
@@ -760,7 +753,6 @@ def main(argv=None):
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     c.add_argument("--passe", action="append", metavar="nom",
                    help="seulement les documents où cette passe a agi")
-    c.add_argument("--gabarit", metavar="nom", help="seulement les documents de ce gabarit")
     c = cmd("accepter", "garde la sortie actuelle comme état accepté, contre lequel diff-corpus compare "
             "jusqu'à la prochaine publication (après relecture de diff-corpus)",
             tous(lambda es, a: cmd_accepter(es)), "*")
