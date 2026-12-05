@@ -9,9 +9,10 @@ from ...parseur.texte import norm_text
 
 
 def controles(entry, records, blocks, root):
-    """Les contrôles de la collection, sous la forme (contrôle, clé dans controles.json, détails)."""
+    """Les contrôles de la collection : liste de {controle, cle, details, mesure}."""
     check, ecarts = coherence_chiffrages(records, blocks, signalements.reconnus(entry["id"], root))
-    return [(check, "chiffrages", ecarts)]
+    mesure = (sum(1 for e in ecarts if not e.get("reconnu")), len(records))
+    return [{"controle": check, "cle": "chiffrages", "details": ecarts, "mesure": mesure}]
 
 
 CHIFFRAGE_HEADER = re.compile(r"(?i)chiffrage\D*((?:19|20)\d\d)")

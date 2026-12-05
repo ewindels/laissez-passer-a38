@@ -381,9 +381,9 @@ NOM = "coherence-sommaire"
 
 
 def controles(entry, records, blocks, root):
-    """Les contrôles de la collection, sous la forme (contrôle, clé dans controles.json, détails)."""
-    check, ecarts = coherence_sommaire(records, blocks, signalements.reconnus(entry["id"], root))
-    return [(check, "sommaire", ecarts)]
+    """Les contrôles de la collection : liste de {controle, cle, details, mesure}."""
+    check, details = coherence_sommaire(records, blocks, signalements.reconnus(entry["id"], root))
+    return [{"controle": check, "cle": "sommaire", "details": details, "mesure": tuple(details["mesure"])}]
 
 
 def coherence_sommaire(records, blocks, known=()):

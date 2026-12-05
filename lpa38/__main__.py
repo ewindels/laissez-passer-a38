@@ -17,11 +17,6 @@ from . import admission, collection, depot, outils, rapprochements, series, sign
 from .build import build
 from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
 from .parseur import source
-from .series import credits_budgetaires as cb
-from .series import depenses_fiscales as df
-from .series import indicateurs as ind
-from .series import indicateurs_performance as ip
-from .series import recettes_fiscales as rf
 from .site import build_site
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -582,59 +577,11 @@ def cmd_accepter(entries):
 
 def cmd_series(a, cat):
     """Recalcule les séries ; avec --anomalies, liste ce que leur construction fait apparaître."""
-    eds = df.charger(cat, doc_dir, load_output)
-    ref = series.referentiel(ROOT, df.REFERENTIEL, df.LISTES)
-    iref = ind.charger_referentiel(ROOT)
-    mesures, points, etats, anomalies = df.construire(eds, ref, ind.cle_mission(iref))
-    sans_objet = df.reconnaitre(anomalies, ref)
-    for e in eds:
-        e["path"] = doc_dir(cat[e["id"]])
-    aggr = ind.construire(eds, points, iref)
-    ind.lignes_impot_des_etats(etats, eds, iref, aggr["depenses-fiscales-par-impot"][0])
-    eval_eds = df.charger_evaluations(cat, doc_dir)
-    evaluations = df.lier_evaluations(mesures, etats, eval_eds)
-    out = df.ecrire(ROOT, eds, mesures, points, etats, evaluations, eval_eds)
-    sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
-    print(f"{os.path.relpath(out, ROOT)} : {len(mesures)} mesure(s), {len(points)} point(s), "
-          f"{len(etats)} état(s), {len(evaluations)} lien(s) d'évaluation ({len(eval_eds)} EP), {len(eds)} édition(s)")
-    if sans_preuve:
-        print("  nature sans preuve trouvée dans : " + ", ".join(sans_preuve))
-    if sans_objet:
-        print("  écarts reconnus sans objet (à retirer du référentiel) : "
-              + ", ".join(" ".join(str(x) for x in k) for k in sans_objet))
-    for serie, (ents, pts, an, meta) in aggr.items():
-        d = ind.ecrire(ROOT, serie, ents, pts, meta)
-        ouv = collections.Counter(a["type"] for a in an if not a.get("reconnu"))
-        print(f"{os.path.relpath(d, ROOT)} : {len(ents)} entité(s), {len(pts)} point(s) ; anomalies : "
-              + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
-              + f" ; reconnues {sum(1 for a in an if a.get('reconnu'))}")
-        anomalies = anomalies + an
-    isans = ind.sans_objet(iref)
-    if isans:
-        print("  écarts reconnus sans objet (indicateurs, à retirer du référentiel) : "
-              + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
-    nom = series.referentiel(ROOT, series.NOMENCLATURE, ("programmes",))
-    for mod, construire in ((ip, lambda e, r: ip.construire(e, r, nom, ind.cle_mission(iref))),
-                            (cb, lambda e, r: cb.construire(e, r, nom, ind.cle_mission(iref))),
-                            (rf, rf.construire)):
-        s_eds = mod.charger(cat, doc_dir)
-        if not s_eds:
-            continue
-        s_ref = series.referentiel(ROOT, mod.REFERENTIEL, mod.LISTES)
-        s_ents, s_pts, s_etats, s_an, s_meta = construire(s_eds, s_ref)
-        s_sans = mod.reconnaitre(s_an, s_ref)
-        s_out = mod.ecrire(ROOT, s_ents, s_pts, s_etats, s_meta)
-        ouv = collections.Counter(x["type"] for x in s_an if not x.get("reconnu") and x["type"] != "revision-forte")
-        print(f"{os.path.relpath(s_out, ROOT)} : {len(s_ents)} entité(s), {len(s_pts)} point(s), "
-              f"{len(s_etats)} état(s), {len(s_eds)} édition(s) ; anomalies : "
-              + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
-              + f" ; reconnues {sum(1 for x in s_an if x.get('reconnu'))}")
-        if s_sans:
-            print(f"  écarts reconnus sans objet ({mod.SERIE}) : "
-                  + "; ".join(" ".join(str(x) for x in k if x) for k in s_sans))
-        anomalies = anomalies + s_an
+    messages, anomalies = series.construire_toutes(ROOT, cat, doc_dir, load_output)
+    for m in messages:
+        print(m)
     if a.serie:
-        anomalies = [x for x in anomalies if x.get("serie", df.SERIE) == a.serie]
+        anomalies = [x for x in anomalies if x["serie"] == a.serie]
     info = {"revision-forte", "rupture-regle"}
     ouvertes = [a for a in anomalies if not a.get("reconnu") and a["type"] not in info]
     par_type = collections.Counter(a["type"] for a in ouvertes)
@@ -645,7 +592,7 @@ def cmd_series(a, cat):
         t, limit = a.type, a.max
         sel = [x for x in anomalies if (x["type"] == t if t else x in ouvertes)]
         for a in sel[:limit]:
-            head = (a["serie"] + " " if a.get("serie") else "") + (a.get("cle") or a.get("numero") or "")
+            head = f"{a['serie']} " + (a.get("cle") or a.get("numero") or "")
             where = " ".join(str(a[k]) for k in ("annee", "millesime", "avant", "apres", "edition") if k in a)
             print(f"  [{a['type']}] {head} {where} : {a['constat']}")
         if len(sel) > limit:

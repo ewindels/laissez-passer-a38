@@ -31,6 +31,37 @@ ADRESSE = "entites/<clé encodée comme par encodeURIComponent>.json"  # servie,
 SEUIL_INTITULE = 0.5  # en deçà, deux intitulés d'une même clé ne se ressemblent plus
 PAP_RAP = "pap-rap@2006"
 NOMENCLATURE = os.path.join("referentiels", "entites", "nomenclature-budgetaire.json")
+SERIES = (
+    "depenses-fiscales",
+    "depenses-fiscales-par-impot",
+    "depenses-fiscales-par-mission",
+    "depenses-fiscales-par-fiabilite",
+    "depenses-fiscales-plus-couteuses",
+    "indicateurs-performance",
+    "credits-budgetaires",
+    "recettes-fiscales",
+)
+
+
+def anomalie(serie, type_, constat, **champs):
+    """Forme commune d'une anomalie de série (`serie`, `type`, champs de localisation, `constat`)."""
+    return {"serie": serie, "type": type_, **champs, "constat": constat}
+
+
+def editions_collection(cat, doc_dir, collection, fichier, lire):
+    """Les éditions construites d'une collection qui portent `fichier`, triées par millésime :
+    [{id, millesime, …}] complété par `lire(entry, out)` (None écarte l'édition)."""
+    eds = []
+    for e in cat.values():
+        if e.get("collection") != collection or not e.get("millesime"):
+            continue
+        out = doc_dir(e)
+        if not os.path.exists(os.path.join(out, fichier)):
+            continue
+        lu = lire(e, out)
+        if lu is not None:
+            eds.append({"id": e["id"], "millesime": e["millesime"], **lu})
+    return sorted(eds, key=lambda x: (x["millesime"], x["id"]))
 
 
 def referentiel(root, chemin, listes=()):
@@ -246,6 +277,87 @@ def ecrire(d, meta, entites, points, etats=None, liens=None):
         if fn not in ("serie.json", ENTITES, OCTETS, POINTS):
             os.remove(os.path.join(d, fn))
     return d
+
+
+def constructeurs():
+    """Les modules constructeurs des séries principales, indexés par nom de série."""
+    from . import credits_budgetaires, depenses_fiscales, indicateurs_performance, recettes_fiscales
+    return {
+        depenses_fiscales.SERIE: depenses_fiscales,
+        indicateurs_performance.SERIE: indicateurs_performance,
+        credits_budgetaires.SERIE: credits_budgetaires,
+        recettes_fiscales.SERIE: recettes_fiscales,
+    }
+
+
+def construire_toutes(root, cat, doc_dir, load_output):
+    """Recalcule toutes les séries dans `series/`. Rend `(messages, anomalies)`."""
+    from . import credits_budgetaires as cb
+    from . import depenses_fiscales as df
+    from . import indicateurs as ind
+    from . import indicateurs_performance as ip
+    from . import recettes_fiscales as rf
+
+    messages = []
+    eds = df.charger(cat, doc_dir, load_output)
+    ref = referentiel(root, df.REFERENTIEL, df.LISTES)
+    iref = ind.charger_referentiel(root)
+    cle_mission = ind.cle_mission(iref)
+    mesures, points, etats, anomalies = df.construire(eds, ref, cle_mission)
+    sans_objet = df.reconnaitre(anomalies, ref)
+    for e in eds:
+        e["path"] = doc_dir(cat[e["id"]])
+    aggr = ind.construire(eds, points, iref)
+    ind.lignes_impot_des_etats(etats, eds, iref, aggr["depenses-fiscales-par-impot"][0])
+    eval_eds = df.charger_evaluations(cat, doc_dir)
+    evaluations = df.lier_evaluations(mesures, etats, eval_eds)
+    out = df.ecrire(root, eds, mesures, points, etats, evaluations, eval_eds)
+    sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
+    messages.append(
+        f"{os.path.relpath(out, root)} : {len(mesures)} mesure(s), {len(points)} point(s), "
+        f"{len(etats)} état(s), {len(evaluations)} lien(s) d'évaluation ({len(eval_eds)} EP), {len(eds)} édition(s)"
+    )
+    if sans_preuve:
+        messages.append("  nature sans preuve trouvée dans : " + ", ".join(sans_preuve))
+    if sans_objet:
+        messages.append("  écarts reconnus sans objet (à retirer du référentiel) : "
+                        + ", ".join(" ".join(str(x) for x in k) for k in sans_objet))
+    for serie, (ents, pts, an, meta) in aggr.items():
+        d = ind.ecrire(root, serie, ents, pts, meta)
+        ouv = Counter(a["type"] for a in an if not a.get("reconnu"))
+        messages.append(
+            f"{os.path.relpath(d, root)} : {len(ents)} entité(s), {len(pts)} point(s) ; anomalies : "
+            + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
+            + f" ; reconnues {sum(1 for a in an if a.get('reconnu'))}"
+        )
+        anomalies = anomalies + an
+    isans = ind.sans_objet(iref)
+    if isans:
+        messages.append("  écarts reconnus sans objet (indicateurs, à retirer du référentiel) : "
+                        + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
+    nom = referentiel(root, NOMENCLATURE, ("programmes",))
+    for mod, construire in ((ip, lambda e, r: ip.construire(e, r, nom, cle_mission)),
+                            (cb, lambda e, r: cb.construire(e, r, nom, cle_mission)),
+                            (rf, rf.construire)):
+        s_eds = mod.charger(cat, doc_dir)
+        if not s_eds:
+            continue
+        s_ref = referentiel(root, mod.REFERENTIEL, mod.LISTES)
+        s_ents, s_pts, s_etats, s_an, s_meta = construire(s_eds, s_ref)
+        s_sans = mod.reconnaitre(s_an, s_ref)
+        s_out = mod.ecrire(root, s_ents, s_pts, s_etats, s_meta)
+        ouv = Counter(x["type"] for x in s_an if not x.get("reconnu") and x["type"] != "revision-forte")
+        messages.append(
+            f"{os.path.relpath(s_out, root)} : {len(s_ents)} entité(s), {len(s_pts)} point(s), "
+            f"{len(s_etats)} état(s), {len(s_eds)} édition(s) ; anomalies : "
+            + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
+            + f" ; reconnues {sum(1 for x in s_an if x.get('reconnu'))}"
+        )
+        if s_sans:
+            messages.append(f"  écarts reconnus sans objet ({mod.SERIE}) : "
+                            + "; ".join(" ".join(str(x) for x in k if x) for k in s_sans))
+        anomalies = anomalies + s_an
+    return messages, anomalies
 
 
 def _parquet(path, points):

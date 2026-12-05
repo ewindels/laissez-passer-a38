@@ -56,14 +56,13 @@ def _detect_mission(blocks):
     return None
 
 
-def enregistrements(blocks, doc_id, warnings):
-    """Aucun enregistrement : la mission, que les schémas ne lisent pas, sur les tableaux qu'ils ont lus."""
+def enrichir_tableaux(blocks, entry):
+    """Ajoute la mission, lue en tête du document, sur les tableaux nommés par les schémas de famille."""
     mission = _detect_mission(blocks)
     if mission:
         for b in blocks:
             if b["type"] == "tableau" and (b["tableau"].get("famille") or {}).get("nom") in SCHEMAS:
                 b["tableau"]["famille"]["mission"] = mission
-    return []
 
 
 def couverture(blocks, known=()):
@@ -87,6 +86,6 @@ def couverture(blocks, known=()):
 
 
 def controles(entry, records, blocks, root):
-    """Contrôles de la collection PAP/RAP."""
+    """Contrôles de la collection PAP/RAP : liste de {controle, cle, details, mesure}."""
     check, details = couverture(blocks, signalements.reconnus(entry["id"], root))
-    return [(check, "indicateurs", details)]
+    return [{"controle": check, "cle": "indicateurs", "details": details, "mesure": tuple(details["mesure"])}]

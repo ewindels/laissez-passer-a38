@@ -225,6 +225,8 @@ def build(entry, root):
     # les schémas de famille du parseur (`schemas.py`), lus sur la structure : `famille` sur leurs tableaux
     for sch in schemas.du_parseur(entry.get("parseur"), root):
         schemas.appliquer(sch, blocks, entry["id"])
+    if hasattr(parser, "enrichir_tableaux"):
+        parser.enrichir_tableaux(blocks, entry)
     if hasattr(parser, "enregistrements"):
         # Enregistrements tirés des blocs, après les corrections : ils renvoient aux blocs publiés.
         records.extend(parser.enregistrements(blocks, entry["id"], warnings))
@@ -257,10 +259,11 @@ def build(entry, root):
     checks.append(titres_check)
     entetes_check, entetes_mesure = controles.en_tete_tableaux(blocks)
     checks.append(entetes_check)
-    details_parseur = {}
-    for check, key, details in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
-        checks.append(check)
-        details_parseur[key] = details
+    details_parseur, mesures_parseur = {}, {}
+    for res in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
+        checks.append(res["controle"])
+        details_parseur[res["cle"]] = res["details"]
+        mesures_parseur[res["controle"]["nom"]] = tuple(res["mesure"])
     sig_check, sig_res, sig_lost = signalements.check(sigs, blocks, records)
     checks.append(sig_check)
     known_pages = {p for k in reconnus if k["controle"] == "pagination"
@@ -273,10 +276,7 @@ def build(entry, root):
         "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts if not e.get("reconnu")}), sum(1 for b in blocks if b["type"] == "tableau")),
         "intertitres-numerotes": titres_mesure,
         "en-tete-tableaux": entetes_mesure,
-        "coherence-chiffrages": (len([e for e in details_parseur.get("chiffrages", []) if not e.get("reconnu")]),
-                                 len(records)),
-        "coherence-sommaire": tuple(details_parseur.get("sommaire", {}).get("mesure", (0, 0))),
-        "couverture-indicateurs": tuple(details_parseur.get("indicateurs", {}).get("mesure", (0, 0))),
+        **mesures_parseur,
     }
     statut, acc_check = admission.statut(checks, mesures)
     if acc_check:

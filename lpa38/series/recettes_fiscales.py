@@ -460,7 +460,7 @@ def construire(eds, ref):
                     "avant": ma,
                     "apres": mb,
                     "edition": edb,
-                    "sim": round(sim, 2),
+                    "similarite": round(sim, 2),
                     "constat": f"« {ta[:65]} » ({ma}) puis « {tb[:65]} » ({mb}) ; sim={sim:.2f}",
                 })
 

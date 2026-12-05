@@ -6,8 +6,9 @@ Il fournit :
 - `parse_page(page, lines, styles, heading_stack, warnings, etat=None)` : les blocs et les enregistrements
   d'une page de fiches (inutile si `is_card_page` est toujours faux). `heading_stack` est la pile des titres en cours (`parseur.titres.push_heading`), `etat` un dictionnaire propre au document.
 Et, si le parseur en a besoin :
-- `controles(entry, records, blocks, root)` : ses contrôles, en liste de (contrôle, clé, détails) ;
-  les détails vont dans `controles.json` sous la clé ;
+- `controles(entry, records, blocks, root)` : ses contrôles, en liste de dictionnaires
+  `{"controle": check, "cle": cle, "details": details, "mesure": (ouverts, total)}` ;
+  les détails vont dans `controles.json` sous la clé et la mesure alimente l'admission ;
 - `site(dossier, meta, records)` : ses pages du site (données, CSV), dans le dossier du document.
 - `CHAMPS_STABLES` : {nom: fonction (fiche, millésime) → valeur comparable ou None}, les champs
   qui changent rarement d'une édition à l'autre (contrôle `rapprochement-editions`,
@@ -18,6 +19,8 @@ Et, si le parseur en a besoin :
 - `references_tables(records, blocks, doc_id)` : complète, après la lecture de toutes les pages,
   les enregistrements à partir des tableaux du document (références lues dans une table de
   correspondance, quand la fiche n'en imprime pas) ;
+- `enrichir_tableaux(blocks, entry)` : complète `famille` sur les tableaux nommés par les schémas
+  de famille (ex. la mission lue en tête d'un PAP/RAP), appelé après `schemas.appliquer` ;
 - `enregistrements(blocks, doc_id, warnings)` : les enregistrements tirés des blocs du parseur
   générique, après les corrections (un document sans page de fiches : évaluations préalables) ;
 - `rederiver(fiche)` : recalcule ce qu'un enregistrement tire d'un champ de fiche, après qu'une

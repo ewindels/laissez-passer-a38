@@ -285,8 +285,8 @@ def construire(eds, ref, cle_mission=None):
             if not n:
                 continue
             if n in seen:
-                anomalies.append({"type": "doublon", "numero": n, "edition": e["id"],
-                                  "constat": "deux fiches sous le même numéro dans l'édition"})
+                anomalies.append(series.anomalie(SERIE, "doublon", "deux fiches sous le même numéro dans l'édition",
+                                                 numero=n, edition=e["id"]))
                 continue
             seen.add(n)
             occ.setdefault(n, []).append((e["millesime"], e["id"], r))
@@ -307,21 +307,26 @@ def construire(eds, ref, cle_mission=None):
             elif motif and k not in annulees:
                 coupe, origine = True, "regle"
             elif motif:
-                anomalies.append({"type": "rupture-annulee", "numero": n, "avant": ma, "apres": mb,
-                                  "constat": f"règle « {motif} », annulée par le référentiel"})
+                anomalies.append(series.anomalie(SERIE, "rupture-annulee",
+                                                 f"règle « {motif} », annulée par le référentiel",
+                                                 numero=n, avant=ma, apres=mb))
             elif diverge(a, b) and k not in annulees and not (_creation(a) and _creation(a) == _creation(b)):
                 # même année de création imprimée des deux côtés : la même mesure, réécrite (recodification)
-                anomalies.append({"type": "rupture-a-verifier", "numero": n, "avant": ma, "apres": mb,
-                                  "sim": round(_sim(a, b), 2),
-                                  "constat": f"« {a.get('intitule', '')[:70]} » puis « {b.get('intitule', '')[:70]} »"})
+                anomalies.append(series.anomalie(
+                    SERIE, "rupture-a-verifier",
+                    f"« {a.get('intitule', '')[:70]} » puis « {b.get('intitule', '')[:70]} »",
+                    numero=n, avant=ma, apres=mb, similarite=round(_sim(a, b), 2),
+                ))
             if coupe:
                 segments.append(cur)
                 cur = {"occ": [], "ruptures": [{"millesime": mb, "numero": n, "origine": origine,
                                                  "pourquoi": motif}]}
                 if origine == "regle":
-                    anomalies.append({"type": "rupture-regle", "numero": n, "avant": ma, "apres": mb,
-                                      "constat": f"{motif} : « {a.get('intitule', '')[:60]} » puis "
-                                                 f"« {b.get('intitule', '')[:60]} »"})
+                    anomalies.append(series.anomalie(
+                        SERIE, "rupture-regle",
+                        f"{motif} : « {a.get('intitule', '')[:60]} » puis « {b.get('intitule', '')[:60]} »",
+                        numero=n, avant=ma, apres=mb,
+                    ))
             cur["occ"].append((mb, idb, b))
         segments.append(cur)
 
@@ -335,9 +340,11 @@ def construire(eds, ref, cle_mission=None):
         old = find(x["ancien"], lambda s: s["occ"][-1][0] < x["millesime"], -1)
         new = find(x["nouveau"], lambda s: s["occ"][0][0] == x["millesime"], 0)
         if not old or not new:
-            anomalies.append({"type": "referentiel-introuvable", "numero": x["nouveau"],
-                              "constat": f"renumérotation {x['ancien']} → {x['nouveau']} en {x['millesime']} : "
-                                         "segment introuvable"})
+            anomalies.append(series.anomalie(
+                SERIE, "referentiel-introuvable",
+                f"renumérotation {x['ancien']} → {x['nouveau']} en {x['millesime']} : segment introuvable",
+                numero=x["nouveau"],
+            ))
             continue
         old["occ"] += new["occ"]
         old["ruptures"] += new["ruptures"]
@@ -371,8 +378,10 @@ def construire(eds, ref, cle_mission=None):
                 dec = num in by_m[m]["declassees"]
                 trous.append({"millesime": m, "declassee": dec})
                 if not dec:
-                    anomalies.append({"type": "trou", "cle": cle, "numero": num, "millesime": m,
-                                      "constat": f"absente de {by_m[m]['id']}, présente avant et après"})
+                    anomalies.append(series.anomalie(
+                        SERIE, "trou", f"absente de {by_m[m]['id']}, présente avant et après",
+                        cle=cle, numero=num, millesime=m,
+                    ))
         numeros = []
         for m, _, r in o:
             if numeros and numeros[-1]["numero"] == r["numero"]:
@@ -432,8 +441,10 @@ def construire(eds, ref, cle_mission=None):
                     p["perimetre"] = "modalite-calcul"
                 points.append(p)
                 if c.get("etat") == "autre":
-                    anomalies.append({"type": "etat-autre", "cle": cle, "numero": r["numero"], "edition": ed,
-                                      "annee": a, "constat": f"valeur imprimée « {c.get('brut')} » non reconnue"})
+                    anomalies.append(series.anomalie(
+                        SERIE, "etat-autre", f"valeur imprimée « {c.get('brut')} » non reconnue",
+                        cle=cle, numero=r["numero"], edition=ed, annee=a,
+                    ))
             b = point_beneficiaires(r, m, by_m[m]["beneficiaires_lue"])
             if b is not None:
                 a, etat_b, valeur, brut, unite = b
@@ -446,8 +457,10 @@ def construire(eds, ref, cle_mission=None):
                     points[-1]["perimetre"] = "modalite-calcul"
                 etats[-1]["categorie_beneficiaires"] = categorie(unite)
                 if etat_b == "autre":
-                    anomalies.append({"type": "etat-autre", "cle": cle, "numero": r["numero"], "edition": ed,
-                                      "annee": a, "constat": f"bénéficiaires « {brut} » non reconnus"})
+                    anomalies.append(series.anomalie(
+                        SERIE, "etat-autre", f"bénéficiaires « {brut} » non reconnus",
+                        cle=cle, numero=r["numero"], edition=ed, annee=a,
+                    ))
     points.sort(key=lambda p: (p["cle"], p["grandeur"] != "cout", p["annee"] if isinstance(p["annee"], int) else 0,
                                p["millesime"]))
 
@@ -466,12 +479,14 @@ def aberrants(points, facteur=10, plancher=5):
     - `revision-forte` : la fiche est cohérente avec elle-même ; c'est l'édition qui révise toute son
       estimation (vérifié sur le PDF pour toutes celles des PLF 2006 à 2026). Le fond : pour information.
     """
-    return [{"type": "aberrant" if isoles else "revision-forte", "cle": cle, "annee": a, "rapport": rapport,
-             "points": [{"edition": p["edition"], "nature": p["nature"], "brut": p["brut"],
-                         "source": p["source"], "isole": p in isoles} for p in ps],
-             "constat": " ; ".join(f"{p['millesime']} {p['nature'] or '?'} {p['brut']}"
-                                   + (" (isolé)" if p in isoles else "") for p in ps)}
-            for cle, a, ps, isoles, rapport in series.ecarts_facteur(points, facteur, plancher)]
+    return [series.anomalie(
+        SERIE, "aberrant" if isoles else "revision-forte",
+        " ; ".join(f"{p['millesime']} {p['nature'] or '?'} {p['brut']}"
+                   + (" (isolé)" if p in isoles else "") for p in ps),
+        cle=cle, annee=a, rapport=rapport,
+        points=[{"edition": p["edition"], "nature": p["nature"], "brut": p["brut"],
+                 "source": p["source"], "isole": p in isoles} for p in ps],
+    ) for cle, a, ps, isoles, rapport in series.ecarts_facteur(points, facteur, plancher)]
 
 
 def renumerotations_candidates(mesures, by_m, millesimes, ref, occ):
@@ -505,11 +520,12 @@ def renumerotations_candidates(mesures, by_m, millesimes, ref, occ):
             same_title = norm_text(a.get("intitule") or "") == norm_text(b.get("intitule") or "")
             sim = _sim(a, b)
             if same_title or (_refs(a) & _refs(b) and _refs(a) == _refs(b) and sim >= 0.6):
-                out.append({"type": "renumerotation-candidate", "ancien": a["numero"], "nouveau": b["numero"],
-                            "millesime": p, "sim": round(sim, 2),
-                            "declassee": a["numero"] in by_m[p]["declassees"],
-                            "constat": f"{o['cle']} finit en {prev}, {m['cle']} commence en {p} : "
-                                       f"« {(b.get('intitule') or '')[:70]} »"})
+                out.append(series.anomalie(
+                    SERIE, "renumerotation-candidate",
+                    f"{o['cle']} finit en {prev}, {m['cle']} commence en {p} : « {(b.get('intitule') or '')[:70]} »",
+                    ancien=a["numero"], nouveau=b["numero"], millesime=p, similarite=round(sim, 2),
+                    declassee=a["numero"] in by_m[p]["declassees"],
+                ))
     return out
 
 
@@ -573,17 +589,10 @@ def entite_article_base(ent):
 
 def charger_evaluations(cat, doc_dir):
     """Les éditions construites de `plf/evaluations-prealables` : [{id, millesime, records}]."""
-    eds = []
-    for e in cat.values():
-        if e.get("collection") != COLLECTION_EP or not e.get("millesime"):
-            continue
-        rp = os.path.join(doc_dir(e), "enregistrements.jsonl")
-        if not os.path.exists(rp):
-            continue
-        with open(rp) as f:
-            records = [json.loads(l) for l in f]
-        eds.append({"id": e["id"], "millesime": e["millesime"], "records": records})
-    return sorted(eds, key=lambda x: x["millesime"])
+    def lire(e, out):
+        with open(os.path.join(out, "enregistrements.jsonl")) as f:
+            return {"records": [json.loads(l) for l in f]}
+    return series.editions_collection(cat, doc_dir, COLLECTION_EP, "enregistrements.jsonl", lire)
 
 
 def lier_evaluations(mesures, etats, eval_eds):
