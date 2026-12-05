@@ -1,0 +1,57 @@
+{
+  "famille": "indicateurs-performance",
+  "titre": "Indicateurs de performance des projets et rapports annuels de performances (PAP, RAP)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Il dit comment le tableau d'un indicateur de performance des PAP et des RAP (2006 à aujourd'hui, niveaux mission et programme) se range en dimensions nommées : une rangée par ligne du tableau (le sous-indicateur, son unité, l'atteinte de la cible aux RAP récents), une colonne par valeur datée (l'année, la nature imprimée dans l'en-tête, la référence d'édition). Ce qui ne se lit pas dans le tableau (l'indicateur et son numéro, dans le titre au-dessus ; l'objectif, le programme, le niveau, par les titres de la partie ; le point de vue) et ce que vaut une cellule (un nombre, une durée, « nd », un seuil, une précision imprimée autour du nombre) restent dans la série du même nom (lpa38/series/indicateurs_performance.py). Voir docs/format.md, section 7.",
+  "parseurs": ["pap-rap@2006"],
+  "auteur": "agent",
+  "date": "2026-12-05",
+  "source": [
+    "plf-2006-pap-defense#p017-t097",
+    "plf-2015-pap-defense#p010-t538",
+    "plr-2008-rap-recherche#p043-t262",
+    "plr-2024-rap-defense#p012-t226",
+    "plf-2026-pap-recherche#p013-t160"
+  ],
+  "formes": [
+    {
+      "nom": "indicateur",
+      "sens": "Une colonne « Unité » parmi les trois premières, suivie de colonnes datées ou de cible : [Sous-indicateur ·] Unité · Réalisation N-2 · Réalisation N-1 · Prévision PAP N · Prévision actualisée N · Cible ; aux RAP récents, · Atteinte de la cible. Quand l'unité est la première colonne, la rangée n'a pas de libellé : c'est l'indicateur lui-même, dont le titre est au-dessus du tableau. L'année d'une colonne est celle que son libellé imprime hors de la mention de référence (« Prévision PAP 2025 » n'a pas d'année) ; une colonne qui n'imprime ni nature ni année n'est pas lue.",
+      "reconnaitre": {"libelles": "^(?:[^|]*\\|){0,2}unites?\\|(?:[^|]*\\|)*[^|]*(?:\\b(?:19|20)\\d{2}\\b|cible)"},
+      "libelle": "intitule",
+      "libelle_brut": true,
+      "rangees": "toutes",
+      "lus": {"reference": "\\b(PAP\\s+20\\d{2}|PAP|mi\\s+20\\d{2}|LFI\\s+20\\d{2})\\b"},
+      "colonnes": [
+        {"motif": "^unites?$", "dimension": "unite"},
+        {"motif": "atteinte.*cible|cible.*atteinte", "dimension": "atteinte_cible"},
+        {"motif": "cible", "grandeur": "valeur", "nature": "cible", "exercice": "imprime"},
+        {"motif": "^(?=.*prevision)(?=.*actualis|(?:(?!\\bpap\\b|\\blfi\\s+20\\d{2}\\b).)*\\bmi\\s+20\\d{2}\\b)",
+         "grandeur": "valeur", "nature": "prevision-actualisee", "exercice": "imprime"},
+        {"motif": "prevision", "grandeur": "valeur", "nature": "prevision", "exercice": "imprime"},
+        {"motif": "^(?=.*provisoire)(?=.*(?:realisation|\\brealisatio n\\b|realise|resultat))",
+         "grandeur": "valeur", "nature": "realisation-provisoire", "exercice": "imprime"},
+        {"motif": "realisation|\\brealisatio n\\b|realise|resultat", "grandeur": "valeur", "nature": "realisation",
+         "exercice": "imprime"},
+        {"motif": "\\b(?:19\\d{2}|(?<!\\bpap )(?<!\\blfi )(?<!\\bmi )20\\d{2})\\b", "grandeur": "valeur",
+         "exercice": "imprime"}
+      ]
+    }
+  ],
+  "champs": [
+    ["doc", "string", "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"],
+    ["tableau", "string", "identifiant du tableau dans le document"],
+    ["rangee", "integer", "rang de la rangée dans les lignes du tableau"],
+    ["colonne", "integer", "rang de la colonne"],
+    ["forme", "string", "la forme du tableau dans la famille : indicateur"],
+    ["mission", "string", "la mission telle que le document la nomme"],
+    ["intitule", "string", "le libellé imprimé de la rangée (le sous-indicateur), vide quand le tableau n'a pas de colonne de libellés : c'est alors l'indicateur, dont le titre est au-dessus du tableau"],
+    ["unite", "string", "l'unité imprimée sur la rangée (« % », « nombre », « jours »)"],
+    ["atteinte_cible", "string", "aux RAP récents, l'atteinte de la cible imprimée sur la rangée (« Cible atteinte », « Amélioration »…)"],
+    ["grandeur", "string", "valeur"],
+    ["exercice", "integer", "l'année de la valeur, imprimée dans le libellé de la colonne hors de la mention de référence ; vide sinon (« Cible », « Prévision PAP 2025 »)"],
+    ["nature", "string", "realisation, realisation-provisoire, prevision, prevision-actualisee ou cible, quand l'en-tête l'imprime"],
+    ["reference", "string", "l'édition de référence imprimée dans l'en-tête (« PAP 2025 », « mi 2008 », « LFI 2008 »)"],
+    ["montant", "number", "la valeur, quand la cellule n'imprime qu'un nombre ; vide sinon (la série lit aussi les pourcentages, les durées et les précisions)"],
+    ["etat", "string", "vide pour un nombre ; sinon nc, nd ou neant"]
+  ]
+}

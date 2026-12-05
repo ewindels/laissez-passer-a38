@@ -1,5 +1,15 @@
 """Série `indicateurs-performance` : suivi des sous-indicateurs de performance (PAP et RAP).
 
+Recalculée à partir des tableaux que le schéma `indicateurs-performance` a nommés (`famille`, dans
+`tableaux.jsonl` de `corpus/`) : ses rangées (sous-indicateur, unité, atteinte de la cible) et ses colonnes
+(année, nature, référence). Ce que le tableau ne dit pas se lit ici, dans les blocs de l'édition
+(`indicateurs`) : l'indicateur (numéro, intitulé, point de vue) dans le titre au-dessus du tableau, le niveau
+(mission ou programme), le programme et l'objectif dans les titres de la partie, les blocs de précisions
+méthodologiques et d'analyse qui suivent ; la mission, sur le tableau (`famille.mission`, ajoutée par le
+parseur `pap_rap`). Ce que vaut une cellule aussi (`_parse_valeur`) : un nombre, une durée, un état (« nd »,
+« sans objet »…), une précision imprimée autour du nombre. Le même lecteur sert le contrôle
+`couverture-indicateurs` de la construction (`couverture`).
+
 Chaque sous-indicateur reçoit une clé stable (`ind:<programme|mission>:<slug>`) qui permet de
 suivre ses prévisions/cibles (PAP) et ses réalisations (RAP) d'une édition à l'autre, sur les
 mêmes clés de mission (`mission:<slug>`) et de programme (`programme:PNNN`) que les dépenses
@@ -20,9 +30,15 @@ import os
 import re
 from collections import Counter, defaultdict
 
-from .. import series
+from .. import schemas, series
+from ..collection import pap_rap
 
 SERIE = "indicateurs-performance"
+SCHEMA = "indicateurs-performance"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+NOM_COUVERTURE = "couverture-indicateurs"
+HORS_TEXTE = pap_rap.HORS_TEXTE
+PROG_RE = pap_rap.PROG_RE
 REFERENTIEL = "referentiels/entites/correspondances-indicateurs-performance.json"
 NOMENCLATURE = "referentiels/entites/nomenclature-budgetaire.json"
 PARSEUR = "pap-rap@2006"
@@ -30,6 +46,609 @@ SEUIL_MOTIF_NON_LU = 5
 
 _ANNEE_MOTIF_RE = re.compile(r"\b(?:19|20)\d{2}\b")
 _NUM_MOTIF_RE = re.compile(r"\d+(?:[\s\u00a0\u202f]\d+)*(?:[.,]\d+)?")
+
+# Sections et hiérarchie
+MISSION_PERF_RE = re.compile(
+    r"(?:objectifs\s+et\s+)?indicateurs\s+(?:les\s+plus\s+repr[ée]sentatifs\s+)?de\s+la\s+mission",
+    re.I,
+)
+PERF_DEBUT_RE = re.compile(r"^\s*objectifs\s+et\s+indicateurs(?:\s+de\s+performance)?\s*$", re.I)
+PERF_FIN_RE = re.compile(
+    r"^\s*(?:justification\s+au\s+premier\s+euro|pr[ée]sentation\s+des\s+cr[ée]dits|"
+    r"op[ée]rateurs\b|analyse\s+des\s+co[ûu]ts|r[ée]capitulation\s+des\s+cr[ée]dits|"
+    r"pr[ée]sentation\s+(?:du\s+programme|strat[ée]gique)|bilan\s+strat[ée]gique|"
+    r"rappel\s+de\s+la\s+pr[ée]sentation|d[ée]penses\s+fiscales|emplois\s+r[ée]mun[ée]r[ée]s)",
+    re.I,
+)
+
+# Objectifs et indicateurs
+OBJ_SEUL_TXT_RE = re.compile(r"^\s*objectif\s*$", re.I)
+OBJ_RE = re.compile(
+    r"^\s*objectif\s*(?:n°\s*)?(?:([A-Z0-9._-]+(?:\s*\([^)]+\))?)\s*)?(?:[:–\-]\s*|\s+)(.*)$",
+    re.I,
+)
+OBJ_SEUL_RE = re.compile(
+    r"^\s*objectif\s+(?:n°\s*)?([A-Z0-9._-]+(?:\s*\([^)]+\))?)\s*[:–\-]?\s*$",
+    re.I,
+)
+OBJ_FIN_PARA_RE = re.compile(
+    r"\bOBJECTIF\s+(?:[Nn]°\s*)?(\d+(?:\.\d+)?)\s*(?:[:–\-]\s*|\s+)(.+)$"
+)
+IND_RE = re.compile(
+    r"^\s*indicateur\s*(?:mission\s+)?(?:n°\s*)?(?:([A-Z0-9._-]+)\s*)?(?:[:–\-]\s*|\s+)(.*)$",
+    re.I,
+)
+IND_SEUL_RE = re.compile(r"^\s*indicateur\s*$", re.I)
+IND_NUM_SEUL_RE = re.compile(r"^\s*indicateur\s+(?:mission\s+)?(?:n°\s*)?([A-Z0-9._-]+)\s*[:–\-]?\s*$", re.I)
+IND_SUITE_RE = re.compile(r"^\s*([A-Z0-9._-]+)\s*[–\-:]\s*(.+)$")
+IND_FIN_PARA_RE = re.compile(
+    r"\b(?:INDICATEUR\s+(?:mission\s+)?(?:n°\s*)?([A-Z0-9._-]+)\s*(?:[:–\-]\s*|\s+)|Indicateur\s+(?:mission\s+)?(?:([A-Z0-9._-]+)\s*)?:\s*)(.+)$"
+)
+
+PDV_RE = re.compile(
+    r"\(\s*du\s+point\s+de\s+vue\s+(?:du|de\s+l['’])\s*(citoyen|usager|contribuable)\s*\)",
+    re.I,
+)
+REPRIS_PROG_RE = re.compile(r"^(?:P)?(\d{3})[.\-](\d+(?:\.\d+)*)$", re.I)
+
+METHODO_RE = re.compile(
+    r"^\s*(?:pr[ée]cisions\s+m[ée]thodologiques|commentaires\s+techniques|source\s+des\s+donn[ée]es)\b",
+    re.I,
+)
+ANALYSE_RE = re.compile(r"^\s*analyse\s+des\s+r[ée]sultats\b", re.I)
+
+# Valeurs
+NUM_RE = re.compile(r"^([+-]?)\s*(\d[\d\s\u00a0\u202f]*(?:,\s*\d+|\.\d+)?)\s*%?$")
+NUM_MILLE_POINTS_RE = re.compile(r"^([+-]?)\s*(\d{1,3}(?:\.\d{3}){2,})\s*%?$")
+DUREE_RE = re.compile(r"^(\d+)\s*[hH]\s*(\d{2})$")
+SEUIL_RE = re.compile(
+    r"^(?:>=|<=|≥|≤|⩾|⩽|>|<|>\s*ou\s*=|<\s*ou\s*=)\s*[+-]?\s*\d[\d\s\u00a0]*(?:[.,]\d+)?\s*%?$",
+    re.I,
+)
+INTERVALLE_RE = re.compile(
+    r"^(?:entre\s+)?\d[\d\s\u00a0]*(?:[.,]\d+)?\s*(?:-|–|—|à|et)\s*\d[\d\s\u00a0]*(?:[.,]\d+)?\s*%?$",
+    re.I,
+)
+ANNOT_DEBUT_RE = re.compile(r"^\(([^)]+)\)\s+(.+)$")
+ANNOT_PREFIXE_COLON_RE = re.compile(r"^([^:]{1,40}):\s*(.+)$")
+ANNOT_FIN_PAREN_RE = re.compile(r"^(.*?)\s*(\([^)]*\)\)?|\([^)]+)$")
+ANNOT_FIN_ETOILE_TXT_RE = re.compile(r"^(.*\d\s*%?)\s*(\*+\s*\S.*)$")
+ANNOT_FIN_ETOILE_RE = re.compile(r"^(.*?)\s*(\*+)$")
+ANNOT_FIN_PCRD_RE = re.compile(r"^(.*?)\s+((?:actualisation\s+)?\d+[èe]me\s+PCRD\b.*)$", re.I)
+ANNOT_FIN_P_RE = re.compile(r"^(.*\d)\s*([pP])$")
+RENVOI_ANNOT_RE = re.compile(r"^(?:[\s()*]+|\(\s*\d+\s*\))$")
+SEMI_DEF_RE = re.compile(r"\b(?:semi|quasi)[\s-]+definiti")
+
+ETATS_EXACTS = {
+    "nd": "non-determine",
+    "n.d": "non-determine",
+    "n.d.": "non-determine",
+    "non determine": "non-determine",
+    "nc": "non-connu",
+    "n.c": "non-connu",
+    "n.c.": "non-connu",
+    "non connu": "non-connu",
+    "non su": "non-connu",
+    "non disponible": "non-disponible",
+    "sans objet": "sans-objet",
+    "so": "sans-objet",
+    "s.o": "sans-objet",
+    "s.o.": "sans-objet",
+    "-": "sans-objet",
+    "–": "sans-objet",
+    "—": "sans-objet",
+    "valeur non attendue": "sans-objet",
+    "ns": "non-significatif",
+    "n.s": "non-significatif",
+    "n.s.": "non-significatif",
+    "non significatif": "non-significatif",
+    "*": "renvoi",
+    "(*)": "renvoi",
+}
+
+ATTEINTE_MAP = {
+    "cible atteinte": "cible-atteinte",
+    "amelioration": "amelioration",
+    "absence amelioration": "absence-amelioration",
+    "donnee non renseignee": "non-renseignee",
+    "donnee non retenue": "non-retenue",
+}
+
+
+def _extraire_annotations(brut):
+    """Sépare une cellule en (corps, liste d'annotations structurées)."""
+    corps = brut
+    annots = []
+    m = ANNOT_DEBUT_RE.match(corps)
+    if m:
+        annots.append(f"({m.group(1).strip()})")
+        corps = m.group(2).strip()
+    m = ANNOT_PREFIXE_COLON_RE.match(corps)
+    if m and any(ch.isalpha() for ch in m.group(1)):
+        annots.append(m.group(1).strip())
+        corps = m.group(2).strip()
+    fin = []
+    while corps:
+        m = ANNOT_FIN_PAREN_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append(m.group(2).strip())
+            corps = m.group(1).strip()
+            continue
+        m = ANNOT_FIN_ETOILE_TXT_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append(m.group(2).strip())
+            corps = m.group(1).strip()
+            continue
+        m = ANNOT_FIN_ETOILE_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append(m.group(2).strip())
+            corps = m.group(1).strip()
+            continue
+        m = ANNOT_FIN_PCRD_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append(m.group(2).strip())
+            corps = m.group(1).strip()
+            continue
+        m = ANNOT_FIN_P_RE.match(corps)
+        if m and m.group(1).strip():
+            fin.append("p")
+            corps = m.group(1).strip()
+            continue
+        break
+    annots.extend(reversed(fin))
+    return corps, annots
+
+
+def _classifier_precision(annots):
+    """Classe une ou plusieurs annotations de cellule dans le vocabulaire fermé `precision`."""
+    if not annots:
+        return None
+    norm = " ".join(schemas.norm(a) for a in annots)
+    if "simulation" in norm:
+        return "simulation"
+    if "projection" in norm or "prevision" in norm:
+        return "prevision"
+    if "estim" in norm:
+        return "estime"
+    if "provisoire" in norm or any(schemas.norm(a) in ("p", "(p)") for a in annots):
+        return "provisoire"
+    if SEMI_DEF_RE.search(norm):
+        return "semi-definitif"
+    if all(RENVOI_ANNOT_RE.match(a.strip()) for a in annots):
+        return "renvoi"
+    return "autre"
+
+
+def _parse_corps_valeur(texte):
+    """Interprète un corps de valeur sans annotation : (valeur numérique ou None, état ou None)."""
+    m = NUM_RE.match(texte)
+    if m:
+        signe, corps = m.group(1), m.group(2)
+        num_s = re.sub(r"[\s\u00a0\u202f]", "", corps).replace(",", ".")
+        f = float(signe + num_s)
+        val = int(f) if "." not in num_s and f.is_integer() else f
+        return val, "chiffre"
+    m = NUM_MILLE_POINTS_RE.match(texte)
+    if m:
+        signe, corps = m.group(1), m.group(2)
+        return int(signe + corps.replace(".", "")), "chiffre"
+    m = DUREE_RE.match(texte)
+    if m:
+        h, mn = int(m.group(1)), int(m.group(2))
+        if mn < 60:
+            return (h if mn == 0 else round(h + mn / 60, 4)), "chiffre"
+    norm = schemas.norm(texte)
+    if norm in ETATS_EXACTS:
+        return None, ETATS_EXACTS[norm]
+    if SEUIL_RE.match(texte):
+        return None, "seuil"
+    if INTERVALLE_RE.match(texte):
+        return None, "intervalle"
+    return None, None
+
+
+def _parse_valeur(cell):
+    """Interprète une cellule de valeur : (valeur numérique ou None, état, brut, precision)."""
+    brut = " ".join(cell.split())
+    if not brut:
+        return None, "vide", "", None
+    val, etat = _parse_corps_valeur(brut)
+    if etat is not None:
+        return val, etat, brut, None
+    corps, annots = _extraire_annotations(brut)
+    if annots:
+        val, etat = _parse_corps_valeur(corps)
+        if etat is not None:
+            return val, etat, brut, _classifier_precision(annots)
+    return None, "autre", brut, None
+
+
+def _parse_atteinte(cell):
+    brut = " ".join(cell.split())
+    if not brut:
+        return None
+    statut = ATTEINTE_MAP.get(schemas.norm(brut), "autre")
+    return {"brut": brut, "statut": statut}
+
+
+def _extract_pdv(text):
+    m = PDV_RE.search(text)
+    if not m:
+        return None, text
+    pdv = m.group(1).lower()
+    cleaned = " ".join((text[:m.start()] + " " + text[m.end():]).split())
+    return pdv, cleaned
+
+
+def _match_ind_fin_para(txt):
+    m = IND_FIN_PARA_RE.search(txt)
+    if not m:
+        return None
+    num = m.group(1) or m.group(2)
+    pdv, intit = _extract_pdv(m.group(3).strip())
+    return num, intit, pdv
+
+
+def _table_text(tab):
+    """Texte linéaire d'un petit tableau-cadre (titre encadré)."""
+    parts = [c.strip() for c in tab.get("colonnes", []) if c.strip()]
+    for r in tab.get("lignes", []):
+        parts.extend(c.strip() for c in r if c.strip())
+    return " ".join(" ".join(parts).split())
+
+
+def _match_indicateur_bloc(blocks, idx):
+    """Si blocks[idx] (ou idx-1 + idx) ouvre un titre d'indicateur, renvoie (num, intitule, pdv, bloc_id)."""
+    b = blocks[idx]
+    btype = b["type"]
+    if btype in HORS_TEXTE:
+        return None
+    if btype == "tableau":
+        tab = b["tableau"]
+        if _lu(tab):
+            return None
+        txt = _table_text(tab)
+        m = IND_RE.match(txt)
+        if m:
+            pdv, intit = _extract_pdv(m.group(2).strip())
+            return m.group(1), intit, pdv, b["id"]
+        fin = _match_ind_fin_para(txt)
+        if fin:
+            return (*fin, b["id"])
+        return None
+    txt = " ".join(b.get("texte", "").split())
+    if not txt:
+        return None
+    # Forme scindée 2020+ : bloc précédent = « INDICATEUR », bloc courant = « 1.1 – Intitulé » ou intitulé seul
+    j = idx - 1
+    while j >= 0 and blocks[j]["type"] in HORS_TEXTE:
+        j -= 1
+    if j >= 0 and IND_SEUL_RE.match(blocks[j].get("texte", "").strip()):
+        ms = IND_SUITE_RE.match(txt)
+        if ms:
+            pdv, intit = _extract_pdv(ms.group(2).strip())
+            return ms.group(1), intit, pdv, blocks[j]["id"]
+        pdv, intit = _extract_pdv(txt)
+        return None, intit, pdv, blocks[j]["id"]
+    m = IND_RE.match(txt)
+    if m and (btype == "titre" or len(txt) < 300):
+        # Évite une phrase courante qui commencerait par « Indicateur ... » sans numéro ni « : »
+        num, reste = m.group(1), m.group(2).strip()
+        if num is None and ":" not in txt[:30] and btype != "titre":
+            return None
+        pdv, intit = _extract_pdv(reste)
+        return num, intit, pdv, b["id"]
+    m_num = IND_NUM_SEUL_RE.match(txt)
+    if m_num and btype == "titre":
+        return m_num.group(1), "", None, b["id"]
+    fin = _match_ind_fin_para(txt)
+    if fin:
+        return (*fin, b["id"])
+    return None
+
+
+def _lu(t):
+    """Vrai si le schéma `indicateurs-performance` a lu le tableau `t`."""
+    return (t.get("famille") or {}).get("nom") == SCHEMA
+
+
+def _sous_indicateurs(t, titre):
+    """Les sous-indicateurs d'un tableau que le schéma a lu : une rangée par sous-indicateur (son libellé, ou
+    `titre`, celui de l'indicateur, quand le tableau n'en imprime pas), ses valeurs dans les colonnes nommées.
+    Une rangée qui redit l'en-tête (unité « Unité », des libellés de colonnes pour valeurs) n'est pas lue, ni
+    une rangée sans unité ni valeur ; une rangée sans unité qui complète les cellules de la précédente en est
+    la suite. Rend (sous-indicateurs, point de vue imprimé en tête de la colonne des libellés)."""
+    f, lignes = t["famille"], t.get("lignes") or []
+    forme = next(x for x in schemas.charger(SCHEMA, ROOT)["formes"] if x["nom"] == f["forme"])
+    specs = f["colonnes"]
+    a_libelle = any("intitule" in d for _, d in f["rangees"])
+    pdv_col = _extract_pdv(t["colonnes"][0])[0] if a_libelle and t.get("colonnes") else None
+    sous = []
+    for i, d in f["rangees"]:
+        row = lignes[i]
+        unite_brut = " ".join(d.get("unite", "").split())
+        # Ignore une ligne d'en-tête répétée dans le corps du tableau (sans écarter l'unité « unité »)
+        if unite_brut.lower() in ("unité", "unités"):
+            cell_hdrs = [row[j] for j, _ in specs if j < len(row) and row[j].strip()]
+            if cell_hdrs and all(schemas.colonne(forme, c) is not None and _parse_valeur(c)[1] == "autre"
+                                 for c in cell_hdrs):
+                continue
+        intit = " ".join(d.get("intitule", "").split())
+        # Ignore une ligne d'en-tête ou de regroupement sans unité ni valeur
+        valeurs = []
+        has_val = False
+        for j, c in specs:
+            val, etat, brut, precision = _parse_valeur(row[j] if j < len(row) else "")
+            if etat != "vide":
+                has_val = True
+            valeurs.append({
+                "annee": c.get("exercice"),
+                "nature": c.get("nature"),
+                "reference": c.get("reference"),
+                "brut": brut,
+                "valeur": val,
+                "etat": etat,
+                "precision": precision,
+            })
+        if not unite_brut and not has_val:
+            continue
+        # Recolle une ligne de suite sans unité sur le sous-indicateur précédent si elle complète ses cellules
+        if not unite_brut and sous and all(
+            v["etat"] == "vide" or pv["etat"] in ("vide", "autre")
+            for v, pv in zip(valeurs, sous[-1]["valeurs"])
+        ):
+            prev = sous[-1]
+            if intit:
+                prev["intitule"] = f"{prev['intitule']} {intit}".strip()
+            for v, pv in zip(valeurs, prev["valeurs"]):
+                if v["etat"] != "vide":
+                    joint = f"{pv['brut']} {v['brut']}".strip() if pv["brut"] else v["brut"]
+                    val, etat, brut, precision = _parse_valeur(joint)
+                    pv["brut"] = brut
+                    pv["valeur"] = val
+                    pv["etat"] = etat
+                    pv["precision"] = precision
+            continue
+        sous.append({
+            "intitule": intit or titre,
+            "unite": unite_brut,
+            "atteinte_cible": _parse_atteinte(d["atteinte_cible"]) if "atteinte_cible" in d else None,
+            "valeurs": valeurs,
+        })
+    return sous, pdv_col
+
+
+def _repris_de(niveau, num_imprime):
+    if niveau != "mission" or not num_imprime:
+        return None
+    m = REPRIS_PROG_RE.match(num_imprime)
+    if m:
+        return f"P{m.group(1)}:{m.group(2)}"
+    return None
+
+
+def indicateurs(blocks, doc_id):
+    """Les indicateurs d'une édition, lus dans ses blocs (`series.blocs`, ou ceux de la construction) : le titre
+    au-dessus de chaque tableau que le schéma a lu, et ses titres de partie (niveau, programme, objectif) ; ses
+    sous-indicateurs viennent du tableau (`_sous_indicateurs`). Un second tableau lu juste après le premier, sans
+    titre, continue le même indicateur. Rend (indicateurs, tableaux) : `tableaux`, les tableaux lus en section
+    performance, (id, page), rattachés ou non à un indicateur (contrôle `couverture-indicateurs`)."""
+    records, tous = [], []
+    vus = {}
+
+    niveau = None          # "mission" ou "programme"
+    en_perf = False        # dans la section Objectifs et indicateurs
+    prog_code = None
+    obj = None             # {"numero": ..., "intitule": ...}
+    pending_ind = None     # (num, intitule, pdv, src_id, idx)
+    current_rec = None     # dernier indicateur lu, pour attacher methodologie/analyse
+    zone_texte = None      # "methodologie" | "analyse" | None
+
+    for i, b in enumerate(blocks):
+        btype = b["type"]
+        if btype in HORS_TEXTE:
+            continue
+        txt = " ".join(b.get("texte", "").split()) if btype != "tableau" else ""
+
+        # 1. Transitions de section (mission / programme / section performance)
+        if btype == "titre":
+            if MISSION_PERF_RE.search(txt):
+                niveau = "mission"
+                en_perf = True
+                prog_code = None
+                obj = None
+                pending_ind = current_rec = None
+                zone_texte = None
+                continue
+            mp = PROG_RE.match(txt)
+            if mp and len(txt) < 200:
+                niveau = "programme"
+                prog_code = f"P{mp.group(1)}"
+                en_perf = False
+                obj = None
+                pending_ind = current_rec = None
+                zone_texte = None
+                continue
+            if niveau == "programme" and PERF_DEBUT_RE.match(txt):
+                en_perf = True
+                obj = None
+                pending_ind = current_rec = None
+                zone_texte = None
+                continue
+            if en_perf and PERF_FIN_RE.match(txt):
+                en_perf = False
+                obj = None
+                pending_ind = current_rec = None
+                zone_texte = None
+                continue
+
+        if not en_perf:
+            continue
+
+        # 2. Détection d'objectif (titre, fin de paragraphe ou petit tableau encadré)
+        if btype == "titre":
+            if OBJ_SEUL_TXT_RE.match(txt):
+                # Forme scindée 2020+ : « OBJECTIF » seul, puis « 1 – Intitulé » ou intitulé seul
+                j = i + 1
+                while j < len(blocks) and blocks[j]["type"] in HORS_TEXTE:
+                    j += 1
+                num_o, intit_o = None, ""
+                if j < len(blocks) and blocks[j]["type"] != "tableau":
+                    ntxt = " ".join(blocks[j].get("texte", "").split())
+                    ms = IND_SUITE_RE.match(ntxt)
+                    if ms:
+                        num_o, intit_o = ms.group(1).strip(), ms.group(2).strip()
+                    else:
+                        intit_o = ntxt
+                obj = {"numero": num_o, "intitule": intit_o}
+                pending_ind = current_rec = None
+                zone_texte = None
+                continue
+            mo_seul = OBJ_SEUL_RE.match(txt)
+            if mo_seul:
+                # L'intitulé peut être dans le bloc titre suivant
+                j = i + 1
+                while j < len(blocks) and blocks[j]["type"] in HORS_TEXTE:
+                    j += 1
+                intit = ""
+                if j < len(blocks) and blocks[j]["type"] == "titre" and not IND_RE.match(blocks[j]["texte"]):
+                    intit = " ".join(blocks[j]["texte"].split())
+                obj = {"numero": mo_seul.group(1).strip(), "intitule": intit}
+                pending_ind = current_rec = None
+                zone_texte = None
+                continue
+            mo = OBJ_RE.match(txt)
+            if mo and not PERF_DEBUT_RE.match(txt) and not MISSION_PERF_RE.search(txt):
+                intit_o = mo.group(2).strip()
+                # Si « Indicateur : ... » est collé dans le même bloc titre que « OBJECTIF : ... »
+                fin_ind = _match_ind_fin_para(intit_o)
+                if fin_ind:
+                    m_cut = IND_FIN_PARA_RE.search(intit_o)
+                    intit_o = intit_o[:m_cut.start()].strip()
+                    pending_ind = (*fin_ind, b["id"], i)
+                else:
+                    pending_ind = None
+                obj = {"numero": mo.group(1).strip() if mo.group(1) else None, "intitule": intit_o}
+                current_rec = None
+                zone_texte = None
+                continue
+        elif btype in ("paragraphe", "liste"):
+            mo_start = OBJ_RE.match(txt) if txt.lstrip().startswith("OBJECTIF") and len(txt) < 250 else None
+            mo_end = OBJ_FIN_PARA_RE.search(txt) if not mo_start else None
+            mo_p = mo_start or mo_end
+            if mo_p:
+                obj = {"numero": mo_p.group(1).strip() if mo_p.group(1) else None, "intitule": mo_p.group(2).strip()}
+                pending_ind = current_rec = None
+                zone_texte = None
+                # Ne continue pas si un INDICATEUR est aussi dans le même paragraphe
+        elif btype == "tableau" and not _lu(b["tableau"]):
+            ttxt = _table_text(b["tableau"])
+            mo_tab = OBJ_RE.match(ttxt) or OBJ_FIN_PARA_RE.search(ttxt)
+            if mo_tab:
+                # Coupe avant INDICATEUR s'il est dans le même cadre
+                intit_part = mo_tab.group(2)
+                m_cut = re.search(r"\bINDICATEUR\b", intit_part)
+                if m_cut:
+                    intit_part = intit_part[:m_cut.start()].strip()
+                obj = {"numero": mo_tab.group(1).strip() if mo_tab.group(1) else None, "intitule": intit_part.strip()}
+                current_rec = None
+                zone_texte = None
+
+        # 3. Détection d'un titre d'indicateur
+        ind_hit = _match_indicateur_bloc(blocks, i)
+        if ind_hit is not None:
+            pending_ind = (*ind_hit, i)
+            current_rec = None
+            zone_texte = None
+            continue
+
+        # 4. Mention « (du point de vue du ...) » juste avant le tableau
+        if pending_ind is not None and btype != "tableau":
+            pdv_hit, _ = _extract_pdv(txt)
+            if pdv_hit and len(txt) < 80:
+                num, intit, _, src_id, idx = pending_ind
+                pending_ind = (num, intit, pdv_hit, src_id, idx)
+                continue
+
+        # 5. Tableau d'indicateur -> création (ou suite) d'un indicateur
+        if btype == "tableau":
+            tab = b["tableau"]
+            if _lu(tab):
+                tous.append((b["id"], b["page"]))
+                if pending_ind is None and tab.get("colonnes"):
+                    # Fallback : titre INDICATEUR resté dans la première cellule d'en-tête
+                    c0 = " ".join(tab["colonnes"][0].split())
+                    m0 = IND_RE.match(c0)
+                    if m0:
+                        pdv0, intit0 = _extract_pdv(m0.group(2).strip())
+                        pending_ind = (m0.group(1), intit0, pdv0, b["id"], i)
+                if pending_ind is not None:
+                    num_imp, intit, pdv, titre_src, _ = pending_ind
+                    pending_ind = None
+                    sous, pdv_col = _sous_indicateurs(tab, intit)
+                    if not pdv:
+                        pdv = pdv_col
+                    prefix = prog_code if niveau == "programme" else "mission"
+                    base_num = f"{prefix}:{num_imp}" if num_imp else f"{prefix}:p{b['page']}-{b['id']}"
+                    numero = base_num
+                    if numero in vus:
+                        numero = f"{base_num}-p{b['page']}"
+                    vus[numero] = b["page"]
+                    rec = {
+                        "numero": numero,
+                        "numero_imprime": num_imp,
+                        "niveau": niveau,
+                        "programme": prog_code,
+                        "objectif": obj,
+                        "intitule": intit,
+                        "point_de_vue": pdv,
+                        "repris_de": _repris_de(niveau, num_imp),
+                        "sous_indicateurs": sous,
+                        "sources": {"tableau": f"{doc_id}#{b['id']}", "methodologie": [], "analyse": []},
+                        "tableaux": [b["id"]],
+                    }
+                    records.append(rec)
+                    current_rec = rec
+                    zone_texte = None
+                elif current_rec is not None:
+                    # Second tableau consécutif du même indicateur (ex. bibliométrie multi-zones)
+                    current_rec["sous_indicateurs"].extend(_sous_indicateurs(tab, current_rec["intitule"])[0])
+                    current_rec["tableaux"].append(b["id"])
+                continue
+
+        # 6. Blocs méthodologie / analyse rattachés à l'indicateur courant
+        if current_rec is not None:
+            if METHODO_RE.match(txt):
+                zone_texte = "methodologie"
+            elif ANALYSE_RE.match(txt):
+                zone_texte = "analyse"
+            if zone_texte == "methodologie":
+                current_rec["sources"]["methodologie"].append(f"{doc_id}#{b['id']}")
+            elif zone_texte == "analyse":
+                current_rec["sources"]["analyse"].append(f"{doc_id}#{b['id']}")
+    return records, tous
+
+
+def couverture(blocks, doc_id, known=()):
+    """Contrôle `couverture-indicateurs` : chaque tableau que le schéma a lu en section performance est
+    rattaché à un indicateur (un titre au-dessus, ou le tableau qui le précède)."""
+    inds, tous = indicateurs(blocks, doc_id)
+    lus_tabs = {x for r in inds for x in r["tableaux"]}
+    ok = {k.get("tableau") for k in known if k.get("controle") == NOM_COUVERTURE}
+    manquants = [{"tableau": tid, "page": p, "reconnu": tid in ok}
+                 for tid, p in tous if tid not in lus_tabs]
+    ouverts = [e for e in manquants if not e["reconnu"]]
+    parts = [f"{len(inds)} indicateur(s) lu(s) ({len(lus_tabs)}/{len(tous)} tableaux)"]
+    if ouverts:
+        parts.append(f"non rattachés : {', '.join(e['tableau'] for e in ouverts[:10])}")
+    if len(manquants) > len(ouverts):
+        parts.append(f"{len(manquants) - len(ouverts)} écart(s) reconnu(s)")
+    check = {
+        "nom": NOM_COUVERTURE,
+        "resultat": "ok" if not ouverts else "avertissement",
+        "detail": " ; ".join(parts),
+    }
+    return check, {"manquants": manquants, "mesure": [len(ouverts), max(len(tous), 1)]}
 
 
 def _motif_brut(brut):
@@ -56,19 +675,23 @@ def charger_nomenclature(root):
 
 
 def charger(cat, doc_dir):
-    """Toutes les éditions construites avec le parseur PAP/RAP, triées par millésime et type."""
+    """Toutes les éditions construites avec le parseur PAP/RAP, triées par millésime et type : leurs indicateurs
+    (`indicateurs`), lus dans leurs blocs et les tableaux que le schéma a nommés."""
     eds = []
     for entry in cat.values():
         if entry.get("parseur") != PARSEUR:
             continue
         out = doc_dir(entry)
-        rp = os.path.join(out, "enregistrements.jsonl")
-        if not os.path.exists(rp):
+        if not os.path.exists(os.path.join(out, "tableaux.jsonl")):
             continue
         with open(os.path.join(out, "document.json")) as f:
             meta = json.load(f)
-        with open(rp) as f:
-            records = [json.loads(l) for l in f if l.strip()]
+        blocs = series.blocs(out)
+        mission = next((b["tableau"]["famille"].get("mission") for b in blocs
+                        if b["type"] == "tableau" and b["tableau"] and _lu(b["tableau"])), None)
+        inds = indicateurs(blocs, entry["id"])[0]
+        for r in inds:
+            r["mission"] = mission
         coll = entry.get("collection", "")
         dtype = "pap" if ("/pap-" in coll or "-pap-" in entry["id"]) else "rap"
         eds.append({
@@ -76,7 +699,7 @@ def charger(cat, doc_dir):
             "collection": coll,
             "millesime": meta["millesime"],
             "document_type": dtype,
-            "records": records,
+            "indicateurs": inds,
         })
     eds.sort(key=lambda e: (e["millesime"], 0 if e["document_type"] == "pap" else 1, e["id"]))
     return eds
@@ -129,9 +752,7 @@ def construire(eds, ref, nomenclature, cle_mission):
         n_pts = 0
         n_interp = 0
 
-        for r in ed["records"]:
-            if r.get("type") != "indicateur-performance":
-                continue
+        for r in ed["indicateurs"]:
             n_ind += 1
             m_cle = cle_mission(r["mission"], mil) if r.get("mission") else None
             prog_code = r.get("programme")

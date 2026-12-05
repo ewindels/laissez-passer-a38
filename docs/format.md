@@ -375,7 +375,9 @@ Une observation générique ne suffit pas à croiser des éditions : son chemin 
 Un **schéma de famille** dit, une fois pour une famille de tableaux, comment ses rangées et ses colonnes se rangent en dimensions nommées et stables d'une édition à l'autre, avec les noms du [Fiscal Data Package](https://specs.frictionlessdata.io/fiscal-data-package/) quand il en a. C'est un fichier déclaré, écrit à la main avec ses sources et relu comme les correspondances : `referentiels/schemas/<famille>.json`. Il nomme les parseurs de collection dont il lit les documents (`parseurs`) : `build` l'applique à chacun, après la structure (`lpa38/schemas.py`), sans relire la grille ; il lit `rangees` (`code`, `ligne`, `chemin`), `colonnes` et le texte des cellules. Chaque forme d'un schéma se reconnaît (`reconnaitre` : le titre au-dessus du tableau, sa première colonne `colonne_0`, et `colonnes`, un motif ou une liste de motifs que doit chacun imprimer l'une des colonnes suivantes), puis se lit de l'une de deux façons :
 
 - **par niveaux** (`niveaux`, `lectures`) : la rangée se nomme par son code (programme, action…), la colonne par son rang dans un groupe ou par son libellé ;
-- **par libellé** (`libelle`) : chaque rangée est l'entité que nomme sa première colonne (sans marque d'appel de note : « Total* » donne « Total »), sous le nom de dimension que donne `libelle` ; chaque colonne est nommée par le premier de ses `colonnes` dont le `motif` reconnaît son libellé : une `grandeur` et ses dimensions fixes (`nature`, `unite`), et `exercice` quand elle en a un (`N` : l'année imprimée dans le libellé, sinon celle du document). Une colonne de texte (`dimension`) n'est pas une mesure : son texte devient une dimension de la rangée (le numéro d'une mesure, un commentaire).
+- **par libellé** (`libelle`) : chaque rangée est l'entité que nomme sa première colonne (sans marque d'appel de note : « Total* » donne « Total » ; telle qu'imprimée avec `libelle_brut`), sous le nom de dimension que donne `libelle` ; chaque colonne est nommée par le premier de ses `colonnes` dont le `motif` reconnaît son libellé : une `grandeur` et ses dimensions fixes (`nature`, `unite`), celles que le libellé imprime (`lus` : un motif par dimension, son premier groupe lu dans le libellé tel qu'imprimé), et `exercice` quand elle en a un (l'année imprimée dans le libellé, hors des mentions `lus` ; sinon celle du document, `N`, ou aucune, `imprime`). Une colonne de texte (`dimension`) n'est pas une mesure : son texte devient une dimension de la rangée (le numéro d'une mesure, un commentaire, une unité). Quand la première colonne est elle-même une colonne de texte, la rangée n'a pas de libellé. Une rangée par libellé non vide, ou par ligne non vide (`"rangees": "toutes"`).
+
+`reconnaitre` dit aussi `libelles` : un motif sur l'en-tête entier, ses libellés de colonnes (normalisés) dans l'ordre, joints par « | ». Il fixe le rang d'une colonne (« Unité » parmi les trois premières).
 
 Les schémas :
 
@@ -399,6 +401,7 @@ Les schémas :
   | `depenses-fiscales-plus-couteuses` | `plus-couteuses` : Ordre · Numéro de la mesure · Mesure · Chiffrage pour N | `rang`, `numero`, `intitule` | `cout` |
 
   L'exercice d'une colonne est l'année que son libellé imprime, sinon celle du PLF (« Coût en millions d'euros », « Nombre »). Le tableau d'écart n'en a pas : ses coûts sont ceux de l'année N-2, que seul le paragraphe au-dessus imprime (« L'évaluation de l'année 2024… »). La nature d'un coût n'est une dimension que si l'en-tête l'imprime. Ce que le tableau ne dit pas, la série le lit ailleurs, et le prouve (section 9, « Les indicateurs agrégés »).
+- **`indicateurs-performance`** (PAP et RAP, 2006 à aujourd'hui, niveaux mission et programme) : le tableau d'un indicateur de performance. Une forme, `indicateur`, reconnue à une colonne « Unité » parmi les trois premières, suivie d'une colonne qui imprime une année ou « Cible » (`libelles`), où qu'il soit dans le document. Elle se lit par libellé, une rangée par ligne non vide : `intitule` (le sous-indicateur, tel qu'imprimé, marques d'appel comprises), `unite`, et aux RAP récents `atteinte_cible` (colonnes de texte). Quand l'unité est la première colonne, la rangée n'a pas d'`intitule` : c'est l'indicateur, dont le titre est au-dessus du tableau. Chaque colonne datée a la grandeur `valeur`, sa `nature` quand l'en-tête l'imprime (`realisation`, `realisation-provisoire`, `prevision`, `prevision-actualisee` — « actualisée », ou « Prévision mi 2008 » —, `cible`), sa `reference` (« PAP 2025 », « mi 2008 », « LFI 2008 ») et son `exercice`, l'année imprimée hors de la référence (`imprime` : « Prévision PAP 2025 » n'en a pas). Une colonne qui n'imprime ni nature ni année n'est pas lue (« Périmètre »). Le tableau ne dit ni l'indicateur, ni l'objectif, ni le programme, ni ce que vaut une cellule (un nombre, une durée « 5h05 », « nd », un seuil, une précision « (p) ») : la série les lit (section 9, « La série `indicateurs-performance` »).
 
 Un tableau lu par un schéma reçoit **`famille`** :
 
@@ -422,7 +425,7 @@ Et, lu par libellé :
 - Les niveaux se lisent aux codes : trois chiffres pour un programme (`P178`), deux pour une action (`P178-06`, aussi « 178_06 »), deux et deux pour une sous-action (`P178-06-83`, « 06-83 » ou « 06.83 ») ; un « Total » est le niveau `mission` dans une récapitulation, `programme` dans une présentation par action et titre. Le programme d'une action vient de la rangée du programme au-dessus (forme `programme-et-action`, même dans un tableau qui en continue un autre) ou de l'en-tête de page (formes `action-et-titre`, `premier-euro`).
 - **`ecarts`** : ce que le schéma attend et que la structure ne donne pas, rangée par rangée : `rangee-sans-niveau` (une rangée chiffrée sans code ni total), `une-ligne` (une ligne là où il en faut deux, aux RAP, hors action « (ancien) » ou « (nouveau) »), `trop-de-lignes`, `sans-programme`, `plusieurs-montants` (des rangées fondues en une cellule : rien n'en est lu), `en-tete-fondu` (des colonnes dont on ne sait quel titre elles mesurent : elles ne sont pas lues), `rangee-double` (deux rangées d'une présentation aux mêmes dimensions : aucune n'est lue). Un écart est un défaut de structure, à régler dans le parseur ; il n'est jamais deviné. Ils sont comptés dans `lpa38 regles` (`schema-credits-par-action-<ecart>`).
 
-Le paquet de la collection reçoit une ressource par famille, **`<famille>.parquet`** (`credits-par-action.parquet`, `depenses-fiscales-par-impot.parquet`…), une ligne par observation de la famille, avec les champs que le schéma déclare (`champs`, repris dans `datapackage.json`). Sa clé (`doc`, `tableau`, `rangee`, `colonne`) est aussi une clé étrangère vers `observations` : elle renvoie à la cellule, donc à la page. L'unité : celle que la colonne déclare (`mesures`), sinon celle de l'observation, sinon celle du schéma (`unite`). Pour `credits-par-action` :
+Le paquet de la collection reçoit une ressource par famille, **`<famille>.parquet`** (`credits-par-action.parquet`, `indicateurs-performance.parquet`, `depenses-fiscales-par-impot.parquet`…), une ligne par observation de la famille, avec les champs que le schéma déclare (`champs`, repris dans `datapackage.json`). Sa clé (`doc`, `tableau`, `rangee`, `colonne`) est aussi une clé étrangère vers `observations` : elle renvoie à la cellule, donc à la page. L'unité : celle que la colonne ou la rangée déclare (`mesures` ; l'unité d'un sous-indicateur), sinon celle de l'observation, sinon celle du schéma (`unite`). Pour `credits-par-action` :
 
 | Champ | Sens |
 | --- | --- |
@@ -564,59 +567,9 @@ Deuxième type : un article du projet de loi de finances et son évaluation pré
 
 Le contrôle propre à ce type, `coherence-sommaire` (section 10), compare les articles lus à ceux du sommaire du document.
 
-### L'indicateur de performance d'un PAP ou d'un RAP (`indicateur-performance`)
-
-Troisième type : un indicateur de performance d'un projet ou d'un rapport annuel de performances (collections `plf/pap-*` et `plr/rap-*`, parseur commun `pap-rap@2006`). Comme les évaluations préalables, le document est lu par le parseur générique ; ses enregistrements sont tirés ensuite de ses blocs, après les corrections (`lpa38/collection/pap_rap.py`), en reconnaissant la structure par la forme des titres et des en-têtes de colonnes sur toutes les époques (2006 à aujourd'hui).
-
-```json
-{
-  "type": "indicateur-performance",
-  "numero": "P150:1.1",
-  "numero_imprime": "1.1",
-  "niveau": "programme",
-  "mission": "Recherche et enseignement supérieur",
-  "programme": "P150",
-  "intitule_programme": "Formations supérieures et recherche universitaire",
-  "objectif": { "numero": "1", "intitule": "Améliorer la réussite des étudiants" },
-  "intitule": "Mesures de la réussite étudiante",
-  "point_de_vue": "citoyen",
-  "repris_de": null,
-  "sous_indicateurs": [
-    {
-      "intitule": "Taux de réussite en L1",
-      "unite": "%",
-      "unite_brut": "%",
-      "atteinte_cible": null,
-      "valeurs": [
-        { "annee": 2023, "nature": null, "reference": null, "brut": "44,7", "valeur": 44.7, "etat": "chiffre", "precision": null },
-        { "annee": 2024, "nature": null, "reference": null, "brut": "Non connu", "valeur": null, "etat": "non-connu", "precision": null },
-        { "annee": 2025, "nature": "cible", "reference": "PAP 2025", "brut": "50", "valeur": 50, "etat": "chiffre", "precision": null }
-      ]
-    }
-  ],
-  "sources": {
-    "programme": "plf-2026-pap-recherche#p037-y090",
-    "objectif": "plf-2026-pap-recherche#p041-y150",
-    "titre": "plf-2026-pap-recherche#p042-y110",
-    "tableau": "plf-2026-pap-recherche#p042-t230",
-    "methodologie": ["plf-2026-pap-recherche#p042-y410"],
-    "analyse": []
-  },
-  "page": 42
-}
-```
-
-- **`numero`** : unique dans le document (`P150:1.1`, ou `mission:1.1` au niveau mission). **`numero_imprime`** garde la forme imprimée (`1.1`, `MRA.1.1`, `P150.1.1`). Comme pour les articles d'évaluation préalable, le numéro d'un indicateur change d'une édition à l'autre dès qu'un objectif est déplacé ou supprimé.
-- **`niveau`** : `mission` (section « Objectifs et indicateurs [les plus représentatifs] de la mission ») ou `programme` (section « Objectifs et indicateurs [de performance] » d'un programme). Quand un indicateur de mission reprend un indicateur de programme (`P150.1.1`, `150-1.1`), **`repris_de`** le désigne (`P150:1.1`).
-- **`point_de_vue`** : `citoyen`, `usager`, `contribuable`, ou `null`.
-- **`sous_indicateurs`** : une entrée par ligne du tableau (ou plusieurs tableaux consécutifs sous le même indicateur, alors notés dans `sources.tableaux_suite`). Chaque valeur porte **`annee`**, **`nature`** (`realisation`, `realisation-provisoire`, `prevision`, `prevision-actualisee`, `cible`, ou `null` quand l'en-tête n'imprime que l'année), **`reference`** (`PAP 2025`, `mi 2008`…), **`brut`**, **`valeur`** (les durées imprimées `HhMM`, comme `5h05`, sont converties en heures décimales `5.0833`, `brut` conservé), **`etat`** (`chiffre`, `vide`, `non-determine`, `non-connu`, `non-disponible`, `sans-objet`, `non-significatif`, `renvoi`, `seuil`, `intervalle`, `autre`) et **`precision`** (`provisoire`, `semi-definitif`, `estime`, `prevision`, `simulation`, `renvoi`, `autre`, ou `null` quand la cellule n'imprime aucune précision autour de la valeur ; `brut` conserve le texte imprimé). Dans les RAP récents, **`atteinte_cible`** rend la colonne qualitative (`cible-atteinte`, `amelioration`, `absence-amelioration`, `non-renseignee`, `non-retenue`).
-- **`sources`** : `programme`, `objectif`, `titre`, `tableau`, `tableaux_suite` (optionnel), `methodologie` (blocs de précisions méthodologiques / commentaires techniques) et `analyse` (blocs d'analyse des résultats en RAP).
-
-Le contrôle propre à ce type, `couverture-indicateurs` (section 10), vérifie que chaque tableau d'indicateur en section performance est couvert par un enregistrement.
-
 ### La recette fiscale du *Voies et moyens* tome I (`recette-fiscale`)
 
-Quatrième type : un agrégat ou une ligne budgétaire de recette fiscale de l'État, tiré de *Voies et moyens* tome I (collection `plf/voies-et-moyens-t1`, PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`). Comme les évaluations préalables et les PAP/RAP, le document est lu par le parseur générique ; ses enregistrements sont tirés ensuite de ses blocs et tableaux, après les corrections (`lpa38/collection/vm_t1.py`).
+Troisième type : un agrégat ou une ligne budgétaire de recette fiscale de l'État, tiré de *Voies et moyens* tome I (collection `plf/voies-et-moyens-t1`, PLF 2006 à 2027, parseur `voies-et-moyens-t1@2006`). Comme les évaluations préalables, le document est lu par le parseur générique ; ses enregistrements sont tirés ensuite de ses blocs et tableaux, après les corrections (`lpa38/collection/vm_t1.py`).
 
 ```json
 {
@@ -826,7 +779,16 @@ Un écart se règle comme une autre anomalie : un défaut de lecture devient une
 
 ### La série `indicateurs-performance` et la nomenclature budgétaire
 
-Les indicateurs de performance des PAP et des RAP (parseur `pap-rap@2006`) nourrissent une série globale unique `series/indicateurs-performance/` (avec `etats`), filtrable par mission et par programme :
+Les indicateurs de performance des PAP et des RAP (parseur `pap-rap@2006`) nourrissent une série globale unique `series/indicateurs-performance/` (avec `etats`), filtrable par mission et par programme. Elle n'a pas d'enregistrement : elle lit les tableaux que le schéma `indicateurs-performance` a nommés (section 7), et lit dans les blocs de l'édition ce que le tableau ne dit pas (`lpa38/series/indicateurs_performance.py`, `indicateurs`) :
+
+- **L'indicateur** : son numéro imprimé (`1.1`, `MRA.1.1`, `P150.1.1`) et son intitulé, dans le titre au-dessus du tableau, sous toutes ses formes (« INDICATEUR 1.1 : … », « INDICATEUR » puis « 1.1 – … » depuis 2020, un cadre, la fin d'un paragraphe, la première cellule d'en-tête) ; son point de vue (« (du point de vue du citoyen) », `citoyen`, `usager`, `contribuable`) dans le titre, juste au-dessus ou en tête de la colonne des libellés. Un tableau lu juste après un autre, sans titre, continue le même indicateur. `numero` est unique dans l'édition (`P150:1.1`, ou `mission:1.1` au niveau mission) ; il change d'une édition à l'autre dès qu'un objectif est déplacé.
+- **Le niveau, le programme, l'objectif** : `mission` dans la section « Objectifs et indicateurs [les plus représentatifs] de la mission », `programme` dans la section « Objectifs et indicateurs [de performance] » d'un programme (« Programme NNN ») ; l'objectif dans le titre, le paragraphe ou le cadre « OBJECTIF n : … » au-dessus. Quand un indicateur de mission reprend un indicateur de programme (`P150.1.1`, `150-1.1`), `repris_de` le désigne (`P150:1.1`). Seuls les tableaux d'une section performance sont lus. La mission : celle que le document nomme en tête, ajoutée au tableau par le parseur (`famille.mission`).
+- **Les sous-indicateurs** : une rangée du tableau (son `intitule`, sinon l'intitulé de l'indicateur), sauf une rangée qui redit l'en-tête ou n'a ni unité ni valeur ; une rangée sans unité qui complète les cellules vides ou non lues de la précédente en est la suite (libellé et cellules recollés).
+- **Ce que vaut une cellule** : `etat` (`chiffre`, `vide`, `non-determine`, `non-connu`, `non-disponible`, `sans-objet`, `non-significatif`, `renvoi`, `seuil`, `intervalle`, `autre`), `valeur` (les durées `HhMM`, « 5h05 », en heures décimales), `precision` (`provisoire`, `semi-definitif`, `estime`, `prevision`, `simulation`, `renvoi`, `autre` : ce que la cellule imprime autour du nombre) ; `brut` garde le texte imprimé. Aux RAP récents, `atteinte_cible` rend la colonne qualitative (`cible-atteinte`, `amelioration`, `absence-amelioration`, `non-renseignee`, `non-retenue`).
+- **Les blocs liés** : `methodologie` (le premier bloc de précisions méthodologiques ou de commentaires techniques après le tableau) et `analyse` (le premier bloc d'analyse des résultats, aux RAP), dans les `etats`.
+
+Le même lecteur sert le contrôle `couverture-indicateurs` de la construction (section 10).
+
 
 - **Clé d'un sous-indicateur** : `ind:<programme|mission>:<slug>`, où `<programme>` est `p150`, `p172`… (ou le slug de la mission au niveau mission) et `<slug>` le libellé normalisé du sous-indicateur. Une clé correspond à une courbe unitaire (prévisions/cibles PAP face aux réalisations RAP).
 - **Nomenclature budgétaire partagée** : `referentiels/entites/nomenclature-budgetaire.json` recense les programmes (`programme:P150`, `programme:P172`…), leurs anciens intitulés et leur mission (`mission:<slug>`, sans dupliquer les renommages de missions de `indicateurs-depenses-fiscales.json`). Les séries `depenses-fiscales` et `indicateurs-performance` partagent ainsi les mêmes clés de mission et de programme.
@@ -879,7 +841,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `intertitres-numerotes` | Un intertitre numéroté (« 3.1 Rattachement au domaine de la loi de finances », « 4.1.2. Coûts… ») est un `titre`, pas un `paragraphe`. Parmi les blocs qui commencent par un numéro à deux niveaux au moins suivi d'une majuscule (ni un montant « 1.500 », ni une date, ni une liste « 1. »), un paragraphe est un intertitre manqué s'il en a l'air (120 caractères au plus, sans ponctuation finale), ou si son plus proche frère (« n.n-1 » avant lui, « n.n+1 » après) est un titre et qu'il ne finit pas par « ; » ou « : » (un alinéa de loi numéroté) : ce second cas attrape l'intertitre collé à sa première phrase. Le détail cite les blocs. |
 | `en-tete-tableaux` | L'en-tête d'un tableau n'est pas une rangée de données (tableau sans en-tête imprimé, suite d'un tableau de la page précédente). Un en-tête d'une seule rangée est une rangée de données quand chacune de ses cellules, hors de la première colonne et hors unité (« En milliers d'euros »), a la forme la plus fréquente de sa colonne (millésime, nombre ou texte) et le même premier mot qu'une cellule de cette colonne, sur une rangée dont l'intitulé est autre (« Mayotte \| NON » au-dessus de « Saint-Barthélemy \| NON »). Un en-tête redit en suite de tableau (même intitulé, ou sur une rangée de chiffres) n'est pas levé. Le détail cite les tableaux. |
 | `coherence-sommaire` | (Évaluations préalables.) Chaque article du sommaire du document a un enregistrement, et chaque enregistrement est au sommaire, numéro par numéro. Un écart vient d'un titre d'article mal lu, d'une entrée de sommaire mal lue, ou de la source (un sommaire qui omet un article, ou le numérote autrement que le corps) : celle-ci se reconnaît par un écart reconnu (`controle`, `numero` ; section 11). Les écarts sont dans `controles.json` (`sommaire`). |
-| `couverture-indicateurs` | (PAP et RAP.) Chaque tableau d'indicateur en section performance (mission ou programme) est couvert par un enregistrement. Un tableau non rattaché (absence de titre `INDICATEUR` dans la source, ou tableau hors indicateur) se reconnaît par un écart reconnu (`controle`, `tableau` ; section 11). Les écarts sont dans `controles.json` (`indicateurs`). |
+| `couverture-indicateurs` | (PAP et RAP.) Chaque tableau que le schéma `indicateurs-performance` a lu en section performance (mission ou programme) est rattaché à un indicateur (un titre au-dessus, ou le tableau qui le précède), par le lecteur de la série du même nom. Un tableau non rattaché (absence de titre `INDICATEUR` dans la source, ou tableau hors indicateur) se reconnaît par un écart reconnu (`controle`, `tableau` ; section 11). Les écarts sont dans `controles.json` (`indicateurs`). |
 | `coherence-chiffrages` | Le chiffrage de chaque fiche est celui des tableaux récapitulatifs (« Chiffrage 2025 »), numéro par numéro. Un écart est soit une erreur d'extraction, soit une incohérence de la source ; celle-ci se reconnaît par un écart reconnu (section 11). Les écarts sont dans `controles.json` (`chiffrages`). |
 | `continuite-collection` | Pour une collection annuelle : les numéros apparus et disparus depuis l'édition précédente (pour information, dans `controles.json`, `continuite`). Avertissement si un code de tableau n'est un numéro de la collection qu'avec un zéro de tête (« 40101 » pour « 040101 »), si un numéro de fiche n'a pas la longueur habituelle, ou si l'édition lit moins de 80 % des fiches de ses voisines (le parseur ne reconnaît pas ses fiches : jamais admis). Non lancé pour une collection sans champ suivi d'une édition à l'autre (pas de `CHAMPS_STABLES` : les évaluations préalables, dont les numéros d'article sont propres à chaque édition), comme `rapprochement-editions`. |
 | `rapprochement-editions` | Pour une collection annuelle, l'édition comparée à la précédente et à la suivante. Deux défauts : une **fiche absente** (la mesure est dans les deux voisines, le document cite son numéro, mais aucune fiche n'est lue ; une mesure citée dans la section « Déclassements » du document est sortie de la liste cette année-là : elle est comptée à part, pour information) et un **champ isolé** (un champ stable, donné par la collection dans `CHAMPS_STABLES`, diffère ici alors que les deux voisines s'accordent). Les intitulés se comparent sans leur typographie (casse, accent d'une majuscule, apostrophes, « oe », ponctuation, espaces), mais avec leur orthographe : une lettre ou un accent qui diffère est un écart. Un écart mal lu se règle dans le parseur, jamais en recopiant la valeur des voisines. Une faute de la source dans un texte, quand les voisines impriment la bonne forme, se corrige (section 11) : l'écart disparaît. Le fond (une année, un programme) et un vrai changement d'une seule édition ne se corrigent pas : ils se reconnaissent par un écart reconnu (`numero`, `champ`, `"fiche"` pour une fiche absente). Une édition au bout de la collection n'est pas contrôlée. Les écarts sont dans `controles.json` (`rapprochements`). |
@@ -898,7 +860,7 @@ Un document passe en `conforme` quand toutes ces vérifications passent, en `adm
 | `en-tete-tableaux` | tableaux dont l'en-tête est une rangée de données / tableaux | 1 % |
 | `coherence-chiffrages` | écarts non reconnus / fiches | 1 % |
 | `coherence-sommaire` | articles du sommaire sans enregistrement, et enregistrements hors du sommaire, non reconnus / articles | 1 % |
-| `couverture-indicateurs` | tableaux d'indicateurs en section performance non couverts, non reconnus / tableaux d'indicateurs | 1 % |
+| `couverture-indicateurs` | tableaux d'indicateurs en section performance non rattachés, non reconnus / tableaux d'indicateurs | 1 % |
 | `rapprochement-editions` | fiches absentes citées et champs isolés non reconnus / fiches présentes dans les trois éditions | 1 % |
 
 **Un défaut isolé.** Pour `intertitres-numerotes` et `en-tete-tableaux`, un seul défaut est toujours admis, quelle que soit la base : un document qui n'a que 26 intertitres numérotés ou 30 tableaux passerait sinon `brut` pour un seul intertitre ou un seul en-tête mal lu, sans gêner sa lecture. Les autres contrôles touchent le texte ou les chiffres : ils n'ont pas cette marge.

@@ -353,7 +353,7 @@ def _write_llms_txt(dist, root, entries):
         "- `tableaux/<tableau>.json` : un tableau, lu par un simple GET, sans `Range` (chemin donné par `fichier` dans `plan.json`) : sa grille telle qu'imprimée (`lignes`, `valeurs`), ce que mesure chaque rangée et chaque colonne (`rangees`, `colonnes_chemins`), les rangées que somme chaque total (`calculs`), et `observations` : une ligne par nombre (valeur, unité, chemin de la rangée et de la colonne, agrégat ou non, contrôle des totaux).",
         "- `tableaux.jsonl` : les mêmes tableaux, un par ligne, avec leurs `observations` (supporte `Range: bytes=<debut>-<fin-1>`).",
         "- `blocs.jsonl` : source canonique bloc par bloc (`id`, `page`, `type`, `texte`, `bbox`).",
-        "- `enregistrements.jsonl` : fiches ou indicateurs typés (quand la collection a un parseur dédié).",
+        "- `enregistrements.jsonl` : fiches typées (quand la collection a un parseur dédié : dépenses fiscales, évaluations préalables, recettes fiscales).",
         "- `document.json` : métadonnées, provenance et résultats de contrôles.",
         "",
         "## Citer un passage",

@@ -821,7 +821,7 @@ def main(argv=None):
                 ROOT, es, a.nature, a.etiquette)), "*")
     c.add_argument("--nature")
     c.add_argument("--etiquette")
-    c = cmd("series", "recalcule les séries (series/<serie>/) à partir des enregistrements et des référentiels",
+    c = cmd("series", "recalcule les séries (series/<serie>/) à partir des enregistrements, des tableaux nommés et des référentiels",
             cmd_series)
     c.add_argument("--anomalies", action="store_true", help="liste ce que la construction fait apparaître "
                    "(point aberrant, trou, rupture, renumérotation)")
