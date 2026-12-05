@@ -79,5 +79,5 @@ def split_line_by_cols(page, line, cols, tol=1.0):
         ws = [w for w in words if c0 - tol <= (w[0] + w[2]) / 2 < c1 + tol]
         if ws:
             pieces.append({**line, "bbox": [min(w[0] for w in ws), b[1], max(w[2] for w in ws), b[3]],
-                           "text": " ".join(w[4] for w in ws)})
+                           "text": " ".join(w[4] for w in ws), "ligne": line.get("ligne", line)})
     return pieces

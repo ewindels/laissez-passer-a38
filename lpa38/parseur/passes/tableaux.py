@@ -10,11 +10,11 @@ Puis `tableau-a-filets-horizontaux` hors des rectangles déjà pris (`ruled_tabl
 
 import pymupdf
 
-from ..geometrie import extended_right
-from ..modele import Grille
+from ..geometrie import extended_right, mid_x, mid_y
+from ..modele import Cellule, Grille
 from ..pipeline import Passe, active, compte, executer
 from ..source import page_tables, thin_segments
-from ..tableaux import make_table
+from ..tableaux import defauts_grille, make_table
 from ..texte import clean_cell
 from .tableaux_cellules import (
     passe_cellules_absentes,
@@ -36,19 +36,38 @@ PASSES_CELLULES = (
 )
 
 
+def cellules_pymupdf(t, body_lines):
+    """La grille de PyMuPDF, chaque cellule avec les lignes du PDF dont le centre tombe dans son cadre
+    (la plus petite cellule qui le contient). Le texte reste celui de PyMuPDF."""
+    rows = [[clean_cell(c) for c in r] for r in t.extract()]
+    cells = [c for c in t.cells if c]
+    ys, xs = sorted({round(c[1], 1) for c in cells}), sorted({round(c[0], 1) for c in cells})
+    if len(ys) != len(rows) or any(len(r) != len(xs) for r in rows):
+        return rows
+    lignes = {}
+    for l in body_lines:
+        xm, ym = mid_x(l), mid_y(l)
+        inside = [c for c in cells if c[0] <= xm < c[2] and c[1] <= ym < c[3]]
+        if inside:
+            c = min(inside, key=lambda c: (c[2] - c[0]) * (c[3] - c[1]))
+            lignes.setdefault((ys.index(round(c[1], 1)), xs.index(round(c[0], 1))), []).append(l)
+    return [[Cellule(c, lignes.get((i, j), ())) if c else c for j, c in enumerate(r)] for i, r in enumerate(rows)]
+
+
 def table_item(t, grid=None, body_lines=(), segments=None, page=None, right=None):
     """Bloc tableau d'un tableau PyMuPDF (passé dans `PASSES_CELLULES`), ou d'une grille refaite.
 
     L'en-tête « externe » de PyMuPDF (lignes au-dessus du cadre) n'est jamais gardé : ces lignes
     sont hors du cadre, donc déjà lues dans le texte courant."""
     if grid:
+        defauts_grille(grid["rows"], grid["rect"], body_lines)
         return {"type": "tableau", "bbox": [round(v, 1) for v in grid["rect"]], "tableau": make_table(grid["rows"])}
     g = Grille(
         page=page,
         table=t,
         body_lines=body_lines,
         segments=segments,
-        rows=[[clean_cell(c) for c in r] for r in t.extract()],
+        rows=cellules_pymupdf(t, body_lines),
         rect=pymupdf.Rect(t.bbox),
         right=right,
     )
@@ -56,6 +75,7 @@ def table_item(t, grid=None, body_lines=(), segments=None, page=None, right=None
     bbox = [round(v, 1) for v in t.bbox]
     if right is not None and right > bbox[2]:
         bbox[2] = round(right, 1)
+    defauts_grille(g.rows, bbox, body_lines)
     return {"type": "tableau", "bbox": bbox, "tableau": make_table(g.rows)}
 
 

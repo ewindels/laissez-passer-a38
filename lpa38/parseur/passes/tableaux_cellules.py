@@ -5,6 +5,7 @@ remplace la suite du pipeline).
 """
 
 from ..geometrie import cell_columns, column_separators, mid_x, mid_y, vertical_at
+from ..modele import Cellule
 from ..pipeline import compte
 from ..tableaux import is_value
 from ..texte import clean_cell, join_lines
@@ -47,7 +48,7 @@ def nested_cells(t, rows, body_lines=()):
                         and not any(_in_box(c, mid_x(l), mid_y(l)) for _, _, c in inners)]
                 text = clean_cell(join_lines([l["text"] for l in kept]))
                 if text != rows[h][k]:
-                    rows[h][k] = text
+                    rows[h][k] = Cellule(text, kept)
                     trimmed.add((h, k))
                     emptied += 1
     for (i, j), c in at.items():
@@ -126,8 +127,9 @@ def split_amount_column(t, rows, body_lines):
                 keep = sorted((l2 for l2 in lines if l2 not in out), key=lambda l2: (round(l2["bbox"][1]), l2["bbox"][0]))
                 text = join_lines(l2["text"] for l2 in keep)
                 break
-        r[j] = clean_cell(text)
-        new.append(r + [clean_cell(" ".join(l["text"] for l in sorted(out, key=lambda l: l["bbox"][1])))])
+        r[j] = Cellule(clean_cell(text), [l for l in lines if l not in out])
+        out = sorted(out, key=lambda l: l["bbox"][1])
+        new.append(r + [Cellule(clean_cell(" ".join(l["text"] for l in out)), out)])
     compte("colonne-des-montants-separee")
     return new
 
@@ -157,7 +159,7 @@ def fill_missing_cells(t, rows, body_lines):
             lines = sorted((l for l in body_lines if y0 <= mid_y(l) < y1 and x0 <= mid_x(l) < x1
                             and l["bbox"][0] >= x0 - 3), key=lambda l: (round(l["bbox"][1]), l["bbox"][0]))
             if lines:
-                rows[i][j] = clean_cell(join_lines(l["text"] for l in lines))
+                rows[i][j] = Cellule(clean_cell(join_lines(l["text"] for l in lines)), lines)
                 filled += 1
     if filled:
         compte("cellules-absentes-remplies")
@@ -185,7 +187,7 @@ def fill_header_cells(t, rows, body_lines):
             continue
         j = next((j for j, (a, b) in enumerate(zip(edges, edges[1:])) if a <= xm < b), None)
         if j is not None and not head[j] and l["bbox"][0] >= edges[j] - 3 and l["bbox"][2] <= edges[j + 1] + 3:
-            head[j] = clean_cell(l["text"])
+            head[j] = Cellule(clean_cell(l["text"]), [l])
     if head != rows[0]:
         compte("entete-hors-cellule-remis")
         return [head] + rows[1:]

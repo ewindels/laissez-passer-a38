@@ -2,6 +2,8 @@
 
 import re
 
+from .geometrie import mid_x, mid_y
+from .modele import morceaux
 from .pipeline import compte
 from .texte import join_lines
 
@@ -166,6 +168,34 @@ def set_groups(t):
         t["groupes"] = groups
     else:
         t.pop("groupes", None)
+
+
+def defauts_grille(rows, rect, body_lines):
+    """Ce que les morceaux des cellules disent de l'extraction, compté sans rien changer :
+    - `invariant-ligne-non-lue` : une ligne du PDF dans le cadre du tableau n'est dans aucune cellule ;
+    - `invariant-cellule-sans-morceaux` : une cellule remplie ne dit pas de quelles lignes elle vient ;
+    - `invariant-texte-hors-morceaux` : le texte d'une cellule n'est pas fait de ses morceaux (texte
+      PyMuPDF coupé entre deux cellules, ou pris ailleurs) ;
+    - `invariant-deux-montants` : une cellule porte deux montants imprimés à deux hauteurs (deux rangées lues en une) ;
+    - `invariant-hors-colonne` : un montant imprimé hors de l'alignement des autres montants de sa colonne
+      (au moins trois), sans les recouvrir."""
+    x0, y0, x1, y1 = rect
+    cells = [c for r in rows for c in r if c]
+    lues = {id(m.get("ligne", m)) for c in cells for m in morceaux(c)}
+    compte("invariant-ligne-non-lue", sum(1 for l in body_lines if x0 <= mid_x(l) <= x1 and y0 <= mid_y(l) <= y1
+                                         and l["text"].strip() and id(l) not in lues))
+    compte("invariant-cellule-sans-morceaux", sum(1 for c in cells if not morceaux(c)))
+    chars = lambda t: sorted(ch for ch in t if not ch.isspace())
+    compte("invariant-texte-hors-morceaux", sum(
+        1 for c in cells if morceaux(c) and chars(c) != chars("".join(m["text"] for m in morceaux(c)))))
+    compte("invariant-deux-montants", sum(
+        1 for c in cells if len({round(m["bbox"][1]) for m in morceaux(c) if is_value(m["text"])}) >= 2))
+    for j in range(max((len(r) for r in rows), default=0)):
+        xs = [(min(m["bbox"][0] for m in morceaux(c)), max(m["bbox"][2] for m in morceaux(c)))
+              for c in (r[j] for r in rows if j < len(r)) if c and is_value(c) and morceaux(c)]
+        if len(xs) >= 3:
+            a, b = sorted(x[0] for x in xs)[len(xs) // 2], sorted(x[1] for x in xs)[len(xs) // 2]
+            compte("invariant-hors-colonne", sum(1 for x0_, x1_ in xs if x1_ < a - 1 or x0_ > b + 1))
 
 
 def attach_units(body):

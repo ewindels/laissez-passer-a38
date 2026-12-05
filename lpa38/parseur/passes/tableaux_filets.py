@@ -9,9 +9,10 @@ import pymupdf
 
 from ..gabarits import actif
 from ..geometrie import VERTICAL_TOL, column_separators, extended_right, mid_x, mid_y, on_x, rows_by_y, vertical_at
+from ..modele import Cellule
 from ..pipeline import compte
 from ..source import horizontal_rules, thin_segments
-from ..tableaux import TABLE_NOTE, is_value, make_table
+from ..tableaux import TABLE_NOTE, defauts_grille, is_value, make_table
 from ..texte import clean_cell, join_lines
 from .tableaux_cellules import nested_cells
 from .tableaux_rangees import _band_row, band_lines, band_rows
@@ -443,10 +444,11 @@ def ruled_tables(page, body_lines, taken):
                 for c0, c1 in cols:
                     cell = sorted((l for l in band if l["bbox"][0] >= c0 - 1 and l["bbox"][2] <= c1 + 1),
                                   key=lambda l: (l["bbox"][1], l["bbox"][0]))
-                    row.append(join_lines(l["text"] for l in cell))
+                    row.append(Cellule(join_lines(l["text"] for l in cell), cell))
                 rows.append(row)
                 n_head += is_head
             taken.append(region)
+            defauts_grille(rows, region, body_lines)
             out.append({"type": "tableau", "bbox": [round(v, 1) for v in region],
                         "tableau": make_table(rows, header_rows=n_head)})
     return out

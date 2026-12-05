@@ -4,6 +4,7 @@ montants fusionnés entre colonnes voisines."""
 import re
 
 from ..geometrie import mid_x, mid_y, split_line_by_cols
+from ..modele import Cellule, morceaux
 from ..pipeline import compte
 from ..tableaux import is_value
 from ..texte import clean_cell, join_lines
@@ -46,7 +47,7 @@ def _band_row(page, lines, cols, present):
     for c0, c1 in zip(bounds, bounds[1:]):
         cell = sorted((pc for pc in pieces if c0 - 1 <= mid_x(pc) < c1 + 1),
                       key=lambda pc: (round(pc["bbox"][1]), pc["bbox"][0]))
-        row[cols.index(c0)] = clean_cell(join_lines(pc["text"] for pc in cell))
+        row[cols.index(c0)] = Cellule(clean_cell(join_lines(pc["text"] for pc in cell)), cell)
     return row
 
 
@@ -70,7 +71,7 @@ def stacked_rows(lines, cols, present=None):
             j = next((cols.index(a) for a, b in zip(bounds, bounds[1:]) if a - 1 <= xm < b + 1), None)
             if j is None or rows[k][j]:
                 return None
-            rows[k][j] = clean_cell(l["text"])
+            rows[k][j] = Cellule(clean_cell(l["text"]), [l])
             filled.add(j)
     if len(filled) < 2 or any(not r[j] for r in rows for j in filled):
         return None
@@ -102,7 +103,8 @@ def _split_two_panels(by_col, cols, present, mid):
         row = [""] * width
         for j in range(start, start + width):
             if j in by_col:
-                row[j - start] = join_lines(clean_cell(l["text"]) for l in sorted(by_col[j], key=lambda l: l["bbox"][1]))
+                row[j - start] = Cellule(join_lines(clean_cell(l["text"]) for l in sorted(by_col[j], key=lambda l: l["bbox"][1])),
+                                         by_col[j])
         return [row]
 
     lrows = lrows or single(0, mid)
@@ -144,15 +146,15 @@ def _extract_value_levels(values, labels):
         if levels and abs(l["bbox"][1] - levels[-1][0]) <= 2:
             if j in levels[-1][1]:
                 return None
-            levels[-1][1][j] = clean_cell(l["text"])
+            levels[-1][1][j] = Cellule(clean_cell(l["text"]), [l])
         else:
-            levels.append([l["bbox"][1], {j: clean_cell(l["text"])}])
+            levels.append([l["bbox"][1], {j: Cellule(clean_cell(l["text"]), [l])}])
     for j, l in values:
         if not _is_number_line(l):
             level = next((v for v in levels if abs(l["bbox"][1] - v[0]) <= 2), None)
             if level is None or j in level[1]:
                 return None
-            level[1][j] = clean_cell(l["text"])
+            level[1][j] = Cellule(clean_cell(l["text"]), [l])
     size = max(l["size"] for _, l in values)
     merged = []
     for v in levels:
@@ -202,7 +204,7 @@ def _pair_labels_to_levels(labels, values, levels, cols, head):
         row = [""] * (len(cols) - 1)
         for j in sorted({j for j, _ in lbls}):
             ls = [l for j2, l in lbls if j2 == j]
-            row[j] = join_lines(clean_cell(l["text"]) for l in sorted(ls, key=lambda l: (round(l["bbox"][0] / 3), l["bbox"][1])))
+            row[j] = Cellule(join_lines(clean_cell(l["text"]) for l in sorted(ls, key=lambda l: (round(l["bbox"][0] / 3), l["bbox"][1]))), ls)
         for j, v in (level[1].items() if level else ()):
             row[j] = v
         return row
@@ -224,7 +226,8 @@ def _pair_labels_to_levels(labels, values, levels, cols, head):
     if head:
         top = [""] * (len(cols) - 1)
         for j, l in sorted(head, key=lambda v: v[1]["bbox"][1]):
-            top[j] = join_lines([top[j], clean_cell(l["text"])]) if top[j] else clean_cell(l["text"])
+            top[j] = Cellule(join_lines([top[j], clean_cell(l["text"])]) if top[j] else clean_cell(l["text"]),
+                             morceaux(top[j]) + (l,))
         rows.insert(0, top)
     return rows
 
@@ -297,13 +300,14 @@ def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
                     if not is_value(txt) or c in placed or l["bbox"][0] + 8 < cols[c] or l["bbox"][2] - 8 > cols[c + 1]:
                         ok = False
                         break
-                    placed[c] = txt
+                    placed[c] = Cellule(txt, [l])
                 if ok and any(c > k for c in placed) and (not lbls or 0 not in placed) \
                         and (len(placed) >= 2 or lbls or all(cols[c + 1] - cols[c] >= 20 for c in placed)):
                     for c in range(k, m):
                         nr[c] = placed.get(c, "")
                     if lbls:
-                        nr[0] = clean_cell(join_lines(l["text"] for l in sorted(lbls, key=lambda l: (round(l["bbox"][1]), l["bbox"][0]))))
+                        nr[0] = Cellule(clean_cell(join_lines(l["text"] for l in sorted(lbls, key=lambda l: (round(l["bbox"][1]), l["bbox"][0])))),
+                                        lbls)
                     changed = True
             k = m
         else:
@@ -318,7 +322,7 @@ def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
                     if len(pcs) == 2:
                         left, right = clean_cell(pcs[0]["text"]), clean_cell(pcs[1]["text"])
                         if left and right and is_value(left):
-                            nr[c - 1], nr[c] = left, right
+                            nr[c - 1], nr[c] = Cellule(left, [pcs[0]]), Cellule(right, [pcs[1]])
                             changed = True
     if changed:
         compte("montants-fusionnes-separes")
@@ -452,7 +456,7 @@ def split_stacked(t, rows, body_lines, page=None, right=None):
                 if last:
                     txt = clean_cell(join_lines(l["text"] for l in last))
                     if len(txt) > len(nr[-1]):
-                        nr[-1] = txt
+                        nr[-1] = Cellule(txt, last)
             out.append(nr)
         else:
             out += chunk

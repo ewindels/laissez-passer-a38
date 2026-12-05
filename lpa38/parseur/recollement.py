@@ -3,6 +3,7 @@
 import re
 
 from .blocs import continues, merge_into
+from .modele import joindre
 from .pipeline import compte
 from .tableaux import is_continuation_row, merge_header, set_groups
 from .texte import join_lines, squash
@@ -101,7 +102,7 @@ def merge_tables_across_pages(prev_items, items):
         last = pt["lignes"][-1]
         for k, c in enumerate(rows[0]):
             if c and k < len(last):
-                last[k] = join_lines([last[k], c])
+                last[k] = joindre([last[k], c], join_lines([last[k], c]))
         pt["rangees_recollees"] = pt.get("rangees_recollees", 0) + 1
         compte("cellule-continuee-page-suivante")
         rows = rows[1:]

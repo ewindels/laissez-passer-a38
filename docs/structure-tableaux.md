@@ -190,7 +190,7 @@ Hors de ces familles, le tableau abstrait suffit : chemins, calculs et agrégats
 
 ### La cellule
 
-Dans le parseur, une cellule n'est plus une chaîne : `Cellule(texte, morceaux, bbox)`. `morceaux` sont les lignes du PDF (ou leurs fragments, quand `split_line_by_cols` coupe une ligne) qui la composent, avec leur style. `texte` se calcule toujours à partir des morceaux (`join_lines`, `clean_cell`). `Grille.rows` devient une grille de `Cellule`. Les cellules d'en-tête gardent aussi leur étendue (une cellule « Autorisations d'engagement » qui couvre trois colonnes).
+*Fait (étape 1).* Une cellule est une `Cellule` (`parseur/modele.py`) : une chaîne, son texte tel qu'il sort, qui porte ses `morceaux`, les lignes du PDF (ou leurs fragments, quand `split_line_by_cols` coupe une ligne, avec `ligne` vers la ligne entière) qui la composent, avec leur style et leur position. Parce que c'est une chaîne, tout ce qui lit le texte d'une cellule le lit sans changement : la sortie est identique octet pour octet. Chaque passe qui fait une cellule à partir de lignes la crée avec elles ; la grille de PyMuPDF (`cellules_pymupdf`) reçoit les lignes dont le centre tombe dans chaque cellule, en gardant le texte de PyMuPDF ; le recollement entre pages joint les morceaux (`joindre`). L'étendue des cellules d'en-tête fusionnées se lit sur leurs morceaux ; le cadre exact de la cellule viendra à l'étape 2 si la structure en a besoin.
 
 ### La structure de chaque rangée
 
@@ -206,6 +206,8 @@ Avec les morceaux, le parseur vérifie lui-même son extraction, sans relire le 
 4. un tableau qui commence par une sous-ligne, ou par une rangée de niveau 1 sans parent, sous un tableau de la page précédente qui a les mêmes colonnes, n'a pas été recollé.
 
 Une rangée qui viole un invariant porte un défaut (`hors-colonne`, `saute`, `deux-montants`, `non-recolle`). Ces défauts remplacent `lecture_tableau`.
+
+*Mesure de l'étape 1* (`defauts_grille`, comptés dans `lpa38 regles` sous `invariant-…`, sur les 18 046 tableaux de RAP Défense). Trois invariants sont des défauts : `ligne-non-lue` (1), `deux-montants` (3) et `hors-colonne` (2, version « montant hors de l'alignement des autres montants de sa colonne »). Au moins l'un d'eux touche 51 % des 173 tableaux mal extraits, 1,4 % des 214 tableaux fidèles au PDF et 4,6 % des 17 659 tableaux sans écart. `deux-montants` seul : 36 % des mal extraits, aucun fidèle. Les deux autres compteurs disent où l'ancrage des morceaux manque encore, pas un défaut : `cellule-sans-morceaux` (texte PyMuPDF dont aucune ligne n'a son centre dans la cellule) et `texte-hors-morceaux` (texte PyMuPDF coupé entre deux cellules au milieu d'une ligne) touchent 7 à 8 % des tableaux justes. L'autre moitié des mal extraits (84 tableaux : surtout des nombres du PDF sautés ou des cellules absentes du PDF) n'est pas vue : c'est l'objet du 4e invariant et de la structure, à l'étape 2. `lecture_tableau` reste jusque-là.
 
 ## Les passes
 
@@ -278,7 +280,7 @@ Ce qui sort de `controles.py` : `_formula_rows`, `_key_rows`, `_collapse`, `_pai
 
 Chaque étape : `lpa38 build` complet, `lpa38 diff-corpus` lu en entier, `lpa38 accepter` après relecture, `lpa38 regles`, un commit.
 
-1. **Cellules à morceaux.** `Cellule` dans `Grille`, passes et recollement, étendue des cellules d'en-tête. Aucun changement de sortie attendu ; tout changement dans `diff-corpus` doit être une amélioration (texte refait sur les lignes du PDF). Les invariants sont calculés et comptés, pas publiés.
+1. **Cellules à morceaux.** *Fait.* `Cellule` dans les passes et le recollement ; sortie inchangée ; invariants comptés (mesure plus haut).
 2. **Structure interne, contrôle en double.** `parseur/structure.py`. Le nouveau contrôle tourne à côté de l'ancien et affiche les deux comptes. Critère : sur tout le corpus, au moins autant de totaux vérifiés qu'aujourd'hui, et les écarts de RAP Défense répartis entre `structure` et `source`.
 3. **Le contrôle bascule.** L'ancien `totaux_tableaux` et ses lectures sortent de `controles.py`, `lecture_tableau` de `outils.py`. `_groupes` route par cause. Les signalements `source` devenus sans objet sont relus.
 4. **Le tableau abstrait publié.** `rangees`, `colonnes_chemins`, `calculs`, `titre` tiré de la légende ; forme à plat dans `lpa38 voir`. Le contrôle lit désormais `calculs`. `groupes` retiré (les rangées `groupe` le remplacent).
