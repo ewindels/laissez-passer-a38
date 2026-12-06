@@ -1,8 +1,12 @@
 """Éléments communs aux pages HTML du site (`site.py` et `site_series.py`)."""
 
 import html
+import os
+import re
 
 STATUTS = {"brut": "Brut", "admis": "Admis", "conforme": "Conforme"}
+HREF = re.compile(r'(?:href|src)="([^"]+)"')
+ID = re.compile(r'\bid="([^"]+)"')
 
 
 def esc(s):
@@ -29,3 +33,36 @@ def layout(title, body, depth, extra_head=""):
 </body>
 </html>
 """
+
+
+def verifier_liens(dist, root=None):
+    """Chaque lien relatif du site mène à un fichier qui existe, et chaque ancre à un `id` de la page."""
+    from . import depot
+    ids, casses = {}, []
+    for dossier, _, fichiers in os.walk(dist):
+        for f in fichiers:
+            if not f.endswith(".html"):
+                continue
+            page = os.path.join(dossier, f)
+            for h in set(HREF.findall(open(page).read())):
+                h = html.unescape(h)
+                if h.startswith(("http:", "https:", "mailto:", "data:")):
+                    continue
+                cible, _, ancre = h.partition("#")
+                cible = os.path.normpath(os.path.join(dossier, cible)) if cible else page
+                if os.path.isdir(cible):
+                    cible = os.path.join(cible, "index.html")
+                if not os.path.exists(cible):
+                    rel = os.path.relpath(cible, dist)
+                    if root and (rel.startswith("archive/") or rel.startswith("corpus/") or rel.startswith("series/")):
+                        alt = depot.source_path(root, rel) if rel.startswith("archive/") else os.path.join(root, rel)
+                        if os.path.exists(alt):
+                            continue
+                    casses.append((os.path.relpath(page, dist), h))
+                    continue
+                if ancre and cible.endswith(".html"):
+                    if cible not in ids:
+                        ids[cible] = set(ID.findall(open(cible).read()))
+                    if ancre not in ids[cible]:
+                        casses.append((os.path.relpath(page, dist), h))
+    return casses

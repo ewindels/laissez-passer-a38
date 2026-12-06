@@ -21,7 +21,6 @@ PLAFONDS_EXISTANTS = {
     "lpa38/series/indicateurs.py": 535,
     "lpa38/series/indicateurs_performance.py": 585,
     "lpa38/series/recettes_fiscales.py": 556,
-    "lpa38/site_series.py": 743,
 }
 
 INTERDITS_PARSEUR = (

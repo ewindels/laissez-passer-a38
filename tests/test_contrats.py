@@ -247,5 +247,61 @@ class TestSortieTableaux(unittest.TestCase):
             self.assertEqual(tbl["controle"].to_pylist(), ["ecart-source", "ecart-source"])
 
 
+class TestSiteSeriesGenerique(unittest.TestCase):
+    def test_decouverte_et_rendu_serie_synthetique(self):
+        import json
+        import os
+        import tempfile
+        from lpa38 import site_series
+
+        with tempfile.TemporaryDirectory() as tmp:
+            sdir = os.path.join(tmp, "series", "demo-serie")
+            os.makedirs(sdir)
+            with open(os.path.join(sdir, "serie.json"), "w") as f:
+                json.dump({
+                    "serie": "demo-serie",
+                    "description": "Série de démonstration générique.",
+                    "editions": [{"id": "demo-2025", "millesime": 2025}, {"id": "demo-2026", "millesime": 2026}],
+                }, f)
+            entite = {
+                "cle": "demo:alpha/sous-item",
+                "intitule_courant": "Indicateur alpha",
+                "editions": {"presentes": [2025, 2026], "premiere": 2025, "derniere": 2026},
+                "intitules": [{"intitule": "Indicateur alpha", "editions": [2025, 2026]}],
+                "etats": [{"millesime": 2026, "edition": "demo-2026", "source": "demo-2026#p001-y010"}],
+                "points": [
+                    {"annee": 2025, "millesime": 2025, "nature": "prevision", "etat": "chiffre",
+                     "valeur": 12.5, "brut": "12,5", "unite": "M€", "edition": "demo-2025",
+                     "source": "demo-2025#p001-t020"},
+                    {"annee": 2026, "millesime": 2026, "nature": "prevision", "etat": "chiffre",
+                     "valeur": 15.0, "brut": "15", "unite": "M€", "edition": "demo-2026",
+                     "source": "demo-2026#p001-t020"},
+                ],
+            }
+            with open(os.path.join(sdir, "entites.jsonl"), "w") as f:
+                f.write(json.dumps(entite) + "\n")
+            with open(os.path.join(sdir, "points.parquet"), "wb") as f:
+                f.write(b"PAR1")
+            with open(os.path.join(tmp, "catalogue.json"), "w") as f:
+                json.dump({"documents": []}, f)
+
+            d = site_series.charger(tmp)
+            self.assertIn("demo-serie", d["series"])
+            self.assertIn("demo:alpha/sous-item", d["series"]["demo-serie"]["entites"])
+
+            liens = site_series.liens_fiches(d, "demo-2026")
+            self.assertIn("p001-y010", liens)
+            self.assertIn("s/demo-serie/demo-alpha-sous-item/index.html", liens["p001-y010"])
+
+            dist = os.path.join(tmp, "dist")
+            bloc_accueil = site_series.build(dist, tmp, d)
+            self.assertIn("s/demo-serie/index.html", bloc_accueil)
+            self.assertTrue(os.path.isfile(os.path.join(dist, "s", "index.html")))
+            self.assertTrue(os.path.isfile(os.path.join(dist, "s", "demo-serie", "index.html")))
+            ent_html = open(os.path.join(dist, "s", "demo-serie", "demo-alpha-sous-item", "index.html")).read()
+            self.assertIn("Indicateur alpha", ent_html)
+            self.assertIn("<svg", ent_html)
+
+
 if __name__ == "__main__":
     unittest.main()

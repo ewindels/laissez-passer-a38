@@ -278,7 +278,7 @@ def build_site(entries, root, partiel=False):
     index = f"""
 <main class="home">
   <h1>Laissez-passer A38</h1>
-  <p class="intro">Prototype. Chaque document est transcrit depuis son PDF officiel, avec l'adresse de chaque passage et l'image de la page d'origine. Les séries suivent chaque dépense fiscale, mission et impôt d'une édition à l'autre ; chaque chiffre renvoie à son passage.</p>
+  <p class="intro">Prototype. Chaque document est transcrit depuis son PDF officiel, avec l'adresse de chaque passage et l'image de la page d'origine. Les séries suivent chaque entité d'une édition à l'autre ; chaque chiffre renvoie à son passage.</p>
   {entites}
   <h2>Documents</h2>
   <ul class="doc-list">{''.join(cards)}</ul>
