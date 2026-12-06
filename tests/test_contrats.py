@@ -726,5 +726,74 @@ class TestRecollementEtTotaux(unittest.TestCase):
         self.assertFalse(_wrapped_number(stacked, cols))
 
 
+class TestMessagesValidationCLI(unittest.TestCase):
+    def test_parse_path_invalide_donne_exemples(self):
+        for mauvais in ("5,6", "lignes[5,6]", ""):
+            with self.subTest(chemin=mauvais):
+                with self.assertRaises(ValueError) as ctx:
+                    corrections.parse_path(mauvais)
+                msg = str(ctx.exception)
+                self.assertIn("lignes[5][6]", msg)
+                self.assertIn("en_tetes[0][2]", msg)
+                self.assertIn("texte", msg)
+
+    def test_corriger_lot_messages_auto_correctifs(self):
+        import argparse
+        import json
+        import tempfile
+        from pathlib import Path
+        from lpa38 import __main__ as cli
+
+        with tempfile.TemporaryDirectory() as tmp:
+            lot_bad = Path(tmp) / "bad.jsonl"
+            lot_bad.write_text("{pas du json\n", encoding="utf-8")
+            with self.assertRaises(SystemExit) as ctx:
+                corrections.load_lot(str(lot_bad))
+            for cle in ("cible", "champ", "apres", "chercher", "remplacer", "motif"):
+                self.assertIn(cle, str(ctx.exception))
+
+            lot_missing = Path(tmp) / "missing.jsonl"
+            lot_missing.write_text(
+                json.dumps({"bloc": "p001-t1", "champ": "lignes[0][1]", "apres": "10", "motif": "test"}) + "\n",
+                encoding="utf-8",
+            )
+            args = argparse.Namespace(doc_id="demo", retirer=None, lot=str(lot_missing))
+            with self.assertRaises(SystemExit) as ctx:
+                cli.cmd_corriger(args, {"demo": {"id": "demo", "collection": "demo"}})
+            msg = str(ctx.exception)
+            self.assertIn("« cible » manque", msg)
+            for cle in ("cible", "champ", "apres", "chercher", "remplacer", "motif"):
+                self.assertIn(cle, msg)
+
+    def test_signaler_messages_auto_correctifs_et_exemples_valides(self):
+        import json
+        from lpa38 import signalements
+
+        blocks = [{"id": "p015-n1", "type": "note", "texte": "Note 1"}]
+        for nature, ex in signalements.EXEMPLES.items():
+            with self.subTest(exemple=nature):
+                self.assertIsNone(signalements.validate(json.loads(ex), blocks, []))
+
+        with self.assertRaises(SystemExit) as ctx:
+            signalements.parse_specs(["{invalide"])
+        for nature in ("source", "defaut", "question"):
+            self.assertIn(signalements.EXEMPLES[nature], str(ctx.exception))
+
+        for nature, spec in (
+            ("source", {"nature": "source", "controle": "totaux-tableaux", "constat": "écart"}),
+            ("defaut", {"nature": "defaut", "constat": "texte coupé"}),
+            ("question", {"nature": "question", "etiquette": "Mauvaise", "constat": "choix"}),
+        ):
+            with self.subTest(nature=nature):
+                with self.assertRaises(SystemExit) as ctx:
+                    signalements.add("/tmp", {"id": "demo"}, [spec], blocks, [])
+                self.assertIn(signalements.EXEMPLES[nature], str(ctx.exception))
+
+        with self.assertRaises(SystemExit) as ctx:
+            signalements.add("/tmp", {"id": "demo"}, [{"etiquette": "x", "constat": "y"}], blocks, [])
+        for nature in ("source", "defaut", "question"):
+            self.assertIn(signalements.EXEMPLES[nature], str(ctx.exception))
+
+
 if __name__ == "__main__":
     unittest.main()

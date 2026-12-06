@@ -39,6 +39,11 @@ NATURES = {
     "source": "le PDF se contredit ; ou, avec `controle`, un écart levé par ce contrôle est reconnu",
     "question": "une décision qui revient à l'humain",
 }
+EXEMPLES = {
+    "source": '{"nature": "source", "etiquette": "total-faux", "controle": "totaux-tableaux", "tableau": "p015-t1", "ligne": 12, "colonne": 1, "constat": "…"}',
+    "defaut": '{"nature": "defaut", "etiquette": "note-sans-appel", "bloc": "p015-n1", "constat": "…"}',
+    "question": '{"nature": "question", "etiquette": "choix-editorial", "constat": "…"}',
+}
 ETIQUETTE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
@@ -145,12 +150,40 @@ def validate(s, blocks, records):
     return None
 
 
+def parse_specs(items, lot=None):
+    """Lit les JSON passés en arguments ou depuis `--lot` ; quitte avec des exemples si JSON invalide."""
+    if lot:
+        with open(lot) as f:
+            raw = [l for l in f if l.strip()]
+    else:
+        raw = list(items)
+    specs = []
+    for n, txt in enumerate(raw, 1):
+        try:
+            obj = json.loads(txt)
+        except json.JSONDecodeError as e:
+            sys.exit(f"JSON invalide (entrée {n}) : {e}\nExemples :\n"
+                     + "\n".join(f"  {k} : {v}" for k, v in EXEMPLES.items()))
+        if not isinstance(obj, dict):
+            sys.exit(f"objet JSON attendu (entrée {n})\nExemples :\n"
+                     + "\n".join(f"  {k} : {v}" for k, v in EXEMPLES.items()))
+        specs.append(obj)
+    return specs
+
+
 def add(root, entry, specs, blocks, records):
     """Ajoute des signalements, vérifiés sur la sortie actuelle (tout ou rien)."""
     from .outils import stabiliser
-    errors = [f"  {n} : {err}" for n, s in enumerate(specs, 1) if (err := validate(s, blocks, records))]
+    errors, natures = [], []
+    for n, s in enumerate(specs, 1):
+        if err := validate(s, blocks, records):
+            errors.append(f"  {n} : {err}")
+            if s.get("nature") in EXEMPLES and s["nature"] not in natures:
+                natures.append(s["nature"])
     if errors:
-        sys.exit("aucun signalement ajouté :\n" + "\n".join(errors))
+        ex = [EXEMPLES[k] for k in (natures or EXEMPLES)]
+        sys.exit("aucun signalement ajouté :\n" + "\n".join(errors)
+                 + "\nExemple :\n" + "\n".join(f"  {e}" for e in ex))
     items = load(entry["id"], root)
     nxt = max([s["id"] for s in items] or [0]) + 1
     auteur = os.environ.get("LPA38_AUTEUR") or "agent"

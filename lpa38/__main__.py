@@ -15,7 +15,7 @@ import time
 
 from . import admission, collection, depot, outils, rapprochements, series, signalements, sortie, structure
 from .build import build
-from .corrections import NATURES, append, get_path, load, parse_path, path_for, target_root
+from .corrections import EXEMPLE_LOT, NATURES, append, get_path, load, load_lot, parse_path, path_for, target_root
 from .parseur import source
 from .site import build_site
 
@@ -423,10 +423,10 @@ def cmd_corriger(a, cat):
         print(f"{len(ids)} correction(s) retirée(s) : {sorted(ids)}. Reconstruis : python -m lpa38 build {a.doc_id}")
         return 0
     if a.lot:
-        specs = [json.loads(l) for l in open(a.lot) if l.strip()]
+        specs = load_lot(a.lot)
     else:
         if not (a.cible and a.champ and a.motif):
-            sys.exit("usage : corriger <doc> <cible> <champ> (<valeur> | --chercher … --remplacer …) --motif …")
+            sys.exit("usage : corriger <doc> <cible> <champ> (<valeur> | --chercher … --remplacer …) --motif … (ex. champ : lignes[5][6], en_tetes[0][2], texte)")
         spec = {"cible": a.cible, "champ": a.champ, "motif": a.motif, "nature": a.nature, "auteur": a.auteur}
         if a.chercher is not None:
             spec.update(chercher=a.chercher, remplacer=a.remplacer if a.remplacer is not None else a.apres)
@@ -440,7 +440,8 @@ def cmd_corriger(a, cat):
         except ValueError as e:
             errors.append(f"  ligne {n} ({spec.get('cible')} {spec.get('champ')}) : {e}")
     if errors:
-        sys.exit("aucune correction enregistrée :\n" + "\n".join(errors))
+        sys.exit("aucune correction enregistrée :\n" + "\n".join(errors)
+                 + (f"\nExemple --lot : {EXEMPLE_LOT}" if a.lot else ""))
     for c in made:
         c = append(a.doc_id, ROOT, c)
         cible = c.get("bloc") or c.get("enregistrement")
@@ -627,8 +628,7 @@ def cmd_signaler(a, cat):
     entry = cat[a.doc_id]
     if a.retirer:
         return signalements.remove(ROOT, entry, outils._ranges(a.retirer))
-    specs = [json.loads(l) for l in open(a.lot) if l.strip()] if a.lot else [json.loads(x) for x in a.json]
-    return signalements.add(ROOT, entry, specs, *load_output(entry))
+    return signalements.add(ROOT, entry, signalements.parse_specs(a.json, a.lot), *load_output(entry))
 
 
 def main(argv=None):
@@ -719,18 +719,18 @@ def main(argv=None):
     c = cmd("corriger", "enregistre une correction à la main dans corrections/<doc-id>.jsonl (la valeur "
             "actuelle est lue dans la sortie)", cmd_corriger, "1")
     c.add_argument("cible", nargs="?")
-    c.add_argument("champ", nargs="?")
+    c.add_argument("champ", nargs="?", help="ex. lignes[5][6], en_tetes[0][2], texte")
     c.add_argument("apres", nargs="?", metavar="valeur", help="la nouvelle valeur du champ")
     c.add_argument("--motif")
     c.add_argument("--nature", default="extraction", choices=NATURES)
     c.add_argument("--auteur", help="par défaut $LPA38_AUTEUR, sinon « agent »")
     c.add_argument("--chercher", metavar="passage", help="ne remplace que ce passage, qui doit être unique")
     c.add_argument("--remplacer", metavar="texte")
-    c.add_argument("--lot", metavar="fichier.jsonl", help="une correction par ligne (mêmes clés) ; tout ou rien")
+    c.add_argument("--lot", metavar="fichier.jsonl", help="JSONL : cible, champ, apres (ou chercher + remplacer), motif ; tout ou rien")
     c.add_argument("--retirer", metavar="6,7", help="retire des corrections par identifiant")
     c = cmd("signaler", "enregistre ce qu'aucun autre fichier ne garde (défaut non réglé, écart de la source, "
             "question pour l'humain) dans signalements/<doc-id>.jsonl, cible vérifiée", cmd_signaler, "1")
-    c.add_argument("json", nargs="*", metavar="'<json>'")
+    c.add_argument("json", nargs="*", metavar="'<json>'", help=f"ex. {signalements.EXEMPLES['defaut']}")
     c.add_argument("--lot", metavar="fichier.jsonl")
     c.add_argument("--retirer", metavar="3,4")
     c = cmd("signalements", "tous les signalements du corpus, par nature et par étiquette",

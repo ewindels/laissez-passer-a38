@@ -30,10 +30,13 @@ parseur de collection recalcule ensuite ce qui en dérive (`rederiver`).
 """
 
 NATURES = ("extraction", "coquille-source", "orthographe-source")
+EXEMPLE_LOT = ('{"cible": "p015-t1", "champ": "lignes[5][6]", "apres": "…", "motif": "…"} '
+               '(clés : cible, champ, apres ou chercher + remplacer, motif)')
 
 import json
 import os
 import re
+import sys
 
 TOKEN = re.compile(r"\.?([A-Za-z_][A-Za-z0-9_]*)|\[(\d+)\]|\[(\d+)=([^\]]*)\]")
 
@@ -57,7 +60,7 @@ def parse_path(path):
     toks, pos = [], 0
     for m in TOKEN.finditer(path):
         if m.start() != pos:
-            raise ValueError(f"chemin invalide : {path!r}")
+            raise ValueError(f"chemin invalide : {path!r} (ex. lignes[5][6], en_tetes[0][2], texte)")
         if m.group(1) is not None:
             toks.append(m.group(1))
         elif m.group(2) is not None:
@@ -66,8 +69,25 @@ def parse_path(path):
             toks.append(Key(int(m.group(3)), m.group(4)))
         pos = m.end()
     if pos != len(path) or not toks:
-        raise ValueError(f"chemin invalide : {path!r}")
+        raise ValueError(f"chemin invalide : {path!r} (ex. lignes[5][6], en_tetes[0][2], texte)")
     return toks
+
+
+def load_lot(path):
+    """Lit un fichier `--lot` de corrections (JSONL) ; quitte avec les clés attendues si JSON invalide."""
+    specs = []
+    with open(path) as f:
+        for n, line in enumerate(f, 1):
+            if not line.strip():
+                continue
+            try:
+                obj = json.loads(line)
+            except json.JSONDecodeError as e:
+                sys.exit(f"JSON invalide (ligne {n}) : {e}\nExemple --lot : {EXEMPLE_LOT}")
+            if not isinstance(obj, dict):
+                sys.exit(f"objet JSON attendu (ligne {n})\nExemple --lot : {EXEMPLE_LOT}")
+            specs.append(obj)
+    return specs
 
 
 def target_root(target, toks):
