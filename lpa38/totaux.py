@@ -22,7 +22,7 @@ from .structure import (
     close, has_text, is_group, is_header, lisible, milliers_points, niveau, row_label, value,
 )
 
-MOYENNE = re.compile(r"(?i)\bmoyen")  # colonne de moyennes : son total n'est pas une somme
+MOYENNE = re.compile(r"(?i)\bmoyen|\bratio\b|co[ûu]t\s+unitaire")  # colonne non additive : son total n'est pas une somme
 INCLUS = re.compile(r"(?i)\(\s*inclus(?:es?)?\b")
 RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
 TOTAL_CAT = re.compile(r"(?i)^(?:sous-|s/)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
@@ -38,12 +38,12 @@ def _is_heading(row):
     return len(lettres) >= 4 and all(c.isupper() for c in lettres)
 
 
-def _without_dont(idx, label):
+def _without_dont(idx, label, is_dont=None):
     """Retire les rangées « dont … » et leurs sous-lignes immédiates à tiret (« - Personnel … »)."""
     out, in_dont = [], False
     for i in idx:
         lbl = label(i)
-        if DONT.match(lbl):
+        if is_dont(i) if is_dont else DONT.match(lbl):
             in_dont = True
             continue
         if in_dont and DASH_SUB.match(lbl):
@@ -94,12 +94,14 @@ def _key_rows(rows, i, points=False):
     keys = [j for j in range(lead) if j != at and (j < at or (r[j] or "").strip())]
     if not keys:
         # total par catégorie nommée dans son libellé (« Total des subventions… », « Sous-total FAS »)
-        m = TOTAL_CAT.match((r[at] or "").strip())
-        if m:
+        if m := TOTAL_CAT.match((r[at] or "").strip()):
             cat = m.group(1).strip().lower()
             matched = [k for k in range(i) if row_label(rows[k]).lower() == cat]
             if len(matched) < 2 and at == 0:
                 matched = [k for k in range(i) if filled(k, 0).lower() == cat and detail(k)]
+            if len(matched) < 2 and at == 0:
+                start = max((k + 1 for k in range(i) if TOTAL.match((rows[k][0] or "").strip())), default=0)
+                matched = [k for k in range(start, i) if (f := filled(k, 0).lower()) and len(f) >= 12 and cat.startswith(f) and detail(k)]
             if len(matched) >= 2:
                 return matched
         return None
@@ -263,10 +265,12 @@ def _sous_lignes(rows, i, cols, points=False):
     groups = [g for g in groups if g]
     if sum(1 for g in groups if len(g) >= 2) < 2:
         return []
-    firsts = [g[0] for g in groups]
-    top = set(_top_level(rows, firsts, 0, points) or firsts)
-    return [(f"lignes-de-rang-{n + 1}", [g[n] for g in groups if g[0] in top and n < len(g)])
-            for n in range(max(len(g) for g in groups))]
+    top_g = [g for g in groups if g[0] in set(_top_level(rows, [g[0] for g in groups], 0, points) or [g[0] for g in groups])]
+    out = [(f"lignes-de-rang-{n + 1}", [g[n] for g in top_g if n < len(g)]) for n in range(max(len(g) for g in groups))]
+    if any(len(g) == 1 for g in top_g) and sum(1 for g in top_g if len(g) >= 2) >= 2:
+        out += [("lignes-de-rang-1-completes", [g[0] for g in top_g if len(g) >= 2]),
+                ("lignes-de-dernier-rang", [g[-1] for g in top_g])]
+    return out
 
 
 def _sous_total(rows, seg, cols, points=False):
@@ -385,6 +389,8 @@ def calculs(tables, k, exclure_colonne=None):
         for side, side_cols in sides.items():
             label = (lambda x, s=side: (rows[x][s] or "").strip() if s < len(rows[x]) else "") if len(text_cols) >= 2 \
                 else (lambda x: row_label(rows[x]))
+            is_dont = (lambda x: bool(DONT.match(label(x)))) if len(text_cols) >= 2 \
+                else (lambda x, lim=min(side_cols, default=1): any(DONT.match((c or "").strip()) for c in rows[x][:lim]))
             here = lambda idx: [(k, x) for x in idx]
             keep = lambda x: not TOTAL.match(label(x)) and not INCLUS.search(label(x)) and not RATIO.search(label(x)) \
                 and not DIFFERENCE.match(label(x)) and not is_group(rows[x]) and not is_header(rows[x], cols_titres, points)
@@ -401,7 +407,7 @@ def calculs(tables, k, exclure_colonne=None):
             if below:
                 cands.append(("detail-dont-dessous", here(below), 1))
             for start in sorted({since_group, since_total}):
-                seg = [x for x in _without_dont(range(start, i), label) if keep(x)]
+                seg = [x for x in _without_dont(range(start, i), label, is_dont) if keep(x)]
                 if not seg:
                     continue
                 cands.append(("portee", here(seg), 2))
@@ -436,14 +442,14 @@ def calculs(tables, k, exclure_colonne=None):
                              and not RAPPORTE.search(label(x))]
                 if len(prev_tots) >= 2:
                     cands.append(("sous-totaux", here(prev_tots), 2))
-                    if tail := [x for x in _without_dont(range(since_total, i), label) if keep(x)]:
+                    if tail := [x for x in _without_dont(range(since_total, i), label, is_dont) if keep(x)]:
                         cands.append(("sous-totaux-et-queue", here(prev_tots + tail), 3))
             below_grp = []
             for x in range(i + 1, len(rows)):
                 if TOTAL.match(label(x)) or is_group(rows[x]) or is_header(rows[x], cols_titres, points):
                     break
                 below_grp.append(x)
-            below_grp = [x for x in _without_dont(below_grp, label) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]
+            below_grp = [x for x in _without_dont(below_grp, label, is_dont) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]
             if below_grp:
                 cands.append(("total-en-tete-de-groupe", here(below_grp), 2))
             cands.extend((name, here(idx), 2) for name, idx in _sous_lignes(rows, i, side_cols, points) if idx)

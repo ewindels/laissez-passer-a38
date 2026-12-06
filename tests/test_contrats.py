@@ -518,5 +518,139 @@ class TestIntertitresPlan(unittest.TestCase):
         self.assertEqual(merged[0]["niveau"], 4)
 
 
+class TestRecollementEtTotaux(unittest.TestCase):
+    def test_recollement_legende_et_super_entete(self):
+        """Recollement multipage : légende de colonne lue en ligne 0 sur la page précédente,
+        super-en-tête (AE/CP) non répété sur la suite, ou super-en-tête décalé d'une colonne."""
+        from lpa38.parseur.recollement import merge_tables_across_pages
+
+        # 1. Légende « Consommation » en ligne 0 sur la page 1, dans l'en-tête sur la page 2
+        prev = [{"type": "tableau", "page": 1, "bbox": [40, 200, 540, 750], "tableau": {
+            "colonnes": ["Action Prévision LFI", "Titre 2", "Total"],
+            "en_tetes": [["Action", "Titre 2", "Total"], ["Prévision LFI", "", ""]],
+            "lignes": [["Consommation", "", ""], ["01 Action A", "100", "100"], ["", "90", "90"]],
+        }}]
+        cur = [{"type": "tableau", "page": 2, "bbox": [40, 113, 540, 300], "tableau": {
+            "colonnes": ["Action Prévision LFI Consommation", "Titre 2", "Total"],
+            "en_tetes": [["Action Prévision LFI Consommation", "Titre 2", "Total"]],
+            "lignes": [["02 Action B", "50", "50"], ["", "45", "45"]],
+        }}]
+        rem = merge_tables_across_pages(prev, cur)
+        self.assertEqual(rem, [])
+        self.assertEqual(len(prev[0]["tableau"]["lignes"]), 4)
+        self.assertEqual(prev[0]["tableau"]["lignes"][0][0], "01 Action A")
+
+        # 2. Super-en-tête AE / CP absent de la suite
+        prev2 = [{"type": "tableau", "page": 1, "bbox": [40, 200, 540, 750], "tableau": {
+            "colonnes": ["Libellé", "AE LFI", "Consommation", "CP LFI", "Consommation"],
+            "en_tetes": [["", "AE", "", "CP", ""], ["Libellé", "LFI", "Consommation", "LFI", "Consommation"]],
+            "lignes": [["A", "10", "10", "10", "10"]],
+        }}]
+        cur2 = [{"type": "tableau", "page": 2, "bbox": [40, 113, 540, 300], "tableau": {
+            "colonnes": ["Libellé", "LFI", "Consommation", "LFI", "Consommation"],
+            "en_tetes": [["Libellé", "LFI", "Consommation", "LFI", "Consommation"]],
+            "lignes": [["B", "20", "20", "20", "20"]],
+        }}]
+        self.assertEqual(merge_tables_across_pages(prev2, cur2), [])
+        self.assertEqual(len(prev2[0]["tableau"]["lignes"]), 2)
+
+        # 3. Super-en-tête CP décalé d'une colonne
+        prev3 = [{"type": "tableau", "page": 1, "bbox": [40, 200, 540, 750], "tableau": {
+            "colonnes": ["Libellé", "CP LFI", "Consommation"],
+            "en_tetes": [["Libellé", "CP LFI", "Consommation"]],
+            "lignes": [["A", "10", "10"]],
+        }}]
+        cur3 = [{"type": "tableau", "page": 2, "bbox": [40, 113, 540, 300], "tableau": {
+            "colonnes": ["Libellé", "LFI", "CP Consommation"],
+            "en_tetes": [["Libellé", "LFI", "CP Consommation"]],
+            "lignes": [["B", "20", "20"]],
+        }}]
+        self.assertEqual(merge_tables_across_pages(prev3, cur3), [])
+        self.assertEqual(len(prev3[0]["tableau"]["lignes"]), 2)
+
+    def test_totaux_sous_lignes_categorie_ratio_dont(self):
+        """Totaux : action sans prévision LFI (une seule ligne), catégorie préfixée après un total
+        précédent, colonne Ratio non additive, et « - dont » en deuxième colonne de texte."""
+        from lpa38.totaux import calculs
+
+        # 1. Action 12 imprimée sur une seule ligne (consommation seule, sans prévision LFI)
+        t_pair = {"page": 1, "tableau": {
+            "colonnes": ["Action", "Titre 3", "Total"],
+            "lignes": [
+                ["06 – Dissuasion", "100", "100"],
+                ["", "110", "110"],
+                ["06-01 – Sous-action", "100", "100"],
+                ["", "110", "110"],
+                ["07 – Commandement", "200", "200"],
+                ["", "210", "210"],
+                ["12 – Parts étrangères", "50", "50"],
+                ["Total des AE prévues en LFI", "300", "300"],
+                ["Total des AE consommées", "370", "370"],
+            ],
+        }}
+        cs = calculs([t_pair], 0)
+        by_row = {c["rangee"]: c for c in cs}
+        self.assertEqual(by_row[7]["lecture"], "lignes-de-rang-1-completes")
+        self.assertEqual([t[1] for t in by_row[7]["termes"]], [0, 4])
+        self.assertEqual(by_row[8]["lecture"], "lignes-de-dernier-rang")
+        self.assertEqual([t[1] for t in by_row[8]["termes"]], [1, 5, 6])
+
+        # 2. Catégorie préfixée (« Total Masse salariale hors socle … et hors OPEX-MISSINT »)
+        t_ms = {"page": 1, "tableau": {
+            "colonnes": ["OS", "OP", "LFI", "RAP"],
+            "lignes": [
+                ["Masse salariale", "Socle", "1 000", "1 000"],
+                ["Total Masse salariale socle", "", "1 000", "1 000"],
+                ["MISSINT", "", "50", "60"],
+                ["Masse salariale hors socle - hors CAS pensions", "Non activité", "100", "110"],
+                ["", "Réservistes", "200", "220"],
+                ["Total Masse salariale hors socle - hors CAS pensions et hors OPEX-MISSINT", "", "300", "330"],
+            ],
+        }}
+        c_ms = [c for c in calculs([t_ms], 0) if c["rangee"] == 5][0]
+        self.assertEqual(c_ms["lecture"], "categorie")
+        self.assertEqual([t[1] for t in c_ms["termes"]], [3, 4])
+
+        # 3. Colonne Ratio non additive et « - dont » en 2e colonne sous un libellé en col. 0
+        t_dont = {"page": 1, "tableau": {
+            "colonnes": ["Catégorie", "Sous-catégorie", "Consommation", "Ratio"],
+            "lignes": [
+                ["", "Loyers", "100", "10"],
+                ["Infrastructures", "- dont autres loyers", "40", "4"],
+                ["", "Entretien", "50", "5"],
+                ["Total", "", "150", "7,5"],
+            ],
+        }}
+        cs_d = calculs([t_dont], 0)
+        self.assertEqual(len(cs_d), 1)
+        self.assertEqual(cs_d[0]["colonnes"], [2])  # Ratio (col. 3) exclu
+        self.assertEqual([t[1] for t in cs_d[0]["termes"]], [0, 2])  # « - dont » (rangée 1) exclu
+
+    def test_wrapped_number_non_centre(self):
+        """Un montant de 10 chiffres coupé sur 2 lignes (« 1 163 913 » + « 885 ») est reconnu même
+        si les autres colonnes à 1 ligne sont alignées en haut ou en bas ; deux montants empilés de
+        9 chiffres ne sont pas confondus avec un montant coupé."""
+        from lpa38.parseur.passes.tableaux_rangees import _wrapped_number
+
+        ln = lambda x0, y0, x1, y1, t: {"text": t, "bbox": [x0, y0, x1, y1], "size": 7.0}
+        cols = [40.0, 120.0, 165.0, 210.0]
+        # Montant coupé (queue de 3 chiffres), autre colonne alignée en bas
+        wrapped = [
+            ln(42, 100, 70, 107, "Total"),
+            ln(124, 100, 158, 107, "1 163 913"),
+            ln(146, 108, 158, 115, "885"),
+            ln(198, 108, 204, 115, "0"),
+        ]
+        self.assertTrue(_wrapped_number(wrapped, cols))
+        # Deux montants empilés de 9 chiffres (Prévision / Consommation), autre colonne à 1 ligne
+        stacked = [
+            ln(42, 100, 90, 107, "01 Action"),
+            ln(122, 100, 162, 107, "218 079 000"),
+            ln(122, 108, 162, 115, "123 456 789"),
+            ln(170, 100, 208, 107, "218 079 000"),
+        ]
+        self.assertFalse(_wrapped_number(stacked, cols))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -46,9 +46,12 @@ def merge_tables_across_pages(prev_items, items):
         return items
     pt, ct = prev["tableau"], cur["tableau"]
     width = lambda t: max([len(r) for r in t["en_tetes"] + t["lignes"]] or [0])
+    _serre = lambda x: "".join((x or "").split())
+    _cle = lambda x: _serre(x).replace(".", "")
     same_cols = lambda a, b: a == b or (len(a) == len(b) and (
-        all(sorted(x.split()) == sorted(y.split()) for x, y in zip(a, b))
-        or (any(a) and " ".join(x for x in a if x) == " ".join(y for y in b if y))))
+        all(sorted(x.split()) == sorted(y.split()) or _cle(x) == _cle(y) for x, y in zip(a, b))
+        or (any(a) and " ".join(x for x in a if x) == " ".join(y for y in b if y))
+        or (any(a) and _cle(a[0]) == _cle(b[0]) and sorted(" ".join(a).split()) == sorted(" ".join(b).split()))))
     if width(pt) != width(ct):
         # une colonne entièrement vide (artefact de grille) sur une des deux pages empêche le recollement
         keep = lambda t: [j for j in range(width(t)) if any(r[j] for r in t["en_tetes"] + t["lignes"] if j < len(r))]
@@ -64,22 +67,27 @@ def merge_tables_across_pages(prev_items, items):
             t["lignes"] = [[r[j] if j < len(r) else "" for j in ks] for r in t["lignes"]]
             t["colonnes"] = [t["colonnes"][j] if j < len(t["colonnes"]) else "" for j in ks]
     rows = list(ct["lignes"])
-    _serre = lambda x: "".join((x or "").split())
-    if ct["en_tetes"] and len(ct["colonnes"]) == len(pt["colonnes"]) > 1 and ct["colonnes"][0] \
-            and same_cols(ct["colonnes"][1:], pt["colonnes"][1:]) \
-            and _serre(pt["colonnes"][0]).startswith(_serre(ct["colonnes"][0])):
-        # En-tête répété dont la légende de la colonne des libellés (« Prévision LFI », « Consommation »)
-        # est lue dans les premières rangées, sans montants : elle retourne à l'en-tête.
-        reste, k = _serre(pt["colonnes"][0])[len(_serre(ct["colonnes"][0])):], 0
-        while reste and k < len(rows) and (rows[k][0] or "").strip() and not any(rows[k][1:]) \
-                and reste.startswith(_serre(rows[k][0])):
-            reste = reste[len(_serre(rows[k][0])):]
-            k += 1
-        if k and not reste:
-            ct["en_tetes"] = ct["en_tetes"] + rows[:k]
-            ct["colonnes"] = list(pt["colonnes"])
-            rows = rows[k:]
-            compte("legende-de-colonne-lue-dans-les-rangees")
+    for short_t, full_t, is_cur in ((ct, pt, True), (pt, ct, False)):
+        if short_t["en_tetes"] and full_t["en_tetes"] and len(short_t["colonnes"]) == len(full_t["colonnes"]) > 1 \
+                and short_t["colonnes"][0] and same_cols(short_t["colonnes"][1:], full_t["colonnes"][1:]) \
+                and _serre(full_t["colonnes"][0]).startswith(_serre(short_t["colonnes"][0])):
+            # En-tête dont la légende de la colonne des libellés (« Prévision LFI », « Consommation »)
+            # est lue dans les premières rangées, sans montants : elle retourne à l'en-tête.
+            src = rows if is_cur else short_t["lignes"]
+            reste, k = _serre(full_t["colonnes"][0])[len(_serre(short_t["colonnes"][0])):], 0
+            while reste and k < len(src) and (src[k][0] or "").strip() and not any(src[k][1:]) \
+                    and reste.startswith(_serre(src[k][0])):
+                reste = reste[len(_serre(src[k][0])):]
+                k += 1
+            if k and not reste:
+                short_t["en_tetes"] = short_t["en_tetes"] + src[:k]
+                short_t["colonnes"] = list(full_t["colonnes"])
+                if is_cur:
+                    rows = src[k:]
+                else:
+                    short_t["lignes"] = src[k:]
+                compte("legende-de-colonne-lue-dans-les-rangees")
+                break
     same_head = bool(ct["en_tetes"]) and same_cols(ct["colonnes"], pt["colonnes"])
     if ct["en_tetes"] and not same_head:
         # En-tête répété suivi d'une rangée sans montants (suite de cellule ou rangée de groupe),
@@ -90,6 +98,10 @@ def merge_tables_across_pages(prev_items, items):
                 ct["en_tetes"] = ct["en_tetes"][:k]
                 same_head = True
                 compte("suite-de-cellule-sous-entete-repete")
+                break
+            if same_cols(merge_header(ct["en_tetes"][k:], width(ct)), pt["colonnes"]):
+                same_head = True
+                compte("super-entete-non-repete")
                 break
     if ct["en_tetes"] and not same_head and len(pt["en_tetes"]) > 1:
         # Même cas sur la page précédente (rangée sans montants avalée dans son en-tête),
@@ -106,6 +118,10 @@ def merge_tables_across_pages(prev_items, items):
                     pt["colonnes"] = head_k
                 same_head = True
                 compte("suite-de-cellule-sous-entete-repete")
+                break
+            if same_cols(merge_header(pt["en_tetes"][k:], width(pt)), ct["colonnes"]):
+                same_head = True
+                compte("super-entete-non-repete")
                 break
     if ct["en_tetes"] and not same_head:
         # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un.

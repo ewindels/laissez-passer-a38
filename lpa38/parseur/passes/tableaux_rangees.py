@@ -402,31 +402,30 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
 _HEAD_NUM = re.compile(r"-?\s?\d+(?: \d{3})*")
 _TAIL_NUM = re.compile(r"\d{3}(?: \d{3})*")
 
-
 def _wrapped_number(lines, cols):
-    """Vrai si un montant est coupé sur deux lignes dans sa cellule trop étroite (« 1 265 880 » puis
-    « 460 ») : deux lignes qui se suivent dans une même colonne, la seconde faite de groupes de trois
-    chiffres, et qui ensemble rempliraient au moins les trois quarts de la colonne. La cellule n'a que
-    ces deux lignes, aucune colonne de la rangée n'a plus de trois lignes de montants, et un montant d'une autre colonne
-    est imprimé à mi-hauteur des deux (centré sur la rangée)."""
+    """Vrai si un montant est coupé sur deux lignes dans sa cellule trop étroite (« 1 265 880 » puis « 460 »)."""
     by_col = [sorted((l for l in lines if c0 - 1 <= mid_x(l) < c1 + 1), key=lambda l: l["bbox"][1])
               for c0, c1 in zip(cols, cols[1:])]
     if any(sum(1 for l in cl if _is_number_line(l)) > 3 for cl in by_col):
         return False
-    for (c0, c1), cl in zip(zip(cols, cols[1:]), by_col):
+    def is_wrap(c0, c1, cl):
         if len(cl) != 2:
-            continue
-        for a, b in zip(cl, cl[1:]):
-            ta, tb = clean_cell(a["text"]), clean_cell(b["text"])
-            size = a.get("size") or (a["bbox"][3] - a["bbox"][1])
-            if (_HEAD_NUM.fullmatch(ta) and _TAIL_NUM.fullmatch(tb)
-                    and 0 < b["bbox"][1] - a["bbox"][1] <= LABEL_LEADING * size
-                    and (a["bbox"][2] - a["bbox"][0]) + (b["bbox"][2] - b["bbox"][0]) + 0.3 * size
-                    >= 0.75 * (c1 - c0)
-                    and any(is_value(clean_cell(l["text"])) and abs(mid_y(l) - (mid_y(a) + mid_y(b)) / 2) <= 1.5
-                            and not c0 - 1 <= mid_x(l) < c1 + 1 for l in lines)):
-                return True
-    return False
+            return False
+        a, b = cl
+        sz = a.get("size") or (a["bbox"][3] - a["bbox"][1])
+        return bool(_HEAD_NUM.fullmatch(clean_cell(a["text"])) and _TAIL_NUM.fullmatch(clean_cell(b["text"]))
+                    and 0 < b["bbox"][1] - a["bbox"][1] <= LABEL_LEADING * sz
+                    and (a["bbox"][2] - a["bbox"][0]) + (b["bbox"][2] - b["bbox"][0]) + 0.3 * sz >= 0.75 * (c1 - c0))
+    pairs = list(zip(cols, cols[1:], by_col))
+    wrapped = [(c0, c1, cl) for c0, c1, cl in pairs if is_wrap(c0, c1, cl)]
+    if not wrapped:
+        return False
+    if any(is_value(clean_cell(l["text"])) and abs(mid_y(l) - (mid_y(a) + mid_y(b)) / 2) <= 1.5
+           and not c0 - 1 <= mid_x(l) < c1 + 1 for c0, c1, (a, b) in wrapped for l in lines):
+        return True
+    num_cols = [(c0, c1, cl) for c0, c1, cl in pairs if cl and all(_is_number_line(l) for l in cl)]
+    return any(len(cl) == 1 for _, _, cl in num_cols) and all(
+        is_wrap(c0, c1, cl) and re.fullmatch(r"\d{3}", clean_cell(cl[1]["text"])) for c0, c1, cl in num_cols if len(cl) >= 2)
 
 
 def split_stacked(t, rows, body_lines, page=None, right=None):
