@@ -14,7 +14,7 @@
 | `en-tete-tableaux` | `resume <doc>… --controle en-tete-tableaux`, puis `voir <doc> <tableau>` | `header_row_count`, `merge_header`, `repeats_in_body` (`parseur/tableaux.py`) ; contrôle : `en_tete_donnees` (`controles.py`) |
 | `pagination` | `page <doc> <n>` sur les pages sans bloc | `mark_running_header`, `page_offset` (`parseur/zones.py`) ; `build` (`build.py`, champ `seulement_entete`) |
 | `ordre-lecture`, `continuite-collection`, `rapprochement-editions` | `resume <doc>… --controle <nom>` | parseur de collection (`collection/<collection>/`) ; passe de collection : `passe` (`rapprochements.py`) |
-| `couverture-indicateurs` | `resume <doc>… --controle couverture-indicateurs` | `couverture` (`collection/pap_rap.py`) ; `contexte_tableaux` (`schemas_specialises.py`) et `referentiels/schemas/indicateurs-performance.json` |
+| `couverture-indicateurs` | `resume <doc>… --controle couverture-indicateurs` | `couverture` (`collection/pap_rap/__init__.py`) ; `contexte_indicateurs` (`collection/pap_rap/indicateurs.py`) et `referentiels/schemas/indicateurs-performance.json` |
 
 ## Organisation
 
@@ -22,7 +22,7 @@
   - `source.py` (PyMuPDF, filets, cache des tableaux), `modele.py` (`Grille`, `Cellule`), `gabarits.py` (mesures de mise en page surchargeables par `profil`), `pipeline.py` (passes ordonnées `Passe` et comptage `compte()`), `geometrie.py`, `texte.py`, `zones.py`, `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py`, `page.py`, `recollement.py`, `liens.py` ;
   - `passes/` : `tableaux.py` (`PASSES_CELLULES` et moteurs), `tableaux_cellules.py`, `tableaux_rangees.py`, `tableaux_filets.py`.
 - `lpa38/collection/` : parseurs de collection, contrôles et pages de site dédiés (interface dans `lpa38/collection/__init__.py`).
-- `lpa38/structure.py`, `lpa38/totaux.py`, `lpa38/schemas.py`, `lpa38/schemas_specialises.py` : structure logique des tableaux, inférence des totaux, schémas de famille génériques et moteurs spécialisés.
+- `lpa38/structure.py`, `lpa38/totaux.py`, `lpa38/schemas.py` : structure logique des tableaux, inférence des totaux, schémas de famille génériques (les lecteurs spécialisés vivent dans `collection/`).
 - `lpa38/site.py`, `lpa38/site_series.py`, `lpa38/site_commun.py` : génération du site HTML statique (documents, séries et gabarit commun).
 - `lpa38/depot.py` : chemins des PDF, empreintes, état accepté (`accepter`, `base_doc`), lecture par index d'octets (`servir`).
 
@@ -96,10 +96,11 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 - **Structure et totaux (`structure.py`, `totaux.py`, `sortie.py`)** :
   - `rangees` et `colonnes_chemins` (`structure.py`) : colonnes de libellés (`_colonnes_libelle`) et de clés (`_colonnes_cles`), rangées multilignes (`_noms_de_lignes`, `SUITE`), codes (`CODE_LIBELLE`), groupes et parents validés par somme, en-têtes fusionnés (`Cellule.cadre`).
   - `calculs` et `calculs_publies` (`totaux.py`), `legende`, `observations` (`structure.py`, format long et `ETATS`), écriture `write_tables` (`tableaux.octets.json`) et paquet Frictionless `write_package` (`CHAMPS_OBSERVATIONS`).
-- **Schémas de famille (`schemas.py`, `schemas_specialises.py`, `sortie.py`, `referentiels/schemas/*.json`)** :
-  - `du_parseur` et `appliquer` (`schemas.py`) sélectionnent et appliquent les schémas après `structure.py`.
-  - `_forme` reconnaît la forme (`contexte`, `colonne_0`, `colonnes`, `libelles`, `unite`, `rangee`).
-  - `_lire_libelles` (`schemas.py`) lit les formes par libellé (rangées simples, par motifs ou `_suites`), et délègue à `schemas_specialises.py` l'assemblage multiligne (`assembler`), la lecture par niveaux (`lire_niveaux`, `_lecture`, `_colonnes_recap`, `_colonnes_detail`, `_niveau`, `_ligne`) et le contexte de blocs (`contexte_tableaux`).
+- **Schémas de famille (`schemas.py`, `sortie.py`, `referentiels/schemas/*.json`)** :
+  - `du_parseur` et `appliquer` (`schemas.py`) sélectionnent et appliquent les schémas après `structure.py`, en déléguant aux lecteurs Python des collections (`LECTEURS_SCHEMAS`) quand un schéma dépasse la lecture plate.
+  - `reconnaitre_forme` reconnaît la forme (`section`, `colonne_0`, `colonnes`, `libelles`, `unite`, `rangee`).
+  - `lire_colonnes` et `lire_libelles` (`schemas.py`) lisent les formes plates par libellé (rangées simples, par motifs ou `_suites`).
+  - Les lecteurs spécialisés vivent dans leur collection : `appliquer_credits_par_action`, `lire_niveaux` (`collection/pap_rap/credits.py`), `appliquer_indicateurs_performance`, `contexte_indicateurs` (`collection/pap_rap/indicateurs.py`) et `appliquer_recettes_fiscales`, `assembler_rangees` (`collection/vm_t1_schemas.py`).
   - `dimensions`, `cellule` (`schemas.py`, avec `famille.ecarts`) et `ligne_famille` (`sortie.py`) produisent les ressources `<famille>.parquet`.
 
 ### Parseurs de collection
@@ -109,8 +110,8 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | `voies-et-moyens-t2@2021` (fiches, références, coupure de page, `trait-bas-sans-objet`, `epsilon-mal-encode`, `vm-reference-multi-articles`) | `_parse_card`, `_rows`, `_left_fields`, `side_titles`, `suite_fiche`, `parse_amount`, `parse_reference`, `split_articles`, `entity_article` | `collection/vm_t2/__init__.py` |
 | `voies-et-moyens-t2@2009` (listes 2006–2019, en-têtes répétés, tables de correspondance) | `is_card_page`, `parse_page`, `_close`, `_is_header_row`, `LABELS`, `_fill`, `references_tables` | `collection/vm_t2_liste/__init__.py` |
 | `evaluations-prealables@2010` (articles, dispositif, sections LOLF, références, dépenses fiscales) | `enregistrements`, `_niveau_article`, `_article`, `_du_plan`, `_references_article`, `coherence_sommaire` | `collection/evaluations_prealables.py` |
-| `pap-rap@2006` (détection de la mission, contrôle des indicateurs) | `enrichir_tableaux`, `_detect_mission`, `couverture` | `collection/pap_rap.py` |
-| `voies-et-moyens-t1@2006` (sous-sections en texte depuis PLF 2023) | `enregistrements`, `_extract_prose_lines_2023`, `montant` | `collection/vm_t1.py` |
+| `pap-rap@2006` (détection de la mission, contrôle des indicateurs, schémas crédits et indicateurs) | `enrichir_tableaux`, `_detect_mission`, `couverture`, `LECTEURS_SCHEMAS`, `appliquer_credits_par_action`, `appliquer_indicateurs_performance`, `contexte_indicateurs` | `collection/pap_rap/__init__.py`, `collection/pap_rap/credits.py`, `collection/pap_rap/indicateurs.py` |
+| `voies-et-moyens-t1@2006` (sous-sections en texte depuis PLF 2023, schéma recettes fiscales) | `enregistrements`, `_extract_prose_lines_2023`, `montant`, `LECTEURS_SCHEMAS` ; `appliquer_recettes_fiscales`, `assembler_rangees` | `collection/vm_t1.py`, `collection/vm_t1_schemas.py` |
 
 ## Contrôles et outils
 

@@ -1,6 +1,7 @@
 """Garde-fous d'hygiène du dépôt : fichiers vides, anciens identifiants, frontières AST, taille des modules et docs."""
 
 import ast
+import json
 import pathlib
 import re
 import unittest
@@ -15,7 +16,6 @@ PLAFONDS_EXISTANTS = {
     "lpa38/__main__.py": 769,
     "lpa38/collection/vm_t2/__init__.py": 670,
     "lpa38/collection/vm_t2_liste/__init__.py": 531,
-    "lpa38/schemas_specialises.py": 517,
     "lpa38/series/credits_budgetaires.py": 575,
     "lpa38/series/depenses_fiscales.py": 709,
     "lpa38/series/indicateurs.py": 535,
@@ -29,7 +29,6 @@ INTERDITS_PARSEUR = (
     "lpa38.collection",
     "lpa38.series",
     "lpa38.schemas",
-    "lpa38.schemas_specialises",
     "lpa38.site",
     "lpa38.site_series",
     "lpa38.site_commun",
@@ -279,6 +278,27 @@ class TestHygieneDepot(unittest.TestCase):
         self.assertEqual(depassements, [], f"Modules dépassant le plafond de lignes : {depassements}")
         self.assertEqual(obsoletes, [], f"Plafonds existants devenus inutiles : {obsoletes}")
         self.assertEqual(manquants, [], f"Fichiers absents dans PLAFONDS_EXISTANTS : {manquants}")
+
+    def test_schemas_json_declaratifs(self):
+        interdits = {
+            "contexte", "regles", "suivant", "arret", "efface", "pose",
+            "coupe", "attend", "precedent", "lectures", "une_ligne", "assembler",
+        }
+
+        def chercher(obj, chemin, trouves):
+            if isinstance(obj, dict):
+                for k, v in obj.items():
+                    if k in interdits:
+                        trouves.append(f"{chemin}.{k}")
+                    chercher(v, f"{chemin}.{k}", trouves)
+            elif isinstance(obj, list):
+                for idx, v in enumerate(obj):
+                    chercher(v, f"{chemin}[{idx}]", trouves)
+
+        trouves = []
+        for p in sorted((ROOT / "referentiels/schemas").glob("*.json")):
+            chercher(json.loads(p.read_text(encoding="utf-8")), p.name, trouves)
+        self.assertEqual(trouves, [], f"Clés d'automate interdites dans referentiels/schemas/ : {trouves}")
 
 
 if __name__ == "__main__":
