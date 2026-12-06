@@ -76,13 +76,6 @@ def _lue(millesime):
     return "grille-des-fiches" if lue == "imprimee" else lue
 
 
-def _preuve(doc_id, before, rx):
-    for b in reversed(before):
-        if re.search(rx, b.get("texte") or "", re.I):
-            return f"{doc_id}#{b['id']}", b
-    return None, None
-
-
 def _ratio(brut):
     m = re.fullmatch(r"(-?\d+(?:,\d+)?)\s*%", (brut or "").strip())
     return float(m.group(1).replace(",", ".")) if m else None
@@ -108,23 +101,19 @@ def _cellule(t, i, j):
     return t["colonnes"][j] or "", brut.strip(), v, etat, series.cellule(t, i, j)
 
 
-def lire(ed, fam, t, before):
+def lire(ed, fam, t):
     """Les occurrences d'un tableau lu par son schéma (`famille` : ses rangées et ses colonnes nommées) :
     [(slug, libellé imprimé, parent, [points sans clé])], et ce que l'édition dit de ses colonnes (pour
-    `serie.json`). Ce que le tableau ne dit pas vient d'ailleurs : l'année du tableau d'écart (le paragraphe
-    qui le précède), la nature d'un coût que l'en-tête n'imprime pas (la grille des fiches de l'édition)."""
+    `serie.json`). Ce que le tableau ne dit pas est porté sur `famille` par `enrichir_tableaux` (`preuve_annee`,
+    `annee` pour `ecart-mission`) ou vient de la grille des fiches de l'édition (nature d'un coût)."""
     m, occ = ed["millesime"], []
     info = {"famille": fam, "tableau": f"{ed['id']}#{t['id']}", "unite_brut": t.get("unite_brut")}
     f = t["famille"]
     nom_libelle = next(x["libelle"] for x in schemas.charger(f["nom"], ROOT)["formes"] if x["nom"] == fam)
-    if fam == "par-mission":
-        if not any(schemas.ANNEE.search(c or "") for c in t["colonnes"][1:]
-                   if not (c or "").lower().startswith(("cp", "ratio"))):
-            info["preuve_annee"], _ = _preuve(ed["id"], before, rf"\bpour\s+{m}\b|\ben\s+{m}\b")
+    if "preuve_annee" in f:
+        info["preuve_annee"] = f["preuve_annee"]
     if fam == "ecart-mission":
-        info["preuve_annee"], b = _preuve(ed["id"], before, r"l.ann[ée]e\s+(19|20)\d{2}")
-        y = re.search(r"l.ann[ée]e\s+((?:19|20)\d{2})", b["texte"]).group(1) if b else None
-        info["annee"] = int(y) if y else None
+        info["annee"] = f.get("annee")
     if fam == "plus-couteuses":
         info["annee"] = next((d["exercice"] for _, d in f["colonnes"] if d["grandeur"] == "cout"), m)
     parent = None
@@ -218,8 +207,8 @@ def lignes_impot_des_etats(etats, eds, ref, entites):
 def construire(eds, df_points, ref):
     """{serie: (entites, points, anomalies, meta)}. `eds` : les éditions (`depenses_fiscales.charger`, avec
     `path`), `df_points` : les points de la série `depenses-fiscales`."""
-    tabs = {e["id"]: [(t["famille"]["forme"], t, avant) for t, avant in series.tableaux(
-        e["path"], lambda t: t.get("famille") and t["famille"]["nom"] in SERIES, True)] for e in eds}
+    tabs = {e["id"]: [(t["famille"]["forme"], t) for t in series.tableaux(
+        e["path"], lambda t: t.get("famille") and t["famille"]["nom"] in SERIES)] for e in eds}
     cle_df = {(p["edition"], p["numero"]): p["cle"] for p in df_points}
     # un numéro imprimé qui ne désigne pas la bonne fiche : c'est un code, il ne se corrige pas ; la série suit
     # la fiche que le référentiel désigne (le point garde le numéro imprimé)
@@ -229,15 +218,15 @@ def construire(eds, df_points, ref):
         ren = Renommages(ref[conf["renommages"]]["renommages"]) if conf["renommages"] else Renommages([])
         entites, points, anomalies, editions = {}, [], [], []
         for ed in eds:
-            found = [(f, t, b) for f, t, b in tabs[ed["id"]] if f in conf["familles"]]
+            found = [(f, t) for f, t in tabs[ed["id"]] if f in conf["familles"]]
             meta_ed = {"id": ed["id"], "millesime": ed["millesime"], "tableaux": []}
             if not found:
                 meta_ed["trou"] = "aucun tableau de cette famille lu dans l'édition"
                 anomalies.append({"serie": serie, "type": "trou-edition", "edition": ed["id"],
                                   "millesime": ed["millesime"],
                                   "constat": f"{ed['id']} : aucun tableau {'/'.join(conf['familles'])} lu."})
-            for fam, t, before in found:
-                occ, info = lire(ed, fam, t, before)
+            for fam, t in found:
+                occ, info = lire(ed, fam, t)
                 meta_ed["tableaux"].append(info)
                 if fam in ("par-mission", "ecart-mission") and "preuve_annee" in info and not info["preuve_annee"]:
                     anomalies.append({"serie": serie, "type": "annee-sans-preuve", "edition": ed["id"],

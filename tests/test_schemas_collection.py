@@ -4,7 +4,8 @@ import pathlib
 import unittest
 
 from lpa38 import schemas
-from lpa38.collection import pap_rap, vm_t1
+from lpa38.collection import pap_rap, vm_t1, vm_t2, vm_t2_liste
+from lpa38.parseur.tableaux import header_row_count
 
 ROOT = str(pathlib.Path(__file__).resolve().parent.parent)
 
@@ -147,6 +148,104 @@ class TestPapRapCreditsParAction(unittest.TestCase):
         self.assertEqual(schemas.dimensions(idx, 4, 1)["action"], "P178-02")
         self.assertEqual(schemas.dimensions(idx, 5, 1)["phase"], "vote")
         self.assertEqual(schemas.dimensions(idx, 5, 1)["action"], "P178-03")
+
+    def test_lecture_par_action_pap_2006(self):
+        schema = schemas.charger("credits-par-action", ROOT)
+        tab = {
+            "id": "p013-t222",
+            "page": 13,
+            "type": "tableau",
+            "tableau": {
+                "colonnes": [
+                    "Numéro et intitulé de l'action",
+                    "Autorisations d'engagement",
+                    "Crédits de paiement",
+                ],
+                "lignes": [
+                    ["01 Analyse stratégique", "5.784.102", "4.570.379"],
+                    ["02 Prospective", "47.560.216", "40.815.637"],
+                    ["Totaux", "53.344.318", "45.386.016"],
+                ],
+                "valeurs": [
+                    [None, 5784102, 4570379],
+                    [None, 47560216, 40815637],
+                    [None, 53344318, 45386016],
+                ],
+                "rangees": [
+                    {"code": "01", "chemin": ["01 Analyse stratégique"]},
+                    {"code": "02", "chemin": ["02 Prospective"]},
+                    {"chemin": ["Totaux"], "agregat": True},
+                ],
+            },
+        }
+        blocks = [
+            {"id": "p013-y036", "page": 13, "type": "entete-page", "texte": "PLF 2006 Programme 144 : Environnement"},
+            {"id": "p013-y193", "page": 13, "type": "titre", "texte": "Présentation par action des crédits demandés pour 2006"},
+            tab,
+        ]
+        lus = schemas.appliquer(schema, blocks, "plf-2006-pap-defense", parseur=pap_rap)
+        self.assertEqual(len(lus), 1)
+        fam = tab["tableau"]["famille"]
+        self.assertEqual(fam["forme"], "par-action")
+        self.assertEqual(fam["lecture"], "pap-demandes")
+        self.assertEqual(fam["ecarts"], [])
+        idx = schemas.index(fam)
+        d_ae = schemas.dimensions(idx, 0, 1)
+        self.assertEqual(d_ae["niveau"], "action")
+        self.assertEqual(d_ae["programme"], "P144")
+        self.assertEqual(d_ae["action"], "P144-01")
+        self.assertEqual(d_ae["grandeur"], "ae")
+        self.assertEqual(d_ae["exercice"], 2006)
+        self.assertEqual(d_ae["phase"], "propose")
+        self.assertEqual(schemas.dimensions(idx, 2, 2)["niveau"], "programme")
+
+
+class TestVmT2EnrichirTableaux(unittest.TestCase):
+    def test_preuves_annee_par_mission_et_ecart_mission(self):
+        schema = schemas.charger("depenses-fiscales-par-mission", ROOT)
+        tab_par = {
+            "id": "p011-t460",
+            "page": 11,
+            "type": "tableau",
+            "tableau": {
+                "colonnes": ["Mission", "Coût en millions d'euros", "Nombre"],
+                "lignes": [["Défense", "10", "2"]],
+                "valeurs": [[None, 10, 2]],
+            },
+        }
+        tab_ecart = {
+            "id": "p015-t107",
+            "page": 15,
+            "type": "tableau",
+            "tableau": {
+                "colonnes": ["Mission", "Prévision PLF 2025", "Exécution PLF 2026", "Commentaire"],
+                "lignes": [["Défense", "10", "12", "RAS"]],
+                "valeurs": [[None, 10, 12, None]],
+            },
+        }
+        blocks = [
+            {"id": "p011-y207", "page": 11, "type": "titre", "texte": "Dépenses fiscales par mission pour 2018"},
+            tab_par,
+            {"id": "p014-y716", "page": 14, "type": "paragraphe", "texte": "L'évaluation de l'année 2024 montre un écart."},
+            tab_ecart,
+        ]
+        schemas.appliquer(schema, blocks, "plf-2018-vm-t2")
+        vm_t2_liste.enrichir_tableaux(blocks, {"id": "plf-2018-vm-t2", "millesime": 2018})
+        self.assertEqual(tab_par["tableau"]["famille"]["preuve_annee"], "plf-2018-vm-t2#p011-y207")
+        self.assertEqual(tab_ecart["tableau"]["famille"]["preuve_annee"], "plf-2018-vm-t2#p014-y716")
+        self.assertEqual(tab_ecart["tableau"]["famille"]["annee"], 2024)
+        self.assertIs(vm_t2.enrichir_tableaux, vm_t2_liste.enrichir_tableaux)
+
+
+class TestHeaderRowCountMilliersPoints(unittest.TestCase):
+    def test_montants_a_points_ne_sont_pas_des_entetes(self):
+        rows = [
+            ["Numéro et intitulé de l'action", "Autorisations d'engagement", "Crédits de paiement"],
+            ["01 Planification", "865.551.577", "855.953.191"],
+            ["02 Forces terrestres", "9.939.377.974", "9.292.188.830"],
+            ["07 Opérations intérieures", "0", "0"],
+        ]
+        self.assertEqual(header_row_count(rows), 1)
 
 
 class TestVmT1RecettesFiscales(unittest.TestCase):

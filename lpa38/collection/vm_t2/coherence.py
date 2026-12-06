@@ -4,7 +4,7 @@ import collections
 import json
 import re
 
-from ... import signalements
+from ... import schemas, signalements
 from ...controles import CODE, CODE_HEADER, table_codes, value
 from ...coquilles import row_path
 from ...parseur.texte import norm_text
@@ -164,3 +164,35 @@ def declassed_codes(blocks):
         if level is not None:
             codes |= _block_codes(b)
     return codes
+
+
+def _preuve_bloc(doc_id, vus, rx):
+    for b in reversed(vus):
+        m = re.search(rx, b.get("texte") or "", re.I)
+        if m:
+            return f"{doc_id}#{b['id']}", m
+    return None, None
+
+
+def enrichir_tableaux(blocks, entry):
+    """Complète `famille` des tableaux `depenses-fiscales-par-mission` avec la preuve d'année (et l'année
+    pour `ecart-mission`) lue dans les titres et paragraphes qui précèdent le tableau."""
+    doc_id, m, vus = entry["id"], entry.get("millesime"), []
+    for b in blocks:
+        if b["type"] in ("titre", "paragraphe"):
+            vus.append(b)
+            continue
+        if b["type"] != "tableau":
+            continue
+        t = b["tableau"]
+        f = t.get("famille")
+        if not f or f.get("nom") != "depenses-fiscales-par-mission":
+            continue
+        if f.get("forme") == "par-mission":
+            if m and not any(schemas.ANNEE.search(c or "") for c in t["colonnes"][1:]
+                             if not (c or "").lower().startswith(("cp", "ratio"))):
+                f["preuve_annee"], _ = _preuve_bloc(doc_id, vus, rf"\bpour\s+{m}\b|\ben\s+{m}\b")
+        elif f.get("forme") == "ecart-mission":
+            preuve, match = _preuve_bloc(doc_id, vus, r"l.ann[ée]e\s+((?:19|20)\d{2})")
+            f["preuve_annee"] = preuve
+            f["annee"] = int(match.group(1)) if match else None

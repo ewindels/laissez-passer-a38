@@ -125,6 +125,10 @@ def _choisir_lecture(forme_nom, cols, doc, titres):
                 return {"nom": "pap-votes", "colonnes": [{"phase": "vote", "reference": "lfi", "exercice": "N-1"}]}
             return {"nom": "pap-demandes", "colonnes": [{"phase": "propose", "reference": "plf", "exercice": "N"}]}
         return None
+    if forme_nom == "par-action":
+        if sorte == "pap":
+            return {"nom": "pap-demandes", "colonnes": [{"phase": "propose", "reference": "plf", "exercice": "N"}]}
+        return None
     return None
 
 
@@ -251,7 +255,7 @@ def lire_niveaux(schema, forme, b, doc, titres, contexte):
     if lec is None:
         return None
     recap = forme.get("programme") != "en-tete-de-page"
-    colonnes, fondu = (_colonnes_recap(forme, lec, cols, doc), False) if recap else \
+    colonnes, fondu = (_colonnes_recap(forme, lec, cols, doc), False) if "titre_budgetaire" in forme else \
         _colonnes_detail(schema, lec, t, cols, doc, titres)
     if not colonnes and not fondu:
         return None

@@ -5,7 +5,7 @@ import re
 from .geometrie import mid_x, mid_y
 from .modele import morceaux
 from .pipeline import compte
-from .texte import VALUE, deux_montants_lus, join_lines
+from .texte import NUM_POINTS, VALUE, deux_montants_lus, join_lines
 
 
 UNIT = re.compile(r"^\(\s*(?:montants?\s+)?en\s+[^()]{1,50}\)$", re.I)
@@ -42,8 +42,8 @@ def is_value(cell):
     if c.lower() in NON_VALUES:
         return True
     # Une année seule est un libellé ; cinq chiffres ou plus sans espace, un code (numéro de mesure) :
-    # en français, un montant de 10 000 ou plus s'écrit avec des espaces.
-    return bool(VALUE.match(c)) and not re.fullmatch(r"(19|20)\d{2}|\d{5,}", c)
+    # en français, un montant de 10 000 ou plus s'écrit avec des espaces (ou des points, ex. 865.551.577).
+    return (bool(VALUE.match(c)) or bool(NUM_POINTS.match(c))) and not re.fullmatch(r"(19|20)\d{2}|\d{5,}", c)
 
 
 def is_group_row(r):

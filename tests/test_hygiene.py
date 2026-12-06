@@ -35,9 +35,7 @@ INTERDITS_PARSEUR = (
 # Couplages hérités dans `lpa38/series/` (liste décroissante).
 EXCEPTIONS_FRONTIERES_SERIES = set()
 
-EXCEPTIONS_BLOCS_SERIES = {
-    "lpa38/series/__init__.py",  # `tableaux(..., avant=True)` lit `blocs.jsonl` pour les preuves et le secours PAP 2006
-}
+EXCEPTIONS_BLOCS_SERIES = set()
 
 
 def _module_name(py_path):

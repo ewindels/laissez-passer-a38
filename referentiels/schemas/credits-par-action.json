@@ -70,6 +70,17 @@
       "programme": "en-tete-de-page"
     },
     {
+      "nom": "par-action",
+      "sens": "Présentation par action des crédits demandés d'un programme (PAP 2006–2012) : le programme est dans l'en-tête de page ; AE et CP tous titres pour l'année du PLF.",
+      "reconnaitre": {
+        "titre": ["presentation par action des credits demandes"],
+        "colonnes": ["autorisations d'engagement", "credits de paiement"]
+      },
+      "niveaux": ["total", "action", "sous_action"],
+      "programme": "en-tete-de-page",
+      "titre_budgetaire": "total"
+    },
+    {
       "nom": "total-mission",
       "sens": "RAP : le total de la mission, que la récapitulation par action n'imprime pas, lu dans la récapitulation des crédits et des emplois par programme.",
       "reconnaitre": {"titre": ["emplois par programme"], "colonnes": ["autorisations d'engagement", "credits de paiement"]},
@@ -91,7 +102,7 @@
     ["tableau", "string", "identifiant du tableau dans le document"],
     ["rangee", "integer", "rang de la rangée dans les lignes du tableau"],
     ["colonne", "integer", "rang de la colonne"],
-    ["forme", "string", "la forme du tableau dans la famille : programme-et-action, programme-et-titre, premier-euro, action-et-titre, total-mission"],
+    ["forme", "string", "la forme du tableau dans la famille : programme-et-action, programme-et-titre, premier-euro, action-et-titre, par-action, total-mission"],
     ["exercice", "integer", "l'année budgétaire du montant (Fiscal Data Package : fiscalPeriod)"],
     ["phase", "string", "propose (PLF), vote (LFI), execute (consommation) (Fiscal Data Package : proposed, approved, executed)"],
     ["reference", "string", "le montant précis : plf, lfi (hors fonds de concours), lfi-yc-fdc (y compris fonds de concours et attributions de produits), prevision-rap (la prévision totale en gestion rappelée au RAP, total-mission), execution"],

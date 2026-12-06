@@ -22,7 +22,7 @@ from ...parseur.titres import push_heading
 from ...parseur.zones import furniture, zone
 from ..vm_t2 import parse_beneficiaires, parse_year, \
     parse_amount, slug, entity_article, rederiver, split_articles  # noqa: F401 (rederiver : interface de collection)
-from ..vm_t2 import CHAMPS_STABLES, controles, coquilles, declassed_codes, site  # noqa: F401  (contrôles et pages du site)
+from ..vm_t2 import CHAMPS_STABLES, controles, coquilles, declassed_codes, enrichir_tableaux, site  # noqa: F401  (contrôles et pages du site)
 
 # Numéro de la mesure : « 120101 », ou « 12 01 01 » (PLF 2006 à 2008).
 NUMERO = re.compile(r"^\s*(\d{6}|\d\d \d\d \d\d)(?:\s+(.*))?$")

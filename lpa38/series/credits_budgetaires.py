@@ -39,9 +39,6 @@ SCHEMA = "credits-par-action"
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REFERENTIEL = "referentiels/entites/correspondances-credits-budgetaires.json"
 LISTES = ("changements_perimetre", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
-_MONTANT_FIN_RE = re.compile(r"^(.*\S)\s+(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:[\s\u00a0\u202f]\d{3})+)$")
-_CODE_ACTION_RE = re.compile(r"^(\d{2})\s*(?:[–\-:]\s*|\s+)(.+)$")
-_PROG_RE = re.compile(r"^\s*programme\s+(?:n°\s*)?(\d{3})\b\s*(?:[:–\-]\s*)?(.*)$", re.I)
 
 _ANNOT_LIBELLE_RE = re.compile(
     r"\s*\((?:ancien|nouveau|supprim[ée]|libell[ée]\s+modifi[ée]|cr[ée][ée]e?)\)\s*",
@@ -60,7 +57,7 @@ def charger(cat, doc_dir):
     schema = schemas.charger(SCHEMA, ROOT)
 
     def lire(ed, out):
-        tabs = series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") in (None, SCHEMA), True)
+        tabs = series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") == SCHEMA)
         lignes, titres = lignes_credits(tabs, ed["id"], ed["document_type"], schema["phases"])
         return {"lignes": lignes, "titres": titres, "unite": schema["unite"]} if lignes else None
     return series.editions_pap_rap(cat, doc_dir, lire)
@@ -117,43 +114,6 @@ def _lignes_famille(t, src, phases):
             for (niv, prog, action), e in entites.items()]
 
 
-def _secours_actions(tabs, doc_id, mission, annee, progs):
-    """Secours (PAP 2006) : les actions des programmes `progs`, absentes de la récapitulation, lues dans la
-    première « Présentation par action des crédits demandés » de chaque programme. Ces tableaux sortent mal de
-    l'extraction (en-tête fondu dans les libellés, montants hors de leur colonne) : aucun schéma ne les lit."""
-    out, vus = [], set()
-    for t, avant in tabs:
-        titres = [" ".join(b.get("texte", "").split()) for b in avant if b["type"] == "titre"]
-        prog = next((f"P{m.group(1)}" for x in reversed(titres) if (m := _PROG_RE.match(x)) and len(x) < 200),
-                    None)
-        if prog not in progs or prog in vus or not titres \
-                or "presentation par action des credits demandes" not in schemas.norm(titres[-1]):
-            continue
-        cols = [schemas.norm(c) for c in t.get("colonnes", [])]
-        ae = next((i for i, h in enumerate(cols) if "autorisations" in h), None)
-        cp = next((i for i, h in enumerate(cols) if "credits" in h or "paiement" in h), None)
-        lib = next((i for i, h in enumerate(cols) if "action" in h), 0)
-        if ae is None or cp is None:
-            continue
-        lu = False
-        for i, row in enumerate(t.get("lignes", [])):
-            m = _CODE_ACTION_RE.match(" ".join(row[lib].split()) if lib < len(row) else "")
-            if not m:
-                continue
-            intitule, ae_cell = m.group(2).strip(), None
-            if ae == lib:  # l'en-tête des AE fondu dans celui des libellés : le montant finit le libellé
-                m_fin = _MONTANT_FIN_RE.match(intitule)
-                intitule, ae_cell = (m_fin.group(1).strip(), m_fin.group(2).strip()) if m_fin else (intitule, "")
-            valeurs = [v for v in (_valeur("ae", annee, "prevision", "plf", t, i, ae, ae_cell),
-                                   _valeur("cp", annee, "prevision", "plf", t, i, cp)) if v]
-            if valeurs:
-                lu = True
-                out.append(_ligne("action", mission, prog, m.group(1), intitule, valeurs, f"{doc_id}#{t['id']}"))
-        if lu:
-            vus.add(prog)
-    return out
-
-
 def _lignes_titres(t, src, phases):
     """Le détail par titre budgétaire d'un tableau lu par action et titre (formes `action-et-titre` et
     `premier-euro`) : une ligne par action, et une pour le total du programme, ses montants titre par titre
@@ -180,7 +140,7 @@ def _lignes_titres(t, src, phases):
 def lignes_credits(tabs, doc_id, dtype, phases):
     """Les crédits d'une édition, une ligne par entité et par tableau : ceux de la récapitulation de la mission
     par programme et action (schéma `credits-par-action`, forme `programme-et-action`). Ce qu'elle n'imprime
-    pas vient d'ailleurs : les actions d'un programme (secours PAP 2006, `_secours_actions`), le total de la
+    pas vient d'ailleurs : les actions d'un programme (forme `par-action`, PAP 2006), le total de la
     mission (au PAP, la récapitulation par programme et titre ; au RAP, les totaux de la récapitulation des crédits
     et des emplois par programme, forme `total-mission`). À part,
     le détail par titre budgétaire, que seule la présentation de chaque programme par action et titre imprime
@@ -188,28 +148,33 @@ def lignes_credits(tabs, doc_id, dtype, phases):
     `premier-euro`, titre 2 et autres titres) : elle ne sert que pour une entité (action ou
     programme), une grandeur, un exercice et une référence qu'aucune présentation de l'édition n'imprime. Rend
     (lignes, lignes du détail par titre)."""
-    lus = [(t, a) for t, a in tabs if t.get("famille")]
-    recap = [t for t, _ in lus if t["famille"]["forme"] == "programme-et-action"]
+    recap = [t for t in tabs if t["famille"]["forme"] == "programme-et-action"]
     if not recap:
         return [], []
-    mission = recap[0]["famille"].get("mission")
-    annee = int(schemas.ANNEE.search(doc_id).group(1))
     lignes = [l for t in recap for l in _lignes_famille(t, f"{doc_id}#{t['id']}", phases)]
     progs = {l["programme"] for l in lignes if l["niveau"] == "programme"} \
         - {l["programme"] for l in lignes if l["niveau"] == "action"}
     if progs and dtype == "pap":
-        lignes += _secours_actions(tabs, doc_id, mission, annee, progs)
+        vus = set()
+        for t in tabs:
+            if t["famille"]["forme"] != "par-action":
+                continue
+            ls = [l for l in _lignes_famille(t, f"{doc_id}#{t['id']}", phases)
+                  if l["niveau"] == "action" and l["programme"] in progs and l["programme"] not in vus and l["valeurs"]]
+            if ls:
+                lignes += ls
+                vus.add(ls[0]["programme"])
     if not any(l["niveau"] == "mission" for l in lignes):
         forme = "total-mission" if dtype == "rap" else "programme-et-titre"
-        total = next((l for t, _ in lus if t["famille"]["forme"] == forme
+        total = next((l for t in tabs if t["famille"]["forme"] == forme
                       for l in _lignes_famille(t, f"{doc_id}#{t['id']}", phases) if l["valeurs"]), None)
         if total is not None:
             lignes.append(total)
-    titres = [l for t, _ in lus if t["famille"]["forme"] == "action-et-titre"
+    titres = [l for t in tabs if t["famille"]["forme"] == "action-et-titre"
               for l in _lignes_titres(t, f"{doc_id}#{t['id']}", phases)]
     cle = lambda l, v: (l["niveau"], l["programme"], l["action"], v["grandeur"], v["annee"], v["reference"])
     imprime = {cle(l, v) for l in titres for v in l["valeurs"]}
-    for t, _ in lus:
+    for t in tabs:
         if t["famille"]["forme"] != "premier-euro":
             continue
         for l in _lignes_titres(t, f"{doc_id}#{t['id']}", phases):

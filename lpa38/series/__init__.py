@@ -193,11 +193,9 @@ def ecarts_facteur(points, facteur=10, plancher=5):
     return out
 
 
-def tableaux(doc_path, garder, avant=False):
+def tableaux(doc_path, garder):
     """Les tableaux d'une édition que `garder` retient (par exemple ceux qu'un schéma de famille a lus, `famille`),
-    dans l'ordre de `tableaux.jsonl`. Avec `avant`, [(tableau, blocs qui le précèdent)] : les titres et paragraphes
-    imprimés avant lui, le plus proche en dernier (ce qui dit ce que valent ses colonnes, quand ni le tableau ni
-    son schéma ne le disent). Deux montants lus comme un seul nombre (`defauts`, « deux-montants » ;
+    dans l'ordre de `tableaux.jsonl`. Deux montants lus comme un seul nombre (`defauts`, « deux-montants » ;
     `deux_montants_lus`) y sont une cellule vide : aucun point n'en vient. Une autre cellule `deux-montants` reste
     lue : un montant coupé sur deux lignes (« 163 788 » / « 024 »), ou suivi d'une précision (« 1,46 actualisation
     7ème PCRD -2012 »), y est juste."""
@@ -209,19 +207,7 @@ def tableaux(doc_path, garder, avant=False):
             if d == "deux-montants" and (deux_montants_lus(raw)
                     or t.get("valeurs") and t["valeurs"][i][j] is None and parse_nombre(raw) is not None):
                 t["lignes"][i][j] = ""
-    if not avant:
-        return tabs
-    par_id, out, vus = {t["id"]: t for t in tabs}, [], []
-    with open(os.path.join(doc_path, "blocs.jsonl")) as f:
-        for line in f:
-            b = json.loads(line)
-            if b["type"] == "tableau":
-                t = par_id.get(b.get("tableau") or b["id"])
-                if t is not None:
-                    out.append((t, list(vus)))
-            elif b["type"] in ("titre", "paragraphe"):
-                vus.append(b)
-    return out
+    return tabs
 
 
 def _rang(v):
