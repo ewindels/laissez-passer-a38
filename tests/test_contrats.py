@@ -303,5 +303,92 @@ class TestSiteSeriesGenerique(unittest.TestCase):
             self.assertIn("<svg", ent_html)
 
 
+class TestTableauxRangees(unittest.TestCase):
+    @staticmethod
+    def _ligne(x0, y0, x1, y1, text, size=7.0):
+        return {"bbox": [x0, y0, x1, y1], "text": text, "size": size}
+
+    def test_band_rows_separe_montants_sans_filet_vertical(self):
+        """PAP 2025-2027 : sans filets verticaux entre libellé et titres, les montants des titres
+        ne restent pas collés dans la colonne 0 (seuls Total et FdC ont un filet)."""
+        from lpa38.parseur.passes.tableaux_rangees import band_rows
+
+        cols = [40.0, 230.0, 290.0, 350.0, 415.0, 475.0, 540.0]
+        edges = [265.0, 300.0, 325.0, 350.0]
+        lines = [
+            # En-tête
+            self._ligne(100, 270, 170, 278, "Action / Sous-action"),
+            self._ligne(250, 270, 275, 278, "Titre 3"),
+            self._ligne(310, 270, 335, 278, "Titre 5"),
+            self._ligne(370, 270, 395, 278, "Titre 6"),
+            self._ligne(435, 270, 460, 278, "Total"),
+            self._ligne(490, 270, 530, 278, "FdC"),
+            # Bande 1 : libellé sur 2 lignes, 2 rangées de montants
+            self._ligne(42, 305, 195, 312, "03 – Recherche et exploitation"),
+            self._ligne(50, 313, 160, 320, "de la sécurité"),
+            self._ligne(250, 305, 289, 312, "179 830 897"),
+            self._ligne(250, 313, 289, 320, "253 062 132"),
+            self._ligne(310, 305, 349, 312, "360 486 758"),
+            self._ligne(310, 313, 349, 320, "181 063 656"),
+            self._ligne(385, 305, 414, 312, "356 400"),
+            self._ligne(385, 313, 414, 320, "270 400"),
+            self._ligne(435, 305, 474, 312, "540 674 055"),
+            self._ligne(435, 313, 474, 320, "434 396 188"),
+            self._ligne(510, 305, 538, 312, "320 000"),
+            self._ligne(510, 313, 538, 320, "320 000"),
+            # Bande 2 : libellé sur 1 ligne, 2 rangées de montants
+            self._ligne(42, 330, 145, 337, "03.31 – Renseignement"),
+            self._ligne(250, 330, 289, 337, "159 770 897"),
+            self._ligne(250, 338, 289, 345, "230 879 316"),
+            self._ligne(310, 330, 349, 337, "348 936 758"),
+            self._ligne(310, 338, 349, 345, "174 796 816"),
+            self._ligne(385, 330, 414, 337, "296 400"),
+            self._ligne(385, 338, 414, 345, "202 000"),
+            self._ligne(435, 330, 474, 337, "509 004 055"),
+            self._ligne(435, 338, 474, 345, "405 878 132"),
+            self._ligne(510, 330, 538, 337, "300 000"),
+            self._ligne(510, 338, 538, 345, "300 000"),
+        ]
+        rows = band_rows(None, lines, edges, cols, lambda a, b: [415.0, 475.0])
+        self.assertEqual(len(rows), 5)
+        self.assertEqual([str(c) for c in rows[1]], [
+            "03 – Recherche et exploitation", "179 830 897", "360 486 758", "356 400", "540 674 055", "320 000",
+        ])
+        self.assertEqual([str(c) for c in rows[3]], [
+            "03.31 – Renseignement", "159 770 897", "348 936 758", "296 400", "509 004 055", "300 000",
+        ])
+        self.assertEqual([str(c) for c in rows[4]], [
+            "", "230 879 316", "174 796 816", "202 000", "405 878 132", "300 000",
+        ])
+
+    def test_band_rows_ignore_separation_fantome(self):
+        """Une séparation fantôme (issue d'un fond coloré dans une colonne Total) traversée par
+        l'en-tête et sans jamais séparer deux textes ne décale pas les montants hors de leur colonne."""
+        from lpa38.parseur.passes.tableaux_rangees import band_rows
+
+        cols = [40.0, 175.0, 235.0, 475.0, 498.0, 540.0]
+        edges = [245.0, 280.0, 315.0]
+        lines = [
+            self._ligne(60, 255, 140, 263, "Action"),
+            self._ligne(190, 255, 220, 263, "Titre 3"),
+            self._ligne(435, 255, 460, 263, "Total"),
+            self._ligne(484, 255, 535, 263, "y.c. FdC et AdP"),  # traverse la séparation fantôme 498.0
+            self._ligne(42, 290, 140, 297, "01 – Pilotage"),
+            self._ligne(190, 290, 230, 297, "148 448 581"),
+            self._ligne(190, 299, 230, 306, "87 556 517"),
+            self._ligne(435, 290, 473, 297, "347 999 571"),
+            self._ligne(435, 299, 473, 306, "245 639 480"),
+            self._ligne(499, 290, 538, 297, "347 999 571"),
+            self._ligne(492, 299, 538, 306, "1 469 580 000"),
+        ]
+        rows = band_rows(None, lines, edges, cols, lambda a, b: [475.0])
+        self.assertEqual(len(rows), 3)
+        # Les montants de Total y.c. FdC restent dans la colonne 3 (celle de son en-tête), pas dans 4.
+        self.assertEqual(str(rows[0][3]), "y.c. FdC et AdP")
+        self.assertEqual(str(rows[1][3]), "347 999 571")
+        self.assertEqual(str(rows[2][3]), "1 469 580 000")
+        self.assertEqual(str(rows[1][4]), "")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -18,6 +18,32 @@ def band_lines(body_lines, a, b, x0, x1):
     return [l for l in body_lines if a <= mid_y(l) < b and x0 - 3 <= l["bbox"][0] and l["bbox"][2] <= x1 + 3]
 
 
+def _ghost_seps(bands, cols):
+    """Séparations de `cols` sans filet vertical qui traversent du texte sans jamais séparer deux
+    textes à même hauteur dans aucune bande (colonnes fantômes issues d'un fond coloré)."""
+    ghosts = set()
+    for x in cols[1:-1]:
+        crossed, separates = False, False
+        for lines, pres in bands:
+            if x in pres:
+                separates = True
+                break
+            c0 = max((p for p in pres if p < x), default=cols[0])
+            c1 = min((p for p in pres if p > x), default=cols[-1])
+            sub = [l for l in lines if c0 - 1 <= mid_x(l) < c1 + 1]
+            if any(l["bbox"][0] + 1 < x < l["bbox"][2] - 1 for l in sub):
+                crossed = True
+            else:
+                left = [l for l in sub if mid_x(l) < x]
+                right = [l for l in sub if mid_x(l) >= x]
+                if left and right and any(abs(a["bbox"][1] - b["bbox"][1]) <= 2 for a in left for b in right):
+                    separates = True
+                    break
+        if crossed and not separates:
+            ghosts.add(x)
+    return ghosts
+
+
 def band_row(page, lines, cols, present):
     """Une rangée : le texte de chaque cellule. `present` : séparations ayant un filet vertical
     dans cette bande. Une cellule qui en couvre plusieurs va dans la première ; dans une bande sans
@@ -253,6 +279,8 @@ def labelled_rows(lines, cols, present=None):
     val_start = 2 if (1 in by_col and not any(_is_number_line(l) for l in by_col[1])
                       and any(any(_is_number_line(l) for l in by_col.get(c, ())) for c in range(2, ncols))) else 1
     labels = [(j, l) for j in range(val_start) for l in by_col.get(j, ())]
+    if present is not None and any(_is_number_line(l) and mid_x(l) >= cols[j + 1] - 1 for j, l in labels):
+        return None
     values = [(j, l) for j, ls in by_col.items() if j >= val_start for l in ls]
     extracted = _extract_value_levels(values, labels)
     if extracted is None:
@@ -332,11 +360,12 @@ def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
 def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=True):
     """Les rangées d'une grille : une par bande entre deux bords consécutifs (`edges`), découpée en
     colonnes sur `cols`."""
-    rows, pending, any_labelled = [], [], False
+    rows, pending, bands, any_labelled = [], [], [], False
     for a, b in zip(edges, edges[1:]):
         lines = band_lines(body_lines, a, b, cols[0], cols[-1]) if b - a >= min_height else []
         if lines:
             pres = present(a, b)
+            bands.append((lines, pres))
             split = stacked_rows(lines, cols, pres)
             if split:
                 if labelled:
@@ -353,12 +382,14 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
                     pending.append((len(rows), len(rows) + 1, lines, False))
                 rows.append(band_row(page, lines, cols, pres))
     if labelled and not any_labelled:
+        ghosts = _ghost_seps(bands, cols)
+        eff = [x for x in cols[1:-1] if x not in ghosts] if ghosts else None
         for lo, hi, lines, was_stacked in reversed(pending):
-            if split := stacked_rows(lines, cols):
+            if split := stacked_rows(lines, cols, eff):
                 if not was_stacked:
                     compte("rangees-empilees-separees")
                 rows[lo:hi] = split
-            elif not was_stacked and (split := labelled_rows(lines, cols)):
+            elif not was_stacked and (split := labelled_rows(lines, cols, eff)):
                 compte("rangees-par-montants")
                 rows[lo:hi] = split
             elif not was_stacked:
