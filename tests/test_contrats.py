@@ -224,6 +224,80 @@ class TestReglesCollectionsEtFrontmatter(unittest.TestCase):
         self.assertEqual(r_multi[5]["chemin"], ["Totaux"])
         self.assertEqual((r_multi[4].get("ligne"), r_multi[5].get("ligne")), (1, 2))
 
+    def test_sous_lignes_quatre_rangs_titres_decalage_et_collapse(self):
+        from lpa38 import structure
+        from lpa38.parseur.modele import Cellule
+
+        # 1. Quatre sous-lignes (LFI / PLF / Prévisions N+1 / N+2) + colonne éparse (min=1)
+        t4 = {
+            "colonnes": ["Titre", "AE", "FdC"],
+            "en_tetes": [],
+            "lignes": [
+                ["3 - Dépenses de fonctionnement", "100", "40"],
+                ["", "110", "45"], ["", "120", "50"], ["", "130", "55"],
+                ["5 - Dépenses d’investissement", "200", ""],
+                ["", "210", ""], ["", "220", ""], ["", "230", ""],
+                ["Totaux", "300", "40"],
+                ["", "320", "45"], ["", "340", "50"], ["", "360", "55"],
+            ],
+        }
+        r4 = structure.rangees(t4, calc=[])
+        self.assertEqual([r4[k].get("ligne") for k in range(4)], [1, 2, 3, 4])
+        self.assertEqual([r4[k].get("ligne") for k in range(8, 12)], [1, 2, 3, 4])
+        c4 = totaux.calculs([{"id": "t4", "page": 1, "tableau": t4}], 0)
+        self.assertEqual(len(c4), 1)
+        self.assertEqual(c4[0]["colonnes"], [1, 2])
+        self.assertEqual(c4[0]["termes"], [(0, 0), (0, 4)])
+
+        # 2. Titre / Catégorie sur deux lignes : les titres (1 chiffre) priment sur les catégories (2 chiffres)
+        t_tc = {
+            "colonnes": ["Titre / Catégorie", "AE"],
+            "lignes": [
+                ["3 – Dépenses de fonctionnement", "100"], ["", "110"],
+                ["31 – Fonctionnement", "60"], ["", "65"],
+                ["32 – Subventions", "40"], ["", "45"],
+                ["5 – Dépenses d’investissement", "200"], ["", "270"],
+                ["51 – Immobilisations", "200"], ["", "220"],
+                ["53 – Subventions", "50"],
+                ["Totaux", "300"], ["", "380"],
+            ],
+        }
+        c_tc = totaux.calculs([{"id": "tc", "page": 1, "tableau": t_tc}], 0)
+        self.assertEqual(c_tc[0]["termes"], [(0, 0), (0, 6)])
+
+        # 3. Décalage vertical d'un montant sous son libellé (rang 1 vide en PDF)
+        lbl_t5 = Cellule("5 - Dépenses d’investissement", [{"bbox": (50, 100, 180, 108), "size": 7.0}])
+        val_t5 = Cellule("50", [{"bbox": (280, 108.5, 300, 116.5), "size": 7.0}])
+        t_dec = {
+            "colonnes": ["Titre", "AE"],
+            "lignes": [
+                ["3 - Dépenses de fonctionnement", "100"], ["", "110"],
+                [lbl_t5, val_t5],
+                ["6 - Dépenses d’intervention", "200"], ["", "220"],
+                ["Totaux", "300"], ["", "380"],
+            ],
+        }
+        c_dec = totaux.calculs([{"id": "td", "page": 1, "tableau": t_dec}], 0)
+        self.assertEqual(c_dec[0]["termes"], [(0, 0), (0, 3)])
+
+        # 4. Sous-total implicite en bas de section (Actions -> Programme -> Totaux)
+        t_bu = {
+            "colonnes": ["Programme / action", "AE", "CP"],
+            "lignes": [
+                ["Action n° 01", "100", "100"],
+                ["Subventions", "100", "100"],
+                ["Action n° 02", "200", "200"],
+                ["Subventions", "200", "200"],
+                ["Programme n° 194", "300", "300"],
+                ["Programme n° 172", "50", "50"],
+                ["Totaux", "350", "350"],
+            ],
+        }
+        c_bu = totaux.calculs([{"id": "tb", "page": 1, "tableau": t_bu}], 0)
+        self.assertEqual(c_bu[0]["termes"], [(0, 4), (0, 5)])
+        self.assertTrue(structure.TOTAL.match("Sous total P187"))
+        self.assertTrue(structure.DONT.match("(dont sciences humaines)"))
+
     def test_forme_ecart_milliers_points(self):
         from lpa38 import controles
 

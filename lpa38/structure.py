@@ -12,9 +12,9 @@ from .parseur.texte import NUM_FR as NUM, NUM_POINT, NUM_POINTS, join_lines, par
 DECIMALE = re.compile(r"^[-−–+]?\s?(?:0\.\d+|\d+\.\d{1,2}|\d+\.\d{4,}|\d[\d   ]*,\d+\s*%?)$")  # « 0.644 », « +66,7 »
 MONNAIE = re.compile(r"(?i)\beuros?\b|€")
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
-TOTAL = re.compile(r"(?i)^(sous-|s/)?tota(l|ux)")
+TOTAL = re.compile(r"(?i)^(sous[-\s]|s/)?tota(l|ux)")
 LEGENDE = re.compile(r"(?i)pr[ée]vision|consommation")  # la légende des lignes, redite en haut de page
-DONT = re.compile(r"(?i)^(?:[-–—•]\s*)?dont\b")
+DONT = re.compile(r"(?i)^(?:[-–—•(]\s*)?dont\b")
 DASH_SUB = re.compile(r"^[-–—•]\s*\S")
 ANNEE = re.compile(r"^(?:19|20)\d\d$")
 ANNEE_ESP = re.compile(r"^2[   ]0[0-3]\d$")
@@ -226,7 +226,7 @@ def rangees(t, calc):
                      or (codee and sum(1 for x in tete if x == h) == 1 and CODE_LIBELLE.match(libelles[h])
                          and not CODE_LIBELLE.match(lbl) and not TOTAL.match(lbl)
                          and not re.search(r"\d[  ]\d{3}\b", lbl))) \
-                and not DONT.match(lbl) and sum(1 for x in tete if x == h) < 3:
+                and not DONT.match(lbl) and sum(1 for x in tete if x == h) < 4:
             tete[i] = h
             if lbl:
                 libelles[h] = join_lines([libelles[h], lbl])

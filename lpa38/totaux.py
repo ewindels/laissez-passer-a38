@@ -1,22 +1,12 @@
 """Inférence des totaux des tableaux : quelles rangées somme chaque total (`calculs`).
 
-Lue une fois par tableau, après les corrections et `valeurs`, sur le texte, la géométrie des cellules
-(`Cellule.morceaux` : retrait et gras des libellés) et, en dernier recours, les valeurs. Le contrôle
-`totaux-tableaux` ne fait que sommer ce que ce module nomme.
-
-Un calcul : {"rangee": i, "termes": [(k, i2), …], "colonnes": [j, …], "lecture": nom, "min": n}. Un terme
-est une rangée (`k` : rang du tableau parmi ceux du document, pour une section commencée dans un tableau
-précédent) ; un terme (k, i2, "etendue") compte, dans la colonne j, toutes les cellules de la rangée i2 sous
-la cellule du total qui couvre j (cellule fusionnée sur plusieurs colonnes : « Ouvertures hors titre 2 ») ;
-un terme (k, i2, "etendue-large") compte aussi les cellules vides à gauche de la cellule du total ; un terme
-(k, i2, "-") se retranche (deux totaux qui se partagent les mêmes rangées). `diviseur` (2 ou 3) : une
-nomenclature à niveaux complets, où chaque montant est compté une fois par niveau. `colonnes` : les colonnes
-de montants du volet du total. `min` : le nombre de termes remplis en dessous duquel une colonne n'est pas
-vérifiable.
-"""
+Un calcul : {"rangee": i, "termes": [(k, i2), …], "colonnes": [j, …], "lecture": nom, "min": n}.
+Termes spéciaux : (k, i2, "etendue"|"etendue-large") sur cellule fusionnée, (k, i2, "-") retranché.
+`diviseur` (2 ou 3) : nomenclature à niveaux complets. `min` : termes remplis minimaux."""
 
 import re
 
+from .parseur.modele import morceaux
 from .structure import (
     DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE,
     close, has_text, is_group, is_header, lisible, milliers_points, niveau, row_label, value,
@@ -54,11 +44,7 @@ def _without_dont(idx, label, is_dont=None):
 
 
 def _formula_rows(rows, i):
-    """Rangées que somme un total à formule (« Total pour l'État : CP [4] = [1]+[3] »), ou None.
-
-    Chaque terme [n] est la seule rangée qui porte ce repère, et un seul, hors de sa propre
-    formule. Des rangées fondues à la lecture (« … [5] Sécurité sociale [6] … ») : pas de formule.
-    """
+    """Rangées que somme un total à formule (« Total : CP [4] = [1]+[3] »), ou None."""
     label = rows[i][0] or ""
     if len(FORMULE.findall(label)) != 1:
         return None
@@ -74,13 +60,7 @@ def _formula_rows(rows, i):
 
 
 def _key_rows(rows, i, points=False):
-    """Rangées d'un total qualifié par ses autres cellules de texte, ou None.
-
-    Un total dont l'intitulé n'est pas en première colonne clôt le groupe ouvert par la
-    première colonne (« 2014 », puis « 12 % », « 18 % », « Total ») ; un total qui porte une
-    autre cellule de texte (« Total période » | « IR ») somme les rangées qui la partagent.
-    Une cellule vide reprend la valeur de la rangée au-dessus (cellule fusionnée).
-    """
+    """Rangées d'un total qualifié par ses autres cellules de texte ou par une catégorie nommée, ou None."""
     r = rows[i]
     lead = next((j for j in range(len(r)) if value(r[j], points) is not None), len(r))
     at = next((j for j in range(lead) if TOTAL.match((r[j] or "").strip())), None)
@@ -112,18 +92,7 @@ def _key_rows(rows, i, points=False):
 
 
 def _collapse(rows, idx, cols, sans_zeros=False, points=False):
-    """Les rangées de `idx` qui ne sont pas les lignes d'un sous-total implicite d'une nomenclature.
-
-    Une rangée dont chaque montant (colonnes `cols`) est la somme des rangées qui la suivent
-    (« 200 » puis « 11 », « 12 », « 13 » ; une rubrique puis ses lignes) est un sous-total : ses lignes
-    ne comptent pas dans le total. On lit de bas en haut, pour replier d'abord les niveaux les plus
-    profonds ; à chaque rangée, on garde la suite de lignes qui retombe le plus près de son montant.
-    Plusieurs lignes filles doivent compter au moins deux montants non nuls, et leur écart à la rangée
-    (somme des carrés sur toutes les colonnes) rester dans ce que l'arrondi explique. Une rubrique à une
-    seule ligne (deux rangées égales qui se suivent) ne se replie que quand aucune rubrique à plusieurs
-    lignes ne le peut plus. `sans_zeros` retire d'abord les rangées nulles (une rangée nulle peut être une
-    ligne fille, ou séparer deux lignes égales par hasard).
-    """
+    """Rangées de `idx` hors lignes filles d'un sous-total implicite (parent au-dessus ou sous-total en bas)."""
     vecs = []
     for i in idx:
         r, v = rows[i], []
@@ -163,6 +132,15 @@ def _collapse(rows, idx, cols, sans_zeros=False, points=False):
 
     while sweep(False) or sweep(True):
         pass
+    for m in range(2, len(vecs) - 1):
+        head = vecs[m][1]
+        if any(x is None for x in head) or not any(head) or any(any(x is None for x in v) for _, v in vecs[:m]):
+            continue
+        acc = [sum(v[c] for _, v in vecs[:m]) for c in range(len(cols))]
+        nonzero = sum(1 for _, v in vecs[:m] if any(v))
+        if nonzero >= 2 and sum((a - h) ** 2 for a, h in zip(acc, head)) <= (nonzero + 1) / 12 * (3 * len(cols) + 2):
+            del vecs[:m]
+            break
     return [i for i, _ in vecs]
 
 
@@ -244,32 +222,53 @@ def _section_rows(tables, k):
     return out
 
 
+TITRE_BUDGET = re.compile(r"^[2-7]\s*[–—-]\s+D[ée]penses\b")
+
+
+def _decalage_montant(r, cols, points=False):
+    """Sous-lignes vides en tête si le premier montant est imprimé sous la ligne unique de son libellé."""
+    lbl_ms = [m for c in r[:min(cols, default=1)] for m in morceaux(c)]
+    val_ms = [m for c in cols if c < len(r) and value(r[c], points) is not None for m in morceaux(r[c])]
+    if not lbl_ms or not val_ms:
+        return 0
+    y0, y1 = min(m["bbox"][1] for m in lbl_ms), max(m["bbox"][3] for m in lbl_ms)
+    if y1 - y0 > 1.5 * max(m.get("size", 8) for m in lbl_ms):
+        return 0
+    vy = min(m["bbox"][1] for m in val_ms)
+    return max(1, round((vy - y0) / max(y1 - y0, 1))) if vy >= y1 - 1 else 0
+
 def _sous_lignes(rows, i, cols, points=False):
-    """Total d'un rang de ligne (« Total des crédits consommés » sous des actions imprimées sur deux lignes,
-    Prévision / Consommation) : pour chaque rang, les lignes de ce rang des rangées de premier niveau
-    au-dessus. Une rangée sur plusieurs lignes : une rangée à libellé suivie de rangées à montants sans
-    libellé, ou dont le libellé finit le sien (minuscule)."""
+    """Total d'un rang de ligne sous des rangées imprimées sur plusieurs lignes (Prévision / Consommation)."""
     groups = []
     for k in range(i):
-        r = rows[k]
-        lbl = row_label(r)
+        r, lbl = rows[k], row_label(rows[k])
         has = any(c < len(r) and value(r[c], points) is not None for c in cols)
         if TOTAL.match(lbl) or DIFFERENCE.match(lbl):
             groups.append(None)
-            continue
-        if has and groups and groups[-1] and not any(
+        elif has and groups and groups[-1] and not any(
                 has_text(c, points) and not c.strip()[:1].islower() for c in r[:min(cols, default=1)]):
             groups[-1].append(k)
         elif has:
-            groups.append([k])
+            groups.append([None] * _decalage_montant(r, cols, points) + [k])
     groups = [g for g in groups if g]
     if sum(1 for g in groups if len(g) >= 2) < 2:
         return []
-    top_g = [g for g in groups if g[0] in set(_top_level(rows, [g[0] for g in groups], 0, points) or [g[0] for g in groups])]
-    out = [(f"lignes-de-rang-{n + 1}", [g[n] for g in top_g if n < len(g)]) for n in range(max(len(g) for g in groups))]
+    first_of = lambda g: next(x for x in g if x is not None)
+    titres = [g for g in groups if TITRE_BUDGET.match(row_label(rows[first_of(g)]))]
+    firsts = [first_of(g) for g in groups]
+    top_g = titres if len(titres) >= 2 else [
+        g for g in groups if first_of(g) in set(_top_level(rows, firsts, 0, points) or firsts)]
+    out = [(f"lignes-de-rang-{n + 1}", [g[n] for g in top_g if n < len(g) and g[n] is not None])
+           for n in range(max(len(g) for g in groups))]
+    r1 = [g[0] for g in top_g if g[0] is not None]
+    r1_comp = [g[0] for g in top_g if len(g) >= 2 and g[0] is not None]
     if any(len(g) == 1 for g in top_g) and sum(1 for g in top_g if len(g) >= 2) >= 2:
-        out += [("lignes-de-rang-1-completes", [g[0] for g in top_g if len(g) >= 2]),
-                ("lignes-de-dernier-rang", [g[-1] for g in top_g])]
+        out += [("lignes-de-rang-1-completes", r1_comp),
+                ("lignes-de-dernier-rang", [g[-1] for g in top_g if g[-1] is not None])]
+    for nom, base in (("lignes-de-rang-1-a-niveaux", r1), ("lignes-de-rang-1-completes-a-niveaux", r1_comp)):
+        for sz in (False, True):
+            if len(base) >= 3 and len(kept := _collapse(rows, base, cols, sz, points)) < len(base):
+                out.append((nom, kept))
     return out
 
 
@@ -452,7 +451,7 @@ def calculs(tables, k, exclure_colonne=None):
             below_grp = [x for x in _without_dont(below_grp, label, is_dont) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]
             if below_grp:
                 cands.append(("total-en-tete-de-groupe", here(below_grp), 2))
-            cands.extend((name, here(idx), 2) for name, idx in _sous_lignes(rows, i, side_cols, points) if idx)
+            cands.extend((name, here(idx), 1) for name, idx in _sous_lignes(rows, i, side_cols, points) if idx)
             if not since_total:
                 heads = [q for q in _section_rows(tables, k) if _is_heading(tables[q[0]]["tableau"]["lignes"][q[1]])]
                 heads += here(x for x in range(i) if _is_heading(rows[x]))

@@ -1386,6 +1386,9 @@
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
+      "profil": {
+        "footer_margin": 48.0
+      },
       "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     },
     {
@@ -2228,6 +2231,9 @@
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
+      "profil": {
+        "footer_margin": 48.0
+      },
       "a_completer": ["date_publication", "page_publication", "url_pdf"]
     },
     {
