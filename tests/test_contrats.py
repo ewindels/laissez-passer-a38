@@ -502,6 +502,54 @@ class TestTableauxRangees(unittest.TestCase):
         self.assertEqual(str(rows[2][3]), "1 469 580 000")
         self.assertEqual(str(rows[1][4]), "")
 
+    def test_band_rows_colonne_titre2_vide_sans_filet(self):
+        """RAP « premier euro » : sans filet vertical entre Titre 2 (vide) et Autres titres, les
+        montants d'Autres titres ne basculent pas dans Titre 2 et les totaux sont séparés."""
+        from lpa38.parseur.passes.tableaux_rangees import band_rows
+
+        cols = [40.0, 177.0, 235.0, 296.0, 357.0, 416.0, 477.0, 539.0]
+        edges = [268.0, 310.0, 332.0, 348.0]
+        lines = [
+            # En-tête
+            self._ligne(64, 272, 154, 280, "Action"),
+            self._ligne(194, 272, 221, 280, "Titre 2 *"),
+            self._ligne(245, 272, 289, 280, "Autres titres *"),
+            self._ligne(320, 272, 337, 280, "Total"),
+            self._ligne(375, 272, 401, 280, "Titre 2 *"),
+            self._ligne(425, 272, 469, 280, "Autres titres *"),
+            self._ligne(500, 272, 518, 280, "Total"),
+            # Action à 2 rangées de montants, colonne Titre 2 vide
+            self._ligne(42, 314, 103, 321, "01 – Aides directes"),
+            self._ligne(249, 314, 296, 321, "2 541 580 728"),
+            self._ligne(311, 314, 357, 321, "2 541 980 728"),
+            self._ligne(430, 314, 476, 321, "2 541 580 728"),
+            self._ligne(492, 314, 538, 321, "2 541 980 728"),
+            self._ligne(249, 322, 296, 329, "2 427 760 605"),
+            self._ligne(311, 322, 357, 329, "2 427 760 605"),
+            self._ligne(430, 322, 476, 329, "2 426 698 599"),
+            self._ligne(492, 322, 538, 329, "2 426 698 599"),
+            # Total avec 0 en Titre 2 et montant en Autres titres
+            self._ligne(42, 336, 155, 343, "Total des crédits prévus en LFI *"),
+            self._ligne(229, 336, 235, 343, "0"),
+            self._ligne(249, 336, 296, 343, "3 136 414 445"),
+            self._ligne(311, 336, 357, 343, "3 136 414 445"),
+            self._ligne(410, 336, 415, 343, "0"),
+            self._ligne(430, 336, 476, 343, "3 130 191 945"),
+            self._ligne(492, 336, 538, 343, "3 130 191 945"),
+        ]
+        # Filets verticaux uniquement sur 177, 296, 357, 477 (pas entre Titre 2 et Autres titres)
+        rows = band_rows(None, lines, edges, cols, lambda a, b: [177.0, 296.0, 357.0, 477.0])
+        self.assertEqual(len(rows), 4)
+        self.assertEqual([str(c) for c in rows[1]], [
+            "01 – Aides directes", "", "2 541 580 728", "2 541 980 728", "", "2 541 580 728", "2 541 980 728",
+        ])
+        self.assertEqual([str(c) for c in rows[2]], [
+            "", "", "2 427 760 605", "2 427 760 605", "", "2 426 698 599", "2 426 698 599",
+        ])
+        self.assertEqual([str(c) for c in rows[3]], [
+            "Total des crédits prévus en LFI *", "0", "3 136 414 445", "3 136 414 445", "0", "3 130 191 945", "3 130 191 945",
+        ])
+
     def test_defauts_grille_deux_montants_horizontaux(self):
         """Deux montants côte à côte dans deux morceaux sur une même ligne sont marqués
         `deux-montants` (`cote_a_cote`), pas un vrai montant de quatre groupes ni une cellule dont

@@ -258,7 +258,7 @@ def _pair_labels_to_levels(labels, values, levels, cols, head):
     return rows
 
 
-def labelled_rows(lines, cols, present=None):
+def labelled_rows(lines, cols, present=None, strict=True):
     """Sépare plusieurs rangées d'une même cellule par leurs hauteurs de montants (avec intertitres,
     libellés multi-lignes, tableaux à deux volets, ou un libellé en face de plusieurs montants)."""
     bounds = cols if present is None else [cols[0]] + present + [cols[-1]]
@@ -279,7 +279,8 @@ def labelled_rows(lines, cols, present=None):
     val_start = 2 if (1 in by_col and not any(_is_number_line(l) for l in by_col[1])
                       and any(any(_is_number_line(l) for l in by_col.get(c, ())) for c in range(2, ncols))) else 1
     labels = [(j, l) for j in range(val_start) for l in by_col.get(j, ())]
-    if present is not None and any(_is_number_line(l) and mid_x(l) >= cols[j + 1] - 1 for j, l in labels):
+    if present is not None and strict and any(
+            _is_number_line(l) and mid_x(l) >= cols[j + 1] - 1 for j, ls in by_col.items() for l in ls):
         return None
     values = [(j, l) for j, ls in by_col.items() if j >= val_start for l in ls]
     extracted = _extract_value_levels(values, labels)
@@ -391,7 +392,7 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
                 if not was_stacked:
                     compte("rangees-empilees-separees")
                 rows[lo:hi] = split
-            elif not was_stacked and (split := labelled_rows(lines, cols, eff)):
+            elif not was_stacked and (split := labelled_rows(lines, cols, eff, strict=False)):
                 compte("rangees-par-montants")
                 rows[lo:hi] = split
             elif not was_stacked:
