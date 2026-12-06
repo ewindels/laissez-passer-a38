@@ -28,7 +28,14 @@ def _short(v, n=110):
 
 # ---------------------------------------------------------------- page
 
-def _spans(pg, ymin=None, ymax=None):
+def _print_cap(lines, cap):
+    for line in (lines if cap is None else lines[:cap]):
+        print(line)
+    if cap is not None and len(lines) > cap:
+        print(f"  … {len(lines) - cap} lignes de plus (--y ou --complet)")
+
+
+def _spans(pg, ymin=None, ymax=None, cap=None):
     """Les lignes de la page avec leur position et leur style : ce qu'une règle du parseur voit."""
     print("\n---- lignes, de haut en bas (y0 x0–x1 · taille police · texte) ----")
     rows = []
@@ -43,11 +50,10 @@ def _spans(pg, ymin=None, ymax=None):
             styles = sorted({f"{s['size']:.1f} {s['font']}" for s in sp})
             text = "".join(s["text"] for s in ln["spans"])
             rows.append((round(y0), x0, f"  {y0:6.1f} {x0:5.1f}–{x1:5.1f} · {' / '.join(styles)[:48]:48s} · {_short(text, 70)}"))
-    for _, _, line in sorted(rows):
-        print(line)
+    _print_cap([line for _, _, line in sorted(rows)], cap)
 
 
-def _filets(pg, ymin=None, ymax=None):
+def _filets(pg, ymin=None, ymax=None, cap=None):
     """Les filets dessinés (traits et rectangles fins), regroupés : horizontaux par y, verticaux par x."""
     hs, vs = [], []
     for d in pg.get_drawings():
@@ -67,17 +73,14 @@ def _filets(pg, ymin=None, ymax=None):
                 vs.append(((r[0] + r[2]) / 2, r[1], r[3]))
     keep = lambda y0, y1: (ymin is None or y1 >= ymin) and (ymax is None or y0 <= ymax)
     print(f"\n---- filets horizontaux ({len(hs)}) : y · x0–x1 ----")
-    for y, a, b in sorted(hs):
-        if keep(y, y):
-            print(f"  {y:6.1f} · {a:5.1f}–{b:5.1f}")
+    _print_cap([f"  {y:6.1f} · {a:5.1f}–{b:5.1f}" for y, a, b in sorted(hs) if keep(y, y)], cap)
     cols = {}
     for x, a, b in vs:
         if keep(a, b):
             cols.setdefault(round(x), []).append((a, b))
     print(f"\n---- filets verticaux ({len(vs)}) : x · étendue en y ----")
-    for x in sorted(cols):
-        segs = sorted(cols[x])
-        print(f"  {x:5d} · {segs[0][0]:.1f}–{max(b for _, b in segs):.1f} ({len(segs)} segment(s))")
+    _print_cap([f"  {x:5d} · {segs[0][0]:.1f}–{max(b for _, b in segs):.1f} ({len(segs)} segment(s))"
+                for x in sorted(cols) for segs in [sorted(cols[x])]], cap)
 
 
 def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filets=False, ymin=None, ymax=None):
@@ -117,13 +120,41 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
         doc = pymupdf.open(depot.source_path(root, entry["fichier_local"]))
         pg = doc[n - 1]
         print(f"\n(page de {pg.rect.width:.0f} × {pg.rect.height:.0f} pt)")
+        cap = None if (full or ymin is not None or ymax is not None) else 80
         if show_pdf:
             print("\n---- texte brut du PDF ----")
-            print(pg.get_text())
+            _print_cap(pg.get_text().splitlines(), cap)
         if spans:
-            _spans(pg, ymin, ymax)
+            _spans(pg, ymin, ymax, cap)
         if filets:
-            _filets(pg, ymin, ymax)
+            _filets(pg, ymin, ymax, cap)
+    return 0
+
+
+def voir_tableau(target, limite=30):
+    """Vue tabulaire compacte d'un bloc tableau (tête+queue si plus de `limite` lignes)."""
+    t = target["tableau"]
+    pages = t.get("pages") or ([target["page"]] if "page" in target else [])
+    pg = f"pages {pages[0]}-{pages[-1]}" if len(pages) > 1 else (f"page {pages[0]}" if pages else "")
+    rows, headers, cols = t.get("lignes", []), t.get("en_tetes", []), t.get("colonnes", [])
+    infos = [x for x in (pg, f"{len(rows)} lignes", f"unité {t['unite']}" if t.get("unite") else "") if x]
+    print(f"{target['id']} · tableau ({', '.join(infos)})")
+    if t.get("titre"):
+        print(f"  titre : {_short(t['titre'], 120)}")
+    for i, h in enumerate(headers):
+        print(f"  en_tetes[{i}] : {[_short(c, 40) for c in h]}")
+    if cols and (not headers or len(headers) > 1 or cols != headers[0]):
+        print(f"  colonnes : {[_short(c, 40) for c in cols]}")
+    elif not headers and not cols:
+        print("  colonnes : SANS EN-TÊTE")
+    if limite and len(rows) > limite:
+        head = (limite + 1) // 2
+        idxs = list(range(head)) + [None] + list(range(len(rows) - (limite - head), len(rows)))
+    else:
+        idxs = list(range(len(rows)))
+    for i in idxs:
+        print(f"  … {len(rows) - limite} lignes de plus (--complet)" if i is None
+              else f"  [{i}] {[_short(c, 40) for c in rows[i]]}")
     return 0
 
 
@@ -232,7 +263,7 @@ def _diff_tableau(label, ta, tb, out, counts):
         out.extend(sub)
 
 
-def diff_corpus(entries, root, doc_dir, limit=None, publie=False):
+def diff_corpus(entries, root, doc_dir, limit=15, publie=False):
     """Ce que la sortie a changé depuis l'état accepté (`lpa38 accepter`), ou depuis la référence publiée
     pour un document sans état accepté (toujours avec `publie`). Les blocs sont appariés par contenu :
     une renumérotation seule est comptée, pas listée. Tout le reste est à relire."""
@@ -297,10 +328,10 @@ def diff_corpus(entries, root, doc_dir, limit=None, publie=False):
         if not out and not notes:
             continue
         print(f"{entry['id']} : {len(out)} changement(s) à relire" + (f" ({' ; '.join(notes)})" if notes else ""))
-        for line in out[:limit]:
+        for line in (out if not limit else out[:limit]):
             print(line)
-        if limit is not None and len(out) > limit:
-            print(f"  … {len(out) - limit} de plus (sans --max : tout)")
+        if limit and len(out) > limit:
+            print(f"  … {len(out) - limit} de plus (--max 0 : tout)")
     print(f"Total : {total} changement(s) à relire, dans {len(entries)} document(s) comparés"
           + (f" ({acceptes} à leur état accepté, les autres à la publication)." if acceptes else " à la publication."))
     return 0

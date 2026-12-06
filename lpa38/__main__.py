@@ -291,9 +291,11 @@ def _resume_controle(entry, nom, n_max):
                  for p in pages]
     else:
         lines = ["  " + c["detail"]]
-    print("\n".join(lines[:n_max]))
-    if len(lines) > n_max:
-        print(f"  … {len(lines) - n_max} de plus (--max)")
+    shown = lines if not n_max else lines[:n_max]
+    if shown:
+        print("\n".join(shown))
+    if n_max and len(lines) > n_max:
+        print(f"  … {len(lines) - n_max} de plus (--max 0 : tout)")
 
 
 def cmd_resume(entry, anomalies=False):
@@ -413,13 +415,11 @@ def cmd_corriger(a, cat):
             sys.exit(f"corrections inconnues : {sorted(missing)}")
         keep = [c for c in existing if c["id"] not in ids]
         p = path_for(a.doc_id, ROOT)
-        if not keep:
-            if os.path.exists(p):
-                os.remove(p)
-        else:
+        if not keep and os.path.exists(p):
+            os.remove(p)
+        elif keep:
             with open(p, "w") as f:
-                for c in keep:
-                    f.write(json.dumps(c, ensure_ascii=False) + "\n")
+                f.writelines(json.dumps(c, ensure_ascii=False) + "\n" for c in keep)
         print(f"{len(ids)} correction(s) retirée(s) : {sorted(ids)}. Reconstruis : python -m lpa38 build {a.doc_id}")
         return 0
     if a.lot:
@@ -621,6 +621,8 @@ def cmd_voir(a, cat):
                   + (f" {o['unite']}" if o["unite"] else "") + (" (agrégat)" if o["agregat"] else "")
                   + (f" · {o['controle']}" if o["controle"] else "") + (f" · {o['defaut']}" if o["defaut"] else ""))
         return 0
+    if not a.champ and not a.complet and target.get("tableau"):
+        return outils.voir_tableau(target)
     print(json.dumps(value if a.champ else target, ensure_ascii=False, indent=1))
 
 
@@ -682,16 +684,16 @@ def main(argv=None):
         tous(lambda es, a: build_site(es, ROOT, partiel=bool(a.doc_ids))), "*")
     c = cmd("resume", "structure d'un ou plusieurs documents construits : plan, tableaux, notes, contrôles ; "
             "avec --controle, un seul contrôle et ses défauts, pour toutes les éditions d'un groupe",
-            lambda a, cat: [_resume_controle(cat[i], a.controle, a.max) if a.controle
-                            else cmd_resume(cat[i], a.anomalies) for i in a.doc_ids] and 0, "+")
+            lambda a, cat: [_resume_controle(cat[i], a.controle, a.max if a.max is not None else max(3, 30 // len(a.doc_ids)))
+                            if a.controle else cmd_resume(cat[i], a.anomalies) for i in a.doc_ids] and 0, "+")
     c.add_argument("--anomalies", action="store_true", help="seulement ce qui demande un examen")
     c.add_argument("--controle", metavar="nom", help="un contrôle (totaux-tableaux, couverture-finale…) : "
                    "sa mesure, et ses défauts un par ligne")
-    c.add_argument("--max", type=int, default=30, metavar="n", help="avec --controle : lignes par document")
+    c.add_argument("--max", type=int, default=None, metavar="n", help="avec --controle : lignes par document (défaut : ~30 au total ; 0 = tout)")
     c = cmd("page", "une page : couverture (caractères manquants ou en trop), blocs, tableaux", cmd_page, "1")
     c.add_argument("n", type=int)
     c.add_argument("--pdf", action="store_true", help="ajoute le texte brut du PDF")
-    c.add_argument("--complet", action="store_true", help="n'abrège pas les blocs ni les tableaux")
+    c.add_argument("--complet", action="store_true", help="n'abrège pas les blocs, tableaux, --pdf, --spans ni --filets")
     c.add_argument("--spans", action="store_true", help="les lignes avec position, taille et police")
     c.add_argument("--filets", action="store_true", help="les traits dessinés")
     c.add_argument("--y", metavar="300-520", help="limite --spans et --filets à une bande de la page")
@@ -699,12 +701,11 @@ def main(argv=None):
             "la référence publiée (.cache/ref/), bloc par bloc et cellule par cellule (blocs appariés par contenu) ; "
             "à lire en entier après toute modification du parseur",
             tous(lambda es, a: outils.diff_corpus(es, ROOT, doc_dir, a.max, a.publie)), "*")
-    c.add_argument("--max", type=int, metavar="n")
+    c.add_argument("--max", type=int, default=15, metavar="n", help="lignes par document (défaut : 15 ; 0 = tout)")
     c.add_argument("--publie", action="store_true", help="contre la référence publiée seulement, "
                    "même pour les documents qui ont un état accepté (relecture avant publication)")
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
-    c.add_argument("--passe", action="append", metavar="nom",
-                   help="seulement les documents où cette passe a agi")
+    c.add_argument("--passe", action="append", metavar="nom", help="seulement les documents où cette passe a agi")
     c = cmd("accepter", "garde la sortie actuelle comme état accepté, contre lequel diff-corpus compare "
             "jusqu'à la prochaine publication (après relecture de diff-corpus)",
             tous(lambda es, a: cmd_accepter(es)), "*")
@@ -714,8 +715,8 @@ def main(argv=None):
     c = cmd("voir", "affiche un bloc (ou un enregistrement), ou un de ses champs", cmd_voir, "1")
     c.add_argument("cible")
     c.add_argument("champ", nargs="?")
-    c.add_argument("--a-plat", action="store_true", help="un tableau à plat : une ligne par nombre, avec le "
-                   "chemin de sa rangée et de sa colonne")
+    c.add_argument("--a-plat", action="store_true", help="un tableau à plat : une ligne par nombre, avec le chemin de sa rangée et de sa colonne")
+    c.add_argument("--complet", action="store_true", help="JSON brut complet d'un tableau (sinon vue compacte)")
     c = cmd("corriger", "enregistre une correction à la main dans corrections/<doc-id>.jsonl (la valeur "
             "actuelle est lue dans la sortie)", cmd_corriger, "1")
     c.add_argument("cible", nargs="?")
@@ -734,8 +735,7 @@ def main(argv=None):
     c.add_argument("--lot", metavar="fichier.jsonl")
     c.add_argument("--retirer", metavar="3,4")
     c = cmd("signalements", "tous les signalements du corpus, par nature et par étiquette",
-            tous(lambda es, a: signalements.listing(
-                ROOT, es, a.nature, a.etiquette)), "*")
+            tous(lambda es, a: signalements.listing(ROOT, es, a.nature, a.etiquette)), "*")
     c.add_argument("--nature")
     c.add_argument("--etiquette")
     c = cmd("series", "recalcule les séries (series/<serie>/) à partir des enregistrements, des tableaux nommés et des référentiels",
