@@ -2,13 +2,13 @@
 
 Appelé par `build` (`appliquer`), juste avant les corrections à la main : c'est une règle du parseur
 pour les erreurs de la source. Ce que l'outil cherche (des écarts de forme, jamais le fond) :
-- `zero-de-tete` : un code de cinq chiffres (« 40101 ») qui n'existe que précédé d'un zéro
-  (« 040101 ») dans les fiches du document ;
 - `oe` : un « œ » imprimé avec le glyphe d'un autre caractère (« d'ſuvres », « des ¿uvres ») : la
   police grasse de certaines éditions l'encode mal, et le PDF imprime bien ce glyphe. Seulement devant
-  « u » et une lettre (œuvre, sœur, cœur, vœu, nœud).
+  « u » et une lettre (œuvre, sœur, cœur, vœu, nœud) ;
 - `epsilon` : un « ε » imprimé avec le glyphe « đ » (police symbole mal encodée, PLF 2006), seul
-  entre deux séparateurs : une cellule de chiffrage, ou la légende « La lettre (ε) ».
+  entre deux séparateurs : une cellule de chiffrage, ou la légende « La lettre (ε) » ;
+- les règles propres à une collection, passées via `extra(blocks, records)` (par exemple les numéros
+  de dépense fiscale imprimés sur cinq chiffres dans un tableau).
 
 La ponctuation se publie telle qu'imprimée : une espace absente après une virgule, un point ou
 « n° » n'est pas corrigée. Un nombre sans espace de millier (« 6589 ») n'est pas une coquille à corriger : la cellule garde le
@@ -24,7 +24,6 @@ Une cellule est désignée par sa rangée (`lignes[0=Total][2]`) quand une colon
 ambiguïté, pour que la correction survive à un changement du nombre de rangées.
 """
 
-import collections
 import re
 
 from . import controles, corrections
@@ -37,11 +36,9 @@ TEXT_RULES = [
      "Le PDF dessine « ε » avec une police mal encodée (« đ » dans le texte brut) ; "
      "la légende définit « ε » (moins de 0,5 M€), et les éditions suivantes l'impriment."),
 ]
-MOTIF_ZERO = ("Zéro de tête absent dans le PDF : les numéros de dépense fiscale ont six chiffres "
-              "(« {attendu} » dans les fiches).")
 
 
-def _row_path(rows, i, j):
+def row_path(rows, i, j):
     """`lignes[c=valeur][j]` si une colonne c (autre que j) désigne la rangée i sans ambiguïté."""
     r = rows[i]
     for c in range(len(r)):
@@ -52,24 +49,16 @@ def _row_path(rows, i, j):
     return f"lignes[{i}][{j}]"
 
 
-def find(blocks, records):
-    props = []
-    nums = {r["numero"] for r in records if r.get("numero")}
-    width6 = collections.Counter(len(n) for n in nums).most_common(1)[0][0] if nums else 6
+def find(blocks, records, extra=None):
+    props = list(extra(blocks, records)) if extra else []
     for b in blocks:
         if b["type"] == "tableau":
-            t = b["tableau"]
-            rows = t["lignes"]
-            for tid, i, j, code in controles.table_codes([b]):
-                if code not in nums and code.zfill(width6) in nums:
-                    props.append({"type": "zero-de-tete", "bloc": b["id"],
-                                  "champ": _row_path(rows, i, j), "avant": rows[i][j],
-                                  "apres": code.zfill(width6), "motif": MOTIF_ZERO.format(attendu=code.zfill(width6))})
+            rows = b["tableau"]["lignes"]
             for i, r in enumerate(rows):
                 for j, c in enumerate(r):
                     for kind, rx, repl, motif in TEXT_RULES:
                         if c and rx.search(c) and controles.value(c) is None:
-                            props.append({"type": kind, "bloc": b["id"], "champ": _row_path(rows, i, j),
+                            props.append({"type": kind, "bloc": b["id"], "champ": row_path(rows, i, j),
                                           "avant": c, "apres": rx.sub(repl, c), "motif": motif})
         elif b.get("champs"):
             # champs d'une fiche : la valeur entière, que la correction reporte sur l'enregistrement
@@ -143,7 +132,7 @@ def _key(p):
     return (p["bloc"], p["champ"], p["type"], _passage(p))
 
 
-def appliquer(blocks, records, page_texts, rederiver=None):
+def appliquer(blocks, records, page_texts, rederiver=None, extra=None):
     """Applique les coquilles de la source, comme une règle du parseur, à chaque construction.
 
     Une proposition n'est appliquée que si le texte brut du PDF imprime bien le passage. Elle est notée dans le bloc, comme
@@ -151,13 +140,14 @@ def appliquer(blocks, records, page_texts, rederiver=None):
     dans le même champ se corrigent en plusieurs tours, jusqu'à ce qu'il n'y en ait plus.
 
     `page_texts` : {page: texte brut du PDF}. `rederiver` : la fonction du parseur de collection qui recalcule ce
-    qu'un enregistrement tire d'un champ corrigé (`corrections.apply`). Rend les corrections appliquées.
+    qu'un enregistrement tire d'un champ corrigé (`corrections.apply`). `extra` : règle optionnelle du parseur de
+    collection (`extra(blocks, records)` → propositions). Rend les corrections appliquées.
     """
     by_id = {b["id"]: b for b in blocks}
     done, seen = [], set()
     for _ in range(6):
         todo = []
-        for p in find(blocks, records):
+        for p in find(blocks, records, extra=extra):
             if _key(p) in seen:
                 continue
             seen.add(_key(p))

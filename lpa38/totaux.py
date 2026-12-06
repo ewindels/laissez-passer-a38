@@ -18,21 +18,8 @@ vérifiable.
 import re
 
 from .structure import (
-    DASH_SUB,
-    DIFFERENCE,
-    DONT,
-    RAPPORTE,
-    TOTAL,
-    ZERO_LIKE,
-    close,
-    has_text,
-    is_group,
-    is_header,
-    niveau,
-    row_label,
-    lisible,
-    milliers_points,
-    value,
+    DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE,
+    close, has_text, is_group, is_header, lisible, milliers_points, niveau, row_label, value,
 )
 
 MOYENNE = re.compile(r"(?i)\bmoyen")  # colonne de moyennes : son total n'est pas une somme
@@ -42,8 +29,6 @@ TOTAL_CAT = re.compile(r"(?i)^(?:sous-|s/)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d
 FORMULE = re.compile(r"\[\d+\](?:\s*\+\s*\[\d+\])+")
 REPERE = re.compile(r"\[(\d+)\]")
 ECART = re.compile(r"(?i)\b[ée]carts?\b")  # un total d'écarts n'est pas une somme
-Y_C_FDC = re.compile(r"(?i)y\.?\s*c\.?\s*fdc")
-PREVU_LFI = re.compile(r"(?i)pr[ée]vue?s?\s+en\s+lfi")
 TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
 
 
@@ -227,12 +212,9 @@ def _paired(rows, idx, cols, points=False):
 
 
 def _detail_prefix(rows, idx, label):
-    """True si toutes les rangées non vides de `idx[1:]` détaillent `idx[0]` (reprennent ses trois
-    premiers mots, éventuellement après un tiret)."""
-    if len(idx) < 2:
-        return False
+    """True si toutes les rangées non vides de `idx[1:]` détaillent `idx[0]` (reprennent ses trois premiers mots)."""
     clean = lambda s: re.sub(r"^[-–—•·]\s*", "", s.strip()).lower()
-    words = clean(label(idx[0])).split()
+    words = clean(label(idx[0])).split() if len(idx) >= 2 else []
     if len(words) < 3:
         return False
     prefix = " ".join(words[:3])
@@ -324,18 +306,13 @@ def _mate(rows, i, seg, cols, points=False):
     return None
 
 
-def _cols(r, cols_titres, lbl_tot, points=False):
-    """Les colonnes de montants d'un total : ni moyennes, ni pourcentages ; un total « prévu en LFI » hors
-    fonds de concours ne se lit pas dans une colonne « y.c. FDC »."""
-    out = []
-    for j in range(1, len(r)):
-        title = cols_titres[j] if j < len(cols_titres) else ""
-        fdc = title or (cols_titres[j - 1] if j - 1 < len(cols_titres) else "")
-        if value(r[j], points) is None or MOYENNE.search(title) or RATIO.search(title) \
-                or (PREVU_LFI.search(lbl_tot) and not Y_C_FDC.search(lbl_tot) and Y_C_FDC.search(fdc)):
-            continue
-        out.append(j)
-    return out
+def _cols(r, cols_titres, lbl_tot, points=False, exclure_colonne=None):
+    """Les colonnes de montants d'un total : ni moyennes, ni pourcentages, ni exclusions de collection."""
+    return [j for j in range(1, len(r))
+            if value(r[j], points) is not None
+            and not MOYENNE.search(title := cols_titres[j] if j < len(cols_titres) else "")
+            and not RATIO.search(title)
+            and not (exclure_colonne and exclure_colonne(lbl_tot, title, cols_titres[j - 1] if j - 1 < len(cols_titres) else ""))]
 
 
 def cellule(tables, q, i, j):
@@ -382,12 +359,11 @@ def retombe(tables, k, c, j):
     return close(s, tv, n)
 
 
-def calculs(tables, k):
+def calculs(tables, k, exclure_colonne=None):
     """Les calculs du tableau k (dans `tables`, les blocs tableau du document) : un par total et par volet."""
     t = tables[k]["tableau"]
     rows, cols_titres, points = t["lignes"], t.get("colonnes") or [], milliers_points(t)
-    out = []
-    since_group = since_total = 0
+    out, since_group, since_total = [], 0, 0
     for i, r in enumerate(rows):
         lead = next((c for c in range(len(r)) if value(r[c], points) is not None), len(r))
         lbl_tot = next(((r[c] or "").strip() for c in range(lead) if TOTAL.match((r[c] or "").strip())), "")
@@ -398,30 +374,24 @@ def calculs(tables, k):
         if RAPPORTE.search(lbl_tot):
             since_total = since_group = i + 1
             continue
-        cols = _cols(r, cols_titres, lbl_tot, points)
+        cols = _cols(r, cols_titres, lbl_tot, points, exclure_colonne)
         text_cols = [c for c in range(len(r)) if has_text(r[c], points)]
         prev = since_total - 1 if since_total and TOTAL.match(row_label(rows[since_total - 1])) else None
-        # tableau à deux volets (Charges / Produits) : chaque volet a son libellé et ses colonnes
         sides = {}
         for j in cols:
             side = max((c for c in text_cols if c < j), default=0) if len(text_cols) >= 2 else 0
-            if side > 0 and not TOTAL.match((r[side] or "").strip()):
-                continue
-            sides.setdefault(side, []).append(j)
+            if side == 0 or TOTAL.match((r[side] or "").strip()):
+                sides.setdefault(side, []).append(j)
         for side, side_cols in sides.items():
-            if len(text_cols) >= 2:
-                label = lambda x, s=side: (rows[x][s] or "").strip() if s < len(rows[x]) else ""
-            else:
-                label = lambda x: row_label(rows[x])
+            label = (lambda x, s=side: (rows[x][s] or "").strip() if s < len(rows[x]) else "") if len(text_cols) >= 2 \
+                else (lambda x: row_label(rows[x]))
             here = lambda idx: [(k, x) for x in idx]
             keep = lambda x: not TOTAL.match(label(x)) and not INCLUS.search(label(x)) and not RATIO.search(label(x)) \
                 and not DIFFERENCE.match(label(x)) and not is_group(rows[x]) and not is_header(rows[x], cols_titres, points)
             cands = []
-            formula = _formula_rows(rows, i)
-            if formula is not None:
+            if (formula := _formula_rows(rows, i)) is not None:
                 cands.append(("formule", here(formula), 1))
-            keyed = _key_rows(rows, i, points)
-            if keyed:
+            if keyed := _key_rows(rows, i, points):
                 cands.append(("categorie", here(keyed), 1 if len(keyed) >= 2 else 2))
             below = []
             for x in range(i + 1, len(rows)):
@@ -435,23 +405,18 @@ def calculs(tables, k):
                 if not seg:
                     continue
                 cands.append(("portee", here(seg), 2))
-                top = _top_level(rows, seg, side, points)
-                if top:
+                if top := _top_level(rows, seg, side, points):
                     cands.append(("niveau-imprime", here(top), 2))
-                for name, idx in _paired(rows, seg, side_cols, points):
-                    cands.append((name, here(idx), 1))
+                cands.extend((name, here(idx), 1) for name, idx in _paired(rows, seg, side_cols, points))
                 seg_dont = [x for x in range(start, i) if keep(x)]
                 for cand in ([seg, seg_dont] if len(seg_dont) > len(seg) else [seg]):
-                    # sur toutes les colonnes, puis colonne par colonne (une colonne aux cellules vides
-                    # ne replie pas comme les autres)
                     for ccols in [side_cols] + ([[j] for j in side_cols] if len(side_cols) > 1 else []):
                         for sz in (False, True):
                             kept = _collapse(rows, cand, ccols, sz, points)
-                            if len(kept) < len(cand):  # repliées sur `ccols` : elles ne valent que là
+                            if len(kept) < len(cand):
                                 cands.append(("sous-totaux-implicites", here(kept), 1, None, ccols))
                                 if prev is not None and start == since_total:
-                                    cands.append(("total-precedent-et-sous-totaux-implicites", here([prev] + kept), 2, None,
-                                                  ccols))
+                                    cands.append(("total-precedent-et-sous-totaux-implicites", here([prev] + kept), 2, None, ccols))
                 if prev is not None and start == since_total:
                     cands.append(("total-cumule", here([prev] + seg), 3))
                     for large in (False, True):
@@ -463,18 +428,15 @@ def calculs(tables, k):
                     if len(seg) >= 2 and _sous_total(rows, seg, side_cols, points):
                         cands.append(("total-precedent-et-dernier-sous-total", here([prev, seg[-1]]), 2))
                 if len(seg) >= 4:
-                    for d in (2, 3):
-                        cands.append(("nomenclature-a-niveaux-complets", here(seg), 4, d, None))
-                mate = _mate(rows, i, seg, side_cols, points)
-                if mate is not None:
+                    cands.extend(("nomenclature-a-niveaux-complets", here(seg), 4, d, None) for d in (2, 3))
+                if (mate := _mate(rows, i, seg, side_cols, points)) is not None:
                     cands.append(("total-apparie", here(seg) + [(k, mate, "-")], 3))
             if since_total:
                 prev_tots = [x for x in range(i) if TOTAL.match(label(x)) and not ECART.search(label(x))
                              and not RAPPORTE.search(label(x))]
                 if len(prev_tots) >= 2:
                     cands.append(("sous-totaux", here(prev_tots), 2))
-                    tail = [x for x in _without_dont(range(since_total, i), label) if keep(x)]
-                    if tail:
+                    if tail := [x for x in _without_dont(range(since_total, i), label) if keep(x)]:
                         cands.append(("sous-totaux-et-queue", here(prev_tots + tail), 3))
             below_grp = []
             for x in range(i + 1, len(rows)):
@@ -484,9 +446,7 @@ def calculs(tables, k):
             below_grp = [x for x in _without_dont(below_grp, label) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]
             if below_grp:
                 cands.append(("total-en-tete-de-groupe", here(below_grp), 2))
-            for name, idx in _sous_lignes(rows, i, side_cols, points):
-                if idx:
-                    cands.append((name, here(idx), 2))
+            cands.extend((name, here(idx), 2) for name, idx in _sous_lignes(rows, i, side_cols, points) if idx)
             if not since_total:
                 heads = [q for q in _section_rows(tables, k) if _is_heading(tables[q[0]]["tableau"]["lignes"][q[1]])]
                 heads += here(x for x in range(i) if _is_heading(rows[x]))
@@ -497,22 +457,20 @@ def calculs(tables, k):
                 cle = (c[0], tuple(c[1])) + tuple(tuple(x) if isinstance(x, list) else x for x in c[3:])
                 if cle not in vus:
                     vus.add(cle)
-                    uniques.append(c)
-            cands = uniques
-            cands = [{"table": k, "rangee": i, "termes": c[1], "colonnes": c[4] if len(c) > 4 and c[4] else side_cols,
-                      "lecture": c[0], "min": c[2], **({"diviseur": c[3]} if len(c) > 3 and c[3] else {})} for c in cands]
-            if not cands:
+                    uniques.append({"table": k, "rangee": i, "termes": c[1],
+                                    "colonnes": c[4] if len(c) > 4 and c[4] else side_cols, "lecture": c[0], "min": c[2],
+                                    **({"diviseur": c[3]} if len(c) > 3 and c[3] else {})})
+            if not uniques:
                 continue
             reste = list(side_cols)
             while reste:
-                fits = [[j for j in reste if j in c["colonnes"] and retombe(tables, k, c, j)] for c in cands]
-                best = max(range(len(cands)), key=lambda n: len(fits[n]))  # à égalité, la première
+                fits = [[j for j in reste if j in c["colonnes"] and retombe(tables, k, c, j)] for c in uniques]
+                best = max(range(len(uniques)), key=lambda n: len(fits[n]))  # à égalité, la première
                 if not fits[best]:
                     break
-                out.append(dict(cands[best], colonnes=fits[best]))
+                out.append(dict(uniques[best], colonnes=fits[best]))
                 reste = [j for j in reste if j not in fits[best]]
-            portee = next((c for c in cands if c["lecture"] == "portee"), None)
-            if reste and portee:
+            if reste and (portee := next((c for c in uniques if c["lecture"] == "portee"), None)):
                 out.append(dict(portee, colonnes=reste))
         since_total = since_group = i + 1
     return out

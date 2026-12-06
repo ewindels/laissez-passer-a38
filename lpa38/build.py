@@ -205,15 +205,16 @@ def build(entry, root):
     # (surcouche) : toutes après le travail du parseur.
     corr = corrections.load(entry["id"], root)
     rederiver = getattr(parser, "rederiver", None)
-    coq = coquilles.appliquer(blocks, records, page_texts, rederiver)
+    coq = coquilles.appliquer(blocks, records, page_texts, rederiver, extra=getattr(parser, "coquilles", None))
     corr_res = corrections.apply(corr, blocks, records, rederiver)
     tables = [b for b in blocks if b["type"] == "tableau"]
     for b in tables:
         b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
     # La structure : quelles rangées somme chaque total (`calculs`, gardés aussi dans le bloc pour le
     # contrôle), ce que mesure chaque rangée et chaque colonne, la légende ; après les corrections.
+    exclure = getattr(parser, "exclure_colonne_total", None)
     for k, b in enumerate(tables):
-        b["calculs"] = totaux.calculs(tables, k)
+        b["calculs"] = totaux.calculs(tables, k, exclure_colonne=exclure)
     for k, b in enumerate(tables):
         t = b["tableau"]
         t["rangees"] = structure.rangees(t, b["calculs"])

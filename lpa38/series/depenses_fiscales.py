@@ -30,7 +30,7 @@ import re
 import unicodedata
 
 from ..parseur.texte import ADVERBE_LATIN_RE, norm_text
-from ..rapprochements import declassed_codes
+from ..rapprochements import cited_codes
 from .. import series
 
 SERIE = "depenses-fiscales"
@@ -223,30 +223,43 @@ def _changement_methode(r, m):
     return True if brut in ("", "x") else None
 
 
+_DECLASS_OPEN = re.compile(r"^\s*D[ÉE]CLASSEMENTS?\b|\bD[ÉE]CLASS[ÉE]ES?\b", re.I)
+_DECLASS_PEER = re.compile(r"^\s*(RE)?CLASSEMENTS?\b", re.I)
+
+
+def _declassees(blocks):
+    codes, level = set(), None
+    for b in blocks:
+        if b["type"] == "titre":
+            t, n = b.get("texte") or "", b.get("niveau") or 9
+            if _DECLASS_OPEN.search(t) and not re.search(r"\bCLASSEMENTS?\s+ET\b", t, re.I):
+                level = n if level is None else min(level, n)
+            elif level is not None and (n < level or (n == level and _DECLASS_PEER.search(t))):
+                level = None
+        elif level is not None:
+            codes |= cited_codes([b])
+    return codes
+
+
 def etat(r, m, ed, cle, cle_mission=None):
     """L'état d'une mesure dans une édition : ses attributs imprimés, sous une forme commune."""
     fin = r.get("finalite") or r.get("objectif")
     ms = (r.get("missions_subsidiaires") or {}).get("missions") or []
     return {
         "cle": cle, "millesime": m, "edition": ed, "numero": r["numero"],
-        "perimetre": "modalite-calcul" if modalite(r) else "depense-fiscale",
-        "intitule": r.get("intitule"),
-        "impot": {"cle": None, "libelle": _rubrique(r)} if _rubrique(r) else None,  # cle : `indicateurs`
-        "rubriques": r.get("rubriques") or [],
+        "perimetre": "modalite-calcul" if modalite(r) else "depense-fiscale", "intitule": r.get("intitule"),
+        "impot": {"cle": None, "libelle": _rubrique(r)} if _rubrique(r) else None, "rubriques": r.get("rubriques") or [],
         "finalite": ({"texte": fin, "libelle": "finalite" if r.get("finalite") else "objectif"} if fin else None),
         "mission": _mission(r.get("mission_programme"), cle_mission, m),
         "missions_subsidiaires": [_mission(x, cle_mission, m) for x in ms],
         "fiabilite": FIABILITE.get(r.get("fiabilite"), r.get("fiabilite")),
-        "methode_chiffrage": r.get("methode_chiffrage"),
-        "changement_methode": _changement_methode(r, m),
-        "norme_reference": r.get("norme_reference"),
-        "creation": _annee(r.get("creation")),
+        "methode_chiffrage": r.get("methode_chiffrage"), "changement_methode": _changement_methode(r, m),
+        "norme_reference": r.get("norme_reference"), "creation": _annee(r.get("creation")),
         "derniere_modification": _annee(r.get("derniere_modification")),
         "fin_fait_generateur": _fin(r.get("fin_fait_generateur")),
         "fin_incidence_budgetaire": _fin(r.get("fin_incidence_budgetaire")),
         "references": [{k: x.get(k) for k in ("entite", "texte", "article")} for x in r.get("references") or []],
-        "categorie_beneficiaires": None,  # rempli plus bas, depuis le point `beneficiaires`
-        "observations": r.get("observations") or None,
+        "categorie_beneficiaires": None, "observations": r.get("observations") or None,
         "source": (r.get("sources") or {}).get("titre"),
     }
 
@@ -262,9 +275,8 @@ def charger(cat, doc_dir, load_output):
         blocks, records = load_output(e)
         lue, motif, _ = regime(e["millesime"])
         blue, bmotif, _ = regime_beneficiaires(e["millesime"])
-        eds.append({"id": e["id"], "millesime": e["millesime"], "records": records,
-                    "declassees": declassed_codes(blocks), "nature_lue": lue,
-                    "preuve": _preuve(e["id"], blocks, motif),
+        eds.append({"id": e["id"], "millesime": e["millesime"], "records": records, "declassees": _declassees(blocks),
+                    "nature_lue": lue, "preuve": _preuve(e["id"], blocks, motif),
                     "beneficiaires_lue": blue, "preuve_beneficiaires": _preuve(e["id"], blocks, bmotif)})
     return sorted(eds, key=lambda x: x["millesime"])
 
@@ -659,25 +671,13 @@ def lier_evaluations(mesures, etats, eval_eds):
             if not par_cle:
                 continue
             src = r.get("sources") or {}
-            sources = {"titre": src.get("titre")}
-            if src.get("dispositif"):
-                sources["dispositif"] = src["dispositif"]
-            if src.get("incidences_budgetaires"):
-                sources["incidences_budgetaires"] = src["incidences_budgetaires"]
-            tableaux = [f"{doc_id}#{tid}" for tid in (r.get("incidences_budgetaires") or [])]
-            if tableaux:
+            sources = {k: src[k] for k in ("titre", "dispositif", "incidences_budgetaires") if src.get(k) or k == "titre"}
+            if tableaux := [f"{doc_id}#{tid}" for tid in (r.get("incidences_budgetaires") or [])]:
                 sources["tableaux_incidences"] = tableaux
             for cle, motifs in par_cle.items():
-                liens.append({
-                    "cle": cle,
-                    "millesime": mil,
-                    "edition": doc_id,
-                    "numero": r["numero"],
-                    "article": r.get("article"),
-                    "intitule": r.get("intitule"),
-                    "motifs": motifs,
-                    "sources": sources,
-                })
+                liens.append({"cle": cle, "millesime": mil, "edition": doc_id, "numero": r["numero"],
+                              "article": r.get("article"), "intitule": r.get("intitule"),
+                              "motifs": motifs, "sources": sources})
     liens.sort(key=lambda x: (x["cle"], x["millesime"], int(re.match(r"\d+", str(x["numero"])).group()), str(x["numero"])))
     return liens
 

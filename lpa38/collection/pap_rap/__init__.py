@@ -27,6 +27,14 @@ COUVERTURE = "couverture-indicateurs"
 
 MISSION_TITRE_RE = re.compile(r"^\s*mission\s*[:–\-]\s*(.+)$", re.I)
 PROG_RE = re.compile(r"^\s*programme\s+(?:n°\s*)?(\d{3})\b\s*(?:[:–\-]\s*)?(.*)$", re.I)
+_Y_C_FDC = re.compile(r"(?i)y\.?\s*c\.?\s*fdc")
+_PREVU_LFI = re.compile(r"(?i)pr[ée]vue?s?\s+en\s+lfi")
+
+
+def exclure_colonne_total(lbl_tot, titre_col, titre_prec):
+    """Un total « prévu en LFI » hors fonds de concours ne se lit pas dans une colonne « y.c. FDC »."""
+    fdc = titre_col or titre_prec
+    return bool(_PREVU_LFI.search(lbl_tot) and not _Y_C_FDC.search(lbl_tot) and _Y_C_FDC.search(fdc))
 
 
 def is_card_page(lines):

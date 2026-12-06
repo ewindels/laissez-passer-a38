@@ -6,8 +6,8 @@ voisines, et que celles-ci s'accordent, c'est le plus souvent cette édition qui
 
 - **fiche absente** : la mesure est dans l'édition précédente et dans la suivante, le document cite
   son numéro, mais aucune fiche n'est lue sous ce numéro (le parseur ne l'a pas reconnue). Une
-  mesure citée dans la section « Déclassements » du document n'en est pas une : elle est sortie de
-  la liste dans cette édition (`declassed_codes`), elle est comptée à part, pour information ;
+  collection peut écarter des codes exclus d'office (hook `declassed_codes`, par exemple les
+  mesures citées dans la section « Déclassements » des *Voies et moyens* tome 2), comptés à part ;
 - **champ isolé** : la valeur d'un champ diffère ici, alors qu'elle est la même dans les deux
   voisines (référence perdue ou mal coupée, intitulé abîmé par l'extraction, rubrique mal lue).
 
@@ -34,7 +34,7 @@ import json
 import os
 import re
 
-from . import admission, collection, controles, signalements
+from . import admission, collection, controles, markdown, signalements
 
 NOM = "rapprochement-editions"
 CODE_IN_TEXT = re.compile(r"(?<!\d)\d{5,7}(?!\d)")
@@ -54,38 +54,14 @@ def cited_codes(blocks):
     return set(CODE_IN_TEXT.findall(" ".join(p or "" for p in parts)))
 
 
-DECLASS_OPEN = re.compile(r"^\s*D[ÉE]CLASSEMENTS?\b|\bD[ÉE]CLASS[ÉE]ES?\b", re.I)
-DECLASS_PEER = re.compile(r"^\s*(RE)?CLASSEMENTS?\b", re.I)
-
-
-def declassed_codes(blocks):
-    """Les codes cités dans une section « Déclassements » (« Autres dépenses fiscales déclassées ») :
-    des mesures sorties de la liste dans cette édition, qui n'y ont plus de fiche. La section s'ouvre
-    sur un titre « Déclassements » (pas « Classements et déclassements ») et se ferme au titre de rang
-    supérieur suivant, ou au titre de même rang « Classements » / « Reclassement »."""
-    codes, level = set(), None
-    for b in blocks:
-        if b["type"] == "titre":
-            t, n = b.get("texte") or "", b.get("niveau") or 9
-            if DECLASS_OPEN.search(t) and not re.search(r"\bCLASSEMENTS?\s+ET\b", t, re.I):
-                level = n if level is None else min(level, n)
-                continue
-            if level is not None and (n < level or (n == level and DECLASS_PEER.search(t))):
-                level = None
-            continue
-        if level is not None:
-            codes |= cited_codes([b])
-    return codes
-
-
 def _short(v, n=80):
     s = v if isinstance(v, str) else repr(v)
     return s if len(s) <= n else s[:n - 1] + "…"
 
 
-def rapprochement_editions(entry, records, blocks, fiches_voisines, champs, known=()):
+def rapprochement_editions(entry, records, blocks, fiches_voisines, champs, known=(), exclusions=None):
     """(contrôle, détails). `fiches_voisines` : {"edition-precedente" | "edition-suivante":
-    {"id", "millesime", "fiches": {numéro: fiche}}}."""
+    {"id", "millesime", "fiches": {numéro: fiche}}}. `exclusions(blocks)` : codes exclus d'office."""
     prec, suiv = fiches_voisines.get("edition-precedente"), fiches_voisines.get("edition-suivante")
     if not champs or not records:
         return {"nom": NOM, "resultat": "non-lance",
@@ -97,7 +73,7 @@ def rapprochement_editions(entry, records, blocks, fiches_voisines, champs, know
     fp, fs = prec["fiches"], suiv["fiches"]
     nums = {r["numero"] for r in records if r.get("numero")}
     cited = cited_codes(blocks)
-    declassees = declassed_codes(blocks)
+    declassees = exclusions(blocks) if exclusions else set()
     ok = {(k.get("numero"), k.get("champ")) for k in known if k.get("controle") == NOM}
 
     absentes = []
@@ -188,7 +164,9 @@ def passe(entries, root, load):
         blocks = load(e)[0] if recs else []
         reconnus = [s for s in signalements.load(e["id"], root) if s.get("controle")]
         voisins = {x[0]["id"]: set(x[3]) for x in (prec, suiv) if x}
-        champs = getattr(collection.get(e.get("parseur")), "CHAMPS_STABLES", None)
+        mod = collection.get(e.get("parseur"))
+        champs = getattr(mod, "CHAMPS_STABLES", None)
+        exclusions = getattr(mod, "declassed_codes", None)
         if champs is None and (recs or voisins):
             # Une collection sans champ stable ne suit pas ses enregistrements d'une édition à
             # l'autre : l'« article 2 » d'un PLF n'est pas celui du suivant. Ni leur nombre : une
@@ -199,7 +177,7 @@ def passe(entries, root, load):
             cont_check, cont = controles.continuite_collection(recs, blocks, voisins, prec and prec[0]["id"])
         fv = {t: {"id": x[0]["id"], "millesime": x[0].get("millesime"), "fiches": x[3]}
               for t, x in (("edition-precedente", prec), ("edition-suivante", suiv)) if x}
-        rap_check, rap = rapprochement_editions(e, recs, blocks, fv, champs, reconnus)
+        rap_check, rap = rapprochement_editions(e, recs, blocks, fv, champs, reconnus, exclusions=exclusions)
 
         with open(os.path.join(out, "document.json")) as f:
             meta = json.load(f)
@@ -227,6 +205,6 @@ def passe(entries, root, load):
         with open(md) as f:
             text = f.read()
         with open(md, "w") as f:
-            f.write(re.sub(r"^statut: .*$", "statut: " + json.dumps(statut), text, count=1, flags=re.M))
+            f.write(markdown.update_frontmatter(text, meta))
         res[e["id"]] = (avant, statut)
     return res

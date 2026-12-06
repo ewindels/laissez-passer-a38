@@ -1,10 +1,12 @@
-"""Contrôle propre aux Voies et moyens tome 2 : le chiffrage des fiches et celui des tableaux récapitulatifs."""
+"""Contrôle propre aux Voies et moyens tome 2 : chiffrages, coquilles de numéros et déclassements."""
 
+import collections
 import json
 import re
 
 from ... import signalements
-from ...controles import CODE, CODE_HEADER, value
+from ...controles import CODE, CODE_HEADER, table_codes, value
+from ...coquilles import row_path
 from ...parseur.texte import norm_text
 
 
@@ -103,3 +105,62 @@ CHAMPS_STABLES = {
     "programme": lambda r, _: (r.get("mission_programme") or {}).get("programme"),
     "annees": _annees,
 }
+
+MOTIF_ZERO = ("Zéro de tête absent dans le PDF : les numéros de dépense fiscale ont six chiffres "
+              "(« {attendu} » dans les fiches).")
+
+
+def coquilles(blocks, records):
+    """Codes de dépense fiscale imprimés sur cinq chiffres dans un tableau alors que les fiches ont le zéro de tête."""
+    nums = {r["numero"] for r in records if r.get("numero")}
+    if not nums:
+        return []
+    width = collections.Counter(len(n) for n in nums).most_common(1)[0][0]
+    props = []
+    for b in blocks:
+        if b["type"] != "tableau":
+            continue
+        rows = b["tableau"]["lignes"]
+        for _, i, j, code in table_codes([b]):
+            if code not in nums and code.zfill(width) in nums:
+                attendu = code.zfill(width)
+                props.append({"type": "zero-de-tete", "bloc": b["id"], "champ": row_path(rows, i, j),
+                              "avant": rows[i][j], "apres": attendu,
+                              "motif": MOTIF_ZERO.format(attendu=attendu)})
+    return props
+
+
+DECLASS_OPEN = re.compile(r"^\s*D[ÉE]CLASSEMENTS?\b|\bD[ÉE]CLASS[ÉE]ES?\b", re.I)
+DECLASS_PEER = re.compile(r"^\s*(RE)?CLASSEMENTS?\b", re.I)
+CODE_IN_TEXT = re.compile(r"(?<!\d)\d{5,7}(?!\d)")
+
+
+def _block_codes(b):
+    if b["type"] == "tableau":
+        t = b["tableau"]
+        parts = t.get("colonnes", []) + [c for r in t.get("lignes", []) for c in r]
+    elif b["type"] == "champs":
+        parts = [f"{c['libelle']} {c['valeur']}" for c in b["champs"]]
+    else:
+        parts = [b.get("texte") or ""]
+    return set(CODE_IN_TEXT.findall(" ".join(p or "" for p in parts)))
+
+
+def declassed_codes(blocks):
+    """Les codes cités dans une section « Déclassements » (« Autres dépenses fiscales déclassées ») :
+    des mesures sorties de la liste dans cette édition, qui n'y ont plus de fiche. La section s'ouvre
+    sur un titre « Déclassements » (pas « Classements et déclassements ») et se ferme au titre de rang
+    supérieur suivant, ou au titre de même rang « Classements » / « Reclassement »."""
+    codes, level = set(), None
+    for b in blocks:
+        if b["type"] == "titre":
+            t, n = b.get("texte") or "", b.get("niveau") or 9
+            if DECLASS_OPEN.search(t) and not re.search(r"\bCLASSEMENTS?\s+ET\b", t, re.I):
+                level = n if level is None else min(level, n)
+                continue
+            if level is not None and (n < level or (n == level and DECLASS_PEER.search(t))):
+                level = None
+            continue
+        if level is not None:
+            codes |= _block_codes(b)
+    return codes

@@ -109,14 +109,8 @@ def _ecart(a, z, width=30):
     return a.replace("--", "‑‑"), z.replace("--", "‑‑")
 
 
-def render_markdown(meta, blocks, records=()):
-    """La vue Markdown d'un document.
-
-    Un tableau porte son identifiant dans sa légende : il mène à sa ligne de `tableaux.jsonl`. Les
-    chiffrages des fiches n'en ont pas, leurs valeurs sont dans les enregistrements. Un bloc corrigé
-    est suivi d'un commentaire par correction : ce que le PDF imprime, ce qu'on lit.
-    """
-    chiffrages = {r["sources"]["chiffrages"].split("#", 1)[1] for r in records if r["sources"].get("chiffrages")}
+def frontmatter(meta):
+    """En-tête YAML de `texte.md`, construit depuis `document.json`."""
     fm = {
         "id": meta["id"],
         "titre": meta["titre"],
@@ -127,7 +121,27 @@ def render_markdown(meta, blocks, records=()):
         "sha256": meta["provenance"]["sha256"],
         "statut": meta["verification"]["statut"],
     }
-    out = ["---"] + [f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fm.items()] + ["---", ""]
+    return "\n".join(["---"] + [f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in fm.items()] + ["---"])
+
+
+def update_frontmatter(text, meta):
+    """Remplace l'en-tête YAML d'un `texte.md` déjà écrit à partir de `meta`."""
+    if text.startswith("---\n"):
+        end = text.find("\n---\n", 4)
+        if end != -1:
+            return frontmatter(meta) + text[end + 4:]
+    return frontmatter(meta) + "\n\n" + text
+
+
+def render_markdown(meta, blocks, records=()):
+    """La vue Markdown d'un document.
+
+    Un tableau porte son identifiant dans sa légende : il mène à sa ligne de `tableaux.jsonl`. Les
+    chiffrages des fiches n'en ont pas, leurs valeurs sont dans les enregistrements. Un bloc corrigé
+    est suivi d'un commentaire par correction : ce que le PDF imprime, ce qu'on lit.
+    """
+    chiffrages = {r["sources"]["chiffrages"].split("#", 1)[1] for r in records if r["sources"].get("chiffrages")}
+    out = [frontmatter(meta), ""]
     pos = len(("\n".join(out) + "\n").encode("utf-8"))
     sections = []
     page = None

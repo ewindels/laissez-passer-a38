@@ -28,7 +28,12 @@ Et, si le parseur en a besoin :
   générique, après les corrections (un document sans page de fiches : évaluations préalables) ;
 - `rederiver(fiche)` : recalcule ce qu'un enregistrement tire d'un champ de fiche, après qu'une
   correction (à la main, ou une coquille corrigée d'office) a changé ce champ et son texte dans la
-  fiche (`corrections._report_champs`) : l'`entite` d'une référence, par exemple.
+  fiche (`corrections._report_champs`) : l'`entite` d'une référence, par exemple ;
+- `coquilles(blocks, records)` : propositions de coquilles propres à la collection, passées à
+  `coquilles.appliquer` ;
+- `declassed_codes(blocks)` : codes exclus d'office du contrôle `rapprochement-editions` ;
+- `exclure_colonne_total(lbl_tot, titre_col, titre_prec)` : exclut une colonne de l'inférence des
+  totaux (`totaux.calculs`).
 
 Chaque enregistrement a un `numero` unique dans le document : corrections et
 signalements le visent par lui.
