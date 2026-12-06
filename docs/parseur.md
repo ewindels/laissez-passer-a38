@@ -80,7 +80,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Colonne vide ou montant collé au libellé (`colonne-des-montants-separee`) | `fill_missing_cells`, `split_amount_column` | `parseur/passes/tableaux_cellules.py` |
 | Cellule fusionnée recopiée ou englobante | `nested_cells` | `parseur/passes/tableaux_cellules.py` |
 | En-tête hors cellule (`entete-hors-cellule-remis`) ; rangée de groupe pleine largeur | `fill_header_cells`, `spanning_group_rows` | `parseur/passes/tableaux_cellules.py` |
-| Tableau à filets horizontaux (`filets-sous-un-tableau-voisin`) | `ruled_tables`, `_columns`, `horizontal_rules` | `parseur/passes/tableaux_filets.py`, `parseur/source.py` |
+| Tableau à filets horizontaux (`filets-sous-un-tableau-voisin`) | `ruled_tables`, `_columns`, `horizontal_rules`, `_merge_h_segments` | `parseur/passes/tableaux_filets.py`, `parseur/source.py` |
 | Grille reconstruite sur filets verticaux (`grille-filets-verticaux`, `separation-recalee-sur-filet`) | `vertical_grid_rows`, `grid_rows`, `snap_separators`, `thin_segments` | `parseur/passes/tableaux_filets.py`, `parseur/source.py` |
 | Rangées empilées ou par montants (`rangees-empilees-separees`, `montant-coupe-meme-rangee`, `rangees-par-montants`, `montants-decales-meme-rangee`, `montants-fusionnes-separes`) | `band_rows`, `stacked_rows`, `split_stacked`, `labelled_rows`, `_unmerge_numbers` | `parseur/passes/tableaux_rangees.py` |
 | En-tête trop long/court (`premiere-rangee-repetee-sans-entete`, `code-en-premiere-rangee-sans-entete`) | `header_row_count`, `merge_header`, `repeats_in_body`, `make_table` | `parseur/tableaux.py` |

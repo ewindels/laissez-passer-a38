@@ -502,6 +502,28 @@ class TestTableauxRangees(unittest.TestCase):
         self.assertEqual(str(rows[2][3]), "1 469 580 000")
         self.assertEqual(str(rows[1][4]), "")
 
+    def test_unmerge_numbers_ignore_colonne_fantome(self):
+        """_unmerge_numbers ne déplace pas un montant isolé dans une colonne fantôme."""
+        from lpa38.parseur.passes.tableaux_rangees import _unmerge_numbers
+
+        cols = [56.0, 494.0, 515.4, 555.0]
+        row = ["Total", "4 153 026 671", ""]
+        lines = [self._ligne(518, 760, 552, 768, "4 153 026 671")]
+        out = _unmerge_numbers(row, lines, cols, start_col=1, ghosts={515.4})
+        self.assertEqual(out, ["Total", "4 153 026 671", ""])
+
+    def test_merge_h_segments_recolle_filets_par_cellule(self):
+        """Deux segments horizontaux colinéaires (<= 0.5 pt) qui reconstituent un bandeau sont recollés."""
+        import pymupdf
+        from lpa38.parseur.source import _merge_h_segments
+
+        bars = [pymupdf.Rect(39.7, 498.3, 308.2, 523.4)]
+        segs = [pymupdf.Rect(39.7, 621.5, 261.0, 621.7), pymupdf.Rect(261.3, 621.5, 308.4, 621.7)]
+        merged = _merge_h_segments(segs, bars)
+        self.assertEqual(len(merged), 1)
+        self.assertAlmostEqual(merged[0].x0, 39.7, places=1)
+        self.assertAlmostEqual(merged[0].x1, 308.4, places=1)
+
     def test_band_rows_colonne_titre2_vide_sans_filet(self):
         """RAP « premier euro » : sans filet vertical entre Titre 2 (vide) et Autres titres, les
         montants d'Autres titres ne basculent pas dans Titre 2 et les totaux sont séparés."""

@@ -15,7 +15,7 @@ from ..source import horizontal_rules, thin_segments
 from ..tableaux import TABLE_NOTE, defauts_grille, is_value, make_table
 from ..texte import clean_cell, join_lines
 from .tableaux_cellules import nested_cells
-from .tableaux_rangees import band_lines, band_row, band_rows
+from .tableaux_rangees import band_lines, band_row, band_rows, labelled_rows, stacked_rows
 
 GRID_MAX_GAP = 120.0         # au-delà, deux filets ne bornent pas une même rangée
 GROUP_ROW_MAX_HEIGHT = 30.0
@@ -445,17 +445,28 @@ def ruled_tables(page, body_lines, taken):
                 compte("filets-deborde-pas-un-tableau")
                 continue
             cols = _columns(lines, x0, x1)
+            body_only = [l for a, b, is_head in bands if not is_head for l in lines if a <= mid_y(l) < b]
+            if body_only and len(bcols := _columns(body_only, x0, x1)) > len(cols):
+                cols = bcols
+            col_edges = [x0] + [(cols[k][1] + cols[k + 1][0]) / 2 for k in range(len(cols) - 1)] + [x1]
             rows, n_head = [], 0
             for a, b, is_head in bands:
                 band = [l for l in lines if a <= mid_y(l) < b]
                 if not band:
                     continue
-                row = []
-                for c0, c1 in cols:
-                    cell = sorted((l for l in band if l["bbox"][0] >= c0 - 1 and l["bbox"][2] <= c1 + 1),
-                                  key=lambda l: (l["bbox"][1], l["bbox"][0]))
-                    row.append(Cellule(join_lines(l["text"] for l in cell), cell))
-                rows.append(row)
+                if not is_head and bar is not None and len(cols) == 2:
+                    split = stacked_rows(band, col_edges) or labelled_rows(band, col_edges)
+                    if split:
+                        rows.extend(split)
+                        continue
+                by_col = [[] for _ in cols]
+                for l in sorted(band, key=lambda l: (l["bbox"][1], l["bbox"][0])):
+                    j = next((k for k, (c0, c1) in enumerate(cols) if l["bbox"][0] >= c0 - 1 and l["bbox"][2] <= c1 + 1), None)
+                    if j is None and is_head:
+                        j = next((k for k, (c0, c1) in enumerate(cols) if l["bbox"][0] <= c1 + 1), 0)
+                    if j is not None:
+                        by_col[j].append(l)
+                rows.append([Cellule(join_lines(l["text"] for l in cell), cell) for cell in by_col])
                 n_head += is_head
             taken.append(region)
             defauts_grille(rows, region, body_lines)

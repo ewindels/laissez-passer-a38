@@ -189,15 +189,36 @@ def thin_segments(page):
     return hs, vs
 
 
+def _merge_h_segments(segs, bars):
+    """Recolle les segments horizontaux colinéaires qui se touchent (<= 0.5 pt) lorsqu'ils
+    reconstituent la largeur d'un bandeau d'en-tête (filet dessiné par cellule)."""
+    out = []
+    for r in sorted(segs, key=lambda r: (round((r.y0 + r.y1) / 2, 1), r.x0)):
+        ym = (r.y0 + r.y1) / 2
+        if out and abs((out[-1].y0 + out[-1].y1) / 2 - ym) <= 0.6 and r.x0 <= out[-1].x1 + 0.5:
+            out[-1] = pymupdf.Rect(out[-1].x0, min(out[-1].y0, r.y0), max(out[-1].x1, r.x1), max(out[-1].y1, r.y1))
+        else:
+            out.append(r)
+    return [r for r in out if any(abs(b.x0 - r.x0) <= 4 and abs(b.x1 - r.x1) <= 4 for b in bars)]
+
+
 def horizontal_rules(page):
     """Filets horizontaux longs (au moins `rule_min_width` du profil) et bandeaux de fond (rectangles pleins de 6 à 40 points)."""
-    rules, bars = [], []
+    rules, raw_segs, bars = [], [], []
     min_width = actif().rule_min_width
     for r, _, fill in shapes(page):
-        if r.width >= min_width and r.height <= RULE_MAX_HEIGHT:
-            rules.append(r)
+        if r.height <= RULE_MAX_HEIGHT:
+            if r.width >= min_width:
+                rules.append(r)
+            if r.width >= 5:
+                raw_segs.append(r)
         elif r.width >= min_width and 6 <= r.height <= 40 and fill:
             bars.append(r)
+    if bars:
+        seen = {(round(r.x0, 1), round(r.y0, 1), round(r.x1, 1)) for r in rules}
+        for r in _merge_h_segments(raw_segs, bars):
+            if r.width >= min_width and (round(r.x0, 1), round(r.y0, 1), round(r.x1, 1)) not in seen:
+                rules.append(r)
     # les bords d'un bandeau (souvent de fins rectangles) font partie du bandeau, pas des filets
     rules = [r for r in rules if not any(b.y0 - 1 <= r.y0 and r.y1 <= b.y1 + 0.2 and abs(b.x0 - r.x0) <= 4
                                          for b in bars)]

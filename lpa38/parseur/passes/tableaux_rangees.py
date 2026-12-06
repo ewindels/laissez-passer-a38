@@ -293,7 +293,7 @@ def labelled_rows(lines, cols, present=None, strict=True):
 def _may_split_line(l):
     return not is_value(clean_cell(l["text"])) or "  " in l["text"].strip()
 
-def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
+def _unmerge_numbers(r, ls, cols, page=None, start_col=0, ghosts=()):
     """Montants de colonnes voisines sans filet vertical fondus dans une cellule suivie de vides."""
     if not ls or "" not in r:
         return r
@@ -333,7 +333,7 @@ def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
                         break
                     placed[c] = Cellule(txt, [l])
                 if ok and any(c > k for c in placed) and (not lbls or 0 not in placed) \
-                        and (len(placed) >= 2 or lbls or all(cols[c + 1] - cols[c] >= 20 for c in placed)):
+                        and not (len(placed) == 1 and all(cols[c] in ghosts for c in placed)) and (len(placed) >= 2 or lbls or all(cols[c + 1] - cols[c] >= 20 for c in placed)):
                     for c in range(k, m):
                         nr[c] = placed.get(c, "")
                     if lbls:
@@ -396,7 +396,7 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
                 compte("rangees-par-montants")
                 rows[lo:hi] = split
             elif not was_stacked:
-                rows[lo] = _unmerge_numbers(rows[lo], lines, cols, page, start_col=1)
+                rows[lo] = _unmerge_numbers(rows[lo], lines, cols, page, start_col=1, ghosts=ghosts)
     return rows
 
 
