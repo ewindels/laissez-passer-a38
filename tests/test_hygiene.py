@@ -13,7 +13,7 @@ PLAFOND_LIGNES = 500
 # Plafonds décroissants des modules déjà au-dessus de 500 lignes : aucun nouveau dépassement,
 # aucune croissance silencieuse, et retrait obligatoire dès qu'un fichier redescend sous 500 lignes.
 PLAFONDS_EXISTANTS = {
-    "lpa38/__main__.py": 769,
+    "lpa38/__main__.py": 631,
     "lpa38/collection/vm_t2/__init__.py": 670,
     "lpa38/collection/vm_t2_liste/__init__.py": 531,
     "lpa38/series/credits_budgetaires.py": 575,

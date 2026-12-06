@@ -52,11 +52,21 @@ class TestVoirPlafond(unittest.TestCase):
             "valeurs": [[None, float(i * 10)] for i in range(45)],
             "rangees": [{"role": "donnee"} for _ in range(45)],
         }
+        table2 = {
+            "id": "p002-t200",
+            "pages": [2],
+            "en_tetes": [["Libellé", "Valeur"]],
+            "colonnes": ["Libellé", "Valeur"],
+            "lignes": [["Total", "100"]],
+            "valeurs": [[None, 100.0]],
+            "rangees": [{"role": "total"}],
+        }
         blocks = [
             {"id": "p001-t100", "type": "tableau", "page": 1},
+            {"id": "p002-t200", "type": "tableau", "page": 2},
             {"id": "p001-y200", "type": "paragraphe", "page": 1, "texte": "Bonjour."},
         ]
-        self.entry = _make_doc(self.root, "demo-2026", blocks=blocks, tables=[table])
+        self.entry = _make_doc(self.root, "demo-2026", blocks=blocks, tables=[table, table2])
         with open(os.path.join(self.root, "catalogue.json"), "w") as f:
             json.dump({"documents": [self.entry]}, f)
 
@@ -86,6 +96,101 @@ class TestVoirPlafond(unittest.TestCase):
 
         self.assertEqual(json.loads(out_champ), ["Ligne 0", "0"])
         self.assertEqual(json.loads(out_para)["texte"], "Bonjour.")
+
+    def test_voir_multi_cibles_et_champ(self):
+        with mock.patch.object(cli, "ROOT", self.root):
+            _, out_multi = _capture(cli.main, ["voir", "demo-2026", "p001-t100", "p002-t200"])
+            _, out_multi_champ = _capture(cli.main, ["voir", "demo-2026", "p001-t100", "p002-t200", "--champ", "colonnes"])
+            with self.assertRaises(SystemExit) as ctx:
+                _capture(cli.main, ["voir", "demo-2026", "p001-t100", "p999-t999"])
+
+        self.assertIn("p001-t100 · tableau", out_multi)
+        self.assertIn("p002-t200 · tableau (page 2, 1 lignes)", out_multi)
+        self.assertIn('p001-t100 : ["Intitulé", "Montant"]', out_multi_champ)
+        self.assertIn('p002-t200 : ["Libellé", "Valeur"]', out_multi_champ)
+        self.assertIn("cible introuvable : p999-t999", str(ctx.exception))
+
+
+class TestResumeStatutsEtTotaux(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        t1 = {
+            "id": "p010-t100", "pages": [10], "en_tetes": [["Poste", "2025", "2026"]],
+            "colonnes": ["Poste", "2025", "2026"],
+            "lignes": [["A", "10", "20"], ["Total", "15", "21"]],
+        }
+        t2 = {
+            "id": "p020-t200", "pages": [20], "en_tetes": [["Poste", "Montant"]],
+            "colonnes": ["Poste", "Montant"],
+            "lignes": [["B", "50"], ["Total", "51"]],
+        }
+        totaux = [
+            {"tableau": "p010-t100", "ligne": 1, "colonne": 1, "total": "15", "somme": 10.0,
+             "termes": 1, "lecture": "portee", "rangees": [0], "forme": "autre", "cause": "structure"},
+            {"tableau": "p010-t100", "ligne": 1, "colonne": 2, "total": "21", "somme": 20.0,
+             "termes": 1, "lecture": "portee", "rangees": [0], "forme": "arrondi", "cause": "source"},
+            {"tableau": "p010-t100", "ligne": 1, "colonne": 2, "total": "21", "somme": 20.0,
+             "termes": 1, "lecture": "portee", "rangees": [0], "forme": "arrondi", "cause": "source", "reconnu": True},
+            {"tableau": "p020-t200", "ligne": 1, "colonne": 1, "total": "51", "somme": 50.0,
+             "termes": 1, "lecture": "portee", "rangees": [0], "forme": "arrondi", "cause": "source"},
+        ]
+        verif_brut = {
+            "statut": "brut",
+            "controles": [{
+                "nom": "totaux-tableaux", "resultat": "avertissement", "detail": "2 tableaux",
+                "mesure": {"defauts": 2, "base": 10, "seuil": 0.01},
+            }],
+        }
+        verif_ok = {"statut": "conforme", "controles": [{"nom": "totaux-tableaux", "resultat": "ok", "detail": "ok"}]}
+        verif_admis = {"statut": "admis", "controles": [{"nom": "totaux-tableaux", "resultat": "ok", "detail": "ok"}]}
+        docs = [
+            _make_doc(self.root, "demo-2024", verification=verif_ok),
+            _make_doc(self.root, "demo-2025", verification=verif_admis),
+            _make_doc(self.root, "demo-2026", tables=[t1, t2],
+                      controles={"couverture_par_page": [], "totaux": totaux}, verification=verif_brut),
+            {"id": "demo-2027", "collection": "demo", "fichier_local": "dummy.pdf"},
+        ]
+        with open(os.path.join(self.root, "catalogue.json"), "w") as f:
+            json.dump({"documents": docs}, f)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_resume_sans_doc_id_statuts_et_json(self):
+        with mock.patch.object(cli, "ROOT", self.root):
+            _, out = _capture(cli.main, ["resume"])
+            _, out_json = _capture(cli.main, ["resume", "--json"])
+
+        self.assertIn("Corpus (4 documents) : conforme 1 · admis 1 · brut 1 · non-construit 1", out)
+        self.assertIn("brut (1) : demo-2026", out)
+        self.assertIn("non-construit (1) : demo-2027", out)
+        data = json.loads(out_json)
+        self.assertEqual(data["total"], 4)
+        self.assertEqual(data["statuts"]["brut"], ["demo-2026"])
+
+    def test_resume_totaux_cause_et_json(self):
+        with mock.patch.object(cli, "ROOT", self.root):
+            _, out_struct = _capture(cli.main, ["resume", "demo-2026", "--controle", "totaux-tableaux", "--cause", "structure"])
+            _, out_src = _capture(cli.main, ["resume", "demo-2026", "--controle", "totaux-tableaux", "--cause", "source"])
+            _, out_json_all = _capture(cli.main, ["resume", "demo-2026", "--controle", "totaux-tableaux", "--json"])
+            _, out_json_src = _capture(cli.main, ["resume", "--controle", "totaux-tableaux", "--cause", "source", "--json"])
+
+        self.assertIn("p010-t100", out_struct)
+        self.assertNotIn("p020-t200", out_struct)
+        self.assertIn("p020-t200", out_src)
+        self.assertIn("p010-t100", out_src)
+
+        all_data = json.loads(out_json_all)
+        self.assertEqual(len(all_data), 1)
+        self.assertEqual(len(all_data[0]["ecarts"]), 3)
+        self.assertEqual(all_data[0]["ecarts"][0]["ligne_libelle"], "Total")
+        self.assertEqual(all_data[0]["ecarts"][0]["colonne_libelle"], "2025")
+
+        src_data = json.loads(out_json_src)
+        self.assertEqual([d["doc"] for d in src_data], ["demo-2026"])
+        self.assertEqual(len(src_data[0]["ecarts"]), 2)
+        self.assertTrue(all(e["cause"] == "source" for e in src_data[0]["ecarts"]))
 
 
 class TestResumeControlePlafond(unittest.TestCase):
@@ -234,6 +339,30 @@ class TestPagePlafonds(unittest.TestCase):
 
         _, out_filets_full = self._run_page(filets=True, full=True)
         self.assertNotIn("lignes de plus", out_filets_full)
+
+    def test_page_multi_pages_et_plafond(self):
+        blocks = [{"id": f"p{i:03d}-y010", "type": "paragraphe", "page": i, "texte": f"Texte p{i}"} for i in range(1, 16)]
+        entry = _make_doc(self.root, "demo-multi", blocks=blocks)
+        with open(os.path.join(self.root, "catalogue.json"), "w") as f:
+            json.dump({"documents": [entry]}, f)
+        with mock.patch.object(cli, "ROOT", self.root):
+            _, out_range = _capture(cli.main, ["page", "demo-multi", "2-3"])
+            _, out_list = _capture(cli.main, ["page", "demo-multi", "1,4"])
+            _, out_cap = _capture(cli.main, ["page", "demo-multi", "1-15"])
+            _, out_full = _capture(cli.main, ["page", "demo-multi", "1-15", "--complet"])
+            with self.assertRaises(SystemExit) as ctx:
+                _capture(cli.main, ["page", "demo-multi", "abc"])
+
+        self.assertIn("demo-multi · page 2", out_range)
+        self.assertIn("demo-multi · page 3", out_range)
+        self.assertIn("demo-multi · page 1", out_list)
+        self.assertIn("demo-multi · page 4", out_list)
+        self.assertNotIn("demo-multi · page 2", out_list)
+        self.assertIn("demo-multi · page 10", out_cap)
+        self.assertNotIn("demo-multi · page 11", out_cap)
+        self.assertIn("… 5 page(s) de plus (--complet)", out_cap)
+        self.assertIn("demo-multi · page 15", out_full)
+        self.assertIn("pages invalides", str(ctx.exception))
 
 
 if __name__ == "__main__":

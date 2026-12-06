@@ -1,6 +1,6 @@
 """Outils de diagnostic et de préparation, pour éviter les scripts écrits à la volée.
 
-    page <doc-id> <n> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
+    page <doc-id> <pages> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
                                                 une page : couverture, blocs, tableaux ; texte brut, lignes avec
                                                 position et style, filets dessinés (pour une règle du parseur)
     diff-corpus [<doc-id>…] [--repere] [--max n] [--publie]
@@ -84,6 +84,21 @@ def _filets(pg, ymin=None, ymax=None, cap=None):
 
 
 def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filets=False, ymin=None, ymax=None):
+    if isinstance(n, str):
+        try:
+            ns = sorted(_ranges(n))
+        except ValueError:
+            sys.exit(f"pages invalides : {n} (ex. 12, 50-51, 479,483)")
+        if not ns or ns[0] < 1:
+            sys.exit(f"pages invalides : {n}")
+        shown = ns if full else ns[:10]
+        for i, p in enumerate(shown):
+            if i:
+                print()
+            page(entry, root, out_dir, p, show_pdf, full, spans, filets, ymin, ymax)
+        if not full and len(ns) > 10:
+            print(f"\n… {len(ns) - 10} page(s) de plus (--complet)")
+        return 0
     blocks = [json.loads(l) for l in open(os.path.join(out_dir, "blocs.jsonl"))]
     ctrl = json.load(open(os.path.join(out_dir, "controles.json")))
     cov = next((c for c in ctrl["couverture_par_page"] if c["page"] == n), None)
