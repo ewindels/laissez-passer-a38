@@ -3090,6 +3090,49 @@
       },
       "parseur": "pap-rap@2006",
       "a_completer": ["date_publication", "url_pdf"]
+    },
+    {
+      "id": "cpo-2024-egalite-imposition-revenus",
+      "collection": "cpo/rapports",
+      "titre": "Conforter l'égalité des citoyens devant l'imposition des revenus",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": "2024-10-14",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/conforter-legalite-des-citoyens-devant-limposition-des-revenus",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2024-09/20241010-Conforter-egalite-des-citoyens-devant-imposition-des-revenus.pdf",
+      "recupere_le": "2026-12-06",
+      "fichier_local": "archive/cpo/2024/egalite-imposition-revenus.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "profil": {"body_line_min_width": 280},
+      "a_completer": []
+    },
+    {
+      "id": "cpo-2024-egalite-imposition-revenus-rp1",
+      "collection": "cpo/rapports",
+      "titre": "Les différences de traitement entre catégories de revenus",
+      "sous_titre": "Conforter l'égalité des citoyens devant l'imposition des revenus — Rapport particulier n° 1",
+      "emetteur": "cpo",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": "2024-10-14",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/conforter-legalite-des-citoyens-devant-limposition-des-revenus",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2024-10/20241014-Note-Conforter-egalite-des-citoyens-devant-imposition-des-revenus-rapport-particulier1.pdf",
+      "recupere_le": "2026-12-06",
+      "fichier_local": "archive/cpo/2024/egalite-imposition-revenus-rp1.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }
