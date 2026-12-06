@@ -28,7 +28,7 @@ import re
 
 from . import structure
 from .parseur.texte import norm_libelle as norm
-from .schemas_specialises import ANNEE, _exercice, assembler, contexte_tableaux, lire_niveaux
+from .schemas_specialises import ANNEE, assembler, contexte_tableaux, lire_niveaux, resoudre_exercice
 
 PROG = re.compile(r"programme\s*(?:n\s*°?\s*)?(\d{3})\b", re.I)
 REPERTOIRE = os.path.join("referentiels", "schemas")
@@ -178,7 +178,7 @@ def _lire_libelles(schema, forme, t, doc):
             annees = ANNEE.findall(reste)
             if spec["exercice"] == "requis" and len(set(annees)) != 1:
                 continue  # aucune année, ou plusieurs (des en-têtes fondus) : on ne sait ce qu'elle mesure
-            d["exercice"] = _exercice(spec, int(annees[0]) if annees else None, doc, None)
+            d["exercice"] = resoudre_exercice(spec, int(annees[0]) if annees else None, doc, None)
             if spec.get("selon_exercice") and doc["annee"] and d["exercice"]:
                 ecart = d["exercice"] - doc["annee"]
                 d.update(spec["selon_exercice"].get(f"N{ecart:+d}" if ecart else "N", {}))

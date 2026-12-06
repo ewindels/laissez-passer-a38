@@ -15,7 +15,7 @@ import time
 
 from . import admission, collection, depot, outils, rapprochements, series, signalements, sortie, structure
 from .build import build
-from .corrections import NATURES, _root, append, get_path, load, parse_path, path_for
+from .corrections import NATURES, append, get_path, load, parse_path, path_for, target_root
 from .parseur import source
 from .site import build_site
 
@@ -55,7 +55,7 @@ def resolve(entry, cible, champ):
         return is_block, target, None
     try:
         toks = parse_path(champ)
-        return is_block, target, get_path(_root(target, toks), toks)
+        return is_block, target, get_path(target_root(target, toks), toks)
     except (KeyError, IndexError, TypeError, ValueError) as e:
         sys.exit(f"champ introuvable dans {cible} : {champ} ({e})")
 

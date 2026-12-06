@@ -1,12 +1,87 @@
-"""Garde-fous d'hygiène du dépôt : fichiers vides, anciens identifiants, carte du parseur et AGENTS.md."""
+"""Garde-fous d'hygiène du dépôt : fichiers vides, anciens identifiants, frontières AST, taille des modules et docs."""
 
 import ast
-import os
 import pathlib
 import re
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+PLAFOND_LIGNES = 500
+
+# Plafonds décroissants des modules déjà au-dessus de 500 lignes : aucun nouveau dépassement,
+# aucune croissance silencieuse, et retrait obligatoire dès qu'un fichier redescend sous 500 lignes.
+PLAFONDS_EXISTANTS = {
+    "lpa38/__main__.py": 769,
+    "lpa38/collection/vm_t2/__init__.py": 670,
+    "lpa38/collection/vm_t2_liste/__init__.py": 531,
+    "lpa38/schemas_specialises.py": 517,
+    "lpa38/series/credits_budgetaires.py": 575,
+    "lpa38/series/depenses_fiscales.py": 709,
+    "lpa38/series/indicateurs.py": 535,
+    "lpa38/series/indicateurs_performance.py": 585,
+    "lpa38/series/recettes_fiscales.py": 556,
+    "lpa38/site_series.py": 743,
+    "lpa38/totaux.py": 535,
+}
+
+INTERDITS_PARSEUR = (
+    "lpa38.collection",
+    "lpa38.series",
+    "lpa38.schemas",
+    "lpa38.schemas_specialises",
+    "lpa38.site",
+    "lpa38.site_series",
+    "lpa38.site_commun",
+)
+
+# Couplages hérités dans `lpa38/series/` (liste décroissante).
+EXCEPTIONS_FRONTIERES_SERIES = {
+    ("lpa38/series/__init__.py", "lpa38.parseur.tableaux"),       # À retirer dans #15
+    ("lpa38/series/credits_budgetaires.py", "lpa38.collection.pap_rap"),  # À retirer dans #15
+    ("lpa38/series/indicateurs.py", "lpa38.collection.vm_t2"),    # À retirer dans #15
+}
+
+EXCEPTIONS_BLOCS_SERIES = {
+    "lpa38/series/__init__.py",  # À retirer dans #15
+}
+
+
+def _module_name(py_path):
+    parts = py_path.relative_to(ROOT).with_suffix("").parts
+    if parts[-1] == "__init__":
+        parts = parts[:-1]
+    return ".".join(parts)
+
+
+def _resolve_import_from(cur_mod, is_pkg, node):
+    if node.level == 0:
+        return node.module or ""
+    parts = cur_mod.split(".")
+    if not is_pkg:
+        parts = parts[:-1]
+    up = node.level - 1
+    if up > 0:
+        parts = parts[:-up]
+    if node.module:
+        parts.append(node.module)
+    return ".".join(parts)
+
+
+def _iter_imported_modules(cur_mod, is_pkg, tree):
+    """Produit `(lineno, target_module, imported_name)` pour chaque import AST."""
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Import):
+            for alias in node.names:
+                yield node.lineno, alias.name, None
+        elif isinstance(node, ast.ImportFrom):
+            base = _resolve_import_from(cur_mod, is_pkg, node)
+            for alias in node.names:
+                yield node.lineno, base, alias.name
+
+
+def _matches_prefix(mod, prefix):
+    return mod == prefix or mod.startswith(prefix + ".")
 
 
 def _defined_symbols(py_path):
@@ -112,6 +187,98 @@ class TestHygieneDepot(unittest.TestCase):
             if d.is_dir():
                 rel = f"referentiels/{d.name}/"
                 self.assertIn(rel, agents, f"Répertoire non référencé dans AGENTS.md : {rel}")
+
+    def test_frontieres_imports_entre_couches(self):
+        violations_parseur = []
+        violations_series = []
+        exceptions_series_vues = set()
+        blocs_series_vus = set()
+        imports_prives = []
+
+        for py_path in sorted((ROOT / "lpa38").rglob("*.py")):
+            rel = str(py_path.relative_to(ROOT))
+            mod = _module_name(py_path)
+            is_pkg = py_path.name == "__init__.py"
+            src = py_path.read_text(encoding="utf-8")
+            tree = ast.parse(src, rel)
+
+            if rel.startswith("lpa38/series/") and "blocs.jsonl" in src:
+                blocs_series_vus.add(rel)
+
+            for lineno, base, name in _iter_imported_modules(mod, is_pkg, tree):
+                full = f"{base}.{name}" if (base and name) else base
+
+                # 1. `lpa38/parseur/*` ne dépend ni des collections, ni des séries, ni des schémas, ni du site.
+                if rel.startswith("lpa38/parseur/"):
+                    for interdit in INTERDITS_PARSEUR:
+                        if _matches_prefix(base, interdit) or _matches_prefix(full, interdit):
+                            violations_parseur.append(f"{rel}:{lineno}: {full}")
+
+                # 2. `lpa38/series/*` ne dépend ni de `lpa38.collection`, ni de `lpa38.parseur` (sauf `texte`).
+                if rel.startswith("lpa38/series/"):
+                    for prefix in ("lpa38.collection", "lpa38.parseur"):
+                        if base == prefix and name:
+                            cible = full
+                        elif _matches_prefix(base, prefix):
+                            cible = base
+                        elif _matches_prefix(full, prefix):
+                            cible = full
+                        else:
+                            continue
+                        if cible == "lpa38.parseur.texte":
+                            continue
+                        cle = (rel, cible)
+                        if cle in EXCEPTIONS_FRONTIERES_SERIES:
+                            exceptions_series_vues.add(cle)
+                        else:
+                            violations_series.append(f"{rel}:{lineno}: {cible}")
+
+                # 3. Aucun import de symbole privé (`_foo`, hors `__dunder__`) entre modules de `lpa38/`.
+                if name and base.startswith("lpa38") and name.startswith("_") and not (
+                    name.startswith("__") and name.endswith("__")
+                ):
+                    imports_prives.append(f"{rel}:{lineno}: from {base} import {name}")
+
+        self.assertEqual(violations_parseur, [], f"Imports interdits dans lpa38/parseur/ : {violations_parseur}")
+        self.assertEqual(violations_series, [], f"Imports interdits dans lpa38/series/ : {violations_series}")
+        self.assertEqual(
+            blocs_series_vus - EXCEPTIONS_BLOCS_SERIES,
+            set(),
+            f"Références à blocs.jsonl interdites dans lpa38/series/ : {sorted(blocs_series_vus - EXCEPTIONS_BLOCS_SERIES)}",
+        )
+        self.assertEqual(
+            EXCEPTIONS_FRONTIERES_SERIES - exceptions_series_vues,
+            set(),
+            f"Exceptions obsolètes à retirer de EXCEPTIONS_FRONTIERES_SERIES : {sorted(EXCEPTIONS_FRONTIERES_SERIES - exceptions_series_vues)}",
+        )
+        self.assertEqual(
+            EXCEPTIONS_BLOCS_SERIES - blocs_series_vus,
+            set(),
+            f"Exceptions obsolètes à retirer de EXCEPTIONS_BLOCS_SERIES : {sorted(EXCEPTIONS_BLOCS_SERIES - blocs_series_vus)}",
+        )
+        self.assertEqual(imports_prives, [], f"Imports privés inter-modules dans lpa38/ : {imports_prives}")
+
+    def test_plafond_taille_modules(self):
+        depassements = []
+        obsoletes = []
+        vus = set()
+
+        for py_path in sorted((ROOT / "lpa38").rglob("*.py")):
+            rel = str(py_path.relative_to(ROOT))
+            n = len(py_path.read_text(encoding="utf-8").splitlines())
+            if rel in PLAFONDS_EXISTANTS:
+                vus.add(rel)
+                if n > PLAFONDS_EXISTANTS[rel]:
+                    depassements.append(f"{rel}: {n} > {PLAFONDS_EXISTANTS[rel]} (plafond existant)")
+                elif n <= PLAFOND_LIGNES:
+                    obsoletes.append(f"{rel}: {n} <= {PLAFOND_LIGNES} (à retirer de PLAFONDS_EXISTANTS)")
+            elif n > PLAFOND_LIGNES:
+                depassements.append(f"{rel}: {n} > {PLAFOND_LIGNES}")
+
+        manquants = sorted(set(PLAFONDS_EXISTANTS) - vus)
+        self.assertEqual(depassements, [], f"Modules dépassant le plafond de lignes : {depassements}")
+        self.assertEqual(obsoletes, [], f"Plafonds existants devenus inutiles : {obsoletes}")
+        self.assertEqual(manquants, [], f"Fichiers absents dans PLAFONDS_EXISTANTS : {manquants}")
 
 
 if __name__ == "__main__":

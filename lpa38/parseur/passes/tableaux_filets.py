@@ -15,7 +15,7 @@ from ..source import horizontal_rules, thin_segments
 from ..tableaux import TABLE_NOTE, defauts_grille, is_value, make_table
 from ..texte import clean_cell, join_lines
 from .tableaux_cellules import nested_cells
-from .tableaux_rangees import _band_row, band_lines, band_rows
+from .tableaux_rangees import band_lines, band_row, band_rows
 
 GRID_MAX_GAP = 120.0         # au-delà, deux filets ne bornent pas une même rangée
 GROUP_ROW_MAX_HEIGHT = 30.0
@@ -96,7 +96,7 @@ def _extend_above(page, body_lines, full, inside, bx0, by0, bx1, cols, seps, pre
         pr = present(up, low)
         if not lines or (len(pr) != len(seps) and not _is_group_band(lines, pr, low - up)):
             break
-        above.insert(0, _band_row(page, lines, cols, pr))
+        above.insert(0, band_row(page, lines, cols, pr))
         low = up
     return above, low
 
@@ -115,7 +115,7 @@ def _extend_below(page, body_lines, full, inside, bx0, by1, bx1, cols, seps, vs,
             continue
         if not lines or not (_is_group_band(lines, pr, down - high) or (pr and pr == seps[len(seps) - len(pr):])):
             break
-        below.append(_band_row(page, lines, cols, pr))
+        below.append(band_row(page, lines, cols, pr))
         high = down
     descended = len(below)
     if start and (below or high == start[-1]) and not [y for y in full if y > high + 3]:
@@ -124,14 +124,14 @@ def _extend_below(page, body_lines, full, inside, bx0, by1, bx1, cols, seps, vs,
             end = min(v.y1 for v in tops)
             lines = band_lines(body_lines, high, end, bx0, bx1)
             if lines and end - high <= GRID_MAX_GAP:
-                below.append(_band_row(page, lines, cols, present(high, end)))
+                below.append(band_row(page, lines, cols, present(high, end)))
                 high = end
         lines = band_lines(body_lines, high, high + GROUP_ROW_MAX_HEIGHT, bx0, bx1)
         if lines and not tops and not present(high, high + GROUP_ROW_MAX_HEIGHT) \
                 and not any(TABLE_NOTE.match(l["text"].strip()) for l in lines) \
                 and max(l["bbox"][3] for l in lines) - min(l["bbox"][1] for l in lines) <= 12 \
                 and not any(mid_y(l) > high for l in body_lines if l not in lines):
-            below.append(_band_row(page, lines, cols, []))
+            below.append(band_row(page, lines, cols, []))
             high = max(l["bbox"][3] for l in lines)
     if descended and not any(len(r) == len(seps) + 1 and all(r) for r in below):
         below = []

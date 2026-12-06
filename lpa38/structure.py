@@ -53,20 +53,20 @@ def lisible(cell, points=False):
     return value(cell, points) is not None or (cell or "").strip() in ZERO_LIKE
 
 
-def _label(row):
+def row_label(row):
     return next((c for c in row if c and c.strip()), "").strip()
 
 
-def _is_group(row):
+def is_group(row):
     return len(row) > 1 and bool(row[0]) and not any(row[1:])
 
 
-def _has_text(cell, points=False):
+def has_text(cell, points=False):
     c = (cell or "").strip()
     return bool(c) and c not in ZERO_LIKE and value(c, points) is None
 
 
-def _is_header(row, cols_titres=(), points=False):
+def is_header(row, cols_titres=(), points=False):
     """Rangée d'en-tête restée dans les lignes : sans intitulé, des millésimes (ou au moins deux numéros de
     colonnes 1..9, -1..-9, (1)..(9), avec un libellé ou une formule) et du texte, aucun montant ; ou, même
     avec un intitulé en colonne 0, au moins deux millésimes distincts (ou un millésime répété de l'en-tête
@@ -97,11 +97,11 @@ def _is_header(row, cols_titres=(), points=False):
             and all(col_idx(c) or value(c, points) is None for c in cells))
 
 
-def _close(a, b, n):
+def close(a, b, n):
     return abs(a - b) <= max(1.0, 0.5 * n)
 
 
-def _niveau(cell):
+def niveau(cell):
     """Le niveau imprimé d'un libellé : profondeur de son code (« 06 », « 06-83 », « 11.01 »), retrait de
     sa première ligne, gras (un libellé en gras est au-dessus d'un libellé maigre de même retrait)."""
     m = CODE_NIVEAU.match((cell or "").strip())
@@ -195,7 +195,7 @@ def rangees(t, calc):
     une minuscule, sous une rangée à montants ; elle prend le chemin de la première, qui reçoit la fin de
     son libellé. Une rangée sans montant dont le libellé finit celui du dessus (minuscule, parenthèse) en
     est la suite. Les parents : l'intitulé de groupe pour les rangées qui le suivent, puis, parmi elles,
-    la rangée de niveau imprimé plus haut (code, retrait, gras : `_niveau`) qui précède."""
+    la rangée de niveau imprimé plus haut (code, retrait, gras : `niveau`) qui précède."""
     rows, cols_titres, points = t["lignes"], t.get("colonnes") or [], milliers_points(t)
     nl = _colonnes_libelle(rows, t.get("valeurs"), points)
     cles = _colonnes_cles(rows, nl, points)
@@ -230,7 +230,7 @@ def rangees(t, calc):
                 libelles[h] = join_lines([libelles[h], lbl])
             continue
         if has and not lbl and h is not None and not prev_has and h == i - 1 and libelles[h] \
-                and not TOTAL.match(libelles[h]) and not DONT.match(libelles[h]) and not _is_header(rows[h], cols_titres, points):
+                and not TOTAL.match(libelles[h]) and not DONT.match(libelles[h]) and not is_header(rows[h], cols_titres, points):
             tete[i] = h  # montants centrés sur un libellé imprimé sur deux lignes, au-dessus et au-dessous
             continue
         dessus_h = tete[i - 1] if i and tete[i - 1] is not None else i - 1
@@ -238,7 +238,7 @@ def rangees(t, calc):
                 lbl[:1].islower() or lbl[:1] in SUITE
                 or (codee and CODE_LIBELLE.match(libelles[dessus_h]) and not CODE_LIBELLE.match(lbl)
                     and not TOTAUX.match(lbl) and not DASH_SUB.match(lbl) and not DONT.match(lbl)
-                    and not LEGENDE.match(lbl) and not _is_header(r, cols_titres, points))):
+                    and not LEGENDE.match(lbl) and not is_header(r, cols_titres, points))):
             out[i]["role"] = "suite"
             tete[i] = tete[i - 1] if tete[i - 1] is not None else i - 1
             libelles[tete[i]] = join_lines([libelles[tete[i]], lbl])
@@ -254,12 +254,12 @@ def rangees(t, calc):
     agregats = {c["rangee"] for c in calc}
     parent = {}
     groupe = None
-    texte = lambda i: next((c for j, c in enumerate(rows[i][:nl]) if j not in cles and _has_text(c, points)), "")
+    texte = lambda i: next((c for j, c in enumerate(rows[i][:nl]) if j not in cles and has_text(c, points)), "")
 
     def dessus(a, b):
         """Le libellé de la rangée a est imprimé au-dessus de celui de b (code moins profond, moins en retrait,
         ou en gras sur un libellé maigre) ; None si les cellules ne le disent pas (pas de morceaux)."""
-        na, nb = (_niveau(libelles[a])[0],) + _niveau(texte(a))[1:], (_niveau(libelles[b])[0],) + _niveau(texte(b))[1:]
+        na, nb = (niveau(libelles[a])[0],) + niveau(texte(a))[1:], (niveau(libelles[b])[0],) + niveau(texte(b))[1:]
         if na[0] is not None and nb[0] is not None and na[0] != nb[0]:
             return na[0] < nb[0]
         if na[1] is None or nb[1] is None:
@@ -268,11 +268,11 @@ def rangees(t, calc):
 
     for n, i in enumerate(heads):
         r, lbl = rows[i], libelles[i]
-        if _is_header(r, cols_titres, points):
+        if is_header(r, cols_titres, points):
             out[i]["role"] = "entete"
             groupe = None
             continue
-        if _is_group(r) and not lignes_de[i] or (lbl and not lignes_de[i] and not TOTAL.match(lbl)):
+        if is_group(r) and not lignes_de[i] or (lbl and not lignes_de[i] and not TOTAL.match(lbl)):
             # un intitulé sans montant n'ouvre un groupe que s'il est imprimé au-dessus de la rangée qui le
             # suit ; sinon c'est une rangée de données sans montant (« Dépenses de personnel [1] »)
             suivante = next((x for x in heads[n + 1:] if not TOTAL.match(libelles[x])), None)
@@ -292,7 +292,7 @@ def rangees(t, calc):
     # parmi les rangées de détail d'un même groupe, entre deux totaux, la plus proche au-dessus de niveau
     # imprimé plus haut : code du libellé, retrait et gras de sa cellule de texte
     detail = [i for i in heads if i in parent and not out[i].get("role")]
-    niv = {i: (_niveau(libelles[i])[0],) + _niveau(texte(i))[1:] for i in detail}
+    niv = {i: (niveau(libelles[i])[0],) + niveau(texte(i))[1:] for i in detail}
     codes = any(n[0] is not None for n in niv.values())
     xs = sorted({n[1] for n in niv.values() if n[1] is not None})
     rang_x = lambda x: next((n for n, v in enumerate(xs) if x is not None and abs(x - v) <= 2), 0)
@@ -315,7 +315,7 @@ def rangees(t, calc):
             enfants.setdefault(parent[i], []).append(i)
     for p, fils in enfants.items():
         cols = [j for j in range(nl, len(rows[p])) if value(rows[p][j], points) is not None]
-        juste = [_close(sum(value(rows[f][j], points) or 0 for f in fils if j < len(rows[f])), value(rows[p][j], points), len(fils))
+        juste = [close(sum(value(rows[f][j], points) or 0 for f in fils if j < len(rows[f])), value(rows[p][j], points), len(fils))
                  for j in cols]
         if juste and sum(juste) * 2 >= len(juste):
             agregats.add(p)

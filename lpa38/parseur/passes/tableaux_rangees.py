@@ -18,7 +18,7 @@ def band_lines(body_lines, a, b, x0, x1):
     return [l for l in body_lines if a <= mid_y(l) < b and x0 - 3 <= l["bbox"][0] and l["bbox"][2] <= x1 + 3]
 
 
-def _band_row(page, lines, cols, present):
+def band_row(page, lines, cols, present):
     """Une rangée : le texte de chaque cellule. `present` : séparations ayant un filet vertical
     dans cette bande. Une cellule qui en couvre plusieurs va dans la première ; dans une bande sans
     montant (en-tête), une séparation sans filet reste active si deux textes se font face."""
@@ -351,7 +351,7 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
             else:
                 if pres:
                     pending.append((len(rows), len(rows) + 1, lines, False))
-                rows.append(_band_row(page, lines, cols, pres))
+                rows.append(band_row(page, lines, cols, pres))
     if labelled and not any_labelled:
         for lo, hi, lines, was_stacked in reversed(pending):
             if split := stacked_rows(lines, cols):

@@ -24,12 +24,12 @@ from .structure import (
     RAPPORTE,
     TOTAL,
     ZERO_LIKE,
-    _close,
-    _has_text,
-    _is_group,
-    _is_header,
-    _label,
-    _niveau,
+    close,
+    has_text,
+    is_group,
+    is_header,
+    niveau,
+    row_label,
     lisible,
     milliers_points,
     value,
@@ -49,7 +49,7 @@ TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
 
 def _is_heading(row):
     """Rangée d'intitulé de section en capitales (« SECTEUR AGRICOLE », « DIVERS »)."""
-    lettres = [c for c in _label(row) if c.isalpha()]
+    lettres = [c for c in row_label(row) if c.isalpha()]
     return len(lettres) >= 4 and all(c.isupper() for c in lettres)
 
 
@@ -105,14 +105,14 @@ def _key_rows(rows, i, points=False):
     def filled(k, j):
         return next(((x[j] or "").strip() for x in reversed(rows[:k + 1]) if j < len(x) and (x[j] or "").strip()), "")
 
-    detail = lambda k: not TOTAL.match(_label(rows[k])) and not DONT.match(_label(rows[k])) and not RATIO.search(_label(rows[k]))
+    detail = lambda k: not TOTAL.match(row_label(rows[k])) and not DONT.match(row_label(rows[k])) and not RATIO.search(row_label(rows[k]))
     keys = [j for j in range(lead) if j != at and (j < at or (r[j] or "").strip())]
     if not keys:
         # total par catégorie nommée dans son libellé (« Total des subventions… », « Sous-total FAS »)
         m = TOTAL_CAT.match((r[at] or "").strip())
         if m:
             cat = m.group(1).strip().lower()
-            matched = [k for k in range(i) if _label(rows[k]).lower() == cat]
+            matched = [k for k in range(i) if row_label(rows[k]).lower() == cat]
             if len(matched) < 2 and at == 0:
                 matched = [k for k in range(i) if filled(k, 0).lower() == cat and detail(k)]
             if len(matched) >= 2:
@@ -185,9 +185,9 @@ def _top_level(rows, idx, side, points=False):
     keys = {}
     for i in idx:
         r = rows[i]
-        cell = r[side] if side < len(r) and (r[side] or "").strip() else next((c for c in r if _has_text(c, points)), "")
+        cell = r[side] if side < len(r) and (r[side] or "").strip() else next((c for c in r if has_text(c, points)), "")
         if cell:
-            keys[i] = _niveau(cell)
+            keys[i] = niveau(cell)
     if len(keys) < 2:
         return None
     if any(k[0] is not None for k in keys.values()):
@@ -252,7 +252,7 @@ def _section_rows(tables, k):
         if len(pt["colonnes"]) != width or pages[-1] not in (first, first - 1):
             break
         rows = pt["lignes"]
-        last = max((i for i, r in enumerate(rows) if TOTAL.match(_label(r))), default=None)
+        last = max((i for i, r in enumerate(rows) if TOTAL.match(row_label(r))), default=None)
         out = [(q, i) for i in range((last + 1) if last is not None else 0, len(rows))] + out
         if last is not None:
             break
@@ -268,13 +268,13 @@ def _sous_lignes(rows, i, cols, points=False):
     groups = []
     for k in range(i):
         r = rows[k]
-        lbl = _label(r)
+        lbl = row_label(r)
         has = any(c < len(r) and value(r[c], points) is not None for c in cols)
         if TOTAL.match(lbl) or DIFFERENCE.match(lbl):
             groups.append(None)
             continue
         if has and groups and groups[-1] and not any(
-                _has_text(c, points) and not c.strip()[:1].islower() for c in r[:min(cols, default=1)]):
+                has_text(c, points) and not c.strip()[:1].islower() for c in r[:min(cols, default=1)]):
             groups[-1].append(k)
         elif has:
             groups.append([k])
@@ -295,7 +295,7 @@ def _sous_total(rows, seg, cols, points=False):
         if lv is None:
             continue
         vs = [value(rows[x][c], points) for x in seg[:-1] if c < len(rows[x])]
-        if not _close(sum(v for v in vs if v is not None), lv, len(vs)):
+        if not close(sum(v for v in vs if v is not None), lv, len(vs)):
             return False
         ok = True
     return ok
@@ -317,7 +317,7 @@ def _mate(rows, i, seg, cols, points=False):
             tv1 = value(rows[i][c], points) if c < len(rows[i]) else None
             tv2 = value(rows[i2][c], points) if c < len(rows[i2]) else None
             sc, nc = s(c)
-            if tv1 is not None and tv2 is not None and nc >= 2 and _close(sc, tv1 + tv2, nc):
+            if tv1 is not None and tv2 is not None and nc >= 2 and close(sc, tv1 + tv2, nc):
                 matched += 1
         if matched >= 2:
             return i2
@@ -379,7 +379,7 @@ def retombe(tables, k, c, j):
         return None
     if n < c["min"]:
         return True if n == 0 and tv == 0 else None  # aucun montant, total nul : rien à sommer
-    return _close(s, tv, n)
+    return close(s, tv, n)
 
 
 def calculs(tables, k):
@@ -392,15 +392,15 @@ def calculs(tables, k):
         lead = next((c for c in range(len(r)) if value(r[c], points) is not None), len(r))
         lbl_tot = next(((r[c] or "").strip() for c in range(lead) if TOTAL.match((r[c] or "").strip())), "")
         if not lbl_tot or ECART.search(lbl_tot):
-            if _is_group(r) or _is_header(r, cols_titres, points):
+            if is_group(r) or is_header(r, cols_titres, points):
                 since_group = i + 1
             continue
         if RAPPORTE.search(lbl_tot):
             since_total = since_group = i + 1
             continue
         cols = _cols(r, cols_titres, lbl_tot, points)
-        text_cols = [c for c in range(len(r)) if _has_text(r[c], points)]
-        prev = since_total - 1 if since_total and TOTAL.match(_label(rows[since_total - 1])) else None
+        text_cols = [c for c in range(len(r)) if has_text(r[c], points)]
+        prev = since_total - 1 if since_total and TOTAL.match(row_label(rows[since_total - 1])) else None
         # tableau à deux volets (Charges / Produits) : chaque volet a son libellé et ses colonnes
         sides = {}
         for j in cols:
@@ -412,10 +412,10 @@ def calculs(tables, k):
             if len(text_cols) >= 2:
                 label = lambda x, s=side: (rows[x][s] or "").strip() if s < len(rows[x]) else ""
             else:
-                label = lambda x: _label(rows[x])
+                label = lambda x: row_label(rows[x])
             here = lambda idx: [(k, x) for x in idx]
             keep = lambda x: not TOTAL.match(label(x)) and not INCLUS.search(label(x)) and not RATIO.search(label(x)) \
-                and not DIFFERENCE.match(label(x)) and not _is_group(rows[x]) and not _is_header(rows[x], cols_titres, points)
+                and not DIFFERENCE.match(label(x)) and not is_group(rows[x]) and not is_header(rows[x], cols_titres, points)
             cands = []
             formula = _formula_rows(rows, i)
             if formula is not None:
@@ -478,7 +478,7 @@ def calculs(tables, k):
                         cands.append(("sous-totaux-et-queue", here(prev_tots + tail), 3))
             below_grp = []
             for x in range(i + 1, len(rows)):
-                if TOTAL.match(label(x)) or _is_group(rows[x]) or _is_header(rows[x], cols_titres, points):
+                if TOTAL.match(label(x)) or is_group(rows[x]) or is_header(rows[x], cols_titres, points):
                     break
                 below_grp.append(x)
             below_grp = [x for x in _without_dont(below_grp, label) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]

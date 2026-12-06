@@ -70,7 +70,7 @@ def parse_path(path):
     return toks
 
 
-def _root(target, toks):
+def target_root(target, toks):
     """Un champ de tableau (`colonnes`, `lignes`…) se cherche dans `bloc.tableau`."""
     if isinstance(toks[0], str) and toks[0] not in target and isinstance(target.get("tableau"), dict) \
             and toks[0] in target["tableau"]:
@@ -161,7 +161,7 @@ def apply(corrections, blocks, records, rederiver=None):
             continue
         try:
             toks = parse_path(c["champ"])
-            obj = _root(target, toks)
+            obj = target_root(target, toks)
             current = get_path(obj, toks)
         except (KeyError, IndexError, TypeError, ValueError) as e:
             results.append(dict(res, etat="introuvable", detail=f"champ absent : {e}"))

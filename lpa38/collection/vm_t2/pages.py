@@ -3,7 +3,7 @@
 import csv
 import os
 
-from ...site import _layout, esc
+from ...site_commun import esc, layout
 
 ETAT_LABEL = {"epsilon": "ε", "non-chiffre": "nc", "non-disponible": "nd", "sans-objet": "–"}
 
@@ -63,7 +63,7 @@ def _data_page(meta, records):
   </table></div>
 </main>
 <script src="../../assets/donnees.js"></script>"""
-    return _layout("Données · " + meta["titre"], body, 2), years
+    return layout("Données · " + meta["titre"], body, 2), years
 
 
 def _write_csv(path, records, years):

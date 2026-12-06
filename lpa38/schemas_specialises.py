@@ -48,7 +48,7 @@ def _lecture(forme, cols, doc, titres):
     return None
 
 
-def _exercice(spec, annee, doc, col0):
+def resoudre_exercice(spec, annee, doc, col0):
     """L'exercice d'une colonne ou d'une ligne : `colonne_0:n` (le n-ième groupe de `colonne_0` dans
     l'en-tête des libellés), sinon l'année imprimée, sinon N ou N-1 (l'année du document) ; `imprime` : l'année
     imprimée seulement, ou rien."""
@@ -88,7 +88,7 @@ def _colonnes_recap(forme, lec, cols, doc):
             d = {"grandeur": g, "titre": forme["titre_budgetaire"]}
             d.update({x: spec[x] for x in ("phase", "reference") if x in spec})
             if spec.get("exercice") or not lec.get("lignes"):
-                d["exercice"] = _exercice(spec, annees[k], doc, col0)
+                d["exercice"] = resoudre_exercice(spec, annees[k], doc, col0)
             out[debut + k] = d
     return out
 
@@ -108,7 +108,7 @@ def _colonnes_detail(schema, lec, t, cols, doc, titres):
     m = ANNEE.search(dessus) or ANNEE.search(cols[0])
     spec = specs[0]
     exercice = None if any("exercice" in x for x in lec.get("lignes") or []) else \
-        _exercice(spec, int(m.group(1)) if m else None, doc, None)
+        resoudre_exercice(spec, int(m.group(1)) if m else None, doc, None)
     grandeur_dessus = next((g for g, mot in schema["grandeurs"].items() if re.search(mot, dessus)), None)
     titres_b = schema["titres_budgetaires"]
     lues = [r for r, rg in zip(t.get("lignes") or [], t.get("rangees") or [])  # les rangées d'une entité ou d'un total
@@ -264,7 +264,7 @@ def lire_niveaux(schema, forme, b, doc, titres, contexte):
                 continue
             dk = dict(d, **{x: spec[x] for x in ("phase", "reference") if x in spec})
             if "exercice" in spec:
-                dk["exercice"] = _exercice(spec, None, doc, col0)
+                dk["exercice"] = resoudre_exercice(spec, None, doc, col0)
             rangees.append([k, dk])
     # deux rangées d'une présentation aux mêmes dimensions (deux tableaux fondus, une légende de lignes perdue) :
     # aucune n'est lue. Une récapitulation peut redire un programme d'un tableau à l'autre : elle n'est pas visée.
