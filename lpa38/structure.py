@@ -12,9 +12,8 @@ from .parseur.texte import NUM_FR as NUM, NUM_POINT, NUM_POINTS, join_lines, par
 DECIMALE = re.compile(r"^[-−–+]?\s?(?:0\.\d+|\d+\.\d{1,2}|\d+\.\d{4,}|\d[\d   ]*,\d+\s*%?)$")  # « 0.644 », « +66,7 »
 MONNAIE = re.compile(r"(?i)\beuros?\b|€")
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
-TOTAL = re.compile(r"(?i)^(sous-|s/)?total")
+TOTAL = re.compile(r"(?i)^(sous-|s/)?tota(l|ux)")
 LEGENDE = re.compile(r"(?i)pr[ée]vision|consommation")  # la légende des lignes, redite en haut de page
-TOTAUX = re.compile(r"(?i)^(sous-|s/)?tota(l|ux)")
 DONT = re.compile(r"(?i)^(?:[-–—•]\s*)?dont\b")
 DASH_SUB = re.compile(r"^[-–—•]\s*\S")
 ANNEE = re.compile(r"^(?:19|20)\d\d$")
@@ -219,10 +218,13 @@ def rangees(t, calc):
         while h is not None and tete[h] is not None and tete[h] != h:
             h = tete[h]
         prev_has = h is not None and any(value(c, points) is not None for c in rows[h][nl:])
-        if has and h is not None and prev_has and libelles[h] and not TOTAL.match(libelles[h]) \
+        total_multi = TOTAL.match(libelles[h]) and not lbl \
+            and not any(has_text(c, points) and not (c or "").strip().endswith("%") for c in r[nl:]) \
+            and sum(1 for x in range(h) if tete[x] != x and chiffre[x] and out[x].get("role") != "suite") >= 2 if h is not None else False
+        if has and h is not None and prev_has and libelles[h] and (not TOTAL.match(libelles[h]) or total_multi) \
                 and (not lbl or lbl[:1].islower() or lbl[:1] in SUITE
                      or (codee and sum(1 for x in tete if x == h) == 1 and CODE_LIBELLE.match(libelles[h])
-                         and not CODE_LIBELLE.match(lbl) and not TOTAUX.match(lbl)
+                         and not CODE_LIBELLE.match(lbl) and not TOTAL.match(lbl)
                          and not re.search(r"\d[  ]\d{3}\b", lbl))) \
                 and not DONT.match(lbl) and sum(1 for x in tete if x == h) < 3:
             tete[i] = h
@@ -237,7 +239,7 @@ def rangees(t, calc):
         if not has and i and lbl and libelles[dessus_h] and (
                 lbl[:1].islower() or lbl[:1] in SUITE
                 or (codee and CODE_LIBELLE.match(libelles[dessus_h]) and not CODE_LIBELLE.match(lbl)
-                    and not TOTAUX.match(lbl) and not DASH_SUB.match(lbl) and not DONT.match(lbl)
+                    and not TOTAL.match(lbl) and not DASH_SUB.match(lbl) and not DONT.match(lbl)
                     and not LEGENDE.match(lbl) and not is_header(r, cols_titres, points))):
             out[i]["role"] = "suite"
             tete[i] = tete[i - 1] if tete[i - 1] is not None else i - 1

@@ -45,9 +45,12 @@ def forme_ecart(e, t):
     """La forme de l'écart entre le total imprimé et la somme calculée : une faute probable de la source
     (`arrondi`, `un-chiffre`, `chiffres-intervertis`, `un-signe`), ou une autre forme (`une-ligne-en-trop`,
     `une-ligne-en-moins`, `une-ligne-sur-deux`, `multiple`, `autre`), qui dit où chercher dans la structure."""
-    tv, s, j = value(e["total"]), e["somme"], e["colonne"]
+    points = structure.milliers_points(t)
+    tv, s, j = value(e["total"], points), e["somme"], e["colonne"]
+    if tv is None:
+        return "autre"
     d = tv - s
-    col = [value(r[j]) if j < len(r) else None for r in t["lignes"]]
+    col = [value(r[j], points) if j < len(r) else None for r in t["lignes"]]
     vals = [v for k, v in enumerate(col) if v and k != e["ligne"]]
     if abs(d) <= max(3, e["termes"]):
         return "arrondi"

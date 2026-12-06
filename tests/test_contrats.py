@@ -193,6 +193,45 @@ class TestReglesCollectionsEtFrontmatter(unittest.TestCase):
         self.assertEqual(cols_tous, [1, 2])
         self.assertEqual(cols_excl, [1])
 
+    def test_total_reconnait_totaux(self):
+        from lpa38 import structure
+
+        tables = [{"id": "p001-t010", "page": 1, "tableau": {
+            "colonnes": ["Action", "AE", "CP"],
+            "lignes": [["Action 1", "10", "15"], ["Action 2", "20", "25"],
+                       ["Totaux pour ce programme", "30", "40"]],
+        }}]
+        calcs = totaux.calculs(tables, 0)
+        self.assertEqual(len(calcs), 1)
+        self.assertEqual(calcs[0]["rangee"], 2)
+        self.assertEqual(calcs[0]["termes"], [(0, 0), (0, 1)])
+        self.assertEqual(calcs[0]["colonnes"], [1, 2])
+        rangees = structure.rangees(tables[0]["tableau"], calc=calcs)
+        self.assertTrue(rangees[2].get("agregat"))
+
+        # Tableau deux-lignes (LFI / PLF) : la seconde ligne de « Totaux » reste rattachée à sa tête.
+        t_multi = {
+            "colonnes": ["Action LFI 2026 PLF 2027", "AE"],
+            "en_tetes": [],
+            "lignes": [
+                ["01 – Action A", "10"], ["", "12"],
+                ["02 – Action B", "20"], ["", "22"],
+                ["Totaux", "30"], ["", "34"],
+            ],
+        }
+        r_multi = structure.rangees(t_multi, calc=[])
+        self.assertEqual(r_multi[4]["chemin"], ["Totaux"])
+        self.assertEqual(r_multi[5]["chemin"], ["Totaux"])
+        self.assertEqual((r_multi[4].get("ligne"), r_multi[5].get("ligne")), (1, 2))
+
+    def test_forme_ecart_milliers_points(self):
+        from lpa38 import controles
+
+        t = {"colonnes": ["Libellé", "Montant"], "unite": "euros",
+             "lignes": [["A", "1.000.000"], ["B", "200.000"], ["Totaux", "340.289"]]}
+        e = {"total": "340.289", "somme": 1200000.0, "colonne": 1, "ligne": 2, "termes": 2}
+        self.assertEqual(controles.forme_ecart(e, t), "autre")
+
     def test_update_frontmatter_sans_regex(self):
         meta = {
             "id": "doc-1", "titre": "Titre", "sous_titre": None, "emetteur": "État",
