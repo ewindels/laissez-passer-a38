@@ -207,5 +207,45 @@ class TestReglesCollectionsEtFrontmatter(unittest.TestCase):
         self.assertEqual(updated, markdown.render_markdown(meta, [{"id": "p001-y010", "page": 1, "type": "paragraphe", "texte": "statut: intact"}])[0])
 
 
+class TestSortieTableaux(unittest.TestCase):
+    def test_write_tables_sans_observations_et_paquet_a_la_volee(self):
+        import json
+        import os
+        import tempfile
+        import pyarrow.parquet as pq
+        from lpa38 import sortie, structure
+
+        tableau = {
+            "id": "p001-t010",
+            "pages": [1],
+            "colonnes": ["Libellé", "2026"],
+            "lignes": [["Alpha", "10"], ["Total", "10"]],
+            "valeurs": [[None, 10], [None, 10]],
+            "rangees": [{"chemin": ["Alpha"]}, {"chemin": ["Total"], "agregat": True}],
+            "colonnes_chemins": [["Libellé"], ["2026"]],
+            "calculs": [{"rangee": 1, "termes": [0], "colonnes": [1], "verifiees": [1]}],
+            "unite": "M€",
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            doc_out = os.path.join(tmp, "corpus", "demo", "demo-2026")
+            os.makedirs(doc_out)
+            offsets = sortie.write_tables(doc_out, "demo-2026", [tableau])
+            self.assertIn("p001-t010", offsets)
+            lus = sortie.load_tables(doc_out)
+            self.assertNotIn("observations", lus["p001-t010"])
+            obs = structure.observations(lus["p001-t010"])
+            self.assertEqual([o["valeur"] for o in obs], [10, 10])
+            self.assertEqual([o["controle"] for o in obs], ["verifie", "verifie"])
+
+            with open(os.path.join(doc_out, "controles.json"), "w") as f:
+                json.dump({"totaux": [{"tableau": "p001-t010", "ligne": 1, "colonne": 1, "cause": "source"}]}, f)
+            sortie.write_package(tmp, "demo", [{"id": "demo-2026", "titre": "Démo", "millesime": 2026, "url_pdf": None}])
+            pq_path = os.path.join(tmp, "corpus", "demo", "observations.parquet")
+            self.assertTrue(os.path.exists(pq_path))
+            tbl = pq.read_table(pq_path)
+            self.assertEqual(tbl.num_rows, 2)
+            self.assertEqual(tbl["controle"].to_pylist(), ["ecart-source", "ecart-source"])
+
+
 if __name__ == "__main__":
     unittest.main()

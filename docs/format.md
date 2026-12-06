@@ -47,7 +47,7 @@ corpus/
       document.json        métadonnées, provenance, état de vérification
       blocs.jsonl          source canonique : un bloc par ligne
       texte.md             vue Markdown générée depuis les blocs
-      tableaux.jsonl       un tableau par ligne : cellules, structure, observations
+      tableaux.jsonl       un tableau par ligne : cellules, structure, famille
       tableaux.octets.json index d'octets de tableaux.jsonl ; sert tableaux/<id>.json
       enregistrements.jsonl données structurées propres à la collection (optionnel)
       plan.json            carte légère : sections, tableaux et plages d'octets HTTP Range
@@ -220,7 +220,7 @@ Les tableaux coupés par un changement de page restent un seul tableau (`pages`,
 
 ### Observations : le format long
 
-Chaque tableau génère ses **observations** (`structure.observations`) : une par nombre de `valeurs` et par cellule d'une colonne de montants indiquant une absence (`nc`, `nd`, `-`, `ε`). Elles figurent dans `tableaux.jsonl` (servies à `tableaux/<id>.json`) et agrégées par collection dans `observations.parquet` (décrit par `datapackage.json`).
+Chaque tableau est publié en format large dans `tableaux.jsonl` (servi à `tableaux/<id>.json`) : `lignes`, `valeurs`, `rangees`, `colonnes_chemins`, `calculs` et `famille`. Les **observations** au format long (`structure.observations`) — une par nombre de `valeurs` et par cellule d'une colonne de montants indiquant une absence (`nc`, `nd`, `-`, `ε`) — ne sont pas dupliquées dans `tableaux.jsonl` : elles sont calculées à la volée (`lpa38 voir <doc> <t-id> --a-plat`) et agrégées par collection dans `observations.parquet` (décrit par `datapackage.json`).
 
 | Champ | Type | Sens |
 | --- | --- | --- |

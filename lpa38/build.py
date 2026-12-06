@@ -344,7 +344,7 @@ def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res):
         if b.get("unite_bbox"):
             t["unite_position"] = b["unite_bbox"]
         tables_pub.append(t)
-    table_offsets = sortie.write_tables(out, entry["id"], tables_pub, ctl["tot_ecarts"])
+    table_offsets = sortie.write_tables(out, entry["id"], tables_pub)
     if records:
         with open(os.path.join(out, "enregistrements.jsonl"), "w") as f:
             for r in records:

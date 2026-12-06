@@ -1,9 +1,11 @@
 """Lire et écrire les tableaux d'un document construit (`corpus/<collection>/<doc-id>/tableaux.jsonl`, et ses
 plages d'octets dans `tableaux.octets.json`).
 
-Un tableau par ligne, dans l'ordre des blocs, avec ses observations. Chaque tableau se lit aussi à
-`tableaux/<id>.json`, par un simple GET : ce fichier n'est pas stocké, le Worker de `worker/` (et
-`lpa38 servir`) le sert en lisant sa ligne. Sur le site, le CSV se génère côté client depuis le HTML.
+Un tableau par ligne en format large (`lignes`, `valeurs`, `rangees`, `colonnes_chemins`, `calculs`,
+`famille`), dans l'ordre des blocs. Chaque tableau se lit aussi à `tableaux/<id>.json`, par un simple GET :
+ce fichier n'est pas stocké, le Worker de `worker/` (et `lpa38 servir`) le sert en lisant sa ligne. Les
+observations au format long (`structure.observations`) sont publiées dans `observations.parquet` par
+`write_package`. Sur le site, le CSV se génère côté client depuis le HTML.
 """
 import json
 import os
@@ -27,23 +29,17 @@ def parse_tables(text):
     return {t["id"]: t for t in map(json.loads, text.splitlines()) if t}
 
 
-def write_tables(out, doc_id, tables, ecarts):
-    """Écrit `tableaux.jsonl`, une ligne par tableau : `doc`, le tableau, et ses observations au format long
-    (`structure.observations`), avec ce qu'en dit le contrôle `totaux-tableaux`. Dans une observation, un
-    champ vide (rien, faux, liste vide) est omis. Écrit aussi `tableaux.octets.json` et rend les plages
-    d'octets UTF-8 `{id: [debut, fin]}` : la ligne d'un tableau est exactement ce que sert `tableaux/<id>.json`."""
+def write_tables(out, doc_id, tables):
+    """Écrit `tableaux.jsonl`, une ligne par tableau en format large (`doc` et les champs du tableau, sans
+    `observations`). Écrit aussi `tableaux.octets.json` et rend les plages d'octets UTF-8 `{id: [debut, fin]}` :
+    la ligne d'un tableau est exactement ce que sert `tableaux/<id>.json`."""
     offsets = {}
     if not tables:
         return offsets
-    par = {}
-    for e in ecarts:
-        par.setdefault(e["tableau"], []).append(e)
     pos = 0
     with open(os.path.join(out, TABLES), "wb") as f:
         for t in tables:
-            obs = [{k: v for k, v in o.items() if v is not None and v is not False and v != []}  # 0 reste
-                   for o in structure.observations(t, par.get(t["id"], []))]
-            raw = (json.dumps({"doc": doc_id, **t, "observations": obs}, ensure_ascii=False,
+            raw = (json.dumps({"doc": doc_id, **t}, ensure_ascii=False,
                               separators=(",", ":")) + "\n").encode("utf-8")
             f.write(raw)
             offsets[t["id"]] = [pos, pos + len(raw)]
@@ -103,26 +99,37 @@ TYPES_PARQUET = {"string": "string", "integer": "int32", "number": "float64"}
 
 def write_package(root, collection, entries):
     """Le paquet Frictionless d'une collection : `observations.parquet` (les observations de toutes ses
-    éditions construites, lues dans leur `tableaux.jsonl`), une ressource par famille de tableaux qui
-    a un schéma (`<famille>.parquet`, ses observations avec leurs dimensions nommées, `schemas.py`), et
-    `datapackage.json` (leurs schémas)."""
+    éditions construites, calculées à la volée depuis `tableaux.jsonl` et `controles.json`), une ressource par
+    famille de tableaux qui a un schéma (`<famille>.parquet`, ses observations avec leurs dimensions nommées,
+    `schemas.py`), et `datapackage.json` (leurs schémas)."""
     import pyarrow as pa
     import pyarrow.parquet as pq
     cols = {nom: [] for nom, *_ in CHAMPS_OBSERVATIONS}
     familles = {}
     docs = []
     for e in sorted(entries, key=lambda e: (e.get("millesime") or 0, e["id"])):
-        tables = load_tables(os.path.join(root, "corpus", collection, e["id"]))
+        doc_out = os.path.join(root, "corpus", collection, e["id"])
+        tables = load_tables(doc_out)
         if not tables:
             continue
+        ecarts_par = {}
+        ctrl_path = os.path.join(doc_out, "controles.json")
+        if os.path.exists(ctrl_path):
+            with open(ctrl_path) as f:
+                for ec in json.load(f).get("totaux", ()):
+                    ecarts_par.setdefault(ec["tableau"], []).append(ec)
         docs.append(e)
         for t in tables.values():
             f = t.get("famille")
             idx, unite = (schemas.index(f), schemas.charger(f["nom"], root).get("unite")) if f else (None, None)
-            for o in t.get("observations", ()):  # absent d'un document construit avant leur entrée dans tableaux.jsonl
-                o = dict(o, doc=t["doc"], tableau=t["id"], valeur=float(o["valeur"]) if "valeur" in o else None)
+            for o in structure.observations(t, ecarts_par.get(t["id"], ())):
+                o = dict(o, doc=t["doc"], tableau=t["id"],
+                         valeur=float(o["valeur"]) if o.get("valeur") is not None else None)
                 for nom, tt, _, _ in CHAMPS_OBSERVATIONS:
-                    cols[nom].append(o.get(nom, False if tt == "boolean" else [] if tt == "array" else None))
+                    v = o.get(nom)
+                    if v is None:
+                        v = False if tt == "boolean" else [] if tt == "array" else None
+                    cols[nom].append(v)
                 if idx and (ligne := ligne_famille(t, idx, o, unite)) is not None:
                     familles.setdefault(t["famille"]["nom"], []).append(ligne)
     if not docs:

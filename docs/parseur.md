@@ -92,7 +92,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 
 - **Structure et totaux (`structure.py`, `totaux.py`, `sortie.py`)** :
   - `rangees` et `colonnes_chemins` (`structure.py`) : colonnes de libellés (`_colonnes_libelle`) et de clés (`_colonnes_cles`), rangées multilignes (`_noms_de_lignes`, `SUITE`), codes (`CODE_LIBELLE`), groupes et parents validés par somme, en-têtes fusionnés (`Cellule.cadre`).
-  - `calculs` et `calculs_publies` (`totaux.py`), `legende`, `observations` (`structure.py`, format long et `ETATS`), écriture `write_tables` (`tableaux.octets.json`) et paquet Frictionless `write_package` (`CHAMPS_OBSERVATIONS`).
+  - `calculs` et `calculs_publies` (`totaux.py`), `legende`, `observations` (`structure.py`, format long et `ETATS`), écriture en format large `write_tables` (`tableaux.octets.json`) et paquet Frictionless `write_package` (`CHAMPS_OBSERVATIONS`, calcul des observations à la volée pour `observations.parquet` et `<famille>.parquet`).
 - **Schémas de famille (`schemas.py`, `sortie.py`, `referentiels/schemas/*.json`)** :
   - `du_parseur` et `appliquer` (`schemas.py`) sélectionnent et appliquent les schémas après `structure.py`, en déléguant aux lecteurs Python des collections (`LECTEURS_SCHEMAS`) quand un schéma dépasse la lecture plate.
   - `reconnaitre_forme` reconnaît la forme (`section`, `colonne_0`, `colonnes`, `libelles`, `unite`, `rangee`).
