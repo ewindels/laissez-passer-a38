@@ -1,20 +1,27 @@
-"""Projets et rapports annuels de performances (PAP / RAP) : le parseur générique, et la mission.
+"""Projets et rapports annuels de performances (PAP / RAP) : le parseur générique, la mission et les schémas.
 
 Le document est lu par le parseur générique : aucune page n'est lue à part (`is_card_page`). Un seul parseur
 couvre PAP et RAP, toutes missions et toutes époques (2006 à aujourd'hui). Ses tableaux sont lus par les
 schémas de famille qui le nomment (`referentiels/schemas/credits-par-action.json`,
-`indicateurs-performance.json`) ; ce parseur n'y ajoute que la mission, lue en tête du document
-(`famille.mission`). Aucun enregistrement : les séries lisent les tableaux nommés.
+`indicateurs-performance.json`), via `LECTEURS_SCHEMAS` (`credits.py`, `indicateurs.py`) ; ce module y ajoute
+la mission, lue en tête du document (`famille.mission`). Aucun enregistrement : les séries lisent les tableaux
+nommés.
 
 Contrôle `couverture-indicateurs` : chaque tableau d'indicateur en section performance est rattaché à un
-indicateur (`couverture`, sur le contexte que le schéma `indicateurs-performance` lit autour du tableau).
+indicateur (`couverture`, sur le contexte que `indicateurs.contexte_indicateurs` lit autour du tableau).
 """
 
 import re
 
-from .. import signalements
+from ... import signalements
+from .credits import appliquer_credits_par_action
+from .indicateurs import appliquer_indicateurs_performance
 
 SCHEMAS = ("credits-par-action", "indicateurs-performance")
+LECTEURS_SCHEMAS = {
+    "credits-par-action": appliquer_credits_par_action,
+    "indicateurs-performance": appliquer_indicateurs_performance,
+}
 HORS_TEXTE = ("entete-page", "pied-page")
 COUVERTURE = "couverture-indicateurs"
 
@@ -41,7 +48,6 @@ def _detect_mission(blocks):
         m = MISSION_TITRE_RE.match(txt)
         if m and not GENERIQUES.match(m.group(1).strip()):
             return m.group(1).strip()
-    # En-tête de page de mission : « ... <Mission> Mission ... »
     for b in blocks[:200]:
         if b["type"] == "entete-page":
             txt = " ".join(b.get("texte", "").split())

@@ -19,6 +19,9 @@ Et, si le parseur en a besoin :
 - `references_tables(records, blocks, doc_id)` : complète, après la lecture de toutes les pages,
   les enregistrements à partir des tableaux du document (références lues dans une table de
   correspondance, quand la fiche n'en imprime pas) ;
+- `LECTEURS_SCHEMAS` : `{famille: fn(schema, blocks, doc_id)}`, lecteurs Python dédiés pour les
+  schémas de famille à lecture complexe (niveaux hiérarchiques, rangées assemblées, contexte de blocs),
+  appelés par `schemas.appliquer` ;
 - `enrichir_tableaux(blocks, entry)` : complète `famille` sur les tableaux nommés par les schémas
   de famille (ex. la mission lue en tête d'un PAP/RAP), appelé après `schemas.appliquer` ;
 - `enregistrements(blocks, doc_id, warnings)` : les enregistrements tirés des blocs du parseur

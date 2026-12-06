@@ -224,7 +224,7 @@ def build(entry, root):
             t["bloc_legende"] = legende
     # les schémas de famille du parseur (`schemas.py`), lus sur la structure : `famille` sur leurs tableaux
     for sch in schemas.du_parseur(entry.get("parseur"), root):
-        schemas.appliquer(sch, blocks, entry["id"])
+        schemas.appliquer(sch, blocks, entry["id"], parseur=parser)
     if hasattr(parser, "enrichir_tableaux"):
         parser.enrichir_tableaux(blocks, entry)
     if hasattr(parser, "enregistrements"):

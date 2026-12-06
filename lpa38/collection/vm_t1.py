@@ -15,8 +15,10 @@ Les montants sont ramenés en millions d'euros (`unite: "M€"`) ; `brut` garde 
 import re
 
 from ..parseur.texte import parse_nombre
+from .vm_t1_schemas import appliquer_recettes_fiscales
 
 TYPE = "recette-fiscale"
+LECTEURS_SCHEMAS = {"recettes-fiscales": appliquer_recettes_fiscales}
 
 ANNEE_RE = re.compile(r"\b((?:19|20)\d{2})\b")
 LIGNE_TITRE_RE = re.compile(r"\(\s*(?:[^)]*?\s+)?lignes?\s+(\d{4})(?:\s*[-–/]\s*(\d{3,4}))?\s*\)", re.I)

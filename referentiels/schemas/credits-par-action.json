@@ -1,11 +1,11 @@
 {
   "famille": "credits-par-action",
   "titre": "Crédits par programme, action, sous-action et titre (PAP, RAP)",
-  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Il dit comment les tableaux de crédits des PAP et des RAP se rangent en dimensions nommées et stables (classification administrative : programme, action, sous-action ; économique : titre ; phase ; exercice), avec les noms du Fiscal Data Package quand il en a. Ses formes : la récapitulation de la mission (programme et action, ou programme et titre), la présentation de chaque programme par action et titre, et sa reprise dans la justification au premier euro. Il dit aussi la structure attendue : un tableau de la famille qui ne s'y range pas a un défaut de structure, publié dans `famille.ecarts`. Voir docs/format.md, section 7.",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/collection/pap_rap/credits.py. Il décrit les métadonnées, référentiels (phases, titres budgétaires, niveaux) et formes des tableaux de crédits des PAP et des RAP (classification administrative : programme, action, sous-action ; économique : titre ; phase ; exercice). La lecture hiérarchique 1 ou 2 lignes vit en Python dans pap_rap/credits.py ; la forme plate total-mission est lue par schemas.lire_libelles. Voir docs/format.md, section 7.",
   "parseurs": ["pap-rap@2006"],
   "unite": "€",
   "auteur": "agent",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "source": [
     "plf-2010-pap-defense#p014-t244",
     "plf-2024-pap-defense#p013-t250",
@@ -40,52 +40,7 @@
       "sens": "Récapitulation des crédits de la mission par programme et action : le programme est une rangée du tableau.",
       "reconnaitre": {"titre": ["recapitulation des credits|presentation des credits", "programme et action"]},
       "niveaux": ["total", "programme", "action", "sous_action"],
-      "titre_budgetaire": "total",
-      "lectures": [
-        {
-          "nom": "pap-deux-lignes",
-          "sens": "PAP 2023 et après : chaque rangée sur deux lignes, LFI N-1 puis PLF N, années dans la légende des libellés.",
-          "document": "pap",
-          "colonne_0": "\\blfi\\s+(20\\d{2})\\s+plf\\s+(20\\d{2})\\b",
-          "colonnes": [{}],
-          "lignes": [
-            {"phase": "vote", "reference": "lfi", "exercice": "colonne_0:1"},
-            {"phase": "propose", "reference": "plf", "exercice": "colonne_0:2"}
-          ],
-          "une_ligne": {"ligne": 2, "sauf": {"texte": "-100(?:,0+)?\\s*%", "libelle": "\\(ancien\\)"}, "alors": 1}
-        },
-        {
-          "nom": "rap-une-ligne",
-          "sens": "RAP 2006 : une rangée par entité, exécution N-1 et N en colonnes.",
-          "document": "rap",
-          "en_tete": "execution",
-          "colonnes": [
-            {"phase": "execute", "reference": "execution", "exercice": "N-1"},
-            {"phase": "execute", "reference": "execution", "exercice": "N"}
-          ]
-        },
-        {
-          "nom": "rap-deux-lignes",
-          "sens": "RAP 2007 et après : chaque rangée sur deux lignes, prévision LFI y.c. FdC et AdP puis consommation ; N-1 et N en colonnes.",
-          "document": "rap",
-          "colonnes": [{"exercice": "N-1"}, {"exercice": "N"}],
-          "lignes": [
-            {"phase": "vote", "reference": "lfi-yc-fdc"},
-            {"phase": "execute", "reference": "execution"}
-          ],
-          "une_ligne": {"ligne": 1, "sauf": {"libelle": "\\((?:ancien|nouveau)\\)"}, "alors": 2, "ecart": true}
-        },
-        {
-          "nom": "pap-une-ligne",
-          "sens": "PAP 2006 à 2022 : une rangée par entité, LFI N-1 et PLF N en colonnes ; la colonne des fonds de concours n'est pas lue.",
-          "document": "pap",
-          "en_tete": "lfi",
-          "colonnes": [
-            {"phase": "vote", "reference": "lfi", "exercice": "N-1"},
-            {"phase": "propose", "reference": "plf", "exercice": "N"}
-          ]
-        }
-      ]
+      "titre_budgetaire": "total"
     },
     {
       "nom": "programme-et-titre",
@@ -94,123 +49,29 @@
       "niveaux": ["total"],
       "partielle": true,
       "total": "tota(?:l|ux) pour la mission",
-      "titre_budgetaire": "total",
-      "lectures": [
-        {
-          "nom": "pap-une-ligne",
-          "document": "pap",
-          "en_tete": "lfi",
-          "colonnes": [
-            {"phase": "vote", "reference": "lfi", "exercice": "N-1"},
-            {"phase": "propose", "reference": "plf", "exercice": "N"}
-          ]
-        }
-      ]
+      "titre_budgetaire": "total"
     },
     {
       "nom": "premier-euro",
-      "sens": "Justification au premier euro, « Éléments transversaux au programme » (« Éléments de synthèse du programme » depuis 2019) : les crédits d'un programme par action, titre 2 et autres titres. Elle redit la présentation par action et titre. Reconnue avant elle, par les titres au-dessus du tableau. Le programme est dans l'en-tête de page ; le total est celui du programme.",
-      "reconnaitre": {"colonne_0": "intitule de l'action|^action / sous-action$", "colonnes": "titre|autres titres",
-                      "contexte": "elements transversaux au programme|elements de synthese du programme|(?:^| )loi de finances initiale (?:credits ouverts )?consommation$"},
+      "sens": "Justification au premier euro, « Éléments transversaux au programme » (« Éléments de synthèse du programme » depuis 2019) : les crédits d'un programme par action, titre 2 et autres titres.",
+      "reconnaitre": {
+        "colonne_0": "intitule de l'action|^action / sous-action$",
+        "colonnes": "titre|autres titres",
+        "section": "elements transversaux au programme|elements de synthese du programme|(?:^| )loi de finances initiale (?:credits ouverts )?consommation$"
+      },
       "niveaux": ["total", "action", "sous_action"],
-      "programme": "en-tete-de-page",
-      "lectures": [
-        {
-          "nom": "rap-consommation",
-          "sens": "RAP 2006 : le tableau « Consommation » (le dernier titre au-dessus).",
-          "document": "rap",
-          "titre": "consommation$",
-          "colonnes": [{"phase": "execute", "reference": "execution"}]
-        },
-        {
-          "nom": "rap-ouverts",
-          "sens": "RAP 2006 : le tableau « Crédits ouverts ». Aucune phase du schéma ne le dit : aucune colonne n'est lue.",
-          "document": "rap",
-          "titre": "credits ouverts$",
-          "colonnes": []
-        },
-        {
-          "nom": "rap-lfi",
-          "sens": "RAP 2006 : le tableau « Loi de finances initiale ».",
-          "document": "rap",
-          "titre": "loi de finances initiale$",
-          "colonnes": [{"phase": "vote", "reference": "lfi"}]
-        },
-        {
-          "nom": "rap-deux-lignes",
-          "sens": "RAP 2007 et après : prévision LFI puis consommation, sur deux lignes ; les totaux par leur libellé.",
-          "document": "rap",
-          "lignes": [
-            {"phase": "vote", "reference": "lfi"},
-            {"phase": "execute", "reference": "execution"}
-          ],
-          "une_ligne": {"ligne": 1, "sauf": {"libelle": "\\((?:ancien|nouveau)\\)"}, "alors": 2, "ecart": true},
-          "totaux": {"prevu": {"phase": "vote", "reference": "lfi"}, "consomme": {"phase": "execute", "reference": "execution"}, "ouvert": null}
-        },
-        {
-          "nom": "pap-demandes",
-          "sens": "PAP : crédits demandés pour N.",
-          "document": "pap",
-          "colonnes": [{"phase": "propose", "reference": "plf", "exercice": "N"}]
-        }
-      ]
+      "programme": "en-tete-de-page"
     },
     {
       "nom": "action-et-titre",
-      "sens": "Présentation des crédits d'un programme par action (ou sous-action) et titre : le programme est dans l'en-tête de page ; AE ou CP, l'exercice et la phase sont dans l'en-tête des colonnes ou dans le titre au-dessus du tableau. Le total est celui du programme.",
+      "sens": "Présentation des crédits d'un programme par action (ou sous-action) et titre : le programme est dans l'en-tête de page ; AE ou CP, l'exercice et la phase sont dans l'en-tête des colonnes ou dans le titre au-dessus du tableau.",
       "reconnaitre": {"colonne_0": "intitule de l'action|^action / sous-action lfi", "colonnes": "titre|autres titres"},
       "niveaux": ["total", "action", "sous_action"],
-      "programme": "en-tete-de-page",
-      "lectures": [
-        {
-          "nom": "rap-deux-lignes",
-          "sens": "RAP 2007 et après : prévision LFI puis consommation, sur deux lignes ; les totaux par leur libellé (« Total des crédits prévus en LFI », « … consommés » ; « … ouverts » n'est pas lu).",
-          "document": "rap",
-          "contexte": "prevision|votes|ouverts",
-          "lignes": [
-            {"phase": "vote", "reference": "lfi"},
-            {"phase": "execute", "reference": "execution"}
-          ],
-          "une_ligne": {"ligne": 1, "sauf": {"libelle": "\\((?:ancien|nouveau)\\)"}, "alors": 2, "ecart": true},
-          "totaux": {"prevu": {"phase": "vote", "reference": "lfi"}, "consomme": {"phase": "execute", "reference": "execution"}, "ouvert": null}
-        },
-        {
-          "nom": "rap-une-ligne",
-          "sens": "RAP 2006 : la consommation seule.",
-          "document": "rap",
-          "colonnes": [{"phase": "execute", "reference": "execution"}]
-        },
-        {
-          "nom": "pap-deux-lignes",
-          "sens": "PAP 2023 et après : chaque rangée sur deux lignes, LFI N-1 puis PLF N (la légende des libellés imprime « LFI N-1 », et « PLF N » au-dessous ou sur la première rangée depuis 2025).",
-          "document": "pap",
-          "colonne_0": "\\blfi\\s+20\\d{2}\\b",
-          "lignes": [
-            {"phase": "vote", "reference": "lfi", "exercice": "N-1"},
-            {"phase": "propose", "reference": "plf", "exercice": "N"}
-          ],
-          "une_ligne": {"ligne": 2, "sauf": {"libelle": "\\(ancien\\)"}, "alors": 1}
-        },
-        {
-          "nom": "pap-votes",
-          "sens": "PAP : crédits votés en LFI N-1 (titre « … crédits votés (loi de finances initiale) »).",
-          "document": "pap",
-          "colonne_0": "intitule de l'action",
-          "titre": "votes|loi de finances initiale",
-          "colonnes": [{"phase": "vote", "reference": "lfi", "exercice": "N-1"}]
-        },
-        {
-          "nom": "pap-demandes",
-          "sens": "PAP : crédits demandés pour N.",
-          "document": "pap",
-          "colonne_0": "intitule de l'action",
-          "colonnes": [{"phase": "propose", "reference": "plf", "exercice": "N"}]
-        }
-      ]
+      "programme": "en-tete-de-page"
     },
     {
       "nom": "total-mission",
-      "sens": "RAP : le total de la mission, que la récapitulation par action n'imprime pas, lu dans la récapitulation des crédits et des emplois par programme : les rangées « Total exécution » et « Total prévision » (« Totaux d'exécution », « Totaux de prévision » en 2006 et 2007), les colonnes AE et CP de l'exercice ; « AE Loi de règlement » et l'écart entre AE LR et AE RAP (2006 à 2010) ne sont pas lues. Le PAP n'imprime pas ces rangées.",
+      "sens": "RAP : le total de la mission, que la récapitulation par action n'imprime pas, lu dans la récapitulation des crédits et des emplois par programme.",
       "reconnaitre": {"titre": ["emplois par programme"], "colonnes": ["autorisations d'engagement", "credits de paiement"]},
       "libelle": "intitule",
       "rangees": "motifs",
