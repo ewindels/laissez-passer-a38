@@ -104,7 +104,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 
 | Collection / parseur | Fonctions clés | Fichier |
 | --- | --- | --- |
-| `voies-et-moyens-t2@2021` (fiches, références, coupure de page, `trait-bas-sans-objet`, `epsilon-mal-encode`, `vm-reference-multi-articles`) | `_parse_card`, `_rows`, `_left_fields`, `side_titles`, `suite_fiche`, `parse_amount`, `parse_reference`, `split_articles`, `entity_article`, `enrichir_tableaux` | `collection/vm_t2/__init__.py` |
+| `voies-et-moyens-t2@2021` (fiches, références, coupure de page, `trait-bas-sans-objet`, `epsilon-mal-encode`, `vm-reference-multi-articles`) | `_parse_card`, `_rows`, `_left_fields`, `side_titles`, `suite_fiche`, `parse_amount`, `parse_reference`, `split_articles`, `entity_article`, `enrichir_tableaux` | `collection/vm_t2/__init__.py`, `collection/vm_t2/champs.py` |
 | `voies-et-moyens-t2@2009` (listes 2006–2019, en-têtes répétés, tables de correspondance) | `is_card_page`, `parse_page`, `_close`, `_is_header_row`, `LABELS`, `_fill`, `references_tables` | `collection/vm_t2_liste/__init__.py` |
 | `evaluations-prealables@2010` (articles, dispositif, sections LOLF, références, dépenses fiscales) | `enregistrements`, `_niveau_article`, `_article`, `_du_plan`, `_references_article`, `coherence_sommaire` | `collection/evaluations_prealables.py` |
 | `pap-rap@2006` (détection de la mission, contrôle des indicateurs, exclusion LFI/FDC, schémas crédits et indicateurs) | `enrichir_tableaux`, `_detect_mission`, `exclure_colonne_total`, `couverture`, `LECTEURS_SCHEMAS`, `appliquer_credits_par_action`, `appliquer_indicateurs_performance`, `contexte_indicateurs` | `collection/pap_rap/__init__.py`, `collection/pap_rap/credits.py`, `collection/pap_rap/indicateurs.py` |
@@ -117,7 +117,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | `totaux-tableaux`, `continuite-collection`, `pagination`, `intertitres-numerotes`, `en-tete-tableaux` | `controles.py` |
 | `coherence-sommaire`, `couverture-indicateurs` | `collection/evaluations_prealables.py`, `series/indicateurs_performance.py` |
 | Passe de collection (`continuite-collection`, `rapprochement-editions`, `CHAMPS_STABLES`, `declassed_codes`) | `rapprochements.py`, `collection/vm_t2/coherence.py` |
-| Coquilles d'office (`appliquer`, `row_path`, `coquilles`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/coherence.py`, `collection/vm_t2/__init__.py` |
+| Coquilles d'office (`appliquer`, `row_path`, `coquilles`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/coherence.py`, `collection/vm_t2/champs.py` |
 | Seuils d'admission (`SEUILS`, `statut`, `au_dessus`) et signalements (`signaler`, `signalements`, `reconnus`) | `admission.py`, `signalements.py` |
 | Outils CLI (`page`, `diff-corpus`, `regles`, `ingerer`, `build`, `resume`, `corriger`) | `outils.py`, `__main__.py` |
 
