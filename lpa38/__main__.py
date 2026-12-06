@@ -60,9 +60,9 @@ def resolve(entry, cible, champ, loaded=None):
         sys.exit(f"champ introuvable dans {cible} : {champ} ({e})")
 
 
-def _build_one(entry):
+def _build_one(entry, sans_cache=False):
     t = time.time()
-    out, meta, blocks, records, warnings = build(entry, ROOT)
+    out, meta, blocks, records, warnings = build(entry, ROOT, sans_cache=sans_cache)
     return {"id": entry["id"], "blocs": len(blocks), "enregistrements": len(records), "warnings": warnings,
             "duree": time.time() - t, "out": os.path.relpath(out, ROOT)}
 
@@ -142,15 +142,10 @@ def _print_groupes(ids, cat):
     return groupes
 
 
-def cmd_build(ids, cat, details=False):
-    """Construit les documents, en parallèle (un processus par document).
-
-    Puis la passe de collection (`rapprochements.passe`) sur les collections touchées : les contrôles
-    entre éditions et le statut de chaque édition. Sortie courte par défaut : les documents `brut` ou dont
-    le statut diffère du corpus publié (`etat-corpus.jsonl`), avec leurs contrôles non « ok » abrégés, puis
-    le compte des autres et leurs contrôles admis, et les messages des agents s'il en faut. `--details` affiche tout, document par
-    document. Rend {doc-id: (statut avant, statut après)} pour toutes les éditions des collections touchées.
-    """
+def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False):
+    """Construit les documents en parallèle, puis la passe de collection (`rapprochements.passe`) et
+    `sortie.write_package` (sauté sur build partiel sauf `--paquet`). Sortie courte par défaut (`--details`
+    pour tout afficher). Rend {doc-id: (statut avant, statut après)} pour les collections touchées."""
     t0 = time.time()
     jobs = [cat[i] for i in ids]
     if len(jobs) > 1:
@@ -160,16 +155,17 @@ def cmd_build(ids, cat, details=False):
         try:
             with concurrent.futures.ProcessPoolExecutor(max_workers=min(len(jobs), os.cpu_count() or 1),
                                                         mp_context=ctx) as ex:
-                results = list(ex.map(_build_one, jobs))
+                results = list(ex.map(_build_one, jobs, [sans_cache] * len(jobs)))
         finally:
             source.WORKERS = workers
     else:
-        results = [_build_one(j) for j in jobs]
+        results = [_build_one(j, sans_cache) for j in jobs]
     statuts = {}
     for col in sorted({cat[i]["collection"] for i in ids}):
-        statuts.update(rapprochements.passe([e for e in cat.values() if e["collection"] == col], ROOT,
-                                            load_output))
-        sortie.write_package(ROOT, col, [e for e in cat.values() if e["collection"] == col])
+        col_entries = [e for e in cat.values() if e["collection"] == col]
+        statuts.update(rapprochements.passe(col_entries, ROOT, load_output))
+        if paquet or {e["id"] for e in col_entries} <= set(ids):
+            sortie.write_package(ROOT, col, col_entries)
     ref = _statuts_ref()
     calmes, admis = collections.Counter(), {}
     for r in results:
@@ -533,11 +529,13 @@ def main(argv=None):
 
     c = cmd("build", "construit les documents dans corpus/ (en parallèle), puis la passe de collection "
             "(contrôles entre éditions, statut) ; n'affiche que les contrôles non « ok »",
-            lambda a, cat: cmd_build(sel_ids(a, cat), cat, a.details) and 0, "*")
+            lambda a, cat: cmd_build(sel_ids(a, cat), cat, a.details, a.paquet, a.sans_cache) and 0, "*")
     c.add_argument("--details", action="store_true", help="tous les contrôles et avertissements")
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     c.add_argument("--passe", action="append", metavar="nom",
                    help="seulement les documents où cette passe a agi (répétable ou séparé par virgules)")
+    c.add_argument("--paquet", action="store_true", help="réécrit les Parquet de collection même en build partiel")
+    c.add_argument("--sans-cache", action="store_true", help="ignore le cache d'extraction PDF (.cache/extraction/)")
     c = cmd("ingerer", "fait entrer des documents sans agent : catalogue (sur le modèle de l'édition "
             "construite la plus proche), construction, statut ; puis dit s'il faut un agent. "
             "Une collection : plf-{2006..2019}-vm-t2", cmd_ingerer, "+")

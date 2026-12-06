@@ -1,10 +1,13 @@
 """Construit un document du corpus : blocs, tableaux, enregistrements, Markdown, contrôles."""
 
 import collections
+import hashlib
 import json
 import os
+import pickle
 import re
 import shutil
+import sys
 
 import pymupdf
 
@@ -282,7 +285,7 @@ def controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser)
             "sig_res": sig_res, "stale": stale, "sig_lost": sig_lost}
 
 
-def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res):
+def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res, pdf_sha=None):
     """Étape 5 : écrit `document.json`, `blocs.jsonl`, les tableaux, les enregistrements, `texte.md`, `plan.json` et `controles.json`."""
     blocks, records = ext["blocks"], ext["records"]
     meta = {
@@ -299,7 +302,7 @@ def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res):
             "page_publication": entry.get("page_publication"),
             "url_pdf": entry.get("url_pdf"),
             "recupere_le": entry.get("recupere_le"),
-            "sha256": depot.sha256(src),
+            "sha256": pdf_sha or depot.sha256(src),
             "octets": os.path.getsize(src),
             "pages": doc.page_count,
             "producteur_pdf": doc.metadata.get("producer") or None,
@@ -379,17 +382,103 @@ def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res):
     return out, meta
 
 
-def build(entry, root):
+EXTRACTION_CACHE_VERSION = 1
+
+
+def _fichiers_parseur(parser):
+    """Les fichiers Python qui influencent l'étape 1 (`extraire_pdf`) pour ce parseur de collection."""
+    pkg = os.path.dirname(os.path.abspath(__file__))
+    files = [os.path.join(pkg, "build.py")]
+    for base, dirs, fns in os.walk(os.path.join(pkg, "parseur")):
+        dirs.sort()
+        files.extend(os.path.join(base, fn) for fn in sorted(fns) if fn.endswith(".py"))
+    if parser is not None:
+        if hasattr(parser, "__path__"):
+            for base, dirs, fns in os.walk(parser.__path__[0]):
+                dirs.sort()
+                files.extend(os.path.join(base, fn) for fn in sorted(fns) if fn.endswith(".py"))
+        elif getattr(parser, "__file__", None):
+            files.append(parser.__file__)
+        for v in vars(parser).values():
+            mod = sys.modules.get(getattr(v, "__module__", ""))
+            if mod and mod.__name__.startswith("lpa38.collection.") and getattr(mod, "__file__", None):
+                files.append(mod.__file__)
+    return sorted({os.path.abspath(f) for f in files if os.path.isfile(f)})
+
+
+def empreinte_parseur(parser):
+    """Empreinte SHA-256 du code qui exécute l'étape 1 (`extraire_pdf`) pour `parser`."""
+    pkg = os.path.dirname(os.path.abspath(__file__))
+    h = hashlib.sha256()
+    for p in _fichiers_parseur(parser):
+        h.update(os.path.relpath(p, pkg).replace(os.sep, "/").encode("utf-8") + b"\0")
+        with open(p, "rb") as f:
+            h.update(f.read())
+        h.update(b"\0")
+    return h.hexdigest()
+
+
+def _chemin_cache_extraction(root, pdf_sha, entry, parser):
+    payload = json.dumps({
+        "v": EXTRACTION_CACHE_VERSION,
+        "pymupdf": pymupdf.VersionBind,
+        "pdf": pdf_sha,
+        "id": entry["id"],
+        "parseur": entry.get("parseur") or "",
+        "profil": entry.get("profil"),
+        "code": empreinte_parseur(parser),
+    }, sort_keys=True, ensure_ascii=False).encode("utf-8")
+    cle = hashlib.sha256(payload).hexdigest()[:24]
+    return os.path.join(depot.main_root(root), ".cache", "extraction", f"{entry['id']}-{cle}.pkl")
+
+
+def _charger_cache_extraction(path):
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, "rb") as f:
+            return pickle.load(f)
+    except (OSError, EOFError, pickle.UnpicklingError, AttributeError, ValueError):
+        return None
+
+
+def _sauver_cache_extraction(path, data, doc_id):
+    d = os.path.dirname(path)
+    os.makedirs(d, exist_ok=True)
+    tmp = f"{path}.{os.getpid()}.tmp"
+    with open(tmp, "wb") as f:
+        pickle.dump(data, f, protocol=pickle.HIGHEST_PROTOCOL)
+    os.replace(tmp, path)
+    prefix = f"{doc_id}-"
+    for fn in os.listdir(d):
+        if fn.startswith(prefix) and fn.endswith(".pkl") and os.path.join(d, fn) != path:
+            try:
+                os.remove(os.path.join(d, fn))
+            except OSError:
+                pass
+
+
+def build(entry, root, sans_cache=False):
     """Ne lit que le PDF et la surcouche (`corrections/`, `signalements/`), jamais les autres documents :
     les contrôles entre éditions viennent après, dans la passe de collection (`rapprochements.passe`)."""
     src = depot.source_path(root, entry["fichier_local"])
+    pdf_sha = depot.sha256(src)
     pipeline.releve()  # remet le compteur à zéro
     doc = pymupdf.open(src)
     parser = collection.get(entry.get("parseur"))
 
-    ext = extraire_pdf(doc, entry, parser)
-    couv_finale = _couverture_finale(ext["blocks"], ext["page_texts"])
-    regles_res = pipeline.releve()  # avant les corrections : ce que le parseur a fait seul
+    cache_path = None if (sans_cache or os.environ.get("LPA38_SANS_CACHE")) else \
+        _chemin_cache_extraction(root, pdf_sha, entry, parser)
+    cached = _charger_cache_extraction(cache_path) if cache_path else None
+    if cached is not None:
+        ext, couv_finale, regles_etape1 = cached
+        regles_res = dict(regles_etape1)
+    else:
+        ext = extraire_pdf(doc, entry, parser)
+        couv_finale = _couverture_finale(ext["blocks"], ext["page_texts"])
+        regles_res = pipeline.releve()  # avant les corrections : ce que le parseur a fait seul
+        if cache_path:
+            _sauver_cache_extraction(cache_path, (ext, couv_finale, regles_res), entry["id"])
 
     coq, corr_res = appliquer_surcouches(ext["blocks"], ext["records"], ext["page_texts"], entry, root, parser)
     tables = structurer_tableaux(ext["blocks"], ext["records"], ext["warnings"], entry, root, parser)
@@ -397,7 +486,7 @@ def build(entry, root):
         regles_res[nom] = regles_res.get(nom, 0) + n
 
     ctl = controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser)
-    out, meta = ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res)
+    out, meta = ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res, pdf_sha=pdf_sha)
     source.flush_table_cache()
     return out, meta, ext["blocks"], ext["records"], ext["warnings"] + [
         f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in ctl["stale"]] + [

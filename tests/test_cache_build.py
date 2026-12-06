@@ -1,0 +1,172 @@
+"""Tests du cache d'extraction PDF (étape 1) et de `write_package` hors boucle unitaire."""
+
+import contextlib
+import io
+import json
+import os
+import tempfile
+import unittest
+from unittest import mock
+
+import pymupdf
+
+from lpa38 import __main__ as cli, build as mod_build, depot
+from lpa38.parseur import modele, pipeline, titres
+
+
+def _creer_pdf(path, texte="Exemple de page"):
+    doc = pymupdf.open()
+    page = doc.new_page()
+    page.insert_text((72, 72), texte)
+    doc.save(path)
+    doc.close()
+
+
+def _entree(doc_id="demo-2026", col="demo", profil=None):
+    return {
+        "id": doc_id,
+        "collection": col,
+        "titre": "Démo",
+        "emetteur": "Test",
+        "millesime": 2026,
+        "fichier_local": f"archive/{doc_id}.pdf",
+        "reutilisation": "Licence Ouverte 2.0",
+        **({"profil": profil} if profil is not None else {}),
+    }
+
+
+def _faux_extraire(compteur):
+    """Fausse étape 1 retournant une Cellule avec `.defaut` + `.cote_a_cote` et comptant une règle."""
+    def fn(doc, entry, parser):
+        compteur["n"] += 1
+        pipeline.compte("regle-synthetique-etape1", 3)
+        c_lbl = modele.Cellule("Total", morceaux=({"text": "Total", "bbox": [10, 10, 50, 20]},), cadre=(10, 10, 50, 20))
+        c_val = modele.Cellule("100 200", morceaux=({"text": "100 200", "bbox": [60, 10, 120, 20]},), cadre=(60, 10, 120, 20))
+        c_val.defaut = "deux-montants"
+        c_val.cote_a_cote = True
+        blocks = [{
+            "id": "p001-t050",
+            "page": 1,
+            "type": "tableau",
+            "bbox": [10, 50, 200, 120],
+            "tableau": {
+                "titre": "Tableau test",
+                "colonnes": ["Libellé", "Montant"],
+                "en_tetes": [["Libellé", "Montant"]],
+                "lignes": [[c_lbl, c_val]],
+                "pages": [1],
+            },
+        }]
+        return {
+            "blocks": blocks,
+            "records": [],
+            "warnings": [],
+            "coverage": [{"page": 1, "caracteres": 10, "manquants": 0, "en_trop": 0}],
+            "page_texts": {1: "Total 100 200"},
+            "styles": titres.HeadingStyles(10.0, [14.0]),
+            "offset": 0,
+            "profil_change": entry.get("profil"),
+        }
+    return fn
+
+
+class TestCacheExtraction(unittest.TestCase):
+    def test_hit_fidelite_et_invalidation(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, "archive"))
+            _creer_pdf(os.path.join(tmp, "archive", "demo-2026.pdf"))
+            entry = _entree()
+            appels = {"n": 0}
+
+            with mock.patch.object(mod_build, "extraire_pdf", side_effect=_faux_extraire(appels)), \
+                 mock.patch.dict(os.environ, {}, clear=False):
+                os.environ.pop("LPA38_SANS_CACHE", None)
+
+                # 1. Passage froid : écrit le cache et produit la sortie complète.
+                out1, _, _, _, _ = mod_build.build(entry, tmp)
+                self.assertEqual(appels["n"], 1)
+                sha1 = depot.dir_sha256(out1)
+                cache_dir = os.path.join(tmp, ".cache", "extraction")
+                pkls = [f for f in os.listdir(cache_dir) if f.endswith(".pkl")]
+                self.assertEqual(len(pkls), 1)
+
+                # 2. Passage chaud : hit du cache, sortie strictement identique (cellules .defaut/.cote_a_cote et regles).
+                out2, _, _, _, _ = mod_build.build(entry, tmp)
+                self.assertEqual(appels["n"], 1)
+                self.assertEqual(depot.dir_sha256(out2), sha1)
+
+                with open(os.path.join(out2, "controles.json")) as f:
+                    ctrl = json.load(f)
+                self.assertEqual(ctrl["regles"].get("regle-synthetique-etape1"), 3)
+                with open(os.path.join(out2, "tableaux.jsonl")) as f:
+                    tab = json.loads(f.readline())
+                self.assertEqual(tab["defauts"], [[0, 1, "deux-montants"]])
+                self.assertIsNone(tab["valeurs"][0][1])
+
+                # 3. Option sans_cache=True : contourne le cache.
+                mod_build.build(entry, tmp, sans_cache=True)
+                self.assertEqual(appels["n"], 2)
+
+                # 4. Invalidation si le profil change (et nettoyage de l'ancien pickle).
+                mod_build.build(_entree(profil={"header_margin": 50}), tmp)
+                self.assertEqual(appels["n"], 3)
+                self.assertEqual(len([f for f in os.listdir(cache_dir) if f.endswith(".pkl")]), 1)
+
+                # 5. Invalidation si l'empreinte du parseur change.
+                with mock.patch.object(mod_build, "empreinte_parseur", return_value="nouvelle-empreinte"):
+                    mod_build.build(entry, tmp)
+                self.assertEqual(appels["n"], 4)
+
+
+class TestWritePackageBuild(unittest.TestCase):
+    def test_write_package_selon_couverture_et_option(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cat = {
+                "demo-2025": _entree("demo-2025", "demo"),
+                "demo-2026": _entree("demo-2026", "demo"),
+            }
+            for doc_id in cat:
+                d = os.path.join(tmp, "corpus", "demo", doc_id)
+                os.makedirs(d)
+                with open(os.path.join(d, "document.json"), "w") as f:
+                    json.dump({"verification": {"statut": "conforme", "controles": []}}, f)
+
+            def faux_build_one(entry, sans_cache=False):
+                return {"id": entry["id"], "blocs": 1, "enregistrements": 0, "warnings": [],
+                        "duree": 0.01, "out": os.path.join("corpus", "demo", entry["id"])}
+
+            class _PoolSync:
+                def __init__(self, *a, **k):
+                    pass
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *a):
+                    return False
+
+                def map(self, fn, *iters):
+                    return [fn(*args) for args in zip(*iters)]
+
+            with mock.patch.object(cli, "ROOT", tmp), \
+                 mock.patch.object(cli, "_build_one", side_effect=faux_build_one), \
+                 mock.patch.object(cli.concurrent.futures, "ProcessPoolExecutor", _PoolSync), \
+                 mock.patch.object(cli.rapprochements, "passe", return_value={}), \
+                 mock.patch.object(cli.sortie, "write_package") as wp:
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    # Build partiel : write_package est sauté.
+                    cli.cmd_build(["demo-2026"], cat)
+                    self.assertEqual(wp.call_count, 0)
+
+                    # Build partiel avec --paquet : write_package est exécuté.
+                    cli.cmd_build(["demo-2026"], cat, paquet=True)
+                    self.assertEqual(wp.call_count, 1)
+
+                    # Build couvrant toute la collection : write_package est exécuté par défaut.
+                    cli.cmd_build(["demo-2025", "demo-2026"], cat)
+                    self.assertEqual(wp.call_count, 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
