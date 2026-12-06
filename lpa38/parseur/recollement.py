@@ -52,6 +52,7 @@ def merge_tables_across_pages(prev_items, items):
         all(sorted(x.split()) == sorted(y.split()) or _cle(x) == _cle(y) for x, y in zip(a, b))
         or (any(a) and " ".join(x for x in a if x) == " ".join(y for y in b if y))
         or (any(a) and _cle(a[0]) == _cle(b[0]) and sorted(" ".join(a).split()) == sorted(" ".join(b).split()))))
+    saved = None
     if width(pt) != width(ct):
         # une colonne entièrement vide (artefact de grille) sur une des deux pages empêche le recollement
         keep = lambda t: [j for j in range(width(t)) if any(r[j] for r in t["en_tetes"] + t["lignes"] if j < len(r))]
@@ -60,8 +61,16 @@ def merge_tables_across_pages(prev_items, items):
             return items
         pcols = [pt["colonnes"][j] for j in kp if j < len(pt["colonnes"])]
         ccols = [ct["colonnes"][j] for j in kc if j < len(ct["colonnes"])]
-        if ct["en_tetes"] and not (pcols and same_cols(ccols, pcols)):
+        prefix_col0 = (
+            len(pcols) == len(ccols) > 1 and pcols[0] and ccols[0]
+            and same_cols(ccols[1:], pcols[1:])
+            and (_serre(pcols[0]).startswith(_serre(ccols[0]))
+                 or _serre(ccols[0]).startswith(_serre(pcols[0])))
+        )
+        if ct["en_tetes"] and not (pcols and (same_cols(ccols, pcols) or prefix_col0)):
             return items
+        saved = ((pt["en_tetes"], pt["lignes"], pt["colonnes"]),
+                 (ct["en_tetes"], ct["lignes"], ct["colonnes"]))
         for t, ks in ((pt, kp), (ct, kc)):
             t["en_tetes"] = [[r[j] if j < len(r) else "" for j in ks] for r in t["en_tetes"]]
             t["lignes"] = [[r[j] if j < len(r) else "" for j in ks] for r in t["lignes"]]
@@ -126,6 +135,8 @@ def merge_tables_across_pages(prev_items, items):
     if ct["en_tetes"] and not same_head:
         # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un.
         if not is_continuation_row(ct["en_tetes"][0]):
+            if saved is not None:
+                (pt["en_tetes"], pt["lignes"], pt["colonnes"]), (ct["en_tetes"], ct["lignes"], ct["colonnes"]) = saved
             return items
         rows = ct["en_tetes"] + rows
         compte("faux-entete-suite-de-cellule")

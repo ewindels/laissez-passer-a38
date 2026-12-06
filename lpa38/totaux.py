@@ -426,6 +426,8 @@ def calculs(tables, k, exclure_colonne=None):
                         cands.append(("total-precedent-et-detail", here([prev, seg[0]]), 2))
                     if len(seg) >= 2 and _sous_total(rows, seg, side_cols, points):
                         cands.append(("total-precedent-et-dernier-sous-total", here([prev, seg[-1]]), 2))
+                if len(seg) >= 3 and _sous_total(rows, seg, side_cols, points) and any(value(rows[seg[0]][c], points) is not None for c in side_cols if c < len(rows[seg[0]])):
+                    cands.append(("mouvements-entre-initial-et-total", here(seg[1:-1]), 1))
                 if len(seg) >= 4:
                     cands.extend(("nomenclature-a-niveaux-complets", here(seg), 4, d, None) for d in (2, 3))
                 if (mate := _mate(rows, i, seg, side_cols, points)) is not None:

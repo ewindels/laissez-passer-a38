@@ -1029,6 +1029,58 @@ class TestSommeMission(unittest.TestCase):
         self.assertIsNotNone(hs.minor_level([ln("1.3.4. Autres juridictions : délits (dont mineurs)", 8.0)]))
         self.assertIsNone(hs.minor_level([ln("3.4.2. Effets positifs ............ 41", 8.0)]))
 
+    def test_recollement_colonnes_vides_et_mouvements_credits(self):
+        """Recollement multipage avec colonnes vides + légende en ligne 0, et total de mouvements
+        entre solde initial et total final implicite."""
+        from lpa38.parseur.recollement import merge_tables_across_pages
+        from lpa38.totaux import calculs
+
+        # 1. Colonnes vides différentes + suite d'en-tête « hors CAS Pensions » en ligne 0 sur la page 2
+        prev = [{"type": "tableau", "page": 189, "bbox": [40, 650, 540, 780], "tableau": {
+            "colonnes": ["", "Principaux facteurs hors CAS Pensions", "", "(en M€)"],
+            "en_tetes": [["", "Principaux facteurs", "", "(en M€)"], ["", "hors CAS Pensions", "", ""]],
+            "lignes": [["", "Socle", "", "300,0"]],
+        }}]
+        cur = [{"type": "tableau", "page": 190, "bbox": [40, 113, 540, 260], "tableau": {
+            "colonnes": ["Principaux facteurs", "", "(en M€)"],
+            "en_tetes": [["Principaux facteurs", "", "(en M€)"]],
+            "lignes": [["hors CAS Pensions", "", ""], ["Autres", "", "15,2"], ["Total", "", "315,2"]],
+        }}]
+        self.assertEqual(merge_tables_across_pages(prev, cur), [])
+        self.assertEqual(prev[0]["tableau"]["colonnes"], ["Principaux facteurs hors CAS Pensions", "(en M€)"])
+        self.assertEqual(len(prev[0]["tableau"]["lignes"]), 3)
+
+        # 2. Pas de mutation si le préfixe coïncide mais que la ligne 0 ne complète pas l'en-tête
+        cur_bad = [{"type": "tableau", "page": 190, "bbox": [40, 113, 540, 260], "tableau": {
+            "colonnes": ["Principaux facteurs", "", "(en M€)"],
+            "en_tetes": [["Principaux facteurs", "", "(en M€)"]],
+            "lignes": [["Autre texte", "", "10,0"]],
+        }}]
+        prev_bad = [{"type": "tableau", "page": 189, "bbox": [40, 650, 540, 780], "tableau": {
+            "colonnes": ["", "Principaux facteurs hors CAS Pensions", "", "(en M€)"],
+            "en_tetes": [["", "Principaux facteurs hors CAS Pensions", "", "(en M€)"]],
+            "lignes": [["", "Socle", "", "300,0"]],
+        }}]
+        self.assertEqual(len(merge_tables_across_pages(prev_bad, cur_bad)), 1)
+        self.assertEqual(len(prev_bad[0]["tableau"]["colonnes"]), 4)
+
+        # 3. Total mouvements entre montant initial (ligne 0) et crédits ouverts (ligne 3)
+        t_mvt = {"page": 93, "tableau": {
+            "colonnes": ["Objet", "Titre 2 AE/CP", "Hors titre 2 AE"],
+            "lignes": [
+                ["Montant initial LFI 2007", "1 000", "2 000"],
+                ["Décrets de virement", "150", "300"],
+                ["Décrets de transfert", "-50", "-100"],
+                ["Crédits ouverts 2007", "1 100", "2 200"],
+                ["Total mouvements sur crédits ouverts", "100", "200"],
+            ],
+        }}
+        cs = calculs([t_mvt], 0)
+        self.assertEqual(len(cs), 1)
+        self.assertEqual(cs[0]["lecture"], "mouvements-entre-initial-et-total")
+        self.assertEqual([t[1] for t in cs[0]["termes"]], [1, 2])
+        self.assertEqual(cs[0]["colonnes"], [1, 2])
+
 
 if __name__ == "__main__":
     unittest.main()
