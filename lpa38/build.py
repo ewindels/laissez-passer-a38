@@ -249,7 +249,8 @@ def controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser)
         if defauts:
             b["tableau"]["defauts"] = defauts
         for i, j, d in defauts:
-            if d == "deux-montants" and deux_montants_lus(b["tableau"]["lignes"][i][j]):
+            c = b["tableau"]["lignes"][i][j]
+            if d == "deux-montants" and (deux_montants_lus(c) or getattr(c, "cote_a_cote", False)):
                 b["tableau"]["valeurs"][i][j] = None
     checks.append(tot_check)
     titres_check, titres_mesure = controles.intertitres_numerotes(blocks)

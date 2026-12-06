@@ -4,7 +4,7 @@ import re
 
 from .pipeline import compte
 from .texte import TERMINAL, join_rich, union
-from .titres import MAX_HEADING_CHARS, MAX_HEADING_LINES, MAX_LONG_HEADING_CHARS, MAX_LONG_HEADING_LINES
+from .titres import MAX_HEADING_CHARS, MAX_HEADING_LINES, MAX_LONG_HEADING_CHARS, MAX_LONG_HEADING_LINES, rows
 
 
 BULLETS = {"•", "▪", "◦", "", "", "■", "□", "➢", "►"}
@@ -76,6 +76,24 @@ def block_items(lines, styles, page_height):
             if len(lines) > MAX_HEADING_LINES or len(b["texte"]) > MAX_HEADING_CHARS:
                 compte("titre-long")
             return [b]
+    k = next((i for i, l in enumerate(lines) if not styles.is_heading_line(l)), 0)
+    if (0 < k < len(lines) and rows(lines[:k]) <= MAX_HEADING_LINES
+            and lines[k]["bbox"][1] - lines[k - 1]["bbox"][1] > 2
+            and not amount_row(lines[:k])
+            and (styles.minor_level(lines[k:]) or styles.minor_prefix(lines[k:]))):
+        if lines[k - 1]["text"].rstrip().endswith("."):
+            compte("titre-avant-intertitre")
+            return [text_block("paragraphe", lines[:k])] + block_items(lines[k:], styles, page_height)
+        groups = [[lines[0]]]
+        for ln in lines[1:k]:
+            if styles.level(ln) != styles.level(groups[-1][0]):
+                groups.append([ln])
+            else:
+                groups[-1].append(ln)
+        head = [b for g in groups for b in block_items(g, styles, page_height)]
+        if all(b["type"] == "titre" for b in head):
+            compte("titre-avant-intertitre")
+            return head + block_items(lines[k:], styles, page_height)
     minor = styles.minor_level(lines)
     if minor:
         b = text_block("titre", lines, niveau=minor)
@@ -190,6 +208,14 @@ def merge_within_page(body):
             compte("titre-recolle")
             prev["bbox"] = union([prev["bbox"], b["bbox"]])
             continue
+        if (prev is not None and prev["type"] == "paragraphe" and b["type"] == "titre"
+                and len(prev["texte"]) <= MAX_HEADING_CHARS
+                and not prev["texte"].rstrip().endswith(TERMINAL)):
+            m = re.match(r"^(\d{1,2})\.\s+[A-ZÀÂÇÉÈÊÎÔÛ]", prev["texte"])
+            if m and re.match(rf"^{m.group(1)}\.1(?:\.|\s)", b["texte"]):
+                out[-1] = {"type": "titre", "texte": prev["texte"], "bbox": prev["bbox"],
+                           "niveau": max(1, b["niveau"] - 1)}
+                compte("intertitre-parent-de-sous-section")
         out.append(b)
     return out
 

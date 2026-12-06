@@ -20,7 +20,7 @@ import os
 import statistics
 from collections import Counter, defaultdict
 
-from ..parseur.texte import deux_montants_lus, norm_text, slug  # noqa: F401 (réexportés pour les constructeurs de séries)
+from ..parseur.texte import deux_montants_lus, norm_text, parse_nombre, slug  # noqa: F401 (réexportés pour les constructeurs de séries)
 
 ENTITES = "entites.jsonl"
 OCTETS = "entites.octets.json"  # {clé: [debut, fin]} : ce que lit le Worker
@@ -205,7 +205,9 @@ def tableaux(doc_path, garder, avant=False):
         tabs = [t for t in (json.loads(l) for l in f if l.strip()) if garder(t)]
     for t in tabs:
         for i, j, d in t.get("defauts", ()):
-            if d == "deux-montants" and deux_montants_lus(t["lignes"][i][j]):
+            raw = t["lignes"][i][j]
+            if d == "deux-montants" and (deux_montants_lus(raw)
+                    or t.get("valeurs") and t["valeurs"][i][j] is None and parse_nombre(raw) is not None):
                 t["lignes"][i][j] = ""
     if not avant:
         return tabs

@@ -289,9 +289,11 @@ def labelled_rows(lines, cols, present=None):
     return _pair_labels_to_levels(labels, values, levels, cols, head)
 
 
+def _may_split_line(l):
+    return not is_value(clean_cell(l["text"])) or "  " in l["text"].strip()
+
 def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
-    """Montants de colonnes voisines sans filet vertical fondus dans une cellule suivie de cellules
-    vides : chacun retrouve sa colonne."""
+    """Montants de colonnes voisines sans filet vertical fondus dans une cellule suivie de vides."""
     if not ls or "" not in r:
         return r
     nr, changed = list(r), False
@@ -306,7 +308,7 @@ def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
                 parts = []
                 for l in sub:
                     b = l["bbox"]
-                    if not is_value(clean_cell(l["text"])) and any(b[0] + 1 < cols[c] < b[2] - 1 for c in range(k, m + 1)):
+                    if _may_split_line(l) and any(b[0] + 1 < cols[c] < b[2] - 1 for c in range(k, m + 1)):
                         parts.extend(split_line_by_cols(page, l, cols[k:m + 1]))
                     elif b[0] >= cols[k] - 2 and cols[k] - 2 <= mid_x(l) < cols[m] + 2:
                         parts.append(l)
@@ -345,7 +347,7 @@ def _unmerge_numbers(r, ls, cols, page=None, start_col=0):
             if nr[c] and not nr[c - 1]:
                 cross = [l for l in ls if l["bbox"][0] + 1 < cols[c] < l["bbox"][2] - 1
                          and l["bbox"][0] >= cols[c - 1] - 2 and l["bbox"][2] <= cols[c + 1] + 2]
-                if len(cross) == 1 and not is_value(clean_cell(cross[0]["text"])):
+                if len(cross) == 1 and _may_split_line(cross[0]):
                     pcs = split_line_by_cols(page, cross[0], [cols[c - 1] - 2, cols[c], cols[c + 1] + 2], tol=0.0)
                     if len(pcs) == 2:
                         left, right = clean_cell(pcs[0]["text"]), clean_cell(pcs[1]["text"])
@@ -454,7 +456,7 @@ def split_stacked(t, rows, body_lines, page=None, right=None):
         out_ls = []
         for l in ls:
             b = l["bbox"]
-            if not is_value(clean_cell(l["text"])) and any(b[0] + 1 < cols[c] < b[2] - 1 for c in range(1, len(cols) - 1)):
+            if _may_split_line(l) and any(b[0] + 1 < cols[c] < b[2] - 1 for c in range(1, len(cols) - 1)):
                 pieces = split_line_by_cols(page, l, cols)
                 if len(pieces) >= 2 and any(is_value(clean_cell(p["text"])) for p in pieces):
                     out_ls += pieces

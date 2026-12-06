@@ -158,6 +158,21 @@ def set_notes(t):
     t["lignes"] = keep
 
 
+def _deux_montants_horizontaux(c, ms):
+    """Vrai si deux morceaux chiffrés de la cellule sont imprimés côte à côte sur une même ligne,
+    séparés par un blanc trop large pour une espace de millier (deux colonnes lues en une)."""
+    n_c = len(re.sub(r"\s+", "", c))
+    vals = sorted((m for m in ms if is_value(m["text"])), key=lambda m: (round(m["bbox"][1] / 3), m["bbox"][0]))
+    for a, b in zip(vals, vals[1:]):
+        if abs(a["bbox"][1] - b["bbox"][1]) <= 2:
+            size = a.get("size") or (a["bbox"][3] - a["bbox"][1])
+            ta, tb = " ".join(a["text"].split()), " ".join(b["text"].split())
+            if (b["bbox"][0] - a["bbox"][2] >= max(6.0, 1.2 * size)
+                    and ta in c and tb in c and n_c >= len(re.sub(r"\s+", "", ta + tb))):
+                return True
+    return False
+
+
 def defauts_grille(rows, rect, body_lines):
     """Ce que les morceaux des cellules disent de l'extraction, compté sans rien changer :
     - `invariant-ligne-non-lue` : une ligne du PDF dans le cadre du tableau n'est dans aucune cellule ;
@@ -180,10 +195,15 @@ def defauts_grille(rows, rect, body_lines):
     compte("invariant-texte-hors-morceaux", sum(
         1 for c in cells if morceaux(c) and chars(c) != chars("".join(m["text"] for m in morceaux(c)))))
     for c in cells:
-        if len({round(m["bbox"][1]) for m in morceaux(c) if is_value(m["text"])}) >= 2:
+        ms = morceaux(c)
+        if len({round(m["bbox"][1]) for m in ms if is_value(m["text"])}) >= 2:
             c.defaut = "deux-montants"
             compte("invariant-deux-montants")
-        elif morceaux(c) and deux_montants_lus(c):
+        elif _deux_montants_horizontaux(c, ms):
+            c.defaut = "deux-montants"
+            c.cote_a_cote = True
+            compte("invariant-deux-montants-groupes")
+        elif ms and deux_montants_lus(c):
             c.defaut = "deux-montants"
             compte("invariant-deux-montants-groupes")
     for j in range(max((len(r) for r in rows), default=0)):

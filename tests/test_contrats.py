@@ -428,6 +428,95 @@ class TestTableauxRangees(unittest.TestCase):
         self.assertEqual(str(rows[2][3]), "1 469 580 000")
         self.assertEqual(str(rows[1][4]), "")
 
+    def test_defauts_grille_deux_montants_horizontaux(self):
+        """Deux montants côte à côte dans deux morceaux sur une même ligne sont marqués
+        `deux-montants` (`cote_a_cote`), pas un vrai montant de quatre groupes ni une cellule dont
+        le texte ne porte qu'un seul des morceaux."""
+        from lpa38.parseur.modele import Cellule
+        from lpa38.parseur.tableaux import defauts_grille
+
+        m_a = self._ligne(447.5, 394.4, 462.7, 399.3, "498 600")
+        m_b = self._ligne(482.0, 394.4, 497.2, 399.3, "448 700")
+        m_seul = self._ligne(447.5, 406.0, 490.0, 411.0, "101 272 586 113")
+        m_voisin = self._ligne(437.9, 418.0, 451.4, 424.0, "0   ")
+        m_val = self._ligne(501.1, 418.0, 511.5, 424.0, "344")
+        c_deux = Cellule("498 600 448 700", [m_a, m_b])
+        c_un = Cellule("101 272 586 113", [m_seul])
+        c_partiel = Cellule("344", [m_voisin, m_val])
+        defauts_grille([[c_deux], [c_un], [c_partiel]], (400, 390, 520, 430), [m_a, m_b, m_seul, m_voisin, m_val])
+        self.assertEqual(getattr(c_deux, "defaut", None), "deux-montants")
+        self.assertTrue(getattr(c_deux, "cote_a_cote", False))
+        self.assertIsNone(getattr(c_un, "defaut", None))
+        self.assertIsNone(getattr(c_partiel, "defaut", None))
+
+    def test_may_split_line_deux_montants_espaces(self):
+        """Une ligne traversant une limite de colonne avec deux montants séparés par plusieurs
+        espaces peut être coupée même si elle ressemble à un nombre de quatre groupes."""
+        from lpa38.parseur.passes.tableaux_rangees import _may_split_line
+
+        self.assertTrue(_may_split_line({"text": "   178 712          178 712   "}))
+        self.assertFalse(_may_split_line({"text": "  1 234 567  "}))
+
+
+class TestIntertitresPlan(unittest.TestCase):
+    @staticmethod
+    def _ln(y, text, size=9.0, bold=False, italic=False, underlined=False):
+        return {
+            "text": text,
+            "bbox": [40.0, y, 400.0, y + 10.0],
+            "size": size,
+            "bold": bold,
+            "italic": italic,
+            "colored": False,
+            "underlined": underlined,
+            "spans": [{"t": text, "b": bold, "i": italic, "sup": False, "size": size, "color": 0}],
+        }
+
+    def test_intertitres_soulignes_et_colles(self):
+        from lpa38.parseur.blocs import block_items, merge_within_page
+        from lpa38.parseur.titres import HeadingStyles
+
+        styles = HeadingStyles(body=9.0, sizes=[12.0, 10.0, 9.0])
+        # Ponctuation finale non soulignée sur un intertitre souligné
+        lns = [
+            self._ln(100, "6.3 Modalités de suivi", underlined=True),
+            self._ln(100, "  : ", underlined=False),
+        ]
+        self.assertIsNotNone(styles.minor_level(lns))
+
+        # Intertitre souligné collé à sa sous-section numérotée
+        lns = [
+            self._ln(120, "4.1. Évaluation des conséquences", underlined=True),
+            self._ln(132, "4.1.1. Incidences micro-économiques"),
+        ]
+        blocs = block_items(lns, styles, 842.0)
+        self.assertEqual([b["type"] for b in blocs], ["titre", "titre"])
+
+        # Titre en gras collé à son sous-titre souligné
+        lns = [
+            self._ln(150, "1. Diagnostic des difficultés", bold=True),
+            self._ln(162, "1.1 Situation actuelle", underlined=True),
+        ]
+        blocs = block_items(lns, styles, 842.0)
+        self.assertEqual([b["type"] for b in blocs], ["titre", "titre"])
+
+        # Phrase en gras finie par un point collée à un intertitre italique : reste paragraphe
+        lns = [
+            self._ln(180, "Ils peuvent être imposés sur ces revenus.", bold=True),
+            self._ln(192, "4.1.3 Incidences sociales", italic=True),
+        ]
+        blocs = block_items(lns, styles, 842.0)
+        self.assertEqual([b["type"] for b in blocs], ["paragraphe", "titre"])
+
+        # Intertitre parent « 1. … » en romain juste avant « 1.1 … »
+        body = [
+            {"type": "paragraphe", "texte": "1. Diagnostic des difficultés", "bbox": [40, 210, 350, 220]},
+            {"type": "titre", "niveau": 5, "texte": "1.1 Situation actuelle", "bbox": [40, 225, 130, 235]},
+        ]
+        merged = merge_within_page(body)
+        self.assertEqual([b["type"] for b in merged], ["titre", "titre"])
+        self.assertEqual(merged[0]["niveau"], 4)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -120,7 +120,8 @@ class HeadingStyles:
             return None
         # une phrase soulignée pour l'insister (finie par un point, sans numéro) reste du texte
         sentence = lines[-1]["text"].rstrip().endswith(".") and not re.match(r"^(\d|[a-z]\W)", first)
-        if all(l.get("underlined") for l in lines) and not sentence:
+        words = [l for l in lines if any(c.isalnum() for c in l["text"])]
+        if words and all(l.get("underlined") for l in words) and not sentence:
             return min(6, len(self.sizes) + 1)
         # numéroté sur deux rangs ou plus : en italique, ou en romain suivi d'une majuscule
         # sans ponctuation finale ni deux-points (un alinéa de loi « 3.1.2.2 Au deuxième alinéa,
@@ -154,7 +155,7 @@ class HeadingStyles:
             level = self.minor_level(lines[:k])
             if not level:
                 continue
-            if re.match(r"[A-ZÀÂÇÉÈÊÎÔÛ«]", lines[k]["text"].strip()):
+            if re.match(r"[A-ZÀÂÇÉÈÊÎÔÛ«]", lines[k]["text"].strip()) or self.minor_level(lines[k:]):
                 return k, level
             if rows(lines[k:]) == 1:
                 return len(lines), level
