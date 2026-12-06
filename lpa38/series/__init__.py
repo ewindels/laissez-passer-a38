@@ -20,8 +20,7 @@ import os
 import statistics
 from collections import Counter, defaultdict
 
-from ..parseur.tableaux import deux_montants_lus
-from ..parseur.texte import norm_text, slug  # noqa: F401 (réexportés pour les constructeurs de séries)
+from ..parseur.texte import deux_montants_lus, norm_text, slug  # noqa: F401 (réexportés pour les constructeurs de séries)
 
 ENTITES = "entites.jsonl"
 OCTETS = "entites.octets.json"  # {clé: [debut, fin]} : ce que lit le Worker

@@ -31,7 +31,6 @@ import os
 import re
 from collections import Counter, defaultdict
 
-from ..collection import pap_rap
 from ..parseur.texte import norm_text, parse_nombre
 from .. import schemas, series
 
@@ -42,6 +41,7 @@ REFERENTIEL = "referentiels/entites/correspondances-credits-budgetaires.json"
 LISTES = ("changements_perimetre", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
 _MONTANT_FIN_RE = re.compile(r"^(.*\S)\s+(\d{1,3}(?:\.\d{3})+|\d{1,3}(?:[\s\u00a0\u202f]\d{3})+)$")
 _CODE_ACTION_RE = re.compile(r"^(\d{2})\s*(?:[–\-:]\s*|\s+)(.+)$")
+_PROG_RE = re.compile(r"^\s*programme\s+(?:n°\s*)?(\d{3})\b\s*(?:[:–\-]\s*)?(.*)$", re.I)
 
 _ANNOT_LIBELLE_RE = re.compile(
     r"\s*\((?:ancien|nouveau|supprim[ée]|libell[ée]\s+modifi[ée]|cr[ée][ée]e?)\)\s*",
@@ -124,7 +124,7 @@ def _secours_actions(tabs, doc_id, mission, annee, progs):
     out, vus = [], set()
     for t, avant in tabs:
         titres = [" ".join(b.get("texte", "").split()) for b in avant if b["type"] == "titre"]
-        prog = next((f"P{m.group(1)}" for x in reversed(titres) if (m := pap_rap.PROG_RE.match(x)) and len(x) < 200),
+        prog = next((f"P{m.group(1)}" for x in reversed(titres) if (m := _PROG_RE.match(x)) and len(x) < 200),
                     None)
         if prog not in progs or prog in vus or not titres \
                 or "presentation par action des credits demandes" not in schemas.norm(titres[-1]):

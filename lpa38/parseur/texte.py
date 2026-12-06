@@ -47,6 +47,8 @@ NUM_FR = re.compile(r"^[-−–+]?\s?\d{1,3}(?:[ \u00a0\u202f]\d{3})*(?:,\d+)?$|
 NUM_POINTS = re.compile(r"^[-−–+]?\s?\d{1,3}(?:\.\d{3}){2,}$")  # milliers séparés par des points
 NUM_POINT = re.compile(r"^[-−–+]?\s?[1-9]\d{0,2}\.\d{3}$")  # « 340.289 » : milliers ou décimale, selon le tableau
 NUM_DOT_DEC = re.compile(r"^[-−–+]?\s?\d+\.\d{1,2}$")  # « 12.5 » : décimale avec point
+VALUE = re.compile(r"^[-+–]?\s*(\d{1,3}(?:[ \u202f\xa0]\d{3})+|\d+)(?:[,.]\d+)?\s*(%|M€|Md€|€)?$")
+UN_MONTANT = re.compile(r"[+-]?\d{1,3}(?:[ \u00a0\u202f]\d{3})*")
 
 
 def parse_nombre(cell, points=False, point_decimal=False):
@@ -62,6 +64,36 @@ def parse_nombre(cell, points=False, point_decimal=False):
         return None
     c = c.replace("−", "-").replace("–", "-")
     return float(re.sub(r"[\s\u00a0\u202f]", "", c).replace(",", "."))
+
+
+def deux_montants_lus(cell, colles=False):
+    """Deux montants côte à côte lus comme un seul nombre (« 622 723 215 676 589 340 ») : cinq groupes de chiffres
+    séparés par des espaces ou plus, quand aucun montant des documents n'atteint 10^12. Avec `colles=True`,
+    reconnaît aussi deux montants juxtaposés qui ne forment pas un seul nombre (« 0 3 088 167 542 »)."""
+    m = VALUE.match((cell or "").strip())
+    if m and len(re.split(r"[ \u202f\xa0]", m.group(1))) >= 5:
+        return True
+    if colles:
+        s = " ".join((cell or "").split())
+        if s and not UN_MONTANT.fullmatch(s):
+            a, _, b = s.partition(" ")
+            return bool(UN_MONTANT.fullmatch(a) and UN_MONTANT.fullmatch(b))
+    return False
+
+
+def etat_cellule(raw):
+    """État d'une cellule non chiffrée : `epsilon`, `non-chiffre`, `non-disponible`, `sans-objet` ou `autre`."""
+    r = (raw or "").replace("\u202f", " ").replace("\xa0", " ").strip()
+    low = r.lower()
+    if r in ("ε", "-ε", "đ"):
+        return "epsilon"
+    if low in ("nc", "-nc", "n.c."):
+        return "non-chiffre"
+    if low in ("nd", "n.d.", "-nd"):
+        return "non-disponible"
+    if r in ("-", "–", "—", "_", ""):
+        return "sans-objet"
+    return "autre"
 
 
 ADVERBES_LATINS = (

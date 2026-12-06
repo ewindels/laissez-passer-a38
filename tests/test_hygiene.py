@@ -34,14 +34,10 @@ INTERDITS_PARSEUR = (
 )
 
 # Couplages hérités dans `lpa38/series/` (liste décroissante).
-EXCEPTIONS_FRONTIERES_SERIES = {
-    ("lpa38/series/__init__.py", "lpa38.parseur.tableaux"),       # À retirer dans #15
-    ("lpa38/series/credits_budgetaires.py", "lpa38.collection.pap_rap"),  # À retirer dans #15
-    ("lpa38/series/indicateurs.py", "lpa38.collection.vm_t2"),    # À retirer dans #15
-}
+EXCEPTIONS_FRONTIERES_SERIES = set()
 
 EXCEPTIONS_BLOCS_SERIES = {
-    "lpa38/series/__init__.py",  # À retirer dans #15
+    "lpa38/series/__init__.py",  # `tableaux(..., avant=True)` lit `blocs.jsonl` pour les preuves et le secours PAP 2006
 }
 
 

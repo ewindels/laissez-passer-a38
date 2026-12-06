@@ -3,11 +3,12 @@
 import inspect
 import unittest
 
-from lpa38 import collection, corrections, series
-from lpa38.collection import vm_t1, vm_t2
-from lpa38.parseur.tableaux import deux_montants_lus
+from lpa38 import collection, coquilles, corrections, markdown, rapprochements, series, totaux
+from lpa38.collection import pap_rap, vm_t1, vm_t2
 from lpa38.parseur.texte import (
     ADVERBE_LATIN_RE,
+    deux_montants_lus,
+    etat_cellule,
     norm,
     norm_cgi,
     norm_cibs,
@@ -69,6 +70,15 @@ class TestTexteEtNombres(unittest.TestCase):
         self.assertTrue(deux_montants_lus("0 3 088 167 542", colles=True))
         self.assertFalse(deux_montants_lus("3 088 167 542", colles=True))
 
+    def test_etat_cellule(self):
+        self.assertEqual(etat_cellule("ε"), "epsilon")
+        self.assertEqual(etat_cellule("đ"), "epsilon")
+        self.assertEqual(etat_cellule("n.c."), "non-chiffre")
+        self.assertEqual(etat_cellule("nd"), "non-disponible")
+        self.assertEqual(etat_cellule("–"), "sans-objet")
+        self.assertEqual(etat_cellule("_"), "sans-objet")
+        self.assertEqual(etat_cellule("texte"), "autre")
+
 
 class TestCorrectionsPath(unittest.TestCase):
     def test_get_et_set_path_valeurs_par_cle(self):
@@ -129,6 +139,72 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
         self.assertEqual(a["type"], "rupture-intitule")
         self.assertEqual(a["constat"], "constat")
         self.assertEqual(a["similarite"], 0.3)
+
+
+class TestReglesCollectionsEtFrontmatter(unittest.TestCase):
+    def test_coquilles_zero_de_tete_dans_vm_t2_seulement(self):
+        blocks = [{"id": "p001-t010", "type": "tableau", "tableau": {
+            "colonnes": ["Numéro", "Intitulé", "2025"],
+            "lignes": [["40101", "Mesure test", "12"]],
+        }}]
+        records = [{"numero": "040101"}]
+        self.assertEqual(coquilles.find(blocks, records), [])
+        props = coquilles.find(blocks, records, extra=vm_t2.coquilles)
+        self.assertEqual(len(props), 1)
+        self.assertEqual(props[0]["type"], "zero-de-tete")
+        self.assertEqual(props[0]["apres"], "040101")
+
+    def test_declassements_dans_vm_t2_et_exclusions_rapprochements(self):
+        blocks = [
+            {"id": "p001-y010", "type": "titre", "niveau": 2, "texte": "Déclassements"},
+            {"id": "p001-y020", "type": "paragraphe", "texte": "Mesure 110201 sortie."},
+            {"id": "p001-y030", "type": "titre", "niveau": 2, "texte": "Classements"},
+            {"id": "p001-y040", "type": "paragraphe", "texte": "Mesure 110202 classée."},
+        ]
+        self.assertEqual(vm_t2.declassed_codes(blocks), {"110201"})
+        voisins = {
+            "edition-precedente": {"id": "p-1", "millesime": 2024, "fiches": {"110201": {"numero": "110201"}}},
+            "edition-suivante": {"id": "p+1", "millesime": 2026, "fiches": {"110201": {"numero": "110201"}}},
+        }
+        champs = {"intitule": lambda r, _: r.get("intitule")}
+        chk_sans, det_sans = rapprochements.rapprochement_editions(
+            {"id": "p0", "millesime": 2025}, [{"numero": "999999"}], blocks, voisins, champs
+        )
+        self.assertEqual(chk_sans["resultat"], "avertissement")
+        self.assertEqual([e["numero"] for e in det_sans["fiches_absentes"]], ["110201"])
+        chk_avec, det_avec = rapprochements.rapprochement_editions(
+            {"id": "p0", "millesime": 2025}, [{"numero": "999999"}], blocks, voisins, champs,
+            exclusions=vm_t2.declassed_codes,
+        )
+        self.assertEqual(chk_avec["resultat"], "ok")
+        self.assertEqual(det_avec["declassees"], ["110201"])
+
+    def test_exclure_colonne_total_pap_rap(self):
+        self.assertTrue(pap_rap.exclure_colonne_total("Totaux des AE prévues en LFI", "LFI y.c. FDC", ""))
+        self.assertFalse(pap_rap.exclure_colonne_total("Totaux des AE prévues en LFI y.c. FDC", "LFI y.c. FDC", ""))
+        tables = [{"id": "p001-t010", "page": 1, "tableau": {
+            "colonnes": ["Action", "LFI", "LFI y.c. FDC"],
+            "lignes": [["Action 1", "10", "15"], ["Action 2", "20", "25"],
+                       ["Total des AE prévues en LFI", "30", "30"]],
+        }}]
+        cols_tous = [c for calc in totaux.calculs(tables, 0) for c in calc["colonnes"]]
+        cols_excl = [c for calc in totaux.calculs(tables, 0, exclure_colonne=pap_rap.exclure_colonne_total)
+                     for c in calc["colonnes"]]
+        self.assertEqual(cols_tous, [1, 2])
+        self.assertEqual(cols_excl, [1])
+
+    def test_update_frontmatter_sans_regex(self):
+        meta = {
+            "id": "doc-1", "titre": "Titre", "sous_titre": None, "emetteur": "État",
+            "millesime": 2025, "provenance": {"url_pdf": "https://ex", "sha256": "abc"},
+            "verification": {"statut": "brut"},
+        }
+        md, _ = markdown.render_markdown(meta, [{"id": "p001-y010", "page": 1, "type": "paragraphe", "texte": "statut: intact"}])
+        meta["verification"]["statut"] = "conforme"
+        updated = markdown.update_frontmatter(md, meta)
+        self.assertIn('statut: "conforme"', updated)
+        self.assertIn("statut: intact", updated)
+        self.assertEqual(updated, markdown.render_markdown(meta, [{"id": "p001-y010", "page": 1, "type": "paragraphe", "texte": "statut: intact"}])[0])
 
 
 if __name__ == "__main__":

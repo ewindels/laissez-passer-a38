@@ -29,7 +29,7 @@ import re
 
 from . import depenses_fiscales as df
 from .. import schemas, series
-from ..collection.vm_t2 import parse_amount
+from ..parseur.texte import etat_cellule
 
 REFERENTIEL = os.path.join("referentiels", "entites", "indicateurs-depenses-fiscales.json")
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -104,7 +104,7 @@ def _cellule(t, i, j):
     brut = (r[j] if j < len(r) else "") or ""
     vals = t.get("valeurs") or []
     v = vals[i][j] if i < len(vals) and j < len(vals[i]) else None
-    etat = "vide" if not brut.strip() else ("chiffre" if v is not None else parse_amount(brut).get("etat"))
+    etat = "vide" if not brut.strip() else ("chiffre" if v is not None else etat_cellule(brut))
     return t["colonnes"][j] or "", brut.strip(), v, etat, series.cellule(t, i, j)
 
 

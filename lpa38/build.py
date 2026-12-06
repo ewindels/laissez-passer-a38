@@ -12,7 +12,7 @@ from . import __version__, admission, controles, coquilles, corrections, depot, 
     schemas, signalements, sortie, structure, totaux
 from .markdown import render_markdown
 from .parseur import gabarits, liens, page as generic, pipeline, recollement, source, titres, zones
-from .parseur.tableaux import deux_montants_lus
+from .parseur.texte import deux_montants_lus
 
 
 def _chars(text):

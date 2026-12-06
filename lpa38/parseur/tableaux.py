@@ -5,13 +5,10 @@ import re
 from .geometrie import mid_x, mid_y
 from .modele import morceaux
 from .pipeline import compte
-from .texte import join_lines
+from .texte import VALUE, deux_montants_lus, join_lines
 
 
 UNIT = re.compile(r"^\(\s*(?:montants?\s+)?en\s+[^()]{1,50}\)$", re.I)
-
-
-VALUE = re.compile(r"^[-+–]?\s*(\d{1,3}(?:[ \u202f\xa0]\d{3})+|\d+)(?:[,.]\d+)?\s*(%|M€|Md€|€)?$")
 
 
 NON_VALUES = {"nc", "nd", "ε", "-nc", "n.c.", "n.d.", "-", "–", "—"}
@@ -159,24 +156,6 @@ def set_notes(t):
         else:
             keep.append(r)
     t["lignes"] = keep
-
-
-UN_MONTANT = re.compile(r"[+-]?\d{1,3}(?:[ \u00a0\u202f]\d{3})*")
-
-
-def deux_montants_lus(cell, colles=False):
-    """Deux montants côte à côte lus comme un seul nombre (« 622 723 215 676 589 340 ») : cinq groupes de chiffres
-    séparés par des espaces ou plus, quand aucun montant des documents n'atteint 10^12. Avec `colles=True`,
-    reconnaît aussi deux montants juxtaposés qui ne forment pas un seul nombre (« 0 3 088 167 542 »)."""
-    m = VALUE.match((cell or "").strip())
-    if m and len(re.split(r"[ \u202f\xa0]", m.group(1))) >= 5:
-        return True
-    if colles:
-        s = " ".join((cell or "").split())
-        if s and not UN_MONTANT.fullmatch(s):
-            a, _, b = s.partition(" ")
-            return bool(UN_MONTANT.fullmatch(a) and UN_MONTANT.fullmatch(b))
-    return False
 
 
 def defauts_grille(rows, rect, body_lines):

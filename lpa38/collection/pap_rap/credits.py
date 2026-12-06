@@ -10,7 +10,7 @@ from collections import Counter
 
 from ... import schemas
 from ...parseur.pipeline import compte
-from ...parseur.tableaux import deux_montants_lus
+from ...parseur.texte import deux_montants_lus
 from ...parseur.texte import norm_libelle as norm
 
 ANNEE = schemas.ANNEE

@@ -37,16 +37,13 @@
 
 ## Le chemin d'une construction
 
-`build.py` › `build()` exécute dans l'ordre :
+`build.py` › `build()` enchaîne cinq étapes nommées :
 
-1. `source.page_lines` sur chaque page (lignes, spans, styles).
-2. `parseur.is_card_page` pour repérer les pages de fiches (`vm_t2`, `vm_t2_liste`).
-3. `source.page_tables` sur les autres pages (étape lente, mise en cache dans `dist/cache/tables/` et préchargée en parallèle par `source.prefetch_tables` avec `_UnFil`).
-4. `titres.heading_styles` : corps du texte et tailles de titres sur tout le document.
-5. Page par page : `parseur.parse_page` ou `page.generic_page`, puis `merge_tables_across_pages` et `merge_across_pages`.
-6. `liens.resolve_links` (sommaire vers titres, appels vers notes).
-7. Contrôles de couverture, coquilles d'office (`coquilles.appliquer`), corrections manuelles (`corrections.apply`), structure des tableaux (`controles.table_values`, `totaux.calculs`, `structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`, `legende`), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), enrichissement de tableaux (`enrichir_tableaux`) et enregistrements tirés des blocs (`enregistrements`), contrôles déterministes (`controles.py`), puis statut (`admission.statut`).
-8. Écriture de `corpus/…` (`sortie.py`, `markdown.py`).
+1. `extraire_pdf` : `source.page_lines`, `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
+2. `appliquer_surcouches` : coquilles d'office (`coquilles.appliquer`, avec le hook `parseur.coquilles`) puis corrections manuelles (`corrections.apply`).
+3. `structurer_tableaux` : valeurs (`controles.table_values`), totaux (`totaux.calculs`, avec `parseur.exclure_colonne_total`), structure logique (`structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`, `legende`), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), `enrichir_tableaux` et `enregistrements`.
+4. `controler` : contrôles déterministes (`controles.py`), défauts de grille, contrôles de collection (`parseur.controles`), signalements et statut (`admission.statut`).
+5. `ecrire_document` : écriture de `corpus/…` (`sortie.py`, `markdown.py`).
 
 Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque collection touchée (`continuite-collection`, `rapprochement-editions`, `liens`, statut final).
 
@@ -68,7 +65,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Sommaire : reconnaissance, fin de sommaire, liens (`sommaire-cible-ailleurs`, `fin-de-sommaire`, `zero-pas-un-numero-de-page`, numéros collés ou sous le libellé) | `is_toc_page`, `toc_items`, `page_number_rows`, `TRAILING_NUMBER`, `LEADER_ENTRY`, `resolve_links` | `parseur/sommaire.py`, `parseur/page.py`, `parseur/liens.py` |
 | Appels de note non reliés ou `[1]` au corps du texte | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
 | En-tête courant multiligne ou décalage de pagination | `mark_running_header`, `zone`, `page_offset`, `build` | `parseur/zones.py` ; `build.py` |
-| Rendu Markdown (alignement, légende, liens de note) | `render_markdown`, `_table`, `table_caption` | `markdown.py` |
+| Rendu Markdown (alignement, légende, liens de note, en-tête YAML) | `render_markdown`, `update_frontmatter`, `_table`, `table_caption` | `markdown.py` |
 
 **Intertitres au corps du texte (`parseur/titres.py`, `parseur/source.py`, `parseur/blocs.py`) :**
 - `HeadingStyles.minor_level` reconnaît les intertitres soulignés (`_mark_underlined`), numérotés sur ≥ 2 rangs en italique ou en romain suivi d'une majuscule sans ponctuation finale ni deux-points, ou sur ≥ 3 rangs en romain, au corps principal ou secondaire (`heading_styles`, `others`).
@@ -110,7 +107,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | `voies-et-moyens-t2@2021` (fiches, références, coupure de page, `trait-bas-sans-objet`, `epsilon-mal-encode`, `vm-reference-multi-articles`) | `_parse_card`, `_rows`, `_left_fields`, `side_titles`, `suite_fiche`, `parse_amount`, `parse_reference`, `split_articles`, `entity_article` | `collection/vm_t2/__init__.py` |
 | `voies-et-moyens-t2@2009` (listes 2006–2019, en-têtes répétés, tables de correspondance) | `is_card_page`, `parse_page`, `_close`, `_is_header_row`, `LABELS`, `_fill`, `references_tables` | `collection/vm_t2_liste/__init__.py` |
 | `evaluations-prealables@2010` (articles, dispositif, sections LOLF, références, dépenses fiscales) | `enregistrements`, `_niveau_article`, `_article`, `_du_plan`, `_references_article`, `coherence_sommaire` | `collection/evaluations_prealables.py` |
-| `pap-rap@2006` (détection de la mission, contrôle des indicateurs, schémas crédits et indicateurs) | `enrichir_tableaux`, `_detect_mission`, `couverture`, `LECTEURS_SCHEMAS`, `appliquer_credits_par_action`, `appliquer_indicateurs_performance`, `contexte_indicateurs` | `collection/pap_rap/__init__.py`, `collection/pap_rap/credits.py`, `collection/pap_rap/indicateurs.py` |
+| `pap-rap@2006` (détection de la mission, contrôle des indicateurs, exclusion LFI/FDC, schémas crédits et indicateurs) | `enrichir_tableaux`, `_detect_mission`, `exclure_colonne_total`, `couverture`, `LECTEURS_SCHEMAS`, `appliquer_credits_par_action`, `appliquer_indicateurs_performance`, `contexte_indicateurs` | `collection/pap_rap/__init__.py`, `collection/pap_rap/credits.py`, `collection/pap_rap/indicateurs.py` |
 | `voies-et-moyens-t1@2006` (sous-sections en texte depuis PLF 2023, schéma recettes fiscales) | `enregistrements`, `_extract_prose_lines_2023`, `montant`, `LECTEURS_SCHEMAS` ; `appliquer_recettes_fiscales`, `assembler_rangees` | `collection/vm_t1.py`, `collection/vm_t1_schemas.py` |
 
 ## Contrôles et outils
@@ -120,7 +117,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | `totaux-tableaux`, `continuite-collection`, `pagination`, `intertitres-numerotes`, `en-tete-tableaux` | `controles.py` |
 | `coherence-sommaire`, `couverture-indicateurs` | `collection/evaluations_prealables.py`, `series/indicateurs_performance.py` |
 | Passe de collection (`continuite-collection`, `rapprochement-editions`, `CHAMPS_STABLES`, `declassed_codes`) | `rapprochements.py`, `collection/vm_t2/coherence.py` |
-| Coquilles d'office (`appliquer`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/__init__.py` |
+| Coquilles d'office (`appliquer`, `row_path`, `coquilles`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/coherence.py`, `collection/vm_t2/__init__.py` |
 | Seuils d'admission (`SEUILS`, `statut`, `au_dessus`) et signalements (`signaler`, `signalements`, `reconnus`) | `admission.py`, `signalements.py` |
 | Outils CLI (`page`, `diff-corpus`, `regles`, `ingerer`, `build`, `resume`, `corriger`) | `outils.py`, `__main__.py` |
 
