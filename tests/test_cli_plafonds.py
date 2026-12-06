@@ -365,5 +365,22 @@ class TestPagePlafonds(unittest.TestCase):
         self.assertIn("pages invalides", str(ctx.exception))
 
 
+class TestSeriesFiltre(unittest.TestCase):
+    def test_serie_filtree_ne_calcule_que_cette_serie(self):
+        from lpa38 import series
+        from lpa38.series import credits_budgetaires, depenses_fiscales, indicateurs_performance, recettes_fiscales
+
+        with tempfile.TemporaryDirectory() as root:
+            with mock.patch.object(depenses_fiscales, "charger", side_effect=AssertionError("df ne doit pas tourner")), \
+                 mock.patch.object(indicateurs_performance, "charger", side_effect=AssertionError("ip ne doit pas tourner")), \
+                 mock.patch.object(credits_budgetaires, "charger", side_effect=AssertionError("cb ne doit pas tourner")), \
+                 mock.patch.object(recettes_fiscales, "charger", return_value=[]) as m_rf:
+                msgs, an = series.construire_toutes(root, {}, lambda e: "", lambda e: ([], []), serie="recettes-fiscales")
+            self.assertEqual((msgs, an), ([], []))
+            m_rf.assert_called_once()
+            with self.assertRaises(ValueError):
+                series.construire_toutes(root, {}, lambda e: "", lambda e: ([], []), serie="inconnue")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -426,26 +426,26 @@ def cmd_accepter(entries):
 
 def cmd_series(a, cat):
     """Recalcule les séries ; avec --anomalies, liste ce que leur construction fait apparaître."""
-    messages, anomalies = series.construire_toutes(ROOT, cat, doc_dir, load_output)
+    if a.serie and a.serie not in series.SERIES:
+        sys.exit(f"série inconnue : {a.serie} (connues : {', '.join(series.SERIES)})")
+    messages, anomalies = series.construire_toutes(ROOT, cat, doc_dir, load_output, serie=a.serie)
     for m in messages:
         print(m)
     if a.serie:
         anomalies = [x for x in anomalies if x["serie"] == a.serie]
     info = {"revision-forte", "rupture-regle"}
-    ouvertes = [a for a in anomalies if not a.get("reconnu") and a["type"] not in info]
-    par_type = collections.Counter(a["type"] for a in ouvertes)
+    ouvertes = [x for x in anomalies if not x.get("reconnu") and x["type"] not in info]
+    par_type = collections.Counter(x["type"] for x in ouvertes)
     print("  anomalies : " + (", ".join(f"{k} {v}" for k, v in sorted(par_type.items())) or "aucune")
-          + f" ; reconnues {sum(1 for a in anomalies if a.get('reconnu'))}"
-          + "".join(f" ; {k} {sum(1 for a in anomalies if a['type'] == k)} (pour information)" for k in sorted(info)))
+          + f" ; reconnues {sum(1 for x in anomalies if x.get('reconnu'))}"
+          + "".join(f" ; {k} {sum(1 for x in anomalies if x['type'] == k)} (pour information)" for k in sorted(info)))
     if a.anomalies:
-        t, limit = a.type, a.max
-        sel = [x for x in anomalies if (x["type"] == t if t else x in ouvertes)]
-        for a in sel[:limit]:
-            head = f"{a['serie']} " + (a.get("cle") or a.get("numero") or "")
-            where = " ".join(str(a[k]) for k in ("annee", "millesime", "avant", "apres", "edition") if k in a)
-            print(f"  [{a['type']}] {head} {where} : {a['constat']}")
-        if len(sel) > limit:
-            print(f"  … {len(sel) - limit} de plus (--max)")
+        sel = [x for x in anomalies if (x["type"] == a.type if a.type else x in ouvertes)]
+        for x in sel[:a.max]:
+            where = " ".join(str(x[k]) for k in ("annee", "millesime", "avant", "apres", "edition") if k in x)
+            print(f"  [{x['type']}] {x['serie']} {x.get('cle') or x.get('numero') or ''} {where} : {x['constat']}")
+        if len(sel) > a.max:
+            print(f"  … {len(sel) - a.max} de plus (--max)")
     return 0
 
 

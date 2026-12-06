@@ -277,55 +277,63 @@ def constructeurs():
     }
 
 
-def construire_toutes(root, cat, doc_dir, load_output):
-    """Recalcule toutes les séries dans `series/`. Rend `(messages, anomalies)`."""
+def construire_toutes(root, cat, doc_dir, load_output, serie=None):
+    """Recalcule toutes les séries dans `series/`, ou seulement `serie` (et son groupe pour les dépenses
+    fiscales). Rend `(messages, anomalies)`."""
+    if serie is not None and serie not in SERIES:
+        raise ValueError(f"série inconnue : {serie} (connues : {', '.join(SERIES)})")
     from . import credits_budgetaires as cb
     from . import depenses_fiscales as df
     from . import indicateurs as ind
     from . import indicateurs_performance as ip
     from . import recettes_fiscales as rf
 
-    messages = []
-    eds = df.charger(cat, doc_dir, load_output)
-    ref = referentiel(root, df.REFERENTIEL, df.LISTES)
+    messages, anomalies = [], []
     iref = ind.charger_referentiel(root)
     cle_mission = ind.cle_mission(iref)
-    mesures, points, etats, anomalies = df.construire(eds, ref, cle_mission)
-    sans_objet = df.reconnaitre(anomalies, ref)
-    for e in eds:
-        e["path"] = doc_dir(cat[e["id"]])
-    aggr = ind.construire(eds, points, iref)
-    ind.lignes_impot_des_etats(etats, eds, iref, aggr["depenses-fiscales-par-impot"][0])
-    eval_eds = df.charger_evaluations(cat, doc_dir)
-    evaluations = df.lier_evaluations(mesures, etats, eval_eds)
-    out = df.ecrire(root, eds, mesures, points, etats, evaluations, eval_eds)
-    sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
-    messages.append(
-        f"{os.path.relpath(out, root)} : {len(mesures)} mesure(s), {len(points)} point(s), "
-        f"{len(etats)} état(s), {len(evaluations)} lien(s) d'évaluation ({len(eval_eds)} EP), {len(eds)} édition(s)"
-    )
-    if sans_preuve:
-        messages.append("  nature sans preuve trouvée dans : " + ", ".join(sans_preuve))
-    if sans_objet:
-        messages.append("  écarts reconnus sans objet (à retirer du référentiel) : "
-                        + ", ".join(" ".join(str(x) for x in k) for k in sans_objet))
-    for serie, (ents, pts, an, meta) in aggr.items():
-        d = ind.ecrire(root, serie, ents, pts, meta)
-        ouv = Counter(a["type"] for a in an if not a.get("reconnu"))
+    if serie is None or serie in SERIES[:5]:
+        eds = df.charger(cat, doc_dir, load_output)
+        ref = referentiel(root, df.REFERENTIEL, df.LISTES)
+        mesures, points, etats, anomalies = df.construire(eds, ref, cle_mission)
+        sans_objet = df.reconnaitre(anomalies, ref)
+        for e in eds:
+            e["path"] = doc_dir(cat[e["id"]])
+        aggr = ind.construire(eds, points, iref)
+        ind.lignes_impot_des_etats(etats, eds, iref, aggr["depenses-fiscales-par-impot"][0])
+        eval_eds = df.charger_evaluations(cat, doc_dir)
+        evaluations = df.lier_evaluations(mesures, etats, eval_eds)
+        out = df.ecrire(root, eds, mesures, points, etats, evaluations, eval_eds)
+        sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
         messages.append(
-            f"{os.path.relpath(d, root)} : {len(ents)} entité(s), {len(pts)} point(s) ; anomalies : "
-            + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
-            + f" ; reconnues {sum(1 for a in an if a.get('reconnu'))}"
+            f"{os.path.relpath(out, root)} : {len(mesures)} mesure(s), {len(points)} point(s), "
+            f"{len(etats)} état(s), {len(evaluations)} lien(s) d'évaluation ({len(eval_eds)} EP), {len(eds)} édition(s)"
         )
-        anomalies = anomalies + an
-    isans = ind.sans_objet(iref)
-    if isans:
-        messages.append("  écarts reconnus sans objet (indicateurs, à retirer du référentiel) : "
-                        + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
+        if sans_preuve:
+            messages.append("  nature sans preuve trouvée dans : " + ", ".join(sans_preuve))
+        if sans_objet:
+            messages.append("  écarts reconnus sans objet (à retirer du référentiel) : "
+                            + ", ".join(" ".join(str(x) for x in k) for k in sans_objet))
+        for nom_s, (ents, pts, an, meta) in aggr.items():
+            d = ind.ecrire(root, nom_s, ents, pts, meta)
+            ouv = Counter(a["type"] for a in an if not a.get("reconnu"))
+            messages.append(
+                f"{os.path.relpath(d, root)} : {len(ents)} entité(s), {len(pts)} point(s) ; anomalies : "
+                + (", ".join(f"{k} {v}" for k, v in sorted(ouv.items())) or "aucune")
+                + f" ; reconnues {sum(1 for a in an if a.get('reconnu'))}"
+            )
+            anomalies = anomalies + an
+        isans = ind.sans_objet(iref)
+        if isans:
+            messages.append("  écarts reconnus sans objet (indicateurs, à retirer du référentiel) : "
+                            + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
+    autres = [(ip, lambda e, r: ip.construire(e, r, nom, cle_mission)),
+              (cb, lambda e, r: cb.construire(e, r, nom, cle_mission)),
+              (rf, rf.construire)]
+    autres = [(m, fn) for m, fn in autres if serie is None or serie == m.SERIE]
+    if not autres:
+        return messages, anomalies
     nom = referentiel(root, NOMENCLATURE, ("programmes",))
-    for mod, construire in ((ip, lambda e, r: ip.construire(e, r, nom, cle_mission)),
-                            (cb, lambda e, r: cb.construire(e, r, nom, cle_mission)),
-                            (rf, rf.construire)):
+    for mod, construire in autres:
         s_eds = mod.charger(cat, doc_dir)
         if not s_eds:
             continue
