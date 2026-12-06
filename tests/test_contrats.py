@@ -953,6 +953,60 @@ class TestSommeMission(unittest.TestCase):
             {"fiches-chiffrees": 2, "dernier-chiffrage-connu": 1, "ecart": 1},
         )
 
+    def test_totaux_sous_total_partiel_et_multipage_retrait(self):
+        """Sous-total partiel suivi d'un total général (« Sous –total fonctionnaires » + « Totaux »)
+        et hiérarchie imprimée sur tableau multipage avec décalage de marge recto/verso."""
+        from lpa38.parseur.modele import Cellule
+        from lpa38.totaux import calculs
+
+        # 1. Sous-total partiel (lignes 1..4) suivi d'un total (ligne 0 + ligne 5)
+        t_etpt = {"page": 53, "tableau": {
+            "colonnes": ["Catégorie d'emplois", "ETPT"],
+            "lignes": [
+                ["Magistrats de l'ordre judiciaire", "3 699"],
+                ["Personnels d'encadrement", "411"],
+                ["B métiers du greffe", "3 442"],
+                ["B administratifs", "17"],
+                ["C administratifs", "4 404"],
+                ["Sous –total fonctionnaires", "8 274"],
+                ["Totaux", "11 973"],
+            ],
+        }}
+        by_row = {c["rangee"]: c for c in calculs([t_etpt], 0)}
+        self.assertEqual(by_row[5]["lecture"], "sous-total-partiel")
+        self.assertEqual([t[1] for t in by_row[5]["termes"]], [1, 2, 3, 4])
+        self.assertEqual(by_row[6]["lecture"], "total-precedent-et-reste")
+        self.assertEqual([t[1] for t in by_row[6]["termes"]], [0, 5])
+
+        # 2. Tableau multipage : marge gauche décalée entre page impaire (58) et paire (41)
+        c = lambda txt, x0, c0, bold=False: Cellule(txt, ({"bbox": [x0, 0, x0 + 50, 10], "bold": bold},), cadre=(c0, 0, c0 + 200, 12))
+        t_multi = {"page": 63, "tableau": {
+            "pages": [63, 64],
+            "colonnes": ["Facteurs", "CAS Pensions"],
+            "lignes": [
+                [c("Socle", 58, 56, bold=True), "100,00"],
+                [c("Détail A", 58, 56, bold=False), "100,00"],
+                [c("Autres variations", 41, 39, bold=True), "20,00"],
+                [c("Détail B", 41, 39, bold=False), "20,00"],
+                [c("Total", 41, 39, bold=True), "120,00"],
+            ],
+        }}
+        cs = calculs([t_multi], 0)
+        self.assertEqual(cs[0]["lecture"], "niveau-imprime")
+        self.assertEqual([t[1] for t in cs[0]["termes"]], [0, 2])
+
+    def test_minor_level_intertitres_trois_rangs_corps_reduit(self):
+        """Intertitres numérotés sur 3 rangs composés 1 à 2 pt sous le corps (7–8 pt dans un doc 9 pt),
+        y compris avec deux-points courts, sans capter une entrée de sommaire à points de suite."""
+        from lpa38.parseur.titres import HeadingStyles
+
+        hs = HeadingStyles(9.0, [14.0, 11.0, 10.0])
+        ln = lambda t, s=8.0: {"text": t, "size": s, "bold": False, "italic": False, "bbox": [56, 100, 200, 108]}
+        self.assertIsNotNone(hs.minor_level([ln("1.1.2.", 8.0), ln("Cours d'appel", 8.0)]))
+        self.assertIsNotNone(hs.minor_level([ln("3.2.1. Échanges dématérialisés", 7.0)]))
+        self.assertIsNotNone(hs.minor_level([ln("1.3.4. Autres juridictions : délits (dont mineurs)", 8.0)]))
+        self.assertIsNone(hs.minor_level([ln("3.4.2. Effets positifs ............ 41", 8.0)]))
+
 
 if __name__ == "__main__":
     unittest.main()

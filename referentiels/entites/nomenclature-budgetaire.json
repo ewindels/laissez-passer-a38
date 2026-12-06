@@ -136,6 +136,82 @@
       "premiere": 2006,
       "derniere": 2027,
       "source": ["plf-2026-pap-recherche"]
+    },
+    {
+      "cle": "programme:P101",
+      "code": "P101",
+      "mission": "mission:justice",
+      "intitule_courant": "Accès au droit et à la justice",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-justice"]
+    },
+    {
+      "cle": "programme:P107",
+      "code": "P107",
+      "mission": "mission:justice",
+      "intitule_courant": "Administration pénitentiaire",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-justice"]
+    },
+    {
+      "cle": "programme:P166",
+      "code": "P166",
+      "mission": "mission:justice",
+      "intitule_courant": "Justice judiciaire",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-justice"]
+    },
+    {
+      "cle": "programme:P182",
+      "code": "P182",
+      "mission": "mission:justice",
+      "intitule_courant": "Protection judiciaire de la jeunesse",
+      "anciens_intitules": [],
+      "premiere": 2006,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-justice"]
+    },
+    {
+      "cle": "programme:P213",
+      "code": "P213",
+      "mission": "mission:justice",
+      "intitule_courant": "Conduite et pilotage de la politique de la justice et organismes rattachés",
+      "anciens_intitules": [
+        "Conduite et pilotage de la politique de la justice",
+        "Conduite et pilotage de la politique de la justice (hors Chorus)"
+      ],
+      "premiere": 2006,
+      "derniere": 2010,
+      "absorbe_dans": "programme:P310",
+      "source": ["plf-2010-pap-justice"]
+    },
+    {
+      "cle": "programme:P310",
+      "code": "P310",
+      "mission": "mission:justice",
+      "intitule_courant": "Conduite et pilotage de la politique de la justice",
+      "anciens_intitules": [
+        "Conduite et pilotage de la politique de la justice : expérimentations Chorus"
+      ],
+      "premiere": 2009,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-justice"]
+    },
+    {
+      "cle": "programme:P335",
+      "code": "P335",
+      "mission": "mission:justice",
+      "intitule_courant": "Conseil supérieur de la magistrature",
+      "anciens_intitules": [],
+      "premiere": 2012,
+      "derniere": 2027,
+      "source": ["plf-2026-pap-justice"]
     }
   ]
 }

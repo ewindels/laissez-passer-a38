@@ -112,7 +112,10 @@ class HeadingStyles:
         romain suivi d'une majuscule sans ponctuation finale ni deux-points (« 5.2 Autorisations… »,
         « 4.1.2 Coûts et bénéfices »), un niveau sous lui par rang au-delà du premier.
         Les lignes se comptent à l'œil (`rows`). None sinon."""
-        if rows(lines) > MAX_HEADING_LINES or any(min(abs(l["size"] - b) for b in (self.body, *self.others)) > 0.6 for l in lines):
+        if rows(lines) > MAX_HEADING_LINES:
+            return None
+        near_body = all(min(abs(l["size"] - b) for b in (self.body, *self.others)) <= 0.6 for l in lines)
+        if not near_body and not all(self.body - 2.1 <= l["size"] <= self.body + 0.6 for l in lines):
             return None
         first = lines[0]["text"].strip()
         # une puce, un tiret de liste, une minuscule (suite d'une phrase), un guillemet seul : pas un intertitre
@@ -121,16 +124,19 @@ class HeadingStyles:
         # une phrase soulignée pour l'insister (finie par un point, sans numéro) reste du texte
         sentence = lines[-1]["text"].rstrip().endswith(".") and not re.match(r"^(\d|[a-z]\W)", first)
         words = [l for l in lines if any(c.isalnum() for c in l["text"])]
-        if words and all(l.get("underlined") for l in words) and not sentence:
+        if near_body and words and all(l.get("underlined") for l in words) and not sentence:
             return min(6, len(self.sizes) + 1)
         # numéroté sur deux rangs ou plus : en italique, ou en romain suivi d'une majuscule
         # sans ponctuation finale ni deux-points (un alinéa de loi « 3.1.2.2 Au deuxième alinéa,
         # le mot : « deux »… » coupé par la page) ; un rang de numéro de plus, un niveau de plus
         plain = not any(l["italic"] or l.get("underlined") for l in lines)
-        if all(l["italic"] for l in lines):
+        joined = " ".join(l["text"].strip() for l in lines)
+        if near_body and all(l["italic"] for l in lines):
             num = SECTION_RANKS.match(first)
-        elif plain and not re.search(r"[.;:,!?]\s*$", lines[-1]["text"]) and not any(":" in l["text"] for l in lines):
-            num = SUBSECTION_NUMBER.match(first) or SECTION_NUMBER.match(" ".join(l["text"].strip() for l in lines))
+        elif plain and not re.search(r"[.;:,!?]\s*$", lines[-1]["text"]) and (
+                not any(":" in l["text"] for l in lines) or (SUBSECTION_NUMBER.match(joined) and len(joined) <= 120 and "«" not in joined)):
+            num = SUBSECTION_NUMBER.match(joined) if not near_body and "..." not in joined else (
+                (SUBSECTION_NUMBER.match(first) or SECTION_NUMBER.match(joined)) if near_body else None)
         else:
             num = None
         if num:

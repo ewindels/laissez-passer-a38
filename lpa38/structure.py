@@ -12,7 +12,7 @@ from .parseur.texte import NUM_FR as NUM, NUM_POINT, NUM_POINTS, join_lines, par
 DECIMALE = re.compile(r"^[-−–+]?\s?(?:0\.\d+|\d+\.\d{1,2}|\d+\.\d{4,}|\d[\d   ]*,\d+\s*%?)$")  # « 0.644 », « +66,7 »
 MONNAIE = re.compile(r"(?i)\beuros?\b|€")
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
-TOTAL = re.compile(r"(?i)^(sous[-\s]|s/)?tota(l|ux)")
+TOTAL = re.compile(r"(?i)^(sous(?:\s*[-–—]\s*|\s+)|s/)?tota(l|ux)")
 LEGENDE = re.compile(r"(?i)pr[ée]vision|consommation")  # la légende des lignes, redite en haut de page
 DONT = re.compile(r"(?i)^(?:[-–—•(]\s*)?dont\b")
 DASH_SUB = re.compile(r"^[-–—•]\s*\S")
