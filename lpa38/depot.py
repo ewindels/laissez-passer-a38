@@ -154,6 +154,9 @@ def sync(root, remote=R2_DEFAUT, dry_run=False):
         _mirror_local(os.path.join(ref, "corpus"), os.path.join(root, "corpus"))
         _mirror_local(os.path.join(ref, "series"), os.path.join(root, "series"))
         shutil.rmtree(accepte_root(root), ignore_errors=True)
+        empr = os.path.join(root, ".cache", "build-empreintes.json")
+        if os.path.exists(empr):
+            os.remove(empr)
 
 
 def _mirror_local(src, dst):

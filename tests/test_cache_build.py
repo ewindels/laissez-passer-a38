@@ -10,7 +10,7 @@ from unittest import mock
 
 import pymupdf
 
-from lpa38 import __main__ as cli, build as mod_build, depot
+from lpa38 import __main__ as cli, build as mod_build, cache as mod_cache, depot
 from lpa38.parseur import modele, pipeline, titres
 
 
@@ -113,7 +113,7 @@ class TestCacheExtraction(unittest.TestCase):
                 self.assertEqual(len([f for f in os.listdir(cache_dir) if f.endswith(".pkl")]), 1)
 
                 # 5. Invalidation si l'empreinte du parseur change.
-                with mock.patch.object(mod_build, "empreinte_parseur", return_value="nouvelle-empreinte"):
+                with mock.patch.object(mod_cache, "empreinte_parseur", return_value="nouvelle-empreinte"):
                     mod_build.build(entry, tmp)
                 self.assertEqual(appels["n"], 4)
 
@@ -166,6 +166,143 @@ class TestWritePackageBuild(unittest.TestCase):
                     # Build couvrant toute la collection : write_package est exécuté par défaut.
                     cli.cmd_build(["demo-2025", "demo-2026"], cat)
                     self.assertEqual(wp.call_count, 2)
+
+
+class _PoolSync:
+    def __init__(self, *a, **k):
+        pass
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+    def map(self, fn, *iters):
+        return [fn(*args) for args in zip(*iters)]
+
+
+class TestBuildIncremental(unittest.TestCase):
+    def _setup_corpus(self, tmp):
+        os.makedirs(os.path.join(tmp, "archive"))
+        cat = {
+            "demo-2025": _entree("demo-2025", "demo"),
+            "demo-2026": _entree("demo-2026", "demo"),
+            "autre-2026": _entree("autre-2026", "autre"),
+        }
+        cat["demo-2025"]["millesime"] = 2025
+        for doc_id in cat:
+            _creer_pdf(os.path.join(tmp, "archive", f"{doc_id}.pdf"), f"Texte {doc_id}")
+        return cat
+
+    def _faux_build_one(self, tmp, construits):
+        def fn(entry, sans_cache=False):
+            construits.append(entry["id"])
+            d = os.path.join(tmp, "corpus", entry["collection"], entry["id"])
+            os.makedirs(d, exist_ok=True)
+            with open(os.path.join(d, "document.json"), "w") as f:
+                json.dump({"verification": {"statut": "conforme", "controles": []}}, f)
+            with open(os.path.join(d, "blocs.jsonl"), "w") as f:
+                f.write('{"id":"p001-y010","page":1,"type":"paragraphe","texte":"ok","bbox":[0,0,10,10]}\n')
+            with open(os.path.join(d, "controles.json"), "w") as f:
+                json.dump({}, f)
+            return {"id": entry["id"], "blocs": 1, "enregistrements": 0, "warnings": [],
+                    "duree": 0.01, "out": os.path.join("corpus", entry["collection"], entry["id"])}
+        return fn
+
+    def test_saut_invalidation_ciblee_et_forcer(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cat = self._setup_corpus(tmp)
+            construits = []
+            ids = ["demo-2025", "demo-2026", "autre-2026"]
+
+            with mock.patch.object(cli, "ROOT", tmp), \
+                 mock.patch.object(cli, "_build_one", side_effect=self._faux_build_one(tmp, construits)), \
+                 mock.patch.object(cli.concurrent.futures, "ProcessPoolExecutor", _PoolSync), \
+                 mock.patch.object(cli.rapprochements, "passe", return_value={}) as rap, \
+                 mock.patch.object(cli.sortie, "write_package") as wp, \
+                 mock.patch.dict(os.environ, {}, clear=False):
+                os.environ.pop("LPA38_SANS_CACHE", None)
+
+                # 1. Premier build : construit tout, passe + write_package sur les 2 collections.
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    cli.cmd_build(ids, cat)
+                self.assertEqual(construits, ids)
+                self.assertEqual(rap.call_count, 2)
+                self.assertEqual(wp.call_count, 2)
+                self.assertTrue(os.path.isfile(os.path.join(tmp, ".cache", "build-empreintes.json")))
+
+                # 2. Deuxième build sans changement : tout sauté, ni passe ni write_package.
+                construits.clear()
+                rap.reset_mock()
+                wp.reset_mock()
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    cli.cmd_build(ids, cat)
+                self.assertEqual(construits, [])
+                self.assertEqual(rap.call_count, 0)
+                self.assertEqual(wp.call_count, 0)
+                self.assertIn("3 document(s) inchangé(s) sauté(s)", buf.getvalue())
+
+                # 3. Modification de corrections/demo-2026.jsonl : seul demo-2026 reconstruit,
+                #    passe + write_package uniquement sur la collection "demo".
+                os.makedirs(os.path.join(tmp, "corrections"), exist_ok=True)
+                with open(os.path.join(tmp, "corrections", "demo-2026.jsonl"), "w") as f:
+                    f.write('{"id": 1, "bloc": "p001-y010", "champ": "texte", "avant": "ok", "apres": "ok2"}\n')
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    cli.cmd_build(ids, cat)
+                self.assertEqual(construits, ["demo-2026"])
+                self.assertEqual(rap.call_count, 1)
+                self.assertEqual(wp.call_count, 1)
+                self.assertIn("2 document(s) inchangé(s) sauté(s)", buf.getvalue())
+
+                # 4. Modification de signalements/autre-2026.jsonl : seul autre-2026 reconstruit.
+                construits.clear()
+                rap.reset_mock()
+                os.makedirs(os.path.join(tmp, "signalements"), exist_ok=True)
+                with open(os.path.join(tmp, "signalements", "autre-2026.jsonl"), "w") as f:
+                    f.write('{"id": 1, "nature": "defaut", "constat": "test"}\n')
+                with contextlib.redirect_stdout(io.StringIO()):
+                    cli.cmd_build(ids, cat)
+                self.assertEqual(construits, ["autre-2026"])
+                self.assertEqual(rap.call_count, 1)
+
+                # 5. Modification de l'entrée catalogue de demo-2025 : seul demo-2025 reconstruit.
+                construits.clear()
+                cat["demo-2025"]["titre"] = "Démo modifié"
+                with contextlib.redirect_stdout(io.StringIO()):
+                    cli.cmd_build(ids, cat)
+                self.assertEqual(construits, ["demo-2025"])
+
+                # 6. Changement d'empreinte d'un module lpa38/ : tous les docs touchés sont reconstruits.
+                construits.clear()
+                with mock.patch.object(mod_cache, "empreinte_code_build", return_value="nouveau-code"), \
+                     contextlib.redirect_stdout(io.StringIO()):
+                    cli.cmd_build(["demo-2025"], cat)
+                self.assertEqual(construits, ["demo-2025"])
+
+                # 7. --forcer reconstruit malgré empreinte identique.
+                construits.clear()
+                with contextlib.redirect_stdout(io.StringIO()):
+                    cli.cmd_build(["demo-2026", "autre-2026"], cat, forcer=True)
+                self.assertEqual(construits, ["demo-2026", "autre-2026"])
+
+                # 8. --paquet sur documents inchangés réécrit les paquets sans reconstruire.
+                construits.clear()
+                wp.reset_mock()
+                with contextlib.redirect_stdout(io.StringIO()):
+                    cli.cmd_build(["demo-2026"], cat, paquet=True)
+                self.assertEqual(construits, [])
+                self.assertEqual(wp.call_count, 1)
+
+                # 9. Sortie supprimée dans corpus/ : document reconstruit même si empreinte connue.
+                construits.clear()
+                os.remove(os.path.join(tmp, "corpus", "demo", "demo-2026", "blocs.jsonl"))
+                with contextlib.redirect_stdout(io.StringIO()):
+                    cli.cmd_build(["demo-2026"], cat)
+                self.assertEqual(construits, ["demo-2026"])
 
 
 if __name__ == "__main__":

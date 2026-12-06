@@ -13,7 +13,7 @@ import re
 import sys
 import time
 
-from . import admission, collection, depot, outils, rapprochements, resume, series, signalements, sortie, structure
+from . import admission, cache, collection, depot, outils, rapprochements, resume, series, signalements, sortie, structure
 from .build import build
 from .corrections import EXEMPLE_LOT, NATURES, append, get_path, load, load_lot, parse_path, path_for, target_root
 from .parseur import source
@@ -142,12 +142,11 @@ def _print_groupes(ids, cat):
     return groupes
 
 
-def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False):
-    """Construit les documents en parallèle, puis la passe de collection (`rapprochements.passe`) et
-    `sortie.write_package` (sauté sur build partiel sauf `--paquet`). Sortie courte par défaut (`--details`
-    pour tout afficher). Rend {doc-id: (statut avant, statut après)} pour les collections touchées."""
+def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=False):
+    """Construit les documents modifiés en parallèle, puis `rapprochements.passe` et `sortie.write_package`
+    sur les collections touchées. Rend {doc-id: (statut avant, statut après)}."""
     t0 = time.time()
-    jobs = [cat[i] for i in ids]
+    jobs, sautes, empr = cache.a_construire(ids, cat, ROOT, forcer=forcer or sans_cache)
     if len(jobs) > 1:
         # les pages hors cache de chaque document se répartissent entre les cœurs restants
         workers, source.WORKERS = source.WORKERS, max(1, (os.cpu_count() or 1) // len(jobs))
@@ -160,12 +159,14 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False):
             source.WORKERS = workers
     else:
         results = [_build_one(j, sans_cache) for j in jobs]
-    statuts = {}
+    statuts, cols_maj = {}, {j["collection"] for j in jobs}
     for col in sorted({cat[i]["collection"] for i in ids}):
         col_entries = [e for e in cat.values() if e["collection"] == col]
-        statuts.update(rapprochements.passe(col_entries, ROOT, load_output))
-        if paquet or {e["id"] for e in col_entries} <= set(ids):
+        if col in cols_maj:
+            statuts.update(rapprochements.passe(col_entries, ROOT, load_output))
+        if paquet or (col in cols_maj and {e["id"] for e in col_entries} <= set(ids)):
             sortie.write_package(ROOT, col, col_entries)
+    cache.enregistrer_empreintes(ROOT, empr)
     ref = _statuts_ref()
     calmes, admis = collections.Counter(), {}
     for r in results:
@@ -198,6 +199,8 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False):
     for i, (avant, apres) in sorted(statuts.items()):
         if i not in ids and avant != apres:
             print(f"édition voisine {i} : {avant} -> {apres}")
+    if sautes:
+        print(f"{len(sautes)} document(s) inchangé(s) sauté(s)")
     if len(results) > 1:
         print(f"{len(results)} documents en {time.time() - t0:.1f}s")
     _print_groupes(list(ids) + [i for i, (avant, apres) in sorted(statuts.items())
@@ -527,15 +530,14 @@ def main(argv=None):
         """f(entrées, a) qui reçoit les entrées des documents nommés, ou de tout le catalogue."""
         return lambda a, cat: f([cat[i] for i in sel_ids(a, cat)], a)
 
-    c = cmd("build", "construit les documents dans corpus/ (en parallèle), puis la passe de collection "
-            "(contrôles entre éditions, statut) ; n'affiche que les contrôles non « ok »",
-            lambda a, cat: cmd_build(sel_ids(a, cat), cat, a.details, a.paquet, a.sans_cache) and 0, "*")
+    c = cmd("build", "construit les documents modifiés dans corpus/ (en parallèle), puis la passe de collection",
+            lambda a, cat: cmd_build(sel_ids(a, cat), cat, a.details, a.paquet, a.sans_cache, a.forcer) and 0, "*")
     c.add_argument("--details", action="store_true", help="tous les contrôles et avertissements")
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
-    c.add_argument("--passe", action="append", metavar="nom",
-                   help="seulement les documents où cette passe a agi (répétable ou séparé par virgules)")
+    c.add_argument("--passe", action="append", metavar="nom", help="documents où cette passe a agi (répétable ou virgules)")
     c.add_argument("--paquet", action="store_true", help="réécrit les Parquet de collection même en build partiel")
     c.add_argument("--sans-cache", action="store_true", help="ignore le cache d'extraction PDF (.cache/extraction/)")
+    c.add_argument("--forcer", action="store_true", help="reconstruit même les documents inchangés")
     c = cmd("ingerer", "fait entrer des documents sans agent : catalogue (sur le modèle de l'édition "
             "construite la plus proche), construction, statut ; puis dit s'il faut un agent. "
             "Une collection : plf-{2006..2019}-vm-t2", cmd_ingerer, "+")
