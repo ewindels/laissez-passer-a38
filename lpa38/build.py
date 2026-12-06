@@ -77,13 +77,17 @@ def assign_ids(items, pno):
         it["page"] = pno
 
 
-def build(entry, root):
-    """Ne lit que le PDF et la surcouche (`corrections/`, `signalements/`), jamais les autres documents :
-    les contrôles entre éditions viennent après, dans la passe de collection (`rapprochements.passe`)."""
-    src = depot.source_path(root, entry["fichier_local"])
-    pipeline.releve()  # remet le compteur à zéro
-    doc = pymupdf.open(src)
-    parser = collection.get(entry.get("parseur"))
+def _couverture_finale(blocks, page_texts):
+    """Couverture sur tout le document, après les recollements et avant les corrections."""
+    doc_orig = collections.Counter()
+    for t in page_texts.values():
+        doc_orig.update(_chars(t))
+    doc_got = _chars(" ".join(block_text(b) for b in blocks))
+    return sum(doc_orig.values()), sum((doc_orig - doc_got).values()), sum((doc_got - doc_orig).values())
+
+
+def extraire_pdf(doc, entry, parser):
+    """Étape 1 : lit le PDF page par page, recolle les blocs entre pages et résout les liens."""
     profil_change = gabarits.choisir(getattr(parser, "PROFIL", None), entry.get("profil"))
     heights = [p.rect.height for p in doc]
     all_lines = [source.page_lines(p) for p in doc]
@@ -141,11 +145,10 @@ def build(entry, root):
             rec["sources"] = sources
             rec["page"] = pno
             kept.append(rec)
-        recs = kept
         for it in items:
             it.pop("_role", None)
         blocks.extend(items)
-        records.extend(recs)
+        records.extend(kept)
 
         missing = sum((orig - got).values())
         extra = sum((got - orig).values())
@@ -167,51 +170,24 @@ def build(entry, root):
     for b in blocks:
         if b["type"] == "tableau":
             b["tableau"]["pages"] = [b["page"]] + [x["page"] for x in b.get("suite", [])]
+    return {"blocks": blocks, "records": records, "warnings": warnings, "coverage": coverage,
+            "page_texts": page_texts, "styles": styles, "offset": offset, "profil_change": profil_change}
 
-    # Couverture finale : sur tout le document, après les recollements (avant les corrections).
-    # Elle attrape ce qu'un recollement perdrait, que le contrôle page par page ne voit pas.
-    doc_orig = collections.Counter()
-    for t in page_texts.values():
-        doc_orig.update(_chars(t))
-    doc_got = _chars(" ".join(block_text(b) for b in blocks))
-    final_missing = sum((doc_orig - doc_got).values())
-    final_extra = sum((doc_got - doc_orig).values())
 
-    # Contrôles
-    total = sum(c["caracteres"] for c in coverage)
-    missing = sum(c["manquants"] for c in coverage)
-    extra = sum(c["en_trop"] for c in coverage)
-    ratio = 1 - missing / total if total else 1
-    bad_pages = [c["page"] for c in coverage if c["caracteres"] and c["manquants"] / c["caracteres"] > 0.01]
-    pages_with_body = {b["page"] for b in blocks if b["type"] not in ("entete-page", "pied-page")}
-    pages_with_body |= {s["page"] for b in blocks for s in b.get("suite", [])}
-    blank_pages = [c["page"] for c in coverage if c["caracteres"] == 0 or c.get("seulement_entete")]
-    empty_pages = [p for p in range(1, doc.page_count + 1) if p not in pages_with_body and p not in blank_pages]
-    sigs = signalements.load(entry["id"], root)
-    reconnus = [s for s in sigs if s.get("controle")]
-    checks = [
-        {"nom": "couverture-texte", "resultat": "ok" if ratio >= 0.99 and not bad_pages else "avertissement",
-         "detail": f"{ratio:.2%} des caractères du PDF retrouvés ({missing} manquants, {extra} en trop) ; "
-                   f"pages sous 99 % : {bad_pages[:20] if bad_pages else 'aucune'}"},
-        {"nom": "couverture-finale", "resultat": "ok" if final_missing == 0 and final_extra == 0 else "avertissement",
-         "detail": f"après recollements : {final_missing} caractère(s) manquant(s), {final_extra} en trop"},
-        controles.pagination(empty_pages, blank_pages, reconnus),
-        None,  # ordre-lecture : après les enregistrements tirés des blocs (plus bas)
-    ]
-
-    regles_res = pipeline.releve()  # avant les corrections : ce que le parseur a fait seul
-
-    # Coquilles de la source, corrigées d'office (une règle, comptée à part), puis corrections à la main
-    # (surcouche) : toutes après le travail du parseur.
+def appliquer_surcouches(blocks, records, page_texts, entry, root, parser):
+    """Étape 2 : applique les coquilles d'office puis les corrections manuelles (`corrections/`)."""
     corr = corrections.load(entry["id"], root)
     rederiver = getattr(parser, "rederiver", None)
     coq = coquilles.appliquer(blocks, records, page_texts, rederiver, extra=getattr(parser, "coquilles", None))
     corr_res = corrections.apply(corr, blocks, records, rederiver)
+    return coq, corr_res
+
+
+def structurer_tableaux(blocks, records, warnings, entry, root, parser):
+    """Étape 3 : valeurs, totaux, structure logique, schémas de famille et enregistrements tirés des blocs."""
     tables = [b for b in blocks if b["type"] == "tableau"]
     for b in tables:
         b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
-    # La structure : quelles rangées somme chaque total (`calculs`, gardés aussi dans le bloc pour le
-    # contrôle), ce que mesure chaque rangée et chaque colonne, la légende ; après les corrections.
     exclure = getattr(parser, "exclure_colonne_total", None)
     for k, b in enumerate(tables):
         b["calculs"] = totaux.calculs(tables, k, exclure_colonne=exclure)
@@ -223,31 +199,51 @@ def build(entry, root):
             t["calculs"] = totaux.calculs_publies(tables, k, b["calculs"])
         if legende := structure.legende(blocks, b):
             t["bloc_legende"] = legende
-    # les schémas de famille du parseur (`schemas.py`), lus sur la structure : `famille` sur leurs tableaux
     for sch in schemas.du_parseur(entry.get("parseur"), root):
         schemas.appliquer(sch, blocks, entry["id"], parseur=parser)
     if hasattr(parser, "enrichir_tableaux"):
         parser.enrichir_tableaux(blocks, entry)
     if hasattr(parser, "enregistrements"):
-        # Enregistrements tirés des blocs, après les corrections : ils renvoient aux blocs publiés.
         records.extend(parser.enregistrements(blocks, entry["id"], warnings))
-    # les écarts des schémas de famille : comptés avec les règles
-    for nom, n in pipeline.releve().items():
-        regles_res[nom] = regles_res.get(nom, 0) + n
+    return tables
+
+
+def controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser):
+    """Étape 4 : exécute les contrôles déterministes, publie les défauts de grille et calcule l'admission."""
+    blocks, records, coverage, warnings = ext["blocks"], ext["records"], ext["coverage"], ext["warnings"]
+    doc_orig_total, final_missing, final_extra = couv_finale
+    total = sum(c["caracteres"] for c in coverage)
+    missing = sum(c["manquants"] for c in coverage)
+    extra = sum(c["en_trop"] for c in coverage)
+    ratio = 1 - missing / total if total else 1
+    bad_pages = [c["page"] for c in coverage if c["caracteres"] and c["manquants"] / c["caracteres"] > 0.01]
+    pages_with_body = {b["page"] for b in blocks if b["type"] not in ("entete-page", "pied-page")}
+    pages_with_body |= {s["page"] for b in blocks for s in b.get("suite", [])}
+    blank_pages = [c["page"] for c in coverage if c["caracteres"] == 0 or c.get("seulement_entete")]
+    empty_pages = [p for p in range(1, doc.page_count + 1) if p not in pages_with_body and p not in blank_pages]
+    sigs = signalements.load(entry["id"], root)
+    reconnus = [s for s in sigs if s.get("controle")]
     card_warn = list(warnings)
-    checks[checks.index(None)] = {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
-                                  "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"}
     stale = [r for r in corr_res if r["etat"] != "appliquee"]
-    checks.append({"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
-                   "detail": f"{len(corr_res) - len(stale)} "
-                             f"appliquée(s) sur {len(corr_res)} ; coquilles de la source : {len(coq)} corrigée(s)"
-                             + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")})
+    checks = [
+        {"nom": "couverture-texte", "resultat": "ok" if ratio >= 0.99 and not bad_pages else "avertissement",
+         "detail": f"{ratio:.2%} des caractères du PDF retrouvés ({missing} manquants, {extra} en trop) ; "
+                   f"pages sous 99 % : {bad_pages[:20] if bad_pages else 'aucune'}"},
+        {"nom": "couverture-finale", "resultat": "ok" if final_missing == 0 and final_extra == 0 else "avertissement",
+         "detail": f"après recollements : {final_missing} caractère(s) manquant(s), {final_extra} en trop"},
+        controles.pagination(empty_pages, blank_pages, reconnus),
+        {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
+         "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"},
+        {"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
+         "detail": f"{len(corr_res) - len(stale)} "
+                   f"appliquée(s) sur {len(corr_res)} ; coquilles de la source : {len(coq)} corrigée(s)"
+                   + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")},
+    ]
     tot_check, tot_ecarts = controles.totaux_tableaux(blocks, reconnus)
     for b in tables:
         # les cellules qui violent un invariant de l'extraction (`defauts_grille`), publiées avec le tableau ;
         # deux montants lus comme un seul nombre (`deux_montants_lus`) ne sont pas un nombre : `valeurs` les
         # laisse vides, une fois la structure et les schémas lus (ils y cherchent les colonnes de montants).
-        # Un montant coupé sur deux lignes (« 163 788 » / « 024 ») est aussi `deux-montants`, mais il reste lu.
         defauts = [[i, j, c.defaut] for i, r in enumerate(b["tableau"]["lignes"]) for j, c in enumerate(r)
                    if getattr(c, "defaut", None)]
         if defauts:
@@ -267,14 +263,13 @@ def build(entry, root):
         mesures_parseur[res["controle"]["nom"]] = tuple(res["mesure"])
     sig_check, sig_res, sig_lost = signalements.check(sigs, blocks, records)
     checks.append(sig_check)
-    known_pages = {p for k in reconnus if k["controle"] == "pagination"
-                   for p in k.get("pages", [])}
+    known_pages = {p for k in reconnus if k["controle"] == "pagination" for p in k.get("pages", [])}
     mesures = {
         "couverture-texte": (missing, total),
-        "couverture-finale": (final_missing + final_extra, sum(doc_orig.values())),
+        "couverture-finale": (final_missing + final_extra, doc_orig_total),
         "pagination": (len([p for p in empty_pages if p not in known_pages]), doc.page_count),
         "ordre-lecture": (len(card_warn), len(records)),
-        "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts if not e.get("reconnu")}), sum(1 for b in blocks if b["type"] == "tableau")),
+        "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts if not e.get("reconnu")}), len(tables)),
         "intertitres-numerotes": titres_mesure,
         "en-tete-tableaux": entetes_mesure,
         **mesures_parseur,
@@ -282,7 +277,13 @@ def build(entry, root):
     statut, acc_check = admission.statut(checks, mesures)
     if acc_check:
         checks.append(acc_check)
+    return {"statut": statut, "checks": checks, "tot_ecarts": tot_ecarts, "details_parseur": details_parseur,
+            "sig_res": sig_res, "stale": stale, "sig_lost": sig_lost}
 
+
+def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res):
+    """Étape 5 : écrit `document.json`, `blocs.jsonl`, les tableaux, les enregistrements, `texte.md`, `plan.json` et `controles.json`."""
+    blocks, records = ext["blocks"], ext["records"]
     meta = {
         "id": entry["id"],
         "collection": entry["collection"],
@@ -308,11 +309,11 @@ def build(entry, root):
             "parseur": entry.get("parseur") or "generique",
             "version": __version__,
             "outils": [f"pymupdf {pymupdf.VersionBind}"],
-            **styles.as_dict(),
-            "decalage_pages": offset,
-            **({"profil": profil_change} if profil_change else {}),
+            **ext["styles"].as_dict(),
+            "decalage_pages": ext["offset"],
+            **({"profil": ext["profil_change"]} if ext["profil_change"] else {}),
         },
-        "verification": {"statut": statut, "controles": checks},
+        "verification": {"statut": ctl["statut"], "controles": ctl["checks"]},
         "liens": [],  # éditions voisines : passe de collection
         "a_completer": entry.get("a_completer", []),
     }
@@ -333,7 +334,7 @@ def build(entry, root):
             if b.get("suite"):
                 row["suite"] = b["suite"]
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
-    tables = []
+    tables_pub = []
     for b in blocks:
         if b["type"] != "tableau":
             continue
@@ -342,8 +343,8 @@ def build(entry, root):
             t["suite"] = b["suite"]
         if b.get("unite_bbox"):
             t["unite_position"] = b["unite_bbox"]
-        tables.append(t)
-    table_offsets = sortie.write_tables(out, entry["id"], tables, tot_ecarts)
+        tables_pub.append(t)
+    table_offsets = sortie.write_tables(out, entry["id"], tables_pub, ctl["tot_ecarts"])
     if records:
         with open(os.path.join(out, "enregistrements.jsonl"), "w") as f:
             for r in records:
@@ -363,18 +364,40 @@ def build(entry, root):
             {"id": t["id"], "pages": t["pages"], "titre": t.get("titre"), "unite": t.get("unite"),
              "colonnes": t.get("colonnes") or [], "lignes": len(t.get("lignes") or []),
              "octets": table_offsets[t["id"]], "fichier": sortie.table_file(t["id"])}
-            for t in tables
+            for t in tables_pub
         ],
     }
     with open(os.path.join(out, "plan.json"), "w") as f:
         json.dump(plan, f, ensure_ascii=False, indent=1)
     with open(os.path.join(out, "controles.json"), "w") as f:
-        json.dump({"couverture_par_page": coverage, "avertissements": warnings,
-                   "corrections": corr_res, "coquilles": coq, "totaux": tot_ecarts, "continuite": {},
+        json.dump({"couverture_par_page": ext["coverage"], "avertissements": ext["warnings"],
+                   "corrections": corr_res, "coquilles": coq, "totaux": ctl["tot_ecarts"], "continuite": {},
                    "rapprochements": {},  # passe de collection
-                   **details_parseur, "signalements": sig_res, "regles": regles_res},
+                   **ctl["details_parseur"], "signalements": ctl["sig_res"], "regles": regles_res},
                   f, ensure_ascii=False, indent=1)
+    return out, meta
+
+
+def build(entry, root):
+    """Ne lit que le PDF et la surcouche (`corrections/`, `signalements/`), jamais les autres documents :
+    les contrôles entre éditions viennent après, dans la passe de collection (`rapprochements.passe`)."""
+    src = depot.source_path(root, entry["fichier_local"])
+    pipeline.releve()  # remet le compteur à zéro
+    doc = pymupdf.open(src)
+    parser = collection.get(entry.get("parseur"))
+
+    ext = extraire_pdf(doc, entry, parser)
+    couv_finale = _couverture_finale(ext["blocks"], ext["page_texts"])
+    regles_res = pipeline.releve()  # avant les corrections : ce que le parseur a fait seul
+
+    coq, corr_res = appliquer_surcouches(ext["blocks"], ext["records"], ext["page_texts"], entry, root, parser)
+    tables = structurer_tableaux(ext["blocks"], ext["records"], ext["warnings"], entry, root, parser)
+    for nom, n in pipeline.releve().items():
+        regles_res[nom] = regles_res.get(nom, 0) + n
+
+    ctl = controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser)
+    out, meta = ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res)
     source.flush_table_cache()
-    return out, meta, blocks, records, warnings + [
-        f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in stale] + [
-        f"signalement {r['id']} ({r.get('etiquette')}) : cible introuvable" for r in sig_lost]
+    return out, meta, ext["blocks"], ext["records"], ext["warnings"] + [
+        f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in ctl["stale"]] + [
+        f"signalement {r['id']} ({r.get('etiquette')}) : cible introuvable" for r in ctl["sig_lost"]]
