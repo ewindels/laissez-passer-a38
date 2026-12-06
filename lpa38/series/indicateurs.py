@@ -17,10 +17,10 @@ ne relie deux entités que si le référentiel `referentiels/entites/indicateurs
 dit (`renommages`, avec leur source) ; la construction propose les candidats (`renommage-candidat`) quand
 les fiches d'une entité qui disparaît passent, d'une édition à l'autre, à une entité qui apparaît.
 
-**Contrôle `somme-impot`.** Pour chaque édition, impôt et année, la somme des chiffrages des fiches de
-l'édition rattachées à cet impôt (par leur rubrique) est comparée au coût imprimé. Un écart est une erreur de
-lecture (à régler) ou le fond (périmètre, arrondis, « nc ») : il se reconnaît dans le référentiel, jamais en
-recopiant une valeur.
+**Contrôles `somme-impot` et `somme-mission`.** Pour chaque édition, impôt ou mission et année, la somme des
+chiffrages des fiches de l'édition rattachées à cette ligne est comparée au coût imprimé. Un écart est une
+erreur de lecture (à régler) ou le fond (périmètre, arrondis, « nc ») : il se reconnaît dans le référentiel,
+jamais en recopiant une valeur.
 """
 
 import collections
@@ -299,28 +299,26 @@ def rattacher(record, lignes, rubriques_ref):
     return "?"
 
 
-def _controles(out, eds, cle_df, ref):
-    imp_ent, imp_pts, imp_an, _ = out["depenses-fiscales-par-impot"]
-    rub_ref = {e["rubrique"]: e["ligne"] for e in ref["impots"]["rubriques"]}
-    ligne_de = {}  # (édition, numéro) -> clé d'impôt
-    controle = {}  # édition -> {fiches-chiffrees, dernier-chiffrage-connu, ecart} : lignes et années comparées
+def _controler_sommes(serie, type_ecart, type_sans, pts, an, meta, eds, lignes_ed, rattacher_ed, desc_sans):
+    """Compare le coût imprimé à la somme des fiches rattachées (±0,5/fiche, repli dernier chiffrage connu)."""
+    rattache, controle = {}, {}
+    vide = lambda: {"somme": 0, "dernier_connu": 0, "chiffre": 0, "epsilon": 0, "autres": [], "fiches": 0}
     for ed in eds:
-        lignes = lignes_impot(imp_pts, ed["id"])
+        lignes = lignes_ed(ed)
         if not lignes:
             continue
-        imprime = {(p["cle"], p["annee"]): p for p in imp_pts
-                   if p["edition"] == ed["id"] and p["grandeur"] == "cout"}
-        vide = lambda: {"somme": 0, "dernier_connu": 0, "chiffre": 0, "epsilon": 0, "autres": [], "fiches": 0}
-        sommes = collections.defaultdict(vide)
-        sans = []
+        cles = set(lignes.values())
+        imprime = {(p["cle"], p["annee"]): p for p in pts
+                   if p["edition"] == ed["id"] and p["grandeur"] == "cout" and not p.get("rappel")}
+        sommes, sans = collections.defaultdict(vide), []
         for r in ed["records"]:
-            cle = rattacher(r, lignes, rub_ref)
+            cle = rattacher_ed(ed, r, lignes, cles)
             if cle is None:
                 continue
             if cle == "?":
                 sans.append(r)
                 continue
-            ligne_de[(ed["id"], r["numero"])] = cle
+            rattache[(ed["id"], r["numero"])] = cle
             connu = None
             for c in sorted(r.get("chiffrages") or [], key=lambda c: c.get("annee") or 0):
                 s = sommes[(cle, c.get("annee"))]
@@ -331,75 +329,85 @@ def _controles(out, eds, cle_df, ref):
                     s["chiffre"] += 1
                     connu = c["valeur"]
                 elif c.get("etat") == "epsilon":
-                    s["epsilon"] += 1
-                    connu = 0
+                    s["epsilon"], connu = s["epsilon"] + 1, 0
                 elif c.get("etat") not in ("sans-objet",):
                     s["autres"].append(f"{r['numero']} « {c.get('brut')} »")
                     s["dernier_connu"] += connu or 0
                 else:
                     connu = None
         for r in sans:
-            imp_an.append({"serie": "depenses-fiscales-par-impot", "type": "rubrique-sans-ligne", "edition": ed["id"],
-                           "numero": r["numero"], "cle": None,
-                           "constat": f"{ed['id']} : la fiche {r['numero']} (rubriques "
-                                      f"{' > '.join(r.get('rubriques') or [])}) ne se rattache à aucune ligne du "
-                                      "tableau par impôt."})
+            an.append({"serie": serie, "type": type_sans, "edition": ed["id"],
+                       "numero": r["numero"], "cle": None, "constat": desc_sans(ed, r)})
         bilan = collections.Counter()
         for (cle, annee), p in sorted(imprime.items()):
-            if cle not in lignes.values() or p.get("valeur") is None:
+            if cle not in cles or p.get("valeur") is None:
                 continue
             s = sommes.get((cle, annee)) or vide()
             tol = max(1.0, 0.5 * (s["chiffre"] + s["epsilon"] + len(s["autres"])))
             ecart = p["valeur"] - s["somme"]
             if abs(ecart) <= tol:
                 bilan["fiches-chiffrees"] += 1
-                continue
-            if s["autres"] and abs(p["valeur"] - s["dernier_connu"]) <= tol:
+            elif s["autres"] and abs(p["valeur"] - s["dernier_connu"]) <= tol:
                 bilan["dernier-chiffrage-connu"] += 1
-                continue
-            bilan["ecart"] += 1
-            imp_an.append({
-                "serie": "depenses-fiscales-par-impot", "type": "somme-impot", "cle": cle, "edition": ed["id"],
-                "annee": annee, "imprime": p["valeur"], "somme": round(s["somme"], 1),
-                "somme_dernier_connu": round(s["dernier_connu"], 1), "ecart": round(ecart, 1),
-                "fiches": s["fiches"], "non_chiffrees": s["autres"][:12], "nb_non_chiffrees": len(s["autres"]),
-                "constat": f"{p['source']} imprime {p['brut']} pour {annee} ; les {s['chiffre']} fiche(s) "
-                           f"chiffrée(s) rattachées font {round(s['somme'], 1)} (avec le dernier chiffrage connu des "
-                           f"{len(s['autres'])} non chiffrée(s) : {round(s['dernier_connu'], 1)} ; tolérance {tol})."})
+            else:
+                bilan["ecart"] += 1
+                an.append({
+                    "serie": serie, "type": type_ecart, "cle": cle, "edition": ed["id"],
+                    "annee": annee, "imprime": p["valeur"], "somme": round(s["somme"], 1),
+                    "somme_dernier_connu": round(s["dernier_connu"], 1), "ecart": round(ecart, 1),
+                    "fiches": s["fiches"], "non_chiffrees": s["autres"][:12], "nb_non_chiffrees": len(s["autres"]),
+                    "constat": f"{p['source']} imprime {p['brut']} pour {annee} ; les {s['chiffre']} fiche(s) "
+                               f"chiffrée(s) rattachées font {round(s['somme'], 1)} (avec le dernier chiffrage connu "
+                               f"des {len(s['autres'])} non chiffrée(s) : {round(s['dernier_connu'], 1)} ; tolérance {tol})."})
         controle[ed["id"]] = dict(bilan)
-    for e in out["depenses-fiscales-par-impot"][3]["editions"]:
+    for e in meta["editions"]:
         if e["id"] in controle:
             e["somme_des_fiches"] = controle[e["id"]]
+    return rattache
+
+
+def _controles(out, eds, cle_df, ref):
+    imp_ent, imp_pts, imp_an, imp_meta = out["depenses-fiscales-par-impot"]
+    rub_ref = {e["rubrique"]: e["ligne"] for e in ref["impots"]["rubriques"]}
+    ligne_de = _controler_sommes(
+        "depenses-fiscales-par-impot", "somme-impot", "rubrique-sans-ligne", imp_pts, imp_an, imp_meta, eds,
+        lambda ed: lignes_impot(imp_pts, ed["id"]),
+        lambda ed, r, lignes, _: rattacher(r, lignes, rub_ref),
+        lambda ed, r: f"{ed['id']} : la fiche {r['numero']} (rubriques {' > '.join(r.get('rubriques') or [])}) "
+                      "ne se rattache à aucune ligne du tableau par impôt.")
+    mis_ent, mis_pts, mis_an, mis_meta = out["depenses-fiscales-par-mission"]
+    cle_m = cle_mission(ref)
+    _controler_sommes(
+        "depenses-fiscales-par-mission", "somme-mission", "mission-sans-ligne", mis_pts, mis_an, mis_meta, eds,
+        lambda ed: {series.slug(p["libelle"]): p["cle"] for p in mis_pts
+                    if p["edition"] == ed["id"] and p["cle"] != "mission:total"},
+        lambda ed, r, _, cles: None if df.modalite(r) else (
+            k if (mp := (r.get("mission_programme") or {}).get("mission"))
+            and (k := cle_m(mp, ed["millesime"])) in cles else "?"),
+        lambda ed, r: f"{ed['id']} : la fiche {r['numero']} (mission "
+                      f"{(r.get('mission_programme') or {}).get('mission') or 'absente'}) ne se rattache à aucune "
+                      "ligne du tableau par mission.")
     # le total du tableau par impôt et celui du tableau par mission, pour l'année de l'édition
-    _, mis_pts0, mis_an0, _ = out["depenses-fiscales-par-mission"]
     ti = {(p["edition"], p["annee"]): p for p in imp_pts if p["cle"] == "impot:total"}
-    for p in mis_pts0:
+    for p in mis_pts:
         if p["cle"] == "mission:total" and p["grandeur"] == "cout" and p["annee"] == p["millesime"]:
             q = ti.get((p["edition"], p["annee"]))
             if q and q.get("valeur") is not None and p.get("valeur") is not None and q["valeur"] != p["valeur"]:
-                mis_an0.append({"serie": "depenses-fiscales-par-mission", "type": "total-impot-mission",
-                                "cle": "mission:total", "edition": p["edition"], "annee": p["annee"],
-                                "constat": f"{p['source']} imprime un total de {p['brut']}, {q['source']} "
-                                           f"{q['brut']} pour la même année."})
+                mis_an.append({"serie": "depenses-fiscales-par-mission", "type": "total-impot-mission",
+                               "cle": "mission:total", "edition": p["edition"], "annee": p["annee"],
+                               "constat": f"{p['source']} imprime un total de {p['brut']}, {q['source']} "
+                                          f"{q['brut']} pour la même année."})
     # renommages candidats : les fiches d'une entité qui disparaît passent à une entité qui apparaît
-    mis_ent, mis_pts, mis_an, _ = out["depenses-fiscales-par-mission"]
-    mission_de = {}
-    for ed in eds:
-        for r in ed["records"]:
-            mp = (r.get("mission_programme") or {}).get("mission")
-            if mp:
-                mission_de[(ed["id"], r["numero"])] = "mission:" + series.slug(schemas.libelle(mp))
+    mission_de = {(ed["id"], r["numero"]): "mission:" + series.slug(schemas.libelle(mp))
+                  for ed in eds for r in ed["records"] if (mp := (r.get("mission_programme") or {}).get("mission"))}
     for serie, rattache, fam in (("depenses-fiscales-par-impot", ligne_de, "impots"),
                                  ("depenses-fiscales-par-mission", mission_de, "missions")):
         ents, pts, an, _ = out[serie]
         _candidats(serie, ents, pts, an, eds, rattache, cle_df, ref[fam])
     # plus coûteuses : le coût du tableau et le chiffrage de la fiche
     _, pc_pts, pc_an, _ = out["depenses-fiscales-plus-couteuses"]
-    fiche = {}
-    for ed in eds:
-        for r in ed["records"]:
-            for c in r.get("chiffrages") or []:
-                fiche[(ed["id"], r["numero"], c.get("annee"))] = c
+    fiche = {(ed["id"], r["numero"], c.get("annee")): c
+             for ed in eds for r in ed["records"] for c in r.get("chiffrages") or []}
     numeros = {(e["edition"], e["imprime"]): e["fiche"] for e in ref["plus_couteuses"]["numeros"]}
     for p in pc_pts:
         num = numeros.get((p["edition"], p.get("numero")), p.get("numero"))
@@ -503,11 +511,11 @@ def ecrire(root, serie, entites, points, meta):
         doc["perimetre"] = ("Les coûts N-2 et N-1 sont calculés au périmètre des dépenses fiscales de l'édition N "
                             "(note sous le tableau, par exemple plf-2016-vm-t2#p016-y597) : ce ne sont pas les totaux "
                             "publiés par les éditions précédentes.")
-    if conf["prefixe"] == "impot":
+    if conf["prefixe"] in ("impot", "mission"):
         doc["somme_des_fiches"] = (
-            "Contrôle somme-impot : pour chaque ligne et chaque année, le coût imprimé est comparé à la somme des "
-            "chiffrages des fiches de l'édition rattachées à cet impôt (rubrique la plus fine qui est une ligne du "
-            "tableau ; mesures « modalités de calcul » exclues ; tolérance d'une demi-unité par fiche). Le compte, "
+            f"Contrôle somme-{conf['prefixe']} : pour chaque ligne et chaque année, le coût imprimé est comparé à "
+            "la somme des chiffrages des fiches de l'édition rattachées à cette ligne "
+            "(mesures « modalités de calcul » exclues ; tolérance d'une demi-unité par fiche). Le compte, "
             "par édition (editions[].somme_des_fiches), dit quelle somme retombe sur le total : « fiches-chiffrees » "
             "(les fiches chiffrées seules) ou « dernier-chiffrage-connu » (une fiche « nc » compte pour son dernier "
             "chiffrage connu dans la même fiche). Cette convention n'est écrite qu'aux PLF 2009 et 2010 "

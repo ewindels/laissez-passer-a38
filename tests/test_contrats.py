@@ -843,5 +843,116 @@ class TestMessagesValidationCLI(unittest.TestCase):
             self.assertIn(signalements.EXEMPLES[nature], str(ctx.exception))
 
 
+class TestSommeMission(unittest.TestCase):
+    def test_somme_mission_et_ecarts_reconnus(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        from lpa38.series import indicateurs as ind
+
+        tab_par = {
+            "id": "p014-t100",
+            "colonnes": ["Mission", "Coût 2025", "Nombre"],
+            "lignes": [
+                ["Économie", "150", "2"],
+                ["Culture", "80", "1"],
+                ["Total", "230", "3"],
+            ],
+            "valeurs": [[None, 150, 2], [None, 80, 1], [None, 230, 3]],
+            "famille": {
+                "nom": "depenses-fiscales-par-mission",
+                "forme": "par-mission",
+                "rangees": [[0, {"mission": "Économie"}], [1, {"mission": "Culture"}], [2, {"mission": "Total"}]],
+                "colonnes": [
+                    [1, {"grandeur": "cout", "exercice": 2025}],
+                    [2, {"grandeur": "nombre", "exercice": 2025, "unite": "mesures"}],
+                ],
+            },
+        }
+        tab_ecart = {
+            "id": "p015-t100",
+            "colonnes": ["Mission", "Prévision PLF 2024", "Exécution PLF 2025"],
+            "lignes": [
+                ["Économie", "999", "120"],
+                ["Culture", "50", "50"],
+            ],
+            "valeurs": [[None, 999, 120], [None, 50, 50]],
+            "famille": {
+                "nom": "depenses-fiscales-par-mission",
+                "forme": "ecart-mission",
+                "annee": 2023,
+                "rangees": [[0, {"mission": "Économie"}], [1, {"mission": "Culture"}]],
+                "colonnes": [
+                    [1, {"grandeur": "cout", "nature": "prevision"}],
+                    [2, {"grandeur": "cout", "nature": "realisation"}],
+                ],
+            },
+        }
+        records = [
+            {"numero": "110101", "rubriques": ["Impôt sur le revenu"],
+             "mission_programme": {"mission": "Économie"},
+             "chiffrages": [{"annee": 2023, "valeur": 100, "brut": "100", "etat": "chiffre"},
+                            {"annee": 2025, "valeur": 130, "brut": "130", "etat": "chiffre"}]},
+            {"numero": "110102", "rubriques": ["Impôt sur le revenu"],
+             "mission_programme": {"mission": "Économie"},
+             "chiffrages": [{"annee": 2023, "valeur": 20, "brut": "20", "etat": "chiffre"},
+                            {"annee": 2025, "valeur": None, "brut": "nc", "etat": "non-chiffre"}]},
+            # modalité de calcul : exclue du contrôle somme-mission
+            {"numero": "110199", "rubriques": ["Chiffrages des mesures considérées comme des modalités de calcul"],
+             "mission_programme": {"mission": "Économie"},
+             "chiffrages": [{"annee": 2025, "valeur": 500, "brut": "500", "etat": "chiffre"}]},
+            # Culture : 50 en 2023 (OK), 40 en 2025 vs 80 imprimé -> écart somme-mission
+            {"numero": "210101", "rubriques": ["TVA"],
+             "mission_programme": {"mission": "Culture"},
+             "chiffrages": [{"annee": 2023, "valeur": 50, "brut": "50", "etat": "chiffre"},
+                            {"annee": 2025, "valeur": 40, "brut": "40", "etat": "chiffre"}]},
+            # Mission absente du tableau -> mission-sans-ligne
+            {"numero": "310101", "rubriques": ["TVA"],
+             "mission_programme": {"mission": "Défense"},
+             "chiffrages": [{"annee": 2025, "valeur": 10, "brut": "10", "etat": "chiffre"}]},
+        ]
+        ref = {
+            "impots": {"renommages": [], "distinctes": [], "rubriques": []},
+            "missions": {"renommages": [], "distinctes": [], "fusions": []},
+            "plus_couteuses": {"numeros": []},
+            "ecarts_reconnus": [{
+                "serie": "depenses-fiscales-par-mission",
+                "type": "somme-mission",
+                "cle": "mission:culture",
+                "edition": "plf-2025-vm-t2",
+                "annee": 2025,
+                "pourquoi": "Écart de périmètre vérifié sur le PDF.",
+            }],
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp)
+            (p / "tableaux.jsonl").write_text(
+                "\n".join(json.dumps(t, ensure_ascii=False) for t in (tab_par, tab_ecart)) + "\n",
+                encoding="utf-8",
+            )
+            eds = [{"id": "plf-2025-vm-t2", "millesime": 2025, "records": records, "path": tmp}]
+            out = ind.construire(eds, [], ref)
+
+        _, _, mis_an, mis_meta = out["depenses-fiscales-par-mission"]
+        somme_an = [a for a in mis_an if a["type"] == "somme-mission"]
+        sans_an = [a for a in mis_an if a["type"] == "mission-sans-ligne"]
+
+        # Économie 2023 (100+20=120, rappel 999 ignoré) et 2025 (130+20 dernier connu=150) et Culture 2023 (50) OK ;
+        # seul Culture 2025 (imprimé 80 vs somme 40) remonte et est reconnu par le référentiel.
+        self.assertEqual(len(somme_an), 1)
+        self.assertEqual(somme_an[0]["cle"], "mission:culture")
+        self.assertEqual(somme_an[0]["annee"], 2025)
+        self.assertEqual(somme_an[0]["imprime"], 80)
+        self.assertEqual(somme_an[0]["somme"], 40)
+        self.assertEqual(somme_an[0]["ecart"], 40)
+        self.assertEqual(somme_an[0].get("reconnu"), "Écart de périmètre vérifié sur le PDF.")
+        self.assertEqual(len(sans_an), 1)
+        self.assertEqual(sans_an[0]["numero"], "310101")
+        self.assertEqual(
+            mis_meta["editions"][0]["somme_des_fiches"],
+            {"fiches-chiffrees": 2, "dernier-chiffrage-connu": 1, "ecart": 1},
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

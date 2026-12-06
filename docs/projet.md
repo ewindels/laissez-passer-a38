@@ -37,7 +37,6 @@
 ## Séries
 
 - Extraire les chiffres cités dans le texte (« 93,4 Md€ en 2017 ») avec leur bloc.
-- Ajouter un contrôle `somme-mission` analogue à `somme-impot`.
 - Faire passer dans les schémas de famille ce que les séries lisent encore elles-mêmes :
   - année du tableau d'écart par mission et preuve d'année des colonnes sans millésime (via `contexte`) ;
   - lecture unifiée des valeurs de cellules (`schemas.cellule`, durées/seuils/intervalles d'`indicateurs-performance`) ;

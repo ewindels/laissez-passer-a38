@@ -158,7 +158,7 @@ Alimentées par les 4 schémas récapitulatifs du *Voies et moyens* tome II (PLF
 | `depenses-fiscales-plus-couteuses` | `df:<numéro courant>` | `cout` (N), `rang` |
 
 - **Référentiel** `referentiels/entites/indicateurs-depenses-fiscales.json` : `renommages`, `fusions`, `distinctes`, correspondances de rubriques (`impots.rubriques`), numéros imprimés faux (`plus_couteuses.numeros`), `ecarts_reconnus`.
-- **Contrôles** : `somme-impot` (somme des fiches rattachées, avec dernier chiffrage connu pour les fiches `nc`, tolérance ±0,5 par fiche), `rubrique-sans-ligne`, `total-impot-mission`, `ecart-fiche`, `numero-introuvable`, `renommage-candidat`, `trou-edition`, `annee-sans-preuve`.
+- **Contrôles** : `somme-impot` et `somme-mission` (somme des fiches rattachées, avec dernier chiffrage connu pour les fiches `nc`, tolérance ±0,5 par fiche), `rubrique-sans-ligne`, `mission-sans-ligne`, `total-impot-mission`, `ecart-fiche`, `numero-introuvable`, `renommage-candidat`, `trou-edition`, `annee-sans-preuve`.
 
 ### `indicateurs-performance` et nomenclature budgétaire
 
