@@ -315,9 +315,9 @@ def _find_tables_worker(args):
 WORKERS = os.cpu_count() or 1
 
 
-def processus_max(mo_par_processus=1500):
+def processus_max(mo_par_processus=2000):
     """Processus de construction lancés au plus : les cœurs, bornés par la mémoire disponible (un document
-    occupe jusqu'à ~1 Go ; au-delà, le noyau tue un processus). `LPA38_PROCESSUS` impose le nombre."""
+    occupe jusqu'à ~2 Go ; au-delà, le noyau tue un processus). `LPA38_PROCESSUS` impose le nombre."""
     if os.environ.get("LPA38_PROCESSUS"):
         return max(1, int(os.environ["LPA38_PROCESSUS"]))
     try:

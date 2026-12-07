@@ -1,0 +1,45 @@
+import concurrent.futures
+import contextlib
+import io
+import unittest
+from unittest import mock
+
+from lpa38 import parallele
+
+
+class _Pool:
+    """Pool synchrone ; le premier pool « tue » le processus du job b, comme le noyau à court de mémoire."""
+    ouverts = 0
+
+    def __init__(self, n, **k):
+        self.casse = _Pool.ouverts == 0
+        _Pool.ouverts += 1
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+    def submit(self, fn, job, *args):
+        fut = concurrent.futures.Future()
+        if self.casse and job["id"] == "b":
+            fut.set_exception(concurrent.futures.process.BrokenProcessPool())
+        else:
+            fut.set_result(fn(job, *args))
+        return fut
+
+
+class TestConstruireEnParallele(unittest.TestCase):
+    def test_processus_tue_le_reste_repasse_un_a_la_fois(self):
+        _Pool.ouverts = 0
+        appels = []
+        jobs = [{"id": i} for i in "abc"]
+        with mock.patch.object(parallele.concurrent.futures, "ProcessPoolExecutor", _Pool), \
+             mock.patch.object(parallele.source, "processus_max", return_value=3), \
+             contextlib.redirect_stdout(io.StringIO()) as out:
+            res = parallele.construire(lambda j: appels.append(j["id"]) or j["id"].upper(), jobs)
+        self.assertEqual(res, ["A", "B", "C"])  # l'ordre des jobs, rien de perdu
+        self.assertEqual(appels, ["a", "c", "b"])  # a et c ne sont pas reconstruits
+        self.assertIn("mémoire épuisée pendant b", out.getvalue())
+        self.assertEqual(_Pool.ouverts, 2)
