@@ -5,7 +5,7 @@ import unittest
 
 from lpa38 import schemas
 from lpa38.collection import pap_rap, vm_t1, vm_t2, vm_t2_liste
-from lpa38.parseur.tableaux import header_row_count
+from lpa38.parseur.tableaux import header_row_count, make_table
 
 ROOT = str(pathlib.Path(__file__).resolve().parent.parent)
 
@@ -246,6 +246,23 @@ class TestHeaderRowCountMilliersPoints(unittest.TestCase):
             ["07 Opérations intérieures", "0", "0"],
         ]
         self.assertEqual(header_row_count(rows), 1)
+
+
+class TestRecapitulatifObjectifsIndicateurs(unittest.TestCase):
+    def test_suite_d_intitule_recollee_sans_entete(self):
+        rows = [["OBJECTIF 1", "Améliorer l'accès à l'emploi des bénéficiaires du RSA et de la"],
+                ["", "prime d'activité"],
+                ["INDICATEUR 1.1", "Part des foyers dont un membre reprend une"],
+                ["", "activité"],
+                ["INDICATEUR 1.2", "Taux de sortie"]]
+        t = make_table(rows)
+        self.assertEqual(t["en_tetes"], [])
+        self.assertEqual(t["lignes"], [
+            ["OBJECTIF 1", "Améliorer l'accès à l'emploi des bénéficiaires du RSA et de la prime d'activité"],
+            ["INDICATEUR 1.1", "Part des foyers dont un membre reprend une activité"],
+            ["INDICATEUR 1.2", "Taux de sortie"]])
+        # un autre tableau à deux colonnes garde ses rangées
+        self.assertEqual(len(make_table([["Action", "Libellé"], ["", "suite"]])["lignes"]), 1)
 
 
 class TestVmT1RecettesFiscales(unittest.TestCase):

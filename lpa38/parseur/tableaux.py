@@ -120,9 +120,32 @@ def merge_header(rows, width):
     return [join_lines(r[i] for r in rows if i < len(r)) for i in range(width)]
 
 
+OBJECTIF_INDICATEUR = re.compile(r"^(OBJECTIF|INDICATEUR) \d+(\.\d+)?$")
+
+
+def objectives_rows(rows):
+    """Récapitulatif des objectifs et indicateurs (« OBJECTIF n » / « INDICATEUR n.n » | intitulé) :
+    la suite d'un intitulé sur deux lignes, lue comme une rangée à première colonne vide, rejoint
+    l'intitulé de la rangée numérotée qui la précède. Renvoie None si le tableau n'a pas cette forme."""
+    if not rows or any(len(r) != 2 for r in rows) or not OBJECTIF_INDICATEUR.match(rows[0][0]):
+        return None
+    if not all(OBJECTIF_INDICATEUR.match(r[0]) or not r[0] for r in rows):
+        return None
+    out = []
+    for r in rows:
+        if r[0]:
+            out.append(list(r))
+        else:
+            out[-1][1] = join_lines([out[-1][1], r[1]])
+            compte("intitule-objectif-indicateur-recolle")
+    return out
+
+
 def make_table(rows, header_rows=None):
     """`header_rows` impose le nombre de rangées d'en-tête quand la mise en page le dit (bandeau de fond)."""
     rows = [r for r in rows if any(r)]
+    if (objectifs := objectives_rows(rows)) is not None:
+        rows, header_rows = objectifs, 0
     unit = None
     # première rangée qui n'est que l'unité, dans une cellule ou coupée sur plusieurs (« (en » | « milliers d'euros) »)
     if rows and is_unit(" ".join(c for c in rows[0] if c)):
