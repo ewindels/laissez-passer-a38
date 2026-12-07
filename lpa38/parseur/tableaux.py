@@ -3,9 +3,9 @@
 import re
 
 from .geometrie import mid_x, mid_y
-from .modele import morceaux
+from .modele import joindre, morceaux
 from .pipeline import compte
-from .texte import NUM_POINTS, VALUE, deux_montants_lus, join_lines
+from .texte import NUM_POINTS, VALUE, coupe, deux_montants_lus, join_lines
 
 
 UNIT = re.compile(r"^\(\s*(?:montants?\s+)?en\s+[^()]{1,50}\)$", re.I)
@@ -155,13 +155,45 @@ def objectives_rows(rows):
         return None
     if not all(OBJECTIF_INDICATEUR.match(r[0]) or not r[0] for r in rows):
         return None
-    out = []
+    return recolle_intitules(rows, colonne=1, sure=True)
+
+
+UN_NOMBRE = re.compile(r"\d,\d|\d[ \u00a0\u202f]\d{3}\b")  # décimale ou milliers : une rangée lue en une cellule
+
+
+def _montant(c, k):
+    c = (c or "").strip()
+    return bool(VALUE.match(c)) and not (k == 0 and re.fullmatch(r"\d{1,3}", c))  # « 05 » en tête : un code
+
+
+def _ecrites(r):
+    return [j for j, c in enumerate(r) if (c or "").strip()]
+
+
+def recolle_intitules(rows, colonne=None, sure=False):
+    """Intitulé imprimé sur plusieurs lignes, dont la suite est lue comme une rangée de plus : une rangée
+    dont une seule cellule est écrite rejoint la cellule du dessus si elle est dans la colonne d'intitulé
+    (`colonne`, sinon une colonne de texte qu'aucun montant ne précède dans la rangée du dessus ; un code
+    « 05 » en première colonne n'est pas un montant) et la continue (`coupe` : minuscule après un fragment
+    sans ponctuation, ni « dont … » ni « b. … » ; et sans montant `UN_NOMBRE`) ; avec `sure`, la forme du tableau
+    suffit. Un intitulé recollé resté seul sur sa rangée, que la rangée suivante (à montants) continue,
+    descend sur celle-ci : les montants étaient sur sa dernière ligne."""
+    out, recollee = [], False
     for r in rows:
-        if r[0]:
-            out.append(list(r))
-        else:
-            out[-1][1] = join_lines([out[-1][1], r[1]])
-            compte("intitule-objectif-indicateur-recolle")
+        r, p = list(r), out[-1] if out else None
+        e = _ecrites(r)
+        if p and len(e) == 1 and (j := e[0]) < len(p) and (sure or (p[j] or "").strip()) and (
+                j == colonne if colonne is not None else not any(_montant(c, k) for k, c in enumerate(p[:j + 1]))) \
+                and (sure or (coupe(p[j], r[j]) and not UN_NOMBRE.search(r[j]))):
+            p[j], recollee = joindre((p[j], r[j]), join_lines([p[j], r[j]])), True
+            compte("intitule-objectif-indicateur-recolle" if sure else "intitule-recolle")
+            continue
+        if recollee and len(e) > 1 and _ecrites(p) == [e[0]] and coupe(p[j := e[0]], r[j]):
+            r[j] = joindre((p[j], r[j]), join_lines([p[j], r[j]]))
+            out.pop()
+            compte("intitule-recolle-sur-montants")
+        out.append(r)
+        recollee = False
     return out
 
 
@@ -179,7 +211,7 @@ def make_table(rows, header_rows=None):
         rows = rows[1:]
     width = max((len(r) for r in rows), default=0)
     n = header_row_count(rows) if header_rows is None else min(header_rows, len(rows))
-    head, body = rows[:n], rows[n:]
+    head, body = rows[:n], recolle_intitules(rows[n:])
     t = {"titre": None, "unite": unit_label(unit) if unit else None, "unite_brut": unit,
          "colonnes": merge_header(head, width) if head else [], "en_tetes": head, "lignes": body}
     set_notes(t)

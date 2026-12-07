@@ -360,7 +360,7 @@ def colonnes_chemins(t):
         for r in head:
             c = r[j] if j < len(r) else ""
             if not (c or "").strip() and milieux[j] is not None:
-                c = next((r[k] for k in range(j - 1, -1, -1) if (r[k] or "").strip()
+                c = next((r[k] for k in range(min(j, len(r)) - 1, -1, -1) if (r[k] or "").strip()
                           and getattr(r[k], "cadre", None) and r[k].cadre[0] <= milieux[j] <= r[k].cadre[2]), "")
             c = " ".join((c or "").split())
             if c and (not chemin or chemin[-1] != c):
