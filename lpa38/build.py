@@ -86,11 +86,20 @@ def _couverture_finale(blocks, page_texts):
     return sum(doc_orig.values()), sum((doc_orig - doc_got).values()), sum((doc_got - doc_orig).values())
 
 
-def extraire_pdf(doc, entry, parser):
-    """Étape 1 : lit le PDF page par page, recolle les blocs entre pages et résout les liens."""
+def extraire_pdf(doc, entry, parser, lecture=None):
+    """Étape 1 : lit le PDF page par page, recolle les blocs entre pages et résout les liens.
+
+    `lecture` : chemin du cache de la lecture brute (`source.lire_pages`), ou None pour s'en passer."""
     profil_change = gabarits.choisir(getattr(parser, "PROFIL", None), entry.get("profil"))
     heights = [p.rect.height for p in doc]
-    all_lines = [source.page_lines(p) for p in doc]
+    lu = cache.charger_extraction(lecture) if lecture else None
+    if lu is None:
+        lu = source.lire_pages(doc)
+        if lecture:
+            cache.sauver_extraction(lecture, lu, entry["id"])  # avant que la mise en blocs ne modifie les lignes
+    else:
+        source.reprendre_pages(doc, lu)
+    all_lines = lu["lignes"]
     zones.mark_running_header(all_lines, heights)
     card_pages = {i for i, ls in enumerate(all_lines) if parser and parser.is_card_page(ls)}
     source.prefetch_tables(doc, [i for i in range(len(doc)) if i not in card_pages])
@@ -119,7 +128,7 @@ def extraire_pdf(doc, entry, parser):
             it["page"] = pno
         toc = [e["page"] for it in items if it["type"] == "sommaire" for e in it["entrees"]]
         suite_sommaire = toc[-1] if toc else None
-        page_texts[pno] = page.get_text()
+        page_texts[pno] = lu["textes"][i]
         orig = _chars(page_texts[pno])
         got = _chars(" ".join(block_text(b) for b in items))
         # Page qui n'imprime que son en-tête ou son pied (page laissée blanche) : rien n'y manque.
@@ -405,7 +414,7 @@ def build(entry, root, sans_cache=False):
         ext, couv_finale, regles_etape1 = cached
         regles_res = dict(regles_etape1)
     else:
-        ext = extraire_pdf(doc, entry, parser)
+        ext = extraire_pdf(doc, entry, parser, cache.chemin_lecture(root, pdf_sha, entry, parser) if cache_path else None)
         couv_finale = _couverture_finale(ext["blocks"], ext["page_texts"])
         regles_res = pipeline.releve()  # avant les corrections : ce que le parseur a fait seul
         if cache_path:

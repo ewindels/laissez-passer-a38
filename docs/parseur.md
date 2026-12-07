@@ -39,7 +39,7 @@
 
 `build.py` › `build()` enchaîne cinq étapes nommées :
 
-1. `extraire_pdf` : `source.page_lines`, `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
+1. `extraire_pdf` : `source.lire_pages` (lignes `page_lines`, dessins, texte brut ; cache `.cache/lecture/`, qui ne dépend que de `cache.MODULES_LECTURE` : une règle de mise en blocs ne l'invalide pas), `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
 2. `appliquer_surcouches` : coquilles d'office (`coquilles.appliquer`, avec le hook `parseur.coquilles`) puis corrections manuelles (`corrections.apply`).
 3. `structurer_tableaux` : valeurs (`controles.table_values`), totaux (`totaux.calculs`, avec `parseur.exclure_colonne_total`), structure logique (`structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`, `legende`), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), `enrichir_tableaux` et `enregistrements`.
 4. `controler` : contrôles déterministes (`controles.py`), défauts de grille, contrôles de collection (`parseur.controles`), signalements et statut (`admission.statut`).
