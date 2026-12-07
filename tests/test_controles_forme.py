@@ -23,6 +23,12 @@ class TestControlesForme(unittest.TestCase):
         self.assertEqual([(c["id"], c["sens"]) for c in cas], [("p002-b1", "coupure"), ("p002-t1", "coupure")])
         self.assertEqual((n, base), (2, 6))
         self.assertEqual(ch["resultat"], "avertissement")
+        # une sous-ligne budgétaire « dont … » et une énumération « b. … » ne sont pas des phrases coupées
+        suites = [bloc("p003-b1", "paragraphe", "Personnel civil"), bloc("p003-b2", "paragraphe", "dont transformation"),
+                  bloc("p003-b3", "titre", "a. Rappel"), bloc("p003-b4", "titre", "b. Commentaire"),
+                  {"id": "p003-t1", "type": "tableau", "page": 3,
+                   "tableau": {"lignes": [["Titre 2", "12"], ["dont pensions", ""]]}}]
+        self.assertEqual(controles.frontieres(suites)[2], [])
 
     def test_frontieres_cachee_dans_un_paragraphe(self):
         # la première ligne s'arrête loin du bord droit, sans ponctuation, et la suivante commence par une majuscule

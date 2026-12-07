@@ -320,6 +320,7 @@ def en_tete_tableaux(blocks):
 FIN_FRAGMENT = re.compile(r"[.!?:;…»)\]]\s*$")
 FIN_TITRE_PHRASE = re.compile(r"[.!?…]\s*$")
 N_DETAIL = 12
+SOUS_LIGNE = re.compile(r"dont\b|[a-z][.)]\s")
 
 
 def _resultat(nom, cas, base, quoi, aucun):
@@ -331,9 +332,9 @@ def _resultat(nom, cas, base, quoi, aucun):
 
 def _coupe(a, b):
     """Deux fragments de texte où l'on lit une phrase coupée : le premier finit sans ponctuation et le
-    second commence par une minuscule."""
+    second commence par une minuscule, sans être une sous-ligne « dont … » ni une énumération « b. … »."""
     a, b = (a or "").strip(), (b or "").strip()
-    return bool(a and b and b[0].islower() and not FIN_FRAGMENT.search(a))
+    return bool(a and b and b[0].islower() and not FIN_FRAGMENT.search(a) and not SOUS_LIGNE.match(b))
 
 
 def frontieres(blocks, lignes=None):
