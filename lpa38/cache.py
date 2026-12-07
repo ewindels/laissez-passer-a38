@@ -1,4 +1,4 @@
-"""Caches locaux de construction : extraction PDF (`.cache/extraction/`) et empreintes de build (`.cache/build-empreintes.json`)."""
+"""Caches locaux de construction : lecture brute du PDF (`.cache/lecture/`), extraction (`.cache/extraction/`) et empreintes de build (`.cache/build-empreintes.json`)."""
 
 import hashlib
 import json
@@ -11,6 +11,7 @@ import pymupdf
 from . import __version__, collection, corrections, depot, signalements
 
 EXTRACTION_CACHE_VERSION = 1
+LECTURE_CACHE_VERSION = 1
 BUILD_EMPREINTE_VERSION = 1
 
 SORTIES_REQUISES = ("document.json", "blocs.jsonl", "controles.json")
@@ -30,6 +31,10 @@ MODULES_BUILD = (
     "rapprochements.py",
     "cache.py",
 )
+
+# Le code de la lecture brute (`source.lire_pages`) : `source.py` et ce qu'il importe de `lpa38`
+# (`test_cache_build` vérifie la liste). Une règle de mise en blocs n'invalide pas `.cache/lecture/`.
+MODULES_LECTURE = ("parseur/source.py", "parseur/gabarits.py", "parseur/pipeline.py", "parseur/texte.py", "depot.py")
 
 
 def _fichiers_collection(parser):
@@ -95,6 +100,25 @@ def chemin_extraction(root, pdf_sha, entry, parser):
     }, sort_keys=True, ensure_ascii=False).encode("utf-8")
     cle = hashlib.sha256(payload).hexdigest()[:24]
     return os.path.join(depot.main_root(root), ".cache", "extraction", f"{entry['id']}-{cle}.pkl")
+
+
+def empreinte_lecture():
+    """Empreinte SHA-256 du code de la lecture brute du PDF (`MODULES_LECTURE`)."""
+    pkg = os.path.dirname(os.path.abspath(__file__))
+    return _hash_fichiers([os.path.join(pkg, m) for m in MODULES_LECTURE], pkg)
+
+
+def chemin_lecture(root, pdf_sha, entry, parser):
+    """Cache de la lecture brute du PDF (`source.lire_pages`), sous l'étape 1 : il survit aux règles de mise en blocs."""
+    payload = json.dumps({
+        "v": LECTURE_CACHE_VERSION,
+        "pymupdf": pymupdf.VersionBind,
+        "pdf": pdf_sha,
+        "profil": [getattr(parser, "PROFIL", None), entry.get("profil")],
+        "code": empreinte_lecture(),
+    }, sort_keys=True, ensure_ascii=False).encode("utf-8")
+    cle = hashlib.sha256(payload).hexdigest()[:24]
+    return os.path.join(depot.main_root(root), ".cache", "lecture", f"{entry['id']}-{cle}.pkl")
 
 
 def charger_extraction(path):

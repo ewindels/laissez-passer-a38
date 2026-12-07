@@ -1,9 +1,11 @@
 """Tests du cache d'extraction PDF (étape 1) et de `write_package` hors boucle unitaire."""
 
+import ast
 import contextlib
 import io
 import json
 import os
+import shutil
 import tempfile
 import unittest
 from unittest import mock
@@ -11,7 +13,7 @@ from unittest import mock
 import pymupdf
 
 from lpa38 import __main__ as cli, build as mod_build, cache as mod_cache, depot
-from lpa38.parseur import modele, pipeline, titres
+from lpa38.parseur import modele, pipeline, source, titres
 
 
 def _creer_pdf(path, texte="Exemple de page"):
@@ -37,7 +39,7 @@ def _entree(doc_id="demo-2026", col="demo", profil=None):
 
 def _faux_extraire(compteur):
     """Fausse étape 1 retournant une Cellule avec `.defaut` + `.cote_a_cote` et comptant une règle."""
-    def fn(doc, entry, parser):
+    def fn(doc, entry, parser, lecture=None):
         compteur["n"] += 1
         pipeline.compte("regle-synthetique-etape1", 3)
         c_lbl = modele.Cellule("Total", morceaux=({"text": "Total", "bbox": [10, 10, 50, 20]},), cadre=(10, 10, 50, 20))
@@ -116,6 +118,74 @@ class TestCacheExtraction(unittest.TestCase):
                 with mock.patch.object(mod_cache, "empreinte_parseur", return_value="nouvelle-empreinte"):
                     mod_build.build(entry, tmp)
                 self.assertEqual(appels["n"], 4)
+
+
+class TestCacheLecture(unittest.TestCase):
+    """La lecture brute du PDF (`.cache/lecture/`) survit à une règle de mise en blocs, pas à un changement de `source.py`."""
+
+    def test_modules_lecture_suivent_les_imports(self):
+        pkg = os.path.dirname(os.path.abspath(mod_cache.__file__))
+        vus, a_voir = set(), ["parseur/source.py"]
+        while a_voir:
+            rel = a_voir.pop()
+            if rel in vus:
+                continue
+            vus.add(rel)
+            with open(os.path.join(pkg, rel)) as f:
+                arbre = ast.parse(f.read())
+            for n in ast.walk(arbre):
+                if isinstance(n, ast.ImportFrom) and n.level:
+                    base = os.path.dirname(rel)
+                    for _ in range(n.level - 1):
+                        base = os.path.dirname(base)
+                    cible = os.path.join(base, *(n.module or "").split("."))
+                    a_voir.append(os.path.normpath(cible + ".py") if os.path.isfile(os.path.join(pkg, cible + ".py"))
+                                  else os.path.normpath(os.path.join(cible, "__init__.py")))
+        self.assertEqual(vus, set(mod_cache.MODULES_LECTURE))
+
+    def test_cle_selon_le_module_modifie(self):
+        pkg = os.path.dirname(os.path.abspath(mod_cache.__file__))
+        with tempfile.TemporaryDirectory() as tmp:
+            copie = os.path.join(tmp, "lpa38")
+            shutil.copytree(os.path.join(pkg, "parseur"), os.path.join(copie, "parseur"))
+            for m in ("build.py", "depot.py"):
+                shutil.copy(os.path.join(pkg, m), copie)
+
+            def cles():
+                with mock.patch.object(mod_cache, "__file__", os.path.join(copie, "cache.py")):
+                    return mod_cache.empreinte_lecture(), mod_cache.empreinte_parseur(None)
+
+            lecture, extraction = cles()
+            with open(os.path.join(copie, "parseur", "blocs.py"), "a") as f:
+                f.write("\n# règle de mise en blocs modifiée\n")
+            self.assertEqual(cles()[0], lecture)
+            self.assertNotEqual(cles()[1], extraction)
+            lecture, extraction = cles()
+            with open(os.path.join(copie, "parseur", "source.py"), "a") as f:
+                f.write("\n# lecture du PDF modifiée\n")
+            self.assertNotEqual(cles()[0], lecture)
+            self.assertNotEqual(cles()[1], extraction)
+
+    def test_extraction_relancee_sur_la_lecture_en_cache(self):
+        with tempfile.TemporaryDirectory() as tmp, \
+             mock.patch.object(source, "CACHE_DIR", os.path.join(tmp, "tables")), \
+             mock.patch.dict(os.environ, {}, clear=False):
+            os.environ.pop("LPA38_SANS_CACHE", None)
+            os.makedirs(os.path.join(tmp, "archive"))
+            pdf = pymupdf.open()
+            page = pdf.new_page()
+            page.insert_textbox(pymupdf.Rect(72, 100, 540, 400), "Une phrase de texte courant assez longue. " * 20)
+            page.draw_line((72, 420), (540, 420))
+            pdf.save(os.path.join(tmp, "archive", "demo-2026.pdf"))
+            entry = _entree()
+            sha1 = depot.dir_sha256(mod_build.build(entry, tmp)[0])
+            self.assertEqual(len(os.listdir(os.path.join(tmp, ".cache", "lecture"))), 1)
+            # une règle de mise en blocs a changé : l'étape 1 tourne de nouveau, sans relire le PDF
+            with mock.patch.object(mod_cache, "empreinte_parseur", return_value="blocs-modifies"), \
+                 mock.patch.object(source, "page_lines", side_effect=AssertionError("PDF relu")):
+                out2 = mod_build.build(entry, tmp)[0]
+            self.assertEqual(depot.dir_sha256(out2), sha1)
+            self.assertEqual(len(os.listdir(os.path.join(tmp, ".cache", "extraction"))), 1)
 
 
 class TestWritePackageBuild(unittest.TestCase):
