@@ -163,7 +163,7 @@ UN_NOMBRE = re.compile(r"\d,\d|\d[ \u00a0\u202f]\d{3}\b")  # décimale ou millie
 
 def _montant(c, k):
     c = (c or "").strip()
-    return bool(VALUE.match(c)) and not (k == 0 and re.fullmatch(r"\d{1,3}", c))  # « 05 » en tête : un code
+    return bool(VALUE.match(c)) and not (k == 0 and re.fullmatch(r"\d{1,6}", c))  # « 05 », « 120114 » en tête : un code
 
 
 def _ecrites(r):
@@ -174,7 +174,7 @@ def recolle_intitules(rows, colonne=None, sure=False):
     """Intitulé imprimé sur plusieurs lignes, dont la suite est lue comme une rangée de plus : une rangée
     dont une seule cellule est écrite rejoint la cellule du dessus si elle est dans la colonne d'intitulé
     (`colonne`, sinon une colonne de texte qu'aucun montant ne précède dans la rangée du dessus ; un code
-    « 05 » en première colonne n'est pas un montant) et la continue (`coupe` : minuscule après un fragment
+    « 05 » ou « 120114 » en première colonne n'est pas un montant) et la continue (`coupe` : minuscule après un fragment
     sans ponctuation, ni « dont … » ni « b. … » ; et sans montant `UN_NOMBRE`) ; avec `sure`, la forme du tableau
     suffit. Un intitulé recollé resté seul sur sa rangée, que la rangée suivante (à montants) continue,
     descend sur celle-ci : les montants étaient sur sa dernière ligne."""

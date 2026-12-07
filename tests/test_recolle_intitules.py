@@ -12,6 +12,8 @@ class TestRecolleIntitules(unittest.TestCase):
                 ["", "politique de défense", "", ""],
                 ["05", "Recherches scientifiques et", "1 077"],     # un code d'action n'est pas un montant
                 ["", "technologiques en sciences de la vie", ""],
+                ["120114", "Exonération des indemnités", "15"],   # code de dépense fiscale à 6 chiffres
+                ["", "journalières de sécurité sociale", ""],
                 ["", "Préparation des forces", "Ministre", "20 871"],
                 ["Personnel civil", "", "", "12"],
                 ["dont pensions", "", "", ""],     # sous-ligne « dont »
@@ -24,7 +26,8 @@ class TestRecolleIntitules(unittest.TestCase):
         out = recolle_intitules(rows)
         self.assertEqual(out[0][1], "Environnement et prospective de la politique de défense")
         self.assertEqual(out[1][1], "Recherches scientifiques et technologiques en sciences de la vie")
-        self.assertEqual(len(out), 11)
+        self.assertEqual(out[2][1], "Exonération des indemnités journalières de sécurité sociale")
+        self.assertEqual(len(out), 12)
 
     def test_montants_sur_la_derniere_ligne(self):
         # trois lignes d'intitulé, les montants alignés sur la dernière : tout l'intitulé descend sur eux
