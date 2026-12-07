@@ -60,8 +60,45 @@ def amount_row(lines):
 SENTENCE_END = re.compile(r"[a-zà-ÿ0-9)»][.!?]\s*[A-ZÀ-Ý]")
 
 
-def block_items(lines, styles, page_height):
-    """Transforme les lignes d'un bloc PyMuPDF en titres, paragraphes, puces ou notes."""
+def _gras(l):
+    return all(sp["b"] for sp in l["spans"] if sp["t"].strip())
+
+
+def colle(lines, styles):
+    """Intertitre fondu sans blanc dans un paragraphe (règle `intertitre-gras-colle`) : en tête de bloc
+    ou après une fin de phrase, une à trois lignes entières, pas plus petites que le corps, sans ponctuation finale,
+    dont la dernière s'arrête avant la marge droite, suivies à la ligne d'un texte sans gras qui commence
+    par une majuscule ; et distinctes de ce texte par la typographie : en gras, en capitales, en retrait
+    sur une ligne, ou numérotées sur une ligne (« 4. Aide alimentaire », « II – CONTENU »,
+    « b. Commentaire », « Finalité de l'action »). Rend (début, fin) des lignes de l'intertitre, ou None."""
+    right = max(l["bbox"][2] for l in lines)
+    for i in range(len(lines) - 1):
+        if i and (lines[i]["bbox"][1] - lines[i - 1]["bbox"][1] <= 2
+                  or not re.search(r"[.:;!?…]$", lines[i - 1]["text"].strip())):
+            continue
+        for j in range(i + 1, len(lines)):
+            head, nxt, last = lines[i:j], lines[j], lines[j - 1]["text"].strip()
+            text = " ".join(l["text"].strip() for l in head)
+            if rows(head) > MAX_HEADING_LINES or len(text) > 150:
+                break
+            if (nxt["bbox"][1] - lines[j - 1]["bbox"][1] <= 2 or _gras(nxt)
+                    or any(l["size"] < styles.body - 0.5 and not styles.is_heading_line(l) for l in head) or not re.match(r"[A-ZÀ-Ý«]", nxt["text"].strip())
+                    or re.search(r"[.;:,!?…]$", last) or lines[j - 1]["bbox"][2] > right - 30
+                    or any(l["text"].strip()[:1] in BULLETS | {"–", "-"} for l in head) or amount_row(head)
+                    or any(re.search(r"[.:;!?…]$", l["text"].strip()) for l in head[:-1] if l["bbox"][1] < head[-1]["bbox"][1] - 2)
+                    or text[:1].islower() and not ENUMERATED.match(text)):
+                continue
+            letters = [c for c in text if c.isalpha()]
+            if (all(_gras(l) for l in head)
+                    or len(letters) >= 3 and all(c.isupper() for c in letters)
+                    or rows(head) == 1 and (head[0]["bbox"][0] > nxt["bbox"][0] + 5 or ENUMERATED.match(text))):
+                return i, j
+    return None
+
+
+def block_items(lines, styles, page_height, corps=False):
+    """Transforme les lignes d'un bloc PyMuPDF en titres, paragraphes, puces ou notes (`corps` : texte qui
+    précède un intertitre détaché, jamais un titre entier)."""
     # Un titre long (« Article 14 : » puis un intitulé sur trois lignes) : au-delà de
     # MAX_HEADING_LINES, toutes ses lignes au-dessus du corps et la première en gras ; pas une
     # légende de graphique, au corps plus grand mais sans gras (règle `titre-long`).
@@ -69,7 +106,7 @@ def block_items(lines, styles, page_height):
     long_ok = (len(lines) <= MAX_LONG_HEADING_LINES and lines[0]["bold"]
                and all(l["size"] >= styles.body + 0.7 for l in lines)
                and not SENTENCE_END.search(" ".join(l["text"] for l in lines)))
-    if ((len(lines) <= MAX_HEADING_LINES or long_ok) and all(styles.is_heading_line(l) for l in lines)
+    if (not corps and (len(lines) <= MAX_HEADING_LINES or long_ok) and all(styles.is_heading_line(l) for l in lines)
             and not amount_row(lines) and not styles.body_prose(lines)):
         b = text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
         if len(b["texte"]) <= MAX_HEADING_CHARS or long_ok and len(b["texte"]) <= MAX_LONG_HEADING_CHARS:
@@ -94,20 +131,13 @@ def block_items(lines, styles, page_height):
         if all(b["type"] == "titre" for b in head):
             compte("titre-avant-intertitre")
             return head + block_items(lines[k:], styles, page_height)
-    # Intertitre numéroté en gras (« 4. Aide alimentaire déconcentrée (19,3 M€) »), lignes entières,
-    # collé sans blanc à un paragraphe sans gras qui commence à la ligne par une majuscule ; sa dernière
-    # ligne s'arrête avant la marge droite.
-    if (0 < k < len(lines) and rows(lines[:k]) <= MAX_HEADING_LINES
-            and lines[k]["bbox"][1] - lines[k - 1]["bbox"][1] > 2
-            and all(l["bold"] and l["size"] < styles.body + 0.7 for l in lines[:k])
-            and not lines[k]["bold"] and re.match(r"[A-ZÀ-Ý«]", lines[k]["text"].strip())
-            and ENUMERATED.match(lines[0]["text"].strip())
-            and not re.search(r"[.;:,!?…]$", lines[k - 1]["text"].strip())
-            and lines[k - 1]["bbox"][2] < max(l["bbox"][2] for l in lines) - 30  # pas une phrase qui continue
-            and len(" ".join(l["text"] for l in lines[:k])) <= 150):
+    cut = colle(lines, styles)
+    if cut:
+        i, j = cut
         compte("intertitre-gras-colle")
-        head = text_block("titre", lines[:k], niveau=min(styles.level(l) for l in lines[:k]))
-        return [head] + block_items(lines[k:], styles, page_height)
+        head = text_block("titre", lines[i:j], niveau=min((styles.level(l) or len(styles.sizes) + 1 for l in lines[i:j]), default=1))
+        before = block_items(lines[:i], styles, page_height, corps=True) if i else []
+        return before + [head] + block_items(lines[j:], styles, page_height)
     minor = styles.minor_level(lines)
     if minor:
         b = text_block("titre", lines, niveau=minor)

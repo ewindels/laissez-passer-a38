@@ -57,7 +57,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Titre rendu comme paragraphe ou inversement | `block_items`, `HeadingStyles.is_heading_line` | `parseur/blocs.py`, `parseur/titres.py` |
 | Paragraphe en gras ou en couleur du texte courant (bleu d'une présentation stratégique) pris pour un titre | `heading_styles`, `HeadingStyles.body_prose`, `line_color` | `parseur/titres.py`, `parseur/blocs.py` |
 | Page en deux colonnes lue ligne à ligne (`deux-colonnes`) ; suite d'une puce à retrait suspendu, ou haut de la colonne droite qui continue la gauche, restée en paragraphe | `gutter`, `column_order` ; `merge_within_page` | `parseur/page.py`, `parseur/blocs.py` |
-| Intertitre numéroté en gras collé sans blanc au paragraphe suivant | `block_items` (règle `intertitre-gras-colle`), `ENUMERATED` | `parseur/blocs.py`, `parseur/titres.py` |
+| Intertitre fondu sans blanc dans le paragraphe qui le suit (en tête de bloc ou après une fin de phrase ; en gras, en capitales, en retrait ou numéroté) | `colle`, appelé par `block_items` (règle `intertitre-gras-colle`), `ENUMERATED` | `parseur/blocs.py`, `parseur/titres.py` |
 | Titre en petites capitales (`titre-petites-capitales`) | `_small_caps_size`, `HeadingStyles.is_heading_line`, `level` | `parseur/titres.py` |
 | Titre long de 4 à 6 lignes (`titre-long`) | `block_items`, `SENTENCE_END` | `parseur/blocs.py`, `parseur/titres.py` |
 | Titre encadré lu comme tableau d'une cellule (`titre-encadre`) | `framed_heading` (dans `generic_page`) | `parseur/page.py` |

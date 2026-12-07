@@ -710,7 +710,17 @@ class TestIntertitresPlan(unittest.TestCase):
                self._ln(113, "Ces crédits, stables par rapport à la LFI, sont alloués aux"),
                self._ln(126, "directions régionales.")]
         self.assertEqual(types(lns), [("titre", "4. Aide alim"), ("paragraphe", "Ces crédits,")])
-        # sans numéro, suivi d'une minuscule ou ligne en gras jusqu'à la marge (phrase qui continue) : un seul paragraphe
+        # non gras mais distinct : en retrait, ou en capitales après une fin de phrase ; une ligne courte du corps reste
+        court = lambda y, t, x0=40.0, **k: dict(self._ln(y, t, **k), bbox=[x0, y, 200.0, y + 10])
+        lns = [court(100, "b. Commentaire", x0=90.0), self._ln(113, "Les études sont menées par la DAS.")]
+        self.assertEqual(types(lns), [("titre", "b. Commentai"), ("paragraphe", "Les études s")])
+        lns = [self._ln(100, "Le programme finance les actions de"), self._ln(113, "soutien aux communes."),
+               court(126, "INCLUSION SOCIALE"), self._ln(139, "Le programme porte les crédits.")]
+        self.assertEqual([t for t, _ in types(lns)], ["paragraphe", "titre", "paragraphe"])
+        lns = [self._ln(100, "Le programme finance les actions."), court(113, "Les crédits restent stables"),
+               self._ln(126, "Le reste suit.")]
+        self.assertEqual([t for t, _ in types(lns)], ["paragraphe"])
+        # suivi d'une minuscule ou ligne en gras jusqu'à la marge (phrase qui continue) : un seul paragraphe
         full = dict(self._ln(100, "2) L’Agence centrale bénéficiera d’une dotation de 163,9 M€ (en", bold=True), bbox=[40.0, 100, 540.0, 110])
         self.assertEqual([t for t, _ in types([full, self._ln(113, "AE et en CP), au titre de la compensation.")])], ["paragraphe"])
         for first, second in (("Aide alimentaire déconcentrée", "Ces crédits sont alloués."),
