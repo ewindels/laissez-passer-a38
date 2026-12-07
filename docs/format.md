@@ -67,7 +67,14 @@ signalements/
 
 **Servir un tableau ou une entité.** Un client peut lire un tableau par un simple `GET` à `corpus/<collection>/<doc-id>/tableaux/<id>.json` ou une entité à `series/<serie>/entites/<clé>.json`. Le Worker Cloudflare (`worker/README.md`) — et `lpa38 servir` en local — sert directement la plage d'octets correspondante dans le `.jsonl` grâce à l'index `.octets.json`.
 
-**Les fichiers d'origine.** Les PDF sont rangés dans `archive/<famille>/<millesime>/<fichier>.pdf` (`fichier_local` du catalogue), vérifiés par SHA-256. Le site affiche les PDF côté client avec PDF.js et surligne chaque passage via son `bbox`, sans produire d'images de pages.
+**Les fichiers d'origine (`archive/`).** Chaque source officielle (PDF, HTML, CSV, XLSX…) est rangée selon une règle unique, gouvernée par `referentiels/emetteurs.json` :
+
+- **Chemin** : `archive/<emetteur>/<millesime>/<fichier>.<ext>`, ou `archive/<emetteur>/<serie>/<millesime>/<fichier>.<ext>` pour une série récurrente déclarée dans `referentiels/emetteurs.json` (`gouvernement/plf/`, `gouvernement/plr/`, `gouvernement/plfss/`, `cour-des-comptes/neb/`, `cour-des-comptes/ralfss/`).
+- **Émetteur** : l'institution qui signe la couverture (jamais son ministère de tutelle pour un service ou organisme doté d'un nom propre). Si un nouvel émetteur n'est pas encore dans `referentiels/emetteurs.json`, utiliser son sigle officiel en minuscules s'il est usuel (`insee`, `drees`, `cnam`), sinon son nom complet en kebab-case (`cour-des-comptes`, `senat`), et l'ajouter au registre.
+- **Co-signataires** : ranger sous le premier émetteur par ordre alphabétique (ex. IGAS + IGF → `archive/igas/`).
+- **Millésime** : année du texte pour une série budgétaire (`plf/2026`), sinon année de publication en couverture.
+- **Nom de fichier** : minuscules ASCII, tirets, extension d'origine conservée, sans répéter l'émetteur ni l'année déjà présents dans le chemin ; si le document porte un numéro officiel (`r504`, `ip1994`, `ni-2025-05`), le placer en préfixe.
+- **Vérification et affichage** : chaque document catalogué pointe sur son `fichier_local`, vérifié par SHA-256. Le site affiche les PDF côté client avec PDF.js et surligne chaque passage via son `bbox`, sans produire d'images de pages.
 
 ## 3. Identifiants
 

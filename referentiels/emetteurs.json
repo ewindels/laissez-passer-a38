@@ -1,0 +1,246 @@
+{
+  "_meta": {
+    "description": "Registre canonique des émetteurs pour le classement de archive/<emetteur>/[serie/]<millesime>/<fichier>.<ext>.",
+    "regles": [
+      "Un seul niveau racine : l'émetteur qui signe la couverture (jamais le ministère de tutelle pour un service ou organisme doté d'un nom propre).",
+      "Nouvel émetteur absent de ce registre : sigle officiel en minuscules s'il est usuel (insee, drees, cnam), sinon nom complet en kebab-case (cour-des-comptes, senat). L'ajouter ici.",
+      "Co-signataires : ranger sous le premier émetteur par ordre alphabétique (ex. IGAS + IGF -> igas/).",
+      "Séries récurrentes déclarées dans 'series' : archive/<emetteur>/<serie>/<millesime>/<fichier>.<ext>.",
+      "Millésime : année du texte pour une série budgétaire (plf/2026), sinon année de publication en couverture.",
+      "Nom de fichier : minuscules ASCII, tirets, sans répéter l'émetteur ni l'année déjà présents dans le chemin ; numéro officiel en préfixe si présent (r504-, ip1994-, ni-2025-05-)."
+    ]
+  },
+  "emetteurs": {
+    "acpr": {
+      "nom": "Autorité de contrôle prudentiel et de résolution"
+    },
+    "ademe": {
+      "nom": "Agence de la transition écologique"
+    },
+    "anah": {
+      "nom": "Agence nationale de l'habitat"
+    },
+    "anses": {
+      "nom": "Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail"
+    },
+    "arcom": {
+      "nom": "Autorité de régulation de la communication audiovisuelle et numérique",
+      "alias": ["hadopi", "csa"]
+    },
+    "assemblee-nationale": {
+      "nom": "Assemblée nationale",
+      "alias": ["an"]
+    },
+    "banque-de-france": {
+      "nom": "Banque de France",
+      "alias": ["bdf"]
+    },
+    "cae": {
+      "nom": "Conseil d'analyse économique"
+    },
+    "ccss": {
+      "nom": "Commission des comptes de la sécurité sociale"
+    },
+    "cerema": {
+      "nom": "Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement"
+    },
+    "cereq": {
+      "nom": "Centre d'études et de recherches sur les qualifications"
+    },
+    "cespm": {
+      "nom": "Comité éthique et scientifique de Parcoursup"
+    },
+    "cnam": {
+      "nom": "Caisse nationale de l'assurance maladie",
+      "alias": ["ameli"]
+    },
+    "cnav": {
+      "nom": "Caisse nationale d'assurance vieillesse"
+    },
+    "cnsru": {
+      "nom": "Commission nationale SRU"
+    },
+    "conseil-constitutionnel": {
+      "nom": "Conseil constitutionnel",
+      "alias": ["cc"]
+    },
+    "conseil-etat": {
+      "nom": "Conseil d'État",
+      "alias": ["ce"]
+    },
+    "cor": {
+      "nom": "Conseil d'orientation des retraites"
+    },
+    "cour-des-comptes": {
+      "nom": "Cour des comptes",
+      "alias": ["ccomptes", "cdc"],
+      "series": ["neb", "ralfss"]
+    },
+    "cpo": {
+      "nom": "Conseil des prélèvements obligatoires"
+    },
+    "cre": {
+      "nom": "Commission de régulation de l'énergie"
+    },
+    "dares": {
+      "nom": "Direction de l'animation de la recherche, des études et des statistiques"
+    },
+    "depp": {
+      "nom": "Direction de l'évaluation, de la prospective et de la performance"
+    },
+    "deps": {
+      "nom": "Département des études, de la prospective, des statistiques et de la documentation"
+    },
+    "dgac": {
+      "nom": "Direction générale de l'aviation civile"
+    },
+    "dgaln": {
+      "nom": "Direction générale de l'aménagement, du logement et de la nature"
+    },
+    "dgcl": {
+      "nom": "Direction générale des collectivités locales"
+    },
+    "dge": {
+      "nom": "Direction générale des entreprises"
+    },
+    "dgfip": {
+      "nom": "Direction générale des finances publiques",
+      "alias": ["bofip"]
+    },
+    "dgtresor": {
+      "nom": "Direction générale du Trésor",
+      "alias": ["tresor", "tresor-eco"]
+    },
+    "dhup": {
+      "nom": "Direction de l'habitat, de l'urbanisme et des paysages"
+    },
+    "douanes": {
+      "nom": "Direction générale des douanes et droits indirects",
+      "alias": ["dgddi"]
+    },
+    "drees": {
+      "nom": "Direction de la recherche, des études, de l'évaluation et des statistiques"
+    },
+    "dsr": {
+      "nom": "Délégation à la sécurité routière"
+    },
+    "france-competences": {
+      "nom": "France compétences",
+      "alias": ["fc"]
+    },
+    "france-strategie": {
+      "nom": "France Stratégie / Haut-Commissariat au Plan",
+      "alias": ["fs", "strategie", "cnepi", "haut-commissariat-au-plan"]
+    },
+    "gouvernement": {
+      "nom": "Gouvernement (projets et lois de finances, PLFSS, rapports au Gouvernement)",
+      "series": ["plf", "plr", "plfss"]
+    },
+    "hcfea": {
+      "nom": "Haut Conseil de la famille, de l'enfance et de l'âge"
+    },
+    "hcfp": {
+      "nom": "Haut Conseil des finances publiques"
+    },
+    "iga": {
+      "nom": "Inspection générale de l'administration"
+    },
+    "igas": {
+      "nom": "Inspection générale des affaires sociales"
+    },
+    "igedd": {
+      "nom": "Inspection générale de l'environnement et du développement durable",
+      "alias": ["cgedd"]
+    },
+    "igesr": {
+      "nom": "Inspection générale de l'éducation, du sport et de la recherche"
+    },
+    "igf": {
+      "nom": "Inspection générale des finances"
+    },
+    "ih2ef": {
+      "nom": "Institut des hautes études de l'éducation et de la formation"
+    },
+    "injep": {
+      "nom": "Institut national de la jeunesse et de l'éducation populaire"
+    },
+    "insee": {
+      "nom": "Institut national de la statistique et des études économiques"
+    },
+    "inserm": {
+      "nom": "Institut national de la santé et de la recherche médicale"
+    },
+    "irdes": {
+      "nom": "Institut de recherche et documentation en économie de la santé"
+    },
+    "mildeca": {
+      "nom": "Mission interministérielle de lutte contre les drogues et les conduites addictives"
+    },
+    "ministere-culture": {
+      "nom": "Ministère de la Culture",
+      "alias": ["culture"]
+    },
+    "ministere-ecologie": {
+      "nom": "Ministère de la Transition écologique",
+      "alias": ["ecologie"]
+    },
+    "ministere-economie": {
+      "nom": "Ministère de l'Économie et des Finances",
+      "alias": ["bercy"]
+    },
+    "ministere-education": {
+      "nom": "Ministère de l'Éducation nationale",
+      "alias": ["men"]
+    },
+    "ministere-enseignement-superieur": {
+      "nom": "Ministère de l'Enseignement supérieur et de la Recherche",
+      "alias": ["mesr", "menesr"]
+    },
+    "ministere-justice": {
+      "nom": "Ministère de la Justice",
+      "alias": ["justice"]
+    },
+    "ministere-sante": {
+      "nom": "Ministère de la Santé",
+      "alias": ["sante"]
+    },
+    "ofdt": {
+      "nom": "Observatoire français des drogues et des tendances addictives"
+    },
+    "onisr": {
+      "nom": "Observatoire national interministériel de la sécurité routière"
+    },
+    "onpe": {
+      "nom": "Observatoire national de la précarité énergétique"
+    },
+    "oqali": {
+      "nom": "Observatoire de l'alimentation"
+    },
+    "sante-publique-france": {
+      "nom": "Santé publique France",
+      "alias": ["spf"]
+    },
+    "sdes": {
+      "nom": "Service des données et études statistiques"
+    },
+    "senat": {
+      "nom": "Sénat"
+    },
+    "sgfgas": {
+      "nom": "Société de gestion des financements et de la garantie de l'accession sociale à la propriété"
+    },
+    "sies": {
+      "nom": "Sous-direction des systèmes d'information et des études statistiques"
+    },
+    "ssmsi": {
+      "nom": "Service statistique ministériel de la sécurité intérieure"
+    },
+    "unedic": {
+      "nom": "Unédic"
+    },
+    "urssaf": {
+      "nom": "Urssaf Caisse nationale",
+      "alias": ["acoss"]
+    }
+  }
+}

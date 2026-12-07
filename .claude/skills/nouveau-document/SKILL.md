@@ -9,7 +9,7 @@ Tu orchestres l'entrée d'un document ou d'une collection (règles générales :
 
 ## 1. Retrouver les PDF et leur source officielle
 
-- **Les documents.** Cherche les PDF dans `archive/` (`find archive -iname '*vm-t2*' | sort`), déduis les identifiants sur le modèle du catalogue et écarte ceux déjà présents. Un PDF absent se télécharge depuis sa page officielle dans `archive/<famille>/<millesime>/<fichier>.pdf`.
+- **Les documents.** Cherche les PDF dans `archive/` (`find archive -iname '*vm-t2*' | sort`), déduis les identifiants sur le modèle du catalogue et écarte ceux déjà présents. Un PDF absent se télécharge depuis sa page officielle dans `archive/<emetteur>/[serie/]<millesime>/<fichier>.pdf` selon `referentiels/emetteurs.json` (ex. `archive/gouvernement/plf/2026/vm-t2.pdf`).
 - **La provenance** (`catalogue.json`) : `page_publication`, `url_pdf`, `recupere_le`, `date_publication`. Vérifie chaque URL (`curl -sIL <url>` répond 200 avec le bon contenu) et le SHA-256 du fichier téléchargé.
 - **Si un site bloque** (voir `AGENTS.md`, « Sources bloquées ») : demande tout de suite à l'humain, en **une seule question pour tous les documents**, les fichiers absents ou métadonnées manquantes (titre exact et URL officielle). Continue sans attendre sur les PDF déjà présents ; ce qui reste inconnu va dans `a_completer`.
 - **Réutilisation** : `information-publique` pour une administration ; signale tout document protégé (`cite-seulement`, non publié en entier).

@@ -12,14 +12,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2026/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2026/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -34,14 +39,18 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-finances-les/documents-annexes-plf-2025",
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2025/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2025/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": ["date_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2024-vm-t2",
@@ -55,14 +64,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2024/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2024/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2023-vm-t2",
@@ -76,14 +90,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2023/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2023/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2022-vm-t2",
@@ -97,14 +116,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2022/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2022/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2021-vm-t2",
@@ -118,14 +142,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2021/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2021/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2020-vm-t2",
@@ -139,14 +168,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2020/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2020/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -161,14 +195,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2019/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2019/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -183,14 +222,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2018/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2018/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2017-vm-t2",
@@ -204,14 +248,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2017/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2017/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2016-vm-t2",
@@ -225,14 +274,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2016/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2016/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2015-vm-t2",
@@ -246,14 +300,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2015/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2015/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2014-vm-t2",
@@ -267,14 +326,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2014/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2014/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2013-vm-t2",
@@ -288,14 +352,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2013/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2013/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2012-vm-t2",
@@ -309,14 +378,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2012/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2012/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2011-vm-t2",
@@ -330,14 +404,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2011/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2011/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2010-vm-t2",
@@ -351,14 +430,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2010/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2010/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2009-vm-t2",
@@ -372,14 +456,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2009/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2009/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2009",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2008-vm-t2",
@@ -393,7 +482,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2008/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2008/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -403,7 +492,12 @@
       "profil": {
         "header_margin": 85.0
       },
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2007-vm-t2",
@@ -417,7 +511,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2007/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2007/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -427,7 +521,12 @@
       "profil": {
         "header_margin": 85.0
       },
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2006-vm-t2",
@@ -441,7 +540,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2006/vm-t2.pdf",
+      "fichier_local": "archive/gouvernement/plf/2006/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -451,7 +550,12 @@
       "profil": {
         "header_margin": 85.0
       },
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -466,14 +570,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2026/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2026/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -488,14 +597,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2027/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2025-vm-t1",
@@ -509,14 +623,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2025/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2025/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2024-vm-t1",
@@ -530,14 +649,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2024/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2024/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2023-vm-t1",
@@ -551,14 +675,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2023/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2023/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2022-vm-t1",
@@ -572,14 +701,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2022/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2022/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2021-vm-t1",
@@ -593,14 +727,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2021/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2021/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2020-vm-t1",
@@ -614,14 +753,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2020/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2020/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2019-vm-t1",
@@ -635,14 +779,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2019/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2019/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2018-vm-t1",
@@ -656,14 +805,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2018/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2018/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2017-vm-t1",
@@ -677,14 +831,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2017/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2017/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2016-vm-t1",
@@ -698,14 +857,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2016/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2016/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2015-vm-t1",
@@ -719,14 +883,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2015/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2015/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2014-vm-t1",
@@ -740,14 +909,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2014/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2014/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2013-vm-t1",
@@ -761,14 +935,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2013/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2013/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2012-vm-t1",
@@ -782,14 +961,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2012/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2012/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2011-vm-t1",
@@ -803,14 +987,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2011/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2011/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2010-vm-t1",
@@ -824,14 +1013,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2010/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2010/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2009-vm-t1",
@@ -845,14 +1039,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2009/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2009/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -867,14 +1066,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2008/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2008/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2007-vm-t1",
@@ -888,14 +1092,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2007/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2007/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2006-vm-t1",
@@ -909,14 +1118,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2006/vm-t1.pdf",
+      "fichier_local": "archive/gouvernement/plf/2006/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2027-ep",
@@ -930,14 +1144,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2027/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2027/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2010-ep",
@@ -951,14 +1170,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2010/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2010/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -973,14 +1197,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2011/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2011/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2012-ep",
@@ -994,14 +1223,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2012/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2012/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2013-ep",
@@ -1015,14 +1249,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2013/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2013/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2014-ep",
@@ -1036,14 +1275,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2014/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2014/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2015-ep",
@@ -1057,14 +1301,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2015/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2015/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2016-ep",
@@ -1078,14 +1327,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2016/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2016/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2017-ep",
@@ -1099,14 +1353,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2017/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2017/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2018-ep",
@@ -1120,14 +1379,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2018/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2018/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2019-ep",
@@ -1141,14 +1405,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2019/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2019/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2020-ep",
@@ -1162,7 +1431,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2020/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2020/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -1172,7 +1441,12 @@
       "profil": {
         "footer_margin": 20
       },
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2021-ep",
@@ -1186,14 +1460,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2021/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2021/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2022-ep",
@@ -1207,14 +1486,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2022/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2022/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2023-ep",
@@ -1228,14 +1512,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2023/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2023/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2024-ep",
@@ -1249,14 +1538,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2024/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2024/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2025-ep",
@@ -1270,14 +1564,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2025/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2025/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2026-ep",
@@ -1291,14 +1590,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2026/ep.pdf",
+      "fichier_local": "archive/gouvernement/plf/2026/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -1335,14 +1639,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2027/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2027/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -1357,14 +1666,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2025/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2025/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -1379,7 +1693,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2006/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2006/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -1389,7 +1703,12 @@
       "profil": {
         "footer_margin": 48.0
       },
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2007-pap-recherche",
@@ -1403,14 +1722,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2007/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2007/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2008-pap-recherche",
@@ -1424,14 +1748,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2008/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2008/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2009-pap-recherche",
@@ -1445,14 +1774,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2009/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2009/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2010-pap-recherche",
@@ -1466,14 +1800,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2010/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2010/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2011-pap-recherche",
@@ -1487,14 +1826,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2011/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2011/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -1509,14 +1853,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2012/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2012/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2013-pap-recherche",
@@ -1530,14 +1879,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2013/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2013/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2014-pap-recherche",
@@ -1551,14 +1905,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2014/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2014/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2015-pap-recherche",
@@ -1572,14 +1931,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2015/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2015/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2016-pap-recherche",
@@ -1593,14 +1957,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2016/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2016/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2017-pap-recherche",
@@ -1614,14 +1983,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2017/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2017/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2018-pap-recherche",
@@ -1635,14 +2009,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2018/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2018/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2019-pap-recherche",
@@ -1656,14 +2035,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2019/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2019/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2020-pap-recherche",
@@ -1677,14 +2061,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2020/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2020/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2021-pap-recherche",
@@ -1698,14 +2087,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2021/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2021/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2022-pap-recherche",
@@ -1719,14 +2113,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2022/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2022/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2023-pap-recherche",
@@ -1740,14 +2139,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2023/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2023/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2024-pap-recherche",
@@ -1761,14 +2165,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2024/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2024/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2025-pap-recherche",
@@ -1782,14 +2191,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2025/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2025/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2026-pap-recherche",
@@ -1803,14 +2217,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2026/pap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plf/2026/pap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2006-rap-recherche",
@@ -1824,14 +2243,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2006/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2006/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2007-rap-recherche",
@@ -1845,14 +2269,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2007/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2007/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2008-rap-recherche",
@@ -1866,14 +2295,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2008/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2008/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2009-rap-recherche",
@@ -1887,14 +2321,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2009/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2009/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2010-rap-recherche",
@@ -1908,14 +2347,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2010/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2010/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2011-rap-recherche",
@@ -1929,14 +2373,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2011/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2011/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"],
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
       "repere": true
     },
     {
@@ -1951,14 +2400,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2012/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2012/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2013-rap-recherche",
@@ -1972,14 +2426,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2013/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2013/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2014-rap-recherche",
@@ -1993,14 +2452,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2014/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2014/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2015-rap-recherche",
@@ -2014,14 +2478,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2015/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2015/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2016-rap-recherche",
@@ -2035,14 +2504,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2016/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2016/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2017-rap-recherche",
@@ -2056,14 +2530,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2017/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2017/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2018-rap-recherche",
@@ -2077,14 +2556,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2018/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2018/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2019-rap-recherche",
@@ -2098,14 +2582,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2019/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2019/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2020-rap-recherche",
@@ -2119,14 +2608,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2020/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2020/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2021-rap-recherche",
@@ -2140,14 +2634,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2021/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2021/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2022-rap-recherche",
@@ -2161,14 +2660,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2022/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2022/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2023-rap-recherche",
@@ -2182,14 +2686,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2023/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2023/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2024-rap-recherche",
@@ -2203,14 +2712,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2024/rap-recherche-enseignement-superieur.pdf",
+      "fichier_local": "archive/gouvernement/plr/2024/rap-recherche-enseignement-superieur.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2006-pap-defense",
@@ -2224,7 +2738,7 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2006/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2006/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
@@ -2234,7 +2748,11 @@
       "profil": {
         "footer_margin": 48.0
       },
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2007-pap-defense",
@@ -2248,14 +2766,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2007/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2007/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2008-pap-defense",
@@ -2269,14 +2791,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2008/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2008/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2009-pap-defense",
@@ -2290,14 +2816,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2009/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2009/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2010-pap-defense",
@@ -2311,14 +2841,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2010/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2010/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2011-pap-defense",
@@ -2332,14 +2866,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2011/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2011/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2012-pap-defense",
@@ -2353,14 +2891,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2012/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2012/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2013-pap-defense",
@@ -2374,14 +2916,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2013/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2013/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2014-pap-defense",
@@ -2395,14 +2941,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2014/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2014/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2015-pap-defense",
@@ -2416,14 +2966,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2015/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2015/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2016-pap-defense",
@@ -2437,14 +2991,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2016/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2016/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2017-pap-defense",
@@ -2458,14 +3016,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2017/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2017/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2018-pap-defense",
@@ -2479,14 +3041,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2018/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2018/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2019-pap-defense",
@@ -2500,14 +3066,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2019/projet-loi-finances-les/budget-general-projets-annuels",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2019/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2019/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2020-pap-defense",
@@ -2521,14 +3090,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2020/projet-loi-finances-les/budget-general-projets-annuels?page=14",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2020/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2020/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2021-pap-defense",
@@ -2542,14 +3114,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2021/projet-loi-finances-les/budget-general-projets-annuels?page=16",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2021/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2021/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2022-pap-defense",
@@ -2563,14 +3138,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-finances-les/budget-general-projets-annuels?page=10",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2022/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2022/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2023-pap-defense",
@@ -2584,14 +3162,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023/projet-loi-finances-les/budget-general-projets-annuels?page=12",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2023/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2023/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2024-pap-defense",
@@ -2605,14 +3186,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les/budget-general-projets-annuels?page=13",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2024/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2024/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2025-pap-defense",
@@ -2626,14 +3210,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-finances-les/budget-general-projets-annuels?page=17",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2025/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2025/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2026-pap-defense",
@@ -2647,14 +3234,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2026/projet-loi-finances/budget-general?page=12",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2026/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2026/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plf-2027-pap-defense",
@@ -2668,14 +3258,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plf/2027/pap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plf/2027/pap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2006-rap-defense",
@@ -2689,14 +3283,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2006/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2006/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2007-rap-defense",
@@ -2710,14 +3308,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2007/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2007/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2008-rap-defense",
@@ -2731,14 +3333,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2008/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2008/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2009-rap-defense",
@@ -2752,14 +3358,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2009/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2009/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2010-rap-defense",
@@ -2773,14 +3383,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2010/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2010/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2011-rap-defense",
@@ -2794,14 +3408,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2011/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2011/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2012-rap-defense",
@@ -2815,14 +3433,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2012/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2012/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2013-rap-defense",
@@ -2836,14 +3458,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2013/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2013/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2014-rap-defense",
@@ -2857,14 +3483,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2014/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2014/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2015-rap-defense",
@@ -2878,14 +3508,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2015/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2015/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2016-rap-defense",
@@ -2899,14 +3533,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2016/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2016/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2017-rap-defense",
@@ -2920,14 +3558,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2017/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2017/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2018-rap-defense",
@@ -2941,14 +3583,18 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2018/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2018/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2019-rap-defense",
@@ -2962,14 +3608,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2019/projet-loi-reglement-budget/budget-general?page=15",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2019/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2019/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2020-rap-defense",
@@ -2983,14 +3632,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2020/projet-loi-reglement/budget-general?page=15",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2020/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2020/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2021-rap-defense",
@@ -3004,14 +3656,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2021/projet-loi-reglement/budget-general?page=13",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2021/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2021/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2022-rap-defense",
@@ -3025,14 +3680,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-reglement/budget-general?page=17",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2022/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2022/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2023-rap-defense",
@@ -3046,14 +3704,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-relatif-aux-resultats/budget-general?page=13",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2023/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2023/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2024-rap-defense",
@@ -3067,14 +3728,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-relatif-aux-resultats/budget-general?page=13",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2024/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2024/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "plr-2025-rap-defense",
@@ -3088,14 +3752,17 @@
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-relatif-aux-resultats/budget-general?page=14",
       "url_pdf": null,
       "recupere_le": "2026-12-04",
-      "fichier_local": "archive/plr/2025/rap-defense.pdf",
+      "fichier_local": "archive/gouvernement/plr/2025/rap-defense.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "url_pdf"]
+      "a_completer": [
+        "date_publication",
+        "url_pdf"
+      ]
     },
     {
       "id": "cpo-2024-egalite-imposition-revenus",
@@ -3154,14 +3821,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2026/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2026/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2006-pap-justice",
@@ -3175,14 +3847,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2006/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2006/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2007-pap-justice",
@@ -3196,14 +3873,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2007/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2007/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2008-pap-justice",
@@ -3217,14 +3899,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2008/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2008/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2009-pap-justice",
@@ -3238,14 +3925,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2009/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2009/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2010-pap-justice",
@@ -3259,14 +3951,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2010/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2010/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2011-pap-justice",
@@ -3280,14 +3977,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2011/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2011/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2012-pap-justice",
@@ -3301,14 +4003,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2012/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2012/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2013-pap-justice",
@@ -3322,14 +4029,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2013/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2013/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2014-pap-justice",
@@ -3343,14 +4055,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2014/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2014/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2015-pap-justice",
@@ -3364,14 +4081,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2015/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2015/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2016-pap-justice",
@@ -3385,14 +4107,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2016/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2016/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2017-pap-justice",
@@ -3406,14 +4133,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2017/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2017/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2018-pap-justice",
@@ -3427,14 +4159,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2018/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2018/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2019-pap-justice",
@@ -3448,14 +4185,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2019/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2019/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2020-pap-justice",
@@ -3469,14 +4211,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2020/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2020/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2021-pap-justice",
@@ -3490,14 +4237,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2021/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2021/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2022-pap-justice",
@@ -3511,14 +4263,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2022/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2022/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2023-pap-justice",
@@ -3532,14 +4289,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2023/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2023/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2024-pap-justice",
@@ -3553,14 +4315,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2024/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2024/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2025-pap-justice",
@@ -3574,14 +4341,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2025/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2025/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plf-2027-pap-justice",
@@ -3595,14 +4367,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plf/2027/pap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plf/2027/pap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2025-rap-justice",
@@ -3616,14 +4393,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2025/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2025/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2006-rap-justice",
@@ -3637,14 +4419,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2006/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2006/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2007-rap-justice",
@@ -3658,14 +4445,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2007/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2007/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2008-rap-justice",
@@ -3679,14 +4471,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2008/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2008/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2009-rap-justice",
@@ -3700,14 +4497,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2009/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2009/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2010-rap-justice",
@@ -3721,14 +4523,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2010/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2010/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2011-rap-justice",
@@ -3742,14 +4549,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2011/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2011/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2012-rap-justice",
@@ -3763,14 +4575,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2012/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2012/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2013-rap-justice",
@@ -3784,14 +4601,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2013/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2013/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2014-rap-justice",
@@ -3805,14 +4627,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2014/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2014/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2015-rap-justice",
@@ -3826,14 +4653,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2015/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2015/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2016-rap-justice",
@@ -3847,14 +4679,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2016/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2016/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2017-rap-justice",
@@ -3868,14 +4705,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2017/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2017/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2018-rap-justice",
@@ -3889,14 +4731,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2018/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2018/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2019-rap-justice",
@@ -3910,14 +4757,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2019/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2019/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2020-rap-justice",
@@ -3931,14 +4783,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2020/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2020/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2021-rap-justice",
@@ -3952,14 +4809,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2021/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2021/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2022-rap-justice",
@@ -3973,14 +4835,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2022/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2022/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2023-rap-justice",
@@ -3994,14 +4861,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2023/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2023/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     },
     {
       "id": "plr-2024-rap-justice",
@@ -4015,14 +4887,19 @@
       "page_publication": null,
       "url_pdf": null,
       "recupere_le": null,
-      "fichier_local": "archive/plr/2024/rap-justice.pdf",
+      "fichier_local": "archive/gouvernement/plr/2024/rap-justice.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
-      "a_completer": ["date_publication", "page_publication", "url_pdf", "recupere_le"]
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     }
   ]
 }
