@@ -8,6 +8,14 @@ import time
 from .parseur import source
 
 
+def _un(fn, job, *args):
+    """Un document, puis ses tableaux quittent la mémoire du processus, qui en construira d'autres."""
+    try:
+        return fn(job, *args)
+    finally:
+        source.oublier_tables()
+
+
 def construire(fn, jobs, *args, t0=None):
     """`fn(job, *args)` pour chaque job, dans `source.processus_max()` processus au plus ; résultats dans
     l'ordre des jobs. Si le noyau tue un processus (mémoire épuisée), ce qui est fini est gardé et le reste
@@ -18,7 +26,7 @@ def construire(fn, jobs, *args, t0=None):
     while reste := [k for k, r in enumerate(results) if r is None]:
         casse = None
         with concurrent.futures.ProcessPoolExecutor(n, mp_context=multiprocessing.get_context("fork")) as ex:
-            futs = {ex.submit(fn, jobs[k], *args): k for k in reste}
+            futs = {ex.submit(_un, fn, jobs[k], *args): k for k in reste}
             for fut in concurrent.futures.as_completed(futs):
                 k = futs[fut]
                 if isinstance(fut.exception(), concurrent.futures.process.BrokenProcessPool):

@@ -21,12 +21,12 @@ class _Pool:
     def __exit__(self, *a):
         return False
 
-    def submit(self, fn, job, *args):
+    def submit(self, fn, *args):
         fut = concurrent.futures.Future()
-        if self.casse and job["id"] == "b":
+        if self.casse and {"id": "b"} in args:
             fut.set_exception(concurrent.futures.process.BrokenProcessPool())
         else:
-            fut.set_result(fn(job, *args))
+            fut.set_result(fn(*args))
         return fut
 
 
@@ -43,3 +43,9 @@ class TestConstruireEnParallele(unittest.TestCase):
         self.assertEqual(appels, ["a", "c", "b"])  # a et c ne sont pas reconstruits
         self.assertIn("mémoire épuisée pendant b", out.getvalue())
         self.assertEqual(_Pool.ouverts, 2)
+
+    def test_tableaux_oublies_apres_chaque_document(self):
+        with mock.patch.object(parallele.source, "_TABLES", {}) as tables, \
+             mock.patch.object(parallele.source, "_DISK", {}):
+            parallele._un(lambda j: tables.update({(j, 0): []}), "doc")
+            self.assertEqual(tables, {})

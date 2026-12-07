@@ -295,6 +295,14 @@ def flush_table_cache():
 atexit.register(flush_table_cache)
 
 
+def oublier_tables():
+    """Écrit les pages calculées sur disque, puis les retire de la mémoire. Un processus qui construit
+    plusieurs documents à la suite garderait sinon les tableaux de tous (plusieurs Go)."""
+    flush_table_cache()
+    _TABLES.clear()
+    _DISK.clear()
+
+
 def _find_tables(page):
     """Le calcul lui-même, sous la forme sérialisée."""
     try:
