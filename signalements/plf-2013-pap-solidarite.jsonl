@@ -1,0 +1,2 @@
+{"id": 1, "bloc": "p064-t370", "nature": "defaut", "etiquette": "total-portee", "constat": "« TOTAL des dépenses N des services hors c… », colonne Exécution 2011 : le PDF imprime 193,17 ; la structure somme les rangées 1-5 et 7-10 (1 416,57). Portée du total mal lue.", "auteur": "agent", "date": "2026-12-07"}
+{"id": 2, "bloc": "p065-t113", "nature": "defaut", "etiquette": "total-portee", "constat": "Ligne « TOTAL », colonne 2 : le PDF imprime 61,2 ; la structure somme les rangées 0-2 et 7 (87,90), une ligne en trop.", "auteur": "agent", "date": "2026-12-07"}

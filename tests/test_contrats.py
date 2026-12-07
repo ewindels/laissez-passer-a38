@@ -1081,6 +1081,21 @@ class TestSommeMission(unittest.TestCase):
         self.assertEqual([t[1] for t in cs[0]["termes"]], [1, 2])
         self.assertEqual(cs[0]["colonnes"], [1, 2])
 
+        # 4. Rangée de référence en tête (« LFI ») : le total ne somme que les composantes qui suivent
+        t_ref = {"page": 85, "tableau": {
+            "colonnes": ["en M€", "2013", "2014"],
+            "lignes": [
+                ["LFI", "8 155", "8 400"],
+                ["AAH-1 montant versé", "4 693", "4 792"],
+                ["AAH-2 montant versé", "3 154", "3 380"],
+                ["compléments AAH montant", "327", "339"],
+                ["Total AAH versée", "8 174", "8 511"],
+            ],
+        }}
+        cs = calculs([t_ref], 0)
+        self.assertEqual(cs[0]["lecture"], "reference-en-tete")
+        self.assertEqual([t[1] for t in cs[0]["termes"]], [1, 2, 3])
+
 
 if __name__ == "__main__":
     unittest.main()

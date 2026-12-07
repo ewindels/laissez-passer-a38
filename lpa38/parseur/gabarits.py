@@ -13,6 +13,7 @@ class Gabarit:
     header_margin: float = 55.0          # points depuis le haut : en-tête de page
     footer_margin: float = 40.0          # points depuis le bas : pied de page
     running_header_limit: float = 100.0  # limite basse d'un en-tête courant sur plusieurs lignes
+    running_header_gap: float = 4.0      # interligne maximal entre deux lignes d'un même en-tête courant
     body_line_min_width: float = 350.0   # largeur minimale d'une ligne de texte courant (taille du corps)
     text_colors: tuple = (0, 0x231F20, 0x1D1D1B)  # couleurs du texte ordinaire ; les autres comptent comme couleur
     toc_number_x: float = 0.75           # un numéro de page de sommaire commence au-delà de cette fraction de la largeur

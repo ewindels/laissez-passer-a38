@@ -166,15 +166,11 @@ def _top_level(rows, idx, side, points=False, multipage=False):
     return out if 2 <= len(out) < len(keys) else None
 
 
-def _num_rows(rows, idx, cols, points=False):
-    return [i for i in idx if any(c < len(rows[i]) and value(rows[i][c], points) is not None for c in cols)]
-
-
 def _paired(rows, idx, cols, points=False):
     """Rangées en paires (Prévision / Consommation) ou en trios : les premières de chaque groupe ; dans des
     paires à deux niveaux (action, sous-action), celles qui ne sont pas des sous-totaux implicites ; et les
     rangées d'une nomenclature numérotée de premier niveau (« 10 », « 15 – … », « 150 / … »)."""
-    num = _num_rows(rows, idx, cols, points)
+    num = [i for i in idx if any(c < len(rows[i]) and value(rows[i][c], points) is not None for c in cols)]
     out = []
     for step in (2, 3):
         if len(num) >= step and not len(num) % step:
@@ -428,8 +424,9 @@ def calculs(tables, k, exclure_colonne=None):
                         cands.append(("total-precedent-et-dernier-sous-total", here([prev, seg[-1]]), 2))
                 if len(seg) >= 3 and _sous_total(rows, seg, side_cols, points) and any(value(rows[seg[0]][c], points) is not None for c in side_cols if c < len(rows[seg[0]])):
                     cands.append(("mouvements-entre-initial-et-total", here(seg[1:-1]), 1))
-                if len(seg) >= 4:
-                    cands.extend(("nomenclature-a-niveaux-complets", here(seg), 4, d, None) for d in (2, 3))
+                if len(seg) >= 3 and not SOUS_TOTAL.match(lbl_tot):  # référence en tête (« LFI ») : on la saute
+                    cands.append(("reference-en-tete", here(seg[1:]), 2))
+                cands.extend(("nomenclature-a-niveaux-complets", here(seg), 4, d, None) for d in (2, 3) if len(seg) >= 4)
                 if (mate := _mate(rows, i, seg, side_cols, points)) is not None:
                     cands.append(("total-apparie", here(seg) + [(k, mate, "-")], 3))
                 if SOUS_TOTAL.match(lbl_tot) and i + 1 < len(rows) and TOTAL.match(label(i + 1)) and not SOUS_TOTAL.match(label(i + 1)):

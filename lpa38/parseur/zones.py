@@ -24,14 +24,13 @@ def zone(line, page_height):
 
 
 
-RUNNING_HEADER_GAP = 4.0  # interligne maximal entre deux lignes d'un même en-tête courant
 
 
 def mark_running_header(all_lines, heights):
     """Prolonge l'en-tête de page vers le bas quand l'en-tête courant tient sur plusieurs lignes.
 
     Une ligne du corps appartient à l'en-tête si elle colle à l'en-tête (interligne d'au plus
-    RUNNING_HEADER_GAP), finit avant `running_header_limit` (profil), et si son rang sous l'en-tête et sa
+    `running_header_gap`, profil), finit avant `running_header_limit` (profil), et si son rang sous l'en-tête et sa
     taille se retrouvent sur au moins un quart des pages (un titre courant, pas le début du texte).
     La suite d'une ligne d'en-tête trop longue (même taille, juste dessous) en fait aussi partie.
     Ces lignes sont marquées `zone = "entete"`, que `zone` respecte.
@@ -44,7 +43,7 @@ def mark_running_header(all_lines, heights):
         bottom = max(l["bbox"][3] for l in head)
         out, rank, top, prev_sz = [], -1, None, None
         for l in sorted((l for l in lines if zone(l, h) == "corps"), key=lambda l: l["bbox"][1]):
-            if l["bbox"][1] - bottom > RUNNING_HEADER_GAP or l["bbox"][3] > actif().running_header_limit:
+            if l["bbox"][1] - bottom > actif().running_header_gap or l["bbox"][3] > actif().running_header_limit:
                 break
             sz = round(l["size"], 1)
             if top is None or l["bbox"][1] - top > 1:  # nouvelle rangée de l'en-tête
