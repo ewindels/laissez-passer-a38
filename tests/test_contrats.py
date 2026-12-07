@@ -661,6 +661,34 @@ class TestIntertitresPlan(unittest.TestCase):
         self.assertEqual([b["type"] for b in merged], ["titre", "titre"])
         self.assertEqual(merged[0]["niveau"], 4)
 
+    def test_phrase_dans_la_couleur_du_texte_courant(self):
+        from lpa38.parseur.blocs import block_items
+        from lpa38.parseur.titres import HeadingStyles
+
+        bleu = 0x2F4077
+
+        def ln(y, text, bold=False):
+            d = self._ln(y, text, bold=bold)
+            d["colored"] = True
+            d["spans"][0]["color"] = bleu
+            return d
+
+        # le bleu porte une part du texte courant : une phrase de deux lignes en bleu reste paragraphe
+        styles = HeadingStyles(body=9.0, sizes=[12.0, 9.0], body_colors=(0, bleu))
+        lns = [ln(100, "Par ailleurs, la coordination des acteurs relève"), ln(112, "d’un comité interministériel.")]
+        self.assertEqual([b["type"] for b in block_items(lns, styles, 842.0)], ["paragraphe"])
+        lns = [ln(100, "– la dissuasion nucléaire qui vise à protéger la France"), ln(112, "contre toute agression")]
+        self.assertEqual([b["type"] for b in block_items(lns, styles, 842.0)], ["liste"])
+        # intertitres dans la même couleur : court sans ponctuation, en capitales, ou en gras
+        for lns in ([ln(100, "La discipline des magistrats")], [ln(100, "DESCRIPTION DU PROJET.")],
+                    [ln(100, "Les domaines prioritaires :", bold=True)], [ln(100, "e) La Grande école du numérique")],
+                    [ln(100, "niveau de formation")]):
+            self.assertEqual([b["type"] for b in block_items(lns, styles, 842.0)], ["titre"])
+        # couleur d'accent, absente du texte courant : la phrase reste un titre comme avant
+        styles = HeadingStyles(body=9.0, sizes=[12.0, 9.0], body_colors=(0,))
+        lns = [ln(100, "Par ailleurs, la coordination des acteurs relève"), ln(112, "d’un comité interministériel.")]
+        self.assertEqual([b["type"] for b in block_items(lns, styles, 842.0)], ["titre"])
+
 
 class TestRecollementEtTotaux(unittest.TestCase):
     def test_recollement_legende_et_super_entete(self):

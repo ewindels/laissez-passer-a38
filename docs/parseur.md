@@ -55,6 +55,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | --- | --- | --- |
 | Gras ou rangée hors grille pris pour un titre ; aucun titre reconnu | `heading_styles`, `HeadingStyles`, `amount_row` | `parseur/titres.py`, `parseur/blocs.py` |
 | Titre rendu comme paragraphe ou inversement | `block_items`, `HeadingStyles.is_heading_line` | `parseur/blocs.py`, `parseur/titres.py` |
+| Paragraphe en couleur du texte courant (bleu d'une présentation stratégique) pris pour un titre | `heading_styles`, `HeadingStyles.prose_in_body_color`, `line_color` | `parseur/titres.py`, `parseur/blocs.py` |
 | Titre en petites capitales (`titre-petites-capitales`) | `_small_caps_size`, `HeadingStyles.is_heading_line`, `level` | `parseur/titres.py` |
 | Titre long de 4 à 6 lignes (`titre-long`) | `block_items`, `SENTENCE_END` | `parseur/blocs.py`, `parseur/titres.py` |
 | Titre encadré lu comme tableau d'une cellule (`titre-encadre`) | `framed_heading` (dans `generic_page`) | `parseur/page.py` |

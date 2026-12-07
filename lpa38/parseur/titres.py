@@ -74,15 +74,31 @@ class HeadingStyles:
     Le niveau dépend de la taille : la plus grande taille de titre est le niveau 1.
     """
 
-    def __init__(self, body, sizes, others=()):
+    def __init__(self, body, sizes, others=(), body_colors=()):
         self.body = body
         self.others = others  # autres tailles de corps, plus petites (`heading_styles`)
         self.sizes = sizes  # tailles de titres, de la plus grande à la plus petite
+        self.body_colors = body_colors  # couleurs du texte courant (`heading_styles`)
 
     def _size_matches(self, size, ln):
         if size >= self.body + 0.7:
             return True
         return size >= min((self.body, *self.others)) - 0.05 and (ln["bold"] or ln["colored"])
+
+    def prose_in_body_color(self, lines):
+        """Vrai pour des lignes au corps du texte, sans gras, dans une couleur du texte courant
+        (paragraphes en bleu d'une présentation stratégique), qui se lisent comme une phrase : elles
+        finissent par une ponctuation ou commencent par une puce, ou commencent par une minuscule (pas « e) ») sur plus de
+        120 caractères (suite d'un paragraphe de la page précédente), hors capitales. Ce n'est pas un titre ;
+        la fin courte d'un intitulé coupé (« niveau de formation ») en reste un."""
+        if not lines or any(l["bold"] or l["size"] >= self.body + 0.7 or not l["colored"]
+                            or line_color(l) not in self.body_colors for l in lines):
+            return False
+        text = " ".join(l["text"].strip() for l in lines)
+        if not any(c.islower() for c in text):
+            return False
+        return bool(re.search(r"[.;:,!?…]$", text)) or text[:1] in "•▪◦■□➢►–-" or (
+            text[:1].islower() and len(text) > 120 and not re.match(r"[a-z]\)", text))
 
     def is_heading_line(self, ln):
         if self._size_matches(ln["size"], ln):
@@ -171,13 +187,18 @@ class HeadingStyles:
         return {"taille_corps": self.body, "tailles_titres": self.sizes}
 
 
+def line_color(ln):
+    """Couleur de la ligne : celle de son plus long span."""
+    return max(ln["spans"], key=lambda s: len(s["t"].strip()))["color"] if ln["spans"] else 0
+
+
 def heading_styles(all_lines, heights, exclude_pages=(), table_rects=None):
     # Taille du corps : mesurée sur le texte courant (blocs d'au moins trois lignes larges),
     # pour que les cellules de tableaux, courtes et nombreuses, ne l'emportent pas.
     # Les lignes situées dans un tableau repéré (table_rects : page -> rectangles) sont
     # écartées : des cellules larges, sur plusieurs lignes, imitent sinon du texte courant.
     table_rects = table_rects or {}
-    chars = collections.Counter()
+    chars, colors = collections.Counter(), collections.Counter()
     for pno, lines in enumerate(all_lines):
         if pno in exclude_pages:
             continue
@@ -190,11 +211,15 @@ def heading_styles(all_lines, heights, exclude_pages=(), table_rects=None):
                 continue
             if per_block[ln["block"]] >= 3 and ln["bbox"][2] - ln["bbox"][0] > actif().body_line_min_width:
                 chars[ln["size"]] += len(ln["text"].strip())
+                colors[line_color(ln)] += len(ln["text"].strip())
     body = max(chars, key=chars.get)
     # un second corps, un peu plus petit, qui porte une bonne part du texte courant (une partie
     # du document composée en 8 pt, le reste en 9 pt) : ses lignes en gras sont des titres
     others = tuple(s for s, n in chars.items() if 0 < body - s <= 1.5 and n >= chars[body] / 3)
-    probe = HeadingStyles(body, [], others)
+    # une couleur qui porte une part du texte courant (paragraphes en bleu d'une présentation
+    # stratégique) : à la taille du corps, sans gras, une phrase dans cette couleur n'est pas un titre
+    body_colors = tuple(c for c, n in colors.items() if n >= sum(colors.values()) * 0.05)
+    probe = HeadingStyles(body, [], others, body_colors)
     pages_by_size = collections.defaultdict(set)
     for pno, lines in enumerate(all_lines):
         blocks = collections.defaultdict(list)
@@ -205,7 +230,7 @@ def heading_styles(all_lines, heights, exclude_pages=(), table_rects=None):
             if len(grp) <= MAX_HEADING_LINES and all(probe.is_heading_line(l) for l in grp):
                 pages_by_size[grp[0]["size"]].add(pno)
     sizes = sorted((s for s, p in pages_by_size.items() if len(p) >= 2), reverse=True)
-    return HeadingStyles(body, sizes or [body], others)
+    return HeadingStyles(body, sizes or [body], others, body_colors)
 
 
 def push_heading(stack, level, texte):

@@ -70,7 +70,7 @@ def block_items(lines, styles, page_height):
                and all(l["size"] >= styles.body + 0.7 for l in lines)
                and not SENTENCE_END.search(" ".join(l["text"] for l in lines)))
     if ((len(lines) <= MAX_HEADING_LINES or long_ok) and all(styles.is_heading_line(l) for l in lines)
-            and not amount_row(lines)):
+            and not amount_row(lines) and not styles.prose_in_body_color(lines)):
         b = text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
         if len(b["texte"]) <= MAX_HEADING_CHARS or long_ok and len(b["texte"]) <= MAX_LONG_HEADING_CHARS:
             if len(lines) > MAX_HEADING_LINES or len(b["texte"]) > MAX_HEADING_CHARS:
