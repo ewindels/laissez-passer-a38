@@ -123,10 +123,34 @@ def merge_header(rows, width):
 OBJECTIF_INDICATEUR = re.compile(r"^(OBJECTIF|INDICATEUR) \d+(\.\d+)?$")
 
 
+_NUMERO_OBJECTIF = re.compile(r"^\d+(\.\d+)?$")
+
+
+def _objectifs_quatre_colonnes(rows):
+    """« INDICATEUR » | "" | « 1.1 » | intitulé (ou "" | « OBJECTIF » | « 1 » | intitulé) devient
+    « INDICATEUR 1.1 » | intitulé ; une rangée à une seule cellule remplie, en colonne 0 ou 3, devient
+    "" | suite. Renvoie None si le tableau n'a pas cette forme."""
+    if not rows or any(len(r) != 4 for r in rows):
+        return None
+    out = []
+    for a, b, n, t in rows:
+        label = f"{a or b} {n}"
+        if bool(a) != bool(b) and _NUMERO_OBJECTIF.match(n) and OBJECTIF_INDICATEUR.match(label):
+            out.append([label, t])
+        elif sum(1 for c in (a, b, n, t) if c) == 1 and (a or t) and out:
+            out.append(["", a or t])
+        else:
+            return None
+    return out
+
+
 def objectives_rows(rows):
     """Récapitulatif des objectifs et indicateurs (« OBJECTIF n » / « INDICATEUR n.n » | intitulé) :
     la suite d'un intitulé sur deux lignes, lue comme une rangée à première colonne vide, rejoint
-    l'intitulé de la rangée numérotée qui la précède. Renvoie None si le tableau n'a pas cette forme."""
+    l'intitulé de la rangée numérotée qui la précède. Renvoie None si le tableau n'a pas cette forme.
+    La forme à quatre colonnes des éditions anciennes (« INDICATEUR » | « OBJECTIF » | numéro | intitulé,
+    suite d'intitulé seule en colonne 0 ou 3) est d'abord ramenée à ces deux colonnes."""
+    rows = _objectifs_quatre_colonnes(rows) or rows
     if not rows or any(len(r) != 2 for r in rows) or not OBJECTIF_INDICATEUR.match(rows[0][0]):
         return None
     if not all(OBJECTIF_INDICATEUR.match(r[0]) or not r[0] for r in rows):

@@ -264,6 +264,20 @@ class TestRecapitulatifObjectifsIndicateurs(unittest.TestCase):
         # un autre tableau à deux colonnes garde ses rangées
         self.assertEqual(len(make_table([["Action", "Libellé"], ["", "suite"]])["lignes"]), 1)
 
+    def test_forme_a_quatre_colonnes_ramenee_a_deux(self):
+        rows = [["", "OBJECTIF", "1", "Mettre en oeuvre une stratégie nationale d'adoption notamment en sécurisant les"],
+                ["procédures d'adoption à l'étranger", "", "", ""],
+                ["INDICATEUR", "", "1.1", "Proportion d'adoptions internationales réalisées par"],
+                ["", "", "", "l'intermédiaire de l'Agence"],
+                ["INDICATEUR", "", "1.2", "Délai moyen"]]
+        self.assertEqual(make_table(rows)["lignes"], [
+            ["OBJECTIF 1", "Mettre en oeuvre une stratégie nationale d'adoption notamment en sécurisant les "
+                           "procédures d'adoption à l'étranger"],
+            ["INDICATEUR 1.1", "Proportion d'adoptions internationales réalisées par l'intermédiaire de l'Agence"],
+            ["INDICATEUR 1.2", "Délai moyen"]])
+        # un tableau à quatre colonnes d'une autre forme garde ses colonnes
+        self.assertEqual(len(make_table([["Action", "", "1", "x"], ["suite", "", "", ""]])["lignes"][0]), 4)
+
 
 class TestVmT1RecettesFiscales(unittest.TestCase):
     def test_assemblage_multilignes_et_colonne_empilee(self):
