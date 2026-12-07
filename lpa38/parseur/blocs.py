@@ -38,6 +38,8 @@ def text_block(kind, lines, **extra):
 
 # Énumération en tête de bloc : « a) », « b. », « iv) »
 ENUMERATOR = re.compile(r"^[a-z]{1,4}[).]\s")
+# paragraphe énuméré (« a) », « 2. », alinéa numéroté en marge « (123) ») : sa suite peut être en retrait
+ENUMERE = re.compile(r"^(?:(?:[a-z]{1,4}|\d{1,2})[).]|\(\d{1,3}\))\s")
 
 
 NOTE_START = re.compile(r"^\[?(\d{1,3})\]?\s")
@@ -202,6 +204,7 @@ def block_items(lines, styles, page_height, corps=False):
             b["bbox"] = union([b["bbox"]] + [l["bbox"] for l in it["_extra"]])
         if it["type"] == "liste":
             b["puce"] = it["puce"]
+        b["_x0"] = it["_lines"][0]["bbox"][0] if it["_lines"] else b["bbox"][0]  # `merge_within_page`
         out.append(b)
     return out
 
@@ -241,9 +244,13 @@ def merge_within_page(body):
     out = []
     for b in body:
         prev = out[-1] if out else None
-        # suite d'une puce à retrait suspendu (puce à x, suite alignée sur le texte, x + 6 à 20)
+        # suite d'une puce (ou d'un paragraphe `ENUMERE`) à retrait suspendu (puce à x, suite alignée sur le texte,
+        # x + 6 à 20, ou 30 après un numéro), mesurée sur la première ligne de la suite : le même bloc
+        # peut revenir ensuite à la marge
         column = b.pop("_haut_de_colonne", False)  # `column_order` : suite possible au bas de la colonne gauche
-        hanging = prev is not None and prev["type"] == "liste" and 6 <= b["bbox"][0] - prev["bbox"][0] <= 20
+        x0 = b.pop("_x0", b["bbox"][0])
+        hanging = prev is not None and 6 <= x0 - prev["bbox"][0] <= (20 if prev["type"] == "liste" else 30 if (
+            prev["type"] == "paragraphe" and ENUMERE.match(prev["texte"].lstrip())) else 0)
         if prev is not None and continues(prev, b) and (column or (abs(prev["bbox"][0] - b["bbox"][0]) < 6 or hanging)
                                                         and -1 <= b["bbox"][1] - prev["bbox"][3] < 12):
             merge_into(prev, b)
