@@ -25,6 +25,44 @@ def framed_heading(table, body_lines, styles):
     return True
 
 
+def gutter(lines, w):
+    """Abscisse du blanc entre deux colonnes de texte, ou None : au moins trois lignes pleines
+    (≥ 35 % de la largeur ; les cases d'un schéma sont plus étroites) de chaque côté ; le blanc est
+    entre la fin médiane des lignes de gauche et le début médian des lignes de droite (une fin de
+    paragraphe pleine largeur compte à gauche)."""
+    left = sorted(l["bbox"][2] for l in lines if l["bbox"][2] < w * 0.55 and l["bbox"][2] - l["bbox"][0] >= w * 0.35)
+    right = sorted(l["bbox"][0] for l in lines if l["bbox"][0] > w * 0.45 and l["bbox"][2] - l["bbox"][0] >= w * 0.35)
+    if len(left) < 3 or len(right) < 3 or left[len(left) // 2] >= right[len(right) // 2]:
+        return None
+    return (left[len(left) // 2] + right[len(right) // 2]) / 2
+
+
+def column_order(body, lines, w):
+    """Page en deux colonnes (règle `deux-colonnes`) : entre deux blocs qui enjambent le blanc des
+    colonnes (titre centré, tableau pleine largeur), toute la colonne gauche puis toute la droite.
+    `body` est trié de haut en bas, notes en dernier."""
+    g = gutter(lines, w)
+    if g is None:
+        return body
+    out, seg = [], []
+    side = lambda it: 0 if it["bbox"][2] <= g + 2 else 1 if it["bbox"][0] >= g - 2 else None
+    for it in body + [None]:
+        if it is None or it["type"] == "note" or side(it) is None:
+            ordered = sorted(seg, key=side)  # tri stable : l'ordre vertical reste dans chaque colonne
+            if ordered != seg:
+                compte("deux-colonnes")
+                first = next(i for i, x in enumerate(ordered) if side(x))
+                if first:  # haut de la colonne droite : peut continuer le bas de la gauche
+                    ordered[first] = dict(ordered[first], _haut_de_colonne=True)
+            out.extend(ordered)
+            seg = []
+            if it is not None:
+                out.append(it)
+        else:
+            seg.append(it)
+    return out
+
+
 def generic_page(page, lines, styles, suite_sommaire=None):
     """Blocs d'une page sans parseur dédié, dans l'ordre de lecture. `suite_sommaire` : le dernier
     numéro de page du sommaire de la page précédente, s'il y en a un (`is_toc_page`)."""
@@ -60,5 +98,6 @@ def generic_page(page, lines, styles, suite_sommaire=None):
         body.extend(block_items(grp, styles, h))
     body.extend(b for b, _ in tables)
     body.sort(key=lambda it: (it["type"] == "note", round(it["bbox"][1] / 3), it["bbox"][0]))
+    body = column_order(body, [l for g in groups.values() for l in g], w)
     body = attach_units(merge_within_page(body))
     return furniture(head, "entete-page") + body + furniture(foot, "pied-page")

@@ -719,6 +719,31 @@ class TestIntertitresPlan(unittest.TestCase):
             self.assertEqual([t for t, _ in types(lns)], ["paragraphe"])
 
 
+class TestDeuxColonnes(unittest.TestCase):
+    def test_colonne_gauche_puis_droite(self):
+        """Page en deux colonnes : toute la gauche puis toute la droite entre deux blocs pleine largeur ;
+        le haut de la droite continue le bas de la gauche ; la suite d'une puce à retrait suspendu
+        reste dans la puce. Une page à une colonne garde son ordre."""
+        from lpa38.parseur.blocs import merge_within_page
+        from lpa38.parseur.page import column_order
+
+        b = lambda kind, x0, y, x1, t: {"type": kind, "texte": t, "bbox": [x0, y, x1, y + 9]}
+        lines = [{"bbox": [x0, y, x1, y + 9]} for y in range(100, 160, 10) for x0, x1 in ((28, 275), (308, 555))]
+        body = [b("titre", 28, 78, 134, "Structuration"), b("paragraphe", 308, 78, 555, "de la colonne."),
+                b("paragraphe", 28, 94, 211, "Quatre actions :"), b("liste", 308, 94, 555, "« conduite » ;"),
+                b("paragraphe", 28, 110, 275, "Fin de colonne coupée"), b("titre", 200, 176, 400, "Pleine largeur"),
+                b("liste", 315, 184, 555, "de favoriser au sein"), b("paragraphe", 330, 194, 555, "des services.")]
+        order = column_order(body, lines, 595)
+        self.assertEqual([x["texte"] for x in order][:5],
+                         ["Structuration", "Quatre actions :", "Fin de colonne coupée", "de la colonne.", "« conduite » ;"])
+        merged = merge_within_page(order)
+        self.assertEqual([x["texte"] for x in merged],
+                         ["Structuration", "Quatre actions :", "Fin de colonne coupée de la colonne.", "« conduite » ;",
+                          "Pleine largeur", "de favoriser au sein des services."])
+        one = [{"bbox": [28, y, 555, y + 9]} for y in range(100, 160, 10)] + [{"bbox": [350, 170, 555, 179]}] * 3
+        self.assertIs(column_order(body, one, 595), body)
+
+
 class TestRecollementEtTotaux(unittest.TestCase):
     def test_recollement_legende_et_super_entete(self):
         """Recollement multipage : légende de colonne lue en ligne 0 sur la page précédente,

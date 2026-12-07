@@ -211,11 +211,15 @@ def merge_within_page(body):
     out = []
     for b in body:
         prev = out[-1] if out else None
-        if prev is not None and continues(prev, b) and abs(prev["bbox"][0] - b["bbox"][0]) < 6 \
-                and 0 <= b["bbox"][1] - prev["bbox"][3] < 12:
+        # suite d'une puce à retrait suspendu (puce à x, suite alignée sur le texte, x + 6 à 20)
+        column = b.pop("_haut_de_colonne", False)  # `column_order` : suite possible au bas de la colonne gauche
+        hanging = prev is not None and prev["type"] == "liste" and 6 <= b["bbox"][0] - prev["bbox"][0] <= 20
+        if prev is not None and continues(prev, b) and (column or (abs(prev["bbox"][0] - b["bbox"][0]) < 6 or hanging)
+                                                        and -1 <= b["bbox"][1] - prev["bbox"][3] < 12):
             merge_into(prev, b)
             compte("paragraphe-recolle-dans-la-page")
-            prev["bbox"] = union([prev["bbox"], b["bbox"]])
+            if not column:  # le bloc garde la place (et l'identifiant) de son début, en bas de colonne
+                prev["bbox"] = union([prev["bbox"], b["bbox"]])
             continue
         if prev is not None and continues_heading(prev, b):
             prev["texte"] = prev["texte"].rstrip() + " " + b["texte"].lstrip()
