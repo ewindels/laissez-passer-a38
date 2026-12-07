@@ -1095,6 +1095,11 @@ class TestSommeMission(unittest.TestCase):
         cs = calculs([t_ref], 0)
         self.assertEqual(cs[0]["lecture"], "reference-en-tete")
         self.assertEqual([t[1] for t in cs[0]["termes"]], [1, 2, 3])
+        # … mais une rangée de données en tête n'est jamais sautée, même si les autres retombent
+        t_ref["tableau"]["lignes"] = [["État", "22", "22"], ["Collectivités", "0", "0"],
+                                     ["Sécurité sociale", "0", "0"], ["Total", "0", "0"]]
+        cs = calculs([t_ref], 0)
+        self.assertNotEqual(cs[0]["lecture"], "reference-en-tete")
 
 
 if __name__ == "__main__":

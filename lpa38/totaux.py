@@ -18,6 +18,7 @@ INCLUS = re.compile(r"(?i)\(\s*inclus(?:es?)?\b")
 RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
 TOTAL_CAT = re.compile(r"(?i)^(?:sous(?:\s*[-–—]\s*|\s+)|s/)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
 SOUS_TOTAL = re.compile(r"(?i)^(sous(?:\s*[-–—]\s*|\s+)|s/)tota(l|ux)")
+REFERENCE = re.compile(r"(?:LFI|LFR|PLF)\b")
 FORMULE = re.compile(r"\[\d+\](?:\s*\+\s*\[\d+\])+")
 REPERE = re.compile(r"\[(\d+)\]")
 ECART = re.compile(r"(?i)\b[ée]carts?\b")  # un total d'écarts n'est pas une somme
@@ -424,7 +425,7 @@ def calculs(tables, k, exclure_colonne=None):
                         cands.append(("total-precedent-et-dernier-sous-total", here([prev, seg[-1]]), 2))
                 if len(seg) >= 3 and _sous_total(rows, seg, side_cols, points) and any(value(rows[seg[0]][c], points) is not None for c in side_cols if c < len(rows[seg[0]])):
                     cands.append(("mouvements-entre-initial-et-total", here(seg[1:-1]), 1))
-                if len(seg) >= 3 and not SOUS_TOTAL.match(lbl_tot):  # référence en tête (« LFI ») : on la saute
+                if len(seg) >= 3 and not SOUS_TOTAL.match(lbl_tot) and REFERENCE.match(label(seg[0])):  # « LFI » en tête : on la saute
                     cands.append(("reference-en-tete", here(seg[1:]), 2))
                 cands.extend(("nomenclature-a-niveaux-complets", here(seg), 4, d, None) for d in (2, 3) if len(seg) >= 4)
                 if (mate := _mate(rows, i, seg, side_cols, points)) is not None:
