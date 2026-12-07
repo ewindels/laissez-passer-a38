@@ -9,6 +9,7 @@ import re
 
 from . import structure, totaux
 from .parseur.pipeline import compte
+from .parseur.texte import FIN_FRAGMENT, SOUS_LIGNE, coupe
 from .structure import ANNEE, value
 
 CODE = re.compile(r"^\d{5,7}$")
@@ -317,10 +318,8 @@ def en_tete_tableaux(blocks):
 
 # Contrôles de forme non bloquants (`admission.NON_BLOQUANTS`) : ils comptent leurs cas et en listent le
 # détail dans `controles.json`, sous leur nom, pour qu'on relise un échantillon avant de leur fixer un seuil.
-FIN_FRAGMENT = re.compile(r"[.!?:;…»)\]]\s*$")
 FIN_TITRE_PHRASE = re.compile(r"[.!?…]\s*$")
 N_DETAIL = 12
-SOUS_LIGNE = re.compile(r"dont\b|[a-z][.)]\s")
 
 
 def _resultat(nom, cas, base, quoi, aucun):
@@ -328,13 +327,6 @@ def _resultat(nom, cas, base, quoi, aucun):
     detail = (f"{len(cas)} {quoi} sur {base} : {ids[:N_DETAIL]}" + (" …" if len(ids) > N_DETAIL else "")
               if cas else aucun)
     return {"nom": nom, "resultat": "avertissement" if cas else "ok", "detail": detail}, (len(cas), base), cas
-
-
-def _coupe(a, b):
-    """Deux fragments de texte où l'on lit une phrase coupée : le premier finit sans ponctuation et le
-    second commence par une minuscule, sans être une sous-ligne « dont … » ni une énumération « b. … »."""
-    a, b = (a or "").strip(), (b or "").strip()
-    return bool(a and b and b[0].islower() and not FIN_FRAGMENT.search(a) and not SOUS_LIGNE.match(b))
 
 
 def frontieres(blocks, lignes=None):
@@ -357,14 +349,14 @@ def frontieres(blocks, lignes=None):
             base += len(L)
             for i in range(1, len(L)):
                 pleines = [j for j, c in enumerate(L[i]) if (c or "").strip()]
-                if len(pleines) == 1 and (j := pleines[0]) < len(L[i - 1]) and _coupe(L[i - 1][j], L[i][j]):
+                if len(pleines) == 1 and (j := pleines[0]) < len(L[i - 1]) and coupe(L[i - 1][j], L[i][j]):
                     cas.append({"id": b["id"], "sens": "coupure", "rangee": i,
                                 "extrait": f"{str(L[i - 1][j]).strip()[-40:]} | {str(L[i][j]).strip()[:40]}"})
         if b["type"] not in ("paragraphe", "liste", "titre"):
             prev = None
             continue
         base += 1
-        if prev and not (prev["type"] == b["type"] == "liste") and _coupe(prev.get("texte"), b.get("texte")):
+        if prev and not (prev["type"] == b["type"] == "liste") and coupe(prev.get("texte"), b.get("texte")):
             cas.append({"id": b["id"], "sens": "coupure", "precedent": prev["id"],
                         "extrait": f"{prev['texte'].strip()[-40:]} | {b['texte'].strip()[:40]}"})
         prev = b
@@ -386,12 +378,13 @@ def frontieres(blocks, lignes=None):
 
 def forme_titres(blocks):
     """Contrôle `forme-titres` : un titre n'est pas une phrase (12 mots ou plus finis par « . ! ? … »)
-    et ne commence pas par une minuscule (suite de phrase lue comme titre). Rend (contrôle, (cas, titres), cas)."""
+    et ne commence pas par une minuscule (suite de phrase lue comme titre), hors intertitre énuméré
+    « a. … », « e) … » (`SOUS_LIGNE`). Rend (contrôle, (cas, titres), cas)."""
     titres_ = [b for b in blocks if b["type"] == "titre"]
     cas = []
     for b in titres_:
         t = (b.get("texte") or "").strip()
-        if (FIN_TITRE_PHRASE.search(t) and len(t.split()) >= 12) or t[:1].islower():
+        if (FIN_TITRE_PHRASE.search(t) and len(t.split()) >= 12) or (t[:1].islower() and not SOUS_LIGNE.match(t)):
             cas.append({"id": b["id"], "extrait": t[:80]})
     return _resultat("forme-titres", cas, len(titres_), "titre(s) en forme de phrase ou de suite",
                      "aucun titre en forme de phrase ou de suite")

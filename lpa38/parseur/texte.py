@@ -5,6 +5,15 @@ import unicodedata
 
 
 TERMINAL = tuple(".:;!?»)…")
+FIN_FRAGMENT = re.compile(r"[.!?:;…»)\]]\s*$")
+SOUS_LIGNE = re.compile(r"dont\b|[a-z][.)](\s|$)")  # sous-ligne « dont … » ou énumération « b. … », « e) … »
+
+
+def coupe(a, b):
+    """Deux fragments de texte où l'on lit une phrase coupée : le premier finit sans ponctuation et le
+    second commence par une minuscule, sans être une sous-ligne « dont … » ni une énumération « b. … »."""
+    a, b = (a or "").strip(), (b or "").strip()
+    return bool(a and b and b[0].islower() and not FIN_FRAGMENT.search(a) and not SOUS_LIGNE.match(b))
 
 
 def norm(s):

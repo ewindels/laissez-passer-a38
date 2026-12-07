@@ -41,7 +41,8 @@ class TestControlesForme(unittest.TestCase):
     def test_forme_titres(self):
         blocks = [bloc("a", "titre", "Les crédits du programme augmentent de manière notable cette année par rapport à 2025."),
                   bloc("b", "titre", "et des collectivités territoriales"),
-                  bloc("c", "titre", "Présentation stratégique du projet annuel de performances")]
+                  bloc("c", "titre", "Présentation stratégique du projet annuel de performances"),
+                  bloc("d", "titre", "a. Besoins opérationnels"), bloc("e", "titre", "e) les dépenses de formation")]
         self.assertEqual([c["id"] for c in controles.forme_titres(blocks)[2]], ["a", "b"])
 
     def test_gabarit_ecarte_intertitre_numerote(self):
