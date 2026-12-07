@@ -320,22 +320,9 @@ def _find_tables_worker(args):
         return [(pno, _find_tables(doc[pno])) for pno in pnos]
 
 
-# Nombre de processus pour les pages hors cache. `cmd_build` le divise quand il construit plusieurs
-# documents à la fois. 1 : tout dans le processus courant.
+# Nombre de processus pour les pages hors cache (`lpa38.parallele` le fixe lors d'un build).
+# 1 : tout dans le processus courant.
 WORKERS = os.cpu_count() or 1
-
-
-def processus_max(mo_par_processus=2000):
-    """Processus de construction lancés au plus : les cœurs, bornés par la mémoire disponible (un document
-    occupe jusqu'à ~2 Go ; au-delà, le noyau tue un processus). `LPA38_PROCESSUS` impose le nombre."""
-    if os.environ.get("LPA38_PROCESSUS"):
-        return max(1, int(os.environ["LPA38_PROCESSUS"]))
-    try:
-        with open("/proc/meminfo") as f:
-            ko = int(next(l for l in f if l.startswith("MemAvailable:")).split()[1])
-    except (OSError, ValueError, StopIteration):
-        return os.cpu_count() or 1
-    return max(1, min(os.cpu_count() or 1, ko // 1024 // mo_par_processus))
 
 
 def _store(page_key, disk, pno, dumped):

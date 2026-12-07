@@ -36,7 +36,7 @@ class TestConstruireEnParallele(unittest.TestCase):
         appels = []
         jobs = [{"id": i} for i in "abc"]
         with mock.patch.object(parallele.concurrent.futures, "ProcessPoolExecutor", _Pool), \
-             mock.patch.object(parallele.source, "processus_max", return_value=3), \
+             mock.patch.object(parallele, "processus_max", return_value=3), \
              contextlib.redirect_stdout(io.StringIO()) as out:
             res = parallele.construire(lambda j: appels.append(j["id"]) or j["id"].upper(), jobs)
         self.assertEqual(res, ["A", "B", "C"])  # l'ordre des jobs, rien de perdu
@@ -50,3 +50,7 @@ class TestConstruireEnParallele(unittest.TestCase):
              mock.patch.object(parallele.source, "_DISK", {}):
             parallele._un(lambda j: tables.update({(j, 0): []}) or traits.update({(j, 0): []}), "doc")
             self.assertEqual((tables, traits), ({}, {}))
+
+    def test_aides_dans_la_memoire_du_document(self):
+        with mock.patch.object(parallele.os, "cpu_count", return_value=12):
+            self.assertEqual([parallele.aides(n) for n in (1, 2, 3, 12)], [5, 5, 4, 1])
