@@ -111,6 +111,8 @@ def controle(entry, out_dir, nom, n_max, cause=None, as_json=False):
             res["detail"] = c["detail"]
         return res
     mesure = "" if ok else " · " + (
+        f"{m['defauts']}/{m['base']} ({m['defauts'] / (m['base'] or 1):.2%}), non bloquant"
+        if nom in admission.NON_BLOQUANTS and m else
         f"{m['defauts']}/{m['base']}, seuil {m['seuil']:.1%}, "
         + ("au-dessus" if admission.au_dessus(nom, (m["defauts"], m["base"])) else "sous le seuil")
         if m else "jamais admis")
@@ -143,6 +145,9 @@ def controle(entry, out_dir, nom, n_max, cause=None, as_json=False):
                        key=lambda p: -(p["manquants"] + p["en_trop"]))
         lines = [f"  p{p['page']} : {p['manquants']} manquant(s), {p['en_trop']} en trop sur {p['caracteres']}"
                  for p in pages]
+    elif nom in admission.NON_BLOQUANTS and isinstance(ctrl.get(nom), list):
+        lines = ["  " + " · ".join(str(x[k]) for k in ("id", "sens", "precedent", "rangee", "extrait") if k in x)
+                 for x in ctrl[nom]]
     else:
         lines = ["  " + c["detail"]]
     shown = lines if not n_max else lines[:n_max]

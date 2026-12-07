@@ -118,11 +118,11 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 
 | Besoin | Où |
 | --- | --- |
-| `totaux-tableaux`, `continuite-collection`, `pagination`, `intertitres-numerotes`, `en-tete-tableaux` | `controles.py` |
+| `totaux-tableaux`, `continuite-collection`, `pagination`, `intertitres-numerotes`, `en-tete-tableaux`, et les contrôles non bloquants `frontieres` (lignes du PDF : `ext["lignes"]`, `build.extraire_pdf`), `forme-titres`, `gabarit` | `controles.py` |
 | `coherence-sommaire`, `couverture-indicateurs` | `collection/evaluations_prealables.py`, `series/indicateurs_performance.py` |
 | Passe de collection (`continuite-collection`, `rapprochement-editions`, `CHAMPS_STABLES`, `declassed_codes`) | `rapprochements.py`, `collection/vm_t2/coherence.py` |
 | Coquilles d'office (`appliquer`, `row_path`, `coquilles`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/coherence.py`, `collection/vm_t2/champs.py` |
-| Seuils d'admission (`SEUILS`, `statut`, `au_dessus`) et signalements (`signaler`, `signalements`, `reconnus`) | `admission.py`, `signalements.py` |
+| Seuils d'admission (`SEUILS`, `NON_BLOQUANTS`, `statut`, `au_dessus`) et signalements (`signaler`, `signalements`, `reconnus`) | `admission.py`, `signalements.py` |
 | Outils CLI (`page`, `diff-corpus`, `regles`, `ingerer`, `build`, `resume`, `corriger`) | `outils.py`, `__main__.py` |
 
 **Lectures de `totaux-tableaux` (`calculs` dans `totaux.py`, contrôle dans `controles.py`) :**

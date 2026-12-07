@@ -297,6 +297,11 @@ Un document est `conforme` si tous les contrôles passent, `admis` si ses averti
 | `couverture-indicateurs` | (PAP/RAP.) Chaque tableau d'indicateur en section performance est rattaché à un indicateur. | 1 % des tableaux |
 | `continuite-collection` | Continuité des numéros entre éditions, zéros de tête, volume de fiches (≥ 80 % des voisines). | 1 % (volume : jamais admis) |
 | `rapprochement-editions` | Comparaison aux éditions voisines : fiches absentes citées et champs stables isolés. | 1 % des fiches communes |
+| `frontieres` | Une limite de bloc tombe sur une limite de texte : pas de phrase coupée entre deux blocs ou deux rangées (`coupure`), pas de ligne courte sans ponctuation suivie d'une majuscule dans un paragraphe (`cachee`). | non bloquant (cas / blocs de texte + rangées) |
+| `forme-titres` | Un titre n'est pas une phrase (≥ 12 mots finis par `.!?…`) et ne commence pas par une minuscule. | non bloquant (cas / titres) |
+| `gabarit` | Aucun texte court répété à la même hauteur sur ≥ max(5, 5 % des pages) hors `entete-page` (en-tête, pied ou numéro de page dans le corps). | non bloquant (cas / blocs de texte) |
+
+**Contrôles non bloquants.** `frontieres`, `forme-titres` et `gabarit` (`admission.NON_BLOQUANTS`) mesurent leurs cas et les listent dans `controles.json` (`lpa38 resume <doc> --controle <nom>`), sans effet sur le statut, en attendant un seuil.
 
 **Défaut isolé.** Pour `intertitres-numerotes` et `en-tete-tableaux`, un seul défaut est toujours admis quelle que soit la base.
 

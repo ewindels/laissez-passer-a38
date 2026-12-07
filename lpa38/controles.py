@@ -4,6 +4,7 @@ en-têtes de tableaux.
 Ils ne corrigent rien. Ils disent ce qu'un relecteur aurait à vérifier, sans modèle de langue.
 """
 
+import collections
 import re
 
 from . import structure, totaux
@@ -312,3 +313,112 @@ def en_tete_tableaux(blocks):
                + (" …" if len(defauts) > 12 else "") if defauts else "aucun en-tête lu dans une rangée de données"))
     return ({"nom": "en-tete-tableaux", "resultat": "avertissement" if defauts else "ok", "detail": detail},
             (len(defauts), len(tables)))
+
+
+# Contrôles de forme non bloquants (`admission.NON_BLOQUANTS`) : ils comptent leurs cas et en listent le
+# détail dans `controles.json`, sous leur nom, pour qu'on relise un échantillon avant de leur fixer un seuil.
+FIN_FRAGMENT = re.compile(r"[.!?:;…»)\]]\s*$")
+FIN_TITRE_PHRASE = re.compile(r"[.!?…]\s*$")
+N_DETAIL = 12
+
+
+def _resultat(nom, cas, base, quoi, aucun):
+    ids = list(dict.fromkeys(c["id"] for c in cas))
+    detail = (f"{len(cas)} {quoi} sur {base} : {ids[:N_DETAIL]}" + (" …" if len(ids) > N_DETAIL else "")
+              if cas else aucun)
+    return {"nom": nom, "resultat": "avertissement" if cas else "ok", "detail": detail}, (len(cas), base), cas
+
+
+def _coupe(a, b):
+    """Deux fragments de texte où l'on lit une phrase coupée : le premier finit sans ponctuation et le
+    second commence par une minuscule."""
+    a, b = (a or "").strip(), (b or "").strip()
+    return bool(a and b and b[0].islower() and not FIN_FRAGMENT.search(a))
+
+
+def frontieres(blocks, lignes=None):
+    """Contrôle `frontieres` : une limite de bloc correspond à une limite de texte, dans les deux sens.
+
+    - `coupure` : deux blocs consécutifs en ordre de lecture (paragraphe, liste ou titre, en traversant
+      les en-têtes de page et les notes, mais pas deux items de liste), ou deux rangées d'un tableau dont
+      la seconde n'a qu'une cellule écrite, où le premier fragment finit sans ponctuation et le second
+      commence par une minuscule : une phrase coupée en deux blocs ou en deux rangées.
+    - `cachee` : dans un paragraphe de texte courant (250 pt de large au moins), une ligne du PDF
+      (`lignes` : {page: [(x0, y0, x1, y1, texte)]}) qui s'arrête à plus de 30 pt du bord droit sans
+      ponctuation finale, suivie d'une ligne qui commence par une majuscule : deux textes lus en un bloc.
+    Rend (contrôle, (cas, blocs de texte + rangées de tableau), cas)."""
+    cas, prev, base = [], None, 0
+    for b in blocks:
+        if b["type"] in ("entete-page", "note"):
+            continue
+        if b["type"] == "tableau":
+            L = b["tableau"]["lignes"]
+            base += len(L)
+            for i in range(1, len(L)):
+                pleines = [j for j, c in enumerate(L[i]) if (c or "").strip()]
+                if len(pleines) == 1 and (j := pleines[0]) < len(L[i - 1]) and _coupe(L[i - 1][j], L[i][j]):
+                    cas.append({"id": b["id"], "sens": "coupure", "rangee": i,
+                                "extrait": f"{str(L[i - 1][j]).strip()[-40:]} | {str(L[i][j]).strip()[:40]}"})
+        if b["type"] not in ("paragraphe", "liste", "titre"):
+            prev = None
+            continue
+        base += 1
+        if prev and not (prev["type"] == b["type"] == "liste") and _coupe(prev.get("texte"), b.get("texte")):
+            cas.append({"id": b["id"], "sens": "coupure", "precedent": prev["id"],
+                        "extrait": f"{prev['texte'].strip()[-40:]} | {b['texte'].strip()[:40]}"})
+        prev = b
+        if b["type"] != "paragraphe" or not b.get("bbox") or not lignes or b["bbox"][2] - b["bbox"][0] < 250:
+            continue
+        x0, y0, x1, y1 = b["bbox"]
+        ls = sorted((ly0, lx0, lx1, t.strip()) for lx0, ly0, lx1, ly1, t in lignes.get(b["page"], ())
+                    if t.strip() and x0 - 1 <= (lx0 + lx1) / 2 <= x1 + 1 and y0 - 1 <= (ly0 + ly1) / 2 <= y1 + 1)
+        for (ya, _, xa1, a), (yb, _, _, t) in zip(ls, ls[1:]):
+            if yb - ya >= 2 and x1 - xa1 > 30 and len(a) > 3 and not FIN_FRAGMENT.search(a) and t[:1].isupper():
+                cas.append({"id": b["id"], "sens": "cachee", "extrait": f"{a[-40:]} | {t[:40]}"})
+    ch, m, cas = _resultat("frontieres", cas, base, "frontière(s) douteuse(s) (coupure ou frontière cachée)",
+                           "chaque limite de bloc tombe sur une limite de texte")
+    if cas:
+        n = sum(1 for c in cas if c["sens"] == "coupure")
+        ch["detail"] = f"coupures : {n}, frontières cachées : {len(cas) - n} ; " + ch["detail"]
+    return ch, m, cas
+
+
+def forme_titres(blocks):
+    """Contrôle `forme-titres` : un titre n'est pas une phrase (12 mots ou plus finis par « . ! ? … »)
+    et ne commence pas par une minuscule (suite de phrase lue comme titre). Rend (contrôle, (cas, titres), cas)."""
+    titres_ = [b for b in blocks if b["type"] == "titre"]
+    cas = []
+    for b in titres_:
+        t = (b.get("texte") or "").strip()
+        if (FIN_TITRE_PHRASE.search(t) and len(t.split()) >= 12) or t[:1].islower():
+            cas.append({"id": b["id"], "extrait": t[:80]})
+    return _resultat("forme-titres", cas, len(titres_), "titre(s) en forme de phrase ou de suite",
+                     "aucun titre en forme de phrase ou de suite")
+
+
+def gabarit(blocks):
+    """Contrôle `gabarit` : un même texte court (moins de 150 caractères, chiffres normalisés) à la même
+    hauteur (à 4 pt près) sur au moins max(5, 5 % des pages), non typé `entete-page` : un en-tête, un pied
+    ou un numéro de page resté dans le corps. Un intertitre numéroté qui revient au même endroit (« Article 3 : »,
+    « Article 4 : »), lu en titre avec un numéro différent à chaque fois, n'en est pas un.
+    Rend (contrôle, (cas, blocs de texte), cas)."""
+    pos, pages, base = collections.defaultdict(list), set(), 0
+    for b in blocks:
+        pages.add(b["page"])
+        if b["type"] not in ("paragraphe", "titre", "liste"):
+            continue
+        base += 1
+        t = (b.get("texte") or "").strip()
+        if len(t) < 150 and b.get("bbox"):
+            pos[(re.sub(r"\d+", "#", t.lower()), round(b["bbox"][1] / 4))].append(b)
+    seuil = max(5, 0.05 * len(pages))
+    cas = []
+    for (k, y), bs in pos.items():
+        if len({b["page"] for b in bs}) < seuil:
+            continue
+        if all(b["type"] == "titre" for b in bs) and len({b["texte"].strip() for b in bs}) == len(bs):
+            continue
+        cas += [{"id": b["id"], "extrait": f"« {b['texte'].strip()[:60]} » (y ≈ {y * 4}, {len(bs)} pages)"}
+                for b in bs]
+    return _resultat("gabarit", cas, base, "bloc(s) de gabarit (en-tête, pied ou numéro de page) dans le corps",
+                     "aucun texte de gabarit dans le corps")

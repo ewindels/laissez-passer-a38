@@ -171,7 +171,10 @@ def extraire_pdf(doc, entry, parser):
         if b["type"] == "tableau":
             b["tableau"]["pages"] = [b["page"]] + [x["page"] for x in b.get("suite", [])]
     return {"blocks": blocks, "records": records, "warnings": warnings, "coverage": coverage,
-            "page_texts": page_texts, "styles": styles, "offset": offset, "profil_change": profil_change}
+            "page_texts": page_texts, "styles": styles, "offset": offset, "profil_change": profil_change,
+            # lignes du PDF, pour le contrôle `frontieres` (frontière cachée dans un paragraphe)
+            "lignes": {i + 1: [(*l["bbox"], l["text"]) for l in ls if not l["vertical"]]
+                       for i, ls in enumerate(all_lines)}}
 
 
 def appliquer_surcouches(blocks, records, page_texts, entry, root, parser):
@@ -258,6 +261,13 @@ def controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser)
     entetes_check, entetes_mesure = controles.en_tete_tableaux(blocks)
     checks.append(entetes_check)
     details_parseur, mesures_parseur = {}, {}
+    # contrôles de forme non bloquants (`admission.NON_BLOQUANTS`) : leurs cas vont dans `controles.json`
+    for nom, (ch, mes, cas) in (("frontieres", controles.frontieres(blocks, ext.get("lignes"))),
+                                ("forme-titres", controles.forme_titres(blocks)),
+                                ("gabarit", controles.gabarit(blocks))):
+        checks.append(ch)
+        details_parseur[nom] = cas
+        mesures_parseur[nom] = mes
     for res in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
         checks.append(res["controle"])
         details_parseur[res["cle"]] = res["details"]

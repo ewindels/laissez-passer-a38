@@ -37,9 +37,16 @@ SEUILS = {
 # le document. Les contrôles du texte et des chiffres n'ont pas cette marge.
 ISOLE_ADMIS = {"intertitres-numerotes", "en-tete-tableaux"}
 
+# contrôles de forme mesurés mais pas encore bloquants : leur avertissement se lit dans `lpa38 resume`, avec
+# sa mesure, sans effet sur le statut. Pour les rendre bloquants : leur donner un seuil dans `SEUILS` et les
+# retirer d'ici.
+NON_BLOQUANTS = {"frontieres", "forme-titres", "gabarit"}
+
 
 def au_dessus(nom, m):
     """Le contrôle `nom` en avertissement, de mesure (défauts, base) ou None, empêche-t-il l'admission ?"""
+    if nom in NON_BLOQUANTS:
+        return False
     seuil = SEUILS.get(nom)
     if seuil is None or m is None:
         return True
@@ -49,7 +56,14 @@ def au_dessus(nom, m):
 
 def statut(checks, mesures):
     """(statut, contrôle `admission` ou None). Ajoute `mesure` aux contrôles en avertissement."""
-    open_ = [c for c in checks if c["resultat"] not in ("ok", "non-lance")]
+    open_ = []
+    for c in checks:
+        if c["resultat"] in ("ok", "non-lance"):
+            continue
+        if c["nom"] not in NON_BLOQUANTS:
+            open_.append(c)
+        elif c["nom"] in mesures:
+            c["mesure"] = {"defauts": mesures[c["nom"]][0], "base": mesures[c["nom"]][1], "seuil": None}
     if not open_:
         return "conforme", None
     problemes, ok = [], []
