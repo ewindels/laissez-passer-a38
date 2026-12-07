@@ -9,11 +9,11 @@ from .parseur import source
 
 
 def _un(fn, job, *args):
-    """Un document, puis ses tableaux quittent la mémoire du processus, qui en construira d'autres."""
+    """Un document, puis ce qu'il gardait par page quitte la mémoire du processus, qui en construira d'autres."""
     try:
         return fn(job, *args)
     finally:
-        source.oublier_tables()
+        source.oublier()
 
 
 def construire(fn, jobs, *args, t0=None):
