@@ -147,18 +147,17 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
     sur les collections touchées. Rend {doc-id: (statut avant, statut après)}."""
     t0 = time.time()
     jobs, sautes, empr = cache.a_construire(ids, cat, ROOT, forcer=forcer or sans_cache)
-    if len(jobs) > 1:
-        # les pages hors cache de chaque document se répartissent entre les cœurs restants
-        workers, source.WORKERS = source.WORKERS, max(1, (os.cpu_count() or 1) // len(jobs))
-        ctx = multiprocessing.get_context("fork")
-        try:
-            with concurrent.futures.ProcessPoolExecutor(max_workers=min(len(jobs), os.cpu_count() or 1),
-                                                        mp_context=ctx) as ex:
-                results = list(ex.map(_build_one, jobs, [sans_cache] * len(jobs)))
-        finally:
-            source.WORKERS = workers
-    else:
-        results = [_build_one(j, sans_cache) for j in jobs]
+    n = max(1, min(len(jobs), budget := source.processus_max()))  # bornés par la mémoire disponible
+    source.WORKERS, results = max(1, budget // n), [None] * len(jobs)  # pages hors cache : processus restants
+    with concurrent.futures.ProcessPoolExecutor(n, mp_context=multiprocessing.get_context("fork")) as ex:
+        futs = {ex.submit(_build_one, j, sans_cache): k for k, j in enumerate(jobs)}
+        for fait, fut in enumerate(concurrent.futures.as_completed(futs), 1):
+            k = futs[fut]
+            if isinstance(fut.exception(), concurrent.futures.process.BrokenProcessPool):
+                sys.exit(f"build : processus tué pendant {jobs[k]['id']} (mémoire épuisée ? dmesg) ; "
+                         f"relancer avec moins de processus : LPA38_PROCESSUS={max(1, n // 2)} lpa38 build")
+            results[k] = fut.result()
+            print(f"[{fait}/{len(jobs)}] {jobs[k]['id']} ({time.time() - t0:.0f}s)", file=sys.stderr, flush=True)
     statuts, cols_maj = {}, {j["collection"] for j in jobs}
     for col in sorted({cat[i]["collection"] for i in ids}):
         col_entries = [e for e in cat.values() if e["collection"] == col]

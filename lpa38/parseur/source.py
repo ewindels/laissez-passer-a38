@@ -315,6 +315,19 @@ def _find_tables_worker(args):
 WORKERS = os.cpu_count() or 1
 
 
+def processus_max(mo_par_processus=1500):
+    """Processus de construction lancés au plus : les cœurs, bornés par la mémoire disponible (un document
+    occupe jusqu'à ~1 Go ; au-delà, le noyau tue un processus). `LPA38_PROCESSUS` impose le nombre."""
+    if os.environ.get("LPA38_PROCESSUS"):
+        return max(1, int(os.environ["LPA38_PROCESSUS"]))
+    try:
+        with open("/proc/meminfo") as f:
+            ko = int(next(l for l in f if l.startswith("MemAvailable:")).split()[1])
+    except (OSError, ValueError, StopIteration):
+        return os.cpu_count() or 1
+    return max(1, min(os.cpu_count() or 1, ko // 1024 // mo_par_processus))
+
+
 def _store(page_key, disk, pno, dumped):
     # on relit toujours la forme sérialisée : avec ou sans cache, le parseur voit la même chose
     _TABLES[page_key] = [CachedTable(json.loads(json.dumps(d))) for d in dumped]

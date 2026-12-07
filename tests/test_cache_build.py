@@ -1,5 +1,6 @@
 """Tests du cache d'extraction PDF (étape 1) et de `write_package` hors boucle unitaire."""
 
+import concurrent.futures
 import contextlib
 import io
 import json
@@ -135,19 +136,6 @@ class TestWritePackageBuild(unittest.TestCase):
                 return {"id": entry["id"], "blocs": 1, "enregistrements": 0, "warnings": [],
                         "duree": 0.01, "out": os.path.join("corpus", "demo", entry["id"])}
 
-            class _PoolSync:
-                def __init__(self, *a, **k):
-                    pass
-
-                def __enter__(self):
-                    return self
-
-                def __exit__(self, *a):
-                    return False
-
-                def map(self, fn, *iters):
-                    return [fn(*args) for args in zip(*iters)]
-
             with mock.patch.object(cli, "ROOT", tmp), \
                  mock.patch.object(cli, "_build_one", side_effect=faux_build_one), \
                  mock.patch.object(cli.concurrent.futures, "ProcessPoolExecutor", _PoolSync), \
@@ -178,8 +166,10 @@ class _PoolSync:
     def __exit__(self, *a):
         return False
 
-    def map(self, fn, *iters):
-        return [fn(*args) for args in zip(*iters)]
+    def submit(self, fn, *args):
+        fut = concurrent.futures.Future()
+        fut.set_result(fn(*args))
+        return fut
 
 
 class TestBuildIncremental(unittest.TestCase):
