@@ -157,7 +157,8 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
                 sys.exit(f"build : processus tué pendant {jobs[k]['id']} (mémoire épuisée ? dmesg) ; "
                          f"relancer avec moins de processus : LPA38_PROCESSUS={max(1, n // 2)} lpa38 build")
             results[k] = fut.result()
-            print(f"[{fait}/{len(jobs)}] {jobs[k]['id']} ({time.time() - t0:.0f}s)", file=sys.stderr, flush=True)
+            sys.stderr.isatty() and print(f"\r[{fait}/{len(jobs)}] {jobs[k]['id']} ({time.time() - t0:.0f}s)\033[K",
+                                          end="" if fait < len(jobs) else "\n", file=sys.stderr, flush=True)
     statuts, cols_maj = {}, {j["collection"] for j in jobs}
     for col in sorted({cat[i]["collection"] for i in ids}):
         col_entries = [e for e in cat.values() if e["collection"] == col]
