@@ -23,6 +23,7 @@ from .tableaux_cellules import (
     passe_entete_hors_cellule,
     passe_groupes_pleine_largeur,
 )
+from .tableaux_cases import cases_tables
 from .tableaux_filets import grid_rows, ruled_tables, vertical_grid_rows
 from .tableaux_rangees import passe_rangees
 
@@ -109,4 +110,4 @@ def read_tables(page, body_lines):
     ruled = ruled_tables(page, body_lines, [r for _, r in out])
     compte("tableau-a-filets-horizontaux", len(ruled))
     out += [(b, pymupdf.Rect(b["bbox"])) for b in ruled]
-    return out
+    return out + cases_tables(page, body_lines, [r for _, r in out])

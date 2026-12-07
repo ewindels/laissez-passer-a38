@@ -20,7 +20,7 @@
 
 - `lpa38/parseur/` : parseur générique, indépendant des collections :
   - `source.py` (PyMuPDF, filets, cache des tableaux), `modele.py` (`Grille`, `Cellule`), `gabarits.py` (mesures de mise en page surchargeables par `profil`), `pipeline.py` (passes ordonnées `Passe` et comptage `compte()`), `geometrie.py`, `texte.py`, `zones.py`, `titres.py`, `blocs.py`, `sommaire.py`, `tableaux.py`, `page.py`, `recollement.py`, `liens.py` ;
-  - `passes/` : `tableaux.py` (`PASSES_CELLULES` et moteurs), `tableaux_cellules.py`, `tableaux_rangees.py`, `tableaux_filets.py`.
+  - `passes/` : `tableaux.py` (`PASSES_CELLULES` et moteurs), `tableaux_cellules.py`, `tableaux_rangees.py`, `tableaux_filets.py`, `tableaux_cases.py`.
 - `lpa38/collection/` : parseurs de collection, contrôles et pages de site dédiés (interface dans `lpa38/collection/__init__.py`).
 - `lpa38/structure.py`, `lpa38/totaux.py`, `lpa38/schemas.py` : structure logique des tableaux, inférence des totaux, schémas de famille génériques (les lecteurs spécialisés vivent dans `collection/`).
 - `lpa38/site.py`, `lpa38/site_series.py`, `lpa38/site_commun.py` : génération du site HTML statique (documents, séries et gabarit commun).
@@ -84,6 +84,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Cellule fusionnée recopiée ou englobante | `nested_cells` | `parseur/passes/tableaux_cellules.py` |
 | En-tête hors cellule (`entete-hors-cellule-remis`) ; rangée de groupe pleine largeur | `fill_header_cells`, `spanning_group_rows` | `parseur/passes/tableaux_cellules.py` |
 | Tableau à filets horizontaux (`filets-sous-un-tableau-voisin`) | `ruled_tables`, `_columns`, `horizontal_rules`, `_merge_h_segments` | `parseur/passes/tableaux_filets.py`, `parseur/source.py` |
+| Formulaire en cases séparées par des blancs (échéancier et suivi des crédits de paiement des PAP et RAP), sans tableau PyMuPDF : cadres fermés (deux bords, filet en haut, coupés par leurs filets intérieurs) et bandeaux foncés alignés en colonnes, chaque colonne de cases lue en libellé et montants ; jamais sans montant dans chaque colonne (`tableau-en-cases`) | `cases_tables`, `_cases`, `Cases` | `parseur/passes/tableaux_cases.py` |
 | Grille reconstruite sur filets verticaux (`grille-filets-verticaux`, `separation-recalee-sur-filet`) | `vertical_grid_rows`, `grid_rows`, `snap_separators`, `thin_segments` | `parseur/passes/tableaux_filets.py`, `parseur/source.py` |
 | Rangées empilées ou par montants (`rangees-empilees-separees`, `montant-coupe-meme-rangee`, `rangees-par-montants`, `montants-decales-meme-rangee`, `montants-fusionnes-separes`) | `band_rows`, `stacked_rows`, `split_stacked`, `labelled_rows`, `_unmerge_numbers` | `parseur/passes/tableaux_rangees.py` |
 | En-tête trop long/court (`premiere-rangee-repetee-sans-entete`, `code-en-premiere-rangee-sans-entete`) | `header_row_count`, `merge_header`, `repeats_in_body`, `make_table` | `parseur/tableaux.py` |
