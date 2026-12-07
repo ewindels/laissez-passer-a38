@@ -4,7 +4,7 @@ import re
 
 from .pipeline import compte
 from .texte import TERMINAL, join_rich, union
-from .titres import MAX_HEADING_CHARS, MAX_HEADING_LINES, MAX_LONG_HEADING_CHARS, MAX_LONG_HEADING_LINES, rows
+from .titres import ENUMERATED, MAX_HEADING_CHARS, MAX_HEADING_LINES, MAX_LONG_HEADING_CHARS, MAX_LONG_HEADING_LINES, rows
 
 
 BULLETS = {"•", "▪", "◦", "", "", "■", "□", "➢", "►"}
@@ -70,7 +70,7 @@ def block_items(lines, styles, page_height):
                and all(l["size"] >= styles.body + 0.7 for l in lines)
                and not SENTENCE_END.search(" ".join(l["text"] for l in lines)))
     if ((len(lines) <= MAX_HEADING_LINES or long_ok) and all(styles.is_heading_line(l) for l in lines)
-            and not amount_row(lines) and not styles.prose_in_body_color(lines)):
+            and not amount_row(lines) and not styles.body_prose(lines)):
         b = text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
         if len(b["texte"]) <= MAX_HEADING_CHARS or long_ok and len(b["texte"]) <= MAX_LONG_HEADING_CHARS:
             if len(lines) > MAX_HEADING_LINES or len(b["texte"]) > MAX_HEADING_CHARS:
@@ -94,6 +94,20 @@ def block_items(lines, styles, page_height):
         if all(b["type"] == "titre" for b in head):
             compte("titre-avant-intertitre")
             return head + block_items(lines[k:], styles, page_height)
+    # Intertitre numéroté en gras (« 4. Aide alimentaire déconcentrée (19,3 M€) »), lignes entières,
+    # collé sans blanc à un paragraphe sans gras qui commence à la ligne par une majuscule ; sa dernière
+    # ligne s'arrête avant la marge droite.
+    if (0 < k < len(lines) and rows(lines[:k]) <= MAX_HEADING_LINES
+            and lines[k]["bbox"][1] - lines[k - 1]["bbox"][1] > 2
+            and all(l["bold"] and l["size"] < styles.body + 0.7 for l in lines[:k])
+            and not lines[k]["bold"] and re.match(r"[A-ZÀ-Ý«]", lines[k]["text"].strip())
+            and ENUMERATED.match(lines[0]["text"].strip())
+            and not re.search(r"[.;:,!?…]$", lines[k - 1]["text"].strip())
+            and lines[k - 1]["bbox"][2] < max(l["bbox"][2] for l in lines) - 30  # pas une phrase qui continue
+            and len(" ".join(l["text"] for l in lines[:k])) <= 150):
+        compte("intertitre-gras-colle")
+        head = text_block("titre", lines[:k], niveau=min(styles.level(l) for l in lines[:k]))
+        return [head] + block_items(lines[k:], styles, page_height)
     minor = styles.minor_level(lines)
     if minor:
         b = text_block("titre", lines, niveau=minor)

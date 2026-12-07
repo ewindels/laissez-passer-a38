@@ -689,6 +689,35 @@ class TestIntertitresPlan(unittest.TestCase):
         lns = [ln(100, "Par ailleurs, la coordination des acteurs relève"), ln(112, "d’un comité interministériel.")]
         self.assertEqual([b["type"] for b in block_items(lns, styles, 842.0)], ["titre"])
 
+    def test_gras_au_corps_du_texte(self):
+        """Une phrase en gras au corps du texte, finie par un point, reste un paragraphe ; un intertitre
+        numéroté en gras collé sans blanc à son paragraphe en est détaché ; les vrais intertitres restent."""
+        from lpa38.parseur.blocs import block_items
+        from lpa38.parseur.titres import HeadingStyles
+
+        styles = HeadingStyles(body=9.0, sizes=[12.0, 9.0], body_colors=(0,))
+        types = lambda lns: [(b["type"], b["texte"][:12]) for b in block_items(lns, styles, 842.0)]
+        lns = [self._ln(100, "Les crédits inscrits sur l’action 15 s’élèvent à 6,83 M€", bold=True),
+               self._ln(112, "en AE et en CP.", bold=True)]
+        self.assertEqual([t for t, _ in types(lns)], ["paragraphe"])
+        for lns in ([self._ln(100, "2. Contribution nationale au FSE+ (22,3 M€)", bold=True)],
+                    [self._ln(100, "Les domaines prioritaires :", bold=True)],
+                    [self._ln(100, "1. Le financement des actions du programme.", bold=True)],
+                    [self._ln(100, "Le dialogue entre la science et la société.", bold=True)],
+                    [self._ln(100, "Objectif n° 1 : Répondre aux besoins de qualification.", bold=True)]):
+            self.assertEqual([t for t, _ in types(lns)], ["titre"])
+        lns = [dict(self._ln(100, "4. Aide alimentaire déconcentrée (19,3 M€)", bold=True), bbox=[40.0, 100, 250.0, 110]),
+               self._ln(113, "Ces crédits, stables par rapport à la LFI, sont alloués aux"),
+               self._ln(126, "directions régionales.")]
+        self.assertEqual(types(lns), [("titre", "4. Aide alim"), ("paragraphe", "Ces crédits,")])
+        # sans numéro, suivi d'une minuscule ou ligne en gras jusqu'à la marge (phrase qui continue) : un seul paragraphe
+        full = dict(self._ln(100, "2) L’Agence centrale bénéficiera d’une dotation de 163,9 M€ (en", bold=True), bbox=[40.0, 100, 540.0, 110])
+        self.assertEqual([t for t, _ in types([full, self._ln(113, "AE et en CP), au titre de la compensation.")])], ["paragraphe"])
+        for first, second in (("Aide alimentaire déconcentrée", "Ces crédits sont alloués."),
+                              ("4. Les crédits de l’aide alimentaire déconcentrée", "sont alloués aux DREETS.")):
+            lns = [self._ln(100, first, bold=True), self._ln(113, second)]
+            self.assertEqual([t for t, _ in types(lns)], ["paragraphe"])
+
 
 class TestRecollementEtTotaux(unittest.TestCase):
     def test_recollement_legende_et_super_entete(self):

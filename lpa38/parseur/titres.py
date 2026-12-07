@@ -32,6 +32,12 @@ SUBSECTION_NUMBER = re.compile(r"^(\d{1,2}(?:\.\d{1,2}){2,})\.?(?:\s|(?=[A-ZÀÂ
 SECTION_RANKS = re.compile(r"^(\d{1,2}(?:\.\d{1,2})+)\.?(?:\s|(?=[A-ZÀÂÇÉÈÊÎÔÛ]))")
 # Numéro d'intertitre à deux rangs ou plus, suivi d'une majuscule : « 6.2 Le cas échéant… »
 SECTION_NUMBER = re.compile(r"^(\d{1,2}(?:\.\d{1,2})+)\.?\s*[A-ZÀÂÇÉÈÊÎÔÛ]")
+# Numéro ou lettre d'intertitre en tête : « 4. », « 2) », « b. », « 1.2 », « II – »
+ENUMERATED = re.compile(r"^(\d{1,2}(?:\.\d{1,2})*\s?[.)–-]|\d{1,2}(?:\.\d{1,2})+|[A-Za-z][.)]|[IVX]+\s?[.)–-])(?:\s|(?=[A-ZÀ-Ý]))")
+# Verbe conjugué courant : sépare une phrase (« Ces crédits sont stables. ») d'un intitulé nominal
+# fini par un point (« Le dialogue entre la science et la société. »).
+FINITE_VERB = re.compile(r"\b(?:est|sont|a|ont|étai(?:t|ent)|serai(?:t|ent)|fait|font|peu[tv]\w*|doi[tv]\w*"
+                         r"|[sn][’']\w+|\w*(?:pond|prend|met)|[a-zà-ÿ]{3,}(?<!m)ent|[a-zà-ÿ]{2,}r(?:a|ont)|[a-zà-ÿ]{2,}ai(?:t|ent))\b")
 
 
 def _small_caps_size(ln):
@@ -85,17 +91,28 @@ class HeadingStyles:
             return True
         return size >= min((self.body, *self.others)) - 0.05 and (ln["bold"] or ln["colored"])
 
-    def prose_in_body_color(self, lines):
-        """Vrai pour des lignes au corps du texte, sans gras, dans une couleur du texte courant
-        (paragraphes en bleu d'une présentation stratégique), qui se lisent comme une phrase : elles
-        finissent par une ponctuation ou commencent par une puce, ou commencent par une minuscule (pas « e) ») sur plus de
-        120 caractères (suite d'un paragraphe de la page précédente), hors capitales. Ce n'est pas un titre ;
-        la fin courte d'un intitulé coupé (« niveau de formation ») en reste un."""
-        if not lines or any(l["bold"] or l["size"] >= self.body + 0.7 or not l["colored"]
-                            or line_color(l) not in self.body_colors for l in lines):
+    def body_prose(self, lines):
+        """Vrai pour des lignes au corps du texte, mises en valeur par le gras ou par une couleur du texte
+        courant, qui se lisent comme une phrase : ce n'est pas un titre.
+        En gras (noir ou couleur du texte courant) : une phrase d'au moins 40 caractères finie par un point,
+        avec un verbe conjugué, sans numéro d'intertitre en tête ni deux-points (« Objectif n° 1 : … ») :
+        « Les crédits … s'élèvent à 6,8 M€. ».
+        En couleur sans gras (paragraphes en bleu d'une présentation stratégique) : elles finissent par une
+        ponctuation ou commencent par une puce, ou commencent par une minuscule (pas « e) ») sur plus de
+        120 caractères (suite d'un paragraphe de la page précédente), hors capitales ; la fin courte d'un
+        intitulé coupé (« niveau de formation ») reste un titre."""
+        if not lines or any(l["size"] >= self.body + 0.7 for l in lines):
             return False
         text = " ".join(l["text"].strip() for l in lines)
         if not any(c.islower() for c in text):
+            return False
+        if all(l["bold"] and (not l["colored"] or line_color(l) in self.body_colors) for l in lines):
+            prose = (len(text) >= 40 and bool(re.search(r"[.!?…]$", text)) and ":" not in text
+                     and not ENUMERATED.match(text) and not text[:1].islower() and bool(FINITE_VERB.search(text)))
+            if prose and self.sizes:
+                compte("paragraphe-gras")
+            return prose
+        if any(l["bold"] or not l["colored"] or line_color(l) not in self.body_colors for l in lines):
             return False
         return bool(re.search(r"[.;:,!?…]$", text)) or text[:1] in "•▪◦■□➢►–-" or (
             text[:1].islower() and len(text) > 120 and not re.match(r"[a-z]\)", text))
