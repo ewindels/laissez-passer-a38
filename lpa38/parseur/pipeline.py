@@ -30,11 +30,6 @@ def compte(nom, n=1):
         _COUNTS[nom] += n
 
 
-def instantane():
-    """Les comptes en cours, sans remettre le compteur à zéro."""
-    return collections.Counter(_COUNTS)
-
-
 def releve():
     """Les comptes depuis le dernier relevé, triés par nom ; remet le compteur à zéro."""
     out = dict(sorted(_COUNTS.items()))

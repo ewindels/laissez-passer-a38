@@ -11,7 +11,7 @@ import pymupdf
 
 from ..depot import main_root, sha256
 from .gabarits import actif
-from .pipeline import compte, instantane
+from .pipeline import compte
 from .texte import union
 
 
@@ -173,27 +173,6 @@ def shapes(page):
                 out.append((r, d.get("fill") or d.get("color"), d.get("fill")))
         _SHAPES[key] = out
     return _SHAPES[key]
-
-
-def lire_pages(doc):
-    """Ce que l'étape 1 lit du PDF avant toute mise en blocs : lignes (`page_lines`), dessins (`shapes`)
-    et texte brut de chaque page, avec les comptes des règles de lecture.
-
-    Ne dépend que du PDF, de PyMuPDF, du profil et de ce module : `build` le garde en cache
-    (`cache.chemin_lecture`), une règle de mise en blocs ne l'invalide pas. `reprendre_pages` le remet en place."""
-    avant = instantane()
-    lecture = {"lignes": [page_lines(p) for p in doc], "dessins": [shapes(p) for p in doc],
-               "textes": [p.get_text() for p in doc]}
-    lecture["comptes"] = dict(instantane() - avant)
-    return lecture
-
-
-def reprendre_pages(doc, lecture):
-    """Remet en place une lecture gardée en cache : les dessins de chaque page et les comptes des règles."""
-    for p, dessins in zip(doc, lecture["dessins"]):
-        _SHAPES[(doc.name, p.number)] = dessins
-    for nom, n in lecture["comptes"].items():
-        compte(nom, n)
 
 
 def thin_segments(page):
