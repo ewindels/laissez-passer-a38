@@ -119,6 +119,15 @@ class TestCacheExtraction(unittest.TestCase):
                     mod_build.build(entry, tmp)
                 self.assertEqual(appels["n"], 4)
 
+    def test_extraction_independante_de_build(self):
+        """Changer `build.py` (production, écriture) ne refait pas l'extraction : son code vit dans `parseur/`."""
+        vus = []
+        with mock.patch.object(mod_cache, "_hash_fichiers", side_effect=lambda fs, base: vus.extend(fs) or "x"):
+            mod_cache.empreinte_parseur(None)
+        noms = {os.path.relpath(f, os.path.dirname(mod_cache.__file__)) for f in vus}
+        self.assertIn(os.path.join("parseur", "extraction.py"), noms)
+        self.assertNotIn("build.py", noms)
+
 
 class TestWritePackageBuild(unittest.TestCase):
     def test_write_package_selon_couverture_et_option(self):

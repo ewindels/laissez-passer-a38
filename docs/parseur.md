@@ -12,7 +12,7 @@
 | `couverture-texte`, `couverture-finale` | `resume <doc>… --controle couverture-finale`, puis `page <doc> <n>` | **Manquants** dans un tableau : `nested_cells`, `fill_header_cells`, `fill_missing_cells` (`parseur/passes/tableaux_cellules.py`) ; hors tableau : `generic_page` (`parseur/page.py`), `mark_running_header` (`parseur/zones.py`). **En trop** : `read_tables`, `table_item` (`parseur/passes/tableaux.py`), `nested_cells`, `generic_page` |
 | `intertitres-numerotes` | `resume <doc>… --controle intertitres-numerotes`, puis `page <doc> <n> --spans` | `HeadingStyles.minor_level`, `minor_prefix`, `is_heading_line` (`parseur/titres.py`), `block_items` (`parseur/blocs.py`) ; contrôle : `intertitres_numerotes` (`controles.py`) |
 | `en-tete-tableaux` | `resume <doc>… --controle en-tete-tableaux`, puis `voir <doc> <tableau>` | `header_row_count`, `merge_header`, `repeats_in_body` (`parseur/tableaux.py`) ; contrôle : `en_tete_donnees` (`controles.py`) |
-| `pagination` | `page <doc> <n>` sur les pages sans bloc | `mark_running_header`, `page_offset` (`parseur/zones.py`) ; `build` (`build.py`, champ `seulement_entete`) |
+| `pagination` | `page <doc> <n>` sur les pages sans bloc | `mark_running_header`, `page_offset` (`parseur/zones.py`) ; `extraire_pdf` (`parseur/extraction.py`, champ `seulement_entete`) |
 | `ordre-lecture`, `continuite-collection`, `rapprochement-editions` | `resume <doc>… --controle <nom>` | parseur de collection (`collection/<collection>/`) ; passe de collection : `passe` (`rapprochements.py`) |
 | `couverture-indicateurs` | `resume <doc>… --controle couverture-indicateurs` | `couverture` (`collection/pap_rap/__init__.py`) ; `contexte_indicateurs` (`collection/pap_rap/indicateurs.py`) et `referentiels/schemas/indicateurs-performance.json` |
 
@@ -42,7 +42,7 @@ Un document passe par trois nœuds, chacun avec son empreinte (`cache.py`) : un 
 
 | Nœud | Entrées | Sorties | Code (empreinte) |
 | --- | --- | --- | --- |
-| Extraction | PDF, profil | `.cache/extraction/` | `parseur/`, parseur de collection, `build.py` |
+| Extraction (`parseur/extraction.py`) | PDF, profil | `.cache/extraction/` | `parseur/`, parseur de collection |
 | Production (`build.produire`) | extraction, `corrections/`, schémas, catalogue | `corpus/<doc>/` sans statut | `cache.MODULES_PRODUCTION` + ce qui précède |
 | Vérification (`verification.verifier`) | `corpus/<doc>/`, `signalements/`, lignes du PDF (cache d'extraction) | `controles.json`, statut (`document.json`, en-tête de `texte.md`) | `cache.MODULES_VERIFICATION` + production |
 
@@ -50,7 +50,7 @@ Un changement des contrôles (`controles.py`, `admission.py`, `signalements.py`,
 
 `build.py` › `produire()` enchaîne quatre étapes nommées :
 
-1. `extraire_pdf` : `source.page_lines`, `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
+1. `extraire_pdf` (`parseur/extraction.py`) : `source.page_lines`, `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
 2. `appliquer_surcouches` : coquilles d'office (`coquilles.appliquer`, avec le hook `parseur.coquilles`) puis corrections manuelles (`corrections.apply`).
 3. `structurer_tableaux` : valeurs (`structure.table_values`), totaux (`totaux.calculs`, avec `parseur.exclure_colonne_total`), structure logique (`structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`, `legende`), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), `enrichir_tableaux`, `enregistrements`, puis défauts de grille publiés (`defauts`, `valeurs` vidées pour deux montants lus en un).
 4. `ecrire_document` : écriture de `corpus/…` (`sortie.py`, `markdown.py`) et, dans `controles.json`, ce que la production a mesuré (couverture par page et finale, avertissements, corrections, coquilles, règles).
@@ -79,7 +79,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Paragraphe ou titre long coupé sur la page ou entre pages | `merge_within_page`, `continues`, `continues_heading`, `merge_across_pages` | `parseur/blocs.py`, `parseur/recollement.py` |
 | Sommaire : reconnaissance, fin de sommaire, liens (`sommaire-cible-ailleurs`, `fin-de-sommaire`, `zero-pas-un-numero-de-page`, numéros collés ou sous le libellé) | `is_toc_page`, `toc_items`, `page_number_rows`, `TRAILING_NUMBER`, `LEADER_ENTRY`, `resolve_links` | `parseur/sommaire.py`, `parseur/page.py`, `parseur/liens.py` |
 | Appels de note non reliés ou `[1]` au corps du texte | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
-| En-tête courant multiligne ou décalage de pagination | `mark_running_header`, `zone`, `page_offset`, `build` | `parseur/zones.py` ; `build.py` |
+| En-tête courant multiligne ou décalage de pagination | `mark_running_header`, `zone`, `page_offset`, `extraire_pdf` | `parseur/zones.py` ; `parseur/extraction.py` |
 | Rendu Markdown (alignement, légende, liens de note, en-tête YAML) | `render_markdown`, `update_frontmatter`, `reecrire_entete`, `_table`, `table_caption` | `markdown.py` |
 
 **Intertitres au corps du texte (`parseur/titres.py`, `parseur/source.py`, `parseur/blocs.py`) :**
@@ -131,7 +131,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 
 | Besoin | Où |
 | --- | --- |
-| `totaux-tableaux`, `continuite-collection`, `pagination`, `intertitres-numerotes`, `en-tete-tableaux`, et les contrôles non bloquants `frontieres` (lignes du PDF : `ext["lignes"]`, `build.extraire_pdf`), `forme-titres`, `gabarit` | `controles.py` |
+| `totaux-tableaux`, `continuite-collection`, `pagination`, `intertitres-numerotes`, `en-tete-tableaux`, et les contrôles non bloquants `frontieres` (lignes du PDF : `ext["lignes"]`, `extraction.extraire_pdf`), `forme-titres`, `gabarit` | `controles.py` |
 | `coherence-sommaire`, `couverture-indicateurs` | `collection/evaluations_prealables.py`, `series/indicateurs_performance.py` |
 | Passe de collection (`continuite-collection`, `rapprochement-editions`, `CHAMPS_STABLES`, `declassed_codes`) | `rapprochements.py`, `collection/vm_t2/coherence.py` |
 | Coquilles d'office (`appliquer`, `row_path`, `coquilles`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/coherence.py`, `collection/vm_t2/champs.py` |

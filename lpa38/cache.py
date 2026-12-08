@@ -80,9 +80,10 @@ def _hash_fichiers(files, base_dir):
 
 
 def empreinte_parseur(parser):
-    """Empreinte SHA-256 du code qui exécute l'étape 1 (`extraire_pdf`) pour `parser`."""
+    """Empreinte SHA-256 du code du nœud extraction (`parseur/extraction.py` et le reste de `parseur/`, parseur de
+    collection) pour `parser`. `build.py` n'y entre pas : le changer ne refait pas l'extraction."""
     pkg = os.path.dirname(os.path.abspath(__file__))
-    files = [os.path.join(pkg, "build.py")] + _fichiers_parseur_generique(pkg) + _fichiers_collection(parser)
+    files = _fichiers_parseur_generique(pkg) + _fichiers_collection(parser)
     return _hash_fichiers(files, pkg)
 
 
