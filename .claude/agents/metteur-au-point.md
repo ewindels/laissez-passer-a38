@@ -14,7 +14,7 @@ Commandes depuis la racine avec `.venv/bin/python -m lpa38 …` (`timeout` 60000
 
 **Économise ton contexte.** Coupe les sorties (`| head -40`, `--y 300-520`), lis seulement la fonction visée (`sed -n '/^def nom/,/^def /p'`), ne relis pas ce que tu as déjà lu, regroupe les commandes indépendantes.
 
-**Budget : deux mécanismes ou 40 appels d'outils.** Commence par la cause qui touche le plus d'éditions. Au-delà du budget, reconstruis tout, commite, signale ce qui reste (étape 3) et rends la main.
+**Budget : deux mécanismes ou 40 appels d'outils.** Commence par la cause qui touche le plus d'éditions. Au-delà du budget, reconstruis les documents touchés, commite, signale ce qui reste (étape 3) et rends la main.
 
 ## 1. Voir le défaut
 
@@ -38,8 +38,8 @@ Applique strictement les seuils de **`AGENTS.md` (« Règle du parseur ou correc
 Si tu modifies le parseur :
 1. Lis la section « Par contrôle » de `docs/parseur.md` (`sed -n '/^## Par contrôle/,/^## Organisation/p' docs/parseur.md`), puis uniquement les fonctions concernées.
 2. Vérifie d'abord la donnée brute (`--spans --filets`) au lieu d'empiler un pansement dans une passe déjà longue. Généralise une passe existante quand le mécanisme est identique ; sinon crée une passe dédiée dans `lpa38/parseur/passes/`. Une règle ne nomme jamais un document et met à jour `docs/parseur.md` si elle ajoute une fonction ou une passe.
-3. Itère sur les documents touchés (`lpa38 build --passe <nom>` puis `lpa38 diff-corpus --passe <nom>`, ou `--repere` pour une nouvelle passe), puis reconstruis tout (`lpa38 build`).
-4. Relis `lpa38 diff-corpus` **en entier** (ne lance pas `lpa38 accepter` : c'est l'orchestrateur qui le fait). Chaque changement doit améliorer la sortie ; mets à jour les corrections ou signalements dont l'identifiant a bougé, et retire ceux que la règle rend obsolètes.
+3. Itère sur les documents touchés (`lpa38 build --passe <nom>` puis `lpa38 diff-corpus --passe <nom>`, ou `lpa38 build <doc-id>…` / `--repere`). **Jamais de `lpa38 build` ni de `diff-corpus` sans doc-id, `--passe` ou `--repere`** : un build complet prend des dizaines de minutes ; il ne se fait qu'avant publication, à la demande de l'humain.
+4. Relis `lpa38 diff-corpus` **en entier** sur ces mêmes documents (ne lance pas `lpa38 accepter` : c'est l'orchestrateur qui le fait). Chaque changement doit améliorer la sortie ; mets à jour les corrections ou signalements dont l'identifiant a bougé, et retire ceux que la règle rend obsolètes.
 5. Vérifie `lpa38 regles` : retire toute règle marquée `?`.
 
 Arrête-toi dès que le contrôle passe sous son seuil (ou que l'étiquette est réglée partout en revue de collection), ou quand le budget est atteint.

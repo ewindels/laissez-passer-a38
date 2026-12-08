@@ -53,11 +53,11 @@ Tu la fais toi-même, sans agent : **une vingtaine de pages en tout**, prises da
 ## 5. Vérifier les statuts
 
 ```bash
-.venv/bin/python -m lpa38 build
-.venv/bin/python -m lpa38 diff-corpus --publie
+.venv/bin/python -m lpa38 build <doc-id>…
+.venv/bin/python -m lpa38 diff-corpus --publie <doc-id>…
 ```
 
-Tous les documents doivent finir `conforme` ou `admis` (sinon explique pourquoi).
+Seulement les documents de la collection (et ceux d'une passe touchée : `--passe <nom>`), jamais tout le corpus : le build complet ne se fait qu'avant publication, à la demande de l'humain. Tous les documents doivent finir `conforme` ou `admis` (sinon explique pourquoi).
 
 ## 6. Les réponses de l'humain
 
