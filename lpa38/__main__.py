@@ -155,7 +155,7 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
             sortie.write_package(ROOT, col, col_entries)
     cache.enregistrer_empreintes(ROOT, empr)
     ref = _statuts_ref()
-    calmes, admis = collections.Counter(), {}
+    calmes, admis = collections.Counter(), collections.Counter()
     for r in results:
         v = json.load(open(os.path.join(ROOT, r["out"], "document.json")))["verification"]
         r["statut"], r["controles"] = v["statut"], v["controles"]
@@ -164,7 +164,7 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
             calmes[r["statut"]] += 1
             for c in r["controles"]:
                 if c["resultat"] not in ("ok", "non-lance") and c["nom"] != "admission":
-                    admis.setdefault(c["nom"], []).append(r["id"])
+                    admis[c["nom"]] += 1
             continue
         print(f"{r['id']}: {r['statut']}" + (f" (publié : {ref[r['id']]})" if change else "")
               + f" · {r['blocs']} blocs, {r['enregistrements']} enregistrements, "
@@ -180,9 +180,9 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
     if calmes:
         print(f"{sum(calmes.values())} autre(s) document(s), statut inchangé ("
               + ", ".join(f"{s} {n}" for s, n in sorted(calmes.items())) + ")"
-              + (" ; leurs contrôles admis (détail : resume <doc-id>… --controle <nom>) :" if admis else ""))
-        for nom, docs in sorted(admis.items(), key=lambda x: (-len(x[1]), x[0])):
-            print(f"  {nom} ({len(docs)}) : {' '.join(docs)}")
+              + (" ; documents par contrôle admis (liste : resume [<doc-id>…] --controle <nom>) : "
+                 + ", ".join(f"{nom} {n}" for nom, n in sorted(admis.items(), key=lambda x: (-x[1], x[0])))
+                 if admis else ""))
     for i, (avant, apres) in sorted(statuts.items()):
         if i not in ids and avant != apres:
             print(f"édition voisine {i} : {avant} -> {apres}")
