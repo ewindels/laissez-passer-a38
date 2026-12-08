@@ -116,7 +116,7 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
             t = sortie.load_tables(out_dir)[b["id"]]
             pages = f" pages {t['pages'][0]}-{t['pages'][-1]}" if len(t["pages"]) > 1 else ""
             print(f"  {b['id']:9s} tableau {len(t['lignes'])} lignes{pages}"
-                  + (f", {n} groupes" if (n := sum(1 for r in t.get("rangees", []) if r.get("role") == "groupe")) else "")
+                  + (f", {g} groupes" if (g := sum(1 for r in t.get("rangees", []) if r.get("role") == "groupe")) else "")
                   + (f", unité {t['unite']}" if t.get("unite") else ""))
             print(f"      colonnes : {[_short(c, 40) for c in t['colonnes']] or 'SANS EN-TÊTE'}")
             rows = t["lignes"] if full else t["lignes"][:3]

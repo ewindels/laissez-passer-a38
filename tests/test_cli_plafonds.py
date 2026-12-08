@@ -340,6 +340,20 @@ class TestPagePlafonds(unittest.TestCase):
         _, out_filets_full = self._run_page(filets=True, full=True)
         self.assertNotIn("lignes de plus", out_filets_full)
 
+    def test_pdf_page_demandee_apres_un_tableau(self):
+        # Le nombre de groupes d'un tableau écrasait `n` : après un tableau sans groupe,
+        # --pdf affichait doc[-1], la dernière page du PDF.
+        entry = _make_doc(self.root, "demo-tab",
+                          blocks=[{"id": "p002-t100", "type": "tableau", "page": 2}],
+                          tables=[{"id": "p002-t100", "pages": [2], "colonnes": ["a"], "lignes": [["1"]], "rangees": []}])
+        out_dir = os.path.join(self.root, "corpus", "demo", "demo-tab")
+        pages = [SimpleNamespace(rect=SimpleNamespace(width=595.0, height=842.0),
+                                 get_text=lambda mode=None, i=i: f"texte page {i + 1}") for i in range(3)]
+        with mock.patch.dict("sys.modules", {"pymupdf": SimpleNamespace(open=lambda _path: pages)}):
+            _, out = _capture(outils.page, entry, self.root, out_dir, 2, show_pdf=True)
+        self.assertIn("texte page 2", out)
+        self.assertNotIn("texte page 3", out)
+
     def test_page_multi_pages_et_plafond(self):
         blocks = [{"id": f"p{i:03d}-y010", "type": "paragraphe", "page": i, "texte": f"Texte p{i}"} for i in range(1, 16)]
         entry = _make_doc(self.root, "demo-multi", blocks=blocks)
