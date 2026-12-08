@@ -1,11 +1,11 @@
 ---
 name: revue-collection
-description: Revue de collection du corpus Laissez-passer A38 : reprendre ensemble les signalements et corrections manuelles de plusieurs documents (contrôles admis, défauts d'extraction, questions pour l'humain), promouvoir en règle du parseur ce qui revient assez souvent, faire relire un échantillon de pages pris dans plusieurs éditions, puis vérifier les statuts. À lancer quand une collection a reçu plusieurs nouveaux documents, ou quand on demande de régler les défauts restants du corpus.
+description: Revue par classe de défaut du corpus Laissez-passer A38, sur une ou plusieurs collections (ex. toutes les PAP et RAP) : reprendre ensemble les signalements et corrections manuelles de plusieurs documents (contrôles admis, défauts d'extraction, questions pour l'humain), promouvoir en règle du parseur ce qui revient assez souvent, faire relire un échantillon de pages pris dans plusieurs éditions, puis vérifier les statuts. À lancer quand une ou plusieurs collections ont reçu de nouveaux documents, ou quand on demande de régler les défauts restants du corpus.
 ---
 
 # Revue de collection
 
-À l'entrée d'un document (`nouveau-document`), on ne règle que ce qui bloque l'admission. Ici, on traite ensemble les défauts récurrents, on évalue la promotion des corrections manuelles répétées (seuils dans `AGENTS.md`), et on relit un échantillon de pages.
+À l'entrée d'un document (`nouveau-document`), on ne règle que ce qui bloque l'admission. Ici, on traite ensemble les défauts récurrents, **par classe de défaut et non par collection** : une même règle sert toutes les collections d'une famille (PAP et RAP partagent un parseur), on évalue la promotion des corrections manuelles répétées (seuils dans `AGENTS.md`), et on relit un échantillon de pages.
 
 Tu orchestres : les modifications du parseur passent par des agents `metteur-au-point` neufs ; tu fais la relecture toi-même. Ne lis ni le code ni `docs/parseur.md`. Commandes depuis la racine avec `.venv/bin/python -m lpa38 …`.
 
@@ -36,7 +36,7 @@ Après chaque agent relu, enregistre son travail (`lpa38 accepter`) avant de lan
 
 ## 3. Relire un échantillon, par collection
 
-Tu la fais toi-même, sans agent : **une vingtaine de pages en tout**, prises dans trois à cinq éditions (en privilégiant les éditions récentes et les pages touchées par de nouvelles règles : texte, tableaux, suites de tableaux, fiches, annexes).
+Tu la fais toi-même, sans agent : **une vingtaine de pages par famille de documents**, prises dans trois à cinq éditions de collections différentes et d'époques différentes (en privilégiant les éditions récentes et les pages touchées par de nouvelles règles : texte, tableaux, suites de tableaux, fiches, annexes).
 
 1. `lpa38 page <doc-id> <n> --pdf` (et `lpa38 voir <doc-id> <bloc>` pour un bloc entier).
 2. Repère ce qu'un contrôle voit mal : mot tronqué, phrase coupée, cellule déplacée, titre lu comme paragraphe (la ponctuation imprimée reste telle quelle).
@@ -57,7 +57,7 @@ Tu la fais toi-même, sans agent : **une vingtaine de pages en tout**, prises da
 .venv/bin/python -m lpa38 diff-corpus --publie <doc-id>…
 ```
 
-Seulement les documents de la collection (et ceux d'une passe touchée : `--passe <nom>`), jamais tout le corpus : le build complet ne se fait qu'avant publication, à la demande de l'humain. Tous les documents doivent finir `conforme` ou `admis` (sinon explique pourquoi).
+Seulement les documents revus (et ceux d'une passe touchée : `--passe <nom>`), jamais `build` sans argument : le build complet ne se fait qu'avant publication, à la demande de l'humain. Sur plus d'une trentaine de documents, lance `build` en arrière-plan et relis `diff-corpus <doc-id>… --groupes` (barrière : aucune régression des contrôles ; puis chaque sorte de changement). Tous les documents doivent finir `conforme` ou `admis` (sinon explique pourquoi).
 
 ## 6. Les réponses de l'humain
 

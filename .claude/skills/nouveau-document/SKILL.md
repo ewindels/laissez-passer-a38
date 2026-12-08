@@ -1,16 +1,16 @@
 ---
 name: nouveau-document
-description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus Laissez-passer A38, un document seul ou toute une collection (« plf-2006 à 2019 vm-t2 », « plf*-vm-t2 ») : retrouver leur source officielle, puis `lpa38 ingerer` (catalogue, construction, coquilles, statut, sans agent). Des agents metteur-au-point ne servent que pour les documents qui restent `brut`, un par contrôle, pour toutes les éditions à la fois. À utiliser dès qu'on demande d'ajouter, d'intégrer ou de traiter un ou des documents dans laissez-passer-a38.
+description: Faire entrer un ou plusieurs documents publics (PDF) dans le corpus Laissez-passer A38, un document seul, une collection ou plusieurs à la fois (« plf-2006 à 2019 vm-t2 », « plf*-vm-t2 », « toutes les PAP ») : trouver les PDF dans l'archive, puis `lpa38 ingerer` (catalogue, construction, coquilles, statut, sans agent). Des agents metteur-au-point ne servent que pour les documents qui restent `brut`, un par contrôle, pour tous les documents à la fois. À utiliser dès qu'on demande d'ajouter, d'intégrer ou de traiter un ou des documents dans laissez-passer-a38.
 ---
 
 # Faire entrer des documents dans le corpus
 
-Tu orchestres l'entrée d'un document ou d'une collection (règles générales : `AGENTS.md`). Ne lis ni `docs/format.md`, ni `docs/parseur.md`, ni le code. Toutes les commandes se lancent depuis la racine avec `.venv/bin/python -m lpa38 …`.
+Tu orchestres l'entrée d'un document, d'une collection ou de plusieurs collections (règles générales : `AGENTS.md`). Ne lis ni `docs/format.md`, ni `docs/parseur.md`, ni le code. Toutes les commandes se lancent depuis la racine avec `.venv/bin/python -m lpa38 …`.
 
-## 1. Retrouver les PDF et leur source officielle
+## 1. Retrouver les PDF
 
 - **Les documents.** Cherche les PDF dans `archive/` (`find archive -iname '*vm-t2*' | sort`), déduis les identifiants sur le modèle du catalogue et écarte ceux déjà présents. Un PDF absent se télécharge depuis sa page officielle dans `archive/<emetteur>/[serie/]<millesime>/<fichier>.pdf` selon `referentiels/emetteurs.json` (ex. `archive/gouvernement/plf/2026/vm-t2.pdf`).
-- **La provenance** (`catalogue.json`) : `page_publication`, `url_pdf`, `recupere_le`, `date_publication`. Vérifie chaque URL (`curl -sIL <url>` répond 200 avec le bon contenu) et le SHA-256 du fichier téléchargé.
+- **La provenance** (`page_publication`, `url_pdf`, `recupere_le`, `date_publication`) n'est pas requise pour entrer : le PDF officiel dans `archive/` et son SHA-256 suffisent, et `a_completer` garde ce qui manque. Ne la cherche pas pour un PDF déjà archivé, sauf demande de l'humain. Pour un PDF que tu télécharges, note l'URL que tu as suivie et vérifie-la (`curl -sIL <url>` répond 200 avec le bon contenu).
 - **Si un site bloque** (voir `AGENTS.md`, « Sources bloquées ») : demande tout de suite à l'humain, en **une seule question pour tous les documents**, les fichiers absents ou métadonnées manquantes (titre exact et URL officielle). Continue sans attendre sur les PDF déjà présents ; ce qui reste inconnu va dans `a_completer`.
 - **Réutilisation** : `information-publique` pour une administration ; signale tout document protégé (`cite-seulement`, non publié en entier).
 
@@ -20,9 +20,10 @@ Tu orchestres l'entrée d'un document ou d'une collection (règles générales :
   ```bash
   .venv/bin/python -m lpa38 ingerer plf-{2006..2019}-vm-t2
   ```
-- **Première édition d'une collection** : ajoute l'entrée dans `catalogue.json` (`parseur` vide pour le parseur générique), puis lance `lpa38 ingerer <doc-id>`. Un éventuel parseur dédié se fait dans une session à part.
+- **Première édition d'une collection** : ajoute l'entrée dans `catalogue.json` sur le modèle d'une collection de la même famille (même `parseur`, ex. une PAP pour une autre PAP), puis lance `lpa38 ingerer <doc-id>`. Un éventuel parseur dédié se fait dans une session à part.
+- **Plusieurs collections** : ajoute la première édition de chaque collection nouvelle, puis donne tous les identifiants à un seul `ingerer` en arrière-plan. Au-delà d'une centaine de PDF neufs, préviens l'humain : la première détection des tableaux prend environ une nuit, une fois pour toutes.
 
-Complète ensuite la provenance vérifiée dans `catalogue.json` puis reconstruis (`lpa38 build <doc-id>…`). Si tous les documents finissent `conforme` ou `admis`, passe directement à l'étape 4.
+Si tous les documents finissent `conforme` ou `admis`, passe directement à l'étape 4.
 
 ## 3. Seulement pour les documents `brut` : les `metteur-au-point`
 
@@ -51,5 +52,5 @@ En quelques lignes :
 - le nombre de coquilles corrigées d'office ;
 - s'il y a eu des agents : corrections/règles ajoutées, documents passés sous le seuil, effet sur le reste du corpus ;
 - les signalements `question` ;
-- pour une collection : proposer la revue de collection (`revue-collection`) ;
+- pour une ou plusieurs collections : proposer la revue (`revue-collection`), en commençant par les classes de défaut qui touchent le plus de documents ;
 - les commits faits sur `master` (sans pousser), en rappelant `lpa38 publier` à l'humain.
