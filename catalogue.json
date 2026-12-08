@@ -24,8 +24,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2025-vm-t2",
@@ -207,8 +206,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2018-vm-t2",
@@ -584,8 +582,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2027-vm-t1",
@@ -1053,8 +1050,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2008-vm-t1",
@@ -1106,7 +1102,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2006-vm-t1",
@@ -1184,8 +1181,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2011-ep",
@@ -1448,7 +1444,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2021-ep",
@@ -1604,8 +1601,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "france-strategie-2021-cnepi-cir",
@@ -1653,8 +1649,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plr-2025-rap-recherche",
@@ -1680,8 +1675,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2006-pap-recherche",
@@ -1840,8 +1834,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2012-pap-recherche",
@@ -2388,8 +2381,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plr-2012-rap-recherche",
@@ -3812,7 +3804,8 @@
         "texte_integral": true
       },
       "parseur": "",
-      "a_completer": []
+      "a_completer": [],
+      "repere": true
     },
     {
       "id": "plf-2026-pap-justice",
@@ -3838,8 +3831,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2006-pap-justice",
@@ -3865,8 +3857,7 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ],
-      "repere": true
+      ]
     },
     {
       "id": "plf-2007-pap-justice",
@@ -4646,7 +4637,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plr-2015-rap-justice",
@@ -7095,7 +7087,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2007-pap-action-exterieure-de-l-etat",

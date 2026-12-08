@@ -270,10 +270,12 @@ class TestHygieneDepot(unittest.TestCase):
         self.assertEqual(obsoletes, [], f"Plafonds existants devenus inutiles : {obsoletes}")
         self.assertEqual(manquants, [], f"Fichiers absents dans PLAFONDS_EXISTANTS : {manquants}")
 
-    def test_regles_agissent_dans_un_repere(self):
+    def test_reperes_couvrent_les_regles_sans_redondance(self):
         """Une règle du parseur se vérifie sur des PDF réels, pas par un test synthétique : chaque règle
         (`pipeline.compte`, dans le code ou relevée dans la sortie) agit dans au moins un document repère,
-        si bien que `build --repere` puis `diff-corpus --repere` la rejouent à chaque itération."""
+        si bien que `build --repere` puis `diff-corpus --repere` la rejouent à chaque itération. Et chaque
+        document repère est le seul du jeu pour au moins une règle : le jeu reste minimal, donc rapide ;
+        le reste du corpus se vérifie par une reconstruction en arrière-plan (`AGENTS.md`)."""
         def agit(e):
             p = ROOT / "corpus" / e["collection"] / e["id"] / "controles.json"
             if not p.exists():
@@ -281,10 +283,10 @@ class TestHygieneDepot(unittest.TestCase):
             return {k for k, v in (json.loads(p.read_text(encoding="utf-8")).get("regles") or {}).items() if v}
 
         docs = json.loads((ROOT / "catalogue.json").read_text(encoding="utf-8"))["documents"]
-        reperes = [agit(e) for e in docs if e.get("repere")]
-        if not reperes or None in reperes:
+        reperes = {e["id"]: agit(e) for e in docs if e.get("repere")}
+        if not reperes or None in reperes.values():
             self.skipTest("documents repères non construits : lpa38 build --repere")
-        dans_repere = set().union(*reperes)
+        dans_repere = set().union(*reperes.values())
         connues = set().union(dans_repere, *(agit(e) or set() for e in docs if not e.get("repere")))
         for py in (ROOT / "lpa38").rglob("*.py"):
             connues |= set(re.findall(r'compte\("([a-z0-9-]+)"', py.read_text(encoding="utf-8")))
@@ -292,6 +294,13 @@ class TestHygieneDepot(unittest.TestCase):
             sorted(connues - dans_repere), [],
             "Règles qui n'agissent dans aucun document repère : construis les repères (lpa38 build --repere), "
             "marque un document où la règle agit (\"repere\": true dans catalogue.json), ou retire la règle.",
+        )
+        redondants = sorted(i for i, r in reperes.items()
+                            if r <= set().union(*(x for j, x in reperes.items() if j != i)))
+        self.assertEqual(
+            redondants, [],
+            "Documents repères sans règle qui leur soit propre : retire leur \"repere\": true "
+            "(un à la fois, en commençant par le plus long, puis relance ce test).",
         )
 
     def test_schemas_json_declaratifs(self):
