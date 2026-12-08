@@ -391,10 +391,6 @@ def parse_page(page, lines, styles, heading_stack, warnings, etat=None):
     rows = rows_by_y(body)
     items, records = [], []
     text_size = min((ln["size"] for ln in body if CARD_LABEL.match(ln["text"])), default=7.0)
-    # Fin de l'en-tête courant (intitulé d'impôt sur deux lignes, en petit), restée dans le corps.
-    while rows and not _is_header_row(rows[0], w) and all(x["size"] < text_size - 0.5 for x in rows[0]):
-        head.extend(rows.pop(0))
-        compte("vm-liste-entete-courant-deux-lignes")
     items.extend(furniture(head, "entete-page"))
 
     amount_x = min((y["bbox"][0] for y in years), default=w * 0.7) - 15

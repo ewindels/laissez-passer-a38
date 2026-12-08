@@ -34,7 +34,7 @@
 - **Dans un profil (`parseur/gabarits.py`)** : quand seule une mesure de mise en page change (`PROFIL = {...}` dans un parseur de collection, ou `"profil"` dans `catalogue.json`, appliqué par `choisir`).
 - **Dans `corrections/`** : pour les cas rares, selon les seuils de `AGENTS.md`.
 
-`lpa38 regles` affiche le nombre d'actions par règle et par document ; une règle marquée `?` (1 ou 2 cas) est candidate au retrait. Une garde gardée sur décision humaine malgré un seul cas perd son compteur et garde son test (`_is_header_row` des listes de voies et moyens : une rangée qui commence par un numéro de mesure n'est jamais un en-tête).
+`lpa38 regles` affiche le nombre d'actions par règle et par document ; une règle marquée `?` (1 ou 2 cas) est candidate au retrait. Une règle nouvelle n'a pas de test unitaire : elle agit dans au moins un document repère (`AGENTS.md`). Une garde gardée sur décision humaine malgré un seul cas perd son compteur et garde son test dans tests/test_gardes.py (`_is_header_row` des listes de voies et moyens : une rangée qui commence par un numéro de mesure n'est jamais un en-tête).
 
 ## Le chemin d'une construction
 

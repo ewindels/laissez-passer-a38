@@ -286,7 +286,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2015-vm-t2",
@@ -468,7 +469,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2008-vm-t2",
@@ -1969,7 +1971,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2017-pap-recherche",
@@ -3594,7 +3597,8 @@
         "date_publication",
         "page_publication",
         "url_pdf"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plr-2019-rap-defense",
@@ -3762,7 +3766,8 @@
       "a_completer": [
         "date_publication",
         "url_pdf"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "cpo-2024-egalite-imposition-revenus",
@@ -3833,7 +3838,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2006-pap-justice",
@@ -3859,7 +3865,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2007-pap-justice",
@@ -7114,7 +7121,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2008-pap-action-exterieure-de-l-etat",
