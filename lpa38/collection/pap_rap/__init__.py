@@ -16,6 +16,7 @@ import re
 from ... import signalements
 from .credits import appliquer_credits_par_action
 from .indicateurs import appliquer_indicateurs_performance
+from .masse_salariale import calculs as calculs_tableau, raccorder as raccorder_tableaux  # noqa: F401
 
 SCHEMAS = ("credits-par-action", "indicateurs-performance")
 LECTEURS_SCHEMAS = {

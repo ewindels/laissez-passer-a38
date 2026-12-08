@@ -26,12 +26,15 @@ def appliquer_surcouches(blocks, records, page_texts, entry, root, parser):
 
 def structurer_tableaux(blocks, records, warnings, entry, root, parser):
     """Étape 3 : valeurs, totaux, structure logique, schémas de famille et enregistrements tirés des blocs."""
+    if hasattr(parser, "raccorder_tableaux"):
+        parser.raccorder_tableaux(blocks)
     tables = [b for b in blocks if b["type"] == "tableau"]
     for b in tables:
         b["tableau"]["valeurs"] = structure.table_values(b["tableau"])
     exclure = getattr(parser, "exclure_colonne_total", None)
     for k, b in enumerate(tables):
-        b["calculs"] = totaux.calculs(tables, k, exclure_colonne=exclure)
+        b["calculs"] = (hasattr(parser, "calculs_tableau") and parser.calculs_tableau(tables, k)) \
+            or totaux.calculs(tables, k, exclure_colonne=exclure)
     for k, b in enumerate(tables):
         t = b["tableau"]
         t["rangees"] = structure.rangees(t, b["calculs"])

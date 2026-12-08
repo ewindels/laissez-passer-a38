@@ -23781,7 +23781,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plr-2006-rap-agriculture",

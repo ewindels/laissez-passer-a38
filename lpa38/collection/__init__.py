@@ -34,6 +34,10 @@ Et, si le parseur en a besoin :
 - `declassed_codes(blocks)` : codes exclus d'office du contrôle `rapprochement-editions` ;
 - `exclure_colonne_total(lbl_tot, titre_col, titre_prec)` : exclut une colonne de l'inférence des
   totaux (`totaux.calculs`).
+- `raccorder_tableaux(blocks)` : rend à un tableau, avant les totaux, son haut lu ailleurs (paragraphes
+  ou tableau de la page d'avant) ;
+- `calculs_tableau(tables, k)` : les calculs d'un tableau que la famille sait lire (format de
+  `totaux.calculs`), ou None pour l'inférence générique.
 
 Chaque enregistrement a un `numero` unique dans le document : corrections et
 signalements le visent par lui.
