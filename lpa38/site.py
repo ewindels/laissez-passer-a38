@@ -248,6 +248,8 @@ def _reader(meta, blocks, tables, records, page_sizes, pdf_url, has_data=False, 
 
 def build_site(entries, root, partiel=False):
     dist = os.path.join(root, "dist", "site")
+    if not partiel:  # une génération complète repart de zéro : rien de périmé ne reste publié
+        shutil.rmtree(dist, ignore_errors=True)
     os.makedirs(dist, exist_ok=True)
     shutil.copytree(ASSETS, os.path.join(dist, "assets"), dirs_exist_ok=True)
     series = site_series.charger(root)

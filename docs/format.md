@@ -98,7 +98,7 @@ Une adresse géométrique reste stable même si le parseur fusionne ou découpe 
 ### Citer un passage et pages de séries
 
 - Passage : `plf-2026-vm-t2#p061-y124` (sur le site : `d/plf-2026-vm-t2/#p061-y124`).
-- Pages tirées des séries : `df/<numéro-clé>/`, `mission/<libellé>/`, `impot/<libellé>/` et `c/<collection>/`. Chaque chiffre renvoie à son tableau ou bloc dans le document ; `lpa38 site` vérifie tous les liens internes.
+- Pages tirées des séries : `df/<numéro-clé>/`, `mission/<libellé>/`, `impot/<libellé>/` et `c/<collection>/`. Chaque chiffre renvoie à son tableau ou bloc dans le document ; `lpa38 site` vérifie tous les liens internes. Sans doc-id, `lpa38 site` vide d'abord `dist/site/` : rien de périmé ne reste publié ; avec des doc-id, il ne réécrit que leurs pages.
 
 ## 4. `document.json`
 
