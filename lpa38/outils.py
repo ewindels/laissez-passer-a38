@@ -3,15 +3,10 @@
     page <doc-id> <pages> [--pdf] [--complet] [--spans] [--filets] [--y 300-520]
                                                 une page : couverture, blocs, tableaux ; texte brut, lignes avec
                                                 position et style, filets dessinés (pour une règle du parseur)
-    diff-corpus [<doc-id>…] [--repere] [--max n] [--publie]
-                                                ce que la sortie a changé depuis l'état accepté (.cache/accepte/),
-                                                sinon depuis la référence publiée (.cache/ref/), blocs appariés par contenu
 
 `catalogue_ajouter` sert à `lpa38 ingerer`.
 """
 
-import collections
-import difflib
 import json
 import os
 import re
@@ -20,7 +15,7 @@ import sys
 from . import depot, signalements, sortie
 
 
-def _short(v, n=110):
+def court(v, n=110):
     s = v if isinstance(v, str) else json.dumps(v, ensure_ascii=False)
     s = s.replace("\n", " ")
     return s if len(s) <= n else s[:n - 1] + "…"
@@ -49,7 +44,7 @@ def _spans(pg, ymin=None, ymax=None, cap=None):
                 continue
             styles = sorted({f"{s['size']:.1f} {s['font']}" for s in sp})
             text = "".join(s["text"] for s in ln["spans"])
-            rows.append((round(y0), x0, f"  {y0:6.1f} {x0:5.1f}–{x1:5.1f} · {' / '.join(styles)[:48]:48s} · {_short(text, 70)}"))
+            rows.append((round(y0), x0, f"  {y0:6.1f} {x0:5.1f}–{x1:5.1f} · {' / '.join(styles)[:48]:48s} · {court(text, 70)}"))
     _print_cap([line for _, _, line in sorted(rows)], cap)
 
 
@@ -118,10 +113,10 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
             print(f"  {b['id']:9s} tableau {len(t['lignes'])} lignes{pages}"
                   + (f", {g} groupes" if (g := sum(1 for r in t.get("rangees", []) if r.get("role") == "groupe")) else "")
                   + (f", unité {t['unite']}" if t.get("unite") else ""))
-            print(f"      colonnes : {[_short(c, 40) for c in t['colonnes']] or 'SANS EN-TÊTE'}")
+            print(f"      colonnes : {[court(c, 40) for c in t['colonnes']] or 'SANS EN-TÊTE'}")
             rows = t["lignes"] if full else t["lignes"][:3]
             for i, r in enumerate(rows):
-                print(f"      [{i}] {[_short(c, 40) for c in r]}")
+                print(f"      [{i}] {[court(c, 40) for c in r]}")
             if not full and len(t["lignes"]) > 3:
                 print(f"      … {len(t['lignes']) - 3} lignes de plus (--complet)")
         else:
@@ -129,7 +124,7 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
                                      " ; ".join(f"{c['libelle']} : {c['valeur']}" for c in b.get("champs", [])))
             extra = f" n{b['niveau']}" if b.get("niveau") else ""
             corr = f" ({len(b['corrections'])} corr.)" if b.get("corrections") else ""
-            print(f"  {b['id']:9s} {b['type']}{extra}{corr} : {txt if full else _short(txt)}")
+            print(f"  {b['id']:9s} {b['type']}{extra}{corr} : {txt if full else court(txt)}")
     if show_pdf or spans or filets:
         import pymupdf
         doc = pymupdf.open(depot.source_path(root, entry["fichier_local"]))
@@ -155,11 +150,11 @@ def voir_tableau(target, limite=30):
     infos = [x for x in (pg, f"{len(rows)} lignes", f"unité {t['unite']}" if t.get("unite") else "") if x]
     print(f"{target['id']} · tableau ({', '.join(infos)})")
     if t.get("titre"):
-        print(f"  titre : {_short(t['titre'], 120)}")
+        print(f"  titre : {court(t['titre'], 120)}")
     for i, h in enumerate(headers):
-        print(f"  en_tetes[{i}] : {[_short(c, 40) for c in h]}")
+        print(f"  en_tetes[{i}] : {[court(c, 40) for c in h]}")
     if cols and (not headers or len(headers) > 1 or cols != headers[0]):
-        print(f"  colonnes : {[_short(c, 40) for c in cols]}")
+        print(f"  colonnes : {[court(c, 40) for c in cols]}")
     elif not headers and not cols:
         print("  colonnes : SANS EN-TÊTE")
     if limite and len(rows) > limite:
@@ -169,186 +164,7 @@ def voir_tableau(target, limite=30):
         idxs = list(range(len(rows)))
     for i in idxs:
         print(f"  … {len(rows) - limite} lignes de plus (--complet)" if i is None
-              else f"  [{i}] {[_short(c, 40) for c in rows[i]]}")
-    return 0
-
-
-# ---------------------------------------------------------------- diff-corpus
-
-def _window(a, b, before=30, after=50):
-    """Les deux textes autour de leur premier écart, pour qu'un long paragraphe reste lisible."""
-    p = 0
-    while p < min(len(a), len(b)) and a[p] == b[p]:
-        p += 1
-    start = max(0, p - before)
-    pre = "…" if start else ""
-    return pre + a[start:p + after], pre + b[start:p + after]
-
-
-def _ref_read(base, f):
-    p = os.path.join(base, f)
-    return open(p).read() if os.path.exists(p) else None
-
-
-def _rows_diff(old, new, label, out):
-    if old == new:
-        return
-    if len(old) == len(new):
-        for i, (a, b) in enumerate(zip(old, new)):
-            if a != b:
-                cells = [f"[{j}] « {_short(x, 50)} » -> « {_short(y, 50)} »"
-                         for j, (x, y) in enumerate(zip(a, b)) if x != y] if len(a) == len(b) else \
-                    [f"{_short(a, 80)} -> {_short(b, 80)}"]
-                out.append(f"    {label} ligne {i} : " + " ; ".join(cells))
-        return
-    sm = difflib.SequenceMatcher(None, [tuple(r) for r in old], [tuple(r) for r in new], autojunk=False)
-    for tag, i1, i2, j1, j2 in sm.get_opcodes():
-        if tag == "equal":
-            continue
-        out.append(f"    {label} lignes {i1}-{i2} -> {j1}-{j2} ({tag}) : "
-                   f"{[_short(list(r), 60) for r in old[i1:i2]][:3]} -> {[_short(list(r), 60) for r in new[j1:j2]][:3]}")
-
-
-_ID = re.compile(r"^p\d{3}-[yt]\d+(?:-x\d+(?:-\d+)?)?$")
-
-
-def _ids(v, f):
-    """`v` où chaque identifiant de bloc passe par `f` (cible d'un sommaire, tableau d'un bloc…)."""
-    if isinstance(v, str):
-        return f(v) if _ID.match(v) else v
-    if isinstance(v, list):
-        return [_ids(x, f) for x in v]
-    if isinstance(v, dict):
-        return {k: _ids(x, f) for k, x in v.items()}
-    return v
-
-
-def _contenu(b, tables):
-    """Le bloc sans sa place (id, bbox), avec son tableau : ce qui doit rester stable."""
-    c = {k: v for k, v in b.items() if k not in ("id", "bbox")}
-    if b["type"] == "tableau":
-        # `doc` et `observations` se déduisent du reste du tableau (et du contrôle des totaux) : leur
-        # changement se lit déjà dans les autres champs.
-        t = {k: v for k, v in tables.get(b["id"], {}).items() if k not in ("id", "bbox", "doc", "observations")}
-        c = {k: v for k, v in c.items() if k not in t}  # un champ du tableau ne se lit qu'une fois
-        c["_tableau"] = t
-    return c
-
-
-def _apparier(old, new, old_tables, new_tables):
-    """Apparie les blocs par contenu, dans l'ordre : une renumérotation n'est pas un changement.
-    Rend les paires (ancien, nouveau), les retirés et les ajoutés."""
-    sig = lambda b, t: json.dumps(_ids(_contenu(b, t), lambda _: "#"), ensure_ascii=False, sort_keys=True)
-    sa, sb = [sig(b, old_tables) for b in old], [sig(b, new_tables) for b in new]
-    pairs, gone, added = [], [], []
-    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, sa, sb, autojunk=False).get_opcodes():
-        if tag == "equal":
-            pairs += zip(old[i1:i2], new[j1:j2])
-            continue
-        # Bloc modifié : on l'apparie à un bloc du même type, au même rang dans le passage.
-        ta, tb = [b["type"] for b in old[i1:i2]], [b["type"] for b in new[j1:j2]]
-        for t2, k1, k2, l1, l2 in difflib.SequenceMatcher(None, ta, tb, autojunk=False).get_opcodes():
-            a, b = old[i1 + k1:i1 + k2], new[j1 + l1:j1 + l2]
-            n = min(len(a), len(b)) if t2 in ("equal", "replace") else 0
-            pairs += zip(a[:n], b[:n])
-            gone += a[n:]
-            added += b[n:]
-    return pairs, gone, added
-
-
-# Champs dérivés des cellules : ajoutés ou retirés d'un coup à tous les tableaux, résumés en une ligne
-# par document au lieu d'être listés tableau par tableau. Un changement ensuite se lit comme une cellule.
-CHAMPS_DERIVES = ("valeurs", "rangees", "colonnes_chemins", "calculs", "bloc_legende", "groupes", "defauts")
-
-
-def _diff_tableau(label, ta, tb, out, counts):
-    sub = []
-    for k in sorted(set(ta) | set(tb)):
-        if k in CHAMPS_DERIVES and (k not in ta) != (k not in tb):
-            counts[("ajoute" if k in tb else "retire", k)] += 1
-            continue
-        if k == "valeurs" and ta.get("lignes") != tb.get("lignes"):
-            continue  # reflet des cellules : le changement de `lignes` le dit déjà
-        if k in ("lignes", "en_tetes") and isinstance(ta.get(k), list) and isinstance(tb.get(k), list):
-            _rows_diff(ta[k], tb[k], k, sub)
-        elif ta.get(k) != tb.get(k):
-            sub.append(f"    {k} : {_short(ta.get(k), 90)} -> {_short(tb.get(k), 90)}")
-    if sub:
-        out.append(f"  ~ {label} tableau :")
-        out.extend(sub)
-
-
-def diff_corpus(entries, root, doc_dir, limit=15, publie=False):
-    """Ce que la sortie a changé depuis l'état accepté (`lpa38 accepter`), ou depuis la référence publiée
-    pour un document sans état accepté (toujours avec `publie`). Les blocs sont appariés par contenu :
-    une renumérotation seule est comptée, pas listée. Tout le reste est à relire."""
-    total, acceptes = 0, 0
-    for entry in entries:
-        d = doc_dir(entry)
-        rel = os.path.relpath(d, root)
-        base = depot.base_doc(root, rel, publie)
-        acceptes += base.startswith(depot.accepte_root(root))
-        old_blocks = _ref_read(base, "blocs.jsonl")
-        if old_blocks is None:
-            print(f"{entry['id']} : nouveau document (absent de la publication)" if publie else
-                  f"{entry['id']} : nouveau document (ni publié, ni accepté : lpa38 accepter {entry['id']})")
-            continue
-        old = [json.loads(l) for l in old_blocks.splitlines() if l]
-        new = [json.loads(l) for l in open(os.path.join(d, "blocs.jsonl"))]
-        old_tables_txt = _ref_read(base, sortie.TABLES)
-        old_tables = sortie.parse_tables(old_tables_txt) if old_tables_txt is not None else {}
-        new_tables = sortie.load_tables(d)
-        pairs, gone, added = _apparier(old, new, old_tables, new_tables)
-        idmap = {a["id"]: b["id"] for a, b in pairs}
-        out, counts = [], collections.Counter()
-        for b in gone:
-            out.append(f"  - {b['id']} retiré ({b['type']}) : {_short(b.get('texte', ''), 80)}")
-        for b in added:
-            out.append(f"  + {b['id']} ajouté ({b['type']}) : {_short(b.get('texte', ''), 80)}")
-        for a, b in pairs:
-            label = b["id"] if a["id"] == b["id"] else f"{a['id']}->{b['id']}"
-            ca = _ids(_contenu(a, old_tables), lambda i: idmap.get(i, i))
-            cb = _contenu(b, new_tables)
-            if ca == cb:
-                counts["renumerotes"] += a["id"] != b["id"]
-                continue
-            if b["type"] == "tableau":
-                _diff_tableau(label, ca.pop("_tableau", {}), cb.pop("_tableau", {}), out, counts)
-            for k in sorted(set(ca) | set(cb)):
-                x, y = ca.get(k), cb.get(k)
-                if x != y and k != "_tableau":
-                    if isinstance(x, str) and isinstance(y, str):
-                        x, y = _window(x, y)
-                    out.append(f"  ~ {label} {k} : {_short(x, 90)} -> {_short(y, 90)}")
-        rp = "enregistrements.jsonl"
-        old_r = _ref_read(base, rp)
-        if old_r is not None:  # un fichier disparu : toutes ses fiches retirées
-            ra = {r["numero"]: r for r in map(json.loads, old_r.splitlines()) if r}
-            rb = {r["numero"]: r for r in map(json.loads, open(os.path.join(d, rp)))} \
-                if os.path.exists(os.path.join(d, rp)) else {}
-            for num in sorted(set(ra) | set(rb)):
-                if ra.get(num) != rb.get(num):
-                    if num not in ra or num not in rb:
-                        out.append(f"  {'+' if num in rb else '-'} fiche {num}")
-                        continue
-                    for k in sorted(set(ra[num]) | set(rb[num])):
-                        if ra[num].get(k) != rb[num].get(k):
-                            out.append(f"  ~ fiche {num} {k} : {_short(ra[num].get(k), 80)} -> {_short(rb[num].get(k), 80)}")
-        notes = []
-        if counts["renumerotes"]:
-            notes.append(f"{counts['renumerotes']} bloc(s) renuméroté(s) sans autre changement")
-        for (sens, k), n in sorted((c, n) for c, n in counts.items() if isinstance(c, tuple)):
-            notes.append(f"champ « {k} » {'ajouté à' if sens == 'ajoute' else 'retiré de'} {n} tableau(x)")
-        total += len(out)
-        if not out and not notes:
-            continue
-        print(f"{entry['id']} : {len(out)} changement(s) à relire" + (f" ({' ; '.join(notes)})" if notes else ""))
-        for line in (out if not limit else out[:limit]):
-            print(line)
-        if limit and len(out) > limit:
-            print(f"  … {len(out) - limit} de plus (--max 0 : tout)")
-    print(f"Total : {total} changement(s) à relire, dans {len(entries)} document(s) comparés"
-          + (f" ({acceptes} à leur état accepté, les autres à la publication)." if acceptes else " à la publication."))
+              else f"  [{i}] {[court(c, 40) for c in rows[i]]}")
     return 0
 
 
@@ -415,7 +231,7 @@ def catalogue_ajouter(root, new_id, from_id):
         print(f"  le fichier existe ; SHA-256 {depot.sha256(local)}")
     else:
         print("  ATTENTION : le fichier n'existe pas. Corrige fichier_local, ou dépose le PDF.")
-    print("  à compléter (vérifie chaque URL avec curl -sIL) : " + ", ".join(e["a_completer"]))
+    print("  à compléter (provenance, plus tard) : " + ", ".join(e["a_completer"]))
     return 0
 
 

@@ -274,6 +274,56 @@ class TestDiffCorpusPlafond(unittest.TestCase):
         self.assertNotIn("de plus", out_all)
 
 
+class TestDiffCorpusBarriereEtGroupes(unittest.TestCase):
+    """Sur des centaines de documents, la relecture se fait par sorte de changement, et une régression
+    des contrôles (statut ou défauts mesurés) se voit sans rien relire : code 1."""
+
+    def _doc(self, doc_id, col, verif_old, verif_new):
+        old = [{"id": "p001-y010", "type": "paragraphe", "page": 1, "texte": "Crédits"}]
+        new = [{"id": "p001-y010", "type": "titre", "niveau": 2, "page": 1, "texte": "Crédits"}]
+        e = _make_doc(self.root, doc_id, blocks=new, col=col, verification=verif_new)
+        ref = os.path.join(self.root, ".cache", "ref", "corpus", col, doc_id)
+        os.makedirs(ref, exist_ok=True)
+        with open(os.path.join(ref, "blocs.jsonl"), "w") as f:
+            f.write("".join(json.dumps(b) + "\n" for b in old))
+        open(os.path.join(ref, "tableaux.jsonl"), "w").close()
+        with open(os.path.join(ref, "document.json"), "w") as f:
+            json.dump({"id": doc_id, "verification": verif_old}, f)
+        return e
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = self.tmp.name
+        tot = lambda n, statut: {"statut": statut, "controles": [
+            {"nom": "totaux-tableaux", "resultat": "avertissement" if n else "ok", "mesure": {"defauts": n, "base": 100}}]}
+        es = [self._doc("a-2020", "plf/a", tot(1, "admis"), tot(0, "conforme")),
+              self._doc("b-2020", "plf/b", tot(0, "conforme"), tot(3, "brut"))]
+        with open(os.path.join(self.root, "catalogue.json"), "w") as f:
+            json.dump({"documents": es}, f)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_groupes(self):
+        with mock.patch.object(cli, "ROOT", self.root):
+            rc, out = _capture(cli.main, ["diff-corpus", "a-2020", "b-2020", "--groupes"])
+        self.assertEqual(rc, 1)
+        self.assertIn("1 × statut conforme -> brut — 1 document(s), 1 collection(s)", out)
+        self.assertIn("1 × totaux-tableaux — 1 document(s)", out.split("Améliorations")[1])
+        # le même changement dans deux collections : un seul groupe, un exemple par collection
+        self.assertIn("2 × type : paragraphe -> titre — 2 document(s), 2 collection(s)", out)
+        self.assertIn("a-2020 ", out)
+        self.assertIn("b-2020 ", out)
+        self.assertIn("Barrière : régression(s) dans 1 document(s) : b-2020", out)
+
+    def test_sans_regression(self):
+        with mock.patch.object(cli, "ROOT", self.root):
+            rc, out = _capture(cli.main, ["diff-corpus", "a-2020"])
+        self.assertEqual(rc, 0)
+        self.assertIn("✓ amélioration : statut : admis -> conforme", out)
+        self.assertIn("~ p001-y010 type : paragraphe -> titre", out)
+
+
 class _FakePage:
     def __init__(self, n=100):
         self.rect = SimpleNamespace(width=595.0, height=842.0)

@@ -138,7 +138,8 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Coquilles d'office (`appliquer`, `row_path`, `coquilles`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/coherence.py`, `collection/vm_t2/champs.py` |
 | Seuils d'admission (`SEUILS`, `NON_BLOQUANTS`, `statut`, `au_dessus`) et signalements (`signaler`, `signalements`, `reconnus`) | `admission.py`, `signalements.py` |
 | Nœud vérification (`verifier`, `lire`, `calculs_internes`, `lignes_pdf`) ; empreintes des nœuds (`empreinte_build`, `a_construire`) | `verification.py`, `cache.py` |
-| Outils CLI (`page`, `diff-corpus`, `regles`, `ingerer`, `build`, `resume`, `corriger`) | `outils.py`, `__main__.py` |
+| Outils CLI (`page`, `regles`, `ingerer`, `build`, `resume`, `corriger`) | `outils.py`, `__main__.py` |
+| `diff-corpus` : changements depuis l'état accepté, barrière des contrôles (`_bilan`), regroupement par sorte (`--groupes`) | `diff.py` |
 
 **Lectures de `totaux-tableaux` (`calculs` dans `totaux.py`, contrôle dans `controles.py`) :**
 - Pour chaque total, `calculs` teste dans l'ordre et retient la lecture qui retombe dans le plus de colonnes : formule (`_formula_rows`), catégorie/clé (`_key_rows`), détail « dont », portée depuis le groupe ou total précédent (`_without_dont`, hors pourcentages, `DIFFERENCE`, `is_header`), plus haut niveau imprimé (`_top_level`, `niveau`), paires/trios (`_paired`), sous-totaux implicites (`_collapse`), total cumulé (`_etendue`), nomenclature à niveaux complets, total apparié (`_mate`), sous-totaux, total en tête de groupe, sous-lignes de même rang (`_sous_lignes`), section sur plusieurs tableaux (`_section_rows`).

@@ -11,7 +11,7 @@ import re
 import sys
 import time
 
-from . import admission, cache, collection, depot, outils, parallele, rapprochements, resume, series, signalements, sortie, structure, \
+from . import admission, cache, collection, depot, diff, outils, parallele, rapprochements, resume, series, signalements, sortie, structure, \
     verification
 from .build import build
 from .corrections import EXEMPLE_LOT, NATURES, append, get_path, load, load_lot, parse_path, path_for, target_root
@@ -546,15 +546,15 @@ def main(argv=None):
     c.add_argument("--spans", action="store_true", help="les lignes avec position, taille et police")
     c.add_argument("--filets", action="store_true", help="les traits dessinés")
     c.add_argument("--y", metavar="300-520", help="limite --spans et --filets à une bande de la page")
-    c = cmd("diff-corpus", "ce que la sortie a changé depuis l'état accepté (lpa38 accepter), sinon depuis "
-            "la référence publiée (.cache/ref/), bloc par bloc et cellule par cellule (blocs appariés par contenu) ; "
-            "à lire en entier après toute modification du parseur",
-            tous(lambda es, a: outils.diff_corpus(es, ROOT, doc_dir, a.max, a.publie)), "*")
+    c = cmd("diff-corpus", "ce qui a changé depuis l'état accepté (lpa38 accepter), sinon la publication, bloc par "
+            "bloc et cellule par cellule ; à relire après toute modification du parseur ; code 1 si un contrôle régresse",
+            tous(lambda es, a: diff.diff_corpus(es, ROOT, doc_dir, a.max, a.publie, a.groupes)), "*")
     c.add_argument("--max", type=int, default=15, metavar="n", help="lignes par document (défaut : 15 ; 0 = tout)")
     c.add_argument("--publie", action="store_true", help="contre la référence publiée seulement, "
                    "même pour les documents qui ont un état accepté (relecture avant publication)")
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     c.add_argument("--passe", action="append", metavar="nom", help="seulement les documents où cette passe a agi")
+    c.add_argument("--groupes", action="store_true", help="par sorte de changement, un exemple par collection")
     c = cmd("accepter", "garde la sortie actuelle comme état accepté, contre lequel diff-corpus compare "
             "jusqu'à la prochaine publication (après relecture de diff-corpus)",
             tous(lambda es, a: cmd_accepter(es)), "*")
