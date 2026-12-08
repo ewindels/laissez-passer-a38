@@ -22,7 +22,7 @@ Au-delà du texte, le projet suit les **séries de données** qui courent d'un d
 
 ## État du projet
 
-Le corpus couvre **232 documents** répartis en **13 collections** (*Voies et moyens* tomes I et II, évaluations préalables des articles du PLF, PAP et RAP Défense, Justice, Recherche et Solidarité, rapport CNEPI, rapports CPO) et alimente **8 séries** pluriannuelles.
+Le corpus couvre **254 documents** répartis en **14 collections** (*Voies et moyens* tomes I et II, évaluations préalables des articles du PLF, PAP et RAP Défense, Justice, Recherche et Solidarité, PAP Économie, rapport CNEPI, rapports CPO) et alimente **8 séries** pluriannuelles.
 
 - Format générique : [docs/format.md](docs/format.md)
 - Collections, schémas, enregistrements et séries : [docs/collections.md](docs/collections.md)

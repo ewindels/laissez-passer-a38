@@ -2,7 +2,7 @@
 
 *Ce document décrit les règles métier propres aux collections actuelles du corpus. Le format générique est dans [docs/format.md](format.md).*
 
-## 1. Les 13 collections
+## 1. Les 14 collections
 
 Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 
@@ -15,6 +15,7 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `plf/pap-justice` | `pap-rap@2006` | 22 (2006–2027) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plf/pap-recherche` | `pap-rap@2006` | 22 (2006–2027) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plf/pap-solidarite` | `pap-rap@2006` | 22 (2006–2027) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
+| `plf/pap-economie` | `pap-rap@2006` | 22 (2006–2027) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plr/rap-defense` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plr/rap-justice` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plr/rap-recherche` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
