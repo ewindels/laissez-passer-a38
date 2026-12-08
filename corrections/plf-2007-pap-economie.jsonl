@@ -1,0 +1,6 @@
+{"bloc": "p075-t598", "champ": "lignes[0][0]", "avant": "34 617 4 823 0 110 181 149 621 (En milliers d’euros)", "apres": "34 617", "nature": "extraction", "motif": "tableaux-superposes", "auteur": "agent", "date": "2026-12-08", "id": 1}
+{"bloc": "p075-t598", "champ": "lignes[0][1]", "avant": "", "apres": "4 823", "nature": "extraction", "motif": "tableaux-superposes", "auteur": "agent", "date": "2026-12-08", "id": 2}
+{"bloc": "p075-t598", "champ": "lignes[0][2]", "avant": "", "apres": "0", "nature": "extraction", "motif": "tableaux-superposes", "auteur": "agent", "date": "2026-12-08", "id": 3}
+{"bloc": "p075-t598", "champ": "lignes[0][3]", "avant": "", "apres": "110 181", "nature": "extraction", "motif": "tableaux-superposes", "auteur": "agent", "date": "2026-12-08", "id": 4}
+{"bloc": "p075-t598", "champ": "lignes[0][4]", "avant": "", "apres": "149 621", "nature": "extraction", "motif": "tableaux-superposes", "auteur": "agent", "date": "2026-12-08", "id": 5}
+{"bloc": "p075-t598", "champ": "lignes[1][4]", "avant": "", "apres": "Dépenses de l’opérateur (En milliers d’euros)", "nature": "extraction", "motif": "tableaux-superposes", "auteur": "agent", "date": "2026-12-08", "id": 6}
