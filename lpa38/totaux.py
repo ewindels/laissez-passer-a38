@@ -21,6 +21,7 @@ REFERENCE = re.compile(r"(?:LFI|LFR|PLF)\b")
 FORMULE = re.compile(r"\[\d+\](?:\s*\+\s*\[\d+\])+")
 REPERE = re.compile(r"\[(\d+)\]")
 ECART = re.compile(r"(?i)\b[ée]carts?\b")  # un total d'écarts n'est pas une somme
+NIVEAUX = {"sous-totaux-implicites", "paires", "niveau-imprime", "nomenclature-a-niveaux-complets"}  # repli d'une colonne
 TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
 
 
@@ -104,7 +105,6 @@ def _collapse(rows, idx, cols, sans_zeros=False, points=False):
             v.append(x if x is not None else (0.0 if (c or "").strip() in ZERO_LIKE else None))
         if not (sans_zeros and all(x == 0 for x in v)):
             vecs.append((i, v))
-
     def sweep(unique):
         done = False
         for k in range(len(vecs) - 2, -1, -1):
@@ -131,7 +131,6 @@ def _collapse(rows, idx, cols, sans_zeros=False, points=False):
                 del vecs[k + 1:fit[1] + 1]
                 done = True
         return done
-
     while sweep(False) or sweep(True):
         pass
     for m in range(2, len(vecs) - 1):
@@ -468,7 +467,7 @@ def calculs(tables, k, exclure_colonne=None):
                                     **({"diviseur": c[3]} if len(c) > 3 and c[3] else {})})
             if not uniques:
                 continue
-            reste = list(side_cols)
+            reste, n0 = list(side_cols), len(out)
             while reste:
                 fits = [[j for j in reste if j in c["colonnes"] and retombe(tables, k, c, j)] for c in uniques]
                 best = max(range(len(uniques)), key=lambda n: len(fits[n]))  # à égalité, la première
@@ -476,8 +475,9 @@ def calculs(tables, k, exclure_colonne=None):
                     break
                 out.append(dict(uniques[best], colonnes=fits[best]))
                 reste = [j for j in reste if j not in fits[best]]
-            if reste and (portee := next((c for c in uniques if c["lecture"] == "portee"), None)):
-                out.append(dict(portee, colonnes=reste))
+            if reste and (portee := next((c for c in uniques if c["lecture"] == "portee"), None)):  # ou les niveaux des voisines
+                vois = [j for j in reste if len(out) > n0 and out[n0]["lecture"] in NIVEAUX and None not in (retombe(tables, k, portee, j), retombe(tables, k, out[n0], j))]
+                out.extend(dict(c, colonnes=cs) for c, cs in ((out[n0] if vois else None, vois), (portee, [j for j in reste if j not in vois])) if cs)
         since_total = since_group = i + 1
     return out
 
