@@ -475,8 +475,10 @@ def calculs(tables, k, exclure_colonne=None):
                     break
                 out.append(dict(uniques[best], colonnes=fits[best]))
                 reste = [j for j in reste if j not in fits[best]]
-            if reste and (portee := next((c for c in uniques if c["lecture"] == "portee"), None)):  # ou les niveaux des voisines
+            if reste and (portee := next((c for c in uniques if c["lecture"] == "portee"), None)):  # ou la 1re ligne de rangées sur plusieurs lignes ; ou les niveaux des voisines
                 vois = [j for j in reste if len(out) > n0 and out[n0]["lecture"] in NIVEAUX and None not in (retombe(tables, k, portee, j), retombe(tables, k, out[n0], j))]
+                portee = next((c for c in uniques if c["lecture"] == "lignes-de-rang-1" and c["termes"][0] >= portee["termes"][0] and 3 * len(c["termes"]) <= 2 * len(portee["termes"])
+                               and any(retombe(tables, k, portee, j) is not None for j in reste)), portee)  # une portée vérifiable, deux lignes ou plus par rangée
                 out.extend(dict(c, colonnes=cs) for c, cs in ((out[n0] if vois else None, vois), (portee, [j for j in reste if j not in vois])) if cs)
         since_total = since_group = i + 1
     return out
@@ -490,11 +492,8 @@ def calculs_publies(tables, k, calc):
     def terme(t):
         if t[0] != k:
             return {"tableau": tables[t[0]]["id"], "rangee": t[1]}
-        if t[2:] == ("-",):
-            return {"rangee": t[1], "signe": -1}
-        if t[2:]:
-            return {"rangee": t[1], "etendue": "large" if t[2] == "etendue-large" else "droite"}
-        return t[1]
+        return {"rangee": t[1], "signe": -1} if t[2:] == ("-",) else \
+            {"rangee": t[1], "etendue": "large" if t[2] == "etendue-large" else "droite"} if t[2:] else t[1]
     return [{"rangee": c["rangee"], "termes": [terme(t) for t in c["termes"]], "colonnes": c["colonnes"],
              "verifiees": [j for j in c["colonnes"] if retombe(tables, k, c, j) is not None],
              "lecture": c["lecture"], **({"diviseur": c["diviseur"]} if c.get("diviseur") else {})} for c in calc]
