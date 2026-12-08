@@ -143,7 +143,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 
 **Lectures de `totaux-tableaux` (`calculs` dans `totaux.py`, contrôle dans `controles.py`) :**
 - Pour chaque total, `calculs` teste dans l'ordre et retient la lecture qui retombe dans le plus de colonnes : formule (`_formula_rows`), catégorie/clé (`_key_rows`), détail « dont », portée depuis le groupe ou total précédent (`_without_dont`, hors pourcentages, `DIFFERENCE`, `is_header`), plus haut niveau imprimé (`_top_level`, `niveau`), paires/trios (`_paired`), sous-totaux implicites (`_collapse`), total cumulé (`_etendue`), nomenclature à niveaux complets, total apparié (`_mate`), sous-totaux, total en tête de groupe, sous-lignes de même rang (`_sous_lignes`), section sur plusieurs tableaux (`_section_rows`).
-- « Total dépense constatée » (`RAPPORTE`), moyennes et pourcentages (`_cols`) sont exclus ; `forme_ecart` classe les écarts en cause `structure` ou `source`.
+- « Total dépense constatée » (`RAPPORTE`), moyennes et pourcentages (`_cols`, sur le titre de colonne), coûts unitaires, montants maxima et minima (`UNITAIRE`, sur tout le chemin d'en-tête : « Coût en €/m² », « Aide (€/tep) ») sont exclus ; `forme_ecart` classe les écarts en cause `structure` ou `source`.
 
 ## Séries
 

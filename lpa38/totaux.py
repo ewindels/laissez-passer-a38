@@ -1,20 +1,19 @@
 """Inférence des totaux des tableaux : quelles rangées somme chaque total (`calculs`).
 
 Un calcul : {"rangee": i, "termes": [(k, i2), …], "colonnes": [j, …], "lecture": nom, "min": n}.
-Termes spéciaux : (k, i2, "etendue"|"etendue-large") sur cellule fusionnée, (k, i2, "-") retranché.
-`diviseur` (2 ou 3) : nomenclature à niveaux complets. `min` : termes remplis minimaux."""
+Termes spéciaux : (k, i2, "etendue"|"etendue-large") sur cellule fusionnée, (k, i2, "-") retranché. `diviseur` (2 ou 3) : nomenclature à niveaux complets. `min` : termes remplis minimaux."""
 
 from itertools import takewhile
 import re
 
 from .parseur.modele import morceaux
 from .structure import (
-    DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
+    DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, colonnes_chemins, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
 
 MOYENNE = re.compile(r"(?i)\bmoyen|\bratio\b|co[ûu]t\s+unitaire")  # colonne non additive : son total n'est pas une somme
-INCLUS = re.compile(r"(?i)\(\s*inclus(?:es?)?\b")
-RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
+UNITAIRE = re.compile(r"(?i)co[ûu]t\s+(?:moyen|par\b|de\s+la\s+journ)|co[ûu]t\s*/|€\s*(?:\(CP\)\s*)?/|/\s*(?:m²|tep|ETPT)|(?:montant|subvention)\s+(?:m\s?aximum|minimum)\b|par\s+euro\b|%\s*variation")  # dans tout le chemin d'en-tête
+INCLUS, RATIO = re.compile(r"(?i)\(\s*inclus(?:es?)?\b"), re.compile(r"(?i)\ben %|\[%\]|\(%\)")
 TOTAL_CAT = re.compile(r"(?i)^(?:sous(?:\s*[-–—]\s*|\s+)|s/)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
 SOUS_TOTAL = re.compile(r"(?i)^(sous(?:\s*[-–—]\s*|\s+)|s/)tota(l|ux)")
 REFERENCE = re.compile(r"(?:LFI|LFR|PLF)\b")
@@ -304,12 +303,12 @@ def _mate(rows, i, seg, cols, points=False):
     return None
 
 
-def _cols(r, cols_titres, lbl_tot, points=False, exclure_colonne=None):
+def _cols(r, cols_titres, lbl_tot, points=False, exclure_colonne=None, chemins=()):
     """Les colonnes de montants d'un total : ni moyennes, ni pourcentages, ni exclusions de collection."""
     return [j for j in range(1, len(r))
             if value(r[j], points) is not None
-            and not MOYENNE.search(title := cols_titres[j] if j < len(cols_titres) else "")
-            and not RATIO.search(title)
+            and not MOYENNE.search(title := cols_titres[j] if j < len(cols_titres) else "") and not RATIO.search(title)
+            and not UNITAIRE.search(" ".join(chemins[j]) if j < len(chemins) else "")
             and not (exclure_colonne and exclure_colonne(lbl_tot, title, cols_titres[j - 1] if j - 1 < len(cols_titres) else ""))]
 
 
@@ -361,7 +360,8 @@ def retombe(tables, k, c, j):
 def calculs(tables, k, exclure_colonne=None):
     """Les calculs du tableau k (dans `tables`, les blocs tableau du document) : un par total et par volet."""
     t = tables[k]["tableau"]
-    rows, cols_titres, points, multipage = t["lignes"], t.get("colonnes") or [], milliers_points(t), len(t.get("pages") or ()) >= 2
+    rows, cols_titres, chemins, points = t["lignes"], t.get("colonnes") or [], ("en_tetes" in t and colonnes_chemins(t)) or (), milliers_points(t)
+    multipage = len(t.get("pages") or ()) >= 2
     out, since_group, since_total = [], 0, 0
     for i, r in enumerate(rows):
         lead = next((c for c in range(len(r)) if value(r[c], points) is not None), len(r))
@@ -373,7 +373,7 @@ def calculs(tables, k, exclure_colonne=None):
         if RAPPORTE.search(lbl_tot):
             since_total = since_group = i + 1
             continue
-        cols = _cols(r, cols_titres, lbl_tot, points, exclure_colonne)
+        cols = _cols(r, cols_titres, lbl_tot, points, exclure_colonne, chemins)
         text_cols = [c for c in range(len(r)) if has_text(r[c], points)]
         prev = since_total - 1 if since_total and TOTAL.match(row_label(rows[since_total - 1])) else None
         sides = {}
