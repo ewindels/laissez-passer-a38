@@ -58,6 +58,10 @@ def amount_row(lines):
                                                        for m in lines) for l in lines)
 
 
+# Ligne d'objectif ou d'indicateur des PAP et RAP (« OBJECTIF 1 : … », « INDICATEUR 1.2 : … »).
+OBJECTIF_LIGNE = re.compile(r"^(?:OBJECTIF|INDICATEUR) \d+(?:\.\d+)*(?: ?:| [A-ZÀ-Ý])")
+
+
 # Fin de phrase suivie d'une autre phrase : « … en 2025. Ce coût … ».
 SENTENCE_END = re.compile(r"[a-zà-ÿ0-9)»][.!?]\s*[A-ZÀ-Ý]")
 
@@ -101,6 +105,14 @@ def colle(lines, styles):
 def block_items(lines, styles, page_height, corps=False):
     """Transforme les lignes d'un bloc PyMuPDF en titres, paragraphes, puces ou notes (`corps` : texte qui
     précède un intertitre détaché, jamais un titre entier)."""
+    # Récapitulatif des objectifs et indicateurs fondu en un bloc : chaque ligne « OBJECTIF n : » ou
+    # « INDICATEUR n.m : » ouvre son propre bloc ; ses suites de ligne restent avec elle, et celles du
+    # haut du bloc (suite d'un indicateur du bloc précédent) se recollent dans `merge_within_page`.
+    cuts = [i for i, l in enumerate(lines) if i and OBJECTIF_LIGNE.match(l["text"].strip())]
+    if cuts:
+        compte("objectif-indicateur-separes")
+        bounds = [0] + cuts + [len(lines)]
+        return [b for a, z in zip(bounds, bounds[1:]) for b in block_items(lines[a:z], styles, page_height, corps and not a)]
     # Un titre long (« Article 14 : » puis un intitulé sur trois lignes) : au-delà de
     # MAX_HEADING_LINES, toutes ses lignes au-dessus du corps et la première en gras ; pas une
     # légende de graphique, au corps plus grand mais sans gras (règle `titre-long`).
@@ -277,10 +289,12 @@ def merge_within_page(body):
 
 def continues_heading(prev, cur):
     """Vrai si le titre `cur` est la fin du titre `prev`, renvoyée à la ligne avec un retrait
-    (« P169 – … avec la » / « Nation ») : même niveau, juste en dessous, plus à droite."""
-    if prev["type"] != "titre" or cur["type"] != "titre" or prev.get("niveau") != cur.get("niveau"):
+    (« P169 – … avec la » / « Nation ») : même niveau, juste en dessous, plus à droite ; ou, après une
+    ligne « INDICATEUR n.m : », sa suite en paragraphe qui commence par une minuscule."""
+    if prev["type"] != "titre" or not (cur["type"] == "titre" and prev.get("niveau") == cur.get("niveau") or (
+            cur["type"] == "paragraphe" and OBJECTIF_LIGNE.match(prev["texte"]) and cur["texte"][:1].islower())):
         return False
-    if prev["texte"].rstrip().endswith(TERMINAL):
+    if prev["texte"].rstrip().endswith(TERMINAL) or OBJECTIF_LIGNE.match(cur["texte"].lstrip()):
         return False
     gap = cur["bbox"][1] - prev["bbox"][3]
     return -1 <= gap < 4 and cur["bbox"][0] > prev["bbox"][0] + 5 and cur["bbox"][0] < prev["bbox"][2]

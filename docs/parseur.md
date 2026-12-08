@@ -76,6 +76,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `parseur/texte.py` |
 | Année verticale ou lettres espacées (« A N N E X E ») | `_attach_vertical_year`, `_close_letter_spacing` | `parseur/source.py` |
 | Puces, tirets de liste, notes `[n]` groupées | `block_items`, `BULLETS`, `is_dash_item`, `DASH_ITEM` | `parseur/blocs.py` |
+| Récapitulatif des objectifs et indicateurs (PAP, RAP) fondu en un bloc : un titre par ligne « OBJECTIF n : » ou « INDICATEUR n.m : », suite de ligne recollée (règle `objectif-indicateur-separes`) | `block_items`, `OBJECTIF_LIGNE`, `continues_heading` | `parseur/blocs.py` |
 | Paragraphe ou titre long coupé sur la page ou entre pages | `merge_within_page`, `continues`, `continues_heading`, `merge_across_pages` | `parseur/blocs.py`, `parseur/recollement.py` |
 | Sommaire : reconnaissance, fin de sommaire, liens (`sommaire-cible-ailleurs`, `fin-de-sommaire`, `zero-pas-un-numero-de-page`, numéros collés ou sous le libellé) | `is_toc_page`, `toc_items`, `page_number_rows`, `TRAILING_NUMBER`, `LEADER_ENTRY`, `resolve_links` | `parseur/sommaire.py`, `parseur/page.py`, `parseur/liens.py` |
 | Appels de note non reliés ou `[1]` au corps du texte | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
