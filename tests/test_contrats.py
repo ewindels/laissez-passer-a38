@@ -193,6 +193,19 @@ class TestReglesCollectionsEtFrontmatter(unittest.TestCase):
         self.assertEqual(cols_tous, [1, 2])
         self.assertEqual(cols_excl, [1])
 
+    def test_totaux_par_categorie_subventions_operateurs(self):
+        # « SUBVENTIONS AUX OPÉRATEURS » : chaque total par catégorie ne somme que les rangées de sa catégorie.
+        lignes = [["AFA", "2 774", "2 631"], ["Subventions pour charges de service public", "2 774", "2 631"],
+                  ["ASP", "3 550", "3 963"], ["Transferts", "3 550", "3 963"],
+                  ["Total des subventions pour charges de service public", "2 774", "2 631"],
+                  ["Total des dotations en fonds propres", "0", "0"],
+                  ["Total des transferts", "3 550", "3 963"], ["Total général", "6 324", "6 594"]]
+        tables = [{"id": "p001-t010", "page": 1, "tableau": {"colonnes": ["Opérateur", "AE", "CP"], "lignes": lignes}}]
+        calcs = {c["rangee"]: c for c in totaux.calculs(tables, 0)}
+        self.assertEqual(calcs[4]["termes"], [(0, 1)])
+        self.assertEqual(calcs[5]["termes"], [])
+        self.assertTrue(all(totaux.retombe(tables, 0, c, j) for c in calcs.values() for j in c["colonnes"]))
+
     def test_total_reconnait_totaux(self):
         from lpa38 import structure
 

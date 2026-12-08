@@ -63,7 +63,7 @@ def _formula_rows(rows, i):
 
 
 def _key_rows(rows, i, points=False):
-    """Rangées d'un total qualifié par ses autres cellules de texte ou par une catégorie nommée, ou None."""
+    """(rangées, termes minimaux) d'un total qualifié par ses cellules de texte ou une catégorie nommée (« Total des transferts » : rangées « Transferts », même seule si une autre catégorie du tableau a les siennes), ou None."""
     r = rows[i]
     lead = next((j for j in range(len(r)) if value(r[j], points) is not None), len(r))
     at = next((j for j in range(lead) if TOTAL.match((r[j] or "").strip())), None)
@@ -79,19 +79,19 @@ def _key_rows(rows, i, points=False):
         # total par catégorie nommée dans son libellé (« Total des subventions… », « Sous-total FAS »)
         if m := TOTAL_CAT.match((r[at] or "").strip()):
             cat = m.group(1).strip().lower()
-            matched = [k for k in range(i) if row_label(rows[k]).lower() == cat]
+            exact = matched = [k for k in range(i) if row_label(rows[k]).lower() == cat]
             if len(matched) < 2 and at == 0:
                 matched = [k for k in range(i) if filled(k, 0).lower() == cat and detail(k)]
             if len(matched) < 2 and at == 0:
                 start = max((k + 1 for k in range(i) if TOTAL.match((rows[k][0] or "").strip())), default=0)
                 matched = [k for k in range(start, i) if (f := filled(k, 0).lower()) and len(f) >= 12 and cat.startswith(f) and detail(k)]
-            if len(matched) >= 2:
-                return matched
+            if len(matched) >= 2 or at == 0 and any((c := TOTAL_CAT.match(row_label(x))) and c.group(1).strip().lower() in {row_label(y).lower() for y in rows} for x in rows if x is not r):
+                return (matched if len(matched) >= 2 else exact), 1
         return None
     want = [filled(i, j) for j in keys]
     if not all(want):
         return None
-    return [k for k in range(i) if [filled(k, j) for j in keys] == want and detail(k)]
+    return (found := [k for k in range(i) if [filled(k, j) for j in keys] == want and detail(k)]), (1 if len(found) >= 2 else 2)
 
 
 def _collapse(rows, idx, cols, sans_zeros=False, points=False):
@@ -393,8 +393,8 @@ def calculs(tables, k, exclure_colonne=None):
             cands = []
             if (formula := _formula_rows(rows, i)) is not None:
                 cands.append(("formule", here(formula), 1))
-            if keyed := _key_rows(rows, i, points):
-                cands.append(("categorie", here(keyed), 1 if len(keyed) >= 2 else 2))
+            if (keyed := _key_rows(rows, i, points)) and (keyed[0] or keyed[1] == 1):
+                cands.append(("categorie", here(keyed[0]), keyed[1]))
             if below := list(takewhile(lambda x: DONT.match(label(x)), range(i + 1, len(rows)))):
                 cands.append(("detail-dont-dessous", here(below), 1))
             for start in sorted({since_group, since_total}):
