@@ -60,8 +60,10 @@ def is_toc_page(lines, width, n_pages, suite_de=None):
     Ou la fin d'un sommaire, sur la page qui suit une page de sommaire (`suite_de` : son dernier
     numéro) : deux libellés au moins, numérotés à partir de là, et la dernière rangée numérotée
     (règle `fin-de-sommaire`). Les numéros n'y sont pas bornés par le nombre de pages : un sommaire
-    peut renvoyer à une pagination plus longue que celle du PDF."""
-    looks = lambda ns: len(ns) >= 6 and ns == sorted(ns) and max(ns) <= n_pages + 20
+    peut renvoyer à une pagination plus longue que celle du PDF. Il faut six numéros distincts
+    au moins : un tableau dont la dernière colonne porte de petits effectifs croissants (« Livraisons
+    2 », « Commandes 2 ») n'est pas un sommaire."""
+    looks = lambda ns: len(set(ns)) >= 6 and ns == sorted(ns) and max(ns) <= n_pages + 20
     rows = page_number_rows(lines, width)
     ns = [n for _, n, _ in rows if n is not None]
     if looks(ns):

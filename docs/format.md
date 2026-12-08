@@ -168,7 +168,7 @@ Une ligne par bloc, dans l'ordre de lecture :
 - **`liste`** : porte `puce` (signe imprimé, retiré de `texte`). Un tiret n'est une puce que s'il est suivi d'une espace et ouvre une ligne qui ne continue pas une phrase.
 - **`marques`** : mise en forme significative (`gras`, `italique`, `exposant`), notée par positions `[debut, fin]` dans `texte` (qui reste brut). Un appel de note `exposant` porte `note` (l'id du bloc `note`). Les titres n'ont pas de marques.
 - **`note`** : porte `numero` et `appels` (liste des ids de blocs qui y renvoient).
-- **`sommaire`** : liste `entrees` (`texte`, `page`, `niveau`, `page_pdf`, `cible`). `cible` vise le titre sur `page_pdf`, sinon le titre unique de même libellé dans le document, sinon `page-<n>`. Le décalage entre pagination imprimée et PDF est dans `extraction.decalage_pages`.
+- **`sommaire`** : liste `entrees` (`texte`, `page`, `niveau`, `page_pdf`, `cible`). `cible` vise le titre sur `page_pdf`, sinon le titre unique de même libellé dans le document, sinon le titre de même libellé avec le décalage du titre précédent trouvé, ou à une page près (deux après), sinon `page-<n>`. « Même libellé » : égal, qui commence ou qui finit le titre (« OPÉRATEUR Ecole navale »). Le décalage entre pagination imprimée et PDF est dans `extraction.decalage_pages`.
 - **`suite`** : un paragraphe coupé par un changement de page reste un seul bloc, avec `suite: [{"page": 13, "bbox": [...]}]`.
 - **`champs`** : couples ordonnés `[{"libelle": "Création", "valeur": "2009"}, …]`.
 

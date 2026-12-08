@@ -26,18 +26,42 @@ def resolve_links(blocks, offset):
     for b in blocks:
         if b["type"] == "titre":
             titles[norm(b["texte"])].append(b)
+    def title_at(page, key, fin=False):
+        """Titre de la page au même libellé, ou qui le commence ; avec `fin`, qui le finit après un
+        mot d'en-tête que le sommaire n'imprime pas (« OPÉRATEUR Ecole navale », « ACTION 01 – … »)."""
+        cands = [x for x in by_page.get(page, []) if x["type"] == "titre"]
+        if fin:
+            return next((x for x in cands if len(key) >= 8 and norm(x["texte"]).endswith(" " + key)), None)
+        return next((x for x in cands if norm(x["texte"]) == key), None) or \
+            next((x for x in cands if key and (norm(x["texte"]).startswith(key) or key.startswith(norm(x["texte"])))), None)
+
     for b in blocks:
         if b["type"] == "sommaire":
+            # Décalage appris : celui du dernier titre trouvé ailleurs que sur sa page imprimée.
+            appris = offset
             for e in b["entrees"]:
                 target = e["page"] + offset
                 key = norm(e["texte"])
-                cands = [x for x in by_page.get(target, []) if x["type"] == "titre"]
-                hit = next((x for x in cands if norm(x["texte"]) == key), None) or \
-                    next((x for x in cands if key and (norm(x["texte"]).startswith(key) or key.startswith(norm(x["texte"])))), None)
+                hit = title_at(target, key)
                 if not hit and key and len(titles.get(key, [])) == 1:
                     # Sommaire qui renvoie à une autre pagination : le titre, unique, est ailleurs.
                     hit = titles[key][0]
                     compte("sommaire-cible-ailleurs")
+                # Titre répété (« Présentation stratégique… ») : on le cherche avec le décalage du
+                # titre précédent (pages intercalaires non numérotées, extrait d'un recueil), puis à
+                # une page près ou deux plus loin (séparateur et verso blanc), puis en fin de titre.
+                bases = list(dict.fromkeys((e["page"] + appris, target)))
+                essais = [(p, False, "sommaire-decalage-appris") for p in bases[:1] if p != target] + \
+                    [(base + d, False, "sommaire-cible-voisine") for base in bases for d in (1, -1, 2)] + \
+                    [(base + d, True, "sommaire-cible-voisine") for base in bases for d in (0, 1, -1, 2)]
+                for p, fin, regle in essais:
+                    if hit:
+                        break
+                    hit = title_at(p, key, fin)
+                    if hit:
+                        compte(regle)
+                if hit:
+                    appris = hit["page"] - e["page"]
                 e["page_pdf"] = target
                 e["cible"] = hit["id"] if hit else f"page-{target}"
     def notes_at(p, num):
