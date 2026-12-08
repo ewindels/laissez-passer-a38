@@ -237,6 +237,16 @@ class TestReglesCollectionsEtFrontmatter(unittest.TestCase):
         self.assertEqual(r_multi[5]["chemin"], ["Totaux"])
         self.assertEqual((r_multi[4].get("ligne"), r_multi[5].get("ligne")), (1, 2))
 
+    def test_sous_lignes_un_seul_titre(self):
+        # Un seul titre sur quatre lignes (LFI / PLF / deux prévisions) : « Totaux » le reprend ligne à ligne.
+        t = {"colonnes": ["Titre", "AE", "CP"], "en_tetes": [], "lignes": [
+            ["LFI 2026", "", ""], ["PLF 2027", "", ""],
+            ["6 - Dépenses d’intervention", "15", "282"], ["", "3", "192"], ["", "70", "163"], ["", "17", "53"],
+            ["Totaux", "15", "282"], ["", "3", "192"], ["", "70", "163"], ["", "17", "53"]]}
+        c = totaux.calculs([{"id": "t", "page": 1, "tableau": t}], 0)
+        self.assertEqual(c[0]["lecture"], "lignes-de-rang-1")
+        self.assertEqual(c[0]["termes"], [(0, 2)])
+
     def test_sous_lignes_quatre_rangs_titres_decalage_et_collapse(self):
         from lpa38 import structure
         from lpa38.parseur.modele import Cellule

@@ -9,8 +9,7 @@ import re
 
 from .parseur.modele import morceaux
 from .structure import (
-    DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE,
-    close, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
+    DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
 
 MOYENNE = re.compile(r"(?i)\bmoyen|\bratio\b|co[ûu]t\s+unitaire")  # colonne non additive : son total n'est pas une somme
@@ -247,7 +246,8 @@ def _sous_lignes(rows, i, cols, points=False):
         elif has:
             groups.append([None] * _decalage_montant(r, cols, points) + [k])
     groups = [g for g in groups if g]
-    if sum(1 for g in groups if len(g) >= 2) < 2:
+    if sum(1 for g in groups if len(g) >= 2) < 2 and not (len(groups) == 1 and len(groups[0]) >= 2 and all(  # un seul titre : le total a autant de lignes sans libellé
+            x < len(rows) and not any(has_text(c, points) for c in rows[x][:min(cols, default=1)]) and any(c < len(rows[x]) and value(rows[x][c], points) is not None for c in cols) for x in range(i + 1, i + len(groups[0])))):
         return []
     first_of = lambda g: next(x for x in g if x is not None)
     titres = [g for g in groups if TITRE_BUDGET.match(row_label(rows[first_of(g)]))]
