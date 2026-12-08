@@ -250,3 +250,12 @@ def a_construire(ids, cat, root, forcer=False):
         if fp:
             empr[i] = fp
     return jobs, verifier_seul, sautes, empr
+
+
+def estampiller(ids, cat, root):
+    """Tient pour à jour, sans les reconstruire, les documents nommés déjà construits : pour un changement qui
+    ne peut pas toucher leur sortie (une branche qu'ils ne prennent pas). La prochaine reconstruction large le
+    vérifie. Rend le nombre de documents estampillés."""
+    maj = {i: empreinte_build(cat[i], root) for i in ids if sortie_presente(cat[i], root)}
+    enregistrer_empreintes(root, maj)
+    return len([v for v in maj.values() if v])

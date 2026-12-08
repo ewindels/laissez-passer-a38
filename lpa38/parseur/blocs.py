@@ -182,7 +182,7 @@ def block_items(lines, styles, page_height, corps=False):
                     groups.append([ln])
                 else:
                     groups[-1].append(ln)
-            return [text_block("note", g, numero=NOTE_START.match(g[0]["text"].strip()).group(1)) for g in groups]
+            return [text_block("note", g, numero=re.match(r"^\[(\d{1,3})\]", g[0]["text"].strip()).group(1)) for g in groups]
     items, cur, pending_bullet = [], None, None
     for ln in lines:
         txt = ln["text"].strip()

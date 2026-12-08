@@ -344,11 +344,9 @@ def _compte_rendu(entry):
 def cmd_ingerer(a, cat):
     """Fait entrer une ou plusieurs éditions, sans agent.
 
-    1. catalogue : chaque nouvelle édition sur le modèle de `--depuis`, ou de l'édition construite la
-    plus proche de la même collection ; 2. construction de toutes, en parallèle, qui corrige d'office les
-    coquilles de la source (`coquille-source`, jamais silencieuses), puis la passe de collection, qui
-    calcule le statut de chaque édition (et celui des voisines). Un échec (PDF absent) n'arrête pas les
-    autres. Sortie : le statut de chacun, puis le bilan.
+    1. catalogue, sur le modèle de `--depuis` ou de l'édition construite la plus proche ; 2. construction,
+    qui corrige d'office les coquilles de la source, puis passe de collection et statuts (voisines comprises).
+    Un échec (PDF absent) n'arrête pas les autres. Sortie : le statut de chacun, puis le bilan.
     """
     ids, src = a.doc_ids, a.depuis
     echecs = {}
@@ -518,13 +516,15 @@ def main(argv=None):
         return lambda a, cat: f([cat[i] for i in sel_ids(a, cat)], a)
 
     c = cmd("build", "construit les documents modifiés dans corpus/ (en parallèle), puis la passe de collection",
-            lambda a, cat: cmd_build(sel_ids(a, cat), cat, a.details, a.paquet, a.sans_cache, a.forcer) and 0, "*")
+            lambda a, cat: print(f"{cache.estampiller(sel_ids(a, cat), cat, ROOT)} document(s) tenus pour à jour")
+            if a.estampiller else cmd_build(sel_ids(a, cat), cat, a.details, a.paquet, a.sans_cache, a.forcer) and 0, "*")
     c.add_argument("--details", action="store_true", help="tous les contrôles et avertissements")
     c.add_argument("--repere", action="store_true", help="seulement les documents repères du catalogue")
     c.add_argument("--passe", action="append", metavar="nom", help="documents où cette passe a agi (répétable ou virgules)")
     c.add_argument("--paquet", action="store_true", help="réécrit les Parquet de collection même en build partiel")
     c.add_argument("--sans-cache", action="store_true", help="ignore le cache d'extraction PDF (.cache/extraction/)")
     c.add_argument("--forcer", action="store_true", help="reconstruit même les documents inchangés")
+    c.add_argument("--estampiller", action="store_true", help="tient pour à jour sans reconstruire (changement hors de leur chemin)")
     c = cmd("ingerer", "fait entrer des documents sans agent : catalogue (sur le modèle de l'édition "
             "construite la plus proche), construction, statut ; puis dit s'il faut un agent. "
             "Une collection : plf-{2006..2019}-vm-t2", cmd_ingerer, "+")
