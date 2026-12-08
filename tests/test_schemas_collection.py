@@ -248,6 +248,25 @@ class TestHeaderRowCountMilliersPoints(unittest.TestCase):
         self.assertEqual(header_row_count(rows), 1)
 
 
+class TestHeaderRowCountSuiteMinuscule(unittest.TestCase):
+    def test_suite_de_libelle_en_minuscule_reste_dans_l_en_tete(self):
+        rows = [
+            ["Date de publication", "Ouvertures AE", "", "Annulations AE", ""],
+            ["au journal officiel", "", "", "", ""],
+            ["", "Titre 2", "Autres titres", "Titre 2", "Autres titres"],
+            ["09/12/2006", "", "", "", "1 217 512"],
+        ]
+        self.assertEqual(header_row_count(rows), 3)
+
+    def test_regroupement_en_majuscule_arrete_l_en_tete(self):
+        rows = [
+            ["Libellé", "Montant", "Total"],
+            ["Suppressions votées", "", ""],
+            ["Mesure A", "12", "12"],
+        ]
+        self.assertEqual(header_row_count(rows), 1)
+
+
 class TestRecapitulatifObjectifsIndicateurs(unittest.TestCase):
     def test_suite_d_intitule_recollee_sans_entete(self):
         rows = [["OBJECTIF 1", "Améliorer l'accès à l'emploi des bénéficiaires du RSA et de la"],

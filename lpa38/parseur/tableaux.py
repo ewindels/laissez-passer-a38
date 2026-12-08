@@ -69,7 +69,7 @@ def is_code(cell):
 
 def header_row_count(rows):
     """Nombre de rangées d'en-tête : les premières rangées sans valeur ni code, jusqu'à une rangée de
-    regroupement. Dans un tableau sans valeurs, une seule rangée d'en-tête, aucune si la première
+    regroupement (sauf si elle commence par une minuscule : suite d'un libellé d'en-tête). Dans un tableau sans valeurs, une seule rangée d'en-tête, aucune si la première
     rangée porte un code (règle `code-en-premiere-rangee-sans-entete`)."""
     n, code = 0, False
     for r in rows[:MAX_HEADER_ROWS]:
@@ -77,7 +77,10 @@ def header_row_count(rows):
             code = True
             break
         if n and is_group_row(r):
-            break
+            # « au journal officiel » sous « Date de publication » : suite du libellé, pas un regroupement
+            if not (r[0][:1].islower() and n + 1 < len(rows) and not is_group_row(rows[n + 1])):
+                break
+            compte("entete-suite-minuscule")
         n += 1
     # tableau sans valeurs : seule la première rangée est un en-tête, sauf si elle porte un code
     # (numéro de mesure) : c'est une rangée de données (suite d'un tableau, liste de mesures)
