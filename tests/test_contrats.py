@@ -424,9 +424,23 @@ class TestSiteSeriesGenerique(unittest.TestCase):
             self.assertIn("s/demo-serie/index.html", bloc_accueil)
             self.assertTrue(os.path.isfile(os.path.join(dist, "s", "index.html")))
             self.assertTrue(os.path.isfile(os.path.join(dist, "s", "demo-serie", "index.html")))
-            ent_html = open(os.path.join(dist, "s", "demo-serie", "demo-alpha-sous-item", "index.html")).read()
-            self.assertIn("Indicateur alpha", ent_html)
-            self.assertIn("<svg", ent_html)
+            # Les entités n'ont pas de page écrite : un seul modèle, que le Worker sert à leur adresse.
+            self.assertFalse(os.path.exists(os.path.join(dist, "s", "demo-serie", "demo-alpha-sous-item")))
+            modele = open(os.path.join(dist, site_series.MODELE)).read()
+            self.assertIn('window.PREFIXES = {"demo": ["demo-serie"]}', modele)
+            self.assertIn("assets/entite.js", modele)
+            self.assertEqual(site_series.pages_entites(d["series"]), {"s/demo-serie/demo-alpha-sous-item/index.html"})
+
+    def test_servir_et_worker_servent_le_modele_aux_adresses_d_entite(self):
+        """Ce que le Worker (`ENTITE`) et `lpa38 servir` (`MODELE_ENTITE`) remplacent par `s/entite.html`."""
+        import re
+        from lpa38.depot import MODELE_ENTITE
+        for chemin in ("s/depenses-fiscales/df-110102/", "s/depenses-fiscales/df-110102/index.html",
+                       "s/depenses-fiscales/df-110102"):
+            self.assertTrue(re.fullmatch(MODELE_ENTITE, chemin), chemin)
+        for chemin in ("s/depenses-fiscales/", "s/index.html", "d/plf-2026-vm-t2/index.html",
+                       "s/depenses-fiscales/df-110102/donnees.csv"):
+            self.assertFalse(re.fullmatch(MODELE_ENTITE, chemin), chemin)
 
 
 class TestTableauxRangees(unittest.TestCase):

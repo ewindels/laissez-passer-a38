@@ -292,7 +292,8 @@ def build_site(entries, root, partiel=False):
         if os.path.exists(p):
             shutil.copyfile(p, os.path.join(dist, fn))
     _write_llms_txt(dist, root, entries)
-    casses = site_series.verifier_liens(dist, root)
+    casses = site_series.verifier_liens(dist, root, site_series.pages_entites(series["series"]),
+                                        {site_series.MODELE})
     print(f"site : {len(casses)} liens internes cassés")
     for page, lien in casses[:20]:
         print(f"  {page} -> {lien}")

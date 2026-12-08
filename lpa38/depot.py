@@ -241,6 +241,10 @@ def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, d
     return 0
 
 
+# Une page d'entité de série, que rien ne stocke : le Worker y sert le modèle `s/entite.html` (worker/index.js).
+MODELE_ENTITE = r"s/[^/]+/[^/]+/(?:index\.html)?|s/[^/]+/[^/.]+"
+
+
 def servir(root, host="127.0.0.1", port=8787):
     """Sert le bucket public en local (avec HTTP Range 206, comme Cloudflare R2) pour tester l'interface agent."""
     import http.server
@@ -269,6 +273,8 @@ def servir(root, host="127.0.0.1", port=8787):
         p = os.path.join(base, sub)
         if os.path.isdir(p):
             p = os.path.join(p, "index.html")
+        if not os.path.isfile(p) and base == site_dir and re.fullmatch(MODELE_ENTITE, sub):
+            p = os.path.join(site_dir, "s", "entite.html")  # une entité de série : le modèle, comme le Worker
         return p if os.path.isfile(p) else None
 
     def resolve_ligne(url_path):

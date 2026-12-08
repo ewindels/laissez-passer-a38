@@ -1,6 +1,7 @@
 // Sert le bucket R2 public de Laissez-passer A38 (docs/format.md, section 2, « Servir un tableau »).
 //
-// Tout chemin est un objet du bucket, servi tel quel (Range, en-têtes conditionnels), sauf une règle :
+// Tout chemin est un objet du bucket, servi tel quel (Range, en-têtes conditionnels), sauf deux règles.
+// `s/<serie>/<slug>/index.html`, que rien ne stocke, reçoit le modèle `s/entite.html` (ENTITE). Et
 // `<dossier>/<nom>/<id>.json`, que rien ne stocke, est la ligne de `<dossier>/<nom>.jsonl` dont
 // `<dossier>/<nom>.octets.json` donne les octets. Elle sert les tableaux (`corpus/…/<doc-id>/tableaux/<id>.json`,
 // lpa38/sortie.py) et les entités des séries (`series/<serie>/entites/<clé>.json`, lpa38/series). L'id est
@@ -9,6 +10,10 @@
 
 // Sur le chemin encore encodé : un `/` de l'id reste `%2F`.
 const LIGNE = /^(.+)\/([^/]+)\/([^/]+)\.json$/;
+
+// Une page d'entité de série, que rien ne stocke : on y sert le modèle `s/entite.html`, qui lit l'entité
+// dans `series/` (lpa38/assets/entite.js).
+const ENTITE = /^s\/[^/]+\/[^/]+\/index\.html$/;
 
 // Pour un objet envoyé sans type (rclone le déduit de l'extension, sauf pour .jsonl et .md).
 const TYPES = {
@@ -68,6 +73,10 @@ async function objet(bucket, key, request) {
   let obj = await bucket.get(key, { range: request.headers, onlyIf: request.headers });
   if (obj === null && !/\.[^/]+$/.test(key)) {
     key += "/index.html";
+    obj = await bucket.get(key, { range: request.headers, onlyIf: request.headers });
+  }
+  if (obj === null && ENTITE.test(key)) {
+    key = "s/entite.html";
     obj = await bucket.get(key, { range: request.headers, onlyIf: request.headers });
   }
   if (obj === null) return new Response("Introuvable\n", { status: 404 });

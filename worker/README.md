@@ -4,7 +4,11 @@ Le Worker de ce dossier sert le bucket R2 public (`lpa38`) qui héberge le site 
 
 ## Routage
 
-Tout chemin est servi comme un objet ordinaire du bucket R2 (avec prise en charge de `Range` et des en-têtes conditionnels `ETag`, `If-None-Match`, `If-Modified-Since`), à une règle près :
+Tout chemin est servi comme un objet ordinaire du bucket R2 (avec prise en charge de `Range` et des en-têtes conditionnels `ETag`, `If-None-Match`, `If-Modified-Since`), à deux règles près.
+
+**Pages d'entité.** `s/<serie>/<slug>/` (ou `…/index.html`) n'est pas stocké : le Worker y sert le modèle `s/entite.html`, dont le script (`assets/entite.js`) retrouve la clé dans `series/<serie>/serie.json` et lit l'entité par la règle suivante. Le site garde ainsi ses adresses d'entité avec un seul fichier au lieu de près de 5 000.
+
+**Lignes d'un `.jsonl`.**
 
 ```
 <dossier>/<nom>/<id>.json
@@ -20,7 +24,7 @@ L'identifiant est encodé par `encodeURIComponent` (une clé de série peut cont
 ## Test local et déploiement
 
 - **Tester en local** : `lpa38 servir` reproduit exactement le comportement du Worker sur les fichiers locaux.
-- **Déployer** (uniquement quand `worker/index.js` ou `worker/wrangler.toml` change) :
+- **Déployer** (uniquement quand `worker/index.js` ou `worker/wrangler.toml` change, et avant de publier un site qui en dépend) :
   ```bash
   cd worker && npx wrangler deploy
   ```

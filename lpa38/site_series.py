@@ -1,5 +1,6 @@
 """Pages du site tirées des séries (`series/`) et du catalogue : accueil des séries, une page par
-série, une par entité et une par collection. Découverte dynamique depuis `series/*/serie.json`."""
+série et une par collection. Les entités n'ont qu'un modèle (`s/entite.html`), dessiné dans le
+navigateur par `assets/entite.js`. Découverte dynamique depuis `series/*/serie.json`."""
 
 import json
 import os
@@ -9,8 +10,7 @@ from collections import defaultdict
 from .site_commun import STATUTS, esc, layout as _layout, verifier_liens
 
 SERIES = "series"
-VIDE = '<span class="vide">—</span>'
-COULEURS = ("var(--accent)", "var(--warn)", "var(--ok)")
+MODELE = "s/entite.html"  # le modèle des pages d'entité (`page_modele`)
 TITRES_SERIES = {
     "credits-budgetaires": "Crédits budgétaires",
     "depenses-fiscales": "Dépenses fiscales",
@@ -21,17 +21,6 @@ TITRES_SERIES = {
     "indicateurs-performance": "Indicateurs de performance",
     "recettes-fiscales": "Recettes fiscales",
 }
-CHAMPS_META = (
-    ("niveau", "Niveau"), ("rubrique", "Rubrique"), ("categorie", "Catégorie"),
-    ("code_ligne", "Code ligne"), ("mission", "Mission"), ("programme", "Programme"),
-    ("action", "Action"), ("objectif_courant", "Objectif"), ("indicateur_courant", "Indicateur"),
-    ("unite_courante", "Unité"), ("point_de_vue", "Point de vue"),
-)
-COLONNES_ETATS = (
-    ("numero", "Numéro"), ("niveau", "Niveau"), ("impot", "Impôt"), ("mission", "Mission"),
-    ("programme", "Programme"), ("action", "Action"), ("fiabilite", "Fiabilité"),
-    ("unite", "Unité"), ("atteinte_cible", "Atteinte cible"), ("intitule", "Intitulé"),
-)
 
 
 def titre_serie(nom):
@@ -48,11 +37,6 @@ def slug_cle(cle):
 
 def lien_entite(serie, cle, up, texte=None):
     return f'<a href="{up}s/{esc(serie)}/{slug_cle(cle)}/index.html">{esc(texte if texte is not None else cle)}</a>'
-
-
-def href_source(src, up):
-    doc, _, bloc = src.partition("#")
-    return f"{up}d/{doc}/index.html" + (f"#{bloc}" if bloc else "")
 
 
 def charger(root):
@@ -89,12 +73,6 @@ def charger(root):
             "par_source": par_source, "evals_par_source": evals_par_source}
 
 
-def nombre(v):
-    if isinstance(v, float) and not v.is_integer():
-        return f"{v:,.2f}".rstrip("0").rstrip(".").replace(",", " ").replace(".", ",")
-    return f"{int(v):,}".replace(",", " ")
-
-
 def plages(annees):
     annees = sorted({int(a) for a in annees if a is not None})
     out, debut = [], None
@@ -106,18 +84,6 @@ def plages(annees):
     return ", ".join(out)
 
 
-def cellule_point(p, up):
-    txt = nombre(p["valeur"]) if p.get("etat") == "chiffre" and p.get("valeur") is not None else (p.get("brut") or p.get("etat") or "")
-    if not p.get("source"):
-        return f'<span class="vide" title="{esc(p.get("edition") or "")}">{esc(txt or "—")}</span>'
-    parts = [p.get("edition") or f"millésime {p.get('millesime')}", p["source"].partition("#")[2]]
-    if p.get("rang") is not None:
-        parts.append(f"rang {p['rang']}")
-    parts += [str(p[k]) for k in ("rappel", "commentaire") if p.get(k)]
-    cls = f"etat-{p['etat']}" if p.get("etat") and p["etat"] != "chiffre" else ""
-    return f'<a class="{cls}" href="{href_source(p["source"], up)}" title="{esc(", ".join(x for x in parts if x))}">{esc(txt or "—")}</a>'
-
-
 def _premier_phrase(txt, max_len=200):
     txt = " ".join((txt or "").split())
     m = re.match(r"^(.+?[.!?])(?:\s|$)", txt)
@@ -125,194 +91,31 @@ def _premier_phrase(txt, max_len=200):
     return res if len(res) <= max_len else res[:max_len - 1] + "…"
 
 
-def graphique(par, cols, unite=""):
-    """Courbes SVG inline (jusqu'à 3 séries numériques), sans bibliothèque."""
-    choisies = []
-    for k, label in cols:
-        pts = [(a, par[a][k]["valeur"]) for a in sorted(par) if k in par[a]
-               and par[a][k].get("etat") == "chiffre" and par[a][k].get("valeur") is not None]
-        if len(pts) >= 2:
-            choisies.append((label, pts))
-        if len(choisies) == len(COULEURS):
-            break
-    annees = sorted({a for _, pts in choisies for a, _ in pts})
-    if len(annees) < 2:
-        return ""
-    vals = [v for _, pts in choisies for _, v in pts]
-    vmin, vmax = min(0, min(vals)), max(0, max(vals))
-    vmax = vmax if vmax > vmin else vmin + 1
-    W, H, g, b, h = 640, 200, 56, 22, 10
-    x = lambda a: g + (a - annees[0]) * (W - g - 10) / (annees[-1] - annees[0])
-    y = lambda v: H - b - (v - vmin) * (H - b - h) / (vmax - vmin)
-    out = [f'<svg class="chart" viewBox="0 0 {W} {H}" role="img" aria-label="Évolution par année">']
-    for f in (0, .5, 1):
-        v = vmin + (vmax - vmin) * f
-        out.append(f'<line x1="{g}" x2="{W - 10}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="grille"/>'
-                   f'<text x="{g - 4}" y="{y(v) + 4:.1f}" text-anchor="end">{esc(nombre(round(v)))}</text>')
-    for a in annees[::max(1, (len(annees) + 7) // 8)]:
-        out.append(f'<text x="{x(a):.1f}" y="{H - 6}" text-anchor="middle">{a}</text>')
-    legende, u = [], (f" {unite}" if unite else "")
-    for i, (label, pts) in enumerate(choisies):
-        c = COULEURS[i]
-        out.append(f'<polyline fill="none" stroke="{c}" stroke-width="1.6" points="' + " ".join(f"{x(a):.1f},{y(v):.1f}" for a, v in pts) + '"/>')
-        out += [f'<circle cx="{x(a):.1f}" cy="{y(v):.1f}" r="2.6" fill="{c}"><title>{esc(label)} {a} : {esc(nombre(v))}{esc(u)}</title></circle>' for a, v in pts]
-        legende.append(f'<span><i style="background:{c}"></i>{esc(label)}</span>')
-    out.append("</svg>")
-    u_lbl = f" · {esc(unite)}" if unite else ""
-    return f'<figure class="chart-wrap"><figcaption class="legende">{"".join(legende)}{u_lbl}</figcaption>{"".join(out)}</figure>'
+def page_modele(series):
+    """Le modèle des pages d'entité : `s/entite.html`, servi par le Worker (et `lpa38 servir`) à chaque
+    adresse `s/<serie>/<slug>/` ; `assets/entite.js` y lit l'entité dans `series/` et la dessine."""
+    titres = {nom: titre_serie(nom) for nom in series}
+    prefixes = defaultdict(list)
+    for nom, s in series.items():
+        for cle in s["entites"]:
+            pref = prefixes[cle.partition(":")[0]]
+            if nom not in pref:
+                pref.append(nom)
+    up = "../../../"
+    body = f"""<main class="entite" id="entite">
+  <p class="kicker"><a href="{up}s/index.html">Séries</a> · <a href="../index.html">Série</a></p>
+  <h1>Entité de série</h1>
+  <p class="intro">Cette page lit l'entité dans <code>series/&lt;serie&gt;/entites/&lt;clé&gt;.json</code> et la dessine avec JavaScript.
+  Sans JavaScript, la <a href="../index.html">page de la série</a> mène à ses données (<code>serie.json</code>, <code>points.parquet</code>) et <a href="{up}llms.txt">llms.txt</a> décrit comment les lire.</p>
+</main>
+<script>window.SERIES = {json.dumps(titres, ensure_ascii=False)}; window.PREFIXES = {json.dumps(prefixes)};</script>
+<script src="{up}assets/entite.js"></script>"""
+    return _layout("Entité de série", body, 3)
 
 
-def _col_cle(p, avec_ecart=False):
-    parts = [p.get(k) for k in ("nature", "reference", "titre", "document_type") if p.get(k)]
-    if avec_ecart and p.get("millesime") is not None and p.get("annee") is not None:
-        ecart = p["millesime"] - p["annee"]
-        parts.append("N" if ecart == 0 else f"N{ecart:+d}")
-    return tuple(parts) or ("valeur",)
-
-
-def _table_points_liste(points, up):
-    rows = []
-    for p in sorted(points, key=lambda x: (x.get("annee") or 0, x.get("millesime") or 0, str(x.get("grandeur") or ""))):
-        dim = " · ".join(str(p[k]) for k in ("nature", "reference", "titre", "document_type") if p.get(k))
-        rows.append(
-            f'<tr><th>{esc(p["annee"] if p.get("annee") is not None else "—")}</th>'
-            f'<td>{esc(p.get("edition") or p.get("millesime") or "")}</td><td>{esc(dim)}</td>'
-            f'<td class="num">{cellule_point(p, up)}</td><td>{esc(p.get("unite") or "")}</td></tr>')
-    return ('<div class="table-wrap"><table class="serie"><thead><tr><th>Année</th><th>Édition</th>'
-            '<th>Détail</th><th class="num">Valeur</th><th>Unité</th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div>')
-
-
-def _table_points_groupe(points, up):
-    avec_annee = [p for p in points if p.get("annee") is not None]
-    if not avec_annee:
-        return _table_points_liste(points, up)
-    avec_ecart = len({(p["annee"], _col_cle(p, False)) for p in avec_annee}) < len(avec_annee)
-    par, autres, cols_ordre = defaultdict(dict), [], []
-    for p in sorted(avec_annee, key=lambda x: (x["annee"], x.get("millesime") or 0)):
-        k = _col_cle(p, avec_ecart)
-        if k not in par[p["annee"]]:
-            par[p["annee"]][k] = p
-            if k not in cols_ordre:
-                cols_ordre.append(k)
-        else:
-            autres.append(p)
-    if len(cols_ordre) > 8:
-        return _table_points_liste(points, up)
-    cols = [(k, " · ".join(str(x) for x in k)) for k in cols_ordre]
-    unites = {p.get("unite") for p in avec_annee if p.get("unite")}
-    unite = next(iter(unites)) if len(unites) == 1 else ""
-    head = "".join(f'<th class="num">{esc(lbl)}</th>' for _, lbl in cols)
-    rows = "".join(f"<tr><th>{a}</th>" + "".join(
-        f'<td class="num">{cellule_point(par[a][k], up) if k in par[a] else ""}</td>' for k, _ in cols
-    ) + "</tr>" for a in sorted(par))
-    tbl = f'<div class="table-wrap"><table class="serie"><thead><tr><th>Année</th>{head}</tr></thead><tbody>{rows}</tbody></table></div>'
-    if autres:
-        tbl += '<p class="table-note">Autres points : ' + ", ".join(
-            f"{p.get('annee')} ({p.get('edition') or p.get('millesime')}) {cellule_point(p, up)}"
-            for p in autres[:20]) + (f" (+{len(autres) - 20})" if len(autres) > 20 else "") + "</p>"
-    return graphique(par, cols, unite) + tbl
-
-
-def _points_html(points, up):
-    if not points:
-        return '<p class="intro">Aucun point chiffré.</p>'
-    groupes = defaultdict(list)
-    for p in points:
-        groupes[p.get("grandeur") or ""].append(p)
-    if len(groupes) == 1:
-        return _table_points_groupe(next(iter(groupes.values())), up)
-    return "".join(f'<h3>{esc(g.replace("-", " ").capitalize() if g else "Points")}</h3>{_table_points_groupe(pts, up)}'
-                   for g, pts in groupes.items())
-
-
-def _val_ou_lien(val, index_cles, up):
-    if isinstance(val, dict):
-        cle, lbl = val.get("cle"), val.get("libelle") or val.get("intitule") or val.get("cle") or ""
-        return lien_entite(index_cles[cle][0], cle, up, lbl) if cle and cle in index_cles else esc(lbl)
-    if isinstance(val, str) and val in index_cles:
-        s_nom, target = index_cles[val]
-        return lien_entite(s_nom, val, up, libelle_entite(target))
-    return esc(val)
-
-
-def _historique_html(e, index_cles, up):
-    items = [f'<li>{esc(h.get("intitule") or h.get("libelle") or "")} <span class="muted">{esc(plages(h.get("editions") or ()))}</span></li>'
-             for h in (e.get("intitules") or e.get("libelles") or ())]
-    items += [f'<li>Renommage ({esc(r.get("millesime"))}) : <span class="mono">{esc(r.get("de"))}</span> → <span class="mono">{esc(r.get("vers"))}</span></li>'
-              for r in (e.get("renommages") or ())]
-    for champ, label in (("renumerotations", "Renumérotation"), ("ruptures", "Rupture"),
-                         ("fusions", "Fusion"), ("scissions", "Scission"),
-                         ("changements_perimetre", "Changement de périmètre")):
-        for r in e.get(champ) or ():
-            srcs = r.get("source")
-            srcs = srcs if isinstance(srcs, list) else ([srcs] if srcs else [])
-            src_h = " ".join(f'<a class="mono" href="{href_source(s, up)}">{esc(s)}</a>' for s in srcs)
-            items.append(f'<li>{label} ({esc(r.get("millesime"))}) : {esc(r.get("pourquoi") or r.get("description") or r.get("detail") or "")} {src_h}</li>')
-    if e.get("fusion"):
-        f = e["fusion"]
-        items.append(f'<li>Fusionnée dans {_val_ou_lien(f.get("dans"), index_cles, up)} ({esc(f.get("millesime"))})</li>')
-    items += [f'<li>Absorbe {_val_ou_lien(a.get("mission") or a.get("cle"), index_cles, up)} ({esc(a.get("millesime"))})</li>'
-              for a in (e.get("absorbe") or ())]
-    return f'<h2>Intitulés et historique</h2><ul class="refs">{"".join(items)}</ul>' if items else ""
-
-
-def _etats_html(etats, index_cles, up):
-    if not etats:
-        return ""
-    cols = [(k, lbl) for k, lbl in COLONNES_ETATS if any(st.get(k) for st in etats)][:7]
-    rows = []
-    for st in sorted(etats, key=lambda x: (x.get("millesime") or 0, x.get("edition") or "")):
-        ed_lbl = st.get("edition") or str(st.get("millesime") or "")
-        ed_h = f'<a href="{href_source(st["source"], up)}">{esc(ed_lbl)}</a>' if st.get("source") else esc(ed_lbl)
-        tds = "".join(f"<td>{_val_ou_lien(st.get(k), index_cles, up) if st.get(k) is not None else ''}</td>" for k, _ in cols)
-        rows.append(f"<tr><th>{ed_h}</th>{tds}</tr>")
-    head = "".join(f"<th>{esc(lbl)}</th>" for _, lbl in cols)
-    return ('<h2>Édition par édition</h2><div class="table-wrap"><table class="serie">'
-            f'<thead><tr><th>Édition</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
-
-
-def _evaluations_html(evals, up):
-    if not evals:
-        return ""
-    rows = []
-    for ev in sorted(evals, key=lambda x: (x.get("millesime") or 0, str(x.get("numero") or ""))):
-        src = ev.get("sources") or {}
-        lbl = f"{ev.get('article') or ('Article ' + str(ev.get('numero') or ''))} — {ev.get('intitule') or ''}".strip(" —")
-        art_h = f'<a href="{href_source(src["titre"], up)}">{esc(lbl)}</a>' if src.get("titre") else esc(lbl)
-        passages = [f'<a href="{href_source(src[k], up)}">{nom}</a>'
-                    for k, nom in (("dispositif", "Dispositif"), ("incidences_budgetaires", "Incidences")) if src.get(k)]
-        passages += [f'<a href="{href_source(tid, up)}">Tableau {idx}</a>'
-                     for idx, tid in enumerate(src.get("tableaux_incidences") or (), 1)]
-        rows.append(f'<tr><th>{esc(ev.get("millesime"))}</th><td>{art_h}</td><td>{" · ".join(passages) or VIDE}</td></tr>')
-    return ('<h2>Évaluations préalables</h2><div class="table-wrap"><table class="serie">'
-            f'<thead><tr><th>Édition</th><th>Article</th><th>Passages</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
-
-
-def page_entite(serie_nom, e, d):
-    up, index_cles, ed = "../../../", d["index_cles"], e.get("editions") or {}
-    faits = [("Clé", f'<span class="mono">{esc(e["cle"])}</span>')]
-    if e.get("numeros"):
-        faits.append(("Numéros", esc(", ".join(f"{n['numero']} ({n['de']}–{n['a']})" for n in e["numeros"]))))
-    if ed.get("presentes"):
-        faits.append(("Éditions", esc(plages(ed["presentes"]))))
-    absentes = ed.get("absentes") or [t["millesime"] for t in ed.get("trous") or () if "millesime" in t]
-    if absentes:
-        faits.append(("Absente", esc(plages(absentes))))
-    faits += [(lbl, _val_ou_lien(e[k], index_cles, up)) for k, lbl in CHAMPS_META if e.get(k) not in (None, "")]
-    dl = "".join(f"<dt>{esc(k)}</dt><dd>{v}</dd>" for k, v in faits)
-    body = f"""<main class="entite">
-  <p class="kicker"><a href="{up}s/index.html">Séries</a> · <a href="{up}s/{esc(serie_nom)}/index.html">{esc(titre_serie(serie_nom))}</a></p>
-  <h1>{esc(libelle_entite(e))}</h1>
-  <dl class="champs">{dl}</dl>
-  {_historique_html(e, index_cles, up)}
-  <h2>Chiffres</h2>
-  {_points_html(e.get("points") or (), up)}
-  {_evaluations_html(e.get("evaluations") or (), up)}
-  {_etats_html(e.get("etats") or (), index_cles, up)}
-  <p class="sources">Série <code>{esc(serie_nom)}</code> : <a href="{up}series/{esc(serie_nom)}/serie.json">serie.json</a> · <a href="{up}series/{esc(serie_nom)}/points.parquet">points.parquet</a></p>
-</main>"""
-    return _layout(libelle_entite(e), body, 3)
+def pages_entites(series):
+    """Les adresses servies par le modèle : une par entité, `s/<serie>/<slug>/index.html`."""
+    return {f"s/{nom}/{slug_cle(cle)}/index.html" for nom, s in series.items() for cle in s["entites"]}
 
 
 def page_serie(s):
@@ -418,11 +221,11 @@ def build(dist, root, d=None):
     d = d or charger(root)
     series, n_ent = d["series"], 0
     _ecrire(dist, "s", page_index_series(series))
+    with open(os.path.join(dist, MODELE), "w") as f:
+        f.write(page_modele(series))
     for nom, s in series.items():
         _ecrire(dist, f"s/{nom}", page_serie(s))
-        for e in s["entites"].values():
-            _ecrire(dist, f"s/{nom}/{slug_cle(e['cle'])}", page_entite(nom, e, d))
-            n_ent += 1
+        n_ent += len(s["entites"])
     cols = collections(root)
     for nom, docs in cols.items():
         _ecrire(dist, f"c/{nom}", page_collection(nom, docs))

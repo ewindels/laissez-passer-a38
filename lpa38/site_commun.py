@@ -35,13 +35,15 @@ def layout(title, body, depth, extra_head=""):
 """
 
 
-def verifier_liens(dist, root=None):
-    """Chaque lien relatif du site mène à un fichier qui existe, et chaque ancre à un `id` de la page."""
+def verifier_liens(dist, root=None, virtuelles=(), modeles=()):
+    """Chaque lien relatif du site mène à un fichier qui existe, et chaque ancre à un `id` de la page.
+    `virtuelles` : pages servies par un modèle, sans fichier (`s/<serie>/<slug>/index.html`) ; `modeles` :
+    ces modèles, dont les liens valent depuis les pages qu'ils servent et non depuis leur fichier."""
     from . import depot
     ids, casses = {}, []
     for dossier, _, fichiers in os.walk(dist):
         for f in fichiers:
-            if not f.endswith(".html"):
+            if not f.endswith(".html") or os.path.relpath(os.path.join(dossier, f), dist) in modeles:
                 continue
             page = os.path.join(dossier, f)
             for h in set(HREF.findall(open(page).read())):
@@ -54,6 +56,8 @@ def verifier_liens(dist, root=None):
                     cible = os.path.join(cible, "index.html")
                 if not os.path.exists(cible):
                     rel = os.path.relpath(cible, dist)
+                    if rel in virtuelles:
+                        continue
                     if root and (rel.startswith("archive/") or rel.startswith("corpus/") or rel.startswith("series/")):
                         alt = depot.source_path(root, rel) if rel.startswith("archive/") else os.path.join(root, rel)
                         if os.path.exists(alt):

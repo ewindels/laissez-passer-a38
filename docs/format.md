@@ -100,7 +100,7 @@ Une adresse géométrique reste stable même si le parseur fusionne ou découpe 
 ### Citer un passage et pages de séries
 
 - Passage : `plf-2026-vm-t2#p061-y124` (sur le site : `d/plf-2026-vm-t2/#p061-y124`).
-- Pages tirées des séries : `df/<numéro-clé>/`, `mission/<libellé>/`, `impot/<libellé>/` et `c/<collection>/`. Chaque chiffre renvoie à son tableau ou bloc dans le document ; `lpa38 site` vérifie tous les liens internes. Sans doc-id, `lpa38 site` vide d'abord `dist/site/` : rien de périmé ne reste publié ; avec des doc-id, il ne réécrit que leurs pages.
+- Pages tirées des séries : `s/<serie>/` (la liste des entités), `s/<serie>/<clé en slug>/` (une entité) et `c/<collection>/`. Aucune page d'entité n'est écrite : le Worker (et `lpa38 servir`) sert à ces adresses un modèle unique, `s/entite.html`, qui lit l'entité dans `series/<serie>/entites/<clé>.json` et la dessine dans le navigateur (`lpa38/assets/entite.js`). Sans JavaScript, il renvoie à la page de la série et à `llms.txt`. Chaque chiffre renvoie à son tableau ou bloc dans le document ; `lpa38 site` vérifie tous les liens internes (une adresse d'entité vaut si la série a cette clé). Sans doc-id, `lpa38 site` vide d'abord `dist/site/` : rien de périmé ne reste publié ; avec des doc-id, il ne réécrit que leurs pages.
 
 ## 4. `document.json`
 
