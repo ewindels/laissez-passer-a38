@@ -6566,6 +6566,500 @@
         "page_publication",
         "url_pdf"
       ]
+    },
+    {
+      "id": "plr-2006-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Développement et régulation économiques",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2006",
+      "emetteur": "gouvernement",
+      "millesime": 2006,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2006/rap-developpement-et-regulation-economiques.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2007-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Développement et régulation économiques",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2007",
+      "emetteur": "gouvernement",
+      "millesime": 2007,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2007/rap-developpement-et-regulation-economiques.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2008-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Développement et régulation économiques",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2008",
+      "emetteur": "gouvernement",
+      "millesime": 2008,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2008/rap-developpement-et-regulation-economiques.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2010-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2010",
+      "emetteur": "gouvernement",
+      "millesime": 2010,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2010/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2011-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2011",
+      "emetteur": "gouvernement",
+      "millesime": 2011,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2011/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2012-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2012",
+      "emetteur": "gouvernement",
+      "millesime": 2012,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2012/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2013-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2013",
+      "emetteur": "gouvernement",
+      "millesime": 2013,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2013/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2014-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2014",
+      "emetteur": "gouvernement",
+      "millesime": 2014,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2014/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2015-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2015",
+      "emetteur": "gouvernement",
+      "millesime": 2015,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2015/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2016-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2016",
+      "emetteur": "gouvernement",
+      "millesime": 2016,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2016/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2017-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2017",
+      "emetteur": "gouvernement",
+      "millesime": 2017,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2017/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2018-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2018/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2019-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2019",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2019/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2020-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2020",
+      "emetteur": "gouvernement",
+      "millesime": 2020,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2020/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2021-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2021",
+      "emetteur": "gouvernement",
+      "millesime": 2021,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2021/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2022-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2022",
+      "emetteur": "gouvernement",
+      "millesime": 2022,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2022/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2023-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2023/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2024-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2024/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plr-2025-rap-economie",
+      "collection": "plr/rap-economie",
+      "titre": "Rapport annuel de performances : mission Économie",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plr/2025/rap-economie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     }
   ]
 }
