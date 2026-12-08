@@ -170,29 +170,9 @@ def voir_tableau(target, limite=30):
 
 # ---------------------------------------------------------------- catalogue
 
-def _dump(v, indent=0):
-    """JSON au style du catalogue : les petits objets et listes de valeurs simples tiennent sur une ligne."""
-    pad, inner = " " * indent, " " * (indent + 2)
-    simple = lambda x: not isinstance(x, (dict, list))
-    if isinstance(v, dict):
-        if v and all(simple(x) for x in v.values()):
-            one = "{ " + ", ".join(f"{json.dumps(k, ensure_ascii=False)}: {json.dumps(x, ensure_ascii=False)}"
-                                   for k, x in v.items()) + " }"
-            if len(one) + indent <= 100 and indent >= 8:
-                return one
-        if not v:
-            return "{}"
-        return "{\n" + ",\n".join(f"{inner}{json.dumps(k, ensure_ascii=False)}: {_dump(x, indent + 2)}"
-                                  for k, x in v.items()) + f"\n{pad}}}"
-    if isinstance(v, list):
-        if all(simple(x) for x in v):
-            return "[" + ", ".join(json.dumps(x, ensure_ascii=False) for x in v) + "]"
-        return "[\n" + ",\n".join(f"{inner}{_dump(x, indent + 2)}" for x in v) + f"\n{pad}]"
-    return json.dumps(v, ensure_ascii=False)
-
-
 def dump_catalogue(c):
-    return _dump(c) + "\n"
+    """Le format de `catalogue.json` : JSON indenté de deux espaces, comme l'écrit tout outil."""
+    return json.dumps(c, indent=2, ensure_ascii=False) + "\n"
 
 
 def catalogue_ajouter(root, new_id, from_id):
