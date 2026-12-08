@@ -35,18 +35,26 @@ def layout(title, body, depth, extra_head=""):
 """
 
 
-def verifier_liens(dist, root=None, virtuelles=(), modeles=()):
+def verifier_liens(dist, root=None, virtuelles=(), modeles=(), ancres=None):
     """Chaque lien relatif du site mène à un fichier qui existe, et chaque ancre à un `id` de la page.
     `virtuelles` : pages servies par un modèle, sans fichier (`s/<serie>/<slug>/index.html`) ; `modeles` :
-    ces modèles, dont les liens valent depuis les pages qu'ils servent et non depuis leur fichier."""
+    ces modèles, dont les liens valent depuis les pages qu'ils servent et non depuis leur fichier ;
+    `ancres` : page → `id` posés par son script (les blocs d'un document, `d/<doc>/index.html`). Les liens
+    qu'un script insère dans une page (`d/<doc>/liens.json`) valent depuis cette page."""
+    import json
     from . import depot
     ids, casses = {}, []
     for dossier, _, fichiers in os.walk(dist):
         for f in fichiers:
-            if not f.endswith(".html") or os.path.relpath(os.path.join(dossier, f), dist) in modeles:
+            if f == "liens.json":
+                page = os.path.join(dossier, "index.html")
+                texte = "".join(json.load(open(os.path.join(dossier, f))).values())
+            elif not f.endswith(".html") or os.path.relpath(os.path.join(dossier, f), dist) in modeles:
                 continue
-            page = os.path.join(dossier, f)
-            for h in set(HREF.findall(open(page).read())):
+            else:
+                page = os.path.join(dossier, f)
+                texte = open(page).read()
+            for h in set(HREF.findall(texte)):
                 h = html.unescape(h)
                 if h.startswith(("http:", "https:", "mailto:", "data:")):
                     continue
@@ -67,6 +75,7 @@ def verifier_liens(dist, root=None, virtuelles=(), modeles=()):
                 if ancre and cible.endswith(".html"):
                     if cible not in ids:
                         ids[cible] = set(ID.findall(open(cible).read()))
+                        ids[cible] |= (ancres or {}).get(os.path.relpath(cible, dist), set())
                     if ancre not in ids[cible]:
                         casses.append((os.path.relpath(page, dist), h))
     return casses

@@ -4,8 +4,7 @@ import json
 import os
 import shutil
 
-from . import collection, depot, site_series, sortie
-from .markdown import apply_marks
+from . import collection, depot, site_series
 from .site_commun import STATUTS, esc, layout as _layout
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
@@ -14,11 +13,22 @@ ASSETS = os.path.join(os.path.dirname(__file__), "assets")
 
 def _load(out):
     meta = json.load(open(os.path.join(out, "document.json")))
-    blocks = [json.loads(l) for l in open(os.path.join(out, "blocs.jsonl"))]
-    tables = sortie.load_tables(out)
     rec_path = os.path.join(out, "enregistrements.jsonl")
     records = [json.loads(l) for l in open(rec_path)] if os.path.exists(rec_path) else []
-    return meta, blocks, tables, records
+    return meta, records
+
+
+def _ancres(out):
+    """Les `id` que le lecteur pose dans la page d'un document (ses blocs et ses repères de page), et les
+    ancres de ses liens internes (sommaire, appels et retours de note)."""
+    ids, cibles = set(), set()
+    for l in open(os.path.join(out, "blocs.jsonl")):
+        b = json.loads(l)
+        ids.update((b["id"], f"page-{b['page']}"))
+        cibles.update(e["cible"] for e in b.get("entrees") or ())
+        cibles.update(m["note"] for m in b.get("marques") or () if m.get("note"))
+        cibles.update(b.get("appels") or ())
+    return ids, cibles
 
 
 def _page_sizes(out, root, e):
@@ -33,133 +43,23 @@ def _page_sizes(out, root, e):
     return {p.number + 1: [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc}
 
 
-def _table_html(t, pages, suite=None):
-    from .markdown import numeric_columns, table_caption
-    from .parseur.tableaux import is_group_row
-    head = t.get("colonnes") or []
-    rows = t["lignes"]
-    width = max([len(head)] + [len(r) for r in rows] or [0])
-    num = numeric_columns(t)
-    cls = lambda i: ' class="num"' if i in num else ""
-    out = ['<div class="table-wrap"><table>']
-    cap = table_caption(t, pages, suite)
-    btn = f' <button type="button" class="csv-btn" data-id="{esc(t["id"])}" title="Télécharger en CSV">CSV</button>'
-    out.append(f"<caption>{esc(cap) if cap else ''}{btn}</caption>")
-    if head:
-        out.append("<thead><tr>" + "".join(f"<th{cls(i)}>{esc(c)}</th>" for i, c in enumerate(head)) + "</tr></thead>")
-    out.append("<tbody>")
-    for r in rows:
-        if is_group_row(r):
-            out.append(f'<tr class="groupe"><th colspan="{width}">{esc(r[0])}</th></tr>')
-            continue
-        out.append("<tr>" + "".join(f"<td{cls(i)}>{esc(c)}</td>" for i, c in enumerate(r)) + "</tr>")
-    out.append("</tbody></table></div>")
-    for n in t.get("notes", []):
-        out.append(f'<p class="table-note">{esc(n)}</p>')
-    return "".join(out)
+def _pages(sizes):
+    """Tailles des pages pour le lecteur : la plus fréquente, et les autres page par page."""
+    sizes = {int(k): list(v) for k, v in sizes.items()}
+    tailles = [tuple(v) for v in sizes.values()]
+    courante = max(tailles, key=tailles.count) if tailles else (0, 0)  # à égalité, la première
+    return {"n": len(sizes), "taille": list(courante),
+            "autres": {k: v for k, v in sorted(sizes.items()) if tuple(v) != courante}}
 
 
-HTML_MARKS = {"gras": ("<strong>", "</strong>"), "italique": ("<em>", "</em>"), "exposant": ("<sup>", "</sup>")}
-
-
-def _rich(b):
-    def link(m):
-        if m.get("note"):
-            return (f'<a class="appel" href="#{m["note"]}">', "</a>")
-        return None
-    return apply_marks(b.get("texte", ""), b.get("marques"), HTML_MARKS, escape=esc, link=link)
-
-
-def _block_html(b, tables, in_card, rec_by_champs):
-    bid = b["id"]
-    cls = ["blk", f"blk-{b['type']}"]
-    if b["type"] in ("entete-page", "pied-page"):
-        cls.append("furniture")
-    if in_card:
-        cls.append("in-fiche")
-    bb = ",".join(str(v) for v in b["bbox"])
-    attrs = f'id="{bid}" class="{" ".join(cls)}" data-p="{b["page"]}" data-bb="{bb}"'
-    if b.get("suite"):
-        s0 = b["suite"][0]
-        attrs += f' data-p2="{s0["page"]}" data-bb2="{",".join(str(v) for v in s0["bbox"])}"'
-    gutter = f'<a class="anchor" href="#{bid}" title="Lien vers ce passage">{bid}</a>'
-    t = b["type"]
-    if t == "titre":
-        lv = min(6, b["niveau"] + 1)
-        texte = esc(b["texte"])
-        if in_card == "title":
-            num, _, rest = b["texte"].partition(" – ")
-            texte = f'<span class="df-num">{esc(num)}</span> {esc(rest)}'
-        inner = f"<h{lv}>{texte}</h{lv}>"
-    elif t == "liste":
-        inner = f'<p><span class="puce">{esc(b.get("puce") or "•")}</span>{_rich(b)}</p>'
-    elif t == "note":
-        back = "".join(f' <a class="retour" href="#{a}" title="Revenir à l\'appel">↩</a>' for a in b.get("appels", []))
-        inner = f'<p>{_rich(b)}{back}</p>'
-    elif t == "sommaire":
-        lis = "".join(
-            f'<li class="som-l{e["niveau"]}"><a href="#{esc(e["cible"])}">{esc(e["texte"])}</a>'
-            f'<span class="som-p">{e["page"]}</span></li>' for e in b["entrees"])
-        inner = f'<nav class="sommaire" aria-label="Sommaire du document"><ol>{lis}</ol></nav>'
-    elif t == "tableau":
-        pages = [b["page"]] + [x["page"] for x in b.get("suite", [])]
-        inner = _table_html(tables[bid], pages, b.get("suite"))
-    elif t == "champs":
-        dl = "".join(f"<dt>{esc(c['libelle'])}</dt><dd>{esc(c['valeur']) or '<span class=vide>—</span>'}</dd>"
-                     for c in b["champs"])
-        inner = f'<dl class="champs">{dl}</dl>'
-        rec = rec_by_champs.get(bid)
-        if rec:
-            inner += (f'<details class="rec"><summary>Données extraites de la fiche {esc(rec["numero"])}</summary>'
-                      f'<pre>{esc(json.dumps(rec, ensure_ascii=False, indent=2))}</pre></details>')
-    else:
-        inner = f"<p>{_rich(b)}</p>"
-        if b.get("suite"):
-            inner += f'<p class="suite-note">Ce paragraphe continue page {b["suite"][0]["page"]}.</p>'
-    if b.get("corrections"):
-        items = []
-        for c in b["corrections"]:
-            kind = {"coquille-source": "Coquille du PDF corrigée",
-                    "orthographe-source": "Faute de frappe du PDF corrigée"}.get(c.get("nature"), "Erreur d'extraction corrigée")
-            par = f' (règle <code>{esc(c["regle"])}</code>)' if c.get("regle") else ""
-            items.append(f'<li>{kind}{par} : le PDF imprime « {esc(c.get("avant"))} », '
-                         f'on lit « {esc(c.get("apres"))} ». <span class="motif">{esc(c.get("motif") or "")}</span></li>')
-        auto = sum(1 for c in b["corrections"] if c.get("regle"))
-        label = ("Corrigé d'office" if auto == len(items) else "Corrigé à la main" if not auto else "Corrigé")
-        inner += f'<details class="corr"><summary>{label} ({len(items)})</summary><ul>{"".join(items)}</ul></details>'
-    return f'<div {attrs}>{gutter}{inner}</div>'
-
-
-def _reader(meta, blocks, tables, records, page_sizes, pdf_url, has_data=False, fiche_liens=None):
+def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False):
+    """Page légère : en-tête, provenance et visionneuse. Le texte, le sommaire et les tableaux sont dessinés
+    dans le navigateur par `assets/lecteur.js`, depuis `blocs.jsonl` et `tableaux.jsonl` du corpus."""
     doc_id = meta["id"]
     corpus_base = f'../../corpus/{esc(meta["collection"])}/{esc(doc_id)}'
-    rec_by_champs = {}
-    for r in records:
-        src = r["sources"].get("champs")
-        if src:
-            rec_by_champs[src.split("#", 1)[1]] = r
-    # Les fiches de dépense fiscale seulement : un article évalué n'a pas de numéro de fiche à mettre en avant.
-    card_titles = {r["sources"]["titre"].split("#", 1)[1] for r in records if r.get("type") == "depense-fiscale"}
-
-    toc, body = [], []
-    page = None
-    in_card = False
-    for b in blocks:
-        if b["page"] != page:
-            page = b["page"]
-            body.append(f'<div class="page-marker" id="page-{page}"><span>page {page}</span></div>')
-        flag = False
-        if b["type"] == "titre":
-            in_card = b["id"] in card_titles
-            flag = "title" if in_card else False
-        elif in_card and b["type"] not in ("entete-page", "pied-page"):
-            flag = True
-        body.append(_block_html(b, tables, flag, rec_by_champs))
-        if b["type"] == "titre" and fiche_liens and b["id"] in fiche_liens:
-            body.append(fiche_liens[b["id"]])
-        if b["type"] == "titre" and b["id"] not in card_titles and b["niveau"] <= 4:
-            toc.append(f'<li class="toc-l{b["niveau"]}"><a href="#{b["id"]}">{esc(b["texte"])}</a></li>')
-
+    config = json.dumps({"id": doc_id, "pdf": pdf_url, "corpus": f"../../corpus/{meta['collection']}/{doc_id}/",
+                         "pages": _pages(page_sizes), "fiches": bool(records), "liens": has_liens},
+                        ensure_ascii=False).replace("</", "<\\/")
     p = meta["provenance"]
     v = meta["verification"]
     statut = v["statut"]
@@ -230,16 +130,19 @@ def _reader(meta, blocks, tables, records, page_sizes, pdf_url, has_data=False, 
   <div class="cols">
     <nav class="toc" aria-label="Sommaire">
       <label class="toggle"><input type="checkbox" id="show-furniture"> Afficher en-têtes et pieds de page</label>
-      <ol>{''.join(toc)}</ol>
+      <ol id="toc-liste"></ol>
     </nav>
     <article class="content" id="content">
-      {''.join(body)}
+      <p class="chargement" id="chargement">Chargement du texte…</p>
+      <noscript><p>Le texte de ce document s'affiche avec JavaScript. Sans lui, lisez le
+        <a href="{corpus_base}/texte.md">texte en Markdown</a>, son <a href="{corpus_base}/plan.json">plan</a>
+        ou le <a href="{esc(pdf_url)}">PDF archivé</a>.</p></noscript>
     </article>
     {viewer}
   </div>
   <button type="button" class="show-page" id="show-page" hidden>Voir la page</button>
 </main>
-<script>window.PAGES = {json.dumps(page_sizes)}; window.PDF_URL = {json.dumps(pdf_url)}; window.DOC_ID = {json.dumps(doc_id)};</script>
+<script>window.DOC = {config};</script>
 <script src="{PDFJS}pdf.min.js"></script>
 <script>if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = "{PDFJS}pdf.worker.min.js";</script>
 <script src="../../assets/lecteur.js"></script>"""
@@ -253,10 +156,13 @@ def build_site(entries, root, partiel=False):
     os.makedirs(dist, exist_ok=True)
     shutil.copytree(ASSETS, os.path.join(dist, "assets"), dirs_exist_ok=True)
     series = site_series.charger(root)
-    cards = []
+    cards, ancres, internes = [], {}, []
     for e in entries:
         out = os.path.join(root, "corpus", e["collection"], e["id"])
-        meta, blocks, tables, records = _load(out)
+        meta, records = _load(out)
+        page = f"d/{e['id']}/index.html"
+        ancres[page], cibles = _ancres(out)
+        internes += [(page, "#" + c) for c in sorted(cibles - ancres[page])]
         d = os.path.join(dist, "d", e["id"])
         os.makedirs(d, exist_ok=True)
         pdf_url = "../../" + e["fichier_local"]
@@ -265,9 +171,14 @@ def build_site(entries, root, partiel=False):
         has_data = bool(records) and hasattr(parseur_c, "site")
         if has_data:
             parseur_c.site(d, meta, records)
+        liens, liens_path = site_series.liens_fiches(series, e["id"]), os.path.join(d, "liens.json")
+        if liens:
+            with open(liens_path, "w") as f:
+                json.dump(liens, f, ensure_ascii=False)
+        elif os.path.exists(liens_path):
+            os.remove(liens_path)
         with open(os.path.join(d, "index.html"), "w") as f:
-            f.write(_reader(meta, blocks, tables, records, sizes, pdf_url, has_data,
-                            site_series.liens_fiches(series, e["id"])))
+            f.write(_reader(meta, records, sizes, pdf_url, has_data, bool(liens)))
         cards.append(
             f'<li><a href="d/{esc(e["id"])}/index.html"><strong>{esc(meta["titre"])}</strong></a>'
             f'<br><span>{esc(meta.get("sous_titre") or "")} · {meta["provenance"]["pages"]} pages · '
@@ -293,7 +204,7 @@ def build_site(entries, root, partiel=False):
             shutil.copyfile(p, os.path.join(dist, fn))
     _write_llms_txt(dist, root, entries)
     casses = site_series.verifier_liens(dist, root, site_series.pages_entites(series["series"]),
-                                        {site_series.MODELE})
+                                        {site_series.MODELE}, ancres) + internes
     print(f"site : {len(casses)} liens internes cassés")
     for page, lien in casses[:20]:
         print(f"  {page} -> {lien}")
