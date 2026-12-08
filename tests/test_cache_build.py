@@ -12,7 +12,7 @@ from unittest import mock
 
 import pymupdf
 
-from lpa38 import __main__ as cli, build as mod_build, cache as mod_cache, depot, verification
+from lpa38 import __main__ as cli, build as mod_build, cache as mod_cache, depot, structure, verification
 from lpa38.parseur import modele, pipeline, titres
 
 
@@ -372,6 +372,23 @@ class TestVerificationSeule(unittest.TestCase):
             with open(p) as f:
                 m = importe.search(f.read())
             self.assertIsNone(m, f"{os.path.relpath(p, pkg)} : {m and m.group(0).strip()}")
+
+
+
+class TestPointsMemorises(unittest.TestCase):
+    def test_une_lecture_par_tableau_et_par_appel(self):
+        """`milliers_points` relit tout le tableau ; pendant un appel de `totaux.calculs`, une fois suffit.
+        Hors de l'appel, rien n'est gardé : un tableau corrigé ensuite est relu."""
+        t = {"lignes": [["Total", "9.228.962"]], "unite": None}
+
+        @structure.points_memorises
+        def appel():
+            avant = structure.milliers_points(t)
+            t["lignes"][0][1] = "0.644"  # décimale : plus de milliers à points, mais déjà lu dans cet appel
+            return avant, structure.milliers_points(t)
+
+        self.assertEqual(appel(), (True, True))
+        self.assertFalse(structure.milliers_points(t))
 
 
 if __name__ == "__main__":

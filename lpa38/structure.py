@@ -3,6 +3,7 @@
 Les formules de totaux (`calculs`, `somme`, `retombe`) vivent dans `totaux.py`.
 """
 
+import functools
 import re
 
 from .parseur.modele import morceaux
@@ -37,16 +38,40 @@ def value(cell, points=False):
     return parse_nombre(cell, points=points)
 
 
+_POINTS = None  # {id(tableau): milliers_points(tableau)}, le temps d'un appel de `points_memorises`
+
+
+def points_memorises(fn):
+    """`fn` ne relit qu'une fois chaque tableau pour `milliers_points` : `totaux.retombe` le demande pour chaque
+    terme de chaque somme essayée (118 000 fois pour les 975 tableaux d'un RAP). Rien ne change les cellules
+    pendant `fn` ; un appel imbriqué partage la mémoire."""
+    @functools.wraps(fn)
+    def appel(*a, **k):
+        global _POINTS
+        if _POINTS is not None:
+            return fn(*a, **k)
+        _POINTS = {}
+        try:
+            return fn(*a, **k)
+        finally:
+            _POINTS = None
+    return appel
+
+
 def milliers_points(t):
     """Vrai si le tableau `t` sépare les milliers par des points, ce qui tranche « 340.289 » (340 289, et non
     340,289) : l'une de ses cellules imprime plusieurs groupes (« 9.228.962.631 »), ou son unité est une somme
     d'argent (« millions d'euros », « M € ») ; et aucune n'imprime de décimale (« 0.644 », « 12.5 », « +66,7 ») :
     un tableau qui en imprime peut aussi écrire « 5.283 » pour 5,283 millions (RAP 2006 Recherche, à côté de
     « 5.550.000 »). Sinon un seul groupe après le point n'est pas lu."""
+    if _POINTS is not None and id(t) in _POINTS:
+        return _POINTS[id(t)]
     cells = [(c or "").strip() for r in t.get("lignes") or [] for c in r]
-    if any(DECIMALE.match(c) for c in cells):
-        return False
-    return any(NUM_POINTS.match(c) for c in cells) or bool(MONNAIE.search(t.get("unite") or ""))
+    oui = not any(DECIMALE.match(c) for c in cells) and \
+        (any(NUM_POINTS.match(c) for c in cells) or bool(MONNAIE.search(t.get("unite") or "")))
+    if _POINTS is not None:
+        _POINTS[id(t)] = oui
+    return oui
 
 
 def table_values(t):

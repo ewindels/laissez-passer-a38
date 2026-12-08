@@ -50,6 +50,7 @@ def forme_ecart(e, t):
 SOURCE_PROBABLE = {"arrondi", "un-chiffre", "chiffres-intervertis", "un-signe"}
 
 
+@structure.points_memorises
 def totaux_tableaux(blocks, known=()):
     """Chaque total que la structure nomme (`calculs` de chaque bloc tableau, `structure.py`) retombe sur
     la somme de ses termes, colonne par colonne, à l'arrondi près (une demi-unité par terme, au moins une

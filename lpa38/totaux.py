@@ -10,7 +10,7 @@ import re
 from .parseur.modele import morceaux
 from .structure import (
     DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE,
-    close, has_text, is_group, is_header, lisible, milliers_points, niveau, row_label, value,
+    close, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
 
 MOYENNE = re.compile(r"(?i)\bmoyen|\bratio\b|co[ûu]t\s+unitaire")  # colonne non additive : son total n'est pas une somme
@@ -358,6 +358,7 @@ def retombe(tables, k, c, j):
     return close(s, tv, n)
 
 
+@points_memorises
 def calculs(tables, k, exclure_colonne=None):
     """Les calculs du tableau k (dans `tables`, les blocs tableau du document) : un par total et par volet."""
     t = tables[k]["tableau"]
@@ -481,6 +482,7 @@ def calculs(tables, k, exclure_colonne=None):
     return out
 
 
+@points_memorises
 def calculs_publies(tables, k, calc):
     """Les calculs tels que publiés : les rangs des termes (un objet pour un terme retranché, sur une cellule
     fusionnée, ou d'un autre tableau), les colonnes, celles où le contrôle a pu sommer (`verifiees` : le total
