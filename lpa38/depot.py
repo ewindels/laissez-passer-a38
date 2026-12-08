@@ -127,21 +127,60 @@ def ecrire_etat(root, cat):
     return path, len(rows)
 
 
+# Des dizaines de milliers de petits fichiers sur R2 : c'est la latence par requête qui compte,
+# pas le débit. Défauts rclone (4/8) : 66 s pour vérifier le site en --dry-run ; 32/64 + --fast-list : 11 s.
+RCLONE_PARALLELE = ["--transfers", "32", "--checkers", "64", "--fast-list"]
+# Journal JSON : une ligne de progression toutes les 30 s, terminal ou non, et un bilan chiffré à la fin.
+RCLONE_JOURNAL = ["--use-json-log", "--stats", "30s", "--stats-log-level", "NOTICE"]
+
+
+def bilan_rclone(lignes):
+    """Lit le journal JSON de rclone, renvoie (messages à afficher, dernières statistiques)."""
+    messages, stats = [], None
+    for ligne in lignes:
+        try:
+            e = json.loads(ligne)
+        except ValueError:
+            messages.append(ligne.rstrip("\n"))
+            continue
+        if "stats" in e:
+            stats = e["stats"]
+            messages.append("  " + resume_stats(stats))
+        elif "Config file" not in e.get("msg", ""):
+            messages.append(f"  {e.get('level', '')} : {e.get('msg', '')}".rstrip())
+    return messages, stats
+
+
+def resume_stats(s):
+    return (f"{s.get('transfers', 0)} envoyés, {s.get('deletes', 0)} supprimés, "
+            f"{s.get('checks', 0)} vérifiés, {s.get('errors', 0)} erreurs, "
+            f"{s.get('elapsedTime', 0):.0f} s")
+
+
 def _rclone(root, args):
+    """Lance rclone (parallèle, journal JSON) ; affiche la progression ; renvoie les dernières statistiques."""
     if not shutil.which("rclone"):
         sys.exit("rclone est introuvable (ex. `brew install rclone`).")
     cfg = os.path.join(main_root(root), ".rclone.conf")
-    cmd = ["rclone"] + (["--config", cfg] if os.path.exists(cfg) else []) + args
-    r = subprocess.run(cmd)
-    if r.returncode != 0:
-        sys.exit(r.returncode)
+    cmd = (["rclone"] + (["--config", cfg] if os.path.exists(cfg) else [])
+           + args[:1] + RCLONE_PARALLELE + RCLONE_JOURNAL + args[1:])
+    p = subprocess.Popen(cmd, stderr=subprocess.PIPE, text=True)
+    stats = None
+    for ligne in p.stderr:
+        messages, s = bilan_rclone([ligne])
+        stats = s or stats
+        for m in messages:
+            print(m, flush=True)
+    if p.wait() != 0:
+        sys.exit(p.returncode)
+    return stats
 
 
 def sync(root, remote=R2_DEFAUT, dry_run=False):
     """Synchronise `archive/` et `.cache/ref/` depuis R2, puis aligne `corpus/` et `series/` locaux."""
     main = main_root(root)
     ref = ref_root(root)
-    flags = ["--checksum", "--progress"] + (["--dry-run"] if dry_run else [])
+    flags = ["--checksum"] + (["--dry-run"] if dry_run else [])
     for src, dst in [
         (f"{remote}/archive", os.path.join(main, "archive")),
         (f"{remote}/corpus", os.path.join(ref, "corpus")),
@@ -174,7 +213,8 @@ def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, d
     if build_site_fn and not local_only:
         build_site_fn()
     if not local_only:
-        flags = ["--checksum", "--progress"] + (["--dry-run"] if dry_run else [])
+        flags = ["--checksum"] + (["--dry-run"] if dry_run else [])
+        bilans = []
         uploads = [
             (os.path.join(main, "archive"), f"{remote}/archive", ["--exclude", "**/.env", "--exclude", "**/.DS_Store"]),
             (os.path.join(root, "corpus"), f"{remote}/corpus", []),
@@ -186,7 +226,11 @@ def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, d
             if not os.path.isdir(src):
                 continue
             print(f"publier : {os.path.relpath(src, root)} -> {dst}")
-            _rclone(root, ["sync"] + flags + extra + [src, dst])
+            stats = _rclone(root, ["sync"] + flags + extra + [src, dst])
+            bilans.append((os.path.relpath(src, root), stats))
+        print("bilan" + (" (dry-run)" if dry_run else "") + " :")
+        for nom, stats in bilans:
+            print(f"  {nom} : " + (resume_stats(stats) if stats else "pas de statistiques"))
     if dry_run:
         return 0
     _mirror_local(os.path.join(root, "corpus"), os.path.join(ref, "corpus"))

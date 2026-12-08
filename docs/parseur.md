@@ -25,7 +25,7 @@
 - `lpa38/structure.py`, `lpa38/totaux.py`, `lpa38/schemas.py` : structure logique des tableaux, inférence des totaux, schémas de famille génériques (les lecteurs spécialisés vivent dans `collection/`).
 - `lpa38/site.py`, `lpa38/site_series.py`, `lpa38/site_commun.py` : génération du site HTML statique (documents, séries et gabarit commun).
 - `lpa38/verification.py` : nœud vérification (contrôles et statut sur la sortie de `corpus/`) ; `lpa38/cache.py` : cache d'extraction et empreintes des nœuds.
-- `lpa38/depot.py` : chemins des PDF, empreintes, état accepté (`accepter`, `base_doc`), lecture par index d'octets (`servir`).
+- `lpa38/depot.py` : chemins des PDF, empreintes, état accepté (`accepter`, `base_doc`), lecture par index d'octets (`servir`), `sync` et `publier` vers R2 (`_rclone` : 32 transferts, 64 vérifications, `--fast-list`, journal JSON lu par `bilan_rclone` ; chaque envoi affiche sa progression toutes les 30 s, et `publier` finit par un bilan : envoyés, supprimés, vérifiés, erreurs, durée).
 
 ## Où mettre une nouvelle règle
 
