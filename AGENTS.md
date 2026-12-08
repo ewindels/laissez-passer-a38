@@ -9,7 +9,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | Document | Rôle |
 | --- | --- |
 | `docs/format.md` | Le format générique : identifiants, blocs, tableaux, observations, contrôles, corrections, signalements. |
-| `docs/collections.md` | Les règles métier des 8 collections, 7 schémas de famille, 3 types d'enregistrements et 8 séries. |
+| `docs/collections.md` | Les règles métier des 13 collections, 7 schémas de famille, 3 types d'enregistrements et 8 séries. |
 | `docs/parseur.md` | La carte du parseur : quelle fonction gère quoi. À lire avant de modifier `lpa38/`. |
 | `docs/projet.md` | Ce qui reste à faire : chantiers à venir, rien qui existe déjà dans le code. |
 | `worker/README.md` | Le Worker Cloudflare R2 (routage des `.jsonl` par index d'octets et déploiement). |

@@ -3766,7 +3766,7 @@
     },
     {
       "id": "cpo-2024-egalite-imposition-revenus",
-      "collection": "cpo/rapports",
+      "collection": "cpo/divers",
       "titre": "Conforter l'égalité des citoyens devant l'imposition des revenus",
       "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
       "emetteur": "cpo",
@@ -3790,7 +3790,7 @@
     },
     {
       "id": "cpo-2024-egalite-imposition-revenus-rp1",
-      "collection": "cpo/rapports",
+      "collection": "cpo/divers",
       "titre": "Les différences de traitement entre catégories de revenus",
       "sous_titre": "Conforter l'égalité des citoyens devant l'imposition des revenus — Rapport particulier n° 1",
       "emetteur": "cpo",

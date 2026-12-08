@@ -19,7 +19,7 @@
 | --- | --- | --- |
 | **document** | Un PDF publié et ses sorties générées. | `plf-2026-vm-t2` |
 | **édition** | Un document d'une collection pour un millésime. | l'édition PLF 2026 |
-| **collection** | Ensemble de documents de même nature d'un émetteur. | `plf/voies-et-moyens-t2` |
+| **collection** | Ensemble de documents de même nature d'un émetteur, comparables d'une édition à l'autre (nom : section 2). | `plf/voies-et-moyens-t2` |
 | **parseur de collection** | Ce qu'une collection ajoute au parseur générique (`lpa38/collection/`), désigné par `parseur` dans `catalogue.json`. | `voies-et-moyens-t2@2021` |
 | **fiche**, **enregistrement** | Données typées propres à un type de document (section 8). | la fiche 110256 |
 | **observation** | Une cellule d'un tableau : valeur, chemin de rangée et de colonne, contrôle (section 7). | `plf-2026-vm-t2`, `p015-t107`, rangée 17, colonne 4 |
@@ -62,6 +62,12 @@ corrections/
 signalements/
   <doc-id>.jsonl           défauts non réglés, écarts reconnus, questions (section 11)
 ```
+
+**Nom d'une collection (`<collection>`).** Il a deux niveaux, `<racine>/<nature>`, et se déclare dans le champ `collection` de `catalogue.json` :
+
+- **Racine** : la série d'archive si le document en a une (`plf`, `plr`, `plfss`, `neb`, `ralfss`, déclarées dans `referentiels/emetteurs.json`), sinon l'émetteur, écrit comme dans `archive/` (`france-strategie`, `cpo`). Un PAP rangé sous `archive/gouvernement/plf/` va donc dans `corpus/plf/`.
+- **Nature** : ce qui rend une édition comparable à la suivante, en kebab-case : le nom court du type de document, avec un qualificatif s'il le faut (`voies-et-moyens-t2`, `pap-defense`, `rap-justice`, `cnepi`).
+- **Document isolé** : un document sans édition comparable va dans `<racine>/divers`. Il ne reçoit ni parseur de collection, ni schéma de famille. Quand une deuxième édition arrive, il passe dans sa propre collection.
 
 `corpus/` et `series/` sont entièrement générés et publiés sur Cloudflare R2 (`lpa38 publier` / `lpa38 sync`), comme les PDF de `archive/`. Git ne suit que le code, les fichiers écrits à la main (`catalogue.json`, `referentiels/`, `corrections/`, `signalements/`) et `etat-corpus.jsonl` (statuts, avertissements, empreintes SHA-256).
 
