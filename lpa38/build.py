@@ -8,8 +8,8 @@ import shutil
 
 import pymupdf
 
-from . import __version__, admission, cache, controles, coquilles, corrections, depot, collection, \
-    schemas, signalements, sortie, structure, totaux
+from . import __version__, cache, coquilles, corrections, depot, collection, schemas, sortie, structure, \
+    totaux, verification
 from .markdown import render_markdown
 from .parseur import gabarits, liens, page as generic, pipeline, recollement, source, titres, zones
 from .parseur.texte import deux_montants_lus
@@ -208,41 +208,6 @@ def structurer_tableaux(blocks, records, warnings, entry, root, parser):
         parser.enrichir_tableaux(blocks, entry)
     if hasattr(parser, "enregistrements"):
         records.extend(parser.enregistrements(blocks, entry["id"], warnings))
-    return tables
-
-
-def controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser):
-    """Étape 4 : exécute les contrôles déterministes, publie les défauts de grille et calcule l'admission."""
-    blocks, records, coverage, warnings = ext["blocks"], ext["records"], ext["coverage"], ext["warnings"]
-    doc_orig_total, final_missing, final_extra = couv_finale
-    total = sum(c["caracteres"] for c in coverage)
-    missing = sum(c["manquants"] for c in coverage)
-    extra = sum(c["en_trop"] for c in coverage)
-    ratio = 1 - missing / total if total else 1
-    bad_pages = [c["page"] for c in coverage if c["caracteres"] and c["manquants"] / c["caracteres"] > 0.01]
-    pages_with_body = {b["page"] for b in blocks if b["type"] not in ("entete-page", "pied-page")}
-    pages_with_body |= {s["page"] for b in blocks for s in b.get("suite", [])}
-    blank_pages = [c["page"] for c in coverage if c["caracteres"] == 0 or c.get("seulement_entete")]
-    empty_pages = [p for p in range(1, doc.page_count + 1) if p not in pages_with_body and p not in blank_pages]
-    sigs = signalements.load(entry["id"], root)
-    reconnus = [s for s in sigs if s.get("controle")]
-    card_warn = list(warnings)
-    stale = [r for r in corr_res if r["etat"] != "appliquee"]
-    checks = [
-        {"nom": "couverture-texte", "resultat": "ok" if ratio >= 0.99 and not bad_pages else "avertissement",
-         "detail": f"{ratio:.2%} des caractères du PDF retrouvés ({missing} manquants, {extra} en trop) ; "
-                   f"pages sous 99 % : {bad_pages[:20] if bad_pages else 'aucune'}"},
-        {"nom": "couverture-finale", "resultat": "ok" if final_missing == 0 and final_extra == 0 else "avertissement",
-         "detail": f"après recollements : {final_missing} caractère(s) manquant(s), {final_extra} en trop"},
-        controles.pagination(empty_pages, blank_pages, reconnus),
-        {"nom": "ordre-lecture", "resultat": "ok" if not card_warn else "avertissement",
-         "detail": f"{len(records)} fiches lues ; {len(card_warn)} avertissement(s)"},
-        {"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
-         "detail": f"{len(corr_res) - len(stale)} "
-                   f"appliquée(s) sur {len(corr_res)} ; coquilles de la source : {len(coq)} corrigée(s)"
-                   + (f" ; à revoir : {[(r['id'], r['etat']) for r in stale]}" if stale else "")},
-    ]
-    tot_check, tot_ecarts = controles.totaux_tableaux(blocks, reconnus)
     for b in tables:
         # les cellules qui violent un invariant de l'extraction (`defauts_grille`), publiées avec le tableau ;
         # deux montants lus comme un seul nombre (`deux_montants_lus`) ne sont pas un nombre : `valeurs` les
@@ -255,45 +220,13 @@ def controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser)
             c = b["tableau"]["lignes"][i][j]
             if d == "deux-montants" and (deux_montants_lus(c) or getattr(c, "cote_a_cote", False)):
                 b["tableau"]["valeurs"][i][j] = None
-    checks.append(tot_check)
-    titres_check, titres_mesure = controles.intertitres_numerotes(blocks)
-    checks.append(titres_check)
-    entetes_check, entetes_mesure = controles.en_tete_tableaux(blocks)
-    checks.append(entetes_check)
-    details_parseur, mesures_parseur = {}, {}
-    # contrôles de forme non bloquants (`admission.NON_BLOQUANTS`) : leurs cas vont dans `controles.json`
-    for nom, (ch, mes, cas) in (("frontieres", controles.frontieres(blocks, ext.get("lignes"))),
-                                ("forme-titres", controles.forme_titres(blocks)),
-                                ("gabarit", controles.gabarit(blocks))):
-        checks.append(ch)
-        details_parseur[nom] = cas
-        mesures_parseur[nom] = mes
-    for res in (parser.controles(entry, records, blocks, root) if hasattr(parser, "controles") else []):
-        checks.append(res["controle"])
-        details_parseur[res["cle"]] = res["details"]
-        mesures_parseur[res["controle"]["nom"]] = tuple(res["mesure"])
-    sig_check, sig_res, sig_lost = signalements.check(sigs, blocks, records)
-    checks.append(sig_check)
-    known_pages = {p for k in reconnus if k["controle"] == "pagination" for p in k.get("pages", [])}
-    mesures = {
-        "couverture-texte": (missing, total),
-        "couverture-finale": (final_missing + final_extra, doc_orig_total),
-        "pagination": (len([p for p in empty_pages if p not in known_pages]), doc.page_count),
-        "ordre-lecture": (len(card_warn), len(records)),
-        "totaux-tableaux": (len({e["tableau"] for e in tot_ecarts if not e.get("reconnu")}), len(tables)),
-        "intertitres-numerotes": titres_mesure,
-        "en-tete-tableaux": entetes_mesure,
-        **mesures_parseur,
-    }
-    statut, acc_check = admission.statut(checks, mesures)
-    if acc_check:
-        checks.append(acc_check)
-    return {"statut": statut, "checks": checks, "tot_ecarts": tot_ecarts, "details_parseur": details_parseur,
-            "sig_res": sig_res, "stale": stale, "sig_lost": sig_lost}
+    return tables
 
 
-def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res, pdf_sha=None):
-    """Étape 5 : écrit `document.json`, `blocs.jsonl`, les tableaux, les enregistrements, `texte.md`, `plan.json` et `controles.json`."""
+def ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regles_res, pdf_sha=None):
+    """Étape 4 : écrit `document.json`, `blocs.jsonl`, les tableaux, les enregistrements, `texte.md`, `plan.json`
+    et, dans `controles.json`, ce que la production a mesuré. Le statut et les contrôles viennent ensuite
+    (`verification.verifier`), sur cette sortie."""
     blocks, records = ext["blocks"], ext["records"]
     meta = {
         "id": entry["id"],
@@ -324,7 +257,7 @@ def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res, 
             "decalage_pages": ext["offset"],
             **({"profil": ext["profil_change"]} if ext["profil_change"] else {}),
         },
-        "verification": {"statut": ctl["statut"], "controles": ctl["checks"]},
+        "verification": {"statut": None, "controles": []},  # `verification.verifier`
         "liens": [],  # éditions voisines : passe de collection
         "a_completer": entry.get("a_completer", []),
     }
@@ -381,17 +314,17 @@ def ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res, 
     with open(os.path.join(out, "plan.json"), "w") as f:
         json.dump(plan, f, ensure_ascii=False, indent=1)
     with open(os.path.join(out, "controles.json"), "w") as f:
-        json.dump({"couverture_par_page": ext["coverage"], "avertissements": ext["warnings"],
-                   "corrections": corr_res, "coquilles": coq, "totaux": ctl["tot_ecarts"], "continuite": {},
-                   "rapprochements": {},  # passe de collection
-                   **ctl["details_parseur"], "signalements": ctl["sig_res"], "regles": regles_res},
+        # la couverture finale se mesure avant les corrections : la vérification ne peut pas la refaire
+        json.dump({"couverture_par_page": ext["coverage"],
+                   "couverture_finale": {"manquants": couv_finale[1], "en_trop": couv_finale[2]},
+                   "avertissements": ext["warnings"], "corrections": corr_res, "coquilles": coq, "regles": regles_res},
                   f, ensure_ascii=False, indent=1)
     return out, meta
 
 
-def build(entry, root, sans_cache=False):
-    """Ne lit que le PDF et la surcouche (`corrections/`, `signalements/`), jamais les autres documents :
-    les contrôles entre éditions viennent après, dans la passe de collection (`rapprochements.passe`)."""
+def produire(entry, root, sans_cache=False):
+    """Nœud production : ne lit que le PDF (ou le cache d'extraction), les corrections et les schémas, jamais les
+    autres documents ni les signalements. Écrit la sortie de `corpus/` sans son statut."""
     src = depot.source_path(root, entry["fichier_local"])
     pdf_sha = depot.sha256(src)
     pipeline.releve()  # remet le compteur à zéro
@@ -412,13 +345,18 @@ def build(entry, root, sans_cache=False):
             cache.sauver_extraction(cache_path, (ext, couv_finale, regles_res), entry["id"])
 
     coq, corr_res = appliquer_surcouches(ext["blocks"], ext["records"], ext["page_texts"], entry, root, parser)
-    tables = structurer_tableaux(ext["blocks"], ext["records"], ext["warnings"], entry, root, parser)
+    structurer_tableaux(ext["blocks"], ext["records"], ext["warnings"], entry, root, parser)
     for nom, n in pipeline.releve().items():
         regles_res[nom] = regles_res.get(nom, 0) + n
 
-    ctl = controler(doc, ext, couv_finale, tables, coq, corr_res, entry, root, parser)
-    out, meta = ecrire_document(doc, src, entry, root, ext, ctl, coq, corr_res, regles_res, pdf_sha=pdf_sha)
+    out, _ = ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regles_res, pdf_sha=pdf_sha)
     source.flush_table_cache()
-    return out, meta, ext["blocks"], ext["records"], ext["warnings"] + [
-        f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in ctl["stale"]] + [
-        f"signalement {r['id']} ({r.get('etiquette')}) : cible introuvable" for r in ctl["sig_lost"]]
+    return out, ext
+
+
+def build(entry, root, sans_cache=False):
+    """Production puis vérification d'un document. Les contrôles entre éditions viennent après, dans la passe
+    de collection (`rapprochements.passe`)."""
+    out, ext = produire(entry, root, sans_cache=sans_cache)
+    meta, _, _, warnings = verification.verifier(entry, root, lignes=ext.get("lignes"))
+    return out, meta, ext["blocks"], ext["records"], warnings

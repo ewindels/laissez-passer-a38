@@ -11,7 +11,8 @@ import re
 import sys
 import time
 
-from . import admission, cache, collection, depot, outils, parallele, rapprochements, resume, series, signalements, sortie, structure
+from . import admission, cache, collection, depot, outils, parallele, rapprochements, resume, series, signalements, sortie, structure, \
+    verification
 from .build import build
 from .corrections import EXEMPLE_LOT, NATURES, append, get_path, load, load_lot, parse_path, path_for, target_root
 from .parseur import source
@@ -31,15 +32,7 @@ def doc_dir(entry):
 
 def load_output(entry):
     """Blocs (avec leurs tableaux) et enregistrements tels que publiés dans corpus/."""
-    out = doc_dir(entry)
-    blocks = [json.loads(l) for l in open(os.path.join(out, "blocs.jsonl"))]
-    tables = sortie.load_tables(out)
-    for b in blocks:
-        if b["type"] == "tableau":
-            b["tableau"] = tables[b["id"]]
-    rp = os.path.join(out, "enregistrements.jsonl")
-    records = [json.loads(l) for l in open(rp)] if os.path.exists(rp) else []
-    return blocks, records
+    return verification.lire(doc_dir(entry))
 
 
 def resolve(entry, cible, champ, loaded=None):
@@ -58,9 +51,13 @@ def resolve(entry, cible, champ, loaded=None):
         sys.exit(f"champ introuvable dans {cible} : {champ} ({e})")
 
 
-def _build_one(entry, sans_cache=False):
+def _build_one(entry, sans_cache=False, verifier_seul=frozenset()):
+    """Production puis vérification d'un document ; vérification seule si son identifiant est dans `verifier_seul`."""
     t = time.time()
-    out, meta, blocks, records, warnings = build(entry, ROOT, sans_cache=sans_cache)
+    if entry["id"] in verifier_seul:
+        out, (meta, blocks, records, warnings) = doc_dir(entry), verification.verifier(entry, ROOT)
+    else:
+        out, meta, blocks, records, warnings = build(entry, ROOT, sans_cache=sans_cache)
     return {"id": entry["id"], "blocs": len(blocks), "enregistrements": len(records), "warnings": warnings,
             "duree": time.time() - t, "out": os.path.relpath(out, ROOT)}
 
@@ -144,8 +141,8 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
     """Construit les documents modifiés en parallèle, puis `rapprochements.passe` et `sortie.write_package`
     sur les collections touchées. Rend {doc-id: (statut avant, statut après)}."""
     t0 = time.time()
-    jobs, sautes, empr = cache.a_construire(ids, cat, ROOT, forcer=forcer or sans_cache)
-    results = parallele.construire(_build_one, jobs, sans_cache, t0=t0)
+    jobs, verifier_seul, sautes, empr = cache.a_construire(ids, cat, ROOT, forcer=forcer or sans_cache)
+    results = parallele.construire(_build_one, jobs, sans_cache, frozenset(verifier_seul), t0=t0)
     statuts, cols_maj = {}, {j["collection"] for j in jobs}
     for col in sorted({cat[i]["collection"] for i in ids}):
         col_entries = [e for e in cat.values() if e["collection"] == col]
@@ -186,6 +183,8 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
     for i, (avant, apres) in sorted(statuts.items()):
         if i not in ids and avant != apres:
             print(f"édition voisine {i} : {avant} -> {apres}")
+    if verifier_seul:
+        print(f"{len(verifier_seul)} document(s) seulement revérifié(s) (production inchangée)")
     if sautes:
         print(f"{len(sautes)} document(s) inchangé(s) sauté(s)")
     if len(results) > 1:

@@ -5,13 +5,14 @@ import contextlib
 import io
 import json
 import os
+import re
 import tempfile
 import unittest
 from unittest import mock
 
 import pymupdf
 
-from lpa38 import __main__ as cli, build as mod_build, cache as mod_cache, depot
+from lpa38 import __main__ as cli, build as mod_build, cache as mod_cache, depot, verification
 from lpa38.parseur import modele, pipeline, titres
 
 
@@ -132,7 +133,7 @@ class TestWritePackageBuild(unittest.TestCase):
                 with open(os.path.join(d, "document.json"), "w") as f:
                     json.dump({"verification": {"statut": "conforme", "controles": []}}, f)
 
-            def faux_build_one(entry, sans_cache=False):
+            def faux_build_one(entry, sans_cache=False, verifier_seul=frozenset()):
                 return {"id": entry["id"], "blocs": 1, "enregistrements": 0, "warnings": [],
                         "duree": 0.01, "out": os.path.join("corpus", "demo", entry["id"])}
 
@@ -186,7 +187,7 @@ class TestBuildIncremental(unittest.TestCase):
         return cat
 
     def _faux_build_one(self, tmp, construits):
-        def fn(entry, sans_cache=False):
+        def fn(entry, sans_cache=False, verifier_seul=frozenset()):
             construits.append(entry["id"])
             d = os.path.join(tmp, "corpus", entry["collection"], entry["id"])
             os.makedirs(d, exist_ok=True)
@@ -268,7 +269,7 @@ class TestBuildIncremental(unittest.TestCase):
 
                 # 6. Changement d'empreinte d'un module lpa38/ : tous les docs touchés sont reconstruits.
                 construits.clear()
-                with mock.patch.object(mod_cache, "empreinte_code_build", return_value="nouveau-code"), \
+                with mock.patch.object(mod_cache, "empreinte_code", return_value="nouveau-code"), \
                      contextlib.redirect_stdout(io.StringIO()):
                     cli.cmd_build(["demo-2025"], cat)
                 self.assertEqual(construits, ["demo-2025"])
@@ -293,6 +294,75 @@ class TestBuildIncremental(unittest.TestCase):
                 with contextlib.redirect_stdout(io.StringIO()):
                     cli.cmd_build(["demo-2026"], cat)
                 self.assertEqual(construits, ["demo-2026"])
+
+
+
+class TestVerificationSeule(unittest.TestCase):
+    """Le code des contrôles ou un signalement change : seule la vérification rejoue, sur `corpus/`, sans
+    repasser le parseur ni la structure, et la sortie est celle d'une construction complète."""
+
+    def test_aiguillage(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, "archive"))
+            _creer_pdf(os.path.join(tmp, "archive", "demo-2026.pdf"))
+            cat = {"demo-2026": _entree()}
+            d = os.path.join(tmp, "corpus", "demo", "demo-2026")
+            os.makedirs(d)
+            for f in mod_cache.SORTIES_REQUISES:
+                open(os.path.join(d, f), "w").close()
+            mod_cache.enregistrer_empreintes(tmp, mod_cache.a_construire(["demo-2026"], cat, tmp)[3])
+            vraie = mod_cache.empreinte_code
+            controles_modifies = lambda modules, parser: vraie(modules, parser) + (
+                "-modifie" if modules is mod_cache.MODULES_VERIFICATION else "")
+            with mock.patch.object(mod_cache, "empreinte_code", side_effect=controles_modifies):
+                jobs, seul, sautes, _ = mod_cache.a_construire(["demo-2026"], cat, tmp)
+            self.assertEqual((len(jobs), seul, sautes), (1, {"demo-2026"}, []))
+            os.makedirs(os.path.join(tmp, "signalements"))
+            with open(os.path.join(tmp, "signalements", "demo-2026.jsonl"), "w") as f:
+                f.write('{"id": 1, "nature": "defaut", "constat": "test"}\n')
+            self.assertEqual(mod_cache.a_construire(["demo-2026"], cat, tmp)[1], {"demo-2026"})
+            os.makedirs(os.path.join(tmp, "corrections"))
+            with open(os.path.join(tmp, "corrections", "demo-2026.jsonl"), "w") as f:
+                f.write('{"id": 1}\n')
+            self.assertEqual(mod_cache.a_construire(["demo-2026"], cat, tmp)[1], set())
+
+    def test_verifier_ne_repasse_pas_le_parseur(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            os.makedirs(os.path.join(tmp, "archive"))
+            _creer_pdf(os.path.join(tmp, "archive", "demo-2026.pdf"))
+            entry = _entree()
+            appels = {"n": 0}
+            with mock.patch.object(mod_build, "extraire_pdf", side_effect=_faux_extraire(appels)), \
+                 mock.patch.object(mod_build, "structurer_tableaux", side_effect=mod_build.structurer_tableaux) as st, \
+                 mock.patch.dict(os.environ, {"LPA38_SANS_CACHE": "1"}):
+                out, meta, _, _, _ = mod_build.build(entry, tmp)
+                sha = depot.dir_sha256(out)
+                self.assertIsNotNone(meta["verification"]["statut"])
+                # un signalement de plus : seule la vérification rejoue, et retrouve la sortie complète
+                os.makedirs(os.path.join(tmp, "signalements"))
+                with open(os.path.join(tmp, "signalements", "demo-2026.jsonl"), "w") as f:
+                    f.write('{"id": 1, "nature": "defaut", "bloc": "p001-t050", "constat": "test"}\n')
+                meta, _, _, _ = verification.verifier(entry, tmp)
+                self.assertEqual((appels["n"], st.call_count), (1, 1))
+                sha_verifie = depot.dir_sha256(out)
+                mod_build.build(entry, tmp)
+                self.assertEqual(depot.dir_sha256(out), sha_verifie)
+                self.assertNotEqual(sha_verifie, sha)
+                with open(os.path.join(out, "controles.json")) as f:
+                    self.assertEqual(len(json.load(f)["signalements"]), 1)
+
+    def test_production_sans_module_de_verification(self):
+        """Les modules de la production n'importent aucun module de la vérification (sauf `build.py`, qui
+        enchaîne les nœuds, et `cache.py`, qui en prend l'empreinte) : sinon un changement de contrôle
+        changerait la production sans changer son empreinte."""
+        pkg = os.path.dirname(mod_cache.__file__)
+        noms = "|".join(m[:-3] for m in mod_cache.MODULES_VERIFICATION)
+        importe = re.compile(rf"(?m)^\s*(from \.+ import .*\b({noms})\b|from \.+({noms}) import|import .*\b({noms})\b)")
+        fichiers = [os.path.join(pkg, m) for m in mod_cache.MODULES_PRODUCTION if m not in ("build.py", "cache.py")]
+        for p in fichiers + mod_cache._fichiers_parseur_generique(pkg):
+            with open(p) as f:
+                m = importe.search(f.read())
+            self.assertIsNone(m, f"{os.path.relpath(p, pkg)} : {m and m.group(0).strip()}")
 
 
 if __name__ == "__main__":

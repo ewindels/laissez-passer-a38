@@ -24,6 +24,7 @@
 - `lpa38/collection/` : parseurs de collection, contrôles et pages de site dédiés (interface dans `lpa38/collection/__init__.py`).
 - `lpa38/structure.py`, `lpa38/totaux.py`, `lpa38/schemas.py` : structure logique des tableaux, inférence des totaux, schémas de famille génériques (les lecteurs spécialisés vivent dans `collection/`).
 - `lpa38/site.py`, `lpa38/site_series.py`, `lpa38/site_commun.py` : génération du site HTML statique (documents, séries et gabarit commun).
+- `lpa38/verification.py` : nœud vérification (contrôles et statut sur la sortie de `corpus/`) ; `lpa38/cache.py` : cache d'extraction et empreintes des nœuds.
 - `lpa38/depot.py` : chemins des PDF, empreintes, état accepté (`accepter`, `base_doc`), lecture par index d'octets (`servir`).
 
 ## Où mettre une nouvelle règle
@@ -37,13 +38,24 @@
 
 ## Le chemin d'une construction
 
-`build.py` › `build()` enchaîne cinq étapes nommées :
+Un document passe par trois nœuds, chacun avec son empreinte (`cache.py`) : un nœud ne rejoue que si ses entrées ou son code ont changé.
+
+| Nœud | Entrées | Sorties | Code (empreinte) |
+| --- | --- | --- | --- |
+| Extraction | PDF, profil | `.cache/extraction/` | `parseur/`, parseur de collection, `build.py` |
+| Production (`build.produire`) | extraction, `corrections/`, schémas, catalogue | `corpus/<doc>/` sans statut | `cache.MODULES_PRODUCTION` + ce qui précède |
+| Vérification (`verification.verifier`) | `corpus/<doc>/`, `signalements/`, lignes du PDF (cache d'extraction) | `controles.json`, statut (`document.json`, en-tête de `texte.md`) | `cache.MODULES_VERIFICATION` + production |
+
+Un changement des contrôles (`controles.py`, `admission.py`, `signalements.py`, `verification.py`, `rapprochements.py`, ou les contrôles d'une collection) ou d'un signalement ne rejoue que la vérification : quelques secondes. Une correction rejoue la production sans l'extraction. Les modules de la production n'importent aucun module de la vérification (test `TestVerificationSeule`).
+
+`build.py` › `produire()` enchaîne quatre étapes nommées :
 
 1. `extraire_pdf` : `source.page_lines`, `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
 2. `appliquer_surcouches` : coquilles d'office (`coquilles.appliquer`, avec le hook `parseur.coquilles`) puis corrections manuelles (`corrections.apply`).
-3. `structurer_tableaux` : valeurs (`controles.table_values`), totaux (`totaux.calculs`, avec `parseur.exclure_colonne_total`), structure logique (`structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`, `legende`), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), `enrichir_tableaux` et `enregistrements`.
-4. `controler` : contrôles déterministes (`controles.py`), défauts de grille, contrôles de collection (`parseur.controles`), signalements et statut (`admission.statut`).
-5. `ecrire_document` : écriture de `corpus/…` (`sortie.py`, `markdown.py`).
+3. `structurer_tableaux` : valeurs (`structure.table_values`), totaux (`totaux.calculs`, avec `parseur.exclure_colonne_total`), structure logique (`structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`, `legende`), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), `enrichir_tableaux`, `enregistrements`, puis défauts de grille publiés (`defauts`, `valeurs` vidées pour deux montants lus en un).
+4. `ecrire_document` : écriture de `corpus/…` (`sortie.py`, `markdown.py`) et, dans `controles.json`, ce que la production a mesuré (couverture par page et finale, avertissements, corrections, coquilles, règles).
+
+Puis `verification.verifier` relit cette sortie (`lire`, `calculs_internes`) : contrôles déterministes (`controles.py`), contrôles de collection (`parseur.controles`), signalements et statut (`admission.statut`), en-tête de `texte.md` et octets de `plan.json` (`markdown.reecrire_entete`). Un contrôle ne lit que ce qui est publié ; ce qui lui manque est une donnée à publier par la production.
 
 Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque collection touchée (`continuite-collection`, `rapprochement-editions`, `liens`, statut final).
 
@@ -68,7 +80,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Sommaire : reconnaissance, fin de sommaire, liens (`sommaire-cible-ailleurs`, `fin-de-sommaire`, `zero-pas-un-numero-de-page`, numéros collés ou sous le libellé) | `is_toc_page`, `toc_items`, `page_number_rows`, `TRAILING_NUMBER`, `LEADER_ENTRY`, `resolve_links` | `parseur/sommaire.py`, `parseur/page.py`, `parseur/liens.py` |
 | Appels de note non reliés ou `[1]` au corps du texte | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
 | En-tête courant multiligne ou décalage de pagination | `mark_running_header`, `zone`, `page_offset`, `build` | `parseur/zones.py` ; `build.py` |
-| Rendu Markdown (alignement, légende, liens de note, en-tête YAML) | `render_markdown`, `update_frontmatter`, `_table`, `table_caption` | `markdown.py` |
+| Rendu Markdown (alignement, légende, liens de note, en-tête YAML) | `render_markdown`, `update_frontmatter`, `reecrire_entete`, `_table`, `table_caption` | `markdown.py` |
 
 **Intertitres au corps du texte (`parseur/titres.py`, `parseur/source.py`, `parseur/blocs.py`) :**
 - `HeadingStyles.minor_level` reconnaît les intertitres soulignés (`_mark_underlined`), numérotés sur ≥ 2 rangs en italique ou en romain suivi d'une majuscule sans ponctuation finale ni deux-points, ou sur ≥ 3 rangs en romain, au corps principal ou secondaire (`heading_styles`, `others`).
@@ -91,7 +103,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Intitulé sur plusieurs lignes dont la suite (minuscule, une seule cellule écrite, colonne d'intitulé — un code « 05 » ou « 120114 » en tête n'est pas un montant —, sans montant ni « dont »/énumération) est lue comme une rangée de plus : recollée au-dessus (`intitule-recolle`), et descendue sur la rangée des montants quand ils sont sur sa dernière ligne (`intitule-recolle-sur-montants`) ; récapitulatif des objectifs et indicateurs : suite d'intitulé lue comme une rangée à colonne 0 vide (`intitule-objectif-indicateur-recolle`) ; forme ancienne à quatre colonnes (« INDICATEUR » | « OBJECTIF » | numéro | intitulé) ramenée à deux | `recolle_intitules`, `objectives_rows`, `_objectifs_quatre_colonnes`, `make_table` (`coupe` : `parseur/texte.py`) | `parseur/tableaux.py` |
 | Unités (`unite-coupee-en-cellules`) et notes de tableau | `UNIT`, `attach_units`, `set_unit`, `set_notes`, `attach_table_notes` | `parseur/tableaux.py`, `parseur/recollement.py` |
 | Tableau sur plusieurs pages ou légende répétée | `merge_tables_across_pages`, `is_continuation_row`, `repeated_caption` | `parseur/recollement.py`, `parseur/tableaux.py` |
-| Valeurs numériques et points de milliers (`milliers-points-du-tableau`) | `table_values` ; `milliers_points`, `value` | `controles.py` ; `structure.py` |
+| Valeurs numériques et points de milliers (`milliers-points-du-tableau`) | `table_values`, `milliers_points`, `value` | `structure.py` |
 
 ### Structure logique des tableaux et schémas de famille
 
@@ -124,6 +136,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Passe de collection (`continuite-collection`, `rapprochement-editions`, `CHAMPS_STABLES`, `declassed_codes`) | `rapprochements.py`, `collection/vm_t2/coherence.py` |
 | Coquilles d'office (`appliquer`, `row_path`, `coquilles`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/coherence.py`, `collection/vm_t2/champs.py` |
 | Seuils d'admission (`SEUILS`, `NON_BLOQUANTS`, `statut`, `au_dessus`) et signalements (`signaler`, `signalements`, `reconnus`) | `admission.py`, `signalements.py` |
+| Nœud vérification (`verifier`, `lire`, `calculs_internes`, `lignes_pdf`) ; empreintes des nœuds (`empreinte_build`, `a_construire`) | `verification.py`, `cache.py` |
 | Outils CLI (`page`, `diff-corpus`, `regles`, `ingerer`, `build`, `resume`, `corriger`) | `outils.py`, `__main__.py` |
 
 **Lectures de `totaux-tableaux` (`calculs` dans `totaux.py`, contrôle dans `controles.py`) :**

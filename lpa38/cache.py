@@ -1,9 +1,14 @@
-"""Caches locaux de construction : extraction PDF (`.cache/extraction/`) et empreintes de build (`.cache/build-empreintes.json`)."""
+"""Caches locaux de construction : extraction PDF (`.cache/extraction/`) et empreintes de build (`.cache/build-empreintes.json`).
+
+Un document passe par trois nœuds : extraction (cache `.cache/extraction/`), production (`corpus/` sans statut)
+et vérification (contrôles et statut, sur `corpus/`). Chacun a son empreinte : un changement du code des
+contrôles ou d'un signalement ne rejoue que la vérification."""
 
 import hashlib
 import json
 import os
 import pickle
+import re
 import sys
 
 import pymupdf
@@ -11,24 +16,30 @@ import pymupdf
 from . import __version__, collection, corrections, depot, signalements
 
 EXTRACTION_CACHE_VERSION = 1
-BUILD_EMPREINTE_VERSION = 1
+BUILD_EMPREINTE_VERSION = 2
 
 SORTIES_REQUISES = ("document.json", "blocs.jsonl", "controles.json")
 
-MODULES_BUILD = (
+# Production : extraction, surcouches, structure, écriture de `corpus/`. Aucun de ces modules n'importe ceux de
+# la vérification (`build.py`, qui enchaîne les nœuds, et `cache.py` exceptés).
+MODULES_PRODUCTION = (
     "build.py",
     "totaux.py",
     "structure.py",
-    "controles.py",
     "coquilles.py",
     "corrections.py",
-    "signalements.py",
-    "admission.py",
     "schemas.py",
     "markdown.py",
     "sortie.py",
-    "rapprochements.py",
     "cache.py",
+)
+# Vérification : contrôles, signalements, statut et passe de collection, sur la sortie déjà produite.
+MODULES_VERIFICATION = (
+    "verification.py",
+    "controles.py",
+    "admission.py",
+    "signalements.py",
+    "rapprochements.py",
 )
 
 
@@ -75,11 +86,11 @@ def empreinte_parseur(parser):
     return _hash_fichiers(files, pkg)
 
 
-def empreinte_code_build(parser):
-    """Empreinte SHA-256 de tous les modules `lpa38/` en jeu lors du build d'un document."""
+def empreinte_code(modules, parser):
+    """Empreinte SHA-256 des `modules` de `lpa38/`, du parseur générique et de celui de la collection (les
+    contrôles d'une collection vivent dans son parseur)."""
     pkg = os.path.dirname(os.path.abspath(__file__))
-    files = [os.path.join(pkg, m) for m in MODULES_BUILD]
-    files += _fichiers_parseur_generique(pkg) + _fichiers_collection(parser)
+    files = [os.path.join(pkg, m) for m in modules] + _fichiers_parseur_generique(pkg) + _fichiers_collection(parser)
     return _hash_fichiers(files, pkg)
 
 
@@ -114,9 +125,10 @@ def sauver_extraction(path, data, doc_id):
     with open(tmp, "wb") as f:
         pickle.dump(data, f, protocol=pickle.HIGHEST_PROTOCOL)
     os.replace(tmp, path)
-    prefix = f"{doc_id}-"
+    # les autres extractions de ce document seulement : « plf-2020-x-<clé>.pkl », pas « plf-2020-x-bis-<clé>.pkl »
+    propre = re.compile(re.escape(doc_id) + r"-[0-9a-f]{24}\.pkl")
     for fn in os.listdir(d):
-        if fn.startswith(prefix) and fn.endswith(".pkl") and os.path.join(d, fn) != path:
+        if propre.fullmatch(fn) and os.path.join(d, fn) != path:
             try:
                 os.remove(os.path.join(d, fn))
             except OSError:
@@ -149,35 +161,36 @@ def _hash_fichier_optionnel(path):
 
 
 def empreinte_build(entry, root, memo=None):
-    """Empreinte SHA-256 complète des entrées d'un document, ou None si le PDF source est absent."""
+    """Empreintes SHA-256 `{"production": …, "verification": …}` d'un document, ou None si le PDF source est
+    absent. Celle de la vérification contient celle de la production : produire, c'est aussi revérifier."""
     src = depot.source_path(root, entry["fichier_local"])
     if not os.path.isfile(src):
         return None
-    parseur_nom = entry.get("parseur") or ""
-    if memo is not None and ("code", parseur_nom) in memo:
-        code_sha = memo[("code", parseur_nom)]
-    else:
-        code_sha = empreinte_code_build(collection.get(entry.get("parseur")))
-        if memo is not None:
-            memo[("code", parseur_nom)] = code_sha
-    if memo is not None and ("schemas", parseur_nom) in memo:
-        schemas_sha = memo[("schemas", parseur_nom)]
-    else:
-        schemas_sha = empreinte_schemas(entry.get("parseur"), root)
-        if memo is not None:
-            memo[("schemas", parseur_nom)] = schemas_sha
-    payload = json.dumps({
+    memo = {} if memo is None else memo
+    nom = entry.get("parseur") or ""
+    if ("code", nom) not in memo:
+        parser = collection.get(entry.get("parseur"))
+        memo[("code", nom)] = (empreinte_code(MODULES_PRODUCTION, parser),
+                               empreinte_code(MODULES_VERIFICATION, parser),
+                               empreinte_schemas(entry.get("parseur"), root))
+    code_prod, code_verif, schemas_sha = memo[("code", nom)]
+    h = lambda d: hashlib.sha256(json.dumps(d, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
+    production = h({
         "v": BUILD_EMPREINTE_VERSION,
         "version": __version__,
         "pymupdf": pymupdf.VersionBind,
         "pdf": depot.sha256(src),
         "catalogue": entry,
         "corrections": _hash_fichier_optionnel(corrections.path_for(entry["id"], root)),
-        "signalements": _hash_fichier_optionnel(signalements.path_for(entry["id"], root)),
         "schemas": schemas_sha,
-        "code": code_sha,
-    }, sort_keys=True, ensure_ascii=False).encode("utf-8")
-    return hashlib.sha256(payload).hexdigest()
+        "code": code_prod,
+    })
+    verification = h({
+        "production": production,
+        "signalements": _hash_fichier_optionnel(signalements.path_for(entry["id"], root)),
+        "code": code_verif,
+    })
+    return {"production": production, "verification": verification}
 
 
 def chemin_empreintes(root):
@@ -216,17 +229,23 @@ def sortie_presente(entry, root):
 
 
 def a_construire(ids, cat, root, forcer=False):
-    """Sépare `ids` en `(jobs, sautes, empreintes)` selon `.cache/build-empreintes.json` et `corpus/`."""
+    """Sépare `ids` selon `.cache/build-empreintes.json` et `corpus/` : `(jobs, verifier_seul, sautes, empreintes)`.
+    `jobs` : les entrées à traiter ; `verifier_seul` : les identifiants de `jobs` dont la production n'a pas
+    changé, à seulement revérifier."""
     forcer = forcer or bool(os.environ.get("LPA38_SANS_CACHE"))
     connues = {} if forcer else charger_empreintes(root)
-    jobs, sautes, empr, memo = [], [], {}, {}
+    jobs, verifier_seul, sautes, empr, memo = [], set(), [], {}, {}
     for i in ids:
         entry = cat[i]
         fp = empreinte_build(entry, root, memo=memo)
-        if not forcer and fp and connues.get(i) == fp and sortie_presente(entry, root):
+        avant = connues.get(i) if isinstance(connues.get(i), dict) else {}
+        present = sortie_presente(entry, root)
+        if fp and present and avant == fp:
             sautes.append(i)
-        else:
-            jobs.append(entry)
-            if fp:
-                empr[i] = fp
-    return jobs, sautes, empr
+            continue
+        jobs.append(entry)
+        if fp and present and avant.get("production") == fp["production"]:
+            verifier_seul.add(i)
+        if fp:
+            empr[i] = fp
+    return jobs, verifier_seul, sautes, empr

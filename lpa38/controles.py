@@ -78,8 +78,9 @@ def totaux_tableaux(blocks, known=()):
                      "somme": round(s, 3), "termes": n, "lecture": c["lecture"],
                      "rangees": [t[1] if t[0] == k else f"{tables[t[0]]['id']}:{t[1]}" for t in c["termes"]]}
                 e["forme"] = forme_ecart(e, b["tableau"])
-                cells = [cl for t in [(k, c["rangee"])] + c["termes"] for cl in tables[t[0]]["tableau"]["lignes"][t[1]]]
-                defaut = any(getattr(cl, "defaut", None) for cl in cells)
+                # une cellule du total ou d'un terme publiée dans `defauts` (invariant de l'extraction violé)
+                defaut = any(t[1] in {d[0] for d in tables[t[0]]["tableau"].get("defauts", ())}
+                             for t in [(k, c["rangee"])] + c["termes"])
                 e["cause"] = "source" if not defaut and e["forme"] in SOURCE_PROBABLE else "structure"
                 ecarts.append(e)
     # Un total faux dans la source (on ne corrige pas le fond) se reconnaît par un signalement `source` :
