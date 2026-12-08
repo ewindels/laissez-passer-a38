@@ -9,12 +9,14 @@ import time
 from .parseur import source
 
 
-# Mesuré : un document construit occupe jusqu'à ~1,6 Go ; une aide qui calcule ses pages hors cache,
-# ~300 Mo à elle (le reste est partagé avec le document, qui attend pendant ce temps, encore léger).
-MO_DOCUMENT, MO_AIDE = 2000, 400
+# Mesuré : un document dont les tableaux PyMuPDF sont à calculer occupe, avec ses aides, jusqu'à ~1,9 Go ; une
+# aide, ~300 Mo à elle (le reste est partagé avec le document, qui attend pendant ce temps, encore léger). Un
+# document dont les tableaux sont en cache (`source.tableaux_en_cache`) n'a pas d'aide : 371 Mo au plus pour un
+# PDF de 800 pages, extraction comprise, et autant après plusieurs documents dans le même processus.
+MO_DOCUMENT, MO_AIDE, MO_DOCUMENT_EN_CACHE = 2000, 400, 600
 
 
-def processus_max():
+def processus_max(mo_document=MO_DOCUMENT):
     """Documents construits à la fois : les cœurs, bornés par la mémoire disponible (au-delà, le noyau
     tue un processus). `LPA38_PROCESSUS` impose le nombre."""
     if os.environ.get("LPA38_PROCESSUS"):
@@ -24,7 +26,7 @@ def processus_max():
             ko = int(next(l for l in f if l.startswith("MemAvailable:")).split()[1])
     except (OSError, ValueError, StopIteration):
         return os.cpu_count() or 1
-    return max(1, min(os.cpu_count() or 1, ko // 1024 // MO_DOCUMENT))
+    return max(1, min(os.cpu_count() or 1, ko // 1024 // mo_document))
 
 
 def aides(n):
@@ -40,12 +42,13 @@ def _un(fn, job, *args):
         source.oublier()
 
 
-def construire(fn, jobs, *args, t0=None):
-    """`fn(job, *args)` pour chaque job, dans `processus_max()` processus au plus ; résultats dans
-    l'ordre des jobs. Si le noyau tue un processus (mémoire épuisée), ce qui est fini est gardé et le reste
-    repasse un document à la fois. La progression ne s'affiche que sur un terminal."""
+def construire(fn, jobs, *args, t0=None, legers=False):
+    """`fn(job, *args)` pour chaque job, dans `processus_max()` processus au plus (`legers` : aucun job n'a de
+    tableaux PyMuPDF à calculer) ; résultats dans l'ordre des jobs. Si le noyau tue un processus (mémoire
+    épuisée), ce qui est fini est gardé et le reste repasse un document à la fois. La progression ne s'affiche
+    que sur un terminal."""
     t0, results = t0 or time.time(), [None] * len(jobs)
-    n = max(1, min(len(jobs), processus_max()))
+    n = max(1, min(len(jobs), processus_max(MO_DOCUMENT_EN_CACHE if legers else MO_DOCUMENT)))
     source.WORKERS = aides(n)
     while reste := [k for k, r in enumerate(results) if r is None]:
         casse = None

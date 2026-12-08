@@ -30,6 +30,11 @@ class _Pool:
         return fut
 
 
+class _PoolSync(_Pool):
+    def __init__(self, n, **k):
+        self.casse = False
+
+
 class TestConstruireEnParallele(unittest.TestCase):
     def test_processus_tue_le_reste_repasse_un_a_la_fois(self):
         _Pool.ouverts = 0
@@ -50,6 +55,20 @@ class TestConstruireEnParallele(unittest.TestCase):
              mock.patch.object(parallele.source, "_DISK", {}):
             parallele._un(lambda j: tables.update({(j, 0): []}) or traits.update({(j, 0): []}), "doc")
             self.assertEqual((tables, traits), ({}, {}))
+
+    def test_budget_leger_quand_les_tableaux_sont_en_cache(self):
+        """Tableaux PyMuPDF en cache : ni aide ni calcul de tableau, un document tient en 600 Mo au lieu de 2 Go."""
+        meminfo = io.StringIO("MemTotal: 8000000 kB\nMemAvailable: 5000000 kB\n")
+        with mock.patch.object(parallele.os, "cpu_count", return_value=12), \
+             mock.patch("builtins.open", side_effect=lambda *a, **k: io.StringIO(meminfo.getvalue())):
+            self.assertEqual(parallele.processus_max(), 2)
+            self.assertEqual(parallele.processus_max(parallele.MO_DOCUMENT_EN_CACHE), 8)
+        vus = []
+        with mock.patch.object(parallele, "processus_max", side_effect=lambda mo: vus.append(mo) or 1), \
+             mock.patch.object(parallele.concurrent.futures, "ProcessPoolExecutor", _PoolSync):
+            parallele.construire(lambda j: j, [{"id": "a"}], legers=True)
+            parallele.construire(lambda j: j, [{"id": "a"}])
+        self.assertEqual(vus, [parallele.MO_DOCUMENT_EN_CACHE, parallele.MO_DOCUMENT])
 
     def test_aides_dans_la_memoire_du_document(self):
         with mock.patch.object(parallele.os, "cpu_count", return_value=12):

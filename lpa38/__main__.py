@@ -142,7 +142,8 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
     sur les collections touchées. Rend {doc-id: (statut avant, statut après)}."""
     t0 = time.time()
     jobs, verifier_seul, sautes, empr = cache.a_construire(ids, cat, ROOT, forcer=forcer or sans_cache)
-    results = parallele.construire(_build_one, jobs, sans_cache, frozenset(verifier_seul), t0=t0)
+    legers = all(source.tableaux_en_cache(depot.source_path(ROOT, e["fichier_local"])) for e in jobs)
+    results = parallele.construire(_build_one, jobs, sans_cache, frozenset(verifier_seul), t0=t0, legers=legers)
     statuts, cols_maj = {}, {j["collection"] for j in jobs}
     for col in sorted({cat[i]["collection"] for i in ids}):
         col_entries = [e for e in cat.values() if e["collection"] == col]

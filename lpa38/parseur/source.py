@@ -262,13 +262,22 @@ class CachedTable:
                 "rows": t.extract()}
 
 
+def _chemin_disque(pdf):
+    return os.path.join(CACHE_DIR, f"{sha256(pdf)[:20]}-pymupdf{pymupdf.VersionBind}-v{TABLES_CACHE_VERSION}.json")
+
+
+def tableaux_en_cache(pdf):
+    """Les tableaux PyMuPDF du PDF `pdf` sont-ils déjà sur disque ? Sa construction n'appelle alors pas d'aide
+    (`prefetch_tables`) et reste légère en mémoire (`parallele.MO_DOCUMENT_EN_CACHE`)."""
+    return not os.environ.get("LPA38_SANS_CACHE") and os.path.isfile(pdf) and os.path.exists(_chemin_disque(pdf))
+
+
 def _disk(doc):
     if os.environ.get("LPA38_SANS_CACHE"):
         return None
     name = doc.name
     if name not in _DISK:
-        key = f"{sha256(name)[:20]}-pymupdf{pymupdf.VersionBind}-v{TABLES_CACHE_VERSION}.json"
-        path = os.path.join(CACHE_DIR, key)
+        path = _chemin_disque(name)
         data = {}
         if os.path.exists(path):
             try:
