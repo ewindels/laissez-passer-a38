@@ -201,10 +201,6 @@ def passe(entries, root, load):
         ctl.update(continuite=cont, rapprochements=rap)
         with open(os.path.join(out, "controles.json"), "w") as f:
             json.dump(ctl, f, ensure_ascii=False, indent=1)
-        md = os.path.join(out, "texte.md")
-        with open(md) as f:
-            text = f.read()
-        with open(md, "w") as f:
-            f.write(markdown.update_frontmatter(text, meta))
+        markdown.reecrire_entete(out, meta)
         res[e["id"]] = (avant, statut)
     return res

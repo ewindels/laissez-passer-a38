@@ -1,6 +1,7 @@
 """Vue Markdown d'un document, générée depuis ses blocs."""
 
 import json
+import os
 
 # Italique en « _ » : un « * » collé à un « ** » donne « *** », que les lecteurs Markdown comprennent mal.
 MD = {"gras": ("**", "**"), "italique": ("_", "_"), "exposant": ("<sup>", "</sup>")}
@@ -131,6 +132,26 @@ def update_frontmatter(text, meta):
         if end != -1:
             return frontmatter(meta) + text[end + 4:]
     return frontmatter(meta) + "\n\n" + text
+
+
+def reecrire_entete(out, meta):
+    """Réécrit l'en-tête YAML de `out/texte.md` à partir de `meta` (le statut a changé) et décale d'autant les
+    octets de `plan.json` (`octets_md`, `octets` des sections) : ils restent des positions justes dans le texte."""
+    md_path, plan_path = os.path.join(out, "texte.md"), os.path.join(out, "plan.json")
+    with open(md_path) as f:
+        avant = f.read()
+    md = update_frontmatter(avant, meta)
+    with open(md_path, "w") as f:
+        f.write(md)
+    with open(plan_path) as f:
+        plan = json.load(f)
+    taille = len(md.encode("utf-8"))
+    decalage = taille - len(avant.encode("utf-8"))
+    plan["octets_md"] = taille
+    for s in plan["sections"]:
+        s["octets"] = [s["octets"][0] + decalage, s["octets"][1] + decalage]
+    with open(plan_path, "w") as f:
+        json.dump(plan, f, ensure_ascii=False, indent=1)
 
 
 def render_markdown(meta, blocks, records=()):
