@@ -21,7 +21,7 @@ GRID_MAX_GAP = 120.0         # au-delà, deux filets ne bornent pas une même ra
 GROUP_ROW_MAX_HEIGHT = 30.0
 GRID_MAX_MERGE = 2.0         # au plus, en moyenne, rangées PyMuPDF fondues en une rangée refaite
 SNAP_MAX = 4.0               # au plus, écart entre une séparation PyMuPDF et le filet vertical recalé
-BAR_ROW_MAX = 60.0           # hauteur maximale d'une rangée entre un bandeau d'en-tête et le premier filet
+BAR_ROW_MAX = 110.0          # hauteur maximale d'une bande (une ou plusieurs rangées sans filet) entre un bandeau d'en-tête et le premier filet
 RULE_MAX_GAP = 120.0         # au-delà, deux filets n'appartiennent pas au même tableau
 
 
