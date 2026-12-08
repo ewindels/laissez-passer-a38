@@ -33,6 +33,8 @@ Si tous les documents finissent `conforme` ou `admis`, passe directement à l'é
 
 Pour `totaux-tableaux`, seuls les écarts de cause `structure` forment un groupe : les écarts de cause `source` restent `brut` pour la revue de collection.
 
+**Un contrôle n'est pas une cause.** Un groupe qui couvre plusieurs collections mêle souvent des causes différentes : trie-le d'abord. Un seul agent en lecture seule (`subagent_type: "general-purpose"`) compare au PDF 20 à 30 cas pris dans plusieurs collections et éditions, nomme les causes et, pour chacune, un critère qui range automatiquement tous les cas ; le tri va dans le scratchpad, pas dans le dépôt. Chaque cause devient alors un groupe, du plus gros au plus petit. Un groupe d'une seule collection part directement.
+
 Pour chaque groupe, lance **un** sous-agent neuf (`subagent_type: "metteur-au-point"`), au premier plan, **l'un après l'autre** (jamais en parallèle, et ne reprends jamais un agent avec SendMessage). Il applique la règle de partage correction/parseur de `AGENTS.md`, relit `diff-corpus` et signale le reste.
 
 Après chaque agent, accepte son travail puis reconstruis les documents encore `brut` :
