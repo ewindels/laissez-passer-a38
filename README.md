@@ -37,7 +37,7 @@ python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m http.server 8038 --bind 127.0.0.1 --directory dist/site
 ```
 
-Les documents à construire sont décrits dans `catalogue.json`. Les PDF sources sont attendus dans `archive/` (non versionné, synchronisable via `lpa38 sync`).
+Les documents à construire sont décrits dans `catalogue.json`. Les sources (PDF officiels) sont attendues dans `archive/` (non versionné, synchronisable via `lpa38 sync`). Un document publié = sa source, publiée une fois et jamais copiée, + ses dérivés (`corpus/`, `series/`, site), qui la lient (`docs/format.md`, section 2).
 
 ## Vérifier et corriger
 
