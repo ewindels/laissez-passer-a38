@@ -5,7 +5,7 @@ import re
 from .blocs import continues, merge_into
 from .modele import joindre
 from .pipeline import compte
-from .tableaux import is_continuation_row, merge_header, set_notes
+from .tableaux import is_continuation_row, is_value, merge_header, set_notes
 from .texte import join_lines, squash
 
 
@@ -133,8 +133,11 @@ def merge_tables_across_pages(prev_items, items):
                 compte("super-entete-non-repete")
                 break
     if ct["en_tetes"] and not same_head:
-        # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un.
-        if not is_continuation_row(ct["en_tetes"][0]):
+        # Un « en-tête » qui commence par la fin d'une cellule de la page précédente n'en est pas un,
+        # sauf s'il est suivi d'une rangée de libellés qui remplit toutes les colonnes (nouveau
+        # tableau à sur-titre centré : « Dépenses de l'opérateur » puis « Destination | Personnel… »).
+        full_head = lambda r: len(r) > 2 and all(c and not is_value(c) for c in r)
+        if not is_continuation_row(ct["en_tetes"][0]) or any(full_head(r) for r in ct["en_tetes"][1:]):
             if saved is not None:
                 (pt["en_tetes"], pt["lignes"], pt["colonnes"]), (ct["en_tetes"], ct["lignes"], ct["colonnes"]) = saved
             return items

@@ -792,6 +792,25 @@ class TestDeuxColonnes(unittest.TestCase):
 
 
 class TestRecollementEtTotaux(unittest.TestCase):
+    def test_sur_titre_suivi_d_un_entete_complet_ouvre_un_tableau(self):
+        """Un sur-titre centré (« Dépenses de l'opérateur ») suivi d'une rangée de libellés qui
+        remplit toutes les colonnes est l'en-tête d'un nouveau tableau, pas la suite d'une cellule."""
+        from lpa38.parseur.recollement import merge_tables_across_pages
+
+        prev = [{"type": "tableau", "page": 1, "bbox": [50, 600, 530, 750], "tableau": {
+            "colonnes": ["Subventions", "Autres", "Fiscales", "Propres", "Total"],
+            "en_tetes": [["Subventions", "Autres", "Fiscales", "Propres", "Total"]],
+            "lignes": [["545 896", "185 856", "0", "6 586", "738 338"]],
+        }}]
+        cur = [{"type": "tableau", "page": 2, "bbox": [50, 88, 530, 200], "tableau": {
+            "colonnes": ["Destination", "Dépenses Personnel", "Fonctionnement", "Investissement", "Total"],
+            "en_tetes": [["", "Dépenses", "", "", ""],
+                         ["Destination", "Personnel", "Fonctionnement", "Investissement", "Total"]],
+            "lignes": [["Total", "6 982", "731 156", "200", "738 338"]],
+        }}]
+        self.assertEqual(len(merge_tables_across_pages(prev, cur)), 1)
+        self.assertEqual(prev[0]["tableau"]["lignes"][0][1], "185 856")
+
     def test_recollement_legende_et_super_entete(self):
         """Recollement multipage : légende de colonne lue en ligne 0 sur la page précédente,
         super-en-tête (AE/CP) non répété sur la suite, ou super-en-tête décalé d'une colonne."""
