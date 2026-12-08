@@ -6,6 +6,7 @@ Les formules de totaux (`calculs`, `somme`, `retombe`) vivent dans `totaux.py`.
 import re
 
 from .parseur.modele import morceaux
+from .parseur.pipeline import compte
 from .parseur.tableaux import is_unit, unit_label
 from .parseur.texte import NUM_FR as NUM, NUM_POINT, NUM_POINTS, join_lines, parse_nombre
 
@@ -17,6 +18,7 @@ LEGENDE = re.compile(r"(?i)pr[ée]vision|consommation")  # la légende des ligne
 DONT = re.compile(r"(?i)^(?:[-–—•(]\s*)?dont\b")
 DASH_SUB = re.compile(r"^[-–—•]\s*\S")
 ANNEE = re.compile(r"^(?:19|20)\d\d$")
+CODE_HEADER = re.compile(r"(?i)^num[ée]ro")
 ANNEE_ESP = re.compile(r"^2[   ]0[0-3]\d$")
 DIFFERENCE = re.compile(r"(?i)^[ée]carts?\s*[:(]")  # rangée de différence (« Écart (d-c) ») : ni un total, ni un terme
 RAPPORTE = re.compile(r"(?i)\bconstat[ée]e?s?\b")  # « Total dépense constatée INDI » : un chiffre rapporté, pas une somme
@@ -45,6 +47,33 @@ def milliers_points(t):
     if any(DECIMALE.match(c) for c in cells):
         return False
     return any(NUM_POINTS.match(c) for c in cells) or bool(MONNAIE.search(t.get("unite") or ""))
+
+
+def table_values(t):
+    """`valeurs` d'un tableau : la valeur numérique de chaque cellule, ou None.
+
+    Une cellule est un nombre si elle n'est faite que d'un nombre (« 1 289 », « 6589 », « -0,5 »).
+    Un code (colonne « Numéro… », ou nombre à zéro de tête comme « 040101 ») n'est pas un nombre :
+    il garde son zéro dans `lignes`. « nc », « ε », « - », un pourcentage, du texte : None. Un seul groupe
+    après un point (« 340.289 ») n'est lu en milliers que si le tableau sépare ainsi les milliers
+    (`milliers_points`).
+    """
+    code_cols = {j for j, c in enumerate(t.get("colonnes") or []) if CODE_HEADER.match(c or "")}
+    points = milliers_points(t)
+    out = []
+    for r in t["lignes"]:
+        row = []
+        for j, c in enumerate(r):
+            s = (c or "").strip()
+            if j in code_cols or re.match(r"^0\d", s):
+                row.append(None)
+                continue
+            v = value(s, points)
+            if points and v is not None and NUM_POINT.match(s):
+                compte("milliers-points-du-tableau")
+            row.append(int(v) if v is not None and v.is_integer() and "," not in s else v)
+        out.append(row)
+    return out
 
 
 def lisible(cell, points=False):

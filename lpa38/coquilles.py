@@ -26,7 +26,7 @@ ambiguïté, pour que la correction survive à un changement du nombre de rangé
 
 import re
 
-from . import controles, corrections
+from . import corrections, structure
 
 TEXT_RULES = [
     ("oe", re.compile(r"[ſ¿](?=u[a-zà-ÿ])"), "œ",
@@ -57,7 +57,7 @@ def find(blocks, records, extra=None):
             for i, r in enumerate(rows):
                 for j, c in enumerate(r):
                     for kind, rx, repl, motif in TEXT_RULES:
-                        if c and rx.search(c) and controles.value(c) is None:
+                        if c and rx.search(c) and structure.value(c) is None:
                             props.append({"type": kind, "bloc": b["id"], "champ": row_path(rows, i, j),
                                           "avant": c, "apres": rx.sub(repl, c), "motif": motif})
         elif b.get("champs"):
@@ -65,7 +65,7 @@ def find(blocks, records, extra=None):
             for i, c in enumerate(b["champs"]):
                 v = c.get("valeur")
                 for kind, rx, repl, motif in TEXT_RULES:
-                    if isinstance(v, str) and rx.search(v) and controles.value(v) is None:
+                    if isinstance(v, str) and rx.search(v) and structure.value(v) is None:
                         props.append({"type": kind, "bloc": b["id"], "champ": f"champs[{i}].valeur",
                                       "avant": v, "apres": rx.sub(repl, v), "motif": motif})
                         break

@@ -190,7 +190,7 @@ def structurer_tableaux(blocks, records, warnings, entry, root, parser):
     """Étape 3 : valeurs, totaux, structure logique, schémas de famille et enregistrements tirés des blocs."""
     tables = [b for b in blocks if b["type"] == "tableau"]
     for b in tables:
-        b["tableau"]["valeurs"] = controles.table_values(b["tableau"])
+        b["tableau"]["valeurs"] = structure.table_values(b["tableau"])
     exclure = getattr(parser, "exclure_colonne_total", None)
     for k, b in enumerate(tables):
         b["calculs"] = totaux.calculs(tables, k, exclure_colonne=exclure)

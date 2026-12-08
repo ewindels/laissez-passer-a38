@@ -53,7 +53,7 @@ def index(famille):
 
 def cellule(t, i, j):
     """Ce que vaut la cellule (i, j) du tableau `t` : (valeur, état, texte imprimé). La valeur est celle de
-    `valeurs` (`controles.table_values`) ; un nombre suivi d'un appel de note (« 84,8* ») vaut ce nombre, comme un
+    `valeurs` (`structure.table_values`) ; un nombre suivi d'un appel de note (« 84,8* ») vaut ce nombre, comme un
     libellé se lit sans le sien (`libelle`). Sans nombre, l'état est celui des observations (`nc`, `nd`,
     `neant` : `structure.ETATS`), sinon `autre` ; pour un nombre, None ; pour une cellule vide, `vide`."""
     r = t["lignes"][i]
