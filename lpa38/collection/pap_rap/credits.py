@@ -18,7 +18,10 @@ PROG = re.compile(r"programme\s*(?:n\s*°?\s*)?(\d{3})\b", re.I)
 MONTANT = re.compile(r"\d{1,3}(?:\.\d{3})+|\d{1,3}(?:[ \u00a0]\d{3})+")
 ROLES_HORS = ("groupe", "entete", "suite", "dont", "ecart")
 
+# « Total des crédits prévus en LFI * » (RAP depuis 2019) est hors fonds de concours, même sous « Total y.c.
+# FdC et AdP » : la rangée fixe sa référence, que la colonne ne remplace pas (schemas.dimensions).
 _TOTAUX_RAP = {
+    r"prevus en lfi\s*\*": {"phase": "vote", "reference": "lfi", "reference_vote": "lfi"},
     "prevu": {"phase": "vote", "reference": "lfi"},
     "consomme": {"phase": "execute", "reference": "execution"},
     "ouvert": None,
