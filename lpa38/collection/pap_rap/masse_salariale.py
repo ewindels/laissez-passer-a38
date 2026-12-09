@@ -15,9 +15,10 @@ HORS_TEXTE = ("entete-page", "pied-page")
 _PAIRE = re.compile(r"\s*(.*?\S)\s+(-?\s?\d{1,3}(?:[\s\u00a0\u202f]\d{3})*,\d+)(?=\s|$)")
 SOCLE = re.compile(r"^Socle\b", re.I)
 TOTAL = re.compile(r"^Total\b", re.I)
-FACTEUR = re.compile(r"^(Impact du sch[ée]ma d.emplois?|Mesures cat[ée]gorielles|Mesures g[ée]n[ée]rales|GVT solde"
+_COLLE = r"^(?:(?:[–-]\s*)?Autres\s+|Mesures bas salaires\s+)?"  # libellé d'un détail recollé devant le facteur suivant
+FACTEUR = re.compile(_COLLE + r"(Impact du sch[ée]ma d.emplois?|Mesures cat[ée]gorielles|Mesures g[ée]n[ée]rales|GVT solde"
                      r"|Rebasage de d[ée]penses|Autres variations des d)", re.I)
-DANS_AUTRES = re.compile(r"^(D[ée]basage|Rebasage de d[ée]penses|Autres variations)", re.I)  # « Autres » y est un détail
+DANS_AUTRES = re.compile(_COLLE + r"(D[ée]basage|Rebasage de d[ée]penses|Autres variations)", re.I)  # « Autres » y est un détail
 
 
 def _titre(t):
