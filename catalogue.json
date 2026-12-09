@@ -1622,8 +1622,7 @@
         "texte_integral": true
       },
       "parseur": "",
-      "a_completer": [],
-      "repere": true
+      "a_completer": []
     },
     {
       "id": "plf-2027-pap-recherche",
@@ -23715,7 +23714,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plr-2020-rap-administration-generale-et-territoriale-de-l-etat",
