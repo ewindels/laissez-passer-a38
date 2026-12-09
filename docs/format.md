@@ -296,7 +296,7 @@ Un document est `conforme` si tous les contrôles passent, `admis` si ses averti
 | `couverture-finale` | Caractères manquants ou en trop après recollements, sur tout le document. | 0,1 % des caractères |
 | `corrections` | Toutes les corrections manuelles s'appliquent (aucune obsolète ni introuvable). | jamais admis |
 | `signalements` | Chaque cible de signalement existe encore dans la sortie. | jamais admis |
-| `pagination` | Chaque page du PDF a au moins un bloc, est blanche ou est reconnue comme non extractible. | 1 % des pages |
+| `pagination` | Chaque page du PDF a au moins un bloc, est blanche, en image (seul texte : le gabarit ; citée dans le détail) ou reconnue comme non extractible. | 1 % des pages |
 | `ordre-lecture` | Propre aux parseurs de collection (ex. libellé séparé de sa valeur, article en double). | 1 % des fiches |
 | `totaux-tableaux` | Chaque total imprimé retombe sur la somme de ses termes (`calculs`), à ±0,5 unité par terme. Distingue cause `structure` (parseur) et `source` (faute probable du PDF). | 1 % des tableaux |
 | `intertitres-numerotes` | Aucun intertitre numéroté (`n.n`) n'est resté en paragraphe. | 1 % (ou 1 défaut isolé) |

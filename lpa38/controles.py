@@ -177,14 +177,15 @@ def continuite_collection(records, blocks, voisins, prev):
     return check, details
 
 
-def pagination(empty_pages, blank_pages, known=()):
+def pagination(empty_pages, blank_pages, known=(), image_pages=()):
     """Contrôle `pagination` : chaque page du PDF a au moins un bloc.
 
     Une page sans bloc dont le contenu n'est pas extractible (un tableau en image, sans couche
     texte) se reconnaît par un signalement `source` : {"controle": "pagination", "pages": [17, 18],
     "constat": "…"}. Seules les pages listées sont reconnues ; une autre page sans bloc reste un
     avertissement. Une page listée qui a retrouvé des blocs est ignorée, comme tout écart reconnu
-    qui ne correspond plus à rien, et le détail la cite."""
+    qui ne correspond plus à rien, et le détail la cite. Une page en image (seul texte : le gabarit) ne
+    compte pas : le détail la cite, comme les pages blanches."""
     ok_pages = {p for k in known if k.get("controle") == "pagination" for p in k.get("pages", [])}
     reconnues = [p for p in empty_pages if p in ok_pages]
     open_ = [p for p in empty_pages if p not in ok_pages]
@@ -195,6 +196,8 @@ def pagination(empty_pages, blank_pages, known=()):
         parts.append(f"pages sans bloc reconnues (contenu non extrait, absent de la sortie) : {reconnues}")
     if sans_objet:
         parts.append(f"pages reconnues qui ont un bloc (écart sans objet) : {sans_objet}")
+    if image_pages:
+        parts.append(f"pages en image (contenu sans couche texte, absent de la sortie) : {list(image_pages)}")
     if blank_pages:
         parts.append(f"pages blanches dans le PDF : {blank_pages}")
     return {"nom": "pagination", "resultat": "ok" if not open_ else "avertissement", "detail": " ; ".join(parts)}

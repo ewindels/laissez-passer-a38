@@ -96,6 +96,11 @@ def verifier(entry, root, lignes=None):
     pages_with_body |= {s["page"] for b in blocks for s in b.get("suite", [])}
     blank_pages = [c["page"] for c in coverage if c["caracteres"] == 0 or c.get("seulement_entete")]
     empty_pages = [p for p in range(1, page_count + 1) if p not in pages_with_body and p not in blank_pages]
+    # Page dont le seul texte est le gabarit, mais qui porte une image (tableau ou graphique sans couche
+    # texte, l'extraction ne l'a pas dite blanche) : rien n'est perdu à la lecture, le détail la cite.
+    gabarit_seul = {c["page"] for c in coverage if c["caracteres"] and not c["manquants"]}
+    image_pages = [p for p in empty_pages if p in gabarit_seul]
+    empty_pages = [p for p in empty_pages if p not in gabarit_seul]
     sigs = signalements.load(entry["id"], root)
     reconnus = [s for s in sigs if s.get("controle")]
     stale = [r for r in corr_res if r["etat"] != "appliquee"]
@@ -105,7 +110,7 @@ def verifier(entry, root, lignes=None):
                    f"pages sous 99 % : {bad_pages[:20] if bad_pages else 'aucune'}"},
         {"nom": "couverture-finale", "resultat": "ok" if final_missing == 0 and final_extra == 0 else "avertissement",
          "detail": f"après recollements : {final_missing} caractère(s) manquant(s), {final_extra} en trop"},
-        controles.pagination(empty_pages, blank_pages, reconnus),
+        controles.pagination(empty_pages, blank_pages, reconnus, image_pages),
         {"nom": "ordre-lecture", "resultat": "ok" if not warnings else "avertissement",
          "detail": f"{len(records)} fiches lues ; {len(warnings)} avertissement(s)"},
         {"nom": "corrections", "resultat": "ok" if not stale else "avertissement",
