@@ -388,7 +388,7 @@ def calculs(tables, k, exclure_colonne=None):
                 else (lambda x, lim=min(side_cols, default=1): any(DONT.match((c or "").strip()) for c in rows[x][:lim]))
             here = lambda idx: [(k, x) for x in idx]
             keep = lambda x: not TOTAL.match(label(x)) and not INCLUS.search(label(x)) and not RATIO.search(label(x)) \
-                and not DIFFERENCE.match(label(x)) and not is_group(rows[x]) and not is_header(rows[x], cols_titres, points)
+                and not DIFFERENCE.match(label(x)) and not is_group(rows[x]) and not is_header(rows[x][side:], cols_titres[side:], points)  # par volet
             cands = []
             if (formula := _formula_rows(rows, i)) is not None:
                 cands.append(("formule", here(formula), 1))
