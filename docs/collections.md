@@ -37,7 +37,7 @@ Lu **par niveaux** (codes `P178`, `P178-06`, `P178-06-83` ; « Total » vaut `mi
 
 Les colonnes aux en-têtes fondus ou dupliqués (`en-tete-fondu`), les rangées avec montants dans le libellé (`plusieurs-montants`) et les rangées en double (`rangee-double`) sont écartées et consignées dans `famille.ecarts`. Les totaux « Crédits ouverts » n'ont pas de phase dans le schéma et ne sont pas lus.
 
-Champs de `credits-par-action.parquet` : `doc`, `tableau`, `rangee`, `colonne`, `forme`, `exercice`, `phase` (`propose`, `vote`, `execute`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `grandeur` (`ae`, `cp`), `niveau` (`mission`, `programme`, `action`, `sous_action`), `mission`, `programme`, `action`, `sous_action`, `titre` (`T2`, `T3`, `T5`, `T6`, `T7`, `hors-T2`, `total`), `intitule`, `montant`, `etat`, `unite` (`€`).
+Champs de `credits-par-action.parquet` : `doc`, `tableau`, `rangee`, `colonne`, `forme`, `exercice`, `phase` (`propose`, `vote`, `execute`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `grandeur` (`ae`, `cp`), `niveau` (`mission`, `programme`, `action`, `sous_action`), `mission`, `programme`, `action`, `sous_action`, `titre` (`T2`, `T3`, `T4`, `T5`, `T6`, `T7`, `hors-T2`, `total`), `intitule`, `montant`, `etat`, `unite` (`€`).
 
 ### Tableaux récapitulatifs du *Voies et moyens* tome II (4 schémas)
 
@@ -192,7 +192,7 @@ Alimentée par le schéma `recettes-fiscales` et les enregistrements `recette-fi
 
 Série globale pour toutes les collections PAP/RAP (`pap-rap@2006`), alimentée par le schéma `credits-par-action`.
 
-- **Source des points** : `programme-et-action` (missions, programmes, actions ; les sous-actions `NN-MM` des PAP depuis 2023 sont exclues pour rester homogène avec les RAP), complété par `programme-et-titre` (PAP) et `total-mission` (RAP) pour le total de mission, et par un lecteur de secours pour les actions regroupées du PAP 2006. Le détail par titre budgétaire (`titre` : `T2`, `T3`, `T5`, `T6`, `T7`, `hors-T2`) vient d'`action-et-titre`, complété par `premier-euro` en l'absence de présentation par titre ; un point sans `titre` vaut tous titres (ne pas additionner les deux).
+- **Source des points** : `programme-et-action` (missions, programmes, actions ; les sous-actions `NN-MM` des PAP depuis 2023 sont exclues pour rester homogène avec les RAP), complété par `programme-et-titre` (PAP) et `total-mission` (RAP) pour le total de mission, et par un lecteur de secours pour les actions regroupées du PAP 2006. Le détail par titre budgétaire (`titre` : `T2`, `T3`, `T4`, `T5`, `T6`, `T7`, `hors-T2`) vient d'`action-et-titre`, complété par `premier-euro` en l'absence de présentation par titre ; un point sans `titre` vaut tous titres (ne pas additionner les deux).
 - **Clés** : `mission:<slug>`, `programme:PNNN`, `action:PNNN-NN`.
 - **Grandeurs et unité** : `ae` et `cp`, en euros exacts (`€`), `nature` (`prevision` ou `realisation`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `etat` (`chiffre`, `sans-objet`, `autre`).
 - **Référentiel** `referentiels/entites/correspondances-credits-budgetaires.json` : renommages, `changements_perimetre`, `ecarts_reconnus`.

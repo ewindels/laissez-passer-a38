@@ -309,8 +309,9 @@ Un document est `conforme` si tous les contrôles passent, `admis` si ses averti
 | `frontieres` | Une limite de bloc tombe sur une limite de texte : pas de phrase coupée entre deux blocs ou deux rangées (`coupure`), pas de ligne courte sans ponctuation suivie d'une majuscule dans un paragraphe (`cachee`). | non bloquant (cas / blocs de texte + rangées) |
 | `forme-titres` | Un titre n'est pas une phrase (≥ 12 mots finis par `.!?…`) et ne commence pas par une minuscule. | non bloquant (cas / titres) |
 | `gabarit` | Aucun texte court répété à la même hauteur sur ≥ max(5, 5 % des pages) hors `entete-page` (en-tête, pied ou numéro de page dans le corps). | non bloquant (cas / blocs de texte) |
+| `coherence-credits` | (PAP/RAP.) Les crédits lus par le schéma `credits-par-action` tiennent leurs identités : sur une rangée, titres = total (une note « Consommations sur le titre N : x » compte comme un titre) et T2 + hors T2 = total au premier euro ; total LFI ≤ total y.c. FdC ; titre 2 : AE = CP ; un même total lu par deux formes (récapitulatif, par action et titre, premier euro) concorde. Tolérance : ½ grain par terme + 1 €. Chaque cas désigne la cellule et les deux valeurs. | non bloquant (identités cassées / vérifiées) |
 
-**Contrôles non bloquants.** `frontieres`, `forme-titres` et `gabarit` (`admission.NON_BLOQUANTS`) mesurent leurs cas et les listent dans `controles.json` (`lpa38 resume <doc> --controle <nom>`), sans effet sur le statut, en attendant un seuil.
+**Contrôles non bloquants.** `frontieres`, `forme-titres`, `gabarit` et `coherence-credits` (`admission.NON_BLOQUANTS`) mesurent leurs cas et les listent dans `controles.json` (`lpa38 resume <doc> --controle <nom>`), sans effet sur le statut, en attendant un seuil.
 
 **Défaut isolé.** Pour `intertitres-numerotes` et `en-tete-tableaux`, un seul défaut est toujours admis quelle que soit la base.
 
@@ -370,7 +371,7 @@ Tout défaut non réglé, incohérence de la source ou question pour l'humain es
   - `pagination` : `pages` (ex. tableaux en image sans couche texte) ;
   - `totaux-tableaux` : `tableau`, `ligne`, `colonne` (facultatif) ;
   - `rapprochement-editions` : `numero`, `champ` (`"fiche"` pour une fiche absente) ;
-  - `coherence-sommaire` : `numero` ; `couverture-indicateurs` : `tableau`.
+  - `coherence-sommaire` : `numero` ; `couverture-indicateurs`, `coherence-credits` : `tableau`.
 
 ```bash
 python -m lpa38 signaler <doc-id> '{"trouver": "…", "type": "tableau", "nature": "defaut", "etiquette": "tableaux-superposes", "constat": "…"}'

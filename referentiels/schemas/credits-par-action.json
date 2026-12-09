@@ -30,7 +30,7 @@
   },
   "grandeurs": {"ae": "autorisations", "cp": "credits de paiement|credits|paiement"},
   "titres_budgetaires": {
-    "^titre\\s*2\\b": "T2", "^titre\\s*3\\b": "T3", "^titre\\s*5\\b": "T5", "^titre\\s*6\\b": "T6", "^titre\\s*7\\b": "T7",
+    "^titre\\s*2\\b": "T2", "^titre\\s*3\\b": "T3", "^titre\\s*4\\b": "T4", "^titre\\s*5\\b": "T5", "^titre\\s*6\\b": "T6", "^titre\\s*7\\b": "T7",
     "^autres titres": "hors-T2", "^total\\b": "total"
   },
   "references": {"y\\.?\\s*c\\.?\\s*fdc": "lfi-yc-fdc", "hors fdc": "lfi"},
@@ -112,7 +112,7 @@
     ["programme", "string", "le code du programme (« P178 »), clé programme:P178 de la nomenclature budgétaire (Fiscal Data Package : administrative)"],
     ["action", "string", "l'action (« P178-06 »), clé action:P178-06"],
     ["sous_action", "string", "la sous-action (« P178-06-83 »)"],
-    ["titre", "string", "le titre de la dépense (Fiscal Data Package : economic) : T2 (personnel), T3, T5, T6, T7, hors-T2 (« Autres titres »), total (tous titres)"],
+    ["titre", "string", "le titre de la dépense (Fiscal Data Package : economic) : T2 (personnel), T3, T4 (charges de la dette), T5, T6, T7, hors-T2 (« Autres titres »), total (tous titres)"],
     ["intitule", "string", "l'intitulé imprimé de la rangée, sans son code"],
     ["montant", "number", "le montant ; vide quand la cellule dit qu'il manque (Fiscal Data Package : amount)"],
     ["etat", "string", "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"],

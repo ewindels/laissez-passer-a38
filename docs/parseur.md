@@ -15,6 +15,7 @@
 | `pagination` | `page <doc> <n>` sur les pages sans bloc | `mark_running_header`, `page_offset` (`parseur/zones.py`) ; `extraire_pdf` (`parseur/extraction.py`, champ `seulement_entete`) |
 | `ordre-lecture`, `continuite-collection`, `rapprochement-editions` | `resume <doc>… --controle <nom>` | parseur de collection (`collection/<collection>/`) ; passe de collection : `passe` (`rapprochements.py`) |
 | `couverture-indicateurs` | `resume <doc>… --controle couverture-indicateurs` | `couverture` (`collection/pap_rap/__init__.py`) ; `contexte_indicateurs` (`collection/pap_rap/indicateurs.py`) et `referentiels/schemas/indicateurs-performance.json` |
+| `coherence-credits` (non bloquant) | `resume <doc>… --controle coherence-credits`, puis `voir <doc> <tableau>` | contrôle : `coherence_credits` (`collection/pap_rap/coherence.py`) ; cellules lues par `lire_niveaux` (`collection/pap_rap/credits.py`) et `referentiels/schemas/credits-par-action.json` |
 
 ## Organisation
 
@@ -133,7 +134,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Besoin | Où |
 | --- | --- |
 | `totaux-tableaux`, `continuite-collection`, `pagination`, `intertitres-numerotes`, `en-tete-tableaux`, et les contrôles non bloquants `frontieres` (lignes du PDF : `ext["lignes"]`, `extraction.extraire_pdf`), `forme-titres`, `gabarit` | `controles.py` |
-| `coherence-sommaire`, `couverture-indicateurs` | `collection/evaluations_prealables.py`, `series/indicateurs_performance.py` |
+| `coherence-sommaire`, `couverture-indicateurs`, `coherence-credits` | `collection/evaluations_prealables.py`, `collection/pap_rap/` |
 | Passe de collection (`continuite-collection`, `rapprochement-editions`, `CHAMPS_STABLES`, `declassed_codes`) | `rapprochements.py`, `collection/vm_t2/coherence.py` |
 | Coquilles d'office (`appliquer`, `row_path`, `coquilles`) et corrections manuelles (`apply`, report sur fiches, `rederiver`) | `coquilles.py`, `corrections.py`, `collection/vm_t2/coherence.py`, `collection/vm_t2/champs.py` |
 | Seuils d'admission (`SEUILS`, `NON_BLOQUANTS`, `statut`, `au_dessus`) et signalements (`signaler`, `signalements`, `reconnus`) | `admission.py`, `signalements.py` |

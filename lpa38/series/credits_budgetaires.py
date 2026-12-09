@@ -10,7 +10,7 @@ Générique pour toutes les collections utilisant le parseur `pap-rap@2006` (tou
 éditions couvertes, synthèse des contrôles), et une ligne par mission, programme ou action suivi, avec ses
 `etats` (un par édition : intitulé, niveau, mission, programme, action, source) et ses `points` (grandeur
 `ae`/`cp`, année, nature `prevision`/`realisation`, référence, valeur en €, brut, édition, ancre PDF exacte
-`doc-id#pXXX-tYYY`). Un point qui porte `titre` (T2, T3, T5, T6, T7, hors-T2) est le détail par titre budgétaire,
+`doc-id#pXXX-tYYY`). Un point qui porte `titre` (T2, T3, T4, T5, T6, T7, hors-T2) est le détail par titre budgétaire,
 lu dans la présentation du programme par action et titre ; sans `titre`, il vaut tous titres.
 
 Clés (alignées sur `nomenclature-budgetaire.json`, `depenses-fiscales` et `indicateurs-performance`) :
@@ -117,7 +117,7 @@ def _lignes_famille(t, src, phases):
 def _lignes_titres(t, src, phases):
     """Le détail par titre budgétaire d'un tableau lu par action et titre (formes `action-et-titre` et
     `premier-euro`) : une ligne par action, et une pour le total du programme, ses montants titre par titre
-    (`titre` : T2, T3, T5, T6, T7, hors-T2). La colonne du total tous titres n'est pas lue : la récapitulation de
+    (`titre` : T2, T3, T4, T5, T6, T7, hors-T2). La colonne du total tous titres n'est pas lue : la récapitulation de
     la mission le donne déjà."""
     f = t["famille"]
     idx, entites = schemas.index(f), {}
@@ -527,7 +527,8 @@ def ecrire(root, entites, points, etats, meta):
             "sens": "Un point qui porte `titre` est le détail par titre budgétaire d'une action ou d'un programme, lu dans "
                     "la présentation du programme par action et titre ; un point sans `titre` vaut tous titres "
                     "(récapitulation de la mission). Ne pas additionner les deux.",
-            "T2": "Dépenses de personnel", "T3": "Dépenses de fonctionnement", "T5": "Dépenses d'investissement",
+            "T2": "Dépenses de personnel", "T3": "Dépenses de fonctionnement", "T4": "Charges de la dette de l'État",
+            "T5": "Dépenses d'investissement",
             "T6": "Dépenses d'intervention", "T7": "Dépenses d'opérations financières",
             "hors-T2": "Autres titres (tous sauf le titre 2)",
         },

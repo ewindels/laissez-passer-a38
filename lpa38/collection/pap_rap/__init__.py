@@ -9,11 +9,13 @@ nommés.
 
 Contrôle `couverture-indicateurs` : chaque tableau d'indicateur en section performance est rattaché à un
 indicateur (`couverture`, sur le contexte que `indicateurs.contexte_indicateurs` lit autour du tableau).
+Contrôle `coherence-credits` (non bloquant) : les identités des crédits lus par action et titre (`coherence.py`).
 """
 
 import re
 
 from ... import signalements
+from .coherence import coherence_credits
 from .credits import appliquer_credits_par_action
 from .indicateurs import appliquer_indicateurs_performance
 from .masse_salariale import calculs as calculs_tableau, raccorder as raccorder_tableaux  # noqa: F401
@@ -102,5 +104,8 @@ def couverture(blocks, known=()):
 
 def controles(entry, records, blocks, root):
     """Contrôles de la collection PAP/RAP : liste de {controle, cle, details, mesure}."""
-    check, details = couverture(blocks, signalements.reconnus(entry["id"], root))
-    return [{"controle": check, "cle": "indicateurs", "details": details, "mesure": tuple(details["mesure"])}]
+    known = signalements.reconnus(entry["id"], root)
+    check, details = couverture(blocks, known)
+    coh, cas, mesure = coherence_credits(blocks, known)
+    return [{"controle": check, "cle": "indicateurs", "details": details, "mesure": tuple(details["mesure"])},
+            {"controle": coh, "cle": coh["nom"], "details": cas, "mesure": mesure}]

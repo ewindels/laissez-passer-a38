@@ -40,7 +40,7 @@ ISOLE_ADMIS = {"intertitres-numerotes", "en-tete-tableaux"}
 # contrôles de forme mesurés mais pas encore bloquants : leur avertissement se lit dans `lpa38 resume`, avec
 # sa mesure, sans effet sur le statut. Pour les rendre bloquants : leur donner un seuil dans `SEUILS` et les
 # retirer d'ici.
-NON_BLOQUANTS = {"frontieres", "forme-titres", "gabarit"}
+NON_BLOQUANTS = {"frontieres", "forme-titres", "gabarit", "coherence-credits"}
 
 
 def au_dessus(nom, m):
