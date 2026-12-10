@@ -1,0 +1,1 @@
+{"id": 1, "bloc": "p185-t071", "nature": "defaut", "etiquette": "texte-en-double-dans-tableau", "constat": "Rangées mal bornées : chaque cellule « Taux » reprend la fin de la rangée précédente et le début de la suivante (numéros doublés « 730224 730218 »). Même défaut p184 et p186 (908 car. en trop par page).", "auteur": "agent", "date": "2026-12-10"}
