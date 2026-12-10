@@ -44249,6 +44249,1332 @@
         "url_pdf",
         "recupere_le"
       ]
+    },
+    {
+      "id": "plf-2018-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2018",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2018/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2019-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2019",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2019/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2020-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2020",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2020,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2020/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2021-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2021",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2021,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2021/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2022-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2022",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2022,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2022/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2023-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2023",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2023/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2024-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2024",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2024/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2025-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2025",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2025/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2026-projet-de-loi",
+      "collection": "plf/projet-de-loi",
+      "titre": "Projet de loi de finances pour 2026",
+      "sous_titre": "Projet de loi déposé à l'Assemblée nationale",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2026/projet-de-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2016-jaune-formation-professionnelle",
+      "collection": "plf/jaune-formation-professionnelle",
+      "titre": "Formation professionnelle",
+      "sous_titre": "Annexe au projet de loi de finances pour 2016",
+      "emetteur": "gouvernement",
+      "millesime": 2016,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2016/jaune-formation-pro.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2017-jaune-formation-professionnelle",
+      "collection": "plf/jaune-formation-professionnelle",
+      "titre": "Formation professionnelle",
+      "sous_titre": "Annexe au projet de loi de finances pour 2017",
+      "emetteur": "gouvernement",
+      "millesime": 2017,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2017/jaune-formation-pro.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2018-jaune-formation-professionnelle",
+      "collection": "plf/jaune-formation-professionnelle",
+      "titre": "Formation professionnelle",
+      "sous_titre": "Annexe au projet de loi de finances pour 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2018/jaune-formation-pro.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2019-jaune-formation-professionnelle",
+      "collection": "plf/jaune-formation-professionnelle",
+      "titre": "Formation professionnelle",
+      "sous_titre": "Annexe au projet de loi de finances pour 2019",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2019/jaune-formation-pro.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2020-jaune-formation-professionnelle",
+      "collection": "plf/jaune-formation-professionnelle",
+      "titre": "Formation professionnelle",
+      "sous_titre": "Annexe au projet de loi de finances pour 2020",
+      "emetteur": "gouvernement",
+      "millesime": 2020,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2020/jaune-formation-pro.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2026-jaune-formation-professionnelle",
+      "collection": "plf/jaune-formation-professionnelle",
+      "titre": "Formation professionnelle",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2026/jaune-formation-pro.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2015-annexe-6",
+      "collection": "plfss/annexe-6",
+      "titre": "Évolution des périmètres d'intervention entre la sécurité sociale, l'État et les autres administrations publiques",
+      "sous_titre": "Annexe 6 au projet de loi de financement de la sécurité sociale pour 2015",
+      "emetteur": "gouvernement",
+      "millesime": 2015,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2015/plfss2015-a6.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2016-annexe-6",
+      "collection": "plfss/annexe-6",
+      "titre": "Évolution des périmètres d'intervention entre la sécurité sociale, l'État et les autres administrations publiques",
+      "sous_titre": "Annexe 6 au projet de loi de financement de la sécurité sociale pour 2016",
+      "emetteur": "gouvernement",
+      "millesime": 2016,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2016/plfss2016-a6.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2017-annexe-6",
+      "collection": "plfss/annexe-6",
+      "titre": "Évolution des périmètres d'intervention entre la sécurité sociale, l'État et les autres administrations publiques",
+      "sous_titre": "Annexe 6 au projet de loi de financement de la sécurité sociale pour 2017",
+      "emetteur": "gouvernement",
+      "millesime": 2017,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2017/plfss2017-a6.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2018-annexe-6",
+      "collection": "plfss/annexe-6",
+      "titre": "Évolution des périmètres d'intervention entre la sécurité sociale, l'État et les autres administrations publiques",
+      "sous_titre": "Annexe 6 au projet de loi de financement de la sécurité sociale pour 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2018/plfss2018-a6.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2019-annexe-6",
+      "collection": "plfss/annexe-6",
+      "titre": "Évolution des périmètres d'intervention entre la sécurité sociale, l'État et les autres administrations publiques",
+      "sous_titre": "Annexe 6 au projet de loi de financement de la sécurité sociale pour 2019",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2019/plfss2019-a6.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2020-annexe-6",
+      "collection": "plfss/annexe-6",
+      "titre": "Évolution des périmètres d'intervention entre la sécurité sociale, l'État et les autres administrations publiques",
+      "sous_titre": "Annexe 6 au projet de loi de financement de la sécurité sociale pour 2020",
+      "emetteur": "gouvernement",
+      "millesime": 2020,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2020/plfss2020-a6.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2021-annexe-6",
+      "collection": "plfss/annexe-6",
+      "titre": "Évolution des périmètres d'intervention entre la sécurité sociale, l'État et les autres administrations publiques",
+      "sous_titre": "Annexe 6 au projet de loi de financement de la sécurité sociale pour 2021",
+      "emetteur": "gouvernement",
+      "millesime": 2021,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2021/plfss2021-a6.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2022-annexe-6",
+      "collection": "plfss/annexe-6",
+      "titre": "Évolution des périmètres d'intervention entre la sécurité sociale, l'État et les autres administrations publiques",
+      "sous_titre": "Annexe 6 au projet de loi de financement de la sécurité sociale pour 2022",
+      "emetteur": "gouvernement",
+      "millesime": 2022,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2022/plfss2022-a6.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2023-annexe-3",
+      "collection": "plfss/annexe-3",
+      "titre": "Équilibre des finances sociales : recettes, dépenses, soldes et relations financières des régimes de base de sécurité sociale avec les autres administrations publiques",
+      "sous_titre": "Annexe 3 au projet de loi de financement de la sécurité sociale pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2023/plfss2023-a3.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2024-annexe-3",
+      "collection": "plfss/annexe-3",
+      "titre": "Équilibre des finances sociales : recettes, dépenses, soldes et relations financières des régimes de base de sécurité sociale avec les autres administrations publiques",
+      "sous_titre": "Annexe 3 au projet de loi de financement de la sécurité sociale pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2024/plfss2024-a3.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2025-annexe-3",
+      "collection": "plfss/annexe-3",
+      "titre": "Équilibre des finances sociales : recettes, dépenses, soldes et relations financières des régimes de base de sécurité sociale avec les autres administrations publiques",
+      "sous_titre": "Annexe 3 au projet de loi de financement de la sécurité sociale pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2025/plfss2025-a3.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2026-annexe-3",
+      "collection": "plfss/annexe-3",
+      "titre": "Équilibre des finances sociales : recettes, dépenses, soldes et relations financières des régimes de base de sécurité sociale avec les autres administrations publiques",
+      "sous_titre": "Annexe 3 au projet de loi de financement de la sécurité sociale pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2026/plfss2026-a3.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2027-annexe-3",
+      "collection": "plfss/annexe-3",
+      "titre": "Équilibre des finances sociales : recettes, dépenses, soldes et relations financières des régimes de base de sécurité sociale avec les autres administrations publiques",
+      "sous_titre": "Annexe 3 au projet de loi de financement de la sécurité sociale pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2027/plfss2027-a3.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "lfi-2018-texte-adopte",
+      "collection": "plf/loi-de-finances",
+      "titre": "Projet de loi de finances pour 2018 (texte définitif)",
+      "sous_titre": "Texte adopté n° 65, Assemblée nationale, 21 décembre 2017",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "texte-adopte",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2018/lfi-texte-adopte.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "lfi-2019-texte-adopte",
+      "collection": "plf/loi-de-finances",
+      "titre": "Projet de loi de finances pour 2019 (texte définitif)",
+      "sous_titre": "Texte adopté n° 213, Assemblée nationale, 20 décembre 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "texte-adopte",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2019/lfi-texte-adopte.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "lfi-2024-loi",
+      "collection": "plf/loi-de-finances",
+      "titre": "Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024",
+      "sous_titre": "Journal officiel n° 303 du 30 décembre 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "texte-adopte",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2024/lfi-texte-adopte.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2026-budget-vert",
+      "collection": "plf/divers",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026, octobre 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2026/budget-vert.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "lfss-2019-texte-adopte",
+      "collection": "plfss/loi-de-financement",
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2019 (texte définitif)",
+      "sous_titre": "Texte adopté n° 200, Assemblée nationale, 3 décembre 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "texte-adopte",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2019/lfss2019-texte-adopte-definitif.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "lfss-2026-texte-adopte",
+      "collection": "plfss/loi-de-financement",
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2026 (texte définitif)",
+      "sous_titre": "Texte adopté n° 199 rect., Assemblée nationale, 16 décembre 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "texte-adopte",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2026/lfss2026-ta.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2021-annexe-5",
+      "collection": "plfss/annexe-exonerations",
+      "titre": "Présentation des mesures d'exonérations de cotisations et contributions et de leur compensation",
+      "sous_titre": "Annexe 5 au projet de loi de financement de la sécurité sociale pour 2021",
+      "emetteur": "gouvernement",
+      "millesime": 2021,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2021/plfss2021-annexe5-exonerations.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2025-annexe-4",
+      "collection": "plfss/annexe-exonerations",
+      "titre": "Présentation des mesures de réduction et d'exonération de cotisations et contributions ainsi que de leur compensation",
+      "sous_titre": "Annexe 4 au projet de loi de financement de la sécurité sociale pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2025/loi-2025-plfss-annexe4-exonerations.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plfss-2025-annexe-9",
+      "collection": "plfss/divers",
+      "titre": "Fiches d'évaluation préalable des articles du projet de loi",
+      "sous_titre": "Annexe 9 au projet de loi de financement de la sécurité sociale pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2025/loi-2025-plfss-annexe9-evaluation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-r487-t2-plfss2025",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de financement de la sécurité sociale pour 2025, tome II",
+      "sous_titre": "N° 487, commission des affaires sociales, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2025/loi-2025-plfss-rapport-an-487-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-r138-t2-plfss2025",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi de financement de la sécurité sociale pour 2025, tome II",
+      "sous_titre": "N° 138, commission des affaires sociales, Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2025/loi-2025-plfss-rapport-senat-138-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "placss-2025-repss-famille",
+      "collection": "plfss/divers",
+      "titre": "Rapport d'évaluation des politiques de sécurité sociale : Famille",
+      "sous_titre": "Annexe 1 au projet de loi d'approbation des comptes de la sécurité sociale 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2026/repss-2026-famille.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "placss-2025-repss-retraites",
+      "collection": "plfss/divers",
+      "titre": "Rapport d'évaluation des politiques de sécurité sociale : Retraites",
+      "sous_titre": "Annexe 1 au projet de loi d'approbation des comptes de la sécurité sociale 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2026/repss-2026-retraites.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "placss-2025-repss-maladie",
+      "collection": "plfss/divers",
+      "titre": "Rapport d'évaluation des politiques de sécurité sociale : Maladie",
+      "sous_titre": "Annexe 1 au projet de loi d'approbation des comptes de la sécurité sociale 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plfss/2026/repss-maladie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2011-cne-rsa",
+      "collection": "gouvernement/divers",
+      "titre": "Comité national d'évaluation du rSa : rapport final",
+      "sous_titre": "Décembre 2011",
+      "emetteur": "gouvernement",
+      "millesime": 2011,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2011/cne-rsa-rapport-final.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2018-cisr-dossier-presse",
+      "collection": "gouvernement/divers",
+      "titre": "Sauvons plus de vies sur nos routes",
+      "sous_titre": "Dossier de presse, Comité interministériel de la sécurité routière, 9 janvier 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "communique",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2018/dp-cisr-securite-routiere.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2018-ei-mues",
+      "collection": "gouvernement/divers",
+      "titre": "Étude d'impact du projet de loi portant mesures d'urgence économiques et sociales",
+      "sous_titre": "19 décembre 2018",
+      "emetteur": "gouvernement",
+      "millesime": 2018,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2018/loi-2018-mues-etude-impact.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-pl1516-mues",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi portant mesures d'urgence économiques et sociales",
+      "sous_titre": "N° 1516, Assemblée nationale, 19 décembre 2018",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2018/loi-2018-mues-pjl.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2019-ei-taxe-services-numeriques",
+      "collection": "gouvernement/divers",
+      "titre": "Étude d'impact du projet de loi portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés",
+      "sous_titre": "5 mars 2019",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2019/etude-impact-1737.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2019-pl1737",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés",
+      "sous_titre": "N° 1737, Assemblée nationale, 6 mars 2019",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2019,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2019/projet-loi-1737.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2023-ei-partage-valeur",
+      "collection": "gouvernement/divers",
+      "titre": "Étude d'impact du projet de loi portant transposition de l'accord national interprofessionnel relatif au partage de la valeur au sein de l'entreprise",
+      "sous_titre": "23 mai 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2023/ppv-etude-impact.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2023-rapport-midy",
+      "collection": "gouvernement/divers",
+      "titre": "Soutenir l'investissement dans les start-ups, PME innovantes et PME de croissance",
+      "sous_titre": "Paul Midy, mission auprès du Gouvernement, juin 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2023/rapport-midy-jei.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2024-enfants-ecrans",
+      "collection": "gouvernement/divers",
+      "titre": "Enfants et écrans : à la recherche du temps perdu",
+      "sous_titre": "Rapport de la commission d'experts sur l'impact de l'exposition des jeunes aux écrans, avril 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/2024/rapport-enfants-et-ecrans.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     }
   ]
 }
