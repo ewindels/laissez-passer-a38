@@ -29,12 +29,6 @@ DATE_LISTE = re.compile(r"^((janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[
                         r"|d[ée]cembre) )?\d{4}$", re.I)
 # « Article L. 13 actuel », « Art. 21. » : intitulé d'article, en-tête d'un tableau comparatif (texte actuel, texte modifié)
 INTITULE_ARTICLE = re.compile(r"^Art(icle|\.)\s", re.I)
-MOT = re.compile(r"[^\W\d_]{2,}")
-
-
-def premier_mot(c):
-    m = MOT.search(c or "")
-    return m.group(0).lower() if m and m.start() == 0 else None
 
 
 def intitules_article(r):
@@ -131,17 +125,7 @@ def repeats_in_body(rows):
               and all(r[0] and not any(r[1:]) for r in body))
     if TERRITOIRE.match(rows[0][0] or "") and any(TERRITOIRE.match(r[0] or "") for r in body if r):
         return True
-    if bool(cells) and (merged or all(data(i, c) for i, c in cells)):
-        return True
-    # suite d'une liste sans en-tête (sigles, personnes, champs) : chaque cellule commence par le même mot qu'une
-    # cellule de sa colonne, sur une rangée d'un autre intitulé ; pas un intitulé d'article (tableau comparatif)
-    h0 = rows[0][0] or ""
-    if cells and not intitules_article(rows[0]) and all(
-            premier_mot(c) and any(at(r, 0) not in ("", h0) and premier_mot(at(r, i)) == premier_mot(c) for r in body)
-            for i, c in cells):
-        compte("liste-sans-entete-meme-premier-mot")
-        return True
-    return False
+    return bool(cells) and (merged or all(data(i, c) for i, c in cells))
 
 
 def merge_header(rows, width):
