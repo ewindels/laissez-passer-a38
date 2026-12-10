@@ -35617,6 +35617,4218 @@
         "url_pdf",
         "recupere_le"
       ]
+    },
+    {
+      "id": "acpr-2026-as-179-assurance-vie",
+      "collection": "acpr/divers",
+      "titre": "L'assurance-vie en 2025",
+      "sous_titre": "Analyses et synthèses n° 179, ACPR",
+      "emetteur": "acpr",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/acpr/2025/as179-assurance-vie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "acpr-2025-chiffres-marche",
+      "collection": "acpr/divers",
+      "titre": "Les chiffres du marché français de la banque et de l'assurance",
+      "sous_titre": "Autorité de contrôle prudentiel et de résolution",
+      "emetteur": "acpr",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/acpr/2025/chiffres.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2023-chiffres-cles",
+      "collection": "anah/chiffres-cles",
+      "titre": "Les chiffres clés de l'Anah, édition 2023",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2023,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2023/chiffres-cles.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2025-chiffres-cles",
+      "collection": "anah/chiffres-cles",
+      "titre": "Les chiffres clés de l'Anah, édition 2025",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2025/chiffres-cles.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2023-rapport-activite",
+      "collection": "anah/rapport-activite",
+      "titre": "Rapport d'activité 2023",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2023,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2023/rapport-activite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2024-rapport-activite",
+      "collection": "anah/rapport-activite",
+      "titre": "Rapport d'activité 2024 : tous engagés pour l'habitat privé",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2024,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2024/rapport-activite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2025-rapport-activite",
+      "collection": "anah/rapport-activite",
+      "titre": "Rapport d'activité 2025",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2025,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2025/rapport-activite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2024-bilan-maprimerenov",
+      "collection": "anah/bilan-maprimerenov",
+      "titre": "Bilan MaPrimeRénov' 2024",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2024/bilan-mpr-t4.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2025-bilan-maprimerenov",
+      "collection": "anah/bilan-maprimerenov",
+      "titre": "MaPrimeRénov' : bilan 2025 (janvier-décembre)",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2025/bilan-t4.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2023-evaluation-maprimerenov",
+      "collection": "anah/divers",
+      "titre": "Évaluation du dispositif « Ma Prime Rénov' » auprès des bénéficiaires, vague 5",
+      "sous_titre": "Agence nationale de l'habitat, juin 2023",
+      "emetteur": "anah",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2023/evaluation-maprimerenov.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2026-bilan-s1",
+      "collection": "anah/divers",
+      "titre": "Bilan au 1er semestre 2026 des aides de l'Anah",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2026/bilan-s1.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anah-2026-cop-2026-2029",
+      "collection": "anah/divers",
+      "titre": "Contrat d'objectifs et de performance de l'Anah (2026-2029)",
+      "sous_titre": "Agence nationale de l'habitat",
+      "emetteur": "anah",
+      "millesime": 2026,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anah/2026/cop-2026-2029.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anses-2009-inca-2",
+      "collection": "anses/divers",
+      "titre": "Étude individuelle nationale des consommations alimentaires 2 (INCA 2) (2006-2007)",
+      "sous_titre": "Afssa",
+      "emetteur": "anses",
+      "millesime": 2009,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anses/2009/paser-ra-inca2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anses-2013-inca-3-fiche",
+      "collection": "anses/divers",
+      "titre": "Étude individuelle nationale des consommations alimentaires 3 (INCA3) 2014-2015",
+      "sous_titre": "Fiche de présentation, Anses",
+      "emetteur": "anses",
+      "millesime": 2013,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anses/2013/ft-inca32014.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "anses-2017-inca-3",
+      "collection": "anses/divers",
+      "titre": "Étude individuelle nationale des consommations alimentaires 3 (INCA 3)",
+      "sous_titre": "Avis de l'Anses, rapport d'expertise collective",
+      "emetteur": "anses",
+      "millesime": 2014,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anses/2014/nut2014sa0234ra.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "franceagrimer-2016-achats-boissons-sans-alcool",
+      "collection": "franceagrimer/divers",
+      "titre": "Les achats de boissons sans alcool",
+      "sous_titre": "Les synthèses de FranceAgriMer, n° 5, novembre 2016",
+      "emetteur": "franceagrimer",
+      "millesime": 2016,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anses/2016/a4-les-achats-de-boissons-sans-alcool-ver-def-2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2019-obesite",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La prévention et la prise en charge de l'obésité",
+      "sous_titre": "Communication à la commission des affaires sociales de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/anses/2019/272318-0.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "arcom-2021-rapport-activite-hadopi-2020",
+      "collection": "arcom/divers",
+      "titre": "Rapport d'activité 2020",
+      "sous_titre": "Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (Hadopi)",
+      "emetteur": "arcom",
+      "millesime": 2021,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/arcom/2021/285365.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "arcom-2024-bilan-antipiratage-sportif",
+      "collection": "arcom/divers",
+      "titre": "Conférence bilan anti-piratage sportif",
+      "sous_titre": "Support de présentation, Arcom, 28 novembre 2024",
+      "emetteur": "arcom",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/arcom/2024/bilan-antipiratage-sportif.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "arcom-2026-bilan-lutte-piratage-2025",
+      "collection": "arcom/divers",
+      "titre": "Bilan 2025 : lutte contre le piratage",
+      "sous_titre": "Arcom, mars 2026",
+      "emetteur": "arcom",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/arcom/2025/bilan-lutte-piratage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "arcom-2025-instruments-piratage",
+      "collection": "arcom/divers",
+      "titre": "Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs",
+      "sous_titre": "Étude, Arcom",
+      "emetteur": "arcom",
+      "millesime": 2025,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/arcom/2025/enjeux-instruments-piratage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "arcom-2025-rapport-activite",
+      "collection": "arcom/divers",
+      "titre": "Rapport d'activité 2025",
+      "sous_titre": "Arcom",
+      "emetteur": "arcom",
+      "millesime": 2025,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/arcom/2025/rapport-annuel.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "arcom-2026-barometre-consommation",
+      "collection": "arcom/divers",
+      "titre": "Baromètre de la consommation des contenus culturels et sportifs dématérialisés",
+      "sous_titre": "Arcom, novembre 2026",
+      "emetteur": "arcom",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/arcom/2026/barometre-consommation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2013-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2012, prévisions 2013 et 2014",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2013",
+      "emetteur": "ccss",
+      "millesime": 2013,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2013/2013-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2014-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2013, prévisions 2014 et 2015",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2014",
+      "emetteur": "ccss",
+      "millesime": 2014,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2014/2014-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2015-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2014, prévisions 2015 et 2016",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2015",
+      "emetteur": "ccss",
+      "millesime": 2015,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2015/2015-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2016-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2015, prévisions 2016 et 2017",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2016",
+      "emetteur": "ccss",
+      "millesime": 2016,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2016/2016-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2017-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2016, prévisions 2017 et 2018",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2017",
+      "emetteur": "ccss",
+      "millesime": 2017,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2017/2017-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2018-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2017, prévisions 2018 et 2019",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2018",
+      "emetteur": "ccss",
+      "millesime": 2018,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2018/2018-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2019-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2018, prévisions 2019 et 2020",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2019",
+      "emetteur": "ccss",
+      "millesime": 2019,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2019/2019-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2020-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2019, prévisions 2020 et 2021",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2020",
+      "emetteur": "ccss",
+      "millesime": 2020,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2020/2020-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2021-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2020, prévisions 2021 et 2022",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2021",
+      "emetteur": "ccss",
+      "millesime": 2021,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2021/2021-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2022-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2021, prévisions 2022 et 2023",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2022",
+      "emetteur": "ccss",
+      "millesime": 2022,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2022/2022-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2023-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2022, prévisions 2023 et 2024",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, septembre 2023",
+      "emetteur": "ccss",
+      "millesime": 2023,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2023/2023-09.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2024-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2023, prévisions 2024 et 2025",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, octobre 2024",
+      "emetteur": "ccss",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2024/2024-10.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2025-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2024, prévisions 2025 et 2026",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, octobre 2025",
+      "emetteur": "ccss",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2025/2025-10.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2026-comptes-securite-sociale",
+      "collection": "ccss/comptes-securite-sociale",
+      "titre": "Les comptes de la sécurité sociale : résultats 2025, prévisions 2026 et 2027",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, octobre 2026",
+      "emetteur": "ccss",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2026/2026-10.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2022-comptes-juillet",
+      "collection": "ccss/divers",
+      "titre": "Les comptes de la sécurité sociale : résultats 2021, prévisions 2022",
+      "sous_titre": "Rapport à la Commission des comptes de la sécurité sociale, juillet 2022",
+      "emetteur": "ccss",
+      "millesime": 2022,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2022/2022-07.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ccss-2018-fiche-fiscalite-boissons-alcoolisees",
+      "collection": "ccss/divers",
+      "titre": "La fiscalité des boissons alcoolisées affectée à la sécurité sociale",
+      "sous_titre": "Les comptes de la sécurité sociale, juin 2018, fiche 3.4",
+      "emetteur": "ccss",
+      "millesime": 2018,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ccss/2018/06-fiche-fiscalite-boissons-alcoolisees.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cerema-2020-evaluation-80-kmh",
+      "collection": "cerema/divers",
+      "titre": "Abaissement de la vitesse maximale autorisée à 80 km/h : rapport final d'évaluation",
+      "sous_titre": "Collection « L'essentiel », Cerema",
+      "emetteur": "cerema",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cerema/2020/evaluation-v80-juillet.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cerema-2024-consommation-espaces",
+      "collection": "cerema/consommation-espaces",
+      "titre": "Analyse de la consommation d'espaces, période du 1er janvier 2009 au 1er janvier 2023",
+      "sous_titre": "Cerema",
+      "emetteur": "cerema",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cerema/2024/determinants-2009-2023.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cerema-2026-consommation-espaces",
+      "collection": "cerema/consommation-espaces",
+      "titre": "Analyse de la consommation d'espaces naturels agricoles et forestiers, période du 1er janvier 2011 au 1er janvier 2025",
+      "sous_titre": "Rapport d'étude, Cerema",
+      "emetteur": "cerema",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cerema/2026/determinants-2011-2025.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cerema-2026-documentation-conso-enaf",
+      "collection": "cerema/divers",
+      "titre": "Documentation des données foncières : consommation d'espaces naturels, agricoles et forestiers",
+      "sous_titre": "Extrait de la documentation en ligne, Cerema",
+      "emetteur": "cerema",
+      "millesime": 2026,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cerema/2026/guide-conso-enaf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cereq-2024-bref-451",
+      "collection": "cereq/divers",
+      "titre": "Accès à la formation : pourquoi souhaiter se former ne suffit pas",
+      "sous_titre": "Céreq Bref n° 451",
+      "emetteur": "cereq",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cereq/2024/bref451-cpf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cnam-2024-convention-medicale",
+      "collection": "cnam/divers",
+      "titre": "Arrêté du 20 juin 2024 portant approbation de la convention nationale organisant les rapports entre les médecins libéraux et l'assurance maladie",
+      "sous_titre": "Journal officiel n° 145 du 21 juin 2024",
+      "emetteur": "cnam",
+      "millesime": 2024,
+      "type": "texte-officiel",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cnam/2024/convention-medicale-2024-2029.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cnam-2026-charges-et-produits",
+      "collection": "cnam/charges-et-produits",
+      "titre": "Améliorer la qualité du système de santé et maîtriser les dépenses : propositions de l'Assurance Maladie pour 2026",
+      "sous_titre": "Rapport au ministère chargé de la sécurité sociale et au Parlement sur l'évolution des charges et produits de l'Assurance Maladie",
+      "emetteur": "cnam",
+      "millesime": 2026,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cnam/2026/charges-et-produits.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cnam-2027-charges-et-produits",
+      "collection": "cnam/charges-et-produits",
+      "titre": "Propositions de l'Assurance Maladie pour 2027",
+      "sous_titre": "Rapport au ministère chargé de la sécurité sociale et au Parlement sur l'évolution des charges et produits de l'Assurance Maladie",
+      "emetteur": "cnam",
+      "millesime": 2027,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cnam/2027/charges-et-produits.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cnav-2025-etats-financiers",
+      "collection": "cnav/divers",
+      "titre": "États financiers combinés de la branche retraite et comptes annuels de la Caisse nationale, comptes 2025",
+      "sous_titre": "Caisse nationale d'assurance vieillesse",
+      "emetteur": "cnav",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cnav/2025/etat-financier.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cnav-2025-rapport-activite",
+      "collection": "cnav/divers",
+      "titre": "Rapport d'activité national 2025 de l'Assurance retraite",
+      "sous_titre": "Caisse nationale d'assurance vieillesse",
+      "emetteur": "cnav",
+      "millesime": 2025,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cnav/2025/rapport-activite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cnav-2025-recueil-statistique",
+      "collection": "cnav/divers",
+      "titre": "Recueil statistique du régime général, données 2024",
+      "sous_titre": "Caisse nationale d'assurance vieillesse, décembre 2025",
+      "emetteur": "cnav",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cnav/2025/recueil-statistique.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "conseil-constitutionnel-2026-903-dc",
+      "collection": "conseil-constitutionnel/divers",
+      "titre": "Décision n° 2026-903 DC du 21 mai 2026 (Loi de simplification de la vie économique)",
+      "sous_titre": "Conseil constitutionnel",
+      "emetteur": "conseil-constitutionnel",
+      "millesime": 2026,
+      "type": "texte-officiel",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/conseil-constitutionnel/2026/903-dc.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cre-2024-cspe",
+      "collection": "cre/cspe",
+      "titre": "Délibération n° 2024-216 du 5 décembre 2024 relative à la réévaluation des charges de service public de l'énergie à compenser en 2024 et en 2025 pour le bouclier tarifaire et les amortisseurs",
+      "sous_titre": "Commission de régulation de l'énergie",
+      "emetteur": "cre",
+      "millesime": 2024,
+      "type": "texte-officiel",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cre/2024/216-cspe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cre-2025-cspe",
+      "collection": "cre/cspe",
+      "titre": "Délibération n° 2025-180 du 10 juillet 2025 relative à l'évaluation des charges de service public de l'énergie à compenser en 2026 et à la réévaluation des charges de service public de l'énergie à compenser en 2025",
+      "sous_titre": "Commission de régulation de l'énergie",
+      "emetteur": "cre",
+      "millesime": 2025,
+      "type": "texte-officiel",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cre/2025/180-cspe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cre-2024-cspe-annexe-2",
+      "collection": "cre/divers",
+      "titre": "Charges liées aux boucliers tarifaires électricité et aux amortisseurs électricité, constatées au titre de l'année 2023",
+      "sous_titre": "Délibération n° 2024-216, annexe 2, Commission de régulation de l'énergie",
+      "emetteur": "cre",
+      "millesime": 2024,
+      "type": "texte-officiel",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cre/2024/216-annexe2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cre-2025-cspe-annexe-7",
+      "collection": "cre/divers",
+      "titre": "Historique des charges de service public de l'énergie",
+      "sous_titre": "Délibération n° 2025-180, annexe 7, Commission de régulation de l'énergie",
+      "emetteur": "cre",
+      "millesime": 2025,
+      "type": "texte-officiel",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cre/2025/180-annexe7-historique.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cre-2025-cspe-annexe-8",
+      "collection": "cre/divers",
+      "titre": "Charges liées aux boucliers tarifaires électricité et gaz et aux amortisseurs électricité",
+      "sous_titre": "Délibération n° 2025-180, annexe 8, Commission de régulation de l'énergie",
+      "emetteur": "cre",
+      "millesime": 2025,
+      "type": "texte-officiel",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cre/2025/180-annexe8-boucliers.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2024-resultats-28-services-personne",
+      "collection": "dares/divers",
+      "titre": "Les organismes de services à la personne en 2021",
+      "sous_titre": "Dares Résultats n° 28, avril 2024",
+      "emetteur": "dares",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2021/dr-sap.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2023-usages-cpf",
+      "collection": "dares/divers",
+      "titre": "Quels sont les usages du compte personnel de formation ?",
+      "sous_titre": "Dossier de la Dares, février 2023",
+      "emetteur": "dares",
+      "millesime": 2023,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2023/usages-cpf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2025-cpf-2024",
+      "collection": "dares/cpf",
+      "titre": "Le compte personnel de formation en 2024 : une année marquée par plusieurs réformes",
+      "sous_titre": "Dares Résultats n° 39, juillet 2025",
+      "emetteur": "dares",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2024/cpf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2026-cpf-2025",
+      "collection": "dares/cpf",
+      "titre": "Le compte personnel de formation en 2025 : le retour à une tendance à la baisse des entrées",
+      "sous_titre": "Dares Résultats",
+      "emetteur": "dares",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2025/cpf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2025-ruptures-conventionnelles-2024",
+      "collection": "dares/divers",
+      "titre": "Les ruptures conventionnelles en 2024",
+      "sous_titre": "Dares",
+      "emetteur": "dares",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2024/rc-2024.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2025-evaluation-loi-plein-emploi",
+      "collection": "dares/divers",
+      "titre": "Rapport intermédiaire du comité scientifique d'évaluation de la loi pour le plein emploi",
+      "sous_titre": "Dares, décembre 2025",
+      "emetteur": "dares",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2025/comite-scientifique-rapport-intermediaire.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2025-analyses-32-heures-supplementaires",
+      "collection": "dares/divers",
+      "titre": "Les heures supplémentaires rémunérées : quels salariés, quelles entreprises ?",
+      "sous_titre": "Dares Analyses n° 32, juin 2025",
+      "emetteur": "dares",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2025/n32-heures-sup.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2026-dossier-288-rsa",
+      "collection": "dares/divers",
+      "titre": "Évaluation quantitative de l'expérimentation de l'accompagnement rénové des bénéficiaires du RSA",
+      "sous_titre": "Document d'études de la Dares n° 288, juin 2026",
+      "emetteur": "dares",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2026/eval-quant-experimentation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dares-2026-allocataires-ruptures-conventionnelles",
+      "collection": "dares/divers",
+      "titre": "Profil et retour à l'emploi des allocataires de l'assurance chômage après une rupture conventionnelle individuelle",
+      "sous_titre": "Dares",
+      "emetteur": "dares",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dares/2026/focus-profil-allocataires-rc.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "depp-2024-ni-07-bac-2023",
+      "collection": "depp/resultats-baccalaureat",
+      "titre": "Résultats définitifs de la session 2023 du baccalauréat : stabilisation des résultats après la crise sanitaire et la mise en place du nouveau baccalauréat général",
+      "sous_titre": "Note d'information n° 24.07, DEPP",
+      "emetteur": "depp",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/depp/2024/ni-2024-07-bac-2023.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "depp-2025-ni-05-bac-2024",
+      "collection": "depp/resultats-baccalaureat",
+      "titre": "Résultats définitifs de la session 2024 du baccalauréat : un taux de réussite en hausse dans chacune des voies",
+      "sous_titre": "Note d'information n° 25.05, DEPP",
+      "emetteur": "depp",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/depp/2025/ni-2025-05-bac-2024.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "depp-2026-ni-05-bac-2025",
+      "collection": "depp/resultats-baccalaureat",
+      "titre": "Résultats définitifs du baccalauréat 2025 : moins de bacheliers dans les voies générale et technologique, plus dans la voie professionnelle",
+      "sous_titre": "Note d'information n° 26.05, DEPP",
+      "emetteur": "depp",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/depp/2026/ni-2026-05-bac-2025.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "depp-2026-ni-06-specialites-2025",
+      "collection": "depp/divers",
+      "titre": "Les choix d'enseignements de spécialité et d'enseignements optionnels à la rentrée 2025",
+      "sous_titre": "Note d'information n° 26.06, DEPP",
+      "emetteur": "depp",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/depp/2026/ni-2026-06-specialites-2025.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "depp-2026-evaluation-tenue-commune",
+      "collection": "depp/divers",
+      "titre": "Évaluation des expérimentations du port de la tenue commune à l'École",
+      "sous_titre": "DEPP",
+      "emetteur": "depp",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/depp/2026/e10-evaluation-tenue-commune.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "depp-2026-reduction-taille-classe-long-terme",
+      "collection": "depp/divers",
+      "titre": "Les effets à long terme de la réduction de la taille de classe en éducation prioritaire sur les performances des élèves",
+      "sous_titre": "DEPP",
+      "emetteur": "depp",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/depp/2026/effets-long-terme-cohortes.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "depp-2026-reduction-taille-classe",
+      "collection": "depp/divers",
+      "titre": "Réduction de la taille de classe en éducation prioritaire : que nous apprennent les données de la DEPP ?",
+      "sous_titre": "Synthèse, DEPP",
+      "emetteur": "depp",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/depp/2026/reduction-taille-classe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "deps-2026-pass-culture",
+      "collection": "deps/divers",
+      "titre": "Le pass Culture : un dispositif très populaire auprès des jeunes",
+      "sous_titre": "Culture études 2026-1, DEPS",
+      "emetteur": "deps",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/deps/2026/ce-2026-1-pass-culture.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgac-2025-bulletin-statistique",
+      "collection": "dgac/divers",
+      "titre": "Bulletin statistique : trafic aérien commercial 2025",
+      "sous_titre": "Direction générale de l'aviation civile",
+      "emetteur": "dgac",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgac/2025/bulletin-statistique.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgac-2025-eclairages-29",
+      "collection": "dgac/divers",
+      "titre": "Quelles évolutions des capacités mises en œuvre par les compagnies régulières au programme IATA hiver 2025-2026 par rapport à la même période de 2024-2025 ?",
+      "sous_titre": "Les notes d'analyse de la DGAC, n° 29, novembre 2025",
+      "emetteur": "dgac",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgac/2025/eclairages-n29-nov2025.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgac-2025-impact-tsba",
+      "collection": "dgac/divers",
+      "titre": "Premiers retours sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français",
+      "sous_titre": "Direction générale de l'aviation civile, novembre 2025",
+      "emetteur": "dgac",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgac/2025/etude-impact-tsba-nov2025.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgaln-2025-zan-fascicule-1",
+      "collection": "dgaln/divers",
+      "titre": "Zéro artificialisation nette, fascicule 1 : définir et observer la consommation d'espaces naturels, agricoles et forestiers",
+      "sous_titre": "Direction générale de l'aménagement, du logement et de la nature, version du 1er août 2025",
+      "emetteur": "dgaln",
+      "millesime": 2025,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgaln/2025/fascicule1-zan.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgcl-2025-guide-fiscalite-directe-locale",
+      "collection": "dgcl/divers",
+      "titre": "Guide statistique de la fiscalité directe locale 2025",
+      "sous_titre": "39e édition, DGCL, décembre 2025",
+      "emetteur": "dgcl",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgcl/2024/guide-fdl.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgcl-2025-bis-196",
+      "collection": "dgcl/divers",
+      "titre": "Les taxes sur les logements vacants et sur les résidences secondaires",
+      "sous_titre": "Bulletin d'information statistique n° 196, DGCL, mai 2025",
+      "emetteur": "dgcl",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgcl/2025/bis-196-thrs-thlv.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgcl-2026-collectivites-locales-en-chiffres",
+      "collection": "dgcl/divers",
+      "titre": "Les collectivités locales en chiffres 2026",
+      "sous_titre": "DGCL",
+      "emetteur": "dgcl",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgcl/2026/clc.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgcl-2026-collectivites-locales-en-chiffres-chap-5",
+      "collection": "dgcl/divers",
+      "titre": "La fiscalité locale",
+      "sous_titre": "Les collectivités locales en chiffres 2026, chapitre 5, DGCL",
+      "emetteur": "dgcl",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgcl/2026/clc-2026-chap5-fiscalite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dge-2020-evaluation-jei",
+      "collection": "dge/divers",
+      "titre": "Évaluation du dispositif Jeune entreprise innovante (JEI) : rapport final",
+      "sous_titre": "Direction générale des entreprises, octobre 2020",
+      "emetteur": "dge",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dge/2020/evaluation-jei.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dge-2020-plan-evaluation-aides-rdi",
+      "collection": "dge/divers",
+      "titre": "Plan d'évaluation des aides à la recherche, au développement et à l'innovation, régime cadre d'aide d'État 40391 : rapport final",
+      "sous_titre": "Direction générale des entreprises",
+      "emetteur": "dge",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dge/2020/rapport-chapo-complet.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgfip-2024-analyses-06",
+      "collection": "dgfip/divers",
+      "titre": "Dons et mécénat de 2011 à 2021",
+      "sous_titre": "DGFiP Analyses n° 06, janvier 2024",
+      "emetteur": "dgfip",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgfip/2024/analyses-06-dons-mecenat.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgfip-2024-analyses-07",
+      "collection": "dgfip/divers",
+      "titre": "Le manque à gagner de TVA en France",
+      "sous_titre": "DGFiP Analyses n° 07, septembre 2024",
+      "emetteur": "dgfip",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgfip/2024/manque-gagner-tva.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgfip-2025-analyses-08",
+      "collection": "dgfip/divers",
+      "titre": "Revenus et patrimoine des foyers les plus aisés en France",
+      "sous_titre": "DGFiP Analyses n° 08, janvier 2025",
+      "emetteur": "dgfip",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgfip/2025/analyses-08-foyers-aises.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgfip-2024-recettes-fiscales",
+      "collection": "dgfip/recettes-fiscales",
+      "titre": "Les recettes fiscales gérées par la DGFiP en 2024",
+      "sous_titre": "DGFiP Statistiques n° 29, mars 2025",
+      "emetteur": "dgfip",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgfip/2024/stat29-budget.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgfip-2025-recettes-fiscales",
+      "collection": "dgfip/recettes-fiscales",
+      "titre": "Les recettes fiscales collectées par la DGFiP augmentent de 7,1 % en 2025",
+      "sous_titre": "DGFiP Statistiques n° 43, mars 2026",
+      "emetteur": "dgfip",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgfip/2025/stat43-budget.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgfip-2026-recettes-fiscales-s1",
+      "collection": "dgfip/divers",
+      "titre": "Les recettes fiscales collectées progressent de 3,7 % au S1 2026 par rapport au S1 2025",
+      "sous_titre": "DGFiP Statistiques n° 49, septembre 2026",
+      "emetteur": "dgfip",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgfip/2026/stat-49-s1.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgfip-2024-impot-revenu",
+      "collection": "dgfip/impot-revenu",
+      "titre": "Le montant d'impôt sur le revenu a connu une forte hausse de 9,9 % en 2024",
+      "sous_titre": "DGFiP Statistiques n° 41, novembre 2025",
+      "emetteur": "dgfip",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgfip/2024/stat-41-ir.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgfip-2025-impot-revenu",
+      "collection": "dgfip/impot-revenu",
+      "titre": "L'impôt net sur le revenu augmente de 1,0 % en 2025",
+      "sous_titre": "DGFiP Statistiques n° 53, novembre 2026",
+      "emetteur": "dgfip",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgfip/2025/stat-53-ir.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "acpr-2016-credit-acces-propriete",
+      "collection": "acpr/divers",
+      "titre": "Cheap Credit, Affordable Houses? Impact des conditions de crédit sur l'accession à la propriété",
+      "sous_titre": "Séminaire Fourgeaud, 6 juillet 2016, ACPR",
+      "emetteur": "acpr",
+      "millesime": 2016,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgtresor/2016/labonne-welter-nicol-ptz.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgtresor-2021-tresor-eco-290",
+      "collection": "dgtresor/divers",
+      "titre": "Évaluation de la réforme du crédit d'impôt recherche de 2008",
+      "sous_titre": "Trésor-Éco n° 290, septembre 2021",
+      "emetteur": "dgtresor",
+      "millesime": 2021,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgtresor/2021/290.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgtresor-2021-dt-2021-1",
+      "collection": "dgtresor/divers",
+      "titre": "Prise de participation dans les start-ups françaises : prédation ou développement ?",
+      "sous_titre": "Document de travail de la DG Trésor n° 2021/1",
+      "emetteur": "dgtresor",
+      "millesime": 2021,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgtresor/2021/jei.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dgtresor-2024-dt-2024-3",
+      "collection": "dgtresor/divers",
+      "titre": "Plans de lutte contre l'inflation dans les grands pays européens : effets macroéconomiques et effets de débordement internationaux",
+      "sous_titre": "Document de travail de la DG Trésor n° 2024/3",
+      "emetteur": "dgtresor",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dgtresor/2024/3-plans-inflation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "douanes-2025-tafe-synthese",
+      "collection": "douanes/divers",
+      "titre": "Synthèse du rapport TAFE (Tabac échappant à la fiscalité nationale)",
+      "sous_titre": "Christian Ben Lakhdar et Sophie Massin, Université de Lille",
+      "emetteur": "douanes",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/douanes/2025/tafe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "drees-2022-dossier-92",
+      "collection": "drees/divers",
+      "titre": "Mesurer régulièrement le non-recours au RSA et à la prime d'activité : méthode et résultats",
+      "sous_titre": "Les dossiers de la DREES n° 92, février 2022",
+      "emetteur": "drees",
+      "millesime": 2022,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/drees/2022/dd92-non-recours-rsa.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "drees-2025-panorama-etablissements-sante",
+      "collection": "drees/divers",
+      "titre": "Les établissements de santé",
+      "sous_titre": "Panoramas de la DREES, édition 2025",
+      "emetteur": "drees",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/drees/2025/etablissements-sante.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "drees-2025-panorama-minima-sociaux",
+      "collection": "drees/divers",
+      "titre": "Minima sociaux et prestations sociales",
+      "sous_titre": "Panoramas de la DREES, édition 2025",
+      "emetteur": "drees",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/drees/2025/minima-sociaux.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "drees-2025-panorama-retraites",
+      "collection": "drees/divers",
+      "titre": "Les retraités et les retraites",
+      "sous_titre": "Panoramas de la DREES, édition 2025",
+      "emetteur": "drees",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/drees/2025/retraites.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "dsr-2027-utilisation-recettes-radars",
+      "collection": "dsr/divers",
+      "titre": "Utilisation par l'agence de financement des infrastructures de transport de France (AFIT France) des recettes des radars",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "dsr",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/dsr/2026/utilisation-recettes-radars.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-competences-2020-cahier-charges-evaluation-cpf",
+      "collection": "france-competences/divers",
+      "titre": "Cahier des charges de l'évaluation du compte personnel de formation",
+      "sous_titre": "Commission Évaluation, France compétences",
+      "emetteur": "france-competences",
+      "millesime": 2020,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-competences/2020/cahier-charges-evaluation-cpf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-competences-2025-usage-fonds-2024",
+      "collection": "france-competences/divers",
+      "titre": "Rapport sur l'usage des fonds de la formation professionnelle, édition 2024",
+      "sous_titre": "France compétences",
+      "emetteur": "france-competences",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-competences/2025/ruf24.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2005-economie-statistique-381-ptz",
+      "collection": "insee/divers",
+      "titre": "Quelques effets économiques du prêt à taux zéro",
+      "sous_titre": "Économie et statistique n° 381-382, Insee",
+      "emetteur": "insee",
+      "millesime": 2005,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2005/gobillon-le-blanc-ptz.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2014-dt-g2014-08",
+      "collection": "insee/divers",
+      "titre": "The Impact of Housing Subsidies on the Rental Sector: the French Example",
+      "sous_titre": "Document de travail G 2014/08, Insee",
+      "emetteur": "insee",
+      "millesime": 2014,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2014/dt-g2014-08-grislain-trevien.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2014-analyses-19",
+      "collection": "insee/divers",
+      "titre": "L'impact des aides au logement sur le secteur locatif privé",
+      "sous_titre": "Insee Analyses n° 19",
+      "emetteur": "insee",
+      "millesime": 2014,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2014/ia19-grislain-trevien.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2021-economie-statistique-526-cii",
+      "collection": "insee/divers",
+      "titre": "Évaluation du crédit d'impôt innovation",
+      "sous_titre": "Économie et statistique n° 526-527, Insee",
+      "emetteur": "insee",
+      "millesime": 2021,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2021/es-2021-bunel-hadjibeyli.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2024-premiere-1994",
+      "collection": "insee/divers",
+      "titre": "Un recours plus fréquent à la formation en 2022 pour les personnes en emploi et les plus diplômées",
+      "sous_titre": "Insee Première n° 1994, avril 2024",
+      "emetteur": "insee",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2024/ip1994-formation-adultes-2022.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2023-economie-statistique-541-alcools",
+      "collection": "insee/divers",
+      "titre": "La régulation des prix des alcools en France : quel scénario de référence ?",
+      "sous_titre": "Économie et statistique n° 541, Insee",
+      "emetteur": "insee",
+      "millesime": 2023,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2024/lecocq-etile-prix-alcools.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2025-references-apprentissage",
+      "collection": "insee/divers",
+      "titre": "Depuis 2018, l'apprentissage s'ouvre massivement aux formations du supérieur et des services",
+      "sous_titre": "Insee Références, Formations et emploi, édition 2025, dossier",
+      "emetteur": "insee",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2025/apprentissage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2025-economie-statistique-547-bouclier",
+      "collection": "insee/divers",
+      "titre": "Les effets macroéconomiques associés au bouclier tarifaire : une évaluation",
+      "sous_titre": "Économie et statistique n° 547, Insee",
+      "emetteur": "insee",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2025/ecostat-547-threeme.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2026-analyses-124",
+      "collection": "insee/divers",
+      "titre": "Les ZFE renforcent le verdissement du parc automobile et contribuent au recul de ses émissions polluantes",
+      "sous_titre": "Insee Analyses n° 124, août 2026",
+      "emetteur": "insee",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2026/analyses-124-zfe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2026-premiere-2103",
+      "collection": "insee/divers",
+      "titre": "Près de 60 % des surfaces bâties sont dédiées à l'habitat individuel",
+      "sous_titre": "Insee Première n° 2103",
+      "emetteur": "insee",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2026/ip2103-artificialisation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2026-premiere-2117",
+      "collection": "insee/divers",
+      "titre": "Niveau de vie et pauvreté en 2024",
+      "sous_titre": "Insee Première n° 2117",
+      "emetteur": "insee",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/insee/2026/ip2117-pauvrete.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "insee-2025-dt-2025-18",
+      "collection": "insee/divers",
+      "titre": "La réforme du taux statutaire de l'impôt sur les sociétés",
+      "sous_titre": "Documents de travail n° 2025-18, Insee",
+      "emetteur": "insee",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2025/insee-dgfip-2025-reforme-taux-is.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-culture-2013-rapport-lescure",
+      "collection": "ministere-culture/divers",
+      "titre": "Mission « Acte II de l'exception culturelle » : contribution aux politiques culturelles à l'ère numérique",
+      "sous_titre": "Rapport de Pierre Lescure, mai 2013",
+      "emetteur": "ministere-culture",
+      "millesime": 2013,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-culture/2013/rapport-lescure-acte-ii-exception-culturelle.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-culture-2024-igac-pass-culture",
+      "collection": "ministere-culture/divers",
+      "titre": "Les impacts de la part individuelle du pass Culture",
+      "sous_titre": "Rapport n° 2024-15 de l'Inspection générale des affaires culturelles",
+      "emetteur": "ministere-culture",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-culture/2024/impacts-part-individuelle.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-education-2018-dossier-presse-bac-2021",
+      "collection": "ministere-education/divers",
+      "titre": "Baccalauréat 2021",
+      "sous_titre": "Dossier de presse, ministère de l'éducation nationale",
+      "emetteur": "ministere-education",
+      "millesime": 2018,
+      "type": "communique",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-education/2018/dp-bac-2021.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-education-2018-rapport-mathiot",
+      "collection": "ministere-education/divers",
+      "titre": "Baccalauréat 2021",
+      "sous_titre": "Rapport remis par Pierre Mathiot, 24 janvier 2018",
+      "emetteur": "ministere-education",
+      "millesime": 2018,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-education/2018/rapport-mathiot-baccalaureat.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-education-2019-evaluation-dedoublement",
+      "collection": "ministere-education/divers",
+      "titre": "Dédoublement des classes de CP en éducation prioritaire renforcée : première évaluation",
+      "sous_titre": "Ministère de l'éducation nationale, janvier 2019",
+      "emetteur": "ministere-education",
+      "millesime": 2019,
+      "type": "communique",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-education/2019/dp-evaluation-dedoublement.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-education-2025-vademecum-numerique",
+      "collection": "ministere-education/divers",
+      "titre": "Promouvoir un numérique raisonné à l'École",
+      "sous_titre": "Vademecum, ministère de l'éducation nationale, juillet 2025",
+      "emetteur": "ministere-education",
+      "millesime": 2025,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-education/2025/vademecum-portable-en-pause.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-enseignement-superieur-2014-cir-1983-2011",
+      "collection": "ministere-enseignement-superieur/divers",
+      "titre": "Développement et impact du crédit d'impôt recherche : 1983-2011",
+      "sous_titre": "Ministère de l'enseignement supérieur et de la recherche, avril 2014",
+      "emetteur": "ministere-enseignement-superieur",
+      "millesime": 2014,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-enseignement-superieur/2014/cir-1983-2011.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-enseignement-superieur-2025-cir-2023",
+      "collection": "ministere-enseignement-superieur/divers",
+      "titre": "Le CIR en 2023",
+      "sous_titre": "MESRE-DGRI, novembre 2025",
+      "emetteur": "ministere-enseignement-superieur",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-enseignement-superieur/2025/cir-2023-provisoire.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-justice-2019-affaires-prudhomales",
+      "collection": "ministere-justice/divers",
+      "titre": "Les affaires prud'homales dans la chaîne judiciaire de 2004 à 2018",
+      "sous_titre": "Pôle d'évaluation de la justice civile, direction des affaires civiles et du sceau",
+      "emetteur": "ministere-justice",
+      "millesime": 2019,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-justice/2019/contentieux-prudhommes.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-justice-2025-rsj-chapitre-8",
+      "collection": "ministere-justice/divers",
+      "titre": "Le contentieux du travail",
+      "sous_titre": "Références statistiques Justice, édition 2025, chapitre 8",
+      "emetteur": "ministere-justice",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-justice/2025/rsj2025-ch8.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-sante-2019-pnns-4",
+      "collection": "ministere-sante/divers",
+      "titre": "Programme national nutrition santé 2019-2023",
+      "sous_titre": "Ministère des solidarités et de la santé",
+      "emetteur": "ministere-sante",
+      "millesime": 2019,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-sante/2019/pnns4-2019-2023.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-sante-2019-rapport-aubert",
+      "collection": "ministere-sante/divers",
+      "titre": "Vers un modèle de paiement combiné",
+      "sous_titre": "Task force « Réforme du financement du système de santé »",
+      "emetteur": "ministere-sante",
+      "millesime": 2019,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-sante/2019/rapport-aubert-modele-paiement-combine.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ministere-sante-2024-rapport-fir",
+      "collection": "ministere-sante/divers",
+      "titre": "Fonds d'intervention régional : rapport d'activité 2024",
+      "sous_titre": "Ministère chargé de la santé",
+      "emetteur": "ministere-sante",
+      "millesime": 2024,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ministere-sante/2024/rapport-fir.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ofdt-2024-bilan-tabac",
+      "collection": "ofdt/bilan-tabac",
+      "titre": "Tabagisme et arrêt du tabac en 2024",
+      "sous_titre": "Observatoire français des drogues et des tendances addictives",
+      "emetteur": "ofdt",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ofdt/2024/bilan-tabac.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ofdt-2025-bilan-tabac",
+      "collection": "ofdt/bilan-tabac",
+      "titre": "Tabagisme et arrêt du tabac en 2025",
+      "sous_titre": "Observatoire français des drogues et des tendances addictives",
+      "emetteur": "ofdt",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ofdt/2025/bilan-tabac.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ofdt-2025-chiffres-cles",
+      "collection": "ofdt/divers",
+      "titre": "Drogues et addictions, chiffres clés 2025",
+      "sous_titre": "Observatoire français des drogues et des tendances addictives",
+      "emetteur": "ofdt",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ofdt/2025/chiffres-cles.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ofdt-2026-bilan-alcool-2025",
+      "collection": "ofdt/divers",
+      "titre": "La consommation d'alcool et ses conséquences en France en 2025",
+      "sous_titre": "Observatoire français des drogues et des tendances addictives",
+      "emetteur": "ofdt",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ofdt/2026/bilan-alcool-2025.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "onisr-2024-relevement-90-kmh-bilan-2022",
+      "collection": "onisr/divers",
+      "titre": "Relèvement de la vitesse maximale autorisée à 90 km/h sur certaines routes départementales : bilan de l'année 2022",
+      "sous_titre": "Observatoire national interministériel de la sécurité routière, février 2024",
+      "emetteur": "onisr",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/onisr/2019/impact-relevement-90-2019-2022.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "onisr-2020-bilan-80-kmh",
+      "collection": "onisr/divers",
+      "titre": "Bilan final de la mesure d'abaissement de la VMA à 80 km/h sur les routes bidirectionnelles",
+      "sous_titre": "Présentation, ONISR, 20 juillet 2020",
+      "emetteur": "onisr",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/onisr/2020/presentation-bilan-cerema.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "onisr-2022-relevement-90-kmh-synthese",
+      "collection": "onisr/divers",
+      "titre": "Le relèvement de la vitesse maximale autorisée à 90 km/h",
+      "sous_titre": "Synthèse, ONISR",
+      "emetteur": "onisr",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/onisr/2022/synthese-impact-relevement-90.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "onisr-2024-bilan-accidentalite",
+      "collection": "onisr/bilan-accidentalite",
+      "titre": "La sécurité routière en France : bilan de l'accidentalité de l'année 2024",
+      "sous_titre": "Observatoire national interministériel de la sécurité routière",
+      "emetteur": "onisr",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/onisr/2024/bilan.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "onisr-2025-bilan-accidentalite",
+      "collection": "onisr/bilan-accidentalite",
+      "titre": "La sécurité routière en France : bilan de l'accidentalité de l'année 2025",
+      "sous_titre": "Observatoire national interministériel de la sécurité routière",
+      "emetteur": "onisr",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/onisr/2025/bilan-sr.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "onisr-2024-bilan-infractions",
+      "collection": "onisr/divers",
+      "titre": "Bilan des infractions au code de la route en France",
+      "sous_titre": "Observatoire national interministériel de la sécurité routière",
+      "emetteur": "onisr",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/onisr/2024/infractions.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "onisr-2025-accidentalite-principaux-resultats",
+      "collection": "onisr/divers",
+      "titre": "L'accidentalité routière en France : principaux résultats 2025, données définitives",
+      "sous_titre": "Observatoire national interministériel de la sécurité routière",
+      "emetteur": "onisr",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/onisr/2025/synthese-accidentalite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "onpe-2026-tableau-de-bord",
+      "collection": "onpe/divers",
+      "titre": "Tableau de bord de la précarité énergétique",
+      "sous_titre": "Observatoire national de la précarité énergétique, novembre 2026",
+      "emetteur": "onpe",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/onpe/2026/tableau-de-bord.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "oqali-2024-boissons-rafraichissantes",
+      "collection": "oqali/divers",
+      "titre": "Étude du secteur des boissons rafraîchissantes sans alcool : comparaison 2010/2013/2019",
+      "sous_titre": "Rapport détaillé, Oqali, édition 2024",
+      "emetteur": "oqali",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/oqali/2024/rapport-evolution-brsa.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "oqali-2024-boissons-rafraichissantes-synthese",
+      "collection": "oqali/divers",
+      "titre": "Synthèse du secteur des boissons rafraîchissantes sans alcool : comparaison 2010/2013/2019",
+      "sous_titre": "Oqali, édition 2024",
+      "emetteur": "oqali",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/oqali/2024/synthese-evolution-brsa.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sdes-2022-parc-dpe",
+      "collection": "sdes/parc-dpe",
+      "titre": "Le parc de logements par classe de performance énergétique au 1er janvier 2022",
+      "sous_titre": "Observatoire national de la rénovation énergétique, SDES",
+      "emetteur": "sdes",
+      "millesime": 2022,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sdes/2022/parc-dpe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sdes-2023-parc-dpe",
+      "collection": "sdes/parc-dpe",
+      "titre": "Le parc de logements par classe de performance énergétique au 1er janvier 2023",
+      "sous_titre": "SDES",
+      "emetteur": "sdes",
+      "millesime": 2023,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sdes/2023/parc-dpe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sdes-2024-parc-dpe",
+      "collection": "sdes/parc-dpe",
+      "titre": "Le parc de logements par classe de performance énergétique au 1er janvier 2024",
+      "sous_titre": "SDES",
+      "emetteur": "sdes",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sdes/2024/parc-dpe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sdes-2025-parc-dpe",
+      "collection": "sdes/parc-dpe",
+      "titre": "Le parc de logements par classe de performance énergétique au 1er janvier 2025",
+      "sous_titre": "SDES",
+      "emetteur": "sdes",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sdes/2025/parc-dpe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sdes-2024-aides-voitures-electriques",
+      "collection": "sdes/divers",
+      "titre": "En 2024, 67 % des aides de l'État à l'acquisition d'une voiture électrique ont bénéficié à des ménages modestes",
+      "sous_titre": "Datalab essentiel, SDES",
+      "emetteur": "sdes",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sdes/2024/aides-ve.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sdes-2025-bilan-qualite-air",
+      "collection": "sdes/divers",
+      "titre": "Bilan de la qualité de l'air extérieur en France en 2025",
+      "sous_titre": "SDES, octobre 2026",
+      "emetteur": "sdes",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sdes/2025/bilan-air.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sdes-2025-chiffres-cles-climat",
+      "collection": "sdes/divers",
+      "titre": "Chiffres clés du climat : France, Europe et Monde, édition 2025",
+      "sous_titre": "SDES",
+      "emetteur": "sdes",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sdes/2025/chiffres-cles-climat.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sdes-2025-compte-logement",
+      "collection": "sdes/divers",
+      "titre": "Rapport du compte du logement 2025",
+      "sous_titre": "SDES, septembre 2026",
+      "emetteur": "sdes",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sdes/2025/compte-logement.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sgfgas-2025-ptz-bilan",
+      "collection": "sgfgas/divers",
+      "titre": "Bilan statistique des PTZ émis en 2025",
+      "sous_titre": "Société de gestion des financements et de la garantie de l'accession sociale à la propriété",
+      "emetteur": "sgfgas",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sgfgas/2025/ptz-bilan-annuel.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sgfgas-2025-ptz-annexes",
+      "collection": "sgfgas/divers",
+      "titre": "Bilan statistique des PTZ émis en 2025 : annexes",
+      "sous_titre": "Société de gestion des financements et de la garantie de l'accession sociale à la propriété",
+      "emetteur": "sgfgas",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sgfgas/2025/ptz-annexes.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sies-2024-note-flash-30",
+      "collection": "sies/reussite-licence",
+      "titre": "Parcours et réussite en licence : les résultats de la session 2023",
+      "sous_titre": "Note Flash n° 30, SIES, novembre 2024",
+      "emetteur": "sies",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sies/2024/nf-2024-30-reussite-licence.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sies-2025-note-flash-29",
+      "collection": "sies/reussite-licence",
+      "titre": "Quatre bacheliers 2020 sur dix inscrits en 1re année de licence (L1) à la rentrée suivante ont obtenu leur diplôme en 3 ou 4 ans",
+      "sous_titre": "Note Flash n° 29, SIES, novembre 2025",
+      "emetteur": "sies",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sies/2025/nf-2025-29-reussite-licence-2024.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "sies-2025-note-flash-28",
+      "collection": "sies/divers",
+      "titre": "Plus de néo-bacheliers présents sur la plateforme",
+      "sous_titre": "Note Flash n° 28, SIES, novembre 2025",
+      "emetteur": "sies",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/sies/2025/nf-2025-28-parcoursup.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "ssmsi-2025-interstats-analyse-76",
+      "collection": "ssmsi/divers",
+      "titre": "1,6 million d'amendes forfaitaires délictuelles (AFD) ont été établies en France entre 2019 et 2024",
+      "sous_titre": "Interstats Analyse n° 76, SSMSI, juillet 2025",
+      "emetteur": "ssmsi",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/ssmsi/2025/ia-76-amende-forfaitaire-stupefiants.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "unedic-2026-depenses-indemnisation-t2",
+      "collection": "unedic/divers",
+      "titre": "Les dépenses d'indemnisation chômage au 2e trimestre 2026",
+      "sous_titre": "Chiffres clés, Unédic, novembre 2026",
+      "emetteur": "unedic",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/unedic/2026/depenses-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "unedic-2026-impact-rupture-conventionnelle",
+      "collection": "unedic/divers",
+      "titre": "Impact ex ante de la réduction de la durée de droit post rupture conventionnelle",
+      "sous_titre": "Unédic, octobre 2026",
+      "emetteur": "unedic",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/unedic/2026/etude-impact-rc.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "unedic-2026-panorama-ruptures-conventionnelles",
+      "collection": "unedic/divers",
+      "titre": "Panorama statistique sur les ruptures conventionnelles",
+      "sous_titre": "Analyses, Unédic, février 2026",
+      "emetteur": "unedic",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/unedic/2026/panorama.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "urssaf-2025-stat-ur-404",
+      "collection": "urssaf/divers",
+      "titre": "La masse salariale et les effectifs salariés du secteur privé au deuxième trimestre 2025",
+      "sous_titre": "Stat'ur n° 404, Urssaf, août 2025",
+      "emetteur": "urssaf",
+      "millesime": 2025,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/urssaf/2025/stat-ur-404.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "urssaf-2026-stat-ur-66-ile-de-france",
+      "collection": "urssaf/divers",
+      "titre": "L'emploi francilien se stabilise ce trimestre",
+      "sous_titre": "Stat'ur n° 66, Urssaf Île-de-France, septembre 2026",
+      "emetteur": "urssaf",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/urssaf/2026/stat-ur-066-conjoncture-2e-trim.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2027-vm-t2",
+      "collection": "plf/voies-et-moyens-t2",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2@2021",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     }
   ]
 }
