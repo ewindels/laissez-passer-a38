@@ -8,10 +8,10 @@
       "emetteur": "gouvernement",
       "millesime": 2026,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2025-10-14",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/plf-2026",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/30586",
+      "recupere_le": "2026-11-21",
       "fichier_local": "archive/gouvernement/plf/2026/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -19,12 +19,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2025-vm-t2",
@@ -34,10 +29,10 @@
       "emetteur": "gouvernement",
       "millesime": 2025,
       "type": "annexe-budgetaire",
-      "date_publication": null,
+      "date_publication": "2024-10-11",
       "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-finances-les/documents-annexes-plf-2025",
-      "url_pdf": null,
-      "recupere_le": null,
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/25355",
+      "recupere_le": "2026-11-22",
       "fichier_local": "archive/gouvernement/plf/2025/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -45,11 +40,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2024-vm-t2",
@@ -59,10 +50,10 @@
       "emetteur": "gouvernement",
       "millesime": 2024,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2023-10-03",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les/documents-annexes-evaluation",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/21084",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2024/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -70,12 +61,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2023-vm-t2",
@@ -85,10 +71,10 @@
       "emetteur": "gouvernement",
       "millesime": 2023,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2022-10-05",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023/projet-loi-finances-les/documents-annexes-plf-2023",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/18984",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2023/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -96,12 +82,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2022-vm-t2",
@@ -111,10 +92,10 @@
       "emetteur": "gouvernement",
       "millesime": 2022,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2021-09-24",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/13303",
+      "recupere_le": "2026-11-22",
       "fichier_local": "archive/gouvernement/plf/2022/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -122,12 +103,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2021-vm-t2",
@@ -137,10 +113,10 @@
       "emetteur": "gouvernement",
       "millesime": 2021,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2020-10-09",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2021/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/6838",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2021/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -148,12 +124,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2020-vm-t2",
@@ -163,10 +134,10 @@
       "emetteur": "gouvernement",
       "millesime": 2020,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2019-10-18",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2020/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/3524",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2020/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -174,12 +145,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t2@2021",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": [],
       "repere": true
     },
     {
@@ -191,9 +157,9 @@
       "millesime": 2019,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2019/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/14581",
+      "recupere_le": "2026-11-22",
       "fichier_local": "archive/gouvernement/plf/2019/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -202,10 +168,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -217,9 +180,9 @@
       "millesime": 2018,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2018/projet-loi-finances-2018",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2018/pap/pdf/VMT2-2018.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2018/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -228,10 +191,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -243,9 +203,9 @@
       "millesime": 2017,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2017/projet-loi-finances-2017",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2017/pap/pdf/VMT2-2017.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2017/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -254,10 +214,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -269,9 +226,9 @@
       "millesime": 2016,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2016/projet-loi-finances-2016",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2016/pap/pdf/VMT2-2016.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2016/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -280,10 +237,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ],
       "repere": true
     },
@@ -296,9 +250,9 @@
       "millesime": 2015,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2015/projet-loi-finances-2015",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2015/pap/pdf/VMT2-2015.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2015/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -307,10 +261,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -322,9 +273,9 @@
       "millesime": 2014,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2014/projet-loi-finances-2014",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2014/pap/pdf/VMT2-2014.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2014/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -333,10 +284,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -348,9 +296,9 @@
       "millesime": 2013,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2013/plf2013",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2013/pap/pdf/VMT2-2013.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2013/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -359,10 +307,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -374,9 +319,9 @@
       "millesime": 2012,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2012/plf2012",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2012/pap/pdf/VMT2-2012.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2012/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -385,10 +330,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -400,9 +342,9 @@
       "millesime": 2011,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2011/projet-loi-finances-2011",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2011/pap/pdf/VMT2-2011.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2011/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -411,10 +353,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -426,9 +365,9 @@
       "millesime": 2010,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2010/projet-loi-finances-2010",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2010/pap/pdf/VMT2-2010.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2010/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -437,10 +376,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -452,9 +388,9 @@
       "millesime": 2009,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2009/projet-loi-finances-2009",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2009/pap/pdf/VMT2_2009.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2009/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -463,10 +399,7 @@
       },
       "parseur": "voies-et-moyens-t2@2009",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ],
       "repere": true
     },
@@ -479,9 +412,9 @@
       "millesime": 2008,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2008/projet-loi-finances-2008",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2008/pap/pdf/VMT2_2008.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2008/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -493,10 +426,7 @@
         "header_margin": 85.0
       },
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -508,9 +438,9 @@
       "millesime": 2007,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/ressources-documentaires/lois-projets-lois-documents-annexes-annee/exercice-2007/projet-loi-finances-2007",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2007/pap/pdf/voie-moyen-t2.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2007/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -522,10 +452,7 @@
         "header_margin": 85.0
       },
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -537,9 +464,9 @@
       "millesime": 2006,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2006/projet-loi-finances-2006",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2006/pap/pdf/voie-moyen-t2.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2006/vm-t2.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -551,10 +478,7 @@
         "header_margin": 85.0
       },
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ],
       "repere": true
     },
@@ -592,10 +516,10 @@
       "emetteur": "gouvernement",
       "millesime": 2027,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2026-10-03",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/projet-loi-finances-les/les-documents-annexes-au-plf",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/34339",
+      "recupere_le": "2026-11-22",
       "fichier_local": "archive/gouvernement/plf/2027/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -603,12 +527,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2025-vm-t1",
@@ -618,10 +537,10 @@
       "emetteur": "gouvernement",
       "millesime": 2025,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2024-10-11",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-finances-les/documents-annexes-plf-2025",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/25358",
+      "recupere_le": "2026-11-22",
       "fichier_local": "archive/gouvernement/plf/2025/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -629,12 +548,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2024-vm-t1",
@@ -644,10 +558,10 @@
       "emetteur": "gouvernement",
       "millesime": 2024,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2023-10-03",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les/documents-annexes-evaluation",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/21081",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2024/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -655,12 +569,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2023-vm-t1",
@@ -670,10 +579,10 @@
       "emetteur": "gouvernement",
       "millesime": 2023,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2022-10-05",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023/projet-loi-finances-les/documents-annexes-plf-2023",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/18981",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2023/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -681,12 +590,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2022-vm-t1",
@@ -696,10 +600,10 @@
       "emetteur": "gouvernement",
       "millesime": 2022,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2021-10-04",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/13324",
+      "recupere_le": "2026-11-22",
       "fichier_local": "archive/gouvernement/plf/2022/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -707,12 +611,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2021-vm-t1",
@@ -722,10 +621,10 @@
       "emetteur": "gouvernement",
       "millesime": 2021,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2020-10-09",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2021/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/6841",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2021/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -733,12 +632,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2020-vm-t1",
@@ -748,10 +642,10 @@
       "emetteur": "gouvernement",
       "millesime": 2020,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2019-10-18",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2020/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/3525",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2020/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -759,12 +653,7 @@
         "texte_integral": true
       },
       "parseur": "voies-et-moyens-t1@2006",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2019-vm-t1",
@@ -775,9 +664,9 @@
       "millesime": 2019,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2019/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/14578",
+      "recupere_le": "2026-11-22",
       "fichier_local": "archive/gouvernement/plf/2019/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -786,10 +675,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -801,9 +687,9 @@
       "millesime": 2018,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2018/projet-loi-finances-2018",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2018/pap/pdf/VMT1-2018.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2018/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -812,10 +698,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -827,9 +710,9 @@
       "millesime": 2017,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2017/projet-loi-finances-2017",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2017/pap/pdf/VMT1-2017.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2017/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -838,10 +721,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -853,9 +733,9 @@
       "millesime": 2016,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2016/projet-loi-finances-2016",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2016/pap/pdf/VMT1-2016.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2016/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -864,10 +744,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -879,9 +756,9 @@
       "millesime": 2015,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2015/projet-loi-finances-2015",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2015/pap/pdf/VMT1-2015.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2015/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -890,10 +767,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -905,9 +779,9 @@
       "millesime": 2014,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2014/projet-loi-finances-2014",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2014/pap/pdf/VMT1-2014.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2014/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -916,10 +790,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -931,9 +802,9 @@
       "millesime": 2013,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2013/plf2013",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2013/pap/pdf/VMT1-2013.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2013/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -942,10 +813,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -957,9 +825,9 @@
       "millesime": 2012,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2012/plf2012",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2012/pap/pdf/VMT1-2012.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2012/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -968,10 +836,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -983,9 +848,9 @@
       "millesime": 2011,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2011/projet-loi-finances-2011",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2011/pap/pdf/VMT1-2011.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2011/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -994,10 +859,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1009,9 +871,9 @@
       "millesime": 2010,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2010/projet-loi-finances-2010",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2010/pap/pdf/VMT1-2010.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2010/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1020,10 +882,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1035,9 +894,9 @@
       "millesime": 2009,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2009/projet-loi-finances-2009",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2009/pap/pdf/VMT1_2009.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2009/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1046,10 +905,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1061,9 +917,9 @@
       "millesime": 2008,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2008/projet-loi-finances-2008",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2008/pap/pdf/VMT1_2008.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2008/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1072,10 +928,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1087,9 +940,9 @@
       "millesime": 2007,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/ressources-documentaires/lois-projets-lois-documents-annexes-annee/exercice-2007/projet-loi-finances-2007",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2007/pap/pdf/voie-moyen-t1.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2007/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1098,10 +951,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ],
       "repere": true
     },
@@ -1114,9 +964,9 @@
       "millesime": 2006,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2006/projet-loi-finances-2006",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2006/pap/pdf/voie-moyen-t1.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2006/vm-t1.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1125,10 +975,7 @@
       },
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1139,10 +986,10 @@
       "emetteur": "gouvernement",
       "millesime": 2027,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2026-10-01",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/projet-loi-finances-les/les-documents-annexes-au-plf",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/33505",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2027/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1150,12 +997,7 @@
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2010-ep",
@@ -1166,9 +1008,9 @@
       "millesime": 2010,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2010/projet-loi-finances-2010",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/medias/documents/ressources/PLF2010/PLF-2010-Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2010/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1177,10 +1019,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1192,9 +1031,9 @@
       "millesime": 2011,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2011/projet-loi-finances-2011",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/medias/documents/ressources/PLF2011/PLF-2011-Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2011/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1203,10 +1042,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1218,9 +1054,9 @@
       "millesime": 2012,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2012/plf2012",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/medias/documents/ressources/PLF2012/PLF-2012-Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2012/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1229,10 +1065,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1244,9 +1077,9 @@
       "millesime": 2013,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2013/plf2013",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/medias/documents/ressources/PLF2013/PLF2013_Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2013/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1255,10 +1088,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1270,9 +1100,9 @@
       "millesime": 2014,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/archive/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2014/projet-loi-finances-2014",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/medias/documents/ressources/2014/PLF2014/PLF2014_Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2014/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1281,10 +1111,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1296,9 +1123,9 @@
       "millesime": 2015,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2015/projet-loi-finances-2015",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2015/pap/pdf/PLF2015_Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2015/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1307,10 +1134,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1322,9 +1146,9 @@
       "millesime": 2016,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2016/projet-loi-finances-2016",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2016/pap/pdf/PLF2016_Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2016/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1333,10 +1157,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1348,9 +1169,9 @@
       "millesime": 2017,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2017/projet-loi-finances-2017",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2017/pap/pdf/PLF2017_Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2017/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1359,10 +1180,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1374,9 +1192,9 @@
       "millesime": 2018,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2018/projet-loi-finances-2018",
+      "url_pdf": "https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2018/pap/pdf/PLF2018_Eval.pdf",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2018/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1385,10 +1203,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1400,9 +1215,9 @@
       "millesime": 2019,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2019/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/14575",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2019/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1411,10 +1226,7 @@
       },
       "parseur": "evaluations-prealables@2010",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
+        "date_publication"
       ]
     },
     {
@@ -1425,10 +1237,10 @@
       "emetteur": "gouvernement",
       "millesime": 2020,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2019-10-18",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2020/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/3526",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2020/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1439,12 +1251,7 @@
       "profil": {
         "footer_margin": 20
       },
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ],
+      "a_completer": [],
       "repere": true
     },
     {
@@ -1455,10 +1262,10 @@
       "emetteur": "gouvernement",
       "millesime": 2021,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2020-10-08",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2021/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/6802",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2021/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1466,12 +1273,7 @@
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2022-ep",
@@ -1481,10 +1283,10 @@
       "emetteur": "gouvernement",
       "millesime": 2022,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2021-10-04",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-finances-les",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/14203",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2022/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1492,12 +1294,7 @@
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2023-ep",
@@ -1507,10 +1304,10 @@
       "emetteur": "gouvernement",
       "millesime": 2023,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2022-10-05",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023/projet-loi-finances-les/documents-annexes-plf-2023",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/18978",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2023/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1518,12 +1315,7 @@
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2024-ep",
@@ -1533,10 +1325,10 @@
       "emetteur": "gouvernement",
       "millesime": 2024,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2023-10-03",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les/documents-annexes-evaluation",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/21096",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2024/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1544,12 +1336,7 @@
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2025-ep",
@@ -1559,10 +1346,10 @@
       "emetteur": "gouvernement",
       "millesime": 2025,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2024-10-10",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-finances-les/documents-annexes-plf-2025",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/25262",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2025/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1570,12 +1357,7 @@
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "plf-2026-ep",
@@ -1585,10 +1367,10 @@
       "emetteur": "gouvernement",
       "millesime": 2026,
       "type": "annexe-budgetaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
-      "recupere_le": null,
+      "date_publication": "2025-10-15",
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/plf-2026",
+      "url_pdf": "https://www.budget.gouv.fr/documentation/file-download/31438",
+      "recupere_le": "2026-11-23",
       "fichier_local": "archive/gouvernement/plf/2026/ep.pdf",
       "reutilisation": {
         "regime": "information-publique",
@@ -1596,12 +1378,7 @@
         "texte_integral": true
       },
       "parseur": "evaluations-prealables@2010",
-      "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
-        "recupere_le"
-      ]
+      "a_completer": []
     },
     {
       "id": "france-strategie-2021-cnepi-cir",
