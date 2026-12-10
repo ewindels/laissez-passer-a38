@@ -32883,6 +32883,2740 @@
         "url_pdf",
         "recupere_le"
       ]
+    },
+    {
+      "id": "cour-des-comptes-2010-aah-charge-financement",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'évolution de la charge de financement de l'allocation aux adultes handicapés",
+      "sous_titre": "Communication aux commissions des finances et des affaires sociales de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2010,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2010/aah-charge-financement.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2012-assurance-vie",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La politique en faveur de l'assurance-vie",
+      "sous_titre": "Évaluation d'une politique publique, rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2012,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2012/assurance-vie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2013-cir",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'évolution et les conditions de maîtrise du crédit d'impôt en faveur de la recherche",
+      "sous_titre": "Communication à la commission des finances de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2013,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2013/evolution-conditions-maitrise-cir.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2014-rpa-fiscalite-handicap",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La fiscalité liée au handicap : un empilement de mesures sans cohérence",
+      "sous_titre": "Rapport public annuel 2014, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2014,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2014/rpa2014-handicap.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2015-tva-rp5",
+      "collection": "cpo/divers",
+      "titre": "La gestion de l'impôt et la fraude à la TVA",
+      "sous_titre": "La taxe sur la valeur ajoutée — Rapport particulier n° 5",
+      "emetteur": "cpo",
+      "millesime": 2015,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2015/gestion-fraude-tva.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2015-aides-personnelles-logement",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les aides personnelles au logement",
+      "sous_titre": "Communication à la commission des finances du Sénat, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2015,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2015/rapport-apl.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2016-aides-accession-propriete",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les aides de l'État à l'accession à la propriété",
+      "sous_titre": "Enquête demandée par le Comité d'évaluation et de contrôle des politiques publiques de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2016,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2016/aides-accession-propriete.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2018-refere-investissement-locatif",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les dépenses fiscales en faveur de l'investissement locatif des ménages",
+      "sous_titre": "Référé, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2018,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2018/refere.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2019-aah",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'allocation aux adultes handicapés",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2019/aah-rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2019-aah-synthese",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'allocation aux adultes handicapés",
+      "sous_titre": "Synthèse du rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2019/aah-synthese.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ],
+      "repere": true
+    },
+    {
+      "id": "cour-des-comptes-2020-polices-municipales",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les polices municipales",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2020/les-polices-municipales.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2020-bilan-ore",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Un premier bilan de l'accès à l'enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants",
+      "sous_titre": "Communication au comité d'évaluation et de contrôle des politiques publiques de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2020/premier-bilan-ore.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2021-aides-innovation",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les aides publiques à l'innovation des entreprises",
+      "sous_titre": "Communication à la commission des finances de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2021,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2021/aides-publiques-innovation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2021-article-55-sru",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'application de l'article 55 de la loi SRU",
+      "sous_titre": "Rapport demandé par la commission des finances du Sénat, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2021,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2021/article-55-sru.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2021-securite-routiere",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Évaluation de la politique publique de sécurité routière",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2021,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2021/politique-securite-routiere.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2022-rsa-travaux-quantitatifs",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Évaluation du revenu de solidarité active (RSA) : travaux quantitatifs fondés sur l'exploitation des bases de données nationales",
+      "sous_titre": "Annexe du rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2022/annexe1-quanti.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2022-cheque-energie",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le chèque énergie",
+      "sous_titre": "Communication à la commission des finances de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2022/cheque-energie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2022-formation-alternance",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La formation en alternance",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2022/formation-alternance.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2022-rsa",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le revenu de solidarité active",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2022/rapport-rsa.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2022-refere-france-competences",
+      "collection": "cour-des-comptes/divers",
+      "titre": "France compétences, une situation financière préoccupante",
+      "sous_titre": "Référé, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2022/refere-france-competences.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2022-rsa-cahiers-departementaux",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le revenu de solidarité active : synthèse comparative des cahiers départementaux",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2022/synthese-cahiers-rsa.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2023-collecte-prelevements-entreprises",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La collecte des prélèvements versés par les entreprises",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/collecte-prelevements-verses-par-entreprises.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2023-famille-fiscalite",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La prise en compte de la famille dans la fiscalité",
+      "sous_titre": "Observations définitives, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/famille-fiscalite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2023-fiscalite-logement-rp4",
+      "collection": "cpo/divers",
+      "titre": "Fiscalité du logement",
+      "sous_titre": "Pour une fiscalité du logement plus cohérente — Rapport particulier n° 4",
+      "emetteur": "cpo",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/fiscalite-logement-rp4.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2023-formation-salaries",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La formation professionnelle des salariés",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/formation-salaries.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2023-prudhommes",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les conseils de prud'hommes",
+      "sous_titre": "Observations définitives, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/prudhommes.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "caisse-des-depots-2023-cpf",
+      "collection": "caisse-des-depots/rapport-cpf",
+      "titre": "Rapport annuel 2023 : gestion administrative, comptable et financière",
+      "sous_titre": "Mon compte formation, Caisse des dépôts",
+      "emetteur": "caisse-des-depots",
+      "millesime": 2023,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/rapport-cpf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2023-hopitaux-synthese",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La situation financière des hôpitaux publics après la crise sanitaire",
+      "sous_titre": "Synthèse du rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/situation-financiere-hopitaux.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2023-soutien-apprentissage",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Recentrer le soutien public à la formation professionnelle et à l'apprentissage",
+      "sous_titre": "Note thématique, contribution à la revue des dépenses publiques, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/soutien-public-apprentissage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2023-tarification-activite",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La tarification à l'activité",
+      "sous_titre": "Observations définitives, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2023/tarification-activite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-pass-culture",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Premier bilan du pass Culture",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/bilan-pass-culture.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-pinel-cahier-methodologique",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'aide fiscale à l'investissement locatif Pinel : cahier méthodologique",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/cahier-methodo.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-droits-succession",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les droits de succession",
+      "sous_titre": "Communication à la commission des finances de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/droits-de-succession.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-epargne-retraite",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'épargne retraite",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/epargne-retraite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-fiscalite-energie",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La place de la fiscalité dans la politique énergétique",
+      "sous_titre": "Observations définitives, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/fiscalite-energie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-generosite-publique",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le contrôle de la générosité publique au service d'une plus grande transparence",
+      "sous_titre": "Rapport sur les activités de la Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/generosite-publique.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-mesures-prix-energie",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les mesures exceptionnelles de lutte contre la hausse des prix de l'énergie",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/mesures-energie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-ofast",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'Ofast et les forces de sécurité intérieure dans la lutte contre le trafic de stupéfiants",
+      "sous_titre": "Observations définitives, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/ofast-stupefiants.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-pinel",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'aide fiscale à l'investissement locatif Pinel",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/pinel.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "caisse-des-depots-2024-cpf",
+      "collection": "caisse-des-depots/rapport-cpf",
+      "titre": "Rapport annuel 2024 : gestion administrative, comptable et financière",
+      "sous_titre": "Mon compte formation, Caisse des dépôts",
+      "emetteur": "caisse-des-depots",
+      "millesime": 2024,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/rapport-cpf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-services-personne",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le soutien de l'État aux services à la personne",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/services-personne.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-sg-cipdr",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation",
+      "sous_titre": "Observations définitives, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/sg-cipdr.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-snu",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le Service national universel",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/snu.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-soins-premier-recours",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'organisation territoriale des soins de premier recours",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2024/soins-premier-recours.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-aides-installation-medecins",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les aides à l'installation des médecins libéraux",
+      "sous_titre": "Communication à la commission des affaires sociales, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/aides-installation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-contemporaneisation-apl",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La contemporanéisation du versement des aides personnelles au logement",
+      "sous_titre": "Observations définitives, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/contemporaneisation-apl.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-dpe",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La mise en œuvre du diagnostic de performance énergétique",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/dpe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-rpa-echec-premier-cycle",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La prévention de l'échec en premier cycle universitaire",
+      "sous_titre": "Rapport public annuel 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/echec-premier-cycle.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-education-prioritaire",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'éducation prioritaire, une politique publique à repenser",
+      "sous_titre": "Communication à la commission des finances du Sénat, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/education-prioritaire.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-fraude-fiscale",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La lutte contre la fraude fiscale",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/lutte-fraude-fiscale.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-pacte-dutreil",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler",
+      "sous_titre": "Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/pacte-dutreil.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-plus-values-immobilieres-annexe",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'imposition des plus-values immobilières des particuliers : cahier annexe",
+      "sous_titre": "Communication à la commission des finances de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/pvi-annexe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-plus-values-immobilieres",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'imposition des plus-values immobilières des particuliers",
+      "sous_titre": "Communication à la commission des finances de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/pvi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-retraites-competitivite",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Impacts du système de retraites sur la compétitivité et l'emploi",
+      "sous_titre": "Communication au Premier ministre, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/retraites-competitivite-emploi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-retraites-situation-financiere",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Situation financière et perspectives du système de retraites",
+      "sous_titre": "Communication au Premier ministre, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/retraites-situation-financiere.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-rpa-orientation",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'orientation au collège et au lycée",
+      "sous_titre": "Rapport public annuel 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/rpa-orientation-college-lycee.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-gmbi-synthese",
+      "collection": "cour-des-comptes/divers",
+      "titre": "« Gérer mes biens immobiliers » : une campagne 2023 chaotique aux très lourdes conséquences financières pour l'État",
+      "sous_titre": "Synthèse du rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2025/synthese-gerer-mes-biens-immobiliers-gmbi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2026-fiscalite-locale",
+      "collection": "cpo/divers",
+      "titre": "Adapter la fiscalité locale aux compétences des collectivités territoriales",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/adapter-fiscalite-locale.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "profil": {
+        "body_line_min_width": 280
+      },
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2026-amendes-forfaitaires-delictuelles",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le bilan des amendes forfaitaires délictuelles",
+      "sous_titre": "Communication à la commission des finances de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/bilan-afd.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2026-encadrement-loyers",
+      "collection": "cour-des-comptes/divers",
+      "titre": "L'encadrement des loyers",
+      "sous_titre": "Communication à la commission des finances de l'Assemblée nationale, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/encadrement-loyers.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2026-filiere-automobile",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le soutien de l'État à la filière automobile",
+      "sous_titre": "Communication à la commission des finances du Sénat, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/filiere-auto.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2026-prime-activite",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La prime d'activité",
+      "sous_titre": "Communication à la commission des finances du Sénat, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/prime-activite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2026-fiscalite-locale-rp1",
+      "collection": "cpo/divers",
+      "titre": "La fiscalité locale : le niveau et la structure",
+      "sous_titre": "Adapter la fiscalité locale aux compétences des collectivités territoriales — Rapport particulier n° 1",
+      "emetteur": "cpo",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/rp1-fiscalite-locale.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2026-fiscalite-locale-rp2",
+      "collection": "cpo/divers",
+      "titre": "Fiscalité locale et inégalités",
+      "sous_titre": "Adapter la fiscalité locale aux compétences des collectivités territoriales — Rapport particulier n° 2",
+      "emetteur": "cpo",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/rp2-fiscalite-locale.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2026-fiscalite-locale-rp3",
+      "collection": "cpo/divers",
+      "titre": "Fiscalité locale et développement",
+      "sous_titre": "Adapter la fiscalité locale aux compétences des collectivités territoriales — Rapport particulier n° 3",
+      "emetteur": "cpo",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/rp3-fiscalite-locale.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2026-fiscalite-locale-rp4",
+      "collection": "cpo/divers",
+      "titre": "L'autonomie financière des collectivités territoriales",
+      "sous_titre": "Adapter la fiscalité locale aux compétences des collectivités territoriales — Rapport particulier n° 4",
+      "emetteur": "cpo",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/2026/rp4-fiscalite-locale.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2021-neb-gestion-finances-publiques",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Mission Gestion des finances publiques",
+      "sous_titre": "Note d'analyse de l'exécution budgétaire 2021, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2021,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/neb/2022/p156.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2023-neb-travail",
+      "collection": "cour-des-comptes/neb-travail",
+      "titre": "Mission « Travail et emploi »",
+      "sous_titre": "Analyse de l'exécution budgétaire 2023, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/neb/2023/travail.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-neb-travail",
+      "collection": "cour-des-comptes/neb-travail",
+      "titre": "Mission Travail et emploi",
+      "sous_titre": "Analyse de l'exécution budgétaire 2024, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/neb/2024/travail.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-neb-travail",
+      "collection": "cour-des-comptes/neb-travail",
+      "titre": "Mission Travail, emploi et administration des ministères sociaux",
+      "sous_titre": "Note de l'exécution budgétaire 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/neb/2025/travail.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-neb-cohesion-territoires",
+      "collection": "cour-des-comptes/neb-cohesion-des-territoires",
+      "titre": "Mission Cohésion des territoires",
+      "sous_titre": "Analyse de l'exécution budgétaire 2024, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/neb/2024/cohesion-territoires.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-neb-cohesion-territoires",
+      "collection": "cour-des-comptes/neb-cohesion-des-territoires",
+      "titre": "Missions Cohésion des territoires",
+      "sous_titre": "Note d'exécution budgétaire 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/neb/2025/cohesion-territoires.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-neb-controle-exploitation-aeriens",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Budget annexe Contrôle et exploitation aériens",
+      "sous_titre": "Analyse de l'exécution budgétaire 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/neb/2026/bacea.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-neb-sport-jeunesse",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Mission Sport, jeunesse et vie associative",
+      "sous_titre": "Analyse de l'exécution budgétaire 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/neb/2026/p163.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2024-ralfss",
+      "collection": "cour-des-comptes/ralfss",
+      "titre": "La sécurité sociale",
+      "sous_titre": "Rapport sur l'application des lois de financement de la sécurité sociale, mai 2024, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/ralfss/2024/2024.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2025-ralfss",
+      "collection": "cour-des-comptes/ralfss",
+      "titre": "La sécurité sociale",
+      "sous_titre": "Rapport sur l'application des lois de financement de la sécurité sociale, mai 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/ralfss/2025/2025.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cour-des-comptes-2026-ralfss",
+      "collection": "cour-des-comptes/ralfss",
+      "titre": "La sécurité sociale",
+      "sous_titre": "Rapport sur l'application des lois de financement de la sécurité sociale, mai 2026, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cour-des-comptes/ralfss/2026/2026.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cae-2013-note-02",
+      "collection": "cae/divers",
+      "titre": "Comment modérer les prix de l'immobilier ?",
+      "sous_titre": "Les notes du Conseil d'analyse économique, n° 2",
+      "emetteur": "cae",
+      "millesime": 2013,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cae/2013/note002-prix-immobilier.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cae-2021-note-69",
+      "collection": "cae/divers",
+      "titre": "Repenser l'héritage",
+      "sous_titre": "Les notes du Conseil d'analyse économique, n° 69",
+      "emetteur": "cae",
+      "millesime": 2021,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cae/2021/note069-repenser-heritage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cae-2021-focus-77",
+      "collection": "cae/divers",
+      "titre": "Repenser l'héritage : analyses supplémentaires",
+      "sous_titre": "Focus du Conseil d'analyse économique, n° 77",
+      "emetteur": "cae",
+      "millesime": 2021,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cae/2021/focus077-repenser-heritage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cae-2022-focus-90",
+      "collection": "cae/divers",
+      "titre": "Renforcer l'impact du crédit d'impôt recherche",
+      "sous_titre": "Focus du Conseil d'analyse économique, n° 90",
+      "emetteur": "cae",
+      "millesime": 2022,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cae/2022/focus090.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cae-2023-note-78",
+      "collection": "cae/divers",
+      "titre": "Les politiques publiques au défi du retour de l'inflation",
+      "sous_titre": "Les notes du Conseil d'analyse économique, n° 78",
+      "emetteur": "cae",
+      "millesime": 2023,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cae/2023/078-inflation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cae-2023-note-79",
+      "collection": "cae/divers",
+      "titre": "Que faut-il attendre des mécanismes de partage de la valeur ?",
+      "sous_titre": "Les notes du Conseil d'analyse économique, n° 79",
+      "emetteur": "cae",
+      "millesime": 2023,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cae/2023/note79-partage-valeur.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cae-2024-focus-103",
+      "collection": "cae/divers",
+      "titre": "Le diagnostic de performance énergétique des logements",
+      "sous_titre": "Focus du Conseil d'analyse économique, n° 103",
+      "emetteur": "cae",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cae/2023/focus103-dpe.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cae-2024-note-81",
+      "collection": "cae/divers",
+      "titre": "Efficacité énergétique des logements : rénover l'action publique",
+      "sous_titre": "Les notes du Conseil d'analyse économique, n° 81",
+      "emetteur": "cae",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cae/2024/note81-renovation-energetique.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cespm-2026-rapport",
+      "collection": "cespm/divers",
+      "titre": "8e rapport annuel au Parlement",
+      "sous_titre": "Comité éthique et scientifique de Parcoursup et Mon Master",
+      "emetteur": "cespm",
+      "millesime": 2026,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cespm/2026/8e-rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cor-2026-rapport-annuel",
+      "collection": "cor/divers",
+      "titre": "Évolutions et perspectives des retraites en France",
+      "sous_titre": "Rapport annuel du Conseil d'orientation des retraites, juin 2026",
+      "emetteur": "cor",
+      "millesime": 2026,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cor/2026/rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cor-2026-rapport-annuel-synthese",
+      "collection": "cor/divers",
+      "titre": "Évolutions et perspectives des retraites en France : synthèse",
+      "sous_titre": "Rapport annuel du Conseil d'orientation des retraites, juin 2026",
+      "emetteur": "cor",
+      "millesime": 2026,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cor/2026/synthese.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "hcfea-2021-depenses-enfants",
+      "collection": "hcfea/divers",
+      "titre": "L'évolution des dépenses sociales et fiscales consacrées aux enfants à charge au titre de la politique familiale",
+      "sous_titre": "Rapport du Conseil de la famille, Haut Conseil de la famille, de l'enfance et de l'âge",
+      "emetteur": "hcfea",
+      "millesime": 2021,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/hcfea/2021/depenses-sociales-fiscales-rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "iga-2010-videoprotection",
+      "collection": "iga/divers",
+      "titre": "Rapport complémentaire sur l'efficacité de la vidéoprotection",
+      "sous_titre": "Inspection générale de l'administration, Inspection générale de la police nationale, Inspection générale de la gendarmerie nationale",
+      "emetteur": "iga",
+      "millesime": 2010,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/iga/2010/igpn-iggn-videoprotection.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igas-2024-revue-depenses-apprentissage",
+      "collection": "igas/divers",
+      "titre": "Revue des dépenses publiques d'apprentissage et de formation professionnelle",
+      "sous_titre": "Rapport de l'Inspection générale des affaires sociales et de l'Inspection générale des finances",
+      "emetteur": "igas",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igas/2024/igf-2024-revue-depenses-apprentissage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igas-2026-amo-amc",
+      "collection": "igas/divers",
+      "titre": "Chiffrage de scénarios de réforme de l'articulation entre assurance maladie obligatoire et assurance maladie complémentaire",
+      "sous_titre": "Rapport de l'Inspection générale des affaires sociales et de l'Inspection générale des finances",
+      "emetteur": "igas",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igas/2026/igf-2026-amo-amc.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igas-2025-indemnites-rupture",
+      "collection": "igas/divers",
+      "titre": "Régime socio-fiscal des indemnités de rupture de contrat de travail",
+      "sous_titre": "Rapport de l'Inspection générale des affaires sociales et de l'Inspection générale des finances",
+      "emetteur": "igas",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igas/2026/igf-2026-indemnites-rupture.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igedd-2019-ptz",
+      "collection": "igedd/divers",
+      "titre": "Évaluation du prêt à taux zéro (PTZ)",
+      "sous_titre": "Rapport de l'Inspection générale des finances et du Conseil général de l'environnement et du développement durable",
+      "emetteur": "igedd",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igedd/2019/igf-cgedd-2019-evaluation-ptz.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igedd-2019-pinel",
+      "collection": "igedd/divers",
+      "titre": "Évaluation du dispositif d'aide fiscale à l'investissement locatif Pinel",
+      "sous_titre": "Rapport de l'Inspection générale des finances et du Conseil général de l'environnement et du développement durable",
+      "emetteur": "igedd",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igedd/2019/igf-cgedd-2019-pinel.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igedd-2025-sobriete-fonciere",
+      "collection": "igedd/divers",
+      "titre": "Évaluation des conséquences de la sobriété foncière sur l'économie de l'aménagement",
+      "sous_titre": "Rapport de l'Inspection générale des finances et de l'Inspection générale de l'environnement et du développement durable",
+      "emetteur": "igedd",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igedd/2025/igf-2025-sobriete-fonciere.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igesr-2023-dedoublement-classes",
+      "collection": "igesr/divers",
+      "titre": "Le dédoublement des classes de grande section, CP et CE1 en éducation prioritaire",
+      "sous_titre": "Rapport de l'Inspection générale de l'éducation, du sport et de la recherche, n° 22-23 032B",
+      "emetteur": "igesr",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igesr/2023/dedoublement-gs-cp-ce1.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igesr-2023-reforme-lycee",
+      "collection": "igesr/divers",
+      "titre": "La réforme du lycée général et technologique",
+      "sous_titre": "Rapport de l'Inspection générale de l'éducation, du sport et de la recherche",
+      "emetteur": "igesr",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igesr/2023/reforme-lycee-gt.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "igf-2024-revue-depenses-aides-entreprises",
+      "collection": "igf/divers",
+      "titre": "Revue de dépenses : les aides aux entreprises",
+      "sous_titre": "Rapport de l'Inspection générale des finances",
+      "emetteur": "igf",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/igf/2024/revue-depenses-aides-entreprises-295437.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "injep-2023-snu",
+      "collection": "injep/divers",
+      "titre": "Le Service national universel un an après : enquêtes auprès des participants de 2021",
+      "sous_titre": "Rapport d'étude, INJEP notes & rapports",
+      "emetteur": "injep",
+      "millesime": 2023,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/injep/2023/snu-un-an-apres.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "inserm-2021-alcool-synthese",
+      "collection": "inserm/divers",
+      "titre": "Réduction des dommages associés à la consommation d'alcool : synthèse et recommandations",
+      "sous_titre": "Expertise collective de l'Inserm",
+      "emetteur": "inserm",
+      "millesime": 2021,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/inserm/2021/alcool-synthese.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "irdes-2010-qes-158",
+      "collection": "irdes/divers",
+      "titre": "Les franchises ont-elles modifié les comportements d'achats de médicaments ?",
+      "sous_titre": "Questions d'économie de la santé, n° 158, Irdes",
+      "emetteur": "irdes",
+      "millesime": 2010,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/irdes/2010/qes158.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "irdes-2025-qes-301",
+      "collection": "irdes/divers",
+      "titre": "Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ?",
+      "sous_titre": "Questions d'économie de la santé, n° 301, Irdes",
+      "emetteur": "irdes",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/irdes/2025/qes301-sous-densite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "mildeca-2023-prix-alcool-synthese",
+      "collection": "mildeca/divers",
+      "titre": "Effets économiques et épidémiologiques de politiques de prix des boissons alcoolisées",
+      "sous_titre": "Synthèse de recherche, Mildeca",
+      "emetteur": "mildeca",
+      "millesime": 2023,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/mildeca/2023/etile-prix-alcool-synthese.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "mildeca-2023-strategie-2023-2027",
+      "collection": "mildeca/divers",
+      "titre": "Stratégie interministérielle de mobilisation contre les conduites addictives 2023-2027",
+      "sous_titre": "Mission interministérielle de lutte contre les drogues et les conduites addictives",
+      "emetteur": "mildeca",
+      "millesime": 2023,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/mildeca/2023/simca-2023-2027.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     }
   ]
 }
