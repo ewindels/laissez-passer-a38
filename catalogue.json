@@ -32162,6 +32162,726 @@
       },
       "parseur": "pap-rap@2006",
       "a_completer": []
+    },
+    {
+      "id": "cpo-2015-tva",
+      "collection": "cpo/divers",
+      "titre": "La taxe sur la valeur ajoutée",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2015,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2015/rapport-tva.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "profil": {
+        "body_line_min_width": 280
+      },
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2015-tva-rp3",
+      "collection": "cpo/divers",
+      "titre": "L'incidence économique de la TVA",
+      "sous_titre": "La taxe sur la valeur ajoutée — Rapport particulier n° 3",
+      "emetteur": "cpo",
+      "millesime": 2015,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2015/rp3-incidence-eco.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2015-tva-rp4",
+      "collection": "cpo/divers",
+      "titre": "La TVA comme instrument de politique économique",
+      "sous_titre": "La taxe sur la valeur ajoutée — Rapport particulier n° 4",
+      "emetteur": "cpo",
+      "millesime": 2015,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2015/rp4-politique-eco.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2019-fiscalite-environnementale",
+      "collection": "cpo/divers",
+      "titre": "La fiscalité environnementale au défi de l'urgence climatique",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2019/fiscalite-environnementale.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "profil": {
+        "body_line_min_width": 280
+      },
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2019-fiscalite-environnementale-rp1",
+      "collection": "cpo/divers",
+      "titre": "Panorama de la fiscalité environnementale en France",
+      "sous_titre": "La fiscalité environnementale au défi de l'urgence climatique — Rapport particulier n° 1",
+      "emetteur": "cpo",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2019/rp1-panorama.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2019-fiscalite-environnementale-rp4",
+      "collection": "cpo/divers",
+      "titre": "Les effets macroéconomiques et environnementaux de la fiscalité carbone",
+      "sous_titre": "La fiscalité environnementale au défi de l'urgence climatique — Rapport particulier n° 4",
+      "emetteur": "cpo",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2019/rp4-macro.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2019-fiscalite-environnementale-rp5",
+      "collection": "cpo/divers",
+      "titre": "Les effets économiques de la fiscalité environnementale sur les ménages et les entreprises",
+      "sous_titre": "La fiscalité environnementale au défi de l'urgence climatique — Rapport particulier n° 5",
+      "emetteur": "cpo",
+      "millesime": 2019,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2019/rp5-menages-entreprises.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2020-fiscalite-economie-numerisee",
+      "collection": "cpo/divers",
+      "titre": "Adapter la fiscalité des entreprises à une économie mondiale numérisée",
+      "sous_titre": "Synthèse du rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2020/fiscalite-economie-numerisee.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2021-fiscalite-innovation",
+      "collection": "cpo/divers",
+      "titre": "La fiscalité de l'innovation : améliorer l'efficacité des dispositifs existants, poursuivre leur évaluation",
+      "sous_titre": "Rapport particulier pour le Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2021,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2021/fiscalite-innovation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2023-fiscalite-logement",
+      "collection": "cpo/divers",
+      "titre": "Pour une fiscalité du logement plus cohérente",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2023/fiscalite-logement.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "profil": {
+        "body_line_min_width": 280
+      },
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2023-tva",
+      "collection": "cpo/divers",
+      "titre": "La taxe sur la valeur ajoutée (TVA), un impôt à recentrer sur son objectif de rendement pour les finances publiques",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2023/tva.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2024-egalite-imposition-revenus-rp2",
+      "collection": "cpo/divers",
+      "titre": "La progressivité de l'imposition des revenus des personnes physiques",
+      "sous_titre": "Conforter l'égalité des citoyens devant l'imposition des revenus — Rapport particulier n° 2",
+      "emetteur": "cpo",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2024/rp2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2025-cadre-fiscal-industrie",
+      "collection": "cpo/divers",
+      "titre": "Tracer un cadre fiscal et social pluriannuel pour l'industrie française",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2025/cadre-fiscal-industrie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "profil": {
+        "body_line_min_width": 280
+      },
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2025-imposition-patrimoine",
+      "collection": "cpo/divers",
+      "titre": "Corriger les principales distorsions de l'imposition du patrimoine",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2025/imposition-patrimoine.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "profil": {
+        "body_line_min_width": 280
+      },
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2025-imposition-patrimoine-rp3",
+      "collection": "cpo/divers",
+      "titre": "Efficacité économique des prélèvements obligatoires sur le patrimoine des ménages",
+      "sous_titre": "Corriger les principales distorsions de l'imposition du patrimoine — Rapport particulier n° 3",
+      "emetteur": "cpo",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2025/rapport-particulier-3.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2025-imposition-patrimoine-rp4",
+      "collection": "cpo/divers",
+      "titre": "Prélèvements obligatoires sur le patrimoine des ménages et inégalités de patrimoine",
+      "sous_titre": "Corriger les principales distorsions de l'imposition du patrimoine — Rapport particulier n° 4",
+      "emetteur": "cpo",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2025/rapport-particulier-4.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "cpo-2026-fiscalite-energie",
+      "collection": "cpo/divers",
+      "titre": "Quel avenir pour la fiscalité de l'énergie ?",
+      "sous_titre": "Rapport du Conseil des prélèvements obligatoires",
+      "emetteur": "cpo",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/cpo/2026/fiscalite-energie.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "profil": {
+        "body_line_min_width": 280
+      },
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2017-na51",
+      "collection": "france-strategie/divers",
+      "titre": "Peut-on éviter une société d'héritiers ?",
+      "sous_titre": "La Note d'analyse n° 51, France Stratégie",
+      "emetteur": "france-strategie",
+      "millesime": 2017,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2017/na51.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2018-cp-cice",
+      "collection": "france-strategie/divers",
+      "titre": "CICE - Rapport 2018",
+      "sous_titre": "Communiqué du Comité de suivi du crédit d'impôt pour la compétitivité et l'emploi, France Stratégie",
+      "emetteur": "france-strategie",
+      "millesime": 2018,
+      "type": "communique",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2018/cp-cice.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2019-zan",
+      "collection": "france-strategie/divers",
+      "titre": "Objectif « Zéro artificialisation nette » : quels leviers pour protéger les sols ?",
+      "sous_titre": "Rapport de France Stratégie",
+      "emetteur": "france-strategie",
+      "millesime": 2019,
+      "type": "rapport",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2019/zan.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2020-synthese-cice",
+      "collection": "france-strategie/divers",
+      "titre": "Évaluation du crédit d'impôt pour la compétitivité et l'emploi",
+      "sous_titre": "Synthèse des travaux d'approfondissement, France Stratégie",
+      "emetteur": "france-strategie",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2020/synthese-cice.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2023-fiscalite-capital",
+      "collection": "france-strategie/divers",
+      "titre": "Comité d'évaluation des réformes de la fiscalité du capital",
+      "sous_titre": "Rapport final, France Stratégie",
+      "emetteur": "france-strategie",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2023/fiscalite-capital-rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2023-pacte",
+      "collection": "france-strategie/divers",
+      "titre": "Comité de suivi et d'évaluation de la loi PACTE",
+      "sous_titre": "Quatrième rapport, France Stratégie",
+      "emetteur": "france-strategie",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2023/pacte-4e-rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2024-exonerations-cotisations",
+      "collection": "france-strategie/divers",
+      "titre": "Les politiques d'exonérations de cotisations sociales : une inflexion nécessaire",
+      "sous_titre": "Rapport d'Antoine Bozio et Étienne Wasmer, France Stratégie",
+      "emetteur": "france-strategie",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2024/bozio-wasmer-exonerations.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2024-relance-vehicules-propres",
+      "collection": "france-strategie/divers",
+      "titre": "Le soutien aux véhicules propres",
+      "sous_titre": "Comité d'évaluation du plan France Relance, rapport final, volume II, chapitre 7",
+      "emetteur": "france-strategie",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2024/france-relance-vehicules-propres.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2024-na139",
+      "collection": "france-strategie/divers",
+      "titre": "Le soutien au développement des véhicules électriques est-il adapté ?",
+      "sous_titre": "La Note d'analyse n° 139, France Stratégie",
+      "emetteur": "france-strategie",
+      "millesime": 2024,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2024/na139-vehicules-electriques.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "france-strategie-2024-relance-apprentissage",
+      "collection": "france-strategie/divers",
+      "titre": "Le plan 1 jeune 1 solution",
+      "sous_titre": "Comité d'évaluation du plan France Relance, rapport final, volume II, chapitre 11",
+      "emetteur": "france-strategie",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/france-strategie/2024/relance-apprentissage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     }
   ]
 }
