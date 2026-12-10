@@ -67,6 +67,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Symptôme | Fonction | Fichier |
 | --- | --- | --- |
 | Gras ou rangée hors grille pris pour un titre ; aucun titre reconnu | `heading_styles`, `HeadingStyles`, `amount_row` | `parseur/titres.py`, `parseur/blocs.py` |
+| Aucune ligne de texte courant aussi large que le profil (colonne étroite, petit format) : la taille du corps se mesure sur ce qui approche la largeur de la colonne (`corps-colonne-etroite`) | `heading_styles`, `BODY_LINE_NARROW_RATIO` | `parseur/titres.py` |
 | Titre rendu comme paragraphe ou inversement | `block_items`, `HeadingStyles.is_heading_line` | `parseur/blocs.py`, `parseur/titres.py` |
 | Paragraphe en gras ou en couleur du texte courant (bleu d'une présentation stratégique) pris pour un titre | `heading_styles`, `HeadingStyles.body_prose`, `line_color` | `parseur/titres.py`, `parseur/blocs.py` |
 | Page en deux colonnes lue ligne à ligne (`deux-colonnes`) ; suite d'une puce ou d'un paragraphe énuméré (« a) », « 2. », alinéa numéroté en marge « (123) », `ENUMERE`) à retrait suspendu, mesurée sur la première ligne de la suite, ou haut de la colonne droite qui continue la gauche, restée en paragraphe | `gutter`, `column_order` ; `merge_within_page` | `parseur/page.py`, `parseur/blocs.py` |

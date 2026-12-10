@@ -13,6 +13,8 @@ MAX_HEADING_CHARS = 300
 
 
 MAX_HEADING_LINES = 3
+# Repli quand aucune ligne n'atteint la largeur du profil : part du 9e décile des largeurs (`heading_styles`).
+BODY_LINE_NARROW_RATIO = 0.75
 # Un titre plus long, si toutes ses lignes sont au-dessus de la taille du corps et la première en gras (`block_items`).
 MAX_LONG_HEADING_LINES = 6
 MAX_LONG_HEADING_CHARS = 450
@@ -220,19 +222,25 @@ def heading_styles(all_lines, heights, exclude_pages=(), table_rects=None):
     # écartées : des cellules larges, sur plusieurs lignes, imitent sinon du texte courant.
     table_rects = table_rects or {}
     chars, colors = collections.Counter(), collections.Counter()
+    courantes = []
     for pno, lines in enumerate(all_lines):
         if pno in exclude_pages:
             continue
         per_block = collections.Counter(ln["block"] for ln in lines)
         rects = table_rects.get(pno, ())
-        for ln in lines:
-            if zone(ln, heights[pno]) != "corps" or ln["bold"] or ln["italic"]:
-                continue
-            if rects and centre_in(ln, rects):
-                continue
-            if per_block[ln["block"]] >= 3 and ln["bbox"][2] - ln["bbox"][0] > actif().body_line_min_width:
-                chars[ln["size"]] += len(ln["text"].strip())
-                colors[line_color(ln)] += len(ln["text"].strip())
+        courantes += [ln for ln in lines if zone(ln, heights[pno]) == "corps" and not ln["bold"] and not ln["italic"]
+                      and not (rects and centre_in(ln, rects)) and per_block[ln["block"]] >= 3]
+    largeur = actif().body_line_min_width
+    larges = sorted(ln["bbox"][2] - ln["bbox"][0] for ln in courantes)
+    if larges and larges[-1] <= largeur:
+        # colonne de texte étroite (Cour des comptes, CPO, petit format) : aucune ligne n'atteint la largeur du
+        # profil ; le texte courant est alors ce qui approche la largeur de la colonne
+        compte("corps-colonne-etroite")
+        largeur = BODY_LINE_NARROW_RATIO * larges[int(len(larges) * 0.9)]
+    for ln in courantes:
+        if ln["bbox"][2] - ln["bbox"][0] > largeur:
+            chars[ln["size"]] += len(ln["text"].strip())
+            colors[line_color(ln)] += len(ln["text"].strip())
     body = max(chars, key=chars.get)
     # un second corps, un peu plus petit, qui porte une bonne part du texte courant (une partie
     # du document composée en 8 pt, le reste en 9 pt) : ses lignes en gras sont des titres
