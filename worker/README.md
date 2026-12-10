@@ -21,6 +21,7 @@ Rien n'est stocké à ces adresses. Le Worker lit la plage d'octets de `<id>` da
 - les entités d'une série : `series/<serie>/entites/<clé>.json` ;
 - une section ou un tableau du texte : `corpus/<collection>/<doc-id>/texte/<id>.md` (`texte.octets.json`, `texte.md`) ;
 - un morceau du sommaire : `corpus/<collection>/<doc-id>/sommaire/<id>.md` (`sommaire.octets.json`, `sommaire.md`).
+- l'index des clés et le résumé d'une entité de série : `series/<serie>/cles/<id>.md` et `series/<serie>/resume/<clé>.md` (`cles.md`, `resume.md` et leurs octets).
 
 L'identifiant est encodé par `encodeURIComponent` (une clé de série peut contenir `:` ou `/`, par exemple `impot%3Aimpot-sur-le-revenu%2Fdont-credit-d-impot.json`). Le Worker découpe le chemin avant de décoder l'identifiant pour qu'un `%2F` reste dans la clé. Si `<nom>.octets.json` n'existe pas ou ne connaît pas l'identifiant, le Worker sert l'objet stocké à ce chemin s'il existe.
 

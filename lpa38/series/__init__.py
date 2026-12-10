@@ -4,7 +4,9 @@ Une série vit dans `series/<serie>/`, toujours sous la même forme (docs/format
 - `serie.json` : métadonnées, preuves, contrôles, et `cles` (clé, intitulé courant, anciens intitulés) ;
 - `entites.jsonl` : une ligne par entité suivie, avec ses `etats` (si la série en a) et tous ses `points` ;
 - `entites.octets.json` : la plage d'octets de chaque ligne, d'où `entites/<clé>.json` (Worker, `lpa38 servir`) ;
-- `points.parquet` : tous les points, pour l'analyse (SQL, DuckDB).
+- `points.parquet` : tous les points, pour l'analyse (SQL, DuckDB) ;
+- `cles.md` et `resume.md` (avec leurs octets) : l'index des clés et chaque entité en bref, pour les agents
+  (`series/vues.py`).
 
 Un dossier n'a qu'un type de clé. Rien n'y est saisi à la main : `lpa38 series` réécrit tout à partir
 de `corpus/` et des référentiels (`referentiels/entites/`).
@@ -260,8 +262,10 @@ def ecrire(d, meta, entites, points, etats=None, liens=None):
     with open(os.path.join(d, OCTETS), "w") as f:
         json.dump(octets, f, ensure_ascii=False, separators=(",", ":"))
     _parquet(os.path.join(d, POINTS), points)
+    from . import vues
+    vues.ecrire(d, entites, par.get("points", {}))
     for fn in os.listdir(d):
-        if fn not in ("serie.json", ENTITES, OCTETS, POINTS):
+        if fn not in ("serie.json", ENTITES, OCTETS, POINTS) + vues.FICHIERS:
             os.remove(os.path.join(d, fn))
     return d
 

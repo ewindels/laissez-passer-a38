@@ -280,7 +280,7 @@ Les 3 types d'enregistrements (`depense-fiscale`, `evaluation-prealable`, `recet
 
 ## 9. Séries
 
-Une série suit des entités d'une édition à l'autre. Elle est recalculée par `lpa38 series` à partir de `corpus/` et des référentiels manuels `referentiels/entites/*.json`. Toutes les séries partagent les mêmes quatre fichiers :
+Une série suit des entités d'une édition à l'autre. Elle est recalculée par `lpa38 series` à partir de `corpus/` et des référentiels manuels `referentiels/entites/*.json`. Toutes les séries ont les mêmes fichiers :
 
 ```
 series/<serie>/
@@ -288,7 +288,11 @@ series/<serie>/
   entites.jsonl        une ligne par entité (`cle`, intitulés, éditions, `etats`, `points`…)
   entites.octets.json  index d'octets ; sert entites/<clé>.json
   points.parquet       tous les points de la série en format colonnaire
+  cles.md              index des clés en morceaux (cles.octets.json ; sert cles/<id>.md)
+  resume.md            chaque entité en bref (resume.octets.json ; sert resume/<clé>.md)
 ```
+
+**Vues pour les agents** (`lpa38/series/vues.py`). Un agent ne devine pas une clé (`programme:P501` pour l'Élysée) et ne doit pas télécharger `serie.json` (jusqu'à 3 Mo) pour la trouver. `cles/racine.md` liste les groupes du premier rang ; chaque groupe a son morceau (`cles/<id>.md`) : les crédits par mission (chaque programme, puis ses actions), les indicateurs par mission, programme puis indicateur, les dépenses fiscales par rubrique ; les petites séries tiennent dans la racine. Chaque ligne d'entité donne son intitulé, sa clé, ses éditions et ses anciens intitulés. `resume/<clé>.md` donne l'entité en quelques Ko : une ligne par année et par colonne (grandeur, nature, référence selon la série), avec la valeur de la dernière édition qui la donne, sa source et le nombre d'éditions (« ≠ n valeurs » si elles ne s'accordent pas). Les points par titre des crédits restent dans `entites/<clé>.json`, qui garde tout.
 
 Chaque point cite sa provenance : **`source`** (`doc-id#pXXX-tYYY` ou bloc) et, lorsqu'il vient d'un tableau lu par un schéma, **`cellule`** (`{"tableau", "rangee", "colonne"}`, clé de son observation). `lpa38 series --anomalies` exécute les contrôles inter-éditions de chaque série.
 
