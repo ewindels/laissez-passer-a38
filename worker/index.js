@@ -9,6 +9,10 @@
 // (`corpus/…/<doc-id>/texte/<id>.md`) et un morceau du sommaire (`corpus/…/<doc-id>/sommaire/<id>.md`,
 // lpa38/build.py). L'id est encodé (`encodeURIComponent`) : une clé de série contient `:` et parfois `/`.
 // Le Worker ne met rien en forme : la plage est déjà ce qu'on sert. `lpa38 servir` fait la même chose en local.
+//
+// Cache : une réponse entière (GET sans Range, statut 200) est gardée dans le cache de Cloudflare
+// (`caches.default`) le temps de son `Cache-Control` ; une requête suivante ne lit plus R2. Une publication
+// se voit donc au plus après CACHE secondes (une semaine pour `archive/`, dont un fichier ne change jamais).
 
 // Sur le chemin encore encodé : un `/` de l'id reste `%2F`.
 const LIGNE = /^(.+)\/([^/]+)\/([^/]+)\.(json|md)$/;
@@ -20,6 +24,9 @@ const SOURCE = { json: "jsonl", md: "md" };
 // dans `series/` (lpa38/assets/entite.js).
 const ENTITE = /^s\/[^/]+\/[^/]+\/index\.html$/;
 
+const CACHE = 3600;
+const CACHE_ARCHIVE = 7 * 24 * 3600;
+
 // Pour un objet envoyé sans type (rclone le déduit de l'extension, sauf pour .jsonl et .md).
 const TYPES = {
   json: "application/json; charset=utf-8",
@@ -29,27 +36,39 @@ const TYPES = {
 };
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (request.method !== "GET" && request.method !== "HEAD") {
       return new Response("Méthode non permise\n", { status: 405, headers: { Allow: "GET, HEAD" } });
     }
-    const brut = new URL(request.url).pathname.replace(/^\/+/, "");
-    let key, m;
-    try {
-      key = decodeURIComponent(brut);
-      m = brut.match(LIGNE);
-      if (m) m = [decodeURIComponent(`${m[1]}/${m[2]}`), decodeURIComponent(m[3]), m[4]];
-    } catch {
-      return new Response("Chemin mal encodé\n", { status: 400 });
+    const gardable = request.method === "GET" && !request.headers.has("Range");
+    if (gardable) {
+      const garde = await caches.default.match(request);
+      if (garde) return garde;
     }
-    if (key === "" || key.endsWith("/")) key += "index.html";
-    if (m) {
-      const r = await ligne(env.BUCKET, ...m, request);
-      if (r) return r;
-    }
-    return objet(env.BUCKET, key, request);
+    const r = await servir(request, env);
+    if (gardable && r.status === 200) ctx.waitUntil(caches.default.put(request, r.clone()));
+    return r;
   },
 };
+
+// Ce que sert une adresse, avant le cache.
+async function servir(request, env) {
+  const brut = new URL(request.url).pathname.replace(/^\/+/, "");
+  let key, m;
+  try {
+    key = decodeURIComponent(brut);
+    m = brut.match(LIGNE);
+    if (m) m = [decodeURIComponent(`${m[1]}/${m[2]}`), decodeURIComponent(m[3]), m[4]];
+  } catch {
+    return new Response("Chemin mal encodé\n", { status: 400 });
+  }
+  if (key === "" || key.endsWith("/")) key += "index.html";
+  if (m) {
+    const r = await ligne(env.BUCKET, ...m, request);
+    if (r) return r;
+  }
+  return objet(env.BUCKET, key, request);
+}
 
 // La plage `id` de `<base>.jsonl` (ou `<base>.md`), ou null si `<base>.octets.json` n'existe pas (ce n'est
 // pas une adresse de plage, ou une publication d'avant le Worker, où le fichier est stocké) ou ne connaît pas
@@ -65,7 +84,7 @@ async function ligne(bucket, base, id, ext, request) {
   const headers = new Headers({
     "Content-Type": TYPES[ext],
     "Content-Length": String(fin - debut),
-    "Cache-Control": "public, max-age=300",
+    "Cache-Control": `public, max-age=${CACHE}`,
     "Access-Control-Allow-Origin": "*",
     ETag: `"${corps.etag}-${encodeURIComponent(id)}"`,
   });
@@ -93,6 +112,7 @@ async function objet(bucket, key, request) {
     if (type) headers.set("Content-Type", type);
   }
   headers.set("ETag", obj.httpEtag);
+  headers.set("Cache-Control", `public, max-age=${key.startsWith("archive/") ? CACHE_ARCHIVE : CACHE}`);
   headers.set("Accept-Ranges", "bytes");
   headers.set("Access-Control-Allow-Origin", "*");
   if (!("body" in obj)) {

@@ -32,3 +32,18 @@ L'identifiant est encodé par `encodeURIComponent` (une clé de série peut cont
   cd worker && npx wrangler deploy
   ```
 - **Domaine public** : lors de la première mise en place, retirer le domaine personnalisé du bucket R2 (`R2 > Settings > Custom Domains`), puis le déclarer dans `routes` de `worker/wrangler.toml`.
+
+## Cache
+
+Une réponse entière (GET sans `Range`, statut 200) est gardée dans le cache de Cloudflare (`caches.default`) pendant une heure, une semaine pour `archive/`. Une requête suivante ne lit plus R2 : un robot d'indexation qui parcourt les 40 000 pages du plan du site ne consomme ses opérations R2 qu'une fois par heure et par page. Contrepartie : une publication se voit au plus une heure après. Pour la voir tout de suite, purger le cache du domaine (`Caching > Configuration > Purge Everything`).
+
+## Première mise en ligne
+
+1. Vérifier la syntaxe : `node --check worker/index.js` (Node n'est pas requis ailleurs dans le dépôt).
+2. Choisir le domaine, le déclarer dans `routes` de `wrangler.toml`, puis `npx wrangler deploy`.
+3. Publier avec l'adresse publique et l'éditeur des mentions légales :
+   ```bash
+   LPA38_URL=https://<domaine> LPA38_EDITEUR="<nom, ou nom et adresse>" .venv/bin/python -m lpa38 publier
+   ```
+   `LPA38_URL` sert au plan du site (`sitemap.xml`, cité par `robots.txt`) et au lien « Signaler une erreur » ; sans `LPA38_EDITEUR`, la page `a-propos.html` affiche « à compléter ».
+4. Déclarer `https://<domaine>/sitemap.xml` dans Google Search Console et Bing Webmaster Tools.
