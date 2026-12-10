@@ -70,10 +70,49 @@ def table_caption(t, pages, suite=None):
     return " · ".join(parts)
 
 
+def entetes_affiches(t):
+    """L'en-tête d'une colonne tel qu'on l'affiche : `colonnes`, sauf quand une cellule d'en-tête fusionnée
+    au-dessus (« Prévision LFI » sur « Titre 2 », « Autres titres », « Total ») n'y figure que sur la
+    1re colonne. On écrit alors le chemin entier (`colonnes_chemins`), si les morceaux de `colonnes` y sont
+    dans l'ordre : une correction portée par `colonnes` reste. Une colonne sans en-tête à elle reste vide,
+    sans répéter le libellé d'une voisine."""
+    head, rangs, chemins = t.get("colonnes") or [], t.get("en_tetes") or [], t.get("colonnes_chemins") or []
+    if len(rangs) < 2:
+        return head
+    out = list(head)
+    for j, col in enumerate(head):
+        chemin = chemins[j] if j < len(chemins) else []
+        morceaux = [" ".join(r[j].split()) for r in rangs if j < len(r) and (r[j] or "").strip()]
+        if not morceaux or " ".join(morceaux) != " ".join(col.split()) or len(chemin) <= len(morceaux):
+            continue
+        reste = iter(chemin)
+        if all(m in reste for m in morceaux):
+            out[j] = " ".join(chemin)
+    return out
+
+
+def lignes_affichees(t):
+    """Les rangées telles qu'on les affiche. Dans un tableau de RAP lu sur deux lignes (`rap-deux-lignes`),
+    la 2e rangée de chaque action, sans libellé dans le PDF (« Prévision LFI » et « Consommation » sont
+    dans l'en-tête), reçoit « Consommation » dans sa dernière colonne de libellé."""
+    rows, fam = t["lignes"], t.get("famille") or {}
+    if fam.get("lecture") != "rap-deux-lignes" or not fam.get("colonnes"):
+        return rows
+    k = min(j for j, _ in fam["colonnes"])
+    if k < 1:
+        return rows
+    rows = list(rows)
+    for i, r in fam.get("rangees") or ():
+        if r.get("phase") == "execute" and i < len(rows) and not any((c or "").strip() for c in rows[i][:k]):
+            rows[i] = list(rows[i])
+            rows[i][k - 1] = "Consommation"
+    return rows
+
+
 def _table(t, pages, suite=None, label=None):
     from .parseur.tableaux import is_group_row
-    head = t.get("colonnes") or []
-    rows = t["lignes"]
+    head = entetes_affiches(t)
+    rows = lignes_affichees(t)
     width = max([len(head)] + [len(r) for r in rows]) if (head or rows) else 0
     if not width:
         return ""

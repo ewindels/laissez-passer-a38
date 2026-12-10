@@ -85,8 +85,41 @@
     return out.join("");
   }
 
+  // Comme markdown.py : entetes_affiches, lignes_affichees.
+  function norm(s) { return (s || "").split(/\s+/).filter(Boolean).join(" "); }
+  function entetesAffiches(t) {
+    var head = t.colonnes || [], rangs = t.en_tetes || [], chemins = t.colonnes_chemins || [];
+    if (rangs.length < 2) return head;
+    return head.map(function (col, j) {
+      var chemin = chemins[j] || [];
+      var morceaux = rangs.filter(function (r) { return j < r.length && norm(r[j]); }).map(function (r) { return norm(r[j]); });
+      if (!morceaux.length || morceaux.join(" ") !== norm(col) || chemin.length <= morceaux.length) return col;
+      var k = 0;
+      var ok = morceaux.every(function (m) {
+        while (k < chemin.length && chemin[k] !== m) k++;
+        return k++ < chemin.length;
+      });
+      return ok ? chemin.join(" ") : col;
+    });
+  }
+  function lignesAffichees(t) {
+    var rows = t.lignes, fam = t.famille || {};
+    if (fam.lecture !== "rap-deux-lignes" || !(fam.colonnes || []).length) return rows;
+    var k = Math.min.apply(null, fam.colonnes.map(function (c) { return c[0]; }));
+    if (k < 1) return rows;
+    rows = rows.slice();
+    (fam.rangees || []).forEach(function (x) {
+      var i = x[0];
+      if (x[1].phase === "execute" && i < rows.length && !rows[i].slice(0, k).some(function (c) { return norm(c); })) {
+        rows[i] = rows[i].slice();
+        rows[i][k - 1] = "Consommation";
+      }
+    });
+    return rows;
+  }
+
   function tableHtml(t, pages, suite) {
-    var head = t.colonnes || [], rows = t.lignes;
+    var head = entetesAffiches(t), rows = lignesAffichees(t);
     var width = Math.max.apply(null, [head.length].concat(rows.map(function (r) { return r.length; })));
     var num = numericColumns(t);
     function cls(i) { return num[i] ? ' class="num"' : ""; }

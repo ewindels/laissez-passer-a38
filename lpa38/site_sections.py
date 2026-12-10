@@ -9,7 +9,7 @@ section (`debut` pour ce qui précède le premier titre)."""
 import json
 import os
 
-from .markdown import apply_marks, numeric_columns, table_caption
+from .markdown import apply_marks, entetes_affiches, lignes_affichees, numeric_columns, table_caption
 from .parseur.tableaux import is_group_row
 from .site_commun import STATUTS, esc
 
@@ -80,7 +80,7 @@ def _lien(cible, page, page_de):
 
 def _table(b, t):
     pages = [b["page"]] + [x["page"] for x in b.get("suite") or ()]
-    head, rows = t.get("colonnes") or [], t.get("lignes") or []
+    head, rows = entetes_affiches(t), lignes_affichees(t) if t.get("lignes") else []
     width = max([len(head)] + [len(r) for r in rows])
     num = numeric_columns(t)
     cls = lambda i: ' class="num"' if i in num else ""
