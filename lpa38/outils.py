@@ -127,8 +127,10 @@ def page(entry, root, out_dir, n, show_pdf=False, full=False, spans=False, filet
             print(f"  {b['id']:9s} {b['type']}{extra}{corr} : {txt if full else court(txt)}")
     if show_pdf or spans or filets:
         import pymupdf
+        from .parseur import source
         doc = pymupdf.open(depot.source_path(root, entry["fichier_local"]))
         pg = doc[n - 1]
+        source.redresser_page(pg)
         print(f"\n(page de {pg.rect.width:.0f} × {pg.rect.height:.0f} pt)")
         cap = None if (full or ymin is not None or ymax is not None) else 80
         if show_pdf:

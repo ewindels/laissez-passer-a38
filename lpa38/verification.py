@@ -64,6 +64,7 @@ def lignes_pdf(entry, root):
         if cached is not None and "lignes" in cached[0]:
             return cached[0]["lignes"]
     with pymupdf.open(src) as doc:
+        source.redresser(doc)
         return {i + 1: [(*l["bbox"], l["text"]) for l in source.page_lines(p) if not l["vertical"]]
                 for i, p in enumerate(doc)}
 

@@ -51,7 +51,7 @@ Un changement des contrôles (`controles.py`, `admission.py`, `signalements.py`,
 
 `build.py` › `produire()` enchaîne quatre étapes nommées :
 
-1. `extraire_pdf` (`parseur/extraction.py`) : `source.page_lines`, `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
+1. `extraire_pdf` (`parseur/extraction.py`) : `source.redresser` (page tournée à texte perpendiculaire : rotation retirée, tout se lit dans le sens de lecture), `source.page_lines`, `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
 2. `appliquer_surcouches` : coquilles d'office (`coquilles.appliquer`, avec le hook `parseur.coquilles`) puis corrections manuelles (`corrections.apply`).
 3. `structurer_tableaux` : valeurs (`structure.table_values`), totaux (`totaux.calculs`, avec `parseur.exclure_colonne_total`), structure logique (`structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`), légende et nom du tableau (`schemas.legende`, `schemas.noms` : chemin des titres au-dessus), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), `enrichir_tableaux`, `enregistrements`, puis défauts de grille publiés (`defauts`, `valeurs` vidées pour deux montants lus en un).
 4. `ecrire_document` : écriture de `corpus/…` (`sortie.py`, `markdown.py`) et, dans `controles.json`, ce que la production a mesuré (couverture par page et finale, avertissements, corrections, coquilles, règles).
@@ -77,6 +77,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Titre encadré lu comme tableau d'une cellule (`titre-encadre`) | `framed_heading` (dans `generic_page`) | `parseur/page.py` |
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `parseur/texte.py` |
 | Année verticale ou lettres espacées (« A N N E X E ») | `_attach_vertical_year`, `_close_letter_spacing` | `parseur/source.py` |
+| Page paysage tournée (`page-tournee`, texte lu à la verticale et en double) ; son en-tête ou pied imprimé dans le sens d'origine (`page-tournee-gabarit`) | `redresser`, `redresser_page`, `_gabarit_d_origine` | `parseur/source.py` |
 | Puces, tirets de liste, notes `[n]` groupées | `block_items`, `BULLETS`, `is_dash_item`, `DASH_ITEM` | `parseur/blocs.py` |
 | Récapitulatif des objectifs et indicateurs (PAP, RAP) fondu en un bloc : un titre par ligne « OBJECTIF n : » ou « INDICATEUR n.m : », suite de ligne recollée (règle `objectif-indicateur-separes`) | `block_items`, `OBJECTIF_LIGNE`, `continues_heading` | `parseur/blocs.py` |
 | Paragraphe ou titre long coupé sur la page ou entre pages | `merge_within_page`, `continues`, `continues_heading`, `merge_across_pages` | `parseur/blocs.py`, `parseur/recollement.py` |

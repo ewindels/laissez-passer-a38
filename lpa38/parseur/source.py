@@ -88,6 +88,38 @@ def _attach_vertical_year(lines):
         compte("annee-verticale")
 
 
+_REDRESSEES = {}  # nom du PDF -> {page dont la rotation a été retirée : (matrice vers le repère d'origine, hauteur)}
+
+
+def redresser(doc):
+    """Retire la rotation des pages tournées dont le texte est perpendiculaire (`redresser_page`)."""
+    faites = _REDRESSEES.setdefault(doc.name, {})
+    for page in doc:
+        origine = (~page.rotation_matrix, page.mediabox.height) if getattr(page, "rotation", 0) else None
+        if redresser_page(page):
+            faites[page.number] = origine
+    return doc
+
+
+def redresser_page(page):
+    """Page tournée (`/Rotate`) dont le texte est perpendiculaire (tableau paysage) : PyMuPDF lit ses lignes
+    dans le repère non tourné, à la verticale. On retire la rotation en gardant l'apparence : texte, filets et
+    tableaux se lisent alors dans le sens de lecture, comme une page ordinaire. Ne touche que le document ouvert."""
+    if not getattr(page, "rotation", 0):
+        return False
+    lignes = [l for b in page.get_text("dict")["blocks"] if b["type"] == 0 for l in b["lines"]]
+    n = lambda ls: sum(len(s["text"].strip()) for l in ls for s in l["spans"])
+    if n([l for l in lignes if abs(l["dir"][1]) > 0.9]) * 2 <= n(lignes):
+        return False
+    page.remove_rotation()
+    compte("page-tournee")
+    return True
+
+
+def _cle_cache(doc, pno):
+    return f"{pno}r" if pno in _REDRESSEES.get(doc.name, ()) else str(pno)
+
+
 def page_lines(page):
     """Toutes les lignes non vides d'une page, avec position, spans et style dominant."""
     out = []
@@ -118,9 +150,25 @@ def page_lines(page):
                 "italic": best["i"],
                 "colored": best["color"] not in actif().text_colors,
             })
+    _gabarit_d_origine(page, out)
     _attach_vertical_year(out)
     _mark_underlined(page, out)
     return out
+
+
+def _gabarit_d_origine(page, lines):
+    """Page redressée (`redresser`) : en-tête et pied imprimés dans le sens d'origine (numéro de page) sont
+    désormais verticaux ; leur zone se lit dans le repère d'origine."""
+    origine = _REDRESSEES.get(getattr(getattr(page, "parent", None), "name", None), {}).get(page.number)
+    if not origine:
+        return
+    m, h = origine
+    for l in lines:
+        if l["vertical"]:
+            r = pymupdf.Rect(l["bbox"]) * m
+            if r.y1 <= actif().header_margin or r.y0 >= h - actif().footer_margin:
+                l["zone"] = "entete" if r.y1 <= actif().header_margin else "pied"
+                compte("page-tournee-gabarit")
 
 
 def _mark_underlined(page, lines):
@@ -326,6 +374,7 @@ def _find_tables(page):
 def _find_tables_worker(args):
     path, pnos = args
     with pymupdf.open(path) as doc:
+        redresser(doc)
         return [(pno, _find_tables(doc[pno])) for pno in pnos]
 
 
@@ -334,11 +383,11 @@ def _find_tables_worker(args):
 WORKERS = os.cpu_count() or 1
 
 
-def _store(page_key, disk, pno, dumped):
+def _store(page_key, disk, pkey, dumped):
     # on relit toujours la forme sérialisée : avec ou sans cache, le parseur voit la même chose
     _TABLES[page_key] = [CachedTable(json.loads(json.dumps(d))) for d in dumped]
     if disk is not None:
-        disk["pages"][str(pno)] = dumped
+        disk["pages"][pkey] = dumped
         disk["dirty"] = True
 
 
@@ -348,7 +397,7 @@ def prefetch_tables(doc, pnos):
     Le résultat est le même qu'avec `page_tables` page par page : seul le temps change.
     """
     disk = _disk(doc)
-    todo = [p for p in pnos if (doc.name, p) not in _TABLES and (disk is None or str(p) not in disk["pages"])]
+    todo = [p for p in pnos if (doc.name, p) not in _TABLES and (disk is None or _cle_cache(doc, p) not in disk["pages"])]
     workers = min(WORKERS, len(todo))
     if workers <= 1:
         return
@@ -360,7 +409,7 @@ def prefetch_tables(doc, pnos):
     with concurrent.futures.ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("fork")) as ex:
         for part in ex.map(_find_tables_worker, [(doc.name, c) for c in chunks]):
             for pno, dumped in part:
-                _store((doc.name, pno), disk, pno, dumped)
+                _store((doc.name, pno), disk, _cle_cache(doc, pno), dumped)
     flush_table_cache()
 
 
@@ -373,9 +422,9 @@ def page_tables(page):
     key = (page.parent.name, page.number)
     if key not in _TABLES:
         disk = _disk(page.parent)
-        pkey = str(page.number)
+        pkey = _cle_cache(page.parent, page.number)
         if disk is not None and pkey in disk["pages"]:
             _TABLES[key] = [CachedTable(d) for d in disk["pages"][pkey]]
         else:
-            _store(key, disk, page.number, _find_tables(page))
+            _store(key, disk, pkey, _find_tables(page))
     return _TABLES[key]

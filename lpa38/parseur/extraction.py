@@ -86,6 +86,7 @@ def couverture_finale(blocks, page_texts):
 def extraire_pdf(doc, entry, parser):
     """Étape 1 : lit le PDF page par page, recolle les blocs entre pages et résout les liens."""
     profil_change = gabarits.choisir(getattr(parser, "PROFIL", None), entry.get("profil"))
+    source.redresser(doc)
     heights = [p.rect.height for p in doc]
     all_lines = [source.page_lines(p) for p in doc]
     zones.mark_running_header(all_lines, heights)

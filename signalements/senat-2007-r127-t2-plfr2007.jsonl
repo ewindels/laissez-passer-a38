@@ -1,0 +1,1 @@
+{"id": 1, "bloc": "p193-y046", "nature": "defaut", "etiquette": "numero-page-en-titre", "constat": "Pages paysage : le numéro « — n — » finit vers y=58, sous la marge d'en-tête (55) ; lu en titre n1 sur 533 pages. Un profil header_margin ≈ 62 le réglerait.", "auteur": "agent", "date": "2026-12-10"}
