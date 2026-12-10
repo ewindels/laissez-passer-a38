@@ -39829,6 +39829,2346 @@
         "url_pdf",
         "recupere_le"
       ]
+    },
+    {
+      "id": "assemblee-nationale-2004-r1544-temps-de-travail",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur l'évaluation des conséquences économiques et sociales de la législation sur le temps de travail, tome I",
+      "sous_titre": "Mission d'information commune, n° 1544, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2004,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2004/i1544-t1-novelli.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2007-pl4-tepa",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi en faveur du travail, de l'emploi et du pouvoir d'achat",
+      "sous_titre": "N° 4, Assemblée nationale, 27 juin 2007",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2007,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2007/pl0004-tepa.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2007-r276-t3",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2008, tome III : examen de la seconde partie",
+      "sous_titre": "N° 276, commission des finances, de l'économie générale et du Plan, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2007,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2007/r0276-tiii.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2007-pl189-plf2008",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi de finances pour 2008",
+      "sous_titre": "N° 189, Assemblée nationale, 26 septembre 2007",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2007,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2008/pl0189-plf2008.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2007-r276-a32",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2008, annexe n° 32 : Recherche et enseignement supérieur, Recherche",
+      "sous_titre": "N° 276, commission des finances, de l'économie générale et du Plan, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2007,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2008/plf2008-b0276-a32.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2008-r1198-a34",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2009, annexe n° 34 : Recherche et enseignement supérieur, Politiques de la recherche",
+      "sous_titre": "N° 1198, commission des finances, de l'économie générale et du Plan, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2008,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2009/plf2009-b1198-a34.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2010-r2857-a33",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2011, annexe n° 33 : Recherche et enseignement supérieur, Politiques de la recherche",
+      "sous_titre": "N° 2857, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2010,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2011/plf2011-b2857-a33.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2012-pl71-plfr2012",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi de finances rectificative pour 2012",
+      "sous_titre": "N° 71, Assemblée nationale, 4 juillet 2012",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2012,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2012/plfr2012-an-pl0071.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2014-ei-1721",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Étude d'impact du projet de loi relatif à la formation professionnelle, à l'emploi et à la démocratie sociale",
+      "sous_titre": "21 janvier 2014",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2014,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2014/etude-impact-1721.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2014-pl1721",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi relatif à la formation professionnelle, à l'emploi et à la démocratie sociale",
+      "sous_titre": "N° 1721, Assemblée nationale, 22 janvier 2014",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2014,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2014/projet-loi-1721.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2014-r1813-cmp",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport de la commission mixte paritaire sur le projet de loi relatif à la formation professionnelle, à l'emploi et à la démocratie sociale",
+      "sous_titre": "N° 1813, Assemblée nationale ; n° 394, Sénat",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2014,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2014/rapport-cmp-1813.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2014-i2406",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur la mise en application de la loi n° 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social",
+      "sous_titre": "N° 2406, commission des affaires économiques, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2014,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2014/i2406.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2015-r3110-a45",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2016, annexe n° 45 : Solidarité, insertion et égalité des chances",
+      "sous_titre": "N° 3110, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2015,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2016/plf2016-a45.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-cri-20171026-3",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Compte rendu intégral, 3e séance du jeudi 26 octobre 2017",
+      "sous_titre": "Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2017/cri-20171026-3e-seance.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-ei-391",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Étude d'impact du projet de loi relatif à l'orientation et la réussite des étudiants",
+      "sous_titre": "16 novembre 2017",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2017/pl0391-etude-impact.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-pl391",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi relatif à l'orientation et à la réussite des étudiants",
+      "sous_titre": "N° 391, Assemblée nationale, 22 novembre 2017",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2017/pl0391-projet-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-r446",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi relatif à l'orientation et à la réussite des étudiants",
+      "sous_titre": "N° 446, commission des affaires culturelles et de l'éducation, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2017/r0446-rapport-fond.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-1015",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 1015 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-an-1015.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-1016",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 1016 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-an-1016.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-1091",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 1091 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-an-1091.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-1215",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 1215 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-an-1215.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-123",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 123 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, retiré avant discussion",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-an-123.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-775",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 775 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, retiré avant discussion",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-an-775.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-866",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 866 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-an-866.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-899",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 899 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, retiré avant discussion",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-an-899.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-as191",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° AS191 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, commission des affaires sociales, retiré",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-cion-soc-as191.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-as192",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° AS192 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, commission des affaires sociales, retiré",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-cion-soc-as192.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-as243",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° AS243 au projet de loi de financement de la sécurité sociale pour 2018 (n° 269)",
+      "sous_titre": "Assemblée nationale, commission des affaires sociales, rejeté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0269-cion-soc-as243.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-321",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 321 (rect.) au projet de loi de financement de la sécurité sociale pour 2018 (n° 387)",
+      "sous_titre": "Assemblée nationale, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0387-an-321.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-amendement-plfss2018-as39",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° AS39 au projet de loi de financement de la sécurité sociale pour 2018 (n° 387)",
+      "sous_titre": "Assemblée nationale, commission des affaires sociales, retiré",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/0387-cion-soc-as39.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-ei-904",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Étude d'impact du projet de loi pour la liberté de choisir son avenir professionnel",
+      "sous_titre": "26 avril 2018",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/etude-impact.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-pl904",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi pour la liberté de choisir son avenir professionnel",
+      "sous_titre": "N° 904, Assemblée nationale, 27 avril 2018",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/projet-loi-expose-motifs.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-ei-1088-pacte",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Étude d'impact du projet de loi relatif à la croissance et la transformation des entreprises",
+      "sous_titre": "20 juin 2018",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/pl1088-ei-pacte.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-pl1088-pacte",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi relatif à la croissance et la transformation des entreprises",
+      "sous_titre": "N° 1088, Assemblée nationale, 19 juin 2018",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/pl1088-pacte.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-r273-t2",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2018, tome II : examen de la première partie",
+      "sous_titre": "N° 273, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/plf2018-an-rapport-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-r273-t3",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2018, tome III : examen de la seconde partie",
+      "sous_titre": "N° 273, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/plf2018-an-rapport-t3.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2017-r273-a41",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2018, annexe n° 41 : Solidarité, insertion et égalité des chances",
+      "sous_titre": "N° 273, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2017,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/plf2018-rs-solidarite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-r1055-solidarite",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de règlement du budget et d'approbation des comptes de l'année 2017 : Solidarité, insertion et égalité des chances",
+      "sous_titre": "N° 1055, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/plf2018-r1055-solidarite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-r1547",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi portant mesures d'urgence économiques et sociales, volume I",
+      "sous_titre": "N° 1547, commission des affaires sociales, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/r1547-mues.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-r1396-t1",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de programmation 2018-2022 et de réforme pour la justice et le projet de loi organique relatif au renforcement de l'organisation des juridictions, tome I",
+      "sous_titre": "N° 1396, commission des lois, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/rapport-1396-t1.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-i1292",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur une nouvelle régulation de la communication audiovisuelle à l'ère numérique",
+      "sous_titre": "N° 1292, commission des affaires culturelles et de l'éducation, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2018/rapport-info-1292-berge.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2018-r1504-plf2019",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2019, nouvelle lecture",
+      "sous_titre": "N° 1504, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2019/r1504-plf2019.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2019-r1838",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés",
+      "sous_titre": "N° 1838, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2019,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2019/rapport-1838.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2021-r3995-t2",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, tome II",
+      "sous_titre": "N° 3995, commission spéciale, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2021,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2021/climat-resilience-rapport-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2021-ei-3875",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Étude d'impact du projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets",
+      "sous_titre": "10 février 2021",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2021,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2021/pl3875-etude-impact.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2021-pl3875",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets",
+      "sous_titre": "N° 3875 rectifié, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2021,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2021/pl3875-projet-loi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2021-r4245",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi relatif à la régulation et à la protection de l'accès aux œuvres culturelles à l'ère numérique",
+      "sous_titre": "N° 4245, commission des affaires culturelles et de l'éducation, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2021,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2021/rapport-4245-berge.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2022-pl17-plfr2022",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi de finances rectificative pour 2022",
+      "sous_titre": "N° 17, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2022,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2022/b0017-lfr2022-pjl.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2022-ei-19",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Étude d'impact du projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat",
+      "sous_titre": "6 juillet 2022",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2022,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2022/b0019-pouvoir-achat-ei.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2022-r144",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat",
+      "sous_titre": "N° 144, commission des affaires sociales, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2022,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2022/rapport-144.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2022-ta3",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat, adopté par l'Assemblée nationale en première lecture",
+      "sous_titre": "Texte adopté n° 3, Assemblée nationale, 21 juillet 2022",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2022,
+      "type": "texte-adopte",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2022/texte-adopte-16-0003.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2023-mecss-fiscalite-comportementale",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Mesures relatives à la fiscalité comportementale",
+      "sous_titre": "Mission d'évaluation et de contrôle des lois de financement de la sécurité sociale, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2023/fiscalite-comportementale.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2023-plfrss-annexe-1",
+      "collection": "gouvernement/divers",
+      "titre": "Équilibre des finances sociales : recettes, dépenses, soldes des régimes de base de sécurité sociale",
+      "sous_titre": "Annexe 1 au projet de loi de financement rectificative de la sécurité sociale pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2023/plfrss2023-annexe1.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "gouvernement-2023-plfrss-annexe-2",
+      "collection": "gouvernement/divers",
+      "titre": "Fiches d'évaluation préalable des articles du projet de loi de financement rectificative de la sécurité sociale pour 2023",
+      "sous_titre": "Annexe 2 au projet de loi de financement rectificative de la sécurité sociale pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2023/plfrss2023-etude-impact-760.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2023-pl760-plfrss2023",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Projet de loi de financement rectificative de la sécurité sociale pour 2023",
+      "sous_titre": "N° 760, Assemblée nationale, 23 janvier 2023",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2023,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2023/plfrss2023-projet-760.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2023-r1404",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi portant transposition de l'accord national interprofessionnel relatif au partage de la valeur au sein de l'entreprise",
+      "sous_titre": "N° 1404, commission des affaires sociales, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2023/r1404-ppv.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2023-i1678",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information relatif à la fiscalité du patrimoine",
+      "sous_titre": "N° 1678, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2023/r1678-fiscalite-patrimoine.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2023-i749",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur la mise en application de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets",
+      "sous_titre": "N° 749, commission des affaires économiques, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2023/r749-application-climat-resilience.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2023-r1673",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi pour le plein emploi",
+      "sous_titre": "N° 1673, commission des affaires sociales, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2023/rapport-1673.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-cr-cas-2425012",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Compte rendu de la commission des affaires sociales : suite de l'examen du projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Compte rendu n° 12, session 2024-2025, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2024/cion-soc-2425012.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-cr-cas-2425013",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Compte rendu de la commission des affaires sociales : suite de l'examen du projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Compte rendu n° 13, session 2024-2025, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2024/cion-soc-2425013.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-cri-20241104",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Compte rendu intégral, séances du lundi 4 novembre 2024",
+      "sous_titre": "Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2024/cri-20241104-1re-seance.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2023-amendement-plf2024-i-cf2105",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° I-CF2105 au projet de loi de finances pour 2024 (n° 1680)",
+      "sous_titre": "Assemblée nationale, commission des finances, retiré avant discussion",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2023,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2024/plf2024-cf2105.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-i2464",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur la mise en application de la loi n° 2023-630 du 20 juillet 2023 visant à faciliter la mise en œuvre des objectifs de lutte contre l'artificialisation des sols et à renforcer l'accompagnement des élus locaux",
+      "sous_titre": "N° 2464, commission des affaires économiques, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2024/rapport-2464-app-loi-2023-630.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-i288",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur la fiscalité de l'épargne retraite par capitalisation",
+      "sous_titre": "N° 288, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2024/rapport-288-epargne-retraite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-amendement-plfss2025-1080",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 1080 au projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Assemblée nationale, rejeté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/0325-an-1080.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-amendement-plfss2025-124",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 124 au projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Assemblée nationale, rejeté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/0325-an-124.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-amendement-plfss2025-2185",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° 2185 au projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Assemblée nationale, rejeté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/0325-an-2185.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-amendement-plfss2025-2409",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Sous-amendement n° 2409 (rect.) au projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Assemblée nationale, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/0325-an-2409.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-amendement-plfss2025-as125",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° AS125 au projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Assemblée nationale, commission des affaires sociales, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/0325-cion-soc-as125.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-amendement-plfss2025-as1582",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° AS1582 au projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Assemblée nationale, commission des affaires sociales, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/0325-cion-soc-as1582.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-amendement-plfss2025-as543",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° AS543 au projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Assemblée nationale, commission des affaires sociales, adopté",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/0325-cion-soc-as543.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-amendement-plfss2025-as544",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Amendement n° AS544 au projet de loi de financement de la sécurité sociale pour 2025 (n° 325)",
+      "sous_titre": "Assemblée nationale, commission des affaires sociales, tombé",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "amendement",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/0325-cion-soc-as544.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-cr-cas-2425038",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Compte rendu de la commission des affaires sociales : suite de l'examen, en nouvelle lecture, du projet de loi de financement de la sécurité sociale pour 2025 (n° 622)",
+      "sous_titre": "Compte rendu n° 38, session 2024-2025, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/cion-soc-2425038.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-cr-cas-2425040",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Compte rendu de la commission des affaires sociales : suite de l'examen, en nouvelle lecture, du projet de loi de financement de la sécurité sociale pour 2025 (n° 622)",
+      "sous_titre": "Compte rendu n° 40, session 2024-2025, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/cion-soc-2425040.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-i1594",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information relative aux dysfonctionnements dans la gestion des impôts locaux et leurs conséquences",
+      "sous_titre": "N° 1594, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/l17b1594-rapport-information.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2024-r468-enseignement-scolaire",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur le projet de loi de finances pour 2025 : Enseignement scolaire",
+      "sous_titre": "N° 468, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/plf2025-enseignement-scolaire.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-i1854",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur les conditions d'accueil et d'encadrement des séjours de cohésion du service national universel (SNU)",
+      "sous_titre": "N° 1854, commission des affaires culturelles et de l'éducation, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/r1854-snu.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-i1600",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur l'impact de la politique du dédoublement et de la fermeture de classes dans l'enseignement public du premier degré",
+      "sous_titre": "N° 1600, commission des finances, de l'économie générale et du contrôle budgétaire, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/rap-info-1600-dedoublement.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-r2197",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur la proposition de loi pour retrouver la confiance et l'équilibre dans les rapports locatifs",
+      "sous_titre": "N° 2197, commission des affaires économiques, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/rapport-2197-echaniz-lemeur.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-i974",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information visant à évaluer l'efficacité de la politique de lutte contre les trafics de stupéfiants",
+      "sous_titre": "N° 974, commission des lois, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2025/rapport-l17b0974.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-a2063-t3",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Avis sur le projet de loi de finances pour 2026, tome III : Travail, emploi et administration des ministères sociaux",
+      "sous_titre": "N° 2063, commission des affaires sociales, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2026/plf2026-avis-travail.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-pl1999-lettre-rectificative-plfss2026",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Lettre rectificative au projet de loi (n° 1907) de financement de la sécurité sociale pour 2026",
+      "sous_titre": "N° 1999, Assemblée nationale, 23 octobre 2025",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2026/plfss2026-lettre-rectificative.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2025-qe-17-5756",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Iniquité du CIR et distorsion de concurrence sur les PME",
+      "sous_titre": "Question écrite n° 5756, 17e législature, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2025,
+      "type": "question-ecrite",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2026/qanr5l17qe5756.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2026-qe-17-11929",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Extension prochaine de l'interdiction des téléphones portables aux lycées",
+      "sous_titre": "Question écrite n° 11929, 17e législature, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2026,
+      "type": "question-ecrite",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2026/qe-an-17-11929.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2013-qe-14-37447",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Crédit d'impôt recherche",
+      "sous_titre": "Question écrite n° 37447, 14e législature, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2013,
+      "type": "question-ecrite",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2026/qe14-37447.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2026-i2474",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur les causes et conséquences de la baisse de la natalité en France, tome I",
+      "sous_titre": "N° 2474, mission d'information, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2026/rapport-2474-natalite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2026-r2809",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport en deuxième lecture sur le projet de loi portant transposition de l'avenant n° 3 du 25 février 2026 au protocole d'accord du 10 novembre 2023 relatif à l'assurance chômage",
+      "sous_titre": "N° 2809, commission des affaires sociales, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2026/rapport-2809.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2027-pap-controle-et-exploitation-aeriens",
+      "collection": "plf/pap-controle-et-exploitation-aeriens",
+      "titre": "Projet annuel de performances : budget annexe Contrôle et exploitation aériens",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2027/pap2027-bacea.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "pap-rap@2006",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "assemblee-nationale-2026-r3432",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur la proposition de loi, adoptée par le Sénat, pour retrouver la confiance et l'équilibre dans les rapports locatifs",
+      "sous_titre": "N° 3432, commission des affaires économiques, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/assemblee-nationale/2026/rapport-3432-ppl.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     }
   ]
 }
