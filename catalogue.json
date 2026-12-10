@@ -42169,6 +42169,2086 @@
         "url_pdf",
         "recupere_le"
       ]
+    },
+    {
+      "id": "senat-1982-pl94-plf1983",
+      "collection": "senat/divers",
+      "titre": "Projet de loi de finances pour 1983, adopté par l'Assemblée nationale",
+      "sous_titre": "N° 94, Sénat, session 1982-1983",
+      "emetteur": "senat",
+      "millesime": 1982,
+      "type": "projet-de-loi",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/1983/plf1983-projet-94.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-1996-r86-t2-f1",
+      "collection": "senat/divers",
+      "titre": "Rapport général sur le projet de loi de finances pour 1997, tome II, fascicule 1 : les conditions générales de l'équilibre financier",
+      "sous_titre": "N° 86, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 1996,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/1997/plf1997-rap86.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2000-r304-sru",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi relatif à la solidarité et au renouvellement urbains",
+      "sous_titre": "N° 304, commission des affaires économiques et du Plan, Sénat",
+      "emetteur": "senat",
+      "millesime": 2000,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2000/r304-althape-sru.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2003-r278-mecenat",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi relatif au mécénat, aux associations et aux fondations",
+      "sous_titre": "N° 278, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2003,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2003/r278-aillagon.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2003-r251-violence-routiere",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi renforçant la lutte contre la violence routière",
+      "sous_titre": "N° 251, commission des lois, Sénat",
+      "emetteur": "senat",
+      "millesime": 2003,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2003/rapport-251.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2006-r476-prevention-delinquance",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi relatif à la prévention de la délinquance",
+      "sous_titre": "N° 476, commission des lois, Sénat",
+      "emetteur": "senat",
+      "millesime": 2006,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2006/lecerf-pjl-prevention-delinquance.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2007-r127-t2-plfr2007",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi de finances rectificative pour 2007, tome II : tableau comparatif",
+      "sous_titre": "N° 127, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2007,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2007/lfr2007-l07-127-2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2007-r404-tepa",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi en faveur du travail, de l'emploi et du pouvoir d'achat",
+      "sous_titre": "N° 404, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2007,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2007/rap404-tepa.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2008-r306-marche-travail",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi portant modernisation du marché du travail",
+      "sous_titre": "N° 306, commission des affaires sociales, Sénat",
+      "emetteur": "senat",
+      "millesime": 2008,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2008/rapport-306.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2009-r507-services-touristiques",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi de développement et de modernisation des services touristiques",
+      "sous_titre": "N° 507, commission de l'économie, Sénat",
+      "emetteur": "senat",
+      "millesime": 2009,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2009/l08-507-2009-888.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2010-r42-tva-restauration",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur le bilan du taux réduit de TVA dans le secteur de la restauration",
+      "sous_titre": "N° 42, commission de l'économie, Sénat",
+      "emetteur": "senat",
+      "millesime": 2010,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2010/r10-042-houel.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-1975-cri-19750403",
+      "collection": "senat/divers",
+      "titre": "Compte rendu intégral des séances du 3 avril 1975",
+      "sous_titre": "Journal officiel, débats parlementaires, Sénat",
+      "emetteur": "senat",
+      "millesime": 1975,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2010/seance-1975-04-03.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-1975-cri-19750604",
+      "collection": "senat/divers",
+      "titre": "Compte rendu intégral des séances du 4 juin 1975",
+      "sous_titre": "Journal officiel, débats parlementaires, Sénat",
+      "emetteur": "senat",
+      "millesime": 1975,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2010/seance-1975-06-04.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-1977-r88-t2",
+      "collection": "senat/divers",
+      "titre": "Rapport général sur le projet de loi de finances pour 1978, tome II",
+      "sous_titre": "N° 88, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 1977,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2012/1977-rap88-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-1976-ta78-aide-logement",
+      "collection": "senat/divers",
+      "titre": "Projet de loi portant réforme de l'aide au logement (texte définitif)",
+      "sous_titre": "Texte adopté n° 78, Sénat, 20 décembre 1976",
+      "emetteur": "senat",
+      "millesime": 1976,
+      "type": "texte-adopte",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2012/loi-77-1-ta1976-1977-0078.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2012-r107-t7-plfss2013",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi de financement de la sécurité sociale pour 2013, tome VII : examen des articles",
+      "sous_titre": "N° 107, commission des affaires sociales, Sénat",
+      "emetteur": "senat",
+      "millesime": 2012,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2012/plfss2013-tome7.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2012-r167-foncier-public",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi relatif à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social",
+      "sous_titre": "N° 167, commission des affaires économiques, Sénat",
+      "emetteur": "senat",
+      "millesime": 2012,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2012/r167-duflot.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2018-r241-ore",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi relatif à l'orientation et à la réussite des étudiants",
+      "sous_titre": "N° 241, commission de la culture, Sénat",
+      "emetteur": "senat",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2018/l17-241-rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2018-r241-ore-synthese",
+      "collection": "senat/divers",
+      "titre": "Projet de loi relatif à l'orientation et à la réussite des étudiants",
+      "sous_titre": "Note de synthèse du rapport n° 241, Sénat",
+      "emetteur": "senat",
+      "millesime": 2018,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2018/l17-241-syn.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2018-r232-mues",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi portant mesures d'urgence économiques et sociales",
+      "sous_titre": "N° 232, commission des affaires sociales, Sénat",
+      "emetteur": "senat",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2018/mues.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2017-r108-a14-enseignement-scolaire",
+      "collection": "senat/divers",
+      "titre": "Rapport général sur le projet de loi de finances pour 2018, annexe n° 14 : Enseignement scolaire",
+      "sous_titre": "N° 108, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2017,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2018/plf2018-enseignement-scolaire.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2019-r653-justice-prudhomale",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la justice prud'homale",
+      "sous_titre": "N° 653, commissions des affaires sociales et des lois, Sénat",
+      "emetteur": "senat",
+      "millesime": 2019,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2018/r18-653-prudhommes.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2018-r609-avenir-professionnel-synthese",
+      "collection": "senat/divers",
+      "titre": "Projet de loi pour la liberté de choisir son avenir professionnel",
+      "sous_titre": "Note de synthèse du rapport n° 609, Sénat",
+      "emetteur": "senat",
+      "millesime": 2018,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2018/rapport-609-synthese.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2018-r111-t2-plfss2019",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi de financement de la sécurité sociale pour 2019, tome II",
+      "sous_titre": "N° 111, commission des affaires sociales, Sénat",
+      "emetteur": "senat",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2019/plfss2019-rapport-t2.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2019-r496-taxe-services-numeriques",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés",
+      "sous_titre": "N° 496, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2019,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2019/rapport-496.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2019-r496-taxe-services-numeriques-synthese",
+      "collection": "senat/divers",
+      "titre": "Projet de loi portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés",
+      "sous_titre": "Note de synthèse du rapport n° 496, Sénat",
+      "emetteur": "senat",
+      "millesime": 2019,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2019/rapport-496-synthese.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2021-r20-protection-epargnants",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la protection des épargnants",
+      "sous_titre": "N° 20, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2021,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2021/r21-020-protection-epargnants.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2021-r614-evaluation-sru",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur l'évaluation de la loi n° 2000-1208 du 3 décembre 2000 relative à la solidarité et au renouvellement urbains",
+      "sous_titre": "N° 614, commission des affaires économiques, Sénat",
+      "emetteur": "senat",
+      "millesime": 2021,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2021/r614-estrosi-sassone-sru.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2021-r666-climat-resilience-essentiel",
+      "collection": "senat/divers",
+      "titre": "Le projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets",
+      "sous_titre": "L'essentiel, commission de l'aménagement du territoire et du développement durable, Sénat",
+      "emetteur": "senat",
+      "millesime": 2021,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2021/r666-synthese-climat-resilience.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2021-r557-oeuvres-culturelles",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi relatif à la régulation et à la protection de l'accès aux œuvres culturelles à l'ère numérique",
+      "sous_titre": "N° 557, commission de la culture, Sénat",
+      "emetteur": "senat",
+      "millesime": 2021,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2021/rapport-557-hugonet.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2022-r832-100-pour-cent-sante",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur l'enquête de la Cour des comptes sur la réforme du 100 % santé",
+      "sous_titre": "N° 832, commission des affaires sociales, Sénat",
+      "emetteur": "senat",
+      "millesime": 2022,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2022/r21-832-100-pour-cent-sante.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r738-zfe",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information relatif aux zones à faibles émissions mobilité (ZFE-m)",
+      "sous_titre": "N° 738, commission de l'aménagement du territoire et du développement durable, Sénat",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2022/r22-738-tabarot.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r793-parcoursup",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la procédure Parcoursup",
+      "sous_titre": "N° 793, commission de la culture, Sénat",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2022/r22-793-rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r793-parcoursup-essentiel",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la procédure Parcoursup",
+      "sous_titre": "L'essentiel, commission de la culture, Sénat",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2022/r22-793-syn.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r866-pass-culture",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur le pass culture",
+      "sous_titre": "N° 866, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2022/r22-866-pass-culture.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2022-r589-acces-soins",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur les perspectives de la politique d'aménagement du territoire et de cohésion territoriale, volet « renforcer l'accès territorial aux soins »",
+      "sous_titre": "N° 589, commission de l'aménagement du territoire et du développement durable, Sénat",
+      "emetteur": "senat",
+      "millesime": 2022,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2022/r589-equite-soins.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2022-r827-pouvoir-achat",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat",
+      "sous_titre": "N° 827, commission des affaires sociales, Sénat",
+      "emetteur": "senat",
+      "millesime": 2022,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2022/rapport-827.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2022-r850-cmp-pouvoir-achat",
+      "collection": "senat/divers",
+      "titre": "Rapport de la commission mixte paritaire sur le projet de loi portant mesures d'urgence pour la protection du pouvoir d'achat",
+      "sous_titre": "N° 850, Sénat ; n° 177, Assemblée nationale",
+      "emetteur": "senat",
+      "millesime": 2022,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2022/rapport-cmp-850.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "conseil-etat-2023-avis-plein-emploi",
+      "collection": "conseil-etat/divers",
+      "titre": "Avis sur le projet de loi pour le plein emploi",
+      "sous_titre": "Conseil d'État, assemblée générale, séance du 1er juin 2023, n° 407112",
+      "emetteur": "conseil-etat",
+      "millesime": 2023,
+      "type": "avis",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/avis-ce.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-plein-emploi-essentiel",
+      "collection": "senat/divers",
+      "titre": "Projet de loi pour le plein emploi, première lecture",
+      "sous_titre": "L'essentiel, Sénat, 28 juin 2023",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/essentiel.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r415-zan-essentiel",
+      "collection": "senat/divers",
+      "titre": "La proposition de loi visant à faciliter la mise en œuvre des objectifs de « zéro artificialisation nette » au cœur des territoires",
+      "sous_titre": "L'essentiel, Sénat, 8 mars 2023",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/l415-syn-loi-2023-630.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r368-plfrss2023-essentiel",
+      "collection": "senat/divers",
+      "titre": "Projet de loi de financement rectificative de la sécurité sociale pour 2023, première lecture",
+      "sous_titre": "L'essentiel, Sénat, 13 mars 2023",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/lessentiel-368.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r793-parcoursup-essentiel-bis",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la procédure Parcoursup",
+      "sous_titre": "L'essentiel, commission de la culture, Sénat",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/parcoursup-essentiel.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r811-t1-renovation-energetique",
+      "collection": "senat/divers",
+      "titre": "Rapport de la commission d'enquête sur l'efficacité des politiques publiques en matière de rénovation énergétique, tome I",
+      "sous_titre": "N° 811, Sénat",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/r22-811-1.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-r638-fiscalite-comportementale",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la fiscalité comportementale dans le domaine de la santé",
+      "sous_titre": "N° 638, mission d'évaluation et de contrôle de la sécurité sociale, Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/r23-638.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r25-partage-valeur",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi portant transposition de l'accord national interprofessionnel relatif au partage de la valeur au sein de l'entreprise",
+      "sous_titre": "N° 25, commission des affaires sociales, Sénat",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/r25-ppv.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2023-r406-snu",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur le Service national universel (SNU)",
+      "sous_titre": "N° 406, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2023,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2023/r406-snu.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-cri-20241121",
+      "collection": "senat/divers",
+      "titre": "Compte rendu intégral, séance du jeudi 21 novembre 2024",
+      "sous_titre": "Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "compte-rendu",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2024/cri-20241121.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-rapport-general-ecologie",
+      "collection": "senat/rapport-special-ecologie",
+      "titre": "Rapport général sur le projet de loi de finances pour 2024, annexe n° 11a : Écologie, développement et mobilité durables",
+      "sous_titre": "N° 128, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2024/plf2024-p174.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-rapport-general-ecologie",
+      "collection": "senat/rapport-special-ecologie",
+      "titre": "Rapport général sur le projet de loi de finances pour 2025, annexe n° 11a : Écologie, développement et mobilité durables",
+      "sous_titre": "N° 144, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/plf2025-p174.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-rapport-general-ecologie",
+      "collection": "senat/rapport-special-ecologie",
+      "titre": "Rapport général sur le projet de loi de finances pour 2026, annexe n° 10a : Écologie, développement et mobilité durables",
+      "sous_titre": "N° 139, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/plf2026-p174.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2027-rapport-general-ecologie",
+      "collection": "senat/rapport-special-ecologie",
+      "titre": "Rapport général sur le projet de loi de finances pour 2027, annexe n° 11a : Écologie, développement et mobilité durables",
+      "sous_titre": "N° 156, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2027,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/plf2027-p174.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-rapport-general-solidarite",
+      "collection": "senat/rapport-special-solidarite",
+      "titre": "Rapport général sur le projet de loi de finances pour 2024, annexe n° 30 : Solidarité, insertion et égalité des chances",
+      "sous_titre": "N° 128, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2024/plf2024-solidarite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-rapport-general-solidarite",
+      "collection": "senat/rapport-special-solidarite",
+      "titre": "Rapport général sur le projet de loi de finances pour 2025, annexe n° 30 : Solidarité, insertion et égalité des chances",
+      "sous_titre": "N° 144, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/plf2025-solidarite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-rapport-general-solidarite",
+      "collection": "senat/rapport-special-solidarite",
+      "titre": "Rapport général sur le projet de loi de finances pour 2026, annexe n° 29 : Solidarité, insertion et égalité des chances",
+      "sous_titre": "N° 139, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/plf2026-solidarite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-rapport-general-securites",
+      "collection": "senat/rapport-special-securites",
+      "titre": "Rapport général sur le projet de loi de finances pour 2025, annexe n° 29a : Sécurités, compte d'affectation spéciale Contrôle de la circulation et du stationnement routiers",
+      "sous_titre": "N° 144, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/plf2025-cas-radars.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-rapport-general-securites",
+      "collection": "senat/rapport-special-securites",
+      "titre": "Rapport général sur le projet de loi de finances pour 2026, annexe n° 28a : Sécurités, compte d'affectation spéciale Contrôle de la circulation et du stationnement routiers",
+      "sous_titre": "N° 139, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/plf2026-cas-radars.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-rapport-general-direction-action-gouvernement",
+      "collection": "senat/divers",
+      "titre": "Rapport général sur le projet de loi de finances pour 2025, annexe n° 10 : Direction de l'action du Gouvernement, budget annexe Publications officielles et information administrative",
+      "sous_titre": "N° 144, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/plf2025-dag-p308.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-rapport-general-recherche-enseignement-superieur",
+      "collection": "senat/divers",
+      "titre": "Rapport général sur le projet de loi de finances pour 2026, annexe n° 23 : Recherche et enseignement supérieur",
+      "sous_titre": "N° 139, tome III, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/l25-139-plf2026-mires.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-rapport-general-t2-f1",
+      "collection": "senat/divers",
+      "titre": "Rapport général sur le projet de loi de finances pour 2026, tome II, fascicule 1 : les conditions générales de l'équilibre financier",
+      "sous_titre": "N° 139, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/plf2026-rap139.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-r137-acces-soins",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information relatif aux inégalités territoriales d'accès aux soins",
+      "sous_titre": "N° 137, commission de l'aménagement du territoire et du développement durable, Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2024/r137-acces-soins.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-r19-suivi-zan",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la mise en œuvre des objectifs de réduction de l'artificialisation des sols",
+      "sous_titre": "N° 19, groupe de suivi, Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2024/r19-suivi-zan.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-r770-complementaires-sante",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information « Complémentaires santé, mutuelles : l'impact sur le pouvoir d'achat des Français »",
+      "sous_titre": "N° 770, mission d'information, Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2024/r23-770-complementaires.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-r575-education-prioritaire",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur l'enquête de la Cour des comptes sur l'éducation prioritaire, une politique publique à repenser",
+      "sous_titre": "N° 575, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2024/r24-575-rapport.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2024-r675-logements-abordables",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi relatif au développement de l'offre de logements abordables",
+      "sous_titre": "N° 675, commission des affaires économiques, Sénat",
+      "emetteur": "senat",
+      "millesime": 2024,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2024/r675-logements-abordables.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-r736-resultats-gestion-2025",
+      "collection": "senat/divers",
+      "titre": "Rapport sur le projet de loi relatif aux résultats de la gestion et portant approbation des comptes de l'année 2025",
+      "sous_titre": "N° 736, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/l25-736-mires.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-plfss2025-essentiel",
+      "collection": "senat/divers",
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2025, nouvelle lecture",
+      "sous_titre": "L'essentiel, Sénat, 13 février 2025",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/lessentiel-plfss2025.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-r296-cmp-plf2025",
+      "collection": "senat/divers",
+      "titre": "Rapport de la commission mixte paritaire sur le projet de loi de finances pour 2025",
+      "sous_titre": "N° 296, Sénat ; n° 873, Assemblée nationale",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/plf2025-cmp.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-r783-bruit-transports",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur les nuisances sonores causées par les transports",
+      "sous_titre": "N° 783, commission de l'aménagement du territoire et du développement durable, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/r24-783-bruit-transports.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-r189-controle-technique",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur les propositions de directive relatives aux documents d'immatriculation des véhicules et au contrôle technique",
+      "sous_titre": "N° 189, commission des affaires européennes, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/r25-189-controle-technique.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-r887-regulation-cpf",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la régulation du compte personnel de formation",
+      "sous_titre": "N° 887, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/r25-887-regulation-cpf.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-r478-renovation-energetique",
+      "collection": "senat/divers",
+      "titre": "Rapport sur la proposition de loi visant à clarifier les obligations de rénovation énergétique des logements et à sécuriser leur application en copropriété",
+      "sous_titre": "N° 478, commission des affaires économiques, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/r478-rapport-ppl-renovation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-r478-renovation-energetique-essentiel",
+      "collection": "senat/divers",
+      "titre": "La proposition de loi visant à clarifier les obligations de rénovation énergétique des logements et sécuriser leur application en copropriété",
+      "sous_titre": "L'essentiel, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2025/r478-synthese-ppl-renovation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-r719-videoprotection",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur le financement du déploiement de la vidéoprotection",
+      "sous_titre": "N° 719, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/financement-videoprotection-r719.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-r504-filiere-automobile",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur l'enquête de la Cour des comptes sur le soutien de l'État à la filière automobile",
+      "sous_titre": "N° 504, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/lavarde-r504.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2025-plfss2026-essentiel",
+      "collection": "senat/divers",
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2026, première lecture",
+      "sous_titre": "L'essentiel, Sénat, 15 novembre 2025",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/lessentiel-plfss2026.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-r80-depense-fiscale",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information sur la pratique de la dépense fiscale : étude de cas européens",
+      "sous_titre": "N° 80, commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "rapport-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/r26-080.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-r80-depense-fiscale-synthese",
+      "collection": "senat/divers",
+      "titre": "Pratique des dépenses fiscales : où se situe la France par rapport à ses pairs européens ?",
+      "sous_titre": "Synthèse du rapport n° 80, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/r26-080-syn.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2026-r47-rapports-locatifs-synthese",
+      "collection": "senat/divers",
+      "titre": "Proposition de loi « Rapports locatifs »",
+      "sous_titre": "Synthèse du rapport n° 47, commission des affaires économiques, Sénat",
+      "emetteur": "senat",
+      "millesime": 2026,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2026/rapport-47-synthese.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
+    },
+    {
+      "id": "senat-2027-note-presentation-travail",
+      "collection": "senat/divers",
+      "titre": "Projet de loi de finances pour 2027, note de présentation : mission « Travail, emploi et administration des ministères sociaux »",
+      "sous_titre": "commission des finances, Sénat, 5 novembre 2026",
+      "emetteur": "senat",
+      "millesime": 2027,
+      "type": "synthese-parlementaire",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": null,
+      "recupere_le": null,
+      "fichier_local": "archive/senat/2027/plf2027-note-presentation.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication",
+        "url_pdf",
+        "recupere_le"
+      ]
     }
   ]
 }
