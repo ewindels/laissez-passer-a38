@@ -491,7 +491,7 @@
       "millesime": 2026,
       "type": "annexe-budgetaire",
       "date_publication": null,
-      "page_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/plf-2026",
       "url_pdf": null,
       "recupere_le": null,
       "fichier_local": "archive/gouvernement/plf/2026/vm-t1.pdf",
@@ -503,7 +503,6 @@
       "parseur": "voies-et-moyens-t1@2006",
       "a_completer": [
         "date_publication",
-        "page_publication",
         "url_pdf",
         "recupere_le"
       ]
