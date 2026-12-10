@@ -26,7 +26,8 @@ def load_tables(out):
 
 
 def parse_tables(text):
-    return {t["id"]: t for t in map(json.loads, text.splitlines()) if t}
+    # split("\n") et non splitlines() : U+2028 ou U+0085 dans un texte du PDF couperait une ligne JSON
+    return {t["id"]: t for t in (json.loads(l) for l in text.split("\n") if l)}
 
 
 def write_tables(out, doc_id, tables):

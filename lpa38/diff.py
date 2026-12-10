@@ -206,7 +206,7 @@ def diff_corpus(entries, root, doc_dir, limit=15, publie=False, groupes=False):
                 print(f"{entry['id']} : nouveau document (absent de la publication)" if publie else
                       f"{entry['id']} : nouveau document (ni publié, ni accepté : lpa38 accepter {entry['id']})")
             continue
-        old = [json.loads(l) for l in old_blocks.splitlines() if l]
+        old = [json.loads(l) for l in old_blocks.split("\n") if l]
         new = [json.loads(l) for l in open(os.path.join(d, "blocs.jsonl"))]
         old_tables_txt = _ref_read(base, sortie.TABLES)
         old_tables = sortie.parse_tables(old_tables_txt) if old_tables_txt is not None else {}
@@ -237,7 +237,7 @@ def diff_corpus(entries, root, doc_dir, limit=15, publie=False, groupes=False):
         rp = "enregistrements.jsonl"
         old_r = _ref_read(base, rp)
         if old_r is not None:  # un fichier disparu : toutes ses fiches retirées
-            ra = {r["numero"]: r for r in map(json.loads, old_r.splitlines()) if r}
+            ra = {r["numero"]: r for r in (json.loads(l) for l in old_r.split("\n") if l)}
             rb = {r["numero"]: r for r in map(json.loads, open(os.path.join(d, rp)))} \
                 if os.path.exists(os.path.join(d, rp)) else {}
             for num in sorted(set(ra) | set(rb)):
