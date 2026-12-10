@@ -1,6 +1,6 @@
 # Ce qui reste à faire
 
-*Des chantiers à venir, pas le format. Rien dans ce fichier n'est encore implémenté : `docs/format.md` et `docs/collections.md` décrivent l'existant.*
+*Des chantiers à venir, pas le format. Rien dans ce fichier n'est encore implémenté : `docs/format.md` et `docs/collections.md` décrivent l'existant. L'ordre des chantiers et ses raisons sont dans [orientation.md](orientation.md) ; le jeu de questions qui le guide est `evaluation/questions.jsonl`.*
 
 ## Corpus
 
