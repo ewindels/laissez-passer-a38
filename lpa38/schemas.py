@@ -265,3 +265,58 @@ def appliquer(schema, blocks, doc_id, parseur=None):
         b["tableau"]["famille"] = f
         lus.append(b)
     return lus
+
+
+def legende(blocks, b):
+    """L'identifiant du bloc qui sert de légende au tableau `b` : un titre, ou un paragraphe court (200
+    caractères au plus), imprimé juste au-dessus (moins de 40 points), sur la même page ; sinon None."""
+    i = next(n for n, x in enumerate(blocks) if x is b)
+    p = next((x for x in reversed(blocks[:i]) if x["type"] not in ("entete-page", "pied-page", "note")), None)
+    if p is None or p.get("page") != b.get("page") or p["type"] not in ("titre", "paragraphe") or not p.get("bbox"):
+        return None
+    if not 0 <= b["bbox"][1] - p["bbox"][3] < 40 or (p["type"] == "paragraphe" and len(p.get("texte", "")) > 200):
+        return None
+    return p["id"]
+
+
+NOM_ELEMENT = 150   # caractères gardés de chaque titre du chemin
+NOM_LEGENDE = 80    # longueur maximale d'un paragraphe de légende repris dans le nom
+_FOLIO = re.compile(r"^\d+\s|\s\d+$")   # « 72 CONSEIL DES PRÉLÈVEMENTS… » : un pied de page, pas une légende
+_SOMMAIRE = re.compile(r"^(sommaire|table des matières)$", re.I)   # ne coiffe pas ce qui le suit
+
+
+def nom_element(texte):
+    """Un élément du nom d'un tableau : le texte d'un titre, coupé à `NOM_ELEMENT` caractères."""
+    texte = " ".join(texte.split())
+    return texte if len(texte) <= NOM_ELEMENT else texte[:NOM_ELEMENT - 1].rstrip() + "…"
+
+
+def noms(blocks):
+    """Le nom de chaque tableau, {id du bloc: nom} : le chemin des titres au-dessus de lui (le dernier titre
+    de chaque niveau, un titre fermant ceux de niveau égal ou inférieur), puis sa légende si c'est un
+    paragraphe court qui n'est ni une phrase, ni un folio, ni une précision entre parenthèses ; un titre
+    « Sommaire » ou « Table des matières » n'entre pas dans le chemin. Un nom est calculé, jamais imprimé : il sert à
+    trouver un tableau (recherche, sommaire), pas à le lire."""
+    par_id = {b["id"]: b for b in blocks}
+    pile, out = {}, {}
+    for b in blocks:
+        if b["type"] == "titre":
+            n = b.get("niveau") or 9
+            pile = {k: v for k, v in pile.items() if k < n}
+            texte = " ".join(b.get("texte", "").split())
+            if not _SOMMAIRE.match(texte):
+                pile[n] = nom_element(texte)
+            continue
+        if b["type"] != "tableau":
+            continue
+        chemin = [pile[k] for k in sorted(pile)]
+        lg = par_id.get(b["tableau"].get("bloc_legende"))
+        if lg is not None and lg["type"] == "paragraphe":
+            texte = " ".join(lg.get("texte", "").split())
+            if len(texte) <= NOM_LEGENDE and not texte.endswith((".", ":", ";")) and not _FOLIO.search(texte) \
+                    and not (texte.startswith("(") and texte.endswith(")")) \
+                    and (not chemin or texte.casefold() != chemin[-1].casefold()):
+                chemin.append(texte)
+        if chemin:
+            out[b["id"]] = " › ".join(chemin)
+    return out

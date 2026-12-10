@@ -244,7 +244,7 @@ def _write_llms_txt(dist, root, entries):
         "",
         "## Lire un document sans tout télécharger",
         "Chaque dossier `/corpus/<collection>/<doc-id>/` contient :",
-        "- `plan.json` : carte légère du document (sections avec `octets: [debut, fin]` dans `texte.md`, tableaux avec colonnes, nb de lignes et `octets: [debut, fin]` dans `tableaux.jsonl`).",
+        "- `plan.json` : carte légère du document (sections avec `octets: [debut, fin]` dans `texte.md`, tableaux avec leur nom (chemin des titres au-dessus), colonnes, nb de lignes et `octets: [debut, fin]` dans `tableaux.jsonl`).",
         "- `texte.md` : texte intégral Markdown (supporte `Range: bytes=<debut>-<fin-1>` pour lire un seul chapitre).",
         "- `tableaux/<tableau>.json` : un tableau en format large, lu par un simple GET, sans `Range` (chemin donné par `fichier` dans `plan.json`) : sa grille telle qu'imprimée (`lignes`, `valeurs`), ce que mesure chaque rangée et chaque colonne (`rangees`, `colonnes_chemins`), les rangées que somme chaque total (`calculs`) et son schéma de famille (`famille`). Les observations au format long sont dans `/corpus/<collection>/observations.parquet`.",
         "- `tableaux.jsonl` : les mêmes tableaux en format large, un par ligne (supporte `Range: bytes=<debut>-<fin-1>`).",

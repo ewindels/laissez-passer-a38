@@ -41,8 +41,10 @@ def structurer_tableaux(blocks, records, warnings, entry, root, parser):
         t["colonnes_chemins"] = structure.colonnes_chemins(t)
         if b["calculs"]:
             t["calculs"] = totaux.calculs_publies(tables, k, b["calculs"])
-        if legende := structure.legende(blocks, b):
+        if legende := schemas.legende(blocks, b):
             t["bloc_legende"] = legende
+    for bid, nom in schemas.noms(blocks).items():
+        next(b for b in tables if b["id"] == bid)["tableau"]["nom"] = nom
     for sch in schemas.du_parseur(entry.get("parseur"), root):
         schemas.appliquer(sch, blocks, entry["id"], parseur=parser)
     if hasattr(parser, "enrichir_tableaux"):
@@ -146,7 +148,7 @@ def ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regl
         "octets_md": len(md.encode("utf-8")),
         "sections": sections,
         "tableaux": [
-            {"id": t["id"], "pages": t["pages"], "titre": t.get("titre"), "unite": t.get("unite"),
+            {"id": t["id"], "pages": t["pages"], "nom": t.get("nom"), "unite": t.get("unite"),
              "colonnes": t.get("colonnes") or [], "lignes": len(t.get("lignes") or []),
              "octets": table_offsets[t["id"]], "fichier": sortie.table_file(t["id"])}
             for t in tables_pub

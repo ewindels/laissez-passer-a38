@@ -227,6 +227,7 @@ Une ligne de `tableaux.jsonl` (extrait) :
 - **`colonnes_chemins`** : hiérarchie des en-têtes par colonne (en-têtes fusionnés en tête).
 - **`calculs`** : totaux détectés pour `totaux-tableaux` (`rangee`, `termes`, `colonnes`, `verifiees`, `lecture`, `diviseur`).
 - **`bloc_legende`** : id du titre ou paragraphe court (≤ 200 car., < 40 pt au-dessus) qui sert de légende.
+- **`nom`** : nom calculé, jamais imprimé, pour trouver le tableau : le chemin des titres au-dessus de lui, séparés par « › » (le dernier titre de chaque niveau, 150 caractères au plus chacun), puis sa légende si c'est un paragraphe court (80 caractères au plus) qui n'est ni une phrase ni un folio. Absent si aucun titre ne précède le tableau. Exemple : « PROGRAMME 101 : Accès au droit et à la justice › Justification au premier euro › Justification par action › ACTION 02 – Développement de l'accès au droit et du réseau judiciaire de proximité › ÉLÉMENTS DE LA DÉPENSE PAR NATURE ». `titre`, lui, ne garde qu'un titre imprimé dans le tableau même (rare : il vaut presque toujours `null`).
 - **`defauts`** : cellules violant un invariant d'extraction (`[rangée, colonne, défaut]`, par exemple `deux-montants`, `hors-colonne`).
 - **`notes`** : notes propres au tableau (dans la grille ou juste en dessous avec appel `*`).
 - **`famille`** : dimensions nommées produites par un schéma de famille (plus bas).

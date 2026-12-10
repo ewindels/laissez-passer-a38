@@ -19,6 +19,8 @@ Contrôle `coherence-sommaire` : les articles lus sont ceux du sommaire du docum
 import re
 
 from .. import signalements
+from ..parseur.pipeline import compte
+from ..schemas import nom_element
 from ..parseur.texte import ADVERBES_LATINS, norm_cgi, norm_cibs
 
 TYPE = "evaluation-prealable"
@@ -301,7 +303,21 @@ def enregistrements(blocks, doc_id, warnings):
             rec["numero"] = f"{rec['numero']}-{rec['page']}"
         vus[rec["numero"]] = rec["page"]
         records.append(rec)
+        _nommer_tableaux(blocks[i:fin], rec)
     return records
+
+
+def _nommer_tableaux(blocs, rec):
+    """Le nom d'un tableau de l'article commence par l'article et son intitulé : « Évaluation préalable de
+    l'article », souvent au-dessus de « Article n » dans le plan, ferme son titre dans le chemin des titres."""
+    tete = nom_element(f"{rec['article']} : {rec['intitule']}" if rec.get("intitule") else rec["article"])
+    for b in blocs:
+        nom = b["type"] == "tableau" and b["tableau"].get("nom")
+        if nom:
+            parts = nom.split(" › ")
+            k = max((n for n, p in enumerate(parts) if EVALUATION.match(p) or ARTICLE.match(p)), default=-1)
+            b["tableau"]["nom"] = " › ".join([tete] + parts[k + 1:])
+            compte("nom-tableau-article-evaluation-prealable")
 
 
 def _fin_du_dernier(blocks, i, niveau):

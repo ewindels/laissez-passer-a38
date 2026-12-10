@@ -423,18 +423,6 @@ def colonnes_chemins(t):
     return out
 
 
-def legende(blocks, b):
-    """L'identifiant du bloc qui sert de légende au tableau `b` : un titre, ou un paragraphe court (200
-    caractères au plus), imprimé juste au-dessus (moins de 40 points), sur la même page ; sinon None."""
-    i = next(n for n, x in enumerate(blocks) if x is b)
-    p = next((x for x in reversed(blocks[:i]) if x["type"] not in ("entete-page", "pied-page", "note")), None)
-    if p is None or p.get("page") != b.get("page") or p["type"] not in ("titre", "paragraphe") or not p.get("bbox"):
-        return None
-    if not 0 <= b["bbox"][1] - p["bbox"][3] < 40 or (p["type"] == "paragraphe" and len(p.get("texte", "")) > 200):
-        return None
-    return p["id"]
-
-
 ETATS = {"nc": "nc", "n.c.": "nc", "-nc": "nc", "nd": "nd", "n.d.": "nd", "-": "neant", "–": "neant", "—": "neant",
          "ε": "neant"}
 
