@@ -66,14 +66,14 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 
 | Symptôme | Fonction | Fichier |
 | --- | --- | --- |
-| Gras ou rangée hors grille pris pour un titre ; aucun titre reconnu | `heading_styles`, `HeadingStyles`, `amount_row` | `parseur/titres.py`, `parseur/blocs.py` |
+| Gras ou rangée hors grille pris pour un titre ; aucun titre reconnu ; numéro « 2.1 » détaché de son libellé lu comme un montant (`numero-intertitre-aligne`) | `heading_styles`, `HeadingStyles`, `amount_row` | `parseur/titres.py`, `parseur/blocs.py` |
 | Aucune ligne de texte courant aussi large que le profil (colonne étroite, petit format) : la taille du corps se mesure sur ce qui approche la largeur de la colonne (`corps-colonne-etroite`) | `heading_styles`, `BODY_LINE_NARROW_RATIO` | `parseur/titres.py` |
 | Titre rendu comme paragraphe ou inversement | `block_items`, `HeadingStyles.is_heading_line` | `parseur/blocs.py`, `parseur/titres.py` |
 | Paragraphe en gras ou en couleur du texte courant (bleu d'une présentation stratégique) pris pour un titre | `heading_styles`, `HeadingStyles.body_prose`, `line_color` | `parseur/titres.py`, `parseur/blocs.py` |
 | Page en deux colonnes lue ligne à ligne (`deux-colonnes`) ; suite d'une puce ou d'un paragraphe énuméré (« a) », « 2. », alinéa numéroté en marge « (123) », `ENUMERE`) à retrait suspendu, mesurée sur la première ligne de la suite, ou haut de la colonne droite qui continue la gauche, restée en paragraphe | `gutter`, `column_order` ; `merge_within_page` | `parseur/page.py`, `parseur/blocs.py` |
 | Intertitre fondu sans blanc dans le paragraphe qui le suit (en tête de bloc ou après une fin de phrase ; en gras, en capitales, en retrait ou numéroté) | `colle`, appelé par `block_items` (règle `intertitre-gras-colle`), `ENUMERATED` | `parseur/blocs.py`, `parseur/titres.py` |
 | Titre en petites capitales (`titre-petites-capitales`) | `_small_caps_size`, `HeadingStyles.is_heading_line`, `level` | `parseur/titres.py` |
-| Titre long de 4 à 6 lignes (`titre-long`) | `block_items`, `SENTENCE_END` | `parseur/blocs.py`, `parseur/titres.py` |
+| Titre long de 4 à 6 lignes (`titre-long`), compté à l'œil (`rows`) s'il est numéroté | `block_items`, `SENTENCE_END` | `parseur/blocs.py`, `parseur/titres.py` |
 | Titre encadré lu comme tableau d'une cellule (`titre-encadre`) | `framed_heading` (dans `generic_page`) | `parseur/page.py` |
 | Gras, italique, exposants mal placés | `join_rich`, `_line_chars` | `parseur/texte.py` |
 | Année verticale ou lettres espacées (« A N N E X E ») | `_attach_vertical_year`, `_close_letter_spacing` | `parseur/source.py` |

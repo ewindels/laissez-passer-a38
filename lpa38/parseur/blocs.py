@@ -4,7 +4,7 @@ import re
 
 from .pipeline import compte
 from .texte import TERMINAL, join_rich, union
-from .titres import ENUMERATED, MAX_HEADING_CHARS, MAX_HEADING_LINES, MAX_LONG_HEADING_CHARS, MAX_LONG_HEADING_LINES, rows
+from .titres import ENUMERATED, SECTION_RANKS, MAX_HEADING_CHARS, MAX_HEADING_LINES, MAX_LONG_HEADING_CHARS, MAX_LONG_HEADING_LINES, rows
 
 
 BULLETS = {"•", "▪", "◦", "", "", "■", "□", "➢", "►"}
@@ -54,8 +54,19 @@ def amount_row(lines):
     texts = [l["text"].strip() for l in lines]
     if all(AMOUNT.match(t) for t in texts) and not all(re.fullmatch(r"(19|20)\d\d", t) for t in texts):
         return True  # une année seule (« 2021 » en couverture) reste un titre
-    return any(AMOUNT.match(l["text"].strip()) and any(m is not l and abs(m["bbox"][1] - l["bbox"][1]) <= 2
-                                                       for m in lines) for l in lines)
+    voisins = lambda l: [m for m in lines if m is not l and abs(m["bbox"][1] - l["bbox"][1]) <= 2]
+    montants = [l for l in lines if AMOUNT.match(l["text"].strip()) and voisins(l)]
+    # Numéro d'intertitre (« 2.1 », « 3.2. ») que PyMuPDF sépare de son libellé à la même hauteur : pas un montant.
+    rangs = [l for l in montants if RANG.fullmatch(l["text"].strip())
+             and all(m["bbox"][0] > l["bbox"][2] and m["text"].strip()[:1].isalpha() for m in voisins(l))]
+    if rangs and len(rangs) == len(montants):
+        compte("numero-intertitre-aligne")
+        return False
+    return bool(montants)
+
+
+# Numéro d'intertitre sur deux rangs ou plus, seul sur sa ligne (`amount_row`).
+RANG = re.compile(r"\d{1,2}(?:\.\d{1,2})+\.?")
 
 
 # Ligne d'objectif ou d'indicateur des PAP et RAP (« OBJECTIF 1 : … », « INDICATEUR 1.2 : … »).
@@ -117,14 +128,19 @@ def block_items(lines, styles, page_height, corps=False):
     # MAX_HEADING_LINES, toutes ses lignes au-dessus du corps et la première en gras ; pas une
     # légende de graphique, au corps plus grand mais sans gras (règle `titre-long`).
     # Ni une phrase terminée à l'intérieur : un paragraphe en gras collé à l'intertitre suivant.
-    long_ok = (len(lines) <= MAX_LONG_HEADING_LINES and lines[0]["bold"]
+    # Un intertitre numéroté compte ses lignes à l'œil (`rows`) : PyMuPDF coupe « 3.2. » et son libellé à la même hauteur ;
+    # le numéro en tête (« 3.2. En … ») n'est pas une fin de phrase.
+    joint = " ".join(l["text"] for l in lines).strip()
+    m = SECTION_RANKS.match(joint)
+    n = rows(lines) if m else len(lines)
+    long_ok = (n <= MAX_LONG_HEADING_LINES and lines[0]["bold"]
                and all(l["size"] >= styles.body + 0.7 for l in lines)
-               and not SENTENCE_END.search(" ".join(l["text"] for l in lines)))
-    if (not corps and (len(lines) <= MAX_HEADING_LINES or long_ok) and all(styles.is_heading_line(l) for l in lines)
+               and not SENTENCE_END.search(joint[m.end():] if m else joint))
+    if (not corps and (n <= MAX_HEADING_LINES or long_ok) and all(styles.is_heading_line(l) for l in lines)
             and not amount_row(lines) and not styles.body_prose(lines)):
         b = text_block("titre", lines, niveau=min(styles.level(l) for l in lines))
         if len(b["texte"]) <= MAX_HEADING_CHARS or long_ok and len(b["texte"]) <= MAX_LONG_HEADING_CHARS:
-            if len(lines) > MAX_HEADING_LINES or len(b["texte"]) > MAX_HEADING_CHARS:
+            if n > MAX_HEADING_LINES or len(b["texte"]) > MAX_HEADING_CHARS:
                 compte("titre-long")
             return [b]
     k = next((i for i, l in enumerate(lines) if not styles.is_heading_line(l)), 0)
