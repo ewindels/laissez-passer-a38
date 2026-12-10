@@ -144,6 +144,7 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
     jobs, verifier_seul, sautes, empr = cache.a_construire(ids, cat, ROOT, forcer=forcer or sans_cache)
     legers = all(source.tableaux_en_cache(depot.source_path(ROOT, e["fichier_local"])) for e in jobs)
     results = parallele.construire(_build_one, jobs, sans_cache, frozenset(verifier_seul), t0=t0, legers=legers)
+    rates, results = {j["id"] for j, r in zip(jobs, results) if not r}, [r for r in results if r]
     statuts, cols_maj = {}, {j["collection"] for j in jobs}
     for col in sorted({cat[i]["collection"] for i in ids}):
         col_entries = [e for e in cat.values() if e["collection"] == col]
@@ -151,7 +152,7 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
             statuts.update(rapprochements.passe(col_entries, ROOT, load_output))
         if paquet or (col in cols_maj and {e["id"] for e in col_entries} <= set(ids)):
             sortie.write_package(ROOT, col, col_entries)
-    cache.enregistrer_empreintes(ROOT, empr)
+    cache.enregistrer_empreintes(ROOT, {i: v for i, v in empr.items() if i not in rates})
     ref = _statuts_ref()
     calmes, admis = collections.Counter(), collections.Counter()
     for r in results:
@@ -346,10 +347,9 @@ def cmd_ingerer(a, cat):
 
     1. catalogue, sur le modèle de `--depuis` ou de l'édition construite la plus proche ; 2. construction,
     qui corrige d'office les coquilles de la source, puis passe de collection et statuts (voisines comprises).
-    Un échec (PDF absent) n'arrête pas les autres. Sortie : le statut de chacun, puis le bilan.
+    Un échec (PDF absent, construction qui plante) n'arrête pas les autres. Sortie : le statut de chacun, puis le bilan.
     """
-    ids, src = a.doc_ids, a.depuis
-    echecs = {}
+    ids, src, echecs = a.doc_ids, a.depuis, {}
     for doc_id in ids:
         if doc_id in cat:
             continue
@@ -362,6 +362,8 @@ def cmd_ingerer(a, cat):
             print(f"{doc_id} : échec · {e}")
     ok = [i for i in ids if i not in echecs]
     changes = _quiet(cmd_build, ok, cat)[0] if ok else {}
+    echecs.update({i: "plantage" for i in ok if _verification(cat[i]) is None})  # message : sur stderr
+    ok = [i for i in ok if i not in echecs]
     # la première construction d'une édition nouvelle est son état accepté : diff-corpus montrera
     # ce que chaque règle y change ensuite
     sans_base = [e for e in (cat[i] for i in ok) if not os.path.exists(
@@ -387,9 +389,7 @@ def cmd_ingerer(a, cat):
         if i not in statuts and avant != apres:
             print(f"  édition voisine {i} : {avant} -> {apres}")
     if len(ids) > 1:
-        par = {}
-        for i, s in statuts.items():
-            par.setdefault(s, []).append(i)
+        par = {s: [i for i, t in statuts.items() if t == s] for s in set(statuts.values())}
         print("\nBilan : " + " · ".join(f"{s} {len(v)}" for s, v in sorted(par.items()))
               + (f" · échec {len(echecs)}" if echecs else ""))
         if par.get("brut"):

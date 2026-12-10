@@ -44,7 +44,7 @@ def _un(fn, job, *args):
 
 def construire(fn, jobs, *args, t0=None, legers=False):
     """`fn(job, *args)` pour chaque job, dans `processus_max()` processus au plus (`legers` : aucun job n'a de
-    tableaux PyMuPDF à calculer) ; résultats dans l'ordre des jobs. Si le noyau tue un processus (mémoire
+    tableaux PyMuPDF à calculer) ; résultats dans l'ordre des jobs, `False` pour un document qui plante. Si le noyau tue un processus (mémoire
     épuisée), ce qui est fini est gardé et le reste repasse un document à la fois. La progression ne s'affiche
     que sur un terminal."""
     t0, results = t0 or time.time(), [None] * len(jobs)
@@ -56,10 +56,13 @@ def construire(fn, jobs, *args, t0=None, legers=False):
             futs = {ex.submit(_un, fn, jobs[k], *args): k for k in reste}
             for fut in concurrent.futures.as_completed(futs):
                 k = futs[fut]
-                if isinstance(fut.exception(), concurrent.futures.process.BrokenProcessPool):
+                exc = fut.exception()
+                if isinstance(exc, concurrent.futures.process.BrokenProcessPool):
                     casse = casse or jobs[k]["id"]
                     continue
-                results[k] = fut.result()
+                if exc:  # un document qui plante n'arrête pas les autres
+                    print(f"{jobs[k]['id']} : échec · {type(exc).__name__}: {exc}", file=sys.stderr)
+                results[k] = False if exc else fut.result()
                 fait = sum(r is not None for r in results)
                 sys.stderr.isatty() and print(f"\r[{fait}/{len(jobs)}] {jobs[k]['id']} ({time.time() - t0:.0f}s)\033[K",
                                               end="" if fait < len(jobs) else "\n", file=sys.stderr, flush=True)
