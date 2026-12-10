@@ -124,6 +124,7 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
             "indicateurs-performance",
             "credits-budgetaires",
             "recettes-fiscales",
+            "emplois",
         })
         for nom, mod in constrs.items():
             with self.subTest(serie=nom):

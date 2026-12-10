@@ -17,8 +17,8 @@ archive/
 .rclone.conf
 
 # Sorties générées (publiées sur R2, non versionnées dans git)
-corpus/
-series/
+/corpus/
+/series/
 
 # Worktrees des sessions Claude Code
 .claude/worktrees/

@@ -23,7 +23,7 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `france-strategie/cnepi` | générique | 1 (2021) | — | — | — |
 | `cpo/divers` | générique | 2 (2024, rapport et rapport particulier n° 1) | — | — | — |
 
-## 2. Les 7 schémas de famille (`referentiels/schemas/`)
+## 2. Les 8 schémas de famille (`referentiels/schemas/`)
 
 ### `credits-par-action` (PAP et RAP)
 
@@ -38,6 +38,16 @@ Lu **par niveaux** (codes `P178`, `P178-06`, `P178-06-83` ; « Total » vaut `mi
 Les colonnes aux en-têtes fondus ou dupliqués (`en-tete-fondu`), les rangées avec montants dans le libellé (`plusieurs-montants`) et les rangées en double (`rangee-double`) sont écartées et consignées dans `famille.ecarts`. Les totaux « Crédits ouverts » n'ont pas de phase dans le schéma et ne sont pas lus.
 
 Champs de `credits-par-action.parquet` : `doc`, `tableau`, `rangee`, `colonne`, `forme`, `exercice`, `phase` (`propose`, `vote`, `execute`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `grandeur` (`ae`, `cp`), `niveau` (`mission`, `programme`, `action`, `sous_action`), `mission`, `programme`, `action`, `sous_action`, `titre` (`T2`, `T3`, `T4`, `T5`, `T6`, `T7`, `hors-T2`, `total`), `intitule`, `montant`, `etat`, `unite` (`€`).
+
+### `emplois-par-categorie` (PAP et RAP)
+
+Lu par la lecture générique (`schemas.lire_libelles`), une rangée par catégorie d'emplois (première colonne « Catégorie d'emploi(s) » : « Titre et catégorie » est un tableau de crédits, « Catégorie » seule un tableau d'effectifs par action), dans la justification au premier euro d'un programme. Trois formes, reconnues à leurs colonnes :
+
+- **`schema-emplois`** (colonnes « Sorties » et « Entrées ») : évolution des emplois en ETP de l'année du document ; sorties, entrées et schéma d'emplois (solde). La nature n'est imprimée que pour « Schéma d'emplois Prévision PAP » aux RAP ; ailleurs, la série la déduit du document (PAP : prévision, RAP : réalisation).
+- **`plafond-pap`** (colonnes « Plafond autorisé » et « Demandés ») : emplois rémunérés en ETPT ; plafond autorisé en LFI N-1, plafond demandé au PLF N, et, aux PAP anciens (2008), l'exécution N-2.
+- **`realisation-rap`** (colonnes « Réalisation » et « LFI ») : emplois rémunérés en ETPT ; LFI (+ LFR) et réalisation de l'année, réalisation de l'année d'avant.
+
+Les colonnes d'effets (périmètre, transferts, corrections techniques, impact des schémas d'emplois), d'écart, de mois moyens et de crédits ne sont pas lues. L'année se lit dans l'en-tête (`requis`) pour les ETPT, et vaut celle du document pour l'évolution des emplois.
 
 ### Tableaux récapitulatifs du *Voies et moyens* tome II (4 schémas)
 
@@ -140,7 +150,7 @@ Tiré des blocs après corrections par `evaluations-prealables@2010` (`lpa38/col
 
 Tiré des blocs après corrections par `voies-et-moyens-t1@2006` (`lpa38/collection/vm_t1.py`) lorsqu'aucun tableau `ligne` n'est présent : chaque sous-section « `<Intitulé>` (ligne `XXXX`) » donne un enregistrement `numero: "ligne:XXXX"` (deux pour une double ligne `1705-1706`) avec son `groupe` et les trois montants en M€ de ses parties (`execution` N-2, `revise` N-1, `plf` N). Le contrôle `ordre-lecture` vérifie qu'au moins un tableau récapitulatif est lu.
 
-## 4. Les 8 séries et leurs référentiels (`series/`, `referentiels/entites/`)
+## 4. Les 9 séries et leurs référentiels (`series/`, `referentiels/entites/`)
 
 ### `depenses-fiscales`
 
@@ -197,3 +207,14 @@ Série globale pour toutes les collections PAP/RAP (`pap-rap@2006`), alimentée 
 - **Grandeurs et unité** : `ae` et `cp`, en euros exacts (`€`), `nature` (`prevision` ou `realisation`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `etat` (`chiffre`, `sans-objet`, `autre`).
 - **Référentiel** `referentiels/entites/correspondances-credits-budgetaires.json` : renommages, `changements_perimetre`, `ecarts_reconnus`.
 - **Contrôles** : `somme-actions-programme`, `somme-programmes-mission`, `point-double`, `rupture-intitule`, `etat-autre`.
+
+### `emplois`
+
+Série globale pour toutes les collections PAP/RAP, alimentée par le schéma `emplois-par-categorie` (`lpa38/series/emplois.py`), calculée après `credits-budgetaires`.
+
+- **Programme d'un tableau** : le tableau ne l'imprime pas. On le lit dans le chemin des titres au-dessus (`nom`), par son numéro (« PROGRAMME 166 : … », « P140 – … », « E 105 : … ») ; sinon (2006 à 2008), c'est le programme du dernier tableau de crédits d'un seul programme avant lui (la justification au premier euro) ; les deux s'accordent sur les 5 855 tableaux où les deux existent. En dernier recours, l'intitulé d'un titre, comparé aux intitulés de programmes de `credits-budgetaires`. La mission vient aussi de `credits-budgetaires`.
+- **Clés** : `emplois:PNNN` (la rangée « Total » : tout le programme) et `emplois:PNNN:<catégorie>` (libellé sans code de catégorie, en slug). Une catégorie renommée change de clé.
+- **Grandeurs** : `etpt` (plafond ou réalisation, ETPT), `sorties`, `entrees`, `schema-emplois` (ETP) ; `nature`, `reference` (`lfi`, `plf`, `execution`).
+- **Référentiel** (s'il en faut un) : `referentiels/entites/emplois.json`, `ecarts_reconnus`.
+- **Contrôles** : `programme-introuvable`, `somme-categories` (somme des catégories = total imprimé, à une unité près par catégorie, rangées « dont » exclues).
+

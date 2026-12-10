@@ -41,6 +41,7 @@ SERIES = (
     "indicateurs-performance",
     "credits-budgetaires",
     "recettes-fiscales",
+    "emplois",
 )
 
 
@@ -272,8 +273,9 @@ def ecrire(d, meta, entites, points, etats=None, liens=None):
 
 def constructeurs():
     """Les modules constructeurs des séries principales, indexés par nom de série."""
-    from . import credits_budgetaires, depenses_fiscales, indicateurs_performance, recettes_fiscales
+    from . import credits_budgetaires, depenses_fiscales, emplois, indicateurs_performance, recettes_fiscales
     return {
+        emplois.SERIE: emplois,
         depenses_fiscales.SERIE: depenses_fiscales,
         indicateurs_performance.SERIE: indicateurs_performance,
         credits_budgetaires.SERIE: credits_budgetaires,
@@ -290,6 +292,7 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     from . import depenses_fiscales as df
     from . import indicateurs as ind
     from . import indicateurs_performance as ip
+    from . import emplois as em
     from . import recettes_fiscales as rf
 
     messages, anomalies = [], []
@@ -332,7 +335,8 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
                             + "; ".join(" ".join(str(x) for x in k if x) for k in isans))
     autres = [(ip, lambda e, r: ip.construire(e, r, nom, cle_mission)),
               (cb, lambda e, r: cb.construire(e, r, nom, cle_mission)),
-              (rf, rf.construire)]
+              (rf, rf.construire),
+              (em, lambda e, r: em.construire(e, r, root))]  # après les crédits : leurs missions
     autres = [(m, fn) for m, fn in autres if serie is None or serie == m.SERIE]
     if not autres:
         return messages, anomalies

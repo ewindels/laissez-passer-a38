@@ -75,4 +75,4 @@ Faits : le nom de chaque tableau (`nom`), la lecture par identifiant (sections, 
   - remplacer le lecteur de secours des actions du PAP 2006 par une extraction propre puis une forme du schéma.
 - Ajouter `cellule` aux points de `depenses-fiscales` tirés de la grille de chiffrage des fiches.
 - Trier en revue de collection les écarts ouverts de `credits-budgetaires` (somme des titres vs récapitulation et `somme-actions-programme`).
-- **Série des emplois** (première mesure : q032 enseignants, q052 policiers et gendarmes, échec ou réponse partielle) : plafond d'emplois en ETPT et schéma d'emplois, par programme et par catégorie, édition par édition, sur le modèle de `credits-budgetaires`. Les tableaux sont déjà dans les PAP et RAP du corpus.
+- Série `emplois` : la première lettre des libellés manque dans les tableaux d'évolution des emplois d'environ 35 RAP 2015–2018 (« otal », « itulaires ») ; 34 écarts `somme-categories` ouverts, surtout des tableaux aux colonnes mal découpées (RAP 2008, 2015) ; une catégorie renommée change de clé (pas encore de table de correspondance des catégories).

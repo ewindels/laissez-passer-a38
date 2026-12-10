@@ -84,5 +84,5 @@ Au 10 décembre 2026 : 7 questions en `corpus`, 27 en `partielle`, 26 en `archiv
 | q052 policiers et gendarmes | partiel : deux années | 9 | 29 Ko | aucune série des emplois |
 | q056 demandeurs d'asile | juste pour l'action 303-02 | 1 | 364 Ko | clé venue de sa mémoire ; entité lourde (points en double) |
 
-Ce qui marche : chaque chiffre remonte à sa cellule, `texte/<id>.md` et le sommaire en morceaux sont petits et clairs, une série répond en 1 à 3 requêtes quand on connaît la clé. Les trois manques, dans l'ordre (repris dans `docs/projet.md`) : passer d'un mot (« Élysée », « asile ») à une clé sans télécharger `serie.json` ; une série des emplois ; des entités allégées.
+Ce qui marche : chaque chiffre remonte à sa cellule, `texte/<id>.md` et le sommaire en morceaux sont petits et clairs, une série répond en 1 à 3 requêtes quand on connaît la clé. Les trois manques, dans l'ordre (repris dans `docs/projet.md`) : passer d'un mot (« Élysée », « asile ») à une clé sans télécharger `serie.json` ; une série des emplois ; des entités allégées. Les trois sont faits depuis : `cles/` et `resume/` dans chaque série, et la série `emplois` (q032 et q052 y répondent).
 

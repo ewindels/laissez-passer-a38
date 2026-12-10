@@ -1,0 +1,70 @@
+{
+  "famille": "emplois-par-categorie",
+  "titre": "Emplois d'un programme par catégorie : plafond d'emplois (ETPT) et schéma d'emplois (ETP) (PAP, RAP)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py (lecture générique par libellé). Il décrit les tableaux d'emplois de la justification au premier euro d'un programme, une rangée par catégorie d'emplois : aux PAP, le plafond autorisé en LFI N-1 et le plafond demandé au PLF N (ETPT) ; aux RAP, la LFI et la réalisation (ETPT) ; aux deux, l'évolution des emplois (sorties, entrées et schéma d'emplois, en ETP). Aux PAP anciens, l'exécution N-2 (ETPT) est lue aussi. Les colonnes d'effets (périmètre, transferts, corrections techniques, impact des schémas d'emplois), d'écart, de mois moyens et de crédits ne sont pas lues. Le programme d'un tableau n'est pas dans le tableau : la série emplois le lit dans l'en-tête de page ou dans le chemin des titres (lpa38/series/emplois.py). Voir docs/format.md, section 7.",
+  "parseurs": ["pap-rap@2006"],
+  "auteur": "agent",
+  "date": "2026-12-10",
+  "source": [
+    "plf-2008-pap-justice#p038-t479",
+    "plf-2018-pap-action-exterieure-de-l-etat#p040-t441",
+    "plr-2010-rap-justice#p051-t591",
+    "plr-2019-rap-action-exterieure-de-l-etat#p045-t217",
+    "plf-2012-pap-justice#p044-t149",
+    "plr-2016-rap-justice#p065-t291"
+  ],
+  "unite": "ETPT",
+  "champs": [
+    ["doc", "string", "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"],
+    ["tableau", "string", "identifiant du tableau dans le document"],
+    ["rangee", "integer", "rang de la rangée dans les lignes du tableau"],
+    ["colonne", "integer", "rang de la colonne"],
+    ["forme", "string", "la forme du tableau dans la famille : schema-emplois, plafond-pap, realisation-rap"],
+    ["categorie", "string", "la catégorie d'emplois telle qu'imprimée (« Total » pour le programme entier)"],
+    ["grandeur", "string", "etpt, sorties, entrees ou schema-emplois"],
+    ["nature", "string", "prevision ou realisation, quand l'en-tête l'imprime"],
+    ["reference", "string", "lfi, plf ou execution, quand l'en-tête l'imprime"],
+    ["exercice", "integer", "l'année de la valeur"],
+    ["unite", "string", "ETPT ou ETP"],
+    ["montant", "number", "la valeur, quand la cellule n'imprime qu'un nombre"],
+    ["etat", "string", "vide pour un nombre ; sinon nc, nd ou neant"]
+  ],
+  "formes": [
+    {
+      "nom": "schema-emplois",
+      "sens": "Évolution des emplois (en ETP) : sorties, entrées et schéma d'emplois de l'année, par catégorie. Prévus aux PAP, réalisés aux RAP (qui impriment parfois aussi la prévision du PAP).",
+      "reconnaitre": {"colonne_0": "categories? d.?emploi", "colonnes": ["^sorties", "^entrees"]},
+      "libelle": "categorie",
+      "colonnes": [
+        {"motif": "dont|mois|ecart|poids"},
+        {"motif": "schema d.?emplois.*prevision", "grandeur": "schema-emplois", "nature": "prevision", "unite": "ETP", "exercice": "N"},
+        {"motif": "schema d.?emplois", "grandeur": "schema-emplois", "unite": "ETP", "exercice": "N"},
+        {"motif": "^sorties", "grandeur": "sorties", "unite": "ETP", "exercice": "N"},
+        {"motif": "^entrees", "grandeur": "entrees", "unite": "ETP", "exercice": "N"}
+      ]
+    },
+    {
+      "nom": "plafond-pap",
+      "sens": "Emplois rémunérés par le programme aux PAP (en ETPT) : plafond autorisé en LFI N-1, plafond demandé au PLF N.",
+      "reconnaitre": {"colonne_0": "categories? d.?emploi", "colonnes": ["plafond au", "demande"]},
+      "libelle": "categorie",
+      "colonnes": [
+        {"motif": "credits|depense|effet|transfert|correction|impact|dont|variation|ecart|poids|cout"},
+        {"motif": "execution", "grandeur": "etpt", "nature": "realisation", "reference": "execution", "unite": "ETPT", "exercice": "requis"},
+        {"motif": "plafond au", "grandeur": "etpt", "nature": "prevision", "reference": "lfi", "unite": "ETPT", "exercice": "requis"},
+        {"motif": "demande", "grandeur": "etpt", "nature": "prevision", "reference": "plf", "unite": "ETPT", "exercice": "requis"}
+      ]
+    },
+    {
+      "nom": "realisation-rap",
+      "sens": "Emplois rémunérés par le programme aux RAP (en ETPT) : LFI (y compris LFR) et réalisation, de l'année et de la précédente.",
+      "reconnaitre": {"colonne_0": "categories? d.?emploi", "colonnes": ["realisation", "lfi"]},
+      "libelle": "categorie",
+      "colonnes": [
+        {"motif": "credits|depense|effet|transfert|correction|impact|dont|variation|evolution|ecart|poids|cout|mesure"},
+        {"motif": "realisation", "grandeur": "etpt", "nature": "realisation", "reference": "execution", "unite": "ETPT", "exercice": "requis"},
+        {"motif": "lfi", "grandeur": "etpt", "nature": "prevision", "reference": "lfi", "unite": "ETPT", "exercice": "requis"}
+      ]
+    }
+  ]
+}
