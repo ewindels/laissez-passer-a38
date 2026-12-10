@@ -24,6 +24,9 @@ IDEM = re.compile(r"^(idem|id\.)$", re.I)
 TERRITOIRE = re.compile(r"^(Guadeloupe|Guyane|Martinique|(La )?R[ée]union|Mayotte|Saint-Barth[ée]lemy|Saint-Martin"
                         r"|Saint-Pierre-et-Miquelon|Wallis[- ]et[- ]Futuna|Polyn[ée]sie fran[çc]aise|Nouvelle-Cal[ée]donie"
                         r"|Terres australes)\b")
+# « Février 2023 », « 2005 » : date d'une liste de publications, chaque rangée en porte une
+DATE_LISTE = re.compile(r"^((janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[ûu]t|septembre|octobre|novembre"
+                        r"|d[ée]cembre) )?\d{4}$", re.I)
 
 
 def is_unit(text):
@@ -200,6 +203,14 @@ def recolle_intitules(rows, colonne=None, sure=False):
     return out
 
 
+def liste_datee(rows):
+    """Liste de publications : la première rangée commence par une date (« Février 2023 », « 2005 »), comme
+    au moins les deux tiers des rangées suivantes (les autres : suite d'un titre, date coupée)."""
+    firsts = [r[0] for r in rows[1:] if r and r[0]]
+    return (bool(rows[0]) and bool(DATE_LISTE.match(rows[0][0] or "")) and len(firsts) >= 2
+            and 3 * sum(1 for c in firsts if DATE_LISTE.match(c)) >= 2 * len(firsts))
+
+
 def make_table(rows, header_rows=None):
     """`header_rows` impose le nombre de rangées d'en-tête quand la mise en page le dit (bandeau de fond)."""
     rows = [r for r in rows if any(r)]
@@ -214,6 +225,9 @@ def make_table(rows, header_rows=None):
         rows = rows[1:]
     width = max((len(r) for r in rows), default=0)
     n = header_row_count(rows) if header_rows is None else min(header_rows, len(rows))
+    if n and liste_datee(rows):
+        compte("liste-datee-sans-entete")
+        n = 0
     head, body = rows[:n], recolle_intitules(rows[n:])
     t = {"titre": None, "unite": unit_label(unit) if unit else None, "unite_brut": unit,
          "colonnes": merge_header(head, width) if head else [], "en_tetes": head, "lignes": body}

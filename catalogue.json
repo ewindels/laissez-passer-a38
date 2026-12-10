@@ -32456,7 +32456,8 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "cpo-2024-egalite-imposition-revenus-rp2",
