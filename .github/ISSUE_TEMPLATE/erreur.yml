@@ -1,0 +1,19 @@
+name: Signaler une erreur
+description: Un passage mal transcrit, un chiffre faux, un tableau déformé, un lien cassé.
+title: "Erreur : "
+labels: ["sav", "anomalie"]
+body:
+  - type: input
+    id: adresse
+    attributes:
+      label: Adresse de la page
+      description: Rempli d'office depuis le lien « Signaler une erreur ». Ajoutez l'identifiant du passage si vous le connaissez (ex. p136-t655).
+    validations:
+      required: true
+  - type: textarea
+    id: constat
+    attributes:
+      label: Ce qui est faux
+      description: Ce que vous lisez sur le site, et ce que dit le PDF d'origine (avec sa page).
+    validations:
+      required: true

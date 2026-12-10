@@ -13,8 +13,18 @@ def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
 
 
-def layout(title, body, depth, extra_head=""):
+SIGNALER = "https://github.com/ewindels/laissez-passer-a38/issues/new?template=erreur.yml"
+
+
+def layout(title, body, depth, extra_head="", chemin=None):
+    """Une page du site. `chemin` : son adresse depuis la racine, reprise dans le lien « Signaler une erreur »
+    (précédée de `LPA38_URL`, l'adresse publique, si elle est définie)."""
+    import urllib.parse
     up = "../" * depth
+    signaler = SIGNALER
+    if chemin is not None:
+        adresse = (os.environ.get("LPA38_URL") or "").rstrip("/") + "/" + chemin
+        signaler += "&adresse=" + urllib.parse.quote(adresse, safe="/:")
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -30,9 +40,31 @@ def layout(title, body, depth, extra_head=""):
   <span class="tagline">Les documents publics, trouvables, lisibles et vérifiables</span>
 </header>
 {body}
+<footer class="pied">
+  <span>Site indépendant, non officiel : le PDF d'origine fait foi.</span>
+  <a href="{up}a-propos.html">À propos et mentions légales</a>
+  <a href="{esc(signaler)}">Signaler une erreur</a>
+</footer>
 </body>
 </html>
 """
+
+
+PLAGE = re.compile(r"^(.+)/([^/]+)/([^/]+)\.(json|md)$")
+
+
+def _plage(root, rel, cache):
+    """`<dossier>/<nom>/<id>.json` (ou `.md`) qu'aucun fichier ne porte, mais que le Worker sert depuis
+    `<dossier>/<nom>.octets.json` (`worker/index.js`)."""
+    import json
+    import urllib.parse
+    m = PLAGE.match(rel)
+    if not m:
+        return False
+    idx = os.path.join(root, m.group(1), m.group(2) + ".octets.json")
+    if idx not in cache:
+        cache[idx] = set(json.load(open(idx))) if os.path.exists(idx) else set()
+    return urllib.parse.unquote(m.group(3)) in cache[idx]
 
 
 def verifier_liens(dist, root=None, virtuelles=(), modeles=(), ancres=None):
@@ -43,7 +75,7 @@ def verifier_liens(dist, root=None, virtuelles=(), modeles=(), ancres=None):
     qu'un script insère dans une page (`d/<doc>/liens.json`) valent depuis cette page."""
     import json
     from . import depot
-    ids, casses = {}, []
+    ids, casses, plages = {}, [], {}
     for dossier, _, fichiers in os.walk(dist):
         for f in fichiers:
             if f == "liens.json":
@@ -68,7 +100,7 @@ def verifier_liens(dist, root=None, virtuelles=(), modeles=(), ancres=None):
                         continue
                     if root and (rel.startswith("archive/") or rel.startswith("corpus/") or rel.startswith("series/")):
                         alt = depot.source_path(root, rel) if rel.startswith("archive/") else os.path.join(root, rel)
-                        if os.path.exists(alt):
+                        if os.path.exists(alt) or _plage(root, rel, plages):
                             continue
                     casses.append((os.path.relpath(page, dist), h))
                     continue

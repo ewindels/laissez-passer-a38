@@ -134,7 +134,8 @@
       inner = "<p>" + rich(b) + back + "</p>";
     } else if (t === "sommaire") {
       inner = '<nav class="sommaire" aria-label="Sommaire du document"><ol>' + b.entrees.map(function (e) {
-        return '<li class="som-l' + e.niveau + '"><a href="#' + esc(e.cible) + '">' + esc(e.texte) + "</a>" +
+        var c = ciblePage(e.cible);
+        return '<li class="som-l' + e.niveau + '">' + (c ? '<a href="#' + esc(c) + '">' + esc(e.texte) + "</a>" : esc(e.texte)) +
           '<span class="som-p">' + e.page + "</span></li>";
       }).join("") + "</ol></nav>";
     } else if (t === "tableau") {
@@ -167,7 +168,18 @@
     return "<div " + attrs + ">" + gutter + inner + "</div>";
   }
 
+  // Comme site_sections.cible_page : une entrée de sommaire qui vise une page sans bloc mène à la suivante,
+  // ou n'a pas de lien (page au-delà du PDF).
+  var PRESENTES = {};
+  function ciblePage(cible) {
+    if (PRESENTES[cible] || cible.indexOf("page-") !== 0) return cible;
+    var n = parseInt(cible.slice(5), 10);
+    for (var k = n + 1; k <= n + 10; k++) if (PRESENTES["page-" + k]) return "page-" + k;
+    return null;
+  }
+
   function render(blocks, tables, records, liens) {
+    blocks.forEach(function (b) { PRESENTES["page-" + b.page] = true; });
     var recByChamps = {}, cardTitles = {};
     records.forEach(function (r) {
       var src = r.sources || {};

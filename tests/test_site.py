@@ -30,8 +30,9 @@ if __name__ == "__main__":
 
 
 class PageDocument(unittest.TestCase):
-    """La page d'un document ne porte que l'en-tête : `assets/lecteur.js` dessine le texte depuis le corpus.
-    Le contrôle des liens connaît pourtant ses blocs et vérifie ses liens internes."""
+    """La page d'un document ne porte que l'en-tête et la liste des pages de lecture : `assets/lecteur.js`
+    dessine le texte depuis le corpus. Les pages de lecture le portent en HTML. Le contrôle des liens connaît
+    les blocs du lecteur et vérifie ses liens internes."""
 
     def test_page_legere_et_ancres_verifiees(self):
         import json
@@ -51,6 +52,7 @@ class PageDocument(unittest.TestCase):
                                   {"niveau": 1, "texte": "B", "page": 9, "cible": "p009-y001"}]}]
             with open(os.path.join(out, "blocs.jsonl"), "w") as f:
                 f.writelines(json.dumps(b) + "\n" for b in blocs)
+            json.dump({}, open(os.path.join(out, "texte.octets.json"), "w"))
             entree = {"id": "doc-a", "collection": "demo", "titre": "Document A", "fichier_local": "archive/a.pdf"}
             json.dump({"documents": [entree]}, open(os.path.join(root, "catalogue.json"), "w"))
             with contextlib.redirect_stdout(io.StringIO()) as sortie:
@@ -59,6 +61,9 @@ class PageDocument(unittest.TestCase):
             self.assertNotIn("Texte secret du corps", page)
             self.assertIn('"taille": [595, 842], "autres": {"2": [842, 595]}', page)
             self.assertIn("assets/lecteur.js", page)
+            self.assertIn('href="debut.html"', page)
+            lecture = open(os.path.join(root, "dist", "site", "d", "doc-a", "debut.html")).read()
+            self.assertIn("Texte secret du corps", lecture)
             # Seule l'entrée de sommaire vers un bloc absent est cassée (plus le PDF absent de l'archive).
             self.assertIn("d/doc-a/index.html -> #p009-y001", sortie.getvalue())
             self.assertNotIn("#p001-y100", sortie.getvalue())

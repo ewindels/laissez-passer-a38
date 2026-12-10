@@ -48,6 +48,17 @@ a { color: var(--accent); }
 .doc-list li { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; margin: 10px 0; }
 .intro { color: var(--muted); max-width: 70ch; }
 
+.pied { max-width: 1100px; margin: 0 auto; padding: 18px 20px 30px; display: flex; flex-wrap: wrap; gap: 6px 18px;
+  color: var(--muted); font-size: .85em; border-top: 1px solid var(--line); }
+
+/* Pages de lecture (d/<doc>/<id>.html), lisibles sans JavaScript */
+.lecture { max-width: 1000px; margin: 0 auto; padding: 20px 20px 80px; }
+.fil { color: var(--muted); font-size: .9em; margin: 0 0 6px; }
+.voisines { margin: 12px 0; font-size: .9em; }
+.page-marker a { position: absolute; top: -10px; left: 0; background: var(--surface); padding: 0 6px; font: 12px var(--mono); color: var(--muted); }
+.pages-lecture ol { list-style: none; padding: 0; }
+.pages-lecture li { margin: 3px 0; }
+
 /* En-tête de document */
 .reader { padding: 0 20px 80px; }
 .doc-head { max-width: 1100px; margin: 0 auto; padding: 24px 0 12px; }

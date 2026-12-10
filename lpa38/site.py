@@ -4,11 +4,12 @@ import json
 import os
 import shutil
 
-from . import collection, depot, site_series
+from . import collection, depot, site_sections, site_series
 from .site_commun import STATUTS, esc, layout as _layout
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
 ASSETS = os.path.join(os.path.dirname(__file__), "assets")
+PAGES = os.path.join(os.path.dirname(__file__), "pages")  # le corps des pages fixes du site
 
 
 def _load(out):
@@ -28,7 +29,7 @@ def _ancres(out):
         cibles.update(e["cible"] for e in b.get("entrees") or ())
         cibles.update(m["note"] for m in b.get("marques") or () if m.get("note"))
         cibles.update(b.get("appels") or ())
-    return ids, cibles
+    return ids, {site_sections.cible_page(c, ids) for c in cibles} - {None}
 
 
 def _page_sizes(out, root, e):
@@ -52,9 +53,10 @@ def _pages(sizes):
             "autres": {k: v for k, v in sorted(sizes.items()) if tuple(v) != courante}}
 
 
-def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False):
+def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False, lecture=()):
     """Page légère : en-tête, provenance et visionneuse. Le texte, le sommaire et les tableaux sont dessinés
-    dans le navigateur par `assets/lecteur.js`, depuis `blocs.jsonl` et `tableaux.jsonl` du corpus."""
+    dans le navigateur par `assets/lecteur.js`, depuis `blocs.jsonl` et `tableaux.jsonl` du corpus. Avant lui,
+    et sans JavaScript, la page donne la liste des pages de lecture (`lecture` : id, titre, profondeur)."""
     doc_id = meta["id"]
     corpus_base = f'../../corpus/{esc(meta["collection"])}/{esc(doc_id)}'
     config = json.dumps({"id": doc_id, "pdf": pdf_url, "corpus": f"../../corpus/{meta['collection']}/{doc_id}/",
@@ -124,6 +126,13 @@ def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False)
   </div>
 </aside>"""
 
+    pages_lecture, avant = [], []
+    for pid, titre, chemin in lecture:  # les titres au-dessus d'une page, quand ils changent, puis la page
+        k = next((i for i, (a, b) in enumerate(zip(avant, chemin)) if a != b), min(len(avant), len(chemin)))
+        pages_lecture += [f'<li class="toc-l{min(i + 1, 4)}">{esc(c)}</li>' for i, c in enumerate(chemin[k:], k)]
+        pages_lecture.append(f'<li class="toc-l{min(len(chemin) + 1, 4)}"><a href="{esc(pid)}.html">{esc(titre)}</a></li>')
+        avant = chemin
+    pages_lecture = "".join(pages_lecture)
     body_html = f"""
 <main class="reader">
   {head}
@@ -134,9 +143,7 @@ def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False)
     </nav>
     <article class="content" id="content">
       <p class="chargement" id="chargement">Chargement du texte…</p>
-      <noscript><p>Le texte de ce document s'affiche avec JavaScript. Sans lui, lisez le
-        <a href="{corpus_base}/texte.md">texte en Markdown</a>, son <a href="{corpus_base}/plan.json">plan</a>
-        ou le <a href="{esc(pdf_url)}">PDF archivé</a>.</p></noscript>
+      <nav class="pages-lecture" aria-label="Pages de lecture"><h2>Sommaire</h2><ol>{pages_lecture}</ol></nav>
     </article>
     {viewer}
   </div>
@@ -146,7 +153,7 @@ def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False)
 <script src="{PDFJS}pdf.min.js"></script>
 <script>if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = "{PDFJS}pdf.worker.min.js";</script>
 <script src="../../assets/lecteur.js"></script>"""
-    return _layout(meta["titre"], body_html, 2)
+    return _layout(meta["titre"], body_html, 2, chemin=f"d/{doc_id}/")
 
 
 def build_site(entries, root, partiel=False):
@@ -177,8 +184,10 @@ def build_site(entries, root, partiel=False):
                 json.dump(liens, f, ensure_ascii=False)
         elif os.path.exists(liens_path):
             os.remove(liens_path)
+        blocs, tables, octets = site_sections.charger(out)
+        lecture = site_sections.ecrire(d, meta, blocs, tables, octets, liens or {}, pdf_url, _layout)
         with open(os.path.join(d, "index.html"), "w") as f:
-            f.write(_reader(meta, records, sizes, pdf_url, has_data, bool(liens)))
+            f.write(_reader(meta, records, sizes, pdf_url, has_data, bool(liens), lecture))
         cards.append(
             f'<li><a href="d/{esc(e["id"])}/index.html"><strong>{esc(meta["titre"])}</strong></a>'
             f'<br><span>{esc(meta.get("sous_titre") or "")} · {meta["provenance"]["pages"]} pages · '
@@ -191,23 +200,70 @@ def build_site(entries, root, partiel=False):
     index = f"""
 <main class="home">
   <h1>Laissez-passer A38</h1>
-  <p class="intro">Prototype. Chaque document est transcrit depuis son PDF officiel, avec l'adresse de chaque passage et l'image de la page d'origine. Les séries suivent chaque entité d'une édition à l'autre ; chaque chiffre renvoie à son passage.</p>
+  <p class="intro">Prototype, site indépendant et non officiel. Chaque document est transcrit depuis son PDF officiel, avec l'adresse de chaque passage et l'image de la page d'origine. Les séries suivent chaque entité d'une édition à l'autre ; chaque chiffre renvoie à son passage.</p>
   {entites}
   <h2>Documents</h2>
   <ul class="doc-list">{''.join(cards)}</ul>
 </main>"""
     with open(os.path.join(dist, "index.html"), "w") as f:
-        f.write(_layout("Accueil", index, 0))
+        f.write(_layout("Accueil", index, 0, chemin=""))
+    _ecrire_a_propos(dist)
     for fn in ("catalogue.json", "etat-corpus.jsonl"):
         p = os.path.join(root, fn)
         if os.path.exists(p):
             shutil.copyfile(p, os.path.join(dist, fn))
     _write_llms_txt(dist, root, entries)
+    _ecrire_robots(dist, site_series.pages_entites(series["series"]))
     casses = site_series.verifier_liens(dist, root, site_series.pages_entites(series["series"]),
                                         {site_series.MODELE}, ancres) + internes
     print(f"site : {len(casses)} liens internes cassés")
     for page, lien in casses[:20]:
         print(f"  {page} -> {lien}")
+
+
+def _ecrire_a_propos(dist):
+    """`a-propos.html` : ce qu'est le site, la fiabilité des statuts, la réutilisation et les mentions légales.
+    L'éditeur (mention obligatoire) vient de `LPA38_EDITEUR` ; sans lui, la page le marque à compléter."""
+    editeur = os.environ.get("LPA38_EDITEUR")
+    if not editeur:
+        print("site : mentions légales incomplètes (LPA38_EDITEUR, l'éditeur du site, n'est pas défini)")
+    corps = open(os.path.join(PAGES, "a-propos.html")).read().replace(
+        "{editeur}", esc(editeur) if editeur else '<span class="missing">à compléter avant la mise en ligne</span>')
+    with open(os.path.join(dist, "a-propos.html"), "w") as f:
+        f.write(_layout("À propos", corps, 0, chemin="a-propos.html"))
+
+
+def _ecrire_robots(dist, virtuelles, par_fichier=40_000):
+    """`robots.txt` et, si l'adresse publique est connue (`LPA38_URL`, ex. `https://exemple.fr`), le plan du site
+    pour les moteurs de recherche : `sitemap.xml` (index) et `sitemap-<n>.xml`, chacun sous la limite de
+    50 000 adresses. Il liste les pages HTML, celles servies par un modèle comprises."""
+    url = (os.environ.get("LPA38_URL") or "").rstrip("/")
+    for f in os.listdir(dist):
+        if f.startswith("sitemap"):
+            os.remove(os.path.join(dist, f))
+    robots = ["User-agent: *", "Allow: /"]
+    if url:
+        pages = set(virtuelles)
+        for dossier, _, fichiers in os.walk(dist):
+            pages.update(os.path.relpath(os.path.join(dossier, f), dist) for f in fichiers if f.endswith(".html"))
+        pages.discard(site_series.MODELE)
+        pages = sorted(p[: -len("index.html")] if p.endswith("index.html") else p for p in pages)
+        morceaux = [pages[i:i + par_fichier] for i in range(0, len(pages), par_fichier)]
+        xmlns = 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+        for n, m in enumerate(morceaux, 1):
+            with open(os.path.join(dist, f"sitemap-{n}.xml"), "w") as f:
+                f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset {xmlns}>\n' + "".join(
+                    f"<url><loc>{esc(url + '/' + p)}</loc></url>\n" for p in m) + "</urlset>\n")
+        with open(os.path.join(dist, "sitemap.xml"), "w") as f:
+            f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex {xmlns}>\n' + "".join(
+                f"<sitemap><loc>{url}/sitemap-{n}.xml</loc></sitemap>\n" for n in range(1, len(morceaux) + 1))
+                + "</sitemapindex>\n")
+        robots.append(f"Sitemap: {url}/sitemap.xml")
+        print(f"site : plan du site, {len(pages)} pages")
+    else:
+        print("site : pas de plan du site (LPA38_URL, l'adresse publique, n'est pas définie)")
+    with open(os.path.join(dist, "robots.txt"), "w") as f:
+        f.write("\n".join(robots) + "\n")
 
 
 def _write_llms_txt(dist, root, entries):

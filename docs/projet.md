@@ -46,8 +46,8 @@
 - Chiffre : une requête (moins de 500 tokens), puis le tableau en CSV si l'agent veut vérifier.
 
 **Dans l'ordre.**
-Faits : le nom de chaque tableau (`nom`), la lecture par identifiant (sections, tableaux et sommaire en Markdown). Restent :
-1. **Pages HTML par section**, statiques ou produites par le Worker à partir des mêmes données, avec un `sitemap.xml`.
+Faits : le nom de chaque tableau (`nom`), la lecture par identifiant (sections, tableaux et sommaire en Markdown), les pages de lecture HTML sans JavaScript avec `sitemap.xml` (`docs/format.md`, section 3). Restent :
+1. Les pages d'entité de série restent dessinées en JavaScript (`s/entite.html`) : les écrire en HTML si les moteurs de recherche ne les indexent pas.
 2. **Recherche plein texte par mots-clés** : les agents cherchent des termes exacts (« P157 », « titre 2 », intitulés d'actions). D1 avec FTS5 gère aussi les filtres par collection et par année ; un index statique découpé sur R2 est l'autre option. Une recherche sémantique ne viendrait qu'ensuite, en complément.
 3. **Serveur MCP** sur ces adresses.
 
