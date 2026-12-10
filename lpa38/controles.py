@@ -8,6 +8,7 @@ import collections
 import re
 
 from . import structure, totaux
+from .parseur.tableaux import intitules_article
 from .parseur.texte import FIN_FRAGMENT, SOUS_LIGNE, coupe
 from .structure import ANNEE, CODE_HEADER, value
 
@@ -255,12 +256,15 @@ def en_tete_donnees(t):
     """L'en-tête d'un tableau est une rangée de données : chacune de ses cellules, hors de la première
     colonne et hors unité (« En milliers d'euros »), a la forme de sa colonne (millésime, nombre ou texte,
     la plus fréquente dans le corps) et le même premier mot qu'une cellule de cette colonne, sur une rangée
-    dont l'intitulé est autre (« NON5 » sur « Saint-Martin », « NON » sur « Wallis et Futuna »)."""
+    dont l'intitulé est autre (« NON5 » sur « Saint-Martin », « NON » sur « Wallis et Futuna »). Une rangée
+    d'intitulés d'article (`intitules_article`) reste un en-tête."""
     head, rows = t.get("colonnes") or [], t["lignes"]
     if len(t.get("en_tetes") or []) != 1 or len(rows) < 2:
         return False
     cells = [(j, c.strip()) for j, c in enumerate(head) if j and (c or "").strip()]
-    if not cells or any(UNITE.match(c) for _, c in cells):
+    # intitulés d'article d'un tableau comparatif (« Article L. 13 actuel » | « Article L. 13 modifié ») : un en-tête,
+    # même redit plus bas pour l'article suivant
+    if not cells or any(UNITE.match(c) for _, c in cells) or intitules_article(head):
         return False
     h0 = (head[0] or "").strip()
 
