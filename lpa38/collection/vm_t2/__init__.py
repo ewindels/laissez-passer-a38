@@ -49,6 +49,7 @@ RIGHT_LABELS = {
     "Modification": "derniere_modification",
     "Fin du fait générateur": "fin_fait_generateur",
     "Fin d'incidence budgétaire": "fin_incidence_budgetaire",
+    "Fin d’incidence budgétaire": "fin_incidence_budgetaire",  # apostrophe typographique (PLF 2027)
 }
 CHANGE_LABEL = "Changement de méthode de chiffrage"
 VALUE_X = 195.0
