@@ -3,10 +3,17 @@
 import concurrent.futures
 import multiprocessing
 import os
+import signal
 import sys
 import time
 
+from . import depot
 from .parseur import source
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Durée maximale d'un document : au-delà, il est en échec et les autres continuent (un PDF de 7 pages a tourné
+# sans fin dans la détection des tableaux). `LPA38_DUREE_MAX` impose une durée fixe, en secondes.
+DUREE_MIN, DUREE_PAR_PAGE = 900, 10
 
 
 # Mesuré : un document dont les tableaux PyMuPDF sont à calculer occupe, avec ses aides, jusqu'à ~1,9 Go ; une
@@ -34,11 +41,32 @@ def aides(n):
     return max(1, min((os.cpu_count() or 1) // n, MO_DOCUMENT // MO_AIDE))
 
 
+def duree_max(job):
+    if os.environ.get("LPA38_DUREE_MAX"):
+        return int(os.environ["LPA38_DUREE_MAX"])
+    try:
+        import pymupdf
+        pages = pymupdf.open(depot.source_path(ROOT, job["fichier_local"])).page_count
+    except Exception:
+        pages = 0
+    return max(DUREE_MIN, DUREE_PAR_PAGE * pages)
+
+
+def _trop_long(signum, frame):
+    for aide in multiprocessing.active_children():  # ses aides : sinon la sortie du pool les attendrait
+        aide.kill()
+    raise TimeoutError("construction trop longue (LPA38_DUREE_MAX)")
+
+
 def _un(fn, job, *args):
-    """Un document, puis ce qu'il gardait par page quitte la mémoire du processus, qui en construira d'autres."""
+    """Un document, dans sa durée maximale, puis ce qu'il gardait par page quitte la mémoire du processus, qui
+    en construira d'autres."""
+    signal.signal(signal.SIGALRM, _trop_long)
+    signal.alarm(duree_max(job))
     try:
         return fn(job, *args)
     finally:
+        signal.alarm(0)
         source.oublier()
 
 
