@@ -64,9 +64,25 @@ Les documents `brut` restent publiés, marqués comme tels. Leur revue (`totaux-
 - `couverture` : `corpus` (tout est ingéré), `partielle` (une partie est ingérée), `archive` (rien n'est ingéré mais tout ou partie est archivé) ou `a-acquerir` ;
 - `reponse` et `preuves` : la réponse vérifiée à la source et ses adresses (`<doc-id>#<bloc>` ou chemin), vides tant que personne ne l'a vérifiée.
 
-Au 10 décembre 2026 : 8 questions en `corpus`, 26 en `partielle`, 26 en `archive`, 4 en `a-acquerir`. Le corpus actuel ne répond seul qu'à une question sur huit.
+Au 10 décembre 2026 : 7 questions en `corpus`, 27 en `partielle`, 26 en `archive`, 4 en `a-acquerir` (q035 est passée en `partielle` à la première mesure : le compte de concours financiers de l'audiovisuel public manque). Le corpus actuel ne répond seul qu'à une question sur neuf.
 
 **Comment s'en servir.**
 - Il ordonne les entrées : on ingère d'abord ce qui fait passer le plus de questions en `corpus`.
 - Il mesure : un agent qui ne connaît pas le site reçoit la question et l'adresse du site, sans autre aide ; on note s'il trouve la `reponse`, avec combien de tokens et en combien de temps.
 - On ne l'adapte pas au corpus : une question sans réponse dans A38 est une information, pas une question à retirer. On ajoute une question quand un vrai lecteur la pose.
+
+**Première mesure (10 décembre 2026).** Un agent neuf a reçu les 8 questions alors en `corpus` et l'adresse du site local, sans autre aide (curl seul, sans outil Parquet, 25 requêtes au plus par question). Il en a réussi 5 avec une confiance haute ou moyenne, 2 en partie, et a échoué sur 1. Coût de l'agent : 127 000 tokens et 3 min 17 pour les 8 questions.
+
+| Question | Résultat | Requêtes | Téléchargé | Ce qui a gêné |
+| --- | --- | ---: | ---: | --- |
+| q003 charge de la dette | juste, 2010-2027 | 5 | 1,55 Mo | trouver la clé (P117) : `serie.json` pèse 639 Ko |
+| q006 pouvoirs publics | juste | 3 | 123 Ko | les clés P501, P511, P521 venaient de sa mémoire |
+| q009 niches fiscales | juste | 2 | 29 Ko | rien |
+| q032 postes d'enseignants | échec : une seule année | 13 | 20 Ko | aucune série des emplois ; 3 à 4 requêtes par programme et par année |
+| q035 audiovisuel public | partiel | 6 | 15 Ko | une seule édition ; compte de concours financiers absent |
+| q049 prisons | juste, 2017-2025 | 3 | 3,0 Mo | `serie.json` des indicateurs pèse 2,95 Mo |
+| q052 policiers et gendarmes | partiel : deux années | 9 | 29 Ko | aucune série des emplois |
+| q056 demandeurs d'asile | juste pour l'action 303-02 | 1 | 364 Ko | clé venue de sa mémoire ; entité lourde (points en double) |
+
+Ce qui marche : chaque chiffre remonte à sa cellule, `texte/<id>.md` et le sommaire en morceaux sont petits et clairs, une série répond en 1 à 3 requêtes quand on connaît la clé. Les trois manques, dans l'ordre (repris dans `docs/projet.md`) : passer d'un mot (« Élysée », « asile ») à une clé sans télécharger `serie.json` ; une série des emplois ; des entités allégées.
+

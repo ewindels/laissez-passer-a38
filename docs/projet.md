@@ -48,8 +48,9 @@
 **Dans l'ordre.**
 Faits : le nom de chaque tableau (`nom`), la lecture par identifiant (sections, tableaux et sommaire en Markdown), les pages de lecture HTML sans JavaScript avec `sitemap.xml` (`docs/format.md`, section 3). Restent :
 1. Les pages d'entité de série restent dessinées en JavaScript (`s/entite.html`) : les écrire en HTML si les moteurs de recherche ne les indexent pas.
-2. **Recherche plein texte par mots-clés** : les agents cherchent des termes exacts (« P157 », « titre 2 », intitulés d'actions). D1 avec FTS5 gère aussi les filtres par collection et par année ; un index statique découpé sur R2 est l'autre option. Une recherche sémantique ne viendrait qu'ensuite, en complément.
-3. **Serveur MCP** sur ces adresses.
+2. **Trouver une clé de série par un mot** (première mesure, `docs/orientation.md`, section 6) : un agent devine les clés (`programme:P501` pour l'Élysée) ou télécharge `serie.json` (0,6 à 3 Mo). Un petit index par série (clé, intitulés, anciens intitulés, adresse), ou la recherche ci-dessous, y répond. Et des entités allégées : `credits-budgetaires/entites/action:P303-02.json` pèse 364 Ko pour une soixantaine de valeurs utiles (points répétés d'une édition à l'autre, titres mêlés aux totaux).
+3. **Recherche plein texte par mots-clés** : les agents cherchent des termes exacts (« P157 », « titre 2 », intitulés d'actions). D1 avec FTS5 gère aussi les filtres par collection et par année ; un index statique découpé sur R2 est l'autre option. Une recherche sémantique ne viendrait qu'ensuite, en complément.
+4. **Serveur MCP** sur ces adresses.
 
 **Ce qui part.** `plan.json` n'a plus à être publié (le sommaire en morceaux le remplace), ni les plages d'octets annoncées aux agents dans `llms.txt` (`texte.md` et `tableaux.jsonl` restent lisibles en entier). On garde en local ce qui sert encore au build (`pages_tailles`).
 
@@ -75,4 +76,5 @@ Faits : le nom de chaque tableau (`nom`), la lecture par identifiant (sections, 
   - remplacer le lecteur de secours des actions du PAP 2006 par une extraction propre puis une forme du schéma.
 - Ajouter `cellule` aux points de `depenses-fiscales` tirés de la grille de chiffrage des fiches.
 - Trier en revue de collection les écarts ouverts de `credits-budgetaires` (somme des titres vs récapitulation et `somme-actions-programme`).
-- Alléger `serie.json` et les lignes de `credits-budgetaires` si la taille gêne les outils de lecture web (liste des clés à part, `cellule` compacte).
+- Alléger `serie.json` et les lignes de `credits-budgetaires` : la première mesure montre que la taille gêne (liste des clés à part, `cellule` compacte ; voir « Accès des agents »).
+- **Série des emplois** (première mesure : q032 enseignants, q052 policiers et gendarmes, échec ou réponse partielle) : plafond d'emplois en ETPT et schéma d'emplois, par programme et par catégorie, édition par édition, sur le modèle de `credits-budgetaires`. Les tableaux sont déjà dans les PAP et RAP du corpus.
