@@ -35,9 +35,8 @@
 1. **HTML lisible sans JavaScript**, pour les moteurs de recherche et les agents de recherche web. C'est la porte de découverte la plus courante, et la seule que ces agents savent ouvrir. Une page par section (texte et tableaux, quelques Ko), avec un titre parlant, le fil d'Ariane, la provenance et des liens vers la section voisine et vers le sommaire. La page d'un document devient un sommaire en HTML. Le JavaScript peut enrichir ces pages, mais pas porter le texte.
 2. **GET qui renvoient du texte court**, pour tout agent qui sait suivre une URL, sans installation. Tous renvoient du Markdown ou du CSV par défaut :
    - `/recherche?q=…&collection=…&annee=…&doc=…` : 5 à 10 résultats, chacun avec le document, le chemin de sections, la page, un extrait de deux lignes et l'adresse à lire ;
-   - `/d/<doc-id>/sommaire.md` : sections de niveau 1 et 2, avec le nombre de tableaux de chaque partie ; `?depuis=<section>` déplie une seule branche ;
-   - `/d/<doc-id>/s/<section-id>.md` : une section, tableaux compris ;
-   - `/d/<doc-id>/t/<tableau-id>.csv` (ou `.md`) : un tableau, précédé de son nom, de son unité et de sa page ;
+   - le sommaire en morceaux, une section en Markdown et un tableau en Markdown sont faits (`sommaire/<id>.md`, `texte/<id>.md` : `docs/format.md`, section 6) ;
+   - `/corpus/…/<doc-id>/tableaux/<tableau-id>.csv` : un tableau en CSV, à produire au build s'il manque aux agents (le Worker ne met rien en forme) ;
    - `/requete?sql=…` : une requête en lecture seule sur les observations (aujourd'hui possible seulement avec DuckDB à distance sur `observations.parquet`), chaque ligne avec sa provenance.
    `llms.txt` décrit ces adresses en quelques lignes, avec un exemple de parcours complet.
 3. **Serveur MCP** (`chercher`, `sommaire`, `lire`, `tableau`, `requete`) : une mince enveloppe des mêmes adresses, pour les agents qui l'installent. Il ne fait rien que les GET ne fassent.
@@ -47,13 +46,12 @@
 - Chiffre : une requête (moins de 500 tokens), puis le tableau en CSV si l'agent veut vérifier.
 
 **Dans l'ordre.**
-1. **Nommer chaque tableau** au build : le chemin des titres qui le précèdent, son unité, sa page. La recherche, le sommaire, les pages et les requêtes en ont tous besoin.
-2. **Lire par identifiant** : le Worker résout déjà un id en plage d'octets pour les tableaux (`worker/index.js`). L'étendre aux sections de `texte.md`, et ajouter le CSV pour les tableaux et le sommaire court.
-3. **Pages HTML par section**, statiques ou produites par le Worker à partir des mêmes données, avec un `sitemap.xml`.
-4. **Recherche plein texte par mots-clés** : les agents cherchent des termes exacts (« P157 », « titre 2 », intitulés d'actions). D1 avec FTS5 gère aussi les filtres par collection et par année ; un index statique découpé sur R2 est l'autre option. Une recherche sémantique ne viendrait qu'ensuite, en complément.
-5. **Serveur MCP** sur ces adresses.
+Faits : le nom de chaque tableau (`nom`), la lecture par identifiant (sections, tableaux et sommaire en Markdown). Restent :
+1. **Pages HTML par section**, statiques ou produites par le Worker à partir des mêmes données, avec un `sitemap.xml`.
+2. **Recherche plein texte par mots-clés** : les agents cherchent des termes exacts (« P157 », « titre 2 », intitulés d'actions). D1 avec FTS5 gère aussi les filtres par collection et par année ; un index statique découpé sur R2 est l'autre option. Une recherche sémantique ne viendrait qu'ensuite, en complément.
+3. **Serveur MCP** sur ces adresses.
 
-**Ce qui part.** `plan.json` n'a plus à être publié, ni les plages d'octets annoncées aux agents dans `llms.txt` (`texte.md` et `tableaux.jsonl` restent lisibles en entier). On garde en local ce qui sert encore au build (`pages_tailles`).
+**Ce qui part.** `plan.json` n'a plus à être publié (le sommaire en morceaux le remplace), ni les plages d'octets annoncées aux agents dans `llms.txt` (`texte.md` et `tableaux.jsonl` restent lisibles en entier). On garde en local ce qui sert encore au build (`pages_tailles`).
 
 ## Pages d'entités et liens
 

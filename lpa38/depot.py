@@ -278,16 +278,18 @@ def servir(root, host="127.0.0.1", port=8787):
         return p if os.path.isfile(p) else None
 
     def resolve_ligne(url_path):
-        """`<dossier>/<nom>/<id>.json`, que rien ne stocke : la ligne de `<dossier>/<nom>.jsonl`, lue par ses
-        octets dans `<dossier>/<nom>.octets.json`, comme le fait le Worker (`worker/index.js`). Sert les
-        tableaux (`tableaux/<id>.json`) et les entités des séries (`entites/<clé>.json`, clé encodée).
-        Rend (chemin, début, taille), ou None."""
-        m = re.match(r"^/*(.+)/([^/]+)/([^/]+)\.json$", url_path.split("?", 1)[0])
+        """`<dossier>/<nom>/<id>.json` (ou `.md`), que rien ne stocke : la plage de `<dossier>/<nom>.jsonl` (ou
+        `.md`), lue par ses octets dans `<dossier>/<nom>.octets.json`, comme le fait le Worker
+        (`worker/index.js`). Sert les tableaux (`tableaux/<id>.json`), les entités des séries
+        (`entites/<clé>.json`, clé encodée), les sections et tableaux du texte (`texte/<id>.md`) et les morceaux
+        du sommaire (`sommaire/<id>.md`). Rend (chemin, début, taille), ou None."""
+        m = re.match(r"^/*(.+)/([^/]+)/([^/]+)\.(json|md)$", url_path.split("?", 1)[0])
         idx = m and resolve_path(f"/{m.group(1)}/{m.group(2)}.octets.json")
         if not idx:
             return None
         plage = json.load(open(idx)).get(urllib.parse.unquote(m.group(3)))
-        return plage and (idx[: -len(".octets.json")] + ".jsonl", plage[0], plage[1] - plage[0])
+        source = {"json": ".jsonl", "md": ".md"}[m.group(4)]
+        return plage and (idx[: -len(".octets.json")] + source, plage[0], plage[1] - plage[0])
 
     class Handler(http.server.BaseHTTPRequestHandler):
         def _send(self, head_only=False):

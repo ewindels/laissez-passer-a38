@@ -136,7 +136,8 @@ def update_frontmatter(text, meta):
 
 def reecrire_entete(out, meta):
     """Réécrit l'en-tête YAML de `out/texte.md` à partir de `meta` (le statut a changé) et décale d'autant les
-    octets de `plan.json` (`octets_md`, `octets` des sections) : ils restent des positions justes dans le texte."""
+    octets de `plan.json` (`octets_md`, `octets` des sections) et de `texte.octets.json` : ils restent des
+    positions justes dans le texte."""
     md_path, plan_path = os.path.join(out, "texte.md"), os.path.join(out, "plan.json")
     with open(md_path) as f:
         avant = f.read()
@@ -152,10 +153,17 @@ def reecrire_entete(out, meta):
         s["octets"] = [s["octets"][0] + decalage, s["octets"][1] + decalage]
     with open(plan_path, "w") as f:
         json.dump(plan, f, ensure_ascii=False, indent=1)
+    octets_path = os.path.join(out, "texte.octets.json")
+    if os.path.exists(octets_path):
+        with open(octets_path) as f:
+            octets = json.load(f)
+        with open(octets_path, "w") as f:
+            json.dump({k: [a + decalage, b + decalage] for k, (a, b) in octets.items()}, f, separators=(",", ":"))
 
 
-def render_markdown(meta, blocks, records=()):
-    """La vue Markdown d'un document.
+def render_markdown(meta, blocks, records=(), plages=None):
+    """La vue Markdown d'un document. Si `plages` est un dict, il reçoit les octets `[debut, fin]` de chaque
+    tableau dans le texte (sa légende et sa grille), qu'on sert par `texte/<id>.md`.
 
     Un tableau porte son identifiant dans sa légende : il mène à sa ligne de `tableaux.jsonl`. Les
     chiffrages des fiches n'en ont pas, leurs valeurs sont dans les enregistrements. Un bloc corrigé
@@ -199,6 +207,8 @@ def render_markdown(meta, blocks, records=()):
             lines.append(f"<!-- corrigé ({c.get('nature')}) {c.get('champ')} : le PDF imprime « {a} », on lit « {z} » -->")
         chunk = "\n".join(lines) + "\n"
         out.append(chunk)
+        if t == "tableau" and plages is not None:
+            plages[bid] = [pos, pos + len(chunk.encode("utf-8"))]
         pos += len((chunk + "\n").encode("utf-8"))
     md = "\n".join(out) + "\n"
     total = len(md.encode("utf-8"))
@@ -210,3 +220,73 @@ def render_markdown(meta, blocks, records=()):
                 break
         s["octets"][1] = end
     return md, sections
+
+
+def _ko(octets):
+    return "< 1 Ko" if octets < 1000 else f"{round(octets / 1000):,} Ko".replace(",", " ")
+
+
+def sommaires(base, titre, sections, tableaux):
+    """Le sommaire d'un document, découpé en morceaux qu'on lit un à un : `sommaire.md` et ses octets
+    `{id: [debut, fin]}`. Le morceau `racine` (le document, avec le mode d'emploi) donne deux rangs de
+    sections ; celui de chaque section qui a des sous-sections ou des tableaux en donne un : titre, id, page,
+    taille dans `texte.md`, nombre de tableaux, « détail » si la section a son morceau. Suivent les tableaux
+    rangés directement sous la section : id, nom (son dernier élément, ou ses colonnes), page, nombre de
+    lignes. `base` est le chemin du document sur le site (`/corpus/<collection>/<doc-id>`) ; `tableaux` :
+    dicts `id`, `pages`, `nom`, `colonnes`, `lignes` (nombre) et `octets` (dans `texte.md`)."""
+    racine = {"id": "racine", "titre": titre, "enfants": [], "tableaux": []}
+    pile = [(-1, racine)]
+    evenements = sorted([(s["octets"][0], 0, s) for s in sections] + [(t["octets"][0], 1, t) for t in tableaux],
+                        key=lambda e: (e[0], e[1]))
+    for _, nature, x in evenements:
+        if nature == 0:
+            while pile[-1][0] >= x["niveau"]:
+                pile.pop()
+            noeud = {**x, "enfants": [], "tableaux": []}
+            pile[-1][1]["enfants"].append(noeud)
+            pile.append((x["niveau"], noeud))
+        else:
+            pile[-1][1]["tableaux"].append(x)
+
+    def n_tableaux(n):
+        return len(n["tableaux"]) + sum(n_tableaux(e) for e in n["enfants"])
+
+    def ligne(n, retrait):
+        t = n_tableaux(n)
+        infos = [f"`{n['id']}`", f"p. {n['page']}", _ko(n["octets"][1] - n["octets"][0])]
+        if t:
+            infos.append(f"{t} tableau{'x' if t > 1 else ''}")
+        if n["enfants"] or n["tableaux"]:
+            infos.append("détail")
+        return f"{'  ' * retrait}- {' '.join(n['titre'].split())} · " + " · ".join(infos)
+
+    def morceau(n):
+        lignes = [f"# {' '.join(n['titre'].split())}", ""]
+        if n is racine:
+            lignes += [f"Lire une section ou un tableau : `{base}/texte/<id>.md`. Sommaire d'une section marquée "
+                       f"« détail » : `{base}/sommaire/<id>.md`. Un tableau en données : "
+                       f"`{base}/tableaux/<id>.json`.", ""]
+        for e in n["enfants"]:
+            lignes.append(ligne(e, 0))
+            if n is racine:
+                lignes.extend(ligne(f, 1) for f in e["enfants"])
+        if n["tableaux"]:
+            lignes += ["", "Tableaux :"] if n["enfants"] else ["Tableaux :"]
+        for t in n["tableaux"]:
+            dernier = (t.get("nom") or "").split(" › ")[-1]
+            quoi = dernier if dernier and dernier != " ".join(n["titre"].split()) else \
+                " | ".join(c for c in (t.get("colonnes") or [])[:4] if c)[:100] or "sans en-tête"
+            lignes.append(f"- `{t['id']}` · {quoi} · p. {t['pages'][0]} · {t['lignes']} ligne{'s' if t['lignes'] > 1 else ''}")
+        return "\n".join(lignes) + "\n\n"
+
+    texte, octets, pos = [], {}, 0
+    a_lire = [racine]
+    while a_lire:
+        n = a_lire.pop(0)
+        if n is racine or n["enfants"] or n["tableaux"]:
+            m = morceau(n).encode("utf-8")
+            octets[n["id"]] = [pos, pos + len(m)]
+            texte.append(m)
+            pos += len(m)
+        a_lire.extend(n["enfants"])
+    return b"".join(texte).decode("utf-8"), octets

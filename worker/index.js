@@ -2,14 +2,19 @@
 //
 // Tout chemin est un objet du bucket, servi tel quel (Range, en-têtes conditionnels), sauf deux règles.
 // `s/<serie>/<slug>/index.html`, que rien ne stocke, reçoit le modèle `s/entite.html` (ENTITE). Et
-// `<dossier>/<nom>/<id>.json`, que rien ne stocke, est la ligne de `<dossier>/<nom>.jsonl` dont
-// `<dossier>/<nom>.octets.json` donne les octets. Elle sert les tableaux (`corpus/…/<doc-id>/tableaux/<id>.json`,
-// lpa38/sortie.py) et les entités des séries (`series/<serie>/entites/<clé>.json`, lpa38/series). L'id est
-// encodé (`encodeURIComponent`) : une clé de série contient `:` et parfois `/`. Le Worker ne met rien en
-// forme : la ligne est déjà ce qu'on sert. `lpa38 servir` fait la même chose en local.
+// `<dossier>/<nom>/<id>.json` (ou `.md`), que rien ne stocke, est la plage de `<dossier>/<nom>.jsonl` (ou
+// `.md`) dont `<dossier>/<nom>.octets.json` donne les octets. Elle sert les tableaux
+// (`corpus/…/<doc-id>/tableaux/<id>.json`, lpa38/sortie.py), les entités des séries
+// (`series/<serie>/entites/<clé>.json`, lpa38/series), une section ou un tableau du texte
+// (`corpus/…/<doc-id>/texte/<id>.md`) et un morceau du sommaire (`corpus/…/<doc-id>/sommaire/<id>.md`,
+// lpa38/build.py). L'id est encodé (`encodeURIComponent`) : une clé de série contient `:` et parfois `/`.
+// Le Worker ne met rien en forme : la plage est déjà ce qu'on sert. `lpa38 servir` fait la même chose en local.
 
 // Sur le chemin encore encodé : un `/` de l'id reste `%2F`.
-const LIGNE = /^(.+)\/([^/]+)\/([^/]+)\.json$/;
+const LIGNE = /^(.+)\/([^/]+)\/([^/]+)\.(json|md)$/;
+
+// L'extension demandée, celle du fichier où l'on lit la plage.
+const SOURCE = { json: "jsonl", md: "md" };
 
 // Une page d'entité de série, que rien ne stocke : on y sert le modèle `s/entite.html`, qui lit l'entité
 // dans `series/` (lpa38/assets/entite.js).
@@ -33,7 +38,7 @@ export default {
     try {
       key = decodeURIComponent(brut);
       m = brut.match(LIGNE);
-      if (m) m = [decodeURIComponent(`${m[1]}/${m[2]}`), decodeURIComponent(m[3])];
+      if (m) m = [decodeURIComponent(`${m[1]}/${m[2]}`), decodeURIComponent(m[3]), m[4]];
     } catch {
       return new Response("Chemin mal encodé\n", { status: 400 });
     }
@@ -46,18 +51,19 @@ export default {
   },
 };
 
-// La ligne `id` de `<base>.jsonl`, ou null si `<base>.octets.json` n'existe pas (ce n'est pas une adresse
-// de ligne, ou une publication d'avant le Worker, où le fichier est stocké) ou ne connaît pas cet id.
-async function ligne(bucket, base, id, request) {
+// La plage `id` de `<base>.jsonl` (ou `<base>.md`), ou null si `<base>.octets.json` n'existe pas (ce n'est
+// pas une adresse de plage, ou une publication d'avant le Worker, où le fichier est stocké) ou ne connaît pas
+// cet id.
+async function ligne(bucket, base, id, ext, request) {
   const index = await bucket.get(`${base}.octets.json`);
   if (index === null) return null;
   const plage = (await index.json())[id];
   if (!plage) return null;
   const [debut, fin] = plage;
-  const corps = await bucket.get(`${base}.jsonl`, { range: { offset: debut, length: fin - debut } });
+  const corps = await bucket.get(`${base}.${SOURCE[ext]}`, { range: { offset: debut, length: fin - debut } });
   if (corps === null) return null;
   const headers = new Headers({
-    "Content-Type": TYPES.json,
+    "Content-Type": TYPES[ext],
     "Content-Length": String(fin - debut),
     "Cache-Control": "public, max-age=300",
     "Access-Control-Allow-Origin": "*",

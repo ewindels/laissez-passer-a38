@@ -50,7 +50,10 @@ corpus/
       tableaux.jsonl       un tableau par ligne : cellules, structure, famille
       tableaux.octets.json index d'octets de tableaux.jsonl ; sert tableaux/<id>.json
       enregistrements.jsonl données structurées propres à la collection (optionnel)
-      plan.json            carte légère : sections, tableaux et plages d'octets HTTP Range
+      texte.octets.json    octets de chaque section et tableau dans texte.md ; sert texte/<id>.md
+      sommaire.md          sommaire en morceaux (un par section détaillée, plus « racine »)
+      sommaire.octets.json octets de chaque morceau ; sert sommaire/<id>.md
+      plan.json            carte : sections, tableaux et plages d'octets HTTP Range
       controles.json       détail des contrôles : couverture, écarts, règles appliquées
 referentiels/
   schemas/                 schémas de famille déclaratifs (JSON)
@@ -198,6 +201,8 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 - Marqueurs `<!-- page N -->` aux changements de page ; en-têtes et pieds de page répétés masqués.
 - Seuls les tableaux portent leur identifiant dans leur légende (`_Tableau p015-t107 · …_`) ; les autres blocs se retrouvent dans `blocs.jsonl`.
 - Les marques deviennent `**gras**`, `*italique*`, `<sup>1</sup>` ; le sommaire devient une liste et chaque note une citation (`> [1] …`).
+
+**Lire par identifiant.** `texte.octets.json` donne les octets `[debut, fin]` de chaque section (de son titre au titre suivant de niveau égal ou supérieur) et de chaque tableau (légende et grille) dans `texte.md`. Le Worker sert cette plage à `texte/<id>.md`, sans rien stocker à cette adresse. `sommaire.md` met à la suite les morceaux du sommaire : `racine` (le document : deux rangs de sections et le mode d'emploi), puis un morceau par section qui a des sous-sections ou des tableaux (un rang de sous-sections, puis les tableaux rangés directement sous elle, avec le dernier élément de leur `nom`). Chaque ligne de section donne son id, sa page, sa taille dans `texte.md`, son nombre de tableaux et « détail » si elle a son morceau. `sommaire.octets.json` donne les octets de chaque morceau, servi à `sommaire/<id>.md`. Quand le statut change l'en-tête de `texte.md`, la vérification décale les octets de `plan.json` et de `texte.octets.json`.
 
 ## 7. Tableaux
 

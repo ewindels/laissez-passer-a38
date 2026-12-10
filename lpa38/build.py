@@ -9,7 +9,7 @@ import pymupdf
 
 from . import __version__, cache, coquilles, corrections, depot, collection, schemas, sortie, structure, \
     totaux, verification
-from .markdown import render_markdown
+from .markdown import render_markdown, sommaires
 from .parseur import pipeline, source
 from .parseur.extraction import couverture_finale, extraire_pdf
 from .parseur.texte import deux_montants_lus
@@ -136,9 +136,22 @@ def ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regl
         with open(os.path.join(out, "enregistrements.jsonl"), "w") as f:
             for r in records:
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
-    md, sections = render_markdown(meta, blocks, records)
+    plages = {}
+    md, sections = render_markdown(meta, blocks, records, plages)
     with open(os.path.join(out, "texte.md"), "w") as f:
         f.write(md)
+    # lire par identifiant (worker/index.js) : `texte/<id>.md`, une section ou un tableau de `texte.md`, et
+    # `sommaire/<id>.md`, un morceau du sommaire
+    with open(os.path.join(out, "texte.octets.json"), "w") as f:
+        json.dump({**{s["id"]: s["octets"] for s in sections}, **plages}, f, separators=(",", ":"))
+    som, som_octets = sommaires(f"/corpus/{meta['collection']}/{meta['id']}", meta["titre"], sections,
+                                [{"id": t["id"], "pages": t["pages"], "nom": t.get("nom"), "colonnes": t.get("colonnes"),
+                                  "lignes": len(t.get("lignes") or []), "octets": plages[t["id"]]}
+                                 for t in tables_pub if t["id"] in plages])
+    with open(os.path.join(out, "sommaire.md"), "w") as f:
+        f.write(som)
+    with open(os.path.join(out, "sommaire.octets.json"), "w") as f:
+        json.dump(som_octets, f, separators=(",", ":"))
     plan = {
         "id": meta["id"],
         "collection": meta["collection"],
