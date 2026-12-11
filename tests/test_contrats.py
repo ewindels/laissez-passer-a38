@@ -735,6 +735,48 @@ class TestSommeMission(unittest.TestCase):
         self.assertEqual(cs[0]["lecture"], "niveau-imprime")
         self.assertEqual([t[1] for t in cs[0]["termes"]], [0, 2])
 
+    def test_totaux_plage_annees_et_paires_qualifiees(self):
+        """Plage d'années dans le libellé du total (« Total 2019-2021 ») et rang 2 de paires qualifié
+        par le libellé (« Total (dépenses cumulées) ») ; sans qualification, la portée reste retenue."""
+        from lpa38.totaux import calculs
+
+        t_annees = {"page": 1, "tableau": {
+            "colonnes": ["", "Ventes"],
+            "lignes": [
+                ["2018", "800"],
+                ["2019", "100"],
+                ["2020", "200"],
+                ["2021", "300"],
+                ["Total 2019-2021", "600"],
+            ],
+        }}
+        c_an = calculs([t_annees], 0)
+        self.assertEqual(c_an[0]["lecture"], "plage-annees")
+        self.assertEqual([t[1] for t in c_an[0]["termes"]], [1, 2, 3])
+
+        t_paires = {"page": 1, "tableau": {
+            "colonnes": ["", "", "Total"],
+            "lignes": [
+                ["", "Économie annuelle", "-162"],
+                ["Optique", "Économie cumulée", "-308"],
+                ["Audioprothèses", "Dépense annuelle", "274"],
+                ["", "Dépense cumulée", "394"],
+                ["", "Dépense annuelle", "162"],
+                ["Dentaire", "Dépense cumulée", "41"],
+                ["Total (dépenses cumulées)", "", "127"],
+            ],
+        }}
+        c_p = calculs([t_paires], 0)
+        self.assertEqual(c_p[0]["lecture"], "paires")
+        self.assertEqual([t[1] for t in c_p[0]["termes"]], [1, 3, 5])
+
+        # Sans mot discriminant dans le libellé du total, les rangs impairs ne sont pas retenus
+        t_sans = {"page": 1, "tableau": {
+            "colonnes": ["", "", "Total"],
+            "lignes": t_paires["tableau"]["lignes"][:-1] + [["Total", "", "127"]],
+        }}
+        self.assertEqual(calculs([t_sans], 0)[0]["lecture"], "portee")
+
 
 if __name__ == "__main__":
     unittest.main()

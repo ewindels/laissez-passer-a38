@@ -22,6 +22,7 @@ REPERE = re.compile(r"\[(\d+)\]")
 ECART = re.compile(r"(?i)\b[ée]carts?\b")  # un total d'écarts n'est pas une somme
 NIVEAUX = {"sous-totaux-implicites", "paires", "niveau-imprime", "nomenclature-a-niveaux-complets"}  # repli d'une colonne
 TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
+PLAGE_ANNEES, ANNEE_LIGNE = re.compile(r"\b((?:19|20)\d{2})\s*(?:[-–—]|à)\s*((?:19|20)\d{2})\b"), re.compile(r"^((?:19|20)\d{2})(?:\s|$|[*†(])")
 
 
 def _is_heading(row):
@@ -164,24 +165,23 @@ def _top_level(rows, idx, side, points=False, multipage=False):
     return out if 2 <= len(out) < len(keys) else None
 
 
-def _paired(rows, idx, cols, points=False):
-    """Rangées en paires (Prévision / Consommation) ou en trios : les premières de chaque groupe ; dans des
-    paires à deux niveaux (action, sous-action), celles qui ne sont pas des sous-totaux implicites ; et les
-    rangées d'une nomenclature numérotée de premier niveau (« 10 », « 15 – … », « 150 / … »)."""
+def _paired(rows, idx, cols, points=False, lbl_tot=""):
+    """Rangées en paires/trios : 1res de chaque groupe (ou rang qualifié par le libellé du total),
+    paires à niveaux, et codes de premier niveau (« 10 », « 15 – … », « 150 / … »)."""
     num = [i for i in idx if any(c < len(rows[i]) and value(rows[i][c], points) is not None for c in cols)]
     out = []
+    mots = lambda s: {w.rstrip("s") for w in re.findall(r"[a-zà-öø-ÿ]{5,}", s.lower())}
+    ml = lambda i, lim=min(cols, default=1): mots(" ".join((c or "") for c in rows[i][:lim]))
     for step in (2, 3):
         if len(num) >= step and not len(num) % step:
             firsts = num[0::step]
             out.append(("paires", firsts))
-            for sz in (False, True):
-                kept = _collapse(rows, firsts, cols, sz, points)
-                if len(kept) < len(firsts):
-                    out.append(("paires-a-niveaux", kept))
+            out.extend(("paires-a-niveaux", k) for sz in (False, True) if len(k := _collapse(rows, firsts, cols, sz, points)) < len(firsts))
+            if lbl_tot and len(num) >= 2 * step:
+                out.extend(("paires", sl) for off in range(1, step) if (sl := num[off::step])
+                           and (set.intersection(*(ml(i) for i in sl)) & mots(lbl_tot)) - set().union(*(ml(i) for i in num if i not in sl)))
     tops = [i for i in num if TOP_CODE.match((rows[i][0] or "").strip())]
-    if 2 <= len(tops) < len(num):
-        out.append(("codes-de-premier-niveau", tops))
-    return out
+    return out + ([("codes-de-premier-niveau", tops)] if 2 <= len(tops) < len(num) else [])
 
 
 def _detail_prefix(rows, idx, label):
@@ -291,13 +291,9 @@ def _mate(rows, i, seg, cols, points=False):
         lbl = (rows[i2][0] or "").strip()
         if lbl and not TOTAL.search(lbl):
             continue
-        matched = 0
-        for c in cols:
-            tv1 = value(rows[i][c], points) if c < len(rows[i]) else None
-            tv2 = value(rows[i2][c], points) if c < len(rows[i2]) else None
-            sc, nc = s(c)
-            if tv1 is not None and tv2 is not None and nc >= 2 and close(sc, tv1 + tv2, nc):
-                matched += 1
+        matched = sum(1 for c in cols if (tv1 := value(rows[i][c], points) if c < len(rows[i]) else None) is not None
+                      and (tv2 := value(rows[i2][c], points) if c < len(rows[i2]) else None) is not None
+                      and (sc := s(c))[1] >= 2 and close(sc[0], tv1 + tv2, sc[1]))
         if matched >= 2:
             return i2
     return None
@@ -401,9 +397,12 @@ def calculs(tables, k, exclure_colonne=None):
                 if not seg:
                     continue
                 cands.append(("portee", here(seg), 2))
+                if (ma := PLAGE_ANNEES.search(lbl_tot)) and int(ma.group(1)) < int(ma.group(2)) \
+                        and 2 <= len(yrs := [x for x in seg if (my := ANNEE_LIGNE.match(label(x))) and int(ma.group(1)) <= int(my.group(1)) <= int(ma.group(2))]) < len(seg):
+                    cands.append(("plage-annees", here(yrs), 2))
                 if top := _top_level(rows, seg, side, points, multipage):
                     cands.append(("niveau-imprime", here(top), 2))
-                cands.extend((name, here(idx), 1) for name, idx in _paired(rows, seg, side_cols, points))
+                cands.extend((name, here(idx), 1) for name, idx in _paired(rows, seg, side_cols, points, lbl_tot))
                 seg_dont = [x for x in range(start, i) if keep(x)]
                 for cand in ([seg, seg_dont] if len(seg_dont) > len(seg) else [seg]):
                     for ccols in [side_cols] + ([[j] for j in side_cols] if len(side_cols) > 1 else []):

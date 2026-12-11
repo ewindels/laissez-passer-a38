@@ -45189,6 +45189,30 @@
       ]
     },
     {
+      "id": "plfss-2019-annexe-9",
+      "collection": "plfss/divers",
+      "titre": "Fiches d'évaluation préalable des articles du projet de loi",
+      "sous_titre": "Annexe 9 au projet de loi de financement de la sécurité sociale pour 2019",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "etude-impact",
+      "date_publication": null,
+      "page_publication": null,
+      "url_pdf": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2019/ANNEXE_9/PLFSS-2019-ANNEXE_9.pdf",
+      "recupere_le": "2026-12-11",
+      "fichier_local": "archive/gouvernement/plfss/2019/annexe-9.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication",
+        "page_publication"
+      ]
+    },
+    {
       "id": "plfss-2025-annexe-9",
       "collection": "plfss/divers",
       "titre": "Fiches d'évaluation préalable des articles du projet de loi",
