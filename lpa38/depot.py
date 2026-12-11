@@ -245,8 +245,52 @@ def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, d
 MODELE_ENTITE = r"s/[^/]+/[^/]+/(?:index\.html)?|s/[^/]+/[^/.]+"
 
 
+def _arreter_ancien_serveur(port):
+    """Arrête un ancien processus `lpa38 servir` qui écoute sur `port` (jamais un autre programme)."""
+    import signal
+    import time
+
+    try:
+        pids = subprocess.check_output(
+            ["lsof", "-t", f"-iTCP:{port}", "-sTCP:LISTEN"], text=True, stderr=subprocess.DEVNULL
+        ).split()
+    except (OSError, subprocess.CalledProcessError):
+        return False
+    arrete = False
+    for pid_s in pids:
+        pid = int(pid_s)
+        if pid == os.getpid():
+            continue
+        try:
+            cmd = subprocess.check_output(["ps", "-p", pid_s, "-o", "command="], text=True, stderr=subprocess.DEVNULL).strip()
+        except (OSError, subprocess.CalledProcessError):
+            continue
+        if "lpa38" in cmd and "servir" in cmd:
+            print(f"Arrêt de l'ancien `lpa38 servir` sur le port {port} (PID {pid})", file=sys.stderr)
+            try:
+                os.kill(pid, signal.SIGTERM)
+                arrete = True
+            except OSError:
+                pass
+        else:
+            sys.exit(f"Le port {port} est déjà utilisé par un autre programme (PID {pid} : {cmd}).")
+    if arrete:
+        for _ in range(20):
+            try:
+                out = subprocess.check_output(
+                    ["lsof", "-t", f"-iTCP:{port}", "-sTCP:LISTEN"], text=True, stderr=subprocess.DEVNULL
+                ).strip()
+                if not out:
+                    break
+            except (OSError, subprocess.CalledProcessError):
+                break
+            time.sleep(0.1)
+    return arrete
+
+
 def servir(root, host="127.0.0.1", port=8787):
     """Sert le bucket public en local (avec HTTP Range 206, comme Cloudflare R2) pour tester l'interface agent."""
+    import errno
     import http.server
     import mimetypes
     import re
@@ -348,7 +392,12 @@ def servir(root, host="127.0.0.1", port=8787):
         def log_message(self, fmt, *args):
             pass
 
-    srv = http.server.ThreadingHTTPServer((host, port), Handler)
+    try:
+        srv = http.server.ThreadingHTTPServer((host, port), Handler)
+    except OSError as e:
+        if e.errno != errno.EADDRINUSE or not _arreter_ancien_serveur(port):
+            raise
+        srv = http.server.ThreadingHTTPServer((host, port), Handler)
     print(f"A38 servi sur http://{host}:{port}/ (llms.txt, catalogue.json, corpus/, series/, archive/, site)")
     try:
         srv.serve_forever()
