@@ -39885,9 +39885,9 @@
       "emetteur": "assemblee-nationale",
       "millesime": 2004,
       "type": "rapport-parlementaire",
-      "date_publication": null,
-      "page_publication": null,
-      "url_pdf": null,
+      "date_publication": "2004-04-14",
+      "page_publication": "https://www.assemblee-nationale.fr/12/rap-info/i1544-t1.asp",
+      "url_pdf": "https://www.assemblee-nationale.fr/12/pdf/rap-info/i1544-t1.pdf",
       "recupere_le": null,
       "fichier_local": "archive/assemblee-nationale/2004/i1544-t1-novelli.pdf",
       "reutilisation": {
@@ -39897,9 +39897,6 @@
       },
       "parseur": "",
       "a_completer": [
-        "date_publication",
-        "page_publication",
-        "url_pdf",
         "recupere_le"
       ]
     },
@@ -45647,6 +45644,90 @@
         "url_pdf",
         "recupere_le"
       ]
+    },
+    {
+      "id": "assemblee-nationale-2014-r2436-temps-de-travail",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport fait au nom de la commission d'enquête sur l'impact sociétal, social, économique et financier de la réduction progressive du temps de travail",
+      "sous_titre": "Commission d'enquête, n° 2436, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2014,
+      "type": "rapport-parlementaire",
+      "date_publication": "2014-12-09",
+      "page_publication": "https://www.assemblee-nationale.fr/14/rap-enq/r2436.asp",
+      "url_pdf": "https://www.assemblee-nationale.fr/14/pdf/rap-enq/r2436.pdf",
+      "recupere_le": "2026-12-11",
+      "fichier_local": "archive/assemblee-nationale/2014/r2436-temps-de-travail.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "insee-2004-economie-statistique-376-rtt-emploi",
+      "collection": "insee/divers",
+      "titre": "Les effets de la RTT sur l'emploi : des estimations ex ante aux évaluations ex post",
+      "sous_titre": "Économie et statistique n° 376-377, Insee",
+      "emetteur": "insee",
+      "millesime": 2004,
+      "type": "note-analyse",
+      "date_publication": "2005-06-01",
+      "page_publication": "https://www.insee.fr/fr/statistiques/1376464?sommaire=1376476",
+      "url_pdf": "https://www.insee.fr/fr/statistiques/fichier/1376464/es376377b.pdf",
+      "recupere_le": "2026-12-11",
+      "fichier_local": "archive/insee/2004/es376-377-gubian-rtt-emploi.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "insee-2004-economie-statistique-376-rtt-productivite",
+      "collection": "insee/divers",
+      "titre": "RTT, productivité et emploi : nouvelles estimations sur données d'entreprises",
+      "sous_titre": "Économie et statistique n° 376-377, Insee",
+      "emetteur": "insee",
+      "millesime": 2004,
+      "type": "note-analyse",
+      "date_publication": "2005-06-01",
+      "page_publication": "https://www.insee.fr/fr/statistiques/1376466?sommaire=1376476",
+      "url_pdf": "https://www.insee.fr/fr/statistiques/fichier/1376466/es376377c.pdf",
+      "recupere_le": "2026-12-11",
+      "fichier_local": "archive/insee/2004/es376-377-crepon-rtt-productivite.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "insee-2024-references-portrait-social-fiches",
+      "collection": "insee/divers",
+      "titre": "France, portrait social — Fiches",
+      "sous_titre": "Insee Références, édition 2024 (dont fiche Durée et conditions de travail)",
+      "emetteur": "insee",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": "2024-11-21",
+      "page_publication": "https://www.insee.fr/fr/statistiques/8242351?sommaire=8242421",
+      "url_pdf": "https://www.insee.fr/fr/statistiques/fichier/8242421/FPS2024.zip",
+      "recupere_le": "2026-12-11",
+      "fichier_local": "archive/insee/2024/fps2024-fiches.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }
