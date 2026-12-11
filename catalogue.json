@@ -45728,6 +45728,27 @@
       },
       "parseur": "",
       "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2026-abus-fraudes-aides-apprentissage",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Les abus et les fraudes aux aides à l'apprentissage",
+      "sous_titre": "Des risques majeurs, une politique de lutte à construire — Rapport public thématique, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": "2026-11-25",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/les-abus-et-les-fraudes-aux-aides-lapprentissage",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2026-11/20261125-Abus-et-fraudes-aux-aides-a-l-apprentissage.pdf",
+      "recupere_le": "2026-12-11",
+      "fichier_local": "archive/cour-des-comptes/2026/abus-fraudes-aides-apprentissage.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }
