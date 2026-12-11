@@ -38220,6 +38220,52 @@
       ]
     },
     {
+      "id": "drees-2025-er-1338",
+      "collection": "drees/divers",
+      "titre": "Réforme du 100 % santé : quels effets attendre sur les primes des contrats de complémentaire santé ?",
+      "sous_titre": "Études et Résultats n° 1338, avril 2025",
+      "emetteur": "drees",
+      "millesime": 2025,
+      "type": "note-analyse",
+      "date_publication": "2025-04-29",
+      "page_publication": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse/etudes-et-resultats/250429_ER_reforme-du-100-sante",
+      "url_pdf": null,
+      "recupere_le": "2026-12-11",
+      "fichier_local": "archive/drees/2025/er1338-reforme-100-pour-cent-sante.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "url_pdf"
+      ]
+    },
+    {
+      "id": "drees-2026-panorama-depenses-sante",
+      "collection": "drees/divers",
+      "titre": "Les dépenses de santé en 2025",
+      "sous_titre": "Panoramas de la DREES, édition 2026",
+      "emetteur": "drees",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": "2026-10-01",
+      "page_publication": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse-infographie-documents-de-reference/261001-les-d%C3%A9penses-de-sant%C3%A9-en-2025-edition-2026-panorama-de-la-drees",
+      "url_pdf": null,
+      "recupere_le": "2026-12-11",
+      "fichier_local": "archive/drees/2026/depenses-sante.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "url_pdf"
+      ]
+    },
+    {
       "id": "dsr-2027-utilisation-recettes-radars",
       "collection": "dsr/divers",
       "titre": "Utilisation par l'agence de financement des infrastructures de transport de France (AFIT France) des recettes des radars",
