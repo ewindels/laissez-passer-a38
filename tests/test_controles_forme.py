@@ -57,7 +57,7 @@ class TestControlesForme(unittest.TestCase):
 
     def test_non_bloquants_sans_effet_sur_le_statut(self):
         checks = [{"nom": "gabarit", "resultat": "avertissement", "detail": ""}]
-        self.assertEqual(admission.statut(checks, {"gabarit": (6, 12)}), ("conforme", None))
+        self.assertEqual(admission.statut(checks, {"gabarit": (6, 12)}), ("admis", None))
         self.assertEqual(checks[0]["mesure"], {"defauts": 6, "base": 12, "seuil": None})
         self.assertFalse(admission.au_dessus("gabarit", (6, 12)))
 

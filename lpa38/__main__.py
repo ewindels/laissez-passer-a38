@@ -78,7 +78,7 @@ def _verification(entry):
 def _groupes(ids, cat):
     """Les messages des agents metteur-au-point (skill nouveau-document, étape 3), un par contrôle au-dessus
     de son seuil dans les documents `brut` de `ids` : `continuite-collection` d'abord, puis du contrôle qui
-    touche le plus de documents au moins. Les éditions au point : `conforme` ou `admis`, même collection,
+    touche le plus de documents au moins. Les éditions au point : `admis`, même collection,
     millésimes les plus proches.
 
     `totaux-tableaux` ne compte que les tableaux dont un écart a pour cause la structure : un document dont
@@ -111,7 +111,7 @@ def _groupes(ids, cat):
         cols = {cat[i]["collection"] for i, _ in docs}
         prets = sorted((min(abs((e.get("millesime") or 0) - a) for a in ans), j) for j, e in cat.items()
                        if e["collection"] in cols and j not in dict(docs)
-                       and (_verification(e) or {}).get("statut") in ("conforme", "admis"))
+                       and (_verification(e) or {}).get("statut") == "admis")
         out.append(f"Contrôle : `{nom}`. Documents au-dessus du seuil : "
                    + ", ".join(f"`{i}` ({d})" for i, d in docs) + "."
                    + (" Seuls les tableaux à la structure en cause relèvent du parseur (`resume <doc-id>… --controle "
@@ -153,11 +153,11 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
         if paquet or (col in cols_maj and {e["id"] for e in col_entries} <= set(ids)):
             sortie.write_package(ROOT, col, col_entries)
     cache.enregistrer_empreintes(ROOT, {i: v for i, v in empr.items() if i not in rates})
-    ref, maj = _statuts_ref(), {i: ap for i, (_, ap) in statuts.items() if ap}
+    ref = _statuts_ref()
     calmes, admis = collections.Counter(), collections.Counter()
     for r in results:
         v = json.load(open(os.path.join(ROOT, r["out"], "document.json")))["verification"]
-        maj[r["id"]], r["statut"], r["controles"] = v["statut"], v["statut"], v["controles"]
+        r["statut"], r["controles"] = v["statut"], v["controles"]
         change = ref.get(r["id"], r["statut"]) != r["statut"]
         if not details and len(results) > 1 and r["statut"] != "brut" and not change:
             calmes[r["statut"]] += 1
@@ -176,7 +176,6 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
         if details:
             for w in r["warnings"]:
                 print("   ·", w)
-    outils.maj_statuts_catalogue(ROOT, maj, cat)
     if calmes:
         print(f"{sum(calmes.values())} autre(s) document(s), statut inchangé ("
               + ", ".join(f"{s} {n}" for s, n in sorted(calmes.items())) + ")"

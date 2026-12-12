@@ -124,7 +124,7 @@ def _diff_tableau(label, ta, tb, out, counts):
 
 # Champs de bloc à petites valeurs : leur changement se groupe avec ses valeurs (« type : paragraphe -> titre »).
 CHAMPS_ENUM = ("type", "niveau", "puce", "suite")
-RANG_STATUT = {"conforme": 0, "admis": 1, "brut": 2}
+RANG_STATUT = {"admis": 0, "brut": 1}
 RANG_RESULTAT = {"ok": 0, "non-lance": 0, "avertissement": 1}
 
 
@@ -139,7 +139,7 @@ def _bilan(old, new):
     if not old or not new:
         return [], []
     pire, mieux = [], []
-    a, b = RANG_STATUT.get(old.get("statut"), 2), RANG_STATUT.get(new.get("statut"), 2)
+    a, b = RANG_STATUT.get(old.get("statut"), 1), RANG_STATUT.get(new.get("statut"), 1)
     if a != b:
         (pire if b > a else mieux).append(
             (f"statut {old.get('statut')} -> {new.get('statut')}", f"statut : {old.get('statut')} -> {new.get('statut')}", ""))

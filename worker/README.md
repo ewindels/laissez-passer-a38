@@ -8,9 +8,9 @@ Tout chemin est servi comme un objet ordinaire du bucket R2 (avec prise en charg
 
 **Recherche unifiée (`/recherche`).** `GET /recherche?q=<requête>` (Markdown court par défaut, `&format=json` optionnel) cherche sans sensibilité aux accents ni à la casse (`NFKD`), en ET strict puis repli OR pondéré, sur trois périmètres (inférés ou via `&type=catalogue|series|texte|tout`, `&limite=10`, max 50) :
 
-- **Catalogue** (`catalogue.json`) : filtres `&statut=conforme,admis`, `&collection=<col>`, `&annee=<AAAA>` ; renvoie le statut et le lien `/corpus/<col>/<id>/sommaire/racine.md`.
+- **Catalogue** (`catalogue.json`, uniquement les documents publiés) : filtres `&collection=<col>`, `&annee=<AAAA>` ; renvoie le lien `/corpus/<col>/<id>/sommaire/racine.md`.
 - **Clés de séries** (`series/<serie>/serie.json`, découvertes via `etat-corpus.jsonl` ou `BUCKET.list`) : filtre `&serie=<nom>` ; cherche dans `cle`, `intitule` et `anciens` ; renvoie le lien `/series/<serie>/resume/<cle-encodee>.md`.
-- **Plein texte intra-document** (`&doc=<doc-id>&q=...`) : cherche dans `texte.md` (+ `texte.vues.json` ou `texte.octets.json`/`plan.json`, repli `blocs.jsonl`) ; renvoie les `bloc-id` pertinents, page, extrait court (~2 lignes), statut (avertissement si `brut`) et lien `/corpus/<col>/<doc-id>/texte/<bloc-id>.md`.
+- **Plein texte intra-document** (`&doc=<doc-id>&q=...`) : cherche dans `texte.md` (+ `texte.vues.json` ou `texte.octets.json`/`plan.json`, repli `blocs.jsonl`) ; renvoie les `bloc-id` pertinents, page, extrait court (~2 lignes) et lien `/corpus/<col>/<doc-id>/texte/<bloc-id>.md`.
 
 **Pages d'entité.** `s/<serie>/<slug>/` (ou `…/index.html`) n'est pas stocké : le Worker y sert le modèle `s/entite.html`, dont le script (`assets/entite.js`) retrouve la clé dans `series/<serie>/serie.json` et lit l'entité par la règle suivante. Le site garde ainsi ses adresses d'entité avec un seul fichier au lieu de près de 5 000.
 

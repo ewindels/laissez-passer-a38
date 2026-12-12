@@ -17,14 +17,10 @@ FORMATS_VALIDES = frozenset({"md", "json"})
 _MOT_RE = re.compile(r"[a-z0-9]+")
 _PAGE_HTML_RE = re.compile(r"<!--\s*page\s+\d+\s*-->")
 _PAGE_ID_RE = re.compile(r"^p(\d{3})-")
-_AVERTISSEMENT_BRUT = (
-    "> **Avertissement :** ce document est en statut `brut` (au moins un contrôle dépasse son seuil ; "
-    "voir `document.json`). Vérifier les valeurs critiques sur le PDF source."
-)
 _AIDE_PARAMETRES = (
-    "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection`, `statut` ou `annee`).\n"
+    "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection` ou `annee`).\n"
     "Exemples : `/recherche?q=allegements+generaux`, `/recherche?serie=indicateurs-performance&q=P157`, "
-    "`/recherche?doc=<doc-id>&q=...`, `&type=catalogue|series|texte`, `&statut=conforme,admis`, "
+    "`/recherche?doc=<doc-id>&q=...`, `&type=catalogue|series|texte`, "
     "`&limite=10`, `&format=json`.\n"
 )
 
@@ -123,14 +119,11 @@ def _plage_editions_serie(serie_data):
     return f"{lo}–{hi}" if lo != hi else str(lo)
 
 
-def chercher_catalogue(root, termes, requete_norm="", statuts=None, collection=None, annee=None, limite=LIMITE_DEFAUT):
-    """Recherche dans `catalogue.json` avec filtres optionnels `statut`, `collection`, `annee`."""
-    statuts_set = {s.lower() for s in statuts} if statuts else None
+def chercher_catalogue(root, termes, requete_norm="", collection=None, annee=None, limite=LIMITE_DEFAUT):
+    """Recherche dans `catalogue.json` avec filtres optionnels `collection`, `annee`."""
     col_norm = collection.strip("/").lower() if collection else None
     candidats = []
     for d in _charger_catalogue(root):
-        if statuts_set and (d.get("statut") or "").lower() not in statuts_set:
-            continue
         col = d.get("collection") or ""
         if col_norm and col.lower() != col_norm and not col.lower().startswith(col_norm + "/"):
             continue
@@ -151,7 +144,7 @@ def chercher_catalogue(root, termes, requete_norm="", statuts=None, collection=N
         candidats.append({
             "id": doc_id, "collection": col, "titre": d.get("titre") or doc_id,
             "sous_titre": d.get("sous_titre") or None, "emetteur": d.get("emetteur") or None,
-            "millesime": d.get("millesime"), "statut": d.get("statut") or None,
+            "millesime": d.get("millesime"),
             "score": round(score, 2), "termes_trouves": n_trouves,
             "lien": f"/corpus/{col}/{doc_id}/sommaire/racine.md",
         })
@@ -219,13 +212,13 @@ def _construire_extrait(texte, termes, max_chars=240):
 
 
 def _trouver_doc(root, ref, doc_id):
-    """Retourne `(doc_dir, collection, titre, statut)` ou `None`."""
+    """Retourne `(doc_dir, collection, titre)` ou `None`."""
     for d in _charger_catalogue(root):
         if d.get("id") == doc_id:
             col = d.get("collection") or ""
             doc_dir = _resoudre_chemin(root, ref, os.path.join("corpus", col, doc_id))
             if doc_dir and os.path.isdir(doc_dir):
-                return doc_dir, col, d.get("titre") or doc_id, d.get("statut")
+                return doc_dir, col, d.get("titre") or doc_id
     for base in (root, ref):
         croot = base and os.path.join(base, "corpus")
         if not (croot and os.path.isdir(croot)):
@@ -234,12 +227,12 @@ def _trouver_doc(root, ref, doc_id):
             if doc_id in dirs:
                 cand = os.path.join(cur, doc_id)
                 if any(os.path.isfile(os.path.join(cand, fn)) for fn in ("document.json", "texte.md", "blocs.jsonl")):
-                    return cand, os.path.relpath(cur, croot).replace(os.sep, "/"), doc_id, None
+                    return cand, os.path.relpath(cur, croot).replace(os.sep, "/"), doc_id
     return None
 
 
 def _lire_tranches_texte(doc_dir):
-    """Retourne `(tranches, statut_vues, titre_vues)` avec `tranches = [(bloc_id, titre, page, texte)]`."""
+    """Retourne `(tranches, titre_vues)` avec `tranches = [(bloc_id, titre, page, texte)]`."""
     md_path = os.path.join(doc_dir, "texte.md")
     vues_path = os.path.join(doc_dir, "texte.vues.json")
     oct_path = os.path.join(doc_dir, "texte.octets.json")
@@ -254,7 +247,7 @@ def _lire_tranches_texte(doc_dir):
              md_bytes[slice(*(info.get("chapeau") or info["octets"]))].decode("utf-8", errors="replace"))
             for bid, info in (vues.get("blocs") or {}).items()
         ]
-        return tranches, vues.get("statut"), vues.get("titre")
+        return tranches, vues.get("titre")
 
     if os.path.isfile(md_path) and os.path.isfile(oct_path):
         with open(md_path, "rb") as f:
@@ -283,11 +276,11 @@ def _lire_tranches_texte(doc_dir):
                 page = int(m.group(1)) if m else 1
                 titre = next((l.lstrip("# ").strip() for l in corps.splitlines() if l.strip()), bid)[:120] or bid
             tranches.append((bid, titre, page, corps))
-        return tranches, None, plan.get("titre")
+        return tranches, plan.get("titre")
 
     blocs_path = os.path.join(doc_dir, "blocs.jsonl")
     if not os.path.isfile(blocs_path):
-        return [], None, None
+        return [], None
     groupes, ordre = {}, []
     sec_id, sec_titre, sec_page = None, None, 1
     with open(blocs_path, encoding="utf-8") as f:
@@ -306,7 +299,7 @@ def _lire_tranches_texte(doc_dir):
             txt = b.get("texte") or ("\n".join(str(x) for x in b["items"]) if isinstance(b.get("items"), list) else "")
             if txt:
                 groupes[cle][2].append(txt)
-    return [(bid, groupes[bid][0], groupes[bid][1], "\n".join(groupes[bid][2])) for bid in ordre], None, None
+    return [(bid, groupes[bid][0], groupes[bid][1], "\n".join(groupes[bid][2])) for bid in ordre], None
 
 
 def chercher_texte(root, doc_id, termes, requete_norm="", limite=LIMITE_DEFAUT, ref=None):
@@ -314,13 +307,11 @@ def chercher_texte(root, doc_id, termes, requete_norm="", limite=LIMITE_DEFAUT, 
     trouve = _trouver_doc(root, ref, doc_id)
     if not trouve:
         return None, (404, f"Document introuvable : `{doc_id}`.\n")
-    doc_dir, col, titre, statut = trouve
-    tranches, statut_vues, titre_vues = _lire_tranches_texte(doc_dir)
-    if not statut and os.path.isfile(dj := os.path.join(doc_dir, "document.json")):
-        meta = _lire_json(dj)
-        statut = (meta.get("verification") or {}).get("statut")
-        titre = meta.get("titre") or titre
-    statut, titre = statut or statut_vues, titre_vues or titre
+    doc_dir, col, titre = trouve
+    tranches, titre_vues = _lire_tranches_texte(doc_dir)
+    if not titre_vues and os.path.isfile(dj := os.path.join(doc_dir, "document.json")):
+        titre = _lire_json(dj).get("titre") or titre
+    titre = titre_vues or titre
 
     candidats = []
     for bid, sec_titre, page, corps in tranches:
@@ -339,9 +330,8 @@ def chercher_texte(root, doc_id, termes, requete_norm="", limite=LIMITE_DEFAUT, 
     retenus, repli_or = _filtrer_et_ou_or(candidats, len(termes))
     retenus.sort(key=lambda r: (-r["termes_trouves"], -r["score"], r["page"], r["bloc_id"]))
     return {
-        "doc": doc_id, "collection": col, "titre": titre, "statut": statut,
-        "avertissement_brut": statut == "brut", "total": len(retenus),
-        "repli_or": repli_or, "resultats": retenus[:limite],
+        "doc": doc_id, "collection": col, "titre": titre,
+        "total": len(retenus), "repli_or": repli_or, "resultats": retenus[:limite],
     }, None
 
 
@@ -351,13 +341,8 @@ def rendre_markdown(res):
     if res["perimetre"] == "texte":
         tx = res["texte"]
         mode = "repli OR (aucun résultat avec tous les termes)" if tx["repli_or"] else "ET strict"
-        meta = [f"Document : {tx['titre']}", f"Collection : `{tx['collection']}`"]
-        if tx.get("statut"):
-            meta.append(f"Statut : `{tx['statut']}`")
-        meta += [f"Mode : {mode}", f"{tx['total']} résultat(s)"]
+        meta = [f"Document : {tx['titre']}", f"Collection : `{tx['collection']}`", f"Mode : {mode}", f"{tx['total']} résultat(s)"]
         lignes += [f"# Recherche dans `{tx['doc']}` : `{q}`", "", " · ".join(meta), ""]
-        if tx.get("avertissement_brut"):
-            lignes += [_AVERTISSEMENT_BRUT, ""]
         if not tx["resultats"]:
             lignes.append("_Aucun passage trouvé._")
         for r in tx["resultats"]:
@@ -378,8 +363,6 @@ def rendre_markdown(res):
             infos = [f"`{r['id']}`", f"`{r['collection']}`"]
             if r.get("millesime"):
                 infos.append(str(r["millesime"]))
-            if r.get("statut"):
-                infos.append(f"statut : `{r['statut']}`")
             lignes.append(f"- **{r['titre']}** · " + " · ".join(infos + [f"`{r['lien']}`"]))
         lignes.append("")
     if "series" in res:
@@ -418,7 +401,6 @@ def executer_recherche(root, query_string, ref=None):
         except ValueError:
             return _err(400, f"Paramètre `limite` invalide : `{lim_s}`.\n")
     doc_id, serie, collection = p("doc"), p("serie"), p("collection")
-    statuts = [s.strip() for s in p("statut").split(",") if s.strip()] or None
     annee = None
     if (annee_s := p("annee")):
         try:
@@ -430,18 +412,18 @@ def executer_recherche(root, query_string, ref=None):
         return _err(400, f"Paramètre `type` invalide : `{type_param}` (attendu : `catalogue`, `series`, `texte` ou `tout`).\n")
 
     if not type_param:
-        perimetre = "texte" if doc_id else "series" if serie else "catalogue" if (collection or statuts or annee is not None) else "unifie"
+        perimetre = "texte" if doc_id else "series" if serie else "catalogue" if (collection or annee is not None) else "unifie"
     else:
         perimetre = "unifie" if type_param == "tout" else type_param
 
     termes, requete_norm = extraire_termes(q), normaliser(q).strip()
     if perimetre == "texte" and not doc_id:
         return _err(400, "Paramètre `doc` requis pour `type=texte`.\n")
-    if not termes and not (perimetre == "catalogue" and (collection or statuts or annee is not None)):
+    if not termes and not (perimetre == "catalogue" and (collection or annee is not None)):
         return _err(400, _AIDE_PARAMETRES)
 
     filtres = {k: v for k, v in (("doc", doc_id), ("serie", serie), ("collection", collection),
-                                 ("statut", statuts), ("annee", annee)) if v is not None and v != ""}
+                                 ("annee", annee)) if v is not None and v != ""}
     payload = {"requete": q, "termes": termes, "perimetre": perimetre, "limite": limite, "repli_or": False, "filtres": filtres}
 
     if perimetre == "texte":
@@ -451,7 +433,7 @@ def executer_recherche(root, query_string, ref=None):
         payload["texte"], payload["repli_or"] = res_tx, res_tx["repli_or"]
     else:
         if perimetre in ("catalogue", "unifie"):
-            res_cat = chercher_catalogue(root, termes, requete_norm, statuts=statuts, collection=collection, annee=annee, limite=limite)
+            res_cat = chercher_catalogue(root, termes, requete_norm, collection=collection, annee=annee, limite=limite)
             payload["catalogue"] = res_cat
             payload["repli_or"] = payload["repli_or"] or res_cat["repli_or"]
         if perimetre in ("series", "unifie"):

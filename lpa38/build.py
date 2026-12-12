@@ -150,12 +150,10 @@ def ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regl
          "lignes": len(t.get("lignes") or []), "octets": plages[t["id"]]}
         for t in tables_pub if t["id"] in plages
     ]
-    vues = vues_texte(base_url, meta["titre"], md, sections, tableaux_meta,
-                      statut=meta["verification"]["statut"])
+    vues = vues_texte(base_url, meta["titre"], md, sections, tableaux_meta)
     with open(os.path.join(out, "texte.vues.json"), "w") as f:
         json.dump(vues, f, ensure_ascii=False, separators=(",", ":"))
-    som, som_octets = sommaires(base_url, meta["titre"], sections, tableaux_meta,
-                                statut=meta["verification"]["statut"])
+    som, som_octets = sommaires(base_url, meta["titre"], sections, tableaux_meta)
     with open(os.path.join(out, "sommaire.md"), "w") as f:
         f.write(som)
     with open(os.path.join(out, "sommaire.octets.json"), "w") as f:

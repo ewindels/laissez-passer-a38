@@ -180,10 +180,55 @@ def update_frontmatter(text, meta):
     return frontmatter(meta) + "\n\n" + text
 
 
-def reecrire_entete(out, meta):
-    """Réécrit l'en-tête YAML de `out/texte.md` et l'en-tête de statut de `out/sommaire.md` à partir de `meta`
-    (le statut a changé), et décale d'autant les octets de `plan.json`, `texte.octets.json` et
-    `sommaire.octets.json` : ils restent des positions justes."""
+def attacher_avertissements_vues(vues, blocks, par_tableau, par_page):
+    """Rattache les avertissements localisés (`par_tableau: {tid: [msg]}`, `par_page: {page: msg}`)
+    aux blocs de `vues['blocs']` (tableaux et sections englobantes)."""
+    blocs_vues = vues.get("blocs") or {}
+    # Pages couvertes par chaque bloc tableau et chaque section
+    pages_tableau = {}
+    pages_section = {}
+    pile = []  # [(niveau, sid)]
+    for b in blocks:
+        if b["type"] in ("entete-page", "pied-page"):
+            continue
+        ps = [b["page"]] + [s["page"] for s in b.get("suite", [])]
+        if b["type"] == "titre":
+            niv = b["niveau"]
+            while pile and pile[-1][0] >= niv:
+                pile.pop()
+            pile.append((niv, b["id"]))
+            pages_section.setdefault(b["id"], set()).update(ps)
+        if b["type"] == "tableau":
+            pages_tableau[b["id"]] = ps
+        for _, sid in pile:
+            pages_section.setdefault(sid, set()).update(ps)
+
+    for bid, info in blocs_vues.items():
+        avs = []
+        if bid in pages_tableau:
+            avs.extend(par_tableau.get(bid, ()))
+            for p in sorted(set(pages_tableau[bid])):
+                if p in par_page:
+                    avs.append(par_page[p])
+        else:
+            debut, fin = info["octets"]
+            for tid, msgs in par_tableau.items():
+                tinfo = blocs_vues.get(tid)
+                if tinfo and tinfo["octets"][0] >= debut and tinfo["octets"][1] <= fin:
+                    avs.extend(msgs)
+            for p in sorted(pages_section.get(bid, ())):
+                if p in par_page:
+                    avs.append(par_page[p])
+        avs = list(dict.fromkeys(avs))
+        if avs:
+            info["avertissements"] = avs
+        else:
+            info.pop("avertissements", None)
+
+
+def reecrire_entete(out, meta, avertissements=None):
+    """Réécrit l'en-tête YAML de `out/texte.md` à partir de `meta`, décale d'autant les octets de `plan.json`,
+    `texte.octets.json` et `texte.vues.json`, et met à jour les avertissements localisés de `texte.vues.json`."""
     md_path, plan_path = os.path.join(out, "texte.md"), os.path.join(out, "plan.json")
     with open(md_path) as f:
         avant = f.read()
@@ -209,31 +254,17 @@ def reecrire_entete(out, meta):
     if os.path.exists(vues_path):
         with open(vues_path) as f:
             vues = json.load(f)
-        vues["statut"] = meta["verification"]["statut"]
+        vues.pop("statut", None)
         if decalage:
             for b in (vues.get("blocs") or {}).values():
                 b["octets"] = [b["octets"][0] + decalage, b["octets"][1] + decalage]
                 if "chapeau" in b:
                     b["chapeau"] = [b["chapeau"][0] + decalage, b["chapeau"][1] + decalage]
+        if avertissements is not None:
+            blocks, par_tableau, par_page = avertissements
+            attacher_avertissements_vues(vues, blocks, par_tableau, par_page)
         with open(vues_path, "w") as f:
             json.dump(vues, f, ensure_ascii=False, separators=(",", ":"))
-    som_path = os.path.join(out, "sommaire.md")
-    if os.path.exists(som_path):
-        with open(som_path) as f:
-            som_avant = f.read()
-        som_apres = update_sommaire_statut(som_avant, meta["verification"]["statut"])
-        if som_apres != som_avant:
-            with open(som_path, "w") as f:
-                f.write(som_apres)
-            som_octets_path = os.path.join(out, "sommaire.octets.json")
-            if os.path.exists(som_octets_path):
-                dec_som = len(som_apres.encode("utf-8")) - len(som_avant.encode("utf-8"))
-                with open(som_octets_path) as f:
-                    som_octets = json.load(f)
-                for k, (a, b) in list(som_octets.items()):
-                    som_octets[k] = [a, b + dec_som] if k == "racine" else [a + dec_som, b + dec_som]
-                with open(som_octets_path, "w") as f:
-                    json.dump(som_octets, f, separators=(",", ":"))
 
 
 def render_markdown(meta, blocks, records=(), plages=None):
@@ -301,31 +332,6 @@ def _ko(octets):
     return "< 1 Ko" if octets < 1000 else f"{round(octets / 1000):,} Ko".replace(",", " ")
 
 
-_AVERTISSEMENT_BRUT = (
-    "> **Avertissement :** ce document est en statut `brut` (au moins un contrôle dépasse son seuil ; "
-    "voir `document.json`). Vérifier les valeurs critiques sur le PDF source."
-)
-
-
-def _entete_statut_sommaire(statut):
-    if not statut:
-        return []
-    lignes = [f"Statut : `{statut}`.", ""]
-    if statut == "brut":
-        lignes += [_AVERTISSEMENT_BRUT, ""]
-    return lignes
-
-
-def update_sommaire_statut(text, statut):
-    """Met à jour la ligne de statut (et le bandeau `brut`) dans le morceau `racine` de `sommaire.md`."""
-    sep = text.find("\n\n")
-    guide = text.find("Lire une section ou un tableau : ", sep + 2) if sep != -1 else -1
-    if sep == -1 or guide == -1:
-        return text
-    entete = "".join(l + "\n" for l in _entete_statut_sommaire(statut))
-    return text[:sep + 2] + entete + text[guide:]
-
-
 def _arbre_sections(titre, sections, tableaux):
     """Arbre des sections et tableaux d'un document, avec le fil d'Ariane de chaque nœud."""
     racine = {"id": "racine", "titre": " ".join(titre.split()), "fil": [], "enfants": [], "tableaux": []}
@@ -345,7 +351,7 @@ def _arbre_sections(titre, sections, tableaux):
     return racine
 
 
-def sommaires(base, titre, sections, tableaux, statut=None):
+def sommaires(base, titre, sections, tableaux):
     """Le sommaire d'un document, découpé en morceaux qu'on lit un à un : `sommaire.md` et ses octets
     `{id: [debut, fin]}`. Le morceau `racine` (le document, avec le mode d'emploi) donne deux rangs de
     sections ; celui de chaque section qui a des sous-sections ou des tableaux en donne un : titre, id, page,
@@ -370,7 +376,6 @@ def sommaires(base, titre, sections, tableaux, statut=None):
     def morceau(n):
         lignes = [f"# {n['titre']}", ""]
         if n is racine:
-            lignes += _entete_statut_sommaire(statut)
             lignes += [f"Lire une section ou un tableau : `{base}/texte/<id>.md`. Sommaire d'une section marquée "
                        f"« détail » : `{base}/sommaire/<id>.md`. Un tableau en données : "
                        f"`{base}/tableaux/<id>.json`.", ""]
@@ -400,7 +405,7 @@ def sommaires(base, titre, sections, tableaux, statut=None):
     return b"".join(texte).decode("utf-8"), octets
 
 
-def vues_texte(base, titre, md, sections, tableaux, statut=None, seuil=SEUIL_SECTION_BORNE):
+def vues_texte(base, titre, md, sections, tableaux, seuil=SEUIL_SECTION_BORNE):
     """Index des vues `texte/<bloc-id>.md` (`texte.vues.json`) : titre, page, fil d'Ariane, plage d'octets
     dans `texte.md`, et pour une section parente son chapeau et ses sous-sections directes."""
     racine = _arbre_sections(titre, sections, tableaux)
@@ -428,7 +433,7 @@ def vues_texte(base, titre, md, sections, tableaux, statut=None, seuil=SEUIL_SEC
             enregistrer(e)
 
     enregistrer(racine)
-    return {"base": base, "titre": racine["titre"], "statut": statut, "seuil": seuil, "blocs": blocs}
+    return {"base": base, "titre": racine["titre"], "seuil": seuil, "blocs": blocs}
 
 
 def est_bornee(vues, bloc_id, complet=False):
@@ -453,14 +458,15 @@ def rendre_vue_texte(vues, bloc_id, corps, complet=False):
     """Met en forme la réponse Markdown de `texte/<bloc-id>.md` à partir de `texte.vues.json` et de la
     tranche lue dans `texte.md` (`corps`). Même format exactement que `worker/index.js`."""
     bloc = vues["blocs"][bloc_id]
-    statut, base = vues.get("statut"), vues.get("base", "")
-    meta_parts = [f"Page : p. {bloc['page']}"] + ([f"Statut : `{statut}`"] if statut else [])
-    lignes = [f"# {bloc['titre']}", "", " · ".join(meta_parts)]
+    base = vues.get("base", "")
+    lignes = [f"# {bloc['titre']}", "", f"Page : p. {bloc['page']}"]
     if bloc.get("fil"):
         lignes.append("Fil d'Ariane : " + " › ".join(bloc["fil"]))
     lignes.append("")
-    if statut == "brut":
-        lignes += [_AVERTISSEMENT_BRUT, ""]
+    if bloc.get("avertissements"):
+        for av in bloc["avertissements"]:
+            lignes.append(f"> {av}")
+        lignes.append("")
     lignes += ["---", ""]
     if corps_propre := corps.strip("\n"):
         lignes += [corps_propre, ""]

@@ -87,20 +87,13 @@ function formatKo(octets) {
 // Même mise en forme que `lpa38.markdown.rendre_vue_texte`.
 function rendreVueTexte(vues, id, corps, borne) {
   const bloc = vues.blocs[id];
-  const statut = vues.statut;
   const base = vues.base || "";
-  const lignes = [`# ${bloc.titre}`, ""];
-  const metaParts = [`Page : p. ${bloc.page}`];
-  if (statut) metaParts.push(`Statut : \`${statut}\``);
-  lignes.push(metaParts.join(" · "));
+  const lignes = [`# ${bloc.titre}`, "", `Page : p. ${bloc.page}`];
   if (bloc.fil && bloc.fil.length) lignes.push(`Fil d'Ariane : ${bloc.fil.join(" › ")}`);
   lignes.push("");
-  if (statut === "brut") {
-    lignes.push(
-      "> **Avertissement :** ce document est en statut `brut` (au moins un contrôle dépasse son seuil ; " +
-        "voir `document.json`). Vérifier les valeurs critiques sur le PDF source.",
-      "",
-    );
+  if (bloc.avertissements && bloc.avertissements.length) {
+    for (const av of bloc.avertissements) lignes.push(`> ${av}`);
+    lignes.push("");
   }
   lignes.push("---", "");
   const corpsPropre = corps.replace(/^\n+|\n+$/g, "");
@@ -226,13 +219,10 @@ const LIMITE_DEFAUT = 10;
 const LIMITE_MAX = 50;
 const PERIMETRES_VALIDES = new Set(["catalogue", "series", "texte", "tout"]);
 const FORMATS_VALIDES = new Set(["md", "json"]);
-const AVERTISSEMENT_BRUT =
-  "> **Avertissement :** ce document est en statut `brut` (au moins un contrôle dépasse son seuil ; " +
-  "voir `document.json`). Vérifier les valeurs critiques sur le PDF source.";
 const AIDE_PARAMETRES =
-  "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection`, `statut` ou `annee`).\n" +
+  "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection` ou `annee`).\n" +
   "Exemples : `/recherche?q=allegements+generaux`, `/recherche?serie=indicateurs-performance&q=P157`, " +
-  "`/recherche?doc=<doc-id>&q=...`, `&type=catalogue|series|texte`, `&statut=conforme,admis`, " +
+  "`/recherche?doc=<doc-id>&q=...`, `&type=catalogue|series|texte`, " +
   "`&limite=10`, `&format=json`.\n";
 
 function normaliser(texte) {
@@ -332,15 +322,12 @@ function plageEditionsSerie(serieData) {
   return lo !== hi ? `${lo}–${hi}` : String(lo);
 }
 
-async function chercherCatalogueBucket(bucket, termes, requeteNorm, { statuts, collection, annee, limite }) {
+async function chercherCatalogueBucket(bucket, termes, requeteNorm, { collection, annee, limite }) {
   const cat = await lireJsonBucket(bucket, "catalogue.json");
   const docs = cat?.documents || [];
-  const statutsSet = statuts ? new Set(statuts.map((s) => s.toLowerCase())) : null;
   const colNorm = collection ? collection.replace(/^\/+|\/+$/g, "").toLowerCase() : null;
   const candidats = [];
   for (const d of docs) {
-    const st = (d.statut || "").toLowerCase();
-    if (statutsSet && !statutsSet.has(st)) continue;
     const col = d.collection || "";
     if (colNorm && col.toLowerCase() !== colNorm && !col.toLowerCase().startsWith(`${colNorm}/`)) continue;
     if (annee !== null && d.millesime !== annee) continue;
@@ -371,7 +358,6 @@ async function chercherCatalogueBucket(bucket, termes, requeteNorm, { statuts, c
       sous_titre: d.sous_titre || null,
       emetteur: d.emetteur || null,
       millesime: d.millesime ?? null,
-      statut: d.statut || null,
       score: Math.round(score * 100) / 100,
       termes_trouves: nTrouves,
       lien: `/corpus/${col}/${docId}/sommaire/racine.md`,
@@ -489,14 +475,12 @@ async function chercherTexteBucket(bucket, docId, termes, requeteNorm, limite) {
   const col = entry.collection || "";
   const base = `corpus/${col}/${docId}`;
   let titre = entry.titre || docId;
-  let statut = entry.statut || null;
   const tranches = [];
   const dec = new TextDecoder("utf-8");
 
   const [mdObj, vues] = await Promise.all([bucket.get(`${base}/texte.md`), lireJsonBucket(bucket, `${base}/texte.vues.json`)]);
   if (mdObj && vues && vues.blocs) {
     const buf = new Uint8Array(await mdObj.arrayBuffer());
-    statut = statut || vues.statut || null;
     titre = vues.titre || titre;
     for (const [bid, info] of Object.entries(vues.blocs)) {
       const [debut, fin] = info.chapeau || info.octets;
@@ -565,14 +549,6 @@ async function chercherTexteBucket(bucket, docId, termes, requeteNorm, limite) {
     }
   }
 
-  if (!statut) {
-    const docMeta = await lireJsonBucket(bucket, `${base}/document.json`);
-    if (docMeta) {
-      statut = docMeta.verification?.statut || null;
-      titre = docMeta.titre || titre;
-    }
-  }
-
   const candidats = [];
   for (const [bid, secTitre, page, corps] of tranches) {
     const [nTrouves, score] = scoreChamps(
@@ -608,8 +584,6 @@ async function chercherTexteBucket(bucket, docId, termes, requeteNorm, limite) {
       doc: docId,
       collection: col,
       titre,
-      statut,
-      avertissement_brut: statut === "brut",
       total: retenus.length,
       repli_or: repliOr,
       resultats: retenus.slice(0, limite),
@@ -624,12 +598,13 @@ function rendreMarkdownRecherche(res) {
   if (res.perimetre === "texte") {
     const tx = res.texte;
     lignes.push(`# Recherche dans \`${tx.doc}\` : \`${q}\``, "");
-    const meta = [`Document : ${tx.titre}`, `Collection : \`${tx.collection}\``];
-    if (tx.statut) meta.push(`Statut : \`${tx.statut}\``);
-    meta.push(`Mode : ${tx.repli_or ? "repli OR (aucun résultat avec tous les termes)" : "ET strict"}`);
-    meta.push(`${tx.total} résultat(s)`);
+    const meta = [
+      `Document : ${tx.titre}`,
+      `Collection : \`${tx.collection}\``,
+      `Mode : ${tx.repli_or ? "repli OR (aucun résultat avec tous les termes)" : "ET strict"}`,
+      `${tx.total} résultat(s)`,
+    ];
     lignes.push(meta.join(" · "), "");
-    if (tx.avertissement_brut) lignes.push(AVERTISSEMENT_BRUT, "");
     if (!tx.resultats.length) lignes.push("_Aucun passage trouvé._");
     for (const r of tx.resultats) {
       lignes.push(`- **${r.titre}** · \`${r.bloc_id}\` · p. ${r.page} · \`${r.lien}\``);
@@ -647,7 +622,6 @@ function rendreMarkdownRecherche(res) {
     for (const r of cat.resultats) {
       const infos = [`\`${r.id}\``, `\`${r.collection}\``];
       if (r.millesime) infos.push(String(r.millesime));
-      if (r.statut) infos.push(`statut : \`${r.statut}\``);
       infos.push(`\`${r.lien}\``);
       lignes.push(`- **${r.titre}** · ${infos.join(" · ")}`);
     }
@@ -699,8 +673,6 @@ async function rechercher(bucket, params, request) {
   const docId = p("doc");
   const serie = p("serie");
   const collection = p("collection");
-  const statutRaw = p("statut");
-  const statuts = statutRaw ? statutRaw.split(",").map((s) => s.trim()).filter(Boolean) : null;
   let annee = null;
   const anneeS = p("annee");
   if (anneeS) {
@@ -722,7 +694,7 @@ async function rechercher(bucket, params, request) {
   if (!typeParam) {
     if (docId) perimetre = "texte";
     else if (serie) perimetre = "series";
-    else if (collection || statuts || annee !== null) perimetre = "catalogue";
+    else if (collection || annee !== null) perimetre = "catalogue";
     else perimetre = "unifie";
   } else {
     perimetre = typeParam === "tout" ? "unifie" : typeParam;
@@ -733,7 +705,7 @@ async function rechercher(bucket, params, request) {
   if (perimetre === "texte" && !docId) {
     return reponseRecherche(400, TYPES.md, "Paramètre `doc` requis pour `type=texte`.\n", request);
   }
-  if (!termes.length && !(perimetre === "catalogue" && (collection || statuts || annee !== null))) {
+  if (!termes.length && !(perimetre === "catalogue" && (collection || annee !== null))) {
     return reponseRecherche(400, TYPES.md, AIDE_PARAMETRES, request);
   }
 
@@ -741,7 +713,6 @@ async function rechercher(bucket, params, request) {
   if (docId) filtres.doc = docId;
   if (serie) filtres.serie = serie;
   if (collection) filtres.collection = collection;
-  if (statuts) filtres.statut = statuts;
   if (annee !== null) filtres.annee = annee;
 
   const payload = { requete: q, termes, perimetre, limite, repli_or: false, filtres };
@@ -752,7 +723,7 @@ async function rechercher(bucket, params, request) {
     payload.repli_or = resTx.repli_or;
   } else {
     if (perimetre === "catalogue" || perimetre === "unifie") {
-      const resCat = await chercherCatalogueBucket(bucket, termes, requeteNorm, { statuts, collection, annee, limite });
+      const resCat = await chercherCatalogueBucket(bucket, termes, requeteNorm, { collection, annee, limite });
       payload.catalogue = resCat;
       payload.repli_or = payload.repli_or || resCat.repli_or;
     }

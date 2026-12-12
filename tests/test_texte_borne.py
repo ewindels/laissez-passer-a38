@@ -13,10 +13,10 @@ import unittest
 import urllib.request
 from unittest import mock
 
-from lpa38 import depot, markdown, site
+from lpa38 import depot, markdown, site, verification
 
 
-def _meta(statut="conforme"):
+def _meta(statut="admis"):
     return {
         "id": "demo-2026",
         "collection": "demo",
@@ -58,7 +58,7 @@ def _blocs_exemple():
     ]
 
 
-def _construire_vues(statut="conforme"):
+def _construire_vues(statut="admis"):
     meta = _meta(statut=statut)
     blocks = _blocs_exemple()
     plages = {}
@@ -68,8 +68,8 @@ def _construire_vues(statut="conforme"):
          "colonnes": ["Titre", "2026"], "lignes": 2, "octets": plages["p002-t300"]}
     ]
     base = f"/corpus/{meta['collection']}/{meta['id']}"
-    vues = markdown.vues_texte(base, meta["titre"], md, sections, tableaux, statut=statut)
-    return meta, md, sections, plages, vues
+    vues = markdown.vues_texte(base, meta["titre"], md, sections, tableaux)
+    return meta, blocks, md, sections, plages, vues
 
 
 def _lire_vue(vues, md, bloc_id, complet=False):
@@ -114,21 +114,45 @@ def _serveur_local(root):
 
 
 class TestVueTexteBorne(unittest.TestCase):
-    def test_entete_minimal_et_bandeau_brut(self):
-        for st in ("conforme", "admis", "brut"):
-            _, md, _, _, vues = _construire_vues(statut=st)
-            rendu = _lire_vue(vues, md, "p002-y100")
-            self.assertTrue(rendu.startswith("# Chapitre A — Programme 107\n"))
-            self.assertIn(f"Page : p. 2 · Statut : `{st}`", rendu)
-            self.assertIn("Fil d'Ariane : Document budgétaire 2026 › Partie I — Crédits", rendu)
-            if st == "brut":
-                self.assertIn("> **Avertissement :**", rendu)
-                self.assertIn("document.json", rendu)
-            else:
-                self.assertNotIn("Avertissement", rendu)
+    def test_entete_minimal_sans_statut_ni_bandeau_brut(self):
+        _, _, md, _, _, vues = _construire_vues()
+        self.assertNotIn("statut", vues)
+        rendu = _lire_vue(vues, md, "p002-y100")
+        self.assertTrue(rendu.startswith("# Chapitre A — Programme 107\n"))
+        self.assertIn("Page : p. 2\n", rendu)
+        self.assertNotIn("Statut :", rendu)
+        self.assertIn("Fil d'Ariane : Document budgétaire 2026 › Partie I — Crédits", rendu)
+        self.assertNotIn("Avertissement", rendu)
+
+    def test_avertissements_localises_tableaux_et_pages(self):
+        meta, blocks, md, sections, plages, vues = _construire_vues()
+        tot_ecarts = [
+            {"tableau": "p002-t300", "ligne": 1, "colonne": 1, "total": "100", "somme": 95.0, "reconnu": False}
+        ]
+        coverage = [
+            {"page": 1, "caracteres": 1000, "manquants": 0},
+            {"page": 2, "caracteres": 1000, "manquants": 35},  # 3.5 % > 2 % -> page incomplète
+        ]
+        par_tab, par_page = verification.avertissements_localises(blocks, coverage, tot_ecarts, ["p002-t300"])
+        markdown.attacher_avertissements_vues(vues, blocks, par_tab, par_page)
+
+        # Le tableau porte ses bandeaux totaux + en-tête + page incomplète
+        tab = _lire_vue(vues, md, "p002-t300")
+        self.assertIn("> ⚠ Tableau p002-t300 : écart de total détecté (ligne 1 col. 1 : 100 imprimé, 95 calculé) — vérifier sur le PDF source (p. 2).", tab)
+        self.assertIn("> ⚠ Tableau p002-t300 : en-tête probablement lu dans une rangée de données — vérifier sur le PDF source (p. 2).", tab)
+        self.assertIn("> ⚠ Page 2 : 35 caractère(s) manquant(s) par rapport au PDF source.", tab)
+
+        # La section englobante porte aussi les bandeaux localisés
+        sec = _lire_vue(vues, md, "p002-y100")
+        self.assertIn("> ⚠ Tableau p002-t300 : écart de total détecté", sec)
+        self.assertIn("> ⚠ Page 2 : 35 caractère(s) manquant(s)", sec)
+
+        # Une section sans défaut ne porte aucun bandeau ⚠
+        propre = _lire_vue(vues, md, "p006-y100")
+        self.assertNotIn("⚠", propre)
 
     def test_section_feuille_et_petite_parente_renvoient_texte_complet(self):
-        _, md, _, _, vues = _construire_vues(statut="conforme")
+        _, _, md, _, _, vues = _construire_vues()
 
         # Petite section parente (<= seuil) : pas bornée, contient sa sous-section
         self.assertFalse(markdown.est_bornee(vues, "p006-y100"))
@@ -150,14 +174,15 @@ class TestVueTexteBorne(unittest.TestCase):
         self.assertNotIn("## Sous-sections", feuille)
 
     def test_grosse_section_parente_bornee_par_defaut_et_complet(self):
-        _, md, _, _, vues = _construire_vues(statut="admis")
+        _, _, md, _, _, vues = _construire_vues()
         b_parent = vues["blocs"]["p001-y100"]
         self.assertGreater(b_parent["octets"][1] - b_parent["octets"][0], markdown.SEUIL_SECTION_BORNE)
         self.assertTrue(markdown.est_bornee(vues, "p001-y100"))
 
         bornee = _lire_vue(vues, md, "p001-y100", complet=False)
         self.assertIn("# Partie I — Crédits", bornee)
-        self.assertIn("Page : p. 1 · Statut : `admis`", bornee)
+        self.assertIn("Page : p. 1\n", bornee)
+        self.assertNotIn("Statut :", bornee)
         self.assertIn("Fil d'Ariane : Document budgétaire 2026", bornee)
         # Chapeau présent, corps des sous-sections absent
         self.assertIn("Chapeau introductif de la partie I avant les chapitres.", bornee)
@@ -183,16 +208,16 @@ class TestVueTexteBorne(unittest.TestCase):
         self.assertNotIn("## Sous-sections", complet)
 
     def test_tableau_recoit_entete_minimal(self):
-        _, md, _, _, vues = _construire_vues(statut="brut")
+        _, _, md, _, _, vues = _construire_vues()
         tab = _lire_vue(vues, md, "p002-t300")
         self.assertTrue(tab.startswith("# Crédits par titre\n"))
-        self.assertIn("Page : p. 2 · Statut : `brut`", tab)
+        self.assertIn("Page : p. 2\n", tab)
+        self.assertNotIn("Statut :", tab)
         self.assertIn("Fil d'Ariane : Document budgétaire 2026 › Partie I — Crédits › Chapitre A — Programme 107", tab)
-        self.assertIn("> **Avertissement :**", tab)
         self.assertIn("| Titre | 2026 |", tab)
 
-    def test_reecrire_entete_met_a_jour_texte_vues_json(self):
-        meta, md, sections, plages, vues = _construire_vues(statut=None)
+    def test_reecrire_entete_met_a_jour_avertissements_vues_json(self):
+        meta, blocks, md, sections, plages, vues = _construire_vues(statut=None)
         with tempfile.TemporaryDirectory() as out:
             with open(os.path.join(out, "texte.md"), "w") as f:
                 f.write(md)
@@ -203,23 +228,25 @@ class TestVueTexteBorne(unittest.TestCase):
             with open(os.path.join(out, "texte.vues.json"), "w") as f:
                 json.dump(vues, f, ensure_ascii=False)
 
-            for st in ("brut", "conforme", "admis"):
-                meta["verification"]["statut"] = st
-                markdown.reecrire_entete(out, meta)
-                with open(os.path.join(out, "texte.md")) as f:
-                    md_maj = f.read()
-                with open(os.path.join(out, "texte.vues.json")) as f:
-                    vues_maj = json.load(f)
-                self.assertEqual(vues_maj["statut"], st)
-                bornee = _lire_vue(vues_maj, md_maj, "p001-y100", complet=False)
-                self.assertIn(f"Page : p. 1 · Statut : `{st}`", bornee)
-                self.assertIn("Chapeau introductif de la partie I avant les chapitres.", bornee)
-                self.assertEqual(st == "brut", "> **Avertissement :**" in bornee)
+            meta["verification"]["statut"] = "admis"
+            par_tab = {"p002-t300": ["⚠ Tableau p002-t300 : écart de total détecté — vérifier sur le PDF source (p. 2)."]}
+            markdown.reecrire_entete(out, meta, avertissements=(blocks, par_tab, {}))
+            with open(os.path.join(out, "texte.md")) as f:
+                md_maj = f.read()
+            with open(os.path.join(out, "texte.vues.json")) as f:
+                vues_maj = json.load(f)
+            self.assertNotIn("statut", vues_maj)
+            tab = _lire_vue(vues_maj, md_maj, "p002-t300")
+            self.assertIn("> ⚠ Tableau p002-t300 : écart de total détecté", tab)
+            bornee = _lire_vue(vues_maj, md_maj, "p001-y100", complet=False)
+            self.assertIn("Chapeau introductif de la partie I avant les chapitres.", bornee)
 
 
 class TestServirTexteBorne(unittest.TestCase):
     def test_servir_texte_borne_et_complet_via_http(self):
-        _, md, sections, plages, vues = _construire_vues(statut="brut")
+        _, blocks, md, sections, plages, vues = _construire_vues()
+        par_tab = {"p002-t300": ["⚠ Tableau p002-t300 : écart de total détecté (ligne 1 col. 1) — vérifier sur le PDF source (p. 2)."]}
+        markdown.attacher_avertissements_vues(vues, blocks, par_tab, {})
         with tempfile.TemporaryDirectory() as root:
             out = os.path.join(root, "corpus", "demo", "demo-2026")
             os.makedirs(out)
@@ -231,14 +258,14 @@ class TestServirTexteBorne(unittest.TestCase):
                 json.dump(vues, f, ensure_ascii=False)
 
             with _serveur_local(root) as url_base:
-                # 1. Par défaut : vue bornée avec en-tête, bandeau brut, chapeau et sous-sections
+                # 1. Par défaut : vue bornée avec en-tête, avertissement localisé, chapeau et sous-sections
                 with urllib.request.urlopen(f"{url_base}/corpus/demo/demo-2026/texte/p001-y100.md") as r:
                     self.assertEqual(r.status, 200)
                     self.assertEqual(r.headers.get("Content-Type"), "text/plain; charset=utf-8")
                     bornee = r.read().decode("utf-8")
                 self.assertIn("# Partie I — Crédits", bornee)
-                self.assertIn("Statut : `brut`", bornee)
-                self.assertIn("> **Avertissement :**", bornee)
+                self.assertNotIn("Statut :", bornee)
+                self.assertIn("> ⚠ Tableau p002-t300 : écart de total détecté", bornee)
                 self.assertIn("Chapeau introductif de la partie I avant les chapitres.", bornee)
                 self.assertIn("## Sous-sections", bornee)
                 self.assertIn("`/corpus/demo/demo-2026/texte/p002-y100.md`", bornee)
@@ -249,7 +276,7 @@ class TestServirTexteBorne(unittest.TestCase):
                     self.assertEqual(r.status, 200)
                     complet = r.read().decode("utf-8")
                 self.assertIn("# Partie I — Crédits", complet)
-                self.assertIn("Statut : `brut`", complet)
+                self.assertNotIn("Statut :", complet)
                 self.assertIn("Analyse détaillée des crédits du programme 107.", complet)
                 self.assertIn("Indicateurs de performance et résultats constatés.", complet)
                 self.assertNotIn("## Sous-sections", complet)
@@ -277,7 +304,9 @@ class TestServirTexteBorne(unittest.TestCase):
             self.assertIn("?complet=1", llms)
             self.assertIn("texte.vues.json", llms)
             self.assertIn("fil d'Ariane", llms)
-            self.assertIn("`brut`", llms)
+            self.assertIn("⚠", llms)
+            self.assertNotIn("`brut`", llms)
+            self.assertNotIn("`conforme`", llms)
 
 
 if __name__ == "__main__":

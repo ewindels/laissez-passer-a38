@@ -160,6 +160,7 @@ def build_site(entries, root, partiel=False):
     dist = os.path.join(root, "dist", "site")
     if not partiel:  # une génération complète repart de zéro : rien de périmé ne reste publié
         shutil.rmtree(dist, ignore_errors=True)
+        entries = [e for e in entries if depot.est_admis(root, e)]
     os.makedirs(dist, exist_ok=True)
     shutil.copytree(ASSETS, os.path.join(dist, "assets"), dirs_exist_ok=True)
     series = site_series.charger(root)
@@ -208,10 +209,10 @@ def build_site(entries, root, partiel=False):
     with open(os.path.join(dist, "index.html"), "w") as f:
         f.write(_layout("Accueil", index, 0, chemin=""))
     _ecrire_a_propos(dist)
-    for fn in ("catalogue.json", "etat-corpus.jsonl"):
-        p = os.path.join(root, fn)
-        if os.path.exists(p):
-            shutil.copyfile(p, os.path.join(dist, fn))
+    depot.ecrire_catalogue_public(root, os.path.join(dist, "catalogue.json"), entries=entries)
+    etat_p = os.path.join(root, "etat-corpus.jsonl")
+    if os.path.exists(etat_p):
+        shutil.copyfile(etat_p, os.path.join(dist, "etat-corpus.jsonl"))
     _write_llms_txt(dist, root, entries)
     _ecrire_robots(dist, site_series.pages_entites(series["series"]))
     casses = site_series.verifier_liens(dist, root, site_series.pages_entites(series["series"]),
@@ -282,7 +283,7 @@ def _write_llms_txt(dist, root, entries):
         "## Point d'entrée principal : `/recherche`",
         "Un seul endpoint HTTP, insensible aux accents et à la casse (`NFKD`), tolérant aux requêtes multi-mots (ET strict puis repli OR pondéré). Réponse Markdown courte par défaut, `&format=json` pour du JSON structuré, `&limite=N` (défaut 10, max 50).",
         "- Recherche unifiée (catalogue + clés de séries) : `GET /recherche?q=allegements+generaux`",
-        "- Filtrer le catalogue par statut, collection ou année : `GET /recherche?q=depenses+fiscales&statut=conforme,admis&collection=plf`",
+        "- Filtrer le catalogue par collection ou année : `GET /recherche?q=depenses+fiscales&collection=plf&annee=2026`",
         "- Chercher une clé dans une série (clé, intitulé courant et anciens intitulés) : `GET /recherche?serie=indicateurs-performance&q=P157`",
         "- Chercher en plein texte dans un document : `GET /recherche?doc=plf-2026-vm-t2&q=credit+impot+recherche`",
         "- Périmètre explicite : `&type=catalogue|series|texte|tout` ; réponse structurée : `&format=json`.",
@@ -290,7 +291,7 @@ def _write_llms_txt(dist, root, entries):
         "Parcours conseillé : partir de `/recherche`, puis suivre directement les liens retournés (`resume/<clé>.md`, `sommaire/racine.md`, `texte/<bloc-id>.md`, `tableaux/<id>.json`).",
         "",
         "## Lecture ciblée des séries (`/series/<serie>/`)",
-        "- `/series/<serie>/resume/<clé>.md` : l'entité en bref, une valeur par année et par colonne, avec sa source.",
+        "- `/series/<serie>/resume/<clé>.md` : l'entité en bref, une valeur par année et par colonne, avec sa source (signale par `⚠` les ruptures d'intitulé et les valeurs issues d'un tableau en écart non vérifié).",
         "- `/series/<serie>/entites/<clé>.json` : l'entité complète (champs, `etats`, `evaluations`, tous les `points` et leurs `source`/`cellule`). La clé s'écrit encodée (`encodeURIComponent` : `:` → `%3A`, `/` → `%2F`), ex. `/series/depenses-fiscales-par-impot/entites/impot%3Aimpot-sur-le-revenu%2Fdont-credit-d-impot.json`.",
         "- `/series/<serie>/points.parquet` : tous les points de la série en Parquet pour l'analyse (ex. DuckDB à distance).",
         "",
@@ -298,8 +299,8 @@ def _write_llms_txt(dist, root, entries):
     ] + [f"- `/series/{s}/`" for s in s_names] + [
         "",
         "## Lecture ciblée d'un document (`/corpus/<collection>/<doc-id>/`)",
-        "- `<doc>/sommaire/racine.md` puis `<doc>/sommaire/<id>.md` : plan du document par sections, avec statut (`conforme`, `admis`, `brut`).",
-        "- `<doc>/texte/<bloc-id>.md` : une section ou un tableau en Markdown, précédé d'un en-tête minimal (titre, page, fil d'Ariane, `statut` du document avec bandeau d'avertissement si `brut`). Pour une section parente dépassant 8 Ko qui possède des sous-sections, la vue par défaut est bornée (en-tête, chapeau et liste compacte des sous-sections avec liens directs) ; ajouter `?complet=1` pour lire le texte complet (index `texte.vues.json`).",
+        "- `<doc>/sommaire/racine.md` puis `<doc>/sommaire/<id>.md` : plan du document par sections.",
+        "- `<doc>/texte/<bloc-id>.md` : une section ou un tableau en Markdown, précédé d'un en-tête minimal (titre, page, fil d'Ariane) et d'éventuels bandeaux `⚠` localisés si un tableau ou une page présente un écart résiduel. Pour une section parente dépassant 8 Ko qui possède des sous-sections, la vue par défaut est bornée (en-tête, chapeau et liste compacte des sous-sections avec liens directs) ; ajouter `?complet=1` pour lire le texte complet (index `texte.vues.json`).",
         "- `<doc>/tableaux/<id>.json` : un tableau en données structurées (grille, `rangees`, `colonnes_chemins`, `calculs`, `famille`).",
         "- `<doc>/document.json` : métadonnées, provenance et résultats de contrôles ; `<doc>/blocs.jsonl` : source canonique bloc par bloc.",
         "- `/corpus/<collection>/observations.parquet` et `datapackage.json` : toutes les observations tabulaires de la collection (Frictionless).",

@@ -140,7 +140,7 @@ class TestWritePackageBuild(unittest.TestCase):
                 d = os.path.join(tmp, "corpus", "demo", doc_id)
                 os.makedirs(d)
                 with open(os.path.join(d, "document.json"), "w") as f:
-                    json.dump({"verification": {"statut": "conforme", "controles": []}}, f)
+                    json.dump({"verification": {"statut": "admis", "controles": []}}, f)
 
             def faux_build_one(entry, sans_cache=False, verifier_seul=frozenset()):
                 return {"id": entry["id"], "blocs": 1, "enregistrements": 0, "warnings": [],
@@ -201,7 +201,7 @@ class TestBuildIncremental(unittest.TestCase):
             d = os.path.join(tmp, "corpus", entry["collection"], entry["id"])
             os.makedirs(d, exist_ok=True)
             with open(os.path.join(d, "document.json"), "w") as f:
-                json.dump({"verification": {"statut": "conforme", "controles": []}}, f)
+                json.dump({"verification": {"statut": "admis", "controles": []}}, f)
             with open(os.path.join(d, "blocs.jsonl"), "w") as f:
                 f.write('{"id":"p001-y010","page":1,"type":"paragraphe","texte":"ok","bbox":[0,0,10,10]}\n')
             with open(os.path.join(d, "controles.json"), "w") as f:

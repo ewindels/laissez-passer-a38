@@ -57,7 +57,7 @@ Tu la fais toi-même, sans agent : **une vingtaine de pages par famille de docum
 .venv/bin/python -m lpa38 diff-corpus --publie <doc-id>…
 ```
 
-Seulement les documents revus (et ceux d'une passe touchée : `--passe <nom>`), jamais `build` sans argument : le build complet ne se fait qu'avant publication, à la demande de l'humain. Sur plus d'une trentaine de documents, lance `build` en arrière-plan et relis `diff-corpus <doc-id>… --groupes` (barrière : aucune régression des contrôles ; puis chaque sorte de changement). Tous les documents doivent finir `conforme` ou `admis` (sinon explique pourquoi).
+Seulement les documents revus (et ceux d'une passe touchée : `--passe <nom>`), jamais `build` sans argument : le build complet ne se fait qu'avant publication, à la demande de l'humain. Sur plus d'une trentaine de documents, lance `build` en arrière-plan et relis `diff-corpus <doc-id>… --groupes` (barrière : aucune régression des contrôles ; puis chaque sorte de changement). Tous les documents doivent finir `admis` (sinon explique pourquoi).
 
 ## 6. Les réponses de l'humain
 

@@ -141,7 +141,7 @@ Une adresse géométrique reste stable même si le parseur fusionne ou découpe 
     "outils": ["pymupdf 2.2"]
   },
   "verification": {
-    "statut": "conforme",
+    "statut": "admis",
     "controles": [
       { "nom": "couverture-texte", "resultat": "ok", "detail": "99,7 % des caractères du PDF retrouvés dans les blocs" },
       { "nom": "pagination", "resultat": "ok" }
@@ -155,7 +155,7 @@ Une adresse géométrique reste stable même si le parseur fusionne ou découpe 
 ```
 
 - **`reutilisation.regime`** : `information-publique` (CRPA art. L321-1 et s., texte intégral), `sous-licence` (licence libre indiquée, texte intégral), `cite-seulement` (document protégé : métadonnées et courts extraits uniquement).
-- **`verification.statut`** : `brut` (au moins un contrôle au-dessus de son seuil), `admis` (avertissements sous leurs seuils, publiable), `conforme` (tous les contrôles passent).
+- **`verification.statut`** : statut interne d'atelier uniquement (`admis` : passe la porte de publication, publiable ; `brut` : défaut global au-dessus des seuils, bloqué en atelier). Il n'est pas exposé dans l'API HTTP publique (`catalogue.json`, `sommaire/racine.md`, `texte/<bloc-id>.md`, `/recherche`), où seuls les documents `admis` sont publiés avec des bandeaux `⚠` localisés sur les tableaux ou pages en écart résiduel.
 - **`liens`** : éditions précédente et suivante dans `corpus/`, calculés par la passe de collection.
 - **`a_completer`** : champs de provenance manquants, repris du catalogue.
 
@@ -190,7 +190,7 @@ emetteur: gouvernement
 millesime: 2026
 source: https://www.budget.gouv.fr/….pdf
 sha256: …
-statut: conforme
+statut: admis
 ---
 
 <!-- page 61 -->
@@ -300,7 +300,7 @@ Les 8 séries et leurs 6 référentiels sont détaillés dans [docs/collections.
 
 ## 10. Contrôles automatiques
 
-Un document est `conforme` si tous les contrôles passent, `admis` si ses avertissements restent strictement sous leurs seuils (`lpa38/admission.py`), `brut` sinon.
+Un document est `admis` si tous ses contrôles bloquants passent ou restent strictement sous leurs seuils (`lpa38/admission.py`), `brut` sinon (bloqué en atelier, exclu de la publication). Les défauts localisés sur un document `admis` (`totaux-tableaux`, `en-tete-tableaux`, page sous 98 % de couverture) s'affichent par un bandeau `⚠` directement dans `texte/<bloc-id>.md` ; les points de `series/` issus d'un tableau en écart non corrigé (`totaux-tableaux` ou `coherence-credits`) sont marqués `non_verifie: true` avec un bandeau `⚠` dans `resume/<clé>.md`.
 
 | Contrôle | Ce qu'il vérifie | Seuil d'admission |
 | --- | --- | --- |

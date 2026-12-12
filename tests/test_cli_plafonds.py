@@ -32,7 +32,7 @@ def _make_doc(root, doc_id, *, blocks=None, tables=None, controles=None, verific
     with open(os.path.join(d, "controles.json"), "w") as f:
         json.dump(controles or {"couverture_par_page": [], "totaux": []}, f)
     with open(os.path.join(d, "document.json"), "w") as f:
-        json.dump({"id": doc_id, "provenance": {"pages": 1}, "verification": verification or {"statut": "conforme", "controles": []}}, f)
+        json.dump({"id": doc_id, "provenance": {"pages": 1}, "verification": verification or {"statut": "admis", "controles": []}}, f)
     return {"id": doc_id, "collection": col, "fichier_local": "dummy.pdf"}
 
 
@@ -142,7 +142,7 @@ class TestResumeStatutsEtTotaux(unittest.TestCase):
                 "mesure": {"defauts": 2, "base": 10, "seuil": 0.01},
             }],
         }
-        verif_ok = {"statut": "conforme", "controles": [{"nom": "totaux-tableaux", "resultat": "ok", "detail": "ok"}]}
+        verif_ok = {"statut": "admis", "controles": [{"nom": "totaux-tableaux", "resultat": "ok", "detail": "ok"}]}
         verif_admis = {"statut": "admis", "controles": [{"nom": "totaux-tableaux", "resultat": "ok", "detail": "ok"}]}
         docs = [
             _make_doc(self.root, "demo-2024", verification=verif_ok),
@@ -162,7 +162,7 @@ class TestResumeStatutsEtTotaux(unittest.TestCase):
             _, out = _capture(cli.main, ["resume"])
             _, out_json = _capture(cli.main, ["resume", "--json"])
 
-        self.assertIn("Corpus (4 documents) : conforme 1 · admis 1 · brut 1 · non-construit 1", out)
+        self.assertIn("Corpus (4 documents) : admis 2 · brut 1 · non-construit 1", out)
         self.assertIn("brut (1) : demo-2026", out)
         self.assertIn("non-construit (1) : demo-2027", out)
         data = json.loads(out_json)
@@ -296,8 +296,8 @@ class TestDiffCorpusBarriereEtGroupes(unittest.TestCase):
         self.root = self.tmp.name
         tot = lambda n, statut: {"statut": statut, "controles": [
             {"nom": "totaux-tableaux", "resultat": "avertissement" if n else "ok", "mesure": {"defauts": n, "base": 100}}]}
-        es = [self._doc("a-2020", "plf/a", tot(1, "admis"), tot(0, "conforme")),
-              self._doc("b-2020", "plf/b", tot(0, "conforme"), tot(3, "brut"))]
+        es = [self._doc("a-2020", "plf/a", tot(1, "admis"), tot(0, "admis")),
+              self._doc("b-2020", "plf/b", tot(0, "admis"), tot(3, "brut"))]
         with open(os.path.join(self.root, "catalogue.json"), "w") as f:
             json.dump({"documents": es}, f)
 
@@ -308,7 +308,7 @@ class TestDiffCorpusBarriereEtGroupes(unittest.TestCase):
         with mock.patch.object(cli, "ROOT", self.root):
             rc, out = _capture(cli.main, ["diff-corpus", "a-2020", "b-2020", "--groupes"])
         self.assertEqual(rc, 1)
-        self.assertIn("1 × statut conforme -> brut — 1 document(s), 1 collection(s)", out)
+        self.assertIn("1 × statut admis -> brut — 1 document(s), 1 collection(s)", out)
         self.assertIn("1 × totaux-tableaux — 1 document(s)", out.split("Améliorations")[1])
         # le même changement dans deux collections : un seul groupe, un exemple par collection
         self.assertIn("2 × type : paragraphe -> titre — 2 document(s), 2 collection(s)", out)
@@ -320,7 +320,7 @@ class TestDiffCorpusBarriereEtGroupes(unittest.TestCase):
         with mock.patch.object(cli, "ROOT", self.root):
             rc, out = _capture(cli.main, ["diff-corpus", "a-2020"])
         self.assertEqual(rc, 0)
-        self.assertIn("✓ amélioration : statut : admis -> conforme", out)
+        self.assertIn("✓ amélioration : totaux-tableaux : 1 -> 0 défaut(s)", out)
         self.assertIn("~ p001-y010 type : paragraphe -> titre", out)
 
 

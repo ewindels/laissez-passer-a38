@@ -69,6 +69,42 @@ def lignes_pdf(entry, root):
                 for i, p in enumerate(doc)}
 
 
+def avertissements_localises(blocks, coverage, tot_ecarts, entetes_defauts):
+    """Construit `(par_tableau, par_page)` des bandeaux `⚠` localisés pour `texte/<bloc-id>.md`.
+
+    - `totaux-tableaux` (écarts non reconnus) et `en-tete-tableaux` : rattachés au `tableau_id` ;
+    - `couverture-texte` (< 98 % sur une page) : rattaché au numéro de `page`.
+    """
+    pages_tab = {b["id"]: b["page"] for b in blocks if b["type"] == "tableau"}
+    par_tableau = {}
+    par_tot = {}
+    for e in tot_ecarts:
+        if not e.get("reconnu"):
+            par_tot.setdefault(e["tableau"], []).append(e)
+    for tid, es in par_tot.items():
+        e = es[0]
+        p = pages_tab.get(tid, "?")
+        somme_s = f"{e['somme']:g}"
+        detail = (f"ligne {e['ligne']} col. {e['colonne']} : {e['total']} imprimé, {somme_s} calculé"
+                  if len(es) == 1 else
+                  f"{len(es)} écarts, dont ligne {e['ligne']} col. {e['colonne']} : {e['total']} imprimé, {somme_s} calculé")
+        par_tableau.setdefault(tid, []).append(
+            f"⚠ Tableau {tid} : écart de total détecté ({detail}) — vérifier sur le PDF source (p. {p})."
+        )
+    for tid in entetes_defauts:
+        p = pages_tab.get(tid, "?")
+        par_tableau.setdefault(tid, []).append(
+            f"⚠ Tableau {tid} : en-tête probablement lu dans une rangée de données — vérifier sur le PDF source (p. {p})."
+        )
+    par_page = {}
+    for c in coverage:
+        if c.get("caracteres") and c["manquants"] / c["caracteres"] > 0.02:
+            par_page[c["page"]] = (
+                f"⚠ Page {c['page']} : {c['manquants']} caractère(s) manquant(s) par rapport au PDF source."
+            )
+    return par_tableau, par_page
+
+
 def verifier(entry, root, lignes=None):
     """Contrôle un document déjà produit dans `corpus/`. Rend (`document.json`, blocs, enregistrements,
     avertissements : ceux de la lecture, puis les corrections non appliquées et les signalements sans cible)."""
@@ -123,7 +159,7 @@ def verifier(entry, root, lignes=None):
     checks.append(tot_check)
     titres_check, titres_mesure = controles.intertitres_numerotes(blocks)
     checks.append(titres_check)
-    entetes_check, entetes_mesure = controles.en_tete_tableaux(blocks)
+    entetes_check, entetes_mesure, entetes_defauts = controles.en_tete_tableaux(blocks)
     checks.append(entetes_check)
     details_parseur, mesures_parseur = {}, {}
     # contrôles de forme non bloquants (`admission.NON_BLOQUANTS`) : leurs cas vont dans `controles.json`
@@ -160,10 +196,12 @@ def verifier(entry, root, lignes=None):
     with open(os.path.join(out, "controles.json"), "w") as f:
         json.dump({"couverture_par_page": coverage, "couverture_finale": prod["couverture_finale"],
                    "avertissements": warnings, "corrections": corr_res, "coquilles": coq, "totaux": tot_ecarts,
+                   "en_tete_tableaux": entetes_defauts,
                    "continuite": {}, "rapprochements": {},  # passe de collection
                    **details_parseur, "signalements": sig_res, "regles": prod["regles"]},
                   f, ensure_ascii=False, indent=1)
-    reecrire_entete(out, meta)
+    par_tableau, par_page = avertissements_localises(blocks, coverage, tot_ecarts, entetes_defauts)
+    reecrire_entete(out, meta, avertissements=(blocks, par_tableau, par_page))
     return meta, blocks, records, warnings + [
         f"correction {r['id']} ({r['cible']} {r['champ']}) : {r['etat']}" for r in stale] + [
         f"signalement {r['id']} ({r.get('etiquette')}) : cible introuvable" for r in sig_lost]

@@ -283,6 +283,45 @@ def constructeurs():
     }
 
 
+def ecarts_tableaux_doc(out_dir):
+    """Ensemble des `tableau_id` d'un document ayant au moins un écart non reconnu dans `totaux-tableaux`
+    ou `coherence-credits` (`controles.json`)."""
+    p = os.path.join(out_dir, "controles.json")
+    if not os.path.isfile(p):
+        return set()
+    with open(p) as f:
+        ctrl = json.load(f)
+    bad = {e["tableau"] for e in ctrl.get("totaux") or () if not e.get("reconnu") and e.get("tableau")}
+    bad |= {e["id"] for e in ctrl.get("coherence-credits") or () if not e.get("reconnu") and e.get("id")}
+    return bad
+
+
+def tableaux_en_ecart(cat, doc_dir):
+    """Ensemble `{(doc_id, tableau_id)}` des tableaux en écart non corrigé dans le corpus."""
+    out = set()
+    for doc_id, entry in cat.items():
+        for tid in ecarts_tableaux_doc(doc_dir(entry)):
+            out.add((doc_id, tid))
+    return out
+
+
+def marquer_non_verifies(points, ecarts):
+    """Marque `non_verifie: True` tout point issu d'un tableau présent dans `ecarts` (`{(edition, tableau_id)}`).
+    Rend le nombre de points marqués."""
+    if not ecarts:
+        return 0
+    n = 0
+    for p in points:
+        ed = p.get("edition")
+        tid = (p.get("cellule") or {}).get("tableau")
+        if not tid and isinstance(p.get("source"), str) and "#" in p["source"]:
+            tid = p["source"].split("#", 1)[1]
+        if ed and tid and (ed, tid) in ecarts:
+            p["non_verifie"] = True
+            n += 1
+    return n
+
+
 def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     """Recalcule toutes les séries dans `series/`, ou seulement `serie` (et son groupe pour les dépenses
     fiscales). Rend `(messages, anomalies)`."""
@@ -296,12 +335,14 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     from . import recettes_fiscales as rf
 
     messages, anomalies = [], []
+    ecarts_tabs = tableaux_en_ecart(cat, doc_dir)
     iref = ind.charger_referentiel(root)
     cle_mission = ind.cle_mission(iref)
     if serie is None or serie in SERIES[:5]:
         eds = df.charger(cat, doc_dir, load_output)
         ref = referentiel(root, df.REFERENTIEL, df.LISTES)
         mesures, points, etats, anomalies = df.construire(eds, ref, cle_mission)
+        marquer_non_verifies(points, ecarts_tabs)
         sans_objet = df.reconnaitre(anomalies, ref)
         for e in eds:
             e["path"] = doc_dir(cat[e["id"]])
@@ -321,6 +362,7 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
             messages.append("  écarts reconnus sans objet (à retirer du référentiel) : "
                             + ", ".join(" ".join(str(x) for x in k) for k in sans_objet))
         for nom_s, (ents, pts, an, meta) in aggr.items():
+            marquer_non_verifies(pts, ecarts_tabs)
             d = ind.ecrire(root, nom_s, ents, pts, meta)
             ouv = Counter(a["type"] for a in an if not a.get("reconnu"))
             messages.append(
@@ -347,6 +389,7 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
             continue
         s_ref = referentiel(root, mod.REFERENTIEL, mod.LISTES)
         s_ents, s_pts, s_etats, s_an, s_meta = construire(s_eds, s_ref)
+        marquer_non_verifies(s_pts, ecarts_tabs)
         s_sans = mod.reconnaitre(s_an, s_ref)
         s_out = mod.ecrire(root, s_ents, s_pts, s_etats, s_meta)
         ouv = Counter(x["type"] for x in s_an if not x.get("reconnu") and x["type"] != "revision-forte")

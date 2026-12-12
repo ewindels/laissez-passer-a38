@@ -46,12 +46,12 @@ def _rangees(rs):
 
 
 def statuts(cat, doc_dir, as_json=False):
-    """Bilan léger des statuts du corpus (`conforme`, `admis`, `brut`, `non-construit`) et liste des `brut`."""
+    """Bilan léger des statuts du corpus (`admis`, `brut`, `non-construit`) et liste des `brut`."""
     par = collections.defaultdict(list)
     for i, e in cat.items():
         v = _verification(doc_dir(e))
         par[v["statut"] if v else "non-construit"].append(i)
-    ordre = [s for s in ("conforme", "admis", "brut", "non-construit") if par.get(s)]
+    ordre = [s for s in ("admis", "brut", "non-construit") if par.get(s)]
     ordre += sorted(s for s in par if s not in ordre)
     if as_json:
         print(json.dumps({"total": len(cat), "statuts": {s: sorted(par[s]) for s in ordre}},

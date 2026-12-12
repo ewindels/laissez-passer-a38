@@ -286,14 +286,14 @@ def en_tete_donnees(t):
 
 def en_tete_tableaux(blocks):
     """Contrôle `en-tete-tableaux` : l'en-tête d'un tableau n'est pas une rangée de données
-    (`en_tete_donnees`). Rend (contrôle, (défauts, tableaux))."""
+    (`en_tete_donnees`). Rend (contrôle, (défauts, tableaux), ids_defauts)."""
     tables = [b for b in blocks if b["type"] == "tableau"]
     defauts = [b["id"] for b in tables if en_tete_donnees(b["tableau"])]
     detail = (f"{len(tables)} tableaux ; " +
               (f"{len(defauts)} en-tête(s) lu(s) dans une rangée de données : {defauts[:12]}"
                + (" …" if len(defauts) > 12 else "") if defauts else "aucun en-tête lu dans une rangée de données"))
     return ({"nom": "en-tete-tableaux", "resultat": "avertissement" if defauts else "ok", "detail": detail},
-            (len(defauts), len(tables)))
+            (len(defauts), len(tables)), defauts)
 
 
 # Contrôles de forme non bloquants (`admission.NON_BLOQUANTS`) : ils comptent leurs cas et en listent le

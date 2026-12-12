@@ -337,9 +337,9 @@ class TestReglesCollectionsEtFrontmatter(unittest.TestCase):
             "verification": {"statut": "brut"},
         }
         md, _ = markdown.render_markdown(meta, [{"id": "p001-y010", "page": 1, "type": "paragraphe", "texte": "statut: intact"}])
-        meta["verification"]["statut"] = "conforme"
+        meta["verification"]["statut"] = "admis"
         updated = markdown.update_frontmatter(md, meta)
-        self.assertIn('statut: "conforme"', updated)
+        self.assertIn('statut: "admis"', updated)
         self.assertIn("statut: intact", updated)
         self.assertEqual(updated, markdown.render_markdown(meta, [{"id": "p001-y010", "page": 1, "type": "paragraphe", "texte": "statut: intact"}])[0])
 

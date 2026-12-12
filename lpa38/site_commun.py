@@ -4,7 +4,7 @@ import html
 import os
 import re
 
-STATUTS = {"brut": "Brut", "admis": "Admis", "conforme": "Conforme"}
+STATUTS = {"brut": "Brut", "admis": "Admis"}
 HREF = re.compile(r'(?:href|src)="([^"]+)"')
 ID = re.compile(r'\bid="([^"]+)"')
 

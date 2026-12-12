@@ -206,21 +206,45 @@ def _mirror_local(src, dst):
     shutil.copytree(src, dst)
 
 
+def est_admis(root, entry):
+    """Vrai si le document est construit et passe la porte de publication (`admis`)."""
+    mp = os.path.join(root, "corpus", entry["collection"], entry["id"], "document.json")
+    return os.path.isfile(mp) and json.load(open(mp)).get("verification", {}).get("statut") == "admis"
+
+
+def exclusions_brut(root, cat):
+    """Arguments `--exclude` pour `rclone sync` sur `corpus/` : écarte tout document non `admis`."""
+    return [arg for e in sorted(cat.values(), key=lambda x: (x["collection"], x["id"]))
+            if not est_admis(root, e) for arg in ("--exclude", f"{e['collection']}/{e['id']}/**")]
+
+
+def ecrire_catalogue_public(root, dst, entries=None):
+    """Écrit le `catalogue.json` public à `dst` : uniquement les documents `admis`, sans champ `statut`."""
+    from . import outils
+    src = os.path.join(root, "catalogue.json")
+    cat = json.load(open(src)) if os.path.isfile(src) else {"documents": list(entries or ())}
+    cat["documents"] = [{k: v for k, v in e.items() if k != "statut"}
+                        for e in cat.get("documents", ()) if est_admis(root, e)]
+    os.makedirs(os.path.dirname(dst), exist_ok=True)
+    with open(dst, "w") as f:
+        f.write(outils.dump_catalogue(cat))
+    return len(cat["documents"])
+
+
 def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, dry_run=False):
-    """Publie sur R2 (deltas par empreinte), met à jour `.cache/ref/`, `catalogue.json` et `etat-corpus.jsonl`."""
+    """Publie sur R2 (deltas par empreinte, uniquement les documents `admis`), met à jour `.cache/ref/`
+    et `etat-corpus.jsonl`."""
     main = main_root(root)
     ref = ref_root(root)
-    if not dry_run:
-        from . import outils
-        outils.maj_statuts_catalogue(root)
     if build_site_fn and not local_only:
         build_site_fn()
     if not local_only:
         flags = ["--checksum"] + (["--dry-run"] if dry_run else [])
+        excl_corpus = exclusions_brut(root, cat)
         bilans = []
         uploads = [
             (os.path.join(main, "archive"), f"{remote}/archive", ["--exclude", "**/.env", "--exclude", "**/.DS_Store"]),
-            (os.path.join(root, "corpus"), f"{remote}/corpus", []),
+            (os.path.join(root, "corpus"), f"{remote}/corpus", excl_corpus),
             (os.path.join(root, "series"), f"{remote}/series", []),
             (os.path.join(root, "dist", "site"), remote,
              ["--exclude", "archive/**", "--exclude", "corpus/**", "--exclude", "series/**"]),

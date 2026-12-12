@@ -152,14 +152,15 @@ def index(serie, entites, titres):
 
 
 def _valeur(p):
+    suffixe = " ⚠" if p.get("non_verifie") else ""
     if p.get("etat") not in (None, "chiffre"):
-        return p.get("brut") or p["etat"]
+        return (p.get("brut") or p["etat"]) + suffixe
     v = p.get("valeur")
     if isinstance(v, float) and v.is_integer() and abs(v) > 999:
         v = int(v)
     if isinstance(v, int):
-        return f"{v:,}".replace(",", " ")
-    return str(v).replace(".", ",") if v is not None else (p.get("brut") or "")
+        return f"{v:,}".replace(",", " ") + suffixe
+    return (str(v).replace(".", ",") if v is not None else (p.get("brut") or "")) + suffixe
 
 
 def _colonne(p, dims):
@@ -273,11 +274,18 @@ def resume(serie, e, points):
     unites = {p.get("unite") for p in points if p.get("unite")}
     lignes = [f"# {_intitule(e)}", ""]
     ruptures = detecter_ruptures_intitule(e)
-    if ruptures:
+    nv_sources = sorted({p["source"] for p in points if p.get("non_verifie") and p.get("source")})
+    if ruptures or nv_sources:
         for r in ruptures:
             lignes.append(
                 f"> ⚠ Rupture d'intitulé détectée entre {r['de']} et {r['a']} : "
                 f"« {r['avant']} » ({r['periode_avant']}) → « {r['apres']} » ({r['periode_apres']})."
+            )
+        if nv_sources:
+            extrait = ", ".join(f"`{s}`" for s in nv_sources[:5]) + ("…" if len(nv_sources) > 5 else "")
+            lignes.append(
+                f"> ⚠ Données non vérifiées : {len(nv_sources)} tableau(x) source en écart non corrigé "
+                f"(`totaux-tableaux` ou `coherence-credits`) : {extrait} — vérifier sur le PDF source."
             )
         lignes.append("")
     lignes.append(f"- Clé : `{e['cle']}` (série {serie}) ; éditions : {_periode(e)}")

@@ -171,7 +171,9 @@ def collections(root):
     par = defaultdict(list)
     for e in cat:
         p = os.path.join(root, "corpus", e["collection"], e["id"], "document.json")
-        par[e["collection"]].append((e, json.load(open(p)) if os.path.exists(p) else None))
+        meta = json.load(open(p)) if os.path.exists(p) else None
+        if meta and meta.get("verification", {}).get("statut") == "admis":
+            par[e["collection"]].append((e, meta))
     for v in par.values():
         v.sort(key=lambda x: x[0].get("millesime") or 0)
     return dict(sorted(par.items()))

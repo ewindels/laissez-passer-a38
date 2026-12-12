@@ -23,7 +23,7 @@ Tu orchestres l'entrée d'un document, d'une collection ou de plusieurs collecti
 - **Première édition d'une collection** : ajoute l'entrée dans `catalogue.json` sur le modèle d'une collection de la même famille (même `parseur`, ex. une PAP pour une autre PAP), puis lance `lpa38 ingerer <doc-id>`. Un éventuel parseur dédié se fait dans une session à part.
 - **Plusieurs collections** : ajoute la première édition de chaque collection nouvelle, puis donne tous les identifiants à un seul `ingerer` en arrière-plan. Au-delà d'une centaine de PDF neufs, préviens l'humain : la première détection des tableaux prend environ une nuit, une fois pour toutes.
 
-Si tous les documents finissent `conforme` ou `admis`, passe directement à l'étape 4.
+Si tous les documents finissent `admis`, passe directement à l'étape 4.
 
 ## 3. Seulement pour les documents `brut` : les `metteur-au-point`
 

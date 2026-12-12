@@ -41,7 +41,7 @@ class PageDocument(unittest.TestCase):
             os.makedirs(out)
             meta = {"id": "doc-a", "collection": "demo", "titre": "Document A", "emetteur": "État",
                     "provenance": {"pages": 2, "sha256": "0" * 64, "octets": 10},
-                    "verification": {"statut": "conforme", "controles": []},
+                    "verification": {"statut": "admis", "controles": []},
                     "reutilisation": {"regime": "libre", "licence": "LO"},
                     "extraction": {"parseur": "p", "version": "1", "outils": []}}
             json.dump(meta, open(os.path.join(out, "document.json"), "w"))

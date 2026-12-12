@@ -54,7 +54,7 @@ def _serveur_local(root):
 
 
 def _creer_fixture(root):
-    """Construit un mini-dépôt avec catalogue, séries et deux documents (conforme + brut)."""
+    """Construit un mini-dépôt avec catalogue, séries et deux documents."""
     catalogue = {
         "documents": [
             {
@@ -64,7 +64,6 @@ def _creer_fixture(root):
                 "sous_titre": "Allègements généraux et crédits d'impôt",
                 "emetteur": "gouvernement",
                 "millesime": 2026,
-                "statut": "admis",
             },
             {
                 "id": "plf-2025-vm-t2",
@@ -73,7 +72,6 @@ def _creer_fixture(root):
                 "sous_titre": "Annexe au PLF 2025",
                 "emetteur": "gouvernement",
                 "millesime": 2025,
-                "statut": "conforme",
             },
             {
                 "id": "plr-2024-rap-justice",
@@ -82,7 +80,6 @@ def _creer_fixture(root):
                 "sous_titre": "Annexe au PLR 2024",
                 "emetteur": "gouvernement",
                 "millesime": 2024,
-                "statut": "brut",
             },
         ]
     }
@@ -171,7 +168,7 @@ def _creer_fixture(root):
     plages_d1 = {}
     md_d1, sections_d1 = markdown.render_markdown(meta_d1, blocs_d1, plages=plages_d1)
     vues_d1 = markdown.vues_texte(
-        "/corpus/plf/voies-et-moyens-t2/plf-2026-vm-t2", meta_d1["titre"], md_d1, sections_d1, [], statut="admis"
+        "/corpus/plf/voies-et-moyens-t2/plf-2026-vm-t2", meta_d1["titre"], md_d1, sections_d1, []
     )
     with open(os.path.join(d1, "document.json"), "w", encoding="utf-8") as f:
         json.dump(meta_d1, f, ensure_ascii=False)
@@ -243,24 +240,23 @@ class TestRechercheUnitaire(unittest.TestCase):
             self.assertEqual(ct, "text/plain; charset=utf-8")
             self.assertIn("Repli OR", md_body.decode("utf-8"))
 
-    def test_catalogue_filtres_statut_collection_annee(self):
+    def test_catalogue_filtres_collection_annee(self):
         with tempfile.TemporaryDirectory() as root:
             _creer_fixture(root)
-
-            # Filtre statut=conforme,admis exclut le document brut et infère le périmètre catalogue
-            st, _, body = recherche.executer_recherche(root, "q=annexe&statut=conforme,admis&format=json")
-            self.assertEqual(st, 200)
-            data = json.loads(body.decode("utf-8"))
-            self.assertEqual(data["perimetre"], "catalogue")
-            self.assertNotIn("series", data)
-            ids = [r["id"] for r in data["catalogue"]["resultats"]]
-            self.assertEqual(ids, ["plf-2025-vm-t2"])
 
             # Filtre collection préfixe + annee sans q (listage filtré)
             st, _, body = recherche.executer_recherche(root, "collection=plf&annee=2026&format=json")
             self.assertEqual(st, 200)
             data = json.loads(body.decode("utf-8"))
+            self.assertEqual(data["perimetre"], "catalogue")
+            self.assertNotIn("series", data)
             self.assertEqual([r["id"] for r in data["catalogue"]["resultats"]], ["plf-2026-vm-t2"])
+            self.assertNotIn("statut", data["catalogue"]["resultats"][0])
+
+            # Recherche catalogue ne retourne ni champ ni filtre statut
+            st, _, md_body = recherche.executer_recherche(root, "collection=plf&annee=2026")
+            self.assertEqual(st, 200)
+            self.assertNotIn("statut", md_body.decode("utf-8").lower())
 
     def test_series_cle_intitule_et_anciens_intitules(self):
         with tempfile.TemporaryDirectory() as root:
@@ -290,7 +286,7 @@ class TestRechercheUnitaire(unittest.TestCase):
             self.assertEqual(st, 404)
             self.assertIn("indicateurs-performance", body.decode("utf-8"))
 
-    def test_plein_texte_intra_document_vues_et_brut(self):
+    def test_plein_texte_intra_document_vues_et_repli(self):
         with tempfile.TemporaryDirectory() as root:
             _creer_fixture(root)
 
@@ -300,8 +296,8 @@ class TestRechercheUnitaire(unittest.TestCase):
             data = json.loads(body.decode("utf-8"))
             self.assertEqual(data["perimetre"], "texte")
             tx = data["texte"]
-            self.assertEqual(tx["statut"], "admis")
-            self.assertFalse(tx["avertissement_brut"])
+            self.assertNotIn("statut", tx)
+            self.assertNotIn("avertissement_brut", tx)
             self.assertEqual(tx["resultats"][0]["bloc_id"], "p002-y100")
             self.assertEqual(tx["resultats"][0]["page"], 2)
             self.assertIn("dépenses de R&D", tx["resultats"][0]["extrait"])
@@ -311,12 +307,12 @@ class TestRechercheUnitaire(unittest.TestCase):
                 "/corpus/plf/voies-et-moyens-t2/plf-2026-vm-t2/texte/p002-y100.md",
             )
 
-            # Document brut avec repli blocs.jsonl -> avertissement brut présent en Markdown
+            # Repli blocs.jsonl sans champ statut ni bandeau brut
             st, _, md_body = recherche.executer_recherche(root, "doc=plr-2024-rap-justice&q=maisons+arret")
             self.assertEqual(st, 200)
             md = md_body.decode("utf-8")
-            self.assertIn("Statut : `brut`", md)
-            self.assertIn("> **Avertissement :**", md)
+            self.assertNotIn("Statut :", md)
+            self.assertNotIn("> **Avertissement :**", md)
             self.assertIn("`p012-y100`", md)
             self.assertIn("p. 12", md)
             self.assertIn("/corpus/plr/rap-justice/plr-2024-rap-justice/texte/p012-y100.md", md)
@@ -385,7 +381,7 @@ class TestRechercheHTTP(unittest.TestCase):
             self.assertIn("/recherche", llms)
             self.assertIn("GET /recherche?q=allegements+generaux", llms)
             self.assertIn("GET /recherche?serie=indicateurs-performance&q=P157", llms)
-            self.assertIn("&statut=conforme,admis", llms)
+            self.assertNotIn("&statut=", llms)
             self.assertIn("&format=json", llms)
             self.assertNotIn("cles/racine.md", llms)
 
