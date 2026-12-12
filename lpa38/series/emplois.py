@@ -199,7 +199,8 @@ def construire(eds, ref, root=None):
                     "intitules": intitules})
     meta = {"etats_points": series.etats_points(points),
             "controles": dict(Counter(a["type"] for a in anomalies)),
-            "editions": sorted({p["edition"] for p in points})}
+            "editions": [{"id": ed_id, "millesime": mil}
+                         for mil, ed_id in sorted({(p["millesime"], p["edition"]) for p in points})]}
     return out, points, [], anomalies, meta
 
 
