@@ -483,7 +483,7 @@ def split_stacked(t, rows, body_lines, page=None, right=None):
             out += split
         elif len(chunk) == 1:
             nr = _unmerge_numbers(chunk[0], lines, cols, page)
-            if extended and lines:
+            if extended and lines and not any(c[0] < cols[-2] - 1 and c[2] > cols[-2] + 1 and min(c[3], ys[j]) - max(c[1], ys[i]) > 1 for c in cells):
                 last = sorted((l for l in lines if cols[-2] - 1 <= mid_x(l) <= cols[-1] + 2),
                               key=lambda l: (round(l["bbox"][1]), l["bbox"][0]))
                 if last:
