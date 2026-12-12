@@ -17,12 +17,12 @@ INCLUS, RATIO = re.compile(r"(?i)\(\s*inclus(?:es?)?\b"), re.compile(r"(?i)\ben 
 TOTAL_CAT = re.compile(r"(?i)^(?:sous(?:\s*[-–—]\s*|\s+)|s/)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
 SOUS_TOTAL = re.compile(r"(?i)^(sous(?:\s*[-–—]\s*|\s+)|s/)tota(l|ux)")
 REFERENCE = re.compile(r"(?:LFI|LFR|PLF)\b")
-FORMULE = re.compile(r"\[\d+\](?:\s*\+\s*\[\d+\])+")
-REPERE = re.compile(r"\[(\d+)\]")
+FORMULE, REPERE = re.compile(r"\[\d+\](?:\s*\+\s*\[\d+\])+"), re.compile(r"\[(\d+)\]")
 ECART = re.compile(r"(?i)\b[ée]carts?\b")  # un total d'écarts n'est pas une somme
 NIVEAUX = {"sous-totaux-implicites", "paires", "niveau-imprime", "nomenclature-a-niveaux-complets"}  # repli d'une colonne
 TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
 PLAGE_ANNEES, ANNEE_LIGNE = re.compile(r"\b((?:19|20)\d{2})\s*(?:[-–—]|à)\s*((?:19|20)\d{2})\b"), re.compile(r"^((?:19|20)\d{2})(?:\s|$|[*†(])")
+DIFF_LIBELLE, FORMULE_RESULTAT = re.compile(r"\((?:[IVX]+|[A-Z])\s*[-–—]\s*(?:[IVX]+|[A-Z])\)"), re.compile(r"\([A-Z]\s*=\s*[A-Z]\s*[-+–—]")
 
 
 def _is_heading(row):
@@ -426,6 +426,8 @@ def calculs(tables, k, exclure_colonne=None):
                     cands.append(("mouvements-entre-initial-et-total", here(seg[1:-1]), 1))
                 if len(seg) >= 3 and not SOUS_TOTAL.match(lbl_tot) and REFERENCE.match(label(seg[0])):  # « LFI » en tête : on la saute
                     cands.append(("reference-en-tete", here(seg[1:]), 2))
+                if (d := max((n for n, x in enumerate(seg) if DIFF_LIBELLE.search(label(x))), default=None)) and len(seg) - d >= 2:
+                    cands.append(("depuis-sous-total-net", here(seg[d:]), 2))
                 cands.extend(("nomenclature-a-niveaux-complets", here(seg), 4, d, None) for d in (2, 3) if len(seg) >= 4)
                 if (mate := _mate(rows, i, seg, side_cols, points)) is not None:
                     cands.append(("total-apparie", here(seg) + [(k, mate, "-")], 3))
@@ -447,7 +449,7 @@ def calculs(tables, k, exclure_colonne=None):
                     cands.append(("sous-totaux", here(prev_tots), 2))
                     if tail := [x for x in _without_dont(range(since_total, i), label, is_dont) if keep(x)]:
                         cands.append(("sous-totaux-et-queue", here(prev_tots + tail), 3))
-            below_grp = list(takewhile(lambda x: not (TOTAL.match(label(x)) or is_group(rows[x]) or is_header(rows[x], cols_titres, points)), range(i + 1, len(rows))))
+            below_grp = list(takewhile(lambda x: not (TOTAL.match(label(x)) or DIFFERENCE.match(label(x)) or FORMULE_RESULTAT.search(label(x)) or is_group(rows[x]) or is_header(rows[x], cols_titres, points)), range(i + 1, len(rows))))
             if below_grp := [x for x in _without_dont(below_grp, label, is_dont) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]:
                 cands.append(("total-en-tete-de-groupe", here(below_grp), 2))
             cands.extend((name, here(idx), 1) for name, idx in _sous_lignes(rows, i, side_cols, points) if idx)
