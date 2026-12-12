@@ -77,7 +77,7 @@
     "cour-des-comptes": {
       "nom": "Cour des comptes",
       "alias": ["ccomptes", "cdc"],
-      "series": ["neb", "ralfss"]
+      "series": ["neb", "ralfss", "rbde", "certification-comptes-etat", "suivi-recommandations"]
     },
     "cpo": {
       "nom": "Conseil des prélèvements obligatoires"
