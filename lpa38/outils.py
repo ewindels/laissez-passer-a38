@@ -290,3 +290,97 @@ def regles(entries, doc_dir):
         flag = " ?" if sum(row) <= 2 else ""
         print(f"{n:<{width}}  " + " ".join(f"{v or '·':>6}" for v in row) + f"   {sum(row):>5}{flag}")
     return 0
+
+
+BUILD_SEUIL_COMPACT = 10  # au-delà (sans --details), les `brut` inchangés sont pliés dans la synthèse
+BUILD_MAX_CHANGES = 30    # plafond de changements de statut détaillés sur un grand build (sans --details)
+
+
+def mupdf_silencieux():
+    """Coupe l'affichage direct C de MuPDF sur stderr ; les erreurs restent lisibles via `mupdf_erreurs()`."""
+    import pymupdf
+    pymupdf.TOOLS.mupdf_display_errors(False)
+    pymupdf.TOOLS.mupdf_display_warnings(False)
+
+
+def mupdf_erreurs():
+    """Erreurs/avertissements MuPDF accumulés depuis le dernier reset, dédupliqués {message: occurrences}."""
+    import collections
+    import pymupdf
+    raw = pymupdf.TOOLS.mupdf_warnings() or ""
+    return dict(collections.Counter(l.strip() for l in raw.splitlines() if l.strip()))
+
+
+def afficher_bilan_build(results, rates, statuts, ids, ref, root, verifier_seul, sautes, duree, details=False):
+    """Affiche le bilan d'un `lpa38 build` (compact au-delà de `BUILD_SEUIL_COMPACT` documents sans `--details`).
+    Rend `(compact, nouveaux_bruts)` pour choisir les cibles de `_print_groupes`."""
+    import collections
+    compact = not details and len(results) > BUILD_SEUIL_COMPACT
+    calmes, admis = collections.Counter(), collections.Counter()
+    changes_affiches, changes_caches, nouveaux_bruts = 0, 0, []
+    for r in results:
+        with open(os.path.join(root, r["out"], "document.json")) as f:
+            v = json.load(f)["verification"]
+        r["statut"], r["controles"] = v["statut"], v["controles"]
+        change = ref.get(r["id"], r["statut"]) != r["statut"]
+        if change and r["statut"] == "brut":
+            nouveaux_bruts.append(r["id"])
+        if not details and len(results) > 1 and not change and (compact or r["statut"] != "brut"):
+            calmes[r["statut"]] += 1
+            if r["statut"] != "brut":
+                for c in r["controles"]:
+                    if c["resultat"] not in ("ok", "non-lance") and c["nom"] != "admission":
+                        admis[c["nom"]] += 1
+            continue
+        if compact and changes_affiches >= BUILD_MAX_CHANGES:
+            changes_caches += 1
+            continue
+        if compact:
+            changes_affiches += 1
+        print(f"{r['id']}: {r['statut']}" + (f" (publié : {ref[r['id']]})" if change else "")
+              + f" · {r['blocs']} blocs, {r['enregistrements']} enregistrements, "
+              f"{len(r['warnings'])} avertissements, {r['duree']:.1f}s -> {r['out']}")
+        for c in r["controles"]:
+            if details or c["resultat"] not in ("ok", "non-lance"):
+                d = c["detail"] if details or c["nom"] == "admission" or len(c["detail"]) <= 160 else \
+                    c["detail"][:160] + f"… (resume <doc-id> --controle {c['nom']})"
+                print(f"  [{c['resultat']}] {c['nom']} : {d}")
+        if details:
+            for w in r["warnings"]:
+                print("   ·", w)
+    if changes_caches:
+        print(f"… et {changes_caches} autre(s) changement(s) de statut (--details pour tout)")
+    if calmes:
+        print(f"{sum(calmes.values())} autre(s) document(s), statut inchangé ("
+              + ", ".join(f"{s} {n}" for s, n in sorted(calmes.items())) + ")"
+              + (" ; détail des brut : resume --anomalies" if compact and calmes.get("brut") else "")
+              + (" ; documents par contrôle admis (liste : resume [<doc-id>…] --controle <nom>) : "
+                 + ", ".join(f"{nom} {n}" for nom, n in sorted(admis.items(), key=lambda x: (-x[1], x[0])))
+                 if admis else ""))
+    par_msg, docs_mupdf = collections.defaultdict(list), set()
+    for r in results:
+        for msg, n in (r.get("mupdf") or {}).items():
+            par_msg[msg].append((r["id"], n))
+            docs_mupdf.add(r["id"])
+    if par_msg:
+        print(f"Erreurs MuPDF ({len(docs_mupdf)} document(s)) :")
+        for msg, docs in sorted(par_msg.items(), key=lambda x: (-len(x[1]), x[0])):
+            docs.sort(key=lambda x: (-x[1], x[0]))
+            lim = len(docs) if details else 10
+            ext = ", ".join(f"{i} (×{n})" if n > 1 else i for i, n in docs[:lim])
+            reste = f", … (+{len(docs) - lim} autre(s))" if len(docs) > lim else ""
+            print(f"  {msg} : {ext}{reste}")
+    if rates:
+        ext = ", ".join(sorted(rates)[:10])
+        reste = f", … (+{len(rates) - 10})" if len(rates) > 10 else ""
+        print(f"{len(rates)} échec(s) : {ext}{reste}")
+    for i, (avant, apres) in sorted(statuts.items()):
+        if i not in ids and avant != apres:
+            print(f"édition voisine {i} : {avant} -> {apres}")
+    if verifier_seul:
+        print(f"{len(verifier_seul)} document(s) seulement revérifié(s) (production inchangée)")
+    if sautes:
+        print(f"{len(sautes)} document(s) inchangé(s) sauté(s)")
+    if len(results) > 1:
+        print(f"{len(results)} documents en {duree:.1f}s")
+    return compact, nouveaux_bruts

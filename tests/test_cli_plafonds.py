@@ -446,5 +446,65 @@ class TestSeriesFiltre(unittest.TestCase):
                 series.construire_toutes(root, {}, lambda e: "", lambda e: ([], []), serie="inconnue")
 
 
+class TestBuildSortieCompacte(unittest.TestCase):
+    def test_grand_build_plie_brut_inchanges_et_groupe_mupdf(self):
+        from lpa38 import cache, parallele, rapprochements, sortie
+        from lpa38.parseur import source
+
+        with tempfile.TemporaryDirectory() as root:
+            cat = {}
+            ref_lines = []
+            # 12 documents : 8 admis inchangés, 3 brut inchangés, 1 admis -> brut (nouveau)
+            for i in range(12):
+                doc_id = f"doc-{i:02d}"
+                statut = "brut" if i >= 8 else "admis"
+                ref_statut = "admis" if i == 11 else statut
+                controles = [] if statut == "admis" else [
+                    {"nom": "pagination", "resultat": "avertissement", "detail": "1 page vide",
+                     "mesure": {"defauts": 1, "base": 10}},
+                    {"nom": "admission", "resultat": "avertissement", "detail": "brut : pagination"},
+                ]
+                e = _make_doc(root, doc_id, col="col/a", verification={"statut": statut, "controles": controles})
+                cat[doc_id] = e
+                ref_lines.append(json.dumps({"id": doc_id, "statut": ref_statut}))
+            with open(os.path.join(root, "etat-corpus.jsonl"), "w") as f:
+                f.write("\n".join(ref_lines) + "\n")
+
+            def fake_construire(_fn, jobs, *_a, **_k):
+                out = []
+                for j in jobs:
+                    mupdf = {"MuPDF error: library error: zlib error: invalid stored block lengths": 3} \
+                        if j["id"] in ("doc-00", "doc-09") else {}
+                    out.append({
+                        "id": j["id"], "blocs": 1, "enregistrements": 0, "warnings": [], "mupdf": mupdf,
+                        "duree": 0.1, "out": os.path.relpath(os.path.join(root, "corpus", j["collection"], j["id"]), root),
+                    })
+                return out
+
+            ids = list(cat)
+            with mock.patch.object(cli, "ROOT", root), \
+                 mock.patch.object(cache, "a_construire", return_value=(list(cat.values()), set(), [], {})), \
+                 mock.patch.object(source, "tableaux_en_cache", return_value=True), \
+                 mock.patch.object(parallele, "construire", side_effect=fake_construire), \
+                 mock.patch.object(rapprochements, "passe", return_value={}), \
+                 mock.patch.object(sortie, "write_package"):
+                _, out = _capture(cli.cmd_build, ids, cat)
+                _, out_det = _capture(cli.cmd_build, ids, cat, details=True)
+
+        # En mode compact : seul doc-11 (admis -> brut) est détaillé ; doc-08..10 (brut inchangés) sont pliés
+        self.assertIn("doc-11: brut (publié : admis)", out)
+        self.assertNotIn("doc-08: brut", out)
+        self.assertIn("11 autre(s) document(s), statut inchangé (admis 8, brut 3)", out)
+        self.assertIn("détail des brut : resume --anomalies", out)
+        # Erreurs MuPDF regroupées par message avec doc-id
+        self.assertIn("Erreurs MuPDF (2 document(s)) :", out)
+        self.assertIn("zlib error: invalid stored block lengths : doc-00 (×3), doc-09 (×3)", out)
+        # Les groupes d'agent ne citent que le nouveau brut (doc-11)
+        self.assertIn("`doc-11`", out.split("Au-dessus des seuils")[1])
+        self.assertNotIn("`doc-08`", out.split("Au-dessus des seuils")[1])
+        # Avec --details : tout est affiché
+        self.assertIn("doc-08: brut", out_det)
+
+
 if __name__ == "__main__":
     unittest.main()

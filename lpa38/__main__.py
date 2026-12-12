@@ -11,12 +11,18 @@ import re
 import sys
 import time
 
+import pymupdf
+
 from . import admission, cache, collection, depot, diff, outils, parallele, rapprochements, resume, series, signalements, sortie, structure, \
     verification
 from .build import build
 from .corrections import EXEMPLE_LOT, NATURES, append, get_path, load, load_lot, parse_path, path_for, target_root
 from .parseur import source
 from .site import build_site
+
+# MuPDF écrit sinon ses erreurs C directement sur stderr, sans `doc-id` et entrelacées par le pool :
+# on les coupe à la source et on les récupère par document dans `_build_one` (`mupdf_erreurs()`).
+outils.mupdf_silencieux()
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -54,12 +60,13 @@ def resolve(entry, cible, champ, loaded=None):
 def _build_one(entry, sans_cache=False, verifier_seul=frozenset()):
     """Production puis vérification d'un document ; vérification seule si son identifiant est dans `verifier_seul`."""
     t = time.time()
+    pymupdf.TOOLS.reset_mupdf_warnings()
     if entry["id"] in verifier_seul:
         out, (meta, blocks, records, warnings) = doc_dir(entry), verification.verifier(entry, ROOT)
     else:
         out, meta, blocks, records, warnings = build(entry, ROOT, sans_cache=sans_cache)
     return {"id": entry["id"], "blocs": len(blocks), "enregistrements": len(records), "warnings": warnings,
-            "duree": time.time() - t, "out": os.path.relpath(out, ROOT)}
+            "mupdf": outils.mupdf_erreurs(), "duree": time.time() - t, "out": os.path.relpath(out, ROOT)}
 
 
 def _statuts_ref():
@@ -153,45 +160,13 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
         if paquet or (col in cols_maj and {e["id"] for e in col_entries} <= set(ids)):
             sortie.write_package(ROOT, col, col_entries)
     cache.enregistrer_empreintes(ROOT, {i: v for i, v in empr.items() if i not in rates})
-    ref = _statuts_ref()
-    calmes, admis = collections.Counter(), collections.Counter()
-    for r in results:
-        v = json.load(open(os.path.join(ROOT, r["out"], "document.json")))["verification"]
-        r["statut"], r["controles"] = v["statut"], v["controles"]
-        change = ref.get(r["id"], r["statut"]) != r["statut"]
-        if not details and len(results) > 1 and r["statut"] != "brut" and not change:
-            calmes[r["statut"]] += 1
-            for c in r["controles"]:
-                if c["resultat"] not in ("ok", "non-lance") and c["nom"] != "admission":
-                    admis[c["nom"]] += 1
-            continue
-        print(f"{r['id']}: {r['statut']}" + (f" (publié : {ref[r['id']]})" if change else "")
-              + f" · {r['blocs']} blocs, {r['enregistrements']} enregistrements, "
-              f"{len(r['warnings'])} avertissements, {r['duree']:.1f}s -> {r['out']}")
-        for c in r["controles"]:
-            if details or c["resultat"] not in ("ok", "non-lance"):
-                d = c["detail"] if details or c["nom"] == "admission" or len(c["detail"]) <= 160 else \
-                    c["detail"][:160] + f"… (resume <doc-id> --controle {c['nom']})"
-                print(f"  [{c['resultat']}] {c['nom']} : {d}")
-        if details:
-            for w in r["warnings"]:
-                print("   ·", w)
-    if calmes:
-        print(f"{sum(calmes.values())} autre(s) document(s), statut inchangé ("
-              + ", ".join(f"{s} {n}" for s, n in sorted(calmes.items())) + ")"
-              + (" ; documents par contrôle admis (liste : resume [<doc-id>…] --controle <nom>) : "
-                 + ", ".join(f"{nom} {n}" for nom, n in sorted(admis.items(), key=lambda x: (-x[1], x[0])))
-                 if admis else ""))
-    for i, (avant, apres) in sorted(statuts.items()):
-        if i not in ids and avant != apres:
-            print(f"édition voisine {i} : {avant} -> {apres}")
-    if verifier_seul:
-        print(f"{len(verifier_seul)} document(s) seulement revérifié(s) (production inchangée)")
-    if sautes:
-        print(f"{len(sautes)} document(s) inchangé(s) sauté(s)")
-    if len(results) > 1:
-        print(f"{len(results)} documents en {time.time() - t0:.1f}s")
-    _print_groupes(list(ids) + [i for i, (av, ap) in sorted(statuts.items()) if ap == "brut" != av and i not in ids], cat)
+    compact, nouveaux_bruts = outils.afficher_bilan_build(
+        results, rates, statuts, ids, _statuts_ref(), ROOT, verifier_seul, sautes, time.time() - t0, details=details)
+    voisins_bruts = [i for i, (av, ap) in sorted(statuts.items()) if ap == "brut" != av and i not in ids]
+    construits = [r["id"] for r in results]
+    cibles_groupes = (nouveaux_bruts + voisins_bruts) if compact else (construits + voisins_bruts)
+    if cibles_groupes:
+        _print_groupes(cibles_groupes, cat)
     return statuts
 
 
