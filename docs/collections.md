@@ -22,6 +22,8 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `plr/rap-solidarite` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `france-strategie/cnepi` | générique | 1 (2021) | — | — | — |
 | `cpo/divers` | générique | 2 (2024, rapport et rapport particulier n° 1) | — | — | — |
+| `cour-des-comptes/neb-defense` | générique | 4 (2022–2025) | — | — | — |
+| `cour-des-comptes/neb-recherche` | générique | 4 (2022–2025) | — | — | — |
 
 ## 2. Les 8 schémas de famille (`referentiels/schemas/`)
 

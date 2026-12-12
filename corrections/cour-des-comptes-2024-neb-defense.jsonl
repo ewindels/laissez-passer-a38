@@ -1,0 +1,2 @@
+{"bloc": "p030-t411", "champ": "lignes[1][11]", "avant": "7,5 -2 *", "apres": "7,5", "nature": "extraction", "motif": "cellules-fusionnees", "auteur": "agent", "date": "2026-12-12", "id": 1}
+{"bloc": "p030-t411", "champ": "lignes[1][12]", "avant": "", "apres": "-2 *", "nature": "extraction", "motif": "cellules-fusionnees", "auteur": "agent", "date": "2026-12-12", "id": 2}

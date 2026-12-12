@@ -45796,6 +45796,174 @@
       "a_completer": [
         "date_publication"
       ]
+    },
+    {
+      "id": "cour-des-comptes-2022-neb-defense",
+      "collection": "cour-des-comptes/neb-defense",
+      "titre": "Mission « Défense »",
+      "sous_titre": "Analyse de l'exécution budgétaire 2022, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": "2023-04-13",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-budget-de-letat-en-2022-resultats-et-gestion",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2023-10/NEB-2022-Defense.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/cour-des-comptes/neb/2022/defense.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2023-neb-defense",
+      "collection": "cour-des-comptes/neb-defense",
+      "titre": "Mission « Défense »",
+      "sous_titre": "Analyse de l'exécution budgétaire 2023, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": "2024-04-17",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-budget-de-letat-en-2023-resultats-et-gestion",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2024-04/NEB-2023-Defense.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/cour-des-comptes/neb/2023/defense.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2024-neb-defense",
+      "collection": "cour-des-comptes/neb-defense",
+      "titre": "Mission Défense",
+      "sous_titre": "Analyse de l'exécution budgétaire 2024, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": "2025-04-16",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-budget-de-letat-en-2024-resultats-et-gestion",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2025-04/NEB-2024-Defense.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/cour-des-comptes/neb/2024/defense.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2025-neb-defense",
+      "collection": "cour-des-comptes/neb-defense",
+      "titre": "Mission Défense",
+      "sous_titre": "Analyse de l'exécution budgétaire 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": "2026-04-22",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-budget-de-letat-en-2025-resultats-et-gestion",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2026-07/NEB-2026-Defense.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/cour-des-comptes/neb/2025/defense.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2022-neb-recherche",
+      "collection": "cour-des-comptes/neb-recherche",
+      "titre": "Mission « Recherche et enseignement supérieur »",
+      "sous_titre": "Analyse de l'exécution budgétaire 2022, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2022,
+      "type": "rapport-evaluation",
+      "date_publication": "2023-04-13",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-budget-de-letat-en-2022-resultats-et-gestion",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2023-10/NEB-2022-Recherche-enseignement-superieur.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/cour-des-comptes/neb/2022/recherche-enseignement-superieur.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2023-neb-recherche",
+      "collection": "cour-des-comptes/neb-recherche",
+      "titre": "Mission Recherche et enseignement supérieur",
+      "sous_titre": "Analyse de l'exécution budgétaire 2023, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": "2024-04-17",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-budget-de-letat-en-2023-resultats-et-gestion",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2024-04/NEB-2023-Recherche-enseignement-superieur.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/cour-des-comptes/neb/2023/recherche-enseignement-superieur.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2024-neb-recherche",
+      "collection": "cour-des-comptes/neb-recherche",
+      "titre": "Mission Recherche et enseignement supérieur",
+      "sous_titre": "Analyse de l'exécution budgétaire 2024, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": "2025-04-16",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-budget-de-letat-en-2024-resultats-et-gestion",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2025-04/NEB-2024-Recherche-enseignement-superieur.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/cour-des-comptes/neb/2024/recherche-enseignement-superieur.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2025-neb-recherche",
+      "collection": "cour-des-comptes/neb-recherche",
+      "titre": "Mission Recherche et enseignement supérieur",
+      "sous_titre": "Analyse de l'exécution budgétaire 2025, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": "2026-04-22",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-budget-de-letat-en-2025-resultats-et-gestion",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2026-04/NEB-2026-Recherche-enseignement-superieur.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/cour-des-comptes/neb/2025/recherche-enseignement-superieur.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }
