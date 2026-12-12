@@ -26,6 +26,7 @@ const ENTITE = /^s\/[^/]+\/[^/]+\/index\.html$/;
 
 const CACHE = 3600;
 const CACHE_ARCHIVE = 7 * 24 * 3600;
+const SEUIL_SECTION_BORNE = 8192;
 
 // Pour un objet envoyé sans type (rclone le déduit de l'extension, sauf pour .jsonl et .md).
 const TYPES = {
@@ -53,7 +54,8 @@ export default {
 
 // Ce que sert une adresse, avant le cache.
 async function servir(request, env) {
-  const brut = new URL(request.url).pathname.replace(/^\/+/, "");
+  const url = new URL(request.url);
+  const brut = url.pathname.replace(/^\/+/, "");
   let key, m;
   try {
     key = decodeURIComponent(brut);
@@ -64,10 +66,93 @@ async function servir(request, env) {
   }
   if (key === "" || key.endsWith("/")) key += "index.html";
   if (m) {
+    if (m[2] === "md" && m[0].endsWith("/texte")) {
+      const r = await vueTexte(env.BUCKET, m[0], m[1], url.searchParams, request);
+      if (r) return r;
+    }
     const r = await ligne(env.BUCKET, ...m, request);
     if (r) return r;
   }
   return objet(env.BUCKET, key, request);
+}
+
+function formatKo(octets) {
+  if (octets < 1000) return "< 1 Ko";
+  return `${Math.round(octets / 1000).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ")} Ko`;
+}
+
+// Même mise en forme que `lpa38.markdown.rendre_vue_texte`.
+function rendreVueTexte(vues, id, corps, borne) {
+  const bloc = vues.blocs[id];
+  const statut = vues.statut;
+  const base = vues.base || "";
+  const lignes = [`# ${bloc.titre}`, ""];
+  const metaParts = [`Page : p. ${bloc.page}`];
+  if (statut) metaParts.push(`Statut : \`${statut}\``);
+  lignes.push(metaParts.join(" · "));
+  if (bloc.fil && bloc.fil.length) lignes.push(`Fil d'Ariane : ${bloc.fil.join(" › ")}`);
+  lignes.push("");
+  if (statut === "brut") {
+    lignes.push(
+      "> **Avertissement :** ce document est en statut `brut` (au moins un contrôle dépasse son seuil ; " +
+        "voir `document.json`). Vérifier les valeurs critiques sur le PDF source.",
+      "",
+    );
+  }
+  lignes.push("---", "");
+  const corpsPropre = corps.replace(/^\n+|\n+$/g, "");
+  if (corpsPropre) lignes.push(corpsPropre, "");
+  if (borne) {
+    const enfants = bloc.enfants;
+    const tailleTotale = bloc.octets[1] - bloc.octets[0];
+    lignes.push("## Sous-sections", "");
+    for (const [eid, etitre, epage, etaille] of enfants) {
+      lignes.push(`- ${etitre} · \`${eid}\` · p. ${epage} · ${formatKo(etaille)} · \`${base}/texte/${eid}.md\``);
+    }
+    const n = enfants.length;
+    lignes.push(
+      "",
+      `_Section bornée (${formatKo(tailleTotale)} au total, ${n} sous-section${n > 1 ? "s" : ""}). ` +
+        `Texte complet : \`${base}/texte/${id}.md?complet=1\`._`,
+      "",
+    );
+  }
+  return lignes.join("\n");
+}
+
+// Vue Markdown d'une section ou d'un tableau (`texte/<id>.md[?complet=1]`) avec en-tête minimal et
+// taille bornée pour les sections parentes (> seuil). Renvoie null si `texte.vues.json` n'existe pas.
+async function vueTexte(bucket, base, id, searchParams, request) {
+  const index = await bucket.get(`${base}.vues.json`);
+  if (index === null) return null;
+  const vues = await index.json();
+  const bloc = vues.blocs?.[id];
+  if (!bloc) return null;
+  const complet = searchParams.get("complet") === "1" || searchParams.get("complet") === "true";
+  const seuil = vues.seuil ?? SEUIL_SECTION_BORNE;
+  const taille = bloc.octets[1] - bloc.octets[0];
+  const borne = !complet && Array.isArray(bloc.enfants) && bloc.enfants.length > 0 && taille > seuil;
+  const [debut, fin] = borne && bloc.chapeau ? bloc.chapeau : bloc.octets;
+  let corps = "";
+  let corpsEtag = "0";
+  if (fin > debut) {
+    const obj = await bucket.get(`${base}.md`, { range: { offset: debut, length: fin - debut } });
+    if (obj === null) return null;
+    corps = await obj.text();
+    corpsEtag = obj.etag;
+  }
+  const bytes = new TextEncoder().encode(rendreVueTexte(vues, id, corps, borne));
+  const headers = new Headers({
+    "Content-Type": TYPES.md,
+    "Content-Length": String(bytes.byteLength),
+    "Cache-Control": `public, max-age=${CACHE}`,
+    "Access-Control-Allow-Origin": "*",
+    ETag: `"${corpsEtag}-${index.etag}-${encodeURIComponent(id)}-${borne ? "b" : "c"}"`,
+  });
+  if (request.headers.get("If-None-Match") === headers.get("ETag")) {
+    return new Response(null, { status: 304, headers });
+  }
+  return new Response(request.method === "HEAD" ? null : bytes, { headers });
 }
 
 // La plage `id` de `<base>.jsonl` (ou `<base>.md`), ou null si `<base>.octets.json` n'existe pas (ce n'est

@@ -9,7 +9,7 @@ import pymupdf
 
 from . import __version__, cache, coquilles, corrections, depot, collection, schemas, sortie, structure, \
     totaux, verification
-from .markdown import render_markdown, sommaires
+from .markdown import render_markdown, sommaires, vues_texte
 from .parseur import pipeline, source
 from .parseur.extraction import couverture_finale, extraire_pdf
 from .parseur.texte import deux_montants_lus
@@ -144,10 +144,18 @@ def ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regl
     # `sommaire/<id>.md`, un morceau du sommaire
     with open(os.path.join(out, "texte.octets.json"), "w") as f:
         json.dump({**{s["id"]: s["octets"] for s in sections}, **plages}, f, separators=(",", ":"))
-    som, som_octets = sommaires(f"/corpus/{meta['collection']}/{meta['id']}", meta["titre"], sections,
-                                [{"id": t["id"], "pages": t["pages"], "nom": t.get("nom"), "colonnes": t.get("colonnes"),
-                                  "lignes": len(t.get("lignes") or []), "octets": plages[t["id"]]}
-                                 for t in tables_pub if t["id"] in plages])
+    base_url = f"/corpus/{meta['collection']}/{meta['id']}"
+    tableaux_meta = [
+        {"id": t["id"], "pages": t["pages"], "nom": t.get("nom"), "colonnes": t.get("colonnes"),
+         "lignes": len(t.get("lignes") or []), "octets": plages[t["id"]]}
+        for t in tables_pub if t["id"] in plages
+    ]
+    vues = vues_texte(base_url, meta["titre"], md, sections, tableaux_meta,
+                      statut=meta["verification"]["statut"])
+    with open(os.path.join(out, "texte.vues.json"), "w") as f:
+        json.dump(vues, f, ensure_ascii=False, separators=(",", ":"))
+    som, som_octets = sommaires(base_url, meta["titre"], sections, tableaux_meta,
+                                statut=meta["verification"]["statut"])
     with open(os.path.join(out, "sommaire.md"), "w") as f:
         f.write(som)
     with open(os.path.join(out, "sommaire.octets.json"), "w") as f:

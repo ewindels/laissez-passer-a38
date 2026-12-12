@@ -153,11 +153,11 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
         if paquet or (col in cols_maj and {e["id"] for e in col_entries} <= set(ids)):
             sortie.write_package(ROOT, col, col_entries)
     cache.enregistrer_empreintes(ROOT, {i: v for i, v in empr.items() if i not in rates})
-    ref = _statuts_ref()
+    ref, maj = _statuts_ref(), {i: ap for i, (_, ap) in statuts.items() if ap}
     calmes, admis = collections.Counter(), collections.Counter()
     for r in results:
         v = json.load(open(os.path.join(ROOT, r["out"], "document.json")))["verification"]
-        r["statut"], r["controles"] = v["statut"], v["controles"]
+        maj[r["id"]], r["statut"], r["controles"] = v["statut"], v["statut"], v["controles"]
         change = ref.get(r["id"], r["statut"]) != r["statut"]
         if not details and len(results) > 1 and r["statut"] != "brut" and not change:
             calmes[r["statut"]] += 1
@@ -176,6 +176,7 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
         if details:
             for w in r["warnings"]:
                 print("   ·", w)
+    outils.maj_statuts_catalogue(ROOT, maj, cat)
     if calmes:
         print(f"{sum(calmes.values())} autre(s) document(s), statut inchangé ("
               + ", ".join(f"{s} {n}" for s, n in sorted(calmes.items())) + ")"
@@ -191,8 +192,7 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
         print(f"{len(sautes)} document(s) inchangé(s) sauté(s)")
     if len(results) > 1:
         print(f"{len(results)} documents en {time.time() - t0:.1f}s")
-    _print_groupes(list(ids) + [i for i, (avant, apres) in sorted(statuts.items())
-                                if apres == "brut" != avant and i not in ids], cat)
+    _print_groupes(list(ids) + [i for i, (av, ap) in sorted(statuts.items()) if ap == "brut" != av and i not in ids], cat)
     return statuts
 
 

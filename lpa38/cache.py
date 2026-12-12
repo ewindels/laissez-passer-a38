@@ -181,7 +181,7 @@ def empreinte_build(entry, root, memo=None):
         "version": __version__,
         "pymupdf": pymupdf.VersionBind,
         "pdf": depot.sha256(src),
-        "catalogue": entry,
+        "catalogue": {k: v for k, v in entry.items() if k != "statut"},
         "corrections": _hash_fichier_optionnel(corrections.path_for(entry["id"], root)),
         "schemas": schemas_sha,
         "code": code_prod,

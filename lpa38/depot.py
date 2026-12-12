@@ -207,9 +207,12 @@ def _mirror_local(src, dst):
 
 
 def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, dry_run=False):
-    """Publie sur R2 (deltas par empreinte), met à jour `.cache/ref/` et `etat-corpus.jsonl`."""
+    """Publie sur R2 (deltas par empreinte), met à jour `.cache/ref/`, `catalogue.json` et `etat-corpus.jsonl`."""
     main = main_root(root)
     ref = ref_root(root)
+    if not dry_run:
+        from . import outils
+        outils.maj_statuts_catalogue(root)
     if build_site_fn and not local_only:
         build_site_fn()
     if not local_only:
@@ -321,6 +324,33 @@ def servir(root, host="127.0.0.1", port=8787):
             p = os.path.join(site_dir, "s", "entite.html")  # une entité de série : le modèle, comme le Worker
         return p if os.path.isfile(p) else None
 
+    def resolve_vue_texte(url_path):
+        """`<dossier>/texte/<id>.md[?complet=1]` : vue Markdown avec en-tête minimal (titre, page, fil
+        d'Ariane, statut) et taille bornée pour les sections parentes (> seuil), comme `worker/index.js`."""
+        from . import markdown as md_mod
+        parsed = urllib.parse.urlsplit(url_path)
+        m = re.match(r"^/*(.+/texte)/([^/]+)\.md$", parsed.path)
+        vues_path = m and resolve_path(f"/{m.group(1)}.vues.json")
+        if not vues_path:
+            return None
+        with open(vues_path) as f:
+            vues = json.load(f)
+        bid = urllib.parse.unquote(m.group(2))
+        complet = urllib.parse.parse_qs(parsed.query).get("complet", [""])[0] in ("1", "true")
+        plage = md_mod.plage_vue_texte(vues, bid, complet=complet)
+        if not plage:
+            return None
+        md_path = vues_path[: -len(".vues.json")] + ".md"
+        if not os.path.isfile(md_path):
+            return None
+        debut, fin = plage
+        corps = ""
+        if fin > debut:
+            with open(md_path, "rb") as f:
+                f.seek(debut)
+                corps = f.read(fin - debut).decode("utf-8")
+        return md_mod.rendre_vue_texte(vues, bid, corps, complet=complet).encode("utf-8")
+
     def resolve_ligne(url_path):
         """`<dossier>/<nom>/<id>.json` (ou `.md`), que rien ne stocke : la plage de `<dossier>/<nom>.jsonl` (ou
         `.md`), lue par ses octets dans `<dossier>/<nom>.octets.json`, comme le fait le Worker
@@ -331,24 +361,32 @@ def servir(root, host="127.0.0.1", port=8787):
         idx = m and resolve_path(f"/{m.group(1)}/{m.group(2)}.octets.json")
         if not idx:
             return None
-        plage = json.load(open(idx)).get(urllib.parse.unquote(m.group(3)))
+        with open(idx) as f:
+            plage = json.load(f).get(urllib.parse.unquote(m.group(3)))
         source = {"json": ".jsonl", "md": ".md"}[m.group(4)]
         return plage and (idx[: -len(".octets.json")] + source, plage[0], plage[1] - plage[0])
 
     class Handler(http.server.BaseHTTPRequestHandler):
         def _send(self, head_only=False):
             p = resolve_path(self.path)
+            data = None
             base, size = 0, p and os.path.getsize(p)
-            if not p and (t := resolve_ligne(self.path)):
-                p, base, size = t
             if not p:
+                data = resolve_vue_texte(self.path)
+                if data is not None:
+                    size = len(data)
+                    ctype = "text/plain; charset=utf-8"
+                elif (t := resolve_ligne(self.path)):
+                    p, base, size = t
+            if not p and data is None:
                 self.send_error(404)
                 return
-            ctype = mimetypes.guess_type(p)[0] or "application/octet-stream"
-            if p.endswith((".json", ".jsonl")):
-                ctype = "application/json; charset=utf-8"
-            elif p.endswith((".md", ".txt")):
-                ctype = "text/plain; charset=utf-8"
+            if data is None:
+                ctype = mimetypes.guess_type(p)[0] or "application/octet-stream"
+                if p.endswith((".json", ".jsonl")):
+                    ctype = "application/json; charset=utf-8"
+                elif p.endswith((".md", ".txt")):
+                    ctype = "text/plain; charset=utf-8"
             rng = self.headers.get("Range")
             m = re.match(r"^bytes=(\d*)-(\d*)$", rng.strip()) if rng else None
             if m and (m.group(1) or m.group(2)):
@@ -372,6 +410,9 @@ def servir(root, host="127.0.0.1", port=8787):
             self.send_header("Access-Control-Allow-Origin", "*")
             self.end_headers()
             if head_only:
+                return
+            if data is not None:
+                self.wfile.write(data[start:start + length])
                 return
             with open(p, "rb") as f:
                 f.seek(base + start)

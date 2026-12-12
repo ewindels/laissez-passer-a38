@@ -202,6 +202,7 @@ def catalogue_ajouter(root, new_id, from_id):
             e[k] = e[k].replace(str(y_old), str(y_new))
     for k in ("date_publication", "page_publication", "url_pdf", "recupere_le"):
         e[k] = None
+    e.pop("statut", None)
     e["a_completer"] = ["date_publication", "page_publication", "url_pdf", "recupere_le"]
     cat["documents"].append(e)
     with open(path, "w") as f:
@@ -215,6 +216,43 @@ def catalogue_ajouter(root, new_id, from_id):
         print("  ATTENTION : le fichier n'existe pas. Corrige fichier_local, ou dépose le PDF.")
     print("  à compléter (provenance, plus tard) : " + ", ".join(e["a_completer"]))
     return 0
+
+
+def maj_statuts_catalogue(root, statuts=None, cat_memoire=None):
+    """Met à jour le champ `statut` de `catalogue.json` depuis `statuts` (`{doc_id: statut}`), ou, si `statuts`
+    est omis, depuis `corpus/<collection>/<id>/document.json`. Met aussi à jour `cat_memoire` s'il est fourni.
+    N'écrit le fichier que si au moins une entrée change. Rend le nombre d'entrées mises à jour."""
+    if cat_memoire is not None and statuts:
+        for i, st in statuts.items():
+            if st and i in cat_memoire:
+                cat_memoire[i]["statut"] = st
+    path = os.path.join(root, "catalogue.json")
+    if not os.path.isfile(path):
+        return 0
+    with open(path) as f:
+        cat = json.load(f)
+    maj = 0
+    for e in cat.get("documents", ()):
+        doc_id = e["id"]
+        if statuts is not None:
+            if doc_id not in statuts:
+                continue
+            st = statuts[doc_id]
+        else:
+            mp = os.path.join(root, "corpus", e["collection"], doc_id, "document.json")
+            if not os.path.isfile(mp):
+                continue
+            with open(mp) as f:
+                st = json.load(f).get("verification", {}).get("statut")
+        if st and e.get("statut") != st:
+            e["statut"] = st
+            maj += 1
+    if maj:
+        tmp = f"{path}.{os.getpid()}.tmp"
+        with open(tmp, "w") as f:
+            f.write(dump_catalogue(cat))
+        os.replace(tmp, path)
+    return maj
 
 
 # ---------------------------------------------------------------- cibles

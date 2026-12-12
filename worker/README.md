@@ -19,7 +19,7 @@ Rien n'est stocké à ces adresses. Le Worker lit la plage d'octets de `<id>` da
 
 - les tableaux d'un document : `corpus/<collection>/<doc-id>/tableaux/<id>.json` ;
 - les entités d'une série : `series/<serie>/entites/<clé>.json` ;
-- une section ou un tableau du texte : `corpus/<collection>/<doc-id>/texte/<id>.md` (`texte.octets.json`, `texte.md`) ;
+- une section ou un tableau du texte : `corpus/<collection>/<doc-id>/texte/<id>.md` (`texte.vues.json` + `texte.md`, avec en-tête minimal, vue bornée par défaut au-delà de 8 Ko pour les sections parentes et `?complet=1` pour le texte complet ; repli sur `texte.octets.json` si `texte.vues.json` est absent) ;
 - un morceau du sommaire : `corpus/<collection>/<doc-id>/sommaire/<id>.md` (`sommaire.octets.json`, `sommaire.md`).
 - l'index des clés et le résumé d'une entité de série : `series/<serie>/cles/<id>.md` et `series/<serie>/resume/<clé>.md` (`cles.md`, `resume.md` et leurs octets).
 

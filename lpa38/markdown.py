@@ -2,9 +2,16 @@
 
 import json
 import os
+import re
 
 # Italique en « _ » : un « * » collé à un « ** » donne « *** », que les lecteurs Markdown comprennent mal.
 MD = {"gras": ("**", "**"), "italique": ("_", "_"), "exposant": ("<sup>", "</sup>")}
+
+# Seuil (en octets de Markdown) au-delà duquel `texte/<bloc-id>.md` renvoie une vue bornée
+# pour une section qui possède des sous-sections (texte complet via `?complet=1`).
+SEUIL_SECTION_BORNE = 8192
+
+_PAGE_FIN_RE = re.compile(r"(?:\s*<!-- page \d+ -->)+\s*$")
 
 
 def apply_marks(text, marks, wrap, escape=lambda s: s, link=None):
@@ -174,9 +181,9 @@ def update_frontmatter(text, meta):
 
 
 def reecrire_entete(out, meta):
-    """Réécrit l'en-tête YAML de `out/texte.md` à partir de `meta` (le statut a changé) et décale d'autant les
-    octets de `plan.json` (`octets_md`, `octets` des sections) et de `texte.octets.json` : ils restent des
-    positions justes dans le texte."""
+    """Réécrit l'en-tête YAML de `out/texte.md` et l'en-tête de statut de `out/sommaire.md` à partir de `meta`
+    (le statut a changé), et décale d'autant les octets de `plan.json`, `texte.octets.json` et
+    `sommaire.octets.json` : ils restent des positions justes."""
     md_path, plan_path = os.path.join(out, "texte.md"), os.path.join(out, "plan.json")
     with open(md_path) as f:
         avant = f.read()
@@ -198,6 +205,35 @@ def reecrire_entete(out, meta):
             octets = json.load(f)
         with open(octets_path, "w") as f:
             json.dump({k: [a + decalage, b + decalage] for k, (a, b) in octets.items()}, f, separators=(",", ":"))
+    vues_path = os.path.join(out, "texte.vues.json")
+    if os.path.exists(vues_path):
+        with open(vues_path) as f:
+            vues = json.load(f)
+        vues["statut"] = meta["verification"]["statut"]
+        if decalage:
+            for b in (vues.get("blocs") or {}).values():
+                b["octets"] = [b["octets"][0] + decalage, b["octets"][1] + decalage]
+                if "chapeau" in b:
+                    b["chapeau"] = [b["chapeau"][0] + decalage, b["chapeau"][1] + decalage]
+        with open(vues_path, "w") as f:
+            json.dump(vues, f, ensure_ascii=False, separators=(",", ":"))
+    som_path = os.path.join(out, "sommaire.md")
+    if os.path.exists(som_path):
+        with open(som_path) as f:
+            som_avant = f.read()
+        som_apres = update_sommaire_statut(som_avant, meta["verification"]["statut"])
+        if som_apres != som_avant:
+            with open(som_path, "w") as f:
+                f.write(som_apres)
+            som_octets_path = os.path.join(out, "sommaire.octets.json")
+            if os.path.exists(som_octets_path):
+                dec_som = len(som_apres.encode("utf-8")) - len(som_avant.encode("utf-8"))
+                with open(som_octets_path) as f:
+                    som_octets = json.load(f)
+                for k, (a, b) in list(som_octets.items()):
+                    som_octets[k] = [a, b + dec_som] if k == "racine" else [a + dec_som, b + dec_som]
+                with open(som_octets_path, "w") as f:
+                    json.dump(som_octets, f, separators=(",", ":"))
 
 
 def render_markdown(meta, blocks, records=(), plages=None):
@@ -265,15 +301,34 @@ def _ko(octets):
     return "< 1 Ko" if octets < 1000 else f"{round(octets / 1000):,} Ko".replace(",", " ")
 
 
-def sommaires(base, titre, sections, tableaux):
-    """Le sommaire d'un document, découpé en morceaux qu'on lit un à un : `sommaire.md` et ses octets
-    `{id: [debut, fin]}`. Le morceau `racine` (le document, avec le mode d'emploi) donne deux rangs de
-    sections ; celui de chaque section qui a des sous-sections ou des tableaux en donne un : titre, id, page,
-    taille dans `texte.md`, nombre de tableaux, « détail » si la section a son morceau. Suivent les tableaux
-    rangés directement sous la section : id, nom (son dernier élément, ou ses colonnes), page, nombre de
-    lignes. `base` est le chemin du document sur le site (`/corpus/<collection>/<doc-id>`) ; `tableaux` :
-    dicts `id`, `pages`, `nom`, `colonnes`, `lignes` (nombre) et `octets` (dans `texte.md`)."""
-    racine = {"id": "racine", "titre": titre, "enfants": [], "tableaux": []}
+_AVERTISSEMENT_BRUT = (
+    "> **Avertissement :** ce document est en statut `brut` (au moins un contrôle dépasse son seuil ; "
+    "voir `document.json`). Vérifier les valeurs critiques sur le PDF source."
+)
+
+
+def _entete_statut_sommaire(statut):
+    if not statut:
+        return []
+    lignes = [f"Statut : `{statut}`.", ""]
+    if statut == "brut":
+        lignes += [_AVERTISSEMENT_BRUT, ""]
+    return lignes
+
+
+def update_sommaire_statut(text, statut):
+    """Met à jour la ligne de statut (et le bandeau `brut`) dans le morceau `racine` de `sommaire.md`."""
+    sep = text.find("\n\n")
+    guide = text.find("Lire une section ou un tableau : ", sep + 2) if sep != -1 else -1
+    if sep == -1 or guide == -1:
+        return text
+    entete = "".join(l + "\n" for l in _entete_statut_sommaire(statut))
+    return text[:sep + 2] + entete + text[guide:]
+
+
+def _arbre_sections(titre, sections, tableaux):
+    """Arbre des sections et tableaux d'un document, avec le fil d'Ariane de chaque nœud."""
+    racine = {"id": "racine", "titre": " ".join(titre.split()), "fil": [], "enfants": [], "tableaux": []}
     pile = [(-1, racine)]
     evenements = sorted([(s["octets"][0], 0, s) for s in sections] + [(t["octets"][0], 1, t) for t in tableaux],
                         key=lambda e: (e[0], e[1]))
@@ -281,11 +336,24 @@ def sommaires(base, titre, sections, tableaux):
         if nature == 0:
             while pile[-1][0] >= x["niveau"]:
                 pile.pop()
-            noeud = {**x, "enfants": [], "tableaux": []}
+            noeud = {**x, "titre": " ".join(x["titre"].split()), "fil": [n["titre"] for _, n in pile],
+                     "enfants": [], "tableaux": []}
             pile[-1][1]["enfants"].append(noeud)
             pile.append((x["niveau"], noeud))
         else:
             pile[-1][1]["tableaux"].append(x)
+    return racine
+
+
+def sommaires(base, titre, sections, tableaux, statut=None):
+    """Le sommaire d'un document, découpé en morceaux qu'on lit un à un : `sommaire.md` et ses octets
+    `{id: [debut, fin]}`. Le morceau `racine` (le document, avec le mode d'emploi) donne deux rangs de
+    sections ; celui de chaque section qui a des sous-sections ou des tableaux en donne un : titre, id, page,
+    taille dans `texte.md`, nombre de tableaux, « détail » si la section a son morceau. Suivent les tableaux
+    rangés directement sous la section : id, nom (son dernier élément, ou ses colonnes), page, nombre de
+    lignes. `base` est le chemin du document sur le site (`/corpus/<collection>/<doc-id>`) ; `tableaux` :
+    dicts `id`, `pages`, `nom`, `colonnes`, `lignes` (nombre) et `octets` (dans `texte.md`)."""
+    racine = _arbre_sections(titre, sections, tableaux)
 
     def n_tableaux(n):
         return len(n["tableaux"]) + sum(n_tableaux(e) for e in n["enfants"])
@@ -297,11 +365,12 @@ def sommaires(base, titre, sections, tableaux):
             infos.append(f"{t} tableau{'x' if t > 1 else ''}")
         if n["enfants"] or n["tableaux"]:
             infos.append("détail")
-        return f"{'  ' * retrait}- {' '.join(n['titre'].split())} · " + " · ".join(infos)
+        return f"{'  ' * retrait}- {n['titre']} · " + " · ".join(infos)
 
     def morceau(n):
-        lignes = [f"# {' '.join(n['titre'].split())}", ""]
+        lignes = [f"# {n['titre']}", ""]
         if n is racine:
+            lignes += _entete_statut_sommaire(statut)
             lignes += [f"Lire une section ou un tableau : `{base}/texte/<id>.md`. Sommaire d'une section marquée "
                        f"« détail » : `{base}/sommaire/<id>.md`. Un tableau en données : "
                        f"`{base}/tableaux/<id>.json`.", ""]
@@ -313,7 +382,7 @@ def sommaires(base, titre, sections, tableaux):
             lignes += ["", "Tableaux :"] if n["enfants"] else ["Tableaux :"]
         for t in n["tableaux"]:
             dernier = (t.get("nom") or "").split(" › ")[-1]
-            quoi = dernier if dernier and dernier != " ".join(n["titre"].split()) else \
+            quoi = dernier if dernier and dernier != n["titre"] else \
                 " | ".join(c for c in (t.get("colonnes") or [])[:4] if c)[:100] or "sans en-tête"
             lignes.append(f"- `{t['id']}` · {quoi} · p. {t['pages'][0]} · {t['lignes']} ligne{'s' if t['lignes'] > 1 else ''}")
         return "\n".join(lignes) + "\n\n"
@@ -329,3 +398,82 @@ def sommaires(base, titre, sections, tableaux):
             pos += len(m)
         a_lire.extend(n["enfants"])
     return b"".join(texte).decode("utf-8"), octets
+
+
+def vues_texte(base, titre, md, sections, tableaux, statut=None, seuil=SEUIL_SECTION_BORNE):
+    """Index des vues `texte/<bloc-id>.md` (`texte.vues.json`) : titre, page, fil d'Ariane, plage d'octets
+    dans `texte.md`, et pour une section parente son chapeau et ses sous-sections directes."""
+    racine = _arbre_sections(titre, sections, tableaux)
+    md_bytes = md.encode("utf-8") if isinstance(md, str) else md
+    blocs = {}
+
+    def enregistrer(n):
+        fil_tab = n["fil"] + [n["titre"]]
+        for t in n["tableaux"]:
+            dernier = (t.get("nom") or "").split(" › ")[-1]
+            blocs[t["id"]] = {
+                "titre": " ".join(dernier.split()) if dernier else f"Tableau {t['id']}",
+                "page": t["pages"][0], "fil": fil_tab, "octets": list(t["octets"]),
+            }
+        if n is not racine:
+            entree = {"titre": n["titre"], "page": n["page"], "fil": n["fil"], "octets": list(n["octets"])}
+            if n["enfants"]:
+                debut, fin_chap = n["octets"][0], n["enfants"][0]["octets"][0]
+                propre = _PAGE_FIN_RE.sub("", md_bytes[debut:fin_chap].decode("utf-8")).rstrip()
+                entree["chapeau"] = [debut, debut + len(propre.encode("utf-8"))]
+                entree["enfants"] = [[e["id"], e["titre"], e["page"], e["octets"][1] - e["octets"][0]]
+                                     for e in n["enfants"]]
+            blocs[n["id"]] = entree
+        for e in n["enfants"]:
+            enregistrer(e)
+
+    enregistrer(racine)
+    return {"base": base, "titre": racine["titre"], "statut": statut, "seuil": seuil, "blocs": blocs}
+
+
+def est_bornee(vues, bloc_id, complet=False):
+    """Vrai si `texte/<bloc-id>.md` doit renvoyer la vue bornée (section parente > seuil, sans `?complet=1`)."""
+    if complet:
+        return False
+    bloc = (vues.get("blocs") or {}).get(bloc_id)
+    if not bloc or not bloc.get("enfants"):
+        return False
+    return (bloc["octets"][1] - bloc["octets"][0]) > vues.get("seuil", SEUIL_SECTION_BORNE)
+
+
+def plage_vue_texte(vues, bloc_id, complet=False):
+    """Plage `[debut, fin]` dans `texte.md` à lire pour `texte/<bloc-id>.md`, ou None si introuvable."""
+    bloc = (vues.get("blocs") or {}).get(bloc_id)
+    if not bloc:
+        return None
+    return bloc["chapeau"] if est_bornee(vues, bloc_id, complet=complet) and bloc.get("chapeau") else bloc["octets"]
+
+
+def rendre_vue_texte(vues, bloc_id, corps, complet=False):
+    """Met en forme la réponse Markdown de `texte/<bloc-id>.md` à partir de `texte.vues.json` et de la
+    tranche lue dans `texte.md` (`corps`). Même format exactement que `worker/index.js`."""
+    bloc = vues["blocs"][bloc_id]
+    statut, base = vues.get("statut"), vues.get("base", "")
+    meta_parts = [f"Page : p. {bloc['page']}"] + ([f"Statut : `{statut}`"] if statut else [])
+    lignes = [f"# {bloc['titre']}", "", " · ".join(meta_parts)]
+    if bloc.get("fil"):
+        lignes.append("Fil d'Ariane : " + " › ".join(bloc["fil"]))
+    lignes.append("")
+    if statut == "brut":
+        lignes += [_AVERTISSEMENT_BRUT, ""]
+    lignes += ["---", ""]
+    if corps_propre := corps.strip("\n"):
+        lignes += [corps_propre, ""]
+    if est_bornee(vues, bloc_id, complet=complet):
+        enfants = bloc["enfants"]
+        n = len(enfants)
+        lignes += ["## Sous-sections", ""] + [
+            f"- {etitre} · `{eid}` · p. {epage} · {_ko(etaille)} · `{base}/texte/{eid}.md`"
+            for eid, etitre, epage, etaille in enfants
+        ] + [
+            "",
+            f"_Section bornée ({_ko(bloc['octets'][1] - bloc['octets'][0])} au total, "
+            f"{n} sous-section{'s' if n > 1 else ''}). Texte complet : `{base}/texte/{bloc_id}.md?complet=1`._",
+            "",
+        ]
+    return "\n".join(lignes)
