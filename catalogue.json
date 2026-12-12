@@ -45749,6 +45749,52 @@
       },
       "parseur": "",
       "a_completer": []
+    },
+    {
+      "id": "plfss-2026-annexe-4",
+      "collection": "plfss/annexe-exonerations",
+      "titre": "Présentation des mesures de réduction et d'exonération de cotisations et contributions ainsi que de leur compensation",
+      "sous_titre": "Annexe 4 au projet de loi de financement de la sécurité sociale pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.securite-sociale.fr/home/la-secu-en-detail/loi-de-financement/annees-passees/plfss-2026.html",
+      "url_pdf": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2026/PLFSS2026-Annexe4-20251014-183718-59-11_avec%20couverture.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/gouvernement/plfss/2026/loi-2026-plfss-annexe4-exonerations.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plfss-2027-annexe-4",
+      "collection": "plfss/annexe-exonerations",
+      "titre": "Présentation des mesures de réduction et d'exonération de cotisations et contributions ainsi que de leur compensation",
+      "sous_titre": "Annexe 4 au projet de loi de financement de la sécurité sociale pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.securite-sociale.fr/la-secu-en-detail/loi-de-financement/annee-en-cours",
+      "url_pdf": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2027/PLFSS2027-Annexe4-VDEF.pdf",
+      "recupere_le": "2026-12-12",
+      "fichier_local": "archive/gouvernement/plfss/2027/loi-2027-plfss-annexe4-exonerations.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
     }
   ]
 }
