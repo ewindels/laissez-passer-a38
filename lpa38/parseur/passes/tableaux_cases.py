@@ -8,7 +8,8 @@ from ..modele import Cellule
 from ..pipeline import compte
 from ..source import shapes, thin_segments
 from ..tableaux import defauts_grille, is_value, make_table
-from ..texte import join_lines
+from ..texte import clean_cell, join_lines
+from .tableaux_rangees import band_lines, band_row
 
 
 CASE_WIDTH = (30.0, 260.0)   # largeur d'une case de formulaire : plus large, c'est un encadré de texte
@@ -91,9 +92,13 @@ def cases_tables(page, body_lines, taken):
                     cells += [((vals or pending)[0]["bbox"][1], 2 * j + (not vals), pending)] if pending else []
                     cells += [(v["bbox"][1], 2 * j + 1, [v]) for v in vals]
                     pending = []
+                elif not lines and pending:
+                    cells += [(c[1] + 2, 2 * j, pending)]
+                    pending = []
             cells += [(pending[0]["bbox"][1], 2 * j, pending)] if pending else []
+        val_cols = {j for _, j, ls in cells if j % 2 and is_value(ls[0]["text"])}
         if (len(colx) < 2 or sum(c[4] for c in g) < 3 or len(g) - sum(c[4] for c in g) > len(colx)
-                or {j for _, j, ls in cells if j % 2 and is_value(ls[0]["text"])} != set(range(1, 2 * len(colx), 2))
+                or len(val_cols) < 2 or 2 * len(val_cols) < len(colx)
                 or {j for _, j, _ in cells if not j % 2} != set(range(0, 2 * len(colx), 2))):
             continue
         rows = []
@@ -107,4 +112,48 @@ def cases_tables(page, body_lines, taken):
         head = int(not any(is_value(c) for c in grid[0]) and all(not c[4] for c in g if c[1] <= rows[0][0] <= c[3]))
         out.append(({"type": "tableau", "bbox": [round(v, 1) for v in region], "tableau": make_table(grid, header_rows=head)}, region))
     compte("tableau-en-cases", len(out))
+    return out
+
+
+def cross_tables(page, body_lines, taken, segments=None):
+    """Petits tableaux ouverts sans cadre extérieur (un filet horizontal traversé par ≥ 2 filets
+    verticaux alignés : en-tête au-dessus, une rangée de montants au-dessous)."""
+    hs, vs = segments or thin_segments(page)
+    sides = []
+    for v in sorted(vs, key=lambda r: (round(r.x0), r.y0)):
+        if sides and abs(sides[-1].x0 - v.x0) <= 1.0 and v.y0 <= sides[-1].y1 + 2.0:
+            sides[-1].y1 = max(sides[-1].y1, v.y1)
+        else:
+            sides.append(pymupdf.Rect(v))
+    out, taken = [], list(taken)
+    for h in sorted((r for r in hs if r.width >= 100), key=lambda r: r.y0):
+        hy = (h.y0 + h.y1) / 2
+        cross = [v for v in sides if h.x0 + 5 < (v.x0 + v.x1) / 2 < h.x1 - 5
+                 and v.y0 < hy - 5 and v.y1 > hy + 5]
+        if len(cross) < 2:
+            continue
+        y0, y1 = min(v.y0 for v in cross), max(v.y1 for v in cross)
+        if y1 - y0 > 120 or any(abs(v.y0 - y0) > 3 or abs(v.y1 - y1) > 3 for v in cross):
+            continue
+        region = pymupdf.Rect(h.x0, y0, h.x1, y1)
+        if any(region.intersects(t) for t in taken):
+            continue
+        lines = band_lines(body_lines, y0, y1, h.x0, h.x1)
+        if not lines or any(y0 <= mid_y(l) <= y1 and l not in lines
+                            and l["bbox"][2] > h.x0 and l["bbox"][0] < h.x1 for l in body_lines):
+            continue
+        seps = sorted(round((v.x0 + v.x1) / 2, 1) for v in cross)
+        cols = [h.x0] + seps + [h.x1]
+        head_l = [l for l in lines if mid_y(l) < hy]
+        body_l = [l for l in lines if mid_y(l) >= hy]
+        if not head_l or not body_l or any(is_value(clean_cell(l["text"])) for l in head_l) \
+                or not any(is_value(clean_cell(l["text"])) and mid_x(l) >= seps[0] - 1 for l in body_l):
+            continue
+        rows = [band_row(page, head_l, cols, seps), band_row(page, body_l, cols, seps)]
+        taken.append(region)
+        defauts_grille(rows, region, body_lines)
+        out.append(({"type": "tableau", "bbox": [round(v, 1) for v in region],
+                     "tableau": make_table(rows, header_rows=1)}, region))
+    if out:
+        compte("tableau-croix-sans-bordure", len(out))
     return out

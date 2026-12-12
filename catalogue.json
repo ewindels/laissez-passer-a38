@@ -14415,6 +14415,7 @@
         "texte_integral": true
       },
       "parseur": "pap-rap@2006",
+      "repere": true,
       "a_completer": [
         "date_publication"
       ]

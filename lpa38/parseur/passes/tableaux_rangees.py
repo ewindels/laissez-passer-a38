@@ -8,7 +8,7 @@ from ..modele import Cellule, morceaux
 from ..pipeline import compte
 from ..tableaux import is_value
 from ..texte import clean_cell, join_lines
-from .tableaux_cellules import ghost_seps, split_header_subcols
+from .tableaux_cellules import comment_col_levels, ghost_seps, split_header_subcols
 
 LABEL_LEADING = 1.4  # deux lignes d'un même libellé : au plus cet interligne (en tailles de police)
 LABEL_CENTER = 0.75  # une ligne d'un libellé centré sur son montant : au plus cet écart (en tailles de police)
@@ -36,6 +36,13 @@ def band_row(page, lines, cols, present):
                     if left and right and any(abs(a["bbox"][1] - b["bbox"][1]) <= 2 for a in left for b in right):
                         eff.append(x)
         eff = sorted(set(eff))
+    elif len(cols) > 2:
+        vals = [l for l in lines if is_value(clean_cell(l["text"]))]
+        cand = [x for x in cols[1:-1] if not any(l["bbox"][0] + 1 < x < l["bbox"][2] - 1 for l in lines)
+                and any(abs(a["bbox"][1] - b["bbox"][1]) <= 2 for a in lines if mid_x(a) < x for b in lines if mid_x(b) >= x)]
+        if cand and (len(vals) >= 2 or (not vals and len(cand) >= 2)):
+            eff = cand
+            compte("rangee-sans-filet-separee")
     bounds = [cols[0]] + eff + [cols[-1]]
     pieces = []
     for l in lines:
@@ -150,12 +157,22 @@ def _extract_value_levels(values, labels):
             levels[-1][1][j] = Cellule(clean_cell(l["text"]), [l])
         else:
             levels.append([l["bbox"][1], {j: Cellule(clean_cell(l["text"]), [l])}])
+    num_cols, text_cols = {j for j, l in values if _is_number_line(l)}, {}
     for j, l in values:
-        if not _is_number_line(l):
+        if _is_number_line(l):
+            continue
+        if j not in num_cols:
+            text_cols.setdefault(j, []).append(l)
+        else:
             level = next((v for v in levels if abs(l["bbox"][1] - v[0]) <= 2), None)
             if level is None or j in level[1]:
                 return None
             level[1][j] = Cellule(clean_cell(l["text"]), [l])
+    for j, clines in text_cols.items():
+        if (mapped := comment_col_levels(clines, levels, LABEL_LEADING)) is None:
+            return None
+        for k, cell in mapped.items():
+            levels[k][1][j] = cell
     size = max(l["size"] for _, l in values)
     merged = []
     for v in levels:
@@ -168,6 +185,8 @@ def _extract_value_levels(values, labels):
             merged.append(v)
     if len(merged) < 2 and not head:
         return None
+    if text_cols:
+        compte("colonne-commentaire-rangees")
     return head, labels, values, merged
 
 
@@ -258,8 +277,7 @@ def labelled_rows(lines, cols, present=None, strict=True):
             _is_number_line(l) and mid_x(l) >= cols[j + 1] - 1 for j, ls in by_col.items() for l in ls):
         return None
     values = [(j, l) for j, ls in by_col.items() if j >= val_start for l in ls]
-    extracted = _extract_value_levels(values, labels)
-    if extracted is None:
+    if not (extracted := _extract_value_levels(values, labels)):
         return None
     head, labels, values, levels = extracted
     return _pair_labels_to_levels(labels, values, levels, cols, head)

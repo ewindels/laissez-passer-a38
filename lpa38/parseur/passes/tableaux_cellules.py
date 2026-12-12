@@ -323,6 +323,25 @@ def split_header_subcols(lines, cols, present):
     return (top, bot) if top and bot else None
 
 
+def comment_col_levels(col_lines, levels, leading=1.4):
+    """Regroupe les lignes d'une colonne de commentaires (aucun montant) par interligne et associe
+    chaque bloc à la hauteur de montant correspondante. Renvoie `{idx_niveau: Cellule}` ou `None`."""
+    clusters = []
+    for l in sorted(col_lines, key=lambda l: l["bbox"][1]):
+        if clusters and l["bbox"][1] - clusters[-1][-1]["bbox"][1] <= leading * l["size"]:
+            clusters[-1].append(l)
+        else:
+            clusters.append([l])
+    out = {}
+    for cl in clusters:
+        y = cl[0]["bbox"][1]
+        k = min(range(len(levels)), key=lambda i: abs(levels[i][0] - y))
+        if abs(levels[k][0] - y) > max(2.5, 0.75 * cl[0]["size"]) or k in out:
+            return None
+        out[k] = Cellule(join_lines(clean_cell(l["text"]) for l in cl), cl)
+    return out
+
+
 # Adaptateurs de passes sur `Grille`
 
 def passe_cellules_fusionnees(g):
