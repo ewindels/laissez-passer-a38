@@ -110,6 +110,14 @@ class TestPublicationFiltreeSansStatut(unittest.TestCase):
             self.assertIn("demo/doc-brut/**", corpus_cmd)
             self.assertNotIn("demo/doc-ok/**", corpus_cmd)
 
+            # catalogue_public inclut admis + cite-seulement et exclut brut/absent
+            docs_cs = docs + [{"id": "etude-cs", "collection": "demo", "titre": "Étude",
+                               "reutilisation": {"regime": "cite-seulement"}}]
+            with open(os.path.join(root, "catalogue.json"), "w") as f:
+                json.dump({"documents": docs_cs}, f)
+            pub_mem = depot.catalogue_public(root)["documents"]
+            self.assertEqual([d["id"] for d in pub_mem], ["doc-ok", "etude-cs"])
+
     def test_sommaire_sans_statut_ni_bandeau_brut(self):
         sections = [{"id": "p001-y100", "page": 1, "niveau": 1, "titre": "Intro", "octets": [0, 120]}]
         som, octets = markdown.sommaires("/corpus/demo/doc-ok", "Document test", sections, [])

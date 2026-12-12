@@ -206,10 +206,16 @@ def _mirror_local(src, dst):
     shutil.copytree(src, dst)
 
 
-def est_admis(root, entry):
-    """Vrai si le document est construit et passe la porte de publication (`admis`)."""
-    mp = os.path.join(root, "corpus", entry["collection"], entry["id"], "document.json")
-    return os.path.isfile(mp) and json.load(open(mp)).get("verification", {}).get("statut") == "admis"
+def est_admis(root, entry, ref=None):
+    """Vrai si le document passe la porte de publication (`admis`, ou notice `cite-seulement`)."""
+    if (entry.get("reutilisation") or {}).get("regime") == "cite-seulement":
+        return True
+    rel = os.path.join("corpus", entry["collection"], entry["id"], "document.json")
+    for base in (root, ref):
+        if base and os.path.isfile(mp := os.path.join(base, rel)):
+            st = json.load(open(mp)).get("verification", {}).get("statut")
+            return bool(st) and st != "brut"
+    return False
 
 
 def exclusions_brut(root, cat):
@@ -218,16 +224,21 @@ def exclusions_brut(root, cat):
             if not est_admis(root, e) for arg in ("--exclude", f"{e['collection']}/{e['id']}/**")]
 
 
-def ecrire_catalogue_public(root, dst, entries=None):
-    """Écrit le `catalogue.json` public à `dst` : uniquement les documents `admis`, sans champ `statut`."""
-    from . import outils
+def catalogue_public(root, entries=None, ref=None):
+    """Dictionnaire `catalogue.json` public : uniquement `admis` (et `cite-seulement`), sans `statut`."""
     src = os.path.join(root, "catalogue.json")
     cat = json.load(open(src)) if os.path.isfile(src) else {"documents": list(entries or ())}
     cat["documents"] = [{k: v for k, v in e.items() if k != "statut"}
-                        for e in cat.get("documents", ()) if est_admis(root, e)]
+                        for e in cat.get("documents", ()) if est_admis(root, e, ref=ref)]
+    return cat
+
+
+def ecrire_catalogue_public(root, dst, entries=None):
+    """Écrit le `catalogue.json` public à `dst` : uniquement `admis`, sans champ `statut`."""
+    from . import outils
+    cat = catalogue_public(root, entries=entries)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
-    with open(dst, "w") as f:
-        f.write(outils.dump_catalogue(cat))
+    open(dst, "w").write(outils.dump_catalogue(cat))
     return len(cat["documents"])
 
 
@@ -404,16 +415,20 @@ def servir(root, host="127.0.0.1", port=8787):
                 if not head_only:
                     self.wfile.write(body)
                 return
-            p = resolve_path(self.path)
-            data = None
-            base, size = 0, p and os.path.getsize(p)
-            if not p:
-                data = resolve_vue_texte(self.path)
-                if data is not None:
-                    size = len(data)
-                    ctype = "text/plain; charset=utf-8"
-                elif (t := resolve_ligne(self.path)):
-                    p, base, size = t
+            if parsed.path.rstrip("/") == "/catalogue.json":
+                p, data = None, json.dumps(catalogue_public(root, ref=ref), ensure_ascii=False).encode("utf-8")
+                base, size, ctype = 0, len(data), "application/json; charset=utf-8"
+            else:
+                p = resolve_path(self.path)
+                data = None
+                base, size = 0, p and os.path.getsize(p)
+                if not p:
+                    data = resolve_vue_texte(self.path)
+                    if data is not None:
+                        size = len(data)
+                        ctype = "text/plain; charset=utf-8"
+                    elif (t := resolve_ligne(self.path)):
+                        p, base, size = t
             if not p and data is None:
                 self.send_error(404)
                 return

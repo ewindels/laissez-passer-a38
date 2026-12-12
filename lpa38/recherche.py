@@ -94,9 +94,22 @@ def _lire_json(path):
         return json.load(f)
 
 
-def _charger_catalogue(root):
+def _charger_catalogue(root, ref=None):
     p = os.path.join(root, "catalogue.json")
-    return (_lire_json(p).get("documents") or []) if os.path.isfile(p) else []
+    if not os.path.isfile(p):
+        return []
+    docs = _lire_json(p).get("documents") or []
+    out = []
+    for d in docs:
+        if (d.get("reutilisation") or {}).get("regime") == "cite-seulement":
+            out.append(d)
+            continue
+        col, doc_id = d.get("collection") or "", d.get("id") or ""
+        mp = _resoudre_chemin(root, ref, os.path.join("corpus", col, doc_id, "document.json"))
+        if mp and (_lire_json(mp).get("verification") or {}).get("statut") == "brut":
+            continue
+        out.append(d)
+    return out
 
 
 def _lister_series(root, ref=None):
@@ -119,11 +132,11 @@ def _plage_editions_serie(serie_data):
     return f"{lo}–{hi}" if lo != hi else str(lo)
 
 
-def chercher_catalogue(root, termes, requete_norm="", collection=None, annee=None, limite=LIMITE_DEFAUT):
+def chercher_catalogue(root, termes, requete_norm="", collection=None, annee=None, limite=LIMITE_DEFAUT, ref=None):
     """Recherche dans `catalogue.json` avec filtres optionnels `collection`, `annee`."""
     col_norm = collection.strip("/").lower() if collection else None
     candidats = []
-    for d in _charger_catalogue(root):
+    for d in _charger_catalogue(root, ref=ref):
         col = d.get("collection") or ""
         if col_norm and col.lower() != col_norm and not col.lower().startswith(col_norm + "/"):
             continue
@@ -433,7 +446,7 @@ def executer_recherche(root, query_string, ref=None):
         payload["texte"], payload["repli_or"] = res_tx, res_tx["repli_or"]
     else:
         if perimetre in ("catalogue", "unifie"):
-            res_cat = chercher_catalogue(root, termes, requete_norm, collection=collection, annee=annee, limite=limite)
+            res_cat = chercher_catalogue(root, termes, requete_norm, collection=collection, annee=annee, limite=limite, ref=ref)
             payload["catalogue"] = res_cat
             payload["repli_or"] = payload["repli_or"] or res_cat["repli_or"]
         if perimetre in ("series", "unifie"):
