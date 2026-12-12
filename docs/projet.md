@@ -21,37 +21,15 @@
 - **Correction du tableau abstrait par la surcouche** (`calculs[2].somme`, `rangees[6].chemin`) et vérification dans `totaux-tableaux` qu'un parent vaut la somme de ses enfants.
 - **Fond grisé des rangées de tableau** (`mise-en-forme-grisee`) : information visuelle non conservée par le format (par exemple les modalités de calcul de l'impôt grisées dans la table de correspondance juridique des VM tome II).
 
-## Accès des agents : chercher, puis lire par identifiant
+## Accès des agents (après mise en ligne)
 
-**Constat (mesuré le 2026-12-10 sur 400 PAP et RAP).**
-- Pour lire un document sans tout télécharger, un agent doit charger `plan.json` en entier. Il fait 123 Ko en médiane (environ 35 000 tokens) et jusqu'à 750 Ko (environ 210 000 tokens, plus que le contexte d'un agent). Il en tire en général un seul passage.
-- Les sections de niveau 1 et 2 tiennent en 1,2 Ko (environ 350 tokens) en médiane.
-- Les tableaux n'ont pas de titre : `titre` est `null` pour tous les tableaux du document médian. Un agent ne peut les choisir qu'en lisant leurs colonnes.
-- La page d'un document et la page d'une entité sont dessinées en JavaScript. Un agent de recherche web (qui fait un simple GET, sans JavaScript) et un moteur de recherche ne voient que l'en-tête et un lien vers `texte.md`, qui fait jusqu'à plusieurs Mo.
+L'interface HTTP existante couvre déjà le HTML sans JavaScript par section (`sitemap.xml`), la lecture par identifiant bornée (`sommaire/<id>.md`, `texte/<id>.md`, `tableaux/<id>.json`), les résumés de séries (`resume/<cle>.md`) et l'endpoint `/recherche` unifié (catalogue, clés de séries, plein texte intra-document). Restent, si le besoin se confirme après la mise en ligne :
 
-**Principe.** On cherche d'abord, on lit ensuite par identifiant, et les chiffres s'interrogent au lieu de se lire. Le serveur résout l'identifiant : l'agent n'a plus besoin des plages d'octets ni d'une carte complète.
-
-**Trois portes, une seule couche HTTP.**
-1. **HTML lisible sans JavaScript**, pour les moteurs de recherche et les agents de recherche web. C'est la porte de découverte la plus courante, et la seule que ces agents savent ouvrir. Une page par section (texte et tableaux, quelques Ko), avec un titre parlant, le fil d'Ariane, la provenance et des liens vers la section voisine et vers le sommaire. La page d'un document devient un sommaire en HTML. Le JavaScript peut enrichir ces pages, mais pas porter le texte.
-2. **GET qui renvoient du texte court**, pour tout agent qui sait suivre une URL, sans installation. Tous renvoient du Markdown ou du CSV par défaut :
-   - `/recherche?q=…&collection=…&annee=…&doc=…` : 5 à 10 résultats, chacun avec le document, le chemin de sections, la page, un extrait de deux lignes et l'adresse à lire ;
-   - le sommaire en morceaux, une section en Markdown et un tableau en Markdown sont faits (`sommaire/<id>.md`, `texte/<id>.md` : `docs/format.md`, section 6) ;
-   - `/corpus/…/<doc-id>/tableaux/<tableau-id>.csv` : un tableau en CSV, à produire au build s'il manque aux agents (le Worker ne met rien en forme) ;
-   - `/requete?sql=…` : une requête en lecture seule sur les observations (aujourd'hui possible seulement avec DuckDB à distance sur `observations.parquet`), chaque ligne avec sa provenance.
-   `llms.txt` décrit ces adresses en quelques lignes, avec un exemple de parcours complet.
-3. **Serveur MCP** (`chercher`, `sommaire`, `lire`, `tableau`, `requete`) : une mince enveloppe des mêmes adresses, pour les agents qui l'installent. Il ne fait rien que les GET ne fassent.
-
-**Parcours visés.**
-- Texte : une recherche (environ 1 500 tokens), puis une section (1 000 à 3 000 tokens). Deux appels, environ 4 000 tokens, contre au moins 35 000 aujourd'hui avant toute lecture.
-- Chiffre : une requête (moins de 500 tokens), puis le tableau en CSV si l'agent veut vérifier.
-
-**Dans l'ordre.**
-Faits : le nom de chaque tableau (`nom`), la lecture par identifiant (sections, tableaux et sommaire en Markdown), les pages de lecture HTML sans JavaScript avec `sitemap.xml` (`docs/format.md`, section 3), l'index des clés et le résumé des entités de séries (section 9). Restent :
-1. Les pages d'entité de série restent dessinées en JavaScript (`s/entite.html`) : les écrire en HTML si les moteurs de recherche ne les indexent pas.
-2. **Recherche plein texte par mots-clés** : les agents cherchent des termes exacts (« P157 », « titre 2 », intitulés d'actions). D1 avec FTS5 gère aussi les filtres par collection et par année ; un index statique découpé sur R2 est l'autre option. Une recherche sémantique ne viendrait qu'ensuite, en complément.
-3. **Serveur MCP** sur ces adresses.
-
-**Ce qui part.** `plan.json` n'a plus à être publié (le sommaire en morceaux le remplace), ni les plages d'octets annoncées aux agents dans `llms.txt` (`texte.md` et `tableaux.jsonl` restent lisibles en entier). On garde en local ce qui sert encore au build (`pages_tailles`).
+- **Recherche plein texte inter-documents** : index plein texte global par mots-clés (D1 FTS5 ou index statique découpé sur R2) filtrable par collection et par année ; recherche sémantique éventuellement ensuite, en complément.
+- **Pages d'entité de série sans JavaScript** : `s/entite.html` reste dessiné en JavaScript ; les écrire en HTML statique si les moteurs de recherche ne les indexent pas.
+- **Tableaux en CSV et requêtes SQL** : `/corpus/…/<doc-id>/tableaux/<tableau-id>.csv` (à produire au build si utile) et `/requete?sql=…` en lecture seule sur les observations avec provenance (aujourd'hui possible seulement avec DuckDB à distance sur `observations.parquet`).
+- **Serveur MCP** (`chercher`, `sommaire`, `lire`, `tableau`, `requete`) : mince enveloppe des mêmes endpoints HTTP, une fois le site en ligne.
+- **Retirer `plan.json` de la publication** : le sommaire en morceaux le remplace ; garder en local uniquement ce qui sert encore au build (`pages_tailles`).
 
 ## Pages d'entités et liens
 
