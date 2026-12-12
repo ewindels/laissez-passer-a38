@@ -74,7 +74,7 @@ signalements/
 
 **Un document publié = sa source + ses dérivés.** La source est le fichier officiel rangé dans `archive/` : publiée une fois sur R2 (`archive/…`), jamais modifiée ni copiée, vérifiée par le SHA-256 de `catalogue.json`. Tout le reste en dérive : `corpus/`, `series/` et le site. Aucun dérivé ne recopie la source ; il la lie (le site pointe sur `archive/<fichier_local>`).
 
-`corpus/` et `series/` sont entièrement générés et publiés sur Cloudflare R2 (`lpa38 publier` / `lpa38 sync`), avec `archive/`. Git ne suit que le code, les fichiers écrits à la main (`catalogue.json`, `referentiels/`, `corrections/`, `signalements/`) et `etat-corpus.jsonl` (statuts, avertissements, empreintes SHA-256).
+`corpus/` et `series/` sont entièrement générés et publiés sur Cloudflare R2 (`lpa38 publier` / `lpa38 sync`), avec `archive/`. `archive/` se copie sans suppression ; `--archive` ne transfère qu'elle. Git ne suit que le code, les fichiers écrits à la main (`catalogue.json`, `referentiels/`, `corrections/`, `signalements/`) et `etat-corpus.jsonl` (statuts, avertissements, empreintes SHA-256).
 
 **Servir un tableau ou une entité.** Un client peut lire un tableau par un simple `GET` à `corpus/<collection>/<doc-id>/tableaux/<id>.json` ou une entité à `series/<serie>/entites/<clé>.json`. Le Worker Cloudflare (`worker/README.md`) — et `lpa38 servir` en local — sert directement la plage d'octets correspondante dans le `.jsonl` grâce à l'index `.octets.json`.
 

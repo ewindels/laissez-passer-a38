@@ -157,6 +157,10 @@ def resume_stats(s):
             f"{s.get('elapsedTime', 0):.0f} s")
 
 
+def _remote(remote):
+    return remote or R2_DEFAUT
+
+
 def _rclone(root, args):
     """Lance rclone (parallèle, journal JSON) ; affiche la progression ; renvoie les dernières statistiques."""
     if not shutil.which("rclone"):
@@ -176,13 +180,35 @@ def _rclone(root, args):
     return stats
 
 
-def sync(root, remote=R2_DEFAUT, dry_run=False):
-    """Synchronise `archive/` et `.cache/ref/` depuis R2, puis aligne `corpus/` et `series/` locaux."""
+# `archive/` ne se régénère pas : rclone `copy` (jamais `sync`) n'y supprime rien, ni sur R2 ni en local.
+# Un PDF déposé ici et pas encore envoyé survit à `lpa38 sync`.
+ARCHIVE_EXCLUSIONS = ["--exclude", "**/.env", "--exclude", "**/.DS_Store"]
+
+
+def copier_archive(root, remote, montee, dry_run=False):
+    """Copie `archive/` vers R2 (`montee`) ou depuis R2, sans rien supprimer à la destination."""
+    local, distant = os.path.join(main_root(root), "archive"), f"{_remote(remote)}/archive"
+    src, dst = (local, distant) if montee else (distant, local)
+    if not montee:
+        os.makedirs(local, exist_ok=True)
+    elif not os.path.isdir(local):
+        return None
+    print(f"archive : {src} -> {dst}")
+    flags = ["--checksum"] + (["--dry-run"] if dry_run else [])
+    return _rclone(root, ["copy"] + flags + ARCHIVE_EXCLUSIONS + [src, dst])
+
+
+def sync(root, remote=None, dry_run=False, archive_seule=False):
+    """Copie `archive/` depuis R2 ; sauf `archive_seule`, synchronise aussi `.cache/ref/` et aligne
+    `corpus/` et `series/` locaux."""
+    copier_archive(root, remote, montee=False, dry_run=dry_run)
+    if archive_seule:
+        return
+    remote = _remote(remote)
     main = main_root(root)
     ref = ref_root(root)
     flags = ["--checksum"] + (["--dry-run"] if dry_run else [])
     for src, dst in [
-        (f"{remote}/archive", os.path.join(main, "archive")),
         (f"{remote}/corpus", os.path.join(ref, "corpus")),
         (f"{remote}/series", os.path.join(ref, "series")),
     ]:
@@ -242,19 +268,24 @@ def ecrire_catalogue_public(root, dst, entries=None):
     return len(cat["documents"])
 
 
-def publier(root, cat, remote=R2_DEFAUT, build_site_fn=None, local_only=False, dry_run=False):
+def publier(root, cat, remote=None, build_site_fn=None, local_only=False, dry_run=False,
+            archive_seule=False):
     """Publie sur R2 (deltas par empreinte, uniquement les documents `admis`), met à jour `.cache/ref/`
-    et `etat-corpus.jsonl`."""
-    main = main_root(root)
+    et `etat-corpus.jsonl`. Avec `archive_seule`, envoie seulement `archive/` et ne touche à rien d'autre."""
+    if archive_seule:
+        stats = copier_archive(root, remote, montee=True, dry_run=dry_run)
+        print("bilan archive" + (" (dry-run)" if dry_run else "") + " : "
+              + (resume_stats(stats) if stats else "pas de statistiques"))
+        return 0
     ref = ref_root(root)
     if build_site_fn and not local_only:
         build_site_fn()
     if not local_only:
+        remote = _remote(remote)
         flags = ["--checksum"] + (["--dry-run"] if dry_run else [])
         excl_corpus = exclusions_brut(root, cat)
-        bilans = []
+        bilans = [("archive", copier_archive(root, remote, montee=True, dry_run=dry_run))]
         uploads = [
-            (os.path.join(main, "archive"), f"{remote}/archive", ["--exclude", "**/.env", "--exclude", "**/.DS_Store"]),
             (os.path.join(root, "corpus"), f"{remote}/corpus", excl_corpus),
             (os.path.join(root, "series"), f"{remote}/series", []),
             (os.path.join(root, "dist", "site"), remote,

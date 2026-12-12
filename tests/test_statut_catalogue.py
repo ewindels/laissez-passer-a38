@@ -110,6 +110,18 @@ class TestPublicationFiltreeSansStatut(unittest.TestCase):
             self.assertIn("demo/doc-brut/**", corpus_cmd)
             self.assertNotIn("demo/doc-ok/**", corpus_cmd)
 
+            # archive/ ne se régénère pas : copie sans suppression, et --archive n'envoie qu'elle
+            os.makedirs(os.path.join(root, "archive"), exist_ok=True)
+            for seule in (False, True):
+                appels.clear()
+                with mock.patch.object(depot, "_rclone", side_effect=lambda r, args: appels.append(args) or {}):
+                    with contextlib.redirect_stdout(io.StringIO()):
+                        depot.publier(root, cat, remote="r2:test", dry_run=True, archive_seule=seule)
+                        depot.sync(root, remote="r2:test", dry_run=True, archive_seule=seule)
+                archive_cmds = [a for a in appels if any(x.endswith("archive") for x in a)]
+                self.assertEqual([a[0] for a in archive_cmds], ["copy", "copy"])
+                self.assertEqual(len(appels) == 2, seule)
+
             # catalogue_public inclut admis + cite-seulement et exclut brut/absent
             docs_cs = docs + [{"id": "etude-cs", "collection": "demo", "titre": "Étude",
                                "reutilisation": {"regime": "cite-seulement"}}]

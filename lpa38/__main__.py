@@ -568,18 +568,19 @@ def main(argv=None):
     c.add_argument("--serie")
     c.add_argument("--type", help="aberrant, trou, somme-impot…")
     c.add_argument("--max", type=int, default=50)
-    c = cmd("sync", "synchronise archive/ et .cache/ref/ depuis R2 (via rclone)",
-            lambda a, cat: depot.sync(ROOT, a.remote, a.dry_run))
-    c.add_argument("--remote", default=depot.R2_DEFAUT, help="remote rclone (défaut : $LPA38_R2 ou r2:lpa38)")
-    c.add_argument("--dry-run", action="store_true", help="affiche sans transférer")
+    c_sync = cmd("sync", "copie archive/ et synchronise .cache/ref/ depuis R2 (via rclone)",
+                 lambda a, cat: depot.sync(ROOT, a.remote, a.dry_run, a.archive))
     c = cmd("publier", "publie archive/, corpus/, series/ et le site sur R2, met à jour .cache/ref/ et etat-corpus.jsonl",
             lambda a, cat: depot.publier(ROOT, cat, a.remote,
                                          None if a.sans_site else (lambda: build_site(list(cat.values()), ROOT)),
-                                         a.local, a.dry_run))
-    c.add_argument("--remote", default=depot.R2_DEFAUT, help="remote rclone (défaut : $LPA38_R2 ou r2:lpa38)")
+                                         a.local, a.dry_run, a.archive))
     c.add_argument("--local", action="store_true", help="met à jour .cache/ref/ et etat-corpus.jsonl sans pousser sur R2")
     c.add_argument("--sans-site", action="store_true", help="ne régénère pas le site avant publication")
-    c.add_argument("--dry-run", action="store_true", help="affiche sans transférer")
+    for x in (c_sync, c):
+        x.add_argument("--archive", action="store_true",
+                       help="seulement archive/ (copie sans suppression) : le reste se reconstruit")
+        x.add_argument("--remote", help="remote rclone (défaut : $LPA38_R2 ou r2:lpa38)")
+        x.add_argument("--dry-run", action="store_true", help="affiche sans transférer")
     c = cmd("servir", "sert l'interface publique A38 en local (HTTP avec Range, comme R2)",
             lambda a, cat: depot.servir(ROOT, a.host, a.port))
     c.add_argument("--host", default="127.0.0.1")
