@@ -16,7 +16,7 @@ lu dans la présentation du programme par action et titre ; sans `titre`, il vau
 Clés (alignées sur `nomenclature-budgetaire.json`, `depenses-fiscales` et `indicateurs-performance`) :
 - `mission:<slug>` (niveau `mission`) ;
 - `programme:PNNN` (niveau `programme`) ;
-- `action:PNNN-NN` (niveau `action`).
+- `action:PNNN-NN` (niveau `action`, suffixée `-<millésime>` si le code est réutilisé après une rupture déclarée dans `ruptures`).
 
 Contrôles (`lpa38 series --anomalies`) :
 - `somme-actions-programme` : somme des actions = montant du programme (par édition, année, grandeur, référence) ;
@@ -38,7 +38,7 @@ SERIE = "credits-budgetaires"
 SCHEMA = "credits-par-action"
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REFERENTIEL = "referentiels/entites/correspondances-credits-budgetaires.json"
-LISTES = ("changements_perimetre", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
+LISTES = ("changements_perimetre", "ruptures", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
 
 _ANNOT_LIBELLE_RE = re.compile(
     r"\s*\((?:ancien|nouveau|supprim[ée]|libell[ée]\s+modifi[ée]|cr[ée][ée]e?)\)\s*",
@@ -184,13 +184,19 @@ def lignes_credits(tabs, doc_id, dtype, phases):
     return [l for l in lignes if l["valeurs"]], titres
 
 
-def _cle_record(r, m_cle):
+def _cle_record(r, m_cle, mil=None, ruptures=None):
     niv = r["niveau"]
     if niv == "mission":
-        return m_cle or "mission:inconnue"
-    if niv == "programme":
-        return f"programme:{r['programme']}"
-    return f"action:{r['programme']}-{r['action']}"
+        cle = m_cle or "mission:inconnue"
+    elif niv == "programme":
+        cle = f"programme:{r['programme']}"
+    else:
+        cle = f"action:{r['programme']}-{r['action']}"
+    if ruptures and cle in ruptures and mil is not None:
+        seuils = [m for m in ruptures[cle] if m <= mil]
+        if seuils:
+            return f"{cle}-{seuils[-1]}"
+    return cle
 
 
 def _sommes(type_, termes, total, imprimes, sommes, debut, cle, ed_id, mil):
@@ -220,6 +226,12 @@ def construire(eds, ref, nomenclature, cle_mission):
     changements_decl = {
         (c.get("cle"), c.get("millesime")) for c in ref.get("changements_perimetre", [])
     }
+    ruptures_decl = defaultdict(list)
+    for c in ref.get("ruptures", []):
+        if c.get("cle") and c.get("millesime") is not None:
+            ruptures_decl[c["cle"]].append(c["millesime"])
+    for ms in ruptures_decl.values():
+        ms.sort()
 
     entites_map = {}
     points = []
@@ -256,7 +268,7 @@ def construire(eds, ref, nomenclature, cle_mission):
             prog_code = r.get("programme")
             p_cle = f"programme:{prog_code}" if prog_code else None
             act_code = r.get("action")
-            cle = _cle_record(r, m_cle)
+            cle = _cle_record(r, m_cle, mil, ruptures_decl)
             src = r["source"]
             intit = r["intitule"]
 
@@ -372,7 +384,7 @@ def construire(eds, ref, nomenclature, cle_mission):
             m_cle = series.mission_de(r, mil, cle_mission, prog_info)
             for v in r["valeurs"]:
                 pts_titres.append({
-                    "cle": _cle_record(r, m_cle),
+                    "cle": _cle_record(r, m_cle, mil, ruptures_decl),
                     "niveau": r["niveau"],
                     "mission": m_cle,
                     "programme": f"programme:{r['programme']}",
@@ -510,7 +522,7 @@ def ecrire(root, entites, points, etats, meta):
     doc = {
         "serie": SERIE,
         "description": "Crédits budgétaires (AE et CP en €) par mission, programme et action, prévu en PAP et exécuté en RAP.",
-        "cle": "mission:<slug>, programme:PNNN ou action:PNNN-NN (partagées avec nomenclature-budgetaire.json).",
+        "cle": "mission:<slug>, programme:PNNN ou action:PNNN-NN (suffixée -<millésime> en cas de rupture ; partagées avec nomenclature-budgetaire.json).",
         "unite": "€",
         "grandeurs": {
             "ae": "Autorisations d'engagement",

@@ -203,9 +203,9 @@ Alimentée par le schéma `recettes-fiscales` et les enregistrements `recette-fi
 Série globale pour toutes les collections PAP/RAP (`pap-rap@2006`), alimentée par le schéma `credits-par-action`.
 
 - **Source des points** : `programme-et-action` (missions, programmes, actions ; les sous-actions `NN-MM` des PAP depuis 2023 sont exclues pour rester homogène avec les RAP), complété par `programme-et-titre` (PAP) et `total-mission` (RAP) pour le total de mission, et par un lecteur de secours pour les actions regroupées du PAP 2006. Le détail par titre budgétaire (`titre` : `T2`, `T3`, `T4`, `T5`, `T6`, `T7`, `hors-T2`) vient d'`action-et-titre`, complété par `premier-euro` en l'absence de présentation par titre ; un point sans `titre` vaut tous titres (ne pas additionner les deux).
-- **Clés** : `mission:<slug>`, `programme:PNNN`, `action:PNNN-NN`.
+- **Clés** : `mission:<slug>`, `programme:PNNN`, `action:PNNN-NN` (avec `-<millésime>` si un code est réutilisé après une rupture).
 - **Grandeurs et unité** : `ae` et `cp`, en euros exacts (`€`), `nature` (`prevision` ou `realisation`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `etat` (`chiffre`, `sans-objet`, `autre`).
-- **Référentiel** `referentiels/entites/correspondances-credits-budgetaires.json` : renommages, `changements_perimetre`, `ecarts_reconnus`.
+- **Référentiel** `referentiels/entites/correspondances-credits-budgetaires.json` : renommages, `changements_perimetre`, `ruptures`, `ecarts_reconnus`.
 - **Contrôles** : `somme-actions-programme`, `somme-programmes-mission`, `point-double`, `rupture-intitule`, `etat-autre`.
 
 ### `emplois`

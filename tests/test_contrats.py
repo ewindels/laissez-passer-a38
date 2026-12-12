@@ -777,6 +777,64 @@ class TestSommeMission(unittest.TestCase):
         }}
         self.assertEqual(calculs([t_sans], 0)[0]["lecture"], "portee")
 
+    def test_credits_budgetaires_rupture_scinde_entite_et_titres(self):
+        """Une entrée `ruptures` dans `correspondances-credits-budgetaires.json` scinde l'entité
+        et ses points par titre en deux clés distinctes (`<cle>` avant, `<cle>-<millesime>` dès `millesime`)."""
+        def pt(annee, val, titre=None):
+            d = {"grandeur": "cp", "annee": annee, "nature": "realisation", "reference": "execution",
+                 "brut": str(val), "valeur": val, "etat": "chiffre", "cellule": {"tableau": "t1", "rangee": 1, "colonne": 1}}
+            return {**d, "titre": titre} if titre else d
+
+        eds = [
+            {
+                "id": "plr-2009-rap-ecologie", "collection": "plr/rap-ecologie",
+                "millesime": 2009, "document_type": "rap", "unite": "€",
+                "lignes": [
+                    {"niveau": "programme", "mission": "Écologie", "programme": "P174", "action": None,
+                     "intitule": "Énergie", "valeurs": [pt(2008, 100)], "source": "plr-2009#t1"},
+                    {"niveau": "action", "mission": "Écologie", "programme": "P174", "action": "03",
+                     "intitule": "Travaux miniers", "valeurs": [pt(2008, 100)], "source": "plr-2009#t1"},
+                ],
+                "titres": [
+                    {"niveau": "action", "mission": "Écologie", "programme": "P174", "action": "03",
+                     "intitule": "Travaux miniers", "valeurs": [pt(2008, 100, "T6")], "source": "plr-2009#t2"},
+                ],
+            },
+            {
+                "id": "plr-2020-rap-ecologie", "collection": "plr/rap-ecologie",
+                "millesime": 2020, "document_type": "rap", "unite": "€",
+                "lignes": [
+                    {"niveau": "programme", "mission": "Écologie", "programme": "P174", "action": None,
+                     "intitule": "Énergie", "valeurs": [pt(2020, 500)], "source": "plr-2020#t1"},
+                    {"niveau": "action", "mission": "Écologie", "programme": "P174", "action": "03",
+                     "intitule": "Véhicules propres", "valeurs": [pt(2020, 500)], "source": "plr-2020#t1"},
+                ],
+                "titres": [
+                    {"niveau": "action", "mission": "Écologie", "programme": "P174", "action": "03",
+                     "intitule": "Véhicules propres", "valeurs": [pt(2020, 500, "T6")], "source": "plr-2020#t2"},
+                ],
+            },
+        ]
+        ref = {
+            "changements_perimetre": [],
+            "ruptures": [{"cle": "action:P174-03", "millesime": 2020}],
+            "ecarts_reconnus": [],
+        }
+        entites, points, etats, anomalies, _ = credits_budgetaires.construire(
+            eds, ref, {"programmes": []}, lambda m, _: "mission:ecologie",
+        )
+        par_cle = {e["cle"]: e for e in entites}
+        self.assertIn("action:P174-03", par_cle)
+        self.assertIn("action:P174-03-2020", par_cle)
+        self.assertEqual(par_cle["action:P174-03"]["intitule_courant"], "Travaux miniers")
+        self.assertEqual(par_cle["action:P174-03-2020"]["intitule_courant"], "Véhicules propres")
+        self.assertEqual(
+            {(p["cle"], p["annee"], p.get("titre")) for p in points if p["niveau"] == "action"},
+            {("action:P174-03", 2008, None), ("action:P174-03", 2008, "T6"),
+             ("action:P174-03-2020", 2020, None), ("action:P174-03-2020", 2020, "T6")},
+        )
+        self.assertEqual(anomalies, [])
+
 
 if __name__ == "__main__":
     unittest.main()

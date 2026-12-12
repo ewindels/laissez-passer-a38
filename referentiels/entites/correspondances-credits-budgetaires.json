@@ -58,5 +58,15 @@
       "date": "2026-12-03"
     }
   ],
+  "ruptures": [
+    {
+      "cle": "action:P174-03",
+      "millesime": 2020,
+      "source": ["plr-2009-rap-ecologie#p015-t242", "plf-2020-pap-ecologie#p015-t249"],
+      "pourquoi": "Réutilisation du numéro d'action 03 de P174 : « Travaux de sécurité dans les mines, indemnisation et expropriations sur les sites miniers (ancien) » (millésimes 2006–2009) puis « Aides à l'acquisition de véhicules propres (nouvelle) » à partir du PLF 2020.",
+      "auteur": "agent",
+      "date": "2026-12-12"
+    }
+  ],
   "ecarts_reconnus": []
 }
