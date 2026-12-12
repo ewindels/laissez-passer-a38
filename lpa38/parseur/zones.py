@@ -4,6 +4,7 @@ import collections
 import re
 
 from .gabarits import actif
+from .geometrie import centre_in, rows_by_y
 from .pipeline import compte
 from .texte import join_lines, union
 
@@ -26,14 +27,35 @@ def zone(line, page_height):
 
 
 
-def mark_running_header(all_lines, heights):
-    """Prolonge l'en-tête de page vers le bas quand l'en-tête courant tient sur plusieurs lignes.
+def _repeated_key(row, h, rects):
+    """Clé `(zone, texte normalisé, y // 4)` d'une rangée candidate en haut ou bas de page, ou None."""
+    if rects and any(centre_in(l, rects) for l in row):
+        return None
+    y0 = min(l["bbox"][1] for l in row)
+    y1 = max(l["bbox"][3] for l in row)
+    if y1 <= h * 0.20:
+        side, pos = "entete", round(y0 / 4)
+    elif y0 >= h * 0.85:
+        side, pos = "pied", round((h - y0) / 4)
+    else:
+        return None
+    text = join_lines(l["text"] for l in row).strip()
+    if not text or len(text) >= 150:
+        return None
+    norm = re.sub(r"\s+", " ", re.sub(r"\d+", "#", text.lower())).strip()
+    return (side, norm, pos)
+
+
+def mark_running_header(all_lines, heights, exclude_pages=(), table_rects=None):
+    """Prolonge l'en-tête de page vers le bas quand l'en-tête courant tient sur plusieurs lignes,
+    puis marque les éléments de gabarit répétés à position fixe (en-têtes, pieds, numéros de page)
+    aux bords haut et bas du corps (`gabarit-repete`).
 
     Une ligne du corps appartient à l'en-tête si elle colle à l'en-tête (interligne d'au plus
     `running_header_gap`, profil), finit avant `running_header_limit` (profil), et si son rang sous l'en-tête et sa
     taille se retrouvent sur au moins un quart des pages (un titre courant, pas le début du texte).
     La suite d'une ligne d'en-tête trop longue (même taille, juste dessous) en fait aussi partie.
-    Ces lignes sont marquées `zone = "entete"`, que `zone` respecte.
+    Ces lignes sont marquées `zone = "entete"` ou `"pied"`, que `zone` respecte.
     """
     def chain(lines, h):
         """Lignes du corps accrochées à l'en-tête, de haut en bas."""
@@ -68,6 +90,27 @@ def mark_running_header(all_lines, heights):
             l["zone"] = "entete"
             compte("entete-courant-sur-plusieurs-lignes")
             prev = k
+
+    # Éléments de gabarit répétés à position fixe au bord haut ou bas du corps, hors tableaux et pages de fiches.
+    page_rows = []
+    rep = collections.Counter()
+    for pno, (lines, h) in enumerate(zip(all_lines, heights)):
+        if pno in exclude_pages:
+            continue
+        rects = (table_rects or {}).get(pno, ())
+        rows = rows_by_y([l for l in lines if zone(l, h) == "corps" and not l.get("vertical")])
+        keyed = [(r, _repeated_key(r, h, rects)) for r in rows]
+        page_rows.append(keyed)
+        rep.update({k for _, k in keyed if k is not None})
+    min_rep = max(5, 0.15 * len(all_lines))
+    for keyed in page_rows:
+        for seq, side in ((keyed, "entete"), (reversed(keyed), "pied")):
+            for row, k in seq:
+                if k is None or k[0] != side or rep[k] < min_rep:
+                    break
+                for l in row:
+                    l["zone"] = side
+                compte("gabarit-repete")
 
 
 def page_offset(all_lines, heights):
