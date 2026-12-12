@@ -192,6 +192,13 @@ def recolle_intitules(rows, colonne=None, sure=False):
     suffit. Un intitulé recollé resté seul sur sa rangée, que la rangée suivante (à montants) continue,
     descend sur celle-ci : les montants étaient sur sa dernière ligne."""
     out, recollee = [], False
+    deux_lignes = set()
+    if colonne is None and not sure:
+        for r in rows:
+            e = _ecrites(r)
+            if e and any(_montant(r[k], k) for k in e):
+                for j in range(e[0]):
+                    deux_lignes.add(j)
     for r in rows:
         r, p = list(r), out[-1] if out else None
         e = _ecrites(r)
@@ -201,6 +208,14 @@ def recolle_intitules(rows, colonne=None, sure=False):
             p[j], recollee = joindre((p[j], r[j]), join_lines([p[j], r[j]])), True
             compte("intitule-objectif-indicateur-recolle" if sure else "intitule-recolle")
             continue
+        if p and colonne is None and not sure and len(e) >= 2 and (j := e[0]) in deux_lignes and j < len(p) \
+                and (p[j] or "").strip() and not any(_montant(c, k) for k, c in enumerate(p[:j + 1])) \
+                and any(_montant(c, k) for k, c in enumerate(p[j + 1:], j + 1)) \
+                and any(_montant(c, k) for k, c in enumerate(r[j + 1:], j + 1)) \
+                and not _montant(r[j], j) and coupe(p[j], r[j]) and not UN_NOMBRE.search(r[j]):
+            p[j] = joindre((p[j], r[j]), join_lines([p[j], r[j]]))
+            r[j] = ""
+            compte("intitule-recolle-avec-montants")
         if recollee and len(e) > 1 and _ecrites(p) == [e[0]] and coupe(p[j := e[0]], r[j]):
             r[j] = joindre((p[j], r[j]), join_lines([p[j], r[j]]))
             out.pop()

@@ -20,6 +20,7 @@ from .tableaux_cellules import (
     passe_cellules_absentes,
     passe_cellules_fusionnees,
     passe_colonne_montants,
+    passe_colonnes_fantomes,
     passe_entete_hors_cellule,
     passe_groupes_pleine_largeur,
 )
@@ -34,6 +35,7 @@ PASSES_CELLULES = (
     Passe("entete-hors-cellule-remis", passe_entete_hors_cellule),
     Passe("rangees-empilees-separees", passe_rangees),
     Passe("rangee-de-groupe-pleine-largeur", passe_groupes_pleine_largeur),
+    Passe("colonne-fantome-fusionnee", passe_colonnes_fantomes),
 )
 
 

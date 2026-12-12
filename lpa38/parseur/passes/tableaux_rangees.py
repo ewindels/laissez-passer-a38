@@ -8,6 +8,7 @@ from ..modele import Cellule, morceaux
 from ..pipeline import compte
 from ..tableaux import is_value
 from ..texte import clean_cell, join_lines
+from .tableaux_cellules import ghost_seps, split_header_subcols
 
 LABEL_LEADING = 1.4  # deux lignes d'un même libellé : au plus cet interligne (en tailles de police)
 LABEL_CENTER = 0.75  # une ligne d'un libellé centré sur son montant : au plus cet écart (en tailles de police)
@@ -16,32 +17,6 @@ LABEL_CENTER = 0.75  # une ligne d'un libellé centré sur son montant : au plus
 def band_lines(body_lines, a, b, x0, x1):
     """Lignes dont le milieu tombe entre `a` et `b` (en y), dans la largeur du tableau."""
     return [l for l in body_lines if a <= mid_y(l) < b and x0 - 3 <= l["bbox"][0] and l["bbox"][2] <= x1 + 3]
-
-
-def _ghost_seps(bands, cols):
-    """Séparations de `cols` sans filet vertical qui traversent du texte sans jamais séparer deux
-    textes à même hauteur dans aucune bande (colonnes fantômes issues d'un fond coloré)."""
-    ghosts = set()
-    for x in cols[1:-1]:
-        crossed, separates = False, False
-        for lines, pres in bands:
-            if x in pres:
-                separates = True
-                break
-            c0 = max((p for p in pres if p < x), default=cols[0])
-            c1 = min((p for p in pres if p > x), default=cols[-1])
-            sub = [l for l in lines if c0 - 1 <= mid_x(l) < c1 + 1]
-            if any(l["bbox"][0] + 1 < x < l["bbox"][2] - 1 for l in sub):
-                crossed = True
-            else:
-                left = [l for l in sub if mid_x(l) < x]
-                right = [l for l in sub if mid_x(l) >= x]
-                if left and right and any(abs(a["bbox"][1] - b["bbox"][1]) <= 2 for a in left for b in right):
-                    separates = True
-                    break
-        if crossed and not separates:
-            ghosts.add(x)
-    return ghosts
 
 
 def band_row(page, lines, cols, present):
@@ -164,7 +139,7 @@ def _extract_value_levels(values, labels):
                 ls.sort(key=lambda l: l["bbox"][1])
                 for a, b in zip(ls, ls[1:]):
                     if b["bbox"][1] - a["bbox"][1] <= 2.5 * a["size"] \
-                            and re.match(r"^[-−–+]?\d{1,3}$", clean_cell(a["text"])) \
+                            and re.match(r"^[-−–+]?[1-9]\d{0,2}$", clean_cell(a["text"])) \
                             and re.match(r"^\d{3}(?:(?:[ \u00a0\u202f]\d{3})+(?:,\d+)?|,\d+)$", clean_cell(b["text"])):
                         return None
     levels = []
@@ -380,12 +355,17 @@ def band_rows(page, body_lines, edges, cols, present, min_height=0.0, labelled=T
                 compte("rangees-par-montants")
                 any_labelled = True
                 rows += split
+            elif hsplit := split_header_subcols(lines, cols, pres):
+                if labelled:
+                    compte("entete-sous-colonnes-separes")
+                rows.append(band_row(page, hsplit[0], cols, pres))
+                rows.append(band_row(page, hsplit[1], cols, pres))
             else:
                 if pres:
                     pending.append((len(rows), len(rows) + 1, lines, False))
                 rows.append(band_row(page, lines, cols, pres))
     if labelled and not any_labelled:
-        ghosts = _ghost_seps(bands, cols)
+        ghosts = ghost_seps(bands, cols)
         eff = [x for x in cols[1:-1] if x not in ghosts] if ghosts else None
         for lo, hi, lines, was_stacked in reversed(pending):
             if split := stacked_rows(lines, cols, eff):
@@ -471,14 +451,15 @@ def split_stacked(t, rows, body_lines, page=None, right=None):
         if lines:
             lines = split_crossing(lines)
         need = nchars(chunk) - 2
-        wrapped = len(chunk) == 1 and lines and _wrapped_number(lines, cols)
+        n_chunk = sum(1 for r in chunk if any(r))
+        wrapped = n_chunk == 1 and lines and _wrapped_number(lines, cols)
         if wrapped:
             compte("montant-coupe-meme-rangee")
         split = stacked_rows(lines, cols) if lines and not wrapped else None
-        if split and len(split) > len(chunk) and nchars(split) >= need:
+        if split and len(split) > n_chunk and nchars(split) >= need:
             compte("rangees-empilees-separees")
             out += split
-        elif lines and not wrapped and (split := labelled_rows(lines, cols)) and len(split) > len(chunk) and nchars(split) >= need:
+        elif lines and not wrapped and (split := labelled_rows(lines, cols)) and len(split) > n_chunk and nchars(split) >= need:
             compte("rangees-par-montants")
             out += split
         elif len(chunk) == 1:

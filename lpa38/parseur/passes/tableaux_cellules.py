@@ -218,6 +218,111 @@ def spanning_group_rows(t, rows, body_lines, segments):
     return out
 
 
+def merge_ghost_columns(t, rows, segments):
+    """Colonne fantôme créée par PyMuPDF sans filet vertical quand les montants alignés à droite
+    dépassent le libellé d'en-tête : deux colonnes voisines sans filet entre elles, jamais remplies
+    sur la même rangée, l'une portant l'en-tête et l'autre les montants, sont réunies."""
+    grid = cell_columns(t, rows)
+    if grid is None or len(rows) < 2:
+        return rows
+    cells, xs = grid
+    vs = [v for v in (segments[1] if segments else ()) if v.y1 > t.bbox[1] and v.y0 < t.bbox[3]]
+    n_head = 0
+    for r in rows:
+        if any(is_value(c) for c in r):
+            break
+        n_head += 1
+    if n_head == 0 or n_head >= len(rows):
+        return rows
+    head, body = rows[:n_head], rows[n_head:]
+    merged = set()
+    j = 1
+    while j + 1 < len(xs):
+        sep = xs[j + 1]
+        if (not vertical_at(vs, sep)
+                and not any(c[0] < sep - 1 and c[2] > sep + 1 for c in cells)
+                and all(not (r[j] and r[j + 1]) for r in rows)
+                and any(r[j] for r in head) and not any(r[j + 1] for r in head)
+                and any(is_value(r[j + 1]) for r in body)
+                and all(not r[j + 1] or is_value(r[j + 1]) for r in body)):
+            merged.add(j)
+            j += 2
+        else:
+            j += 1
+    if not merged:
+        return rows
+    compte("colonne-fantome-fusionnee", len(merged))
+    out = []
+    for r in rows:
+        nr, k = [], 0
+        while k < len(r):
+            if k in merged:
+                nr.append(r[k] or r[k + 1])
+                k += 2
+            else:
+                nr.append(r[k])
+                k += 1
+        out.append(nr)
+    return out
+
+
+def ghost_seps(bands, cols):
+    """Séparations de `cols` sans filet vertical qui traversent du texte sans jamais séparer deux
+    textes à même hauteur dans aucune bande (colonnes fantômes issues d'un fond coloré)."""
+    ghosts = set()
+    for x in cols[1:-1]:
+        crossed, separates = False, False
+        for lines, pres in bands:
+            if x in pres:
+                separates = True
+                break
+            c0 = max((p for p in pres if p < x), default=cols[0])
+            c1 = min((p for p in pres if p > x), default=cols[-1])
+            sub = [l for l in lines if c0 - 1 <= mid_x(l) < c1 + 1]
+            crossing = [l for l in sub if l["bbox"][0] + 1 < x < l["bbox"][2] - 1]
+            if crossing:
+                crossed = True
+            non_cross = [l for l in sub if l not in crossing]
+            left = [l for l in non_cross if mid_x(l) < x]
+            right = [l for l in non_cross if mid_x(l) >= x]
+            if left and right and any(abs(a["bbox"][1] - b["bbox"][1]) <= 2 for a in left for b in right):
+                separates = True
+                break
+        if crossed and not separates:
+            ghosts.add(x)
+    return ghosts
+
+
+def split_header_subcols(lines, cols, present):
+    """Bande d'en-tête sans filet horizontal entre un sur-titre couvrant plusieurs sous-colonnes
+    (« Autorisations d'engagement », « Fonctionnement ») et les sous-titres dessous (« Titre 2 » |
+    « Autres titres », « AE » | « CP ») : coupe la bande au-dessus des sous-titres."""
+    if not present or any(is_value(clean_cell(l["text"])) for l in lines):
+        return None
+    cuts = []
+    for c0, c1 in zip([cols[0]] + present, present + [cols[-1]]):
+        sub = [l for l in lines if c0 - 1 <= mid_x(l) < c1 + 1]
+        for x in cols[1:-1]:
+            if not (c0 < x < c1):
+                continue
+            crossing = [l for l in sub if l["bbox"][0] + 1 < x < l["bbox"][2] - 1]
+            if not crossing:
+                continue
+            top_y = max(l["bbox"][1] for l in crossing)
+            non_cross = [l for l in sub if l not in crossing and l["bbox"][1] > top_y + 2]
+            left = [l for l in non_cross if mid_x(l) < x]
+            right = [l for l in non_cross if mid_x(l) >= x]
+            ys = [min(a["bbox"][1], b["bbox"][1]) for a in left for b in right if abs(a["bbox"][1] - b["bbox"][1]) <= 2]
+            if ys:
+                cuts.append(min(ys))
+    if not cuts:
+        return None
+    cut = min(cuts) - 1.5
+    top = [l for l in lines if l["bbox"][1] < cut]
+    bot = [l for l in lines if l["bbox"][1] >= cut]
+    return (top, bot) if top and bot else None
+
+
 # Adaptateurs de passes sur `Grille`
 
 def passe_cellules_fusionnees(g):
@@ -241,3 +346,7 @@ def passe_entete_hors_cellule(g):
 
 def passe_groupes_pleine_largeur(g):
     g.rows = spanning_group_rows(g.table, g.rows, g.body_lines, g.segments)
+
+
+def passe_colonnes_fantomes(g):
+    g.rows = merge_ghost_columns(g.table, g.rows, g.segments)

@@ -290,14 +290,16 @@ def rangees(t, calc):
             tete[i] = h  # montants centrés sur un libellé imprimé sur deux lignes, au-dessus et au-dessous
             continue
         dessus_h = tete[i - 1] if i and tete[i - 1] is not None else i - 1
-        if not has and i and lbl and libelles[dessus_h] and (
-                lbl[:1].islower() or lbl[:1] in SUITE
-                or (codee and CODE_LIBELLE.match(libelles[dessus_h]) and not CODE_LIBELLE.match(lbl)
-                    and not TOTAL.match(lbl) and not DASH_SUB.match(lbl) and not DONT.match(lbl)
-                    and not LEGENDE.match(lbl) and not is_header(r, cols_titres, points))):
+        if not has and i and libelles[dessus_h] and (
+                (not lbl and any((c or "").strip().endswith("%") for c in r[nl:]))
+                or (lbl and (lbl[:1].islower() or lbl[:1] in SUITE
+                    or (codee and CODE_LIBELLE.match(libelles[dessus_h]) and not CODE_LIBELLE.match(lbl)
+                        and not TOTAL.match(lbl) and not DASH_SUB.match(lbl) and not DONT.match(lbl)
+                        and not LEGENDE.match(lbl) and not is_header(r, cols_titres, points))))):
             out[i]["role"] = "suite"
             tete[i] = tete[i - 1] if tete[i - 1] is not None else i - 1
-            libelles[tete[i]] = join_lines([libelles[tete[i]], lbl])
+            if lbl:
+                libelles[tete[i]] = join_lines([libelles[tete[i]], lbl])
             continue
         tete[i] = i
     heads = [i for i in range(len(rows)) if tete[i] == i]
