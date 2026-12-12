@@ -7,14 +7,29 @@ document (le Worker sert `<nom>/<id>.md` depuis `<nom>.md` et `<nom>.octets.json
   qui la donne, avec sa source), au lieu de tous ses points (`entites/<clé>.json`).
 """
 
+import difflib
 import json
 import os
+import re
+import unicodedata
 import urllib.parse
 from collections import defaultdict
 
 CLES, RESUME = "cles", "resume"
 FICHIERS = (f"{CLES}.md", f"{CLES}.octets.json", f"{RESUME}.md", f"{RESUME}.octets.json")
 CREDITS = "credits-budgetaires"  # ses missions et programmes donnent leur titre aux groupes des autres séries
+COLONNES_CREDITS = (
+    ("cp", "prevision", "lfi"),
+    ("cp", "realisation", "execution"),
+    ("ae", "realisation", "execution"),
+)
+_MOTS_VIDES = frozenset({
+    "de", "du", "des", "la", "le", "les", "au", "aux", "en", "et", "ou",
+    "pour", "sur", "par", "dans", "avec", "sans", "un", "une", "son", "sa",
+    "ses", "leur", "leurs", "ce", "ces", "qui", "que", "dont", "est", "sont",
+    "sous", "vers", "entre", "tous", "tout", "toute", "toutes",
+    "relative", "relatif", "relatives", "relatifs", "concernant", "titre",
+})
 
 # Ce qui distingue deux colonnes du résumé, par série ; le reste (référence d'une cible, édition) se
 # résout en prenant la dernière édition. Les points par titre (`titre`) des crédits restent dans le JSON.
@@ -152,17 +167,120 @@ def _colonne(p, dims):
     return " ".join(m for m in mots if m)
 
 
-def resume(serie, e, points):
-    """Une entité en bref : en-tête, puis une ligne par année et colonne, avec la valeur de la dernière
-    édition qui la donne, sa source et, si les éditions ne s'accordent pas, le nombre de valeurs lues."""
-    dims = DIMENSIONS.get(serie, DIMENSIONS_DEFAUT)
-    groupes = defaultdict(list)
+def _nettoyer_intitule(s):
+    """Intitulé en minuscules ASCII sans accents, sans mentions entre parenthèses ni ponctuation."""
+    s = "".join(c for c in unicodedata.normalize("NFKD", (s or "").casefold()) if not unicodedata.combining(c))
+    s = re.sub(r"\([^)]*\)", " ", s)
+    return " ".join(re.findall(r"[a-z0-9]+", s))
+
+
+def _mots_significatifs(s):
+    out = set()
+    for w in _nettoyer_intitule(s).split():
+        if len(w) < 3 or w in _MOTS_VIDES:
+            continue
+        if len(w) > 3 and w.endswith("s"):
+            w = w[:-1]
+        out.add(w)
+    return out
+
+
+def detecter_ruptures_intitule(e):
+    """Repère les ruptures importantes d'intitulé entre deux périodes d'éditions successives d'une entité :
+    changement radical de libellé (faible recouvrement lexical et faible similarité), ou trou pluriannuel
+    (≥ 3 ans) avec changement marqué. Rend `[{de, a, periode_avant, periode_apres, avant, apres}]`."""
+    par_mil = {}
+    for x in e.get("intitules") or e.get("libelles") or ():
+        t = " ".join(str(x.get("intitule") or x.get("libelle") or "").split())
+        if not t:
+            continue
+        for m in x.get("millesimes") or x.get("editions") or ():
+            par_mil[m] = t
+    occs = sorted(par_mil.items())
+    if len(occs) < 2:
+        return []
+    indices = []
+    for i in range(len(occs) - 1):
+        (m1, t1), (m2, t2) = occs[i], occs[i + 1]
+        n1, n2 = _nettoyer_intitule(t1), _nettoyer_intitule(t2)
+        if not n1 or not n2 or n1 == n2:
+            continue
+        ta, tb = _mots_significatifs(t1), _mots_significatifs(t2)
+        if not ta or not tb or ta == tb:
+            continue
+        recouvrement = len(ta & tb) / min(len(ta), len(tb))
+        sim = difflib.SequenceMatcher(None, n1, n2).ratio()
+        ecart = m2 - m1
+        if (recouvrement < 0.25 and sim < 0.5) or (ecart >= 3 and recouvrement < 0.5 and sim < 0.6):
+            indices.append(i)
+    ruptures = []
+    for k, i in enumerate(indices):
+        m1, t1 = occs[i]
+        m2, t2 = occs[i + 1]
+        debut_avant = occs[0][0] if k == 0 else occs[indices[k - 1] + 1][0]
+        fin_apres = occs[-1][0] if k + 1 == len(indices) else occs[indices[k + 1]][0]
+        ruptures.append({
+            "de": m1,
+            "a": m2,
+            "periode_avant": f"{debut_avant}–{m1}" if debut_avant != m1 else str(m1),
+            "periode_apres": f"{m2}–{fin_apres}" if m2 != fin_apres else str(m2),
+            "avant": t1,
+            "apres": t2,
+        })
+    return ruptures
+
+
+def _dernier(ps):
+    return max(ps, key=lambda p: (p.get("millesime") or 0, p.get("document_type") == "rap"))
+
+
+def _tableau_credits(points):
+    """Tableau pivoté compact pour `credits-budgetaires` : une ligne par année (`CP prévu LFI`,
+    `CP réalisé`, `AE réalisé`, `Source principale`)."""
+    par_annee = defaultdict(lambda: defaultdict(list))
+    cibles = set(COLONNES_CREDITS)
     for p in points:
         if p.get("titre"):
             continue
-        groupes[(p.get("annee"), _colonne(p, dims))].append(p)
+        cle_col = (p.get("grandeur"), p.get("nature"), p.get("reference"))
+        if cle_col in cibles:
+            par_annee[p.get("annee")][cle_col].append(p)
+    if not par_annee:
+        return ["Aucune valeur LFI ou réalisée."
+                + (" Les autres colonnes (PLF, LFI y.c. fonds de concours, AE prévu, détail par titre) sont dans le JSON."
+                   if points else "")]
+    cp_lfi_k, cp_real_k, ae_real_k = COLONNES_CREDITS
+    lignes = [
+        "| Année | CP prévu LFI | CP réalisé | AE réalisé | Source principale |",
+        "| --- | ---: | ---: | ---: | --- |",
+    ]
+    for annee in sorted(par_annee, key=lambda a: a or 0):
+        cols = par_annee[annee]
+        cp_lfi = _dernier(cols[cp_lfi_k]) if cp_lfi_k in cols else None
+        cp_real = _dernier(cols[cp_real_k]) if cp_real_k in cols else None
+        ae_real = _dernier(cols[ae_real_k]) if ae_real_k in cols else None
+        source = next((p.get("source") for p in (cp_real, ae_real, cp_lfi) if p and p.get("source")), "")
+        lignes.append(
+            f"| {annee or ''} | {_valeur(cp_lfi) if cp_lfi else '—'} | "
+            f"{_valeur(cp_real) if cp_real else '—'} | {_valeur(ae_real) if ae_real else '—'} | {source} |"
+        )
+    return lignes
+
+
+def resume(serie, e, points):
+    """Une entité en bref : en-tête (avec alerte en cas de rupture d'intitulé), puis tableau pivoté par année
+    pour `credits-budgetaires`, ou une ligne par année et colonne pour les autres séries."""
     unites = {p.get("unite") for p in points if p.get("unite")}
-    lignes = [f"# {_intitule(e)}", "", f"- Clé : `{e['cle']}` (série {serie}) ; éditions : {_periode(e)}"]
+    lignes = [f"# {_intitule(e)}", ""]
+    ruptures = detecter_ruptures_intitule(e)
+    if ruptures:
+        for r in ruptures:
+            lignes.append(
+                f"> ⚠ Rupture d'intitulé détectée entre {r['de']} et {r['a']} : "
+                f"« {r['avant']} » ({r['periode_avant']}) → « {r['apres']} » ({r['periode_apres']})."
+            )
+        lignes.append("")
+    lignes.append(f"- Clé : `{e['cle']}` (série {serie}) ; éditions : {_periode(e)}")
     for champ in ("mission", "programme"):
         if e.get(champ):
             lignes.append(f"- {champ.capitalize()} : `{e[champ]}`")
@@ -170,8 +288,24 @@ def resume(serie, e, points):
         lignes.append(f"- Anciens intitulés : {' ; '.join(_anciens(e)[:5])}")
     if len(unites) == 1:
         lignes.append(f"- Unité : {next(iter(unites))}")
-    lignes += [f"- Tous les points, avec la cellule de chaque valeur : "
-               f"`/series/{serie}/entites/{urllib.parse.quote(e['cle'], safe='')}.json`", ""]
+    elif serie == CREDITS and unites:
+        lignes.append(f"- Unités : {', '.join(sorted(unites))}")
+    url_json = f"/series/{serie}/entites/{urllib.parse.quote(e['cle'], safe='')}.json"
+    if serie == CREDITS:
+        lignes += [
+            f"- Tous les points (dont PLF, LFI y.c. fonds de concours, AE prévu et détail par titre), "
+            f"avec la cellule de chaque valeur : `{url_json}`",
+            "",
+        ]
+        lignes += _tableau_credits(points)
+        return "\n".join(lignes) + "\n\n"
+    lignes += [f"- Tous les points, avec la cellule de chaque valeur : `{url_json}`", ""]
+    dims = DIMENSIONS.get(serie, DIMENSIONS_DEFAUT)
+    groupes = defaultdict(list)
+    for p in points:
+        if p.get("titre"):
+            continue
+        groupes[(p.get("annee"), _colonne(p, dims))].append(p)
     if not groupes:
         lignes.append("Aucune valeur." + (" Le détail par titre est dans le JSON." if points else ""))
         return "\n".join(lignes) + "\n\n"
@@ -179,7 +313,7 @@ def resume(serie, e, points):
     lignes += ["| Année | Colonne | Valeur |" + (" Unité |" if unite_col else "") + " Source | Éditions |",
                "| --- | --- | ---: |" + (" --- |" if unite_col else "") + " --- | ---: |"]
     for (annee, col), ps in sorted(groupes.items(), key=lambda kv: (kv[0][0] or 0, kv[0][1])):
-        der = max(ps, key=lambda p: (p.get("millesime") or 0, p.get("document_type") == "rap"))
+        der = _dernier(ps)
         valeurs = {(p.get("valeur"), p.get("etat")) for p in ps}
         eds = len({p.get("edition") for p in ps})
         accord = f"{eds}" + (f" (≠ {len(valeurs)} valeurs)" if len(valeurs) > 1 else "")
