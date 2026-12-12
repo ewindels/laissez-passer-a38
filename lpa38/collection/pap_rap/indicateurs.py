@@ -175,6 +175,10 @@ def contexte_indicateurs(schema, blocks):
             if m:
                 attente, courant = _attendre_indicateur(m.group(1) or m.group(2), m.group(3)), None
                 continue
+            mm = re.search(r"\bINDICATEUR\b", texte)
+            if mm and (m := _RE_IND_DEBUT.match(texte[mm.start():])):
+                attente, courant = _attendre_indicateur(m.group(1), m.group(2)), None
+                continue
         elif source in TEXTES:
             if prec is not None and _RE_IND_SEUL.match(prec) and texte:
                 m = _RE_NUM_INTITULE.match(texte)
