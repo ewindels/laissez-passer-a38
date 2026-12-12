@@ -162,16 +162,19 @@ class HeadingStyles:
         words = [l for l in lines if any(c.isalnum() for c in l["text"])]
         if near_body and words and all(l.get("underlined") for l in words) and not sentence:
             return min(6, len(self.sizes) + 1)
-        # numéroté sur deux rangs ou plus : en italique, ou en romain suivi d'une majuscule
-        # sans ponctuation finale ni deux-points (un alinéa de loi « 3.1.2.2 Au deuxième alinéa,
-        # le mot : « deux »… » coupé par la page) ; un rang de numéro de plus, un niveau de plus
+        # numéroté sur deux rangs ou plus : en italique, souligné au-dessous du corps (trois rangs),
+        # ou en romain suivi d'une majuscule sans ponctuation finale ni deux-points (un alinéa de loi
+        # « 3.1.2.2 Au deuxième alinéa, le mot : « deux »… » coupé par la page) ; un rang de numéro de
+        # plus, un niveau de plus
         plain = not any(l["italic"] or l.get("underlined") for l in lines)
         joined = " ".join(l["text"].strip() for l in lines)
         if all(l["italic"] for l in lines):
             # au-dessous du corps (petit texte des précisions méthodologiques) : trois rangs au moins
-            num = SECTION_RANKS.match(first) if near_body else SUBSECTION_NUMBER.match(joined)
+            num = SECTION_RANKS.match(joined) if near_body else SUBSECTION_NUMBER.match(joined)
             if num and not near_body:
                 compte("intertitre-italique-petit")
+        elif words and all(l.get("underlined") for l in words) and not sentence:
+            num = SUBSECTION_NUMBER.match(joined)
         elif plain and not re.search(r"[.;:,!?]\s*$", lines[-1]["text"]) and (
                 not any(":" in l["text"] for l in lines) or (SUBSECTION_NUMBER.match(joined) and len(joined) <= 120 and "«" not in joined)):
             num = SUBSECTION_NUMBER.match(joined) if not near_body and "..." not in joined else (

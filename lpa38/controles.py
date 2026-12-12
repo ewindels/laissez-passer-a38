@@ -208,6 +208,9 @@ def pagination(empty_pages, blank_pages, known=(), image_pages=()):
 # (« 1.500 »), une date (« 12.03.2015 ») ou une liste « 1. » n'y répondent pas.
 INTERTITRE = re.compile(r"^(\d{1,2}(?:\.\d{1,2})+)\.?\s*[A-ZÀÂÇÉÈÊÎÔÛ]")
 FIN_PHRASE = re.compile(r"[.;:,]\s*$")
+# Bloc purement numérique (graduations d'un graphique ou ligne de montants hors tableau) et montant en fin de ligne.
+CHIFFRES_SEULS = re.compile(r"^[\d\s\xa0,.-]+$")
+MONTANT_FIN = re.compile(r"(?:\s\d{1,3}(?:[\s\xa0]\d{3})+|\s[\d,.]+\s*(?:M€|k€|€|%))\s*$")
 
 
 def intertitres_numerotes(blocks):
@@ -217,12 +220,19 @@ def intertitres_numerotes(blocks):
     un intertitre manqué s'il en a l'air (120 caractères au plus, sans ponctuation finale), ou si le
     plus proche de ses frères (« n.n-1 » avant lui, « n.n+1 » après lui) est un titre et qu'il ne
     finit pas par « ; » ou « : » (alinéa de loi numéroté). Le second cas attrape l'intertitre collé à
-    sa première phrase. Rend (contrôle, (défauts, blocs numérotés))."""
+    sa première phrase. Un titre de graphique suivi de ses graduations ou une ligne chiffrée hors
+    tableau n'est pas compté. Rend (contrôle, (défauts, blocs numérotés))."""
     nums = []
-    for b in blocks:
+    for i, b in enumerate(blocks):
         m = b["type"] in ("titre", "paragraphe") and INTERTITRE.match(b.get("texte") or "")
-        if m:
-            nums.append((tuple(int(x) for x in m.group(1).split(".")), b))
+        if not m:
+            continue
+        if b["type"] == "paragraphe":
+            nxt = blocks[i + 1] if i + 1 < len(blocks) else None
+            if MONTANT_FIN.search(b["texte"]) or (
+                    nxt and nxt["type"] == "paragraphe" and CHIFFRES_SEULS.match((nxt.get("texte") or "").strip())):
+                continue
+        nums.append((tuple(int(x) for x in m.group(1).split(".")), b))
     defauts = []
     for j, (k, b) in enumerate(nums):
         t = b["texte"]
