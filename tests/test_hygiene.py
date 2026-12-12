@@ -8,18 +8,52 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
-PLAFOND_LIGNES = 500
+PLAFOND_NOEUDS_AST = 5500
 
-# Plafonds décroissants des modules déjà au-dessus de 500 lignes : aucun nouveau dépassement,
-# aucune croissance silencieuse, et retrait obligatoire dès qu'un fichier redescend sous 500 lignes.
-PLAFONDS_EXISTANTS = {
-    "lpa38/__main__.py": 618,
-    "lpa38/collection/vm_t2_liste/__init__.py": 527,
-    "lpa38/series/credits_budgetaires.py": 575,
-    "lpa38/series/depenses_fiscales.py": 709,
-    "lpa38/series/indicateurs.py": 535,
-    "lpa38/series/indicateurs_performance.py": 585,
-    "lpa38/series/recettes_fiscales.py": 556,
+# Plafonds décroissants en nœuds AST (hors docstrings et commentaires) pour les modules existants
+# au-dessus de 5 500 nœuds : aucun nouveau dépassement, aucune croissance silencieuse, et retrait
+# obligatoire dès qu'un module redescend sous le seuil. Mesurer sur l'AST (plutôt qu'en lignes
+# physiques) empêche de contourner le seuil en tassant des lignes et ne pénalise jamais les
+# commentaires ni les docstrings.
+PLAFONDS_NOEUDS_EXISTANTS = {
+    "lpa38/__main__.py": 6447,
+    "lpa38/parseur/passes/tableaux_filets.py": 6882,
+    "lpa38/parseur/passes/tableaux_rangees.py": 7388,
+    "lpa38/series/depenses_fiscales.py": 6328,
+    "lpa38/series/indicateurs.py": 5877,
+    "lpa38/structure.py": 5890,
+    "lpa38/totaux.py": 8387,
+}
+
+PLAFOND_COMPLEXITE_FONCTION = 100
+
+# Plafonds décroissants de complexité cognitive (branches + profondeur d'imbrication) par fonction
+# ou méthode : évite les monolithes coûteux à relire et risqués à éditer pour un agent sans contexte.
+PLAFONDS_COMPLEXITE_EXISTANTS = {
+    "lpa38/collection/pap_rap/credits.py:lire_niveaux": 147,
+    "lpa38/collection/pap_rap/indicateurs.py:contexte_indicateurs": 205,
+    "lpa38/collection/vm_t1.py:_extract_prose_lines_2023": 201,
+    "lpa38/collection/vm_t1_schemas.py:assembler_rangees": 113,
+    "lpa38/collection/vm_t2/__init__.py:_parse_card": 158,
+    "lpa38/collection/vm_t2_liste/__init__.py:parse_page": 188,
+    "lpa38/diff.py:diff_corpus": 155,
+    "lpa38/parseur/blocs.py:block_items": 136,
+    "lpa38/parseur/liens.py:resolve_links": 143,
+    "lpa38/parseur/passes/tableaux_cases.py:cases_tables": 124,
+    "lpa38/parseur/passes/tableaux_filets.py:ruled_tables": 219,
+    "lpa38/parseur/passes/tableaux_filets.py:snap_separators": 124,
+    "lpa38/parseur/passes/tableaux_filets.py:vertical_grid_rows": 122,
+    "lpa38/parseur/passes/tableaux_rangees.py:_unmerge_numbers": 152,
+    "lpa38/parseur/passes/tableaux_rangees.py:band_row": 109,
+    "lpa38/parseur/passes/tableaux_rangees.py:split_stacked": 110,
+    "lpa38/parseur/recollement.py:merge_tables_across_pages": 190,
+    "lpa38/resume.py:controle": 129,
+    "lpa38/series/depenses_fiscales.py:construire": 177,
+    "lpa38/series/indicateurs.py:construire": 111,
+    "lpa38/series/indicateurs_performance.py:construire": 115,
+    "lpa38/structure.py:rangees": 224,
+    "lpa38/totaux.py:_collapse": 101,
+    "lpa38/totaux.py:calculs": 512,
 }
 
 INTERDITS_PARSEUR = (
@@ -72,6 +106,91 @@ def _iter_imported_modules(cur_mod, is_pkg, tree):
 
 def _matches_prefix(mod, prefix):
     return mod == prefix or mod.startswith(prefix + ".")
+
+
+def _noeuds_ast(tree):
+    """Nombre de nœuds AST d'un module, hors docstrings de module, classe ou fonction."""
+    docs = set()
+    for n in ast.walk(tree):
+        if isinstance(n, (ast.Module, ast.ClassDef, ast.FunctionDef, ast.AsyncFunctionDef)):
+            if (
+                n.body
+                and isinstance(n.body[0], ast.Expr)
+                and isinstance(n.body[0].value, ast.Constant)
+                and isinstance(n.body[0].value.value, str)
+            ):
+                docs.add(n.body[0])
+                docs.add(n.body[0].value)
+    return sum(1 for n in ast.walk(tree) if n not in docs)
+
+
+def _complexite_cognitive(fn):
+    """Complexité cognitive (type Sonar) d'une fonction : +1 par branche/rupture, +profondeur à chaque imbrication."""
+    total = 0
+
+    def walk_body(stmts, depth):
+        for s in stmts:
+            visit(s, depth)
+
+    def visit(node, depth):
+        nonlocal total
+        if isinstance(node, ast.If):
+            total += 1 + depth
+            visit(node.test, depth)
+            walk_body(node.body, depth + 1)
+            cur = node.orelse
+            while len(cur) == 1 and isinstance(cur[0], ast.If):
+                el = cur[0]
+                total += 1
+                visit(el.test, depth)
+                walk_body(el.body, depth + 1)
+                cur = el.orelse
+            if cur:
+                total += 1
+                walk_body(cur, depth + 1)
+        elif isinstance(node, (ast.For, ast.AsyncFor, ast.While)):
+            total += 1 + depth
+            for child in ast.iter_child_nodes(node):
+                if child in getattr(node, "body", ()) or child in getattr(node, "orelse", ()):
+                    visit(child, depth + 1)
+                else:
+                    visit(child, depth)
+        elif isinstance(node, ast.Try):
+            walk_body(node.body, depth)
+            for h in node.handlers:
+                total += 1 + depth
+                walk_body(h.body, depth + 1)
+            walk_body(node.orelse, depth)
+            walk_body(node.finalbody, depth)
+        elif isinstance(node, ast.IfExp):
+            total += 1 + depth
+            visit(node.test, depth)
+            visit(node.body, depth + 1)
+            visit(node.orelse, depth + 1)
+        elif isinstance(node, ast.BoolOp):
+            total += 1
+            for v in node.values:
+                visit(v, depth)
+        elif isinstance(node, (ast.ListComp, ast.SetComp, ast.DictComp, ast.GeneratorExp)):
+            for g in node.generators:
+                total += 1 + depth
+                visit(g.iter, depth)
+                for cond in g.ifs:
+                    total += 1 + depth
+                    visit(cond, depth + 1)
+                depth += 1
+            for child in ast.iter_child_nodes(node):
+                if not isinstance(child, ast.comprehension):
+                    visit(child, depth)
+        elif isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef, ast.Lambda)):
+            for child in ast.iter_child_nodes(node):
+                visit(child, depth + 1)
+        else:
+            for child in ast.iter_child_nodes(node):
+                visit(child, depth)
+
+    walk_body(fn.body, 0)
+    return total
 
 
 def _defined_symbols(py_path):
@@ -255,20 +374,61 @@ class TestHygieneDepot(unittest.TestCase):
 
         for py_path in sorted((ROOT / "lpa38").rglob("*.py")):
             rel = str(py_path.relative_to(ROOT))
-            n = len(py_path.read_text(encoding="utf-8").splitlines())
-            if rel in PLAFONDS_EXISTANTS:
+            tree = ast.parse(py_path.read_text(encoding="utf-8"), rel)
+            n = _noeuds_ast(tree)
+            if rel in PLAFONDS_NOEUDS_EXISTANTS:
                 vus.add(rel)
-                if n > PLAFONDS_EXISTANTS[rel]:
-                    depassements.append(f"{rel}: {n} > {PLAFONDS_EXISTANTS[rel]} (plafond existant)")
-                elif n <= PLAFOND_LIGNES:
-                    obsoletes.append(f"{rel}: {n} <= {PLAFOND_LIGNES} (à retirer de PLAFONDS_EXISTANTS)")
-            elif n > PLAFOND_LIGNES:
-                depassements.append(f"{rel}: {n} > {PLAFOND_LIGNES}")
+                if n > PLAFONDS_NOEUDS_EXISTANTS[rel]:
+                    depassements.append(f"{rel}: {n} > {PLAFONDS_NOEUDS_EXISTANTS[rel]} (plafond existant)")
+                elif n <= PLAFOND_NOEUDS_AST:
+                    obsoletes.append(f"{rel}: {n} <= {PLAFOND_NOEUDS_AST} (à retirer de PLAFONDS_NOEUDS_EXISTANTS)")
+            elif n > PLAFOND_NOEUDS_AST:
+                depassements.append(f"{rel}: {n} > {PLAFOND_NOEUDS_AST}")
 
-        manquants = sorted(set(PLAFONDS_EXISTANTS) - vus)
-        self.assertEqual(depassements, [], f"Modules dépassant le plafond de lignes : {depassements}")
-        self.assertEqual(obsoletes, [], f"Plafonds existants devenus inutiles : {obsoletes}")
-        self.assertEqual(manquants, [], f"Fichiers absents dans PLAFONDS_EXISTANTS : {manquants}")
+        manquants = sorted(set(PLAFONDS_NOEUDS_EXISTANTS) - vus)
+        self.assertEqual(
+            depassements, [],
+            f"Modules dépassant le plafond de nœuds AST ({PLAFOND_NOEUDS_AST}) : {depassements}. "
+            "Scinde le module ou extrais un sous-module ; ne compresse pas la syntaxe pour passer sous le seuil.",
+        )
+        self.assertEqual(obsoletes, [], f"Plafonds AST existants devenus inutiles : {obsoletes}")
+        self.assertEqual(manquants, [], f"Fichiers absents dans PLAFONDS_NOEUDS_EXISTANTS : {manquants}")
+
+    def test_plafond_complexite_fonctions(self):
+        depassements = []
+        obsoletes = []
+        vues = set()
+
+        for py_path in sorted((ROOT / "lpa38").rglob("*.py")):
+            rel = str(py_path.relative_to(ROOT))
+            tree = ast.parse(py_path.read_text(encoding="utf-8"), rel)
+            fonctions = []
+            for node in tree.body:
+                if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+                    fonctions.append((f"{rel}:{node.name}", node))
+                elif isinstance(node, ast.ClassDef):
+                    for item in node.body:
+                        if isinstance(item, (ast.FunctionDef, ast.AsyncFunctionDef)):
+                            fonctions.append((f"{rel}:{node.name}.{item.name}", item))
+            for cle, fn in fonctions:
+                cc = _complexite_cognitive(fn)
+                if cle in PLAFONDS_COMPLEXITE_EXISTANTS:
+                    vues.add(cle)
+                    if cc > PLAFONDS_COMPLEXITE_EXISTANTS[cle]:
+                        depassements.append(f"{cle}: {cc} > {PLAFONDS_COMPLEXITE_EXISTANTS[cle]} (plafond existant)")
+                    elif cc <= PLAFOND_COMPLEXITE_FONCTION:
+                        obsoletes.append(f"{cle}: {cc} <= {PLAFOND_COMPLEXITE_FONCTION} (à retirer de PLAFONDS_COMPLEXITE_EXISTANTS)")
+                elif cc > PLAFOND_COMPLEXITE_FONCTION:
+                    depassements.append(f"{cle}: {cc} > {PLAFOND_COMPLEXITE_FONCTION}")
+
+        manquantes = sorted(set(PLAFONDS_COMPLEXITE_EXISTANTS) - vues)
+        self.assertEqual(
+            depassements, [],
+            f"Fonctions dépassant le plafond de complexité cognitive ({PLAFOND_COMPLEXITE_FONCTION}) : {depassements}. "
+            "Extrais des fonctions auxiliaires aux entrées/sorties claires ; ne compresse pas les expressions pour passer sous le seuil.",
+        )
+        self.assertEqual(obsoletes, [], f"Plafonds de complexité devenus inutiles : {obsoletes}")
+        self.assertEqual(manquantes, [], f"Fonctions absentes dans PLAFONDS_COMPLEXITE_EXISTANTS : {manquantes}")
 
     def test_reperes_couvrent_les_regles_sans_redondance(self):
         """Une règle du parseur se vérifie sur des PDF réels, pas par un test synthétique : chaque règle
