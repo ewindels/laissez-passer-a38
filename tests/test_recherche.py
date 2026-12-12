@@ -1,0 +1,394 @@
+"""Tests de l'endpoint `/recherche` (normalisation, ET/OR, 3 périmètres, HTTP `lpa38 servir` et `/llms.txt`)."""
+
+import contextlib
+import http.server
+import io
+import json
+import os
+import socket
+import tempfile
+import threading
+import time
+import unittest
+import urllib.error
+import urllib.parse
+import urllib.request
+from unittest import mock
+
+from lpa38 import depot, markdown, recherche, site
+
+
+@contextlib.contextmanager
+def _serveur_local(root):
+    """Lance `depot.servir` sur un port libre avec timeout de démarrage et arrêt propre."""
+    sock = socket.socket()
+    sock.bind(("127.0.0.1", 0))
+    port = sock.getsockname()[1]
+    sock.close()
+
+    serveurs = []
+    orig_cls = http.server.ThreadingHTTPServer
+
+    class CapturingServer(orig_cls):
+        def __init__(self, *a, **kw):
+            super().__init__(*a, **kw)
+            serveurs.append(self)
+
+    with mock.patch.object(http.server, "ThreadingHTTPServer", CapturingServer):
+        def _run():
+            with contextlib.redirect_stdout(io.StringIO()):
+                depot.servir(root, "127.0.0.1", port)
+
+        t = threading.Thread(target=_run, daemon=True)
+        t.start()
+        deadline = time.monotonic() + 5.0
+        while not serveurs and time.monotonic() < deadline:
+            time.sleep(0.01)
+        if not serveurs:
+            raise TimeoutError("Le serveur HTTP `lpa38 servir` n'a pas démarré à temps")
+        try:
+            yield f"http://127.0.0.1:{port}"
+        finally:
+            serveurs[0].shutdown()
+            t.join(timeout=2)
+
+
+def _creer_fixture(root):
+    """Construit un mini-dépôt avec catalogue, séries et deux documents (conforme + brut)."""
+    catalogue = {
+        "documents": [
+            {
+                "id": "plf-2026-vm-t2",
+                "collection": "plf/voies-et-moyens-t2",
+                "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+                "sous_titre": "Allègements généraux et crédits d'impôt",
+                "emetteur": "gouvernement",
+                "millesime": 2026,
+                "statut": "admis",
+            },
+            {
+                "id": "plf-2025-vm-t2",
+                "collection": "plf/voies-et-moyens-t2",
+                "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+                "sous_titre": "Annexe au PLF 2025",
+                "emetteur": "gouvernement",
+                "millesime": 2025,
+                "statut": "conforme",
+            },
+            {
+                "id": "plr-2024-rap-justice",
+                "collection": "plr/rap-justice",
+                "titre": "Rapport annuel de performances : Justice",
+                "sous_titre": "Annexe au PLR 2024",
+                "emetteur": "gouvernement",
+                "millesime": 2024,
+                "statut": "brut",
+            },
+        ]
+    }
+    with open(os.path.join(root, "catalogue.json"), "w", encoding="utf-8") as f:
+        json.dump(catalogue, f, ensure_ascii=False)
+
+    # Série 1 : indicateurs-performance
+    s1 = os.path.join(root, "series", "indicateurs-performance")
+    os.makedirs(s1)
+    with open(os.path.join(s1, "serie.json"), "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "serie": "indicateurs-performance",
+                "editions": [{"id": "plf-2020-pap", "millesime": 2020}, {"id": "plf-2026-pap", "millesime": 2026}],
+                "cles": [
+                    {
+                        "cle": "ind:p157:beneficiaires-aah",
+                        "intitule": "Taux de bénéficiaires de l'AAH en activité",
+                    },
+                    {
+                        "cle": "ind:p107:taux-occupation",
+                        "intitule": "Taux d'occupation des établissements pénitentiaires",
+                        "anciens": ["Densité carcérale moyenne"],
+                    },
+                ],
+            },
+            f,
+            ensure_ascii=False,
+        )
+
+    # Série 2 : recettes-fiscales (avec clé contenant `/` et anciens intitulés)
+    s2 = os.path.join(root, "series", "recettes-fiscales")
+    os.makedirs(s2)
+    with open(os.path.join(s2, "serie.json"), "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "serie": "recettes-fiscales",
+                "editions": [{"id": "plf-2015-vm-t1", "millesime": 2015}, {"id": "plf-2026-vm-t1", "millesime": 2026}],
+                "cles": [
+                    {
+                        "cle": "recette:impot/allegements-generaux",
+                        "intitule": "Allègements généraux de cotisations sociales",
+                        "anciens": ["Réduction Fillon sur les bas salaires"],
+                    },
+                    {
+                        "cle": "recette:accises-energies",
+                        "intitule": "Accises sur les énergies nettes",
+                        "anciens": ["TIPP", "TICPE nette"],
+                    },
+                ],
+            },
+            f,
+            ensure_ascii=False,
+        )
+
+    # Document 1 : plf-2026-vm-t2 (statut admis, avec texte.md + texte.vues.json)
+    d1 = os.path.join(root, "corpus", "plf", "voies-et-moyens-t2", "plf-2026-vm-t2")
+    os.makedirs(d1)
+    blocs_d1 = [
+        {"id": "p001-y100", "page": 1, "type": "titre", "niveau": 1, "texte": "Présentation générale"},
+        {"id": "p001-y150", "page": 1, "type": "paragraphe", "texte": "Introduction aux dépenses fiscales."},
+        {"id": "p002-y100", "page": 2, "type": "titre", "niveau": 2, "texte": "Crédit d'impôt recherche"},
+        {
+            "id": "p002-y160",
+            "page": 2,
+            "type": "paragraphe",
+            "texte": "Le crédit d'impôt recherche soutient les dépenses de R&D des entreprises.\nSon coût atteint 7,6 Md€ en 2026.",
+        },
+        {"id": "p003-y100", "page": 3, "type": "titre", "niveau": 2, "texte": "Allègements généraux"},
+        {
+            "id": "p003-y160",
+            "page": 3,
+            "type": "paragraphe",
+            "texte": "Les allègements généraux concernent les bas salaires et l'emploi.",
+        },
+    ]
+    meta_d1 = {
+        "id": "plf-2026-vm-t2",
+        "collection": "plf/voies-et-moyens-t2",
+        "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
+        "emetteur": "gouvernement",
+        "millesime": 2026,
+        "provenance": {"url_pdf": "https://exemple.fr/vm-t2.pdf", "sha256": "0" * 64},
+        "verification": {"statut": "admis", "controles": []},
+    }
+    plages_d1 = {}
+    md_d1, sections_d1 = markdown.render_markdown(meta_d1, blocs_d1, plages=plages_d1)
+    vues_d1 = markdown.vues_texte(
+        "/corpus/plf/voies-et-moyens-t2/plf-2026-vm-t2", meta_d1["titre"], md_d1, sections_d1, [], statut="admis"
+    )
+    with open(os.path.join(d1, "document.json"), "w", encoding="utf-8") as f:
+        json.dump(meta_d1, f, ensure_ascii=False)
+    with open(os.path.join(d1, "texte.md"), "w", encoding="utf-8") as f:
+        f.write(md_d1)
+    with open(os.path.join(d1, "texte.octets.json"), "w", encoding="utf-8") as f:
+        json.dump({**{s["id"]: s["octets"] for s in sections_d1}, **plages_d1}, f, ensure_ascii=False)
+    with open(os.path.join(d1, "texte.vues.json"), "w", encoding="utf-8") as f:
+        json.dump(vues_d1, f, ensure_ascii=False)
+
+    # Document 2 : plr-2024-rap-justice (statut brut, avec blocs.jsonl seul pour tester le repli)
+    d2 = os.path.join(root, "corpus", "plr", "rap-justice", "plr-2024-rap-justice")
+    os.makedirs(d2)
+    with open(os.path.join(d2, "document.json"), "w", encoding="utf-8") as f:
+        json.dump(
+            {"id": "plr-2024-rap-justice", "titre": "Rapport annuel de performances : Justice", "verification": {"statut": "brut"}},
+            f,
+            ensure_ascii=False,
+        )
+    with open(os.path.join(d2, "blocs.jsonl"), "w", encoding="utf-8") as f:
+        for b in [
+            {"id": "p001-y020", "page": 1, "type": "entete-page", "texte": "En-tête ignoré établissement"},
+            {"id": "p012-y100", "page": 12, "type": "titre", "niveau": 2, "texte": "Établissements pénitentiaires"},
+            {
+                "id": "p012-y180",
+                "page": 12,
+                "type": "paragraphe",
+                "texte": "Le taux d'occupation des maisons d'arrêt dépasse 140 % en 2024.",
+            },
+        ]:
+            f.write(json.dumps(b, ensure_ascii=False) + "\n")
+
+
+class TestRechercheUnitaire(unittest.TestCase):
+    def test_normalisation_accents_casse_ligatures(self):
+        self.assertEqual(recherche.normaliser("Allègements généraux — Cœur d'État"), "allegements generaux — coeur d'etat")
+        self.assertEqual(recherche.extraire_termes("  Allègements,  généraux !  "), ["allegements", "generaux"])
+
+    def test_recherche_unifiee_sans_accents_et_repli_or(self):
+        with tempfile.TemporaryDirectory() as root:
+            _creer_fixture(root)
+
+            # Sans accents : "allegements generaux" trouve catalogue + série en ET strict
+            st, ct, body = recherche.executer_recherche(root, "q=allegements+generaux&format=json")
+            self.assertEqual(st, 200)
+            self.assertEqual(ct, "application/json; charset=utf-8")
+            data = json.loads(body.decode("utf-8"))
+            self.assertEqual(data["perimetre"], "unifie")
+            self.assertFalse(data["repli_or"])
+            self.assertEqual([r["id"] for r in data["catalogue"]["resultats"]], ["plf-2026-vm-t2"])
+            self.assertEqual([r["cle"] for r in data["series"]["resultats"]], ["recette:impot/allegements-generaux"])
+            self.assertEqual(
+                data["series"]["resultats"][0]["lien"],
+                "/series/recettes-fiscales/resume/recette%3Aimpot%2Fallegements-generaux.md",
+            )
+
+            # Repli OR : un terme présent + un terme absent
+            st, _, body = recherche.executer_recherche(root, "q=allegements+introuvablexyz&format=json")
+            self.assertEqual(st, 200)
+            data_or = json.loads(body.decode("utf-8"))
+            self.assertTrue(data_or["repli_or"])
+            self.assertTrue(data_or["catalogue"]["repli_or"])
+            self.assertEqual(data_or["catalogue"]["resultats"][0]["id"], "plf-2026-vm-t2")
+            self.assertEqual(data_or["catalogue"]["resultats"][0]["termes_trouves"], 1)
+
+            # Rendu Markdown signale explicitement le repli OR
+            st, ct, md_body = recherche.executer_recherche(root, "q=allegements+introuvablexyz")
+            self.assertEqual(st, 200)
+            self.assertEqual(ct, "text/plain; charset=utf-8")
+            self.assertIn("Repli OR", md_body.decode("utf-8"))
+
+    def test_catalogue_filtres_statut_collection_annee(self):
+        with tempfile.TemporaryDirectory() as root:
+            _creer_fixture(root)
+
+            # Filtre statut=conforme,admis exclut le document brut et infère le périmètre catalogue
+            st, _, body = recherche.executer_recherche(root, "q=annexe&statut=conforme,admis&format=json")
+            self.assertEqual(st, 200)
+            data = json.loads(body.decode("utf-8"))
+            self.assertEqual(data["perimetre"], "catalogue")
+            self.assertNotIn("series", data)
+            ids = [r["id"] for r in data["catalogue"]["resultats"]]
+            self.assertEqual(ids, ["plf-2025-vm-t2"])
+
+            # Filtre collection préfixe + annee sans q (listage filtré)
+            st, _, body = recherche.executer_recherche(root, "collection=plf&annee=2026&format=json")
+            self.assertEqual(st, 200)
+            data = json.loads(body.decode("utf-8"))
+            self.assertEqual([r["id"] for r in data["catalogue"]["resultats"]], ["plf-2026-vm-t2"])
+
+    def test_series_cle_intitule_et_anciens_intitules(self):
+        with tempfile.TemporaryDirectory() as root:
+            _creer_fixture(root)
+
+            # Exemple clé : serie=indicateurs-performance&q=P157
+            st, _, body = recherche.executer_recherche(root, "serie=indicateurs-performance&q=P157&format=json")
+            self.assertEqual(st, 200)
+            data = json.loads(body.decode("utf-8"))
+            self.assertEqual(data["perimetre"], "series")
+            self.assertEqual(len(data["series"]["resultats"]), 1)
+            r0 = data["series"]["resultats"][0]
+            self.assertEqual(r0["cle"], "ind:p157:beneficiaires-aah")
+            self.assertEqual(r0["editions"], "2020–2026")
+            self.assertEqual(r0["lien"], "/series/indicateurs-performance/resume/ind%3Ap157%3Abeneficiaires-aah.md")
+
+            # Recherche sur ancien intitulé ("TICPE")
+            st, _, body = recherche.executer_recherche(root, "type=series&q=TICPE&format=json")
+            self.assertEqual(st, 200)
+            data = json.loads(body.decode("utf-8"))
+            r0 = data["series"]["resultats"][0]
+            self.assertEqual(r0["cle"], "recette:accises-energies")
+            self.assertEqual(r0["ancien_intitule"], "TICPE nette")
+
+            # Série inconnue -> 404
+            st, _, body = recherche.executer_recherche(root, "serie=inconnue&q=test")
+            self.assertEqual(st, 404)
+            self.assertIn("indicateurs-performance", body.decode("utf-8"))
+
+    def test_plein_texte_intra_document_vues_et_brut(self):
+        with tempfile.TemporaryDirectory() as root:
+            _creer_fixture(root)
+
+            # Document avec texte.vues.json + texte.md
+            st, _, body = recherche.executer_recherche(root, "doc=plf-2026-vm-t2&q=credit+impot+recherche&format=json")
+            self.assertEqual(st, 200)
+            data = json.loads(body.decode("utf-8"))
+            self.assertEqual(data["perimetre"], "texte")
+            tx = data["texte"]
+            self.assertEqual(tx["statut"], "admis")
+            self.assertFalse(tx["avertissement_brut"])
+            self.assertEqual(tx["resultats"][0]["bloc_id"], "p002-y100")
+            self.assertEqual(tx["resultats"][0]["page"], 2)
+            self.assertIn("dépenses de R&D", tx["resultats"][0]["extrait"])
+            self.assertLessEqual(len(tx["resultats"][0]["extrait"].splitlines()), 2)
+            self.assertEqual(
+                tx["resultats"][0]["lien"],
+                "/corpus/plf/voies-et-moyens-t2/plf-2026-vm-t2/texte/p002-y100.md",
+            )
+
+            # Document brut avec repli blocs.jsonl -> avertissement brut présent en Markdown
+            st, _, md_body = recherche.executer_recherche(root, "doc=plr-2024-rap-justice&q=maisons+arret")
+            self.assertEqual(st, 200)
+            md = md_body.decode("utf-8")
+            self.assertIn("Statut : `brut`", md)
+            self.assertIn("> **Avertissement :**", md)
+            self.assertIn("`p012-y100`", md)
+            self.assertIn("p. 12", md)
+            self.assertIn("/corpus/plr/rap-justice/plr-2024-rap-justice/texte/p012-y100.md", md)
+
+            # Document inexistant -> 404
+            st, _, _ = recherche.executer_recherche(root, "doc=introuvable&q=test")
+            self.assertEqual(st, 404)
+
+    def test_erreurs_400(self):
+        with tempfile.TemporaryDirectory() as root:
+            _creer_fixture(root)
+            for qs in ("", "q=+++", "type=inconnu&q=a", "format=xml&q=a", "limite=abc&q=a", "type=texte&q=a"):
+                st, _, _ = recherche.executer_recherche(root, qs)
+                self.assertEqual(st, 400, f"Attendu 400 pour `{qs}`")
+
+
+class TestRechercheHTTP(unittest.TestCase):
+    def test_servir_recherche_http_get_head_et_erreurs(self):
+        with tempfile.TemporaryDirectory() as root:
+            _creer_fixture(root)
+            with _serveur_local(root) as base:
+                # 1. Markdown par défaut
+                with urllib.request.urlopen(f"{base}/recherche?q=allegements+generaux") as r:
+                    self.assertEqual(r.status, 200)
+                    self.assertEqual(r.headers.get("Content-Type"), "text/plain; charset=utf-8")
+                    md = r.read().decode("utf-8")
+                self.assertIn("## Catalogue", md)
+                self.assertIn("## Clés de séries", md)
+                self.assertIn("plf-2026-vm-t2", md)
+                self.assertIn("recette:impot/allegements-generaux", md)
+
+                # 2. JSON + filtre serie
+                with urllib.request.urlopen(f"{base}/recherche?serie=indicateurs-performance&q=P157&format=json") as r:
+                    self.assertEqual(r.status, 200)
+                    self.assertEqual(r.headers.get("Content-Type"), "application/json; charset=utf-8")
+                    data = json.loads(r.read().decode("utf-8"))
+                self.assertEqual(data["series"]["resultats"][0]["cle"], "ind:p157:beneficiaires-aah")
+
+                # 3. Plein texte intra-document puis suivi du lien direct retourné
+                with urllib.request.urlopen(f"{base}/recherche?doc=plf-2026-vm-t2&q=credit+impot&format=json") as r:
+                    tx = json.loads(r.read().decode("utf-8"))["texte"]
+                lien = tx["resultats"][0]["lien"]
+                with urllib.request.urlopen(f"{base}{lien}") as r:
+                    self.assertEqual(r.status, 200)
+                    vue = r.read().decode("utf-8")
+                self.assertIn("Crédit d'impôt recherche", vue)
+
+                # 4. Requête HEAD
+                req = urllib.request.Request(f"{base}/recherche?q=allegements+generaux", method="HEAD")
+                with urllib.request.urlopen(req) as r:
+                    self.assertEqual(r.status, 200)
+                    self.assertEqual(int(r.headers.get("Content-Length")), len(md.encode("utf-8")))
+
+                # 5. Requête vide -> 400
+                with self.assertRaises(urllib.error.HTTPError) as ctx:
+                    urllib.request.urlopen(f"{base}/recherche")
+                self.assertEqual(ctx.exception.code, 400)
+
+    def test_llms_txt_point_entree_recherche(self):
+        with tempfile.TemporaryDirectory() as root:
+            dist = os.path.join(root, "dist", "site")
+            os.makedirs(dist)
+            site._write_llms_txt(dist, root, [{"id": "plf-2026-vm-t2", "collection": "plf/voies-et-moyens-t2"}])
+            with open(os.path.join(dist, "llms.txt"), encoding="utf-8") as f:
+                llms = f.read()
+            self.assertIn("/recherche", llms)
+            self.assertIn("GET /recherche?q=allegements+generaux", llms)
+            self.assertIn("GET /recherche?serie=indicateurs-performance&q=P157", llms)
+            self.assertIn("&statut=conforme,admis", llms)
+            self.assertIn("&format=json", llms)
+            self.assertNotIn("cles/racine.md", llms)
+
+
+if __name__ == "__main__":
+    unittest.main()

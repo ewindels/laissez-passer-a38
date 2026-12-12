@@ -368,6 +368,18 @@ def servir(root, host="127.0.0.1", port=8787):
 
     class Handler(http.server.BaseHTTPRequestHandler):
         def _send(self, head_only=False):
+            parsed = urllib.parse.urlsplit(self.path)
+            if parsed.path.rstrip("/") == "/recherche":
+                from . import recherche
+                status, ctype, body = recherche.executer_recherche(root, parsed.query, ref=ref)
+                self.send_response(status)
+                self.send_header("Content-Type", ctype)
+                self.send_header("Content-Length", str(len(body)))
+                self.send_header("Access-Control-Allow-Origin", "*")
+                self.end_headers()
+                if not head_only:
+                    self.wfile.write(body)
+                return
             p = resolve_path(self.path)
             data = None
             base, size = 0, p and os.path.getsize(p)
@@ -439,7 +451,7 @@ def servir(root, host="127.0.0.1", port=8787):
         if e.errno != errno.EADDRINUSE or not _arreter_ancien_serveur(port):
             raise
         srv = http.server.ThreadingHTTPServer((host, port), Handler)
-    print(f"A38 servi sur http://{host}:{port}/ (llms.txt, catalogue.json, corpus/, series/, archive/, site)")
+    print(f"A38 servi sur http://{host}:{port}/ (/recherche, llms.txt, catalogue.json, corpus/, series/, archive/, site)")
     try:
         srv.serve_forever()
     except KeyboardInterrupt:
