@@ -11,7 +11,7 @@ Tu orchestres l'entrée d'un document, d'une collection ou de plusieurs collecti
 
 - **Les documents.** Cherche les PDF dans `archive/` (`find archive -iname '*vm-t2*' | sort`), déduis les identifiants sur le modèle du catalogue et écarte ceux déjà présents. Un PDF absent se télécharge depuis sa page officielle dans `archive/<emetteur>/[serie/]<millesime>/<fichier>.pdf` selon `referentiels/emetteurs.json` (ex. `archive/gouvernement/plf/2026/vm-t2.pdf`).
 - **La provenance** (`page_publication`, `url_pdf`, `recupere_le`, `date_publication`) n'est pas requise pour entrer : le PDF officiel dans `archive/` et son SHA-256 suffisent, et `a_completer` garde ce qui manque. Ne la cherche pas pour un PDF déjà archivé, sauf demande de l'humain. Pour un PDF que tu télécharges, note l'URL que tu as suivie et vérifie-la (`curl -sIL <url>` répond 200 avec le bon contenu).
-- **Si un site bloque** (voir `AGENTS.md`, « Sources bloquées ») : demande tout de suite à l'humain, en **une seule question pour tous les documents**, les fichiers absents ou métadonnées manquantes (titre exact et URL officielle). Continue sans attendre sur les PDF déjà présents ; ce qui reste inconnu va dans `a_completer`.
+- **Si un site bloque** (voir `AGENTS.md`, « Sources bloquées ») : passe par le navigateur si l'humain l'a ouvert ; sinon, ou au premier captcha, demande tout de suite à l'humain, en **une seule question pour tous les documents**, les fichiers absents ou métadonnées manquantes (titre exact et URL officielle). Continue sans attendre sur les PDF déjà présents ; ce qui reste inconnu va dans `a_completer`.
 - **Réutilisation** : `information-publique` pour une administration ; signale tout document protégé (`cite-seulement`, non publié en entier).
 
 ## 2. `lpa38 ingerer`
