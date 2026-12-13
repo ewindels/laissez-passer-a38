@@ -254,8 +254,8 @@ def _sous_lignes(rows, i, cols, points=False):
     first_of = lambda g: next(x for x in g if x is not None)
     titres = [g for g in groups if TITRE_BUDGET.match(row_label(rows[first_of(g)]))]
     firsts = [first_of(g) for g in groups]
-    top_g = titres if len(titres) >= 2 else [
-        g for g in groups if first_of(g) in set(_top_level(rows, firsts, 0, points) or firsts)]
+    hauts = set(_top_level(rows, firsts, 0, points) or firsts)
+    top_g = titres if len(titres) >= 2 else [g for g in groups if first_of(g) in hauts]
     out = [(f"lignes-de-rang-{n + 1}", [g[n] for g in top_g if n < len(g) and g[n] is not None])
            for n in range(max(len(g) for g in groups))]
     r1 = [g[0] for g in top_g if g[0] is not None]
