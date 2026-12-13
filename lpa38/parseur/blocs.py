@@ -45,17 +45,38 @@ ENUMERE = re.compile(r"^(?:(?:[a-z]{1,4}|\d{1,2})[).]|\(\d{1,3}\))\s")
 NOTE_START = re.compile(r"^\[?(\d{1,3})\]?\s")
 
 
-# Montants seuls : « 12 000 », « - 780 000 », « 16,8% 14,5% »
-AMOUNT = re.compile(r"^([-–]?\s*\d[\d\s]*([,.]\d+)?\s*%?\s*)+$")
+# Montants seuls : « 12 000 », « - 780 000 », « 16,8% 14,5% ». Le langage de la regex
+# `([-–]?\s*\d[\d\s]*([,.]\d+)?\s*%?\s*)+`, lu par un automate : la regex essayait tous les découpages
+# d'une ligne de chiffres qui échoue à la fin (temps doublé par chiffre, placss-2022-repss-financement
+# au-delà de LPA38_DUREE_MAX). Équivalence vérifiée sur toutes les chaînes de 7 caractères au plus.
+_CLASSES = {"-": "-", "–": "-", ",": ",", ".": ",", "%": "%"}
+_AUTOMATE = {
+    "debut": {"-": "chiffre", "s": "chiffre", "d": "entier"},
+    "chiffre": {"s": "chiffre", "d": "entier"},
+    "entier": {"d": "entier", "s": "entier", ",": "virgule", "%": "pourcent", "-": "chiffre"},
+    "virgule": {"d": "decimale"},
+    "decimale": {"d": "entier", "s": "blanc", "%": "pourcent", "-": "chiffre"},
+    "blanc": {"s": "blanc", "d": "entier", "%": "pourcent", "-": "chiffre"},
+    "pourcent": {"s": "pourcent", "d": "entier", "-": "chiffre"},
+}
+
+
+def montants_seuls(t):
+    etat = "debut"
+    for c in t:
+        etat = _AUTOMATE[etat].get("d" if c.isdecimal() else "s" if c.isspace() else _CLASSES.get(c))
+        if etat is None:
+            return False
+    return etat not in ("debut", "chiffre", "virgule")
 
 
 def amount_row(lines):
     """Rangée d'un tableau hors grille : des montants seuls, ou à côté d'un libellé à la même hauteur."""
     texts = [l["text"].strip() for l in lines]
-    if all(AMOUNT.match(t) for t in texts) and not all(re.fullmatch(r"(19|20)\d\d", t) for t in texts):
+    if all(montants_seuls(t) for t in texts) and not all(re.fullmatch(r"(19|20)\d\d", t) for t in texts):
         return True  # une année seule (« 2021 » en couverture) reste un titre
     voisins = lambda l: [m for m in lines if m is not l and abs(m["bbox"][1] - l["bbox"][1]) <= 2]
-    montants = [l for l in lines if AMOUNT.match(l["text"].strip()) and voisins(l)]
+    montants = [l for l in lines if montants_seuls(l["text"].strip()) and voisins(l)]
     # Numéro d'intertitre (« 2.1 », « 3.2. ») que PyMuPDF sépare de son libellé à la même hauteur : pas un montant.
     rangs = [l for l in montants if RANG.fullmatch(l["text"].strip())
              and all(m["bbox"][0] > l["bbox"][2] and m["text"].strip()[:1].isalpha() for m in voisins(l))]
