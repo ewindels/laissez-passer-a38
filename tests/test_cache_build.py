@@ -373,6 +373,24 @@ class TestVerificationSeule(unittest.TestCase):
                 m = importe.search(f.read())
             self.assertIsNone(m, f"{os.path.relpath(p, pkg)} : {m and m.group(0).strip()}")
 
+    def test_production_liste_ses_modules(self):
+        """Un module de premier niveau qu'un module de la production importe est lui-même dans
+        `MODULES_PRODUCTION` (ou dans la vérification) : sinon le changer ne change pas l'empreinte, et `build`
+        saute des documents dont la sortie aurait changé (cas de `totaux_formules.py`, sorti de `totaux.py`)."""
+        pkg = os.path.dirname(mod_cache.__file__)
+        connus = {m[:-3] for m in mod_cache.MODULES_PRODUCTION + mod_cache.MODULES_VERIFICATION}
+        premier_niveau = {fn[:-3] for fn in os.listdir(pkg) if fn.endswith(".py")}
+        importe = re.compile(r"(?m)^\s*from \.(\w+) import|^\s*from \. import ([\w, ]+)")
+        oublis = []
+        for m in mod_cache.MODULES_PRODUCTION:
+            if m in ("build.py", "cache.py"):
+                continue
+            with open(os.path.join(pkg, m)) as f:
+                for a, b in importe.findall(f.read()):
+                    noms = [a] if a else [n.strip() for n in b.split(",")]
+                    oublis += [f"{m} -> {n}.py" for n in noms if n in premier_niveau and n not in connus]
+        self.assertEqual(oublis, [], "Modules importés par la production, absents de MODULES_PRODUCTION")
+
 
 
 class TestPointsMemorises(unittest.TestCase):

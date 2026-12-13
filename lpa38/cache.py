@@ -25,6 +25,8 @@ SORTIES_REQUISES = ("document.json", "blocs.jsonl", "controles.json")
 MODULES_PRODUCTION = (
     "build.py",
     "totaux.py",
+    "totaux_formules.py",
+    "totaux_motifs.py",
     "structure.py",
     "coquilles.py",
     "corrections.py",
