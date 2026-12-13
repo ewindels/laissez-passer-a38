@@ -13,7 +13,7 @@ import time
 
 import pymupdf
 
-from . import admission, cache, collection, depot, diff, outils, parallele, rapprochements, resume, series, signalements, sortie, structure, \
+from . import admission, cache, collection, depot, diff, outils, parallele, resume, series, signalements, structure, \
     verification
 from .build import build
 from .corrections import EXEMPLE_LOT, NATURES, append, get_path, load, load_lot, parse_path, path_for, target_root
@@ -152,12 +152,13 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
                                    legers=parallele.en_cache(jobs))
     rates, results = {j["id"] for j, r in zip(jobs, results) if not r}, [r for r in results if r]
     statuts, cols_maj = {}, {j["collection"] for j in jobs}
+    taches = []
     for col in sorted({cat[i]["collection"] for i in ids}):
         col_entries = [e for e in cat.values() if e["collection"] == col]
-        if col in cols_maj:
-            statuts.update(rapprochements.passe(col_entries, ROOT, load_output))
-        if paquet or (col in cols_maj and {e["id"] for e in col_entries} <= set(ids)):
-            sortie.write_package(ROOT, col, col_entries)
+        taches.append((ROOT, col, col_entries, col in cols_maj,
+                       paquet or (col in cols_maj and {e["id"] for e in col_entries} <= set(ids))))
+    for statuts_col in parallele.collections(taches):
+        statuts.update(statuts_col)
     cache.enregistrer_empreintes(ROOT, {i: v for i, v in empr.items() if i not in rates})
     compact, nouveaux_bruts = outils.afficher_bilan_build(
         results, rates, statuts, ids, _statuts_ref(), ROOT, verifier_seul, sautes, time.time() - t0, details=details)

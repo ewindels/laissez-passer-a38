@@ -149,8 +149,8 @@ class TestWritePackageBuild(unittest.TestCase):
             with mock.patch.object(cli, "ROOT", tmp), \
                  mock.patch.object(cli, "_build_one", side_effect=faux_build_one), \
                  mock.patch.object(cli.parallele.concurrent.futures, "ProcessPoolExecutor", _PoolSync), \
-                 mock.patch.object(cli.rapprochements, "passe", return_value={}), \
-                 mock.patch.object(cli.sortie, "write_package") as wp:
+                 mock.patch.object(cli.parallele.rapprochements, "passe", return_value={}), \
+                 mock.patch.object(cli.parallele.sortie, "write_package") as wp:
                 buf = io.StringIO()
                 with contextlib.redirect_stdout(buf):
                     # Build partiel : write_package est sauté.
@@ -219,8 +219,8 @@ class TestBuildIncremental(unittest.TestCase):
             with mock.patch.object(cli, "ROOT", tmp), \
                  mock.patch.object(cli, "_build_one", side_effect=self._faux_build_one(tmp, construits)), \
                  mock.patch.object(cli.parallele.concurrent.futures, "ProcessPoolExecutor", _PoolSync), \
-                 mock.patch.object(cli.rapprochements, "passe", return_value={}) as rap, \
-                 mock.patch.object(cli.sortie, "write_package") as wp, \
+                 mock.patch.object(cli.parallele.rapprochements, "passe", return_value={}) as rap, \
+                 mock.patch.object(cli.parallele.sortie, "write_package") as wp, \
                  mock.patch.dict(os.environ, {}, clear=False):
                 os.environ.pop("LPA38_SANS_CACHE", None)
 

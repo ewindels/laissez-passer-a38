@@ -7,7 +7,7 @@ import signal
 import sys
 import time
 
-from . import depot
+from . import depot, rapprochements, sortie, verification
 from .parseur import source
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -133,3 +133,24 @@ def construire(fn, jobs, *args, t0=None, legers=()):
                   "plantage) : ils repasseront seuls à la fin, les autres reprennent")
     _ETATS = None
     return results
+
+
+def _collection(tache):
+    """La passe de collection (`rapprochements.passe`) et, si demandé, le paquet d'une collection."""
+    root, col, entries, passe, paquet = tache
+    lire = lambda e: verification.lire(os.path.join(root, "corpus", e["collection"], e["id"]))
+    statuts = rapprochements.passe(entries, root, lire) if passe else {}
+    if paquet:
+        sortie.write_package(root, col, entries)
+    return statuts
+
+
+def collections(taches):
+    """`_collection` pour chaque tâche, une collection par processus : elles ne dépendent pas les unes des
+    autres. Résultats dans l'ordre des tâches."""
+    if len(taches) <= 1:
+        return [_collection(t) for t in taches]
+    n = max(1, min(len(taches), processus_max(MO_DOCUMENT_EN_CACHE)))
+    with concurrent.futures.ProcessPoolExecutor(n, mp_context=multiprocessing.get_context("fork")) as ex:
+        futs = [ex.submit(_collection, t) for t in taches]
+        return [f.result() for f in futs]
