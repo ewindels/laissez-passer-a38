@@ -1,6 +1,8 @@
 """Formulaires en cases séparées par des blancs (échéancier et suivi des crédits de paiement des PAP
 et RAP), que PyMuPDF ne lit pas comme un tableau : `cases_tables`."""
 
+import bisect
+
 import pymupdf
 
 from ..geometrie import mid_x, mid_y
@@ -37,7 +39,11 @@ def _cases(page, taken):
             sides[-1].y1 = max(sides[-1].y1, v.y1)  # pas `|=` : un trait sans épaisseur est un rectangle vide
         else:
             sides.append(pymupdf.Rect(v))
-    covers = lambda y, a, b: sum(min(h.x1, b) - max(h.x0, a) for h in hs
+    # les filets à 2 points de `y`, trouvés par ordonnée, puis repris dans l'ordre de `hs` (même somme)
+    ordre = sorted(range(len(hs)), key=lambda k: hs[k].y0)
+    ys = [hs[k].y0 for k in ordre]
+    pres = lambda y: (hs[k] for k in sorted(ordre[bisect.bisect_left(ys, y - 2.01):bisect.bisect_right(ys, y + 2.01)]))
+    covers = lambda y, a, b: sum(min(h.x1, b) - max(h.x0, a) for h in pres(y)
                                  if abs(h.y0 - y) <= 2 and h.x1 > a and h.x0 < b) >= 0.9 * (b - a)
     within = lambda a, b: a.y0 <= b.y0 + 2 and a.y1 >= b.y1 - 2
     out = []
