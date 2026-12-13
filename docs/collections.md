@@ -25,7 +25,7 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `cour-des-comptes/neb-defense` | générique | 4 (2022–2025) | — | — | — |
 | `cour-des-comptes/neb-recherche` | générique | 4 (2022–2025) | — | — | — |
 
-## 2. Les 10 schémas de famille (`referentiels/schemas/`)
+## 2. Les 11 schémas de famille (`referentiels/schemas/`)
 
 ### `credits-par-action` (PAP et RAP)
 
@@ -91,6 +91,10 @@ Ciblé par collection (`"collections": ["plfss/annexe-exonerations"]`) et lu par
 ### `recettes-sociales` (CCSS, section 1.4)
 
 Ciblé par collection (`"collections": ["ccss/comptes-securite-sociale"]`) et lu par `lpa38/collection/social_schemas.py` (`lire_recettes`). Une forme (`itaf`, grandeur `recette`, en `M€`) : tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (tous affectataires, éditions 2020–2026).
+
+### `composante-carbone` (Budget vert)
+
+Ciblé par collections (`"collections": ["plf/jaune-budget-vert", "plf/divers"]`) et lu par `lpa38/collection/budget_vert_schemas.py` (`lire_composante_carbone`). Une forme (`chronique-recettes`, grandeur `recette`, en `Md€`) : chronique annuelle depuis 2014 des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies (`reference` : `constate` ou `provisoire` selon la note de bas de tableau).
 
 ## 3. Les 3 types d'enregistrements (`enregistrements.jsonl`)
 
@@ -249,4 +253,12 @@ Alimentée par le schéma `recettes-sociales` (`referentiels/schemas/recettes-so
 - **Grandeurs et références** : `recette` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`realise` ou `prevision`).
 - **Référentiel** : `referentiels/entites/correspondances-recettes-sociales.json` (`renommages`, `ecarts_reconnus`).
 - **Contrôles** : `somme-recettes-sociales` (somme des lignes = total imprimé), `aberrant` / `revision-forte`, `rupture-intitule`.
+
+### `composante-carbone`
+
+Alimentée par le schéma `composante-carbone` (`referentiels/schemas/composante-carbone.json`, collections `plf/jaune-budget-vert` et `plf/divers`, éditions 2026–2027, années 2014–2025), en Md€.
+
+- **Clé** : `composante-carbone:recettes-nettes`.
+- **Grandeur et références** : `recette` (`Md€`), `nature` (`realisation`), `reference` (`constate` ou `provisoire` selon la note de bas de tableau).
+- **Contrôles** : `aberrant` / `revision-forte`.
 

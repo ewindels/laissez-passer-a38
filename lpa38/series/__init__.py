@@ -44,6 +44,7 @@ SERIES = (
     "emplois",
     "exonerations-sociales",
     "recettes-sociales",
+    "composante-carbone",
 )
 
 
@@ -276,6 +277,7 @@ def ecrire(d, meta, entites, points, etats=None, liens=None):
 def constructeurs():
     """Les modules constructeurs des séries principales, indexés par nom de série."""
     from . import (
+        composante_carbone,
         credits_budgetaires,
         depenses_fiscales,
         emplois,
@@ -292,6 +294,7 @@ def constructeurs():
         recettes_fiscales.SERIE: recettes_fiscales,
         exonerations_sociales.SERIE: exonerations_sociales,
         recettes_sociales.SERIE: recettes_sociales,
+        composante_carbone.SERIE: composante_carbone,
     }
 
 
@@ -339,6 +342,7 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     fiscales). Rend `(messages, anomalies)`."""
     if serie is not None and serie not in SERIES:
         raise ValueError(f"série inconnue : {serie} (connues : {', '.join(SERIES)})")
+    from . import composante_carbone as cc
     from . import credits_budgetaires as cb
     from . import depenses_fiscales as df
     from . import indicateurs as ind
@@ -394,7 +398,8 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
               (rf, rf.construire),
               (em, lambda e, r: em.construire(e, r, root)),  # après les crédits : leurs missions
               (es, es.construire),
-              (rs, rs.construire)]
+              (rs, rs.construire),
+              (cc, cc.construire)]
     autres = [(m, fn) for m, fn in autres if serie is None or serie == m.SERIE]
     if not autres:
         return messages, anomalies

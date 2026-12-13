@@ -127,6 +127,7 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
             "emplois",
             "exonerations-sociales",
             "recettes-sociales",
+            "composante-carbone",
         })
         for nom, mod in constrs.items():
             with self.subTest(serie=nom):
