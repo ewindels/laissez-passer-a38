@@ -10,23 +10,9 @@ from .parseur.modele import morceaux
 from .structure import (
     DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, colonnes_chemins, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
-
-MOYENNE = re.compile(r"(?i)\bmoyen|\bratio\b|co[ûu]t\s+unitaire")  # colonne non additive : son total n'est pas une somme
-UNITAIRE = re.compile(r"(?i)co[ûu]t\s+(?:moyen|par\b|de\s+la\s+journ)|co[ûu]t\s*/|€\s*(?:\(CP\)\s*)?/|/\s*(?:m²|tep|ETPT)|(?:montant|subvention)\s+(?:m\s?aximum|minimum)\b|par\s+euro\b|%\s*variation")  # dans tout le chemin d'en-tête
-INCLUS = re.compile(r"(?i)\(\s*inclus(?:es?)?\b")
-RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
-TOTAL_CAT = re.compile(r"(?i)^(?:sous(?:\s*[-–—]\s*|\s+)|s/)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
-SOUS_TOTAL = re.compile(r"(?i)^(sous(?:\s*[-–—]\s*|\s+)|s/)tota(l|ux)")
-REFERENCE = re.compile(r"(?:LFI|LFR|PLF)\b")
-FORMULE = re.compile(r"\[\d+\](?:\s*\+\s*\[\d+\])+")
-REPERE = re.compile(r"\[(\d+)\]")
-ECART = re.compile(r"(?i)\b[ée]carts?\b")  # un total d'écarts n'est pas une somme
-NIVEAUX = {"sous-totaux-implicites", "paires", "niveau-imprime", "nomenclature-a-niveaux-complets"}  # repli d'une colonne
-TOP_CODE = re.compile(r"^\d{2,3}(?:\s*$|\s*[–—/]\s|\s+[^\d.\-])")
-PLAGE_ANNEES = re.compile(r"\b((?:19|20)\d{2})\s*(?:[-–—]|à)\s*((?:19|20)\d{2})\b")
-ANNEE_LIGNE = re.compile(r"^((?:19|20)\d{2})(?:\s|$|[*†(])")
-DIFF_LIBELLE = re.compile(r"\((?:[IVX]+|[A-Z])\s*[-–—]\s*(?:[IVX]+|[A-Z])\)")
-FORMULE_RESULTAT = re.compile(r"\([A-Z]\s*=\s*[A-Z]\s*[-+–—]")
+from .totaux_motifs import (
+    MOYENNE, UNITAIRE, INCLUS, RATIO, TOTAL_CAT, SOUS_TOTAL, REFERENCE, FORMULE, REPERE, ECART, NIVEAUX, TOP_CODE, PLAGE_ANNEES, ANNEE_LIGNE, DIFF_LIBELLE, COUPE, FORMULE_RESULTAT, TITRE_BUDGET,
+)
 
 
 def _is_heading(row):
@@ -35,15 +21,14 @@ def _is_heading(row):
     return len(lettres) >= 4 and all(c.isupper() for c in lettres)
 
 
-def _without_dont(idx, label, is_dont=None):
-    """Retire les rangées « dont … » et leurs sous-lignes immédiates à tiret (« - Personnel … »)."""
-    out, in_dont = [], False
+def _without_dont(idx, label, is_dont):
+    """Retire les rangées « dont … », leurs sous-lignes immédiates à tiret (« - Personnel … ») et la suite d'un
+    libellé « dont » coupé sur deux rangées (« … dépréciations et » puis « provisions »)."""
+    out, in_dont, prec = [], False, ""
     for i in idx:
         lbl = label(i)
-        if is_dont(i) if is_dont else DONT.match(lbl):
-            in_dont = True
-            continue
-        if in_dont and DASH_SUB.match(lbl):
+        if is_dont(i) or in_dont and (DASH_SUB.match(lbl) or lbl[:1].islower() and COUPE.search(prec)):
+            in_dont, prec = True, lbl
             continue
         in_dont = False
         out.append(i)
@@ -219,7 +204,6 @@ def _section_rows(tables, k):
     return out
 
 
-TITRE_BUDGET = re.compile(r"^[2-7]\s*[–—-]\s+D[ée]penses\b")
 
 
 def _decalage_montant(r, cols, points=False):

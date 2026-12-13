@@ -22,7 +22,7 @@ PLAFONDS_NOEUDS_EXISTANTS = {
     "lpa38/series/depenses_fiscales.py": 6328,
     "lpa38/series/indicateurs.py": 5877,
     "lpa38/structure.py": 5890,
-    "lpa38/totaux.py": 8387,
+    "lpa38/totaux.py": 8271,
 }
 
 PLAFOND_COMPLEXITE_FONCTION = 100
