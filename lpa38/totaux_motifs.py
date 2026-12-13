@@ -27,3 +27,5 @@ FORMULE_RESULTAT = re.compile(r"\([A-Z]\s*=\s*[A-Z]\s*[-+–—]")
 TITRE_BUDGET = re.compile(r"^[2-7]\s*[–—-]\s+D[ée]penses\b")
 TETE_DONT = re.compile(r"(?i)(?:^|\b)dont\s*:\s*$")  # « Total des mouvements de crédits dont : » : ses détails suivent
 FONDS_CONCOURS = re.compile(r"(?i)^(?:fonds\s+de\s+concours|attributions?\s+de\s+produits)")  # hors des « mouvements de crédits » de certaines NEB
+ANNEE_CELLULE = re.compile(r"^(?:19|20) ?\d\d$")
+ANNEE_TITRE = re.compile(r"(?i)^(?:ann[ée]es?|exercices?)$")  # colonne d'années d'un tableau entité × année

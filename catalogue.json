@@ -64683,6 +64683,9 @@
         "texte_integral": true
       },
       "parseur": "",
+      "profil": {
+        "running_header_gap": 5.0
+      },
       "a_completer": [
         "page_publication"
       ]

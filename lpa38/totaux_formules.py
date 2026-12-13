@@ -5,7 +5,7 @@ from itertools import takewhile
 import re
 
 from .structure import DASH_SUB, DIFFERENCE, TOTAL, is_group, is_header, row_label, value
-from .totaux_motifs import FORMULE, TERME, REPERE, REPERE_TETE, A_DEDUIRE, HORS, TETE_DONT, FONDS_CONCOURS, COUPE, FORMULE_RESULTAT, INCLUS, RATIO
+from .totaux_motifs import FORMULE, TERME, REPERE, REPERE_TETE, A_DEDUIRE, HORS, TETE_DONT, FONDS_CONCOURS, COUPE, FORMULE_RESULTAT, INCLUS, RATIO, ANNEE_CELLULE, ANNEE_TITRE
 
 
 def _tag(t):
@@ -86,3 +86,24 @@ def lectures_en_tete(rows, i, label, is_dont, lbl_tot, side, cols_titres, points
     if sans and len(sans) < len(below):
         out.append(("total-en-tete-hors-fonds-de-concours", sans, 1))
     return out
+
+
+def colonnes_annees(rows, cols_titres):
+    """Les colonnes d'années d'un tableau entité × année (« Année » : 2015, 2016, 2017) : un repère, pas un
+    montant. Toutes leurs cellules remplies sont des années : au moins 4, ou sous le titre « Année »."""
+    out = set()
+    for j in range(1, max((len(r) for r in rows), default=0)):
+        cells = [c for r in rows if j < len(r) and (c := (r[j] or "").strip())]
+        if all(ANNEE_CELLULE.match(c) for c in cells) \
+                and (len(cells) >= 4 or ANNEE_TITRE.match((cols_titres[j] if j < len(cols_titres) else "").strip())):
+            out.add(j)
+    return out
+
+
+def meme_annee(rows, i, seg, annees):
+    """Total d'un tableau entité × année (« Total » | 2016) : les rangées de la même année que lui."""
+    for j in sorted(annees):
+        y = (rows[i][j] if j < len(rows[i]) else "").strip()
+        if y and 2 <= len(idx := [x for x in seg if j < len(rows[x]) and (rows[x][j] or "").strip() == y]) < len(seg):
+            return [("meme-annee", idx)]
+    return []

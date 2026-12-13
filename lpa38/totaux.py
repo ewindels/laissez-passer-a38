@@ -10,7 +10,7 @@ from .parseur.modele import morceaux
 from .structure import (
     DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, colonnes_chemins, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
-from .totaux_formules import sans_dont, formula_rows, lectures_en_tete, lectures_signees
+from .totaux_formules import colonnes_annees, meme_annee, sans_dont, formula_rows, lectures_en_tete, lectures_signees
 from .totaux_motifs import (
     MOYENNE, UNITAIRE, INCLUS, RATIO, TOTAL_CAT, SOUS_TOTAL, REFERENCE, ECART, NIVEAUX, TOP_CODE, PLAGE_ANNEES, ANNEE_LIGNE, DIFF_LIBELLE, FORMULE_RESULTAT, TITRE_BUDGET,
 )
@@ -258,10 +258,10 @@ def _mate(rows, i, seg, cols, points=False):
     return None
 
 
-def _cols(r, cols_titres, lbl_tot, points=False, exclure_colonne=None, chemins=()):
-    """Les colonnes de montants d'un total : ni moyennes, ni pourcentages, ni exclusions de collection."""
+def _cols(r, cols_titres, lbl_tot, points=False, exclure_colonne=None, chemins=(), annees=()):
+    """Les colonnes de montants d'un total : ni moyennes, ni pourcentages, ni années, ni exclusions de collection."""
     return [j for j in range(1, len(r))
-            if value(r[j], points) is not None
+            if value(r[j], points) is not None and j not in annees
             and not MOYENNE.search(title := cols_titres[j] if j < len(cols_titres) else "") and not RATIO.search(title)
             and not UNITAIRE.search(" ".join(chemins[j]) if j < len(chemins) else "")
             and not (exclure_colonne and exclure_colonne(lbl_tot, title, cols_titres[j - 1] if j - 1 < len(cols_titres) else ""))]
@@ -331,6 +331,7 @@ def calculs(tables, k, exclure_colonne=None):
     rows, cols_titres, chemins, points = t["lignes"], t.get("colonnes") or [], ("en_tetes" in t and colonnes_chemins(t)) or (), milliers_points(t)
     multipage = len(t.get("pages") or ()) >= 2
     out, since_group, since_total = [], 0, 0
+    annees = colonnes_annees(rows, cols_titres)
     for i, r in enumerate(rows):
         lead = next((c for c in range(len(r)) if value(r[c], points) is not None), len(r))
         lbl_tot = next(((r[c] or "").strip() for c in range(lead) if TOTAL.match((r[c] or "").strip())), "")
@@ -341,7 +342,7 @@ def calculs(tables, k, exclure_colonne=None):
         if RAPPORTE.search(lbl_tot):
             since_total = since_group = i + 1
             continue
-        cols = _cols(r, cols_titres, lbl_tot, points, exclure_colonne, chemins)
+        cols = _cols(r, cols_titres, lbl_tot, points, exclure_colonne, chemins, annees)
         text_cols = [c for c in range(len(r)) if has_text(r[c], points)]
         prev = since_total - 1 if since_total and TOTAL.match(row_label(rows[since_total - 1])) else None
         sides = {}
@@ -375,7 +376,7 @@ def calculs(tables, k, exclure_colonne=None):
                     cands.append(("plage-annees", here(yrs), 2))
                 if top := _top_level(rows, seg, side, points, multipage):
                     cands.append(("niveau-imprime", here(top), 2))
-                cands.extend((name, here(idx), 1) for name, idx in _paired(rows, seg, side_cols, points, lbl_tot))
+                cands.extend((name, here(idx), 1) for name, idx in _paired(rows, seg, side_cols, points, lbl_tot) + meme_annee(rows, i, seg, annees))
                 seg_dont = [x for x in range(start, i) if keep(x)]
                 for cand in ([seg, seg_dont] if len(seg_dont) > len(seg) else [seg]):
                     for ccols in [side_cols] + ([[j] for j in side_cols] if len(side_cols) > 1 else []):
