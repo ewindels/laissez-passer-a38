@@ -51,6 +51,16 @@ def lectures_signees(rows, seg, label, lbl_tot, points=False):
     if (mh := HORS.search(lbl_tot)) and (exclu := (mh.group(1) or "titre " + mh.group(2)[1:]).lower()) \
             and len(sans := [x for x in seg if exclu not in {label(x).lower(), row_label(rows[x]).lower()} | {(c or "").strip().lower() for c in rows[x][:2]}]) < len(seg):
         out.append(("hors", [(x,) for x in sans], 1))
+    blocs = [[seg[0]]]  # la portée coupée par ses intertitres (« Recettes », « Dépenses »), écartés ou sans montant
+    for a, b in zip(seg, seg[1:]):
+        if b > a + 1 or all(value(c, points) is None for c in rows[b][1:]):
+            blocs.append([b])
+        else:
+            blocs[-1].append(b)
+    a_formule = lambda x: bool(FORMULE.search(row_label(rows[x])))
+    if any(a_formule(x) for x in seg):  # « (g) = (e) + (f) » résume son bloc : le total reprend le dernier résultat et ce qui le suit
+        out.append(("resultats-de-formule", [(x,) for bl in blocs
+                                             for x in bl[max((n for n, x in enumerate(bl) if a_formule(x)), default=0):]], 1))
     return out
 
 
