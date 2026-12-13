@@ -8,11 +8,11 @@ import re
 
 from .parseur.modele import morceaux
 from .structure import (
-    DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, colonnes_chemins, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
+    DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, colonnes_chemins, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
-from .totaux_formules import formula_rows, lectures_signees
+from .totaux_formules import sans_dont, formula_rows, lectures_en_tete, lectures_signees
 from .totaux_motifs import (
-    MOYENNE, UNITAIRE, INCLUS, RATIO, TOTAL_CAT, SOUS_TOTAL, REFERENCE, ECART, NIVEAUX, TOP_CODE, PLAGE_ANNEES, ANNEE_LIGNE, DIFF_LIBELLE, COUPE, FORMULE_RESULTAT, TITRE_BUDGET,
+    MOYENNE, UNITAIRE, INCLUS, RATIO, TOTAL_CAT, SOUS_TOTAL, REFERENCE, ECART, NIVEAUX, TOP_CODE, PLAGE_ANNEES, ANNEE_LIGNE, DIFF_LIBELLE, FORMULE_RESULTAT, TITRE_BUDGET,
 )
 
 
@@ -20,20 +20,6 @@ def _is_heading(row):
     """Rangée d'intitulé de section en capitales (« SECTEUR AGRICOLE », « DIVERS »)."""
     lettres = [c for c in row_label(row) if c.isalpha()]
     return len(lettres) >= 4 and all(c.isupper() for c in lettres)
-
-
-def _without_dont(idx, label, is_dont):
-    """Retire les rangées « dont … », leurs sous-lignes immédiates à tiret (« - Personnel … ») et la suite d'un
-    libellé « dont » coupé sur deux rangées (« … dépréciations et » puis « provisions »)."""
-    out, in_dont, prec = [], False, ""
-    for i in idx:
-        lbl = label(i)
-        if is_dont(i) or in_dont and (DASH_SUB.match(lbl) or lbl[:1].islower() and COUPE.search(prec)):
-            in_dont, prec = True, lbl
-            continue
-        in_dont = False
-        out.append(i)
-    return out
 
 
 def _key_rows(rows, i, points=False):
@@ -379,7 +365,7 @@ def calculs(tables, k, exclure_colonne=None):
             if below := list(takewhile(lambda x: DONT.match(label(x)), range(i + 1, len(rows)))):
                 cands.append(("detail-dont-dessous", here(below), 1))
             for start in sorted({since_group, since_total}):
-                seg = [x for x in _without_dont(range(start, i), label, is_dont) if keep(x)]
+                seg = [x for x in sans_dont(range(start, i), label, is_dont) if keep(x)]
                 if not seg:
                     continue
                 cands.append(("portee", here(seg), 2))
@@ -427,18 +413,16 @@ def calculs(tables, k, exclure_colonne=None):
             if prev == i - 1 and out and out[-1]["rangee"] == prev and out[-1]["lecture"] == "sous-total-partiel":
                 used = {x for _, x in out[-1]["termes"]}
                 ps = max((x + 1 for x in range(prev) if TOTAL.match(label(x)) or is_group(rows[x]) or is_header(rows[x], cols_titres, points)), default=0)
-                if pre := [x for x in _without_dont(range(ps, prev), label, is_dont) if keep(x) and x not in used]:
+                if pre := [x for x in sans_dont(range(ps, prev), label, is_dont) if keep(x) and x not in used]:
                     cands.append(("total-precedent-et-reste", here(pre) + [(k, prev)], 2))
             if since_total:
                 prev_tots = [x for x in range(i) if TOTAL.match(label(x)) and not ECART.search(label(x))
                              and not RAPPORTE.search(label(x))]
                 if len(prev_tots) >= 2:
                     cands.append(("sous-totaux", here(prev_tots), 2))
-                    if tail := [x for x in _without_dont(range(since_total, i), label, is_dont) if keep(x)]:
+                    if tail := [x for x in sans_dont(range(since_total, i), label, is_dont) if keep(x)]:
                         cands.append(("sous-totaux-et-queue", here(prev_tots + tail), 3))
-            below_grp = list(takewhile(lambda x: not (TOTAL.match(label(x)) or DIFFERENCE.match(label(x)) or FORMULE_RESULTAT.search(label(x)) or is_group(rows[x]) or is_header(rows[x], cols_titres, points)), range(i + 1, len(rows))))
-            if below_grp := [x for x in _without_dont(below_grp, label, is_dont) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]:
-                cands.append(("total-en-tete-de-groupe", here(below_grp), 2))
+            cands.extend((name, here(idx), m) for name, idx, m in lectures_en_tete(rows, i, label, is_dont, lbl_tot, side, cols_titres, points))
             cands.extend((name, here(idx), 1) for name, idx in _sous_lignes(rows, i, side_cols, points) if idx)
             if not since_total:
                 heads = [q for q in _section_rows(tables, k) if _is_heading(tables[q[0]]["tableau"]["lignes"][q[1]])]

@@ -25,3 +25,5 @@ DIFF_LIBELLE = re.compile(r"\((?:[IVX]+|[A-Z])\s*[-–—]\s*(?:[IVX]+|[A-Z])\)"
 COUPE = re.compile(r"(?:[,(]|\b(?:et|ou|de|des|du|à|aux|sur|en|par|pour|les?|la))\s*$")  # libellé qui continue à la rangée suivante
 FORMULE_RESULTAT = re.compile(r"\([A-Z]\s*=\s*[A-Z]\s*[-+–—]")
 TITRE_BUDGET = re.compile(r"^[2-7]\s*[–—-]\s+D[ée]penses\b")
+TETE_DONT = re.compile(r"(?i)(?:^|\b)dont\s*:\s*$")  # « Total des mouvements de crédits dont : » : ses détails suivent
+FONDS_CONCOURS = re.compile(r"(?i)^(?:fonds\s+de\s+concours|attributions?\s+de\s+produits)")  # hors des « mouvements de crédits » de certaines NEB

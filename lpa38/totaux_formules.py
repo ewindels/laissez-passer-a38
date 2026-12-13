@@ -1,10 +1,11 @@
 """Totaux dont le libellé dit le calcul : formule à repères (« (e) = (c) – (d) », « TOTAL (A + B - C) »),
-rangée « A déduire », exclusion « hors X ». Lu par `calculs` (`totaux.py`)."""
+rangée « A déduire », exclusion « hors X », total imprimé en tête de ses détails. Lu par `calculs` (`totaux.py`)."""
 
+from itertools import takewhile
 import re
 
-from .structure import row_label, value
-from .totaux_motifs import FORMULE, TERME, REPERE, REPERE_TETE, A_DEDUIRE, HORS
+from .structure import DASH_SUB, DIFFERENCE, TOTAL, is_group, is_header, row_label, value
+from .totaux_motifs import FORMULE, TERME, REPERE, REPERE_TETE, A_DEDUIRE, HORS, TETE_DONT, FONDS_CONCOURS, COUPE, FORMULE_RESULTAT, INCLUS, RATIO
 
 
 def _tag(t):
@@ -49,4 +50,38 @@ def lectures_signees(rows, seg, label, lbl_tot, points=False):
             out.append(("apres-deduction", [(x,) for x in apres], 1))
     if (mh := HORS.search(lbl_tot)) and len(sans := [x for x in seg if mh.group(1).lower() not in {label(x).lower(), row_label(rows[x]).lower()}]) < len(seg):
         out.append(("hors", [(x,) for x in sans], 1))
+    return out
+
+
+def sans_dont(idx, label, is_dont):
+    """Retire les rangées « dont … », leurs sous-lignes immédiates à tiret (« - Personnel … ») et la suite d'un
+    libellé « dont » coupé sur deux rangées (« … dépréciations et » puis « provisions »)."""
+    out, in_dont, prec = [], False, ""
+    for i in idx:
+        lbl = label(i)
+        if is_dont(i) or in_dont and (DASH_SUB.match(lbl) or lbl[:1].islower() and COUPE.search(prec)):
+            in_dont, prec = True, lbl
+            continue
+        in_dont = False
+        out.append(i)
+    return out
+
+
+def lectures_en_tete(rows, i, label, is_dont, lbl_tot, side, cols_titres, points=False):
+    """Le total i en tête du groupe qu'il somme : les rangées qui le suivent, jusqu'au total ou au groupe suivant.
+    Un seul détail suffit si la tête le dit : « total (M€) » dans une colonne à côté du libellé, ou « …, dont : »
+    (dans le libellé ou seul sur la rangée suivante) ; sous « dont : », les fonds de concours et attributions de
+    produits imprimés en fin de groupe peuvent en être exclus."""
+    seul = i + 1 < len(rows) and bool(TETE_DONT.match(label(i + 1)))
+    below = takewhile(lambda x: not (TOTAL.match(label(x)) or DIFFERENCE.match(label(x)) or FORMULE_RESULTAT.search(label(x)) or is_group(rows[x])
+                                     or is_header(rows[x], cols_titres, points)), range(i + 1 + seul, len(rows)))
+    if not (below := [x for x in sans_dont(below, label, is_dont) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]):
+        return []
+    tete = side > 0 or seul or bool(TETE_DONT.search(lbl_tot))
+    out = [("total-en-tete-de-groupe", below, 1 if tete else 2)]
+    sans = list(below)
+    while tete and sans and FONDS_CONCOURS.match(label(sans[-1])):
+        sans.pop()
+    if sans and len(sans) < len(below):
+        out.append(("total-en-tete-hors-fonds-de-concours", sans, 1))
     return out
