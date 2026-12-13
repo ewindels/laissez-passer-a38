@@ -5,6 +5,8 @@ Des outils sans règle de lecture : ils servent aux blocs, aux tableaux et aux p
 
 import pymupdf
 
+from .source import mots
+
 VERTICAL_TOL = 1.5  # écart maximal entre un filet vertical et la séparation de colonnes qu'il trace
 
 
@@ -73,7 +75,7 @@ def extended_right(bbox, hs):
 def split_line_by_cols(page, line, cols, tol=1.0):
     """Coupe une ligne qui franchit une séparation de colonnes en morceaux par colonne (via les mots PyMuPDF)."""
     b = line["bbox"]
-    words = [w for w in page.get_text("words", clip=pymupdf.Rect(b)) if b[1] <= (w[1] + w[3]) / 2 <= b[3]]
+    words = [w for w in mots(page, b) if b[1] <= (w[1] + w[3]) / 2 <= b[3]]
     pieces = []
     for c0, c1 in zip(cols, cols[1:]):
         ws = [w for w in words if c0 - tol <= (w[0] + w[2]) / 2 < c1 + tol]

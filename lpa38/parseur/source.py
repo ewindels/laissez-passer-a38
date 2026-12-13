@@ -124,7 +124,11 @@ def page_lines(page):
     """Toutes les lignes non vides d'une page, avec position, spans et style dominant."""
     out = []
     raw = None  # le détail par caractère, lu seulement si une ligne en a besoin
-    for b in page.get_text("dict")["blocks"]:
+    tp = page.get_textpage(flags=pymupdf.TEXTFLAGS_DICT)
+    # le texte brut de la page sort de la même page de texte (les drapeaux de `get_text()` n'en diffèrent que
+    # par les images, qui n'ont pas de texte) : `texte(page)` ne refait pas la lecture
+    _TEXTES[(page.parent.name, page.number)] = page.get_text("text", textpage=tp)
+    for b in page.get_text("dict", textpage=tp)["blocks"]:
         if b["type"] != 0:
             continue
         for n, l in enumerate(b["lines"]):
@@ -154,6 +158,14 @@ def page_lines(page):
     _attach_vertical_year(out)
     _mark_underlined(page, out)
     return out
+
+
+_TEXTES = {}
+
+
+def texte(page):
+    """Le texte brut de la page (`page.get_text()`), déjà lu par `page_lines` s'il est passé."""
+    return _TEXTES.get((page.parent.name, page.number)) or page.get_text()
 
 
 def _gabarit_d_origine(page, lines):
@@ -221,6 +233,18 @@ def shapes(page):
                 out.append((r, d.get("fill") or d.get("color"), d.get("fill")))
         _SHAPES[key] = out
     return _SHAPES[key]
+
+
+_MOTS = {}
+
+
+def mots(page, rect):
+    """Les mots PyMuPDF de `rect` (`get_text("words", clip=…)`), lus une seule fois par page et par cadre : une
+    même ligne se recoupe souvent plusieurs fois, et chaque lecture refait toute la page de texte."""
+    key = (page.parent.name, page.number, tuple(rect))
+    if key not in _MOTS:
+        _MOTS[key] = page.get_text("words", clip=pymupdf.Rect(rect))
+    return _MOTS[key]
 
 
 def thin_segments(page):
@@ -354,12 +378,14 @@ atexit.register(flush_table_cache)
 
 def oublier():
     """Écrit les pages calculées sur disque, puis retire de la mémoire tout ce qui est gardé par page
-    (tableaux, traits). Un processus qui construit plusieurs documents à la suite garderait sinon
+    (tableaux, traits, mots, texte). Un processus qui construit plusieurs documents à la suite garderait sinon
     ceux de tous (plusieurs Go)."""
     flush_table_cache()
     _TABLES.clear()
     _DISK.clear()
     _SHAPES.clear()
+    _MOTS.clear()
+    _TEXTES.clear()
 
 
 def _find_tables(page):

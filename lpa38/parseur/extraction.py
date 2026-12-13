@@ -117,7 +117,7 @@ def extraire_pdf(doc, entry, parser):
             it["page"] = pno
         toc = [e["page"] for it in items if it["type"] == "sommaire" for e in it["entrees"]]
         suite_sommaire = toc[-1] if toc else None
-        page_texts[pno] = page.get_text()
+        page_texts[pno] = source.texte(page)
         orig = _chars(page_texts[pno])
         got = _chars(" ".join(block_text(b) for b in items))
         # Page qui n'imprime que son en-tête ou son pied (page laissée blanche) : rien n'y manque.
