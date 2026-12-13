@@ -44,6 +44,10 @@ L'interface HTTP existante couvre déjà le HTML sans JavaScript par section (`s
   - référentiels d'émetteurs et de collections quand d'autres émetteurs entrent ;
   - reconnaissance d'autres entités dans le texte (`org:`, `dispositif:`, `loi:`), citations entre documents, et alignement Légifrance (API PISTE).
 
+## Revue de la reconstruction du 2026-12-13
+
+- 90 documents ont un contrôle qui compte plus de défauts qu'à la publication, sans baisse de statut ; ils ne sont pas acceptés (`lpa38 diff-corpus --groupes` les montre) : `totaux-tableaux` 49 (souvent un seul total en écart sur un tableau restructuré), `couverture-finale` 20, `couverture-texte` 8 (CCSS 2020 et 2023 : +74 et +66), `en-tete-tableaux` 7 (évaluations préalables 2025–2027), `frontieres` 6, `coherence-credits` 4, `gabarit` 4, `signalements` 2, `forme-titres` 1, `intertitres-numerotes` 1. Surtout PAP et RAP Recherche, Défense, Justice, Engagements financiers. À régler ou justifier par classe de défaut, puis `lpa38 accepter`. Exemple de cas mixte : PAP Défense 2007 p. 420, tableau mieux découpé mais titre « 4.2 - Echéancier » fondu avec des bribes d'en-tête.
+
 ## Séries
 
 - Regrouper les séries par structure plutôt que par thème (le thème devient un champ `domaine`) :

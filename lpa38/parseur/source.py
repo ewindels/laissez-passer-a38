@@ -397,6 +397,14 @@ def oublier():
 SANS_STRUCTURE = {
     "304be4726df8d38a36c925ab18d04051610035f65fb04dae06912bd4ac4925c2":
         "cour-des-comptes-2012-ralfss (Word 2010) : plante sur 296 pages sur 576",
+    "51f74f0827388fd9ab05ab2a5c0d2b4022c11c5dcb3190270eb968e8ae2c8e1c":
+        "cour-des-comptes-2013-neb-regimes-sociaux-et-de-retraite (Word 2010) : processus mort au build",
+    "ceed74a3700af27b0775ea4e64e8381b35383864548caac9afb7fecea8fcba4d":
+        "cour-des-comptes-2013-neb-sante (Word 2010) : processus mort au build",
+    "d25ae2bbb6133ce0f86cdc00756105354667625617990e8e437d2204908980bf":
+        "cour-des-comptes-2014-rbde (PDFMaker 10.1 pour Word) : processus mort au build",
+    "ff9141de471bde1090910b7ba6b3334d6e1a7ee12a7ff70ec6fff6610a7dad95":
+        "plr-2022-projet-de-loi (Acrobat 11) : processus mort au build",
 }
 _SANS_STRUCTURE = {}  # chemin du PDF -> dans SANS_STRUCTURE ?
 
