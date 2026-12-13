@@ -10,8 +10,9 @@ from .parseur.modele import morceaux
 from .structure import (
     DASH_SUB, DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, colonnes_chemins, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
+from .totaux_formules import formula_rows, lectures_signees
 from .totaux_motifs import (
-    MOYENNE, UNITAIRE, INCLUS, RATIO, TOTAL_CAT, SOUS_TOTAL, REFERENCE, FORMULE, REPERE, ECART, NIVEAUX, TOP_CODE, PLAGE_ANNEES, ANNEE_LIGNE, DIFF_LIBELLE, COUPE, FORMULE_RESULTAT, TITRE_BUDGET,
+    MOYENNE, UNITAIRE, INCLUS, RATIO, TOTAL_CAT, SOUS_TOTAL, REFERENCE, ECART, NIVEAUX, TOP_CODE, PLAGE_ANNEES, ANNEE_LIGNE, DIFF_LIBELLE, COUPE, FORMULE_RESULTAT, TITRE_BUDGET,
 )
 
 
@@ -33,22 +34,6 @@ def _without_dont(idx, label, is_dont):
         in_dont = False
         out.append(i)
     return out
-
-
-def _formula_rows(rows, i):
-    """Rangées que somme un total à formule (« Total : CP [4] = [1]+[3] »), ou None."""
-    label = rows[i][0] or ""
-    if len(FORMULE.findall(label)) != 1:
-        return None
-    tags = {}
-    for k, x in enumerate(rows):
-        found = REPERE.findall(FORMULE.sub("", x[0] or "")) if x else []
-        for n in found:
-            tags[n] = k if len(found) == 1 and n not in tags else None
-    terms = REPERE.findall(FORMULE.search(label).group())
-    if any(tags.get(n) is None for n in terms):
-        return None
-    return [tags[n] for n in terms]
 
 
 def _key_rows(rows, i, points=False):
@@ -341,6 +326,19 @@ def retombe(tables, k, c, j):
 
 
 @points_memorises
+def _uniques(cands, k, i, side_cols):
+    """Les candidats (nom, termes, min[, diviseur, colonnes]) en calculs, sans doublon."""
+    vus, uniques = set(), []
+    for c in cands:
+        cle = (c[0], tuple(c[1])) + tuple(tuple(x) if isinstance(x, list) else x for x in c[3:])
+        if cle not in vus:
+            vus.add(cle)
+            uniques.append({"table": k, "rangee": i, "termes": c[1],
+                            "colonnes": c[4] if len(c) > 4 and c[4] else side_cols, "lecture": c[0], "min": c[2],
+                            **({"diviseur": c[3]} if len(c) > 3 and c[3] else {})})
+    return uniques
+
+
 def calculs(tables, k, exclure_colonne=None):
     """Les calculs du tableau k (dans `tables`, les blocs tableau du document) : un par total et par volet."""
     t = tables[k]["tableau"]
@@ -374,8 +372,8 @@ def calculs(tables, k, exclure_colonne=None):
             keep = lambda x: not TOTAL.match(label(x)) and not INCLUS.search(label(x)) and not RATIO.search(label(x)) \
                 and not DIFFERENCE.match(label(x)) and not is_group(rows[x]) and not is_header(rows[x][side:], cols_titres[side:], points)  # par volet
             cands = []
-            if (formula := _formula_rows(rows, i)) is not None:
-                cands.append(("formule", here(formula), 1))
+            if (formula := formula_rows(rows, i, points)) is not None:
+                cands.append(("formule", [(k,) + t for t in formula], 1))
             if (keyed := _key_rows(rows, i, points)) and (keyed[0] or keyed[1] == 1):
                 cands.append(("categorie", here(keyed[0]), keyed[1]))
             if below := list(takewhile(lambda x: DONT.match(label(x)), range(i + 1, len(rows)))):
@@ -385,6 +383,7 @@ def calculs(tables, k, exclure_colonne=None):
                 if not seg:
                     continue
                 cands.append(("portee", here(seg), 2))
+                cands.extend((name, [(k,) + t for t in terms], m) for name, terms, m in lectures_signees(rows, seg, label, lbl_tot, points))
                 if (ma := PLAGE_ANNEES.search(lbl_tot)) and int(ma.group(1)) < int(ma.group(2)) \
                         and 2 <= len(yrs := [x for x in seg if (my := ANNEE_LIGNE.match(label(x))) and int(ma.group(1)) <= int(my.group(1)) <= int(ma.group(2))]) < len(seg):
                     cands.append(("plage-annees", here(yrs), 2))
@@ -446,14 +445,7 @@ def calculs(tables, k, exclure_colonne=None):
                 heads += here(x for x in range(i) if _is_heading(rows[x]))
                 if heads:
                     cands.append(("section", heads, 2))
-            vus, uniques = set(), []
-            for c in cands:
-                cle = (c[0], tuple(c[1])) + tuple(tuple(x) if isinstance(x, list) else x for x in c[3:])
-                if cle not in vus:
-                    vus.add(cle)
-                    uniques.append({"table": k, "rangee": i, "termes": c[1],
-                                    "colonnes": c[4] if len(c) > 4 and c[4] else side_cols, "lecture": c[0], "min": c[2],
-                                    **({"diviseur": c[3]} if len(c) > 3 and c[3] else {})})
+            uniques = _uniques(cands, k, i, side_cols)
             if not uniques:
                 continue
             reste, n0 = list(side_cols), len(out)

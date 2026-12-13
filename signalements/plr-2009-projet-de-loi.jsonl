@@ -1,1 +1,2 @@
 {"id": 1, "bloc": "p064-t180", "nature": "defaut", "etiquette": "totaux-structure", "constat": "Tableau de cinq pages lu par paires : le TOTAL ne retombe pas.", "auteur": "agent", "date": "2026-12-13"}
+{"id": 2, "bloc": "p051-t264", "nature": "defaut", "etiquette": "totaux-structure", "constat": "« Total du budget général y compris fonds de concours » (recettes) = (g), déjà somme de (e) et (f) : la portée compte (f) et (g) ; sous-total compté avec ses détails.", "auteur": "agent", "date": "2026-12-13"}
