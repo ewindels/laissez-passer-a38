@@ -25,7 +25,7 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `cour-des-comptes/neb-defense` | générique | 4 (2022–2025) | — | — | — |
 | `cour-des-comptes/neb-recherche` | générique | 4 (2022–2025) | — | — | — |
 
-## 2. Les 11 schémas de famille (`referentiels/schemas/`)
+## 2. Les 12 schémas de famille (`referentiels/schemas/`)
 
 ### `credits-par-action` (PAP et RAP)
 
@@ -95,6 +95,14 @@ Ciblé par collection (`"collections": ["ccss/comptes-securite-sociale"]`) et lu
 ### `composante-carbone` (Budget vert)
 
 Ciblé par collections (`"collections": ["plf/jaune-budget-vert", "plf/divers"]`) et lu par `lpa38/collection/budget_vert_schemas.py` (`lire_composante_carbone`). Une forme (`chronique-recettes`, grandeur `recette`, en `Md€`) : chronique annuelle depuis 2014 des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies (`reference` : `constate` ou `provisoire` selon la note de bas de tableau).
+
+### `cpf` (Compte personnel de formation)
+
+Ciblé par collections (`"collections": ["plf/jaune-formation-professionnelle", "caisse-des-depots/rapport-cpf", "senat/divers", "cour-des-comptes/divers", "france-competences/divers"]`) et lu par `lpa38/collection/cpf_schemas.py` (`lire_cpf`). Trois formes :
+
+- **`budget-france-competences`** : emplois / budget de France compétences consacrés au CPF (dotation à la Caisse des dépôts), en `M€` (Jaunes formation professionnelle 2021–2027, Sénat R887, Cour des comptes 2023).
+- **`depenses-cdc`** : dépenses annuelles du CPF constatées et prévues par la Caisse des dépôts (`Md€`, rapport annuel CDC 2024).
+- **`entrees-cpf`** : nombre annuel d'entrées en formation ou de formations souscrites financées par le CPF (ensemble, demandeurs d'emploi, actifs occupés ; Jaunes 2024–2025, CDC 2023–2024, France compétences 2025).
 
 ## 3. Les 3 types d'enregistrements (`enregistrements.jsonl`)
 
@@ -168,7 +176,7 @@ Tiré des blocs après corrections par `evaluations-prealables@2010` (`lpa38/col
 
 Tiré des blocs après corrections par `voies-et-moyens-t1@2006` (`lpa38/collection/vm_t1.py`) lorsqu'aucun tableau `ligne` n'est présent : chaque sous-section « `<Intitulé>` (ligne `XXXX`) » donne un enregistrement `numero: "ligne:XXXX"` (deux pour une double ligne `1705-1706`) avec son `groupe` et les trois montants en M€ de ses parties (`execution` N-2, `revise` N-1, `plf` N). Le contrôle `ordre-lecture` vérifie qu'au moins un tableau récapitulatif est lu.
 
-## 4. Les 9 séries et leurs référentiels (`series/`, `referentiels/entites/`)
+## 4. Les 13 séries et leurs référentiels (`series/`, `referentiels/entites/`)
 
 ### `depenses-fiscales`
 
@@ -261,4 +269,12 @@ Alimentée par le schéma `composante-carbone` (`referentiels/schemas/composante
 - **Clé** : `composante-carbone:recettes-nettes`.
 - **Grandeur et références** : `recette` (`Md€`), `nature` (`realisation`), `reference` (`constate` ou `provisoire` selon la note de bas de tableau).
 - **Contrôles** : `aberrant` / `revision-forte`.
+
+### `cpf`
+
+Alimentée par le schéma `cpf` (`referentiels/schemas/cpf.json`, collections `plf/jaune-formation-professionnelle`, `caisse-des-depots/rapport-cpf`, `senat/divers`, `cour-des-comptes/divers` et `france-competences/divers`, années 2020–2026).
+
+- **Clés** : `cpf:depenses-france-competences` (`M€`), `cpf:depenses-cdc` (`M€`, converties depuis `Md€`), `cpf:entrees` (`entrées`), `cpf:entrees-demandeurs-emploi`, `cpf:entrees-actifs-occupes`.
+- **Grandeurs et références** : `depense` (`M€`) et `entrees` (`entrées`), `nature` (`realisation` ou `prevision`), `reference` (`comptes-clos`, `budget-initial`, `budget-rectificatif`, `provisoire`, `constate`, `hypothese-basse`, `hypothese-haute`, `prevision`).
+- **Contrôles** : `somme-publics` (`demandeurs-emploi + actifs-occupes ≈ ensemble`), `aberrant` / `revision-forte`.
 

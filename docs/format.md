@@ -296,7 +296,7 @@ series/<serie>/
 
 Chaque point cite sa provenance : **`source`** (`doc-id#pXXX-tYYY` ou bloc) et, lorsqu'il vient d'un tableau lu par un schéma, **`cellule`** (`{"tableau", "rangee", "colonne"}`, clé de son observation). `lpa38 series --anomalies` exécute les contrôles inter-éditions de chaque série.
 
-Les 8 séries et leurs 6 référentiels sont détaillés dans [docs/collections.md](collections.md).
+Les 13 séries et leurs 6 référentiels sont détaillés dans [docs/collections.md](collections.md).
 
 ## 10. Contrôles automatiques
 

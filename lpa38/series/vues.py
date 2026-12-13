@@ -42,11 +42,14 @@ DIMENSIONS = {
     "exonerations-sociales": ("nature", "reference"),
     "recettes-sociales": ("nature",),
     "composante-carbone": ("nature",),
+    "cpf": ("grandeur", "nature", "reference"),
 }
 DIMENSIONS_DEFAUT = ("grandeur", "nature")
-MOTS = {"ae": "AE", "cp": "CP", "cout": "coût", "etpt": "ETPT", "sorties": "sorties", "entrees": "entrées", "schema-emplois": "schéma d'emplois", "beneficiaires": "bénéficiaires", "nombre": "nombre",
+MOTS = {"ae": "AE", "cp": "CP", "cout": "coût", "depense": "dépense", "etpt": "ETPT", "sorties": "sorties", "entrees": "entrées", "schema-emplois": "schéma d'emplois", "beneficiaires": "bénéficiaires", "nombre": "nombre",
         "realisation": "réalisé", "prevision": "prévu", "cible": "cible", "prevision-actualisee": "prévision actualisée",
         "lfi": "LFI", "plf": "PLF", "plfss": "PLFSS", "tendanciel": "tendanciel", "constate": "constaté", "realise": "réalisé", "provisoire": "provisoire",
+        "comptes-clos": "comptes clos", "budget-initial": "budget initial", "budget-rectificatif": "budget rectificatif",
+        "hypothese-basse": "hyp. basse", "hypothese-haute": "hyp. haute",
         "lfi-yc-fdc": "LFI y.c. fonds de concours", "execution": "",
         "revise": "révisé", "lfr": "LFR", "menages": "ménages", "entreprises-et-menages": "entreprises et ménages"}
 
