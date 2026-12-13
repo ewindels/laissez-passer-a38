@@ -1,1 +1,2 @@
 {"id": 1, "bloc": "p064-t273", "nature": "defaut", "etiquette": "totaux-structure", "constat": "« TOTAL » : des montants manquent ou sont mal placés (CETIM vide en 2020) ; colonnes mal lues.", "auteur": "agent", "date": "2026-12-13"}
+{"id": 2, "bloc": "p007-t531", "nature": "defaut", "etiquette": "totaux-structure", "constat": "Tableau coupé par la page : la partie « 1. Actions destinées spécifiquement » est sur la page précédente, le « TOTAL » ne retombe qu avec elle. Même cas pour p017-t114 (« TOTAL MINISTERE »).", "auteur": "agent", "date": "2026-12-13"}

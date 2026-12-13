@@ -1,3 +1,4 @@
 {"id": 1, "nature": "source", "etiquette": "total-different-de-la-somme", "controle": "totaux-tableaux", "tableau": "p030-t158", "ligne": 31, "constat": "Même tableau que le jaune 2020 p. 15 : LFI 2014, les actions font 11 925 ; total imprimé 12 000.", "auteur": "agent", "date": "2026-12-13"}
 {"id": 2, "bloc": "p031-t151", "nature": "defaut", "etiquette": "totaux-structure", "constat": "« TOTAL PIA 1 » ne couvre que les programmes du PIA 1, mêlés à ceux du PIA 2 dans la portée.", "auteur": "agent", "date": "2026-12-13"}
 {"id": 3, "bloc": "p045-t114", "nature": "defaut", "etiquette": "totaux-structure", "constat": "« Total général » lu par paires sur un tableau aux colonnes décalées.", "auteur": "agent", "date": "2026-12-13"}
+{"id": 4, "bloc": "p063-t114", "nature": "defaut", "etiquette": "totaux-structure", "constat": "Tableau coupé par la page : les premières rangées sont sur la page 62 (70 et 52 manquent au « Total »).", "auteur": "agent", "date": "2026-12-13"}
