@@ -58,6 +58,8 @@ Un changement des contrôles (`controles.py`, `admission.py`, `signalements.py`,
 
 Puis `verification.verifier` relit cette sortie (`lire`, `calculs_internes`) : contrôles déterministes (`controles.py`), contrôles de collection (`parseur.controles`), signalements et statut (`admission.statut`), en-tête de `texte.md` et octets de `plan.json` (`markdown.reecrire_entete`). Un contrôle ne lit que ce qui est publié ; ce qui lui manque est une donnée à publier par la production.
 
+Les documents se construisent en parallèle (`parallele.construire`), chacun dans une durée maximale (`parallele.duree_max` : 120 s, 0,2 s par page au-delà, si ses tableaux sont en cache ; 15 min ou 10 s par page sinon). Un document qui la dépasse, ou dont le processus est tué alors qu'il tournait seul, est en échec et reçoit un signalement `defaut / build-rate` (`signalements.bilan_build_rate`) ; `build` le saute ensuite tant que ce signalement reste (`build --forcer <doc-id>` pour essayer). Celui qui règle le problème retire le signalement. Un document qui lève une exception n'en reçoit pas : c'est un bogue du code, pas du document.
+
 Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque collection touchée (`continuite-collection`, `rapprochement-editions`, `liens`, statut final).
 
 ## Où vit chaque règle

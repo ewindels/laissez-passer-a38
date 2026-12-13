@@ -71,6 +71,46 @@ def _write(doc_id, root, items):
             f.write(json.dumps(s, ensure_ascii=False) + "\n")
 
 
+BUILD_RATE = "build-rate"
+
+
+def build_rate(doc_id, root):
+    """Le document porte-t-il un signalement `build-rate` ? `build` le saute alors (sauf `--forcer`), jusqu'à ce
+    que l'agent qui règle le problème retire le signalement."""
+    return any(s.get("etiquette") == BUILD_RATE for s in load(doc_id, root))
+
+
+def noter_build_rate(doc_id, root, cause):
+    """Signalement `defaut / build-rate` d'un document en échec faute de ressources (un seul par document)."""
+    items = load(doc_id, root)
+    if any(s.get("etiquette") == BUILD_RATE for s in items):
+        return
+    items.append({"id": max([s["id"] for s in items] or [0]) + 1, "nature": "defaut", "etiquette": BUILD_RATE,
+                  "constat": f"Construction en échec : {cause}. `build` saute ce document tant que ce signalement "
+                             "reste ; le retirer une fois réglé (`build --forcer <doc-id>` pour essayer avant).",
+                  "auteur": "build", "date": datetime.date.today().isoformat()})
+    _write(doc_id, root, items)
+
+
+def sans_build_rate(ids, root, forcer=False):
+    """`(ids à construire, ids sautés)` : sans `forcer`, `build` saute les documents signalés `build-rate`."""
+    bloques = [] if forcer else [i for i in ids if build_rate(i, root)]
+    return [i for i in ids if i not in bloques], bloques
+
+
+def bilan_build_rate(bloques, root):
+    """Pose un signalement `build-rate` sur chaque document en échec faute de ressources pendant le dernier
+    `construire`, et dit lesquels ont été sautés."""
+    from .parallele import ECHECS_RESSOURCES as echecs  # ici : parallele importe, par depot, ce module
+    for i, cause in echecs.items():
+        noter_build_rate(i, root, cause)
+    if echecs:
+        print(f"{len(echecs)} signalement(s) build-rate posé(s), sautés aux prochains build : " + ", ".join(sorted(echecs)))
+    if bloques:
+        print(f"{len(bloques)} document(s) sauté(s), signalement build-rate (build --forcer pour essayer) : "
+              + ", ".join(bloques[:10]) + (f", … (+{len(bloques) - 10})" if len(bloques) > 10 else ""))
+
+
 def reconnus(doc_id, root):
     """Les écarts de la source reconnus : les signalements qui portent un champ `controle`."""
     return [s for s in load(doc_id, root) if s.get("controle")]

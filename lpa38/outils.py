@@ -311,7 +311,8 @@ def mupdf_erreurs():
     return dict(collections.Counter(l.strip() for l in raw.splitlines() if l.strip()))
 
 
-def afficher_bilan_build(results, rates, statuts, ids, ref, root, verifier_seul, sautes, duree, details=False):
+def afficher_bilan_build(results, rates, statuts, ids, ref, root, verifier_seul, sautes, duree, details=False,
+                         bloques=()):
     """Affiche le bilan d'un `lpa38 build` (compact au-delà de `BUILD_SEUIL_COMPACT` documents sans `--details`).
     Rend `(compact, nouveaux_bruts)` pour choisir les cibles de `_print_groupes`."""
     import collections
@@ -374,6 +375,7 @@ def afficher_bilan_build(results, rates, statuts, ids, ref, root, verifier_seul,
         ext = ", ".join(sorted(rates)[:10])
         reste = f", … (+{len(rates) - 10})" if len(rates) > 10 else ""
         print(f"{len(rates)} échec(s) : {ext}{reste}")
+    signalements.bilan_build_rate(bloques, root)
     for i, (avant, apres) in sorted(statuts.items()):
         if i not in ids and avant != apres:
             print(f"édition voisine {i} : {avant} -> {apres}")

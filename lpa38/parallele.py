@@ -11,9 +11,15 @@ from . import depot, rapprochements, sortie, verification
 from .parseur import source
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# Durée maximale d'un document : au-delà, il est en échec et les autres continuent (un PDF de 7 pages a tourné
-# sans fin dans la détection des tableaux). `LPA38_DUREE_MAX` impose une durée fixe, en secondes.
+# Durée maximale d'un document : au-delà, il est en échec, reçoit un signalement `build-rate` et les autres
+# continuent (un PDF de 7 pages a tourné sans fin dans la détection des tableaux). Tableaux en cache : un document
+# sain se construit en quelques secondes (75 s pour 566 pages au plus, mesuré) ; tableaux à calculer : ~2 min par
+# PDF neuf. `LPA38_DUREE_MAX` impose une durée fixe, en secondes.
 DUREE_MIN, DUREE_PAR_PAGE = 900, 10
+DUREE_MIN_EN_CACHE, DUREE_PAR_PAGE_EN_CACHE = 120, 0.2
+# Les documents en échec faute de ressources pendant le dernier `construire` (durée dépassée, processus tué seul
+# en mémoire) : {doc-id: cause}. Un document qui lève une exception n'y est pas : c'est un bogue, pas lui.
+ECHECS_RESSOURCES = {}
 
 
 # Mesuré : un document dont les tableaux PyMuPDF sont à calculer occupe, avec ses aides, jusqu'à ~1,9 Go ; une
@@ -41,7 +47,7 @@ def aides(n):
     return max(1, min((os.cpu_count() or 1) // n, MO_DOCUMENT // MO_AIDE))
 
 
-def duree_max(job):
+def duree_max(job, en_cache=False):
     if os.environ.get("LPA38_DUREE_MAX"):
         return int(os.environ["LPA38_DUREE_MAX"])
     try:
@@ -49,6 +55,8 @@ def duree_max(job):
         pages = pymupdf.open(depot.source_path(ROOT, job["fichier_local"])).page_count
     except Exception:
         pages = 0
+    if en_cache:
+        return max(DUREE_MIN_EN_CACHE, int(DUREE_PAR_PAGE_EN_CACHE * pages))
     return max(DUREE_MIN, DUREE_PAR_PAGE * pages)
 
 
@@ -63,13 +71,13 @@ def _trop_long(signum, frame):
 _ETATS = None
 
 
-def _un(fn, job, *args, k=None):
+def _un(fn, job, *args, k=None, en_cache=False):
     """Un document, dans sa durée maximale, puis ce qu'il gardait par page quitte la mémoire du processus, qui
     en construira d'autres."""
     if k is not None and _ETATS is not None:
         _ETATS[k] = 1
     signal.signal(signal.SIGALRM, _trop_long)
-    signal.alarm(duree_max(job))
+    signal.alarm(duree_max(job, en_cache))
     try:
         return fn(job, *args)
     finally:
@@ -94,6 +102,7 @@ def construire(fn, jobs, *args, t0=None, legers=()):
     progression ne s'affiche que sur un terminal."""
     global _ETATS
     t0, results = t0 or time.time(), [None] * len(jobs)
+    ECHECS_RESSOURCES.clear()
     _ETATS = multiprocessing.get_context("fork").Array("b", len(jobs), lock=False)
     legers = set(legers)
     for phase, mo in (([k for k in range(len(jobs)) if k not in legers], MO_DOCUMENT),
@@ -107,7 +116,7 @@ def construire(fn, jobs, *args, t0=None, legers=()):
             lot = reste[:1] if seuls else [k for k in reste if k not in suspects]
             casse = False
             with concurrent.futures.ProcessPoolExecutor(n, mp_context=multiprocessing.get_context("fork")) as ex:
-                futs = {ex.submit(_un, fn, jobs[k], *args, k=k): k for k in lot}
+                futs = {ex.submit(_un, fn, jobs[k], *args, k=k, en_cache=k in legers): k for k in lot}
                 for fut in concurrent.futures.as_completed(futs):
                     k = futs[fut]
                     exc = fut.exception()
@@ -116,6 +125,8 @@ def construire(fn, jobs, *args, t0=None, legers=()):
                         continue
                     if exc:  # un document qui plante n'arrête pas les autres
                         print(f"{jobs[k]['id']} : échec · {type(exc).__name__}: {exc}", file=sys.stderr)
+                    if isinstance(exc, TimeoutError):
+                        ECHECS_RESSOURCES[jobs[k]["id"]] = f"construction plus longue que {duree_max(jobs[k], k in legers)} s"
                     results[k] = False if exc else fut.result()
                     fait = sum(r is not None for r in results)
                     sys.stderr.isatty() and print(f"\r[{fait}/{len(jobs)}] {jobs[k]['id']} ({time.time() - t0:.0f}s)\033[K",
@@ -126,6 +137,7 @@ def construire(fn, jobs, *args, t0=None, legers=()):
                 print(f"{jobs[lot[0]]['id']} : échec · processus mort, seul en mémoire : mémoire insuffisante ou "
                       "plantage (dmesg)", file=sys.stderr)
                 results[lot[0]] = False
+                ECHECS_RESSOURCES[jobs[lot[0]]["id"]] = "processus tué, seul en mémoire (mémoire insuffisante ou plantage)"
                 continue
             en_cours = {k for k in lot if results[k] is None and _ETATS[k] == 1} or {k for k in lot if results[k] is None}
             suspects |= en_cours

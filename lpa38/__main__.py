@@ -147,6 +147,7 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
     """Construit les documents modifiés en parallèle, puis `rapprochements.passe` et `sortie.write_package`
     sur les collections touchées. Rend {doc-id: (statut avant, statut après)}."""
     t0 = time.time()
+    ids, bloques = signalements.sans_build_rate(ids, ROOT, forcer)
     jobs, verifier_seul, sautes, empr = cache.a_construire(ids, cat, ROOT, forcer=forcer or sans_cache)
     results = parallele.construire(_build_one, jobs, sans_cache, frozenset(verifier_seul), t0=t0,
                                    legers=parallele.en_cache(jobs))
@@ -161,7 +162,7 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
         statuts.update(statuts_col)
     cache.enregistrer_empreintes(ROOT, {i: v for i, v in empr.items() if i not in rates})
     compact, nouveaux_bruts = outils.afficher_bilan_build(
-        results, rates, statuts, ids, _statuts_ref(), ROOT, verifier_seul, sautes, time.time() - t0, details=details)
+        results, rates, statuts, ids, _statuts_ref(), ROOT, verifier_seul, sautes, time.time() - t0, details, bloques)
     voisins_bruts = [i for i, (av, ap) in sorted(statuts.items()) if ap == "brut" != av and i not in ids]
     construits = [r["id"] for r in results]
     cibles_groupes = (nouveaux_bruts + voisins_bruts) if compact else (construits + voisins_bruts)
