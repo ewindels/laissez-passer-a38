@@ -25,7 +25,7 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `cour-des-comptes/neb-defense` | générique | 4 (2022–2025) | — | — | — |
 | `cour-des-comptes/neb-recherche` | générique | 4 (2022–2025) | — | — | — |
 
-## 2. Les 12 schémas de famille (`referentiels/schemas/`)
+## 2. Les 9 schémas de famille (`referentiels/schemas/`)
 
 ### `credits-par-action` (PAP et RAP)
 
@@ -80,29 +80,18 @@ Quatre formes lues **par libellé** avec rangées assemblées (grandeur `recette
 | `sous-tableau` (depuis PLF 2019) | « En Md€ » ou « en M€ » en tête, « Exécution » et « Prévision » | `libelle`, `categorie` par libellé (brut, net, remboursements) | Exécution N-2, Prévision N-1 (`revise`), Prévision N (`plf`) |
 | `ligne` (PLF 2006–2022) | unité « milliers », rangée de code `1xxx` | `code`, `libelle`, `intitule`, `groupe`, `categorie: "brut"` | comme `synthese` |
 
-### `exonerations-sociales` (PLFSS Annexe 4 / 5)
+### `montants` (un montant annuel par entité nommée)
 
-Ciblé par collection (`"collections": ["plfss/annexe-exonerations"]`) et lu par `lpa38/collection/social_schemas.py` (`lire_exonerations`). Trois formes en `M€` (droits constatés), grandeur `cout` :
+Un seul schéma pour tous les tableaux de même structure (une rangée par entité, une colonne par exercice, nature et référence), quel qu'en soit le thème. Il liste ses **lecteurs** : chacun a ses `collections`, son `domaine` (le thème, posé sur le tableau : `famille.domaine`), son unité et ses formes. `schemas.du_parseur` ne garde, pour un document, que les lecteurs qui visent sa collection, et l'empreinte de construction ne porte que sur eux : ajouter un lecteur ne reconstruit que ses collections. Lu par `lpa38/collection/montants.py`, qui délègue à chaque lecteur puis pose le domaine, et l'unité sur les colonnes qui n'en disent pas. Ses `champs` sont des noms du catalogue (`referentiels/composants.json`). Les collections écrivent `montants.parquet` (colonne `domaine`).
 
-- **`robss`** : tableaux pluriannuels (ou avant/après mesures PLFSS 2027) sur le champ ROBSS (`perimetre: "robss"`).
-- **`hors-robss`** : tableaux pluriannuels sur le champ hors-ROBSS (FNAL, Unédic, Agirc-Arrco ; `perimetre: "hors-robss"`).
-- **`asso`** : tableaux de répartition par champ pour une année (`Total ASSO`, `Total ROBSS`, `Total Hors ROBSS`).
+| Lecteur | Domaine | Collections | Formes | Lu par |
+| --- | --- | --- | --- | --- |
+| `exonerations-sociales` | `protection-sociale` | `plfss/annexe-exonerations` | `robss`, `hors-robss` (tableaux pluriannuels ou avant/après mesures, par champ), `asso` (répartition par champ pour une année : Total ASSO, ROBSS, hors ROBSS) ; grandeur `cout`, `M€` en droits constatés | `social_schemas.lire_exonerations` |
+| `recettes-sociales` | `protection-sociale` | `ccss/comptes-securite-sociale` | `itaf` : synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés (section 1.4, éditions 2020–2026) ; grandeur `recette`, `M€` | `social_schemas.lire_recettes` |
+| `composante-carbone` | `environnement` | `plf/jaune-budget-vert`, `plf/divers` | `chronique-recettes` : recettes fiscales nettes de la composante carbone depuis 2014 (`reference` `constate` ou `provisoire` selon la note de bas de tableau) ; grandeur `recette`, `Md€` | `budget_vert_schemas.lire_composante_carbone` |
+| `cpf` | `formation-professionnelle` | `plf/jaune-formation-professionnelle`, `caisse-des-depots/rapport-cpf`, `senat/divers`, `cour-des-comptes/divers`, `france-competences/divers` | `budget-france-competences` (emplois de France compétences consacrés au CPF, `M€`), `depenses-cdc` (dépenses constatées et prévues par la CDC, `Md€`), `entrees-cpf` (entrées en formation : ensemble, demandeurs d'emploi, actifs occupés) | `cpf_schemas.lire_cpf` |
 
-### `recettes-sociales` (CCSS, section 1.4)
-
-Ciblé par collection (`"collections": ["ccss/comptes-securite-sociale"]`) et lu par `lpa38/collection/social_schemas.py` (`lire_recettes`). Une forme (`itaf`, grandeur `recette`, en `M€`) : tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (tous affectataires, éditions 2020–2026).
-
-### `composante-carbone` (Budget vert)
-
-Ciblé par collections (`"collections": ["plf/jaune-budget-vert", "plf/divers"]`) et lu par `lpa38/collection/budget_vert_schemas.py` (`lire_composante_carbone`). Une forme (`chronique-recettes`, grandeur `recette`, en `Md€`) : chronique annuelle depuis 2014 des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies (`reference` : `constate` ou `provisoire` selon la note de bas de tableau).
-
-### `cpf` (Compte personnel de formation)
-
-Ciblé par collections (`"collections": ["plf/jaune-formation-professionnelle", "caisse-des-depots/rapport-cpf", "senat/divers", "cour-des-comptes/divers", "france-competences/divers"]`) et lu par `lpa38/collection/cpf_schemas.py` (`lire_cpf`). Trois formes :
-
-- **`budget-france-competences`** : emplois / budget de France compétences consacrés au CPF (dotation à la Caisse des dépôts), en `M€` (Jaunes formation professionnelle 2021–2027, Sénat R887, Cour des comptes 2023).
-- **`depenses-cdc`** : dépenses annuelles du CPF constatées et prévues par la Caisse des dépôts (`Md€`, rapport annuel CDC 2024).
-- **`entrees-cpf`** : nombre annuel d'entrées en formation ou de formations souscrites financées par le CPF (ensemble, demandeurs d'emploi, actifs occupés ; Jaunes 2024–2025, CDC 2023–2024, France compétences 2025).
+Un nouveau thème de même structure est un lecteur de plus (et un flux de `series/chroniques.py` s'il fait une série), pas un schéma.
 
 ## 3. Les 3 types d'enregistrements (`enregistrements.jsonl`)
 
@@ -250,7 +239,7 @@ Série globale pour toutes les collections PAP/RAP, alimentée par le schéma `e
 
 ### `exonerations-sociales`
 
-Alimentée par le schéma `exonerations-sociales` (`referentiels/schemas/exonerations-sociales.json`, collection `plfss/annexe-exonerations`, annexe 5 jusqu'en 2022, annexe 4 depuis 2024 ; éditions 2008–2027, années 2006–2027), en M€ en droits constatés.
+Alimentée par le lecteur `exonerations-sociales` du schéma `montants` (`referentiels/schemas/montants.json`, collection `plfss/annexe-exonerations`, annexe 5 jusqu'en 2022, annexe 4 depuis 2024 ; éditions 2008–2027, années 2006–2027), en M€ en droits constatés.
 
 - **Clés** : `exoneration:<perimetre>:<slug>` où `<perimetre>` vaut `robss` (régimes obligatoires de base, 2006–2027), `hors-robss` (FNAL, Unédic, Agirc-Arrco, depuis 2018) ou `asso` (Total ASSO = ROBSS + hors ROBSS, depuis 2020).
 - **Grandeurs et références** : `cout` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`constate`, `tendanciel`, `plfss`).
@@ -259,7 +248,7 @@ Alimentée par le schéma `exonerations-sociales` (`referentiels/schemas/exonera
 
 ### `recettes-sociales`
 
-Alimentée par le schéma `recettes-sociales` (`referentiels/schemas/recettes-sociales.json`, collection `ccss/comptes-securite-sociale`, section 1.4, éditions 2020–2026, années 2018–2027), en M€.
+Alimentée par le lecteur `recettes-sociales` du schéma `montants` (`referentiels/schemas/montants.json`, collection `ccss/comptes-securite-sociale`, section 1.4, éditions 2020–2026, années 2018–2027), en M€.
 
 - **Clés** : `recette-sociale:<slug>` (total `recette-sociale:contributions-sociales-et-recettes-fiscales-brutes`, TVA nette, taxe sur les salaires, taxes sur les tabacs, taxes alcools et boissons, TSA, forfait social, C3S, CSA, CTA, TSCA…).
 - **Grandeurs et références** : `recette` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`realise` ou `prevision`).
@@ -268,7 +257,7 @@ Alimentée par le schéma `recettes-sociales` (`referentiels/schemas/recettes-so
 
 ### `composante-carbone`
 
-Alimentée par le schéma `composante-carbone` (`referentiels/schemas/composante-carbone.json`, collections `plf/jaune-budget-vert` et `plf/divers`, éditions 2026–2027, années 2014–2025), en Md€.
+Alimentée par le lecteur `composante-carbone` du schéma `montants` (`referentiels/schemas/montants.json`, collections `plf/jaune-budget-vert` et `plf/divers`, éditions 2026–2027, années 2014–2025), en Md€.
 
 - **Clé** : `composante-carbone:recettes-nettes`.
 - **Grandeur et références** : `recette` (`Md€`), `nature` (`realisation`), `reference` (`constate` ou `provisoire` selon la note de bas de tableau).
@@ -276,7 +265,7 @@ Alimentée par le schéma `composante-carbone` (`referentiels/schemas/composante
 
 ### `cpf`
 
-Alimentée par le schéma `cpf` (`referentiels/schemas/cpf.json`, collections `plf/jaune-formation-professionnelle`, `caisse-des-depots/rapport-cpf`, `senat/divers`, `cour-des-comptes/divers` et `france-competences/divers`, années 2020–2026).
+Alimentée par le lecteur `cpf` du schéma `montants` (`referentiels/schemas/montants.json`, collections `plf/jaune-formation-professionnelle`, `caisse-des-depots/rapport-cpf`, `senat/divers`, `cour-des-comptes/divers` et `france-competences/divers`, années 2020–2026).
 
 - **Clés** : `cpf:depenses-france-competences` (`M€`), `cpf:depenses-cdc` (`M€`, converties depuis `Md€`), `cpf:entrees` (`entrées`), `cpf:entrees-demandeurs-emploi`, `cpf:entrees-actifs-occupes`.
 - **Grandeurs et références** : `depense` (`M€`) et `entrees` (`entrées`), `nature` (`realisation` ou `prevision`), `reference` (`comptes-clos`, `budget-initial`, `budget-rectificatif`, `provisoire`, `constate`, `hypothese-basse`, `hypothese-haute`, `prevision`).

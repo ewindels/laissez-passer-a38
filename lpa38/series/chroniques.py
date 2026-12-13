@@ -1,9 +1,9 @@
 """Séries de chroniques : un montant annuel par entité nommée, lu dans les tableaux qu'un schéma de famille a
 nommés (`famille` dans `tableaux.jsonl`), d'une édition à l'autre.
 
-Un seul constructeur pour toutes ces séries ; chacune est un flux déclaré dans `FLUX` : le schéma qu'elle lit,
-ses collections, comment se forme la clé d'une entité, l'unité de chaque grandeur et ses contrôles de somme. Une
-cellule (i, j) vaut un point quand sa rangée et sa colonne sont nommées ; ses dimensions sont celles de sa
+Un seul constructeur pour toutes ces séries ; chacune est un flux déclaré dans `FLUX`, qui lit les formes de son
+lecteur dans le schéma `montants` (ses collections et son domaine y sont déclarés) : comment se forme la clé
+d'une entité, l'unité de chaque grandeur et ses contrôles de somme. Une cellule (i, j) vaut un point quand sa rangée et sa colonne sont nommées ; ses dimensions sont celles de sa
 colonne, complétées par celles de sa rangée (`schemas.dimensions`), et ses codes sont ceux du catalogue
 `referentiels/composants.json`.
 
@@ -39,11 +39,12 @@ SUSPECT = re.compile(
 )
 CONVERSIONS = {("Md€", "M€"): 1000, ("M€", "Md€"): 0.001}
 
+SCHEMA = "montants"
+RACINE = os.path.join(os.path.dirname(__file__), "..", "..")
 CLE_TOTAL_RS = "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes"
 
 FLUX = {
     "exonerations-sociales": {
-        "collections": ("plfss/annexe-exonerations",),
         "cle": "exoneration:{perimetre}:{slug}",
         "unites": {"cout": "M€"},
         "attributs": {"perimetre": "perimetre"},
@@ -79,7 +80,6 @@ FLUX = {
         },
     },
     "recettes-sociales": {
-        "collections": ("ccss/comptes-securite-sociale",),
         "cle": "recette-sociale:{slug}",
         "unites": {"recette": "M€"},
         "attributs": {"niveau": {CLE_TOTAL_RS: "total", None: "impot"}},
@@ -110,7 +110,6 @@ FLUX = {
         },
     },
     "composante-carbone": {
-        "collections": ("plf/jaune-budget-vert", "plf/divers"),
         "cles": {
             ("recette", None): (
                 "composante-carbone:recettes-nettes",
@@ -133,13 +132,6 @@ FLUX = {
         },
     },
     "cpf": {
-        "collections": (
-            "plf/jaune-formation-professionnelle",
-            "caisse-des-depots/rapport-cpf",
-            "senat/divers",
-            "cour-des-comptes/divers",
-            "france-competences/divers",
-        ),
         "cles": {
             ("depense", "france-competences"): (
                 "cpf:depenses-france-competences",
@@ -239,22 +231,23 @@ class Flux:
     def __init__(self, nom, spec):
         self.SERIE = nom
         self.spec = spec
+        self.lecteur = next(lc for lc in schemas.charger(SCHEMA, RACINE)["lecteurs"] if lc["nom"] == nom)
+        self.formes = {f["nom"] for f in self.lecteur["formes"]}
         self.REFERENTIEL = os.path.join(
             "referentiels", "entites", f"correspondances-{nom}.json"
         )
         self.LISTES = ("renommages", "ecarts_reconnus")
 
     def charger(self, cat, doc_dir):
-        """Les éditions dont au moins un tableau porte le schéma de la série."""
+        """Les éditions dont au moins un tableau porte une forme du lecteur de la série dans le schéma `montants`."""
 
         def lire(entry, out):
-            tabs = series.tableaux(
-                out, lambda t: (t.get("famille") or {}).get("nom") == self.SERIE
-            )
+            tabs = series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") == SCHEMA
+                                   and t["famille"]["forme"] in self.formes)
             return {"tableaux": tabs} if tabs else None
 
         eds = []
-        for col in self.spec["collections"]:
+        for col in self.lecteur["collections"]:
             eds.extend(
                 series.editions_collection(cat, doc_dir, col, "tableaux.jsonl", lire)
             )
@@ -353,7 +346,8 @@ class Flux:
                 self.SERIE, "aberrant" if isoles else "revision-forte",
                 f"Valeurs en {annee} écartées d'un facteur {rapport} ({vals_txt}).",
                 cle=cle, annee=annee, rapport=rapport))
-        meta = {"serie": self.SERIE, **self.spec["meta"], "collections": list(self.spec["collections"]),
+        meta = {"serie": self.SERIE, **self.spec["meta"], "schema": SCHEMA, "domaine": self.lecteur["domaine"],
+                "collections": list(self.lecteur["collections"]),
                 "unites": dict(self.spec["unites"]),
                 "editions": [{"id": ed["id"], "millesime": ed["millesime"]} for ed in eds],
                 "etats_points": series.etats_points(points)}

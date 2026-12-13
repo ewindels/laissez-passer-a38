@@ -91,7 +91,7 @@ def ligne_famille(t, idx, o, unite=None):
         return None
     u = dims.pop("unite", None) or UNITES.get(o.get("unite"), o.get("unite")) or unite
     return {"doc": t["doc"], "tableau": t["id"], "rangee": o["rangee"], "colonne": o["colonne"], "forme": f["forme"],
-            "mission": f.get("mission"), **dims, "montant": o.get("valeur"), "etat": o.get("etat"), "unite": u}
+            "domaine": f.get("domaine"), "mission": f.get("mission"), **dims, "montant": o.get("valeur"), "etat": o.get("etat"), "unite": u}
 
 
 UNITES = {"euros": "€", "en euros": "€"}
@@ -102,7 +102,7 @@ def write_package(root, collection, entries):
     """Le paquet Frictionless d'une collection : `observations.parquet` (les observations de toutes ses
     éditions construites, calculées à la volée depuis `tableaux.jsonl` et `controles.json`), une ressource par
     famille de tableaux qui a un schéma (`<famille>.parquet`, ses observations avec leurs dimensions nommées,
-    `schemas.py`), et `datapackage.json` (leurs schémas)."""
+    `schemas.py` ; celui d'une famille disparue est retiré), et `datapackage.json` (leurs schémas)."""
     import pyarrow as pa
     import pyarrow.parquet as pq
     cols = {nom: [] for nom, *_ in CHAMPS_OBSERVATIONS}
@@ -141,6 +141,9 @@ def write_package(root, collection, entries):
     base = os.path.join(root, "corpus", collection)
     pq.write_table(pa.table(cols, schema=schema), os.path.join(base, "observations.parquet"), compression="zstd")
     ressources = []
+    for fn in os.listdir(base):  # la ressource d'une famille renommée ou fusionnée
+        if fn.endswith(".parquet") and fn != "observations.parquet" and fn[:-8] not in familles:
+            os.remove(os.path.join(base, fn))
     for nom, lignes in sorted(familles.items()):
         sch = schemas.charger(nom, root)
         champs = sch["champs"]

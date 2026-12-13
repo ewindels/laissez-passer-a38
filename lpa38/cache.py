@@ -13,7 +13,7 @@ import sys
 
 import pymupdf
 
-from . import __version__, collection, corrections, depot, signalements
+from . import __version__, collection, corrections, depot, schemas, signalements
 
 EXTRACTION_CACHE_VERSION = 1
 BUILD_EMPREINTE_VERSION = 2
@@ -139,31 +139,23 @@ def sauver_extraction(path, data, doc_id):
 
 
 def empreinte_schemas(parseur, root, col=None):
-    """Empreinte SHA-256 des schémas de famille applicables à `parseur` ou `col` (et de leur lecteur Python)."""
-    d = os.path.join(root, "referentiels", "schemas")
-    if (not parseur and not col) or not os.path.isdir(d):
+    """Empreinte SHA-256 des schémas de famille applicables à `parseur` ou `col`, réduits aux lecteurs qui visent
+    `col` (`schemas.du_parseur`), et des modules Python de leurs lecteurs."""
+    if (not parseur and not col) or not os.path.isdir(os.path.join(root, "referentiels", "schemas")):
         return ""
     h = hashlib.sha256()
-    lecteurs_vus = set()
-    for fn in sorted(os.listdir(d)):
-        if not fn.endswith(".json"):
-            continue
-        p = os.path.join(d, fn)
-        with open(p, "rb") as f:
-            raw = f.read()
-        try:
-            data = json.loads(raw.decode("utf-8"))
-        except (UnicodeDecodeError, json.JSONDecodeError):
-            continue
-        if (parseur and parseur in data.get("parseurs", ())) or (col and col in data.get("collections", ())):
-            h.update(fn.encode("utf-8") + b"\0" + raw + b"\0")
-            lecteur = collection.LECTEURS_SCHEMAS.get(data.get("famille"))
-            mod = sys.modules.get(getattr(lecteur, "__module__", "")) if lecteur else None
-            mfile = getattr(mod, "__file__", None)
-            if mfile and mfile not in lecteurs_vus:
-                lecteurs_vus.add(mfile)
-                with open(mfile, "rb") as mf:
-                    h.update(mfile.encode("utf-8") + b"\0" + mf.read() + b"\0")
+    fichiers = []
+    for s in schemas.du_parseur(parseur, root, col):
+        h.update(json.dumps(s, sort_keys=True, ensure_ascii=False).encode("utf-8") + b"\0")
+        lecteur = collection.LECTEURS_SCHEMAS.get(s.get("famille"))
+        delegues = getattr(sys.modules.get(getattr(lecteur, "__module__", "")), "LECTEURS", {})
+        for fn in [lecteur] + [delegues[lc["nom"]] for lc in s.get("lecteurs", ())]:
+            mfile = getattr(sys.modules.get(getattr(fn, "__module__", "")), "__file__", None)
+            if mfile and mfile not in fichiers:
+                fichiers.append(mfile)
+    for mfile in fichiers:
+        with open(mfile, "rb") as mf:
+            h.update(mfile.encode("utf-8") + b"\0" + mf.read() + b"\0")
     return h.hexdigest()
 
 

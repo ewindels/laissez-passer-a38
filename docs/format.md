@@ -296,7 +296,7 @@ series/<serie>/
 
 Chaque point cite sa provenance : **`source`** (`doc-id#pXXX-tYYY` ou bloc) et, lorsqu'il vient d'un tableau lu par un schéma, **`cellule`** (`{"tableau", "rangee", "colonne"}`, clé de son observation). `lpa38 series --anomalies` exécute les contrôles inter-éditions de chaque série.
 
-**Catalogue des composants** (`referentiels/composants.json`). Chaque dimension, mesure ou attribut (`grandeur`, `nature`, `reference`, `unite`, `etat`, `perimetre`…) n'y est défini qu'une fois, avec son type et sa liste de codes (sens et libellé court des vues). Les `champs` d'un schéma de famille sont des composants du catalogue (un alias, comme `impot` pour `libelle`, y est noté). `lpa38 series` signale `code-inconnu` pour tout code d'un point absent de la liste de son composant ; les indicateurs de performance, au vocabulaire imprimé, n'y passent pas. Un code nouveau s'ajoute au catalogue, avec son sens.
+**Catalogue des composants** (`referentiels/composants.json`). Chaque dimension, mesure ou attribut (`grandeur`, `nature`, `reference`, `unite`, `etat`, `perimetre`…) n'y est défini qu'une fois, avec son type et sa liste de codes (sens et libellé court des vues). Les `champs` d'un schéma de famille sont des composants du catalogue : un nom seul y prend son type et son sens (`schemas.charger`), un triplet `[nom, type, sens]` précise le sens (un alias, comme `impot` pour `libelle`, y est noté). `lpa38 series` signale `code-inconnu` pour tout code d'un point absent de la liste de son composant ; les indicateurs de performance, au vocabulaire imprimé, n'y passent pas. Un code nouveau s'ajoute au catalogue, avec son sens.
 
 Les 13 séries et leurs 6 référentiels sont détaillés dans [docs/collections.md](collections.md).
 

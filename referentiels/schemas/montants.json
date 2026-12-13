@@ -1,0 +1,320 @@
+{
+  "famille": "montants",
+  "titre": "Montants annuels par entité nommée",
+  "description": "Schéma de famille, écrit à la main avec ses sources. Il décrit les tableaux qui donnent un montant annuel par entité nommée (une rangée par entité, une colonne par exercice, nature et référence), quel qu'en soit le thème : chaque lecteur (lecteurs) lit les tableaux de ses collections, dans un domaine, et le tableau reçoit famille.domaine. Les formes de tous les lecteurs ont des noms distincts. Les champs sont des composants du catalogue (referentiels/composants.json). Voir docs/format.md, section 7.",
+  "collections": [
+    "plfss/annexe-exonerations",
+    "ccss/comptes-securite-sociale",
+    "plf/jaune-budget-vert",
+    "plf/divers",
+    "plf/jaune-formation-professionnelle",
+    "caisse-des-depots/rapport-cpf",
+    "senat/divers",
+    "cour-des-comptes/divers",
+    "france-competences/divers"
+  ],
+  "auteur": "agent",
+  "date": "2026-12-13",
+  "lecteurs": [
+    {
+      "nom": "exonerations-sociales",
+      "domaine": "protection-sociale",
+      "titre": "Exonérations et allègements de cotisations sociales (PLFSS)",
+      "collections": [
+        "plfss/annexe-exonerations"
+      ],
+      "unite": "M€",
+      "description": "Lu par lpa38/collection/social_schemas.py. Il décrit les formes et colonnes des tableaux de synthèse pluriannuelle et de répartition par champ des allègements généraux et exonérations ciblées dans l'annexe exonérations du PLFSS (annexe 5 jusqu'en 2022, annexe 4 depuis 2024, éditions 2008 à aujourd'hui), en millions d'euros en droits constatés.",
+      "source": [
+        "plfss-2008-annexe-5#p179-t196",
+        "plfss-2020-annexe-5#p013-t097",
+        "plfss-2025-annexe-4#p049-t121",
+        "plfss-2025-annexe-4#p056-t165",
+        "plfss-2025-annexe-4#p057-t124",
+        "plfss-2027-annexe-4#p055-t090"
+      ],
+      "formes": [
+        {
+          "nom": "robss",
+          "sens": "Tableau pluriannuel (ou avant/après mesures) du coût des exonérations sur le champ ROBSS, en M€ en droits constatés.",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "evolution|%",
+              "ignore": true
+            },
+            {
+              "motif": "apres mesures",
+              "grandeur": "cout",
+              "perimetre": "robss",
+              "nature": "prevision",
+              "reference": "plfss",
+              "exercice": "requis"
+            },
+            {
+              "motif": "avant mesures",
+              "grandeur": "cout",
+              "perimetre": "robss",
+              "nature": "prevision",
+              "reference": "tendanciel",
+              "exercice": "requis"
+            },
+            {
+              "motif": "\\(p\\)",
+              "grandeur": "cout",
+              "perimetre": "robss",
+              "nature": "prevision",
+              "reference": "tendanciel",
+              "exercice": "requis"
+            },
+            {
+              "motif": "20\\d{2}",
+              "grandeur": "cout",
+              "perimetre": "robss",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            }
+          ]
+        },
+        {
+          "nom": "hors-robss",
+          "sens": "Tableau pluriannuel (ou avant/après mesures) du coût des exonérations sur le champ hors-ROBSS (FNAL, Unédic, Agirc-Arrco), en M€ en droits constatés.",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "evolution|%",
+              "ignore": true
+            },
+            {
+              "motif": "apres mesures",
+              "grandeur": "cout",
+              "perimetre": "hors-robss",
+              "nature": "prevision",
+              "reference": "plfss",
+              "exercice": "requis"
+            },
+            {
+              "motif": "avant mesures",
+              "grandeur": "cout",
+              "perimetre": "hors-robss",
+              "nature": "prevision",
+              "reference": "tendanciel",
+              "exercice": "requis"
+            },
+            {
+              "motif": "\\(p\\)",
+              "grandeur": "cout",
+              "perimetre": "hors-robss",
+              "nature": "prevision",
+              "reference": "tendanciel",
+              "exercice": "requis"
+            },
+            {
+              "motif": "20\\d{2}",
+              "grandeur": "cout",
+              "perimetre": "hors-robss",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            }
+          ]
+        },
+        {
+          "nom": "asso",
+          "sens": "Tableau de répartition par champ pour une année : Total ASSO, Total ROBSS et Total Hors ROBSS, en M€ en droits constatés.",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "total asso",
+              "grandeur": "cout",
+              "perimetre": "asso",
+              "exercice": "imprime"
+            },
+            {
+              "motif": "total robss",
+              "grandeur": "cout",
+              "perimetre": "robss",
+              "exercice": "imprime"
+            },
+            {
+              "motif": "total hors[- ]robss",
+              "grandeur": "cout",
+              "perimetre": "hors-robss",
+              "exercice": "imprime"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "recettes-sociales",
+      "domaine": "protection-sociale",
+      "titre": "Contributions sociales et impôts affectés à la Sécurité sociale (CCSS)",
+      "collections": [
+        "ccss/comptes-securite-sociale"
+      ],
+      "unite": "M€",
+      "description": "Lu par lpa38/collection/social_schemas.py. Il décrit le tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (section 1.4 des rapports de la Commission des comptes de la sécurité sociale, éditions 2020 à aujourd'hui), en millions d'euros.",
+      "source": [
+        "ccss-2020-comptes-securite-sociale#p057-t093",
+        "ccss-2022-comptes-securite-sociale#p057-t082",
+        "ccss-2024-comptes-securite-sociale#p048-t084",
+        "ccss-2025-comptes-securite-sociale#p059-t084",
+        "ccss-2026-comptes-securite-sociale#p063-t082"
+      ],
+      "formes": [
+        {
+          "nom": "itaf",
+          "sens": "Tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (tous affectataires), en M€.",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^%$",
+              "ignore": true
+            },
+            {
+              "motif": "20\\d{2}.*\\(p\\)",
+              "grandeur": "recette",
+              "nature": "prevision",
+              "reference": "prevision",
+              "exercice": "requis"
+            },
+            {
+              "motif": "20\\d{2}",
+              "grandeur": "recette",
+              "nature": "realisation",
+              "reference": "realise",
+              "exercice": "requis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "composante-carbone",
+      "domaine": "environnement",
+      "titre": "Recettes fiscales nettes de la composante carbone (Budget vert)",
+      "collections": [
+        "plf/jaune-budget-vert",
+        "plf/divers"
+      ],
+      "unite": "Md€",
+      "description": "Lu par lpa38/collection/budget_vert_schemas.py. Il décrit la chronique annuelle des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies dans le rapport sur l'impact environnemental du budget de l'État (Budget vert, depuis 2014), en milliards d'euros.",
+      "source": [
+        "plf-2026-budget-vert#p299-t519",
+        "plf-2027-jaune-budget-vert#p302-t490"
+      ],
+      "formes": [
+        {
+          "nom": "chronique-recettes",
+          "sens": "Chronique annuelle des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies, en Md€.",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^20\\d{2}$",
+              "grandeur": "recette",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nom": "cpf",
+      "domaine": "formation-professionnelle",
+      "titre": "Compte personnel de formation (dépenses et entrées en formation)",
+      "collections": [
+        "plf/jaune-formation-professionnelle",
+        "caisse-des-depots/rapport-cpf",
+        "senat/divers",
+        "cour-des-comptes/divers",
+        "france-competences/divers"
+      ],
+      "unite": "M€",
+      "description": "Lu par lpa38/collection/cpf_schemas.py. Il décrit les tableaux annuels de dépenses du compte personnel de formation (budget et comptes de France compétences, dépenses constatées par la Caisse des dépôts) et d'entrées en formation (par public et au total) dans les Jaunes budgétaires Formation professionnelle, les rapports annuels de la Caisse des dépôts, le rapport du Sénat sur la régulation du CPF, le rapport de France compétences sur l'usage des fonds et le rapport de la Cour des comptes sur la formation professionnelle des salariés.",
+      "source": [
+        "plf-2021-jaune-formation-professionnelle#p054-t388",
+        "plf-2022-jaune-formation-professionnelle#p065-t367",
+        "plf-2022-jaune-formation-professionnelle#p068-t657",
+        "plf-2023-jaune-formation-professionnelle#p065-t602",
+        "plf-2023-jaune-formation-professionnelle#p069-t131",
+        "plf-2024-jaune-formation-professionnelle#p062-t325",
+        "plf-2025-jaune-formation-professionnelle#p060-t118",
+        "plf-2026-jaune-formation-professionnelle#p065-t110",
+        "plf-2027-jaune-formation-professionnelle#p031-t122",
+        "senat-2026-r887-regulation-cpf#p033-t616",
+        "cour-des-comptes-2023-formation-salaries#p113-t210",
+        "caisse-des-depots-2024-cpf#p024-t640",
+        "plf-2024-jaune-formation-professionnelle#p134-t115",
+        "plf-2025-jaune-formation-professionnelle#p132-t293",
+        "caisse-des-depots-2023-cpf#p011-t244",
+        "caisse-des-depots-2024-cpf#p015-t260",
+        "france-competences-2025-usage-fonds-2024#p008-t105"
+      ],
+      "formes": [
+        {
+          "nom": "budget-france-competences",
+          "sens": "Emplois de France compétences consacrés au CPF (dotation à la Caisse des dépôts), en M€.",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "20\\d{2}",
+              "grandeur": "depense",
+              "nature": "realisation",
+              "reference": "comptes-clos",
+              "exercice": "requis"
+            }
+          ]
+        },
+        {
+          "nom": "depenses-cdc",
+          "sens": "Dépenses annuelles du CPF constatées et prévues par la Caisse des dépôts (plateforme Mon Compte Formation), en Md€.",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "20\\d{2}",
+              "grandeur": "depense",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            }
+          ]
+        },
+        {
+          "nom": "entrees-cpf",
+          "sens": "Nombre annuel d'entrées en formation ou de formations souscrites financées par le CPF (ensemble et par public).",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "(?i)ensemble|demandeurs|salari[eé]s|actifs|entr[eé]es",
+              "grandeur": "entrees",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "document"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "champs": [
+    "doc",
+    "tableau",
+    "rangee",
+    "colonne",
+    "forme",
+    "domaine",
+    "libelle",
+    "perimetre",
+    "grandeur",
+    "exercice",
+    "nature",
+    "reference",
+    "montant",
+    "etat",
+    "unite"
+  ]
+}

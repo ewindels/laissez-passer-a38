@@ -46,18 +46,13 @@ Le parseur générique ne connaît aucune collection. Ce qui ne vaut que pour un
 (libellés, mise en page d'une fiche, contrôle entre fiches et tableaux) vit ici.
 """
 
-from . import budget_vert_schemas, cpf_schemas, evaluations_prealables, pap_rap, social_schemas, vm_t1, vm_t2, vm_t2_liste
+from . import evaluations_prealables, montants, pap_rap, vm_t1, vm_t2, vm_t2_liste
 
 PARSEURS = {"voies-et-moyens-t1@2006": vm_t1,
             "voies-et-moyens-t2@2021": vm_t2, "voies-et-moyens-t2@2009": vm_t2_liste,
             "evaluations-prealables@2010": evaluations_prealables, "pap-rap@2006": pap_rap}
 
-LECTEURS_SCHEMAS = {
-    "composante-carbone": budget_vert_schemas.lire_composante_carbone,
-    "cpf": cpf_schemas.lire_cpf,
-    "exonerations-sociales": social_schemas.lire_exonerations,
-    "recettes-sociales": social_schemas.lire_recettes,
-}
+LECTEURS_SCHEMAS = {"montants": montants.lire}
 
 
 def get(name):

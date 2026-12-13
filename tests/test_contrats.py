@@ -151,14 +151,22 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
             with open(f) as fh:
                 s = json.load(fh)
             schemas[s["famille"]] = s
-            for nom, typ, _ in s["champs"]:
+            for champ in s["champs"]:
+                nom = champ if isinstance(champ, str) else champ[0]
                 with self.subTest(schema=s["famille"], champ=nom):
                     self.assertIn(alias.get(nom, nom), comp)
-                    self.assertEqual(comp[alias.get(nom, nom)]["type"], typ)
+                    if not isinstance(champ, str):
+                        self.assertEqual(comp[alias.get(nom, nom)]["type"], champ[1])
+            if "lecteurs" in s:
+                with self.subTest(schema=s["famille"]):
+                    self.assertEqual(set(s["collections"]), {c for lc in s["lecteurs"] for c in lc["collections"]})
+                    formes = [f["nom"] for lc in s["lecteurs"] for f in lc["formes"]]
+                    self.assertEqual(len(formes), len(set(formes)))
+                    self.assertLessEqual({lc["domaine"] for lc in s["lecteurs"]}, set(comp["domaine"]["codes"]))
         codes = {n: c.get("codes") or {} for n, c in comp.items()}
         for nom, spec in chroniques.FLUX.items():
             with self.subTest(flux=nom):
-                self.assertLessEqual(set(spec["collections"]), set(schemas[nom]["collections"]))
+                self.assertIn(nom, {lc["nom"] for lc in schemas[chroniques.SCHEMA]["lecteurs"]})
                 self.assertLessEqual(set(spec["unites"]), set(codes["grandeur"]))
                 self.assertLessEqual(set(spec["unites"].values()), set(codes["unite"]))
                 for g, p in spec.get("cles", {}):

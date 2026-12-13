@@ -47,8 +47,8 @@ L'interface HTTP existante couvre déjà le HTML sans JavaScript par section (`s
 ## Séries
 
 - Regrouper les séries par structure plutôt que par thème (le thème devient un champ `domaine`) :
-  - ramener `recettes-fiscales` et les 4 `depenses-fiscales-par-*` dans les chroniques (`series/chroniques.py`) ;
-  - fusionner les schémas de même structure (`exonerations-sociales`, `recettes-sociales`, `composante-carbone`, `cpf`, puis les `depenses-fiscales-par-*`) en un schéma `montants` à plusieurs formes, avec `domaine` ; les `champs` d'un schéma deviennent des noms de composants du catalogue (`referentiels/composants.json`), résolus au build (reconstruction des collections touchées) ;
+  - ramener `recettes-fiscales` et les 4 `depenses-fiscales-par-*` dans les chroniques (`series/chroniques.py`) et leurs schémas dans `montants` (lecteurs `vm_t1_schemas` et `vm_t2`), avec `domaine` ;
+  - passer les `champs` des autres schémas en noms de composants du catalogue (`referentiels/composants.json`) ;
   - rapprocher les codes proches du catalogue (`reference` : `constate`, `realise`, `execution`, `comptes-clos`) et séparer les deux sens de `categorie` ;
   - nouvelles familles en simples formes : crédits des DPT (23 collections, forme `programme-et-action` de `credits-par-action`, champ `politique`), dépense de formation professionnelle (financeur × public, dispositifs France compétences et OPCO, dont le CPF), fiscalité environnementale du Budget vert (une ligne par taxe, dont la composante carbone ; éditions 2022–2025 à télécharger).
 - Extraire les chiffres cités dans le texte (« 93,4 Md€ en 2017 ») avec leur bloc.

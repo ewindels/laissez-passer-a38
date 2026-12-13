@@ -7,6 +7,12 @@
     "tableau": {"role": "cle", "type": "string", "sens": "identifiant du tableau dans le document"},
     "rangee": {"role": "cle", "type": "integer", "sens": "rang de la rangée dans les lignes du tableau"},
     "colonne": {"role": "cle", "type": "integer", "sens": "rang de la colonne"},
+    "domaine": {"role": "attribut", "type": "string", "sens": "le thème du tableau dans un schéma qui en couvre plusieurs (montants) : il ne change pas sa structure",
+      "codes": {
+        "protection-sociale": {"sens": "sécurité sociale : exonérations, recettes affectées"},
+        "environnement": {"sens": "fiscalité environnementale (Budget vert)"},
+        "formation-professionnelle": {"sens": "formation professionnelle et apprentissage"}
+      }},
     "forme": {"role": "attribut", "type": "string", "sens": "la forme du tableau dans sa famille (la mise en page reconnue)"},
     "ligne": {"role": "attribut", "type": "integer", "sens": "le rang de la ligne dans la rangée, à partir de 1 (une rangée sur plusieurs lignes)"},
 

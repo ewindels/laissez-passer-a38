@@ -6,6 +6,11 @@ Un schéma est un fichier déclaratif, `referentiels/schemas/<famille>.json`, re
 nomme ses rangées et ses colonnes. Les formes à lecture complexe (niveaux hiérarchiques, rangées assemblées,
 contexte de blocs) vivent en Python dans leur collection (`LECTEURS_SCHEMAS`).
 
+Un schéma qui couvre plusieurs thèmes de même structure (`montants`) liste ses `lecteurs` : chacun lit les
+tableaux de ses `collections`, dans un `domaine` ; `du_parseur` ne rend, pour une collection, que le schéma réduit
+aux lecteurs qui la visent. Les `champs` d'un schéma sont des composants du catalogue
+(`referentiels/composants.json`) : un nom seul y prend son type et son sens.
+
 Le tableau reçoit `famille` : {"nom", "forme", "rangees": [[i, dims]…], "colonnes": [[j, dims]…],
 "ecarts": [[i, ecart]…]} ; un parseur de collection peut y ajouter ce qu'il sait du document (`mission`,
 `contexte`, `lecture`). Une cellule (i, j) dont la rangée et la colonne sont nommées appartient à la famille :
@@ -22,25 +27,38 @@ from .parseur.texte import norm_libelle as norm
 ANNEE = re.compile(r"\b((?:19|20)\d{2})\b")
 APPEL = re.compile(r"\s*(?:\*+|\(\d\))$")
 REPERTOIRE = os.path.join("referentiels", "schemas")
+COMPOSANTS = os.path.join("referentiels", "composants.json")
 _CACHE = {}
 
 
 def charger(nom, root):
-    """Le schéma `nom`, lu une fois."""
+    """Le schéma `nom`, lu une fois ; ses `champs` donnés par un nom seul prennent type et sens au catalogue."""
     p = os.path.join(root, REPERTOIRE, f"{nom}.json")
     if p not in _CACHE:
         with open(p) as f:
-            _CACHE[p] = json.load(f)
+            s = json.load(f)
+        if any(isinstance(c, str) for c in s.get("champs", ())):
+            with open(os.path.join(root, COMPOSANTS)) as f:
+                comp = json.load(f)["composants"]
+            s["champs"] = [[c, comp[c]["type"], comp[c]["sens"]] if isinstance(c, str) else c for c in s["champs"]]
+        _CACHE[p] = s
     return _CACHE[p]
 
 
 def du_parseur(parseur, root, collection=None):
-    """Les schémas qui s'appliquent aux documents du parseur `parseur` ou de la collection `collection`, par nom."""
+    """Les schémas qui s'appliquent aux documents du parseur `parseur` ou de la collection `collection`, par nom ;
+    un schéma à `lecteurs` est réduit à ceux qui visent `collection`."""
     d = os.path.join(root, REPERTOIRE)
     noms = sorted(f[:-5] for f in os.listdir(d) if f.endswith(".json")) if (parseur or collection) and os.path.isdir(d) else []
-    return [s for s in (charger(n, root) for n in noms)
-            if (parseur and parseur in s.get("parseurs", ()))
-            or (collection and collection in s.get("collections", ()))]
+    out = []
+    for s in (charger(n, root) for n in noms):
+        if parseur and parseur in s.get("parseurs", ()):
+            out.append(s)
+        elif collection and collection in s.get("collections", ()):
+            if "lecteurs" in s:
+                s = {**s, "lecteurs": [lc for lc in s["lecteurs"] if collection in lc["collections"]]}
+            out.append(s)
+    return out
 
 
 def libelle(s):
