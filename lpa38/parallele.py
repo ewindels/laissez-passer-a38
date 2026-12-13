@@ -162,6 +162,9 @@ def collections(taches):
     autres. Résultats dans l'ordre des tâches."""
     if len(taches) <= 1:
         return [_collection(t) for t in taches]
+    # Importé dans un processus forké après pymupdf et numpy, pyarrow y meurt (macOS, erreur de segmentation) :
+    # on le charge avant le fork, les paquets (`sortie.write_package`) le trouvent déjà là.
+    import pyarrow.parquet  # noqa: F401
     n = max(1, min(len(taches), processus_max(MO_DOCUMENT_EN_CACHE)))
     with concurrent.futures.ProcessPoolExecutor(n, mp_context=multiprocessing.get_context("fork")) as ex:
         futs = [ex.submit(_collection, t) for t in taches]
