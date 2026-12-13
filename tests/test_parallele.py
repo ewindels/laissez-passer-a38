@@ -46,7 +46,7 @@ class TestConstruireEnParallele(unittest.TestCase):
             res = parallele.construire(lambda j: appels.append(j["id"]) or j["id"].upper(), jobs)
         self.assertEqual(res, ["A", "B", "C"])  # l'ordre des jobs, rien de perdu
         self.assertEqual(appels, ["a", "c", "b"])  # a et c ne sont pas reconstruits
-        self.assertIn("mémoire épuisée pendant b", out.getvalue())
+        self.assertIn("processus mort pendant b", out.getvalue())
         self.assertEqual(_Pool.ouverts, 2)
 
     def test_pages_oubliees_apres_chaque_document(self):

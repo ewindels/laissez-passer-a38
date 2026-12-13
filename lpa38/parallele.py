@@ -95,9 +95,9 @@ def construire(fn, jobs, *args, t0=None, legers=False):
                 sys.stderr.isatty() and print(f"\r[{fait}/{len(jobs)}] {jobs[k]['id']} ({time.time() - t0:.0f}s)\033[K",
                                               end="" if fait < len(jobs) else "\n", file=sys.stderr, flush=True)
         if casse and n == 1:
-            sys.exit(f"build : processus tué pendant {casse}, seul en mémoire (dmesg) ; mémoire insuffisante")
+            sys.exit(f"build : processus mort pendant {casse}, seul en mémoire : mémoire insuffisante ou plantage (dmesg)")
         if casse:
-            print(f"mémoire épuisée pendant {casse} : {sum(r is None for r in results)} document(s) "
+            print(f"processus mort pendant {casse} (mémoire épuisée ou plantage) : {sum(r is None for r in results)} document(s) "
                   "repassent un à la fois")
             n, source.WORKERS = 1, aides(1)
     return results
