@@ -55,6 +55,14 @@
     {
       "de": "recette-sociale:droits-de-plaidorie",
       "vers": "recette-sociale:droits-de-plaidoirie"
+    },
+    {
+      "de": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes-tous-affectataires-ho",
+      "vers": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes"
+    },
+    {
+      "de": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes-tous-affectataires-hors",
+      "vers": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes"
     }
   ],
   "ecarts_reconnus": [

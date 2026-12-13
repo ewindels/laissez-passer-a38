@@ -1,0 +1,143 @@
+{
+  "description": "Catalogue des composants : chaque dimension, mesure ou attribut d'un schéma de famille ou d'une série n'est défini qu'ici, une fois, avec son type et, quand il en a une, sa liste de codes. Un schéma liste les composants qu'il emploie (champs) ; une série n'écrit que des codes de cette liste (contrôle code-inconnu de lpa38 series). Le libellé court d'un code est celui des vues (resume, cles). Les indicateurs de performance gardent leur vocabulaire imprimé (unités, références « PAP 2020 ») : ils ne sont pas contrôlés. Voir docs/format.md, section 7.",
+  "auteur": "agent",
+  "date": "2026-12-13",
+  "composants": {
+    "doc": {"role": "cle", "type": "string", "sens": "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"},
+    "tableau": {"role": "cle", "type": "string", "sens": "identifiant du tableau dans le document"},
+    "rangee": {"role": "cle", "type": "integer", "sens": "rang de la rangée dans les lignes du tableau"},
+    "colonne": {"role": "cle", "type": "integer", "sens": "rang de la colonne"},
+    "forme": {"role": "attribut", "type": "string", "sens": "la forme du tableau dans sa famille (la mise en page reconnue)"},
+    "ligne": {"role": "attribut", "type": "integer", "sens": "le rang de la ligne dans la rangée, à partir de 1 (une rangée sur plusieurs lignes)"},
+
+    "libelle": {"role": "dimension", "type": "string", "sens": "le libellé imprimé de la rangée, nettoyé (sans code ni marque d'appel) : l'entité que la rangée mesure",
+      "alias": ["impot", "fiabilite", "rang"], "note": "impot, fiabilite et rang (depenses-fiscales-par-*) sont ce composant sous un autre nom"},
+    "intitule": {"role": "attribut", "type": "string", "sens": "l'intitulé imprimé de l'entité (mesure, indicateur, ligne), quand il diffère du libellé de la rangée"},
+    "code": {"role": "attribut", "type": "string", "sens": "le numéro de la ligne budgétaire (quatre chiffres, 1xxx)"},
+    "numero": {"role": "attribut", "type": "string", "sens": "le numéro imprimé de la mesure (un code : il ne se corrige pas)"},
+    "groupe": {"role": "attribut", "type": "string", "sens": "l'intitulé du groupe de lignes au-dessus de la rangée"},
+    "commentaire": {"role": "attribut", "type": "string", "sens": "le commentaire imprimé sur la rangée"},
+    "atteinte_cible": {"role": "attribut", "type": "string", "sens": "aux RAP récents, l'atteinte de la cible imprimée sur la rangée"},
+
+    "mission": {"role": "dimension", "type": "string", "sens": "la mission budgétaire, telle que le document la nomme"},
+    "programme": {"role": "dimension", "type": "string", "sens": "le code du programme (« P178 »), clé programme:P178 de la nomenclature budgétaire"},
+    "action": {"role": "dimension", "type": "string", "sens": "l'action (« P178-06 »), clé action:P178-06"},
+    "sous_action": {"role": "dimension", "type": "string", "sens": "la sous-action (« P178-06-83 »)"},
+    "niveau": {"role": "dimension", "type": "string", "sens": "le niveau de l'entité dans sa nomenclature",
+      "codes": {
+        "mission": {"sens": "total d'une mission"},
+        "programme": {"sens": "programme budgétaire"},
+        "action": {"sens": "action d'un programme"},
+        "sous_action": {"sens": "sous-action d'une action"},
+        "total": {"sens": "ligne de total d'un tableau"},
+        "impot": {"sens": "ligne de détail (un impôt ou une taxe)"}
+      }},
+    "titre": {"role": "dimension", "type": "string", "sens": "le titre de la dépense (Fiscal Data Package : economic)",
+      "codes": {
+        "T2": {"sens": "dépenses de personnel"}, "T3": {"sens": "dépenses de fonctionnement"},
+        "T4": {"sens": "charges de la dette"}, "T5": {"sens": "dépenses d'investissement"},
+        "T6": {"sens": "dépenses d'intervention"}, "T7": {"sens": "dépenses d'opérations financières"},
+        "hors-T2": {"sens": "tous titres hors personnel"}, "total": {"sens": "tous titres"}
+      }},
+    "categorie": {"role": "dimension", "type": "string", "sens": "la catégorie de l'entité",
+      "note": "deux sens à séparer : la catégorie de ligne des Voies et moyens tome I (brut, net…) et la catégorie d'emplois des PAP ; aux dépenses fiscales, la catégorie de bénéficiaires (codes ci-dessous)",
+      "codes": {
+        "menages": {"court": "ménages", "sens": "bénéficiaires : ménages"},
+        "entreprises": {"court": "entreprises", "sens": "bénéficiaires : entreprises"},
+        "entreprises-et-menages": {"court": "entreprises et ménages", "sens": "bénéficiaires : entreprises et ménages"},
+        "locaux": {"sens": "bénéficiaires comptés en locaux"},
+        "parcelles": {"sens": "bénéficiaires comptés en parcelles"},
+        "vehicules": {"sens": "bénéficiaires comptés en véhicules"}
+      }},
+    "perimetre": {"role": "dimension", "type": "string", "sens": "le champ que couvre le montant (financeur, public, régimes)",
+      "codes": {
+        "robss": {"sens": "régimes obligatoires de base de sécurité sociale"},
+        "hors-robss": {"sens": "FNAL, Unédic et retraites complémentaires Agirc-Arrco"},
+        "asso": {"sens": "ensemble des administrations de sécurité sociale (ROBSS + hors ROBSS)"},
+        "france-competences": {"sens": "financé par France compétences"},
+        "cdc": {"sens": "constaté par la Caisse des dépôts"},
+        "ensemble": {"sens": "tous publics"},
+        "demandeurs-emploi": {"sens": "demandeurs d'emploi"},
+        "actifs-occupes": {"sens": "actifs occupés (salariés et autres)"},
+        "modalite-calcul": {"sens": "chiffrage lu dans les modalités de calcul de la fiche"}
+      }},
+
+    "grandeur": {"role": "dimension", "type": "string", "sens": "ce que mesure le montant",
+      "codes": {
+        "ae": {"court": "AE", "sens": "autorisations d'engagement"},
+        "cp": {"court": "CP", "sens": "crédits de paiement"},
+        "credits-paiement": {"sens": "crédits de paiement (hors titre 2) rapprochés des dépenses fiscales"},
+        "cout": {"court": "coût", "sens": "coût (dépense fiscale, exonération)"},
+        "depense": {"court": "dépense", "sens": "dépense"},
+        "recette": {"sens": "recette (rendement d'un impôt, d'une taxe ou d'une contribution)"},
+        "beneficiaires": {"court": "bénéficiaires", "sens": "nombre de bénéficiaires"},
+        "nombre": {"court": "nombre", "sens": "nombre (de mesures)"},
+        "ratio": {"sens": "ratio"},
+        "ecart-evolution-spontanee": {"sens": "écart dû à l'évolution spontanée"},
+        "ecart-changement-methode": {"sens": "écart dû à un changement de méthode"},
+        "etpt": {"court": "ETPT", "sens": "équivalents temps plein travaillés"},
+        "entrees": {"court": "entrées", "sens": "entrées (dans un emploi, une formation)"},
+        "sorties": {"court": "sorties", "sens": "sorties"},
+        "schema-emplois": {"court": "schéma d'emplois", "sens": "schéma d'emplois (entrées moins sorties)"}
+      }},
+    "exercice": {"role": "dimension", "type": "integer", "sens": "l'année de la valeur (Fiscal Data Package : fiscalPeriod)"},
+    "nature": {"role": "dimension", "type": "string", "sens": "ce que vaut le montant dans le temps",
+      "codes": {
+        "realisation": {"court": "réalisé", "sens": "montant constaté"},
+        "realisation-provisoire": {"sens": "réalisation provisoire"},
+        "prevision": {"court": "prévu", "sens": "montant prévu"},
+        "prevision-actualisee": {"court": "prévision actualisée", "sens": "prévision actualisée"},
+        "cible": {"court": "cible", "sens": "cible d'un indicateur"}
+      }},
+    "phase": {"role": "dimension", "type": "string", "sens": "la phase budgétaire (Fiscal Data Package : proposed, approved, executed)",
+      "codes": {"propose": {"sens": "PLF"}, "vote": {"sens": "LFI"}, "execute": {"sens": "consommation"}}},
+    "reference": {"role": "dimension", "type": "string", "sens": "le document ou l'état de référence du montant",
+      "note": "des codes proches restent à rapprocher : constate, realise, execution, comptes-clos",
+      "codes": {
+        "plf": {"court": "PLF", "sens": "projet de loi de finances"},
+        "lfi": {"court": "LFI", "sens": "loi de finances initiale"},
+        "lfi-yc-fdc": {"court": "LFI y.c. fonds de concours", "sens": "LFI y compris fonds de concours et attributions de produits"},
+        "lfr": {"court": "LFR", "sens": "loi de finances rectificative"},
+        "lfi-lfr": {"sens": "LFI et LFR"},
+        "revise": {"court": "révisé", "sens": "prévision révisée"},
+        "prevision-rap": {"sens": "prévision rappelée au RAP"},
+        "execution": {"court": "", "sens": "exécution (consommation)"},
+        "plfss": {"court": "PLFSS", "sens": "après mesures du PLFSS"},
+        "tendanciel": {"court": "tendanciel", "sens": "tendanciel (avant mesures)"},
+        "constate": {"court": "constaté", "sens": "montant constaté"},
+        "realise": {"court": "réalisé", "sens": "montant réalisé"},
+        "provisoire": {"court": "provisoire", "sens": "montant provisoire"},
+        "comptes-clos": {"court": "comptes clos", "sens": "comptes clos (exécution d'un organisme)"},
+        "budget-initial": {"court": "budget initial", "sens": "budget initial d'un organisme"},
+        "budget-rectificatif": {"court": "budget rectificatif", "sens": "budget rectificatif d'un organisme"},
+        "prevision": {"court": "prévu", "sens": "prévision sans autre précision"},
+        "hypothese-basse": {"court": "hyp. basse", "sens": "prévision, hypothèse basse"},
+        "hypothese-haute": {"court": "hyp. haute", "sens": "prévision, hypothèse haute"}
+      }},
+
+    "montant": {"role": "mesure", "type": "number", "sens": "la valeur, quand la cellule n'imprime qu'un nombre ; vide sinon (voir etat)"},
+    "unite": {"role": "attribut", "type": "string", "sens": "l'unité de la valeur",
+      "codes": {
+        "€": {"sens": "euros"}, "M€": {"sens": "millions d'euros"}, "Md€": {"sens": "milliards d'euros"},
+        "ETPT": {"sens": "équivalents temps plein travaillés"}, "ETP": {"sens": "équivalents temps plein"},
+        "entrées": {"sens": "nombre d'entrées"}, "mesures": {"sens": "nombre de mesures"}, "%": {"sens": "pourcentage"}
+      }},
+    "etat": {"role": "attribut", "type": "string", "sens": "ce que dit la cellule quand elle n'imprime pas un nombre",
+      "note": "aux schémas, l'état de la cellule (vide pour un nombre ; neant, nc, nd, autre) ; aux séries, l'état du point (codes ci-dessous)",
+      "codes": {
+        "chiffre": {"sens": "un nombre"},
+        "sans-objet": {"sens": "« - » : néant"},
+        "non-chiffre": {"sens": "nc : non chiffré"},
+        "non-disponible": {"sens": "nd : non disponible"},
+        "non-determine": {"sens": "non déterminé"},
+        "non-connu": {"sens": "non connu"},
+        "non-significatif": {"sens": "non significatif"},
+        "epsilon": {"sens": "ε : moins de 0,5 M€"},
+        "intervalle": {"sens": "un intervalle"},
+        "renvoi": {"sens": "renvoi à une note"},
+        "sans-nombre": {"sens": "aucun nombre lisible"},
+        "vide": {"sens": "cellule vide"},
+        "autre": {"sens": "un texte qui n'est pas un nombre"}
+      }}
+  }
+}

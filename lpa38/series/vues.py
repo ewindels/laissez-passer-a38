@@ -15,6 +15,8 @@ import unicodedata
 import urllib.parse
 from collections import defaultdict
 
+from . import mots
+
 CLES, RESUME = "cles", "resume"
 FICHIERS = (f"{CLES}.md", f"{CLES}.octets.json", f"{RESUME}.md", f"{RESUME}.octets.json")
 CREDITS = "credits-budgetaires"  # ses missions et programmes donnent leur titre aux groupes des autres séries
@@ -45,13 +47,7 @@ DIMENSIONS = {
     "cpf": ("grandeur", "nature", "reference"),
 }
 DIMENSIONS_DEFAUT = ("grandeur", "nature")
-MOTS = {"ae": "AE", "cp": "CP", "cout": "coût", "depense": "dépense", "etpt": "ETPT", "sorties": "sorties", "entrees": "entrées", "schema-emplois": "schéma d'emplois", "beneficiaires": "bénéficiaires", "nombre": "nombre",
-        "realisation": "réalisé", "prevision": "prévu", "cible": "cible", "prevision-actualisee": "prévision actualisée",
-        "lfi": "LFI", "plf": "PLF", "plfss": "PLFSS", "tendanciel": "tendanciel", "constate": "constaté", "realise": "réalisé", "provisoire": "provisoire",
-        "comptes-clos": "comptes clos", "budget-initial": "budget initial", "budget-rectificatif": "budget rectificatif",
-        "hypothese-basse": "hyp. basse", "hypothese-haute": "hyp. haute",
-        "lfi-yc-fdc": "LFI y.c. fonds de concours", "execution": "",
-        "revise": "révisé", "lfr": "LFR", "menages": "ménages", "entreprises-et-menages": "entreprises et ménages"}
+MOTS = mots()  # le libellé court de chaque code, depuis le catalogue des composants
 
 
 def _titre_cle(cle, titres):

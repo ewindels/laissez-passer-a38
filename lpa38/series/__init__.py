@@ -12,7 +12,8 @@ Un dossier n'a qu'un type de clé. Rien n'y est saisi à la main : `lpa38 series
 de `corpus/` et des référentiels (`referentiels/entites/`).
 
 Ce que font plusieurs constructeurs de la même façon est ici : lire un référentiel (`referentiel`, `liens`) et
-reconnaître ses écarts (`reconnaitre`), les éditions des PAP et RAP (`editions_pap_rap`, `mission_de`,
+reconnaître ses écarts (`reconnaitre`), vérifier les codes d'un point contre le catalogue des composants
+(`composants`, `codes_inconnus`), les éditions des PAP et RAP (`editions_pap_rap`, `mission_de`,
 `suivi_pap_rap`), la clé de l'observation d'un point (`cellule`), et les contrôles d'une édition à l'autre
 (`ruptures_intitule`, `ecarts_facteur`).
 """
@@ -32,6 +33,9 @@ ADRESSE = "entites/<clé encodée comme par encodeURIComponent>.json"  # servie,
 SEUIL_INTITULE = 0.5  # en deçà, deux intitulés d'une même clé ne se ressemblent plus
 PAP_RAP = "pap-rap@2006"
 NOMENCLATURE = os.path.join("referentiels", "entites", "nomenclature-budgetaire.json")
+COMPOSANTS = os.path.join(os.path.dirname(__file__), "..", "..", "referentiels", "composants.json")
+# Ce qui garde son vocabulaire imprimé : tout pour les indicateurs, l'unité des bénéficiaires d'une dépense fiscale.
+SANS_CATALOGUE = {"indicateurs-performance": None, "depenses-fiscales": ("unite",)}
 SERIES = (
     "depenses-fiscales",
     "depenses-fiscales-par-impot",
@@ -47,6 +51,33 @@ SERIES = (
     "composante-carbone",
     "cpf",
 )
+
+
+_COMPOSANTS = []
+
+
+def composants():
+    """Le catalogue des composants (`referentiels/composants.json`) : nom -> {role, type, sens, codes…}."""
+    if not _COMPOSANTS:
+        with open(COMPOSANTS) as f:
+            _COMPOSANTS.append(json.load(f)["composants"])
+    return _COMPOSANTS[0]
+
+
+def mots():
+    """Le libellé court de chaque code du catalogue (le code lui-même s'il n'en a pas)."""
+    return {code: c.get("court", code) for comp in composants().values() for code, c in (comp.get("codes") or {}).items()}
+
+
+def codes_inconnus(serie, points):
+    """Une anomalie `code-inconnu` par champ et code d'un point absent de la liste de codes de son composant."""
+    sans = SANS_CATALOGUE.get(serie, ())
+    if sans is None:
+        return []
+    listes = {n: c["codes"] for n, c in composants().items() if c.get("codes") and n not in sans}
+    vus = Counter((n, p[n]) for p in points for n in listes.keys() & p.keys() if p[n] is not None and p[n] not in listes[n])
+    return [anomalie(serie, "code-inconnu", f"{n} = « {code} » ({k} point(s)) n'est pas dans referentiels/composants.json.",
+                     champ=n, code=code, points=k) for (n, code), k in sorted(vus.items(), key=str)]
 
 
 def anomalie(serie, type_, constat, **champs):
@@ -277,27 +308,14 @@ def ecrire(d, meta, entites, points, etats=None, liens=None):
 
 def constructeurs():
     """Les modules constructeurs des séries principales, indexés par nom de série."""
-    from . import (
-        composante_carbone,
-        cpf,
-        credits_budgetaires,
-        depenses_fiscales,
-        emplois,
-        exonerations_sociales,
-        indicateurs_performance,
-        recettes_fiscales,
-        recettes_sociales,
-    )
+    from . import chroniques, credits_budgetaires, depenses_fiscales, emplois, indicateurs_performance, recettes_fiscales
     return {
         emplois.SERIE: emplois,
         depenses_fiscales.SERIE: depenses_fiscales,
         indicateurs_performance.SERIE: indicateurs_performance,
         credits_budgetaires.SERIE: credits_budgetaires,
         recettes_fiscales.SERIE: recettes_fiscales,
-        exonerations_sociales.SERIE: exonerations_sociales,
-        recettes_sociales.SERIE: recettes_sociales,
-        composante_carbone.SERIE: composante_carbone,
-        cpf.SERIE: cpf,
+        **chroniques.flux(),
     }
 
 
@@ -345,16 +363,13 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     fiscales). Rend `(messages, anomalies)`."""
     if serie is not None and serie not in SERIES:
         raise ValueError(f"série inconnue : {serie} (connues : {', '.join(SERIES)})")
-    from . import composante_carbone as cc
-    from . import cpf as cpf_mod
+    from . import chroniques
     from . import credits_budgetaires as cb
     from . import depenses_fiscales as df
     from . import indicateurs as ind
     from . import indicateurs_performance as ip
     from . import emplois as em
-    from . import exonerations_sociales as es
     from . import recettes_fiscales as rf
-    from . import recettes_sociales as rs
 
     messages, anomalies = [], []
     ecarts_tabs = tableaux_en_ecart(cat, doc_dir)
@@ -364,6 +379,7 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
         eds = df.charger(cat, doc_dir, load_output)
         ref = referentiel(root, df.REFERENTIEL, df.LISTES)
         mesures, points, etats, anomalies = df.construire(eds, ref, cle_mission)
+        anomalies += codes_inconnus(df.SERIE, points)
         marquer_non_verifies(points, ecarts_tabs)
         sans_objet = df.reconnaitre(anomalies, ref)
         for e in eds:
@@ -385,6 +401,7 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
                             + ", ".join(" ".join(str(x) for x in k) for k in sans_objet))
         for nom_s, (ents, pts, an, meta) in aggr.items():
             marquer_non_verifies(pts, ecarts_tabs)
+            an = an + codes_inconnus(nom_s, pts)
             d = ind.ecrire(root, nom_s, ents, pts, meta)
             ouv = Counter(a["type"] for a in an if not a.get("reconnu"))
             messages.append(
@@ -400,11 +417,8 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     autres = [(ip, lambda e, r: ip.construire(e, r, nom, cle_mission)),
               (cb, lambda e, r: cb.construire(e, r, nom, cle_mission)),
               (rf, rf.construire),
-              (em, lambda e, r: em.construire(e, r, root)),  # après les crédits : leurs missions
-              (es, es.construire),
-              (rs, rs.construire),
-              (cc, cc.construire),
-              (cpf_mod, cpf_mod.construire)]
+              (em, lambda e, r: em.construire(e, r, root))]  # après les crédits : leurs missions
+    autres += [(f, f.construire) for f in chroniques.flux().values()]
     autres = [(m, fn) for m, fn in autres if serie is None or serie == m.SERIE]
     if not autres:
         return messages, anomalies
@@ -415,6 +429,7 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
             continue
         s_ref = referentiel(root, mod.REFERENTIEL, mod.LISTES)
         s_ents, s_pts, s_etats, s_an, s_meta = construire(s_eds, s_ref)
+        s_an += codes_inconnus(mod.SERIE, s_pts)
         marquer_non_verifies(s_pts, ecarts_tabs)
         s_sans = mod.reconnaitre(s_an, s_ref)
         s_out = mod.ecrire(root, s_ents, s_pts, s_etats, s_meta)

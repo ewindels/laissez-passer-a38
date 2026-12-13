@@ -138,6 +138,42 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
                 for fn in ("charger", "construire", "reconnaitre", "ecrire"):
                     self.assertTrue(callable(getattr(mod, fn, None)), f"{nom}.{fn} manquant")
 
+    def test_schemas_et_flux_n_emploient_que_le_catalogue(self):
+        import glob
+        import json
+        import os
+
+        from lpa38.series import chroniques
+        comp = series.composants()
+        alias = {a: n for n, c in comp.items() for a in c.get("alias", ())}
+        schemas = {}
+        for f in glob.glob(os.path.join(os.path.dirname(__file__), "..", "referentiels", "schemas", "*.json")):
+            with open(f) as fh:
+                s = json.load(fh)
+            schemas[s["famille"]] = s
+            for nom, typ, _ in s["champs"]:
+                with self.subTest(schema=s["famille"], champ=nom):
+                    self.assertIn(alias.get(nom, nom), comp)
+                    self.assertEqual(comp[alias.get(nom, nom)]["type"], typ)
+        codes = {n: c.get("codes") or {} for n, c in comp.items()}
+        for nom, spec in chroniques.FLUX.items():
+            with self.subTest(flux=nom):
+                self.assertLessEqual(set(spec["collections"]), set(schemas[nom]["collections"]))
+                self.assertLessEqual(set(spec["unites"]), set(codes["grandeur"]))
+                self.assertLessEqual(set(spec["unites"].values()), set(codes["unite"]))
+                for g, p in spec.get("cles", {}):
+                    self.assertIn(g, codes["grandeur"])
+                    self.assertTrue(p is None or p in codes["perimetre"])
+                for c in spec.get("sommes", ()):
+                    if c["dimension"] != "cle":
+                        self.assertLessEqual({c["total"], *c["parties"]}, set(codes[c["dimension"]]))
+        courts = {}
+        for cs in codes.values():
+            for code, c in cs.items():
+                if "court" in c:
+                    with self.subTest(code=code):
+                        self.assertEqual(courts.setdefault(code, c["court"]), c["court"])
+
     def test_anomalie_forme_commune(self):
         a = series.anomalie("recettes-fiscales", "rupture-intitule", "constat", cle="recette:ir", similarite=0.3)
         self.assertEqual(a["serie"], "recettes-fiscales")

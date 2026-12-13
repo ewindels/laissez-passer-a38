@@ -154,14 +154,14 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 
 | Série / brique | Où |
 | --- | --- |
-| CLI `series` et écriture commune (`ecrire`, `tableaux`, `cellule`, `referentiel`, `liens`, `reconnaitre`, `ruptures_intitule`, `ecarts_facteur`, `anomalie`, `editions_collection`, `constructeurs`, `construire_toutes`) | `__main__.py`, `series/__init__.py`, `depot.py`, `worker/index.js` |
+| CLI `series` et écriture commune (`ecrire`, `tableaux`, `cellule`, `referentiel`, `liens`, `reconnaitre`, `ruptures_intitule`, `ecarts_facteur`, `anomalie`, `editions_collection`, `constructeurs`, `construire_toutes`, `composants`, `codes_inconnus`) | `__main__.py`, `series/__init__.py`, `depot.py`, `worker/index.js` |
 | `depenses-fiscales` + référentiel | `series/depenses_fiscales.py`, `referentiels/entites/correspondances-depenses-fiscales.json` |
 | Indicateurs agrégés (`-par-impot`, `-par-mission`, `-par-fiabilite`, `-plus-couteuses`) + référentiel | `series/indicateurs.py`, `referentiels/entites/indicateurs-depenses-fiscales.json` |
 | `indicateurs-performance` + nomenclature et correspondances | `series/indicateurs_performance.py`, `referentiels/entites/nomenclature-budgetaire.json`, `referentiels/entites/correspondances-indicateurs-performance.json` |
 | `credits-budgetaires` + correspondances | `series/credits_budgetaires.py`, `referentiels/entites/correspondances-credits-budgetaires.json` |
 | `recettes-fiscales` + correspondances | `series/recettes_fiscales.py`, `referentiels/entites/correspondances-recettes-fiscales.json` |
-| `exonerations-sociales` + correspondances | `series/exonerations_sociales.py`, `referentiels/entites/correspondances-exonerations-sociales.json` |
-| `recettes-sociales` + correspondances | `series/recettes_sociales.py`, `referentiels/entites/correspondances-recettes-sociales.json` |
+| Chroniques (`exonerations-sociales`, `recettes-sociales`, `composante-carbone`, `cpf`) : un constructeur, un flux déclaré par série (`FLUX`) + correspondances | `series/chroniques.py`, `referentiels/entites/correspondances-<serie>.json` |
+| Catalogue des composants (codes et libellés courts ; contrôle `code-inconnu` : `composants`, `codes_inconnus`) | `referentiels/composants.json`, `series/__init__.py` |
 
 Une série se recalcule après toute reconstruction : `.venv/bin/python -m lpa38 build`, puis `.venv/bin/python -m lpa38 series --anomalies`.
 

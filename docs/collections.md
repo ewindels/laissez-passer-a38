@@ -244,6 +244,10 @@ Série globale pour toutes les collections PAP/RAP, alimentée par le schéma `e
 - **Référentiel** (s'il en faut un) : `referentiels/entites/emplois.json`, `ecarts_reconnus`.
 - **Contrôles** : `programme-introuvable`, `somme-categories` (somme des catégories = total imprimé, à une unité près par catégorie, rangées « dont » exclues).
 
+### Les chroniques : un constructeur pour quatre séries
+
+`exonerations-sociales`, `recettes-sociales`, `composante-carbone` et `cpf` ont la même structure : un montant par entité nommée, × `exercice`, `grandeur`, `nature`, `reference`. Elles sont construites par `lpa38/series/chroniques.py`, où chacune n'est qu'un flux déclaré (`FLUX`) : sa clé (modèle rempli par les dimensions et le slug du libellé, ou table par grandeur et périmètre), l'unité de chaque grandeur (conversion `Md€` → `M€`) et ses contrôles de somme (une dimension, un total, des parties, une portée tableau ou édition, une tolérance). Les contrôles `aberrant` / `revision-forte` et `rupture-intitule` valent pour toutes. Une cellule « - » donne un point `sans-objet` ; une cellule vide, une évolution en % ou des montants collés n'en donnent pas. Une nouvelle série de même structure est un flux de plus, pas un module.
+
 ### `exonerations-sociales`
 
 Alimentée par le schéma `exonerations-sociales` (`referentiels/schemas/exonerations-sociales.json`, collection `plfss/annexe-exonerations`, annexe 5 jusqu'en 2022, annexe 4 depuis 2024 ; éditions 2008–2027, années 2006–2027), en M€ en droits constatés.
@@ -260,7 +264,7 @@ Alimentée par le schéma `recettes-sociales` (`referentiels/schemas/recettes-so
 - **Clés** : `recette-sociale:<slug>` (total `recette-sociale:contributions-sociales-et-recettes-fiscales-brutes`, TVA nette, taxe sur les salaires, taxes sur les tabacs, taxes alcools et boissons, TSA, forfait social, C3S, CSA, CTA, TSCA…).
 - **Grandeurs et références** : `recette` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`realise` ou `prevision`).
 - **Référentiel** : `referentiels/entites/correspondances-recettes-sociales.json` (`renommages`, `ecarts_reconnus`).
-- **Contrôles** : `somme-recettes-sociales` (somme des lignes = total imprimé), `aberrant` / `revision-forte`, `rupture-intitule`.
+- **Contrôles** : `somme-recettes-sociales` (somme des lignes = total imprimé, à 1 M€ par ligne près, 2 au moins), `aberrant` / `revision-forte`, `rupture-intitule`. Les libellés du total, même tronqués, sont reliés à sa clé par des `renommages`.
 
 ### `composante-carbone`
 
