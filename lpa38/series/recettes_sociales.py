@@ -2,12 +2,12 @@
 aux organismes de sécurité sociale (en millions d'euros), d'un rapport de la Commission des comptes
 de la sécurité sociale (CCSS) à l'autre.
 
-Lue dans le tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés
-aux organismes de sécurité sociale (`ccss/comptes-securite-sociale`, section 1.4 « Les autres
-contributions, impôts et taxes », éditions 2020 à 2026, couvrant les années 2018 à 2027).
+Recalculée à partir des tableaux que le schéma `recettes-sociales` a nommés (`famille` dans
+`tableaux.jsonl`, `referentiels/schemas/recettes-sociales.json`, collection
+`ccss/comptes-securite-sociale`, éditions 2020 à 2026) et du référentiel
+`referentiels/entites/correspondances-recettes-sociales.json`.
 
-Clés : `recette-sociale:<slug>` (avec renommages suivis dans
-`referentiels/entites/correspondances-recettes-sociales.json`).
+Clés : `recette-sociale:<slug>`.
 
 Contrôles (`lpa38 series --anomalies`) :
 - `somme-recettes-sociales` : dans chaque édition et chaque année, la somme des lignes de détail
@@ -19,10 +19,9 @@ Contrôles (`lpa38 series --anomalies`) :
 
 import os
 import re
-import unicodedata
 from collections import defaultdict
 
-from .. import series
+from .. import schemas, series
 from ..parseur.texte import deux_montants_lus, parse_nombre, slug
 
 SERIE = "recettes-sociales"
@@ -31,153 +30,54 @@ REFERENTIEL = os.path.join("referentiels", "entites", "correspondances-recettes-
 LISTES = ("renommages", "ecarts_reconnus")
 
 CLE_TOTAL = "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes"
-_ANNEE = re.compile(r"(20\d{2})\s*(\(p\))?", re.I)
-_IGNORE_LIGNE = re.compile(r"^\s*(?:source|s\s+dss|s\s+dsssdepf)", re.I)
+ETATS = {None: "chiffre", "neant": "sans-objet", "nc": "non-chiffre", "nd": "non-disponible", "vide": "vide"}
 
 
-def _norm(s):
-    return "".join(c for c in unicodedata.normalize("NFKD", (s or "").lower()) if not unicodedata.combining(c))
-
-
-def _est_tableau_itaf(t):
-    """Vrai si `t` est le tableau de synthèse des contributions sociales (hors CSG), impôts et taxes
-    bruts affectés aux organismes de sécurité sociale (section 1.4, éditions 2020+)."""
-    lignes = t.get("lignes") or []
-    if len(lignes) < 10:
-        return False
-    nom = _norm((t.get("nom") or "") + " " + (t.get("legende") or ""))
-    if "affectataire" in nom:
-        return False
-    if "bruts affectes aux organismes de securite sociale" not in nom:
-        return False
-    debut = _norm(" ".join(" ".join(r[:1]) for r in lignes[:6]))
-    return "tabac" in debut and ("tva" in debut or "salaires" in debut)
-
-
-def _colonnes_annees(t):
-    """Repère la ligne d'en-tête et les colonnes d'années : `(index_depart_donnees, [(col_j, annee, est_prev)])`."""
-    cols = t.get("colonnes") or []
-    lignes = t.get("lignes") or []
-    if any(_ANNEE.search(c or "") for c in cols):
-        hdr, start = cols, 0
-    elif lignes and any(_ANNEE.search(c or "") for c in lignes[0]):
-        hdr, start = lignes[0], 1
-    else:
-        return None, []
-    out = []
-    for j, c in enumerate(hdr):
-        matches = _ANNEE.findall(c or "")
-        if len(matches) == 1:
-            yr, pflag = matches[0]
-            out.append((j, int(yr), bool(pflag)))
-        elif len(matches) > 1:
-            # Ex. CCSS 2022 : « 2019 2020 % » en colonne 1 couvre les colonnes 1 (2019) et 2 (2020)
-            for k, (yr, pflag) in enumerate(matches):
-                if j + k < len(hdr):
-                    out.append((j + k, int(yr), bool(pflag)))
-    return start, out
-
-
-def _valeur(brut):
-    """Lit une cellule numérique en M€ ; rejette les cellules à plusieurs montants ou évolutions."""
-    txt = " ".join((brut or "").split())
+def _valeur(t, i, j):
+    """Lit la cellule (i, j) en M€ via `schemas.cellule`, en écartant les évolutions ou montants collés."""
+    v, est, brut = schemas.cellule(t, i, j)
+    txt = " ".join(brut.split())
     if not txt:
-        return None, "vide"
+        return None, "vide", ""
     if txt in ("-", "–", "—"):
-        return None, "sans-objet"
+        return None, "sans-objet", txt
     if "%" in txt or "++" in txt or "--" in txt or deux_montants_lus(txt):
-        return None, "ignore"
-    # Rejette les cellules fusionnées du type « 18 - 0 » ou « 132 15 »
+        return None, "ignore", txt
     if re.search(r"\d\s+-\s*\d|\d\s*,\s*\d\s+\d", txt):
-        return None, "ignore"
-    # Nettoie un signe moins séparé par un espace (« - 23 » → « -23 »)
-    net = re.sub(r"^-\s+(\d)", r"-\1", txt)
-    v = parse_nombre(net)
+        return None, "ignore", txt
     if v is None:
-        return None, "autre"
+        net = re.sub(r"^-\s+(\d)", r"-\1", txt)
+        v = parse_nombre(net)
+        if v is None:
+            return None, ETATS.get(est, "autre"), txt
     r = round(v, 3)
-    return (int(r) if r == int(r) else r), "chiffre"
-
-
-def _nettoyer_libelle(lib):
-    """Nettoie un libellé imprimé (espaces, astérisque final)."""
-    lib = " ".join((lib or "").split())
-    return re.sub(r"\s*\*+$", "", lib).strip()
+    return (int(r) if r == int(r) else r), "chiffre", txt
 
 
 def charger(cat, doc_dir):
-    """Les éditions CCSS qui contiennent le tableau de synthèse des impôts et taxes affectés."""
+    """Les éditions CCSS dont au moins un tableau porte le schéma `recettes-sociales`."""
     def lire(entry, out):
-        tabs = series.tableaux(out, _est_tableau_itaf)
+        tabs = series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") == SERIE)
         return {"tableaux": tabs} if tabs else None
     return series.editions_collection(cat, doc_dir, COLLECTION, "tableaux.jsonl", lire)
 
 
-def _lire_tableau(t, ed_id, mil, resoudre, ent_map, points, etats, anomalies):
-    """Lit les lignes d'un tableau ITAF dans `points`, `etats`, `ent_map` et vérifie la somme."""
-    start, ycols = _colonnes_annees(t)
-    if not ycols:
-        return
-    lignes = t.get("lignes") or []
-    src = f"{ed_id}#{t['id']}"
-    totaux_col = {}
-    sommes_col = defaultdict(lambda: [0.0, 0])
-
-    for i in range(start, len(lignes)):
-        row = lignes[i]
-        if not row:
-            continue
-        lib_brut = _nettoyer_libelle(row[0])
-        if not lib_brut or _IGNORE_LIGNE.match(lib_brut):
-            continue
-        cle_brute = f"recette-sociale:{slug(lib_brut)}"
-        cle = CLE_TOTAL if "recettes-fiscales-brutes-tous-affectataires" in cle_brute else resoudre(cle_brute)
-        est_total = (cle == CLE_TOTAL)
-
-        ligne_pts = _lire_ligne(t, row, i, ycols, cle, ed_id, mil, src)
-        if not ligne_pts or all(p["etat"] != "chiffre" for p in ligne_pts):
-            continue
-        points.extend(ligne_pts)
-        for p in ligne_pts:
-            if p["etat"] == "chiffre" and p["valeur"] is not None:
-                if est_total:
-                    totaux_col[p["annee"]] = p["valeur"]
-                else:
-                    sommes_col[p["annee"]][0] += p["valeur"]
-                    sommes_col[p["annee"]][1] += 1
-        _enregistrer_entite(ent_map, etats, cle, lib_brut, "total" if est_total else "impot", ed_id, mil, src)
-
-    for annee, tot in sorted(totaux_col.items()):
-        somme, n_lignes = sommes_col.get(annee, (0.0, 0))
-        ecart = round(somme - tot, 3)
-        if abs(ecart) > max(2, n_lignes):
-            anomalies.append(series.anomalie(
-                SERIE, "somme-recettes-sociales",
-                f"Somme des {n_lignes} lignes ({somme:g} M€) ≠ total imprimé ({tot:g} M€) "
-                f"en {annee} (écart {ecart:+g} M€).",
-                edition=ed_id, millesime=mil, annee=annee, source=src, ecart=ecart,
-            ))
-
-
-def _lire_ligne(t, row, i, ycols, cle, ed_id, mil, src):
-    """Lit les cellules d'année d'une rangée `row` en liste de points."""
+def _lire_ligne(t, i, colonnes, cle, ed_id, mil, src):
+    """Lit les cellules nommées de la rangée `i` en liste de points."""
     out = []
-    for j, annee, est_prev in ycols:
-        if j >= len(row):
-            continue
-        val, etat = _valeur(row[j])
+    for j, cdims in colonnes:
+        val, etat, txt = _valeur(t, i, j)
         if etat in ("vide", "ignore"):
             continue
-        nature = "prevision" if (est_prev or annee >= mil) else "realisation"
         out.append({
             "cle": cle,
-            "annee": annee,
-            "grandeur": "recette",
-            "nature": nature,
-            "reference": "prevision" if nature == "prevision" else "realise",
+            "annee": cdims["exercice"],
+            "grandeur": cdims["grandeur"],
+            "nature": cdims["nature"],
+            "reference": cdims["reference"],
             "valeur": val,
             "etat": etat,
-            "brut": " ".join((row[j] or "").split()),
+            "brut": txt,
             "unite": "M€",
             "edition": ed_id,
             "millesime": mil,
@@ -207,6 +107,45 @@ def _enregistrer_entite(ent_map, etats, cle, lib_brut, niveau, ed_id, mil, src):
     ent["intitules"][lib_brut].add(mil)
     if mil >= ent["dernier"][0]:
         ent["dernier"] = (mil, lib_brut)
+
+
+def _lire_tableau(t, ed_id, mil, resoudre, ent_map, points, etats, anomalies):
+    """Lit les rangées nommées par le schéma `recettes-sociales` dans `t` et vérifie la somme."""
+    fam = t["famille"]
+    colonnes = fam["colonnes"]
+    src = f"{ed_id}#{t['id']}"
+    totaux_col = {}
+    sommes_col = defaultdict(lambda: [0.0, 0])
+
+    for i, rdims in fam["rangees"]:
+        lib_brut = rdims["libelle"]
+        cle_brute = f"recette-sociale:{slug(lib_brut)}"
+        cle = CLE_TOTAL if "recettes-fiscales-brutes-tous-affectataires" in cle_brute else resoudre(cle_brute)
+        est_total = (cle == CLE_TOTAL)
+
+        ligne_pts = _lire_ligne(t, i, colonnes, cle, ed_id, mil, src)
+        if not ligne_pts or all(p["etat"] != "chiffre" for p in ligne_pts):
+            continue
+        points.extend(ligne_pts)
+        for p in ligne_pts:
+            if p["etat"] == "chiffre" and p["valeur"] is not None:
+                if est_total:
+                    totaux_col[p["annee"]] = p["valeur"]
+                else:
+                    sommes_col[p["annee"]][0] += p["valeur"]
+                    sommes_col[p["annee"]][1] += 1
+        _enregistrer_entite(ent_map, etats, cle, lib_brut, "total" if est_total else "impot", ed_id, mil, src)
+
+    for annee, tot in sorted(totaux_col.items()):
+        somme, n_lignes = sommes_col.get(annee, (0.0, 0))
+        ecart = round(somme - tot, 3)
+        if abs(ecart) > max(2, n_lignes):
+            anomalies.append(series.anomalie(
+                SERIE, "somme-recettes-sociales",
+                f"Somme des {n_lignes} lignes ({somme:g} M€) ≠ total imprimé ({tot:g} M€) "
+                f"en {annee} (écart {ecart:+g} M€).",
+                edition=ed_id, millesime=mil, annee=annee, source=src, ecart=ecart,
+            ))
 
 
 def _finaliser(ent_map, points, anomalies):

@@ -138,12 +138,13 @@ def sauver_extraction(path, data, doc_id):
                 pass
 
 
-def empreinte_schemas(parseur, root):
-    """Empreinte SHA-256 des schémas de famille applicables à `parseur` sur le disque."""
+def empreinte_schemas(parseur, root, col=None):
+    """Empreinte SHA-256 des schémas de famille applicables à `parseur` ou `col` (et de leur lecteur Python)."""
     d = os.path.join(root, "referentiels", "schemas")
-    if not parseur or not os.path.isdir(d):
+    if (not parseur and not col) or not os.path.isdir(d):
         return ""
     h = hashlib.sha256()
+    lecteurs_vus = set()
     for fn in sorted(os.listdir(d)):
         if not fn.endswith(".json"):
             continue
@@ -154,8 +155,15 @@ def empreinte_schemas(parseur, root):
             data = json.loads(raw.decode("utf-8"))
         except (UnicodeDecodeError, json.JSONDecodeError):
             continue
-        if parseur in data.get("parseurs", ()):
+        if (parseur and parseur in data.get("parseurs", ())) or (col and col in data.get("collections", ())):
             h.update(fn.encode("utf-8") + b"\0" + raw + b"\0")
+            lecteur = collection.LECTEURS_SCHEMAS.get(data.get("famille"))
+            mod = sys.modules.get(getattr(lecteur, "__module__", "")) if lecteur else None
+            mfile = getattr(mod, "__file__", None)
+            if mfile and mfile not in lecteurs_vus:
+                lecteurs_vus.add(mfile)
+                with open(mfile, "rb") as mf:
+                    h.update(mfile.encode("utf-8") + b"\0" + mf.read() + b"\0")
     return h.hexdigest()
 
 
@@ -171,12 +179,13 @@ def empreinte_build(entry, root, memo=None):
         return None
     memo = {} if memo is None else memo
     nom = entry.get("parseur") or ""
-    if ("code", nom) not in memo:
+    col = entry.get("collection") or ""
+    if ("code", nom, col) not in memo:
         parser = collection.get(entry.get("parseur"))
-        memo[("code", nom)] = (empreinte_code(MODULES_PRODUCTION, parser),
-                               empreinte_code(MODULES_VERIFICATION, parser),
-                               empreinte_schemas(entry.get("parseur"), root))
-    code_prod, code_verif, schemas_sha = memo[("code", nom)]
+        memo[("code", nom, col)] = (empreinte_code(MODULES_PRODUCTION, parser),
+                                    empreinte_code(MODULES_VERIFICATION, parser),
+                                    empreinte_schemas(entry.get("parseur"), root, col))
+    code_prod, code_verif, schemas_sha = memo[("code", nom, col)]
     h = lambda d: hashlib.sha256(json.dumps(d, sort_keys=True, ensure_ascii=False).encode("utf-8")).hexdigest()
     production = h({
         "v": BUILD_EMPREINTE_VERSION,

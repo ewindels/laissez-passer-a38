@@ -45,8 +45,8 @@ def structurer_tableaux(blocks, records, warnings, entry, root, parser):
             t["bloc_legende"] = legende
     for bid, nom in schemas.noms(blocks).items():
         next(b for b in tables if b["id"] == bid)["tableau"]["nom"] = nom
-    for sch in schemas.du_parseur(entry.get("parseur"), root):
-        schemas.appliquer(sch, blocks, entry["id"], parseur=parser)
+    for sch in schemas.du_parseur(entry.get("parseur"), root, entry.get("collection")):
+        schemas.appliquer(sch, blocks, entry["id"], parseur=parser, lecteurs=collection.LECTEURS_SCHEMAS)
     if hasattr(parser, "enrichir_tableaux"):
         parser.enrichir_tableaux(blocks, entry)
     if hasattr(parser, "enregistrements"):

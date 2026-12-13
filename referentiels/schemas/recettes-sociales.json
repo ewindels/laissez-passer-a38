@@ -1,0 +1,43 @@
+{
+  "famille": "recettes-sociales",
+  "titre": "Contributions sociales et impôts affectés à la Sécurité sociale (CCSS)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/collection/social_schemas.py. Il décrit le tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (section 1.4 des rapports de la Commission des comptes de la sécurité sociale, éditions 2020 à aujourd'hui), en millions d'euros. Voir docs/format.md, section 7.",
+  "collections": ["ccss/comptes-securite-sociale"],
+  "auteur": "agent",
+  "date": "2026-12-13",
+  "source": [
+    "ccss-2020-comptes-securite-sociale#p057-t093",
+    "ccss-2022-comptes-securite-sociale#p057-t082",
+    "ccss-2024-comptes-securite-sociale#p048-t084",
+    "ccss-2025-comptes-securite-sociale#p059-t084",
+    "ccss-2026-comptes-securite-sociale#p063-t082"
+  ],
+  "unite": "M€",
+  "formes": [
+    {
+      "nom": "itaf",
+      "sens": "Tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (tous affectataires), en M€.",
+      "libelle": "libelle",
+      "colonnes": [
+        {"motif": "^%$", "ignore": true},
+        {"motif": "20\\d{2}.*\\(p\\)", "grandeur": "recette", "nature": "prevision", "reference": "prevision", "exercice": "requis"},
+        {"motif": "20\\d{2}", "grandeur": "recette", "nature": "realisation", "reference": "realise", "exercice": "requis"}
+      ]
+    }
+  ],
+  "champs": [
+    ["doc", "string", "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"],
+    ["tableau", "string", "identifiant du tableau dans le document"],
+    ["rangee", "integer", "rang de la rangée dans les lignes du tableau"],
+    ["colonne", "integer", "rang de la colonne"],
+    ["forme", "string", "la forme du tableau dans la famille : itaf"],
+    ["libelle", "string", "le libellé imprimé nettoyé de la contribution ou taxe affectée"],
+    ["grandeur", "string", "recette"],
+    ["exercice", "integer", "l'année du rendement, imprimée dans l'en-tête du tableau"],
+    ["nature", "string", "realisation ou prevision (colonnes marquées « (p) »)"],
+    ["reference", "string", "realise ou prevision"],
+    ["montant", "number", "le rendement brut en millions d'euros ; vide quand la cellule dit qu'il manque"],
+    ["etat", "string", "vide pour un montant ; sinon neant, nc, nd ou autre"],
+    ["unite", "string", "l'unité du montant (M€)"]
+  ]
+}

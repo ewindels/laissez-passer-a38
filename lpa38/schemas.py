@@ -34,11 +34,13 @@ def charger(nom, root):
     return _CACHE[p]
 
 
-def du_parseur(parseur, root):
-    """Les schémas qui s'appliquent aux documents du parseur de collection `parseur`, par nom."""
+def du_parseur(parseur, root, collection=None):
+    """Les schémas qui s'appliquent aux documents du parseur `parseur` ou de la collection `collection`, par nom."""
     d = os.path.join(root, REPERTOIRE)
-    noms = sorted(f[:-5] for f in os.listdir(d) if f.endswith(".json")) if parseur and os.path.isdir(d) else []
-    return [s for s in (charger(n, root) for n in noms) if parseur in s.get("parseurs", ())]
+    noms = sorted(f[:-5] for f in os.listdir(d) if f.endswith(".json")) if (parseur or collection) and os.path.isdir(d) else []
+    return [s for s in (charger(n, root) for n in noms)
+            if (parseur and parseur in s.get("parseurs", ()))
+            or (collection and collection in s.get("collections", ()))]
 
 
 def libelle(s):
@@ -239,12 +241,12 @@ def lire_libelles(schema, forme, t, doc):
             "colonnes": sorted(colonnes.items()), "ecarts": []}
 
 
-def appliquer(schema, blocks, doc_id, parseur=None):
+def appliquer(schema, blocks, doc_id, parseur=None, lecteurs=None):
     """Applique le schéma aux tableaux du document : `famille` sur chaque tableau qu'il lit. Si `parseur`
-    déclare un lecteur dédié dans `LECTEURS_SCHEMAS` pour `schema["famille"]`, lui délègue la lecture. Rend
-    les blocs nommés, dans l'ordre du document."""
-    lecteurs = getattr(parseur, "LECTEURS_SCHEMAS", None) or {}
-    lecteur = lecteurs.get(schema["famille"])
+    (ou `lecteurs`) déclare un lecteur dédié dans `LECTEURS_SCHEMAS` pour `schema["famille"]`, lui délègue
+    la lecture. Rend les blocs nommés, dans l'ordre du document."""
+    lect = getattr(parseur, "LECTEURS_SCHEMAS", None) or lecteurs or {}
+    lecteur = lect.get(schema["famille"])
     if lecteur is not None:
         return lecteur(schema, blocks, doc_id)
     annee = ANNEE.search(doc_id)

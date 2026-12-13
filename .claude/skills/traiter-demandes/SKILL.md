@@ -28,7 +28,7 @@ Pour chaque issue retenue, lance un sous-agent neuf (`inherit`, dans le dépôt 
 - **Selon le label** :
   - **`demande-document`** : suivre `.claude/skills/nouveau-document/SKILL.md`. Si un site bloque le téléchargement (voir `AGENTS.md`, « Sources bloquées »), ne pas fermer l'issue : commenter (`./scripts/gh-a38.sh issue comment <n> --body "..."`) avec le titre exact, l'URL officielle et le chemin cible dans `archive/`, et renvoyer `bloque-telechargement`.
   - **`anomalie`** : lire `docs/parseur.md` (ou le référentiel concerné), corriger, reconstruire, relire `lpa38 diff-corpus` et recalculer `lpa38 series --anomalies`.
-  - **`demande-collection`** (si demandée explicitement) : suivre `nouveau-document` par collection.
+  - **`demande-collection`** (si demandée explicitement) : suivre `nouveau-document` par collection. Si l'issue demande aussi la création d'une série alimentée par des tableaux, créer d'abord un schéma de famille dans `referentiels/schemas/` (ciblé par `parseurs` ou `collections`, avec lecteur dans `lpa38/collection/` si nécessaire), reconstruire la collection pour produire `famille` et `<famille>.parquet`, puis brancher la série sur `t["famille"]` (ne pas lire les tableaux bruts directement dans `lpa38/series/`).
 - **Commiter** sur `master` sans pousser (`AGENTS.md`).
 - **Mettre à jour l'issue** :
   - **Réglée** : `./scripts/gh-a38.sh issue close <n> --reason completed --comment "Fait : \`<doc-id ou correctif>\` (statut \`<statut>\`, commit <sha>)."`

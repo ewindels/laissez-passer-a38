@@ -25,7 +25,7 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `cour-des-comptes/neb-defense` | générique | 4 (2022–2025) | — | — | — |
 | `cour-des-comptes/neb-recherche` | générique | 4 (2022–2025) | — | — | — |
 
-## 2. Les 8 schémas de famille (`referentiels/schemas/`)
+## 2. Les 10 schémas de famille (`referentiels/schemas/`)
 
 ### `credits-par-action` (PAP et RAP)
 
@@ -79,6 +79,18 @@ Quatre formes lues **par libellé** avec rangées assemblées (grandeur `recette
 | `synthese-md` (depuis PLF 2020) | « Md€ » en tête, « Exécution » / « Révisé » / « PLF », rangée « Recettes fiscales nettes » | `libelle`, `categorie` (`net`, `non-fiscal`, `autre`) | Exécution N-2, LFI/LFR/Révisé N-1, PLF N ; `unite` en tête |
 | `sous-tableau` (depuis PLF 2019) | « En Md€ » ou « en M€ » en tête, « Exécution » et « Prévision » | `libelle`, `categorie` par libellé (brut, net, remboursements) | Exécution N-2, Prévision N-1 (`revise`), Prévision N (`plf`) |
 | `ligne` (PLF 2006–2022) | unité « milliers », rangée de code `1xxx` | `code`, `libelle`, `intitule`, `groupe`, `categorie: "brut"` | comme `synthese` |
+
+### `exonerations-sociales` (PLFSS Annexe 4 / 5)
+
+Ciblé par collection (`"collections": ["plfss/annexe-exonerations"]`) et lu par `lpa38/collection/social_schemas.py` (`lire_exonerations`). Trois formes en `M€` (droits constatés), grandeur `cout` :
+
+- **`robss`** : tableaux pluriannuels (ou avant/après mesures PLFSS 2027) sur le champ ROBSS (`perimetre: "robss"`).
+- **`hors-robss`** : tableaux pluriannuels sur le champ hors-ROBSS (FNAL, Unédic, Agirc-Arrco ; `perimetre: "hors-robss"`).
+- **`asso`** : tableaux de répartition par champ pour une année (`Total ASSO`, `Total ROBSS`, `Total Hors ROBSS`).
+
+### `recettes-sociales` (CCSS, section 1.4)
+
+Ciblé par collection (`"collections": ["ccss/comptes-securite-sociale"]`) et lu par `lpa38/collection/social_schemas.py` (`lire_recettes`). Une forme (`itaf`, grandeur `recette`, en `M€`) : tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (tous affectataires, éditions 2020–2026).
 
 ## 3. Les 3 types d'enregistrements (`enregistrements.jsonl`)
 
@@ -222,7 +234,7 @@ Série globale pour toutes les collections PAP/RAP, alimentée par le schéma `e
 
 ### `exonerations-sociales`
 
-Alimentée par les tableaux de synthèse pluriannuelle et de répartition par champ de la collection `plfss/annexe-exonerations` (annexe 5 jusqu'en 2022, annexe 4 depuis 2024 ; éditions 2008–2027, années 2006–2027), en M€ en droits constatés.
+Alimentée par le schéma `exonerations-sociales` (`referentiels/schemas/exonerations-sociales.json`, collection `plfss/annexe-exonerations`, annexe 5 jusqu'en 2022, annexe 4 depuis 2024 ; éditions 2008–2027, années 2006–2027), en M€ en droits constatés.
 
 - **Clés** : `exoneration:<perimetre>:<slug>` où `<perimetre>` vaut `robss` (régimes obligatoires de base, 2006–2027), `hors-robss` (FNAL, Unédic, Agirc-Arrco, depuis 2018) ou `asso` (Total ASSO = ROBSS + hors ROBSS, depuis 2020).
 - **Grandeurs et références** : `cout` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`constate`, `tendanciel`, `plfss`).
@@ -231,7 +243,7 @@ Alimentée par les tableaux de synthèse pluriannuelle et de répartition par ch
 
 ### `recettes-sociales`
 
-Alimentée par le tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale de la collection `ccss/comptes-securite-sociale` (section 1.4, éditions 2020–2026, années 2018–2027), en M€.
+Alimentée par le schéma `recettes-sociales` (`referentiels/schemas/recettes-sociales.json`, collection `ccss/comptes-securite-sociale`, section 1.4, éditions 2020–2026, années 2018–2027), en M€.
 
 - **Clés** : `recette-sociale:<slug>` (total `recette-sociale:contributions-sociales-et-recettes-fiscales-brutes`, TVA nette, taxe sur les salaires, taxes sur les tabacs, taxes alcools et boissons, TSA, forfait social, C3S, CSA, CTA, TSCA…).
 - **Grandeurs et références** : `recette` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`realise` ou `prevision`).

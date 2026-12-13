@@ -19,7 +19,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | `.claude/agents/metteur-au-point.md` | Sous-agent qui règle un défaut précis (correction ou règle du parseur) jusqu'aux seuils. |
 | `catalogue.json` | Les documents du corpus et leur provenance (dont `"repere": true` pour le jeu repère : le plus petit jeu où agit chaque règle du parseur). |
 | `etat-corpus.jsonl` | Résumé versionné du corpus publié : une ligne par document et par série (statut, avertissements, SHA-256). |
-| `referentiels/schemas/` | Les 8 schémas de famille déclaratifs (JSON) appliqués aux tableaux lors du build. |
+| `referentiels/schemas/` | Les 10 schémas de famille déclaratifs (JSON) appliqués aux tableaux lors du build (ciblés par `parseurs` ou `collections`). Toute série alimentée par des tableaux passe par un schéma de famille (étiquetage `famille` + `.parquet`), jamais par une lecture directe de tableaux bruts dans `lpa38/series/`. |
 | `referentiels/entites/` | Les 6 référentiels écrits à la main (nomenclature budgétaire, renommages, renumérotations, écarts reconnus). |
 | `series/<serie>/` | Les 9 séries suivies d'une édition à l'autre, recalculées par `lpa38 series`. |
 | `signalements/<doc-id>.jsonl` | Ce qu'aucun autre fichier ne garde : `defaut`, `source` (ou écart reconnu), `question`. `lpa38 signalements` les regroupe. |
