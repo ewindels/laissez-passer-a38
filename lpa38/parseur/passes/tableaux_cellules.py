@@ -4,11 +4,11 @@ Chaque passe prend une `Grille` et modifie `g.rows` en place (ou met `g.stop = T
 remplace la suite du pipeline).
 """
 
-from ..geometrie import cell_columns, column_separators, mid_x, mid_y, vertical_at
+from ..geometrie import cell_columns, column_separators, mid_x, mid_y, split_line_by_cols, vertical_at
 from ..modele import Cellule
 from ..pipeline import compte
 from ..tableaux import is_value
-from ..texte import clean_cell, join_lines
+from ..texte import clean_cell, deux_montants_lus, join_lines
 
 AMOUNT_MIN_GAP = 30.0  # au moins, entre le bord gauche de la cellule et un montant aligné à droite
 
@@ -263,6 +263,36 @@ def merge_ghost_columns(t, rows, segments):
                 nr.append(r[k])
                 k += 1
         out.append(nr)
+    return out
+
+
+def may_split_line(l):
+    # pas un montant seul : texte, double espace, ou montants lus comme un seul nombre (`deux_montants_lus`)
+    return not is_value(t := clean_cell(l["text"])) or "  " in l["text"].strip() or deux_montants_lus(t)
+
+
+def montants_colles(page, lines, cols, pres):
+    """Coupe une ligne qui franchit une séparation avant le découpage en rangées : aux colonnes si elle n'est faite
+    que de montants (lus comme un seul nombre, `deux_montants_lus`, ou à la suite) ; aux filets verticaux de la
+    bande (`pres`) si elle porte un montant (pas un taux) et un libellé de part et d'autre d'un filet."""
+    out = []
+    for l in lines:
+        b = l["bbox"]
+        txt = clean_cell(l["text"])
+        if page is not None and any(b[0] + 1 < x < b[2] - 1 for x in cols[1:-1]) \
+                and (deux_montants_lus(txt) or not is_value(txt)):
+            pieces = split_line_by_cols(page, l, cols)
+            if len(pieces) >= 2 and all(is_value(clean_cell(p["text"])) for p in pieces):
+                compte("montants-colles-coupes")
+                out += pieces
+                continue
+            if pres and any(b[0] + 1 < x < b[2] - 1 for x in pres):
+                pieces = split_line_by_cols(page, l, [cols[0]] + list(pres) + [cols[-1]], tol=0.0)
+                if len(pieces) >= 2 and any(is_value(t := clean_cell(p["text"])) and "%" not in t for p in pieces):
+                    compte("montant-et-libelle-coupes")
+                    out += pieces
+                    continue
+        out.append(l)
     return out
 
 
