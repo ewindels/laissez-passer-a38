@@ -11,7 +11,8 @@
       "codes": {
         "protection-sociale": {"sens": "sécurité sociale : exonérations, recettes affectées"},
         "environnement": {"sens": "fiscalité environnementale (Budget vert)"},
-        "formation-professionnelle": {"sens": "formation professionnelle et apprentissage"}
+        "formation-professionnelle": {"sens": "formation professionnelle et apprentissage"},
+        "operateurs-de-l-etat": {"sens": "opérateurs de l'État (Jaune opérateurs)"}
       }},
     "forme": {"role": "attribut", "type": "string", "sens": "la forme du tableau dans sa famille (la mise en page reconnue)"},
     "ligne": {"role": "attribut", "type": "integer", "sens": "le rang de la ligne dans la rangée, à partir de 1 (une rangée sur plusieurs lignes)"},
@@ -36,7 +37,8 @@
         "action": {"sens": "action d'un programme"},
         "sous_action": {"sens": "sous-action d'une action"},
         "total": {"sens": "ligne de total d'un tableau"},
-        "impot": {"sens": "ligne de détail (un impôt ou une taxe)"}
+        "impot": {"sens": "ligne de détail (un impôt ou une taxe)"},
+        "operateur": {"sens": "ligne de détail (un opérateur de l'État)"}
       }},
     "titre": {"role": "dimension", "type": "string", "sens": "le titre de la dépense (Fiscal Data Package : economic)",
       "codes": {

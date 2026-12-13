@@ -1,0 +1,43 @@
+{
+  "description": "Correspondances de la série taxes-affectees-operateurs : renommages (libellé abrégé ou graphie d'un même opérateur, total imprimé sous plusieurs libellés ; la Société du Grand Paris devenue Société des grands projets en 2024) et écarts reconnus.",
+  "renommages": [
+    {
+      "de": "taxe-affectee-operateur:agrasc",
+      "vers": "taxe-affectee-operateur:agrasc-agence-de-gestion-et-de-recouvrement-des-avoirs-saisis-et-confisques"
+    },
+    {
+      "de": "taxe-affectee-operateur:france-agrimer",
+      "vers": "taxe-affectee-operateur:franceagrimer"
+    },
+    {
+      "de": "taxe-affectee-operateur:sgp-societe-du-grand-paris",
+      "vers": "taxe-affectee-operateur:sgp-societe-des-grands-projets"
+    },
+    {
+      "de": "taxe-affectee-operateur:total-des-taxes-affectees-aux-operateurs",
+      "vers": "taxe-affectee-operateur:total"
+    },
+    {
+      "de": "taxe-affectee-operateur:total-general",
+      "vers": "taxe-affectee-operateur:total"
+    },
+    {
+      "de": "taxe-affectee-operateur:total-general-en-euros",
+      "vers": "taxe-affectee-operateur:total"
+    }
+  ],
+  "ecarts_reconnus": [
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee-operateur:agrasc-agence-de-gestion-et-de-recouvrement-des-avoirs-saisis-et-confisques",
+      "source": "plf-2022-jaune-operateurs#p061-t274",
+      "pourquoi": "Sigle seul (« AGRASC ») aux PLF 2022 et 2023, nom complet avant et après : même opérateur."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee-operateur:total",
+      "source": "plf-2021-jaune-operateurs#p064-t233",
+      "pourquoi": "Le total du tableau s'intitule « Total des taxes affectées aux opérateurs » (2019), « Total » (2021), « Total général » (depuis 2022)."
+    }
+  ]
+}

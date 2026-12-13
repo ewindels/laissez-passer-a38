@@ -46,11 +46,10 @@ SERIES = (
     "credits-budgetaires",
     "recettes-fiscales",
     "emplois",
-    "exonerations-sociales",
-    "recettes-sociales",
-    "composante-carbone",
-    "cpf",
 )
+# Les chroniques : les lecteurs du schéma `montants` qui déclarent leur série (`series/chroniques.py`).
+with open(os.path.join(os.path.dirname(__file__), "..", "..", "referentiels", "schemas", "montants.json")) as _f:
+    SERIES += tuple(lc["nom"] for lc in json.load(_f)["lecteurs"] if "serie" in lc)
 
 
 _COMPOSANTS = []

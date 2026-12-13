@@ -41,10 +41,6 @@ DIMENSIONS = {
     "depenses-fiscales": ("grandeur", "nature", "categorie"),
     "recettes-fiscales": ("nature", "reference"),
     "emplois": ("grandeur", "nature", "reference"),
-    "exonerations-sociales": ("nature", "reference"),
-    "recettes-sociales": ("nature",),
-    "composante-carbone": ("nature",),
-    "cpf": ("grandeur", "nature", "reference"),
 }
 DIMENSIONS_DEFAUT = ("grandeur", "nature")
 MOTS = mots()  # le libellé court de chaque code, depuis le catalogue des composants
@@ -168,6 +164,13 @@ def _valeur(p):
     if isinstance(v, int):
         return f"{v:,}".replace(",", " ") + suffixe
     return (str(v).replace(".", ",") if v is not None else (p.get("brut") or "")) + suffixe
+
+
+def _resume_chronique(serie):
+    """Les colonnes du résumé d'une chronique (`resume` de sa section `serie` dans le schéma `montants`)."""
+    from .chroniques import flux
+    f = flux().get(serie)
+    return tuple(f.spec.get("resume", ())) if f else ()
 
 
 def _colonne(p, dims):
@@ -315,7 +318,7 @@ def resume(serie, e, points):
         lignes += _tableau_credits(points)
         return "\n".join(lignes) + "\n\n"
     lignes += [f"- Tous les points, avec la cellule de chaque valeur : `{url_json}`", ""]
-    dims = DIMENSIONS.get(serie, DIMENSIONS_DEFAUT)
+    dims = DIMENSIONS.get(serie) or _resume_chronique(serie) or DIMENSIONS_DEFAUT
     groupes = defaultdict(list)
     for p in points:
         if p.get("titre"):

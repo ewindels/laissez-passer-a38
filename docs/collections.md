@@ -89,9 +89,12 @@ Un seul schéma pour tous les tableaux de même structure (une rangée par entit
 | `exonerations-sociales` | `protection-sociale` | `plfss/annexe-exonerations` | `robss`, `hors-robss` (tableaux pluriannuels ou avant/après mesures, par champ), `asso` (répartition par champ pour une année : Total ASSO, ROBSS, hors ROBSS) ; grandeur `cout`, `M€` en droits constatés | `social_schemas.lire_exonerations` |
 | `recettes-sociales` | `protection-sociale` | `ccss/comptes-securite-sociale` | `itaf` : synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés (section 1.4, éditions 2020–2026) ; grandeur `recette`, `M€` | `social_schemas.lire_recettes` |
 | `composante-carbone` | `environnement` | `plf/jaune-budget-vert`, `plf/divers` | `chronique-recettes` : recettes fiscales nettes de la composante carbone depuis 2014 (`reference` `constate` ou `provisoire` selon la note de bas de tableau) ; grandeur `recette`, `Md€` | `budget_vert_schemas.lire_composante_carbone` |
+| `taxes-affectees-operateurs` | `operateurs-de-l-etat` | `plf/jaune-operateurs` | `ta-operateurs` (Opérateurs \| Prévision N-1 \| Prévision PLF N, en euros, PLF 2022–2027 ; « PLF 26 » sans année à quatre chiffres : exercice N), `ta-operateurs-mission` (avec mission et programme, M€, PLF 2021), `ta-affectataires` (perçu N-2, à percevoir N-1 et N, M€, PLF 2019) ; grandeur `recette` | déclaratif |
 | `cpf` | `formation-professionnelle` | `plf/jaune-formation-professionnelle`, `caisse-des-depots/rapport-cpf`, `senat/divers`, `cour-des-comptes/divers`, `france-competences/divers` | `budget-france-competences` (emplois de France compétences consacrés au CPF, `M€`), `depenses-cdc` (dépenses constatées et prévues par la CDC, `Md€`), `entrees-cpf` (entrées en formation : ensemble, demandeurs d'emploi, actifs occupés) | `cpf_schemas.lire_cpf` |
 
-Un nouveau thème de même structure est un lecteur de plus (et un flux de `series/chroniques.py` s'il fait une série), pas un schéma.
+Un lecteur **déclaratif** n'a pas de Python : ses formes (`reconnaitre`, `colonnes`, `libelle`, `selon_exercice`…) sont lues par `schemas.appliquer`, comme celles d'un schéma simple (`montants.py` l'appelle sur les seules formes du lecteur). Un lecteur Python ne sert qu'aux mises en page que les motifs ne savent pas lire.
+
+Un lecteur qui fait une série porte sa section **`serie`** : `cle` (modèle) ou `cles` (par grandeur et périmètre), `unites` (conversion `Md€`/`€` → `M€`), `attributs` de l'entité, `sommes`, `resume` (colonnes de la vue `resume`), `meta`. `series/chroniques.py` les construit toutes ; `lpa38 series` les connaît par le schéma. Un nouveau thème de même structure est un lecteur de plus, en JSON, pas un schéma ni un module.
 
 ## 3. Les 3 types d'enregistrements (`enregistrements.jsonl`)
 
@@ -165,7 +168,7 @@ Tiré des blocs après corrections par `evaluations-prealables@2010` (`lpa38/col
 
 Tiré des blocs après corrections par `voies-et-moyens-t1@2006` (`lpa38/collection/vm_t1.py`) lorsqu'aucun tableau `ligne` n'est présent : chaque sous-section « `<Intitulé>` (ligne `XXXX`) » donne un enregistrement `numero: "ligne:XXXX"` (deux pour une double ligne `1705-1706`) avec son `groupe` et les trois montants en M€ de ses parties (`execution` N-2, `revise` N-1, `plf` N). Le contrôle `ordre-lecture` vérifie qu'au moins un tableau récapitulatif est lu.
 
-## 4. Les 13 séries et leurs référentiels (`series/`, `referentiels/entites/`)
+## 4. Les 14 séries et leurs référentiels (`series/`, `referentiels/entites/`)
 
 ### `depenses-fiscales`
 
@@ -262,6 +265,15 @@ Alimentée par le lecteur `composante-carbone` du schéma `montants` (`referenti
 - **Clé** : `composante-carbone:recettes-nettes`.
 - **Grandeur et références** : `recette` (`Md€`), `nature` (`realisation`), `reference` (`constate` ou `provisoire` selon la note de bas de tableau).
 - **Contrôles** : `aberrant` / `revision-forte`.
+
+### `taxes-affectees-operateurs`
+
+Alimentée par le lecteur déclaratif `taxes-affectees-operateurs` du schéma `montants` (collection `plf/jaune-operateurs`, PLF 2019 et 2021–2027 ; le tableau du PLF 2020 n'a pas d'en-tête lisible), en M€ (les montants en euros des PLF 2022 et suivants sont convertis).
+
+- **Clés** : `taxe-affectee-operateur:<slug>` (un opérateur : AFITF, agences de l'eau, ANAH, CNC, France compétences, SGP…) et `taxe-affectee-operateur:total`.
+- **Grandeurs et références** : `recette`, `nature` `prevision` (`reference` `lfi` pour N-1, `plf` pour N) ou `realisation` (`constate`, montant perçu en N-2 au PLF 2019).
+- **Référentiel** : `referentiels/entites/correspondances-taxes-affectees-operateurs.json` (`renommages` : sigle seul ou graphie d'un même opérateur, total sous trois libellés, Société du Grand Paris devenue Société des grands projets ; `ecarts_reconnus`).
+- **Contrôles** : `somme-taxes-affectees` (somme des opérateurs = total imprimé), `aberrant` / `revision-forte`, `rupture-intitule`.
 
 ### `cpf`
 

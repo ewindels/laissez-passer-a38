@@ -149,7 +149,7 @@ def empreinte_schemas(parseur, root, col=None):
         h.update(json.dumps(s, sort_keys=True, ensure_ascii=False).encode("utf-8") + b"\0")
         lecteur = collection.LECTEURS_SCHEMAS.get(s.get("famille"))
         delegues = getattr(sys.modules.get(getattr(lecteur, "__module__", "")), "LECTEURS", {})
-        for fn in [lecteur] + [delegues[lc["nom"]] for lc in s.get("lecteurs", ())]:
+        for fn in [lecteur] + [delegues.get(lc["nom"]) for lc in s.get("lecteurs", ())]:  # None : lecteur déclaratif
             mfile = getattr(sys.modules.get(getattr(fn, "__module__", "")), "__file__", None)
             if mfile and mfile not in fichiers:
                 fichiers.append(mfile)

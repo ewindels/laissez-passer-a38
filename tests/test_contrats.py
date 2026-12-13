@@ -17,7 +17,7 @@ from lpa38.parseur.texte import (
     parse_nombre,
     slug,
 )
-from lpa38.series import credits_budgetaires
+from lpa38.series import chroniques, credits_budgetaires
 
 
 class TestTexteEtNombres(unittest.TestCase):
@@ -125,10 +125,7 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
             "credits-budgetaires",
             "recettes-fiscales",
             "emplois",
-            "exonerations-sociales",
-            "recettes-sociales",
-            "composante-carbone",
-            "cpf",
+            *chroniques.flux(),
         })
         for nom, mod in constrs.items():
             with self.subTest(serie=nom):
@@ -143,7 +140,6 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
         import json
         import os
 
-        from lpa38.series import chroniques
         comp = series.composants()
         alias = {a: n for n, c in comp.items() for a in c.get("alias", ())}
         schemas = {}
@@ -164,14 +160,15 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
                     self.assertEqual(len(formes), len(set(formes)))
                     self.assertLessEqual({lc["domaine"] for lc in s["lecteurs"]}, set(comp["domaine"]["codes"]))
         codes = {n: c.get("codes") or {} for n, c in comp.items()}
-        for nom, spec in chroniques.FLUX.items():
+        for nom, f in chroniques.flux().items():
+            spec = f.spec
             with self.subTest(flux=nom):
-                self.assertIn(nom, {lc["nom"] for lc in schemas[chroniques.SCHEMA]["lecteurs"]})
+                self.assertLessEqual(set(spec.get("resume", ())), set(comp))
                 self.assertLessEqual(set(spec["unites"]), set(codes["grandeur"]))
                 self.assertLessEqual(set(spec["unites"].values()), set(codes["unite"]))
-                for g, p in spec.get("cles", {}):
-                    self.assertIn(g, codes["grandeur"])
-                    self.assertTrue(p is None or p in codes["perimetre"])
+                for c in spec.get("cles", ()):
+                    self.assertIn(c["grandeur"], codes["grandeur"])
+                    self.assertTrue(c["perimetre"] is None or c["perimetre"] in codes["perimetre"])
                 for c in spec.get("sommes", ()):
                     if c["dimension"] != "cle":
                         self.assertLessEqual({c["total"], *c["parties"]}, set(codes[c["dimension"]]))

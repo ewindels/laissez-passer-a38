@@ -11,7 +11,8 @@
     "caisse-des-depots/rapport-cpf",
     "senat/divers",
     "cour-des-comptes/divers",
-    "france-competences/divers"
+    "france-competences/divers",
+    "plf/jaune-operateurs"
   ],
   "auteur": "agent",
   "date": "2026-12-13",
@@ -145,7 +146,50 @@
             }
           ]
         }
-      ]
+      ],
+      "serie": {
+        "cle": "exoneration:{perimetre}:{slug}",
+        "unites": {
+          "cout": "M€"
+        },
+        "attributs": {
+          "perimetre": "perimetre"
+        },
+        "recoller_milliers": true,
+        "sommes": [
+          {
+            "type": "coherence-perimetres",
+            "dimension": "perimetre",
+            "total": "asso",
+            "parties": [
+              "robss",
+              "hors-robss"
+            ],
+            "portee": "edition",
+            "min": 5
+          }
+        ],
+        "resume": [
+          "nature",
+          "reference"
+        ],
+        "meta": {
+          "description": "Coût annuel des allègements généraux de cotisations sociales et des exonérations ciblées (en millions d'euros, en droits constatés), lu dans l'annexe exonérations du projet de loi de financement de la sécurité sociale (annexe 5 jusqu'en 2022, annexe 4 depuis 2024).",
+          "cle": "exoneration:<perimetre>:<slug>",
+          "perimetres": {
+            "robss": "Régimes obligatoires de base de sécurité sociale",
+            "hors-robss": "FNAL, Unédic et retraites complémentaires Agirc-Arrco",
+            "asso": "Ensemble des administrations de sécurité sociale (Total ASSO = ROBSS + hors ROBSS)"
+          },
+          "grandeurs": {
+            "cout": "Coût des exonérations en millions d'euros en droits constatés"
+          },
+          "natures": {
+            "realisation": "Montant constaté",
+            "prevision": "Montant prévisionnel (tendanciel ou après mesures PLFSS)"
+          }
+        }
+      }
     },
     {
       "nom": "recettes-sociales",
@@ -189,7 +233,46 @@
             }
           ]
         }
-      ]
+      ],
+      "serie": {
+        "cle": "recette-sociale:{slug}",
+        "unites": {
+          "recette": "M€"
+        },
+        "attributs": {
+          "niveau": {
+            "valeurs": {
+              "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes": "total"
+            },
+            "defaut": "impot"
+          }
+        },
+        "sommes": [
+          {
+            "type": "somme-recettes-sociales",
+            "dimension": "cle",
+            "total": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes",
+            "parties": null,
+            "portee": "tableau",
+            "min": 2,
+            "par_partie": 1
+          }
+        ],
+        "resume": [
+          "nature"
+        ],
+        "meta": {
+          "description": "Contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale (TVA nette, taxe sur les salaires, taxes sur les tabacs, taxes sur les alcools et boissons, TSA, forfait social, C3S…), lus dans les rapports annuels de la Commission des comptes de la sécurité sociale (CCSS).",
+          "cle": "recette-sociale:<slug>",
+          "grandeurs": {
+            "recette": "Rendement brut affecté aux organismes de sécurité sociale, en millions d'euros"
+          },
+          "natures": {
+            "realisation": "Montant constaté (colonnes sans mention « (p) »)",
+            "prevision": "Montant prévisionnel (colonnes marquées « (p) »)"
+          }
+        }
+      }
     },
     {
       "nom": "composante-carbone",
@@ -220,7 +303,33 @@
             }
           ]
         }
-      ]
+      ],
+      "serie": {
+        "cles": [
+          {
+            "grandeur": "recette",
+            "perimetre": null,
+            "cle": "composante-carbone:recettes-nettes",
+            "intitule": "Recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies"
+          }
+        ],
+        "unites": {
+          "recette": "Md€"
+        },
+        "resume": [
+          "nature"
+        ],
+        "meta": {
+          "description": "Chronique annuelle des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies (depuis 2014), lue dans les rapports sur l'impact environnemental du budget de l'État (Budget vert, source CGDD modèle Elfe).",
+          "cle": "composante-carbone:recettes-nettes",
+          "grandeurs": {
+            "recette": "Recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies, en milliards d'euros"
+          },
+          "natures": {
+            "realisation": "Montant constaté ou provisoire (selon la note de bas de tableau)"
+          }
+        }
+      }
     },
     {
       "nom": "cpf",
@@ -297,7 +406,215 @@
             }
           ]
         }
-      ]
+      ],
+      "serie": {
+        "cles": [
+          {
+            "grandeur": "depense",
+            "perimetre": "france-competences",
+            "cle": "cpf:depenses-france-competences",
+            "intitule": "Dépenses du CPF financées par France compétences"
+          },
+          {
+            "grandeur": "depense",
+            "perimetre": "cdc",
+            "cle": "cpf:depenses-cdc",
+            "intitule": "Dépenses annuelles du CPF constatées par la Caisse des dépôts"
+          },
+          {
+            "grandeur": "entrees",
+            "perimetre": "ensemble",
+            "cle": "cpf:entrees",
+            "intitule": "Entrées en formation financées par le CPF (ensemble)"
+          },
+          {
+            "grandeur": "entrees",
+            "perimetre": "demandeurs-emploi",
+            "cle": "cpf:entrees-demandeurs-emploi",
+            "intitule": "Entrées en formation financées par le CPF (demandeurs d'emploi)"
+          },
+          {
+            "grandeur": "entrees",
+            "perimetre": "actifs-occupes",
+            "cle": "cpf:entrees-actifs-occupes",
+            "intitule": "Entrées en formation financées par le CPF (actifs occupés)"
+          }
+        ],
+        "unites": {
+          "depense": "M€",
+          "entrees": "entrées"
+        },
+        "appel_provisoire": true,
+        "sommes": [
+          {
+            "type": "somme-publics",
+            "dimension": "perimetre",
+            "total": "ensemble",
+            "parties": [
+              "demandeurs-emploi",
+              "actifs-occupes"
+            ],
+            "portee": "edition",
+            "min": 100
+          }
+        ],
+        "resume": [
+          "grandeur",
+          "nature",
+          "reference"
+        ],
+        "meta": {
+          "description": "Chronique annuelle des dépenses du compte personnel de formation (emplois France compétences et dépenses constatées par la Caisse des dépôts, en M€) et du nombre d'entrées en formation (ensemble et par public), lue dans les Jaunes budgétaires Formation professionnelle, les rapports annuels CDC, France compétences, Sénat et Cour des comptes.",
+          "cle": "cpf:<grandeur>-<perimetre>",
+          "grandeurs": {
+            "depense": "Dépenses annuelles du CPF en millions d'euros (M€)",
+            "entrees": "Nombre annuel d'entrées en formation ou de formations souscrites financées par le CPF"
+          },
+          "natures": {
+            "realisation": "Montant ou volume constaté (comptes clos, constaté ou provisoire)",
+            "prevision": "Budget initial, budget rectificatif ou prévision (hypothèses CDC)"
+          }
+        }
+      }
+    },
+    {
+      "nom": "taxes-affectees-operateurs",
+      "domaine": "operateurs-de-l-etat",
+      "titre": "Taxes affectées aux opérateurs de l'État (Jaune opérateurs)",
+      "collections": [
+        "plf/jaune-operateurs"
+      ],
+      "unite": "M€",
+      "description": "Lecteur déclaratif (sans Python) : le tableau des taxes affectées versées à chaque opérateur de l'État, LFI N-1 et PLF N (en euros depuis le PLF 2022, en M€ avant), dans l'annexe Opérateurs de l'État.",
+      "source": [
+        "plf-2019-jaune-operateurs#p022-t166",
+        "plf-2021-jaune-operateurs#p064-t233",
+        "plf-2022-jaune-operateurs#p061-t274",
+        "plf-2027-jaune-operateurs#p066-t250"
+      ],
+      "formes": [
+        {
+          "nom": "ta-operateurs",
+          "sens": "Opérateurs | Prévision N-1 | Prévision PLF N, montant de taxe affectée versé à l'opérateur, en euros (PLF 2022 et après).",
+          "reconnaitre": {
+            "libelles": "^operateurs\\|prevision .*(taxe affectee|ta) verse"
+          },
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "grandeur": "recette",
+              "motif": "^prevision plf",
+              "nature": "prevision",
+              "reference": "plf",
+              "exercice": "N",
+              "unite": "€"
+            },
+            {
+              "grandeur": "recette",
+              "motif": "^prevision",
+              "nature": "prevision",
+              "reference": "lfi",
+              "exercice": "N-1",
+              "unite": "€"
+            }
+          ]
+        },
+        {
+          "nom": "ta-operateurs-mission",
+          "sens": "Opérateurs | Mission | Programme | LFI N-1 | PLF N, en M€ (PLF 2021).",
+          "reconnaitre": {
+            "libelles": "^operateurs\\|mission\\|programme\\|taxes affectees"
+          },
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "grandeur": "recette",
+              "motif": "plf \\d{4}",
+              "nature": "prevision",
+              "reference": "plf",
+              "exercice": "requis"
+            },
+            {
+              "grandeur": "recette",
+              "motif": "lfi \\d{4}",
+              "nature": "prevision",
+              "reference": "lfi",
+              "exercice": "requis"
+            }
+          ]
+        },
+        {
+          "nom": "ta-affectataires",
+          "sens": "Montant perçu par l'affectataire en N-2, à percevoir en N-1 et N, en M€ (PLF 2019).",
+          "reconnaitre": {
+            "libelles": "\\|montant percu par l'affectataire"
+          },
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "grandeur": "recette",
+              "motif": "montant percu",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            },
+            {
+              "grandeur": "recette",
+              "motif": "montant a percevoir",
+              "nature": "prevision",
+              "exercice": "requis",
+              "selon_exercice": {
+                "N-1": {
+                  "reference": "lfi"
+                },
+                "N": {
+                  "reference": "plf"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "serie": {
+        "cle": "taxe-affectee-operateur:{slug}",
+        "unites": {
+          "recette": "M€"
+        },
+        "attributs": {
+          "niveau": {
+            "valeurs": {
+              "taxe-affectee-operateur:total": "total"
+            },
+            "defaut": "operateur"
+          }
+        },
+        "sommes": [
+          {
+            "type": "somme-taxes-affectees",
+            "dimension": "cle",
+            "total": "taxe-affectee-operateur:total",
+            "parties": null,
+            "portee": "tableau",
+            "min": 2,
+            "par_partie": 1
+          }
+        ],
+        "resume": [
+          "nature",
+          "reference"
+        ],
+        "meta": {
+          "description": "Taxes affectées versées à chaque opérateur de l'État (LFI N-1 et PLF N, et en 2019 le montant perçu en N-2), en millions d'euros, lues dans l'annexe Opérateurs de l'État du PLF.",
+          "cle": "taxe-affectee-operateur:<slug>",
+          "grandeurs": {
+            "recette": "Taxe affectée versée à l'opérateur, en millions d'euros"
+          },
+          "natures": {
+            "prevision": "LFI N-1 ou PLF N",
+            "realisation": "Montant perçu (PLF 2019 seulement)"
+          }
+        }
+      }
     }
   ],
   "champs": [
