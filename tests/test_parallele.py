@@ -66,9 +66,10 @@ class TestConstruireEnParallele(unittest.TestCase):
         vus = []
         with mock.patch.object(parallele, "processus_max", side_effect=lambda mo: vus.append(mo) or 1), \
              mock.patch.object(parallele.concurrent.futures, "ProcessPoolExecutor", _PoolSync):
-            parallele.construire(lambda j: j, [{"id": "a"}], legers=True)
-            parallele.construire(lambda j: j, [{"id": "a"}])
-        self.assertEqual(vus, [parallele.MO_DOCUMENT_EN_CACHE, parallele.MO_DOCUMENT])
+            res = parallele.construire(lambda j: j["id"], [{"id": "a"}, {"id": "b"}, {"id": "c"}], legers=[0, 2])
+        # un seul document sans cache : il passe d'abord, à 2 Go ; les autres ensuite, à 600 Mo
+        self.assertEqual(vus, [parallele.MO_DOCUMENT, parallele.MO_DOCUMENT_EN_CACHE])
+        self.assertEqual(res, ["a", "b", "c"])
 
     def test_aides_dans_la_memoire_du_document(self):
         with mock.patch.object(parallele.os, "cpu_count", return_value=12):

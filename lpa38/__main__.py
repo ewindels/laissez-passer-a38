@@ -17,7 +17,6 @@ from . import admission, cache, collection, depot, diff, outils, parallele, rapp
     verification
 from .build import build
 from .corrections import EXEMPLE_LOT, NATURES, append, get_path, load, load_lot, parse_path, path_for, target_root
-from .parseur import source
 from .site import build_site
 
 # MuPDF écrit sinon ses erreurs C directement sur stderr, sans `doc-id` et entrelacées par le pool :
@@ -149,8 +148,8 @@ def cmd_build(ids, cat, details=False, paquet=False, sans_cache=False, forcer=Fa
     sur les collections touchées. Rend {doc-id: (statut avant, statut après)}."""
     t0 = time.time()
     jobs, verifier_seul, sautes, empr = cache.a_construire(ids, cat, ROOT, forcer=forcer or sans_cache)
-    legers = all(source.tableaux_en_cache(depot.source_path(ROOT, e["fichier_local"])) for e in jobs)
-    results = parallele.construire(_build_one, jobs, sans_cache, frozenset(verifier_seul), t0=t0, legers=legers)
+    results = parallele.construire(_build_one, jobs, sans_cache, frozenset(verifier_seul), t0=t0,
+                                   legers=parallele.en_cache(jobs))
     rates, results = {j["id"] for j, r in zip(jobs, results) if not r}, [r for r in results if r]
     statuts, cols_maj = {}, {j["collection"] for j in jobs}
     for col in sorted({cat[i]["collection"] for i in ids}):
