@@ -1,0 +1,201 @@
+{
+  "renommages": [
+    {
+      "de": "exoneration:robss:allegements-generaux-et-mesures-de-modulation-des-taux",
+      "vers": "exoneration:robss:allegements-generaux"
+    },
+    {
+      "de": "exoneration:robss:total-exonerations-a-vocation-generale",
+      "vers": "exoneration:robss:allegements-generaux"
+    },
+    {
+      "de": "exoneration:robss:totalexonerationsavocationgenerale",
+      "vers": "exoneration:robss:allegements-generaux"
+    },
+    {
+      "de": "exoneration:robss:total-exonerations-generales-sur-les-bas-salaires",
+      "vers": "exoneration:robss:allegements-generaux"
+    },
+    {
+      "de": "exoneration:robss:total-allegements-generaux",
+      "vers": "exoneration:robss:allegements-generaux"
+    },
+    {
+      "de": "exoneration:hors-robss:allegements-generaux-et-mesures-de-modulation-des-taux",
+      "vers": "exoneration:hors-robss:allegements-generaux"
+    },
+    {
+      "de": "exoneration:asso:allegements-generaux-et-mesures-de-modulation-des-taux",
+      "vers": "exoneration:asso:allegements-generaux"
+    },
+    {
+      "de": "exoneration:robss:reduction-generale-des-cotisations-patronales-de-securite-sociale",
+      "vers": "exoneration:robss:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:robss:reduction-generale-des-cotisations-patronales-de-securite-sociale-reduction-fillon",
+      "vers": "exoneration:robss:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:robss:reduction-generale-des-cotisations-patronales-de-securite-sociale-reduction-fillon-1",
+      "vers": "exoneration:robss:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:robss:reduction-generale-des-cotisations-patronales-reduction-fillon",
+      "vers": "exoneration:robss:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:robss:reduction-generale-des-cotisations-patronales-de-securite-sociale-ag-y-compris-mesures-plfss-2018-et-2019",
+      "vers": "exoneration:robss:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:robss:reduction-generale-des-cotisations-et-contributions-sociales-a-la-charge-des-employeurs",
+      "vers": "exoneration:robss:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:robss:reduction-generale-des-cotisations-et-contributions-patronales-rgdu",
+      "vers": "exoneration:robss:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:hors-robss:reduction-generale-des-cotisations-patronales-de-securite-sociale",
+      "vers": "exoneration:hors-robss:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:asso:reduction-generale-des-cotisations-patronales-de-securite-sociale",
+      "vers": "exoneration:asso:reduction-generale-des-cotisations-patronales"
+    },
+    {
+      "de": "exoneration:robss:exonerations-ciblees-compensees-et-non-compensees",
+      "vers": "exoneration:robss:exonerations-ciblees"
+    },
+    {
+      "de": "exoneration:robss:exonerations-ciblees-compensees-et-non-compensees-exonerations-ciblees-compensees",
+      "vers": "exoneration:robss:exonerations-ciblees"
+    },
+    {
+      "de": "exoneration:robss:total-exonerations-ciblees",
+      "vers": "exoneration:robss:exonerations-ciblees"
+    },
+    {
+      "de": "exoneration:robss:totalallegementscibles",
+      "vers": "exoneration:robss:exonerations-ciblees"
+    },
+    {
+      "de": "exoneration:hors-robss:exonerations-ciblees-compensees-et-non-compensees",
+      "vers": "exoneration:hors-robss:exonerations-ciblees"
+    },
+    {
+      "de": "exoneration:asso:exonerations-ciblees-compensees-et-non-compensees",
+      "vers": "exoneration:asso:exonerations-ciblees"
+    },
+    {
+      "de": "exoneration:asso:exonerations-ciblees-compensees-et-non-compensees-exonerations-ciblees-compensees",
+      "vers": "exoneration:asso:exonerations-ciblees"
+    },
+    {
+      "de": "exoneration:robss:exonerations-compensees",
+      "vers": "exoneration:robss:exonerations-ciblees-compensees"
+    },
+    {
+      "de": "exoneration:robss:mesures-ciblees-compensees",
+      "vers": "exoneration:robss:exonerations-ciblees-compensees"
+    },
+    {
+      "de": "exoneration:robss:exonerations-non-compensees",
+      "vers": "exoneration:robss:exonerations-ciblees-non-compensees"
+    },
+    {
+      "de": "exoneration:hors-robss:exonerations-non-compensees",
+      "vers": "exoneration:hors-robss:exonerations-ciblees-non-compensees"
+    },
+    {
+      "de": "exoneration:asso:exonerations-non-compensees",
+      "vers": "exoneration:asso:exonerations-ciblees-non-compensees"
+    },
+    {
+      "de": "exoneration:robss:total",
+      "vers": "exoneration:robss:total-des-exonerations"
+    },
+    {
+      "de": "exoneration:robss:total-des-mesures",
+      "vers": "exoneration:robss:total-des-exonerations"
+    }
+  ],
+  "ecarts_reconnus": [
+    {
+      "type": "rupture-intitule",
+      "cle": "exoneration:robss:allegements-generaux",
+      "source": "plfss-2012-annexe-5#p031-t112",
+      "pourquoi": "Renommage officiel d'« Exonérations à vocation générale » en « Allègements généraux » à partir du PLFSS 2012."
+    },
+    {
+      "type": "coherence-perimetres",
+      "edition": "plfss-2025-annexe-4",
+      "annee": 2025,
+      "cle": "exoneration:asso:exonerations-ciblees",
+      "source": "plfss-2025-annexe-4#p057-t124",
+      "pourquoi": "Écart de 120 M€ dans la source entre le tableau 14 (non compensées ROBSS = 2 673 M€) et le tableau 22 (2 792 M€)."
+    },
+    {
+      "type": "coherence-perimetres",
+      "edition": "plfss-2025-annexe-4",
+      "annee": 2025,
+      "cle": "exoneration:asso:exonerations-ciblees-non-compensees",
+      "source": "plfss-2025-annexe-4#p057-t124",
+      "pourquoi": "Écart de 119 M€ dans la source entre le tableau 14 (non compensées ROBSS = 2 673 M€) et le tableau 22 (2 792 M€)."
+    },
+    {
+      "type": "coherence-perimetres",
+      "edition": "plfss-2027-annexe-4",
+      "annee": 2026,
+      "cle": "exoneration:asso:allegements-generaux",
+      "source": "plfss-2027-annexe-4#p052-t125",
+      "pourquoi": "Le tableau 21 actualise hors-ROBSS 2026 à 18 413 M€ tandis que le tableau 22 reprend le chiffrage antérieur (19 177 M€, Total ASSO 74 131 M€)."
+    },
+    {
+      "type": "coherence-perimetres",
+      "edition": "plfss-2027-annexe-4",
+      "annee": 2026,
+      "cle": "exoneration:asso:reduction-generale-des-cotisations-patronales",
+      "source": "plfss-2027-annexe-4#p052-t125",
+      "pourquoi": "Le tableau 21 actualise hors-ROBSS 2026 à 18 413 M€ tandis que le tableau 22 reprend le chiffrage antérieur (19 177 M€, Total ASSO 72 271 M€)."
+    },
+    {
+      "type": "coherence-perimetres",
+      "edition": "plfss-2027-annexe-4",
+      "annee": 2026,
+      "cle": "exoneration:asso:exonerations-ciblees",
+      "source": "plfss-2027-annexe-4#p052-t125",
+      "pourquoi": "Le tableau 21 actualise hors-ROBSS 2026 à 1 509 M€ tandis que le tableau 22 reprend le chiffrage antérieur (Total ASSO 11 070 M€)."
+    },
+    {
+      "type": "coherence-perimetres",
+      "edition": "plfss-2027-annexe-4",
+      "annee": 2026,
+      "cle": "exoneration:asso:exonerations-ciblees-compensees",
+      "source": "plfss-2027-annexe-4#p052-t125",
+      "pourquoi": "Le tableau 21 actualise hors-ROBSS 2026 à 1 508 M€ tandis que le tableau 22 reprend le chiffrage antérieur (Total ASSO 8 443 M€)."
+    },
+    {
+      "type": "aberrant",
+      "annee": 2010,
+      "cle": "exoneration:robss:jeunes-entreprises-universitaires",
+      "source": "plfss-2011-annexe-5#p214-t170",
+      "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2010 (5 M€) et révision PLFSS 2011 (0,18 M€)."
+    },
+    {
+      "type": "aberrant",
+      "annee": 2011,
+      "cle": "exoneration:robss:jeunes-entreprises-universitaires",
+      "source": "plfss-2013-annexe-5#p244-t103",
+      "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2011 (5 M€) et constaté PLFSS 2013 (0,3 M€)."
+    },
+    {
+      "type": "aberrant",
+      "annee": 2011,
+      "cle": "exoneration:robss:zones-de-restructuration-de-la-defense-zrd",
+      "source": "plfss-2013-annexe-5#p244-t103",
+      "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2011 (42 M€) et constaté PLFSS 2013 (1,8 M€)."
+    }
+  ]
+}

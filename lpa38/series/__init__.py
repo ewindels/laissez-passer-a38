@@ -42,6 +42,8 @@ SERIES = (
     "credits-budgetaires",
     "recettes-fiscales",
     "emplois",
+    "exonerations-sociales",
+    "recettes-sociales",
 )
 
 
@@ -273,13 +275,23 @@ def ecrire(d, meta, entites, points, etats=None, liens=None):
 
 def constructeurs():
     """Les modules constructeurs des séries principales, indexés par nom de série."""
-    from . import credits_budgetaires, depenses_fiscales, emplois, indicateurs_performance, recettes_fiscales
+    from . import (
+        credits_budgetaires,
+        depenses_fiscales,
+        emplois,
+        exonerations_sociales,
+        indicateurs_performance,
+        recettes_fiscales,
+        recettes_sociales,
+    )
     return {
         emplois.SERIE: emplois,
         depenses_fiscales.SERIE: depenses_fiscales,
         indicateurs_performance.SERIE: indicateurs_performance,
         credits_budgetaires.SERIE: credits_budgetaires,
         recettes_fiscales.SERIE: recettes_fiscales,
+        exonerations_sociales.SERIE: exonerations_sociales,
+        recettes_sociales.SERIE: recettes_sociales,
     }
 
 
@@ -332,7 +344,9 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     from . import indicateurs as ind
     from . import indicateurs_performance as ip
     from . import emplois as em
+    from . import exonerations_sociales as es
     from . import recettes_fiscales as rf
+    from . import recettes_sociales as rs
 
     messages, anomalies = [], []
     ecarts_tabs = tableaux_en_ecart(cat, doc_dir)
@@ -378,7 +392,9 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     autres = [(ip, lambda e, r: ip.construire(e, r, nom, cle_mission)),
               (cb, lambda e, r: cb.construire(e, r, nom, cle_mission)),
               (rf, rf.construire),
-              (em, lambda e, r: em.construire(e, r, root))]  # après les crédits : leurs missions
+              (em, lambda e, r: em.construire(e, r, root)),  # après les crédits : leurs missions
+              (es, es.construire),
+              (rs, rs.construire)]
     autres = [(m, fn) for m, fn in autres if serie is None or serie == m.SERIE]
     if not autres:
         return messages, anomalies

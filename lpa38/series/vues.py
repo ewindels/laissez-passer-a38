@@ -39,11 +39,14 @@ DIMENSIONS = {
     "depenses-fiscales": ("grandeur", "nature", "categorie"),
     "recettes-fiscales": ("nature", "reference"),
     "emplois": ("grandeur", "nature", "reference"),
+    "exonerations-sociales": ("nature", "reference"),
+    "recettes-sociales": ("nature",),
 }
 DIMENSIONS_DEFAUT = ("grandeur", "nature")
 MOTS = {"ae": "AE", "cp": "CP", "cout": "coût", "etpt": "ETPT", "sorties": "sorties", "entrees": "entrées", "schema-emplois": "schéma d'emplois", "beneficiaires": "bénéficiaires", "nombre": "nombre",
         "realisation": "réalisé", "prevision": "prévu", "cible": "cible", "prevision-actualisee": "prévision actualisée",
-        "lfi": "LFI", "plf": "PLF", "lfi-yc-fdc": "LFI y.c. fonds de concours", "execution": "",
+        "lfi": "LFI", "plf": "PLF", "plfss": "PLFSS", "tendanciel": "tendanciel", "constate": "constaté", "realise": "réalisé",
+        "lfi-yc-fdc": "LFI y.c. fonds de concours", "execution": "",
         "revise": "révisé", "lfr": "LFR", "menages": "ménages", "entreprises-et-menages": "entreprises et ménages"}
 
 
@@ -71,6 +74,10 @@ def _groupes(serie, e, titres):
     if serie == "depenses-fiscales":
         r = (e.get("rubrique") or "Sans rubrique").strip()
         return [(f"rubrique:{r.casefold()}", r[0].upper() + r[1:].lower())]
+    if serie == "exonerations-sociales":
+        p = e.get("perimetre") or "robss"
+        noms_p = {"robss": "Champ ROBSS", "hors-robss": "Champ hors ROBSS", "asso": "Total ASSO"}
+        return [(f"perimetre:{p}", noms_p.get(p, p))]
     return []
 
 

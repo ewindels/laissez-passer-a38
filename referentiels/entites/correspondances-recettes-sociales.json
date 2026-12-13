@@ -1,0 +1,131 @@
+{
+  "renommages": [
+    {
+      "de": "recette-sociale:contribution-sociales-et-recettes-fiscales-brutes-tous-affectataires-hors-acoss",
+      "vers": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes"
+    },
+    {
+      "de": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes-tous-affectataires-hors-acoss",
+      "vers": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes"
+    },
+    {
+      "de": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes-tous-affectataires-hors-ucn",
+      "vers": "recette-sociale:contributions-sociales-et-recettes-fiscales-brutes"
+    },
+    {
+      "de": "recette-sociale:taxes-tabacs",
+      "vers": "recette-sociale:taxes-sur-les-tabacs"
+    },
+    {
+      "de": "recette-sociale:taxes-alcools-boissons-non-alcoolisees",
+      "vers": "recette-sociale:taxes-alcools-boissons-non-alcoolisees-sucrees-et-edulcorees"
+    },
+    {
+      "de": "recette-sociale:contribution-sociale-de-solidarite-des-societes-yc-additionelle-et-supplementaire",
+      "vers": "recette-sociale:contribution-sociale-de-solidarite-des-societes-c3s"
+    },
+    {
+      "de": "recette-sociale:contribution-solidarite-autonomie-csa-sur-les-revenus-d-activite",
+      "vers": "recette-sociale:contribution-solidarite-autonomie-sur-les-revenus-d-activite-csa"
+    },
+    {
+      "de": "recette-sociale:contribution-add-de-solidarite-autonomie-casa-sur-les-revenus-de-remplacement",
+      "vers": "recette-sociale:contribution-add-de-solidarite-autonomie-sur-les-revenus-de-remplacement-casa"
+    },
+    {
+      "de": "recette-sociale:contribution-tarifaire-d-acheminement",
+      "vers": "recette-sociale:contribution-tarifaire-d-acheminement-cta"
+    },
+    {
+      "de": "recette-sociale:taxe-speciale-sur-les-contrats-d-assurance-maladie-tsca",
+      "vers": "recette-sociale:taxe-speciale-sur-les-conventions-d-assurance-tsca"
+    },
+    {
+      "de": "recette-sociale:taxe-sur-les-vehicules-de-societe-art-1010-cgi",
+      "vers": "recette-sociale:taxe-emissions-dioxydes-de-carbone-et-polluants-atmospheriques-ex-tvs"
+    },
+    {
+      "de": "recette-sociale:taxe-sur-les-vehicules-de-societe-tvs",
+      "vers": "recette-sociale:taxe-emissions-dioxydes-de-carbone-et-polluants-atmospheriques-ex-tvs"
+    },
+    {
+      "de": "recette-sociale:contribution-sur-les-jeux-et-paris",
+      "vers": "recette-sociale:contribution-sur-les-jeux-et-les-paris"
+    },
+    {
+      "de": "recette-sociale:droits-de-plaidorie",
+      "vers": "recette-sociale:droits-de-plaidoirie"
+    }
+  ],
+  "ecarts_reconnus": [
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2021-comptes-securite-sociale",
+      "annee": 2019,
+      "source": "ccss-2021-comptes-securite-sociale#p057-t093",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2021-comptes-securite-sociale",
+      "annee": 2020,
+      "source": "ccss-2021-comptes-securite-sociale#p057-t093",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2021-comptes-securite-sociale",
+      "annee": 2021,
+      "source": "ccss-2021-comptes-securite-sociale#p057-t093",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2021-comptes-securite-sociale",
+      "annee": 2022,
+      "source": "ccss-2021-comptes-securite-sociale#p057-t093",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2022-comptes-securite-sociale",
+      "annee": 2019,
+      "source": "ccss-2022-comptes-securite-sociale#p057-t082",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2022-comptes-securite-sociale",
+      "annee": 2020,
+      "source": "ccss-2022-comptes-securite-sociale#p057-t082",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2022-comptes-securite-sociale",
+      "annee": 2021,
+      "source": "ccss-2022-comptes-securite-sociale#p057-t082",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2022-comptes-securite-sociale",
+      "annee": 2022,
+      "source": "ccss-2022-comptes-securite-sociale#p057-t082",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "somme-recettes-sociales",
+      "edition": "ccss-2022-comptes-securite-sociale",
+      "annee": 2023,
+      "source": "ccss-2022-comptes-securite-sociale#p057-t082",
+      "pourquoi": "Deux lignes mineures en bas de tableau (licence UMTS / contribution Covid et taxes alimentaires / autres) sont fusionnées dans le tableau extrait."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "recette-sociale:taxe-emissions-dioxydes-de-carbone-et-polluants-atmospheriques-ex-tvs",
+      "source": "ccss-2025-comptes-securite-sociale#p059-t084",
+      "pourquoi": "Renommage officiel de la TVS en taxe émissions dioxydes de carbone et polluants atmosphériques (ex.TVS) à partir du rapport CCSS 2025."
+    }
+  ]
+}

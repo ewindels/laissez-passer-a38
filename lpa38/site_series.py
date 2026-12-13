@@ -18,8 +18,11 @@ TITRES_SERIES = {
     "depenses-fiscales-par-impot": "Dépenses fiscales par impôt",
     "depenses-fiscales-par-mission": "Dépenses fiscales par mission",
     "depenses-fiscales-plus-couteuses": "Dépenses fiscales les plus coûteuses",
+    "emplois": "Emplois",
+    "exonerations-sociales": "Exonérations sociales",
     "indicateurs-performance": "Indicateurs de performance",
     "recettes-fiscales": "Recettes fiscales",
+    "recettes-sociales": "Recettes sociales affectées",
 }
 
 

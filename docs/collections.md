@@ -220,3 +220,21 @@ Série globale pour toutes les collections PAP/RAP, alimentée par le schéma `e
 - **Référentiel** (s'il en faut un) : `referentiels/entites/emplois.json`, `ecarts_reconnus`.
 - **Contrôles** : `programme-introuvable`, `somme-categories` (somme des catégories = total imprimé, à une unité près par catégorie, rangées « dont » exclues).
 
+### `exonerations-sociales`
+
+Alimentée par les tableaux de synthèse pluriannuelle et de répartition par champ de la collection `plfss/annexe-exonerations` (annexe 5 jusqu'en 2022, annexe 4 depuis 2024 ; éditions 2008–2027, années 2006–2027), en M€ en droits constatés.
+
+- **Clés** : `exoneration:<perimetre>:<slug>` où `<perimetre>` vaut `robss` (régimes obligatoires de base, 2006–2027), `hors-robss` (FNAL, Unédic, Agirc-Arrco, depuis 2018) ou `asso` (Total ASSO = ROBSS + hors ROBSS, depuis 2020).
+- **Grandeurs et références** : `cout` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`constate`, `tendanciel`, `plfss`).
+- **Référentiel** : `referentiels/entites/correspondances-exonerations-sociales.json` (`renommages`, `ecarts_reconnus`).
+- **Contrôles** : `coherence-perimetres` (`ROBSS + hors-ROBSS ≈ ASSO`), `aberrant` / `revision-forte`, `rupture-intitule`.
+
+### `recettes-sociales`
+
+Alimentée par le tableau de synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale de la collection `ccss/comptes-securite-sociale` (section 1.4, éditions 2020–2026, années 2018–2027), en M€.
+
+- **Clés** : `recette-sociale:<slug>` (total `recette-sociale:contributions-sociales-et-recettes-fiscales-brutes`, TVA nette, taxe sur les salaires, taxes sur les tabacs, taxes alcools et boissons, TSA, forfait social, C3S, CSA, CTA, TSCA…).
+- **Grandeurs et références** : `recette` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`realise` ou `prevision`).
+- **Référentiel** : `referentiels/entites/correspondances-recettes-sociales.json` (`renommages`, `ecarts_reconnus`).
+- **Contrôles** : `somme-recettes-sociales` (somme des lignes = total imprimé), `aberrant` / `revision-forte`, `rupture-intitule`.
+

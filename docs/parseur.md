@@ -160,6 +160,8 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | `indicateurs-performance` + nomenclature et correspondances | `series/indicateurs_performance.py`, `referentiels/entites/nomenclature-budgetaire.json`, `referentiels/entites/correspondances-indicateurs-performance.json` |
 | `credits-budgetaires` + correspondances | `series/credits_budgetaires.py`, `referentiels/entites/correspondances-credits-budgetaires.json` |
 | `recettes-fiscales` + correspondances | `series/recettes_fiscales.py`, `referentiels/entites/correspondances-recettes-fiscales.json` |
+| `exonerations-sociales` + correspondances | `series/exonerations_sociales.py`, `referentiels/entites/correspondances-exonerations-sociales.json` |
+| `recettes-sociales` + correspondances | `series/recettes_sociales.py`, `referentiels/entites/correspondances-recettes-sociales.json` |
 
 Une série se recalcule après toute reconstruction : `.venv/bin/python -m lpa38 build`, puis `.venv/bin/python -m lpa38 series --anomalies`.
 
