@@ -1,0 +1,2 @@
+{"id": 1, "nature": "source", "etiquette": "total-different-de-la-somme", "controle": "totaux-tableaux", "tableau": "p056-t410", "ligne": 5, "constat": "Vérifié au PDF p. 56 : la source imprime « 8 670 » pour l'ANR au lieu de 8,670 (Md€) ; le total 47,61 suppose 8,67.", "auteur": "agent", "date": "2026-12-13"}
+{"id": 2, "bloc": "p084-t168", "nature": "defaut", "etiquette": "totaux-structure", "constat": "Total 53,10 : les lignes de détail n'ont pas de montant dans la sortie (seuls les frais de gestion et l'évaluation sont lus).", "auteur": "agent", "date": "2026-12-13"}

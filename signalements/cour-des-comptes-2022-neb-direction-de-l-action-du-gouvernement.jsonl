@@ -1,0 +1,2 @@
+{"id": 1, "bloc": "p030-t110", "nature": "defaut", "etiquette": "totaux-structure", "constat": "« Total P 129 » et « Total P 359 » ne retombent pas sur leurs lignes : cause à préciser au PDF (colonnes AE/CP probablement décalées).", "auteur": "agent", "date": "2026-12-13"}
+{"id": 2, "nature": "source", "etiquette": "total-different-de-la-somme", "controle": "totaux-tableaux", "tableau": "p033-t241", "ligne": 3, "constat": "Vérifié au PDF p. 33 : exécution 2021 AE, 51,6 + 37,5 + 4,1 = 93,2 ; total imprimé 97,8. La colonne CP retombe.", "auteur": "agent", "date": "2026-12-13"}
