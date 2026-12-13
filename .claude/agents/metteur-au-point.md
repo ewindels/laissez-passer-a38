@@ -12,6 +12,8 @@ Le message te donne le travail : un contrôle au-dessus de son seuil, une étiqu
 
 Commandes depuis la racine avec `.venv/bin/python -m lpa38 …` (`timeout` 600000 si une commande peut dépasser 2 min).
 
+**Tout au premier plan.** Jamais `run_in_background`, jamais `&`, `nohup`, `sleep` ni boucle d'attente : un sous-agent ne reçoit pas de façon fiable l'avis de fin d'une tâche de fond, et il attend dans le vide. Une commande qui risque de dépasser 10 min se découpe en lots de doc-id lancés l'un après l'autre, chacun au premier plan avec `timeout` 600000.
+
 **Économise ton contexte.** Coupe les sorties (`| head -40`, `--y 300-520`), lis seulement la fonction visée (`sed -n '/^def nom/,/^def /p'`), ne relis pas ce que tu as déjà lu, regroupe les commandes indépendantes.
 
 **Budget : deux mécanismes ou 40 appels d'outils.** Commence par la cause qui touche le plus d'éditions. Au-delà du budget, reconstruis les documents touchés, commite, signale ce qui reste (étape 3) et rends la main.
@@ -38,7 +40,7 @@ Applique strictement les seuils de **`AGENTS.md` (« Règle du parseur ou correc
 Si tu modifies le parseur :
 1. Lis la section « Par contrôle » de `docs/parseur.md` (`sed -n '/^## Par contrôle/,/^## Organisation/p' docs/parseur.md`), puis uniquement les fonctions concernées.
 2. Vérifie d'abord la donnée brute (`--spans --filets`) au lieu d'empiler un pansement dans une passe déjà longue. Généralise une passe existante quand le mécanisme est identique ; sinon crée une passe dédiée dans `lpa38/parseur/passes/`. Une règle ne nomme jamais un document et met à jour `docs/parseur.md` si elle ajoute une fonction ou une passe. Elle n'a pas de test unitaire : si elle n'agit dans aucun document repère, marque `"repere": true` un document où elle agit (le test d'hygiène l'exige).
-3. Itère sur les documents touchés (`lpa38 build --passe <nom>` puis `lpa38 diff-corpus --passe <nom>`, ou `lpa38 build <doc-id>…` / `--repere`). **Jamais de `lpa38 build` ni de `diff-corpus` sans doc-id, `--passe` ou `--repere`** ; au-delà d'une trentaine de documents, `build` se lance en arrière-plan (`run_in_background`) une fois la règle au point sur `--repere`.
+3. Itère sur les documents touchés (`lpa38 build --passe <nom>` puis `lpa38 diff-corpus --passe <nom>`, ou `lpa38 build <doc-id>…` / `--repere`). **Jamais de `lpa38 build` ni de `diff-corpus` sans doc-id, `--passe` ou `--repere`** ; au-delà d'une trentaine de documents, une fois la règle au point sur `--repere`, `build` se lance par lots au premier plan (voir plus haut).
 4. Relis `lpa38 diff-corpus` sur ces mêmes documents (ne lance pas `lpa38 accepter` : c'est l'orchestrateur qui le fait) : en entier jusqu'à une trentaine de documents, sinon avec `--groupes` (une sorte de changement par ligne, un exemple par collection). Aucune régression des contrôles (code 1) ne reste sans explication. Chaque changement doit améliorer la sortie ; mets à jour les corrections ou signalements dont l'identifiant a bougé, et retire ceux que la règle rend obsolètes.
 5. Vérifie `lpa38 regles` : retire toute règle marquée `?`.
 
