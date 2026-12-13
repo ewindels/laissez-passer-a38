@@ -36,6 +36,28 @@ def intitules_article(r):
     return any(r) and all(INTITULE_ARTICLE.match(c) for c in r if c)
 
 
+CODE_NIVEAU = re.compile(r"^(\d{2,3})((?:[.\-–]\d{2})*)(?=\s|$)")
+
+
+def niveau(cell):
+    """Le niveau imprimé d'un libellé : profondeur de son code (« 06 », « 06-83 », « 11.01 »), retrait de
+    sa première ligne, gras (un libellé en gras est au-dessus d'un libellé maigre de même retrait)."""
+    m = CODE_NIVEAU.match((cell or "").strip())
+    ms = sorted(morceaux(cell), key=lambda l: (l["bbox"][1], l["bbox"][0]))
+    return (len(re.findall(r"[.\-–]", m.group(2))) if m else None,
+            round(ms[0]["bbox"][0]) if ms else None, 0 if ms and ms[0].get("bold") else 1)
+
+
+def codes_programme(row, cols_titres, est_nombre):
+    """« 180 | 313 | 334 | Mission » sous des colonnes « Programme » : la rangée des numéros de programme de l'en-tête."""
+    codes = [j for j in range(1, len(row)) if re.fullmatch(r"[1-9]\d\d", (row[j] or "").strip())]
+    if len(codes) >= 2 and all(re.search(r"(?i)programme", cols_titres[j] if j < len(cols_titres) else "") for j in codes) \
+            and not any(est_nombre(row[j]) for j in range(1, len(row)) if j not in codes):
+        compte("en-tete-codes-programme")
+        return True
+    return False
+
+
 def is_unit(text):
     return bool(UNIT.match((text or "").strip()))
 

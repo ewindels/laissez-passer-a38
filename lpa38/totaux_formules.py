@@ -48,7 +48,8 @@ def lectures_signees(rows, seg, label, lbl_tot, points=False):
         out.append(("a-deduire", [(x, "-") if x in ded else (x,) for x in seg], 2))
         if apres := seg[seg.index(ded[-1]) + 1:]:
             out.append(("apres-deduction", [(x,) for x in apres], 1))
-    if (mh := HORS.search(lbl_tot)) and len(sans := [x for x in seg if mh.group(1).lower() not in {label(x).lower(), row_label(rows[x]).lower()}]) < len(seg):
+    if (mh := HORS.search(lbl_tot)) and (exclu := (mh.group(1) or "titre " + mh.group(2)[1:]).lower()) \
+            and len(sans := [x for x in seg if exclu not in {label(x).lower(), row_label(rows[x]).lower()} | {(c or "").strip().lower() for c in rows[x][:2]}]) < len(seg):
         out.append(("hors", [(x,) for x in sans], 1))
     return out
 

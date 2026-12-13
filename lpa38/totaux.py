@@ -410,11 +410,15 @@ def calculs(tables, k, exclure_colonne=None):
                                and close(sum(value(rows[x][j], points) or 0 for x in seg[:m]) + value(rows[i][j], points), value(rows[i + 1][j], points), m + 1)
                                for j in side_cols if j < len(rows[i + 1]) and j < len(rows[i])):
                             cands.append(("sous-total-partiel", here(seg[m:]), 2)); break
-            if prev == i - 1 and out and out[-1]["rangee"] == prev and out[-1]["lecture"] == "sous-total-partiel":
-                used = {x for _, x in out[-1]["termes"]}
+            # le total précédent ne somme qu'une partie (sous-total partiel, ou total en tête de ses détails, « dont : ») :
+            # celui-ci reprend les rangées au-dessus de lui, lui-même, et celles qu'il laisse sous lui (fonds de concours)
+            if prev is not None and (deja := [c for c in out if c["rangee"] == prev and (c["lecture"] == "sous-total-partiel" and prev == i - 1
+                                                                                         or c["lecture"].startswith("total-en-tete"))]):
+                used = {t[1] for c in deja for t in c["termes"]}
                 ps = max((x + 1 for x in range(prev) if TOTAL.match(label(x)) or is_group(rows[x]) or is_header(rows[x], cols_titres, points)), default=0)
+                post = [x for x in sans_dont(range(prev + 1, i), label, is_dont) if keep(x) and x not in used]
                 if pre := [x for x in sans_dont(range(ps, prev), label, is_dont) if keep(x) and x not in used]:
-                    cands.append(("total-precedent-et-reste", here(pre) + [(k, prev)], 2))
+                    cands.append(("total-precedent-et-reste", here(pre) + [(k, prev)] + here(post), 2))
             if since_total:
                 prev_tots = [x for x in range(i) if TOTAL.match(label(x)) and not ECART.search(label(x))
                              and not RAPPORTE.search(label(x))]

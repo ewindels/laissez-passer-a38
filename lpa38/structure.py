@@ -8,13 +8,13 @@ import re
 
 from .parseur.modele import morceaux
 from .parseur.pipeline import compte
-from .parseur.tableaux import is_unit, unit_label
+from .parseur.tableaux import CODE_NIVEAU, codes_programme, is_unit, niveau, unit_label
 from .parseur.texte import NUM_FR as NUM, NUM_POINT, NUM_POINTS, join_lines, parse_nombre
 
 DECIMALE = re.compile(r"^[-−–+]?\s?(?:0\.\d+|\d+\.\d{1,2}|\d+\.\d{4,}|\d[\d   ]*,\d+\s*%?)$")  # « 0.644 », « +66,7 »
 MONNAIE = re.compile(r"(?i)\beuros?\b|€")
 ZERO_LIKE = {"", "-", "–", "ε", "Aucun", "Aucune"}  # « Aucun » plafond : rien à sommer
-TOTAL = re.compile(r"(?i)^(sous(?:\s*[-–—]\s*|\s+)|s/)?tota(l|ux)")
+TOTAL = re.compile(r"(?i)^(?:(sous(?:\s*[-–—]\s*|\s+)|s/)?tota(l|ux)|[Σ∑]\s*\S)")  # « Σ HT2 » : un sous-total
 LEGENDE = re.compile(r"(?i)pr[ée]vision|consommation")  # la légende des lignes, redite en haut de page
 DONT = re.compile(r"(?i)^(?:[-–—•(]\s*)?dont\b")
 DASH_SUB = re.compile(r"^[-–—•]\s*\S")
@@ -29,7 +29,6 @@ CODE_LIBELLE = re.compile(r"^(?:(?:Action|Programme)\s+(?:n°\s*)?)?(P?\d{2,3}(?
 # le nom d'une ligne d'une rangée sur plusieurs lignes, imprimé en légende dans l'en-tête
 PHASE = re.compile(r"(?i)pr[ée]vision|consommation|r[ée]alis|ex[ée]cution|\bLFI\b|\bPLF\b|\bPAP\b|\bRAP\b|ouverts|engag|pay")
 SUITE = ("(", '"', "«", "“")  # un libellé qui commence ainsi finit celui du dessus
-CODE_NIVEAU = re.compile(r"^(\d{2,3})((?:[.\-–]\d{2})*)(?=\s|$)")
 
 
 def value(cell, points=False):
@@ -139,6 +138,8 @@ def is_header(row, cols_titres=(), points=False):
     if len(esp) >= 3 and all(b == a + 1 for a, b in zip(esp, esp[1:])) \
             and all(ANNEE_ESP.match(c) or value(c, points) is None for c in vals):
         return True
+    if codes_programme(row, cols_titres, lambda c: value(c, points) is not None):
+        return True
     cells = [c.strip() for c in row if c and c.strip()]
     if (row[0] or "").strip() or not cells:
         return False
@@ -152,15 +153,6 @@ def is_header(row, cols_titres=(), points=False):
 
 def close(a, b, n):
     return abs(a - b) <= max(1.0, 0.5 * n)
-
-
-def niveau(cell):
-    """Le niveau imprimé d'un libellé : profondeur de son code (« 06 », « 06-83 », « 11.01 »), retrait de
-    sa première ligne, gras (un libellé en gras est au-dessus d'un libellé maigre de même retrait)."""
-    m = CODE_NIVEAU.match((cell or "").strip())
-    ms = sorted(morceaux(cell), key=lambda l: (l["bbox"][1], l["bbox"][0]))
-    return (len(re.findall(r"[.\-–]", m.group(2))) if m else None,
-            round(ms[0]["bbox"][0]) if ms else None, 0 if ms and ms[0].get("bold") else 1)
 
 
 # ---------------------------------------------------------------- le tableau abstrait publié
