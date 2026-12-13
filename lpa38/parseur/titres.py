@@ -159,8 +159,15 @@ class HeadingStyles:
             return None
         # une phrase soulignée pour l'insister (finie par un point, sans numéro) reste du texte
         sentence = lines[-1]["text"].rstrip().endswith(".") and not re.match(r"^(\d|[a-z]\W)", first)
-        words = [l for l in lines if any(c.isalnum() for c in l["text"])]
+        # un numéro seul sur sa ligne, sans le soulignement de son libellé (« 1.2.1.1. Programmes… ») :
+        # le niveau suit alors le nombre de rangs du numéro
+        words = [l for l in lines if any(c.isalnum() for c in l["text"])
+                 and not re.fullmatch(r"\d{1,2}(?:\.\d{1,2})+\.?", l["text"].strip())]
         if near_body and words and all(l.get("underlined") for l in words) and not sentence:
+            num = SECTION_RANKS.match(" ".join(l["text"].strip() for l in lines))
+            if num and words[0] is not lines[0]:
+                compte("intertitre-numero-sans-style")
+                return min(6, len(self.sizes) + num.group(1).count("."))
             return min(6, len(self.sizes) + 1)
         # numéroté sur deux rangs ou plus : en italique, souligné au-dessous du corps (trois rangs),
         # ou en romain suivi d'une majuscule sans ponctuation finale ni deux-points (un alinéa de loi
@@ -225,8 +232,10 @@ def heading_styles(all_lines, heights, exclude_pages=(), table_rects=None):
     # écartées : des cellules larges, sur plusieurs lignes, imitent sinon du texte courant.
     table_rects = table_rects or {}
     chars, colors = collections.Counter(), collections.Counter()
-    courantes = []
+    courantes, n_couv = [], 0
     for pno, lines in enumerate(all_lines):
+        if pno == 1:
+            n_couv = len(courantes)
         if pno in exclude_pages:
             continue
         per_block = collections.Counter(ln["block"] for ln in lines)
@@ -235,9 +244,10 @@ def heading_styles(all_lines, heights, exclude_pages=(), table_rects=None):
                       and not (rects and centre_in(ln, rects)) and per_block[ln["block"]] >= 3]
     largeur = actif().body_line_min_width
     larges = sorted(ln["bbox"][2] - ln["bbox"][0] for ln in courantes)
-    if larges and larges[-1] <= largeur:
+    if larges and max((ln["bbox"][2] - ln["bbox"][0] for ln in courantes[n_couv:]), default=0) <= largeur:
         # colonne de texte étroite (Cour des comptes, CPO, petit format) : aucune ligne n'atteint la largeur du
-        # profil ; le texte courant est alors ce qui approche la largeur de la colonne
+        # profil, hors couverture (un titre en grand corps, à la ligne pleine d'espaces) ; le texte courant est
+        # alors ce qui approche la largeur de la colonne
         compte("corps-colonne-etroite")
         largeur = BODY_LINE_NARROW_RATIO * larges[int(len(larges) * 0.9)]
     for ln in courantes:
