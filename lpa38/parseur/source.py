@@ -303,9 +303,7 @@ _TABLES = {}
 # Cache sur disque des tableaux repérés par PyMuPDF. `find_tables` fait l'essentiel du temps de
 # construction, et son résultat ne dépend que du PDF et de PyMuPDF : une règle du parseur, qui
 # travaille après lui, ne l'invalide pas. Clé : SHA-256 du PDF, version de PyMuPDF, version du
-# format du cache. Pour s'en passer : LPA38_SANS_CACHE=1. Le retrait de `TEXT_COLLECT_STRUCTURE`
-# (`_sans_structure`) ne change pas la version : il ne touche que les PDF balisés, et sur eux 9 pages sur
-# 1 084 seulement. Les tableaux en cache avant lui restent ; il ne vaut que pour ceux qu'on calcule.
+# format du cache. Pour s'en passer : LPA38_SANS_CACHE=1.
 TABLES_CACHE_VERSION = 1
 
 
@@ -390,23 +388,40 @@ def oublier():
     _TEXTES.clear()
 
 
-def _sans_structure():
-    """Le modèle de mise en page (`pymupdf.layout`) lit la page avec `TEXT_COLLECT_STRUCTURE`, qu'on n'utilise
-    pas. Sur un PDF balisé, ce drapeau range le texte dans l'arbre de structure : `get_text("dict")` n'en rend
-    presque rien au modèle. Avec `TEXT_TABLE_HUNT`, `TEXT_COLLECT_VECTORS` et `TEXT_LAZY_VECTORS`, il fait aussi
-    planter MuPDF 1.28.6 (erreur de segmentation sur la moitié des pages du RALFSS 2012, PDF de Word 2010).
-    Mesuré sur les repères balisés : 9 pages sur 1 084 changent ; sur les non balisés, rien. D'où le cache
-    gardé (`TABLES_CACHE_VERSION`) : un PDF balisé sans cache peut lire autrement ces quelques pages."""
-    from pymupdf.layout import pymupdf_util_base as base
-    if not getattr(base.create_stext_page, "sans_structure", False):
-        lire = base.create_stext_page
-        base.create_stext_page = lambda page, flags: lire(page, flags & ~pymupdf.TEXT_COLLECT_STRUCTURE)
-        base.create_stext_page.sans_structure = True
+# PDF que MuPDF ne lit pas avec le réglage par défaut de `pymupdf.layout` : SHA-256 du PDF -> motif. Le modèle
+# de mise en page de `find_tables` construit sa page de texte avec `TEXT_COLLECT_STRUCTURE`, `TEXT_TABLE_HUNT`,
+# `TEXT_COLLECT_VECTORS` et `TEXT_LAZY_VECTORS` : sur certains PDF balisés, MuPDF 1.28.6 plante alors (erreur de
+# segmentation). Sans le premier drapeau, il lit la page ; on ne l'enlève que pour ces PDF, pour que le cache
+# reste ce que le réglage par défaut calcule (sur les repères balisés, l'enlever partout change 9 pages sur
+# 1 084). Un nouveau cas se voit au build : « processus mort pendant <doc-id> ».
+SANS_STRUCTURE = {
+    "304be4726df8d38a36c925ab18d04051610035f65fb04dae06912bd4ac4925c2":
+        "cour-des-comptes-2012-ralfss (Word 2010) : plante sur 296 pages sur 576",
+}
+_SANS_STRUCTURE = {}  # chemin du PDF -> dans SANS_STRUCTURE ?
+
+
+def _sans_structure(pdf):
+    if pdf not in _SANS_STRUCTURE:
+        _SANS_STRUCTURE[pdf] = sha256(pdf) in SANS_STRUCTURE
+    return _SANS_STRUCTURE[pdf]
+
+
+def _page_de_texte(lire):
+    """`create_stext_page` de `pymupdf.layout`, sans `TEXT_COLLECT_STRUCTURE` pour les PDF de SANS_STRUCTURE."""
+    def page_de_texte(page, flags):
+        if _sans_structure(page.parent.name):
+            flags &= ~pymupdf.TEXT_COLLECT_STRUCTURE
+        return lire(page, flags)
+    page_de_texte.lpa38 = True
+    return page_de_texte
 
 
 def _find_tables(page):
     """Le calcul lui-même, sous la forme sérialisée."""
-    _sans_structure()
+    from pymupdf.layout import pymupdf_util_base as base
+    if not getattr(base.create_stext_page, "lpa38", False):
+        base.create_stext_page = _page_de_texte(base.create_stext_page)
     try:
         raw = [t for t in page.find_tables().tables if t.row_count >= 2 and t.col_count >= 2]
         return [CachedTable.dump(t) for t in raw]
