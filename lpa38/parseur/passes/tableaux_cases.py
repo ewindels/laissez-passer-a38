@@ -29,6 +29,19 @@ class Cases(pymupdf.Rect):
         return any(c.contains(p) for c in self.cases)
 
 
+def _bord_droit(l, sides, par_x, xs, within):
+    """Le bord droit de la case dont `l` est le bord gauche : le premier bord par `x0` (à égalité, dans l'ordre
+    de `sides`) à une largeur de case, qui couvre `l` ou que `l` couvre. Trouvé par dichotomie, sans parcourir
+    tous les bords pour chacun : une page de graphiques en a des milliers."""
+    for k in par_x[bisect.bisect_left(xs, l.x0 + CASE_WIDTH[0] - 1e-6):]:
+        c = sides[k]
+        if c.x0 - l.x0 > CASE_WIDTH[1]:
+            return None
+        if c.x0 - l.x0 >= CASE_WIDTH[0] and (within(c, l) or within(l, c)):
+            return c
+    return None
+
+
 def _cases(page, taken):
     """Les cases de la page : cadres fermés de filets (deux bords verticaux, dont l'un couvre l'autre, et un
     filet en haut), coupés par leurs filets intérieurs ; et bandeaux de fond foncé de même largeur."""
@@ -46,10 +59,11 @@ def _cases(page, taken):
     covers = lambda y, a, b: sum(min(h.x1, b) - max(h.x0, a) for h in pres(y)
                                  if abs(h.y0 - y) <= 2 and h.x1 > a and h.x0 < b) >= 0.9 * (b - a)
     within = lambda a, b: a.y0 <= b.y0 + 2 and a.y1 >= b.y1 - 2
+    par_x = sorted(range(len(sides)), key=lambda k: (sides[k].x0, k))
+    xs = [sides[k].x0 for k in par_x]
     out = []
     for l in sides:
-        r = min((c for c in sides if CASE_WIDTH[0] <= c.x0 - l.x0 <= CASE_WIDTH[1] and (within(c, l) or within(l, c))),
-                key=lambda c: c.x0, default=None)
+        r = _bord_droit(l, sides, par_x, xs, within)
         if r is None:
             continue
         y0, y1 = max(l.y0, r.y0), min(l.y1, r.y1)
