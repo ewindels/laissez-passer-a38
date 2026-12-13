@@ -176,9 +176,9 @@ class _PoolSync:
     def __exit__(self, *a):
         return False
 
-    def submit(self, fn, *args):
+    def submit(self, fn, *args, **kw):
         fut = concurrent.futures.Future()
-        fut.set_result(fn(*args))
+        fut.set_result(fn(*args, **kw))
         return fut
 
 

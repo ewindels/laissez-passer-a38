@@ -58,9 +58,16 @@ def _trop_long(signum, frame):
     raise TimeoutError("construction trop longue (LPA38_DUREE_MAX)")
 
 
-def _un(fn, job, *args):
+# État de chaque job pendant `construire`, en mémoire partagée avec les processus (fork) : 1 commencé, 2 fini.
+# Quand le noyau tue un processus, tout le pool casse ; seuls les jobs commencés et pas finis sont suspects.
+_ETATS = None
+
+
+def _un(fn, job, *args, k=None):
     """Un document, dans sa durée maximale, puis ce qu'il gardait par page quitte la mémoire du processus, qui
     en construira d'autres."""
+    if k is not None and _ETATS is not None:
+        _ETATS[k] = 1
     signal.signal(signal.SIGALRM, _trop_long)
     signal.alarm(duree_max(job))
     try:
@@ -68,6 +75,8 @@ def _un(fn, job, *args):
     finally:
         signal.alarm(0)
         source.oublier()
+        if k is not None and _ETATS is not None:
+            _ETATS[k] = 2
 
 
 def en_cache(jobs):
@@ -79,25 +88,31 @@ def construire(fn, jobs, *args, t0=None, legers=()):
     """`fn(job, *args)` pour chaque job ; résultats dans l'ordre des jobs, `False` pour un document qui plante.
     `legers` : les indices des jobs dont les tableaux PyMuPDF sont en cache. Les autres passent d'abord, dans
     `processus_max()` processus de 2 Go avec leurs aides ; puis les légers, à 600 Mo chacun : un document sans
-    cache ne ralentit plus tout le lot. Si le noyau tue un processus (mémoire épuisée), ce qui est fini est
-    gardé et le reste de la phase repasse un document à la fois. La progression ne s'affiche que sur un terminal."""
+    cache ne ralentit plus tout le lot. Si le noyau tue un processus (mémoire épuisée, plantage), tout le pool
+    casse : les documents qui étaient en cours sont mis de côté, les autres reprennent en parallèle, et les
+    suspects repassent un à un à la fin ; celui qui tue encore son processus, seul, est en échec. La
+    progression ne s'affiche que sur un terminal."""
+    global _ETATS
     t0, results = t0 or time.time(), [None] * len(jobs)
+    _ETATS = multiprocessing.get_context("fork").Array("b", len(jobs), lock=False)
     legers = set(legers)
     for phase, mo in (([k for k in range(len(jobs)) if k not in legers], MO_DOCUMENT),
                       ([k for k in range(len(jobs)) if k in legers], MO_DOCUMENT_EN_CACHE)):
-        if not phase:
-            continue
-        n = max(1, min(len(phase), processus_max(mo)))
-        source.WORKERS = aides(n)
+        n_phase = max(1, min(len(phase), processus_max(mo))) if phase else 1
+        suspects = set()
         while reste := [k for k in phase if results[k] is None]:
-            casse = None
+            seuls = bool(suspects) and set(reste) <= suspects  # ne restent que les suspects : un à la fois
+            n = 1 if seuls else n_phase
+            source.WORKERS = aides(n)
+            lot = reste[:1] if seuls else [k for k in reste if k not in suspects]
+            casse = False
             with concurrent.futures.ProcessPoolExecutor(n, mp_context=multiprocessing.get_context("fork")) as ex:
-                futs = {ex.submit(_un, fn, jobs[k], *args): k for k in reste}
+                futs = {ex.submit(_un, fn, jobs[k], *args, k=k): k for k in lot}
                 for fut in concurrent.futures.as_completed(futs):
                     k = futs[fut]
                     exc = fut.exception()
                     if isinstance(exc, concurrent.futures.process.BrokenProcessPool):
-                        casse = casse or jobs[k]["id"]
+                        casse = True
                         continue
                     if exc:  # un document qui plante n'arrête pas les autres
                         print(f"{jobs[k]['id']} : échec · {type(exc).__name__}: {exc}", file=sys.stderr)
@@ -105,10 +120,16 @@ def construire(fn, jobs, *args, t0=None, legers=()):
                     fait = sum(r is not None for r in results)
                     sys.stderr.isatty() and print(f"\r[{fait}/{len(jobs)}] {jobs[k]['id']} ({time.time() - t0:.0f}s)\033[K",
                                                   end="" if fait < len(jobs) else "\n", file=sys.stderr, flush=True)
-            if casse and n == 1:
-                sys.exit(f"build : processus mort pendant {casse}, seul en mémoire : mémoire insuffisante ou plantage (dmesg)")
-            if casse:
-                print(f"processus mort pendant {casse} (mémoire épuisée ou plantage) : {sum(results[k] is None for k in phase)} "
-                      "document(s) repassent un à la fois")
-                n, source.WORKERS = 1, aides(1)
+            if not casse:
+                continue
+            if seuls:
+                print(f"{jobs[lot[0]]['id']} : échec · processus mort, seul en mémoire : mémoire insuffisante ou "
+                      "plantage (dmesg)", file=sys.stderr)
+                results[lot[0]] = False
+                continue
+            en_cours = {k for k in lot if results[k] is None and _ETATS[k] == 1} or {k for k in lot if results[k] is None}
+            suspects |= en_cours
+            print(f"processus mort pendant {', '.join(jobs[k]['id'] for k in sorted(en_cours))} (mémoire épuisée ou "
+                  "plantage) : ils repasseront seuls à la fin, les autres reprennent")
+    _ETATS = None
     return results
