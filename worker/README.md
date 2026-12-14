@@ -6,11 +6,11 @@ Le Worker de ce dossier sert le bucket R2 public (`lpa38`) qui héberge le site 
 
 Tout chemin est servi comme un objet ordinaire du bucket R2 (avec prise en charge de `Range` et des en-têtes conditionnels `ETag`, `If-None-Match`, `If-Modified-Since`), à trois règles près.
 
-**Recherche unifiée (`/recherche`).** `GET /recherche?q=<requête>` (Markdown court par défaut, `&format=json` optionnel) cherche sans sensibilité aux accents ni à la casse (`NFKD`), en ET strict puis repli OR pondéré, sur trois périmètres (inférés ou via `&type=catalogue|series|texte|tout`, `&limite=10`, max 50) :
+**Recherche unifiée (`/recherche`).** `GET /recherche?q=<requête>` (Markdown court par défaut, `&format=json` optionnel) interroge la base Cloudflare D1 FTS5 (`env.DB`, `unicode61 remove_diacritics 2`, classement **BM25**, ET strict puis repli OR) sur trois périmètres (`&type=catalogue|series|texte|tout`, `&limite=10`, max 50) :
 
-- **Catalogue** (`catalogue.json`, uniquement les documents publiés) : filtres `&collection=<col>`, `&annee=<AAAA>` ; renvoie le lien `/corpus/<col>/<id>/sommaire/racine.md`.
-- **Clés de séries** (`series/<serie>/serie.json`, découvertes via `etat-corpus.jsonl` ou `BUCKET.list`) : filtre `&serie=<nom>` ; cherche dans `cle`, `intitule` et `anciens` ; renvoie le lien `/series/<serie>/resume/<cle-encodee>.md`.
-- **Plein texte intra-document** (`&doc=<doc-id>&q=...`) : cherche dans `texte.md` (+ `texte.vues.json` ou `texte.octets.json`/`plan.json`, repli `blocs.jsonl`) ; renvoie les `bloc-id` pertinents, page, extrait court (~2 lignes) et lien `/corpus/<col>/<doc-id>/texte/<bloc-id>.md`.
+- **Catalogue** (`catalogue_fts`) : filtres `&collection=<col>`, `&annee=<AAAA>` ; renvoie `/corpus/<col>/<id>/sommaire/racine.md`.
+- **Clés de séries** (`series_fts`) : filtre `&serie=<nom>` ; cherche dans `cle`, `intitule` et `anciens` ; renvoie `/series/<serie>/resume/<cle-encodee>.md`.
+- **Plein texte** (`texte_fts`) : intra-document (`&doc=<doc-id>&q=...`) ou **inter-documents** (`&type=texte&q=...`, filtrable par `&collection=` et `&annee=`) ; renvoie `bloc_id`, `page`, extrait `snippet()` et `/corpus/<col>/<doc-id>/texte/<bloc-id>.md`.
 
 **Pages d'entité.** `s/<serie>/<slug>/` (ou `…/index.html`) n'est pas stocké : le Worker y sert le modèle `s/entite.html`, dont le script (`assets/entite.js`) retrouve la clé dans `series/<serie>/serie.json` et lit l'entité par la règle suivante. Le site garde ainsi ses adresses d'entité avec un seul fichier au lieu de près de 5 000.
 
@@ -47,7 +47,12 @@ Une réponse entière (GET sans `Range`, statut 200) est gardée dans le cache d
 ## Première mise en ligne
 
 1. Vérifier la syntaxe : `node --check worker/index.js` (Node n'est pas requis ailleurs dans le dépôt).
-2. Choisir le domaine, le déclarer dans `routes` de `wrangler.toml`, puis `npx wrangler deploy`.
+2. Créer la base D1 (`cd worker && npx wrangler d1 create lpa38`), renseigner `[[d1_databases]]` dans `wrangler.toml`, puis importer l'index :
+   ```bash
+   .venv/bin/python -m lpa38 indexer --d1 .cache/d1.sql
+   cd worker && npx wrangler d1 execute lpa38 --remote --file=../.cache/d1.sql
+   ```
+3. Choisir le domaine, le déclarer dans `routes` de `wrangler.toml`, puis `npx wrangler deploy`.
 3. Publier avec l'adresse publique et l'éditeur des mentions légales :
    ```bash
    LPA38_URL=https://<domaine> LPA38_EDITEUR="<nom, ou nom et adresse>" .venv/bin/python -m lpa38 publier

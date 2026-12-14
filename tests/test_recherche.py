@@ -232,7 +232,7 @@ class TestRechercheUnitaire(unittest.TestCase):
             self.assertTrue(data_or["repli_or"])
             self.assertTrue(data_or["catalogue"]["repli_or"])
             self.assertEqual(data_or["catalogue"]["resultats"][0]["id"], "plf-2026-vm-t2")
-            self.assertEqual(data_or["catalogue"]["resultats"][0]["termes_trouves"], 1)
+            self.assertGreaterEqual(data_or["catalogue"]["resultats"][0]["score"], 0)
 
             # Rendu Markdown signale explicitement le repli OR
             st, ct, md_body = recherche.executer_recherche(root, "q=allegements+introuvablexyz")
@@ -317,6 +317,13 @@ class TestRechercheUnitaire(unittest.TestCase):
             self.assertIn("p. 12", md)
             self.assertIn("/corpus/plr/rap-justice/plr-2024-rap-justice/texte/p012-y100.md", md)
 
+            # Plein texte inter-documents (sans doc=)
+            st, _, body = recherche.executer_recherche(root, "type=texte&q=credit+impot&format=json")
+            self.assertEqual(st, 200)
+            tx_all = json.loads(body.decode("utf-8"))["texte"]
+            self.assertEqual(tx_all["resultats"][0]["doc"], "plf-2026-vm-t2")
+            self.assertEqual(tx_all["resultats"][0]["bloc_id"], "p002-y100")
+
             # Document inexistant -> 404
             st, _, _ = recherche.executer_recherche(root, "doc=introuvable&q=test")
             self.assertEqual(st, 404)
@@ -324,7 +331,7 @@ class TestRechercheUnitaire(unittest.TestCase):
     def test_erreurs_400(self):
         with tempfile.TemporaryDirectory() as root:
             _creer_fixture(root)
-            for qs in ("", "q=+++", "type=inconnu&q=a", "format=xml&q=a", "limite=abc&q=a", "type=texte&q=a"):
+            for qs in ("", "q=+++", "type=inconnu&q=a", "format=xml&q=a", "limite=abc&q=a", "type=texte"):
                 st, _, _ = recherche.executer_recherche(root, qs)
                 self.assertEqual(st, 400, f"Attendu 400 pour `{qs}`")
 

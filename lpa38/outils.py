@@ -311,6 +311,17 @@ def mupdf_erreurs():
     return dict(collections.Counter(l.strip() for l in raw.splitlines() if l.strip()))
 
 
+def cmd_indexer(root, d1_sql=None):
+    """Construit `.cache/recherche.sqlite` (FTS5 BM25) et exporte le script D1 si `d1_sql` est donné."""
+    from . import recherche
+    dest, st = recherche.indexer(root)
+    print(f"index FTS5 : {st['catalogue']} doc(s), {st['series']} clé(s) de série, {st['texte']} tranche(s) de texte ({st['duree']}s) -> {dest}")
+    if d1_sql:
+        recherche.exporter_d1(dest, d1_sql)
+        print(f"export D1 -> {d1_sql}")
+    return 0
+
+
 def voir_a_plat(target, cible, ctrl, plusieurs=False):
     """Affiche les observations à plat d'un bloc tableau (`lpa38 voir --a-plat`)."""
     from . import structure

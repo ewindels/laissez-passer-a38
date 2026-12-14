@@ -23,9 +23,9 @@
 
 ## Accès des agents (après mise en ligne)
 
-L'interface HTTP existante couvre déjà le HTML sans JavaScript par section (`sitemap.xml`), la lecture par identifiant bornée (`sommaire/<id>.md`, `texte/<id>.md`, `tableaux/<id>.json`), les résumés de séries (`resume/<cle>.md`) et l'endpoint `/recherche` unifié (catalogue, clés de séries, plein texte intra-document). Restent, si le besoin se confirme après la mise en ligne :
+L'interface HTTP existante couvre déjà le HTML sans JavaScript par section (`sitemap.xml`), la lecture par identifiant bornée (`sommaire/<id>.md`, `texte/<id>.md`, `tableaux/<id>.json`), les résumés de séries (`resume/<cle>.md`), `/series/index.json` et l'endpoint `/recherche` unifié sur SQLite/D1 FTS5 BM25 (catalogue, clés de séries, plein texte intra-document et inter-documents). Restent, si le besoin se confirme après la mise en ligne :
 
-- **Recherche plein texte inter-documents** : index plein texte global par mots-clés (D1 FTS5 ou index statique découpé sur R2) filtrable par collection et par année ; recherche sémantique éventuellement ensuite, en complément.
+- **Recherche sémantique** (en complément de FTS5 BM25, si nécessaire).
 - **Pages d'entité de série sans JavaScript** : `s/entite.html` reste dessiné en JavaScript ; les écrire en HTML statique si les moteurs de recherche ne les indexent pas.
 - **Tableaux en CSV et requêtes SQL** : `/corpus/…/<doc-id>/tableaux/<tableau-id>.csv` (à produire au build si utile) et `/requete?sql=…` en lecture seule sur les observations avec provenance (aujourd'hui possible seulement avec DuckDB à distance sur `observations.parquet`).
 - **Serveur MCP** (`chercher`, `sommaire`, `lire`, `tableau`, `requete`) : mince enveloppe des mêmes endpoints HTTP, une fois le site en ligne.

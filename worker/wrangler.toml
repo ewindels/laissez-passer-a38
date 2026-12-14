@@ -7,6 +7,12 @@ compatibility_date = "2025-01-01"
 binding = "BUCKET"
 bucket_name = "lpa38"
 
+# Base D1 FTS5 pour /recherche (BM25) : créer avec `npx wrangler d1 create lpa38`, puis renseigner database_id.
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "lpa38"
+# database_id = "<id>"
+
 # Le domaine public : on le retire du bucket (R2 > Settings > Custom Domains), puis on le donne au Worker.
 # Sans domaine, le Worker répond sur <name>.<compte>.workers.dev.
 # routes = [{ pattern = "<domaine public>", custom_domain = true }]

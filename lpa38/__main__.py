@@ -580,6 +580,9 @@ def main(argv=None):
             lambda a, cat: depot.servir(ROOT, a.host, a.port))
     c.add_argument("--host", default="127.0.0.1")
     c.add_argument("--port", type=int, default=8787)
+    c = cmd("indexer", "construit l'index SQLite FTS5 (.cache/recherche.sqlite) pour /recherche (et export D1 avec --d1)",
+            lambda a, cat: outils.cmd_indexer(ROOT, a.d1))
+    c.add_argument("--d1", metavar="fichier.sql", help="exporte aussi le script SQL pour Cloudflare D1")
     a = p.parse_args(argv)
     return a.fn(a, catalogue()) or 0
 
