@@ -888,6 +888,150 @@
           }
         }
       }
+    },
+    {
+      "nom": "politiques-transversales",
+      "domaine": "budget-de-l-etat",
+      "titre": "Crédits consacrés aux politiques transversales de l'État (DPT)",
+      "collections": [
+        "plf/dpt-action-exterieure-de-l-etat",
+        "plf/dpt-amenagement-du-territoire",
+        "plf/dpt-defense-et-securite-nationale",
+        "plf/dpt-developpement-international-de-l-economie-francaise-et-commerce-exterieur",
+        "plf/dpt-evasion-et-fraude-fiscales",
+        "plf/dpt-inclusion-sociale",
+        "plf/dpt-justice-des-mineurs",
+        "plf/dpt-lutte-contre-le-changement-climatique",
+        "plf/dpt-outre-mer",
+        "plf/dpt-politique-de-l-egalite-entre-les-femmes-et-les-hommes",
+        "plf/dpt-politique-de-lutte-contre-les-drogues-et-les-conduites-addictives",
+        "plf/dpt-politique-du-tourisme",
+        "plf/dpt-politique-en-faveur-de-la-jeunesse",
+        "plf/dpt-politique-francaise-de-l-immigration-et-de-l-integration",
+        "plf/dpt-politique-francaise-en-faveur-du-developpement",
+        "plf/dpt-politique-immobiliere-de-l-etat",
+        "plf/dpt-politique-maritime-de-la-france",
+        "plf/dpt-prevention-de-la-delinquance-et-de-la-radicalisation",
+        "plf/dpt-prevention-en-sante",
+        "plf/dpt-racisme-et-discriminations",
+        "plf/dpt-securite-civile",
+        "plf/dpt-securite-routiere",
+        "plf/dpt-ville"
+      ],
+      "unite": "€",
+      "description": "Lecteur déclaratif (sans Python) : total des crédits (AE et CP, Exécution N-2, LFI(+LFR) N-1 et PLF N, en euros convertis en M€) consacrés à chacune des 23 politiques transversales de l'État (Documents de politique transversale annexés au PLF, 2019–2027).",
+      "source": [
+        "plf-2019-dpt-ville#p056-t254",
+        "plf-2022-dpt-ville#p055-t270",
+        "plf-2026-dpt-ville#p014-t239"
+      ],
+      "formes": [
+        {
+          "nom": "dpt-total-credits",
+          "sens": "Tableau récapitulatif d'évaluation des crédits consacrés à la politique transversale (ligne Total, AE et CP en euros, Exécution N-2, LFI(+LFR) N-1, PLF N).",
+          "reconnaitre": {
+            "libelles": "^numero et intitule du programme.*de l'action\\|",
+            "sauf": [
+              "\\baxe\\s+\\d",
+              "presentation strategique",
+              "programme p\\d{3}"
+            ],
+            "rangee": "^total$"
+          },
+          "colonnes_chemins": true,
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^total$",
+              {}
+            ]
+          ],
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "execution.*autorisations d'engagement",
+              "grandeur": "ae",
+              "nature": "realisation",
+              "reference": "execution",
+              "exercice": "requis"
+            },
+            {
+              "motif": "execution.*credits de paiement",
+              "grandeur": "cp",
+              "nature": "realisation",
+              "reference": "execution",
+              "exercice": "requis"
+            },
+            {
+              "motif": "lfi.*lfr.*autorisations d'engagement",
+              "grandeur": "ae",
+              "nature": "prevision",
+              "reference": "lfi-lfr",
+              "exercice": "requis"
+            },
+            {
+              "motif": "lfi.*lfr.*credits de paiement",
+              "grandeur": "cp",
+              "nature": "prevision",
+              "reference": "lfi-lfr",
+              "exercice": "requis"
+            },
+            {
+              "motif": "lfi.*autorisations d'engagement",
+              "grandeur": "ae",
+              "nature": "prevision",
+              "reference": "lfi",
+              "exercice": "requis"
+            },
+            {
+              "motif": "lfi.*credits de paiement",
+              "grandeur": "cp",
+              "nature": "prevision",
+              "reference": "lfi",
+              "exercice": "requis"
+            },
+            {
+              "motif": "plf.*autorisations d'engagement",
+              "grandeur": "ae",
+              "nature": "prevision",
+              "reference": "plf",
+              "exercice": "requis"
+            },
+            {
+              "motif": "plf.*credits de paiement",
+              "grandeur": "cp",
+              "nature": "prevision",
+              "reference": "plf",
+              "exercice": "requis"
+            }
+          ]
+        }
+      ],
+      "serie": {
+        "cle": "politique:{collection}",
+        "intitule": "titre",
+        "unites": {
+          "ae": "M€",
+          "cp": "M€"
+        },
+        "resume": [
+          "grandeur",
+          "nature",
+          "reference"
+        ],
+        "meta": {
+          "description": "Crédits budgétaires totaux (AE et CP, en millions d'euros, convertis depuis les euros imprimés) consacrés à chaque politique transversale de l'État (Documents de politique transversale annexés au PLF, 2019–2027).",
+          "cle": "politique:<dpt-slug>",
+          "grandeurs": {
+            "ae": "Autorisations d'engagement, en millions d'euros",
+            "cp": "Crédits de paiement, en millions d'euros"
+          },
+          "natures": {
+            "realisation": "Exécution constatée N-2",
+            "prevision": "LFI (+ LFR) N-1 ou PLF N"
+          }
+        }
+      }
     }
   ],
   "champs": [

@@ -13,7 +13,7 @@ import time
 
 import pymupdf
 
-from . import admission, cache, collection, depot, diff, outils, parallele, resume, series, signalements, structure, \
+from . import admission, cache, collection, depot, diff, outils, parallele, resume, schemas, series, signalements, structure, \
     verification
 from .build import build
 from .corrections import EXEMPLE_LOT, NATURES, append, get_path, load, load_lot, parse_path, path_for, target_root
@@ -428,17 +428,8 @@ def cmd_voir(a, cat):
         if i and not (champ and len(cibles) > 1):
             print()
         if a.a_plat:
-            if not target.get("tableau"):
-                print(f"{cible} n'est pas un tableau", file=sys.stderr)
-                return 1
-            if len(cibles) > 1:
-                print(f"=== {cible} ===")
-            for o in structure.observations(target["tableau"], [e for e in ctrl.get("totaux", []) if e["tableau"] == cible]):
-                ligne = f" [{o['ligne_nom'] or o['ligne']}]" if o["ligne"] else ""
-                print(f"{o['rangee']:3d} {' › '.join(o['rangee_chemin'])}{ligne} | {' › '.join(o['colonne_chemin'])} = "
-                      + (str(o["valeur"]) if o["valeur"] is not None else o["etat"])
-                      + (f" {o['unite']}" if o["unite"] else "") + (" (agrégat)" if o["agregat"] else "")
-                      + (f" · {o['controle']}" if o["controle"] else "") + (f" · {o['defaut']}" if o["defaut"] else ""))
+            if rc := outils.voir_a_plat(target, cible, ctrl, len(cibles) > 1):
+                return rc
         elif not champ and not a.complet and target.get("tableau"):
             outils.voir_tableau(target)
         elif champ and len(cibles) > 1:
@@ -569,6 +560,9 @@ def main(argv=None):
     c.add_argument("--serie")
     c.add_argument("--type", help="aberrant, trou, somme-impot…")
     c.add_argument("--max", type=int, default=50)
+    c = cmd("schemas", "réapplique les schémas de famille sur corpus/ sans relire les PDF et met à jour les Parquet",
+            lambda a, cat: schemas.appliquer_corpus([cat[i] for i in sel_ids(a, cat)], cat, ROOT, set(a.collection or ())) and 0, "*")
+    c.add_argument("--collection", action="append", metavar="col", help="limiter à une ou plusieurs collections")
     c_sync = cmd("sync", "copie archive/ et synchronise .cache/ref/ depuis R2 (via rclone)",
                  lambda a, cat: depot.sync(ROOT, a.remote, a.dry_run, a.archive))
     c = cmd("publier", "publie archive/, corpus/, series/ et le site sur R2, met à jour .cache/ref/ et etat-corpus.jsonl",

@@ -467,7 +467,39 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
             messages.append(f"  écarts reconnus sans objet ({mod.SERIE}) : "
                             + "; ".join(" ".join(str(x) for x in k if x) for k in s_sans))
         anomalies = anomalies + s_an
+    ecrire_index(root)
     return messages, anomalies
+
+
+def ecrire_index(root):
+    """Écrit `series/index.json` : le catalogue machine de toutes les séries construites dans `series/`."""
+    base = os.path.join(root, "series")
+    if not os.path.isdir(base):
+        return None
+    noms = list(SERIES) + sorted(d for d in os.listdir(base) if d not in SERIES and os.path.isdir(os.path.join(base, d)))
+    entrees = []
+    for nom in noms:
+        p = os.path.join(base, nom, "serie.json")
+        if not os.path.isfile(p):
+            continue
+        with open(p) as f:
+            s = json.load(f)
+        entrees.append({
+            "serie": s.get("serie", nom),
+            "domaine": s.get("domaine"),
+            "schema": s.get("schema"),
+            "description": s.get("description"),
+            "cle": s.get("cle"),
+            "unites": s.get("unites"),
+            "etats_points": s.get("etats_points"),
+            "nb_cles": len(s.get("cles") or ()),
+            "nb_editions": len(s.get("editions") or ()),
+        })
+    out = os.path.join(base, "index.json")
+    with open(out, "w") as f:
+        json.dump({"series": entrees}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    return out
 
 
 def _parquet(path, points):

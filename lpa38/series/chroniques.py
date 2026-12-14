@@ -99,7 +99,8 @@ class Flux:
         def lire(entry, out):
             tabs = series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") == SCHEMA
                                    and t["famille"]["forme"] in self.formes)
-            return {"tableaux": tabs} if tabs else None
+            return {"tableaux": tabs, "collection": entry["collection"].split("/", 1)[-1],
+                    "titre": entry.get("titre") or entry["id"]} if tabs else None
 
         eds = []
         for col in self.lecteur["collections"]:
@@ -108,14 +109,16 @@ class Flux:
             )
         return sorted(eds, key=lambda x: (x["millesime"], x["id"]))
 
-    def _cle(self, dims, resoudre):
+    def _cle(self, dims, resoudre, ed=None):
         """(clé, intitulé) de la cellule, ou None si la série ne la suit pas."""
         if "cles" in self.spec:
             return self.cles.get((dims["grandeur"], dims.get("perimetre")))
         s = slug(dims.get("libelle") or "")
         if not s:
             return None
-        return resoudre(self.spec["cle"].format(slug=s, **dims)), dims["libelle"]
+        col = (ed or {}).get("collection", "")
+        intitule = (ed or {}).get("titre") if self.spec.get("intitule") == "titre" else dims["libelle"]
+        return resoudre(self.spec["cle"].format(slug=s, collection=col, **dims)), intitule
 
     def _attributs(self, cle, dims):
         out = {}
@@ -127,7 +130,7 @@ class Flux:
         """Le point de la cellule (i, j), ou None (cellule sans montant, ou déjà lue dans l'édition)."""
         sp = self.spec
         val, etat, txt = valeur(t, i, j, sp.get("recoller_milliers"), dims.get("unite"))
-        unique = (cle, dims["exercice"], dims.get("nature"), dims.get("reference"))
+        unique = (cle, dims["exercice"], dims["grandeur"], dims.get("nature"), dims.get("reference"))
         if etat in ECARTES or unique in vus:
             return None
         vus.add(unique)
@@ -153,7 +156,7 @@ class Flux:
                 continue
             for j, _ in fam["colonnes"]:
                 dims = schemas.dimensions(idx, i, j)
-                if not dims or not (ci := self._cle(dims, resoudre)):
+                if not dims or not (ci := self._cle(dims, resoudre, ed)):
                     continue
                 if p := self._point(t, i, j, dims, ci[0], ed, vus):
                     groupes.setdefault((i, ci[0]), (ci[1], self._attributs(ci[0], dims), []))[2].append((p, dims))

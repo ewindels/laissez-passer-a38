@@ -172,10 +172,12 @@ def lire_colonnes(forme, t, doc):
     """Nomme les colonnes de mesure et de texte d'un tableau `t` selon `forme`. Rend `(colonnes, textes, debut)` :
     `colonnes` ({j: dims}), `textes` ({j: nom_dimension}), `debut` (0 si la première colonne est une dimension
     de texte, 1 sinon)."""
-    cols = [norm(c) for c in t.get("colonnes") or []]
+    bruts = ([" ".join(ch) for ch in t["colonnes_chemins"]]
+             if forme.get("colonnes_chemins") and t.get("colonnes_chemins") else t.get("colonnes") or [])
+    cols = [norm(c) for c in bruts]
     lus = forme.get("lus") or {}
     debut = 0 if cols and "dimension" in (colonne(forme, cols[0]) or {}) else 1
-    unite = " ".join(t["colonnes"][0].split()) if forme.get("unite_colonne_0") and cols and \
+    unite = " ".join(bruts[0].split()) if forme.get("unite_colonne_0") and cols and \
         re.search(forme["unite_colonne_0"], cols[0]) else None
     colonnes, textes = {}, {}
     for j in range(debut, len(cols)):
@@ -188,7 +190,7 @@ def lire_colonnes(forme, t, doc):
         if "grandeur" not in spec:
             continue
         d = {k: v for k, v in spec.items() if k not in ("motif", "exercice", "selon_exercice")}
-        reste, brut = cols[j], " ".join(t["colonnes"][j].split())
+        reste, brut = cols[j], " ".join(bruts[j].split())
         for nom, motif in lus.items():
             m = re.search(motif, brut, re.I)
             if m:
@@ -299,7 +301,7 @@ def lire_libelles(schema, forme, t, doc):
     if forme.get("rangees") == "motifs" and not rangees:
         return None
     return {"nom": schema["famille"], "forme": forme["nom"], "rangees": rangees,
-            "colonnes": sorted(colonnes.items()), "ecarts": []}
+            "colonnes": [[j, d] for j, d in sorted(colonnes.items())], "ecarts": []}
 
 
 def appliquer(schema, blocks, doc_id, parseur=None, lecteurs=None):
@@ -388,3 +390,46 @@ def noms(blocks):
         if chemin:
             out[b["id"]] = " › ".join(chemin)
     return out
+
+
+def appliquer_corpus(entries, cat, root, collections=None):
+    """Réapplique les schémas de famille sur les `tableaux.jsonl` déjà construits (sans relire les PDF),
+    met à jour les `.parquet` des collections touchées et estampille le cache. Rend `(lus, modifies, cols)`."""
+    import time
+    from . import cache, collection, sortie
+
+    t0 = time.time()
+    cibles = [e for e in entries if not collections or e.get("collection") in collections]
+    lus, modifies, cols_touchees, traites = 0, 0, set(), []
+    for entry in cibles:
+        out = os.path.join(root, "corpus", entry["collection"], entry["id"])
+        p_blocs, p_tabs = os.path.join(out, "blocs.jsonl"), os.path.join(out, sortie.TABLES)
+        if not (os.path.isfile(p_blocs) and os.path.isfile(p_tabs)):
+            continue
+        lus += 1
+        with open(p_blocs) as f:
+            blocks = [json.loads(l) for l in f if l.strip()]
+        tables_orig = sortie.load_tables(out)
+        avant = {tid: t.get("famille") for tid, t in tables_orig.items()}
+        ordre_ids = list(tables_orig)
+        for b in blocks:
+            if b.get("type") == "tableau" and b["id"] in tables_orig:
+                b["tableau"] = {k: v for k, v in tables_orig[b["id"]].items() if k not in ("doc", "famille")}
+        parser = collection.get(entry.get("parseur"))
+        for sch in du_parseur(entry.get("parseur"), root, entry.get("collection")):
+            appliquer(sch, blocks, entry["id"], parseur=parser, lecteurs=collection.LECTEURS_SCHEMAS)
+        if hasattr(parser, "enrichir_tableaux"):
+            parser.enrichir_tableaux(blocks, entry)
+        par_id = {b["id"]: b["tableau"] for b in blocks if b.get("type") == "tableau" and "tableau" in b}
+        apres = {tid: par_id[tid].get("famille") for tid in ordre_ids if tid in par_id}
+        if apres != avant:
+            sortie.write_tables(out, entry["id"], [par_id[tid] for tid in ordre_ids if tid in par_id])
+            modifies += 1
+            cols_touchees.add(entry["collection"])
+        traites.append(entry["id"])
+    for col in sorted(cols_touchees):
+        sortie.write_package(root, col, [e for e in cat.values() if e.get("collection") == col])
+    if traites:
+        cache.estampiller(traites, cat, root)
+    print(f"schemas : {lus} document(s) lus, {modifies} modifié(s), {len(cols_touchees)} collection(s) en Parquet ({time.time() - t0:.1f}s)")
+    return lus, modifies, sorted(cols_touchees)
