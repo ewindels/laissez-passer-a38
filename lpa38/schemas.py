@@ -119,21 +119,32 @@ def resoudre_exercice(spec, annee, doc, col0=None):
     return doc["annee"] - 1 if e == "N-1" and doc["annee"] else doc["annee"]
 
 
+def _motifs(v):
+    return [v] if isinstance(v, str) else list(v or ())
+
+
 def reconnaitre_forme(schema, t, titres):
     """La forme du tableau `t`, sous les titres `titres` (le plus récent en dernier), ou None. `titre` : des
     motifs que doit tous imprimer le titre juste au-dessus ; `section` : un motif que doit imprimer l'un des
-    trois derniers titres (la partie du document où est le tableau) ; `libelles` : un motif que doit imprimer
-    l'en-tête entier, ses libellés de colonnes dans l'ordre joints par « | » ; `unite` : un motif que doit
-    imprimer l'unité du tableau ; `rangee` : un motif que doit imprimer l'une de ses rangées, dans l'une de
-    ses trois premières cellules."""
+    trois derniers titres (la partie du document où est le tableau) ; `nom` : un ou plusieurs motifs que doit
+    imprimer le nom ou la légende du tableau ; `sauf` : un ou plusieurs motifs qui écartent la forme (dans le
+    nom, la légende ou l'en-tête) ; `libelles` : un motif que doit imprimer l'en-tête entier, ses libellés de
+    colonnes dans l'ordre joints par « | » ; `unite` : un motif que doit imprimer l'unité du tableau ; `rangee` :
+    un motif que doit imprimer l'une de ses rangées, dans l'une de ses trois premières cellules."""
     cols = [norm(c) for c in t.get("colonnes") or []]
     if not cols:
         return None
+    nom_tab = norm((t.get("nom") or "") + " " + (t.get("legende") or ""))
+    tout_tab = nom_tab + " " + " ".join(cols)
     for f in schema["formes"]:
         r = f["reconnaitre"]
         if "titre" in r and not (titres and all(re.search(m, norm(titres[-1])) for m in r["titre"])):
             continue
         if "section" in r and not re.search(r["section"], norm(" ".join(titres[-3:]))):
+            continue
+        if "nom" in r and not all(re.search(m, nom_tab) for m in _motifs(r["nom"])):
+            continue
+        if "sauf" in r and any(re.search(m, tout_tab) for m in _motifs(r["sauf"])):
             continue
         if "colonne_0" in r and not (re.search(r["colonne_0"], cols[0]) and "programme" not in cols[0]):
             continue
@@ -144,8 +155,7 @@ def reconnaitre_forme(schema, t, titres):
         if "rangee" in r and not any(re.search(r["rangee"], norm(c)) for ligne in t.get("lignes") or []
                                      for c in ligne[:3]):
             continue
-        motifs = [r["colonnes"]] if isinstance(r.get("colonnes"), str) else r.get("colonnes") or []
-        if not all(any(re.search(m, c) for c in cols[1:]) for m in motifs):
+        if not all(any(re.search(m, c) for c in cols[1:]) for m in _motifs(r.get("colonnes"))):
             continue
         return f
     return None
@@ -237,15 +247,45 @@ def _suites(schema, forme, t, rangees, mesures):
     return out
 
 
+def _cellule_libelle(r, mode):
+    """Le texte brut de la cellule de libellé d'une rangée `r`, selon `colonne_libelle` (0 par défaut,
+    un rang entier, ou `"premiere_non_vide"` parmi les trois premières cellules)."""
+    if not r:
+        return ""
+    if mode == "premiere_non_vide":
+        return next((" ".join((c or "").split()) for c in r[:3] if (c or "").strip()), "")
+    j = mode if isinstance(mode, int) else 0
+    return r[j] if j < len(r) else ""
+
+
+def _annees_provisoires(blocks, idx, motif="provisoire"):
+    """Années marquées comme provisoires dans la note immédiatement adjacente au tableau `blocks[idx]`."""
+    page = blocks[idx].get("page")
+    out = set()
+    for k in range(max(0, idx - 2), min(len(blocks), idx + 3)):
+        if k == idx or blocks[k].get("page") != page:
+            continue
+        for m in re.finditer(r"note\s*:([^.!?]+)", blocks[k].get("texte") or "", flags=re.I):
+            if re.search(motif, norm(m.group(1))):
+                out.update(int(y) for y in ANNEE.findall(m.group(1)))
+    return out
+
+
 def lire_libelles(schema, forme, t, doc):
     """Lecture générique d'une forme par libellé : une rangée par libellé non vide de la première colonne
     (toutes les lignes non vides avec `"rangees": "toutes"` et `_suites`, ou les libellés reconnus par
     `"rangees": "motifs"`), ses colonnes de texte (`dimension`) en dimensions de la rangée, et ses colonnes
     de mesure reconnues par `lire_colonnes`."""
     colonnes, textes, debut = lire_colonnes(forme, t, doc)
+    if forme.get("min_colonnes") and len(colonnes) < forme["min_colonnes"]:
+        return None
+    col_lib, ignorer = forme.get("colonne_libelle", 0), forme.get("ignorer_rangees")
     rangees = []
     for i, r in enumerate(t.get("lignes") or []):
-        lab = "" if not debut or not r else r[0].strip() if forme.get("libelle_brut") else libelle(r[0])
+        brut = "" if not debut else _cellule_libelle(r, col_lib)
+        lab = brut.strip() if forme.get("libelle_brut") else libelle(brut)
+        if ignorer and lab and re.search(ignorer, norm(lab)):
+            continue
         if forme.get("rangees") == "motifs":
             dims = next((d for motif, d in forme["motifs"] if re.search(motif, norm(lab))), None)
             if dims is not None:
@@ -273,7 +313,7 @@ def appliquer(schema, blocks, doc_id, parseur=None, lecteurs=None):
     annee = ANNEE.search(doc_id)
     doc = {"annee": int(annee.group(1)) if annee else None}
     titres, lus = [], []
-    for b in blocks:
+    for idx, b in enumerate(blocks):
         if b["type"] == "titre":
             titres.append(" ".join(b.get("texte", "").split()))
             continue
@@ -285,6 +325,11 @@ def appliquer(schema, blocks, doc_id, parseur=None, lecteurs=None):
         f = lire_libelles(schema, forme, b["tableau"], doc)
         if f is None:
             continue
+        if np := forme.get("note_provisoire"):
+            provisoires = _annees_provisoires(blocks, idx, np if isinstance(np, str) else "provisoire")
+            for _, dims in f["colonnes"]:
+                if dims.get("exercice") in provisoires:
+                    dims["reference"] = "provisoire"
         b["tableau"]["famille"] = f
         lus.append(b)
     return lus

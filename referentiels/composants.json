@@ -9,6 +9,8 @@
     "colonne": {"role": "cle", "type": "integer", "sens": "rang de la colonne"},
     "domaine": {"role": "attribut", "type": "string", "sens": "le thème du tableau dans un schéma qui en couvre plusieurs (montants) : il ne change pas sa structure",
       "codes": {
+        "budget-de-l-etat": {"sens": "budget de l'État (crédits, emplois, performance)"},
+        "fiscalite": {"sens": "recettes fiscales et dépenses fiscales de l'État"},
         "protection-sociale": {"sens": "sécurité sociale : exonérations, recettes affectées"},
         "environnement": {"sens": "fiscalité environnementale (Budget vert)"},
         "formation-professionnelle": {"sens": "formation professionnelle et apprentissage"},

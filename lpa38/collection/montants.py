@@ -7,12 +7,11 @@ un lecteur sans Python est déclaratif : ses formes (`reconnaitre`, `colonnes`, 
 """
 
 from .. import schemas
-from . import budget_vert_schemas, cpf_schemas, social_schemas
+from . import cpf_schemas, social_schemas
 
 LECTEURS = {
     "exonerations-sociales": social_schemas.lire_exonerations,
     "recettes-sociales": social_schemas.lire_recettes,
-    "composante-carbone": budget_vert_schemas.lire_composante_carbone,
     "cpf": cpf_schemas.lire_cpf,
 }
 

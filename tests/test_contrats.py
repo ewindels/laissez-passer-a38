@@ -158,6 +158,11 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
                     self.assertEqual(len(formes), len(set(formes)))
                     self.assertLessEqual({lc["domaine"] for lc in s["lecteurs"]}, set(comp["domaine"]["codes"]))
         codes = {n: c.get("codes") or {} for n, c in comp.items()}
+        for nom, m in series.META_DEFAUT.items():
+            with self.subTest(serie=nom):
+                self.assertIn(m["domaine"], codes["domaine"])
+                self.assertLessEqual(set(m.get("unites", ())), set(codes["grandeur"]))
+                self.assertLessEqual(set(m.get("unites", {}).values()), set(codes["unite"]))
         for nom, f in chroniques.flux().items():
             spec = f.spec
             with self.subTest(flux=nom):
@@ -200,6 +205,42 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
                           "serie": {"cle": "a:{slug}", "resume": ["nature", "reference"]}}],
         }
         self.assertEqual(cache._pour_empreinte(base), cache._pour_empreinte(modifie))
+
+    def test_schemas_briques_declaratives(self):
+        from lpa38 import schemas
+        sch = {
+            "famille": "montants",
+            "formes": [{
+                "nom": "demo",
+                "reconnaitre": {"nom": ["carbone", "recettes"], "sauf": "exclu", "colonnes": "^2024$"},
+                "min_colonnes": 2,
+                "colonne_libelle": "premiere_non_vide",
+                "ignorer_rangees": "^source",
+                "libelle": "libelle",
+                "note_provisoire": True,
+                "colonnes": [{"motif": "^20\\d{2}$", "grandeur": "recette", "nature": "realisation",
+                              "reference": "constate", "exercice": "requis"}],
+            }],
+        }
+        blocks = [
+            {"id": "p001-t010", "page": 1, "type": "tableau", "tableau": {
+                "nom": "Recettes fiscales de la composante carbone",
+                "colonnes": ["", "2024", "2025"],
+                "lignes": [["", "Recettes nettes", "8,5", "9,1"], ["Source : CGDD", "", "", ""]],
+            }},
+            {"id": "p001-y090", "page": 1, "type": "note", "texte": "Note : données 2025 provisoires."},
+            {"id": "p001-t120", "page": 1, "type": "tableau", "tableau": {
+                "nom": "Recettes carbone exclu",
+                "colonnes": ["", "2024", "2025"],
+                "lignes": [["Recettes nettes", "1", "2"]],
+            }},
+        ]
+        lus = schemas.appliquer(sch, blocks, "doc-2026")
+        self.assertEqual([b["id"] for b in lus], ["p001-t010"])
+        fam = lus[0]["tableau"]["famille"]
+        self.assertEqual(fam["rangees"], [[0, {"libelle": "Recettes nettes"}]])
+        self.assertEqual({d["exercice"]: d["reference"] for _, d in fam["colonnes"]},
+                         {2024: "constate", 2025: "provisoire"})
 
 
 class TestReglesCollectionsEtFrontmatter(unittest.TestCase):

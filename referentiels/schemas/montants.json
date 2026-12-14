@@ -280,7 +280,7 @@
         "plf/divers"
       ],
       "unite": "Md€",
-      "description": "Lu par lpa38/collection/budget_vert_schemas.py. Il décrit la chronique annuelle des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies dans le rapport sur l'impact environnemental du budget de l'État (Budget vert, depuis 2014), en milliards d'euros.",
+      "description": "Lecteur déclaratif (sans Python) : chronique annuelle des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies dans le rapport sur l'impact environnemental du budget de l'État (Budget vert, depuis 2014), en milliards d'euros.",
       "source": [
         "plf-2026-budget-vert#p299-t519",
         "plf-2027-jaune-budget-vert#p302-t490"
@@ -289,7 +289,25 @@
         {
           "nom": "chronique-recettes",
           "sens": "Chronique annuelle des recettes fiscales nettes liées à la composante carbone de l'accise sur les énergies, en Md€.",
+          "reconnaitre": {
+            "nom": [
+              "composante",
+              "recettes fiscales nettes|chronique"
+            ],
+            "colonnes": "^2014$",
+            "rangee": "^recettes"
+          },
+          "min_colonnes": 5,
+          "colonne_libelle": "premiere_non_vide",
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^recettes",
+              {}
+            ]
+          ],
           "libelle": "libelle",
+          "note_provisoire": true,
           "colonnes": [
             {
               "motif": "^20\\d{2}$",

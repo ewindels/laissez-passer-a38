@@ -265,6 +265,20 @@ def _intitules(e):
     return None, []
 
 
+META_DEFAUT = {
+    "depenses-fiscales": {"domaine": "fiscalite", "unites": {"cout": "M€"}},
+    "depenses-fiscales-par-impot": {"schema": "depenses-fiscales-par-impot", "domaine": "fiscalite"},
+    "depenses-fiscales-par-mission": {"schema": "depenses-fiscales-par-mission", "domaine": "fiscalite"},
+    "depenses-fiscales-par-fiabilite": {"schema": "depenses-fiscales-par-fiabilite", "domaine": "fiscalite"},
+    "depenses-fiscales-plus-couteuses": {"schema": "depenses-fiscales-plus-couteuses", "domaine": "fiscalite"},
+    "indicateurs-performance": {"schema": "indicateurs-performance", "domaine": "budget-de-l-etat"},
+    "credits-budgetaires": {"schema": "credits-par-action", "domaine": "budget-de-l-etat", "unites": {"ae": "€", "cp": "€"}},
+    "recettes-fiscales": {"schema": "recettes-fiscales", "domaine": "fiscalite", "unites": {"recette": "M€"}},
+    "emplois": {"schema": "emplois-par-categorie", "domaine": "budget-de-l-etat",
+                "unites": {"etpt": "ETPT", "entrees": "ETP", "sorties": "ETP", "schema-emplois": "ETP"}},
+}
+
+
 def ecrire(d, meta, entites, points, etats=None, liens=None):
     """Écrit la série dans `d`. Chaque ligne d'`entites.jsonl` est l'entité, puis ses `etats` (si `etats`
     est donné), ses `evaluations` (si `liens` est donné) et ses `points`, sans leur `cle` : la ligne la
@@ -280,6 +294,16 @@ def ecrire(d, meta, entites, points, etats=None, liens=None):
     for e in entites:
         cour, anciens = _intitules(e)
         cles.append({"cle": e["cle"], "intitule": cour, **({"anciens": anciens} if anciens else {})})
+    meta = {**META_DEFAUT.get(meta.get("serie"), {}), **meta}
+    meta.setdefault("etats_points", etats_points(points))
+    if "unites" not in meta:
+        par_g = defaultdict(set)
+        for p in points:
+            if p.get("grandeur") and p.get("unite"):
+                par_g[p["grandeur"]].add(p["unite"])
+        unites = {g: next(iter(us)) for g, us in sorted(par_g.items()) if len(us) == 1}
+        if unites:
+            meta["unites"] = unites
     tete = json.dumps({k: v for k, v in meta.items() if k != "cles"}, ensure_ascii=False, indent=1)
     with open(os.path.join(d, "serie.json"), "w") as f:  # une clé par ligne : la liste reste légère
         f.write(tete[:-2] + f',\n "adresse_entite": {json.dumps(ADRESSE, ensure_ascii=False)},\n "cles": [\n'

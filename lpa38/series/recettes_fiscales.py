@@ -412,6 +412,7 @@ def construire(eds, ref):
                 pt = {
                     "cle": cle,
                     "annee": v.get("annee"),
+                    "grandeur": "recette",
                     "nature": v.get("nature"),
                     "reference": v.get("reference"),
                     "etat": v.get("etat"),
