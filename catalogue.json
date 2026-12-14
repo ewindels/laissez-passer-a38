@@ -70701,6 +70701,27 @@
       },
       "parseur": "",
       "a_completer": []
+    },
+    {
+      "id": "assemblee-nationale-2018-r989-telephone-portable",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport sur la proposition de loi relative à l'encadrement de l'utilisation du téléphone portable dans les écoles et les collèges",
+      "sous_titre": "N° 989, commission des affaires culturelles et de l'éducation, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2018,
+      "type": "rapport-parlementaire",
+      "date_publication": "2018-05-29",
+      "page_publication": "https://www.assemblee-nationale.fr/dyn/15/rapports/cion-cedu/l15b0989_rapport-fond",
+      "url_pdf": "https://www.assemblee-nationale.fr/dyn/15/rapports/cion-cedu/l15b0989_rapport-fond.pdf",
+      "recupere_le": "2026-12-14",
+      "fichier_local": "archive/assemblee-nationale/2018/r989-telephone-portable.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }
