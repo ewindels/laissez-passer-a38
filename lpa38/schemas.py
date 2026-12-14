@@ -40,7 +40,9 @@ def charger(nom, root):
         if any(isinstance(c, str) for c in s.get("champs", ())):
             with open(os.path.join(root, COMPOSANTS)) as f:
                 comp = json.load(f)["composants"]
-            s["champs"] = [[c, comp[c]["type"], comp[c]["sens"]] if isinstance(c, str) else c for c in s["champs"]]
+            alias = {a: n for n, c in comp.items() for a in c.get("alias", ())}
+            s["champs"] = [[c, comp[alias.get(c, c)]["type"], comp[alias.get(c, c)]["sens"]]
+                           if isinstance(c, str) else c for c in s["champs"]]
         _CACHE[p] = s
     return _CACHE[p]
 
@@ -54,7 +56,8 @@ def du_parseur(parseur, root, collection=None):
     for s in (charger(n, root) for n in noms):
         if parseur and parseur in s.get("parseurs", ()):
             out.append(s)
-        elif collection and collection in s.get("collections", ()):
+        elif collection and (collection in s.get("collections", ())
+                             or any(collection in lc["collections"] for lc in s.get("lecteurs", ()))):
             if "lecteurs" in s:
                 s = {**s, "lecteurs": [lc for lc in s["lecteurs"] if collection in lc["collections"]]}
             out.append(s)

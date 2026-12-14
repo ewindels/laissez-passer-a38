@@ -45,70 +45,18 @@
     }
   ],
   "champs": [
-    [
-      "doc",
-      "string",
-      "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"
-    ],
-    [
-      "tableau",
-      "string",
-      "identifiant du tableau dans le document"
-    ],
-    [
-      "rangee",
-      "integer",
-      "rang de la rangée dans les lignes du tableau"
-    ],
-    [
-      "colonne",
-      "integer",
-      "rang de la colonne"
-    ],
-    [
-      "forme",
-      "string",
-      "la forme du tableau dans la famille : plus-couteuses"
-    ],
-    [
-      "rang",
-      "string",
-      "le rang imprimé (« 1 »), ou « Total »"
-    ],
-    [
-      "numero",
-      "string",
-      "le numéro de la mesure, tel qu'imprimé (un code : il ne se corrige pas)"
-    ],
-    [
-      "intitule",
-      "string",
-      "l'intitulé imprimé de la mesure"
-    ],
-    [
-      "grandeur",
-      "string",
-      "cout"
-    ],
-    [
-      "exercice",
-      "integer",
-      "l'année du montant : imprimée dans le libellé de la colonne, sinon celle du PLF"
-    ],
-    [
-      "montant",
-      "number",
-      "le montant ; vide quand la cellule dit qu'il manque"
-    ],
-    [
-      "etat",
-      "string",
-      "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"
-    ],
-    [
-      "unite",
-      "string",
-      "l'unité du montant (« millions d'euros », « mesures »)"
-    ]
+    "doc",
+    "tableau",
+    "rangee",
+    "colonne",
+    "forme",
+    "rang",
+    "numero",
+    "intitule",
+    "grandeur",
+    "exercice",
+    "montant",
+    "etat",
+    "unite"
   ]
 }

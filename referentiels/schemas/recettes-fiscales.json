@@ -2,7 +2,9 @@
   "famille": "recettes-fiscales",
   "titre": "Recettes fiscales de l'État (Voies et moyens tome I)",
   "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/collection/vm_t1_schemas.py. Il décrit les formes et colonnes des tableaux de recettes fiscales du Voies et moyens tome I (PLF 2006 à aujourd'hui) : récapitulatif en M€, synthèse en Md€, détail d'un impôt et tableaux par ligne budgétaire en k€. L'assemblage des rangées multilignes et des colonnes empilées LFI/LFR vit en Python dans vm_t1_schemas.py. Les sous-sections en texte « (ligne XXXX) » depuis le PLF 2023 restent des enregistrements (lpa38/collection/vm_t1.py). Voir docs/format.md, section 7.",
-  "parseurs": ["voies-et-moyens-t1@2006"],
+  "parseurs": [
+    "voies-et-moyens-t1@2006"
+  ],
   "auteur": "agent",
   "date": "2026-12-06",
   "source": [
@@ -19,54 +21,215 @@
     {
       "nom": "synthese",
       "sens": "Le tableau récapitulatif des recettes du budget général, en millions d'euros (PLF 2006 à 2022).",
-      "reconnaitre": {"unite": "millions", "libelles": "designation des recettes"},
+      "reconnaitre": {
+        "unite": "millions",
+        "libelles": "designation des recettes"
+      },
       "libelle": "libelle",
       "colonnes": [
-        {"motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"},
-        {"motif": "execution|^exec", "grandeur": "recette", "nature": "realisation", "reference": "execution", "exercice": "requis"},
-        {"motif": "lfi.*lfr|lfr.*lfi", "grandeur": "recette", "nature": "prevision", "reference": "lfi", "exercice": "requis"},
-        {"motif": "initiale|^lfi\\b", "grandeur": "recette", "nature": "prevision", "reference": "lfi", "exercice": "requis"},
-        {"motif": "lfr", "grandeur": "recette", "nature": "prevision", "reference": "lfr", "exercice": "N-1"},
-        {"motif": "revise", "grandeur": "recette", "nature": "prevision", "reference": "revise", "exercice": "requis"},
-        {"motif": "propose|^plf\\b", "grandeur": "recette", "nature": "prevision", "reference": "plf", "exercice": "requis"},
-        {"motif": "prevision|^prev\\b", "grandeur": "recette", "nature": "prevision", "reference": "plf", "exercice": "requis",
-         "selon_exercice": {"N-1": {"reference": "revise"}}}
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "requis"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
       ]
     },
     {
       "nom": "synthese-md",
       "sens": "Le tableau de synthèse des recettes nettes, en milliards d'euros (depuis le PLF 2020).",
-      "reconnaitre": {"colonne_0": "md€", "colonnes": ["^exec", "^revise (?:19|20)\\d{2}$", "^plf"], "rangee": "recettes fiscales nettes"},
+      "reconnaitre": {
+        "colonne_0": "md€",
+        "colonnes": [
+          "^exec",
+          "^revise (?:19|20)\\d{2}$",
+          "^plf"
+        ],
+        "rangee": "recettes fiscales nettes"
+      },
       "libelle": "libelle",
       "unite_colonne_0": "m(?:d)?€",
       "colonnes": [
-        {"motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"},
-        {"motif": "execution|^exec", "grandeur": "recette", "nature": "realisation", "reference": "execution", "exercice": "requis"},
-        {"motif": "lfi.*lfr|lfr.*lfi", "grandeur": "recette", "nature": "prevision", "reference": "lfi", "exercice": "requis"},
-        {"motif": "initiale|^lfi\\b", "grandeur": "recette", "nature": "prevision", "reference": "lfi", "exercice": "requis"},
-        {"motif": "lfr", "grandeur": "recette", "nature": "prevision", "reference": "lfr", "exercice": "N-1"},
-        {"motif": "revise", "grandeur": "recette", "nature": "prevision", "reference": "revise", "exercice": "requis"},
-        {"motif": "propose|^plf\\b", "grandeur": "recette", "nature": "prevision", "reference": "plf", "exercice": "requis"},
-        {"motif": "prevision|^prev\\b", "grandeur": "recette", "nature": "prevision", "reference": "plf", "exercice": "requis",
-         "selon_exercice": {"N-1": {"reference": "revise"}}}
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "requis"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
       ]
     },
     {
       "nom": "sous-tableau",
       "sens": "Le tableau de détail d'un impôt (impôt sur le revenu, TICPE ou accises, TVA…), depuis le PLF 2019.",
-      "reconnaitre": {"colonne_0": "^en m(?:d)?€$", "colonnes": ["^exec", "^prev"]},
+      "reconnaitre": {
+        "colonne_0": "^en m(?:d)?€$",
+        "colonnes": [
+          "^exec",
+          "^prev"
+        ]
+      },
       "libelle": "libelle",
       "unite_colonne_0": "m(?:d)?€",
       "colonnes": [
-        {"motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"},
-        {"motif": "execution|^exec", "grandeur": "recette", "nature": "realisation", "reference": "execution", "exercice": "requis"},
-        {"motif": "lfi.*lfr|lfr.*lfi", "grandeur": "recette", "nature": "prevision", "reference": "lfi", "exercice": "requis"},
-        {"motif": "initiale|^lfi\\b", "grandeur": "recette", "nature": "prevision", "reference": "lfi", "exercice": "requis"},
-        {"motif": "lfr", "grandeur": "recette", "nature": "prevision", "reference": "lfr", "exercice": "N-1"},
-        {"motif": "revise", "grandeur": "recette", "nature": "prevision", "reference": "revise", "exercice": "requis"},
-        {"motif": "propose|^plf\\b", "grandeur": "recette", "nature": "prevision", "reference": "plf", "exercice": "requis"},
-        {"motif": "prevision|^prev\\b", "grandeur": "recette", "nature": "prevision", "reference": "plf", "exercice": "requis",
-         "selon_exercice": {"N-1": {"reference": "revise"}}}
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "requis"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
       ]
     },
     {
@@ -79,36 +242,84 @@
       },
       "libelle": "libelle",
       "colonnes": [
-        {"motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"},
-        {"motif": "execution|^exec", "grandeur": "recette", "nature": "realisation", "reference": "execution", "exercice": "requis"},
-        {"motif": "lfi.*lfr|lfr.*lfi", "grandeur": "recette", "nature": "prevision", "reference": "lfi", "exercice": "requis"},
-        {"motif": "initiale|^lfi\\b", "grandeur": "recette", "nature": "prevision", "reference": "lfi", "exercice": "requis"},
-        {"motif": "lfr", "grandeur": "recette", "nature": "prevision", "reference": "lfr", "exercice": "N-1"},
-        {"motif": "revise", "grandeur": "recette", "nature": "prevision", "reference": "revise", "exercice": "requis"},
-        {"motif": "propose|^plf\\b", "grandeur": "recette", "nature": "prevision", "reference": "plf", "exercice": "requis"},
-        {"motif": "prevision|^prev\\b", "grandeur": "recette", "nature": "prevision", "reference": "plf", "exercice": "requis",
-         "selon_exercice": {"N-1": {"reference": "revise"}}}
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "requis"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
       ]
     }
   ],
   "champs": [
-    ["doc", "string", "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"],
-    ["tableau", "string", "identifiant du tableau dans le document"],
-    ["rangee", "integer", "rang de la rangée dans les lignes du tableau"],
-    ["colonne", "integer", "rang de la colonne"],
-    ["forme", "string", "la forme du tableau dans la famille : synthese, synthese-md, sous-tableau, ligne"],
-    ["libelle", "string", "le libellé imprimé de la rangée, toutes ses lignes, sans son code ni marque d'appel"],
-    ["intitule", "string", "le libellé sans son rang ni sa formule (« A. », « 3bis », « (A.1 – B.1) »)"],
-    ["code", "string", "le numéro de la ligne budgétaire (quatre chiffres, 1xxx)"],
-    ["groupe", "string", "l'intitulé du groupe de lignes budgétaires au-dessus (« Impôt net sur le revenu »)"],
-    ["categorie", "string", "brut, remboursements-degrevements, net, non-fiscal, prelevement ou autre"],
-    ["ligne", "integer", "le rang de la ligne dans la rangée, à partir de 1 (une rangée sur plusieurs lignes)"],
-    ["grandeur", "string", "recette"],
-    ["exercice", "integer", "l'année du montant, imprimée dans le libellé de la colonne (N-1 pour une LFR qui n'en imprime pas)"],
-    ["nature", "string", "realisation (exécution) ou prevision"],
-    ["reference", "string", "execution, lfi, lfi-lfr, lfr, revise, plf"],
-    ["montant", "number", "le montant ; vide quand la cellule dit qu'il manque, ou qu'elle n'est pas lue comme un nombre (points de milliers des PLF 2006 à 2008)"],
-    ["etat", "string", "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"],
-    ["unite", "string", "l'unité du montant : celle du tableau, ou celle qu'imprime l'en-tête de la première colonne (« En Md€ »)"]
+    "doc",
+    "tableau",
+    "rangee",
+    "colonne",
+    "forme",
+    "libelle",
+    "intitule",
+    "code",
+    "groupe",
+    "categorie",
+    "ligne",
+    "grandeur",
+    "exercice",
+    "nature",
+    "reference",
+    "montant",
+    "etat",
+    "unite"
   ]
 }

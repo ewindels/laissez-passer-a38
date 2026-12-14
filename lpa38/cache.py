@@ -138,15 +138,26 @@ def sauver_extraction(path, data, doc_id):
                 pass
 
 
+_HORS_EMPREINTE = frozenset({"serie", "description", "source", "date", "auteur", "collections"})
+
+
+def _pour_empreinte(s):
+    """La part d'un schéma qui peut changer la sortie de `build` (hors section `serie` et métadonnées)."""
+    out = {k: v for k, v in s.items() if k not in _HORS_EMPREINTE}
+    if "lecteurs" in out:
+        out["lecteurs"] = [{k: v for k, v in lc.items() if k not in _HORS_EMPREINTE} for lc in out["lecteurs"]]
+    return out
+
+
 def empreinte_schemas(parseur, root, col=None):
     """Empreinte SHA-256 des schémas de famille applicables à `parseur` ou `col`, réduits aux lecteurs qui visent
-    `col` (`schemas.du_parseur`), et des modules Python de leurs lecteurs."""
+    `col` (`schemas.du_parseur`) et sans la section `serie`, et des modules Python de leurs lecteurs."""
     if (not parseur and not col) or not os.path.isdir(os.path.join(root, "referentiels", "schemas")):
         return ""
     h = hashlib.sha256()
     fichiers = []
     for s in schemas.du_parseur(parseur, root, col):
-        h.update(json.dumps(s, sort_keys=True, ensure_ascii=False).encode("utf-8") + b"\0")
+        h.update(json.dumps(_pour_empreinte(s), sort_keys=True, ensure_ascii=False).encode("utf-8") + b"\0")
         lecteur = collection.LECTEURS_SCHEMAS.get(s.get("famille"))
         delegues = getattr(sys.modules.get(getattr(lecteur, "__module__", "")), "LECTEURS", {})
         for fn in [lecteur] + [delegues.get(lc["nom"]) for lc in s.get("lecteurs", ())]:  # None : lecteur déclaratif

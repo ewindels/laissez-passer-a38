@@ -100,7 +100,7 @@
     "phase": {"role": "dimension", "type": "string", "sens": "la phase budgétaire (Fiscal Data Package : proposed, approved, executed)",
       "codes": {"propose": {"sens": "PLF"}, "vote": {"sens": "LFI"}, "execute": {"sens": "consommation"}}},
     "reference": {"role": "dimension", "type": "string", "sens": "le document ou l'état de référence du montant",
-      "note": "des codes proches restent à rapprocher : constate, realise, execution, comptes-clos",
+      "note": "des codes proches restent à rapprocher : constate, execution, comptes-clos",
       "codes": {
         "plf": {"court": "PLF", "sens": "projet de loi de finances"},
         "lfi": {"court": "LFI", "sens": "loi de finances initiale"},
@@ -113,7 +113,6 @@
         "plfss": {"court": "PLFSS", "sens": "après mesures du PLFSS"},
         "tendanciel": {"court": "tendanciel", "sens": "tendanciel (avant mesures)"},
         "constate": {"court": "constaté", "sens": "montant constaté"},
-        "realise": {"court": "réalisé", "sens": "montant réalisé"},
         "provisoire": {"court": "provisoire", "sens": "montant provisoire"},
         "comptes-clos": {"court": "comptes clos", "sens": "comptes clos (exécution d'un organisme)"},
         "budget-initial": {"court": "budget initial", "sens": "budget initial d'un organisme"},
@@ -126,7 +125,7 @@
     "montant": {"role": "mesure", "type": "number", "sens": "la valeur, quand la cellule n'imprime qu'un nombre ; vide sinon (voir etat)"},
     "unite": {"role": "attribut", "type": "string", "sens": "l'unité de la valeur",
       "codes": {
-        "€": {"sens": "euros"}, "M€": {"sens": "millions d'euros"}, "Md€": {"sens": "milliards d'euros"},
+        "€": {"sens": "euros"}, "k€": {"sens": "milliers d'euros"}, "M€": {"sens": "millions d'euros"}, "Md€": {"sens": "milliards d'euros"},
         "ETPT": {"sens": "équivalents temps plein travaillés"}, "ETP": {"sens": "équivalents temps plein"},
         "entrées": {"sens": "nombre d'entrées"}, "mesures": {"sens": "nombre de mesures"}, "%": {"sens": "pourcentage"}
       }},

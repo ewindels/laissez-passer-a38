@@ -37,7 +37,7 @@ TIRETS = ("-", "–", "—")
 SUSPECT = re.compile(r"%|\+\+|--|\d\s+-\s*\d|\d\s*,\s*\d+\s+\d")
 # Quatre groupes de chiffres : plus d'un milliard, deux montants collés sauf dans un tableau en euros.
 MILLIARD = re.compile(r"\d\s+\d{3}\s+\d{1,3}\s+\d{3}")
-CONVERSIONS = {("Md€", "M€"): 1000, ("M€", "Md€"): 0.001, ("€", "M€"): 1e-6}
+CONVERSIONS = {("Md€", "M€"): 1000, ("M€", "Md€"): 0.001, ("k€", "M€"): 0.001, ("M€", "k€"): 1000, ("€", "M€"): 1e-6}
 
 SCHEMA = "montants"
 RACINE = os.path.join(os.path.dirname(__file__), "..", "..")

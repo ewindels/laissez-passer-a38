@@ -11,14 +11,11 @@ Pose `t["famille"]` au build (`schemas.appliquer`).
 """
 
 import re
-import unicodedata
+
+from ..parseur.texte import norm_libelle as _norm
 
 _ANNEE = re.compile(r"\b(20\d{2})\b")
 _ANNEE_COL = re.compile(r"^\s*(20\d{2})\s*(\*|\(p\)|\(e\))?\s*$", re.I)
-
-
-def _norm(s):
-    return "".join(c for c in unicodedata.normalize("NFKD", (s or "").lower()) if not unicodedata.combining(c))
 
 
 def _lib(row, max_cols=3):

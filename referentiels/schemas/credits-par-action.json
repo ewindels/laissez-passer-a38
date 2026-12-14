@@ -2,7 +2,9 @@
   "famille": "credits-par-action",
   "titre": "Crédits par programme, action, sous-action et titre (PAP, RAP)",
   "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/collection/pap_rap/credits.py. Il décrit les métadonnées, référentiels (phases, titres budgétaires, niveaux) et formes des tableaux de crédits des PAP et des RAP (classification administrative : programme, action, sous-action ; économique : titre ; phase ; exercice). La lecture hiérarchique 1 ou 2 lignes vit en Python dans pap_rap/credits.py ; la forme plate total-mission est lue par schemas.lire_libelles. Voir docs/format.md, section 7.",
-  "parseurs": ["pap-rap@2006"],
+  "parseurs": [
+    "pap-rap@2006"
+  ],
   "unite": "€",
   "auteur": "agent",
   "date": "2026-12-06",
@@ -24,29 +26,70 @@
     "total": "^(?:total|totaux)\\b"
   },
   "phases": {
-    "propose": {"nature": "prevision", "fdp": "proposed", "sens": "demandé au projet de loi de finances (PLF)"},
-    "vote": {"nature": "prevision", "fdp": "approved", "sens": "ouvert en loi de finances initiale (LFI), avec ou sans fonds de concours selon `reference`"},
-    "execute": {"nature": "realisation", "fdp": "executed", "sens": "consommé (exécution du RAP)"}
+    "propose": {
+      "nature": "prevision",
+      "fdp": "proposed",
+      "sens": "demandé au projet de loi de finances (PLF)"
+    },
+    "vote": {
+      "nature": "prevision",
+      "fdp": "approved",
+      "sens": "ouvert en loi de finances initiale (LFI), avec ou sans fonds de concours selon `reference`"
+    },
+    "execute": {
+      "nature": "realisation",
+      "fdp": "executed",
+      "sens": "consommé (exécution du RAP)"
+    }
   },
-  "grandeurs": {"ae": "autorisations", "cp": "credits de paiement|credits|paiement"},
+  "grandeurs": {
+    "ae": "autorisations",
+    "cp": "credits de paiement|credits|paiement"
+  },
   "titres_budgetaires": {
-    "^titre\\s*2\\b": "T2", "^titre\\s*3\\b": "T3", "^titre\\s*4\\b": "T4", "^titre\\s*5\\b": "T5", "^titre\\s*6\\b": "T6", "^titre\\s*7\\b": "T7",
-    "^autres titres": "hors-T2", "^total\\b": "total"
+    "^titre\\s*2\\b": "T2",
+    "^titre\\s*3\\b": "T3",
+    "^titre\\s*4\\b": "T4",
+    "^titre\\s*5\\b": "T5",
+    "^titre\\s*6\\b": "T6",
+    "^titre\\s*7\\b": "T7",
+    "^autres titres": "hors-T2",
+    "^total\\b": "total"
   },
-  "references": {"y\\.?\\s*c\\.?\\s*fdc": "lfi-yc-fdc", "hors fdc": "lfi"},
+  "references": {
+    "y\\.?\\s*c\\.?\\s*fdc": "lfi-yc-fdc",
+    "hors fdc": "lfi"
+  },
   "formes": [
     {
       "nom": "programme-et-action",
       "sens": "Récapitulation des crédits de la mission par programme et action : le programme est une rangée du tableau.",
-      "reconnaitre": {"titre": ["recapitulation des credits|presentation des credits", "programme et action"]},
-      "niveaux": ["total", "programme", "action", "sous_action"],
+      "reconnaitre": {
+        "titre": [
+          "recapitulation des credits|presentation des credits",
+          "programme et action"
+        ]
+      },
+      "niveaux": [
+        "total",
+        "programme",
+        "action",
+        "sous_action"
+      ],
       "titre_budgetaire": "total"
     },
     {
       "nom": "programme-et-titre",
       "sens": "Récapitulation des crédits de la mission par programme et titre : seul le total de la mission est lu (secours, quand la récapitulation par action n'en imprime pas).",
-      "reconnaitre": {"titre": ["recapitulation des credits|presentation des credits", "programme et titre"]},
-      "niveaux": ["total"],
+      "reconnaitre": {
+        "titre": [
+          "recapitulation des credits|presentation des credits",
+          "programme et titre"
+        ]
+      },
+      "niveaux": [
+        "total"
+      ],
       "partielle": true,
       "total": "tota(?:l|ux) pour la mission",
       "titre_budgetaire": "total"
@@ -59,63 +102,117 @@
         "colonnes": "titre|autres titres",
         "section": "elements transversaux au programme|elements de synthese du programme|(?:^| )loi de finances initiale (?:credits ouverts )?consommation$"
       },
-      "niveaux": ["total", "action", "sous_action"],
+      "niveaux": [
+        "total",
+        "action",
+        "sous_action"
+      ],
       "programme": "en-tete-de-page"
     },
     {
       "nom": "action-et-titre",
       "sens": "Présentation des crédits d'un programme par action (ou sous-action) et titre : le programme est dans l'en-tête de page ; AE ou CP, l'exercice et la phase sont dans l'en-tête des colonnes ou dans le titre au-dessus du tableau.",
-      "reconnaitre": {"colonne_0": "intitule de l'action|^action / sous-action lfi", "colonnes": "titre|autres titres"},
-      "niveaux": ["total", "action", "sous_action"],
+      "reconnaitre": {
+        "colonne_0": "intitule de l'action|^action / sous-action lfi",
+        "colonnes": "titre|autres titres"
+      },
+      "niveaux": [
+        "total",
+        "action",
+        "sous_action"
+      ],
       "programme": "en-tete-de-page"
     },
     {
       "nom": "par-action",
       "sens": "Présentation par action des crédits demandés d'un programme (PAP 2006–2012) : le programme est dans l'en-tête de page ; AE et CP tous titres pour l'année du PLF.",
       "reconnaitre": {
-        "titre": ["presentation par action des credits demandes"],
-        "colonnes": ["autorisations d'engagement", "credits de paiement"]
+        "titre": [
+          "presentation par action des credits demandes"
+        ],
+        "colonnes": [
+          "autorisations d'engagement",
+          "credits de paiement"
+        ]
       },
-      "niveaux": ["total", "action", "sous_action"],
+      "niveaux": [
+        "total",
+        "action",
+        "sous_action"
+      ],
       "programme": "en-tete-de-page",
       "titre_budgetaire": "total"
     },
     {
       "nom": "total-mission",
       "sens": "RAP : le total de la mission, que la récapitulation par action n'imprime pas, lu dans la récapitulation des crédits et des emplois par programme.",
-      "reconnaitre": {"titre": ["emplois par programme"], "colonnes": ["autorisations d'engagement", "credits de paiement"]},
+      "reconnaitre": {
+        "titre": [
+          "emplois par programme"
+        ],
+        "colonnes": [
+          "autorisations d'engagement",
+          "credits de paiement"
+        ]
+      },
       "libelle": "intitule",
       "rangees": "motifs",
       "motifs": [
-        ["^(?:total|totaux)\\s+(?:d')?execution\\b", {"niveau": "mission", "phase": "execute", "reference": "execution"}],
-        ["^(?:total|totaux)\\s+(?:de\\s+)?prevision\\b", {"niveau": "mission", "phase": "vote", "reference": "prevision-rap"}]
+        [
+          "^(?:total|totaux)\\s+(?:d')?execution\\b",
+          {
+            "niveau": "mission",
+            "phase": "execute",
+            "reference": "execution"
+          }
+        ],
+        [
+          "^(?:total|totaux)\\s+(?:de\\s+)?prevision\\b",
+          {
+            "niveau": "mission",
+            "phase": "vote",
+            "reference": "prevision-rap"
+          }
+        ]
       ],
       "colonnes": [
-        {"motif": "loi de reglement|ecart"},
-        {"motif": "autorisations d'engagement", "grandeur": "ae", "titre": "total", "exercice": "N"},
-        {"motif": "credits de paiement", "grandeur": "cp", "titre": "total", "exercice": "N"}
+        {
+          "motif": "loi de reglement|ecart"
+        },
+        {
+          "motif": "autorisations d'engagement",
+          "grandeur": "ae",
+          "titre": "total",
+          "exercice": "N"
+        },
+        {
+          "motif": "credits de paiement",
+          "grandeur": "cp",
+          "titre": "total",
+          "exercice": "N"
+        }
       ]
     }
   ],
   "champs": [
-    ["doc", "string", "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"],
-    ["tableau", "string", "identifiant du tableau dans le document"],
-    ["rangee", "integer", "rang de la rangée dans les lignes du tableau"],
-    ["colonne", "integer", "rang de la colonne"],
-    ["forme", "string", "la forme du tableau dans la famille : programme-et-action, programme-et-titre, premier-euro, action-et-titre, par-action, total-mission"],
-    ["exercice", "integer", "l'année budgétaire du montant (Fiscal Data Package : fiscalPeriod)"],
-    ["phase", "string", "propose (PLF), vote (LFI), execute (consommation) (Fiscal Data Package : proposed, approved, executed)"],
-    ["reference", "string", "le montant précis : plf, lfi (hors fonds de concours), lfi-yc-fdc (y compris fonds de concours et attributions de produits), prevision-rap (la prévision totale en gestion rappelée au RAP, total-mission), execution"],
-    ["grandeur", "string", "ae (autorisations d'engagement) ou cp (crédits de paiement)"],
-    ["niveau", "string", "mission (total de la récapitulation), programme (total d'une présentation par action et titre), action ou sous_action : ne pas additionner deux niveaux"],
-    ["mission", "string", "la mission, telle que le document la nomme"],
-    ["programme", "string", "le code du programme (« P178 »), clé programme:P178 de la nomenclature budgétaire (Fiscal Data Package : administrative)"],
-    ["action", "string", "l'action (« P178-06 »), clé action:P178-06"],
-    ["sous_action", "string", "la sous-action (« P178-06-83 »)"],
-    ["titre", "string", "le titre de la dépense (Fiscal Data Package : economic) : T2 (personnel), T3, T4 (charges de la dette), T5, T6, T7, hors-T2 (« Autres titres »), total (tous titres)"],
-    ["intitule", "string", "l'intitulé imprimé de la rangée, sans son code"],
-    ["montant", "number", "le montant ; vide quand la cellule dit qu'il manque (Fiscal Data Package : amount)"],
-    ["etat", "string", "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"],
-    ["unite", "string", "l'unité du montant (« € », « millions d'euros »)"]
+    "doc",
+    "tableau",
+    "rangee",
+    "colonne",
+    "forme",
+    "exercice",
+    "phase",
+    "reference",
+    "grandeur",
+    "niveau",
+    "mission",
+    "programme",
+    "action",
+    "sous_action",
+    "titre",
+    "intitule",
+    "montant",
+    "etat",
+    "unite"
   ]
 }

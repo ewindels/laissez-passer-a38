@@ -2,18 +2,6 @@
   "famille": "montants",
   "titre": "Montants annuels par entité nommée",
   "description": "Schéma de famille, écrit à la main avec ses sources. Il décrit les tableaux qui donnent un montant annuel par entité nommée (une rangée par entité, une colonne par exercice, nature et référence), quel qu'en soit le thème : chaque lecteur (lecteurs) lit les tableaux de ses collections, dans un domaine, et le tableau reçoit famille.domaine. Les formes de tous les lecteurs ont des noms distincts. Les champs sont des composants du catalogue (referentiels/composants.json). Voir docs/format.md, section 7.",
-  "collections": [
-    "plfss/annexe-exonerations",
-    "ccss/comptes-securite-sociale",
-    "plf/jaune-budget-vert",
-    "plf/divers",
-    "plf/jaune-formation-professionnelle",
-    "caisse-des-depots/rapport-cpf",
-    "senat/divers",
-    "cour-des-comptes/divers",
-    "france-competences/divers",
-    "plf/jaune-operateurs"
-  ],
   "auteur": "agent",
   "date": "2026-12-13",
   "lecteurs": [
@@ -173,6 +161,15 @@
           "nature",
           "reference"
         ],
+        "groupes": {
+          "champ": "perimetre",
+          "defaut": "robss",
+          "titres": {
+            "robss": "Champ ROBSS",
+            "hors-robss": "Champ hors ROBSS",
+            "asso": "Total ASSO"
+          }
+        },
         "meta": {
           "description": "Coût annuel des allègements généraux de cotisations sociales et des exonérations ciblées (en millions d'euros, en droits constatés), lu dans l'annexe exonérations du projet de loi de financement de la sécurité sociale (annexe 5 jusqu'en 2022, annexe 4 depuis 2024).",
           "cle": "exoneration:<perimetre>:<slug>",
@@ -228,7 +225,7 @@
               "motif": "20\\d{2}",
               "grandeur": "recette",
               "nature": "realisation",
-              "reference": "realise",
+              "reference": "constate",
               "exercice": "requis"
             }
           ]

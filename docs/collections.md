@@ -94,7 +94,7 @@ Un seul schéma pour tous les tableaux de même structure (une rangée par entit
 
 Un lecteur **déclaratif** n'a pas de Python : ses formes (`reconnaitre`, `colonnes`, `libelle`, `selon_exercice`…) sont lues par `schemas.appliquer`, comme celles d'un schéma simple (`montants.py` l'appelle sur les seules formes du lecteur). Un lecteur Python ne sert qu'aux mises en page que les motifs ne savent pas lire.
 
-Un lecteur qui fait une série porte sa section **`serie`** : `cle` (modèle) ou `cles` (par grandeur et périmètre), `unites` (conversion `Md€`/`€` → `M€`), `attributs` de l'entité, `sommes`, `resume` (colonnes de la vue `resume`), `meta`. `series/chroniques.py` les construit toutes ; `lpa38 series` les connaît par le schéma. Un nouveau thème de même structure est un lecteur de plus, en JSON, pas un schéma ni un module.
+Un lecteur qui fait une série porte sa section **`serie`** : `cle` (modèle) ou `cles` (par grandeur et périmètre), `unites` (conversion `Md€`/`k€`/`€` → `M€`), `attributs` de l'entité, `sommes`, `resume` (colonnes de la vue `resume`), `groupes` (découpage optionnel de la vue `cles`), `meta`. `series/chroniques.py` les construit toutes ; `lpa38 series` les connaît par le schéma. Un nouveau thème de même structure est un lecteur de plus, en JSON, pas un schéma ni un module.
 
 ## 3. Les 3 types d'enregistrements (`enregistrements.jsonl`)
 
@@ -254,7 +254,7 @@ Alimentée par le lecteur `exonerations-sociales` du schéma `montants` (`refere
 Alimentée par le lecteur `recettes-sociales` du schéma `montants` (`referentiels/schemas/montants.json`, collection `ccss/comptes-securite-sociale`, section 1.4, éditions 2020–2026, années 2018–2027), en M€.
 
 - **Clés** : `recette-sociale:<slug>` (total `recette-sociale:contributions-sociales-et-recettes-fiscales-brutes`, TVA nette, taxe sur les salaires, taxes sur les tabacs, taxes alcools et boissons, TSA, forfait social, C3S, CSA, CTA, TSCA…).
-- **Grandeurs et références** : `recette` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`realise` ou `prevision`).
+- **Grandeurs et références** : `recette` (`M€`), `nature` (`realisation` ou `prevision`), `reference` (`constate` ou `prevision`).
 - **Référentiel** : `referentiels/entites/correspondances-recettes-sociales.json` (`renommages`, `ecarts_reconnus`).
 - **Contrôles** : `somme-recettes-sociales` (somme des lignes = total imprimé, à 1 M€ par ligne près, 2 au moins), `aberrant` / `revision-forte`, `rupture-intitule`. Les libellés du total, même tronqués, sont reliés à sa clé par des `renommages`.
 

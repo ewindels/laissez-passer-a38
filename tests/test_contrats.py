@@ -148,14 +148,12 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
                 s = json.load(fh)
             schemas[s["famille"]] = s
             for champ in s["champs"]:
-                nom = champ if isinstance(champ, str) else champ[0]
-                with self.subTest(schema=s["famille"], champ=nom):
-                    self.assertIn(alias.get(nom, nom), comp)
-                    if not isinstance(champ, str):
-                        self.assertEqual(comp[alias.get(nom, nom)]["type"], champ[1])
+                self.assertIsInstance(champ, str, f"{s['famille']} : champs doit utiliser les noms du catalogue")
+                with self.subTest(schema=s["famille"], champ=champ):
+                    self.assertIn(alias.get(champ, champ), comp)
             if "lecteurs" in s:
                 with self.subTest(schema=s["famille"]):
-                    self.assertEqual(set(s["collections"]), {c for lc in s["lecteurs"] for c in lc["collections"]})
+                    self.assertNotIn("collections", s)
                     formes = [f["nom"] for lc in s["lecteurs"] for f in lc["formes"]]
                     self.assertEqual(len(formes), len(set(formes)))
                     self.assertLessEqual({lc["domaine"] for lc in s["lecteurs"]}, set(comp["domaine"]["codes"]))
@@ -164,6 +162,8 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
             spec = f.spec
             with self.subTest(flux=nom):
                 self.assertLessEqual(set(spec.get("resume", ())), set(comp))
+                if "groupes" in spec:
+                    self.assertIn(spec["groupes"]["champ"], comp)
                 self.assertLessEqual(set(spec["unites"]), set(codes["grandeur"]))
                 self.assertLessEqual(set(spec["unites"].values()), set(codes["unite"]))
                 for c in spec.get("cles", ()):
@@ -185,6 +185,21 @@ class TestProtocolesCollectionEtSeries(unittest.TestCase):
         self.assertEqual(a["type"], "rupture-intitule")
         self.assertEqual(a["constat"], "constat")
         self.assertEqual(a["similarite"], 0.3)
+
+    def test_empreinte_schemas_ignore_serie_et_metadonnees(self):
+        from lpa38 import cache
+        base = {
+            "famille": "montants", "titre": "Montants", "description": "v1", "date": "2026-01-01",
+            "champs": [["doc", "string", "id"]],
+            "lecteurs": [{"nom": "a", "domaine": "d", "collections": ["c/a"], "unite": "M€",
+                          "formes": [{"nom": "f"}], "serie": {"cle": "a:{slug}", "resume": ["nature"]}}],
+        }
+        modifie = {
+            **base, "description": "v2", "date": "2026-12-14",
+            "lecteurs": [{**base["lecteurs"][0], "description": "changé",
+                          "serie": {"cle": "a:{slug}", "resume": ["nature", "reference"]}}],
+        }
+        self.assertEqual(cache._pour_empreinte(base), cache._pour_empreinte(modifie))
 
 
 class TestReglesCollectionsEtFrontmatter(unittest.TestCase):

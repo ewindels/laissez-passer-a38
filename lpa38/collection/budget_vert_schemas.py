@@ -7,14 +7,11 @@ rangée et les colonnes annuelles et pose `t["famille"]` au build (`schemas.appl
 """
 
 import re
-import unicodedata
+
+from ..parseur.texte import norm_libelle as _norm
 
 _ANNEE_COL = re.compile(r"^\s*(20\d{2})\s*$")
 _ANNEE = re.compile(r"\b(20\d{2})\b")
-
-
-def _norm(s):
-    return "".join(c for c in unicodedata.normalize("NFKD", (s or "").lower()) if not unicodedata.combining(c))
 
 
 def _est_chronique_carbone(t):

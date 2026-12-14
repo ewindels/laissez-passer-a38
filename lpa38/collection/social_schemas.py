@@ -7,10 +7,9 @@ et pose `t["famille"]` au build (`schemas.appliquer`).
 """
 
 import re
-import unicodedata
 from collections import defaultdict
 
-from ..parseur.texte import parse_nombre
+from ..parseur.texte import norm_libelle as _norm, parse_nombre
 
 _ANNEE = re.compile(r"\b(20\d{2})\b")
 _ANNEE_P = re.compile(r"(20\d{2})\s*(\(p\))?", re.I)
@@ -30,10 +29,6 @@ _IGNORE_EXO = re.compile(
     re.I,
 )
 _IGNORE_ITAF = re.compile(r"^\s*(?:source|s\s+dss|s\s+dsssdepf)", re.I)
-
-
-def _norm(s):
-    return "".join(c for c in unicodedata.normalize("NFKD", (s or "").lower()) if not unicodedata.combining(c))
 
 
 def _millesime(doc_id):
@@ -266,7 +261,7 @@ def _colonnes_itaf(t, millesime):
             est_p = pflag or (millesime is not None and yr >= millesime)
             out.append([j, {"grandeur": "recette", "exercice": yr,
                             "nature": "prevision" if est_p else "realisation",
-                            "reference": "prevision" if est_p else "realise"}])
+                            "reference": "prevision" if est_p else "constate"}])
         elif len(matches) > 1:
             for k, (yr_s, pflag) in enumerate(matches):
                 if j + k < len(hdr):
@@ -274,7 +269,7 @@ def _colonnes_itaf(t, millesime):
                     est_p = bool(pflag) or (millesime is not None and yr >= millesime)
                     out.append([j + k, {"grandeur": "recette", "exercice": yr,
                                         "nature": "prevision" if est_p else "realisation",
-                                        "reference": "prevision" if est_p else "realise"}])
+                                        "reference": "prevision" if est_p else "constate"}])
     return start, out
 
 

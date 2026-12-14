@@ -70,10 +70,10 @@ def _groupes(serie, e, titres):
     if serie == "depenses-fiscales":
         r = (e.get("rubrique") or "Sans rubrique").strip()
         return [(f"rubrique:{r.casefold()}", r[0].upper() + r[1:].lower())]
-    if serie == "exonerations-sociales":
-        p = e.get("perimetre") or "robss"
-        noms_p = {"robss": "Champ ROBSS", "hors-robss": "Champ hors ROBSS", "asso": "Total ASSO"}
-        return [(f"perimetre:{p}", noms_p.get(p, p))]
+    if g := (_spec_chronique(serie) or {}).get("groupes"):
+        champ = g["champ"]
+        val = e.get(champ) or g.get("defaut") or ""
+        return [(f"{champ}:{val}", (g.get("titres") or {}).get(val, val))]
     return []
 
 
@@ -166,11 +166,24 @@ def _valeur(p):
     return (str(v).replace(".", ",") if v is not None else (p.get("brut") or "")) + suffixe
 
 
+_SPECS_CHRONIQUES = None
+
+
+def _spec_chronique(serie):
+    """La section `serie` d'une chronique dans le schéma `montants` (mise en cache), ou None."""
+    global _SPECS_CHRONIQUES
+    if _SPECS_CHRONIQUES is None:
+        from .. import schemas
+        from .chroniques import RACINE, SCHEMA
+        _SPECS_CHRONIQUES = {lc["nom"]: lc["serie"] for lc in schemas.charger(SCHEMA, RACINE)["lecteurs"]
+                             if "serie" in lc}
+    return _SPECS_CHRONIQUES.get(serie)
+
+
 def _resume_chronique(serie):
     """Les colonnes du résumé d'une chronique (`resume` de sa section `serie` dans le schéma `montants`)."""
-    from .chroniques import flux
-    f = flux().get(serie)
-    return tuple(f.spec.get("resume", ())) if f else ()
+    sp = _spec_chronique(serie)
+    return tuple(sp.get("resume", ())) if sp else ()
 
 
 def _colonne(p, dims):

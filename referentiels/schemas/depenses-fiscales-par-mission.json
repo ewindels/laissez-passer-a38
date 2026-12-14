@@ -90,70 +90,18 @@
     }
   ],
   "champs": [
-    [
-      "doc",
-      "string",
-      "identifiant du document ; avec tableau, rangee et colonne, la clé de l'observation générique (ressource observations)"
-    ],
-    [
-      "tableau",
-      "string",
-      "identifiant du tableau dans le document"
-    ],
-    [
-      "rangee",
-      "integer",
-      "rang de la rangée dans les lignes du tableau"
-    ],
-    [
-      "colonne",
-      "integer",
-      "rang de la colonne"
-    ],
-    [
-      "forme",
-      "string",
-      "la forme du tableau dans la famille : par-mission, ecart-mission"
-    ],
-    [
-      "mission",
-      "string",
-      "le libellé imprimé de la rangée, sans marque d'appel de note : la mission, ou « Total »"
-    ],
-    [
-      "grandeur",
-      "string",
-      "cout, nombre (de mesures), credits-paiement (hors titre 2), ratio, ecart-evolution-spontanee, ecart-changement-methode"
-    ],
-    [
-      "exercice",
-      "integer",
-      "l'année du montant : imprimée dans le libellé de la colonne, sinon celle du PLF ; vide pour l'écart entre prévision et exécution (l'année est dans le paragraphe au-dessus)"
-    ],
-    [
-      "nature",
-      "string",
-      "prevision ou realisation, quand l'en-tête l'imprime"
-    ],
-    [
-      "commentaire",
-      "string",
-      "le commentaire imprimé sur la rangée (écart entre prévision et exécution)"
-    ],
-    [
-      "montant",
-      "number",
-      "le montant ; vide quand la cellule dit qu'il manque"
-    ],
-    [
-      "etat",
-      "string",
-      "vide pour un montant ; sinon nc, nd ou neant (« - », « ε »)"
-    ],
-    [
-      "unite",
-      "string",
-      "l'unité du montant (« millions d'euros », « mesures »)"
-    ]
+    "doc",
+    "tableau",
+    "rangee",
+    "colonne",
+    "forme",
+    "mission",
+    "grandeur",
+    "exercice",
+    "nature",
+    "commentaire",
+    "montant",
+    "etat",
+    "unite"
   ]
 }
