@@ -71,7 +71,7 @@ def valeur(t, i, j, recoller=False, unite=None):
         if SUSPECT.search(txt) or (unite != "€" and MILLIARD.search(txt)) or deux_montants_lus(txt):
             return None, "ignore", txt
         if v is None:
-            v = parse_nombre(re.sub(r"^-\s+(\d)", r"-\1", txt.rstrip("*").strip()))
+            v = parse_nombre(re.sub(r"^-\s+(\d)", r"-\1", re.sub(r"\s*(?:Md€|M€|k€|€)$", "", txt.rstrip("*").strip())))
             if v is None:
                 return None, ETATS.get(est, "autre"), txt
     if v is None:

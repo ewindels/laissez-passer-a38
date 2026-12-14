@@ -1,0 +1,65 @@
+{
+  "description": "Correspondances et écarts reconnus de la série amendes-radars (Jaune budgétaire AFITF / radars).",
+  "auteur": "agent",
+  "date": "2026-12-14",
+  "renommages": [
+    {
+      "de": "amendes-radars:origine:autres-amendes-de-la-police-de-circulation",
+      "vers": "amendes-radars:origine:autres-amendes-de-la-police-de-la-circulation",
+      "source": "plf-2024-jaune-afitf-radars#p008-t134",
+      "pourquoi": "Variante typographique (« de circulation » jusqu'au PLF 2023, « de la circulation » depuis le PLF 2024)."
+    },
+    {
+      "de": "amendes-radars:affectation:total-en-m",
+      "vers": "amendes-radars:affectation:total",
+      "source": "plf-2020-jaune-afitf-radars#p010-t576",
+      "pourquoi": "Total imprimé « Total (en M€) » au PLF 2020."
+    },
+    {
+      "de": "amendes-radars:affectation:radars-automatiques-et-fichier-national-du-permis-de-conduire-programme-751",
+      "vers": "amendes-radars:affectation:radars-automatiques-et-fichier-national-du-permis-de-conduire",
+      "source": "plf-2024-jaune-afitf-radars#p012-t134",
+      "pourquoi": "Précision « (programme 751) » imprimée au PLF 2024."
+    },
+    {
+      "de": "amendes-radars:affectation:collectivites-territoriales-programme-754",
+      "vers": "amendes-radars:affectation:collectivites-territoriales",
+      "source": "plf-2024-jaune-afitf-radars#p012-t134",
+      "pourquoi": "Précision « (programme 754) » imprimée au PLF 2024."
+    },
+    {
+      "de": "amendes-radars:affectation:deploiement-du-proces-verbal-electronique-pve",
+      "vers": "amendes-radars:affectation:deploiement-du-pve",
+      "source": "plf-2021-jaune-afitf-radars#p012-t139",
+      "pourquoi": "Forme développée du sigle PVe au PLF 2021."
+    },
+    {
+      "de": "amendes-radars:affectation:deploiement-du-pve-programme-753",
+      "vers": "amendes-radars:affectation:deploiement-du-pve",
+      "source": "plf-2024-jaune-afitf-radars#p012-t134",
+      "pourquoi": "Précision « (programme 753) » imprimée au PLF 2024."
+    },
+    {
+      "de": "amendes-radars:affectation:prelevement-pour-le-budget-general",
+      "vers": "amendes-radars:affectation:prelevement-pour-le-budget-general-fipd",
+      "source": "plf-2023-jaune-afitf-radars#p012-t120",
+      "pourquoi": "Même prélèvement de 45 M€ au profit du FIPD, parfois sans la mention « (FIPD) »."
+    },
+    {
+      "de": "amendes-radars:affectation:fmespp",
+      "vers": "amendes-radars:affectation:fmis",
+      "source": "plf-2022-jaune-afitf-radars#p011-t569",
+      "pourquoi": "Le FMESPP est devenu le FMIS (Fonds pour la modernisation et l'investissement en santé) en 2021 (même dotation de 26 M€)."
+    }
+  ],
+  "ecarts_reconnus": [
+    {
+      "type": "somme-origine-amendes",
+      "edition": "plf-2022-jaune-afitf-radars",
+      "annee": 2020,
+      "cle": "amendes-radars:origine:total",
+      "source": "plf-2022-jaune-afitf-radars#p007-t580",
+      "pourquoi": "Erreur d'addition dans le PDF source : 704 + 683 = 1 387 M€ (le tableau d'affectation p. 11 donne 1 386 M€), imprimé 1 397 M€."
+    }
+  ]
+}

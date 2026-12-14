@@ -630,6 +630,264 @@
           }
         }
       }
+    },
+    {
+      "nom": "soldes-securite-sociale",
+      "domaine": "protection-sociale",
+      "titre": "Soldes par branche de la Sécurité sociale et du FSV (CCSS)",
+      "collections": [
+        "ccss/comptes-securite-sociale"
+      ],
+      "unite": "Md€",
+      "description": "Lecteur déclaratif (sans Python) : tableaux de synthèse des soldes annuels par branche du régime général, des régimes de base et du FSV dans les rapports de la Commission des comptes de la sécurité sociale (CCSS, éditions 2013–2026), en milliards d'euros.",
+      "source": [
+        "ccss-2017-comptes-securite-sociale#p012-t082",
+        "ccss-2024-comptes-securite-sociale#p012-t079",
+        "ccss-2025-comptes-securite-sociale#p021-t196",
+        "ccss-2026-comptes-securite-sociale#p023-t526"
+      ],
+      "formes": [
+        {
+          "nom": "soldes-rg-fsv",
+          "sens": "Solde des branches du régime général et du FSV (Maladie, AT-MP, Retraite, Famille, Autonomie, Régime général, FSV, Vieillesse y.c. FSV, Régime général + FSV), en Md€ (CCSS 2013–2024).",
+          "reconnaitre": {
+            "nom": "synthese",
+            "sauf": [
+              "sensibilite",
+              "prestations",
+              "gestion administrative",
+              "ecart/lfss"
+            ],
+            "colonnes": "^20\\d{2}$",
+            "rangee": "^regime general \\+ fsv$"
+          },
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^20\\d{2}\\s*\\(t\\)$",
+              "grandeur": "solde",
+              "nature": "prevision",
+              "reference": "tendanciel",
+              "exercice": "requis"
+            },
+            {
+              "motif": "^20\\d{2}\\s*\\(p\\)$",
+              "grandeur": "solde",
+              "nature": "prevision",
+              "reference": "prevision",
+              "exercice": "requis"
+            },
+            {
+              "motif": "^20\\d{2}$",
+              "grandeur": "solde",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            }
+          ]
+        },
+        {
+          "nom": "soldes-robss-fsv",
+          "sens": "Solde par branche du régime général, des autres régimes de base et du FSV (CNAM, CNAM-AT, CNAV, CNAF, CNSA, régimes des indépendants, autres régimes de salariés, ensemble des régimes de base, FSV), en Md€ (CCSS 2025–2026).",
+          "reconnaitre": {
+            "nom": "synthese",
+            "sauf": [
+              "sensibilite",
+              "prestations",
+              "gestion administrative",
+              "ecart/lfss"
+            ],
+            "colonnes": "^20\\d{2}$",
+            "rangee": "^ensemble des regimes de base \\+ fsv$"
+          },
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^20\\d{2}\\s*\\(t\\)$",
+              "grandeur": "solde",
+              "nature": "prevision",
+              "reference": "tendanciel",
+              "exercice": "requis"
+            },
+            {
+              "motif": "^20\\d{2}\\s*\\(p\\)$",
+              "grandeur": "solde",
+              "nature": "prevision",
+              "reference": "prevision",
+              "exercice": "requis"
+            },
+            {
+              "motif": "^20\\d{2}$",
+              "grandeur": "solde",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            }
+          ]
+        }
+      ],
+      "serie": {
+        "cle": "solde-secu:{slug}",
+        "unites": {
+          "solde": "Md€"
+        },
+        "sommes": [
+          {
+            "type": "somme-regime-general-fsv",
+            "dimension": "cle",
+            "total": "solde-secu:regime-general-fsv",
+            "parties": [
+              "solde-secu:regime-general",
+              "solde-secu:fsv"
+            ],
+            "portee": "tableau",
+            "min": 0.2
+          },
+          {
+            "type": "somme-robss-fsv",
+            "dimension": "cle",
+            "total": "solde-secu:ensemble-des-regimes-de-base-fsv",
+            "parties": [
+              "solde-secu:ensemble-des-regimes-de-base",
+              "solde-secu:fsv"
+            ],
+            "portee": "tableau",
+            "min": 0.2
+          }
+        ],
+        "resume": [
+          "nature",
+          "reference"
+        ],
+        "meta": {
+          "description": "Soldes annuels par branche du régime général de la Sécurité sociale, des autres régimes de base et du Fonds de solidarité vieillesse (FSV), en milliards d'euros, lus dans les tableaux de synthèse des rapports de la Commission des comptes de la sécurité sociale (CCSS).",
+          "cle": "solde-secu:<slug>",
+          "grandeurs": {
+            "solde": "Solde financier annuel (recettes moins dépenses), en milliards d'euros"
+          },
+          "natures": {
+            "realisation": "Solde constaté",
+            "prevision": "Solde prévisionnel (« (p) ») ou tendanciel (« (t) »)"
+          }
+        }
+      }
+    },
+    {
+      "nom": "amendes-radars",
+      "domaine": "budget-de-l-etat",
+      "titre": "Recettes et affectation des amendes de la circulation et des radars (Jaune AFITF / radars)",
+      "collections": [
+        "plf/jaune-afitf-radars"
+      ],
+      "unite": "M€",
+      "description": "Lecteur déclaratif (sans Python) : recettes annuelles des amendes issues du contrôle automatisé (radars) et des autres amendes de la police de la circulation, et leur affectation (collectivités, désendettement, radars/permis, AFITF, FIPD, PVe, FMIS, ANTAI), en M€ (Jaune AFITF / radars, PLF 2019–2027).",
+      "source": [
+        "plf-2019-jaune-afitf-radars#p006-t673",
+        "plf-2019-jaune-afitf-radars#p010-t185",
+        "plf-2027-jaune-afitf-radars#p007-t349",
+        "plf-2027-jaune-afitf-radars#p011-t456"
+      ],
+      "formes": [
+        {
+          "nom": "recettes-amendes",
+          "sens": "Origine des recettes des amendes de la police de la circulation et du contrôle automatisé (radars), en M€.",
+          "reconnaitre": {
+            "colonnes": [
+              "^20\\d{2}$",
+              "part du total"
+            ],
+            "rangee": "^amendes forfaitaires controle automatise"
+          },
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^20\\d{2}$",
+              "grandeur": "recette",
+              "perimetre": "origine",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            }
+          ]
+        },
+        {
+          "nom": "affectation-amendes",
+          "sens": "Affectation de l'ensemble des recettes des amendes de la circulation et des radars (collectivités, désendettement, radars, AFITF, FMIS, FIPD, PVe, ANTAI), en M€.",
+          "reconnaitre": {
+            "colonnes": [
+              "^20\\d{2}$",
+              "part du total"
+            ],
+            "rangee": "^afitf$"
+          },
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^20\\d{2}$",
+              "grandeur": "depense",
+              "perimetre": "affectation",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis"
+            }
+          ]
+        }
+      ],
+      "serie": {
+        "cle": "amendes-radars:{perimetre}:{slug}",
+        "unites": {
+          "recette": "M€",
+          "depense": "M€"
+        },
+        "attributs": {
+          "perimetre": "perimetre"
+        },
+        "sommes": [
+          {
+            "type": "somme-origine-amendes",
+            "dimension": "cle",
+            "total": "amendes-radars:origine:total",
+            "parties": [
+              "amendes-radars:origine:sous-total-amendes-issues-du-controle-automatise",
+              "amendes-radars:origine:autres-amendes-de-la-police-de-la-circulation"
+            ],
+            "portee": "tableau",
+            "min": 1
+          },
+          {
+            "type": "somme-affectation-amendes",
+            "dimension": "cle",
+            "total": "amendes-radars:affectation:total",
+            "parties": null,
+            "portee": "tableau",
+            "min": 2,
+            "par_partie": 0.5
+          }
+        ],
+        "resume": [
+          "grandeur",
+          "nature"
+        ],
+        "groupes": {
+          "champ": "perimetre",
+          "defaut": "origine",
+          "titres": {
+            "origine": "Recettes par origine",
+            "affectation": "Affectation des recettes"
+          }
+        },
+        "meta": {
+          "description": "Recettes annuelles des amendes issues des radars (contrôle automatisé) et des autres amendes de la police de la circulation, et leur affectation par bénéficiaire, en millions d'euros (Jaune budgétaire AFITF / radars, PLF 2019–2027).",
+          "cle": "amendes-radars:<origine|affectation>:<slug>",
+          "grandeurs": {
+            "recette": "Recettes encaissées par origine d'amende, en millions d'euros",
+            "depense": "Montant affecté à chaque bénéficiaire ou programme, en millions d'euros"
+          },
+          "natures": {
+            "realisation": "Montant constaté pour l'année N-2"
+          }
+        }
+      }
     }
   ],
   "champs": [

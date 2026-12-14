@@ -69,6 +69,8 @@
         "ensemble": {"sens": "tous publics"},
         "demandeurs-emploi": {"sens": "demandeurs d'emploi"},
         "actifs-occupes": {"sens": "actifs occupés (salariés et autres)"},
+        "origine": {"sens": "origine d'une recette (par type de produit ou d'amende)"},
+        "affectation": {"sens": "affectation d'une recette (par bénéficiaire ou programme)"},
         "modalite-calcul": {"sens": "chiffrage lu dans les modalités de calcul de la fiche"}
       }},
 
@@ -80,6 +82,7 @@
         "cout": {"court": "coût", "sens": "coût (dépense fiscale, exonération)"},
         "depense": {"court": "dépense", "sens": "dépense"},
         "recette": {"sens": "recette (rendement d'un impôt, d'une taxe ou d'une contribution)"},
+        "solde": {"court": "solde", "sens": "solde financier (recettes moins dépenses)"},
         "beneficiaires": {"court": "bénéficiaires", "sens": "nombre de bénéficiaires"},
         "nombre": {"court": "nombre", "sens": "nombre (de mesures)"},
         "ratio": {"sens": "ratio"},

@@ -1,0 +1,69 @@
+{
+  "description": "Correspondances et écarts reconnus de la série soldes-securite-sociale (rapports de la CCSS).",
+  "auteur": "agent",
+  "date": "2026-12-14",
+  "renommages": [
+    {
+      "de": "solde-secu:cnam",
+      "vers": "solde-secu:maladie",
+      "source": "ccss-2025-comptes-securite-sociale#p021-t196",
+      "pourquoi": "Dans les tableaux de synthèse 2025–2026, la branche Maladie du régime général est libellée par sa caisse (CNAM)."
+    },
+    {
+      "de": "solde-secu:cnam-at",
+      "vers": "solde-secu:accidents-du-travail",
+      "source": "ccss-2025-comptes-securite-sociale#p021-t196",
+      "pourquoi": "Dans les tableaux de synthèse 2025–2026, la branche Accidents du travail du régime général est libellée CNAM-AT."
+    },
+    {
+      "de": "solde-secu:cnav",
+      "vers": "solde-secu:retraite",
+      "source": "ccss-2025-comptes-securite-sociale#p021-t196",
+      "pourquoi": "Dans les tableaux de synthèse 2025–2026, la branche Retraite / Vieillesse du régime général est libellée CNAV."
+    },
+    {
+      "de": "solde-secu:cnaf",
+      "vers": "solde-secu:famille",
+      "source": "ccss-2025-comptes-securite-sociale#p021-t196",
+      "pourquoi": "Dans les tableaux de synthèse 2025–2026, la branche Famille du régime général est libellée CNAF."
+    },
+    {
+      "de": "solde-secu:cnsa",
+      "vers": "solde-secu:autonomie",
+      "source": "ccss-2022-comptes-securite-sociale#p015-t225",
+      "pourquoi": "La branche Autonomie est libellée CNSA en 2021 et 2025–2026, Autonomie en 2022–2024."
+    }
+  ],
+  "ecarts_reconnus": [
+    {
+      "type": "rupture-intitule",
+      "cle": "solde-secu:maladie",
+      "source": "ccss-2025-comptes-securite-sociale#p021-t196",
+      "pourquoi": "Renommage reconnu : Maladie devient CNAM dans le tableau de synthèse à partir de 2025."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "solde-secu:accidents-du-travail",
+      "source": "ccss-2025-comptes-securite-sociale#p021-t196",
+      "pourquoi": "Renommage reconnu : Accidents du travail devient CNAM-AT à partir de 2025."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "solde-secu:retraite",
+      "source": "ccss-2025-comptes-securite-sociale#p021-t196",
+      "pourquoi": "Renommage reconnu : Retraite devient CNAV à partir de 2025."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "solde-secu:famille",
+      "source": "ccss-2025-comptes-securite-sociale#p021-t196",
+      "pourquoi": "Renommage reconnu : Famille devient CNAF à partir de 2025."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "solde-secu:autonomie",
+      "source": "ccss-2022-comptes-securite-sociale#p015-t225",
+      "pourquoi": "Renommage reconnu : CNSA en 2021 et 2025–2026, Autonomie en 2022–2024."
+    }
+  ]
+}

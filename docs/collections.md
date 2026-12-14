@@ -90,6 +90,8 @@ Un seul schéma pour tous les tableaux de même structure (une rangée par entit
 | `recettes-sociales` | `protection-sociale` | `ccss/comptes-securite-sociale` | `itaf` : synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés (section 1.4, éditions 2020–2026) ; grandeur `recette`, `M€` | `social_schemas.lire_recettes` |
 | `composante-carbone` | `environnement` | `plf/jaune-budget-vert`, `plf/divers` | `chronique-recettes` : recettes fiscales nettes de la composante carbone depuis 2014 (`reference` `constate` ou `provisoire` selon la note de bas de tableau) ; grandeur `recette`, `Md€` | déclaratif |
 | `taxes-affectees-operateurs` | `operateurs-de-l-etat` | `plf/jaune-operateurs` | `ta-operateurs` (Opérateurs \| Prévision N-1 \| Prévision PLF N, en euros, PLF 2022–2027 ; « PLF 26 » sans année à quatre chiffres : exercice N), `ta-operateurs-mission` (avec mission et programme, M€, PLF 2021), `ta-affectataires` (perçu N-2, à percevoir N-1 et N, M€, PLF 2019) ; grandeur `recette` | déclaratif |
+| `soldes-securite-sociale` | `protection-sociale` | `ccss/comptes-securite-sociale` | `soldes-rg-fsv` (2013–2024 : branches du régime général et FSV), `soldes-robss-fsv` (2025–2026 : régime général par caisse, autres régimes de base et FSV) ; grandeur `solde`, `Md€` | déclaratif |
+| `amendes-radars` | `budget-de-l-etat` | `plf/jaune-afitf-radars` | `recettes-amendes` (origine des amendes radars et circulation, `recette`), `affectation-amendes` (répartition par affectataire : collectivités, désendettement, radars, AFITF, FIPD, PVe, FMIS, ANTAI, `depense`), `M€` | déclaratif |
 | `cpf` | `formation-professionnelle` | `plf/jaune-formation-professionnelle`, `caisse-des-depots/rapport-cpf`, `senat/divers`, `cour-des-comptes/divers`, `france-competences/divers` | `budget-france-competences` (emplois de France compétences consacrés au CPF, `M€`), `depenses-cdc` (dépenses constatées et prévues par la CDC, `Md€`), `entrees-cpf` (entrées en formation : ensemble, demandeurs d'emploi, actifs occupés) | `cpf_schemas.lire_cpf` |
 
 Un lecteur **déclaratif** n'a pas de Python : ses formes (`reconnaitre`, `colonnes`, `libelle`, `selon_exercice`…) sont lues par `schemas.appliquer`, comme celles d'un schéma simple (`montants.py` l'appelle sur les seules formes du lecteur). Un lecteur Python ne sert qu'aux mises en page que les motifs ne savent pas lire.
@@ -282,4 +284,22 @@ Alimentée par le lecteur `cpf` du schéma `montants` (`referentiels/schemas/mon
 - **Clés** : `cpf:depenses-france-competences` (`M€`), `cpf:depenses-cdc` (`M€`, converties depuis `Md€`), `cpf:entrees` (`entrées`), `cpf:entrees-demandeurs-emploi`, `cpf:entrees-actifs-occupes`.
 - **Grandeurs et références** : `depense` (`M€`) et `entrees` (`entrées`), `nature` (`realisation` ou `prevision`), `reference` (`comptes-clos`, `budget-initial`, `budget-rectificatif`, `provisoire`, `constate`, `hypothese-basse`, `hypothese-haute`, `prevision`).
 - **Contrôles** : `somme-publics` (`demandeurs-emploi + actifs-occupes ≈ ensemble`), `aberrant` / `revision-forte`.
+
+### `soldes-securite-sociale`
+
+Alimentée par le lecteur déclaratif `soldes-securite-sociale` du schéma `montants` (collection `ccss/comptes-securite-sociale`, éditions 2013–2026, années 2010–2027), en Md€.
+
+- **Clés** : `solde-secu:<slug>` (branches du régime général : `maladie`, `accidents-du-travail`, `retraite`, `famille`, `autonomie`, `regime-general`, `fsv`, `vieillesse-y-compris-fsv`, `regime-general-fsv`, et autres régimes de base depuis 2025).
+- **Grandeur et références** : `solde` (`Md€`), `nature` (`realisation` ou `prevision`), `reference` (`constate`, `prevision`, `tendanciel`).
+- **Référentiel** : `referentiels/entites/correspondances-soldes-securite-sociale.json` (`renommages` CNAM/CNAM-AT/CNAV/CNAF/CNSA ↔ branches).
+- **Contrôles** : `somme-regime-general-fsv`, `somme-robss-fsv`, `aberrant` / `revision-forte`, `rupture-intitule`.
+
+### `amendes-radars`
+
+Alimentée par le lecteur déclaratif `amendes-radars` du schéma `montants` (collection `plf/jaune-afitf-radars`, PLF 2019–2027, années 2017–2025), en M€.
+
+- **Clés** : `amendes-radars:<origine|affectation>:<slug>` (recettes par origine d'amende : forfaitaires radars, majorées radars, sous-total radars, autres amendes, total ; affectation : collectivités territoriales, désendettement, radars/permis, AFITF, FIPD, PVe, FMIS, ANTAI, total).
+- **Grandeurs et références** : `recette` (`origine`) et `depense` (`affectation`), `M€`, `nature` `realisation`, `reference` `constate`.
+- **Référentiel** : `referentiels/entites/correspondances-amendes-radars.json` (`renommages`, `ecarts_reconnus`).
+- **Contrôles** : `somme-origine-amendes`, `somme-affectation-amendes`, `aberrant` / `revision-forte`, `rupture-intitule`.
 
