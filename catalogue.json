@@ -70680,6 +70680,27 @@
       },
       "parseur": "",
       "a_completer": []
+    },
+    {
+      "id": "assemblee-nationale-2011-i3615-heures-supplementaires",
+      "collection": "assemblee-nationale/divers",
+      "titre": "Rapport d'information sur l'évaluation des dispositifs de promotion des heures supplémentaires prévus par l'article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat, dite « loi Tepa »",
+      "sous_titre": "Comité d'évaluation et de contrôle des politiques publiques, n° 3615, Assemblée nationale",
+      "emetteur": "assemblee-nationale",
+      "millesime": 2011,
+      "type": "rapport-parlementaire",
+      "date_publication": "2011-06-30",
+      "page_publication": "https://www.assemblee-nationale.fr/13/rap-info/i3615.asp",
+      "url_pdf": "https://www.assemblee-nationale.fr/13/pdf/rap-info/i3615.pdf",
+      "recupere_le": "2026-12-14",
+      "fichier_local": "archive/assemblee-nationale/2011/i3615-heures-supplementaires.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }
