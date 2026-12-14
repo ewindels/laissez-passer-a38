@@ -1,67 +1,31 @@
 """Endpoint HTTP `/recherche` unifié, adossé à SQLite FTS5 (BM25) en local et Cloudflare D1 FTS5 en prod.
 
-Un seul schéma FTS5 (`SCHEMA_SQL`, `unicode61 remove_diacritics 2`) indexe trois périmètres :
-- `catalogue_fts` : documents publiés du catalogue ;
-- `series_fts` (+ `series_meta`) : clés, intitulés courants et anciens intitulés de toutes les séries ;
-- `texte_fts` : sections et tableaux de tous les documents (plein texte intra-document et inter-documents).
-
-En local (`lpa38 servir`), l'index vit dans `.cache/recherche.sqlite` (construit par `indexer()`, ou à la
-demande au premier appel). Pour Cloudflare D1, `exporter_d1()` écrit le fichier SQL à importer.
+L'indexation vit dans `lpa38/recherche_index.py` (`SCHEMA_SQL`, `indexer`, `exporter_d1`).
+- Catalogue, clés de séries et recherche inter-documents sur les titres de sections/tableaux : FTS5 BM25.
+- Plein texte intégral intra-document (`&doc=<doc-id>&q=...`) : lu à la volée sur `texte.md` / `blocs.jsonl`.
 """
 
 import json
 import os
 import re
 import sqlite3
-import time
 import unicodedata
 import urllib.parse
+
+from .recherche_index import INDEX_REL, SCHEMA_SQL, exporter_d1, indexer, lire_json, resoudre  # noqa: F401
 
 LIMITE_DEFAUT, LIMITE_MAX = 10, 50
 PERIMETRES_VALIDES = frozenset({"catalogue", "series", "texte", "tout"})
 FORMATS_VALIDES = frozenset({"md", "json"})
-INDEX_REL = os.path.join(".cache", "recherche.sqlite")
 
 _MOT_RE = re.compile(r"[a-z0-9]+")
 _PAGE_ID_RE = re.compile(r"^p(\d{3})-")
-_CLES_ED_RE = re.compile(r"`([^`]+)`\s*·\s*(\d{4}(?:–\d{4})?)")
 _AIDE_PARAMETRES = (
     "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection` ou `annee`).\n"
     "Exemples : `/recherche?q=allegements+generaux`, `/recherche?serie=indicateurs-performance&q=P157`, "
     "`/recherche?doc=<doc-id>&q=...`, `/recherche?type=texte&q=...`, "
     "`&type=catalogue|series|texte|tout`, `&limite=10`, `&format=json`.\n"
 )
-
-SCHEMA_SQL = """
-DROP TABLE IF EXISTS catalogue_fts;
-DROP TABLE IF EXISTS series_fts;
-DROP TABLE IF EXISTS series_meta;
-DROP TABLE IF EXISTS texte_fts;
-
-CREATE VIRTUAL TABLE catalogue_fts USING fts5(
-  id, collection, titre, sous_titre, emetteur,
-  millesime UNINDEXED, type UNINDEXED, lien UNINDEXED,
-  tokenize='unicode61 remove_diacritics 2'
-);
-
-CREATE TABLE series_meta (
-  serie TEXT PRIMARY KEY,
-  domaine TEXT,
-  nb_cles INTEGER
-);
-
-CREATE VIRTUAL TABLE series_fts USING fts5(
-  cle, intitule, anciens, serie,
-  editions UNINDEXED, lien UNINDEXED,
-  tokenize='unicode61 remove_diacritics 2'
-);
-
-CREATE VIRTUAL TABLE texte_fts USING fts5(
-  titre, corps, doc_id, bloc_id,
-  collection UNINDEXED, doc_titre UNINDEXED, millesime UNINDEXED, page UNINDEXED, lien UNINDEXED,
-  tokenize='unicode61 remove_diacritics 2'
-);
-"""
 
 
 def normaliser(texte):
@@ -87,49 +51,7 @@ def _fts_query(termes, operateur="AND"):
     """Requête FTS5 sécurisée à partir de termes `[a-z0-9]+` (préfixe `*`, ET strict ou repli OR)."""
     if not termes:
         return ""
-    sep = " OR " if operateur == "OR" else " "
-    return sep.join(f"{t}*" for t in termes)
-
-
-def _lire_json(path):
-    with open(path, encoding="utf-8") as f:
-        return json.load(f)
-
-
-def _resoudre(root, ref, rel):
-    for base in (root, ref):
-        if base and os.path.exists(p := os.path.join(base, rel)):
-            return p
-    return None
-
-
-def _charger_catalogue(root, ref=None):
-    p = os.path.join(root, "catalogue.json")
-    if not os.path.isfile(p):
-        return []
-    raw = _lire_json(p)
-    docs = raw.get("documents", raw) if isinstance(raw, dict) else raw
-    out = []
-    for d in docs:
-        col, did = d.get("collection"), d.get("id")
-        if not (col and did):
-            continue
-        if _resoudre(root, ref, os.path.join("corpus", col, did, "document.json")):
-            out.append(d)
-    return out
-
-
-def _editions_cles(root, ref, serie):
-    """Période d'éditions (`2020–2026`) par clé, lue dans `series/<serie>/cles.md` si présent."""
-    p = _resoudre(root, ref, os.path.join("series", serie, "cles.md"))
-    if not p:
-        return {}
-    out = {}
-    with open(p, encoding="utf-8") as f:
-        for line in f:
-            if (m := _CLES_ED_RE.search(line)):
-                out[m.group(1)] = m.group(2)
-    return out
+    return (" OR " if operateur == "OR" else " ").join(f"{t}*" for t in termes)
 
 
 def _lire_tranches_texte(doc_dir):
@@ -142,7 +64,7 @@ def _lire_tranches_texte(doc_dir):
     if os.path.isfile(md_path) and os.path.isfile(vues_path):
         with open(md_path, "rb") as f:
             md_bytes = f.read()
-        vues = _lire_json(vues_path)
+        vues = lire_json(vues_path)
         tranches = [
             (bid, info.get("titre") or bid, info.get("page") or 1,
              md_bytes[slice(*(info.get("chapeau") or info["octets"]))].decode("utf-8", errors="replace"))
@@ -153,8 +75,8 @@ def _lire_tranches_texte(doc_dir):
     if os.path.isfile(md_path) and os.path.isfile(oct_path):
         with open(md_path, "rb") as f:
             md_bytes = f.read()
-        octets = _lire_json(oct_path)
-        plan = _lire_json(plan_path) if os.path.isfile(plan_path) else {}
+        octets = lire_json(oct_path)
+        plan = lire_json(plan_path) if os.path.isfile(plan_path) else {}
         sections = plan.get("sections") or []
         tabs_meta = {t["id"]: t for t in (plan.get("tableaux") or [])}
         tranches, vus = [], set()
@@ -203,96 +125,56 @@ def _lire_tranches_texte(doc_dir):
     return [(bid, groupes[bid][0], groupes[bid][1], "\n".join(groupes[bid][2])) for bid in ordre], None
 
 
-def indexer(root, ref=None, dest=None, avec_texte=True):
-    """Construit l'index SQLite FTS5 (`catalogue_fts`, `series_fts`, `texte_fts`) dans `dest` (défaut :
-    `<root>/.cache/recherche.sqlite`), de façon atomique. Rend `(dest, stats)`."""
-    t0 = time.time()
-    dest = dest or os.path.join(root, INDEX_REL)
-    os.makedirs(os.path.dirname(dest), exist_ok=True)
-    tmp = f"{dest}.{os.getpid()}.tmp"
-    if os.path.exists(tmp):
-        os.remove(tmp)
-    conn = sqlite3.connect(tmp)
-    try:
-        conn.executescript(SCHEMA_SQL)
-        docs = _charger_catalogue(root, ref)
-        cat_rows = [
-            (d["id"], d["collection"], d.get("titre") or d["id"], d.get("sous_titre") or "",
-             d.get("emetteur") or "", d.get("millesime"), d.get("type") or "",
-             f"/corpus/{d['collection']}/{d['id']}/sommaire/racine.md")
-            for d in docs
-        ]
-        conn.executemany("INSERT INTO catalogue_fts VALUES (?,?,?,?,?,?,?,?)", cat_rows)
-
-        n_ser = 0
-        sdirs = set()
-        for base in (root, ref):
-            sd = os.path.join(base, "series") if base else ""
-            if sd and os.path.isdir(sd):
-                sdirs.update(d for d in os.listdir(sd) if os.path.isfile(os.path.join(sd, d, "serie.json")))
-        for serie in sorted(sdirs):
-            sp = _resoudre(root, ref, os.path.join("series", serie, "serie.json"))
-            if not sp:
-                continue
-            s = _lire_json(sp)
-            eds = _editions_cles(root, ref, serie)
-            mils = sorted({e["millesime"] for e in (s.get("editions") or ()) if isinstance(e, dict) and e.get("millesime")})
-            ed_defaut = f"{mils[0]}–{mils[-1]}" if len(mils) >= 2 else (str(mils[0]) if mils else "")
-            cles = s.get("cles") or []
-            conn.execute("INSERT INTO series_meta VALUES (?,?,?)", (serie, s.get("domaine"), len(cles)))
-            rows = [
-                (c["cle"], c.get("intitule") or c["cle"], " | ".join(c.get("anciens") or ()), serie,
-                 eds.get(c["cle"], ed_defaut), f"/series/{serie}/resume/{urllib.parse.quote(c['cle'], safe='')}.md")
-                for c in cles if c.get("cle")
-            ]
-            conn.executemany("INSERT INTO series_fts VALUES (?,?,?,?,?,?)", rows)
-            n_ser += len(rows)
-
-        n_tx = 0
-        if avec_texte:
-            tx_batch = []
-            for d in docs:
-                col, did = d["collection"], d["id"]
-                doc_dir = _resoudre(root, ref, os.path.join("corpus", col, did))
-                if not doc_dir:
-                    continue
-                tranches, titre_vues = _lire_tranches_texte(doc_dir)
-                doc_titre = titre_vues or d.get("titre") or did
-                mil = d.get("millesime")
-                for bid, sec_titre, page, corps in tranches:
-                    if not (sec_titre or corps):
-                        continue
-                    tx_batch.append((sec_titre, corps, did, bid, col, doc_titre, mil, page,
-                                     f"/corpus/{col}/{did}/texte/{bid}.md"))
-                if len(tx_batch) >= 2000:
-                    conn.executemany("INSERT INTO texte_fts VALUES (?,?,?,?,?,?,?,?,?)", tx_batch)
-                    n_tx += len(tx_batch)
-                    tx_batch.clear()
-            if tx_batch:
-                conn.executemany("INSERT INTO texte_fts VALUES (?,?,?,?,?,?,?,?,?)", tx_batch)
-                n_tx += len(tx_batch)
-
-        conn.commit()
-    finally:
-        conn.close()
-    os.replace(tmp, dest)
-    return dest, {"catalogue": len(cat_rows), "series": n_ser, "texte": n_tx, "duree": round(time.time() - t0, 2)}
+def _construire_extrait(corps, termes):
+    """Extrait court (~2 lignes) autour de la première ligne contenant un terme."""
+    lignes = [l.strip() for l in corps.splitlines() if l.strip() and not l.strip().startswith("<!--")]
+    if not lignes:
+        return ""
+    idx = next((i for i, l in enumerate(lignes) if any(t in normaliser(l) for t in termes)), 0)
+    return "\n".join(l[:180] for l in lignes[idx:idx + 2])
 
 
-def exporter_d1(sqlite_path, sql_path):
-    """Exporte `sqlite_path` en script SQL (schéma + `INSERT`) importable dans Cloudflare D1."""
-    conn = sqlite3.connect(sqlite_path)
-    try:
-        with open(sql_path, "w", encoding="utf-8") as f:
-            f.write(SCHEMA_SQL.strip() + "\n")
-            for table in ("catalogue_fts", "series_meta", "series_fts", "texte_fts"):
-                for row in conn.execute(f"SELECT * FROM {table}"):
-                    vals = ",".join("NULL" if v is None else str(v) if isinstance(v, (int, float))
-                                    else "'" + str(v).replace("'", "''") + "'" for v in row)
-                    f.write(f"INSERT INTO {table} VALUES ({vals});\n")
-    finally:
-        conn.close()
-    return sql_path
+def _chercher_texte_doc(root, ref, doc_id, doc_meta, termes, limite):
+    """Plein texte intégral intra-document à la volée sur `texte.md` / `blocs.jsonl` (0 octet dans l'index)."""
+    col = doc_meta["collection"]
+    doc_dir = resoudre(root, ref, os.path.join("corpus", col, doc_id))
+    if not doc_dir:
+        return None, (404, f"Document introuvable : `{doc_id}`.\n")
+    tranches, titre_vues = _lire_tranches_texte(doc_dir)
+    cands = []
+    for bid, sec_titre, page, corps in tranches:
+        nt, nc = normaliser(sec_titre), normaliser(corps)
+        mots_t, mots_c = set(_MOT_RE.findall(nt)), set(_MOT_RE.findall(nc))
+        trouves, score = set(), 0.0
+        for t in termes:
+            if t in mots_t or any(m.startswith(t) for m in mots_t):
+                trouves.add(t)
+                score += 6.0
+            elif t in nt:
+                trouves.add(t)
+                score += 3.0
+            if t in mots_c or any(m.startswith(t) for m in mots_c):
+                trouves.add(t)
+                score += 2.0
+            elif t in nc:
+                trouves.add(t)
+                score += 1.0
+        if trouves:
+            cands.append({
+                "doc": doc_id, "collection": col, "bloc_id": bid, "titre": sec_titre, "page": page,
+                "extrait": _construire_extrait(corps, termes), "score": round(score, 2),
+                "termes_trouves": len(trouves), "lien": f"/corpus/{col}/{doc_id}/texte/{bid}.md",
+            })
+    et = [c for c in cands if c["termes_trouves"] == len(termes)]
+    repli_or = not et and len(termes) > 1 and bool(cands)
+    retenus = et if et else (cands if repli_or else [])
+    retenus.sort(key=lambda r: (-r["termes_trouves"], -r["score"], r["page"], r["bloc_id"]))
+    for r in retenus:
+        r.pop("termes_trouves", None)
+    return {
+        "doc": doc_id, "collection": col, "titre": titre_vues or doc_meta["titre"],
+        "total": len(retenus), "repli_or": repli_or, "resultats": retenus[:limite],
+    }, None
 
 
 def _ouvrir_index(root, ref=None):
@@ -305,13 +187,10 @@ def _ouvrir_index(root, ref=None):
 
 
 def _exec_fts(conn, sql, params, termes, limite):
-    """Exécute `sql` avec `MATCH ?` en ET strict, puis repli OR si 0 résultat et > 1 terme."""
-    q_and = _fts_query(termes, "AND")
-    rows = conn.execute(sql, (q_and, *params, limite)).fetchall()
+    rows = conn.execute(sql, (_fts_query(termes, "AND"), *params, limite)).fetchall()
     if rows or len(termes) <= 1:
         return rows, False
-    q_or = _fts_query(termes, "OR")
-    rows_or = conn.execute(sql, (q_or, *params, limite)).fetchall()
+    rows_or = conn.execute(sql, (_fts_query(termes, "OR"), *params, limite)).fetchall()
     return rows_or, bool(rows_or)
 
 
@@ -387,42 +266,40 @@ def chercher_series(conn, termes, serie=None, limite=LIMITE_DEFAUT):
     return {"total": total, "repli_or": repli_or, "resultats": res}, None
 
 
-def chercher_texte(conn, termes, doc_id="", collection="", annee=None, limite=LIMITE_DEFAUT):
-    doc_meta = None
-    conds, params = [], []
+def chercher_texte(conn, termes, doc_id="", collection="", annee=None, limite=LIMITE_DEFAUT, root=None, ref=None):
     if doc_id:
-        doc_meta = conn.execute("SELECT id, collection, titre FROM catalogue_fts WHERE id = ?", (doc_id,)).fetchone()
+        doc_meta = conn.execute("SELECT id, collection, titre FROM docs_meta WHERE id = ?", (doc_id,)).fetchone()
         if not doc_meta:
             return None, (404, f"Document introuvable : `{doc_id}`.\n")
-        conds.append("doc_id = ?")
-        params.append(doc_id)
+        return _chercher_texte_doc(root, ref, doc_id, doc_meta, termes, limite)
+
+    conds, params = [], []
     if collection:
-        conds.append("(collection = ? OR collection LIKE ?)")
+        conds.append("(d.collection = ? OR d.collection LIKE ?)")
         params += [collection, f"{collection}%"]
     if annee is not None:
-        conds.append("millesime = ?")
+        conds.append("d.millesime = ?")
         params.append(annee)
     where_extra = (" AND " + " AND ".join(conds)) if conds else ""
 
-    sql = (f"SELECT doc_id, bloc_id, titre, collection, doc_titre, page, lien, "
-           f"snippet(texte_fts, 1, '', '', '…', 32) AS extrait, "
-           f"bm25(texte_fts, 4.0, 1.0, 0.5, 0.5) AS rank "
-           f"FROM texte_fts WHERE texte_fts MATCH ?{where_extra} "
-           f"ORDER BY rank ASC, page ASC, bloc_id ASC LIMIT ?")
+    sql = (f"SELECT d.id AS doc_id, t.bloc_id, t.titre, d.collection, d.titre AS doc_titre, t.page, "
+           f"bm25(texte_fts) AS rank "
+           f"FROM texte_fts t JOIN docs_meta d ON d.doc_num = t.doc_num "
+           f"WHERE texte_fts MATCH ?{where_extra} "
+           f"ORDER BY rank ASC, t.page ASC, t.bloc_id ASC LIMIT ?")
     rows, repli_or = _exec_fts(conn, sql, params, termes, limite)
     q_used = _fts_query(termes, "OR" if repli_or else "AND")
-    total = conn.execute(f"SELECT COUNT(*) FROM texte_fts WHERE texte_fts MATCH ?{where_extra}",
-                         (q_used, *params)).fetchone()[0]
+    total = conn.execute(
+        f"SELECT COUNT(*) FROM texte_fts t JOIN docs_meta d ON d.doc_num = t.doc_num "
+        f"WHERE texte_fts MATCH ?{where_extra}", (q_used, *params),
+    ).fetchone()[0]
     res = [
-        {"doc": r["doc_id"], "collection": r["collection"], "bloc_id": r["bloc_id"], "titre": r["titre"],
-         "page": r["page"], "extrait": " ".join((r["extrait"] or "").split())[:260],
-         "score": round(-r["rank"], 4), "lien": r["lien"]}
+        {"doc": r["doc_id"], "collection": r["collection"], "doc_titre": r["doc_titre"],
+         "bloc_id": r["bloc_id"], "titre": r["titre"], "page": r["page"],
+         "score": round(-r["rank"], 4), "lien": f"/corpus/{r['collection']}/{r['doc_id']}/texte/{r['bloc_id']}.md"}
         for r in rows
     ]
-    out = {"total": total, "repli_or": repli_or, "resultats": res}
-    if doc_meta:
-        out.update({"doc": doc_meta["id"], "collection": doc_meta["collection"], "titre": doc_meta["titre"]})
-    return out, None
+    return {"total": total, "repli_or": repli_or, "resultats": res}, None
 
 
 def rendre_markdown(res):
@@ -442,7 +319,7 @@ def rendre_markdown(res):
             prefix = "" if tx.get("doc") else f"`{r['doc']}` · "
             lignes.append(f"- {prefix}**{r['titre']}** · `{r['bloc_id']}` · p. {r['page']} · `{r['lien']}`")
             if r.get("extrait"):
-                lignes.append(f"  > {r['extrait']}")
+                lignes.extend(f"  > {el}" for el in r["extrait"].splitlines() if el)
         return "\n".join(lignes) + "\n"
 
     lignes += [f"# Recherche : `{q}`" if q else "# Recherche catalogue", ""]
@@ -522,7 +399,8 @@ def executer_recherche(root, query_string, ref=None):
     conn = _ouvrir_index(root, ref=ref)
     try:
         if perimetre == "texte":
-            res_tx, err = chercher_texte(conn, termes, doc_id=doc_id, collection=collection, annee=annee, limite=limite)
+            res_tx, err = chercher_texte(conn, termes, doc_id=doc_id, collection=collection, annee=annee,
+                                         limite=limite, root=root, ref=ref)
             if err:
                 return _err(*err)
             payload["texte"], payload["repli_or"] = res_tx, res_tx["repli_or"]

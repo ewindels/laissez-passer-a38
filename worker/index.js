@@ -56,7 +56,7 @@ export default {
 async function servir(request, env) {
   const url = new URL(request.url);
   if (url.pathname.replace(/\/+$/, "") === "/recherche") {
-    return rechercher(env.DB, url.searchParams, request);
+    return rechercher(env.DB, env.BUCKET, url.searchParams, request);
   }
   const brut = url.pathname.replace(/^\/+/, "");
   let key, m;
@@ -336,50 +336,91 @@ async function chercherSeriesD1(db, termes, { serie = null, limite = LIMITE_DEFA
   return [{ total: totRow?.n ?? 0, repli_or: repliOr, resultats }, null];
 }
 
-async function chercherTexteD1(db, termes, { docId = "", collection = "", annee = null, limite = LIMITE_DEFAUT } = {}) {
-  let docMeta = null;
+async function chercherTexteDocR2(bucket, docMeta, termes, limite) {
+  const base = `corpus/${docMeta.collection}/${docMeta.id}`;
+  const [vuesObj, mdObj] = await Promise.all([bucket.get(`${base}/texte.vues.json`), bucket.get(`${base}/texte.md`)]);
+  const tranches = [];
+  let docTitre = docMeta.titre;
+  if (vuesObj && mdObj) {
+    const vues = await vuesObj.json();
+    const mdBytes = new Uint8Array(await mdObj.arrayBuffer());
+    const dec = new TextDecoder("utf-8");
+    docTitre = vues.titre || docTitre;
+    for (const [bid, info] of Object.entries(vues.blocs || {})) {
+      const [deb, fin] = info.chapeau || info.octets;
+      tranches.push([bid, info.titre || bid, info.page || 1, dec.decode(mdBytes.subarray(deb, fin))]);
+    }
+  }
+  const cands = [];
+  for (const [bid, secTitre, page, corps] of tranches) {
+    const nt = normaliser(secTitre);
+    const nc = normaliser(corps);
+    const motsT = new Set(nt.match(/[a-z0-9]+/g) || []);
+    const motsC = new Set(nc.match(/[a-z0-9]+/g) || []);
+    const trouves = new Set();
+    let score = 0;
+    for (const t of termes) {
+      if (motsT.has(t) || [...motsT].some((m) => m.startsWith(t))) { trouves.add(t); score += 6; }
+      else if (nt.includes(t)) { trouves.add(t); score += 3; }
+      if (motsC.has(t) || [...motsC].some((m) => m.startsWith(t))) { trouves.add(t); score += 2; }
+      else if (nc.includes(t)) { trouves.add(t); score += 1; }
+    }
+    if (trouves.size) {
+      const lignes = corps.split(/\r?\n/).map((l) => l.trim()).filter((l) => l && !l.startsWith("<!--"));
+      const idx = Math.max(0, lignes.findIndex((l) => termes.some((t) => normaliser(l).includes(t))));
+      const extrait = lignes.slice(idx, idx + 2).map((l) => l.slice(0, 180)).join("\n");
+      cands.push({
+        doc: docMeta.id, collection: docMeta.collection, bloc_id: bid, titre: secTitre, page, extrait,
+        score: Math.round(score * 100) / 100, _n: trouves.size, lien: `/${base}/texte/${bid}.md`,
+      });
+    }
+  }
+  const et = cands.filter((c) => c._n === termes.length);
+  const repliOr = !et.length && termes.length > 1 && cands.length > 0;
+  const retenus = (et.length ? et : repliOr ? cands : []).sort(
+    (a, b) => b._n - a._n || b.score - a.score || a.page - b.page || a.bloc_id.localeCompare(b.bloc_id),
+  );
+  return {
+    doc: docMeta.id, collection: docMeta.collection, titre: docTitre, total: retenus.length, repli_or: repliOr,
+    resultats: retenus.slice(0, limite).map(({ _n, ...r }) => r),
+  };
+}
+
+async function chercherTexteD1(db, bucket, termes, { docId = "", collection = "", annee = null, limite = LIMITE_DEFAUT } = {}) {
+  if (docId) {
+    const docMeta = await db.prepare("SELECT id, collection, titre FROM docs_meta WHERE id = ?").bind(docId).first();
+    if (!docMeta) return [null, [404, `Document introuvable : \`${docId}\`.\n`]];
+    return [await chercherTexteDocR2(bucket, docMeta, termes, limite), null];
+  }
   const conds = [];
   const params = [];
-  if (docId) {
-    docMeta = await db.prepare("SELECT id, collection, titre FROM catalogue_fts WHERE id = ?").bind(docId).first();
-    if (!docMeta) return [null, [404, `Document introuvable : \`${docId}\`.\n`]];
-    conds.push("doc_id = ?");
-    params.push(docId);
-  }
   if (collection) {
-    conds.push("(collection = ? OR collection LIKE ?)");
+    conds.push("(d.collection = ? OR d.collection LIKE ?)");
     params.push(collection, `${collection}%`);
   }
   if (annee !== null) {
-    conds.push("millesime = ?");
+    conds.push("d.millesime = ?");
     params.push(annee);
   }
   const whereExtra = conds.length ? ` AND ${conds.join(" AND ")}` : "";
   const sql =
-    `SELECT doc_id, bloc_id, titre, collection, doc_titre, page, lien, ` +
-    `snippet(texte_fts, 1, , , …, 32) AS extrait, ` +
-    `bm25(texte_fts, 4.0, 1.0, 0.5, 0.5) AS rank ` +
-    `FROM texte_fts WHERE texte_fts MATCH ?${whereExtra} ` +
-    `ORDER BY rank ASC, page ASC, bloc_id ASC LIMIT ?`;
+    `SELECT d.id AS doc_id, t.bloc_id, t.titre, d.collection, d.titre AS doc_titre, t.page, ` +
+    `bm25(texte_fts) AS rank ` +
+    `FROM texte_fts t JOIN docs_meta d ON d.doc_num = t.doc_num ` +
+    `WHERE texte_fts MATCH ?${whereExtra} ` +
+    `ORDER BY rank ASC, t.page ASC, t.bloc_id ASC LIMIT ?`;
   const [rows, repliOr] = await execFts(db, sql, params, termes, limite);
   const qUsed = ftsQuery(termes, repliOr ? "OR" : "AND");
   const totRow = await db
-    .prepare(`SELECT COUNT(*) AS n FROM texte_fts WHERE texte_fts MATCH ?${whereExtra}`)
+    .prepare(`SELECT COUNT(*) AS n FROM texte_fts t JOIN docs_meta d ON d.doc_num = t.doc_num WHERE texte_fts MATCH ?${whereExtra}`)
     .bind(qUsed, ...params)
     .first();
   const resultats = rows.map((r) => ({
-    doc: r.doc_id,
-    collection: r.collection,
-    bloc_id: r.bloc_id,
-    titre: r.titre,
-    page: r.page,
-    extrait: String(r.extrait || "").replace(/\s+/g, " ").trim().slice(0, 260),
-    score: Math.round(-r.rank * 10000) / 10000,
-    lien: r.lien,
+    doc: r.doc_id, collection: r.collection, doc_titre: r.doc_titre,
+    bloc_id: r.bloc_id, titre: r.titre, page: r.page,
+    score: Math.round(-r.rank * 10000) / 10000, lien: `/corpus/${r.collection}/${r.doc_id}/texte/${r.bloc_id}.md`,
   }));
-  const out = { total: totRow?.n ?? 0, repli_or: repliOr, resultats };
-  if (docMeta) Object.assign(out, { doc: docMeta.id, collection: docMeta.collection, titre: docMeta.titre });
-  return [out, null];
+  return [{ total: totRow?.n ?? 0, repli_or: repliOr, resultats }, null];
 }
 
 function rendreMarkdownRecherche(res) {
@@ -444,7 +485,7 @@ function reponseRecherche(status, contentType, body, request) {
   return new Response(request.method === "HEAD" ? null : bytes, { status, headers });
 }
 
-async function rechercher(db, params, request) {
+async function rechercher(db, bucket, params, request) {
   if (!db) return reponseRecherche(503, TYPES.md, "Base D1 (`DB`) non configurée sur le Worker.\n", request);
   const p = (nom, defaut = "") => (params.get(nom) ?? defaut).trim();
   const q = p("q");
@@ -485,7 +526,7 @@ async function rechercher(db, params, request) {
 
   const payload = { requete: q, termes, perimetre, limite, repli_or: false, filtres };
   if (perimetre === "texte") {
-    const [resTx, err] = await chercherTexteD1(db, termes, { docId, collection, annee, limite });
+    const [resTx, err] = await chercherTexteD1(db, bucket, termes, { docId, collection, annee, limite });
     if (err) return reponseRecherche(err[0], TYPES.md, err[1], request);
     payload.texte = resTx;
     payload.repli_or = resTx.repli_or;
