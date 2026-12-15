@@ -29,6 +29,9 @@ def structurer_tableaux(blocks, records, warnings, entry, root, parser):
     if hasattr(parser, "raccorder_tableaux"):
         parser.raccorder_tableaux(blocks)
     tables = [b for b in blocks if b["type"] == "tableau"]
+    for b in [b for b in tables if b["tableau"].get("registre")]:  # un registre : ses colonnes, rien d'autre
+        b["tableau"]["colonnes_chemins"] = structure.colonnes_chemins(b["tableau"])
+    tables = [b for b in tables if not b["tableau"].get("registre")]
     for b in tables:
         b["tableau"]["valeurs"] = structure.table_values(b["tableau"])
     exclure = getattr(parser, "exclure_colonne_total", None)
@@ -44,7 +47,7 @@ def structurer_tableaux(blocks, records, warnings, entry, root, parser):
         if legende := schemas.legende(blocks, b):
             t["bloc_legende"] = legende
     for bid, nom in schemas.noms(blocks).items():
-        next(b for b in tables if b["id"] == bid)["tableau"]["nom"] = nom
+        next(b for b in blocks if b["type"] == "tableau" and b["id"] == bid)["tableau"]["nom"] = nom
     for sch in schemas.du_parseur(entry.get("parseur"), root, entry.get("collection")):
         schemas.appliquer(sch, blocks, entry["id"], parseur=parser, lecteurs=collection.LECTEURS_SCHEMAS)
     if hasattr(parser, "enrichir_tableaux"):
@@ -130,6 +133,9 @@ def ecrire_document(infos, src, entry, root, ext, couv_finale, coq, corr_res, re
             if b.get("suite"):
                 row["suite"] = b["suite"]
             f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    for b in blocks:
+        if b["type"] == "tableau" and b["tableau"].get("registre"):
+            ecrire_registre(out, b["tableau"])
     tables_pub = []
     for b in blocks:
         if b["type"] != "tableau":
@@ -226,6 +232,25 @@ def produire(entry, root, sans_cache=False):
                              pdf_sha=pdf_sha)
     source.flush_table_cache()
     return out, ext
+
+
+def ecrire_registre(out, t):
+    """Un registre (`tableur.REGISTRE`) : toutes ses rangées dans `<tableau>.parquet` (une colonne de texte par
+    colonne du tableau, telle qu'affichée, et `rangee_source`) ; le texte et `tableaux.jsonl` n'en gardent que
+    les `tableur.APERCU` premières."""
+    import pyarrow as pa
+    import pyarrow.parquet as pq
+    noms, vus = [], set()
+    for j, c in enumerate(t.get("colonnes") or []):
+        nom = " ".join((c or "").split()) or f"colonne {j + 1}"
+        while nom in vus:
+            nom += f" ({j + 1})"
+        vus.add(nom)
+        noms.append(nom)
+    cols = {nom: [r[j] if j < len(r) else "" for r in t["lignes"]] for j, nom in enumerate(noms)}
+    cols["rangee_source"] = t["rangees_source"]
+    pq.write_table(pa.table(cols), os.path.join(out, t["registre"]["fichier"]), compression="zstd")
+    t["lignes"], t["rangees_source"] = t["lignes"][:tableur.APERCU], t["rangees_source"][:tableur.APERCU]
 
 
 def produire_tableur(entry, root, src, sha):

@@ -14,7 +14,7 @@
   1. **`plr/donnees-chiffrees`** (2023–2025 : crédits par mission × programme × titre à l'euro, recettes, dépenses fiscales constatées) : contrôle des crédits lus dans les RAP (`credits-budgetaires`), puis crédits de toutes les missions.
   2. **VM t1** (recettes du budget général 2023–2027, taxes affectées 2020–2027) : contrôle de `recettes-fiscales` (à ±0,05 Md€ : les classeurs sont en Md€ à virgule flottante) et série des taxes affectées.
   3. **VM t2 « Top 8 » et déciles de revenu** (2022–2027) : répartition par revenu, absente du PDF.
-  4. **Jaune associations** (2019–2027, une ligne par subvention avec SIREN, plus de 100 000 rangées) : à publier en Parquet. La balance des comptes des PLR (écartée des zips) : en Parquet aussi.
+  4. **Jaune associations** (2019–2027, registre en Parquet : une rangée par subvention avec SIREN) : série par association et par programme ; les noms de colonnes changent d'une édition à l'autre (18 colonnes en 2019, 27 en 2026). La balance des comptes des PLR (écartée des zips) : en registre aussi, si elle sert.
 - **Sources HTML** : pour les documents sans PDF (rapports parlementaires, Insee), archiver un instantané daté avec SHA-256, adresse par section (`s04-b12`) et sélecteur CSS.
 
 ## Publication et format

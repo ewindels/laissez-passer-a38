@@ -72195,7 +72195,8 @@
       "parseur": "",
       "a_completer": [
         "date_publication"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plr-2023-donnees-chiffrees",

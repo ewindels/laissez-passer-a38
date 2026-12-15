@@ -69,6 +69,9 @@ def numeric_columns(t):
 
 def table_caption(t, pages, suite=None):
     parts = [p for p in (t.get("titre"), t.get("unite_brut")) if p]
+    if reg := t.get("registre"):
+        parts.append(f"aperçu : {len(t.get('lignes') or [])} rangées sur {reg['rangees']} ; toutes dans "
+                     f"{reg['fichier']}")
     if len(pages) > 1:
         parts.append(f"tableau sur les pages {pages[0]} à {pages[-1]}")
         starts = [f"page {s['page']} à partir de la ligne {s['ligne'] + 1}" for s in (suite or []) if "ligne" in s]

@@ -39,6 +39,8 @@ from .parseur.pipeline import compte
 EXTENSIONS = (".xlsx", ".xls", ".csv", ".zip")
 MAX_ENTETE = 6        # rangées d'en-tête au plus
 NOTE_LONGUE = 100     # une cellule plus longue n'est pas un en-tête : une note
+REGISTRE = 5000       # un tableau sans fusion dans le corps, d'au moins autant de rangées : un registre (Parquet seul)
+APERCU = 20           # les rangées d'un registre publiées dans le texte
 ETATS = {"nc", "nd", "ε", "-", "–", "—", "n.c.", "n.d."}
 _NOMBRE = re.compile(r"^-?\d+([,.]\d+)?$")
 
@@ -364,6 +366,9 @@ def _tableau(f, page, entete, corps):
     masq = [r for r in f.masquees["rangees"] if rangs[0] <= r <= rangs[-1]]
     if masq or f.masquees["colonnes"]:
         t["masquees"] = {"rangees": masq, "colonnes": f.masquees["colonnes"]}
+    if len(corps) >= REGISTRE and not any(r0 >= corps[0] for r0, *_ in f.fusions):  # long, et plat
+        compte("tableur-registre")
+        t["registre"] = {"rangees": len(corps), "fichier": f"p{page:03d}-t{rangs[0]:03d}.parquet"}
     return {"id": f"p{page:03d}-t{rangs[0]:03d}", "page": page, "type": "tableau", "tableau": t,
             "bbox": [c0, rangs[0], c1, rangs[-1]]}
 
