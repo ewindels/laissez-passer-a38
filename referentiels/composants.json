@@ -83,6 +83,8 @@
         "depense": {"court": "dépense", "sens": "dépense"},
         "recette": {"sens": "recette (rendement d'un impôt, d'une taxe ou d'une contribution)"},
         "solde": {"court": "solde", "sens": "solde financier (recettes moins dépenses)"},
+        "plafond": {"court": "plafond", "sens": "plafond d'une ressource affectée (au-delà, le produit revient au budget général)"},
+        "reversement": {"court": "reversement", "sens": "part d'une ressource affectée reversée au budget général, au-delà du plafond"},
         "beneficiaires": {"court": "bénéficiaires", "sens": "nombre de bénéficiaires"},
         "nombre": {"court": "nombre", "sens": "nombre (de mesures)"},
         "ratio": {"sens": "ratio"},

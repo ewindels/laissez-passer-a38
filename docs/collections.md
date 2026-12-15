@@ -97,6 +97,7 @@ Un seul schéma pour tous les tableaux de même structure (une rangée par entit
 | `recettes-sociales` | `protection-sociale` | `ccss/comptes-securite-sociale` | `itaf` : synthèse des contributions sociales (hors CSG), impôts et taxes bruts affectés (section 1.4, éditions 2020–2026) ; grandeur `recette`, `M€` | `social_schemas.lire_recettes` |
 | `composante-carbone` | `environnement` | `plf/jaune-budget-vert`, `plf/divers` | `chronique-recettes` : recettes fiscales nettes de la composante carbone depuis 2014 (`reference` `constate` ou `provisoire` selon la note de bas de tableau) ; grandeur `recette`, `Md€` | déclaratif |
 | `taxes-affectees-operateurs` | `operateurs-de-l-etat` | `plf/jaune-operateurs` | `ta-operateurs` (Opérateurs \| Prévision N-1 \| Prévision PLF N, en euros, PLF 2022–2027 ; « PLF 26 » sans année à quatre chiffres : exercice N), `ta-operateurs-mission` (avec mission et programme, M€, PLF 2021), `ta-affectataires` (perçu N-2, à percevoir N-1 et N, M€, PLF 2019) ; grandeur `recette` | déclaratif |
+| `taxes-affectees` | `budget-de-l-etat` | `plf/voies-et-moyens-t1-taxes-affectees` | `ta-beneficiaires` (annexe en tableur du tome I, PLF 2020–2027 : une rangée par bénéficiaire et par taxe, en euros ; colonnes de texte des codes et libellés du bénéficiaire et de la taxe, lues par leur chemin d'en-tête ; rendement, plafond et reversement au budget général de N-2, N-1 et N) ; grandeurs `recette`, `plafond`, `reversement` | déclaratif |
 | `soldes-securite-sociale` | `protection-sociale` | `ccss/comptes-securite-sociale` | `soldes-rg-fsv` (2013–2024 : branches du régime général et FSV), `soldes-robss-fsv` (2025–2026 : régime général par caisse, autres régimes de base et FSV) ; grandeur `solde`, `Md€` | déclaratif |
 | `amendes-radars` | `budget-de-l-etat` | `plf/jaune-afitf-radars` | `recettes-amendes` (origine des amendes radars et circulation, `recette`), `affectation-amendes` (répartition par affectataire : collectivités, désendettement, radars, AFITF, FIPD, PVe, FMIS, ANTAI, `depense`), `M€` | déclaratif |
 | `politiques-transversales` | `budget-de-l-etat` | 23 collections `plf/dpt-*` | `dpt-total-credits` : total des crédits (AE et CP, Exécution N-2, LFI(+LFR) N-1, PLF N, `€` convertis en `M€`) consacrés à chaque politique transversale (PLF 2019–2027) | déclaratif |
@@ -178,7 +179,7 @@ Tiré des blocs après corrections par `evaluations-prealables@2010` (`lpa38/col
 
 Tiré des blocs après corrections par `voies-et-moyens-t1@2006` (`lpa38/collection/vm_t1.py`) lorsqu'aucun tableau `ligne` n'est présent : chaque sous-section « `<Intitulé>` (ligne `XXXX`) » donne un enregistrement `numero: "ligne:XXXX"` (deux pour une double ligne `1705-1706`) avec son `groupe` et les trois montants en M€ de ses parties (`execution` N-2, `revise` N-1, `plf` N). Le contrôle `ordre-lecture` vérifie qu'au moins un tableau récapitulatif est lu.
 
-## 4. Les 14 séries et leurs référentiels (`series/`, `referentiels/entites/`)
+## 4. Les 15 séries et leurs référentiels (`series/`, `referentiels/entites/`)
 
 ### `depenses-fiscales`
 
@@ -249,7 +250,7 @@ Série globale pour toutes les collections PAP/RAP, alimentée par le schéma `e
 
 ### Les chroniques : un constructeur pour quatre séries
 
-`exonerations-sociales`, `recettes-sociales`, `composante-carbone` et `cpf` ont la même structure : un montant par entité nommée, × `exercice`, `grandeur`, `nature`, `reference`. Elles sont construites par `lpa38/series/chroniques.py`, où chacune n'est qu'un flux déclaré (`FLUX`) : sa clé (modèle rempli par les dimensions et le slug du libellé, ou table par grandeur et périmètre), l'unité de chaque grandeur (conversion `Md€` → `M€`) et ses contrôles de somme (une dimension, un total, des parties, une portée tableau ou édition, une tolérance). Les contrôles `aberrant` / `revision-forte` et `rupture-intitule` valent pour toutes. Une cellule « - » donne un point `sans-objet` ; une cellule vide, une évolution en % ou des montants collés n'en donnent pas. Une nouvelle série de même structure est un flux de plus, pas un module.
+`exonerations-sociales`, `recettes-sociales`, `composante-carbone` et `cpf` ont la même structure : un montant par entité nommée, × `exercice`, `grandeur`, `nature`, `reference`. Elles sont construites par `lpa38/series/chroniques.py`, où chacune n'est qu'un flux déclaré (`FLUX`) : sa clé (modèle rempli par les dimensions et le slug du libellé, ou table par grandeur et périmètre), l'unité de chaque grandeur (conversion `Md€` → `M€`) et ses contrôles de somme (une dimension, un total, des parties, une portée tableau ou édition, une tolérance). Les contrôles `aberrant` / `revision-forte` (grandeur par grandeur : un plafond ne se compare pas à un rendement) et `rupture-intitule` valent pour toutes. Une cellule « - » donne un point `sans-objet` ; une cellule vide, une évolution en % ou des montants collés n'en donnent pas. Une nouvelle série de même structure est un flux de plus, pas un module.
 
 ### `exonerations-sociales`
 
@@ -285,6 +286,15 @@ Alimentée par le lecteur déclaratif `taxes-affectees-operateurs` du schéma `m
 - **Grandeurs et références** : `recette`, `nature` `prevision` (`reference` `lfi` pour N-1, `plf` pour N) ou `realisation` (`constate`, montant perçu en N-2 au PLF 2019).
 - **Référentiel** : `referentiels/entites/correspondances-taxes-affectees-operateurs.json` (`renommages` : sigle seul ou graphie d'un même opérateur, total sous trois libellés, Société du Grand Paris devenue Société des grands projets ; `ecarts_reconnus`).
 - **Contrôles** : `somme-taxes-affectees` (somme des opérateurs = total imprimé), `aberrant` / `revision-forte`, `rupture-intitule`.
+
+### `taxes-affectees`
+
+Alimentée par le lecteur déclaratif `taxes-affectees` du schéma `montants` (collection `plf/voies-et-moyens-t1-taxes-affectees`, PLF 2020–2027 ; « ressources affectées » en 2027), en M€ (les euros imprimés sont convertis). Environ 260 à 300 couples bénéficiaire × taxe par édition, 412 en tout.
+
+- **Clés** : `taxe-affectee:<code bénéficiaire>-<code taxe>`, les deux codes du classeur, stables d'une édition à l'autre ; intitulé « bénéficiaire — taxe » (modèle `intitule` du lecteur).
+- **Grandeurs et références** : `recette` (`realisation` / `execution` pour N-2, `prevision` / `revise` pour N-1, `prevision` / `plf` pour N), `plafond` (`lfi` pour N-2 et N-1, `plf` pour N), `reversement` (comme `recette`).
+- **Référentiel** : `referentiels/entites/correspondances-taxes-affectees.json` (`ecarts_reconnus` : taxes et bénéficiaires renommés sous le même code, surtout au PLF 2026 ; quatre prévisions éloignées de l'exécution, telles que publiées).
+- **Contrôles** : `aberrant` / `revision-forte` (grandeur par grandeur), `rupture-intitule`.
 
 ### `cpf`
 

@@ -1,0 +1,118 @@
+{
+  "description": "Correspondances de la série taxes-affectees : écarts reconnus (taxe ou bénéficiaire renommé sous le même code, prévisions et exécutions éloignées telles que publiées).",
+  "renommages": [],
+  "ecarts_reconnus": [
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:111-126",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:116-134",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:126-144",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:126-145",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:127-170",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:15-23",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:156-216",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:170-39",
+      "source": "plf-2025-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2025 renomme le bénéficiaire (H3C devenu H2A) sous le même code, avec la même taxe."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:202-294",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:24-32",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:28-36",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:31-40",
+      "source": "plf-2027-vm-t1-ressources-affectees#p001-t003",
+      "pourquoi": "Le classeur du PLF 2027 renomme le bénéficiaire et la taxe (CMA France pour les CRMA) en gardant leurs codes."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:33-43",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "rupture-intitule",
+      "cle": "taxe-affectee:34-44",
+      "source": "plf-2026-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Le classeur du PLF 2026 renomme la taxe (« accise sur les énergies », « accise sur les alcools »…) ou le bénéficiaire en gardant leurs codes : même taxe, même bénéficiaire."
+    },
+    {
+      "type": "aberrant",
+      "cle": "taxe-affectee:14-267",
+      "annee": 2019,
+      "source": "plf-2021-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Montants imprimés par les classeurs : 15 M€ prévus au PLF 2020, 1,5 M€ exécutés au PLF 2021."
+    },
+    {
+      "type": "aberrant",
+      "cle": "taxe-affectee:141-178",
+      "annee": 2024,
+      "source": "plf-2024-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Montants imprimés par les classeurs : 12,3 M€ prévus au PLF 2024, 1,0 M€ révisés puis 0,9 M€ exécutés."
+    },
+    {
+      "type": "aberrant",
+      "cle": "taxe-affectee:142-185",
+      "annee": 2022,
+      "source": "plf-2022-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Montants imprimés par les classeurs : 16,1 M€ prévus au PLF 2022, 0,66 M€ révisés puis exécutés."
+    },
+    {
+      "type": "aberrant",
+      "cle": "taxe-affectee:142-185",
+      "annee": 2023,
+      "source": "plf-2025-vm-t1-taxes-affectees#p001-t001",
+      "pourquoi": "Montants imprimés par les classeurs : 0,66 M€ prévus et révisés, 23,9 M€ exécutés au PLF 2025."
+    }
+  ]
+}

@@ -17,7 +17,8 @@ Quand la valeur enregistrée est plus précise que l'affichage, `exactes` la gar
 Lecture : où s'arrête l'en-tête. Les colonnes « de nombres » sont celles où les nombres (ou les codes faits de
 chiffres) l'emportent sur le texte, mesurées sur le bas de la zone. Une rangée est d'en-tête si elle porte une
 cellule de texte fusionnée sur plusieurs colonnes (une fusion verticale, ou d'un nombre, est une mise en page
-du corps), ou du texte dans une colonne de nombres. Le corps commence à la première de deux rangées d'au moins
+du corps), ou du texte dans une colonne de nombres sans aucun montant dans ces colonnes (« Inexistant en 2020 »
+à côté de montants est du corps ; une année n'est pas un montant). Le corps commence à la première de deux rangées d'au moins
 deux cellules qui n'en sont pas (les rangées d'une seule cellule entre elles sont des suites de texte et n'y
 comptent pas). Au-dessus de l'en-tête, une rangée d'une seule cellule (non fusionnée, ou fusionnée sur toute la
 largeur du tableau), ou d'une cellule longue, est une note.
@@ -277,10 +278,25 @@ def lire(src, ignorer=()):
 
 # ---------------------------------------------------------------- découpage d'un onglet
 
+_AN = re.compile(r"(?:19|20)\d{2}")
+
+
 def _type(t):
     if t in ETATS:
         return None
     return "nombre" if _NOMBRE.match(t.replace(" ", "")) else "texte"
+
+
+def _texte_sans_montant(cel, nombres):
+    """Vrai si la rangée `cel` ({colonne: texte}) porte du texte dans une colonne de nombres, sans y porter de
+    montant (une année est un intitulé de colonne) : « Inexistant en 2020 » à côté de montants est du corps."""
+    dans = [_type(t) for c, t in cel.items() if c in nombres]
+    if "texte" not in dans:
+        return False
+    if any(c in nombres and _type(t) == "nombre" and not _AN.fullmatch(t.strip()) for c, t in cel.items()):
+        compte("tableur-nombre-corps")
+        return False
+    return True
 
 
 def _zones(rangees):
@@ -320,8 +336,8 @@ def decouper(f):
                     types.setdefault(c, {"nombre": 0, "texte": 0})[k] += 1
         nombres = {c for c, n in types.items() if n["nombre"] > n["texte"]}
 
-        def entete(r):
-            return r in rangs_fus or any(c in nombres and _type(t) == "texte" for c, t in par_rangee[r].items())
+        def entete(r):  # un intitulé fusionné, ou du texte dans une colonne de nombres sans aucun montant
+            return r in rangs_fus or _texte_sans_montant(par_rangee[r], nombres)
 
         def corps(r):
             return len(par_rangee[r]) >= 2 and not entete(r)

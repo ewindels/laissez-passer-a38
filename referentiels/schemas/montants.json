@@ -1032,6 +1032,142 @@
           }
         }
       }
+    },
+    {
+      "nom": "taxes-affectees",
+      "domaine": "budget-de-l-etat",
+      "titre": "Ressources affectées et leur plafond (Voies et moyens, tome I, tableur)",
+      "collections": [
+        "plf/voies-et-moyens-t1-taxes-affectees"
+      ],
+      "unite": "M€",
+      "description": "Lecteur déclaratif : l'annexe en tableur des taxes (ressources, en 2027) affectées du tome I des Voies et moyens, une rangée par bénéficiaire et par taxe, en euros : rendement exécuté N-2 et prévu N-1 et N, plafond voté et reversement au budget général de chaque année.",
+      "source": [
+        "plf-2021-vm-t1-taxes-affectees#p001-t001",
+        "plf-2024-vm-t1-taxes-affectees#p001-t001",
+        "plf-2027-vm-t1-ressources-affectees#p001-t003"
+      ],
+      "formes": [
+        {
+          "nom": "ta-beneficiaires",
+          "sens": "Nature juridique (secteur, catégories) · SIREN · rattachement (mission, programme) · bénéficiaire (code, libellé) · taxe (code, libellé) · pour N-2, N-1 et N : exécution ou rendement prévisionnel, plafond, reversement BG · référence juridique ; en euros. Le classeur 2027 dit « ressource » pour « taxe » et ajoute un code d'affectation.",
+          "reconnaitre": {
+            "libelles": "(?:taxe|ressource) affectee"
+          },
+          "colonnes_chemins": true,
+          "rangees": "toutes",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^beneficiaire de la (?:taxe|ressource) code$",
+              "dimension": "beneficiaire"
+            },
+            {
+              "motif": "^beneficiaire de la (?:taxe|ressource) libelle$",
+              "dimension": "nom_beneficiaire"
+            },
+            {
+              "motif": "^(?:taxe|ressource) affectee code$",
+              "dimension": "taxe"
+            },
+            {
+              "motif": "^(?:taxe|ressource) affectee libelle$",
+              "dimension": "intitule_taxe",
+              "brut": "libelle"
+            },
+            {
+              "motif": "plafond \\d{4}$",
+              "grandeur": "plafond",
+              "exercice": "requis",
+              "unite": "€",
+              "selon_exercice": {
+                "N-2": {
+                  "nature": "prevision",
+                  "reference": "lfi"
+                },
+                "N-1": {
+                  "nature": "prevision",
+                  "reference": "lfi"
+                },
+                "N": {
+                  "nature": "prevision",
+                  "reference": "plf"
+                }
+              }
+            },
+            {
+              "motif": "reversement bg \\d{4}$",
+              "grandeur": "reversement",
+              "exercice": "requis",
+              "unite": "€",
+              "selon_exercice": {
+                "N-2": {
+                  "nature": "realisation",
+                  "reference": "execution"
+                },
+                "N-1": {
+                  "nature": "prevision",
+                  "reference": "revise"
+                },
+                "N": {
+                  "nature": "prevision",
+                  "reference": "plf"
+                }
+              }
+            },
+            {
+              "motif": "(?:execution|rendement previsionnel) \\d{4}$",
+              "grandeur": "recette",
+              "exercice": "requis",
+              "unite": "€",
+              "selon_exercice": {
+                "N-2": {
+                  "nature": "realisation",
+                  "reference": "execution"
+                },
+                "N-1": {
+                  "nature": "prevision",
+                  "reference": "revise"
+                },
+                "N": {
+                  "nature": "prevision",
+                  "reference": "plf"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "serie": {
+        "cle": "taxe-affectee:{beneficiaire}-{taxe}",
+        "intitule": "{nom_beneficiaire} — {libelle}",
+        "unites": {
+          "recette": "M€",
+          "plafond": "M€",
+          "reversement": "M€"
+        },
+        "attributs": {
+          "beneficiaire": "nom_beneficiaire"
+        },
+        "resume": [
+          "grandeur",
+          "nature",
+          "reference"
+        ],
+        "meta": {
+          "description": "Ressources (taxes) affectées par l'État à des tiers, par bénéficiaire et par taxe : rendement, plafond et reversement au budget général, en millions d'euros, lus dans l'annexe en tableur du tome I des Voies et moyens (PLF 2020–2027).",
+          "cle": "taxe-affectee:<code bénéficiaire>-<code taxe>",
+          "grandeurs": {
+            "recette": "Rendement de la taxe pour le bénéficiaire, en millions d'euros",
+            "plafond": "Plafond voté, en millions d'euros",
+            "reversement": "Part reversée au budget général, en millions d'euros"
+          },
+          "natures": {
+            "realisation": "Exécution N-2",
+            "prevision": "Prévision N-1 (révisée) et N (PLF) ; plafond de la LFI N-2 et N-1, du PLF N"
+          }
+        }
+      }
     }
   ],
   "champs": [

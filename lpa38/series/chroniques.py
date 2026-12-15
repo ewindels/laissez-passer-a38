@@ -9,12 +9,13 @@ colonne, complétées par celles de sa rangée (`schemas.dimensions`), et ses co
 
 **Clé.** `cle` est un modèle (`recette-sociale:{slug}`, `exoneration:{perimetre}:{slug}`) rempli par les
 dimensions de la cellule et le slug du libellé de sa rangée ; `cles` la donne par grandeur et périmètre, avec
-son intitulé. Les `renommages` du référentiel de la série relient deux clés.
+son intitulé ; `intitule` vaut `titre` (le titre de l'édition) ou un modèle (`{nom_beneficiaire} — {libelle}`),
+le libellé de la rangée sinon. Les `renommages` du référentiel de la série relient deux clés.
 
 **Contrôles** (`lpa38 series --anomalies`) :
 - `sommes` : dans un tableau ou une édition, pour une même année, nature, référence et grandeur, les parties
   (valeurs d'une dimension) font le total, à la tolérance près (`min`, plus `par_partie` par ligne sommée) ;
-- `aberrant` / `revision-forte` : écart d'un facteur ≥ 10 entre deux éditions pour une même année ;
+- `aberrant` / `revision-forte` : écart d'un facteur ≥ 10 entre deux éditions pour une même année et une même grandeur ;
 - `rupture-intitule` : changement brusque d'intitulé sur une même clé entre deux éditions.
 """
 
@@ -117,7 +118,9 @@ class Flux:
         if not s:
             return None
         col = (ed or {}).get("collection", "")
-        intitule = (ed or {}).get("titre") if self.spec.get("intitule") == "titre" else dims["libelle"]
+        modele = self.spec.get("intitule") or ""
+        intitule = (ed or {}).get("titre") if modele == "titre" else \
+            modele.format(**dims) if "{" in modele else dims["libelle"]
         return resoudre(self.spec["cle"].format(slug=s, collection=col, **dims)), intitule
 
     def _attributs(self, cle, dims):
@@ -196,12 +199,17 @@ class Flux:
                     self._sommer(sommes, cle, pts, src)
         anomalies = self._controler_sommes(sommes)
         entites = self._entites(ents, anomalies)
-        for cle, annee, ps, isoles, rapport in series.ecarts_facteur(points):
-            vals_txt = ", ".join(f"{p['edition']}={p['valeur']}" for p in ps)
-            anomalies.append(series.anomalie(
-                self.SERIE, "aberrant" if isoles else "revision-forte",
-                f"Valeurs en {annee} écartées d'un facteur {rapport} ({vals_txt}).",
-                cle=cle, annee=annee, rapport=rapport))
+        par_grandeur = defaultdict(list)  # un plafond et un rendement ne se comparent pas
+        for p in points:
+            par_grandeur[p["grandeur"]].append(p)
+        plusieurs = len(par_grandeur) > 1
+        for g, pts_g in sorted(par_grandeur.items()):
+            for cle, annee, ps, isoles, rapport in series.ecarts_facteur(pts_g):
+                vals_txt = ", ".join(f"{p['edition']}={p['valeur']}" for p in ps)
+                anomalies.append(series.anomalie(
+                    self.SERIE, "aberrant" if isoles else "revision-forte",
+                    f"Valeurs en {annee}{f' ({g})' if plusieurs else ''} écartées d'un facteur {rapport} ({vals_txt}).",
+                    cle=cle, annee=annee, rapport=rapport, **({"grandeur": g} if plusieurs else {})))
         meta = {"serie": self.SERIE, **self.spec["meta"], "schema": SCHEMA, "domaine": self.lecteur["domaine"],
                 "collections": list(self.lecteur["collections"]),
                 "unites": dict(self.spec["unites"]),
