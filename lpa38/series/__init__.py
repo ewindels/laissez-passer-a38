@@ -389,6 +389,7 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
     from . import chroniques
     from . import credits_budgetaires as cb
     from . import depenses_fiscales as df
+    from . import depenses_fiscales_ep as df_ep
     from . import indicateurs as ind
     from . import indicateurs_performance as ip
     from . import emplois as em
@@ -409,8 +410,8 @@ def construire_toutes(root, cat, doc_dir, load_output, serie=None):
             e["path"] = doc_dir(cat[e["id"]])
         aggr = ind.construire(eds, points, iref)
         ind.lignes_impot_des_etats(etats, eds, iref, aggr["depenses-fiscales-par-impot"][0])
-        eval_eds = df.charger_evaluations(cat, doc_dir)
-        evaluations = df.lier_evaluations(mesures, etats, eval_eds)
+        eval_eds = df_ep.charger_evaluations(cat, doc_dir)
+        evaluations = df_ep.lier_evaluations(mesures, etats, eval_eds)
         out = df.ecrire(root, eds, mesures, points, etats, evaluations, eval_eds)
         sans_preuve = [e["id"] for e in eds if e["nature_lue"] != "imprimee" and not e["preuve"]]
         messages.append(

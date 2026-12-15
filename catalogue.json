@@ -22,6 +22,30 @@
       "a_completer": []
     },
     {
+      "id": "plf-2026-vm-t2-tableur",
+      "collection": "plf/voies-et-moyens-t2-tableur",
+      "titre": "Évaluation des voies et moyens, tome II : liste des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/plf-2026",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/80059",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/vm-t2-depenses-fiscales.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2-tableur@2020",
+      "a_completer": [
+        "date_publication"
+      ],
+      "repere": true
+    },
+    {
       "id": "plf-2025-vm-t2",
       "collection": "plf/voies-et-moyens-t2",
       "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
@@ -41,6 +65,29 @@
       },
       "parseur": "voies-et-moyens-t2@2021",
       "a_completer": []
+    },
+    {
+      "id": "plf-2025-vm-t2-tableur",
+      "collection": "plf/voies-et-moyens-t2-tableur",
+      "titre": "Évaluation des voies et moyens, tome II : liste des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-finances-les/documents-annexes-plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/73823",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/vm-t2-depenses-fiscales.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2-tableur@2020",
+      "a_completer": [
+        "date_publication"
+      ]
     },
     {
       "id": "plf-2024-vm-t2",
@@ -64,6 +111,29 @@
       "a_completer": []
     },
     {
+      "id": "plf-2024-vm-t2-tableur",
+      "collection": "plf/voies-et-moyens-t2-tableur",
+      "titre": "Évaluation des voies et moyens, tome II : liste des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les/documents-annexes-evaluation",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/67224",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/vm-t2-depenses-fiscales.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2-tableur@2020",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
       "id": "plf-2023-vm-t2",
       "collection": "plf/voies-et-moyens-t2",
       "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
@@ -83,6 +153,29 @@
       },
       "parseur": "voies-et-moyens-t2@2021",
       "a_completer": []
+    },
+    {
+      "id": "plf-2023-vm-t2-tableur",
+      "collection": "plf/voies-et-moyens-t2-tableur",
+      "titre": "Évaluation des voies et moyens, tome II : liste des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023/projet-loi-finances-les/documents-annexes-plf-2023",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/59183",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2023/vm-t2-depenses-fiscales.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2-tableur@2020",
+      "a_completer": [
+        "date_publication"
+      ]
     },
     {
       "id": "plf-2022-vm-t2",
@@ -106,6 +199,29 @@
       "a_completer": []
     },
     {
+      "id": "plf-2022-vm-t2-tableur",
+      "collection": "plf/voies-et-moyens-t2-tableur",
+      "titre": "Évaluation des voies et moyens, tome II : liste des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2022",
+      "emetteur": "gouvernement",
+      "millesime": 2022,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/38452",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2022/vm-t2-depenses-fiscales.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2-tableur@2020",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
       "id": "plf-2021-vm-t2",
       "collection": "plf/voies-et-moyens-t2",
       "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
@@ -125,6 +241,29 @@
       },
       "parseur": "voies-et-moyens-t2@2021",
       "a_completer": []
+    },
+    {
+      "id": "plf-2021-vm-t2-tableur",
+      "collection": "plf/voies-et-moyens-t2-tableur",
+      "titre": "Évaluation des voies et moyens, tome II : liste des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2021",
+      "emetteur": "gouvernement",
+      "millesime": 2021,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2021/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/12364",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2021/vm-t2-depenses-fiscales.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2-tableur@2020",
+      "a_completer": [
+        "date_publication"
+      ]
     },
     {
       "id": "plf-2020-vm-t2",
@@ -147,6 +286,29 @@
       "parseur": "voies-et-moyens-t2@2021",
       "a_completer": [],
       "repere": true
+    },
+    {
+      "id": "plf-2020-vm-t2-tableur",
+      "collection": "plf/voies-et-moyens-t2-tableur",
+      "titre": "Évaluation des voies et moyens, tome II : liste des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2020",
+      "emetteur": "gouvernement",
+      "millesime": 2020,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2020/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/5204",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2020/vm-t2-depenses-fiscales.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2-tableur@2020",
+      "a_completer": [
+        "date_publication"
+      ]
     },
     {
       "id": "plf-2019-vm-t2",
@@ -39876,6 +40038,29 @@
         "page_publication",
         "url_pdf",
         "recupere_le"
+      ]
+    },
+    {
+      "id": "plf-2027-vm-t2-tableur",
+      "collection": "plf/voies-et-moyens-t2-tableur",
+      "titre": "Évaluation des voies et moyens, tome II : liste des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/84340",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t2-depenses-fiscales.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "voies-et-moyens-t2-tableur@2020",
+      "a_completer": [
+        "date_publication"
       ]
     },
     {

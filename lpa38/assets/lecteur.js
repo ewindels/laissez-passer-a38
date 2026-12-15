@@ -276,6 +276,7 @@
   function loadPdf() {
     if (state.pdf) return Promise.resolve(state.pdf);
     if (state.loading) return state.loading;
+    if (DOC.tableur) return Promise.reject(new Error("tableur"));
     if (!window.pdfjsLib) return Promise.reject(new Error("PDF.js indisponible"));
     label.textContent = "chargement du PDF…";
     state.loading = pdfjsLib.getDocument(PDF_URL).promise.then(function (pdf) {
@@ -332,7 +333,8 @@
       if (err && err.name === "RenderingCancelledException") return;
       label.textContent = "page " + page;
       empty.hidden = false;
-      empty.textContent = "Impossible d'afficher la page ici. Ouvrez le PDF archivé avec le lien « PDF ».";
+      empty.textContent = DOC.tableur ? "Ce document est un tableur : ouvrez le fichier archivé avec le lien « Tableur » (onglet " + page + ")."
+        : "Impossible d'afficher la page ici. Ouvrez le PDF archivé avec le lien « PDF ».";
     });
   }
 

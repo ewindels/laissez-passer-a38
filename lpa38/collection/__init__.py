@@ -46,10 +46,11 @@ Le parseur générique ne connaît aucune collection. Ce qui ne vaut que pour un
 (libellés, mise en page d'une fiche, contrôle entre fiches et tableaux) vit ici.
 """
 
-from . import evaluations_prealables, montants, pap_rap, vm_t1, vm_t2, vm_t2_liste
+from . import evaluations_prealables, montants, pap_rap, vm_t1, vm_t2, vm_t2_liste, vm_t2_tableur
 
 PARSEURS = {"voies-et-moyens-t1@2006": vm_t1,
             "voies-et-moyens-t2@2021": vm_t2, "voies-et-moyens-t2@2009": vm_t2_liste,
+            "voies-et-moyens-t2-tableur@2020": vm_t2_tableur,
             "evaluations-prealables@2010": evaluations_prealables, "pap-rap@2006": pap_rap}
 
 LECTEURS_SCHEMAS = {"montants": montants.lire}

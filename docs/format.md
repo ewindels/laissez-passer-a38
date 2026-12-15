@@ -86,6 +86,7 @@ signalements/
 - **Millésime** : année du texte pour une série budgétaire (`plf/2026`), sinon année de publication en couverture.
 - **Nom de fichier** : minuscules ASCII, tirets, extension d'origine conservée, sans répéter l'émetteur ni l'année déjà présents dans le chemin ; si le document porte un numéro officiel (`r504`, `ip1994`, `ni-2025-05`), le placer en préfixe.
 - **Vérification et affichage** : chaque document catalogué pointe sur sa source par `fichier_local` (chemin dans `archive/`), vérifiée par SHA-256. Le site affiche cette source côté client avec PDF.js et surligne chaque passage via son `bbox`, sans produire d'images de pages.
+- **Tableurs** (`.xlsx`, `.xls`) : un tableur publié est un document du corpus à part entière, dans sa propre collection (`plf/voies-et-moyens-t2-tableur`), avec `url_source` au lieu de `url_pdf`. `lpa38/tableur.py` en fait la même sortie qu'un PDF : un onglet est une page (bloc `titre` du nom de l'onglet, puis ses tableaux et ses notes) ; `bbox` est en cellules `[colonne, rangée, colonne de fin, rangée de fin]` (A = 1, rangée 1 = 1). Chaque tableau garde `feuille`, `plage` (`A3:R470`), `rangees_source` (la rangée du classeur de chaque ligne), `exactes` (la valeur stockée quand elle est plus précise que l'affichage) et `masquees`. Le texte d'une cellule est celui qu'affiche un tableur français avec le format de la cellule (`000000` → `040101`, `#,##0` → `6 420`). Le PDF de la même édition reste la référence d'une série ; le tableur comble ce que le PDF n'imprime pas et le contrôle.
 
 ## 3. Identifiants
 

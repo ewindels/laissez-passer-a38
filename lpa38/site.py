@@ -4,7 +4,7 @@ import json
 import os
 import shutil
 
-from . import collection, depot, site_sections, site_series
+from . import collection, depot, site_sections, site_series, tableur
 from .site_commun import STATUTS, esc, layout as _layout
 
 PDFJS = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/"
@@ -38,6 +38,8 @@ def _page_sizes(out, root, e):
         tailles = json.load(open(plan_path)).get("pages_tailles")
         if tailles:
             return tailles
+    if tableur.est_tableur(e["fichier_local"]):  # pas de page à dessiner : le lecteur n'ouvre que le fichier
+        return {n: [1, 1] for n in range(1, json.load(open(os.path.join(out, "document.json")))["provenance"]["pages"] + 1)}
     import pymupdf
     src = depot.source_path(root, e["fichier_local"])
     doc = pymupdf.open(src)
@@ -59,7 +61,9 @@ def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False,
     et sans JavaScript, la page donne la liste des pages de lecture (`lecture` : id, titre, profondeur)."""
     doc_id = meta["id"]
     corpus_base = f'../../corpus/{esc(meta["collection"])}/{esc(doc_id)}'
-    config = json.dumps({"id": doc_id, "pdf": pdf_url, "corpus": f"../../corpus/{meta['collection']}/{doc_id}/",
+    feuilles = tableur.est_tableur(pdf_url)
+    nom = "Tableur" if feuilles else "PDF"
+    config = json.dumps({"id": doc_id, "pdf": pdf_url, "tableur": feuilles, "corpus": f"../../corpus/{meta['collection']}/{doc_id}/",
                          "pages": _pages(page_sizes), "fiches": bool(records), "liens": has_liens},
                         ensure_ascii=False).replace("</", "<\\/")
     p = meta["provenance"]
@@ -69,8 +73,9 @@ def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False,
         f'<li class="chk chk-{esc(c["resultat"])}"><strong>{esc(c["nom"])}</strong> '
         f'<span class="res">{esc(c["resultat"])}</span><br><span class="det">{esc(c["detail"])}</span></li>'
         for c in v["controles"])
-    official = (f'<a href="{esc(p["url_pdf"])}">PDF officiel</a>' if p.get("url_pdf")
-                else '<span class="missing" title="Lien officiel à compléter dans catalogue.json">PDF officiel : lien à compléter</span>')
+    url = p.get("url_pdf") or p.get("url_source")
+    official = (f'<a href="{esc(url)}">{nom} officiel</a>' if url
+                else f'<span class="missing" title="Lien officiel à compléter dans catalogue.json">{nom} officiel : lien à compléter</span>')
     todo = (f'<p class="todo">À compléter : {esc(", ".join(meta["a_completer"]))}</p>' if meta.get("a_completer") else "")
     n_rec = len(records)
     data_link = f'<a href="donnees.html">Données : {n_rec} fiches</a>' if has_data else ""
@@ -88,7 +93,7 @@ def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False,
   </p>
   <p class="links">
     {official}
-    <a href="{esc(pdf_url)}">PDF archivé</a>
+    <a href="{esc(pdf_url)}">{nom} archivé</a>
     <a href="{corpus_base}/texte.md">Markdown</a>
     <a href="{corpus_base}/blocs.jsonl">Blocs (JSONL)</a>
     <a href="{corpus_base}/document.json">Métadonnées</a>
@@ -99,8 +104,8 @@ def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False,
     <dl class="champs">
       <dt>SHA-256</dt><dd class="mono">{esc(p["sha256"])}</dd>
       <dt>Taille</dt><dd>{p["octets"]:,} octets</dd>
-      <dt>Producteur du PDF</dt><dd>{esc(p.get("producteur_pdf"))}</dd>
-      <dt>Date interne du PDF</dt><dd>{esc(p.get("date_pdf"))}</dd>
+      {f'<dt>Onglets</dt><dd>{esc(", ".join(p["onglets"]))}</dd>' if p.get("onglets") else
+       f'<dt>Producteur du PDF</dt><dd>{esc(p.get("producteur_pdf"))}</dd><dt>Date interne du PDF</dt><dd>{esc(p.get("date_pdf"))}</dd>'}
       <dt>Réutilisation</dt><dd>{esc(meta["reutilisation"]["regime"])}, {esc(meta["reutilisation"]["licence"])}</dd>
       <dt>Extraction</dt><dd>{esc(meta["extraction"]["parseur"])} v{esc(meta["extraction"]["version"])}, {esc(", ".join(meta["extraction"]["outils"]))}</dd>
     </dl>
@@ -115,7 +120,7 @@ def _reader(meta, records, page_sizes, pdf_url, has_data=False, has_liens=False,
     <button type="button" id="v-prev" aria-label="Page précédente">‹</button>
     <span id="v-label">Cliquez un passage pour voir sa page</span>
     <button type="button" id="v-next" aria-label="Page suivante">›</button>
-    <a id="v-pdf" href="{esc(pdf_url)}" target="_blank" rel="noopener">PDF</a>
+    <a id="v-pdf" href="{esc(pdf_url)}" target="_blank" rel="noopener">{nom}</a>
     <button type="button" id="v-close" class="v-close" aria-label="Fermer">×</button>
   </div>
   <div class="viewer-page" id="v-page">

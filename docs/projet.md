@@ -10,6 +10,12 @@
   3. **Jaunes budgétaires à tableaux récurrents** : opérateurs, aides publiques aux entreprises, associations, relations avec l'UE, État actionnaire, collectivités, pensions.
   4. **Annexe du PLFSS sur les exonérations sociales** (format proche du VM tome II).
   5. **Contexte** : RESF, rapport sur la dette, budget vert, documents de politique transversale (oranges) ; plus tard, projet de loi face à la loi votée.
+- **Tableurs de budget.gouv.fr** (67 fichiers dans `archive/gouvernement/plf/` et `plr/`, PLF 2019–2027 et PLR 2023–2025 ; aucun avant 2019) : les faire entrer comme le VM t2 (`lpa38/tableur.py`, une collection `…-tableur` par annexe), dans cet ordre :
+  1. **Zip « données chiffrées » des PLR 2023–2025** (CSV : crédits par mission × programme × titre à l'euro, recettes, dépenses fiscales constatées) : contrôle des crédits lus dans les RAP. Il faut lire le CSV dans le zip (`tableur.py` ne lit que `.xlsx` et `.xls`).
+  2. **VM t1** (recettes du budget général 2023–2027, taxes affectées 2020–2027, mesures nouvelles 2023) : contrôle de `recettes-fiscales` (à ±0,05 Md€ : les classeurs sont en Md€ à virgule flottante) et série des taxes affectées.
+  3. **VM t2 « Top 8 » et déciles de revenu** (2022–2027) : répartition par revenu, absente du PDF.
+  4. **Jaune associations** (2019–2027, une ligne par subvention avec SIREN, plus de 100 000 rangées) : à publier en Parquet, pas en texte. Budget vert (2023–2027), cabinets ministériels (2024–2027), maquette de performance (2024–2025), tableaux du RESF 2024.
+  - Leur provenance (URL `fid-download`, page, SHA-256, nom d'origine) est dans `archive/gouvernement/sources-tableurs.tsv` : la reporter dans `catalogue.json` au moment d'ingérer chaque fichier.
 - **Sources HTML** : pour les documents sans PDF (rapports parlementaires, Insee), archiver un instantané daté avec SHA-256, adresse par section (`s04-b12`) et sélecteur CSS.
 
 ## Publication et format

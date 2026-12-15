@@ -180,7 +180,7 @@ def ecrire(d, meta, blocks, tables, octets, liens, pdf_url, layout):
     <span class="badge badge-{esc(statut)}">{esc(STATUTS.get(statut, statut))}</span>
     <span>{esc(meta.get("sous_titre") or "")}</span>
     <a href="index.html#{esc(par_page[pid][0]["id"])}">Lire avec la page d'origine</a>
-    <a href="{esc(pdf_url)}#page={par_page[pid][0]["page"]}">PDF archivé</a>
+    <a href="{esc(pdf_url)}#page={par_page[pid][0]["page"]}">{"Tableur" if pdf_url.endswith((".xlsx", ".xls")) else "PDF"} archivé</a>
     <a href="{md}">Markdown</a>
   </p>
   {nav}

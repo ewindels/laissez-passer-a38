@@ -24,6 +24,7 @@ SORTIES_REQUISES = ("document.json", "blocs.jsonl", "controles.json")
 # la vérification (`build.py`, qui enchaîne les nœuds, et `cache.py` exceptés).
 MODULES_PRODUCTION = (
     "build.py",
+    "tableur.py",
     "totaux.py",
     "totaux_formules.py",
     "totaux_motifs.py",

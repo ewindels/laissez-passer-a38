@@ -12,7 +12,7 @@ import os
 
 import pymupdf
 
-from . import admission, cache, collection, controles, depot, signalements, sortie
+from . import admission, cache, collection, controles, depot, signalements, sortie, tableur
 from .markdown import reecrire_entete
 from .parseur import source
 
@@ -58,6 +58,8 @@ def calculs_internes(tables):
 def lignes_pdf(entry, root):
     """Les lignes du PDF par page (contrôle `frontieres`) : celles du cache d'extraction, sinon relues."""
     src = depot.source_path(root, entry["fichier_local"])
+    if tableur.est_tableur(src):
+        return {}  # un tableur n'a pas de lignes : une cellule n'est jamais coupée entre deux blocs
     parser = collection.get(entry.get("parseur"))
     if not os.environ.get("LPA38_SANS_CACHE"):
         cached = cache.charger_extraction(cache.chemin_extraction(root, depot.sha256(src), entry, parser))

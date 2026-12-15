@@ -8,7 +8,7 @@ import shutil
 import pymupdf
 
 from . import __version__, cache, coquilles, corrections, depot, collection, schemas, sortie, structure, \
-    totaux, verification
+    tableur, totaux, verification
 from .markdown import render_markdown, sommaires, vues_texte
 from .parseur import pipeline, source
 from .parseur.extraction import couverture_finale, extraire_pdf
@@ -66,7 +66,14 @@ def structurer_tableaux(blocks, records, warnings, entry, root, parser):
     return tables
 
 
-def ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regles_res, pdf_sha=None):
+def infos_pdf(doc):
+    """Ce que `document.json` et `plan.json` disent d'un PDF ouvert."""
+    return {"pages": doc.page_count, "outils": [f"pymupdf {pymupdf.VersionBind}"],
+            "producteur": doc.metadata.get("producer") or None, "date": doc.metadata.get("creationDate") or None,
+            "tailles": {str(p.number + 1): [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc}}
+
+
+def ecrire_document(infos, src, entry, root, ext, couv_finale, coq, corr_res, regles_res, pdf_sha=None):
     """Étape 4 : écrit `document.json`, `blocs.jsonl`, les tableaux, les enregistrements, `texte.md`, `plan.json`
     et, dans `controles.json`, ce que la production a mesuré. Le statut et les contrôles viennent ensuite
     (`verification.verifier`), sur cette sortie."""
@@ -84,18 +91,19 @@ def ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regl
         "provenance": {
             "page_publication": entry.get("page_publication"),
             "url_pdf": entry.get("url_pdf"),
+            **({"url_source": entry["url_source"]} if entry.get("url_source") else {}),
             "recupere_le": entry.get("recupere_le"),
             "sha256": pdf_sha or depot.sha256(src),
             "octets": os.path.getsize(src),
-            "pages": doc.page_count,
-            "producteur_pdf": doc.metadata.get("producer") or None,
-            "date_pdf": doc.metadata.get("creationDate") or None,
+            "pages": infos["pages"],
+            **({"onglets": infos["onglets"]} if infos.get("onglets") else
+               {"producteur_pdf": infos["producteur"], "date_pdf": infos["date"]}),
         },
         "reutilisation": entry["reutilisation"],
         "extraction": {
             "parseur": entry.get("parseur") or "generique",
             "version": __version__,
-            "outils": [f"pymupdf {pymupdf.VersionBind}"],
+            "outils": infos["outils"],
             **ext["styles"].as_dict(),
             "decalage_pages": ext["offset"],
             **({"profil": ext["profil_change"]} if ext["profil_change"] else {}),
@@ -163,7 +171,7 @@ def ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regl
         "collection": meta["collection"],
         "titre": meta["titre"],
         "pages": meta["provenance"]["pages"],
-        "pages_tailles": {str(p.number + 1): [round(p.rect.width, 1), round(p.rect.height, 1)] for p in doc},
+        "pages_tailles": infos["tailles"],
         "octets_md": len(md.encode("utf-8")),
         "sections": sections,
         "tableaux": [
@@ -190,6 +198,8 @@ def produire(entry, root, sans_cache=False):
     src = depot.source_path(root, entry["fichier_local"])
     pdf_sha = depot.sha256(src)
     pipeline.releve()  # remet le compteur à zéro
+    if tableur.est_tableur(src):
+        return produire_tableur(entry, root, src, pdf_sha)
     doc = pymupdf.open(src)
     parser = collection.get(entry.get("parseur"))
 
@@ -211,8 +221,23 @@ def produire(entry, root, sans_cache=False):
     for nom, n in pipeline.releve().items():
         regles_res[nom] = regles_res.get(nom, 0) + n
 
-    out, _ = ecrire_document(doc, src, entry, root, ext, couv_finale, coq, corr_res, regles_res, pdf_sha=pdf_sha)
+    out, _ = ecrire_document(infos_pdf(doc), src, entry, root, ext, couv_finale, coq, corr_res, regles_res,
+                             pdf_sha=pdf_sha)
     source.flush_table_cache()
+    return out, ext
+
+
+def produire_tableur(entry, root, src, sha):
+    """Nœud production d'un tableur (`tableur.py`) : mêmes étapes que pour un PDF, sans cache d'extraction
+    (la lecture d'un classeur prend quelques secondes)."""
+    parser = collection.get(entry.get("parseur"))
+    ext, couv_finale, infos = tableur.extraire(entry, src)
+    regles_res = pipeline.releve()
+    coq, corr_res = appliquer_surcouches(ext["blocks"], ext["records"], ext["page_texts"], entry, root, parser)
+    structurer_tableaux(ext["blocks"], ext["records"], ext["warnings"], entry, root, parser)
+    for nom, n in pipeline.releve().items():
+        regles_res[nom] = regles_res.get(nom, 0) + n
+    out, _ = ecrire_document(infos, src, entry, root, ext, couv_finale, coq, corr_res, regles_res, pdf_sha=sha)
     return out, ext
 
 

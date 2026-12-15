@@ -169,8 +169,9 @@ def write_package(root, collection, entries):
                        "renvoie à sa cellule (doc, tableau, rangee, colonne), donc à sa page du PDF.",
         "licenses": [{"name": "etalab-2.0", "title": "Licence Ouverte / Open Licence 2.0",
                       "path": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/"}],
-        "sources": [{"title": e["titre"] + (f" ({e['millesime']})" if e.get("millesime") else ""), "path": e["url_pdf"]}
-                    for e in docs if e.get("url_pdf")],
+        "sources": [{"title": e["titre"] + (f" ({e['millesime']})" if e.get("millesime") else ""),
+                     "path": e.get("url_pdf") or e["url_source"]}
+                    for e in docs if e.get("url_pdf") or e.get("url_source")],
         "resources": [{
             "name": "observations", "path": "observations.parquet", "format": "parquet",
             "mediatype": "application/vnd.apache.parquet",

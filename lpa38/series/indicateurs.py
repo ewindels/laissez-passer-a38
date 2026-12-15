@@ -51,7 +51,6 @@ SERIES = {
         "description": "Les dépenses fiscales les plus coûteuses de chaque édition des Voies et moyens tome II : "
                        "rang et coût de l'année du PLF (tableau « Dépenses fiscales les plus coûteuses »)."},
 }
-MODALITES = "chiffrages-des-mesures-considerees-comme-des-modalites"
 LUE_TABLEAU = {
     "grille-des-fiches": "Le tableau n'imprime que « Coût <année> » ; la grille des fiches de la même édition "
                          "imprime la nature de ces années (N-2 réalisation, N-1 et N prévision).",
@@ -290,7 +289,7 @@ def rattacher(record, lignes, rubriques_ref):
     > « Taxe d'habitation »), ou la correspondance du référentiel. None pour une mesure considérée comme une
     modalité de calcul de l'impôt (hors du total), « ? » si aucune ligne ne convient."""
     rubs = [series.slug(r) for r in record.get("rubriques") or []]
-    if rubs and rubs[0].startswith(MODALITES):
+    if df.modalite(record):
         return None
     for r in reversed(rubs):
         for x in (r, rubriques_ref.get(r)):

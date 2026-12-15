@@ -164,7 +164,7 @@ def frontmatter(meta):
         "sous_titre": meta.get("sous_titre"),
         "emetteur": meta["emetteur"],
         "millesime": meta.get("millesime"),
-        "source": meta["provenance"].get("url_pdf"),
+        "source": meta["provenance"].get("url_pdf") or meta["provenance"].get("url_source"),
         "sha256": meta["provenance"]["sha256"],
         "statut": meta["verification"]["statut"],
     }

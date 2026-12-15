@@ -19,7 +19,6 @@ PLAFONDS_NOEUDS_EXISTANTS = {
     "lpa38/__main__.py": 6447,
     "lpa38/parseur/passes/tableaux_filets.py": 6882,
     "lpa38/parseur/passes/tableaux_rangees.py": 7388,
-    "lpa38/series/depenses_fiscales.py": 6328,
     "lpa38/series/indicateurs.py": 5877,
     "lpa38/structure.py": 5890,
     "lpa38/totaux.py": 8271,

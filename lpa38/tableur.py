@@ -1,0 +1,334 @@
+"""Extraction d'un tableur officiel (`.xlsx`, `.xls`) dans le format commun : blocs et tableaux.
+
+Un onglet tient lieu de page (`page` = rang de l'onglet, à partir de 1). Chaque onglet donne un titre (son nom),
+des paragraphes (les cellules isolées au-dessus et au-dessous d'un tableau : notes, légendes) et des tableaux.
+`bbox` est en cellules : `[colonne de début, rangée de début, colonne de fin, rangée de fin]`, numérotées comme
+dans le tableur (colonne A = 1, rangée 1 = 1). Un tableau garde aussi `feuille`, `plage` (« A3:H471 ») et
+`rangees_source` (la rangée du tableur de chaque rangée de `lignes`) : la cellule `lignes[i][j]` est
+`feuille!<colonne>{rangees_source[i]}`, la colonne étant `plage` décalée de `j`.
+
+Le texte d'une cellule est celui qu'affiche le tableur selon son format de nombre, à la française (« 6 420 »,
+« 18,6 », « 040101 » pour le format `000000`) : c'est ce que lit `structure.table_values`, comme un PDF. Quand
+la valeur enregistrée est plus précise que l'affichage, `exactes` la garde (`[rangée, colonne, valeur]`).
+
+Lecture : où s'arrête l'en-tête. Les colonnes « de nombres » sont celles où les nombres (ou les codes faits de
+chiffres) l'emportent sur le texte, mesurées sur le bas de la zone. Une rangée est d'en-tête si elle porte une
+cellule fusionnée, ou du texte dans une colonne de nombres ; le corps commence à la première de deux rangées
+d'au moins deux cellules qui n'en sont pas. Au-dessus de l'en-tête, une rangée d'une seule cellule non
+fusionnée, ou d'une cellule longue, est une note.
+"""
+
+import datetime
+import os
+import re
+
+from .parseur.modele import Cellule
+
+EXTENSIONS = (".xlsx", ".xls")
+MAX_ENTETE = 6        # rangées d'en-tête au plus
+NOTE_LONGUE = 100     # une cellule plus longue n'est pas un en-tête : une note
+ETATS = {"nc", "nd", "ε", "-", "–", "—", "n.c.", "n.d."}
+_NOMBRE = re.compile(r"^-?\d+([,.]\d+)?$")
+
+
+def est_tableur(fichier):
+    return os.path.splitext(fichier)[1].lower() in EXTENSIONS
+
+
+def lettre(c):
+    """Colonne du tableur (1 = A)."""
+    s = ""
+    while c:
+        c, r = divmod(c - 1, 26)
+        s = chr(65 + r) + s
+    return s
+
+
+# ---------------------------------------------------------------- affichage d'une valeur selon son format
+
+def _section(fmt):
+    """La partie d'un format de nombre qui vaut pour un nombre positif, sans littéraux ni espacements."""
+    s = (fmt or "General").split(";")[0]
+    s = re.sub(r'"[^"]*"|\\.|_.|\*.|\[[^\]]*\]', "", s)
+    return s.strip()
+
+
+def _milliers(entier):
+    s = str(entier)
+    groupes = []
+    while len(s) > 3:
+        groupes.insert(0, s[-3:])
+        s = s[:-3]
+    return " ".join([s] + groupes)
+
+
+def afficher(v, fmt):
+    """Le texte qu'affiche un tableur français pour la valeur `v` au format `fmt`."""
+    if v is None:
+        return ""
+    if isinstance(v, bool):
+        return "VRAI" if v else "FAUX"
+    if isinstance(v, datetime.datetime):
+        return v.date().isoformat() if v.time() == datetime.time() else v.isoformat(sep=" ")
+    if isinstance(v, datetime.date):
+        return v.isoformat()
+    if isinstance(v, str):
+        return re.sub(r"[ \t]*\r?\n[ \t]*", " ", v).strip()
+    s = _section(fmt)
+    if s in ("", "General", "@") or not re.search(r"[0#?]", s):
+        if float(v).is_integer():
+            return str(int(v))
+        return repr(float(v)).replace(".", ",")
+    pct = "%" in s
+    x = v * 100 if pct else v
+    dec = s.split(".", 1)[1] if "." in s else ""
+    d = len(re.match(r"[0#?]*", dec).group())
+    neg = x < 0
+    x = abs(x)
+    txt = f"{x:.{d}f}"
+    ent, _, frac = txt.partition(".")
+    tete = s.split(".", 1)[0]
+    if re.fullmatch(r"0{2,}", tete.replace(",", "")) and "," not in tete:
+        ent = ent.zfill(len(tete))
+    elif "," in tete:
+        ent = _milliers(int(ent))
+    txt = ent + ("," + frac if frac else "")
+    return ("-" if neg else "") + txt + (" %" if pct else "")
+
+
+def _exacte(v, texte):
+    """La valeur enregistrée, si elle est plus précise que le texte affiché (sinon None)."""
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        return None
+    t = texte.replace(" ", "").replace(",", ".").rstrip("%").strip()
+    try:
+        affiche = float(t)
+    except ValueError:
+        return None
+    if texte.endswith("%"):
+        affiche /= 100
+    return None if abs(affiche - v) < 1e-9 else (int(v) if float(v).is_integer() else v)
+
+
+# ---------------------------------------------------------------- lecture brute
+
+class Feuille:
+    """Un onglet : `cellules` {(rangée, colonne): (texte, valeur)}, numérotées à partir de 1 ; `fusions` :
+    [(r0, c0, r1, c1)] inclusives ; `masquees` : rangées et colonnes masquées."""
+
+    def __init__(self, nom, cellules, fusions, masquees):
+        self.nom, self.cellules, self.fusions, self.masquees = nom, cellules, fusions, masquees
+
+
+def _lire_xlsx(src):
+    import openpyxl
+    wb = openpyxl.load_workbook(src, data_only=True)
+    out = []
+    for ws in wb.worksheets:
+        cel = {}
+        for row in ws.iter_rows():
+            for c in row:
+                if c.value is None:
+                    continue
+                t = afficher(c.value, c.number_format)
+                if t:
+                    cel[(c.row, c.column)] = (t, c.value)
+        fus = [(m.min_row, m.min_col, m.max_row, m.max_col) for m in ws.merged_cells.ranges]
+        masq = {"rangees": sorted(r for r, d in ws.row_dimensions.items() if d.hidden),
+                "colonnes": sorted(k for k, d in ws.column_dimensions.items() if d.hidden)}
+        out.append(Feuille(ws.title, cel, fus, masq))
+    return out, f"openpyxl {openpyxl.__version__}"
+
+
+def _lire_xls(src):
+    import xlrd
+    wb = xlrd.open_workbook(src, formatting_info=True)
+    out = []
+    for sh in wb.sheets():
+        cel = {}
+        for r in range(sh.nrows):
+            for c in range(sh.ncols):
+                x = sh.cell(r, c)
+                if x.ctype in (xlrd.XL_CELL_EMPTY, xlrd.XL_CELL_BLANK):
+                    continue
+                v = x.value
+                if x.ctype == xlrd.XL_CELL_DATE:
+                    v = xlrd.xldate.xldate_as_datetime(v, wb.datemode)
+                elif x.ctype == xlrd.XL_CELL_BOOLEAN:
+                    v = bool(v)
+                elif x.ctype == xlrd.XL_CELL_ERROR:
+                    v = xlrd.error_text_from_code.get(v, "#ERREUR")
+                elif x.ctype == xlrd.XL_CELL_NUMBER and float(v).is_integer():
+                    v = int(v)
+                fmt = wb.format_map[wb.xf_list[x.xf_index].format_key].format_str
+                t = afficher(v, fmt)
+                if t:
+                    cel[(r + 1, c + 1)] = (t, v)
+        fus = [(r0 + 1, c0 + 1, r1, c1) for r0, r1, c0, c1 in sh.merged_cells]
+        masq = {"rangees": sorted(r + 1 for r, i in sh.rowinfo_map.items() if i.hidden),
+                "colonnes": sorted(lettre(c + 1) for c, i in sh.colinfo_map.items() if i.hidden)}
+        out.append(Feuille(sh.name, cel, fus, masq))
+    return out, f"xlrd {xlrd.__version__}"
+
+
+def lire(src):
+    """(onglets, outil) d'un tableur."""
+    return (_lire_xls if src.lower().endswith(".xls") else _lire_xlsx)(src)
+
+
+# ---------------------------------------------------------------- découpage d'un onglet
+
+def _type(t):
+    if t in ETATS:
+        return None
+    return "nombre" if _NOMBRE.match(t.replace(" ", "")) else "texte"
+
+
+def _zones(rangees):
+    """Les rangées non vides, coupées en zones par deux rangées vides ou plus."""
+    zones, cur, prec = [], [], None
+    for r in rangees:
+        if prec is not None and r - prec > 2:
+            zones.append(cur)
+            cur = []
+        cur.append(r)
+        prec = r
+    return zones + ([cur] if cur else [])
+
+
+def decouper(f):
+    """Les éléments d'un onglet, dans l'ordre : ("note", rangée, colonne, texte) et ("tableau", entête, corps),
+    `entête` et `corps` étant des listes de rangées du tableur."""
+    par_rangee = {}
+    for (r, c), (t, _) in f.cellules.items():
+        par_rangee.setdefault(r, {})[c] = t
+    fusionnee = {}
+    for r0, c0, r1, c1 in f.fusions:
+        for r in range(r0, r1 + 1):
+            for c in range(c0, c1 + 1):
+                fusionnee[(r, c)] = (r0, c0, r1, c1)
+    rangs_fus = {r for (r, _c) in fusionnee}
+    out = []
+    for zone in _zones(sorted(par_rangee)):
+        bas = zone[len(zone) // 5:]
+        compte = {}
+        for r in bas:
+            for c, t in par_rangee[r].items():
+                k = _type(t)
+                if k:
+                    compte.setdefault(c, {"nombre": 0, "texte": 0})[k] += 1
+        nombres = {c for c, n in compte.items() if n["nombre"] > n["texte"]}
+
+        def entete(r):
+            return r in rangs_fus or any(c in nombres and _type(t) == "texte" for c, t in par_rangee[r].items())
+
+        def corps(r):
+            return len(par_rangee[r]) >= 2 and not entete(r)
+
+        debut = next((k for k, r in enumerate(zone) if corps(r) and (k + 1 == len(zone) or corps(zone[k + 1]))),
+                     None)
+        if debut is None:
+            out += [("note", r, c, t) for r in zone for c, t in sorted(par_rangee[r].items())]
+            continue
+        haut = debut
+        while haut > 0 and debut - haut < MAX_ENTETE:
+            r = zone[haut - 1]
+            cel = par_rangee[r]
+            seule = len(cel) == 1 and (r, next(iter(cel))) not in fusionnee
+            if seule or max(len(t) for t in cel.values()) > NOTE_LONGUE:
+                break
+            haut -= 1
+        fin = max(k for k in range(debut, len(zone)) if len(par_rangee[zone[k]]) >= 2)
+        out += [("note", r, c, t) for r in zone[:haut] for c, t in sorted(par_rangee[r].items())]
+        out.append(("tableau", zone[haut:debut], zone[debut:fin + 1]))
+        out += [("note", r, c, t) for r in zone[fin + 1:] for c, t in sorted(par_rangee[r].items())]
+    return out
+
+
+# ---------------------------------------------------------------- blocs et tableaux
+
+def _tableau(f, page, entete, corps):
+    cel = f.cellules
+    rangs = entete + corps
+    cols = sorted({c for (r, c) in cel if r in set(rangs)})
+    c0, c1 = cols[0], cols[-1]
+    largeur = c1 - c0 + 1
+    fusion = {(r0, c0_): (r1, c1_) for r0, c0_, r1, c1_ in f.fusions}
+    couvertes = {(r, c) for r0, a, r1, b in f.fusions for r in range(r0, r1 + 1) for c in range(a, b + 1)
+                 if (r, c) != (r0, a)}
+
+    def rangee(r, en_tete):
+        out = []
+        for j in range(largeur):
+            c = c0 + j
+            t = cel.get((r, c), ("", None))[0]
+            if (r, c) in couvertes:
+                out.append("")
+                continue
+            r1, cf = fusion.get((r, c), (r, c))
+            out.append(Cellule(t, cadre=(j, r, cf - c0 + 1, r1 + 1)) if t or en_tete else Cellule(t, cadre=(j, r, j + 1, r + 1)))
+        return out
+
+    exactes = [[i, j, x] for i, r in enumerate(corps) for j in range(largeur)
+               if (r, c0 + j) in cel for x in [_exacte(cel[(r, c0 + j)][1], cel[(r, c0 + j)][0])] if x is not None]
+    from .parseur.tableaux import merge_header
+    head = [rangee(r, True) for r in entete]
+    t = {"titre": None, "unite": None, "unite_brut": None,
+         "colonnes": merge_header(head, largeur) if head else [], "en_tetes": head,
+         "lignes": [rangee(r, False) for r in corps], "pages": [page],
+         "feuille": f.nom, "plage": f"{lettre(c0)}{rangs[0]}:{lettre(c1)}{rangs[-1]}",
+         "rangees_source": corps}
+    if exactes:
+        t["exactes"] = exactes
+    masq = [r for r in f.masquees["rangees"] if rangs[0] <= r <= rangs[-1]]
+    if masq or f.masquees["colonnes"]:
+        t["masquees"] = {"rangees": masq, "colonnes": f.masquees["colonnes"]}
+    return {"id": f"p{page:03d}-t{rangs[0]:03d}", "page": page, "type": "tableau", "tableau": t,
+            "bbox": [c0, rangs[0], c1, rangs[-1]]}
+
+
+def blocs(feuilles):
+    """(blocs, couverture par onglet, textes par onglet)."""
+    blocks, couverture, textes = [], [], {}
+    for page, f in enumerate(feuilles, 1):
+        largeur = max((c for (_r, c) in f.cellules), default=1)
+        titre = {"id": f"p{page:03d}-y000", "page": page, "type": "titre", "niveau": 1, "texte": f.nom,
+                 "bbox": [1, 0, largeur, 0]}
+        page_blocs, places, notes = [], set(), {}
+        for el in decouper(f):
+            if el[0] == "note":
+                _, r, c, t = el
+                notes.setdefault(r, []).append((c, t))
+                places.add((r, c))
+                continue
+            rangs = set(el[1] + el[2])
+            page_blocs.append(_tableau(f, page, el[1], el[2]))
+            places |= {(r, c) for (r, c) in f.cellules if r in rangs}
+        for r, cs in notes.items():
+            for c, t in cs:
+                bid = f"p{page:03d}-y{r:03d}" + (f"-x{c:03d}" if len(cs) > 1 else "")
+                page_blocs.append({"id": bid, "page": page, "type": "paragraphe", "texte": t, "bbox": [c, r, c, r]})
+        blocks += [titre] + sorted(page_blocs, key=lambda b: (b["bbox"][1], b["bbox"][0]))
+        n = sum(len(t) for t, _ in f.cellules.values())
+        manque = sum(len(t) for k, (t, _) in f.cellules.items() if k not in places)
+        couverture.append({"page": page, "caracteres": n, "manquants": manque, "en_trop": 0})
+        textes[page] = "\n".join(t for _k, (t, _) in sorted(f.cellules.items()))
+    return blocks, couverture, textes
+
+
+class _Styles:
+    def as_dict(self):
+        return {}
+
+
+def extraire(entry, src):
+    """Ce que `build.produire` attend d'une extraction (blocs, couverture, textes par onglet…), et les
+    renseignements sur la source pour `document.json`."""
+    feuilles, outil = lire(src)
+    blocks, couverture, textes = blocs(feuilles)
+    ext = {"blocks": blocks, "records": [], "warnings": [], "coverage": couverture, "page_texts": textes,
+           "styles": _Styles(), "offset": 0, "profil_change": None, "lignes": {}}
+    infos = {"pages": len(feuilles), "outils": [outil], "producteur": None, "date": None,
+             "tailles": {}, "onglets": [f.nom for f in feuilles]}
+    manque = sum(c["manquants"] for c in couverture)
+    return ext, (None, manque, 0), infos

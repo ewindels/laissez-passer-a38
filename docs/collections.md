@@ -2,13 +2,14 @@
 
 *Ce document décrit les règles métier propres aux collections actuelles du corpus. Le format générique est dans [docs/format.md](format.md).*
 
-## 1. Les 14 collections
+## 1. Les 15 collections
 
 Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 
 | Collection | Parseur (`catalogue.json`) | Éditions | Enregistrements | Schémas de famille | Séries alimentées |
 | --- | --- | --- | --- | --- | --- |
 | `plf/voies-et-moyens-t2` | `voies-et-moyens-t2@2009` (2006–2019), `voies-et-moyens-t2@2021` (2020–2026) | 21 | `depense-fiscale` | `depenses-fiscales-par-impot`, `-par-mission`, `-par-fiabilite`, `-plus-couteuses` | `depenses-fiscales` + 4 indicateurs agrégés |
+| `plf/voies-et-moyens-t2-tableur` | `voies-et-moyens-t2-tableur@2020` | 8 (2020–2027, tableur) | `depense-fiscale` (dont les modalités de calcul) | — | `depenses-fiscales` (modalités, contrôle du PDF) |
 | `plf/voies-et-moyens-t1` | `voies-et-moyens-t1@2006` | 22 (2006–2027) | `recette-fiscale` (depuis 2023) | `recettes-fiscales` | `recettes-fiscales` |
 | `plf/evaluations-prealables` | `evaluations-prealables@2010` | 18 (2010–2027) | `evaluation-prealable` | — | liens vers `depenses-fiscales` |
 | `plf/pap-defense` | `pap-rap@2006` | 22 (2006–2027) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
@@ -103,7 +104,7 @@ Un lecteur qui fait une série porte sa section **`serie`** : `cle` (modèle) ou
 
 ### `depense-fiscale` (*Voies et moyens* tome II)
 
-Produit par `voies-et-moyens-t2@2021` (fiches, depuis 2020) et `voies-et-moyens-t2@2009` (listes, 2006–2019).
+Produit par `voies-et-moyens-t2@2021` (fiches, depuis 2020), `voies-et-moyens-t2@2009` (listes, 2006–2019) et `voies-et-moyens-t2-tableur@2020` (tableur « Liste des dépenses fiscales », depuis 2020 : un onglet par champ, une rangée par mesure). Le tableur donne aussi les modalités de calcul de l'impôt, que le PDF ne chiffre plus depuis 2020 : `perimetre: "modalite-calcul"` et `plf_declassement`. Ses `sources` visent le tableau de l'onglet (`plf-2024-vm-t2-tableur#p002-t003`) et `cellules` la rangée (`{"chiffrages": {"tableau": "p002-t003", "rangee": 79}}`). Sans année dans l'en-tête (PLF 2020, onglet des modalités), les colonnes valent N-2, N-1 et N.
 
 ```json
 {
@@ -181,7 +182,8 @@ Suit le coût et le nombre de bénéficiaires de chaque dépense fiscale (PLF 20
 - **Coût** (`grandeur: "cout"`) : on conserve tous les points (jusqu'à trois éditions par année : prévision N, révisée N+1, réalisation N+2). Avant 2020, la nature est déduite et prouvée dans `serie.json` (`en-tete` 2006–2008, `interpretee` 2009–2017, `texte` 2018–2019, `imprimee` depuis 2020).
 - **Bénéficiaires** (`grandeur: "beneficiaires"`) : un point par édition (année N-2, prouvée dans `serie.json`, `null` en 2006–2008) ; `categorie` normalisée (`menages`, `entreprises`, `entreprises-et-menages`, `locaux`, `parcelles`, `vehicules`) ; états `chiffre`, `non-determine`, `sans-nombre`, `vide`, `absent`.
 - **États** (`etats`) : vue homogène par édition (`perimetre` `depense-fiscale` ou `modalite-calcul` hors totaux, `impot`, `rubriques`, `finalite`, `mission`, `missions_subsidiaires`, `fiabilite`, `methode_chiffrage`, `changement_methode`, `norme_reference`, `creation`, `derniere_modification`, `fin_fait_generateur`, `fin_incidence_budgetaire`, `references`, `categorie_beneficiaires`).
-- **Liens `evaluations`** : relie chaque mesure aux articles `evaluation-prealable` par référence juridique commune (article entier cité par ≤ 5 mesures, ou subdivision unique) ou par numéro à 6 chiffres explicite.
+- **Tableur** (`series/depenses_fiscales_tableur.py`) : depuis le PLF 2020, les modalités de calcul viennent du tableur de la même édition ; pour les dépenses fiscales, la fiche du PDF fait foi et le tableur la contrôle (anomalies `ecart-tableur`, `absente-tableur`, `absente-pdf`).
+- **Liens `evaluations`** (`series/depenses_fiscales_ep.py`) : relie chaque mesure aux articles `evaluation-prealable` par référence juridique commune (article entier cité par ≤ 5 mesures, ou subdivision unique) ou par numéro à 6 chiffres explicite.
 - **Référentiel** `referentiels/entites/correspondances-depenses-fiscales.json` : `renumerotations`, `ruptures`, `continuites`, `fusions`, `scissions`, `ecarts_reconnus` (chacun avec `source` et `pourquoi`).
 - **Anomalies** : `aberrant` (facteur ≥ 10 au-dessus de 5 M€, isolé dans sa fiche), `trou` (hors déclassements), `rupture-a-verifier`, `renumerotation-candidate`, `doublon`, `etat-autre`, `referentiel-introuvable`. Pour information : `revision-forte`, `rupture-regle`.
 
