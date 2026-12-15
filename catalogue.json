@@ -71482,7 +71482,8 @@
       "parseur": "",
       "a_completer": [
         "date_publication"
-      ]
+      ],
+      "repere": true
     },
     {
       "id": "plf-2027-vm-t1-ressources-affectees",

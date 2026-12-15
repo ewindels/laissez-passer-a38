@@ -9,8 +9,10 @@ dans le tableur (colonne A = 1, rangée 1 = 1). Un tableau garde aussi `feuille`
 `feuille!<colonne>{rangees_source[i]}`, la colonne étant `plage` décalée de `j`.
 
 Le texte d'une cellule est celui qu'affiche le tableur selon son format de nombre, à la française (« 6 420 »,
-« 18,6 », « 040101 » pour le format `000000`) : c'est ce que lit `structure.table_values`, comme un PDF. Quand
-la valeur enregistrée est plus précise que l'affichage, `exactes` la garde (`[rangée, colonne, valeur]`).
+« 18,6 », « 040101 » pour le format `000000`, « 295 738 » pour 295 737 741 835 au format `#,##0,,`, qui affiche
+des millions ; « - » pour zéro si le format le dit) : c'est ce que lit `structure.table_values`, comme un PDF.
+Quand la valeur enregistrée est plus précise que l'affichage, `exactes` la garde, dans l'unité de l'affichage
+(`[rangée, colonne, valeur]` : 295 737,741835 ; `affichee`).
 
 Lecture : où s'arrête l'en-tête. Les colonnes « de nombres » sont celles où les nombres (ou les codes faits de
 chiffres) l'emportent sur le texte, mesurées sur le bas de la zone. Une rangée est d'en-tête si elle porte une
@@ -60,11 +62,35 @@ def lettre(c):
 
 # ---------------------------------------------------------------- affichage d'une valeur selon son format
 
-def _section(fmt):
-    """La partie d'un format de nombre qui vaut pour un nombre positif, sans littéraux ni espacements."""
-    s = (fmt or "General").split(";")[0]
+def _section(fmt, rang=0):
+    """La partie `rang` d'un format de nombre (0 : nombre positif, 1 : négatif, 2 : zéro), sans littéraux ni
+    espacements ; celle du positif si le format n'en a pas."""
+    parts = (fmt or "General").split(";")
+    s = parts[rang] if rang < len(parts) else parts[0]
     s = re.sub(r'"[^"]*"|\\.|_.|\*.|\[[^\]]*\]', "", s)
     return s.strip()
+
+
+_ECHELLE = re.compile(r"[0#?](,+)(?=\.|[^0#?,]*$)")
+
+
+def affichee(v, fmt):
+    """La valeur `v` dans l'unité de son affichage : divisée par mille par virgule finale du format (« #,##0,, » :
+    des euros affichés en millions), pour que `exactes` se lise comme le texte."""
+    if isinstance(v, bool) or not isinstance(v, (int, float)):
+        return v
+    m = _ECHELLE.search(_section(fmt))
+    return v / 1000 ** len(m.group(1)) if m else v
+
+
+def _litteral(fmt, rang):
+    """Le texte fixe de la partie `rang` d'un format qui n'affiche aucun chiffre (« \\- » pour zéro : « - »),
+    ou None."""
+    parts = (fmt or "").split(";")
+    if rang >= len(parts) or re.search(r"[0#?]", re.sub(r'"[^"]*"|\\.', "", parts[rang])):
+        return None
+    return "".join(m.group(1) or m.group(2) or "" for m in re.finditer(r'"([^"]*)"|\\(.)|_.|\*.|\[[^\]]*\]|.', parts[rang])) \
+        if parts[rang] else None
 
 
 def _milliers(entier):
@@ -90,6 +116,8 @@ def afficher(v, fmt):
         return str(v)
     if isinstance(v, str):
         return re.sub(r"[ \t]*\r?\n[ \t]*", " ", v).strip()
+    if v == 0 and (z := _litteral(fmt, 2)) is not None:
+        return z.strip()
     s = _section(fmt)
     if s in ("", "General", "@") or not re.search(r"[0#?]", s):
         if float(v).is_integer():
@@ -97,6 +125,9 @@ def afficher(v, fmt):
         return repr(float(v)).replace(".", ",")
     pct = "%" in s
     x = v * 100 if pct else v
+    if m := _ECHELLE.search(s):  # « #,##0,, » : l'affichage divise par mille par virgule
+        x /= 1000 ** len(m.group(1))
+        s = s[:m.start(1)] + s[m.end(1):]
     dec = s.split(".", 1)[1] if "." in s else ""
     d = len(re.match(r"[0#?]*", dec).group())
     neg = x < 0
@@ -148,7 +179,7 @@ def _lire_xlsx(src):
                     continue
                 t = afficher(c.value, c.number_format)
                 if t:
-                    cel[(c.row, c.column)] = (t, c.value)
+                    cel[(c.row, c.column)] = (t, affichee(c.value, c.number_format))
         fus = [(m.min_row, m.min_col, m.max_row, m.max_col) for m in ws.merged_cells.ranges]
         masq = {"rangees": sorted(r for r, d in ws.row_dimensions.items() if d.hidden),
                 "colonnes": sorted(k for k, d in ws.column_dimensions.items() if d.hidden)}
@@ -180,7 +211,7 @@ def _lire_xls(src):
                 fmt = wb.format_map[wb.xf_list[x.xf_index].format_key].format_str
                 t = afficher(v, fmt)
                 if t:
-                    cel[(r + 1, c + 1)] = (t, v)
+                    cel[(r + 1, c + 1)] = (t, affichee(v, fmt))
         fus = [(r0 + 1, c0 + 1, r1, c1) for r0, r1, c0, c1 in sh.merged_cells]
         masq = {"rangees": sorted(r + 1 for r, i in sh.rowinfo_map.items() if i.hidden),
                 "colonnes": sorted(lettre(c + 1) for c, i in sh.colinfo_map.items() if i.hidden)}
@@ -373,6 +404,29 @@ def _tableau(f, page, entete, corps):
             "bbox": [c0, rangs[0], c1, rangs[-1]]}
 
 
+# Une note d'unité (« En millions d'euros », « (en M€) », « En Md€ courants ») au-dessus d'un tableau ou dans son en-tête.
+UNITE = re.compile(r"^\(?\s*(?:montants?\s+)?en\s+(?:milliers|millions|milliards|md€|m€|k€|€|euros)(?![a-z])[^()]{0,30}\)?$",
+                   re.I)
+
+
+def _unite(page_blocs):
+    """L'unité d'un tableau : une cellule de son en-tête, sinon la note juste au-dessus de lui (entre lui et le
+    tableau précédent) qui dit une unité monétaire (`UNITE`), comme `parseur.tableaux.attach_units` pour un PDF."""
+    from .parseur.tableaux import unit_label
+    au_dessus = []
+    for b in page_blocs:
+        if b["type"] == "paragraphe":
+            au_dessus.append(b["texte"])
+            continue
+        t = b["tableau"]
+        texte = next((c for r in t["en_tetes"] for c in r if UNITE.match(str(c).strip())), None) \
+            or next((x for x in reversed(au_dessus) if UNITE.match(x.strip())), None)
+        if texte:
+            t["unite_brut"], t["unite"] = str(texte).strip(), unit_label(str(texte).strip())
+            compte("tableur-unite")
+        au_dessus = []
+
+
 def blocs(feuilles):
     """(blocs, couverture par onglet, textes par onglet)."""
     blocks, couverture, textes = [], [], {}
@@ -394,7 +448,9 @@ def blocs(feuilles):
             for c, t in cs:
                 bid = f"p{page:03d}-y{r:03d}" + (f"-x{c:03d}" if len(cs) > 1 else "")
                 page_blocs.append({"id": bid, "page": page, "type": "paragraphe", "texte": t, "bbox": [c, r, c, r]})
-        blocks += [titre] + sorted(page_blocs, key=lambda b: (b["bbox"][1], b["bbox"][0]))
+        page_blocs.sort(key=lambda b: (b["bbox"][1], b["bbox"][0]))
+        _unite(page_blocs)
+        blocks += [titre] + page_blocs
         n = sum(len(t) for t, _ in f.cellules.values())
         manque = sum(len(t) for k, (t, _) in f.cellules.items() if k not in places)
         couverture.append({"page": page, "caracteres": n, "manquants": manque, "en_trop": 0})

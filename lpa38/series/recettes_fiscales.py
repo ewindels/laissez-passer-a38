@@ -14,7 +14,9 @@ valeur en M€, brut, édition, source).
 
 Clés :
 - `recette:<slug>` pour un agrégat de synthèse (`niveau: "synthese"`), renommages suivis ;
-- `recette:ligne-<NNNN>` pour une ligne budgétaire à 4 chiffres (`niveau: "ligne"`).
+- `recette:ligne-<NNNN>` pour une ligne budgétaire à 4 chiffres (`niveau: "ligne"`) ; depuis le PLF 2023, les
+  tableurs du tome I (`plf/voies-et-moyens-t1-tableur`, forme `ligne-tableur`) ajoutent les lignes des recettes
+  non fiscales (`recette:ligne-2110`) et des remboursements et dégrèvements (`recette:ligne-200-11-05`).
 
 Contrôles (`lpa38 series --anomalies`) :
 - `somme-recettes-fiscales` : cohérence de la somme des grands impôts nets (IR + IS + [TICPE/Accises] + TVA + Autres)
@@ -24,7 +26,9 @@ Contrôles (`lpa38 series --anomalies`) :
 - `aberrant` / `revision-forte` : écart d'un facteur ≥ 10 entre deux éditions pour une même année (au-dessus de 5 M€) ;
 - `rupture-intitule` : changement brusque d'intitulé (similarité < 0,5) sur une même ligne budgétaire entre deux éditions
   consécutives, hors `changements_perimetre` déclarés ;
-- `etat-autre` : valeur imprimée non reconnue.
+- `etat-autre` : valeur imprimée non reconnue ;
+- `ecart-tableur` : le tableur et le PDF de la même édition ne s'accordent pas sur une ligne, à la précision
+  imprimée par le PDF près (`ecarts_tableur`).
 """
 
 import json
@@ -36,6 +40,9 @@ from .. import schemas, series
 
 SERIE = "recettes-fiscales"
 COLLECTION = "plf/voies-et-moyens-t1"
+TABLEUR = "plf/voies-et-moyens-t1-tableur"  # les classeurs du tome I (PLF 2023 et suivants)
+# La catégorie d'une ligne d'un tableur, par son code : recette fiscale brute, non fiscale, remboursement.
+CATEGORIES_CODE = ((r"^1\d{3}$", "brut"), (r"^2\d{1,3}$", "non-fiscal"), (r"^200(?:-|$)", "remboursements-degrevements"))
 REFERENTIEL = os.path.join("referentiels", "entites", "correspondances-recettes-fiscales.json")
 LISTES = ("renommages", "changements_perimetre", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
 # l'état d'une cellule sans nombre (`schemas.cellule`, celui des observations), dans le vocabulaire de la série
@@ -69,7 +76,7 @@ def _rangees(t):
     rangée commence à sa première ligne (`ligne` 1)."""
     out = []
     for k, d in t["famille"]["rangees"]:
-        if d["ligne"] == 1 or not out:
+        if d.get("ligne", 1) == 1 or not out:
             out.append((d, []))
         out[-1][1].append((k, d))
     return out
@@ -153,7 +160,8 @@ def _lues(t, vus, cle, niveau="synthese", redite=False):
         while numero in vus:
             numero, n = f"{num}-{n}", n + 1
         vus.add(numero)
-        out.append({"type": "recette-fiscale", "numero": numero, "niveau": niveau, "categorie": d.get("categorie"),
+        categorie = d.get("categorie") or next((c for m, c in CATEGORIES_CODE if re.search(m, d.get("code") or "")), None)
+        out.append({"type": "recette-fiscale", "numero": numero, "niveau": niveau, "categorie": categorie,
                     "code_ligne": d.get("code"), "groupe": d.get("groupe"), "intitule": d["intitule"],
                     "libelle_brut": d["libelle"], "unite": "M€", "unite_brut": _unite(t), "extraction": "tableau",
                     "valeurs": valeurs, "sources": {"tableau": f"{t['doc']}#{t['id']}"}})
@@ -174,7 +182,7 @@ def lignes_tableaux(tableaux):
         out = _lues(par["synthese-md"][0], vus, _cle_synthese_md)
         for t in par["sous-tableau"]:
             out += _lues(t, vus, _cle_sous_tableau)
-    for t in par["ligne"]:
+    for t in par["ligne"] + par["ligne-tableur"]:
         out += _lues(t, vus, _cle_ligne, "ligne")
     return out
 
@@ -184,7 +192,7 @@ def charger(cat, doc_dir):
     tableaux (`lignes_tableaux`), puis leurs enregistrements tirés du texte."""
     eds = []
     for e in cat.values():
-        if e.get("collection") != COLLECTION or not e.get("millesime"):
+        if e.get("collection") not in (COLLECTION, TABLEUR) or not e.get("millesime"):
             continue
         d = doc_dir(e)
         if not os.path.exists(os.path.join(d, "tableaux.jsonl")):
@@ -195,8 +203,10 @@ def charger(cat, doc_dir):
         if os.path.exists(rp):
             with open(rp) as f:
                 records += [json.loads(l) for l in f if l.strip()]
-        eds.append({"id": e["id"], "millesime": e["millesime"], "records": records})
-    return sorted(eds, key=lambda x: x["millesime"])
+        if records:
+            eds.append({"id": e["id"], "millesime": e["millesime"], "records": records,
+                        "tableur": e["collection"] == TABLEUR})
+    return sorted(eds, key=lambda x: (x["millesime"], x["tableur"]))
 
 
 def _cle_brute(record):
@@ -338,6 +348,41 @@ def _verifier_sommes(eds, points):
     }
 
 
+def _precision(brut, unite):
+    """Le dernier chiffre imprimé par `brut`, en M€ (« 4 900 M€ » : 1 ; « 4,9 Md€ » : 100) : l'arrondi d'un montant
+    imprimé (un PDF arrondit, tronque parfois : « 1 214 » pour 1 214,5)."""
+    dec = re.search(r",(\d+)", brut or "")
+    pas = 10 ** -len(dec.group(1)) if dec else 1
+    return pas * facteur(brut if re.search(r"€|euro", brut or "") else unite) + 1e-6
+
+
+def ecarts_tableur(points, tableurs):
+    """Contrôle `ecart-tableur` : un montant du tableur du tome I (`tableurs`, ses éditions) et celui que le PDF
+    de la même année imprime pour la même ligne, la même année et la même référence, à l'arrondi des deux près
+    (`_precision` : le tableur est à l'euro, sauf au PLF 2024, en Md€ à une décimale). Rend (montants comparés,
+    anomalies)."""
+    pdf = {}
+    for p in points:
+        if p["edition"] not in tableurs and p["etat"] == "chiffre" and isinstance(p["valeur"], (int, float)):
+            pdf.setdefault((p["millesime"], p["cle"], p["annee"], p["reference"]), p)
+    n, out = 0, []
+    for p in points:
+        q = pdf.get((p["millesime"], p["cle"], p["annee"], p["reference"]))
+        if p["edition"] not in tableurs or q is None or p["etat"] != "chiffre" or p["valeur"] is None:
+            continue
+        n += 1
+        ecart = round(p["valeur"] - q["valeur"], 3)
+        tol = _precision(q["brut"], q.get("unite_brut")) + (0 if "," not in (p["brut"] or "") and
+                                                             facteur(p.get("unite_brut")) == 1 else _precision(p["brut"], p.get("unite_brut")))
+        if abs(ecart) > tol:
+            out.append({"serie": SERIE, "type": "ecart-tableur", "cle": p["cle"], "edition": q["edition"],
+                        "millesime": p["millesime"], "annee": p["annee"], "reference": p["reference"],
+                        "imprime": q["valeur"], "tableur": p["valeur"], "ecart": ecart,
+                        "constat": f"{p['reference']} {p['annee']} : {q['valeur']} M€ au PDF ({q['brut']}, {q['source']}) "
+                                   f"vs {p['valeur']} M€ au tableur ({p['source']}), écart {ecart:+} M€."})
+    return n, out
+
+
 def construire(eds, ref):
     """Construit (entites, points, etats, anomalies, meta) pour `series/recettes-fiscales/`."""
     resoudre = series.liens(ref["renommages"])
@@ -405,7 +450,7 @@ def construire(eds, ref):
                 ent["intitules"][r["intitule"]].add(mil)
 
             if niv == "ligne" and r.get("intitule"):
-                lignes_intitules[cle].append((mil, r["intitule"], ed_id, src_rec))
+                lignes_intitules[cle].append((mil, r["intitule"], ed_id, src_rec, ed.get("tableur", False)))
 
             for v in r.get("valeurs") or []:
                 pt_src = v.get("source") or src_rec
@@ -450,8 +495,12 @@ def construire(eds, ref):
         })
 
     # Détection des ruptures d'intitulé sur les lignes budgétaires (même code 4 chiffres)
-    for cle, occs in sorted(lignes_intitules.items()):
-        occs.sort(key=lambda x: x[0])
+    for cle, toutes in sorted(lignes_intitules.items()):
+        # une année : l'intitulé du PDF, celui du tableur à défaut (les deux nomment autrement : « Taxe GAFA »)
+        par_mil = {}
+        for o in sorted(toutes, key=lambda x: (x[0], not x[4])):
+            par_mil[o[0]] = o[:4]
+        occs = [par_mil[m] for m in sorted(par_mil)]
         for (ma, ta, _, _), (mb, tb, edb, _), sim in series.ruptures_intitule(occs):
             if (cle, mb) not in perimetres_set:
                 anomalies.append({
@@ -498,7 +547,11 @@ def construire(eds, ref):
     ))
     etats.sort(key=lambda e: (e["cle"], e["millesime"]))
 
-    an_sommes, stats_sommes = _verifier_sommes(eds, points)
+    tableurs = {e["id"] for e in eds if e.get("tableur")}
+    an_sommes, stats_sommes = _verifier_sommes([e for e in eds if not e.get("tableur")], points)
+    n_tab, an_tab = ecarts_tableur(points, tableurs)
+    stats_sommes["montants_tableur_compares"] = n_tab
+    anomalies.extend(an_tab)
     anomalies.extend(an_sommes)
     anomalies.extend(_aberrants(points))
 

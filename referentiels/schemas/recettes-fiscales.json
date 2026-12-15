@@ -1,7 +1,7 @@
 {
   "famille": "recettes-fiscales",
   "titre": "Recettes fiscales de l'État (Voies et moyens tome I)",
-  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/collection/vm_t1_schemas.py. Il décrit les formes et colonnes des tableaux de recettes fiscales du Voies et moyens tome I (PLF 2006 à aujourd'hui) : récapitulatif en M€, synthèse en Md€, détail d'un impôt et tableaux par ligne budgétaire en k€. L'assemblage des rangées multilignes et des colonnes empilées LFI/LFR vit en Python dans vm_t1_schemas.py. Les sous-sections en texte « (ligne XXXX) » depuis le PLF 2023 restent des enregistrements (lpa38/collection/vm_t1.py). Voir docs/format.md, section 7.",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/collection/vm_t1_schemas.py. Il décrit les formes et colonnes des tableaux de recettes fiscales du Voies et moyens tome I (PLF 2006 à aujourd'hui) : récapitulatif en M€, synthèse en Md€, détail d'un impôt et tableaux par ligne budgétaire en k€. L'assemblage des rangées multilignes et des colonnes empilées LFI/LFR vit en Python dans vm_t1_schemas.py. Les sous-sections en texte « (ligne XXXX) » depuis le PLF 2023 restent des enregistrements (lpa38/collection/vm_t1.py). Voir docs/format.md, section 7. Depuis le PLF 2023, les classeurs du tome I (collection plf/voies-et-moyens-t1-tableur) donnent les mêmes tableaux par ligne budgétaire, à l'euro : la forme ligne-tableur, lue par la lecture générique (schemas.lire_libelles), en lit les onglets RFN, RNF et R&D (une rangée par ligne ; code et désignation en colonnes de texte).",
   "parseurs": [
     "voies-et-moyens-t1@2006"
   ],
@@ -14,16 +14,97 @@
     "plf-2026-vm-t1#p006-t454",
     "plf-2026-vm-t1#p016-t113",
     "plf-2006-vm-t1#p036-t122",
-    "plf-2021-vm-t1#p051-t215"
+    "plf-2021-vm-t1#p051-t215",
+    "plf-2024-vm-t1-recettes-budget-general#p007-t004",
+    "plf-2027-vm-t1-recettes-budget-general#p006-t002"
   ],
   "unite": "millions d'euros",
   "formes": [
+    {
+      "nom": "ligne-tableur",
+      "sens": "Classeur du tome I (PLF 2023 et suivants), onglets RFN (recettes fiscales nettes), RNF (recettes non fiscales) et R&D (remboursements et dégrèvements) : Ligne · Désignation des recettes · Exécution N-2 · Évaluation initiale N-1 (LFI) · Évaluation révisée N-1 · écarts et mesures · Évaluation proposée N. L'unité est la note au-dessus du tableau ou la cellule de l'en-tête (« En millions d'euros », « En Md€ ») ; les onglets « _format_courant » (PLF 2027) redisent les mêmes lignes dans une autre nomenclature et ne sont pas lus. Elle vient avant les formes du PDF, qui ne s'appliquent pas aux onglets du tableur (`sauf`).",
+      "reconnaitre": {
+        "titre": [
+          "^(?:rfn|rnf|r&d)$"
+        ]
+      },
+      "rangees": "toutes",
+      "colonnes": [
+        {
+          "motif": "^ligne$",
+          "dimension": "code"
+        },
+        {
+          "motif": "^designation",
+          "dimension": "intitule",
+          "brut": "libelle"
+        },
+        {
+          "motif": "ecart|variation|spontan|mesure|amenagement|autres facteurs|designation|numero|intitule|groupe|ancienne nomenclature"
+        },
+        {
+          "motif": "execution|^exec",
+          "grandeur": "recette",
+          "nature": "realisation",
+          "reference": "execution",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfi.*lfr|lfr.*lfi",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "initiale|^lfi\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfi",
+          "exercice": "requis"
+        },
+        {
+          "motif": "lfr",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "lfr",
+          "exercice": "N-1"
+        },
+        {
+          "motif": "revise",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "revise",
+          "exercice": "imprime"
+        },
+        {
+          "motif": "propose|^plf\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis"
+        },
+        {
+          "motif": "prevision|^prev\\b",
+          "grandeur": "recette",
+          "nature": "prevision",
+          "reference": "plf",
+          "exercice": "requis",
+          "selon_exercice": {
+            "N-1": {
+              "reference": "revise"
+            }
+          }
+        }
+      ]
+    },
     {
       "nom": "synthese",
       "sens": "Le tableau récapitulatif des recettes du budget général, en millions d'euros (PLF 2006 à 2022).",
       "reconnaitre": {
         "unite": "millions",
-        "libelles": "designation des recettes"
+        "libelles": "designation des recettes",
+        "sauf": "^(?:recettes|rfn|rnf|r&d)(?:_format_courant)? ›"
       },
       "libelle": "libelle",
       "colonnes": [
@@ -96,7 +177,8 @@
           "^revise (?:19|20)\\d{2}$",
           "^plf"
         ],
-        "rangee": "recettes fiscales nettes"
+        "rangee": "recettes fiscales nettes",
+        "sauf": "^(?:recettes|rfn|rnf|r&d)(?:_format_courant)? ›"
       },
       "libelle": "libelle",
       "unite_colonne_0": "m(?:d)?€",
@@ -168,7 +250,8 @@
         "colonnes": [
           "^exec",
           "^prev"
-        ]
+        ],
+        "sauf": "^(?:recettes|rfn|rnf|r&d)(?:_format_courant)? ›"
       },
       "libelle": "libelle",
       "unite_colonne_0": "m(?:d)?€",
@@ -238,7 +321,8 @@
       "reconnaitre": {
         "unite": "milliers",
         "libelles": "^(?!.*(?:identifiant|categorie juridique|secteur|mission / programme)).*(?:designation des recettes|evaluation)",
-        "rangee": "^1\\d{3}\\b"
+        "rangee": "^1\\d{3}\\b",
+        "sauf": "^(?:recettes|rfn|rnf|r&d)(?:_format_courant)? ›"
       },
       "libelle": "libelle",
       "colonnes": [
@@ -321,5 +405,8 @@
     "montant",
     "etat",
     "unite"
+  ],
+  "collections": [
+    "plf/voies-et-moyens-t1-tableur"
   ]
 }

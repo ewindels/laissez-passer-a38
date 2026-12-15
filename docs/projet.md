@@ -11,7 +11,7 @@
   4. **Annexe du PLFSS sur les exonérations sociales** (format proche du VM tome II).
   5. **Contexte** : RESF, rapport sur la dette, budget vert, documents de politique transversale (oranges) ; plus tard, projet de loi face à la loi votée.
 - **Faire servir les tableurs de budget.gouv.fr** (dans le corpus, sans enregistrements ; provenance d'origine dans `archive/gouvernement/sources-tableurs.tsv`), dans cet ordre :
-  1. **VM t1** (recettes du budget général 2023–2027, taxes affectées 2020–2027) : contrôle de `recettes-fiscales` (à ±0,05 Md€ : les classeurs sont en Md€ à virgule flottante) et série des taxes affectées.
+  1. **VM t1, taxes affectées** (2020–2027, une rangée par bénéficiaire et par taxe : exécution, plafond, reversement au budget général) : série des taxes affectées. Le classeur 2021 se découpe mal (son en-tête et ses quatre premières rangées sortent en paragraphes).
   2. **VM t2 « Top 8 » et déciles de revenu** (2022–2027) : répartition par revenu, absente du PDF.
   3. **Jaune associations** (2019–2027, registre en Parquet : une rangée par subvention avec SIREN) : série par association et par programme ; les noms de colonnes changent d'une édition à l'autre (18 colonnes en 2019, 27 en 2026). La balance des comptes des PLR (écartée des zips) : en registre aussi, si elle sert.
 - **Sources HTML** : pour les documents sans PDF (rapports parlementaires, Insee), archiver un instantané daté avec SHA-256, adresse par section (`s04-b12`) et sélecteur CSS.

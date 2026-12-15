@@ -356,6 +356,83 @@
     "plf-2024-vm-t1#p035-y604"
    ],
    "pourquoi": "Réutilisation de la ligne 1752 : Prélèvements et taxes compensatoires sur divers produits (2006–2007) puis Contribution sur la rente infra-marginale de la production d'électricité (à compter du PLF 2024)."
+  },
+  {
+   "cle": "recette:ligne-1429",
+   "millesime": 2024,
+   "source": [
+    "plf-2019-vm-t1",
+    "plf-2024-vm-t1-recettes-budget-general"
+   ],
+   "pourquoi": "Code réemployé : la ligne 1429, « Prélèvement social sur les produits de placement » jusqu'au PLF 2019, porte depuis le PLF 2024 la taxe sur l'exploitation des infrastructures de transport de longue distance (« écrêtement »). Ce n'est pas la même recette.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "cle": "recette:ligne-1726",
+   "millesime": 2024,
+   "source": [
+    "plf-2023-vm-t1-recettes-budget-general",
+    "plf-2024-vm-t1-recettes-budget-general"
+   ],
+   "pourquoi": "Même taxe, intitulé abrégé : la taxe additionnelle à la taxe sur les certificats d'immatriculation devient « Taxe additionnelle sur cartes grises ».",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "cle": "recette:ligne-1726",
+   "millesime": 2027,
+   "source": [
+    "plf-2026-vm-t1-recettes-budget-general",
+    "plf-2027-vm-t1-recettes-budget-general"
+   ],
+   "pourquoi": "Même taxe, renommée « Taxe sur l'immatriculation des véhicules » au PLF 2027.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "cle": "recette:ligne-1501",
+   "millesime": 2027,
+   "source": [
+    "plf-2026-vm-t1-recettes-budget-general",
+    "plf-2027-vm-t1-recettes-budget-general"
+   ],
+   "pourquoi": "Au PLF 2027, la TICPE prend le nom de la nomenclature des accises (« Accise sur les carburants »).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "cle": "recette:ligne-200-12-04",
+   "millesime": 2027,
+   "source": [
+    "plf-2026-vm-t1-recettes-budget-general",
+    "plf-2027-vm-t1-recettes-budget-general"
+   ],
+   "pourquoi": "Au PLF 2027, les remboursements de TICPE prennent le nom de la nomenclature des accises (« Accise sur les carburants - R&D »).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "cle": "recette:ligne-200-12-05",
+   "millesime": 2027,
+   "source": [
+    "plf-2026-vm-t1-recettes-budget-general",
+    "plf-2027-vm-t1-recettes-budget-general"
+   ],
+   "pourquoi": "Au PLF 2027, la TICGN devient « Accise sur le gaz » (nomenclature des accises).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "cle": "recette:ligne-1714",
+   "millesime": 2027,
+   "source": [
+    "plf-2026-vm-t1-recettes-budget-general",
+    "plf-2027-vm-t1-recettes-budget-general"
+   ],
+   "pourquoi": "Au PLF 2027, la ligne 1714 est renommée « Taxes et prélèvements sur le secteur assurantiel et assimilé ».",
+   "auteur": "agent",
+   "date": "2026-12-15"
   }
  ],
  "ecarts_reconnus": [
@@ -422,6 +499,190 @@
    "annee": 2019,
    "source": "plf-2021-vm-t1#p051-t215",
    "pourquoi": "Taxe spéciale sur la publicité télévisée (ligne 1774) : PLF 2019 à 3 M€, révisé 2019 à 85 M€, exécution constatée 47,46 M€ au PLF 2021."
+  },
+  {
+   "type": "ecart-tableur",
+   "cle": "recette:ligne-1753",
+   "annee": 2021,
+   "edition": "plf-2023-vm-t1",
+   "source": [
+    "plf-2023-vm-t1#p045-y534",
+    "plf-2023-vm-t1-recettes-budget-general#p007-t004"
+   ],
+   "constat": "execution 2021 : 9 481 M€ au PDF, 9699.35 M€ au tableur.",
+   "pourquoi": "Deux notions : le texte du PDF commente les recettes nettes de la ligne 1753 (« Les recettes nettes se sont élevées à… »), le tableur du tome I donne la ligne brute (onglet RFN, avant remboursements et dégrèvements).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "ecart-tableur",
+   "cle": "recette:ligne-1753",
+   "annee": 2022,
+   "edition": "plf-2023-vm-t1",
+   "source": [
+    "plf-2023-vm-t1#p045-y608",
+    "plf-2023-vm-t1-recettes-budget-general#p007-t004"
+   ],
+   "constat": "revise 2022 : 3 243 M€ au PDF, 4963.32 M€ au tableur.",
+   "pourquoi": "Deux notions : le texte du PDF commente les recettes nettes de la ligne 1753 (« Les recettes nettes se sont élevées à… »), le tableur du tome I donne la ligne brute (onglet RFN, avant remboursements et dégrèvements).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "ecart-tableur",
+   "cle": "recette:ligne-1753",
+   "annee": 2022,
+   "edition": "plf-2024-vm-t1",
+   "source": [
+    "plf-2024-vm-t1#p036-y308",
+    "plf-2024-vm-t1-recettes-budget-general#p007-t004"
+   ],
+   "constat": "execution 2022 : 4 538 M€ au PDF, 4800 M€ au tableur.",
+   "pourquoi": "Deux notions : le texte du PDF commente les recettes nettes de la ligne 1753 (« Les recettes nettes se sont élevées à… »), le tableur du tome I donne la ligne brute (onglet RFN, avant remboursements et dégrèvements).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "ecart-tableur",
+   "cle": "recette:ligne-1753",
+   "annee": 2023,
+   "edition": "plf-2023-vm-t1",
+   "source": [
+    "plf-2023-vm-t1#p045-y682",
+    "plf-2023-vm-t1-recettes-budget-general#p007-t004"
+   ],
+   "constat": "plf 2023 : 2 372 M€ au PDF, 2421.78 M€ au tableur.",
+   "pourquoi": "Deux notions : le texte du PDF commente les recettes nettes de la ligne 1753 (« Les recettes nettes se sont élevées à… »), le tableur du tome I donne la ligne brute (onglet RFN, avant remboursements et dégrèvements).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "ecart-tableur",
+   "cle": "recette:ligne-1753",
+   "annee": 2023,
+   "edition": "plf-2024-vm-t1",
+   "source": [
+    "plf-2024-vm-t1#p036-y398",
+    "plf-2024-vm-t1-recettes-budget-general#p007-t004"
+   ],
+   "constat": "revise 2023 : 1 430 M€ au PDF, 2100 M€ au tableur.",
+   "pourquoi": "Deux notions : le texte du PDF commente les recettes nettes de la ligne 1753 (« Les recettes nettes se sont élevées à… »), le tableur du tome I donne la ligne brute (onglet RFN, avant remboursements et dégrèvements).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "ecart-tableur",
+   "cle": "recette:ligne-1753",
+   "annee": 2023,
+   "edition": "plf-2025-vm-t1",
+   "source": [
+    "plf-2025-vm-t1#p032-y405",
+    "plf-2025-vm-t1-recettes-budget-general#p007-t004"
+   ],
+   "constat": "execution 2023 : 1 906 M€ au PDF, 2415.52 M€ au tableur.",
+   "pourquoi": "Deux notions : le texte du PDF commente les recettes nettes de la ligne 1753 (« Les recettes nettes se sont élevées à… »), le tableur du tome I donne la ligne brute (onglet RFN, avant remboursements et dégrèvements).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "ecart-tableur",
+   "cle": "recette:ligne-1753",
+   "annee": 2024,
+   "edition": "plf-2025-vm-t1",
+   "source": [
+    "plf-2025-vm-t1#p032-y498",
+    "plf-2025-vm-t1-recettes-budget-general#p007-t004"
+   ],
+   "constat": "revise 2024 : 4 179 M€ au PDF, 4314.8 M€ au tableur.",
+   "pourquoi": "Deux notions : le texte du PDF commente les recettes nettes de la ligne 1753 (« Les recettes nettes se sont élevées à… »), le tableur du tome I donne la ligne brute (onglet RFN, avant remboursements et dégrèvements).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "ecart-tableur",
+   "cle": "recette:ligne-1753",
+   "annee": 2025,
+   "edition": "plf-2025-vm-t1",
+   "source": [
+    "plf-2025-vm-t1#p032-y591",
+    "plf-2025-vm-t1-recettes-budget-general#p007-t004"
+   ],
+   "constat": "plf 2025 : 7 628 M€ au PDF, 7813.76 M€ au tableur.",
+   "pourquoi": "Deux notions : le texte du PDF commente les recettes nettes de la ligne 1753 (« Les recettes nettes se sont élevées à… »), le tableur du tome I donne la ligne brute (onglet RFN, avant remboursements et dégrèvements).",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-1442",
+   "annee": 2026,
+   "constat": "2026 plf 500 M€ (500 M€) ; 2026 plf 500 M€ (500) ; 2027 lfi 400 M€ (400) ; 2027 revise 4 M€ (4) (isolé)",
+   "pourquoi": "Montants exacts du tableur du tome I (valeur enregistrée, sans ambiguïté de lecture) : une petite recette révisée d'une édition à l'autre, d'un facteur 10 ou plus. Révision réelle, pas une erreur d'unité.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-2199",
+   "annee": 2022,
+   "constat": "2023 lfi 49 M€ (49) (isolé) ; 2023 lfr 1166.6 M€ (1 167) ; 2023 revise 1310.71 M€ (1 311) ; 2024 execution 1100 M€ (1,1)",
+   "pourquoi": "Montants exacts du tableur du tome I (valeur enregistrée, sans ambiguïté de lecture) : une petite recette révisée d'une édition à l'autre, d'un facteur 10 ou plus. Révision réelle, pas une erreur d'unité.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-2199",
+   "annee": 2025,
+   "constat": "2025 plf 14.782 M€ (15) (isolé) ; 2026 lfi 14.782 M€ (15) (isolé) ; 2026 revise 168.426 M€ (168) (isolé) ; 2027 execution 165.866 M€ (166)",
+   "pourquoi": "Montants exacts du tableur du tome I (valeur enregistrée, sans ambiguïté de lecture) : une petite recette révisée d'une édition à l'autre, d'un facteur 10 ou plus. Révision réelle, pas une erreur d'unité.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-2199",
+   "annee": 2026,
+   "constat": "2026 plf 6.058 M€ (6) (isolé) ; 2027 lfi 6.058 M€ (6) (isolé) ; 2027 revise 654.9 M€ (655)",
+   "pourquoi": "Montants exacts du tableur du tome I (valeur enregistrée, sans ambiguïté de lecture) : une petite recette révisée d'une édition à l'autre, d'un facteur 10 ou plus. Révision réelle, pas une erreur d'unité.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-2513",
+   "annee": 2025,
+   "constat": "2025 plf 3.192 M€ (3) ; 2026 lfi 3.192 M€ (3) ; 2026 revise 134.006 M€ (134) (isolé) ; 2027 execution 108.392 M€ (108)",
+   "pourquoi": "Montants exacts du tableur du tome I (valeur enregistrée, sans ambiguïté de lecture) : une petite recette révisée d'une édition à l'autre, d'un facteur 10 ou plus. Révision réelle, pas une erreur d'unité.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-2601",
+   "annee": 2023,
+   "constat": "2023 plf 20 M€ (20) ; 2025 execution 1.774 M€ (2) (isolé)",
+   "pourquoi": "Montants exacts du tableur du tome I (valeur enregistrée, sans ambiguïté de lecture) : une petite recette révisée d'une édition à l'autre, d'un facteur 10 ou plus. Révision réelle, pas une erreur d'unité.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-2601",
+   "annee": 2024,
+   "constat": "2025 lfi 20 M€ (20) (isolé) ; 2025 revise 218 M€ (218) ; 2026 execution 218.936 M€ (219)",
+   "pourquoi": "Montants exacts du tableur du tome I (valeur enregistrée, sans ambiguïté de lecture) : une petite recette révisée d'une édition à l'autre, d'un facteur 10 ou plus. Révision réelle, pas une erreur d'unité.",
+   "auteur": "agent",
+   "date": "2026-12-15"
+  },
+  {
+   "type": "aberrant",
+   "cle": "recette:ligne-2625",
+   "annee": 2026,
+   "constat": "2026 plf 3.44 M€ (3) ; 2027 lfi 3.44 M€ (3) ; 2027 revise 105.686 M€ (106) (isolé)",
+   "pourquoi": "Montants exacts du tableur du tome I (valeur enregistrée, sans ambiguïté de lecture) : une petite recette révisée d'une édition à l'autre, d'un facteur 10 ou plus. Révision réelle, pas une erreur d'unité.",
+   "auteur": "agent",
+   "date": "2026-12-15"
   }
  ]
 }

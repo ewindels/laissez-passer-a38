@@ -77,7 +77,7 @@ Chaque colonne datée porte `grandeur: "valeur"`, `nature` si imprimée (`realis
 
 ### `recettes-fiscales` (*Voies et moyens* tome I)
 
-Quatre formes lues **par libellé** avec rangées assemblées (grandeur `recette`, `nature` `realisation` ou `prevision`, `reference` parmi `execution`, `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`, `exercice` imprimé ; écarts et variations ignorés) :
+Cinq formes lues **par libellé** avec rangées assemblées (grandeur `recette`, `nature` `realisation` ou `prevision`, `reference` parmi `execution`, `lfi`, `lfi-lfr`, `lfr`, `revise`, `plf`, `exercice` imprimé ; écarts et variations ignorés) :
 
 | Forme | Reconnue à | Rangée | Colonnes |
 | --- | --- | --- | --- |
@@ -85,6 +85,7 @@ Quatre formes lues **par libellé** avec rangées assemblées (grandeur `recette
 | `synthese-md` (depuis PLF 2020) | « Md€ » en tête, « Exécution » / « Révisé » / « PLF », rangée « Recettes fiscales nettes » | `libelle`, `categorie` (`net`, `non-fiscal`, `autre`) | Exécution N-2, LFI/LFR/Révisé N-1, PLF N ; `unite` en tête |
 | `sous-tableau` (depuis PLF 2019) | « En Md€ » ou « en M€ » en tête, « Exécution » et « Prévision » | `libelle`, `categorie` par libellé (brut, net, remboursements) | Exécution N-2, Prévision N-1 (`revise`), Prévision N (`plf`) |
 | `ligne` (PLF 2006–2022) | unité « milliers », rangée de code `1xxx` | `code`, `libelle`, `intitule`, `groupe`, `categorie: "brut"` | comme `synthese` |
+| `ligne-tableur` (classeurs, depuis PLF 2023) | onglet « RFN », « RNF » ou « R&D » (pas les « _format_courant » du PLF 2027) ; lecture générique, avant les formes du PDF, qui ne s'appliquent pas aux onglets (`sauf`) | `code`, `intitule` (colonnes de texte) ; la catégorie vient du code (`1xxx` brut, `2xxx` non fiscal, `200-…` remboursements) | comme `ligne` ; la révisée N-1 prend la première année imprimée (« révisée pour 2024 PLF 2025 ») ; unité de la note au-dessus du tableau, montants exacts (`exactes`) |
 
 ### `montants` (un montant annuel par entité nommée)
 
@@ -219,12 +220,12 @@ Série globale pour toutes les collections PAP/RAP (`pap-rap@2006`), alimentée 
 
 ### `recettes-fiscales`
 
-Alimentée par le schéma `recettes-fiscales` et les enregistrements `recette-fiscale` (*Voies et moyens* tome I, PLF 2006–2027).
+Alimentée par le schéma `recettes-fiscales` et les enregistrements `recette-fiscale` (*Voies et moyens* tome I, PLF 2006–2027), et depuis le PLF 2023 par les classeurs du tome I (`plf/voies-et-moyens-t1-tableur`, forme `ligne-tableur` : 156 à 168 lignes par édition, recettes non fiscales et remboursements compris, là où le texte du PDF n’en donne que 14 à 48).
 
 - **Source des points** : `synthese` (ou, depuis 2023, `synthese-md` complétée par `sous-tableau` pour les lignes absentes de la synthèse), puis `ligne` (ou sous-sections en texte depuis 2023). Toutes les valeurs sont converties en `M€`.
 - **Clés** : `recette:<slug>` pour un agrégat de synthèse (`rd-` pour les remboursements, `-brut` en section A) ; `recette:ligne-<NNNN>` pour une ligne budgétaire à 4 chiffres.
 - **Référentiel** `referentiels/entites/correspondances-recettes-fiscales.json` : `renommages`, `changements_perimetre`, `ecarts_reconnus`.
-- **Contrôles** : `somme-recettes-fiscales`, `coherence-ligne-synthese`, `rupture-intitule`, `aberrant` / `revision-forte`, `etat-autre`.
+- **Contrôles** : `somme-recettes-fiscales`, `coherence-ligne-synthese` (PDF seuls), `rupture-intitule` (l'intitulé du PDF d'une année, celui du tableur à défaut), `aberrant` / `revision-forte`, `etat-autre`, `ecart-tableur` (le tableur contre le PDF de la même édition, ligne, année et référence, à l'arrondi des deux près : 318 montants comparés aux PLF 2023–2027 ; la ligne 1753, nette au texte du PDF et brute au tableur, est un écart reconnu ; trois montants mal choisis dans le texte du PLF 2026 sont signalés).
 
 ### `credits-budgetaires`
 

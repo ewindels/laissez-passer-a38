@@ -74,10 +74,14 @@ def index(famille):
     return dict(famille["rangees"]), dict(famille["colonnes"])
 
 
+_EXACTES = [None, {}]  # l'index des valeurs exactes du dernier tableur lu par `cellule`
+
+
 def cellule(t, i, j):
     """Ce que vaut la cellule (i, j) du tableau `t` : (valeur, état, texte imprimé). La valeur est celle de
     `valeurs` (`structure.table_values`) ; un nombre suivi d'un appel de note (« 84,8* ») vaut ce nombre, comme un
-    libellé se lit sans le sien (`libelle`). Sans nombre, l'état est celui des observations (`nc`, `nd`,
+    libellé se lit sans le sien (`libelle`) ; un nombre d'un tableur vaut sa valeur enregistrée (`exactes`), dans l'unité de son
+    affichage. Sans nombre, l'état est celui des observations (`nc`, `nd`,
     `neant` : `structure.ETATS`), sinon `autre` ; pour un nombre, None ; pour une cellule vide, `vide`."""
     r = t["lignes"][i]
     texte = (r[j] if j < len(r) else "").strip()
@@ -85,6 +89,10 @@ def cellule(t, i, j):
         return None, "vide", ""
     vals = t.get("valeurs") or []
     v = vals[i][j] if i < len(vals) and j < len(vals[i]) else None
+    if v is not None and t.get("exactes"):  # un tableur : la valeur enregistrée, plus précise que l'affichage
+        if _EXACTES[0] is not t["exactes"]:
+            _EXACTES[:] = [t["exactes"], {(a, b): x for a, b, x in t["exactes"]}]
+        v = _EXACTES[1].get((i, j), v)
     if v is None and APPEL.search(texte):
         v = structure.value(APPEL.sub("", texte), structure.milliers_points(t))
         v = int(v) if v is not None and v.is_integer() and "," not in texte else v
