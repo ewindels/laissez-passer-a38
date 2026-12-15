@@ -1,0 +1,48 @@
+{
+  "famille": "credits-par-titre",
+  "titre": "Crédits par programme et titre, de la loi relative aux résultats (données chiffrées en CSV)",
+  "description": "Schéma de famille, écrit à la main avec ses sources, lu par lpa38/schemas.py. Les « données chiffrées sous standard ouvert » des lois relatives aux résultats de la gestion (PLR 2023 et suivants, zip de CSV) donnent, pour chaque mission, programme et titre (titre 2, autres titres), les crédits de la LFI, leurs mouvements et leur consommation : une rangée par programme et titre, une colonne par étape. L'annexe 1 (budget général) est lue, en AE et en CP ; seules la LFI et la consommation le sont (les crédits ouverts n'ont pas de phase, comme dans credits-par-action). Montants en euros, au centime. Voir docs/collections.md.",
+  "collections": [
+    "plr/donnees-chiffrees"
+  ],
+  "auteur": "agent",
+  "date": "2026-12-15",
+  "source": [
+    "plr-2024-donnees-chiffrees#p001-t001",
+    "plr-2024-donnees-chiffrees#p003-t001"
+  ],
+  "unite": "€",
+  "formes": [
+    {
+      "nom": "etat-ae",
+      "sens": "Annexe 1, état des AE : Mission · Programme (« Intitulé - 105 ») · Titre (« Titre 2 - Dépenses de personnel », « Autres titres - Autres dépenses ») · LFI · LFR · reports · mouvements · FDC et ADP · fongibilité · Total_AE_Ouvertes · AE_Consommees · …",
+      "reconnaitre": {
+        "titre": ["^annexe1-etat_ae-\\d"]
+      },
+      "rangees": "toutes",
+      "colonnes": [
+        {"motif": "^mission$", "dimension": "mission"},
+        {"motif": "^programme$", "dimension": "programme", "brut": "intitule", "codes": {"(\\d{3})\\s*$": "P\\1"}},
+        {"motif": "^titre$", "dimension": "titre", "codes": {"^titre 2\\b": "T2", "^autres titres": "hors-T2"}},
+        {"motif": "^lfi$", "grandeur": "ae", "phase": "vote", "reference": "lfi", "exercice": "N"},
+        {"motif": "^ae_consommees$", "grandeur": "ae", "phase": "execute", "reference": "execution", "exercice": "N"}
+      ]
+    },
+    {
+      "nom": "etat-cp",
+      "sens": "Annexe 1, état des CP : mêmes colonnes ; la consommation est Depenses_constatees.",
+      "reconnaitre": {
+        "titre": ["^annexe1-etat_cp-\\d"]
+      },
+      "rangees": "toutes",
+      "colonnes": [
+        {"motif": "^mission$", "dimension": "mission"},
+        {"motif": "^programme$", "dimension": "programme", "brut": "intitule", "codes": {"(\\d{3})\\s*$": "P\\1"}},
+        {"motif": "^titre$", "dimension": "titre", "codes": {"^titre 2\\b": "T2", "^autres titres": "hors-T2"}},
+        {"motif": "^lfi$", "grandeur": "cp", "phase": "vote", "reference": "lfi", "exercice": "N"},
+        {"motif": "^depenses_constatees$", "grandeur": "cp", "phase": "execute", "reference": "execution", "exercice": "N"}
+      ]
+    }
+  ],
+  "champs": ["doc", "tableau", "rangee", "colonne", "forme", "exercice", "phase", "reference", "grandeur", "mission", "programme", "intitule", "titre", "montant", "etat", "unite"]
+}

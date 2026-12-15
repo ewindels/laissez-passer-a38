@@ -170,8 +170,8 @@ def colonne(forme, libelle):
 
 def lire_colonnes(forme, t, doc):
     """Nomme les colonnes de mesure et de texte d'un tableau `t` selon `forme`. Rend `(colonnes, textes, debut)` :
-    `colonnes` ({j: dims}), `textes` ({j: nom_dimension}), `debut` (0 si la première colonne est une dimension
-    de texte, 1 sinon)."""
+    `colonnes` ({j: dims}), `textes` ({j: spécification de la colonne de texte}), `debut` (0 si la première colonne
+    est une dimension de texte, 1 sinon)."""
     bruts = ([" ".join(ch) for ch in t["colonnes_chemins"]]
              if forme.get("colonnes_chemins") and t.get("colonnes_chemins") else t.get("colonnes") or [])
     cols = [norm(c) for c in bruts]
@@ -185,7 +185,7 @@ def lire_colonnes(forme, t, doc):
         if spec is None:
             continue
         if "dimension" in spec:
-            textes[j] = spec["dimension"]
+            textes[j] = spec
             continue
         if "grandeur" not in spec:
             continue
@@ -273,6 +273,21 @@ def _annees_provisoires(blocks, idx, motif="provisoire"):
     return out
 
 
+def _texte(spec, r, j):
+    """La cellule (j) d'une colonne de texte : sous le nom de sa `dimension`, le texte imprimé, ou le code que
+    lui donne le premier motif de `codes` qu'il imprime (`{"(\\d{3})$": "P\\1"}`) ; sous `brut`, le texte
+    imprimé."""
+    texte = (r[j] if j < len(r) else "").strip()
+    out = {spec["dimension"]: texte}
+    for motif, code in (spec.get("codes") or {}).items():
+        if m := re.search(motif, norm(texte)):
+            out[spec["dimension"]] = m.expand(code)
+            break
+    if spec.get("brut"):
+        out[spec["brut"]] = texte
+    return out
+
+
 def lire_libelles(schema, forme, t, doc):
     """Lecture générique d'une forme par libellé : une rangée par libellé non vide de la première colonne
     (toutes les lignes non vides avec `"rangees": "toutes"` et `_suites`, ou les libellés reconnus par
@@ -295,7 +310,7 @@ def lire_libelles(schema, forme, t, doc):
             continue
         if lab or forme.get("rangees") == "toutes" and any(c.strip() for c in r):
             rangees.append([i, {**({forme["libelle"]: lab} if debut else {}),
-                                **{nom: (r[j] if j < len(r) else "").strip() for j, nom in textes.items()}}])
+                                **{k: v for j, spec in textes.items() for k, v in _texte(spec, r, j).items()}}])
     if forme.get("suite"):
         rangees = _suites(schema, forme, t, rangees, sorted(colonnes))
     if forme.get("rangees") == "motifs" and not rangees:

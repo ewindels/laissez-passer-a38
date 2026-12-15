@@ -180,8 +180,9 @@ def mission_de(r, millesime, cle_mission, programmes):
 def suivi_pap_rap(e):
     """(éditions, intitulés) d'une entité suivie dans les PAP et RAP (`pap`, `rap` : ses millésimes ;
     `intitules` : {intitulé: millésimes})."""
-    tous = sorted(e["pap"] | e["rap"])
-    return ({"premiere": tous[0], "derniere": tous[-1], "pap": sorted(e["pap"]), "rap": sorted(e["rap"])},
+    tous = sorted(e["pap"] | e["rap"] | e.get("plr", set()))
+    return ({"premiere": tous[0], "derniere": tous[-1], "pap": sorted(e["pap"]), "rap": sorted(e["rap"]),
+             **({"plr": sorted(e["plr"])} if e.get("plr") else {})},
             [{"intitule": k, "millesimes": sorted(v)} for k, v in e["intitules"].items()])
 
 

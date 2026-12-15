@@ -269,7 +269,9 @@ Un **schéma de famille** (`referentiels/schemas/<famille>.json`) associe une fa
 
 Un schéma reconnaît ses formes par le titre ou le contexte au-dessus, la première colonne, les libellés d'en-tête, l'unité ou une rangée. Deux modes de lecture existent : **par niveaux** (codes hiérarchiques en rangées) ou **par libellé** (rangées simples, filtrées par motifs ou assemblées sur plusieurs lignes). Des règles déclaratives `contexte` lisent au besoin les titres et blocs autour du tableau. Les écarts à la structure attendue sont consignés dans `famille.ecarts` et comptés dans `lpa38 regles`.
 
-Le détail des 7 schémas actifs est dans [docs/collections.md](collections.md).
+Une colonne de texte (`"dimension"`) donne sa cellule à la rangée ; `codes` (`{motif: code}`, groupes de capture permis) la remplace par un code, `brut` garde le texte imprimé sous un autre nom (`credits-par-titre` : le programme « … - 105 » devient `P105`, l'intitulé reste dans `intitule`).
+
+Le détail des 10 schémas actifs est dans [docs/collections.md](collections.md).
 
 ## 8. Enregistrements
 

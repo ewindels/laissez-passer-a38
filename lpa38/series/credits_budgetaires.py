@@ -4,7 +4,9 @@ d'une édition des PAP (prévision) et RAP (réalisation) à l'autre.
 Générique pour toutes les collections utilisant le parseur `pap-rap@2006` (toutes missions, toutes
 époques depuis 2006). Recalculée à partir des tableaux que le schéma `credits-par-action` a nommés
 (`famille`, dans `tableaux.jsonl` de `corpus/`) et des référentiels `nomenclature-budgetaire.json` et
-`correspondances-credits-budgetaires.json`. Quelle forme nourrit quel point : `lignes_credits`.
+`correspondances-credits-budgetaires.json`. Quelle forme nourrit quel point : `lignes_credits`. Depuis 2023, les
+données chiffrées des PLR (schéma `credits-par-titre`) y ajoutent, programme par programme, la LFI et la
+consommation par titre (`lignes_plr`), et contrôlent les RAP (`ecart-plr`).
 
 Écrite par `series.ecrire` dans `series/credits-budgetaires/` : `serie.json` (métadonnées, références,
 éditions couvertes, synthèse des contrôles), et une ligne par mission, programme ou action suivi, avec ses
@@ -24,7 +26,8 @@ Contrôles (`lpa38 series --anomalies`) :
 - `point-double` : deux points aux mêmes coordonnées (clé, édition, grandeur, année, nature, référence, titre) ;
 - `rupture-intitule` : changement brusque d'intitulé (similarité < 0,5) sur un même code programme ou action
   entre deux éditions consécutives, hors `changements_perimetre` déclarés ;
-- `etat-autre` : valeur imprimée non reconnue.
+- `etat-autre` : valeur imprimée non reconnue ;
+- `ecart-plr` : le PLR et le PAP ou RAP de la même année ne s'accordent pas sur un programme (`ecarts_plr`).
 """
 
 import os
@@ -36,6 +39,9 @@ from .. import schemas, series
 
 SERIE = "credits-budgetaires"
 SCHEMA = "credits-par-action"
+SCHEMA_PLR = "credits-par-titre"  # les données chiffrées des lois relatives aux résultats (CSV, depuis 2023)
+PLR = "plr/donnees-chiffrees"
+ORDRE_TYPES = {"pap": 0, "rap": 1, "plr": 2}
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 REFERENTIEL = "referentiels/entites/correspondances-credits-budgetaires.json"
 LISTES = ("changements_perimetre", "ruptures", "ecarts_reconnus")  # du référentiel (`series.referentiel`)
@@ -53,14 +59,55 @@ def _norm_intitule(texte):
 
 def charger(cat, doc_dir):
     """Toutes les éditions construites avec le parseur PAP/RAP dont le schéma `credits-par-action` a lu des
-    crédits (`lignes`)."""
+    crédits (`lignes`), puis celles des données chiffrées des PLR que le schéma `credits-par-titre` a lues
+    (`lignes_plr`)."""
     schema = schemas.charger(SCHEMA, ROOT)
 
     def lire(ed, out):
         tabs = series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") == SCHEMA)
         lignes, titres = lignes_credits(tabs, ed["id"], ed["document_type"], schema["phases"])
         return {"lignes": lignes, "titres": titres, "unite": schema["unite"]} if lignes else None
-    return series.editions_pap_rap(cat, doc_dir, lire)
+    eds = series.editions_pap_rap(cat, doc_dir, lire)
+    for entry in cat.values():
+        out = doc_dir(entry)
+        if entry.get("collection") != PLR or not os.path.exists(os.path.join(out, "tableaux.jsonl")):
+            continue
+        tabs = series.tableaux(out, lambda t: (t.get("famille") or {}).get("nom") == SCHEMA_PLR)
+        lignes = lignes_plr(tabs, entry["id"], schema["phases"])
+        if lignes:
+            eds.append({"id": entry["id"], "collection": PLR, "millesime": entry["millesime"], "document_type": "plr",
+                        "lignes": lignes, "titres": [], "unite": schema["unite"]})
+    eds.sort(key=lambda e: (e["millesime"], ORDRE_TYPES[e["document_type"]], e["id"]))
+    return eds
+
+
+def lignes_plr(tabs, doc_id, phases):
+    """Les crédits d'une loi relative aux résultats, lus dans ses données chiffrées (schéma `credits-par-titre`) :
+    une ligne par programme et par état (AE, CP), ses montants titre par titre (T2, hors-T2), LFI et
+    consommation. Le montant est arrondi à l'euro, comme aux RAP ; `brut` garde les centimes."""
+    lignes = []
+    for t in tabs:
+        f = t["famille"]
+        idx, entites = schemas.index(f), {}
+        for i, d in f["rangees"]:
+            if not re.fullmatch(r"P\d{3}", d.get("programme") or "") or d.get("titre") not in ("T2", "hors-T2"):
+                continue
+            e = entites.setdefault(d["programme"], {"d": d, "valeurs": []})
+            for j, _ in f["colonnes"]:
+                dims = schemas.dimensions(idx, i, j)
+                if dims is None:
+                    continue
+                val, etat, brut = schemas.cellule(t, i, j)
+                if etat == "vide":
+                    continue
+                e["valeurs"].append({"grandeur": dims["grandeur"], "annee": dims.get("exercice"),
+                                     "nature": phases[dims["phase"]]["nature"], "reference": dims["reference"],
+                                     "titre": d["titre"], "brut": brut, "etat": "chiffre" if val is not None else "autre",
+                                     "valeur": None if val is None else round(val), "cellule": series.cellule(t, i, j)})
+        lignes += [_ligne("programme", e["d"].get("mission"), prog, None,
+                          re.sub(r"\s+-\s*\d{3}$", "", e["d"].get("intitule") or ""), e["valeurs"],
+                          f"{doc_id}#{t['id']}") for prog, e in entites.items() if e["valeurs"]]
+    return lignes
 
 
 def montant(cell):
@@ -293,7 +340,7 @@ def construire(eds, ref, nomenclature, cle_mission):
                 "source": src,
             })
 
-            if niv in ("programme", "action"):
+            if niv in ("programme", "action") and dtype != "plr":
                 hist_intit[cle].append((mil, dtype, ed_id, intit, src))
 
             ent = entites_map.get(cle)
@@ -308,6 +355,7 @@ def construire(eds, ref, nomenclature, cle_mission):
                     "intitule_courant": intit,
                     "pap": set(),
                     "rap": set(),
+                    "plr": set(),
                     "intitules": defaultdict(set),
                 }
                 entites_map[cle] = ent
@@ -339,6 +387,8 @@ def construire(eds, ref, nomenclature, cle_mission):
                     "source": src,
                     "cellule": v["cellule"],
                 }
+                if v.get("titre"):
+                    pt["titre"] = v["titre"]
                 points.append(pt)
                 n_pts += 1
 
@@ -355,8 +405,8 @@ def construire(eds, ref, nomenclature, cle_mission):
                     })
                     continue
 
-                if v["etat"] != "chiffre" or v["valeur"] is None:
-                    continue
+                if v["etat"] != "chiffre" or v["valeur"] is None or v.get("titre"):
+                    continue  # le détail par titre d'un PLR n'entre pas dans les sommes : `ecarts_plr` le compare
 
                 val = v["valeur"]
                 k_ag = (v["annee"], v["grandeur"], v["reference"])
@@ -449,6 +499,9 @@ def construire(eds, ref, nomenclature, cle_mission):
                        + ", ".join(f"{p['brut']} ({p['source']})" for p in pts) + ".",
         })
 
+    n_plr, an = ecarts_plr(points)
+    anomalies += an
+
     # Contrôle 4 : ruptures d'intitulé sur un même code programme ou action
     ruptures_par_cle = defaultdict(list)
     for cle, occs in sorted(hist_intit.items()):
@@ -501,9 +554,49 @@ def construire(eds, ref, nomenclature, cle_mission):
             "sommes_programmes_verifiees": n_verif_mis,
             "points_titres_sans_entite": n_titres_sans_entite,
             "points_doubles": n_doubles,
+            "montants_plr_compares": n_plr,
         },
     }
     return entites, points, etats, anomalies, meta
+
+
+def ecarts_plr(points):
+    """Contrôle `ecart-plr` : les crédits d'un programme dans les données chiffrées du PLR (LFI et consommation,
+    titre 2 et autres titres) et ceux que lisent les PAP et RAP pour la même année, à un euro par terme près
+    (les PLR sont au centime). Seule l'édition de la même année se compare : un PAP ou un RAP suivant redit
+    l'année au périmètre de la sienne. Un point par titre se compare au point du même titre ; un point tous titres, à la
+    somme des deux titres du PLR. Une seule anomalie par programme, année, grandeur et référence. Rend (montants
+    comparés, anomalies)."""
+    plr = defaultdict(dict)
+    for p in points:
+        if p["document_type"] == "plr" and p["etat"] == "chiffre":
+            plr[(p["cle"], p["annee"], p["grandeur"], p["reference"])][p["titre"]] = p
+    vus, out, n = set(), [], 0
+    for p in points:
+        if p["document_type"] == "plr" or p["etat"] != "chiffre" or p["niveau"] != "programme" \
+                or p["millesime"] != p["annee"]:
+            continue
+        k = (p["cle"], p["annee"], p["grandeur"], p["reference"])
+        titres = plr.get(k)
+        if not titres or k in vus:
+            continue
+        termes = [titres[p["titre"]]] if p.get("titre") in titres else \
+            (list(titres.values()) if not p.get("titre") and len(titres) == 2 else [])
+        if not termes:
+            continue
+        s = sum(t["valeur"] for t in termes)
+        n += 1
+        if abs(p["valeur"] - s) <= len(termes):
+            continue
+        vus.add(k)
+        out.append({"serie": SERIE, "type": "ecart-plr", "cle": p["cle"], "edition": p["edition"],
+                    "millesime": p["millesime"], "annee": p["annee"], "grandeur": p["grandeur"],
+                    "reference": p["reference"], "titre": p.get("titre"), "imprime": p["valeur"], "plr": s,
+                    "ecart": p["valeur"] - s,
+                    "constat": (f"{p['grandeur'].upper()} {p['annee']} ({p['reference']}"
+                                f"{', ' + p['titre'] if p.get('titre') else ''}) : {p['valeur']:,} € ({p['source']}) "
+                                f"vs {s:,} € au PLR ({termes[0]['source']}), écart {p['valeur'] - s:+,} €.").replace(",", " ")})
+    return n, out
 
 
 def reconnaitre(anomalies, ref):

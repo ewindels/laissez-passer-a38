@@ -68,5 +68,198 @@
       "date": "2026-12-12"
     }
   ],
-  "ecarts_reconnus": []
+  "ecarts_reconnus": [
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P354",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-administration-generale-et-territoriale-de-l-etat",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-administration-generale-et-territoriale-de-l-etat#p015-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 2 668 345 006 € au RAP, 2 668 344 528 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P354",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-administration-generale-et-territoriale-de-l-etat",
+      "grandeur": "cp",
+      "source": ["plr-2023-rap-administration-generale-et-territoriale-de-l-etat#p015-t239", "plr-2023-donnees-chiffrees#p003-t001"],
+      "constat": "CP 2023 : 2 607 620 515 € au RAP, 2 607 625 845 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P224",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-culture",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-culture#p014-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 811 055 124 € au RAP, 811 061 875 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P140",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-enseignement-scolaire",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-enseignement-scolaire#p023-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 25 470 011 763 € au RAP, 25 470 015 876 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P141",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-enseignement-scolaire",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-enseignement-scolaire#p023-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 36 344 747 789 € au RAP, 36 345 105 933 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P156",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-gestion-des-finances-publiques",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-gestion-des-finances-publiques#p016-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 8 061 765 641 € au RAP, 8 061 715 038 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P302",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-gestion-des-finances-publiques",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-gestion-des-finances-publiques#p016-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 1 646 014 418 € au RAP, 1 646 017 567 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P166",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-justice",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-justice#p017-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 4 245 122 577 € au RAP, 4 245 168 350 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P150",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-recherche",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-recherche#p023-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 14 972 487 017 € au RAP, 14 972 488 055 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P176",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-securites",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-securites#p014-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 12 542 830 834 € au RAP, 12 542 851 136 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P124",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-solidarite",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-solidarite#p015-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 1 227 063 244 € au RAP, 1 226 538 244 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P219",
+      "millesime": 2023,
+      "edition": "plr-2023-rap-sport-jeunesse-et-vie-associative",
+      "grandeur": "ae",
+      "source": ["plr-2023-rap-sport-jeunesse-et-vie-associative#p012-t239", "plr-2023-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2023 : 665 646 868 € au RAP, 665 647 080 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P166",
+      "millesime": 2024,
+      "edition": "plr-2024-rap-justice",
+      "grandeur": "ae",
+      "source": ["plr-2024-rap-justice#p016-t169", "plr-2024-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2024 : 4 558 651 746 € au RAP, 4 558 650 595 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P176",
+      "millesime": 2024,
+      "edition": "plr-2024-rap-securites",
+      "grandeur": "ae",
+      "source": ["plr-2024-rap-securites#p014-t239", "plr-2024-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2024 : 13 276 757 402 € au RAP, 13 276 739 055 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P155",
+      "millesime": 2025,
+      "edition": "plr-2025-rap-travail-et-emploi",
+      "grandeur": "ae",
+      "source": ["plr-2025-rap-travail-et-emploi#p016-t239", "plr-2025-donnees-chiffrees#p001-t001"],
+      "constat": "AE 2025 : 1 830 904 951 € au RAP, 1 830 904 551 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    },
+    {
+      "type": "ecart-plr",
+      "cle": "programme:P169",
+      "millesime": 2024,
+      "edition": "plr-2024-rap-anciens-combattants",
+      "grandeur": "cp",
+      "source": ["plr-2024-rap-anciens-combattants#p036-t291", "plr-2024-donnees-chiffrees#p003-t001"],
+      "constat": "CP 2024 : 1 882 193 283 € au RAP, 1 882 210 033 € dans les données chiffrées du PLR.",
+      "pourquoi": "Le RAP imprime bien ce montant (vérifié sur le PDF) ; les données chiffrées de la loi relative aux résultats en donnent un autre. Deux sources officielles qui diffèrent, pas une erreur de lecture.",
+      "auteur": "agent",
+      "date": "2026-12-15"
+    }
+  ]
 }

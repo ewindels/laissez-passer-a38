@@ -11,10 +11,9 @@
   4. **Annexe du PLFSS sur les exonérations sociales** (format proche du VM tome II).
   5. **Contexte** : RESF, rapport sur la dette, budget vert, documents de politique transversale (oranges) ; plus tard, projet de loi face à la loi votée.
 - **Faire servir les tableurs de budget.gouv.fr** (dans le corpus, sans enregistrements ; provenance d'origine dans `archive/gouvernement/sources-tableurs.tsv`), dans cet ordre :
-  1. **`plr/donnees-chiffrees`** (2023–2025 : crédits par mission × programme × titre à l'euro, recettes, dépenses fiscales constatées) : contrôle des crédits lus dans les RAP (`credits-budgetaires`), puis crédits de toutes les missions.
-  2. **VM t1** (recettes du budget général 2023–2027, taxes affectées 2020–2027) : contrôle de `recettes-fiscales` (à ±0,05 Md€ : les classeurs sont en Md€ à virgule flottante) et série des taxes affectées.
-  3. **VM t2 « Top 8 » et déciles de revenu** (2022–2027) : répartition par revenu, absente du PDF.
-  4. **Jaune associations** (2019–2027, registre en Parquet : une rangée par subvention avec SIREN) : série par association et par programme ; les noms de colonnes changent d'une édition à l'autre (18 colonnes en 2019, 27 en 2026). La balance des comptes des PLR (écartée des zips) : en registre aussi, si elle sert.
+  1. **VM t1** (recettes du budget général 2023–2027, taxes affectées 2020–2027) : contrôle de `recettes-fiscales` (à ±0,05 Md€ : les classeurs sont en Md€ à virgule flottante) et série des taxes affectées.
+  2. **VM t2 « Top 8 » et déciles de revenu** (2022–2027) : répartition par revenu, absente du PDF.
+  3. **Jaune associations** (2019–2027, registre en Parquet : une rangée par subvention avec SIREN) : série par association et par programme ; les noms de colonnes changent d'une édition à l'autre (18 colonnes en 2019, 27 en 2026). La balance des comptes des PLR (écartée des zips) : en registre aussi, si elle sert.
 - **Sources HTML** : pour les documents sans PDF (rapports parlementaires, Insee), archiver un instantané daté avec SHA-256, adresse par section (`s04-b12`) et sélecteur CSS.
 
 ## Publication et format
@@ -22,7 +21,7 @@
 - **Site public** à domaine stable (`…/d/plf-2026-vm-t2/#p061-y124`), avec `/llms.txt` et `/catalogue.json` (accès des agents : section suivante).
 - **Statut `relu`** : un humain a comparé l'extraction au PDF (le site connaît le libellé, rien ne le produit).
 - **Schémas JSON** de chaque fichier du format.
-- **Rapprochement avec les données ouvertes de l'État** : contrôle extérieur supplémentaire pour `credits-par-action` contre les jeux de données ministériels PLF/PLR publiés sur data.gouv.fr et data.economie.gouv.fr.
+- **Rapprochement avec les données ouvertes de l'État** : `ecart-plr` compare déjà les RAP aux données chiffrées des PLR (depuis 2023) ; restent les PAP (données ouvertes des PLF) et les autres annexes des PLR (comptes spéciaux, recettes, dépenses fiscales constatées).
 - **Correction du tableau abstrait par la surcouche** (`calculs[2].somme`, `rangees[6].chemin`) et vérification dans `totaux-tableaux` qu'un parent vaut la somme de ses enfants.
 - **Fond grisé des rangées de tableau** (`mise-en-forme-grisee`) : information visuelle non conservée par le format (par exemple les modalités de calcul de l'impôt grisées dans la table de correspondance juridique des VM tome II).
 

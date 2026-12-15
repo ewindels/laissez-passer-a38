@@ -21,13 +21,13 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `plr/rap-justice` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plr/rap-recherche` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plr/rap-solidarite` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
-| 16 collections de tableurs de budget.gouv.fr (`plr/donnees-chiffrees`, `plf/voies-et-moyens-t1-tableur`, `plf/voies-et-moyens-t1-taxes-affectees`, `plf/voies-et-moyens-t1-mesures-nouvelles`, `plf/voies-et-moyens-t2-top-8`, `-tva`, `-evolution`, `-indicateurs`, `plf/jaune-associations-tableur`, `plf/jaune-cabinets-effectifs`, `plf/jaune-cabinets-historique`, `plf/budget-vert-donnees`, `-consommation`, `-justification`, `plf/maquette-performance`, `plf/resf-tableur`) | générique (`lpa38/tableur.py`) | 59 (PLF 2019–2027, PLR 2023–2025) | — | — | — |
+| 16 collections de tableurs de budget.gouv.fr (`plr/donnees-chiffrees`, `plf/voies-et-moyens-t1-tableur`, `plf/voies-et-moyens-t1-taxes-affectees`, `plf/voies-et-moyens-t1-mesures-nouvelles`, `plf/voies-et-moyens-t2-top-8`, `-tva`, `-evolution`, `-indicateurs`, `plf/jaune-associations-tableur`, `plf/jaune-cabinets-effectifs`, `plf/jaune-cabinets-historique`, `plf/budget-vert-donnees`, `-consommation`, `-justification`, `plf/maquette-performance`, `plf/resf-tableur`) | générique (`lpa38/tableur.py`) | 59 (PLF 2019–2027, PLR 2023–2025) | — | `credits-par-titre` (`plr/donnees-chiffrees`) | `credits-budgetaires` (`plr/donnees-chiffrees`) |
 | `france-strategie/cnepi` | générique | 1 (2021) | — | — | — |
 | `cpo/divers` | générique | 2 (2024, rapport et rapport particulier n° 1) | — | — | — |
 | `cour-des-comptes/neb-defense` | générique | 4 (2022–2025) | — | — | — |
 | `cour-des-comptes/neb-recherche` | générique | 4 (2022–2025) | — | — | — |
 
-## 2. Les 9 schémas de famille (`referentiels/schemas/`)
+## 2. Les 10 schémas de famille (`referentiels/schemas/`)
 
 ### `credits-par-action` (PAP et RAP)
 
@@ -42,6 +42,10 @@ Lu **par niveaux** (codes `P178`, `P178-06`, `P178-06-83` ; « Total » vaut `mi
 Les colonnes aux en-têtes fondus ou dupliqués (`en-tete-fondu`), les rangées avec montants dans le libellé (`plusieurs-montants`) et les rangées en double (`rangee-double`) sont écartées et consignées dans `famille.ecarts`. Les totaux « Crédits ouverts » n'ont pas de phase dans le schéma et ne sont pas lus.
 
 Champs de `credits-par-action.parquet` : `doc`, `tableau`, `rangee`, `colonne`, `forme`, `exercice`, `phase` (`propose`, `vote`, `execute`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `grandeur` (`ae`, `cp`), `niveau` (`mission`, `programme`, `action`, `sous_action`), `mission`, `programme`, `action`, `sous_action`, `titre` (`T2`, `T3`, `T4`, `T5`, `T6`, `T7`, `hors-T2`, `total`), `intitule`, `montant`, `etat`, `unite` (`€`).
+
+### `credits-par-titre` (données chiffrées des PLR)
+
+Les zips « données chiffrées » des lois relatives aux résultats (PLR 2023 et suivants) donnent, en CSV, les crédits du budget général par mission, programme et titre (titre 2, autres titres), à l'euro et au centime. Deux formes, reconnues au nom de l'onglet (`Annexe1-Etat_AE-<année>`, `Annexe1-Etat_CP-<année>`), lues par libellé (`"rangees": "toutes"`) : une rangée par programme et titre, la mission, le programme (le code « - 105 » en fin d'intitulé donne `P105` ; `codes`) et le titre (`T2`, `hors-T2`) en colonnes de texte. Seules la LFI (`vote`, `lfi`) et la consommation (`AE_Consommees`, `Depenses_constatees` : `execute`, `execution`) sont lues, pour l'année du document : les crédits ouverts et leurs mouvements n'ont pas de phase, comme dans `credits-par-action`. Les autres annexes (comptes spéciaux, recettes, titre et catégorie, dépenses fiscales, budgets annexes) ne sont pas lues.
 
 ### `emplois-par-categorie` (PAP et RAP)
 
@@ -224,13 +228,13 @@ Alimentée par le schéma `recettes-fiscales` et les enregistrements `recette-fi
 
 ### `credits-budgetaires`
 
-Série globale pour toutes les collections PAP/RAP (`pap-rap@2006`), alimentée par le schéma `credits-par-action`.
+Série globale pour toutes les collections PAP/RAP (`pap-rap@2006`), alimentée par le schéma `credits-par-action`, et par les données chiffrées des PLR (schéma `credits-par-titre`, depuis 2023).
 
-- **Source des points** : `programme-et-action` (missions, programmes, actions ; les sous-actions `NN-MM` des PAP depuis 2023 sont exclues pour rester homogène avec les RAP), complété par `programme-et-titre` (PAP) et `total-mission` (RAP) pour le total de mission, et par un lecteur de secours pour les actions regroupées du PAP 2006. Le détail par titre budgétaire (`titre` : `T2`, `T3`, `T4`, `T5`, `T6`, `T7`, `hors-T2`) vient d'`action-et-titre`, complété par `premier-euro` en l'absence de présentation par titre ; un point sans `titre` vaut tous titres (ne pas additionner les deux).
+- **Source des points** : `programme-et-action` (missions, programmes, actions ; les sous-actions `NN-MM` des PAP depuis 2023 sont exclues pour rester homogène avec les RAP), complété par `programme-et-titre` (PAP) et `total-mission` (RAP) pour le total de mission, et par un lecteur de secours pour les actions regroupées du PAP 2006. Le détail par titre budgétaire (`titre` : `T2`, `T3`, `T4`, `T5`, `T6`, `T7`, `hors-T2`) vient d'`action-et-titre`, complété par `premier-euro` en l'absence de présentation par titre ; un point sans `titre` vaut tous titres (ne pas additionner les deux). Les PLR (`document_type` `plr`) donnent pour chaque programme du budget général la LFI et la consommation par titre (`T2`, `hors-T2`), arrondies à l'euro (`brut` garde les centimes) ; ils n'entrent pas dans les sommes et ne créent pas d'intitulé suivi (`rupture-intitule`).
 - **Clés** : `mission:<slug>`, `programme:PNNN`, `action:PNNN-NN` (avec `-<millésime>` si un code est réutilisé après une rupture).
 - **Grandeurs et unité** : `ae` et `cp`, en euros exacts (`€`), `nature` (`prevision` ou `realisation`), `reference` (`plf`, `lfi`, `lfi-yc-fdc`, `prevision-rap`, `execution`), `etat` (`chiffre`, `sans-objet`, `autre`).
 - **Référentiel** `referentiels/entites/correspondances-credits-budgetaires.json` : renommages, `changements_perimetre`, `ruptures`, `ecarts_reconnus`.
-- **Contrôles** : `somme-actions-programme`, `somme-programmes-mission`, `point-double`, `rupture-intitule`, `etat-autre`.
+- **Contrôles** : `somme-actions-programme`, `somme-programmes-mission`, `point-double`, `rupture-intitule`, `etat-autre`, `ecart-plr` (le PLR contre le PAP ou le RAP de la même année, programme par programme : un point par titre contre le même titre, un point tous titres contre la somme des deux titres, à un euro par terme près). Aux PLR 2023–2025, 1 995 montants comparés, 16 écarts : le RAP imprime bien ce qu'on lit, les deux sources diffèrent (écarts reconnus). Un PAP ou un RAP suivant redit l'année au périmètre de la sienne : il n'est pas comparé.
 
 ### `emplois`
 
