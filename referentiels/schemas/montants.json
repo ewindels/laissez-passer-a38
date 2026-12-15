@@ -1168,6 +1168,79 @@
           }
         }
       }
+    },
+    {
+      "nom": "depenses-fiscales-par-revenu",
+      "domaine": "fiscalite",
+      "titre": "Coût de grandes dépenses fiscales par décile de revenu (Voies et moyens, tome II, Top 8)",
+      "collections": [
+        "plf/voies-et-moyens-t2-top-8"
+      ],
+      "unite": "M€",
+      "description": "Lu par lpa38/collection/vm_t2_revenus.py. Il décrit les tableaux du classeur « Top 8 » du tome II des Voies et moyens (PLF 2022 et suivants) : pour une dépense fiscale de l'impôt sur le revenu et une année d'incidence budgétaire, la borne inférieure de revenu fiscal de référence, le nombre de foyers concernés et le coût de chaque décile, et leur total.",
+      "source": [
+        "plf-2022-vm-t2-top-8#p002-t003",
+        "plf-2023-vm-t2-top-8#p006-t034",
+        "plf-2026-vm-t2-top-8#p002-t004"
+      ],
+      "formes": [
+        {
+          "nom": "repartition-rfr",
+          "sens": "Borne inférieure de RFR · borne supérieure · nombre de foyers concernés (parfois en milliers) · répartition du coût (M€) ; dix déciles et un total, sous le titre « Répartition par revenu fiscal de référence … au titre des revenus N-1 (incidence budgétaire N) », dans l'onglet de la dépense fiscale."
+        }
+      ],
+      "serie": {
+        "cle": "depense-fiscale-revenu:{df}:{tranche}",
+        "intitule": "Dépense fiscale {df}, {libelle}",
+        "unites": {
+          "cout": "M€",
+          "beneficiaires": "foyers",
+          "seuil": "€"
+        },
+        "attributs": {
+          "depense_fiscale": "df",
+          "tranche": "tranche"
+        },
+        "sommes": [
+          {
+            "type": "somme-deciles",
+            "dimension": "tranche",
+            "total": "total",
+            "parties": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "portee": "tableau",
+            "min": 2,
+            "par_partie": 1
+          }
+        ],
+        "resume": [
+          "grandeur",
+          "nature",
+          "reference"
+        ],
+        "meta": {
+          "description": "Coût de quelques grandes dépenses fiscales de l'impôt sur le revenu (emploi à domicile, dons, Pinel…), nombre de foyers et borne inférieure de revenu fiscal de référence de chaque décile, par année d'incidence budgétaire, lus dans le classeur « Top 8 » du tome II des Voies et moyens (PLF 2022–2027).",
+          "cle": "depense-fiscale-revenu:<code de la dépense fiscale>:<décile 1 à 10 ou total>",
+          "grandeurs": {
+            "cout": "Coût de la dépense fiscale pour les foyers du décile, en millions d'euros",
+            "beneficiaires": "Nombre de foyers concernés",
+            "seuil": "Borne inférieure de revenu fiscal de référence du décile, en euros"
+          },
+          "natures": {
+            "realisation": "Constaté sur le fichier des revenus de l'année précédant l'incidence budgétaire"
+          }
+        }
+      }
     }
   ],
   "champs": [

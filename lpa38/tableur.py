@@ -299,6 +299,11 @@ def _texte_sans_montant(cel, nombres):
     return True
 
 
+def _sans_unite(cel):
+    """Les textes d'une rangée ({colonne: texte}) sans leurs parenthèses (« (en k€) »)."""
+    return {c: " ".join(re.sub(r"\([^)]*\)", "", t).split()).lower() for c, t in cel.items()}
+
+
 def _zones(rangees):
     """Les rangées non vides, coupées en zones par deux rangées vides ou plus."""
     zones, cur, prec = [], [], None
@@ -325,8 +330,9 @@ def decouper(f):
     intitules = [x for x in f.fusions if x[3] > x[1] and _type(par_rangee.get(x[0], {}).get(x[1], "")) == "texte"]
     compte("tableur-fusion-corps", len(f.fusions) - len(intitules))
     rangs_fus = {r for r0, _c0, r1, _c1 in intitules for r in range(r0, r1 + 1)}  # un intitulé sur plusieurs colonnes
-    out = []
-    for zone in _zones(sorted(par_rangee)):
+    out, zones = [], _zones(sorted(par_rangee))
+    while zones:
+        zone = zones.pop(0)
         bas = zone[len(zone) // 5:]
         types = {}
         for r in bas:
@@ -368,6 +374,14 @@ def decouper(f):
             if seule or max(len(t) for t in cel.values()) > NOTE_LONGUE:
                 break
             haut -= 1
+        repete = next((k for k in range(debut + 1, fin + 1)  # les mêmes intitulés, unité comprise ou non
+                       if haut < debut and _sans_unite(par_rangee[zone[k]]) == _sans_unite(par_rangee[zone[debut - 1]])),
+                      None)
+        if repete is not None:  # un en-tête redit plus bas ouvre un autre tableau, avec les titres au-dessus de lui
+            compte("tableur-entete-repete")
+            fin = max(k for k in range(debut, repete - (debut - haut - 1)) if len(par_rangee[zone[k]]) >= 2)
+            zones.insert(0, zone[fin + 1:])
+            zone = zone[:fin + 1]
         out += [("note", r, c, t) for r in zone[:haut] for c, t in sorted(par_rangee[r].items())]
         out.append(("tableau", zone[haut:debut], zone[debut:fin + 1]))
         out += [("note", r, c, t) for r in zone[fin + 1:] for c, t in sorted(par_rangee[r].items())]

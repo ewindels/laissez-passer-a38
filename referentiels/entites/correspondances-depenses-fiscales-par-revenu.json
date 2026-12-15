@@ -1,0 +1,14 @@
+{
+  "description": "Correspondances de la série depenses-fiscales-par-revenu : écarts reconnus.",
+  "renommages": [],
+  "ecarts_reconnus": [
+    {
+      "type": "somme-deciles",
+      "cle": "depense-fiscale-revenu:130201:total",
+      "edition": "plf-2027-vm-t2-top-8",
+      "annee": 2025,
+      "source": "plf-2027-vm-t2-top-8#p005-t033",
+      "pourquoi": "Foyers imprimés en milliers et arrondis : dix déciles de 199 milliers pour un total de 1 994 milliers."
+    }
+  ]
+}

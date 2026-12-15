@@ -84,6 +84,7 @@
         "recette": {"sens": "recette (rendement d'un impôt, d'une taxe ou d'une contribution)"},
         "solde": {"court": "solde", "sens": "solde financier (recettes moins dépenses)"},
         "plafond": {"court": "plafond", "sens": "plafond d'une ressource affectée (au-delà, le produit revient au budget général)"},
+        "seuil": {"court": "seuil", "sens": "borne inférieure d'une tranche (de revenu fiscal de référence, en euros)"},
         "reversement": {"court": "reversement", "sens": "part d'une ressource affectée reversée au budget général, au-delà du plafond"},
         "beneficiaires": {"court": "bénéficiaires", "sens": "nombre de bénéficiaires"},
         "nombre": {"court": "nombre", "sens": "nombre (de mesures)"},
@@ -94,6 +95,10 @@
         "entrees": {"court": "entrées", "sens": "entrées (dans un emploi, une formation)"},
         "sorties": {"court": "sorties", "sens": "sorties"},
         "schema-emplois": {"court": "schéma d'emplois", "sens": "schéma d'emplois (entrées moins sorties)"}
+      }},
+    "tranche": {"role": "dimension", "type": "string", "sens": "tranche d'une répartition par revenu (décile de revenu fiscal de référence)", "codes": {
+        "1": {"sens": "1er décile"}, "2": {"sens": "2e décile"}, "3": {"sens": "3e décile"}, "4": {"sens": "4e décile"}, "5": {"sens": "5e décile"}, "6": {"sens": "6e décile"}, "7": {"sens": "7e décile"}, "8": {"sens": "8e décile"}, "9": {"sens": "9e décile"}, "10": {"sens": "10e décile"},
+        "total": {"sens": "ensemble des déciles"}
       }},
     "exercice": {"role": "dimension", "type": "integer", "sens": "l'année de la valeur (Fiscal Data Package : fiscalPeriod)"},
     "nature": {"role": "dimension", "type": "string", "sens": "ce que vaut le montant dans le temps",
@@ -134,7 +139,8 @@
       "codes": {
         "€": {"sens": "euros"}, "k€": {"sens": "milliers d'euros"}, "M€": {"sens": "millions d'euros"}, "Md€": {"sens": "milliards d'euros"},
         "ETPT": {"sens": "équivalents temps plein travaillés"}, "ETP": {"sens": "équivalents temps plein"},
-        "entrées": {"sens": "nombre d'entrées"}, "mesures": {"sens": "nombre de mesures"}, "%": {"sens": "pourcentage"}
+        "entrées": {"sens": "nombre d'entrées"}, "mesures": {"sens": "nombre de mesures"}, "foyers": {"sens": "nombre de foyers fiscaux"},
+        "%": {"sens": "pourcentage"}
       }},
     "etat": {"role": "attribut", "type": "string", "sens": "ce que dit la cellule quand elle n'imprime pas un nombre",
       "note": "aux schémas, l'état de la cellule (vide pour un nombre ; neant, nc, nd, autre) ; aux séries, l'état du point (codes ci-dessous)",

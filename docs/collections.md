@@ -102,6 +102,7 @@ Un seul schéma pour tous les tableaux de même structure (une rangée par entit
 | `amendes-radars` | `budget-de-l-etat` | `plf/jaune-afitf-radars` | `recettes-amendes` (origine des amendes radars et circulation, `recette`), `affectation-amendes` (répartition par affectataire : collectivités, désendettement, radars, AFITF, FIPD, PVe, FMIS, ANTAI, `depense`), `M€` | déclaratif |
 | `politiques-transversales` | `budget-de-l-etat` | 23 collections `plf/dpt-*` | `dpt-total-credits` : total des crédits (AE et CP, Exécution N-2, LFI(+LFR) N-1, PLF N, `€` convertis en `M€`) consacrés à chaque politique transversale (PLF 2019–2027) | déclaratif |
 | `cpf` | `formation-professionnelle` | `plf/jaune-formation-professionnelle`, `caisse-des-depots/rapport-cpf`, `senat/divers`, `cour-des-comptes/divers`, `france-competences/divers` | `budget-france-competences` (emplois de France compétences consacrés au CPF, `M€`), `depenses-cdc` (dépenses constatées et prévues par la CDC, `Md€`), `entrees-cpf` (entrées en formation : ensemble, demandeurs d'emploi, actifs occupés) | `cpf_schemas.lire_cpf` |
+| `depenses-fiscales-par-revenu` | `fiscalite` | `plf/voies-et-moyens-t2-top-8` | `repartition-rfr` : par dépense fiscale (onglet « Dépense fiscale n° … ») et par année d'incidence budgétaire (titre au-dessus du tableau), borne inférieure de RFR, foyers concernés (parfois en milliers) et coût (M€) de chaque décile, et leur total ; grandeurs `seuil`, `beneficiaires`, `cout` | `collection/vm_t2_revenus.py` |
 
 Un lecteur **déclaratif** n'a pas de Python : ses formes (`reconnaitre`, `colonnes`, `libelle`, `selon_exercice`…) sont lues par `schemas.appliquer`, comme celles d'un schéma simple (`montants.py` l'appelle sur les seules formes du lecteur). Un lecteur Python ne sert qu'aux mises en page que les motifs ne savent pas lire.
 
@@ -179,7 +180,7 @@ Tiré des blocs après corrections par `evaluations-prealables@2010` (`lpa38/col
 
 Tiré des blocs après corrections par `voies-et-moyens-t1@2006` (`lpa38/collection/vm_t1.py`) lorsqu'aucun tableau `ligne` n'est présent : chaque sous-section « `<Intitulé>` (ligne `XXXX`) » donne un enregistrement `numero: "ligne:XXXX"` (deux pour une double ligne `1705-1706`) avec son `groupe` et les trois montants en M€ de ses parties (`execution` N-2, `revise` N-1, `plf` N). Le contrôle `ordre-lecture` vérifie qu'au moins un tableau récapitulatif est lu.
 
-## 4. Les 15 séries et leurs référentiels (`series/`, `referentiels/entites/`)
+## 4. Les 16 séries et leurs référentiels (`series/`, `referentiels/entites/`)
 
 ### `depenses-fiscales`
 
@@ -295,6 +296,15 @@ Alimentée par le lecteur déclaratif `taxes-affectees` du schéma `montants` (c
 - **Grandeurs et références** : `recette` (`realisation` / `execution` pour N-2, `prevision` / `revise` pour N-1, `prevision` / `plf` pour N), `plafond` (`lfi` pour N-2 et N-1, `plf` pour N), `reversement` (comme `recette`).
 - **Référentiel** : `referentiels/entites/correspondances-taxes-affectees.json` (`ecarts_reconnus` : taxes et bénéficiaires renommés sous le même code, surtout au PLF 2026 ; quatre prévisions éloignées de l'exécution, telles que publiées).
 - **Contrôles** : `aberrant` / `revision-forte` (grandeur par grandeur), `rupture-intitule`.
+
+### `depenses-fiscales-par-revenu`
+
+Alimentée par le lecteur `depenses-fiscales-par-revenu` du schéma `montants` (collection `plf/voies-et-moyens-t2-top-8`, PLF 2022–2027 : classeur « Top 8 » du tome II des Voies et moyens). Six dépenses fiscales de l'impôt sur le revenu (110201, 110203, 110246, 110261, 120401, 130201), années d'incidence budgétaire 2018 à 2025 ; chaque édition redonne les années précédentes.
+
+- **Clés** : `depense-fiscale-revenu:<code de la dépense fiscale>:<tranche>`, tranche `1` à `10` (déciles de revenu fiscal de référence) ou `total` (dimension `tranche` du catalogue).
+- **Grandeurs** : `cout` (M€, valeur exacte du classeur), `beneficiaires` (`foyers`, convertis depuis les milliers), `seuil` (borne inférieure du décile, en €) ; `nature` `realisation`, `reference` `constate`, `exercice` l'année d'incidence budgétaire. Le total de cette répartition n'est pas le chiffrage de la dépense fiscale : il peut exclure une part (l'avance immédiate du crédit d'impôt pour l'emploi à domicile, selon la note de l'onglet).
+- **Référentiel** : `referentiels/entites/correspondances-depenses-fiscales-par-revenu.json` (un écart d'arrondi des foyers en milliers).
+- **Contrôles** : `somme-deciles` (les dix déciles font le total, par tableau), `aberrant` / `revision-forte`, `rupture-intitule`. L'onglet Pinel des PLF 2022 et 2023 dit « en k€ » des bornes en euros : lues en euros, signalé.
 
 ### `cpf`
 
