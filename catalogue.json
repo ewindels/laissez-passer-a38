@@ -70907,6 +70907,1383 @@
       },
       "parseur": "",
       "a_completer": []
+    },
+    {
+      "id": "plf-2026-vm-t2-top-8",
+      "collection": "plf/voies-et-moyens-t2-top-8",
+      "titre": "Évaluation des voies et moyens, tome II : principales dépenses fiscales de l'impôt sur le revenu et leur répartition par décile (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/plf-2026",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/79327",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/vm-t2-top-8.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-vm-t2-tva-toutes-apu",
+      "collection": "plf/voies-et-moyens-t2-tva",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales de TVA pour l'ensemble des administrations publiques (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/plf-2026",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/79324",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/vm-t2-tva-toutes-apu.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-vm-t1-recettes-budget-general",
+      "collection": "plf/voies-et-moyens-t1-tableur",
+      "titre": "Évaluation des voies et moyens, tome I : évolution des recettes du budget général (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/plf-2026",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/80398",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/vm-t1-recettes-budget-general.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-vm-t1-taxes-affectees",
+      "collection": "plf/voies-et-moyens-t1-taxes-affectees",
+      "titre": "Évaluation des voies et moyens, tome I : taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/plf-2026",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/80134",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/vm-t1-taxes-affectees.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/projet-loi-finances-les/plf-2026-jaunes-budgetaires",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/80501",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-jaune-cabinets-effectifs",
+      "collection": "plf/jaune-cabinets-effectifs",
+      "titre": "Personnels affectés dans les cabinets ministériels : effectifs et rémunérations par cabinet (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/projet-loi-finances-les/plf-2026-jaunes-budgetaires",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/80155",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/jaune-cabinets-effectifs.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-jaune-cabinets-historique",
+      "collection": "plf/jaune-cabinets-historique",
+      "titre": "Personnels affectés dans les cabinets ministériels : évolution des effectifs (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/projet-loi-finances-les/plf-2026-jaunes-budgetaires",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/80158",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/jaune-cabinets-historique.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-budget-vert-open-data",
+      "collection": "plf/budget-vert-donnees",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : données ouvertes (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/projet-loi-finances-les/plf-2026-budget-vert-spafte",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/80429",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/budget-vert-open-data.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-budget-vert-consommation",
+      "collection": "plf/budget-vert-consommation",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : fiscalité, données de consommation (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/projet-loi-finances-les/plf-2026-budget-vert-spafte",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/80419",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/budget-vert-consommation.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2026-budget-vert-justification",
+      "collection": "plf/budget-vert-justification",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : justification des cotations des crédits et des taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2026",
+      "emetteur": "gouvernement",
+      "millesime": 2026,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2026/projet-loi-finances-les/plf-2026-budget-vert-spafte",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/81999",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2026/budget-vert-justification.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-vm-t2-top-8",
+      "collection": "plf/voies-et-moyens-t2-top-8",
+      "titre": "Évaluation des voies et moyens, tome II : principales dépenses fiscales de l'impôt sur le revenu et leur répartition par décile (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/73829",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/vm-t2-top-8.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-vm-t2-tva-toutes-apu",
+      "collection": "plf/voies-et-moyens-t2-tva",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales de TVA pour l'ensemble des administrations publiques (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/73826",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/vm-t2-tva-toutes-apu.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-vm-t1-recettes-budget-general",
+      "collection": "plf/voies-et-moyens-t1-tableur",
+      "titre": "Évaluation des voies et moyens, tome I : évolution des recettes du budget général (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/73976",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/vm-t1-recettes-budget-general.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-vm-t1-taxes-affectees",
+      "collection": "plf/voies-et-moyens-t1-taxes-affectees",
+      "titre": "Évaluation des voies et moyens, tome I : taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/73817",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/vm-t1-taxes-affectees.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/76946",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-jaune-cabinets-effectifs",
+      "collection": "plf/jaune-cabinets-effectifs",
+      "titre": "Personnels affectés dans les cabinets ministériels : effectifs et rémunérations par cabinet (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/76892",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/jaune-cabinets-effectifs.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-budget-vert-open-data",
+      "collection": "plf/budget-vert-donnees",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : données ouvertes (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/79059",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/budget-vert-open-data.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-budget-vert-consommation",
+      "collection": "plf/budget-vert-consommation",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : fiscalité, données de consommation (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/79056",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/budget-vert-consommation.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-budget-vert-justification",
+      "collection": "plf/budget-vert-justification",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : justification des cotations des crédits et des taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/77319",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/budget-vert-justification.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2025-plafonds-maquette-performance",
+      "collection": "plf/maquette-performance",
+      "titre": "Projet de plafonds de dépenses : maquette budgétaire et performance (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/plf-2025",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/72278",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2025/plafonds-maquette-performance.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-vm-t2-evolution-depenses-fiscales",
+      "collection": "plf/voies-et-moyens-t2-evolution",
+      "titre": "Évaluation des voies et moyens, tome II : évolution des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/84343",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t2-evolution-depenses-fiscales.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-vm-t2-tva-toutes-apu",
+      "collection": "plf/voies-et-moyens-t2-tva",
+      "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales de TVA pour l'ensemble des administrations publiques (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/84346",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t2-tva-toutes-apu.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-vm-t2-indicateurs-performance",
+      "collection": "plf/voies-et-moyens-t2-indicateurs",
+      "titre": "Évaluation des voies et moyens, tome II : indicateurs de performance des dépenses fiscales (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/84349",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t2-indicateurs-performance.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ],
+      "repere": true
+    },
+    {
+      "id": "plf-2027-vm-t2-top-8",
+      "collection": "plf/voies-et-moyens-t2-top-8",
+      "titre": "Évaluation des voies et moyens, tome II : principales dépenses fiscales de l'impôt sur le revenu et leur répartition par décile (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/84352",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t2-top-8.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-vm-t1-recettes-budget-general",
+      "collection": "plf/voies-et-moyens-t1-tableur",
+      "titre": "Évaluation des voies et moyens, tome I : évolution des recettes du budget général (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/84145",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t1-recettes-budget-general.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-vm-t1-ressources-affectees",
+      "collection": "plf/voies-et-moyens-t1-taxes-affectees",
+      "titre": "Évaluation des voies et moyens, tome I : ressources affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/84148",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/vm-t1-ressources-affectees.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/85357",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-jaune-cabinets-effectifs",
+      "collection": "plf/jaune-cabinets-effectifs",
+      "titre": "Personnels affectés dans les cabinets ministériels : effectifs et rémunérations par cabinet (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/85516",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/jaune-cabinets-effectifs.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-jaune-cabinets-historique",
+      "collection": "plf/jaune-cabinets-historique",
+      "titre": "Personnels affectés dans les cabinets ministériels : évolution des effectifs (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/85513",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/jaune-cabinets-historique.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2027-budget-vert-open-data",
+      "collection": "plf/budget-vert-donnees",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : données ouvertes (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2027",
+      "emetteur": "gouvernement",
+      "millesime": 2027,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2027/PLF2027",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/86783",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2027/budget-vert-open-data.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-vm-t2-top-8",
+      "collection": "plf/voies-et-moyens-t2-top-8",
+      "titre": "Évaluation des voies et moyens, tome II : principales dépenses fiscales de l'impôt sur le revenu et leur répartition par décile (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/63927",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/vm-t2-top-8.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-vm-t1-recettes-budget-general",
+      "collection": "plf/voies-et-moyens-t1-tableur",
+      "titre": "Évaluation des voies et moyens, tome I : évolution des recettes du budget général (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/63921",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/vm-t1-recettes-budget-general.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-vm-t1-taxes-affectees",
+      "collection": "plf/voies-et-moyens-t1-taxes-affectees",
+      "titre": "Évaluation des voies et moyens, tome I : taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/67239",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/vm-t1-taxes-affectees.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/67215",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-jaune-cabinets-effectifs",
+      "collection": "plf/jaune-cabinets-effectifs",
+      "titre": "Personnels affectés dans les cabinets ministériels : effectifs et rémunérations par cabinet (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/67122",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/jaune-cabinets-effectifs.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-jaune-cabinets-historique",
+      "collection": "plf/jaune-cabinets-historique",
+      "titre": "Personnels affectés dans les cabinets ministériels : évolution des effectifs (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/67125",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/jaune-cabinets-historique.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-budget-vert-open-data",
+      "collection": "plf/budget-vert-donnees",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : données ouvertes (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/67221",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/budget-vert-open-data.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-budget-vert-consommation",
+      "collection": "plf/budget-vert-consommation",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : fiscalité, données de consommation (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/71970",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/budget-vert-consommation.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-budget-vert-justification",
+      "collection": "plf/budget-vert-justification",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : justification des cotations des crédits et des taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/67248",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/budget-vert-justification.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-maquette-performance",
+      "collection": "plf/maquette-performance",
+      "titre": "Projet de plafonds de dépenses : maquette budgétaire et performance (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/63710",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/maquette-performance.xls",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2024-resf-tableaux",
+      "collection": "plf/resf-tableur",
+      "titre": "Rapport économique, social et financier : tableaux (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/63945",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2024/resf-tableaux.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2023-vm-t2-top-8",
+      "collection": "plf/voies-et-moyens-t2-top-8",
+      "titre": "Évaluation des voies et moyens, tome II : principales dépenses fiscales de l'impôt sur le revenu et leur répartition par décile (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/58503",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2023/vm-t2-top-8.zip",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2023-vm-t1-recettes-budget-general",
+      "collection": "plf/voies-et-moyens-t1-tableur",
+      "titre": "Évaluation des voies et moyens, tome I : évolution des recettes du budget général (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/59189",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2023/vm-t1-recettes-budget-general.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2023-vm-t1-taxes-affectees",
+      "collection": "plf/voies-et-moyens-t1-taxes-affectees",
+      "titre": "Évaluation des voies et moyens, tome I : taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/49095",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2023/vm-t1-taxes-affectees.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2023-vm-t1-mesures-nouvelles-lois-adoptees",
+      "collection": "plf/voies-et-moyens-t1-mesures-nouvelles",
+      "titre": "Évaluation des voies et moyens, tome I : mesures nouvelles des lois adoptées depuis le dernier projet de loi de finances (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/59186",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2023/vm-t1-mesures-nouvelles-lois-adoptees.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2023-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/58947",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2023/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2023-budget-vert-open-data",
+      "collection": "plf/budget-vert-donnees",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : données ouvertes (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/59195",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2023/budget-vert-open-data.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2023-budget-vert-open-data-complet",
+      "collection": "plf/budget-vert-donnees",
+      "titre": "Rapport sur l'impact environnemental du budget de l'État (budget vert) : données ouvertes, version complète (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/63276",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2023/budget-vert-open-data-complet.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2022-vm-t2-top-8",
+      "collection": "plf/voies-et-moyens-t2-top-8",
+      "titre": "Évaluation des voies et moyens, tome II : principales dépenses fiscales de l'impôt sur le revenu et leur répartition par décile (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2022",
+      "emetteur": "gouvernement",
+      "millesime": 2022,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/38458",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2022/vm-t2-top-8.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2022-vm-t1-taxes-affectees",
+      "collection": "plf/voies-et-moyens-t1-taxes-affectees",
+      "titre": "Évaluation des voies et moyens, tome I : taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2022",
+      "emetteur": "gouvernement",
+      "millesime": 2022,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/38449",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2022/vm-t1-taxes-affectees.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2022-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2022",
+      "emetteur": "gouvernement",
+      "millesime": 2022,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2022/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/38908",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2022/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2021-vm-t1-taxes-affectees",
+      "collection": "plf/voies-et-moyens-t1-taxes-affectees",
+      "titre": "Évaluation des voies et moyens, tome I : taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2021",
+      "emetteur": "gouvernement",
+      "millesime": 2021,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2021/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/12358",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2021/vm-t1-taxes-affectees.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2021-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2021",
+      "emetteur": "gouvernement",
+      "millesime": 2021,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2021/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/12901",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2021/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2020-vm-t1-taxes-affectees",
+      "collection": "plf/voies-et-moyens-t1-taxes-affectees",
+      "titre": "Évaluation des voies et moyens, tome I : taxes affectées (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2020",
+      "emetteur": "gouvernement",
+      "millesime": 2020,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2020/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/5203",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2020/vm-t1-taxes-affectees.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2020-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2020",
+      "emetteur": "gouvernement",
+      "millesime": 2020,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2023-anterieurs/exercice-2020/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/5060",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2020/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plf-2019-jaune-associations-annexe",
+      "collection": "plf/jaune-associations-tableur",
+      "titre": "Effort financier de l'État en faveur des associations : liste des crédits attribués (tableur)",
+      "sous_titre": "Annexe au projet de loi de finances pour 2019",
+      "emetteur": "gouvernement",
+      "millesime": 2019,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2022-anterieurs/exercice-2019/projet-loi-finances-les",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/77229",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plf/2019/jaune-associations-annexe.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plr-2023-donnees-chiffrees",
+      "collection": "plr/donnees-chiffrees",
+      "titre": "Données chiffrées de la loi relative aux résultats de la gestion, sous standard ouvert (zip de CSV)",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires-lois/exercice-2023/projet-loi-relatif-aux-resultats",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/71772",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plr/2023/donnees-ouvertes.zip",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "ignorer": [
+        {
+          "membre": "Balance",
+          "pourquoi": "Balance des comptes de l'État sur une dizaine d'exercices (30 à 585 Mo) : à publier en Parquet, pas en texte."
+        }
+      ],
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plr-2024-donnees-chiffrees",
+      "collection": "plr/donnees-chiffrees",
+      "titre": "Données chiffrées de la loi relative aux résultats de la gestion, sous standard ouvert (zip de CSV)",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2024",
+      "emetteur": "gouvernement",
+      "millesime": 2024,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2024/plrg-2024",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/78647",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plr/2024/donnees-ouvertes.zip",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "ignorer": [
+        {
+          "membre": "Balance",
+          "pourquoi": "Balance des comptes de l'État sur une dizaine d'exercices (30 à 585 Mo) : à publier en Parquet, pas en texte."
+        }
+      ],
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plr-2025-donnees-chiffrees",
+      "collection": "plr/donnees-chiffrees",
+      "titre": "Données chiffrées de la loi relative aux résultats de la gestion, sous standard ouvert (zip de CSV)",
+      "sous_titre": "Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2025",
+      "emetteur": "gouvernement",
+      "millesime": 2025,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.budget.gouv.fr/documentation/documents-budgetaires/exercice-2025/projet-loi-relatif-aux-resultats",
+      "url_source": "https://www.budget.gouv.fr/documentation/fid-download/81931",
+      "recupere_le": "2026-12-15",
+      "fichier_local": "archive/gouvernement/plr/2025/donnees-ouvertes.zip",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "ignorer": [
+        {
+          "membre": "Balance",
+          "pourquoi": "Balance des comptes de l'État sur une dizaine d'exercices (30 à 585 Mo) : à publier en Parquet, pas en texte."
+        }
+      ],
+      "a_completer": [
+        "date_publication"
+      ],
+      "repere": true
     }
   ]
 }

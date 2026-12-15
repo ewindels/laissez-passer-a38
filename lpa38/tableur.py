@@ -1,4 +1,5 @@
-"""Extraction d'un tableur officiel (`.xlsx`, `.xls`) dans le format commun : blocs et tableaux.
+"""Extraction d'un tableur officiel (`.xlsx`, `.xls`, `.csv`, ou `.zip` de CSV) dans le format commun : blocs
+et tableaux.
 
 Un onglet tient lieu de page (`page` = rang de l'onglet, à partir de 1). Chaque onglet donne un titre (son nom),
 des paragraphes (les cellules isolées au-dessus et au-dessous d'un tableau : notes, légendes) et des tableaux.
@@ -13,18 +14,29 @@ la valeur enregistrée est plus précise que l'affichage, `exactes` la garde (`[
 
 Lecture : où s'arrête l'en-tête. Les colonnes « de nombres » sont celles où les nombres (ou les codes faits de
 chiffres) l'emportent sur le texte, mesurées sur le bas de la zone. Une rangée est d'en-tête si elle porte une
-cellule fusionnée, ou du texte dans une colonne de nombres ; le corps commence à la première de deux rangées
-d'au moins deux cellules qui n'en sont pas. Au-dessus de l'en-tête, une rangée d'une seule cellule non
-fusionnée, ou d'une cellule longue, est une note.
+cellule de texte fusionnée sur plusieurs colonnes (une fusion verticale, ou d'un nombre, est une mise en page
+du corps), ou du texte dans une colonne de nombres. Le corps commence à la première de deux rangées d'au moins
+deux cellules qui n'en sont pas (les rangées d'une seule cellule entre elles sont des suites de texte et n'y
+comptent pas). Au-dessus de l'en-tête, une rangée d'une seule cellule (non fusionnée, ou fusionnée sur toute la
+largeur du tableau), ou d'une cellule longue, est une note.
+
+Un CSV est un onglet sans format : le texte d'une cellule est celui du fichier. Un zip de CSV (les « données
+chiffrées » des lois relatives aux résultats) est un classeur dont chaque CSV est un onglet, dans l'ordre du zip ;
+le catalogue peut en écarter (`ignorer` : `[{"membre": <texte du nom>, "pourquoi": …}]`, repris en provenance).
 """
 
+import csv
 import datetime
+import io
 import os
 import re
+import sys
+import zipfile
 
 from .parseur.modele import Cellule
+from .parseur.pipeline import compte
 
-EXTENSIONS = (".xlsx", ".xls")
+EXTENSIONS = (".xlsx", ".xls", ".csv", ".zip")
 MAX_ENTETE = 6        # rangées d'en-tête au plus
 NOTE_LONGUE = 100     # une cellule plus longue n'est pas un en-tête : une note
 ETATS = {"nc", "nd", "ε", "-", "–", "—", "n.c.", "n.d."}
@@ -70,8 +82,10 @@ def afficher(v, fmt):
         return "VRAI" if v else "FAUX"
     if isinstance(v, datetime.datetime):
         return v.date().isoformat() if v.time() == datetime.time() else v.isoformat(sep=" ")
-    if isinstance(v, datetime.date):
+    if isinstance(v, (datetime.date, datetime.time)):
         return v.isoformat()
+    if isinstance(v, datetime.timedelta):
+        return str(v)
     if isinstance(v, str):
         return re.sub(r"[ \t]*\r?\n[ \t]*", " ", v).strip()
     s = _section(fmt)
@@ -122,7 +136,7 @@ class Feuille:
 
 def _lire_xlsx(src):
     import openpyxl
-    wb = openpyxl.load_workbook(src, data_only=True)
+    wb = openpyxl.load_workbook(io.BytesIO(src) if isinstance(src, bytes) else src, data_only=True)
     out = []
     for ws in wb.worksheets:
         cel = {}
@@ -142,7 +156,8 @@ def _lire_xlsx(src):
 
 def _lire_xls(src):
     import xlrd
-    wb = xlrd.open_workbook(src, formatting_info=True)
+    wb = (xlrd.open_workbook(file_contents=src, formatting_info=True) if isinstance(src, bytes)
+          else xlrd.open_workbook(src, formatting_info=True))
     out = []
     for sh in wb.sheets():
         cel = {}
@@ -171,9 +186,60 @@ def _lire_xls(src):
     return out, f"xlrd {xlrd.__version__}"
 
 
-def lire(src):
-    """(onglets, outil) d'un tableur."""
-    return (_lire_xls if src.lower().endswith(".xls") else _lire_xlsx)(src)
+def _feuille_csv(nom, octets):
+    try:
+        texte = octets.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        texte = octets.decode("cp1252")
+    tete = texte.split("\n", 1)[0]
+    sep = ";" if tete.count(";") >= tete.count(",") else ","
+    cel = {}
+    for r, rangee in enumerate(csv.reader(io.StringIO(texte, newline=""), delimiter=sep), 1):
+        for c, v in enumerate(rangee, 1):
+            t = " ".join(v.split())
+            if t:
+                cel[(r, c)] = (t, t)
+    return Feuille(nom, cel, [], {"rangees": [], "colonnes": []})
+
+
+_OUTIL_CSV = f"csv (Python {sys.version_info.major}.{sys.version_info.minor})"
+
+
+def _lire_zip(src, ignorer):
+    """Les onglets des CSV et des classeurs d'un zip, dans son ordre ; les outils employés ; les membres écartés."""
+    out, outils, ignores = [], [], []
+    with zipfile.ZipFile(src) as z:
+        for m in z.namelist():
+            ext = os.path.splitext(m)[1].lower()
+            if ext not in (".csv", ".xlsx", ".xls"):
+                continue
+            regle = next((i for i in ignorer if i["membre"] in m), None)
+            if regle:
+                ignores.append({"membre": m, "pourquoi": regle["pourquoi"]})
+                continue
+            if ext == ".csv":
+                compte("tableur-csv")
+                out.append(_feuille_csv(os.path.splitext(os.path.basename(m))[0], z.read(m)))
+                outil = _OUTIL_CSV
+            else:
+                feuilles, outil = (_lire_xls if ext == ".xls" else _lire_xlsx)(z.read(m))
+                out += feuilles
+            if outil not in outils:
+                outils.append(outil)
+    return out, outils, ignores
+
+
+def lire(src, ignorer=()):
+    """(onglets, outils, membres écartés) d'un tableur."""
+    ext = os.path.splitext(src)[1].lower()
+    if ext == ".zip":
+        return _lire_zip(src, ignorer)
+    if ext == ".csv":
+        compte("tableur-csv")
+        with open(src, "rb") as f:
+            return [_feuille_csv(os.path.splitext(os.path.basename(src))[0], f.read())], [_OUTIL_CSV], []
+    feuilles, outil = (_lire_xls if ext == ".xls" else _lire_xlsx)(src)
+    return feuilles, [outil], []
 
 
 # ---------------------------------------------------------------- découpage d'un onglet
@@ -207,17 +273,19 @@ def decouper(f):
         for r in range(r0, r1 + 1):
             for c in range(c0, c1 + 1):
                 fusionnee[(r, c)] = (r0, c0, r1, c1)
-    rangs_fus = {r for (r, _c) in fusionnee}
+    intitules = [x for x in f.fusions if x[3] > x[1] and _type(par_rangee.get(x[0], {}).get(x[1], "")) == "texte"]
+    compte("tableur-fusion-corps", len(f.fusions) - len(intitules))
+    rangs_fus = {r for r0, _c0, r1, _c1 in intitules for r in range(r0, r1 + 1)}  # un intitulé sur plusieurs colonnes
     out = []
     for zone in _zones(sorted(par_rangee)):
         bas = zone[len(zone) // 5:]
-        compte = {}
+        types = {}
         for r in bas:
             for c, t in par_rangee[r].items():
                 k = _type(t)
                 if k:
-                    compte.setdefault(c, {"nombre": 0, "texte": 0})[k] += 1
-        nombres = {c for c, n in compte.items() if n["nombre"] > n["texte"]}
+                    types.setdefault(c, {"nombre": 0, "texte": 0})[k] += 1
+        nombres = {c for c, n in types.items() if n["nombre"] > n["texte"]}
 
         def entete(r):
             return r in rangs_fus or any(c in nombres and _type(t) == "texte" for c, t in par_rangee[r].items())
@@ -225,20 +293,32 @@ def decouper(f):
         def corps(r):
             return len(par_rangee[r]) >= 2 and not entete(r)
 
-        debut = next((k for k, r in enumerate(zone) if corps(r) and (k + 1 == len(zone) or corps(zone[k + 1]))),
+        def suivante(k):  # la prochaine rangée d'au moins deux cellules (les rangées de suite d'une seule
+            return next((r for r in zone[k + 1:] if len(par_rangee[r]) >= 2), None)  # cellule n'y comptent pas)
+
+        debut = next((k for k, r in enumerate(zone) if corps(r) and (suivante(k) is None or corps(suivante(k)))),
                      None)
         if debut is None:
             out += [("note", r, c, t) for r in zone for c, t in sorted(par_rangee[r].items())]
             continue
+        if debut + 1 < len(zone) and len(par_rangee[zone[debut + 1]]) < 2:
+            compte("tableur-suite-texte")
         haut = debut
+        fin = max(k for k in range(debut, len(zone)) if len(par_rangee[zone[k]]) >= 2)
+        cols = [c for r in zone[debut:fin + 1] for c in par_rangee[r]]
+        largeur = (min(cols), max(cols))
+
+        def titre(r, c):  # une cellule seule, ou fusionnée sur toute la largeur du tableau : un titre
+            fus = fusionnee.get((r, c))
+            return fus is None or (fus[1] <= largeur[0] and fus[3] >= largeur[1])
+
         while haut > 0 and debut - haut < MAX_ENTETE:
             r = zone[haut - 1]
             cel = par_rangee[r]
-            seule = len(cel) == 1 and (r, next(iter(cel))) not in fusionnee
+            seule = len(cel) == 1 and titre(r, next(iter(cel)))
             if seule or max(len(t) for t in cel.values()) > NOTE_LONGUE:
                 break
             haut -= 1
-        fin = max(k for k in range(debut, len(zone)) if len(par_rangee[zone[k]]) >= 2)
         out += [("note", r, c, t) for r in zone[:haut] for c, t in sorted(par_rangee[r].items())]
         out.append(("tableau", zone[haut:debut], zone[debut:fin + 1]))
         out += [("note", r, c, t) for r in zone[fin + 1:] for c, t in sorted(par_rangee[r].items())]
@@ -250,7 +330,8 @@ def decouper(f):
 def _tableau(f, page, entete, corps):
     cel = f.cellules
     rangs = entete + corps
-    cols = sorted({c for (r, c) in cel if r in set(rangs)})
+    dans = set(rangs)
+    cols = sorted({c for (r, c) in cel if r in dans})
     c0, c1 = cols[0], cols[-1]
     largeur = c1 - c0 + 1
     fusion = {(r0, c0_): (r1, c1_) for r0, c0_, r1, c1_ in f.fusions}
@@ -324,11 +405,11 @@ class _Styles:
 def extraire(entry, src):
     """Ce que `build.produire` attend d'une extraction (blocs, couverture, textes par onglet…), et les
     renseignements sur la source pour `document.json`."""
-    feuilles, outil = lire(src)
+    feuilles, outils, ignores = lire(src, entry.get("ignorer") or ())
     blocks, couverture, textes = blocs(feuilles)
     ext = {"blocks": blocks, "records": [], "warnings": [], "coverage": couverture, "page_texts": textes,
            "styles": _Styles(), "offset": 0, "profil_change": None, "lignes": {}}
-    infos = {"pages": len(feuilles), "outils": [outil], "producteur": None, "date": None,
-             "tailles": {}, "onglets": [f.nom for f in feuilles]}
+    infos = {"pages": len(feuilles), "outils": outils, "producteur": None, "date": None,
+             "tailles": {}, "onglets": [f.nom for f in feuilles], "ignores": ignores}
     manque = sum(c["manquants"] for c in couverture)
     return ext, (None, manque, 0), infos

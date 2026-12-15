@@ -9,6 +9,7 @@ section (`debut` pour ce qui précède le premier titre)."""
 import json
 import os
 
+from . import tableur
 from .markdown import apply_marks, entetes_affiches, lignes_affichees, numeric_columns, table_caption
 from .parseur.tableaux import is_group_row
 from .site_commun import STATUTS, esc
@@ -180,7 +181,7 @@ def ecrire(d, meta, blocks, tables, octets, liens, pdf_url, layout):
     <span class="badge badge-{esc(statut)}">{esc(STATUTS.get(statut, statut))}</span>
     <span>{esc(meta.get("sous_titre") or "")}</span>
     <a href="index.html#{esc(par_page[pid][0]["id"])}">Lire avec la page d'origine</a>
-    <a href="{esc(pdf_url)}#page={par_page[pid][0]["page"]}">{"Tableur" if pdf_url.endswith((".xlsx", ".xls")) else "PDF"} archivé</a>
+    <a href="{esc(pdf_url)}#page={par_page[pid][0]["page"]}">{"Tableur" if tableur.est_tableur(pdf_url) else "PDF"} archivé</a>
     <a href="{md}">Markdown</a>
   </p>
   {nav}

@@ -2,7 +2,7 @@
 
 *Ce document décrit les règles métier propres aux collections actuelles du corpus. Le format générique est dans [docs/format.md](format.md).*
 
-## 1. Les 15 collections
+## 1. Les 31 collections
 
 Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 
@@ -21,6 +21,7 @@ Nommées selon la règle de `docs/format.md`, section 2 (`<racine>/<nature>`).
 | `plr/rap-justice` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plr/rap-recherche` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
 | `plr/rap-solidarite` | `pap-rap@2006` | 20 (2006–2025) | — | `credits-par-action`, `indicateurs-performance` | `credits-budgetaires`, `indicateurs-performance` |
+| 16 collections de tableurs de budget.gouv.fr (`plr/donnees-chiffrees`, `plf/voies-et-moyens-t1-tableur`, `plf/voies-et-moyens-t1-taxes-affectees`, `plf/voies-et-moyens-t1-mesures-nouvelles`, `plf/voies-et-moyens-t2-top-8`, `-tva`, `-evolution`, `-indicateurs`, `plf/jaune-associations-tableur`, `plf/jaune-cabinets-effectifs`, `plf/jaune-cabinets-historique`, `plf/budget-vert-donnees`, `-consommation`, `-justification`, `plf/maquette-performance`, `plf/resf-tableur`) | générique (`lpa38/tableur.py`) | 59 (PLF 2019–2027, PLR 2023–2025) | — | — | — |
 | `france-strategie/cnepi` | générique | 1 (2021) | — | — | — |
 | `cpo/divers` | générique | 2 (2024, rapport et rapport particulier n° 1) | — | — | — |
 | `cour-des-comptes/neb-defense` | générique | 4 (2022–2025) | — | — | — |

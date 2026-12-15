@@ -96,7 +96,8 @@ def ecrire_document(infos, src, entry, root, ext, couv_finale, coq, corr_res, re
             "sha256": pdf_sha or depot.sha256(src),
             "octets": os.path.getsize(src),
             "pages": infos["pages"],
-            **({"onglets": infos["onglets"]} if infos.get("onglets") else
+            **({"onglets": infos["onglets"], **({"ignores": infos["ignores"]} if infos.get("ignores") else {})}
+               if infos.get("onglets") else
                {"producteur_pdf": infos["producteur"], "date_pdf": infos["date"]}),
         },
         "reutilisation": entry["reutilisation"],
