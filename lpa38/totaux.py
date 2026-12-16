@@ -289,7 +289,9 @@ def somme(tables, c, j):
     pts = {}
     cells = []
     for t in c["termes"]:
-        p = pts.setdefault(t[0], milliers_points(tables[t[0]]["tableau"]))
+        if t[0] not in pts:
+            pts[t[0]] = milliers_points(tables[t[0]]["tableau"])
+        p = pts[t[0]]
         sign = -1 if t[2:] == ("-",) else 1
         for col in (_etendue(total, j, t[2] == "etendue-large") if t[2:3] in (("etendue",), ("etendue-large",)) else [j]):
             cells.append((cellule(tables, t[0], t[1], col), sign, p))
@@ -311,7 +313,6 @@ def retombe(tables, k, c, j):
     return close(s, tv, n)
 
 
-@points_memorises
 def _uniques(cands, k, i, side_cols):
     """Les candidats (nom, termes, min[, diviseur, colonnes]) en calculs, sans doublon."""
     vus, uniques = set(), []
@@ -325,6 +326,7 @@ def _uniques(cands, k, i, side_cols):
     return uniques
 
 
+@points_memorises
 def calculs(tables, k, exclure_colonne=None):
     """Les calculs du tableau k (dans `tables`, les blocs tableau du document) : un par total et par volet."""
     t = tables[k]["tableau"]
