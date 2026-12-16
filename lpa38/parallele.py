@@ -103,6 +103,11 @@ def construire(fn, jobs, *args, t0=None, legers=()):
     global _ETATS
     t0, results = t0 or time.time(), [None] * len(jobs)
     ECHECS_RESSOURCES.clear()
+    if jobs:
+        # Importé dans un processus forké après pymupdf et numpy, pyarrow y meurt sur macOS
+        # (`objc_initializeAfterForkError` ou erreur de segmentation) : on le charge avant le fork
+        # pour `build.ecrire_registre`.
+        import pyarrow.parquet  # noqa: F401
     _ETATS = multiprocessing.get_context("fork").Array("b", len(jobs), lock=False)
     legers = set(legers)
     for phase, mo in (([k for k in range(len(jobs)) if k not in legers], MO_DOCUMENT),
