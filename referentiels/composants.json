@@ -74,7 +74,9 @@
         "modalite-calcul": {"sens": "chiffrage lu dans les modalités de calcul de la fiche"},
         "secteur-prive-ete": {"sens": "secteur privé, champ des estimations trimestrielles d'emploi (Urssaf, DSN)"},
         "secteur-prive-hors-ete": {"sens": "secteur privé hors champ des estimations trimestrielles d'emploi (Urssaf, DSN)"},
-        "secteur-public": {"sens": "secteur public (employeurs cotisant à l'Urssaf)"}
+        "secteur-public": {"sens": "secteur public (employeurs cotisant à l'Urssaf)"},
+        "secteur-prive-non-agricole": {"sens": "secteur privé hors agriculture, particuliers employeurs et activités extraterritoriales (Dares, enquêtes Acemo-Pipa et Acemo-TPE)"},
+        "branches-marchandes-non-agricoles": {"sens": "branches marchandes non agricoles (Insee, comptes trimestriels)"}
       }},
 
     "grandeur": {"role": "dimension", "type": "string", "sens": "ce que mesure le montant",

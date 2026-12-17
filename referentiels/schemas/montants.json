@@ -1245,16 +1245,23 @@
     {
       "nom": "prime-partage-valeur",
       "domaine": "protection-sociale",
-      "titre": "Prime exceptionnelle de pouvoir d'achat (PEPA), prime Covid et prime de partage de la valeur (PPV) : montants versés et salariés bénéficiaires (open data Urssaf)",
+      "titre": "Prime exceptionnelle de pouvoir d'achat (PEPA), prime Covid et prime de partage de la valeur (PPV) : montants versés et salariés bénéficiaires (Urssaf, Dares, Insee)",
       "collections": [
         "urssaf/primes-exceptionnelles-par-an",
-        "urssaf/ppv-par-an"
+        "urssaf/ppv-par-an",
+        "urssaf/bulletins-ppv",
+        "dares/divers",
+        "insee/divers"
       ],
       "unite": "M€",
-      "description": "Lecteur déclaratif : les jeux de l'open data Urssaf (DSN), une rangée par année (primes exceptionnelles, 2019–2022) ou par champ et par année (PPV, champ large), une colonne par mesure ; on lit le montant des primes déclaré par les établissements (en euros) et le nombre de salariés bénéficiaires.",
+      "description": "Lecteur déclaratif : les jeux de l'open data Urssaf (DSN), une rangée par année (primes exceptionnelles, 2019–2022) ou par champ et par année (PPV, champ large), une colonne par mesure ; les tableurs des bulletins PPV de l'Urssaf Caisse nationale (PPV de l'année écoulée, par champ) ; le tableau 1 du Dares Focus sur la PPV en 2023 (champ Acemo) et le tableau 2 de l'éclairage Insee sur la PPV du second semestre 2022 (branches marchandes non agricoles). On lit le montant des primes déclaré par les établissements (en euros) et le nombre de salariés bénéficiaires ; chaque source garde son périmètre, jamais fusionné avec un autre.",
       "source": [
         "urssaf-2023-primes-exceptionnelles-par-an#p001-t001",
-        "urssaf-2026-ppv-par-an#p001-t001"
+        "urssaf-2026-ppv-par-an#p001-t001",
+        "urssaf-2023-ppv-fin-decembre-2022#p002-t004",
+        "urssaf-2024-ppv-fin-decembre-2023#p004-t001",
+        "dares-2026-focus-ppv-2023#p001-t361",
+        "insee-2023-ndc-mars-eclairage-ppv#p002-t520"
       ],
       "formes": [
         {
@@ -1358,6 +1365,161 @@
               "reference": "constate"
             }
           ]
+        },
+        {
+          "nom": "bulletin-ppv-cadrage",
+          "sens": "Bulletin PPV de l'Urssaf à fin décembre 2022 (onglet « cadrage ») : une rangée par champ, montant de la PPV versée depuis juillet 2022 (en euros, DSN provisoires) ; l'exercice est l'année qui précède le bulletin. La rangée Total n'est pas lue.",
+          "reconnaitre": {
+            "libelles": "^champ\\|montant de la prime ppv\\|en %"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "hors champ des ete",
+              {
+                "perimetre": "secteur-prive-hors-ete",
+                "nom_champ": "Secteur privé (hors champ des ETE)"
+              }
+            ],
+            [
+              "champ des ete",
+              {
+                "perimetre": "secteur-prive-ete",
+                "nom_champ": "Secteur privé (champ des ETE)"
+              }
+            ],
+            [
+              "^secteur public",
+              {
+                "perimetre": "secteur-public",
+                "nom_champ": "Secteur public"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^montant de la prime ppv$",
+              "grandeur": "depense",
+              "unite": "€",
+              "reference": "provisoire",
+              "exercice": "N-1",
+              "prime": "ppv",
+              "nom_prime": "PPV",
+              "nature": "realisation"
+            }
+          ]
+        },
+        {
+          "nom": "bulletin-ppv-source-cadrage",
+          "sens": "Bulletin PPV de l'Urssaf à fin décembre 2023 (onglet « source cadrage 1 ») : une rangée par année et par champ, montant (en euros) et salariés bénéficiaires de la PPV. Seule l'année qui précède le bulletin est lue : la rangée 2022 comprend la Pepa du premier trimestre (« y compris Pepa en 2022 », onglet « cadrage an »).",
+          "reconnaitre": {
+            "libelles": "^annee\\|champ\\|montant prime ppv\\|"
+          },
+          "rangees": "toutes",
+          "ignorer_rangees": "^2022$",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^champ$",
+              "dimension": "perimetre",
+              "brut": "nom_champ",
+              "codes": {
+                "hors champ des ete": "secteur-prive-hors-ete",
+                "champ des ete": "secteur-prive-ete",
+                "^secteur public": "secteur-public"
+              }
+            },
+            {
+              "motif": "^montant prime ppv$",
+              "grandeur": "depense",
+              "unite": "€",
+              "reference": "constate",
+              "exercice": "N-1",
+              "prime": "ppv",
+              "nom_prime": "PPV",
+              "nature": "realisation"
+            },
+            {
+              "motif": "^nombre individus prime ppv$",
+              "grandeur": "beneficiaires",
+              "unite": "salariés",
+              "reference": "constate",
+              "exercice": "N-1",
+              "prime": "ppv",
+              "nom_prime": "PPV",
+              "nature": "realisation"
+            }
+          ]
+        },
+        {
+          "nom": "dares-ppv-taille",
+          "sens": "Dares Focus sur la PPV en 2023, tableau 1 : une rangée par mesure (salariés bénéficiaires en milliers, montant total en millions d'euros brut), une colonne par taille d'entreprise ; on lit l'ensemble des entreprises du secteur privé non agricole (enquêtes Acemo-Pipa, Acemo-TPE et DSN). L'exercice (2023) est trois ans avant l'édition (2026).",
+          "reconnaitre": {
+            "libelles": "^\\|entreprises de moins de 10 salaries\\|entreprises de 10 salaries ou plus\\|ensemble des entreprises$",
+            "rangee": "^nombre de salaries beneficiaires \\(en milliers\\)$"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^nombre de salaries beneficiaires \\(en milliers\\)$",
+              {
+                "grandeur": "beneficiaires",
+                "unite": "milliers"
+              }
+            ],
+            [
+              "^montant total attribue \\(en millions d'euros brut\\)$",
+              {
+                "grandeur": "depense",
+                "unite": "M€"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^ensemble des entreprises$",
+              "grandeur": "beneficiaires",
+              "reference": "constate",
+              "exercice": "N-3",
+              "perimetre": "secteur-prive-non-agricole",
+              "nom_champ": "Secteur privé non agricole (Dares, Acemo)",
+              "prime": "ppv",
+              "nom_prime": "PPV",
+              "nature": "realisation"
+            }
+          ]
+        },
+        {
+          "nom": "insee-ppv-branches",
+          "sens": "Éclairage Insee sur la PPV (Note de conjoncture de mars 2023), tableau 2 : une rangée par branche ; on lit la rangée Ensemble, salariés bénéficiaires de la PPV au second semestre 2022, branches marchandes non agricoles (DSN provisoires). L'exercice est l'année qui précède l'édition.",
+          "reconnaitre": {
+            "libelles": "nombre de salaries benefi ?ciaires de la ppv\\|.*montant moyen percu par salarie"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^ensemble$",
+              {
+                "perimetre": "branches-marchandes-non-agricoles",
+                "nom_champ": "Branches marchandes non agricoles (Insee)"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "nombre de salaries benefi ?ciaires de la ppv$",
+              "grandeur": "beneficiaires",
+              "unite": "salariés",
+              "reference": "provisoire",
+              "exercice": "N-1",
+              "prime": "ppv",
+              "nom_prime": "PPV",
+              "nature": "realisation"
+            }
+          ]
         }
       ],
       "serie": {
@@ -1376,7 +1538,7 @@
           "perimetre"
         ],
         "meta": {
-          "description": "Montant annuel des primes exceptionnelles de pouvoir d'achat (PEPA, 2019–2022), de la prime Covid (2020–2021) et de la prime de partage de la valeur (PPV, depuis 2022) déclaré par les employeurs, et nombre de salariés bénéficiaires, d'après l'open data Urssaf (DSN). Ce n'est pas le coût des exonérations sociales attachées à ces primes.",
+          "description": "Montant annuel des primes exceptionnelles de pouvoir d'achat (PEPA, 2019–2022), de la prime Covid (2020–2021) et de la prime de partage de la valeur (PPV, depuis juillet 2022) déclaré par les employeurs, et nombre de salariés bénéficiaires : open data et bulletins PPV de l'Urssaf (DSN), Dares (enquêtes Acemo) et Insee, chacun sous son périmètre. Ce n'est pas le coût des exonérations sociales attachées à ces primes.",
           "cle": "prime:<pepa|prime-covid|ppv>:<champ>",
           "grandeurs": {
             "depense": "Montant des primes versées (déclaré par les établissements), en millions d'euros",

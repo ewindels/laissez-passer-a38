@@ -117,14 +117,15 @@ def dimensions(idx, i, j):
 
 def resoudre_exercice(spec, annee, doc, col0=None):
     """L'exercice d'une colonne ou d'une ligne : `colonne_0:n` (le n-ième groupe de `colonne_0` dans
-    l'en-tête des libellés), sinon l'année imprimée, sinon N ou N-1 (l'année du document) ; `imprime` : l'année
+    l'en-tête des libellés), sinon l'année imprimée, sinon N ou N-k (`N-1`, `N-3` : k ans avant l'année du document) ; `imprime` : l'année
     imprimée seulement, ou rien."""
     e = spec.get("exercice")
     if e and e.startswith("colonne_0:"):
         return int(col0.group(int(e.split(":")[1]))) if col0 else None
     if annee is not None or e == "imprime":
         return annee
-    return doc["annee"] - 1 if e == "N-1" and doc["annee"] else doc["annee"]
+    recul = re.fullmatch(r"N-(\d)", e or "")
+    return doc["annee"] - int(recul.group(1)) if recul and doc["annee"] else doc["annee"]
 
 
 def _motifs(v):
