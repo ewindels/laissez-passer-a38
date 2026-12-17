@@ -457,7 +457,42 @@ def plage_vue_texte(vues, bloc_id, complet=False):
     return bloc["chapeau"] if est_bornee(vues, bloc_id, complet=complet) and bloc.get("chapeau") else bloc["octets"]
 
 
-def rendre_vue_texte(vues, bloc_id, corps, complet=False):
+def trouver_bloc_parent(blocs_path, bloc_id, vues_blocs=None):
+    """Cherche `bloc_id` dans `blocs.jsonl` et renvoie `(bloc, parent_titre_id)`, où `parent_titre_id` est
+    l'identifiant du dernier titre précédent (présent dans `vues_blocs` si fourni), ou `None` s'il n'y en a
+    aucun avant ce bloc. Renvoie `None` si `bloc_id` est absent de `blocs.jsonl`."""
+    if not blocs_path or not os.path.isfile(blocs_path):
+        return None
+    dernier_titre = None
+    with open(blocs_path, encoding="utf-8") as f:
+        for ligne in f:
+            if '"titre"' not in ligne and bloc_id not in ligne:
+                continue
+            try:
+                b = json.loads(ligne)
+            except json.JSONDecodeError:
+                continue
+            bid = b.get("id")
+            if b.get("type") == "titre" and (vues_blocs is None or bid in vues_blocs):
+                dernier_titre = bid
+            if bid == bloc_id:
+                return b, dernier_titre
+    return None
+
+
+def plage_intro_texte(md_bytes, vues):
+    """Plage `[debut, fin]` dans `texte.md` entre la fin de l'en-tête YAML et la première section."""
+    debut = 0
+    if md_bytes.startswith(b"---\n"):
+        fin_fm = md_bytes.find(b"\n---\n", 4)
+        if fin_fm != -1:
+            debut = fin_fm + 5
+    blocs = vues.get("blocs") or {}
+    fin = min((b["octets"][0] for b in blocs.values()), default=len(md_bytes))
+    return [debut, max(debut, fin)]
+
+
+def rendre_vue_texte(vues, bloc_id, corps, complet=False, ancre=None):
     """Met en forme la réponse Markdown de `texte/<bloc-id>.md` à partir de `texte.vues.json` et de la
     tranche lue dans `texte.md` (`corps`). Même format exactement que `worker/index.js`."""
     bloc = vues["blocs"][bloc_id]
@@ -465,6 +500,11 @@ def rendre_vue_texte(vues, bloc_id, corps, complet=False):
     lignes = [f"# {bloc['titre']}", "", f"Page : p. {bloc['page']}"]
     if bloc.get("fil"):
         lignes.append("Fil d'Ariane : " + " › ".join(bloc["fil"]))
+    if ancre:
+        lignes.append(
+            f"Ancre demandée : `{ancre['id']}` (bloc `{ancre['type']}`, p. {ancre['page']}) "
+            f"→ section `{bloc_id}` (`{base}/texte/{bloc_id}.md`)"
+        )
     lignes.append("")
     if bloc.get("avertissements"):
         for av in bloc["avertissements"]:
@@ -486,3 +526,82 @@ def rendre_vue_texte(vues, bloc_id, corps, complet=False):
             "",
         ]
     return "\n".join(lignes)
+
+
+def rendre_vue_intro(vues, corps, ancre):
+    """Vue Markdown minimale pour un bloc feuille situé avant la première section du document."""
+    lignes = [
+        f"# {vues.get('titre') or ancre['id']}",
+        "",
+        f"Page : p. {ancre['page']}",
+        f"Ancre demandée : `{ancre['id']}` (bloc `{ancre['type']}`, p. {ancre['page']})",
+        "",
+        "---",
+        "",
+    ]
+    if corps_propre := corps.strip("\n"):
+        lignes += [corps_propre, ""]
+    return "\n".join(lignes)
+
+
+def resoudre_sommaire_parent(som_octets, bloc_id, vues=None, blocs_path=None):
+    """Quand `bloc_id` n'a pas son propre morceau dans `sommaire.octets.json` (section feuille, tableau ou
+    bloc feuille de `blocs.jsonl`), renvoie `(section_parente, raison)` où `section_parente` est une clé de
+    `som_octets`, ou `None` si `bloc_id` est introuvable dans le document."""
+    vues_blocs = (vues or {}).get("blocs") or {}
+    parent_de = {}
+    for pid, pinfo in vues_blocs.items():
+        for e in pinfo.get("enfants") or ():
+            parent_de[e[0]] = pid
+
+    def remonter(sec_id):
+        cur, vus = sec_id, set()
+        while cur and cur not in som_octets and cur not in vus:
+            vus.add(cur)
+            cur = parent_de.get(cur)
+        if cur and cur in som_octets:
+            return cur
+        return "racine" if "racine" in som_octets else None
+
+    if bloc_id in vues_blocs:
+        info = vues_blocs[bloc_id]
+        if bloc_id in parent_de:
+            cible = remonter(parent_de[bloc_id])
+            raison = f"section sans sous-section ni tableau, p. {info['page']}"
+        else:
+            deb, fin = info["octets"]
+            englobant, taille_min = None, None
+            for sid, sinfo in vues_blocs.items():
+                if sid == bloc_id:
+                    continue
+                sdeb, sfin = sinfo["octets"]
+                if sdeb <= deb and fin <= sfin and (taille_min is None or (sfin - sdeb) < taille_min):
+                    englobant, taille_min = sid, sfin - sdeb
+            if englobant:
+                cible = remonter(englobant)
+                raison = f"tableau, p. {info['page']}"
+            else:
+                cible = "racine" if "racine" in som_octets else None
+                raison = f"section sans sous-section ni tableau, p. {info['page']}"
+        return (cible, raison) if cible else None
+
+    trouve = trouver_bloc_parent(blocs_path, bloc_id, vues_blocs or None)
+    if not trouve:
+        return None
+    bloc, parent_id = trouve
+    cible = remonter(parent_id) if parent_id else ("racine" if "racine" in som_octets else None)
+    if not cible:
+        return None
+    return cible, f"bloc `{bloc['type']}`, p. {bloc['page']}"
+
+
+def inserer_note_sommaire(corps, bloc_id, raison, resolved_id, url_base):
+    """Insère la note de résolution d'ancre juste après le titre `# ...` d'un morceau de sommaire."""
+    note = (
+        f"_Ancre demandée : `{bloc_id}` ({raison}) → sommaire parent `{resolved_id}` "
+        f"(`{url_base}/sommaire/{resolved_id}.md`). Texte : `{url_base}/texte/{bloc_id}.md`._"
+    )
+    if corps.startswith("# ") and "\n\n" in corps:
+        titre, reste = corps.split("\n\n", 1)
+        return f"{titre}\n\n{note}\n\n{reste}"
+    return f"{note}\n\n{corps}"

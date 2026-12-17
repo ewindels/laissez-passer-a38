@@ -73,6 +73,10 @@ async function servir(request, env) {
       const r = await vueTexte(env.BUCKET, m[0], m[1], url.searchParams, request);
       if (r) return r;
     }
+    if (m[2] === "md" && m[0].endsWith("/sommaire")) {
+      const r = await vueSommaire(env.BUCKET, m[0], m[1], request);
+      if (r) return r;
+    }
     const r = await ligne(env.BUCKET, ...m, request);
     if (r) return r;
   }
@@ -84,12 +88,68 @@ function formatKo(octets) {
   return `${Math.round(octets / 1000).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ")} Ko`;
 }
 
+// Même logique que `lpa38.markdown.trouver_bloc_parent`.
+function trouverBlocParent(blocsText, id, vuesBlocs = null) {
+  let dernierTitre = null;
+  let pos = 0;
+  const len = blocsText.length;
+  while (pos < len) {
+    let fin = blocsText.indexOf("\n", pos);
+    if (fin === -1) fin = len;
+    const ligneStr = blocsText.slice(pos, fin);
+    pos = fin + 1;
+    if (!ligneStr.includes('"titre"') && !ligneStr.includes(id)) continue;
+    let b;
+    try {
+      b = JSON.parse(ligneStr);
+    } catch {
+      continue;
+    }
+    const bid = b?.id;
+    if (b?.type === "titre" && (!vuesBlocs || Object.prototype.hasOwnProperty.call(vuesBlocs, bid))) {
+      dernierTitre = bid;
+    }
+    if (bid === id) return { bloc: b, parentId: dernierTitre };
+  }
+  return null;
+}
+
+function plageIntroTexte(mdBytes, vues) {
+  let debut = 0;
+  if (mdBytes.length >= 4 && mdBytes[0] === 45 && mdBytes[1] === 45 && mdBytes[2] === 45 && mdBytes[3] === 10) {
+    for (let i = 4; i <= mdBytes.length - 5; i++) {
+      if (
+        mdBytes[i] === 10 &&
+        mdBytes[i + 1] === 45 &&
+        mdBytes[i + 2] === 45 &&
+        mdBytes[i + 3] === 45 &&
+        mdBytes[i + 4] === 10
+      ) {
+        debut = i + 5;
+        break;
+      }
+    }
+  }
+  const blocs = vues?.blocs || {};
+  let fin = mdBytes.length;
+  for (const b of Object.values(blocs)) {
+    if (b.octets[0] < fin) fin = b.octets[0];
+  }
+  return [debut, Math.max(debut, fin)];
+}
+
 // Même mise en forme que `lpa38.markdown.rendre_vue_texte`.
-function rendreVueTexte(vues, id, corps, borne) {
+function rendreVueTexte(vues, id, corps, borne, ancre = null) {
   const bloc = vues.blocs[id];
   const base = vues.base || "";
   const lignes = [`# ${bloc.titre}`, "", `Page : p. ${bloc.page}`];
   if (bloc.fil && bloc.fil.length) lignes.push(`Fil d'Ariane : ${bloc.fil.join(" › ")}`);
+  if (ancre) {
+    lignes.push(
+      `Ancre demandée : \`${ancre.id}\` (bloc \`${ancre.type}\`, p. ${ancre.page}) ` +
+        `→ section \`${id}\` (\`${base}/texte/${id}.md\`)`,
+    );
+  }
   lignes.push("");
   if (bloc.avertissements && bloc.avertissements.length) {
     for (const av of bloc.avertissements) lignes.push(`> ${av}`);
@@ -116,14 +176,78 @@ function rendreVueTexte(vues, id, corps, borne) {
   return lignes.join("\n");
 }
 
+function rendreVueIntro(vues, corps, ancre) {
+  const lignes = [
+    `# ${vues.titre || ancre.id}`,
+    "",
+    `Page : p. ${ancre.page}`,
+    `Ancre demandée : \`${ancre.id}\` (bloc \`${ancre.type}\`, p. ${ancre.page})`,
+    "",
+    "---",
+    "",
+  ];
+  const corpsPropre = corps.replace(/^\n+|\n+$/g, "");
+  if (corpsPropre) lignes.push(corpsPropre, "");
+  return lignes.join("\n");
+}
+
+function insererNoteSommaire(corps, id, raison, resolvedId, urlBase) {
+  const note =
+    `_Ancre demandée : \`${id}\` (${raison}) → sommaire parent \`${resolvedId}\` ` +
+    `(\`${urlBase}/sommaire/${resolvedId}.md\`). Texte : \`${urlBase}/texte/${id}.md\`._`;
+  if (corps.startsWith("# ")) {
+    const idx = corps.indexOf("\n\n");
+    if (idx !== -1) {
+      return `${corps.slice(0, idx)}\n\n${note}\n\n${corps.slice(idx + 2)}`;
+    }
+  }
+  return `${note}\n\n${corps}`;
+}
+
+function reponseMarkdown(bytes, etag, request) {
+  const headers = new Headers({
+    "Content-Type": TYPES.md,
+    "Content-Length": String(bytes.byteLength),
+    "Cache-Control": `public, max-age=${CACHE}`,
+    "Access-Control-Allow-Origin": "*",
+    ETag: etag,
+  });
+  if (request.headers.get("If-None-Match") === etag) {
+    return new Response(null, { status: 304, headers });
+  }
+  return new Response(request.method === "HEAD" ? null : bytes, { headers });
+}
+
 // Vue Markdown d'une section ou d'un tableau (`texte/<id>.md[?complet=1]`) avec en-tête minimal et
-// taille bornée pour les sections parentes (> seuil). Renvoie null si `texte.vues.json` n'existe pas.
+// taille bornée pour les sections parentes (> seuil). Si `id` est un bloc feuille de `blocs.jsonl`, résout
+// vers sa section parente (ou l'introduction). Renvoie null si `texte.vues.json` n'existe pas.
 async function vueTexte(bucket, base, id, searchParams, request) {
   const index = await bucket.get(`${base}.vues.json`);
   if (index === null) return null;
   const vues = await index.json();
-  const bloc = vues.blocs?.[id];
-  if (!bloc) return null;
+  let resolvedId = id;
+  let ancre = null;
+  let bloc = vues.blocs?.[id];
+  if (!bloc) {
+    const docBase = base.slice(0, -"/texte".length);
+    const blocsObj = await bucket.get(`${docBase}/blocs.jsonl`);
+    if (blocsObj === null) return null;
+    const trouve = trouverBlocParent(await blocsObj.text(), id, vues.blocs || {});
+    if (!trouve) return null;
+    ancre = { id, type: trouve.bloc.type || "bloc", page: trouve.bloc.page || 1 };
+    if (trouve.parentId === null) {
+      const mdObj = await bucket.get(`${base}.md`);
+      if (mdObj === null) return null;
+      const mdBytes = new Uint8Array(await mdObj.arrayBuffer());
+      const [debut, fin] = plageIntroTexte(mdBytes, vues);
+      const corps = fin > debut ? new TextDecoder("utf-8").decode(mdBytes.subarray(debut, fin)) : "";
+      const bytes = new TextEncoder().encode(rendreVueIntro(vues, corps, ancre));
+      return reponseMarkdown(bytes, `"${mdObj.etag}-${index.etag}-${encodeURIComponent(id)}-intro"`, request);
+    }
+    resolvedId = trouve.parentId;
+    bloc = vues.blocs?.[resolvedId];
+    if (!bloc) return null;
+  }
   const complet = searchParams.get("complet") === "1" || searchParams.get("complet") === "true";
   const seuil = vues.seuil ?? SEUIL_SECTION_BORNE;
   const taille = bloc.octets[1] - bloc.octets[0];
@@ -137,18 +261,104 @@ async function vueTexte(bucket, base, id, searchParams, request) {
     corps = await obj.text();
     corpsEtag = obj.etag;
   }
-  const bytes = new TextEncoder().encode(rendreVueTexte(vues, id, corps, borne));
-  const headers = new Headers({
-    "Content-Type": TYPES.md,
-    "Content-Length": String(bytes.byteLength),
-    "Cache-Control": `public, max-age=${CACHE}`,
-    "Access-Control-Allow-Origin": "*",
-    ETag: `"${corpsEtag}-${index.etag}-${encodeURIComponent(id)}-${borne ? "b" : "c"}"`,
-  });
-  if (request.headers.get("If-None-Match") === headers.get("ETag")) {
-    return new Response(null, { status: 304, headers });
+  const bytes = new TextEncoder().encode(rendreVueTexte(vues, resolvedId, corps, borne, ancre));
+  return reponseMarkdown(
+    bytes,
+    `"${corpsEtag}-${index.etag}-${encodeURIComponent(id)}-${borne ? "b" : "c"}"`,
+    request,
+  );
+}
+
+// Morceau du sommaire (`sommaire/<id>.md`). Si `id` n'a pas son propre morceau (section feuille, tableau
+// ou bloc feuille de `blocs.jsonl`), résout vers le sommaire parent le plus proche.
+async function vueSommaire(bucket, base, id, request) {
+  const idxObj = await bucket.get(`${base}.octets.json`);
+  if (idxObj === null) return null;
+  const somOctets = await idxObj.json();
+  if (somOctets[id]) {
+    const [debut, fin] = somOctets[id];
+    const corps = await bucket.get(`${base}.md`, { range: { offset: debut, length: fin - debut } });
+    if (corps === null) return null;
+    const headers = new Headers({
+      "Content-Type": TYPES.md,
+      "Content-Length": String(fin - debut),
+      "Cache-Control": `public, max-age=${CACHE}`,
+      "Access-Control-Allow-Origin": "*",
+      ETag: `"${corps.etag}-${encodeURIComponent(id)}"`,
+    });
+    if (request.headers.get("If-None-Match") === headers.get("ETag")) {
+      return new Response(null, { status: 304, headers });
+    }
+    return new Response(request.method === "HEAD" ? null : corps.body, { headers });
   }
-  return new Response(request.method === "HEAD" ? null : bytes, { headers });
+
+  const docBase = base.slice(0, -"/sommaire".length);
+  const vuesObj = await bucket.get(`${docBase}/texte.vues.json`);
+  const vues = vuesObj ? await vuesObj.json() : null;
+  const vuesBlocs = vues?.blocs || {};
+  const parentDe = {};
+  for (const [pid, pinfo] of Object.entries(vuesBlocs)) {
+    for (const e of pinfo.enfants || []) parentDe[e[0]] = pid;
+  }
+  const remonter = (secId) => {
+    let cur = secId;
+    const vus = new Set();
+    while (cur && !somOctets[cur] && !vus.has(cur)) {
+      vus.add(cur);
+      cur = parentDe[cur] || null;
+    }
+    if (cur && somOctets[cur]) return cur;
+    return somOctets.racine ? "racine" : null;
+  };
+
+  let resolvedId = null;
+  let raison = null;
+  if (Object.prototype.hasOwnProperty.call(vuesBlocs, id)) {
+    const info = vuesBlocs[id];
+    if (Object.prototype.hasOwnProperty.call(parentDe, id)) {
+      resolvedId = remonter(parentDe[id]);
+      raison = `section sans sous-section ni tableau, p. ${info.page}`;
+    } else {
+      const [deb, fin] = info.octets;
+      let englobant = null;
+      let tailleMin = Infinity;
+      for (const [sid, sinfo] of Object.entries(vuesBlocs)) {
+        if (sid === id) continue;
+        const [sdeb, sfin] = sinfo.octets;
+        if (sdeb <= deb && fin <= sfin && sfin - sdeb < tailleMin) {
+          englobant = sid;
+          tailleMin = sfin - sdeb;
+        }
+      }
+      if (englobant) {
+        resolvedId = remonter(englobant);
+        raison = `tableau, p. ${info.page}`;
+      } else {
+        resolvedId = somOctets.racine ? "racine" : null;
+        raison = `section sans sous-section ni tableau, p. ${info.page}`;
+      }
+    }
+  } else {
+    const blocsObj = await bucket.get(`${docBase}/blocs.jsonl`);
+    if (blocsObj === null) return null;
+    const trouve = trouverBlocParent(await blocsObj.text(), id, Object.keys(vuesBlocs).length ? vuesBlocs : null);
+    if (!trouve) return null;
+    resolvedId = trouve.parentId ? remonter(trouve.parentId) : (somOctets.racine ? "racine" : null);
+    raison = `bloc \`${trouve.bloc.type || "bloc"}\`, p. ${trouve.bloc.page || 1}`;
+  }
+  if (!resolvedId || !somOctets[resolvedId]) return null;
+
+  const [debut, fin] = somOctets[resolvedId];
+  const somObj = await bucket.get(`${base}.md`, { range: { offset: debut, length: fin - debut } });
+  if (somObj === null) return null;
+  const corps = await somObj.text();
+  const urlBase = vues?.base || `/${docBase}`;
+  const bytes = new TextEncoder().encode(insererNoteSommaire(corps, id, raison, resolvedId, urlBase));
+  return reponseMarkdown(
+    bytes,
+    `"${somObj.etag}-${idxObj.etag}-${encodeURIComponent(id)}-${encodeURIComponent(resolvedId)}"`,
+    request,
+  );
 }
 
 // La plage `id` de `<base>.jsonl` (ou `<base>.md`), ou null si `<base>.octets.json` n'existe pas (ce n'est

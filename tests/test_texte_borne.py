@@ -10,6 +10,7 @@ import tempfile
 import threading
 import time
 import unittest
+import urllib.error
 import urllib.request
 from unittest import mock
 
@@ -307,6 +308,125 @@ class TestServirTexteBorne(unittest.TestCase):
             self.assertIn("⚠", llms)
             self.assertNotIn("`brut`", llms)
             self.assertNotIn("`conforme`", llms)
+
+
+class TestResolutionBlocsFeuilles(unittest.TestCase):
+    """Résolution des blocs feuilles et sections feuilles sur `/texte/<id>.md` et `/sommaire/<id>.md` (#105)."""
+
+    def _preparer_doc(self, root):
+        meta = _meta()
+        blocks = [
+            {"id": "p001-y050", "page": 1, "type": "paragraphe", "texte": "Note liminaire avant le premier titre."},
+        ]
+        for b in _blocs_exemple():
+            blocks.append(b)
+            if b["id"] == "p004-y150":
+                blocks.append(
+                    {"id": "p004-y200", "page": 4, "type": "champs",
+                     "champs": [{"libelle": "Référence", "valeur": "CGI art. 787 B"}]}
+                )
+        plages = {}
+        md, sections = markdown.render_markdown(meta, blocks, plages=plages)
+        tableaux = [
+            {"id": "p002-t300", "pages": [2], "nom": "Crédits par titre",
+             "colonnes": ["Titre", "2026"], "lignes": 2, "octets": plages["p002-t300"]}
+        ]
+        base = f"/corpus/{meta['collection']}/{meta['id']}"
+        vues = markdown.vues_texte(base, meta["titre"], md, sections, tableaux)
+        som, som_octets = markdown.sommaires(base, meta["titre"], sections, tableaux)
+        out = os.path.join(root, "corpus", "demo", "demo-2026")
+        os.makedirs(out)
+        with open(os.path.join(out, "blocs.jsonl"), "w") as f:
+            for b in blocks:
+                f.write(json.dumps(b, ensure_ascii=False) + "\n")
+        with open(os.path.join(out, "texte.md"), "w") as f:
+            f.write(md)
+        with open(os.path.join(out, "texte.octets.json"), "w") as f:
+            json.dump({**{s["id"]: s["octets"] for s in sections}, **plages}, f)
+        with open(os.path.join(out, "texte.vues.json"), "w") as f:
+            json.dump(vues, f, ensure_ascii=False)
+        with open(os.path.join(out, "sommaire.md"), "w") as f:
+            f.write(som)
+        with open(os.path.join(out, "sommaire.octets.json"), "w") as f:
+            json.dump(som_octets, f)
+        return base
+
+    def test_texte_et_sommaire_blocs_feuilles_via_http(self):
+        with tempfile.TemporaryDirectory() as root:
+            base = self._preparer_doc(root)
+            with _serveur_local(root) as url_base:
+                # 1. Bloc champs feuille dans une sous-section -> résolu vers la section parente
+                with urllib.request.urlopen(f"{url_base}{base}/texte/p004-y200.md") as r:
+                    self.assertEqual(r.status, 200)
+                    fiche = r.read().decode("utf-8")
+                self.assertTrue(fiche.startswith("# Chapitre B — Indicateurs\n"))
+                self.assertIn("Fil d'Ariane : Document budgétaire 2026 › Partie I — Crédits", fiche)
+                self.assertIn(
+                    f"Ancre demandée : `p004-y200` (bloc `champs`, p. 4) → section `p004-y100` (`{base}/texte/p004-y100.md`)",
+                    fiche,
+                )
+                self.assertIn("CGI art. 787 B", fiche)
+
+                # 2. Bloc paragraphe dans le chapeau d'une grosse section parente -> vue bornée + ?complet=1
+                with urllib.request.urlopen(f"{url_base}{base}/texte/p001-y150.md") as r:
+                    bornee = r.read().decode("utf-8")
+                self.assertIn("# Partie I — Crédits", bornee)
+                self.assertIn("Ancre demandée : `p001-y150` (bloc `paragraphe`, p. 1) → section `p001-y100`", bornee)
+                self.assertIn("Chapeau introductif de la partie I avant les chapitres.", bornee)
+                self.assertIn("## Sous-sections", bornee)
+                with urllib.request.urlopen(f"{url_base}{base}/texte/p001-y150.md?complet=1") as r:
+                    complet = r.read().decode("utf-8")
+                self.assertIn("Analyse détaillée des crédits du programme 107.", complet)
+                self.assertNotIn("## Sous-sections", complet)
+
+                # 3. Bloc feuille avant le premier titre -> vue d'introduction
+                with urllib.request.urlopen(f"{url_base}{base}/texte/p001-y050.md") as r:
+                    intro = r.read().decode("utf-8")
+                self.assertIn("# Document budgétaire 2026", intro)
+                self.assertIn("Ancre demandée : `p001-y050` (bloc `paragraphe`, p. 1)", intro)
+                self.assertIn("Note liminaire avant le premier titre.", intro)
+
+                # 4. Sommaire d'une section feuille (sans sous-section ni tableau) -> sommaire parent
+                with urllib.request.urlopen(f"{url_base}{base}/sommaire/p004-y100.md") as r:
+                    self.assertEqual(r.status, 200)
+                    som_feuille = r.read().decode("utf-8")
+                self.assertTrue(som_feuille.startswith("# Partie I — Crédits\n"))
+                self.assertIn(
+                    f"_Ancre demandée : `p004-y100` (section sans sous-section ni tableau, p. 4) "
+                    f"→ sommaire parent `p001-y100` (`{base}/sommaire/p001-y100.md`). Texte : `{base}/texte/p004-y100.md`._",
+                    som_feuille,
+                )
+                self.assertIn("Chapitre B — Indicateurs", som_feuille)
+
+                # 5. Sommaire d'une section feuille de niveau 1 -> racine
+                with urllib.request.urlopen(f"{url_base}{base}/sommaire/p007-y100.md") as r:
+                    som_niv1 = r.read().decode("utf-8")
+                self.assertTrue(som_niv1.startswith("# Document budgétaire 2026\n"))
+                self.assertIn("→ sommaire parent `racine`", som_niv1)
+
+                # 6. Sommaire d'un tableau -> section contenant le tableau
+                with urllib.request.urlopen(f"{url_base}{base}/sommaire/p002-t300.md") as r:
+                    som_tab = r.read().decode("utf-8")
+                self.assertTrue(som_tab.startswith("# Chapitre A — Programme 107\n"))
+                self.assertIn("`p002-t300` (tableau, p. 2) → sommaire parent `p002-y100`", som_tab)
+
+                # 7. Sommaire d'un bloc feuille dans une section feuille -> remonte au sommaire parent
+                with urllib.request.urlopen(f"{url_base}{base}/sommaire/p004-y200.md") as r:
+                    som_bloc = r.read().decode("utf-8")
+                self.assertTrue(som_bloc.startswith("# Partie I — Crédits\n"))
+                self.assertIn("`p004-y200` (bloc `champs`, p. 4) → sommaire parent `p001-y100`", som_bloc)
+
+                # 8. Requête HEAD sur une ancre résolue
+                req = urllib.request.Request(f"{url_base}{base}/sommaire/p004-y100.md", method="HEAD")
+                with urllib.request.urlopen(req) as r:
+                    self.assertEqual(r.status, 200)
+                    self.assertEqual(int(r.headers.get("Content-Length")), len(som_feuille.encode("utf-8")))
+
+                # 9. Identifiant inexistant -> 404 sur /texte et /sommaire
+                for chemin in (f"{base}/texte/p999-y999.md", f"{base}/sommaire/p999-y999.md"):
+                    with self.assertRaises(urllib.error.HTTPError) as ctx:
+                        urllib.request.urlopen(f"{url_base}{chemin}")
+                    self.assertEqual(ctx.exception.code, 404)
 
 
 if __name__ == "__main__":
