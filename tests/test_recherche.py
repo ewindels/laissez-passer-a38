@@ -286,6 +286,70 @@ class TestRechercheUnitaire(unittest.TestCase):
             self.assertEqual(st, 404)
             self.assertIn("indicateurs-performance", body.decode("utf-8"))
 
+    def test_series_requetes_souples_et_suggestion_index_cles(self):
+        with tempfile.TemporaryDirectory() as root:
+            _creer_fixture(root)
+
+            # 1. Mots vides ignorés + pluriel -> singulier ("impots sur le" + "energies") en ET strict
+            st, _, body = recherche.executer_recherche(
+                root, "serie=recettes-fiscales&q=accise+sur+les+energies&format=json"
+            )
+            self.assertEqual(st, 200)
+            ser = json.loads(body.decode("utf-8"))["series"]
+            self.assertFalse(ser["repli_or"])
+            self.assertEqual([r["cle"] for r in ser["resultats"]], ["recette:accises-energies"])
+            # Petite série (2 clés <= 500) et peu de résultats (1 <= 3) -> suggestion cles/racine.md
+            self.assertEqual(ser["index_cles"], "/series/recettes-fiscales/cles/racine.md")
+            self.assertEqual(ser["nb_cles"], 2)
+
+            # Rendu Markdown inclut la suggestion cles/racine.md
+            st, _, md_body = recherche.executer_recherche(root, "serie=recettes-fiscales&q=accise+sur+les+energies")
+            self.assertEqual(st, 200)
+            self.assertIn("/series/recettes-fiscales/cles/racine.md", md_body.decode("utf-8"))
+
+            # 2. Pluriel en -aux ("generaux" -> "general", "sociales" -> "sociale")
+            st, _, body = recherche.executer_recherche(
+                root, "serie=recettes-fiscales&q=allegement+general+cotisation&format=json"
+            )
+            self.assertEqual(st, 200)
+            ser = json.loads(body.decode("utf-8"))["series"]
+            self.assertFalse(ser["repli_or"])
+            self.assertEqual([r["cle"] for r in ser["resultats"]], ["recette:impot/allegements-generaux"])
+
+            # 3. Repli par radical quand la forme exacte ne correspond pas ("penitentiaire" / "carcerales" / "occuper")
+            st, _, body = recherche.executer_recherche(
+                root, "serie=indicateurs-performance&q=carcerales&format=json"
+            )
+            self.assertEqual(st, 200)
+            ser = json.loads(body.decode("utf-8"))["series"]
+            self.assertEqual([r["cle"] for r in ser["resultats"]], ["ind:p107:taux-occupation"])
+            self.assertEqual(ser["resultats"][0]["ancien_intitule"], "Densité carcérale moyenne")
+
+            st, _, body = recherche.executer_recherche(
+                root, "serie=indicateurs-performance&q=occupant&format=json"
+            )
+            self.assertEqual(st, 200)
+            ser = json.loads(body.decode("utf-8"))["series"]
+            self.assertTrue(ser.get("repli_radical"))
+            self.assertEqual([r["cle"] for r in ser["resultats"]], ["ind:p107:taux-occupation"])
+
+            st, _, md_rad = recherche.executer_recherche(root, "serie=indicateurs-performance&q=occupant")
+            self.assertEqual(st, 200)
+            self.assertIn("correspondance élargie", md_rad.decode("utf-8"))
+
+            # 4. 0 résultat sur une série filtrée -> suggère cles/racine.md + élargissement à toutes les séries
+            st, _, body = recherche.executer_recherche(root, "serie=recettes-fiscales&q=malus&format=json")
+            self.assertEqual(st, 200)
+            ser0 = json.loads(body.decode("utf-8"))["series"]
+            self.assertEqual(ser0["total"], 0)
+            self.assertEqual(ser0["index_cles"], "/series/recettes-fiscales/cles/racine.md")
+
+            st, _, md0 = recherche.executer_recherche(root, "serie=recettes-fiscales&q=malus")
+            self.assertEqual(st, 200)
+            md0_txt = md0.decode("utf-8")
+            self.assertIn("/series/recettes-fiscales/cles/racine.md", md0_txt)
+            self.assertIn("/recherche?type=series&q=malus", md0_txt)
+
     def test_plein_texte_intra_document_vues_et_repli(self):
         with tempfile.TemporaryDirectory() as root:
             _creer_fixture(root)

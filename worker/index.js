@@ -430,8 +430,15 @@ const LIMITE_MAX = 50;
 const MAX_DOCS_COLLECTION_TEXTE = 50;
 const EXTRAITS_PAR_DOC = 3;
 const CONCURRENCE_R2 = 4;
+const SEUIL_PETITE_SERIE = 500;
+const SEUIL_PEU_RESULTATS = 3;
 const PERIMETRES_VALIDES = new Set(["catalogue", "series", "texte", "tout"]);
 const FORMATS_VALIDES = new Set(["md", "json"]);
+const MOTS_VIDES = new Set([
+  "a", "au", "aux", "avec", "ce", "ces", "cette", "d", "dans", "de", "des", "dont", "du",
+  "en", "est", "et", "l", "la", "le", "les", "ou", "par", "pour", "que", "qui", "s",
+  "sa", "sans", "ses", "son", "sont", "sous", "sur", "un", "une",
+]);
 const AIDE_PARAMETRES =
   "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection` ou `annee`).\n" +
   "Exemples : `/recherche?q=allegements+generaux`, `/recherche?serie=indicateurs-performance&q=P157`, " +
@@ -460,24 +467,60 @@ function extraireTermes(requete) {
   return out;
 }
 
-function ftsQuery(termes, operateur = "AND") {
-  if (!termes.length) return "";
-  return termes.map((t) => `${t}*`).join(operateur === "OR" ? " OR " : " ");
+function termesSignificatifs(termes) {
+  const sig = termes.filter((t) => !MOTS_VIDES.has(t));
+  return sig.length ? sig : termes;
 }
 
-function matchAncien(anciensStr, termes) {
+function variantesTerme(t) {
+  const out = [t];
+  if (t.length >= 5 && t.endsWith("aux")) out.push(`${t.slice(0, -3)}al`);
+  else if (t.length >= 5 && t.endsWith("al")) out.push(`${t.slice(0, -2)}aux`);
+  else if (t.length >= 5 && t.endsWith("s") && !/(?:us|as|os|ss)$/.test(t)) out.push(t.slice(0, -1));
+  return out;
+}
+
+function clauseFts(t) {
+  const varsT = variantesTerme(t);
+  return varsT.length === 1 ? `${varsT[0]}*` : `(${varsT.map((v) => `${v}*`).join(" OR ")})`;
+}
+
+function extraireRadicaux(termes) {
+  const vus = new Set();
+  const out = [];
+  for (const t of termesSignificatifs(termes)) {
+    if (t.length >= 7) {
+      const r = t.slice(0, Math.min(6, t.length - 2));
+      if (!vus.has(r)) {
+        vus.add(r);
+        out.push(r);
+      }
+    }
+  }
+  return out;
+}
+
+function ftsQuery(termes, operateur = "AND") {
+  const sig = termesSignificatifs(termes);
+  if (!sig.length) return "";
+  return sig.map(clauseFts).join(operateur === "OR" ? " OR " : " AND ");
+}
+
+function matchAncien(anciensStr, termes, radicaux = []) {
   if (!anciensStr) return null;
+  const sondes = [...termesSignificatifs(termes).flatMap(variantesTerme), ...radicaux];
   for (const a of String(anciensStr).split(" | ")) {
     const an = normaliser(a);
-    if (termes.some((t) => an.includes(t))) return a;
+    if (sondes.some((s) => an.includes(s))) return a;
   }
   return null;
 }
 
 async function execFts(db, sql, params, termes, limite) {
-  const { results: rows } = await db.prepare(sql).bind(ftsQuery(termes, "AND"), ...params, limite).all();
-  if (rows.length || termes.length <= 1) return [rows, false];
-  const { results: rowsOr } = await db.prepare(sql).bind(ftsQuery(termes, "OR"), ...params, limite).all();
+  const sig = termesSignificatifs(termes);
+  const { results: rows } = await db.prepare(sql).bind(ftsQuery(sig, "AND"), ...params, limite).all();
+  if (rows.length || sig.length <= 1) return [rows, false];
+  const { results: rowsOr } = await db.prepare(sql).bind(ftsQuery(sig, "OR"), ...params, limite).all();
   return [rowsOr, rowsOr.length > 0];
 }
 
@@ -520,12 +563,14 @@ async function chercherCatalogueD1(db, termes, { collection = "", annee = null, 
 }
 
 async function chercherSeriesD1(db, termes, { serie = null, limite = LIMITE_DEFAUT } = {}) {
+  let nbCles = null;
   if (serie) {
-    const { results: meta } = await db.prepare("SELECT serie FROM series_meta ORDER BY serie").all();
-    const connues = meta.map((r) => r.serie);
-    if (!connues.includes(serie)) {
-      return [null, [404, `Série inconnue : \`${serie}\` (connues : ${connues.join(", ") || "aucune"}).\n`]];
+    const { results: meta } = await db.prepare("SELECT serie, nb_cles FROM series_meta ORDER BY serie").all();
+    const metaMap = new Map(meta.map((r) => [r.serie, r.nb_cles ?? null]));
+    if (!metaMap.has(serie)) {
+      return [null, [404, `Série inconnue : \`${serie}\` (connues : ${[...metaMap.keys()].join(", ") || "aucune"}).\n`]];
     }
+    nbCles = metaMap.get(serie);
   }
   const whereExtra = serie ? " AND serie = ?" : "";
   const params = serie ? [serie] : [];
@@ -534,19 +579,40 @@ async function chercherSeriesD1(db, termes, { serie = null, limite = LIMITE_DEFA
     `bm25(series_fts, 5.0, 4.0, 2.5, 1.0) AS rank ` +
     `FROM series_fts WHERE series_fts MATCH ?${whereExtra} ` +
     `ORDER BY rank ASC, cle ASC LIMIT ?`;
-  const [rows, repliOr] = await execFts(db, sql, params, termes, limite);
-  const qUsed = ftsQuery(termes, repliOr ? "OR" : "AND");
+  let [rows, repliOr] = await execFts(db, sql, params, termes, limite);
+  let qUsed = ftsQuery(termes, repliOr ? "OR" : "AND");
+  let repliRadical = false;
+  let rads = [];
+  if (!rows.length) {
+    rads = extraireRadicaux(termes);
+    if (rads.length) {
+      const qRad = rads.map((r) => `${r}*`).join(" OR ");
+      const { results: rowsRad } = await db.prepare(sql).bind(qRad, ...params, limite).all();
+      if (rowsRad.length) {
+        rows = rowsRad;
+        qUsed = qRad;
+        repliRadical = true;
+      }
+    }
+  }
   const totRow = await db
     .prepare(`SELECT COUNT(*) AS n FROM series_fts WHERE series_fts MATCH ?${whereExtra}`)
     .bind(qUsed, ...params)
     .first();
+  const total = totRow?.n ?? 0;
   const resultats = rows.map(({ rank, anciens, ...r }) => {
     const item = { ...r, score: Math.round(-rank * 10000) / 10000 };
-    const anc = matchAncien(anciens, termes);
+    const anc = matchAncien(anciens, termes, repliRadical ? rads : []);
     if (anc && normaliser(anc) !== normaliser(r.intitule)) item.ancien_intitule = anc;
     return item;
   });
-  return [{ total: totRow?.n ?? 0, repli_or: repliOr, resultats }, null];
+  const out = { total, repli_or: repliOr, resultats };
+  if (repliRadical) out.repli_radical = true;
+  if (serie && (total === 0 || (total <= SEUIL_PEU_RESULTATS && nbCles !== null && nbCles <= SEUIL_PETITE_SERIE))) {
+    out.index_cles = `/series/${serie}/cles/racine.md`;
+    if (nbCles !== null) out.nb_cles = nbCles;
+  }
+  return [out, null];
 }
 
 async function chercherTexteDocR2(bucket, docMeta, termes, limite) {
@@ -759,7 +825,7 @@ function rendreMarkdownRecherche(res) {
   }
   if (res.series) {
     const ser = res.series;
-    const note = ser.repli_or ? " (repli OR)" : "";
+    const note = ser.repli_or ? " (repli OR)" : ser.repli_radical ? " (correspondance élargie)" : "";
     lignes.push(`## Clés de séries (${ser.resultats.length} / ${ser.total}${note})`, "");
     if (!ser.resultats.length) lignes.push("_Aucune clé de série trouvée._");
     for (const r of ser.resultats) {
@@ -767,6 +833,19 @@ function rendreMarkdownRecherche(res) {
       if (r.editions) infos.push(String(r.editions));
       lignes.push(`- **${r.intitule}** · ${[...infos, `\`${r.lien}\``].join(" · ")}`);
       if (r.ancien_intitule) lignes.push(`  _ancien intitulé : ${r.ancien_intitule}_`);
+    }
+    if (ser.index_cles) {
+      const nb = ser.nb_cles != null ? ` (${ser.nb_cles} clés)` : "";
+      if (ser.total === 0) {
+        const qEnc = encodeURIComponent(q).replace(/%20/g, "+");
+        lignes.push(
+          "",
+          `_Parcourir toutes les clés${nb} : \`${ser.index_cles}\` · ` +
+            `ou chercher dans toutes les séries : \`/recherche?type=series&q=${qEnc}\`._`,
+        );
+      } else {
+        lignes.push("", `_Index complet de la série${nb} : \`${ser.index_cles}\`._`);
+      }
     }
     lignes.push("");
   }

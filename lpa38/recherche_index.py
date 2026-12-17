@@ -12,10 +12,17 @@ import os
 import re
 import sqlite3
 import time
+import unicodedata
 import urllib.parse
 
 INDEX_REL = os.path.join(".cache", "recherche.sqlite")
 _CLES_ED_RE = re.compile(r"`([^`]+)`\s*·\s*(\d{4}(?:–\d{4})?)")
+MOT_RE = re.compile(r"[a-z0-9]+")
+_MOTS_VIDES = frozenset({
+    "a", "au", "aux", "avec", "ce", "ces", "cette", "d", "dans", "de", "des", "dont", "du",
+    "en", "est", "et", "l", "la", "le", "les", "ou", "par", "pour", "que", "qui", "s",
+    "sa", "sans", "ses", "son", "sont", "sous", "sur", "un", "une",
+})
 
 SCHEMA_SQL = """
 DROP TABLE IF EXISTS catalogue_fts;
@@ -55,6 +62,70 @@ CREATE VIRTUAL TABLE texte_fts USING fts5(
   tokenize='unicode61 remove_diacritics 2', detail=none
 );
 """
+
+
+def normaliser(texte):
+    """Normalise en minuscules sans accents ni ligatures œ/æ (`NFKD`)."""
+    if not texte:
+        return ""
+    s = "".join(c for c in unicodedata.normalize("NFKD", str(texte)) if unicodedata.category(c) != "Mn")
+    return s.replace("œ", "oe").replace("Œ", "oe").replace("æ", "ae").replace("Æ", "ae").lower()
+
+
+def extraire_termes(requete):
+    """Découpe une requête en termes alphanumériques normalisés, dédupliqués dans l'ordre."""
+    vus, out = set(), []
+    for m in MOT_RE.finditer(normaliser(requete)):
+        t = m.group(0)
+        if t not in vus:
+            vus.add(t)
+            out.append(t)
+    return out
+
+
+def termes_significatifs(termes):
+    """Retire les mots vides français s'il reste au moins un terme significatif."""
+    sig = [t for t in termes if t not in _MOTS_VIDES]
+    return sig or termes
+
+
+def variantes_terme(t):
+    """Variantes morphologiques simples (singulier/pluriel français) pour élargir FTS5."""
+    out = [t]
+    if len(t) >= 5 and t.endswith("aux"):
+        out.append(t[:-3] + "al")
+    elif len(t) >= 5 and t.endswith("al"):
+        out.append(t[:-2] + "aux")
+    elif len(t) >= 5 and t.endswith("s") and not t.endswith(("us", "as", "os", "ss")):
+        out.append(t[:-1])
+    return out
+
+
+def _clause_fts(t):
+    vars_t = variantes_terme(t)
+    if len(vars_t) == 1:
+        return f"{vars_t[0]}*"
+    return "(" + " OR ".join(f"{v}*" for v in vars_t) + ")"
+
+
+def radicaux(termes):
+    """Radicaux (5–6 caractères) pour repli élargi sur les séries quand la requête exacte ne rend rien."""
+    vus, out = set(), []
+    for t in termes_significatifs(termes):
+        if len(t) >= 7:
+            r = t[:min(6, len(t) - 2)]
+            if r not in vus:
+                vus.add(r)
+                out.append(r)
+    return out
+
+
+def fts_query(termes, operateur="AND"):
+    """Requête FTS5 sécurisée à partir de termes `[a-z0-9]+` (préfixe `*`, variantes simples, ET ou OR)."""
+    sig = termes_significatifs(termes)
+    if not sig:
+        return ""
+    return (" OR " if operateur == "OR" else " AND ").join(_clause_fts(t) for t in sig)
 
 
 def lire_json(path):

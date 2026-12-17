@@ -9,17 +9,19 @@ import json
 import os
 import re
 import sqlite3
-import unicodedata
 import urllib.parse
 
-from .recherche_index import INDEX_REL, SCHEMA_SQL, exporter_d1, indexer, lire_json, resoudre  # noqa: F401
+from .recherche_index import (  # noqa: F401
+    INDEX_REL, MOT_RE, SCHEMA_SQL, exporter_d1, extraire_termes, fts_query, indexer,
+    lire_json, normaliser, radicaux, resoudre, termes_significatifs, variantes_terme,
+)
 
 LIMITE_DEFAUT, LIMITE_MAX = 10, 50
 MAX_DOCS_COLLECTION_TEXTE, EXTRAITS_PAR_DOC = 50, 3
+SEUIL_PETITE_SERIE, SEUIL_PEU_RESULTATS = 500, 3
 PERIMETRES_VALIDES = frozenset({"catalogue", "series", "texte", "tout"})
 FORMATS_VALIDES = frozenset({"md", "json"})
 
-_MOT_RE = re.compile(r"[a-z0-9]+")
 _PAGE_ID_RE = re.compile(r"^p(\d{3})-")
 _AIDE_PARAMETRES = (
     "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection` ou `annee`).\n"
@@ -27,32 +29,6 @@ _AIDE_PARAMETRES = (
     "`/recherche?doc=<doc-id>&q=...`, `/recherche?collection=<col>&type=texte&q=...`, `/recherche?type=texte&q=...`, "
     "`&type=catalogue|series|texte|tout`, `&limite=10`, `&format=json`.\n"
 )
-
-
-def normaliser(texte):
-    """Normalise en minuscules sans accents ni ligatures œ/æ (`NFKD`)."""
-    if not texte:
-        return ""
-    s = "".join(c for c in unicodedata.normalize("NFKD", str(texte)) if unicodedata.category(c) != "Mn")
-    return s.replace("œ", "oe").replace("Œ", "oe").replace("æ", "ae").replace("Æ", "ae").lower()
-
-
-def extraire_termes(requete):
-    """Découpe une requête en termes alphanumériques normalisés, dédupliqués dans l'ordre."""
-    vus, out = set(), []
-    for m in _MOT_RE.finditer(normaliser(requete)):
-        t = m.group(0)
-        if t not in vus:
-            vus.add(t)
-            out.append(t)
-    return out
-
-
-def _fts_query(termes, operateur="AND"):
-    """Requête FTS5 sécurisée à partir de termes `[a-z0-9]+` (préfixe `*`, ET strict ou repli OR)."""
-    if not termes:
-        return ""
-    return (" OR " if operateur == "OR" else " ").join(f"{t}*" for t in termes)
 
 
 def _lire_tranches_texte(doc_dir):
@@ -147,7 +123,7 @@ def _chercher_texte_doc(root, ref, doc_id, doc_meta, termes, limite):
         nt, nc = normaliser(sec_titre), normaliser(corps)
         if not any(t in nt or t in nc for t in termes):
             continue
-        mots_t, mots_c = set(_MOT_RE.findall(nt)), set(_MOT_RE.findall(nc))
+        mots_t, mots_c = set(MOT_RE.findall(nt)), set(MOT_RE.findall(nc))
         trouves, score = set(), 0.0
         for t in termes:
             if t in mots_t or any(m.startswith(t) for m in mots_t):
@@ -190,19 +166,21 @@ def _ouvrir_index(root, ref=None):
 
 
 def _exec_fts(conn, sql, params, termes, limite):
-    rows = conn.execute(sql, (_fts_query(termes, "AND"), *params, limite)).fetchall()
-    if rows or len(termes) <= 1:
+    sig = termes_significatifs(termes)
+    rows = conn.execute(sql, (fts_query(sig, "AND"), *params, limite)).fetchall()
+    if rows or len(sig) <= 1:
         return rows, False
-    rows_or = conn.execute(sql, (_fts_query(termes, "OR"), *params, limite)).fetchall()
+    rows_or = conn.execute(sql, (fts_query(sig, "OR"), *params, limite)).fetchall()
     return rows_or, bool(rows_or)
 
 
-def _match_ancien(anciens_str, termes):
+def _match_ancien(anciens_str, termes, rads=()):
     if not anciens_str:
         return None
+    sondes = [v for t in termes_significatifs(termes) for v in variantes_terme(t)] + list(rads)
     for a in anciens_str.split(" | "):
         an = normaliser(a)
-        if any(t in an for t in termes):
+        if any(s in an for s in sondes):
             return a
     return None
 
@@ -233,7 +211,7 @@ def chercher_catalogue(conn, termes, collection="", annee=None, limite=LIMITE_DE
            f"FROM catalogue_fts WHERE catalogue_fts MATCH ?{where_extra} "
            f"ORDER BY rank ASC, COALESCE(millesime, 0) DESC LIMIT ?")
     rows, repli_or = _exec_fts(conn, sql, params, termes, limite)
-    q_used = _fts_query(termes, "OR" if repli_or else "AND")
+    q_used = fts_query(termes, "OR" if repli_or else "AND")
     total = conn.execute(f"SELECT COUNT(*) FROM catalogue_fts WHERE catalogue_fts MATCH ?{where_extra}",
                          (q_used, *params)).fetchone()[0]
     res = [
@@ -245,10 +223,13 @@ def chercher_catalogue(conn, termes, collection="", annee=None, limite=LIMITE_DE
 
 
 def chercher_series(conn, termes, serie=None, limite=LIMITE_DEFAUT):
+    nb_cles = None
     if serie:
-        connues = [r[0] for r in conn.execute("SELECT serie FROM series_meta ORDER BY serie").fetchall()]
-        if serie not in connues:
-            return None, (404, f"Série inconnue : `{serie}` (connues : {', '.join(connues) or 'aucune'}).\n")
+        meta = conn.execute("SELECT serie, nb_cles FROM series_meta ORDER BY serie").fetchall()
+        meta_map = {r["serie"]: r["nb_cles"] for r in meta}
+        if serie not in meta_map:
+            return None, (404, f"Série inconnue : `{serie}` (connues : {', '.join(meta_map) or 'aucune'}).\n")
+        nb_cles = meta_map[serie]
     where_extra = " AND serie = ?" if serie else ""
     params = [serie] if serie else []
     sql = (f"SELECT cle, intitule, anciens, serie, editions, lien, "
@@ -256,17 +237,32 @@ def chercher_series(conn, termes, serie=None, limite=LIMITE_DEFAUT):
            f"FROM series_fts WHERE series_fts MATCH ?{where_extra} "
            f"ORDER BY rank ASC, cle ASC LIMIT ?")
     rows, repli_or = _exec_fts(conn, sql, params, termes, limite)
-    q_used = _fts_query(termes, "OR" if repli_or else "AND")
+    q_used = fts_query(termes, "OR" if repli_or else "AND")
+    repli_radical, rads = False, []
+    if not rows:
+        rads = radicaux(termes)
+        if rads:
+            q_rad = " OR ".join(f"{r}*" for r in rads)
+            rows_rad = conn.execute(sql, (q_rad, *params, limite)).fetchall()
+            if rows_rad:
+                rows, q_used, repli_radical = rows_rad, q_rad, True
     total = conn.execute(f"SELECT COUNT(*) FROM series_fts WHERE series_fts MATCH ?{where_extra}",
                          (q_used, *params)).fetchone()[0]
     res = []
     for r in rows:
         item = {k: r[k] for k in ("serie", "cle", "intitule", "editions", "lien")}
         item["score"] = round(-r["rank"], 4)
-        if (anc := _match_ancien(r["anciens"], termes)) and normaliser(anc) != normaliser(r["intitule"]):
+        if (anc := _match_ancien(r["anciens"], termes, rads if repli_radical else ())) and normaliser(anc) != normaliser(r["intitule"]):
             item["ancien_intitule"] = anc
         res.append(item)
-    return {"total": total, "repli_or": repli_or, "resultats": res}, None
+    out = {"total": total, "repli_or": repli_or, "resultats": res}
+    if repli_radical:
+        out["repli_radical"] = True
+    if serie and (total == 0 or (total <= SEUIL_PEU_RESULTATS and nb_cles is not None and nb_cles <= SEUIL_PETITE_SERIE)):
+        out["index_cles"] = f"/series/{serie}/cles/racine.md"
+        if nb_cles is not None:
+            out["nb_cles"] = nb_cles
+    return out, None
 
 
 def _chercher_texte_collection(conn, root, ref, collection, annee, termes, limite):
@@ -337,7 +333,7 @@ def chercher_texte(conn, termes, doc_id="", collection="", annee=None, limite=LI
            f"WHERE texte_fts MATCH ?{where_extra} "
            f"ORDER BY rank ASC, t.page ASC, t.bloc_id ASC LIMIT ?")
     rows, repli_or = _exec_fts(conn, sql, params, termes, limite)
-    q_used = _fts_query(termes, "OR" if repli_or else "AND")
+    q_used = fts_query(termes, "OR" if repli_or else "AND")
     total = conn.execute(
         f"SELECT COUNT(*) FROM texte_fts t JOIN docs_meta d ON d.doc_num = t.doc_num "
         f"WHERE texte_fts MATCH ?{where_extra}", (q_used, *params),
@@ -408,7 +404,7 @@ def rendre_markdown(res):
         lignes.append("")
     if "series" in res:
         ser = res["series"]
-        note = " (repli OR)" if ser["repli_or"] else ""
+        note = " (repli OR)" if ser["repli_or"] else (" (correspondance élargie)" if ser.get("repli_radical") else "")
         lignes += [f"## Clés de séries ({len(ser['resultats'])} / {ser['total']}{note})", ""]
         if not ser["resultats"]:
             lignes.append("_Aucune clé de série trouvée._")
@@ -419,6 +415,17 @@ def rendre_markdown(res):
             lignes.append(f"- **{r['intitule']}** · " + " · ".join(infos + [f"`{r['lien']}`"]))
             if r.get("ancien_intitule"):
                 lignes.append(f"  _ancien intitulé : {r['ancien_intitule']}_")
+        if ser.get("index_cles"):
+            nb = f" ({ser['nb_cles']} clés)" if ser.get("nb_cles") is not None else ""
+            if ser["total"] == 0:
+                q_enc = urllib.parse.quote_plus(q)
+                lignes += [
+                    "",
+                    f"_Parcourir toutes les clés{nb} : `{ser['index_cles']}` · "
+                    f"ou chercher dans toutes les séries : `/recherche?type=series&q={q_enc}`._",
+                ]
+            else:
+                lignes += ["", f"_Index complet de la série{nb} : `{ser['index_cles']}`._"]
         lignes.append("")
     return "\n".join(lignes).rstrip() + "\n"
 
