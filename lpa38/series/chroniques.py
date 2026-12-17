@@ -116,7 +116,7 @@ class Flux:
         if "cles" in self.spec:
             return self.cles.get((dims["grandeur"], dims.get("perimetre")))
         s = slug(dims.get("libelle") or "")
-        if not s:
+        if not s and "{slug}" in self.spec["cle"]:
             return None
         col = (ed or {}).get("collection", "")
         modele = self.spec.get("intitule") or ""

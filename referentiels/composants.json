@@ -71,7 +71,10 @@
         "actifs-occupes": {"sens": "actifs occupés (salariés et autres)"},
         "origine": {"sens": "origine d'une recette (par type de produit ou d'amende)"},
         "affectation": {"sens": "affectation d'une recette (par bénéficiaire ou programme)"},
-        "modalite-calcul": {"sens": "chiffrage lu dans les modalités de calcul de la fiche"}
+        "modalite-calcul": {"sens": "chiffrage lu dans les modalités de calcul de la fiche"},
+        "secteur-prive-ete": {"sens": "secteur privé, champ des estimations trimestrielles d'emploi (Urssaf, DSN)"},
+        "secteur-prive-hors-ete": {"sens": "secteur privé hors champ des estimations trimestrielles d'emploi (Urssaf, DSN)"},
+        "secteur-public": {"sens": "secteur public (employeurs cotisant à l'Urssaf)"}
       }},
 
     "grandeur": {"role": "dimension", "type": "string", "sens": "ce que mesure le montant",
@@ -140,6 +143,7 @@
         "€": {"sens": "euros"}, "k€": {"sens": "milliers d'euros"}, "M€": {"sens": "millions d'euros"}, "Md€": {"sens": "milliards d'euros"},
         "ETPT": {"sens": "équivalents temps plein travaillés"}, "ETP": {"sens": "équivalents temps plein"},
         "entrées": {"sens": "nombre d'entrées"}, "mesures": {"sens": "nombre de mesures"}, "foyers": {"sens": "nombre de foyers fiscaux"},
+        "salariés": {"sens": "nombre de salariés"},
         "%": {"sens": "pourcentage"}
       }},
     "etat": {"role": "attribut", "type": "string", "sens": "ce que dit la cellule quand elle n'imprime pas un nombre",

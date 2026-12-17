@@ -284,8 +284,10 @@ def _annees_provisoires(blocks, idx, motif="provisoire"):
 def _texte(spec, r, j):
     """La cellule (j) d'une colonne de texte : sous le nom de sa `dimension`, le texte imprimé, ou le code que
     lui donne le premier motif de `codes` qu'il imprime (`{"(\\d{3})$": "P\\1"}`) ; sous `brut`, le texte
-    imprimé."""
+    imprimé. Une colonne `exercice` (l'année de chaque rangée, dans un tableur) donne l'année en entier."""
     texte = (r[j] if j < len(r) else "").strip()
+    if spec["dimension"] == "exercice":
+        return {"exercice": int(m.group(1)) if (m := ANNEE.search(texte)) else None}
     out = {spec["dimension"]: texte}
     for motif, code in (spec.get("codes") or {}).items():
         if m := re.search(motif, norm(texte)):

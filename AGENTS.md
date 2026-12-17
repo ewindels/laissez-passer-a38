@@ -9,7 +9,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | Document | Rôle |
 | --- | --- |
 | `docs/format.md` | Le format générique : identifiants, blocs, tableaux, observations, contrôles, corrections, signalements. |
-| `docs/collections.md` | Les règles métier des 31 collections, 10 schémas de famille, 3 types d'enregistrements et 16 séries. |
+| `docs/collections.md` | Les règles métier des 31 collections, 10 schémas de famille, 3 types d'enregistrements et 17 séries. |
 | `docs/parseur.md` | La carte du parseur : quelle fonction gère quoi. À lire avant de modifier `lpa38/`. |
 | `docs/projet.md` | Ce qui reste à faire : chantiers à venir, rien qui existe déjà dans le code. |
 | `worker/README.md` | Le Worker Cloudflare R2 (routage des `.jsonl` par index d'octets et déploiement). |
@@ -22,7 +22,7 @@ Laissez-passer A38 récupère des documents publics français (PDF), les met dan
 | `referentiels/schemas/` | Les 10 schémas de famille déclaratifs (JSON) appliqués aux tableaux lors du build (ciblés par `parseurs` ou `collections` ; `montants` couvre plusieurs thèmes par ses `lecteurs`, chacun avec son `domaine`). Un schéma par structure, pas par thème. Toute série alimentée par des tableaux passe par un schéma de famille (étiquetage `famille` + `.parquet`), jamais par une lecture directe de tableaux bruts dans `lpa38/series/`. |
 | `referentiels/composants.json` | Le catalogue des composants : chaque dimension (grandeur, nature, référence, unité, état, périmètre…) définie une fois, avec ses codes. Schémas et séries n'emploient que ses codes (`code-inconnu`). |
 | `referentiels/entites/` | Les 6 référentiels écrits à la main (nomenclature budgétaire, renommages, renumérotations, écarts reconnus). |
-| `series/<serie>/` | Les 16 séries suivies d'une édition à l'autre, recalculées par `lpa38 series`. |
+| `series/<serie>/` | Les 17 séries suivies d'une édition à l'autre, recalculées par `lpa38 series`. |
 | `signalements/<doc-id>.jsonl` | Ce qu'aucun autre fichier ne garde : `defaut`, `source` (ou écart reconnu), `question`. `lpa38 signalements` les regroupe. |
 
 > **Démarrage économe :** pour traiter un document ou une ou plusieurs collections, lis d'abord **uniquement** `.claude/skills/nouveau-document/SKILL.md`. Il dit quand lire quoi.

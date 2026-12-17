@@ -1241,6 +1241,152 @@
           }
         }
       }
+    },
+    {
+      "nom": "prime-partage-valeur",
+      "domaine": "protection-sociale",
+      "titre": "Prime exceptionnelle de pouvoir d'achat (PEPA), prime Covid et prime de partage de la valeur (PPV) : montants versés et salariés bénéficiaires (open data Urssaf)",
+      "collections": [
+        "urssaf/primes-exceptionnelles-par-an",
+        "urssaf/ppv-par-an"
+      ],
+      "unite": "M€",
+      "description": "Lecteur déclaratif : les jeux de l'open data Urssaf (DSN), une rangée par année (primes exceptionnelles, 2019–2022) ou par champ et par année (PPV, champ large), une colonne par mesure ; on lit le montant des primes déclaré par les établissements (en euros) et le nombre de salariés bénéficiaires.",
+      "source": [
+        "urssaf-2023-primes-exceptionnelles-par-an#p001-t001",
+        "urssaf-2026-ppv-par-an#p001-t001"
+      ],
+      "formes": [
+        {
+          "nom": "primes-exceptionnelles-par-an",
+          "sens": "Une rangée par année : montants (en euros), établissements et salariés bénéficiaires de la PEPA et de la prime Covid, secteur privé (champ des ETE).",
+          "reconnaitre": {
+            "libelles": "^annee\\|montant_prime_pepa\\|"
+          },
+          "rangees": "toutes",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^annee$",
+              "dimension": "exercice"
+            },
+            {
+              "motif": "^montant_prime_pepa$",
+              "grandeur": "depense",
+              "prime": "pepa",
+              "nom_prime": "PEPA",
+              "unite": "€",
+              "nature": "realisation",
+              "reference": "constate",
+              "perimetre": "secteur-prive-ete",
+              "nom_champ": "Secteur privé (champ des ETE)"
+            },
+            {
+              "motif": "^montant_prime_covid$",
+              "grandeur": "depense",
+              "prime": "prime-covid",
+              "nom_prime": "prime Covid",
+              "unite": "€",
+              "nature": "realisation",
+              "reference": "constate",
+              "perimetre": "secteur-prive-ete",
+              "nom_champ": "Secteur privé (champ des ETE)"
+            },
+            {
+              "motif": "^nombre_individus_prime_pepa$",
+              "grandeur": "beneficiaires",
+              "prime": "pepa",
+              "nom_prime": "PEPA",
+              "unite": "salariés",
+              "nature": "realisation",
+              "reference": "constate",
+              "perimetre": "secteur-prive-ete",
+              "nom_champ": "Secteur privé (champ des ETE)"
+            },
+            {
+              "motif": "^nombre_individus_prime_covid$",
+              "grandeur": "beneficiaires",
+              "prime": "prime-covid",
+              "nom_prime": "prime Covid",
+              "unite": "salariés",
+              "nature": "realisation",
+              "reference": "constate",
+              "perimetre": "secteur-prive-ete",
+              "nom_champ": "Secteur privé (champ des ETE)"
+            }
+          ]
+        },
+        {
+          "nom": "ppv-par-an-champ",
+          "sens": "Une rangée par champ (secteur privé dans ou hors champ des ETE, secteur public) et par année : établissements, salariés bénéficiaires et montant de la PPV (en euros).",
+          "reconnaitre": {
+            "libelles": "^champ\\|annee\\|.*montant_prime_ppv"
+          },
+          "rangees": "toutes",
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^champ$",
+              "dimension": "perimetre",
+              "brut": "nom_champ",
+              "codes": {
+                "hors champ des ete": "secteur-prive-hors-ete",
+                "champ des ete": "secteur-prive-ete",
+                "^secteur public": "secteur-public"
+              }
+            },
+            {
+              "motif": "^annee$",
+              "dimension": "exercice"
+            },
+            {
+              "motif": "^montant_prime_ppv$",
+              "grandeur": "depense",
+              "prime": "ppv",
+              "nom_prime": "PPV",
+              "unite": "€",
+              "nature": "realisation",
+              "reference": "constate"
+            },
+            {
+              "motif": "^nombre_individus_prime_ppv$",
+              "grandeur": "beneficiaires",
+              "prime": "ppv",
+              "nom_prime": "PPV",
+              "unite": "salariés",
+              "nature": "realisation",
+              "reference": "constate"
+            }
+          ]
+        }
+      ],
+      "serie": {
+        "cle": "prime:{prime}:{perimetre}",
+        "intitule": "{nom_prime}, {nom_champ}",
+        "unites": {
+          "depense": "M€",
+          "beneficiaires": "salariés"
+        },
+        "attributs": {
+          "prime": "prime",
+          "perimetre": "perimetre"
+        },
+        "resume": [
+          "grandeur",
+          "perimetre"
+        ],
+        "meta": {
+          "description": "Montant annuel des primes exceptionnelles de pouvoir d'achat (PEPA, 2019–2022), de la prime Covid (2020–2021) et de la prime de partage de la valeur (PPV, depuis 2022) déclaré par les employeurs, et nombre de salariés bénéficiaires, d'après l'open data Urssaf (DSN). Ce n'est pas le coût des exonérations sociales attachées à ces primes.",
+          "cle": "prime:<pepa|prime-covid|ppv>:<champ>",
+          "grandeurs": {
+            "depense": "Montant des primes versées (déclaré par les établissements), en millions d'euros",
+            "beneficiaires": "Nombre de salariés ayant perçu la prime"
+          },
+          "natures": {
+            "realisation": "Montant constaté dans les DSN"
+          }
+        }
+      }
     }
   ],
   "champs": [

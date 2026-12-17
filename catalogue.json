@@ -40080,6 +40080,48 @@
       ]
     },
     {
+      "id": "urssaf-2023-primes-exceptionnelles-par-an",
+      "collection": "urssaf/primes-exceptionnelles-par-an",
+      "titre": "Primes exceptionnelles du secteur privé par an, France entière",
+      "sous_titre": "Open data Urssaf (DSN) : prime exceptionnelle de pouvoir d'achat (PEPA) et prime Covid, 2019–2022",
+      "emetteur": "urssaf",
+      "millesime": 2023,
+      "type": "statistiques",
+      "date_publication": "2023-05-24",
+      "page_publication": "https://open.urssaf.fr/explore/assets/primes-exceptionnelles-du-secteur-prive-par-an-france-entiere/",
+      "url_source": "https://open.urssaf.fr/api/explore/v2.1/catalog/datasets/primes-exceptionnelles-du-secteur-prive-par-an-france-entiere/exports/xlsx",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/urssaf/2023/primes-exceptionnelles-secteur-prive-par-an.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "odbl-1.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "urssaf-2026-ppv-par-an",
+      "collection": "urssaf/ppv-par-an",
+      "titre": "Prime de partage de la valeur par an, champ large, France entière",
+      "sous_titre": "Open data Urssaf (DSN) : montants, salariés bénéficiaires et établissements, par champ (secteur privé, secteur public)",
+      "emetteur": "urssaf",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": "2026-05-20",
+      "page_publication": "https://open.urssaf.fr/explore/assets/prime-partage-valeur-par-an-champ-large-france-entiere/",
+      "url_source": "https://open.urssaf.fr/api/explore/v2.1/catalog/datasets/prime-partage-valeur-par-an-champ-large-france-entiere/exports/xlsx",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/urssaf/2026/ppv-par-an-champ-large.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "odbl-1.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
       "id": "plf-2027-vm-t2",
       "collection": "plf/voies-et-moyens-t2",
       "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
