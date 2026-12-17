@@ -124,7 +124,40 @@ def header_row_count(rows):
         if n and repeats_in_body(rows):
             compte("premiere-rangee-repetee-sans-entete")
             n = 0
+        elif n and meme_style_que_le_corps(rows):
+            compte("premiere-rangee-du-style-du-corps")
+            n = 0
     return n
+
+
+def _style(c):
+    """Gras, italique et taille de la première ligne d'une cellule ; None sans morceaux (texte refait)."""
+    ms = morceaux(c)
+    return (bool(ms[0].get("bold")), bool(ms[0].get("italic")), ms[0].get("size")) if ms else None
+
+
+def meme_style_que_le_corps(rows):
+    """Un tableau de texte à deux colonnes sans en-tête (glossaire de sigles, liste de personnes, articles
+    et leur modification) : chaque cellule de sa première rangée a le style (gras, italique, taille) de la
+    majorité des cellules de sa colonne plus bas, et une longueur entre le tiers et le triple de leur
+    médiane, avec des chiffres si la plupart des cellules de la colonne en ont. Un en-tête imprimé se distingue
+    du corps par son style, la longueur de ses libellés (« Objet » sur des phrases) ou l'absence de chiffres."""
+    body = rows[1:]
+    if not body or any(len(r) != 2 for r in rows) or not all(rows[0]):
+        return False
+    for j in (0, 1):
+        s = _style(rows[0][j])
+        col = [r[j] for r in body if r[j]]
+        styles = [x for c in col if (x := _style(c))]
+        if s is None or not styles or 2 * styles.count(s) <= len(styles):
+            return False
+        mediane = sorted(len(c) for c in col)[len(col) // 2]
+        if not mediane / 3 <= len(rows[0][j]) <= 3 * mediane:
+            return False
+        # « Moyenne » sur « 45 ans et 5 mois », « Numéro et intitulé du programme » sur « P209 – … » : un en-tête
+        if not re.search(r"\d", rows[0][j]) and 2 * sum(1 for c in col if re.search(r"\d", c)) > len(col):
+            return False
+    return True
 
 
 def repeats_in_body(rows):
