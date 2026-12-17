@@ -1,0 +1,4 @@
+{"bloc": "p120-t298", "champ": "lignes[3][4]", "avant": "0,08", "apres": "", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 1}
+{"bloc": "p120-t298", "champ": "lignes[3][5]", "avant": "", "apres": "0,08", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 2}
+{"bloc": "p120-t298", "champ": "lignes[4][4]", "avant": "3,78", "apres": "", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 3}
+{"bloc": "p120-t298", "champ": "lignes[4][5]", "avant": "", "apres": "3,78", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 4}

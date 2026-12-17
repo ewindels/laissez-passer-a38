@@ -1,0 +1,8 @@
+{"bloc": "p052-t335", "champ": "lignes[0][3]", "avant": "-10,5", "apres": "", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 1}
+{"bloc": "p052-t335", "champ": "lignes[0][4]", "avant": "", "apres": "-10,5", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 2}
+{"bloc": "p052-t335", "champ": "lignes[1][3]", "avant": "-0,9", "apres": "", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 3}
+{"bloc": "p052-t335", "champ": "lignes[1][4]", "avant": "", "apres": "-0,9", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 4}
+{"bloc": "p052-t335", "champ": "lignes[3][3]", "avant": "-0,2", "apres": "", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 5}
+{"bloc": "p052-t335", "champ": "lignes[3][4]", "avant": "", "apres": "-0,2", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 6}
+{"bloc": "p052-t335", "champ": "lignes[6][3]", "avant": "1,2", "apres": "", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 7}
+{"bloc": "p052-t335", "champ": "lignes[6][4]", "avant": "", "apres": "1,2", "nature": "extraction", "motif": "colonnes-decalees", "auteur": "agent", "date": "2026-12-17", "id": 8}
