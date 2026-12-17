@@ -247,6 +247,43 @@ def recolle_intitules(rows, colonne=None, sure=False):
     return out
 
 
+TETE_MONTANT = re.compile(r"-?[1-9]\d?|-?[1-9]\d{0,2}(?: \d{3})+")  # « 450 » au-dessus de « 200 » : deux montants
+FIN_MONTANT = re.compile(r"\d{3}(?:,\d+)?(?: ?€)?")
+
+
+def _suite_libelle(t):
+    """« MEN », « salarié », « et + » ; pas « Fonds propres », « PLAI hébergement », « A » : une autre rangée."""
+    return len(t) >= 2 and (t[0].islower() or len(t.split()) <= 2 and (t.isupper() or not t[0].isupper()))
+
+
+def recolle_montants_centres(rows):
+    """Rangée centrée verticalement autour d'un montant coupé sur trois lignes : la première porte le libellé
+    et le début des montants (« 1 364 230 »), la deuxième les cellules d'une ligne, la troisième la fin des
+    montants (un groupe de trois chiffres, « 093 ») et la suite du libellé (`_suite_libelle`). Recollées en une
+    rangée quand la deuxième n'écrit que là où les deux autres sont vides, sauf un code de niveau en
+    première colonne (« OB »), mis devant le libellé."""
+    out, i = [], 0
+    while i < len(rows):
+        a, b, c = (list(rows[i:i + 3]) + [None, None])[:3]
+        code = c is not None and re.fullmatch(r"[A-Z]{2,6}", (b[0] or "").strip())  # « OB », « ACT » : colonne Niveau fondue
+        if c is not None and len(a) == len(b) == len(c) and (a[0] or "").strip() and (code or not (b[0] or "").strip()) \
+                and _ecrites(b) and not any((a[j] or "").strip() or (c[j] or "").strip() for j in _ecrites(b) if j or not code):
+            paires = [(a[j] or "").strip() and (TETE_MONTANT.fullmatch(a[j].strip()) and FIN_MONTANT.fullmatch(c[j].strip())
+                      or j == 0 and not is_value(a[j]) and not is_value(c[j]) and _suite_libelle(c[j].strip()))
+                      for j in _ecrites(c)]
+            if paires and all(paires) and any(j > 0 for j in _ecrites(c)):
+                ordre = lambda j: (b[j], a[j], c[j]) if j == 0 and code else (a[j], b[j], c[j])
+                out.append([joindre([x for x in ordre(j) if (x or "").strip()],
+                                    " ".join(x.strip() for x in ordre(j) if (x or "").strip()))
+                            for j in range(len(a))])
+                compte("montant-centre-sur-trois-rangees")
+                i += 3
+                continue
+        out.append(rows[i])
+        i += 1
+    return out
+
+
 def liste_datee(rows):
     """Liste de publications : la première rangée commence par une date (« Février 2023 », « 2005 »), comme
     au moins les deux tiers des rangées suivantes (les autres : suite d'un titre, date coupée)."""
@@ -272,7 +309,7 @@ def make_table(rows, header_rows=None):
     if n and liste_datee(rows):
         compte("liste-datee-sans-entete")
         n = 0
-    head, body = rows[:n], recolle_intitules(rows[n:])
+    head, body = rows[:n], recolle_intitules(recolle_montants_centres(rows[n:]))
     t = {"titre": None, "unite": unit_label(unit) if unit else None, "unite_brut": unit,
          "colonnes": merge_header(head, width) if head else [], "en_tetes": head, "lignes": body}
     set_notes(t)
