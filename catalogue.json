@@ -38749,6 +38749,27 @@
       ]
     },
     {
+      "id": "insee-2023-ndc-mars-eclairage-ppv",
+      "collection": "insee/divers",
+      "titre": "Prime de partage de la valeur : des versements massifs fin 2022, avec de potentiels effets d’aubaine",
+      "sous_titre": "Éclairage, Note de conjoncture de mars 2023, Insee",
+      "emetteur": "insee",
+      "millesime": 2023,
+      "type": "note-analyse",
+      "date_publication": "2023-03-15",
+      "page_publication": "https://www.insee.fr/fr/statistiques/6967902?sommaire=6966784",
+      "url_pdf": "https://www.insee.fr/fr/statistiques/fichier/6967902/ndc-mars-2023-ecl-ppv.pdf",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/insee/2023/ndc-mars-2023-ecl-ppv.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
       "id": "insee-2025-references-apprentissage",
       "collection": "insee/divers",
       "titre": "Depuis 2018, l'apprentissage s'ouvre massivement aux formations du supérieur et des services",
