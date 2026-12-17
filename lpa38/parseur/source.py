@@ -405,6 +405,8 @@ SANS_STRUCTURE = {
         "cour-des-comptes-2014-rbde (PDFMaker 10.1 pour Word) : processus mort au build",
     "ff9141de471bde1090910b7ba6b3334d6e1a7ee12a7ff70ec6fff6610a7dad95":
         "plr-2022-projet-de-loi (Acrobat 11) : processus mort au build",
+    "8eef752bb1d51e2fbc5174bd0f72ec6818b95195718040ead5ed05f4f5f70295":
+        "igf-2025-revue-depenses-associations (Acrobat 25.1) : processus mort au build",
 }
 _SANS_STRUCTURE = {}  # chemin du PDF -> dans SANS_STRUCTURE ?
 

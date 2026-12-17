@@ -35626,6 +35626,27 @@
       ]
     },
     {
+      "id": "igf-2025-revue-depenses-associations",
+      "collection": "igf/divers",
+      "titre": "Revue des dépenses publiques en direction des associations",
+      "sous_titre": "Rapport de l'Inspection générale des finances et de l'Inspection générale de l'éducation, du sport et de la recherche, IGF n° 2025-M-002-03, IGÉSR n° 24-25 129R",
+      "emetteur": "igf",
+      "millesime": 2025,
+      "type": "rapport-evaluation",
+      "date_publication": "2025-07-16",
+      "page_publication": "https://www.igf.gouv.fr/rapports-de-mission/revue-des-depenses-publiques-en-direction-des-associations",
+      "url_pdf": "https://www.igf.gouv.fr/files/igf/files/contributed/Rapports%20de%20mission/2025/2025-E-002-04_Rapport_Subventions_associations.pdf",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/igf/2025/revue-depenses-associations.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
       "id": "injep-2023-snu",
       "collection": "injep/divers",
       "titre": "Le Service national universel un an après : enquêtes auprès des participants de 2021",
