@@ -40164,6 +40164,69 @@
       "a_completer": []
     },
     {
+      "id": "urssaf-2023-ppv-fin-decembre-2022",
+      "collection": "urssaf/bulletins-ppv",
+      "titre": "La prime de partage de la valeur (PPV) à fin décembre 2022",
+      "sous_titre": "Bulletin n° 2, Urssaf Caisse nationale, février 2023 (tableur)",
+      "emetteur": "urssaf",
+      "millesime": 2023,
+      "type": "statistiques",
+      "date_publication": "2023-02-23",
+      "page_publication": "https://www.urssaf.org/accueil/statistiques/nos-etudes-et-analyses/employeurs/nationale/employeurs-2023/PPV_fin_dec_2022-1.html",
+      "url_source": "https://www.urssaf.org/files/Statistiques/Nos-etudes-et-analyses/Employeurs/Nationale/2023/PPV/ppv_a_fin_decembre_2022_20230215.xlsx",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/urssaf/2023/ppv-a-fin-decembre-2022.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "urssaf-2024-ppv-fin-decembre-2023",
+      "collection": "urssaf/bulletins-ppv",
+      "titre": "La prime de partage de la valeur (PPV) à fin décembre 2023",
+      "sous_titre": "Bulletin n° 3, Urssaf Caisse nationale, mars 2024 (tableur)",
+      "emetteur": "urssaf",
+      "millesime": 2024,
+      "type": "statistiques",
+      "date_publication": "2024-03-07",
+      "page_publication": "https://www.urssaf.org/accueil/statistiques/nos-etudes-et-analyses/employeurs/nationale/employeurs-2024/PPV_fin_dec_2023.html",
+      "url_source": "https://www.urssaf.org/files/Statistiques/Nos-etudes-et-analyses/Employeurs/Nationale/2024/PPV/ppv_an_a_fin_2023_20240313.xlsx",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/urssaf/2024/ppv-a-fin-decembre-2023.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "urssaf-2026-ppv-par-trimestre",
+      "collection": "urssaf/ppv-par-trimestre",
+      "titre": "Prime de partage de la valeur par trimestre, champ large, France entière",
+      "sous_titre": "Open data Urssaf (DSN) : montants, salariés bénéficiaires et établissements, par champ et par trimestre, depuis le 3e trimestre 2022",
+      "emetteur": "urssaf",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": "2026-11-20",
+      "page_publication": "https://open.urssaf.fr/explore/dataset/prime-partage-valeur-par-trimestre-champ-large-france-entiere/",
+      "url_source": "https://open.urssaf.fr/api/explore/v2.1/catalog/datasets/prime-partage-valeur-par-trimestre-champ-large-france-entiere/exports/xlsx",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/urssaf/2026/ppv-par-trimestre-champ-large.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "odbl-1.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
       "id": "plf-2027-vm-t2",
       "collection": "plf/voies-et-moyens-t2",
       "titre": "Évaluation des voies et moyens, tome II : dépenses fiscales",
@@ -48980,6 +49043,29 @@
       "url_pdf": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2020/PLFSS-2020-ANNEXE%205.pdf",
       "recupere_le": "2026-12-12",
       "fichier_local": "archive/gouvernement/plfss/2020/plfss2020-annexe5-exonerations.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "plfss-2023-annexe-4",
+      "collection": "plfss/annexe-exonerations",
+      "titre": "Présentation des mesures de réduction et d'exonération de cotisations et contributions ainsi que de leur compensation",
+      "sous_titre": "Annexe 4 au projet de loi de financement de la sécurité sociale pour 2023",
+      "emetteur": "gouvernement",
+      "millesime": 2023,
+      "type": "annexe-budgetaire",
+      "date_publication": null,
+      "page_publication": "https://www.securite-sociale.fr/home/la-secu-en-detail/loi-de-financement/annees-passees/plfss-2023.html",
+      "url_pdf": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2023/PLFSS2023_Annexe%204.pdf",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/gouvernement/plfss/2023/plfss2023-annexe4-exonerations.pdf",
       "reutilisation": {
         "regime": "information-publique",
         "licence": "licence-ouverte-2.0",
