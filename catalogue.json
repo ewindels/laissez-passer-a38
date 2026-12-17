@@ -38575,6 +38575,29 @@
       ]
     },
     {
+      "id": "insee-2009-economie-statistique-427-dons",
+      "collection": "insee/divers",
+      "titre": "Les incitations fiscales aux dons sont-elles efficaces ?",
+      "sous_titre": "Gabrielle Fack et Camille Landais, Économie et statistique n° 427-428, Insee",
+      "emetteur": "insee",
+      "millesime": 2009,
+      "type": "note-analyse",
+      "date_publication": null,
+      "page_publication": "https://insee.hal.science/hal-05644658v1",
+      "url_pdf": "https://insee.hal.science/hal-05644658/document",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/insee/2009/fack-landais-incitations-fiscales-dons.pdf",
+      "reutilisation": {
+        "regime": "sous-licence",
+        "licence": "cc-by-4.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
       "id": "insee-2014-dt-g2014-08",
       "collection": "insee/divers",
       "titre": "The Impact of Housing Subsidies on the Rental Sector: the French Example",
