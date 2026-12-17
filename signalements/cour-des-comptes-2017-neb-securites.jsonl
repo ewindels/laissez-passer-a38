@@ -1,2 +1,1 @@
 {"id": 1, "nature": "source", "etiquette": "total-different-de-la-somme", "controle": "totaux-tableaux", "tableau": "p040-t493", "ligne": 2, "constat": "Vérifié au PDF p. 40 : mission, 428 + 1 409 = 1 837 ; total imprimé 1 806.", "auteur": "agent", "date": "2026-12-13"}
-{"id": 2, "bloc": "p029-t203", "nature": "defaut", "etiquette": "totaux-structure", "constat": "« Total des mouvements de crédits, dont : » : les cellules « / » (néant) de « Décrets d'annulation » sont illisibles pour la somme, le total en tête n'est pas vérifiable.", "auteur": "agent", "date": "2026-12-13"}

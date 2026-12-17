@@ -10,7 +10,7 @@ from .parseur.modele import morceaux
 from .structure import (
     DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, colonnes_chemins, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
-from .totaux_formules import colonnes_annees, meme_annee, sans_dont, formula_rows, lectures_en_tete, lectures_signees
+from .totaux_formules import en_tete_retenue, colonnes_annees, meme_annee, sans_dont, formula_rows, lectures_en_tete, lectures_signees
 from .totaux_motifs import (
     MOYENNE, UNITAIRE, INCLUS, RATIO, TOTAL_CAT, SOUS_TOTAL, REFERENCE, ECART, NIVEAUX, TOP_CODE, PLAGE_ANNEES, ANNEE_LIGNE, DIFF_LIBELLE, FORMULE_RESULTAT, TITRE_BUDGET,
 )
@@ -447,6 +447,7 @@ def calculs(tables, k, exclure_colonne=None):
                     break
                 out.append(dict(uniques[best], colonnes=fits[best]))
                 reste = [j for j in reste if j not in fits[best]]
+            reste = en_tete_retenue(out, n0, reste)  # la tête dit ses détails : les colonnes en écart gardent sa lecture
             if reste and (portee := next((c for c in uniques if c["lecture"] == "portee"), None)):  # ou la 1re ligne de rangées sur plusieurs lignes ; ou les niveaux des voisines
                 vois = [j for j in reste if len(out) > n0 and out[n0]["lecture"] in NIVEAUX and None not in (retombe(tables, k, portee, j), retombe(tables, k, out[n0], j))]
                 portee = next((c for c in uniques if c["lecture"] == "lignes-de-rang-1" and c["termes"][0] >= portee["termes"][0] and 3 * len(c["termes"]) <= 2 * len(portee["termes"])

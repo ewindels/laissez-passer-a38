@@ -4,6 +4,7 @@ rangée « A déduire », exclusion « hors X », total imprimé en tête de ses
 from itertools import takewhile
 import re
 
+from .parseur.pipeline import compte
 from .structure import DASH_SUB, DIFFERENCE, TOTAL, is_group, is_header, row_label, value
 from .totaux_motifs import FORMULE, TERME, REPERE, REPERE_TETE, A_DEDUIRE, HORS, TETE_DONT, FONDS_CONCOURS, COUPE, FORMULE_RESULTAT, INCLUS, RATIO, ANNEE_CELLULE, ANNEE_TITRE
 
@@ -81,14 +82,22 @@ def sans_dont(idx, label, is_dont):
 def lectures_en_tete(rows, i, label, is_dont, lbl_tot, side, cols_titres, points=False):
     """Le total i en tête du groupe qu'il somme : les rangées qui le suivent, jusqu'au total ou au groupe suivant.
     Un seul détail suffit si la tête le dit : « total (M€) » dans une colonne à côté du libellé, ou « …, dont : »
-    (dans le libellé ou seul sur la rangée suivante) ; sous « dont : », les fonds de concours et attributions de
+    (dans le libellé ou sur la rangée suivante, seul ou avec le premier détail) ; sous « dont : », les fonds de concours et attributions de
     produits imprimés en fin de groupe peuvent en être exclus."""
+    vide = lambda x: all(value(c, points) is None for c in rows[x][1:])
     seul = i + 1 < len(rows) and bool(TETE_DONT.match(label(i + 1)))
-    below = takewhile(lambda x: not (TOTAL.match(label(x)) or DIFFERENCE.match(label(x)) or FORMULE_RESULTAT.search(label(x)) or is_group(rows[x])
-                                     or is_header(rows[x], cols_titres, points)), range(i + 1 + seul, len(rows)))
-    if not (below := [x for x in sans_dont(below, label, is_dont) if not INCLUS.search(label(x)) and not RATIO.search(label(x))]):
+    dont = seul or bool(TETE_DONT.search(lbl_tot))  # sous « dont : », une rangée sans montant (« Virements ») n'arrête pas le groupe
+    below = list(takewhile(lambda x: not (TOTAL.match(label(x)) or DIFFERENCE.match(label(x)) or FORMULE_RESULTAT.search(label(x))
+                                          or is_group(rows[x]) and not dont or is_header(rows[x], cols_titres, points)),
+                           range(i + 1 + (seul and vide(i + 1)), len(rows))))
+    porte = seul and not vide(i + 1)  # « Dont : | Reports | 47,99 » : le premier détail sur la rangée de « dont : »
+    if dont and any(vide(x) for x in below) or porte:
+        compte("total-en-tete-dont")
+        below = [x for x in below if not (dont and vide(x))]
+    if not (below := [x for x in below if x == i + 1 and porte or x in sans_dont(below, label, is_dont)
+                      if not INCLUS.search(label(x)) and not RATIO.search(label(x))]):
         return []
-    tete = side > 0 or seul or bool(TETE_DONT.search(lbl_tot))
+    tete = side > 0 or dont
     out = [("total-en-tete-de-groupe", below, 1 if tete else 2)]
     sans = list(below)
     while tete and sans and FONDS_CONCOURS.match(label(sans[-1])):
@@ -96,6 +105,18 @@ def lectures_en_tete(rows, i, label, is_dont, lbl_tot, side, cols_titres, points
     if sans and len(sans) < len(below):
         out.append(("total-en-tete-hors-fonds-de-concours", sans, 1))
     return out
+
+
+
+def en_tete_retenue(out, n0, reste):
+    """Si une lecture en tête que la tête dicte (« dont : », min 1) a été retenue (dans `out[n0:]`) pour une partie
+    des colonnes d'un total, les colonnes `reste` où il ne retombe pas la gardent (écart de la source) : rend
+    les colonnes encore à lire."""
+    if not reste or not (tete := next((c for c in out[n0:] if c["lecture"].startswith("total-en-tete") and c["min"] == 1), None)):
+        return reste
+    compte("total-en-tete-colonnes-en-ecart")
+    out.append(dict(tete, colonnes=reste))
+    return []
 
 
 def colonnes_annees(rows, cols_titres):

@@ -1,2 +1,1 @@
 {"id": 1, "bloc": "p011-t220", "nature": "defaut", "etiquette": "totaux-structure", "constat": "Portée du total : le « Sous-total » ne retombe que sur une partie des rangées au-dessus de lui (une rangée en trop).", "auteur": "agent", "date": "2026-12-13"}
-{"id": 2, "bloc": "p017-t197", "nature": "defaut", "etiquette": "totaux-structure", "constat": "« Total des mouvements de crédits » suivi d une rangée « dont : » : le contrôle le lit comme somme des rangées LFI et LFR au lieu des détails qui suivent. Même cas pour p018-t205.", "auteur": "agent", "date": "2026-12-13"}
