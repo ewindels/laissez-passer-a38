@@ -10,7 +10,7 @@ Tout chemin est servi comme un objet ordinaire du bucket R2 (avec prise en charg
 
 - **Catalogue** (`catalogue_fts`) : filtres `&collection=<col>`, `&annee=<AAAA>` ; renvoie `/corpus/<col>/<id>/sommaire/racine.md`.
 - **Clés de séries** (`series_fts`) : filtre `&serie=<nom>` ; cherche dans `cle`, `intitule` et `anciens` ; renvoie `/series/<serie>/resume/<cle-encodee>.md`.
-- **Plein texte** : recherche **inter-documents** sur les titres de sections et de tableaux (`texte_fts`, `detail=none`, filtrable par `&collection=` et `&annee=`), et recherche **intra-document** sur le corps complet (`&doc=<doc-id>&q=...`, lue à la volée dans `texte.md` sur R2 sans stocker de corps de texte en D1).
+- **Plein texte** : recherche **inter-documents** sur les titres de sections et de tableaux (`texte_fts`, `detail=none`, filtrable par `&annee=`), recherche **par collection** (ou préfixe) sur le corps complet (`&collection=<col>&type=texte&q=...`, optionnellement `&annee=<AAAA>`, lue à la volée dans `texte.md` sur R2 pour les 50 documents les plus récents et renvoyée groupée par `doc-id` avec ancres `doc-id#bloc-id`), et recherche **intra-document** sur le corps complet (`&doc=<doc-id>&q=...`, lue à la volée dans `texte.md` sur R2 sans stocker de corps de texte en D1).
 
 **Pages d'entité.** `s/<serie>/<slug>/` (ou `…/index.html`) n'est pas stocké : le Worker y sert le modèle `s/entite.html`, dont le script (`assets/entite.js`) retrouve la clé dans `series/<serie>/serie.json` et lit l'entité par la règle suivante. Le site garde ainsi ses adresses d'entité avec un seul fichier au lieu de près de 5 000.
 

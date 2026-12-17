@@ -328,6 +328,118 @@ class TestRechercheUnitaire(unittest.TestCase):
             st, _, _ = recherche.executer_recherche(root, "doc=introuvable&q=test")
             self.assertEqual(st, 404)
 
+    def test_plein_texte_collection_et_prefixe_et_annee(self):
+        with tempfile.TemporaryDirectory() as root:
+            _creer_fixture(root)
+            # Ajoute deux éditions d'une collection `plf/evaluations-prealables` où "malus" est
+            # uniquement dans le corps du texte (absent des titres de sections).
+            cat_path = os.path.join(root, "catalogue.json")
+            with open(cat_path, encoding="utf-8") as f:
+                cat = json.load(f)
+            ep_docs = [
+                ("plf-2021-ep", 2021, [
+                    {"id": "p010-y100", "page": 10, "type": "titre", "niveau": 1, "texte": "Article 12 : fiscalité automobile"},
+                    {"id": "p010-y160", "page": 10, "type": "paragraphe",
+                     "texte": "Le barème du malus CO2 est durci dès 2021 pour les véhicules thermiques."},
+                ]),
+                ("plf-2025-ep", 2025, [
+                    {"id": "p020-y100", "page": 20, "type": "titre", "niveau": 1, "texte": "Article 15 : verdissement du parc"},
+                    {"id": "p020-y160", "page": 20, "type": "paragraphe",
+                     "texte": "Le seuil du malus masse est abaissé à 1 500 kg en 2025."},
+                    {"id": "p021-y100", "page": 21, "type": "titre", "niveau": 2, "texte": "Effets budgétaires"},
+                    {"id": "p021-y160", "page": 21, "type": "paragraphe",
+                     "texte": "Le rendement du malus CO2 et du malus masse progresse de 200 M€."},
+                ]),
+            ]
+            for did, mil, blocs in ep_docs:
+                cat["documents"].append({
+                    "id": did, "collection": "plf/evaluations-prealables",
+                    "titre": "Évaluations préalables des articles du PLF",
+                    "emetteur": "gouvernement", "millesime": mil,
+                })
+                ddir = os.path.join(root, "corpus", "plf", "evaluations-prealables", did)
+                os.makedirs(ddir)
+                meta = {
+                    "id": did, "collection": "plf/evaluations-prealables",
+                    "titre": "Évaluations préalables des articles du PLF",
+                    "emetteur": "gouvernement", "millesime": mil,
+                    "provenance": {"url_pdf": f"https://exemple.fr/{did}.pdf", "sha256": "0" * 64},
+                    "verification": {"statut": "admis", "controles": []},
+                }
+                plages = {}
+                md_txt, secs = markdown.render_markdown(meta, blocs, plages=plages)
+                vues = markdown.vues_texte(f"/corpus/plf/evaluations-prealables/{did}", meta["titre"], md_txt, secs, [])
+                with open(os.path.join(ddir, "document.json"), "w", encoding="utf-8") as f:
+                    json.dump(meta, f, ensure_ascii=False)
+                with open(os.path.join(ddir, "texte.md"), "w", encoding="utf-8") as f:
+                    f.write(md_txt)
+                with open(os.path.join(ddir, "texte.vues.json"), "w", encoding="utf-8") as f:
+                    json.dump(vues, f, ensure_ascii=False)
+            with open(cat_path, "w", encoding="utf-8") as f:
+                json.dump(cat, f, ensure_ascii=False)
+
+            # 1. Collection exacte : trouve "malus" dans le corps des deux millésimes, groupé par doc-id
+            st, _, body = recherche.executer_recherche(
+                root, "q=malus&collection=plf/evaluations-prealables&type=texte&format=json"
+            )
+            self.assertEqual(st, 200)
+            tx = json.loads(body.decode("utf-8"))["texte"]
+            self.assertEqual(tx["collection"], "plf/evaluations-prealables")
+            self.assertEqual(tx["docs_parcourus"], 2)
+            self.assertEqual(tx["docs_total"], 2)
+            self.assertEqual(tx["docs_trouves"], 2)
+            self.assertFalse(tx["repli_or"])
+            self.assertEqual([d["doc"] for d in tx["documents"]], ["plf-2025-ep", "plf-2021-ep"])
+            self.assertEqual(tx["documents"][1]["resultats"][0]["ancre"], "plf-2021-ep#p010-y100")
+            self.assertIn("malus CO2", tx["documents"][1]["resultats"][0]["extrait"])
+
+            # Rendu Markdown groupé par doc-id avec ancres doc-id#bloc-id
+            st, _, md_body = recherche.executer_recherche(
+                root, "q=malus&collection=plf/evaluations-prealables&type=texte"
+            )
+            self.assertEqual(st, 200)
+            md = md_body.decode("utf-8")
+            self.assertIn("## `plf-2025-ep`", md)
+            self.assertIn("## `plf-2021-ep`", md)
+            self.assertIn("`plf-2021-ep#p010-y100`", md)
+
+            # 2. Filtre &annee= combiné
+            st, _, body = recherche.executer_recherche(
+                root, "q=malus&collection=plf/evaluations-prealables&annee=2021&type=texte&format=json"
+            )
+            self.assertEqual(st, 200)
+            tx_2021 = json.loads(body.decode("utf-8"))["texte"]
+            self.assertEqual(tx_2021["docs_parcourus"], 1)
+            self.assertEqual([d["doc"] for d in tx_2021["documents"]], ["plf-2021-ep"])
+
+            # 3. Préfixe de collection (`collection=plf`) couvre plusieurs sous-collections
+            st, _, body = recherche.executer_recherche(root, "q=malus&collection=plf&type=texte&format=json")
+            self.assertEqual(st, 200)
+            tx_pref = json.loads(body.decode("utf-8"))["texte"]
+            self.assertEqual([d["doc"] for d in tx_pref["documents"]], ["plf-2025-ep", "plf-2021-ep"])
+
+            # 4. ET strict exclut les documents uniquement en repli OR ; repli OR si aucun ET strict
+            st, _, body = recherche.executer_recherche(
+                root, "q=malus+masse&collection=plf/evaluations-prealables&type=texte&format=json"
+            )
+            tx_et = json.loads(body.decode("utf-8"))["texte"]
+            self.assertFalse(tx_et["repli_or"])
+            self.assertEqual([d["doc"] for d in tx_et["documents"]], ["plf-2025-ep"])
+
+            st, _, body = recherche.executer_recherche(
+                root, "q=malus+inexistantxyz&collection=plf/evaluations-prealables&type=texte&format=json"
+            )
+            tx_or = json.loads(body.decode("utf-8"))["texte"]
+            self.assertTrue(tx_or["repli_or"])
+            self.assertEqual(len(tx_or["documents"]), 2)
+
+            # 5. Collection sans document -> 200, 0 résultat
+            st, _, body = recherche.executer_recherche(root, "q=malus&collection=inconnue&type=texte&format=json")
+            self.assertEqual(st, 200)
+            tx_vide = json.loads(body.decode("utf-8"))["texte"]
+            self.assertEqual(tx_vide["docs_parcourus"], 0)
+            self.assertEqual(tx_vide["documents"], [])
+
     def test_erreurs_400(self):
         with tempfile.TemporaryDirectory() as root:
             _creer_fixture(root)
@@ -366,6 +478,15 @@ class TestRechercheHTTP(unittest.TestCase):
                     self.assertEqual(r.status, 200)
                     vue = r.read().decode("utf-8")
                 self.assertIn("Crédit d'impôt recherche", vue)
+
+                # 3b. Plein texte filtré par collection
+                with urllib.request.urlopen(
+                    f"{base}/recherche?q=bas+salaires&collection=plf&type=texte&format=json"
+                ) as r:
+                    self.assertEqual(r.status, 200)
+                    tx_col = json.loads(r.read().decode("utf-8"))["texte"]
+                self.assertEqual([d["doc"] for d in tx_col["documents"]], ["plf-2026-vm-t2"])
+                self.assertEqual(tx_col["documents"][0]["resultats"][0]["ancre"], "plf-2026-vm-t2#p003-y100")
 
                 # 4. Requête HEAD
                 req = urllib.request.Request(f"{base}/recherche?q=allegements+generaux", method="HEAD")

@@ -427,12 +427,15 @@ async function objet(bucket, key, request) {
 
 const LIMITE_DEFAUT = 10;
 const LIMITE_MAX = 50;
+const MAX_DOCS_COLLECTION_TEXTE = 50;
+const EXTRAITS_PAR_DOC = 3;
+const CONCURRENCE_R2 = 4;
 const PERIMETRES_VALIDES = new Set(["catalogue", "series", "texte", "tout"]);
 const FORMATS_VALIDES = new Set(["md", "json"]);
 const AIDE_PARAMETRES =
   "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection` ou `annee`).\n" +
   "Exemples : `/recherche?q=allegements+generaux`, `/recherche?serie=indicateurs-performance&q=P157`, " +
-  "`/recherche?doc=<doc-id>&q=...`, `/recherche?type=texte&q=...`, " +
+  "`/recherche?doc=<doc-id>&q=...`, `/recherche?collection=<col>&type=texte&q=...`, `/recherche?type=texte&q=...`, " +
   "`&type=catalogue|series|texte|tout`, `&limite=10`, `&format=json`.\n";
 
 function normaliser(texte) {
@@ -565,6 +568,7 @@ async function chercherTexteDocR2(bucket, docMeta, termes, limite) {
   for (const [bid, secTitre, page, corps] of tranches) {
     const nt = normaliser(secTitre);
     const nc = normaliser(corps);
+    if (!termes.some((t) => nt.includes(t) || nc.includes(t))) continue;
     const motsT = new Set(nt.match(/[a-z0-9]+/g) || []);
     const motsC = new Set(nc.match(/[a-z0-9]+/g) || []);
     const trouves = new Set();
@@ -596,18 +600,74 @@ async function chercherTexteDocR2(bucket, docMeta, termes, limite) {
   };
 }
 
+async function chercherTexteCollectionR2(db, bucket, collection, annee, termes, limite) {
+  const conds = ["(collection = ? OR collection LIKE ?)"];
+  const params = [collection, `${collection}%`];
+  if (annee !== null) {
+    conds.push("millesime = ?");
+    params.push(annee);
+  }
+  const where = `WHERE ${conds.join(" AND ")}`;
+  const totRow = await db.prepare(`SELECT COUNT(*) AS n FROM docs_meta ${where}`).bind(...params).first();
+  const docsTotal = totRow?.n ?? 0;
+  const { results: docs } = await db
+    .prepare(
+      `SELECT id, collection, titre, millesime FROM docs_meta ${where} ` +
+      `ORDER BY COALESCE(millesime, 0) DESC, id ASC LIMIT ?`,
+    )
+    .bind(...params, MAX_DOCS_COLLECTION_TEXTE)
+    .all();
+
+  const bruts = [];
+  for (let i = 0; i < docs.length; i += CONCURRENCE_R2) {
+    const lot = docs.slice(i, i + CONCURRENCE_R2);
+    const resLot = await Promise.all(lot.map((d) => chercherTexteDocR2(bucket, d, termes, limite)));
+    for (let j = 0; j < lot.length; j++) {
+      const resDoc = resLot[j];
+      if (resDoc && resDoc.resultats.length) {
+        bruts.push({ ...resDoc, millesime: lot[j].millesime ?? null });
+      }
+    }
+  }
+
+  const etDocs = bruts.filter((d) => !d.repli_or);
+  const repliOr = !etDocs.length && bruts.length > 0;
+  const trouves = (etDocs.length ? etDocs : bruts).sort(
+    (a, b) => (b.millesime || 0) - (a.millesime || 0) || b.resultats[0].score - a.resultats[0].score || a.doc.localeCompare(b.doc),
+  );
+
+  const total = trouves.reduce((s, d) => s + d.total, 0);
+  const retenus = trouves.slice(0, limite);
+  const parDoc = retenus.length ? Math.min(limite, Math.max(EXTRAITS_PAR_DOC, Math.floor(limite / retenus.length))) : 0;
+  const documents = [];
+  const resultats = [];
+  for (const d of retenus) {
+    const extraits = d.resultats.slice(0, parDoc).map((r) => ({ ...r, ancre: `${d.doc}#${r.bloc_id}` }));
+    documents.push({
+      doc: d.doc, collection: d.collection, titre: d.titre,
+      millesime: d.millesime, total: d.total, repli_or: d.repli_or,
+      resultats: extraits,
+    });
+    resultats.push(...extraits);
+  }
+  return {
+    collection, docs_parcourus: docs.length, docs_total: docsTotal,
+    docs_trouves: trouves.length, total, repli_or: repliOr,
+    documents, resultats,
+  };
+}
+
 async function chercherTexteD1(db, bucket, termes, { docId = "", collection = "", annee = null, limite = LIMITE_DEFAUT } = {}) {
   if (docId) {
     const docMeta = await db.prepare("SELECT id, collection, titre FROM docs_meta WHERE id = ?").bind(docId).first();
     if (!docMeta) return [null, [404, `Document introuvable : \`${docId}\`.\n`]];
     return [await chercherTexteDocR2(bucket, docMeta, termes, limite), null];
   }
+  if (collection) {
+    return [await chercherTexteCollectionR2(db, bucket, collection, annee, termes, limite), null];
+  }
   const conds = [];
   const params = [];
-  if (collection) {
-    conds.push("(d.collection = ? OR d.collection LIKE ?)");
-    params.push(collection, `${collection}%`);
-  }
   if (annee !== null) {
     conds.push("d.millesime = ?");
     params.push(annee);
@@ -642,6 +702,31 @@ function rendreMarkdownRecherche(res) {
     if (tx.doc) {
       lignes.push(`# Recherche dans \`${tx.doc}\` : \`${q}\``, "",
         `Document : ${tx.titre} · Collection : \`${tx.collection}\` · Mode : ${mode} · ${tx.total} résultat(s)`, "");
+    } else if (Array.isArray(tx.documents)) {
+      const meta = [`Collection : \`${tx.collection}\``];
+      if (res.filtres?.annee != null) meta.push(`Année : ${res.filtres.annee}`);
+      meta.push(`Mode : ${mode}`, `${tx.docs_trouves} document(s) (${tx.docs_parcourus} parcourus)`, `${tx.total} résultat(s)`);
+      lignes.push(`# Recherche plein texte dans \`${tx.collection}\` : \`${q}\``, "", meta.join(" · "), "");
+      if (tx.docs_parcourus < tx.docs_total) {
+        lignes.push(`_Seuls les ${tx.docs_parcourus} documents les plus récents sur ${tx.docs_total} ont été parcourus ; préciser \`collection\` ou ajouter \`annee\`._`, "");
+      }
+      if (!tx.documents.length) lignes.push("_Aucun passage trouvé._");
+      for (const doc of tx.documents) {
+        const infos = [];
+        if (doc.millesime) infos.push(String(doc.millesime));
+        infos.push(`${doc.total} résultat(s)`);
+        lignes.push(`## \`${doc.doc}\` — ${doc.titre} (${infos.join(" · ")})`, "");
+        for (const r of doc.resultats) {
+          lignes.push(`- **${r.titre}** · \`${r.ancre}\` · p. ${r.page} · \`${r.lien}\``);
+          if (r.extrait) {
+            for (const el of r.extrait.split(/\r?\n/)) {
+              if (el) lignes.push(`  > ${el}`);
+            }
+          }
+        }
+        lignes.push("");
+      }
+      return `${lignes.join("\n").trimEnd()}\n`;
     } else {
       lignes.push(`# Recherche plein texte : \`${q}\``, "", `Mode : ${mode} · ${tx.total} résultat(s)`, "");
     }
@@ -649,7 +734,11 @@ function rendreMarkdownRecherche(res) {
     for (const r of tx.resultats) {
       const prefix = tx.doc ? "" : `\`${r.doc}\` · `;
       lignes.push(`- ${prefix}**${r.titre}** · \`${r.bloc_id}\` · p. ${r.page} · \`${r.lien}\``);
-      if (r.extrait) lignes.push(`  > ${r.extrait}`);
+      if (r.extrait) {
+        for (const el of r.extrait.split(/\r?\n/)) {
+          if (el) lignes.push(`  > ${el}`);
+        }
+      }
     }
     return `${lignes.join("\n")}\n`;
   }

@@ -15,6 +15,7 @@ import urllib.parse
 from .recherche_index import INDEX_REL, SCHEMA_SQL, exporter_d1, indexer, lire_json, resoudre  # noqa: F401
 
 LIMITE_DEFAUT, LIMITE_MAX = 10, 50
+MAX_DOCS_COLLECTION_TEXTE, EXTRAITS_PAR_DOC = 50, 3
 PERIMETRES_VALIDES = frozenset({"catalogue", "series", "texte", "tout"})
 FORMATS_VALIDES = frozenset({"md", "json"})
 
@@ -23,7 +24,7 @@ _PAGE_ID_RE = re.compile(r"^p(\d{3})-")
 _AIDE_PARAMETRES = (
     "Paramètre `q` requis (sauf recherche catalogue avec filtre `collection` ou `annee`).\n"
     "Exemples : `/recherche?q=allegements+generaux`, `/recherche?serie=indicateurs-performance&q=P157`, "
-    "`/recherche?doc=<doc-id>&q=...`, `/recherche?type=texte&q=...`, "
+    "`/recherche?doc=<doc-id>&q=...`, `/recherche?collection=<col>&type=texte&q=...`, `/recherche?type=texte&q=...`, "
     "`&type=catalogue|series|texte|tout`, `&limite=10`, `&format=json`.\n"
 )
 
@@ -144,6 +145,8 @@ def _chercher_texte_doc(root, ref, doc_id, doc_meta, termes, limite):
     cands = []
     for bid, sec_titre, page, corps in tranches:
         nt, nc = normaliser(sec_titre), normaliser(corps)
+        if not any(t in nt or t in nc for t in termes):
+            continue
         mots_t, mots_c = set(_MOT_RE.findall(nt)), set(_MOT_RE.findall(nc))
         trouves, score = set(), 0.0
         for t in termes:
@@ -266,6 +269,52 @@ def chercher_series(conn, termes, serie=None, limite=LIMITE_DEFAUT):
     return {"total": total, "repli_or": repli_or, "resultats": res}, None
 
 
+def _chercher_texte_collection(conn, root, ref, collection, annee, termes, limite):
+    """Plein texte intégral sur les documents d'une collection (ou préfixe), groupé par `doc-id`."""
+    conds, params = ["(collection = ? OR collection LIKE ?)"], [collection, f"{collection}%"]
+    if annee is not None:
+        conds.append("millesime = ?")
+        params.append(annee)
+    where = "WHERE " + " AND ".join(conds)
+    docs_total = conn.execute(f"SELECT COUNT(*) FROM docs_meta {where}", params).fetchone()[0]
+    docs = conn.execute(
+        f"SELECT id, collection, titre, millesime FROM docs_meta {where} "
+        f"ORDER BY COALESCE(millesime, 0) DESC, id ASC LIMIT ?",
+        (*params, MAX_DOCS_COLLECTION_TEXTE),
+    ).fetchall()
+
+    bruts = []
+    for d in docs:
+        res_doc, err = _chercher_texte_doc(root, ref, d["id"], d, termes, limite)
+        if err or not res_doc or not res_doc["resultats"]:
+            continue
+        res_doc["millesime"] = d["millesime"]
+        bruts.append(res_doc)
+
+    et_docs = [d for d in bruts if not d["repli_or"]]
+    repli_or = not et_docs and bool(bruts)
+    trouves = et_docs if et_docs else bruts
+    trouves.sort(key=lambda d: (-(d["millesime"] or 0), -d["resultats"][0]["score"], d["doc"]))
+
+    total = sum(d["total"] for d in trouves)
+    retenus = trouves[:limite]
+    par_doc = min(limite, max(EXTRAITS_PAR_DOC, limite // len(retenus))) if retenus else 0
+    documents, resultats = [], []
+    for d in retenus:
+        extraits = [{**r, "ancre": f"{d['doc']}#{r['bloc_id']}"} for r in d["resultats"][:par_doc]]
+        documents.append({
+            "doc": d["doc"], "collection": d["collection"], "titre": d["titre"],
+            "millesime": d["millesime"], "total": d["total"], "repli_or": d["repli_or"],
+            "resultats": extraits,
+        })
+        resultats.extend(extraits)
+    return {
+        "collection": collection, "docs_parcourus": len(docs), "docs_total": docs_total,
+        "docs_trouves": len(trouves), "total": total, "repli_or": repli_or,
+        "documents": documents, "resultats": resultats,
+    }, None
+
+
 def chercher_texte(conn, termes, doc_id="", collection="", annee=None, limite=LIMITE_DEFAUT, root=None, ref=None):
     if doc_id:
         doc_meta = conn.execute("SELECT id, collection, titre FROM docs_meta WHERE id = ?", (doc_id,)).fetchone()
@@ -273,10 +322,10 @@ def chercher_texte(conn, termes, doc_id="", collection="", annee=None, limite=LI
             return None, (404, f"Document introuvable : `{doc_id}`.\n")
         return _chercher_texte_doc(root, ref, doc_id, doc_meta, termes, limite)
 
-    conds, params = [], []
     if collection:
-        conds.append("(d.collection = ? OR d.collection LIKE ?)")
-        params += [collection, f"{collection}%"]
+        return _chercher_texte_collection(conn, root, ref, collection, annee, termes, limite)
+
+    conds, params = [], []
     if annee is not None:
         conds.append("d.millesime = ?")
         params.append(annee)
@@ -311,6 +360,26 @@ def rendre_markdown(res):
         if tx.get("doc"):
             meta = [f"Document : {tx['titre']}", f"Collection : `{tx['collection']}`", f"Mode : {mode}", f"{tx['total']} résultat(s)"]
             lignes += [f"# Recherche dans `{tx['doc']}` : `{q}`", "", " · ".join(meta), ""]
+        elif "documents" in tx:
+            meta = [f"Collection : `{tx['collection']}`"]
+            if res.get("filtres", {}).get("annee") is not None:
+                meta.append(f"Année : {res['filtres']['annee']}")
+            meta += [f"Mode : {mode}", f"{tx['docs_trouves']} document(s) ({tx['docs_parcourus']} parcourus)", f"{tx['total']} résultat(s)"]
+            lignes += [f"# Recherche plein texte dans `{tx['collection']}` : `{q}`", "", " · ".join(meta), ""]
+            if tx["docs_parcourus"] < tx["docs_total"]:
+                lignes += [f"_Seuls les {tx['docs_parcourus']} documents les plus récents sur {tx['docs_total']} ont été parcourus ; préciser `collection` ou ajouter `annee`._", ""]
+            if not tx["documents"]:
+                lignes.append("_Aucun passage trouvé._")
+            for doc in tx["documents"]:
+                infos = [str(doc["millesime"])] if doc.get("millesime") else []
+                infos.append(f"{doc['total']} résultat(s)")
+                lignes += [f"## `{doc['doc']}` — {doc['titre']} ({' · '.join(infos)})", ""]
+                for r in doc["resultats"]:
+                    lignes.append(f"- **{r['titre']}** · `{r['ancre']}` · p. {r['page']} · `{r['lien']}`")
+                    if r.get("extrait"):
+                        lignes.extend(f"  > {el}" for el in r["extrait"].splitlines() if el)
+                lignes.append("")
+            return "\n".join(lignes).rstrip() + "\n"
         else:
             lignes += [f"# Recherche plein texte : `{q}`", "", f"Mode : {mode} · {tx['total']} résultat(s)", ""]
         if not tx["resultats"]:

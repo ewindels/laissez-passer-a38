@@ -291,6 +291,7 @@ def _write_llms_txt(dist, root, entries):
         "- Filtrer le catalogue par collection ou année : `GET /recherche?q=depenses+fiscales&collection=plf&annee=2026`",
         "- Chercher une clé dans une série (clé, intitulé courant et anciens intitulés) : `GET /recherche?serie=indicateurs-performance&q=P157`",
         "- Chercher en plein texte dans un document : `GET /recherche?doc=plf-2026-vm-t2&q=credit+impot+recherche`",
+        "- Chercher en plein texte dans une collection (ou préfixe, avec `&annee=` optionnel, groupé par document avec ancres `doc-id#bloc-id`) : `GET /recherche?q=malus&collection=plf/evaluations-prealables&type=texte`",
         "- Périmètre explicite : `&type=catalogue|series|texte|tout` ; réponse structurée : `&format=json`.",
         "",
         "Parcours conseillé : partir de `/recherche`, puis suivre directement les liens retournés (`resume/<clé>.md`, `sommaire/racine.md`, `texte/<bloc-id>.md`, `tableaux/<id>.json`).",
