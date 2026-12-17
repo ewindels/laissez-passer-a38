@@ -33361,6 +33361,27 @@
       ]
     },
     {
+      "id": "cour-des-comptes-2020-refere-fiscalite-dons-associations",
+      "collection": "cour-des-comptes/divers",
+      "titre": "La fiscalité des dons aux associations",
+      "sous_titre": "Référé S2020-1998 du 8 décembre 2020, Cour des comptes",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2020,
+      "type": "rapport-evaluation",
+      "date_publication": "2021-02-10",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/la-fiscalite-des-dons-aux-associations",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2021-02/20210210-refere-S2020-1998-fiscalite-dons-faveur-associations.pdf",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/cour-des-comptes/2020/refere-fiscalite-dons-associations.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
       "id": "cour-des-comptes-2021-aides-innovation",
       "collection": "cour-des-comptes/divers",
       "titre": "Les aides publiques à l'innovation des entreprises",
