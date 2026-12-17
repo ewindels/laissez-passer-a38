@@ -37514,6 +37514,27 @@
       ]
     },
     {
+      "id": "dares-2026-focus-ppv-2023",
+      "collection": "dares/divers",
+      "titre": "La prime de partage de la valeur en 2023 : quelle mise en œuvre dans les entreprises ?",
+      "sous_titre": "Dares Focus n° 13, mars 2026",
+      "emetteur": "dares",
+      "millesime": 2026,
+      "type": "note-analyse",
+      "date_publication": "2026-03-26",
+      "page_publication": "https://dares.travail-emploi.gouv.fr/publication/la-prime-de-partage-de-la-valeur-en-2023-quelle-mise-en-oeuvre-dans-les-entreprises",
+      "url_pdf": "https://dares.travail-emploi.gouv.fr/sites/default/files/6082f27a89604f5f5cac3355c63a6a28/Dares_DF_PPV_2023.pdf",
+      "recupere_le": "2026-12-17",
+      "fichier_local": "archive/dares/2026/focus-ppv-2023.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
       "id": "depp-2024-ni-07-bac-2023",
       "collection": "depp/resultats-baccalaureat",
       "titre": "Résultats définitifs de la session 2023 du baccalauréat : stabilisation des résultats après la crise sanitaire et la mise en place du nouveau baccalauréat général",

@@ -1,0 +1,4 @@
+{"bloc": "p001-t361", "champ": "colonnes[2]", "avant": "Entrepr de 10 sal ou plu", "apres": "Entreprises de 10 salariés ou plus", "nature": "extraction", "motif": "en-tete-entremele", "auteur": "agent", "date": "2026-12-17", "id": 1}
+{"bloc": "p001-t361", "champ": "colonnes[3]", "avant": "ises Ensemble ariés des s entreprises", "apres": "Ensemble des entreprises", "nature": "extraction", "motif": "en-tete-entremele", "auteur": "agent", "date": "2026-12-17", "id": 2}
+{"bloc": "p001-t361", "champ": "en_tetes[0][2]", "avant": "Entrepr de 10 sal ou plu", "apres": "Entreprises de 10 salariés ou plus", "nature": "extraction", "motif": "en-tete-entremele", "auteur": "agent", "date": "2026-12-17", "id": 3}
+{"bloc": "p001-t361", "champ": "en_tetes[0][3]", "avant": "ises Ensemble ariés des s entreprises", "apres": "Ensemble des entreprises", "nature": "extraction", "motif": "en-tete-entremele", "auteur": "agent", "date": "2026-12-17", "id": 4}
