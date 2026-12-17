@@ -357,6 +357,93 @@ def _arreter_ancien_serveur(port):
     return arrete
 
 
+def _vue_texte(url_path, resolve_path):
+    """`<dossier>/texte/<id>.md[?complet=1]` (`resolve_path` : celui de `servir`) : vue Markdown avec en-tête minimal (titre, page, fil
+    d'Ariane) et taille bornée pour les sections parentes (> seuil), comme `worker/index.js`. Si `<id>`
+    est un bloc feuille présent dans `blocs.jsonl`, résout vers sa section parente (ou l'introduction)."""
+    import re
+    import urllib.parse
+
+    from . import vues as md_mod
+    parsed = urllib.parse.urlsplit(url_path)
+    m = re.match(r"^/*(.+/texte)/([^/]+)\.md$", parsed.path)
+    vues_path = m and resolve_path(f"/{m.group(1)}.vues.json")
+    if not vues_path:
+        return None
+    with open(vues_path) as f:
+        vues = json.load(f)
+    bid = urllib.parse.unquote(m.group(2))
+    complet = urllib.parse.parse_qs(parsed.query).get("complet", [""])[0] in ("1", "true")
+    md_path = vues_path[: -len(".vues.json")] + ".md"
+    if not os.path.isfile(md_path):
+        return None
+    resolved_id, ancre = bid, None
+    plage = md_mod.plage_vue_texte(vues, bid, complet=complet)
+    if not plage:
+        doc_rel = m.group(1)[: -len("/texte")]
+        blocs_path = resolve_path(f"/{doc_rel}/blocs.jsonl")
+        trouve = md_mod.trouver_bloc_parent(blocs_path, bid, vues.get("blocs"))
+        if not trouve:
+            return None
+        bloc_feuille, parent_id = trouve
+        ancre = {"id": bid, "type": bloc_feuille.get("type") or "bloc", "page": bloc_feuille.get("page") or 1}
+        if parent_id is None:
+            with open(md_path, "rb") as f:
+                md_bytes = f.read()
+            debut, fin = md_mod.plage_intro_texte(md_bytes, vues)
+            corps = md_bytes[debut:fin].decode("utf-8") if fin > debut else ""
+            return md_mod.rendre_vue_intro(vues, corps, ancre).encode("utf-8")
+        resolved_id = parent_id
+        plage = md_mod.plage_vue_texte(vues, resolved_id, complet=complet)
+        if not plage:
+            return None
+    debut, fin = plage
+    corps = ""
+    if fin > debut:
+        with open(md_path, "rb") as f:
+            f.seek(debut)
+            corps = f.read(fin - debut).decode("utf-8")
+    return md_mod.rendre_vue_texte(vues, resolved_id, corps, complet=complet, ancre=ancre).encode("utf-8")
+
+
+def _vue_sommaire(url_path, resolve_path):
+    """Repli de `<dossier>/sommaire/<id>.md` quand `<id>` n'a pas son propre morceau dans
+    `sommaire.octets.json` (section feuille, tableau ou bloc feuille de `blocs.jsonl`) : résout vers le
+    sommaire parent le plus proche, comme `worker/index.js`."""
+    import re
+    import urllib.parse
+
+    from . import vues as md_mod
+    parsed = urllib.parse.urlsplit(url_path)
+    m = re.match(r"^/*(.+/sommaire)/([^/]+)\.md$", parsed.path)
+    som_idx = m and resolve_path(f"/{m.group(1)}.octets.json")
+    if not som_idx:
+        return None
+    som_md = som_idx[: -len(".octets.json")] + ".md"
+    if not os.path.isfile(som_md):
+        return None
+    with open(som_idx) as f:
+        som_octets = json.load(f)
+    bid = urllib.parse.unquote(m.group(2))
+    doc_rel = m.group(1)[: -len("/sommaire")]
+    vues_path = resolve_path(f"/{doc_rel}/texte.vues.json")
+    vues = None
+    if vues_path:
+        with open(vues_path) as f:
+            vues = json.load(f)
+    blocs_path = resolve_path(f"/{doc_rel}/blocs.jsonl")
+    res = md_mod.resoudre_sommaire_parent(som_octets, bid, vues=vues, blocs_path=blocs_path)
+    if not res:
+        return None
+    resolved_id, raison = res
+    debut, fin = som_octets[resolved_id]
+    with open(som_md, "rb") as f:
+        f.seek(debut)
+        corps = f.read(fin - debut).decode("utf-8")
+    url_base = (vues or {}).get("base") or f"/{doc_rel}"
+    return md_mod.inserer_note_sommaire(corps, bid, raison, resolved_id, url_base).encode("utf-8")
+
+
 def servir(root, host="127.0.0.1", port=8787):
     """Sert le bucket public en local (avec HTTP Range 206, comme Cloudflare R2) pour tester l'interface agent."""
     import errno
@@ -389,85 +476,6 @@ def servir(root, host="127.0.0.1", port=8787):
         if not os.path.isfile(p) and base == site_dir and re.fullmatch(MODELE_ENTITE, sub):
             p = os.path.join(site_dir, "s", "entite.html")  # une entité de série : le modèle, comme le Worker
         return p if os.path.isfile(p) else None
-
-    def resolve_vue_texte(url_path):
-        """`<dossier>/texte/<id>.md[?complet=1]` : vue Markdown avec en-tête minimal (titre, page, fil
-        d'Ariane) et taille bornée pour les sections parentes (> seuil), comme `worker/index.js`. Si `<id>`
-        est un bloc feuille présent dans `blocs.jsonl`, résout vers sa section parente (ou l'introduction)."""
-        from . import markdown as md_mod
-        parsed = urllib.parse.urlsplit(url_path)
-        m = re.match(r"^/*(.+/texte)/([^/]+)\.md$", parsed.path)
-        vues_path = m and resolve_path(f"/{m.group(1)}.vues.json")
-        if not vues_path:
-            return None
-        with open(vues_path) as f:
-            vues = json.load(f)
-        bid = urllib.parse.unquote(m.group(2))
-        complet = urllib.parse.parse_qs(parsed.query).get("complet", [""])[0] in ("1", "true")
-        md_path = vues_path[: -len(".vues.json")] + ".md"
-        if not os.path.isfile(md_path):
-            return None
-        resolved_id, ancre = bid, None
-        plage = md_mod.plage_vue_texte(vues, bid, complet=complet)
-        if not plage:
-            doc_rel = m.group(1)[: -len("/texte")]
-            blocs_path = resolve_path(f"/{doc_rel}/blocs.jsonl")
-            trouve = md_mod.trouver_bloc_parent(blocs_path, bid, vues.get("blocs"))
-            if not trouve:
-                return None
-            bloc_feuille, parent_id = trouve
-            ancre = {"id": bid, "type": bloc_feuille.get("type") or "bloc", "page": bloc_feuille.get("page") or 1}
-            if parent_id is None:
-                with open(md_path, "rb") as f:
-                    md_bytes = f.read()
-                debut, fin = md_mod.plage_intro_texte(md_bytes, vues)
-                corps = md_bytes[debut:fin].decode("utf-8") if fin > debut else ""
-                return md_mod.rendre_vue_intro(vues, corps, ancre).encode("utf-8")
-            resolved_id = parent_id
-            plage = md_mod.plage_vue_texte(vues, resolved_id, complet=complet)
-            if not plage:
-                return None
-        debut, fin = plage
-        corps = ""
-        if fin > debut:
-            with open(md_path, "rb") as f:
-                f.seek(debut)
-                corps = f.read(fin - debut).decode("utf-8")
-        return md_mod.rendre_vue_texte(vues, resolved_id, corps, complet=complet, ancre=ancre).encode("utf-8")
-
-    def resolve_vue_sommaire(url_path):
-        """Repli de `<dossier>/sommaire/<id>.md` quand `<id>` n'a pas son propre morceau dans
-        `sommaire.octets.json` (section feuille, tableau ou bloc feuille de `blocs.jsonl`) : résout vers le
-        sommaire parent le plus proche, comme `worker/index.js`."""
-        from . import markdown as md_mod
-        parsed = urllib.parse.urlsplit(url_path)
-        m = re.match(r"^/*(.+/sommaire)/([^/]+)\.md$", parsed.path)
-        som_idx = m and resolve_path(f"/{m.group(1)}.octets.json")
-        if not som_idx:
-            return None
-        som_md = som_idx[: -len(".octets.json")] + ".md"
-        if not os.path.isfile(som_md):
-            return None
-        with open(som_idx) as f:
-            som_octets = json.load(f)
-        bid = urllib.parse.unquote(m.group(2))
-        doc_rel = m.group(1)[: -len("/sommaire")]
-        vues_path = resolve_path(f"/{doc_rel}/texte.vues.json")
-        vues = None
-        if vues_path:
-            with open(vues_path) as f:
-                vues = json.load(f)
-        blocs_path = resolve_path(f"/{doc_rel}/blocs.jsonl")
-        res = md_mod.resoudre_sommaire_parent(som_octets, bid, vues=vues, blocs_path=blocs_path)
-        if not res:
-            return None
-        resolved_id, raison = res
-        debut, fin = som_octets[resolved_id]
-        with open(som_md, "rb") as f:
-            f.seek(debut)
-            corps = f.read(fin - debut).decode("utf-8")
-        url_base = (vues or {}).get("base") or f"/{doc_rel}"
-        return md_mod.inserer_note_sommaire(corps, bid, raison, resolved_id, url_base).encode("utf-8")
 
     def resolve_ligne(url_path):
         """`<dossier>/<nom>/<id>.json` (ou `.md`), que rien ne stocke : la plage de `<dossier>/<nom>.jsonl` (ou
@@ -506,13 +514,13 @@ def servir(root, host="127.0.0.1", port=8787):
                 data = None
                 base, size = 0, p and os.path.getsize(p)
                 if not p:
-                    data = resolve_vue_texte(self.path)
+                    data = _vue_texte(self.path, resolve_path)
                     if data is not None:
                         size = len(data)
                         ctype = "text/plain; charset=utf-8"
                     elif (t := resolve_ligne(self.path)):
                         p, base, size = t
-                    elif (data := resolve_vue_sommaire(self.path)) is not None:
+                    elif (data := _vue_sommaire(self.path, resolve_path)) is not None:
                         size = len(data)
                         ctype = "text/plain; charset=utf-8"
             if not p and data is None:

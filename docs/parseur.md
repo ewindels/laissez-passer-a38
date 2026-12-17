@@ -55,7 +55,7 @@ Un changement des contrôles (`controles.py`, `admission.py`, `signalements.py`,
 1. `extraire_pdf` (`parseur/extraction.py`) : `source.redresser` (page tournée à texte perpendiculaire : rotation retirée, tout se lit dans le sens de lecture), `source.page_lines`, `parseur.is_card_page`, `source.prefetch_tables` / `source.page_tables` (cache `dist/cache/tables/`), `titres.heading_styles`, lecture page par page (`parseur.parse_page` ou `page.generic_page`), recollements (`merge_tables_across_pages`, `merge_across_pages`, `attach_table_notes`) et `liens.resolve_links`.
 2. `appliquer_surcouches` : coquilles d'office (`coquilles.appliquer`, avec le hook `parseur.coquilles`) puis corrections manuelles (`corrections.apply`).
 3. `structurer_tableaux` : valeurs (`structure.table_values`), totaux (`totaux.calculs`, avec `parseur.exclure_colonne_total`), structure logique (`structure.rangees`, `colonnes_chemins`, `totaux.calculs_publies`), légende et nom du tableau (`schemas.legende`, `schemas.noms` : chemin des titres au-dessus), schémas de famille (`schemas.du_parseur`, `schemas.appliquer`), `enrichir_tableaux`, `enregistrements`, puis défauts de grille publiés (`defauts`, `valeurs` vidées pour deux montants lus en un).
-4. `ecrire_document` : écriture de `corpus/…` (`sortie.py`, `markdown.py`) et, dans `controles.json`, ce que la production a mesuré (couverture par page et finale, avertissements, corrections, coquilles, règles).
+4. `ecrire_document` : écriture de `corpus/…` (`sortie.py`, `markdown.py`, `vues.py`) et, dans `controles.json`, ce que la production a mesuré (couverture par page et finale, avertissements, corrections, coquilles, règles).
 
 Puis `verification.verifier` relit cette sortie (`lire`, `calculs_internes`) : contrôles déterministes (`controles.py`), contrôles de collection (`parseur.controles`), signalements et statut (`admission.statut`), en-tête de `texte.md` et octets de `plan.json` (`markdown.reecrire_entete`). Un contrôle ne lit que ce qui est publié ; ce qui lui manque est une donnée à publier par la production.
 
@@ -88,6 +88,7 @@ Après les constructions, `lpa38 build` lance `rapprochements.passe` sur chaque 
 | Appels de note non reliés ou `[1]` au corps du texte | `resolve_links`, `BRACKET_CALL` | `parseur/liens.py` |
 | En-tête courant multiligne, éléments de gabarit répétés à position fixe (en-têtes, pieds, numéros de page : `gabarit-repete`) ou décalage de pagination | `mark_running_header`, `zone`, `page_offset`, `extraire_pdf` | `parseur/zones.py` ; `parseur/extraction.py` |
 | Rendu Markdown (alignement, légende, liens de note, en-tête YAML) | `render_markdown`, `update_frontmatter`, `reecrire_entete`, `_table`, `table_caption` | `markdown.py` |
+| Sommaire et vues `texte/<id>.md` (index, vue bornée, ancre résolue vers sa section ou son sommaire parent) | `sommaires`, `vues_texte`, `rendre_vue_texte`, `resoudre_sommaire_parent` | `vues.py` |
 
 **Intertitres au corps du texte (`parseur/titres.py`, `parseur/source.py`, `parseur/blocs.py`) :**
 - `HeadingStyles.minor_level` reconnaît les intertitres soulignés (`_mark_underlined`), numérotés sur ≥ 2 rangs en italique ou en romain suivi d'une majuscule sans ponctuation finale ni deux-points, ou sur ≥ 3 rangs en romain, au corps principal ou secondaire (`heading_styles`, `others`).

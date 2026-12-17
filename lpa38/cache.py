@@ -33,6 +33,7 @@ MODULES_PRODUCTION = (
     "corrections.py",
     "schemas.py",
     "markdown.py",
+    "vues.py",
     "sortie.py",
     "cache.py",
 )

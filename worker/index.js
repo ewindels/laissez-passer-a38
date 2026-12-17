@@ -88,7 +88,7 @@ function formatKo(octets) {
   return `${Math.round(octets / 1000).toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ")} Ko`;
 }
 
-// Même logique que `lpa38.markdown.trouver_bloc_parent`.
+// Même logique que `lpa38.vues.trouver_bloc_parent`.
 function trouverBlocParent(blocsText, id, vuesBlocs = null) {
   let dernierTitre = null;
   let pos = 0;
@@ -138,7 +138,7 @@ function plageIntroTexte(mdBytes, vues) {
   return [debut, Math.max(debut, fin)];
 }
 
-// Même mise en forme que `lpa38.markdown.rendre_vue_texte`.
+// Même mise en forme que `lpa38.vues.rendre_vue_texte`.
 function rendreVueTexte(vues, id, corps, borne, ancre = null) {
   const bloc = vues.blocs[id];
   const base = vues.base || "";

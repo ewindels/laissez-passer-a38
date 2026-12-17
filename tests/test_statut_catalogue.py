@@ -14,7 +14,8 @@ import tempfile
 import unittest
 from unittest import mock
 
-from lpa38 import admission, depot, markdown, series, site
+from lpa38 import admission, depot, series, site
+from lpa38 import vues as vues_mod
 from lpa38.series import vues as series_vues
 
 ROOT_DEPOT = pathlib.Path(__file__).resolve().parent.parent
@@ -132,7 +133,7 @@ class TestPublicationFiltreeSansStatut(unittest.TestCase):
 
     def test_sommaire_sans_statut_ni_bandeau_brut(self):
         sections = [{"id": "p001-y100", "page": 1, "niveau": 1, "titre": "Intro", "octets": [0, 120]}]
-        som, octets = markdown.sommaires("/corpus/demo/doc-ok", "Document test", sections, [])
+        som, octets = vues_mod.sommaires("/corpus/demo/doc-ok", "Document test", sections, [])
         racine = som.encode("utf-8")[octets["racine"][0]:octets["racine"][1]].decode("utf-8")
         self.assertNotIn("Statut :", racine)
         self.assertNotIn("Avertissement", racine)

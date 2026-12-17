@@ -15,6 +15,7 @@ import urllib.request
 from unittest import mock
 
 from lpa38 import depot, markdown, site, verification
+from lpa38 import vues as vues_mod
 
 
 def _meta(statut="admis"):
@@ -69,14 +70,14 @@ def _construire_vues(statut="admis"):
          "colonnes": ["Titre", "2026"], "lignes": 2, "octets": plages["p002-t300"]}
     ]
     base = f"/corpus/{meta['collection']}/{meta['id']}"
-    vues = markdown.vues_texte(base, meta["titre"], md, sections, tableaux)
+    vues = vues_mod.vues_texte(base, meta["titre"], md, sections, tableaux)
     return meta, blocks, md, sections, plages, vues
 
 
 def _lire_vue(vues, md, bloc_id, complet=False):
-    debut, fin = markdown.plage_vue_texte(vues, bloc_id, complet=complet)
+    debut, fin = vues_mod.plage_vue_texte(vues, bloc_id, complet=complet)
     corps = md.encode("utf-8")[debut:fin].decode("utf-8")
-    return markdown.rendre_vue_texte(vues, bloc_id, corps, complet=complet)
+    return vues_mod.rendre_vue_texte(vues, bloc_id, corps, complet=complet)
 
 
 @contextlib.contextmanager
@@ -156,7 +157,7 @@ class TestVueTexteBorne(unittest.TestCase):
         _, _, md, _, _, vues = _construire_vues()
 
         # Petite section parente (<= seuil) : pas bornée, contient sa sous-section
-        self.assertFalse(markdown.est_bornee(vues, "p006-y100"))
+        self.assertFalse(vues_mod.est_bornee(vues, "p006-y100"))
         petite = _lire_vue(vues, md, "p006-y100")
         self.assertIn("# Partie II — Synthèse", petite)
         self.assertIn("Texte court de la partie II.", petite)
@@ -167,8 +168,8 @@ class TestVueTexteBorne(unittest.TestCase):
 
         # Grosse section feuille (> seuil, sans sous-sections) : pas bornée, texte complet
         b_feuille = vues["blocs"]["p007-y100"]
-        self.assertGreater(b_feuille["octets"][1] - b_feuille["octets"][0], markdown.SEUIL_SECTION_BORNE)
-        self.assertFalse(markdown.est_bornee(vues, "p007-y100"))
+        self.assertGreater(b_feuille["octets"][1] - b_feuille["octets"][0], vues_mod.SEUIL_SECTION_BORNE)
+        self.assertFalse(vues_mod.est_bornee(vues, "p007-y100"))
         feuille = _lire_vue(vues, md, "p007-y100")
         self.assertIn("# Partie III — Annexe feuille", feuille)
         self.assertIn("Annexe méthodologique complète sans sous-section.", feuille)
@@ -177,8 +178,8 @@ class TestVueTexteBorne(unittest.TestCase):
     def test_grosse_section_parente_bornee_par_defaut_et_complet(self):
         _, _, md, _, _, vues = _construire_vues()
         b_parent = vues["blocs"]["p001-y100"]
-        self.assertGreater(b_parent["octets"][1] - b_parent["octets"][0], markdown.SEUIL_SECTION_BORNE)
-        self.assertTrue(markdown.est_bornee(vues, "p001-y100"))
+        self.assertGreater(b_parent["octets"][1] - b_parent["octets"][0], vues_mod.SEUIL_SECTION_BORNE)
+        self.assertTrue(vues_mod.est_bornee(vues, "p001-y100"))
 
         bornee = _lire_vue(vues, md, "p001-y100", complet=False)
         self.assertIn("# Partie I — Crédits", bornee)
@@ -197,10 +198,10 @@ class TestVueTexteBorne(unittest.TestCase):
         self.assertIn("Chapitre B — Indicateurs · `p004-y100` · p. 4 ·", bornee)
         self.assertIn("`/corpus/demo/demo-2026/texte/p004-y100.md`", bornee)
         self.assertIn("`/corpus/demo/demo-2026/texte/p001-y100.md?complet=1`", bornee)
-        self.assertLess(len(bornee.encode("utf-8")), markdown.SEUIL_SECTION_BORNE)
+        self.assertLess(len(bornee.encode("utf-8")), vues_mod.SEUIL_SECTION_BORNE)
 
         # Avec complet=True : texte complet + en-tête, sans section bornée
-        self.assertFalse(markdown.est_bornee(vues, "p001-y100", complet=True))
+        self.assertFalse(vues_mod.est_bornee(vues, "p001-y100", complet=True))
         complet = _lire_vue(vues, md, "p001-y100", complet=True)
         self.assertIn("# Partie I — Crédits", complet)
         self.assertIn("Chapeau introductif de la partie I avant les chapitres.", complet)
@@ -332,8 +333,8 @@ class TestResolutionBlocsFeuilles(unittest.TestCase):
              "colonnes": ["Titre", "2026"], "lignes": 2, "octets": plages["p002-t300"]}
         ]
         base = f"/corpus/{meta['collection']}/{meta['id']}"
-        vues = markdown.vues_texte(base, meta["titre"], md, sections, tableaux)
-        som, som_octets = markdown.sommaires(base, meta["titre"], sections, tableaux)
+        vues = vues_mod.vues_texte(base, meta["titre"], md, sections, tableaux)
+        som, som_octets = vues_mod.sommaires(base, meta["titre"], sections, tableaux)
         out = os.path.join(root, "corpus", "demo", "demo-2026")
         os.makedirs(out)
         with open(os.path.join(out, "blocs.jsonl"), "w") as f:

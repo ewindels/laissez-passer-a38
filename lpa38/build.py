@@ -9,7 +9,8 @@ import pymupdf
 
 from . import __version__, cache, coquilles, corrections, depot, collection, schemas, sortie, structure, \
     tableur, totaux, verification
-from .markdown import render_markdown, sommaires, vues_texte
+from .markdown import render_markdown
+from .vues import sommaires, vues_texte
 from .parseur import pipeline, source
 from .parseur.extraction import couverture_finale, extraire_pdf
 from .parseur.texte import deux_montants_lus

@@ -16,6 +16,7 @@ import urllib.request
 from unittest import mock
 
 from lpa38 import depot, markdown, recherche, site
+from lpa38 import vues as vues_mod
 
 
 @contextlib.contextmanager
@@ -167,7 +168,7 @@ def _creer_fixture(root):
     }
     plages_d1 = {}
     md_d1, sections_d1 = markdown.render_markdown(meta_d1, blocs_d1, plages=plages_d1)
-    vues_d1 = markdown.vues_texte(
+    vues_d1 = vues_mod.vues_texte(
         "/corpus/plf/voies-et-moyens-t2/plf-2026-vm-t2", meta_d1["titre"], md_d1, sections_d1, []
     )
     with open(os.path.join(d1, "document.json"), "w", encoding="utf-8") as f:
@@ -432,7 +433,7 @@ class TestRechercheUnitaire(unittest.TestCase):
                 }
                 plages = {}
                 md_txt, secs = markdown.render_markdown(meta, blocs, plages=plages)
-                vues = markdown.vues_texte(f"/corpus/plf/evaluations-prealables/{did}", meta["titre"], md_txt, secs, [])
+                vues = vues_mod.vues_texte(f"/corpus/plf/evaluations-prealables/{did}", meta["titre"], md_txt, secs, [])
                 with open(os.path.join(ddir, "document.json"), "w", encoding="utf-8") as f:
                     json.dump(meta, f, ensure_ascii=False)
                 with open(os.path.join(ddir, "texte.md"), "w", encoding="utf-8") as f:
