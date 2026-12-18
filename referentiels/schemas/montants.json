@@ -1549,6 +1549,656 @@
           }
         }
       }
+    },
+    {
+      "nom": "maprimerenov",
+      "domaine": "logement",
+      "titre": "MaPrimeRénov' et aides de l'Anah à la rénovation énergétique : crédits de l'État et logements aidés",
+      "collections": [
+        "plf/jaune-renovation-energetique"
+      ],
+      "unite": "M€",
+      "description": "Lecteur déclaratif (sans Python) : deux tableaux pluriannuels du Jaune « Rénovation énergétique des bâtiments ». Les crédits de paiement versés à l'Anah par les programmes 174, 362 et 135 pour les aides à la rénovation énergétique (PLF 2026 et 2027 ; le tableau du PLF 2025, limité à la prime de transition énergétique, a un autre périmètre et n'est pas lu), et le nombre de logements aidés (ligne « Total MaPrimeRénov' », PLF 2024 à 2027).",
+      "source": [
+        "plf-2024-jaune-renovation-energetique#p013-t240",
+        "plf-2025-jaune-renovation-energetique#p016-t217",
+        "plf-2026-jaune-renovation-energetique#p014-t188",
+        "plf-2026-jaune-renovation-energetique#p017-t071",
+        "plf-2027-jaune-renovation-energetique#p015-t434",
+        "plf-2027-jaune-renovation-energetique#p019-t368"
+      ],
+      "formes": [
+        {
+          "nom": "credits-anah-renovation",
+          "sens": "Crédits de paiement de l'État consacrés aux aides à la rénovation énergétique versées par l'Anah, une rangée par programme, en M€ (estimation conventionnelle).",
+          "reconnaitre": {
+            "nom": "credits de l.etat consacres aux aides a la renovation energetique verse",
+            "libelles": "^en m€\\|",
+            "rangee": "^p174$"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^p174$",
+              {
+                "poste": "credits-p174",
+                "nom_poste": "Crédits de l'État versés à l'Anah pour la rénovation énergétique, programme 174"
+              }
+            ],
+            [
+              "^p362$",
+              {
+                "poste": "credits-p362",
+                "nom_poste": "Crédits de l'État versés à l'Anah pour la rénovation énergétique, programme 362 (plan de relance)"
+              }
+            ],
+            [
+              "^p135$",
+              {
+                "poste": "credits-p135",
+                "nom_poste": "Crédits de l'État versés à l'Anah pour la rénovation énergétique, programme 135"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^20\\d{2}( \\((prev|plf)\\))?$",
+              "grandeur": "cp",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis",
+              "selon_exercice": {
+                "N": {
+                  "nature": "prevision",
+                  "reference": "plf"
+                },
+                "N-1": {
+                  "nature": "prevision",
+                  "reference": "prevision"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "nom": "logements-maprimerenov",
+          "sens": "Nombre de logements aidés par MaPrimeRénov' et les aides de l'Anah à la rénovation énergétique, par an.",
+          "reconnaitre": {
+            "rangee": "^total (mpr anah|maprimerenov).*\\(logements\\)$",
+            "colonnes": "^20\\d{2}"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^total (mpr anah|maprimerenov).*\\(logements\\)$",
+              {
+                "poste": "logements",
+                "nom_poste": "Logements aidés par MaPrimeRénov' et les aides de l'Anah à la rénovation énergétique"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^20\\d{2}( \\(prev\\))?$",
+              "grandeur": "nombre",
+              "unite": "logements",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis",
+              "selon_exercice": {
+                "N": {
+                  "nature": "prevision",
+                  "reference": "plf"
+                },
+                "N-1": {
+                  "nature": "prevision",
+                  "reference": "prevision"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "serie": {
+        "cle": "maprimerenov:{poste}",
+        "intitule": "{nom_poste}",
+        "unites": {
+          "cp": "M€",
+          "nombre": "logements"
+        },
+        "resume": [
+          "grandeur",
+          "nature",
+          "reference"
+        ],
+        "meta": {
+          "description": "Crédits de l'État versés à l'Anah pour les aides à la rénovation énergétique (MaPrimeRénov' et les autres aides de l'Anah), par programme budgétaire et par an, et nombre de logements aidés, lus dans les Jaunes « Rénovation énergétique des bâtiments ». Les crédits sont une estimation conventionnelle de l'État, dont la méthode change en 2025 ; ils ne comprennent pas les ressources propres de l'Anah. Le total de l'année n'est pas imprimé : c'est la somme des trois programmes.",
+          "cle": "maprimerenov:<credits-p174|credits-p362|credits-p135|logements>",
+          "grandeurs": {
+            "cp": "Crédits de paiement versés à l'Anah, en millions d'euros courants",
+            "nombre": "Nombre de logements aidés (MaPrimeRénov' et, selon les éditions, Sérénité, Parcours accompagné, Copropriétés, Loc'Avantages et Ma Prime Logement Décent)"
+          },
+          "natures": {
+            "realisation": "Montant ou nombre constaté",
+            "prevision": "Prévision de l'année N-1 (en cours) ou N (projet de loi de finances)"
+          }
+        }
+      }
+    },
+    {
+      "nom": "minima-sociaux",
+      "domaine": "protection-sociale",
+      "titre": "Minima sociaux et prime d'activité : allocataires et dépenses (Drees)",
+      "collections": [
+        "drees/minima-sociaux-tableurs"
+      ],
+      "unite": "M€ constants 2025",
+      "description": "Lecteur déclaratif (sans Python) : les classeurs nationaux du jeu « Minima sociaux, RSA et prime d'activité » de l'open data de la Drees. Dépenses d'allocations par dispositif depuis 2009, en millions d'euros constants, et nombre d'allocataires au 31 décembre, France métropolitaine (depuis 1990) et France (depuis 1999). Les dépenses moyennes par allocataire, les personnes couvertes et le détail du RSA (majoré, jeune) ne sont pas lus.",
+      "source": [
+        "drees-2026-minima-sociaux-depenses#p002-t003",
+        "drees-2026-minima-sociaux-effectifs#p002-t003",
+        "drees-2026-minima-sociaux-effectifs#p003-t003",
+        "drees-2026-rsa-prime-activite-effectifs#p002-t005",
+        "drees-2026-rsa-prime-activite-effectifs#p002-t034"
+      ],
+      "formes": [
+        {
+          "nom": "depenses-minima",
+          "sens": "Dépenses annuelles d'allocations par dispositif, en millions d'euros constants de 2025, France.",
+          "reconnaitre": {
+            "unite": "^en millions d.euros constants 2025$",
+            "rangee": "^ensemble des minima sociaux$"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^rsa\\d|^revenu de solidarite active",
+              {
+                "dispositif": "rsa",
+                "nom_dispositif": "Revenu de solidarité active (RSA)"
+              }
+            ],
+            [
+              "^revenu minimum d.insertion",
+              {
+                "dispositif": "rmi",
+                "nom_dispositif": "Revenu minimum d'insertion (RMI)"
+              }
+            ],
+            [
+              "^allocation de parent isole",
+              {
+                "dispositif": "api",
+                "nom_dispositif": "Allocation de parent isolé (API)"
+              }
+            ],
+            [
+              "^aah|^allocation aux adultes handicapes",
+              {
+                "dispositif": "aah",
+                "nom_dispositif": "Allocation aux adultes handicapés (AAH)"
+              }
+            ],
+            [
+              "^minimum vieillesse|^allocation supplementaire vieillesse",
+              {
+                "dispositif": "minimum-vieillesse",
+                "nom_dispositif": "Minimum vieillesse (ASV et Aspa)"
+              }
+            ],
+            [
+              "^ass\\d|^allocation de solidarite specifique",
+              {
+                "dispositif": "ass",
+                "nom_dispositif": "Allocation de solidarité spécifique (ASS)"
+              }
+            ],
+            [
+              "^asi\\b|^allocation supplementaire d.invalidite",
+              {
+                "dispositif": "asi",
+                "nom_dispositif": "Allocation supplémentaire d'invalidité (ASI)"
+              }
+            ],
+            [
+              "^ada\\d|^allocation pour demandeur d.asile",
+              {
+                "dispositif": "ada",
+                "nom_dispositif": "Allocation pour demandeur d'asile (ADA)"
+              }
+            ],
+            [
+              "^ata\\b|^allocation d.insertion",
+              {
+                "dispositif": "ata",
+                "nom_dispositif": "Allocation temporaire d'attente (ATA) et allocation d'insertion (AI)"
+              }
+            ],
+            [
+              "^aer-r|^allocation equivalent retraite",
+              {
+                "dispositif": "aer",
+                "nom_dispositif": "Allocation équivalent retraite de remplacement (AER-R) et allocation transitoire de solidarité (ATS)"
+              }
+            ],
+            [
+              "^rso\\b|^revenu de solidarite \\(rso\\)",
+              {
+                "dispositif": "rso",
+                "nom_dispositif": "Revenu de solidarité (RSO)"
+              }
+            ],
+            [
+              "^av\\b|^allocation veuvage",
+              {
+                "dispositif": "av",
+                "nom_dispositif": "Allocation veuvage (AV)"
+              }
+            ],
+            [
+              "^ati\\b|^allocation des travailleurs independants",
+              {
+                "dispositif": "ati",
+                "nom_dispositif": "Allocation des travailleurs indépendants (ATI)"
+              }
+            ],
+            [
+              "^aide a la reinsertion familiale",
+              {
+                "dispositif": "avfs",
+                "nom_dispositif": "Aide à la vie familiale et sociale (AVFS) et aide à la réinsertion familiale et sociale (ARFS)"
+              }
+            ],
+            [
+              "^ensemble",
+              {
+                "dispositif": "ensemble",
+                "nom_dispositif": "Ensemble des minima sociaux"
+              }
+            ],
+            [
+              "^prime d.activite$",
+              {
+                "dispositif": "prime-activite",
+                "nom_dispositif": "Prime d'activité"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "colonnes": [
+            {
+              "motif": "^20\\d{2}$",
+              "grandeur": "depense",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis",
+              "perimetre": "france",
+              "nom_champ": "France"
+            }
+          ]
+        },
+        {
+          "nom": "allocataires-minima-metropole",
+          "sens": "Nombre d'allocataires au 31 décembre par dispositif, France métropolitaine, depuis 1990. Deux colonnes pour une même année : l'ancienne méthode (à gauche), puis la nouvelle.",
+          "reconnaitre": {
+            "libelles": "^\\|1990\\|"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^rsa\\d|^revenu de solidarite active",
+              {
+                "dispositif": "rsa",
+                "nom_dispositif": "Revenu de solidarité active (RSA)"
+              }
+            ],
+            [
+              "^revenu minimum d.insertion",
+              {
+                "dispositif": "rmi",
+                "nom_dispositif": "Revenu minimum d'insertion (RMI)"
+              }
+            ],
+            [
+              "^allocation de parent isole",
+              {
+                "dispositif": "api",
+                "nom_dispositif": "Allocation de parent isolé (API)"
+              }
+            ],
+            [
+              "^aah|^allocation aux adultes handicapes",
+              {
+                "dispositif": "aah",
+                "nom_dispositif": "Allocation aux adultes handicapés (AAH)"
+              }
+            ],
+            [
+              "^minimum vieillesse|^allocation supplementaire vieillesse",
+              {
+                "dispositif": "minimum-vieillesse",
+                "nom_dispositif": "Minimum vieillesse (ASV et Aspa)"
+              }
+            ],
+            [
+              "^ass\\d|^allocation de solidarite specifique",
+              {
+                "dispositif": "ass",
+                "nom_dispositif": "Allocation de solidarité spécifique (ASS)"
+              }
+            ],
+            [
+              "^asi\\b|^allocation supplementaire d.invalidite",
+              {
+                "dispositif": "asi",
+                "nom_dispositif": "Allocation supplémentaire d'invalidité (ASI)"
+              }
+            ],
+            [
+              "^ada\\d|^allocation pour demandeur d.asile",
+              {
+                "dispositif": "ada",
+                "nom_dispositif": "Allocation pour demandeur d'asile (ADA)"
+              }
+            ],
+            [
+              "^ata\\b|^allocation d.insertion",
+              {
+                "dispositif": "ata",
+                "nom_dispositif": "Allocation temporaire d'attente (ATA) et allocation d'insertion (AI)"
+              }
+            ],
+            [
+              "^aer-r|^allocation equivalent retraite",
+              {
+                "dispositif": "aer",
+                "nom_dispositif": "Allocation équivalent retraite de remplacement (AER-R) et allocation transitoire de solidarité (ATS)"
+              }
+            ],
+            [
+              "^rso\\b|^revenu de solidarite \\(rso\\)",
+              {
+                "dispositif": "rso",
+                "nom_dispositif": "Revenu de solidarité (RSO)"
+              }
+            ],
+            [
+              "^av\\b|^allocation veuvage",
+              {
+                "dispositif": "av",
+                "nom_dispositif": "Allocation veuvage (AV)"
+              }
+            ],
+            [
+              "^ati\\b|^allocation des travailleurs independants",
+              {
+                "dispositif": "ati",
+                "nom_dispositif": "Allocation des travailleurs indépendants (ATI)"
+              }
+            ],
+            [
+              "^aide a la reinsertion familiale",
+              {
+                "dispositif": "avfs",
+                "nom_dispositif": "Aide à la vie familiale et sociale (AVFS) et aide à la réinsertion familiale et sociale (ARFS)"
+              }
+            ],
+            [
+              "^ensemble",
+              {
+                "dispositif": "ensemble",
+                "nom_dispositif": "Ensemble des minima sociaux"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "exercice_repete": {
+            "reference": "ancienne-methode"
+          },
+          "colonnes": [
+            {
+              "motif": "^(19|20)\\d{2}( \\(\\d+\\))?$",
+              "grandeur": "allocataires",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis",
+              "perimetre": "france-metropolitaine",
+              "nom_champ": "France métropolitaine",
+              "unite": "allocataires"
+            }
+          ]
+        },
+        {
+          "nom": "allocataires-minima-france",
+          "sens": "Nombre d'allocataires au 31 décembre par dispositif, France, depuis 1999. Deux colonnes pour une même année : l'ancienne méthode (à gauche), puis la nouvelle.",
+          "reconnaitre": {
+            "libelles": "^\\|1999\\|"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^rsa\\d|^revenu de solidarite active",
+              {
+                "dispositif": "rsa",
+                "nom_dispositif": "Revenu de solidarité active (RSA)"
+              }
+            ],
+            [
+              "^revenu minimum d.insertion",
+              {
+                "dispositif": "rmi",
+                "nom_dispositif": "Revenu minimum d'insertion (RMI)"
+              }
+            ],
+            [
+              "^allocation de parent isole",
+              {
+                "dispositif": "api",
+                "nom_dispositif": "Allocation de parent isolé (API)"
+              }
+            ],
+            [
+              "^aah|^allocation aux adultes handicapes",
+              {
+                "dispositif": "aah",
+                "nom_dispositif": "Allocation aux adultes handicapés (AAH)"
+              }
+            ],
+            [
+              "^minimum vieillesse|^allocation supplementaire vieillesse",
+              {
+                "dispositif": "minimum-vieillesse",
+                "nom_dispositif": "Minimum vieillesse (ASV et Aspa)"
+              }
+            ],
+            [
+              "^ass\\d|^allocation de solidarite specifique",
+              {
+                "dispositif": "ass",
+                "nom_dispositif": "Allocation de solidarité spécifique (ASS)"
+              }
+            ],
+            [
+              "^asi\\b|^allocation supplementaire d.invalidite",
+              {
+                "dispositif": "asi",
+                "nom_dispositif": "Allocation supplémentaire d'invalidité (ASI)"
+              }
+            ],
+            [
+              "^ada\\d|^allocation pour demandeur d.asile",
+              {
+                "dispositif": "ada",
+                "nom_dispositif": "Allocation pour demandeur d'asile (ADA)"
+              }
+            ],
+            [
+              "^ata\\b|^allocation d.insertion",
+              {
+                "dispositif": "ata",
+                "nom_dispositif": "Allocation temporaire d'attente (ATA) et allocation d'insertion (AI)"
+              }
+            ],
+            [
+              "^aer-r|^allocation equivalent retraite",
+              {
+                "dispositif": "aer",
+                "nom_dispositif": "Allocation équivalent retraite de remplacement (AER-R) et allocation transitoire de solidarité (ATS)"
+              }
+            ],
+            [
+              "^rso\\b|^revenu de solidarite \\(rso\\)",
+              {
+                "dispositif": "rso",
+                "nom_dispositif": "Revenu de solidarité (RSO)"
+              }
+            ],
+            [
+              "^av\\b|^allocation veuvage",
+              {
+                "dispositif": "av",
+                "nom_dispositif": "Allocation veuvage (AV)"
+              }
+            ],
+            [
+              "^ati\\b|^allocation des travailleurs independants",
+              {
+                "dispositif": "ati",
+                "nom_dispositif": "Allocation des travailleurs indépendants (ATI)"
+              }
+            ],
+            [
+              "^aide a la reinsertion familiale",
+              {
+                "dispositif": "avfs",
+                "nom_dispositif": "Aide à la vie familiale et sociale (AVFS) et aide à la réinsertion familiale et sociale (ARFS)"
+              }
+            ],
+            [
+              "^ensemble",
+              {
+                "dispositif": "ensemble",
+                "nom_dispositif": "Ensemble des minima sociaux"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "exercice_repete": {
+            "reference": "ancienne-methode"
+          },
+          "colonnes": [
+            {
+              "motif": "^(19|20)\\d{2}( \\(\\d+\\))?$",
+              "grandeur": "allocataires",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis",
+              "perimetre": "france",
+              "nom_champ": "France",
+              "unite": "allocataires"
+            }
+          ]
+        },
+        {
+          "nom": "allocataires-prime-activite-metropole",
+          "sens": "Nombre d'allocataires de la prime d'activité au 31 décembre, France métropolitaine. Le RSA, déjà dans le classeur des minima sociaux, n'est pas relu. Deux colonnes pour une même année : l'ancienne méthode (à gauche), puis la nouvelle.",
+          "reconnaitre": {
+            "nom": "^tableau 1 *$",
+            "libelles": "^\\|2009\\|",
+            "rangee": "^prime d.activite seule$"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^prime d.activite$",
+              {
+                "dispositif": "prime-activite",
+                "nom_dispositif": "Prime d'activité"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "exercice_repete": {
+            "reference": "ancienne-methode"
+          },
+          "colonnes": [
+            {
+              "motif": "^(19|20)\\d{2}( \\(\\d+\\))?$",
+              "grandeur": "allocataires",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis",
+              "perimetre": "france-metropolitaine",
+              "nom_champ": "France métropolitaine",
+              "unite": "allocataires"
+            }
+          ]
+        },
+        {
+          "nom": "allocataires-prime-activite-france",
+          "sens": "Nombre d'allocataires de la prime d'activité au 31 décembre, France. Deux colonnes pour une même année : l'ancienne méthode (à gauche), puis la nouvelle.",
+          "reconnaitre": {
+            "nom": "^tableau 1 *$",
+            "libelles": "^\\|2011\\|",
+            "rangee": "^prime d.activite seule$"
+          },
+          "rangees": "motifs",
+          "motifs": [
+            [
+              "^prime d.activite$",
+              {
+                "dispositif": "prime-activite",
+                "nom_dispositif": "Prime d'activité"
+              }
+            ]
+          ],
+          "libelle": "libelle",
+          "exercice_repete": {
+            "reference": "ancienne-methode"
+          },
+          "colonnes": [
+            {
+              "motif": "^(19|20)\\d{2}( \\(\\d+\\))?$",
+              "grandeur": "allocataires",
+              "nature": "realisation",
+              "reference": "constate",
+              "exercice": "requis",
+              "perimetre": "france",
+              "nom_champ": "France",
+              "unite": "allocataires"
+            }
+          ]
+        }
+      ],
+      "serie": {
+        "cle": "minima-sociaux:{dispositif}:{perimetre}",
+        "intitule": "{nom_dispositif}, {nom_champ}",
+        "unites": {
+          "depense": "M€ constants 2025",
+          "allocataires": "allocataires"
+        },
+        "attributs": {
+          "dispositif": "dispositif",
+          "perimetre": "perimetre"
+        },
+        "resume": [
+          "grandeur",
+          "reference"
+        ],
+        "meta": {
+          "description": "Dépenses annuelles d'allocations (en millions d'euros constants de 2025, prime de Noël comprise) et nombre d'allocataires au 31 décembre de chaque minimum social et de la prime d'activité, lus dans l'open data de la Drees. Avant 2011, la dépense du RSA comprend le RMI et l'API, suivis à part pour les allocataires ; le RSA activité (2009–2015) n'est pas compté. Une année imprimée deux fois (2009, 2016, 2017) marque une rupture de série : la référence « ancienne-methode » garde la valeur d'avant.",
+          "cle": "minima-sociaux:<dispositif>:<france|france-metropolitaine>",
+          "grandeurs": {
+            "depense": "Dépenses annuelles d'allocations, en millions d'euros constants de 2025",
+            "allocataires": "Nombre d'allocataires au 31 décembre ; pour l'ensemble, nombre d'allocations versées (une personne peut en cumuler deux)"
+          },
+          "natures": {
+            "realisation": "Montant ou nombre constaté"
+          }
+        }
+      }
     }
   ],
   "champs": [

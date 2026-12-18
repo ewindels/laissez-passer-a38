@@ -11,7 +11,8 @@
       "codes": {
         "budget-de-l-etat": {"sens": "budget de l'État (crédits, emplois, performance)"},
         "fiscalite": {"sens": "recettes fiscales et dépenses fiscales de l'État"},
-        "protection-sociale": {"sens": "sécurité sociale : exonérations, recettes affectées"},
+        "protection-sociale": {"sens": "sécurité sociale (exonérations, recettes affectées) et minima sociaux"},
+        "logement": {"sens": "logement et rénovation énergétique des bâtiments"},
         "environnement": {"sens": "fiscalité environnementale (Budget vert)"},
         "formation-professionnelle": {"sens": "formation professionnelle et apprentissage"},
         "operateurs-de-l-etat": {"sens": "opérateurs de l'État (Jaune opérateurs)"}
@@ -76,7 +77,9 @@
         "secteur-prive-hors-ete": {"sens": "secteur privé hors champ des estimations trimestrielles d'emploi (Urssaf, DSN)"},
         "secteur-public": {"sens": "secteur public (employeurs cotisant à l'Urssaf)"},
         "secteur-prive-non-agricole": {"sens": "secteur privé hors agriculture, particuliers employeurs et activités extraterritoriales (Dares, enquêtes Acemo-Pipa et Acemo-TPE)"},
-        "branches-marchandes-non-agricoles": {"sens": "branches marchandes non agricoles (Insee, comptes trimestriels)"}
+        "branches-marchandes-non-agricoles": {"sens": "branches marchandes non agricoles (Insee, comptes trimestriels)"},
+        "france": {"sens": "France (métropole et outre-mer, selon l'année)"},
+        "france-metropolitaine": {"sens": "France métropolitaine"}
       }},
 
     "grandeur": {"role": "dimension", "type": "string", "sens": "ce que mesure le montant",
@@ -99,7 +102,8 @@
         "etpt": {"court": "ETPT", "sens": "équivalents temps plein travaillés"},
         "entrees": {"court": "entrées", "sens": "entrées (dans un emploi, une formation)"},
         "sorties": {"court": "sorties", "sens": "sorties"},
-        "schema-emplois": {"court": "schéma d'emplois", "sens": "schéma d'emplois (entrées moins sorties)"}
+        "schema-emplois": {"court": "schéma d'emplois", "sens": "schéma d'emplois (entrées moins sorties)"},
+        "allocataires": {"court": "allocataires", "sens": "nombre d'allocataires (ou d'allocations versées, pour l'ensemble des minima sociaux) au 31 décembre, sans les conjoints ni les enfants"}
       }},
     "tranche": {"role": "dimension", "type": "string", "sens": "tranche d'une répartition par revenu (décile de revenu fiscal de référence)", "codes": {
         "1": {"sens": "1er décile"}, "2": {"sens": "2e décile"}, "3": {"sens": "3e décile"}, "4": {"sens": "4e décile"}, "5": {"sens": "5e décile"}, "6": {"sens": "6e décile"}, "7": {"sens": "7e décile"}, "8": {"sens": "8e décile"}, "9": {"sens": "9e décile"}, "10": {"sens": "10e décile"},
@@ -136,7 +140,8 @@
         "budget-rectificatif": {"court": "budget rectificatif", "sens": "budget rectificatif d'un organisme"},
         "prevision": {"court": "prévu", "sens": "prévision sans autre précision"},
         "hypothese-basse": {"court": "hyp. basse", "sens": "prévision, hypothèse basse"},
-        "hypothese-haute": {"court": "hyp. haute", "sens": "prévision, hypothèse haute"}
+        "hypothese-haute": {"court": "hyp. haute", "sens": "prévision, hypothèse haute"},
+        "ancienne-methode": {"court": "ancienne méthode", "sens": "montant constaté selon la méthode statistique d'avant une rupture de série"}
       }},
 
     "montant": {"role": "mesure", "type": "number", "sens": "la valeur, quand la cellule n'imprime qu'un nombre ; vide sinon (voir etat)"},
@@ -146,7 +151,10 @@
         "ETPT": {"sens": "équivalents temps plein travaillés"}, "ETP": {"sens": "équivalents temps plein"},
         "entrées": {"sens": "nombre d'entrées"}, "mesures": {"sens": "nombre de mesures"}, "foyers": {"sens": "nombre de foyers fiscaux"},
         "salariés": {"sens": "nombre de salariés"},
-        "%": {"sens": "pourcentage"}
+        "%": {"sens": "pourcentage"},
+        "M€ constants 2025": {"sens": "millions d'euros constants de 2025 (corrigés de l'inflation)"},
+        "logements": {"sens": "nombre de logements"},
+        "allocataires": {"sens": "nombre d'allocataires"}
       }},
     "etat": {"role": "attribut", "type": "string", "sens": "ce que dit la cellule quand elle n'imprime pas un nombre",
       "note": "aux schémas, l'état de la cellule (vide pour un nombre ; neant, nc, nd, autre) ; aux séries, l'état du point (codes ci-dessous)",

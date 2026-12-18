@@ -25,7 +25,7 @@ from . import structure
 from .parseur.texte import norm_libelle as norm
 
 ANNEE = re.compile(r"\b((?:19|20)\d{2})\b")
-APPEL = re.compile(r"\s*(?:\*+|\(\d\))$")
+APPEL = re.compile(r"\s*(?:\*+|\(\d{1,2}\))$")
 REPERTOIRE = os.path.join("referentiels", "schemas")
 COMPOSANTS = os.path.join("referentiels", "composants.json")
 _CACHE = {}
@@ -180,7 +180,8 @@ def colonne(forme, libelle):
 def lire_colonnes(forme, t, doc):
     """Nomme les colonnes de mesure et de texte d'un tableau `t` selon `forme`. Rend `(colonnes, textes, debut)` :
     `colonnes` ({j: dims}), `textes` ({j: spécification de la colonne de texte}), `debut` (0 si la première colonne
-    est une dimension de texte, 1 sinon)."""
+    est une dimension de texte, 1 sinon). `exercice_repete` : les dimensions des colonnes dont l'année est imprimée
+    de nouveau plus à droite (une rupture de série : l'ancienne méthode, puis la nouvelle)."""
     bruts = ([" ".join(ch) for ch in t["colonnes_chemins"]]
              if forme.get("colonnes_chemins") and t.get("colonnes_chemins") else t.get("colonnes") or [])
     cols = [norm(c) for c in bruts]
@@ -216,6 +217,10 @@ def lire_colonnes(forme, t, doc):
         if unite:
             d["unite"] = unite
         colonnes[j] = d
+    if forme.get("exercice_repete"):
+        for j, d in colonnes.items():
+            if any(k > j and x.get("exercice") == d.get("exercice") for k, x in colonnes.items()):
+                d.update(forme["exercice_repete"])
     return colonnes, textes, debut
 
 

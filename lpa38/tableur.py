@@ -299,6 +299,25 @@ def _texte_sans_montant(cel, nombres):
     return True
 
 
+def _annees_seules(cel):
+    """Vrai si la rangée `cel` ne porte que des années, trois au moins : l'en-tête d'une chronique dont les années
+    sont des nombres et dont la colonne des libellés n'a pas d'intitulé."""
+    return len(cel) >= 3 and all(_AN.fullmatch(t.strip()) for t in cel.values())
+
+
+def _entetes_annees(zone, par_rangee, nombres, rangs_fus):
+    """Les rangées d'années seules que deux rangées de données suivent aussitôt (ni intertitre, ni second rang
+    d'intitulés : l'en-tête se couperait mal)."""
+    def donnees(r):
+        cel = par_rangee[r]
+        return not (len(cel) < 2 or r in rangs_fus or _annees_seules(cel) or _texte_sans_montant(cel, nombres))
+
+    out = {r for r, *suite in zip(zone, zone[1:], zone[2:])
+           if _annees_seules(par_rangee[r]) and all(map(donnees, suite))}
+    compte("tableur-entete-annees", len(out))
+    return out
+
+
 def _sans_unite(cel):
     """Les textes d'une rangée ({colonne: texte}) sans leurs parenthèses (« (en k€) »)."""
     return {c: " ".join(re.sub(r"\([^)]*\)", "", t).split()).lower() for c, t in cel.items()}
@@ -342,8 +361,10 @@ def decouper(f):
                     types.setdefault(c, {"nombre": 0, "texte": 0})[k] += 1
         nombres = {c for c, n in types.items() if n["nombre"] > n["texte"]}
 
+        annees = _entetes_annees(zone, par_rangee, nombres, rangs_fus)
+
         def entete(r):  # un intitulé fusionné, ou du texte dans une colonne de nombres sans aucun montant
-            return r in rangs_fus or _texte_sans_montant(par_rangee[r], nombres)
+            return r in rangs_fus or r in annees or _texte_sans_montant(par_rangee[r], nombres)
 
         def corps(r):
             return len(par_rangee[r]) >= 2 and not entete(r)

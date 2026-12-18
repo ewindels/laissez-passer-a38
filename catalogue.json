@@ -86380,6 +86380,70 @@
       },
       "parseur": "",
       "a_completer": []
+    },
+    {
+      "id": "drees-2026-minima-sociaux-depenses",
+      "collection": "drees/minima-sociaux-tableurs",
+      "titre": "Minima sociaux et prime d'activité : dépenses par dispositif",
+      "sous_titre": "Open data de la Drees, jeu « Minima sociaux, RSA et prime d'activité », 2009-2025, en euros constants 2025",
+      "emetteur": "drees",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": "2026-12-11",
+      "page_publication": "https://www.data.gouv.fr/datasets/minima-sociaux-rsa-et-prime-dactivite",
+      "url_source": "https://data.drees.solidarites-sante.gouv.fr/api/v2/catalog/datasets/336_minima-sociaux-rsa-et-prime-d-activite/attachments/minima_sociaux_donnees_de_depenses_par_dispositifxlsx",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/drees/2026/minima-sociaux-depenses.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [],
+      "repere": true
+    },
+    {
+      "id": "drees-2026-minima-sociaux-effectifs",
+      "collection": "drees/minima-sociaux-tableurs",
+      "titre": "Minima sociaux : nombre d'allocataires par dispositif, données nationales",
+      "sous_titre": "Open data de la Drees, jeu « Minima sociaux, RSA et prime d'activité », 1990-2025",
+      "emetteur": "drees",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": "2026-12-11",
+      "page_publication": "https://www.data.gouv.fr/datasets/minima-sociaux-rsa-et-prime-dactivite",
+      "url_source": "https://data.drees.solidarites-sante.gouv.fr/api/v2/catalog/datasets/336_minima-sociaux-rsa-et-prime-d-activite/attachments/minima_sociaux_donnees_nationales_par_dispositifxlsx",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/drees/2026/minima-sociaux-effectifs.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "drees-2026-rsa-prime-activite-effectifs",
+      "collection": "drees/minima-sociaux-tableurs",
+      "titre": "RSA et prime d'activité : nombre d'allocataires, données nationales",
+      "sous_titre": "Open data de la Drees, jeu « Minima sociaux, RSA et prime d'activité », 2009-2025",
+      "emetteur": "drees",
+      "millesime": 2026,
+      "type": "statistiques",
+      "date_publication": "2026-12-11",
+      "page_publication": "https://www.data.gouv.fr/datasets/minima-sociaux-rsa-et-prime-dactivite",
+      "url_source": "https://data.drees.solidarites-sante.gouv.fr/api/v2/catalog/datasets/336_minima-sociaux-rsa-et-prime-d-activite/attachments/rsa_et_prime_dactivite_donnees_nationalesxlsx",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/drees/2026/rsa-prime-activite-effectifs.xlsx",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }

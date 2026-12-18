@@ -104,6 +104,8 @@ Un seul schéma pour tous les tableaux de même structure (une rangée par entit
 | `cpf` | `formation-professionnelle` | `plf/jaune-formation-professionnelle`, `caisse-des-depots/rapport-cpf`, `senat/divers`, `cour-des-comptes/divers`, `france-competences/divers` | `budget-france-competences` (emplois de France compétences consacrés au CPF, `M€`), `depenses-cdc` (dépenses constatées et prévues par la CDC, `Md€`), `entrees-cpf` (entrées en formation : ensemble, demandeurs d'emploi, actifs occupés) | `cpf_schemas.lire_cpf` |
 | `depenses-fiscales-par-revenu` | `fiscalite` | `plf/voies-et-moyens-t2-top-8` | `repartition-rfr` : par dépense fiscale (onglet « Dépense fiscale n° … ») et par année d'incidence budgétaire (titre au-dessus du tableau), borne inférieure de RFR, foyers concernés (parfois en milliers) et coût (M€) de chaque décile, et leur total ; grandeurs `seuil`, `beneficiaires`, `cout` | `collection/vm_t2_revenus.py` |
 | `prime-partage-valeur` | `protection-sociale` | `urssaf/primes-exceptionnelles-par-an`, `urssaf/ppv-par-an`, `urssaf/bulletins-ppv`, `dares/divers`, `insee/divers` | `primes-exceptionnelles-par-an` (une rangée par année : montant et salariés bénéficiaires de la PEPA et de la prime Covid), `ppv-par-an-champ` (une rangée par champ et par année : montant et salariés bénéficiaires de la PPV), `bulletin-ppv-cadrage` et `bulletin-ppv-source-cadrage` (bulletins PPV de l'Urssaf : l'année qui précède le bulletin, exercice `N-1` ; la rangée 2022 du bulletin 2024, qui comprend la Pepa, n'est pas lue), `dares-ppv-taille` (Dares Focus PPV 2023, ensemble des entreprises, exercice `N-3`, bénéficiaires en milliers), `insee-ppv-branches` (Insee, rangée Ensemble du second semestre 2022) ; `€` convertis en `M€`, `salariés` | déclaratif |
+| `maprimerenov` | `logement` | `plf/jaune-renovation-energetique` | `credits-anah-renovation` (crédits de paiement versés à l'Anah par les programmes 174, 362 et 135 pour les aides à la rénovation énergétique, `cp`, `M€`, PLF 2026–2027 ; le tableau du PLF 2025, limité à la prime de transition énergétique, n'est pas lu), `logements-maprimerenov` (ligne « Total MaPrimeRénov' », `nombre`, `logements`, PLF 2024–2027) | déclaratif |
+| `minima-sociaux` | `protection-sociale` | `drees/minima-sociaux-tableurs` | `depenses-minima` (dépenses par dispositif, `depense`, `M€ constants 2025`), `allocataires-minima-metropole` et `allocataires-minima-france` (allocataires au 31 décembre), `allocataires-prime-activite-metropole` et `allocataires-prime-activite-france` ; `exercice_repete` : une année imprimée deux fois donne à la colonne de gauche la référence `ancienne-methode` | déclaratif |
 
 Un lecteur **déclaratif** n'a pas de Python : ses formes (`reconnaitre`, `colonnes`, `libelle`, `selon_exercice`…) sont lues par `schemas.appliquer`, comme celles d'un schéma simple (`montants.py` l'appelle sur les seules formes du lecteur). Un lecteur Python ne sert qu'aux mises en page que les motifs ne savent pas lire.
 
@@ -181,7 +183,7 @@ Tiré des blocs après corrections par `evaluations-prealables@2010` (`lpa38/col
 
 Tiré des blocs après corrections par `voies-et-moyens-t1@2006` (`lpa38/collection/vm_t1.py`) lorsqu'aucun tableau `ligne` n'est présent : chaque sous-section « `<Intitulé>` (ligne `XXXX`) » donne un enregistrement `numero: "ligne:XXXX"` (deux pour une double ligne `1705-1706`) avec son `groupe` et les trois montants en M€ de ses parties (`execution` N-2, `revise` N-1, `plf` N). Le contrôle `ordre-lecture` vérifie qu'au moins un tableau récapitulatif est lu.
 
-## 4. Les 17 séries et leurs référentiels (`series/`, `referentiels/entites/`)
+## 4. Les 19 séries et leurs référentiels (`series/`, `referentiels/entites/`)
 
 ### `depenses-fiscales`
 
@@ -315,6 +317,25 @@ Alimentée par le lecteur déclaratif `prime-partage-valeur` du schéma `montant
 - **Grandeurs** : `depense` (montant des primes déclaré par les établissements, `€` convertis en `M€`), `beneficiaires` (`salariés`) ; `nature` `realisation`, `reference` `constate`.
 - Ce sont les primes versées, pas le coût des exonérations sociales qui s'y attachent. Le jeu PPV annuel de l'open data ne donne en décembre 2026 que l'année 2025 ; la PPV 2024 n'existe qu'en trimestres (`urssaf/ppv-par-trimestre`, non lu) ; la « PEPA » 2022 de l'open data comprend la PPV de juillet à décembre 2022 (signalés).
 - **Contrôles** : `aberrant` / `revision-forte`, `rupture-intitule`.
+
+### `maprimerenov`
+
+Alimentée par le lecteur déclaratif `maprimerenov` du schéma `montants` (Jaune « Rénovation énergétique des bâtiments », PLF 2024–2027, années 2018–2027).
+
+- **Clés** : `maprimerenov:credits-p174`, `maprimerenov:credits-p362`, `maprimerenov:credits-p135` (`cp`, `M€`), `maprimerenov:logements` (`nombre`, `logements`). Le total annuel des crédits n'est pas imprimé : c'est la somme des trois programmes.
+- **Natures et références** : `realisation` / `constate` ; `prevision` / `prevision` pour l'année N-1 de l'édition, `prevision` / `plf` pour l'année N.
+- **Périmètre** : toutes les aides de l'Anah à la rénovation énergétique, pas la seule prime MaPrimeRénov' ; les crédits sont une estimation conventionnelle, dont la méthode change en 2025 (85 % des crédits versés à l'Anah selon le PLF 2026 ; 75 % des recettes globalisées et 100 % des recettes fléchées selon le PLF 2027). Les ressources propres de l'Anah et les primes engagées n'y sont pas. Les logements de 2018 et 2019 précèdent la création de MaPrimeRénov'.
+- **Contrôles** : `aberrant` / `revision-forte`, `rupture-intitule`.
+
+### `minima-sociaux`
+
+Alimentée par le lecteur déclaratif `minima-sociaux` du schéma `montants` : trois classeurs nationaux de l'open data de la Drees (`drees/minima-sociaux-tableurs`, jeu « Minima sociaux, RSA et prime d'activité »).
+
+- **Clés** : `minima-sociaux:<dispositif>:<france|france-metropolitaine>`, dispositif `rsa`, `rmi`, `api`, `aah`, `minimum-vieillesse`, `ass`, `asi`, `ada`, `ata`, `aer`, `rso`, `av`, `ati`, `avfs`, `ensemble` ou `prime-activite`.
+- **Grandeurs** : `depense` (France, 2009–2025, `M€ constants 2025`, prime de Noël comprise), `allocataires` (au 31 décembre ; métropole depuis 1990, France depuis 1999). Les euros sont constants : ils ne se comparent pas aux crédits budgétaires, en euros courants. Une édition suivante changera l'année de base : ajouter alors son unité au catalogue et à la forme.
+- **Ruptures** : 2009 (ASI), 2016 et 2017 (RSA, AAH, prime d'activité) sont imprimées deux fois ; `reference` `constate` pour la nouvelle méthode, `ancienne-methode` pour l'autre.
+- Avant 2011, la dépense du RSA comprend le RMI et l'API ; le RSA activité (2009–2015) n'est compté nulle part. `ensemble` compte des allocations, pas des personnes, et exclut la prime d'activité.
+- **Contrôles** : `aberrant` / `revision-forte`, `rupture-intitule`. Total de 2002 (France) incohérent dans la source, signalé.
 
 ### `cpf`
 
