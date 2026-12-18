@@ -86252,6 +86252,134 @@
       },
       "parseur": "pap-rap@2006",
       "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2021-audit-flash-maprimerenov",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le déploiement par l'Anah du dispositif « MaPrimeRénov' » : premiers enseignements",
+      "sous_titre": "Audit flash, Cour des comptes, septembre 2021",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2021,
+      "type": "rapport-evaluation",
+      "date_publication": "2021-09-30",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/premiers-enseignements-du-deploiement-du-dispositif-maprimerenov",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2021-09/20210930-Audit-flash-MaPrimeRenov.pdf",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/cour-des-comptes/2021/audit-flash-maprimerenov.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "cour-des-comptes-2026-mon-accompagnateur-renov",
+      "collection": "cour-des-comptes/divers",
+      "titre": "Le dispositif Mon Accompagnateur Rénov' mis en œuvre par l'Agence nationale de l'habitat (Anah)",
+      "sous_titre": "Rapport public thématique, Cour des comptes, mai 2026",
+      "emetteur": "cour-des-comptes",
+      "millesime": 2026,
+      "type": "rapport-evaluation",
+      "date_publication": "2026-05-21",
+      "page_publication": "https://www.ccomptes.fr/fr/publications/le-dispositif-mon-accompagnateur-renov-mis-en-oeuvre-par-lagence-nationale-de-lhabitat",
+      "url_pdf": "https://www.ccomptes.fr/sites/default/files/2026-05/20260521-Mon-accompagnateur-Renov.pdf",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/cour-des-comptes/2026/mon-accompagnateur-renov.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "igf-2023-aides-transition-ecologique",
+      "collection": "igf/divers",
+      "titre": "Revue des aides à la transition écologique",
+      "sous_titre": "Rapport n° 2023-M-007-06 de l'Inspection générale des finances, avril 2023",
+      "emetteur": "igf",
+      "millesime": 2023,
+      "type": "rapport-evaluation",
+      "date_publication": null,
+      "page_publication": "https://www.igf.gouv.fr/rapports-de-mission/revue-des-aides-la-transition-ecologique",
+      "url_pdf": "https://www.igf.gouv.fr/files/igf/files/contributed/Rapports%20de%20mission/2023/2023-M-007-06_Rapport_Aides_transition_ecologique.pdf",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/igf/2023/2023-m-007-06-aides-transition-ecologique.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": [
+        "date_publication"
+      ]
+    },
+    {
+      "id": "senat-2025-r68-arcom",
+      "collection": "senat/divers",
+      "titre": "Rapport d'information relatif à l'Autorité de régulation de la communication audiovisuelle et numérique",
+      "sous_titre": "N° 68 (2025-2026), commission des finances, Sénat",
+      "emetteur": "senat",
+      "millesime": 2025,
+      "type": "rapport-parlementaire",
+      "date_publication": "2025-10-23",
+      "page_publication": "https://www.senat.fr/notice-rapport/2025/r25-068-notice.html",
+      "url_pdf": "https://www.senat.fr/rap/r25-068/r25-0681.pdf",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/senat/2025/r25-068-arcom.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "conseil-etat-2026-cp-reponse-graduee",
+      "collection": "conseil-etat/divers",
+      "titre": "Protection des droits d'auteur contre le piratage : le traitement de données personnelles doit être revu",
+      "sous_titre": "Communiqué de presse du Conseil d'État sur la décision n° 433539 du 30 avril 2026",
+      "emetteur": "conseil-etat",
+      "millesime": 2026,
+      "type": "communique",
+      "date_publication": "2026-04-30",
+      "page_publication": "https://www.conseil-etat.fr/actualites/protection-des-droits-d-auteur-contre-le-piratage-le-traitement-de-donnees-personnelles-doit-etre-revu",
+      "url_pdf": "https://www.conseil-etat.fr/content/download/238418/document/Communiqu%C3%A9%20de%20presse%20-%20Protection%20des%20droits%20d%E2%80%99auteur%20contre%20le%20piratage%20-%20web.pdf",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/conseil-etat/2026/cp-433539-reponse-graduee.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
+    },
+    {
+      "id": "france-strategie-2024-relance-maprimerenov",
+      "collection": "france-strategie/divers",
+      "titre": "Le dispositif MaPrimeRénov'",
+      "sous_titre": "Comité d'évaluation du plan France Relance, rapport final, volume II, chapitre 6",
+      "emetteur": "france-strategie",
+      "millesime": 2024,
+      "type": "rapport-evaluation",
+      "date_publication": "2024-01-16",
+      "page_publication": "https://www.strategie-plan.gouv.fr/publications/comite-devaluation-plan-france-relance-rapport-final",
+      "url_pdf": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2024-rapport-france_relance_vol_ii_6_maprimerenov.pdf",
+      "recupere_le": "2026-12-18",
+      "fichier_local": "archive/france-strategie/2024/relance-maprimerenov.pdf",
+      "reutilisation": {
+        "regime": "information-publique",
+        "licence": "licence-ouverte-2.0",
+        "texte_integral": true
+      },
+      "parseur": "",
+      "a_completer": []
     }
   ]
 }
