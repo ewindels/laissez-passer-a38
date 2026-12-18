@@ -17,6 +17,34 @@ def _last_body(items):
     return next((b for b in reversed(items) if b["type"] not in ("entete-page", "pied-page", "note")), None)
 
 
+def _meme_entete(pt, ct, rows, same_cols, width):
+    """(même en-tête des deux côtés de la page, rangées de la page suivante) : l'en-tête répété, ou la première
+    rangée réimprimée (`_entete_reimprime`)."""
+    if ct["en_tetes"] and same_cols(ct["colonnes"], pt["colonnes"]):
+        return True, rows
+    sans_tete = _entete_reimprime(pt, ct, rows, same_cols, width)
+    return (False, rows) if sans_tete is None else (True, sans_tete)
+
+
+def _entete_reimprime(pt, ct, rows, same_cols, width):
+    """Première rangée réimprimée en haut de la page suivante (« Opérateur de la catégorie | Statut ») : un en-tête,
+    même du style du corps (`premiere-rangee-du-style-du-corps`) ; il sort des lignes et va dans `repetes`. Rend les
+    rangées de la page suivante, sans lui ; None si la rangée n'est pas réimprimée."""
+    if len(pt["en_tetes"]) > 1 or len(ct["en_tetes"]) > 1:
+        return None
+    tete = pt["en_tetes"][0] if pt["en_tetes"] else (pt["lignes"][0] if pt["lignes"] else None)
+    haut = ct["en_tetes"][0] if ct["en_tetes"] else (rows[0] if rows else None)
+    if tete is None or haut is None or not any(haut) or len(tete) != len(haut) or not same_cols(list(haut), list(tete)):
+        return None
+    if not pt["en_tetes"]:
+        pt["en_tetes"], pt["lignes"] = [tete], pt["lignes"][1:]
+        pt["colonnes"] = merge_header(pt["en_tetes"], width(pt))
+    if not ct["en_tetes"]:
+        ct["en_tetes"], rows = [haut], rows[1:]
+    compte("premiere-rangee-reimprimee-en-tete")
+    return rows
+
+
 def merge_tables_across_pages(prev_items, items):
     """Recolle un tableau coupé par un changement de page.
 
@@ -97,7 +125,7 @@ def merge_tables_across_pages(prev_items, items):
                     short_t["lignes"] = src[k:]
                 compte("legende-de-colonne-lue-dans-les-rangees")
                 break
-    same_head = bool(ct["en_tetes"]) and same_cols(ct["colonnes"], pt["colonnes"])
+    same_head, rows = _meme_entete(pt, ct, rows, same_cols, width)
     if ct["en_tetes"] and not same_head:
         # En-tête répété suivi d'une rangée sans montants (suite de cellule ou rangée de groupe),
         # prise à tort pour une rangée d'en-tête : on garde l'en-tête répété, la suite retourne aux lignes.
@@ -219,6 +247,24 @@ def _has_star_mark(t, stars):
     mark = re.compile(r"(?<!\*)" + re.escape(stars) + r"(?!\*)")
     cells = [t.get("titre") or ""] + (t.get("colonnes") or []) + [c for r in t["en_tetes"] + t["lignes"] for c in r]
     return any(mark.search(c or "") for c in cells)
+
+
+def entetes_communs(blocks):
+    """Un tableau sans en-tête dont la première rangée est l'en-tête d'un autre tableau du document : cette rangée
+    est un en-tête (« Opérateur de la catégorie | Statut », un tableau par catégorie),
+    même du style du corps (`premiere-rangee-du-style-du-corps`)."""
+    cle = lambda r: tuple("".join((c or "").split()) for c in r)
+    tables = [b["tableau"] for b in blocks if b["type"] == "tableau"]
+    vus = {}
+    for t in tables:
+        if len(t["en_tetes"]) == 1 and sum(1 for c in t["en_tetes"][0] if c) >= 2:
+            vus[cle(t["en_tetes"][0])] = True
+    for t in tables:
+        if not t["en_tetes"] and len(t["lignes"]) > 1 and cle(t["lignes"][0]) in vus:
+            t["en_tetes"], t["lignes"] = [t["lignes"][0]], t["lignes"][1:]
+            t["colonnes"] = merge_header(t["en_tetes"], max(len(r) for r in t["en_tetes"] + t["lignes"]))
+            compte("premiere-rangee-commune-en-tete")
+    return blocks
 
 
 def attach_table_notes(blocks):

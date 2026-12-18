@@ -63066,6 +63066,7 @@
     },
     {
       "id": "plf-2020-jaune-operateurs",
+      "repere": true,
       "collection": "plf/jaune-operateurs",
       "titre": "Opérateurs de l'État",
       "sous_titre": "Annexe au projet de loi de finances pour 2020 (jaune budgétaire)",

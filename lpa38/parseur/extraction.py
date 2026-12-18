@@ -161,7 +161,7 @@ def extraire_pdf(doc, entry, parser):
             cov["en_trop_car"] = _show(got - orig)
         coverage.append(cov)
 
-    blocks = recollement.attach_table_notes(blocks)
+    blocks = recollement.entetes_communs(recollement.attach_table_notes(blocks))
     liens.resolve_links(blocks, offset)
     if hasattr(parser, "references_tables"):
         parser.references_tables(records, blocks, entry["id"])
