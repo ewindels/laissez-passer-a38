@@ -51977,6 +51977,7 @@
     {
       "id": "cour-des-comptes-2013-neb-culture",
       "collection": "cour-des-comptes/neb-culture",
+      "repere": true,
       "titre": "Mission « Culture »",
       "sous_titre": "Note d'analyse de l'exécution budgétaire 2013, Cour des comptes",
       "emetteur": "cour-des-comptes",
@@ -55243,6 +55244,7 @@
     {
       "id": "cour-des-comptes-2017-neb-anciens-combattants",
       "collection": "cour-des-comptes/neb-anciens-combattants",
+      "repere": true,
       "titre": "Mission « Anciens combattants, mémoire et liens avec la Nation »",
       "sous_titre": "Note d'analyse de l'exécution budgétaire 2017, Cour des comptes",
       "emetteur": "cour-des-comptes",
@@ -57567,6 +57569,7 @@
     {
       "id": "cour-des-comptes-2019-neb-controle-et-exploitation-aeriens",
       "collection": "cour-des-comptes/neb-controle-et-exploitation-aeriens",
+      "repere": true,
       "titre": "Contrôle et exploitation aériens",
       "sous_titre": "Note d'analyse de l'exécution budgétaire 2019, Cour des comptes",
       "emetteur": "cour-des-comptes",

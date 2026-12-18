@@ -10,7 +10,7 @@ from .parseur.modele import morceaux
 from .structure import (
     DIFFERENCE, DONT, RAPPORTE, TOTAL, ZERO_LIKE, close, colonnes_chemins, has_text, is_group, is_header, lisible, milliers_points, niveau, points_memorises, row_label, value,
 )
-from .totaux_formules import en_tete_retenue, colonnes_annees, meme_annee, sans_dont, formula_rows, lectures_en_tete, lectures_signees
+from .totaux_formules import en_tete_retenue, details_du_precedent, colonnes_annees, meme_annee, sans_dont, formula_rows, lectures_en_tete, lectures_signees
 from .totaux_motifs import (
     MOYENNE, UNITAIRE, INCLUS, RATIO, TOTAL_CAT, SOUS_TOTAL, REFERENCE, ECART, NIVEAUX, TOP_CODE, PLAGE_ANNEES, ANNEE_LIGNE, DIFF_LIBELLE, FORMULE_RESULTAT, TITRE_BUDGET,
 )
@@ -415,13 +415,12 @@ def calculs(tables, k, exclure_colonne=None):
                             cands.append(("sous-total-partiel", here(seg[m:]), 2)); break
             # le total précédent ne somme qu'une partie (sous-total partiel, ou total en tête de ses détails, « dont : ») :
             # celui-ci reprend les rangées au-dessus de lui, lui-même, et celles qu'il laisse sous lui (fonds de concours)
-            if prev is not None and (deja := [c for c in out if c["rangee"] == prev and (c["lecture"] == "sous-total-partiel" and prev == i - 1
-                                                                                         or c["lecture"].startswith("total-en-tete"))]):
-                used = {t[1] for c in deja for t in c["termes"]}
-                ps = max((x + 1 for x in range(prev) if TOTAL.match(label(x)) or is_group(rows[x]) or is_header(rows[x], cols_titres, points)), default=0)
+            if prev is not None and (used := details_du_precedent(out, rows, prev, i, label, points)) is not None:
                 post = [x for x in sans_dont(range(prev + 1, i), label, is_dont) if keep(x) and x not in used]
-                if pre := [x for x in sans_dont(range(ps, prev), label, is_dont) if keep(x) and x not in used]:
-                    cands.append(("total-precedent-et-reste", here(pre) + [(k, prev)] + here(post), 2))
+                for groupes in (True, False):  # le reste au-dessus depuis le groupe, ou depuis le total (« LFR » vide n'est pas un groupe)
+                    ps = max((x + 1 for x in range(prev) if TOTAL.match(label(x)) or groupes and (is_group(rows[x]) or is_header(rows[x], cols_titres, points))), default=0)
+                    if pre := [x for x in sans_dont(range(ps, prev), label, is_dont) if keep(x) and x not in used]:
+                        cands.append(("total-precedent-et-reste", here(pre) + [(k, prev)] + here(post), 2))
             if since_total:
                 prev_tots = [x for x in range(i) if TOTAL.match(label(x)) and not ECART.search(label(x))
                              and not RAPPORTE.search(label(x))]

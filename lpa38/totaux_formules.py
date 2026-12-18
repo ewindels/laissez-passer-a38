@@ -6,7 +6,7 @@ import re
 
 from .parseur.pipeline import compte
 from .structure import DASH_SUB, DIFFERENCE, TOTAL, is_group, is_header, row_label, value
-from .totaux_motifs import FORMULE, TERME, REPERE, REPERE_TETE, A_DEDUIRE, HORS, TETE_DONT, FONDS_CONCOURS, COUPE, FORMULE_RESULTAT, INCLUS, RATIO, ANNEE_CELLULE, ANNEE_TITRE
+from .totaux_motifs import FORMULE, TERME, REPERE, REPERE_TETE, A_DEDUIRE, HORS, TETE_DONT, FONDS_CONCOURS, COUPE, FORMULE_RESULTAT, INCLUS, RATIO, ANNEE_CELLULE, ANNEE_TITRE, RENVOI
 
 
 def _tag(t):
@@ -50,8 +50,11 @@ def lectures_signees(rows, seg, label, lbl_tot, points=False):
         if apres := seg[seg.index(ded[-1]) + 1:]:
             out.append(("apres-deduction", [(x,) for x in apres], 1))
     if (mh := HORS.search(lbl_tot)) and (exclu := (mh.group(1) or "titre " + mh.group(2)[1:]).lower()) \
-            and len(sans := [x for x in seg if exclu not in {label(x).lower(), row_label(rows[x]).lower()} | {(c or "").strip().lower() for c in rows[x][:2]}]) < len(seg):
-        out.append(("hors", [(x,) for x in sans], 1))
+            and len(sans := [x for x in seg if exclu not in {RENVOI.sub("", t.strip().lower()) for t in [label(x), row_label(rows[x])] + [c or "" for c in rows[x][:2]]}]) < len(seg):
+        out.append(("hors", [(x,) for x in sans], 1))  # « Total hors BACEA (2) » sans la rangée « BACEA (1) »
+    if var := [x for x in seg if x - 1 in seg and label(x - 1) and re.match(re.escape(label(x - 1)) + r"\s*\(", label(x))]:
+        compte("variante-de-rangee")  # « Programme 613 (hors remboursement d'emprunt) » sous « Programme 613 » : une variante, pas un terme
+        out.append(("sans-variantes", [(x,) for x in seg if x not in var], 1))
     blocs = [[seg[0]]]  # la portée coupée par ses intertitres (« Recettes », « Dépenses »), écartés ou sans montant
     for a, b in zip(seg, seg[1:]):
         if b > a + 1 or all(value(c, points) is None for c in rows[b][1:]):
@@ -106,6 +109,20 @@ def lectures_en_tete(rows, i, label, is_dont, lbl_tot, side, cols_titres, points
         out.append(("total-en-tete-hors-fonds-de-concours", sans, 1))
     return out
 
+
+
+def details_du_precedent(out, rows, prev, i, label, points=False):
+    """Les rangées que le total précédent `prev` somme seul, que le total i ne reprend pas : les termes de sa lecture
+    retenue s'il ne somme qu'une partie (sous-total partiel juste au-dessus, total en tête de ses détails, « Dont : Reports »
+    dessous) ; rien s'il est imprimé vide (ses détails comptent à sa place) ; toutes les rangées jusqu'à i s'il est suivi
+    d'une tête « dont » (« Total des mouvements de crédits » / « Dont ») ; None sinon."""
+    if deja := [c for c in out if c["rangee"] == prev and (c["lecture"] == "sous-total-partiel" and prev == i - 1
+                                                           or c["lecture"].startswith("total-en-tete") or c["lecture"] == "detail-dont-dessous")]:
+        return {t[1] for c in deja for t in c["termes"]}
+    if not (prev + 1 < i and (TETE_DONT.match(label(prev + 1)) or re.fullmatch(r"(?i)dont", label(prev + 1)))):
+        return None
+    compte("total-precedent-dont")
+    return set() if all(value(c, points) is None for c in rows[prev][1:]) else set(range(prev + 1, i))
 
 
 def en_tete_retenue(out, n0, reste):
