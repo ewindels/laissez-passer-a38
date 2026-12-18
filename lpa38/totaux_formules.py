@@ -98,7 +98,7 @@ def lectures_en_tete(rows, i, label, is_dont, lbl_tot, side, cols_titres, points
         compte("total-en-tete-dont")
         below = [x for x in below if not (dont and vide(x))]
     if not (below := [x for x in below if x == i + 1 and porte or x in sans_dont(below, label, is_dont)
-                      if not INCLUS.search(label(x)) and not RATIO.search(label(x))]):
+                      if not INCLUS.search(label(x)) and not INCLUS.search(row_label(rows[x])) and not RATIO.search(label(x))]):
         return []
     tete = side > 0 or dont
     out = [("total-en-tete-de-groupe", below, 1 if tete else 2)]
@@ -128,8 +128,11 @@ def details_du_precedent(out, rows, prev, i, label, points=False):
 def en_tete_retenue(out, n0, reste):
     """Si une lecture en tête que la tête dicte (« dont : », min 1) a été retenue (dans `out[n0:]`) pour une partie
     des colonnes d'un total, les colonnes `reste` où il ne retombe pas la gardent (écart de la source) : rend
-    les colonnes encore à lire."""
+    les colonnes encore à lire. Seulement si elle somme au moins deux détails et retombe sur au moins autant de
+    colonnes qu'il en reste."""
     if not reste or not (tete := next((c for c in out[n0:] if c["lecture"].startswith("total-en-tete") and c["min"] == 1), None)):
+        return reste
+    if len(tete["termes"]) < 2 or len(tete["colonnes"]) < len(reste):  # un seul détail, ou une minorité de colonnes : rencontre fortuite
         return reste
     compte("total-en-tete-colonnes-en-ecart")
     out.append(dict(tete, colonnes=reste))

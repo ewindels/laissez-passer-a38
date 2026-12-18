@@ -4,7 +4,7 @@ import re
 
 MOYENNE = re.compile(r"(?i)\bmoyen|\bratio\b|co[ûu]t\s+unitaire")  # colonne non additive : son total n'est pas une somme
 UNITAIRE = re.compile(r"(?i)co[ûu]t\s+(?:moyen|par\b|de\s+la\s+journ)|co[ûu]t\s*/|€\s*(?:\(CP\)\s*)?/|/\s*(?:m²|tep|ETPT)|(?:montant|subvention)\s+(?:m\s?aximum|minimum)\b|par\s+euro\b|%\s*variation")  # dans tout le chemin d'en-tête
-INCLUS = re.compile(r"(?i)\(\s*inclus(?:es?)?\b")
+INCLUS = re.compile(r"(?i)\(\s*(?:inclus(?:es?)?\b|compris(?:es?)?\s+dans\b)")
 RATIO = re.compile(r"(?i)\ben %|\[%\]|\(%\)")
 TOTAL_CAT = re.compile(r"(?i)^(?:sous(?:\s*[-–—]\s*|\s+)|s/)?total\s+(?:des?\s+|du\s+|de\s+la\s+|d['’])?(.+)$")
 SOUS_TOTAL = re.compile(r"(?i)^(sous(?:\s*[-–—]\s*|\s+)|s/)tota(l|ux)")

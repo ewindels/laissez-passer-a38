@@ -1,0 +1,4 @@
+{"bloc": "p063-t258", "champ": "lignes[2][1]", "avant": "660 200", "apres": "660 200 000", "nature": "extraction", "motif": "lignes-coupees-sur-plusieurs-rangees", "auteur": "agent", "date": "2026-12-18", "id": 1}
+{"bloc": "p063-t258", "champ": "lignes[2][5]", "avant": "660 200", "apres": "660 200 000", "nature": "extraction", "motif": "lignes-coupees-sur-plusieurs-rangees", "auteur": "agent", "date": "2026-12-18", "id": 2}
+{"bloc": "p063-t258", "champ": "lignes[4][1]", "avant": "000", "apres": "", "nature": "extraction", "motif": "lignes-coupees-sur-plusieurs-rangees", "auteur": "agent", "date": "2026-12-18", "id": 3}
+{"bloc": "p063-t258", "champ": "lignes[4][5]", "avant": "000", "apres": "", "nature": "extraction", "motif": "lignes-coupees-sur-plusieurs-rangees", "auteur": "agent", "date": "2026-12-18", "id": 4}

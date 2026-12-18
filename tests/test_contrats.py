@@ -339,6 +339,17 @@ class TestReglesCollectionsEtFrontmatter(unittest.TestCase):
         self.assertEqual(r_multi[5]["chemin"], ["Totaux"])
         self.assertEqual((r_multi[4].get("ligne"), r_multi[5].get("ligne")), (1, 2))
 
+    def test_total_en_tete_exclut_ligne_comprise_dans_une_autre(self):
+        # « IDEFI (compris dans l'enveloppe IDEX) » est déjà dans IDEX : le total en tête ne l'ajoute pas.
+        t = {"colonnes": ["Programme", "Opérateur", "2011", "2012"], "lignes": [
+            ["Programme 327", "total (M€)", "8 700", "9 189"], ["IDEX", "ANR", "7 700", "7 246"],
+            ["IDEFI (compris dans l'enveloppe IDEX)", "ANR", "", "295"], ["LABEX", "ANR", "1 000", "1 943"]]}
+        tables = [{"id": "t", "page": 1, "tableau": t}]
+        c = totaux.calculs(tables, 0)
+        self.assertEqual(c[0]["rangee"], 0)
+        self.assertNotIn(2, [x if isinstance(x, int) else x[1] for x in c[0]["termes"]])
+        self.assertTrue(all(totaux.retombe(tables, 0, x, j) for x in c for j in x["colonnes"]))
+
     def test_sous_lignes_un_seul_titre(self):
         # Un seul titre sur quatre lignes (LFI / PLF / deux prévisions) : « Totaux » le reprend ligne à ligne.
         t = {"colonnes": ["Titre", "AE", "CP"], "en_tetes": [], "lignes": [
