@@ -47,9 +47,11 @@ def _recolle(t, i, j):
     """Le texte de la cellule (i, j) avec le millier coupé sur la colonne suivante d'en-tête vide, ou None."""
     row, cols = t["lignes"][i], t.get("colonnes") or []
     txt = row[j] if j < len(row) else ""
+    nommees = {c for c, _ in (t.get("famille") or {}).get("colonnes") or ()}
     if (
         j + 1 < len(row)
         and j + 1 < len(cols)
+        and (j + 1) not in nommees
         and not (cols[j + 1] or "").strip()
         and re.fullmatch(r"\d{1,3}", (txt or "").strip())
         and re.fullmatch(r"\d{3}", (row[j + 1] or "").strip())

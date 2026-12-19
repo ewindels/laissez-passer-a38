@@ -13,13 +13,14 @@ from ..parseur.texte import norm_libelle as _norm, parse_nombre
 
 _ANNEE = re.compile(r"\b(20\d{2})\b")
 _ANNEE_P = re.compile(r"(20\d{2})\s*(\(p\))?", re.I)
+_JETON_COL = re.compile(r"\b(20\d{2})\b|\b(?:evol\w*)\b|%", re.I)
 
 _BRANCHE = (
     "branche maladie", "branche at", "branche accident", "branche famille",
     "branche vieillesse", "branche autonomie", "synthese par branche",
     "crise covid", "crise sanitaire", "plan d'urgence", "compensation par mesures",
     "versements au titre de la compensation", "solde de la compensation",
-    "exemptions d'assiette", "numerotation des dispositifs",
+    "numerotation des dispositifs",
 )
 _CODE_SEUL = re.compile(r"^\s*(?:[\d\s]+|\[?\d+\]?|codes?|n°\s*de\s*fiche)\s*$", re.I)
 _IGNORE_EXO = re.compile(
@@ -42,12 +43,14 @@ def _millesime(doc_id):
 def _classer_exo(t, millesime):
     """Forme d'un tableau d'exonérations (`robss`, `hors-robss`, `asso`), ou None."""
     lignes = t.get("lignes") or []
-    if len(lignes) < 5:
+    if len(lignes) < 3:
         return None
     cols = t.get("colonnes") or []
     nom = _norm((t.get("nom") or "") + " " + (t.get("legende") or ""))
     cols_txt = _norm(" ".join(cols))
     if any(b in nom or b in cols_txt for b in _BRANCHE):
+        return None
+    if "assiette exemptee" in cols_txt or "exemption d'assiette" in cols_txt or "vecteur" in cols_txt:
         return None
     if "affectation de recettes fiscales" in nom or "neutralite financiere" in nom:
         return None
@@ -70,6 +73,7 @@ def _classer_exo(t, millesime):
     if any(k in nom for k in (
         "champs robss", "champ robss", "synthese par dispositif", "synthese : cout",
         "cout total des exonerations", "avant et apres mesures", "effet des mesures",
+        "elements financiers globaux",
     )) or (millesime in (2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022) and "introduction" in nom):
         return "robss"
     return None
@@ -84,6 +88,45 @@ def _col_libelle_exo(lignes):
             if len(txt) >= 10 and not _CODE_SEUL.match(txt) and parse_nombre(txt) is None:
                 scores[j] += len(txt)
     return max(scores, key=scores.get) if scores else 0
+
+
+def _colonnes_fusionnees(cell_txt, lignes, ncols, forme, millesime):
+    """Aligne une cellule d'en-tête regroupant plusieurs années et évolutions sur les colonnes de montants."""
+    cn = _norm(cell_txt)
+    jetons = []
+    for m in _JETON_COL.finditer(cn):
+        if m.group(1):
+            yr = int(m.group(1))
+            if 2005 <= yr <= 2030:
+                jetons.append(yr)
+        else:
+            jetons.append(None)
+    if sum(1 for x in jetons if x is not None) < 2:
+        return []
+    j0 = None
+    for row in lignes[:6]:
+        for j, c in enumerate(row):
+            if j == 0:
+                continue
+            txt = " ".join((c or "").split())
+            if not txt or "%" in txt:
+                continue
+            v = parse_nombre(txt)
+            if v is not None and v > 100:
+                j0 = j
+                break
+        if j0 is not None:
+            break
+    if j0 is None:
+        return []
+    out = []
+    for k, yr in enumerate(jetons):
+        if yr is not None and j0 + k < ncols:
+            est_p = millesime is not None and yr >= millesime - 1
+            out.append([j0 + k, {"grandeur": "cout", "perimetre": forme, "exercice": yr,
+                                 "nature": "prevision" if est_p else "realisation",
+                                 "reference": "tendanciel" if est_p else "constate"}])
+    return out
 
 
 def _colonnes_exo_pluriannuel(t, forme, millesime):
@@ -123,14 +166,16 @@ def _colonnes_exo_pluriannuel(t, forme, millesime):
                             "nature": "prevision" if est_p else "realisation",
                             "reference": "tendanciel" if est_p else "constate"}])
         elif len(yrs) >= 2:
-            for k, yr in enumerate(yrs):
-                if j + k < len(cols):
-                    est_p = millesime is not None and yr >= millesime - 1
-                    out.append([j + k, {"grandeur": "cout", "perimetre": forme, "exercice": yr,
-                                        "nature": "prevision" if est_p else "realisation",
-                                        "reference": "tendanciel" if est_p else "constate"}])
+            out.extend(_colonnes_fusionnees(c, lignes, len(cols), forme, millesime))
     if out:
         return out
+
+    for row in lignes[:3]:
+        for c in row:
+            yrs = [int(y) for y in _ANNEE.findall(c or "") if 2005 <= int(y) <= 2030]
+            if len(yrs) >= 2 and "tableau " not in _norm(c):
+                if out := _colonnes_fusionnees(c, lignes, len(cols), forme, millesime):
+                    return out
 
     if lignes and millesime:
         num_cols = [
@@ -193,6 +238,8 @@ def _rangees_exo(lignes):
         if j_lib >= len(row):
             continue
         lib = _nettoyer_libelle_exo(row[j_lib])
+        if not lib and j_lib > 0:
+            lib = _nettoyer_libelle_exo(row[0])
         if not lib or len(lib) < 4 or len(lib) > 160 or _IGNORE_EXO.match(lib):
             continue
         if _CODE_SEUL.match(lib) or parse_nombre(lib) is not None:
@@ -216,7 +263,7 @@ def lire_exonerations(schema, blocks, doc_id):
         if not colonnes:
             continue
         rangees = _rangees_exo(t.get("lignes") or [])
-        if not rangees:
+        if len(rangees) < 2:
             continue
         t["famille"] = {
             "nom": schema["famille"],

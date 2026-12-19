@@ -196,6 +196,21 @@
       "cle": "exoneration:robss:zones-de-restructuration-de-la-defense-zrd",
       "source": "plfss-2013-annexe-5#p244-t103",
       "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2011 (42 M€) et constaté PLFSS 2013 (1,8 M€)."
+    },
+    {
+      "type": "coherence-perimetres",
+      "edition": "plfss-2023-annexe-4",
+      "annee": 2023,
+      "cle": "exoneration:asso:exoneration-travailleurs-occasionnels-demandeurs-d-emploi",
+      "source": "plfss-2023-annexe-4#p061-t125",
+      "pourquoi": "Coquille dans la source : le tableau 24 imprime 122 M€ (montant branche maladie) en colonne Total ASSO au lieu de 552 M€ (378 ROBSS + 174 hors-ROBSS)."
+    },
+    {
+      "type": "aberrant",
+      "annee": 2022,
+      "cle": "exoneration:robss:exoneration-en-faveur-des-marins-salaries",
+      "source": "plfss-2023-annexe-4#p053-t076",
+      "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2022 (41 M€) et révision PLFSS 2023 (2 M€, -96 % par rapport aux 47 M€ de 2021)."
     }
   ]
 }
