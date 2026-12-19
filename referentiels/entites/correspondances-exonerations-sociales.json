@@ -186,13 +186,6 @@
     {
       "type": "aberrant",
       "annee": 2011,
-      "cle": "exoneration:robss:jeunes-entreprises-universitaires",
-      "source": "plfss-2013-annexe-5#p244-t103",
-      "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2011 (5 M€) et constaté PLFSS 2013 (0,3 M€)."
-    },
-    {
-      "type": "aberrant",
-      "annee": 2011,
       "cle": "exoneration:robss:zones-de-restructuration-de-la-defense-zrd",
       "source": "plfss-2013-annexe-5#p244-t103",
       "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2011 (42 M€) et constaté PLFSS 2013 (1,8 M€)."
@@ -211,6 +204,13 @@
       "cle": "exoneration:robss:exoneration-en-faveur-des-marins-salaries",
       "source": "plfss-2023-annexe-4#p053-t076",
       "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2022 (41 M€) et révision PLFSS 2023 (2 M€, -96 % par rapport aux 47 M€ de 2021)."
+    },
+    {
+      "type": "aberrant",
+      "annee": 2007,
+      "cle": "exoneration:robss:organismes-d-interet-general-et-associations-en-zrr",
+      "source": "plfss-2009-annexe-5#p178-t168",
+      "pourquoi": "Révision réelle dans la source entre prévision PLFSS 2007 (5 M€) et constaté PLFSS 2009 (303 M€)."
     }
   ]
 }
