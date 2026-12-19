@@ -354,6 +354,7 @@ Appliquées après le parseur, à chaque construction :
 - **Cible** : `bloc` ou `enregistrement` (numéro).
 - **`champ`** : chemin dans la cible (`texte`, `niveau`, `colonnes[2]`, `lignes[3][1]`, `lignes[1=040101][2]`). La sélection par clé (`1=040101`) survit aux ajouts/retraits de rangées.
 - **Garde-fou** : `avant`/`apres` (la valeur courante doit égaler `avant`), ou `chercher`/`remplacer` (remplacement ciblé d'une occurrence unique dans un texte, qui préserve `marques`). Si le garde-fou échoue, la correction passe `obsolete` ou `introuvable`.
+- **Tableau transcrit (`action: "inserer-tableau"`)** : pour un tableau en image ou vectorisé sans couche texte. Porte `page`, `tableau` (`colonnes`, `lignes`, et facultativement `en_tetes`, `unite`, `notes`, `pages`), et facultativement `apres_bloc` (inséré juste après ce bloc ; passe `obsolete` si le parseur extrait lui-même un tableau à cet endroit). Le bloc inséré porte sa trace `corrections` (`avant: null`).
 - **`nature`** :
   - `extraction` : la sortie s'écarte du PDF ;
   - `coquille-source` : erreur matérielle sûre dans le PDF (virgule perdue, zéro de tête manquant, en-tête ambigu) ;

@@ -192,6 +192,10 @@
       var items = b.corrections.map(function (c) {
         if (c.regle) auto++;
         var par = c.regle ? " (règle <code>" + esc(c.regle) + "</code>)" : "";
+        if (c.avant == null) {
+          return "<li>" + (NATURES[c.nature] || "Erreur d'extraction corrigée") + par + " : " +
+            esc(texteDe(c.apres)) + '. <span class="motif">' + esc(c.motif || "") + "</span></li>";
+        }
         return "<li>" + (NATURES[c.nature] || "Erreur d'extraction corrigée") + par + " : le PDF imprime « " + esc(texteDe(c.avant)) +
           " », on lit « " + esc(texteDe(c.apres)) + ' ». <span class="motif">' + esc(c.motif || "") + "</span></li>";
       });

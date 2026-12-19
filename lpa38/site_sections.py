@@ -127,8 +127,11 @@ def _bloc(b, tables, page, page_de):
         inner = f"<p>{texte()}</p>"
     if b.get("corrections"):
         items = "".join(
-            f"<li>{NATURES.get(c.get('nature'), 'Erreur d’extraction corrigée')} : le PDF imprime « {esc(c.get('avant'))} », "
-            f"on lit « {esc(c.get('apres'))} ». <span class=\"motif\">{esc(c.get('motif') or '')}</span></li>"
+            (f"<li>{NATURES.get(c.get('nature'), 'Erreur d’extraction corrigée')} : {esc(c.get('apres'))}. "
+             f"<span class=\"motif\">{esc(c.get('motif') or '')}</span></li>")
+            if c.get("avant") is None else
+            (f"<li>{NATURES.get(c.get('nature'), 'Erreur d’extraction corrigée')} : le PDF imprime « {esc(c.get('avant'))} », "
+             f"on lit « {esc(c.get('apres'))} ». <span class=\"motif\">{esc(c.get('motif') or '')}</span></li>")
             for c in b["corrections"])
         inner += f'<details class="corr"><summary>Corrigé ({len(b["corrections"])})</summary><ul>{items}</ul></details>'
     return f'<div id="{esc(b["id"])}" class="blk blk-{esc(t)}">{inner}</div>'

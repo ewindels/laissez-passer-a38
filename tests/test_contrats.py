@@ -102,6 +102,35 @@ class TestCorrectionsPath(unittest.TestCase):
         corrections.set_path(tableau, toks, "250")
         self.assertEqual(corrections.get_path(tableau, toks), "250")
 
+    def test_inserer_tableau(self):
+        blocks = [
+            {"id": "p044-y227", "page": 44, "type": "titre", "texte": "Tableau 13", "bbox": [50, 227, 500, 245]},
+            {"id": "p044-y677", "page": 44, "type": "paragraphe", "texte": "Source : CCSS", "bbox": [50, 677, 500, 690]},
+        ]
+        corr = [{
+            "id": 1, "action": "inserer-tableau", "apres_bloc": "p044-y227", "page": 44,
+            "tableau": {"colonnes": ["Dispositif", "2025"], "lignes": [["Total", "100"]], "unite": "M€"},
+            "nature": "extraction", "motif": "tableau-en-image",
+        }]
+        res = corrections.apply(corr, blocks, [])
+        self.assertEqual(res[0]["etat"], "appliquee")
+        self.assertEqual(blocks[1]["type"], "tableau")
+        self.assertEqual(blocks[1]["id"], "p044-t245")
+        self.assertEqual(blocks[1]["tableau"]["lignes"], [["Total", "100"]])
+        self.assertIsNone(blocks[1]["corrections"][0]["avant"])
+
+        # Garde-fou : si le parseur extrait déjà un tableau après apres_bloc, la correction est obsolète
+        blocks_auto = [
+            {"id": "p044-y227", "page": 44, "type": "titre", "texte": "Tableau 13", "bbox": [50, 227, 500, 245]},
+            {"id": "p044-t250", "page": 44, "type": "tableau", "bbox": [50, 250, 500, 600], "tableau": {"lignes": []}},
+        ]
+        res_obs = corrections.apply(corr, blocks_auto, [])
+        self.assertEqual(res_obs[0]["etat"], "obsolete")
+
+        # Garde-fou : apres_bloc absent -> introuvable
+        res_abs = corrections.apply(corr, [], [])
+        self.assertEqual(res_abs[0]["etat"], "introuvable")
+
 
 class TestProtocolesCollectionEtSeries(unittest.TestCase):
     def test_parseurs_collection_inscrits(self):

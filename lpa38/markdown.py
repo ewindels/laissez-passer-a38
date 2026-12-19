@@ -305,8 +305,12 @@ def render_markdown(meta, blocks, records=(), plages=None):
             lines = [_md_text(b)]
         for c in b.get("corrections", []):
             # chaque écart avec le PDF reste lisible : la page est donnée par le commentaire « page » au-dessus
-            a, z = _ecart(str(c.get("avant")), str(c.get("apres")))
-            lines.append(f"<!-- corrigé ({c.get('nature')}) {c.get('champ')} : le PDF imprime « {a} », on lit « {z} » -->")
+            if c.get("avant") is None:
+                motif = f" ({c['motif']})" if c.get("motif") else ""
+                lines.append(f"<!-- corrigé ({c.get('nature')}) {c.get('champ')} : {c.get('apres')}{motif} -->")
+            else:
+                a, z = _ecart(str(c.get("avant")), str(c.get("apres")))
+                lines.append(f"<!-- corrigé ({c.get('nature')}) {c.get('champ')} : le PDF imprime « {a} », on lit « {z} » -->")
         chunk = "\n".join(lines) + "\n"
         out.append(chunk)
         if t == "tableau" and plages is not None:

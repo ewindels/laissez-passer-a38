@@ -12,7 +12,10 @@ signalée comme obsolète, pour qu'un humain la revoie.
 Deux formes :
 - remplacement du champ entier : `avant` (valeur exacte attendue) et `apres` ;
 - remplacement ciblé dans un texte : `chercher` (doit apparaître exactement une fois) et
-  `remplacer`. Les marques (gras, italique…) du texte sont décalées en conséquence.
+  `remplacer`. Les marques (gras, italique…) du texte sont décalées en conséquence ;
+- insertion d'un tableau transcrit (`action: "inserer-tableau"`) : pour un tableau collé en
+  image ou tracé en courbes vectorielles sans couche texte. Placé après `apres_bloc` (ou en fin
+  de `page`) ; devient `obsolete` si le parseur extrait lui-même un tableau à cet endroit.
 
 Trois natures (`nature`) :
 - `extraction` (par défaut) : l'outil s'est trompé ;
@@ -174,6 +177,9 @@ def apply(corrections, blocks, records, rederiver=None):
                 champs_of.setdefault(src.split("#", 1)[1], []).append(r)
     results = []
     for c in corrections:
+        if c.get("action") == "inserer-tableau":
+            results.append(_apply_insert_table(c, blocks, by_id))
+            continue
         res = {"id": c.get("id"), "cible": c.get("bloc") or c.get("enregistrement"), "champ": c["champ"]}
         target = find_target(c, by_id, by_num)
         if target is None:
@@ -222,6 +228,69 @@ def apply(corrections, blocks, records, rederiver=None):
                 res["reportee_sur"] = reports
         results.append(res)
     return results
+
+
+def _apply_insert_table(c, blocks, by_id):
+    """Insère un bloc tableau transcrit manuellement (tableau en image ou vectorisé sans texte)."""
+    page = c.get("page")
+    t = c.get("tableau")
+    apres = c.get("apres_bloc")
+    res = {"id": c.get("id"), "cible": c.get("bloc") or apres or f"page-{page}", "champ": "tableau"}
+    if not isinstance(page, int) or page < 1 or not isinstance(t, dict) or not isinstance(t.get("lignes"), list):
+        return dict(res, etat="introuvable", detail="action inserer-tableau incomplète (page et tableau.lignes requis)")
+    if apres is not None:
+        idx = next((i for i, b in enumerate(blocks) if b["id"] == apres), None)
+        if idx is None:
+            return dict(res, etat="introuvable", detail=f"bloc « {apres} » absent de la sortie")
+        insert_idx = idx + 1
+        if (insert_idx < len(blocks) and blocks[insert_idx]["type"] == "tableau"
+                and blocks[insert_idx]["page"] == page and not blocks[insert_idx].get("corrections")):
+            return dict(res, etat="obsolete", detail="le parseur extrait désormais un tableau à cet endroit")
+    else:
+        insert_idx = 0
+        for i, b in enumerate(blocks):
+            if b["page"] <= page:
+                insert_idx = i + 1
+    bbox = list(c.get("bbox") or [0, 0, 0, 0])
+    if c.get("bloc"):
+        tid = c["bloc"]
+        if tid in by_id:
+            return dict(res, etat="obsolete", detail=f"un bloc porte déjà l'identifiant « {tid} »")
+    else:
+        y = int(round(bbox[1])) if len(bbox) >= 2 and bbox[1] else (
+            int(round(blocks[insert_idx - 1]["bbox"][3])) if apres else 0)
+        tid = f"p{page:03d}-t{y:03d}"
+        while tid in by_id:
+            y += 1
+            tid = f"p{page:03d}-t{y:03d}"
+    colonnes = list(t.get("colonnes") or [])
+    en_tetes = [list(r) for r in t["en_tetes"]] if t.get("en_tetes") is not None else (
+        [list(colonnes)] if colonnes else [])
+    lignes = [list(r) for r in t["lignes"]]
+    pages = list(t.get("pages") or [page])
+    nature = c.get("nature", "extraction")
+    note = {"id": c["id"]} if "id" in c else {"regle": c["regle"]}
+    block = {
+        "id": tid,
+        "page": page,
+        "type": "tableau",
+        "bbox": bbox,
+        "tableau": {
+            "titre": t.get("titre"),
+            "unite": t.get("unite"),
+            "unite_brut": t.get("unite_brut"),
+            "colonnes": colonnes,
+            "en_tetes": en_tetes,
+            "lignes": lignes,
+            "notes": list(t.get("notes") or []),
+            "pages": pages,
+        },
+        "corrections": [{**note, "champ": "tableau", "nature": nature, "avant": None,
+                         "apres": f"tableau transcrit ({len(lignes)} lignes)", "motif": c.get("motif")}],
+    }
+    blocks.insert(insert_idx, block)
+    by_id[tid] = block
+    return dict(res, cible=tid, etat="appliquee", nature=nature)
 
 
 def _report_on_records(c, nature, avant, apres, recs):
