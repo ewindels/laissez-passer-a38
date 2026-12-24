@@ -573,29 +573,29 @@ PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
 | pe de travaux | Plafond des dépenses éligibles MPR (à titre indicatif) | Nombre de gestes de travaux engagés | % en nombre de travaux engagés | Montants de travaux engagés | Montants de subventions engagées | Montants moyens des travaux | Montants moyens des subventions | Pourcentage de financement Anah (montant moyen des primes / montant moyen des travaux) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | dage ventilé (en outre-mer uniquement) | 75€/m² | 5 | 0% | 44 821 € | 24 038 € | 8 964 € | 4 808 € | 54% |
-| + audière à bûches | 16 000 € | 111 | 0% | 2 489 836 € | 340 350 € | 22 431 € | 3 066 € | 14% |
-| + audière à granulés | 18 000 € | 649 | 1% | 12 819 517 € | 2 816 525 € | 19 753 € | 4 340 € | 22% |
-| + audière gaz THPE | NC | 11 | 0% | 45 393 € | 10 640 € | 4 127 € | 967 € | 23% |
+| audière à bûches | 16 000 € | 111 | 0% | 2 489 836 € | 340 350 € | 22 431 € | 3 066 € | 14% |
+| audière à granulés | 18 000 € | 649 | 1% | 12 819 517 € | 2 816 525 € | 19 753 € | 4 340 € | 22% |
+| audière gaz THPE | NC | 11 | 0% | 45 393 € | 10 640 € | 4 127 € | 967 € | 23% |
 | auffage solaire combiné | 16 000 € | 6 039 | 7% | 85 022 790 € | 53 484 985 € | 14 079 € | 8 857 € | 63% |
-| + auffe-eau solaire individuel | 7 000 € | 823 | 1% | 4 366 291 € | 2 767 893 € | 5 305 € | 3 363 € | 63% |
-| + auffe-eau solaire individuel Outre-mer (en outre-r uniquement) | 2 600 € | 131 | 0% | 380 140 € | 145 941 € | 2 902 € | 1 114 € | 38% |
-| + auffe-eau thermodynamique | 3 500 € | 9 087 | 10% | 28 950 083 € | 7 739 878 € | 3 186 € | 852 € | 27% |
+| auffe-eau solaire individuel | 7 000 € | 823 | 1% | 4 366 291 € | 2 767 893 € | 5 305 € | 3 363 € | 63% |
+| auffe-eau solaire individuel Outre-mer (en outre-r uniquement) | 2 600 € | 131 | 0% | 380 140 € | 145 941 € | 2 902 € | 1 114 € | 38% |
+| auffe-eau thermodynamique | 3 500 € | 9 087 | 10% | 28 950 083 € | 7 739 878 € | 3 186 € | 852 € | 27% |
 | pose de cuve à fioul | 4 000 € | 1 934 | 2% | 2 291 967 € | 1 322 300 € | 1 185 € | 684 € | 58% |
-| + yer fermé, insert | 4 000 € | 1 452 | 2% | 10 024 693 € | 1 104 300 € | 6 904 € | 761 € | 11% |
-| + lation de la toiture en pente - plafond de combles | 75€/m² | 2 680 | 3% | 29 661 169 € | 3 994 430 € | 11 068 € | 1 490 € | 13% |
-| + lation de la toiture-terrasse | 180€/m² | 140 | 0% | 1 589 403 € | 441 496 € | 11 353 € | 3 154 € | 28% |
+| yer fermé, insert | 4 000 € | 1 452 | 2% | 10 024 693 € | 1 104 300 € | 6 904 € | 761 € | 11% |
+| lation de la toiture en pente - plafond de combles | 75€/m² | 2 680 | 3% | 29 661 169 € | 3 994 430 € | 11 068 € | 1 490 € | 13% |
+| lation de la toiture-terrasse | 180€/m² | 140 | 0% | 1 589 403 € | 441 496 € | 11 353 € | 3 154 € | 28% |
 | lation des murs par l'extérieur | 150€/m² | 7 056 | 8% | 151 353 078 € | 35 048 705 € | 21 450 € | 4 967 € | 23% |
-| + lation des murs par l'intérieur | 70€/m² | 1 230 | 1% | 9 898 939 € | 2 072 788 € | 8 048 € | 1 685 € | 21% |
-| + tie thermique d'un panneau hybride | 4 000 € | 222 | 0% | 622 910 € | 462 339 € | 2 806 € | 2 083 € | 74% |
-| + êle à bûches | 4 000 € | 4 087 | 5% | 25 437 360 € | 3 556 040 € | 6 224 € | 870 € | 14% |
+| lation des murs par l'intérieur | 70€/m² | 1 230 | 1% | 9 898 939 € | 2 072 788 € | 8 048 € | 1 685 € | 21% |
+| tie thermique d'un panneau hybride | 4 000 € | 222 | 0% | 622 910 € | 462 339 € | 2 806 € | 2 083 € | 74% |
+| êle à bûches | 4 000 € | 4 087 | 5% | 25 437 360 € | 3 556 040 € | 6 224 € | 870 € | 14% |
 | êle à granulés | 5 000 € | 10 210 | 12% | 66 304 690 € | 10 007 469 € | 6 494 € | 980 € | 15% |
-| + mpe à chaleur air / eau | 12 000 € | 36 185 | 41% | 504 924 949 € | 142 507 759 € | 13 954 € | 3 938 € | 28% |
-| + mpes à chaleur géothermique | 18 000 € | 249 | 0% | 4 761 181 € | 1 829 689 € | 19 121 € | 7 348 € | 38% |
-| + tection solaire de toiture (en outre-mer quement) | 200€/m² | 27 | 0% | 197 312 € | 76 692 € | 7 308 € | 2 840 € | 39% |
+| mpe à chaleur air / eau | 12 000 € | 36 185 | 41% | 504 924 949 € | 142 507 759 € | 13 954 € | 3 938 € | 28% |
+| mpes à chaleur géothermique | 18 000 € | 249 | 0% | 4 761 181 € | 1 829 689 € | 19 121 € | 7 348 € | 38% |
+| tection solaire de toiture (en outre-mer quement) | 200€/m² | 27 | 0% | 197 312 € | 76 692 € | 7 308 € | 2 840 € | 39% |
 | mplacement des fenêtres ou porte-fenêtres | 1 000€/équipement | 4 691 | 5% | 45 027 334 € | 2 356 771 € | 9 599 € | 502 € | 5% |
-| + seau de chaleur et de froid | 1 800 € | 30 | 0% | 52 281 € | 7 188 € | 1 743 € | 240 € | 14% |
+| seau de chaleur et de froid | 1 800 € | 30 | 0% | 52 281 € | 7 188 € | 1 743 € | 240 € | 14% |
 | -toiture ventilée (en outre-mer uniquement) | 75€/m² | 57 | 0% | 1 348 773 € | 458 394 € | 23 663 € | 8 042 € | 34% |
-| + ntilation double flux | 6 000 € | 316 | 0% | 1 075 671 € | 546 459 € | 3 404 € | 1 729 € | 51% |
+| ntilation double flux | 6 000 € | 316 | 0% | 1 075 671 € | 546 459 € | 3 404 € | 1 729 € | 51% |
 <!-- /tableau -->
 
 <!-- p. 20 -->

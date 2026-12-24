@@ -1008,9 +1008,9 @@ Tableau n° 11 : Principaux indicateurs du programme 104
 |  | Objectif | 65 | 70 | 75 |
 | Taux d'atteinte du niveau A1 |  |  |  |  |
 | › | Résultat | 62 | 68,3 | 73,8 |
-| + Taux de conformité aux exigences de la grille d'évaluation des modules de formation constaté pour les prestataires | objectif |  |  | 80 |
+| › Taux de conformité aux exigences de la grille d'évaluation des modules de formation constaté pour les prestataires | objectif |  |  | 80 |
 | › | Résultat |  |  | 90 |
-| + Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR | objectif |  |  | 75 |
+| › Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR | objectif |  |  | 75 |
 | › | Résultat |  |  | 53 |
 <!-- /tableau -->
 

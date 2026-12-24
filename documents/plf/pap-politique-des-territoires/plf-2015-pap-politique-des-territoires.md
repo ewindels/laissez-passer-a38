@@ -2282,10 +2282,10 @@ L’enjeu est de revitaliser les zones urbaines sensibles (ZUS) en y restaurant 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 42,6 | 44,0 | Sans objet | Sans objet | Sans objet | Sans objet |
 | dont commerces de détail (a’) | nombre étab./1000h | 5,8 | 5,8 | Sans objet | Sans objet | Sans objet | Sans objet |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 74,0 | 76,1 | Sans objet | Sans objet | Sans objet | Sans objet |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 74,0 | 76,1 | Sans objet | Sans objet | Sans objet | Sans objet |
 | dont commerces de détail (b’) | nombre étab./1000h | 9,6 | 9,8 | Sans objet | Sans objet | Sans objet | Sans objet |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -31,4 | -32,1 | -20 | - | -18 | -18 |
-| + écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,8 | -4,0 | -1,5 | - | -1 | -1 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -31,4 | -32,1 | -20 | - | -18 | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,8 | -4,0 | -1,5 | - | -1 | -1 |
 <!-- /tableau -->
 
 Précisions méthodologiques

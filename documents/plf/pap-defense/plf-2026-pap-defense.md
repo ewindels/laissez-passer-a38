@@ -6375,22 +6375,22 @@ Tableau des autorisations d’engagement et des crédits de paiement (en €) :
 | --- | --- | --- | --- |
 |  | activités et entraînement des forces | 11 865 581 | 11 865 581 |
 |  | systèmes d’information et de commandement | - | - |
-| + | soutien santé et ravitaillement | 115 133 636 | 113 504 493 |
+|  | soutien santé et ravitaillement | 115 133 636 | 113 504 493 |
 | AOP |  |  |  |
 | › | soutien santé-fonctionnement et activité | 95 047 599 | 95 047 599 |
-| + | alimentation | 2 468 022 | 2 468 022 |
-| + | déplacement et transports | 5 328 762 | 5 328 762 |
+| › | alimentation | 2 468 022 | 2 468 022 |
+| › | déplacement et transports | 5 328 762 | 5 328 762 |
 | TOTAL AOP |  | 229 843 600 | 228 214 457 |
 |  | communication et relations publiques | 1 784 382 | 1 784 382 |
-| + | fonctionnement courant | 12 100 661 | 12 100 661 |
+|  | fonctionnement courant | 12 100 661 | 12 100 661 |
 |  | location de logements familiaux | - | - |
-| + | prestations intellectuelles | 2 285 417 | 2 285 417 |
+|  | prestations intellectuelles | 2 285 417 | 2 285 417 |
 |  | soutien courant des structures | 26 127 137 | 26 071 467 |
 | FAS |  |  |  |
 | › | soutien des matériels communs | 197 400 | 197 400 |
-| + | soutien des ressources humaines | 1 537 768 | 1 537 768 |
-| + | énergies : gaz et électricité | 28 745 796 | 11 099 314 |
-| + | mobilité des personnels | 2 574 759 | 2 525 916 |
+| › | soutien des ressources humaines | 1 537 768 | 1 537 768 |
+| › | énergies : gaz et électricité | 28 745 796 | 11 099 314 |
+| › | mobilité des personnels | 2 574 759 | 2 525 916 |
 | › | subventions et transferts | 186 013 | 186 013 |
 | TOTAL FAS |  | 75 539 333 | 57 788 338 |
 | TOTAL Agrégat fonctionnement |  | 305 382 933 | 286 002 795 |
@@ -6425,16 +6425,16 @@ La répartition des attributions de produits attendues par opération budgétair
 | › | soutien santé-fonctionnement et activité | 50 353 922 |
 | › | alimentation | - |
 | › | déplacement et transports | - |
-| + | communication et relations publiques | 520 434 |
+| › | communication et relations publiques | 520 434 |
 | › | fonctionnement courant | 11 020 975 |
 | › | location de logements familiaux | - |
-| + | prestations intellectuelles | 785 064 |
-| + | soutien courant des structures | 10 792 002 |
+| › | prestations intellectuelles | 785 064 |
+| › | soutien courant des structures | 10 792 002 |
 | FAS |  |  |
 | › | soutien des matériels communs | 86 182 |
-| + | soutien des ressources humaines | 1 374 565 |
+| › | soutien des ressources humaines | 1 374 565 |
 | › | énergies : gaz et électricité | - |
-| + | mobilité des personnels | 83 775 |
+| › | mobilité des personnels | 83 775 |
 | › | subventions et transferts | - |
 | TOTAL |  | 171 420 327 |
 <!-- /tableau -->
@@ -8988,7 +8988,7 @@ TRANSFERTS EN CREDITS
 | Adossement M53 - Retour de 10 sous-officiers vers le DF AIR - Reliquat | 178 ► | \+67 348 | \+52 440 | \+119 788 |  |  | \+119 788 | \+119 788 |
 | Vivier d’effectifs OPA (Ouvriers des parcs et ateliers) du SID - Transfert MTE vers MINARM | 217 ► | \+202 283 | \+82 059 | \+284 342 |  |  | \+284 342 | \+284 342 |
 | Participation au fonctionnement du « Village des blessés » | 152 ► | \+41 335 | \+31 346 | \+72 681 |  |  | \+72 681 | \+72 681 |
-| + transfert de poste à la CRM | 152 ► | \+69 646 | \+49 464 | \+119 110 |  |  | \+119 110 | \+119 110 |
+| transfert de poste à la CRM | 152 ► | \+69 646 | \+49 464 | \+119 110 |  |  | \+119 110 | \+119 110 |
 | Réintégration MINARM postes personnel de soutien du MINARM auprès du Réseau de l’État à l'étranger | 105 ► | \+496 754 | \+298 366 | \+795 120 |  |  | \+795 120 | \+795 120 |
 | Transferts sortants |  | -1 117 014 | -302 683 | -1 419 697 | -33 602 843 | -33 602 843 | -35 022 540 | -35 022 540 |
 | Subvention de l'Association France Turquoise (AFT) | ► 169 |  |  |  | -8 000 | -8 000 | -8 000 | -8 000 |
@@ -8998,7 +8998,7 @@ TRANSFERTS EN CREDITS
 | Action sociale interministérielle | ► 148 |  |  |  | -1 889 | -1 889 | -1 889 | -1 889 |
 | Contribution du Ministère des Armées (P212) au titre de l'ACMOSS | ► 216 | -63 661 | -7 549 | -71 210 |  |  | -71 210 | -71 210 |
 | Financement des effectifs nécessaires au déploiement du projet Alliance au Ministère des armées | ► 368 | -529 564 |  | -529 564 |  |  | -529 564 | -529 564 |
-| + rétrocession du poste de formateur AEB | ► 152 | -41 335 | -31 346 | -72 681 |  |  | -72 681 | -72 681 |
+| rétrocession du poste de formateur AEB | ► 152 | -41 335 | -31 346 | -72 681 |  |  | -72 681 | -72 681 |
 | Création du CND - Licences | ► 178 |  |  |  | -33 592 954 | -33 592 954 | -33 592 954 | -33 592 954 |
 | Reconstitution d’une équipe de DCB auprès du CBCM ARMEES | ► 218 | -373 242 | -186 661 | -559 903 |  |  | -559 903 | -559 903 |
 <!-- /tableau -->
@@ -9016,14 +9016,14 @@ TRANSFERTS EN ETPT
 | Transferts entrants |  | \+18,00 |  |
 | Vivier d’effectifs OPA (Ouvriers des parcs et ateliers) du SID - Transfert MTE vers MINARM | 217 ► | \+4,00 |  |
 | Participation au fonctionnement du « Village des blessés » | 152 ► | \+1,00 |  |
-| + transfert de poste à la CRM | 152 ► | \+1,00 |  |
+| transfert de poste à la CRM | 152 ► | \+1,00 |  |
 | Réintégration MINARM postes personnel de soutien du MINARM auprès du Réseau de l’État à l'étranger | 105 ► | \+12,00 |  |
 | Transferts sortants |  | -16,00 |  |
 | Transfert de postes pour la fonction « administration du personnel militaire » de l’Ecole navale | ► 178 | -2,00 |  |
 | Abondement temporaire du plafond d’emplois de l’ENSTA | ► 144 | -4,00 |  |
 | Contribution du Ministère des Armées (P212) au titre de l'ACMOSS | ► 216 | -1,00 |  |
 | Financement des effectifs nécessaires au déploiement du projet Alliance au Ministère des armées | ► 368 | -8,00 |  |
-| + rétrocession du poste de formateur AEB | ► 152 | -1,00 |  |
+| rétrocession du poste de formateur AEB | ► 152 | -1,00 |  |
 <!-- /tableau -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
@@ -14095,10 +14095,10 @@ Le lancement de l’incrément 3 a pu être anticipé fin 2024.
 
 | Opérations | C/L | Avant 2025 | 2025 | 2026 | Après 2026 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nouveaux kits de numérisation | Commandes | 1342 |  |  |  | 1342 |
-| + (niveaux 4 à 7) | Livraisons | 1342 |  |  |  | 1342 |
-| Nouveaux kits de numérisation | Commandes | 5712 |  |  |  | 5712 |
-| + (hors dalle) | Livraisons | 4663 | 1049 |  |  | 5712 |
+| Nouveaux kits de numérisation (niveaux 4 à 7) | Commandes Livraisons | 1342 |  |  |  | 1342 |
+| + |  | 1342 |  |  |  | 1342 |
+| Nouveaux kits de numérisation (hors dalle) | Commandes Livraisons | 5712 |  |  |  | 5712 |
+| + |  | 4663 | 1049 |  |  | 5712 |
 | Rétrofit des | Commandes |  | 110 | 740 |  | 850 |
 | Serveurs de com |  |  |  |  |  |  |
 | › SICS (CIE) | Livraisons |  |  | 210 | 640 | 850 |

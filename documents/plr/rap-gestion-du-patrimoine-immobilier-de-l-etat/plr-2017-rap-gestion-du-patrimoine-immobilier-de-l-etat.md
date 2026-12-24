@@ -989,17 +989,17 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 | BOP | Mises à disposition 2017 et reports AENE de 2016 sur 2017 › AE | Mises à disposition 2017 et reports AENE de 2016 sur 2017 › CP | Consommation 2017 › AE | Consommation 2017 › CP |
 | --- | --- | --- | --- | --- |
 | ministère des armées | 233 349 293 | 118 681 869 | 219 500 165 | 112 345 698 |
-| + ministère de l'agriculture et de l'alimentation | 17 515 013 | 17 249 178 | 14 058 878 | 17 127 510 |
-| + ministère de la transition écologique et solidaire | 23 964 656 | 20 619 528 | 20 481 233 | 16 451 808 |
-| + ministères financiers | 62 535 827 | 24 266 011 | 28 214 081 | 20 391 671 |
+| ministère de l'agriculture et de l'alimentation | 17 515 013 | 17 249 178 | 14 058 878 | 17 127 510 |
+| ministère de la transition écologique et solidaire | 23 964 656 | 20 619 528 | 20 481 233 | 16 451 808 |
+| ministères financiers | 62 535 827 | 24 266 011 | 28 214 081 | 20 391 671 |
 | ministère de l'intérieur | 39 990 824 | 24 582 222 | 34 656 982 | 22 852 921 |
-| + ministère de la justice | 11 756 745 | 5 458 656 | 3 479 388 | 5 333 399 |
-| + ministère de l'Europe et des affaires étrangères | 86 865 040 | 45 692 427 | 36 998 461 | 36 273 840 |
-| + ministère de la culture | 7 545 546 | 4 285 500 | 7 457 549 | 3 990 192 |
+| ministère de la justice | 11 756 745 | 5 458 656 | 3 479 388 | 5 333 399 |
+| ministère de l'Europe et des affaires étrangères | 86 865 040 | 45 692 427 | 36 998 461 | 36 273 840 |
+| ministère de la culture | 7 545 546 | 4 285 500 | 7 457 549 | 3 990 192 |
 | ministère de l'éducation nationale | 11 158 515 | 17 443 262 | 5 683 538 | 17 319 347 |
-| + ministère de l'enseignement supérieur, de la recherche et de l'innovation | 85 392 941 | 85 405 000 | 85 201 200 | 85 332 489 |
-| + ministères sociaux | 652 097 | 1 246 375 | 248 627 | 351 145 |
-| + services du Premier ministre | 8 618 471 | 3 426 991 | 3 527 872 | 3 037 040 |
+| ministère de l'enseignement supérieur, de la recherche et de l'innovation | 85 392 941 | 85 405 000 | 85 201 200 | 85 332 489 |
+| ministères sociaux | 652 097 | 1 246 375 | 248 627 | 351 145 |
+| services du Premier ministre | 8 618 471 | 3 426 991 | 3 527 872 | 3 037 040 |
 | support DIE et mutualisation | 19 192 886 | 15 689 908 | 13 255 040 | 13 957 832 |
 | Total | 608 537 854 | 384 046 927 | 472 763 014 | 354 764 892 |
 <!-- /tableau -->
@@ -1092,18 +1092,18 @@ Les restes à payer au 31 décembre 2017 du programme s’élèvent à 355 838 9
 | BOP | Restes à payer au 31 décembre 2017 (en €) | Part représentée par chaque BOP ( %) |
 | --- | --- | --- |
 | ministère des armées | 202 686 742,77 | 57,0 % |
-| + ministère de l'Europe et des affaires étrangères | 34 150 258,22 | 9,6 % |
-| + ministère de l'éducation nationale | 33 285 414,41 | 9,4 % |
-| + ministères financiers | 30 776 630,02 | 8,6 % |
+| ministère de l'Europe et des affaires étrangères | 34 150 258,22 | 9,6 % |
+| ministère de l'éducation nationale | 33 285 414,41 | 9,4 % |
+| ministères financiers | 30 776 630,02 | 8,6 % |
 | ministère de l'intérieur | 19 968 256,73 | 5,6 % |
-| + ministère de la transition écologique et solidaire | 12 417 669,19 | 3,5 % |
-| + ministère de la justice | 4 836 264,85 | 1,4 % |
+| ministère de la transition écologique et solidaire | 12 417 669,19 | 3,5 % |
+| ministère de la justice | 4 836 264,85 | 1,4 % |
 | DIE : support, mutualisation et divers | 4 761 117,30 | 1,3 % |
-| + ministère de la culture | 4 702 076,66 | 1,3 % |
-| + ministère de l'agriculture et de l'alimentation | 3 387 232,68 | 1,0 % |
-| + services du Premier ministre | 2 660 457,16 | 0,7 % |
+| ministère de la culture | 4 702 076,66 | 1,3 % |
+| ministère de l'agriculture et de l'alimentation | 3 387 232,68 | 1,0 % |
+| services du Premier ministre | 2 660 457,16 | 0,7 % |
 | ministère de l'enseignement supérieur, de la recherche et de l'innovation | 1 423 979,77 | 0,4 % |
-| + ministères sociaux | 782 869,55 | 0,2 % |
+| ministères sociaux | 782 869,55 | 0,2 % |
 | Total P723 | 355 838 969,31 | 100,0 % |
 <!-- /tableau -->
 

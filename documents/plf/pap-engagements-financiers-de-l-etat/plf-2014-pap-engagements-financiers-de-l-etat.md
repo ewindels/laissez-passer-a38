@@ -769,13 +769,13 @@ Selon la Cour, la charge budgétaire d’indexation du capital des titres index�
 | montants en milliards d’euros | Exécution 2010 | Exécution 2011 | Exécution 2012 | 2013 LFI (1) | 2013 révisé | 2014 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
 | Besoin de financement | 196,8 | 185,6 | 187,0 | 171,3 | 185,8 | 177,0 |
-| › Amortissement de titres d’État à moyen et long terme | 82,9 | 94,9 | 97,9 | 106,9 | 106,7 | 104,8 |
-| + valeur nominale | 82,2 | 93,0 | 95,3 | 103,8 | 103,8 | 104,8 |
-| + suppléments d’indexation dus | 0,8 | 1,8 | 2,7 | 3,1 | 2,9 | – |
+| › Amortissement de titres d’État à moyen et long terme valeur nominale suppléments d’indexation dus | 82,9 | 94,9 | 97,9 | 106,9 | 106,7 | 104,8 |
+| + | 82,2 | 93,0 | 95,3 | 103,8 | 103,8 | 104,8 |
+| + | 0,8 | 1,8 | 2,7 | 3,1 | 2,9 | – |
 | › Amortissement des autres dettes (dettes reprises, etc.) | 4,1 | 0,6 | 1,3 | 1,6 | 6,1 | 0,2 |
-| › Déficit à financer | 113,8 | 90,7 | 87,2 | 62,3 | 71,9 | 70,2 |
-| + déficit budgétaire | 148,8 | 90,7 | 87,2 | 62,3 | 71,9 | 82,2 |
-| + dotations budgétaires au titre des investissements d’avenir | -35,0 | – | – | – | – | -12,0 |
+| › Déficit à financer déficit budgétaire dotations budgétaires au titre des investissements d’avenir | 113,8 | 90,7 | 87,2 | 62,3 | 71,9 | 70,2 |
+| + | 148,8 | 90,7 | 87,2 | 62,3 | 71,9 | 82,2 |
+| + | -35,0 | – | – | – | – | -12,0 |
 | › Autres besoins de trésorerie * | -4,1 | -0,6 | \+0,6 | \+0,5 | \+1,1 | \+1,8 |
 | Ressources de financement | 196,8 | 185,6 | 187,0 | 171,3 | 185,8 | 177,0 |
 | › Émissions de titres d’État à moyen et long terme, nettes des rachats | 188,0 | 184,0 | 178,0 | 169,0 | 169,0 | 174,0 |

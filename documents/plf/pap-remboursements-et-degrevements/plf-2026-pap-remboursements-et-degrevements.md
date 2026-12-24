@@ -477,8 +477,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | 0 | 1 948 600 000 | 1 948 600 000 | 0 |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | 0 | 3 355 000 000 | 3 355 000 000 | 0 |
 | + | 0 | 3 339 000 000 | 3 339 000 000 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | 0 | 999 999 000 | 999 999 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | 0 | 500 000 000 | 500 000 000 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | 0 | 999 999 000 | 999 999 000 | 0 |
+| + | 0 | 500 000 000 | 500 000 000 | 0 |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | 950 000 000 | 0 | 950 000 000 | 0 |
 | + | 1 463 716 000 | 0 | 1 463 716 000 | 0 |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non valeur - Créances liées aux impôts | 3 216 932 000 | 0 | 3 216 932 000 | 0 |
@@ -488,8 +488,8 @@ AUTORISATIONS D'ENGAGEMENT
 | › débets |  |  |  |  |
 | › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | 0 | 100 000 000 | 100 000 000 | 0 |
 | + | 0 | 100 000 000 | 100 000 000 | 0 |
-| › 13.10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du | 0 | 0 | 0 | 0 |
-| + GBCP | 50 000 000 | 0 | 50 000 000 | 0 |
+| › 13.10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du GBCP | 0 | 0 | 0 | 0 |
+| + | 50 000 000 | 0 | 50 000 000 | 0 |
 | Totaux | 4 775 932 000 | 138 800 864 000 | 143 576 796 000 | 0 |
 | + | 4 426 716 000 | 136 418 645 429 | 140 845 361 429 | 0 |
 <!-- /tableau -->

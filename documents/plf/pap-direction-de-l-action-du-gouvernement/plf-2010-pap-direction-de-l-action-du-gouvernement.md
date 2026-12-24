@@ -1876,11 +1876,11 @@ Les crédits prévus sont destinés à couvrir les dépenses suivantes :
 |  | AE 2010 | CP 2010 |
 | --- | --- | --- |
 | fournitures de bureau | 412 000 | 412 000 |
-| + autres fournitures | 130 000 | 130 000 |
-| + travaux d'impression | 200 000 | 200 000 |
-| + frais de correspondance | 318 183 | 318 183 |
+| autres fournitures | 130 000 | 130 000 |
+| travaux d'impression | 200 000 | 200 000 |
+| frais de correspondance | 318 183 | 318 183 |
 | abonnement et documentation | 1 361 200 | 801 812 |
-| + autres prestations de service | 800 000 | 800 000 |
+| autres prestations de service | 800 000 | 800 000 |
 | TOTAL | 3 221 383 | 2 661 995 |
 <!-- /tableau -->
 
@@ -1907,11 +1907,11 @@ Ces immeubles représentent une superficie de 47 239 m². Les dépenses d’expl
 |  | AE | CP |
 | --- | --- | --- |
 | agencements, installations, maintenance des bâtiments | 760 000 | 760 000 |
-| + entretien immobilier | 1 500 000 | 1 500 000 |
-| + énergie, eau | 1 210 000 | 1 210 000 |
-| + nettoyage des locaux | 1 320 000 | 1 320 000 |
+| entretien immobilier | 1 500 000 | 1 500 000 |
+| énergie, eau | 1 210 000 | 1 210 000 |
+| nettoyage des locaux | 1 320 000 | 1 320 000 |
 | gardiennage | 880 000 | 880 000 |
-| + entretien parcs et jardins | 330 000 | 330 000 |
+| entretien parcs et jardins | 330 000 | 330 000 |
 | TOTAL | 6 000 000 | 6 000 000 |
 <!-- /tableau -->
 
@@ -1950,13 +1950,13 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 |  | AE | CP |
 | --- | --- | --- |
 | petites fournitures informatiques et logiciels (achats et maintenance) | 281 000 | 339 830 |
-| + maintenance matériel | 95 000 | 125 160 |
-| + coûts non immobilisés liés au développement ou à l’intégration de progiciels spécifiques | 310 000 | 278 050 |
-| + coûts de diffusion de l’information en version électronique | 284 000 | 275 320 |
+| maintenance matériel | 95 000 | 125 160 |
+| coûts non immobilisés liés au développement ou à l’intégration de progiciels spécifiques | 310 000 | 278 050 |
+| coûts de diffusion de l’information en version électronique | 284 000 | 275 320 |
 | coûts des réseaux informatiques | 286 000 | 314 620 |
-| + coûts de la téléphonie (entretien de l’infrastructure existante, abonnements et communications) | 1 640 000 | 1 668 350 |
-| + coûts d’hébergement externe (sites Internet et messagerie) | 755 000 | 722 140 |
-| + coûts des moyens d’impression | 940 000 | 854 530 |
+| coûts de la téléphonie (entretien de l’infrastructure existante, abonnements et communications) | 1 640 000 | 1 668 350 |
+| coûts d’hébergement externe (sites Internet et messagerie) | 755 000 | 722 140 |
+| coûts des moyens d’impression | 940 000 | 854 530 |
 | diverses prestations intellectuelles | 275 000 | 255 000 |
 | TOTAL | 4 866 000 | 4 833 000 |
 <!-- /tableau -->

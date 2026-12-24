@@ -2322,11 +2322,10 @@ La loi organique n°2010-1380 du 13 novembre 2010 relative à la gestion de la d
 | Année | Année | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Md€ en | 107,6 | 117,6 | 134,6 | 134,6 | 202,4 | 209,0 |  |
-| Montant de la dette transférée à la | en |  |  |  |  |  |  |  |
-| + CADES | pts de | 5,7 | 6 | 7,1 | 6,9 | 10,1 | 10,1 |  |
+| Montant de la dette transférée à la CADES | en pts de | 5,7 | 6 | 7,1 | 6,9 | 10,1 | 10,1 |  |
 |  | PIB |  |  |  |  |  |  |  |
 | › Montant de la dette portée restant à amortir en fin d'année | en Md€ | 73,0 | 80,1 | 91,8 | 86,7 | 142,8 | 137,3 | Extinction |
-| + | en pts de PIB | 3,9 | 4,1 | 4,8 | 4,4 | 7,1 | 6,6 |  |
+| › | en pts de PIB | 3,9 | 4,1 | 4,8 | 4,4 | 7,1 | 6,6 |  |
 <!-- /tableau -->
 
 (p) : montants prévisionnels. Source : CADES En 2011, la CADES a assuré la reprise de :

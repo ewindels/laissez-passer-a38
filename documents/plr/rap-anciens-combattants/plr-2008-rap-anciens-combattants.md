@@ -1934,15 +1934,15 @@ EN CP
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Formation et instruction | 90 000 | 80 848 | - 9 152 | 425 | Nombre de journées de formation Nombre de personnes concernées Nombre de personnes concernées | 190,3 90,7 2 571,77 |
 | › Entretien du personnel | Habillement | 5 700 | 9 069 | 3 369 | 100 |  |  |
-|  | Autres dépenses liées à | 800 | 46 292 | 45 492 |  |  |  |
-| + | l’entretien du personnel |  |  |  | 18 |  |  |
+|  | Autres dépenses liées à l’entretien du personnel | 800 | 46 292 | 45 492 |  |  |  |
+| + |  |  |  |  | 18 |  |  |
 |  | Télécommunications et transmissions | 45 000 | 109 735 | 64 735 | 471 | Nombre de personnes | 232,9 |
 |  | Achat et location de |  |  |  |  | Nombre de personnes | 720 |
 | › Télématique, informatique, |  |  |  |  |  | Nombre de personnes | 164,8 |
-| + | matériel informatique, de consommables et de | 250 000 | 339 158 | 89 158 | 471 |  |  |
+| › | matériel informatique, de consommables et de | 250 000 | 339 158 | 89 158 | 471 |  |  |
 | › bureautique | fournitures générales |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  | 77 637 | 60 637 |  |  |  |
-| + | formation et prestations de service | 17 000 |  |  | 471 |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  | 77 637 | 60 637 |  |  |  |
+| + |  | 17 000 |  |  | 471 |  |  |
 | › Déplacements et transports | Transport et déplacement du personnel | 108 000 | 105 681 | - 2 319 | 550 | Nombre de missions | 192,1 |
 | Total |  | 516 500 | 768 420 | 251 920 |  |  |  |
 <!-- /tableau -->
@@ -4750,8 +4750,8 @@ EN CP
 | › Télématique, informatique, bureautique | Télécommunications et transmissions | 40 000 | 39 340 | -660 | 191 | Nombre de personnes | 205,97 |
 | › | Achat et location de matériel informatique, de consommables et de fournitures générales | 50 000 | 40 607 | -9 393 | 191 | Nombre de personnes | 212,60 |
 | › | Entretien, maintenance, formation et prestations de service | 10 000 | 9 836 | -164 | 191 | Nombre de personnes | 51,50 |
-| › Déplacements et transports | Transport et déplacement |  |  |  | 8 300 | Nombre de missions | 17,52 |
-| + | du personnel | 80 000 | 145 402 | 65 402 |  |  |  |
+| › Déplacements et transports | Transport et déplacement du personnel |  |  |  | 8 300 | Nombre de missions | 17,52 |
+| + |  | 80 000 | 145 402 | 65 402 |  |  |  |
 | Total |  | 260 220 | 333 979 | 73 759 |  |  |  |
 <!-- /tableau -->
 

@@ -1497,14 +1497,14 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Effets extension année pleine mesures 2007 |  |  | -95 887 | -95 997 |
 | Mesures statutaires |  |  | 417 116 | 461 276 |
 | Grilles de rémunération des agents de droit local | 3 173 | 01 | 213 731 | 213 731 |
-| + reclassement des indemnités de résidence | 2 215 | 01 | 131 913 | 131 913 |
-| + ratio promus/promouvables | 3 934 | 06 | 44 160 | 88 320 |
-| + fusion SAEP1 et SAEP2 |  | 01 | 27 312 | 27 312 |
+| reclassement des indemnités de résidence | 2 215 | 01 | 131 913 | 131 913 |
+| ratio promus/promouvables | 3 934 | 06 | 44 160 | 88 320 |
+| fusion SAEP1 et SAEP2 |  | 01 | 27 312 | 27 312 |
 | Mesures indemnitaires |  |  | 2 236 490 | 2 549 490 |
 | Dispositif de fin d’activité | 8 | 01 | 279 920 | 279 920 |
-| + majoration non pérenne de primes | 2 296 | 12 | 823 570 | 823 570 |
-| + revalorisation primes liées aux fonctions catégorie A | 714 | 07 | 313 000 | 626 000 |
-| + indemnité de performance des directeurs | 22 | 12 | 800 000 | 800 000 |
+| majoration non pérenne de primes | 2 296 | 12 | 823 570 | 823 570 |
+| revalorisation primes liées aux fonctions catégorie A | 714 | 07 | 313 000 | 626 000 |
+| indemnité de performance des directeurs | 22 | 12 | 800 000 | 800 000 |
 | emploi chef de protocole | 1 | 01 | 20 000 | 20 000 |
 | Total | 12 363 |  | 2 557 719 | 2 914 769 |
 <!-- /tableau -->
@@ -1702,9 +1702,9 @@ Le produit de la location des salons du Quai d’Orsay –69 800 € - a été u
 | Déplacements à l'étranger du PM | 3 384 339 | 2 837 018 | 1 364 359 | 1 582 685 |
 | Sommets, conférences internationales et manifestations (France et étranger) | 1 141 519 | 1 005 234 | 460 191 | 560 789 |
 | Interprétations | 328 270 | 289 078 | 132 339 | 161 268 |
-| + traductions externalisées (budgétées sur l'action 6) | 109 434 | 96 368 | 44 117 | 53 761 |
+| traductions externalisées (budgétées sur l'action 6) | 109 434 | 96 368 | 44 117 | 53 761 |
 | Missions liées aux voyages officiels | 1 200 000 | 1 200 000 | 870 000 | 870 000 |
-| + total Protocole | 9 680 160 | 7 591 140 | 4 288 684 | 4 435 419 |
+| total Protocole | 9 680 160 | 7 591 140 | 4 288 684 | 4 435 419 |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -2041,13 +2041,13 @@ La différence constatée par rapport aux données retracées par India peut s�
 |  | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
 | --- | --- | --- | --- | --- |
 | fonctionnement des services parisiens | 5 470 000 | 4 110 000 | 6 338 000 | 5 533 000 |
-| + fonctionnement des services Nantais | 1 841 790 | 1 049 969 | 919 226 | 251 823 |
-| + fonctionnement du centre de conférences internationales | 1 510 000 | 1 000 000 | 2 335 000 | 2 265 000 |
-| + fonctionnement CNEMA et CAP | 90 000 | 90 000 | 100 000 | 100 000 |
+| fonctionnement des services Nantais | 1 841 790 | 1 049 969 | 919 226 | 251 823 |
+| fonctionnement du centre de conférences internationales | 1 510 000 | 1 000 000 | 2 335 000 | 2 265 000 |
+| fonctionnement CNEMA et CAP | 90 000 | 90 000 | 100 000 | 100 000 |
 | frais de représentation des services | 630 000 | 630 000 | 592 200 | 592 200 |
-| + frais de justice | 910 000 | 910 000 | 1 967 985 | 1 967 985 |
-| + frais de mission des services | 5 720 000 | 5 720 000 | 6 074 055 | 4 722 424 |
-| + fonctionnement agence de voyage | 0 | 0 | 371 757 | 371 757 |
+| frais de justice | 910 000 | 910 000 | 1 967 985 | 1 967 985 |
+| frais de mission des services | 5 720 000 | 5 720 000 | 6 074 055 | 4 722 424 |
+| fonctionnement agence de voyage | 0 | 0 | 371 757 | 371 757 |
 | total | 16 171 790 | 13 509 969 | 18 698 223 | 15 804 189 |
 <!-- /tableau -->
 
@@ -2097,15 +2097,15 @@ La consommation s’élève à 4 431 127 € en AE et à 4 212 963 € en CP. L�
 |  | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
 | --- | --- | --- | --- | --- |
 | entretien et maintenance Nantes | 600 000 | 600 000 | 923 789 | 866 805 |
-| + entretien et maintenance Paris | 3 010 000 | 3 010 000 | 2 873 036 | 4 519 987 |
-| + énergie Paris | 2 000 000 | 2 000 000 | 2 549 301 | 2 134 717 |
-| + énergie Nantes |  |  | 509 513 | 600 003 |
+| entretien et maintenance Paris | 3 010 000 | 3 010 000 | 2 873 036 | 4 519 987 |
+| énergie Paris | 2 000 000 | 2 000 000 | 2 549 301 | 2 134 717 |
+| énergie Nantes |  |  | 509 513 | 600 003 |
 | décoration et patrimoine | 1 500 000 | 1 500 000 | 2 266 310 | 1 295 949 |
-| + location charges impôts Nantes | 760 000 | 700 000 | 824 932 | 822 893 |
-| + locations charges impôts Paris | 4 440 000 | 4 440 000 | 3 415 000 | 3 021 000 |
-| + loyers budgétaires Paris | 17 919 097 | 17 919 097 | 18 252 000 | 18 252 000 |
+| location charges impôts Nantes | 760 000 | 700 000 | 824 932 | 822 893 |
+| locations charges impôts Paris | 4 440 000 | 4 440 000 | 3 415 000 | 3 021 000 |
+| loyers budgétaires Paris | 17 919 097 | 17 919 097 | 18 252 000 | 18 252 000 |
 | loyers budgétaires Nantes | 2 820 902 | 2 820 902 | 2 820 903 | 2 820 903 |
-| + total | 33 049 999 | 32 989 999 | 34 434 784 | 34 334 257 |
+| total | 33 049 999 | 32 989 999 | 34 434 784 | 34 334 257 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -3450,13 +3450,13 @@ PRINCIPALES MESURES CATÉGORIELLES
 | --- | --- | --- | --- | --- |
 | Effets extension année pleine mesures 2007 |  |  | -37 622 | -37 622 |
 | Mesures statutaires |  |  | 82 186 | 84 670 |
-| + ratio promus/promouvables | 221 | 06 | 2 484 | 4 968 |
+| ratio promus/promouvables | 221 | 06 | 2 484 | 4 968 |
 | Grilles de rémunération des agents de droit local | 248 | 01 | 16 659 | 16 659 |
-| + reclassement des indemnités de résidence | 877 | 01 | 52 229 | 52 229 |
-| + fusion SAEP1 et SAEP2 |  | 01 | 10 814 | 10 814 |
+| reclassement des indemnités de résidence | 877 | 01 | 52 229 | 52 229 |
+| fusion SAEP1 et SAEP2 |  | 01 | 10 814 | 10 814 |
 | Mesures indemnitaires |  |  | 84 438 | 84 438 |
 | Dispositif de fin d’activité | 1 | 01 | 34 129 | 34 129 |
-| + majoration non pérenne de primes | 140 | 12 | 50 309 | 50 309 |
+| majoration non pérenne de primes | 140 | 12 | 50 309 | 50 309 |
 | Total | 1 487 |  | 129 002 | 131 486 |
 <!-- /tableau -->
 

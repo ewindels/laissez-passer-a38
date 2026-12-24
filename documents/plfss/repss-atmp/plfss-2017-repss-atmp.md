@@ -1639,14 +1639,14 @@ Résultats : l’indice de fréquence des accidents du travail (pour 1 000 salar
 | Secteurs d’activité | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice moyen* national des secteurs d'activité les plus à risque (NAF) (1) | 46,1 | 45,9 | 43,9 | 42,3 | 41,8 | 41,3 |  |
-| + (AZ) Industrie | 37,8 | 37,8 | 35,4 | 33,7 | 32,8 | 32,3 |  |
-| + (BE) Construction | 70,4 | 70,6 | 66,4 | 62,8 | 61,7 | 60,1 |  |
-| + (FZ) Commerce, transports, hébergement-restauration | 43,6 | 43,2 | 42,1 | 41,2 | 41,2 | 41,2 |  |
+| (AZ) Industrie | 37,8 | 37,8 | 35,4 | 33,7 | 32,8 | 32,3 |  |
+| (BE) Construction | 70,4 | 70,6 | 66,4 | 62,8 | 61,7 | 60,1 |  |
+| (FZ) Commerce, transports, hébergement-restauration | 43,6 | 43,2 | 42,1 | 41,2 | 41,2 | 41,2 |  |
 | Indice moyen* national des accidents du travail, tous secteurs (2) | 35,6 | 35,8 | 34,7 | 33,5 | 33,7 | 33,6 | Diminution |
 | Surreprésentation** par rapport à la moyenne des accidents dans les trois secteurs les plus à risque (1) / (2) | 1,29 | 1,28 | 1,26 | 1,26 | 1,24 | 1,23 |  |
-| + (AZ) Industrie | 1,06 | 1,06 | 0,99 | 0,95 | 0,92 | 0,91 |  |
-| + (BE) Construction | 1,98 | 1,98 | 1,86 | 1,76 | 1,73 | 1,69 |  |
-| + (FZ) Commerce, transports, hébergement-restauration | 1,22 | 1,21 | 1,18 | 1,16 | 1,16 | 1,16 |  |
+| (AZ) Industrie | 1,06 | 1,06 | 0,99 | 0,95 | 0,92 | 0,91 |  |
+| (BE) Construction | 1,98 | 1,98 | 1,86 | 1,76 | 1,73 | 1,69 |  |
+| (FZ) Commerce, transports, hébergement-restauration | 1,22 | 1,21 | 1,18 | 1,16 | 1,16 | 1,16 |  |
 <!-- /tableau -->
 
 Source : Calculs DSS sur données CNAMTS (statistiques nationales technologiques AT-MP) - 2016. * Indice de fréquence pour 1 000 salariés. ** Lecture : un ratio égal à 1,23 signifie une surreprésentation de 23 % de la fréquence des accidents du travail (par salarié du régime général) dans ces trois secteurs par rapport à la moyenne globale de l’ensemble des secteurs.

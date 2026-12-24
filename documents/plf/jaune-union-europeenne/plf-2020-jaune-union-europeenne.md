@@ -440,14 +440,14 @@ Proposition de cadre financier pluriannuel 2021-2027 à périmètre courant (en 
 | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1. Marché unique, innovation et numérique 2. Cohésion et valeurs | 25 421 | 25 890 | 26 722 | 26 604 | 27 000 | 27 703 | 28 030 | 187 370 |
-| + | 54 593 | 58 636 | 61 897 | 63 741 | 65 645 | 69 362 | 68 537 | 442 412 |
+|  | 54 593 | 58 636 | 61 897 | 63 741 | 65 645 | 69 362 | 68 537 | 442 412 |
 | dont : cohésion économique, sociale et territoriale | 48 388 | 49 890 | 51 505 | 53 168 | 54 880 | 56 647 | 58 521 | 373 000 |
 | 3. ressources naturelles et environnement | 53 403 | 53 667 | 53 974 | 54 165 | 54 363 | 54 570 | 54 778 | 378 920 |
 | dont : dépenses liées au marché et paiements directs | 40 300 | 40 527 | 40 791 | 40 931 | 41 072 | 41 214 | 41 357 | 286 195 |
 | 4. Migration et gestion des frontières 5. Sécurité et défense 6. Voisinage et le monde 7. Administration publique européenne | 3 264 | 4 567 | 4 873 | 5 233 | 5 421 | 5 678 | 5 866 | 34 902 |
-| + | 3 347 | 3 495 | 3 514 | 3 695 | 4 040 | 4 386 | 5 039 | 27 515 |
-| + | 15 669 | 16 054 | 16 563 | 17 219 | 18 047 | 19 096 | 20 355 | 123 002 |
-| + | 11 024 | 11 385 | 11 819 | 12 235 | 12 532 | 12 949 | 13 343 | 85 287 |
+|  | 3 347 | 3 495 | 3 514 | 3 695 | 4 040 | 4 386 | 5 039 | 27 515 |
+|  | 15 669 | 16 054 | 16 563 | 17 219 | 18 047 | 19 096 | 20 355 | 123 002 |
+|  | 11 024 | 11 385 | 11 819 | 12 235 | 12 532 | 12 949 | 13 343 | 85 287 |
 | dont : dépenses administratives des institutions | 8 625 | 8 877 | 9 197 | 9 496 | 9 663 | 9 951 | 10 219 | 66 028 |
 | Total crédit d'engagement en pourcentage du RNB | 166 721 | 173 694 | 179 363 | 182 892 | 187 047 | 193 743 | 195 947 | 1 279 408 |
 |  | 1,12% | 1,13% | 1,13% | 1,12% | 1,11% | 1,11% | 1,09% | 1,11% |
@@ -457,9 +457,9 @@ Proposition de cadre financier pluriannuel 2021-2027 à périmètre courant (en 
 |  | 1,29% | 1,29% | 1,29% | 1,29% | 1,29% | 1,29% | 1,29% | 1,29% |
 | Hors plafonds du CFP |  |  |  |  |  |  |  |  |
 | › Réserve pour aides d'urgence Fonds européen d'ajustement à la mondialisation Fonds de solidarité de l'Union européenne Instrument de flexibilité Mécanisme européen de stabilisation des investissements** Facilité européenne pour la paix | 637 | 649 | 662 | 676 | 689 | 703 | 717 | 4 734 |
-| + | 212 | 216 | 221 | 225 | 230 | 234 | 239 | 1 578 |
-| + | 637 | 649 | 662 | 676 | 689 | 703 | 717 | 4 734 |
-| + | 1 061 | 1 082 | 1 104 | 1 126 | 1 149 | 1 172 | 1 195 | 7 889 |
+| › | 212 | 216 | 221 | 225 | 230 | 234 | 239 | 1 578 |
+| › | 637 | 649 | 662 | 676 | 689 | 703 | 717 | 4 734 |
+| › | 1 061 | 1 082 | 1 104 | 1 126 | 1 149 | 1 172 | 1 195 | 7 889 |
 |  | p.m. | p.m. | p.m. | p.m. | p.m. | p.m. | p.m. | p.m. |
 |  | 800 | 1 050 | 1 300 | 1 550 | 1 800 | 2 000 | 2 000 | 10 500 |
 | Total hors plafonds du CFP | 3 347 | 3 648 | 3 950 | 4 253 | 4 557 | 4 812 | 4 868 | 29 434 |

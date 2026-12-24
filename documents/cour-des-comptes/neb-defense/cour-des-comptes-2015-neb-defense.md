@@ -857,11 +857,11 @@ Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mis
 | (CP en M€) | (CP en M€) | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme à effet majeur PEM | LFI |  | 5 211,5 |  | 4 979,9 |  | 4 001,5 |
-| + | exécution |  | 5 052,0 |  | 5 295,3 |  | 5 362,2 |
+|  | exécution |  | 5 052,0 |  | 5 295,3 |  | 5 362,2 |
 | › Autres opérations d’armement AOA | LFI |  | 1 005,2 |  | 1 253,8 |  | 884,1 |
-| + | exécution |  | 1 381,0 |  | 1 136,5 |  | 2 146,0(1) |
+| › | exécution |  | 1 381,0 |  | 1 136,5 |  | 2 146,0(1) |
 | › Entretien programmé des matériels EPM | LFI |  | 2 910,8 |  | 3 082,6 |  | 3 224,3 |
-| + | exécution |  | 3 135,0 |  | 3 177,0 |  | 3 741,8 |
+| › | exécution |  | 3 135,0 |  | 3 177,0 |  | 3 741,8 |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après ministère de la défense

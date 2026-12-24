@@ -571,10 +571,10 @@ Tableau n° 4 : Moyens consacrés à la fiabilisation du dispositif de paiement 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 149 | dépenses d'investissement informatique (subvention versée à l'ASP) - M€ travaux d'actualisation du RPG (dotation à l'IGN) - M€ |  | 1,5 | 12,0 | 10,0 | - | 20,0 | 21,0 | 64,50 |
 | + |  |  | - | 24,0 | 4,0 | 7,4 | 7,4 | 11,4 | 54,20 |
-| + 215 | Effectifs supplémentaires en DDT(M) | masse salariale - M€ | 8,9 | 10,2 | 11,5 | 13,6 | 7,4 | 7,0 | 58,60 |
+| 215 | Effectifs supplémentaires en DDT(M) | masse salariale - M€ | 8,9 | 10,2 | 11,5 | 13,6 | 7,4 | 7,0 | 58,60 |
 | › |  | ETPT programmés | 340 | 340 | 480 | 556 | 300 | 250 |  |
 | ›› |  | ETPT exécutés | 344 | 394 | 445 | 525 | 285 | 268 |  |
-| + total 2014 - 2019 - M€ |  |  |  |  |  |  |  |  | 177,30 |
+| ›› total 2014 - 2019 - M€ |  |  |  |  |  |  |  |  | 177,30 |
 <!-- /tableau -->
 
 Source : MAA
@@ -1096,7 +1096,7 @@ Décisions imputées sur le budget 2019
 | › |  | FEADER |  | Assistance | 2014-2015 |  |  | Déficience | Forfaitaire |  | 0,9 |  |
 | › |  |  |  | technique |  |  |  | contrôles |  |  |  |  |
 | + | total décisions Ad hoc |  |  |  |  |  |  |  |  |  |  | 102,6 |
-| + apurement comptable 2015 à 2018 frais financiers (7) |  |  |  |  |  |  |  |  |  |  |  | 22,6 |
+| › apurement comptable 2015 à 2018 frais financiers (7) |  |  |  |  |  |  |  |  |  |  |  | 22,6 |
 |  |  |  |  |  |  |  |  |  |  |  |  | -0,1 |
 | Montant pris en charge par le MAA en 2019 |  |  |  |  |  |  |  |  |  |  |  | 125 |
 <!-- /tableau -->

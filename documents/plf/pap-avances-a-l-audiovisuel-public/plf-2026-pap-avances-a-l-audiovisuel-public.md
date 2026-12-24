@@ -2216,32 +2216,32 @@ Indicateur de suivi 2-2-1 : suivi des audiences broadcast (radio / TV) par zone 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Réalisation | 2024 réalisation | 2025 Prévision | 2026 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | France 24 | millions / semaines | 87,1 | 98,5 | 97,8 | 101,7 | 99,3 | 101,4 | stable | stable |
-| Afrique | millions / |  |  |  |  | 34,1 |  |  |  |
-| + francophone / |  |  |  |  |  |  | 33,1 | stable | stable |
+| Afrique francophone / | millions / |  |  |  |  | 34,1 |  |  |  |
+| + |  |  |  |  |  |  | 33,1 | stable | stable |
 | Océan Indien | semaines | 26,2 | 27,8 | 28,1 | 27,6 |  |  |  |  |
-| Afrique non | millions / |  |  |  |  | 12,7 |  | stable | stable |
-| + francophone | semaines | 8,9 | 11,3 | 11,4 | 12,4 |  | 13,6 |  |  |
+| Afrique non francophone | millions / semaines |  |  |  |  | 12,7 |  | stable | stable |
+| + |  | 8,9 | 11,3 | 11,4 | 12,4 |  | 13,6 |  |  |
 | Afrique du Nord et | millions / |  |  |  |  | 22,4 |  | stable | stable |
 | Moyen-Orient | semaines | 23,9 | 26,6 | 23,4 | 21 |  | 20,9 |  |  |
-| + | millions / |  |  |  |  | 8,5 |  |  |  |
+|  | millions / |  |  |  |  | 8,5 |  |  |  |
 | Europe | semaines | 6,4 | 7,5 | 9,3 | 10 |  | 8,3 | stable | stable |
 | Autres zones |  |  |  |  |  |  |  |  |  |
 | mesurées Amérique (Asie, latine, |  |  |  |  |  | 21,6 |  | stable | stable |
 | Canada principalement) | millions / semaines | 21,6 | 25,3 | 25,7 | 30,7 |  | 25,6 |  |  |
-| + | millions / |  |  |  |  | 60,8 |  | stable | stable |
+|  | millions / |  |  |  |  | 60,8 |  | stable | stable |
 | RFI | semaines | 46,5 | 58,1 | 61,4 | 59,5 |  | 72,2 |  |  |
 | Afrique francophone | millions / semaines | 28,2 | 29 ,8 | 33,6 | 32,8 | 32,8 | 33,1 | stable | stable |
-| Afrique non francophone | millions / |  |  |  |  | 6,5 |  | stable | stable |
-| + | semaines | 11,2 | 11,0 | 11,0 | 5,8 |  | 6,9 |  |  |
-| + | millions / |  |  |  |  | 2,2 |  |  |  |
+| Afrique non francophone | millions / semaines |  |  |  |  | 6,5 |  | stable | stable |
+| + |  | 11,2 | 11,0 | 11,0 | 5,8 |  | 6,9 |  |  |
+|  | millions / |  |  |  |  | 2,2 |  |  |  |
 | Europe | semaines | 1,5 | 1,3 | 1,5 | 2,4 |  | 2,2 | stable | stable |
-| + | millions / |  |  |  |  | 2,6 | 1,5 | stable | stable |
+|  | millions / |  |  |  |  | 2,6 | 1,5 | stable | stable |
 | Maghreb | semaines | 0,9 | 2,0 | 2,3 | 1,8 |  |  |  |  |
 | Asie | millions / semaines | 1,4 | 1 | 0,1 | 0,1 | 0,1 | 0 | stable | stable |
 | Amérique latine / Caraïbes | millions / semaines | 3,4 | 13,0 | 13,0 | 16,6 | 16,6 | 28,4 | stable | stable |
 | MCD | millions / semaines | 9,8 | 9,3 | 10,4 | 9,2 | 7,6 | 5,5 | stable | stable |
 | › Moyen-Orient | millions / semaines | 7 | 5,4 | 6,3 | 5,9 | 4,4 | 3,4 | stable | stable |
-| + | millions / |  |  |  |  | 3,2* | 2,2 | stable | stable |
+| › | millions / |  |  |  |  | 3,2* | 2,2 | stable | stable |
 | › Maghreb-Afrique | semaines | 2,6 | 3,8 | 4,0 | 3,3* |  |  |  |  |
 <!-- /tableau -->
 

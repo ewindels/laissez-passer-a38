@@ -2320,26 +2320,26 @@ Elle s’articule avec la stratégie nationale TND/autisme 2023-2027, qui couvre
 <!-- tableau id=p125-t069 pages=125 -->
 | Actions en M€ | 2025 › AE | 2025 › CP | 2026 › AE | 2026 › CP | 2027 › AE | 2027 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
-| Appui à la scolarisation dans le |  |  | 0 |  | 0 |  |
-| + cadre de la CNH (2024-2030) | 400 | 58 |  | 190 |  | 358 |
-| CNH 50 000 Solutions "Socle |  |  | 0 |  | 0 |  |
-| + enfants" (2024-2030) | 400 | 184 |  | 259 |  | 362 |
+| Appui à la scolarisation dans le cadre de la CNH (2024-2030) |  |  | 0 |  | 0 |  |
+| + | 400 | 58 |  | 190 |  | 358 |
+| CNH 50 000 Solutions "Socle enfants" (2024-2030) |  |  | 0 |  | 0 |  |
+| + | 400 | 184 |  | 259 |  | 362 |
 | - Dont Stratégie nationale de |  |  |  |  |  |  |
-| › prévention et protection de |  |  | 0 |  | 0 |  |
-| + l'enfance dans le cadre de la CNH | 50 | 18 |  | 28 |  | 43 |
+| › prévention et protection de l'enfance dans le cadre de la CNH |  |  | 0 |  | 0 |  |
+| + | 50 | 18 |  | 28 |  | 43 |
 | ›› - ASE |  |  |  |  |  |  |
-| › - Dont troubles du |  |  | 0 |  | 0 |  |
-| + neurodéveloppement | 115 | 94 |  | 132 |  | 176 |
-| › - Dont la stratégie nationale |  |  | 0 |  | 0 |  |
-| + “Agir pour les aidants”. | 55 | 9 |  | 15 |  | 21 |
-| › CNH 50 000 Solutions "Repérage |  |  | 0 |  | 0 |  |
-| + précoce" (2024-2030) | 110 | 20 |  | 35 |  | 67 |
+| › - Dont troubles du neurodéveloppement |  |  | 0 |  | 0 |  |
+| + | 115 | 94 |  | 132 |  | 176 |
+| › - Dont la stratégie nationale “Agir pour les aidants”. |  |  | 0 |  | 0 |  |
+| + | 55 | 9 |  | 15 |  | 21 |
+| › CNH 50 000 Solutions "Repérage précoce" (2024-2030) |  |  | 0 |  | 0 |  |
+| + | 110 | 20 |  | 35 |  | 67 |
 | › - Dont renforcement des |  |  | 0 |  | 0 |  |
 | ›› CAMSP | 50 | 7 |  | 11 |  | 19 |
-| › - Dont plateforme de |  |  | 0 |  | 0 |  |
-| + coordination et d'orientation | 55 | 11 |  | 19 |  | 35 |
+| › - Dont plateforme de coordination et d'orientation |  |  | 0 |  | 0 |  |
+| + | 55 | 11 |  | 19 |  | 35 |
 | › Stratégie Nationale pour Autisme | 0 |  |  |  | 0 |  |
-| + (2023-2027) |  | 0 | 4 | 2 |  | 4 |
+| › (2023-2027) |  | 0 | 4 | 2 |  | 4 |
 | › Dont Service accompagnement | 0 | 0 |  |  | 0 |  |
 | ›› Autisme |  |  | 4 | 2 |  | 4 |
 | Total | 910 | 262 | 4 | 487 | 0 | 791 |

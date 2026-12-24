@@ -605,9 +605,9 @@ Indicateur n° 1 : Délai moyen de traitement des procédures, par type de jurid
 | --- | --- | --- | --- | --- | --- | --- |
 | mois | 22,92 |  | 21,91 | 20 | 18 | 16 |
 | Mois | 16,1 |  | 15,4 | 15 | 15 | 12 |
-| + mois | 13,9 |  | Nd | 13,5 | 13,5 | 12 |
+| mois | 13,9 |  | Nd | 13,5 | 13,5 | 12 |
 | Mois | 8,2 |  | 7,2 | 7 | 7 | 6 |
-| + mois | 11,9 |  | Nd | 11 | 9 | 6 |
+| mois | 11,9 |  | Nd | 11 | 9 | 6 |
 | Mois | 4,7 |  | 4,7 | 4,5 | 4,5 | 3 |
 | Mois | Nd |  | Nd | Nd | Nd | Nd |
 | Mois | 9,5 |  | 10 | 10 | 10 | 9,5 |
@@ -4476,11 +4476,11 @@ Indicateur n° 2 : Délais de prise en charge (secteur public)
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | jours |  |  | 21.16 | 19.10 | 12 | 12 |
-| + jours |  |  | 21.85 | 13.91 | 12 | 12 |
-| + jours |  |  | 15.94 | 15.44 | 12 | 12 |
-| + jours |  |  | 28.26 | 18.74 | 20 | 12 |
+| jours |  |  | 21.85 | 13.91 | 12 | 12 |
+| jours |  |  | 15.94 | 15.44 | 12 | 12 |
+| jours |  |  | 28.26 | 18.74 | 20 | 12 |
 | jours |  |  | 1.4 | 0.42 | 1 | 1 |
-| + jours |  |  | 1.32 | 0.67 | 1 | 1 |
+| jours |  |  | 1.32 | 0.67 | 1 | 1 |
 <!-- /tableau -->
 
 Mesures d’investigation civil (délais imputables aux services PJJ) Mesures d’investigation pénal (délais imputables aux services PJJ) Mesures de milieu ouvert civil (délais imputables aux services PJJ) Délais de milieu ouvert pénal (délais imputables aux services PJJ) délais de placement (délais imputables aux servicesPJJ) Délais de placement pénal (délais imputables aux services PJJ) L’indicateur décrit le délai moyen de prise en charge des mesures judiciaires par les services de la protection judiciaire de la jeunesse.

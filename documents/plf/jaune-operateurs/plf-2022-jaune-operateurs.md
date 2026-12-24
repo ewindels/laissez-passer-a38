@@ -2689,13 +2689,13 @@ Dettes inscrites au bilan de l'opérateur
 | --- | --- | --- | --- | --- | --- |
 | Dettes de 1 à 5 ans |  | 1 789 |  |  |  |
 | Dettes à plus de 5 ans |  | 1 698 |  |  |  |
-| + achat du bâtiment DRIRE et extension CDC Atlantique |  | 1 118 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,82 | 2035 |
-| + achat du bâtiment DRIRE et extension BNP Atlantique |  | 451 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,96 | 2030 |
-| + achat du bâtiment DRIRE et extension BNP Atlantique |  | 129 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | révisable | 2030 |
+| achat du bâtiment DRIRE et extension CDC Atlantique |  | 1 118 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,82 | 2035 |
+| achat du bâtiment DRIRE et extension BNP Atlantique |  | 451 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,96 | 2030 |
+| achat du bâtiment DRIRE et extension BNP Atlantique |  | 129 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | révisable | 2030 |
 | achat du bâtiment DRIRE et extension BNP Atlantique |  | 370 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,96 | 2030 |
-| + achat du bâtiment DRIRE et extension BNP Atlantique |  | 318 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,67 | 2025 |
-| + achat du bâtiment DRIRE et extension BNP Atlantique |  | 129 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | révisable | 2030 |
-| + achat du bâtiment DRIRE et extension CDC Atlantique |  | 425 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,82 | 2035 |
+| achat du bâtiment DRIRE et extension BNP Atlantique |  | 318 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,67 | 2025 |
+| achat du bâtiment DRIRE et extension BNP Atlantique |  | 129 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | révisable | 2030 |
+| achat du bâtiment DRIRE et extension CDC Atlantique |  | 425 | Comptes 164 et suivants : emprunts auprès des établissements de crédit | 3,82 | 2035 |
 | caution des élèves |  | 547 | Comptes 165 et suivants : dépôts et cautionnements reçus |  |  |
 | Total des dettes de l'opérateur |  | 3 487 |  |  |  |
 <!-- /tableau -->
@@ -2903,9 +2903,9 @@ Dettes inscrites au bilan de l'opérateur
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2020 (milliers d’euros) | Compte comptable concerné | Taux (en %) | Échéance |
 | --- | --- | --- | --- | --- | --- |
 | Dettes de 1 à 5 ans |  | 22 |  |  |  |
-| + dettes fournisseurs et comptes rattachés | Texte réglementaires | 15 |  |  |  |
+| dettes fournisseurs et comptes rattachés | Texte réglementaires | 15 |  |  |  |
 | Dettes fiscales et sociales | Textes réglementaires | 2 |  |  |  |
-| + autres dettes (débiteurs et créditeurs divers) | Textes réglementaires - arrêté du 26/02/2009 | 5 |  |  |  |
+| autres dettes (débiteurs et créditeurs divers) | Textes réglementaires - arrêté du 26/02/2009 | 5 |  |  |  |
 | Total des dettes de l'opérateur |  | 22 |  |  |  |
 <!-- /tableau -->
 

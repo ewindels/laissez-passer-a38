@@ -4537,12 +4537,12 @@ Il s’agit de moyennes dont le niveau et l’évolution doivent être interpré
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.2.1 - Actes de violences graves |  |  |  |  |  |  |  |
 | a) au collège (pour 1 000 élèves) | ‰ | 13,6 | 12,4 | 12,5 | 12,2 | 13,5 | 12 |
-| + b) au LEGT (pour 1 000 élèves) | ‰ | 4,5 | 5,3 | 4,1 | 4,5 | 5 | 4 |
-| + c) au LP (pour 1 000 élèves) | ‰ | 25,3 | 24,2 | 20 | 22 | 22,5 | 17 |
+| b) au LEGT (pour 1 000 élèves) | ‰ | 4,5 | 5,3 | 4,1 | 4,5 | 5 | 4 |
+| c) au LP (pour 1 000 élèves) | ‰ | 25,3 | 24,2 | 20 | 22 | 22,5 | 17 |
 | 1.2.2 - Multi-victimations déclarées |  |  |  |  |  |  |  |
 | a) ensemble des collégiens | % | 6,9 | n.d. | 5,8 | s.o. | n.d. | 5 |
-| + b) garçons | % | 8,2 | n.d. | 7 | s.o. | n.d. | 6 |
-| + c) filles | % | 5,8 | n.d. | 4,5 | s.o. | n.d. | 3,5 |
+| b) garçons | % | 8,2 | n.d. | 7 | s.o. | n.d. | 6 |
+| c) filles | % | 5,8 | n.d. | 4,5 | s.o. | n.d. | 3,5 |
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -4672,12 +4672,12 @@ Les remontées de l'enquête pour l’année 2016, qui correspond à l’année 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 80,9 | 80,3 | 84 | 82 | 81,6 | 84 |
-| + b) élèves se déclarant handicapés | % | 58,8 | 58,8 | 70 | 65 | 61,9 | 70 |
+| b) élèves se déclarant handicapés | % | 58,8 | 58,8 | 70 | 65 | 61,9 | 70 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 12,8 | 12.8 | 16,5 | 14 | 17,8 | 16,5 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 22,6 | 22,6 | 12 | 20 | 20,5 | 12 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 27,2 | 27,2 | 25 | 25 | 26,9 | 25 |
-| + b) élèves se déclarant handicapés | % | 34,7 | 34,7 | 30 | 30 | 40,6 | 30 |
+| b) élèves se déclarant handicapés | % | 34,7 | 34,7 | 30 | 30 | 40,6 | 30 |
 <!-- /tableau -->
 
 Commentaires techniques

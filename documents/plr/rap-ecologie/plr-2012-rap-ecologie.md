@@ -14984,9 +14984,9 @@ Pour 2012, la décomposition par action des AE et CP est la suivante :
 | Actions | Prévision de consommation en 2011 › AE | Prévision de consommation en 2011 › CP | Consommation réalisée en 2011 › AE | Consommation réalisée en 2011 › CP | Prévision de consommation en 2012 › AE | Prévision de consommation en 2012 › CP | Consommation réalisée en 2012 › AE | Consommation réalisée en 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | véhicules du futur | 65 000 | 11 500 | 36 380 | 9 360 | 641 000 | 180 950 | 386 590 | 48 370 |
-| + énergies renouvelables et décarbonées et chimie verte | 164 000 | 18 500 | 63 560 | 3 820 | 832 000 | 202 900 | 370 780 | 52 970 |
+| énergies renouvelables et décarbonées et chimie verte | 164 000 | 18 500 | 63 560 | 3 820 | 832 000 | 202 900 | 370 780 | 52 970 |
 | Économie circulaire | 14 000 | 0 | 130 | 40 | 114 000 | 22 800 | 27 580 | 1 130 |
-| + réseaux électriques intelligents | 50 000 | 6 000 | 1 320 | 60 | 117 000 | 33 400 | 72 150 | 11 500 |
+| réseaux électriques intelligents | 50 000 | 6 000 | 1 320 | 60 | 117 000 | 33 400 | 72 150 | 11 500 |
 | TOTAL | 293 000 | 36 000 | 101 390 | 13 280 | 1 704 000 | 440 050 | 857 100 | 113 970 |
 <!-- /tableau -->
 
@@ -17396,11 +17396,11 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | autres prestations | 48 | 12 | 2 400 |  | 2 460 |
 | + | 47 | 12 | 2 281 |  | 2 340 |
-| + avantages en nature (logement et chauffage) | 8 188 | 2 096 | 404 105 |  | 414 389 |
+| avantages en nature (logement et chauffage) | 8 188 | 2 096 | 404 105 |  | 414 389 |
 | + | 8 176 | 2 063 | 395 574 |  | 405 813 |
 | gestion des actifs | 1 516 | 387 | 74 814 |  | 76 717 |
 | + | 1 430 | 361 | 69 186 |  | 70 977 |
-| + investissement non ventilable |  |  |  | 1 268 | 1 268 |
+| investissement non ventilable |  |  |  | 1 268 | 1 268 |
 | + |  |  |  | 1 748 | 1 748 |
 | prestations de pré-retraite | 2 423 | 620 | 119 564 |  | 122 607 |
 | + | 2 358 | 595 | 114 103 |  | 117 056 |
@@ -18209,12 +18209,12 @@ En outre, dans un contexte de réformes de l’action publique, les deux minist�
 | 23 | Personnels oeuvrant pour les politiques des programmes | 52 248 943 |  |  |  | 52 248 943 | 52 248 943 |
 | + |  | 56 817 362 |  |  |  | 56 817 362 |  |
 |  | "énergie, climat et après-mines" |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
-| + | domaine des transports aériens | 1 047 911 |  |  |  | 1 047 911 |  |
-| 25 | Commission nationale du débat | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
-| + | public | 987 157 | 579 917 |  |  | 1 567 074 |  |
-| 26 | Autorité de contrôle des nuisances | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
-| + | aéroportuaires (ACNUSA) | 902 042 | 460 435 |  |  | 1 362 477 |  |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
+| + |  | 1 047 911 |  |  |  | 1 047 911 |  |
+| 25 | Commission nationale du débat public | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
+| + |  | 987 157 | 579 917 |  |  | 1 567 074 |  |
+| 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
+| + |  | 902 042 | 460 435 |  |  | 1 362 477 |  |
 | Total des AE prévues en LFI |  | 3 183 959 417 | 313 511 708 | 14 265 816 | 18 837 740 | 3 530 574 681 | 3 724 044 681 |
 | Ouvertures par voie de FDC et ADP |  | \+180 736 859 | \+6 112 851 |  |  | \+186 849 710 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+44 501 046 | \+555 194 444 |  |  | \+599 695 490 |  |
@@ -18280,12 +18280,12 @@ En outre, dans un contexte de réformes de l’action publique, les deux minist�
 | 23 | Personnels oeuvrant pour les politiques des programmes | 52 248 943 |  |  |  | 52 248 943 | 52 248 943 |
 | + |  | 56 817 362 |  |  |  | 56 817 362 |  |
 |  | "énergie, climat et après-mines" |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
-| + | domaine des transports aériens | 1 047 911 |  |  |  | 1 047 911 |  |
-| 25 | Commission nationale du débat | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
-| + | public | 987 157 | 579 396 |  |  | 1 566 553 |  |
-| 26 | Autorité de contrôle des nuisances | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
-| + | aéroportuaires (ACNUSA) | 902 042 | 467 234 |  |  | 1 369 276 |  |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
+| + |  | 1 047 911 |  |  |  | 1 047 911 |  |
+| 25 | Commission nationale du débat public | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
+| + |  | 987 157 | 579 396 |  |  | 1 566 553 |  |
+| 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
+| + |  | 902 042 | 467 234 |  |  | 1 369 276 |  |
 | Total des CP prévus en LFI |  | 3 183 959 417 | 315 863 155 | 15 934 316 | 19 214 793 | 3 534 971 681 | 3 728 441 681 |
 | Ouvertures par voie de FDC et ADP |  | \+180 736 859 | \+6 112 851 |  |  | \+186 849 710 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+44 501 046 | -2 512 483 |  |  | \+41 988 563 |  |
@@ -18361,10 +18361,10 @@ En outre, dans un contexte de réformes de l’action publique, les deux minist�
 | + |  | 5 784 064 |  |  |  |  |  | 5 784 064 |
 | Prévision LFI 2011 |  |  |  |  |  |  |  |  |
 | Consommation 2011 |  |  |  |  |  |  |  |  |
-| 25 | Commission nationale du débat | 1 500 000 | 796 251 |  |  |  | 2 296 251 | 2 296 251 |
-| + | public | 1 204 498 | 530 570 |  |  |  |  | 1 735 068 |
-| 26 | Autorité de contrôle des | 940 000 | 497 058 |  |  |  | 1 437 058 | 1 437 058 |
-| + | nuisances aéroportuaires | 872 553 | 456 396 |  |  |  |  | 1 328 949 |
+| 25 | Commission nationale du débat public | 1 500 000 | 796 251 |  |  |  | 2 296 251 | 2 296 251 |
+| + |  | 1 204 498 | 530 570 |  |  |  |  | 1 735 068 |
+| 26 | Autorité de contrôle des nuisances aéroportuaires | 940 000 | 497 058 |  |  |  | 1 437 058 | 1 437 058 |
+| + |  | 872 553 | 456 396 |  |  |  |  | 1 328 949 |
 |  | (ACNUSA) |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 3 219 650 290 | 536 764 151 | 16 555 188 | 20 466 980 |  | 3 793 436 609 | 4 015 768 513 |
 | Total des AE consommées |  | 3 428 036 540 | 540 585 033 | 16 006 386 | 21 559 622 | 12 128 |  | 4 006 199 709 |
@@ -18436,10 +18436,10 @@ En outre, dans un contexte de réformes de l’action publique, les deux minist�
 | + |  | 5 784 064 |  |  |  |  |  | 5 784 064 |
 | Prévision LFI 2011 |  |  |  |  |  |  |  |  |
 | Consommation 2011 |  |  |  |  |  |  |  |  |
-| 25 | Commission nationale du débat | 1 500 000 | 796 251 |  |  |  | 2 296 251 | 2 296 251 |
-| + | public | 1 204 498 | 533 891 |  |  |  |  | 1 738 389 |
-| 26 | Autorité de contrôle des | 940 000 | 497 058 |  |  |  | 1 437 058 | 1 437 058 |
-| + | nuisances aéroportuaires | 872 553 | 485 962 |  |  |  |  | 1 358 515 |
+| 25 | Commission nationale du débat public | 1 500 000 | 796 251 |  |  |  | 2 296 251 | 2 296 251 |
+| + |  | 1 204 498 | 533 891 |  |  |  |  | 1 738 389 |
+| 26 | Autorité de contrôle des nuisances aéroportuaires | 940 000 | 497 058 |  |  |  | 1 437 058 | 1 437 058 |
+| + |  | 872 553 | 485 962 |  |  |  |  | 1 358 515 |
 |  | (ACNUSA) |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 3 219 650 290 | 324 197 185 | 18 533 500 | 19 378 430 |  | 3 581 759 405 | 3 804 091 309 |
 | Total des CP consommés |  | 3 428 036 540 | 347 435 474 | 18 232 881 | 20 905 168 | 12 128 |  | 3 814 622 191 |

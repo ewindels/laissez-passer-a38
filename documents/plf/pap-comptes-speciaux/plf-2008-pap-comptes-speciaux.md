@@ -2440,10 +2440,10 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
-| Radars | Ministre de l’écologie, du développement |  | 191 975 000 |  |
-| + | et de l’aménagement durables |  | 191 975 000 |  |
-| Fichier national du permis de conduire | Ministre de l’intérieur, de l’outre-mer et des |  | 12 025 000 |  |
-| + | collectivités territoriales |  | 12 025 000 |  |
+| Radars | Ministre de l’écologie, du développement et de l’aménagement durables |  | 191 975 000 |  |
+| + |  |  | 191 975 000 |  |
+| Fichier national du permis de conduire | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales |  | 12 025 000 |  |
+| + |  |  | 12 025 000 |  |
 | Totaux des autorisations d’engagement |  |  | 204 000 000 |  |
 | Totaux |  | 204 000 000 | 204 000 000 | 0 |
 <!-- /tableau -->
@@ -8101,12 +8101,12 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
-| Relations avec l’Union monétaire ouest-africaine | Ministre de l’économie, des finances et de |  | 0 |  |
-| + | l’emploi |  | 0 |  |
-| Relations avec l’Union monétaire d’Afrique centrale | Ministre de l’économie, des finances et de |  | 0 |  |
-| + | l’emploi |  | 0 |  |
-| Relations avec l’Union des Comores | Ministre de l’économie, des finances et de |  | 0 |  |
-| + | l’emploi |  | 0 |  |
+| Relations avec l’Union monétaire ouest-africaine | Ministre de l’économie, des finances et de l’emploi |  | 0 |  |
+| + |  |  | 0 |  |
+| Relations avec l’Union monétaire d’Afrique centrale | Ministre de l’économie, des finances et de l’emploi |  | 0 |  |
+| + |  |  | 0 |  |
+| Relations avec l’Union des Comores | Ministre de l’économie, des finances et de l’emploi |  | 0 |  |
+| + |  |  | 0 |  |
 | Totaux des autorisations d’engagement |  |  | 0 |  |
 | Totaux |  | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -8902,13 +8902,13 @@ Il est débité du montant des avances accordées et crédité des remboursement
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
-| Avances à l’Agence unique de paiement, au titre du préfinancement des aides | Ministre de l’économie, des finances et de |  | 7 500 000 000 |  |
-| + | l’emploi |  | 7 500 000 000 |  |
+| Avances à l’Agence unique de paiement, au titre du préfinancement des aides | Ministre de l’économie, des finances et de l’emploi |  | 7 500 000 000 |  |
+| + |  |  | 7 500 000 000 |  |
 | communautaires de la politique agricole commune |  |  |  |  |
-| Avances à des organismes distincts de l’État et gérant des services publics | Ministre de l’économie, des finances et de |  | 50 000 000 |  |
-| + | l’emploi |  | 50 000 000 |  |
-| Avances à des services de l’État | Ministre de l’économie, des finances et de |  | 103 700 000 |  |
-| + | l’emploi |  | 103 700 000 |  |
+| Avances à des organismes distincts de l’État et gérant des services publics | Ministre de l’économie, des finances et de l’emploi |  | 50 000 000 |  |
+| + |  |  | 50 000 000 |  |
+| Avances à des services de l’État | Ministre de l’économie, des finances et de l’emploi |  | 103 700 000 |  |
+| + |  |  | 103 700 000 |  |
 | Totaux des autorisations d’engagement |  |  | 7 653 700 000 |  |
 | Totaux |  | 7 563 057 978 | 7 653 700 000 | -90 642 022 |
 <!-- /tableau -->

@@ -2428,28 +2428,28 @@ Sources : données PJJ au 31 mars 2018 NB : Les établissements et services du S
 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Investigation | 65 880 | 68 064 |  | 22 126 | 22 216 |
-| + au titre de l'enfance délinquante | 52 815 | 55 252 |  | 90 | 81 |
-| + l'enfance en danger | 13 051 | 12 789 |  | 22 036 | 22135 |
-| + la protection des jeunes majeurs | 14 | 23 |  |  |  |
+| au titre de l'enfance délinquante | 52 815 | 55 252 |  | 90 | 81 |
+| l'enfance en danger | 13 051 | 12 789 |  | 22 036 | 22135 |
+| la protection des jeunes majeurs | 14 | 23 |  |  |  |
 | Placement | 4 894 | 4 991 |  | 4 435 | 4 316 |
-| + au titre de l'enfance délinquante | 4 818 | 4 892 |  | 4 410 | 4 294 |
-| + l'enfance en danger | 39 | 52 |  |  |  |
-| + la protection des jeunes majeurs | 37 | 47 |  | 25 | 22 |
+| au titre de l'enfance délinquante | 4 818 | 4 892 |  | 4 410 | 4 294 |
+| l'enfance en danger | 39 | 52 |  |  |  |
+| la protection des jeunes majeurs | 37 | 47 |  | 25 | 22 |
 | Milieu ouvert | 99 314 | 102 716 |  | 10 923 | 10 120 |
-| + au titre de l'enfance délinquante16 | 98 806 | 101 928 |  | 10 251 | 10 082 |
-| + l'enfance en danger | 425 | 652 |  |  |  |
-| + la protection des jeunes majeurs | 83 | 136 |  | 42 | 38 |
+| au titre de l'enfance délinquante16 | 98 806 | 101 928 |  | 10 251 | 10 082 |
+| l'enfance en danger | 425 | 652 |  |  |  |
+| la protection des jeunes majeurs | 83 | 136 |  | 42 | 38 |
 | Total | 170 088 | 175 771 |  | 36 854 | 36 652 |
 | au titre de l'enfance délinquante | 156 439 | 162 072 |  | 14 751 | 14 457 |
-| + l'enfance en danger | 13 515 | 13 493 |  | 22 036 | 22 135 |
-| + la protection des jeunes majeurs | 134 | 206 |  | 67 | 60 |
+| l'enfance en danger | 13 515 | 13 493 |  | 22 036 | 22 135 |
+| la protection des jeunes majeurs | 134 | 206 |  | 67 | 60 |
 | Jeunes suivis dans l'année toutes mesures et tous fondements juridiques confondus |  |  |  |  |  |
 | › 0 à 6 ans | 4 758 | 4 699 |  | 12 843 | 13 027 |
 | › 7 à 12 ans | 6 698 | 6 723 |  | 12 967 | 13 290 |
 | › 13 à 15 ans | 18 404 | 17 703 |  | 9 924 | 9 518 |
 | › 16 à 17 ans | 33 825 | 34 795 |  | 9 376 | 9 359 |
-| › 18 ans et plus | 31 130 | 32 055 |  | 3 818 | 3 641 |
-| + non renseigné | 36 | 44 |  | 2 | 8 |
+| › 18 ans et plus non renseigné | 31 130 36 | 32 055 |  | 3 818 | 3 641 |
+| + |  | 44 |  | 2 | 8 |
 | › Garçons | 77 225 | 78 615 |  | 30 528 | 30 586 |
 | › Filles | 17 626 | 17 404 |  | 18 402 | 18 257 |
 | › Ensemble | 94 851 | 96 019 | 48 | 930 | 48 843 |

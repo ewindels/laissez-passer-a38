@@ -4118,11 +4118,11 @@ Les projets de transition professionnelle financent le plus souvent des actions 
 | Durée de l'action de formation | Nombre de PTP | Proportion (%) | Nombre de PTP | Durée en % |
 | --- | --- | --- | --- | --- |
 | Moins de 40 heures | 9 | 0,06% | 6 | 0,03% |
-| + de 40 à 199 h | 492 | 3,12% | 368 | 1,85% |
+| de 40 à 199 h | 492 | 3,12% | 368 | 1,85% |
 | 200 à 499 h | 3 132 | 19,86% | 3025 | 15,18% |
-| + de 500 à 799 h | 4 475 | 28,38% | 3396 | 17,05% |
-| + de 800 à 1199 h | 5 880 | 37,29% | 9121 | 45,79% |
-| + de 1200 heures et plus | 1 771 | 11,23% | 3999 | 20,07% |
+| de 500 à 799 h | 4 475 | 28,38% | 3396 | 17,05% |
+| de 800 à 1199 h | 5 880 | 37,29% | 9121 | 45,79% |
+| de 1200 heures et plus | 1 771 | 11,23% | 3999 | 20,07% |
 | non répartis | 9 | 0,06% | 6 | 0,03% |
 | TOTAL | 15768 | 100,00% | 19921 | 100,00% |
 <!-- /tableau -->
@@ -4143,10 +4143,10 @@ Tableaux de synthèse de répartition des bénéficiaires de PTP de 2019 à 2021
 | Ouvriers | 3 191 | 18,55% | 2 941 | 18,66% | 3438 | 17,26% |
 | Employés | 11 072 | 64,38% | 10 159 | 64,45% | 12767 | 64,09% |
 | Professions | 1 745 | 10,15% | 1 182 | 7,50% |  | 11,48% |
-| + intermédiaires |  |  |  |  | 2287 |  |
+| intermédiaires |  |  |  |  | 2287 |  |
 | Cadres Supérieurs et |  |  |  |  |  |  |
 | › professions | 1 130 | 6,57% | 910 | 5,77% |  | 7,12% |
-| + intellectuelles |  |  |  |  | 1418 |  |
+| › intellectuelles |  |  |  |  | 1418 |  |
 | › Non répartis | 61 | 0,35% | 571 | 3,62% | 11 | 0,06% |
 | TOTAL | 17199 | 100,00% | 15763 | 100,00% | 19921 | 100,00% |
 <!-- /tableau -->

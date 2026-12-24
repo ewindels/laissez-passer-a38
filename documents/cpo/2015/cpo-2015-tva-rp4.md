@@ -1869,15 +1869,15 @@ Tableau 22 : Simulation du coût d’un salarié rémunéré au Smic (9 €/h) s
 | --- | --- | --- | --- | --- | --- |
 | Salaire net | 6,9 | 6,9 | 6,9 | 6,9 | 6,9 |
 | Congés payés | 0,7 | 0,7 | 0,7 | 0,7 | 0,0 |
-| Cotisations |  |  |  |  | 0,0 |
-| + salariales | 2,3 | 2,3 | 2,3 | 2,3 |  |
-| Cotisations |  |  |  |  | 0,0 |
-| + patronales | 1,2 | 1,2 | 4,0 | 1,2 |  |
+| Cotisations salariales |  |  |  |  | 0,0 |
+| + | 2,3 | 2,3 | 2,3 | 2,3 |  |
+| Cotisations patronales |  |  |  |  | 0,0 |
+| + | 1,2 | 1,2 | 4,0 | 1,2 |  |
 | Marge (20 %) | 0,0 | 2,2 | 0,0 | 2,2 | 0,0 |
 | TVA (5,5 %) | 0,0 | 0,7 | 0,0 | 0,7 | 0,0 |
 | Coût avant impôt | 11,1 | 14,1 | 13,9 | 14,1 | 6,9 |
 | Réduction/crédit |  |  |  |  | 0,0 |
-| + d’impôt | 5,6 | 7,0 | 6,9 | 7,0 |  |
+| d’impôt | 5,6 | 7,0 | 6,9 | 7,0 |  |
 | Coût final | 5,6 | 7,0 | 6,9 | 7,0 | 6,9 |
 | Simulation avec TVA à taux plein (20 %) | 0,0 | 2,6 | 0,0 | 2,6 | 0,0 |
 | Coût final | 5,6 | 8,9 | 6,9 | 8,9 | 6,9 |

@@ -865,7 +865,7 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 | + |  |  |  |  | 168 740 | - 7 379 | 161 361 |
 | 190 | - 190 | 4 171 |  | 9 | 485 640 | - 16 740 | 468 900 |
 | 190 | - 190 | 3 500 |  |  | 409 145 | - 3 447 | 405 698 |
-| + » |  |  |  |  | - 114 152 |  | - 114 152 |
+| » |  |  |  |  | - 114 152 |  | - 114 152 |
 | 190 | - 190 | 3 500 |  | 9 | 294 993 | - 3 447 | 291 546 |
 | + |  | 22 |  |  | 2 099 60 598 107 653 - 18 - 82 | - 19 - 7 387 - 222 | 2 080 53 211 107 431 - 18 - 82 |
 | + |  |  |  |  | 168 151 | - 7 609 | 160 542 |
@@ -1692,10 +1692,10 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 | › | - Épargne |  | 1 162 500 000,00 |  |  |  |
 | › | - Majoration de rentes |  | 209 036 105,06 |  |  | 2 826,94 |
 | ›› | Enseignement scolaire |  | 59 923 425 274,62 |  |  | 82 408 625,38 |
-| ››› | - Enseignement scolaire public |  |  |  |  | 3 045 174,08 |
-| + | du premier degré |  | 17 244 710 037,92 |  |  |  |
-| ›› | - Enseignement scolaire public |  |  |  |  | 26 861 740,46 |
-| + | du second degré |  | 28 604 607 251,54 |  |  |  |
+| ››› | - Enseignement scolaire public du premier degré |  |  |  |  | 3 045 174,08 |
+| + |  |  | 17 244 710 037,92 |  |  |  |
+| ›› | - Enseignement scolaire public du second degré |  |  |  |  | 26 861 740,46 |
+| + |  |  | 28 604 607 251,54 |  |  |  |
 | ›› | - Vie de l'élève |  | 3 721 645 931,32 |  |  | 1 601 597,68 |
 | ›› | - Enseignement privé du premier et du second degrés |  | 7 004 425 630,60 |  |  | 855 293,40 |
 | ››› | - Soutien de la politique de l'éducation nationale |  | 2 110 734 385,34 |  |  | 1 903 527,66 |
@@ -1784,8 +1784,8 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 | ›› | - Coordination des moyens de secours |  | 191 869 431,93 |  |  | 18 330 982,07 |
 | › | Solidarité, insertion et égalité des chances | 11 447 315 385,87 |  |  | 27 783 535,13 |  |
 | ›› | - Lutte contre la pauvreté : |  |  |  |  |  |
-| › | revenu de solidarité active et |  |  |  |  | 0,65 |
-| + | expérimentations sociales |  | 444 674 351,35 |  |  |  |
+| › | revenu de solidarité active et expérimentations sociales |  |  |  |  | 0,65 |
+| + |  |  | 444 674 351,35 |  |  |  |
 | ›› | - Actions en faveur des familles vulnérables |  | 910 622 787,19 |  |  | 116 459,81 |
 | ›› | - Handicap et dépendance |  | 8 994 134 924,39 |  |  | 17 899 698,61 |
 | › | - Égalité entre les hommes et les femmes |  | 26 474 081,37 |  |  | 389 942,63 |

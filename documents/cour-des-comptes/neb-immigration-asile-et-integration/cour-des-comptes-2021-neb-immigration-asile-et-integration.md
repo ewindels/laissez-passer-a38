@@ -902,17 +902,17 @@ Tableau n °10 : Fonds de concours 2021 (M€)
 | en M€ | Programme 104 › AE | Programme 104 › CP | Programme 303 › AE | Programme 303 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Reports de 2020 | 0,3 | 0,4 | 16,9 | 23,2 | 17,3 | 23,5 |
-| + dt fonds britanniques | 0,0 | 0,0 | 7,7 | 7,7 | 7,7 | 7,7 |
-| + dt fonds européens (FAMI, FSI) | 0,3 | 0,3 | 8,4 | 14,2 | 8,7 | 14,5 |
-| + dt REM |  |  | 0,9 | 1,3 | 0,9 | 1,3 |
+| dt fonds britanniques | 0,0 | 0,0 | 7,7 | 7,7 | 7,7 | 7,7 |
+| dt fonds européens (FAMI, FSI) | 0,3 | 0,3 | 8,4 | 14,2 | 8,7 | 14,5 |
+| dt REM |  |  | 0,9 | 1,3 | 0,9 | 1,3 |
 | Reports crédits nationaux | 11,7 | 11,7 | 0,0 | 0,0 | 11,7 | 11,7 |
 | Rattachements en cours de gestion | 32,2 | 32,2 | 27,2 | 27,2 | 59,4 | 59,4 |
-| + dt fonds britanniques |  |  | 10,5 | 10,5 | 10,5 | 10,5 |
-| + dt fonds européens (FAMI, FSI) | 32,2 | 32,2 | 16,6 | 16,6 | 48,8 | 48,8 |
-| + dt REM |  |  | 0,1 | 0,1 | 0,1 | 0,1 |
+| dt fonds britanniques |  |  | 10,5 | 10,5 | 10,5 | 10,5 |
+| dt fonds européens (FAMI, FSI) | 32,2 | 32,2 | 16,6 | 16,6 | 48,8 | 48,8 |
+| dt REM |  |  | 0,1 | 0,1 | 0,1 | 0,1 |
 | Consommations | 23,5 | 23,4 | 10,7 | 9,9 | 34,1 | 33,4 |
-| + dt fonds britanniques |  |  | 2,0 | 2,0 | 2,0 | 2,0 |
-| + dt fonds européens (FAMI, FSI) | 23,5 | 23,4 | 8,7 | 8,0 | 32,2 | 31,4 |
+| dt fonds britanniques |  |  | 2,0 | 2,0 | 2,0 | 2,0 |
+| dt fonds européens (FAMI, FSI) | 23,5 | 23,4 | 8,7 | 8,0 | 32,2 | 31,4 |
 | Crédits nationaux | 12,3 | 12,3 | 6,7 | 6,0 | 19,0 | 18,3 |
 <!-- /tableau -->
 

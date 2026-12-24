@@ -148,7 +148,7 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 | › Développement de transports publics durables (Transports et équipements collectifs locaux) | 100 |
 | + | 14 |
 | › Rénovation thermique des bâtiments publics des collectivités territoriales | 100 |
-| + (Transition écologique et énergique) | 14 |
+| › (Transition écologique et énergique) | 14 |
 | Construire l’État de l’âge numérique | 50 |
 | + | 7 |
 | › Aides à la modernisation des collectivités territoriales (Modernisation des administrations) | 50 |

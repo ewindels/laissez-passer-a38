@@ -224,12 +224,12 @@ Le taux d’exécution par rapport aux crédits votés en LFI est de 99,5 %. Ce 
 | Total des mouvements de crédits | 638 795 629 | 10 355 924 | 4 812 446 | 0 | 0 | 12 405 037 | 53 159 229 | 1 000 000 | 308 876 | 2 688 588 | 725 023 423 |
 | dont : |  |  |  |  |  |  |  |  |  |  |  |
 | reports | 636 418 188 | 10 505 924 | 5 177 626 | 0 | 0 | 9 043 107 | 2 628 376 | 0 | 308 876 | 0 | 664 082 097 |
-| + virements | 0 | 0 | 0 | 0 | 0 | 3 361 930 | 0 | 0 | 0 | 2 130 000 | 5 491 930 |
-| + transferts | 2 405 988 | -150 000 | -365 180 | 0 | 0 | 0 | 52 000 000 | 1 000 000 | 0 | 558 588 | 55 449 396 |
-| + décrets d’avances | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| virements | 0 | 0 | 0 | 0 | 0 | 3 361 930 | 0 | 0 | 0 | 2 130 000 | 5 491 930 |
+| transferts | 2 405 988 | -150 000 | -365 180 | 0 | 0 | 0 | 52 000 000 | 1 000 000 | 0 | 558 588 | 55 449 396 |
+| décrets d’avances | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | répartition dépenses accidentelles | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | › Annulations | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + autres mouvements | -28 547 |  |  |  |  |  | -1 469 147 |  |  |  |  |
+| › autres mouvements | -28 547 |  |  |  |  |  | -1 469 147 |  |  |  |  |
 | Fonds de concours et att. produits | 22 684 051 | 5 977 729 | 188 353 | 0 | 0 | 200 403 995 | 0 | 0 | 248 982 | 0 | 229 503 110 |
 | Total des crédits disponibles | 13 023 696 506 | 2 328 752 978 | 5 016 258 065 | 1 273 427 732 | 1 398 152 218 | 1 560 266 097 | 984 956 817 | 177 440 728 | 112 023 304 | 396 202 928 | 26 271 177 373 |
 | Crédits consommés | 12 754 592 982 | 2 320 357 222 | 5 010 354 958 | 1 273 427 732 | 1 398 152 218 | 1 536 924 168 | 967 252 239 | 177 440 728 | 110 282 188 | 302 415 083 | 25 851 199 518 |
@@ -1689,7 +1689,7 @@ Annexe n°4 : Dépenses d’intervention 2013 par catégorie
 | Ecole des mines | bourses | 2 801 205,0 |
 | Institut Mines télécom autres collectivités | bourses | 1 461 771,0 |
 | + | financement des établissements supérieurs privés | 23 572 051,0 |
-| + ménages ménages | bourses sur critères sociaux | 10 721 350,0 |
+| ménages ménages | bourses sur critères sociaux | 10 721 350,0 |
 | + | bourses à l'étranger | 714 400,0 |
 | autres collectivités | contribution au CIHEAM | 3 549 649,0 |
 | Dépenses discrétionnaires |  | 2 368 975 515,2 |
@@ -1716,7 +1716,7 @@ Annexe n°4 : Dépenses d’intervention 2013 par catégorie
 | ESA | Organisation internationale | 799 000 000,0 |
 | EUMETSAT dépense 1 | Organisation internationale | 30 700 000,0 |
 | + | crédits incitatifs recherche | 11 101 217,0 |
-| + dépense 2 | crédits aéronautique recherche et avances remboursables | 67 187 326,0 |
+| dépense 2 | crédits aéronautique recherche et avances remboursables | 67 187 326,0 |
 | FUI | soutien R&D pôle de compétitivité-secteur industriel | 169 850 554,0 |
 | FCE | soutien R&D stratégique | 113 269 929,0 |
 | RAPID | financement de la mise en œuvre du régime d'appui pour la recherche duale destiné aux PME | 29 236 402,0 |
@@ -1724,7 +1724,7 @@ Annexe n°4 : Dépenses d’intervention 2013 par catégorie
 | CAPTRONIC | soutien PME aux actions de diffusion de la politique d'innovation | 5 942 016,0 |
 | Réseaux régionaux de développement technologique organismes de développement (ACTA, ACTIA) | Coopération en matière d'innovation au niveau régional | 1 718 300,0 |
 | + | transfert de technologie et développement agricole | 4 270 800,0 |
-| + autres | Transfert de technologie et CPER | 914 858,0 |
+| autres | Transfert de technologie et CPER | 914 858,0 |
 | Dotations réglementées dépense 1 |  | 141 301 797,0 |
 | + | dotation cstb | 20 816 030,0 |
 | + | autres dépenses | 454 287,0 |

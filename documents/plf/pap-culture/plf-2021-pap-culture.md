@@ -6586,11 +6586,11 @@ MODIFICATIONS DE MAQUETTE
 | --- | --- | --- | --- |
 | LFI 2020 en périmètre 2020 | \+438 526 927 | \+434 484 083 |  |
 | Entrée dans le périmètre du programme 361 | \+549 105 253 | \+548 410 755 |  |
-| + depuis 186 / Recherche culturelle et culture scientifique | \+10 984 739 | \+10 290 241 | 01 - Recherche culturelle |
-| + depuis 186 / Recherche culturelle et culture scientifique | \+99 593 587 | \+99 593 587 | 03 - Culture scientifique et technique |
-| + depuis 224 / Soutien aux politiques du ministère de la culture | \+237 119 236 | \+237 119 236 | 01 - Soutien aux établissements d'enseignement supérieur et insertion professionnelle |
+| depuis 186 / Recherche culturelle et culture scientifique | \+10 984 739 | \+10 290 241 | 01 - Recherche culturelle |
+| depuis 186 / Recherche culturelle et culture scientifique | \+99 593 587 | \+99 593 587 | 03 - Culture scientifique et technique |
+| depuis 224 / Soutien aux politiques du ministère de la culture | \+237 119 236 | \+237 119 236 | 01 - Soutien aux établissements d'enseignement supérieur et insertion professionnelle |
 | depuis 224 / Soutien aux politiques du ministère de la culture | \+198 183 353 | \+198 183 353 | 02 - Soutien à la démocratisation et à l'éducation artistique et culturelle |
-| + depuis 224 / Soutien aux politiques du ministère de la culture | \+3 224 338 | \+3 224 338 | 09 - Langue française et langues de France |
+| depuis 224 / Soutien aux politiques du ministère de la culture | \+3 224 338 | \+3 224 338 | 09 - Langue française et langues de France |
 | Sortie du périmètre du programme 361 |  |  |  |
 | LFI 2020 en périmètre 2021 | \+987 632 180 | \+982 894 838 |  |
 <!-- /tableau -->

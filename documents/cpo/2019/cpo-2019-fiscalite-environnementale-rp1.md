@@ -2810,7 +2810,7 @@ Annexe 1 : Principales taxes à caractère environnemental
 | Déchets - Poids des déchets |  |  |  |  |  |  |  |
 | › Taxe générale sur | CD art. 266 | reçus ou transférés vers un autre EM Émissions polluantes atmosphériques - Poids des |  | 460,6 (2017) | Direction régionale de Nice Bureau de Nice port – | 415 | ADEME jusqu’au 31/12/2017. Depuis le 01/01/2018 : budget général |
 | ›› les activités | sexies à |  |  |  |  |  |  |
-| + polluantes (TGAP) | duodecies |  |  | 32,4 (2017) |  | 803 |  |
+| ›› polluantes (TGAP) | duodecies |  |  | 32,4 (2017) |  | 803 |  |
 <!-- /tableau -->
 
 <!-- p. 87 -->

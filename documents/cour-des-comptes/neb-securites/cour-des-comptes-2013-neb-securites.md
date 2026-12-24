@@ -1449,7 +1449,7 @@ En janvier 2013, le ministre a annoncé l'abandon d'objectifs chiffrés en mati�
 |  | 176.1.2 | Evolution du nombre de crimes et délits en matière d'AVIP des personnes constatés en zone police |  | -0,06 | -1 | 0,82 |
 | Renforcer l'efficacité dans la lutte contre |  | Nombre d'accidents, des tués et des blessés (ATB) en zone police | Nombre d'accidents | 46 102 | en baisse | 42 332* |
 |  | 176.3.1 |  | Nombre de tués | 1 040 | en baisse | 884* |
-| + l'insécurité routière |  |  | Nombre de blessés | 56 335 | en baisse | 62 964* |
+| l'insécurité routière |  |  | Nombre de blessés | 56 335 | en baisse | 62 964* |
 | Améliorer le taux d'élucidation |  | Taux détaillé d'élucidation (principaux indicateurs de la délinquance) | AAB | 13,65% | 16,50% | 13,07% |
 | › | 176.4.1 |  | AVIP | 52,89% | 59% | 51,86% |
 | › des crimes et délits |  |  | EIEF | 50,50 % | 49% | 47,84% |
@@ -1457,7 +1457,7 @@ En janvier 2013, le ministre a annoncé l'abandon d'objectifs chiffrés en mati�
 |  | 152-1.2. | Evolution du nombre de crimes et délits en matière d'AVIP des personnes constatés en zone gendarmerie |  | 17,3% | en baisse | 5,7% |
 | l'efficacité dans Renforcer la lutte contre |  | Nombre d'accidents, des tués et des blessés (ATB) en zone gendarmerie | Nombre d'accidents | 15 521 | en baisse | 14 704 |
 |  | 152-3.1. |  | Nombre de tués | 2 785 | en baisse | 2 438 |
-| + l'insécurité routière |  |  |  |  | en baisse | 19 661 |
+| l'insécurité routière |  |  |  |  | en baisse | 19 661 |
 |  |  |  | Nombre de blessés | 21 055 |  |  |
 | Améliorer le taux |  | Taux détaillé d'élucidation (principaux indicateurs de la délinquance) | AAB | 14,9% | En hausse | 16% |
 |  |  |  |  |  | Stable | 85,80% |

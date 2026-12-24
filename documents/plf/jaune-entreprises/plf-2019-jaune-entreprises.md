@@ -579,13 +579,13 @@ S’agissant plus particulièrement des TPE, on note une progression des encours
 | fin de période | déc-16 | mars-17 | juin-17 | sept-17 | déc-17 | mars-18 |
 | --- | --- | --- | --- | --- | --- | --- |
 | encours ( Mds€) | 245,6 | 250,0 | 251,0 | 255,2 | 256,8 | 261,8 |
-| + trésorerie | 17,3 | 18,2 | 18,2 | 17,9 | 17,2 | 17,8 |
-| + équipement | 117,2 | 118,8 | 119,9 | 121,7 | 122,0 | 124,0 |
-| + immobilier | 111,1 | 113,0 | 112,9 | 115,6 | 117,6 | 120,0 |
+| trésorerie | 17,3 | 18,2 | 18,2 | 17,9 | 17,2 | 17,8 |
+| équipement | 117,2 | 118,8 | 119,9 | 121,7 | 122,0 | 124,0 |
+| immobilier | 111,1 | 113,0 | 112,9 | 115,6 | 117,6 | 120,0 |
 | variation (%) | -2,46 | 1,79 | 0,40 | 1,67 | 0,63 | 1,95 |
-| + trésorerie | -8,47 | 5,20 | 0,00 | -1,65 | -3,91 | 3,49 |
-| + équipement | 1,03 | 1,37 | 0,93 | 1,50 | 0,25 | 1,64 |
-| + immobilier | -4,96 | 1,71 | -0,09 | 2,39 | 1,73 | 2,04 |
+| trésorerie | -8,47 | 5,20 | 0,00 | -1,65 | -3,91 | 3,49 |
+| équipement | 1,03 | 1,37 | 0,93 | 1,50 | 0,25 | 1,64 |
+| immobilier | -4,96 | 1,71 | -0,09 | 2,39 | 1,73 | 2,04 |
 <!-- /tableau -->
 
 D’après l’enquête trimestrielle de la Banque de France auprès des entreprises, les TPE, PME et ETI ne souffrent pas de difficulté d’accès au crédit bancaire, si l’on en juge par le taux d’obtention de nouveaux crédits (en totalité ou à plus de 75 %). On notera toutefois que le crédit paraît d’autant plus facile à obtenir que la taille de l’entreprise croît :

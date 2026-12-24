@@ -300,7 +300,7 @@ Recettes de la section 1
 | dont Orange S.A. | 124 | 109 | 104 | -4 |
 | dont La Poste S.A. | 243 | 232 | 230 | -1 |
 | dont budgets annexes | 34 | 15 | 35 | 21 |
-| + contributions employeurs | 48 493 | 49 177 | 48 824 | -353 |
+| contributions employeurs | 48 493 | 49 177 | 48 824 | -353 |
 | dont civils (État) | 31 039 | 31 535 | 31 470 | -64 |
 | dont civils (établissements publics - |  |  |  |  |
 | Collectivités locales) | 5 943 | 6 091 | 6 006 | -86 |
@@ -310,11 +310,11 @@ Recettes de la section 1
 | dont La Poste S.A. | 754 | 707 | 581 | -127 |
 | dont budgets annexes | 237 | 245 | 241 | -4 |
 | ATI | 155 | 157 | 157 | 1 |
-| + validations de services | 122 | 105 | 138 | 33 |
-| + rachats d'études | 4 | 5 | 4 | 0 |
-| + compensations | 25 | 0 | 45 | 45 |
+| validations de services | 122 | 105 | 138 | 33 |
+| rachats d'études | 4 | 5 | 4 | 0 |
+| compensations | 25 | 0 | 45 | 45 |
 | FSV | 1 | 1 | 1 | 0 |
-| + indus | 19 | 15 | 90 | 75 |
+| indus | 19 | 15 | 90 | 75 |
 | CNRACL | 566 | 542 | 540 | -2 |
 | Autres | 8 | 7 | 8 | 1 |
 | Total recettes P.741 | 56 139 | 56 934 | 56 686 | -248 |

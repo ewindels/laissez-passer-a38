@@ -1621,8 +1621,8 @@ Des crédits à hauteur de 99,91 M€ ont permis de prendre en charge les indemn
 |  | Coût total | Nombre de stages |
 | --- | --- | --- |
 | externes de 4e ou 5e année (2e cycle) effectuant un stage de sensibilisation à la médecine générale (2 mois) | 2,94 | 4 523 |
-| + internes de médecine générale réalisant un stage obligatoire chez un médecin généraliste agréé (6 mois) | 59,34 | 3 548 |
-| + internes de médecine générale réalisant un stage de 6e semestre soit en médecine générale ambulatoire soit en structure médicale agréée (6 mois) | 22,12 | 1 417 |
+| internes de médecine générale réalisant un stage obligatoire chez un médecin généraliste agréé (6 mois) | 59,34 | 3 548 |
+| internes de médecine générale réalisant un stage de 6e semestre soit en médecine générale ambulatoire soit en structure médicale agréée (6 mois) | 22,12 | 1 417 |
 | Internes de médecine générale en stage libéral de pédiatrie et/ou gynécologie | 2,32 | 133 |
 | Internes de spécialité (hors médecine générale) effectuant un stage extrahospitalier en pédiatrie et gynécologie médicale internes de spécialité effectuant des stages au sein d'organismes extrahospitaliers agréés ou des laboratoires agréés de recherche (6 mois) | 0,12 | 12 |
 | + | 13,07 | 733 |

@@ -4109,7 +4109,7 @@ L’Union des industries utilisatrices d’énergie (UNIDEN) montre, dans le tab
 | + |  | 49,1 | 46,6 | 169 | 169 | 340 | 340 |
 | › hé marc au comptant | part du besoin total | 17,0% | 16,6% | 22,5% | 10,2% | 26,2% | 8,5% |
 | › | prix, en € / MWh | 45 | 66 | 385 | 385 | 400 | 400 |
-| + TOTAL é t €/MWh t %/ é N1 | prix, en € / MWh | 43,6 | 47 | 138 | 90 | 180 | 123 |
+| › TOTAL é t €/MWh t %/ é N1 | prix, en € / MWh | 43,6 | 47 | 138 | 90 | 180 | 123 |
 | + |  |  | 3,1 | 91,2 | 43,1 | 90,6 | 33,6 |
 | › car, en e en ann e - |  |  | 7% | 295% | 192% | 201% | 137% |
 | › coût d'approvisionnement pour l'industrie dans son ensemble (M€) |  |  | 115 TWh | 115 TWh | 115 TWh | 115 TWh | 115 TWh |

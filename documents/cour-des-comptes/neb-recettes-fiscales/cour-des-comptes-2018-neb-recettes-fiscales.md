@@ -891,11 +891,11 @@ Tableau n° 13 : Révisions des hypothèses de croissance du PIB et d’évoluti
 | LFI 2018 | 2,9 % | 1,7 % | 4,0 % | 1,4 |
 | Programme de stabilité | 3,1 % | 2,0 % | 4,5 % | 1,5 |
 | LFR 2018 |  |  |  |  |
-| Corrigé des |  |  | 4,9 % | 2,0 |
-| + droits de mutation 2017 | 2,5 % | 1,7 % | 3,9 % | 1,6 |
+| Corrigé des droits de mutation 2017 |  |  | 4,9 % | 2,0 |
+| + | 2,5 % | 1,7 % | 3,9 % | 1,6 |
 | Exécution |  |  |  |  |
-| Corrigés des |  |  | 5,5 % | 2,2 |
-| + droits de mutation 2017 | 2,5 % | 1,6 % | 4,5 % | 1,8 |
+| Corrigés des droits de mutation 2017 |  |  | 5,5 % | 2,2 |
+| + | 2,5 % | 1,6 % | 4,5 % | 1,8 |
 <!-- /tableau -->
 
 Source : Cour des comptes (données : PLF 2018, programme de stabilité d’avril 2018, ministère de l’économie et des finances pour LFR et exécution), données PIB Insee mars 2019

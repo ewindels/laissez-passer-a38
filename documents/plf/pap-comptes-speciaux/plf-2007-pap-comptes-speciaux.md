@@ -2359,10 +2359,10 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
-| Radars | Ministre des transports, de l’équipement, |  | 116 000 000 |  |
-| + | du tourisme et de la mer |  | 116 000 000 |  |
-| Fichier national du permis de conduire | Ministre de l’intérieur et de l’aménagement |  | 24 000 000 |  |
-| + | du territoire |  | 24 000 000 |  |
+| Radars | Ministre des transports, de l’équipement, du tourisme et de la mer |  | 116 000 000 |  |
+| + |  |  | 116 000 000 |  |
+| Fichier national du permis de conduire | Ministre de l’intérieur et de l’aménagement du territoire |  | 24 000 000 |  |
+| + |  |  | 24 000 000 |  |
 | Totaux des autorisations d’engagement |  |  | 140 000 000 |  |
 | Totaux |  | 140 000 000 | 140 000 000 | 0 |
 <!-- /tableau -->
@@ -4002,10 +4002,10 @@ Conformément à la décision du Conseil constitutionnel en date du 29 décembre
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
-| Contribution au désendettement de l’État | Ministre de l’économie, des finances et de |  | 75 000 000 |  |
-| + | l’industrie |  | 75 000 000 |  |
-| Dépenses immobilières | Ministre de l’économie, des finances et de |  | 425 000 000 |  |
-| + | l’industrie |  | 425 000 000 |  |
+| Contribution au désendettement de l’État | Ministre de l’économie, des finances et de l’industrie |  | 75 000 000 |  |
+| + |  |  | 75 000 000 |  |
+| Dépenses immobilières | Ministre de l’économie, des finances et de l’industrie |  | 425 000 000 |  |
+| + |  |  | 425 000 000 |  |
 | Totaux des autorisations d’engagement |  |  | 500 000 000 |  |
 | Totaux |  | 500 000 000 | 500 000 000 | 0 |
 <!-- /tableau -->
@@ -4701,10 +4701,10 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 
 | Programme |  | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-|  | Opérations en capital intéressant les | Ministre de l’économie, des finances et de l’industrie |  | 1 400 000 000 |  |
-| + | participations financières de l’État |  |  | 1 400 000 000 |  |
-|  | Désendettement de l’État et | Ministre de l’économie, des finances et de l’industrie |  | 3 600 000 000 |  |
-| + | d’établissements publics de l’État |  |  | 3 600 000 000 |  |
+|  | Opérations en capital intéressant les participations financières de l’État | Ministre de l’économie, des finances et de l’industrie |  | 1 400 000 000 |  |
+| + |  |  |  | 1 400 000 000 |  |
+|  | Désendettement de l’État et d’établissements publics de l’État | Ministre de l’économie, des finances et de l’industrie |  | 3 600 000 000 |  |
+| + |  |  |  | 3 600 000 000 |  |
 |  | Totaux des autorisations d’engagement |  |  | 5 000 000 000 |  |
 |  | Totaux |  | 5 000 000 000 | 5 000 000 000 | 0 |
 <!-- /tableau -->
@@ -7717,12 +7717,12 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
-| Relations avec l’Union monétaire ouest-africaine | Ministre de l’économie, des finances et de |  | 0 |  |
-| + | l’industrie |  | 0 |  |
-| Relations avec l’Union monétaire d’Afrique centrale | Ministre de l’économie, des finances et de |  | 0 |  |
-| + | l’industrie |  | 0 |  |
-| Relations avec l’Union des Comores | Ministre de l’économie, des finances et de |  | 0 |  |
-| + | l’industrie |  | 0 |  |
+| Relations avec l’Union monétaire ouest-africaine | Ministre de l’économie, des finances et de l’industrie |  | 0 |  |
+| + |  |  | 0 |  |
+| Relations avec l’Union monétaire d’Afrique centrale | Ministre de l’économie, des finances et de l’industrie |  | 0 |  |
+| + |  |  | 0 |  |
+| Relations avec l’Union des Comores | Ministre de l’économie, des finances et de l’industrie |  | 0 |  |
+| + |  |  | 0 |  |
 | Totaux des autorisations d’engagement |  |  | 0 |  |
 | Totaux |  |  | 0 | 0 |
 <!-- /tableau -->
@@ -8574,10 +8574,10 @@ Conformément à la décision du Conseil Constitutionnel en date du 29 décembre
 
 | Programme |  | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-|  | Avances à l’Agence unique de paiement, | Ministre de l’économie, des finances et de l’industrie |  | 14 000 000 000 |  |
-| + | au titre du préfinancement des aides communautaires de la politique agricole commune |  |  | 14 000 000 000 |  |
-|  | Avances à des organismes distincts de | Ministre de l’économie, des finances et de l’industrie |  | 50 000 000 |  |
-| + | l’État et gérant des services publics |  |  | 50 000 000 |  |
+|  | Avances à l’Agence unique de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Ministre de l’économie, des finances et de l’industrie |  | 14 000 000 000 |  |
+| + |  |  |  | 14 000 000 000 |  |
+|  | Avances à des organismes distincts de l’État et gérant des services publics | Ministre de l’économie, des finances et de l’industrie |  | 50 000 000 |  |
+| + |  |  |  | 50 000 000 |  |
 | Avances à des services de l’État Ministre de l’économie, des finances et de l’industrie |  |  |  | 103 700 000 103 700 000 |  |
 |  | Totaux des autorisations d’engagement |  |  | 14 153 700 000 |  |
 |  | Totaux |  | 14 101 000 000 | 14 153 700 000 | -52 700 000 |

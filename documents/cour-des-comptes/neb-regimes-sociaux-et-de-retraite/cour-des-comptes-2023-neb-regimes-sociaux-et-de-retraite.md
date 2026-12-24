@@ -372,8 +372,8 @@ Tableau n° 4 :  crédits autorisés et exécutés en 2023 par action (CP, en M�
 | 05 - autres | 16,4 | 16,3 | - 0,1 |
 | P 197 | 802,0 | 802,0 | 0 |
 | 01 - régimes de retraite et de sécurité sociale des marins | 802,0 | 802,0 | 0,0 |
-| + titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
-| + titre 6 - dépenses d'intervention | 791,8 | 791,8 | 0,0 |
+| titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
+| titre 6 - dépenses d'intervention | 791,8 | 791,8 | 0,0 |
 | P 195 | 1 056,3 | 1 058,4 | 2,1 |
 | 01 – régime de retraite des mines | 925,0 | 924,6 | - 0,4 |
 | 02 - régime de la Seita | 130,4 | 132,9 | 2,5 |
@@ -381,7 +381,7 @@ Tableau n° 4 :  crédits autorisés et exécutés en 2023 par action (CP, en M�
 | 07 - versements liés à la liquidation de l'ORTF | 0,1 | 0,1 | 0,0 |
 | Total | 6 136,97 | 5 932,3 | - 203,19 |
 | titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
-| + titre 6 - dépenses d'intervention | 6 126,7 | 5922,1 | - 203,1 |
+| titre 6 - dépenses d'intervention | 6 126,7 | 5922,1 | - 203,1 |
 <!-- /tableau -->
 
 <!-- p. 19 -->

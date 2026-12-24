@@ -4028,10 +4028,10 @@ Détail du calcul de la revalorisation des pensions
 | --- | --- | --- | --- | --- | --- |
 | Prix hors tabac estimés pour l'année N |  |  |  |  |  |
 | › estimé en août N-1 / juillet N | 0,2 | 1,0 |  |  |  |
-| + estimé en décembre N-1 / novembre N | - | - | 1,6 | 1,0 | 1,0 |
+| › estimé en décembre N-1 / novembre N | - | - | 1,6 | 1,0 | 1,0 |
 | Coefficient de revalorisation |  |  |  |  |  |
 | › au 1er octobre | 0,0 | 0,8 | - |  |  |
-| + au 1er janvier |  |  | - | 0,3 | 1,0 |
+| › au 1er janvier |  |  | - | 0,3 | 1,0 |
 | › Revalorisation en moyenne annuelle | 0,1 | 0,2 | 0,6 | 0,3 | 1,0 |
 <!-- /tableau -->
 
@@ -9307,11 +9307,11 @@ effectifs France entière et montants en millions d’euros
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires Maladie et AT | 96 141 | 95 781 | -0,4 | 94 614 | -1,2 | 94 366 | -0,3 |
 | Bénéficiaires vieillesse | 112 011 | 110 773 | -1,1 | 109 889 | -0,8 | 108 894 | -0,9 |
-| + droit direct | 67 930 | 67 553 | -0,6 | 67 037 | -0,8 | 66 535 | -0,7 |
-| + droit dérivé | 44 081 | 43 220 | -2,0 | 42 853 | -0,9 | 42 360 | -1,2 |
+| droit direct | 67 930 | 67 553 | -0,6 | 67 037 | -0,8 | 66 535 | -0,7 |
+| droit dérivé | 44 081 | 43 220 | -2,0 | 42 853 | -0,9 | 42 360 | -1,2 |
 | Bénéficiaires invalidité | 8 169 | 7 977 | -2,4 | 7 829 | -1,9 | 7 678 | -1,9 |
-| + droit direct | 5 541 | 5 451 | -1,6 | 5 384 | -1,2 | 5 316 | -1,3 |
-| + droit dérivé | 2 628 | 2 526 | -3,9 | 2 445 | -3,2 | 2 362 | -3,4 |
+| droit direct | 5 541 | 5 451 | -1,6 | 5 384 | -1,2 | 5 316 | -1,3 |
+| droit dérivé | 2 628 | 2 526 | -3,9 | 2 445 | -3,2 | 2 362 | -3,4 |
 | Cotisants maladie | 31 941 | 31 613 | -1,0 | 31 234 | -1,2 | 30 859 | -1,2 |
 | Cotisants vieillesse | 31 298 | 30 973 | -1,0 | 30 601 | -1,2 | 30 234 | -1,2 |
 | Produits nets | 1 512 | 1 532 | 1,3 | 1 522 | -0,6 | 1 516 | -0,4 |
@@ -12535,8 +12535,8 @@ En millions d’euros
 | CHARGE DE GESTION COURANTE | 132 | 5,9 | 135 | 1,6 | 134 | -0,3 | 134 | -0,3 |
 | AUTRES CHARGES | 394 | 29,9 | 1 077 | \++ | 58 | -- | 58 | 0,1 |
 | Charges techniques nettes | 46 | -18,4 | 58 | 25,6 | 58 | 0,1 | 58 | 0,1 |
-| Autres charges techniques | 7 | -46,4 | 7 | 0,3 | 7 | 0,5 | 7 | 0,5 |
-| + provisions pour charges techniques | 234 | -5,9 | 439 | \++ | 255 | -41,8 | 255 | 0,0 |
+| Autres charges techniques provisions pour charges techniques | 7 | -46,4 | 7 | 0,3 | 7 | 0,5 | 7 | 0,5 |
+| + | 234 | -5,9 | 439 | \++ | 255 | -41,8 | 255 | 0,0 |
 | -reprises sur provisions pour charges techniques | -195 | -5,2 | -389 | \++ | -205 | -47,2 | -205 | 0,0 |
 | Charges financières | 68 | -36,4 | 687 | \++ | 0 | -- | 0 | - |
 | Dotations sur provisions | 34 | 4,2 | 554 | \++ | 0 | -- | 0 | - |
@@ -12546,8 +12546,8 @@ En millions d’euros
 | COTISATIONS | 3 578 | 5,3 | 3 774 | 5,5 | 3 864 | 2,4 | 3 906 | 1,1 |
 | Cotisations sociales nettes | 3 583 | 5,4 | 3 774 | 5,3 | 3 865 | 2,4 | 3 907 | 1,1 |
 | Cotisations sociales non-salariés | 3 532 | 7,2 | 3 778 | 7,0 | 3 869 | 2,4 | 3 911 | 1,1 |
-| Majorations et pénalités | 39 | -- | -3 | -- | -3 | 2,4 | -3 | 1,1 |
-| + charges liées au recouvrement des cotisations | 13 -- |  | -1 -- |  | -1 | 18,7 | -1 | 15,8 |
+| Majorations et pénalités charges liées au recouvrement des cotisations | 39 | -- | -3 | -- | -3 | 2,4 | -3 | 1,1 |
+| + | 13 -- |  | -1 -- |  | -1 | 18,7 | -1 | 15,8 |
 | Cotisations prises en charge par l’État | -3 | \++ | 0 | -- | 0 | - | 0 | - |
 | Charges liées au recouvrement des autres produits | -1 | -32,5 | 0 | -- | -1 | 14,6 | -1 | 0,0 |
 | AUTRES PRODUITS | 1 554 | \++ | 1 045 | -32,8 | 561 | -46,3 | 571 | 1,9 |

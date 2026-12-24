@@ -5211,12 +5211,12 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation | 3 568 950 | 237 788 | 239 318 | 0 | 0 | 81 329 | 79 062 | 3 888 067 | 3 887 330 |
-| + initiale et continue de niveau Licence | 3 594 634 | 175 722 | 170 724 | 0 | 0 | 66 407 | 65 678 | 3 836 764 | 3 831 036 |
-| D102 - Formation | 1 563 267 | 214 065 | 211 629 | 0 | 0 | 45 216 | 44 957 | 1 822 548 | 1 819 853 |
-| + initiale et continue de niveau Master | 1 520 645 | 176 842 | 172 108 | 0 | 0 | 34 084 | 35 476 | 1 731 571 | 1 728 229 |
-| D103 - Formation | 176 642 | 27 562 | 27 168 | 0 | 0 | 2 016 | 1 821 | 206 221 | 205 632 |
-| + initiale et continue de niveau Doctorat | 183 839 | 25 434 | 25 113 | 0 | 0 | 3 184 | 3 323 | 212 456 | 212 275 |
+| D101 - Formation initiale et continue de niveau Licence | 3 568 950 | 237 788 | 239 318 | 0 | 0 | 81 329 | 79 062 | 3 888 067 | 3 887 330 |
+| + | 3 594 634 | 175 722 | 170 724 | 0 | 0 | 66 407 | 65 678 | 3 836 764 | 3 831 036 |
+| D102 - Formation initiale et continue de niveau Master | 1 563 267 | 214 065 | 211 629 | 0 | 0 | 45 216 | 44 957 | 1 822 548 | 1 819 853 |
+| + | 1 520 645 | 176 842 | 172 108 | 0 | 0 | 34 084 | 35 476 | 1 731 571 | 1 728 229 |
+| D103 - Formation initiale et continue de niveau Doctorat | 176 642 | 27 562 | 27 168 | 0 | 0 | 2 016 | 1 821 | 206 221 | 205 632 |
+| + | 183 839 | 25 434 | 25 113 | 0 | 0 | 3 184 | 3 323 | 212 456 | 212 275 |
 | D105 - Bibliothèque et documentation | 243 347 | 114 458 | 113 055 | 0 | 0 | 5 256 | 5 462 | 363 061 | 361 863 |
 | + | 299 637 | 109 796 | 110 967 | 0 | 0 | 5 627 | 4 582 | 415 060 | 415 187 |
 | D106 - Recherche universitaire en | 866 003 | 217 879 | 196 088 | 0 | 0 | 76 248 | 61 587 | 1 160 130 | 1 123 678 |
@@ -5607,14 +5607,14 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 101 Formation initiale | 76 552 | 1 771 | 1 765 | 0 | 0 | 606 | 606 | 78 929 | 78 923 |
-| + et continue de niveau | 11 227 | 1 504 | 1 442 | 0 | 0 | 692 | 317 | 13 424 | 12 986 |
+| 101 Formation initiale et continue de niveau | 76 552 | 1 771 | 1 765 | 0 | 0 | 606 | 606 | 78 929 | 78 923 |
+| + | 11 227 | 1 504 | 1 442 | 0 | 0 | 692 | 317 | 13 424 | 12 986 |
 | Licence |  |  |  |  |  |  |  |  |  |
-| 102 Formation initiale | 384 166 | 72 348 | 72 416 | 0 | 0 | 22 675 | 23 464 | 479 189 | 480 045 |
-| + et continue de niveau | 400 607 | 58 900 | 57 624 | 0 | 0 | 14 723 | 14 374 | 474 230 | 472 605 |
+| 102 Formation initiale et continue de niveau | 384 166 | 72 348 | 72 416 | 0 | 0 | 22 675 | 23 464 | 479 189 | 480 045 |
+| + | 400 607 | 58 900 | 57 624 | 0 | 0 | 14 723 | 14 374 | 474 230 | 472 605 |
 | Master |  |  |  |  |  |  |  |  |  |
-| 103 Formation initiale | 12 713 | 1 950 | 1 908 | 0 | 0 | 1 500 | 1 624 | 16 163 | 16 245 |
-| + et continue de niveau | 13 164 | 1 372 | 1 348 | 0 | 0 | 955 | 843 | 15 490 | 15 355 |
+| 103 Formation initiale et continue de niveau | 12 713 | 1 950 | 1 908 | 0 | 0 | 1 500 | 1 624 | 16 163 | 16 245 |
+| + | 13 164 | 1 372 | 1 348 | 0 | 0 | 955 | 843 | 15 490 | 15 355 |
 | Doctorat |  |  |  |  |  |  |  |  |  |
 | 105 Bibliothèque et documentation | 8 459 | 5 144 | 5 190 | 0 | 0 | 60 | 60 | 13 663 | 13 709 |
 | + | 9 251 | 4 788 | 4 803 | 0 | 0 | 88 | 128 | 14 127 | 14 182 |
@@ -6034,24 +6034,24 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation | 94 445 | 12 723 | 12 653 | 0 | 0 | 2 658 | 2 658 | 109 825 | 109 756 |
-| + initiale et continue de niveau Licence | 89 312 | 10 742 | 10 980 | 0 | 0 | 2 965 | 2 935 | 103 018 | 103 227 |
-| D102 - Formation | 279 631 | 26 669 | 26 571 | 0 | 0 | 2 728 | 2 681 | 309 028 | 308 883 |
-| + initiale et continue de niveau Master | 289 037 | 40 548 | 28 758 | 0 | 0 | 2 283 | 1 967 | 331 868 | 319 761 |
-| D103 - Formation | 35 783 | 50 447 | 54 538 | 0 | 0 | 166 | 166 | 86 397 | 90 488 |
-| + initiale et continue de niveau Doctorat | 33 265 | 36 414 | 39 676 | 0 | 0 | 86 | 86 | 69 765 | 73 027 |
-| D105 - Bibliothèque et | 36 877 | 14 627 | 14 679 | 0 | 0 | 1 090 | 1 088 | 52 595 | 52 645 |
-| + documentation | 36 788 | 14 069 | 14 503 | 0 | 0 | 943 | 989 | 51 799 | 52 280 |
-| D106 - Recherche | 26 633 | 8 131 | 8 166 | 0 | 0 | 1 505 | 1 475 | 36 268 | 36 274 |
-| + universitaire en sciences de la vie, biotechnologie et santé | 26 013 | 8 660 | 8 474 | 0 | 0 | 2 257 | 1 519 | 36 930 | 36 006 |
-| D107 - Recherche | 15 571 | 4 233 | 3 353 | 0 | 0 | 952 | 946 | 20 755 | 19 869 |
-| + universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | 16 177 | 3 569 | 3 603 | 0 | 0 | 381 | 428 | 20 127 | 20 208 |
-| D108 - Recherche | 31 520 | 9 007 | 9 347 | 0 | 0 | 6 005 | 8 718 | 46 532 | 49 586 |
-| + universitaire en physique, chimie et sciences pour l'ingénieur | 30 006 | 7 605 | 7 196 | 0 | 0 | 5 001 | 7 530 | 42 612 | 44 732 |
-| D110 - Recherche | 38 260 | 11 231 | 11 317 | 0 | 0 | 5 205 | 5 202 | 54 697 | 54 779 |
-| + universitaire en sciences de la terre, de l'univers et de l'environnement | 36 155 | 9 606 | 9 923 | 0 | 0 | 5 684 | 4 926 | 51 446 | 51 005 |
-| D111 - Recherche | 129 477 | 28 579 | 27 792 | 0 | 0 | 1 908 | 1 975 | 159 964 | 159 244 |
-| + universitaire en sciences de l'homme et de la société | 126 337 | 26 831 | 26 746 | 0 | 0 | 1 165 | 1 129 | 154 333 | 154 212 |
+| D101 - Formation initiale et continue de niveau Licence | 94 445 | 12 723 | 12 653 | 0 | 0 | 2 658 | 2 658 | 109 825 | 109 756 |
+| + | 89 312 | 10 742 | 10 980 | 0 | 0 | 2 965 | 2 935 | 103 018 | 103 227 |
+| D102 - Formation initiale et continue de niveau Master | 279 631 | 26 669 | 26 571 | 0 | 0 | 2 728 | 2 681 | 309 028 | 308 883 |
+| + | 289 037 | 40 548 | 28 758 | 0 | 0 | 2 283 | 1 967 | 331 868 | 319 761 |
+| D103 - Formation initiale et continue de niveau Doctorat | 35 783 | 50 447 | 54 538 | 0 | 0 | 166 | 166 | 86 397 | 90 488 |
+| + | 33 265 | 36 414 | 39 676 | 0 | 0 | 86 | 86 | 69 765 | 73 027 |
+| D105 - Bibliothèque et documentation | 36 877 | 14 627 | 14 679 | 0 | 0 | 1 090 | 1 088 | 52 595 | 52 645 |
+| + | 36 788 | 14 069 | 14 503 | 0 | 0 | 943 | 989 | 51 799 | 52 280 |
+| D106 - Recherche universitaire en sciences de la vie, biotechnologie et santé | 26 633 | 8 131 | 8 166 | 0 | 0 | 1 505 | 1 475 | 36 268 | 36 274 |
+| + | 26 013 | 8 660 | 8 474 | 0 | 0 | 2 257 | 1 519 | 36 930 | 36 006 |
+| D107 - Recherche universitaire en mathématiques, sciences et techniques de l'information et de la communication, micro et nanotechnologies | 15 571 | 4 233 | 3 353 | 0 | 0 | 952 | 946 | 20 755 | 19 869 |
+| + | 16 177 | 3 569 | 3 603 | 0 | 0 | 381 | 428 | 20 127 | 20 208 |
+| D108 - Recherche universitaire en physique, chimie et sciences pour l'ingénieur | 31 520 | 9 007 | 9 347 | 0 | 0 | 6 005 | 8 718 | 46 532 | 49 586 |
+| + | 30 006 | 7 605 | 7 196 | 0 | 0 | 5 001 | 7 530 | 42 612 | 44 732 |
+| D110 - Recherche universitaire en sciences de la terre, de l'univers et de l'environnement | 38 260 | 11 231 | 11 317 | 0 | 0 | 5 205 | 5 202 | 54 697 | 54 779 |
+| + | 36 155 | 9 606 | 9 923 | 0 | 0 | 5 684 | 4 926 | 51 446 | 51 005 |
+| D111 - Recherche universitaire en sciences de l'homme et de la société | 129 477 | 28 579 | 27 792 | 0 | 0 | 1 908 | 1 975 | 159 964 | 159 244 |
+| + | 126 337 | 26 831 | 26 746 | 0 | 0 | 1 165 | 1 129 | 154 333 | 154 212 |
 | D112 - Recherche universitaire | 16 444 | 7 877 | 7 931 | 0 | 0 | 3 902 | 3 673 | 28 223 | 28 047 |
 | + | 13 936 | 4 102 | 4 178 | 0 | 0 | 1 423 | 1 671 | 19 461 | 19 785 |
 | interdisciplinaire et transversale |  |  |  |  |  |  |  |  |  |
@@ -6842,13 +6842,13 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation | 73 | 1 420 | 1 420 | 0 | 0 | 0 | 0 | 1 492 | 1 492 |
-| + initiale et continue de niveau Licence | 166 | 1 413 | 1 527 | 0 | 0 | 0 | 0 | 1 579 | 1 693 |
-| D102 Formation initiale | 964 | 665 | 669 | 0 | 0 | 107 | 110 | 1 736 | 1 743 |
-| + et continue de niveau | 826 | 705 | 663 | 0 | 0 | 464 | 313 | 1 996 | 1 802 |
+| D101 - Formation initiale et continue de niveau Licence | 73 | 1 420 | 1 420 | 0 | 0 | 0 | 0 | 1 492 | 1 492 |
+| + | 166 | 1 413 | 1 527 | 0 | 0 | 0 | 0 | 1 579 | 1 693 |
+| D102 Formation initiale et continue de niveau | 964 | 665 | 669 | 0 | 0 | 107 | 110 | 1 736 | 1 743 |
+| + | 826 | 705 | 663 | 0 | 0 | 464 | 313 | 1 996 | 1 802 |
 | Master |  |  |  |  |  |  |  |  |  |
-| D103 Formation initiale | 9 642 | 2 414 | 2 578 | 0 | 0 | 25 | 25 | 12 081 | 12 245 |
-| + et continue de niveau | 10 404 | 2 592 | 2 749 | 0 | 0 | 492 | 188 | 13 488 | 13 341 |
+| D103 Formation initiale et continue de niveau | 9 642 | 2 414 | 2 578 | 0 | 0 | 25 | 25 | 12 081 | 12 245 |
+| + | 10 404 | 2 592 | 2 749 | 0 | 0 | 492 | 188 | 13 488 | 13 341 |
 | Doctorat |  |  |  |  |  |  |  |  |  |
 | › D105 Bibliothèque et documentation | 269 | 1 911 | 2 111 | 0 | 0 | 16 | 16 | 2 195 | 2 395 |
 | + | 157 | 1 834 | 1 734 | 0 | 0 | 7 | 7 | 1 998 | 1 898 |
@@ -9754,24 +9754,24 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 | + | 137 890 520 | 24 274 998 | 116 618 027 | 3 120 940 | 281 904 486 |  |  |
 | 02 – Agence nationale de la recherche | 40 000 000 |  | 1 046 000 000 |  | 1 086 000 000 |  | 1 086 000 000 |
 | + | 38 938 000 |  | 925 265 622 |  | 964 203 622 |  |  |
-| 11 – Recherches interdisciplinaires et | 82 765 740 |  |  |  | 82 765 740 | 82 765 740 |  |
-| + transversales | 80 709 767 |  |  |  | 80 709 767 |  |  |
-| 12 – Diffusion, valorisation et transfert | 171 520 900 |  |  |  | 171 520 900 | 171 520 900 |  |
-| + des connaissances et des technologies | 167 818 260 |  |  |  | 167 818 260 |  |  |
-| 13 – Grandes infrastructures de | 241 780 000 | 40 000 000 | 15 925 000 | 20 000 000 | 317 705 000 | 317 705 000 |  |
-| + recherche | 236 334 662 | 38 840 000 | 15 049 125 | 19 850 000 | 310 073 787 |  |  |
-| 14 – Moyens généraux et d'appui à la | 1 140 064 180 |  |  |  | 1 140 064 180 | 1 140 064 180 |  |
-| + recherche | 1 105 168 700 | 1 500 000 |  |  | 1 106 668 700 |  |  |
-| 15 – Recherches scientifiques et | 1 253 622 000 |  | 111 093 106 |  | 1 364 715 106 | 1 364 715 106 |  |
-| + technologiques en sciences de la vie et de la santé | 1 216 958 388 |  | 108 890 360 |  | 1 325 848 748 |  |  |
-| 16 – Recherches scientifiques et | 1 102 940 400 |  | 626 000 |  | 1 103 566 400 | 1 103 566 400 |  |
-| + technologiques en sciences et techniques de l'information | 1 076 941 185 |  | 601 000 |  | 1 077 542 185 |  |  |
-| 17 – Recherches scientifiques et | 420 550 400 |  | 479 006 926 |  | 899 557 326 | 899 557 326 |  |
-| + technologiques dans le domaine de l'énergie | 410 066 264 |  | 365 082 854 |  | 775 149 118 |  |  |
-| 18 – Recherches scientifiques et | 1 169 058 160 |  | 69 389 968 |  | 1 238 448 128 | 1 238 448 128 |  |
-| + technologiques dans le domaine de l'environnement | 1 140 925 724 |  | 67 848 920 |  | 1 208 774 644 |  |  |
-| 19 – Recherches scientifiques et | 449 760 220 |  | 1 221 000 |  | 450 981 220 | 450 981 220 |  |
-| + technologiques en sciences humaines et sciences sociales | 436 835 070 |  | 1 172 000 |  | 438 007 070 |  |  |
+| 11 – Recherches interdisciplinaires et transversales | 82 765 740 |  |  |  | 82 765 740 | 82 765 740 |  |
+| + | 80 709 767 |  |  |  | 80 709 767 |  |  |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | 171 520 900 |  |  |  | 171 520 900 | 171 520 900 |  |
+| + | 167 818 260 |  |  |  | 167 818 260 |  |  |
+| 13 – Grandes infrastructures de recherche | 241 780 000 | 40 000 000 | 15 925 000 | 20 000 000 | 317 705 000 | 317 705 000 |  |
+| + | 236 334 662 | 38 840 000 | 15 049 125 | 19 850 000 | 310 073 787 |  |  |
+| 14 – Moyens généraux et d'appui à la recherche | 1 140 064 180 |  |  |  | 1 140 064 180 | 1 140 064 180 |  |
+| + | 1 105 168 700 | 1 500 000 |  |  | 1 106 668 700 |  |  |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | 1 253 622 000 |  | 111 093 106 |  | 1 364 715 106 | 1 364 715 106 |  |
+| + | 1 216 958 388 |  | 108 890 360 |  | 1 325 848 748 |  |  |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | 1 102 940 400 |  | 626 000 |  | 1 103 566 400 | 1 103 566 400 |  |
+| + | 1 076 941 185 |  | 601 000 |  | 1 077 542 185 |  |  |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | 420 550 400 |  | 479 006 926 |  | 899 557 326 | 899 557 326 |  |
+| + | 410 066 264 |  | 365 082 854 |  | 775 149 118 |  |  |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | 1 169 058 160 |  | 69 389 968 |  | 1 238 448 128 | 1 238 448 128 |  |
+| + | 1 140 925 724 |  | 67 848 920 |  | 1 208 774 644 |  |  |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | 449 760 220 |  | 1 221 000 |  | 450 981 220 | 450 981 220 |  |
+| + | 436 835 070 |  | 1 172 000 |  | 438 007 070 |  |  |
 | Total des CP prévus en LFI 6 280 204 475 79 755 881 1 821 441 278 20 000 000 |  |  |  |  | 8 201 401 634 | 8 201 401 634 |  |
 | Ouvertures / annulations par FdC et AdP |  | \+439 204 (hors titre 2) |  |  | \+439 204 |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | -456 989 282 (hors titre 2) |  |  | -456 989 282 |  |  |
@@ -11803,7 +11803,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | + | 2 | 12 081 | 3 838 | 40 | 1 042 | 0 |
 | CIRAD - Centre de coopération internationale en recherche agronomique | 0 | 1 718 | 117 | 0 | 12 | 1 |
 | + | 0 | 1 779 | 153 | 0 | 11 | 1 |
-| + pour le développement | 0 | 1 718 | 112 | 0 | 18 | 1 |
+| pour le développement | 0 | 1 718 | 112 | 0 | 18 | 1 |
 | CNRS - Centre national de la recherche scientifique | 0 | 24 438 | 9 851 | 0 | 0 | 0 |
 | + | 0 | 24 858 | 9 550 | 0 | 0 | 0 |
 | + | 0 | 24 348 | 10 783 | 0 | 0 | 0 |
@@ -11816,9 +11816,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | INED - Institut national d'études démographiques | 0 | 189 | 49 | 0 | 3 | 2 |
 | + | 0 | 206 | 57 | 0 | 2 | 2 |
 | + | 0 | 194 | 57 | 0 | 2 | 2 |
-| INRAE - Institut national pour la recherche en agriculture, alimentation et | 0 | 8 464 | 2 132 | 0 | 0 | 14 |
+| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | 0 | 8 464 | 2 132 | 0 | 0 | 14 |
 | + | 0 | 10 875 | 2 315 | 0 | 13 | 14 |
-| + environnement | 0 | 8 533 | 2 284 | 0 | 57 | 10 |
+| + | 0 | 8 533 | 2 284 | 0 | 57 | 10 |
 | INRIA - Institut national de recherche en informatique et en automatique | 0 | 1 686 | 1 134 | 35 | 0 | 102 |
 | + | 0 | 1 793 | 1 637 | 0 | 0 | 55 |
 | + | 0 | 1 786 | 1 227 | 0 | 49 | 0 |
@@ -17284,8 +17284,8 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 | + | 181 392 703 |  |  |  |  | 181 392 703 |
 | › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | 6 373 110 |  |  |  | 6 373 110 | 6 373 110 |
 | + | 6 257 513 |  |  |  |  | 6 257 513 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | 179 417 594 |  |  |  | 179 417 594 | 179 417 594 |
-| + (IRSN) | 175 135 190 |  |  |  |  | 175 135 190 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | 179 417 594 |  |  |  | 179 417 594 | 179 417 594 |
+| + | 175 135 190 |  |  |  |  | 175 135 190 |
 | 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | 85 143 686 |  | 16 223 403 | 101 367 089 |  | 101 367 089 |
 | + | 85 398 191 |  | 19 188 831 |  |  | 104 587 022 |
 | › 12.01 – Université Gustave Eiffel | 85 143 686 |  |  | 85 143 686 |  | 85 143 686 |
@@ -17327,18 +17327,18 @@ Selon les données récentes issues des plans de moyen terme (PMT) des principau
 | + |  |  |  |  |  | 0 |
 | › 14.06 – Hélicoptères |  |  |  | 0 |  | 0 |
 | + |  |  |  |  |  | 0 |
-| 15 – Charges nucléaires de long terme des installations du | 780 000 000 |  |  | 780 000 000 |  | 780 000 000 |
-| + CEA | 780 000 000 |  |  |  |  | 780 000 000 |
+| 15 – Charges nucléaires de long terme des installations du CEA | 780 000 000 |  |  | 780 000 000 |  | 780 000 000 |
+| + | 780 000 000 |  |  |  |  | 780 000 000 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | 419 785 791 |  |  | 419 785 791 |  | 419 785 791 |
 | + | 406 903 222 |  |  |  |  | 406 903 222 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | 419 785 791 |  |  | 419 785 791 |  | 419 785 791 |
 | + | 406 903 222 |  |  |  |  | 406 903 222 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 187 335 096 |  |  | 187 335 096 |  | 187 335 096 |
 | + | 185 063 033 |  |  |  |  | 185 063 033 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | 61 000 000 |  |  | 61 000 000 |  | 61 000 000 |
-| + (CEA) | 61 000 000 |  |  |  |  | 61 000 000 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | 126 335 096 |  |  | 126 335 096 |  | 126 335 096 |
-| + (IFPEN) | 124 063 033 |  |  |  |  | 124 063 033 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 61 000 000 |  |  | 61 000 000 |  | 61 000 000 |
+| + | 61 000 000 |  |  |  |  | 61 000 000 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 126 335 096 |  |  | 126 335 096 |  | 126 335 096 |
+| + | 124 063 033 |  |  |  |  | 124 063 033 |
 | Total des AE prévues en LFI 1 659 606 475 0 16 223 403 |  |  |  | 1 675 829 878 |  | 1 675 829 878 |
 | Total des AE consommées 1 640 278 898 -928 169 19 105 055 |  |  |  |  |  | 1 658 455 783 |
 <!-- /tableau -->

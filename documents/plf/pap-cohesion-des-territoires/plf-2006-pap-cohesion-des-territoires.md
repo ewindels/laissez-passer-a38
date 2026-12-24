@@ -1455,11 +1455,11 @@ Indicateur n° 1 : écart entre la densité d’établissements exerçant une ac
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre étab./1000h | 36,44 |  |  |  |  |  |
-| + nombre étab./1000h | 7,73 |  |  |  |  |  |
-| + nombre étab./1000h | 57,63 |  |  |  |  |  |
-| + nombre étab./1000h | 16,51 |  |  |  |  |  |
+| nombre étab./1000h | 7,73 |  |  |  |  |  |
+| nombre étab./1000h | 57,63 |  |  |  |  |  |
+| nombre étab./1000h | 16,51 |  |  |  |  |  |
 | nombre étab./1000h | -21,19 | -21 |  | -20 | -18 | -12 |
-| + nombre étab./1000h | -8,78 | -8,25 |  | -7,5 | -7 | -5 |
+| nombre étab./1000h | -8,78 | -8,25 |  | -7,5 | -7 | -5 |
 <!-- /tableau -->
 
 toutes catégories confondues dans les ZFU (a)
@@ -1583,10 +1583,10 @@ Indicateur n° 1 : évolution des chances de "réussite scolaire" des élèves d
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 6,23 |  |  |  |
 | % |  |  | 3,26 |  |  |  |
-| + points |  |  | 2,97 | 2,68 | 2,39 | 1,5 |
+| points |  |  | 2,97 | 2,68 | 2,39 | 1,5 |
 | % |  |  | 67,20 |  |  |  |
 | % |  |  | 77,10 |  |  |  |
-| + points |  |  | -9,90 | -8,92 | -7,94 | -5 |
+| points |  |  | -9,90 | -8,92 | -7,94 | -5 |
 | % |  |  |  |  |  |  |
 | % |  |  |  |  |  |  |
 | % points points |  |  |  |  |  |  |

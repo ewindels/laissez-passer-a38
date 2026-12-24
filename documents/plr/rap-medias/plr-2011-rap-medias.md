@@ -182,7 +182,7 @@ Indicateur 115-2.1 : Audience réelle
 | - Dakar (Sénégal) |  | 45 |
 | - Abidjan (Côte d’ivoire) |  | 72 |
 | - Kinshasa (RDC) |  | 41 |
-| + b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 6,9 |
+| b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 6,9 |
 | c) Maghreb - Moyen-Orient (TNS Sofres - Baromètre France 24 - Leaders d’opinion) | / 30 derniers jours |  |
 | - Maroc |  | 74 |
 | - Algérie |  | 76 |
@@ -202,7 +202,7 @@ Indicateur 115-2.1 : Audience réelle
 | - Dakar (Sénégal) |  | 42,2 |
 | - Kinshasa (RDC) |  | 75,9 |
 | - Bamako (Mali) |  | 88,9 |
-| + b) Europe (EMS) | / 30 derniers jours | 9,3 |
+| b) Europe (EMS) | / 30 derniers jours | 9,3 |
 | c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours |  |
 | - Algérie |  | 51,5 |
 <!-- /tableau -->
@@ -3930,7 +3930,7 @@ indicateur de la mission
 | - Dakar (Sénégal) |  | 28 | 42 | stabilité | augmentation | 45 | stabilité |
 | - Abidjan (Côte d’ivoire) |  | 61 | 72 | stabilité | stabilité | 72 | stabilité |
 | - Kinshasa (RDC) |  | 24 | 37 | augmentation | stabilité | 41 | augmentation |
-| + b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 4,9 | 6,5 | stabilité | stabilité | 6,9 | stabilité |
+| b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 4,9 | 6,5 | stabilité | stabilité | 6,9 | stabilité |
 | c) Maghreb - Moyen-Orient (TNS Sofres - Baromètre France 24 - Leaders d’opinion) | / 30 derniers jours |  |  |  |  |  |  |
 | - Maroc |  | 69 | 44 | stabilité | augmentation | 74 | stabilité |
 | - Algérie |  | 83 | 54 | stabilité | augmentation | 76 | stabilité |
@@ -3950,7 +3950,7 @@ indicateur de la mission
 | - Dakar (Sénégal) |  | 60 | 57 | augmentation | baisse | 42,2 | augmentation |
 | - Kinshasa (RDC) |  | 64 | 83 | stabilité | stabilité | 75,9 | stabilité |
 | - Bamako (Mali) |  | 86 | 85 | stabilité | stabilité | 88,9 | stabilité |
-| + b) Europe (EMS) | / 30 derniers jours | 11,9 | 10,6 | n.c. | baisse | 9,3 | 12 |
+| b) Europe (EMS) | / 30 derniers jours | 11,9 | 10,6 | n.c. | baisse | 9,3 | 12 |
 | c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours |  |  |  |  |  |  |
 | - Algérie |  | 15,4 | 10,3 | augmentation | stabilité | 51,5 | augmentation |
 <!-- /tableau -->

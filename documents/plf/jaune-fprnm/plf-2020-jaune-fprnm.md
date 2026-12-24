@@ -278,8 +278,8 @@ Au 31 décembre 2018
 | Financement PPR | 207 040 834,53 | Reversements d'expropriations | 1 489 302,43 |
 | Evacuations temporaires et relogement | 5 033 387,83 | Reversements études et travaux (clapière- |  |
 | Mesures de prévention | 641 274 463,29 | Séchilienne) | 2 503 871,28 |
-| Etudes et travaux (collectivités |  | Reversements PPR | 8 101 201,60 |
-| + territoriales) | 842 611 809,33 | Reversements évacuations temporaires et |  |
+| Etudes et travaux (collectivités territoriales) |  | Reversements PPR | 8 101 201,60 |
+| + | 842 611 809,33 | Reversements évacuations temporaires et |  |
 | Etudes et travaux engagés par l’État | 44 542 798,60 | relogement | 260 755,52 |
 | Etudes et travaux risque sismique SDIS | 14 035 455,00 | Reversements mesures de prévention | 23 077 456,94 |
 | Confortement des HLM | 35 114 052,00 | Reversements Etudes et travaux (collectivités |  |
@@ -289,10 +289,10 @@ Au 31 décembre 2018
 | Frais d'assiette | 88 725 901,85 | Reversement études et travaux de mise en conformité des digues domaniales | 2 788 636,29 |
 | Frais de gestion CCR | 5 120 224,17 | Reversement cartes des surfaces inondables et risques d'inondation | 883 427,30 |
 | Frais divers | 82 935,64 | Produit divers en attente de régularisation | 0 |
-| Remboursement de l'avance de l'État et |  | Subvention de l'État | 25 000 000 |
-| + intérêts | 65 634 977,78 | Avance de l'État | 65 000 000 |
-| Prélèvement effectué au profit du |  | Affectation d’une recette non fiscale de l’État | 100 000 000 |
-| + budget de l’État | 125 000 000 | TOTAL | 2 546 560 555,69 |
+| Remboursement de l'avance de l'État et intérêts |  | Subvention de l'État | 25 000 000 |
+| + | 65 634 977,78 | Avance de l'État | 65 000 000 |
+| Prélèvement effectué au profit du budget de l’État |  | Affectation d’une recette non fiscale de l’État | 100 000 000 |
+| + | 125 000 000 | TOTAL | 2 546 560 555,69 |
 | TOTAL | 2 317 026 534,53 |  |  |
 | Solde | 229 534 021,16 |  |  |
 <!-- /tableau -->

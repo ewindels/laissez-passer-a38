@@ -479,13 +479,13 @@ Tableau n° 5 :  consommation des crédits budgétaires en 2023 (en M€)
 |  | AE | CP |
 | --- | --- | --- |
 | 362 | - 1,21 | 2 816,30 |
-| + y inclus les transferts sortants de crédits | 60,67 | 3 235,94 |
+| y inclus les transferts sortants de crédits | 60,67 | 3 235,94 |
 | 363 | 98,94 | 678,12 |
-| + y inclus les transferts nets de crédits | 98,94 | 678,12 |
+| y inclus les transferts nets de crédits | 98,94 | 678,12 |
 | 364 | - 79,44 | 631,98 |
-| + y inclus les transferts nets de crédits | - 79,44 | 801,95 |
+| y inclus les transferts nets de crédits | - 79,44 | 801,95 |
 | Mission | 18,29 | 4 126,39 |
-| + y inclus les transferts nets de crédits | 80,17 | 4 716,01 |
+| y inclus les transferts nets de crédits | 80,17 | 4 716,01 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après les données Chorus extraites au 14 février 2024

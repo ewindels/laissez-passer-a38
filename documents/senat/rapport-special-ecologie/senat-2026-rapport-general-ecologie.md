@@ -694,17 +694,17 @@ Plafond des ETPT des autorités administratives indépendantes rattachées à la
 |  | LFI 2019 | LFI 2020 | LFI 2021 | LFI 2022 | LFI 2023 | LFI 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total programme 217 | 175 | 176 | 175 | 175 | 177 | 182 | 182 | 182 |
-| Commission nationale |  |  |  |  |  |  |  | 11 |
-| + du débat public | 10 | 10 | 9 | 9 | 11 | 11 | 11 |  |
-| Autorité de contrôle des |  |  |  |  |  |  |  | 11 |
-| + nuisances aéroportuaires | 12 | 12 | 11 | 11 | 11 | 11 | 11 |  |
-| Commission de |  |  |  |  |  |  |  | 160 |
-| + régulation de l’énergie | 153 | 154 | 155 | 155 | 155 | 160 | 160 |  |
+| Commission nationale du débat public |  |  |  |  |  |  |  | 11 |
+| + | 10 | 10 | 9 | 9 | 11 | 11 | 11 |  |
+| Autorité de contrôle des nuisances aéroportuaires |  |  |  |  |  |  |  | 11 |
+| + | 12 | 12 | 11 | 11 | 11 | 11 | 11 |  |
+| Commission de régulation de l’énergie |  |  |  |  |  |  |  | 160 |
+| + | 153 | 154 | 155 | 155 | 155 | 160 | 160 |  |
 | Autorité de sûreté |  |  |  |  |  |  |  | - |
 | nucléaire | 432 | 440 | 444 | 445 | 457 | 470 | - |  |
 | (programme 181) |  |  |  |  |  |  |  |  |
-| Autorité de sûreté |  |  |  |  |  |  |  | 2 025 |
-| + nucléaire et de radioprotection | - | - | - | - | - | - | 2 027 |  |
+| Autorité de sûreté nucléaire et de radioprotection |  |  |  |  |  |  |  | 2 025 |
+| + | - | - | - | - | - | - | 2 027 |  |
 | (programme 235) |  |  |  |  |  |  |  |  |
 | Total | 607 | 616 | 619 | 620 | 634 | 652 | 2 209 | 2 207 |
 <!-- /tableau -->

@@ -257,7 +257,7 @@ Tableau n° 1 :  Programmation et exécution des crédits en 2018
 | - (c) - (d) |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Gel initial ( a ) |  | 8,5 |  | 8,5 |  | 4,4 |  | 4,7 |  | 12,9 |  | 13,2 |
 | › Surgels (b) |  | 0,0 |  | 0,0 |  | 4,3 |  | 0,0 |  | 4,3 |  | 0,0 |
-| + gestion ( c ) Dégels en |  | 2,8 |  | 2,8 |  | 0,8 |  | 0,8 |  | 3,6 |  | 3,6 |
+| › gestion ( c ) Dégels en |  | 2,8 |  | 2,8 |  | 0,8 |  | 0,8 |  | 3,6 |  | 3,6 |
 | › Annulation de |  |  |  |  |  |  |  |  |  |  |  |  |
 | › crédits gelés ( d |  | 5,7 |  | 5,7 |  | 7,9 |  | 3,8 |  | 13,6 |  | 9,6 |
 | › ) |  |  |  |  |  |  |  |  |  |  |  |  |

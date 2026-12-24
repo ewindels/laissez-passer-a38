@@ -3868,16 +3868,16 @@ Tableau 2  Décomposition par spécialité des montants des soins courants des m
 | Neurologie |  | 125 | 98 | 39 | 10 | 271 | \+7,3 | 2,3 |
 | Néphrologie, oncologie médicale | et médecine d'urgence | 58 | 10 | 6 | 2 | 75 | \+14,0 | 0,6 |
 | Endocrinologie et métabolisme |  | 46 | 53 | 45 | 10 | 154 | \+9,2 | 1,3 |
-| + « médecine »1 | Autres spécialités de | 91 | 45 | 50 | 9 | 195 | \+11,2 | 1,7 |
+| « médecine »1 | Autres spécialités de | 91 | 45 | 50 | 9 | 195 | \+11,2 | 1,7 |
 |  | Spécialités de « chirurgie » | 128 | 537 | 444 | 9 | 1 118 | \+6,1 | 9,5 |
 |  | Chirurgie générale et infantile | 23 | 57 | 36 | 3 | 119 | \+3,1 | 1,0 |
 | Neurochirurgie |  | 4 | 21 | 27 | 0 | 51 | \+9,9 | 0,4 |
 |  | Chirurgies urologique, viscérale et digestive | 31 | 182 | 99 | 2 | 314 | \+6,9 | 2,7 |
-| + matologie | Chirurgie orthopédique et trau- | 38 | 227 | 213 | 3 | 481 | \+5,9 | 4,1 |
+| matologie | Chirurgie orthopédique et trau- | 38 | 227 | 213 | 3 | 481 | \+5,9 | 4,1 |
 | Chirurgie plastique thoracique | reconstructrice et esthétique | 16 | 15 | 61 | 0 | 92 | \+9,8 | 0,8 |
 |  | Chirurgies vasculaire, et cardio-vasculaire | 17 | 35 | 9 | 1 | 62 | \+2,3 | 0,5 |
-| + techniques » | Spécialités de « plateaux | 1 016 | 239 | 23 | 0 | 1 278 | \+1,4 | 10,8 |
-| + radiothérapie chirurgicales » | Oncologie radiothérapeute et | 1 016 | 239 | 23 | 0 | 1 278 | \+1,4 | 10,8 |
+| techniques » | Spécialités de « plateaux | 1 016 | 239 | 23 | 0 | 1 278 | \+1,4 | 10,8 |
+| radiothérapie chirurgicales » | Oncologie radiothérapeute et | 1 016 | 239 | 23 | 0 | 1 278 | \+1,4 | 10,8 |
 |  | Spécialités « médico- | 699 | 1 173 | 1 608 | 341 | 3 821 | \+3,8 | 32,4 |
 | › | Oto-rhino-laryngologie | 121 | 163 | 207 | 30 | 521 | \+2,0 | 4,4 |
 | › Ophtalmologie médicale |  | 402 | 573 | 1 051 | 281 | 2 307 | \+5,1 | 19,6 |
@@ -8759,7 +8759,7 @@ Tableau 1  Synthèse des différences entre agrégats macroéconomiques de sant�
 | › Ondam | DSS | Dépenses de l'Assurance Maladie et de la | Ondam hors Ondam MS** | 225 | Rentes et pensions, Soin aux personnes âgées, Soins aux personnes handicapées, Gouvernance, Prévention institutionnelle |
 |  |  | Caisse Nationale de Solidarité et d'Autonomie | Ondam | 256 | Rentes et pensions, Gouvernance, Prévention institutionnelle |
 |  | Eurostat | Dépenses de santé prises | Dépenses sociales de santé | 263 | Indemnités journalières, Rentes et pensions, Gouvernance, Soins aux personnes âgées, Soins aux personnes handicapées, Investissement |
-| + SOCX | et OCDE | en charge par des organismes publics ou privés | Dépenses so-ciales de santé et d'incapa-cité*** | 317 | Gouvernance, Soins aux personnes âgées, Investissement |
+| SOCX | et OCDE | en charge par des organismes publics ou privés | Dépenses so-ciales de santé et d'incapa-cité*** | 317 | Gouvernance, Soins aux personnes âgées, Investissement |
 | › COFOG | Insee | Dépenses des administrations publiques dans | Santé | 261 | Indemnités Journalières, Soins aux personnes âgées, Soins aux personnes handicapées, Allocations personnes handicapées |
 | + |  | le domaine de la santé | Santé, maladie et invalidité*** | 345 | Soins aux personnes âgées |
 

@@ -925,13 +925,13 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) | 3 944 | 793 | 1 496 | 2 112 | 2 619 | 5 444 | 1 759 | 955 | 2 209 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) | -424 | 366 | 296 | 90 | -72 | -831 | 169 | 365 | 60 |
-| Prestations sociales non contributives1, dont | 193 | 505 | 422 | 280 | 187 | 86 | 348 | 494 | 267 |
-| + prestations familiales2 | 65 | 127 | 116 | 87 | 73 | 41 | 101 | 126 | 87 |
-| + allocations logement | 35 | 137 | 91 | 46 | 21 | 8 | 73 | 128 | 43 |
-| + minima sociaux3 | 57 | 185 | 145 | 84 | 44 | 18 | 114 | 179 | 78 |
+| Prestations sociales non contributives1, dont prestations familiales2 | 193 | 505 | 422 | 280 | 187 | 86 | 348 | 494 | 267 |
+| + | 65 | 127 | 116 | 87 | 73 | 41 | 101 | 126 | 87 |
+| allocations logement | 35 | 137 | 91 | 46 | 21 | 8 | 73 | 128 | 43 |
+| minima sociaux3 | 57 | 185 | 145 | 84 | 44 | 18 | 114 | 179 | 78 |
 | contrat d’engagement jeune, Garantie jeunes4 | 2 | 5 | 3 | 3 | 2 | 1 | 3 | 5 | 2 |
-| + prime d’activité | 25 | 37 | 53 | 47 | 37 | 12 | 43 | 41 | 45 |
-| + aides exceptionnelles inflation | 9 | 15 | 14 | 12 | 10 | 6 | 13 | 15 | 12 |
+| prime d’activité | 25 | 37 | 53 | 47 | 37 | 12 | 43 | 41 | 45 |
+| aides exceptionnelles inflation | 9 | 15 | 14 | 12 | 10 | 6 | 13 | 15 | 12 |
 | Impôts directs5 | -617 | -139 | -126 | -190 | -260 | -918 | -179 | -129 | -207 |
 | Revenu disponible (revenu après transferts) | 3 520 | 1 159 | 1 792 | 2 202 | 2 546 | 4 613 | 1 928 | 1 320 | 2 268 |
 <!-- /tableau -->
@@ -957,13 +957,13 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) | 2 606 | 521 | 1 012 | 1 410 | 1 749 | 3 562 | 1 173 | 632 | 1 478 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) | -269 | 277 | 216 | 77 | -35 | -537 | 134 | 274 | 55 |
-| Prestations sociales non contributives1, dont | 140 | 370 | 306 | 208 | 139 | 63 | 256 | 363 | 196 |
-| + prestations familiales2 | 56 | 113 | 107 | 78 | 64 | 34 | 90 | 114 | 77 |
-| + allocations logement | 23 | 95 | 62 | 31 | 14 | 5 | 51 | 89 | 29 |
-| + minima sociaux3 | 36 | 122 | 85 | 55 | 29 | 12 | 73 | 115 | 49 |
+| Prestations sociales non contributives1, dont prestations familiales2 | 140 | 370 | 306 | 208 | 139 | 63 | 256 | 363 | 196 |
+| + | 56 | 113 | 107 | 78 | 64 | 34 | 90 | 114 | 77 |
+| allocations logement | 23 | 95 | 62 | 31 | 14 | 5 | 51 | 89 | 29 |
+| minima sociaux3 | 36 | 122 | 85 | 55 | 29 | 12 | 73 | 115 | 49 |
 | contrat d’engagement jeune, Garantie jeunes4 | 1 | 4 | 2 | 2 | 1 | 1 | 2 | 3 | 2 |
-| + prime d’activité | 17 | 27 | 40 | 34 | 24 | 7 | 31 | 31 | 31 |
-| + aides exceptionnelles inflation | 6 | 10 | 9 | 8 | 7 | 4 | 9 | 10 | 8 |
+| prime d’activité | 17 | 27 | 40 | 34 | 24 | 7 | 31 | 31 | 31 |
+| aides exceptionnelles inflation | 6 | 10 | 9 | 8 | 7 | 4 | 9 | 10 | 8 |
 | Impôts directs5 | -409 | -94 | -90 | -130 | -174 | -600 | -122 | -89 | -141 |
 | Revenu disponible (revenu après transferts) | 2 337 | 798 | 1 228 | 1 488 | 1 714 | 3 024 | 1 307 | 906 | 1 533 |
 <!-- /tableau -->
@@ -989,13 +989,13 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) | 2 302 | 2 721 | 2 778 | 4 807 | 5 667 | 6 558 | 5 820 | 4 201 | 3 552 | 5 024 | 3 944 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) | -231 | -33 | 321 | -716 | -737 | -827 | -257 | 710 | -81 | -62 | -424 |
-| Prestations sociales non contributives1, dont | 111 | 350 | 745 | 57 | 169 | 263 | 645 | 1 257 | 385 | 619 | 193 |
-| + prestations familiales2 | 3 | 60 | 364 | 3 | 44 | 160 | 447 | 826 | 32 | 263 | 65 |
-| + allocations logement | 31 | 82 | 153 | 9 | 23 | 29 | 70 | 167 | 67 | 66 | 35 |
-| + minima sociaux3 | 55 | 121 | 130 | 25 | 59 | 32 | 58 | 138 | 223 | 181 | 57 |
+| Prestations sociales non contributives1, dont prestations familiales2 | 111 | 350 | 745 | 57 | 169 | 263 | 645 | 1 257 | 385 | 619 | 193 |
+| + | 3 | 60 | 364 | 3 | 44 | 160 | 447 | 826 | 32 | 263 | 65 |
+| allocations logement | 31 | 82 | 153 | 9 | 23 | 29 | 70 | 167 | 67 | 66 | 35 |
+| minima sociaux3 | 55 | 121 | 130 | 25 | 59 | 32 | 58 | 138 | 223 | 181 | 57 |
 | contrat d’engagement jeune, Garantie jeunes4 | 0 | 3 | 10 | 1 | 2 | 2 | 6 | 15 | 5 | 7 | 2 |
-| + prime d’activité | 15 | 74 | 72 | 9 | 32 | 31 | 50 | 89 | 42 | 84 | 25 |
-| + aides exceptionnelles inflation | 7 | 10 | 16 | 9 | 9 | 9 | 13 | 22 | 15 | 17 | 9 |
+| prime d’activité | 15 | 74 | 72 | 9 | 32 | 31 | 50 | 89 | 42 | 84 | 25 |
+| aides exceptionnelles inflation | 7 | 10 | 16 | 9 | 9 | 9 | 13 | 22 | 15 | 17 | 9 |
 | Impôts directs5 | -342 | -383 | -424 | -773 | -906 | -1 090 | -902 | -546 | -465 | -680 | -617 |
 | Revenu disponible (revenu après transferts) | 2 071 | 2 688 | 3 099 | 4 091 | 4 930 | 5 731 | 5 563 | 4 911 | 3 472 | 4 962 | 3 520 |
 <!-- /tableau -->
@@ -1021,13 +1021,13 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) | 2 302 | 1 891 | 1 379 | 3 205 | 2 982 | 2 920 | 2 193 | 1 308 | 2 045 | 1 941 | 2 606 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) | -231 | -15 | 192 | -477 | -387 | -366 | -88 | 235 | -39 | -13 | -269 |
-| Prestations sociales non contributives1, dont | 111 | 250 | 402 | 38 | 89 | 119 | 249 | 404 | 229 | 249 | 140 |
-| + prestations familiales2 | 3 | 43 | 200 | 2 | 24 | 73 | 174 | 267 | 23 | 110 | 56 |
-| + allocations logement | 31 | 59 | 82 | 6 | 12 | 13 | 27 | 54 | 39 | 26 | 23 |
-| + minima sociaux3 | 55 | 85 | 70 | 17 | 30 | 14 | 21 | 43 | 131 | 70 | 36 |
+| Prestations sociales non contributives1, dont prestations familiales2 | 111 | 250 | 402 | 38 | 89 | 119 | 249 | 404 | 229 | 249 | 140 |
+| + | 3 | 43 | 200 | 2 | 24 | 73 | 174 | 267 | 23 | 110 | 56 |
+| allocations logement | 31 | 59 | 82 | 6 | 12 | 13 | 27 | 54 | 39 | 26 | 23 |
+| minima sociaux3 | 55 | 85 | 70 | 17 | 30 | 14 | 21 | 43 | 131 | 70 | 36 |
 | contrat d’engagement jeune, Garantie jeunes4 | 0 | 2 | 5 | 0 | 1 | 1 | 2 | 4 | 3 | 3 | 1 |
-| + prime d’activité | 15 | 53 | 37 | 6 | 17 | 14 | 19 | 28 | 24 | 33 | 17 |
-| + aides exceptionnelles inflation | 7 | 7 | 8 | 6 | 5 | 4 | 5 | 7 | 9 | 7 | 6 |
+| prime d’activité | 15 | 53 | 37 | 6 | 17 | 14 | 19 | 28 | 24 | 33 | 17 |
+| aides exceptionnelles inflation | 7 | 7 | 8 | 6 | 5 | 4 | 5 | 7 | 9 | 7 | 6 |
 | Impôts directs5 | -342 | -265 | -210 | -515 | -476 | -485 | -338 | -168 | -268 | -262 | -409 |
 | Revenu disponible (revenu après transferts) | 2 071 | 1 876 | 1 570 | 2 727 | 2 595 | 2 554 | 2 105 | 1 544 | 2 006 | 1 928 | 2 337 |
 <!-- /tableau -->
@@ -1057,13 +1057,13 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) | 2 669 | 3 924 | 4 622 | 4 841 | 3 452 | 3 944 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) | -130 | -293 | -420 | -637 | -427 | -424 |
-| Prestations sociales non contributives1, dont | 234 | 300 | 326 | 203 | 80 | 193 |
-| + prestations familiales2 | 44 | 144 | 164 | 51 | 3 | 65 |
-| + allocations logement | 63 | 47 | 50 | 38 | 16 | 35 |
-| + minima sociaux3 | 63 | 58 | 62 | 73 | 46 | 57 |
+| Prestations sociales non contributives1, dont prestations familiales2 | 234 | 300 | 326 | 203 | 80 | 193 |
+| + | 44 | 144 | 164 | 51 | 3 | 65 |
+| allocations logement | 63 | 47 | 50 | 38 | 16 | 35 |
+| minima sociaux3 | 63 | 58 | 62 | 73 | 46 | 57 |
 | contrat d’engagement jeune, Garantie jeunes4 | 5 | 1 | 3 | 2 | 0 | 2 |
-| + prime d’activité | 50 | 42 | 38 | 31 | 5 | 25 |
-| + aides exceptionnelles inflation | 9 | 9 | 9 | 8 | 10 | 9 |
+| prime d’activité | 50 | 42 | 38 | 31 | 5 | 25 |
+| aides exceptionnelles inflation | 9 | 9 | 9 | 8 | 10 | 9 |
 | Impôts directs5 | -364 | -592 | -745 | -840 | -507 | -617 |
 | Revenu disponible (revenu après transferts) | 2 539 | 3 631 | 4 203 | 4 203 | 3 026 | 3 520 |
 <!-- /tableau -->
@@ -1091,13 +1091,13 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) | 1 942 | 2 337 | 2 540 | 2 933 | 2 735 | 2 606 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) | -67 | -150 | -224 | -383 | -342 | -269 |
-| Prestations sociales non contributives1, dont | 193 | 197 | 185 | 126 | 64 | 140 |
-| + prestations familiales2 | 45 | 104 | 103 | 38 | 3 | 56 |
-| + allocations logement | 49 | 30 | 27 | 22 | 12 | 23 |
-| + minima sociaux3 | 51 | 32 | 30 | 40 | 37 | 36 |
+| Prestations sociales non contributives1, dont prestations familiales2 | 193 | 197 | 185 | 126 | 64 | 140 |
+| + | 45 | 104 | 103 | 38 | 3 | 56 |
+| allocations logement | 49 | 30 | 27 | 22 | 12 | 23 |
+| minima sociaux3 | 51 | 32 | 30 | 40 | 37 | 36 |
 | contrat d’engagement jeune, Garantie jeunes4 | 4 | 1 | 2 | 2 | 0 | 1 |
-| + prime d’activité | 37 | 25 | 20 | 19 | 4 | 17 |
-| + aides exceptionnelles inflation | 7 | 5 | 5 | 5 | 8 | 6 |
+| prime d’activité | 37 | 25 | 20 | 19 | 4 | 17 |
+| aides exceptionnelles inflation | 7 | 5 | 5 | 5 | 8 | 6 |
 | Impôts directs5 | -260 | -347 | -409 | -509 | -406 | -409 |
 | Revenu disponible (revenu après transferts) | 1 875 | 2 187 | 2 315 | 2 550 | 2 393 | 2 337 |
 <!-- /tableau -->
@@ -1127,13 +1127,13 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) | 4 630 | 4 794 | 4 584 | 6 076 | 2 176 | 2 843 | 3 043 | 1 602 | 3 944 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) | -559 | -612 | -532 | -1 102 | 232 | -208 | -311 | 435 | -424 |
-| Prestations sociales non contributives1, dont | 214 | 195 | 195 | 198 | 501 | 158 | 72 | 695 | 193 |
-| + prestations familiales2 | 94 | 92 | 93 | 88 | 117 | 20 | 3 | 123 | 65 |
-| + allocations logement | 35 | 29 | 28 | 33 | 123 | 35 | 16 | 153 | 35 |
-| + minima sociaux3 | 39 | 28 | 26 | 40 | 198 | 88 | 41 | 376 | 57 |
+| Prestations sociales non contributives1, dont prestations familiales2 | 214 | 195 | 195 | 198 | 501 | 158 | 72 | 695 | 193 |
+| + | 94 | 92 | 93 | 88 | 117 | 20 | 3 | 123 | 65 |
+| allocations logement | 35 | 29 | 28 | 33 | 123 | 35 | 16 | 153 | 35 |
+| minima sociaux3 | 39 | 28 | 26 | 40 | 198 | 88 | 41 | 376 | 57 |
 | contrat d’engagement jeune, Garantie jeunes4 | 2 | 2 | 2 | 2 | 10 | 1 | 0 | 4 | 2 |
-| + prime d’activité | 37 | 37 | 38 | 29 | 38 | 5 | 1 | 25 | 25 |
-| + aides exceptionnelles inflation | 8 | 7 | 8 | 6 | 15 | 11 | 10 | 15 | 9 |
+| prime d’activité | 37 | 37 | 38 | 29 | 38 | 5 | 1 | 25 | 25 |
+| aides exceptionnelles inflation | 8 | 7 | 8 | 6 | 15 | 11 | 10 | 15 | 9 |
 | Impôts directs5 | -773 | -807 | -726 | -1 299 | -269 | -366 | -383 | -260 | -617 |
 | Revenu disponible (revenu après transferts) | 4 071 | 4 182 | 4 053 | 4 974 | 2 408 | 2 635 | 2 731 | 2 037 | 3 520 |
 <!-- /tableau -->
@@ -1153,13 +1153,13 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) | 2 759 | 2 843 | 2 726 | 3 535 | 1 377 | 2 217 | 2 470 | 1 099 | 2 606 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) | -315 | -345 | -297 | -624 | 167 | -151 | -253 | 298 | -269 |
-| Prestations sociales non contributives1, dont | 141 | 129 | 130 | 127 | 337 | 136 | 59 | 478 | 140 |
-| + prestations familiales2 | 69 | 68 | 69 | 63 | 94 | 23 | 3 | 112 | 56 |
-| + allocations logement | 21 | 18 | 17 | 20 | 80 | 29 | 12 | 103 | 23 |
-| + minima sociaux3 | 23 | 17 | 16 | 22 | 123 | 71 | 34 | 232 | 36 |
+| Prestations sociales non contributives1, dont prestations familiales2 | 141 | 129 | 130 | 127 | 337 | 136 | 59 | 478 | 140 |
+| + | 69 | 68 | 69 | 63 | 94 | 23 | 3 | 112 | 56 |
+| allocations logement | 21 | 18 | 17 | 20 | 80 | 29 | 12 | 103 | 23 |
+| minima sociaux3 | 23 | 17 | 16 | 22 | 123 | 71 | 34 | 232 | 36 |
 | contrat d’engagement jeune, Garantie jeunes4 | 1 | 1 | 1 | 1 | 6 | 1 | 0 | 3 | 1 |
-| + prime d’activité | 22 | 22 | 23 | 17 | 25 | 4 | 1 | 18 | 17 |
-| + aides exceptionnelles inflation | 5 | 4 | 5 | 4 | 10 | 9 | 8 | 10 | 6 |
+| prime d’activité | 22 | 22 | 23 | 17 | 25 | 4 | 1 | 18 | 17 |
+| aides exceptionnelles inflation | 5 | 4 | 5 | 4 | 10 | 9 | 8 | 10 | 6 |
 | Impôts directs5 | -457 | -474 | -427 | -750 | -170 | -288 | -312 | -180 | -409 |
 | Revenu disponible (revenu après transferts) | 2 444 | 2 499 | 2 429 | 2 911 | 1 545 | 2 065 | 2 217 | 1 397 | 2 337 |
 <!-- /tableau -->
@@ -2231,15 +2231,15 @@ Tableau 2  Connaissance des prestations sociales en 2016, 2022 et 2024
 | --- | --- | --- | --- | --- | --- | --- |
 | Parmi le RSA, les allocations familiales, les aides au logement, la prime d’activité, l’AAH et le minimum vieillesse |  |  |  |  |  |  |
 | › nombre moyen de prestations sociales dont les personnes ont entendu parler | 5,2 | 4,9 | 5,1 | 5,1 | 4,9 | 5,0 |
-| + nombre moyen de prestations sociales dont les personnes savent assez précisément qui peut en bénéficier | 2,5 | 2,0 | 2,2 | 2,7 | 2,1 | 2,2 |
+| › nombre moyen de prestations sociales dont les personnes savent assez précisément qui peut en bénéficier | 2,5 | 2,0 | 2,2 | 2,7 | 2,1 | 2,2 |
 | Part ayant entendu parler (en %) |  |  |  |  |  |  |
 | › du RSA | 98 | 94 | 95 | 97 | 94 | 94 |
-| + de la prime d’activité | 71 | 74 | 78 | 74 | 76 | 78 |
-| + du minimum vieillesse | 69 | 58 | 63 | 61 | 56 | 59 |
+| › de la prime d’activité | 71 | 74 | 78 | 74 | 76 | 78 |
+| › du minimum vieillesse | 69 | 58 | 63 | 61 | 56 | 59 |
 | Part déclarant savoir assez précisément qui peut bénéficier (en %) |  |  |  |  |  |  |
 | › du RSA | 46 | 38 | 41 | 52 | 41 | 41 |
-| + de la prime d’activité | 26 | 27 | 32 | 33 | 31 | 32 |
-| + du minimum vieillesse | 22 | 16 | 21 | 21 | 16 | 20 |
+| › de la prime d’activité | 26 | 27 | 32 | 33 | 31 | 32 |
+| › du minimum vieillesse | 22 | 16 | 21 | 21 | 16 | 20 |
 <!-- /tableau -->
 
 \1. Il s’agit des membres des 40 % des ménages les plus modestes. Notes > Questions posées : « Pour chacune des prestations suivantes, revenu de solidarité active ou RSA, prime d’activité ou PA, allocations familiales, aides au logement, allocation pour adulte handicapé ou AAH, minimum vieillesse ou allocation de solidarité aux personnes âgées ou Aspa :
@@ -4351,12 +4351,12 @@ En %
 |  | Pères dont le plus jeune enfant a moins de 12 ans | 31 | 57 | 12 | 100 | 195 000 |
 |  | Pères dont le plus jeune enfant a 12 ans ou plus | 19 | 65 | 16 | 100 | 76 000 |
 | Ensemble des pères bénéficiaires |  | 28 | 59 | 13 | 100 | 271 000 |
-| Mères dont le plus jeune enfant a moins | en couple | 12 | 36 | 52 | 100 | 181 000 |
+| Mères dont le plus jeune enfant a moins de 12 ans | en couple | 12 | 36 | 52 | 100 | 181 000 |
 | + | en famille monoparentale | 16 | 43 | 41 | 100 | 323 000 |
-| + de 12 ans | ensemble | 14 | 40 | 45 | 100 | 504 000 |
-| Mères dont le plus jeune enfant a 12 ans | en couple | 20 | 43 | 38 | 100 | 45 000 |
+| + | ensemble | 14 | 40 | 45 | 100 | 504 000 |
+| Mères dont le plus jeune enfant a 12 ans ou plus | en couple | 20 | 43 | 38 | 100 | 45 000 |
 | + | en famille monoparentale | 20 | 50 | 29 | 100 | 138 000 |
-| + ou plus | ensemble | 20 | 48 | 31 | 100 | 183 000 |
+| + | ensemble | 20 | 48 | 31 | 100 | 183 000 |
 | Ensemble des mères bénéficiaires |  | 16 | 43 | 42 | 100 | 687 000 |
 | Ensemble des parents bénéficiaires |  | 19 | 47 | 34 | 100 | 959 000 |
 | Ensemble des bénéficiaires sans enfant |  | 16 | 63 | 21 | 100 | 1 245 000 |
@@ -5005,12 +5005,12 @@ En %
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | La personne peut compter sur l’aide d’un membre de la famille ou d’un proche pour obtenir |  |  |  |  |  |  |  |
 | › une aide financière | 70 | 66 | 70 | 67 | 55 | 60 | 75 |
-| + une autre aide matérielle | 71 | 67 | 68 | 69 | 61 | 64 | 76 |
-| + un soutien moral | 86 | 82 | 84 | 81 | 79 | 80 | 89 |
+| › une autre aide matérielle | 71 | 67 | 68 | 69 | 61 | 64 | 76 |
+| › un soutien moral | 86 | 82 | 84 | 81 | 79 | 80 | 89 |
 | Un membre de la famille ou un proche peut compter sur la personne pour obtenir |  |  |  |  |  |  |  |
 | › une aide financière | 39 | 30 | 30 | 31 | 25 | 32 | 48 |
-| + une autre aide matérielle | 67 | 58 | 62 | 66 | 45 | 51 | 77 |
-| + un soutien moral | 91 | 88 | 91 | 90 | 83 | 80 | 95 |
+| › une autre aide matérielle | 67 | 58 | 62 | 66 | 45 | 51 | 77 |
+| › un soutien moral | 91 | 88 | 91 | 90 | 83 | 80 | 95 |
 | La personne compte pour au moins l’une de ses relations (famille, collègue, ami, etc.) |  |  |  |  |  |  |  |
 | › Oui | 96 | 95 | 96 | 96 | 92 | 94 | 98 |
 | › Non | 4 | 5 | 4 | 4 | 8 | 6 | 2 |
@@ -5820,14 +5820,14 @@ En %
 
 | ASS | ASS | RSA | dont non majoré | dont majoré | AAH | dont travail en Esat en milieu ordinaire | dont travail en Esat en milieu ordinaire | Ensemble des bénéficiaires | dont hors Esat | Ensemble des salariés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Employés, dont employés civils et | 54 | 53 | 51 | 64 | 24 | 6 | 48 | 41 | 52 | 32 |
-| + agents de service de la fonction publique | 9 | 7 | 7 | 10 | 8 | 4 | 13 | 8 | 9 | 8 |
-| + employés de commerce personnels des | 9 | 9 | 8 | 12 | 3 | 0 | 7 | 6 | 8 | 6 |
-| + services directs aux particuliers | 24 | 30 | 30 | 33 | 9 | 2 | 19 | 21 | 27 | 9 |
-| Ouvriers, dont | 31 | 36 | 37 | 25 | 70 | 94 | 37 | 50 | 36 | 25 |
-| + ouvriers qualifiés | 15 | 15 | 16 | 7 | 10 | 3 | 20 | 13 | 16 | 18 |
-| + ouvriers non qualifiés | 14 | 20 | 20 | 17 | 58 | 89 | 16 | 35 | 18 | 6 |
-| + ouvriers agricoles | 2 | 2 | 2 | 1 | 2 | 2 | 1 | 2 | 2 | 1 |
+| Employés, dont employés civils et agents de service de la fonction publique | 54 9 | 53 | 51 | 64 | 24 | 6 | 48 | 41 | 52 | 32 |
+| + |  | 7 | 7 | 10 | 8 | 4 | 13 | 8 | 9 | 8 |
+| employés de commerce personnels des services directs aux particuliers | 9 24 | 9 | 8 | 12 | 3 | 0 | 7 | 6 | 8 | 6 |
+| + |  | 30 | 30 | 33 | 9 | 2 | 19 | 21 | 27 | 9 |
+| Ouvriers, dont ouvriers qualifiés | 31 15 | 36 | 37 | 25 | 70 | 94 | 37 | 50 | 36 | 25 |
+| + |  | 15 | 16 | 7 | 10 | 3 | 20 | 13 | 16 | 18 |
+| ouvriers non qualifiés | 14 | 20 | 20 | 17 | 58 | 89 | 16 | 35 | 18 | 6 |
+| ouvriers agricoles | 2 | 2 | 2 | 1 | 2 | 2 | 1 | 2 | 2 | 1 |
 | Professions intermédiaires | 10 | 8 | 8 | 10 | 5 | 0 | 12 | 7 | 9 | 22 |
 | Cadres | 4 | 2 | 2 | 1 | 1 | 0 | 3 | 2 | 2 | 19 |
 | Agriculteurs, artisans et non-renseignés | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
@@ -5885,14 +5885,14 @@ En %
 
 | ASS | ASS | RSA | dont non majoré | dont majoré | AAH | dont travail en en milieu Esat ordinaire | dont travail en en milieu Esat ordinaire | Ensemble des bénéficiaires | dont hors Esat | Ensemble des salariés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonction publique (et autres organismes publics et personnes morales de droit public), dont | 15 | 10 | 10 | 12 | 13 | 5 | 24 | 12 | 13 | 23 |
-| + fonction publique d’État | 4 | 2 | 2 | 4 | 3 | 0 | 7 | 3 | 3 | 9 |
-| + fonction publique territoriale | 8 | 6 | 6 | 6 | 6 | 1 | 13 | 6 | 8 | 8 |
-| + fonction publique hospitalière | 2 | 1 | 1 | 2 | 4 | 5 | 4 | 2 | 2 | 5 |
+| Fonction publique (et autres organismes publics et personnes morales de droit public), dont fonction publique d’État | 15 4 | 10 | 10 | 12 | 13 | 5 | 24 | 12 | 13 | 23 |
+| + |  | 2 | 2 | 4 | 3 | 0 | 7 | 3 | 3 | 9 |
+| fonction publique territoriale | 8 | 6 | 6 | 6 | 6 | 1 | 13 | 6 | 8 | 8 |
+| fonction publique hospitalière | 2 | 1 | 1 | 2 | 4 | 5 | 4 | 2 | 2 | 5 |
 | Particuliers employeurs | 13 | 14 | 14 | 10 | 3 | 0 | 8 | 9 | 12 | 3 |
-| Secteur privé, dont | 72 | 76 | 76 | 78 | 84 | 94 | 69 | 79 | 74 | 74 |
-| + sociétés commerciales | 52 | 59 | 59 | 61 | 21 | 0 | 48 | 43 | 56 | 61 |
-| + associations loi 1901 ou assimilées | 14 | 13 | 13 | 14 | 58 | 89 | 16 | 32 | 14 | 7 |
+| Secteur privé, dont sociétés commerciales | 72 52 | 76 | 76 | 78 | 84 | 94 | 69 | 79 | 74 | 74 |
+| + |  | 59 | 59 | 61 | 21 | 0 | 48 | 43 | 56 | 61 |
+| associations loi 1901 ou assimilées | 14 | 13 | 13 | 14 | 58 | 89 | 16 | 32 | 14 | 7 |
 | Ensemble | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
 | Insertion par l’activité économique1 | 7 | 6 | 6 | 6 | 1 | 0 | 3 | 4 | 6 | 1 |
 <!-- /tableau -->
@@ -6228,16 +6228,16 @@ En %
 |  | Situation au 31 décembre 2020 RSA Ensemble › RSA non majoré | Situation au 31 décembre 2020 RSA Ensemble › RSA majoré | Situation au 31 décembre 2020 RSA Ensemble › Ensemble | Situation au 31 décembre 2020 RSA Ensemble › ASS | Situation au 31 décembre 2020 RSA Ensemble › AAH | Situation au 31 décembre 2020 RSA Ensemble › des minima1 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Proportion de sortants des minima sociaux1 fin 2021 | 27 | 23 | 26 | 29 | 5 | 20 |
-| + avec un emploi (salarié ou non salarié)2 | 14 | 12 | 14 | 15 | 1 | 10 |
-| + avec un emploi salarié | 12 | 11 | 12 | 14 | 1 | 9 |
-| + avec un emploi non salarié | 3 | 1 | 2 | 2 | 0 | 2 |
+| avec un emploi (salarié ou non salarié)2 | 14 | 12 | 14 | 15 | 1 | 10 |
+| avec un emploi salarié | 12 | 11 | 12 | 14 | 1 | 9 |
+| avec un emploi non salarié | 3 | 1 | 2 | 2 | 0 | 2 |
 | Proportion parmi les sortants des minima sociaux1 fin 2021 |  |  |  |  |  |  |
-| › En emploi, dont | 53 | 53 | 53 | 53 | 28 | 51 |
-| + en emploi salarié uniquement | 43 | 48 | 44 | 46 | 25 | 42 |
-| + en emploi non salarié uniquement | 8 | 4 | 7 | 6 | 2 | 7 |
-| + cumulant un emploi salarié et un emploi non salarié | 2 | 1 | 2 | 1 | 0 | 2 |
+| › En emploi, dont en emploi salarié uniquement | 53 | 53 | 53 | 53 | 28 | 51 |
+| + | 43 | 48 | 44 | 46 | 25 | 42 |
+| › en emploi non salarié uniquement | 8 | 4 | 7 | 6 | 2 | 7 |
+| › cumulant un emploi salarié et un emploi non salarié | 2 | 1 | 2 | 1 | 0 | 2 |
 | › en emploi salarié en CDI (hors salariés de particuliers employeurs) | 10 | 13 | 11 | 10 | 6 | 10 |
-| + en emploi salarié à temps plein | 15 | 16 | 15 | 14 | 9 | 15 |
+| › en emploi salarié à temps plein | 15 | 16 | 15 | 14 | 9 | 15 |
 | › Inscrits à France Travail sans emploi | 21 | 21 | 21 | 30 | 9 | 21 |
 | › Décédés | 1 | 0 | 1 | 2 | 25 | 3 |
 | › Autres situations (changements de situation familiale, etc.) | 24 | 26 | 24 | 16 | 38 | 24 |
@@ -6287,12 +6287,12 @@ En %
 | 50 à 58 ans | 18 | 27 | 18 | 24 | 5 | 14 |
 | Personne seule sans enfant | 27 | 22 | 27 | nd | 4 | 17 |
 | Personne seule avec enfant(s) | 21 | 22 | 22 | nd | 4 | 20 |
-| + avec enfant(s) en bas âge | ns | 20 | 20 | nd | 3 | 19 |
-| + sans enfant en bas âge | 21 | 28 | 22 | nd | 4 | 20 |
+| avec enfant(s) en bas âge | ns | 20 | 20 | nd | 3 | 19 |
+| sans enfant en bas âge | 21 | 28 | 22 | nd | 4 | 20 |
 | Couple sans enfant | 33 | nc | 33 | nd | 7 | 20 |
 | Couple avec enfant(s) | 30 | nc | 30 | nd | 6 | 26 |
-| + avec enfant(s) en bas âge | 32 | nc | 32 | nd | 6 | 30 |
-| + sans enfant en bas âge | 27 | nc | 27 | nd | 6 | 23 |
+| avec enfant(s) en bas âge | 32 | nc | 32 | nd | 6 | 30 |
+| sans enfant en bas âge | 27 | nc | 27 | nd | 6 | 23 |
 | Non-bénéficiaire de la prime d’activité | 22 | 18 | 22 | 31 | 5 | 17 |
 | Bénéficiaire de la prime d’activité | 38 | 41 | 39 | 43 | 4 | 33 |
 | Non-inscrit à France Travail | 24 | 19 | 23 | nc | 4 | 15 |
@@ -6743,12 +6743,12 @@ Tableau 5  Nombre moyen d’années de perception des minima sociaux (entre 20
 | 55 à 64 ans | 6,9 | 5,7 | 5,5 | 4,6 | 7,9 | 7,2 | 7,1 | 6,2 |
 | Personne seule sans enfant | 6,3 | 4,9 | non disponible |  | 8,6 7,4 ns 7,4 6,5 6,4 6,7 6,3 | 7,9 6,6 ns 6,6 5,7 5,7 6,0 5,7 | 7,5 6,5 6,0 6,5 6,4 5,9 5,4 6,0 | 6,4 5,1 4,7 5,2 5,4 4,7 4,1 4,8 |
 | Personne seule avec enfant(s) | 6,3 | 4,9 |  |  |  |  |  |  |
-| + avec enfant(s) de moins de 3 ans | 5,8 | 4,5 |  |  |  |  |  |  |
-| + sans enfant de moins de 3 ans | 6,3 | 4,9 |  |  |  |  |  |  |
+| avec enfant(s) de moins de 3 ans | 5,8 | 4,5 |  |  |  |  |  |  |
+| sans enfant de moins de 3 ans | 6,3 | 4,9 |  |  |  |  |  |  |
 | Couple sans enfant | 6,1 | 4,7 |  |  |  |  |  |  |
 | Couple avec enfant(s) | 5,7 | 4,2 |  |  |  |  |  |  |
-| + avec enfant(s) de moins de 3 ans | 5,0 | 3,5 |  |  |  |  |  |  |
-| + sans enfant de moins de 3 ans | 5,9 | 4,4 |  |  |  |  |  |  |
+| avec enfant(s) de moins de 3 ans | 5,0 | 3,5 |  |  |  |  |  |  |
+| sans enfant de moins de 3 ans | 5,9 | 4,4 |  |  |  |  |  |  |
 | Non-bénéficiaire de la prime d’activité | 6,4 | 5,0 | 4,8 | 3,9 | 7,9 | 7,2 | 6,9 | 5,9 |
 | Bénéficiaire de la prime d’activité | 5,5 | 3,8 | 4,3 | 2,9 | 8,2 | 7,5 | 6,0 | 4,4 |
 <!-- /tableau -->
@@ -9130,9 +9130,9 @@ En %
 |  |  | Situation au 31 décembre 2022 › Prime d’activité seule › Non majorée | Situation au 31 décembre 2022 › Prime d’activité seule › Majorée | Situation au 31 décembre 2022 › Prime d’activité seule › Total | Situation au 31 décembre 2022 › Cumul de la prime d’activité avec un minimum social1 › PA + RSA | Situation au 31 décembre 2022 › Cumul de la prime d’activité avec un minimum social1 › PA + ASS | Situation au 31 décembre 2022 › Cumul de la prime d’activité avec un minimum social1 › PA + AAH | Situation au 31 décembre 2022 › Cumul de la prime d’activité avec un minimum social1 › PA + minimum social2 | Situation au 31 décembre 2022 › Ensemble des bénéficiaires de la prime d’activité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Présents dans la prime d’activité | 68,2 | 67,1 | 68,2 | 61,6 | 51,4 | 78,7 | 64,4 | 67,8 |
-|  | Prime d’activité seule, dont | 66,5 | 63,8 | 66,4 | 25,3 | 29,3 | 1,5 | 21,4 | 61,5 |
-| + | prime d’activité non majorée | 65,5 | 43,5 | 64,7 | 24,2 | 28,4 | 1,5 | 20,5 | 59,9 |
-| + | prime d’activité majorée | 1,0 | 20,3 | 1,7 | 1,0 | 0,8 | 0,0 | 0,9 | 1,6 |
+|  | Prime d’activité seule, dont prime d’activité non majorée | 66,5 | 63,8 | 66,4 | 25,3 | 29,3 | 1,5 | 21,4 | 61,5 |
+| + |  | 65,5 | 43,5 | 64,7 | 24,2 | 28,4 | 1,5 | 20,5 | 59,9 |
+|  | prime d’activité majorée | 1,0 | 20,3 | 1,7 | 1,0 | 0,8 | 0,0 | 0,9 | 1,6 |
 |  | Prime d’activité + minimum social, dont | 1,8 | 3,2 | 1,8 | 36,3 | 22,0 | 77,2 | 43,0 | 6,3 |
 |  | RSA | 1,6 | 3,2 | 1,7 | 36,1 | 4,1 | 0,1 | 29,4 | 4,7 |
 |  | ASS | 0,0 | 0,0 | 0,0 | 0,1 | 17,6 | 0,0 | 0,5 | 0,1 |
@@ -9147,8 +9147,8 @@ En %
 | › | ASS | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | › | AAH | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 2,5 | 0,5 | 0,1 |
 | › | Indemnisés au titre du chômage sans bénéficier d’un minimum social | 5,5 | 6,2 | 5,5 | 4,1 | 3,6 | 0,3 | 3,5 | 5,3 |
-| › | Ni bénéficiaires d’un minimum social ni indemnisés au titre du chômage, dont | 24,5 | 22,2 | 24,4 | 10,0 | 13,7 | 2,2 | 8,8 | 22,7 |
-| + | décédés | 0,1 | 0,1 | 0,1 | 0,2 | 0,2 | 0,5 | 0,2 | 0,1 |
+| › | Ni bénéficiaires d’un minimum social ni indemnisés au titre du chômage, dont décédés | 24,5 | 22,2 | 24,4 | 10,0 | 13,7 | 2,2 | 8,8 | 22,7 |
+| + |  | 0,1 | 0,1 | 0,1 | 0,2 | 0,2 | 0,5 | 0,2 | 0,1 |
 <!-- /tableau -->
 
 PA : prime d’activité. 1. En plus du cumul avec la prime d’activité, les cumuls de minima sociaux sont peu fréquents mais possibles (voir fiche 06). Lorsqu’une personne perçoit, en plus de la prime d’activité, deux minima sociaux fin 2022, elle apparaît dans chacune des colonnes correspondant au cumul avec ces minima. Lorsqu’une personne perçoit deux minima fin 2023, pour les colonnes « PA + RSA », « PA + ASS » et « PA + AAH », elle n’apparaît que dans une ligne et est assignée en priorité vers le minimum qu’elle touchait fin 2022 (si elle perçoit toujours la prime d’activité, il s’agit des lignes de la partie « Présents dans la prime d’activité » ; sinon, il s’agit des lignes de la partie « Non-présents dans la prime d’activité »). En revanche, pour les autres colonnes du tableau, lorsqu’une personne perçoit deux minima fin 2023, elle apparaît dans deux lignes, parmi celles du RSA, de l’ASS et de l’AAH (si elle perçoit toujours la prime d’activité, il s’agit des lignes de la partie « Présents dans la prime d’activité » ; sinon, il s’agit des lignes de la partie « Non-présents dans la prime d’activité »). Cela explique que le pourcentage de présents dans la catégorie « Prime d’activité + minimum social » ne corresponde pas à la somme des lignes RSA, ASS et AAH associées. Il en est de même parmi les non-présents dans la prime d’activité, pour le pourcentage de présents dans la catégorie « Bénéficiaires d’un minimum social et non indemnisés au titre du chômage » ou « Indemnisés au titre du chômage et bénéficiaires d’un minimum social ». 2. Cette colonne correspond au cumul de la prime d’activité avec le RSA, l’ASS ou l’AAH. Note > Pour la prime d’activité et le RSA, les chiffres concernent l’ensemble des bénéficiaires : les allocataires mais aussi leur conjoint. Pour l’ASS et l’AAH, les chiffres ne concernent que les allocataires. Lecture > Parmi les bénéficiaires de la prime d’activité seule non majorée fin 2022, 65,5 % la perçoivent encore un an après et 31,8 % ne perçoivent plus la prime d’activité. Champ > France, bénéficiaires âgés de 16 à 58 ans au 31 décembre 2022. Source > DREES, ENIACRAMS.
@@ -9620,14 +9620,14 @@ En %
 | --- | --- | --- | --- | --- |
 | Université, dont | 480 600 | 40,1 | 41,8 | 37,5 |
 | IUT1 | 49 900 | 47,1 | 50,6 | 44,7 |
-| + filières d’ingénieurs | 7 400 | 33,7 | 32,2 | 34,4 |
-| + université hors IUT et filières d’ingénieurs | 423 300 | 39,6 | 41,4 | 36,6 |
-| CPGE2, dont | 22 500 | 28,3 | 28,6 | 28,0 |
-| + secteur public | 20 700 | 30,5 | 30,1 | 30,3 |
-| + secteur privé | 1 800 | 15,6 | 16,0 | 16,0 |
-| STS3 et assimilées, dont | 100 100 | 54,8 | 59,4 | 51,0 |
-| + secteur public | 81 000 | 58,2 | 63,3 | 54,1 |
-| + secteur privé | 19 100 | 43,9 | 47,7 | 40,3 |
+| filières d’ingénieurs | 7 400 | 33,7 | 32,2 | 34,4 |
+| université hors IUT et filières d’ingénieurs | 423 300 | 39,6 | 41,4 | 36,6 |
+| CPGE2, dont secteur public | 22 500 | 28,3 | 28,6 | 28,0 |
+| + | 20 700 | 30,5 | 30,1 | 30,3 |
+| secteur privé | 1 800 | 15,6 | 16,0 | 16,0 |
+| STS3 et assimilées, dont secteur public | 100 100 | 54,8 | 59,4 | 51,0 |
+| + | 81 000 | 58,2 | 63,3 | 54,1 |
+| secteur privé | 19 100 | 43,9 | 47,7 | 40,3 |
 | Formations d’ingénieurs hors université | 19 200 | 22,3 | 22,1 | 22,3 |
 | Écoles de commerce | 15 300 | 11,2 | 11,7 | 10,7 |
 | Grands établissements de type université | 6 500 | 23,9 | 25,6 | 21,2 |
@@ -9635,8 +9635,8 @@ En %
 | Autres écoles | 20 000 | 25,6 | 28,8 | 22,5 |
 | Scolarité à l’étranger4 | 4 000 | - | - | - |
 | Ensemble des cursus, dont (hors scolarité à l’étranger) | 679 000 | 37,2 | 39,3 | 34,1 |
-| + secteur public | 613 700 | 40,3 | 42,1 | 37,9 |
-| + secteur privé | 61 300 | 20,3 | 22,4 | 18,5 |
+| secteur public | 613 700 | 40,3 | 42,1 | 37,9 |
+| secteur privé | 61 300 | 20,3 | 22,4 | 18,5 |
 <!-- /tableau -->
 
 \1. Les IUT (instituts universitaires de technologie) préparent au DUT (diplôme universitaire de technologie), diplôme de niveau Bac+2, et au BUT (bachelor universitaire de technologie), diplôme de niveau Bac+3. 2. Les CPGE (classes préparatoires aux grandes écoles) préparent, en deux ans, les étudiants aux concours d’entrée dans les grandes écoles et les écoles d’ingénieur. 3. Les STS (sections de technicien supérieur) préparent essentiellement au BTS (brevet de technicien supérieur), diplôme de niveau Bac+2. 4. Il s’agit d’étudiants qui perçoivent une BCS en étant inscrits dans un établissement d’enseignement supérieur à l’étranger. 5. La part de boursiers correspond au nombre de boursiers rapporté à l’ensemble des étudiants dans des formations éligibles aux bourses sur critères sociaux (BCS). Note > Les effectifs de bénéficiaires d’une BCS sont au 15 mars 2024. Champ > France (hors Polynésie et Nouvelle-Calédonie), ensemble des étudiants dans des formations éligibles à une BCS du ministère chargé de l’Enseignement supérieur et de la Recherche (MESR). Source > MESR-SIES, Aglaé (extraction au 15 mars 2024).
@@ -10350,13 +10350,13 @@ Tableau 2  Caractéristiques des allocataires de l’ALF, de l’ALS et de l’
 | › 50 à 59 ans | 13 | 10 | 19 | 14 | 16 |
 | › 60 ans ou plus | 2 | 18 | 27 | 20 | 33 |
 | Situation familiale2 |  |  |  |  |  |
-| › Seul, dont | 62 | 94 | 77 | 81 | 49 |
-| + homme seul sans personne à charge1 | 0 | 44 | 22 | 27 | 18 |
-| + femme seule sans personne à charge1 | 0 | 50 | 29 | 33 | 22 |
-| + famille monoparentale avec enfant(s) ou personne(s) à charge1 | 62 | 0 | 27 | 21 | 9 |
-| › Couple, dont | 38 | 6 | 23 | 19 | 51 |
-| + sans personne à charge1 | 2 | 6 | 5 | 5 | 26 |
-| + avec personne(s) à charge1 | 36 | 0 | 18 | 13 | 24 |
+| › Seul, dont homme seul sans personne à charge1 | 62 | 94 | 77 | 81 | 49 |
+| + | 0 | 44 | 22 | 27 | 18 |
+| › femme seule sans personne à charge1 | 0 | 50 | 29 | 33 | 22 |
+| › famille monoparentale avec enfant(s) ou personne(s) à charge1 | 62 | 0 | 27 | 21 | 9 |
+| › Couple, dont sans personne à charge1 | 38 | 6 | 23 | 19 | 51 |
+| + | 2 | 6 | 5 | 5 | 26 |
+| › avec personne(s) à charge1 | 36 | 0 | 18 | 13 | 24 |
 | Statut vis-à-vis du logement3 |  |  |  |  |  |
 | › Locataire | 92 | 92 | 90 | 91 | 40 |
 | › Accédant à la propriété | 8 | 1 | 1 | 2 | 22 |

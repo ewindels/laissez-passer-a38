@@ -2970,7 +2970,7 @@ Les tableaux ci-après présentent (i) les ressources propres et les ressources 
 | Emprunts nets sur les marchés au titre des activités pour compte propre de l’AFD |  | 5 163 | 2 324 | 5 144 | 3 687 | 2 347 | 2 214 |
 |  | Émission sénior | 9 912 | 7 475 | 9 517 | 8 029 | 7 966 | 8 000 |
 |  | Remboursements | -4 415 | -5 151 | -4 373 | -4 092 | -5 469 | -5 786 |
-| + au titre du financement des facilités de prêts concessionnels du FMI | Émissions | 0 | 0 | 0 | 0 | 0 | 0 |
+| au titre du financement des facilités de prêts concessionnels du FMI | Émissions | 0 | 0 | 0 | 0 | 0 | 0 |
 |  | Remboursements | -334 | 0 | 0 | -250 | -150 | 0 |
 | Ressources propres |  | 160 | 84 | 192 | 290 | 260 | 216 |
 | Dividende réinvesti dans l’activité ou résultat mis en réserve |  | 160 | 84 | 192 | 290 | 260 |  |

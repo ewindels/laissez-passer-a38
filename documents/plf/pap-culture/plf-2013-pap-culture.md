@@ -4873,7 +4873,7 @@ Les crédits d’intervention déconcentrés en fonctionnement sont consacrés a
 | Orchestres permanents | 21.200.841 | 19 | 127.000 | 2.445.000 | 1.128.459 |
 | Opéras en région | 28.707.013 | 13 | 319.500 | 6.043.977 | 2.194.259 |
 | Centres de développement chorégraphique | 2.172.844 | 11 | 33.563 | 371.000 | 166.441 |
-| + total Labels et Réseaux | 191.294.731 | 296 | 7.500 | 6.043.977 | 738.654 |
+| total Labels et Réseaux | 191.294.731 | 296 | 7.500 | 6.043.977 | 738.654 |
 | Scènes conventionnées | 10.698.382 | 113 | 10.000 | 590.000 | 87.161 |
 | Lieux de fabrication arts de la rue | 1.501.341 | 16 | 5.500 | 826.000 | 93.656 |
 | Structures non labellisées de création et de diffusion théâtre | 10.910.613 | 81 | 4.870 | 1.795.000 | 134.323 |
@@ -4882,12 +4882,12 @@ Les crédits d’intervention déconcentrés en fonctionnement sont consacrés a
 | Structures non labellisées de création et de diffusion pluridisciplinaires | 3.710.554 | 48 | 5.500 | 850.000 | 103.725 |
 | Total aides aux lieux hors réseaux et labels | 35.508.967 | 357 | 2.000 | 1.795.000 | 109.102 |
 | Equipes conventionnées théâtres et domaines connexes | 21.798.092 | 322 | 40.000 | 4.456.528 | 227.410 |
-| + ensembles musicaux et vocaux conventionnés | 8.723.325 | 80 | 10.000 | 1.082.000 | 106.042 |
-| + compagnies chorégraphiques conventionnées | 3.612.236 | 47 | 18.000 | 561.200 | 79.898 |
+| ensembles musicaux et vocaux conventionnés | 8.723.325 | 80 | 10.000 | 1.082.000 | 106.042 |
+| compagnies chorégraphiques conventionnées | 3.612.236 | 47 | 18.000 | 561.200 | 79.898 |
 | Total aides aux équipes conventionnées | 34.133.652 | 449 | 10.000 | 4.456.528 | 137.784 |
 | équipes théâtre et domaines connexes non conventionnées | 4.850.800 | 322 | 12.667 | 774.877 | 104.972 |
-| + ensembles musicaux et vocaux non conventionnés | 3.239.361 | 218 | 13.000 | 425.000 | 83.682 |
-| + compagnies chorégraphiques non conventionnées | 4.053.768 | 212 | 9.190 | 578.589 | 91.572 |
+| ensembles musicaux et vocaux non conventionnés | 3.239.361 | 218 | 13.000 | 425.000 | 83.682 |
+| compagnies chorégraphiques non conventionnées | 4.053.768 | 212 | 9.190 | 578.589 | 91.572 |
 | Total aides aux équipes non conventionnées | 12.143.929 | 752 | 9.190 | 774.877 | 93.409 |
 | Soutien aux festivals de théâtre et domaines connexes | 1.595.772 | 62 | 75.000 | 967.200 | 176.550 |
 | Soutien aux festivals musicaux | 4.069.984 | 106 | 1.500 | 399.000 | 49.064 |
@@ -5002,17 +5002,17 @@ Action 01 - Crédits centraux (hors opérateurs) et crédits déconcentrés – 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | <10% | <20% | <30% | <40% | <50% | <60% | <70% | <80% | <90% | <100% | Total |
 | › moins de 5 k€ | 26 | 10 | 8 | 3 | 2 | 2 | 0 | 0 | 1 | 11 | 63 |
-| + entre 5 et 10 k€ | 23 | 23 | 20 | 29 | 18 | 21 | 11 | 4 | 2 | 106 | 257 |
-| + entre 10 et 15 k€ | 24 | 21 | 31 | 14 | 18 | 16 | 5 | 3 | 2 | 111 | 245 |
-| + entre 15 et 20 k€ | 12 | 17 | 16 | 23 | 14 | 14 | 5 | 1 | 1 | 65 | 168 |
+| › entre 5 et 10 k€ | 23 | 23 | 20 | 29 | 18 | 21 | 11 | 4 | 2 | 106 | 257 |
+| › entre 10 et 15 k€ | 24 | 21 | 31 | 14 | 18 | 16 | 5 | 3 | 2 | 111 | 245 |
+| › entre 15 et 20 k€ | 12 | 17 | 16 | 23 | 14 | 14 | 5 | 1 | 1 | 65 | 168 |
 | › entre 20 et 30 k€ | 20 | 34 | 14 | 26 | 23 | 21 | 17 | 12 | 2 | 56 | 225 |
-| + entre 30 et 40 € | 22 | 16 | 11 | 13 | 8 | 11 | 4 | 4 | 1 | 27 | 117 |
-| + entre 40 et 80 k€ | 50 | 43 | 44 | 46 | 47 | 47 | 39 | 13 | 14 | 120 | 463 |
-| + entre 80 et 100 k€ | 8 | 15 | 6 | 20 | 11 | 13 | 11 | 10 | 3 | 15 | 112 |
+| › entre 30 et 40 € | 22 | 16 | 11 | 13 | 8 | 11 | 4 | 4 | 1 | 27 | 117 |
+| › entre 40 et 80 k€ | 50 | 43 | 44 | 46 | 47 | 47 | 39 | 13 | 14 | 120 | 463 |
+| › entre 80 et 100 k€ | 8 | 15 | 6 | 20 | 11 | 13 | 11 | 10 | 3 | 15 | 112 |
 | › entre 100 et 300 k€ | 15 | 36 | 41 | 38 | 31 | 16 | 14 | 6 | 3 | 38 | 238 |
-| + entre 300 et 600 k€ | 1 | 5 | 23 | 22 | 14 | 13 | 4 | 5 | 0 | 13 | 100 |
-| + entre 600 et 1 000 k€ | 0 | 3 | 7 | 11 | 8 | 8 | 5 | 0 | 1 | 8 | 51 |
-| + plus de 1 000 k€ | 2 | 8 | 9 | 11 | 14 | 14 | 9 | 4 | 2 | 11 | 84 |
+| › entre 300 et 600 k€ | 1 | 5 | 23 | 22 | 14 | 13 | 4 | 5 | 0 | 13 | 100 |
+| › entre 600 et 1 000 k€ | 0 | 3 | 7 | 11 | 8 | 8 | 5 | 0 | 1 | 8 | 51 |
+| › plus de 1 000 k€ | 2 | 8 | 9 | 11 | 14 | 14 | 9 | 4 | 2 | 11 | 84 |
 | Total | 203 | 231 | 230 | 256 | 208 | 196 | 124 | 62 | 32 | 581 | 2123 |
 <!-- /tableau -->
 

@@ -4389,9 +4389,9 @@ MESURES CATÉGORIELLES
 | Effets extension année pleine mesures 2012 ou années précédentes |  |  |  |  |  | 2 350 000 | 4 700 000 |
 | › Réforme indemnitaire des catégories B et C | 3 623 | B et C | Contrôleurs et adjoints administratifs de l’INSEE | 07-2012 | 06 | 2 350 000 | 4 700 000 |
 | Mesures statutaires |  |  |  |  |  | 362 420 | 362 420 |
-| + autres mesures statutaires |  |  |  | 01-2013 | 12 | 362 420 | 362 420 |
+| autres mesures statutaires |  |  |  | 01-2013 | 12 | 362 420 | 362 420 |
 | Mesures indemnitaires |  |  |  |  |  | 103 300 | 103 300 |
-| + autres mesures indemnitaires |  |  |  | 01/2013 | 12 | 103 300 | 103 300 |
+| autres mesures indemnitaires |  |  |  | 01/2013 | 12 | 103 300 | 103 300 |
 | Total |  |  |  |  |  | 2 815 720 | 5 165 720 |
 <!-- /tableau -->
 
@@ -5687,11 +5687,11 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effets extension année pleine mesures 2012 ou années précédentes |  |  |  |  |  | 39 032 | 39 032 |
-| + reclassements |  | B et C |  | 01-2013 | 12 | 39 032 | 39 032 |
+| reclassements |  | B et C |  | 01-2013 | 12 | 39 032 | 39 032 |
 | Mesures statutaires |  |  |  |  |  | 99 520 | 99 520 |
-| + mesures statutaires |  | A,B,C |  | 01-2013 | 12 | 99 520 | 99 520 |
+| mesures statutaires |  | A,B,C |  | 01-2013 | 12 | 99 520 | 99 520 |
 | Mesures indemnitaires |  |  |  |  |  | 91 558 | 91 558 |
-| + mesures indemnitaires |  |  |  | 01-2013 | 12 | 91 558 | 91 558 |
+| mesures indemnitaires |  |  |  | 01-2013 | 12 | 91 558 | 91 558 |
 | Total |  |  |  |  |  | 230 110 | 230 110 |
 <!-- /tableau -->
 

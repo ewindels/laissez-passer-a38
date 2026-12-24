@@ -4018,7 +4018,7 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter régions, dans l
 | a. Nombre d'opérations : |  |  |  |  |  |
 | vérifications générales 1 | 1909 | 12754 | 3639 | 2704 | 1349 |
 | dont vérifications-diagnostics arrêtées 1bis | 134 | 1502 | 258 | 223 | 0 |
-| + vérifications simples et ponctuelles 2 | 441 | 1601 | 1007 | 630 | 403 |
+| vérifications simples et ponctuelles 2 | 441 | 1601 | 1007 | 630 | 403 |
 | Total 3 | 2350 | 14355 | 4646 | 3334 | 1752 |
 | b. Résultats : |  |  |  |  |  |
 | 1 Droits simples rappelés : |  |  |  |  |  |
@@ -4031,7 +4031,7 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter régions, dans l
 | Droits d'enregistrement 9 | 3 | 24 | 5 | 2 | 76 |
 | Total des droits simples 10 | 164 | 1 566 | 314 | 217 | 2 886 |
 | 2 Pénalités appliquées (tous impôts) II. Examen contradictoire de l'ensemble de la situation fiscale personnelle (ESFP) 11 | 56 | 901 | 79 | 77 | 1 638 |
-| + a. Nombre d'opérations 12 | 214 | 1607 | 225 | 269 | 425 |
+| a. Nombre d'opérations 12 | 214 | 1607 | 225 | 269 | 425 |
 | b. Résultats : |  |  |  |  |  |
 | 1 Droits simples rappelés 13 | 20 | 129 | 12 | 18 | 134 |
 | 2 Pénalités appliquées (tous impôts) 14 | 11 | 63 | 7 | 8 | 68 |

@@ -10675,21 +10675,21 @@ Autorisations d'engagement et crédits de paiement (en €)
 | Niveau | Description | Prévisions de crédits 2018 › AE HTF | Prévisions de crédits 2018 › AE affectées sur TF | Prévisions de crédits 2018 › Total AE | Prévisions de crédits 2018 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Achat public | 2 825 679 |  | 2 825 679 | 2 220 338 | - | - | ND |
-| ACT | Archives, bibliothèques, |  |  | 7 991 705 | 5 432 587 |  |  | ND |
-| + | documentation, musées | 7 991 705 |  |  |  | - | - |  |
+| ACT | Archives, bibliothèques, documentation, musées |  |  | 7 991 705 | 5 432 587 |  |  | ND |
+| + |  | 7 991 705 |  |  |  | - | - |  |
 | ACT | Contrôle-exportations | 2 237 266 |  | 2 237 266 | 4 689 570 | - | - | ND |
 | ACT | Décisionnel | 4 671 871 |  | 4 671 871 | 3 993 642 | - | - | ND |
 | ACT | Entraînement des forces | 270 544 |  | 270 544 | 270 544 | - | - | ND |
 | ACT | Finances | 1 828 714 |  | 1 828 714 | 1 739 902 | - | - | ND |
 | ACT | Gestion des SI | 846 923 |  | 846 923 | 846 853 | - | - | ND |
-| ACT | Gisement de données |  |  | 951 103 | 765 847 |  |  | ND |
-| + | transverses | 951 103 |  |  |  | - | - |  |
-| ACT | Information et |  |  | 416 212 | 522 908 |  |  | ND |
-| + | communication | 416 212 |  |  |  | - | - |  |
+| ACT | Gisement de données transverses |  |  | 951 103 | 765 847 |  |  | ND |
+| + |  | 951 103 |  |  |  | - | - |  |
+| ACT | Information et communication |  |  | 416 212 | 522 908 |  |  | ND |
+| + |  | 416 212 |  |  |  | - | - |  |
 | ACT | Juridique | 86 593 |  | 86 593 | 84 009 | - | - | ND |
 | ACT | Logistique | 19 532 590 |  | 19 532 590 | 16 277 936 | - | - | ND |
-| ACT | Prestations et |  |  | 3 683 925 | 3 580 950 |  |  | ND |
-| + | équipements | 3 683 925 |  |  |  | - | - |  |
+| ACT | Prestations et équipements |  |  | 3 683 925 | 3 580 950 |  |  | ND |
+| + |  | 3 683 925 |  |  |  | - | - |  |
 | ACT | Projet source solde | - | 19 300 000 | 19 300 000 | 21 260 000 | - | - | ND |
 | ACT | Acquisition Matériels |  |  | 208 000 | 849 334 |  |  | ND |
 |  | Serveurs et Stockage | 208 000 |  |  |  | - | - |  |

@@ -950,11 +950,11 @@ En Md€
 | --- | --- | --- | --- | --- | --- | --- |
 | Tous régimes |  |  |  |  |  |  |
 | › produits nets | 141,8 | 146,4 | 159,3 | 160,1 | 13% | 13,9 |
-| + charges nettes | 149,9 | 153,4 | 165,2 | 166,0 | 11% | 12,7 |
+| › charges nettes | 149,9 | 153,4 | 165,2 | 166,0 | 11% | 12,7 |
 | › Résultat | -8,1 | -7 | -5,9 | -5,9 | -27% | 1,3 |
 | Régime général |  |  |  |  |  |  |
 | › produits nets | 121,0 | 125,8 | 136,7 | 137,5 | 14% | 11,7 |
-| + charges nettes | 129,0 | 131,9 | 142,7 | 143,4 | 11% | 11,5 |
+| › charges nettes | 129,0 | 131,9 | 142,7 | 143,4 | 11% | 11,5 |
 | › Résultat | -8,0 | -6,1 | -6,1 | -5,9 | -26% | 0,2 |
 <!-- /tableau -->
 
@@ -1024,11 +1024,11 @@ En Md€
 | --- | --- | --- | --- | --- | --- | --- |
 | Tous régimes |  |  |  |  |  |  |
 | › produits nets | 10,4 | 11 | 11,1 | 11,2 | 8% | 0,2 |
-| + charges nettes | 10,8 | 11,1 | 11,1 | 11,3 | 5% | 0,2 |
+| › charges nettes | 10,8 | 11,1 | 11,1 | 11,3 | 5% | 0,2 |
 | › Résultat | -0,4 | -0,1 | 0 | -0,1 | -82% | -0,1 |
 | Régime général |  |  |  |  |  |  |
 | › produits nets | 9,0 | 9,7 | 9,8 | 9,8 | 9% | 0,1 |
-| + charges nettes | 9,4 | 9,9 | 9,8 | 9,9 | 5% | 0,0 |
+| › charges nettes | 9,4 | 9,9 | 9,8 | 9,9 | 5% | 0,0 |
 | › Résultat | -0,4 | -0,2 | 0 | -0,1 | -85% | 0,1 |
 <!-- /tableau -->
 
@@ -1057,11 +1057,11 @@ En Md€
 | --- | --- | --- | --- | --- | --- | --- |
 | Tous régimes |  |  |  |  |  |  |
 | › produits nets | 154,8 | 159,1 | 161 | 162,2 | 5% | 2,5 |
-| + charges nettes | 156,4 | 161 | 162,7 | 163,2 | 4% | 1,7 |
+| › charges nettes | 156,4 | 161 | 162,7 | 163,2 | 4% | 1,7 |
 | › Résultat | -1,6 | -1,8 | -1,6 | -1,0 | -36% | 0,7 |
 | Régime général |  |  |  |  |  |  |
 | › produits nets | 78,8 | 81,6 | 82,4 | 83,0 | 5% | 1,4 |
-| + charges nettes | 80,7 | 83,1 | 84,7 | 84,9 | 5% | 1,8 |
+| › charges nettes | 80,7 | 83,1 | 84,7 | 84,9 | 5% | 1,8 |
 | › Résultat | -1,9 | -1,4 | -2,4 | -1,9 | -2% | -0,5 |
 <!-- /tableau -->
 
@@ -1148,11 +1148,11 @@ En Md€
 | --- | --- | --- | --- | --- | --- | --- |
 | Tous régimes |  |  |  |  |  |  |
 | › produits nets | 50,5 | 52,2 | 52,5 | 52,9 | 5% | 1,0 |
-| + charges nettes | 51,7 | 53,3 | 53,6 | 53,7 | 4% | 0,7 |
+| › charges nettes | 51,7 | 53,3 | 53,6 | 53,7 | 4% | 0,7 |
 | › Résultat | -1,2 | -1,1 | -1,2 | -0,8 | -34% | 0,3 |
 | Régime général |  |  |  |  |  |  |
 | › produits nets | 50,0 | 51,6 | 52 | 52,5 | 5% | 0,9 |
-| + charges nettes | 51,4 | 52,8 | 53,3 | 53,4 | 4% | 0,6 |
+| › charges nettes | 51,4 | 52,8 | 53,3 | 53,4 | 4% | 0,6 |
 | › Résultat | -1,3 | -1,2 | -1,3 | -0,9 | -31% | 0,3 |
 <!-- /tableau -->
 
@@ -1188,26 +1188,25 @@ En Md€
 |  | 2005 | 2006 | Evolution |
 | --- | --- | --- | --- |
 | Prestations légales | 35,8 | 37,4 | 4,5% |
-| dont |  |  |  |
-| + allocations familiales | 12,0 | 12,1 | 1,4% |
-| + complément familial | 1,6 | 1,6 | 0,1% |
+| dont allocations familiales | 12,0 | 12,1 | 1,4% |
+| complément familial | 1,6 | 1,6 | 0,1% |
 | allocation pour jeune enfant | 1 | 0,3 | -70,8% |
 | APE, AFEAMA, AGED | 3,3 | 1,3 | -59,3% |
 | PAJE | 5,2 | 8,8 | 68,6% |
-| + monoparentalité | 2,0 | 2,2 | 6,0% |
-| + allocation de rentrée scolaire | 1,4 | 1,4 | -2,8% |
-| + logement | 3,5 | 3,6 | 3,4% |
+| monoparentalité | 2,0 | 2,2 | 6,0% |
+| allocation de rentrée scolaire | 1,4 | 1,4 | -2,8% |
+| logement | 3,5 | 3,6 | 3,4% |
 | handicapés | 5,5 | 5,8 | 4,9% |
-| + frais de tutelle et autres | 0,2 | 0,2 | 5,4% |
+| frais de tutelle et autres | 0,2 | 0,2 | 5,4% |
 | Prestations extra-légales (action sociale) | 3,3 | 3,3 | 0,4% |
 | Transferts versés | 10,2 | 10,6 | 3,7% |
 | dont |  |  |  |
 | AVPF | 4,2 | 4,2 | -0,3% |
-| + majoration pour enfant (FSV) | 2,1 | 2,2 | 4,7% |
-| + congé paternité | 0,2 | 0,3 | 23,5% |
-| + financement FNH-FNAL | 3,5 | 3,7 | 7,3% |
+| majoration pour enfant (FSV) | 2,1 | 2,2 | 4,7% |
+| congé paternité | 0,2 | 0,3 | 23,5% |
+| financement FNH-FNAL | 3,5 | 3,7 | 7,3% |
 | autres transferts versés | 0,2 | 0,2 | -2,8% |
-| + charges de personnel et autres charges de gestion courante | 2,2 | 2,3 | 0,9% |
+| charges de personnel et autres charges de gestion courante | 2,2 | 2,3 | 0,9% |
 | Charges totales | 52,3 | 54,4 | 4,0% |
 <!-- /tableau -->
 
@@ -1921,13 +1920,13 @@ En M€
 | -Privatisations | - | - | - |
 | -Parts de caisses d’épargne | - | - | - |
 | -Licences UMTS | - | - | - |
-| › - | - | 0,1 | 2,8 |
-| + salariale et consignations prescrites) Autres (contribution sur l’épargne | 0,5 | 3,2 | 5,3 |
-| + (1) Abondements cumulés | 17 891,9 | 19 421,2 | 20 966,5 |
+| › -salariale et consignations prescrites) Autres (contribution sur l’épargne | - | 0,1 | 2,8 |
+| + | 0,5 | 3,2 | 5,3 |
+| › (1) Abondements cumulés | 17 891,9 | 19 421,2 | 20 966,5 |
 | › Résultat de l’exercice (produits financiers nets) | 383,6 | 725,8 | 2 133,3 |
-| + (2) Résultats cumulés (réserves) | 1 054,1 | 1 779,9 | 3 913,2 |
-| + (3) Plus-values financières latentes | 310,6 | 2 050,0 | 2 586,0 |
-| + (4)=(1)+(2)+(3) Capitaux propres | 19 256,6 | 23 251,2 | 27 465,7 |
+| › (2) Résultats cumulés (réserves) | 1 054,1 | 1 779,9 | 3 913,2 |
+| › (3) Plus-values financières latentes | 310,6 | 2 050,0 | 2 586,0 |
+| › (4)=(1)+(2)+(3) Capitaux propres | 19 256,6 | 23 251,2 | 27 465,7 |
 <!-- /tableau -->
 
 *Ce tableau présenté selon les normes comptables est légèrement différent de celui de l’an dernier : il distingue les ressources qui abondent le fonds du résultat des placements (produits financiers). Par ailleurs, la partie de la soulte IEG de 3 Md€ que gère le FRR pour le compte de la CNAVTS n’est pas comprise dans ce tableau dans la mesure où elle est sans incidence sur son financement. Source Comptes du FRR

@@ -1252,38 +1252,38 @@ AUTORISATIONS D'ENGAGEMENT (AE)
 | --- | --- | --- | --- | --- | --- |
 | Action 01 : Coordination du travail gouvernemental sous action : Cabinet du Premier ministre et ministres rattachés | 31,185000 | 8,990000 | - | 9,810000 | 49,985000 |
 | + | 17,212000 | 3,030000 | - | - | 20,242000 |
-| + sous action : Secrétariat général du Gouvernement sous action : Service d'information du Gouvernement | 5,496000 | - | - | 9,810000 | 15,306000 |
+| sous action : Secrétariat général du Gouvernement sous action : Service d'information du Gouvernement | 5,496000 | - | - | 9,810000 | 15,306000 |
 | + | 5,635000 | 5,960000 | - | - | 11,595000 |
 | sous action : Commissions rattachées aux services centraux | 2,842000 | - | - | - | 2,842000 |
 | Action 02 : Coordination de la sécurité et de la défense sous action : Secrétariat général à la défense nationale | 26,164306 | 73,858754 | 56,540000 | - | 156,563060 |
 | + | 26,164306 | 28,458754 | 56,540000 | - | 111,163060 |
-| + sous action : GIC + DGSE (fonds spéciaux) | - | 45,400000 | - | - | 45,400000 |
+| sous action : GIC + DGSE (fonds spéciaux) | - | 45,400000 | - | - | 45,400000 |
 | Action 03 : Coordination de la politique européenne (SGAE) | 10,790000 | 2,528125 | - | - | 13,318125 |
-| + sous action : Secrétariat général des affaires européennes | 10,790000 | 2,528125 |  |  | 13,318125 |
+| sous action : Secrétariat général des affaires européennes | 10,790000 | 2,528125 |  |  | 13,318125 |
 | Action 04 : Coordination sectorielle sous action : Direction générale de l'administration et de la fonction publique | 16,180000 | - | - | 3,000000 | 19,180000 |
 | + | 9,679000 | - | - | - | 9,679000 |
 | Réserve interministérielle (administrateurs civils) | 1,075000 | - | - | - | 1,075000 |
-| + sous action : Direction du développement des médias | 5,426000 | - | - | 3,000000 | 8,426000 |
+| sous action : Direction du développement des médias | 5,426000 | - | - | 3,000000 | 8,426000 |
 | Action 06 : Instances indépendantes sous action : Commission nationale consultative des Droits de l'Homme | 1,089000 | 0,682000 | - | - | 1,771000 |
 | + | 0,281000 | - | - | - | 0,281000 |
-| + sous action : Commission d'accès aux documents administratifs sous action : Comité consultatif national d'éthique | 0,599000 | - | - | - | 0,599000 |
+| sous action : Commission d'accès aux documents administratifs sous action : Comité consultatif national d'éthique | 0,599000 | - | - | - | 0,599000 |
 | + | 0,209000 | 0,657000 | - | - | 0,866000 |
 | sous action : Commission de vérification des fonds spéciaux | - | 0,025000 | - | - | 0,025000 |
 | Action 07 : Médiateur de la République sous action : Médiateur de la République | 5,590000 | 5,199000 | 0,255500 | - | 11,044500 |
 | + | 5,590000 | 5,199000 | 0,255500 | - | 11,044500 |
 | Action 08 : Défense et protection des libertés sous action : Commission nationale de contrôle des interceptions de sécurité | 1,010000 | 0,513000 | - | - | 1,523000 |
 | + | 0,489000 | 0,082000 | - | - | 0,571000 |
-| + sous action : Commission consultative du secret de la défense nationale sous action : Commission nationale de déontologie de la sécurité | 0,130000 | 0,070000 | - | - | 0,200000 |
+| sous action : Commission consultative du secret de la défense nationale sous action : Commission nationale de déontologie de la sécurité | 0,130000 | 0,070000 | - | - | 0,200000 |
 | + | 0,391000 | 0,361000 | - | - | 0,752000 |
 | Action 09 : Conseil supérieur de l'audiovisuel sous action : Conseil supérieur de l'audiovisuel | 18,730000 | 15,870000 | 0,030000 | - | 34,630000 |
 | + | 18,730000 | 15,870000 | 0,030000 | - | 34,630000 |
 | Action 10 : Soutien sous action : Direction des services administratifs et financiers | 32,470674 | 37,258377 | 8,820000 | - | 78,549051 |
 | + | 27,796674 | 37,258377 | 8,820000 | - | 73,875051 |
-| + sous action : Secrétariats généraux aux affaires régionales | 4,674000 | - | - | - | 4,674000 |
-| Action 11 : Stratégie et prospective sous action : Secrétariat d’Etat auprès du Premier ministre, chargé de la | 14,150000 | 10,303157 | - | 5,140000 | 29,593157 |
-| + Prospective et de l’Evaluation des politiques publiques sous actions : Centre d'analyse stratégique et organismes associés | 0,750000 | 3,000000 | - | - | 3,750000 |
+| sous action : Secrétariats généraux aux affaires régionales | 4,674000 | - | - | - | 4,674000 |
+| Action 11 : Stratégie et prospective sous action : Secrétariat d’Etat auprès du Premier ministre, chargé de la Prospective et de l’Evaluation des politiques publiques sous actions : Centre d'analyse stratégique et organismes associés | 14,150000 | 10,303157 | - | 5,140000 | 29,593157 |
+| + | 0,750000 | 3,000000 | - | - | 3,750000 |
 | + | 13,400000 | 7,303157 | - | 3,410000 | 24,113157 |
-| + sous action : IFRI - IRIS | - | - | - | 1,730000 | 1,730000 |
+| sous action : IFRI - IRIS | - | - | - | 1,730000 | 1,730000 |
 | Action 12 : HALDE | 5,200000 | 6,400000 | - | - | 11,600000 |
 | Action 13 : Ordre de la Légion d'honneur | - | 22,870000 | - | - | 22,870000 |
 | Action 14 : Ordre de la Libération | - | 0,869000 | - | - | 0,869000 |
@@ -1303,38 +1303,38 @@ CREDITS DE PAIEMENT (CP)
 | --- | --- | --- | --- | --- | --- |
 | Action 01 : Coordination du travail gouvernemental sous action : Cabinet du Premier ministre et ministres rattachés | 31,185000 | 8,990000 | - | 9,810000 | 49,985000 |
 | + | 17,212000 | 3,030000 | - | - | 20,242000 |
-| + sous action : Secrétariat général du Gouvernement sous action : Service d'information du Gouvernement | 5,496000 | - | - | 9,810000 | 15,306000 |
+| sous action : Secrétariat général du Gouvernement sous action : Service d'information du Gouvernement | 5,496000 | - | - | 9,810000 | 15,306000 |
 | + | 5,635000 | 5,960000 | - | - | 11,595000 |
 | sous action : Commissions rattachées aux services centraux | 2,842000 | - | - | - | 2,842000 |
 | Action 02 : Coordination de la sécurité et de la défense sous action : Secrétariat général à la défense nationale | 26,164306 | 73,178754 | 34,220000 | - | 133,563060 |
 | + | 26,164306 | 27,778754 | 34,220000 | - | 88,163060 |
-| + sous action : GIC + DGSE (fonds spéciaux) | - | 45,400000 | - | - | 45,400000 |
+| sous action : GIC + DGSE (fonds spéciaux) | - | 45,400000 | - | - | 45,400000 |
 | Action 03 : Coordination de la politique européenne (SGAE) | 10,790000 | 2,468125 | - | - | 13,258125 |
-| + sous action : Secrétariat général des affaires européennes | 10,790000 | 2,468125 |  |  | 13,258125 |
+| sous action : Secrétariat général des affaires européennes | 10,790000 | 2,468125 |  |  | 13,258125 |
 | Action 04 : Coordination sectorielle sous action : Direction générale de l'administration et de la fonction publique | 16,180000 | - | - | 3,000000 | 19,180000 |
 | + | 9,679000 | - | - | - | 9,679000 |
 | Réserve interministérielle (administrateurs civils) | 1,075000 | - | - | - | 1,075000 |
-| + sous action : Direction du développement des médias | 5,426000 | - | - | 3,000000 | 8,426000 |
+| sous action : Direction du développement des médias | 5,426000 | - | - | 3,000000 | 8,426000 |
 | Action 06 : Instances indépendantes sous action : Commission nationale consultative des Droits de l'Homme | 1,089000 | 0,682000 | - | - | 1,771000 |
 | + | 0,281000 | - | - | - | 0,281000 |
-| + sous action : Commission d'accès aux documents administratifs sous action : Comité consultatif national d'éthique | 0,599000 | - | - | - | 0,599000 |
+| sous action : Commission d'accès aux documents administratifs sous action : Comité consultatif national d'éthique | 0,599000 | - | - | - | 0,599000 |
 | + | 0,209000 | 0,657000 | - | - | 0,866000 |
 | sous action : Commission de vérification des fonds spéciaux | - | 0,025000 | - | - | 0,025000 |
 | Action 07 : Médiateur de la République sous action : Médiateur de la République | 5,590000 | 5,199000 | 0,255500 | - | 11,044500 |
 | + | 5,590000 | 5,199000 | 0,255500 | - | 11,044500 |
 | Action 08 : Défense et protection des libertés sous action : Commission nationale de contrôle des interceptions de sécurité | 1,010000 | 0,513000 | - | - | 1,523000 |
 | + | 0,489000 | 0,082000 | - | - | 0,571000 |
-| + sous action : Commission consultative du secret de la défense nationale sous action : Commission nationale de déontologie de la sécurité | 0,130000 | 0,070000 | - | - | 0,200000 |
+| sous action : Commission consultative du secret de la défense nationale sous action : Commission nationale de déontologie de la sécurité | 0,130000 | 0,070000 | - | - | 0,200000 |
 | + | 0,391000 | 0,361000 | - | - | 0,752000 |
 | Action 09 : Conseil supérieur de l'audiovisuel sous action : Conseil supérieur de l'audiovisuel | 18,730000 | 15,870000 | 0,030000 | - | 34,630000 |
 | + | 18,730000 | 15,870000 | 0,030000 | - | 34,630000 |
 | Action 10 : Soutien sous action : Direction des services administratifs et financiers | 32,470674 | 38,814163 | 7,264214 | - | 78,549051 |
 | + | 27,796674 | 38,814163 | 7,264214 | - | 73,875051 |
-| + sous action : Secrétariats généraux aux affaires régionales | 4,674000 | - | - | - | 4,674000 |
-| Action 11 : Stratégie et prospective sous action : Secrétariat d’Etat auprès du Premier ministre, chargé de la | 14,150000 | 10,303157 | - | 5,140000 | 29,593157 |
-| + Prospective et de l’Evaluation des politiques publiques sous actions : Centre d'analyse stratégique et organismes associés | 0,750000 | 3,000000 | - | - | 3,750000 |
+| sous action : Secrétariats généraux aux affaires régionales | 4,674000 | - | - | - | 4,674000 |
+| Action 11 : Stratégie et prospective sous action : Secrétariat d’Etat auprès du Premier ministre, chargé de la Prospective et de l’Evaluation des politiques publiques sous actions : Centre d'analyse stratégique et organismes associés | 14,150000 | 10,303157 | - | 5,140000 | 29,593157 |
+| + | 0,750000 | 3,000000 | - | - | 3,750000 |
 | + | 13,400000 | 7,303157 | - | 3,410000 | 24,113157 |
-| + sous action : IFRI - IRIS | - | - | - | 1,730000 | 1,730000 |
+| sous action : IFRI - IRIS | - | - | - | 1,730000 | 1,730000 |
 | Action 12 : HALDE | 5,200000 | 6,400000 | - | - | 11,600000 |
 | Action 13 : Ordre de la Légion d'honneur | - | 22,670000 | - | - | 22,670000 |
 | Action 14 : Ordre de la Libération | - | 0,869000 | - | - | 0,869000 |
@@ -1924,12 +1924,12 @@ Les services soutenus par la direction des services administratifs et financiers
 |  | AE 2008 | CP 2008 |
 | --- | --- | --- |
 | fournitures de bureau | 370 000 | 377 000 |
-| + autres fournitures | 300 000 | 300 000 |
-| + travaux d'impression | 350 000 | 350 000 |
-| + frais de correspondance | 650 000 | 650 000 |
+| autres fournitures | 300 000 | 300 000 |
+| travaux d'impression | 350 000 | 350 000 |
+| frais de correspondance | 650 000 | 650 000 |
 | location de matériel et de mobilier | 400 000 | 1 272 500 |
-| + abonnement et documentation | 1 020 000 | 1 020 000 |
-| + autres prestations de service | 850 000 | 850 000 |
+| abonnement et documentation | 1 020 000 | 1 020 000 |
+| autres prestations de service | 850 000 | 850 000 |
 | TOTAL | 3 940 000 | 4 819 500 |
 <!-- /tableau -->
 
@@ -1998,11 +1998,11 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 |  | AE | CP |
 | --- | --- | --- |
 | fournitures consommables informatiques | 470 000 | 473 000 |
-| + matériels informatiques et télécoms | 100 000 | 130 000 |
-| + logiciels | 240 000 | 270 000 |
-| + coûts des réseaux | 215 000 | 187 000 |
+| matériels informatiques et télécoms | 100 000 | 130 000 |
+| logiciels | 240 000 | 270 000 |
+| coûts des réseaux | 215 000 | 187 000 |
 | maintenance des matériels informatiques | 475 000 | 425 000 |
-| + prestations de services | 850 000 | 970 000 |
+| prestations de services | 850 000 | 970 000 |
 | Sous-total informatique | 2 350 000 | 2 455 000 |
 | télécommunications | 1 650 000 | 1 545 000 |
 | TOTAL | 4 000 000 | 4 000 000 |

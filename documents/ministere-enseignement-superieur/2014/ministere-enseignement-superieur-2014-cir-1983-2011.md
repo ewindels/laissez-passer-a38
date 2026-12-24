@@ -763,15 +763,15 @@ dans leur assiette CIR, institutions et entreprises sans lien de dépendance
 | Effectif des › déclarants | Contractants | Nombre › 2005 | Nombre › 2011 | Evolution |
 | --- | --- | --- | --- | --- |
 | 1 à 249 | publics | 568 | 2 004 | 253% |
-| + | privés | 680 | 2 989 | 340% |
-| + 250 à 4 999 | publics | 255 | 576 | 126% |
-| + | privés | 331 | 782 | 136% |
+|  | privés | 680 | 2 989 | 340% |
+| 250 à 4 999 | publics | 255 | 576 | 126% |
+|  | privés | 331 | 782 | 136% |
 | › Plus de 5 000 | publics | 20 | 38 | 90% |
-| + | privés | 27 | 46 | 70% |
-| + Non renseigné* | publics | 46 | 177 | 285% |
-| + | privés | 55 | 289 | 425% |
+| › | privés | 27 | 46 | 70% |
+| › Non renseigné* | publics | 46 | 177 | 285% |
+| › | privés | 55 | 289 | 425% |
 | Total | publics | 889 | 2 795 | 214% |
-| + | privés | 1 093 | 4 106 | 276% |
+|  | privés | 1 093 | 4 106 | 276% |
 
 * En 2011, 346 déclarants CIR n’ont pas d’effectifs renseignés (tableau 2 chapitre 2). Source : Base GECIR février 2014, MESR-DGRI-C1 Toutes les entreprises, quelle que soit leur taille, contractent plus souvent des travaux de R&D avec des partenaires privés qu’avec des partenaires publics. Ces constations à partir des déclarations CIR correspondent aux observations plus générales sur l’externalisation de la R&D ou la coopération en matière de R&D : plus souvent pratiquées par les grandes entreprises et beaucoup plus souvent avec des partenaires d’autres entreprises qu’avec des institutions académiques. La part des entreprises externalisant vers le public apparaît plutôt élevée en comparaison des études sur la collaboration des entreprises en matière de R&D.
 <!-- /tableau -->

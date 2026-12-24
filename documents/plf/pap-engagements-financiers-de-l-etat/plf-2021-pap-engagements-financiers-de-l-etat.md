@@ -247,8 +247,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P
 <!-- tableau id=p010-t249 pages=10 -->
 | Programme ou type de dépense AE CP | 2020 › PLF | 2020 › LFI | 2020 › LFR | 2020 › LFI + LFR | 2021 › PLF |
 | --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État | 38 149 000 000 | 38 149 000 000 | -2 000 000 000 | 36 149 000 000 | 36 411 000 000 |
-| + (crédits évaluatifs) | 38 149 000 000 | 38 149 000 000 | -2 000 000 000 | 36 149 000 000 | 36 411 000 000 |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 38 149 000 000 | 38 149 000 000 | -2 000 000 000 | 36 149 000 000 | 36 411 000 000 |
+| + | 38 149 000 000 | 38 149 000 000 | -2 000 000 000 | 36 149 000 000 | 36 411 000 000 |
 | › Autres dépenses (Hors titre 2) | 38 149 000 000 | 38 149 000 000 | -2 000 000 000 | 36 149 000 000 | 36 411 000 000 |
 | + | 38 149 000 000 | 38 149 000 000 | -2 000 000 000 | 36 149 000 000 | 36 411 000 000 |
 | 114 – Appels en garantie de l'État (crédits évaluatifs) | 94 100 000 | 94 100 000 | 182 000 000 | 276 100 000 | 2 504 800 000 |
@@ -616,16 +616,16 @@ Deux indicateurs sont ainsi définis (qualité du système de contrôle ; suivi
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidents ou infractions au cadre général d'activité | Nombre d'occurrences | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notation externe du contrôle interne : Système de | Note entre 1 et | 2 | Non déterminé | 1 | 1 | 1 | 1 |
-| + contrôle des opérations et des procédures internes | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de contrôle des opérations et des procédures internes | Note entre 1 et | 2 | Non déterminé | 1 | 1 | 1 | 1 |
+| + | 4 |  |  |  |  |  |  |
 | Notation externe du contrôle interne : | Note entre 1 et | 1 | Non déterminé | 1 | 1 | 1 | 1 |
 | Organisation comptable et traitement de l’information | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système de | Note entre 1 et | 1 | Non déterminé | 1 | 1 | 1 | 1 |
-| + mesure des risques et des résultats | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système de | Note entre 1 et | 1 | Non déterminé | 1 | 1 | 1 | 1 |
-| + surveillance et de maîtrise des risques | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système de | Note entre 1 et | 1 | Non déterminé | 1 | 1 | 1 | 1 |
-| + documentation et d’information | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de mesure des risques et des résultats | Note entre 1 et | 1 | Non déterminé | 1 | 1 | 1 | 1 |
+| + | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de surveillance et de maîtrise des risques | Note entre 1 et | 1 | Non déterminé | 1 | 1 | 1 | 1 |
+| + | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de documentation et d’information | Note entre 1 et | 1 | Non déterminé | 1 | 1 | 1 | 1 |
+| + | 4 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->

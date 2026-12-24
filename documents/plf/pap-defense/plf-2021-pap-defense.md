@@ -9407,10 +9407,10 @@ TABLEAU DES FDC-ADP (EN €)
 
 | OS | Prévisions de crédits 2021 › AE | Prévisions de crédits 2021 › CP |
 | --- | --- | --- |
-| Fonctionnement |  | 2 425 000 |
-| + et activités spécifiques | 2 425 000 |  |
-| Infrastructure de |  | 20 156 667 |
-| + défense | 20 156 667 |  |
+| Fonctionnement et activités spécifiques |  | 2 425 000 |
+| + | 2 425 000 |  |
+| Infrastructure de défense |  | 20 156 667 |
+| + | 20 156 667 |  |
 | Total | 22 581 667 | 22 581 667 |
 <!-- /tableau -->
 
@@ -10595,20 +10595,20 @@ SYNTHÈSE ACTION 4
 
 | TBF1t › OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total |
 | --- | --- | --- | --- | --- | --- |
-| Fonctionnement et |  |  |  |  | 94 399 998 |
-| + activités spécifiques | 93 499 998 | 900 000 | - | - |  |
-| Infrastructure de |  |  |  |  | 490 618 454 |
-| + défense | - | 483 388 454 | 7 230 000 | - |  |
+| Fonctionnement et activités spécifiques |  |  |  |  | 94 399 998 |
+| + | 93 499 998 | 900 000 | - | - |  |
+| Infrastructure de défense |  |  |  |  | 490 618 454 |
+| + | - | 483 388 454 | 7 230 000 | - |  |
 | Total | 93 499 998 | 484 288 454 | 7 230 000 | - | 585 018 452 |
 <!-- /tableau -->
 
 <!-- tableau id=p264-t292 pages=264 -->
 | TBF1t › OS | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- |
-| Fonctionnement et |  |  |  |  | 99 622 312 |
-| + activités spécifiques | 98 722 312 | 900 000 | - | - |  |
-| Infrastructure de |  |  |  |  | 409 886 097 |
-| + défense | - | 402 656 097 | 7 230 000 | - |  |
+| Fonctionnement et activités spécifiques |  |  |  |  | 99 622 312 |
+| + | 98 722 312 | 900 000 | - | - |  |
+| Infrastructure de défense |  |  |  |  | 409 886 097 |
+| + | - | 402 656 097 | 7 230 000 | - |  |
 | Total | 98 722 312 | 403 556 097 | 7 230 000 | - | 509 508 409 |
 <!-- /tableau -->
 

@@ -2896,29 +2896,29 @@ BACEA-Recettes-2023
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedant_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | recettes d’activité | 70.10 | Ventes produits fabriqués, prestations de services, marchandises | 169 610,60 | 0,00 | 169 610,60 | 734 559,18 | 564 948,58 | 0,00 |
-| + recettes d’activité | 70.61 | Redevances de route | 1 481 760 000,00 | 5 140 000,00 | 1 486 900 000,00 | 1 518 807 368,03 | 31 907 368,03 | 0,00 |
-| + recettes d’activité | 70.62 | Redevance océanique | 10 000 000,00 | -2 030 000,00 | 7 970 000,00 | 14 547 186,49 | 6 577 186,49 | 0,00 |
-| + recettes d’activité | 70.63 | Redevances pour services terminaux de la circulation aérienne pour la métropole | 230 300 000,00 | 10 700 000,00 | 241 000 000,00 | 227 350 793,06 | 0,00 | 13 649 206,94 |
+| recettes d’activité | 70.61 | Redevances de route | 1 481 760 000,00 | 5 140 000,00 | 1 486 900 000,00 | 1 518 807 368,03 | 31 907 368,03 | 0,00 |
+| recettes d’activité | 70.62 | Redevance océanique | 10 000 000,00 | -2 030 000,00 | 7 970 000,00 | 14 547 186,49 | 6 577 186,49 | 0,00 |
+| recettes d’activité | 70.63 | Redevances pour services terminaux de la circulation aérienne pour la métropole | 230 300 000,00 | 10 700 000,00 | 241 000 000,00 | 227 350 793,06 | 0,00 | 13 649 206,94 |
 | recettes d’activité | 70.64 | Redevances pour services terminaux de la circulation aérienne pour l'Outre-Mer | 24 300 000,00 | 0,00 | 24 300 000,00 | 33 318 125,73 | 9 018 125,73 | 0,00 |
-| + recettes d’activité | 70.65 | Redevances de route. - Autorité de surveillance | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + recettes d’activité | 70.66 | Redevances pour services terminaux de la circulation aérienne. - Autorité de surveillance | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + recettes d’activité | 70.67 | Redevances de surveillance et de certification | 25 548 411,00 | 0,00 | 25 548 411,00 | 26 737 249,35 | 1 188 838,35 | 0,00 |
+| recettes d’activité | 70.65 | Redevances de route. - Autorité de surveillance | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| recettes d’activité | 70.66 | Redevances pour services terminaux de la circulation aérienne. - Autorité de surveillance | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| recettes d’activité | 70.67 | Redevances de surveillance et de certification | 25 548 411,00 | 0,00 | 25 548 411,00 | 26 737 249,35 | 1 188 838,35 | 0,00 |
 | recettes d’activité | 70.68 | Prestations de service | 2 439 704,71 | 0,00 | 2 439 704,71 | 11 828 341,41 | 9 388 636,70 | 0,00 |
-| + recettes d’activité | 70.80 | Autres recettes d'exploitation | 599 547,00 | 0,00 | 599 547,00 | 799 406,07 | 199 859,07 | 0,00 |
-| + recettes d’activité | 71.30 | Variation des stocks (production stockée) | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + recettes d’activité | 72.00 | Production immobilisée | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| recettes d’activité | 70.80 | Autres recettes d'exploitation | 599 547,00 | 0,00 | 599 547,00 | 799 406,07 | 199 859,07 | 0,00 |
+| recettes d’activité | 71.30 | Variation des stocks (production stockée) | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| recettes d’activité | 72.00 | Production immobilisée | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | recettes d’activité | 74.00 | Subventions d'exploitation | 0,00 | 0,00 | 0,00 | 7 897 763,63 | 7 897 763,63 | 0,00 |
-| + recettes d’activité | 75.00 | Autres produits de gestion courante | 16 890,00 | 0,00 | 16 890,00 | 0,00 | 0,00 | 16 890,00 |
-| + recettes d’activité | 75.01 | Taxe de l'aviation civile | 449 879 812,29 | 39 721 718,00 | 489 601 530,29 | 492 521 685,16 | 2 920 154,87 | 0,00 |
-| + recettes d’activité | 75.02 | Frais d'assiette et de recouvrement sur taxes perçues | 5 103 267,40 | 0,00 | 5 103 267,40 | 7 425 511,24 | 2 322 243,84 | 0,00 |
+| recettes d’activité | 75.00 | Autres produits de gestion courante | 16 890,00 | 0,00 | 16 890,00 | 0,00 | 0,00 | 16 890,00 |
+| recettes d’activité | 75.01 | Taxe de l'aviation civile | 449 879 812,29 | 39 721 718,00 | 489 601 530,29 | 492 521 685,16 | 2 920 154,87 | 0,00 |
+| recettes d’activité | 75.02 | Frais d'assiette et de recouvrement sur taxes perçues | 5 103 267,40 | 0,00 | 5 103 267,40 | 7 425 511,24 | 2 322 243,84 | 0,00 |
 | recettes d’activité | 75.03 | Taxe de solidarité - Hors plafond | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + recettes d’activité | 76.00 | Produits financiers | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + recettes d’activité | 77.81 | Produits exceptionnels hors cessions immobilières | 274 247,00 | 19 362 047,00 | 19 636 294,00 | 2 008 441,31 | 0,00 | 17 627 852,69 |
-| + recettes d’activité | 77.82 | Produits exceptionnels issus des cessions immobilières | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| recettes d’activité | 76.00 | Produits financiers | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| recettes d’activité | 77.81 | Produits exceptionnels hors cessions immobilières | 274 247,00 | 19 362 047,00 | 19 636 294,00 | 2 008 441,31 | 0,00 | 17 627 852,69 |
+| recettes d’activité | 77.82 | Produits exceptionnels issus des cessions immobilières | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | recettes d’activité | 78.00 | Reprises sur amortissements et provisions | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + recettes d’activité | 79.00 | Autres recettes | 0,00 | 0,00 | 0,00 | 7 049 915,88 | 7 049 915,88 | 0,00 |
-| + recettes d’activité | 92.00 | Produits de cessions hors immobilier | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + recettes d’activité | 92.82 | Cessions corporelles immobilières (CAS) | 2 000 000,00 | -2 000 000,00 | 0,00 | 7 000,00 | 7 000,00 | 0,00 |
+| recettes d’activité | 79.00 | Autres recettes | 0,00 | 0,00 | 0,00 | 7 049 915,88 | 7 049 915,88 | 0,00 |
+| recettes d’activité | 92.00 | Produits de cessions hors immobilier | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| recettes d’activité | 92.82 | Cessions corporelles immobilières (CAS) | 2 000 000,00 | -2 000 000,00 | 0,00 | 7 000,00 | 7 000,00 | 0,00 |
 | Fonds de concours et ADP | Sans objet | (II) Fonds de concours et ADP | 0,00 | 0,00 | 0,00 | 30 693 661,77 | 0,00 | 0,00 |
 <!-- /tableau -->
 
@@ -3103,13 +3103,13 @@ BAPOIA-Recettes-2023
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedant_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | recettes d'activité | A70103 | Bulletin officiel des annonces des marchés publics | 66 300 000,00 | 0,00 | 66 300 000,00 | 72 298 883,21 | 5 998 883,21 | 0,00 |
-| + recettes d'activité | A70105 | Bulletin des annonces légales et obligatoires | 6 000 000,00 | 0,00 | 6 000 000,00 | 7 299 309,77 | 1 299 309,77 | 0,00 |
-| + recettes d'activité | A70104 | Bulletin officiel des annonces civiles et commerciales | 91 000 000,00 | 0,00 | 91 000 000,00 | 100 477 241,82 | 9 477 241,82 | 0,00 |
-| + recettes d'activité | A70106 | Journal officiel de la République française - Lois et Décrets | 600 000,00 | 0,00 | 600 000,00 | 31 300,35 | 0,00 | 568 699,65 |
+| recettes d'activité | A70105 | Bulletin des annonces légales et obligatoires | 6 000 000,00 | 0,00 | 6 000 000,00 | 7 299 309,77 | 1 299 309,77 | 0,00 |
+| recettes d'activité | A70104 | Bulletin officiel des annonces civiles et commerciales | 91 000 000,00 | 0,00 | 91 000 000,00 | 100 477 241,82 | 9 477 241,82 | 0,00 |
+| recettes d'activité | A70106 | Journal officiel de la République française - Lois et Décrets | 600 000,00 | 0,00 | 600 000,00 | 31 300,35 | 0,00 | 568 699,65 |
 | recettes d'activité | A70101 | Vente de publications et abonnements | 900 000,00 | 0,00 | 900 000,00 | 1 267 556,78 | 367 556,78 | 0,00 |
-| + recettes d'activité | A70107 | Prestations et travaux d'édition | 1 900 000,00 | 0,00 | 1 900 000,00 | 2 144 425,03 | 244 425,03 | 0,00 |
-| + recettes d'activité | A72800 | Autres activités | 500 000,00 | 0,00 | 500 000,00 | 1 075 134,34 | 575 134,34 | 0,00 |
-| + recettes d'activité | A70109 | Produit de cession d'actif | 0,00 | 0,00 | 0,00 | 150 000,00 | 150 000,00 | 0,00 |
+| recettes d'activité | A70107 | Prestations et travaux d'édition | 1 900 000,00 | 0,00 | 1 900 000,00 | 2 144 425,03 | 244 425,03 | 0,00 |
+| recettes d'activité | A72800 | Autres activités | 500 000,00 | 0,00 | 500 000,00 | 1 075 134,34 | 575 134,34 | 0,00 |
+| recettes d'activité | A70109 | Produit de cession d'actif | 0,00 | 0,00 | 0,00 | 150 000,00 | 150 000,00 | 0,00 |
 | Fonds de concours | Sans objet | (IV) Fonds de concours | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 

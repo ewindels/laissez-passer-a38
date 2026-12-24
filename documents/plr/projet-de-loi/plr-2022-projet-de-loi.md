@@ -851,21 +851,21 @@ Le tableau ci-dessous détaille le passage des dépenses du budget général et 
 | (en M€) | Exécution 2022 |
 | --- | --- |
 | DÉPENSES BG + PSR | 506 938 |
-| + (-) Prélèvements sur recettes | -67 263 |
+| (-) Prélèvements sur recettes | -67 263 |
 | Dépenses du budget général | 439 675 |
-| + (-) Charge de la dette | -51 538 |
-| + (-) PIA 3 | -6 903 |
-| + (-) Plan d'urgence face à la crise sanitaire | -3 273 |
+| (-) Charge de la dette | -51 538 |
+| (-) PIA 3 | -6 903 |
+| (-) Plan d'urgence face à la crise sanitaire | -3 273 |
 | (-) Plan de relance | -11 594 |
-| + (-) Renforcement des fonds propres de l'AFD | -190 |
-| + (-) Amortissement de la dette de l'État liée à la covid-19 | -1 885 |
+| (-) Renforcement des fonds propres de l'AFD | -190 |
+| (-) Amortissement de la dette de l'État liée à la covid-19 | -1 885 |
 | (-) Compensation à la Sécurité sociale du coût des dons de vaccins à des |  |
 | pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | -1 358 |
-| + (-) Contributions au CAS Pensions (T2 CAS) | -60 806 |
+| (-) Contributions au CAS Pensions (T2 CAS) | -60 806 |
 | Dépenses des ministères | 302 128 |
-| + (+) Taxes et recettes affectées | 18 716 |
-| + (+) Comptes spéciaux sous norme | 4 532 |
-| + (+) Budgets annexes sous norme | 2 234 |
+| (+) Taxes et recettes affectées | 18 716 |
+| (+) Comptes spéciaux sous norme | 4 532 |
+| (+) Budgets annexes sous norme | 2 234 |
 | (+) Retraitement des flux internes au budget de l'État | -5 892 |
 | NORME DE DÉPENSES PILOTABLES | 321 719 |
 <!-- /tableau -->

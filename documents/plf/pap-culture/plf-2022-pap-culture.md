@@ -7153,14 +7153,14 @@ Les dépenses d’intervention de l’action 1 s’élèvent à 103,60 M€ en 
 | --- | --- | --- |
 | patrimoine | 210 000 | 210 000 |
 | 64 - intervention admin. Centrale | 210 000 | 210 000 |
-| + arts plastiques | 16 510 000 | 16 510 000 |
+| arts plastiques | 16 510 000 | 16 510 000 |
 | 63 - intervention admin. Déconcentrée | 12 000 000 | 12 000 000 |
 | 64 - intervention admin. Centrale | 900 000 | 900 000 |
 | 64 - intervention admin. Déconcentrée | 3 610 000 | 3 610 000 |
-| + spectacle vivant | 32 010 974 | 32 010 974 |
+| spectacle vivant | 32 010 974 | 32 010 974 |
 | 64 - intervention admin. Centrale | 3 300 800 | 3 300 800 |
 | 64 - intervention admin. Déconcentrée | 28 710 174 | 28 710 174 |
-| + transversal | 21 013 500 | 19 261 040 |
+| transversal | 21 013 500 | 19 261 040 |
 | 63 - intervention admin. Déconcentrée | 4 800 000 | 4 647 540 |
 | 63 - intervention admin. Déconcentrée (invest) | 11 500 000 | 9 900 000 |
 | 64 - intervention admin. Centrale | 4 713 500 | 4 713 500 |

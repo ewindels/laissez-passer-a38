@@ -4612,11 +4612,11 @@ Il en résulte une perte de recettes pour les administrations de sécurité soci
 <!-- tableau id=p151-t089 pages=151 -->
 | Indicateur | Indemnités de licenciement | Indemnités de rupture conventionnelle | Indemnités de mise à la retraite | Total |
 | --- | --- | --- | --- | --- |
-| Perte de cotisations avant | 1 861 | 821 | 14 |  |
-| + allègements généraux nette de la contribution patronale (I = |  |  |  | 2 696 |
+| Perte de cotisations avant allègements généraux nette de la contribution patronale (I = | 1 861 | 821 | 14 |  |
+| + |  |  |  | 2 696 |
 | E+H) |  |  |  |  |
-| Perte de cotisations après | 1 647 | 492 | 13 |  |
-| + allègements généraux nette de la contribution patronale (J = |  |  |  | 2 151 |
+| Perte de cotisations après allègements généraux nette de la contribution patronale (J = | 1 647 | 492 | 13 |  |
+| + |  |  |  | 2 151 |
 | G+H) |  |  |  |  |
 <!-- /tableau -->
 

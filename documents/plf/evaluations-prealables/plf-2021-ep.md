@@ -5584,13 +5584,13 @@ e) Il est complété par un 8° ainsi rédigé :
 | Émissions de dioxyde de carbone (en g/km) | Tarif unitaire (en €/g/km) |
 | --- | --- |
 | inférieures ou égales à 20 | 0 |
-| + de 21 à 60 | 1 |
-| + de 61 à 100 | 2 |
-| + de 101 à 120 | 4,5 |
+| de 21 à 60 | 1 |
+| de 61 à 100 | 2 |
+| de 101 à 120 | 4,5 |
 | de 121 à 140 | 6,5 |
-| + de 141 à 160 | 13 |
-| + de 161 à 200 | 19,5 |
-| + de 201 à 250 | 23,5 |
+| de 141 à 160 | 13 |
+| de 161 à 200 | 19,5 |
+| de 201 à 250 | 23,5 |
 | supérieures ou égales à 251 | 29 |
 <!-- /tableau -->
 

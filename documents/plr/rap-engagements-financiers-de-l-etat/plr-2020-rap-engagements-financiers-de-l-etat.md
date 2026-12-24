@@ -603,16 +603,16 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidents ou infractions au cadre général d'activité | Nombre d'occurrences | 0 | 0 | 0 | 0 | 0 | 0 |
-| Notation externe du contrôle interne : Système de | Note entre 1 et | 2 | 1 | 1 | 1 | Non déterminé | 1 |
-| + contrôle des opérations et des procédures internes | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de contrôle des opérations et des procédures internes | Note entre 1 et | 2 | 1 | 1 | 1 | Non déterminé | 1 |
+| + | 4 |  |  |  |  |  |  |
 | Notation externe du contrôle interne : | Note entre 1 et | 1 | 1 | 1 | 1 | Non déterminé | 1 |
 | Organisation comptable et traitement de l’information | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système de | Note entre 1 et | 1 | 1 | 1 | 1 | Non déterminé | 1 |
-| + mesure des risques et des résultats | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système de | Note entre 1 et | 1 | 1 | 1 | 1 | Non déterminé | 1 |
-| + surveillance et de maîtrise des risques | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système de | Note entre 1 et | 1 | 1 | 1 | 1 | Non déterminé | 1 |
-| + documentation et d’information | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de mesure des risques et des résultats | Note entre 1 et | 1 | 1 | 1 | 1 | Non déterminé | 1 |
+| + | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de surveillance et de maîtrise des risques | Note entre 1 et | 1 | 1 | 1 | 1 | Non déterminé | 1 |
+| + | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de documentation et d’information | Note entre 1 et | 1 | 1 | 1 | 1 | Non déterminé | 1 |
+| + | 4 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Commentaires techniques

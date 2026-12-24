@@ -1894,9 +1894,9 @@ En Md€
 |  | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
 | (1) Situation nette négative de la CADES | 132,7 | 130,1 | 126,7 | 135,8 |
-| + (2) Cumul à l’ACOSS des déficits maladie, vieillesse et famille non repris par la CADES | 24,4 | 28,2 | 29,7 | 15,4 |
+| (2) Cumul à l’ACOSS des déficits maladie, vieillesse et famille non repris par la CADES | 24,4 | 28,2 | 29,7 | 15,4 |
 | Endettement net de l’ACOSS (p.m.)* | 23,7 | 30,1 | 31,2 | 20,5 |
-| + (1)+(2) Dette sociale totale en fin d’année | 157,1 | 158,3 | 156,4 | 151,2 |
+| (1)+(2) Dette sociale totale en fin d’année | 157,1 | 158,3 | 156,4 | 151,2 |
 
 * intégrant à partir de 2016 la dette du régime minier. Source : Cour des comptes.
 <!-- /tableau -->
@@ -3535,7 +3535,7 @@ Tableau n° 53 :  tableau patrimonial au 31 décembre 2016
 | + |  |  |  |  |  |  |  |  | FRR |  | 7,0 |  | 5,5 |  | 1,5 |
 | › | Avances / prêts accordés à des organismes de la sphère sociale |  |  |  |  |  |  |  | Report à nouveau |  | -155,6 |  | -158,8 |  | 3,2 |
 | + |  |  | 0,9 |  | 0,9 |  | 0,0 |  | Régime général |  | -1,3 |  | -14,2 |  | 12,8 |
-| + | (Ugecam, UIOSS) |  |  |  |  |  |  |  | Autres régimes |  | -3,7 |  | -4,2 |  | 0,5 |
+| › | (Ugecam, UIOSS) |  |  |  |  |  |  |  | Autres régimes |  | -3,7 |  | -4,2 |  | 0,5 |
 |  | Régime général |  | 0,9 |  | 0,9 |  | 0,0 |  | FSV |  | -0,1 |  | -0,1 |  | 0,0 |
 | + |  |  |  |  |  |  |  |  | CADES |  | -150,4 |  | -140,3 |  | -10,1 |
 | + |  |  |  |  |  |  |  |  | Résultat de l'exercice |  | 8,1 |  | 4,7 |  | 3,4 |
@@ -12239,11 +12239,11 @@ En M€
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | Cumul 2012-2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | (1) Résultat net | -1,4 | 6,1 | -11,5 | -20,1 | -10,3 | -37,2 |
-| + (2) Résultat d’exploitation | -10,5 | -7,6 | -17,2 | -22,3 | -15,7 | -73,1 |
+| (2) Résultat d’exploitation | -10,5 | -7,6 | -17,2 | -22,3 | -15,7 | -73,1 |
 | Dotation du FNGA | 17,0 | 18,8 | 15,2 | 12,4 | 12,2 | 75,5 |
 | Dotation du FNASS | 1,9 | 1,7 | 2,5 | 1,7 | 3,5 | 11,2 |
 | Frais de la direction nationale * | 1,0 | 1,0 | 1,0 | 1,2 | 1,3 | 5,6 |
-| + (3) Sous-total des concours CNAMTS | 19,9 | 21,5 | 18,7 | 15,2 | 17,0 | 92,4 |
+| (3) Sous-total des concours CNAMTS | 19,9 | 21,5 | 18,7 | 15,2 | 17,0 | 92,4 |
 | Résultat d’exploitation corrigé (2) – (3) | -30,4 | -29,0 | -35,9 | -37,5 | -32,7 | -165,5 |
 | En % des recettes d’activité | -3,2 % | -3,0 % | -3,6 % | -3,8 % | -3,3 % | -3,4 % |
 | Résultat net corrigé (1) – (3) | -21,3 | -15,3 | -30,3 | -35,3 | -27,3 | -129,6 |
@@ -14800,10 +14800,10 @@ Evolution de l'activité
 | Dr P.B | 720 | 117 | 733 | 122 | 665 | 123 | 686 | 143 | 700 | 150 |
 | Dr Ph.F | 760 | 82 | 757 | 101 | 754 | 114 | 796 | 137 | 800 | 140 |
 | Dr M.S |  | 69 |  | 70 |  | 89 | 1 | 103 |  | 110 |
-| + s/t endoscopie | 1480 | 268 | 1490 | 293 | 1419 | 326 | 1483 | 383 | 1500 | 400 |
+| s/t endoscopie | 1480 | 268 | 1490 | 293 | 1419 | 326 | 1483 | 383 | 1500 | 400 |
 | Dr J.B | 123 |  | 136 |  | 178 |  | 214 |  |  |  |
 | Dr T.H | 202 | 3 | 286 |  | 180 |  | 292 | 6 |  |  |
-| + s/t ophtalmologie | 325 | 3 | 422 | 0 | 358 | 0 | 506 | 6 | 650 | 0 |
+| s/t ophtalmologie | 325 | 3 | 422 | 0 | 358 | 0 | 506 | 6 | 650 | 0 |
 | Dr M.C | 101 |  | 113 |  | 140 |  | 163 |  |  |  |
 <!-- /tableau -->
 

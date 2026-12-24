@@ -1503,8 +1503,8 @@ Les rénovations globales
 | Propriétaires occupants | 2023 | 30 166 | 470,3 | 15 589 |
 | + | 2024 | 3 756 | 95,3 | 25 368 |
 | Propriétaires bailleurs | 2023 | 3 784 | 82,4 | 21 787 |
-| Syndicats de copropriétaires | 2024 | 37 971 | 448,7 | 11 818 |
-| + (MaPrimeRénov’ Copropriété toute copropriété confondue) | 2023 | 30 167 | 236,5 | 7 841 |
+| Syndicats de copropriétaires (MaPrimeRénov’ Copropriété toute copropriété confondue) | 2024 | 37 971 | 448,7 | 11 818 |
+| + | 2023 | 30 167 | 236,5 | 7 841 |
 | Propriétaires occupants et bailleurs aux niveaux de ressources intermédiaires et supérieurs (forfait MPR Rénovation globale) | 2024 | 10 857 | 248,9 | 22 923 |
 | + | 2023 | 7 496 | 57,8 | 7 712 |
 | + | 2024 | 91 374 | 2 386 | 26 109 |
@@ -1747,8 +1747,8 @@ Les aides accordées par public en secteurs programmé et diffus
 | + | 2023 | 14,7 | 74,8 | 89,5 |  | 16 % | 84 % |
 | Syndicats de copropriétaires | 2024 | 312,2 | 230,1 | 542,3 |  | 58 % | 42 % |
 | + | 2023 | 196,3 | 149,5 | 345,8 |  | 57 % | 43 % |
-| Communes | 2024 | 0,4 | 0,9 | 1,3 |  | 29 % | 71 % |
-| + (travaux d’office) | 2023 | 1,5 | 0,1 | 1,6 |  | 94 % | 6 % |
+| Communes (travaux d’office) | 2024 | 0,4 | 0,9 | 1,3 |  | 29 % | 71 % |
+| + | 2023 | 1,5 | 0,1 | 1,6 |  | 94 % | 6 % |
 | + | 2024 | 1170,8 | 1295,8 | 2466,6 |  | 47 % | 53 % |
 | TOTAL | 2023 | 359,9 | 661,2 | 1 021,10 |  | 35 % | 65 % |
 <!-- /tableau -->

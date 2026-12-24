@@ -1497,20 +1497,20 @@ Le coût prévisionnel pour ce type de marché avait été établi entre 1 et 2 
 | Distribution du fioul domestique |  | 7 000 | 2003 |
 | Etat de l’art du gaz naturel pour les véhicules |  | 10 046 | 2004 |
 | Programme développement durable dans un contexte international |  | 15 000 | 2004 |
-| + interrogation de banques de données spécialisées (CERA) | 12.199 | 11 960 | 2005 |
-| + consommation de carburants des véhicules particuliers (TNS/SECODIP) |  | 12 211 | 2005 |
+| interrogation de banques de données spécialisées (CERA) | 12.199 | 11 960 | 2005 |
+| consommation de carburants des véhicules particuliers (TNS/SECODIP) |  | 12 211 | 2005 |
 | Division par 4 des gaz à effet de serre |  | 30 139 | 2005 |
-| + amélioration de la connaissance statistique énergétique (CEREN) |  | 38 643 | 2005 |
-| + dispositif des certificats d’économie d’énergie (ATEE) | 44.970 | 31 096 | 2005 |
+| amélioration de la connaissance statistique énergétique (CEREN) |  | 38 643 | 2005 |
+| dispositif des certificats d’économie d’énergie (ATEE) | 44.970 | 31 096 | 2005 |
 | actualisation 2004/2005 filière solaire thermique (OBSERV'ER) | 17.289 |  |  |
 | dépenses publiques RD/Energie France, 6 pays AIE (ALCIMED) | 49.156 | 14 747 | 2006 |
 | Sécurité d’approvisionnement en hydrocarbures de l’Ile-de-France |  | 25 020 | 2006 |
-| + consommation de carburants des véhicules particuliers (TNS/SECODIP) | 49.820 | 37 365 | 2006 |
-| + baromètre d’opinion : « les Français et l’énergie » (CREDOC) (vague été 2006) | 50.950 | 24 877 | 2006 |
-| + amélioration de la connaissance statistique énergétique (CEREN) | 93.903 | 37 561 | 2006 |
+| consommation de carburants des véhicules particuliers (TNS/SECODIP) | 49.820 | 37 365 | 2006 |
+| baromètre d’opinion : « les Français et l’énergie » (CREDOC) (vague été 2006) | 50.950 | 24 877 | 2006 |
+| amélioration de la connaissance statistique énergétique (CEREN) | 93.903 | 37 561 | 2006 |
 | sécurité d’approvisionnement en gaz (Société de Calcul Mathématique) | 28.704 | 28 704 | 2006 |
 | statistiques énergétiques par types de produits (CPDP) | 14.950 |  |  |
-| + étude pour le DGEMP | 30.000 |  | 2006 |
+| étude pour le DGEMP | 30.000 |  | 2006 |
 | TOTAL TITRE 3 | 391 940 | 460 659 |  |
 | contribution volontaire au World Energy Outlook ( AIE) | 15.000 | 15 000 | 2006 |
 | TOTAL TITRE 6 | 15 000 | 15 000 |  |

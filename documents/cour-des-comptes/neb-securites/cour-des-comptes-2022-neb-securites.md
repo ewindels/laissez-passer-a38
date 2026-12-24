@@ -1299,9 +1299,9 @@ Tableau n° 23 :  coût annuel des mesures nouvelles liées aux protocoles de 20
 |  | Protocole de… | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Coût cumulé en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Police | 2016 | 2,8 | 70,9 | 28,1 | 60,3 | 79,9 | 12,8 | 19,5 | 274,3 |
-| + nationale | 2018 | 0 | 0 | 0 | 83,9 | 60,7 | 7,2 | 3,2 | 155 |
+| nationale | 2018 | 0 | 0 | 0 | 83,9 | 60,7 | 7,2 | 3,2 | 155 |
 | Gendarmerie | 2016 | 3,5 | 64,1 | 27,2 | 51,3 | 54,9 | 2,5 | n.c. | 203,5 |
-| + nationale | 2018 | 0 | 0 | 0 | 54,2 | 37 | 1,5 | n.c. | 97,5 |
+| nationale | 2018 | 0 | 0 | 0 | 54,2 | 37 | 1,5 | n.c. | 97,5 |
 <!-- /tableau -->
 
 Source : RAP 2015 à 2021 et responsables de programme
@@ -1591,11 +1591,11 @@ Tableau n° 27 : évolution des dépenses fiscales de la mission
 | P 176 et 152 › P161 | Nature › Exonération de droits de mutation des successions des › personnels décédés dans l’accomplissement de leur mission | N° › 52012 2 › 52011 6 | Fondeme nt › CGI art.796-I-9° › CGI art.796-I-8° | 2017 › ns | 2018 › ns | 2019 › ns | 2020 › ns | 2021 › ns | 2022 › ns |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Exonération d’impôt sur le |  | CGI art 81-29° | 55 M€ | 56 M€ | 64 M€ | 67 M€ | 66 M€ | 66 M€ |
-| › P161 | revenu des vacations et des avantages retraites servies | 12012 |  |  |  |  |  |  |  |
-| + | aux sapeurs-pompiers volontaires | 3 |  |  |  |  |  |  |  |
+| › P161 | revenu des vacations et des avantages retraites servies aux sapeurs-pompiers volontaires | 12012 |  |  |  |  |  |  |  |
+| + |  | 3 |  |  |  |  |  |  |  |
 |  | Exonération d’impôt sur le |  | CGI 81-23° ter | 10 M€ | 10 M€ | 11 M€ | 11 M€ | 11 M€ | 12 M€ |
-| › P 176 et 152 | revenu de l’IJAT versée aux personnels des compagnies | 12014 |  |  |  |  |  |  |  |
-| + | républicaines de sécurité et aux gendarmes mobiles | 5 |  |  |  |  |  |  |  |
+| › P 176 et 152 | revenu de l’IJAT versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles | 12014 |  |  |  |  |  |  |  |
+| + |  | 5 |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 [^66]: 66 Sont considérées comme subsidiaires les dépenses fiscales pesant sur le programme mais rattachées à titre principal à une autre mission.

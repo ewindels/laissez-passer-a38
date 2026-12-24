@@ -8001,7 +8001,7 @@ MESURES CATÉGORIELLES
 | Effets extension année pleine mesures 2015 |  |  |  |  |  | 29 233 851 | 41 201 750 |
 | DGSE - Grille des B et C | 1 156 | B et C | Adjoints administratifs et secrétaires administratifs | 04-2015 | 3 | 199 962 | 799 848 |
 | NES sous_officiers armées et CSTAGN | 90 716 | Sous-officier | Sous-officier | 12-2015 | 11 | 8 976 725 | 9 792 791 |
-| + création d'un nouveau grade pour les ASHQ | 54 | C | ASHQ | 10-2015 | 9 | 19 683 | 26 244 |
+| création d'un nouveau grade pour les ASHQ | 54 | C | ASHQ | 10-2015 | 9 | 19 683 | 26 244 |
 | DGSE - Création d'emplois fonctionnels | 4 | A |  | 10-2015 | 9 | 45 830 | 61 107 |
 | Grille des cadres de santé - 1ère revalorisation | 20 | A | Cadres de santé | 04-2015 | 3 | 5 516 | 22 064 |
 | Grille des cadres de santé - 2ème revalorisation | 20 | A | Cadres de santé | 07-2015 | 6 | 16 838 | 33 676 |
@@ -8023,7 +8023,7 @@ MESURES CATÉGORIELLES
 | Refondation de l'indemnité des trésoriers militaires | 105 | Trésoriers militaires | Trésoriers militaires | 08-2015 | 7 | 43 124 | 73 927 |
 | Mesures statutaires |  |  |  |  |  | 2 539 973 | 30 253 538 |
 | CIGEM des attachés | 66 | A | Attachés CAD | 01-2016 | 12 | 20 558 | 20 558 |
-| + "Transposition" revalorisation grille C aux militaires | 53 000 | MDR et sous-officier | MDR et sous-officier | 12-2016 | 1 | 2 519 415 | 30 232 980 |
+| "Transposition" revalorisation grille C aux militaires | 53 000 | MDR et sous-officier | MDR et sous-officier | 12-2016 | 1 | 2 519 415 | 30 232 980 |
 | Mesures indemnitaires |  |  |  |  |  | 1 988 019 | 2 534 678 |
 | RIFSEEP-Mobilités encardrements supérieurs | 11 | A | Sous-directeur, chef de service, DP | 01-2016 | 12 | 41 500 | 41 500 |
 | Changement résidence OME - élargissement ACMOBGEO |  | Toutes catégories | Tous corps | 01-2016 | 12 | 1 000 000 | 1 000 000 |
@@ -9002,7 +9002,7 @@ Tableau des engagements et des paiements (M€)
 | › ACT | Conservation&Protocole Culture-Défense |  | 4,87 |  | 4,87 | - | - | - | - | 4,87 |
 | + |  |  |  | 10,70 |  | 10,70 | - | - | - | 10,70 |
 |  | Autresinvestissements | 143,26 |  |  | 84,01 | 37,96 | 12,89 | 8,39 | - | 143,26 |
-| + ACT | de réalisation de capacités NTO |  | 148,14 |  | 23,38 | 18,94 | 23,03 | 21,62 | 61,17 | 148,14 |
+| ACT | de réalisation de capacités NTO |  | 148,14 |  | 23,38 | 18,94 | 23,03 | 21,62 | 61,17 | 148,14 |
 | + |  |  |  | 116,52 |  | 46,53 | 13,26 | 15,20 | 41,53 | 116,52 |
 | + |  | 2,20 |  |  | 1,83 | 0,37 | - | - | - | 2,20 |
 | › ACT | Infrastructure projet Balard-Travauxannexes |  | 2,92 |  | 2,05 | 0,82 | 0,02 | 0,02 | - | 2,92 |
@@ -9016,8 +9016,8 @@ Tableau des engagements et des paiements (M€)
 |  |  | 120,42 |  |  | 2,53 | 2,35 | 2,48 | 2,60 | 110,46 | 120,42 |
 | › ACT | Infrastructure PPP ENSTA |  | 8,05 |  | 8,05 | - | - | - | - | 8,05 |
 | + |  |  |  | 8,04 |  | 8,04 | - | - | - | 8,04 |
-|  | Autres investissements | 315,15 |  |  | 165,91 | 54,87 | 39,42 | 34,95 | 20,00 | 315,15 |
-| + ACT | d'adaptation des capacités TO |  | 241,31 |  | 42,16 | 50,62 | 78,17 | 51,12 | 19,24 | 241,31 |
+| ACT | Autres investissements d'adaptation des capacités TO | 315,15 |  |  | 165,91 | 54,87 | 39,42 | 34,95 | 20,00 | 315,15 |
+| + |  |  | 241,31 |  | 42,16 | 50,62 | 78,17 | 51,12 | 19,24 | 241,31 |
 | + |  |  |  | 331,57 |  | 102,42 | 124,79 | 57,88 | 46,49 | 331,57 |
 | + |  | 10,89 |  |  | 8,46 | 2,43 | - | - | - | 10,89 |
 | › ACT | Infrastructure Accueil de l'A400M |  | 11,17 |  | 0,77 | 9,50 | 0,90 | - | - | 11,17 |
@@ -9043,8 +9043,8 @@ Tableau des engagements et des paiements (M€)
 | + |  | 13,65 |  |  | 8,86 | 4,78 | - | - | - | 13,65 |
 | › ACT | Infrastructure Accueil du VBCI |  | 5,38 |  | 0,43 | 4,80 | 0,15 | - | - | 5,38 |
 | + |  |  |  | 2,95 |  | 0,26 | 2,69 | - | - | 2,95 |
-|  | Infrastructure Accueil et | 153,61 |  |  | 77,55 | 66,70 | 9,36 | - | - | 153,61 |
-| + ACT | soutien SNA |  | 72,40 |  | 22,17 | 44,36 | 5,87 | - | - | 72,40 |
+| ACT | Infrastructure Accueil et soutien SNA | 153,61 |  |  | 77,55 | 66,70 | 9,36 | - | - | 153,61 |
+| + |  |  | 72,40 |  | 22,17 | 44,36 | 5,87 | - | - | 72,40 |
 |  | BARRACUDA |  |  | 23,95 |  | 12,14 | 2,53 | 2,32 | 6,96 | 23,95 |
 | + |  | 4,72 |  |  | 4,72 | - | - | - | - | 4,72 |
 | › ACT | Infrastructure SCCOA 3 et 4 |  | 3,90 |  | 3,55 | 0,35 | - | - | - | 3,90 |
@@ -9056,10 +9056,10 @@ Tableau des engagements et des paiements (M€)
 | › ACT | Infrastructure Accueil AUG |  | 2,00 |  | 1,72 | 0,28 | - | - | - | 2,00 |
 | + |  |  |  | 3,70 |  | 1,70 | 2,00 | - | - | 3,70 |
 |  | Rénovationdesréseaux | 34,20 |  |  | 17,99 | 14,21 | 1,37 | 0,12 | 0,51 | 34,20 |
-| + ACT | électriques de la base navale de Brest |  | 14,74 |  | 2,08 | 4,74 | 2,62 | 4,07 | 1,23 | 14,74 |
+| ACT | électriques de la base navale de Brest |  | 14,74 |  | 2,08 | 4,74 | 2,62 | 4,07 | 1,23 | 14,74 |
 | + |  |  |  | 10,27 |  | 2,48 | 4,48 | 2,00 | 1,31 | 10,27 |
-|  | Rénovation des réseaux | 46,30 |  |  | 13,36 | 15,39 | 15,07 | 2,47 | - | 46,30 |
-| + ACT | électriques de la base navale de Toulon |  | 10,39 |  | 0,72 | 4,27 | 4,29 | 1,10 | - | 10,39 |
+| ACT | Rénovation des réseaux électriques de la base navale de Toulon | 46,30 |  |  | 13,36 | 15,39 | 15,07 | 2,47 | - | 46,30 |
+| + |  |  | 10,39 |  | 0,72 | 4,27 | 4,29 | 1,10 | - | 10,39 |
 | + |  |  |  | 16,30 |  | 1,72 | 3,94 | 8,99 | 1,65 | 16,30 |
 | + |  | 0,89 |  |  | 0,72 | 0,17 | - | - | - | 0,89 |
 | › ACT | Remise à niveau des INBSMiessiess y |  | 4,05 |  | 2,26 | 1,49 | 0,30 | - | - | 4,05 |

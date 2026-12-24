@@ -5865,8 +5865,8 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | + | 5 888 205 | 3 350 716 |  | 266 |  |  | 9 239 187 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | 2 830 331 | 404 587 |  |  |  | 3 234 918 | 3 234 918 |
 | + | 2 659 840 | 239 078 |  |  |  |  | 2 898 918 |
-| 13 – Commission du secret de la | 696 876 | 71 694 |  |  |  | 768 570 | 768 570 |
-| + Défense nationale | 395 559 | 48 496 |  |  |  |  | 444 055 |
+| 13 – Commission du secret de la Défense nationale | 696 876 | 71 694 |  |  |  | 768 570 | 768 570 |
+| + | 395 559 | 48 496 |  |  |  |  | 444 055 |
 | Total des CP prévus en LFI | 59 361 237 | 18 396 145 | 1 040 000 | 48 912 709 |  | 127 710 091 | 127 710 091 |
 | Total des CP consommés 57 233 713 17 686 646 106 401 47 921 587 |  |  |  |  |  |  | 122 948 347 |
 <!-- /tableau -->

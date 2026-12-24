@@ -2697,7 +2697,7 @@ Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (T
 |  | Unité |  | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | France 24 | millions | / |  |  |  |  | 97,8 | 101,7 | 99,3 |
-| + | semaines |  | 61,2 | 79,8 | 87,1 | 98,5 |  |  |  |
+|  | semaines |  | 61,2 | 79,8 | 87,1 | 98,5 |  |  |  |
 | Afrique francophone / Océan Indien | millions semaines | / | 26,0 | 27,9 | 26,2 | 27,8 | 28,1 | 27,6 | 34,1 |
 | Afrique non francophone | millions semaines | / | 3,2 | 3,0 | 8,9 | 11,3 | 11,4 | 12,4 | 12,7 |
 | Afrique du Nord et Moyen-Orient | millions semaines | / | 23,6 | 26,1 | 23,9 | 26,6 | 23,4 | 21 | 22,4 |
@@ -2707,18 +2707,18 @@ Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (T
 | Afrique francophone | millions semaines | / | 29,6 | 29,7 | 28,2 | 29 ,8 | 33,6 | 32,8 | 32,8 |
 | Afrique non francophone | millions semaines | / | 4,7 | 4,5 | 11,2 | 11,0 | 11 | 5,8 | 6,5 |
 | Europe | millions semaines | / | 1,4 | 1,4 | 1,5 | 1,3 | 1,5 | 2,4 | 2,2 |
-| Maghreb | millions | / |  |  |  |  | 2,3 | 1,8 | 2,6 |
-| + | semaines |  | 0,2 | 0,3 | 0,9 | 2,0 |  |  |  |
-| Asie | millions | / |  |  |  |  | 0,1 | 0,1 | 0,1 |
-| + | semaines |  | 1,4 | 1,4 | 1,4 | 1 |  |  |  |
+| Maghreb | millions semaines | / |  |  |  |  | 2,3 | 1,8 | 2,6 |
+| + |  |  | 0,2 | 0,3 | 0,9 | 2,0 |  |  |  |
+| Asie | millions semaines | / |  |  |  |  | 0,1 | 0,1 | 0,1 |
+| + |  |  | 1,4 | 1,4 | 1,4 | 1 |  |  |  |
 | Amérique latine / | millions | / |  |  |  |  | 13 | 16,6 | 16,6 |
 | Caraïbes | semaines |  | 3,4 | 3,4 | 3,4 | 13,0 |  |  |  |
-| MCD | millions | / |  |  |  |  | 10,4 | 9,2 | 7,6 |
-| + | semaines |  | 5,4 | 9,2 | 9,8 | 9,3 |  |  |  |
-| Moyen-Orient | millions | / |  |  |  |  | 6,3 | 5,9 | 4,4 |
-| + | semaines |  | 3,6 | 7,5 | 7 | 5,4 |  |  |  |
-| Maghreb-Afrique | millions | / |  |  |  |  | 4 | 3,3* | 3,2* |
-| + | semaines |  | 1,7 | 1,7 | 2,6 | 3,8 |  |  |  |
+| MCD | millions semaines | / |  |  |  |  | 10,4 | 9,2 | 7,6 |
+| + |  |  | 5,4 | 9,2 | 9,8 | 9,3 |  |  |  |
+| Moyen-Orient | millions semaines | / |  |  |  |  | 6,3 | 5,9 | 4,4 |
+| + |  |  | 3,6 | 7,5 | 7 | 5,4 |  |  |  |
+| Maghreb-Afrique | millions semaines | / |  |  |  |  | 4 | 3,3* | 3,2* |
+| + |  |  | 1,7 | 1,7 | 2,6 | 3,8 |  |  |  |
 
 * y compris diffusion en DAB+ à Paris + Marseille
 <!-- /tableau -->
@@ -3638,10 +3638,10 @@ Indicateur de suivi 3-2-1 : chiffres d’affaires provenant des activités de fo
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Réalisation | 2024 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Chiffre d’affaires provenant des activités de | M€ | 6,51 | 5,05 | 6,38 | 7,15 |  | Non déterminé |
-| + formation |  |  |  |  |  | 7,36 |  |
-| Chiffre d’affaires provenant des cessions de | M€ | 23,51 | 22,21 | 25,20 | 25,74 |  | Non déterminé |
-| + droits |  |  |  |  |  | 25,06 |  |
+| Chiffre d’affaires provenant des activités de formation | M€ | 6,51 | 5,05 | 6,38 | 7,15 |  | Non déterminé |
+| + |  |  |  |  |  | 7,36 |  |
+| Chiffre d’affaires provenant des cessions de droits | M€ | 23,51 | 22,21 | 25,20 | 25,74 |  | Non déterminé |
+| + |  |  |  |  |  | 25,06 |  |
 <!-- /tableau -->
 
 Mode de calcul : somme des recettes commerciales de l’INA.

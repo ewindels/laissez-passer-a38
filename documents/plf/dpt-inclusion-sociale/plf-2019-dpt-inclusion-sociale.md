@@ -2158,12 +2158,12 @@ Contribuer à l’amélioration de la qualité de vie des élèves
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 81,6 | 81,6 | 82 | 82 | 82 | 84 |
-| + b) élèves se déclarant handicapés | % | 61,9 | 61,9 | 62 | 62 | 62 | 65 |
+| b) élèves se déclarant handicapés | % | 61,9 | 61,9 | 62 | 62 | 62 | 65 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 17,8 | 17,8 | 18 | 18 | 18 | 19 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 20,5 | 20,5 | 20 | 20 | 20 | 19 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 26,9 | 26,9 | 26 | 26 | 26 | 25 |
-| + b) élèves se déclarant handicapés | % | 40,6 | 40,6 | 35 | 35 | 35 | 30 |
+| b) élèves se déclarant handicapés | % | 40,6 | 40,6 | 35 | 35 | 35 | 30 |
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -4420,10 +4420,10 @@ Renforcer la mixité fonctionnelle des territoires urbains prioritaires
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les territoires entrepreneurs (a) | nombre étab./1000h | 59 | ND | 60,6 |  | 62 | 64,8 |
 | dont commerces de détail (a') | nombre étab./1000h | 7,7 | ND | 8 |  | 8 | 9,8 |
-| + toutes catégories confondues dans les unités urbaines ayant un territoire entrepreneurs (b) | nombre étab./1000h | 90 | ND | 89 |  | 91 | 91,8 |
+| toutes catégories confondues dans les unités urbaines ayant un territoire entrepreneurs (b) | nombre étab./1000h | 90 | ND | 89 |  | 91 | 91,8 |
 | dont commerces de détail (b') | nombre étab./1000h | 11 | ND | 11 |  | 11 | 12,7 |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -31,0 | ND | -28,4 |  | -28 | -27 |
-| + écart commerces dans les territoires entrepreneurs et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -3,3 | ND | -3 |  | -3 | -2,9 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -31,0 | ND | -28,4 |  | -28 | -27 |
+| écart commerces dans les territoires entrepreneurs et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -3,3 | ND | -3 |  | -3 | -2,9 |
 <!-- /tableau -->
 
 Précisions méthodologiques

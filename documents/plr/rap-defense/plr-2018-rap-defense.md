@@ -2353,7 +2353,7 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | 4 013 | 2 968 | 3 255 | 0 | 0 | 1 263 | 4 039 | 8 244 | 11 307 |
 | Formation | 4 094 | 1 044 | 1 044 | 0 | 0 | 95 | 95 | 5 233 | 5 233 |
 | + | 6 451 | 808 | 836 | 0 | 0 | 72 | 85 | 7 331 | 7 372 |
-| + recherche | 4 241 | 1 539 | 1 539 | 0 | 0 | 1 943 | 2 691 | 7 723 | 8 471 |
+| recherche | 4 241 | 1 539 | 1 539 | 0 | 0 | 1 943 | 2 691 | 7 723 | 8 471 |
 | + | 3 871 | 1 504 | 1 354 | 0 | 0 | 1 354 | 1 732 | 6 729 | 6 957 |
 | vie étudiante | 0 | 615 | 615 | 0 | 0 | 0 | 0 | 615 | 615 |
 | + | 0 | 623 | 642 | 0 | 0 | 0 | 0 | 623 | 642 |
@@ -2561,11 +2561,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | enseignement | 5 144 | 2 470 | 2 346 | 0 | 0 | 504 | 453 | 8 118 | 7 943 |
 | + | 5 080 | 2 389 | 2 236 | 0 | 0 | 486 | 420 | 7 955 | 7 736 |
-| + recherche | 5 029 | 2 414 | 2 294 | 0 | 0 | 1 177 | 1 359 | 8 620 | 8 682 |
+| recherche | 5 029 | 2 414 | 2 294 | 0 | 0 | 1 177 | 1 359 | 8 620 | 8 682 |
 | + | 4 443 | 2 246 | 2 185 | 0 | 0 | 1 048 | 938 | 7 737 | 7 566 |
 | support | 3 986 | 1 914 | 1 818 | 0 | 0 | 761 | 686 | 6 661 | 6 490 |
 | + | 3 683 | 1 883 | 1 788 | 0 | 0 | 755 | 675 | 6 321 | 6 146 |
-| + vie étudiante | 1 025 | 492 | 467 | 0 | 0 | 0 | 0 | 1 517 | 1 492 |
+| vie étudiante | 1 025 | 492 | 467 | 0 | 0 | 0 | 0 | 1 517 | 1 492 |
 | + | 925 | 478 | 458 | 0 | 0 | 0 | 0 | 1 403 | 1 383 |
 | Budget initial 2018 | 15 184 | 7 290 | 6 925 | 0 | 0 | 2 442 | 2 498 | 24 916 | 24 607 |
 | Compte financier 2018 (1) | 14 131 | 6 996 | 6 667 | 0 | 0 | 2 289 | 2 033 | 23 416 | 22 831 |
@@ -2770,11 +2770,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | enseignement | 12 092 | 761 | 1 442 | 0 | 0 | 0 | 0 | 12 853 | 13 534 |
 | + | 12 112 | 3 116 | 3 320 | 0 | 0 | 237 | 178 | 15 465 | 15 610 |
-| + recherche | 8 934 | 10 290 | 2 517 | 0 | 0 | 3 917 | 2 765 | 23 141 | 14 216 |
+| recherche | 8 934 | 10 290 | 2 517 | 0 | 0 | 3 917 | 2 765 | 23 141 | 14 216 |
 | + | 8 838 | 3 797 | 3 749 | 0 | 0 | 3 488 | 4 538 | 16 123 | 17 125 |
 | soutien | 11 714 | 5 719 | 13 161 | 0 | 0 | 8 213 | 10 855 | 25 646 | 35 730 |
 | + | 11 408 | 7 087 | 6 807 | 0 | 0 | 5 464 | 3 219 | 23 959 | 21 434 |
-| + vie étudiante | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| vie étudiante | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | 376 | 4 182 | 4 105 | 0 | 0 | 0 | 2 233 | 4 558 | 6 714 |
 | Budget initial 2018 | 32 740 | 16 770 | 17 120 | 0 | 0 | 12 130 | 13 620 | 61 640 | 63 480 |
 | Compte financier 2018 (1) | 32 734 | 18 182 | 17 981 | 0 | 0 | 9 189 | 10 168 | 60 105 | 60 883 |
@@ -3165,11 +3165,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | enseignement | 32 892 | 3 955 | 4 014 | 0 | 0 | 19 853 | 24 739 | 56 700 | 61 645 |
 | + | 31 960 | 8 918 | 4 936 | 0 | 0 | 1 867 | 4 055 | 42 745 | 40 951 |
-| + recherche | 23 062 | 6 871 | 6 988 | 0 | 0 | 14 959 | 16 028 | 44 892 | 46 078 |
+| recherche | 23 062 | 6 871 | 6 988 | 0 | 0 | 14 959 | 16 028 | 44 892 | 46 078 |
 | + | 22 473 | 6 734 | 6 217 | 0 | 0 | 4 050 | 5 931 | 33 257 | 34 621 |
 | soutien | 12 475 | 15 343 | 15 759 | 0 | 0 | 15 375 | 24 587 | 43 193 | 52 821 |
 | + | 12 476 | 15 787 | 15 392 | 0 | 0 | 10 161 | 20 145 | 38 424 | 48 013 |
-| + vie étudiante | 25 851 | 6 638 | 6 638 | 0 | 0 | 253 | 347 | 32 742 | 32 836 |
+| vie étudiante | 25 851 | 6 638 | 6 638 | 0 | 0 | 253 | 347 | 32 742 | 32 836 |
 | + | 25 823 | 7 317 | 7 134 | 0 | 0 | 236 | 380 | 33 376 | 33 337 |
 | Budget initial 2018 | 94 280 | 32 807 | 33 399 | 0 | 0 | 50 440 | 65 701 | 177 527 | 193 380 |
 | Compte financier 2018 (1) | 92 732 | 38 756 | 33 679 | 0 | 0 | 16 314 | 30 511 | 147 802 | 156 922 |
@@ -5618,9 +5618,9 @@ EAC
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à f in 2017 | Engagements › Eng 2018 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › >2020 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | A ii i ll AOP | PLF | 30,59 | 159,03 | 156,85 | 32,78 | 0,00 | 0,00 | 189,62 |
-| + | ctvtés opératonnees ( ) | PLR | 33,08 | 191,30 | 186,52 | 26,26 | 7,05 | 4,55 | 224,38 |
+|  | ctvtés opératonnees ( ) | PLR | 33,08 | 191,30 | 186,52 | 26,26 | 7,05 | 4,55 | 224,38 |
 | OS | Euiementsd'accomanement(EAC) | PLF | 250,51 | 188,91 | 191,59 | 153,99 | 93,84 | 0,00 | 439,42 |
-| + | qp pg | PLR | 293,62 | 229,50 | 234,81 | 131,68 | 69,21 | 87,41 | 523,11 |
+|  | qp pg | PLR | 293,62 | 229,50 | 234,81 | 131,68 | 69,21 | 87,41 | 523,11 |
 | OS |  | PLF | 1359,82 | 976,17 | 931,84 | 778,35 | 462,00 | 163,80 | 2335,99 |
 |  | Entretien programmé du matériel (EPM) | PLR | 1436,60 | 1092,24 | 1010,01 | 799,99 | 330,73 | 388,10 | 2528,83 |
 | OS |  | PLF | 15,97 | 81,03 | 79,41 | 17,59 | 0,00 | 0,00 | 97,00 |
@@ -8272,8 +8272,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 440 977 440 |  |  |  |  | 440 977 440 |  |
 | › 50.02 – Renseignement de sécurité et de défense | 120 945 807 |  |  |  |  | 120 945 807 | 120 945 807 |
 | + | 105 851 383 |  |  |  |  | 105 851 383 |  |
-| 51 – Prospective de défense - | 25 279 064 |  |  |  |  | 25 279 064 | 25 279 064 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 373 623 |  |  |  |  | 25 373 623 |  |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 279 064 |  |  |  |  | 25 279 064 | 25 279 064 |
+| + | 25 373 623 |  |  |  |  | 25 373 623 |  |
 | › 51.01 – DGRIS / Administration centrale | 25 279 064 |  |  |  |  | 25 279 064 | 25 279 064 |
 | + | 25 373 623 |  |  |  |  | 25 373 623 |  |
 | 52 – Relations internationales | 86 469 979 |  |  |  |  | 86 469 979 | 86 469 979 |
@@ -8307,26 +8307,26 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 145 664 666 |  |  |  |  | 145 664 666 |  |
 | 54.07 – Systèmes d'information et de communication | 536 241 165 |  |  |  |  | 536 241 165 | 536 241 165 |
 | + | 489 025 098 |  |  |  |  | 489 025 098 |  |
-| 55 – Préparation des forces terrestres - | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 7 189 790 710 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 6 849 890 114 | -1 742 |  |  |  | 6 849 888 372 |  |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 7 189 790 710 |
+| + | 6 849 890 114 | -1 742 |  |  |  | 6 849 888 372 |  |
 | 55.01 – Ressources humaines des forces terrestres | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 7 189 790 710 |
 | + | 6 849 890 114 | -1 742 |  |  |  | 6 849 888 372 |  |
-| 56 – Préparation des forces navales - | 2 335 352 642 |  |  |  |  | 2 335 352 642 | 2 335 352 642 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 404 634 982 |  |  |  |  | 2 404 634 982 |  |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 335 352 642 |  |  |  |  | 2 335 352 642 | 2 335 352 642 |
+| + | 2 404 634 982 |  |  |  |  | 2 404 634 982 |  |
 | 56.01 – Ressources humaines des forces navales | 2 335 352 642 |  |  |  |  | 2 335 352 642 | 2 335 352 642 |
 | + | 2 405 840 384 |  |  |  |  | 2 405 840 384 |  |
 | 56.02 – Rémunérations des ouvriers de l'État de la DCNS | -1 205 402 |  |  |  |  | -1 205 402 |  |
-| 57 – Préparation des forces aériennes- | 2 493 308 054 |  |  |  |  | 2 493 308 054 | 2 493 308 054 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 490 163 737 |  |  |  |  | 2 490 163 737 |  |
+| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 493 308 054 |  |  |  |  | 2 493 308 054 | 2 493 308 054 |
+| + | 2 490 163 737 |  |  |  |  | 2 490 163 737 |  |
 | 57.01 – Ressources humaines des forces aériennes | 2 493 308 054 |  |  |  |  | 2 493 308 054 | 2 493 308 054 |
 | + | 2 459 079 799 |  |  |  |  | 2 459 079 799 |  |
 | 57.02 – Service industriel aéronautique(SIAé) | 31 083 938 |  |  |  |  | 31 083 938 |  |
-| 58 – Logistique et soutien interarmées - | 2 551 080 299 |  |  |  |  | 2 551 080 299 | 2 825 371 378 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 817 964 830 |  |  |  |  | 2 817 964 830 |  |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 551 080 299 |  |  |  |  | 2 551 080 299 | 2 825 371 378 |
+| + | 2 817 964 830 |  |  |  |  | 2 817 964 830 |  |
 | 58.01 – Fonction pétrolière | 123 982 019 |  |  |  |  | 123 982 019 | 123 982 019 |
 | + | 124 873 594 |  |  |  |  | 124 873 594 |  |
-| 58.02 – Logistique et soutien interarmées / | 38 588 034 |  |  |  |  | 38 588 034 | 38 588 034 |
-| + CICoS | 63 271 478 |  |  |  |  | 63 271 478 |  |
+| 58.02 – Logistique et soutien interarmées / CICoS | 38 588 034 |  |  |  |  | 38 588 034 | 38 588 034 |
+| + | 63 271 478 |  |  |  |  | 63 271 478 |  |
 | 58.03 – Soutiens complémentaires | 2 995 089 |  |  |  |  | 2 995 089 |  |
 | 58.04 – Service interarmées des munitions | 82 718 183 |  |  |  |  | 82 718 183 | 82 718 183 |
 | + | 81 198 355 |  |  |  |  | 81 198 355 |  |
@@ -8334,8 +8334,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 1 446 506 249 |  |  |  |  | 1 446 506 249 |  |
 | 58.06 – Fonction santé | 836 758 555 |  |  |  |  | 836 758 555 | 1 111 049 634 |
 | + | 1 099 120 065 |  |  |  |  | 1 099 120 065 |  |
-| 59 – Surcoûts liés aux opérations - | 286 000 000 |  |  |  |  | 286 000 000 | 286 000 000 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 383 124 781 |  |  |  |  | 383 124 781 |  |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 286 000 000 |  |  |  |  | 286 000 000 | 286 000 000 |
+| + | 383 124 781 |  |  |  |  | 383 124 781 |  |
 | 59.01 – Surcoûts liés aux opérations extérieures | 245 000 000 |  |  |  |  | 245 000 000 | 245 000 000 |
 | + | 282 538 623 |  |  |  |  | 282 538 623 |  |
 | 59.02 – Surcoûts liés aux opérations intérieures | 41 000 000 |  |  |  |  | 41 000 000 | 41 000 000 |
@@ -8378,8 +8378,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 61 105 677 |  |  |  |  | 61 105 677 |  |
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | 48 192 645 |  |  |  |  | 48 192 645 | 48 192 645 |
 | + | 46 137 754 |  |  |  |  | 46 137 754 |  |
-| 65 – Journée défense et citoyenneté - | 81 379 853 |  |  |  |  | 81 379 853 | 81 379 853 |
-| + Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 81 272 809 |  |  |  |  | 81 272 809 |  |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 81 379 853 |  |  |  |  | 81 379 853 | 81 379 853 |
+| + | 81 272 809 |  |  |  |  | 81 272 809 |  |
 | 66 – Rayonnement et contribution extérieure | 24 244 882 |  |  |  |  | 24 244 882 | 24 244 882 |
 | + | 63 928 758 |  |  |  |  | 63 928 758 |  |
 | 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | -8 985 916 |  |  |  |  | -8 985 916 |  |
@@ -8394,24 +8394,24 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | 67 – Pilotage, soutien et communication - dépenses de | 96 933 067 |  |  |  |  | 96 933 067 | 96 933 067 |
 | + | 90 320 783 |  |  |  |  | 90 320 783 |  |
 | personnel des cabinets et des organismes rattachés / RH |  |  |  |  |  |  |  |
-| 67.01 – Sous-Direction des Bureau des | 44 000 637 |  |  |  |  | 44 000 637 | 44 000 637 |
-| + Cabinets - Cabinet du Ministre de la | 41 002 737 |  |  |  |  | 41 002 737 |  |
+| 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la | 44 000 637 |  |  |  |  | 44 000 637 | 44 000 637 |
+| + | 41 002 737 |  |  |  |  | 41 002 737 |  |
 | Défense - Cabinet du Secrétaire d'État aux anciens combattants - |  |  |  |  |  |  |  |
 | Bureau des Officiers Généraux |  |  |  |  |  |  |  |
 | 67.02 – Contrôle général des armées | 20 740 862 |  |  |  |  | 20 740 862 | 20 740 862 |
 | + | 20 224 291 |  |  |  |  | 20 224 291 |  |
 | 67.03 – Direction Générale des Systèmes d'Information et de Communication | 6 741 163 |  |  |  |  | 6 741 163 | 6 741 163 |
 | + | 5 294 876 |  |  |  |  | 5 294 876 |  |
-| 67.04 – Délégation à l'Information et la | 10 920 642 |  |  |  |  | 10 920 642 | 10 920 642 |
-| + Communication de la Défense | 10 518 363 |  |  |  |  | 10 518 363 |  |
+| 67.04 – Délégation à l'Information et la Communication de la Défense | 10 920 642 |  |  |  |  | 10 920 642 | 10 920 642 |
+| + | 10 518 363 |  |  |  |  | 10 518 363 |  |
 | + | 4 654 040 |  |  |  |  | 4 654 040 | 4 654 040 |
 | Prévision LFI 2018 Consommation 2018 |  |  |  |  |  |  |  |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 211 200 |  |  |  | nanc res | 5 211 200 |  |
-| › 67.06 – Contrôle Budgétaire et Comptable | 7 510 266 |  |  |  |  | 7 510 266 | 7 510 266 |
-| + Ministériel défense - Agence | 5 645 998 |  |  |  |  | 5 645 998 |  |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence | 7 510 266 |  |  |  |  | 7 510 266 | 7 510 266 |
+| + | 5 645 998 |  |  |  |  | 5 645 998 |  |
 | › Comptable des Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des | 2 365 457 |  |  |  |  | 2 365 457 | 2 365 457 |
-| + Installations, moyens et activités de la Défense(libellé modifié) | 2 423 318 |  |  |  |  | 2 423 318 |  |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense(libellé modifié) | 2 365 457 |  |  |  |  | 2 365 457 | 2 365 457 |
+| + | 2 423 318 |  |  |  |  | 2 423 318 |  |
 | Total des AE prévues en LFI | 20 286 955 933 | 948 026 906 | 1 909 946 610 | 24 815 310 | 7 920 496 | 23 177 665 255 | 23 475 663 979 |
 | Ouvertures par voie de FDC et ADP | \+291 979 734 |  |  |  | \+21 544 707 | \+313 524 441 |  |
 | Ouvertures/annulations (hors FDC et ADP) | -105 225 116 |  |  |  | \+663 605 533 | \+558 380 417 |  |
@@ -8461,8 +8461,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 440 977 440 |  |  |  |  | 440 977 440 |  |
 | › 50.02 – Renseignement de sécurité et de défense | 120 945 807 |  |  |  |  | 120 945 807 | 120 945 807 |
 | + | 105 851 383 |  |  |  |  | 105 851 383 |  |
-| 51 – Prospective de défense - | 25 279 064 |  |  |  |  | 25 279 064 | 25 279 064 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 373 623 |  |  |  |  | 25 373 623 |  |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 279 064 |  |  |  |  | 25 279 064 | 25 279 064 |
+| + | 25 373 623 |  |  |  |  | 25 373 623 |  |
 | › 51.01 – DGRIS / Administration centrale | 25 279 064 |  |  |  |  | 25 279 064 | 25 279 064 |
 | + | 25 373 623 |  |  |  |  | 25 373 623 |  |
 | 52 – Relations internationales | 86 469 979 |  |  |  |  | 86 469 979 | 86 469 979 |
@@ -8496,26 +8496,26 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 145 664 666 |  |  |  |  | 145 664 666 |  |
 | 54.07 – Systèmes d'information et de communication | 536 241 165 |  |  |  |  | 536 241 165 | 536 241 165 |
 | + | 489 025 098 |  |  |  |  | 489 025 098 |  |
-| 55 – Préparation des forces terrestres - | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 7 189 790 710 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 6 849 890 114 | -1 742 |  |  |  | 6 849 888 372 |  |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 7 189 790 710 |
+| + | 6 849 890 114 | -1 742 |  |  |  | 6 849 888 372 |  |
 | 55.01 – Ressources humaines des forces terrestres | 7 188 750 710 |  |  |  |  | 7 188 750 710 | 7 189 790 710 |
 | + | 6 849 890 114 | -1 742 |  |  |  | 6 849 888 372 |  |
-| 56 – Préparation des forces navales - | 2 335 352 642 |  |  |  |  | 2 335 352 642 | 2 335 352 642 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 404 634 982 |  |  |  |  | 2 404 634 982 |  |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 335 352 642 |  |  |  |  | 2 335 352 642 | 2 335 352 642 |
+| + | 2 404 634 982 |  |  |  |  | 2 404 634 982 |  |
 | 56.01 – Ressources humaines des forces navales | 2 335 352 642 |  |  |  |  | 2 335 352 642 | 2 335 352 642 |
 | + | 2 405 840 384 |  |  |  |  | 2 405 840 384 |  |
 | 56.02 – Rémunérations des ouvriers de l'État de la DCNS | -1 205 402 |  |  |  |  | -1 205 402 |  |
-| 57 – Préparation des forces aériennes- | 2 493 308 054 |  |  |  |  | 2 493 308 054 | 2 493 308 054 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 490 163 737 |  |  |  |  | 2 490 163 737 |  |
+| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 493 308 054 |  |  |  |  | 2 493 308 054 | 2 493 308 054 |
+| + | 2 490 163 737 |  |  |  |  | 2 490 163 737 |  |
 | 57.01 – Ressources humaines des forces aériennes | 2 493 308 054 |  |  |  |  | 2 493 308 054 | 2 493 308 054 |
 | + | 2 459 079 799 |  |  |  |  | 2 459 079 799 |  |
 | 57.02 – Service industriel aéronautique(SIAé) | 31 083 938 |  |  |  |  | 31 083 938 |  |
-| 58 – Logistique et soutien interarmées - | 2 551 080 299 |  |  |  |  | 2 551 080 299 | 2 825 371 378 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 817 964 830 |  |  |  |  | 2 817 964 830 |  |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 551 080 299 |  |  |  |  | 2 551 080 299 | 2 825 371 378 |
+| + | 2 817 964 830 |  |  |  |  | 2 817 964 830 |  |
 | 58.01 – Fonction pétrolière | 123 982 019 |  |  |  |  | 123 982 019 | 123 982 019 |
 | + | 124 873 594 |  |  |  |  | 124 873 594 |  |
-| 58.02 – Logistique et soutien interarmées / | 38 588 034 |  |  |  |  | 38 588 034 | 38 588 034 |
-| + CICoS | 63 271 478 |  |  |  |  | 63 271 478 |  |
+| 58.02 – Logistique et soutien interarmées / CICoS | 38 588 034 |  |  |  |  | 38 588 034 | 38 588 034 |
+| + | 63 271 478 |  |  |  |  | 63 271 478 |  |
 | 58.03 – Soutiens complémentaires | 2 995 089 |  |  |  |  | 2 995 089 |  |
 | 58.04 – Service interarmées des munitions | 82 718 183 |  |  |  |  | 82 718 183 | 82 718 183 |
 | + | 81 198 355 |  |  |  |  | 81 198 355 |  |
@@ -8523,8 +8523,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 1 446 506 249 |  |  |  |  | 1 446 506 249 |  |
 | 58.06 – Fonction santé | 836 758 555 |  |  |  |  | 836 758 555 | 1 111 049 634 |
 | + | 1 099 120 065 |  |  |  |  | 1 099 120 065 |  |
-| 59 – Surcoûts liés aux opérations - | 286 000 000 |  |  |  |  | 286 000 000 | 286 000 000 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 383 124 781 |  |  |  |  | 383 124 781 |  |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 286 000 000 |  |  |  |  | 286 000 000 | 286 000 000 |
+| + | 383 124 781 |  |  |  |  | 383 124 781 |  |
 | 59.01 – Surcoûts liés aux opérations extérieures | 245 000 000 |  |  |  |  | 245 000 000 | 245 000 000 |
 | + | 282 538 623 |  |  |  |  | 282 538 623 |  |
 | 59.02 – Surcoûts liés aux opérations intérieures | 41 000 000 |  |  |  |  | 41 000 000 | 41 000 000 |
@@ -8567,8 +8567,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 61 105 677 |  |  |  |  | 61 105 677 |  |
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | 48 192 645 |  |  |  |  | 48 192 645 | 48 192 645 |
 | + | 46 137 754 |  |  |  |  | 46 137 754 |  |
-| 65 – Journée défense et citoyenneté - | 81 379 853 |  |  |  |  | 81 379 853 | 81 379 853 |
-| + Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 81 272 809 |  |  |  |  | 81 272 809 |  |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 81 379 853 |  |  |  |  | 81 379 853 | 81 379 853 |
+| + | 81 272 809 |  |  |  |  | 81 272 809 |  |
 | 66 – Rayonnement et contribution extérieure | 24 244 882 |  |  |  |  | 24 244 882 | 24 244 882 |
 | + | 63 928 758 |  |  |  |  | 63 928 758 |  |
 | 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | -8 985 916 |  |  |  |  | -8 985 916 |  |
@@ -8583,24 +8583,24 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | 67 – Pilotage, soutien et communication - dépenses de | 96 933 067 |  |  |  |  | 96 933 067 | 96 933 067 |
 | + | 90 320 783 |  |  |  |  | 90 320 783 |  |
 | personnel des cabinets et des organismes rattachés / RH |  |  |  |  |  |  |  |
-| 67.01 – Sous-Direction des Bureau des | 44 000 637 |  |  |  |  | 44 000 637 | 44 000 637 |
-| + Cabinets - Cabinet du Ministre de la | 41 002 737 |  |  |  |  | 41 002 737 |  |
+| 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la | 44 000 637 |  |  |  |  | 44 000 637 | 44 000 637 |
+| + | 41 002 737 |  |  |  |  | 41 002 737 |  |
 | Défense - Cabinet du Secrétaire d'État aux anciens combattants - |  |  |  |  |  |  |  |
 | Bureau des Officiers Généraux |  |  |  |  |  |  |  |
 | 67.02 – Contrôle général des armées | 20 740 862 |  |  |  |  | 20 740 862 | 20 740 862 |
 | + | 20 224 291 |  |  |  |  | 20 224 291 |  |
 | 67.03 – Direction Générale des Systèmes d'Information et de Communication | 6 741 163 |  |  |  |  | 6 741 163 | 6 741 163 |
 | + | 5 294 876 |  |  |  |  | 5 294 876 |  |
-| 67.04 – Délégation à l'Information et la | 10 920 642 |  |  |  |  | 10 920 642 | 10 920 642 |
-| + Communication de la Défense | 10 518 363 |  |  |  |  | 10 518 363 |  |
+| 67.04 – Délégation à l'Information et la Communication de la Défense | 10 920 642 |  |  |  |  | 10 920 642 | 10 920 642 |
+| + | 10 518 363 |  |  |  |  | 10 518 363 |  |
 | + | 4 654 040 |  |  |  |  | 4 654 040 | 4 654 040 |
 | Prévision LFI 2018 Consommation 2018 |  |  |  |  |  |  |  |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 211 200 |  |  |  | nanc res | 5 211 200 |  |
-| › 67.06 – Contrôle Budgétaire et Comptable | 7 510 266 |  |  |  |  | 7 510 266 | 7 510 266 |
-| + Ministériel défense - Agence | 5 645 998 |  |  |  |  | 5 645 998 |  |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence | 7 510 266 |  |  |  |  | 7 510 266 | 7 510 266 |
+| + | 5 645 998 |  |  |  |  | 5 645 998 |  |
 | › Comptable des Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des | 2 365 457 |  |  |  |  | 2 365 457 | 2 365 457 |
-| + Installations, moyens et activités de la Défense(libellé modifié) | 2 423 318 |  |  |  |  | 2 423 318 |  |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense(libellé modifié) | 2 365 457 |  |  |  |  | 2 365 457 | 2 365 457 |
+| + | 2 423 318 |  |  |  |  | 2 423 318 |  |
 | Total des CP prévus en LFI | 20 286 955 933 | 944 700 879 | 1 556 487 320 | 24 781 302 | 32 772 738 | 22 845 698 172 | 23 143 696 896 |
 | Ouvertures par voie de FDC et ADP | \+291 979 734 |  |  |  | \+21 544 707 | \+313 524 441 |  |
 | Ouvertures/annulations (hors FDC et ADP) | -105 225 116 |  |  |  | -28 318 297 | -133 543 413 |  |
@@ -8652,8 +8652,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 420 694 221 |  |  |  |  |  | 420 694 221 |
 | › 50.02 – Renseignement de sécurité et de défense | 105 547 900 |  |  |  |  | 105 547 900 | 105 547 900 |
 | + | 100 166 924 |  |  |  |  |  | 100 166 924 |
-| 51 – Prospective de défense - | 25 702 225 |  |  |  |  | 25 702 225 | 25 702 225 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 24 063 374 |  |  |  |  |  | 24 063 374 |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 702 225 |  |  |  |  | 25 702 225 | 25 702 225 |
+| + | 24 063 374 |  |  |  |  |  | 24 063 374 |
 | › 51.01 – DGRIS / Administration centrale | 25 702 225 |  |  |  |  | 25 702 225 | 25 702 225 |
 | + | 24 063 374 |  |  |  |  |  | 24 063 374 |
 | 52 – Relations internationales | 86 440 115 |  |  |  |  | 86 440 115 | 86 440 115 |
@@ -8687,26 +8687,26 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 138 869 790 |  |  |  |  |  | 138 869 790 |
 | 54.07 – Systèmes d'information et de communication | 503 145 685 |  |  |  |  | 503 145 685 | 503 145 685 |
 | + | 494 012 067 |  |  |  |  |  | 494 012 067 |
-| 55 – Préparation des forces terrestres - | 6 866 799 415 |  |  |  |  | 6 866 799 415 | 6 867 839 415 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 6 706 265 903 |  |  |  |  |  | 6 706 265 903 |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 6 866 799 415 |  |  |  |  | 6 866 799 415 | 6 867 839 415 |
+| + | 6 706 265 903 |  |  |  |  |  | 6 706 265 903 |
 | 55.01 – Ressources humaines des forces terrestres | 6 866 799 415 |  |  |  |  | 6 866 799 415 | 6 867 839 415 |
 | + | 6 706 265 903 |  |  |  |  |  | 6 706 265 903 |
-| 56 – Préparation des forces navales - | 2 416 844 649 |  |  |  |  | 2 416 844 649 | 2 416 844 649 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 406 904 659 |  |  |  |  |  | 2 406 904 659 |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 416 844 649 |  |  |  |  | 2 416 844 649 | 2 416 844 649 |
+| + | 2 406 904 659 |  |  |  |  |  | 2 406 904 659 |
 | 56.01 – Ressources humaines des forces navales | 2 416 844 649 |  |  |  |  | 2 416 844 649 | 2 416 844 649 |
 | + | 2 376 913 489 |  |  |  |  |  | 2 376 913 489 |
 | 56.02 – Rémunérations des ouvriers de l'État de la DCNS | 29 991 170 |  |  |  |  |  | 29 991 170 |
-| 57 – Préparation des forces aériennes- | 2 555 533 552 |  |  |  |  | 2 555 533 552 | 2 555 533 552 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 494 994 961 |  |  |  |  |  | 2 494 994 961 |
+| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 555 533 552 |  |  |  |  | 2 555 533 552 | 2 555 533 552 |
+| + | 2 494 994 961 |  |  |  |  |  | 2 494 994 961 |
 | 57.01 – Ressources humaines des forces aériennes | 2 555 533 552 |  |  |  |  | 2 555 533 552 | 2 555 533 552 |
 | + | 2 445 057 336 |  |  |  |  |  | 2 445 057 336 |
 | 57.02 – Service industriel aéronautique(SIAé) | 49 937 625 |  |  |  |  |  | 49 937 625 |
-| 58 – Logistique et soutien interarmées - | 2 439 170 879 |  |  |  |  | 2 439 170 879 | 2 719 780 352 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 816 700 267 | 40 |  |  |  |  | 2 816 700 307 |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 439 170 879 |  |  |  |  | 2 439 170 879 | 2 719 780 352 |
+| + | 2 816 700 267 | 40 |  |  |  |  | 2 816 700 307 |
 | 58.01 – Fonction pétrolière | 130 990 575 |  |  |  |  | 130 990 575 | 130 990 575 |
 | + | 121 140 626 |  |  |  |  |  | 121 140 626 |
-| 58.02 – Logistique et soutien interarmées / | 38 918 689 |  |  |  |  | 38 918 689 | 38 918 689 |
-| + CICoS | 70 623 607 |  |  |  |  |  | 70 623 607 |
+| 58.02 – Logistique et soutien interarmées / CICoS | 38 918 689 |  |  |  |  | 38 918 689 | 38 918 689 |
+| + | 70 623 607 |  |  |  |  |  | 70 623 607 |
 | 58.03 – Soutiens complémentaires | 63 434 |  |  |  |  | 63 434 | 63 434 |
 | + | 3 736 797 |  |  |  |  |  | 3 736 797 |
 | 58.04 – Service interarmées des munitions | 81 241 988 |  |  |  |  | 81 241 988 | 81 241 988 |
@@ -8715,8 +8715,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 1 465 643 938 | 40 |  |  |  |  | 1 465 643 978 |
 | 58.06 – Fonction santé | 774 079 081 |  |  |  |  | 774 079 081 | 1 054 688 554 |
 | + | 1 077 557 159 |  |  |  |  |  | 1 077 557 159 |
-| 59 – Surcoûts liés aux opérations - | 211 000 000 |  |  |  |  | 211 000 000 | 211 000 000 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 414 495 443 |  |  |  |  |  | 414 495 443 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 211 000 000 |  |  |  |  | 211 000 000 | 211 000 000 |
+| + | 414 495 443 |  |  |  |  |  | 414 495 443 |
 | 59.01 – Surcoûts liés aux opérations extérieures | 170 000 000 |  |  |  |  | 170 000 000 | 170 000 000 |
 | + | 292 330 347 |  |  |  |  |  | 292 330 347 |
 | 59.02 – Surcoûts liés aux opérations intérieures | 41 000 000 |  |  |  |  | 41 000 000 | 41 000 000 |
@@ -8759,8 +8759,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 57 794 428 |  |  |  |  |  | 57 794 428 |
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | 48 073 267 |  |  |  |  | 48 073 267 | 48 073 267 |
 | + | 45 944 321 |  |  |  |  |  | 45 944 321 |
-| 65 – Journée défense et citoyenneté - | 69 658 263 |  |  |  |  | 69 658 263 | 69 658 263 |
-| + Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 75 730 979 |  |  |  |  |  | 75 730 979 |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 69 658 263 |  |  |  |  | 69 658 263 | 69 658 263 |
+| + | 75 730 979 |  |  |  |  |  | 75 730 979 |
 | 66 – Rayonnement et contribution extérieure | 24 117 672 |  |  |  |  | 24 117 672 | 24 117 672 |
 | + | 70 279 745 |  |  |  |  |  | 70 279 745 |
 | 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | -15 586 098 |  |  |  |  |  | -15 586 098 |
@@ -8775,24 +8775,24 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | 67 – Pilotage, soutien et communication - dépenses de | 91 053 536 |  |  |  |  | 91 053 536 | 91 053 536 |
 | + | 86 983 740 |  |  |  |  |  | 86 983 740 |
 | personnel des cabinets et des organismes rattachés / RH |  |  |  |  |  |  |  |
-| 67.01 – Sous-Direction des Bureau des | 39 320 386 |  |  |  |  | 39 320 386 | 39 320 386 |
-| + Cabinets - Cabinet du Ministre de la | 41 031 681 |  |  |  |  |  | 41 031 681 |
+| 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la | 39 320 386 |  |  |  |  | 39 320 386 | 39 320 386 |
+| + | 41 031 681 |  |  |  |  |  | 41 031 681 |
 | Défense - Cabinet du Secrétaire d'État aux anciens combattants - |  |  |  |  |  |  |  |
 | Bureau des Officiers Généraux |  |  |  |  |  |  |  |
 | 67.02 – Contrôle général des armées | 17 580 169 |  |  |  |  | 17 580 169 | 17 580 169 |
 | + | 20 267 503 |  |  |  |  |  | 20 267 503 |
 | 67.03 – Direction Générale des Systèmes d'Information et de Communication | 6 776 371 |  |  |  |  | 6 776 371 | 6 776 371 |
 | + | 5 306 649 |  |  |  |  |  | 5 306 649 |
-| 67.04 – Délégation à l'Information et la | 10 748 967 |  |  |  |  | 10 748 967 | 10 748 967 |
-| + Communication de la Défense | 10 454 617 |  |  |  |  |  | 10 454 617 |
+| 67.04 – Délégation à l'Information et la Communication de la Défense | 10 748 967 |  |  |  |  | 10 748 967 | 10 748 967 |
+| + | 10 454 617 |  |  |  |  |  | 10 454 617 |
 | + | 4 584 238 |  |  |  |  | 4 584 238 | 4 584 238 |
 | Prévision LFI 2017 Consommation 2017 |  |  |  |  |  |  |  |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 4 888 793 |  |  |  | nanc res |  | 4 888 793 |
-| › 67.06 – Contrôle Budgétaire et Comptable | 9 809 056 |  |  |  |  | 9 809 056 | 9 809 056 |
-| + Ministériel défense - Agence | 2 718 983 |  |  |  |  |  | 2 718 983 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence | 9 809 056 |  |  |  |  | 9 809 056 | 9 809 056 |
+| + | 2 718 983 |  |  |  |  |  | 2 718 983 |
 | › Comptable des Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des | 2 234 349 |  |  |  |  | 2 234 349 | 2 234 349 |
-| + Installations, moyens et activités de la Défense(libellé modifié) | 2 315 514 |  |  |  |  |  | 2 315 514 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense(libellé modifié) | 2 234 349 |  |  |  |  | 2 234 349 | 2 234 349 |
+| + | 2 315 514 |  |  |  |  |  | 2 315 514 |
 | Total des AE prévues en LFI | 19 761 298 845 | 913 979 377 | 1 467 038 044 | 23 848 272 | 34 341 373 | 22 200 505 911 | 22 504 278 209 |
 | Total des AE consommées | 20 122 277 773 | 1 360 350 682 | 938 802 087 | 15 649 530 | 40 791 373 |  | 22 477 871 445 |
 <!-- /tableau -->
@@ -8839,8 +8839,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 420 694 221 |  |  |  |  |  | 420 694 221 |
 | › 50.02 – Renseignement de sécurité et de défense | 105 547 900 |  |  |  |  | 105 547 900 | 105 547 900 |
 | + | 100 166 924 |  |  |  |  |  | 100 166 924 |
-| 51 – Prospective de défense - | 25 702 225 |  |  |  |  | 25 702 225 | 25 702 225 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 24 063 374 |  |  |  |  |  | 24 063 374 |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 702 225 |  |  |  |  | 25 702 225 | 25 702 225 |
+| + | 24 063 374 |  |  |  |  |  | 24 063 374 |
 | › 51.01 – DGRIS / Administration centrale | 25 702 225 |  |  |  |  | 25 702 225 | 25 702 225 |
 | + | 24 063 374 |  |  |  |  |  | 24 063 374 |
 | 52 – Relations internationales | 86 440 115 |  |  |  |  | 86 440 115 | 86 440 115 |
@@ -8874,26 +8874,26 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 138 869 790 |  |  |  |  |  | 138 869 790 |
 | 54.07 – Systèmes d'information et de communication | 503 145 685 |  |  |  |  | 503 145 685 | 503 145 685 |
 | + | 494 012 067 |  |  |  |  |  | 494 012 067 |
-| 55 – Préparation des forces terrestres - | 6 866 799 415 |  |  |  |  | 6 866 799 415 | 6 867 839 415 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 6 706 265 903 |  |  |  |  |  | 6 706 265 903 |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | 6 866 799 415 |  |  |  |  | 6 866 799 415 | 6 867 839 415 |
+| + | 6 706 265 903 |  |  |  |  |  | 6 706 265 903 |
 | 55.01 – Ressources humaines des forces terrestres | 6 866 799 415 |  |  |  |  | 6 866 799 415 | 6 867 839 415 |
 | + | 6 706 265 903 |  |  |  |  |  | 6 706 265 903 |
-| 56 – Préparation des forces navales - | 2 416 844 649 |  |  |  |  | 2 416 844 649 | 2 416 844 649 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 406 904 659 |  |  |  |  |  | 2 406 904 659 |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 416 844 649 |  |  |  |  | 2 416 844 649 | 2 416 844 649 |
+| + | 2 406 904 659 |  |  |  |  |  | 2 406 904 659 |
 | 56.01 – Ressources humaines des forces navales | 2 416 844 649 |  |  |  |  | 2 416 844 649 | 2 416 844 649 |
 | + | 2 376 913 489 |  |  |  |  |  | 2 376 913 489 |
 | 56.02 – Rémunérations des ouvriers de l'État de la DCNS | 29 991 170 |  |  |  |  |  | 29 991 170 |
-| 57 – Préparation des forces aériennes- | 2 555 533 552 |  |  |  |  | 2 555 533 552 | 2 555 533 552 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 494 994 961 |  |  |  |  |  | 2 494 994 961 |
+| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 555 533 552 |  |  |  |  | 2 555 533 552 | 2 555 533 552 |
+| + | 2 494 994 961 |  |  |  |  |  | 2 494 994 961 |
 | 57.01 – Ressources humaines des forces aériennes | 2 555 533 552 |  |  |  |  | 2 555 533 552 | 2 555 533 552 |
 | + | 2 445 057 336 |  |  |  |  |  | 2 445 057 336 |
 | 57.02 – Service industriel aéronautique(SIAé) | 49 937 625 |  |  |  |  |  | 49 937 625 |
-| 58 – Logistique et soutien interarmées - | 2 439 170 879 |  |  |  |  | 2 439 170 879 | 2 719 780 352 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 816 700 267 | 40 |  |  |  |  | 2 816 700 307 |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | 2 439 170 879 |  |  |  |  | 2 439 170 879 | 2 719 780 352 |
+| + | 2 816 700 267 | 40 |  |  |  |  | 2 816 700 307 |
 | 58.01 – Fonction pétrolière | 130 990 575 |  |  |  |  | 130 990 575 | 130 990 575 |
 | + | 121 140 626 |  |  |  |  |  | 121 140 626 |
-| 58.02 – Logistique et soutien interarmées / | 38 918 689 |  |  |  |  | 38 918 689 | 38 918 689 |
-| + CICoS | 70 623 607 |  |  |  |  |  | 70 623 607 |
+| 58.02 – Logistique et soutien interarmées / CICoS | 38 918 689 |  |  |  |  | 38 918 689 | 38 918 689 |
+| + | 70 623 607 |  |  |  |  |  | 70 623 607 |
 | 58.03 – Soutiens complémentaires | 63 434 |  |  |  |  | 63 434 | 63 434 |
 | + | 3 736 797 |  |  |  |  |  | 3 736 797 |
 | 58.04 – Service interarmées des munitions | 81 241 988 |  |  |  |  | 81 241 988 | 81 241 988 |
@@ -8902,8 +8902,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 1 465 643 938 | 40 |  |  |  |  | 1 465 643 978 |
 | 58.06 – Fonction santé | 774 079 081 |  |  |  |  | 774 079 081 | 1 054 688 554 |
 | + | 1 077 557 159 |  |  |  |  |  | 1 077 557 159 |
-| 59 – Surcoûts liés aux opérations - | 211 000 000 |  |  |  |  | 211 000 000 | 211 000 000 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 414 495 443 |  |  |  |  |  | 414 495 443 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 211 000 000 |  |  |  |  | 211 000 000 | 211 000 000 |
+| + | 414 495 443 |  |  |  |  |  | 414 495 443 |
 | 59.01 – Surcoûts liés aux opérations extérieures | 170 000 000 |  |  |  |  | 170 000 000 | 170 000 000 |
 | + | 292 330 347 |  |  |  |  |  | 292 330 347 |
 | 59.02 – Surcoûts liés aux opérations intérieures | 41 000 000 |  |  |  |  | 41 000 000 | 41 000 000 |
@@ -8946,8 +8946,8 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | + | 57 794 428 |  |  |  |  |  | 57 794 428 |
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | 48 073 267 |  |  |  |  | 48 073 267 | 48 073 267 |
 | + | 45 944 321 |  |  |  |  |  | 45 944 321 |
-| 65 – Journée défense et citoyenneté - | 69 658 263 |  |  |  |  | 69 658 263 | 69 658 263 |
-| + Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 75 730 979 |  |  |  |  |  | 75 730 979 |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée" | 69 658 263 |  |  |  |  | 69 658 263 | 69 658 263 |
+| + | 75 730 979 |  |  |  |  |  | 75 730 979 |
 | 66 – Rayonnement et contribution extérieure | 24 117 672 |  |  |  |  | 24 117 672 | 24 117 672 |
 | + | 70 279 745 |  |  |  |  |  | 70 279 745 |
 | 66.01 – Pilotage, soutien et communication - effectifs sortants remboursés sous PMEA Mindef | -15 586 098 |  |  |  |  |  | -15 586 098 |
@@ -8962,24 +8962,24 @@ Ainsi, le cinquième plan handicap 2016-2018 s'articule en trois axes d'effort :
 | 67 – Pilotage, soutien et communication - dépenses de | 91 053 536 |  |  |  |  | 91 053 536 | 91 053 536 |
 | + | 86 983 740 |  |  |  |  |  | 86 983 740 |
 | personnel des cabinets et des organismes rattachés / RH |  |  |  |  |  |  |  |
-| 67.01 – Sous-Direction des Bureau des | 39 320 386 |  |  |  |  | 39 320 386 | 39 320 386 |
-| + Cabinets - Cabinet du Ministre de la | 41 031 681 |  |  |  |  |  | 41 031 681 |
+| 67.01 – Sous-Direction des Bureau des Cabinets - Cabinet du Ministre de la | 39 320 386 |  |  |  |  | 39 320 386 | 39 320 386 |
+| + | 41 031 681 |  |  |  |  |  | 41 031 681 |
 | Défense - Cabinet du Secrétaire d'État aux anciens combattants - |  |  |  |  |  |  |  |
 | Bureau des Officiers Généraux |  |  |  |  |  |  |  |
 | 67.02 – Contrôle général des armées | 17 580 169 |  |  |  |  | 17 580 169 | 17 580 169 |
 | + | 20 267 503 |  |  |  |  |  | 20 267 503 |
 | 67.03 – Direction Générale des Systèmes d'Information et de Communication | 6 776 371 |  |  |  |  | 6 776 371 | 6 776 371 |
 | + | 5 306 649 |  |  |  |  |  | 5 306 649 |
-| 67.04 – Délégation à l'Information et la | 10 748 967 |  |  |  |  | 10 748 967 | 10 748 967 |
-| + Communication de la Défense | 10 454 617 |  |  |  |  |  | 10 454 617 |
+| 67.04 – Délégation à l'Information et la Communication de la Défense | 10 748 967 |  |  |  |  | 10 748 967 | 10 748 967 |
+| + | 10 454 617 |  |  |  |  |  | 10 454 617 |
 | + | 4 584 238 |  |  |  |  | 4 584 238 | 4 584 238 |
 | Prévision LFI 2017 Consommation 2017 |  |  |  |  |  |  |  |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 4 888 793 |  |  |  | nanc res |  | 4 888 793 |
-| › 67.06 – Contrôle Budgétaire et Comptable | 9 809 056 |  |  |  |  | 9 809 056 | 9 809 056 |
-| + Ministériel défense - Agence | 2 718 983 |  |  |  |  |  | 2 718 983 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence | 9 809 056 |  |  |  |  | 9 809 056 | 9 809 056 |
+| + | 2 718 983 |  |  |  |  |  | 2 718 983 |
 | › Comptable des Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des | 2 234 349 |  |  |  |  | 2 234 349 | 2 234 349 |
-| + Installations, moyens et activités de la Défense(libellé modifié) | 2 315 514 |  |  |  |  |  | 2 315 514 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense(libellé modifié) | 2 234 349 |  |  |  |  | 2 234 349 | 2 234 349 |
+| + | 2 315 514 |  |  |  |  |  | 2 315 514 |
 | Total des CP prévus en LFI | 19 761 298 845 | 1 003 066 820 | 1 099 471 454 | 33 515 582 | 9 341 373 | 21 906 694 074 | 22 210 466 372 |
 | Total des CP consommés | 20 122 277 773 | 1 324 911 045 | 861 595 270 | 25 967 839 | 11 291 373 |  | 22 346 043 300 |
 <!-- /tableau -->
@@ -14736,8 +14736,8 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 | opérations aériennes (SCCOA) |  |  |  |  |  |
 | 07.25 – Commander et conduire - Système d'information TERRE | 25 885 223 | 26 460 110 |  | 52 345 333 | 52 345 333 |
 | + | 27 209 475 | 3 825 298 |  |  | 31 034 773 |
-| 07.27 – Commander et conduire - | 31 918 459 | 23 399 027 |  | 55 317 486 | 55 317 486 |
-| + Géographie numérique | 51 210 283 | 10 234 627 |  |  | 61 444 910 |
+| 07.27 – Commander et conduire - Géographie numérique | 31 918 459 | 23 399 027 |  | 55 317 486 | 55 317 486 |
+| + | 51 210 283 | 10 234 627 |  |  | 61 444 910 |
 | 07.28 – Commander et conduire - Autres opérations | 684 187 | 36 816 420 |  | 37 500 607 | 40 028 198 |
 | + | 15 989 810 | 21 659 953 |  |  | 37 649 763 |
 | 07.29 – Commander et conduire - Système d'information des armées (SIA) | 20 721 970 | 79 571 272 |  | 100 293 242 | 100 293 242 |
@@ -14762,18 +14762,18 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 | + | 193 614 135 | 48 892 028 | 1 728 245 |  | 244 234 408 |
 | 08.43 – Projeter les forces - Autres opérations | 8 128 350 | 195 659 398 |  | 203 787 748 | 203 787 748 |
 | + | 75 998 094 | 134 253 107 | 0 |  | 210 251 201 |
-| 08.46 – Assurer la mobilité - Rénovation | 7 472 246 | 24 122 555 |  | 31 594 801 | 31 594 801 |
-| + Cougar | 2 919 076 | 12 396 672 |  |  | 15 315 748 |
-| 08.47 – Assurer la mobilité - Hélicoptère | 82 376 130 | 252 772 190 | 1 881 267 | 337 029 587 | 337 029 587 |
-| + NH 90 | 82 365 770 | 290 276 069 | 1 660 823 |  | 374 302 662 |
+| 08.46 – Assurer la mobilité - Rénovation Cougar | 7 472 246 | 24 122 555 |  | 31 594 801 | 31 594 801 |
+| + | 2 919 076 | 12 396 672 |  |  | 15 315 748 |
+| 08.47 – Assurer la mobilité - Hélicoptère NH 90 | 82 376 130 | 252 772 190 | 1 881 267 | 337 029 587 | 337 029 587 |
+| + | 82 365 770 | 290 276 069 | 1 660 823 |  | 374 302 662 |
 | 08.48 – Assurer la mobilité - Autres opérations | 28 168 066 | 49 597 950 |  | 77 766 016 | 77 766 016 |
 | + | 26 162 727 | 37 772 098 |  |  | 63 934 825 |
-| 08.51 – Maintenir le potentiel ami et autre - | 39 110 801 | 39 110 802 |  | 78 221 603 | 78 221 603 |
-| + Porteur polyvalent terrestre (PPT) | -3 811 463 | 104 909 082 |  |  | 101 097 619 |
-| 08.53 – Maintenir le potentiel ami et autre - | 26 319 219 | 23 459 881 |  | 49 779 100 | 50 779 100 |
-| + Autres opérations | 35 559 563 | 2 416 829 |  |  | 37 976 392 |
-| 08.55 – Maintenir le potentiel ami et autre - |  | 180 806 077 |  | 180 806 077 | 180 806 077 |
-| + MRTT | 11 797 281 | 169 115 338 |  |  | 180 912 619 |
+| 08.51 – Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) | 39 110 801 | 39 110 802 |  | 78 221 603 | 78 221 603 |
+| + | -3 811 463 | 104 909 082 |  |  | 101 097 619 |
+| 08.53 – Maintenir le potentiel ami et autre - Autres opérations | 26 319 219 | 23 459 881 |  | 49 779 100 | 50 779 100 |
+| + | 35 559 563 | 2 416 829 |  |  | 37 976 392 |
+| 08.55 – Maintenir le potentiel ami et autre - MRTT |  | 180 806 077 |  | 180 806 077 | 180 806 077 |
+| + | 11 797 281 | 169 115 338 |  |  | 180 912 619 |
 | 09 – Engagement et combat | 672 188 401 | 2 648 614 942 | 25 398 229 | 3 346 201 572 | 3 346 601 572 |
 | + | 843 310 902 | 2 703 076 597 | 23 941 654 |  | 3 570 329 153 |
 | 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | 39 541 958 | 18 319 841 |  | 57 861 799 | 57 861 799 |
@@ -14784,29 +14784,29 @@ Les devis des principales opérations d’armement sont suivis individuellement 
 | + | 113 514 369 | 175 775 195 | 1 028 902 |  | 290 318 466 |
 | 09.66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | 19 352 791 | 29 029 188 |  | 48 381 979 | 48 381 979 |
 | + | 21 463 548 | 19 522 525 |  |  | 40 986 073 |
-| 09.68 – Opérer en milieu hostile - | 70 122 363 | 228 015 397 | 1 679 866 | 299 817 626 | 299 817 626 |
-| + Hélicoptère HAP/HAD TIGRE | 52 644 889 | 172 176 566 | 2 836 409 |  | 227 657 864 |
+| 09.68 – Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE | 70 122 363 | 228 015 397 | 1 679 866 | 299 817 626 | 299 817 626 |
+| + | 52 644 889 | 172 176 566 | 2 836 409 |  | 227 657 864 |
 | 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | 1 010 016 | 52 372 754 |  | 53 382 770 | 53 382 770 |
 | + | 17 585 622 | 16 162 600 |  |  | 33 748 222 |
-| 09.71 – Opérer en milieu hostile - Evolution | 23 701 382 | 10 157 736 |  | 33 859 118 | 33 859 118 |
-| + Exocet | 25 899 005 | 16 551 481 |  |  | 42 450 486 |
+| 09.71 – Opérer en milieu hostile - Evolution Exocet | 23 701 382 | 10 157 736 |  | 33 859 118 | 33 859 118 |
+| + | 25 899 005 | 16 551 481 |  |  | 42 450 486 |
 | 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) |  | 297 586 896 | 8 681 976 | 306 268 872 | 306 268 872 |
 | + | 33 739 383 | 80 070 376 | 1 384 207 |  | 115 193 966 |
-| 09.74 – Opérer en milieu hostile - SNA |  | 571 698 594 |  | 571 698 594 | 571 698 594 |
-| + Barracuda | 8 565 815 | 649 046 625 |  |  | 657 612 440 |
+| 09.74 – Opérer en milieu hostile - SNA Barracuda |  | 571 698 594 |  | 571 698 594 | 571 698 594 |
+| + | 8 565 815 | 649 046 625 |  |  | 657 612 440 |
 | 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations | 157 016 705 | 604 680 001 | 15 036 387 | 776 733 093 | 777 133 093 |
 | + | 265 558 786 | 948 524 746 | 18 692 136 |  | 1 232 775 668 |
 | spéciales |  |  |  |  |  |
-| 09.77 – Opérer en milieu hostile - | 9 539 371 | 181 248 020 |  | 190 787 391 | 190 787 391 |
-| + SCORPION | 17 125 005 | 138 666 265 |  |  | 155 791 270 |
+| 09.77 – Opérer en milieu hostile - SCORPION | 9 539 371 | 181 248 020 |  | 190 787 391 | 190 787 391 |
+| + | 17 125 005 | 138 666 265 |  |  | 155 791 270 |
 | 09.78 – Frapper à distance - Mirage 2000 | 51 093 599 | 92 837 151 |  | 143 930 750 | 143 930 750 |
 | + | 63 020 131 | 71 296 122 |  |  | 134 316 253 |
 | 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | 86 846 894 |  |  | 86 846 894 | 86 846 894 |
 | + | 49 853 026 | 23 595 582 |  |  | 73 448 608 |
 | 10 – Protection et sauvegarde | 112 082 707 | 279 179 602 | 782 335 | 392 044 644 | 393 297 158 |
 | + | 185 017 567 | 184 700 210 | 1 423 369 |  | 371 141 146 |
-| 10.79 – Assurer la sûreté des approches - | 37 257 323 | 166 788 250 |  | 204 045 573 | 205 298 087 |
-| + Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | 44 852 312 | 110 169 740 |  |  | 155 022 052 |
+| 10.79 – Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l'État, de la nation et des citoyens | 37 257 323 | 166 788 250 |  | 204 045 573 | 205 298 087 |
+| + | 44 852 312 | 110 169 740 |  |  | 155 022 052 |
 | 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air | 14 635 292 | 74 818 050 | 782 335 | 90 235 677 | 90 235 677 |
 | + | 89 859 496 | 22 012 779 | 1 423 369 |  | 113 295 644 |
 | futurs (FSAF) |  |  |  |  |  |
@@ -18102,11 +18102,10 @@ AUTORISATION D'ENGAGEMENT SUR TRANCHE FONCTIONNELLE (EN M€)
 | Niveau | Opération | PLF/PLR | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Paiments › 2018 | Paiments › 2019 | Paiments › 2020 | Paiments › >2021 | Paiments › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Autres opérations | PLF | 352,96 | 216,80 | 166,22 | 140,98 | 84,80 | 177,78 | 569,77 |
-| OS | d'armement |  |  |  |  |  |  |  |  |
-| + | (AOA) | PLR | 537,93 | 256,05 | 183,47 | 204,49 | 103,80 | 302,22 | 793,98 |
+| OS | d'armement (AOA) | PLR | 537,93 | 256,05 | 183,47 | 204,49 | 103,80 | 302,22 | 793,98 |
 |  | Programmes à | PLF | 8 747,75 | 1 238,90 | 1 396,84 | 1 072,16 | 906,67 | 6 610,99 | 9 986,66 |
 | OS | ef fet majeur |  |  |  |  |  |  |  |  |
-| + | (PEM) | PLR | 8 737,56 | 1 058,42 | 1 116,42 | 1 241,32 | 1 105,91 | 6 332,33 | 9 795,98 |
+|  | (PEM) | PLR | 8 737,56 | 1 058,42 | 1 116,42 | 1 241,32 | 1 105,91 | 6 332,33 | 9 795,98 |
 | Total écarts |  |  | 174,77 | -141,23 | -263,17 | 232,68 | 218,24 | -154,21 | 33,54 |
 <!-- /tableau -->
 
@@ -18708,14 +18707,11 @@ V – ASPECTS FINANCIERS
 | OP | AOA-PMS | PLF | 163,17 | 143,05 | 86,33 | 96,35 | 61,35 | 62,19 | 306,21 |
 | › |  | PLR | 366,26 | 188,79 | 114,31 | 151,11 | 72,03 | 217,61 | 555,05 |
 |  | HIL (Hélicoptère | PLF | 20,92 | 0,46 | 9,49 | 8,40 | 3,50 | 0,00 | 21,39 |
-| ACT | interarmées |  |  |  |  |  |  |  |  |
-| + | léger) | PLR | 20,27 | 0,26 | 7,36 | 9,30 | 3,87 | 0,00 | 20,53 |
+| ACT | interarmées léger) | PLR | 20,27 | 0,26 | 7,36 | 9,30 | 3,87 | 0,00 | 20,53 |
 |  | PVP (Petit | PLF | 0,01 | 0,00 | 0,00 | 0,00 | 0,00 | 0,01 | 0,01 |
-| ACT | véhicule |  |  |  |  |  |  |  |  |
-| + | protégé) | PLR | 0,80 | 0,00 | 0,00 | 0,00 | 0,00 | 0,80 | 0,80 |
+| ACT | véhicule protégé) | PLR | 0,80 | 0,00 | 0,00 | 0,00 | 0,00 | 0,80 | 0,80 |
 |  | SPRAT (Système de | PLF | 0,77 | 0,00 | 0,00 | 0,00 | 0,00 | 0,77 | 0,77 |
-| ACT | pose rapide de |  |  |  |  |  |  |  |  |
-| + | travures) | PLR | 0,85 | 0,00 | 0,00 | 0,00 | 0,00 | 0,85 | 0,86 |
+| ACT | pose rapide de travures) | PLR | 0,85 | 0,00 | 0,00 | 0,00 | 0,00 | 0,85 | 0,86 |
 | › ACT | VLTP | PLF | 53,25 | 88,89 | 38,35 | 49,03 | 45,32 | 9,44 | 142,14 |
 | › |  | PLR | 51,98 | 82,45 | 21,35 | 60,35 | 37,69 | 15,03 | 134,42 |
 | Total écarts |  |  | 202,05 | 39,10 | 8,85 | 66,97 | 3,43 | 161,89 | 241,15 |
@@ -21140,11 +21136,10 @@ AUTORISATION D'ENGAGEMENT SUR TRANCHE FONCTIONNELLE (EN M€)
 | Niveau | Opération | PLF/PLR | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Paiments › 2018 | Paiments › 2019 | Paiments › 2020 | Paiments › >2020 | Paiments › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Autres opérations | PLF | 208,57 | 163,61 | 131,68 | 109,84 | 64,60 | 66,06 | 372,18 |
-| OS | d'armement |  |  |  |  |  |  |  |  |
-| + | (AOA) | PLR | 298,63 | 112,78 | 118,73 | 119,29 | 77,50 | 95,89 | 411,41 |
+| OS | d'armement (AOA) | PLR | 298,63 | 112,78 | 118,73 | 119,29 | 77,50 | 95,89 | 411,41 |
 |  | Programmes à | PLF | 577,27 | 976,48 | 184,55 | 201,97 | 132,48 | 1 034,74 | 1 553,75 |
 | OS | effet majeur |  |  |  |  |  |  |  |  |
-| + | (PEM) | PLR | 608,53 | 1 230,81 | 153,90 | 218,79 | 134,64 | 1 332,00 | 1 839,34 |
+|  | (PEM) | PLR | 608,53 | 1 230,81 | 153,90 | 218,79 | 134,64 | 1 332,00 | 1 839,34 |
 | Total écarts |  |  | 121,32 | 203,49 | -43,60 | 26,26 | 15,06 | 327,10 | 324,82 |
 <!-- /tableau -->
 

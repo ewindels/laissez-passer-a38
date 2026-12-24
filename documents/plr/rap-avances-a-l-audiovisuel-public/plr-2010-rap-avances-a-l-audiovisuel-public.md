@@ -1649,10 +1649,10 @@ Les comptes sociaux ne seront arrêtés qu’en juin 2010. En voici la version p
 | › T | Impôts, taxes et versements assimilés |  |  | 14.602.086 | 14.055.716 |
 |  | Salaires et traitements |  |  | 14.141.409 | 13.578.036 |
 |  | Charges sociales |  |  | 6.129.220 | 5.903.009 |
-| + I | sur programmes |  |  | 96.341.589 | 100.517.636 |
+| I | sur programmes |  |  | 96.341.589 | 100.517.636 |
 |  | Dotations d'exploitation sur immobilisations |  |  | 1.595.889 | 1.470.410 |
-| + | sur actif circulant |  |  | 1.541.373 | 525.054 |
-| + O | pour risques et charges |  |  | 742.690 | 1.201.655 |
+|  | sur actif circulant |  |  | 1.541.373 | 525.054 |
+| O | pour risques et charges |  |  | 742.690 | 1.201.655 |
 |  | Cotisations GEIE |  |  | 50.974.997 | 50.984.908 |
 |  | Autres charges de gestion courante |  |  | 13.195.977 | 10.369.761 |
 | › N | TOTAL DES CHARGES D'EXPLOITATION |  |  | 340.952.071 | 338.164.829 |
@@ -2953,14 +2953,14 @@ Le résultat d’exploitation de la SA TV5 MONDE (structurellement déficitaire 
 | Subventions publiques | 5,2 | 102,5 | 145,2 | 252,9 | 72,5 | 325,4 |
 | Redevance | 5,2 | 0,0 | 109,9 | 115,1 | 0,0 | 115,1 |
 | Subvention de l'Etat français - Activité courante | 0,0 | 102,5 | 35,2 | 137,8 | 72,5 | 210,3 |
-| + subvention RFI / France 24 / TV5 Monde / AEF | 0,0 | 102,5 | 35,2 | 137,8 | 72,5 | 210,3 |
-| + dotation budgétaire spécifique | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + réserve légale (prélevée sur subvention MAE) | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| subvention RFI / France 24 / TV5 Monde / AEF | 0,0 | 102,5 | 35,2 | 137,8 | 72,5 | 210,3 |
+| dotation budgétaire spécifique | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| réserve légale (prélevée sur subvention MAE) | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Subvention spécifique - taxe sur les salaires |  |  |  |  |  |  |
 | Subventions des Etats Francophones | 0,0 | 0,0 | 0,0 | 0,0 | 20,2 | 20,2 |
 | Ressources propres | 0,0 | 2,1 | 5,9 | 8,0 | 10,9 | 18,9 |
-| + publicité | 0,0 | 2,1 | 1,2 | 3,3 | 4,2 | 7,5 |
-| + parrainage | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| publicité parrainage | 0,0 | 2,1 | 1,2 | 3,3 | 4,2 | 7,5 |
+| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Subventions Européennes | 0,0 | (0,1) | 1,7 | 1,6 | 0,0 | 1,6 |
 | Abonnements cablo-opérateurs et divers | 0,0 | 0,0 | 0,0 | 0,0 | 6,5 | 6,5 |
 | Autres ressources propres | 0,0 | 0,0 | 3,0 | 3,0 | 0,2 | 3,2 |

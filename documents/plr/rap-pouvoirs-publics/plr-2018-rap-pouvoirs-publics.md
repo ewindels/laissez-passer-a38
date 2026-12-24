@@ -195,13 +195,13 @@ Les dépenses de l’exercice 2018 sont détaillées ci-après par nature de dé
 | --- | --- | --- | --- | --- |
 | Dotation loi de finances | 100 000 000 | 100 000 000 | 103 000 000 | 103 000 000 |
 | Produits propres | 1 200 000 | 1 065 593 | 1 200 000 | 1 631 611 |
-| + recettes du restaurant | 610 000 | 478 643 | 610 000 | 470 478 |
-| + produits locatifs des logements | 250 000 | 188 361 | 250 000 | 158 030 |
-| + participations des parents aux frais de la crèch | 70 000 | 63 826 | 70 000 | 62 935 |
+| recettes du restaurant | 610 000 | 478 643 | 610 000 | 470 478 |
+| produits locatifs des logements | 250 000 | 188 361 | 250 000 | 158 030 |
+| participations des parents aux frais de la crèch | 70 000 | 63 826 | 70 000 | 62 935 |
 | vente de produits, redevances, concessions | 50 000 | 35 181 | 50 000 | 83 242 |
-| + remboursement de plateaux repas | 30 000 | 42 612 | 30 000 | 53 541 |
-| + cessions d'actifs | 10 000 | 28 599 | 10 000 | 17 325 |
-| + autres produits | 180 000 | 228 371 | 644 277 | 786 059 |
+| remboursement de plateaux repas | 30 000 | 42 612 | 30 000 | 53 541 |
+| cessions d'actifs | 10 000 | 28 599 | 10 000 | 17 325 |
+| autres produits | 180 000 | 228 371 | 644 277 | 786 059 |
 | SOUS-TOTAL DES RECETTES | 101 200 000 | 101 065 593 | 104 200 000 | 104 631 611 |
 | Prélèvement sur trésorerie | -950 000 | 2 124 608 | 110 000 | 5 665 500 |
 | TOTAL | 100 250 000 | 103 190 201 | 104 310 000 | 110 297 111 |

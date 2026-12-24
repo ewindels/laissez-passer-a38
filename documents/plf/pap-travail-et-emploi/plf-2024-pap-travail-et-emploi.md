@@ -1648,19 +1648,19 @@ Elles s’élèvent pour 2024 à 1 724,7 M€ en autorisations d’engagement 
 | Effectifs moyens | 245 985 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen | 18,40 |
-| + (B) Allocation équivalent retraite (AER) | 36 384 |
+| (B) Allocation équivalent retraite (AER) | 36 384 |
 | Effectifs moyens | 3 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen | 35,40 |
-| + (C) Allocation de solidarité spécifique formation (ASS-F) | 27 026 627 |
+| (C) Allocation de solidarité spécifique formation (ASS-F) | 27 026 627 |
 | Effectifs moyens | 4 114 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen | 18,00 |
-| + (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) | 43 471 106 |
+| (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) | 43 471 106 |
 | Effectifs moyens | 6 335 |
 | Durée / jours | 365,00 |
 | Coût unitaire moyen | 18,80 |
-| + (E) Allocation fonds intermittents = (a)+(b) | 2 171 979 |
+| (E) Allocation fonds intermittents = (a)+(b) | 2 171 979 |
 | APS (a) | 949 309 |
 | Effectifs moyens | 52 |
 | Durée / jours | 365,00 |

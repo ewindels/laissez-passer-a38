@@ -8371,8 +8371,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |  |  |  |  |  |
 | Consommation 2007 |  |  |  |  |  |  |  |  |
-| › 01 | Stratégie et fonctions d’état-major |  | 10 192 000 | 1 000 000 | 840 000 |  | 12 032 000 | 13 702 000 |
-| + | (libellé modifié) |  | 9 826 252 | 250 866 | 857 098 |  | 10 934 216 |  |
+| › 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 10 192 000 | 1 000 000 | 840 000 |  | 12 032 000 | 13 702 000 |
+| + |  |  | 9 826 252 | 250 866 | 857 098 |  | 10 934 216 |  |
 | ›› 02 | Fonction juridique |  | 3 900 000 |  |  |  | 3 900 000 | 3 900 000 |
 | + |  |  | 5 527 875 | 15 445 |  |  | 5 543 320 |  |
 | ›› 03 | Politique et programmation de l’immobilier et des moyens |  | 271 107 583 | 16 050 000 |  |  | 287 157 583 | 379 887 583 |
@@ -8424,8 +8424,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 | › | programme "soutien de la politiquedel’éducationnationale" de la mission "enseignement scolaire" | 2 506 433 |  |  |  |  | 2 506 433 |  |
 | ›› 21 | Personnels relevant du |  |  |  |  |  |  |  |
 | ›› | programme "Conduite et soutien despolitiquessanitaireset sociales" de la mission "solidarité et intégration" | 1 233 469 |  |  |  |  | 1 233 469 |  |
-| ›› 22 | Personnels des services | 1 082 637 084 |  |  |  |  | 1 082 637 084 | 1 132 237 084 |
-| + | transférés aux collectivités territoriales (nouveau) | 950 581 059 |  |  |  |  | 950 581 059 |  |
+| ›› 22 | Personnels des services transférés aux collectivités territoriales (nouveau) | 1 082 637 084 |  |  |  |  | 1 082 637 084 | 1 132 237 084 |
+| + |  | 950 581 059 |  |  |  |  | 950 581 059 |  |
 | Totaux des AE prévues en LFI |  | 3 574 664 181 | 378 240 820 | 19 987 000 | 1 104 348 |  | 3 973 996 349 | 4 123 386 349 |
 | Ouvertures par voie de FDC et ADP |  | \+45 478 276 | \+58 629 781 |  |  |  | \+104 108 057 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+219 886 465 | \+38 772 291 |  |  |  | \+258 658 756 |  |
@@ -8448,8 +8448,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2007 |  |  |  |  |  |  |  |  |
 | Consommation 2007 |  |  |  |  |  |  |  |  |
-| › 01 | Stratégie et fonctions d’état-major |  | 9 847 000 | 810 000 | 1 040 000 |  | 11 697 000 | 13 367 000 |
-| + | (libellé modifié) |  | 9 348 947 | 203 337 | 943 867 |  | 10 496 151 |  |
+| › 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 9 847 000 | 810 000 | 1 040 000 |  | 11 697 000 | 13 367 000 |
+| + |  |  | 9 348 947 | 203 337 | 943 867 |  | 10 496 151 |  |
 | ›› 02 | Fonction juridique |  | 3 900 000 |  |  |  | 3 900 000 | 3 900 000 |
 | + |  |  | 5 599 589 |  |  |  | 5 599 589 |  |
 | ›› 03 | Politique et programmation de l’immobilier et des moyens |  | 257 081 268 | 14 470 000 |  |  | 271 551 268 | 364 281 268 |
@@ -8501,8 +8501,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 | › | programme "soutien de la politiquedel’éducationnationale" de la mission "enseignement scolaire" | 2 506 433 |  |  |  |  | 2 506 433 |  |
 | ›› 21 | Personnels relevant du |  |  |  |  |  |  |  |
 | ›› | programme "Conduite et soutien despolitiquessanitaireset sociales" de la mission "solidarité et intégration" | 1 233 469 |  |  |  |  | 1 233 469 |  |
-| ›› 22 | Personnels des services | 1 082 637 084 |  |  |  |  | 1 082 637 084 | 1 132 237 084 |
-| + | transférés aux collectivités territoriales (nouveau) | 950 581 059 |  |  |  |  | 950 581 059 |  |
+| ›› 22 | Personnels des services transférés aux collectivités territoriales (nouveau) | 1 082 637 084 |  |  |  |  | 1 082 637 084 | 1 132 237 084 |
+| + |  | 950 581 059 |  |  |  |  | 950 581 059 |  |
 | Totaux des CP prévus en LFI |  | 3 574 664 181 | 364 117 505 | 20 191 000 | 1 304 348 |  | 3 960 277 034 | 4 109 667 034 |
 | Ouvertures par voie de FDC et ADP |  | \+45 478 276 | \+58 629 781 |  |  |  | \+104 108 057 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+219 886 465 | \+37 652 431 |  |  |  | \+257 538 896 |  |
@@ -8527,8 +8527,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |  |
-| › 01 | Stratégie et fonctions d’état-major |  | 3 100 000 |  |  | 3 100 000 | 3 100 000 |
-| + | (libellé modifié) |  | 878 030 | 691 445 |  |  | 1 569 475 |
+| › 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 3 100 000 |  |  | 3 100 000 | 3 100 000 |
+| + |  |  | 878 030 | 691 445 |  |  | 1 569 475 |
 | ›› 02 | Fonction juridique |  | 2 600 000 |  |  | 2 600 000 | 2 600 000 |
 | + |  |  | 6 120 740 | 276 248 |  |  | 6 396 988 |
 | ›› 03 | Politique et programmation de l’immobilier et des moyens |  | 243 117 707 | 29 660 000 |  | 272 777 707 | 405 827 707 |
@@ -8601,8 +8601,8 @@ L’année 2007 a vu la mise en œuvre de la première étape du contrat de perf
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |  |
-| › 01 | Stratégie et fonctions d’état-major |  | 3 100 000 |  |  | 3 100 000 | 3 100 000 |
-| + | (libellé modifié) |  | 496 559 | 268 428 |  |  | 764 987 |
+| › 01 | Stratégie et fonctions d’état-major (libellé modifié) |  | 3 100 000 |  |  | 3 100 000 | 3 100 000 |
+| + |  |  | 496 559 | 268 428 |  |  | 764 987 |
 | ›› 02 | Fonction juridique |  | 2 600 000 |  |  | 2 600 000 | 2 600 000 |
 | + |  |  | 6 205 371 | 70 534 |  |  | 6 275 905 |
 | ›› 03 | Politique et programmation de l’immobilier et des moyens |  | 243 117 707 | 28 160 000 |  | 271 277 707 | 404 327 707 |

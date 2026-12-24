@@ -1595,12 +1595,12 @@ Les services soutenus par la direction des services administratifs et financiers
 |  | AE 2007 | CP 2007 | Budgétisation |
 | --- | --- | --- | --- |
 | fournitures de bureau | 400 000 | 400 000 | ae=cp |
-| + autres fournitures | 300 000 | 300 000 | ae=cp |
-| + travaux d'impression | 450 000 | 450 000 | ae=cp |
-| + frais de correspondance | 570 000 | 570 000 | ae=cp |
+| autres fournitures | 300 000 | 300 000 | ae=cp |
+| travaux d'impression | 450 000 | 450 000 | ae=cp |
+| frais de correspondance | 570 000 | 570 000 | ae=cp |
 | location de matériel et de mobilier | 984 760 | 797 849 | ae#cp |
-| + abonnement et documentation | 953 000 | 863 000 | ae#cp |
-| + autres prestations de service | 845 000 | 845 000 | ae=cp |
+| abonnement et documentation | 953 000 | 863 000 | ae#cp |
+| autres prestations de service | 845 000 | 845 000 | ae=cp |
 | TOTAL | 4 502 760 | 4 225 849 | ae#cp |
 <!-- /tableau -->
 
@@ -1673,13 +1673,13 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 |  | AE | CP | Budgétisation |
 | --- | --- | --- | --- |
 | fournitures consommables informatiques | 290 000 | 314 000 | ae=cp |
-| + matériels informatiques et télécoms | 50 000 | 50 000 | ae=cp |
-| + logiciels | 300 000 | 359 000 | ae#cp |
-| + coûts des réseaux | 500 000 | 510 000 | ae#cp |
+| matériels informatiques et télécoms | 50 000 | 50 000 | ae=cp |
+| logiciels | 300 000 | 359 000 | ae#cp |
+| coûts des réseaux | 500 000 | 510 000 | ae#cp |
 | aménagements et câblages locaux | 350 000 | 280 000 | ae#cp |
-| + maintenance des matériels informatiques | 270 000 | 288 000 | ae#cp |
-| + prestations de services | 1 070 000 | 926 000 | ae#cp |
-| + location | 10 000 | 10 000 | ae=cp |
+| maintenance des matériels informatiques | 270 000 | 288 000 | ae#cp |
+| prestations de services | 1 070 000 | 926 000 | ae#cp |
+| location | 10 000 | 10 000 | ae=cp |
 | Sous-total informatique | 2 840 000 | 2 737 000 | ae#cp |
 | télécommunications | 2 000 000 | 2 000 000 | ae=cp |
 | TOTAL | 4 840 000 | 4 737 000 |  |
@@ -2760,13 +2760,13 @@ Outre la subvention pour charges de service public, l’ENA bénéficie de subve
 | Destination | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- | --- |
 | destination n°1 : formation initiale | 13 027 | 3 180 | - | 16 207 |
-| + destination n°2 : formation continue | 2 854 | 1 591 | - | 4 445 |
-| + destination n°3 : soutien | 2 609 | 3 364 | 3 896 | 9 869 |
-| + destination n°4 : autres (coopération internationale, recherche et publications, aide à la préparation des concours administratifs) | 8 560 | 3 167 | - | 11 727 |
+| destination n°2 : formation continue | 2 854 | 1 591 | - | 4 445 |
+| destination n°3 : soutien | 2 609 | 3 364 | 3 896 | 9 869 |
+| destination n°4 : autres (coopération internationale, recherche et publications, aide à la préparation des concours administratifs) | 8 560 | 3 167 | - | 11 727 |
 | Dont coopération administrative internationale | 1 843 | 2 420 | - | 4 263 |
 | Dont recherche et publications | 584 | 389 | - | 973 |
 | Dont aide à la préparation aux concours administratifs | 6 133 | 359 | - | 6 492 |
-| + destination n°5 : centre des études européennes de Strasbourg | 2 214 | 1 451 | - | 3 665 |
+| destination n°5 : centre des études européennes de Strasbourg | 2 214 | 1 451 | - | 3 665 |
 | Totaux | 29 264 | 12 753 | 3 896 | 45 913 |
 <!-- /tableau -->
 

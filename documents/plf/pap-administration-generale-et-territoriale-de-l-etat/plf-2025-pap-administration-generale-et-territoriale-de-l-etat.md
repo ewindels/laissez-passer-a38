@@ -4393,15 +4393,15 @@ MESURES CATEGORIELLES
 | Création CAIOM Plan SGAMI 2022 | 6 | A | attaché principaux | 10-2024 | 9 | 26 919 | 35 892 |
 | Indemnité de sujétion spéciale des personnels administratifs, techniques et spécialisés (ISSPATS) | 3 168 | A B et C | Tous corps administratifs, techniques et spécialisés | 07-2024 | 6 | 3 390 000 | 6 780 000 |
 | Montant pivot IFSE lauréats du Tour extérieur | 6 | Haut-fonctionnaire | administrateur de l'Etat | 09-2024 | 8 | 136 000 | 204 000 |
-| + référentiel interministériel pour les contractuels numériques |  | A et B | contractuels | 07-2024 | 6 | 1 300 000 | 2 600 000 |
+| référentiel interministériel pour les contractuels numériques |  | A et B | contractuels | 07-2024 | 6 | 1 300 000 | 2 600 000 |
 | Mesures statutaires |  |  |  |  |  | 761 680 | 761 680 |
 | Création d'emplois fonctionnels chefs des services techniques | 13 | A | Ingénieur technique | 01-2025 | 12 | 81 191 | 81 191 |
 | Créations d'emplois fonctionnels de chefs de projet SIC | 22 | A | ingénieur SIC | 01-2025 | 12 | 89 286 | 89 286 |
 | Modification promotions TSIC vers ISIC | 12 | B | techniciens SIC | 01-2025 | 12 | 3 948 | 3 948 |
 | Ratios pro/pro des A des filières administrative, technique, SIC et sécurité routière | 493 | A | filières administrative, technique, SIC et sécurité routière | 01-2025 | 12 | 8 531 | 8 531 |
 | Transposition de la nouvelle grille des B aux techniciens SIC | 219 | B | Techniciens SIC | 01-2025 | 12 | -248 820 | -248 820 |
-| + revalorisation + 5 points indice variation effectifs 2025 |  | A B C | Tous corps et contractuels | 01-2025 | 12 | 27 544 | 27 544 |
-| + référentiel interministériel pour les contractuels numériques / revalorisation triennale en 2025 |  | A et B | contractuels | 01-2025 | 12 | 800 000 | 800 000 |
+| revalorisation + 5 points indice variation effectifs 2025 |  | A B C | Tous corps et contractuels | 01-2025 | 12 | 27 544 | 27 544 |
+| référentiel interministériel pour les contractuels numériques / revalorisation triennale en 2025 |  | A et B | contractuels | 01-2025 | 12 | 800 000 | 800 000 |
 | Mesures indemnitaires |  |  |  |  |  | 816 722 | 816 722 |
 | Complément indemnitaire annuel des Directeurs d'administration centrale | 25 | Haut-fonctionnaire | Administrateur de l'Etat | 01-2025 | 12 | 195 000 | 195 000 |
 | Extension dispositif relatif à l'indemnité temporaire de mobilité | 115 | A B C | Personnels administratifs, techniques, SIC | 01-2025 | 12 | 260 688 | 260 688 |

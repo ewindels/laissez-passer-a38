@@ -1464,11 +1464,11 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- |
 | Mesures statutaires |  | 26 300 000 | 26 300 000 |
-| + revalorisation des grilles indiciaires | 01 | 26 300 000 | 26 300 000 |
+| revalorisation des grilles indiciaires | 01 | 26 300 000 | 26 300 000 |
 | Mesures indemnitaires |  | 61 400 000 | 61 400 000 |
-| + revalorisation indemnitaire | 01 | 61 400 000 | 61 400 000 |
+| revalorisation indemnitaire | 01 | 61 400 000 | 61 400 000 |
 | Transformations d’emploi (requalification) |  | 7 700 000 | 7 700 000 |
-| + repyramidages |  | 7 700 000 | 7 700 000 |
+| repyramidages |  | 7 700 000 | 7 700 000 |
 | Total |  | 95 400 000 | 95 400 000 |
 <!-- /tableau -->
 

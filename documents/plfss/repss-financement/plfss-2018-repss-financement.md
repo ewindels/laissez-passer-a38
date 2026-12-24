@@ -1808,16 +1808,16 @@ progression des encaissements (cf. infra).
 
 | En point(s) de pourcentage | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
-| effet masse salariale | 3,6 | 2,2 | 1,2 | 1,6 | 1,7 | 2,4 |
-| + effet champ (a) | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 |
-| + effet plafond (b) | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + effet décalage (c) | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 |
+| effet masse salariale effet champ (a) effet plafond (b) effet décalage (c) | 3,6 | 2,2 | 1,2 | 1,6 | 1,7 | 2,4 |
+| + | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 |
+| + | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 |
 | effet exonérations | 0,7 | 0,3 | 0,9 | -0,1 | -0,3 | -0,2 |
-| + effet mesures nouvelles | 0,5 | 0,4 | 1,4 | 0,5 | -0,4 | -1,0 |
-| + effet transfert recouvrement Unedic | 13,9 | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + effet assiette CSG (d) | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 |
+| effet mesures nouvelles | 0,5 | 0,4 | 1,4 | 0,5 | -0,4 | -1,0 |
+| effet transfert recouvrement Unedic | 13,9 | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 |
+| effet assiette CSG (d) | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,0 |
 | effet recouvrabilité | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 |
-| + effets divers + défaut de bouclage | 0,2 | -0,2 | 0,3 | 0,0 | 0,0 | 0,3 |
+| effets divers + défaut de bouclage | 0,2 | -0,2 | 0,3 | 0,0 | 0,0 | 0,3 |
 | Évolution des encaissements en Urssaf du secteur privé (en %) | 18,9 | 4,6 | 3,9 | 2,0 | 1,0 | 1,7 |
 <!-- /tableau -->
 

@@ -13402,12 +13402,12 @@ DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres dépenses |  |  |  |  | 502 | 502 |  |  | 502 | 502 |
-| + gestion des actifs | 0 | 0 | 0 | 0 | 11 540 | 11 540 | 0 | 0 | 11 540 | 11 540 |
-| + pilotage des activités | 11 657 | 11 657 | 2 600 | 2 600 | 0 | 0 | 738 | 1 203 | 14 995 | 15 460 |
-| + prestation chauffage espèces |  |  |  |  | 85 202 | 85 202 |  |  | 85 202 | 85 202 |
+| gestion des actifs | 0 | 0 | 0 | 0 | 11 540 | 11 540 | 0 | 0 | 11 540 | 11 540 |
+| pilotage des activités | 11 657 | 11 657 | 2 600 | 2 600 | 0 | 0 | 738 | 1 203 | 14 995 | 15 460 |
+| prestation chauffage espèces |  |  |  |  | 85 202 | 85 202 |  |  | 85 202 | 85 202 |
 | prestation logement espèces |  |  |  |  | 88 781 | 88 781 |  |  | 88 781 | 88 781 |
-| + prestation logement nature |  |  |  |  | 133 281 | 133 281 |  |  | 133 281 | 133 281 |
-| + prestations de préretraite |  |  |  |  | 64 607 | 64 607 |  |  | 64 607 | 64 607 |
+| prestation logement nature |  |  |  |  | 133 281 | 133 281 |  |  | 133 281 | 133 281 |
+| prestations de préretraite |  |  |  |  | 64 607 | 64 607 |  |  | 64 607 | 64 607 |
 | Total | 11 657 | 11 657 | 2 600 | 2 600 | 383 913 | 383 913 | 738 | 1 203 | 398 908 | 399 373 |
 <!-- /tableau -->
 

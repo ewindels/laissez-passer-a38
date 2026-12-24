@@ -1581,11 +1581,11 @@ Tableau 16 ● Branche maladie - Évolution spontanée 2023-2025 du coût des al
 | Baisse du taux de cotisations maladie des travailleurs indépendants | 1 244 | 1 111 | 1 138 |
 | Baisse du taux de cotisations d'allocations familiales travailleurs indépendants | - | - | - |
 | › isse du taux de cotisation maladie de 6 points pour les régimes spéciaux (L.241.-2-1 CSS) | 286 | 283 | 281 |
-| + isse du taux de cotisation maladie de 6 points (L. 241-2-1 CSS) | 26 712 | 27 004 | 27 225 |
+| › isse du taux de cotisation maladie de 6 points (L. 241-2-1 CSS) | 26 712 | 27 004 | 27 225 |
 | › EXONERATIONS CIBLEES COMPENSEES ET NON COMPENSEES | 2 140 | 2 139 | 2 176 |
 | › EXONERATIONS CIBLEES COMPENSEES | 2 009 | 2 004 | 2 047 |
 | › MISSION TRAVAIL-EMPLOI | 1 269 | 1 263 | 1 282 |
-| + prentissage | 54 | 60 | 61 |
+| › prentissage | 54 | 60 | 61 |
 | › Dont exonérations salariales secteur privé (loi de 1979 et loi de 1987) | 0 | - | - |
 | › Dont exonérations salariales et patronales secteur public (loi 1992) | 57 | 58 | 60 |
 | › Déductions sur les heures supplémentaires (entreprises de moins 250 salariés) | 268 | 269 | 272 |
@@ -1593,7 +1593,7 @@ Tableau 16 ● Branche maladie - Évolution spontanée 2023-2025 du coût des al
 | › Déduction forfaitaire service à la personne (métropole) | 159 | 161 | 164 |
 | › Correspondants locaux de presse | 0 | - | - |
 | › Aide à domicile employée par un particulier fragile | 452 | 460 | 468 |
-| + de à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 252 | 232 | 235 |
+| › de à domicile employée par une assoc. ou une entreprise auprès d'une pers. Fragile | 252 | 232 | 235 |
 | ZRR embauche 1 au 50 salariés | 6 | 5 | 1 |
 | R pour organismes d'intérêt général | 26 | 22 | 21 |
 | Zones France ruralités revitalisation (ZFRR) | - | 1 | 5 |

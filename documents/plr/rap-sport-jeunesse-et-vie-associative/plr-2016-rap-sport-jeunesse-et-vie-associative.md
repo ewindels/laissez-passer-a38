@@ -4013,7 +4013,7 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Communication pour la promotion du service civique | 267 | 1 390 | 1 741 | 10 | 10 |  |  | 1 667 | 2 018 |
 | + | 237 | 832 | 1 316 | 0 | 0 | 0 | 0 | 1 069 | 1 553 |
-| + contrôle et évaluation du service civique | 424 | 502 | 402 | 0 | 0 | 0 | 0 | 926 | 826 |
+| contrôle et évaluation du service civique | 424 | 502 | 402 | 0 | 0 | 0 | 0 | 926 | 826 |
 | + | 398 | 314 | 286 | 0 | 0 | 0 | 0 | 712 | 684 |
 | Développement quantitatif et qualitatif de l'offre des missions de SC | 573 | 300 | 300 | 10 | 10 | 0 | 0 | 883 | 883 |
 | + | 602 | 816 | 291 | 607 | 304 | 0 | 0 | 2 025 | 1 197 |

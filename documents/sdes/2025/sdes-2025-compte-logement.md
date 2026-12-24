@@ -1806,19 +1806,19 @@ FIGURE 4.1 : activité immobilière, formation brute (FBCF) et investissement en
 |  | Évolution (en %) | Évolution (en %) › 2023/2024 | Évolution (en %) › 2024/2025 | Valeur › (en Md€) › 2025 |
 | --- | --- | --- | --- | --- |
 | (1) Construction de logements neufs |  | - 17,9 | - 12,9 | 46,8 |
-| + (2) Terrains d'assise des logements neufs |  | - 20,0 | - 18,2 | 13,0 |
-| + (3) Frais et droits (neuf) |  | - 19,0 | - 33,2 | 0,7 |
-| + (4) Investissement en logements neufs (1 + 2 + 3) |  | - 18,4 | - 14,4 | 60,4 |
+| (2) Terrains d'assise des logements neufs |  | - 20,0 | - 18,2 | 13,0 |
+| (3) Frais et droits (neuf) |  | - 19,0 | - 33,2 | 0,7 |
+| (4) Investissement en logements neufs (1 + 2 + 3) |  | - 18,4 | - 14,4 | 60,4 |
 | (5) Acquisition de logements d'occasion, hors terrains |  | - 13,3 | 18,3 | 157,0 |
-| + (6) Valeur des terrains des logements d'occasion |  | - 13,3 | 18,3 | 61,6 |
-| + (7) Frais et droits (ancien) |  | - 14,0 | 21,9 | 17,3 |
-| + (8) Acquisition de logements anciens, yc terrains (5 + 6 + 7) |  | - 13,3 | 18,6 | 235,9 |
+| (6) Valeur des terrains des logements d'occasion |  | - 13,3 | 18,3 | 61,6 |
+| (7) Frais et droits (ancien) |  | - 14,0 | 21,9 | 17,3 |
+| (8) Acquisition de logements anciens, yc terrains (5 + 6 + 7) |  | - 13,3 | 18,6 | 235,9 |
 | (9) Gros travaux d'entretien et d'amélioration |  | 2,1 | 0,2 | 67,4 |
-| + (10) Ensemble de l'activité immobilière (4 + 8 + 9) |  | - 11,8 | 8,0 | 363,7 |
-| + (11) Acquisitions nettes de cessions hors terrains |  | - 13,3 | 18,3 | 0,7 |
-| + (12) Acquisitions nettes de cessions yc terrains |  | - 13,3 | 18,3 | 1,0 |
+| (10) Ensemble de l'activité immobilière (4 + 8 + 9) |  | - 11,8 | 8,0 | 363,7 |
+| (11) Acquisitions nettes de cessions hors terrains |  | - 13,3 | 18,3 | 0,7 |
+| (12) Acquisitions nettes de cessions yc terrains |  | - 13,3 | 18,3 | 1,0 |
 | (13) FBCF (1 + 3 + 7 + 9 + 11) |  | - 8,7 | - 2,9 | 132,9 |
-| + (14) Investissement (1 + 2 + 3 + 7 + 9 + 12) |  | - 10,0 | - 4,4 | 146,1 |
+| (14) Investissement (1 + 2 + 3 + 7 + 9 + 12) |  | - 10,0 | - 4,4 | 146,1 |
 <!-- /tableau -->
 
 Source : CSL 2025

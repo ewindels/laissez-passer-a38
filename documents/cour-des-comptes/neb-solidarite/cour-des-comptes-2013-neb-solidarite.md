@@ -424,12 +424,12 @@ Financement du FNSA en 2013
 | --- | --- | --- | --- | --- |
 | Dépenses | 2 241 | 2 279 | 2 243 | 2 132 |
 | dont RSA activité | 1 529 | 1 544 | 1 540 | 1 430 |
-| + « prime de Noël » | 457 | 461 | 482 | 482 |
-| + autres | 255 | 274 | 221 | 220 |
+| « prime de Noël » | 457 | 461 | 482 | 482 |
+| autres | 255 | 274 | 221 | 220 |
 | Recettes | 2 235 | 2 290 | 2 210 | 2 096 |
 | dont subvention Etat | 347 | 450 | 370 | 370 |
-| + prélèvements de solidarité | 1 884 | 1 809 | 1 836 | 1 716 |
-| + autres | 4 | 31 | 4 | 10 |
+| prélèvements de solidarité | 1 884 | 1 809 | 1 836 | 1 716 |
+| autres | 4 | 31 | 4 | 10 |
 | Solde | - 7 | 11 | - 33 | - 37 |
 | Trésorerie fin 2013 a | 33 | 51 | 7 | 3 |
 <!-- /tableau -->

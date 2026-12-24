@@ -11335,11 +11335,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 6 431 |  | 1 793 |  |  |  | 0 | 6 431 | 8 224 |
 | + | 6 167 |  | 1 543 |  |  |  | 0 | 6 167 | 7 710 |
-| + (A14) Moyens généraux et d'appui à la recherche | 28 968 |  | 19 443 |  |  |  | 10 371 | 28 968 | 58 782 |
+| (A14) Moyens généraux et d'appui à la recherche | 28 968 |  | 19 443 |  |  |  | 10 371 | 28 968 | 58 782 |
 | + | 28 870 |  | 16 005 |  |  |  | 6 600 | 28 870 | 51 475 |
 | (A17) RST dans le domaine de l'énergie | 4 045 |  | 1 333 |  |  |  | 222 | 4 045 | 5 600 |
 | + | 3 929 |  | 1 263 |  |  |  | 240 | 3 929 | 5 432 |
-| + (A18) RST dans le domaine de l'environnement | 74 349 |  | 29 692 |  |  |  | 2 568 | 74 349 | 106 609 |
+| (A18) RST dans le domaine de l'environnement | 74 349 |  | 29 692 |  |  |  | 2 568 | 74 349 | 106 609 |
 | + | 73 679 |  | 26 816 |  |  |  | 3 081 | 73 679 | 103 576 |
 | (A19) RST en sciences humaines et sciences sociales | 15 723 |  | 6 298 |  |  |  | 182 | 15 723 | 22 203 |
 | + | 15 849 |  | 5 823 |  |  |  | 164 | 15 849 | 21 836 |

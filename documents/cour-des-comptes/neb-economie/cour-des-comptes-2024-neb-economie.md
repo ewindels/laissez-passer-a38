@@ -1380,16 +1380,16 @@ Annexe n° 2 :  estimation des dépenses fiscales de la mission Économie en 202
 | Mesures chiffrées du programme 134 | 8 316 |
 | Total des dépenses fiscales chiffrées par la DLF | 8 395 |
 | Mesures pérennes évaluées pour 2019-2022 mais non chiffrées pour 2024 | 363 |
-| + n° 120124 | 219 |
-| + n° 150708 | 144 |
+| n° 120124 | 219 |
+| n° 150708 | 144 |
 | Mesures couvertes par une baisse de taux provisoire | 904 |
-| + n° 820201 | 155 |
-| + n° 820202 | 23 |
-| + n° 820203 | 726 |
+| n° 820201 | 155 |
+| n° 820202 | 23 |
+| n° 820203 | 726 |
 | Coût des taux de TVA réduits supporté par les ASSO et les APUL | 2 900 |
-| + n° 730205 | 516 |
-| + n° 730206 | 168 |
-| + n° 730221 | 2 217 |
+| n° 730205 | 516 |
+| n° 730206 | 168 |
+| n° 730221 | 2 217 |
 | Coût total 2024 estimé pour l'État | 9 662 |
 | Cout total 2023 estimé par la Cour pour l'ensemble des administrations publiques | 12 562 |
 <!-- /tableau -->

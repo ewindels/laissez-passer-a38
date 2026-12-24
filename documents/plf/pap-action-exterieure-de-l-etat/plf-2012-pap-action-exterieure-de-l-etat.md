@@ -2434,13 +2434,13 @@ Les dépenses de fonctionnement courant de l’action 6 (hors valise diplomatiqu
 | Fonctionnement courant des services d'administration centrale | Fonctionnement courant des services d'administration centrale | AE=CP |
 | --- | --- | --- |
 |  | frais de mission des services | 4 590 000 |
-| + | fonctionnement de l'agence de voyage | 611 712 |
-| + | frais de représentation des services | 432 237 |
-| + | fonctionnement CNEMA et CAP | 90 000 |
+|  | fonctionnement de l'agence de voyage | 611 712 |
+|  | frais de représentation des services | 432 237 |
+|  | fonctionnement CNEMA et CAP | 90 000 |
 |  | frais de justice | 771 064 |
-| + | fonctionnement des services nantais | 720 000 |
-| + | fonctionnement centre de conférences ministériel | 720 000 |
-| + | fonctionnement des services Paris | 2 760 000 |
+|  | fonctionnement des services nantais | 720 000 |
+|  | fonctionnement centre de conférences ministériel | 720 000 |
+|  | fonctionnement des services Paris | 2 760 000 |
 |  | archives diplomatiques | 480 687 |
 |  | TOTAL | 11 175 700 |
 <!-- /tableau -->
@@ -2549,12 +2549,12 @@ DÉPENSES D’IMMOBILIER
 |  | Dépenses d’immobilier (titre 3) | AE=CP |
 | --- | --- | --- |
 |  | entretien et maintenance courants Nantes | 700 000 |
-| + | entretien et maintenance courants Paris | 4 990 000 |
-| + | locations et charges locatives annexes France | 1 660 000 |
+|  | entretien et maintenance courants Paris | 4 990 000 |
+|  | locations et charges locatives annexes France | 1 660 000 |
 |  | Impôts Paris et Nantes | 1 200 000 |
-| + | énergie et fluides Nantes | 550 000 |
-| + | énergie et fluides Paris | 2 700 000 |
-| + | décoration et patrimoine | 900 000 |
+|  | énergie et fluides Nantes | 550 000 |
+|  | énergie et fluides Paris | 2 700 000 |
+|  | décoration et patrimoine | 900 000 |
 |  | loyers budgétaires France | 33 461 593 |
 | Total |  | 46 161 593 |
 <!-- /tableau -->
@@ -7107,12 +7107,12 @@ Répartition des crédits suivant lettre plafond
 | Action | AE | CP | AE | CP | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | action n°1 : sommet du G8 | 0 | 0 | 20 | 17 | 0 | 3 | 20 | 20 |
-| + action n°2 : sommet du G20 | 0 | 0 | 25 | 10 | 0 | 15 | 25 | 25 |
-| + action n°3 : activité diplomatique préparatoire | 4 | 2 | 6 | 8 | 0 | 0 | 10 | 10 |
-| + action n°4 : réunions MAEE | 5 | 3 | 2 | 4 | 0 | 0 | 7 | 7 |
+| action n°2 : sommet du G20 | 0 | 0 | 25 | 10 | 0 | 15 | 25 | 25 |
+| action n°3 : activité diplomatique préparatoire | 4 | 2 | 6 | 8 | 0 | 0 | 10 | 10 |
+| action n°4 : réunions MAEE | 5 | 3 | 2 | 4 | 0 | 0 | 7 | 7 |
 | action n°5 : réunions MEIE | 6 | 4 | 6 | 7 | 0 | 1 | 12 | 12 |
-| + action n°6 : biens collectifs | 5 | 1 | 1 | 4 | 0 | 1 | 6 | 6 |
-| + total | 20 | 10 | 60 | 50 | 0 | 20 | 80 | 80 |
+| action n°6 : biens collectifs | 5 | 1 | 1 | 4 | 0 | 1 | 6 | 6 |
+| total | 20 | 10 | 60 | 50 | 0 | 20 | 80 | 80 |
 <!-- /tableau -->
 
 Le présent tableau retrace pour chaque action les dépenses prévues au titre du programme 332 en 2011 et 2012 mais aussi les dépenses prévues dès 2010 au titre des programmes 105 et 218. Le tableau permet ainsi d’avoir la répartition sur les trois ans de l’enveloppe de 80 M€ dédiée à la présidence française du G20/G8.

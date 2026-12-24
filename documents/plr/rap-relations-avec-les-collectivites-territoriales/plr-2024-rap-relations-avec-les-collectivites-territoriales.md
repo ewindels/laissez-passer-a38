@@ -2367,10 +2367,10 @@ INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation hori
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2022 réalisation | 2023 réalisation | 2024 prévision PAP 2024 | 2024 prévision actualisée | 2024 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Péréquation horizontale communale |  |  |  | 1,76 |  |  |  |  |
-| + (en % de la somme des potentiels financiers agrégés) | % | so | Diminution |  | 1,68 | 1,60 | 1,56 | 1,56 |
-| Péréquation horizontale |  |  |  |  | 4,1 |  |  |  |
-| + départementale (en % de la somme des potentiels financiers) | % | so | Diminution | 4,0 |  | 4,2 | 4,0 | 4,0 |
+| Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés) | % |  |  | 1,76 |  |  |  |  |
+| + |  | so | Diminution |  | 1,68 | 1,60 | 1,56 | 1,56 |
+| Péréquation horizontale départementale (en % de la somme des potentiels financiers) | % |  |  |  | 4,1 |  |  |  |
+| + |  | so | Diminution | 4,0 |  | 4,2 | 4,0 | 4,0 |
 | Péréquation horizontale régionale (en % de la somme des produits post taxe professionnelle des régions) | % | so | Hausse | 1,82 | 1,8 | 1,78 | 1,8 | 1,8 |
 <!-- /tableau -->
 

@@ -255,14 +255,14 @@ CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 | AE CP |  |  |
 | Initiative 3 : Accompagner le remplacement de véhicules polluants | 596 | 824 |
 | + | 596 | 824 |
-| Accompagner le remplacement d’un million de véhicules polluant | 596 | 824 |
-| + (Accélérer la transition écologique) | 596 | 824 |
+| Accompagner le remplacement d’un million de véhicules polluant (Accélérer la transition écologique) | 596 | 824 |
+| + | 596 | 824 |
 | Initiative 5 : Moderniser les réseaux routiers et ferroviaires | 515 | 359 |
 | + | 515 | 359 |
-| Accélérer la rénovation du réseau ferré (Transition écologique et solidaire) | 365 | 209 |
-| + (Accélérer la transition écologique) | 365 | 209 |
-| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) | 150 | 150 |
-| + (Accélérer la transition écologique) | 150 | 150 |
+| Accélérer la rénovation du réseau ferré (Transition écologique et solidaire) (Accélérer la transition écologique) | 365 | 209 |
+| + | 365 | 209 |
+| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | 150 | 150 |
+| + | 150 | 150 |
 | Initiative 8 : Développer des modèles de rupture pour la ville de demain | 158 | 158 |
 | + | 158 | 158 |
 | Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) | 158 | 158 |
@@ -3701,7 +3701,7 @@ DÉPENSES PAR DESTINATION
 | Dépenses non répartissables | 45 909 | 150 254 | 133 298 | 0 | 0 | 20 976 | 44 536 | 217 139 | 223 743 |
 | + | 38 670 | 114 690 | 99 710 | 0 | 0 | 24 860 | 28 580 | 178 220 | 166 960 |
 | Ligne 14 Sud | 0 | 0 | 138 | 0 | 0 | 650 488 | 605 000 | 650 488 | 605 138 |
-| + (Olympiades-Orly) | 0 | 0 | -122 510 | 0 | 0 | 608 370 | 584 490 | 608 370 | 461 980 |
+| (Olympiades-Orly) | 0 | 0 | -122 510 | 0 | 0 | 608 370 | 584 490 | 608 370 | 461 980 |
 | Ligne 15 Est (Saint- | 0 | 2 041 | 2 145 | 0 | 0 | 133 146 | 54 775 | 135 187 | 56 920 |
 | Denis Pleyel - | 0 | 4 940 | 1 440 | 0 | 0 | 25 260 | 19 220 | 30 200 | 20 660 |
 | Champigny) |  |  |  |  |  |  |  |  |  |
@@ -7643,13 +7643,13 @@ Les plafonds notifiés par le responsable de programme aux opérateurs diffèren
 | mouvements en gestion du responsable de programme | agences de l'eau › ETP | agences de l'eau › ETPT | AFB › ETP | AFB › ETPT | parcs nationaux › ETP | parcs nationaux › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
 | mises à disposition d'agents de l'AFB aux agences de l'eau | 0 | 5 | 0 | -5 | 0 | 0 |
-| + "prêt" d'un ETP/ETPT de l'AFB aux agences de l'eau | 1 | 1 | -1 | -1 | 0 | 0 |
-| + non prise en compte du mouvement entre l'AFB et les parcs voté en LFI | 0 | 0 | 5 | 5 | -5 | -5 |
-| + mouvement en gestion de 2 ETPT de l'AFB vers les parcs (ultramarin) | 0 | 0 | 0 | -2 | 0 | 2 |
+| "prêt" d'un ETP/ETPT de l'AFB aux agences de l'eau | 1 | 1 | -1 | -1 | 0 | 0 |
+| non prise en compte du mouvement entre l'AFB et les parcs voté en LFI | 0 | 0 | 5 | 5 | -5 | -5 |
+| mouvement en gestion de 2 ETPT de l'AFB vers les parcs (ultramarin) | 0 | 0 | 0 | -2 | 0 | 2 |
 | › création du service facturier au sein de l'AFB pour les parcs | 0 | 0 | 1 | 1 | -1 | -1 |
-| + total des mouvements | 1 | 6 | 5 | -2 | -6 | -4 |
-| + plafonds votés en LFI | -44 | 1 582 | -11 | 1 216 | 5 | 797 |
-| + plafonds notifiés par le responsable de programme | -43 | 1 588 | -6 | 1 214 | -1 | 793 |
+| › total des mouvements | 1 | 6 | 5 | -2 | -6 | -4 |
+| › plafonds votés en LFI | -44 | 1 582 | -11 | 1 216 | 5 | 797 |
+| › plafonds notifiés par le responsable de programme | -43 | 1 588 | -6 | 1 214 | -1 | 793 |
 <!-- /tableau -->
 
 <!-- p. 201 -->
@@ -17437,7 +17437,7 @@ DÉPENSES PAR DESTINATION
 | + | 0 | 0 | 0 | 316 | 317 | 0 | 0 | 316 | 317 |
 | Gestion des actifs | 0 | 0 | 0 | 8 075 | 8 075 | 0 | 0 | 8 075 | 8 075 |
 | + | 0 | 0 | 0 | 7 117 | 7 103 | 0 | 0 | 7 117 | 7 103 |
-| + pilotage des activités | 10 667 | 3 300 | 2 401 | 0 | 0 | 1 311 | 791 | 15 278 | 13 859 |
+| pilotage des activités | 10 667 | 3 300 | 2 401 | 0 | 0 | 1 311 | 791 | 15 278 | 13 859 |
 | + | 9 923 | 2 980 | 2 349 | 0 | 0 | 1 310 | 783 | 14 213 | 13 055 |
 | Prestation chauffage espèces | 0 | 0 | 0 | 66 309 | 66 309 | 0 | 0 | 66 309 | 66 309 |
 | + | 0 | 0 | 0 | 66 395 | 66 603 | 0 | 0 | 66 395 | 66 603 |

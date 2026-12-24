@@ -3035,15 +3035,15 @@ BACEA-Recettes-2024
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedent_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | recettes d’activité | 70.60 | Redevance océanique et redevances pour services terminaux de la circulation aérienne en outre-mer | 45000000 | 2200000 | 47200000 | 51663733,62 | 4463733,62 | 0 |
-| + recettes d’activité | 70.61 | Redevances de route | 1553982000 | 20118000 | 1574100000 | 1592894585,39 | 18794585,39 | 0 |
-| + recettes d’activité | 70.63 | Redevances pour services terminaux de la circulation aérienne pour la métropole | 252826000 | -3726000 | 249100000 | 248262795,4 | 0 | 837204,6 |
-| + recettes d’activité | 70.67 | Redevances de surveillance et de certification | 27122617 | 27383 | 27150000 | 30689965,65 | 3539965,65 | 0 |
+| recettes d’activité | 70.61 | Redevances de route | 1553982000 | 20118000 | 1574100000 | 1592894585,39 | 18794585,39 | 0 |
+| recettes d’activité | 70.63 | Redevances pour services terminaux de la circulation aérienne pour la métropole | 252826000 | -3726000 | 249100000 | 248262795,4 | 0 | 837204,6 |
+| recettes d’activité | 70.67 | Redevances de surveillance et de certification | 27122617 | 27383 | 27150000 | 30689965,65 | 3539965,65 | 0 |
 | recettes d’activité | 70.69 | Contribution Bâle-Mulhouse | 5704627 | 3023190 | 8727817 | 9467239,48 | 739422,48 | 0 |
-| + recettes d’activité | 70.81 | Recettes diverses (dont recettes d'activité et recettes de capital) | 3500000 | 5711061 | 9211061 | 46279644,6 | 37068583,6 | 0 |
-| + recettes d’activité | 75.01 | Tarif de l’aviation civile (part de la taxe sur le transport aérien de marchandises et de la taxe sur le transport aérien de passagers) | 511251279 | 12228983 | 523480262 | 542691389,56 | 19211127,56 | 0 |
-| + recettes d’activité | 75.02 | Frais d'assiette et de recouvrement sur taxes perçues pour le compte de tiers | 5739889,6 | 0 | 5739889,6 | 7953792,59 | 2213902,99 | 0 |
+| recettes d’activité | 70.81 | Recettes diverses (dont recettes d'activité et recettes de capital) | 3500000 | 5711061 | 9211061 | 46279644,6 | 37068583,6 | 0 |
+| recettes d’activité | 75.01 | Tarif de l’aviation civile (part de la taxe sur le transport aérien de marchandises et de la taxe sur le transport aérien de passagers) | 511251279 | 12228983 | 523480262 | 542691389,56 | 19211127,56 | 0 |
+| recettes d’activité | 75.02 | Frais d'assiette et de recouvrement sur taxes perçues pour le compte de tiers | 5739889,6 | 0 | 5739889,6 | 7953792,59 | 2213902,99 | 0 |
 | recettes d’activité | 75.03 | Tarif de solidarité de la taxe sur le transport aérien de passagers | 0 | 2000000 | 2000000 | 490865,98 | 0 | 1509134,02 |
-| + recettes d’activité | 92.82 | Produit de cession d’actif | 2000000 | -2000000 | 0 | 1146948,58 | 1146948,58 | 0 |
+| recettes d’activité | 92.82 | Produit de cession d’actif | 2000000 | -2000000 | 0 | 1146948,58 | 1146948,58 | 0 |
 | Fonds de concours et ADP | Sans objet | (II) A déduire : Fonds de concours et ADP | 0 | 0 | 0 | 23596674,95 | 0 | 0 |
 <!-- /tableau -->
 
@@ -3231,13 +3231,13 @@ BAPOIA-Recettes-2024
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedent_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | recettes d'activité | A70103 | Bulletin officiel des annonces des marchés publics | 66300000 | 0 | 66300000 | 69646820,84 | 3346820,84 | 0 |
-| + recettes d'activité | A70105 | Bulletin des annonces légales et obligatoires | 6600000 | 0 | 6600000 | 7134898,83 | 534898,83 | 0 |
-| + recettes d'activité | A70104 | Bulletin officiel des annonces civiles et commerciales | 91000000 | 9000000 | 100000000 | 113358698,75 | 13358698,75 | 0 |
-| + recettes d'activité | A70106 | Journal officiel de la République française - Lois et Décrets | 0 | 0 | 0 | 44646,5 | 44646,5 | 0 |
+| recettes d'activité | A70105 | Bulletin des annonces légales et obligatoires | 6600000 | 0 | 6600000 | 7134898,83 | 534898,83 | 0 |
+| recettes d'activité | A70104 | Bulletin officiel des annonces civiles et commerciales | 91000000 | 9000000 | 100000000 | 113358698,75 | 13358698,75 | 0 |
+| recettes d'activité | A70106 | Journal officiel de la République française - Lois et Décrets | 0 | 0 | 0 | 44646,5 | 44646,5 | 0 |
 | recettes d'activité | A70101 | Vente de publications et abonnements | 1000000 | 0 | 1000000 | 865015,41 | 0 | 134984,59 |
-| + recettes d'activité | A70107 | Prestations et travaux d'édition | 1900000 | 0 | 1900000 | 1990509,83 | 90509,83 | 0 |
-| + recettes d'activité | A72800 | Autres activités | 500000 | 0 | 500000 | 1494897,86 | 994897,86 | 0 |
-| + recettes d'activité | A70109 | Produit de cession d'actif | 0 | 0 | 0 | 23565 | 23565 | 0 |
+| recettes d'activité | A70107 | Prestations et travaux d'édition | 1900000 | 0 | 1900000 | 1990509,83 | 90509,83 | 0 |
+| recettes d'activité | A72800 | Autres activités | 500000 | 0 | 500000 | 1494897,86 | 994897,86 | 0 |
+| recettes d'activité | A70109 | Produit de cession d'actif | 0 | 0 | 0 | 23565 | 23565 | 0 |
 | Fonds de concours | Sans objet | (IV) A déduire : Fonds de concours | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 

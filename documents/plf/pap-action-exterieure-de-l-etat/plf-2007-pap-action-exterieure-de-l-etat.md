@@ -676,19 +676,19 @@ La France continue à jouer le rôle déterminant qu’elle a toujours tenu pour
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | Nombre | 11 |  | 12 | 12 | 12 |
-| + tendance | 3,2 |  | 4,2 | 4,2 | 4,1 |
-| + tendance | 2 |  | 3 | 4 | 4 |
-| + tendance | 4 |  | 5 | 4 | 3 |
+| tendance | 3,2 |  | 4,2 | 4,2 | 4,1 |
+| tendance | 2 |  | 3 | 4 | 4 |
+| tendance | 4 |  | 5 | 4 | 3 |
 | tendance | 2 |  | 5 | 5 | 5 |
-| + tendance |  |  | 4 | 4 | 4 |
-| + tendance | 3 |  | 5 | 5 | 5 |
-| + tendance | 5 |  | 5 | 4 | 4 |
+| tendance |  |  | 4 | 4 | 4 |
+| tendance | 3 |  | 5 | 5 | 5 |
+| tendance | 5 |  | 5 | 4 | 4 |
 | tendance | 2 |  | 4 | 4 | 4 |
-| + tendance | 4 |  | 4 | 4 | 4 |
-| + tendance | 4 |  | 4 | 4 | 4 |
-| + tendance | 4 |  | 4 | 4 | 5 |
+| tendance | 4 |  | 4 | 4 | 4 |
+| tendance | 4 |  | 4 | 4 | 4 |
+| tendance | 4 |  | 4 | 4 | 5 |
 | tendance | 3 |  | 4 | 4 | 4 |
-| + tendance | 2 |  | 4 | 5 | 4 |
+| tendance | 2 |  | 4 | 5 | 4 |
 <!-- /tableau -->
 
 2008 Cible
@@ -845,17 +845,17 @@ Le monde est aujourd’hui confronté à des menaces qui sont plus variées et m
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | nombre | 11 |  | 11 | 11 | 11 |
-| + tendance | 3,3 |  | 3,9 | 3,6 | 3,8 |
-| + tendance | 4 |  | 4 | 3 | 3 |
-| + tendance | 2 |  | 4 | 4 | 4 |
+| tendance | 3,3 |  | 3,9 | 3,6 | 3,8 |
+| tendance | 4 |  | 4 | 3 | 3 |
+| tendance | 2 |  | 4 | 4 | 4 |
 | tendance | 4 |  | 4 | 4 | 3 |
-| + tendance | 3 |  | 4 | 4 | 4 |
-| + tendance | 3 |  | 4 | 3 | 4 |
-| + tendance | 4 |  | 2 | 3 | 4 |
+| tendance | 3 |  | 4 | 4 | 4 |
+| tendance | 3 |  | 4 | 3 | 4 |
+| tendance | 4 |  | 2 | 3 | 4 |
 | tendance | 4 |  | 4 | 4 | 4 |
-| + tendance | 4 |  | 4 | 3 | 3 |
-| + tendance | 3 |  | 5 | 4 | 4 |
-| + tendance | 4 |  | 4 | 4 | 4 |
+| tendance | 4 |  | 4 | 3 | 3 |
+| tendance | 3 |  | 5 | 4 | 4 |
+| tendance | 4 |  | 4 | 4 | 4 |
 | tendance | 2 |  | 4 | 4 | 5 |
 <!-- /tableau -->
 
@@ -995,21 +995,21 @@ INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes mul
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | nombre |  |  | 14 | 14 | 14 |
-| + tendance |  |  | 3,9 | 3,8 | 4 |
-| + tendance |  |  | 1 | 2 | 3 |
-| + tendance |  |  | 5 | 4 | 4 |
+| tendance |  |  | 3,9 | 3,8 | 4 |
+| tendance |  |  | 1 | 2 | 3 |
+| tendance |  |  | 5 | 4 | 4 |
 | tendance |  |  | 2 | 3 | 4 |
-| + tendance |  |  | 5 | 4 | 4 |
-| + tendance |  |  | 5 | 4 | 4 |
-| + tendance |  |  | 5 | 4 | 4 |
+| tendance |  |  | 5 | 4 | 4 |
+| tendance |  |  | 5 | 4 | 4 |
+| tendance |  |  | 5 | 4 | 4 |
 | tendance |  |  | 3 | 5 | 4 |
-| + tendance |  |  | 5 | 4 | 4 |
-| + tendance |  |  | 4 | 5 | 5 |
-| + tendance |  |  | 4 | 4 | 4 |
+| tendance |  |  | 5 | 4 | 4 |
+| tendance |  |  | 4 | 5 | 5 |
 | tendance |  |  | 4 | 4 | 4 |
-| + tendance |  |  | 4 | 3 | 4 |
-| + tendance |  |  | 4 | 4 | 4 |
-| + tendance |  |  | 4 | 4 | 4 |
+| tendance |  |  | 4 | 4 | 4 |
+| tendance |  |  | 4 | 3 | 4 |
+| tendance |  |  | 4 | 4 | 4 |
+| tendance |  |  | 4 | 4 | 4 |
 <!-- /tableau -->
 
 2008 Cible
@@ -1149,13 +1149,13 @@ INDICATEUR 4.2 : Evaluation des principales réformes apportées au fonctionneme
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | nombre |  |  | 6 | 6 | 6 |
-| + tendance |  |  | 4 | 4,3 | 4,3 |
-| + tendance |  |  | 3 | 5 | 5 |
-| + tendance |  |  | 3 | 3 | 4 |
+| tendance |  |  | 4 | 4,3 | 4,3 |
+| tendance |  |  | 3 | 5 | 5 |
+| tendance |  |  | 3 | 3 | 4 |
 | tendance |  |  | 5 | 5 | 5 |
-| + tendance |  |  | 4 | 3 | 4 |
-| + tendance |  |  | 5 | 5 | 4 |
-| + tendance |  |  | 5 | 5 | 4 |
+| tendance |  |  | 4 | 3 | 4 |
+| tendance |  |  | 5 | 5 | 4 |
+| tendance |  |  | 5 | 5 | 4 |
 <!-- /tableau -->
 
 2008 Cible

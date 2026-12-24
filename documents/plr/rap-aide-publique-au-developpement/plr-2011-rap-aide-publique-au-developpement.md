@@ -5293,10 +5293,10 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 | Consommation 2010 |  |  |  |  |  |
 | 01 | Aides multilatérales de |  |  |  |  |
 |  | développement solidaire |  | 100 000 |  | 100 000 |
-| 02 | Aides à la réinstallation des |  | 2 500 000 | 2 500 000 | 3 131 038 |
-| + | migrants dans leur pays d’origine |  | 4 769 459 |  | 4 769 459 |
-| 03 | Autres actions bilatérales de |  | 23 808 412 | 23 808 412 | 23 808 412 |
-| + | développement solidaire | 1 204 000 | 17 305 918 |  | 18 509 918 |
+| 02 | Aides à la réinstallation des migrants dans leur pays d’origine |  | 2 500 000 | 2 500 000 | 3 131 038 |
+| + |  |  | 4 769 459 |  | 4 769 459 |
+| 03 | Autres actions bilatérales de développement solidaire |  | 23 808 412 | 23 808 412 | 23 808 412 |
+| + |  | 1 204 000 | 17 305 918 |  | 18 509 918 |
 | Total des AE prévues en LFI |  |  | 26 308 412 | 26 308 412 | 26 939 450 |
 | Total des AE consommées |  | 1 204 000 | 22 175 377 |  | 23 379 377 |
 <!-- /tableau -->

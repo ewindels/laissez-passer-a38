@@ -178,7 +178,7 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 | Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 1 | 900 |
 | + | 0 | 100 |
 | › Rénovation des cités administratives et autres sites domaniaux multi-occupants | 1 | 900 |
-| + (Accélérer la transition écologique) | 0 | 100 |
+| › (Accélérer la transition écologique) | 0 | 100 |
 | Initiative 20 : Créer un fonds pour la transformation publique | 0 | 250 |
 | + | 0 | 160 |
 | › Fonds pour la transformation de l'action publique (Construire l’État de l’âge numérique) | 0 | 250 |

@@ -1710,16 +1710,16 @@ Tableau 1 ● Décomposition de la croissance des encaissements du secteur priv�
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (provisoire) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| effet masse salariale | 1,9 | 3,6 | 2,2 | 1,2 | 1,5 | 1,7 | 2,4 | 3,5 |
-| + effet champ (a) | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 |
-| + effet plafond (b) | -0,1 | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + effet décalage (c) | -0,3 | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | -0,2 |
+| effet masse salariale effet champ (a) effet plafond (b) effet décalage (c) | 1,9 | 3,6 | 2,2 | 1,2 | 1,5 | 1,7 | 2,4 | 3,5 |
+| + | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,2 |
+| + | -0,1 | -0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| + | -0,3 | -0,2 | 0,2 | 0,0 | 0,0 | -0,1 | 0,0 | -0,2 |
 | effet exonérations | 0,1 | 0,7 | 0,5 | 1,0 | 0,1 | -0,1 | 0,1 | 0,1 |
-| + effet mesures nouvelles | 0,0 | 0,5 | 0,4 | 1,4 | 0,5 | -0,4 | -1,0 | -0,6 |
-| + effet transfert recouvrement Unedic | 0,4 | 13,9 | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-| + effet assiette CSG (d) | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 |
+| effet mesures nouvelles | 0,0 | 0,5 | 0,4 | 1,4 | 0,5 | -0,4 | -1,0 | -0,6 |
+| effet transfert recouvrement Unedic | 0,4 | 13,9 | 1,4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| effet assiette CSG (d) | 0,0 | 0,0 | 0,2 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 |
 | effet recouvrabilité | 0,4 | 0,1 | 0,0 | 0,1 | 0,0 | 0,1 | 0,2 | -0,2 |
-| + effets divers + défaut de bouclage | -0,1 | 0,2 | -0,3 | 0,2 | -0,1 | -0,2 | -0,1 | 0,2 |
+| effets divers + défaut de bouclage | -0,1 | 0,2 | -0,3 | 0,2 | -0,1 | -0,2 | -0,1 | 0,2 |
 | Evolution des encaissements en Urssaf du secteur privé (en %) | 2,3 | 18,9 | 4,6 | 3,9 | 2,0 | 1,0 | 1,7 | 3,1 |
 <!-- /tableau -->
 
@@ -3320,9 +3320,9 @@ Résultats
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dette | en Md€ | 134,6 | 134,6 | 202,3 | 209 | 216,7 | 226,9 | 236,9 | 260,5 | 260,5 | 260,5 |  |
-| + transférée à la Cades | en pts de PIB | 7,1 | 6,7 | 9,8 | 10 | 10,2% | 10,6% | 10,9% | 11,8% | 11,4% | 11,3% |  |
-| Montant de la dette portée | en Md€ | 91,8 | 86,7 | 142,8 | 137,5 | 132,7 | 130,2 | 126,7 | 135,8 | 120,8 | 105,4 | Extinction |
-| + restant à amortir en fin d'année | en pts de PIB | 4,8 | 4,3 | 6,9 | 6,6 | 6,3% | 6,1% | 5,8% | 6,1% | 5,3% | 4,6% |  |
+| transférée à la Cades | en pts de PIB | 7,1 | 6,7 | 9,8 | 10 | 10,2% | 10,6% | 10,9% | 11,8% | 11,4% | 11,3% |  |
+| Montant de la dette portée restant à amortir en fin d'année | en Md€ en pts de PIB | 91,8 | 86,7 | 142,8 | 137,5 | 132,7 | 130,2 | 126,7 | 135,8 | 120,8 | 105,4 | Extinction |
+| + |  | 4,8 | 4,3 | 6,9 | 6,6 | 6,3% | 6,1% | 5,8% | 6,1% | 5,3% | 4,6% |  |
 <!-- /tableau -->
 
 (p) : montants prévisionnels. Source : Cades.

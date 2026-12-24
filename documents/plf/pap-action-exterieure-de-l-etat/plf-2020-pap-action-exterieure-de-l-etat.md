@@ -1675,13 +1675,13 @@ ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
-| Restauration collective | 1 196 | 1 500 000 |  | 1 500 000 |
-| + ogement, prêt immobilier | 305 | 1 000 000 |  | 1 000 000 |
-| + amille dont arbre de Noël, entre de vacances, colonies | 35 | 260 000 |  | 260 000 |
+| Restauration collective ogement, prêt immobilier | 1 196 | 1 500 000 |  | 1 500 000 |
+| + | 305 | 1 000 000 |  | 1 000 000 |
+| amille dont arbre de Noël, entre de vacances, colonies | 35 | 260 000 |  | 260 000 |
 | Œuvres sociales, prêts ociaux, secours et soutien de oute nature (juridique, mutuelle, etc,) | 9 560 | 1 776 000 |  | 1 776 000 |
 | Santé (soins et prévention) | 2 966 | 290 000 |  | 290 000 |
 | Autres |  | 197 600 |  | 197 600 |
-| + otal |  | 5 023 600 |  | 5 023 600 |
+| otal |  | 5 023 600 |  | 5 023 600 |
 <!-- /tableau -->
 
 Les crédits de restauration concernent la participation du ministère au coût des repas pris par ses agents dans les restaurants administratifs du ministère à Paris et dans les restaurants inter-administratifs ou d’entreprise pour les agents travaillant sur des sites extérieurs en région parisienne. Une partie de la subvention de l’Association des Œuvres Sociales du ministère (ADOS) est affectée au restaurant nantais.

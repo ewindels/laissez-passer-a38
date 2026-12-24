@@ -844,12 +844,12 @@ Source des données : MEN - DGESCO-DEPP Champ : Enseignement public, France mét
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | - |  | 88 | 83 | 82,9 (± 3,2) | 92 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | - |  | - | 82 | 82,3 (± 4,2) | - |
-| + compétence 3 : "mathématiques et culture scientifique" | % | - |  | 91 | 85 | 84,7 (± 3,3) | 94 |
-| + compétence 4 : "B2i école" | % | - |  | - | 84 | 83,9 (± 8) | - |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | - |  | - | 82 | 82,3 (± 4,2) | - |
+| compétence 3 : "mathématiques et culture scientifique" | % | - |  | 91 | 85 | 84,7 (± 3,3) | 94 |
+| compétence 4 : "B2i école" | % | - |  | - | 84 | 83,9 (± 8) | - |
 | compétence 5 : "culture humaniste" | % | - |  | - | 75 | 75,4 (± 4,7) | - |
-| + compétence 6 : "compétences sociales et civiques" | % | - |  | - | 90 | 90,5 (± 3,2) | - |
-| + compétence 7 : "autonomie et initiative" | % | - |  | - | 88 | 88,5 (± 3,4) | - |
+| compétence 6 : "compétences sociales et civiques" | % | - |  | - | 90 | 90,5 (± 3,2) | - |
+| compétence 7 : "autonomie et initiative" | % | - |  | - | 88 | 88,5 (± 3,4) | - |
 | le socle commun | % | - |  | - |  |  | - |
 <!-- /tableau -->
 
@@ -2833,12 +2833,12 @@ Compte tenu de ce mode d’évaluation (réalisé avec un niveau de confiance de
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | la compétence 1 : "maîtrise de la langue française" | % | - |  | 84 | 84 | 84,5 (± 2,6) | 86 |
-| + la compétence 2 : "pratique d’une langue vivante étrangère" (niveau A2) | % | - | 88 | - | 89 | 89,9 | - |
-| + la compétence 3 : "mathématiques et culture scientifique" | % | - |  | 92 | 78 | 78,5 (± 3,2) | 93 |
-| + la compétence 4: "B2i collège" | % | - | 94,9 | - | 95 | 95,9 | - |
+| la compétence 2 : "pratique d’une langue vivante étrangère" (niveau A2) | % | - | 88 | - | 89 | 89,9 | - |
+| la compétence 3 : "mathématiques et culture scientifique" | % | - |  | 92 | 78 | 78,5 (± 3,2) | 93 |
+| la compétence 4: "B2i collège" | % | - | 94,9 | - | 95 | 95,9 | - |
 | la compétence 5 : "culture humaniste" | % | - |  | - | 75 | 75,1 (± 3,7) | - |
-| + la compétence 6 : "compétences sociales et civiques" | % | - |  | - | 87 | 87,4 (± 2,3) | - |
-| + la compétence 7 : "autonomie et initiative" | % | - |  | - | 83 | 82,9 (± 2,8) | - |
+| la compétence 6 : "compétences sociales et civiques" | % | - |  | - | 87 | 87,4 (± 2,3) | - |
+| la compétence 7 : "autonomie et initiative" | % | - |  | - | 83 | 82,9 (± 2,8) | - |
 | le socle commun | % | - |  | - |  |  | - |
 <!-- /tableau -->
 
@@ -6823,12 +6823,12 @@ Commentaires techniques
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | - |  | 88 | 83 | 82,9 (+/-3,2)* | 92 |
-| + compétence 2: "pratique d’une langue vivante étrangère" | % | - |  | - | 82 | 82,3 (+/- 4,2)* | - |
-| + compétence 3 : "mathématiques et culture scientifique" | % | - |  | 91 | 85 | 84,7 (+/-3,3)* | 94 |
-| + compétence 4 : "B2i école" | % | - |  | - | 84 | 83,9 (+/-8,0)* | - |
+| compétence 2: "pratique d’une langue vivante étrangère" | % | - |  | - | 82 | 82,3 (+/- 4,2)* | - |
+| compétence 3 : "mathématiques et culture scientifique" | % | - |  | 91 | 85 | 84,7 (+/-3,3)* | 94 |
+| compétence 4 : "B2i école" | % | - |  | - | 84 | 83,9 (+/-8,0)* | - |
 | compétence 5 : "culture humaniste" | % | - |  | - | 75 | 75,4 (+/-4,7)* | - |
-| + compétence 6 : "compétence sociale et civique" | % | - |  | - | 90 | 90,5 (+/-3,2)* | - |
-| + compétence 7 : "autonomie et initiative" | % | - |  | - | 88 | 88,5 (+/-3,4)* | - |
+| compétence 6 : "compétence sociale et civique" | % | - |  | - | 90 | 90,5 (+/-3,2)* | - |
+| compétence 7 : "autonomie et initiative" | % | - |  | - | 88 | 88,5 (+/-3,4)* | - |
 | le socle commun | % | - |  | - |  |  | - |
 <!-- /tableau -->
 
@@ -6926,12 +6926,12 @@ Les évaluations internationales, notamment l’évaluation du programme interna
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" du socle commun | % | - |  | 84 | 84 | 84,5 (+/-2,6)* | 86 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" du socle commun | % | - | 95,5 | - | 96 | 97 | - |
-| + compétence 3 : "mathématiques et culture scientifique" du socle commun | % | - |  | 92 | 78 | 78,5 (+/-3,2)* | 93 |
-| + compétence 4 : "B2i collège" du socle commun | % | - | 98,7 | - | 99 | 99,1 | - |
+| compétence 2 : "pratique d’une langue vivante étrangère" du socle commun | % | - | 95,5 | - | 96 | 97 | - |
+| compétence 3 : "mathématiques et culture scientifique" du socle commun | % | - |  | 92 | 78 | 78,5 (+/-3,2)* | 93 |
+| compétence 4 : "B2i collège" du socle commun | % | - | 98,7 | - | 99 | 99,1 | - |
 | compétence 5 : "culture humaniste" du socle commun | % | - |  | - | 75 | 75,1 (+/-3,7)* | - |
-| + compétence 6 : "compétence sociale et civique" du socle commun | % | - |  | - | 87 | 87,4 (+/-2,3)* | - |
-| + compétence 7 : "autonomie et initiative" du socle commun | % | - |  | - | 83 | 82,9 (+/-2,8)* | - |
+| compétence 6 : "compétence sociale et civique" du socle commun | % | - |  | - | 87 | 87,4 (+/-2,3)* | - |
+| compétence 7 : "autonomie et initiative" du socle commun | % | - |  | - | 83 | 82,9 (+/-2,8)* | - |
 | le socle commun | % | - |  | - |  |  | - |
 <!-- /tableau -->
 
@@ -9060,9 +9060,9 @@ Source des données : • Sources des données : SG-DAF.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | nombre | 2 662 | 1 789 | <1 000 <0,26 | <1 000 | 1 856 | <1 000 <0,26 |
 |  | % | 0,70 | 0,47 |  |  | 0,48 |  |
-| + Lettres | nombre | 546,84 | 355,28 | - |  | 384,35 | - |
+| Lettres | nombre | 546,84 | 355,28 | - |  | 384,35 | - |
 |  | % | 1,36 | 0,89 |  |  | 0,92 |  |
-| + Anglais | nombre | 51,80 | 24,81 | - |  | 13,63 | - |
+| Anglais | nombre | 51,80 | 24,81 | - |  | 13,63 | - |
 |  | % | 0,18 | 0,08 |  |  | 0,04 |  |
 <!-- /tableau -->
 
@@ -9074,33 +9074,33 @@ Source des données : • Sources des données : SG-DAF.
 | --- | --- | --- | --- | --- | --- |
 | nombre | 196,43 | 102,05 | - |  | 61,03 |
 | % | 2,73 | 1,46 |  |  | 0,84 |
-| + nombre | 54,57 | 79,01 | - |  | 188,12 |
+| nombre | 54,57 | 79,01 | - |  | 188,12 |
 | % | 0,46 | 0,66 |  |  | 1,48 |
-| + nombre | 77,94 | 39,61 | - |  | 63,61 |
+| nombre | 77,94 | 39,61 | - |  | 63,61 |
 | % | 2,06 | 1,06 |  |  | 1,61 |
-| + nombre | 43,56 | 38,75 | - |  | 39,21 |
+| nombre | 43,56 | 38,75 | - |  | 39,21 |
 | % | 1,97 | 1,82 |  |  | 1,84 |
-| + nombre | 192,21 | 193,04 | - |  | 194,88 |
+| nombre | 192,21 | 193,04 | - |  | 194,88 |
 | % | 3,05 | 3,22 |  |  | 3,16 |
-| + nombre | 153,32 | 140,17 | - |  | 134,65 |
+| nombre | 153,32 | 140,17 | - |  | 134,65 |
 | % | 11,17 | 10,65 |  |  | 9,02 |
-| + nombre | 50,12 | 76,30 | - |  | 61,72 |
+| nombre | 50,12 | 76,30 | - |  | 61,72 |
 | % | 2,32 | 3,64 |  |  | 2,83 |
-| + nombre | 300,54 | 121,23 | - |  | 44,88 |
+| nombre | 300,54 | 121,23 | - |  | 44,88 |
 | % | 1,02 | 0,41 |  |  | 0,15 |
-| + nombre | 548,64 | 416,51 | - |  | 472,56 |
+| nombre | 548,64 | 416,51 | - |  | 472,56 |
 | % | 0,36 | 0,29 |  |  | 0,32 |
 | - | - |  | - |  |  |
 | › nombre | 46,64 | 20,31 | - |  | 18,36 |
 | › % | 1,04 | 0,45 |  |  | 0,39 |
-| + nombre | 49,81 | 25,18 | - |  | 19,75 |
+| › nombre | 49,81 | 25,18 | - |  | 19,75 |
 | › % | 1,27 | 0,65 |  |  | 0,59 |
-| + nombre | 251,82 | 156,61 | - |  | 159,67 |
+| › nombre | 251,82 | 156,61 | - |  | 159,67 |
 | › % | 0,43 | 0,27 |  |  | 0,28 |
 | - | - |  | - |  |  |
 | › nombre | 31,34 |  | - |  |  |
 | › % | 0,18 |  |  |  |  |
-| + nombre | 65,91 |  | - |  |  |
+| › nombre | 65,91 |  | - |  |  |
 | › % | 0,58 |  |  |  |  |
 <!-- /tableau -->
 

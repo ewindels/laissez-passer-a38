@@ -1977,10 +1977,10 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Observation et | 1 864 | 5 067 | 2 087 | 990 | 6 810 | 470 | 465 | 8 391 | 11 226 |
-| + évaluation en santé publique | 2 003 | 4 499 | 2 530 | 185 | 6 833 | 126 | 138 | 6 813 | 11 504 |
-| 02- | 1 199 | 1 508 | 1 515 | 9 750 | 4 012 | 0 | 0 | 12 457 | 6 726 |
-| + Prévention/Dépistage | 1 220 | 915 | 986 | 7 291 | 4 090 | 0 | 0 | 9 425 | 6 296 |
+| 01- Observation et évaluation en santé publique | 1 864 | 5 067 | 2 087 | 990 | 6 810 | 470 | 465 | 8 391 | 11 226 |
+| + | 2 003 | 4 499 | 2 530 | 185 | 6 833 | 126 | 138 | 6 813 | 11 504 |
+| 02-Prévention/Dépistage | 1 199 | 1 508 | 1 515 | 9 750 | 4 012 | 0 | 0 | 12 457 | 6 726 |
+| + | 1 220 | 915 | 986 | 7 291 | 4 090 | 0 | 0 | 9 425 | 6 296 |
 | 03- Organisation et qualité des soins 04- | 1 910 | 843 | 793 | 1 362 | 1 257 | 0 | 0 | 4 116 | 3 960 |
 | + | 1 785 | 487 | 530 | 354 | 907 | 0 | 0 | 2 625 | 3 222 |
 | Innovations thérapeutiques |  |  |  |  |  |  |  |  |  |

@@ -292,12 +292,12 @@ La trajectoire de finances publiques définie par le programme de stabilité pr�
 | --- | --- | --- | --- | --- | --- |
 | Comptes d'affectation spéciale |  |  |  |  |  |
 | › solde | -213 | -318 | -531 | 584 | 1 115 |
-| + dépenses | 74 525 | -2 417 | 72 108 | 70 887 | -1 221 |
-| + recettes | 74 312 | -2 735 | 71 577 | 71 471 | -106 |
+| › dépenses | 74 525 | -2 417 | 72 108 | 70 887 | -1 221 |
+| › recettes | 74 312 | -2 735 | 71 577 | 71 471 | -106 |
 | Comptes de concours financiers |  |  |  |  |  |
 | › solde | 348 | -24 | 324 | -209 | -533 |
-| + dépenses | 114 926 | -228 | 114 698 | 110 942 | -3 756 |
-| + recettes | 115 274 | -252 | 115 022 | 110 733 | -4 289 |
+| › dépenses | 114 926 | -228 | 114 698 | 110 942 | -3 756 |
+| › recettes | 115 274 | -252 | 115 022 | 110 733 | -4 289 |
 | Comptes de commerce |  |  |  |  |  |
 | › solde | 99 |  | 99 | 137 | 38 |
 | Comptes d'opérations monétaires (hors FMI) |  |  |  |  |  |
@@ -1792,11 +1792,11 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2013 sont
 |  | - Soutien aux prestations de l'aviation civile |  | 1 504 230 881,70 |  |  |  |  | 32 372 307,50 |
 |  | - Navigation aérienne |  | 481 930 909,72 |  |  |  |  | 25 376 948,72 |
 |  | - Transports aériens, surveillance et certification |  | 52 123 610,02 |  |  |  |  | 7 940 184,85 |
-| + | augmentation du fonds de roulement |  | 56 390 642,82 |  |  | 56 390 642,82 |  |  |
+|  | augmentation du fonds de roulement |  | 56 390 642,82 |  |  | 56 390 642,82 |  |  |
 |  | Publications officielles et information administrative | 201 643 917,34 |  | 201 643 917,34 | 26 734 423,35 |  | 36 947 582,01 |  |
 |  | - Édition et diffusion |  | 90 225 467,35 |  |  |  |  | 17 617 733,65 |
 |  | - Pilotage et activités de développement des publications |  | 84 684 026,64 |  |  |  |  | 19 329 848,36 |
-| + | augmentation du fonds de roulement |  | 26 734 423,35 |  |  | 26 734 423,35 |  |  |
+|  | augmentation du fonds de roulement |  | 26 734 423,35 |  |  | 26 734 423,35 |  |  |
 | TOTAL |  |  | 2 296 319 961,60 | 2 296 319 961,60 |  | 83 125 066,17 |  | 102 637 023,08 |
 <!-- /tableau -->
 

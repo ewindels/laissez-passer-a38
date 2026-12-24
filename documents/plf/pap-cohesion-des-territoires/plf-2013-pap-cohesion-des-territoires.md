@@ -4321,11 +4321,11 @@ L’enjeu est de revitaliser les zones urbaines sensibles en y restaurant une vi
 | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | nombre étab./1000h | 41,0 | 41,2 |  |  |  |
-| + nombre étab./1000h | 6,2 | 5,9 |  |  |  |
-| + nombre étab./1000h | 69,0 | 70,7 |  |  |  |
-| + nombre étab./1000h | 9,5 | 9,4 |  |  |  |
+| nombre étab./1000h | 6,2 | 5,9 |  |  |  |
+| nombre étab./1000h | 69,0 | 70,7 |  |  |  |
+| nombre étab./1000h | 9,5 | 9,4 |  |  |  |
 | nombre étab./1000h | -28,0 | -29,5 | -22 | -22 | -20 |
-| + nombre étab./1000h | -3,3 | -3,5 | -1,8 | -1,5 | -1,3 |
+| nombre étab./1000h | -3,3 | -3,5 | -1,8 | -1,5 | -1,3 |
 <!-- /tableau -->
 
 2015 Cible
@@ -4375,13 +4375,13 @@ Explications sur la construction de l’indicateur :
 | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | nombre étab./1000h |  | 22,7 |  |  |  |
-| + nombre étab./1000h |  | 40,2 |  |  |  |
-| + nombre étab./1000h |  | 14,6 |  |  |  |
-| + nombre étab./1000h |  | 23 |  |  |  |
+| nombre étab./1000h |  | 40,2 |  |  |  |
+| nombre étab./1000h |  | 14,6 |  |  |  |
+| nombre étab./1000h |  | 23 |  |  |  |
 | nombre étab./1000h |  | 1,1 |  |  |  |
-| + nombre étab./1000h |  | 2,5 |  |  |  |
-| + points |  | 0,6 |  | 0,6 | 0,7 |
-| + points |  | 0,6 |  | 0,6 | 0,7 |
+| nombre étab./1000h |  | 2,5 |  |  |  |
+| points |  | 0,6 |  | 0,6 | 0,7 |
+| points |  | 0,6 |  | 0,6 | 0,7 |
 | › points |  | 0,4 |  | 0,5 | 0,5 |
 <!-- /tableau -->
 

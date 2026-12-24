@@ -196,12 +196,12 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 | --- | --- | --- |
 | Dotation loi de finances | 105 300 000 | 105 300 000 |
 | Produits propres | 1 383 000 | 1 480 000 |
-| + recettes de la restauration | 590 000 | 590 000 |
-| + produits locatifs | 198 000 | 198 000 |
-| + participations des parents aux frais de la crèche | 70 000 | 70 000 |
+| recettes de la restauration | 590 000 | 590 000 |
+| produits locatifs | 198 000 | 198 000 |
+| participations des parents aux frais de la crèche | 70 000 | 70 000 |
 | redevances, concessions | 108 000 | 210 000 |
-| + ventes de véhicules | 37 000 | 32 000 |
-| + autres produits | 380 000 | 380 000 |
+| ventes de véhicules | 37 000 | 32 000 |
+| autres produits | 380 000 | 380 000 |
 | Sous-total recettes | 106 683 000 | 106 780 000 |
 | Prélèvement sur les disponibilités | 2 500 000 | 2 400 000 |
 | TOTAL | 109 183 000 | 109 180 000 |

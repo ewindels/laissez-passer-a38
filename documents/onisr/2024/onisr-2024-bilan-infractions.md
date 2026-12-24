@@ -595,11 +595,11 @@ Aide-mémoire des délits
 | › Récidive de conduite d'un véhicule en ayant fait usage de substances ou plantes classées comme stupéfiants et sous l'empire d'un état alcoolique | - | 1 772 | 2 034 | \+14,8% | - |
 | BHI suite à un accident de la circulation | - | 32 653 | 33 862 | \+3,7% | - |
 | BHI suite à un accident de la circulation | - | 23 610 | 24 386 | \+3,3% | - |
-| + et Alcoolémie | - | 2 432 | 2 464 | \+1,3% | - |
-| + et Délit de fuite | - | 5 425 | 5 867 | \+8,1% | - |
-| + et Stupéfiants | - | 664 | 574 | -13,6% | - |
+| et Alcoolémie | - | 2 432 | 2 464 | \+1,3% | - |
+| et Délit de fuite | - | 5 425 | 5 867 | \+8,1% | - |
+| et Stupéfiants | - | 664 | 574 | -13,6% | - |
 | et Permis de conduire | - | 507 | 555 | \+9,5% | - |
-| + et Excès de vitesse 50 km/h ou plus | - | 15 | 16 | \+6,7% | - |
+| et Excès de vitesse 50 km/h ou plus | - | 15 | 16 | \+6,7% | - |
 | Rodéos motorisés | 3 | 4 252 | 4 246 | -0,1% | - |
 | Vitesse | 95 | 178 | 174 | -2,2% | \+83,2% |
 | › Récidive d'excès de vitesse d'au moins 50 km/h par conducteur de véhicule à moteur | 91 | 175 | 172 | -1,7% | \+89,0% |
@@ -1208,13 +1208,13 @@ Synthèse des affaires traitées par le parquet en 2023
 | Auteurs | 1 945 745 | 407 300 | 21% |
 | Infractions | 891 035 | 328 600 | 37% |
 | Condamnations | 543 851 | 227 009 | 42% |
-| + pour délits | 511 928 | 211 807 | 41% |
-| + pour C5 | 29 702 | 15 202 | 51% |
+| pour délits | 511 928 | 211 807 | 41% |
+| pour C5 | 29 702 | 15 202 | 51% |
 | Peines | 543 851 | 227 009 | 42% |
 | dont emprisonnement | 248 428 | 52 572 | 21% |
-| + ferme | 83 719 | 17 641 | 21% |
-| + avec sursis partiel | 33 275 | 4 590 | 14% |
-| + avec sursis total | 131 434 | 31 564 | 24% |
+| ferme | 83 719 | 17 641 | 21% |
+| avec sursis partiel | 33 275 | 4 590 | 14% |
+| avec sursis total | 131 434 | 31 564 | 24% |
 | dont DDSE* peine | 962 | 405 | 42% |
 | dont amende | 194 847 | 124 380 | 64% |
 <!-- /tableau -->
@@ -1409,12 +1409,12 @@ H : homme, F : femme <5 : effectif non nul inférieur à 5, non communiqué en r
 | Autres infractions à la circulation routière | nc | 104 | nc | 258 | <5 | 922 | 434 | nc | 30 | 1 813 |
 | Atteintes involontaires à la personne | 4 754 | 513 | 636 | 3 605 | 5 | 1 056 | 634 | 50 | 44 | 6 543 |
 | › Blessures involontaires | 4 045 | 464 | 365 | 3 216 | 5 | 1 051 | 629 | 45 | 39 | 5 814 |
-| + par conducteur, sans circonstance aggravante | 737 | 44 | 9 | 684 | <5 | 739 | 291 | 14 | 33 | 1 816 |
-| + par conducteur, avec circonstance aggravante ou récidive | 3 308 | 420 | 356 | 2 532 | <5 | 312 | 338 | 31 | 6 | 3 998 |
+| › par conducteur, sans circonstance aggravante | 737 | 44 | 9 | 684 | <5 | 739 | 291 | 14 | 33 | 1 816 |
+| › par conducteur, avec circonstance aggravante ou récidive | 3 308 | 420 | 356 | 2 532 | <5 | 312 | 338 | 31 | 6 | 3 998 |
 | dont état alcoolique et stupéfiants | 1 327 | 70 | 74 | 1 183 | <5 | 112 | 127 | <5 | 0 | 1 574 |
 | › Homicides involontaires | 709 | 49 | 271 | 389 | 0 | 5 | 5 | 5 | 5 | 729 |
-| + par conducteur, sans circonstance aggravante | 295 | 5 | 20 | 270 | 0 | <5 | <5 | <5 | 5 | 310 |
-| + par conducteur, avec circonstance aggravante ou récidive | 414 | 44 | 251 | 119 | 0 | <5 | <5 | 0 | 0 | 419 |
+| › par conducteur, sans circonstance aggravante | 295 | 5 | 20 | 270 | 0 | <5 | <5 | <5 | 5 | 310 |
+| › par conducteur, avec circonstance aggravante ou récidive | 414 | 44 | 251 | 119 | 0 | <5 | <5 | 0 | 0 | 419 |
 | dont état alcoolique et stupéfiants | nc | <5 | 54 | nc | 0 | <5 | 0 | 0 | 0 | 96 |
 | Contraventions classe 5 | 0 | 0 | 0 | 0 | 0 | 13 929 | 1 262 | 8 | <5 | 15 202 |
 | › Conduite d'un véhicule sans permis | 0 | 0 | 0 | 0 | 0 | <5 | <5 | 0 | 0 | <5 |
@@ -4062,12 +4062,12 @@ Les infractions routières relevées par contrôle automatisé (CA) représenten
 | ≥ 30 et < 40 km/h | 234 594 | 242 104 | 209 274 | -13,6% | -10,8% |
 | ≥ 40 et < 50 km/h | 41 964 | 55 688 | 48 743 | -12,5% | \+16,2% |
 | ≥ 50 km/h | 37 563 | 62 569 | 63 233 | \+1,1% | \+68,3% |
-| + autres contraventions | 121 079 | 182 212 | 194 656 | \+6,8% | \+60,8% |
+| autres contraventions | 121 079 | 182 212 | 194 656 | \+6,8% | \+60,8% |
 | Contraventions FO-PM | 727 308 | 670 041 | 666 357 | -0,5% | -8,4% |
 | Contraventions CA | 16 555 462 | 16 500 145 | 13 912 512 | -15,7% | -16,0% |
 | Délits | 95 | 178 | 174 | -2,2% | \+83,2% |
-| + récidive ≥ 50 km/h | 91 | 175 | 172 | -1,7% | \+89,0% |
-| + véh. publicitaire lent | 4 | 3 | 2 | - | - |
+| récidive ≥ 50 km/h | 91 | 175 | 172 | -1,7% | \+89,0% |
+| véh. publicitaire lent | 4 | 3 | 2 | - | - |
 | Infractions vitesse | 17 282 865 | 17 170 364 | 14 579 043 | -15,1% | -15,6% |
 <!-- /tableau -->
 
@@ -4837,13 +4837,13 @@ Répartition des infractions alcoolémiques selon la famille d’infractions
 |  | 2017 | 2023 | 2024 | Evolution › 2023-2024 | Evolution › 2017-2024 |
 | --- | --- | --- | --- | --- | --- |
 | Délits | 130 189 | 135 511 | 133 747 | -1,3% | \+2,7% |
-| + alcool | 120 139 | 113 064 | 110 443 | -2,3% | -8,1% |
-| + alcool + stup | 6 263 | 15 959 | 16 592 | \+4,0% | - |
-| + refus de test | 3 787 | 4 056 | 4 248 | \+4,7% | \+12,2% |
+| alcool | 120 139 | 113 064 | 110 443 | -2,3% | -8,1% |
+| alcool + stup | 6 263 | 15 959 | 16 592 | \+4,0% | - |
+| refus de test | 3 787 | 4 056 | 4 248 | \+4,7% | \+12,2% |
 | et BI cond. alcool. | - | 2 322 | 2 345 | \+1,0% | - |
-| + et HI cond. alcool. | - | 110 | 119 | \+8,2% | - |
+| et HI cond. alcool. | - | 110 | 119 | \+8,2% | - |
 | Contraventions | 69 986 | 38 191 | 36 854 | -3,5% | -47,3% |
-| + alc. 0,2 à 0,5 g/L | 5 929 | 3 706 | 3 692 | -0,4% | -37,7% |
+| alc. 0,2 à 0,5 g/L | 5 929 | 3 706 | 3 692 | -0,4% | -37,7% |
 | Total | 200 175 | 173 702 | 170 601 | -1,8% | -14,8% |
 <!-- /tableau -->
 

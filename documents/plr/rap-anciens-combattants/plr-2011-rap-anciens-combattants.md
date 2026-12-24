@@ -1892,8 +1892,8 @@ En 2012, la réforme de l’administration au service des anciens combattants se
 |  | anciens combattants (ONAC) |  |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  |  | 57 638 998 |  | 57 638 998 |  |
-|  | 03-36 Institution nationale des invalides : |  | 13 417 265 |  | 13 417 265 | 13 417 265 |
-| + | subventions |  | 13 450 102 |  | 13 450 102 |  |
+|  | 03-36 Institution nationale des invalides : subventions |  | 13 417 265 |  | 13 417 265 | 13 417 265 |
+| + |  |  | 13 450 102 |  | 13 450 102 |  |
 | › 05 | Soutien | 12 345 468 | 659 443 |  | 13 004 911 | 13 019 911 |
 | + |  | 12 437 374 | 1 374 955 |  | 13 812 329 |  |
 | › 06 | Réparation des conséquences sanitaires des essais nucléaires |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
@@ -1947,8 +1947,8 @@ En 2012, la réforme de l’administration au service des anciens combattants se
 |  | anciens combattants (ONAC) |  |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  |  | 57 638 998 |  | 57 638 998 |  |
-|  | 03-36 Institution nationale des invalides : |  | 13 417 265 |  | 13 417 265 | 13 417 265 |
-| + | subventions |  | 13 450 102 |  | 13 450 102 |  |
+|  | 03-36 Institution nationale des invalides : subventions |  | 13 417 265 |  | 13 417 265 | 13 417 265 |
+| + |  |  | 13 450 102 |  | 13 450 102 |  |
 | › 05 | Soutien | 12 345 468 | 659 443 |  | 13 004 911 | 13 019 911 |
 | + |  | 12 437 374 | 1 298 601 |  | 13 735 975 |  |
 | › 06 | Réparation des conséquences sanitaires des essais nucléaires |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
@@ -2007,8 +2007,8 @@ En 2012, la réforme de l’administration au service des anciens combattants se
 |  | anciens combattants (ONAC) |  |  |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 53 073 801 |  |  | 53 073 801 | 53 073 801 |
 | + |  |  | 53 829 073 |  |  |  | 53 829 073 |
-|  | 03-36 Institution nationale des invalides : |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
-| + | subventions |  | 14 446 458 |  |  |  | 14 446 458 |
+|  | 03-36 Institution nationale des invalides : subventions |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
+| + |  |  | 14 446 458 |  |  |  | 14 446 458 |
 | › 04 | Entretien des lieux de mémoire | 995 474 | 2 307 512 |  | 9 220 |  | 3 312 206 |
 | › 05 | Soutien | 30 305 248 | 2 726 794 |  |  | 33 032 042 | 33 040 542 |
 | + |  | 30 257 893 | 4 243 775 | -130 280 |  |  | 34 371 388 |
@@ -2061,8 +2061,8 @@ En 2012, la réforme de l’administration au service des anciens combattants se
 |  | anciens combattants (ONAC) |  |  |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 53 073 801 |  |  | 53 073 801 | 53 073 801 |
 | + |  |  | 53 829 073 |  |  |  | 53 829 073 |
-|  | 03-36 Institution nationale des invalides : |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
-| + | subventions |  | 14 446 458 |  |  |  | 14 446 458 |
+|  | 03-36 Institution nationale des invalides : subventions |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
+| + |  |  | 14 446 458 |  |  |  | 14 446 458 |
 | › 04 | Entretien des lieux de mémoire | 995 474 | 2 307 488 |  | 9 220 |  | 3 312 182 |
 | › 05 | Soutien | 30 305 248 | 2 726 794 |  |  | 33 032 042 | 33 040 542 |
 | + |  | 30 257 893 | 4 197 560 | 0 |  |  | 34 455 453 |
@@ -2514,8 +2514,8 @@ L’objectif de performance fixé à l’institution nationale des invalides (IN
 |  | anciens combattants (ONAC) |  |  |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 57 473 494 | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  |  | 57 638 998 | 57 638 998 |  | 57 638 998 | 57 638 998 |
-|  | 03-36 Institution nationale des invalides : |  | 13 417 265 | 13 417 265 |  | 13 417 265 | 13 417 265 |
-| + | subventions |  | 13 450 102 | 13 450 102 |  | 13 450 102 | 13 450 102 |
+|  | 03-36 Institution nationale des invalides : subventions |  | 13 417 265 | 13 417 265 |  | 13 417 265 | 13 417 265 |
+| + |  |  | 13 450 102 | 13 450 102 |  | 13 450 102 | 13 450 102 |
 | › 05 | Soutien | 12 345 468 | 659 443 | 13 019 911 | 12 345 468 | 659 443 | 13 019 911 |
 | + |  | 12 437 374 | 1 374 955 | 13 812 329 | 12 437 374 | 1 298 601 | 13 735 975 |
 | › 06 | Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |

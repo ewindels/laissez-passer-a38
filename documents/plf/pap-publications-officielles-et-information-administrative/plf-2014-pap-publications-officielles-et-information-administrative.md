@@ -511,13 +511,13 @@ Ces mesures d’ajustement sont ventilées de la manière suivante :
 | --- | --- |
 | collectes des annonces | 1 000 000 |
 | Sous-traitance impressions, sites internet | 1 000 000 |
-| + entretien & réparations des locaux | 800 000 |
-| + affranchissement | 200 000 |
-| + fonctionnement | 3 000 000 |
+| entretien & réparations des locaux | 800 000 |
+| affranchissement | 200 000 |
+| fonctionnement | 3 000 000 |
 | modernisation de l'outil de production | 1 000 000 |
-| + restructuration de locaux | 1 000 000 |
-| + évolutions des sites et de la commande publique | 1 000 000 |
-| + investissement | 3 000 000 |
+| restructuration de locaux | 1 000 000 |
+| évolutions des sites et de la commande publique | 1 000 000 |
+| investissement | 3 000 000 |
 | Total des mesures de redressement pour le programme 623 | 6 000 000 |
 <!-- /tableau -->
 
@@ -1472,16 +1472,16 @@ Ces mesures d’ajustement sont ventilées de la manière suivante :
 | postes de dépenses | € en CP |
 | --- | --- |
 | prestations informatiques : hébergement, support, assistance | 1 200 000 |
-| + maintenances réseaux et maintenances correctives des applications | 1 100 000 |
-| + achats d'ouvrages pour revente librairie et réseau libraires | 100 000 |
-| + publicité département commercial | 200 000 |
+| maintenances réseaux et maintenances correctives des applications | 1 100 000 |
+| achats d'ouvrages pour revente librairie et réseau libraires | 100 000 |
+| publicité département commercial | 200 000 |
 | mobilier de bureau | 50 000 |
-| + communication | 50 000 |
-| + fonctionnement | 2 700 000 |
-| + évolutions des bases de données | 200 000 |
+| communication | 50 000 |
+| fonctionnement | 2 700 000 |
+| évolutions des bases de données | 200 000 |
 | nouveaux projets | 2 000 000 |
-| + maintenances évolutives | 800 000 |
-| + investissement | 3 000 000 |
+| maintenances évolutives | 800 000 |
+| investissement | 3 000 000 |
 | Total des mesures de redressement pour le programme 624 | 5 700 000 |
 <!-- /tableau -->
 

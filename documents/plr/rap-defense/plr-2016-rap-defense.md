@@ -2916,11 +2916,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | enseignement | 13 247 | 2 150 | 2 023 | 0 | 0 | 870 | 4 050 | 16 267 | 19 320 |
 | + | 12 707 | 3 126 | 2 302 | 0 | 0 | 2 576 | 3 527 | 18 409 | 18 536 |
-| + recherche | 8 973 | 850 | 4 358 | 0 | 0 | 2 650 | 5 507 | 12 473 | 18 838 |
+| recherche | 8 973 | 850 | 4 358 | 0 | 0 | 2 650 | 5 507 | 12 473 | 18 838 |
 | + | 8 531 | 2 603 | 2 302 | 0 | 0 | 1 727 | 2 368 | 12 861 | 13 201 |
 | soutien | 9 236 | 8 660 | 5 771 | 0 | 0 | 3 640 | 1 333 | 21 536 | 16 340 |
 | + | 7 737 | 9 671 | 6 422 | 0 | 0 | 1 566 | 2 148 | 18 974 | 16 307 |
-| + vie étudiante | 631 | 3 760 | 5 670 | 0 | 0 | 0 | 1 159 | 4 391 | 7 460 |
+| vie étudiante | 631 | 3 760 | 5 670 | 0 | 0 | 0 | 1 159 | 4 391 | 7 460 |
 | + | 623 | 5 555 | 5 682 | 0 | 0 | 126 | 173 | 6 304 | 6 478 |
 | Budget initial 2016 | 32 087 | 15 420 | 17 822 | 0 | 0 | 7 160 | 12 049 | 54 667 | 61 958 |
 | Compte financier 2016 (1) | 29 598 | 20 955 | 16 708 | 0 | 0 | 5 995 | 8 216 | 56 548 | 54 522 |
@@ -12122,11 +12122,11 @@ L’État a signé en 2016 les derniers contrats de redynamisation de sites de d
 | a. Contrats soldés (dette de l’État | LPM 2008-2014 | LPM 2014-2019 | CRSD de Barcelonnette, Provins-Sourdun et Châteauroux ; PLR des Landes, de Moselle, du Nord, d’Ille et Vilaine, Haute- |
 | --- | --- | --- | --- |
 | éteinte) : | 9 | 0 | Garonne ; PLR du Tarn et Garonne (non signé, préfinancement seulement) |
-| b. Contrats clos (dette de l’État figée |  |  | CDE de Commercy , CRSD de Givet, Arras, Briançon, Langres, Metz, Caen, Cambrai, Joigny, Limoges, La Rochelle, Laval, Noyon, Dieuze, Martinique et Guéret ; |
-| + mais continuant de courir) : | 28 | 0 | PLR de la Nièvre (Château-Chinon), de l'Oise (Compiègne), de la Creuse, du Gard, de la Manche, de Meurthe et Moselle, de la Gironde, du Rhône, de la Loire-Atlantique, de la Meuse, de la Marne, des Yvelines |
+| b. Contrats clos (dette de l’État figée mais continuant de courir) : |  |  | CDE de Commercy , CRSD de Givet, Arras, Briançon, Langres, Metz, Caen, Cambrai, Joigny, Limoges, La Rochelle, Laval, Noyon, Dieuze, Martinique et Guéret ; |
+| + | 28 | 0 | PLR de la Nièvre (Château-Chinon), de l'Oise (Compiègne), de la Creuse, du Gard, de la Manche, de Meurthe et Moselle, de la Gironde, du Rhône, de la Loire-Atlantique, de la Meuse, de la Marne, des Yvelines |
 | c. Contrats vivants (susceptibles de |  |  | LPM 2008-2014 : CRSD de Bourg-Saint-Maurice, Brétigny, Laon-Couvron, Reims, Vernon, Châteaudun, Polynésie, Luxeuil les Bains et Varennes sur Allier et PLR du Finistère, de l’Eure et Loir, de la Nièvre (Fourchambault), de l’Yonne, de la Dordogne, |
 | générer de nouveaux engagements) : | 22 | 5 | de l’Hérault, de l’Oise (Senlis), de la Guadeloupe, du Maine-et-Loire, des Bouches du Rhône, de la Réunion, du Val d’Oise et du Haut-Rhin ; LPM 2014-2019 : CRSD et CAR de Châlons-en-Champagne, CRSD de Dijon, de Creil et de Drachenbronn. |
-| + d. Contrats en cours d’élaboration ou à élaborer : | 0 | 0 |  |
+| d. Contrats en cours d’élaboration ou à élaborer : | 0 | 0 |  |
 | Stock de contrats gérés : | 59 | 5 |  |
 <!-- /tableau -->
 
@@ -17826,10 +17826,10 @@ Ce tableau, ayant vocation à traduire le physique au titre du programme, est co
 | Opération | PLF/PLR | Eng restant à payer à fin 2015 | Eng 2016 | 2016 | 2017 | 2018 | > 2018 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres opérations | PLF | 321,89 | 118,73 | 139,50 | 101,07 | 56,62 | 143,43 | 440,63 |
-| + d’armement | PLR | 316,20 | 112,59 | 98,50 | 124,37 | 59,25 | 146,68 | 428,79 |
-| Programme a | PLF | 9 010,77 | 893,66 | 1 159,60 | 1 116,29 | 980,32 | 6 648,22 | 9 904,42 |
-| + effet majeur | PLR |  |  |  |  |  |  | 1 246,72 |
-| + (PEM) |  | 1 246,72 | 1 426,19 | 1 246,71 | 1 243,70 | 1 027,07 | 7 286,80 |  |
+| d’armement | PLR | 316,20 | 112,59 | 98,50 | 124,37 | 59,25 | 146,68 | 428,79 |
+| Programme a effet majeur (PEM) | PLF PLR | 9 010,77 | 893,66 | 1 159,60 | 1 116,29 | 980,32 | 6 648,22 | 9 904,42 |
+| + |  |  |  |  |  |  |  | 1 246,72 |
+| + |  | 1 246,72 | 1 426,19 | 1 246,71 | 1 243,70 | 1 027,07 | 7 286,80 |  |
 | Total écarts |  | -8 085,94 | 526,39 | -52,39 | 150,71 | 49,38 | 641,83 | -9 098,33 |
 <!-- /tableau -->
 

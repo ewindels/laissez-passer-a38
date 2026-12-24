@@ -1279,11 +1279,11 @@ Recettes par le biais des rétablissements de crédits masse salariale et foncti
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Crédits de paiement | 2 015 | 2 016 | 2 017 |
-| + mise à disposition masse salariale | 8 709 587 | 8 490 000 | 8 946 066 |
-| + mise à disposition fonctionnement | 7 865 786 | 9 281 843 | 8 840 130 |
+| mise à disposition masse salariale | 8 709 587 | 8 490 000 | 8 946 066 |
+| mise à disposition fonctionnement | 7 865 786 | 9 281 843 | 8 840 130 |
 | Total mise à disposition des crédits | 16 575 373 | 17 771 843 | 17 786 196 |
 | Dépenses de la masse salariale | 8 708 936 | 8 483 589 | 8 946 055 |
-| + dépenses de fonctionnement | 7 840 185 | 9 254 046 | 8 240 475 |
+| dépenses de fonctionnement | 7 840 185 | 9 254 046 | 8 240 475 |
 | Total consommation des crédits | 16 549 121 | 17 737 636 | 17 186 530 |
 <!-- /tableau -->
 
@@ -6846,13 +6846,13 @@ Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exéc
 | DEFENSE |  |  | - |
 | Secteur public | 10 418 |  | 10 418 |
 | ECOLES D'INGENIEURS | 7 666 |  | 7 666 |
-| + écoles de la DGA | 6646 |  | 6646 |
+| écoles de la DGA | 6646 |  | 6646 |
 | École spéciale militaire de Saint-Cyr | 452 |  | 452 |
 | École de l'air de Salon de Provence | 302 |  | 302 |
 | École navale | 218 |  | 218 |
 | École nationale supérieure des ingénieurs de l'infrastructure militaire | 48 |  | 48 |
 | AUTRES ECOLES | 1423 |  | 1423 |
-| + écoles du service de santé (Lyon, Bordeaux et Val -de Grâce) | 1036 |  | 1036 |
+| écoles du service de santé (Lyon, Bordeaux et Val -de Grâce) | 1036 |  | 1036 |
 | École de guerre | 254 |  | 254 |
 | Centre des hautes études militaires | 29 |  | 29 |
 | École du commissariat des armées | 80 |  | 80 |
@@ -6891,7 +6891,7 @@ Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exéc
 | École nationale de voile et des sports nautiques (ex École nationale de voile) | 35 |  | 35 |
 | École nationale d'équitation intégrée à l’Institut Français du Cheval et de l’Équitation | 110 |  | 110 |
 | École nationale des sports de montagne (comprenant l’École nationale du ski et de l’alpinisme : ENSA et le Centre national de ski nordique de fond de Prémanon) | 4 235 |  | 4 235 |
-| + centres de ressource, d’expertise, de performances et du sport (ex centres régionaux d’éducation populaire et du sport). | 7 130 |  | 7 130 |
+| centres de ressource, d’expertise, de performances et du sport (ex centres régionaux d’éducation populaire et du sport). | 7 130 |  | 7 130 |
 | Secteur privé |  |  | - |
 | Total | 11 637 |  | 11 637 |
 | TRANSITION ECOLOGIQUE ET SOLIDAIRE |  |  | - |
@@ -6935,9 +6935,9 @@ Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exéc
 | › Formations d'ingénieurs (y compris les formations universitaires) | 92 667 |  | 92 667 |
 | › ENS | 6 186 |  | 6 186 |
 | Secteur privé |  | 193 019 |  |
-| + établissements "libres" |  | 33 854 | 30 123 |
-| + écoles d'ingénieurs |  | 30 596 | 24 053 |
-| + écoles de gestion, de communication et autres écoles techniques |  | 42 513 | 27 219 |
+| établissements "libres" |  | 33 854 | 30 123 |
+| écoles d'ingénieurs |  | 30 596 | 24 053 |
+| écoles de gestion, de communication et autres écoles techniques |  | 42 513 | 27 219 |
 | Total | 1 724 985 | 106 963 | 1 831 948 |
 | TOTAL GENERAL | 2 070 813 | 193 019 | 2 263 832 |
 <!-- /tableau -->

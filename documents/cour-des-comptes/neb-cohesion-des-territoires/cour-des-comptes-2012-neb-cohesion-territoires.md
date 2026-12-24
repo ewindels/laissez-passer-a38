@@ -329,14 +329,14 @@ Certaines dépenses de fonctionnement (cas du numéro unique de demandeur de log
 | --- | --- |
 | Dépenses de guichet |  |
 | subvention de l'Etat au FNAL (P109) | 5 734,0 |
-| + exonérations de cotisations en ZFU/ZRU (P147) | 117,8 |
-| + autres dépenses | 73,4 |
+| exonérations de cotisations en ZFU/ZRU (P147) | 117,8 |
+| autres dépenses | 73,4 |
 | Total dépenses de guichet | 5 925,2 |
 | Dépenses discrétionnaires |  |
 | hébergement et logement adapté (P177) | 1 169,2 |
-| + aides à la pierre (P135) | 324,2 |
-| + dispositifs politique de la ville (P147) | 357,7 |
-| + autres dépenses | 83,5 |
+| aides à la pierre (P135) | 324,2 |
+| dispositifs politique de la ville (P147) | 357,7 |
+| autres dépenses | 83,5 |
 | Total dépenses discrétionnaires | 1 934,6 |
 | Total des dépenses d’intervention | 7 859,8 |
 <!-- /tableau -->
@@ -354,14 +354,14 @@ Les dépenses d’intervention de la mission peuvent, aux trois-quarts, être qu
 | --- | --- | --- | --- |
 | Dépenses de guichet |  |  |  |
 | subvention de l'Etat au FNAL (P109) | 5 552,7 | 5 535,4 | 5 734,0 |
-| + exonérations de cotisations en ZFU/ZRU (P147) | 191,3 | 151,7 | 117,8 |
-| + autres dépenses | 74,8 | 69,9 | 73,4 |
+| exonérations de cotisations en ZFU/ZRU (P147) | 191,3 | 151,7 | 117,8 |
+| autres dépenses | 74,8 | 69,9 | 73,4 |
 | Total dépenses de guichet | 5 818,8 | 5 757,0 | 5 925,2 |
 | Dépenses discrétionnaires |  |  |  |
 | hébergement et logement adapté (P177) | 1117,8 | 1124,7 | 1 169,2 |
-| + aides à la pierre (P135) | 624 | 524 | 324,2 |
-| + dispositifs politique de la ville (P147) | 396,9 | 381 | 357,7 |
-| + autres dépenses | 98,5 | 74,1 | 83,5 |
+| aides à la pierre (P135) | 624 | 524 | 324,2 |
+| dispositifs politique de la ville (P147) | 396,9 | 381 | 357,7 |
+| autres dépenses | 98,5 | 74,1 | 83,5 |
 | Total dépenses discrétionnaires | 2 237,2 | 2 103,8 | 1 934,6 |
 | Total des dépenses d’intervention | 8 056,0 | 7 860,8 | 7 859,8 |
 <!-- /tableau -->
@@ -407,12 +407,12 @@ Le fascicule voies et moyens annexé au projet de loi de finances 2012 recensait
 | TVA à 5,5% sur travaux | 5800 | 5200 | 5230 | -570 |
 | Crédit d'impôt IR sur intérêts d'emprunt | 1863 | 1825 | 2100 | 237 |
 | PTZ | 1100 | 1380 | 1340 | 240 |
-| + exonération IS des organismes HLM | 1000 | 700 | 1000 | 0 |
+| exonération IS des organismes HLM | 1000 | 700 | 1000 | 0 |
 | Déduction IR grosses réparations | 950 | 880 | 950 | 0 |
 | TVA à 5,5% sur opérations de logement social | 850 | 1030 | 800 | -50 |
-| + exonération IR épargne logement | 560 | 560 | 560 | 0 |
-| + dispositif Robien | 455 | 415 | 455 | 0 |
-| + dispositif Scelllier | 240 | 430 | 450 | 210 |
+| exonération IR épargne logement | 560 | 560 | 560 | 0 |
+| dispositif Robien | 455 | 415 | 455 | 0 |
+| dispositif Scelllier | 240 | 430 | 450 | 210 |
 | dispositif Scellier intermédaiire | 120 | 220 | 225 | 105 |
 <!-- /tableau -->
 

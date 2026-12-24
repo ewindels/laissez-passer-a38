@@ -1407,9 +1407,9 @@ MESURES CATÉGORIELLES
 | Effets extension année pleine mesures 2014 |  |  |  |  |  | 778 961 | 1 168 442 |
 | › Extension en année pleine |  |  |  | 09-2014 | 8 | 778 961 | 1 168 442 |
 | Mesures statutaires |  |  |  |  |  | 452 052 | 452 052 |
-| + mesures statutaires |  |  |  | 01-2015 | 12 | 452 052 | 452 052 |
+| mesures statutaires |  |  |  | 01-2015 | 12 | 452 052 | 452 052 |
 | Mesures indemnitaires |  |  |  |  |  | 979 300 | 979 300 |
-| + mesures indemnitaires |  |  |  | 01-2015 | 12 | 979 300 | 979 300 |
+| mesures indemnitaires |  |  |  | 01-2015 | 12 | 979 300 | 979 300 |
 | Total |  |  |  |  |  | 2 210 313 | 2 599 794 |
 <!-- /tableau -->
 

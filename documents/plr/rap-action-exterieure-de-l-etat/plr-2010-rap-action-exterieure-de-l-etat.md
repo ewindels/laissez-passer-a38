@@ -2688,12 +2688,12 @@ Consommation en AE : 23,6 M€ Consommation en CP : 22,4 M€
 | Fonctionnement des services parisiens | 6,6 | 2,8 | 4,6 | 2,5 |
 | Fonctionnement des services nantais | 0,3 | 0,3 | 0,8 | 0,6 |
 | Fonctionnement du centre de conférences ministériel | 0,8 | 0,8 | 0,6 | 1,2 |
-| + fonctionnement CNEMA et DP | 0,1 | 0,1 | 0,02 | 0,02 |
-| + frais de représentation des services | 0,5 | 0,5 | 0,4 | 0,4 |
-| + frais de justice | 0,9 | 0,9 | 2,7 | 2,7 |
+| fonctionnement CNEMA et DP | 0,1 | 0,1 | 0,02 | 0,02 |
+| frais de représentation des services | 0,5 | 0,5 | 0,4 | 0,4 |
+| frais de justice | 0,9 | 0,9 | 2,7 | 2,7 |
 | frais de mission des services | 5,1 | 5,1 | 4,7 | 4,6 |
-| + fonctionnement de l'agence de voyages | 0,5 | 0,5 | 0,8 | 0,8 |
-| + total | 14,7 | 11,0 | 14,7 | 12,8 |
+| fonctionnement de l'agence de voyages | 0,5 | 0,5 | 0,8 | 0,8 |
+| total | 14,7 | 11,0 | 14,7 | 12,8 |
 <!-- /tableau -->
 
 ### Fonctionnement des services parisiens et des services nantais
@@ -2814,15 +2814,15 @@ Consommation en AE : 46,6 M€ Consommation en CP : 48,0 M€
 |  | LFI 2010 › AE | LFI 2010 › CP | Exécution 2010 › AE | Exécution 2010 › CP |
 | --- | --- | --- | --- | --- |
 | entretien et maintenance Nantes | 0,7 | 0,7 | 0,8 | 0,4 |
-| + entretien et maintenance Paris | 5,2 | 4,9 | 4,4 | 6,6 |
-| + locations, charges locatives Nantes | 0,9 | 0,9 | 0,0 | 0,3 |
-| + locations, charges locatives Paris | 3,0 | 3,0 | 1,3 | 2,5 |
+| entretien et maintenance Paris | 5,2 | 4,9 | 4,4 | 6,6 |
+| locations, charges locatives Nantes | 0,9 | 0,9 | 0,0 | 0,3 |
+| locations, charges locatives Paris | 3,0 | 3,0 | 1,3 | 2,5 |
 | impôts Paris et Nantes | 0,0 | 0,0 | 1,2 | 1,2 |
-| + énergie et fluides Nantes | 0,5 | 0,5 | 0,7 | 0,6 |
-| + énergie et fluides Paris | 1,9 | 1,9 | 3,9 | 2,7 |
-| + décoration et patrimoine | 0,9 | 0,9 | 1,2 | 0,7 |
+| énergie et fluides Nantes | 0,5 | 0,5 | 0,7 | 0,6 |
+| énergie et fluides Paris | 1,9 | 1,9 | 3,9 | 2,7 |
+| décoration et patrimoine | 0,9 | 0,9 | 1,2 | 0,7 |
 | loyers budgétaires France | 33,0 | 33,1 | 33,2 | 33,2 |
-| + total | 46,2 | 46,0 | 46,6 | 48,0 |
+| total | 46,2 | 46,0 | 46,6 | 48,0 |
 <!-- /tableau -->
 
 ### Entretien
@@ -2858,16 +2858,16 @@ Consommation en AE : 33,3 M€ Consommation en CP : 33,1 M€
 |  | LFI 2010 › AE | LFI 2010 › CP | Exécution 2010 › AE | Exécution 2010 › CP |
 | --- | --- | --- | --- | --- |
 | sécurité passive centrale | 2,1 | 2,1 | 1,9 | 2,1 |
-| + sécurité passive postes | 6,0 | 6,0 | 11,3 | 11,1 |
-| + total sécurité passive | 8,1 | 8,1 | 13,2 | 13,2 |
-| + missions de renfort | 4,1 | 4,1 | 3,5 | 4,1 |
+| sécurité passive postes | 6,0 | 6,0 | 11,3 | 11,1 |
+| total sécurité passive | 8,1 | 8,1 | 13,2 | 13,2 |
+| missions de renfort | 4,1 | 4,1 | 3,5 | 4,1 |
 | frais de déménagement des gendarmes | 3,0 | 3,0 | 3,6 | 3,6 |
-| + total sécurité active | 7,1 | 7,1 | 7,1 | 7,7 |
-| + contrats de gardiennage France | 6,1 | 6,2 | 3,9 | 3,9 |
-| + sécurité incendie | 0 | 0 | 2,7 | 2,0 |
+| total sécurité active | 7,1 | 7,1 | 7,1 | 7,7 |
+| contrats de gardiennage France | 6,1 | 6,2 | 3,9 | 3,9 |
+| sécurité incendie | 0 | 0 | 2,7 | 2,0 |
 | contrats de gardiennage des postes à l'étranger | 5,5 | 5,5 | 6,4 | 6,4 |
-| + total contrats de gardiennage | 11,7 | 11,7 | 13,1 | 12,3 |
-| + total | 26,9 | 26,9 | 33,3 | 33,1 |
+| total contrats de gardiennage | 11,7 | 11,7 | 13,1 | 12,3 |
+| total | 26,9 | 26,9 | 33,3 | 33,1 |
 <!-- /tableau -->
 
 Sécurité passive de l’administration centrale 2 M€ ont été consommés pour passer des marchés de sécurité (meubles forts, vidéosurveillance, maintenance préventive et corrective des installations, films de sécurité). Les dépenses ont été effectuées pour des achats de meubles forts à hauteur de 0,6 M€, la maintenance de nos installations 0,3 M€, l’adjonction de matériels de sécurité (0,9 M€) ainsi que la mise en conformité des locaux destinés à recevoir les serveurs ISIS (0,2 M€).
@@ -5661,11 +5661,11 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | programme 151 |  |  | 100 027 |  | 100 027 |
 | + |  |  | 107 900 |  | 107 900 |
-| + programme 185 EGD | 94 037 | 186 194 |  | 31 369 | 311 600 |
+| programme 185 EGD | 94 037 | 186 194 |  | 31 369 | 311 600 |
 | + | 91 663 | 190 847 |  | 14 713 | 297 223 |
 | programme 185 hors EGD | 523 020 | 32 188 |  | 37 253 | 592 461 |
 | + | 521 350 | 40 012 |  | 21 747 | 583 109 |
-| + programme 209 |  | 2 581 |  |  | 2 581 |
+| programme 209 |  | 2 581 |  |  | 2 581 |
 | + |  | 2 581 |  |  | 2 581 |
 | Total des crédits prévus | 617 057 | 220 963 | 100 027 | 68 622 | 1 006 669 |
 | Total des crédits consommés | 613 013 | 233 440 | 107 900 | 36 460 | 990 813 |

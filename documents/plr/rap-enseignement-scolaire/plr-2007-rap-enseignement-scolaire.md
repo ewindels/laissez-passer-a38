@@ -4635,13 +4635,13 @@ Commentaires techniques : L’application Sconet venant d’intégrer la saisie 
 | (du point de vue du citoyen) | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | % | sans objet | 47,82 | sans objet |  | sans objet | > 50 |
-| + a : en LEGT | % |  | 45,16 | - |  |  | - |
+| a : en LEGT | % |  | 45,16 | - |  |  | - |
 | b: en LP % 58,88 - Commentaires techniques : Les élections ont lieu tous les deux ans. Elles auront lieu en 2008. INDICATEUR 3.3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement. |  |  |  |  |  |  | - |
 | (du point de vue du citoyen) | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | a : à l’école élémentaire | % | 15,65 | 15,49 | > 15 | > 15 | 15,8 | > 15 |
-| + b : au collège | % | 22.38 | 22,77 | > 25 | > 25 | 24,23 | > 25 |
-| + c : au LEGT | % | 12,15 | 12,45 | 13,5 | 13,5 | 13,73 | > 15 |
-| + d : au LP | % | 10,74 | 11,08 | 13,5 | 13,5 | 12,53 | > 15 |
+| b : au collège | % | 22.38 | 22,77 | > 25 | > 25 | 24,23 | > 25 |
+| c : au LEGT | % | 12,15 | 12,45 | 13,5 | 13,5 | 13,73 | > 15 |
+| d : au LP | % | 10,74 | 11,08 | 13,5 | 13,5 | 12,53 | > 15 |
 <!-- /tableau -->
 
 ### ANALYSE DES RÉSULTATS
@@ -6154,13 +6154,13 @@ INDICATEUR 2.10 : Taux de poursuite des élèves de BEP vers le baccalauréat pr
 | (du point de vue du citoyen) | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | Total | % | 39,5 | 40,2 | 41,7 | 41,7 | 40,3 | 46,8 |
 | pour info : Série S | % | 43,9 | 44,3 | - |  | 43,9 | - |
-| + pour info : Série STI | % | 11,3 | 11,7 | - |  | 12,8 | - |
-| + pour info : Série STL % 54,4 56,6 INDICATEUR 2.13 : Proportion d’élèves apprenant l’allemand. |  |  |  | - |  | 54,7 | - |
+| pour info : Série STI | % | 11,3 | 11,7 | - |  | 12,8 | - |
+| pour info : Série STL % 54,4 56,6 INDICATEUR 2.13 : Proportion d’élèves apprenant l’allemand. |  |  |  | - |  | 54,7 | - |
 | (du point de vue du citoyen) | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | Total | % | 15,2 | 15,2 | 16,3 | 16,3 | 15,2 | 18,5 |
 | en collège | % | 14 | 14 | - |  | 14,5 | - |
-| + en LEGT | % | 23,2 | 23,2 | - |  | 22 | - |
-| + en LP | % | 3,5 | 3,5 | - |  | 3,3 | - |
+| en LEGT | % | 23,2 | 23,2 | - |  | 22 | - |
+| en LP | % | 3,5 | 3,5 | - |  | 3,3 | - |
 <!-- /tableau -->
 
 ### ANALYSE DES RÉSULTATS
@@ -7822,39 +7822,39 @@ Commentaires techniques :
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | nombre et | 3418 | 3418 | <3000 | 2662 | 2662 | <2500 |
 |  | % | 0,89 | 0,89 | <0,78 | 0,70 | 0,70 | <0,65 |
-| + Lettres | nombre et | 565,97 | 565,97 | - | 546,84 | 546,84 | - |
+| Lettres | nombre et | 565,97 | 565,97 | - | 546,84 | 546,84 | - |
 |  | % | 1,40 | 1,40 |  | 1,36 | 1,36 |  |
-| + Anglais | nombre et % | 34,69 | 34,69 | - | 51,80 | 51,80 | - |
+| Anglais | nombre et % | 34,69 | 34,69 | - | 51,80 | 51,80 | - |
 | + |  | 0,12 | 0,12 |  | 0,18 | 0,18 |  |
-| + Allemand | nombre et % | 309,13 | 309,13 | - | 196,43 | 196,43 | - |
+| Allemand | nombre et % | 309,13 | 309,13 | - | 196,43 | 196,43 | - |
 |  |  | 4,20 | 4,20 |  | 2,73 | 2,73 |  |
 | › Espagnol | nombre et | 46,02 | 46,02 | - | 54,57 | 54,57 | - |
 |  | % | 0,39 | 0,39 |  | 0,46 | 0,46 |  |
-| + Philosophie | nombre et | 115,31 | 115,31 | - | 77,94 | 77,94 | - |
+| Philosophie | nombre et | 115,31 | 115,31 | - | 77,94 | 77,94 | - |
 |  | % | 3,04 | 3,04 |  | 2,06 | 2,06 |  |
-| + Physique et électricité appliquée | nombre et | 64,05 | 64,05 | - | 43,56 | 43,56 | - |
+| Physique et électricité appliquée | nombre et | 64,05 | 64,05 | - | 43,56 | 43,56 | - |
 |  | % | 2,86 | 2,86 |  | 1,97 | 1,97 |  |
-| + Génie mécanique | nombre et | 179,65 | 179,65 | - | 192,21 | 192,21 | - |
+| Génie mécanique | nombre et | 179,65 | 179,65 | - | 192,21 | 192,21 | - |
 |  | % | 2,76 | 2,76 |  | 3,05 | 3,05 |  |
-| + Génie électrique | nombre et % | 182,88 | 182,88 | - | 153,32 | 153,32 | - |
+| Génie électrique | nombre et % | 182,88 | 182,88 | - | 153,32 | 153,32 | - |
 | + |  | 13,06 | 13,06 |  | 11,17 | 11,17 |  |
-| + Electrotechnique | nombtre et | 64,04 | 64,04 | - | 50,12 | 50,12 | - |
+| Electrotechnique | nombtre et | 64,04 | 64,04 | - | 50,12 | 50,12 | - |
 |  | % | 2,92 | 2,92 |  | 2,32 | 2,32 |  |
-| + Education physique et sportive | nombre et | 502,60 | 502,60 | - | 300,54 | 300,54 | - |
+| Education physique et sportive | nombre et | 502,60 | 502,60 | - | 300,54 | 300,54 | - |
 |  | % | 1,70 | 1,70 |  | 1,02 | 1,02 |  |
-| + Autre enseignement général et technique | nombre et | 712,88 | 712,88 | - | 548,64 | 548,64 | - |
+| Autre enseignement général et technique | nombre et | 712,88 | 712,88 | - | 548,64 | 548,64 | - |
 |  | % | 0,46 | 0,46 |  | 0,36 | 0,36 |  |
 | Enseignement professionnel |  |  |  | - |  |  | - |
 | › Lettres anglais | nombre et % | 110,91 | 110,91 | - | 46,64 | 46,64 | - |
 | + |  | 2,50 | 2,50 |  | 1,04 | 1,04 |  |
-| + Génie électrique | nombre et % | 71,23 | 71,23 | - | 49,81 | 49,81 | - |
+| › Génie électrique | nombre et % | 71,23 | 71,23 | - | 49,81 | 49,81 | - |
 | + |  | 1,80 | 1,80 |  | 1,27 | 1,27 |  |
 | ›› Autre enseignement professionnel | nombre et % | 318,64 | 318,64 | - | 251,82 | 251,82 | - |
 | + |  | 0,55 | 0,55 |  | 0,43 | 0,43 |  |
 | Autres disciplines "Education" |  |  |  | - |  |  | - |
 | › Professeurs d’enseignement général de collège | nombre et % | 30,87 | 30,87 | - | 31,34 | 31,34 | - |
 | + |  | 0,16 | 0,16 |  | 0,18 | 0,18 |  |
-| + Conseillers principaux d’éducation | nombre et | 109,92 | 109,92 | - | 65,91 | 65,91 | - |
+| › Conseillers principaux d’éducation | nombre et | 109,92 | 109,92 | - | 65,91 | 65,91 | - |
 | › | % | 0,97 | 0,97 |  | 0,58 | 0,58 |  |
 <!-- /tableau -->
 

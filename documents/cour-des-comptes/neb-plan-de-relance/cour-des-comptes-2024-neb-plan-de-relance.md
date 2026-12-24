@@ -483,13 +483,13 @@ Tableau n° 4 :  consommation des crédits budgétaires en 2024 (en M€)
 |  | AE | CP |
 | --- | --- | --- |
 | 362 | -91 | 1 766 |
-| + y inclus les transferts sortants de crédits | -91 | 1 975 |
+| y inclus les transferts sortants de crédits | -91 | 1 975 |
 | 363 | - 187 | 387 |
-| + y inclus les transferts nets de crédits | -187 | 387 |
+| y inclus les transferts nets de crédits | -187 | 387 |
 | 364 | -995 | 83 |
-| + y inclus les transferts nets de crédits | -995 | 254 |
+| y inclus les transferts nets de crédits | -995 | 254 |
 | Mission | -1 273 | 2 236 |
-| + y inclus les transferts nets de crédits | - 1 273 | 2 617 |
+| y inclus les transferts nets de crédits | - 1 273 | 2 617 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après les données Chorus extraites au 14 février 2024

@@ -6934,8 +6934,7 @@ On observe pour 2013 une légère diminution du coût moyen par hectare de l’�
 | Consommation 2012 |  |  |  |  |  |  |  |
 | › 01 | Sites, paysages, publicité (libellé modifié) | 5 350 000 | 0 | 5 800 775 |  | 11 150 775 | 11 150 775 |
 | + |  | 23 533 099 | 52 376 | 42 962 179 | 0 |  | 66 547 654 |
-| ›› 02 | logistique, formation et contentieux |  |  |  |  |  |  |
-| + | (libellé modifié) | -3 928 |  |  |  |  | -3 928 |
+| ›› 02 | logistique, formation et contentieux (libellé modifié) | -3 928 |  |  |  |  | -3 928 |
 | ›› 07 | Gestion des milieux et biodiversité | 190 045 023 | 1 776 000 | 90 322 253 |  | 282 143 276 | 286 143 276 |
 | + |  | 153 940 122 | 604 823 | 79 748 352 | 8 585 669 |  | 242 879 228 |
 | ›› 08 | Fonds d’investissement pour la |  |  |  |  |  |  |
@@ -6957,8 +6956,7 @@ Consommations sur le titre 1 : 262
 | Consommation 2012 |  |  |  |  |  |  |  |
 | › 01 | Sites, paysages, publicité (libellé modifié) | 5 350 000 | 0 | 5 800 775 |  | 11 150 775 | 11 150 775 |
 | + |  | 26 079 505 | 128 259 | 38 310 142 | 567 000 |  | 65 084 906 |
-| ›› 02 | logistique, formation et contentieux |  |  |  |  |  |  |
-| + | (libellé modifié) | 0 |  |  |  |  | 0 |
+| ›› 02 | logistique, formation et contentieux (libellé modifié) | 0 |  |  |  |  | 0 |
 | ›› 07 | Gestion des milieux et biodiversité | 179 027 211 | 1 345 000 | 88 429 930 |  | 268 802 141 | 272 802 141 |
 | + |  | 163 377 957 | 1 091 825 | 88 064 472 | 2 358 200 |  | 254 892 716 |
 | ›› 08 | Fonds d’investissement pour la |  |  |  |  |  |  |
@@ -15138,11 +15136,11 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | --- | --- | --- | --- | --- | --- |
 | autres prestations | 49 | 12 | 2 214 | 0 | 2 275 |
 | + | 56 | 11 | 2 522 | 0 | 2 589 |
-| + avantages en nature (logement et chauffage) | 8 728 | 2 045 | 391 569 | 0 | 402 342 |
+| avantages en nature (logement et chauffage) | 8 728 | 2 045 | 391 569 | 0 | 402 342 |
 | + | 8 577 | 1 742 | 384 251 | 0 | 394 570 |
 | gestion des actifs | 1 111 | 260 | 49 829 | 0 | 51 200 |
 | + | 805 | 164 | 36 078 | 0 | 37 047 |
-| + investissement non ventilable | 0 | 0 | 0 | 899 | 899 |
+| investissement non ventilable | 0 | 0 | 0 | 899 | 899 |
 | + | 0 | 0 | 0 | 1 011 | 1 011 |
 | prestations de pré-retraite | 2 478 | 581 | 111 180 |  | 114 239 |
 | + | 2 389 | 485 | 107 038 | 0 | 109 912 |
@@ -16100,12 +16098,12 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | 23 | Personnels oeuvrant pour les politiques des programmes | 53 720 415 |  |  |  | 53 720 415 | 53 720 415 |
 | + |  | 57 609 447 |  |  |  | 57 609 447 |  |
 |  | "énergie, climat et après-mines" |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 1 998 816 |  |  |  | 1 998 816 | 1 998 816 |
-| + | domaine des transports aériens | 3 130 502 |  |  |  | 3 130 502 |  |
-| 25 | Commission nationale du débat | 1 500 000 | 796 251 |  |  | 2 296 251 | 2 296 251 |
-| + | public | 1 346 637 | 765 582 |  |  | 2 112 219 |  |
-| 26 | Autorité de contrôle des nuisances | 1 000 000 | 497 058 |  | 1 000 | 1 498 058 | 1 498 058 |
-| + | aéroportuaires (ACNUSA) | 988 013 | 467 234 |  |  | 1 455 247 |  |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 1 998 816 |  |  |  | 1 998 816 | 1 998 816 |
+| + |  | 3 130 502 |  |  |  | 3 130 502 |  |
+| 25 | Commission nationale du débat public | 1 500 000 | 796 251 |  |  | 2 296 251 | 2 296 251 |
+| + |  | 1 346 637 | 765 582 |  |  | 2 112 219 |  |
+| 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1 000 000 | 497 058 |  | 1 000 | 1 498 058 | 1 498 058 |
+| + |  | 988 013 | 467 234 |  |  | 1 455 247 |  |
 | Total des AE prévues en LFI |  | 2 172 149 840 | 262 694 837 | 20 267 471 | 17 708 559 | 2 472 820 707 | 2 658 702 707 |
 | Ouvertures par voie de FDC et ADP |  | \+176 428 825 | \+4 903 505 |  |  | \+181 332 330 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+816 596 462 | -4 127 911 |  |  | \+812 468 551 |  |
@@ -16172,12 +16170,12 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | 23 | Personnels oeuvrant pour les politiques des programmes | 53 720 415 |  |  |  | 53 720 415 | 53 720 415 |
 | + |  | 57 609 447 |  |  |  | 57 609 447 |  |
 |  | "énergie, climat et après-mines" |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 1 998 816 |  |  |  | 1 998 816 | 1 998 816 |
-| + | domaine des transports aériens | 3 130 502 |  |  |  | 3 130 502 |  |
-| 25 | Commission nationale du débat | 1 500 000 | 796 251 |  |  | 2 296 251 | 2 296 251 |
-| + | public | 1 346 637 | 700 292 |  |  | 2 046 929 |  |
-| 26 | Autorité de contrôle des nuisances | 1 000 000 | 497 058 |  | 1 000 | 1 498 058 | 1 498 058 |
-| + | aéroportuaires (ACNUSA) | 988 013 | 467 233 |  |  | 1 455 246 |  |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 1 998 816 |  |  |  | 1 998 816 | 1 998 816 |
+| + |  | 3 130 502 |  |  |  | 3 130 502 |  |
+| 25 | Commission nationale du débat public | 1 500 000 | 796 251 |  |  | 2 296 251 | 2 296 251 |
+| + |  | 1 346 637 | 700 292 |  |  | 2 046 929 |  |
+| 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1 000 000 | 497 058 |  | 1 000 | 1 498 058 | 1 498 058 |
+| + |  | 988 013 | 467 233 |  |  | 1 455 246 |  |
 | Total des CP prévus en LFI |  | 2 172 149 840 | 315 984 522 | 17 744 585 | 17 708 559 | 2 523 587 506 | 2 709 469 506 |
 | Ouvertures par voie de FDC et ADP |  | \+176 428 825 | \+4 903 505 |  |  | \+181 332 330 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+816 635 710 | -12 130 970 |  |  | \+804 504 740 |  |
@@ -16249,12 +16247,12 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | ›› | "énergie, climat et après-mines" |  |  |  |  |  |  |
 | Prévision LFI 2012 |  |  |  |  |  |  |  |
 | Consommation 2012 |  |  |  |  |  |  |  |
-| › 24 | Personnels oeuvrant dans le | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
-| + | domaine des transports aériens | 1 047 911 |  |  |  |  | 1 047 911 |
-| ›› 25 | Commission nationale du débat | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
-| + | public | 987 157 | 579 917 |  |  |  | 1 567 074 |
-| ›› 26 | Autorité de contrôle des nuisances | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
-| + | aéroportuaires (ACNUSA) | 902 042 | 460 435 |  |  |  | 1 362 477 |
+| › 24 | Personnels oeuvrant dans le domaine des transports aériens | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
+| + |  | 1 047 911 |  |  |  |  | 1 047 911 |
+| ›› 25 | Commission nationale du débat public | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
+| + |  | 987 157 | 579 917 |  |  |  | 1 567 074 |
+| ›› 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
+| + |  | 902 042 | 460 435 |  |  |  | 1 362 477 |
 | Total des AE prévues en LFI |  | 2 372 065 837 | 313 511 708 | 14 265 816 | 18 837 740 | 2 718 681 101 | 2 912 151 101 |
 | Total des AE consommées |  | 3 408 067 022 | 853 134 204 | 12 592 668 | 18 988 963 |  | 4 292 782 857 |
 <!-- /tableau -->
@@ -16321,12 +16319,12 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | ›› | "énergie, climat et après-mines" |  |  |  |  |  |  |
 | Prévision LFI 2012 |  |  |  |  |  |  |  |
 | Consommation 2012 |  |  |  |  |  |  |  |
-| › 24 | Personnels oeuvrant dans le | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
-| + | domaine des transports aériens | 1 047 911 |  |  |  |  | 1 047 911 |
-| ›› 25 | Commission nationale du débat | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
-| + | public | 987 157 | 579 396 |  |  |  | 1 566 553 |
-| ›› 26 | Autorité de contrôle des nuisances | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
-| + | aéroportuaires (ACNUSA) | 902 042 | 467 234 |  |  |  | 1 369 276 |
+| › 24 | Personnels oeuvrant dans le domaine des transports aériens | 1 457 306 |  |  |  | 1 457 306 | 1 457 306 |
+| + |  | 1 047 911 |  |  |  |  | 1 047 911 |
+| ›› 25 | Commission nationale du débat public | 1 498 417 | 796 251 |  |  | 2 294 668 | 2 294 668 |
+| + |  | 987 157 | 579 396 |  |  |  | 1 566 553 |
+| ›› 26 | Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 939 008 | 497 058 |  |  | 1 436 066 | 1 436 066 |
+| + |  | 902 042 | 467 234 |  |  |  | 1 369 276 |
 | Total des CP prévus en LFI |  | 2 372 065 837 | 315 863 155 | 15 934 316 | 19 214 793 | 2 723 078 101 | 2 916 548 101 |
 | Total des CP consommés |  | 3 408 067 022 | 318 984 162 | 13 250 913 | 19 241 938 |  | 3 759 544 035 |
 <!-- /tableau -->

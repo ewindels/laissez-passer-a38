@@ -2930,9 +2930,9 @@ Ce taux baisse de 0,4 point entre 2021 et 2022 chez les filles tandis qu’il pr
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | 24,7 | 24,9 | 30 | 30.7 | cible atteinte | 32 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 14,1 | 14,8 | Sans objet | 18.3 | donnée non renseignée | Sans objet |
-| + b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 35,7 | 35,7 | 43 | 43.6 | cible atteinte | 44 |
+| b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 35,7 | 35,7 | 43 | 43.6 | cible atteinte | 44 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 27,7 | 27,9 | Sans objet | 34 | donnée non renseignée | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 52,9 | 52,8 | 60 | 59.6 | amélioration | 61 |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 52,9 | 52,8 | 60 | 59.6 | amélioration | 61 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 47,2 | 46,6 | Sans objet | 55.2 | donnée non renseignée | Sans objet |
 <!-- /tableau -->
 
@@ -7299,9 +7299,9 @@ La loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur e
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | 24,7 | 24,9 | 30 | 30,7 | cible atteinte | 32 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 14,1 | 14,8 | Sans objet | 18,3 | donnée non renseignée | Sans objet |
-| + b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 35,7 | 35,7 | 43 | 43,6 | cible atteinte | 44 |
+| b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 35,7 | 35,7 | 43 | 43,6 | cible atteinte | 44 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 27,7 | 27,9 | Sans objet | 34 | donnée non renseignée | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 52,6 | 52,8 | 60 | 59,6 | amélioration | 61 |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 52,6 | 52,8 | 60 | 59,6 | amélioration | 61 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 47,2 | 46,6 | Sans objet | 55,2 | donnée non renseignée | Sans objet |
 <!-- /tableau -->
 
@@ -13554,10 +13554,10 @@ DÉPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Collecter la | 5 168 | 204 | 204 | 0 | 0 | 485 | 235 | 5 857 | 5 607 |
-| + documentation relative à l'information et l'orientation | 5 169 | 199 | 199 | 0 | 0 | 136 | 130 | 5 504 | 5 498 |
-| Contribuer aux études | 563 | 109 | 109 | 0 | 0 | 0 | 0 | 672 | 672 |
-| + et recherches | 590 | 20 | 37 | 0 | 0 | 0 | 0 | 610 | 627 |
+| Collecter la documentation relative à l'information et l'orientation | 5 168 | 204 | 204 | 0 | 0 | 485 | 235 | 5 857 | 5 607 |
+| + | 5 169 | 199 | 199 | 0 | 0 | 136 | 130 | 5 504 | 5 498 |
+| Contribuer aux études et recherches | 563 | 109 | 109 | 0 | 0 | 0 | 0 | 672 | 672 |
+| + | 590 | 20 | 37 | 0 | 0 | 0 | 0 | 610 | 627 |
 | Développer des activités générant une | 540 | 777 | 777 | 0 | 0 | 2 | 2 | 1 319 | 1 319 |
 | + | 571 | 875 | 879 | 0 | 0 | 2 | 2 | 1 449 | 1 452 |
 | contrepartie financière |  |  |  |  |  |  |  |  |  |

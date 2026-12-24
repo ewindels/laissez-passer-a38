@@ -196,11 +196,11 @@ Tableau de synthèse de l’exécution en autorisations d’engagements
 | Total des mouvements de crédits | 7 131 480,00 | 33 238 418,00 | 40 369 898,00 |
 | dont : |  |  |  |
 | reports | 6 393 840,00 | 15 994 262,00 | 22 388 102,00 |
-| + virements |  |  | 0,00 |
-| + transferts | 737 640,00 | 17 211,00 | 754 851,00 |
-| + décrets d’avances | 0,00 | 17 226 945,00 | 17 226 945,00 |
+| virements |  |  | 0,00 |
+| transferts | 737 640,00 | 17 211,00 | 754 851,00 |
+| décrets d’avances | 0,00 | 17 226 945,00 | 17 226 945,00 |
 | répartition dépenses accidentelles |  |  | 0,00 |
-| + annulations |  |  | 0,00 |
+| annulations |  |  | 0,00 |
 | Fonds de concours et att. Produits | 13 847 363,00 | 14 449 123,00 | 28 296 486,00 |
 | Total des crédits disponibles | 81 073 185,00 | 644 364 041,00 | 725 437 226,00 |
 | Crédits consommés | 79 475 743,27 | 635 790 433,64 | 715 266 176,91 |
@@ -529,18 +529,18 @@ Dépenses d'intervention par catégories (en CP)
 | Total |  | 157 830 000 | 149 840 000 | 140 000 000 | 149 240 440 |
 | Dépenses discrétionnaires |  |  |  |  |  |
 | › dépense 1 | Hébergement d'urgence déconcentré | 121 965 041 | 124 600 000 | 115 000 000 | 138 848 423 |
-| + dépense 2 | Accompagnement social des demandeurs d'asile | 290 760 | 230 000 | 240 000 | 502 637 |
-| + dépense 3 | Accompagnement social des retenus | 6 050 000 | 5 850 000 | 6 000 000 | 6 232 090 |
-| + dépense 4 | Accompagnement sanitaire des retenus | 6 940 000 | 7 840 000 | 7 500 000 | 7 185 798 |
+| › dépense 2 | Accompagnement social des demandeurs d'asile | 290 760 | 230 000 | 240 000 | 502 637 |
+| › dépense 3 | Accompagnement social des retenus | 6 050 000 | 5 850 000 | 6 000 000 | 6 232 090 |
+| › dépense 4 | Accompagnement sanitaire des retenus | 6 940 000 | 7 840 000 | 7 500 000 | 7 185 798 |
 | › | Actions d'intégration des étrangers en situation |  |  |  |  |
 | › dépense 5 | régulière | 24 040 000 | 24 800 000 | 24 900 000 | 21 826 690 |
-| + dépense 6 | Foyers de travailleurs migrants | 11 410 000 | 11 300 000 | 11 040 000 | 10 677 600 |
-| + dépense 7 | Aides et secours aux réfugiés | 2 230 000 | 4 000 000 | 2 100 000 | 4 035 931 |
+| › dépense 6 | Foyers de travailleurs migrants | 11 410 000 | 11 300 000 | 11 040 000 | 10 677 600 |
+| › dépense 7 | Aides et secours aux réfugiés | 2 230 000 | 4 000 000 | 2 100 000 | 4 035 931 |
 | Total |  | 172 925 801 | 178 620 000 | 166 780 000 | 189 309 170 |
 | Dotations réglementées |  |  |  |  |  |
 | › dépense 1 | CADA | 198 550 000 | 194 090 000 | 198 800 000 | 197 511 490 |
-| + dépense 2 | Hébergement d'urgence national | 12 353 035 | 10 450 000 | 10 000 000 | 11 146 203 |
-| + dépense 3 | Centres provisoires d'hébergement | 12 120 000 | 12 000 000 | 12 200 000 | 11 699 431 |
+| › dépense 2 | Hébergement d'urgence national | 12 353 035 | 10 450 000 | 10 000 000 | 11 146 203 |
+| › dépense 3 | Centres provisoires d'hébergement | 12 120 000 | 12 000 000 | 12 200 000 | 11 699 431 |
 | Total |  | 223 023 035 | 216 540 000 | 221 000 000 | 220 357 123 |
 | Total des dépenses d’intervention |  | 553 778 836 | 545 000 000 | 527 780 000 | 558 906 733 |
 <!-- /tableau -->

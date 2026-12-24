@@ -1816,19 +1816,19 @@ Participation de l’État au financement du régime de solidarité du chômage
 | Effectifs moyens (1) | 244 041 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 18,12 |
-| + (B) Allocation équivalent retraite (AER) = (1)*(2)*(3) | 33 626 |
+| (B) Allocation équivalent retraite (AER) = (1)*(2)*(3) | 33 626 |
 | Effectifs moyens (1) | 2 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 41,09 |
-| + (C) Allocation de solidarité spécifique formation (ASS-F) = (1)*(2)*(3) | 26 743 650 |
+| (C) Allocation de solidarité spécifique formation (ASS-F) = (1)*(2)*(3) | 26 743 650 |
 | Effectifs moyens (1) | 4 060 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 18,05 |
-| + (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) = (1)*(2)*(3) | 38 523 422 |
+| (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) = (1)*(2)*(3) | 38 523 422 |
 | Effectifs moyens (1) | 5 635 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 18,73 |
-| + (E) Allocation fonds intermittents = (a)+(b) | 489 719 |
+| (E) Allocation fonds intermittents = (a)+(b) | 489 719 |
 | APS (a) = (1)*(2)*(3) | 252 348 |
 | Effectifs moyens (1) | 14 |
 | Durée / jours (2) | 365,00 |
@@ -6777,9 +6777,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | AFPA - Agence nationale pour la formation professionnelle des adultes | 0 | 5 083 | 1 300 | 0 | 0 | 0 |
 | + | 0 | 5 487 | 0 | 0 | 0 | 0 |
 | + | 0 | 5 487 | 306 | 0 | 0 | 0 |
-| Centre info - Centre pour le développement de l'information sur la formation | 0 | 66 | 0 | 0 | 0 | 0 |
+| Centre info - Centre pour le développement de l'information sur la formation permanente | 0 | 66 | 0 | 0 | 0 | 0 |
 | + | 0 | 72 | 0 | 0 | 0 | 0 |
-| + permanente | 0 | 71 | 0 | 0 | 0 | 0 |
+| + | 0 | 71 | 0 | 0 | 0 | 0 |
 | France Compétences | 0 | 89 | 0 | 0 | 0 | 0 |
 | + | 0 | 91 | 0 | 0 | 0 | 0 |
 | + | 0 | 89 | 0 | 0 | 0 | 0 |
@@ -9517,17 +9517,17 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- |
 | 09 – Systèmes d'information | 41 946 730 43 534 427 |  | 41 946 730 43 534 427 | 41 708 243 44 883 481 |  | 41 708 243 44 883 481 |
 | 11 – Communication | 10 269 906 5 662 372 |  | 10 269 906 5 662 372 | 10 342 413 6 006 363 |  | 10 342 413 6 006 363 |
-| 12 – Etudes, statistiques évaluation et | 8 646 925 |  | 8 646 925 | 8 252 003 |  | 8 252 003 |
-| + recherche | 6 491 140 |  | 6 491 140 | 5 298 567 |  | 5 298 567 |
+| 12 – Etudes, statistiques évaluation et recherche | 8 646 925 |  | 8 646 925 | 8 252 003 |  | 8 252 003 |
+| + | 6 491 140 |  | 6 491 140 | 5 298 567 |  | 5 298 567 |
 | 13 – Politique des ressources humaines | 28 586 697 28 294 955 |  | 28 586 697 28 294 955 | 27 657 455 29 324 489 |  | 27 657 455 29 324 489 |
-| 14 – Personnels mettant en oeuvre les | 68 055 815 |  | 68 055 815 | 68 055 815 |  | 68 055 815 |
-| + politiques d'accès et retour à l'emploi | 71 189 771 |  | 71 189 771 | 71 189 771 |  | 71 189 771 |
-| 15 – Personnels mettant en oeuvre les | 102 878 915 |  | 102 878 915 | 102 878 915 |  | 102 878 915 |
-| + politiques d'accompagnement des mutations économiques et développement de l'emploi | 103 722 393 |  | 103 722 393 | 103 722 393 |  | 103 722 393 |
-| 16 – Personnels mettant en oeuvre les | 333 290 038 |  | 333 290 038 | 333 290 038 |  | 333 290 038 |
-| + politiques d'amélioration de la qualité de l'emploi et des relations du travail | 337 891 872 |  | 337 891 872 | 337 891 872 |  | 337 891 872 |
-| 17 – Personnels de statistiques, études et | 20 338 706 |  | 20 338 706 | 20 338 706 |  | 20 338 706 |
-| + recherche | 22 437 925 |  | 22 437 925 | 22 437 925 |  | 22 437 925 |
+| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | 68 055 815 |  | 68 055 815 | 68 055 815 |  | 68 055 815 |
+| + | 71 189 771 |  | 71 189 771 | 71 189 771 |  | 71 189 771 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | 102 878 915 |  | 102 878 915 | 102 878 915 |  | 102 878 915 |
+| + | 103 722 393 |  | 103 722 393 | 103 722 393 |  | 103 722 393 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | 333 290 038 |  | 333 290 038 | 333 290 038 |  | 333 290 038 |
+| + | 337 891 872 |  | 337 891 872 | 337 891 872 |  | 337 891 872 |
+| 17 – Personnels de statistiques, études et recherche | 20 338 706 |  | 20 338 706 | 20 338 706 |  | 20 338 706 |
+| + | 22 437 925 |  | 22 437 925 | 22 437 925 |  | 22 437 925 |
 | 18 – Personnels transversaux et de soutien | 70 994 181 67 269 021 600 |  | 70 994 181 67 269 621 | 70 994 181 67 269 021 520 |  | 70 994 181 67 269 541 |
 | Total des crédits prévus en LFI * | 597 633 990 102 679 251 |  | 700 313 241 | 597 633 990 101 406 586 |  | 699 040 576 |
 | Ouvertures / annulations y.c. FdC et AdP | \+11 380 224 +11 922 087 |  | \+23 302 311 | \+11 380 224 +18 510 345 |  | \+29 890 569 |

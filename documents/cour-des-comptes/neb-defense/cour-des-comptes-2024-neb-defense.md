@@ -392,14 +392,14 @@ Tableau n° 4 : ouvertures et annulations présentées en loi de finances de fin
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ouvertures et annulations nettes |  |  |  | -240,7 |  |  |  | -237,6 |
 | + | -33,0 | -532,0 | 677,0 |  | -33,0 | -532,0 | 677,0 |  |
-| + hors CAS Pensions |  |  |  | \+119,3 |  |  |  | \+122,4 |
+| hors CAS Pensions |  |  |  | \+119,3 |  |  |  | \+122,4 |
 | Soutien direct à l’Ukraine (recomplètement de cessions, formations, contribution à la FEP) |  | 325,0 | 190,5 | 13,8 |  | 325,0 | 190,5 | 13,8 |
 | Opérations sur le flanc Est de l’OTAN |  |  | 374,2 | 84,4 |  |  | 374,2 | 84,4 |
 | Surcoûts OPEX et MISSINT (dont sécurisation des JOP) |  |  | 338,0 | 53,3 |  |  | 338,0 | 53,3 |
 | Nouvelle-Calédonie |  |  | 16,7 |  |  |  | 16,7 |  |
 | Financement complémentaire TCMD Djibouti | 16,0 |  |  |  | 16,0 |  |  |  |
 | Moindre contribution au CAS Pensions |  |  |  | -360,0 |  |  |  | -360,0 |
-| + « Autofinancement » hors titre 2 | -49,0 | -857,0 | -242,4 | -32,2 | -49,0 | -857,0 | -242,4 | -29,1 |
+| « Autofinancement » hors titre 2 | -49,0 | -857,0 | -242,4 | -32,2 | -49,0 | -857,0 | -242,4 | -29,1 |
 <!-- /tableau -->
 
 Source : Cour des comptes, d’après données du ministère des armées

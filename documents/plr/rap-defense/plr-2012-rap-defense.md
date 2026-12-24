@@ -9226,8 +9226,8 @@ Consommations sur le titre 4 : 61
 | + |  | 21 408 765 | 513 776 |  |  |  |  | 21 922 541 |
 | 03 | Gestion centrale et organismes extérieurs | 255 164 532 | 170 730 134 | 480 000 |  |  | 426 374 666 | 428 015 866 |
 | + |  | 259 532 496 | 362 601 858 | 954 617 751 | 2 556 254 |  |  | 1 579 308 678 |
-| › | 03-01 Gestion centrale - programme | 211 634 327 | 170 209 634 | 480 000 |  |  | 382 323 961 | 383 965 161 |
-| + | "Soutien de la politique de la défense" | 216 246 599 | 362 245 590 | 954 617 751 | 2 556 254 |  |  | 1 535 666 513 |
+| › | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 211 634 327 | 170 209 634 | 480 000 |  |  | 382 323 961 | 383 965 161 |
+| + |  | 216 246 599 | 362 245 590 | 954 617 751 | 2 556 254 |  |  | 1 535 666 513 |
 | › | 03-02 Soutien - autres programmes | 10 799 941 |  |  |  |  | 10 799 941 | 10 799 941 |
 | + |  | 9 614 300 | 147 016 |  |  |  |  | 9 761 316 |
 | › | 03-03 Gestion du personnel civil des organismes extérieurs | 32 730 264 | 520 500 |  |  |  | 33 250 764 | 33 250 764 |
@@ -9295,8 +9295,8 @@ Consommations sur le titre 4 : 1 097
 | + |  | 21 408 765 | 503 010 |  |  |  |  | 21 911 775 |
 | 03 | Gestion centrale et organismes extérieurs | 255 164 532 | 228 077 726 | 1 513 496 | 2 712 160 |  | 487 467 914 | 489 109 114 |
 | + |  | 259 532 496 | 214 540 292 | 2 249 386 | 3 133 470 |  |  | 479 455 963 |
-| › | 03-01 Gestion centrale - programme | 211 634 327 | 227 557 226 | 1 513 496 | 2 712 160 |  | 443 417 209 | 445 058 409 |
-| + | "Soutien de la politique de la défense" | 216 246 599 | 214 260 560 | 2 249 386 | 3 133 470 |  |  | 435 890 334 |
+| › | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 211 634 327 | 227 557 226 | 1 513 496 | 2 712 160 |  | 443 417 209 | 445 058 409 |
+| + |  | 216 246 599 | 214 260 560 | 2 249 386 | 3 133 470 |  |  | 435 890 334 |
 | › | 03-02 Soutien - autres programmes | 10 799 941 |  |  |  |  | 10 799 941 | 10 799 941 |
 | + |  | 9 614 300 | 89 297 |  |  |  |  | 9 703 597 |
 | › | 03-03 Gestion du personnel civil des organismes extérieurs | 32 730 264 | 520 500 |  |  |  | 33 250 764 | 33 250 764 |
@@ -12394,7 +12394,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 |  | adaptation bâtiment pour équipements "armement" (BAN de Landivisiau) | septembre 2011 | septembre 2011 | - |
 |  | remise en état cabines de peintures (BAN de Landivisiau) | décembre 2010 | décembre 2010 | - |
 |  | adaptation et rénovation de trois hangars et de bâtiments satellites pour l'escadron de soutien aéronautique (BA 113 de Saint-Dizier) | mars 2012 | mai 2013 | \+14 |
-| + Accueil rafale | adaptation du centre de formation pour l'accueil de l'escadron de transformation Rafale (BA 113 de Saint-Dizier) | décembre 2012 | novembre 2013 | \+11 |
+| Accueil rafale | adaptation du centre de formation pour l'accueil de l'escadron de transformation Rafale (BA 113 de Saint-Dizier) | décembre 2012 | novembre 2013 | \+11 |
 |  | reconstruction de dalles d'un parking (BA 118 de Mont-de-Marsan) | décembre 2010 | décembre 2010 | - |
 |  | accueil du 3e escadron RAFALE – phase 1 - |  |  |  |
 |  | (BA 118 de Mont-de-Marsan) | décembre 2011 | janvier 2012 | \+1 |
@@ -15912,15 +15912,15 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  |  | 12 828 601 | 178 178 691 | 0 |  | 191 007 292 |
 |  | 08-43 Projeter les forces - Autres opérations |  | 8 980 000 | 82 853 000 |  | 91 833 000 | 91 833 000 |
 | + |  |  | 38 102 518 | 14 441 482 |  |  | 52 544 000 |
-|  | 08-46 Assurer la mobilité - Rénovation |  |  | 48 000 000 |  | 48 000 000 | 48 000 000 |
-| + | Cougar |  | 2 504 725 | 41 802 370 |  |  | 44 307 095 |
+|  | 08-46 Assurer la mobilité - Rénovation Cougar |  |  | 48 000 000 |  | 48 000 000 | 48 000 000 |
+| + |  |  | 2 504 725 | 41 802 370 |  |  | 44 307 095 |
 | 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  | 39 515 052 | 180 539 323 152 588 717 | 0 | 180 539 323 | 180 539 323 192 103 769 |
 |  | 08-48 Assurer la mobilité - Autres opérations |  |  | 108 580 000 |  | 108 580 000 | 108 580 000 |
 | + |  |  | 31 049 951 | 56 757 500 |  |  | 87 807 451 |
-|  | 08-51 Maintenir le potentiel ami et autre - |  |  | 768 185 127 |  | 768 185 127 | 768 185 127 |
-| + | Porteur polyvalent terrestre (PPT) |  | 37 850 | 1 791 053 |  |  | 1 828 903 |
-|  | 08-53 Maintenir le potentiel ami et autre - |  | 21 484 568 |  |  | 21 484 568 | 21 484 568 |
-| + | Autres opérations |  | 30 697 946 | 2 603 056 |  |  | 33 301 002 |
+|  | 08-51 Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  |  | 768 185 127 |  | 768 185 127 | 768 185 127 |
+| + |  |  | 37 850 | 1 791 053 |  |  | 1 828 903 |
+|  | 08-53 Maintenir le potentiel ami et autre - Autres opérations |  | 21 484 568 |  |  | 21 484 568 | 21 484 568 |
+| + |  |  | 30 697 946 | 2 603 056 |  |  | 33 301 002 |
 | 08-54 | Plan de relance - Projection |  | 9 153 820 | -105 797 |  |  | 9 048 023 |
 | 09 | Engagement et combat |  | 234 963 000 | 2 864 361 414 |  | 3 099 324 414 | 3 101 074 903 |
 | + |  |  | 794 251 784 | 2 342 622 924 | 24 980 400 |  | 3 161 855 108 |
@@ -15939,31 +15939,31 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 |  | 09-66 Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) |  |  | 157 800 000 |  | 157 800 000 | 157 800 000 |
 | + |  |  | 114 812 248 | 22 297 975 |  |  | 137 110 223 |
 | 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC |  | 0 |  |  |  | 0 |
-|  | 09-68 Opérer en milieu hostile - Hélicoptère |  |  | 269 439 511 |  | 269 439 511 | 270 740 000 |
-| + | HAP/HAD TIGRE |  | 6 394 515 | 268 986 783 | 7 200 000 |  | 282 581 298 |
+|  | 09-68 Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE |  |  | 269 439 511 |  | 269 439 511 | 270 740 000 |
+| + |  |  | 6 394 515 | 268 986 783 | 7 200 000 |  | 282 581 298 |
 |  | 09-69 Opérer en milieu hostile - Future torpille lourde (FTL) |  |  | 159 521 916 |  | 159 521 916 | 159 521 916 |
 | + |  |  | 16 188 448 | 114 626 657 |  |  | 130 815 105 |
 | 09-70 | Opérer en milieu hostile - Torpille MU 90 |  | -6 327 515 | 6 429 935 |  |  | 150 000 102 420 |
-|  | 09-71 Opérer en milieu hostile - Evolution |  |  | 3 550 000 |  | 3 550 000 | 3 550 000 |
-| + | Exocet |  | 23 652 676 | 195 707 015 |  |  | 219 359 691 |
+|  | 09-71 Opérer en milieu hostile - Evolution Exocet |  |  | 3 550 000 |  | 3 550 000 | 3 550 000 |
+| + |  |  | 23 652 676 | 195 707 015 |  |  | 219 359 691 |
 |  | 09-72 Opérer en milieu hostile - Véhicule haute mobilité (VHM) |  |  | 17 004 579 |  | 17 004 579 | 17 004 579 |
 | + |  |  | 104 331 | 6 899 |  |  | 111 230 |
 |  | 09-73 Opérer en milieu hostile - Frégates multi-missions (FREMM) |  |  | 133 673 182 |  | 133 673 182 | 133 673 182 |
 | + |  |  | 86 216 140 | 157 275 562 | 1 949 515 |  | 245 441 217 |
-|  | 09-74 Opérer en milieu hostile - SNA |  |  | 1 387 053 326 |  | 1 387 053 326 | 1 387 053 326 |
-| + | Barracuda |  | 301 204 | 992 431 019 |  |  | 992 732 223 |
+|  | 09-74 Opérer en milieu hostile - SNA Barracuda |  |  | 1 387 053 326 |  | 1 387 053 326 | 1 387 053 326 |
+| + |  |  | 301 204 | 992 431 019 |  |  | 992 732 223 |
 |  | 09-75 Opérer en milieu hostile - Autres opérations et conduire des opérations |  | 115 523 000 | 321 527 709 |  | 437 050 709 | 437 350 709 |
 | + |  |  | 220 525 370 | 207 963 465 | 15 357 000 |  | 443 845 835 |
 |  | spéciales |  |  |  |  |  |  |
 | 09-76 | Plan de relance - Engagement |  | 17 837 | -28 223 |  |  | -10 386 |
-|  | 09-77 Opérer en milieu hostile - |  |  | 35 361 498 |  | 35 361 498 | 35 361 498 |
-| + | SCORPION |  | 221 110 | 10 433 346 |  |  | 10 654 456 |
+|  | 09-77 Opérer en milieu hostile - SCORPION |  |  | 35 361 498 |  | 35 361 498 | 35 361 498 |
+| + |  |  | 221 110 | 10 433 346 |  |  | 10 654 456 |
 | 10 | Protection et sauvegarde |  | 11 450 000 | 879 900 015 |  | 891 350 015 | 891 350 015 |
 | + |  |  | 78 512 706 | 354 068 494 | 50 000 |  | 432 631 200 |
-|  | 10-78 Assurer la sûreté des approches - |  |  | 400 000 |  | 400 000 | 400 000 |
-| + | Missile d’interception de combat et d’autodéfense (MICA) |  | 1 006 972 | 4 597 146 |  |  | 5 604 118 |
-|  | 10-79 Assurer la sûreté des approches - |  |  | 166 735 573 |  | 166 735 573 | 166 735 573 |
-| + | Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens |  | 20 204 047 | 77 679 684 |  |  | 97 883 731 |
+|  | 10-78 Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) |  |  | 400 000 |  | 400 000 | 400 000 |
+| + |  |  | 1 006 972 | 4 597 146 |  |  | 5 604 118 |
+|  | 10-79 Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens |  |  | 166 735 573 |  | 166 735 573 | 166 735 573 |
+| + |  |  | 20 204 047 | 77 679 684 |  |  | 97 883 731 |
 |  | 10-82 Assurer la protection des forces et des sites - Famille de systèmes sol-air |  |  | 323 850 000 |  | 323 850 000 | 323 850 000 |
 | + |  |  | 631 695 | -2 483 144 | 50 000 |  | -1 801 449 |
 |  | futurs (FSAF) |  |  |  |  |  |  |
@@ -15981,8 +15981,8 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 |  | assurer la protection de l’homme |  |  |  |  |  |  |
 | 11 | Préparation et conduite des opérations d’armement | 1 869 692 673 | 130 860 770 | 79 511 246 | 1 720 000 | 2 081 784 689 | 2 142 299 689 |
 | + |  | 1 861 693 959 | 226 375 577 | 27 799 843 | 1 721 260 |  | 2 117 590 639 |
-|  | 11-89 Soutien DGA et subvention au | 1 751 606 016 | 82 393 754 |  | 1 720 000 | 1 835 719 770 | 1 896 234 770 |
-| + | FSPOEIE | 1 753 386 193 | 130 815 409 | 2 230 067 | 1 555 405 |  | 1 887 987 074 |
+|  | 11-89 Soutien DGA et subvention au FSPOEIE | 1 751 606 016 | 82 393 754 |  | 1 720 000 | 1 835 719 770 | 1 896 234 770 |
+| + |  | 1 753 386 193 | 130 815 409 | 2 230 067 | 1 555 405 |  | 1 887 987 074 |
 |  | 11-90 Investissements pour les opérations d’armement |  | 42 900 000 | 79 511 246 |  | 122 411 246 | 122 411 246 |
 | + |  |  | 89 310 675 | 25 569 776 | 165 855 |  | 115 046 306 |
 |  | 11-91 Soutien DGA autres programmes | 3 140 763 |  |  |  | 3 140 763 | 3 140 763 |
@@ -16081,15 +16081,15 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 | + |  |  | 286 852 | 172 136 940 | 2 355 616 |  | 174 779 408 |
 |  | 08-43 Projeter les forces - Autres opérations |  | 29 958 961 | 160 140 890 |  | 190 099 851 | 190 099 851 |
 | + |  |  | 56 345 167 | 94 053 377 |  |  | 150 398 544 |
-|  | 08-46 Assurer la mobilité - Rénovation |  | 3 230 000 | 34 023 636 |  | 37 253 636 | 37 253 636 |
-| + | Cougar |  | 4 822 421 | 24 237 025 |  |  | 29 059 446 |
+|  | 08-46 Assurer la mobilité - Rénovation Cougar |  | 3 230 000 | 34 023 636 |  | 37 253 636 | 37 253 636 |
+| + |  |  | 4 822 421 | 24 237 025 |  |  | 29 059 446 |
 | 08-47 | Assurer la mobilité - Hélicoptère NH 90 |  | 7 490 345 | 362 642 243 281 594 777 | 3 143 859 | 362 642 243 | 362 642 243 292 228 981 |
 |  | 08-48 Assurer la mobilité - Autres opérations |  |  | 87 501 726 |  | 87 501 726 | 87 501 726 |
 | + |  |  | 23 319 531 | 107 841 266 |  |  | 131 160 797 |
-|  | 08-51 Maintenir le potentiel ami et autre - |  |  | 12 205 312 |  | 12 205 312 | 12 205 312 |
-| + | Porteur polyvalent terrestre (PPT) |  | 5 558 | 7 162 910 |  |  | 7 168 468 |
-|  | 08-53 Maintenir le potentiel ami et autre - |  | 21 484 568 | 14 775 745 |  | 36 260 313 | 36 260 313 |
-| + | Autres opérations |  | 26 117 534 | 5 387 693 |  |  | 31 505 227 |
+|  | 08-51 Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  |  | 12 205 312 |  | 12 205 312 | 12 205 312 |
+| + |  |  | 5 558 | 7 162 910 |  |  | 7 168 468 |
+|  | 08-53 Maintenir le potentiel ami et autre - Autres opérations |  | 21 484 568 | 14 775 745 |  | 36 260 313 | 36 260 313 |
+| + |  |  | 26 117 534 | 5 387 693 |  |  | 31 505 227 |
 |  | 08-54 Plan de relance - Projection |  |  | 84 917 187 |  | 84 917 187 | 84 917 187 |
 | + |  |  | 5 358 223 | 75 441 440 |  |  | 80 799 663 |
 | 09 | Engagement et combat |  | 188 335 969 | 3 414 409 170 |  | 3 602 745 139 | 3 604 495 628 |
@@ -16110,32 +16110,32 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 |  | 09-66 Opérer en milieu hostile - Véhicule blindé de combat d’infanterie (VBCI) |  |  | 343 756 389 |  | 343 756 389 | 343 756 389 |
 | + |  |  | 58 089 908 | 259 216 280 |  |  | 317 306 188 |
 | 09-67 | Opérer en milieu hostile - Rénovation AMX 10 RC |  | 166 |  |  |  | 166 |
-|  | 09-68 Opérer en milieu hostile - Hélicoptère |  | 3 420 000 | 213 542 161 |  | 216 962 161 | 218 262 650 |
-| + | HAP/HAD TIGRE |  | 13 357 345 | 105 096 557 | 2 314 229 |  | 120 768 131 |
+|  | 09-68 Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE |  | 3 420 000 | 213 542 161 |  | 216 962 161 | 218 262 650 |
+| + |  |  | 13 357 345 | 105 096 557 | 2 314 229 |  | 120 768 131 |
 |  | 09-69 Opérer en milieu hostile - Future torpille lourde (FTL) |  |  | 28 481 100 |  | 28 481 100 | 28 481 100 |
 | + |  |  | 233 315 | 7 004 707 |  |  | 7 238 022 |
 | 09-70 | Opérer en milieu hostile - Torpille MU 90 |  | 3 014 433 | 9 616 813 16 985 855 |  | 9 616 813 | 9 766 813 20 000 288 |
-|  | 09-71 Opérer en milieu hostile - Evolution |  |  | 36 513 569 |  | 36 513 569 | 36 513 569 |
-| + | Exocet |  | 1 974 306 | 29 498 686 |  |  | 31 472 992 |
+|  | 09-71 Opérer en milieu hostile - Evolution Exocet |  |  | 36 513 569 |  | 36 513 569 | 36 513 569 |
+| + |  |  | 1 974 306 | 29 498 686 |  |  | 31 472 992 |
 |  | 09-72 Opérer en milieu hostile - Véhicule haute mobilité (VHM) |  |  | 32 418 420 |  | 32 418 420 | 32 418 420 |
 | + |  |  | 118 407 | 7 051 254 |  |  | 7 169 661 |
 |  | 09-73 Opérer en milieu hostile - Frégates multi-missions (FREMM) |  |  | 337 099 554 |  | 337 099 554 | 337 099 554 |
 | + |  |  | 9 214 917 | 440 597 795 | 1 969 117 |  | 451 781 829 |
-|  | 09-74 Opérer en milieu hostile - SNA |  |  | 438 570 926 |  | 438 570 926 | 438 570 926 |
-| + | Barracuda |  | 298 165 | 457 949 458 |  |  | 458 247 623 |
+|  | 09-74 Opérer en milieu hostile - SNA Barracuda |  |  | 438 570 926 |  | 438 570 926 | 438 570 926 |
+| + |  |  | 298 165 | 457 949 458 |  |  | 458 247 623 |
 |  | 09-75 Opérer en milieu hostile - Autres opérations et conduire des opérations |  | 96 263 146 | 389 514 234 |  | 485 777 380 | 486 077 380 |
 | + |  |  | 220 760 020 | 266 632 554 | 15 489 200 |  | 502 881 774 |
 |  | spéciales |  |  |  |  |  |  |
 |  | 09-76 Plan de relance - Engagement |  | 3 470 000 | 18 509 527 |  | 21 979 527 | 21 979 527 |
 | + |  |  | 1 233 382 | 10 566 449 |  |  | 11 799 831 |
-|  | 09-77 Opérer en milieu hostile - |  |  | 29 000 000 |  | 29 000 000 | 29 000 000 |
-| + | SCORPION |  | 37 717 | 9 113 693 |  |  | 9 151 410 |
+|  | 09-77 Opérer en milieu hostile - SCORPION |  |  | 29 000 000 |  | 29 000 000 | 29 000 000 |
+| + |  |  | 37 717 | 9 113 693 |  |  | 9 151 410 |
 | 10 | Protection et sauvegarde |  | 13 034 000 | 572 602 137 |  | 585 636 137 | 585 636 137 |
 | + |  |  | 84 611 339 | 406 050 837 | 2 820 618 |  | 493 482 794 |
-|  | 10-78 Assurer la sûreté des approches - |  |  | 68 100 070 |  | 68 100 070 | 68 100 070 |
-| + | Missile d’interception de combat et d’autodéfense (MICA) |  | 6 511 261 | 67 123 604 |  |  | 73 634 865 |
-|  | 10-79 Assurer la sûreté des approches - |  | 564 000 | 122 578 137 |  | 123 142 137 | 123 142 137 |
-| + | Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens |  | 12 486 809 | 67 275 818 |  |  | 79 762 627 |
+|  | 10-78 Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) |  |  | 68 100 070 |  | 68 100 070 | 68 100 070 |
+| + |  |  | 6 511 261 | 67 123 604 |  |  | 73 634 865 |
+|  | 10-79 Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens |  | 564 000 | 122 578 137 |  | 123 142 137 | 123 142 137 |
+| + |  |  | 12 486 809 | 67 275 818 |  |  | 79 762 627 |
 |  | 10-82 Assurer la protection des forces et des sites - Famille de systèmes sol-air |  |  | 129 999 337 |  | 129 999 337 | 129 999 337 |
 | + |  |  | 17 200 354 | 149 963 138 | 2 820 618 |  | 169 984 110 |
 |  | futurs (FSAF) |  |  |  |  |  |  |
@@ -16153,8 +16153,8 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 |  | assurer la protection de l’homme |  |  |  |  |  |  |
 | 11 | Préparation et conduite des opérations d’armement | 1 869 692 673 | 132 905 371 | 83 231 987 | 1 720 000 | 2 087 550 031 | 2 148 065 031 |
 | + |  | 1 861 693 959 | 241 462 145 | 33 455 003 | 1 713 405 |  | 2 138 324 512 |
-|  | 11-89 Soutien DGA et subvention au | 1 751 606 016 | 91 859 096 |  | 1 720 000 | 1 845 185 112 | 1 905 700 112 |
-| + | FSPOEIE | 1 753 386 193 | 151 189 592 | 859 607 | 1 545 405 |  | 1 906 980 797 |
+|  | 11-89 Soutien DGA et subvention au FSPOEIE | 1 751 606 016 | 91 859 096 |  | 1 720 000 | 1 845 185 112 | 1 905 700 112 |
+| + |  | 1 753 386 193 | 151 189 592 | 859 607 | 1 545 405 |  | 1 906 980 797 |
 |  | 11-90 Investissements pour les opérations d’armement |  | 35 479 259 | 83 231 987 |  | 118 711 246 | 118 711 246 |
 | + |  |  | 84 357 234 | 32 595 396 | 168 000 |  | 117 120 630 |
 |  | 11-91 Soutien DGA autres programmes | 3 140 763 |  |  |  | 3 140 763 | 3 140 763 |

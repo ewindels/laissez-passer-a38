@@ -1539,18 +1539,18 @@ La part des primo-nominations féminines en 2024 est supérieure à l’objectif
 
 | Numéro et intitulé de l'action › ou de la sous-action › PrévisionLFI2023 › Consommation 2023 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 4 › Charges de la › dette de l’État | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | 189 332 460 |  |  |  |  |  | 189 332 460 | 189 332 460 |
-| + sécurité des personnes et des biens | 183 312 918 | 2 288 |  |  |  |  |  | 183 315 206 |
-| 02 – Réglementation | 474 990 620 | 9 795 509 |  |  |  |  | 484 786 129 | 512 786 129 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | 449 583 686 | 18 425 039 |  | 28 932 | 33 415 205 |  |  | 501 452 862 |
-| 03 – Contrôle de légalité et | 141 819 289 |  |  |  |  |  | 141 819 289 | 141 819 289 |
-| + conseil aux collectivités territoriales | 140 375 736 | 357 |  |  |  |  |  | 140 376 093 |
-| 04 – Pilotage territorial des | 780 356 220 |  |  |  |  |  | 780 356 220 | 780 356 220 |
-| + politiques gouvernementales | 775 979 711 | 116 190 |  |  |  |  |  | 776 095 901 |
-| 05 – Fonctionnement | 434 477 918 | 201 475 157 |  | 23 179 766 |  |  | 659 132 841 | 673 042 841 |
-| + courant de l'administration territoriale | 439 931 045 | 217 206 063 | 117 | 11 802 022 | 141 906 | 132 |  | 669 081 285 |
-| 06 – Dépenses immobilières |  | 266 487 860 |  | 56 996 399 |  |  | 323 484 259 | 323 684 259 |
-| + de l'administration territoriale |  | 299 394 359 |  | 37 869 719 | 26 335 | 8 756 |  | 337 299 168 |
+| 01 – Coordination de la sécurité des personnes et des biens | 189 332 460 |  |  |  |  |  | 189 332 460 | 189 332 460 |
+| + | 183 312 918 | 2 288 |  |  |  |  |  | 183 315 206 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | 474 990 620 | 9 795 509 |  |  |  |  | 484 786 129 | 512 786 129 |
+| + | 449 583 686 | 18 425 039 |  | 28 932 | 33 415 205 |  |  | 501 452 862 |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | 141 819 289 |  |  |  |  |  | 141 819 289 | 141 819 289 |
+| + | 140 375 736 | 357 |  |  |  |  |  | 140 376 093 |
+| 04 – Pilotage territorial des politiques gouvernementales | 780 356 220 |  |  |  |  |  | 780 356 220 | 780 356 220 |
+| + | 775 979 711 | 116 190 |  |  |  |  |  | 776 095 901 |
+| 05 – Fonctionnement courant de l'administration territoriale | 434 477 918 | 201 475 157 |  | 23 179 766 |  |  | 659 132 841 | 673 042 841 |
+| + | 439 931 045 | 217 206 063 | 117 | 11 802 022 | 141 906 | 132 |  | 669 081 285 |
+| 06 – Dépenses immobilières de l'administration territoriale |  | 266 487 860 |  | 56 996 399 |  |  | 323 484 259 | 323 684 259 |
+| + |  | 299 394 359 |  | 37 869 719 | 26 335 | 8 756 |  | 337 299 168 |
 | Total des CP prévus 2 020 976 507 477 758 526 0 80 176 165 0 0 en LFI |  |  |  |  |  |  | 2 578 911 198 | 2 621 021 198 |
 | Total des CP consommés 1 989 183 096 535 144 296 117 49 700 673 33 583 445 8 888 |  |  |  |  |  |  |  | 2 607 620 515 |
 <!-- /tableau -->

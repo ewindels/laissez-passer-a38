@@ -1964,8 +1964,8 @@ En outre, la masse salariale (72 % de dépenses de fonctionnement) du centre a p
 |  | anciens combattants (ONAC) |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  | 57 897 355 |  | 57 897 355 |  |
-|  | 03-36 Institution nationale des invalides : | 12 634 323 |  | 12 634 323 | 12 634 323 |
-| + | subventions | 12 634 323 |  | 12 634 323 |  |
+|  | 03-36 Institution nationale des invalides : subventions | 12 634 323 |  | 12 634 323 | 12 634 323 |
+| + |  | 12 634 323 |  | 12 634 323 |  |
 | › 06 | Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | + |  | 3 277 | 263 007 | 266 284 |  |
 | › | français |  |  |  |  |
@@ -2016,8 +2016,8 @@ En outre, la masse salariale (72 % de dépenses de fonctionnement) du centre a p
 |  | anciens combattants (ONAC) |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  | 57 897 355 |  | 57 897 355 |  |
-|  | 03-36 Institution nationale des invalides : | 12 634 323 |  | 12 634 323 | 12 634 323 |
-| + | subventions | 12 634 323 |  | 12 634 323 |  |
+|  | 03-36 Institution nationale des invalides : subventions | 12 634 323 |  | 12 634 323 | 12 634 323 |
+| + |  | 12 634 323 |  | 12 634 323 |  |
 | › 06 | Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | + |  | 3 277 | 263 007 | 266 284 |  |
 | › | français |  |  |  |  |
@@ -2368,8 +2368,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 | › | anciens combattants (ONAC) |  |  |  |  |  |  |
 | › | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 57 473 494 | 57 473 494 |  | 57 473 494 | 57 473 494 |
 | + |  |  | 57 897 355 | 57 897 355 |  | 57 897 355 | 57 897 355 |
-| › | 03-36 Institution nationale des invalides : |  | 12 634 323 | 12 634 323 |  | 12 634 323 | 12 634 323 |
-| + | subventions |  | 12 634 323 | 12 634 323 |  | 12 634 323 | 12 634 323 |
+| › | 03-36 Institution nationale des invalides : subventions |  | 12 634 323 | 12 634 323 |  | 12 634 323 | 12 634 323 |
+| + |  |  | 12 634 323 | 12 634 323 |  | 12 634 323 | 12 634 323 |
 | ›› 06 | Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
 | + |  |  | 266 284 | 266 284 |  | 266 284 | 266 284 |
 | ›› | français |  |  |  |  |  |  |

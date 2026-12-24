@@ -1048,15 +1048,15 @@ On observe une importante sous-consommation des crédits de titre 3 de l’actio
 | --- | --- |
 | Titre 3 | 113.471.589 |
 | Dir. Ad. C. | 3.060.268 |
-| + sous action 11 - réceptions | 3.590.572 |
-| + sous action 11 - voyages ministériels | 5.060.571 |
-| + sous action 11 - remboursement ETEC | 2.616.786 |
+| sous action 11 - réceptions | 3.590.572 |
+| sous action 11 - voyages ministériels | 5.060.571 |
+| sous action 11 - remboursement ETEC | 2.616.786 |
 | sous action 11 - protocole | 16.353.848 |
-| + sous action 12 - justifié | 4.678.256 |
-| + sous action 12 - archives diplomatiques | 851.184 |
-| + sous action 13 | 74.385.029 |
+| sous action 12 - justifié | 4.678.256 |
+| sous action 12 - archives diplomatiques | 851.184 |
+| sous action 13 | 74.385.029 |
 | loyers budgétaires | 2.856.960 |
-| + consommation de fonds de concours | 18.115 |
+| consommation de fonds de concours | 18.115 |
 <!-- /tableau -->
 
 <!-- p. 38 -->

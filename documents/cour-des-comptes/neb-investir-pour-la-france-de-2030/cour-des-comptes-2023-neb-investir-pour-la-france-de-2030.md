@@ -1655,7 +1655,7 @@ Tableau n° 20 : retours financiers réalisés et prévisionnels par nature pour
 | + |  |  |  |  | 7 | 7 |  | 0 |  |  |
 |  | Dividendes et produits assimilés |  |  |  | 12 |  |  |  |  |  |
 | › Fonds propres |  |  | 901 |  |  | - | - | - | - | 924 |
-| + | (cessions liquidation) |  |  |  | 3 |  |  |  |  |  |
+| › | (cessions liquidation) |  |  |  | 3 |  |  |  |  |  |
 | Total | Total |  | 3 560 | 75 2 |  | 38 0 | 1 116 | 67 3 | 523 | 6 904 |
 <!-- /tableau -->
 

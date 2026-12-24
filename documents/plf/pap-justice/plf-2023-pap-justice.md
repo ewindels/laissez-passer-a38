@@ -6486,16 +6486,16 @@ Un CEF nécessite donc une dépense budgétaire moyenne annuelle d’environ 1,9
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 25 035 848 | 87,9 % |
 | › HT2 | dépenses éducatives | 1 192 432 | 4,2 % |
-| + | fonctionnement des services | 608 590 | 2,1 % |
-| + | télécommunication et information | 43 290 | 0,2 % |
-| + | parc automobile | 261 914 | 0,9 % |
+| › | fonctionnement des services | 608 590 | 2,1 % |
+| › | télécommunication et information | 43 290 | 0,2 % |
+| › | parc automobile | 261 914 | 0,9 % |
 | › | entretien courant occupant | 803 078 | 2,8 % |
-| + | fluides | 230 406 | 0,8 % |
-| + | nettoyage et gardiennage | 214 924 | 0,8 % |
-| + | loyers et charges | 49 604 | 0,2 % |
+| › | fluides | 230 406 | 0,8 % |
+| › | nettoyage et gardiennage | 214 924 | 0,8 % |
+| › | loyers et charges | 49 604 | 0,2 % |
 | › | gratifications aides et secours | 34 281 | 0,1 % |
-| + | formation | 1 398 | 0,0 % |
-| + | sous total HT2 | 3 439 917 | 12,1 % |
+| › | formation | 1 398 | 0,0 % |
+| › | sous total HT2 | 3 439 917 | 12,1 % |
 | Total |  | 28 475 765 | 100,0 % |
 <!-- /tableau -->
 
@@ -6504,18 +6504,18 @@ Un CEF nécessite donc une dépense budgétaire moyenne annuelle d’environ 1,9
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 33 741 901 | 86,4 % |
 |  | dépenses éducatives | 1 251 542 | 3,2 % |
-| + | subventions | 59 746 | 0,2 % |
-| + | fonctionnement des services | 864 054 | 2,2 % |
-| + | télécommunication et information | 293 310 | 0,8 % |
+|  | subventions | 59 746 | 0,2 % |
+|  | fonctionnement des services | 864 054 | 2,2 % |
+|  | télécommunication et information | 293 310 | 0,8 % |
 |  | parc automobile | 554 291 | 1,4 % |
-| + | entretien courant occupant | 1 138 103 | 2,9 % |
+|  | entretien courant occupant | 1 138 103 | 2,9 % |
 | HT2 |  |  |  |
 | › | fluides | 472 602 | 1,2 % |
-| + | nettoyage et gardiennage | 270 830 | 0,7 % |
-| + | loyers et charges | 197 335 | 0,5 % |
-| + | gratifications aides et secours | 72 158 | 0,2 % |
+| › | nettoyage et gardiennage | 270 830 | 0,7 % |
+| › | loyers et charges | 197 335 | 0,5 % |
+| › | gratifications aides et secours | 72 158 | 0,2 % |
 | › | formation | 123 190 | 0,3 % |
-| + | sous total HT2 | 5 297 161 | 13,6 % |
+| › | sous total HT2 | 5 297 161 | 13,6 % |
 | Total |  | 39 039 062 | 100,0 % |
 <!-- /tableau -->
 
@@ -6535,31 +6535,31 @@ Un CER coûte donc en moyenne annuelle de 0,8 M€ en T2 et 0,2 M€ en HT2, s
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 2 618 112 | 86,6 % |
 |  | dépenses éducatives | 153 803 | 5,1 % |
-| + | fonctionnement des services | 43 071 | 1,4 % |
-| + | télécommunication et information | 7 692 | 0,3 % |
-| + | parc automobile | 61 376 | 2,0 % |
+|  | fonctionnement des services | 43 071 | 1,4 % |
+|  | télécommunication et information | 7 692 | 0,3 % |
+|  | parc automobile | 61 376 | 2,0 % |
 |  | entretien courant occupant | 60 002 | 2,0 % |
-| + HT2 | fluides | 19 336 | 0,6 % |
-| + | nettoyage et gardiennage | 19 027 | 0,6 % |
-| + | loyers et charges | 36 170 | 1,2 % |
+| HT2 | fluides | 19 336 | 0,6 % |
+|  | nettoyage et gardiennage | 19 027 | 0,6 % |
+|  | loyers et charges | 36 170 | 1,2 % |
 |  | gratifications aides et secours | 4 552 | 0,2 % |
-| + | formation | 1 530 | 0,1 % |
-| + | sous total HT2 | 406 559 | 13,4 % |
+|  | formation | 1 530 | 0,1 % |
+|  | sous total HT2 | 406 559 | 13,4 % |
 | Total Prévisions de charges rattachées à 2023 |  | 3 024 671 100,0 % CER |  |
 |  |  | montant* | Part % |
 | › T2 | sous total T2 | 3 112 461 | 83,8 % |
 |  | dépenses éducatives | 111 307 | 3,0 % |
-| + | subventions | 1 308 | 0,0 % |
-| + | fonctionnement des services | 97 988 | 2,6 % |
-| + | télécommunication et information | 27 056 | 0,7 % |
+|  | subventions | 1 308 | 0,0 % |
+|  | fonctionnement des services | 97 988 | 2,6 % |
+|  | télécommunication et information | 27 056 | 0,7 % |
 |  | parc automobile | 67 977 | 1,8 % |
-| + | entretien courant occupant | 153 206 | 4,1 % |
-| + HT2 | fluides | 63 620 | 1,7 % |
-| + | nettoyage et gardiennage | 36 458 | 1,0 % |
+|  | entretien courant occupant | 153 206 | 4,1 % |
+| HT2 | fluides | 63 620 | 1,7 % |
+|  | nettoyage et gardiennage | 36 458 | 1,0 % |
 |  | loyers et charges | 26 564 | 0,7 % |
-| + | gratifications aides et secours | 5 844 | 0,2 % |
-| + | formation | 11 363 | 0,3 % |
-| + | sous total HT2 | 602 692 | 16,2 % |
+|  | gratifications aides et secours | 5 844 | 0,2 % |
+|  | formation | 11 363 | 0,3 % |
+|  | sous total HT2 | 602 692 | 16,2 % |
 | Total |  | 3 715 152 | 100,0 % |
 <!-- /tableau -->
 
@@ -6577,31 +6577,31 @@ Une UEHC coûtera en moyenne annuellement 1,6 M€ en T2 et 0,3 M€ en HT2, s
 | --- | --- | --- | --- |
 | T2 | sous total T2 | 76 968 589 | 85,9 % |
 |  | dépenses éducatives | 4 694 100 | 5,2 % |
-| + | fonctionnement des services | 1 964 986 | 2,2 % |
-| + | télécommunication et information | 168 398 | 0,2 % |
-| + | parc automobile | 847 205 | 0,9 % |
+|  | fonctionnement des services | 1 964 986 | 2,2 % |
+|  | télécommunication et information | 168 398 | 0,2 % |
+|  | parc automobile | 847 205 | 0,9 % |
 |  | entretien courant occupant | 2 408 329 | 2,7 % |
-| + HT2 | fluides | 943 748 | 1,1 % |
-| + | nettoyage et gardiennage | 1 022 826 | 1,1 % |
-| + | loyers et charges | 443 867 | 0,5 % |
+| HT2 | fluides | 943 748 | 1,1 % |
+|  | nettoyage et gardiennage | 1 022 826 | 1,1 % |
+|  | loyers et charges | 443 867 | 0,5 % |
 |  | gratifications aides et secours | 170 996 | 0,2 % |
-| + | formation | 4 097 | 0,0 % |
-| + | sous total HT2 | 12 668 552 | 14,1 % |
+|  | formation | 4 097 | 0,0 % |
+|  | sous total HT2 | 12 668 552 | 14,1 % |
 | Total Prévisions de charges rattachées à 2023 |  | 89 637 141 100,0 % UEHC |  |
 |  |  | montant | Part % |
 | › T2 | sous total T2 | 105 092 701 | 84,3 % |
 |  | dépenses éducatives | 5 524 726 | 4,4 % |
-| + | subventions | 286 944 | 0,2 % |
-| + | fonctionnement des services | 2 987 841 | 2,4 % |
-| + | télécommunication et information | 951 830 | 0,8 % |
+|  | subventions | 286 944 | 0,2 % |
+|  | fonctionnement des services | 2 987 841 | 2,4 % |
+|  | télécommunication et information | 951 830 | 0,8 % |
 |  | parc automobile | 2 275 788 | 1,8 % |
-| + | entretien courant occupant | 3 728 756 | 3,0 % |
-| + HT2 | fluides | 1 527 908 | 1,2 % |
-| + | nettoyage et gardiennage | 902 043 | 0,7 % |
+|  | entretien courant occupant | 3 728 756 | 3,0 % |
+| HT2 | fluides | 1 527 908 | 1,2 % |
+|  | nettoyage et gardiennage | 902 043 | 0,7 % |
 |  | loyers et charges | 645 482 | 0,5 % |
-| + | gratifications aides et secours | 314 148 | 0,3 % |
-| + | formation | 384 059 | 0,3 % |
-| + | sous total HT2 | 19 529 526 | 15,7 % |
+|  | gratifications aides et secours | 314 148 | 0,3 % |
+|  | formation | 384 059 | 0,3 % |
+|  | sous total HT2 | 19 529 526 | 15,7 % |
 | Total |  | 124 622 226 | 100,0 % |
 
 * les montants sont exprimés en CP

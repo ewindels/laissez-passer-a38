@@ -1433,9 +1433,9 @@ Autorisations d'engagement et crédits de paiement (€)
 
 | TBF1r Niveau | Description | Prévisions de crédits 2022 › AE | Prévisions de crédits 2022 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Compensation des dispositifs |  |  | Nombre de bénéficiaires | 31 009 | 45 |
+| ACT | Compensation des dispositifs de réduction des tarifs de transport |  |  | Nombre de bénéficiaires | 31 009 | 45 |
 | + |  | 1 |  |  |  |  |
-| + ACT | de réduction des tarifs de transport | 386 | 1 386 641 |  |  |  |
+| + |  | 386 | 1 386 641 |  |  |  |
 | + |  | 641 |  |  |  |  |
 |  | SNCF |  |  |  |  |  |
 | Total |  | 1 |  |  |  |  |
@@ -1926,12 +1926,12 @@ SYNTHÈSE ACTION 08
 
 | TBF3 › Opérations stratégique s | Engagements › RàP à fin 2020 | Engagements › Eng 2021 | Engagements › Eng 2022 | 2021 | 2022 | 2023 | Paiements › 2024 | Paiements › > 2024 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Journée défense et | 2,20 |  |  | 1,07 | 0,02 | 0,00 | - | 1,11 | 2,20 |
+| Journée défense et citoyenneté | 2,20 |  |  | 1,07 | 0,02 | 0,00 | - | 1,11 | 2,20 |
 | + |  | 8,79 |  | 7,83 | 0,95 | 0,00 | - | - | 8,79 |
-| + citoyenneté |  |  | 20,37 |  | 19,39 | 0,99 | - | - | 20,37 |
-| Service militaire | 2,30 |  |  | 2,24 | - | - | - | 0,06 | 2,30 |
+| + |  |  | 20,37 |  | 19,39 | 0,99 | - | - | 20,37 |
+| Service militaire volontaire | 2,30 |  |  | 2,24 | - | - | - | 0,06 | 2,30 |
 | + |  | 3,66 |  | 2,28 | 1,38 | - | - | - | 3,66 |
-| + volontaire |  |  | 4,07 |  | 2,69 | 1,38 | - | - | 4,07 |
+| + |  |  | 4,07 |  | 2,69 | 1,38 | - | - | 4,07 |
 | Total | 4,50 | 12,44 | 24,44 | 13,42 | 24,43 | 2,37 | - | 1,17 | 41,39 |
 |  | Somme Eng. |  | 41,39 | Somme des paiements |  |  |  |  | 41,39 |
 <!-- /tableau -->

@@ -2935,12 +2935,12 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 | Conseil national des communes " |  | 14 |  |  |  | 14 |  |  |  | 9 |  |  |
 | Compagnon de la Libération " |  | 14 |  |  |  | 14 |  |  |  | 12 |  |  |
 | CIFAD - Centre Interministériel de Formation Anti Drogue |  | 0 |  |  |  | 0 |  |  |  | 0 |  |  |
-| Grande Chancellerie de la Légion |  | 375 |  |  |  | 409 |  |  |  | 364 |  |  |
-| + d’Honneur |  | 375 |  |  |  | 409 |  |  |  | 370 |  |  |
-| IHEDN - Institut des hautes études |  | 103 |  |  |  | 104 |  |  |  | 91 |  |  |
-| + de Défense nationale |  | 103 |  |  |  | 104 |  |  |  | 96 |  |  |
-| INHES-J - Institut national des |  | 79 |  |  |  | 83 |  |  |  | 75 |  |  |
-| + hautes études de la sécurité et de la justice |  | 78 |  |  |  | 83 |  |  |  | 72 |  |  |
+| Grande Chancellerie de la Légion d’Honneur |  | 375 |  |  |  | 409 |  |  |  | 364 |  |  |
+| + |  | 375 |  |  |  | 409 |  |  |  | 370 |  |  |
+| IHEDN - Institut des hautes études de Défense nationale |  | 103 |  |  |  | 104 |  |  |  | 91 |  |  |
+| + |  | 103 |  |  |  | 104 |  |  |  | 96 |  |  |
+| INHES-J - Institut national des hautes études de la sécurité et de la justice |  | 79 |  |  |  | 83 |  |  |  | 75 |  |  |
+| + |  | 78 |  |  |  | 83 |  |  |  | 72 |  |  |
 | OFDT - Observatoire Français des |  | 30 | 1 |  |  | 30 | 1 |  |  | 29 | 2 |  |
 | Drogues et des Toxicomanies |  | 29 | 1 |  |  | 30 | 1 |  |  | 29 | 2 |  |
 | Total ETP |  | 601 | 1 |  |  | 640 | 1 |  |  | 568 | 2 |  |

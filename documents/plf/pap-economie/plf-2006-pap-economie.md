@@ -1860,15 +1860,15 @@ Cette action comporte deux branches complémentaires, l’une, dite de « Soutie
 | Soutien au développement des PME dont | 171.186.000 | 171.186.000 |
 | FISAC | 80.000.000 | 80.000.000 |
 | CPDC | 7.500.000 | 7.500.000 |
-| + politique économique | 2.870.000 | 2.870.000 |
-| + politique de formation et d’accompagnement | 1.190.000 | 1.190.000 |
-| + politique de création et de reprise d’entreprise | 4.800.000 | 4.800.000 |
+| politique économique | 2.870.000 | 2.870.000 |
+| politique de formation et d’accompagnement | 1.190.000 | 1.190.000 |
+| politique de création et de reprise d’entreprise | 4.800.000 | 4.800.000 |
 | politique de l’emploi | 7.110.000 | 7.110.000 |
-| + développement des réseaux d’appui aux entreprises | 1.900.000 | 1.900.000 |
-| + tutelle et la régulation des organismes consulaires et d’associations | 3.836.000 | 3.836.000 |
+| développement des réseaux d’appui aux entreprises | 1.900.000 | 1.900.000 |
+| tutelle et la régulation des organismes consulaires et d’associations | 3.836.000 | 3.836.000 |
 | CPER | 6.490.000 | 6.490.000 |
-| + aide au départ des commerçants et artisans et prime de transmission accompagnée | 33.370.000 | 33.370.000 |
-| + bonifications d’intérêts | 2.020.000 | 2.020.000 |
+| aide au départ des commerçants et artisans et prime de transmission accompagnée | 33.370.000 | 33.370.000 |
+| bonifications d’intérêts | 2.020.000 | 2.020.000 |
 | OSEO-Sofaris (TPE) | 20.100.000 | 20.100.000 |
 | Garanties financières aux entreprises dont | 105.970.000 | 105.970.00 |
 | › OSEO-Sofaris | 99.900.000 | 99.900.000 |

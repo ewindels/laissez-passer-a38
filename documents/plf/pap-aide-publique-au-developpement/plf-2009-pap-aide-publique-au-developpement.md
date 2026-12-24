@@ -581,11 +581,11 @@ En 2006 et 2007, la répartition géographique des interventions de chaque Insti
 | Institution | Année | Afrique sub saharienne › Montant en M€ | Afrique sub saharienne › % | Pays les moins avancés › Montant en M€ | Pays les moins avancés › % | Zone de solidarité prioritaire › Montant en M€ | Zone de solidarité prioritaire › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agence internationale de développement | 2006 | 2 745,8 | 51,80% | 2 571,4 | 48,50% | 3 148,6 | 59,40% |
-| + (Banque mondiale) | 2007 | 2 591,8 | 46,65% | 2 503,6 | 45,06% | 3 156,9 | 56,82% |
+| (Banque mondiale) | 2007 | 2 591,8 | 46,65% | 2 503,6 | 45,06% | 3 156,9 | 56,82% |
 | Fonds africain de développement | 2006 | 926,37 | 100,00% | 748,65 | 80,80% | 855,57 | 92,40% |
-| + (Banque africaine de développement) | 2007 | 1 376,65 | 100,00% | 881,47 | 64,00% | 1 347,13 | 97,90% |
-| Fonds asiatique de développement | 2006 |  | - | 368,22 | 53,70% | 291,30 | 42,50% |
-| + (Banque asiatique de développement) | 2007 |  | - | 555,16 | 43,40% | 445,88 | 34,90% |
+| (Banque africaine de développement) | 2007 | 1 376,65 | 100,00% | 881,47 | 64,00% | 1 347,13 | 97,90% |
+| Fonds asiatique de développement (Banque asiatique de développement) | 2006 |  | - | 368,22 | 53,70% | 291,30 | 42,50% |
+| + | 2007 |  | - | 555,16 | 43,40% | 445,88 | 34,90% |
 | Fonds des opérations spéciales et Facilités de financement intermédiaire (Banque interaméricaine de développement) | 2006 |  | - | 33,60 | 15,50% | 33,60 | 15,50% |
 | + | 2007 |  | - | 37,30 | 39,80% | 37,30 | 39,80% |
 | Fonds international de développement agricole | 2006 | 99,74 | 49,20% | 91,11 | 45,00% | 77,58 | 38,30% |

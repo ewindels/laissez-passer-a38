@@ -2322,14 +2322,14 @@ Les fonds de concours et attributions de produit suivants ont été rattachés a
 | --- | --- | --- | --- | --- | --- |
 | articipation aux dépenses des tribunaux de ommerce | FDC | 3 | Subventions accordées aux tribunaux de commerce par les chambres de commerce et d’industrie ou par d’autres organismes publics ou parapublics au titre des « participations diverses aux dépenses de réception, de formation et de fonctionnement courant des tribunaux de commerce » | 300 000 | 275 157 |
 | Opérations d’investissement des services udiciaires | FDC | 5 | Participations de tiers à des opérations immobilières | 2 140 000 | 2 700 939 |
-| + articipation à des projets initiés par les ervices judiciaires (Eurojust) | FDC | 3 | Participation de la Commission européenne au financement de projets initiés par les services judiciaires aux fins de remboursement par Eurojust, agence européenne chargée de renforcer la coopération judiciaire entre les États membres et d'apporter son soutien aux opérations effectuées dans le cadre d’équipes communes d’enquêtes | 10 000 | 15 010 |
+| articipation à des projets initiés par les ervices judiciaires (Eurojust) | FDC | 3 | Participation de la Commission européenne au financement de projets initiés par les services judiciaires aux fins de remboursement par Eurojust, agence européenne chargée de renforcer la coopération judiciaire entre les États membres et d'apporter son soutien aux opérations effectuées dans le cadre d’équipes communes d’enquêtes | 10 000 | 15 010 |
 | Opérations de lutte contre la délinquance | FDC | 5 | Participation de l’Agence pour la gestion et le recouvrement des avoirs saisis et confisqués au financement d’opérations de lutte contre la délinquance et le criminalité | 3 000 000 | 2 397 850 |
-| + uridiction unifiée des brevets | FDC | 3 | Convention relative au financement de la Juridiction unifiée du brevet | 0 | 0 |
-| + alorisation du patrimoine immatériel de 'État | ADP | 3 | Redevances perçues lors de la mise à disposition de locaux ou de la réalisation de prestations des services judiciaires, consistant en une valorisation du patrimoine immatériel de l’État | 350 000 | 486 838 |
+| uridiction unifiée des brevets | FDC | 3 | Convention relative au financement de la Juridiction unifiée du brevet | 0 | 0 |
+| alorisation du patrimoine immatériel de 'État | ADP | 3 | Redevances perçues lors de la mise à disposition de locaux ou de la réalisation de prestations des services judiciaires, consistant en une valorisation du patrimoine immatériel de l’État | 350 000 | 486 838 |
 | Cession de biens mobiliers | ADP | 3 | Produits de cessions de biens mobiliers bénéficiant aux services judiciaires | 150 000 | 105 450 |
 | Reproduction des pièces de procédure | ADP | 3 | Redevances perçues lors de la délivrance des reproductions de pièces de procédure dans les affaires pénales | 15 000 | 11 363 |
 | Communication de décisions judiciaires | ADP | 3 | Produits perçus par la Cour de cassation, tels qu’énumérés à l’article R 131-18 du Code de l’organisation judiciaire, en contrepartie de services rendus (communication des décisions et avis, vente d'ouvrages ou d'autres documents par le service de documentation, des études et du rapport de la Cour) | 300 000 | 457 127 |
-| + otal |  |  |  | 6 265 000 | 6 449 733 |
+| otal |  |  |  | 6 265 000 | 6 449 733 |
 <!-- /tableau -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ

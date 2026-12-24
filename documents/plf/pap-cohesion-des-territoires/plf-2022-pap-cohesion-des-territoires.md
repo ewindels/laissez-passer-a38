@@ -6914,15 +6914,15 @@ TRANSFERTS EN CRÉDITS
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  |  |  |  | \+1 450 000 | \+2 083 300 | \+1 450 000 | \+2 083 300 |
-| + contribution au plan chlordécone IV | 123 ► |  |  |  | \+110 000 | \+110 000 | \+110 000 | \+110 000 |
-| + contribution au plan chlordécone IV | 206 ► |  |  |  | \+289 000 | \+289 000 | \+289 000 | \+289 000 |
-| + contribution au plan chlordécone IV | 149 ► |  |  |  | \+300 000 | \+300 000 | \+300 000 | \+300 000 |
+| contribution au plan chlordécone IV | 123 ► |  |  |  | \+110 000 | \+110 000 | \+110 000 | \+110 000 |
+| contribution au plan chlordécone IV | 206 ► |  |  |  | \+289 000 | \+289 000 | \+289 000 | \+289 000 |
+| contribution au plan chlordécone IV | 149 ► |  |  |  | \+300 000 | \+300 000 | \+300 000 | \+300 000 |
 | contribution au plan chlordécone IV | 204 ► |  |  |  | \+110 000 | \+110 000 | \+110 000 | \+110 000 |
-| + contribution au plan chlordécone IV | 172 ► |  |  |  | \+110 000 | \+110 000 | \+110 000 | \+110 000 |
-| + contribution au plan chlordécone IV | 181 ► |  |  |  | \+110 000 | \+110 000 | \+110 000 | \+110 000 |
-| + contribution au plan chlordécone IV | 134 ► |  |  |  | \+271 000 | \+271 000 | \+271 000 | \+271 000 |
+| contribution au plan chlordécone IV | 172 ► |  |  |  | \+110 000 | \+110 000 | \+110 000 | \+110 000 |
+| contribution au plan chlordécone IV | 181 ► |  |  |  | \+110 000 | \+110 000 | \+110 000 | \+110 000 |
+| contribution au plan chlordécone IV | 134 ► |  |  |  | \+271 000 | \+271 000 | \+271 000 | \+271 000 |
 | contribution au plan chlordécone IV | 111 ► |  |  |  | \+150 000 | \+150 000 | \+150 000 | \+150 000 |
-| + contribution au CCT Guyane | 150 ► |  |  |  |  | \+633 300 |  | \+633 300 |
+| contribution au CCT Guyane | 150 ► |  |  |  |  | \+633 300 |  | \+633 300 |
 | Transferts sortants |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 

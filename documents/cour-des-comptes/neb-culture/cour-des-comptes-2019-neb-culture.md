@@ -796,10 +796,10 @@ Tableau n° 5 : L’exécution des crédits en 2018 et 2019 (AE, M€)
 | AE en M€ | 2019 › P175 | 2019 › P131 | 2019 › P224 | 2019 › Total Mission Culture | 2018 › Total Mission Culture |
 | --- | --- | --- | --- | --- | --- |
 | LFI | 1 046,29 | 782,46 | 1 268,06 | 3 096,81 | 3 102,09 |
-| + crédits disponibles | 1 198,0 | 802,3 | 1 280,3 | 3 280,5 | 3 070,53 |
-| + crédits consommés | 1 063,07 | 790,68 | 1 266,90 | 3 120,65 | 2 975,51 |
+| crédits disponibles | 1 198,0 | 802,3 | 1 280,3 | 3 280,5 | 3 070,53 |
+| crédits consommés | 1 063,07 | 790,68 | 1 266,90 | 3 120,65 | 2 975,51 |
 | LFI-crédits consommés | -16,78 | -8,22 | \+1,16 | -23,84 | \+126,58 |
-| + crédits disponibles - crédits consommés | 134,93 | 11,62 | 13,4 | 159,85 | 95,02 |
+| crédits disponibles - crédits consommés | 134,93 | 11,62 | 13,4 | 159,85 | 95,02 |
 <!-- /tableau -->
 
 Source : Chorus MAJ 21 janvier 2020 et RAP 2018
@@ -812,10 +812,10 @@ Tableau n° 6 : L’exécution des crédits en 2018 et 2019 (CP, M€)
 | CP en M€ | 2019 › P175 | 2019 › P131 | 2019 › P224 | 2019 › Total Mission Culture | 2018 › Total Mission Culture |
 | --- | --- | --- | --- | --- | --- |
 | LFI | 909,61 | 780,88 | 1 239,59 | 2 930,08 | 2 937,08 |
-| + crédits disponibles | 1008,2 | 785,7 | 1 238,5 | 3 032,5 | 2 936,20 |
-| + crédits consommés | 946,76 | 779,46 | 1 221,04 | 2 947,26 | 2 912,99 |
+| crédits disponibles | 1008,2 | 785,7 | 1 238,5 | 3 032,5 | 2 936,20 |
+| crédits consommés | 946,76 | 779,46 | 1 221,04 | 2 947,26 | 2 912,99 |
 | LFI- crédits consommés | -37,15 | \+1,42 | \+18,55 | -17,18 | \+24,09 |
-| + crédits disponibles - crédits consommés | 61,44 | 6,24 | 17,46 | 85,24 | \+24,09 |
+| crédits disponibles - crédits consommés | 61,44 | 6,24 | 17,46 | 85,24 | \+24,09 |
 <!-- /tableau -->
 
 Source : Chorus MAJ 21 janvier 2020 et RAP 2018

@@ -4766,11 +4766,11 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2024 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  |  |  |  | 2 240 227 | 2 240 227 |
-| + attribution de cinq points d'indice |  | Toutes les catégories |  | 01-2024 | 12 | 1 550 227 | 1 550 227 |
-| + revalorisation de l'encadrement supérieur |  | A | Administrateurs de l'Etat | 01-2024 | 12 | 690 000 | 690 000 |
+| attribution de cinq points d'indice |  | Toutes les catégories |  | 01-2024 | 12 | 1 550 227 | 1 550 227 |
+| revalorisation de l'encadrement supérieur |  | A | Administrateurs de l'Etat | 01-2024 | 12 | 690 000 | 690 000 |
 | Mesures indemnitaires |  |  |  |  |  | 2 515 000 | 2 515 000 |
-| + mesure de revalorisation de l'IFSE |  |  |  | 01-2024 | 12 | 2 000 000 | 2 000 000 |
-| + revalorisation de l'encadrement supérieur |  | A | Administrateurs de l'Etat | 01-2024 | 12 | 515 000 | 515 000 |
+| mesure de revalorisation de l'IFSE |  |  |  | 01-2024 | 12 | 2 000 000 | 2 000 000 |
+| revalorisation de l'encadrement supérieur |  | A | Administrateurs de l'Etat | 01-2024 | 12 | 515 000 | 515 000 |
 | Total |  |  |  |  |  | 4 755 227 | 4 755 227 |
 <!-- /tableau -->
 

@@ -778,13 +778,13 @@ Elles se répartissent comme suit :
 | Type de dispositif | Nombre pondéré (prévisions 2015) | Coût moyen par appareil | Montant total | Observations |
 | --- | --- | --- | --- | --- |
 | radars fixes | 2 140 | 15 564 € | 33,308 M€ |  |
-| + radars discriminants | 240 | 13 766 € | 3,304 M€ |  |
-| + radars mobiles | 600 | 14 024 € | 8,414 M€ | Hors dépenses liées à l’acquisition et l’entretien des véhicules dans lesquels ces radars sont embarqués (cf. infra). |
-| + radars mobiles-mobiles | 260 | 8 120 € | 2,111 M€ |  |
+| radars discriminants | 240 | 13 766 € | 3,304 M€ |  |
+| radars mobiles | 600 | 14 024 € | 8,414 M€ | Hors dépenses liées à l’acquisition et l’entretien des véhicules dans lesquels ces radars sont embarqués (cf. infra). |
+| radars mobiles-mobiles | 260 | 8 120 € | 2,111 M€ |  |
 | radars chantiers | 32 | 28 928 € | 0,926 M€ | Le coût moyen est une estimation, le marché n’ayant pas encore été passé en août 2014. |
-| + radars vitesses moyennes | 120 | 28 014 € | 3,362 M€ |  |
-| + radars feux rouges | 712 | 11 441 € | 8,146 M€ |  |
-| + radars passages à niveau | 75 | 11 571 € | 0,868 M€ |  |
+| radars vitesses moyennes | 120 | 28 014 € | 3,362 M€ |  |
+| radars feux rouges | 712 | 11 441 € | 8,146 M€ |  |
+| radars passages à niveau | 75 | 11 571 € | 0,868 M€ |  |
 | TOTAL | 4 179 | 14 462 € | 60,44 M€ |  |
 <!-- /tableau -->
 

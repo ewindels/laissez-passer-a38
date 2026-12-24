@@ -853,12 +853,12 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  | 337 652 | 337 652 |
-| + revalorisation de la grille indiciaire des militaires 2009/2011 3ème tranche | 857 | 01 | 146 090 | 146 090 |
-| + revalorisation annuelle de la solde des volontaires | 3 238 | 01 | 191 562 | 191 562 |
+| revalorisation de la grille indiciaire des militaires 2009/2011 3ème tranche | 857 | 01 | 146 090 | 146 090 |
+| revalorisation annuelle de la solde des volontaires | 3 238 | 01 | 191 562 | 191 562 |
 | Mesures indemnitaires |  |  | 677 082 | 677 082 |
-| + revalorisation des indemnités indexées sur la nouvelle grille indiciaire des militaires 2009/2011 3ème tranche | 857 | 01 | 116 255 | 116 255 |
-| + revalorisation des indemnités indexées sur la solde des volontaires techniciens | 894 | 01 | 7 828 | 7 828 |
-| + revalorisation du système indemnitaire des militaires affectés aux Antilles et en Guyane | 801 | 01 | 552 999 | 552 999 |
+| revalorisation des indemnités indexées sur la nouvelle grille indiciaire des militaires 2009/2011 3ème tranche | 857 | 01 | 116 255 | 116 255 |
+| revalorisation des indemnités indexées sur la solde des volontaires techniciens | 894 | 01 | 7 828 | 7 828 |
+| revalorisation du système indemnitaire des militaires affectés aux Antilles et en Guyane | 801 | 01 | 552 999 | 552 999 |
 | Total |  |  | 1 014 734 | 1 014 734 |
 <!-- /tableau -->
 

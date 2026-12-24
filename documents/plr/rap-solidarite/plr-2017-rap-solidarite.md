@@ -6712,7 +6712,7 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | utres dépenses de santé publique dépenses de santé publique | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + |  | 92 | 92 |  |  |  |  | 92 | 92 |
 | + |  | 220 | 208 |  |  |  |  | 220 | 208 |
-| + dépenses de structure | 664 423 | 84 344 | 88 982 |  |  | 6 979 | 7 028 | 755 746 | 760 433 |
+| dépenses de structure | 664 423 | 84 344 | 88 982 |  |  | 6 979 | 7 028 | 755 746 | 760 433 |
 |  | 652 047 | 79 921 | 90 266 |  |  | 8 957 | 7 417 | 740 925 | 749 730 |
 | dépenses médico-sociales |  | 14 | 14 | 86 053 | 100 169 |  |  | 86 067 | 100 183 |
 | + |  | 146 | 56 | 153 889 | 86 610 |  |  | 154 035 | 86 666 |

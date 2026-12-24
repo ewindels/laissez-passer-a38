@@ -1782,13 +1782,13 @@ Tableau n° 17 :  subventions des opérateurs du programme 219 – Sport, hors A
 |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écoles* | masse salariale | 17,69 | 17,41 | 17,38 | 17,31 | 17,83 | 18,31 | 18,46 |
-| + | hors masse salariale | 1,62 | 1,44 | 1,32 | 1,50 | 1,57 | 1,14 | 1,71 |
-| + | masse salariale | 18,27 | 18,26 | 18,77 | 19,05 | 19,43 | 20,35 | 20,27 |
-| + INSEP | hors masse salariale | 2,37 | 3,57 | 3,53 | 4,88 | 6,32 | 5,72 | 4,99 |
+|  | hors masse salariale | 1,62 | 1,44 | 1,32 | 1,50 | 1,57 | 1,14 | 1,71 |
+|  | masse salariale | 18,27 | 18,26 | 18,77 | 19,05 | 19,43 | 20,35 | 20,27 |
+| INSEP | hors masse salariale | 2,37 | 3,57 | 3,53 | 4,88 | 6,32 | 5,72 | 4,99 |
 |  | masse salariale | 1,10 | 1,21 | 1,31 | 1,36 | 1,42 | 1,46 | 1,53 |
-| + MNS | hors masse salariale | 1,70 | 1,71 | 1,64 | 1,73 | 2,04 | 1,69 | 1,66 |
-| + | masse salariale | 37,06 | 36,88 | 37,46 | 37,73 | 38,68 | 40,12 | 40,26 |
-| + Total | hors masse salariale | 5,69 | 6,72 | 6,50 | 8,11 | 9,92 | 8,55 | 8,36 |
+| MNS | hors masse salariale | 1,70 | 1,71 | 1,64 | 1,73 | 2,04 | 1,69 | 1,66 |
+|  | masse salariale | 37,06 | 36,88 | 37,46 | 37,73 | 38,68 | 40,12 | 40,26 |
+| Total | hors masse salariale | 5,69 | 6,72 | 6,50 | 8,11 | 9,92 | 8,55 | 8,36 |
 |  | Total général | 42,75 | 43,60 | 43,96 | 45,84 | 48,61 | 48,67 | 48,62 |
 <!-- /tableau -->
 
@@ -1847,12 +1847,12 @@ en valeur nette de frais de gestion et recouvrement
 
 |  |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Prélèvement sur les jeux hors | plafond net (LFI) | 68,97 | 68,97 | 68,97 | 68,97 |  |
-| + paris sportifs | rendement net | 68,97 | 68,97 | 68,97 | 68,97 |  |
-| Prélèvement sur les paris | plafond net (LFI) | 33,22 | 33,22 | 33,22 | 33,22 | 173,18 |
-| + sportifs en ligne | rendement net | 33,22 | 33,22 | 33,22 | 33,22 | 173,23 |
-| Taxe sur la cession de droits d'exploitation audiovisuelle des | plafond net (LFI) | 61,54 | 71,14 | 57,28 | 57,28 | 57,28 |
-| + manifestations sportives (Buffet) | rendement net | 56,70 | 52,13 | 46,18 | 47,11 | 41,06 |
+| Prélèvement sur les jeux hors paris sportifs | plafond net (LFI) rendement net | 68,97 | 68,97 | 68,97 | 68,97 |  |
+| + |  | 68,97 | 68,97 | 68,97 | 68,97 |  |
+| Prélèvement sur les paris sportifs en ligne | plafond net (LFI) rendement net | 33,22 | 33,22 | 33,22 | 33,22 | 173,18 |
+| + |  | 33,22 | 33,22 | 33,22 | 33,22 | 173,23 |
+| Taxe sur la cession de droits d'exploitation audiovisuelle des manifestations sportives (Buffet) | plafond net (LFI) rendement net | 61,54 | 71,14 | 57,28 | 57,28 | 57,28 |
+| + |  | 56,70 | 52,13 | 46,18 | 47,11 | 41,06 |
 | Total des taxes affectées – | plafond net (LFI) | 163,72 | 173,32 | 159,46 | 159,46 | 230,46 |
 | Programme 219 – Sport | rendement net | 158,89 | 154,32 | 148,37 | 149,29 | 214,29 |
 <!-- /tableau -->

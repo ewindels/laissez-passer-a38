@@ -221,11 +221,11 @@ Détail des recettes de fonctionnement
 | BODACC | 78 444 373 |  | 78 444 373 |
 | JO vente d'éditions | 505 490 |  | 505 490 |
 | + | 671 121 | 9 871 048 | 10 542 169 |
-| + vente d'abonnements vente de déchets | 2 935 939 |  | 2 935 939 |
+| vente d'abonnements vente de déchets | 2 935 939 |  | 2 935 939 |
 | + | 108 905 |  | 108 905 |
 | travaux prestations de services | 1 723 033 |  | 1 723 033 |
 | + | 27 517 | 3 943 350 | 3 970 868 |
-| + vente de marchandises frais de port | 527 582 |  | 527 582 |
+| vente de marchandises frais de port | 527 582 |  | 527 582 |
 | + | 4 987 869 |  | 4 987 869 |
 | autres produits d'activités annexes valeurs à imputer | 1 586 711 | 1 391 434 | 2 978 145 |
 | + | 1 606 760 | 314 394 | 1 921 154 |

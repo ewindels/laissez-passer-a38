@@ -408,17 +408,17 @@ consommés (M€, AE=CP)
 | --- | --- | --- | --- |
 | P 195 |  |  |  |
 | › LFI | 1518,9 | 1556,8 | 1525,1 |
-| + exécuté | 1489,6 | 1556,8 |  |
+| › exécuté | 1489,6 | 1556,8 |  |
 | P 197 |  |  |  |
 | › LFI | 840 | 825,5 | 853 |
-| + exécuté | 840 | 820,2 |  |
+| › exécuté | 840 | 820,2 |  |
 | P 198 |  |  |  |
 | › LFI | 4184,4 | 4131 | 4035,9 |
-| + exécuté | 4108,3 | 4129,3 |  |
+| › exécuté | 4108,3 | 4129,3 |  |
 | › Mission |  |  |  |
 | › Triennal | 6540 | 6750 | 6840 |
 | › LFI | 6543,3 | 6513,3 | 6414 |
-| + exécuté | 6437,9 | 6506,3 | 6414 (p) |
+| › exécuté | 6437,9 | 6506,3 | 6414 (p) |
 <!-- /tableau -->
 
 Sources : loi de programmation des finances publiques 2013-2015, lois de finances pour 2013, 2014 et 2015
@@ -825,17 +825,17 @@ Tableau d’annexe n°1 : régime au ratio démographique très faible, se tradu
 | M€ | ENIM › 2010 | ENIM › 2011 | ENIM › 2012 | ENIM › 2013 | ENIM › 2014 (p) | ENIM › 2015 (p) | ENIM › Evol. 2015/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prestations de pensions | 1073,1 | 1081,3 | 1092,1 | 1093,6 | 1083,0 | 1079,8 | 0,6% |
-| Cotisations et contributions | 113,1 | 118,4 | 112,4 | 116,0 | 115,0 | 115,0 | 1,7% |
-| + (déficit) Cotisations - prestations | -960,0 | -962,9 | -979,7 | -977,6 | -968,0 | -964,8 | 0,5% |
-| + de couverture) Cotisations / prestations | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |  |
+| Cotisations et contributions (déficit) Cotisations - prestations de couverture) Cotisations / prestations | 113,1 | 118,4 | 112,4 | 116,0 | 115,0 | 115,0 | 1,7% |
+| + | -960,0 | -962,9 | -979,7 | -977,6 | -968,0 | -964,8 | 0,5% |
+| + | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |  |
 | Subvention exécutée | 758,5 | 817,9 | 837,1 | 823,1 | 814,7 | 842,7 | 11,1% |
 | Sources : | données RAP programme 197 (marins) pour les exercices 2010 et 2011 données MEDDE pour l'ENIM (exercices 2012 à 2015) |  |  |  |  |  |  |
 |  | CANSSM |  |  |  |  |  |  |
 | M€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 (p) | Evol. 2015/2010 |
 | Prestations de pensions | 1746,4 | 1726,9 | 1710,0 | 1674,0 | 1628,0 | 1567,6 | -10,2% |
-| Cotisations et contributions | 31,5 | 26,7 | 23,9 | 20,7 | 16,7 | 14,9 | -52,7% |
-| + (déficit) Cotisations - prestations | -1714,9 | -1700,2 | -1686,1 | -1653,3 | -1611,3 | -1552,7 | -9,5% |
-| + de couverture) Cotisations / prestations | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
+| Cotisations et contributions (déficit) Cotisations - prestations de couverture) Cotisations / prestations | 31,5 | 26,7 | 23,9 | 20,7 | 16,7 | 14,9 | -52,7% |
+| + | -1714,9 | -1700,2 | -1686,1 | -1653,3 | -1611,3 | -1552,7 | -9,5% |
+| + | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |  |
 | Subvention exécutée | 1017,9 | 1223,0 | 1371,6 | 1328,5 | 1384,8 | 1356,7 | 33,3% |
 | Sources : | données RAP programme 198 |  |  |  |  |  |  |
 <!-- /tableau -->
@@ -846,16 +846,16 @@ Tableau d’annexe n°2 : régimes au ratio démographique favorable, permettant
 | M€ | SNCF › 2010 | SNCF › 2011 | SNCF › 2012 | SNCF › 2013 | SNCF › 2014 | SNCF › 2015 (p) | SNCF › Evol 2015/2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prestations de pensions | 5 097,0 | 5 180,2 | 5 267,7 | 5 316,7 | 5 360,2 | 5 284,0 | 3,7% |
-| Cotisations et contributions | 1 994,1 | 1 928,0 | 1 975,8 | 2 011,7 | 2 026,2 | 2 117,8 | 6,2% |
-| + (déficit) Cotisations - prestations | -3 102,9 | -3 252,2 | -3 291,9 | -3 305,0 | -3 334,0 | -3 166,2 |  |
+| Cotisations et contributions (déficit) Cotisations - prestations | 1 994,1 | 1 928,0 | 1 975,8 | 2 011,7 | 2 026,2 | 2 117,8 | 6,2% |
+| + | -3 102,9 | -3 252,2 | -3 291,9 | -3 305,0 | -3 334,0 | -3 166,2 |  |
 | de couverture) Cotisations / prestations | 39,1% | 37,2% | 37,5% | 37,8% | 37,8% | 40,1% |  |
 | Subvention exécutée | 3 032,0 | 3 207,5 | 3 316,4 | 3 336,4 | 3 341,5 | 3 196,1 | 5,4% |
 | Sources : | données RAP programme 198 |  |  |  |  |  |  |
 |  | RATP |  |  |  |  |  |  |
 | M€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 (p) | Evol 2015/2010 |
 | Prestations de pensions | 897,8 | 937,8 | 991,9 | 1 027,5 | 1 064,0 | 1 107,0 | 23,3% |
-| Cotisations et contributions | 429,8 | 433,9 | 439,8 | 441,6 | 451,5 | 465,1 | 8,2% |
-| + (déficit) Cotisations - prestations | - 468,0 | - 503,9 | - 552,1 | - 585,9 | - 612,5 | - 641,9 |  |
+| Cotisations et contributions (déficit) Cotisations - prestations | 429,8 | 433,9 | 439,8 | 441,6 | 451,5 | 465,1 | 8,2% |
+| + | - 468,0 | - 503,9 | - 552,1 | - 585,9 | - 612,5 | - 641,9 |  |
 | de couverture) Cotisations / prestations | 47,9% | 46,3% | 44,3% | 43,0% | 42,4% | 42,0% |  |
 | Subvention exécutée | 505,5 | 531,5 | 575,3 | 611,1 | 634,1 | 643,2 | 27,2% |
 | Sources : | données RAP programme 198 |  |  |  |  |  |  |

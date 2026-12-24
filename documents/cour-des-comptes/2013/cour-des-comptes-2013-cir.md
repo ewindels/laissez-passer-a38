@@ -3136,12 +3136,12 @@ matière de CIR
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nbre de rectifications CIR en contrôle externe | 244 | 232 | 269 | 295 | 436 | 702 | 1 178 |
 | dont échelon Départemental | 93 | 108 | 96 | 114 | 160 | 261 | 418 |
-| + échelon Régional | 130 | 97 | 133 | 147 | 207 | 338 | 610 |
-| + échelon National | 21 | 27 | 40 | 34 | 69 | 103 | 150 |
+| échelon Régional | 130 | 97 | 133 | 147 | 207 | 338 | 610 |
+| échelon National | 21 | 27 | 40 | 34 | 69 | 103 | 150 |
 | Nbre de contrôles fiscaux sur entreprises au réel | 37 416 | 37 026 | 36 819 | 36 371 | 36 368 | 35 667 | 36 182 |
 | dont échelon Départemental | 34 248 | 34 197 | 34 058 | 33 775 | 33 529 | 33 257 | 33 404 |
-| + échelon Régional | 16 000 | 15 918 | 15 789 | 15 738 | 15 836 | 15 940 | 16 008 |
-| + échelon National | 1 333 | 1 318 | 1 300 | 1 250 | 1 350 | 1 330 | 1 419 |
+| échelon Régional | 16 000 | 15 918 | 15 789 | 15 738 | 15 836 | 15 940 | 16 008 |
+| échelon National | 1 333 | 1 318 | 1 300 | 1 250 | 1 350 | 1 330 | 1 419 |
 | Part des rectifications / contrôles fiscaux | 0,7% | 0,6% | 0,7% | 0,8% | 1,2% | 2,0% | 3,3% |
 | dont échelon Départemental | 0,3% | 0,3% | 0,3% | 0,3% | 0,5% | 0,8% | 1,3% |
 | échelon Régional | 0,8% | 0,6% | 0,8% | 0,9% | 1,3% | 2,1% | 3,8% |
@@ -3468,11 +3468,11 @@ en milliards d'euros et en %
 | Régime 2010 | Régime 2010 |
 | --- | --- |
 | dépenses de personnel déclarées | 8,51 |
-| + dépenses de fonctionnement déclarées (soit 75% des dépenses de personnel et 200% jeunes chercheurs) | 6,55 |
+| dépenses de fonctionnement déclarées (soit 75% des dépenses de personnel et 200% jeunes chercheurs) | 6,55 |
 | Taux effectif de frais de fonctionnement | 77% |
 | Régime 2011 |  |
 | › dépenses de personnel déclarées | 9,31 |
-| + dépenses de fonctionnement déclarées (soit 50% des dépenses de personnel, 200% jeunes chercheurs, et 75 % des dotations aux amortissements) | 5,53 |
+| › dépenses de fonctionnement déclarées (soit 50% des dépenses de personnel, 200% jeunes chercheurs, et 75 % des dotations aux amortissements) | 5,53 |
 | Taux effectif de frais de fonctionnement | 59% |
 
 Source : GECIR 2010 et 2011, retraitements Cour des comptes
@@ -5683,15 +5683,15 @@ La déclaration de dépenses de sous-traitance au CIR 2011
 |  | en millions d'euros | 2011 |
 | --- | --- | --- |
 | sous traitance : organismes publics en France avec lien |  | 96 |
-| + sous traitance :organismes publics à l'étranger* avec lien |  | 2 |
-| + sous traitance : organismes privés en France avec lien |  | 986 |
-| + sous traitance :organismes privés à l'étranger* avec lien |  | 719 |
+| sous traitance :organismes publics à l'étranger* avec lien |  | 2 |
+| sous traitance : organismes privés en France avec lien |  | 986 |
+| sous traitance :organismes privés à l'étranger* avec lien |  | 719 |
 | Total des sous-traitances vers des entités en lien |  | 1 803 |
 | Total des sous-traitances vers des entités en lien PLAFONNE (a) |  | 300 |
 | sous traitance :organismes publics en France sans lien |  | 792 |
-| + sous traitance :organismes publics à l'étranger* sans lien |  | 77 |
-| + sous traitance :organismes privés en France sans lien |  | 1 412 |
-| + sous traitance :organismes privés à l'étranger* sans lien |  | 237 |
+| sous traitance :organismes publics à l'étranger* sans lien |  | 77 |
+| sous traitance :organismes privés en France sans lien |  | 1 412 |
+| sous traitance :organismes privés à l'étranger* sans lien |  | 237 |
 | Total des sous traitance vers des entités sans lien | (b) | 2 518 |
 | Total des sous-traitance avant dernier plafonnement | (a) + (b) | 2 818 |
 | Montant total des sous-traitance retenu PLAFONNE |  | 2 374 |

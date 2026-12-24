@@ -341,17 +341,17 @@ Tableau n° 4 : Comparaison entre les prévisions de la CNAF, le PLF, la LFI et 
 |  |  |  |
 | --- | --- | --- |
 | Prime d'activité | 2 019 | 2020 |
-| + estimation CNAF mai 2018 | 6 013 | 6 350 |
+| estimation CNAF mai 2018 | 6 013 | 6 350 |
 | PLF 2019 | 6 000 |  |
-| + écart PLF 2019/estimation CNAF mai 2018 | - 13 |  |
-| + estimation CNAF novembre 2018 | 6 002 | 6 379 |
+| écart PLF 2019/estimation CNAF mai 2018 | - 13 |  |
+| estimation CNAF novembre 2018 | 6 002 | 6 379 |
 | LFI 2019 | 8 782 |  |
-| + écart LFI 2019/estimation CNAF nov 2018 | 2 780 |  |
-| + estimation CNAF avril 2019 | 9 419 | 9 488 |
-| + estimation CNAF octobre 2019 | 9 725 | 10 110 |
+| écart LFI 2019/estimation CNAF nov 2018 | 2 780 |  |
+| estimation CNAF avril 2019 | 9 419 | 9 488 |
+| estimation CNAF octobre 2019 | 9 725 | 10 110 |
 | ouvertures LFR 2019 | 784 |  |
-| + exécution 2019 | 9 573 |  |
-| + écart exécution 2019/estimation CNAF oct 2019 | - 152 |  |
+| exécution 2019 | 9 573 |  |
+| écart exécution 2019/estimation CNAF oct 2019 | - 152 |  |
 | PLF 2020 |  | 9 500 |
 | LFI 2020 |  | 9 901 |
 <!-- /tableau -->
@@ -372,15 +372,15 @@ Tableau n° 5 : Comparaison entre les prévisions de la CNAF, le PLF, la LFI et 
 | --- | --- | --- |
 | estimation CNAF mai 2018 | 10 339 | 10 800 |
 | PLF 2019 | 10 285 |  |
-| + écart PLF 2019/estimation CNAF mai 2018 | -54 |  |
-| + estimation CNAF octobre 2018 | 10 225 | 10 653 |
+| écart PLF 2019/estimation CNAF mai 2018 | -54 |  |
+| estimation CNAF octobre 2018 | 10 225 | 10 653 |
 | LFI 2019 | 10 285 |  |
-| + écart LFI 2019/estimation CNAF oct 2018 | 60 |  |
-| + estimation CNAF mai 2019 | 10 199 | 10 724 |
-| + estimation CNAF octobre 2019 | 10 343 | 10 980 |
+| écart LFI 2019/estimation CNAF oct 2018 | 60 |  |
+| estimation CNAF mai 2019 | 10 199 | 10 724 |
+| estimation CNAF octobre 2019 | 10 343 | 10 980 |
 | ouvertures LFR 2019 | 41 |  |
-| + exécution 2019 | 10 326 |  |
-| + écart exécution 2019/estimation CNAF oct 2019 | -17 |  |
+| exécution 2019 | 10 326 |  |
+| écart exécution 2019/estimation CNAF oct 2019 | -17 |  |
 | PLF 2020 |  | 10 563 |
 | LFI 2020 |  | 10 863 |
 <!-- /tableau -->

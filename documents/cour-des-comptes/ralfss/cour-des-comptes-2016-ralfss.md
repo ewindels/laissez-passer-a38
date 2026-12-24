@@ -1809,9 +1809,9 @@ En Md€
 |  | 2012 | 2013 | 2014 | 2015 | 2016 (p) |
 | --- | --- | --- | --- | --- | --- |
 | (1) Situation nette de la CADES | 137,5 | 132,7 | 130,1 | 126,7 | 136,0 |
-| + (2) Cumul des déficits des branches maladie, famille et vieillesse du régime général et des déficits du FSV non repris par la CADES | 16,1 | 24,4 | 28,2 | 29,7 | 16,4 |
+| (2) Cumul des déficits des branches maladie, famille et vieillesse du régime général et des déficits du FSV non repris par la CADES | 16,1 | 24,4 | 28,2 | 29,7 | 16,4 |
 | Endettement net de l’ACOSS (p.m.) | 16,6 | 23,7 | 30,1 | 31,2 | 18,1 |
-| + (1)+(2) Total dette sociale | 153,6 | 157,1 | 158,3 | 156,4 | 152,4 |
+| (1)+(2) Total dette sociale | 153,6 | 157,1 | 158,3 | 156,4 | 152,4 |
 <!-- /tableau -->
 
 Source :  Cour des comptes d’après les données des rapports de la CCSS.
@@ -1846,9 +1846,9 @@ En Md€
 |  | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | (1) Situation nette de la CADES | 136,0 | 121,5 | 106,1 | 89,8 |
-| + (2) Cumul des déficits des branches maladie, famille et vieillesse du régime général et des déficits du FSV non repris par la CADES | 16,4 | 23,8 | 29,6 | 32,3 |
+| (2) Cumul des déficits des branches maladie, famille et vieillesse du régime général et des déficits du FSV non repris par la CADES | 16,4 | 23,8 | 29,6 | 32,3 |
 | Endettement net de l’ACOSS (p.m.) | 18,1 | 24,9 | 29,6 | 30,9 |
-| + (1)+(2) Total dette sociale | 152,4 | 145,3 | 135,7 | 122,1 |
+| (1)+(2) Total dette sociale | 152,4 | 145,3 | 135,7 | 122,1 |
 <!-- /tableau -->
 
 Source : Cour des comptes d’après les données de la LFSS pour 2016 et du programme de stabilité d’avril 2016.

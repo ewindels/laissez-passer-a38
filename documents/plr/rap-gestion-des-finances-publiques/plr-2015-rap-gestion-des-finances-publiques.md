@@ -9604,11 +9604,11 @@ SUBVENTIONS AUX OPÉRATEURS
 | --- | --- | --- | --- | --- |
 | ENA - Ecole nationale d'administration (P148) | 32 267 | 32 267 | 31 383 | 31 383 |
 | Subventions pour charges de service public | 32 267 | 32 267 | 31 383 | 31 383 |
-| + nstituts régionaux d'administration (P148) | 39 626 | 39 626 | 40 976 | 40 976 |
+| nstituts régionaux d'administration (P148) | 39 626 | 39 626 | 40 976 | 40 976 |
 | Subventions pour charges de service public | 39 626 | 39 626 | 40 976 | 40 976 |
-| + otal des subventions pour charges de service public | 71 893 | 71 893 | 72 359 | 72 359 |
-| + otal des dotations en fonds propres otal des transferts | 0 | 0 | 0 | 0 |
-| + otal général | 71 893 | 71 893 | 72 359 | 72 359 |
+| otal des subventions pour charges de service public | 71 893 | 71 893 | 72 359 | 72 359 |
+| otal des dotations en fonds propres otal des transferts | 0 | 0 | 0 | 0 |
+| otal général | 71 893 | 71 893 | 72 359 | 72 359 |
 <!-- /tableau -->
 
 NB : L’écart au titre des subventions pour charges de service public correspond au montant des rétablissements de crédits du financement des IRA.

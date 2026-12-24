@@ -4593,7 +4593,7 @@ Les tableaux ci-après présentent les résultats par inter région.
 | a. Nombre d'opérations : |  |  |  |  |  |
 | › vérifications générales 1 | 1909 | 12179 | 3726 | 2910 | 1188 |
 | › dont vérifications-diagnostics arrêtées 1bis | 175 | 1401 | 219 | 253 | 4 |
-| + vérifications simples et ponctuelles 2 | 431 | 1487 | 995 | 574 | 461 |
+| › vérifications simples et ponctuelles 2 | 431 | 1487 | 995 | 574 | 461 |
 | Total 3 | 2340 | 13666 | 4721 | 3484 | 1649 |
 | b. Résultats : |  |  |  |  |  |
 | 1 Droits simples rappelés : |  |  |  |  |  |
@@ -4606,7 +4606,7 @@ Les tableaux ci-après présentent les résultats par inter région.
 | Droits d'enregistrement 9 | 2 | 40 | 3 | 2 | 57 |
 | Total des droits simples 10 | 164 | 1478 | 341 | 239 | 3183 |
 | 2 Pénalités appliquées (tous impôts) II. Examen contradictoire de l'ensemble de la situation fiscale personnelle (ESFP) 11 | 47 | 746 | 81 | 76 | 565 |
-| + a. Nombre d'opérations 12 | 196 | 1385 | 208 | 197 | 453 |
+| a. Nombre d'opérations 12 | 196 | 1385 | 208 | 197 | 453 |
 | b. Résultats : |  |  |  |  |  |
 | 1 Droits simples rappelés 13 | 11 | 96 | 13 | 13 | 168 |
 | 2 Pénalités appliquées (tous impôts) 14 | 5 | 39 | 6 | 6 | 34 |

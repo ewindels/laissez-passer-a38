@@ -411,18 +411,18 @@ NB : chiffres retraités d’erreurs d’imputation déjà repérées (notamment
 | P 110 (euros) | AE | CP |
 | --- | --- | --- |
 | Action 1 Aide économique et financière multilatérale | 155 999 778 | 723 933 773 |
-| + ss-action 1.1 | 23 472 441 | 423 552 441 |
-| + ss-action 1.2 | 96 400 000 | 158 612 053 |
-| + ss-action 1.3 | 36 127 337 | 141 769 279 |
+| ss-action 1.1 | 23 472 441 | 423 552 441 |
+| ss-action 1.2 | 96 400 000 | 158 612 053 |
+| ss-action 1.3 | 36 127 337 | 141 769 279 |
 | Action 2 Aide économique et financière bilatérale | 398 190 209 | 334 237 039 |
-| + ss-action 2.1 | 276 927 930 | 218 549 912 |
-| + ss-action 2.2 | 97 900 000 | 84 900 000 |
-| + ss-action 2.3 | 3 361 830 | 3 329 191 |
+| ss-action 2.1 | 276 927 930 | 218 549 912 |
+| ss-action 2.2 | 97 900 000 | 84 900 000 |
+| ss-action 2.3 | 3 361 830 | 3 329 191 |
 | ss-action 2.4 | 20 000 449 | 27 457 936 |
 | Action 3 Traitement de la dette des pays pauvres | 124 844 175 | 98 483 821 |
-| + ss-action 3.1 | 418 787 | 61 345 091 |
-| + ss-action 3.2 | 0 | 0 |
-| + ss-action 3.3 | 124 425 387 | 37 138 730 |
+| ss-action 3.1 | 418 787 | 61 345 091 |
+| ss-action 3.2 | 0 | 0 |
+| ss-action 3.3 | 124 425 387 | 37 138 730 |
 | Total programme 110 | 679 034 162 | 1 156 654 633 |
 <!-- /tableau -->
 

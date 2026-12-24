@@ -2564,9 +2564,9 @@ L’année 2009 comporte notamment les dépenses du salon de l’aéronautique e
 |  | Télécommunications et transmissions | 122 200 | 122 200 |  | Nombre de salons | 18 600 |
 |  | - dont salons France | 18 600 | 18 600 | 1 | Nombre de personnes | 606 |
 |  | - dont hors salons | 103 600 | 103 600 | 171 | Nombre de salons | 15 000 |
-|  | Achat et location de matériel |  |  |  | Nombre de personnes | 558 |
-| + | informatique, de consommables et | 110 400 | 110 400 |  | Nombre de salons | 7 000 |
-| + | de fournitures générales |  |  |  | Nombre de personnes | 115 |
+|  | Achat et location de matériel informatique, de consommables et de fournitures générales |  |  |  | Nombre de personnes | 558 |
+| + |  | 110 400 | 110 400 |  | Nombre de salons | 7 000 |
+| + |  |  |  |  | Nombre de personnes | 115 |
 | Télématique, informatique, |  |  |  |  |  |  |
 | › bureautique | - dont salons France | 15 000 | 15 000 | 1 |  |  |
 | › | - dont hors salons | 95 400 | 95 400 | 171 |  |  |
@@ -12345,13 +12345,13 @@ Les dépenses liées à la structure concernent l'entretien courant des 8 CIR, q
 |  | - dont reconversion | 12 607 880 | 12 607 880 | 18 477 | Nombre de personnes formées | 6 800 |
 |  | - dont MIRVOG | 1 700 000 | 1 700 000 | 250 | Nombre de jours de formation | 51 |
 |  | - dont formation et instruction personnel civil : | 11 723 274 | 11 723 274 |  | Nombre de jours de formation | 49 |
-| + | formation continue | 7 737 127 | 7 737 127 | 151 708 | Nombre de jours de formation | 52 |
+|  | formation continue | 7 737 127 | 7 737 127 | 151 708 | Nombre de jours de formation | 52 |
 | › Entretien du personnel |  |  |  |  | Nombre de jours de formation | 53 |
-| + | formation statutaire | 2 261 943 | 2 261 943 | 46 162 | Nombre de jours de formation | 31 |
-| + | préparation aux concours et examens | 746 858 | 746 858 | 14 363 | Nombre de personnes | 310 |
-| + | apprentissage | 354 846 | 354 846 | 6 695 |  |  |
+| › | formation statutaire | 2 261 943 | 2 261 943 | 46 162 | Nombre de jours de formation | 31 |
+| › | préparation aux concours et examens | 746 858 | 746 858 | 14 363 | Nombre de personnes | 310 |
+| › | apprentissage | 354 846 | 354 846 | 6 695 |  |  |
 |  | PACTE junior | 132 500 | 132 500 | 4 274 |  |  |
-| + | financement du CFMD | 490 000 | 490 000 | 1 581 |  |  |
+|  | financement du CFMD | 490 000 | 490 000 | 1 581 |  |  |
 | › Frais de communication, documentation et relations publiques | Documentation | 210 000 | 210 000 | 14 000 | Nombre d’événements | 15 |
 | Achat, location et entretien des matériels |  | 48 000 | 48 000 | 250 | Nombre de matériels | 192 |
 | Total |  | 26 289 154 | 26 289 154 |  |  |  |
@@ -12825,10 +12825,10 @@ Cette sous-catégorie regroupe les crédits d’entretien et de maintenance du b
 |  | Frais postaux | 2 000 000 | 2 000 000 | 6 500 000 | Nombre de plis | 0,30 |
 |  | Relations publiques | 3 100 000 | 3 100 000 |  | Nombre d’opérations | 215 384,61 |
 |  | - dont frais de représentation et de communications | 2 800 000 | 2 800 000 | 13 | Nombre de marchés de sondages | 42 857,14 |
-|  | - dont autres services et |  |  |  | Nombre d’exemplaires publiés | 0,33 |
-| + | prestations de communication | 300 000 | 300 000 | 7 | Nombre de sites Internet | 550 000 |
+|  | - dont autres services et prestations de communication |  |  |  | Nombre d’exemplaires publiés | 0,33 |
+| + |  | 300 000 | 300 000 | 7 | Nombre de sites Internet | 550 000 |
 | › Frais de communication, |  |  |  |  | Nombre d’impressions | 5 000 |
-| + | (sondages…) |  |  |  | Nombre de pièces | 1 404 |
+| › | (sondages…) |  |  |  | Nombre de pièces | 1 404 |
 | › documentation et relations publiques | Production | 3 501 000 | 3 501 000 |  | Nombre d’abonnements / d’ouvrages | 1 777,77 |
 |  | - dont publications (Revues de la défense) | 2 200 000 | 2 200 000 | 6 500 000 |  |  |
 |  | - dont site Internet | 550 000 | 550 000 | 1 |  |  |
@@ -18682,12 +18682,12 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 |  | PVP | 44 565 699 |
 |  | Réno COUGAR GAM | 21 300 000 |
 | › AE | SPRAT | 9 413 878 |
-| + | autres | 72 346 550 |
+| › | autres | 72 346 550 |
 |  | Total | 147 626 126 |
 |  | PVP | 23 225 153 |
 |  | Réno COUGAR GAM | 1 990 000 |
 | › CP | SPRAT | 20 692 268 |
-| + | autres | 102 779 795 |
+| › | autres | 102 779 795 |
 |  | Total | 148 687 216 |
 <!-- /tableau -->
 

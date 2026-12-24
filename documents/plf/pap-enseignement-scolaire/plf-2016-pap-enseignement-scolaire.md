@@ -5352,12 +5352,12 @@ Pour le collège, la prévision initiale pour 2015 du taux d’absentéisme en j
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.2.1 - Actes de violences graves |  |  |  |  |  |  |  |
 | a) au collège (pour 1 000 élèves) | ‰ | 15,3 | 13,6 | 14 | 13 | 12,5 | 12 |
-| + b) au LEGT (pour 1 000 élèves) | ‰ | 5,6 | 4,5 | 5 | 4,3 | 4,1 | 4 |
-| + c) au LP (pour 1 000 élèves) | ‰ | 24 | 25,3 | 20 | 24 | 20 | 17 |
+| b) au LEGT (pour 1 000 élèves) | ‰ | 5,6 | 4,5 | 5 | 4,3 | 4,1 | 4 |
+| c) au LP (pour 1 000 élèves) | ‰ | 24 | 25,3 | 20 | 24 | 20 | 17 |
 | 1.2.2 - Multi-victimations déclarées |  |  |  |  |  |  |  |
 | a) ensemble des collégiens | % | 6,9 | 6,9 | 5,8 | 5,8 | 5,8 | 5 |
-| + b) garçons | % | 8,2 | 8,2 | 7 | 7 | 7 | 6 |
-| + c) filles | % | 5,8 | 5,8 | 4,5 | 4,5 | 4,5 | 3,5 |
+| b) garçons | % | 8,2 | 8,2 | 7 | 7 | 7 | 6 |
+| c) filles | % | 5,8 | 5,8 | 4,5 | 4,5 | 4,5 | 3,5 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -5475,12 +5475,12 @@ La loi du 8 juillet 2013 d’orientation et de programmation pour la refondation
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 81,5 | 80,9 | 83 | 80,9 | 84 | 84 |
-| + b) élèves se déclarant handicapés | % | 63,7 | 58,8 | 67 | 58,8 | 70 | 70 |
+| b) élèves se déclarant handicapés | % | 63,7 | 58,8 | 67 | 58,8 | 70 | 70 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 15,3 | 12,8 | 16 | 12,8 | 16,5 | 16,5 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 15,3 | 22,6 | 13,5 | 22,6 | 12 | 12 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 31,3 | 27,2 | 30 | 27,2 | 25 | 25 |
-| + b) élèves se déclarant handicapés | % | 48,8 | 34,7 | 45 | 34,7 | 30 | 30 |
+| b) élèves se déclarant handicapés | % | 48,8 | 34,7 | 45 | 34,7 | 30 | 30 |
 <!-- /tableau -->
 
 Précisions méthodologiques

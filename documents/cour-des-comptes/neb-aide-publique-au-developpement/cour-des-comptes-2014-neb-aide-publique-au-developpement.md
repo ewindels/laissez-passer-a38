@@ -679,18 +679,18 @@ Programme 110
 | Actions | AE | CP |
 | --- | --- | --- |
 | Action 1 | 1 421 507 732 | 638 035 989 |
-| + sous-action 1.1 | 1 037 591 036 | 422 434 205 |
-| + sous-action 1.2 | 380 916 696 | 126 317 755 |
-| + sous-action 1.3 | 3 000 000 | 89 284 029 |
+| sous-action 1.1 | 1 037 591 036 | 422 434 205 |
+| sous-action 1.2 | 380 916 696 | 126 317 755 |
+| sous-action 1.3 | 3 000 000 | 89 284 029 |
 | Action 2 | 295 651 107 | 293 343 815 |
-| + sous-action 2.1 | 244 185 422 | 215 811 736 |
-| + sous-action 2.2 | 33 489 358 | 39 989 358 |
-| + sous-action 2.3 | 3 407 736 | 3 285 146 |
+| sous-action 2.1 | 244 185 422 | 215 811 736 |
+| sous-action 2.2 | 33 489 358 | 39 989 358 |
+| sous-action 2.3 | 3 407 736 | 3 285 146 |
 | sous-action 2.4 | 14 568 591 | 34 257 574 |
 | Action 3 | 291 766 589 | 102 150 991 |
-| + sous-action 3.1 | - | 52 590 379 |
+| sous-action 3.1 | - | 52 590 379 |
 | sous-action 3.2 | - | - |
-| + sous-action 3.3 | 291 766 589 | 49 560 612 |
+| sous-action 3.3 | 291 766 589 | 49 560 612 |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -709,13 +709,13 @@ Total du programme
 | --- | --- | --- |
 | Exécution 2013 |  | 208 891 145 |
 | CAS |  | 21 915 255 |
-| + hors CAS |  | 186 975 890 |
+| hors CAS |  | 186 975 890 |
 | Exécution 2014 |  | 197 885 562 |
 | CAS |  | 21 330 889 |
-| + hors CAS |  | 176 554 673 |
+| hors CAS |  | 176 554 673 |
 | Ecart |  | - 11 005 583 |
 | CAS |  | - 584 366 |
-| + hors CAS |  | - 10 421 217 |
+| hors CAS |  | - 10 421 217 |
 <!-- /tableau -->
 
 ###### 5. Dépenses d’intervention :
@@ -761,31 +761,31 @@ Source : MAEDI
 | --- | --- | --- |
 | Dépenses discrétionnaires |  |  |
 | › dépense 1 | Institut Finances Liban & Côte d'Ivoire | 0,5 |
-| + dépense 2 | Initiative Formation Afrique | 3,0 |
-| + dépense 3 | Fonds BERD Ukraine | 1,0 |
-| + dépense 4 | Fonds de lutte contre les juridictions non coopératives | 0,0 |
+| › dépense 2 | Initiative Formation Afrique | 3,0 |
+| › dépense 3 | Fonds BERD Ukraine | 1,0 |
+| › dépense 4 | Fonds de lutte contre les juridictions non coopératives | 0,0 |
 | › dépense 5 | diterranéens Fonds de transition destiné aux pays | 0,1 |
-| + dépense 6 | FASEP | 21,5 |
-| + dépense 7 | ABG | 40,0 |
+| › dépense 6 | FASEP | 21,5 |
+| › dépense 7 | ABG | 40,0 |
 | ›› | Fonds fiduciaires de la Banque mondiale |  |
 | › dépense 8 | (LAB/LAT, Syrie, Territoires palestiniens, | 10,1 |
 | › | Afghanistan) |  |
 | Total |  | 76,2 |
 | Dotations réglementées |  |  |
 | › dépense 1 | FMI - Bonifications FEC | 12,3 |
-| + dépense 2 | FEM | 34,0 |
-| + dépense 3 | METAC / AFRITAC | 1,4 |
-| + dépense 4 | IFFIm | 31,7 |
+| › dépense 2 | FEM | 34,0 |
+| › dépense 3 | METAC / AFRITAC | 1,4 |
+| › dépense 4 | IFFIm | 31,7 |
 | › dépense 5 | FIAS | 1,0 |
-| + dépense 6 | Fonds d'aide au commerce | 1,0 |
-| + dépense 7 | Protocole de Montréal | 7,5 |
-| + dépense 8 | Bonifications Etats étrangers | 164,8 |
+| › dépense 6 | Fonds d'aide au commerce | 1,0 |
+| › dépense 7 | Protocole de Montréal | 7,5 |
+| › dépense 8 | Bonifications Etats étrangers | 164,8 |
 | › dépense 9 | Bonifications Outre-mer | 17,3 |
-| + dépense 10 | Fonds pour les technologies propres (CTF) | 5,2 |
-| + dépense 11 | FFEM | 26,0 |
-| + dépense 12 | PRCC | 3,0 |
+| › dépense 10 | Fonds pour les technologies propres (CTF) | 5,2 |
+| › dépense 11 | FFEM | 26,0 |
+| › dépense 12 | PRCC | 3,0 |
 | › dépense 13 | GIP ADETEF | 6,2 |
-| + dépense 14 | Indemnisation de l'AFD au titre des annulations de dette | 52,6 |
+| › dépense 14 | Indemnisation de l'AFD au titre des annulations de dette | 52,6 |
 | Total |  | 363,8 |
 | Total des dépenses d’intervention |  | 440,0 |
 <!-- /tableau -->

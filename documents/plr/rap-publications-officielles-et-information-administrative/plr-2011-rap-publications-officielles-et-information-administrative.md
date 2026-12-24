@@ -1028,9 +1028,9 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  |  |  |  | 5 815 | 5 815 |
-| + refonte de la grille statutaire de la catégorie B |  | B | secrétaires Administratifs CN,CS et CE | 01-2011 | 12 | 5 815 | 5 815 |
+| refonte de la grille statutaire de la catégorie B |  | B | secrétaires Administratifs CN,CS et CE | 01-2011 | 12 | 5 815 | 5 815 |
 | Mesures indemnitaires |  |  |  |  |  | 216 275 | 216 275 |
-| + indemnité de modernisation des métiers second volet (IMM) |  | toutes catégories |  | 01-2011 | 12 | 216 275 | 216 275 |
+| indemnité de modernisation des métiers second volet (IMM) |  | toutes catégories |  | 01-2011 | 12 | 216 275 | 216 275 |
 | Total |  |  |  |  |  | 222 090 | 222 090 |
 <!-- /tableau -->
 
@@ -2031,9 +2031,9 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  |  |  |  | 8 334 | 8 334 |
-| + refonte de la grille statutaire de la catégorie B |  |  |  | 01/2011 | 01 | 8 334 | 8 334 |
+| refonte de la grille statutaire de la catégorie B |  |  |  | 01/2011 | 01 | 8 334 | 8 334 |
 | Mesures indemnitaires |  |  |  |  |  | 184 759 | 184 759 |
-| + indemnité de modernisation des métiers second volet(IMM) |  |  |  | 01/2011 | 01 | 184 759 | 184 759 |
+| indemnité de modernisation des métiers second volet(IMM) |  |  |  | 01/2011 | 01 | 184 759 | 184 759 |
 | Total |  |  |  |  |  | 193 093 | 193 093 |
 <!-- /tableau -->
 

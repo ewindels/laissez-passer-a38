@@ -3653,9 +3653,9 @@ Un travail d’assainissement des dossiers effectué en collaboration avec la se
 | --- | --- | --- | --- | --- | --- |
 | Effectifs | 8 + 1 réserviste | 8 | 7 | 6 | 5 |
 | Dossiers en cours au 31/12 | 483 | 490 | 447 | 402 | 381 |
-| + inférieur à 1 an | 54 | 113 | 45 | 28 | 33 |
+| inférieur à 1 an | 54 | 113 | 45 | 28 | 33 |
 | Entre 1 et 3 ans | 331 | 155 | 161 | 152 | 57 |
-| + supérieur à 3 ans | 98 | 222 | 241 | 222 | 291 |
+| supérieur à 3 ans | 98 | 222 | 241 | 222 | 291 |
 | Saisines | 62 | 113 | 45 | 28 | 35 |
 | dont DFO | 28 | 88 | 36 | 18 | 24 |
 | Clôtures | 168 | 34 | 110 | 59 | 102 |
@@ -4388,24 +4388,24 @@ Tableau 1 : Évolution des orientations des personnes mises en cause dans des af
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes orientées | 1 850 | 1 696 | 1 966 | 2 339 | 2 233 | 2 516 | 2 730 | 2 559 |
 | Personnes non poursuivables | 536 | 469 | 477 | 561 | 633 | 751 | 809 | 858 |
-| + dt absence d’infraction | 99 | 75 | 80 | 104 | 99 | 96 | 94 | 89 |
-| + dt infraction insuffisamment caractérisée | 314 | 273 | 313 | 319 | 353 | 394 | 400 | 395 |
-| + dt extinction de l’action publique | 79 | 45 | 56 | 82 | 90 | 155 | 203 | 275 |
+| dt absence d’infraction | 99 | 75 | 80 | 104 | 99 | 96 | 94 | 89 |
+| dt infraction insuffisamment caractérisée | 314 | 273 | 313 | 319 | 353 | 394 | 400 | 395 |
+| dt extinction de l’action publique | 79 | 45 | 56 | 82 | 90 | 155 | 203 | 275 |
 | dt défaut d’élucidation | 37 | 64 | 25 | 50 | 70 | 94 | 101 | 86 |
 | Personnes poursuivables | 1 314 | 1 227 | 1 489 | 1 778 | 1 600 | 1 765 | 1 921 | 1 701 |
 | Classements sans suite inopportunité | 172 | 150 | 172 | 206 | 172 | 284 | 399 | 385 |
-| + dt recherches infructueuses | 87 | 63 | 69 | 94 | 63 | 120 | 152 | 109 |
-| + dt préjudice ou trouble peu important causé par l’infraction | 61 | 50 | 92 | 94 | 94 | 154 | 225 | 255 |
+| dt recherches infructueuses | 87 | 63 | 69 | 94 | 63 | 120 | 152 | 109 |
+| dt préjudice ou trouble peu important causé par l’infraction | 61 | 50 | 92 | 94 | 94 | 154 | 225 | 255 |
 | Réponse pénale | 1 142 | 1 077 | 1 317 | 1 572 | 1 428 | 1 481 | 1 522 | 1 316 |
 | Taux de réponse pénale | 86,9 % | 87,8 % | 88,4 % | 88,4 % | 89,3 % | 83,9 % | 79,2 % | 77,4 % |
 | › Procédures alternatives | 182 | 206 | 327 | 562 | 593 | 667 | 721 | 555 |
 | › Taux de procédures alternatives | 15,9 % | 19,1 % | 24,8 % | 35,8 % | 41,5 % | 45,0 % | 47,4 % | 42,2 % |
 | › dt régularisation sur demande du parquet | 34 | 25 | 34 | 67 | 117 | 144 | 220 | 142 |
-| + dt autres poursuites ou sanctions de nature non pénale | 125 | 152 | 250 | 454 | 420 | 478 | 445 | 387 |
+| › dt autres poursuites ou sanctions de nature non pénale | 125 | 152 | 250 | 454 | 420 | 478 | 445 | 387 |
 | › Poursuites | 960 | 871 | 990 | 1 010 | 835 | 814 | 801 | 761 |
 | › Taux de poursuites | 84,1 % | 80,9 % | 75,2 % | 64,2 % | 58,5 % | 55,0 % | 52,6 % | 57,8 % |
 | › dt saisines du JI | 231 | 242 | 339 | 205 | 182 | 191 | 179 | 171 |
-| + dt poursuites correctionnelles | 729 | 629 | 648 | 805 | 653 | 622 | 620 | 590 |
+| › dt poursuites correctionnelles | 729 | 629 | 648 | 805 | 653 | 622 | 620 | 590 |
 | › -CRPC | 10 | 44 | 96 | 127 | 145 | 100 | 143 | 105 |
 | › -COPJ | 337 | 266 | 314 | 403 | 340 | 361 | 303 | 341 |
 | › -CPPV | 14 | 11 | 31 | 21 | 30 | 58 | 47 | 42 |
@@ -4523,7 +4523,7 @@ Tableau 7  : Évolution des orientations des personnes mises en cause dans des a
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes orientées | 210 | 231 | 386 | 341 | 334 | 368 | 326 | 353 |
 | Personnes non poursuivables | 21 | 16 | 30 | 33 | 37 | 35 | 45 | 43 |
-| + dt infraction insuffisamment caractérisée | 15 | 13 | 20 | 27 | 32 | 32 | 41 | 30 |
+| dt infraction insuffisamment caractérisée | 15 | 13 | 20 | 27 | 32 | 32 | 41 | 30 |
 | Personnes poursuivables | 189 | 215 | 356 | 308 | 297 | 333 | 281 | 310 |
 | Réponse pénale | 188 | 215 | 356 | 306 | 296 | 330 | 276 | 301 |
 | Taux de réponse pénale | 99,5 % | 100,0 % | 100,0 % | 99,4 % | 99,7 % | 99,1 % | 98,2 % | 97,1 % |
@@ -4532,7 +4532,7 @@ Tableau 7  : Évolution des orientations des personnes mises en cause dans des a
 | Poursuites | 187 | 212 | 350 | 296 | 288 | 320 | 257 | 291 |
 | Taux de poursuites | 99,5 % | 98,6 % | 98,3 % | 96,7 % | 97,3 % | 97,0 % | 93,1 % | 96,7 % |
 | dt saisines du JI | 130 | 157 | 241 | 144 | 113 | 118 | 83 | 97 |
-| + dt poursuites correctionnelles | 57 | 55 | 108 | 152 | 175 | 202 | 173 | 194 |
+| dt poursuites correctionnelles | 57 | 55 | 108 | 152 | 175 | 202 | 173 | 194 |
 | -CRPC | <5 | 6 | 17 | 35 | 20 | 25 | 33 | 26 |
 | -COPJ | 43 | 26 | 61 | 92 | 108 | 121 | 82 | 102 |
 | -CPPV |  | <5 | 15 | 11 | 21 | 40 | 35 | 32 |
@@ -4644,27 +4644,27 @@ Si le taux de réponse pénale reste stable passant de 97 % entre 2018 et 2021, 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes orientées | 6 114 | 5 995 | 5 846 | 7 115 | 7 808 | 7 487 | 8 270 | 7 304 |
 | Personnes non poursuivables | 637 | 548 | 667 | 707 | 810 | 1 143 | 1 205 | 1 122 |
-| + dt absence d’infraction | 50 | 51 | 23 | 49 | 52 | 88 | 72 | 58 |
-| + dt infraction insuffisamment caractérisée | 108 | 99 | 152 | 235 | 264 | 380 | 422 | 334 |
-| + dt extinction de l’action publique | 39 | 42 | 17 | 28 | 42 | 41 | 37 | 48 |
+| dt absence d’infraction | 50 | 51 | 23 | 49 | 52 | 88 | 72 | 58 |
+| dt infraction insuffisamment caractérisée | 108 | 99 | 152 | 235 | 264 | 380 | 422 | 334 |
+| dt extinction de l’action publique | 39 | 42 | 17 | 28 | 42 | 41 | 37 | 48 |
 | dt défaut d’élucidation | 433 | 344 | 466 | 367 | 427 | 598 | 646 | 659 |
 | Personnes poursuivables | 5 477 | 5 447 | 5 179 | 6 408 | 6 998 | 6 344 | 7 065 | 6 182 |
 | Classements sans suite inopportunité | 74 | 62 | 104 | 186 | 220 | 293 | 337 | 274 |
-| + dt recherches infructueuses | 39 | 34 | 43 | 145 | 100 | 117 | 135 | 122 |
-| + dt préjudice ou trouble peu important causé par l’infraction | 24 | 24 | 58 | 32 | 114 | 165 | 198 | 144 |
+| dt recherches infructueuses | 39 | 34 | 43 | 145 | 100 | 117 | 135 | 122 |
+| dt préjudice ou trouble peu important causé par l’infraction | 24 | 24 | 58 | 32 | 114 | 165 | 198 | 144 |
 | Réponse pénale | 5 403 | 5 385 | 5 075 | 6 222 | 6 778 | 6 051 | 6 728 | 5 908 |
 | Taux de réponse pénale | 98,6 % | 98,9 % | 98,0 % | 97,1 % | 96,9 % | 95,4 % | 95,2 % | 95,6 % |
 | Procédures alternatives | 617 | 595 | 832 | 1 117 | 1 485 | 1 061 | 1 067 | 949 |
 | Taux de procédures alternatives | 11,4 % | 11,0 % | 16,4 % | 18,0 % | 21,9 % | 17,5 % | 15,9 % | 16,1 % |
 | dt composition pénale | 58 | 52 | 60 | 71 | 85 | 117 | 112 | 82 |
-| + dt régularisation sur demande du parquet | 44 | 52 | 86 | 85 | 223 | 216 | 285 | 302 |
-| + dt rappel à la loi / avertissement | 156 | 169 | 312 | 463 | 661 | 218 | 102 | 46 |
-| + dt transaction douanière | 153 | 137 | 212 | 301 | 274 | 239 | 230 | 203 |
+| dt régularisation sur demande du parquet | 44 | 52 | 86 | 85 | 223 | 216 | 285 | 302 |
+| dt rappel à la loi / avertissement | 156 | 169 | 312 | 463 | 661 | 218 | 102 | 46 |
+| dt transaction douanière | 153 | 137 | 212 | 301 | 274 | 239 | 230 | 203 |
 | dt autres poursuites ou sanctions de nature non pénale | 201 | 177 | 153 | 184 | 193 | 222 | 288 | 261 |
 | Poursuites | 4 786 | 4 790 | 4 243 | 5 105 | 5 293 | 4 990 | 5 661 | 4 959 |
 | Taux de poursuites | 88,6 % | 89,0 % | 83,6 % | 82,0 % | 78,1 % | 82,5 % | 84,1 % | 83,9 % |
 | dt saisines du JI | 1 620 | 1 489 | 1 278 | 1 242 | 1 192 | 1 016 | 1 156 | 803 |
-| + dt poursuites correctionnelles | 3 102 | 3 240 | 2 919 | 3 791 | 4 050 | 3 925 | 4 438 | 4 108 |
+| dt poursuites correctionnelles | 3 102 | 3 240 | 2 919 | 3 791 | 4 050 | 3 925 | 4 438 | 4 108 |
 | -CRPC | 242 | 405 | 377 | 811 | 863 | 957 | 1 102 | 1 145 |
 | -Comparutions immédiates | 2 011 | 2 021 | 1 698 | 1 814 | 1 906 | 1 711 | 2 001 | 1 772 |
 | -Comparution à délai différé |  | 18 | 35 | 87 | 116 | 129 | 174 | 218 |
@@ -4672,8 +4672,8 @@ Si le taux de réponse pénale reste stable passant de 97 % entre 2018 et 2021, 
 | -CPPV | 64 | 41 | 60 | 109 | 84 | 108 | 121 | 123 |
 | -Citations directes | 304 | 211 | 215 | 260 | 229 | 209 | 203 | 180 |
 | -Ordonnances pénales | 11 | 19 | 15 | 34 | 26 | 36 | 35 | 34 |
-| + dt poursuites mineurs | 45 | 45 | 33 | 63 | 45 | 34 | 53 | 39 |
-| + dt poursuites devant le TP | 19 | 16 | 13 | 9 | 6 | 15 | 14 | 9 |
+| dt poursuites mineurs | 45 | 45 | 33 | 63 | 45 | 34 | 53 | 39 |
+| dt poursuites devant le TP | 19 | 16 | 13 | 9 | 6 | 15 | 14 | 9 |
 <!-- /tableau -->
 
 <!-- p. 185 -->
@@ -4794,37 +4794,37 @@ Tableau 1 : Évolution des orientations des personnes mises en cause dans des af
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes orientées | 19 068 | 18 555 | 16 768 | 17 700 | 16 586 | 16 998 | 17 425 | 15 603 |
 | Personnes non poursuivables | 5 354 | 5 083 | 4 860 | 4 903 | 5 250 | 5 612 | 5 094 | 4 696 |
-| + dt absence d’infraction | 1 246 | 1 163 | 1 016 | 906 | 1 040 | 973 | 854 | 964 |
-| + dt infraction insuffisamment caractérisée | 3 242 | 3 197 | 3 142 | 3 122 | 3 140 | 3 738 | 3 103 | 2 647 |
-| + dt extinction de l’action publique | 628 | 519 | 509 | 614 | 762 | 556 | 835 | 817 |
+| dt absence d’infraction | 1 246 | 1 163 | 1 016 | 906 | 1 040 | 973 | 854 | 964 |
+| dt infraction insuffisamment caractérisée | 3 242 | 3 197 | 3 142 | 3 122 | 3 140 | 3 738 | 3 103 | 2 647 |
+| dt extinction de l’action publique | 628 | 519 | 509 | 614 | 762 | 556 | 835 | 817 |
 | dt défaut d’élucidation | 172 | 139 | 144 | 215 | 251 | 278 | 237 | 203 |
 | Personnes poursuivables | 13 714 | 13 472 | 11 908 | 12 797 | 11 336 | 11 386 | 12 331 | 10 907 |
 | Classements sans suite inopportunité | 1 298 | 1 246 | 1 452 | 1 248 | 1 296 | 1 624 | 2 613 | 1 983 |
-| + dt recherches infructueuses | 596 | 512 | 516 | 466 | 436 | 459 | 644 | 500 |
-| + dt régularisation d’office | 114 | 98 | 97 | 91 | 62 | 78 | 77 | 56 |
-| + dt préjudice ou trouble peu important causé par l’infraction | 528 | 538 | 796 | 631 | 772 | 1 061 | 1 854 | 1 386 |
+| dt recherches infructueuses | 596 | 512 | 516 | 466 | 436 | 459 | 644 | 500 |
+| dt régularisation d’office | 114 | 98 | 97 | 91 | 62 | 78 | 77 | 56 |
+| dt préjudice ou trouble peu important causé par l’infraction | 528 | 538 | 796 | 631 | 772 | 1 061 | 1 854 | 1 386 |
 | Réponse pénale | 12 416 | 12 226 | 10 456 | 11 549 | 10 040 | 9 762 | 9 718 | 8 924 |
 | Taux de réponse pénale | 90,5 % | 90,8 % | 87,8 % | 90,2 % | 88,6 % | 85,7 % | 78,8 % | 81,8 % |
 | Procédures alternatives | 6 525 | 6 259 | 5 738 | 5 946 | 4 992 | 4 729 | 4 649 | 4 068 |
 | Taux de procédures alternatives | 52,6 % | 51,2 % | 54,9 % | 51,5 % | 49,7 % | 48,4 % | 47,8 % | 45,6 % |
 | dt composition pénale | 1 930 | 1 872 | 1 709 | 1 857 | 1 479 | 1 525 | 1 418 | 1 048 |
-| + dt régularisation sur demande du parquet | 543 | 535 | 576 | 576 | 623 | 793 | 890 | 870 |
-| + dt rappel à la loi / avertissement | 2 831 | 2 592 | 2 104 | 2 173 | 1 514 | 747 | 380 | 297 |
-| + dt orientation structure sanitaire, sociale ou professionnelle sur demande du parquet | 125 | 79 | 116 | 136 | 94 | 121 | 91 | 62 |
+| dt régularisation sur demande du parquet | 543 | 535 | 576 | 576 | 623 | 793 | 890 | 870 |
+| dt rappel à la loi / avertissement | 2 831 | 2 592 | 2 104 | 2 173 | 1 514 | 747 | 380 | 297 |
+| dt orientation structure sanitaire, sociale ou professionnelle sur demande du parquet | 125 | 79 | 116 | 136 | 94 | 121 | 91 | 62 |
 | dt transaction travail | 26 | 43 | 94 | 125 | 59 | 62 | 60 | 85 |
-| + dt contribution citoyenne |  |  |  |  | 15 | 55 | 62 | 101 |
-| + dt autres poursuites ou sanctions de nature non pénale | 1 031 | 1 074 | 1 077 | 1 037 | 1 159 | 1 358 | 1 680 | 1 542 |
+| dt contribution citoyenne |  |  |  |  | 15 | 55 | 62 | 101 |
+| dt autres poursuites ou sanctions de nature non pénale | 1 031 | 1 074 | 1 077 | 1 037 | 1 159 | 1 358 | 1 680 | 1 542 |
 | Poursuites | 5 891 | 5 967 | 4 718 | 5 603 | 5 048 | 5 033 | 5 069 | 4 856 |
 | Taux de poursuites | 47,4 % | 48,8 % | 45,1 % | 48,5 % | 50,3 % | 51,6 % | 52,2 % | 54,4 % |
 | dt saisines du JI | 883 | 826 | 721 | 699 | 644 | 654 | 573 | 491 |
-| + dt poursuites correctionnelles | 4 911 | 5 080 | 3 929 | 4 811 | 4 320 | 4 314 | 4 404 | 4 252 |
+| dt poursuites correctionnelles | 4 911 | 5 080 | 3 929 | 4 811 | 4 320 | 4 314 | 4 404 | 4 252 |
 | -CRPC | 938 | 984 | 820 | 1 273 | 1 214 | 1 140 | 1 280 | 1 225 |
 | -Comparutions immédiates | 51 | 52 | 45 | 71 | 55 | 112 | 98 | 69 |
 | -COPJ | 2 708 | 2 544 | 2 060 | 2 356 | 2 169 | 2 131 | 2 061 | 1 854 |
 | -CPPV | 136 | 109 | 120 | 168 | 139 | 178 | 221 | 202 |
 | -Citations directes | 1 050 | 1 353 | 789 | 830 | 667 | 632 | 598 | 665 |
 | -Ordonnances pénales | 28 | 37 | 90 | 103 | 64 | 111 | 128 | 203 |
-| + dt poursuites devant le TP | 93 | 57 | 68 | 90 | 82 | 63 | 89 | 110 |
+| dt poursuites devant le TP | 93 | 57 | 68 | 90 | 82 | 63 | 89 | 110 |
 <!-- /tableau -->
 
 <!-- p. 189 -->
@@ -4904,37 +4904,37 @@ Tableau 5  : Évolution des orientations des personnes mises en cause dans des a
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes orientées | 17 565 | 16 921 | 15 305 | 15 896 | 14 806 | 15 055 | 15 363 | 13 822 |
 | Personnes non poursuivables | 4 866 | 4 529 | 4 327 | 4 285 | 4 675 | 4 764 | 4 325 | 3 987 |
-| + dt absence d’infraction | 1 159 | 1 093 | 965 | 828 | 974 | 880 | 789 | 882 |
-| + dt infraction insuffisamment caractérisée | 2 877 | 2 743 | 2 698 | 2 635 | 2 680 | 3 040 | 2 478 | 2 079 |
-| + dt extinction de l’action publique | 599 | 504 | 481 | 587 | 728 | 526 | 778 | 778 |
+| dt absence d’infraction | 1 159 | 1 093 | 965 | 828 | 974 | 880 | 789 | 882 |
+| dt infraction insuffisamment caractérisée | 2 877 | 2 743 | 2 698 | 2 635 | 2 680 | 3 040 | 2 478 | 2 079 |
+| dt extinction de l’action publique | 599 | 504 | 481 | 587 | 728 | 526 | 778 | 778 |
 | dt défaut d’élucidation | 168 | 132 | 136 | 192 | 239 | 254 | 224 | 189 |
 | Personnes poursuivables | 12 699 | 12 392 | 10 978 | 11 611 | 10 131 | 10 291 | 11 038 | 9 835 |
 | Classements sans suite inopportunité | 1 239 | 1 158 | 1 352 | 1 168 | 1 099 | 1 449 | 2 326 | 1 772 |
-| + dt recherches infructueuses | 574 | 490 | 488 | 441 | 392 | 416 | 580 | 455 |
-| + dt régularisation d’office | 105 | 93 | 92 | 82 | 54 | 70 | 72 | 44 |
-| + dt préjudice ou trouble peu important causé par l’infraction | 500 | 481 | 730 | 586 | 632 | 938 | 1 640 | 1 234 |
+| dt recherches infructueuses | 574 | 490 | 488 | 441 | 392 | 416 | 580 | 455 |
+| dt régularisation d’office | 105 | 93 | 92 | 82 | 54 | 70 | 72 | 44 |
+| dt préjudice ou trouble peu important causé par l’infraction | 500 | 481 | 730 | 586 | 632 | 938 | 1 640 | 1 234 |
 | Réponse pénale | 11 460 | 11 234 | 9 626 | 10 443 | 9 032 | 8 842 | 8 712 | 8 063 |
 | Taux de réponse pénale | 90,2 % | 90,7 % | 87,7 % | 89,9 % | 89,2 % | 85,9 % | 78,9 % | 82,0 % |
 | Procédures alternatives | 5 877 | 5 591 | 5 183 | 5 200 | 4 306 | 4 154 | 3 944 | 3 583 |
 | Taux de procédures alternatives | 51,3 % | 49,8 % | 53,8 % | 49,8 % | 47,7 % | 47,0 % | 45,3 % | 44,4 % |
 | dt composition pénale | 1 745 | 1 679 | 1 534 | 1 627 | 1 302 | 1 339 | 1 231 | 898 |
-| + dt régularisation sur demande du parquet | 532 | 503 | 547 | 535 | 541 | 717 | 805 | 784 |
-| + dt rappel à la loi / avertissement | 2 448 | 2 252 | 1 817 | 1 789 | 1 234 | 608 | 325 | 254 |
-| + dt orientation structure sanitaire, sociale ou professionnelle sur demande du parquet | 116 | 75 | 112 | 128 | 89 | 117 | 79 | 54 |
+| dt régularisation sur demande du parquet | 532 | 503 | 547 | 535 | 541 | 717 | 805 | 784 |
+| dt rappel à la loi / avertissement | 2 448 | 2 252 | 1 817 | 1 789 | 1 234 | 608 | 325 | 254 |
+| dt orientation structure sanitaire, sociale ou professionnelle sur demande du parquet | 116 | 75 | 112 | 128 | 89 | 117 | 79 | 54 |
 | dt transaction travail | 26 | 41 | 93 | 115 | 56 | 56 | 60 | 79 |
-| + dt contribution citoyenne |  |  |  |  | 11 | 46 | 48 | 73 |
-| + dt autres poursuites ou sanctions de nature non pénale | 974 | 984 | 1 021 | 966 | 1 028 | 1 206 | 1 334 | 1 384 |
+| dt contribution citoyenne |  |  |  |  | 11 | 46 | 48 | 73 |
+| dt autres poursuites ou sanctions de nature non pénale | 974 | 984 | 1 021 | 966 | 1 028 | 1 206 | 1 334 | 1 384 |
 | Poursuites | 5 583 | 5 643 | 4 443 | 5 243 | 4 726 | 4 688 | 4 768 | 4 480 |
 | Taux de poursuites | 48,7 % | 50,2 % | 46,2 % | 50,2 % | 52,3 % | 53,0 % | 54,7 % | 55,6 % |
 | dt saisines du JI | 863 | 798 | 675 | 686 | 626 | 601 | 562 | 463 |
-| + dt poursuites correctionnelles | 4 624 | 4 785 | 3 700 | 4 464 | 4 017 | 4 026 | 4 118 | 3 906 |
+| dt poursuites correctionnelles | 4 624 | 4 785 | 3 700 | 4 464 | 4 017 | 4 026 | 4 118 | 3 906 |
 | -CRPC | 859 | 910 | 770 | 1 171 | 1 130 | 1 065 | 1 197 | 1 123 |
 | -Comparutions immédiates | 51 | 51 | 44 | 71 | 55 | 112 | 92 | 68 |
 | -COPJ | 2 562 | 2 402 | 1 944 | 2 210 | 2 022 | 2 004 | 1 936 | 1 716 |
 | -CPPV | 133 | 107 | 119 | 162 | 136 | 172 | 213 | 197 |
 | -Citations directes | 991 | 1 279 | 732 | 749 | 606 | 555 | 543 | 577 |
 | -Ordonnances pénales | 28 | 35 | 86 | 93 | 57 | 108 | 120 | 191 |
-| + dt poursuites devant le TP | 93 | 56 | 68 | 90 | 81 | 59 | 85 | 108 |
+| dt poursuites devant le TP | 93 | 56 | 68 | 90 | 81 | 59 | 85 | 108 |
 <!-- /tableau -->
 
 <!-- p. 192 -->
@@ -5010,25 +5010,25 @@ Tableau 9  : Évolution des orientations des personnes mises en cause dans des a
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes orientées | 3 898 | 3 887 | 3 667 | 4 089 | 3 872 | 4 036 | 4 133 | 3 618 |
 | Personnes non poursuivables | 974 | 917 | 965 | 978 | 978 | 1 344 | 1 157 | 1 203 |
-| + dt absence d’infraction | 236 | 162 | 133 | 136 | 128 | 178 | 109 | 252 |
-| + dt infraction insuffisamment caractérisée | 644 | 677 | 707 | 730 | 733 | 1 025 | 885 | 805 |
-| + dt extinction de l’action publique | 61 | 40 | 86 | 65 | 70 | 73 | 114 | 111 |
+| dt absence d’infraction | 236 | 162 | 133 | 136 | 128 | 178 | 109 | 252 |
+| dt infraction insuffisamment caractérisée | 644 | 677 | 707 | 730 | 733 | 1 025 | 885 | 805 |
+| dt extinction de l’action publique | 61 | 40 | 86 | 65 | 70 | 73 | 114 | 111 |
 | Personnes poursuivables | 2 924 | 2 970 | 2 702 | 3 111 | 2 894 | 2 692 | 2 976 | 2 415 |
 | Classements sans suite inopportunité | 179 | 163 | 276 | 200 | 223 | 303 | 532 | 372 |
-| + dt recherches infructueuses | 104 | 59 | 83 | 85 | 71 | 77 | 113 | 100 |
-| + dt préjudice ou trouble peu important causé par l’infraction | 66 | 88 | 184 | 99 | 141 | 216 | 403 | 258 |
+| dt recherches infructueuses | 104 | 59 | 83 | 85 | 71 | 77 | 113 | 100 |
+| dt préjudice ou trouble peu important causé par l’infraction | 66 | 88 | 184 | 99 | 141 | 216 | 403 | 258 |
 | Réponse pénale | 2 745 | 2 807 | 2 426 | 2 911 | 2 671 | 2 389 | 2 444 | 2 043 |
 | Taux de réponse pénale | 93,9 % | 94,5 % | 89,8 % | 93,6 % | 92,3 % | 88,7 % | 82,1 % | 84,6 % |
 | Procédures alternatives | 1 419 | 1 429 | 1 302 | 1 577 | 1 359 | 1 189 | 1 228 | 859 |
 | Taux de procédures alternatives | 51,7 % | 50,9 % | 53,7 % | 54,2 % | 50,9 % | 49,8 % | 50,2 % | 42,0 % |
 | dt composition pénale | 560 | 528 | 493 | 595 | 501 | 466 | 403 | 300 |
-| + dt régularisation sur demande du parquet | 32 | 41 | 46 | 69 | 85 | 125 | 129 | 136 |
-| + dt rappel à la loi / avertissement | 671 | 636 | 541 | 698 | 491 | 231 | 110 | 78 |
-| + dt autres poursuites ou sanctions de nature non pénale | 134 | 198 | 159 | 159 | 242 | 297 | 521 | 278 |
+| dt régularisation sur demande du parquet | 32 | 41 | 46 | 69 | 85 | 125 | 129 | 136 |
+| dt rappel à la loi / avertissement | 671 | 636 | 541 | 698 | 491 | 231 | 110 | 78 |
+| dt autres poursuites ou sanctions de nature non pénale | 134 | 198 | 159 | 159 | 242 | 297 | 521 | 278 |
 | Poursuites | 1 326 | 1 378 | 1 124 | 1 334 | 1 312 | 1 200 | 1 216 | 1 184 |
 | Taux de poursuites | 48,3 % | 49,1 % | 46,3 % | 45,8 % | 49,1 % | 50,2 % | 49,8 % | 58,0 % |
 | dt saisines du JI | 120 | 80 | 142 | 97 | 78 | 89 | 57 | 73 |
-| + dt poursuites correctionnelles | 1 205 | 1 296 | 980 | 1 235 | 1 230 | 1 107 | 1 153 | 1 108 |
+| dt poursuites correctionnelles | 1 205 | 1 296 | 980 | 1 235 | 1 230 | 1 107 | 1 153 | 1 108 |
 | -CRPC | 224 | 225 | 175 | 311 | 288 | 214 | 290 | 252 |
 | -COPJ | 690 | 706 | 563 | 688 | 693 | 686 | 623 | 630 |
 | -CPPV | 31 | 23 | 16 | 24 | 19 | 28 | 36 | 35 |

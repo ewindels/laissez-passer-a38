@@ -835,14 +835,14 @@ En millions d'euros
 | --- | --- | --- | --- | --- |
 | Pour les jeunes de moins de 26 ans | 2 530 | 2 482 | 53,5 | -1,9 |
 | Dont : apprentissage | 1 634 | 1 598 | 34,5 | -2,2 |
-| + stages de formation | 896 | 883 | 19,0 | -1,4 |
+| stages de formation | 896 | 883 | 19,0 | -1,4 |
 | dont : coûts pédagogiques * | 569 | 573 | 12,4 | 0,7 |
-| + rémunération des stagiaires | 327 | 311 | 6,7 | -4,9 |
+| rémunération des stagiaires | 327 | 311 | 6,7 | -4,9 |
 | Pour les personnes en recherche d'emploi de plus de 26 ans | 1 329 | 1 448 | 31,2 | 9,0 |
 | Dont : stages de formation | 1 172 | 1 287 | 27,8 | 9,8 |
 | dont : coûts pédagogiques * | 742 | 830 | 17,9 | 11,9 |
-| + rémunération des stagiaires | 430 | 457 | 9,9 | 6,2 |
-| + formations sanitaires et sociales (hors formation initiale) | 157 | 161 | 3,5 | 3,0 |
+| rémunération des stagiaires | 430 | 457 | 9,9 | 6,2 |
+| formations sanitaires et sociales (hors formation initiale) | 157 | 161 | 3,5 | 3,0 |
 | Pour les actifs occupés du secteur privé | 376 | 399 | 8,6 | 6,2 |
 | Investissement | 194 | 196 | 4,2 | 1,2 |
 | Total Régions sans secteur public | 4 429 | 4 526 | 97,6 | 2,2 |
@@ -897,13 +897,13 @@ Tableau 4. Dépense de l’État par public bénéficiaire
 | › personnes placées sous main de justice, soldes des programmes | 14 | 1 | 0,0 | -93,4 |
 | › IRILL *, APP ** |  |  |  |  |
 | › subventions professionnelle des adultes à l’Afpa et autres organismes de formation | 149 | 144 | 2,4 | -3,0 |
-| + autres dépenses de fonctionnement (VAE, professionnalisation des adultes) | 38 | 39 | 0,7 | 3,7 |
-| + contribution à la rémunération des stagiaires indemnisés au titre du régime d'assurance chômage (R2F) *** | 139 | 149 | 2,5 | 7,6 |
-| + rémunération des stagiaires de la formation professionnelle non indemnisés par l'assurance chômage | 53 | 63 | 1,1 | 17,5 |
+| › autres dépenses de fonctionnement (VAE, professionnalisation des adultes) | 38 | 39 | 0,7 | 3,7 |
+| › contribution à la rémunération des stagiaires indemnisés au titre du régime d'assurance chômage (R2F) *** | 139 | 149 | 2,5 | 7,6 |
+| › rémunération des stagiaires de la formation professionnelle non indemnisés par l'assurance chômage | 53 | 63 | 1,1 | 17,5 |
 | › Pour les actifs occupés du secteur privé | 929 | 859 | 14,5 | -7,5 |
 | Dont : subventions aux organismes de formation professionnelle des |  |  |  |  |
-| › adultes (Cnam, Greta, Centre Inffo, Infa,Afpa…), formation continue dans l'enseignement supérieur politique contractuelle (Edec, GPEC), Fonds national de l'Emploi | 798 | 770 | 13,0 | -3,5 |
-| + (conventions de formation) et crédits d'impôt pour la formation du chef d’entreprise | 126 | 84 | 1,4 | -33,1 |
+| › adultes (Cnam, Greta, Centre Inffo, Infa,Afpa…), formation continue dans l'enseignement supérieur politique contractuelle (Edec, GPEC), Fonds national de l'Emploi (conventions de formation) et crédits d'impôt pour la formation du chef d’entreprise | 798 | 770 | 13,0 | -3,5 |
+| + | 126 | 84 | 1,4 | -33,1 |
 | › Certification et validation des acquis de l'expérience (VAE) | 5 | 4 | 0,1 | -9,5 |
 | › Investissement | 31 | 8 | 0,1 | -74,6 |
 | Total État sans secteur public | 3 522 | 3 540 | 59,7 | 0,5 |
@@ -2625,23 +2625,23 @@ En %
 | Agriculture, sylviculture, pêche | 3,4 | 3,6 | 6,7 |
 | Industrie | 22,3 | 21,8 | -0,6 |
 | Dont : industries extractives, énergie, eau, gestion des déchets et dépollution | 1,4 | 1,5 | 5,4 |
-| + fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,9 | 10,5 | -1,6 |
-| + fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,8 | 1,8 | 3,7 |
-| + fabrication de matériels de transport | 2,3 | 1,9 | -13,9 |
+| fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,9 | 10,5 | -1,6 |
+| fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,8 | 1,8 | 3,7 |
+| fabrication de matériels de transport | 2,3 | 1,9 | -13,9 |
 | métallurgie & fabrication des pièces métalliques sauf machines | 1,7 | 1,7 | 5,4 |
-| + fabrication d'autres produits industriels | 4,3 | 4,4 | 2,8 |
+| fabrication d'autres produits industriels | 4,3 | 4,4 | 2,8 |
 | Construction | 15,7 | 16,0 | 3,8 |
 | Tertiaire | 58,5 | 58,6 | 1,9 |
 | Dont : commerce, réparation d'automobiles et de motocycles | 20,3 | 20,6 | 3,2 |
-| + transport et entreposage | 2,9 | 3,1 | 8,0 |
-| + hébergement et restauration | 11,3 | 10,6 | -4,5 |
-| + information et communication | 2,6 | 2,5 | 1,1 |
+| transport et entreposage | 2,9 | 3,1 | 8,0 |
+| hébergement et restauration | 11,3 | 10,6 | -4,5 |
+| information et communication | 2,6 | 2,5 | 1,1 |
 | activités financières et d'assurance | 3,3 | 3,1 | -3,0 |
-| + activités immobilières | 0,7 | 0,7 | -1,9 |
-| + soutien aux entreprises | 8,3 | 8,4 | 3,8 |
-| + enseignement, santé humaine et action sociale, admin. publique | 1,8 | 1,9 | 9,5 |
+| activités immobilières | 0,7 | 0,7 | -1,9 |
+| soutien aux entreprises | 8,3 | 8,4 | 3,8 |
+| enseignement, santé humaine et action sociale, admin. publique | 1,8 | 1,9 | 9,5 |
 | coiffure, soins de beauté | 5,4 | 5,5 | 3,0 |
-| + autres activités de services | 1,9 | 2,1 | 9,7 |
+| autres activités de services | 1,9 | 2,1 | 9,7 |
 | Taille de l'entreprise |  |  |  |
 | › De 0 à 4 salariés | 36,8 | 35,7 | -1,4 |
 | › De 5 à 9 salariés | 17,9 | 18,0 | 2,8 |
@@ -2991,10 +2991,10 @@ b. Bilan d’activité et des résultats
 | Jeunes accueillis | 14 385 | 14 575 | 14 338 | 14 664 |
 | Dont jeunes QPV | 37% | 35% | 32% | 32% |
 | Nombre de jeunes sortis en formation | 1 305 | 1 407 | 1578 | 1 429 |
-| Nombre de jeunes sortis en | 709 | 852 |  |  |
-| + alternance |  |  | 770 | 782 |
-| Nombre de jeunes sortis en emploi | 1 829 | 1 833 |  |  |
-| + (CDD, CDI, Intérim, contrats aidés) |  |  | 1460 | 1 120 |
+| Nombre de jeunes sortis en alternance | 709 | 852 |  |  |
+| + |  |  | 770 | 782 |
+| Nombre de jeunes sortis en emploi (CDD, CDI, Intérim, contrats aidés) | 1 829 | 1 833 |  |  |
+| + |  |  | 1460 | 1 120 |
 <!-- /tableau -->
 
 En 2017, 6 891 jeunes sont sortis des E2C, parmi eux 61 % (soit 4 179 jeunes) ont trouvé une sortie positive après l’accompagnement post parcours (52% à la sortie de l’école). Parmi ces sorties positives, 21 % sont en formation qualifiante ou diplômante, 16 % en contrat de travail non aidé, 11 % en alternance et 4 % en contrat aidé. L’âge moyen des bénéficiaires est de 20 ans et demi. Le public des écoles est presque à parité, 48 % femmes/52 % hommes. 32 % des jeunes sont issus des QPV. 86 % des jeunes accueillis n’ont pas de niveau V validé et 80 % n’ont aucune expérience professionnelle.

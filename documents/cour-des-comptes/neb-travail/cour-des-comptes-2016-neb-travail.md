@@ -252,17 +252,17 @@ Tableau n° 1 : Principaux écarts entre la LFI 2015 et la LFI 2016
 | HT2 | 10 739 | 135 | - 199 | 401 | 11 076 |
 | dont contrats aidés | 3 103 |  |  | - 661 | 2 442 |
 | Fonds de solidarité | 1 695 |  | - 94 |  | 1 601 |
-| + subvention à Pôle emploi | 1 519 |  |  | - 12 | 1 507 |
-| + autres dispositifs | 1 323 | - 0,05 | - 43 | 706 | 1 985 |
-| + sous total 102 | 7 640 | - 0,05 | - 137 | 33 | 7 536 |
+| subvention à Pôle emploi | 1 519 |  |  | - 12 | 1 507 |
+| autres dispositifs | 1 323 | - 0,05 | - 43 | 706 | 1 985 |
+| sous total 102 | 7 640 | - 0,05 | - 137 | 33 | 7 536 |
 | aide TPE-1ère embauche | 0 |  |  | 85 | 85 |
-| + contrat de génération | 164 |  | - 4,3 |  | 159 |
-| + aide TPE-Jeune apprenti | 0 |  |  | 222 | 222 |
-| + exonérations apprentissage | 1 276 |  | - 27 |  | 1 249 |
+| contrat de génération | 164 |  | - 4,3 |  | 159 |
+| aide TPE-Jeune apprenti | 0 |  |  | 222 | 222 |
+| exonérations apprentissage | 1 276 |  | - 27 |  | 1 249 |
 | autres dispositifs | 1 437 | 136 | - 30 | 52 | 1 595 |
-| + sous total 103 | 2 876 | 135 | - 62 | 360 | 3 310 |
-| + programme 111 | 82 |  |  | 10 | 92 |
-| + programme 155 (hors T2) | 142 | - 0,11 | - 0,03 | - 2,6 | 139 |
+| sous total 103 | 2 876 | 135 | - 62 | 360 | 3 310 |
+| programme 111 | 82 |  |  | 10 | 92 |
+| programme 155 (hors T2) | 142 | - 0,11 | - 0,03 | - 2,6 | 139 |
 | Total mission | 11 368 | 134 | - 197 | 396 | 11 701 |
 | Total mission hors CAS | 11 180 | 134 | - 200 | 397 | 11 511 |
 <!-- /tableau -->
@@ -1075,26 +1075,26 @@ Tableau n° 7 : Caractéristiques des entrées en contrats aidés
 |  | 2012 › réalisé | 2013 › réalisé | 2014 › réalisé | 2015 › réalisé | 2016 › LFI | 2016 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
 | CUI-CAE (hors SIAE) | 344 556 | 312 899 | 267 568 | 288 008 | 200 000 | 301 878 |
-| + durée moyenne du contrat | 6,57 | 8,84 | 10,05 | 10,09 | 10,6 | 10,46 |
+| durée moyenne du contrat | 6,57 | 8,84 | 10,05 | 10,09 | 10,6 | 10,46 |
 | tx moyen de prise en charge | 76,5% | 75,3% | 78,2% | 75,6% | 70,0% | 75,9% |
-| + durée hebdomadaire en heures | 23,41 | 23,13 | 23,26 | 23,37 | 21,9 | 23,71 |
+| durée hebdomadaire en heures | 23,41 | 23,13 | 23,26 | 23,37 | 21,9 | 23,71 |
 | part des contrats cofinancés (conseils départementaux) | 14,2% | 13,8% | 13,4% | 11,6% | 20,0% | 9,5% |
 | % bénéficiaires non qualifiés* | 60,0% | 54,5% | 52,1% | 50,0% |  | 48,9% |
 | Emplois d’avenir – secteur non marchand | 2 196 | 64 444 | 66 156 | 61 046 | 35 000 | 57 806 |
-| + durée moyenne du contrat | 22,02 | 20,31 | 17,26 | 15,93 | 24 | 17,12 |
+| durée moyenne du contrat | 22,02 | 20,31 | 17,26 | 15,93 | 24 | 17,12 |
 | tx moyen de prise en charge | 75,0% | 75,0% | 75,4% | 75,9% | 75,0% | 75,6% |
-| + durée hebdomadaire en heures | 34,7 | 34,1 | 33,8 | 33,7 | 33,5 | 33,6 |
+| durée hebdomadaire en heures | 34,7 | 34,1 | 33,8 | 33,7 | 33,5 | 33,6 |
 | % bénéficiaires non qualifiés* | 82,4% | 74,7% | 71,4% | 70,4% |  | 71,7% |
 | CUI-CIE | 51 162 | 50 650 | 49 078 | 91 520 | 60 000 | 80 235 |
-| + durée moyenne du contrat | 6,98 | 7,46 | 7,4 | 8,27 | 10 | 10,34 |
+| durée moyenne du contrat | 6,98 | 7,46 | 7,4 | 8,27 | 10 | 10,34 |
 | tx moyen de prise en charge | 32,7% | 31,8% | 32,4% | 34,3% | 34,8% | 36,6% |
-| + durée hebdomadaire en heures | 32 | 32,1 | 32,5 | 32,6 | 33 | 32,7 |
+| durée hebdomadaire en heures | 32 | 32,1 | 32,5 | 32,6 | 33 | 32,7 |
 | part des contrats cofinancés (conseils départementaux) | 11,8% | 11,0% | 11,0% | 6,0% | 3,0% | 6,7% |
 | % bénéficiaires non qualifiés* | 59,1% | 54,3% | 52,1% | 49,8% |  | 50,6% |
 | Emplois d’avenir – secteur marchand | 20 | 14 100 | 21 944 | 21 038 |  | 16 804 |
-| + durée moyenne du contrat | 16,6 | 18,6 | 19,3 | 20,5 | 24 | 24,4 |
+| durée moyenne du contrat | 16,6 | 18,6 | 19,3 | 20,5 | 24 | 24,4 |
 | tx moyen de prise en charge | 40,4% | 35,4% | 35,6% | 35,7% | 35,0% | 35,7% |
-| + durée hebdomadaire en heures | 34,8 | 33,9 | 34 | 33,9 | 33,5 | 33,6 |
+| durée hebdomadaire en heures | 34,8 | 33,9 | 34 | 33,9 | 33,5 | 33,6 |
 | % bénéficiaires non qualifiés* | 80,0% | 83,0% | 82,5% | 83,1% |  | 84,3% |
 | Total | 397 934 | 442 093 | 404 746 | 461 612 | 295 000 | 456 723 |
 

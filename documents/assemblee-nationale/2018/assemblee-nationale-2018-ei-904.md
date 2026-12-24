@@ -4121,9 +4121,9 @@ La contribution supplémentaire à l’apprentissage est intégralement affecté
 | --- | --- |
 | Taxe d'apprentissage brute | 3 032 |
 | Déductions | 59 |
-| + frais de stage | 54 |
-| + créance alternant | 3 |
-| + dons en nature | 2 |
+| frais de stage | 54 |
+| créance alternant | 3 |
+| dons en nature | 2 |
 | Fraction régionale pour l'apprentissage | 1 545,5 |
 | Fraction "Quota" | 808,5 |
 | › Concours financiers obligatoires | 417 |
@@ -4133,7 +4133,7 @@ La contribution supplémentaire à l’apprentissage est intégralement affecté
 | Fraction " Hors Quota" | 619 |
 | Couverture des concours financiers | 157 |
 | Etablissements Hors quota | 432,5 |
-| + conventions cadre actions promotion | 16,5 |
+| conventions cadre actions promotion | 16,5 |
 | Frais de collecte et de gestion | 13 |
 | Contribution supplémentaire à l'apprentissage | 267 |
 | › Versements affectés | 239 |

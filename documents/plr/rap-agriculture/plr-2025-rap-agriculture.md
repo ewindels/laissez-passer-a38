@@ -2961,9 +2961,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | FranceAgriMer | 0 | 958 | 15 | 0 | 12 | 0 |
 | + | 0 | 968 | 24 | 0 | 20 | 0 |
 | + | 0 | 952 | 15 | 15 | 0 | 0 |
-| GIP - BIO - Agence française pour le développement et la promotion de | 0 | 20 | 4 | 0 | 1 | 0 |
+| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | 0 | 20 | 4 | 0 | 1 | 0 |
 | + | 0 | 20 | 4 | 0 | 3 | 0 |
-| + l'agriculture biologique | 0 | 20 | 3 | 0 | 2 | 0 |
+| + | 0 | 20 | 3 | 0 | 2 | 0 |
 | IFCE - Institut français du cheval et de l'équitation | 0 | 577 | 10 | 0 | 8 | 0 |
 | + | 0 | 598 | 23 | 0 | 14 | 0 |
 | + | 0 | 586 | 7 | 0 | 0 | 0 |
@@ -4334,30 +4334,30 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Accompagner | 0 | 24 | 23 | 0 | 0 | 0 | 0 | 24 | 23 |
-| + l'élaboration des politiques publiques dédiées à la filière équine et contrôler leur mise en oeuvre | 0 | 71 | 68 | 2 274 | 637 | 0 | 0 | 2 345 | 705 |
-| 02- Identifier et | 0 | 351 | 334 | 0 | 0 | 0 | 0 | 351 | 334 |
-| + valoriser les activités au service de la filière | 0 | 232 | 228 | 0 | 0 | 0 | 0 | 232 | 228 |
-| 03- Développer | 0 | 712 | 687 | 0 | 0 | 0 | 0 | 712 | 687 |
-| + l'attractivité des métiers et accompagner l'adaptation de l'offre de formation | 0 | 606 | 634 | 0 | 0 | 55 | 12 | 661 | 647 |
-| 04- Organiser la | 0 | 1 384 | 1 714 | 0 | 0 | 0 | 0 | 1 384 | 1 714 |
-| + production de connaissances et de ressources pour éclairer les décisions et répondre aux défis actuels et à venir | 0 | 1 277 | 1 396 | 160 | 0 | 31 | 9 | 1 467 | 1 405 |
-| 05- Contribuer aux | 0 | 484 | 460 | 0 | 0 | 0 | 0 | 484 | 460 |
-| + politiques de soutien des sports équestres | 0 | 378 | 456 | 0 | 0 | 0 | 0 | 378 | 456 |
-| 06- Sécuriser la | 0 | 5 780 | 5 728 | 0 | 0 | 3 650 | 5 000 | 9 430 | 10 728 |
-| + traçabilité sanitaire et zootechnique des équidés, en s'adaptant/intégrant les évolutions réglementaires, scientifiques et technologiques | 0 | 5 529 | 5 221 | 0 | 0 | 227 | 883 | 5 756 | 6 105 |
-| 07- Appui aux tutelles | 0 | 473 | 450 | 0 | 0 | 0 | 0 | 473 | 450 |
-| + dans l'application de la réglementation et la réalisation des contrôles | 0 | 327 | 324 | 0 | 0 | 1 | 6 | 328 | 330 |
-| 08- Engager | 0 | 975 | 926 | 0 | 0 | 0 | 0 | 975 | 926 |
-| + l'adaptation du Cadre noir aux attentes sociétales dans le cadre de la transformation de l'IFCE | 0 | 905 | 971 | 0 | 0 | 0 | 8 | 905 | 979 |
-| 09- Renforcer | 0 | 222 | 211 | 0 | 0 | 50 | 50 | 272 | 261 |
-| + l'efficience de la gestion de l'IFCE | 0 | 245 | 265 | 0 | 0 | 7 | 33 | 251 | 297 |
-| 10- Mettre en place une | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 2 |
-| + stratégie RH garantissant le maintien des compétences, l'accompagnement des agents au changement et l'amélioration de leurs conditions de travail | 0 | 5 | 2 | 0 | 0 | 0 | 0 | 5 | 2 |
-| 11- Coordonner les | 0 | 41 | 39 | 0 | 0 | 0 | 0 | 41 | 39 |
-| + actions de promotion de la filière équine française à l'international | 0 | 20 | 125 | 0 | 0 | 0 | 0 | 20 | 125 |
-| 12- Valoriser le | 0 | 192 | 182 | 0 | 0 | 0 | 0 | 192 | 182 |
-| + patrimoine équestre français / conserver et vitaliser les patrimoines et les savoir-faire équestres français | 0 | 175 | 164 | 0 | 0 | 0 | 0 | 175 | 164 |
+| 01- Accompagner l'élaboration des politiques publiques dédiées à la filière équine et contrôler leur mise en oeuvre | 0 | 24 | 23 | 0 | 0 | 0 | 0 | 24 | 23 |
+| + | 0 | 71 | 68 | 2 274 | 637 | 0 | 0 | 2 345 | 705 |
+| 02- Identifier et valoriser les activités au service de la filière | 0 | 351 | 334 | 0 | 0 | 0 | 0 | 351 | 334 |
+| + | 0 | 232 | 228 | 0 | 0 | 0 | 0 | 232 | 228 |
+| 03- Développer l'attractivité des métiers et accompagner l'adaptation de l'offre de formation | 0 | 712 | 687 | 0 | 0 | 0 | 0 | 712 | 687 |
+| + | 0 | 606 | 634 | 0 | 0 | 55 | 12 | 661 | 647 |
+| 04- Organiser la production de connaissances et de ressources pour éclairer les décisions et répondre aux défis actuels et à venir | 0 | 1 384 | 1 714 | 0 | 0 | 0 | 0 | 1 384 | 1 714 |
+| + | 0 | 1 277 | 1 396 | 160 | 0 | 31 | 9 | 1 467 | 1 405 |
+| 05- Contribuer aux politiques de soutien des sports équestres | 0 | 484 | 460 | 0 | 0 | 0 | 0 | 484 | 460 |
+| + | 0 | 378 | 456 | 0 | 0 | 0 | 0 | 378 | 456 |
+| 06- Sécuriser la traçabilité sanitaire et zootechnique des équidés, en s'adaptant/intégrant les évolutions réglementaires, scientifiques et technologiques | 0 | 5 780 | 5 728 | 0 | 0 | 3 650 | 5 000 | 9 430 | 10 728 |
+| + | 0 | 5 529 | 5 221 | 0 | 0 | 227 | 883 | 5 756 | 6 105 |
+| 07- Appui aux tutelles dans l'application de la réglementation et la réalisation des contrôles | 0 | 473 | 450 | 0 | 0 | 0 | 0 | 473 | 450 |
+| + | 0 | 327 | 324 | 0 | 0 | 1 | 6 | 328 | 330 |
+| 08- Engager l'adaptation du Cadre noir aux attentes sociétales dans le cadre de la transformation de l'IFCE | 0 | 975 | 926 | 0 | 0 | 0 | 0 | 975 | 926 |
+| + | 0 | 905 | 971 | 0 | 0 | 0 | 8 | 905 | 979 |
+| 09- Renforcer l'efficience de la gestion de l'IFCE | 0 | 222 | 211 | 0 | 0 | 50 | 50 | 272 | 261 |
+| + | 0 | 245 | 265 | 0 | 0 | 7 | 33 | 251 | 297 |
+| 10- Mettre en place une stratégie RH garantissant le maintien des compétences, l'accompagnement des agents au changement et l'amélioration de leurs conditions de travail | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 2 | 2 |
+| + | 0 | 5 | 2 | 0 | 0 | 0 | 0 | 5 | 2 |
+| 11- Coordonner les actions de promotion de la filière équine française à l'international | 0 | 41 | 39 | 0 | 0 | 0 | 0 | 41 | 39 |
+| + | 0 | 20 | 125 | 0 | 0 | 0 | 0 | 20 | 125 |
+| 12- Valoriser le patrimoine équestre français / conserver et vitaliser les patrimoines et les savoir-faire équestres français | 0 | 192 | 182 | 0 | 0 | 0 | 0 | 192 | 182 |
+| + | 0 | 175 | 164 | 0 | 0 | 0 | 0 | 175 | 164 |
 | 13- Achat et entretien des chevaux | 0 | 1 245 | 1 183 | 0 | 0 | 450 | 450 | 1 695 | 1 633 |
 | + | 0 | 1 271 | 1 255 | 0 | 0 | 449 | 449 | 1 719 | 1 704 |
 | 14- Immobilier | 0 | 2 987 | 2 790 | 0 | 0 | 5 481 | 6 491 | 8 468 | 9 281 |
@@ -4829,7 +4829,7 @@ DEPENSES PAR DESTINATION
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 Ressources | 3 645 | 107 | 114 | 0 | 0 | 0 | 0 | 3 751 | 3 759 |
-| + humaines | 3 499 | 101 | 120 | 0 | 0 | 0 | 0 | 3 600 | 3 619 |
+| humaines | 3 499 | 101 | 120 | 0 | 0 | 0 | 0 | 3 600 | 3 619 |
 | 02 Dépenses immobilières | 0 | 395 | 395 | 0 | 0 | 0 | 0 | 395 | 395 |
 | + | 0 | 401 | 302 | 0 | 0 | 0 | 0 | 401 | 302 |
 | 03 Moyens généraux | 0 | 869 | 979 | 0 | 0 | 185 | 185 | 1 054 | 1 164 |
@@ -7175,9 +7175,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de | 0 | 1 340 | 111 | 0 | 21 | 0 |
+| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | 0 | 1 340 | 111 | 0 | 21 | 0 |
 | + | 0 | 1 327 | 120 | 0 | 24 | 0 |
-| + l'environnement et du travail | 0 | 1 326 | 122 | 0 | 23 | 0 |
+| + | 0 | 1 326 | 122 | 0 | 23 | 0 |
 | Total | 0 | 1 340 | 111 | 0 | 21 | 0 |
 | + | 0 | 1 327 | 120 | 0 | 24 | 0 |
 | + | 0 | 1 326 | 122 | 0 | 23 | 0 |

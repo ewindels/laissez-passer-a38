@@ -1569,10 +1569,10 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 | › | Impôts, taxes et versements assimilés |  |  | 16 607 568 | 16 071 161 |
 | ›› I | Salaires et traitements |  |  | 16 171 117 | 15 415 225 |
 | › | Charges sociales |  |  | 7 530 611 | 7 030 180 |
-| + O | sur programmes |  |  | 135 116 884 | 128 179 878 |
-| + | sur immobilisations |  |  | 3 241 188 | 3 080 990 |
+| › O | sur programmes |  |  | 135 116 884 | 128 179 878 |
+| › | sur immobilisations |  |  | 3 241 188 | 3 080 990 |
 | › | Dotations d'exploitation sur actif circulant |  |  | - | 2 064 817 |
-| + N | pour risques et charges |  |  | 519 575 | 2 111 941 |
+| › N | pour risques et charges |  |  | 519 575 | 2 111 941 |
 | › | Cotisations GEIE |  |  | 65 621 117 | 62 509 753 |
 | › | Autres charges de gestion courante |  |  | 9 247 699 | 9 325 011 |
 |  | TOTAL DES CHARGES D'EXPLOITATION |  |  | 434 546 927 | 415 816 314 |

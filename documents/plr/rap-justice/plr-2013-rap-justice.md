@@ -4582,13 +4582,13 @@ Un dégel partiel des crédits mis en réserve a été décidé en fin de gestio
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2013 | 917,1 | 1 225,3 |
-| + mise en réserve de précaution initiale | -55,4 | -73,9 |
+| mise en réserve de précaution initiale | -55,4 | -73,9 |
 | Crédits disponibles en début de gestion | 861,7 | 1 151,4 |
-| + mise en réserve complémentaire | -49,2 | -49,2 |
-| + mise en réserve sur les reports | -3,1 | -3,1 |
-| + report des crédits hors AENE | 4,9 | 5,5 |
+| mise en réserve complémentaire | -49,2 | -49,2 |
+| mise en réserve sur les reports | -3,1 | -3,1 |
+| report des crédits hors AENE | 4,9 | 5,5 |
 | report des crédits hors AENE | 834,5 |  |
-| + report des FDC et ADP | 0,4 | 0,4 |
+| report des FDC et ADP | 0,4 | 0,4 |
 | FDC et ADP | 0,6 | 0,6 |
 | Dégel partiel de la réserve | 73,5 | 75,3 |
 | Dégel complémentaire de la réserve | 33,8 | 50,6 |
@@ -7012,10 +7012,10 @@ Les dépenses de fonctionnement courant s’élèvent à 225 368 269 € en AE e
 |  | AE | CP |
 | --- | --- | --- |
 | secteur public (SP) | 50 113 935 | 44 055 011 |
-| + secteur associatif habilité | 170 409 975 | 165 218 511 |
-| + immobilier | 862 612 | 858 288 |
+| secteur associatif habilité | 170 409 975 | 165 218 511 |
+| immobilier | 862 612 | 858 288 |
 | Action 1 Titre 3 | 221 386 522 | 210 131 810 |
-| + secteur public qui devrait être rattaché à l'action 5 | 3 981 748 | 3 981 748 |
+| secteur public qui devrait être rattaché à l'action 5 | 3 981 748 | 3 981 748 |
 | Total action 1 titre 3 | 225 368 269 | 214 113 558 |
 <!-- /tableau -->
 

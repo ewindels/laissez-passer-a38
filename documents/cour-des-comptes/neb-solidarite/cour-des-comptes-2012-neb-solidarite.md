@@ -875,13 +875,13 @@ Exécution comparée au budget triennal 2011-2013 (en Md€)
 |  | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP |
 | --- | --- | --- | --- | --- |
 | LPFP 2011-2013 | 12,52 | 12,52 | 12,95 | 12,95 |
-| + hors CAS Pensions | 12,25 | 12,25 | 12,67 | 12,67 |
+| hors CAS Pensions | 12,25 | 12,25 | 12,67 | 12,67 |
 | LFI | 12,37 | 12,37 | 12,73 | 12,69 |
-| + hors CAS Pensions | 12,17 | 12,17 | 12,53 | 12,49 |
+| hors CAS Pensions | 12,17 | 12,17 | 12,53 | 12,49 |
 | Exécution | 12,34 | 12,35 | 12,81 | 12,78 |
-| + hors CAS Pensions | 12,15 | 12,16 | 12,62 | 12,59 |
+| hors CAS Pensions | 12,15 | 12,16 | 12,62 | 12,59 |
 | Ecart exécution/LPFP | - 0,18 | - 0,17 | - 0,14 | - 0,17 |
-| + hors CAS Pensions | - 0,10 | - 0,09 | - 0,05 | -0,08 |
+| hors CAS Pensions | - 0,10 | - 0,09 | - 0,05 | -0,08 |
 <!-- /tableau -->
 
 Source : Cour des comptes

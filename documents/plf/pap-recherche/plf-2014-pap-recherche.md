@@ -11666,12 +11666,12 @@ Avertissement : Les dépenses 2013 présentées par destination n’incluent pas
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | (A1) RST sur les ressources, les milieux et leur biodiversité | 32 374 | 17 974 |  | 1 027 | 51 375 |
-| + (A2) RST sur les systèmes de production et de transformation associés | 39 686 | 19 780 |  | 1 261 | 60 727 |
-| + (A3) RST sur les systèmes socio-économiques associés | 8 457 | 5 091 |  | 270 | 13 818 |
-| + (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 779 | 3 085 |  | 184 | 9 048 |
+| (A2) RST sur les systèmes de production et de transformation associés | 39 686 | 19 780 |  | 1 261 | 60 727 |
+| (A3) RST sur les systèmes socio-économiques associés | 8 457 | 5 091 |  | 270 | 13 818 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 779 | 3 085 |  | 184 | 9 048 |
 | (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 18 164 | 10 592 |  | 578 | 29 334 |
-| + (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 5 978 | 2 293 |  | 190 | 8 461 |
-| + (A8) Moyens généraux et d’appui à la recherche | 21 019 | 11 782 |  | 2 310 | 35 111 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 5 978 | 2 293 |  | 190 | 8 461 |
+| (A8) Moyens généraux et d’appui à la recherche | 21 019 | 11 782 |  | 2 310 | 35 111 |
 | Total | 131 457 | 70 597 |  | 5 820 | 207 874 |
 <!-- /tableau -->
 
@@ -15588,14 +15588,14 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 | opérateur / programme chef de file | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
-| ADEME - Agence de |  | 955 | 228 | 2 |  | 952 | 287 | 23 |  | 937 | 284 | 23 |
-| + l’environnement et de la maîtrise de l’énergie / 181 Prévention des risques |  | 942 | 233 | 2 |  | 957 | 284 | 23 |  | 945 | 284 | 23 |
-| ANSéS - Agence nationale de |  | 1 279 | 56 |  |  | 1 262 | 70 |  |  | 1 255 | 70 |  |
-| + sécurité sanitaire, de l’alimentation, de l’environnement et du travail / |  |  |  |  |  |  |  |  |  | 1 279 |  |  |
+| ADEME - Agence de l’environnement et de la maîtrise de l’énergie / 181 Prévention des risques |  | 955 | 228 | 2 |  | 952 | 287 | 23 |  | 937 | 284 | 23 |
+| + |  | 942 | 233 | 2 |  | 957 | 284 | 23 |  | 945 | 284 | 23 |
+| ANSéS - Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail / |  | 1 279 | 56 |  |  | 1 262 | 70 |  |  | 1 255 | 70 |  |
+| + |  |  |  |  |  |  |  |  |  | 1 279 |  |  |
 | 206 Sécurité et qualité sanitaires de l’alimentation |  |  |  |  |  |  |  |  |  |  |  |  |
 | CEA - Commissariat à l’énergie atomique et aux énergies alternatives / 172 Recherches scientifiques et technologiques pluridisciplinaires |  | 11 519 | 1 984 |  |  | 11 631 | 1 706 |  |  | 11 630 | 1 706 |  |
-| INERIS - Institut national de |  | 578 | 39 | 13 |  | 572 | 88 | 13 |  | 561 | 79 | 15 |
-| + l’environnement industriel et des risques / 181 Prévention des risques |  | 578 | 39 | 13 |  | 572 | 47 | 13 |  | 566 | 73 | 15 |
+| INERIS - Institut national de l’environnement industriel et des risques / 181 Prévention des risques |  | 578 | 39 | 13 |  | 572 | 88 | 13 |  | 561 | 79 | 15 |
+| + |  | 578 | 39 | 13 |  | 572 | 47 | 13 |  | 566 | 73 | 15 |
 | Total ETP |  | 14 331 | 2 307 | 15 |  | 14 417 | 2 151 | 36 |  | 14 383 | 2 139 | 38 |
 | Total ETPT |  | 1 520 | 272 | 15 |  | 1 529 | 331 | 36 |  | 2 790 | 357 | 38 |
 <!-- /tableau -->

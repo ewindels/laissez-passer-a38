@@ -4319,14 +4319,14 @@ Ventilation des financements Politique d’aménagement de l’État en 2025
 | EPA Paris Saclay | 13 000 000 | 11 000 000 |
 | EPA Sénart | 173 900 | 86 950 |
 | Grand Paris Aménagement | 3 838 500 | 4 241 565 |
-| + sous-total IDF | 20 961 068 | 20 897 194 |
+| sous-total IDF | 20 961 068 | 20 897 194 |
 | EPA Alzette Belval | 604 286 | 604 286 |
 | EPA Bordeaux Euratlantique | 3 281 250 | 3 281 250 |
 | EPA Euroméditerranée | 5 709 714 | 5 709 714 |
 | EPA Plaine du Var - NiceEcovallée | 1 453 000 | 1 453 000 |
 | EPA Saint-Étienne | 6 670 000 | 6 670 000 |
 | EPRD Mayotte | 3 000 000 | 3 000 000 |
-| + sous-total hors IDF | 20 718 250 | 20 718 250 |
+| sous-total hors IDF | 20 718 250 | 20 718 250 |
 | Soutien aux PPA | 8 012 234 | 8 599 999 |
 | PPA Argenteuil | 0 | 1 195 102 |
 | PPA Cahors | 30 000 | 208 070 |
@@ -4356,7 +4356,7 @@ Ventilation des financements Politique d’aménagement de l’État en 2025
 | JO Étude impact urbanisme - IPR et Études 2030 | 100 000 | 100 000 |
 | QPV -10 quartiers prioritaires de la politique de la ville | 500 000 | 500 000 |
 | Quartiers de gare du Grand Paris Express | 10 000 000 | 6 260 136 |
-| + sous-total autres mesures | 11 195 124 | 7 647 883 |
+| sous-total autres mesures | 11 195 124 | 7 647 883 |
 <!-- /tableau -->
 
 <!-- p. 133 -->

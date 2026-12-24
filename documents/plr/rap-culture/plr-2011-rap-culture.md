@@ -4753,10 +4753,10 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |
-| › 01 | Soutien à la création, à la |  | 291 652 948 | 6 732 000 | 364 051 770 | 662 436 718 | 662 436 718 |
-| + | production et à la diffusion du spectacle vivant | 8 973 596 | 282 438 524 | 5 421 279 | 358 209 066 |  | 655 042 465 |
-| ›› 02 | Soutien à la création, à la |  | 16 578 688 | 5 557 000 | 37 920 500 | 60 056 188 | 60 406 188 |
-| + | production et à la diffusion des arts plastiques | 32 078 021 | 17 672 167 | 3 963 363 | 41 592 040 |  | 95 305 591 |
+| › 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant |  | 291 652 948 | 6 732 000 | 364 051 770 | 662 436 718 | 662 436 718 |
+| + |  | 8 973 596 | 282 438 524 | 5 421 279 | 358 209 066 |  | 655 042 465 |
+| ›› 02 | Soutien à la création, à la production et à la diffusion des arts plastiques |  | 16 578 688 | 5 557 000 | 37 920 500 | 60 056 188 | 60 406 188 |
+| + |  | 32 078 021 | 17 672 167 | 3 963 363 | 41 592 040 |  | 95 305 591 |
 | ›› 03 | Soutien à la création, à la |  |  |  |  |  |  |
 | › | production, à la diffusion et à la valorisation du livre et de la lecture | 17 739 247 | 6 783 849 |  | 5 522 701 |  | 30 045 797 |
 | ›› 04 | Économie des professions et des |  |  |  |  |  |  |
@@ -4774,10 +4774,10 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |
-| › 01 | Soutien à la création, à la |  | 291 652 948 | 5 580 000 | 369 258 606 | 666 491 554 | 666 491 554 |
-| + | production et à la diffusion du spectacle vivant | 8 973 596 | 283 640 277 | 5 827 948 | 362 519 029 |  | 660 960 850 |
-| ›› 02 | Soutien à la création, à la |  | 16 578 688 | 5 317 000 | 35 169 664 | 57 065 352 | 57 415 352 |
-| + | production et à la diffusion des arts plastiques | 32 078 021 | 17 556 504 | 5 370 551 | 39 574 594 |  | 94 579 670 |
+| › 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant |  | 291 652 948 | 5 580 000 | 369 258 606 | 666 491 554 | 666 491 554 |
+| + |  | 8 973 596 | 283 640 277 | 5 827 948 | 362 519 029 |  | 660 960 850 |
+| ›› 02 | Soutien à la création, à la production et à la diffusion des arts plastiques |  | 16 578 688 | 5 317 000 | 35 169 664 | 57 065 352 | 57 415 352 |
+| + |  | 32 078 021 | 17 556 504 | 5 370 551 | 39 574 594 |  | 94 579 670 |
 | ›› 03 | Soutien à la création, à la |  |  |  |  |  |  |
 | › | production, à la diffusion et à la valorisation du livre et de la lecture | 17 739 247 | 6 790 975 |  | 5 589 078 |  | 30 119 300 |
 | ›› 04 | Économie des professions et des |  |  |  |  |  |  |
@@ -9021,7 +9021,7 @@ Les crédits transférés aux collectivités se répartissent comme suit entre c
 | Enseignement supérieur et |  |  |  |  |  |  |  |  |  |  |  |  |
 | insertion professionnelle spectacle vivant fonctionnement cat. 64 | 5,10 | 5,10 | 4,47 | 4,47 | 18,38 | 18,38 | 24,40 | 19,66 | 23,48 | 23,48 | 28,86 | 24,12 |
 | + | 5,10 | 5,10 | 4,47 | 4,47 | 17,92 | 17,92 | 19,20 | 19,20 | 23,02 | 23,02 | 23,66 | 23,66 |
-| + investissement cat. 64 | - | - | - | - | 0,46 | 0,46 | 5,20 | 0,46 | 0,46 | 0,46 | 5,20 | 0,46 |
+| investissement cat. 64 | - | - | - | - | 0,46 | 0,46 | 5,20 | 0,46 | 0,46 | 0,46 | 5,20 | 0,46 |
 | Enseignement supérieur et |  |  |  |  |  |  |  |  |  |  |  |  |
 | insertion professionnelle arts plastiques fonctionnement | 0,15 | 0,15 | 0,07 | 0,07 | 18,88 | 17,75 | 19,20 | 15,65 | 19,03 | 17,90 | 19,27 | 15,72 |
 | + | 0,15 | 0,15 | 0,07 | 0,07 | 16,50 | 16,50 | 15,27 | 15,27 | 16,65 | 16,65 | 15,34 | 15,34 |

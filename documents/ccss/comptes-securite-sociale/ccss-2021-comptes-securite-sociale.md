@@ -3538,15 +3538,15 @@ Tableau 1 ● Évolution des prestations de soins de ville
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 83 143 | 87 138 | 4,8% | 97 481 | 11,9% | 100,0% | 11,9 |
 | Honoraires médicaux et dentaires | 22 905 | 21 806 | -4,8% | 24 694 | 13,2% | 25,3% | 3,4 |
-| + dt Généralistes | 5 729 | 5 418 | -5,4% | 5 804 | 7,1% | 6,0% | 0,4 |
-| + dt Spécialistes | 11 775 | 11 074 | -6,0% | 12 599 | 13,8% | 12,9% | 1,8 |
-| + dt Sages-femmes | 339 | 359 | 5,9% | 411 | 14,7% | 0,4% | 0,1 |
+| dt Généralistes | 5 729 | 5 418 | -5,4% | 5 804 | 7,1% | 6,0% | 0,4 |
+| dt Spécialistes | 11 775 | 11 074 | -6,0% | 12 599 | 13,8% | 12,9% | 1,8 |
+| dt Sages-femmes | 339 | 359 | 5,9% | 411 | 14,7% | 0,4% | 0,1 |
 | dt Dentistes | 3 640 | 3 378 | -7,2% | 4 132 | 22,3% | 4,2% | 0,9 |
-| + dt Rémunérations forfaitaires | 1 423 | 1 577 | 10,9% | 1 748 | 10,8% | 1,8% | 0,2 |
+| dt Rémunérations forfaitaires | 1 423 | 1 577 | 10,9% | 1 748 | 10,8% | 1,8% | 0,2 |
 | Honoraires paramédicaux | 11 802 | 11 866 | 0,5% | 13 430 | 13,2% | 13,8% | 1,8 |
-| + dt Infirmiers | 7 079 | 7 675 | 8,4% | 8 306 | 8,2% | 8,5% | 0,7 |
-| + dt Kinésithérapeutes | 3 857 | 3 425 | -11,2% | 4 174 | 21,9% | 4,3% | 0,9 |
-| + dt Orthophonistes | 736 | 635 | -13,8% | 781 | 23,1% | 0,8% | 0,2 |
+| dt Infirmiers | 7 079 | 7 675 | 8,4% | 8 306 | 8,2% | 8,5% | 0,7 |
+| dt Kinésithérapeutes | 3 857 | 3 425 | -11,2% | 4 174 | 21,9% | 4,3% | 0,9 |
+| dt Orthophonistes | 736 | 635 | -13,8% | 781 | 23,1% | 0,8% | 0,2 |
 | dt Orthoptistes | 130 | 131 | 0,7% | 166 | 26,8% | 0,2% | 0,0 |
 | Laboratoires | 3 281 | 4 957 | 51,1% | 6 676 | 34,7% | 6,8% | 2,4 |
 | Transports de malades | 4 240 | 3 874 | -8,6% | 4 693 | 21,1% | 4,8% | 1,0 |
@@ -3569,15 +3569,15 @@ Tableau 2 ● Évolution des prestations de soins de ville (taux de croissance a
 | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 83 143 | 97 481 | 8,3% | 90 422 | 4,3% | 2,9% |
 | Honoraires médicaux et dentaires | 22 905 | 24 694 | 3,8% | 24 575 | 3,6% | 3,3% |
-| + dt Généralistes | 5 729 | 5 804 | 0,7% | 5 713 | -0,1% | -0,8% |
-| + dt Spécialistes | 11 775 | 12 599 | 3,4% | 12 571 | 3,3% | 3,4% |
-| + dt Sages-femmes | 339 | 411 | 10,2% | 411 | 10,2% | 8,4% |
+| dt Généralistes | 5 729 | 5 804 | 0,7% | 5 713 | -0,1% | -0,8% |
+| dt Spécialistes | 11 775 | 12 599 | 3,4% | 12 571 | 3,3% | 3,4% |
+| dt Sages-femmes | 339 | 411 | 10,2% | 411 | 10,2% | 8,4% |
 | dt Dentistes | 3 640 | 4 132 | 6,5% | 4 132 | 6,5% | 2,7% |
-| + dt Rémunérations forfaitaires | 1 423 | 1 748 | 10,8% | 1 748 | 10,8% | n.s |
+| dt Rémunérations forfaitaires | 1 423 | 1 748 | 10,8% | 1 748 | 10,8% | n.s |
 | Honoraires paramédicaux | 11 802 | 13 430 | 6,7% | 13 095 | 5,3% | 4,2% |
-| + dt Infirmiers | 7 079 | 8 306 | 8,3% | 7 972 | 6,1% | 4,5% |
-| + dt Kinésithérapeutes | 3 857 | 4 174 | 4,0% | 4 174 | 4,0% | 3,3% |
-| + dt Orthophonistes | 736 | 781 | 3,0% | 781 | 3,0% | 4,0% |
+| dt Infirmiers | 7 079 | 8 306 | 8,3% | 7 972 | 6,1% | 4,5% |
+| dt Kinésithérapeutes | 3 857 | 4 174 | 4,0% | 4 174 | 4,0% | 3,3% |
+| dt Orthophonistes | 736 | 781 | 3,0% | 781 | 3,0% | 4,0% |
 | dt Orthoptistes | 130 | 166 | 13,0% | 166 | 13,0% | 16,4% |
 | Laboratoires | 3 281 | 6 676 | 42,7% | 3 433 | 2,3% | 1,3% |
 | Transports de malades | 4 240 | 4 693 | 5,2% | 4 693 | 5,2% | 4,0% * |

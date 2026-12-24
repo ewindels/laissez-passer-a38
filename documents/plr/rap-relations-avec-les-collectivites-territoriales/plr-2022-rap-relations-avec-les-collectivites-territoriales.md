@@ -2429,10 +2429,10 @@ INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés d
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2020 réalisation | 2021 réalisation | 2022 prévision PAP 2022 | 2022 prévision actualisée | 2022 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communautés |  |  |  | 0,37 |  |  |  |  |
-| + d’agglomération | % | so | Augmentation |  | 0,38 | 0,39 | 0,39 | 0,39 |
-| Communautés |  |  |  |  | 0,39 |  |  |  |
-| + de communes à | % | so | Augmentation | 0,38 |  | 0,4 | 0,39 | 0,39 |
+| Communautés d’agglomération | % |  |  | 0,37 |  |  |  |  |
+| + |  | so | Augmentation |  | 0,38 | 0,39 | 0,39 | 0,39 |
+| Communautés de communes à | % |  |  |  | 0,39 |  |  |  |
+| + |  | so | Augmentation | 0,38 |  | 0,4 | 0,39 | 0,39 |
 | FPU |  |  |  |  |  |  |  |  |
 | Communautés de communes à fiscalité additionnelle | % | so | Augmentation | 0,35 | 0,35 | 0,35 | 0,35 | 0,35 |
 | Communautés urbaines et métropoles | % | so | Augmentation | 0,465 | 0,465 | 0,47 | 0,46 | 0,46 |

@@ -4352,16 +4352,16 @@ TRANSFERTS EN CRÉDITS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  | \+1 086 379 | \+304 113 | \+1 390 492 | \+4 599 209 | \+5 267 309 | \+5 989 701 | \+6 657 801 |
 | MAD SPP MGMSIC | 161 ► |  |  |  | \+105 927 | \+105 927 | \+105 927 | \+105 927 |
-| + transfert du parc automobile des SGAMI | 176 ► |  |  |  | \+1 350 000 | \+1 350 000 | \+1 350 000 | \+1 350 000 |
+| transfert du parc automobile des SGAMI | 176 ► |  |  |  | \+1 350 000 | \+1 350 000 | \+1 350 000 | \+1 350 000 |
 | Dépenses de formation & apprentis des SGAMI | 176 ► |  |  |  | \+310 000 | \+310 000 | \+310 000 | \+310 000 |
 | Gestion des plateformes informatiques de la DRCPN par la DNUM | 176 ► | \+167 306 | \+78 923 | \+246 229 | \+376 000 | \+376 000 | \+622 229 | \+622 229 |
 | Dépenses sociales des SGAMI (Changement de résidence, allocation handicapé) | 176 ► |  |  |  | \+95 035 | \+95 035 | \+95 035 | \+95 035 |
-| + transfert HT2 PLF 2021 DNUM | 354 ► |  |  |  | \+180 319 | \+180 319 | \+180 319 | \+180 319 |
-| + budget de fonctionnement de la mission de l'histoire préfectorale | 354 ► |  |  |  | \+27 000 | \+27 000 | \+27 000 | \+27 000 |
-| + transfert HT2 PLF 2021 DNUM2 | 354 ► |  |  |  | \+1 000 000 | \+1 000 000 | \+1 000 000 | \+1 000 000 |
+| transfert HT2 PLF 2021 DNUM | 354 ► |  |  |  | \+180 319 | \+180 319 | \+180 319 | \+180 319 |
+| budget de fonctionnement de la mission de l'histoire préfectorale | 354 ► |  |  |  | \+27 000 | \+27 000 | \+27 000 | \+27 000 |
+| transfert HT2 PLF 2021 DNUM2 | 354 ► |  |  |  | \+1 000 000 | \+1 000 000 | \+1 000 000 | \+1 000 000 |
 | Transfert des moyens du médiateur du crédit. | 232 ► | \+60 000 |  | \+60 000 | \+40 000 | \+40 000 | \+100 000 | \+100 000 |
 | Création du service à compétence nationale assurance automobile | 176 ► | \+344 819 | \+161 863 | \+506 682 | \+22 428 | \+22 428 | \+529 110 | \+529 110 |
-| + transfert HT2 PLF 2021 DNUM | 176 ► |  |  |  |  | \+668 100 |  | \+668 100 |
+| transfert HT2 PLF 2021 DNUM | 176 ► |  |  |  |  | \+668 100 |  | \+668 100 |
 | Deuxième vague de transfert SGAMI (Financement de l'enveloppe vacataire en gestion) | 176 ► | \+290 000 |  | \+290 000 |  |  | \+290 000 | \+290 000 |
 | Transfert vers le P216 des crédits T2 (MS et PAE) d’un ADL « métier » de la RPUE porté par le P305 | 305 ► | \+73 000 |  | \+73 000 | \+2 500 | \+2 500 | \+75 500 | \+75 500 |
 | Transfert au titre du rattachement de la MIVILUDES auprès du SG-CIPDR | 129 ► | \+151 254 | \+63 327 | \+214 581 | \+90 000 | \+90 000 | \+304 581 | \+304 581 |

@@ -10254,11 +10254,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Budget initial 2018 Compte de résultat 2018 (1) |  |  |  |  |  |  |  |  |
 | (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 6 279 |  | 1 710 |  |  |  |  | 7 989 |
 | + | 5 844 |  | 1 523 |  |  | 42 |  | 7 409 |
-| + (A14) Moyens généraux et d'appui à la recherche | 28 619 |  | 17 731 |  |  | 8 872 |  | 55 222 |
+| (A14) Moyens généraux et d'appui à la recherche | 28 619 |  | 17 731 |  |  | 8 872 |  | 55 222 |
 | + | 29 180 |  | 16 148 |  |  | 5 676 |  | 51 004 |
 | (A17) RST dans le domaine de l'énergie | 3 947 |  | 1 303 |  |  | 107 |  | 5 357 |
 | + | 3 896 |  | 1 271 |  |  | 76 |  | 5 243 |
-| + (A18) RST dans le domaine de l'environnement | 74 161 |  | 29 596 |  |  | 1 492 |  | 105 249 |
+| (A18) RST dans le domaine de l'environnement | 74 161 |  | 29 596 |  |  | 1 492 |  | 105 249 |
 | + | 73 850 |  | 27 022 |  |  | 1 060 |  | 101 932 |
 | (A19) RST en sciences humaines et sciences sociales | 15 750 |  | 6 776 |  |  | 159 |  | 22 685 |
 | + | 16 071 |  | 5 870 |  |  | 109 |  | 22 050 |
@@ -13262,12 +13262,12 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | itre 3 – Dépenses de fonctionnement | 544 127 894 | 569 774 926 | 553 975 493 | 544 127 894 | 569 774 926 | 553 975 493 |
-| + ubventions pour charges de service public | 544 127 894 | 569 774 926 | 553 975 493 | 544 127 894 | 569 774 926 | 553 975 493 |
-| + itre 6 – Dépenses d’intervention | 909 310 105 | 1 048 328 827 | 1 043 689 086 | 909 310 105 | 1 048 328 827 | 1 043 689 086 |
-| + ransferts aux autres collectivités | 909 310 105 | 1 048 328 827 | 1 043 689 086 | 909 310 105 | 1 048 328 827 | 1 043 689 086 |
+| ubventions pour charges de service public | 544 127 894 | 569 774 926 | 553 975 493 | 544 127 894 | 569 774 926 | 553 975 493 |
+| itre 6 – Dépenses d’intervention | 909 310 105 | 1 048 328 827 | 1 043 689 086 | 909 310 105 | 1 048 328 827 | 1 043 689 086 |
+| ransferts aux autres collectivités | 909 310 105 | 1 048 328 827 | 1 043 689 086 | 909 310 105 | 1 048 328 827 | 1 043 689 086 |
 | Total hors FDC et ADP uvertures et annulations : titre 2 (*) |  | 1 618 103 753 |  |  | 1 618 103 753 |  |
 | uvertures et annulations : autres titres (*) |  | -20 439 174 |  |  | -20 439 174 |  |
-| + otal (*) | 1 453 437 999 | 1 597 664 579 | 1 597 664 579 | 1 453 437 999 | 1 597 664 579 | 1 597 664 579 |
+| otal (*) | 1 453 437 999 | 1 597 664 579 | 1 597 664 579 | 1 453 437 999 | 1 597 664 579 | 1 597 664 579 |
 <!-- /tableau -->
 
 (*) y.c. FDC et ADP

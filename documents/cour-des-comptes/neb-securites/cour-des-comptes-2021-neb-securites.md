@@ -560,12 +560,12 @@ Tableau n° 7 : Structure de la variation des dépenses de personnel (hors CAS- 
 | En M€ | P152 | P176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
 | Exécution 2020 hors CAS- Pensions | 4 251 | 6 632,0 | 130,89 | 11 031,9 |
-| \+/- Impact des mesures de transfert et |  | -0,1 |  | 0,28 |
-| + de périmètre | 0,3 |  | 0,06 |  |
+| \+/- Impact des mesures de transfert et de périmètre |  | -0,1 |  | 0,28 |
+| + | 0,3 |  | 0,06 |  |
 | - Débasage de dépenses atypiques | -69,5 | -45,4 | -5,75 | -120,64 |
 | - GVT négatif | -68,5 | -49,5 | -0,87 | -118,82 |
-| \+/- Impact du schéma d’emplois 2020 |  | 43,9 |  | 76 |
-| + (effet année pleine) | 30,9 |  | 1,21 |  |
+| \+/- Impact du schéma d’emplois 2020 (effet année pleine) |  | 43,9 |  | 76 |
+| + | 30,9 |  | 1,21 |  |
 | \+/- Impact 2021 du schéma d’emplois |  | 2,9 |  | -4 |
 | 2021 | -6,8 |  | -0,17 |  |
 | \+ Mesures générales | 2,8 | 9,1 | 0,11 | 12,07 |

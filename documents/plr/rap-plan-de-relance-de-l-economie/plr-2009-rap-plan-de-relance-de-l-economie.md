@@ -1924,7 +1924,7 @@ En 2009, 100 M€ en autorisations d’engagement et 50 M€ en crédits de paie
 | Aquitaine - Auvergne Centre - Lorraine - Midi Pyrénées | - Digues réseau régional | toutes voies régionales | 1,88 | 1,30 | 1,88 | 1,41 | 1,41 | A |
 | Bourgogne-Champagne-ardenne - Lorraine | Barrages réservoirs | toutes voies régionales | 2,12 | 1,60 | 2,12 | 2,11 | 2,12 | A |
 | Bourgogne - Champagne-Ardenne - Lorraine | Tunnels |  | 1,55 | 1,20 | 1,55 | 1,03 | 1,08 | A |
-| + sous-total sécurité |  |  | 20,99 | 13,47 | 17,07 | 14,97 | 14,31 |  |
+| sous-total sécurité |  |  | 20,99 | 13,47 | 17,07 | 14,97 | 14,31 |  |
 | Ile de France | Reconstruction du barrage de Chatou | Seine Aval | 13,29 | 5,47 | 13,29 | 13,29 | 4,57 | A |
 | Picardie - Ile de France | Reconstruction des barrages de l'Oise | Oise | 13,50 | 6,26 | 13,50 | 13,50 | 5,50 | A |
 | Haute-Normandie | Construction de passes à poissons sur la Seine ( Notre-dame de la garenne) | Seine Aval | 1,45 | 0,60 | 1,45 | 1,45 | 0,62 | A |
@@ -1935,9 +1935,9 @@ En 2009, 100 M€ en autorisations d’engagement et 50 M€ en crédits de paie
 | Alsace - Aquitaine - Bourgogne - Champagne-Ardenne - Franche-Comté - Haute-Normandie - Ile de France - Lorraine - Midi-Pyrénées - Nord-Pas de Calais - Picardie | Etudes sur le réseau, travaux préparatoires au PPP barrages et hydro-électrique, diagnostics bâtiments | toutes voies | 2,81 | 2,50 | 2,75 | 2,03 | 2,10 | A/R |
 | Sous-total Interventions sur le réseau magistral |  |  | 65,44 | 28,83 | 64,05 | 51,90 | 27,98 |  |
 | Alsace - Aquitaine - Auvergne - Bourgogne - Languedoc-Roussillon - Midi-Pyrénées | Restauration et Modernisation des méthodes d'exploitation | toutes voies régionales | 3,15 | 2,00 | 3,05 | 2,86 | 1,75 | A/R |
-| + national | Instrumentation du réseau (gestion hydraulique) | toutes voies rivières | 0,94 | 0,45 | 0,80 | 0,58 | 0,63 | A |
-| + national | Systèmes d'information (Matériel et investissements licences, SIG) |  | 2,22 | 1,25 | 1,33 | 1,30 | 1,22 | A/R |
-| + national | Engins d'exploitation (pontons, véhicules …) | toutes voies | 7,25 | 4,00 | 6,03 | 5,45 | 4,11 | A/R |
+| national | Instrumentation du réseau (gestion hydraulique) | toutes voies rivières | 0,94 | 0,45 | 0,80 | 0,58 | 0,63 | A |
+| national | Systèmes d'information (Matériel et investissements licences, SIG) |  | 2,22 | 1,25 | 1,33 | 1,30 | 1,22 | A/R |
+| national | Engins d'exploitation (pontons, véhicules …) | toutes voies | 7,25 | 4,00 | 6,03 | 5,45 | 4,11 | A/R |
 | Sous-total Interventions sur le réseau régional |  |  | 13,57 | 7,70 | 11,21 | 10,20 | 7,71 |  |
 | Total réseau existant |  |  | 100,00 | 50,00 | 92,32 | 77,07 | 50,00 |  |
 <!-- /tableau -->
@@ -4652,17 +4652,17 @@ L’exécution totale ressort ainsi à 268,3 M€ en AE et 265,6 M€ en CP.
 |  | Heures autorisées (h) | Heures facturées (h) | Engagements associés (€) |
 | --- | --- | --- | --- |
 | janv-09 | 18 435 483 | 2 187 283 | 4 932 712 € |
-| + févr-09 | 20 373 797 | 5 349 650 | 13 156 287 € |
-| + mars-09 | 31 976 025 | 4 289 436 | 11 870 170 € |
-| + avr-09 | 34 064 154 | 5 502 635 | 17 158 630 € |
+| févr-09 | 20 373 797 | 5 349 650 | 13 156 287 € |
+| mars-09 | 31 976 025 | 4 289 436 | 11 870 170 € |
+| avr-09 | 34 064 154 | 5 502 635 | 17 158 630 € |
 | mai-09 | 20 848 989 | 6 921 764 | 22 922 859 € |
-| + juin-09 | 23 687 033 | 10 973 066 | 37 619 837 € |
-| + juil-09 | 28 575 126 | 9 708 889 | 34 042 890 € |
-| + août-09 | 16 943 815 | 8 563 974 | 30 384 397 € |
+| juin-09 | 23 687 033 | 10 973 066 | 37 619 837 € |
+| juil-09 | 28 575 126 | 9 708 889 | 34 042 890 € |
+| août-09 | 16 943 815 | 8 563 974 | 30 384 397 € |
 | sept-09 | 19 821 217 | 5 886 302 | 21 011 151 € |
-| + oct-09 | 20 377 315 | 5 888 550 | 21 135 951 € |
-| + nov-09 | 11 120 983 | 7 615 515 | 27 403 869 € |
-| + déc-09 | 24 278 151 | 7 405 022 | 26 697 526 € |
+| oct-09 | 20 377 315 | 5 888 550 | 21 135 951 € |
+| nov-09 | 11 120 983 | 7 615 515 | 27 403 869 € |
+| déc-09 | 24 278 151 | 7 405 022 | 26 697 526 € |
 <!-- /tableau -->
 
 Total 270 502 088 80 292 087 268 336 279 €

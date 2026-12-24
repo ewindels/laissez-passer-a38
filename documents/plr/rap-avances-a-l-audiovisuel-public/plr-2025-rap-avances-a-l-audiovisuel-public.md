@@ -3505,10 +3505,10 @@ Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et
 |  | Unité | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Réalisation 2023 | Réalisation 2024 | Réalisation 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chiffre d’affaires |  |  |  |  |  |  |  |  |
-| › provenant des | M € | 6,51 | 5,05 | 6,38 | 7,15 | 7,36 | 7,55 |  |
-| + activités de formation |  |  |  |  |  |  |  | 7,28 |
-| › Chiffre d’affaires | M € | 23,51 | 22,21 | 25,20 | 25,73 | 25,06 | 25,54 |  |
-| + provenant des cessions de droits |  |  |  |  |  |  |  | 23,11 |
+| › provenant des activités de formation | M € | 6,51 | 5,05 | 6,38 | 7,15 | 7,36 | 7,55 |  |
+| + |  |  |  |  |  |  |  | 7,28 |
+| › Chiffre d’affaires provenant des cessions de droits | M € | 23,51 | 22,21 | 25,20 | 25,73 | 25,06 | 25,54 |  |
+| + |  |  |  |  |  |  |  | 23,11 |
 <!-- /tableau -->
 
 Mode de calcul : somme des recettes commerciales de l’INA.

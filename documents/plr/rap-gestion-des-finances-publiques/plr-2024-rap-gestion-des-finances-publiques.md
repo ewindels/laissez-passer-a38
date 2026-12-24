@@ -6788,8 +6788,8 @@ Nombre de cas d’usage menés dans le cadre du projet « valorisation des donn�
 
 | Numéro et intitulé de l'action › ou de la sous-action › PrévisionLFI2023 › Consommation 2023 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de | 566 394 361 | 20 146 947 | 9 586 610 |  | 596 127 918 | 596 307 918 |
-| + personnes et de marchandises et lutte contre la grande fraude douanière. | 566 605 997 | 20 475 353 | 3 084 792 |  |  | 590 166 142 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 566 394 361 | 20 146 947 | 9 586 610 |  | 596 127 918 | 596 307 918 |
+| + | 566 605 997 | 20 475 353 | 3 084 792 |  |  | 590 166 142 |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et | 107 732 996 | 25 468 614 | 15 179 847 |  | 148 381 457 | 154 857 291 |
 | + | 123 248 468 | 29 227 610 | 2 004 876 |  |  | 154 480 955 |
 | européen |  |  |  |  |  |  |

@@ -878,15 +878,15 @@ Compte tenu des évolutions présentées précédemment dans le tableau de finan
 <!-- tableau id=p031-t460 pages=31 -->
 | encours en milliards d’euros | fin 2013 | fin 2014 | fin 2015 | fin 2016 | fin 2017 | fin 2018 (prévision) | fin 2019 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ensemble de la dette – valeur |  |  |  |  |  |  | 1 818,4 |
-| + nominale | 1 437,6 | 1 507,2 | 1 557,4 | 1 601,2 | 1 666,0 | 1 737,3 |  |
+| Ensemble de la dette – valeur nominale |  |  |  |  |  |  | 1 818,4 |
+| + | 1 437,6 | 1 507,2 | 1 557,4 | 1 601,2 | 1 666,0 | 1 737,3 |  |
 | OAT | 1 263,8 | 1 331,9 | 1 404,8 | 1 467,3 | 1 539,5 | 1 618,7 | 1 684,8 |
 | BTF | 173,8 | 175,3 | 152,7 | 133,9 | 126,5 | 118,6 | 133,6 |
-| Supplément d’indexation à la date |  |  |  |  |  |  | 26,7 |
-| + considérée | 19,6 | 20,4 | 18,9 | 19,4 | 20,1 | 24,2 |  |
-| Ensemble de la dette – valeur |  |  |  |  |  |  | 1 845,1 |
-| + actualisée * | 1 457,2 | 1 527,6 | 1 576,4 | 1 620,6 | 1 686,1 | 1 761,5 |  |
-| + variation d’une année à l’autre | \+71,1 | \+70,3 | \+48,8 | \+44,2 | \+65,5 | \+75,4 | \+83,6 |
+| Supplément d’indexation à la date considérée |  |  |  |  |  |  | 26,7 |
+| + | 19,6 | 20,4 | 18,9 | 19,4 | 20,1 | 24,2 |  |
+| Ensemble de la dette – valeur actualisée * |  |  |  |  |  |  | 1 845,1 |
+| + | 1 457,2 | 1 527,6 | 1 576,4 | 1 620,6 | 1 686,1 | 1 761,5 |  |
+| variation d’une année à l’autre | \+71,1 | \+70,3 | \+48,8 | \+44,2 | \+65,5 | \+75,4 | \+83,6 |
 
 * nominal pour les titres à taux fixe ; nominal + supplément  d’indexation à la date considérée pour les titres indexés
 <!-- /tableau -->

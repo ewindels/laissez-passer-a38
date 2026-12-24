@@ -3242,7 +3242,7 @@ Par modes, la répartition des interventions de l’AFITF montre une prédominan
 | --- | --- | --- | --- | --- |
 | Routes | 664 | 704 | 705 | 41,1% |
 | CPER, PDMI (hors régénération) | 285 | 372 | 372 |  |
-| + autres dépenses | 379 | 332 | 333 |  |
+| autres dépenses | 379 | 332 | 333 |  |
 | Ferroviaire et combiné | 729 | 704 | 668 | 39,0% |
 | › CPER | 204 | 171 | 170 |  |
 | › Hors CPER | 525 | 533 | 498 |  |
@@ -8532,7 +8532,7 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | 2 241 | 1 776 | 0 | 0 | 4 017 |
 | Soutien-management | 2 015 | 3 352 | 0 | 1 284 | 6 651 |
 | + | 2 047 | 1 719 | 0 | 679 | 4 445 |
-| + surveillance et police | 803 | 580 | 0 | 0 | 1 383 |
+| surveillance et police | 803 | 580 | 0 | 0 | 1 383 |
 | + | 700 | 464 | 0 | 3 | 1 167 |
 | Total des crédits prévus | 10 895 | 12 944 | 0 | 1 420 | 25 259 |
 | Total des crédits consommés | 10 864 | 11 100 | 0 | 982 | 22 946 |
@@ -9232,7 +9232,7 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | 30 741 | 6 596 | 0 | 1 375 | 38 712 |
 | Contribuer à la sauvegarde de la biodiversité | 39 824 | 6 543 | 0 | 1 878 | 48 245 |
 | + | 37 237 | 6 186 | 0 | 1 605 | 45 028 |
-| + poursuivre la construction d'un service public de l'écologie et du développement durable moderne | 12 815 | 3 883 | 0 | 475 | 17 173 |
+| poursuivre la construction d'un service public de l'écologie et du développement durable moderne | 12 815 | 3 883 | 0 | 475 | 17 173 |
 | + | 11 121 | 2 976 | 0 | 396 | 14 493 |
 | et efficace |  |  |  |  |  |
 | Total des crédits prévus | 93 953 | 19 497 | 0 | 4 337 | 117 787 |
@@ -12291,10 +12291,10 @@ DEPENSES POUR IMMOBILISATIONS CORPORELLES
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
 | --- | --- | --- | --- | --- |
 | amélioration de la qualité de l'environnement sonore | 100 000 |  | 100 000 |  |
-| + prévention des IIC |  | 226 |  | 1 176 |
+| prévention des IIC |  | 226 |  | 1 176 |
 | Prévention et recyclage de la production des déchets (Maroni) |  | 38 342 |  | 360 554 |
 | Prévention des risques technologiques |  | 0 |  | 0 |
-| + retraitements (REJB, recyclages) |  | -14 873 |  |  |
+| retraitements (REJB, recyclages) |  | -14 873 |  |  |
 | Total | 100 000 | 23 695 | 100 000 | 361 730 |
 <!-- /tableau -->
 
@@ -12402,11 +12402,11 @@ TRANSFERTS AUX COLLECTIVITES TERRITORIALES
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
 | --- | --- | --- | --- | --- |
 | Amélioration de la qualité de l’environnement sonore (Lancement des observatoires des agglomérations, campagne réhabilitation acoustique bâtiments publics) | 300 000 | 39 869 | 300 000 | 216 987 |
-| + prévention des IIC | 0 | 43 231 | 0 | 43 231 |
+| prévention des IIC | 0 | 43 231 | 0 | 43 231 |
 | Plan de prévention des risques technologiques : mesures foncières | 176 000 000 | 9 982 298 | 37 500 000 | 1 486 224 |
 | Air intérieur et conseillers en environnement intérieur (renouvellement) | 1 100 000 |  | 1 100 000 |  |
 | Prévention et recyclage de la production des déchets | 0 | 424 000 | 0 | 280 000 |
-| + retraitements (REJB, recyclages) |  | 5 518 054 |  |  |
+| retraitements (REJB, recyclages) |  | 5 518 054 |  |  |
 | Erreurs d'imputations |  | 73 896 |  | 97 363 |
 | TOTAL | 177 400 000 | 16 081 348 | 38 900 000 | 2 123 805 |
 <!-- /tableau -->
@@ -13200,11 +13200,11 @@ Prévision LFI Consommation Prévision LFI Consommation
 |  | AE › LFI | AE › conso | CP › LFI | CP › conso |
 | --- | --- | --- | --- | --- |
 | Elaboration des plans de prévention des risques miniers | 180 000 | 166 795 | 180 000 | 128 743 |
-| Travaux de sécurité dans les mines, indemnisation et expropriations sur | 0 |  | 0 |  |
-| + les sites miniers |  | 12 251 |  | 12 070 |
+| Travaux de sécurité dans les mines, indemnisation et expropriations sur les sites miniers | 0 |  | 0 |  |
+| + |  | 12 251 |  | 12 070 |
 | Contentieux | 0 | 22 950 | 0 | 7 650 |
 | Communication | 0 | 4 759 | 0 | 5 202 |
-| + retraitements (REJB, recyclages) |  | -77 |  |  |
+| retraitements (REJB, recyclages) |  | -77 |  |  |
 | Erreur d'imputation |  |  |  |  |
 | TOTAL | 180 000 | 206 678 | 180 000 | 153 665 |
 <!-- /tableau -->
@@ -15563,12 +15563,12 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANDRA - Agence nationale pour la |  | 320 | 298 |  |  | 333 | 325 |  |  | 197 | 436 |  |
-| + gestion des déchets radioactifs |  | 309 | 284 |  |  | 329 | 323 |  |  | 198 | 427 |  |
-| ANGDM - Agence nationale pour la |  | 158 | 2 | 0 |  | 155 | 2 | 0 |  | 154 | 2 | 0 |
-| + garantie des droits des mineurs |  | 160 | 2 | 0 |  | 157 | 2 | 0 |  | 156 | 2 | 0 |
-| CITEPA - Centre interprofessionnel |  | 19 | 6 |  |  | 16 | 4 |  |  | 19 | 6 |  |
-| + technique d'études de la pollution atmosphérique |  | 19 | 6 |  |  | 16 | 6 |  |  | 19 | 5 |  |
+| ANDRA - Agence nationale pour la gestion des déchets radioactifs |  | 320 | 298 |  |  | 333 | 325 |  |  | 197 | 436 |  |
+| + |  | 309 | 284 |  |  | 329 | 323 |  |  | 198 | 427 |  |
+| ANGDM - Agence nationale pour la garantie des droits des mineurs |  | 158 | 2 | 0 |  | 155 | 2 | 0 |  | 154 | 2 | 0 |
+| + |  | 160 | 2 | 0 |  | 157 | 2 | 0 |  | 156 | 2 | 0 |
+| CITEPA - Centre interprofessionnel technique d'études de la pollution atmosphérique |  | 19 | 6 |  |  | 16 | 4 |  |  | 19 | 6 |  |
+| + |  | 19 | 6 |  |  | 16 | 6 |  |  | 19 | 5 |  |
 | Total ETP |  | 497 | 306 | 0 |  | 504 | 331 | 0 |  | 370 | 444 | 0 |
 | Total ETPT |  | 488 | 292 | 0 |  | 502 | 331 | 0 |  | 373 | 434 | 0 |
 <!-- /tableau -->
@@ -15817,11 +15817,11 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | --- | --- | --- | --- | --- | --- |
 | autres prestations | 58 | 13 | 2 336 | 0 | 2 407 |
 | + | 53 | 12 | 2 319 | 0 | 2 384 |
-| + avantages en nature (logement et chauffage) | 9 266 | 2 095 | 376 228 | 0 | 387 589 |
+| avantages en nature (logement et chauffage) | 9 266 | 2 095 | 376 228 | 0 | 387 589 |
 | + | 8 449 | 1 912 | 367 721 | 0 | 378 082 |
 | gestion des actifs | 575 | 130 | 23 353 | 0 | 24 058 |
 | + | 508 | 115 | 22 130 | 0 | 22 753 |
-| + investissement non ventilable | 0 | 0 | 0 | 1 003 | 1 003 |
+| investissement non ventilable | 0 | 0 | 0 | 1 003 | 1 003 |
 | + | 0 | 0 | 0 | 1 365 | 1 365 |
 | prestations de pré-retraite | 2 399 | 543 | 97 426 | 0 | 100 368 |
 | + | 2 759 | 624 | 120 072 | 0 | 123 455 |

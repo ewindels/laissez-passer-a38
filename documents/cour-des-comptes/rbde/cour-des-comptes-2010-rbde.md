@@ -467,19 +467,19 @@ Tableau n° 1 : Impact en 2010 de la réforme sur le budget général de l’Eta
 | Réalisation 2010 | En Md€ |
 | --- | --- |
 | (1) Recettes fiscales en plus = (a+b+c) | 19,8 |
-| + (a) Instauration d’une fiscalité nouvelle pour compenser la perte de la TP, recettes affectées transitoirement au budget de l’État en 2010 | 16,5 |
+| (a) Instauration d’une fiscalité nouvelle pour compenser la perte de la TP, recettes affectées transitoirement au budget de l’État en 2010 | 16,5 |
 | Dont création de la contribution foncière des entreprises (CFE) | 4,9 |
 | Dont création de la cotisation sur la valeur ajoutée (CVAE) | 10,3 |
 | Dont impositions forfaitaires des entreprises de réseau (IFER) | 1,3 |
-| + (b) Impact de la réforme de la TP sur la fiscalité des installations nucléaires | 0,1 |
-| + (c) Diminution nette des dégrèvements d’impôts, suite à la suppression du dégrèvement de taxe professionnelle et à la prise en charge du dégrèvement de CVAE | 3,2 |
-| + (2) Recettes fiscales en moins (d+e) | -5,3 |
+| (b) Impact de la réforme de la TP sur la fiscalité des installations nucléaires | 0,1 |
+| (c) Diminution nette des dégrèvements d’impôts, suite à la suppression du dégrèvement de taxe professionnelle et à la prise en charge du dégrèvement de CVAE | 3,2 |
+| (2) Recettes fiscales en moins (d+e) | -5,3 |
 | (d) Suppression d'impositions auparavant affectées au budget général | -2,9 |
 | Dont suppression de la cotisation nationale de péréquation de TP | -0,8 |
 | Dont suppression de la cotisation minimale de TP | -2,1 |
-| + (e) Perte de recette liée à la baisse des frais d’assiette, de recouvrement, de dégrèvement et de non-valeur | -2,4 |
-| + (3) Total incidence sur les recettes fiscales (1-2) | 14,5 |
-| + (4) Dotation relais de compensation | -32,4 |
+| (e) Perte de recette liée à la baisse des frais d’assiette, de recouvrement, de dégrèvement et de non-valeur | -2,4 |
+| (3) Total incidence sur les recettes fiscales (1-2) | 14,5 |
+| (4) Dotation relais de compensation | -32,4 |
 | (5) Coût total pour le budget général (3-4) | -17,9 |
 <!-- /tableau -->
 
@@ -2886,14 +2886,14 @@ En Md€
 
 | Source | Année | Périmètre courant | Mesures de transfert et de périmètre | Périmètre de l’année précédente › Montant | Périmètre de l’année précédente › Evolution périmètre courant de l’année précédente (%) |
 | --- | --- | --- | --- | --- | --- |
-| Exécution (chiffres définitifs connus au | 2006 | 86,5 | ND | ND | ND |
+| Exécution (chiffres définitifs connus au début de l’année suivante) | 2006 | 86,5 | ND | ND | ND |
 | + | 2007 | 86,5 | 1,0 | 87,6 | 1,27 |
-| + début de l’année suivante) | 2008 | 85,8 | 1,4 | 87,2 | 0,81 |
+| + | 2008 | 85,8 | 1,4 | 87,2 | 0,81 |
 | + | 2009 | 84,6 | 2,0 | 86,6 | 0,93 |
 |  | 2010 | 82,5 | 2,7 | 85,2 | 0,71 |
 | Loi programmation des finances | 2011 | 81,2 | 1,6 | 82,7 | 0,24 |
 | + | 2012 | 80,7 |  | 80,7 | -0,6 |
-| + publiques 2011 2014 | 2013 | 80,2 |  | 80,2 | -0,6 |
+| publiques 2011 2014 | 2013 | 80,2 |  | 80,2 | -0,6 |
 | (prévisions) |  |  |  |  |  |
 <!-- /tableau -->
 

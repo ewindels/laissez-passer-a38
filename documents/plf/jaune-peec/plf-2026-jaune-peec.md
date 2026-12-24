@@ -403,13 +403,13 @@ Aides aux personnes physiques :
 | › Personnes morales | Dotations en fonds propres et subventions aux organismes de logement social | 255 | 260 | 260 | 260 | 265 |  |
 |  | Dotations en fonds propres |  |  |  |  |  | 1 700 |
 | politiques (hors | aux organismes de logement |  |  |  |  |  |  |
-| + nationales) | intermédiaire OLI | 70 | 80 | 80 | 85 | 85 |  |
+| nationales) | intermédiaire OLI | 70 | 80 | 80 | 85 | 85 |  |
 |  | AFL NPNRU (Subventions) | 60 | 60 | 60 | 60 | 60 | 700 |
 |  | AFL NPNRU (Prêts) | 40 | 40 | 60 | 70 | 90 |  |
 |  | AFL Digneo (Prêts) | 20 | 20 | 20 | 20 | 20 |  |
 |  | Prêts PM Logement social | 440 | 400 | 400 | 400 | 390 |  |
 |  | Prêts PM Logement |  |  |  |  |  | 2 230 |
-| + | intermédiaire | 50 | 40 | 40 | 40 | 30 |  |
+|  | intermédiaire | 50 | 40 | 40 | 40 | 30 |  |
 |  | Prêts PM DROM | 152 | 157 | 157 | 157 | 157 | 780 |
 |  | Innovation - Ingénierie territoriale | 10 | 14 | 14 | 14 | 13 | 65 |
 |  | TOTAL Personnes morales | 1097 | 1071 | 1091 | 1106 | 1110 | 5 475 |

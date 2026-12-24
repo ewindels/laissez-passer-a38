@@ -818,13 +818,13 @@ Mesures nouvelles
 | Dépense | Impôt | Dispositif | Écart |
 | --- | --- | --- | --- |
 | n° 820201 à n° 820204 | TICPE | Taux réduits de CSPE | 738 |
-| + n° 210204 | IR/IS | « suramortissement Macron » | 360 |
+| n° 210204 | IR/IS | « suramortissement Macron » | 360 |
 | n° 070101 | locaux | Exonération personnes âgées, handicapées ou de condition modeste | 215 (229*) |
 | n° 050101 | locaux | Exonération personnes âgées ou de condition modeste | 95 (71*) |
 | n° 950101 | Autres droits | Dégrèvement condition modeste | 130 (78*) |
 | n° 800212 | TICPE | Tarif réduit applicable au supercarburants | 64 |
 | n° 800403 |  | Remboursement d'une sur le |  |
-| + n° 800404 | TICPE | gazole utilisé par certains véhicules routiers | 45 |
+| n° 800404 | TICPE | gazole utilisé par certains véhicules routiers | 45 |
 <!-- /tableau -->
 
 ###### Méthode de chiffrage

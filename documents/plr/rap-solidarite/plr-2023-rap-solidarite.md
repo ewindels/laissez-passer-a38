@@ -5118,9 +5118,9 @@ Hors titre 2 En 2023, six fonds de concours destinés à financer des dépenses 
 | 1-2-00075 | Participation au financement de projets communs et d’investissement d’avenir en matière de sécurité sociale | 536 259 |
 | 1-2-00267 | Participation du fonds d’insertion des personnes handicapées dans la fonction publique aux dépenses d’insertion et de maintien (FIPHFP) | 57 327,85 |
 | 1-2-00970 | Participation de tiers au financement du soutien des politiques sanitaires et sociales | 2 020 042,51 |
-| + | sous-total fonds de concours | 14 171 835,19 |
+|  | sous-total fonds de concours | 14 171 835,19 |
 | 2-2-00703 | Produits de cessions de biens mobiliers | 63 880 |
-| + | sous-total attributions de produits | 63 880 |
+|  | sous-total attributions de produits | 63 880 |
 | Total général (FDC et ADP) |  | 14 235 715,19 |
 <!-- /tableau -->
 

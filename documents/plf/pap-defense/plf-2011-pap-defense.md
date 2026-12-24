@@ -1733,9 +1733,9 @@ SYNTHÈSE ACTION 2
 | + | 5,01 |  |  | 2,22 | 1,42 | 1,37 | 0 | 0 | 5,01 |
 | Dissuasion |  | 2,87 |  | 0,66 | 0,85 | 1,13 | 0,23 | 0 | 2,87 |
 | + |  |  | 2,94 |  | 0,67 | 1,77 | 0,50 | 0 | 2,94 |
-| Prospective et préparation | 29,73 |  |  | 11,63 | 8,55 | 8,04 | 1,51 | 0 | 29,73 |
+| Prospective et préparation de l’avenir | 29,73 |  |  | 11,63 | 8,55 | 8,04 | 1,51 | 0 | 29,73 |
 | + |  | 17,34 |  | 2,98 | 5,18 | 5,95 | 3,23 | 0 | 17,34 |
-| + de l’avenir |  |  | 16,70 |  | 2,97 | 9,15 | 4,58 | 0 | 16,70 |
+| + |  |  | 16,70 |  | 2,97 | 9,15 | 4,58 | 0 | 16,70 |
 | Total | 35,06 | 25,09 | 24,52 | 22,69 | 24,52 | 27,41 | 10,05 | 0 | 84,67 |
 <!-- /tableau -->
 
@@ -1991,11 +1991,9 @@ UTILISATION DES TRANCHES FONCTIONNELLES : Les autorisations d’engagement ouver
 | Niveau | Opérations | AE | AEANE | 2011 | 2012 | 2013 | >2013 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Réalisation et maintien en | AE hors TF |  | 0 |  |  |  | 0 |
-| OB | condition des |  |  |  |  |  |  |  |
-| + | matériels | AE affectées (AEANE) ou AE à affecter sur TF | 0 | 0,20 |  |  |  | 0,20 |
+| OB | condition des matériels | AE affectées (AEANE) ou AE à affecter sur TF | 0 | 0,20 |  |  |  | 0,20 |
 |  | Soutien en | AE hors TF |  | 0,22 |  |  |  | 0,22 |
-| OB | service des |  |  |  |  |  |  |  |
-| + | matériels | AE affectées (AEANE) ou AE à affecter sur TF | 1,94 | 0,40 |  |  |  | 2,34 |
+| OB | service des matériels | AE affectées (AEANE) ou AE à affecter sur TF | 1,94 | 0,40 |  |  |  | 2,34 |
 | › OB | Matériel de transport | AE hors TF |  | 0,23 |  |  |  | 0,23 |
 | ›› |  | AE affectées (AEANE) ou AE à affecter sur TF | 0 | 0,25 |  |  |  | 0,25 |
 | › OB | Matériels divers | AE hors TF |  | 0,40 |  |  |  | 0,40 |
@@ -2003,8 +2001,7 @@ UTILISATION DES TRANCHES FONCTIONNELLES : Les autorisations d’engagement ouver
 | › OB | Matériels techniques | AE hors TF |  | 0,15 |  |  |  | 0,15 |
 | ›› |  | AE affectées (AEANE) ou AE à affecter sur TF | 0,18 | 1,40 |  |  |  | 1, 58 |
 |  | Systèmes d’information et | AE hors TF |  | 1,00 |  |  |  | 1,00 |
-| OB | de |  |  |  |  |  |  |  |
-| + | communication | AE affectées (AEANE) ou AE à affecter sur TF | 0,83 | 1,94 |  |  |  | 2,77 |
+| OB | de communication | AE affectées (AEANE) ou AE à affecter sur TF | 0,83 | 1,94 |  |  |  | 2,77 |
 |  |  | Total | 2,96 | 6,49 |  |  |  | 9, 45 |
 <!-- /tableau -->
 
@@ -2321,9 +2318,9 @@ Les échéanciers de paiement ci-dessous associés aux hypothèses d'engagements
 <!-- tableau id=p075-t728 pages=75-76 -->
 | Description | Engagements (M€) › Eng restant à payer à fin 2009 | Engagements (M€) › Eng 2010 | Engagements (M€) › Eng 2011 | Paiements (M€) › 2010 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › >2013 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prospective | 1 232,95 |  |  | 566,22 | 276,19 | 156,27 | 102,74 | 131,52 | 1 232,94 |
-| + et préparation |  | 740,13 |  | 332,54 | 179,78 | 124,37 | 56,03 | 47,41 | 740,13 |
-| + de l’avenir |  |  | 799,47 |  | 357,07 | 178,80 | 139,07 | 124,54 | 799,48 |
+| Prospective et préparation de l’avenir | 1 232,95 |  |  | 566,22 | 276,19 | 156,27 | 102,74 | 131,52 | 1 232,94 |
+| + |  | 740,13 |  | 332,54 | 179,78 | 124,37 | 56,03 | 47,41 | 740,13 |
+| + |  |  | 799,47 |  | 357,07 | 178,80 | 139,07 | 124,54 | 799,48 |
 | + | 191,93 |  |  | 119,63 | 50,12 | 19,28 | 2,90 | 0 | 191,93 |
 | Dissuasion |  | 158,00 |  | 17,38 | 60,04 | 42,66 | 20,54 | 17,38 | 158,00 |
 | + |  |  | 186,00 |  | 33,88 | 66,53 | 51,74 | 33,85 | 186,00 |
@@ -2588,9 +2585,9 @@ L’opération budgétaire (OB) « Accords internationaux » de l’action 6 « 
 |  | 0,19 |  |  | 0,19 | 0 | 0 | 0 | 0 | 0,19 |
 | AFA |  | 27,58 |  | 27,58 | 0 | 0 | 0 | 0 | 27,58 |
 | + |  |  | 29,39 |  | 29,39 | 0 | 0 | 0 | 29,39 |
-| Prospective et préparation | 0 |  |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| Prospective et préparation de l’avenir | 0 |  |  | 0 | 0 | 0 | 0 | 0 | 0 |
 | + |  | 8,60* |  | 8,60* | 0 | 0 | 0 | 0 | 8,60 |
-| + de l’avenir |  |  | 10,69* |  | 8,60* | 2,09 | 0 | 0 | 10,69 |
+| + |  |  | 10,69* |  | 8,60* | 2,09 | 0 | 0 | 10,69 |
 | Total | 0,19 | 36,18 | 40,08 | 36,37 | 37,99 | 0 | 0 | 0 | 76,45 |
 
 * Ces montants intègrent le transfert du ministère des affaires étrangères et européennes mentionnés supra (2,86 M€ en AE et CP versés en cours de gestion par le programme 105 « Action de la France en Europe et dans le monde »).
@@ -12046,8 +12043,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT (EN M€)
 | + | 729,57 |  |  | 401,78 | 112,62 | 64,81 | 150,36 |  | 729,57 |
 | Infrastructure de défense |  | 934,59 |  | 456,20 | 296,19 | 118,85 | 63,35 |  | 934,59 |
 | + |  |  | 2 147,95 |  | 516,89 | 416,10 | 161,68 | 1 007,27 | 2101,94 |
-| Logement | 34,54 |  |  | 24,08 | 8,97 | 1,50 |  |  | 34,54 |
-| + familial |  | 108,12 |  | 88,51 | 14,60 | 5,01 |  |  | 108,12 |
+| Logement familial | 34,54 |  |  | 24,08 | 8,97 | 1,50 |  |  | 34,54 |
+| + |  | 108,12 |  | 88,51 | 14,60 | 5,01 |  |  | 108,12 |
 | + |  |  | 120,70 |  | 103,10 | 15,10 | 2,50 |  | 120,70 |
 | Total | 792,70 | 1 105,53 | 2 341,64 | 1 014,27 | 1 131,14 | 655,37 | 384,63 | 1 008,46 | 4 193,87 |
 |  | Somme des Engagements : 3 821,25 |  |  | Somme des Paiements : 3775,25 |  |  |  |  |  |
@@ -16363,13 +16360,13 @@ IV - ASPECTS FINANCIERS 4.1 - Autorisations d’engagement et crédits de paieme
 | Niveau | Opérations | Engagements › Eng restant à payer à fin 2009 | Engagements › Eng 2010 | Engagements › Eng 2011 | Paiements › 2010 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › >2013 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Aviation de | 57,96 |  |  | 12,38 | 12,75 | 6,42 | 10,37 | 16,04 | 57,96 |
-| + OB | transport et de ravitaillement |  | -6,31 |  | 0,98 | 2,18 | 0,24 |  | -9,71 | -6,31 |
+| OB | transport et de ravitaillement |  | -6,31 |  | 0,98 | 2,18 | 0,24 |  | -9,71 | -6,31 |
 | + |  |  |  | 88,00 |  | 3,01 | 13,80 | 15,85 | 55,34 | 88,00 |
 |  | Dissuasion : | 37,16 |  |  | 34,32 | 2,84 |  |  |  | 37,16 |
 | › OB | Composante aéroportée |  | 22,79 |  | 10,04 | 6,03 | 3,40 | 1,32 | 2,00 | 22,79 |
 | + |  |  |  | 18,15 |  | 13,01 | 4,83 | 0,31 |  | 18,15 |
 |  | Dissuasion : | 49,94 |  |  | 31,84 | 12,20 | 5,90 |  |  | 49,94 |
-| + OB | composante océanique |  | 55,66 |  | 22,53 | 19,82 | 13,31 |  |  | 55,66 |
+| OB | composante océanique |  | 55,66 |  | 22,53 | 19,82 | 13,31 |  |  | 55,66 |
 | + |  |  |  | 98,49 |  | 16,88 | 19,28 | 26,97 | 35,36 | 98,49 |
 | + |  | 156,40 |  |  | 98,92 | 35,39 | 13,51 | 2,12 | 6,46 | 156,40 |
 | › OB | Nucléaire |  | 401,36 |  | 318,70 | 68,33 | 13,16 | 1,17 |  | 401,36 |
@@ -16450,7 +16447,7 @@ IV - ASPECTS FINANCIERS 4.1 - Autorisations d’engagement et crédits de paieme
 | + | aéroportée |  | 59,27 |  | 4,18 | 45,12 | 9,98 |  |  | 59,27 |
 | + |  |  |  | 84,94 |  | 11,47 | 58,44 | 13,89 | 1,13 | 84,94 |
 |  | Dissuasion : | 649,01 |  |  | 314,96 | 142,35 | 90,03 | 26,46 | 75,22 | 649,01 |
-| + OB | composante océanique |  | 400,96 |  | 191,97 | 75,33 | 53,07 | 35,00 | 45,58 | 400,96 |
+| OB | composante océanique |  | 400,96 |  | 191,97 | 75,33 | 53,07 | 35,00 | 45,58 | 400,96 |
 | + |  |  |  | 969,09 |  | 293,04 | 134,17 | 169,89 | 371,99 | 969,09 |
 |  | Total | 728,69 | 460,23 | 1 054,02 | 562,82 | 581,53 | 348,30 | 246,48 | 503,81 | 2 242,94 |
 |  | Somme des Engagements : 2 242,94 |  |  |  | Somme des Paiements : |  |  |  |  | 2 242,94 |
@@ -21924,7 +21921,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 | › OS | AOA |  | 96,02 |  | 7,51 | 47,33 | 27,94 | 9,66 | 3,58 | 96,02 |
 | + |  |  |  | 158,25 |  | 28,31 | 58,01 | 48,63 | 23,30 | 158,25 |
 |  | DETECBIO | 20,36 |  |  | 9,54 | 10,62 | 0,20 |  |  | 20,36 |
-| + ACT | (Système de détection biologique) |  | 2,14 |  | 0,10 | 1,14 | 0,90 |  |  | 2,14 |
+| ACT | (Système de détection biologique) |  | 2,14 |  | 0,10 | 1,14 | 0,90 |  |  | 2,14 |
 | + |  |  |  | 21,98 |  | 2,33 | 11,75 | 7,90 |  | 21,98 |
 | › ACT | Infostructure soutien santé |  | 7,17 |  | 2,45 | 1,90 | 2,82 |  |  | 7,17 |
 | + |  |  |  | 12,33 |  | 1,23 | 4,93 | 3,70 | 2,47 | 12,33 |
@@ -22171,13 +22168,13 @@ La part prépondérante des dépenses de cette sous-action concerne le maintien 
 | › ACT | Autres dépenses d'environnement |  | 0,80 |  | 0,40 | 0,24 | 0,16 |  |  | 0,80 |
 | + |  |  |  | 1,00 |  | 0,50 | 0,30 | 0,20 |  | 1,00 |
 |  | Entretien des | 36,54 |  |  | 24,80 | 8,40 |  |  | 3,34 | 36,54 |
-| + ACT | moyens et infrastructures techniques DGA |  | 40,00 |  | 6,00 | 18,00 | 14,65 | 1,35 |  | 40,00 |
+| ACT | moyens et infrastructures techniques DGA |  | 40,00 |  | 6,00 | 18,00 | 14,65 | 1,35 |  | 40,00 |
 | + |  |  |  | 40,00 |  | 7,12 | 18,20 | 14,00 | 0,68 | 40,00 |
 |  | Informatique |  |  |  |  |  |  |  |  |  |
 | ACT | scientifique et |  |  |  |  |  |  |  |  |  |
 | › | technique |  |  | 4,00 |  | 0,80 | 1,60 | 1,60 |  | 4,00 |
 | › | Investissement | 115,91 |  |  | 77,07 | 28,60 | 1,20 |  | 9,04 | 115,91 |
-| + ACT | des moyens et infrastructures |  | 75,44 |  | 11,30 | 31,95 | 27,69 | 4,50 |  | 75,44 |
+| › ACT | des moyens et infrastructures |  | 75,44 |  | 11,30 | 31,95 | 27,69 | 4,50 |  | 75,44 |
 | + | techniques DGA |  |  | 71,91 |  | 15,7 | 27,62 | 21,41 | 7,18 | 71,91 |
 |  | Total | 164,27 | 123,44 | 122,41 | 127,67 | 118,71 | 96,33 | 44,71 | 22,70 | 410,12 |
 |  | Somme des Engagements : 410,12 |  |  |  | Somme des Paiements : |  |  |  |  | 410,12 |

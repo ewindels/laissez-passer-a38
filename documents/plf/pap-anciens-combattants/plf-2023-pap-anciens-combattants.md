@@ -2013,12 +2013,12 @@ SYNTHÈSE ACTION 08
 
 | TBF3 › Opérations stratégique s | Engagements › RàP à fin 2021 | Engagements › Eng 2022 | Engagements › Eng 2023 | 2022 | 2023 | 2024 | Paiements › 2025 | Paiements › > 2025 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Journée défense et | 1,37 |  |  | 1,04 | 0,01 | 0,00 | - | 0,32 | 1,37 |
+| Journée défense et citoyenneté | 1,37 |  |  | 1,04 | 0,01 | 0,00 | - | 0,32 | 1,37 |
 | + |  | 17,1 |  | 15,77 | 1,33 | 0,00 | - | - | 17,10 |
-| + citoyenneté |  |  | 21,22 |  | 19,85 | 1,37 | - | - | 21,22 |
-| Service militaire | 3,34 |  |  | 2,30 | 0,32 | 0,59 | - | 0,13 | 3,34 |
+| + |  |  | 21,22 |  | 19,85 | 1,37 | - | - | 21,22 |
+| Service militaire volontaire | 3,34 |  |  | 2,30 | 0,32 | 0,59 | - | 0,13 | 3,34 |
 | + |  | 6,84 |  | 4,98 | 1,46 | 0,25 | 0,15 | - | 6,84 |
-| + volontaire |  |  | 33,57 |  | 31,79 | 1,78 | - | - | 33,57 |
+| + |  |  | 33,57 |  | 31,79 | 1,78 | - | - | 33,57 |
 | Total | 4,71 | 23,94 | 54,79 | 24,09 | 54,76 | 3,99 | 0,15 | 0,45 | 83,44 |
 |  | Somme Eng. |  | 83,44 | Somme des paiements |  |  |  |  | 83,44 |
 <!-- /tableau -->

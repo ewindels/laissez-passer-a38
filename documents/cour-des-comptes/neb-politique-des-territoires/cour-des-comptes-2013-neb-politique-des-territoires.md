@@ -327,11 +327,11 @@ Tableau de synthèse des crédits initiaux, des mouvements de crédits et des cr
 |  | Total des mouvements de crédits | 44,25 | 5,20 | 0,76 | 34,47 | 45,02 | 39,68 |
 |  | dont : |  |  |  |  |  |  |
 |  | reports | 23,60 | 2,74 | 0,76 | 34,47 | 24,37 | 37,22 |
-| + | virements | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | transferts | 21,39 | 3,20 | 0,00 | 0,00 | 21,39 | 3,20 |
-| + | décrets d’avances | -0,64 | -0,64 | 0,00 | 0,00 | -0,64 | -0,64 |
+|  | virements | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+|  | transferts | 21,39 | 3,20 | 0,00 | 0,00 | 21,39 | 3,20 |
+|  | décrets d’avances | -0,64 | -0,64 | 0,00 | 0,00 | -0,64 | -0,64 |
 |  | répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + | annulations | -0,10 | -0,10 | 0,00 | 0,00 | -0,10 | -0,10 |
+|  | annulations | -0,10 | -0,10 | 0,00 | 0,00 | -0,10 | -0,10 |
 | Fonds de concours et att. produits |  | 0,54 | 0,54 | 30,00 | 25,00 | 30,54 | 25,54 |
 |  | Total des crédits disponibles | 296,31 | 268,98 | 68,49 | 97,09 | 364,79 | 366,07 |
 |  | Crédits consommés | 285,37 | 243,93 | 62,50 | 58,18 | 347,87 | 302,11 |

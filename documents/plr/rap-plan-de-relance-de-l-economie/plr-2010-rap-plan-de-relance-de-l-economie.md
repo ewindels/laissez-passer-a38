@@ -1567,7 +1567,7 @@ Voies navigables de France (VNF)
 | Bourgogne- |  | toutes |  |  |  |  |  |  |  |  |  |  |  |  |
 | Champagne-Ardenne - Lorraine | Barrages réservoirs | voies régionales | 2,12 | 1,60 | 2,12 | 2,11 | 2,12 | 0,00 | 0,01 | 0,00 | 2,12 | 2,12 | 2,12 | A |
 | Bourgogne - Champagne-Ardenne - Lorraine | Tunnels |  | 1,55 | 1,20 | 1,55 | 1,03 | 1,08 | 0,00 | 0,52 | 0,59 | 1,55 | 1,55 | 1,66 | A |
-| + sous-total sécurité |  |  | 20,99 | 13,47 | 17,07 | 14,97 | 14,31 | 3,92 | 6,02 | 5,90 | 20,99 | 20,99 | 20,22 |  |
+| sous-total sécurité |  |  | 20,99 | 13,47 | 17,07 | 14,97 | 14,31 | 3,92 | 6,02 | 5,90 | 20,99 | 20,99 | 20,22 |  |
 | Ile de France | Reconstruction du barrage de Chatou | Seine Aval | 13,29 | 5,47 | 13,29 | 13,29 | 4,57 | 0,00 | 0,00 | 10,79 | 13,29 | 13,29 | 15,36 | A |
 | Picardie - Ile de France | Reconstruction des barrages de l'Oise | Oise | 13,50 | 6,26 | 13,50 | 13,50 | 5,50 | 0,00 | 0,00 | 8,26 | 13,50 | 13,50 | 13,76 | A |
 | Haute-Normandie | Construction de passes à poissons sur la Seine ( Notre-dame de la garenne) | Seine Aval | 1,45 | 0,60 | 1,45 | 1,45 | 0,62 | 0,00 | 0,00 | 1,12 | 1,45 | 1,45 | 1,74 | A |
@@ -1583,8 +1583,8 @@ Voies navigables de France (VNF)
 | Languedoc-Roussillon - Midi-Pyrénées | Modernisation des méthodes d'exploitation | voies régionales | 3,15 | 2,00 | 3,05 | 2,86 | 1,75 | 0,10 | 0,29 | 1,97 | 3,15 | 3,15 | 3,72 | A/R |
 |  | Instrumentation du réseau | toutes |  |  |  |  |  |  |  |  |  |  |  |  |
 | national | (gestion hydraulique) | voies rivières | 0,94 | 0,45 | 0,80 | 0,58 | 0,63 | 0,14 | 0,36 | 0,45 | 0,94 | 0,94 | 1,07 | A |
-| + national | Systèmes d'information (Matériel et investissements licences, SIG) |  | 2,22 | 1,25 | 1,33 | 1,30 | 1,22 | 0,89 | 0,92 | 0,92 | 2,22 | 2,22 | 2,15 | A/R |
-| + national | Engins d'exploitation (pontons, véhicules …) | toutes voies | 7,25 | 4,00 | 6,03 | 5,45 | 4,11 | 1,23 | 1,80 | 2,79 | 7,25 | 7,25 | 6,90 | A/R |
+| national | Systèmes d'information (Matériel et investissements licences, SIG) |  | 2,22 | 1,25 | 1,33 | 1,30 | 1,22 | 0,89 | 0,92 | 0,92 | 2,22 | 2,22 | 2,15 | A/R |
+| national | Engins d'exploitation (pontons, véhicules …) | toutes voies | 7,25 | 4,00 | 6,03 | 5,45 | 4,11 | 1,23 | 1,80 | 2,79 | 7,25 | 7,25 | 6,90 | A/R |
 | Sous-total Interventions sur le réseau régional |  |  | 13,57 | 7,70 | 11,21 | 10,20 | 7,71 | 2,36 | 3,38 | 6,13 | 13,57 | 13,57 | 13,84 |  |
 | Total opérations d'aménagement fluvial |  |  | 100,00 | 50,00 | 92,32 | 77,07 | 50,00 | 7,68 | 22,93 | 50,00 | 100,00 | 100,00 | 100,00 |  |
 <!-- /tableau -->

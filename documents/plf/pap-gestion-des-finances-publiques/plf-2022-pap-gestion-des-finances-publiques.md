@@ -2580,11 +2580,11 @@ Les dépenses prévisionnelles de fonctionnement, hors dépenses indivises inscr
 | --- | --- | --- |
 | DNEF | 3 550 000 | 4 900 000 |
 | DSCF | 10 000 000 | 14 600 000 |
-| + remises diverses versées aux débitants de tabac | 19 000 000 | 19 000 000 |
-| + informatique de centrale | 23 100 000 | 18 100 000 |
-| + affranchissement | 5 300 000 | 5 300 000 |
+| remises diverses versées aux débitants de tabac | 19 000 000 | 19 000 000 |
+| informatique de centrale | 23 100 000 | 18 100 000 |
+| affranchissement | 5 300 000 | 5 300 000 |
 | frais de justice | 540 000 | 540 000 |
-| + total | 61 490 000 | 62 440 000 |
+| total | 61 490 000 | 62 440 000 |
 <!-- /tableau -->
 
 1-Les dépenses de fonctionnement des directions spécialisées du contrôle fiscal (DSCF) et de la direction nationale des enquêtes fiscales (DNEF) s’élèvent à 13,55 M€ en AE et 19,50 M€ en CP et concernent notamment :
@@ -6269,9 +6269,9 @@ MODIFICATIONS DE MAQUETTE
 | --- | --- | --- | --- |
 | LFI 2021 en périmètre 2021 | \+1 572 623 991 | \+1 564 944 129 |  |
 | Entrée dans le périmètre du programme 302 | \+4 333 176 | \+4 333 176 |  |
-| + depuis 302 / Facilitation et sécurisation des échanges | \+4 333 176 | \+4 333 176 | mises à disposition tardives des droits de douanes à la commission européenne en provenance du PSRUE |
+| depuis 302 / Facilitation et sécurisation des échanges | \+4 333 176 | \+4 333 176 | mises à disposition tardives des droits de douanes à la commission européenne en provenance du PSRUE |
 | Sortie du périmètre du programme 302 | -4 333 176 | -4 333 176 |  |
-| + vers 302 / Facilitation et sécurisation des échanges | -4 333 176 | -4 333 176 | mises à disposition tardives des droits de douanes à la commission européenne en provenance du PSRUE |
+| vers 302 / Facilitation et sécurisation des échanges | -4 333 176 | -4 333 176 | mises à disposition tardives des droits de douanes à la commission européenne en provenance du PSRUE |
 | LFI 2021 en périmètre 2022 | \+1 572 623 991 | \+1 564 944 129 |  |
 <!-- /tableau -->
 

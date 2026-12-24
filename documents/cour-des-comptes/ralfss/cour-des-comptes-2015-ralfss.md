@@ -1676,11 +1676,10 @@ En Md€
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (1) Situation nette de la CADES en fin d’année | 142,8 | 137,5 | 132,7 | 130,2 | 127,0 | 123,5 | 119 | 108 |
 | Amortissement annuel de la CADES | 11,7 | 11,9 | 12,4 | 12,7 | 13,1 | 13,6 | 14,1 | 14,8 |
-| (2) Cumul des déficits du |  |  |  |  |  |  |  |  |
-| + régime général portés par l’ACOSS en fin d’année | 5,4 | 16,1 | 24,4 | 28,2 | 31,8 | 32,5 | 29,1 | 29,7 |
+| (2) Cumul des déficits du régime général portés par l’ACOSS en fin d’année | 5,4 | 16,1 | 24,4 | 28,2 | 31,8 | 32,5 | 29,1 | 29,7 |
 | Dont déficits maladie et famille |  | 7,4 | 18,4 | 23,6 | 28,1 | 29,0 | 27,1 | 27,6 |
 | Dont déficits vieillesse et FSV |  | 8,7 | 6,0 | 4,6 | 3,7 | 3,5 | 2,0 | 2,1 |
-| + (3)=(1)+(2) Dette sociale | 148,2 | 153,6 | 157,1 | 158,4 | 158,8 | 156,2 | 148,1 | 137,7 |
+| (3)=(1)+(2) Dette sociale | 148,2 | 153,6 | 157,1 | 158,4 | 158,8 | 156,2 | 148,1 | 137,7 |
 <!-- /tableau -->
 
 Source :  Cour des comptes, LFSS 2015, CCSS juin 2015.
@@ -12927,17 +12926,17 @@ En €
 | 2011 | Hommes › Proportion des retraités de plus de 65 ans concernés | Hommes › Montant moyen mensuel des droits directs | Femmes › Proportion des retraitées de plus de 65 ans concernées | Femmes › Montant moyen mensuel des droits directs | Ensemble (Allemagne) › Montant des droits directs (+ de 65 ans) | Ensemble (France) › Montant des droits directs (tous âges de retraités)738 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Retraite légale |  |  |  |  | 890 | 580 |
-| + (France : | 91 % | 1 237 | 89 % | 618 |  |  |
+| (France : | 91 % | 1 237 | 89 % | 618 |  |  |
 | CNAVTS) |  |  |  |  |  |  |
 | Retraite des fonctionnaires | 9 % | 2 769 | 2 % | 2 483 | 2 714 | 1 985 (civils) |
 | Retraite des libéraux | 1 % | 2 451 | 0 % | 1 442 | 2 140 | 1 909 (2010)- |
-| Retraite des |  |  |  |  | 392 | 363 |
-| + agriculteurs | 3 % | 463 | 2 % | 288 |  |  |
+| Retraite des agriculteurs |  |  |  |  | 392 | 363 |
+| + | 3 % | 463 | 2 % | 288 |  |  |
 | Complémentaire |  |  |  |  | 491 | AGIRC 727 |
-| + des salariés du | 25 % | 584 | 6 % | 204 |  | ARRCO |
-| + secteur privé |  |  |  |  |  | 308 |
+| des salariés du secteur privé | 25 % | 584 | 6 % | 204 |  | ARRCO |
+| + |  |  |  |  |  | 308 |
 | Complémentaire |  |  |  |  | 315 | Sans objet |
-| + de la fonction publique | 10 % | 398 | 10 % | 253 |  |  |
+| de la fonction publique | 10 % | 398 | 10 % | 253 |  |  |
 | Ensemble des droits directs |  | 1 599 |  | 643 | 1 071 moyenne pondérée739 | 1 250 (2012) |
 <!-- /tableau -->
 

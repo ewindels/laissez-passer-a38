@@ -7485,10 +7485,10 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 | Effets extension année pleine mesures 2009 |  |  | 558 408 |  |
-| Mesures statutaires |  |  | 506 295 | 659 563 |
-| + plan de qualification |  | 03 | 506 295 | 659 563 |
+| Mesures statutaires plan de qualification |  |  | 506 295 | 659 563 |
+| + |  | 03 | 506 295 | 659 563 |
 | Mesures indemnitaires |  |  | 1 490 660 | 2 190 660 |
-| + autres |  | 04 | 1 490 660 | 2 190 660 |
+| autres |  | 04 | 1 490 660 | 2 190 660 |
 | Total |  |  | 2 555 363 | 2 850 223 |
 <!-- /tableau -->
 

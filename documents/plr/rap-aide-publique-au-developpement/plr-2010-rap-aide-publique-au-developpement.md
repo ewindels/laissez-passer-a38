@@ -3021,8 +3021,7 @@ Le GIP Esther est rattaché au MAEE depuis le 1er janvier 2009. Le nouveau contr
 | › Contribution à la préservation | Renforcer les capacités des pays | nombre de PVVIH sous ARV dans le cadre | 90 000 | 100 000 |
 | › des biens publics mondiaux | partenaires en matière de lutte contre le VIH/sida et répondre aux besoins spécifiques des pays partenaires en matière de santé des populations pour contribuer à l'atteinte des OMD | d'un projet ESTHER |  |  |
 | › Mobiliser les acteurs de la | Favoriser et coordonner la mise | 1) nombre d'hôpitaux français jumelés | 50 | 48 |
-| › société civile française au | en œuvre et le suivi de |  |  |  |
-| + service de la coopération | l'intervention d'établissements | 2) nombre d'hôpitaux et structures sanitaires des pays partenaires jumelés | 140 | 180 |
+| › société civile française au service de la coopération | en œuvre et le suivi de l'intervention d'établissements | 2) nombre d'hôpitaux et structures sanitaires des pays partenaires jumelés | 140 | 180 |
 | › internationale et du développement | hospitaliers français et d'associations françaises auprès |  |  |  |
 | › Renforcer les partenariats | d'établissements de santé, y compris les centres de santé communautaires et les ONG des | 3) nombre d'associations soutenues dans les pays partenaires | 90 | 150 |
 | › |  | 4) % des financements consacrés aux | 20 % | 18 % |
@@ -3036,8 +3035,8 @@ Le GIP Esther est rattaché au MAEE depuis le 1er janvier 2009. Le nouveau contr
 | › |  | 2) nombre de personnes ayant reçu au moins une formation dans l'année | 6 500 | 4 000 |
 | OBJECTIF 3 : AMELIORER LE | PILOTAGE ET L'EFFICIENCE DANS LA GESTION DES CREDITS |  |  |  |
 | › Développer la culture de | Développer le contrôle de gestion | 1) production d'un tableau de bord mensuel | 12 | 12 |
-| › résultats et de suivi de la |  | de suivi budgétaire et des emplois |  |  |
-| + performance : créer des outils |  | 2) volume financier géré par responsable de | 1 250 000 | 1 750 000 |
+| › résultats et de suivi de la performance : créer des outils |  | de suivi budgétaire et des emplois |  |  |
+| + |  | 2) volume financier géré par responsable de | 1 250 000 | 1 750 000 |
 | › d'évaluations et de pilotage stratégique (contrôler |  | projets |  |  |
 | › l'utilisation des fonds et évaluer les résultats atteints) |  | 3) nombre de journées de mission par responsable de projets | 20 | 50 |
 | › | Développer la collecte de | rapport entre nombre de sites fournissant | 30% | 80% |
@@ -5940,10 +5939,10 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 | Consommation 2009 |  |  |  |
 | 01 | Aides multilatérales de |  |  |
 |  | développement solidaire | 50 000 | 50 000 |
-| 02 | Aides à la réinstallation des | 3 500 000 | 3 750 000 |
-| + | migrants dans leur pays d’origine | 1 615 298 | 1 615 298 |
-| 03 | Autres actions bilatérales de | 22 836 120 | 22 836 120 |
-| + | développement solidaire | 23 311 806 | 23 311 806 |
+| 02 | Aides à la réinstallation des migrants dans leur pays d’origine | 3 500 000 | 3 750 000 |
+| + |  | 1 615 298 | 1 615 298 |
+| 03 | Autres actions bilatérales de développement solidaire | 22 836 120 | 22 836 120 |
+| + |  | 23 311 806 | 23 311 806 |
 | Total des AE prévues en LFI |  | 26 336 120 | 26 586 120 |
 | Total des AE consommées |  | 24 977 104 | 24 977 104 |
 <!-- /tableau -->

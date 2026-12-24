@@ -1535,9 +1535,9 @@ Les crédits inscrits en LFI 2009 s’élevaient à 2,65 M€ en autorisations d
 | --- | --- |
 | allocation complémentaire | 0,16 |
 | Allocation temporaire d’attente | 1 |
-| + allocation des intermittents du spectacle (fonds transitoire) | 0,01 |
+| allocation des intermittents du spectacle (fonds transitoire) | 0,01 |
 | Prime exceptionnelle de retour à l’Emploi | 0 |
-| + prime de retour à l’emploi pour les Bénéficiaires du RMI et de l’API | 1,48 |
+| prime de retour à l’emploi pour les Bénéficiaires du RMI et de l’API | 1,48 |
 | Total | 2,65 |
 <!-- /tableau -->
 
@@ -2572,7 +2572,7 @@ Le coût moyen d’un agent (ETPT) sur la mission travail et emploi était de 79
 | › Contrats accompagnement DOM (transfert ministère Outre-mer) | 0,4 | 0,4 | 11,08 |
 | › Contrats emploi-jeune dans les DOM | - | 2,3 | 0,02 |
 | › IAE plan de relance | 7,7 | 7,7 | 1,95 |
-| + valorisation données statistiques et contrôle qualité pour dispositifs 102 |  |  | 12,55 |
+| › valorisation données statistiques et contrôle qualité pour dispositifs 102 |  |  | 12,55 |
 | 103 - Accompagnement des mutations économiques et développement de l’emploi | 91,1 | 91,1 | 43,88 |
 | Anticipation et accompagnement des conséquences des mutations économiques | 0,2 | 0,2 | - |
 | RSF | 0,2 | 0,2 | - |
@@ -2583,7 +2583,7 @@ Le coût moyen d’un agent (ETPT) sur la mission travail et emploi était de 79
 | Aide à l’emploi dans le secteur HCR – soutien petites entreprises (extras) | 0,2 | 0,2 | 0,23 |
 | PIJ création dans les DOM | 3,9 | 3,9 | 0,46 |
 | NACRE | 5,1 | 5,1 | 8,97 |
-| + valorisation données statistiques et contrôle qualité pour dispositifs 103 |  |  | 0,95 |
+| valorisation données statistiques et contrôle qualité pour dispositifs 103 |  |  | 0,95 |
 | Total pour la mission | 2 489,3 | 2 495,7 | 397,08 |
 <!-- /tableau -->
 
@@ -4161,17 +4161,17 @@ L’exécution totale ressort ainsi à 268,3 M€ en AE et 265,6 M€ en CP.
 |  | Heures autorisées (h) | Heures facturées (h) | Engagements associés (€) |
 | --- | --- | --- | --- |
 | janv-09 | 18 435 483 | 2 187 283 | 4 932 712 € |
-| + févr-09 | 20 373 797 | 5 349 650 | 13 156 287 € |
-| + mars-09 | 31 976 025 | 4 289 436 | 11 870 170 € |
-| + avr-09 | 34 064 154 | 5 502 635 | 17 158 630 € |
+| févr-09 | 20 373 797 | 5 349 650 | 13 156 287 € |
+| mars-09 | 31 976 025 | 4 289 436 | 11 870 170 € |
+| avr-09 | 34 064 154 | 5 502 635 | 17 158 630 € |
 | mai-09 | 20 848 989 | 6 921 764 | 22 922 859 € |
-| + juin-09 | 23 687 033 | 10 973 066 | 37 619 837 € |
-| + juil-09 | 28 575 126 | 9 708 889 | 34 042 890 € |
-| + août-09 | 16 943 815 | 8 563 974 | 30 384 397 € |
+| juin-09 | 23 687 033 | 10 973 066 | 37 619 837 € |
+| juil-09 | 28 575 126 | 9 708 889 | 34 042 890 € |
+| août-09 | 16 943 815 | 8 563 974 | 30 384 397 € |
 | sept-09 | 19 821 217 | 5 886 302 | 21 011 151 € |
-| + oct-09 | 20 377 315 | 5 888 550 | 21 135 951 € |
-| + nov-09 | 11 120 983 | 7 615 515 | 27 403 869 € |
-| + déc-09 | 24 278 151 | 7 405 022 | 26 697 526 € |
+| oct-09 | 20 377 315 | 5 888 550 | 21 135 951 € |
+| nov-09 | 11 120 983 | 7 615 515 | 27 403 869 € |
+| déc-09 | 24 278 151 | 7 405 022 | 26 697 526 € |
 <!-- /tableau -->
 
 Total 270 502 088 80 292 087 268 336 279 €
@@ -4591,17 +4591,17 @@ Ces crédits ont été entièrement consommés en 2009.
 |  | Heures autorisées (h) | AE › Heures facturées (h) | AE › Engagements associés (€) | CP › Paiements associés (€) |
 | --- | --- | --- | --- | --- |
 | janv-09 | 18 435 483 | 2 187 283 | 4 932 712 € | 29 440 € |
-| + févr-09 | 20 373 797 | 5 349 650 | 13 156 287 € | 5 114 572 € |
-| + mars-09 | 31 976 025 | 4 289 436 | 11 870 170 € | 10 379 629 € |
-| + avr-09 | 34 064 154 | 5 502 635 | 17 158 630 € | 16 328 687 € |
+| févr-09 | 20 373 797 | 5 349 650 | 13 156 287 € | 5 114 572 € |
+| mars-09 | 31 976 025 | 4 289 436 | 11 870 170 € | 10 379 629 € |
+| avr-09 | 34 064 154 | 5 502 635 | 17 158 630 € | 16 328 687 € |
 | mai-09 | 20 848 989 | 6 921 764 | 22 922 859 € | 21 530 277 € |
-| + juin-09 | 23 687 033 | 10 973 066 | 37 619 837 € | 31 347 142 € |
-| + juil-09 | 28 575 126 | 9 708 889 | 34 042 890 € | 31 250 236 € |
-| + août-09 | 16 943 815 | 8 563 974 | 30 384 397 € | 29 177 089 € |
+| juin-09 | 23 687 033 | 10 973 066 | 37 619 837 € | 31 347 142 € |
+| juil-09 | 28 575 126 | 9 708 889 | 34 042 890 € | 31 250 236 € |
+| août-09 | 16 943 815 | 8 563 974 | 30 384 397 € | 29 177 089 € |
 | sept-09 | 19 821 217 | 5 886 302 | 21 011 151 € | 25 432 892 € |
-| + oct-09 | 20 377 315 | 5 888 550 | 21 135 951 € | 26 402 834 € |
-| + nov-09 | 11 120 983 | 7 615 515 | 27 403 869 € | 33 397 039 € |
-| + déc-09 | 24 278 151 | 7 405 022 | 26 697 526 € | 35 159 773 € |
+| oct-09 | 20 377 315 | 5 888 550 | 21 135 951 € | 26 402 834 € |
+| nov-09 | 11 120 983 | 7 615 515 | 27 403 869 € | 33 397 039 € |
+| déc-09 | 24 278 151 | 7 405 022 | 26 697 526 € | 35 159 773 € |
 <!-- /tableau -->
 
 Total 270 502 088 80 292 087 268 336 279 € 265 549 609 €

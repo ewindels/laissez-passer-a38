@@ -944,8 +944,8 @@ Tableau 8 : Dépenses fiscales de la mission « Recherche et enseignement supér
 |  |  |  |  |  |  |  | B-II-k, 199 ter B, |
 |  | d’innovation |  |  |  |  |  |  |
 |  |  |  |  |  |  |  | 220 B, 223 O-1-b |
-| › Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes et les jeunes entreprises | Augmenter les dépenses | 2003 |  |  |  | 410 entreprises | code général des |
-| + | de recherche (jeunes |  | 2022 | 2030 | 11 |  | impôts 44 sexies A, |
+| › Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes et les jeunes entreprises | Augmenter les dépenses de recherche (jeunes | 2003 |  |  |  | 410 entreprises | code général des |
+| + |  |  | 2022 | 2030 | 11 |  | impôts 44 sexies A, |
 | ›› universitaires | entreprises) |  |  |  |  |  | 44 sexies-0 A |
 | + |  | 1991 |  |  |  | N.C. | code général des |
 | ›› Taxation au taux réduit des plus-values à long terme provenant | Augmenter les cessions de |  |  |  |  |  |  |

@@ -435,15 +435,15 @@ Tableau n° 5 : Mouvements de fongibilité asymétrique
 | --- | --- | --- | --- |
 | n°140 | 1er degré public | 861 654 | Financement du droit d'accueil pour les élèves des écoles primaires en application de la loi n°2008-790 du 20 août 2008 |
 | + |  | 75 000 | Financement de la rémunération d'un enseignant détaché auprès de la fondation pour l'éducation à la science |
-| + n°141 | 2nd degré public | 146 000 | Financement de la rémunération de deux enseignants détachés auprès de la fondation pour l'éducation à la science |
+| n°141 | 2nd degré public | 146 000 | Financement de la rémunération de deux enseignants détachés auprès de la fondation pour l'éducation à la science |
 | + |  | 452 292 | Financement de 6,36 ETP de l'ANRU dans le cadre du programme d'investissment d'avenir |
 |  |  | 669 446 | Financement de neuf enseignants détachés auprès de l'Institut de France |
 | n°230 n°214 | Vie de l'élève | 83 900 | Financement de la rémunérationde personneles mis à disposition de la MDPH de Seine et Marne |
 |  | Soutien | 70 000 | Financement de 700 visites médicales dans le cadre de la médecine de prévention dans l'académie de Guadeloupe |
-| + s/total MEN |  | 2 358 292 |  |
-| 143 | Enseignement technique agricole | 18 930 873 | Paiement des heures de suppléance, d'heures supplémentaires et d'heures d'enseignement dispensées par les personnels mentionnés à l'article R.813-7 du CRPM |
+| s/total MEN |  | 2 358 292 |  |
+| 143 s/total MAA | Enseignement technique agricole | 18 930 873 | Paiement des heures de suppléance, d'heures supplémentaires et d'heures d'enseignement dispensées par les personnels mentionnés à l'article R.813-7 du CRPM |
 | + |  | 216 000 | Financement de l'indemnité de formation allouée aux stagiaires enseignants et conseillers principaux |
-| + s/total MAA |  | 19 146 873 |  |
+| + |  | 19 146 873 |  |
 | Total mission |  | 21 505 165 |  |
 <!-- /tableau -->
 
@@ -518,22 +518,22 @@ Tableau n° 7 : Évolution des dépenses en AE/CP
 | Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI 2016 | Autorisations d'engagement (AE) en M€ › LFI 2017 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2016 | Autorisations d'engagement (AE) en M€ › Exécution 2017 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 20 193,35 | 21 525,73 | 6,6% | 20 443,76 | 21 573,81 | 5,5% |
-| + n°141 | 2nd degré public | 31 273,07 | 32 440,92 | 3,7% | 31 467,07 | 32 436,81 | 3,1% |
-| + n°230 | Vie de l'élève | 4 814,12 | 5 074,04 | 5,4% | 4 890,04 | 5 169,09 | 5,7% |
-| + n°139 | Enseignement privé | 7 203,35 | 7 434,72 | 3,2% | 7 255,41 | 7 477,41 | 3,1% |
+| n°141 | 2nd degré public | 31 273,07 | 32 440,92 | 3,7% | 31 467,07 | 32 436,81 | 3,1% |
+| n°230 | Vie de l'élève | 4 814,12 | 5 074,04 | 5,4% | 4 890,04 | 5 169,09 | 5,7% |
+| n°139 | Enseignement privé | 7 203,35 | 7 434,72 | 3,2% | 7 255,41 | 7 477,41 | 3,1% |
 | n°214 | Soutien | 2 141,82 | 2 178,79 | 1,7% | 2 288,40 | 2 228,98 | -2,6% |
-| + s/total ministère de l'éducation nationale |  | 65 625,71 | 68 654,19 | 4,6% | 66 344,67 | 68 886,10 | 3,8% |
-| + n°143 | Enseignement agricole | 1 384,52 | 1 417,67 | 2,4% | 1 370,19 | 1 396,41 | 1,9% |
+| s/total ministère de l'éducation nationale |  | 65 625,71 | 68 654,19 | 4,6% | 66 344,67 | 68 886,10 | 3,8% |
+| n°143 | Enseignement agricole | 1 384,52 | 1 417,67 | 2,4% | 1 370,19 | 1 396,41 | 1,9% |
 | Total mission |  | 67 010,23 | 70 071,86 | 4,6% | 67 714,86 | 70 282,50 | 3,8% |
 | Programmes |  | Crédits de paiement (CP) en M€ |  |  |  |  |  |
 |  |  | LFI 2016 | LFI 2017 | Evolution | Exécution 2016 | Exécution 2017 | Evolution |
 | › n°140 | 1er degré public | 20 193,35 | 21 525,73 | 6,6% | 20 443,41 | 21 573,75 | 5,5% |
-| + n°141 | 2nd degré public | 31 273,07 | 32 440,92 | 3,7% | 31 466,21 | 32 436,32 | 3,1% |
-| + n°230 | Vie de l'élève | 4 829,59 | 4 996,91 | 3,5% | 4 905,57 | 5 167,56 | 5,3% |
-| + n°139 | Enseignement privé | 7 203,35 | 7 434,72 | 3,2% | 7 255,40 | 7 477,15 | 3,1% |
+| › n°141 | 2nd degré public | 31 273,07 | 32 440,92 | 3,7% | 31 466,21 | 32 436,32 | 3,1% |
+| › n°230 | Vie de l'élève | 4 829,59 | 4 996,91 | 3,5% | 4 905,57 | 5 167,56 | 5,3% |
+| › n°139 | Enseignement privé | 7 203,35 | 7 434,72 | 3,2% | 7 255,40 | 7 477,15 | 3,1% |
 | › n°214 | Soutien | 2 185,62 | 2 195,82 | 0,5% | 2 287,68 | 2 277,61 | -0,4% |
-| + s/total ministère de l'éducation nationale |  | 65 684,99 | 68 594,09 | 4,4% | 66 358,28 | 68 932,39 | 3,9% |
-| + n°143 | Enseignement agricole | 1 384,52 | 1 417,67 | 2,4% | 1 370,26 | 1 396,40 | 1,9% |
+| › s/total ministère de l'éducation nationale |  | 65 684,99 | 68 594,09 | 4,4% | 66 358,28 | 68 932,39 | 3,9% |
+| › n°143 | Enseignement agricole | 1 384,52 | 1 417,67 | 2,4% | 1 370,26 | 1 396,40 | 1,9% |
 | Total mission |  | 67 069,51 | 70 011,76 | 4,4% | 67 728,54 | 70 328,78 | 3,8% |
 
 Sources : LFI, RAP 2015, Infocentre Chorus
@@ -826,10 +826,10 @@ schémas d’emplois, en ETP depuis la LFR-2 2012
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma d'emplois prévisionnels | 4 326 | 9 076 | 8 804 | 9 421 | 10 711 | 11 662 |
 | dont AED |  |  |  |  | 2 150 |  |
-| + hors AED |  |  |  |  | 8 561 |  |
+| hors AED |  |  |  |  | 8 561 |  |
 | Réalisation du schéma d'emplois | 4 068 | 5 159 | 8 720 | 9 606 | 9 073 | 9 665 |
 | dont AED |  |  |  |  | 1 325 |  |
-| + hors AED |  |  |  |  | 7 748 |  |
+| hors AED |  |  |  |  | 7 748 |  |
 | Créations d'emplois entre la LFR-2 2012 et la LFI 2017 |  |  |  |  |  | 54 000 |
 | Reste à créer / 54 000 |  |  |  |  |  | 0 |
 | Réalisation du schéma d'emplois entre 2012 et 2017 |  |  |  |  |  | 46 291 |
@@ -857,22 +857,22 @@ Tableau n° 14 : Bilan des créations d’emplois depuis 2012
 | Enseignants | 2 726 | 458 | -1 648 | 2 595 | 6 420 | 10 551 | 9 711 | 20 262 |
 | 1er degré | 1 000 | 0 | 1 095 | 811 | 3 411 | 6 317 | 4 311 | 10 628 |
 | 2nd degré | 0 | 0 | -500 | 1 450 | 2 509 | 3 459 | 4 400 | 7 859 |
-| + contractuels pour décharges | 1 726 | 458 | -2 183 |  |  | 1 |  | 1 |
-| + privé |  |  | -60 | 334 | 500 | 774 | 1 000 | 1 774 |
+| contractuels pour décharges | 1 726 | 458 | -2 183 |  |  | 1 |  | 1 |
+| privé |  |  | -60 | 334 | 500 | 774 | 1 000 | 1 774 |
 | Enseignants stagiaires | 0 | 11 476 | 10 247 | 6 276 | 1 591 | 29 590 | 0 | 29 590 |
 | 1er degré | 0 | 4 569 | 4 042 | 3 400 | 1 000 | 13 011 | 0 | 13 011 |
 | 2nd degré | 0 | 5 778 | 5 022 | 2 209 | 591 | 13 600 | 0 | 13 600 |
-| + privé | 0 | 1 129 | 1 183 | 667 | 0 | 2 979 | 0 | 2 979 |
+| privé | 0 | 1 129 | 1 183 | 667 | 0 | 2 979 | 0 | 2 979 |
 | Autres personnels | 1 600 | 500 | 500 | 550 | 550 | 3 700 | 1 951 | 5 651 |
 | Autres personnels hors T2 |  |  |  |  | 2 150 | 2 150 | 0 | 2 150 |
-| + rédéploiement des stagiaire M2 |  | -3 653 |  |  |  | -3 653 |  | -3 653 |
+| rédéploiement des stagiaire M2 |  | -3 653 |  |  |  | -3 653 |  | -3 653 |
 | Total | 4 326 | 8 781 | 9 099 | 9 421 | 10 711 | 42 338 | 11 662 | 54 000 |
 | CPE stagiaires pour calcul |  | 132 | 168 | 10 |  |  |  | 0 |
 | Conversion en moyens d'enseignement | 2012 | 2013 | 2014 | 2015 | 2016 | total 2012-2016 | 2017 | total 2012-2017 |
 | Enseignants | 1 000 | 7 563 | 3 684 | 5 728 | 7 216 | 25 191 | 9 711 | 34 902 |
-| + enseignants du 1er degré public | 1 000 | 3 046 | 2 355 | 2 511 | 3 911 | 12 823 | 4 311 | 17 134 |
-| + enseignants du 2nd degré public |  | 3 764 | 986 | 2 550 | 2 805 | 10 104 | 4 400 | 14 504 |
-| + enseignants du privé |  | 753 | 343 | 668 | 500 | 2 264 | 1 000 | 3 264 |
+| enseignants du 1er degré public | 1 000 | 3 046 | 2 355 | 2 511 | 3 911 | 12 823 | 4 311 | 17 134 |
+| enseignants du 2nd degré public |  | 3 764 | 986 | 2 550 | 2 805 | 10 104 | 4 400 | 14 504 |
+| enseignants du privé |  | 753 | 343 | 668 | 500 | 2 264 | 1 000 | 3 264 |
 | Non enseignants | 1 600 | 588 | 562 | 555 | 2 700 | 6 005 | 1 951 | 7 956 |
 | dont moyens apportés par les créations de CPE stagiaires |  | 88 | 62 | 5 | 0 |  |  |  |
 | Part de formation des stagiaires, décharges, redéploiement des M2 | 1 726 | 630 | 4 853 | 3 138 | 796 | 11 142 | 0 | 11 142 |
@@ -1028,11 +1028,11 @@ masse salariale au MEN
 | --- | --- | --- | --- |
 | Socle exécution 2016 (périmètre 2017), en M€ | 42 967,7 | 660,5 | 43 628,2 |
 | GVT négatif (effet noria) | -392,9 | -5,9 | -398,8 |
-| + schéma d’emploi | 283,0 | 2,3 | 285,3 |
-| + mesures générales | 380,0 | 5,6 | 385,6 |
-| + mesures catégorielles | 750,6 | 6,9 | 757,5 |
+| schéma d’emploi | 283,0 | 2,3 | 285,3 |
+| mesures générales | 380,0 | 5,6 | 385,6 |
+| mesures catégorielles | 750,6 | 6,9 | 757,5 |
 | GVT positif (mesures individuelles) | 647,4 | 12,4 | 659,8 |
-| + mesures diverses | 43,6 | 0,4 | 44,0 |
+| mesures diverses | 43,6 | 0,4 | 44,0 |
 | Exécution 2016 | 44 679,4 | 682,1 | 45 361,5 |
 <!-- /tableau -->
 
@@ -1516,7 +1516,7 @@ Annexe n° 1 : Mouvements administratifs en gestion
 | janvier 2017 112 du 31 | transfert | opérations de construction des lycées de Nouvelle-Calédonie et des établissements scolaires du second degré de Mayotte | 214 |  | 76 879 900 |
 | › Décret n°2017- |  | transfert de 16 ETPT à destination du programme 218 conduite et pilotage des politiques économiques et financières e la mission |  |  |  |
 | ›› février 2017 188 du 14 | transfert | Gestion des finances publiques et des ressources humaines pour renforcer les moyens de la DGAFP dans le cadre de ses nouvelles misions de DRH de l'État | 141 | -1360000 |  |
-| + Décret n°2017-1182 du 20 juillet 2017 | avance | annulation de crédits mis en réserve destinés à financer des dépenses relatives au service civique | 140 |  | -7 000 000 |
+| ›› Décret n°2017-1182 du 20 juillet 2017 | avance | annulation de crédits mis en réserve destinés à financer des dépenses relatives au service civique | 140 |  | -7 000 000 |
 | + |  |  | 141 |  | -19 000 000 |
 | + |  |  | 230 |  | -8 000 000 |
 | › |  |  | 139 |  | -11 000 000 |
@@ -1526,7 +1526,7 @@ Annexe n° 1 : Mouvements administratifs en gestion
 | ›› 729 du 3 mai 2017 | transfert | mission Gestion des finances publiques et des ressources humaines : facturation de prestations d'hébergement informatique | 214 |  | -319 700 |
 | ›› Décret n°2017- |  | transfert de 3 ETPT à destination du programme Coordination du travail gouvernemental de la mission Direction de l'action du gouvernement (1 |  |  |  |
 | ›› 1061 du 10 mai 2017 | transfert | ETPT pour le haut commissriat à lengagement civique, 2 ETPT pour la création de la délégation interministérielle à la langue française pour la cohésion sociale | 214 | -209 187 |  |
-| + Décret n°2017-1129 du 30 juin 2017 | transfert | transfert en provenance du programme 148 Fonction publique de la mission Gestion des finances publiques et des ressources humaines destiné au financement de l'apprentissage dans la fonction publique | 143 | 28 949 | 32 021 |
+| ›› Décret n°2017-1129 du 30 juin 2017 | transfert | transfert en provenance du programme 148 Fonction publique de la mission Gestion des finances publiques et des ressources humaines destiné au financement de l'apprentissage dans la fonction publique | 143 | 28 949 | 32 021 |
 | + |  |  | 140 |  | 1 538 833 |
 | + |  |  | 141 |  | 1 957 292 |
 | › |  |  | 214 |  | 6 166 747 |
@@ -1541,15 +1541,15 @@ Annexe n° 1 : Mouvements administratifs en gestion
 | Décret n° 2017- |  | transfert en provenance du programme 123 Conditions de vie outre-mer de la mission Outre- |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | 1293 du 21 août 2017 | transfert | mer destiné à la dotation en faveur des établissments scolaire du 2nd degré de Polynésie française et à la construction d'un institut de la réussite éducative à Saint Pierre et Miquelon | 214 |  | 2 800 000 |
-| › Décret n° 2017- |  | transfert de 5 ETPT à destination du programme 217 Conduite et pilotage des politiques de l'écologie de la mission Ecologie, développement |  |  |  |
-| + 1319 du 4 septembre 2017 | transfert | et aménagement durables destinés à financer l'ouverture de postes afin de renforcer et développer les classes de BTS dans les lycées professionnels maritimes | 141 | -379 033 |  |
+| › Décret n° 2017-1319 du 4 septembre 2017 | transfert | transfert de 5 ETPT à destination du programme 217 Conduite et pilotage des politiques de l'écologie de la mission Ecologie, développement |  |  |  |
+| + |  | et aménagement durables destinés à financer l'ouverture de postes afin de renforcer et développer les classes de BTS dans les lycées professionnels maritimes | 141 | -379 033 |  |
 | ›› Décret 2017- |  | transfert à destination du programme 334 Livre et industries culturelles pour financer le surcoût de |  |  |  |
 | ›› 1420 du 2 octobre 2017 | transfert | l'acheminement des manuels par voie aérienne suite à la réforme simultanée des programmes de l'école primaire et du collège | 141 |  | -366 000 |
-| ›› Décret n° 2017- |  | transfert à destination du programme 129 Coordination du travail gouvernemental de la |  |  |  |
-| + 1546 du 8 novembre 2017 | transfert | mission Direction de l'action du gouvernement destiné à finacer le plan de mobilisation contre la haine et les discriminations envers les personnes LGBT | 230 |  | -130 000 |
+| ›› Décret n° 2017-1546 du 8 novembre 2017 | transfert | transfert à destination du programme 129 Coordination du travail gouvernemental de la |  |  |  |
+| + |  | mission Direction de l'action du gouvernement destiné à finacer le plan de mobilisation contre la haine et les discriminations envers les personnes LGBT | 230 |  | -130 000 |
 | ›› Décret n° 2017-1623 du 28 novembre 2017 | virement | Programme 140 : transfert à destinationdu programme 150 au titre de la formation des psychologues de l'éducation nationale, Programme 141 : transfert à destination du programme 231 au titre du financement des dispositifs parcours d'excellence | 140 |  | -160 000 |
 | + |  |  | 141 |  | -500 000 |
-| + Décret n° 2017-1639 du 30 novembre 2017 | avance | ouverture de crédits afin d'assurer les rémunérations de décembre, annulation de crédits mis en réserve en hors titre 2 | 140 | 59 231 440 | -1 740 000 |
+| ›› Décret n° 2017-1639 du 30 novembre 2017 | avance | ouverture de crédits afin d'assurer les rémunérations de décembre, annulation de crédits mis en réserve en hors titre 2 | 140 | 59 231 440 | -1 740 000 |
 | + |  |  | 141 | 115 936 654 | -6 665 000 |
 | › |  |  | 230 | 219 169 787 | -26 800 000 |
 | › |  |  | 139 | 50 012 661 | -1 240 000 |
@@ -1557,7 +1557,7 @@ Annexe n° 1 : Mouvements administratifs en gestion
 | › |  |  | 143 | -985 505 | -3 886 809 |
 | › Décret n° 2017- |  | transfert d'un ETPT vers le programme 216 au |  |  |  |
 | ›› 1659 du 6 décembre 2017 | transfert | titre de la reconstruction des iles de Saint-Martin et Saint-Barthélémy suite aux cyclones | 214 | -75 000 |  |
-| + Décret n° 2017-1661 du 6 décembre 2017 | virement | redéploiement de crédits de personnel dans le cadre des travaux de fin de gestion | 141 | -20 000 000 |  |
+| ›› Décret n° 2017-1661 du 6 décembre 2017 | virement | redéploiement de crédits de personnel dans le cadre des travaux de fin de gestion | 141 | -20 000 000 |  |
 | + |  |  | 139 | 10 000 000 |  |
 | + |  |  | 140 | 4 500 000 |  |
 | ›› Décret n° 2017-1669 du 6 décembre 2017 | transfert | transfert en provenance du ministère chargé de la ville destiné à assure le remboursement des personnels mis à diposition dans le cadre du dispositif des délégués du préfet | 140 | 1 004 000 |  |

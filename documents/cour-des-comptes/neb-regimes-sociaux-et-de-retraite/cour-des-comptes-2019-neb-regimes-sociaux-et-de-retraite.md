@@ -331,8 +331,8 @@ Crédits autorisés et exécutés par action (AE=CP, en M€)
 | dont CFA | 95,4 | 97,7 | 2,6 |
 | P197 | 815,7 | 825,6 | 9,9 |
 | 01 - régime de retraite et de sécurité sociale des marins | 815,7 | 825,6 | 9,9 |
-| + titre 3 - dépenses de fonctionnement | 10,7 | 10,7 | 0,0 |
-| + titre 6 - dépenses d'intervention | 805,0 | 814,9 | 9,9 |
+| titre 3 - dépenses de fonctionnement | 10,7 | 10,7 | 0,0 |
+| titre 6 - dépenses d'intervention | 805,0 | 814,9 | 9,9 |
 | P195 | 1 305,1 | 1 305,1 | 0,0 |
 | 01 - versement au fonds de retraites de la CANSSM | 1 101,5 | 1 101,5 | 0,0 |
 | 02 - régime de la SEITA | 146,9 | 147,4 | 0,5 |
@@ -341,7 +341,7 @@ Crédits autorisés et exécutés par action (AE=CP, en M€)
 | 11 - régime de retraite complémentaire des exploitants agricoles | 55 | 55 | 0 |
 | Total | 6 284,3 | 6 186,2 | -98,1 |
 | titre 3 - dépenses de fonctionnement | 10,7 | 10,7 | 0,0 |
-| + titre 6 - dépenses d'intervention | 6 273,6 | 6 175,5 | -98,1 |
+| titre 6 - dépenses d'intervention | 6 273,6 | 6 175,5 | -98,1 |
 <!-- /tableau -->
 
 Source : DAM, DB, DGTIM
@@ -695,7 +695,7 @@ Dépenses de fonctionnement de l’ENIM depuis 2013, en M€ courants
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | objectif de la |  |  |  |  |  |  |  |  | 294 |
 |  | COG | 410 | 390 | 370 | 344 | 332 | 319 | 307 |  |  |
-| + exécution |  | 395 | 374 | 364 | 344 | 326 | 314 | 301 |  |  |
+| exécution |  | 395 | 374 | 364 | 344 | 326 | 314 | 301 |  |  |
 |  | Dépenses de personnel |  |  |  |  |  |  |  |  |  |
 | objectif de la COG exécution |  | 25,8 | 25,1 | 24,24 | 21,72 | 21,77 | 21,04 | 20,5 |  | 20 |
 | + |  | 22,46 | 21,85 | 22,22 | 21,54 | 20,87 | 20,4 | 20 |  |  |

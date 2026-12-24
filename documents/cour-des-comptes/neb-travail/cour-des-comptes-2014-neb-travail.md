@@ -244,11 +244,11 @@ et emploi en 2014
 | LFR | 0,03 | -499,44 | 0,00 | -3,25 | -24,00 | -526,66 |
 | Total des mouvements de crédits | 501,30 | -384,17 | -39,66 | -26,76 | 0,00 | 50,71 |
 | dont : |  |  |  |  |  | 0,00 |
-| + reports | 44,53 | 70,34 | 15,31 | 12,92 | 0,00 | 143,10 |
-| + virements | 0,00 | -1,27 | 0,00 | 1,27 | 0,00 | 0,00 |
-| + transferts | -27,00 | 0,00 | 0,00 | -29,26 | 0,00 | -56,26 |
+| reports | 44,53 | 70,34 | 15,31 | 12,92 | 0,00 | 143,10 |
+| virements | 0,00 | -1,27 | 0,00 | 1,27 | 0,00 | 0,00 |
+| transferts | -27,00 | 0,00 | 0,00 | -29,26 | 0,00 | -56,26 |
 | décrets d’avances | 483,77 | -453,24 | -54,97 | -5,86 | 0,00 | -30,30 |
-| + répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Annulations | 0,00 | 0,00 | 0,00 | -5,83 |  | -5,83 |
 | Fonds de concours et att. produits | 18,12 | 20,83 | 0,00 | 17,33 | 0,00 | 56,28 |
 | Total des crédits disponibles | 8 086,15 | 2 793,42 | 82,51 | 763,39 | 126,00 | 11 851,47 |
@@ -262,11 +262,11 @@ et emploi en 2014
 | LFR | 0,03 | -167,48 |  | -3,25 | -24,00 | -194,70 |
 | Total des mouvements de crédits | 33,87 | 24,29 | -5,79 | -25,32 | 0,00 | 27,05 |
 | dont : |  |  |  |  |  | 0,00 |
-| + reports | 40,87 | 175,97 | 14,87 | 25,76 | 0,00 | 257,47 |
-| + virements | 0,00 | -1,27 | 0,00 | 1,27 | 0,00 | 0,00 |
-| + transferts | -27,00 | 0,00 | 0,00 | -40,43 | 0,00 | -67,43 |
+| reports | 40,87 | 175,97 | 14,87 | 25,76 | 0,00 | 257,47 |
+| virements | 0,00 | -1,27 | 0,00 | 1,27 | 0,00 | 0,00 |
+| transferts | -27,00 | 0,00 | 0,00 | -40,43 | 0,00 | -67,43 |
 | décrets d’avances | 20,00 | -150,41 | -20,66 | -6,09 | 0,00 | -157,16 |
-| + répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Annulations | 0,00 | 0,00 | 0,00 | -5,83 | 0,00 | -5,83 |
 | Fonds de concours et att. produits | 18,12 | 20,83 | 0,00 | 17,33 | 0,00 | 56,28 |
 | Total des crédits disponibles | 7 292,47 | 2 756,78 | 63,83 | 774,90 | 126,00 | 11 013,98 |
@@ -417,21 +417,19 @@ et emplois d’avenir réalisés entre 2010 et 2014
 |  | RSA (personne isolée) | 460,09 | 466,99 | 474,93 | 484,33 | 499,31 |
 |  | taux de prise en |  |  |  |  |  |
 |  | charge du SMIC | 89,9% | 79,6% | 80,5% | 82,0% | 82,1% |
-| + | durée totale (mois) | 8,49 | 6,82 | 7,00 | 8,36 | 9,66 |
+|  | durée totale (mois) | 8,49 | 6,82 | 7,00 | 8,36 | 9,66 |
 | CAE | durée hebdomadaire |  |  |  |  |  |
 |  | (heures) | 23,25 | 21,90 | 21,86 | 21,85 | 21,64 |
 |  | part des contrats |  |  |  |  |  |
 |  | financés par CG taux de prise en | 11,8% | 19,9% | 20,0% | 20,9% | 17,8% |
 |  | charge du SMIC | 44,1% | 30,7% | 32,6% | 31,9% | 32,4% |
 |  | durée totale (mois) | 10,08 | 10,08 | 8,90 | 8,02 | 7,92 |
-| CIE | durée hebdomadaire |  |  |  |  |  |
-| + | (heures) | 32,28 | 21,90 | 30,85 | 30,84 | 31,28 |
+| CIE | durée hebdomadaire (heures) | 32,28 | 21,90 | 30,85 | 30,84 | 31,28 |
 |  | part des contrats |  |  |  |  |  |
 |  | financés par CG taux de prise en | 5,6% | 10,0% | 11,7% | 21,0% | 11,6% |
 | Emplois d'avenir | charge du SMIC |  |  | 73,5% | 72,6% | 65,4% |
 |  | durée totale (mois) |  |  | 24,60 | 22,83 | 21,61 |
-|  | durée hebdomadaire |  |  |  |  |  |
-| + | (heures) |  |  | 34,59 | 31,73 | 33,73 |
+|  | durée hebdomadaire (heures) |  |  | 34,59 | 31,73 | 33,73 |
 <!-- /tableau -->
 
 Source : DGEFP
@@ -1560,12 +1558,12 @@ Taux de retour à l’emploi
 | en % (reprise d'emploi pour les inscrits à Pôle emploi en catégorie A, B ou C) | réalisation 2011 | réalisation 2012 | réalisation 2013 | cible 2014 | prévision 2014 - PAP 2014 | prévision 2014 - PAP 2015 | réalisation 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | tous publics | 4,6 | 4,3 | 3,9 | nd | 10 | 4,5 | 3,7 |
-| + tous publics - retour à l'emploi durable | 3,1 | 2,6 | 2,5 | nd | nd | 2,7 | 2,4 |
-| + bénéficiaires du RSA | 3,7 | 3,3 | 3,0 | nd | nd | 3,3 | 2,7 |
-| + seniors de plus de 50 ans | 2,5 | 2,2 | 2,0 | nd | nd | 2,2 | 1,8 |
+| tous publics - retour à l'emploi durable | 3,1 | 2,6 | 2,5 | nd | nd | 2,7 | 2,4 |
+| bénéficiaires du RSA | 3,7 | 3,3 | 3,0 | nd | nd | 3,3 | 2,7 |
+| seniors de plus de 50 ans | 2,5 | 2,2 | 2,0 | nd | nd | 2,2 | 1,8 |
 | bénéficiaires de l'ASS | 1,3 | 1,2 | 1,1 | nd | nd | 1,2 | 1 |
-| + travailleurs handicapés | 2,1 | 1,9 | 1,7 | 2,1 | 2,1 | 1,8 | 1,6 |
-| + personnes résidant en ZUS | 3,8 | 3,5 | 3,1 | nd | nd | 3,4 | 3 |
+| travailleurs handicapés | 2,1 | 1,9 | 1,7 | 2,1 | 2,1 | 1,8 | 1,6 |
+| personnes résidant en ZUS | 3,8 | 3,5 | 3,1 | nd | nd | 3,4 | 3 |
 <!-- /tableau -->
 
 Source : PAP 2014 et projet de RAP 2014

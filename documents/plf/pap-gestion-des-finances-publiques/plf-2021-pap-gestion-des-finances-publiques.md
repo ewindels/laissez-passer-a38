@@ -6851,7 +6851,7 @@ INDICATEURS IMMOBILIERS
 | Surface | 1 | SUB du parc | m2 |  | 367 476 |  | 36 7476 |  |
 | + | 2 | SUN du parc | m2 |  | 196 056 |  | 196 056 |  |
 | + | 3 | SUB du parc domanial | m2 |  | 228 808 |  | 228 808 |  |
-| + pation | 4 | Ratio SUN / ETPT | m2 / PT |  | 12,74 |  | 12,74 |  |
+| pation | 4 | Ratio SUN / ETPT | m2 / PT |  | 12,74 |  | 12,74 |  |
 |  | 5 | Coût de l’entretien courant | € |  | 5 262 000 |  | 5 262 000 |  |
 |  | 6 | Ratio entretien courant / SUB | € / m2 |  | 14,32 |  | 14,32 |  |
 | Entretien lourd | 7 | Coût de l’entretien lourd * (parc domanial et quasi-propriété) | € | AE | AE | 4 506 000 | AE | 4 506 000 |

@@ -6142,10 +6142,10 @@ MESURES CATÉGORIELLES
 | › Passage au 9e échelon de l’échelle 6 de la catégorie C | 500 15 960 | C A, B et C | Personnels de catégorie A, contrôleurs, agents de constatation | 07-2017 01-2017 | 6 12 | 506 567 | 1 013 134 |
 | › Mise en œuvre du protocole PPCR |  |  |  |  |  | 5 845 705 | 5 845 705 |
 | Mesures indemnitaires |  |  |  |  |  | 1 621 792 | 1 621 792 |
-| + diverses mesures indemnitaires | 1 500 | A+, A et B Toutes |  | 01-2017 01-2017 | 12 12 | 335 000 | 335 000 |
+| diverses mesures indemnitaires | 1 500 | A+, A et B Toutes |  | 01-2017 01-2017 | 12 12 | 335 000 | 335 000 |
 | Indemnité mensuelle de technicité |  |  |  |  |  | 1 286 792 | 1 286 792 |
 | Transformations d’emploi (requalification) |  |  |  |  |  | 200 000 | 600 000 |
-| + mesure spécifique | 50 | B et C |  | 09-2017 | 4 | 200 000 | 600 000 |
+| mesure spécifique | 50 | B et C |  | 09-2017 | 4 | 200 000 | 600 000 |
 | Total |  |  |  |  |  | 8 832 529 | 11 108 421 |
 <!-- /tableau -->
 
@@ -6914,7 +6914,7 @@ EFFECTIFS
 | + | 440 |
 | 878 | 898 |
 | + | 493 |
-| + otal | 1872 |
+| otal | 1872 |
 <!-- /tableau -->
 
 A

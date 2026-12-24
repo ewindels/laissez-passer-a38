@@ -1383,18 +1383,18 @@ Annexe n° 2 : estimation des dépenses fiscales de la Mission Économie en 2023
 | Mesures chiffrées du programme 134 | 7 353 |
 | Total des dépenses fiscales chiffrées | 7 418 |
 | Mesures pérennes évaluées pour 2019-2022 mais non chiffrées pour 2023 | 508 |
-| + n°120124 | 168 |
-| + n°140117 | 300 |
-| + n°150708 | 40 |
+| n°120124 | 168 |
+| n°140117 | 300 |
+| n°150708 | 40 |
 | Mesures couvertes par une baisse de taux provisoire | 1 382 |
-| + n°820201 | 223 |
-| + n°820202 | 86 |
-| + n°820203 | 1 052 |
+| n°820201 | 223 |
+| n°820202 | 86 |
+| n°820203 | 1 052 |
 | n°820206 | 21 |
 | Coût des taux de TVA réduits supporté par les ASSO et les APUL | 2 297 |
-| + n°730205 | 479 |
-| + n°730206 | 147 |
-| + n°730221 | 1 671 |
+| n°730205 | 479 |
+| n°730206 | 147 |
+| n°730221 | 1 671 |
 | Coût total 2023 estimé pour l'État | 9 308 |
 | Cout total 2023 estimé pour l'ensemble des administrations publiques | 11 605 |
 <!-- /tableau -->

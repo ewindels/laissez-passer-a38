@@ -499,12 +499,12 @@ Malgré l’augmentation du nombre de centres de santé, il semble difficile d�
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 81,6 | 81,6 | 82 | 82 | 82 | 84 |
-| + b) élèves se déclarant handicapés | % | 61,9 | 61,9 | 62 | 62 | 62 | 65 |
+| b) élèves se déclarant handicapés | % | 61,9 | 61,9 | 62 | 62 | 62 | 65 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 17,8 | 17,8 | 18 | 18 | 18 | 19 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 20,5 | 20,5 | 20 | 20 | 20 | 19 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 26,9 | 26,9 | 26 | 26 | 26 | 25 |
-| + b) élèves se déclarant handicapés | % | 40,6 | 40,6 | 35 | 35 | 35 | 30 |
+| b) élèves se déclarant handicapés | % | 40,6 | 40,6 | 35 | 35 | 35 | 30 |
 <!-- /tableau -->
 
 Précisions méthodologiques

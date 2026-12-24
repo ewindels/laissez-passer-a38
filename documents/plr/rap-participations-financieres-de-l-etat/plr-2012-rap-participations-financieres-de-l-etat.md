@@ -456,14 +456,14 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |  |  |
 | Consommation 2012 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 620 000 000 | 620 000 000 | 620 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 3 480 680 245 | 3 480 680 245 |  |
-| 03 | Achats ou souscriptions de titres, |  | 270 000 000 | 270 000 000 | 270 000 000 |
-| + | parts ou droits de société |  | 215 146 540 | 215 146 540 |  |
-| 04 | Autres investissements financiers |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + | de nature patrimoniale |  | 3 490 033 | 3 490 033 |  |
-| 05 | Prestations de services : | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 428 230 |  | 428 230 |  |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 620 000 000 | 620 000 000 | 620 000 000 |
+| + |  |  | 3 480 680 245 | 3 480 680 245 |  |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 270 000 000 | 270 000 000 | 270 000 000 |
+| + |  |  | 215 146 540 | 215 146 540 |  |
+| 04 | Autres investissements financiers de nature patrimoniale |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  |  | 3 490 033 | 3 490 033 |  |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | 428 230 |  | 428 230 |  |
 | 06 | Versements au profit du |  |  |  |  |
 |  | Mécanisme européen de stabilité |  | 6 523 488 000 | 6 523 488 000 |  |
 |  | (nouveau) |  |  |  |  |
@@ -483,14 +483,14 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |  |  |
 | Consommation 2012 |  |  |  |  |  |
-| › 01 | Augmentations de capital, |  | 620 000 000 | 620 000 000 | 620 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 3 480 680 245 | 3 480 680 245 |  |
-| ›› 03 | Achats ou souscriptions de titres, |  | 270 000 000 | 270 000 000 | 270 000 000 |
-| + | parts ou droits de société |  | 215 146 540 | 215 146 540 |  |
+| › 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 620 000 000 | 620 000 000 | 620 000 000 |
+| + |  |  | 3 480 680 245 | 3 480 680 245 |  |
+| ›› 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 270 000 000 | 270 000 000 | 270 000 000 |
+| + |  |  | 215 146 540 | 215 146 540 |  |
 | ›› 04 | Autres investissements financiers |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + | de nature patrimoniale |  | 3 490 033 | 3 490 033 |  |
+| ›› | de nature patrimoniale |  | 3 490 033 | 3 490 033 |  |
 | ›› 05 | Prestations de services : | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 428 230 |  | 428 230 |  |
+| ›› | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 428 230 |  | 428 230 |  |
 | ›› 06 | Versements au profit du |  |  |  |  |
 | › | Mécanisme européen de stabilité |  | 6 523 488 000 | 6 523 488 000 |  |
 | › | (nouveau) |  |  |  |  |

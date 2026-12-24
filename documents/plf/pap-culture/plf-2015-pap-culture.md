@@ -7721,20 +7721,20 @@ Les fonds de concours prévus correspondent, notamment, à la participation de c
 | dont titularisation des enseignants des ENSA | 5.000.000 |
 | Institut national du patrimoine | 6.196.457 |
 | École du Louvre | 1.879.865 |
-| + so us-to tal architecture et patrimo ine | 56.098.943 |
+| so us-to tal architecture et patrimo ine | 56.098.943 |
 | École nationale supérieure des beaux-arts | 7.356.860 |
 | École nationale supérieure des arts décoratifs | 11.118.476 |
 | École nationale supérieure de création industrielle | 3.682.400 |
 | Écoles d'art en région | 8.919.373 |
 | Académie de France à Rome | 4.790.941 |
-| + so us-to tal arts plastiques | 35.868.050 |
+| so us-to tal arts plastiques | 35.868.050 |
 | Conservatoire national supérieur d'art dramatique | 3.617.629 |
 | Conservatoire national supérieur de musique de Paris | 25.220.894 |
 | Conservatoire national supérieur de musique de Lyon | 12.953.330 |
 | Centre national du cirque | 3.297.800 |
-| + so us-to tal spectacle vivant | 45.089.653 |
+| so us-to tal spectacle vivant | 45.089.653 |
 | M ise en œuvre de la loi n° 2012-347 du 12 mars 2012 | 2.402.539 |
-| + projets de communautés d'universités et d'établissements | 800.000 |
+| projets de communautés d'universités et d'établissements | 800.000 |
 | T OT A L | 140.259.185 |
 <!-- /tableau -->
 
@@ -7820,13 +7820,13 @@ Ces crédits correspondent aux bourses d’études et aides individuelles qui s�
 |  | montant du besoin pour l'année civile 2015 |
 | --- | --- |
 | Bourses sur critères sociaux | 31 165 573 |
-| + aide spécifique pour les déplacements des étudiants d'outre-mer | 189 723 |
-| + aide au mérite | 588 948 |
-| + frais de gestion CNOUS (2% du total) | 667 136 |
+| aide spécifique pour les déplacements des étudiants d'outre-mer | 189 723 |
+| aide au mérite | 588 948 |
+| frais de gestion CNOUS (2% du total) | 667 136 |
 | FNAUA | 500 000 |
 | AFR AES, BCS INP | 413 513 |
-| + bourses mobilité écoles d'architecture | 1 300 000 |
-| + aides individuelles aux élèves des CRR et CRD | 1 100 000 |
+| bourses mobilité écoles d'architecture | 1 300 000 |
+| aides individuelles aux élèves des CRR et CRD | 1 100 000 |
 | TOTAL | 35 924 893 |
 <!-- /tableau -->
 
@@ -7903,18 +7903,18 @@ Les dotations en fonds propres des établissements d’enseignement supérieur c
 | dont titularisation des enseignants des ENSA | - |
 | Institut national du patrimoine | 98 010 |
 | École du Louvre | 245 025 |
-| + sous-total architecture et patrimoine | 2 843 035 |
+| sous-total architecture et patrimoine | 2 843 035 |
 | École nationale supérieure des beaux-arts | 392 039 |
 | École nationale supérieure des arts décoratifs | 468 458 |
 | École nationale supérieure de création industrielle | 271 489 |
 | Écoles d'art en région | 2 532 064 |
 | Académie de France à Rome | 427 781 |
-| + sous-total arts plastiques | 4 091 831 |
+| sous-total arts plastiques | 4 091 831 |
 | Conservatoire national supérieur d'art dramatique | 98 011 |
 | Conservatoire national supérieur de musique de Paris | 196 021 |
 | Conservatoire national supérieur de musique de Lyon | 735 076 |
 | Centre national du cirque | 68 607 |
-| + sous-total spectacle vivant | 1 097 715 |
+| sous-total spectacle vivant | 1 097 715 |
 | TOTAL | 8 032 581 |
 <!-- /tableau -->
 

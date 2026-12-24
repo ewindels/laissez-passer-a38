@@ -270,7 +270,7 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 | Ancrer la compétitivité sur l’innovation | 135 |
 | + | 103 |
 | › Recherche et développement dans le domaine de l'aéronautique civile | 135 |
-| + (Enseignement supérieur, recherche et innovation) | 103 |
+| › (Enseignement supérieur, recherche et innovation) | 103 |
 | Total | 135 |
 | + | 103 |
 <!-- /tableau -->
@@ -401,8 +401,8 @@ L’observation de l’évolution de la position de la France par défi n’est 
 | Part mondiale Unité Gestion sobre des | 2002 réalisation | 2007 réalisation | 2012 réalisation | 2013 réalisation | 2014 réalisation | 2015 réalisation | 2016 réalisation provisoire | 2017 Prévision actualisée | 2018 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ressources et adaptation au % | 4,4 | 3,8 | 3,4 | 3,2 | 3,2 | 3,1 | 3,1 | 3,0 | 2,9 |
-| changement climatique Une énergie propre, sûre et % efficace Stimuler le renouveau % industriel Santé et bien-être % Sécurité alimentaire et défi % démographique Mobilité et systèmes % urbains durables Société de l’information et % de la communication Sociétés innovantes, % intégrantes et adaptatives Une ambition spatiale pour % l’Europe Liberté et sécurité de | 4,7 4,4 4,8 4,4 3,4 5,2 3,4 * | 4,1 3,9 4,1 3,6 3,2 4,5 3,1 * | 3,6 3,4 3,6 3,0 3,0 4,1 2,9 * | 3,5 3,2 3,4 2,9 2,8 3,8 2,7 * | 3,4 3,1 3,3 2,9 2,7 3,7 2,6 * | 3,3 3,1 3,3 2,8 2,7 3,7 2,6 * | 3,3 3,0 3,2 2,8 2,7 3,7 2,6 * | 3,2 3,0 3,1 2,6 2,7 3,6 2,6 * | 3,1 2,9 3,0 2,5 2,7 3,6 2,5 * |
-| + l’Europe, de ses citoyens et % de ses résidents | 3,4 | 3,3 | 3,1 | 2,9 | 2,8 | 2,8 | 2,8 | 2,8 | 2,8 |
+| changement climatique Une énergie propre, sûre et % efficace Stimuler le renouveau % industriel Santé et bien-être % Sécurité alimentaire et défi % démographique Mobilité et systèmes % urbains durables Société de l’information et % de la communication Sociétés innovantes, % intégrantes et adaptatives Une ambition spatiale pour % l’Europe Liberté et sécurité de l’Europe, de ses citoyens et % de ses résidents | 4,7 4,4 4,8 4,4 3,4 5,2 3,4 * | 4,1 3,9 4,1 3,6 3,2 4,5 3,1 * | 3,6 3,4 3,6 3,0 3,0 4,1 2,9 * | 3,5 3,2 3,4 2,9 2,8 3,8 2,7 * | 3,4 3,1 3,3 2,9 2,7 3,7 2,6 * | 3,3 3,1 3,3 2,8 2,7 3,7 2,6 * | 3,3 3,0 3,2 2,8 2,7 3,7 2,6 * | 3,2 3,0 3,1 2,6 2,7 3,6 2,6 * | 3,1 2,9 3,0 2,5 2,7 3,6 2,5 * |
+| + | 3,4 | 3,3 | 3,1 | 2,9 | 2,8 | 2,8 | 2,8 | 2,8 | 2,8 |
 | Part européenne (UE 28) Unité Gestion sobre des | 2002 réalisation | 2007 réalisation | 2012 réalisation | 2013 réalisation | 2014 réalisation | 2015 réalisation | 2016 réalisation provisoire | 2017 Prévision actualisée | 2018 Prévision |
 | ressources et adaptation % au changement climatique | 12,7 | 11,7 | 11,6 | 11,2 | 11,2 | 11,0 | 10,9 | 10,8 | 10,7 |
 | Une énergie propre, sûre et efficace % | 14,0 | 13,5 | 13,0 | 12,8 | 12,6 | 12,4 | 12,3 | 12,2 | 12,0 |
@@ -411,7 +411,7 @@ L’observation de l’évolution de la position de la France par défi n’est 
 | Sécurité alimentaire et défi démographique % | 12,6 | 10,8 | 10,1 | 9,8 | 9,8 | 9,7 | 9,6 | 9,5 | 9,4 |
 | › Mobilité et systèmes urbains durables % | 11,4 | 11,3 | 10,9 | 10,7 | 10,3 | 10,2 | 10,0 | 9,9 | 9,7 |
 | Société de l’information et de la communication % | 15,3 | 14,4 | 13,8 | 13,5 | 13,3 | 13,4 | 13,4 | 13,2 | 13,0 |
-| + intégrantes et adaptatives Sociétés innovantes, % | 10,7 | 9,5 | 8,4 | 7,9 | 7,6 | 7,6 | 7,6 | 7,5 | 7,5 |
+| intégrantes et adaptatives Sociétés innovantes, % | 10,7 | 9,5 | 8,4 | 7,9 | 7,6 | 7,6 | 7,6 | 7,5 | 7,5 |
 <!-- /tableau -->
 
 <!-- p. 16 -->

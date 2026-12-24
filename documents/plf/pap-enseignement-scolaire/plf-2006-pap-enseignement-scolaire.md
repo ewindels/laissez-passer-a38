@@ -2473,13 +2473,13 @@ Les personnels enseignants du 2nd degré devant élèves dans les EPLE : répart
 
 | Corps | Collèges | EREA | LEGT | LP | Total |
 | --- | --- | --- | --- | --- | --- |
-| certifiés et assimilés | 154 192 | 292 | 89 976 | 3 444 | 247 904 |
-| + adjoints et. chargés ens. | 2 411 | 7 | 773 | 367 | 3 558 |
-| + professeurs chaire sup. |  |  | 2 148 |  | 2 148 |
-| + agrégés | 9 236 | 27 | 37 993 | 306 | 47 562 |
+| certifiés et assimilés adjoints et. chargés ens. professeurs chaire sup. | 154 192 | 292 | 89 976 | 3 444 | 247 904 |
+| + | 2 411 | 7 | 773 | 367 | 3 558 |
+| + |  |  | 2 148 |  | 2 148 |
+| agrégés | 9 236 | 27 | 37 993 | 306 | 47 562 |
 | PEGC | 14 340 | 14 | 18 | 22 | 14 394 |
 | PLP | 3 479 | 806 | 13 152 | 45 324 | 62 761 |
-| + autres titulaires | 6 498 | 507 | 5 | 9 | 7 019 |
+| autres titulaires | 6 498 | 507 | 5 | 9 | 7 019 |
 | Total | 190 156 | 1 653 | 144 065 | 49 472 | 385 346 |
 <!-- /tableau -->
 
@@ -9995,13 +9995,13 @@ Indicateur n° 2 : Nombre d’épreuves d’examens et de concours annulées et 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre |  |  | nd |  | 0 | 0 |
-| + nombre |  |  | nd |  | 0 | 0 |
-| + nombre |  |  | nd |  | 0 | 0 |
-| + nombre |  |  | nd |  | 0 | 0 |
+| nombre |  |  | nd |  | 0 | 0 |
+| nombre |  |  | nd |  | 0 | 0 |
+| nombre |  |  | nd |  | 0 | 0 |
 | nombre | 0 |  | 0 |  | 0 | 0 |
-| + nombre | 0 |  | 0 |  | 0 | 0 |
-| + nombre |  |  | 2 |  | 0 | 0 |
-| + nombre |  |  | 1915 |  | 0 | 0 |
+| nombre | 0 |  | 0 |  | 0 | 0 |
+| nombre |  |  | 2 |  | 0 | 0 |
+| nombre |  |  | 1915 |  | 0 | 0 |
 <!-- /tableau -->
 
 Epreuves du baccalauréat Effectifs de candidats concernés au baccalauréat Epreuves des concours enseignants du premier degré Effectifs de candidats concernés aux concours enseignants du premier degré Epreuves des concours enseignants du second degré Effectifs de candidats concernés aux concours enseignants du second degré Epreuves des concours des personnels administratifs Effectifs de candidats concernés aux concours de personnels administratifs
@@ -10024,15 +10024,15 @@ Indicateur n° 3 : Coût des examens des élèves et des concours de personnels 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | euro | 2,75 |  |  |  | 2,6 | 2,03 |
-| + euro | 30,8 |  |  |  | 29,2 | 22,8 |
-| + euro | 61,96 |  |  |  | 58,7 | 45,8 |
-| + euro | 141,2 |  |  |  | 133,9 | 104,5 |
+| euro | 30,8 |  |  |  | 29,2 | 22,8 |
+| euro | 61,96 |  |  |  | 58,7 | 45,8 |
+| euro | 141,2 |  |  |  | 133,9 | 104,5 |
 | euro | 144,7 |  |  |  | 137,2 | 107,1 |
-| + euro | 224,4 |  |  |  | 212,7 | 166,1 |
-| + euro | 26,7 |  |  |  | 25,3 | 19,7 |
-| + euro | 24,5 |  |  |  | 23,2 | 18,1 |
+| euro | 224,4 |  |  |  | 212,7 | 166,1 |
+| euro | 26,7 |  |  |  | 25,3 | 19,7 |
+| euro | 24,5 |  |  |  | 23,2 | 18,1 |
 | euro | 44,9 |  |  |  | 42,6 | 33,2 |
-| + euro | 50,7 |  |  |  | 48,1 | 37,5 |
+| euro | 50,7 |  |  |  | 48,1 | 37,5 |
 <!-- /tableau -->
 
 Brevet des collèges CAP/BEP BAC BTS Concours des professeurs des écoles Concours des personnels du second degré Concours administratifs toutes filières Concours administratifs Filière administrative Concours administratifs Filière laboratoire Concours administratifs Filière médico-social
@@ -10208,13 +10208,13 @@ Indicateur n° 6 : Part des surnombres disciplinaires
 | % nombre % | 0,43 |  |  |  |  |  |
 | + | 18,98 |  |  |  |  |  |
 | + | 0,06 |  |  |  |  |  |
-| + nombre % | 309,46 |  |  |  |  |  |
+| nombre % | 309,46 |  |  |  |  |  |
 |  | 4,01 |  |  |  |  |  |
 | nombre | 39,02 |  |  |  |  |  |
 | % nombre % | 0,34 |  |  |  |  |  |
 | + | 0 |  |  |  |  |  |
 | + | 0 |  |  |  |  |  |
-| + nombre | 0 |  |  |  |  |  |
+| nombre | 0 |  |  |  |  |  |
 | % nombre | 0 |  |  |  |  |  |
 | + | 20,75 |  |  |  |  |  |
 | % nombre | 0,22 |  |  |  |  |  |

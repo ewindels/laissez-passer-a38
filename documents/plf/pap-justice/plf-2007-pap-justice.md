@@ -3225,11 +3225,11 @@ INDICATEUR 1.2 : Délais de prise en charge (secteur public)
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | jours | 21.16 | 19.10 | 22.6 | 17.3 | 12 |
-| + jours | 21.85 | 13.91 | 19.13 | 15.57 | 12 |
-| + jours | 15.94 | 15.44 | 16.60 | 14.3 | 12 |
-| + jours | 28.26 | 18.74 | 24.35 | 18.18 | 12 |
+| jours | 21.85 | 13.91 | 19.13 | 15.57 | 12 |
+| jours | 15.94 | 15.44 | 16.60 | 14.3 | 12 |
+| jours | 28.26 | 18.74 | 24.35 | 18.18 | 12 |
 | jours | 1.4 | 0.42 | 0.79 | 1 | 1 |
-| + jours | 1.32 | 0.67 | 1.32 | 1 | 1 |
+| jours | 1.32 | 0.67 | 1.32 | 1 | 1 |
 <!-- /tableau -->
 
 2007 Cible
@@ -3939,10 +3939,10 @@ Prévision de charges rattachées à l'exercice 2007
 | Récapitulatif mineurs en danger ou jeunes majeurs | CP 2007 | AE 2007 |
 | --- | --- | --- |
 | Hébergement jeunes majeurs | 81 705 958 | 88 725 647 |
-| Action éducative en milieu | 3 534 623 |  |
-| + ouvert jeunes majeurs |  | 3 838 297 |
-| Investigations et orientations | 49 562 150 |  |
-| + éducatives |  | 53 820 235 |
+| Action éducative en milieu ouvert jeunes majeurs | 3 534 623 |  |
+| + |  | 3 838 297 |
+| Investigations et orientations éducatives | 49 562 150 |  |
+| + |  | 53 820 235 |
 | Enquêtes sociales | 15 801 270 | 17 158 821 |
 | Total titre 3 | 150 604 000 | 163 543 000 |
 <!-- /tableau -->

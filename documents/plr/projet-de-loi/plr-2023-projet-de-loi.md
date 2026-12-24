@@ -441,16 +441,16 @@ Cette norme permet d’appréhender les dépenses sur lesquelles des arbitrages 
 | (en M€) | Exécution 2023 |  |
 | --- | --- | --- |
 | Dépenses du budget général | 585 133 |  |
-| + (-) Charge de la dette | -54 780 |  |
-| + (-) Amortissement de la dette de l'État liée à la covid-19 | -6 586 |  |
-| + (-) Contributions au CAS Pensions (T2 CAS) | -45 521 |  |
+| (-) Charge de la dette | -54 780 |  |
+| (-) Amortissement de la dette de l'État liée à la covid-19 | -6 586 |  |
+| (-) Contributions au CAS Pensions (T2 CAS) | -45 521 |  |
 | (-) Remboursements et dégrèvements | -142 445 |  |
 | Dépenses des ministères | 335 800 |  |
-| + (+) Taxes et recettes affectées | 20 493 |  |
-| + (+) Comptes spéciaux sous norme | 68 738 |  |
-| + (+) Budgets annexes sous norme | 1 925 |  |
+| (+) Taxes et recettes affectées | 20 493 |  |
+| (+) Comptes spéciaux sous norme | 68 738 |  |
+| (+) Budgets annexes sous norme | 1 925 |  |
 | (+) Retraitement des flux internes au budget de l'État | -5 974 |  |
-| + (-) Prélèvements sur recettes | 68 127 |  |
+| (-) Prélèvements sur recettes | 68 127 |  |
 | PÉRIMÈTRE DES DÉPENSES DE L'ÉTAT | 489 108 | : |
 <!-- /tableau -->
 

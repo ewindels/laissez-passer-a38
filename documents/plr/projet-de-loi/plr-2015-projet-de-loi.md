@@ -273,12 +273,12 @@ COMPTES SPÉCIAUX DE LA PRÉVISION À L’EXÉCUTION
 | --- | --- | --- | --- | --- | --- | --- |
 | Comptes d'affectation spéciale |  |  |  |  |  |  |
 | › solde | 604 | 30 | 10 | 644 | 1 319 | 675 |
-| + dépenses | 68 906 | -2 148 | -10 | 66 748 | 64 543 | -2 205 |
-| + recettes | 69 510 | -2 118 |  | 67 392 | 65 862 | -1 530 |
+| › dépenses | 68 906 | -2 148 | -10 | 66 748 | 64 543 | -2 205 |
+| › recettes | 69 510 | -2 118 |  | 67 392 | 65 862 | -1 530 |
 | Comptes de concours financiers |  |  |  |  |  |  |
 | › solde | -1 016 | 1 314 |  | 298 | 88 | -210 |
-| + dépenses | 114 261 | -1 831 |  | 112 430 | 108 570 | -3 859 |
-| + recettes | 113 245 | -517 |  | 112 728 | 108 658 | -4 069 |
+| › dépenses | 114 261 | -1 831 |  | 112 430 | 108 570 | -3 859 |
+| › recettes | 113 245 | -517 |  | 112 728 | 108 658 | -4 069 |
 | Comptes de commerce |  |  |  |  |  |  |
 | › solde | 156 |  |  | 156 | 248 | 92 |
 | Comptes d'opérations monétaires (hors FMI) |  |  |  |  |  |  |
@@ -1851,11 +1851,11 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2015 sont
 | - So utien aux prestatio ns de l'aviatio n civile | 1 558 099 369,11 |  |  | 349 424,16 |
 | - N avigatio n aérienne | 543 831 749,07 |  |  | 8 563 706,18 |
 | - Transpo rts aériens, surveillance et certificatio n | 44 347 462,41 |  |  | 1 801 022,90 |
-| + augm entatio n du fo nds de ro ulem ent | 33 025 887,05 |  | 33 025 887,05 |  |
+| augm entatio n du fo nds de ro ulem ent | 33 025 887,05 |  | 33 025 887,05 |  |
 | P ublic a t io ns o f f ic ie lle s e t inf o rm a t io n a dm inis t ra tiv e | 19 5 7 8 4 3 6 1,11 | 19 5 7 8 4 3 6 1,11 | 2 2 9 5 9 6 8 9 ,6 8 | 16 6 2 8 8 7 5 ,0 8 |
 | - Editio n et diffusio n | 55 029 517,82 |  |  | 8 779 126,73 |
 | - P ilo tage et resso urces hum aines | 117 795 153,61 |  |  | 7 849 748,35 |
-| + augm entatio n du fo nds de ro ulem ent | 22 959 689,68 |  | 22 959 689,68 |  |
+| augm entatio n du fo nds de ro ulem ent | 22 959 689,68 |  | 22 959 689,68 |  |
 | T O T A L | 2 3 7 5 0 8 8 8 2 8 ,7 5 | 2 3 7 5 0 8 8 8 2 8 ,7 5 | 5 5 9 8 5 5 7 6 ,7 3 | 2 7 3 4 3 0 2 8 ,3 2 |
 <!-- /tableau -->
 

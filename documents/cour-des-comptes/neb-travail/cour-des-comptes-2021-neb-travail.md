@@ -264,7 +264,7 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | CPER Promotion de l'activité Dispositifs en extinction/décentralisés | 34,22 24,00 0,00 |  | -0,22 6,20 |  | 34,00 |
 | + |  |  |  |  | 30,20 |
 | + |  |  |  |  | 0,00 |
-| + sous total 103 programme 111 programme 155 (hors titre 2) | 5 904,99 | -88,55 | 131,86 | 142,02 1,00 | 6 090,32 |
+| sous total 103 programme 111 programme 155 (hors titre 2) | 5 904,99 | -88,55 | 131,86 | 142,02 1,00 | 6 090,32 |
 |  | 99,09 |  | -10,38 |  | 88,71 |
 |  | 69,06 |  |  |  | 70,06 |
 | Total mission | 12 984,31 | -89,33 | 306,25 | 341,35 | 13 542,58 |

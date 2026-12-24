@@ -4042,8 +4042,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 |  | 04-72 Administration générale et des finances - forces aériennes (libellé | 135 171 186 | 6 953 655 |  |  |  | 142 124 841 | 142 124 841 |
 | + |  | 144 862 876 | 12 655 249 | 1 027 654 |  |  | 158 545 779 |  |
 |  | modifié) |  |  |  |  |  |  |  |
-|  | 04-73 Forces aériennes de soutien | 1 225 299 945 | 81 073 048 | 65 721 023 |  |  | 1 372 094 016 | 1 372 094 016 |
-| + | (nouveau) | 1 155 496 807 | 92 308 176 | 111 932 886 |  |  | 1 359 737 869 |  |
+|  | 04-73 Forces aériennes de soutien (nouveau) | 1 225 299 945 | 81 073 048 | 65 721 023 |  |  | 1 372 094 016 | 1 372 094 016 |
+| + |  | 1 155 496 807 | 92 308 176 | 111 932 886 |  |  | 1 359 737 869 |  |
 |  | 04-74 Soutien du réseau des bases des forces aériennes |  | 187 776 026 |  |  |  | 187 776 026 | 227 901 226 |
 | + |  | 8 379 361 | 210 186 652 | 6 740 433 |  |  | 225 306 446 |  |
 | › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) (libellé modifié) | 773 387 |  |  |  |  | 773 387 |  |
@@ -4052,8 +4052,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 |  | opérationnelles des forces aériennes |  |  |  |  |  |  |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
 | › 04-77 | Plan de relance - Soutien air (nouveau) |  | 90 172 459 | 4 364 541 |  |  | 94 537 000 |  |
-| › 05 | Logistique et soutien interarmées | 921 772 150 | 284 813 977 | 39 823 098 | 485 000 |  | 1 246 894 225 | 1 704 975 225 |
-| + | (libellé modifié) | 1 201 123 413 | 464 064 402 | 51 873 304 | 351 162 |  | 1 717 412 281 |  |
+| › 05 | Logistique et soutien interarmées (libellé modifié) | 921 772 150 | 284 813 977 | 39 823 098 | 485 000 |  | 1 246 894 225 | 1 704 975 225 |
+| + |  | 1 201 123 413 | 464 064 402 | 51 873 304 | 351 162 |  | 1 717 412 281 |  |
 |  | 05-80 Fonction santé | 697 922 856 | 156 185 256 | 18 582 000 | 485 000 |  | 873 175 112 | 1 330 325 112 |
 | + |  | 983 646 340 | 290 960 454 | 39 418 902 | 351 162 |  | 1 314 376 858 |  |
 |  | 05-81 Fonction pétrolière | 113 885 402 | 18 838 279 | 16 933 285 |  |  | 149 656 966 | 150 447 966 |
@@ -4180,8 +4180,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 |  | 04-72 Administration générale et des finances - forces aériennes (libellé | 135 171 186 | 6 953 655 |  |  |  | 142 124 841 | 142 124 841 |
 | + |  | 144 862 876 | 15 758 482 | 3 774 159 |  |  | 164 395 517 |  |
 |  | modifié) |  |  |  |  |  |  |  |
-|  | 04-73 Forces aériennes de soutien | 1 225 299 945 | 88 654 476 | 62 466 436 |  |  | 1 376 420 857 | 1 376 420 857 |
-| + | (nouveau) | 1 155 496 807 | 72 860 608 | 45 827 714 |  |  | 1 274 185 129 |  |
+|  | 04-73 Forces aériennes de soutien (nouveau) | 1 225 299 945 | 88 654 476 | 62 466 436 |  |  | 1 376 420 857 | 1 376 420 857 |
+| + |  | 1 155 496 807 | 72 860 608 | 45 827 714 |  |  | 1 274 185 129 |  |
 |  | 04-74 Soutien du réseau des bases des forces aériennes |  | 187 670 242 |  |  |  | 187 670 242 | 227 795 442 |
 | + |  | 8 379 361 | 216 890 552 | 9 001 047 |  |  | 234 270 960 |  |
 | › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) (libellé modifié) | 773 387 |  |  |  |  | 773 387 |  |
@@ -4190,8 +4190,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 |  | opérationnelles des forces aériennes |  |  |  |  |  |  |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
 | › 04-77 | Plan de relance - Soutien air (nouveau) |  | 46 550 644 | 1 891 947 |  |  | 48 442 591 |  |
-| › 05 | Logistique et soutien interarmées | 921 772 150 | 295 529 120 | 43 674 907 | 485 000 |  | 1 261 461 177 | 1 719 542 177 |
-| + | (libellé modifié) | 1 201 123 413 | 448 263 021 | 60 070 669 | 307 136 |  | 1 709 764 239 |  |
+| › 05 | Logistique et soutien interarmées (libellé modifié) | 921 772 150 | 295 529 120 | 43 674 907 | 485 000 |  | 1 261 461 177 | 1 719 542 177 |
+| + |  | 1 201 123 413 | 448 263 021 | 60 070 669 | 307 136 |  | 1 709 764 239 |  |
 |  | 05-80 Fonction santé | 697 922 856 | 166 599 020 | 18 644 728 | 485 000 |  | 883 651 604 | 1 340 801 604 |
 | + |  | 983 646 340 | 296 686 369 | 46 103 035 | 307 136 |  | 1 326 742 880 |  |
 |  | 05-81 Fonction pétrolière | 113 885 402 | 18 835 213 | 20 316 619 |  |  | 153 037 234 | 153 828 234 |
@@ -4262,7 +4262,7 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 |  | 02-28 Soutien des matériels tactiques | 308 681 233 | 416 418 189 | 10 000 000 |  |  | 735 099 422 | 739 099 422 |
 | + |  | 217 378 477 | 413 927 739 | 19 527 663 | 0 |  |  | 650 833 879 |
 |  | 02-30 Soutien des matériels aéronautiques | 2 856 492 | 244 620 000 |  |  |  | 247 476 492 | 253 276 492 |
-| + | - forces terrestres | 4 879 236 | 252 280 196 | 24 209 586 |  |  |  | 281 369 018 |
+|  | - forces terrestres | 4 879 236 | 252 280 196 | 24 209 586 |  |  |  | 281 369 018 |
 |  | 02-33 Soutien de l’homme | 366 188 606 | 253 077 206 | 37 626 000 |  |  | 656 891 812 | 660 891 812 |
 | + |  | 274 216 123 | 252 103 487 | 36 013 880 |  |  |  | 562 333 490 |
 |  | 02-34 Autres soutiens des forces terrestres | 121 960 543 | 22 572 978 | 95 000 000 | 974 262 |  | 240 507 783 | 240 507 783 |
@@ -4316,14 +4316,14 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 | + |  | 57 360 788 | 17 508 589 |  |  |  |  | 74 869 377 |
 |  | (nouveau) |  |  |  |  |  |  |  |
 |  | 04-69 Activités d’assistance et de sécurité | 49 531 960 | 123 189 |  |  |  | 49 655 149 | 49 655 149 |
-| + | - Gendarmerie de l’air (nouveau) | 49 014 570 | 161 576 |  |  |  |  | 49 176 146 |
+|  | - Gendarmerie de l’air (nouveau) | 49 014 570 | 161 576 |  |  |  |  | 49 176 146 |
 |  | 04-70 Soutien des matériels aéronautiques | 27 779 829 | 1 027 159 321 | 3 993 300 |  |  | 1 058 932 450 | 1 059 480 888 |
-| + | - forces aériennes | 37 149 949 | 1 154 904 007 | 16 090 412 |  |  |  | 1 208 144 368 |
+|  | - forces aériennes | 37 149 949 | 1 154 904 007 | 16 090 412 |  |  |  | 1 208 144 368 |
 |  | 04-72 Administration générale et des finances - forces aériennes (libellé | 138 689 488 | 81 819 576 | 53 603 003 |  |  | 274 112 067 | 274 112 067 |
 | + |  | 141 072 904 | 6 368 343 | 0 |  |  |  | 147 441 247 |
 |  | modifié) |  |  |  |  |  |  |  |
-|  | 04-73 Forces aériennes de soutien | 1 374 871 739 | 230 691 395 |  |  |  | 1 605 563 134 | 1 605 563 134 |
-| + | (nouveau) | 1 256 048 241 | 61 366 938 | 74 042 711 |  |  |  | 1 391 457 890 |
+|  | 04-73 Forces aériennes de soutien (nouveau) | 1 374 871 739 | 230 691 395 |  |  |  | 1 605 563 134 | 1 605 563 134 |
+| + |  | 1 256 048 241 | 61 366 938 | 74 042 711 |  |  |  | 1 391 457 890 |
 |  | 04-74 Soutien du réseau des bases des forces aériennes |  | 8 971 183 |  |  |  | 8 971 183 | 16 971 183 |
 | + |  | 0 | 268 881 435 | 0 |  |  |  | 268 881 435 |
 | › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) (libellé modifié) | 12 574 000 |  |  |  |  | 12 574 000 | 12 574 000 |
@@ -4331,8 +4331,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 | + |  | 5 492 714 |  |  |  |  |  | 5 492 714 |
 |  | opérationnelles des forces aériennes |  |  |  |  |  |  |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-| › 05 | Logistique et soutien interarmées | 920 651 060 | 222 237 428 | 24 139 114 |  |  | 1 167 027 602 | 1 637 587 602 |
-| + | (libellé modifié) | 1 161 008 600 | 431 635 104 | 72 818 613 | 199 537 |  |  | 1 665 661 854 |
+| › 05 | Logistique et soutien interarmées (libellé modifié) | 920 651 060 | 222 237 428 | 24 139 114 |  |  | 1 167 027 602 | 1 637 587 602 |
+| + |  | 1 161 008 600 | 431 635 104 | 72 818 613 | 199 537 |  |  | 1 665 661 854 |
 |  | 05-80 Fonction santé | 662 235 038 | 178 690 059 | 3 239 114 |  |  | 844 164 211 | 1 304 164 211 |
 | + |  | 946 977 472 | 295 422 955 | 55 567 962 | 199 537 |  |  | 1 298 167 926 |
 |  | 05-81 Fonction pétrolière | 112 425 077 | 19 409 160 | 16 260 000 |  |  | 148 094 237 | 148 094 237 |
@@ -4457,8 +4457,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 |  | 04-72 Administration générale et des finances - forces aériennes (libellé | 138 689 488 | 71 216 761 | 69 731 725 |  |  | 279 637 974 | 279 637 974 |
 | + |  | 141 072 904 | 5 967 389 | 0 |  |  |  | 147 040 293 |
 |  | modifié) |  |  |  |  |  |  |  |
-|  | 04-73 Forces aériennes de soutien | 1 374 871 739 | 9 017 820 |  |  |  | 1 383 889 559 | 1 383 889 559 |
-| + | (nouveau) | 1 256 048 241 | 67 763 402 | 60 043 168 |  |  |  | 1 383 854 811 |
+|  | 04-73 Forces aériennes de soutien (nouveau) | 1 374 871 739 | 9 017 820 |  |  |  | 1 383 889 559 | 1 383 889 559 |
+| + |  | 1 256 048 241 | 67 763 402 | 60 043 168 |  |  |  | 1 383 854 811 |
 |  | 04-74 Soutien du réseau des bases des forces aériennes |  | 230 644 002 | 0 |  |  | 230 644 002 | 238 644 002 |
 | + |  | 0 | 254 343 158 | 0 |  |  |  | 254 343 158 |
 | › 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) (libellé modifié) | 12 574 000 |  |  |  |  | 12 574 000 | 12 574 000 |
@@ -4466,8 +4466,8 @@ Le maintien en condition opérationnelle des matériels (MCO) demeure contrasté
 | + |  | 5 492 714 |  |  |  |  |  | 5 492 714 |
 |  | opérationnelles des forces aériennes |  |  |  |  |  |  |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-| › 05 | Logistique et soutien interarmées | 920 651 060 | 213 026 620 | 37 485 370 |  |  | 1 171 163 050 | 1 641 723 050 |
-| + | (libellé modifié) | 1 161 008 600 | 442 859 500 | 75 774 889 | 139 787 |  |  | 1 679 782 776 |
+| › 05 | Logistique et soutien interarmées (libellé modifié) | 920 651 060 | 213 026 620 | 37 485 370 |  |  | 1 171 163 050 | 1 641 723 050 |
+| + |  | 1 161 008 600 | 442 859 500 | 75 774 889 | 139 787 |  |  | 1 679 782 776 |
 |  | 05-80 Fonction santé | 662 235 038 | 166 157 604 | 20 639 114 |  |  | 849 031 756 | 1 309 031 756 |
 | + |  | 946 977 472 | 292 093 771 | 63 569 879 | 139 787 |  |  | 1 302 780 909 |
 |  | 05-81 Fonction pétrolière | 112 425 077 | 17 409 160 | 10 910 000 |  |  | 140 744 237 | 140 744 237 |
@@ -5446,8 +5446,8 @@ Il convient toutefois de noter l’effet positif du plan de relance de l’écon
 | › | 04-72 Administration générale et des finances - forces aériennes (libellé | 135 171 186 | 6 953 655 | 142 124 841 | 135 171 186 | 6 953 655 | 142 124 841 |
 | + |  | 144 862 876 | 13 682 903 | 158 545 779 | 144 862 876 | 19 532 641 | 164 395 517 |
 | › | modifié) |  |  |  |  |  |  |
-| ›› | 04-73 Forces aériennes de soutien | 1 225 299 945 | 146 794 071 | 1 372 094 016 | 1 225 299 945 | 151 120 912 | 1 376 420 857 |
-| + | (nouveau) | 1 155 496 807 | 204 241 062 | 1 359 737 869 | 1 155 496 807 | 118 688 322 | 1 274 185 129 |
+| ›› | 04-73 Forces aériennes de soutien (nouveau) | 1 225 299 945 | 146 794 071 | 1 372 094 016 | 1 225 299 945 | 151 120 912 | 1 376 420 857 |
+| + |  | 1 155 496 807 | 204 241 062 | 1 359 737 869 | 1 155 496 807 | 118 688 322 | 1 274 185 129 |
 | › | 04-74 Soutien du réseau des bases des forces aériennes |  | 187 776 026 | 227 901 226 |  | 187 670 242 | 227 795 442 |
 | + |  | 8 379 361 | 216 927 085 | 225 306 446 | 8 379 361 | 225 891 599 | 234 270 960 |
 | ›› 04-75 | Service industriel aéronautique (SIAé) (personnel et fonctionnement) (libellé modifié) | 773 387 | 0 | 773 387 | 773 387 | 0 | 773 387 |
@@ -6730,8 +6730,8 @@ Entretien, maintenance, formations et prestations de service L’écart provient
 |  | FOD |  |  |  | 53 200 | 19 576 | - 33 624 | 7340 | Volume m3 | 2,67 |
 | › Coûts liés aux infrastructures | Energie |  |  |  | 1 092 912 | 481 769 | - 611 144 | 59 611 | m2 de |  |
 | + |  |  |  |  |  |  |  |  | SHON | 8,08 |
-|  | Entretien, |  |  |  |  |  |  |  | m2 de SHON | 18,41 |
-| + | maintenance et travaux immobiliers |  |  |  | 1 412 333 | 1 457 434 | \+ 45 101 | 79 161 |  |  |
+|  | Entretien, maintenance et travaux immobiliers |  |  |  |  |  |  |  | m2 de SHON | 18,41 |
+| + |  |  |  |  | 1 412 333 | 1 457 434 | \+ 45 101 | 79 161 |  |  |
 | Total |  |  |  |  | 2 558 445 | 1 958 778 | - 599 667 |  |  |  |
 <!-- /tableau -->
 
@@ -7417,11 +7417,11 @@ Ressource totale en LFI et structuration par agrégats : Les ressources en créd
 |  | Autres dépenses liées à l’entretien du personnel |  |  |  | 4 940 706 | 10 219 174 | \+ 5 278 468 | 38 390 | Nombre de personnes | 266,19 |
 | Télématiqu e, informatiqu e, bureautiqu | Télécommunications et transmissions |  |  |  | 3 122 325 | 5 327 877 | \+ 2 205 552 | 38 390 | Nombre de personnes | 138,78 |
 |  | Achat et location de matériel informatique, de consommables et de fournitures générales |  |  |  | 3 982 784 | 6 427 227 | \+ 2 444 443 | 38 390 | Nombre de personnes | 167,42 |
-| + e | Entretien, maintenance, formation et prestations de service |  |  |  | 5 015 684 | 4 292 759 | - 722 925 | 38 390 | Nombre de personnes | 111,82 |
+| e | Entretien, maintenance, formation et prestations de service |  |  |  | 5 015 684 | 4 292 759 | - 722 925 | 38 390 | Nombre de personnes | 111,82 |
 | Déplacem | Compensatrice SNCF |  |  |  | 23 177 711 | 23 172 803 | -4 908 | 38 390 | Nombre de personnes | ND |
-| + ents et transports | Changement de résidence |  |  |  | 27 581 067 | 32 398 570 | \+ 4 817 504 | 16 563 | Nombre de personnes mutées | 1 956,08 |
-|  | Transport et |  |  |  |  |  |  |  | Nombre de personnes | 553,54 |
-| + | déplacement du personnel |  |  |  | 15 070 464 | 21 250 331 | \+ 6 179 867 | 38 390 |  |  |
+| ents et transports | Changement de résidence |  |  |  | 27 581 067 | 32 398 570 | \+ 4 817 504 | 16 563 | Nombre de personnes mutées | 1 956,08 |
+|  | Transport et déplacement du personnel |  |  |  |  |  |  |  | Nombre de personnes | 553,54 |
+| + |  |  |  |  | 15 070 464 | 21 250 331 | \+ 6 179 867 | 38 390 |  |  |
 | Sous-total « hors Équipement » |  |  |  |  | 149 310 937 | 180 900 891 | 31 589 956 |  |  |  |
 | Entretien programmé du personnel |  | 19 080 000 | 20 989 990 | \+ 1 909 990 | 22 016 943 | 22 508 823 | \+ 491 880 | 38 390 | Nombre de personnes | 586,32 |
 | Sous-total « Équipement » |  | 19 080 000 | 20 989 990 | \+ 1 909 990 | 22 016 943 | 22 508 823 | \+ 491 880 | ND | ND | ND |
@@ -8249,8 +8249,8 @@ En complément de la loi de finances (185,73 M€), les ressources budgétaires 
 |  | Compensatrice SNCF |  |  |  | 4 420 801 | 4 419 865 | -936 | 10 404 | Nombre de personnes | 424,91 |
 | › Déplacements et transports | Changement de résidence |  |  |  | 3 200 000 | 4 075 025 | \+ 875 025 | 854 | Nombre | 4771,6 |
 | + |  |  |  |  |  |  |  |  | d’agents mutés | 9 |
-|  | Transport et |  |  |  |  |  |  |  | Nombre de personnes | 335,52 |
-| + | déplacement du personnel |  |  |  | 5 800 000 | 5 365 700 | - 434 300 | 15 992 |  |  |
+|  | Transport et déplacement du personnel |  |  |  |  |  |  |  | Nombre de personnes | 335,52 |
+| + |  |  |  |  | 5 800 000 | 5 365 700 | - 434 300 | 15 992 |  |  |
 | Total |  |  |  |  | 168 239 346 | 171 036 203 | 2 796 857 |  |  |  |
 <!-- /tableau -->
 
@@ -8278,9 +8278,9 @@ En complément de la loi de finances (185,73 M€), les ressources budgétaires 
 |  | Energie |  |  |  | 12 000 000 | 15 051 338 | \+ 3 051 338 |  |  |  |
 | Coûts liés aux infrastructures |  |  |  |  |  |  |  | 000 |  |  |
 |  | Loyers |  |  |  | 110 000 | -92 415 | -202 415 | 3 276 | m2 de SHON | ND |
-| › | Entretien, maintenance et |  |  |  |  |  |  | 1 071 | m2 de SHON | 46,14 |
+| › | Entretien, maintenance et travaux immobiliers |  |  |  |  |  |  | 1 071 | m2 de SHON | 46,14 |
 | + |  |  |  |  | 57 701 703 | 49 411 215 | -8 290 488 |  |  |  |
-| + | travaux immobiliers |  |  |  |  |  |  | 000 |  |  |
+| + |  |  |  |  |  |  |  | 000 |  |  |
 | Total |  |  |  | 69 986 703 |  | 64 508 790 | -5 477 913 |  |  |  |
 <!-- /tableau -->
 
@@ -8800,9 +8800,9 @@ Les dépenses exécutées sur le titre 3 de l’action 5 sous-action 83 du progr
 
 | Catégorie de coûts | Sous-catégorie de coûts | AE › Prévision LFI | AE › Consommation | AE › Ecart Consommation / Prévision LFI | CP › Prévision LFI | CP › Consommation | CP › Ecart Consommation / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Alimentation des |  |  |  |  |  |  |  | militaires Effectifs | 50,01 |
-| + | personnels militaires |  |  |  | 125 014 | 41 357 | - 83 657 | 827 | Effectifs totaux | ND |
-| + | ayants droit |  |  |  |  |  |  |  | militaires Effectifs | 18,79 |
+|  | Alimentation des personnels militaires |  |  |  |  |  |  |  | militaires Effectifs | 50,01 |
+| + |  |  |  |  | 125 014 | 41 357 | - 83 657 | 827 | Effectifs totaux | ND |
+|  | ayants droit |  |  |  |  |  |  |  | militaires Effectifs | 18,79 |
 | › Entretien du personnel | Formation et instruction |  |  |  | 509 117 | - 1 172 432 | - 1 681 549 | ND | Effectifs totaux | 7,49 |
 |  | Habillement |  |  |  | 0 | 15 540 | \+ 15 540 | 827 |  |  |
 |  | Autres dépenses liées à l’entretien du personnel |  |  |  | 21 982 | 16 421 | - 5 561 | 2 191 |  |  |
@@ -8812,8 +8812,8 @@ Les dépenses exécutées sur le titre 3 de l’action 5 sous-action 83 du progr
 |  | Compensatrice SNCF |  |  |  | 402 972 | 402 788 | -184 | 227 651 | Effectifs |  |
 | › Déplacements et transports | Changement de résidence |  |  |  | 99 159 | 43 060 | - 56 099 | 1 364 | militaires | 560,78 |
 |  | Transport et |  |  |  |  |  |  |  | du P 178 |  |
-|  | déplacement du |  |  |  | 672 322 | 672 545 | \+ 223 | 2 191 | Effectifs civils | 31,57 |
-| + | personnel |  |  |  |  |  |  |  | Effectifs totaux | 306,96 |
+|  | déplacement du personnel |  |  |  | 672 322 | 672 545 | \+ 223 | 2 191 | Effectifs civils | 31,57 |
+| + |  |  |  |  |  |  |  |  | Effectifs totaux | 306,96 |
 | Total |  |  |  |  | 2 599 102 | 621 948 | -1 977 154 | - | - | - |
 <!-- /tableau -->
 
@@ -9705,8 +9705,8 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 | + |  | 23 059 984 | 406 771 | 6 442 |  |  | 23 473 197 |  |
 | 03 | Gestion centrale | 188 201 748 | 145 814 654 | 4 280 000 |  |  | 338 296 402 | 339 489 697 |
 | + |  | 206 603 272 | 146 225 145 | 5 325 302 | 4 621 192 |  | 362 774 911 |  |
-| › | 03-01 Gestion centrale - programme | 177 817 260 | 145 814 654 | 4 280 000 |  |  | 327 911 914 | 329 105 209 |
-| + | "Soutien de la politique de la défense" | 198 966 968 | 146 225 145 | 5 325 302 | 4 621 192 |  | 355 138 607 |  |
+| › | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 177 817 260 | 145 814 654 | 4 280 000 |  |  | 327 911 914 | 329 105 209 |
+| + |  | 198 966 968 | 146 225 145 | 5 325 302 | 4 621 192 |  | 355 138 607 |  |
 | › | 03-02 Soutien - autres programmes | 10 384 488 |  |  |  |  | 10 384 488 | 10 384 488 |
 | + |  | 7 636 304 |  |  |  |  | 7 636 304 |  |
 | 04 | Politique immobilière | 241 067 156 | 185 387 347 | 869 936 175 |  |  | 1 296 390 678 | 1 297 040 678 |
@@ -9771,8 +9771,8 @@ Les indicateurs actuels ne permettent pas de traduire et de mesurer suffisamment
 | + |  | 23 059 984 | 487 788 | 0 |  |  | 23 547 772 |  |
 | 03 | Gestion centrale | 188 201 748 | 198 792 654 | 4 280 000 | 17 242 000 |  | 408 516 402 | 409 709 697 |
 | + |  | 206 603 272 | 213 421 777 | 2 657 975 | 8 585 660 |  | 431 268 684 |  |
-| › | 03-01 Gestion centrale - programme | 177 817 260 | 198 792 654 | 4 280 000 | 17 242 000 |  | 398 131 914 | 399 325 209 |
-| + | "Soutien de la politique de la défense" | 198 966 968 | 213 421 777 | 2 657 975 | 8 585 660 |  | 423 632 380 |  |
+| › | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 177 817 260 | 198 792 654 | 4 280 000 | 17 242 000 |  | 398 131 914 | 399 325 209 |
+| + |  | 198 966 968 | 213 421 777 | 2 657 975 | 8 585 660 |  | 423 632 380 |  |
 | › | 03-02 Soutien - autres programmes | 10 384 488 | 0 |  |  |  | 10 384 488 | 10 384 488 |
 | + |  | 7 636 304 |  |  |  |  | 7 636 304 |  |
 | 04 | Politique immobilière | 241 067 156 | 185 387 347 | 32 893 700 |  |  | 459 348 203 | 459 998 203 |
@@ -10498,8 +10498,8 @@ Pour 2010, le niveau la trésorerie de l'ECPAD devant se stabiliser, ainsi que l
 | + |  | 23 059 984 | 413 213 | 23 473 197 | 23 059 984 | 487 788 | 23 547 772 |
 | 03 | Gestion centrale | 188 201 748 | 150 094 654 | 339 489 697 | 188 201 748 | 220 314 654 | 409 709 697 |
 | + |  | 206 603 272 | 156 171 639 | 362 774 911 | 206 603 272 | 224 665 412 | 431 268 684 |
-| › | 03-01 Gestion centrale - programme | 177 817 260 | 150 094 654 | 329 105 209 | 177 817 260 | 220 314 654 | 399 325 209 |
-| + | "Soutien de la politique de la défense" | 198 966 968 | 156 171 639 | 355 138 607 | 198 966 968 | 224 665 412 | 423 632 380 |
+| › | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 177 817 260 | 150 094 654 | 329 105 209 | 177 817 260 | 220 314 654 | 399 325 209 |
+| + |  | 198 966 968 | 156 171 639 | 355 138 607 | 198 966 968 | 224 665 412 | 423 632 380 |
 | › | 03-02 Soutien - autres programmes | 10 384 488 | 0 | 10 384 488 | 10 384 488 | 0 | 10 384 488 |
 | + |  | 7 636 304 | 0 | 7 636 304 | 7 636 304 | 0 | 7 636 304 |
 | 04 | Politique immobilière | 241 067 156 | 1 055 323 522 | 1 297 040 678 | 241 067 156 | 218 281 047 | 459 998 203 |
@@ -13254,14 +13254,14 @@ Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | AE › Prévision LFI | AE › Consommat ion | AE › Ecart Consommation / Prévision LFI | CP › Prévision LFI | Consommati on | Ecart Consommati on / Prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Télécommunications et |  |  |  |  |  |  | 6 000 | Nombre de personnes | 151 |
-| + | transmissions |  |  |  | 1 868 720 | 911 305 | - 957 415 |  | Nombre de personnes | 100 |
-|  | Achat et location de |  |  |  |  |  |  |  | Nombre de personnes | 648 |
-| + | matériel informatique, de |  |  |  |  |  |  | 6 000 |  |  |
-| + Télématique, | consommables et de |  |  |  | 592 769 | 602 065 | 9 296 |  |  |  |
+|  | Télécommunications et transmissions |  |  |  |  |  |  | 6 000 | Nombre de personnes | 151 |
+| + |  |  |  |  | 1 868 720 | 911 305 | - 957 415 |  | Nombre de personnes | 100 |
+| Télématique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  |  |  | Nombre de personnes | 648 |
+| + |  |  |  |  |  |  |  | 6 000 |  |  |
+| + |  |  |  |  | 592 769 | 602 065 | 9 296 |  |  |  |
 | informatique, bureautique | fournitures générales |  |  |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  |  |  | 6 000 |  |  |
-| + | formation et prestations de service |  |  |  | 2 688 512 | 3 893 708 | 1 205 196 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  |  |  | 6 000 |  |  |
+| + |  |  |  |  | 2 688 512 | 3 893 708 | 1 205 196 |  |  |  |
 | Total |  |  |  |  | 5 150 000 | 5 407 078 | 257 078 |  |  |  |
 <!-- /tableau -->
 
@@ -13601,13 +13601,13 @@ Malgré l'augmentation des coûts de l'énergie, les dépenses liées à l’inf
 | › | - dont reconversion |  |  |  | 11 785 880 | 11 170 755 | - 615 125 | 21 257 | Nombre de personnes formées | 525,51 |
 | › | - dont MIRVOG |  |  |  | 1 700 000 | 771 816 | - 928 184 | 181 | Nombre de personnes formées | 4 264,18 |
 | › | - dont formation et instruction personnel civil : |  |  |  | 11 723 274 | 10 567 813 | - 1 155 461 |  |  |  |
-| + | formation continue |  |  |  | 8 227 127 | 8 053 816 | - 173 311 | 133 935 | Nombre jours de formation | 60,13 |
+| › | formation continue |  |  |  | 8 227 127 | 8 053 816 | - 173 311 | 133 935 | Nombre jours de formation | 60,13 |
 | + |  |  |  |  |  |  |  | 42 127 | Nombre jours de formation | 29,51 |
-| + | formation statutaire préparation aux |  |  |  | 2 261 943 | 1 243 248 | -1 018 695 |  | Nombre jours de formation | 32,20 |
+| › | formation statutaire préparation aux |  |  |  | 2 261 943 | 1 243 248 | -1 018 695 |  | Nombre jours de formation | 32,20 |
 |  |  |  |  |  |  |  |  | 16 305 | Nombre jours de formation | 22,33 |
 |  | concours et examens |  |  |  | 746 858 | 525 000 | - 221 858 |  | Nombre jours de formation | 89,00 |
 | + |  |  |  |  |  |  |  | 13 358 | personnes Nbre | 897,84 |
-| + | apprentissage |  |  |  | 354 846 | 298 328 | - 56 518 |  |  |  |
+|  | apprentissage |  |  |  | 354 846 | 298 328 | - 56 518 |  |  |  |
 | + |  |  |  |  |  |  |  | 5 027 |  |  |
 |  | PACTE junior |  |  |  | 132 500 | 447 421 | 314 921 |  |  |  |
 |  | Financement du CFMD |  |  |  | 490 000 | 373 503 | - 116 497 | 416 |  |  |
@@ -13915,10 +13915,10 @@ DÉPENSES DE FONCTIONNEMENT
 | + |  |  |  |  |  |  |  |  | Nb personnes | 47 |
 |  | Autres dépenses |  |  |  |  |  |  |  |  |  |
 |  | liées à l’entretien du personnel |  |  |  | 23 800 | 22 105 | -1 695 | 471 |  |  |
-|  | Télécommunications |  |  |  |  |  |  | 471 | Nb personnes | 83 |
-| + | et transmissions |  |  |  | 36 700 | 39 158 | 2 458 |  | Nb personnes | 748 |
-|  | Achat et location de matériel |  |  |  |  |  |  |  | Nb personnes | 205 |
-| + Télématique, | informatique, de |  |  |  | 255 129 | 352 404 | 97 275 | 471 |  |  |
+|  | Télécommunications et transmissions |  |  |  |  |  |  | 471 | Nb personnes | 83 |
+| + |  |  |  |  | 36 700 | 39 158 | 2 458 |  | Nb personnes | 748 |
+| Télématique, | Achat et location de matériel informatique, de |  |  |  |  |  |  |  | Nb personnes | 205 |
+| + |  |  |  |  | 255 129 | 352 404 | 97 275 | 471 |  |  |
 | informatique, bureautique | consommables et de fournitures générales |  |  |  |  |  |  |  |  |  |
 |  | Entretien, maintenance, |  |  |  |  |  |  |  |  |  |
 |  | formation et prestations de service |  |  |  | 83 926 | 96 722 | 12 796 | 471 |  |  |
@@ -14162,13 +14162,13 @@ Les crédits dédiés à la structure n’ont pas été consommés en totalité,
 | Entretien du personnel | Formation et instruction – formation externalisées (media-training) |  |  |  | 135 000 | 106 759 | - 28 241 | 70 | Nombre de journées de formation | 1 525,12 |
 |  | Frais postaux |  |  |  | 2 000 000 | 2 366 866 | \+ 366 866 | 4 708 000 | Nombre de plis | 0,50 |
 |  | Relations publiques |  |  |  | 3 100 000 | 5 454 515 | \+ 2 354 515 |  | d’opérations Nombre | 597 784,25 |
-|  | - dont frais de |  |  |  |  |  |  |  | marchés de Nombre de sondages | 67 224,10 |
-| + | représentation et de |  |  |  | 2 800 000 | 4 782 274 | \+ 1 982 274 | 8 | Nombre |  |
-| + | communication |  |  |  |  |  |  |  | d’exemplaires | 0,42 |
+|  | - dont frais de représentation et de communication |  |  |  |  |  |  |  | marchés de Nombre de sondages | 67 224,10 |
+| + |  |  |  |  | 2 800 000 | 4 782 274 | \+ 1 982 274 | 8 | Nombre |  |
+| + |  |  |  |  |  |  |  |  | d’exemplaires | 0,42 |
 |  | - dont autres services et |  |  |  |  |  |  |  | publiés |  |
-|  | prestations de |  |  |  | 300 000 | 672 241 | \+ 372 241 | 10 | sites Internet Nombre de | 444 143 |
-| + | communication |  |  |  |  |  |  |  | d’impressions Nombre | 4 057,50 |
-| + | (sondages…° |  |  |  |  |  |  |  | Nombre de pièces | 4 585,60 |
+|  | prestations de communication (sondages…° |  |  |  | 300 000 | 672 241 | \+ 372 241 | 10 | sites Internet Nombre de | 444 143 |
+| + |  |  |  |  |  |  |  |  | d’impressions Nombre | 4 057,50 |
+| + |  |  |  |  |  |  |  |  | Nombre de pièces | 4 585,60 |
 | Frais de communication, documentation |  |  |  |  |  |  |  |  | abonnements / ouvrages Nombre | 1 591,52 |
 |  | Production |  |  |  | 3 501 000 | 3 500 725 | - 275 |  |  |  |
 | et relations |  |  |  |  |  |  |  |  |  |  |
@@ -19303,12 +19303,12 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrie
 | ›› |  | PLR |  |  |  |  |  | 2 |  |  |  | 2 |
 | › | Livraisons | PLF |  |  |  |  |  |  |  | 2 |  | 2 |
 | › |  | PLR |  |  |  |  |  |  |  | 1 | 1 | 2 |
-|  | Commandes | PLF |  |  |  |  |  |  | 11 | 30 | 15 | 56 |
-| + | (stations navales + |  |  |  |  |  |  |  | \+ 3 | \+ 0 | \+ 3 | \+ 6 |
+|  | Commandes (stations navales + | PLF |  |  |  |  |  |  | 11 | 30 | 15 | 56 |
+| + |  |  |  |  |  |  |  |  | \+ 3 | \+ 0 | \+ 3 | \+ 6 |
 | › |  | PLR |  |  |  |  |  |  | 11 | 24 | 21 | 56 |
 | › TELCO | Téléports) |  |  |  |  |  |  |  | \+ 3 | \+ 0 | \+ 3 | \+ 6 |
-| › -MARSAT | Livraisons | PLF |  |  |  |  |  |  |  | 18 | 38 | 56 |
-| + | (stations navales + |  |  |  |  |  |  |  |  | \+ 2 | \+ 4 | \+ 6 |
+| › -MARSAT | Livraisons (stations navales + | PLF |  |  |  |  |  |  |  | 18 | 38 | 56 |
+| + |  |  |  |  |  |  |  |  |  | \+ 2 | \+ 4 | \+ 6 |
 |  |  | PLR |  |  |  |  |  |  |  | 5 | 51 | 56 |
 |  | Téléports) |  |  |  |  |  |  |  |  | \+ 2 | \+ 4 | \+ 6 |
 | › ASTRIDE | Commandes | PLF |  |  | 40 |  |  |  |  |  | 130 | 170 |

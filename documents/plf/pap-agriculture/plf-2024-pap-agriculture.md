@@ -506,8 +506,8 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitat
 | + | 591 409 953 | 591 409 953 |  | 591 409 953 | 606 155 944 |
 | › Autres dépenses (Hors titre 2) | 97 640 185 | 97 640 185 |  | 97 640 185 | 111 057 841 |
 | + | 83 589 707 | 83 589 707 |  | 83 589 707 | 91 256 956 |
-| 381 – Allègements du coût du travail en agriculture | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
-| + (TODE-AG) | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
+| 381 – Allègements du coût du travail en agriculture (TODE-AG) | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
+| + | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
 | › Autres dépenses (Hors titre 2) | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
 | + | 427 000 000 | 427 000 000 |  | 427 000 000 | 423 000 000 |
 | 382 – Soutien aux associations de protection animale et aux refuges |  | 1 000 000 |  | 1 000 000 | 1 000 000 |

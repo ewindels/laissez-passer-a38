@@ -7127,11 +7127,11 @@ Précisions méthodologiques :
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ensemble | % | 64,1 | 69,1 |  |  | - | - |
-| + a- non diplômés | % | 35,2 | 42,8 |  |  | - | - |
-| + b- titulaires du brevet ou CFG | % | 42,6 | 54,6 |  |  | - | - |
-| + c- titulaires d’un CAP ou BEP | % | 56,5 | 51,7 |  |  | - | - |
+| a- non diplômés | % | 35,2 | 42,8 |  |  | - | - |
+| b- titulaires du brevet ou CFG | % | 42,6 | 54,6 |  |  | - | - |
+| c- titulaires d’un CAP ou BEP | % | 56,5 | 51,7 |  |  | - | - |
 | d- titulaires d’un BAC Pro | % | 71,8 | 75,4 |  |  | - | - |
-| + e- titulaires d’un BTS | % | 80,6 | 81,8 |  |  | 83 | 85 |
+| e- titulaires d’un BTS | % | 80,6 | 81,8 |  |  | 83 | 85 |
 <!-- /tableau -->
 
 Précisions méthodologiques :
@@ -8503,20 +8503,20 @@ Précisions méthodologiques :
 | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | euro | 46,1 | 46,1 | 47,4 | 46 | 46 |
-| + euro | 61,1 | 58,4 | 57,2 | 57,2 | 57 |
-| + euro | 75,7 | 69,2 | 66,7 | 66,7 | 64 |
+| euro | 61,1 | 58,4 | 57,2 | 57,2 | 57 |
+| euro | 75,7 | 69,2 | 66,7 | 66,7 | 64 |
 | euro | - | - | - | - | - |
 | euro | 102,9 | 102,7 | 105,2 | 102,5 | 102 |
-| + euro | 140,1 | 126,9 | 123,6 | 123,6 | 120 |
-| + euro | 182,0 | 150,0 | 145,1 | 145,1 | 140 |
+| euro | 140,1 | 126,9 | 123,6 | 123,6 | 120 |
+| euro | 182,0 | 150,0 | 145,1 | 145,1 | 140 |
 | euro | - | - | - | - | - |
 | euro | 131,2 |  | 113,6 | 113,6 | - |
-| + euro | 167,0 | 163,0 | 150,4 | 150,4 | 150 |
-| + euro | 226,5 |  | 194,8 | 194,8 | - |
+| euro | 167,0 | 163,0 | 150,4 | 150,4 | 150 |
+| euro | 226,5 |  | 194,8 | 194,8 | - |
 | euro | - | - | - | - | - |
 | euro |  |  | 135,5 | 135,5 | - |
-| + euro | 214,1 | 197,0 | 186,4 | 186,4 | 186 |
-| + euro |  |  | 259,9 | 259,9 | - |
+| euro | 214,1 | 197,0 | 186,4 | 186,4 | 186 |
+| euro |  |  | 259,9 | 259,9 | - |
 <!-- /tableau -->
 
 2010 Cible
@@ -8678,39 +8678,39 @@ Précisions méthodologiques :
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | nombre et | 3 806,86 | 3 418 | <3000 | 2 662 | 1 800 | <1 000 |
 |  | % | 0,99 | 0,89 | <0,78 | 0,70 | 0,47 | <0,26 |
-| + Lettres | nombre et | 581,12 | 565,97 | - | 546,84 |  | - |
+| Lettres | nombre et | 581,12 | 565,97 | - | 546,84 |  | - |
 |  | % | 1,44 | 1,40 |  | 1,36 |  |  |
-| + Anglais | nombre et % | 159,76 | 34,69 | - | 51,80 |  | - |
+| Anglais | nombre et % | 159,76 | 34,69 | - | 51,80 |  | - |
 | + |  | 0,55 | 0,12 |  | 0,18 |  |  |
-| + Allemand | nombre et % | 377,48 | 309,13 | - | 196,43 |  | - |
+| Allemand | nombre et % | 377,48 | 309,13 | - | 196,43 |  | - |
 |  |  | 5,06 | 4,20 |  | 2,73 |  |  |
 | › Espagnol | nombre et | 134,32 | 46,02 | - | 54,57 |  | - |
 |  | % | 1,15 | 0,39 |  | 0,46 |  |  |
-| + Philosophie | nombre et | 157,66 | 115,31 | - | 77,94 |  | - |
+| Philosophie | nombre et | 157,66 | 115,31 | - | 77,94 |  | - |
 |  | % | 4,20 | 3,04 |  | 2,06 |  |  |
-| + Physique et électricité appliquée | nombre et | 89,09 | 64,05 | - | 43,56 |  | - |
+| Physique et électricité appliquée | nombre et | 89,09 | 64,05 | - | 43,56 |  | - |
 |  | % | 3,93 | 2,86 |  | 1,97 |  |  |
-| + Génie mécanique | nombre et | 147,87 | 179,65 | - | 192,21 |  | - |
+| Génie mécanique | nombre et | 147,87 | 179,65 | - | 192,21 |  | - |
 |  | % | 2,29 | 2,76 |  | 3,05 |  |  |
-| + Génie électrique | nombre et % | 227,87 | 182,88 | - | 153,32 |  | - |
+| Génie électrique | nombre et % | 227,87 | 182,88 | - | 153,32 |  | - |
 | + |  | 15,98 | 13,06 |  | 11,17 |  |  |
-| + Electrotechnique | nombre et % | 96,12 | 64,04 | - | 50,12 |  | - |
+| Electrotechnique | nombre et % | 96,12 | 64,04 | - | 50,12 |  | - |
 |  |  | 4,44 | 2,92 |  | 2,32 |  |  |
 | › Education physique et sportive | nombre et | 516,12 | 502,60 | - | 300,54 |  | - |
 |  | % | 1,75 | 1,70 |  | 1,02 |  |  |
-| + Autre enseignement général et technique | nombre et | 603,09 | 712,88 | - | 548,64 |  | - |
+| Autre enseignement général et technique | nombre et | 603,09 | 712,88 | - | 548,64 |  | - |
 |  | % | 0,38 | 0,46 |  | 0,36 |  |  |
 | Enseignement professionnel |  |  |  | - |  |  | - |
 | › Lettres anglais | nombre et % | 225,25 | 110,91 | - | 46,64 |  | - |
 | + |  | 5,17 | 2,50 |  | 1,04 |  |  |
-| + Génie électrique | nombre et % | 86,67 | 71,23 | - | 49,81 |  | - |
+| › Génie électrique | nombre et % | 86,67 | 71,23 | - | 49,81 |  | - |
 | + |  | 2,20 | 1,80 |  | 1,27 |  |  |
 | ›› Autre enseignement professionnel | nombre et % | 284,26 | 318,64 | - | 251,82 |  | - |
 | + |  | 0,49 | 0,55 |  | 0,43 |  |  |
 | Autres disciplines "Education" |  |  |  | - |  |  | - |
 | › Professeurs d’enseignement général de collège | nombre et % | 23,58 | 30,87 | - | 31,84 |  | - |
 | + |  | 0,12 | 0,16 |  | 0,18 |  |  |
-| + Conseillers principaux d’éducation | nombre et | 94,58 | 109,92 | - | 65,91 |  | - |
+| › Conseillers principaux d’éducation | nombre et | 94,58 | 109,92 | - | 65,91 |  | - |
 | › | % | 0,85 | 0,97 |  | 0,58 |  |  |
 <!-- /tableau -->
 

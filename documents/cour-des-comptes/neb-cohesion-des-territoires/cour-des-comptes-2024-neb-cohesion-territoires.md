@@ -1474,10 +1474,10 @@ Tableau n° 12 : synthèse de l’exercice budgétaire 2024 pour MaPrimeRénov�
 | En Md€ | MPR (part du P135) › AE | MPR (part du P135) › CP | MPR (part du P174) › AE | MPR (part du P174) › CP | MPR (total) › AE | MPR (total) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2024 | 1,124 | 1,124 | 2,296 | 2,024 | 3,420 | 3,148 |
-| Solde des crédits |  |  |  |  | 1,976 | 1,522 |
-| + ouverts et annulés | 0,380 | 0,380 | 1,596 | 1,142 |  |  |
-| Exécution (crédits |  |  |  |  | 1,548 | 1,072 |
-| + consommés) | 0,380 | 0,380 | 1,168 | 0,692 |  |  |
+| Solde des crédits ouverts et annulés |  |  |  |  | 1,976 | 1,522 |
+| + | 0,380 | 0,380 | 1,596 | 1,142 |  |  |
+| Exécution (crédits consommés) |  |  |  |  | 1,548 | 1,072 |
+| + | 0,380 | 0,380 | 1,168 | 0,692 |  |  |
 | Taux de consommation (par rapport aux crédits programmés en LFI) | 34 % | 34 % | 51 % | 34 % | 45 % | 34 % |
 | Taux de consommation (par rapport aux crédits ouverts et annulés) | 100 % | 100 % | 73 % | 61 % | 78 % | 70 % |
 <!-- /tableau -->

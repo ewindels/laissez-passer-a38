@@ -2200,11 +2200,11 @@ Le suivi des crédits est effectué conjointement par les ministères responsabl
 | Programme 326 - Projets thématiques d'excellence | 3050 | 3050 | 2893 | 2893 | 2906 | 2906 | 2 906 | 2 906 |
 | Programme 325 - Instituts d'excellence en matière d'énergies décarbonées | 1000 | 1000 | 1000 | 1000 | 889 | 889 | 889 | 889 |
 | Programme 328 - Recherche dans le domaine de l'aéronautique | 1500 | 1500 | 1500 | 1500 | 1685 | 1685 | 1 685 | 1 685 |
-| + programme 329 - Nucléaire de demain | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1 000 | 1 000 |
-| + sous-total PIA 1 | 21900 | 21900 | 22227 | 22190 | 22375 | 22375 | 22478 | 22478 |
+| programme 329 - Nucléaire de demain | 1000 | 1000 | 1000 | 1000 | 1000 | 1000 | 1 000 | 1 000 |
+| sous-total PIA 1 | 21900 | 21900 | 22227 | 22190 | 22375 | 22375 | 22478 | 22478 |
 | Programme 409 - Écosystèmes d'excellence | - | - | - | - | 3975 | 4176 | 4 241 | 4 241 |
 | Programme 410 - Recherche dans le domaine de l'aéronautique | - | - | - | - | 1009 | 1009 | 1 009 | 1 009 |
-| + sous-total PIA 2 | - | - | - | - | 4984 | 5185 | 5 250 | 5 250 |
+| sous-total PIA 2 | - | - | - | - | 4984 | 5185 | 5 250 | 5 250 |
 | Total PIA | 21900 | 21900 | 22227 | 22190 | 27359 | 27560 | 26 884 | 27 085 |
 <!-- /tableau -->
 

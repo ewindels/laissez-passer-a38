@@ -319,17 +319,17 @@ Tableau n° 4 :  Crédits autorisé, disponibles et exécutés par action (AE=CP
 | 05 - autres | 170,5 | 163,0 | -7,5 |
 | P197 | 824,8 | 824,8 | 0,0 |
 | 01 - régime de retraite et de sécurité sociale des marins | 824,8 | 824,8 | 0,0 |
-| + titre 3 - dépenses de fonctionnement | 9,8 | 9,8 | 0,0 |
-| + titre 6 - dépenses d'intervention | 815,0 | 815,0 | 0,0 |
+| titre 3 - dépenses de fonctionnement | 9,8 | 9,8 | 0,0 |
+| titre 6 - dépenses d'intervention | 815,0 | 815,0 | 0,0 |
 | P195 | 1 456,8 | 1 429,4 | -27,4 |
 | 01 - versement au fonds de retraites de la CANSSM | 1 293,5 | 1 263,7 | -29,8 |
 | 02 - régime de la SEITA | 160,6 | 163,0 | 2,4 |
 | 03 - caisse des retraites de l'imprimerie nationale | 0,0 | 0,0 | 0,0 |
 | 04 - caisse des retraites et des régies ferroviaires d'OM | 2,4 | 2,4 | 0,0 |
 | 07 - versements liés à la liquidation de l'ORTF | 0,3 | 0,3 | 0,0 |
-| + total | 6 320,3 | 6 320,3 | 0,0 |
-| + titre 3 - dépenses de fonctionnement | 9,8 | 9,8 |  |
-| + titre 6 - dépenses d'intervention | 6 310,5 | 6 310,5 |  |
+| total | 6 320,3 | 6 320,3 | 0,0 |
+| titre 3 - dépenses de fonctionnement | 9,8 | 9,8 |  |
+| titre 6 - dépenses d'intervention | 6 310,5 | 6 310,5 |  |
 <!-- /tableau -->
 
 Source : DAM, DB, DGTIM
@@ -712,20 +712,20 @@ Tableau n° 12 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€
 | Plafond d'ETP |  |  |  |  |  |  |  |  |
 | objectif de la | 410 | 390 | 370 | -5,1% |  | 344 | 344 |  |
 | COG |  |  |  |  |  |  |  | 337 |
-| + exécution | 395 | 374 | 364 | -2,7% | -1,6% |  | 344 |  |
+| exécution | 395 | 374 | 364 | -2,7% | -1,6% |  | 344 |  |
 | Dépenses de fonctionnement |  |  |  |  |  |  |  |  |
 | Dépenses de personnel (dont MAD) |  |  |  |  |  |  |  |  |
 | objectif de la | 25,80 | 25,10 | 24,24 | -3,4% |  | 22,55 | NC |  |
 | COG |  |  |  |  |  |  |  | 22,08 |
-| + exécution | 22,46 | 21,85 | 22,22 | 1,2% | -8,8% |  | 21,45 |  |
+| exécution | 22,46 | 21,85 | 22,22 | 1,2% | -8,8% |  | 21,45 |  |
 | Dépenses informatiques |  |  |  |  |  |  |  |  |
 | objectif de la | 4,73 | 3,78 | 2,93 | -22,5% |  | 2,89 | NC |  |
 | COG |  |  |  |  |  |  |  | 2,80 |
-| + exécution | 3,72 | 2,83 | 2,64 | -5,2% | -8,5% |  | 2,4 |  |
+| exécution | 3,72 | 2,83 | 2,64 | -5,2% | -8,5% |  | 2,4 |  |
 | Autres dépenses de fonctionnement |  |  |  |  |  |  |  |  |
 | objectif de la | 3,56 | 3,33 | 3,24 | -2,7% |  | 3,47 | NC |  |
 | COG |  |  |  |  |  |  |  | 3,28 |
-| + exécution | 3,69 | 3,27 | 3,22 | -1,2% | -0,3% |  | 3,20 |  |
+| exécution | 3,69 | 3,27 | 3,22 | -1,2% | -0,3% |  | 3,20 |  |
 | Total dépenses de fonctionnement |  |  |  |  |  |  |  |  |
 | Objectif de la COG | 34,09 | 32,21 | 30,41 | -5,6% |  | 28,91 | NC |  |
 | Exécution | 29,87 | 27,95 | 28,08 | 0,3% | -7,8% |  | 27,05 | 28,16 |

@@ -3285,15 +3285,15 @@ Tableau 1 ● Évolution des prestations de soins de ville
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 83 143 | 98 323 | 8,7% | 101 075 | 2,8% | 100,0% | 2,8 |
 | Honoraires médicaux et dentaires | 22 905 | 24 432 | 3,3% | 25 384 | 3,9% | 24,8% | 1,0 |
-| + dt Généralistes | 5 729 | 5 718 | -0,1% | 5 899 | 3,2% | 5,8% | 0,2 |
-| + dt Spécialistes | 11 775 | 12 483 | 3,0% | 12 904 | 3,4% | 12,7% | 0,4 |
-| + dt Sages-femmes | 339 | 410 | 10,0% | 438 | 6,9% | 0,4% | 0,0 |
+| dt Généralistes | 5 729 | 5 718 | -0,1% | 5 899 | 3,2% | 5,8% | 0,2 |
+| dt Spécialistes | 11 775 | 12 483 | 3,0% | 12 904 | 3,4% | 12,7% | 0,4 |
+| dt Sages-femmes | 339 | 410 | 10,0% | 438 | 6,9% | 0,4% | 0,0 |
 | dt Dentistes | 3 640 | 4 134 | 6,6% | 4 242 | 2,6% | 4,2% | 0,1 |
-| + dt Rémunérations forfaitaires | 1 423 | 1 688 | 8,9% | 1 901 | 12,6% | 1,7% | 0,2 |
+| dt Rémunérations forfaitaires | 1 423 | 1 688 | 8,9% | 1 901 | 12,6% | 1,7% | 0,2 |
 | Honoraires paramédicaux | 11 802 | 13 357 | 6,4% | 13 590 | 1,7% | 13,6% | 0,2 |
-| + dt Infirmiers | 7 079 | 8 316 | 8,4% | 8 468 | 1,8% | 8,5% | 0,2 |
-| + dt Kinésithérapeutes | 3 857 | 4 113 | 3,3% | 4 165 | 1,3% | 4,2% | 0,1 |
-| + dt Orthophonistes | 736 | 752 | 1,0% | 755 | 0,5% | 0,8% | 0,0 |
+| dt Infirmiers | 7 079 | 8 316 | 8,4% | 8 468 | 1,8% | 8,5% | 0,2 |
+| dt Kinésithérapeutes | 3 857 | 4 113 | 3,3% | 4 165 | 1,3% | 4,2% | 0,1 |
+| dt Orthophonistes | 736 | 752 | 1,0% | 755 | 0,5% | 0,8% | 0,0 |
 | dt Orthoptistes | 130 | 177 | 16,5% | 201 | 14,0% | 0,2% | 0,0 |
 | Laboratoires | 3 281 | 6 970 | 45,8% | 5 174 | -25,8% | 7,1% | -1,8 |
 | Transports de malades | 4 240 | 4 706 | 5,3% | 5 041 | 7,1% | 4,8% | 0,3 |
@@ -3318,15 +3318,15 @@ Tableau 2 ● Mise en perspective de l’évolution des prestations de soins de 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 83 143 | 101 075 | 6,7% | 94 750 | 4,5% | 5,0% | 2,9% | 100,0% | 4,5% |
 | Honoraires médicaux et dentaires | 22 905 | 25 384 | 3,5% | 25 244 | 3,3% | 3,8% | 3,3% | 26,6% | 0,9% |
-| + dt Généralistes | 5 729 | 5 899 | 1,0% | 5 791 | 0,4% | 2,7% | -0,8% | 6,1% | 0,0% |
-| + dt Spécialistes | 11 775 | 12 904 | 3,1% | 12 872 | 3,0% | 3,4% | 3,4% | 13,6% | 0,4% |
-| + dt Sages-femmes | 339 | 438 | 8,9% | 438 | 8,9% | 6,9% | 8,4% | 0,5% | 0,0% |
+| dt Généralistes | 5 729 | 5 899 | 1,0% | 5 791 | 0,4% | 2,7% | -0,8% | 6,1% | 0,0% |
+| dt Spécialistes | 11 775 | 12 904 | 3,1% | 12 872 | 3,0% | 3,4% | 3,4% | 13,6% | 0,4% |
+| dt Sages-femmes | 339 | 438 | 8,9% | 438 | 8,9% | 6,9% | 8,4% | 0,5% | 0,0% |
 | dt Dentistes | 3 640 | 4 242 | 5,2% | 4 242 | 5,2% | 2,6% | 2,7% | 4,5% | 0,2% |
-| + dt Rémunérations forfaitaires | 1 423 | 1 901 | 10,1% | 1 901 | 10,1% | 12,6% | n.s | 2,0% | 0,2% |
+| dt Rémunérations forfaitaires | 1 423 | 1 901 | 10,1% | 1 901 | 10,1% | 12,6% | n.s | 2,0% | 0,2% |
 | Honoraires paramédicaux | 11 802 | 13 590 | 4,8% | 13 230 | 3,9% | 2,2% | 4,2% | 14,0% | 0,6% |
-| + dt Infirmiers | 7 079 | 8 468 | 6,2% | 8 109 | 4,6% | 2,6% | 4,5% | 8,6% | 0,4% |
-| + dt Kinésithérapeutes | 3 857 | 4 165 | 2,6% | 4 165 | 2,6% | 1,3% | 3,3% | 4,4% | 0,1% |
-| + dt Orthophonistes | 736 | 755 | 0,9% | 755 | 0,9% | 0,5% | 4,0% | 0,8% | 0,0% |
+| dt Infirmiers | 7 079 | 8 468 | 6,2% | 8 109 | 4,6% | 2,6% | 4,5% | 8,6% | 0,4% |
+| dt Kinésithérapeutes | 3 857 | 4 165 | 2,6% | 4 165 | 2,6% | 1,3% | 3,3% | 4,4% | 0,1% |
+| dt Orthophonistes | 736 | 755 | 0,9% | 755 | 0,9% | 0,5% | 4,0% | 0,8% | 0,0% |
 | dt Orthoptistes | 130 | 201 | 15,7% | 201 | 15,7% | 14,0% | 16,4% | 0,2% | 0,0% |
 | Laboratoires | 3 281 | 5 174 | 16,4% | 3 328 | 0,5% | -1,7% | 1,3% | 3,5% | 0,0% |
 | Transports de malades | 4 240 | 5 041 | 5,9% | 5 041 | 5,9% | 7,1% | 4,0% * | 5,3% | 0,3% |
@@ -11435,7 +11435,7 @@ Tableau 1 ● Prestations servies et population couverte par les régimes compl�
 | + |  |  |  | 0,03 |
 | + |  |  |  | 0,2 |
 | Caisse nationale déléguée à la sécurité sociale des travailleurs | pensions de retraite | T ill i dé d | 2,3% | 1,3 |
-| + | pensions d'invalidité et prestations décès | rava eurs n pen ants | 0,4% | 0,1 |
+|  | pensions d'invalidité et prestations décès | rava eurs n pen ants | 0,4% | 0,1 |
 | IRCANTEC | pensions de retraite | Agents contractuels de droit public | 3,6% | 1,0 |
 | Régime aditionnel de la fonction publique (RAFP) | pensions de retraite | Fonctionnaires | 0,4% | 0,0 |
 | CRPNPAC | pensions de retraite | Personnel navigant de l'aéronautique civile | 0,8% | -0,2 |

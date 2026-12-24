@@ -11560,11 +11560,11 @@ L’action sociale en faveur des personnels constitue un levier en matière de p
 | Type de prestation | Nature de l’aide | Nombre de bénéficiaires* | Montant en € |
 | --- | --- | --- | --- |
 | Prestations interministérielles | enfants handicapés | 10 059 | 19 606 576 |
-| + | séjours enfants | 2 079 | 288 230 |
-| + | aides au logement | 844 | 771 198 |
-| Prestations ministérielles – actions sociales d’initiative académique | environnement professionnel privé et | 1 559 | 898 033 |
-| + (ASIA) | aide à l’enfance et aux études | 6 298 | 2 727 599 |
-| + | vacances, culture et loisirs | 5 505 | 503 393 |
+|  | séjours enfants | 2 079 | 288 230 |
+|  | aides au logement | 844 | 771 198 |
+| Prestations ministérielles – actions sociales d’initiative académique (ASIA) | environnement professionnel privé et aide à l’enfance et aux études | 1 559 | 898 033 |
+| + |  | 6 298 | 2 727 599 |
+|  | vacances, culture et loisirs | 5 505 | 503 393 |
 | Secours |  | 7 625 | 7 340 954 |
 | Total |  | 33 969 | 32 135 982 |
 

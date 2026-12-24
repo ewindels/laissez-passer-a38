@@ -9465,12 +9465,12 @@ REPARTITION DE L’EFFECTIF SOUS PLAFOND
 | Catégorie B | 2840 | 1 | 2839 |
 | Catégorie C | 3031 | 5 | 3026 |
 | Ouvriers d’État | 1299 | 2 | 1297 |
-| + otal militaires | 3146 | 0 | 3146 |
+| otal militaires | 3146 | 0 | 3146 |
 | Officiers | 1393 | 0 | 1393 |
 | Sous-officiers | 1521 | 0 | 1521 |
 | Militaires du rang | 222 | 0 | 222 |
 | Volontaires | 10 | 1 | 9 |
-| + otal général | 12 365 | 11 | 12 354 |
+| otal général | 12 365 | 11 | 12 354 |
 <!-- /tableau -->
 
 (1) Ces effectifs financés concernent le Service industriel Aéronautique (SIAé) et la Présidence de la République ; les agents du SIAé sont des agents dont la rémunération, avancée par le MINDEF, fait l’objet d’unremboursement par le compte de commerce SIAé ; les personnels de la Présidence de la République sont des agents dont la rémunération, avancée par le MINDEF, fait l’objet d’un remboursement en gestion.
@@ -15025,8 +15025,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | - Porteur polyvalent terrestre (PPT) |  | 88 089 333 | 88 089 333 |  | 81 064 029 | 81 064 029 |
 | 08.53 – Maintenir le potentiel ami et autre |  | 25 664 495 | 26 184 495 |  | 37 996 403 | 38 516 403 |
 | - Autres opérations |  | 25 316 289 | 25 316 289 |  | 36 717 323 | 36 717 323 |
-| 08.55 – Multi-Role transport Tanker |  | 360 000 000 | 360 000 000 |  | 25 931 416 | 25 931 416 |
-| + (MRTT)(nouveau) |  | 398 601 919 | 398 601 919 |  | 0 | 0 |
+| 08.55 – Multi-Role transport Tanker (MRTT)(nouveau) |  | 360 000 000 | 360 000 000 |  | 25 931 416 | 25 931 416 |
+| + |  | 398 601 919 | 398 601 919 |  | 0 | 0 |
 | 09 – Engagement et combat |  | 3 868 641 316 | 3 868 941 316 |  | 3 695 338 909 | 3 695 638 909 |
 | + |  | 4 420 341 902 | 4 420 341 902 |  | 3 889 721 043 | 3 889 721 043 |
 | 09.56 – Frapper à distance - Missile de croisière naval (MDCN) |  |  |  |  | 181 690 424 | 181 690 424 |
@@ -15059,8 +15059,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | 09.77 – Opérer en milieu hostile - |  | 457 000 000 | 457 000 000 |  | 20 544 090 | 20 544 090 |
 | SCORPION |  | 754 001 279 | 754 001 279 |  | 3 676 764 | 3 676 764 |
 | 09.87 – Opérer en milieu hostile - Armement individuel du fantassin (AIF) |  |  |  |  |  |  |
-| 09.88 – Missile Moyenne Portée (MMP) |  |  |  |  | 17 769 628 | 17 769 628 |
-| + (nouveau) |  | 3 068 631 | 3 068 631 |  | 15 722 630 | 15 722 630 |
+| 09.88 – Missile Moyenne Portée (MMP) (nouveau) |  |  |  |  | 17 769 628 | 17 769 628 |
+| + |  | 3 068 631 | 3 068 631 |  | 15 722 630 | 15 722 630 |
 | 09.89 – Système de lutte anti-mines marines futur (SLAMF)(nouveau) |  |  |  |  |  |  |
 | 10 – Protection et sauvegarde |  | 453 564 500 | 459 762 500 |  | 336 773 667 | 342 971 667 |
 | + |  | 141 415 833 | 141 415 833 |  | 272 967 042 | 272 967 042 |

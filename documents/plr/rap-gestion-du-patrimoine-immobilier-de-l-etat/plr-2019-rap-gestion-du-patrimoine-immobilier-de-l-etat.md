@@ -1116,16 +1116,16 @@ La répartition par BOP des crédits mis à disposition par le responsable de pr
 | BOP | Mises à disposition 2019 et reports AEANE de 2018 sur 2019 › AE | Mises à disposition 2019 et reports AEANE de 2018 sur 2019 › CP | Consommation 2019 › AE | Consommation 2019 › CP |
 | --- | --- | --- | --- | --- |
 | ministère des armées | 145 450 155 | 73 819 638 | 139 791 130 | 68 550 672 |
-| + ministère de l'agriculture et de l'alimentation | 21 049 575 | 11 648 121 | 20 721 480 | 11 578 582 |
-| + ministère de la transition écologique et solidaire | 23 590 586 | 18 979 556 | 16 485 552 | 13 757 795 |
-| + ministère de l'économie et des comptes publics | 44 639 570 | 43 284 043 | 26 611 368 | 23 621 813 |
+| ministère de l'agriculture et de l'alimentation | 21 049 575 | 11 648 121 | 20 721 480 | 11 578 582 |
+| ministère de la transition écologique et solidaire | 23 590 586 | 18 979 556 | 16 485 552 | 13 757 795 |
+| ministère de l'économie et des comptes publics | 44 639 570 | 43 284 043 | 26 611 368 | 23 621 813 |
 | ministère de l'intérieur | 128 780 213 | 16 948 734 | 121 103 731 | 14 801 123 |
-| + ministère de la justice | 7 832 990 | 7 391 986 | 3 396 779 | 5 767 550 |
-| + ministère de l'Europe et des affaires étrangères | 105 120 030 | 58 517 724 | 59 075 939 | 38 607 870 |
-| + ministère de la culture | 22 436 854 | 34 695 752 | 22 416 864 | 34 687 356 |
+| ministère de la justice | 7 832 990 | 7 391 986 | 3 396 779 | 5 767 550 |
+| ministère de l'Europe et des affaires étrangères | 105 120 030 | 58 517 724 | 59 075 939 | 38 607 870 |
+| ministère de la culture | 22 436 854 | 34 695 752 | 22 416 864 | 34 687 356 |
 | ministère de l'éducation nationale | 16 147 716 | 17 592 730 | 6 920 523 | 16 461 845 |
-| + ministère de l'enseignement supérieur, recherche et innovation | 6 514 895 | 6 295 000 | 5 378 804 | 6 200 055 |
-| + ministères sociaux | 824 689 | 977 730 | 128 980 | 598 078 |
+| ministère de l'enseignement supérieur, recherche et innovation | 6 514 895 | 6 295 000 | 5 378 804 | 6 200 055 |
+| ministères sociaux | 824 689 | 977 730 | 128 980 | 598 078 |
 | Services du Premier ministre | 34 269 904 | 12 744 924 | 27 143 310 | 7 806 446 |
 | Support DIE et dépenses transverses | 36 473 402 | 27 408 898 | 23 751 150 | 20 362 840 |
 | Total des BOP centraux | 593 130 579 | 330 304 836 | 472 925 610 | 262 802 025 |
@@ -1223,24 +1223,24 @@ Les restes à payer au 31 décembre 2019 du programme 723 s’élèvent à 522 
 | Centres financiers BOP du programme 723 | Restes à payer au 31 décembre 2019 (en €) | Part représentée par chaque BOP (%) |
 | --- | --- | --- |
 | ministère des armées | 156 955 979 | 30,1% |
-| + ministère de l'intérieur | 121 486 170 | 23,3% |
-| + ministère de l'Europe et des affaires étrangères | 53 057 390 | 10,2% |
-| + ministère de l'économie et des comptes publics | 36 314 245 | 7,0% |
+| ministère de l'intérieur | 121 486 170 | 23,3% |
+| ministère de l'Europe et des affaires étrangères | 53 057 390 | 10,2% |
+| ministère de l'économie et des comptes publics | 36 314 245 | 7,0% |
 | Services du Premier ministre | 25 179 319 | 4,8% |
 | Île-de-France | 17 636 732 | 3,4% |
 | PACA | 17 350 075 | 3,3% |
-| + ministère de la transition écologique et solidaire | 13 551 503 | 2,6% |
-| + ministère de l'agriculture et de l'alimentation | 10 353 681 | 2,0% |
+| ministère de la transition écologique et solidaire | 13 551 503 | 2,6% |
+| ministère de l'agriculture et de l'alimentation | 10 353 681 | 2,0% |
 | Bretagne | 10 008 599 | 1,9% |
 | Support DIE et dépenses transverses | 9 352 854 | 1,8% |
 | Auvergne - Rhône-Alpes | 6 879 478 | 1,3% |
 | Hauts de France | 5 637 627 | 1,1% |
-| + ministère de l'éducation nationale | 5 598 005 | 1,1% |
-| + ministère de la culture | 4 634 219 | 0,9% |
+| ministère de l'éducation nationale | 5 598 005 | 1,1% |
+| ministère de la culture | 4 634 219 | 0,9% |
 | Nouvelle Aquitaine | 4 013 041 | 0,8% |
 | Grand Est | 3 684 652 | 0,7% |
 | Occitanie | 3 170 128 | 0,6% |
-| + ministère de la justice | 3 055 610 | 0,6% |
+| ministère de la justice | 3 055 610 | 0,6% |
 | Pays-de-la-Loire | 2 889 495 | 0,6% |
 | Bourgogne - Franche-Comté | 2 530 445 | 0,5% |
 | Réunion | 2 018 982 | 0,4% |
@@ -1248,10 +1248,10 @@ Les restes à payer au 31 décembre 2019 du programme 723 s’élèvent à 522 
 | Guadeloupe | 1 592 463 | 0,3% |
 | Normandie | 1 130 371 | 0,2% |
 | Corse | 579 289 | 0,1% |
-| + ministère de l'enseignement supérieur, recherche et innovation | 564 474 | 0,1% |
+| ministère de l'enseignement supérieur, recherche et innovation | 564 474 | 0,1% |
 | Guyane | 428 759 | 0,1% |
 | Martinique | 322 730 | 0,1% |
-| + ministères sociaux | 206 244 | 0,0% |
+| ministères sociaux | 206 244 | 0,0% |
 | Mayotte | 14 692 | 0,0% |
 | Nouvelle Calédonie | 9 012 | 0,0% |
 | Saint-Pierre-et-Miquelon | 5 942 | 0,0% |

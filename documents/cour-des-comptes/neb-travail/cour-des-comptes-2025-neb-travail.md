@@ -2519,26 +2519,26 @@ Financement des dispositifs InserJeunes, InserSup et de la plateforme «C'est qu
 
 | P155 (T2) | T2 hors CAS › AE | CP | T2 CAS › AE | CP | TOTAL HCAS + T2 CAS › AE | TOTAL HCAS + T2 CAS › CP | Référence du décret | Objet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Transfert de crédits | 456 542 456 |  | / | / | 456 542 | 456 542 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Masse salariale des agents mis à disposition par d'autres ministères pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet |
-| + entrants en provenance du |  | 542 |  |  |  |  |  |  |
+| Transfert de crédits entrants en provenance du | 456 542 456 |  | / | / | 456 542 | 456 542 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Masse salariale des agents mis à disposition par d'autres ministères pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet |
+| + |  | 542 |  |  |  |  |  |  |
 | P147 "Politique de la ville"* |  |  |  |  |  |  |  |  |
-| Transfert de crédits | 297 464 297 |  | 82 536 | 82 536 | 380 000 | 380 000 | Décret de transfert n° 2025-1158 du 3 décembre 2025 | Financement de la masse salariale des agents mis à disposition par d'autres ministères pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet |
-| + entrants en provenance du |  | 464 |  |  |  |  |  |  |
+| Transfert de crédits entrants en provenance du | 297 464 297 |  | 82 536 | 82 536 | 380 000 | 380 000 | Décret de transfert n° 2025-1158 du 3 décembre 2025 | Financement de la masse salariale des agents mis à disposition par d'autres ministères pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet |
+| + |  | 464 |  |  |  |  |  |  |
 | P147 "Politique de la ville"* |  |  |  |  |  |  |  |  |
-| Transfert de crédits sortants | -94 131 | -94 | -42 901 | -42 | -137 | -137 032 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement d'emplois au centre de gestion financière |
-| + à destination du P156 |  | 131 |  | 901 | 032 |  |  |  |
+| Transfert de crédits sortants à destination du P156 | -94 131 | -94 | -42 901 | -42 | -137 | -137 032 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement d'emplois au centre de gestion financière |
+| + |  | 131 |  | 901 | 032 |  |  |  |
 | "Gestion fiscale et financière de l'État et du secteur public local" |  |  |  |  |  |  |  |  |
-| Transfert de crédits sortants | -59 396 | -59 | 0 | 0 | -59 396 | -59 396 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement d'un emploi de la Délégation interministérielle à l'hébergement et à l'accès au logement |
-| + à destination du P217 |  | 396 |  |  |  |  |  |  |
+| Transfert de crédits sortants à destination du P217 | -59 396 | -59 | 0 | 0 | -59 396 | -59 396 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement d'un emploi de la Délégation interministérielle à l'hébergement et à l'accès au logement |
+| + |  | 396 |  |  |  |  |  |  |
 | "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |  |
-| Transfert de crédits sortants | -51 128 | -51 | -22 129 | -22 | -73 257 | -73 257 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement d'un emploi au sein de l'Autorité nationale d'audit pour les Fonds européens |
-| + à destination du P218 |  | 128 |  | 129 |  |  |  |  |
+| Transfert de crédits sortants à destination du P218 | -51 128 | -51 | -22 129 | -22 | -73 257 | -73 257 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement d'un emploi au sein de l'Autorité nationale d'audit pour les Fonds européens |
+| + |  | 128 |  | 129 |  |  |  |  |
 | "Conduite et pilotage des politiques économiques et financières" |  |  |  |  |  |  |  |  |
-| Transfert de crédits | 148 955 148 |  | 0 | 0 | 148 955 | 148 955 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement de la rémunération de personnels de la Mission interministérielle pour la protection des femmes contre les violences et la lutte contre la traite des êtres humains |
-| + entrants en provenance du |  | 955 |  |  |  |  |  |  |
+| Transfert de crédits entrants en provenance du | 148 955 148 |  | 0 | 0 | 148 955 | 148 955 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement de la rémunération de personnels de la Mission interministérielle pour la protection des femmes contre les violences et la lutte contre la traite des êtres humains |
+| + |  | 955 |  |  |  |  |  |  |
 | P176 "Police nationale" |  |  |  |  |  |  |  |  |
-| Transfert de crédits sortants | -57 924 | -57 | -24 052 | 24 052 | -81 976 | -81 976 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement d'un emploi de la délégation interministérielle à |
-| + à destination du P216 |  | 924 |  |  |  |  |  |  |
+| Transfert de crédits sortants à destination du P216 | -57 924 | -57 | -24 052 | 24 052 | -81 976 | -81 976 | Décret de transfert n° 2025-624 du 9 juillet 2025 | Financement d'un emploi de la délégation interministérielle à |
+| + |  | 924 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 103 -->

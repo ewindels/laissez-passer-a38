@@ -6293,19 +6293,19 @@ Tableau des autorisations d’engagement et des crédits de paiement (en €) :
 | --- | --- | --- | --- |
 | AOP | activités et entraînement des forces | 14 862 726 | 14 862 726 |
 | › | systèmes d’information et de commandemen t | - | - |
-| + | soutien santé et ravitaillement | 122 949 900 | 120 856 761 |
-| + | soutien santé-fonctionnement et activité | 93 968 199 | 93 968 199 |
+| › | soutien santé et ravitaillement | 122 949 900 | 120 856 761 |
+| › | soutien santé-fonctionnement et activité | 93 968 199 | 93 968 199 |
 | › | alimentation | 2 691 063 | 2 691 063 |
-| + | déplacement et transports | 6 050 880 | 6 050 880 |
+| › | déplacement et transports | 6 050 880 | 6 050 880 |
 | TOTAL AOP |  | 240 522 768 | 238 429 629 |
 | › FAS | communication et relations publiques | 1 732 626 | 1 732 626 |
-| + | fonctionnement courant | 20 106 415 | 20 106 415 |
+| › | fonctionnement courant | 20 106 415 | 20 106 415 |
 | › | location de logements familiaux | - | - |
-| + | prestations intellectuelles | 2 015 634 | 2 015 634 |
+| › | prestations intellectuelles | 2 015 634 | 2 015 634 |
 | › | soutien courant des structures | 23 936 486 | 38 092 681 |
-| + | soutien des matériels communs | 216 694 | 216 694 |
-| + | soutien des ressources humaines | 1 983 435 | 1 983 435 |
-| + | mobilité des personnels | 2 819 349 | 2 758 055 |
+| › | soutien des matériels communs | 216 694 | 216 694 |
+| › | soutien des ressources humaines | 1 983 435 | 1 983 435 |
+| › | mobilité des personnels | 2 819 349 | 2 758 055 |
 | › | subventions et transferts | 376 700 | 376 700 |
 | TOTAL FAS |  | 53 187 338 | 67 282 240 |
 | TOTAL Agrégat fonctionnement |  | 293 710 106 | 305 711 869 |
@@ -6344,17 +6344,17 @@ L’OB « soutien courant des structures » comprend les travaux réalisés dire
 | AOP | activités et entraînement des forces | - |
 | › | systèmes d’information et de commandemen t | - |
 | › | soutien santé et ravitaillement | 101 160 126 |
-| + | soutien santé-fonctionnement et activité | 32 612 551 |
+| › | soutien santé-fonctionnement et activité | 32 612 551 |
 | › | alimentation | - |
 | › | déplacement et transports | - |
 | › FAS | communication et relations publiques | 557 865 |
-| + | fonctionnement courant | 9 789 647 |
+| › | fonctionnement courant | 9 789 647 |
 | › | location de logements familiaux | - |
-| + | prestations intellectuelles | 833 433 |
+| › | prestations intellectuelles | 833 433 |
 | › | soutien courant des structures | 23 928 108 |
-| + | soutien des matériels communs | 97 658 |
-| + | soutien des ressources humaines | 1 850 559 |
-| + | mobilité des personnels | 70 053 |
+| › | soutien des matériels communs | 97 658 |
+| › | soutien des ressources humaines | 1 850 559 |
+| › | mobilité des personnels | 70 053 |
 | › | subventions et transferts | - |
 | TOTAL |  | 170 900 000 |
 <!-- /tableau -->
@@ -14707,7 +14707,7 @@ V – ASPECTS FINANCIERS
 | › PEM | ACT | SYRACUSE IV | 686,53 |  |  | 282,51 | 139,53 | 46,87 | 163,31 | 54,31 | 686,53 |
 | + |  |  |  | 316,63 |  | 84,14 | 92,30 | 55,96 | 40,15 | 44,08 | 316,63 |
 | + |  |  |  |  | 193,10 |  | 38,40 | 42,70 | 26,20 | 85,80 | 193,10 |
-| + PEM | OP | divers PEM | 14.75 |  |  | 3,33 | 4.50 | - | - | 6,92 | 14.75 |
+| › PEM | OP | divers PEM | 14.75 |  |  | 3,33 | 4.50 | - | - | 6,92 | 14.75 |
 | › |  |  |  | - |  | - | - | - | - | - | - |
 | › |  |  |  |  | - |  | - | - | - | - | - |
 | Total |  |  | 810,19 | 422,89 | 306,44 | 512,92 | 424,00 | 145,53 | 229,66 | 227,41 | 1 539,51 |
@@ -20870,9 +20870,9 @@ Le calendrier du programme CH sera défini lors de son lancement en réalisation
 | Opérations | C/L | Avant 2024 | 2024 | 2025 | Après 2025 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
 | MFM incrément 0 – campagne AUV | Commandes | 1 |  |  |  | 1 |
-| + grand fond | Livraisons |  | 1 |  |  | 1 |
+| grand fond | Livraisons |  | 1 |  |  | 1 |
 | MFM incrément 0 – campagne ROV | Commandes | 1 |  |  |  | 1 |
-| + grand fond | Livraisons |  | 1 |  |  | 1 |
+| grand fond | Livraisons |  | 1 |  |  | 1 |
 <!-- /tableau -->
 
 Les échéanciers de commandes-livraisons des incréments ultérieurs du PEM MFM seront définis lors de leur lancement en réalisation.

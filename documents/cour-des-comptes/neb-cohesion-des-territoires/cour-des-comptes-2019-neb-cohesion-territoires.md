@@ -752,10 +752,10 @@ Les dépenses de fonctionnement de la mission exécutées en 2019 s’établisse
 
 |  | En M€ | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dépenses de fonctionnement | AE |  | 95.1 |  |  |  | 110,1 |
-| + de l'État (catégorie 31) | CP |  | 115.9 |  |  |  | 124,7 |
-| Subventions pour charge de service public | AE |  | 30.4 |  |  |  | 32,1 |
-| + (catégorie 32) | CP |  | 27.5 |  |  |  | 34,7 |
+| Dépenses de fonctionnement de l'État (catégorie 31) | AE CP |  | 95.1 |  |  |  | 110,1 |
+| + |  |  | 115.9 |  |  |  | 124,7 |
+| Subventions pour charge de service public (catégorie 32) | AE CP |  | 30.4 |  |  |  | 32,1 |
+| + |  |  | 27.5 |  |  |  | 34,7 |
 | Total des | AE | 137,7 | 125,5 | 137,7 | 125,5 | 134,1 | 142,2 |
 | dépenses de titre 3 | CP | 138,4 | 143,4 | 138,4 | 143,4 | 129,6 | 159,4 |
 <!-- /tableau -->
@@ -1698,10 +1698,10 @@ Compte-tenu des importantes annulations de crédits opérées en cours d’exerc
 | + |  |  |  |  | 2,9 |  | 2,7 |
 |  | FNADT hors |  |  |  | 24,4 |  | 35,9 |
 |  | CPER |  |  |  | 36,5 |  | 40,1 |
-|  | dont Maisons de |  |  |  | 17,4 |  | 29,0 |
-| + Dépenses d'intervention | services au public |  |  |  | 17,9 |  | 29,0 |
-|  | dont |  |  |  | 1,6 |  | 2,8 |
-| + (T6) | des sites de défense Restructurations |  | CP |  | 5,4 |  | 4,5 |
+| Dépenses d'intervention | dont Maisons de services au public |  |  |  | 17,4 |  | 29,0 |
+| + |  |  |  |  | 17,9 |  | 29,0 |
+| (T6) | dont des sites de défense Restructurations |  |  |  | 1,6 |  | 2,8 |
+| + |  |  | CP |  | 5,4 |  | 4,5 |
 |  | dont Section générale du FNADT |  | AE |  | 3,3 |  | 2,7 |
 |  |  |  | CP |  | 9,0 |  | 2,4 |
 |  | Pôles d'excellence rurale |  | AE CP AE |  | -5,1 |  | 0,0 |

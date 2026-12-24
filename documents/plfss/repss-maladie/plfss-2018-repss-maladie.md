@@ -1640,37 +1640,37 @@ Honoraires annuels des médecins libéraux (issus de l’activité libérale)
 
 |  | Honoraires totaux (en euros courants) | Honoraires totaux (en euros courants) › 2013 | Honoraires totaux (en euros courants) › 2014 | Honoraires totaux (en euros courants) › 2015 | Honoraires totaux (en euros courants) › 2016 | Évolution annuelle moyenne 2013-2016 | Effectifs et structure en 2016 | Part des dépassements en 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Omnipraticiens |  | 143 620 | 146 207 | 150 500 | 153 031 | 2,1% | 58 161 | 3% |
-| + secteur 1 |  | 145 272 | 147 900 | 152 314 | 154 962 | 2,2% | 91% | 0% |
-| + secteur 2* |  | 129 993 | 131 522 | 133 943 | 134 502 | 1,1% | 9% | 32% |
-| Spécialistes |  | 253 057 | 259 482 | 275 910 | 278 595 | 3,3% | 53 762 | 18% |
-| + secteur 1 |  | 243 615 | 248 832 | 260 869 | 267 170 | 3,1% | 54% | 3% |
-| + secteur 2* |  | 265 359 | 272 993 | 295 105 | 292 126 | 3,3% | 46% | 34% |
-| Cardiologues |  | 239 694 | 246 105 | 252 528 | 263 424 | 3,2% | 4 549 | 4% |
-| + secteur 1 |  | 239 885 | 245 683 | 251 870 | 262 018 | 3,0% | 78% | 1% |
-| + secteur 2* |  | 238 976 | 247 671 | 254 891 | 268 314 | 3,9% | 22% | 17% |
+| Omnipraticiens secteur 1 |  | 143 620 | 146 207 | 150 500 | 153 031 | 2,1% | 58 161 | 3% |
+| + |  | 145 272 | 147 900 | 152 314 | 154 962 | 2,2% | 91% | 0% |
+| secteur 2* |  | 129 993 | 131 522 | 133 943 | 134 502 | 1,1% | 9% | 32% |
+| Spécialistes secteur 1 |  | 253 057 | 259 482 | 275 910 | 278 595 | 3,3% | 53 762 | 18% |
+| + |  | 243 615 | 248 832 | 260 869 | 267 170 | 3,1% | 54% | 3% |
+| secteur 2* |  | 265 359 | 272 993 | 295 105 | 292 126 | 3,3% | 46% | 34% |
+| Cardiologues secteur 1 |  | 239 694 | 246 105 | 252 528 | 263 424 | 3,2% | 4 549 | 4% |
+| + |  | 239 885 | 245 683 | 251 870 | 262 018 | 3,0% | 78% | 1% |
+| secteur 2* |  | 238 976 | 247 671 | 254 891 | 268 314 | 3,9% | 22% | 17% |
 | Chirurgiens (1) |  | 272 767 | 281 741 | 289 867 | 296 635 | 2,8% | 5 637 | 34% |
-| + secteur 1 |  | 177 264 | 182 465 | 188 973 | 191 443 | 2,6% | 19% | 8% |
-| + secteur 2* |  | 297 918 | 306 909 | 314 877 | 321 938 | 2,6% | 81% | 38% |
+| secteur 1 |  | 177 264 | 182 465 | 188 973 | 191 443 | 2,6% | 19% | 8% |
+| secteur 2* |  | 297 918 | 306 909 | 314 877 | 321 938 | 2,6% | 81% | 38% |
 | Gynécologues/ |  |  |  |  |  |  |  |  |
 | obstétriciens (2) |  | 194 777 | 197 512 | 202 775 | 206 735 | 2,0% | 4 935 | 31% |
-| + secteur 1 |  | 151 418 | 152 554 | 156 051 | 157 958 | 1,4% | 38% | 4% |
-| + secteur 2* |  | 224 910 | 227 756 | 233 031 | 236 495 | 1,7% | 62% | 42% |
-| Ophtalmologues |  | 320 881 | 330 938 | 348 532 | 368 362 | 4,7% | 4 586 | 26% |
-| + secteur 1 |  | 242 277 | 245 559 | 255 867 | 266 763 | 3,3% | 41% | 2% |
-| + secteur 2* |  | 380 486 | 394 326 | 416 456 | 439 586 | 4,9% | 59% | 36% |
-| Pédiatres |  | 139 793 | 140 750 | 142 533 | 144 153 | 1,0% | 2 584 | 18% |
-| + secteur 1 |  | 127 781 | 127 641 | 129 832 | 131 361 | 0,9% | 61% | 2% |
-| + secteur 2* |  | 161 250 | 163 428 | 163 343 | 164 023 | 0,6% | 39% | 38% |
+| secteur 1 |  | 151 418 | 152 554 | 156 051 | 157 958 | 1,4% | 38% | 4% |
+| secteur 2* |  | 224 910 | 227 756 | 233 031 | 236 495 | 1,7% | 62% | 42% |
+| Ophtalmologues secteur 1 |  | 320 881 | 330 938 | 348 532 | 368 362 | 4,7% | 4 586 | 26% |
+| + |  | 242 277 | 245 559 | 255 867 | 266 763 | 3,3% | 41% | 2% |
+| secteur 2* |  | 380 486 | 394 326 | 416 456 | 439 586 | 4,9% | 59% | 36% |
+| Pédiatres secteur 1 |  | 139 793 | 140 750 | 142 533 | 144 153 | 1,0% | 2 584 | 18% |
+| + |  | 127 781 | 127 641 | 129 832 | 131 361 | 0,9% | 61% | 2% |
+| secteur 2* |  | 161 250 | 163 428 | 163 343 | 164 023 | 0,6% | 39% | 38% |
 | Psychiatres(3) |  | 120 870 | 121 519 | 123 030 | 123 739 | 0,8% | 6 175 | 17% |
-| + secteur 1 |  | 117 915 | 117 774 | 119 629 | 120 384 | 0,7% | 64% | 3% |
-| + secteur 2* |  | 126 966 | 129 019 | 129 475 | 129 797 | 0,7% | 36% | 42% |
-| Radiologues |  | 531 464 | 543 230 | 613 915 | 534 578 | 0,2% | 5 728 | 6% |
-| + secteur 1 |  | 519 954 | 530 579 | 559 175 | 518 475 | -0,1% | 82% | 1% |
-| + secteur 2* |  | 598 619 | 612 394 | 650 009 | 609 350 | 0,6% | 18% | 25% |
-| Ensemble des médecins |  | 195 702 | 200 248 | 209 897 | 213 346 | 2,9% | 111 923 | 12% |
-| + secteur 1 |  | 181 214 | 184 505 | 191 271 | 194 936 | 2,5% | 73% | 2% |
-| + secteur 2* |  | 236 233 | 244 060 | 262 893 | 263 384 | 3,7% | 27% | 34% |
+| secteur 1 |  | 117 915 | 117 774 | 119 629 | 120 384 | 0,7% | 64% | 3% |
+| secteur 2* |  | 126 966 | 129 019 | 129 475 | 129 797 | 0,7% | 36% | 42% |
+| Radiologues secteur 1 |  | 531 464 | 543 230 | 613 915 | 534 578 | 0,2% | 5 728 | 6% |
+| + |  | 519 954 | 530 579 | 559 175 | 518 475 | -0,1% | 82% | 1% |
+| secteur 2* |  | 598 619 | 612 394 | 650 009 | 609 350 | 0,6% | 18% | 25% |
+| Ensemble des médecins secteur 1 |  | 195 702 | 200 248 | 209 897 | 213 346 | 2,9% | 111 923 | 12% |
+| + |  | 181 214 | 184 505 | 191 271 | 194 936 | 2,5% | 73% | 2% |
+| secteur 2* |  | 236 233 | 244 060 | 262 893 | 263 384 | 3,7% | 27% | 34% |
 
 *le "secteur 2" désigne ici l'ensemble des médecins disposant d'une liberté tarifaire (y compris non conventionnés). (1) y compris chirurgiens orthopédistes; (2) y compris obstétriciens ; (3) y compris neuropsychiatres. Source : CNAMTS (SNIR, AMOS), traitement DSS. Champ : ensemble des médecins ayant perçu au moins un euro d'honoraires au cours de l'année, France métropolitaine. Note : l’ensemble « spécialistes » correspond à l’ensemble des spécialités médicales et non à la moyenne des seules spécialités indiquées. Note de lecture : en euros courants, les honoraires totaux des omnipraticiens s’élèvent à 153 031 euros en 2016. Entre 2013 et 2016, ils ont augmenté en moyenne de 2,1 % par an.
 <!-- /tableau -->
@@ -3541,16 +3541,16 @@ Evolution mensuelle du nombre de personnes couvertes par un contrat ACS
 |  | Nombre de personnes ayant souscrit un contrat ACS au cours du mois (premières demandes ou renouvellements) | Nombre de personnes avec une fin de contrat ACS au cours du mois | Evolution nette du nombre de personnes protégées par un contrat ACS sur le mois considéré |
 | --- | --- | --- | --- |
 | août-16 | 74 857 | 62 266 | 12 590 |
-| + sept.-16 | 83 133 | 74 008 | 9 125 |
-| + oct.-16 | 85 514 | 74 021 | 11 492 |
-| + nov.-16 | 85 480 | 77 499 | 7 981 |
+| sept.-16 | 83 133 | 74 008 | 9 125 |
+| oct.-16 | 85 514 | 74 021 | 11 492 |
+| nov.-16 | 85 480 | 77 499 | 7 981 |
 | déc.-16 | 85 293 | 81 721 | 3 572 |
-| + janv.-17 | 101 782 | 112 872 | -11 090 |
-| + févr.-17 | 86 817 | 79 319 | 7 498 |
-| + mars-17 | 90 119 | 74 452 | 15 667 |
+| janv.-17 | 101 782 | 112 872 | -11 090 |
+| févr.-17 | 86 817 | 79 319 | 7 498 |
+| mars-17 | 90 119 | 74 452 | 15 667 |
 | avr.-17 | 82 516 | 71 745 | 10 771 |
-| + mai-17 | 78 935 | 69 928 | 9 007 |
-| + juin-17 | 89 843 | 82 600 | 7 243 |
+| mai-17 | 78 935 | 69 928 | 9 007 |
+| juin-17 | 89 843 | 82 600 | 7 243 |
 <!-- /tableau -->
 
 Source : 11 groupements gestionnaires du nouveau dispositif ACS. Champ : France entière. Note de lecture : C'est à partir de juillet 2016 que l'ensemble des personnes avec un contrat ACS avaient migré sur les trois contrats (A, B et C). Le tableau débute donc à partir du mois d'août.
@@ -5790,12 +5790,12 @@ Il s’agit là, de mettre en perspective la diversité des prises en charge pou
 |  | SSR | 447 377 | 459 026 | 466 443 | 472 422 | 483 156 | 489 812 |  | 3% | 2% | 1% | 2% | 1% |
 |  | SLD | 37 815 | 39 306 | 39 661 | 37 807 | 37 815 | 35 660 |  | 4% | 1% | -5% | 0% | -6% |
 | › ex-DG | HAD | 12 249 | 13 595 | 15 162 | 17 012 | 18 439 | 20 232 |  | 11% | 12% | 12% | 8% | 9% |
-| + | médico social | 66 810 | 76 297 | 82 243 | 84 452 | 87 981 | 91 193 |  | 14% | 8% | 3% | 4% | 4% |
+| › | médico social | 66 810 | 76 297 | 82 243 | 84 452 | 87 981 | 91 193 |  | 14% | 8% | 3% | 4% | 4% |
 |  | Total | 564 251 | 588 224 | 603 509 | 611 693 | 627 391 | 636 897 |  | 4% | 3% | 1% | 3% | 1% |
 |  | SSR | 168 872 | 166 995 | 166 929 | 165 796 | 161 387 | 160 661 |  | -1% | 0% | -1% | -3% | 0% |
 |  | SLD | 2 540 | 2 814 | 3 036 | 2 267 | 2 354 | 2 394 |  | 11% | 8% | -25% | 4% | 2% |
 | › ex-OQN | HAD | 1 843 | 2 012 | 2 087 | 2 469 | 2 761 | 3 048 |  | 9% | 4% | 18% | 11% | 9% |
-| + | médico social | 1 215 | 1 662 | 1 703 | 1 547 | 2 486 | 4 629 |  | 37% | 2% | -9% | 38% | 46% |
+| › | médico social | 1 215 | 1 662 | 1 703 | 1 547 | 2 486 | 4 629 |  | 37% | 2% | -9% | 38% | 46% |
 |  | Total | 174 470 | 173 483 | 173 755 | 172 079 | 168 988 | 170 732 |  | -1% | 0% | -1% | -2% | 1% |
 <!-- /tableau -->
 

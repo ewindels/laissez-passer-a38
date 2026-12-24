@@ -282,14 +282,14 @@ Tableau n° 1 : coût de l’alternance pour les finances publiques en 2022
 | État (crédits de paiement et dépenses fsi cales) | 10 459 |
 | dont aides à l’embauche d’apprentis | 4 360 |
 | dont subventions exceptionnelles à France compétences | 4 000 |
-| + d ont compensation à la sécurité sociale des exonérations spécifqi ues de charges sociales sur les contrats d’apprentissage | 1 290 |
+| d ont compensation à la sécurité sociale des exonérations spécifqi ues de charges sociales sur les contrats d’apprentissage | 1 290 |
 | dont aide à l’embauche en contrat de professionnalisation | 475 |
 | dont dépense fsi cale en faveur des apprentis | 322 |
 | dont aides diverses | 12 |
 | France compétences (hors subvention de l’État) | 6 386 |
 | dont fni ancement des contrats (pour l’essentiel via les Opco) | 10 027 – 4 000 (subventions État) = 6 027 |
-| + d ont dotations aux régions (investissement et aménagement du territoire) | 318 |
-| + d ont dotation à l’Agence de services et de paiement (permis de conduire des apprentis) | 32 |
+| d ont dotations aux régions (investissement et aménagement du territoire) | 318 |
+| d ont dotation à l’Agence de services et de paiement (permis de conduire des apprentis) | 32 |
 | dont dotation au CNFPT (fonction publique territoriale) | 9 |
 | Total | 16 845 |
 <!-- /tableau -->

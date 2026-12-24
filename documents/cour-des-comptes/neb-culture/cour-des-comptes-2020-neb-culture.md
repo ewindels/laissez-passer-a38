@@ -423,7 +423,7 @@ Tableau n° 1 : Mesures d’urgence 2020 - mission Culture (en M€, CP)
 | P131 | 25 | 10 M€ ASTP pour le dispositif compensation pertes de billetterie 10 M€ théâtre subventionné 5 M€ artistes et techniciens | ouvertures LFR4 |
 | + | 13 | 8 M€ ASTP pour le dispositif compensation pertes de billetterie et 5 M€ artistes-auteurs | Décret DDAI octobre |
 | + | 8 | ASTP pour le dispositif compensation pertes de billetterie | Décret DDAI décembre |
-| + total P131 | 96 |  |  |
+| total P131 | 96 |  |  |
 |  | 15 | soutien trésorerie opérateurs du patrimoine | dégel de la réserve |
 | P175 total P175 | 27,4 | soutien trésorerie opérateurs du patrimoine | ouvertures LFR3 |
 | + | 42,4 |  |  |

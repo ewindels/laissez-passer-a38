@@ -898,7 +898,7 @@ ET RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES
 | + |  | 1 |  |  | 157 949 | - 3 785 | 154 164 |
 | 31 | - 31 | 3 610 |  | - 18 | 493 718 | - 14 868 | 478 850 |
 | 32 | - 32 | 3 122 |  |  | 415 972 | - 2 043 | 413 929 |
-| + » |  |  |  |  | - 90 552 |  | - 90 552 |
+| » |  |  |  |  | - 90 552 |  | - 90 552 |
 | 32 | - 32 | 3 122 |  |  | 325 420 | - 2 043 | 323 377 |
 | + |  | 39 1 |  | - 18 | 2 170 66 684 80 259 - 246 - 68 | - 26 - 3 949 - 322 | 2 144 62 735 79 937 - 246 - 68 |
 | + |  | 1 |  |  | 146 629 | - 4 271 | 142 358 |
@@ -1826,10 +1826,10 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 | › | - Épargne |  | 1 337 461 975,29 |  |  | 24,71 |
 | › | - Majoration de rentes |  | 204 104 500,00 |  |  |  |
 | › | Enseignement scolaire |  | 61 584 006 501,66 |  |  | 101 053 600,34 |
-| ›› | - Enseignement scolaire public du |  |  |  |  | 9 711 397,75 |
-| + | premier degré |  | 17 822 892 633,25 |  |  |  |
-| ›› | - Enseignement scolaire public du |  |  |  |  | 53 764 460,51 |
-| + | second degré |  | 29 061 308 168,49 |  |  |  |
+| ›› | - Enseignement scolaire public du premier degré |  |  |  |  | 9 711 397,75 |
+| + |  |  | 17 822 892 633,25 |  |  |  |
+| ›› | - Enseignement scolaire public du second degré |  |  |  |  | 53 764 460,51 |
+| + |  |  | 29 061 308 168,49 |  |  |  |
 | ›› | - Vie de l'élève |  | 3 739 322 555,81 |  |  | 8 934 131,19 |
 | ›› | - Enseignement privé du premier et du second degrés |  | 7 092 769 887,64 |  |  | 5 164 930,36 |
 | ›› | - Soutien de la politique de l'éducation nationale |  | 2 112 322 139,54 |  |  | 18 538 953,46 |
@@ -2049,10 +2049,10 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › | - Épargne |  | 1 337 462 000,00 |  |  |  |  |
 | › | - Majoration de rentes |  | 204 104 500,00 |  |  |  | 146,00 |
 | ›› | Enseignement scolaire |  | 61 605 804 135,13 |  |  |  | 80 690 445,87 |
-| ›› | - Enseignement scolaire public du |  |  |  |  |  | 8 827 327,70 |
-| + | premier degré |  | 17 823 336 776,30 |  |  |  |  |
-| ›› | - Enseignement scolaire public du |  |  |  |  |  | 53 327 617,10 |
-| + | second degré |  | 29 062 030 696,90 |  |  |  |  |
+| ›› | - Enseignement scolaire public du premier degré |  |  |  |  |  | 8 827 327,70 |
+| + |  |  | 17 823 336 776,30 |  |  |  |  |
+| ›› | - Enseignement scolaire public du second degré |  |  |  |  |  | 53 327 617,10 |
+| + |  |  | 29 062 030 696,90 |  |  |  |  |
 | ›› | - Vie de l'élève |  | 3 739 180 099,03 |  |  |  | 8 934 130,97 |
 | ›› | - Enseignement privé du premier et du second degrés |  | 7 095 099 204,89 |  |  |  | 2 348 829,11 |
 | › | - Soutien de la politique de l'éducation nationale |  | 2 121 139 272,56 |  |  |  | 7 250 419,44 |
@@ -2143,7 +2143,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › | Solidarité, insertion et égalité des chances | 12 592 833 121,04 |  |  |  | 5 806 493,96 |  |
 | › | - Lutte contre la pauvreté : revenu de |  |  |  |  |  |  |
 | › | solidarité active et expérimentations |  |  |  |  |  | 1 073 099,18 |
-| + | sociales |  | 1 481 048 668,82 |  |  |  |  |
+| › | sociales |  | 1 481 048 668,82 |  |  |  |  |
 | › | - Actions en faveur des familles vulnérables |  | 406 185 744,50 |  |  |  | 114 199,50 |
 | › | - Handicap et dépendance |  | 9 487 866 272,26 |  |  |  | 0,74 |
 | › | - Égalité entre les hommes et les femmes |  | 27 793 749,73 |  |  |  | 650 421,27 |
@@ -2221,12 +2221,12 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2010 sont
 | - Navigation aérienne | 464 143 709,75 |  |  | 9 368 761,25 |
 | - Surveillance et certification | 73 550 775,70 |  |  | 4 513 499,30 |
 | - Formation aéronautique | 77 557 675,74 |  |  | 3 617 672,26 |
-| + augmentation du fonds de roulement (ligne d'équilibre) | 169 426 668,53 |  | 169 426 668,53 |  |
+| augmentation du fonds de roulement (ligne d'équilibre) | 169 426 668,53 |  | 169 426 668,53 |  |
 | Publications officielles et information administrative | 206 230 332,00 | 206 230 332,00 | 35 016 767,95 | 21 615 316,95 |
 | - Edition et diffusion | 87 906 829,27 |  |  | 9 681 395,22 |
-| - Pilotage et activités de développement des | 83 306 734,78 |  |  |  |
-| + publications |  |  |  | 11 933 921,73 |
-| + augmentation du fonds de roulement (ligne d'équilibre) | 35 016 767,95 |  | 35 016 767,95 |  |
+| - Pilotage et activités de développement des publications | 83 306 734,78 |  |  |  |
+| + |  |  |  | 11 933 921,73 |
+| augmentation du fonds de roulement (ligne d'équilibre) | 35 016 767,95 |  | 35 016 767,95 |  |
 | TOTAL | 2 304 106 559,21 | 2 304 106 559,21 | 204 443 436,48 | 44 942 351,20 |
 <!-- /tableau -->
 

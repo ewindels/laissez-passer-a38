@@ -1190,12 +1190,12 @@ Aspects financiers : Autorisations d’engagement et crédits de paiement (en �
 | Description | AE | Dont AE - T3 | Dont AE - T6 | CP | Dont CP - T3 | Dont CP - T6 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Soins médicaux gratuits | 23 577 011 |  | 23 577 011 | 23 577 011 |  | 23 577 011 |
-| Appareillage des | 4 415 758 |  |  | 4 415 758 |  |  |
-| + mutilés |  |  | 4 415 758 |  |  | 4 415 758 |
-| Dépenses liées | 1 036 285 |  |  | 1 036 285 |  |  |
-| + aux frais d’expertise |  |  | 1 036 285 |  |  | 1 036 285 |
-| Dépenses de | 4 561 261 |  |  | 4 561 261 |  |  |
-| + gestion de la |  | 4 561 261 |  |  | 4 561 261 |  |
+| Appareillage des mutilés | 4 415 758 |  |  | 4 415 758 |  |  |
+| + |  |  | 4 415 758 |  |  | 4 415 758 |
+| Dépenses liées aux frais d’expertise | 1 036 285 |  |  | 1 036 285 |  |  |
+| + |  |  | 1 036 285 |  |  | 1 036 285 |
+| Dépenses de gestion de la | 4 561 261 |  |  | 4 561 261 |  |  |
+| + |  | 4 561 261 |  |  | 4 561 261 |  |
 | CNMSS |  |  |  |  |  |  |
 | Accidents ou Affections Présumés Imputables Au Service - APIAS | 9 008 994 |  | 9 008 994 | 9 008 994 |  | 9 008 994 |
 | Réparation intégrale | 2 000 000 |  | 2 000 000 | 2 000 000 |  | 2 000 000 |

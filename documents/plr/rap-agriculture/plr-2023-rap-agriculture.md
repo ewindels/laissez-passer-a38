@@ -2266,9 +2266,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | FranceAgriMer | 0 | 953 | 16 | 0 | 10 | 0 |
 | + | 0 | 965 | 12 | 0 | 12 | 0 |
 | + | 0 | 962 | 14 | 0 | 12 | 0 |
-| GIP - BIO - Agence française pour le développement et la promotion de | 0 | 18 | 3 | 0 | 0 | 0 |
+| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | 0 | 18 | 3 | 0 | 0 | 0 |
 | + | 0 | 19 | 3 | 0 | 1 | 0 |
-| + l'agriculture biologique | 0 | 19 | 3 | 0 | 2 | 0 |
+| + | 0 | 19 | 3 | 0 | 2 | 0 |
 | IFCE - Institut français du cheval et de l'équitation | 0 | 595 | 11 | 0 | 5 | 0 |
 | + | 0 | 603 | 19 | 0 | 7 | 12 |
 | + | 0 | 585 | 11 | 0 | 7 | 1 |
@@ -3146,7 +3146,7 @@ DÉPENSES PAR DESTINATION
 | modernisation 149-23 |  |  |  |  |  |  |  |  |  |
 | AT-FEAD | 0 | 400 | 400 | 0 | 0 | 0 | 0 | 400 | 400 |
 | + | 0 | 0 | 216 | 0 | 0 | 0 | 0 | 0 | 216 |
-| + certiveto | 0 | 1 000 | 1 000 | 0 | 0 | 0 | 0 | 1 000 | 1 000 |
+| certiveto | 0 | 1 000 | 1 000 | 0 | 0 | 0 | 0 | 1 000 | 1 000 |
 | + | 0 | 934 | 934 | 0 | 0 | 0 | 0 | 934 | 934 |
 | Coopération ex Adecia | 300 | 0 | 0 | 1 600 | 1 600 | 0 | 0 | 1 900 | 1 900 |
 | + | 102 | 0 | 0 | 597 | 597 | 0 | 0 | 699 | 699 |
@@ -3155,7 +3155,7 @@ DÉPENSES PAR DESTINATION
 | 775 |  |  |  |  |  |  |  |  |  |
 | › equarissage | 0 | 4 000 | 4 000 | 0 | 0 | 0 | 0 | 4 000 | 4 000 |
 | + | 0 | 4 487 | 4 762 | 0 | 0 | 0 | 0 | 4 487 | 4 762 |
-| + expadon | 0 | 1 350 | 1 350 | 0 | 0 | 2 100 | 2 100 | 3 450 | 3 450 |
+| › expadon | 0 | 1 350 | 1 350 | 0 | 0 | 2 100 | 2 100 | 3 450 | 3 450 |
 | + | 0 | 1 336 | 1 225 | 0 | 0 | 2 110 | 2 423 | 3 447 | 3 648 |
 | › FSE+ | 0 | 0 | 0 | 110 660 | 111 789 | 0 | 0 | 110 660 | 111 789 |
 | + | 0 | 0 | 0 | 88 211 | 115 427 | 0 | 0 | 88 211 | 115 427 |
@@ -3175,7 +3175,7 @@ DÉPENSES PAR DESTINATION
 | + | 0 | 3 687 | 3 668 | 0 | 0 | 8 351 | 8 278 | 12 038 | 11 946 |
 | › Moyens généraux | 0 | 9 258 | 8 106 | 0 | 0 | 540 | 540 | 9 798 | 8 645 |
 | + | 0 | 8 538 | 6 932 | 0 | 0 | 262 | 115 | 8 800 | 7 047 |
-| + opérations spécifiques | 0 | 2 286 | 2 286 | 0 | 0 | 0 | 0 | 2 286 | 2 286 |
+| › opérations spécifiques | 0 | 2 286 | 2 286 | 0 | 0 | 0 | 0 | 2 286 | 2 286 |
 | + | 0 | 2 322 | 2 322 | 0 | 0 | 0 | 0 | 2 322 | 2 322 |
 | › Plan de relance agriculture | 0 | 461 | 600 | 2 155 | 197 321 | 65 | 65 | 2 681 | 197 986 |
 | + | 0 | 403 | 518 | 684 | 75 705 | 0 | 4 | 1 087 | 76 227 |
@@ -6468,9 +6468,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de | 0 | 1 279 | 98 | 0 | 10 | 0 |
+| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | 0 | 1 279 | 98 | 0 | 10 | 0 |
 | + | 0 | 1 332 | 92 | 0 | 0 | 0 |
-| + l'environnement et du travail | 0 | 1 323 | 87 | 16 | 16 | 1 |
+| + | 0 | 1 323 | 87 | 16 | 16 | 1 |
 | Total | 0 | 1 279 | 98 | 0 | 10 | 0 |
 | + | 0 | 1 332 | 92 | 0 | 0 | 0 |
 | + | 0 | 1 323 | 87 | 16 | 16 | 1 |

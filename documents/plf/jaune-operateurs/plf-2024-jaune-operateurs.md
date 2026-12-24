@@ -17933,20 +17933,20 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 | Adaptation des filières - 149-21 |  |  |  |  | 24 657 | 27 516 |  |  | 24 657 | 27 516 |
 | Appui au renouvellement et à la modernisation 149-23 |  |  | 146 | 170 |  |  |  |  | 146 | 170 |
 | AT-FEAD |  |  | 400 | 400 |  |  |  |  | 400 | 400 |
-| + certiveto |  |  | 1 000 | 1 000 |  |  |  |  | 1 000 | 1 000 |
+| certiveto |  |  | 1 000 | 1 000 |  |  |  |  | 1 000 | 1 000 |
 | Coopération ex Adecia | 300 | 300 |  |  | 1 600 | 1 600 |  |  | 1 900 | 1 900 |
 | Développement et transfert en agriculture - 775 |  |  |  |  |  | 1 470 |  |  |  | 1 470 |
-| + equarissage |  |  | 4 000 | 4 000 |  |  |  |  | 4 000 | 4 000 |
-| + expadon |  |  | 1 350 | 1 350 |  |  | 2 100 | 2 100 | 3 450 | 3 450 |
+| equarissage |  |  | 4 000 | 4 000 |  |  |  |  | 4 000 | 4 000 |
+| expadon |  |  | 1 350 | 1 350 |  |  | 2 100 | 2 100 | 3 450 | 3 450 |
 | FSE+ |  |  |  |  | 110 660 | 111 789 |  |  | 110 660 | 111 789 |
 | Gestion de crise 149-22 |  |  |  | 300 | 100 | 100 |  |  | 100 | 400 |
 | Gestion durable des pêches et aquaculture 205-07 |  |  |  |  | 58 850 | 16 662 |  |  | 58 850 | 16 662 |
-| + gestion FEAD |  |  | 124 | 168 |  |  |  |  | 124 | 168 |
+| gestion FEAD |  |  | 124 | 168 |  |  |  |  | 124 | 168 |
 | Immobilier |  |  | 11 452 | 23 532 |  |  | 315 | 440 | 11 767 | 23 972 |
 | Inclusion sociale et protection des personnes - 304 |  |  |  |  |  | 7 241 |  |  |  | 7 241 |
 | Informatique |  |  | 3 732 | 3 722 |  |  | 8 928 | 8 953 | 12 661 | 12 675 |
 | Moyens généraux |  |  | 9 258 | 8 106 |  |  | 540 | 540 | 9 798 | 8 645 |
-| + opérations spécifiques |  |  | 2 286 | 2 286 |  |  |  |  | 2 286 | 2 286 |
+| opérations spécifiques |  |  | 2 286 | 2 286 |  |  |  |  | 2 286 | 2 286 |
 | Plan de relance agriculture |  |  | 461 | 600 | 2 155 | 197 321 | 65 | 65 | 2 681 | 197 986 |
 | Plan de relance pêche |  |  | 45 | 100 | 16 700 | 40 000 | 55 | 55 | 16 800 | 40 155 |
 | Recherche appliquée et innovation en agriculture - 776 |  |  |  |  | 14 400 | 17 330 |  |  | 14 400 | 17 330 |

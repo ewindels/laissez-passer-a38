@@ -7831,20 +7831,20 @@ Synthèse des coûts unitaires (Action 7)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | réseau de surveillance DCE Grenelle réseau de surveillance PCB Grenelle | 7 830 000 |  | 7 830 000 | nombre de stations de mesure | 1 900 | 4 121 |  |
 | + | 2 500 000 |  | 2 500 000 | nombre de points de prélèvement | 107 | 23 364 |  |
-| + indemnisation des pêcheurs réseau qualité eaux littorales Grenelle CQEL REPOM | 1 000 000 |  | 1 000 000 | nombre de pêcheurs indemnisés (4) | 100 | 24 000 |  |
+| indemnisation des pêcheurs réseau qualité eaux littorales Grenelle CQEL REPOM | 1 000 000 |  | 1 000 000 | nombre de pêcheurs indemnisés (4) | 100 | 24 000 |  |
 | + | 850 000 |  | 850 000 | nombre de stations de mesure | 712 | 1 194 |  |
 | changement climatique indice biologique global milieux marins Grenelle | 1 280 000 |  | 1 280 000 | nombre de bassins pilotes | 10 | 128 000 |  |
 | + | 800 000 |  | 800 000 | nombre de stations | 4 130 | 193,7 |  |
-| + entretien du DPF | 3 900 000 |  | 3 900 000 | linéaire du DPF en km | 7 589 | 514 |  |
+| entretien du DPF | 3 900 000 |  | 3 900 000 | linéaire du DPF en km | 7 589 | 514 |  |
 | Maintenance lourde du DPF fonctionnement police hors CQEL | 4 685 000 |  |  | 2/3 du linéaire du DPF en km | 5 059 | 926 |  |
 | + | 5 980 000 | 20 054 880 (2) | 26 034 880 | KM de cours d'eau | 360 000 |  | 72 |
-| + fonctionnement CQEL plans nationaux d'action préservation espèces | 1 050 000 | 4 617 123 (3) | 5 667 123 | km de côte hors DOM | 5 853 |  | 968 |
+| fonctionnement CQEL plans nationaux d'action préservation espèces | 1 050 000 | 4 617 123 (3) | 5 667 123 | km de côte hors DOM | 5 853 |  | 968 |
 | + | 300 000 |  |  | plan rédigé en 2010 | 10 | 30 000 |  |
 |  | 574 000 |  |  | plan mis en œuvre en 2010 | 41 | 14 000 |  |
 |  | 220 000 |  |  | plan évalué en 2010 | 11 | 20 000 |  |
 | animation des comités IFRECOR soutien aux PNR | 240 000 |  |  | nombre de comités locaux soutenus | 8 | 30 000 |  |
 | + | 5 900 000 |  |  | nombre de PNR | 46 | 128 261 |  |
-| + soutien aux CREN | 1 200 000 |  |  | nombre de CREN | 22 | 54 545 |  |
+| soutien aux CREN | 1 200 000 |  |  | nombre de CREN | 22 | 54 545 |  |
 | Soutien aux conservatoires botaniques | 2 550 000 |  | 2 550 000 | Nombre de sièges de CBN | 14 | 100 000 |  |
 | + |  |  |  | Nombre d’antennes ou de projets de CBN | 23 | 50 000 |  |
 <!-- /tableau -->

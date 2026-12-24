@@ -6449,11 +6449,11 @@ INCIDENCE FINANCIÈRE DE L’ARTICLE 24 DU PLFSS DE 2025 À 2028 (P)
 | --- | --- | --- | --- | --- |
 | Dépenses |  | \+ 51,3 | \+ 108,9 | \+ 125,9 |
 | Régime général |  | \+ 48 | \+ 102 | \+ 118 |
-| + indemnités |  | \+ 32 | \+ 54 | \+ 54 |
-| + rentes |  | \+ 16 | \+ 48 | \+ 64 |
+| indemnités |  | \+ 32 | \+ 54 | \+ 54 |
+| rentes |  | \+ 16 | \+ 48 | \+ 64 |
 | Régime des salariés agricoles | s. o. | \+ 3,3 | \+ 6,9 | \+ 7,9 |
-| + indemnités |  | \+ 2,3 | \+ 3,9 | \+ 3,9 |
-| + rentes |  | \+ 1 | \+ 3 | \+ 4 |
+| indemnités |  | \+ 2,3 | \+ 3,9 | \+ 3,9 |
+| rentes |  | \+ 1 | \+ 3 | \+ 4 |
 | Recettes – régime général |  | \+ 30 | \+ 60 | \+ 60 |
 | Coût net – régime général |  | \+ 21,3 | \+ 48,9 | \+ 65,9 |
 <!-- /tableau -->

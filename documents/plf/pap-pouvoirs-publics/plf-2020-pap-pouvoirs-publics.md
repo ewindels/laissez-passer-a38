@@ -228,13 +228,13 @@ Présentation du budget 2020
 | --- | --- | --- |
 | Dotation loi de finances | 103 000 000 | 105 316 000 |
 | Produits propres | 1 280 000 | 1 200 000 |
-| + recettes du restaurant | 610 000 | 540 000 |
-| + produits locatifs | 170 000 | 160 000 |
-| + participations des parents aux frais de la crèche | 70 000 | 70 000 |
+| recettes du restaurant | 610 000 | 540 000 |
+| produits locatifs | 170 000 | 160 000 |
+| participations des parents aux frais de la crèche | 70 000 | 70 000 |
 | redevances, concessions | 150 000 | 80 000 |
-| + remboursement de plateaux repas | 50 000 | 50 000 |
-| + ventes de véhicules | 30 000 | 30 000 |
-| + autres produits | 200 000 | 270 000 |
+| remboursement de plateaux repas | 50 000 | 50 000 |
+| ventes de véhicules | 30 000 | 30 000 |
+| autres produits | 200 000 | 270 000 |
 | Prélèvement sur les disponibilités | 2 500 000 | 4 000 000 |
 | TOTAL | 106 780 000 | 110 516 000 |
 <!-- /tableau -->
@@ -386,11 +386,11 @@ Les crédits nécessaires à l’exécution du budget 2020 s’élèvent à 110,
 | Enveloppe (en M€) | Montant |
 | --- | --- |
 | (a) Dotation LFI (Base 2019) | 103,000 |
-| + (b) Rebasage DGPN/DGGN | 1,688 |
-| + (c) Augmentation annuelle de + 0.6 % ((a+b) x 1.006) | 0,628 |
-| + (d) Dotation LFI 2020 | 105,316 |
+| (b) Rebasage DGPN/DGGN | 1,688 |
+| (c) Augmentation annuelle de + 0.6 % ((a+b) x 1.006) | 0,628 |
+| (d) Dotation LFI 2020 | 105,316 |
 | (e) Recettes PR | 1,200 |
-| + (f) Prélèvement sur trésorerie | 4,000 |
+| (f) Prélèvement sur trésorerie | 4,000 |
 | Total recettes PR 2020 | 110,516 |
 <!-- /tableau -->
 

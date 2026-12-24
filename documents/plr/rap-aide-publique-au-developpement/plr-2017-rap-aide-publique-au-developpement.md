@@ -554,11 +554,11 @@ En 2017, la part des ressources subventionnées des Banques multilatérales de d
 | Institution | Année | Afrique subsaharienne (ASS) | Pays les moins avancés (PMA) |
 | --- | --- | --- | --- |
 | Association internationale de développement | 2017 | 53 % | 72 % |
-| + (Banque Mondiale) | 2016 | 60 % | 62 % |
+| (Banque Mondiale) | 2016 | 60 % | 62 % |
 | Fonds africain de développement | 2017 | 100 % | 89 % |
-| + (Banque africaine de développement) | 2016 | 100 % | 84 % |
-| Fonds asiatique de développement | 2017 | - | 82 % |
-| + (Banque asiatique de développement) | 2016 | - | 49 % |
+| (Banque africaine de développement) | 2016 | 100 % | 84 % |
+| Fonds asiatique de développement (Banque asiatique de développement) | 2017 | - | 82 % |
+| + | 2016 | - | 49 % |
 | + | 2017 | 49 % | 50 % |
 | Fonds international de développement agricole |  |  |  |
 |  | 2016 | 56 % | 57 % |

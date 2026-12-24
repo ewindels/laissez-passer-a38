@@ -6429,13 +6429,13 @@ L'Espace européen de la recherche (EER) est structuré par des politiques commu
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux de participation des opérateurs du | % | 7ème PCRD : | 7ème PCRD : 3,00 (valeur provisoire) | 2,6 | H2020 : 3,00 | H2020 : 3,1 | 3,1 |
-| + programme dans les projets financés par le |  | 3,13 |  |  |  |  |  |
+| Taux de participation des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | 7ème PCRD : 3,00 (valeur provisoire) | 2,6 | H2020 : 3,00 | H2020 : 3,1 | 3,1 |
+| + |  | 3,13 |  |  |  |  |  |
 | PCRD de l’Union européenne |  |  |  |  |  |  |  |
 | Taux de coordination des opérateurs du programme dans les projets financés par le PCRD de l’Union européenne | % | 5,81 | 5,61 (valeur provisoire) | 5,15 | H2020 : 5,61 | H2020 : 5,61 | 5,80 |
 | Nombre de candidatures françaises | nombre | 7ème PCRD : 31 148 | 7ème PCRD : 38 729 (valeur provisoire) |  | H2020 : n.d. | H2020 : n.d. | n.d. |
-| Taux de sélection des projets des équipes | % | 7ème PCRD : | 7ème PCRD : 23,3 (valeur provisoire) |  | H2020 : 23,3 | H2020 : 23,3 | 23,5 |
-| + françaises |  | 23,6 |  |  |  |  |  |
+| Taux de sélection des projets des équipes françaises | % | 7ème PCRD : | 7ème PCRD : 23,3 (valeur provisoire) |  | H2020 : 23,3 | H2020 : 23,3 | 23,5 |
+| + |  | 23,6 |  |  |  |  |  |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -8296,12 +8296,12 @@ Avertissement : Les dépenses 2014 présentées par destination n’incluent pas
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | (A1) RST sur les ressources, les milieux et leur biodiversité | 33 002 | 15 509 |  | 995 | 49 506 |
-| + (A2) RST sur les systèmes de production et de transformation associés | 38 765 | 16 702 |  | 1 279 | 56 746 |
-| + (A3) RST sur les systèmes socio-économiques associés | 8 902 | 3 190 |  | 221 | 12 313 |
-| + (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 159 | 2 650 |  | 171 | 7 980 |
+| (A2) RST sur les systèmes de production et de transformation associés | 38 765 | 16 702 |  | 1 279 | 56 746 |
+| (A3) RST sur les systèmes socio-économiques associés | 8 902 | 3 190 |  | 221 | 12 313 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 159 | 2 650 |  | 171 | 7 980 |
 | (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 18 393 | 10 235 |  | 635 | 29 263 |
-| + (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 359 | 2 001 |  | 83 | 8 443 |
-| + (A8) Moyens généraux et d’appui à la recherche | 20 033 | 13 820 |  | 1 593 | 35 446 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 359 | 2 001 |  | 83 | 8 443 |
+| (A8) Moyens généraux et d’appui à la recherche | 20 033 | 13 820 |  | 1 593 | 35 446 |
 | Total | 130 613 | 64 107 |  | 4 977 | 199 697 |
 <!-- /tableau -->
 
@@ -17291,11 +17291,11 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 | opérateur / programme chef de file | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
-| IRSTEA - Institut national de |  | 941 | 358 |  |  | 1 047 | 284 |  |  |  |  |  |
-| + recherche en sciences et technologies pour l’environnement et l’agriculture (ex-CEMAGREF) / |  | 1 001 | 291 |  |  |  |  |  |  | 1 047 | 244 |  |
+| IRSTEA - Institut national de recherche en sciences et technologies pour l’environnement et l’agriculture (ex-CEMAGREF) / |  | 941 | 358 |  |  | 1 047 | 284 |  |  |  |  |  |
+| + |  | 1 001 | 291 |  |  |  |  |  |  | 1 047 | 244 |  |
 | 172 Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |  |  |  |  |  |  |  |  |
-| INRA - Institut national de la |  | 8 826 | 1 079 |  |  | 10 004 | 898 |  |  |  |  |  |
-| + recherche agronomique / 172 |  | 8 809 | 1 048 |  |  |  |  |  |  | 10 000 | 898 |  |
+| INRA - Institut national de la recherche agronomique / 172 |  | 8 826 | 1 079 |  |  | 10 004 | 898 |  |  |  |  |  |
+| + |  | 8 809 | 1 048 |  |  |  |  |  |  | 10 000 | 898 |  |
 | Recherches scientifiques et technologiques pluridisciplinaires |  |  |  |  |  |  |  |  |  |  |  |  |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
 | Total ETP Total ETPT |  | 9 767 9 810 | 1 437 1 339 |  |  | 11 051 | 1 182 |  |  |  |  |  |

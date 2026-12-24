@@ -1901,14 +1901,14 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2019 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effets extension année pleine |  |  |  |  |  | 29 161 451 | 43 742 177 |
-| + relèvement du taux d'accès à la hors classe des professeurs des écoles à 13,2 % en 2018 | 13 000 | A B | Professeur des écoles | 09-2018 | 8 | 1 389 164 | 2 083 746 |
-| + revalorisation indemnité REP+ | 28 700 | A B | Tous corps | 09-2018 | 8 | 27 772 287 | 41 658 431 |
+| relèvement du taux d'accès à la hors classe des professeurs des écoles à 13,2 % en 2018 | 13 000 | A B | Professeur des écoles | 09-2018 | 8 | 1 389 164 | 2 083 746 |
+| revalorisation indemnité REP+ | 28 700 | A B | Tous corps | 09-2018 | 8 | 27 772 287 | 41 658 431 |
 | Mesures statutaires |  |  |  |  |  | 50 674 632 | 54 741 528 |
 | Accompagnement des mesures issues de l'agenda social 2018-2019 |  | A B | Tous corps | 01-2019 | 12 | 208 710 | 208 710 |
-| + relèvement du taux d'accès à la hors classe des professeurs des écoles à 15,1 % en 2019 | 15 000 | A B | Professeur des écoles | 09-2019 | 4 | 2 033 448 | 6 100 344 |
+| relèvement du taux d'accès à la hors classe des professeurs des écoles à 15,1 % en 2019 | 15 000 | A B | Professeur des écoles | 09-2019 | 4 | 2 033 448 | 6 100 344 |
 | Mise en œuvre du protocole Parcours professionnels carrières et rémunérations | 330 000 | A B | Tous corps | 01-2019 | 12 | 48 432 474 | 48 432 474 |
 | Mesures indemnitaires |  |  |  |  |  | 11 955 110 | 35 865 330 |
-| + revalorisation indemnité REP+ | 28 700 | A B | Tous corps | 09-2019 | 4 | 11 955 110 | 35 865 330 |
+| revalorisation indemnité REP+ | 28 700 | A B | Tous corps | 09-2019 | 4 | 11 955 110 | 35 865 330 |
 | Total |  |  |  |  |  | 91 791 193 | 134 349 035 |
 <!-- /tableau -->
 
@@ -5180,12 +5180,12 @@ Qualité de vie perçue des élèves de troisième (du point de vue du citoyen)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 81,6 | 84 | 82 | 84 | 84 | 84 |
-| + b) élèves se déclarant handicapés | % | 61,9 | 72 | 62 | 72 | 72 | 65 |
+| b) élèves se déclarant handicapés | % | 61,9 | 72 | 62 | 72 | 72 | 65 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 17,8 | 13 | 18 | 13 | 13 | 19 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 20,5 | 21 | 20 | 21 | 21 | 19 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 26,9 | 14 | 26 | 14 | 14 | 25 |
-| + b) élèves se déclarant handicapés | % | 40,6 | 35 | 35 | 35 | 35 | 30 |
+| b) élèves se déclarant handicapés | % | 40,6 | 35 | 35 | 35 | 35 | 30 |
 <!-- /tableau -->
 
 Commentaires techniques

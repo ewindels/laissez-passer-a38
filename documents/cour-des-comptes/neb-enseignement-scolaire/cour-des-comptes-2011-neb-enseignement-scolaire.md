@@ -290,11 +290,11 @@ Exécution budgétaire en AE/CP
 | Programmes | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 041 381 861 | 18 088 374 815 | 18 083 627 917 |
-| + n°141 | 2nd degré public | 29 414 678 794 | 29 343 199 938 | 29 340 516 732 |
-| + n°230 | Vie de l'élève | 3 949 249 070 | 3 925 483 500 | 3 924 304 410 |
-| + n°139 | Enseignement privé | 7 086 258 209 | 7 036 827 602 | 7 035 166 532 |
+| n°141 | 2nd degré public | 29 414 678 794 | 29 343 199 938 | 29 340 516 732 |
+| n°230 | Vie de l'élève | 3 949 249 070 | 3 925 483 500 | 3 924 304 410 |
+| n°139 | Enseignement privé | 7 086 258 209 | 7 036 827 602 | 7 035 166 532 |
 | n°214 | Soutien | 2 116 907 061 | 2 232 667 905 | 2 140 656 673 |
-| + n°143 | Enseignement agricole | 1 296 770 631 | 1 351 595 608 | 1 331 230 332 |
+| n°143 | Enseignement agricole | 1 296 770 631 | 1 351 595 608 | 1 331 230 332 |
 | MIES |  | 61 905 245 626 | 61 978 149 368 | 61 855 502 596 |
 <!-- /tableau -->
 
@@ -305,11 +305,11 @@ Exécution budgétaire en AE/CP
 | Programmes | Programmes | Crédits de paiement (CP) en M€ › LFI | Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 041 378 200 | 18 088 806 946 | 18 084 134 165 |
-| + n°141 | 2nd degré public | 29 414 667 497 | 29 343 188 641 | 29 340 311 748 |
-| + n°230 | Vie de l'élève | 3 884 625 448 | 3 861 002 335 | 3 856 114 859 |
-| + n°139 | Enseignement privé | 7 086 202 629 | 7 037 358 603 | 7 035 065 081 |
+| n°141 | 2nd degré public | 29 414 667 497 | 29 343 188 641 | 29 340 311 748 |
+| n°230 | Vie de l'élève | 3 884 625 448 | 3 861 002 335 | 3 856 114 859 |
+| n°139 | Enseignement privé | 7 086 202 629 | 7 037 358 603 | 7 035 065 081 |
 | n°214 | Soutien | 2 076 578 640 | 2 095 378 861 | 2 093 572 722 |
-| + n°143 | Enseignement agricole | 1 290 980 179 | 1 286 495 014 | 1 285 576 624 |
+| n°143 | Enseignement agricole | 1 290 980 179 | 1 286 495 014 | 1 285 576 624 |
 | MIES |  | 61 794 432 593 | 61 712 230 400 | 61 694 775 199 |
 <!-- /tableau -->
 
@@ -327,11 +327,11 @@ Evolution des dépenses en AE/CP
 | Programmes | Programmes | Autorisations d'engagement (AE) en M€ › Exécution 2010 | Autorisations d'engagement (AE) en M€ › Exécution 2011 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 17 822 892 632 | 18 083 627 917 | 1,46 % |
-| + n°141 | 2nd degré public | 29 061 308 173 | 29 340 516 732 | 0,96 % |
-| + n°230 | Vie de l'élève | 3 739 322 557 | 3 924 304 410 | 4,95 % |
-| + n°139 | Enseignement privé | 7 092 769 886 | 7 035 166 532 | -0,81 % |
+| n°141 | 2nd degré public | 29 061 308 173 | 29 340 516 732 | 0,96 % |
+| n°230 | Vie de l'élève | 3 739 322 557 | 3 924 304 410 | 4,95 % |
+| n°139 | Enseignement privé | 7 092 769 886 | 7 035 166 532 | -0,81 % |
 | n°214 | Soutien | 2 112 322 141 | 2 140 656 673 | 1,34 % |
-| + n°143 | Enseignement agricole | 1 256 524 378 | 1 331 230 332 | 5,95 % |
+| n°143 | Enseignement agricole | 1 256 524 378 | 1 331 230 332 | 5,95 % |
 | Total |  | 61 085 139 767 | 61 855 502 596 | 1,26 % |
 <!-- /tableau -->
 
@@ -342,11 +342,11 @@ Evolution des dépenses en AE/CP
 | Programmes | Programmes | Crédits de paiement (CP) en M€ › Exécution 2010 | Crédits de paiement (CP) en M€ › Exécution 2011 | Crédits de paiement (CP) en M€ › Evolution |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 17 823 336 776 | 18 084 134 165 | 1,46 % |
-| + n°141 | 2nd degré public | 29 062 030 702 | 29 340 311 748 | 0,96 % |
-| + n°230 | Vie de l'élève | 3 739 180 103 | 3 856 114 859 | 3,13 % |
-| + n°139 | Enseignement privé | 7 095 099 204 | 7 035 065 081 | -0,85 % |
+| n°141 | 2nd degré public | 29 062 030 702 | 29 340 311 748 | 0,96 % |
+| n°230 | Vie de l'élève | 3 739 180 103 | 3 856 114 859 | 3,13 % |
+| n°139 | Enseignement privé | 7 095 099 204 | 7 035 065 081 | -0,85 % |
 | n°214 | Soutien | 2 121 139 274 | 2 093 572 722 | -1,30 % |
-| + n°143 | Enseignement agricole | 1 270 601 840 | 1 285 576 624 | 1,18 % |
+| n°143 | Enseignement agricole | 1 270 601 840 | 1 285 576 624 | 1,18 % |
 | Total |  | 61 111 387 899 | 61 694 775 199 | 0,95 % |
 <!-- /tableau -->
 
@@ -1295,7 +1295,7 @@ Mouvements de crédits (en €)
 | --- | --- | --- | --- | --- | --- |
 | n° 2011-1581 du 17/11/2011 n° 2011-1695 du 30/11/2011 | Transfert | Abondement du programme 129 - Coordination du travail gouvernemental pour le financement des la direction interministérielle des systèmes d'information | 214 | -254 500 | -50 000 |
 |  | Annulation | Annulation des crédits de titre 3 prévus pour la rémunération des enseignants contractuels de Mayotte devenus sans objet (depuis la départementalisation, ces personnels sont rémunérés en titre 2) | 140 |  | -7 783 614 |
-| + n° 2011-1848 du 09/12/2011 | Transfert | Compensation de la mesure accordant la gratuité d'accès aux musées nationaux | 140 |  | -900 000 |
+| n° 2011-1848 du 09/12/2011 | Transfert | Compensation de la mesure accordant la gratuité d'accès aux musées nationaux | 140 |  | -900 000 |
 | + |  |  | 141 |  | -1 517 858 |
 | + |  |  | 139 |  | -445 000 |
 | n° 2011-1858 du 10/12/2011 | Virement | Redéploiement des crédits de dépenses de personnel | 141 | -52 400 000 |  |

@@ -7093,12 +7093,12 @@ Qualité de vie perçue des élèves de troisième (du point de vue du citoyen)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 81,6 | 84 | 82 | 84 | 85 | 84 |
-| + b) élèves se déclarant handicapés | % | 61,9 | 72 | 62 | 72 | 75 | 65 |
+| b) élèves se déclarant handicapés | % | 61,9 | 72 | 62 | 72 | 75 | 65 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 17,8 | 13 | 18 | 13 | 16 | 19 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 20,5 | 21 | 20 | 21 | 20 | 19 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 26,9 | 14 | 26 | 14 | 12 | 25 |
-| + b) élèves se déclarant handicapés | % | 40,6 | 35 | 35 | 35 | 30 | 30 |
+| b) élèves se déclarant handicapés | % | 40,6 | 35 | 35 | 35 | 30 | 30 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -15146,8 +15146,8 @@ MESURES CATÉGORIELLES
 | Liste d'aptitude professeur éducation physique et sportive | 9 | A |  | 09-2019 | 8 | 11 842 | 17 763 |
 | Plan de requalification de B en A | 12 | B |  | 07-2019 | 6 | 28 085 | 56 170 |
 | Plan de requalification de C en B | 30 | C |  | 07-2019 | 6 | 9 321 | 18 642 |
-| Poursuite de la mise en oeuvre du | 312 | Enseignant s |  |  |  |  |  |
-| + protocole PPCR |  |  |  | 09-2019 | 8 | 187 006 | 280 509 |
+| Poursuite de la mise en oeuvre du protocole PPCR | 312 | Enseignant s |  |  |  |  |  |
+| + |  |  |  | 09-2019 | 8 | 187 006 | 280 509 |
 | Poursuite de la mise en oeuvre du protocole PPCR | 7 | A |  | 07-2019 | 6 | 2 560 | 5 120 |
 | Mesures statutaires | 0 |  |  |  |  | 5 308 662 | 5 483 556 |
 | Plan de requalification de B en A | 12 | B |  | 07-2020 | 6 | 28 085 | 56 170 |
@@ -15156,10 +15156,10 @@ MESURES CATÉGORIELLES
 | Poursuite de la mise en oeuvre du protocole PPCR | 7 | A |  | 07-2020 | 6 | 2 560 | 5 120 |
 | Poursuite de la mise en oeuvre du |  | A (hors |  |  |  |  |  |
 | protocole PPCR | 566 | enseignants ) |  | 01-2020 | 12 | 224 904 | 224 904 |
-| Poursuite de la mise en oeuvre du | 218 | Enseignant s |  |  |  |  |  |
-| + protocole PPCR |  |  |  | 09-2020 | 4 | 67 464 | 202 392 |
-| Poursuite de la mise en oeuvre du | 9 231 | Enseignant s |  |  |  |  |  |
-| + protocole PPCR |  |  |  | 01-2020 | 12 | 4 973 652 | 4 973 652 |
+| Poursuite de la mise en oeuvre du protocole PPCR | 218 | Enseignant s |  |  |  |  |  |
+| + |  |  |  | 09-2020 | 4 | 67 464 | 202 392 |
+| Poursuite de la mise en oeuvre du protocole PPCR | 9 231 | Enseignant s |  |  |  |  |  |
+| + |  |  |  | 01-2020 | 12 | 4 973 652 | 4 973 652 |
 | Mesures indemnitaires | 0 |  |  |  |  | 252 260 | 252 260 |
 | › RIFSEEP : réexamen IFSE | 1 953 | Toutes catégories |  | 01-2020 | 12 | 252 260 | 252 260 |
 | Total |  |  |  |  |  | 5 799 736 | 6 114 020 |

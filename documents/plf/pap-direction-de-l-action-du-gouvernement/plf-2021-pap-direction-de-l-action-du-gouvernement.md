@@ -1804,7 +1804,7 @@ TRANSFERTS EN CRÉDITS
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  | \+2 005 690 | \+34 590 | \+2 040 280 | \+1 100 000 | \+888 000 | \+3 140 280 | \+2 928 280 |
-| + appui à la Dinum - soutien au SI labo | 172 ► | \+82 150 |  | \+82 150 |  |  | \+82 150 | \+82 150 |
+| appui à la Dinum - soutien au SI labo | 172 ► | \+82 150 |  | \+82 150 |  |  | \+82 150 | \+82 150 |
 | Financement de la Fondation du Camp des Milles | 104 ► |  |  |  | \+100 000 | \+100 000 | \+100 000 | \+100 000 |
 | RIE soclage du transfert en gestion 2020 | 216 ► | \+169 213 |  | \+169 213 |  |  | \+169 213 | \+169 213 |
 | RIE soclage du transfert en gestion 2020 | 218 ► | \+84 607 |  | \+84 607 |  |  | \+84 607 | \+84 607 |
@@ -1823,7 +1823,7 @@ TRANSFERTS EN CRÉDITS
 | Transfert des missions du CIFAD à l'OFAST | ► 176 |  |  |  | -357 327 | -357 327 | -357 327 | -357 327 |
 | Transfert au titre du rattachement de la MIVILUDES auprès du SG-CIPDR | ► 216 | -151 254 | -63 327 | -214 581 | -90 000 | -90 000 | -304 581 | -304 581 |
 | SSMSI / INHESJ-ONDRP | ► 176 |  |  |  | -1 553 000 | -1 553 000 | -1 553 000 | -1 553 000 |
-| + transfert DITP / DINUM | ► 218 | -80 000 |  | -80 000 | -174 785 | -174 785 | -254 785 | -254 785 |
+| transfert DITP / DINUM | ► 218 | -80 000 |  | -80 000 | -174 785 | -174 785 | -254 785 | -254 785 |
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1837,7 +1837,7 @@ TRANSFERTS EN ETPT
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
 | Transferts entrants |  | \+26 |  |
-| + appui à la Dinum - soutien au SI labo | 172 ► | \+1 |  |
+| appui à la Dinum - soutien au SI labo | 172 ► | \+1 |  |
 | Jardinier de Souzy-la-Briche | 224 ► | \+1 |  |
 | RIE soclage du transfert en gestion 2020 | 216 ► | \+2 |  |
 | RIE soclage du transfert en gestion 2020 | 218 ► | \+1 |  |
@@ -1855,7 +1855,7 @@ TRANSFERTS EN ETPT
 | SGDSN-Mise à disposition du CTG et du CIG | ► 212 | -230 |  |
 | Transfert au titre du rattachement de la MIVILUDES auprès du SG-CIPDR | ► 216 | -2 |  |
 | SSMSI / INHESJ-ONDRP | ► 176 |  | -7 |
-| + transfert DITP / DINUM | ► 218 | -1 |  |
+| transfert DITP / DINUM | ► 218 | -1 |  |
 <!-- /tableau -->
 
 En 2020, le programme « Coordination du travail gouvernemental » fait l'objet des transferts ci-après :

@@ -1704,14 +1704,14 @@ les ressources et les dépenses des trois opérateurs de la mission AGTE (en CP,
 | Ressources | 289,6 | 314,2 | 378,4 | 410,2 |
 | dont subventions pour charges de service public (T3) | 17,3 | 17,3 | 20,3 | 36,2 |
 | dont subventions pour charges d’investissement (T5) |  |  | 4 | 35,2 |
-| + don’t intervention (T6) | 29,9 | 25,6 | 33,4 | 25,1 |
-| + don’t operations financières (T7) |  |  | 1,29 |  |
-| + don’t taxes affectées | 206,5 | 241 | 263,2 | 286,7 |
+| don’t intervention (T6) | 29,9 | 25,6 | 33,4 | 25,1 |
+| don’t operations financières (T7) |  |  | 1,29 |  |
+| don’t taxes affectées | 206,5 | 241 | 263,2 | 286,7 |
 | don’t ressources propres | 35,9 | 32,8 | 26,4 | 23,5 |
-| + don’t autres (FTAP…) |  |  |  | 3,5 |
+| don’t autres (FTAP…) |  |  |  | 3,5 |
 | Dépenses | 302,8 | 337,2 | 437,9 | 478,7 |
-| + don’t personnels (titre 2) | 21,5 | 22,2 | 24,1 | 28,4 |
-| + don’t autres (hors titre 2) | 281,3 | 315 | 413,78 | 450,3 |
+| don’t personnels (titre 2) | 21,5 | 22,2 | 24,1 | 28,4 |
+| don’t autres (hors titre 2) | 281,3 | 315 | 413,78 | 450,3 |
 
 * Création ACMOSS en cours d’année Source : d’après les données du ministère de l’intérieur
 <!-- /tableau -->

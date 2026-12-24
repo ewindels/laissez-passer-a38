@@ -1044,10 +1044,10 @@ Tableau 4b : Engagements d’aide bilatérale de la France en faveur de l’env
 | en millions d’euros | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Biodiversité | 1 723 | 2 085 | 1 356 | 295 | 381 | 2 284 | 2 184 |
-| Changement climatique - | 1 748 | 2 788 | 799 | 3 044 | 4 542 | 2 201 |  |
-| + atténuation |  |  |  |  |  |  | 5 241 |
-| Changement climatique - | 977 | 1 535 | 552 | 2 348 | 4 596 | 3 813 |  |
-| + adaptation |  |  |  |  |  |  | 4 416 |
+| Changement climatique - atténuation | 1 748 | 2 788 | 799 | 3 044 | 4 542 | 2 201 |  |
+| + |  |  |  |  |  |  | 5 241 |
+| Changement climatique - adaptation | 977 | 1 535 | 552 | 2 348 | 4 596 | 3 813 |  |
+| + |  |  |  |  |  |  | 4 416 |
 | Désertification | 33 | 193 | 70 | 147 | 1 469 | 78 | 239 |
 | Environnement | 3 002 | 2 175 | 4 233 | 1 709 | 6 873 | 7 144 | 6 102 |
 <!-- /tableau -->

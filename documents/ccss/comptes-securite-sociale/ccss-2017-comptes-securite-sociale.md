@@ -3164,14 +3164,14 @@ Tableau 1 ● Évolution des prestations de soins de ville
 | RÉGIME GÉNÉRAL, en millions d'euros | 2 016 | Évolution 2016/2015 | Prévisions 2017/2016 | Contrib. à la croissance |
 | Soins de ville | 70 247 | 3,3% | 2,3% | 100,0% |
 | Honoraires privés | 18 563 | 3,1% | 1,9% | 21,6% |
-| + généralistes | 5 887 | 1,8% | 2,3% | 8,5% |
-| + spécialistes | 9 685 | 4,1% | 1,9% | 11,2% |
-| + sages-femmes | 228 | 6,7% | 8,2% | 1,2% |
+| généralistes | 5 887 | 1,8% | 2,3% | 8,5% |
+| spécialistes | 9 685 | 4,1% | 1,9% | 11,2% |
+| sages-femmes | 228 | 6,7% | 8,2% | 1,2% |
 | dentistes | 2 764 | 1,9% | 0,4% | 0,7% |
 | Honoraires paramédicaux | 9 294 | 4,7% | 3,5% | 19,9% |
-| + infirmiers | 5 388 | 5,0% | 4,5% | 15,0% |
-| + kinésithérapeutes | 3 234 | 4,3% | 1,8% | 3,7% |
-| + orthophonistes | 605 | 4,7% | 3,0% | 1,1% |
+| infirmiers | 5 388 | 5,0% | 4,5% | 15,0% |
+| kinésithérapeutes | 3 234 | 4,3% | 1,8% | 3,7% |
+| orthophonistes | 605 | 4,7% | 3,0% | 1,1% |
 | orthoptistes | 67 | 4,4% | 2,1% | 0,1% |
 | Laboratoires | 2 901 | 2,2% | -0,1% | -0,2% |
 | Transports de malades | 3 636 | 4,6% | 3,5% | 7,8% |
@@ -12287,17 +12287,17 @@ Tableau 1 ● Prestations servies et population couverte par les régimes compl�
 | --- | --- | --- | --- | --- |
 | ARRCO | pensions de retraite | Salariés du secteur privé (y compris les cadres pour la partie inférieure au plafond) | 58,4% | 0,8 |
 | AGIRC | pensions de retraite | Cadres du secteur privé | 28,8% | -2,6 |
-| + | pensions de retraite | Professions libérales Professions libérales à l'exclusion des notaires Professionnels de santé conventionnés | 3,5% | 0,9 |
+|  | pensions de retraite | Professions libérales Professions libérales à l'exclusion des notaires Professionnels de santé conventionnés | 3,5% | 0,9 |
 | CNAVPL complémentaires | pensions d'invalidité et prestations décès |  | 0,3% | 0,0 |
-| + | pensions de retraite |  | 1,2% | 0,1 |
+|  | pensions de retraite |  | 1,2% | 0,1 |
 | RSI complémentaires | pensions de retraite | Travailleurs indépendants | 2,1% | 0,5 |
-| + | pensions d'invalidité et prestations décès |  | 0,4% | 0,0 |
+|  | pensions d'invalidité et prestations décès |  | 0,4% | 0,0 |
 | IRCANTEC | pensions de retraite | Agents contractuels de droit public | 3,3% | 0,4 |
 | Régime aditionnel de la fonction publique (RAFP) | pensions de retraite | Fonctionnaires | 0,3% | 0,0 |
 | CRPNPAC | pensions de retraite | Personnel navigant de l'aéronautique civile | 0,7% | 0,1 |
 | Exploitants agricoles | pensions de retraite | Exploitants agricoles | 0,8% | -0,2 |
 | CNBF | pensions de retraite | Avocats | 0,2% | 0,1 |
-| + | pensions d'invalidité et prestations décès |  | 0,02% | 0,0 |
+|  | pensions d'invalidité et prestations décès |  | 0,02% | 0,0 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A
@@ -13267,8 +13267,8 @@ En millions d’euros
 | CHARGE DE GESTION COURANTE | 131 | 11,6 | 125 | -4,8 | 107 | -14,3 | 107 | -0,3 |
 | AUTRES CHARGES | 339 | 9,9 | 303 | -10,4 | 142 | -- | 142 | 0,0 |
 | Charges techniques nettes * | 66 | -20,8 | 56 | -14,7 | 142 | \++ | 142 | 0,0 |
-| Autres charges techniques | 6 | -8,7 | 13,8 | \++ | 14 | 0,5 | 14 | 0,5 |
-| + provisions pour charges techniques | 239 | -14,0 | 249 | 3,9 | 308 | 23,7 | 308 | 0,0 |
+| Autres charges techniques provisions pour charges techniques | 6 | -8,7 | 13,8 | \++ | 14 | 0,5 | 14 | 0,5 |
+| + | 239 | -14,0 | 249 | 3,9 | 308 | 23,7 | 308 | 0,0 |
 | -reprises sur provisions pour charges techniques | -180 | -10,9 | -206 | 14,5 | -180 | -12,7 | -180 | 0,0 |
 | Charges financières | 112 | -10,2 | 107 | -3,7 | 0 | -- | 0 | - |
 | Charges exceptionnelles | 161 | \++ | 139 | -13,4 | 0 | -- | 0 | - |
@@ -13276,8 +13276,8 @@ En millions d’euros
 | COTISATIONS | 3 482 | 8,7 | 3 398 | -2,4 | 3 382 | -0,5 | 3 452 | 2,1 |
 | Cotisations sociales nettes | 3 474 | 9,6 | 3 401 | -2,1 | 3 384 | -0,5 | 3 453 | 2,1 |
 | Cotisations sociales non-salariés | 3 127 | -6,0 | 3 293 | 5,3 | 3 424 | 4,0 | 3 494 | 2,1 |
-| Majorations et pénalités | -20 | -- | -11 | -45,6 | -11 | 4,0 | -11 | 2,1 |
-| + charges liées au recouvrement des cotisations | 367 -- |  | 118 -- |  | -29 -- |  | -29 | 0,2 |
+| Majorations et pénalités charges liées au recouvrement des cotisations | -20 | -- | -11 | -45,6 | -11 | 4,0 | -11 | 2,1 |
+| + | 367 -- |  | 118 -- |  | -29 -- |  | -29 | 0,2 |
 | Cotisations prises en charge par l’État Charges liées au recouvrement des autres produits | 8 ++ -1 -- |  | -1 ---2 ++ |  | 0 ---2 0,0 |  | 0 - -2 0,0 |  |
 | AUTRES PRODUITS | 2 156 ++ |  | 964 -- |  | 535 -44,5 |  | 535 0,0 |  |
 | › Produits techniques Produits financiers Reprises sur provisions et transferts de charges Autres produits financiers Produits exceptionnels Produits de gestion courante | 15 10,3 1 657 ++ 29 --1 628 ++ 383 ++ 101 0,3 |  | 20,8 36,9 579 --65 ++ 514 --259 -32,4 105 4,1 |  | 21 0,0 514 -11,3 0 --514 0,0 0 --0 -- |  | 21 0,0 514 0,0 0 - 514 0,0 0 - 0 - |  |

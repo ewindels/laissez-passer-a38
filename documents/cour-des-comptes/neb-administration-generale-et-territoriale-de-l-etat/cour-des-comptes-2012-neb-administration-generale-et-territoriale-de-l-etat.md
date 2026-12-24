@@ -745,11 +745,11 @@ En 2012, hors programme 216 – CPPI, la masse salariale a augmenté de plus de 
 | --- | --- |
 | Socle exécution 2011 (périmètre 2012) | 1 263,7 |
 | GVT négatif (effet noria) | - 23,5 |
-| + schéma d’emplois | - 6,0 |
-| + mesures générales | 5,6 |
-| + mesures catégorielles | 12,8 |
+| schéma d’emplois | - 6,0 |
+| mesures générales | 5,6 |
+| mesures catégorielles | 12,8 |
 | GVT positif (dont mesures individuelles) | 20,7 |
-| + mesures diverses | 36,6 |
+| mesures diverses | 36,6 |
 | Exécution 2012 | 1 309,7 |
 <!-- /tableau -->
 

@@ -2240,12 +2240,12 @@ Tableau 1 ● Niveau de vie des individus et part de la prime d’activité en p
 | Famille monoparentale avec un enfant | 1,3 | 73% | 95% | 22% | 118% | 16% | 137% | 9% | 162% | 0% |
 | Famille monoparentale avec deux enfants | 1,6 | 74% | 93% | 13% | 112% | 9% | 125% | 0% | 152% | 0% |
 | Famille monoparentale avec un enfant âgé de moins de 3 ans (RSA majoré) | 1,3 | 78% | 101% | 18% | 123% | 13% | 142% | 6% | 172% | 0% |
-| + couple sans enfant | 1,5 | 54% | 74% | 20% | 93% | 22% | 113% | 13% | 142% | 9% |
-| + coule avec un enfant | 1,8 | 55% | 72% | 17% | 87% | 22% | 103% | 18% | 125% | 14% |
-| + couple avec 2 enfants | 2,1 | 57% | 71% | 15% | 85% | 20% | 96% | 13% | 116% | 14% |
+| couple sans enfant | 1,5 | 54% | 74% | 20% | 93% | 22% | 113% | 13% | 142% | 9% |
+| coule avec un enfant | 1,8 | 55% | 72% | 17% | 87% | 22% | 103% | 18% | 125% | 14% |
+| couple avec 2 enfants | 2,1 | 57% | 71% | 15% | 85% | 20% | 96% | 13% | 116% | 14% |
 | couple avec 3 enfants | 2,4 | 63% | 76% | 13% | 89% | 13% | 96% | 5% | 110% | 6% |
-| + couple avec 2 enfants dont un âgé de moins de 3 ans, sans Prepare | 2,1 | 54% | 69% | 15% | 83% | 13% | 93% | 7% | 114% | 7% |
-| + couple avec 2 enfants dont un âgé de moins de 3 ans, avec Prepare | 2,1 | 54% | 68% | 2% | 85% | 0% | 96% | 0% | 114% | 7% |
+| couple avec 2 enfants dont un âgé de moins de 3 ans, sans Prepare | 2,1 | 54% | 69% | 15% | 83% | 13% | 93% | 7% | 114% | 7% |
+| couple avec 2 enfants dont un âgé de moins de 3 ans, avec Prepare | 2,1 | 54% | 68% | 2% | 85% | 0% | 96% | 0% | 114% | 7% |
 <!-- /tableau -->
 
 Source : Cas-types, barèmes 1er décembre 2024, calculs Cnaf. Note : dans ces cas types, les enfants sont tous âgés de moins de 14 ans. L’allocation de rentrée scolaire est évaluée pour des enfants âgés de 11 et 12 ans. A 200 % du Smic, on considère que les deux conjoints travaillent à temps plein. Dans le cas de présence d’enfant de moins de 3 ans, de 0 à 1 Smic, le conjoint qui ne travaille pas perçoit la PreParE à taux plein et, jusqu’à 1,8 Smic, le conjoint qui travaille à temps partiel perçoit la PreParE à taux partiel correspondant à sa quotité. Note de lecture : une personne seule sans emploi bénéficiant d’aides au logement et du RSA a un niveau de vie mensuel atteignant 59 % d’un Smic à plein temps. Si cette personne a un emploi rémunéré à 50% du Smic, son niveau de vie atteint 82 % du Smic. La prime d'activité par unité de consommation correspond dans ce cas à 18% du Smic. Si elle occupe un emploi rémunéré au Smic, son niveau de vie est de 116 % (dont 16 % lié à la prime d'activité).

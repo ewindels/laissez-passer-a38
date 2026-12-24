@@ -4201,11 +4201,11 @@ L’écart constaté résulte d’une prévision insuffisante ; la consommation 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Carburants | Autres dépenses de carburants |  |  |  | 150 000 | 123 789 | - 26 211 | 150 | Volume (m3) | 825,26 |
 | Déplacements et transports | Achats, location et entretien des matériels de transport |  |  |  | 50 000 | 51 817 | \+ 1 817 | 43 | Nombre de véhicules | 1 205,05 |
-| Frais de communication, | Frais postaux |  |  |  | 15 000 | 9 648 | - 5 352 | 20 000 | Nombre de plis | 0,48 |
-| + documentation |  |  |  |  |  |  |  |  | d’impressions Nombre | 0,07 |
-| + et relations publiques | Impressions |  |  |  | 5 000 | 14 120 | \+ 9 120 | 200 000 |  |  |
-| Achat, location et entretien des |  |  |  |  |  |  |  | 1 280 | Nombre de matériels | 55,68 |
-| + matériels |  |  |  |  | 55 000 | 71 272 | \+ 16 272 |  |  |  |
+| Frais de communication, documentation | Frais postaux |  |  |  | 15 000 | 9 648 | - 5 352 | 20 000 | Nombre de plis | 0,48 |
+| + |  |  |  |  |  |  |  |  | d’impressions Nombre | 0,07 |
+| et relations publiques | Impressions |  |  |  | 5 000 | 14 120 | \+ 9 120 | 200 000 |  |  |
+| Achat, location et entretien des matériels |  |  |  |  |  |  |  | 1 280 | Nombre de matériels | 55,68 |
+| + |  |  |  |  | 55 000 | 71 272 | \+ 16 272 |  |  |  |
 | Entretien des sépultures de guerre et Hauts-lieux |  |  |  |  | 1 327 280 | 1 980 686 | \+ 653 406 | 4 615 403 | m² | 0,43 |
 | Total |  |  |  |  | 1 602 280 | 2 251 332 | \+ 649 052 |  |  |  |
 <!-- /tableau -->
@@ -4368,18 +4368,18 @@ Les reports de crédits de l’action se sont élevés à 0,72 M€ en AE et 0,8
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Formation et instruction |  |  |  | 210 000 | 189 111 | - 20 889 | 2 400 | Nombre de |  |
 | › Entretien du personnel | Habillement |  |  |  | 8 000 | 9 410 | \+ 1 410 | 78 | journées de | 78,80 |
-|  | Autres dépenses |  |  |  |  |  |  | 13 754 | formation |  |
-| + | liées à l’entretien du |  |  |  | 9 000 | 169 395 | \+ 160 394 |  | Nombre de personnes | 120,64 |
-| + | personnel |  |  |  |  |  |  |  | Nombre de personnes | 12,32 |
-|  | Télécommunications |  |  |  |  |  |  | 754 | Nombre de personnes | 334,31 |
-| + | et transmissions |  |  |  | 269 041 | 252 072 | - 16 968 |  | Nombre de personnes | 616,21 |
-|  | Achat et location de |  |  |  |  |  |  |  | Nombre de personnes | 130,41 |
-| + | matériel |  |  |  |  |  |  | 754 |  |  |
-| + Télématique, | informatique, de |  |  |  | 270 254 | 464 625 | \+ 194 371 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  |  |  | 13 754 | formation |  |
+| + |  |  |  |  | 9 000 | 169 395 | \+ 160 394 |  | Nombre de personnes | 120,64 |
+| + |  |  |  |  |  |  |  |  | Nombre de personnes | 12,32 |
+|  | Télécommunications et transmissions |  |  |  |  |  |  | 754 | Nombre de personnes | 334,31 |
+| + |  |  |  |  | 269 041 | 252 072 | - 16 968 |  | Nombre de personnes | 616,21 |
+| Télématique, | Achat et location de matériel informatique, de |  |  |  |  |  |  |  | Nombre de personnes | 130,41 |
+| + |  |  |  |  |  |  |  | 754 |  |  |
+| + |  |  |  |  | 270 254 | 464 625 | \+ 194 371 |  |  |  |
 | informatique, bureautique | consommables et de fournitures générales |  |  |  |  |  |  |  |  |  |
 |  | Entretien, |  |  |  |  |  |  |  |  |  |
-|  | maintenance, |  |  |  |  |  |  | 754 |  |  |
-| + | formation et prestation de service |  |  |  | 64 265 | 98 327 | \+ 34 062 |  |  |  |
+|  | maintenance, formation et prestation de service |  |  |  |  |  |  | 754 |  |  |
+| + |  |  |  |  | 64 265 | 98 327 | \+ 34 062 |  |  |  |
 | › Déplacements et transports | Changement de résidence |  |  |  | 60 800 | 44 843 | - 15 957 | 9 | Nombre d’agents mutés | 4 982,56 |
 | › | Transports et déplacements du personnel |  |  |  | 340 000 | 460 293 | \+ 120 292 | 9 500 | Nombre de missions | 48,45 |
 | Total |  |  |  |  | 1 231 360 | 1 688 076 | \+ 456 716 |  |  |  |

@@ -475,13 +475,13 @@ L’année 2007 a vu le lancement des deux chantiers prévus :
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |
-| 01 | Baisse du coût du travail pour | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
-| + | faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | 10 280 927 | 581 506 498 |  | 591 787 425 |
+| 01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
+| + |  | 10 280 927 | 581 506 498 |  | 591 787 425 |
 | › 01-01 | Allégements généraux |  | 0 |  | 0 |
-| › | 01-02 Promotion de l’emploi dans les | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
-| + | régions à faible attractivité économique (libellé modifié) | 10 280 927 | 581 506 498 |  | 591 787 425 |
-| 02 | Promotion de l’activité (libellé | 20 300 000 | 279 593 324 | 299 893 324 | 299 893 324 |
-| + | modifié) | 28 986 976 | 228 302 845 |  | 257 289 821 |
+| › | 01-02 Promotion de l’emploi dans les régions à faible attractivité économique (libellé modifié) | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
+| + |  | 10 280 927 | 581 506 498 |  | 591 787 425 |
+| 02 | Promotion de l’activité (libellé modifié) | 20 300 000 | 279 593 324 | 299 893 324 | 299 893 324 |
+| + |  | 28 986 976 | 228 302 845 |  | 257 289 821 |
 | Totaux des AE prévues en LFI |  | 28 142 000 | 817 841 324 | 845 983 324 | 845 983 324 |
 | Totaux des AE consommées |  | 39 267 903 | 809 809 343 |  | 849 077 246 |
 <!-- /tableau -->
@@ -495,13 +495,13 @@ L’année 2007 a vu le lancement des deux chantiers prévus :
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |
-| › 01 | Baisse du coût du travail pour | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
-| + | faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | 10 280 927 | 581 506 498 |  | 591 787 425 |
+| › 01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (libellé modifié) | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
+| + |  | 10 280 927 | 581 506 498 |  | 591 787 425 |
 | ›› 01-01 | Allégements généraux |  |  |  |  |
-| › | 01-02 Promotion de l’emploi dans les | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
-| + | régions à faible attractivité économique (libellé modifié) | 10 280 927 | 581 506 498 |  | 591 787 425 |
-| ›› 02 | Promotion de l’activité (libellé | 20 300 000 | 279 593 324 | 299 893 324 | 299 893 324 |
-| + | modifié) | 30 328 514 | 215 510 851 |  | 245 839 365 |
+| › | 01-02 Promotion de l’emploi dans les régions à faible attractivité économique (libellé modifié) | 7 842 000 | 538 248 000 | 546 090 000 | 546 090 000 |
+| + |  | 10 280 927 | 581 506 498 |  | 591 787 425 |
+| ›› 02 | Promotion de l’activité (libellé modifié) | 20 300 000 | 279 593 324 | 299 893 324 | 299 893 324 |
+| + |  | 30 328 514 | 215 510 851 |  | 245 839 365 |
 | Totaux des CP prévus en LFI |  | 28 142 000 | 817 841 324 | 845 983 324 | 845 983 324 |
 | Totaux des CP consommés |  | 40 609 441 | 797 017 349 |  | 837 626 790 |
 <!-- /tableau -->

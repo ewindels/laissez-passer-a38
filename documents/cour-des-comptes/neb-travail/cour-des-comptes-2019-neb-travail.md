@@ -298,14 +298,14 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | CAS Pensions | 188,61 | 0,28 |  | -5,95 |  |  |  |  |  | 182,94 |
 | HT2 | 14 739,10 | -802,79 |  | -2 262,52 |  | 248,16 |  | -85,47 |  | 11 836,48 |
 | dont contrats aidés / PEC (y compris DOM) | 1 454,29 | -124,00 |  | -729,83 |  |  |  |  |  | 600,46 |
-| + insertion par l'activité économique | 1 078,95 | -193,00 |  | 57,22 |  |  |  |  |  | 943,17 |
-| + dispositifs travailleurs handicapés | 376,89 |  |  | 23,15 |  |  |  |  |  | 400,04 |
+| insertion par l'activité économique | 1 078,95 | -193,00 |  | 57,22 |  |  |  |  |  | 943,17 |
+| dispositifs travailleurs handicapés | 376,89 |  |  | 23,15 |  |  |  |  |  | 400,04 |
 | Mesures jeunes (Garantie-jeune, missions locales, E2C) | 748,40 |  |  | 16,17 |  |  |  |  |  | 764,57 |
 | SCSP Pôle emploi | 1 457,39 |  |  |  |  |  |  | -84,69 |  | 1 372,70 |
 | ASS | 2 449,18 |  |  | -402,91 |  |  |  |  |  | 2 046,27 |
-| + autres allocations | 147,42 | 68,84 |  | -10,80 |  |  |  |  |  | 205,46 |
-| + autres dispositifs du programme 102 | 120,81 |  |  | -13,32 |  |  |  |  |  | 107,49 |
-| + sous total 102 | 7 833,33 | -248,16 |  | -1 060,32 |  | 0,00 |  | -84,69 |  | 6 440,16 |
+| autres allocations | 147,42 | 68,84 |  | -10,80 |  |  |  |  |  | 205,46 |
+| autres dispositifs du programme 102 | 120,81 |  |  | -13,32 |  |  |  |  |  | 107,49 |
+| sous total 102 | 7 833,33 | -248,16 |  | -1 060,32 |  | 0,00 |  | -84,69 |  | 6 440,16 |
 | Prime embauche TPE-PME | 1 105,80 |  |  | -1 015,73 |  |  |  |  |  | 90,07 |
 | Contrat de génération | 67,68 |  |  | -40,05 |  |  |  |  |  | 27,63 |
 | Aide TPE jeunes apprentis | 195,06 |  |  | -2,36 |  |  |  |  |  | 192,70 |
@@ -323,9 +323,9 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | Contrat de sécurisation professionnelle | 69,29 |  |  | -19,79 |  |  |  |  |  | 49,50 |
 | Exonérations ACCRE | 217,09 |  |  | 110,46 |  | 200,00 |  |  |  | 527,55 |
 | Autres dispositifs du programme 103 | 210,00 |  |  | 11,65 |  |  |  |  |  | 221,65 |
-| + sous total 103 | 6 758,37 | -564,76 |  | -1 206,93 |  | 247,46 |  | 0,00 |  | 5 234,14 |
-| + programme 111 | 86,52 |  |  | 1,55 |  | 0,70 |  | -0,78 |  | 87,99 |
-| + programme 155 (hors T2) | 60,88 | 10,13 |  | 3,18 |  | 0,00 |  | 0,00 |  | 74,19 |
+| sous total 103 | 6 758,37 | -564,76 |  | -1 206,93 |  | 247,46 |  | 0,00 |  | 5 234,14 |
+| programme 111 | 86,52 |  |  | 1,55 |  | 0,70 |  | -0,78 |  | 87,99 |
+| programme 155 (hors T2) | 60,88 | 10,13 |  | 3,18 |  | 0,00 |  | 0,00 |  | 74,19 |
 | Total mission | 15 361,54 | -801,54 |  | -2 271,75 |  | 249,41 |  | -85,47 |  | 12 450,94 |
 | Total mission hors CAS | 15 172,93 | -801,82 |  | -2 265,80 |  | 249,13 |  | -85,47 |  | 12 268,00 |
 <!-- /tableau -->
@@ -1133,19 +1133,19 @@ Tableau n° 6 : Évolution 2012-2019 des contrats aidés
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PEC (2018) |  |  |  |  |  |  |  |  |  |
 | CUI-CAE (hors SIAE) | 344 556 | 312 899 | 267 568 | 288 008 | 300 102 | 226 515 | 128 056 | 100 000 | 80 239 |
-| + durée moyenne du contrat | 6,6 | 8,8 | 10,1 | 10,1 | 10,1 | 10,3 | 11,0 | 10,2 | 10,8 |
+| durée moyenne du contrat | 6,6 | 8,8 | 10,1 | 10,1 | 10,1 | 10,3 | 11,0 | 10,2 | 10,8 |
 | taux moyen de prise en charge du SMIC | 76,5% | 75,3% | 78,2% | 75,6% | 76,0% | 72,0% | 51,3% | 55,0% | 51,0% |
-| + durée hebdomadaire en heures | 23,4 | 23,1 | 23,3 | 23,4 | 23,7 | 20,8 | 20,1 | 21,5 | 20,8 |
+| durée hebdomadaire en heures | 23,4 | 23,1 | 23,3 | 23,4 | 23,7 | 20,8 | 20,1 | 21,5 | 20,8 |
 | part des contrats financés par les conseils départementaux | 14,2% | 13,8% | 13,4% | 11,6% | 10,1% | 10,8% | 10,7% | 15,0% | 14,8% |
 | CUI-CIE | 51 162 | 50 650 | 49 078 | 91 520 | 80 323 | 28 301 | 2 530 | 0 | 2 683 |
-| + durée moyenne du contrat | 7,0 | 7,5 | 7,4 | 8,3 | 7,8 | 8,5 | 9,3 |  | 8,5 |
+| durée moyenne du contrat | 7,0 | 7,5 | 7,4 | 8,3 | 7,8 | 8,5 | 9,3 |  | 8,5 |
 | taux moyen de prise en charge du SMIC | 32,7% | 31,8% | 32,4% | 34,3% | 36,6% | 35,5% | 28,4% |  | 20,0% |
-| + durée hebdomadaire en heures | 32,0 | 32,1 | 32,5 | 32,6 | 32,7 | 32,5 | 31,4 |  | 31,2 |
+| durée hebdomadaire en heures | 32,0 | 32,1 | 32,5 | 32,6 | 32,7 | 32,5 | 31,4 |  | 31,2 |
 | part des contrats financés par les conseils départementaux | 11,8% | 11,0% | 11,0% | 6,0% | 6,9% | 13,2% | 7,8% |  | 37,7% |
 | Emplois d’avenir | 2 216 | 78 544 | 88 100 | 82 084 | 75 891 | 36 561 | 686 | 0 | 70 |
-| + durée moyenne du contrat | 22,0 | 20,0 | 17,8 | 17,1 | 14,7 | 17,8 | 17,4 |  | 7,1 |
+| durée moyenne du contrat | 22,0 | 20,0 | 17,8 | 17,1 | 14,7 | 17,8 | 17,4 |  | 7,1 |
 | taux moyen de prise en charge du SMIC | 60,1% | 56,1% | 54,4% | 53,3% | 66,6% | 68,9% | 72,2% |  | 73,0% |
-| + durée hebdomadaire en heures | 34,7 | 34,0 | 33,9 | 33,8 | 33,6 | 33,6 | 33,1 |  | 34,1 |
+| durée hebdomadaire en heures | 34,7 | 34,0 | 33,9 | 33,8 | 33,6 | 33,6 | 33,1 |  | 34,1 |
 | Total | 397 934 | 442 093 | 404 746 | 461 612 | 456 316 | 291 377 | 131 272 | 100 000 | 82 992 |
 <!-- /tableau -->
 

@@ -1764,15 +1764,15 @@ Tableau 2 : Orientation des personnes mises en cause dans les affaires à caract
 | Année | Orientation | Atteintes aux personnes | Discriminations | Atteintes aux biens | Injures, diffamations, provocation à la haine | Autres infractions* | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | non poursuivable | 1 474 | 496 | 118 | 2 070 | 9 | 4 167 |
-| + | inopportunité | 279 | 37 | nc | 236 | nc | 564 |
-| + | alternative | 387 | 78 | nc | 584 | nc | 1 089 |
+|  | inopportunité | 279 | 37 | nc | 236 | nc | 564 |
+|  | alternative | 387 | 78 | nc | 584 | nc | 1 089 |
 | 2024 | poursuite | 1 487 | 48 | 113 | 717 | 11 | 2 376 |
 |  | Ensemble | 3 627 | 659 | 275 | 3 607 | 28 | 8 196 |
 |  | Taux de réponse pénale | 87 % | 77 % | 93 % | 85 % | 95 % | 86 % |
 |  | Part des poursuites dans la réponse pénale | 79 % | 38 % | 77 % | 55 % | 61 % | 69 % |
 |  | non poursuivable | 1 690 | 449 | 115 | 2 114 | 16 | 4 384 |
-| + | inopportunité | 233 | 37 | Nc | 219 | nc | 517 |
-| + | alternative | 391 | 76 | nc | 590 | nc | 1 101 |
+|  | inopportunité | 233 | 37 | Nc | 219 | nc | 517 |
+|  | alternative | 391 | 76 | nc | 590 | nc | 1 101 |
 | 2025 | poursuite | 1 394 | 70 | 132 | 697 | 19 | 2 312 |
 |  | Ensemble | 3 708 | 632 | 309 | 3 620 | 45 | 8 314 |
 |  | Taux de réponse pénale | 89 % | 80 % | 86 % | 86 % | 97 % | 87 % |
@@ -1859,8 +1859,8 @@ Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement fer
 | + | 2025 | 196 | 77 % | 42 % |
 | + | 2023 | 93 | 59 % | 42 % |
 | Autres |  |  |  |  |
-| (outrages, thérapies de | 2024 | 116 | 54 % | 29 % |
-| + conversion, arrestations) | 2025 | 132 | 52 % | 26 % |
+| (outrages, thérapies de conversion, arrestations) | 2024 | 116 | 54 % | 29 % |
+| + | 2025 | 132 | 52 % | 26 % |
 | Atteintes aux biens | 2023 | 11 | 82 % | 45 % |
 | + | 2024 | 13 | 54 % | 31 % |
 | + | 2025 | 22 | 59 % | 36 % |
@@ -1869,12 +1869,10 @@ Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement fer
 | + | 2025 | 227 | 9 % | 5 % |
 | Provocations à la discrimination, à | 2023 | 40 | 55 % | 20 % |
 | + | 2024 | 47 | 64 % | 17 % |
-| la haine ou à la |  |  |  |  |
-| + violence | 2025 | 56 | 50 % | 16 % |
+| la haine ou à la violence | 2025 | 56 | 50 % | 16 % |
 | Entraves à l’exercice du culte et atteintes | 2023 | 14 | 29 % | 14 % |
 | + | 2024 | 22 | 55 % | 27 % |
-| aux lieux de |  |  |  |  |
-| + culte | 2025 | 35 | 46 % | 14 % |
+| aux lieux de culte | 2025 | 35 | 46 % | 14 % |
 | Autres infractions* | 2023 | nc | nc | nc |
 | + | 2024 | 8 | 25 % | 25 % |
 | + | 2025 | 7 | 86 % | 71 % |

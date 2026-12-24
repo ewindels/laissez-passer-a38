@@ -4100,17 +4100,17 @@ MESURES CATÉGORIELLES
 | Effets extension année pleine | 0 |  |  |  |  | 59 388 | 118 776 |
 | Plan de requalification de B en A | 8 | B |  | 07-2019 | 6 | 33 517 | 67 034 |
 | Plan de requalification de C en B | 30 | C |  | 07-2019 | 6 | 23 161 | 46 322 |
-| Poursuite de la mise en oeuvre du |  |  |  |  |  |  | 5 420 |
-| + protocole PPCR | 11 | A |  | 07-2019 | 6 | 2 710 |  |
+| Poursuite de la mise en oeuvre du protocole PPCR |  |  |  |  |  |  | 5 420 |
+| + | 11 | A |  | 07-2019 | 6 | 2 710 |  |
 | Mesures statutaires | 0 |  |  |  |  | 269 596 | 328 984 |
 | Plan de requalification de B en A | 8 | B |  | 07-2020 | 6 | 33 517 | 67 034 |
 | Plan de requalification de C en B | 30 | C |  | 07-2020 | 6 | 23 161 | 46 322 |
-| Poursuite de la mise en oeuvre du |  |  |  |  |  |  | 3 460 |
-| + protocole PPCR | 197 | B et C |  | 01-2020 | 12 | 3 460 |  |
-| Poursuite de la mise en oeuvre du |  | A (hors enseignant s) |  |  |  |  | 198 765 |
-| + protocole PPCR | 370 |  |  | 01-2020 | 12 | 198 765 |  |
-| Poursuite de la mise en oeuvre du |  |  |  |  |  |  | 5 420 |
-| + protocole PPCR | 11 | A |  | 07-2020 | 6 | 2 710 |  |
+| Poursuite de la mise en oeuvre du protocole PPCR |  |  |  |  |  |  | 3 460 |
+| + | 197 | B et C |  | 01-2020 | 12 | 3 460 |  |
+| Poursuite de la mise en oeuvre du protocole PPCR |  | A (hors enseignant s) |  |  |  |  | 198 765 |
+| + | 370 |  |  | 01-2020 | 12 | 198 765 |  |
+| Poursuite de la mise en oeuvre du protocole PPCR |  |  |  |  |  |  | 5 420 |
+| + | 11 | A |  | 07-2020 | 6 | 2 710 |  |
 | Revalorisation indiciaire du statut unique | 9 | B et C |  | 01-2020 | 12 | 7 983 | 7 983 |
 | Mesures indemnitaires | 0 |  |  |  |  | 144 356 | 144 356 |
 | › RIFSEEP : réexamen IFSE | 1 246 | Toutes catégories |  | 01-2020 | 12 | 144 356 | 144 356 |

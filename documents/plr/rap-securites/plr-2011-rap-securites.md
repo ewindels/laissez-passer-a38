@@ -1762,22 +1762,22 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  |  |  |  | 39 300 000 | 39 300 000 |
-| + modification de la grille du corps d’encadrement et d’application (statutaire) | 102 877 | B | CEA | 01-2011 | 12 | 27 400 000 | 27 400 000 |
-| + modification de la grille du corps de commandement (statutaire) | 10 252 | A | corps de commandement | 01-2011 | 12 | 5 300 000 | 5 300 000 |
-| + nouveaux emplois fonctionnels (statutaire) | 10 252 | A | corps de commandement | 01-2011 | 12 | 400 000 | 400 000 |
+| modification de la grille du corps d’encadrement et d’application (statutaire) | 102 877 | B | CEA | 01-2011 | 12 | 27 400 000 | 27 400 000 |
+| modification de la grille du corps de commandement (statutaire) | 10 252 | A | corps de commandement | 01-2011 | 12 | 5 300 000 | 5 300 000 |
+| nouveaux emplois fonctionnels (statutaire) | 10 252 | A | corps de commandement | 01-2011 | 12 | 400 000 | 400 000 |
 | repyramidage des corps de conception et de direction (statutaire) | 1 719 | A | corps de conception et de direction | 01-2011 | 12 | 600 000 | 600 000 |
-| + application nouvelle grille B pour les corps administratifs et les corps techniques (statutaire) | 2 524 | B | agents de catégorie B administratifs et techniques | 01-2011 | 12 | 1 200 000 | 1 200 000 |
-| + repyramidage du corps d’encadrement et d’application (statutaire) | 102 877 | B | Corps d’encadrement et d’application | 01-2011 | 12 | 4 400 000 | 4 400 000 |
+| application nouvelle grille B pour les corps administratifs et les corps techniques (statutaire) | 2 524 | B | agents de catégorie B administratifs et techniques | 01-2011 | 12 | 1 200 000 | 1 200 000 |
+| repyramidage du corps d’encadrement et d’application (statutaire) | 102 877 | B | Corps d’encadrement et d’application | 01-2011 | 12 | 4 400 000 | 4 400 000 |
 | Mesures indemnitaires |  |  |  |  |  | 22 700 000 | 23 600 000 |
-| + revalorisation de l’indemnité de sujétion speciale de police (indemnitaire) | 102 877 | B | Corps d’encadrement et d’application | 01-2011 | 12 | 5 500 000 | 5 500 000 |
-| + revalorisation de l’indemnité compensatoire "Ile-de-France" (indemnitaire) | 102 877 | B | Corps d’encadrement et d’application | 01-2011 | 12 | 1 800 000 | 1 800 000 |
-| + fidélisation Ile-de-France (indemnitaire) | 102 877 | B | Corps d’encadrement et d’application | 01-2011 | 12 | 5 700 000 | 5 700 000 |
+| revalorisation de l’indemnité de sujétion speciale de police (indemnitaire) | 102 877 | B | Corps d’encadrement et d’application | 01-2011 | 12 | 5 500 000 | 5 500 000 |
+| revalorisation de l’indemnité compensatoire "Ile-de-France" (indemnitaire) | 102 877 | B | Corps d’encadrement et d’application | 01-2011 | 12 | 1 800 000 | 1 800 000 |
+| fidélisation Ile-de-France (indemnitaire) | 102 877 | B | Corps d’encadrement et d’application | 01-2011 | 12 | 5 700 000 | 5 700 000 |
 | revalorisation de la prime de commandement (indemnitaire) | 10 252 | A | Corps de commandement | 01-2011 | 12 | 1 500 000 | 1 500 000 |
-| + mise en place de l’indemnité de responsabilité et de performance pour le corps de conception et de direction (indemnitaire) | 1 719 | A | corps de conception et de direction | 01-2011 | 12 | 1 600 000 | 1 600 000 |
-| + revalorisation Police technique et scientifique | 1 611 | A-B-C | Personnels scientifiques | 01-2011 | 12 | 800 000 | 800 000 |
+| mise en place de l’indemnité de responsabilité et de performance pour le corps de conception et de direction (indemnitaire) | 1 719 | A | corps de conception et de direction | 01-2011 | 12 | 1 600 000 | 1 600 000 |
+| revalorisation Police technique et scientifique | 1 611 | A-B-C | Personnels scientifiques | 01-2011 | 12 | 800 000 | 800 000 |
 | Indemnité de sujétion spéciale de police - parité PN GN (indemnitaire) | 10 252 | A | Corps de commandement | 07-2011 | 06 | 900 000 | 1 800 000 |
-| + réforme psychologues de la police nationale | 377 | A | Contractuels techniques | 01-2011 | 12 | 100 000 | 100 000 |
-| + revalorisations indemnitaires dont prime de fonctions et de résultats | 12 750 | A-B-C | Personnels administratifs | 01-2011 | 12 | 4 800 000 | 4 800 000 |
+| réforme psychologues de la police nationale | 377 | A | Contractuels techniques | 01-2011 | 12 | 100 000 | 100 000 |
+| revalorisations indemnitaires dont prime de fonctions et de résultats | 12 750 | A-B-C | Personnels administratifs | 01-2011 | 12 | 4 800 000 | 4 800 000 |
 | Total |  |  |  |  |  | 62 000 000 | 62 900 000 |
 <!-- /tableau -->
 

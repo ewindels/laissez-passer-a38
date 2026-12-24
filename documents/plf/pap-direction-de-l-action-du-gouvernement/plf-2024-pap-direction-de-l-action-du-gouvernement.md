@@ -1885,13 +1885,13 @@ TRANSFERTS EN CRÉDITS
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  | \+1 027 931 | \+285 448 | \+1 313 379 | \+40 137 029 | \+40 137 029 | \+41 450 408 | \+41 450 408 |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 176 ► | \+261 220 | \+112 714 | \+373 934 |  |  | \+373 934 | \+373 934 |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 152 ► | \+125 924 | \+60 744 | \+186 668 |  |  | \+186 668 | \+186 668 |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 212 ► | \+564 200 | \+78 707 | \+642 907 |  |  | \+642 907 | \+642 907 |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 176 ► | \+261 220 | \+112 714 | \+373 934 |  |  | \+373 934 | \+373 934 |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 152 ► | \+125 924 | \+60 744 | \+186 668 |  |  | \+186 668 | \+186 668 |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 212 ► | \+564 200 | \+78 707 | \+642 907 |  |  | \+642 907 | \+642 907 |
 | Contribution du P216 à l'armement en emploi de Viginum | 216 ► | \+76 587 | \+33 283 | \+109 870 |  |  | \+109 870 | \+109 870 |
 | Transfert crédits INSP | 148 ► |  |  |  | \+40 137 029 | \+40 137 029 | \+40 137 029 | \+40 137 029 |
 | Transferts sortants |  | -82 150 |  | -82 150 |  |  | -82 150 | -82 150 |
-| + de la reprise de l'emploi et des crédits alloués en 2021 à la DINUM au titre du soutien au SI Labo | ► 172 | -82 150 |  | -82 150 |  |  | -82 150 | -82 150 |
+| de la reprise de l'emploi et des crédits alloués en 2021 à la DINUM au titre du soutien au SI Labo | ► 172 | -82 150 |  | -82 150 |  |  | -82 150 | -82 150 |
 <!-- /tableau -->
 
 ##### TRANSFERTS EN ETPT
@@ -1902,13 +1902,13 @@ TRANSFERTS EN ETPT
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
 | Transferts entrants |  | \+17,00 | \+454,00 |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 176 ► | \+5,00 |  |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 152 ► | \+3,00 |  |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 212 ► | \+7,00 |  |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 176 ► | \+5,00 |  |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 152 ► | \+3,00 |  |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | 212 ► | \+7,00 |  |
 | Contribution du P216 à l'armement en emploi de Viginum | 216 ► | \+2,00 |  |
 | Transfert crédits INSP | 148 ► |  | \+454,00 |
 | Transferts sortants |  | -1,00 |  |
-| + de la reprise de l'emploi et des crédits alloués en 2021 à la DINUM au titre du soutien au SI Labo | ► 172 | -1,00 |  |
+| de la reprise de l'emploi et des crédits alloués en 2021 à la DINUM au titre du soutien au SI Labo | ► 172 | -1,00 |  |
 <!-- /tableau -->
 
 <!-- p. 51 -->

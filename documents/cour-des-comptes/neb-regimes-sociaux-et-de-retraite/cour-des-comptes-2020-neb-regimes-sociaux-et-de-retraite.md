@@ -376,8 +376,8 @@ Tableau n° 3 :  Crédits autorisés et exécutés en 2020 par action (CP, en M�
 | dont CFA | 126,1 | 123,0 | -3,2 |
 | P197 | 823,2 | 823,2 | 0,0 |
 | 01 - régime de retraite et de sécurité sociale des marins | 823,2 | 823,2 | 0,0 |
-| + titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
-| + titre 6 - dépenses d'intervention | 813,0 | 813,0 | 0,0 |
+| titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
+| titre 6 - dépenses d'intervention | 813,0 | 813,0 | 0,0 |
 | P195 | 1 203,4 | 1 199,5 | -3,8 |
 | 01 – régime de retraite des mines | 1 062,7 | 1 056,2 | -6,5 |
 | 02 - régime de la SEITA | 139,2 | 142,0 | 2,7 |
@@ -385,7 +385,7 @@ Tableau n° 3 :  Crédits autorisés et exécutés en 2020 par action (CP, en M�
 | 07 - versements liés à la liquidation de l'ORTF | 0,1 | 0,1 | 0,0 |
 | Total | 6 227,5 | 6 244,3 | 16,8 |
 | titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
-| + titre 6 - dépenses d'intervention | 6 217,3 | 6234,2 | 16,8 |
+| titre 6 - dépenses d'intervention | 6 217,3 | 6234,2 | 16,8 |
 <!-- /tableau -->
 
 (*) Hors un engagement de 852 000 € fin novembre 2020, qui par erreur n’a pas été adressé au comptable pour être mis en paiement. La régularisation est intervenue dès la bascule du programme en gestion 2021, avec demande de report des crédits. Note : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Sources : responsables de programme.
@@ -749,13 +749,13 @@ Tableau n° 11 :  Dépenses de fonctionnement de l’ENIM 2016-2020 (en M€ cou
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de personnel |  |  |  |  |  |
 | objectif de la COG |  | 21,17 | 20,44 | 19,93 | 19,40 |
-| + exécution | 21,05 | 20,34 | 19,90 | 19,44 | 18,87 |
+| exécution | 21,05 | 20,34 | 19,90 | 19,44 | 18,87 |
 | Dépenses informatiques |  |  |  |  |  |
 | objectif de la COG |  | 3,35 | 3,33 | 3,52 | 3,72 |
-| + exécution | 2,89 | 3,02 | 3,80 | 4,38 | 3,96 |
+| exécution | 2,89 | 3,02 | 3,80 | 4,38 | 3,96 |
 | Autres dépenses de fonctionnement |  |  |  |  |  |
 | objectif de la COG |  | 3,88 | 3,63 | 3,55 | 3,36 |
-| + exécution | 4,24 | 3,49 | 3,41 | 3,63 | 3,42 |
+| exécution | 4,24 | 3,49 | 3,41 | 3,63 | 3,42 |
 | Total dépenses de fonctionnement |  |  |  |  |  |
 | Objectif de la COG |  | 28,40 | 27,40 | 27,00 | 26,48 |
 | Exécution | 28,18 | 26,85 | 27,11 | 27,46 | 26,25 |

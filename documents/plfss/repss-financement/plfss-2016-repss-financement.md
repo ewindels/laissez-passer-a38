@@ -1447,16 +1447,16 @@ A l’inverse, la hausse du montant des exonérations de cotisations sociales po
 <!-- tableau id=p040-t054 pages=40 -->
 | En point de pourcentage | 2011 | 2012 | 2013 | 2014 (provisoire) |
 | --- | --- | --- | --- | --- |
-| effet masse salariale | 3,6 | 2,2 | 1,2 | 1,5 |
-| + effet champ (a) | 0,1 | 0,0 | 0,0 | 0,0 |
-| + effet plafond (b) | -0,1 | 0,1 | 0,0 | 0,0 |
-| + effet décalage (c) | -0,2 | 0,2 | 0,1 | -0,1 |
+| effet masse salariale effet champ (a) effet plafond (b) effet décalage (c) | 3,6 | 2,2 | 1,2 | 1,5 |
+| + | 0,1 | 0,0 | 0,0 | 0,0 |
+| + | -0,1 | 0,1 | 0,0 | 0,0 |
+| + | -0,2 | 0,2 | 0,1 | -0,1 |
 | effet exonérations | 0,7 | 0,2 | 0,9 | -0,1 |
-| + effet mesures nouvelles | 0,5 | 0,4 | 1,4 | 0,5 |
-| + effet transfert recouvrement Unedic | 13,9 | 1,4 | 0,0 | 0,0 |
-| + effet assiette CSG (d) | 0,0 | 0,2 | 0,0 | 0,0 |
+| effet mesures nouvelles | 0,5 | 0,4 | 1,4 | 0,5 |
+| effet transfert recouvrement Unedic | 13,9 | 1,4 | 0,0 | 0,0 |
+| effet assiette CSG (d) | 0,0 | 0,2 | 0,0 | 0,0 |
 | effet recouvrabilité | 0,1 | 0,0 | 0,1 | 0,0 |
-| + effets divers + défaut de bouclage | 0,2 | 0,0 | 0,3 | 0,2 |
+| effets divers + défaut de bouclage | 0,2 | 0,0 | 0,3 | 0,2 |
 | Évolution des encaissements en Urssaf du secteur privé (en %) | 18,9 | 4,6 | 3,9 | 2,0 |
 <!-- /tableau -->
 
@@ -3052,9 +3052,9 @@ Résultats :
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dette | en Md€ | 134,6 | 134,6 | 202,3 | 209 | 216,7 | 226,9 | 236,9 |  |
-| + transférée à la CADES | en pts de PIB | 7,1 | 6,7 | 9,8 | 10 | 10,3 | 10,6 | 10.9 |  |
-| Montant de la dette | en Md€ | 91,8 | 86,7 | 142,8 | 137,5 | 132,7 | 130,2 | 126,6 |  |
-| + portée restant à amortir en fin d'année | en pts de PIB | 4,8 | 4,3 | 6,9 | 6,6 | 6,3 | 6,1 | 5,8 | Extinction |
+| transférée à la CADES | en pts de PIB | 7,1 | 6,7 | 9,8 | 10 | 10,3 | 10,6 | 10.9 |  |
+| Montant de la dette portée restant à amortir en fin d'année | en Md€ en pts de PIB | 91,8 | 86,7 | 142,8 | 137,5 | 132,7 | 130,2 | 126,6 |  |
+| + |  | 4,8 | 4,3 | 6,9 | 6,6 | 6,3 | 6,1 | 5,8 | Extinction |
 <!-- /tableau -->
 
 (p) : montants prévisionnels. Source : CADES.

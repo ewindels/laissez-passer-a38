@@ -2441,11 +2441,11 @@ Le plafond des normes a été abaissé en deux temps, de 2,4 Md€ :
 | Dépenses BG (hors charge de la dette et pensions) | 205,4 | 205,3 | 204,3 | 203,1 |
 | PSR UE | 18,2 | 18,9 | 18,9 | 18,9 |
 | PSR collectivités territoriales | 52,4 | 51,9 | 51,7 | 51,7 |
-| + "0 valeur" | 276,1 | 276,1 | 274,9 | 273,7 |
+| "0 valeur" | 276,1 | 276,1 | 274,9 | 273,7 |
 | Evolution 2011-12 (périmètre constant) |  | 0,0% | -0,4% | -0,9% |
 | Charge de la dette | 45,4 | 48,8 | 48,8 | 48,8 |
 | Contribution au CAS Pensions | 35,8 | 37,6 | 37,6 | 37,6 |
-| + "0 volume" | 357,3 | 362,5 | 361,3 | 360,1 |
+| "0 volume" | 357,3 | 362,5 | 361,3 | 360,1 |
 | Evolution 2011-12 (périmètre constant) |  | 1,5% | 1,1% | 0,8% |
 <!-- /tableau -->
 
@@ -2479,10 +2479,10 @@ L’exécution sur le périmètre des normes de dépenses
 | Dépenses BG (hors charge de la dette et pensions) (1) | 205,8 | 203,1 | 202,8 | -0,3 |
 | PSR Union européenne (2) | 18,2 | 18,9 | 19,1 | \+ 0,2 |
 | PSR collectivités territoriales (3) | 51,9 | 51,7 | 51,8 | 0,0 |
-| + "0 valeur" (1+2+3) | 275,9 | 273,7 | 273,6 | -0,1 |
+| "0 valeur" (1+2+3) | 275,9 | 273,7 | 273,6 | -0,1 |
 | Charge de la dette (4) | 46,3 | 48,8 | 46,3 | -2,5 |
 | Contribution au CAS Pensions (5) | 35,6 | 37,6 | 37,7 | 0,0 |
-| + "0 volume" (1+2+3+4+5) | 357,7 | 360,1 | 357,6 | -2,5 |
+| "0 volume" (1+2+3+4+5) | 357,7 | 360,1 | 357,6 | -2,5 |
 <!-- /tableau -->
 
 Source : direction du budget

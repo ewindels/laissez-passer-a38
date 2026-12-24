@@ -4444,14 +4444,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – Appui au réseau | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 44 095 662 50 253 322 | Autorisations d'engagement › Autres titres * › 44 095 662 50 253 322 | Autorisations d'engagement › Total y.c. FdC et AdP › 46 095 662 50 253 322 | Crédits de paiement › Titre 2 * Dépenses de personnel › 44 095 662 49 815 133 | Crédits de paiement › Autres titres * › 44 095 662 49 815 133 | Crédits de paiement › Total y.c. FdC et AdP › 46 095 662 49 815 133 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération culturelle et promotion | 86 340 928 |  | 86 340 928 | 86 340 928 |  | 86 340 928 |
-| + du français | 81 335 029 |  | 81 335 029 | 81 535 810 |  | 81 535 810 |
+| 02 – Coopération culturelle et promotion du français | 86 340 928 |  | 86 340 928 | 86 340 928 |  | 86 340 928 |
+| + | 81 335 029 |  | 81 335 029 | 81 535 810 |  | 81 535 810 |
 | 03 – Objectifs de développement durable | 2 350 342 1 166 279 |  | 2 350 342 1 166 279 | 2 350 342 1 166 279 |  | 2 350 342 1 166 279 |
 | 04 – Enseignement supérieur et recherche | 123 042 038 88 484 207 |  | 123 042 038 88 484 207 | 123 042 038 89 795 927 |  | 123 042 038 89 795 927 |
-| 05 – Agence pour l'enseignement français | 454 928 726 |  | 454 928 726 | 454 928 726 |  | 454 928 726 |
-| + à l'étranger | 445 549 840 |  | 445 549 840 | 445 549 840 |  | 445 549 840 |
-| 06 – Dépenses de personnel concourant | 84 794 416 |  | 84 794 416 | 84 794 416 |  | 84 794 416 |
-| + au programme "Diplomatie culturelle et d'influence" | 84 682 884 |  | 84 682 884 | 84 682 884 |  | 84 682 884 |
+| 05 – Agence pour l'enseignement français à l'étranger | 454 928 726 |  | 454 928 726 | 454 928 726 |  | 454 928 726 |
+| + | 445 549 840 |  | 445 549 840 | 445 549 840 |  | 445 549 840 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | 84 794 416 |  | 84 794 416 | 84 794 416 |  | 84 794 416 |
+| + | 84 682 884 |  | 84 682 884 | 84 682 884 |  | 84 682 884 |
 | 07 – Diplomatie économique et attractivité | 10 420 083 15 430 429 |  | 10 420 083 15 430 429 | 10 420 083 17 035 314 |  | 10 420 083 17 035 314 |
 | Total des crédits prévus en LFI * | 84 794 416 721 177 779 |  | 805 972 195 | 84 794 416 721 177 779 |  | 805 972 195 |
 | Ouvertures / annulations y.c. FdC et AdP | \+871 067 -37 665 851 |  | -36 794 784 | \+871 067 -36 030 200 |  | -35 159 133 |

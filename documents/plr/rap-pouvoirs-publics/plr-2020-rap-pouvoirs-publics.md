@@ -202,13 +202,13 @@ Les dépenses sont détaillées ci-après par nature de dépenses et par destina
 | --- | --- | --- | --- | --- |
 | Dotation loi de finances | 103 000 000 | 103 000 000 | 105 316 000 | 105 316 000 |
 | Produits propres | 1 280 000 | 2 527 875 | 1 200 000 | 1 708 703 |
-| + recettes du restaurant | 610 000 | 577 417 | 540 000 | 385 763 |
-| + produits locatifs | 170 000 | 201 363 | 160 000 | 216 706 |
-| + participations des parents aux frais de la crèche | 70 000 | 72 929 | 70 000 | 53 803 |
+| recettes du restaurant | 610 000 | 577 417 | 540 000 | 385 763 |
+| produits locatifs | 170 000 | 201 363 | 160 000 | 216 706 |
+| participations des parents aux frais de la crèche | 70 000 | 72 929 | 70 000 | 53 803 |
 | vente de produits, redevances, concessions | 150 000 | 127 331 | 80 000 | 151 661 |
-| + remboursement de plateaux repas | 50 000 | 79 310 | 50 000 | 57 924 |
-| + cessions d'actifs | 30 000 | 23 317 | 30 000 | 36 717 |
-| + autres produits | 200 000 | 1 446 208 | 270 000 | 806 129 |
+| remboursement de plateaux repas | 50 000 | 79 310 | 50 000 | 57 924 |
+| cessions d'actifs | 30 000 | 23 317 | 30 000 | 36 717 |
+| autres produits | 200 000 | 1 446 208 | 270 000 | 806 129 |
 | SOUS-TOTAL DES RECETTES | 104 280 000 | 105 527 875 | 106 516 000 | 107 024 703 |
 | Prélèvement sur trésorerie | 2 500 000 | -133 920 | 4 000 000 | -229 908 |
 | TOTAL | 106 780 000 | 105 393 955 | 110 516 000 | 106 794 795 |

@@ -1449,46 +1449,46 @@ AUTORISATIONS D'ENGAGEMENT  (AE)
 | Intitulé | Autorisations d'engagement (AE) › titre 2 | Autorisations d'engagement (AE) › titre 3 | Autorisations d'engagement (AE) › titre 5 | Autorisations d'engagement (AE) › titre 6 | Autorisations d'engagement (AE) › total |
 | --- | --- | --- | --- | --- | --- |
 | Action 01 : Coordination du travail gouvernemental | 28,12 | 10,05 | 17,50 | 9,85 | 65,51 |
-| + ss action : Cabinet du Premier ministre et ministres rattachés | 16,02 | 3,00 | 0,00 | 0,00 | 19,02 |
-| + ss action : Secrétariat général du Gouvernement | 4,60 | 0,13 | 0,00 | 9,85 | 14,58 |
-| + ss action : Service d'information du Gouvernement | 5,27 | 6,92 | 0,00 | 0,00 | 12,20 |
+| ss action : Cabinet du Premier ministre et ministres rattachés | 16,02 | 3,00 | 0,00 | 0,00 | 19,02 |
+| ss action : Secrétariat général du Gouvernement | 4,60 | 0,13 | 0,00 | 9,85 | 14,58 |
+| ss action : Service d'information du Gouvernement | 5,27 | 6,92 | 0,00 | 0,00 | 12,20 |
 | ss action : Commissions rattachées aux services centraux | 2,21 | 0,00 | 0,00 | 0,00 | 2,21 |
-| + ss action : CIPI | 0,00 | 0,00 | 17,50 | 0,00 | 17,50 |
-| + ss action : CITEP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| ss action : CIPI | 0,00 | 0,00 | 17,50 | 0,00 | 17,50 |
+| ss action : CITEP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Action 02 : Coordination de la sécurité et de la défense | 20,77 | 64,66 | 26,07 | 2,51 | 114,01 |
-| + ss action : Secrétariat général à la défense nationale | 20,77 | 22,24 | 26,07 | 0,78 | 69,85 |
-| + ss action : GIC + DGSE (fonds spéciaux) | 0,00 | 42,43 | 0,00 | 0,00 | 42,43 |
-| + ss action : IFRI - IRIS | 0,00 | 0,00 | 0,00 | 1,73 | 1,73 |
+| ss action : Secrétariat général à la défense nationale | 20,77 | 22,24 | 26,07 | 0,78 | 69,85 |
+| ss action : GIC + DGSE (fonds spéciaux) | 0,00 | 42,43 | 0,00 | 0,00 | 42,43 |
+| ss action : IFRI - IRIS | 0,00 | 0,00 | 0,00 | 1,73 | 1,73 |
 | Action 03 : Coordination de la politique européenne (SGCI) | 6,08 | 0,07 | 0,00 | 0,00 | 6,15 |
 | Action 04 : Coordination sectorielle | 14,59 | 0,00 | 0,00 | 0,00 | 14,59 |
-| + ss action : Direction générale de l'administration et de la fonction publique | 7,21 | 0,00 | 0,00 | 0,00 | 7,21 |
+| ss action : Direction générale de l'administration et de la fonction publique | 7,21 | 0,00 | 0,00 | 0,00 | 7,21 |
 | › Réserve interministérielle (administrateurs civils) | 1,79 | 0,00 | 0,00 | 0,00 | 1,79 |
-| + ss action : Direction du développement des médias | 4,38 | 0,00 | 0,00 | 0,00 | 4,38 |
-| + ss action : Conseil d'analyse économique | 0,40 | 0,00 | 0,00 | 0,00 | 0,40 |
-| + ss action : Conseil d'orientation des retraites | 0,80 | 0,00 | 0,00 | 0,00 | 0,80 |
+| › ss action : Direction du développement des médias | 4,38 | 0,00 | 0,00 | 0,00 | 4,38 |
+| › ss action : Conseil d'analyse économique | 0,40 | 0,00 | 0,00 | 0,00 | 0,40 |
+| › ss action : Conseil d'orientation des retraites | 0,80 | 0,00 | 0,00 | 0,00 | 0,80 |
 | › ss action : Conseil d'analyse de la société | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Action 05 : Information administrative | 12,10 | 12,72 | 1,24 | 0,00 | 26,06 |
-| + ss action : Direction de la documentation française | 9,41 | 3,59 | 1,24 | 0,00 | 14,25 |
-| + ss action : Centres interministériels de renseignements administratifs | 2,69 | 9,13 | 0,00 | 0,00 | 11,81 |
+| ss action : Direction de la documentation française | 9,41 | 3,59 | 1,24 | 0,00 | 14,25 |
+| ss action : Centres interministériels de renseignements administratifs | 2,69 | 9,13 | 0,00 | 0,00 | 11,81 |
 | Action 06 : Instances indépendantes | 3,36 | 0,53 | 0,00 | 0,00 | 3,88 |
-| + ss action : Commission d'indemnisation des victimes de spoliations | 2,63 | 0,00 | 0,00 | 0,00 | 2,63 |
-| + ss action : Commission nationale consultative des droits de l'Homme | 0,25 | 0,00 | 0,00 | 0,00 | 0,25 |
-| + ss action : Commission d'accès aux documents administratifs | 0,38 | 0,00 | 0,00 | 0,00 | 0,38 |
+| ss action : Commission d'indemnisation des victimes de spoliations | 2,63 | 0,00 | 0,00 | 0,00 | 2,63 |
+| ss action : Commission nationale consultative des droits de l'Homme | 0,25 | 0,00 | 0,00 | 0,00 | 0,25 |
+| ss action : Commission d'accès aux documents administratifs | 0,38 | 0,00 | 0,00 | 0,00 | 0,38 |
 | › ss action : Comité consultatif national d'éthique | 0,10 | 0,50 | 0,00 | 0,00 | 0,60 |
-| + ss action : Commission de vérification des crédits des fonds spéciaux | 0,00 | 0,03 | 0,00 | 0,00 | 0,03 |
+| › ss action : Commission de vérification des crédits des fonds spéciaux | 0,00 | 0,03 | 0,00 | 0,00 | 0,03 |
 | Action 07 : Médiateur | 3,08 | 5,00 | 0,29 | 0,00 | 8,38 |
-| + ss action : Médiateur | 3,08 | 5,00 | 0,29 | 0,00 | 8,38 |
+| ss action : Médiateur | 3,08 | 5,00 | 0,29 | 0,00 | 8,38 |
 | Action 08 : Défense et protection des libertés | 3,19 | 0,54 | 0,00 | 0,00 | 3,73 |
-| + ss action : Commission nationale de contrôle des interceptions de sécurité | 2,91 | 0,10 | 0,00 | 0,00 | 3,01 |
-| + ss action : Commission consultative du secret de la défense nationale | 0,11 | 0,06 | 0,00 | 0,00 | 0,17 |
-| + ss action : Commission nationale de déontologie de la sécurité | 0,17 | 0,38 | 0,00 | 0,00 | 0,55 |
+| ss action : Commission nationale de contrôle des interceptions de sécurité | 2,91 | 0,10 | 0,00 | 0,00 | 3,01 |
+| ss action : Commission consultative du secret de la défense nationale | 0,11 | 0,06 | 0,00 | 0,00 | 0,17 |
+| ss action : Commission nationale de déontologie de la sécurité | 0,17 | 0,38 | 0,00 | 0,00 | 0,55 |
 | Action 09 : Conseil supérieur de l'audiovisuel | 15,45 | 18,74 | 0,02 | 0,00 | 34,20 |
-| + ss action : Conseil supérieur de l'audiovisuel | 15,45 | 18,74 | 0,02 | 0,00 | 34,20 |
+| ss action : Conseil supérieur de l'audiovisuel | 15,45 | 18,74 | 0,02 | 0,00 | 34,20 |
 | Action 10 : Soutien | 30,82 | 32,44 | 6,67 | 0,00 | 69,92 |
-| + ss action : Direction des services administratifs et financiers | 26,90 | 32,44 | 6,67 | 0,00 | 66,01 |
-| + ss action : Secrétariats généraux aux affaires régionales | 3,91 | 0,00 | 0,00 | 0,00 | 3,91 |
+| ss action : Direction des services administratifs et financiers | 26,90 | 32,44 | 6,67 | 0,00 | 66,01 |
+| ss action : Secrétariats généraux aux affaires régionales | 3,91 | 0,00 | 0,00 | 0,00 | 3,91 |
 | Action 11 : Stratégie et prospective | 10,85 | 3,49 | 0,00 | 3,86 | 18,20 |
-| + ss action : Commissariat général du Plan | 10,85 | 3,49 | 0,00 | 3,86 | 18,20 |
+| ss action : Commissariat général du Plan | 10,85 | 3,49 | 0,00 | 3,86 | 18,20 |
 | Total | 148,40 | 148,23 | 51,79 | 16,22 | 364,64 |
 <!-- /tableau -->
 
@@ -1506,46 +1506,46 @@ CREDITS DE PAIEMENT  (CP)
 | Intitulé | Crédits de paiement (CP) › titre 2 | Crédits de paiement (CP) › titre 3 | Crédits de paiement (CP) › titre 5 | Crédits de paiement (CP) › titre 6 | Crédits de paiement (CP) › total |
 | --- | --- | --- | --- | --- | --- |
 | Action 01 : Coordination du travail gouvernemental | 28,12 | 10,05 | 21,38 | 9,85 | 69,39 |
-| + ss action : Cabinet du Premier ministre et ministres rattachés | 16,02 | 3,00 | 0,00 | 0,00 | 19,02 |
-| + ss action : Secrétariat général du Gouvernement | 4,60 | 0,13 | 0,00 | 9,85 | 14,58 |
-| + ss action : Service d'information du Gouvernement | 5,27 | 6,92 | 0,00 | 0,00 | 12,20 |
+| ss action : Cabinet du Premier ministre et ministres rattachés | 16,02 | 3,00 | 0,00 | 0,00 | 19,02 |
+| ss action : Secrétariat général du Gouvernement | 4,60 | 0,13 | 0,00 | 9,85 | 14,58 |
+| ss action : Service d'information du Gouvernement | 5,27 | 6,92 | 0,00 | 0,00 | 12,20 |
 | ss action : Commissions rattachées aux services centraux | 2,21 | 0,00 | 0,00 | 0,00 | 2,21 |
-| + ss action : CIPI | 0,00 | 0,00 | 21,38 | 0,00 | 21,38 |
-| + ss action : CITEP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| ss action : CIPI | 0,00 | 0,00 | 21,38 | 0,00 | 21,38 |
+| ss action : CITEP | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Action 02 : Coordination de la sécurité et de la défense | 20,77 | 64,53 | 25,17 | 2,43 | 112,90 |
-| + ss action : Secrétariat général à la défense nationale | 20,77 | 22,11 | 25,17 | 0,70 | 68,74 |
-| + ss action : GIC + DGSE (fonds spéciaux) | 0,00 | 42,43 | 0,00 | 0,00 | 42,43 |
-| + ss action : IFRI - IRIS | 0,00 | 0,00 | 0,00 | 1,73 | 1,73 |
+| ss action : Secrétariat général à la défense nationale | 20,77 | 22,11 | 25,17 | 0,70 | 68,74 |
+| ss action : GIC + DGSE (fonds spéciaux) | 0,00 | 42,43 | 0,00 | 0,00 | 42,43 |
+| ss action : IFRI - IRIS | 0,00 | 0,00 | 0,00 | 1,73 | 1,73 |
 | Action 03 : Coordination de la politique européenne (SGCI) | 6,08 | 0,07 | 0,00 | 0,00 | 6,15 |
 | Action 04 : Coordination sectorielle | 14,59 | 0,00 | 0,00 | 0,00 | 14,59 |
-| + ss action : Direction générale de l'administration et de la fonction publique | 7,21 | 0,00 | 0,00 | 0,00 | 7,21 |
+| ss action : Direction générale de l'administration et de la fonction publique | 7,21 | 0,00 | 0,00 | 0,00 | 7,21 |
 | › Réserve interministérielle (administrateurs civils) | 1,79 | 0,00 | 0,00 | 0,00 | 1,79 |
-| + ss action : Direction du développement des médias | 4,38 | 0,00 | 0,00 | 0,00 | 4,38 |
-| + ss action : Conseil d'analyse économique | 0,40 | 0,00 | 0,00 | 0,00 | 0,40 |
-| + ss action : Conseil d'orientation des retraites | 0,80 | 0,00 | 0,00 | 0,00 | 0,80 |
+| › ss action : Direction du développement des médias | 4,38 | 0,00 | 0,00 | 0,00 | 4,38 |
+| › ss action : Conseil d'analyse économique | 0,40 | 0,00 | 0,00 | 0,00 | 0,40 |
+| › ss action : Conseil d'orientation des retraites | 0,80 | 0,00 | 0,00 | 0,00 | 0,80 |
 | › ss action : Conseil d'analyse de la société | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Action 05 : Information administrative | 12,10 | 12,72 | 1,06 | 0,00 | 25,88 |
-| + ss action : Direction de la documentation française | 9,41 | 3,59 | 1,06 | 0,00 | 14,06 |
-| + ss action : Centres interministériels de renseignements administratifs | 2,69 | 9,13 | 0,00 | 0,00 | 11,81 |
+| ss action : Direction de la documentation française | 9,41 | 3,59 | 1,06 | 0,00 | 14,06 |
+| ss action : Centres interministériels de renseignements administratifs | 2,69 | 9,13 | 0,00 | 0,00 | 11,81 |
 | Action 06 : Instances indépendantes | 3,36 | 0,53 | 0,00 | 0,00 | 3,88 |
-| + ss action : Commission d'indemnisation des victimes de spoliations | 2,63 | 0,00 | 0,00 | 0,00 | 2,63 |
-| + ss action : Commission nationale consultative des droits de l'Homme | 0,25 | 0,00 | 0,00 | 0,00 | 0,25 |
-| + ss action : Commission d'accès aux documents administratifs | 0,38 | 0,00 | 0,00 | 0,00 | 0,38 |
+| ss action : Commission d'indemnisation des victimes de spoliations | 2,63 | 0,00 | 0,00 | 0,00 | 2,63 |
+| ss action : Commission nationale consultative des droits de l'Homme | 0,25 | 0,00 | 0,00 | 0,00 | 0,25 |
+| ss action : Commission d'accès aux documents administratifs | 0,38 | 0,00 | 0,00 | 0,00 | 0,38 |
 | › ss action : Comité consultatif national d'éthique | 0,10 | 0,50 | 0,00 | 0,00 | 0,60 |
-| + ss action : Commission de vérification des crédits des fonds spéciaux | 0,00 | 0,03 | 0,00 | 0,00 | 0,03 |
+| › ss action : Commission de vérification des crédits des fonds spéciaux | 0,00 | 0,03 | 0,00 | 0,00 | 0,03 |
 | Action 07 : Médiateur | 3,08 | 4,97 | 0,29 | 0,00 | 8,35 |
-| + ss action : Médiateur | 3,08 | 4,97 | 0,29 | 0,00 | 8,35 |
+| ss action : Médiateur | 3,08 | 4,97 | 0,29 | 0,00 | 8,35 |
 | Action 08 : Défense et protection des libertés | 3,19 | 0,54 | 0,00 | 0,00 | 3,73 |
-| + ss action : Commission nationale de contrôle des interceptions de sécurité | 2,91 | 0,10 | 0,00 | 0,00 | 3,01 |
-| + ss action : Commission consultative du secret de la défense nationale | 0,11 | 0,06 | 0,00 | 0,00 | 0,17 |
-| + ss action : Commission nationale de déontologie de la sécurité | 0,17 | 0,38 | 0,00 | 0,00 | 0,55 |
+| ss action : Commission nationale de contrôle des interceptions de sécurité | 2,91 | 0,10 | 0,00 | 0,00 | 3,01 |
+| ss action : Commission consultative du secret de la défense nationale | 0,11 | 0,06 | 0,00 | 0,00 | 0,17 |
+| ss action : Commission nationale de déontologie de la sécurité | 0,17 | 0,38 | 0,00 | 0,00 | 0,55 |
 | Action 09 : Conseil supérieur de l'audiovisuel | 15,45 | 18,74 | 0,02 | 0,00 | 34,20 |
-| + ss action : Conseil supérieur de l'audiovisuel | 15,45 | 18,74 | 0,02 | 0,00 | 34,20 |
+| ss action : Conseil supérieur de l'audiovisuel | 15,45 | 18,74 | 0,02 | 0,00 | 34,20 |
 | Action 10 : Soutien | 30,82 | 29,45 | 6,38 | 0,00 | 66,65 |
-| + ss action : Direction des services administratifs et financiers | 26,90 | 29,45 | 6,38 | 0,00 | 62,73 |
-| + ss action : Secrétariats généraux aux affaires régionales | 3,91 | 0,00 | 0,00 | 0,00 | 3,91 |
+| ss action : Direction des services administratifs et financiers | 26,90 | 29,45 | 6,38 | 0,00 | 62,73 |
+| ss action : Secrétariats généraux aux affaires régionales | 3,91 | 0,00 | 0,00 | 0,00 | 3,91 |
 | Action 11 : Stratégie et prospective | 10,85 | 3,49 | 0,00 | 3,86 | 18,20 |
-| + ss action : Commissariat général du Plan | 10,85 | 3,49 | 0,00 | 3,86 | 18,20 |
+| ss action : Commissariat général du Plan | 10,85 | 3,49 | 0,00 | 3,86 | 18,20 |
 | Total | 148,40 | 145,08 | 54,29 | 16,14 | 363,92 |
 <!-- /tableau -->
 
@@ -3197,19 +3197,19 @@ AUTORISATIONS D'ENGAGEMENT  (AE)
 | Intitulé | Autorisations d'engagement (AE) › titre 2 | Autorisations d'engagement (AE) › titre 3 | Autorisations d'engagement (AE) › titre 5 | Autorisations d'engagement (AE) › titre 6 | Autorisations d'engagement (AE) › total |
 | --- | --- | --- | --- | --- | --- |
 | Action 01 : Formation des fonctionnaires | 0,00 | 67,92 | 0,00 | 2,65 | 70,57 |
-| + ss action : Ecole nationale d'administration |  | 30,90 | 0,00 | 0,00 | 30,90 |
-| + ss action : Institut régional d'administration de Lille |  | 7,13 | 0,00 | 0,00 | 7,13 |
-| + ss action : Institut régional d'administration de Lyon |  | 6,30 | 0,00 | 0,00 | 6,30 |
+| ss action : Ecole nationale d'administration |  | 30,90 | 0,00 | 0,00 | 30,90 |
+| ss action : Institut régional d'administration de Lille |  | 7,13 | 0,00 | 0,00 | 7,13 |
+| ss action : Institut régional d'administration de Lyon |  | 6,30 | 0,00 | 0,00 | 6,30 |
 | ss action : Institut régional d'administration de Nantes |  | 6,31 | 0,00 | 0,00 | 6,31 |
-| + ss action : Institut régional d'administration de Metz |  | 6,21 | 0,00 | 0,00 | 6,21 |
-| + ss action : Institut régional d'administration de Bastia |  | 6,58 | 0,00 | 0,00 | 6,58 |
-| + ss action : Formation interministérielle, études et communication sur la gestion publique |  | 4,50 | 0,00 | 2,65 | 7,15 |
+| ss action : Institut régional d'administration de Metz |  | 6,21 | 0,00 | 0,00 | 6,21 |
+| ss action : Institut régional d'administration de Bastia |  | 6,58 | 0,00 | 0,00 | 6,58 |
+| ss action : Formation interministérielle, études et communication sur la gestion publique |  | 4,50 | 0,00 | 2,65 | 7,15 |
 | Action 02 : Action sociale interministérielle | 0,00 | 65,84 | 2,00 | 0,00 | 67,84 |
-| + ss action : Handicap (FIIPH) |  | 0,00 | 0,00 | 0,00 | 0,00 |
-| + ss action : Aide aux familles (chèques vacances et CESU) |  | 39,15 | 0,00 | 0,00 | 39,15 |
-| + ss action : Retraités (AMD et FFAPA) |  | 17,13 | 0,00 | 0,00 | 17,13 |
+| ss action : Handicap (FIIPH) |  | 0,00 | 0,00 | 0,00 | 0,00 |
+| ss action : Aide aux familles (chèques vacances et CESU) |  | 39,15 | 0,00 | 0,00 | 39,15 |
+| ss action : Retraités (AMD et FFAPA) |  | 17,13 | 0,00 | 0,00 | 17,13 |
 | › ss action : Logement et restauration |  | 7,56 | 2,00 | 0,00 | 9,56 |
-| + ss action : Crédits aux sections régionales interministérielles d'action sociale |  | 2,00 | 0,00 | 0,00 | 2,00 |
+| › ss action : Crédits aux sections régionales interministérielles d'action sociale |  | 2,00 | 0,00 | 0,00 | 2,00 |
 | Total | 0,00 | 133,75 | 2,00 | 2,65 | 138,40 |
 <!-- /tableau -->
 
@@ -3221,19 +3221,19 @@ CREDITS DE PAIEMENT  (CP)
 | Intitulé | Crédits de paiement (CP) › titre 2 | Crédits de paiement (CP) › titre 3 | Crédits de paiement (CP) › titre 5 | Crédits de paiement (CP) › titre 6 | Crédits de paiement (CP) › total |
 | --- | --- | --- | --- | --- | --- |
 | Action 01 : Formation des fonctionnaires | 0,00 | 67,92 | 0,00 | 2,65 | 70,57 |
-| + ss action : Ecole nationale d'administration |  | 30,90 | 0,00 | 0,00 | 30,90 |
-| + ss action : Institut régional d'administration de Lille |  | 7,13 | 0,00 | 0,00 | 7,13 |
-| + ss action : Institut régional d'administration de Lyon |  | 6,30 | 0,00 | 0,00 | 6,30 |
+| ss action : Ecole nationale d'administration |  | 30,90 | 0,00 | 0,00 | 30,90 |
+| ss action : Institut régional d'administration de Lille |  | 7,13 | 0,00 | 0,00 | 7,13 |
+| ss action : Institut régional d'administration de Lyon |  | 6,30 | 0,00 | 0,00 | 6,30 |
 | ss action : Institut régional d'administration de Nantes |  | 6,31 | 0,00 | 0,00 | 6,31 |
-| + ss action : Institut régional d'administration de Metz |  | 6,21 | 0,00 | 0,00 | 6,21 |
-| + ss action : Institut régional d'administration de Bastia |  | 6,58 | 0,00 | 0,00 | 6,58 |
-| + ss action : Formation interministérielle, études et communication sur la gestion publique |  | 4,50 | 0,00 | 2,65 | 7,15 |
+| ss action : Institut régional d'administration de Metz |  | 6,21 | 0,00 | 0,00 | 6,21 |
+| ss action : Institut régional d'administration de Bastia |  | 6,58 | 0,00 | 0,00 | 6,58 |
+| ss action : Formation interministérielle, études et communication sur la gestion publique |  | 4,50 | 0,00 | 2,65 | 7,15 |
 | Action 02 : Action sociale interministérielle | 0,00 | 65,84 | 2,00 | 0,00 | 67,84 |
-| + ss action : Handicap (FIIPH) |  | 0,00 | 0,00 | 0,00 | 0,00 |
-| + ss action : Aide aux familles (chèques vacances et CESU) |  | 39,15 | 0,00 | 0,00 | 39,15 |
-| + ss action : Retraités (AMD et FFAPA) |  | 17,13 | 0,00 | 0,00 | 17,13 |
+| ss action : Handicap (FIIPH) |  | 0,00 | 0,00 | 0,00 | 0,00 |
+| ss action : Aide aux familles (chèques vacances et CESU) |  | 39,15 | 0,00 | 0,00 | 39,15 |
+| ss action : Retraités (AMD et FFAPA) |  | 17,13 | 0,00 | 0,00 | 17,13 |
 | › ss action : Logement et restauration |  | 7,56 | 2,00 | 0,00 | 9,56 |
-| + ss action : Crédits aux sections régionales interministérielles d'action sociale |  | 2,00 | 0,00 | 0,00 | 2,00 |
+| › ss action : Crédits aux sections régionales interministérielles d'action sociale |  | 2,00 | 0,00 | 0,00 | 2,00 |
 | Total | 0,00 | 133,75 | 2,00 | 2,65 | 138,40 |
 <!-- /tableau -->
 

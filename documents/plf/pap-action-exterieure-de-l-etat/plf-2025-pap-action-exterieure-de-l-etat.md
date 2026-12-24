@@ -2022,7 +2022,7 @@ En complément des crédits destinés à l’organisation de l’événement qui
 | UNESCO BO EUR | Organisation des Nations unies pour l’éducation, la science et la culture | 6 394 163 |
 | UNOC | Contribution volontaire en vue de la préparation de l’UNOC en 2025 | 4 000 000 |
 | Autres | Contributions inférieures à 1 M€ | 2 379 954 |
-| + (A) Contributions en euros aux organisations des Nations unies |  | 96 294 123 |
+| (A) Contributions en euros aux organisations des Nations unies |  | 96 294 123 |
 | OCDE | Organisation de coopération et de développement économique | 23 436 896 |
 | OTAN | Organisation du traité de l’Atlantique Nord | 48 505 445 |
 | OSCE – BU | Organisation pour la sécurité et la coopération en Europe - budget unifié | 15 174 810 |
@@ -2031,7 +2031,7 @@ En complément des crédits destinés à l’organisation de l’événement qui
 | CICR | Comité international de la Croix rouge | 7 500 000 |
 | CPS | Communauté du Pacifique | 2 400 000 |
 | Autres | Contributions inférieures à 1 M€ | 3 174 500 |
-| + (B) Contributions en euros aux organisations hors Nations unies |  | 115 045 651 |
+| (B) Contributions en euros aux organisations hors Nations unies |  | 115 045 651 |
 | Contributions internationales payables en euros |  | 211 339 774 |
 <!-- /tableau -->
 

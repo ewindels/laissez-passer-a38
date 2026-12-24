@@ -611,23 +611,23 @@ MAJEUR PAR CATÉGORIE DÉFINIE À L’ARTICLE 3 DE LA LOI ZAN
 | Catégories de PENE définies aux a) à i) du 7° du III de l’article 194 de la loi « Climat et résilience » | Consommation d’ENAF (en ha) | Nombre de projets |
 | --- | --- | --- |
 | a) : projets déclarés d’utilité publique (DUP) par arrêté ministériel ou décret en Conseil d’État | 3 836 | 28 |
-| + b) : lignes ferroviaires à grande vitesse et débranchements | 1 045 | 5 |
-| + c) : projets industriels d’intérêt majeur (PIIM) pour la souveraineté nationale ou la transition écologique | 646 | 20 |
-| + d) : grands ports maritimes ou fluvio-maritimes | 163 | 6 |
+| b) : lignes ferroviaires à grande vitesse et débranchements | 1 045 | 5 |
+| c) : projets industriels d’intérêt majeur (PIIM) pour la souveraineté nationale ou la transition écologique | 646 | 20 |
+| d) : grands ports maritimes ou fluvio-maritimes | 163 | 6 |
 | e) : opérations intéressant la défense ou la sécurité nationales | 287 | 16 |
-| + f) : établissements pénitentiaires | 309 | 27 |
-| + g) : opérations d’intérêt national | 1 392 | 11 |
-| + h) : réacteurs électronucléaires | 438 | 3 |
+| f) : établissements pénitentiaires | 309 | 27 |
+| g) : opérations d’intérêt national | 1 392 | 11 |
+| h) : réacteurs électronucléaires | 438 | 3 |
 | i) : postes électriques de tension supérieure ou égale à 220 kV | 141 | 17 |
-| + a) et b) : DUP et ferroviaire | 21 | 1 |
-| + a) et c) : DUP et PIIM | 889 | 4 |
-| + a) et d) : DUP et grands ports | 61 | 1 |
+| a) et b) : DUP et ferroviaire | 21 | 1 |
+| a) et c) : DUP et PIIM | 889 | 4 |
+| a) et d) : DUP et grands ports | 61 | 1 |
 | a), c) et e) : DUP, PIIM et défense/sécurité nationales | 130 | 1 |
-| + a), c), d) et i) : DUP, PIIM, grands ports et postes électriques | 718 | 1 |
-| + c) et d) : PIIM et grands ports | 1 359 | 5 |
-| + c) et e) : PIIM et défense/sécurité nationales | 110 | 1 |
+| a), c), d) et i) : DUP, PIIM, grands ports et postes électriques | 718 | 1 |
+| c) et d) : PIIM et grands ports | 1 359 | 5 |
+| c) et e) : PIIM et défense/sécurité nationales | 110 | 1 |
 | c) et i) : PIIM et postes électriques | 15 | 1 |
-| + c) et h) : PIIM et nucléaire | 10 | 1 |
+| c) et h) : PIIM et nucléaire | 10 | 1 |
 | TOTAL | 11 570 | 149 |
 <!-- /tableau -->
 

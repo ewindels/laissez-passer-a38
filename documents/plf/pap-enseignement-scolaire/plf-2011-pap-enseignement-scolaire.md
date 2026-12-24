@@ -1065,12 +1065,12 @@ Source : MEN – DGESCO - DEPP Champ : Enseignement public, France métropolitai
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % |  | 82,9 (± 3.2) | 85 | 85 | 86 | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 82,3 (± 4.2) | 84 | 84 | 85 | 87 |
-| + compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % |  | 84,7 (± 3.3) | 87 | 85 | 86 | 88 |
-| + compétence 4 : "brevet informatique et internet école" | % |  | 83,9 (± 8,0) | 86 | 86 | 88 | 90 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 82,3 (± 4.2) | 84 | 84 | 85 | 87 |
+| compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % |  | 84,7 (± 3.3) | 87 | 85 | 86 | 88 |
+| compétence 4 : "brevet informatique et internet école" | % |  | 83,9 (± 8,0) | 86 | 86 | 88 | 90 |
 | compétence 5 : "culture humaniste" | % |  | 75,4 (± 4.7) | 77 | 79 | 80 | 82 |
-| + compétence 6 : "compétences sociales et civiques" | % |  | 90,5 (± 3.2) | 92 | 92 | 93 | 95 |
-| + compétence 7 : "autonomie et initiative" | % |  | 88,5 (± 3.4) | 89 | 89 | 90 | 92 |
+| compétence 6 : "compétences sociales et civiques" | % |  | 90,5 (± 3.2) | 92 | 92 | 93 | 95 |
+| compétence 7 : "autonomie et initiative" | % |  | 88,5 (± 3.4) | 89 | 89 | 90 | 92 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -7747,12 +7747,12 @@ Source : MEN - DEPP Champ : Enseignement privé sous contrat, France métropolit
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % |  | 82,9 (± 3,2) | 85 | 85 | 86 | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 82,3 (± 4,2) | 84 | 84 | 85 | 87 |
-| + compétence 3 : "mathématiques et culture scientifique" | % |  | 84,7 (± 3,3) | 87 | 85 | 86 | 88 |
-| + compétence 4 : "Brevet informatique et internet école" | % |  | 83,9 (± 8,0) | 86 | 86 | 88 | 90 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 82,3 (± 4,2) | 84 | 84 | 85 | 87 |
+| compétence 3 : "mathématiques et culture scientifique" | % |  | 84,7 (± 3,3) | 87 | 85 | 86 | 88 |
+| compétence 4 : "Brevet informatique et internet école" | % |  | 83,9 (± 8,0) | 86 | 86 | 88 | 90 |
 | compétence 5 : "culture humaniste" | % |  | 75,4 (± 4,7) | 77 | 79 | 80 | 82 |
-| + compétence 6 : "compétences sociales et civiques" | % |  | 90,5 (± 3,2) | 92 | 92 | 93 | 95 |
-| + compétence 7 : "autonomie et initiative" | % |  | 88,5 (± 3,4) | 89 | 89 | 90 | 92 |
+| compétence 6 : "compétences sociales et civiques" | % |  | 90,5 (± 3,2) | 92 | 92 | 93 | 95 |
+| compétence 7 : "autonomie et initiative" | % |  | 88,5 (± 3,4) | 89 | 89 | 90 | 92 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -7842,12 +7842,12 @@ Cet objectif majeur du programme traduit l’ambition de la communauté national
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % |  | 84,5 (± 2,6) | 85 | 85 | 86 | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 95,5 | 97 | 97 | 97,5 | 98 | 99 |
-| + compétence 3 : "mathématiques et culture scientifique" | % |  | 78,5 (± 3,2) | 81 | 81 | 82 | 83 |
-| + compétence 4 : "Brevet informatique et internet collège" | % | 98,7 | 99,1 | 99 | 99,2 | 99,3 | 99,5 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 95,5 | 97 | 97 | 97,5 | 98 | 99 |
+| compétence 3 : "mathématiques et culture scientifique" | % |  | 78,5 (± 3,2) | 81 | 81 | 82 | 83 |
+| compétence 4 : "Brevet informatique et internet collège" | % | 98,7 | 99,1 | 99 | 99,2 | 99,3 | 99,5 |
 | compétence 5 : "culture humaniste" | % |  | 75,1 (± 3,7) | 76 | 76 | 77 | 79 |
-| + compétence 6 : "compétences sociales et civiques" | % |  | 87,4 (± 2,3) | 88 | 88 | 89 | 91 |
-| + compétence 7 : "autonomie et initiative" du socle commun | % |  | 82,9 (± 2,8) | 84 | 84 | 85 | 87 |
+| compétence 6 : "compétences sociales et civiques" | % |  | 87,4 (± 2,3) | 88 | 88 | 89 | 91 |
+| compétence 7 : "autonomie et initiative" du socle commun | % |  | 82,9 (± 2,8) | 84 | 84 | 85 | 87 |
 <!-- /tableau -->
 
 <!-- p. 258 -->
@@ -9634,16 +9634,16 @@ Source : SG-DGRH Champ : France métropolitaine + DOM (enseignement public) Pour
 | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | euro | 17,3 | 19,4 | - |  |  |
-| + euro | 26,3 | 27,6 | 25 | 27 | 26,5 |
-| + euro | 38,1 | 40,5 | - |  |  |
-| + euro | 49,4 | 45,5 | - |  |  |
+| euro | 26,3 | 27,6 | 25 | 27 | 26,5 |
+| euro | 38,1 | 40,5 | - |  |  |
+| euro | 49,4 | 45,5 | - |  |  |
 | euro | 59,6 | 57,8 | 85 | 81 | 81,5 |
-| + euro | 74,5 | 84,1 | - |  |  |
-| + euro | 105,4 | 110,7 | - |  |  |
-| + euro | 131,5 | 136,2 | 127 | 135 | 134 |
+| euro | 74,5 | 84,1 | - |  |  |
+| euro | 105,4 | 110,7 | - |  |  |
+| euro | 131,5 | 136,2 | 127 | 135 | 134 |
 | euro | 176,3 | 172 | - |  |  |
-| + euro | 171,5 | 156,9 | 160 | 160 | 160 |
-| + euro | 217,9 | 237,8 | 209 | 238 | 238 |
+| euro | 171,5 | 156,9 | 160 | 160 | 160 |
+| euro | 217,9 | 237,8 | 209 | 238 | 238 |
 <!-- /tableau -->
 
 2013 Cible

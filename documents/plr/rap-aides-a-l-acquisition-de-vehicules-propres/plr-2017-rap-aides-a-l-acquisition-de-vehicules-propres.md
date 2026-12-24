@@ -343,13 +343,13 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | itre 3 – Dépenses de fonctionnement | 863 524 |  | 7 975 564 | 863 524 |  | 1 246 863 |
-| + épenses de fonctionnement autres que celles e personnel | 863 524 |  | 7 975 564 | 863 524 |  | 1 246 863 |
-| + itre 6 – Dépenses d’intervention | 206 584 674 | 320 000 000 | 257 626 435 | 206 584 674 | 320 000 000 | 257 626 435 |
-| + ransferts aux ménages | 206 584 674 | 320 000 000 | 257 626 435 | 206 584 674 | 320 000 000 | 257 626 435 |
+| épenses de fonctionnement autres que celles e personnel | 863 524 |  | 7 975 564 | 863 524 |  | 1 246 863 |
+| itre 6 – Dépenses d’intervention | 206 584 674 | 320 000 000 | 257 626 435 | 206 584 674 | 320 000 000 | 257 626 435 |
+| ransferts aux ménages | 206 584 674 | 320 000 000 | 257 626 435 | 206 584 674 | 320 000 000 | 257 626 435 |
 | Total hors FDC et ADP |  | 320 000 000 |  |  | 320 000 000 |  |
 | Ouvertures et annulations : titre 2 (*) |  |  |  |  |  |  |
 | Ouvertures et annulations : autres titres (*) |  | -9 000 000 |  |  | -9 000 000 |  |
-| + otal (*) | 207 448 198 | 311 000 000 | 265 601 999 | 207 448 198 | 311 000 000 | 258 873 298 |
+| otal (*) | 207 448 198 | 311 000 000 | 265 601 999 | 207 448 198 | 311 000 000 | 258 873 298 |
 <!-- /tableau -->
 
 (*) y.c. FDC et ADP

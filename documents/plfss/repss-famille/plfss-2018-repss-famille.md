@@ -1040,12 +1040,12 @@ Concernant l’accueil individuel, on peut évaluer à 312 400 le nombre d’ass
 <!-- tableau id=p030-t348 pages=30 -->
 | Assistants maternels | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nombre d’assistants maternels en exercice auprès de | 311 400 |  |  |  |  |  |
-| + particuliers employeurs |  | 319 400 | 325 500 | 326 800 | 321 000 | 312 400 |
+| Nombre d’assistants maternels en exercice auprès de particuliers employeurs | 311 400 |  |  |  |  |  |
+| + |  | 319 400 | 325 500 | 326 800 | 321 000 | 312 400 |
 | Nombre moyen de places potentielles pour des enfants de moins de 6 ans par assistant maternel agréé en exercice auprès de particuliers employeurs | 2,9 | 2,9 | 3,0 | 3,0 | 3,1 | 3,1 |
 | Nombre de places potentielles auprès d'assistants maternels en exercice auprès de particuliers employeurs pour des enfants de moins de 6 ans dont places potentielles pour des enfants de moins de 3 ans* | 903 200 723 400 | 939 400 765 800 | 975 000 780 900 | 996 300 800 700 | 990 900 803 300 | 979 300 795 600 |
-| Capacité théorique d'accueil pour 100 enfants de moins de 3 | 29,3 |  |  |  |  |  |
-| + ans (en %) |  | 31,1 | 31,8 | 32,9 | 33,1 | 33,1 |
+| Capacité théorique d'accueil pour 100 enfants de moins de 3 ans (en %) | 29,3 |  |  |  |  |  |
+| + |  | 31,1 | 31,8 | 32,9 | 33,1 | 33,1 |
 <!-- /tableau -->
 
 Sources : DREES (enquête PMI, ACOSS (CNTPAJE), CNAF et MENESR-DEPP INSEE. Champ : France métropolitaine , DOM (Hors Mayotte), COM Saint Martin et Saint Barthélémy * La répartition entre places potentielles pour les enfants de moins de 3 ans et places potentielles pour les autres enfants auprès des assistants maternels est estimée à partir des montants de cotisations sociales connues par la CNAF (voir encadré méthodologique).
@@ -2061,16 +2061,16 @@ Résultats : les niveaux de vie après impôt sur le revenu, prestations familia
 | Couples |  |  |  |  |  |  |  |  |  |  | Réduction des écarts de niveau de vie |
 | sans enfant | 100 | -4,2% |  | 0,0% | -1,5% | 94 | 0,0% | 0,5% |  | 95 |  |
 | + | 27 062 |  |  |  |  | 25 535 |  |  |  | 25 662 |  |
-| + avec 1 enfant | 86 | -3,7% |  | 2,3% | -1,3% | 83 | 4,8% | 0,5% |  | 88 |  |
+| avec 1 enfant | 86 | -3,7% |  | 2,3% | -1,3% | 83 | 4,8% | 0,5% |  | 88 |  |
 | + | 23 180 |  |  |  |  | 22 520 |  |  |  | 23 701 |  |
 | avec 2 enfants | 77 | -4,3% |  | 3,8% | -1,3% | 76 | 7,2% | 0,3% |  | 82 |  |
 | + | 20 915 |  |  |  |  | 20 522 |  |  |  | 22 083 |  |
-| + avec 3 enfants ou + | 53 | -2,6% |  | 3,0% | -1,1% | 53 | 21,6% | 1,7% |  | 66 |  |
+| avec 3 enfants ou + | 53 | -2,6% |  | 3,0% | -1,1% | 53 | 21,6% | 1,7% |  | 66 |  |
 | + | 14 460 |  |  |  |  | 14 349 |  |  |  | 17 745 |  |
 | Célibataires |  |  |  |  |  |  |  |  |  |  |  |
 | sans enfant | 71 | -2,9% |  | 0,3% | -2,3% | 68 | 0,0% | 2,5% |  | 70 |  |
 | + | 19 279 |  |  |  |  | 18 348 |  |  |  | 18 801 |  |
-| + avec 1 enfant | 49 | -1,4% |  | 1,4% | -2,4% | 48 | 6,2% | 12,7% |  | 57 |  |
+| avec 1 enfant | 49 | -1,4% |  | 1,4% | -2,4% | 48 | 6,2% | 12,7% |  | 57 |  |
 | + | 13 294 |  |  |  |  | 12 975 |  |  |  | 15 539 |  |
 | avec 2 enfants ou + | 31 | -0,5% |  | 0,8% | -1,6% | 30 | 35,0% | 22,8% |  | 50 |  |
 | + | 8 332 |  |  |  |  | 8 221 |  |  |  | 13 626 |  |

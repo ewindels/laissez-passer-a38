@@ -236,13 +236,13 @@ Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les comp�
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 140) | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : “maîtrise de la langue française“ – total | % | 76,9 (±3,2) | 78,6 (±1,8) | 80 | so | so | 82 |
-| + compétence 1 : “maîtrise de la langue française” – en ECLAIR | % | 59,6 (± 4) | 62,5 (±3,9) | 64 | so | so | 66 |
-| + compétence 1 : “maîtrise de la langue française” – en RRS | % | 68,7 (± 2,7) | 69,8 (±2,8) | 71 | so | so | 72 |
-| + compétence 1 : “maîtrise de la langue française” – hors EP | % | 79,1 (± 3,7) | 81,8 (±2,1) | 82 | so | so | 85 |
+| compétence 1 : “maîtrise de la langue française” – en ECLAIR | % | 59,6 (± 4) | 62,5 (±3,9) | 64 | so | so | 66 |
+| compétence 1 : “maîtrise de la langue française” – en RRS | % | 68,7 (± 2,7) | 69,8 (±2,8) | 71 | so | so | 72 |
+| compétence 1 : “maîtrise de la langue française” – hors EP | % | 79,1 (± 3,7) | 81,8 (±2,1) | 82 | so | so | 85 |
 | compétence 3 : “principaux éléments de mathématiques et culture scientifique et technologique” – total | % | 67,7 (± 3,6) | 69,6 (±2,2) | 71 | so | so | 76 |
-| + compétence 3 : “principaux éléments de mathématiques et culture scientifique et technologique” – en ECLAIR | % | 45,3 (± 3,1) | 47,3 (±3,8) | 49 | so | so | 52 |
-| + compétence 3 : “principaux éléments de mathématiques et culture scientifique et technologique” – en RRS | % | 51,3 (± 3,1) | 56,5 (±3,5) | 53 | so | so | 55 |
-| + compétence 3 : “principaux éléments de mathématiques et culture scientifique et technologique” – hors EP | % | 71,3 (± 4,3) | 74,2 (±2,7) | 75 | so | so | 81 |
+| compétence 3 : “principaux éléments de mathématiques et culture scientifique et technologique” – en ECLAIR | % | 45,3 (± 3,1) | 47,3 (±3,8) | 49 | so | so | 52 |
+| compétence 3 : “principaux éléments de mathématiques et culture scientifique et technologique” – en RRS | % | 51,3 (± 3,1) | 56,5 (±3,5) | 53 | so | so | 55 |
+| compétence 3 : “principaux éléments de mathématiques et culture scientifique et technologique” – hors EP | % | 71,3 (± 4,3) | 74,2 (±2,7) | 75 | so | so | 81 |
 <!-- /tableau -->
 
 La maîtrise des connaissances et compétences du socle commun à l’issue de l’école est un objectif majeur, dont le degré d’atteinte est mesuré lors d’une évaluation conduite tous les 3 ans. L’indicateur rend compte de l’évolution la performance des élèves et permet de la comparer hors et en éducation prioritaire. Cet indicateur, qui contribue à évaluer le niveau d’équité du système éducatif, sera renseigné au RAP 2015, comme annoncé au RAP 2013.
@@ -5281,12 +5281,12 @@ Il s’agit de moyennes dont le niveau et l’évolution doivent être interpré
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.2.1 - Actes de violences graves |  |  |  |  |  |  |  |
 | a) au collège (pour 1 000 élèves) | ‰ | 15 | 15,3 | 13 | 14,5 | 13,6 | 12 |
-| + b) au LEGT (pour 1 000 élèves) | ‰ | 5,5 | 5,6 | 4,5 | 5,3 | 4,5 | 4 |
-| + c) au LP (pour 1 000 élèves) | ‰ | 19,6 | 24 | 17,5 | 22 | 25,3 | 16,5 |
+| b) au LEGT (pour 1 000 élèves) | ‰ | 5,5 | 5,6 | 4,5 | 5,3 | 4,5 | 4 |
+| c) au LP (pour 1 000 élèves) | ‰ | 19,6 | 24 | 17,5 | 22 | 25,3 | 16,5 |
 | 1.2.2 - Multi-victimations déclarées |  |  |  |  |  |  |  |
 | a) ensemble des collégiens | % | 6,3 | 6,9 | 5,8 | 6,9 | 6,9 | 5,3 |
-| + b) garçons | % | 8,1 | 8,2 | 7,5 | 8,2 | 8,2 | 7 |
-| + c) filles | % | 4,4 | 5,8 | 4 | 5,8 | 5,8 | 3,5 |
+| b) garçons | % | 8,1 | 8,2 | 7,5 | 8,2 | 8,2 | 7 |
+| c) filles | % | 4,4 | 5,8 | 4 | 5,8 | 5,8 | 3,5 |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -5429,12 +5429,12 @@ Les modalités de passation du bilan de santé diffèrent selon l’organisation
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 81,5 | 81,5 | 84 | 83 | 80,9 | 84 |
-| + b) élèves se déclarant handicapés | % | 63,7 | 63,7 | 70 | 67 | 58,8 | 70 |
+| b) élèves se déclarant handicapés | % | 63,7 | 63,7 | 70 | 67 | 58,8 | 70 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 15,3 | 15,3 | 16 | 16 | 12,8 | 16 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 15,3 | 15,3 | 12 | 13,5 | 22,6 | 12 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 31,3 | 31,3 | 28 | 30 | 27,2 | 28 |
-| + b) élèves se déclarant handicapés | % | 48,8 | 48,8 | 45 | 45 | 34,7 | 45 |
+| b) élèves se déclarant handicapés | % | 48,8 | 48,8 | 45 | 45 | 34,7 | 45 |
 <!-- /tableau -->
 
 Commentaires techniques

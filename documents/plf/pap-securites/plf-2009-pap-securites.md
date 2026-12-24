@@ -664,11 +664,11 @@ Cet indicateur stratégique reflète l'efficacité des actions menées en ce dom
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | évolution du nombre d’accidents | % | -2,06 | \+3,56 | -1 à -3 | -1 à -3 | -7 | en baisse |
-| + nombre d’accidents | Nombre | 59 216 | 61 323 | en baisse | en baisse | en baisse | en baisse |
-| + évolution du nombre de tués | % | -11,11 | \+ 0,77 | -2 à -5 | -2 à -5 | -5 | en baisse |
-| + nombre de tués | Nombre | 1 296 | 1 306 | en baisse | en baisse | en baisse | en baisse |
+| nombre d’accidents | Nombre | 59 216 | 61 323 | en baisse | en baisse | en baisse | en baisse |
+| évolution du nombre de tués | % | -11,11 | \+ 0,77 | -2 à -5 | -2 à -5 | -5 | en baisse |
+| nombre de tués | Nombre | 1 296 | 1 306 | en baisse | en baisse | en baisse | en baisse |
 | évolution du nombre de blessés | % | -2,76 | \+3,28 | -1 à -3 | -1 à -3 | -5 | en baisse |
-| + nombre de blessés | Nombre | 73 430 | 75 835 | en baisse | en baisse | en baisse | en baisse |
+| nombre de blessés | Nombre | 73 430 | 75 835 | en baisse | en baisse | en baisse | en baisse |
 <!-- /tableau -->
 
 Précisions méthodologiques : Le décompte des ATB (accidents/tués /blessés) est fourni par  les services d'ordre et collationné par l'observatoire national interministériel de sécurité routière (ONISR). Depuis le 1er janvier 2005, le décompte des personnes accidentés, tuées ou blessées, qui s’effectue à compter de la date de l’accident, est de 30 jours pour les personnes tuées et de 6 jours pour les personnes blessées. Source des données : Tout accident corporel de la circulation routière doit faire l'objet d'un BAAC (bulletin d'analyse d'accident corporel de circulation), rempli par le service de police compétent géographiquement. Les BAAC sont centralisés par les services de police et sont ensuite envoyés à l'ONISR pour de nouveaux contrôles s'ajoutant à ceux déjà intégrés aux logiciels de saisie utilisés par les services de police. Le fichier national des accidents corporels de la circulation routière est constitué et géré par l'ONISR. OBJECTIF n° 4 : Optimiser l’emploi des forces mobiles
@@ -986,10 +986,10 @@ Le programme comprend 146 180 ETPT, répartis dans sept catégories par métier 
 <!-- tableau id=p041-t441 pages=41 -->
 | OBJET | EMPLOIS EN ETPT | PROGRAMME BENEFICIAIRE |
 | --- | --- | --- |
-| Contribution à la mise en place des délégués du préfet dans les |  | 135 |
-| + quartiers sensibles | -29 |  |
-| Transfert d'un commissaire à la délégation nationale de lutte |  | 218 |
-| + contre la fraude | -1 |  |
+| Contribution à la mise en place des délégués du préfet dans les quartiers sensibles |  | 135 |
+| + | -29 |  |
+| Transfert d'un commissaire à la délégation nationale de lutte contre la fraude |  | 218 |
+| + | -1 |  |
 | Centre national des archives à Pierrefitte | -1 | 175 |
 | TOTAL | -31 |  |
 <!-- /tableau -->

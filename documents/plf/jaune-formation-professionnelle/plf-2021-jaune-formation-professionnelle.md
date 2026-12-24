@@ -725,17 +725,17 @@ En millions d'euros
 | --- | --- | --- | --- | --- |
 | Pour les jeunes de moins de 26 ans | 2 358 | 2 270 | 52,8 | -3,7 |
 | Dont : apprentissage | 1 550 | 1 585 | 36,9 | 2,3 |
-| + stages de formation | 808 | 685 | 15,9 | -15,3 |
+| stages de formation | 808 | 685 | 15,9 | -15,3 |
 | dont : coûts pédagogiques | 539 | 432 | 10,1 | -19,9 |
-| + rémunération des stagiaires | 269 | 253 | 5,9 | -5,9 |
+| rémunération des stagiaires | 269 | 253 | 5,9 | -5,9 |
 | Pour les personnes en recherche d'emploi de 26 ans et plus | 1 646 | 1 347 | 31,3 | -18,2 |
 | Dont : stages de formation | 1 487 | 1 187 | 27,6 | -20,2 |
 | dont : coûts pédagogiques | 992 | 749 | 17,4 | -24,6 |
-| + rémunération des stagiaires | 494 | 438 | 10,2 | -11,4 |
-| + formations sanitaires et sociales (hors formation initiale) | 159 | 160 | 3,7 | 0,4 |
+| rémunération des stagiaires | 494 | 438 | 10,2 | -11,4 |
+| formations sanitaires et sociales (hors formation initiale) | 159 | 160 | 3,7 | 0,4 |
 | Pour les actifs occupés du secteur privé | 380 | 369 | 8,6 | -2,9 |
 | Dont : stages de formation (y compris formations sanitaires et sociales) | 370 | 360 | 8,4 | -2,8 |
-| + formation des post-scolaires | 9 | 9 | 0,2 | -6,6 |
+| formation des post-scolaires | 9 | 9 | 0,2 | -6,6 |
 | Investissement | 181 | 189 | 4,4 | 4,2 |
 | Total des dépenses d'intervention des régions | 4 565 | 4 174 | 97,2 | -8,6 |
 | Dépenses de formation pour leurs propres agents | 109 | 122 | 2,8 | 12,3 |
@@ -773,15 +773,14 @@ Tableau 4. Dépense de l’État par public bénéficiaire
 |  | Ecoles de la 2ème chance, Epide, contrats de professionnalisation | 74 | 76 | 1,2 | 2,5 |
 |  | Pour les actifs occupés du secteur privé | 865 | 799 | 12,6 | -7,6 |
 |  | Dont : formation continue dans l'enseignement supérieur | 707 | 657 | 10,3 | -7,1 |
-| + | subventions aux organismes de formation professionnelle des adultes (Cnam, Greta, Centre Inffo, Afpa…) | 67 | 63 | 1,0 | -5,4 |
-|  | politique contractuelle (Edec, GPEC), Fonds national de |  |  |  |  |
-| + | l'Emploi (conventions de formation) et crédits d'impôt pour la formation du chef d’entreprise | 87 | 75 | 1,2 | -13,4 |
+|  | subventions aux organismes de formation professionnelle des adultes (Cnam, Greta, Centre Inffo, Afpa…) | 67 | 63 | 1,0 | -5,4 |
+|  | politique contractuelle (Edec, GPEC), Fonds national de l'Emploi (conventions de formation) et crédits d'impôt pour la formation du chef d’entreprise | 87 | 75 | 1,2 | -13,4 |
 |  | Certification et validation des acquis de l'expérience (VAE) | 4 | 4 | 0,1 | 0,2 |
 |  | Pour les personnes en recherche d'emploi | 478 | 577 | 9,1 | 20,7 |
 |  | Dont : subventions à l’Afpa et autres organismes de formation professionnelle des adultes | 192 | 290 | 4,6 | 51,3 |
-| + | autres professionnalisation des adultes) dépenses de fonctionnement (VAE, | 53 | 65 | 1,0 | 22,5 |
-| + | contribution à la rémunération des stagiaires indemnisés au titre du régime d'assurance chômage (R2F) * rémunération des stagiaires de la formation professionnelle | 180 | 168 | 2,6 | -6,7 |
-| + | non indemnisés par l'assurance chômage | 53 | 54 | 0,9 | 1,3 |
+|  | autres professionnalisation des adultes) dépenses de fonctionnement (VAE, contribution à la rémunération des stagiaires indemnisés au titre du régime d'assurance chômage (R2F) * rémunération des stagiaires de la formation professionnelle | 53 | 65 | 1,0 | 22,5 |
+| + |  | 180 | 168 | 2,6 | -6,7 |
+|  | non indemnisés par l'assurance chômage | 53 | 54 | 0,9 | 1,3 |
 | Investissement |  | 10 | 11 | 0,2 | 6,8 |
 |  | Total des dépenses d'intervention de l'État | 3 726 | 3 795 | 59,6 | 1,9 |
 |  | Dépenses de formation pour ses propres agents | 2 427 | 2 570 | 40,4 | 5,9 |
@@ -2194,23 +2193,23 @@ En %
 | Agriculture, sylviculture, pêche | 3,5 | 3,2 | 6,5 |
 | Industrie | 21,4 | 20,5 | 12,0 |
 | Dont : industries extractives, énergie, eau, gestion des déchets et dépollution | 1,4 | 1,5 | 24,5 |
-| + fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,0 | 9,0 | 5,4 |
-| + fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,8 | 2,0 | 28,4 |
-| + fabrication de matériels de transport | 2,0 | 1,8 | 5,1 |
+| fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,0 | 9,0 | 5,4 |
+| fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,8 | 2,0 | 28,4 |
+| fabrication de matériels de transport | 2,0 | 1,8 | 5,1 |
 | métallurgie & fabrication des pièces métalliques sauf machines | 1,7 | 1,7 | 15,2 |
-| + fabrication d'autres produits industriels | 4,4 | 4,5 | 18,0 |
+| fabrication d'autres produits industriels | 4,4 | 4,5 | 18,0 |
 | Construction | 16,2 | 15,7 | 13,3 |
 | Tertiaire | 58,9 | 60,6 | 20,3 |
 | Dont : commerce, réparation d'automobiles et de motocycles | 20,7 | 20,5 | 16,0 |
-| + transport et entreposage | 3,3 | 3,1 | 12,0 |
-| + hébergement et restauration | 9,9 | 9,3 | 9,8 |
-| + information et communication | 2,7 | 3,1 | 37,1 |
+| transport et entreposage | 3,3 | 3,1 | 12,0 |
+| hébergement et restauration | 9,9 | 9,3 | 9,8 |
+| information et communication | 2,7 | 3,1 | 37,1 |
 | activités financières et d'assurance | 3,1 | 3,4 | 29,4 |
-| + activités immobilières | 0,7 | 1,0 | 65,6 |
-| + soutien aux entreprises | 9,1 | 10,4 | 33,9 |
-| + enseignement, santé humaine et action sociale, admin. publique | 2,0 | 2,5 | 42,3 |
+| activités immobilières | 0,7 | 1,0 | 65,6 |
+| soutien aux entreprises | 9,1 | 10,4 | 33,9 |
+| enseignement, santé humaine et action sociale, admin. publique | 2,0 | 2,5 | 42,3 |
 | coiffure, soins de beauté | 5,3 | 4,8 | 5,6 |
-| + autres activités de services | 2,2 | 2,4 | 31,9 |
+| autres activités de services | 2,2 | 2,4 | 31,9 |
 | Total | 100,0 | 100,0 |  |
 | Taille de l'entreprise |  |  |  |
 | › De 0 à 4 salariés | 34,2 | 32,1 | 9,7 |

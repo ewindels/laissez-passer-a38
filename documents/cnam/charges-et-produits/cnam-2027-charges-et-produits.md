@@ -4770,23 +4770,23 @@ Tableau 32 : Densités de professionnels de santé libéraux et hospitaliers pou
 | Spécialité | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | O i i i | Libéraux 93,1 |  | 94,5 | 34,8 | 104,1 | 11,5 | 81,2 |
-| + mnpratcens | Hospitaliers 42,3 |  | 34,9 | 50,3 | 29,9 | 24,6 | 24,3 |
+| mnpratcens | Hospitaliers 42,3 |  | 34,9 | 50,3 | 29,9 | 24,6 | 24,3 |
 | Médecins é i li | Libéraux 74,8 |  | 53,5 | 23,4 | 70,3 | 1,5 | 84,1 |
-| + sp ca stes libéraux | Hospitaliers 89,1 |  | 106,9 | 108,1 | 106,8 | 29,5 | 80,3 |
+| sp ca stes libéraux | Hospitaliers 89,1 |  | 106,9 | 108,1 | 106,8 | 29,5 | 80,3 |
 | S f | Libérales 80,0 |  | 107,4 | 66,3 | 81,2 | 41,5 | 57,2 |
-| + ages- emmes | Hospitalières | 137,5 | 121,4 | 161,4 | 136,1 | 105,3 | 93,6 |
+| ages- emmes | Hospitalières | 137,5 | 121,4 | 161,4 | 136,1 | 105,3 | 93,6 |
 | D i | Libéraux 78,4 |  | 65,8 | 22,4 | 68,1 | 3,5 | 58,3 |
-| + entstes | Hospitaliers 0,3 |  | 1,1 | 1,4 | 0,5 | 2,1 | 0,8 |
+| entstes | Hospitaliers 0,3 |  | 1,1 | 1,4 | 0,5 | 2,1 | 0,8 |
 | I fi i | Libéraux 306,9 |  | 287,3 | 112,9 | 205,8 | 43,2 | 141,2 |
 | n rmers | Hospitaliers NC |  | NC | NC | NC | NC | NC |
-| Masseurs- | Libéraux 221,6 Hospitaliers 19,5 (2024) |  | 223,5 | 35,5 | 193,9 | 18,6 | 121,2 |
-| + kinésithérapeutes |  |  | 27,6 | 8,4 | 29,8 | 2,5 | 18,3 |
+| Masseurs-kinésithérapeutes | Libéraux 221,6 Hospitaliers 19,5 (2024) |  | 223,5 | 35,5 | 193,9 | 18,6 | 121,2 |
+| + |  |  | 27,6 | 8,4 | 29,8 | 2,5 | 18,3 |
 | O h h i | Libéraux 31,4 |  | 30,7 | 6,7 | 52,3 | 0,0 | 32,4 |
-| + rt op onstes | Hospitaliers 2,7 (2024) |  | 2,9 | 1,3 | 3,0 | 1,0 | 2,5 |
+| rt op onstes | Hospitaliers 2,7 (2024) |  | 2,9 | 1,3 | 3,0 | 1,0 | 2,5 |
 | P d l | Libéraux 17,0 |  | 17,8 | 4,7 | 9,1 | 0,6 | 20,1 |
-| + o oogues | Hospitaliers 0,0 0,6 0,3 0,1 |  |  |  |  | NC | 0,1 |
+| o oogues | Hospitaliers 0,0 0,6 0,3 0,1 |  |  |  |  | NC | 0,1 |
 | Ortho tistes | Libéraux 3,4 |  | 3,1 | 1,3 | 10,9 | 0,6 | 5,0 |
-| + p | Hospitaliers 0,3 (2024) |  | 0,9 | 1,0 | 0,5 | 0,0 | 1,1 |
+| p | Hospitaliers 0,3 (2024) |  | 0,9 | 1,0 | 0,5 | 0,0 | 1,1 |
 <!-- /tableau -->
 
 Champ : Densités de libéraux : professionnels en exercice libéral intégral ou mixte. La densité pour 100 000 habitants est calculée en rapportant le nombre de professionnels au 31 décembre de l’année N à la population au 1er janvier de l’année N + 1 estimée par l’Institut national de la statistique et des études économiques (Insee). Les densités sont exprimées pour 100 000 habitants à l’exception des sage-femmes pour qui la densité est exprimée pour 100 000 femmes de 15 à 49 ans. Densités hospitalières : professionnels salariés hospitaliers exclusifs d’après les données du répertoire partagé des professionnels de santé (RPPS). Densités pour 100 000 habitants calculées en rapportant le nombre de professionnels au 1er janvier de l’année N à la population au 1er janvier de l’année N estimée par l’Insee. Source : Densités libérales : Cnam (SNDS) ; densités hospitalières : Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) ; population : estimations de l’Insee.

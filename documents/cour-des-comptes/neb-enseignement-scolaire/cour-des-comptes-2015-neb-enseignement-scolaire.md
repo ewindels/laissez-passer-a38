@@ -340,9 +340,9 @@ Tableau n° 2 :  Exécution budgétaire en AE/CP
 |  | Programmes | Autorisations d'engagement › LFI | Autorisations d'engagement › Crédits disponibles (a) | (AE) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 19 829,26 | 19 892,54 | 19 875,20 |
-| + n°141 | 2nd degré public | 30 975,30 | 30 917,32 | 30 913,07 |
-| + n°230 | Vie de l'élève | 4 807,41 | 4 788,60 | 4 763,23 |
-| + n°139 | Enseignement privé | 7 174,42 | 7 174,42 | 7 165,99 |
+| n°141 | 2nd degré public | 30 975,30 | 30 917,32 | 30 913,07 |
+| n°230 | Vie de l'élève | 4 807,41 | 4 788,60 | 4 763,23 |
+| n°139 | Enseignement privé | 7 174,42 | 7 174,42 | 7 165,99 |
 | n°214 | Soutien | 2 159,91 | 2 371,48 | 2 299,58 |
 | S/total ministère de l'éducation nationale |  | 64 946,30 | 65 144,36 | 65 017,08 |
 | n°143 | Enseignement agricole | 1 377,32 | 1 369,68 | 1 357,12 |
@@ -352,9 +352,9 @@ Tableau n° 2 :  Exécution budgétaire en AE/CP
 |  |  | Crédits de paiement (CP) en M€ |  |  |
 |  | Programmes | LFI | Crédits disponibles (a) | Crédits consommés (b) |
 | n°140 | 1er degré public | 19 829,26 | 19 892,65 | 19 874,90 |
-| + n°141 | 2nd degré public | 30 975,30 | 30 917,32 | 30 912,88 |
-| + n°230 | Vie de l'élève | 4 855,00 | 4 836,19 | 4 810,62 |
-| + n°139 | Enseignement privé | 7 174,42 | 7 174,42 | 7 166,03 |
+| n°141 | 2nd degré public | 30 975,30 | 30 917,32 | 30 912,88 |
+| n°230 | Vie de l'élève | 4 855,00 | 4 836,19 | 4 810,62 |
+| n°139 | Enseignement privé | 7 174,42 | 7 174,42 | 7 166,03 |
 | n°214 | Soutien | 2 192,32 | 2 324,85 | 2 273,16 |
 | S/total ministère de l'éducation nationale |  | 65 026,30 | 65 145,43 | 65 037,59 |
 | n°143 | Enseignement agricole | 1 377,32 | 1 369,00 | 1 357,70 |
@@ -525,22 +525,22 @@ Tableau n° 4 : Mouvements sur la réserve initiale des crédits (en M€)
 |  | AE › Programme | Crédits | Titre 2 › Mise en réserve | Titre 2 › Levée de la réserve | Annulation de crédits | Crédits | Autres titres › Mise en réserve | Autres titres › Levée de la réserve | Autres titres › Annulation de crédits | Crédits à reporter |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 19 790,6 | 99,0 | 83,8 | 15,2 | 38,7 | 3,1 | 3,1 |  |  |
-| + n°141 | 2nd degré public | 30 863,5 | 154,3 | 132,9 | 21,4 | 111,8 | 8,9 | 8,9 |  |  |
-| + n°230 | Vie de l'élève | 1 979,7 | 9,9 | 7,3 | 2,6 | 2 827,7 | 94,9 | 89,9 | 5,0 |  |
-| + n°139 | Enseignement privé | 6 426,3 | 32,1 | 32,1 | 0,0 | 748,1 | 12,8 | 12,8 |  |  |
+| n°141 | 2nd degré public | 30 863,5 | 154,3 | 132,9 | 21,4 | 111,8 | 8,9 | 8,9 |  |  |
+| n°230 | Vie de l'élève | 1 979,7 | 9,9 | 7,3 | 2,6 | 2 827,7 | 94,9 | 89,9 | 5,0 |  |
+| n°139 | Enseignement privé | 6 426,3 | 32,1 | 32,1 | 0,0 | 748,1 | 12,8 | 12,8 |  |  |
 | n°214 | Soutien | 1 457,7 | 7,3 | 5,2 | 2,1 | 702,2 | 47,7 | 40,0 |  | 7,7 |
 | Ministère de l'éducation nationale |  | 60 517,7 | 302,6 | 261,3 | 41,3 | 4 428,6 | 167,4 | 154,7 | 5,0 | 7,7 |
-| + n°143 | Enseignement technique agricole | 898,2 | 4,5 |  | 4,5 | 479,2 | 36,0 | 36,0 |  |  |
+| n°143 | Enseignement technique agricole | 898,2 | 4,5 |  | 4,5 | 479,2 | 36,0 | 36,0 |  |  |
 | Total mission |  | 61 415,8 | 307,1 | 261,3 | 45,7 | 4 907,8 | 203,4 | 190,7 | 5,0 | 7,7 |
 |  | CP |  | Titre 2 |  |  |  | Autres titres |  |  |  |
 |  | Programme | Crédits | Mise en réserve | Levée de la réserve | Annulation de crédits | Crédits | Mise en réserve | Levée de la réserve | Annulation de crédits | Crédits à reporter |
 | n°140 | 1er degré public | 19 790,6 | 99,0 | 83,8 | 15,2 | 38,7 | 3,1 | 3,1 |  |  |
-| + n°141 | 2nd degré public | 30 863,5 | 154,3 | 132,9 | 21,4 | 111,8 | 8,9 | 8,9 |  |  |
-| + n°230 | Vie de l'élève | 1 979,7 | 9,9 | 7,3 | 2,6 | 2 875,3 | 98,7 | 93,7 | 5,0 |  |
-| + n°139 | Enseignement privé | 6 426,3 | 32,1 | 32,1 | 0,0 | 748,1 | 12,8 | 12,8 |  |  |
+| n°141 | 2nd degré public | 30 863,5 | 154,3 | 132,9 | 21,4 | 111,8 | 8,9 | 8,9 |  |  |
+| n°230 | Vie de l'élève | 1 979,7 | 9,9 | 7,3 | 2,6 | 2 875,3 | 98,7 | 93,7 | 5,0 |  |
+| n°139 | Enseignement privé | 6 426,3 | 32,1 | 32,1 | 0,0 | 748,1 | 12,8 | 12,8 |  |  |
 | n°214 | Soutien | 1 457,7 | 7,3 | 5,2 | 2,1 | 734,6 | 50,3 | 25,3 | 5,0 | 20,0 |
 | Ministère de l'éducation nationale |  | 60 517,7 | 302,6 | 261,3 | 41,3 | 4 508,6 | 173,8 | 143,8 | 10,0 | 20,0 |
-| + n°143 | Enseignement technique agricole | 898,2 | 4,5 |  | 4,5 | 479,2 | 36,0 | 36,0 |  |  |
+| n°143 | Enseignement technique agricole | 898,2 | 4,5 |  | 4,5 | 479,2 | 36,0 | 36,0 |  |  |
 | Total mission |  | 61 415,8 | 307,1 | 261,3 | 45,7 | 4 987,8 | 209,8 | 179,8 | 10,0 | 20,0 |
 <!-- /tableau -->
 
@@ -1018,11 +1018,11 @@ masse salariale au MENESR
 | --- | --- |
 | Socle exécution 2014 (périmètre 2015), en M€ | 41 327,5 |
 | GVT négatif (effet noria) | -364,7 |
-| + schéma d’emploi | 213,9 |
-| + mesures générales | 106,6 |
-| + mesures catégorielles | 74,9 |
+| schéma d’emploi | 213,9 |
+| mesures générales | 106,6 |
+| mesures catégorielles | 74,9 |
 | GVT positif (mesures individuelles) | 654,8 |
-| + mesures diverses | -95,1 |
+| mesures diverses | -95,1 |
 | Exécution 2015 | 41 918,0 |
 <!-- /tableau -->
 

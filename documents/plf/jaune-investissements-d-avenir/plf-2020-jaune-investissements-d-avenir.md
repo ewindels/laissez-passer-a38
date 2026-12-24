@@ -887,9 +887,9 @@ Le tableau ci-dessous s’efforce d’indiquer la part des crédits issus des PI
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soutien enseignement recherche | 3 | Programmes prioritaires de recherche | ANR | 400,0 | 26,9 | 26,9 | 4,2 | 4,2 |
 | Valorisation de la recherche | 1 | Fonds national de valorisation (SATT et CVT) | ANR | 914,0 | 909,6 | 241,0 | 580,5 | 151,2 |
-| + | 1 | Instituts pour la Transition Energétique | ANR | 871,0 | 871,0 | 871,0 | 232,3 | 232,3 |
-| + | 1 | Réacteur de 4ème génération (ASTRID) | CEA | 626,6 | 626,6 | 626,6 | 566,5 | 566,5 |
-| + | 1 | Réacteur Jules Horowitz (RJH) | CEA | 248,4 | 248,4 | 248,4 | 248,4 | 248,4 |
+|  | 1 | Instituts pour la Transition Energétique | ANR | 871,0 | 871,0 | 871,0 | 232,3 | 232,3 |
+|  | 1 | Réacteur de 4ème génération (ASTRID) | CEA | 626,6 | 626,6 | 626,6 | 566,5 | 566,5 |
+|  | 1 | Réacteur Jules Horowitz (RJH) | CEA | 248,4 | 248,4 | 248,4 | 248,4 | 248,4 |
 |  | 1 | Recherche en matière de sûreté nucléaire | ANR | 68,0 | 67,7 | 67,7 | 53,4 | 53,4 |
 |  | 1 | Santé et biotechnologies | ANR | 1 540,0 | 1 451,3 | 62,0 | 644,5 | 25,3 |
 |  | 1 | Traitement et stockage des déchets | ANDRA | 75,0 | 63,1 | 63,1 | 27,4 | 27,4 |
@@ -901,9 +901,9 @@ Le tableau ci-dessous s’efforce d’indiquer la part des crédits issus des PI
 |  | 3 | Démonstrateurs et territoire d'innovation de grande ambition - TIGA | CDC | 500,0 | 9,9 | 9,9 | 4,8 | 4,8 |
 |  | 1 & 2 | Démonstrateurs (y compris Economie circulaire et Systèmes électriques intelligents) | ADEME | 1 727,2 | 1 493,6 | 1 493,6 | 583,8 | 583,8 |
 | Modernisation des entreprises | 1 | Concours mondial de l'innovation - CMI (Aides d'Etat) | BPI | 129,5 | 126,4 | 31,9 | 99,1 | 21,2 |
-| + | 1 | Etats généraux de l'industrie : Prêts verts PIA1 | BPI | 380,0 | 380,0 | 380,0 | 375,8 | 375,8 |
-| + | 1 | Fonds Ecotechnologies | ADEME | 225,0 | 225,0 | 225,0 | 121,6 | 121,6 |
-| + | 1 | Rénovation thermique des logements | ANAH | 686,8 | 651,2 | 651,2 | 558,2 | 558,2 |
+|  | 1 | Etats généraux de l'industrie : Prêts verts PIA1 | BPI | 380,0 | 380,0 | 380,0 | 375,8 | 375,8 |
+|  | 1 | Fonds Ecotechnologies | ADEME | 225,0 | 225,0 | 225,0 | 121,6 | 121,6 |
+|  | 1 | Rénovation thermique des logements | ANAH | 686,8 | 651,2 | 651,2 | 558,2 | 558,2 |
 |  | 1 | Rénovation thermique des logements-prime exceptionnelle | ASP | 37,0 | 37,0 | 37,0 | 37,0 | 37,0 |
 |  | 2 | Innovation de rupture PSIM 2 | BPI | 150,0 | 150,0 | 4,0 | 52,7 | 2,0 |
 |  | 2 | Partenariats régionaux d'innovation (PRI) et Fonds d'innovation sociale (FISO) | BPI | 55,0 | 50,9 | 7,5 | 44,5 | 6,5 |
@@ -3802,14 +3802,14 @@ Mission « Recherche et enseignement supérieur »
 | IHU | ANR | 850 | 850 | 870 | 870 | 870 | 870 | 870 | 870 | 870 | 870 |
 | Opération Campus | ANR | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 | 1 300 |
 | Opération du plateau de Saclay Programme 326 "Projets thématiques d'excellence | ANR | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 |
-| + | total (M€) | 3 050 | 3 050 | 2 893 | 2 893 | 2 906 | 2 906 | 2 906 | 2 906 | 2 906 | 2 906 |
+|  | total (M€) | 3 050 | 3 050 | 2 893 | 2 893 | 2 906 | 2 906 | 2 906 | 2 906 | 2 906 | 2 906 |
 | Santé et biotechnologie | ANR | 1 550 | 1 550 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 | 1 540 |
 | Equipements d'excellence | ANR | 1 000 | 1 000 | 853 | 853 | 866 | 866 | 866 | 866 | 866 | 866 |
 | Espace Programme 325 "Instituts d'excellence en matière d'énergies décarbonées | CNES total (M€) | 500 1 000 | 500 1 000 | 500 1 000 | 500 1 000 | 500 889 | 500 889 | 500 889 | 500 889 | 500 871 | 500 871 |
 | Instituts d'excellence (ITE) | ANR | 1 000 | 1 000 | 1 000 | 1 000 | 889 | 889 | 889 | 889 | 871 | 871 |
 | Programme 328 "Recherche dans le domaine de l'aéronautique" | total (M€) | 1 500 | 1 500 | 1 500 | 1 500 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 |
 | Démonstrateurs technologiques et aéronefs du futur Programme 329 "Nucléaire de demain" | ONERA | 1 500 | 1 500 | 1 500 | 1 500 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 |
-| + | total (M€) | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 018 | 1 018 |
+|  | total (M€) | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 000 | 1 018 | 1 018 |
 | Réacteur de 4ème génération - ASTRID | CEA | 652 | 652 | 627 | 627 | 627 | 627 | 627 | 627 | 627 | 627 |
 | Réacteur Jules Horow itz | CEA | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 | 248 |
 | Recherche en matière de traitement et de stockage des déchets | ANDRA | 100 | 100 | 75 | 75 | 75 | 75 | 75 | 75 | 75 | 75 |
@@ -3858,10 +3858,10 @@ Mission « Travail et Emploi »
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 330 "Investissement dans la formation en alternance" | total (M€) | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 |
-| + "Modernisation de l’appareil de formation en alternance" et "Création ou consolidation de solution d’hébergements" | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 |
+| "Modernisation de l’appareil de formation en alternance" et "Création ou consolidation de solution d’hébergements" | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 |
 | PIA 2 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | LFI 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | Programme 412 "Formation et mutations économiques" | total (M€) | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 |
-| + "Partenariats territoriaux pour l’emploi et la formation " | CDC | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 |
+| "Partenariats territoriaux pour l’emploi et la formation " | CDC | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 |
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 566 | 556 | 556 | 556 |
 <!-- /tableau -->
 

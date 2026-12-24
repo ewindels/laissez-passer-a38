@@ -4951,13 +4951,13 @@ Précisions méthodologiques : comparaison entre l’évolution des deux niveaux
 |  | unités | 2005 › réalisation | 2007 › prévision | 2008 › cible |
 | --- | --- | --- | --- | --- |
 | dépense assurance maladie RG – écart moyenne d’ensemble | % | 35 | 32 | 30 |
-| + dépense d’assurance maladie RG – écart hommes | % | 39 |  |  |
-| + dépense d’assurance maladie RG – écart femmes | % | 31 |  |  |
-| + dépense d’assurance maladie RG – écart hommes 1 an | % | 15 |  |  |
+| dépense d’assurance maladie RG – écart hommes | % | 39 |  |  |
+| dépense d’assurance maladie RG – écart femmes | % | 31 |  |  |
+| dépense d’assurance maladie RG – écart hommes 1 an | % | 15 |  |  |
 | dépense d’assurance maladie RG – écart femmes 1 an | % | 16 |  |  |
-| + dépense d’assurance maladie RG – écart hommes 20 ans | % | 118 |  |  |
-| + dépense d’assurance maladie RG – écart femmes 20 ans | % | 64 |  |  |
-| + dépense d’assurance maladie RG – écart hommes 60 ans | % | 31 |  |  |
+| dépense d’assurance maladie RG – écart hommes 20 ans | % | 118 |  |  |
+| dépense d’assurance maladie RG – écart femmes 20 ans | % | 64 |  |  |
+| dépense d’assurance maladie RG – écart hommes 60 ans | % | 31 |  |  |
 | dépense d’assurance maladie RG – écart femmes 60 ans | % | 28 |  |  |
 <!-- /tableau -->
 

@@ -7526,12 +7526,12 @@ Les évaluations chiffrées ici présentées ont été réalisées à partir du 
 | Mesures proposées | Flux | Taux avant | Taux après | Variation recettes |
 | --- | --- | --- | --- | --- |
 | Diminution de la taxe de primo-délivrance | 117 054 | 349 | 241 | -12 641 832 |
-| + exonération des titulaires de la carte "retraité" de la taxe de renouvellement | 224 | 143 | 0 | -32 032 |
-| + exonération des saisonniers de la taxe de renouvellement | 1 000 | 113 | 0 | -113 000 |
-| + exonération des mineurs ASE de la taxe de primo-délivrance | 221 | 349 | 0 | -77 129 |
+| exonération des titulaires de la carte "retraité" de la taxe de renouvellement | 224 | 143 | 0 | -32 032 |
+| exonération des saisonniers de la taxe de renouvellement | 1 000 | 113 | 0 | -113 000 |
+| exonération des mineurs ASE de la taxe de primo-délivrance | 221 | 349 | 0 | -77 129 |
 | suppression de l'exemption de TPD des « carte bleue européenne » | 1 000 | 0 | 241 | 241 000 |
-| + augmentation de la taxe de renouvellement pour carte de résident de dix ans | 134 566 | 143 | 241 | 13 187 468 |
-| + augmentation de la taxe de renouvellement pour carte triennale | 1 112 | 113 | 181 | 75 616 |
+| augmentation de la taxe de renouvellement pour carte de résident de dix ans | 134 566 | 143 | 241 | 13 187 468 |
+| augmentation de la taxe de renouvellement pour carte triennale | 1 112 | 113 | 181 | 75 616 |
 | Exonération de la taxe employeur pour les Roumains et Bulgares | 4 152 | De 70 € à 50% du salaire brut mensuel | 0 | -1 936 800 |
 | Augmentation du montant de la taxe employeur de 50 % à 55 % | 17 000 | 50 % du salaire brut mensuel dans la limite de 2,5 SMIC | 55 % du salaire brut mensue l dans la limite de 2,5 SMIC | 2 000 000 |
 | Solde |  |  |  | 703 291 |

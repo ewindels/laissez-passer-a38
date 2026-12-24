@@ -5989,12 +5989,12 @@ En M€
 | › Quote-part annuelle 60 % soulte | 287 | 292 | 297 | 301 | 309 |
 | › Cotisations des employeurs IEG | 817 | 845 | 851 | 865 | 891 |
 | › FSV (majorations. pour enfants) | 48 | 48 | 49 | 49 | 49 |
-| + (1) Total | 1 151 | 1 186 | 1 197 | 1 214 | 1 249 |
+| › (1) Total | 1 151 | 1 186 | 1 197 | 1 214 | 1 249 |
 | Charges |  |  |  |  |  |
 | › Rentes garanties (droits propres+dérivés) | 1 354 | 1 328 | 1 300 | 1 266 | 1 222 |
 | › Equivalents pensions (droits propres) | 23 | 76 | 144 | 211 | 287 |
-| + (2) Total | 1 377 | 1 404 | 1 444 | 1 477 | 1 509 |
-| + (3)=(1)-(2) Contribution aux résultats | -225 | -218 | -247 | -262 | -260 |
+| › (2) Total | 1 377 | 1 404 | 1 444 | 1 477 | 1 509 |
+| › (3)=(1)-(2) Contribution aux résultats | -225 | -218 | -247 | -262 | -260 |
 <!-- /tableau -->
 
 Source :   Comptes de la branche retraite

@@ -544,14 +544,14 @@ Principales causes de décès en 2005
 | --- | --- | --- | --- | --- | --- | --- |
 | Tumeurs | 157 831 | 29,3 | 93 550 | 33,8 | 64 281 | 24,6 |
 | dont : cancer du larynx, de la trachée, des bronches et du poumon | 29 594 | 5,5 | 2 3467 | 8,5 | 6127 | 2,3 |
-| + cancer du colon, du rectum et de l'anus | 16 814 | 3,1 | 8 856 | 3,2 | 7 958 | 3,0 |
-| + cancer du sein | 11 669 | 2,2 | 203 | 0,1 | 11 466 | 4,4 |
+| cancer du colon, du rectum et de l'anus | 16 814 | 3,1 | 8 856 | 3,2 | 7 958 | 3,0 |
+| cancer du sein | 11 669 | 2,2 | 203 | 0,1 | 11 466 | 4,4 |
 | Maladies de l'appareil circulatoire | 152 879 | 28,4 | 71 557 | 25,9 | 81 322 | 31,1 |
 | dont : cardiopathies ischémiques | 41 142 | 7,7 | 23 300 | 8,4 | 17 842 | 6,8 |
-| + maladies cérébro-vasculaires | 34 920 | 6,5 | 14 844 | 5,4 | 20 076 | 7,7 |
+| maladies cérébro-vasculaires | 34 920 | 6,5 | 14 844 | 5,4 | 20 076 | 7,7 |
 | Morts violentes | 38 768 | 7,2 | 23 399 | 8,5 | 15 369 | 5,9 |
 | dont : accidents de transport | 5 608 | 1,0 | 4 204 | 1,5 | 1 404 | 0,1 |
-| + suicides | 10 895 | 2,0 | 7 958 | 2,9 | 2 937 | 1,1 |
+| suicides | 10 895 | 2,0 | 7 958 | 2,9 | 2 937 | 1,1 |
 | Maladies de l’appareil respiratoire | 35 634 | 6,6 | 18 366 | 6,6 | 17 268 | 6,6 |
 | Maladies de l’appareil digestif | 23 708 | 4,4 | 12 758 | 4,6 | 10 950 | 4,2 |
 | Maladies endocriniennes | 19 964 | 3,7 | 8 597 | 3,1 | 11 367 | 4,3 |
@@ -2996,14 +2996,14 @@ Objectif n°4 : renforcer l’efficience du système de soins et développer la 
 |  | Evolution annuelle des transferts des soins aigus vers les autres services hospitaliers et médico-sociaux | effectifs 2008 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Secteur anciennement sous dotation globale | sortie vers SSR | 380 615 | 1% | 3% | 4% | 6% |
-| + | sortie vers SLD | 36 475 | -4% | -4% | -12% | -1% |
-| + | sortie vers HAD | 23 288 | 128% | 115% | 20% | 34% |
-| + | sortie vers médico social | 38 945 | 59% | 49% | 23% | 16% |
+|  | sortie vers SLD | 36 475 | -4% | -4% | -12% | -1% |
+|  | sortie vers HAD | 23 288 | 128% | 115% | 20% | 34% |
+|  | sortie vers médico social | 38 945 | 59% | 49% | 23% | 16% |
 | › | total | 479 323 | 3% | 7% | 4% | 7% |
 | › Secteur anciennement sous objectif quantifié national | sortie vers SSR | 151 145 | 10% | 9% | 10% | 6% |
-| + | sortie vers SLD | 2 893 | -10% | -14% | -16% | 1% |
-| + | sortie vers HAD | 1 083 | 66% | 174% | 226% | 55% |
-| + | sortie vers médico social | 1 007 | 56% | 20% | 53% | 7% |
+| › | sortie vers SLD | 2 893 | -10% | -14% | -16% | 1% |
+| › | sortie vers HAD | 1 083 | 66% | 174% | 226% | 55% |
+| › | sortie vers médico social | 1 007 | 56% | 20% | 53% | 7% |
 | › | total | 156 128 | 9% | 8% | 10% | 6% |
 <!-- /tableau -->
 

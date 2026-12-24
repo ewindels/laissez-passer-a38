@@ -6332,11 +6332,11 @@ En parallèle du développement de son parc, le réseau vise à améliorer le ta
 <!-- tableau id=p176-t316 pages=176 -->
 |  | Libellé › Taux de couverture sur | Unité de mesure | Périodicité de mesure | 2019 › Réalisé | 2020 › Réalisé | 2021 › Prévision PAP 2021 | 2021 › Prévision actualisée | 2022 › Prévision | 2023 › Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | ressources propres des | % | annuelle | 105 | 94,3 |  | 94 | 98 | >=100 |
-| + | dépenses d’hébergement |  |  |  |  | 105 |  |  |  |
+| 1 | ressources propres des dépenses d’hébergement | % | annuelle | 105 | 94,3 |  | 94 | 98 | >=100 |
+| + |  |  |  |  |  | 105 |  |  |  |
 |  | Taux de couverture sur |  |  |  |  |  |  |  |  |
-| 2 | ressources propres des | % | annuelle | 58,2 | 36,5 |  | 27 | 30 |  |
-| + | dépenses de restauration |  |  |  |  | 37 |  |  | >=40 |
+| 2 | ressources propres des dépenses de restauration | % | annuelle | 58,2 | 36,5 |  | 27 | 30 |  |
+| + |  |  |  |  |  | 37 |  |  | >=40 |
 <!-- /tableau -->
 
 NB : Un changement de méthode de calcul intervient à compter du RAP 2021 et du PAP 2022. Trois évolutions sont mises en œuvre :

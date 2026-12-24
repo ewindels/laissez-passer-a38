@@ -329,11 +329,11 @@ Tableau n°2 : exécution budgétaire en AE/CP
 | Programmes | Programmes | Autorisations d'engagement (AE) › LFI | Autorisations d'engagement (AE) › Crédits ouverts (a) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 141 | 18 317 | 18 310 |
-| + n°141 | 2nd degré public | 29 641 | 29 557 | 29 550 |
-| + n°230 | Vie de l'élève | 3 900 | 3 957 | 3 953 |
-| + n°139 | Enseignement privé | 7 081 | 7 076 | 7 074 |
+| n°141 | 2nd degré public | 29 641 | 29 557 | 29 550 |
+| n°230 | Vie de l'élève | 3 900 | 3 957 | 3 953 |
+| n°139 | Enseignement privé | 7 081 | 7 076 | 7 074 |
 | n°214 | Soutien | 2 145 | 2 244 | 2 121 |
-| + n°143 | Enseignement agricole | 1 316 | 1 074 | 1 010 |
+| n°143 | Enseignement agricole | 1 316 | 1 074 | 1 010 |
 | Mission " Enseignement scolaire " |  | 62 223 | 62 224 | 62 019 |
 <!-- /tableau -->
 
@@ -341,11 +341,11 @@ Tableau n°2 : exécution budgétaire en AE/CP
 | Programmes | Programmes | Crédits de paiement (CP) › LFI | Crédits de paiement (CP) › Crédits ouverts (a) | Crédits de paiement (CP) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 141 | 18 317 | 18 311 |
-| + n°141 | 2nd degré public | 29 641 | 29 557 | 29 550 |
-| + n°230 | Vie de l'élève | 3 952 | 4 013 | 4 009 |
-| + n°139 | Enseignement privé | 7 081 | 7 076 | 7 075 |
+| n°141 | 2nd degré public | 29 641 | 29 557 | 29 550 |
+| n°230 | Vie de l'élève | 3 952 | 4 013 | 4 009 |
+| n°139 | Enseignement privé | 7 081 | 7 076 | 7 075 |
 | n°214 | Soutien | 2 094 | 2 112 | 2 096 |
-| + n°143 | Enseignement agricole | 1 303 | 1 305 | 1 304 |
+| n°143 | Enseignement agricole | 1 303 | 1 305 | 1 304 |
 | Mission " Enseignement scolaire " |  | 62 212 | 62 379 | 62 345 |
 <!-- /tableau -->
 
@@ -374,20 +374,20 @@ Tableau n° 3 : évolution des dépenses en AE/CP
 | Programmes | Programmes | Autorisations d'engagement (AE) › Exécution 2011 | Autorisations d'engagement (AE) › Exécution 2012 | Autorisations d'engagement (AE) › Evolution |
 | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 18 084 | 18 310 | 1,25% |
-| + n°141 | 2nd degré public | 29 341 | 29 550 | 0,71% |
-| + n°230 | Vie de l'élève | 3 924 | 3 953 | 0,72% |
-| + n°139 | Enseignement privé | 7 035 | 7 074 | 0,55% |
+| n°141 | 2nd degré public | 29 341 | 29 550 | 0,71% |
+| n°230 | Vie de l'élève | 3 924 | 3 953 | 0,72% |
+| n°139 | Enseignement privé | 7 035 | 7 074 | 0,55% |
 | n°214 | Soutien | 2 141 | 2 121 | -0,90% |
-| + n°143 | Enseignement agricole | 1 331 | 1 010 | -24,12% |
+| n°143 | Enseignement agricole | 1 331 | 1 010 | -24,12% |
 | Total |  | 61 856 | 62 019 | 0,26% |
 | Programmes |  | Crédits de paiement (CP) |  |  |
 |  |  | Exécution 2011 | Exécution 2012 | Evolution |
 | › n°140 | 1er degré public | 18 084 | 18 311 | 1,25% |
-| + n°141 | 2nd degré public | 29 340 | 29 550 | 0,72% |
-| + n°230 | Vie de l'élève | 3 856 | 4 009 | 3,97% |
-| + n°139 | Enseignement privé | 7 035 | 7 075 | 0,56% |
+| › n°141 | 2nd degré public | 29 340 | 29 550 | 0,72% |
+| › n°230 | Vie de l'élève | 3 856 | 4 009 | 3,97% |
+| › n°139 | Enseignement privé | 7 035 | 7 075 | 0,56% |
 | › n°214 | Soutien | 2 094 | 2 096 | 0,13% |
-| + n°143 | Enseignement agricole | 1 286 | 1 304 | 1,44% |
+| › n°143 | Enseignement agricole | 1 286 | 1 304 | 1,44% |
 | Total |  | 61 695 | 62 345 | 1,05% |
 <!-- /tableau -->
 
@@ -589,12 +589,12 @@ Tableau n°6 : mouvements de fongibilité asymétrique réalisés en 2012
 | --- | --- | --- | --- |
 | n°140 | 1er degré public | 55 000 | Rémunération d'un enseignant détaché auprès de la Fondation pour l'éducation à la science. |
 | + |  | 6 694 037 | Transfert vers les collectivités territoriales en application de la loi 2008-790 du 20 août 2008 instituant un droit d'accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire. |
-| + n°141 | 2nd degré public | 110 851 | Prise en charge de la rémunération de deux enseignants affectés auprès de l'agence pour l'enseignement du français à l'étranger. |
+| n°141 | 2nd degré public | 110 851 | Prise en charge de la rémunération de deux enseignants affectés auprès de l'agence pour l'enseignement du français à l'étranger. |
 | + |  | 133 830 | Prise en charge de la rémunération de deux enseignants affectés auprès de la Fondation pour l'éducation à la science. |
 | n°230 | Vie de l'élève | 3 223 960 | Rémunération des auxiliaires de vie scolaire (AVSI) rémunérés par les associations. |
 | + |  | 256 602 | Rémunération de deux infirmières de la fonction publique hospitalière mises à disposition de l'éducation nationale. |
 |  | n°139 Enseignement |  | Transfert vers les collectivités territoriales en application de la loi 2008-790 du |
-| + | privé | 109 675 | 20 août 2008 instituant un droit d'accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire. |
+|  | privé | 109 675 | 20 août 2008 instituant un droit d'accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire. |
 | n°214 | Soutien | 5 000 000 | Mouvement de fongibilité afin de limiter les reports de charges du programme. |
 | Total |  | 15 583 955 |  |
 <!-- /tableau -->

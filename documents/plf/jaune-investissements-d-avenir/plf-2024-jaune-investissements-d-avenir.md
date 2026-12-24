@@ -316,9 +316,9 @@ Au 30 juin 2023, ce sont plus de 250 appels à projets ou appels à manifestatio
 | Objectifs et leviers FR30 en millions d’euros | Objectifs et leviers FR30 en millions d’euros | Objectifs et leviers FR30 en millions d’euros | Engagements aux bénéficiaires au 30 juin 2023 |
 | --- | --- | --- | --- |
 | Objectifs | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 475 |
-| + | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 1 204 |
-| + | 3 | Décarboner notre industrie et la production d’intrants | 345 |
-| + | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 500 |
+|  | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 1 204 |
+|  | 3 | Décarboner notre industrie et la production d’intrants | 345 |
+|  | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 500 |
 |  | 5 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 938 |
 |  | 6 | Innover pour une alimentation saine, durable et traçable | 365 |
 |  | 7 | Produire en France au moins 20 bio-médicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 1 371 |
@@ -326,9 +326,9 @@ Au 30 juin 2023, ce sont plus de 250 appels à projets ou appels à manifestatio
 |  | 9 | Prendre tout notre part à la nouvelle aventure spatiale | 145 |
 |  | 10 | Investir le champ des fonds marins | 17 |
 | Leviers | 1 | Sécuriser l’accès aux matières premières | 669 |
-| + | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 3 530 |
-| + | 3 | Développer les talents en construisant les formations de demain | 993 |
-| + | 4 | Souveraineté numérique | 896 |
+|  | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 3 530 |
+|  | 3 | Développer les talents en construisant les formations de demain | 993 |
+|  | 4 | Souveraineté numérique | 896 |
 |  | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance | 4 069 |
 |  | 6 | Soutien à l’écosystème d’enseignement sup., de recherche et d’innovation | 3370 |
 |  | 7 | France 2030 régionalisé | 407 |
@@ -1319,7 +1319,7 @@ Les retours attendus relatifs aux prêts se décomposent en deux parties : (a) l
 | › | Prêts pour la compétitivité industrielle (PCI) | BPI |  |  |  |  |  |  |  |
 | › | Prêts Robotique | BPI |  |  |  |  |  |  |  |
 | › | Prêts verts - PIA 2 Projets territoriaux intégrés pour la transition énergétique | BPI CDC | 9,0 | 141,0 | 56,3 | 125,3 |  | - | 332 |
-| + du principal (a) |  |  | 4,6 | 0,6 | 0,7 | 0,7 | 0,8 | 2,5 | 9,9 |
+| › du principal (a) |  |  | 4,6 | 0,6 | 0,7 | 0,7 | 0,8 | 2,5 | 9,9 |
 |  | Refinancement OSEO | BPI | 1 000 | - | - | - | - | - | 1 000 |
 |  | Soutien aux usages, services et contenus numériques innovants | CDC | 15,4 | 1,5 | 1,5 | 1,5 | 1,5 | 0,7 | 22,0 |
 |  | Accélération et développement des écosystèmes d'innovation performants (ADEIP) - Technologies numériques | CDC | 1,0 | 9,1 | 13,0 | 17,0 | 18,1 | 94,8 | 153,0 |
@@ -5149,10 +5149,10 @@ Mission « Travail et Emploi »
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 330 "Investissement dans la formation en alternance" | total (M€) | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 | 435 | 420 | 415 | 415 |
-| + "Modernisation de l’appareil de formation en alternance" et "Création ou consolidation de solution d’hébergements" | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 | 435 | 420 | 415 | 415 |
+| "Modernisation de l’appareil de formation en alternance" et "Création ou consolidation de solution d’hébergements" | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 | 435 | 420 | 415 | 415 |
 | PIA 2 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | LFI 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | Programme 412 "Formation et mutations économiques" | total (M€) | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 | 116 | 116 | 103 | 103 |
-| + "Partenariats territoriaux pour l’emploi et la formation " | CDC | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 | 116 | 116 | 103 | 103 |
+| "Partenariats territoriaux pour l’emploi et la formation " | CDC | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 | 116 | 116 | 103 | 103 |
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 566 | 556 | 556 | 556 | 551 | 536 | 518 | 518 |
 <!-- /tableau -->
 

@@ -4573,10 +4573,10 @@ Le montant total des crédits versés par le programme 150 de la DGESIP aux opé
 | --- | --- | --- | --- |
 | Opérateurs du ro ramme150 | Subvention pour charges de service public | 11 968 757 | 11 966 681 |
 |  | Dotations en fonds propres | 287 485 | 120 132 |
-| + p g | Total | 12 256 242 | 12 086 813 |
+| p g | Total | 12 256 242 | 12 086 813 |
 | Opérateurs hors 150 | Subvention pour charges de service public | 32 023 | 32 023 |
 |  | Dotations en fonds propres | 14 523 | 18 975 |
-| + programme | Total | 46 546 | 50 998 |
+| programme | Total | 46 546 | 50 998 |
 | Total Général | Subvention pour charges de service public | 12 000 780 | 11 998 704 |
 |  | Dotations en fonds propres | 302 008 | 139 107 |
 |  | Total | 12 302 788 | 12 137 811 |
@@ -11137,11 +11137,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 5 927 |  | 1 570 |  |  |  | 4 | 5 927 | 7 501 |
 | + | 6 304 |  | 1 603 |  |  |  | 44 | 6 304 | 7 951 |
-| + (A14) Moyens généraux et d'appui à la recherche | 30 177 |  | 17 165 |  |  |  | 6 239 | 30 177 | 53 581 |
+| (A14) Moyens généraux et d'appui à la recherche | 30 177 |  | 17 165 |  |  |  | 6 239 | 30 177 | 53 581 |
 | + | 28 571 |  | 17 371 |  |  |  | 8 896 | 28 571 | 54 838 |
 | (A17) RST dans le domaine de l'énergie | 3 981 |  | 1 567 |  |  |  | 52 | 3 981 | 5 600 |
 | + | 3 923 |  | 1 208 |  |  |  | 101 | 3 923 | 5 232 |
-| + (A18) RST dans le domaine de l'environnement | 72 038 |  | 31 819 |  |  |  | 2 026 | 72 038 | 105 883 |
+| (A18) RST dans le domaine de l'environnement | 72 038 |  | 31 819 |  |  |  | 2 026 | 72 038 | 105 883 |
 | + | 72 793 |  | 27 530 |  |  |  | 1 555 | 72 793 | 101 878 |
 | (A19) RST en sciences humaines et sciences sociales | 15 884 |  | 6 517 |  |  |  | 232 | 15 884 | 22 633 |
 | + | 15 813 |  | 6 347 |  |  |  | 102 | 15 813 | 22 262 |

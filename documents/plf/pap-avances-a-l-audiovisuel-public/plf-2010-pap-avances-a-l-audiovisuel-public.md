@@ -2935,19 +2935,19 @@ Le compte de résultat prévisionnel pour 2010 est le suivant :
 
 | Compte de résultat › de l’INA En M€ | Réalisé 2008 | Budget 2009 | PLF 2010 | PLF 2010/ Budget 2009 › Écart Évolution |
 | --- | --- | --- | --- | --- |
-| Redevance | 77,9 | 76,6 | 79,6 | 3,0 3,9% |
-| + d’exploitation Recettes | 41,9 | 41,1 | 40,8 | -0,3 -0,7% |
-| + d’exploitation Produits | 119,8 | 117,7 | 120,4 | 2,7 2,3% |
+| Redevance d’exploitation Recettes | 77,9 | 76,6 | 79,6 | 3,0 3,9% |
+| + | 41,9 | 41,1 | 40,8 | -0,3 -0,7% |
+| d’exploitation Produits | 119,8 | 117,7 | 120,4 | 2,7 2,3% |
 | d’exploitation Personnels Dont Personnels | 63,1 56,2 | 64,9 58,2 | 66,3 59,5 | 1,4 2,1% 1,3 2,2% |
 | permanents Dont Personnels | 7,0 | 6,7 | 6,8 | 0,1 1,2% |
-| non permanents Amortissements Autres charges | 13,0 43,9 | 14,2 41,8 | 16,1 42,0 | 2,0 13,8% 0,2 0,4% |
-| + d’exploitation Charges d’exploitation | 120,1 | 120,9 | 124,4 | 3,5 2,9% |
+| non permanents Amortissements Autres charges d’exploitation Charges d’exploitation | 13,0 43,9 | 14,2 41,8 | 16,1 42,0 | 2,0 13,8% 0,2 0,4% |
+| + | 120,1 | 120,9 | 124,4 | 3,5 2,9% |
 | Résultat d’exploitation | -0,3 | -3,2 | -4,0 | -0,8 24,0% |
 | Résultat financier | 0,9 | 0,7 | 0,4 | -0,3 -42,9% |
 | Résultat exceptionnel | 2,4 | 3,1 | 3,7 | 0,6 20,1% |
 | Résultat avant | 3,0 | -0,1 | 0,1 | 0,2 -169,0% |
-| + impôt Impôt sur les | 0,4 | - | - |  |
-| + sociétés Résultat après impôt | 2,6 | -0,1 | 0,1 | 0,2 -169,0% |
+| impôt Impôt sur les sociétés Résultat après impôt | 0,4 | - | - |  |
+| + | 2,6 | -0,1 | 0,1 | 0,2 -169,0% |
 <!-- /tableau -->
 
 <!-- tableau id=p113-t518 pages=113 -->

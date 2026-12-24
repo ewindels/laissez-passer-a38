@@ -5618,9 +5618,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| SOLIDEO - Société de livraison des équipements olympiques et | 0 | 138 | 17 | 0 | 0 | 0 |
+| SOLIDEO - Société de livraison des équipements olympiques et paralympiques | 0 | 138 | 17 | 0 | 0 | 0 |
 | + | 0 | 114 | 0 | 0 | 0 | 0 |
-| + paralympiques | 0 | 115 | 3 | 0 | 0 | 0 |
+| + | 0 | 115 | 3 | 0 | 0 | 0 |
 | Total | 0 | 138 | 17 | 0 | 0 | 0 |
 | + | 0 | 114 | 0 | 0 | 0 | 0 |
 | + | 0 | 115 | 3 | 0 | 0 | 0 |

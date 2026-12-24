@@ -1720,9 +1720,9 @@ Lecture de cet indicateur : Nombre de fois qu’un étudiant inscrit se rend à 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2012 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bases de données Nombre de documents téléchargés | Nombre | 13 966 442 | 16 677 157 | 20 000 000 | 18 000 000 | 14 280 185 | 30 000 000 |
-| + taux de réponses | % | 61,5 | 76 | 80 | 80 | 78 | 90 |
+| taux de réponses | % | 61,5 | 76 | 80 | 80 | 78 | 90 |
 | Périodiques électroniques Nombre de documents téléchargés | Nombre | 14 833 366 | 15 822 155 | 18 000 000 | 18 000 000 | 26 771 056 | 25 000 000 |
-| + taux de réponses | % | 79,6 | 88 | 85 | 85 | 80 | 90 |
+| taux de réponses | % | 79,6 | 88 | 85 | 85 | 80 | 90 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -5294,10 +5294,10 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 
 |  | Destination Prévision Consommation | Personnel | Fonctionnem | ent | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 101 | Formation initiale et continue du baccalauréat | 10 173 | 1 807 |  |  | 280 | 12 260 |
-| + | à la licence | 9 679 | 1 887 |  |  | 367 | 11 933 |
+| 101 | Formation initiale et continue du baccalauréat à la licence | 10 173 | 1 807 |  |  | 280 | 12 260 |
+| + |  | 9 679 | 1 887 |  |  | 367 | 11 933 |
 | 102 | Formation initiale et continue de niveau | 21 782 | 7 470 |  |  | 688 | 29 940 |
-| + | master | 20 972 | 8 066 |  |  | 471 | 29 509 |
+|  | master | 20 972 | 8 066 |  |  | 471 | 29 509 |
 <!-- /tableau -->
 
 <!-- p. 131 -->
@@ -12685,18 +12685,18 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 
 | Destination › Prévision › Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
-| Circulation et écosystèmes marins, mécanismes, | 10 374 | 5 916 |  | 3 443 | 19 733 |
-| + évolution et prévision | 9 512 | 5 034 |  | 2 935 | 17 481 |
-| Exploration, connaissance et exploitation des | 18 753 | 6 698 |  | 2 911 | 28 362 |
-| + fonds océaniques et de leur biodiversité | 18 391 | 7 023 |  | 2 853 | 28 267 |
-| Grands équipements au service de | 10 988 | 33 904 |  | 7 645 | 52 537 |
-| + l’océanographie | 12 350 | 37 171 |  | 13 849 | 63 370 |
-| Ressources halieutiques, exploitation durable et | 16 867 | 7 851 |  | 2 240 | 26 958 |
-| + valorisation | 18 327 | 6 889 |  | 1 965 | 27 181 |
-| Surveillance, usage et mise en valeur des mers | 24 190 | 10 507 |  | 3 463 | 38 160 |
-| + côtières | 25 522 | 10 726 |  | 3 231 | 39 479 |
-| Surveillance et optimisation des ressources | 20 679 | 6 015 |  | 2 197 | 28 891 |
-| + aquacoles | 21 826 | 6 378 |  | 2 083 | 30 287 |
+| Circulation et écosystèmes marins, mécanismes, évolution et prévision | 10 374 | 5 916 |  | 3 443 | 19 733 |
+| + | 9 512 | 5 034 |  | 2 935 | 17 481 |
+| Exploration, connaissance et exploitation des fonds océaniques et de leur biodiversité | 18 753 | 6 698 |  | 2 911 | 28 362 |
+| + | 18 391 | 7 023 |  | 2 853 | 28 267 |
+| Grands équipements au service de l’océanographie | 10 988 | 33 904 |  | 7 645 | 52 537 |
+| + | 12 350 | 37 171 |  | 13 849 | 63 370 |
+| Ressources halieutiques, exploitation durable et valorisation | 16 867 | 7 851 |  | 2 240 | 26 958 |
+| + | 18 327 | 6 889 |  | 1 965 | 27 181 |
+| Surveillance, usage et mise en valeur des mers côtières | 24 190 | 10 507 |  | 3 463 | 38 160 |
+| + | 25 522 | 10 726 |  | 3 231 | 39 479 |
+| Surveillance et optimisation des ressources aquacoles | 20 679 | 6 015 |  | 2 197 | 28 891 |
+| + | 21 826 | 6 378 |  | 2 083 | 30 287 |
 | Total des crédits prévus | 101 851 | 70 891 |  | 21 899 | 194 641 |
 | Total des crédits consommés | 105 928 | 73 221 |  | 26 916 | 206 065 |
 <!-- /tableau -->
@@ -16837,14 +16837,14 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | Autres dépenses | 18 362 | 14 980 |  | 52 100 | 85 442 |
 | + | 15 047 | 17 757 |  | 49 400 | 82 204 |
-| + destination 1 : Recherche sur exploration, production, raffinage et pétrochimie | 114 965 | 28 046 |  |  | 143 011 |
+| destination 1 : Recherche sur exploration, production, raffinage et pétrochimie | 114 965 | 28 046 |  |  | 143 011 |
 | + | 112 020 | 28 642 |  |  | 140 662 |
 | destination 2 : Recherche sur moteurs et procédés de combustion | 36 868 | 11 402 |  |  | 48 270 |
 | + | 34 407 | 9 850 |  |  | 44 257 |
-| + destination 3 : Recherche exploratoire y compris | 28 291 | 1 921 |  |  | 30 212 |
-| + thèses et post doctorants | 26 301 | 1 382 |  |  | 27 683 |
-| destination 4 : Formations (école nationale | 11 014 | 5 339 |  |  | 16 353 |
-| + supérieure du pétrole et des moteurs ENSPM) | 10 115 | 5 221 |  |  | 15 336 |
+| destination 3 : Recherche exploratoire y compris thèses et post doctorants | 28 291 | 1 921 |  |  | 30 212 |
+| + | 26 301 | 1 382 |  |  | 27 683 |
+| destination 4 : Formations (école nationale supérieure du pétrole et des moteurs ENSPM) | 11 014 | 5 339 |  |  | 16 353 |
+| + | 10 115 | 5 221 |  |  | 15 336 |
 | Total des crédits prévus | 209 500 | 61 688 |  | 52 100 | 323 288 |
 | Total des crédits consommés | 197 890 | 62 852 |  | 49 400 | 310 142 |
 <!-- /tableau -->
@@ -18392,10 +18392,10 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  |  |  | 26 637 234 | 152 998 000 | 179 635 234 |  |
 | › 03 | Recherche et développement dans le domaine des transports | 47 050 746 |  | 2 490 000 |  | 49 540 746 | 49 550 746 |
 | + |  | 40 894 181 | 46 980 | 2 779 171 |  | 43 720 332 |  |
-|  | 03-01 Recherche en matière de transports | 3 600 000 |  | 1 900 000 |  | 5 500 000 | 5 500 000 |
-| + | (PREDIT) | 2 966 386 |  | 1 884 540 |  | 4 850 926 |  |
-|  | 03-02 Recherche en matière de transports | 1 410 000 |  | 590 000 |  | 2 000 000 | 2 010 000 |
-| + | (autres programmes) | 1 720 563 | 46 980 | 894 631 |  | 2 662 174 |  |
+|  | 03-01 Recherche en matière de transports (PREDIT) | 3 600 000 |  | 1 900 000 |  | 5 500 000 | 5 500 000 |
+| + |  | 2 966 386 |  | 1 884 540 |  | 4 850 926 |  |
+|  | 03-02 Recherche en matière de transports (autres programmes) | 1 410 000 |  | 590 000 |  | 2 000 000 | 2 010 000 |
+| + |  | 1 720 563 | 46 980 | 894 631 |  | 2 662 174 |  |
 |  | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) | 42 040 746 |  |  |  | 42 040 746 | 42 040 746 |
 | + |  | 36 207 232 |  |  |  | 36 207 232 |  |
 | › 04 | Recherche et développement dans le domaine de l’urbanisme et du | 23 601 981 |  | 3 290 000 |  | 26 891 981 | 27 024 981 |
@@ -18438,10 +18438,10 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  |  |  | 20 000 000 | 137 756 689 | 157 756 689 |  |
 | › 03 | Recherche et développement dans le domaine des transports | 47 040 746 |  | 1 600 000 |  | 48 640 746 | 48 650 746 |
 | + |  | 44 755 154 | 0 | 1 772 703 |  | 46 527 857 |  |
-|  | 03-01 Recherche en matière de transports | 3 600 000 |  | 1 100 000 |  | 4 700 000 | 4 700 000 |
-| + | (PREDIT) | 3 192 927 |  | 1 170 251 |  | 4 363 178 |  |
-|  | 03-02 Recherche en matière de transports | 1 400 000 |  | 500 000 |  | 1 900 000 | 1 910 000 |
-| + | (autres programmes) | 1 162 380 | 0 | 602 452 |  | 1 764 832 |  |
+|  | 03-01 Recherche en matière de transports (PREDIT) | 3 600 000 |  | 1 100 000 |  | 4 700 000 | 4 700 000 |
+| + |  | 3 192 927 |  | 1 170 251 |  | 4 363 178 |  |
+|  | 03-02 Recherche en matière de transports (autres programmes) | 1 400 000 |  | 500 000 |  | 1 900 000 | 1 910 000 |
+| + |  | 1 162 380 | 0 | 602 452 |  | 1 764 832 |  |
 |  | 03-03 Institut national de recherche sur les transports et leur sécurité (INRETS) | 42 040 746 |  |  |  | 42 040 746 | 42 040 746 |
 | + |  | 40 399 847 |  |  |  | 40 399 847 |  |
 | › 04 | Recherche et développement dans le domaine de l’urbanisme et du | 23 591 981 |  | 2 500 000 |  | 26 091 981 | 26 224 981 |
@@ -18863,33 +18863,33 @@ L’indicateur « taux de remboursement » se situe en léger retrait par rappor
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Recherche et développement |  | 46 526 686 | 46 526 686 |  | 46 526 686 | 46 526 686 |
-| + | dans le domaine du génie civil et de l’aménagement |  | 37 170 845 | 37 170 845 |  | 43 450 772 | 43 450 772 |
-|  | 01-01 Réseau génie civil et urbain |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + | (RGCU) |  | -5 295 245 | -5 295 245 |  | 984 682 | 984 682 |
-|  | 01-02 Laboratoire central des ponts et |  | 45 026 686 | 45 026 686 |  | 45 026 686 | 45 026 686 |
-| + | chaussées (LCPC) |  | 42 466 090 | 42 466 090 |  | 42 466 090 | 42 466 090 |
-| › 02 | Recherche et développement |  | 290 398 000 | 290 398 000 |  | 254 859 000 | 254 859 000 |
-| + | dans le domaine de l’aéronautique civile |  | 285 186 504 | 285 186 504 |  | 231 072 856 | 231 072 856 |
-|  | 02-01 Recherche en amont et |  | 104 000 000 | 104 000 000 |  | 79 917 000 | 79 917 000 |
-| + | subventions à divers organismes |  | 105 551 270 | 105 551 270 |  | 73 316 167 | 73 316 167 |
-|  | 02-02 Grands programmes et |  | 186 398 000 | 186 398 000 |  | 174 942 000 | 174 942 000 |
-| + | équipements |  | 179 635 234 | 179 635 234 |  | 157 756 689 | 157 756 689 |
-| › 03 | Recherche et développement |  | 49 540 746 | 49 550 746 |  | 48 640 746 | 48 650 746 |
-| + | dans le domaine des transports |  | 43 720 332 | 43 720 332 |  | 46 527 857 | 46 527 857 |
-|  | 03-01 Recherche en matière de |  | 5 500 000 | 5 500 000 |  | 4 700 000 | 4 700 000 |
-| + | transports (PREDIT) |  | 4 850 926 | 4 850 926 |  | 4 363 178 | 4 363 178 |
-|  | 03-02 Recherche en matière de |  | 2 000 000 | 2 010 000 |  | 1 900 000 | 1 910 000 |
-| + | transports (autres programmes) |  | 2 662 174 | 2 662 174 |  | 1 764 832 | 1 764 832 |
-|  | 03-03 Institut national de recherche sur |  | 42 040 746 | 42 040 746 |  | 42 040 746 | 42 040 746 |
-| + | les transports et leur sécurité |  | 36 207 232 | 36 207 232 |  | 40 399 847 | 40 399 847 |
+| 01 | Recherche et développement dans le domaine du génie civil et de l’aménagement |  | 46 526 686 | 46 526 686 |  | 46 526 686 | 46 526 686 |
+| + |  |  | 37 170 845 | 37 170 845 |  | 43 450 772 | 43 450 772 |
+|  | 01-01 Réseau génie civil et urbain (RGCU) |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + |  |  | -5 295 245 | -5 295 245 |  | 984 682 | 984 682 |
+|  | 01-02 Laboratoire central des ponts et chaussées (LCPC) |  | 45 026 686 | 45 026 686 |  | 45 026 686 | 45 026 686 |
+| + |  |  | 42 466 090 | 42 466 090 |  | 42 466 090 | 42 466 090 |
+| › 02 | Recherche et développement dans le domaine de l’aéronautique civile |  | 290 398 000 | 290 398 000 |  | 254 859 000 | 254 859 000 |
+| + |  |  | 285 186 504 | 285 186 504 |  | 231 072 856 | 231 072 856 |
+|  | 02-01 Recherche en amont et subventions à divers organismes |  | 104 000 000 | 104 000 000 |  | 79 917 000 | 79 917 000 |
+| + |  |  | 105 551 270 | 105 551 270 |  | 73 316 167 | 73 316 167 |
+|  | 02-02 Grands programmes et équipements |  | 186 398 000 | 186 398 000 |  | 174 942 000 | 174 942 000 |
+| + |  |  | 179 635 234 | 179 635 234 |  | 157 756 689 | 157 756 689 |
+| › 03 | Recherche et développement dans le domaine des transports |  | 49 540 746 | 49 550 746 |  | 48 640 746 | 48 650 746 |
+| + |  |  | 43 720 332 | 43 720 332 |  | 46 527 857 | 46 527 857 |
+|  | 03-01 Recherche en matière de transports (PREDIT) |  | 5 500 000 | 5 500 000 |  | 4 700 000 | 4 700 000 |
+| + |  |  | 4 850 926 | 4 850 926 |  | 4 363 178 | 4 363 178 |
+|  | 03-02 Recherche en matière de transports (autres programmes) |  | 2 000 000 | 2 010 000 |  | 1 900 000 | 1 910 000 |
+| + |  |  | 2 662 174 | 2 662 174 |  | 1 764 832 | 1 764 832 |
+|  | 03-03 Institut national de recherche sur les transports et leur sécurité |  | 42 040 746 | 42 040 746 |  | 42 040 746 | 42 040 746 |
+| + |  |  | 36 207 232 | 36 207 232 |  | 40 399 847 | 40 399 847 |
 |  | (INRETS) |  |  |  |  |  |  |
-| › 04 | Recherche et développement |  | 26 891 981 | 27 024 981 |  | 26 091 981 | 26 224 981 |
-| + | dans le domaine de l’urbanisme et du logement |  | 25 616 595 | 25 616 595 |  | 27 077 415 | 27 077 415 |
-|  | 04-01 Plan urbanisme, construction et |  | 3 150 000 | 3 283 000 |  | 2 800 000 | 2 933 000 |
-| + | architecture (PUCA) |  | 2 537 612 | 2 537 612 |  | 3 998 432 | 3 998 432 |
-|  | 04-02 Centre scientifique et technique du |  | 22 891 981 | 22 891 981 |  | 22 891 981 | 22 891 981 |
-| + | bâtiment |  | 23 078 983 | 23 078 983 |  | 23 078 983 | 23 078 983 |
+| › 04 | Recherche et développement dans le domaine de l’urbanisme et du logement |  | 26 891 981 | 27 024 981 |  | 26 091 981 | 26 224 981 |
+| + |  |  | 25 616 595 | 25 616 595 |  | 27 077 415 | 27 077 415 |
+|  | 04-01 Plan urbanisme, construction et architecture (PUCA) |  | 3 150 000 | 3 283 000 |  | 2 800 000 | 2 933 000 |
+| + |  |  | 2 537 612 | 2 537 612 |  | 3 998 432 | 3 998 432 |
+|  | 04-02 Centre scientifique et technique du bâtiment |  | 22 891 981 | 22 891 981 |  | 22 891 981 | 22 891 981 |
+| + |  |  | 23 078 983 | 23 078 983 |  | 23 078 983 | 23 078 983 |
 | › 04-03 | Programme PREVILLE (nouveau) |  | 850 000 | 850 000 |  | 400 000 | 400 000 |
 | Total des crédits prévus en LFI |  |  | 413 357 413 | 413 500 413 |  | 376 118 413 | 376 261 413 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -13 102 827 | -13 102 827 | 0 | -27 868 148 | -27 868 148 |
@@ -19446,12 +19446,12 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
-| accroître la fiabilité et la durabilité des systèmes | 9 694 | 3 133 |  | 1 830 | 14 657 |
-| + de transport | 11 522 | 3 662 |  | 2 462 | 17 646 |
-| + amélioration de la sécurité des personnes vis à vis | 19 002 | 6 142 |  | 3 588 | 28 732 |
-| + de l’activité transport | 15 843 | 5 035 |  | 3 386 | 24 264 |
-| optimiser l’usage des réseaux de transport de la | 10 082 | 3 258 |  | 1 903 | 15 243 |
-| + mobilité à l’aménagement des territoires | 8 642 | 2 746 |  | 1 847 | 13 235 |
+| accroître la fiabilité et la durabilité des systèmes de transport | 9 694 | 3 133 |  | 1 830 | 14 657 |
+| + | 11 522 | 3 662 |  | 2 462 | 17 646 |
+| amélioration de la sécurité des personnes vis à vis de l’activité transport | 19 002 | 6 142 |  | 3 588 | 28 732 |
+| + | 15 843 | 5 035 |  | 3 386 | 24 264 |
+| optimiser l’usage des réseaux de transport de la mobilité à l’aménagement des territoires | 10 082 | 3 258 |  | 1 903 | 15 243 |
+| + | 8 642 | 2 746 |  | 1 847 | 13 235 |
 | Total des crédits prévus | 38 778 | 12 533 |  | 7 321 | 58 632 |
 | Total des crédits consommés | 36 007 | 11 443 |  | 7 695 | 55 145 |
 <!-- /tableau -->
@@ -19558,7 +19558,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | environnement risque naturel | 10 153 | 5 286 |  | 1 312 | 16 751 |
 | + | 12 146 | 5 126 |  | 674 | 17 946 |
-| + faire contribuer l’infrastructure à la sécurité routière | 6 732 | 3 504 |  | 869 | 11 105 |
+| faire contribuer l’infrastructure à la sécurité routière | 6 732 | 3 504 |  | 869 | 11 105 |
 | + | 5 842 | 2 465 |  | 324 | 8 631 |
 | problématique des infrastructures | 19 120 | 9 952 |  | 2 470 | 31 542 |
 | + | 17 632 | 7 441 |  | 979 | 26 052 |

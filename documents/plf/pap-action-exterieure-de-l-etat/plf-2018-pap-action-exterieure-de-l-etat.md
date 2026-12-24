@@ -1572,16 +1572,16 @@ Le détail des mesures catégorielles sur le périmètre ministériel est consul
 | MESURES CATEGORIELLES catégorie ou intitulé de la mesure | ETP concernés | catégories | corps | date d'entrée en vigueur de la mesure | nombre de mois d'incidence sur 2018 | coût 2018 | coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | effets extension en année pleine des mesures 2017 |  |  |  |  |  | 710 000 | 980 000 |
-| + revalorisation des CDD-CDI en administration centrale | 106 | G1 et G3 |  | sept.-17 | 8 | 200 000 | 300 000 |
-| + autres mesures (dont cartographie des primes) |  | G1 et G3 |  | oct.-17 | 9 | 510 000 | 680 000 |
-| + mesures statutaires |  |  |  |  |  | 1 590 000 | 1 590 000 |
+| revalorisation des CDD-CDI en administration centrale | 106 | G1 et G3 |  | sept.-17 | 8 | 200 000 | 300 000 |
+| autres mesures (dont cartographie des primes) |  | G1 et G3 |  | oct.-17 | 9 | 510 000 | 680 000 |
+| mesures statutaires |  |  |  |  |  | 1 590 000 | 1 590 000 |
 | mise en œuvre du protocole PPCR |  | G1 et G2 | tous corps | janv.-18 | 12 | 1 590 000 | 1 590 000 |
-| + mesures indemnitaires |  |  |  |  |  | 1 700 000 | 2 100 000 |
-| + revalorisation des CDD-CDI de la filière SIC | 784 | G1 et G3 |  | janv.-18 | 12 | 200 000 | 200 000 |
-| + passage au RIFSEEP des ASIC et des SESIC | 131 | G1 | ASIC SESIC | janv.-18 | 12 | 300 000 | 300 000 |
+| mesures indemnitaires |  |  |  |  |  | 1 700 000 | 2 100 000 |
+| revalorisation des CDD-CDI de la filière SIC | 784 | G1 et G3 |  | janv.-18 | 12 | 200 000 | 200 000 |
+| passage au RIFSEEP des ASIC et des SESIC | 131 | G1 | ASIC SESIC | janv.-18 | 12 | 300 000 | 300 000 |
 | revalorisation des CDD-CDI en administration centrale | 110 | G1 et G3 |  | sept.-18 | 4 | 100 000 | 300 000 |
-| + autres mesures (dont cartographie des primes) | 40 | G1 et G3 |  | sept.-18 | 4 | 100 000 | 300 000 |
-| + mesures en faveur des ADL | 846 | G5 |  | janv.-18 | 12 | 1 000 000 | 1 000 000 |
+| autres mesures (dont cartographie des primes) | 40 | G1 et G3 |  | sept.-18 | 4 | 100 000 | 300 000 |
+| mesures en faveur des ADL | 846 | G5 |  | janv.-18 | 12 | 1 000 000 | 1 000 000 |
 | Total |  |  |  |  |  | 4 000 000 | 4 670 000 |
 | (montants indiqués en euros) |  |  |  |  |  |  |  |
 <!-- /tableau -->

@@ -1171,9 +1171,9 @@ Ne sont concernés par cette catégorie de coût que trois structures (BSN de Pe
 | › | Relations publiques – objets promotionnels | 100 000 | 312 000 | 885 000 | Nombre d’objets | 0,35 |
 | › Frais de communication, |  |  |  |  | Nombre d’opérations/événements | 97,84 |
 | › | Relations publiques – frais de représentation et manifestation | 35 224 | 35 224 | 360 | Nombre d’événements | 1218,98 |
-| + documentation et relations |  |  |  |  | Nombre d’impressions | 0,048 |
-| › | Relations publiques – autres services et |  |  |  | Nombre d’abonnements | 453,58 |
-| + publiques | prestations extérieures de communication | 131 650 | 131 650 | 108 |  |  |
+| › documentation et relations |  |  |  |  | Nombre d’impressions | 0,048 |
+| › publiques | Relations publiques – autres services et prestations extérieures de communication |  |  |  | Nombre d’abonnements | 453,58 |
+| + |  | 131 650 | 131 650 | 108 |  |  |
 | › | Production – impressions | 515 717 | 515 717 | 10 632 833 |  |  |
 | › | Documentation | 47 626 | 47 626 | 105 |  |  |
 | › Achat, location et entretien des matériels |  | 186 886 | 200 066 |  |  |  |
@@ -1993,12 +1993,12 @@ Ces crédits couvrent les besoins d’un effectif de 210 équivalent temps plein
 | Entretien du personnel | Formation et instruction – formations externalisées (media-training) | 139 744 | 139 744 | 80 | Nombre de journées de formation | 1 746, 80 |
 |  | Frais postaux | 2 000 000 | 2 000 000 | 4 500 000 | Nombre de plis | 0,44 |
 |  | Relations publiques |  |  |  | Nombre d'opérations | 189 577 |
-|  | - dont frais de représentation | 2 843 663 | 2 843 663 | 15 | Nombre de marchés de sondage | 46 250 |
-| + | et de communications |  |  |  | Nombre d'exemplaires | 0,59 |
-|  | - dont autres services et | 370 000 | 370 000 | 8 | publiés |  |
-| + | prestations de communication |  |  |  | Nombre de sites Internet | 300 000 |
+|  | - dont frais de représentation et de communications | 2 843 663 | 2 843 663 | 15 | Nombre de marchés de sondage | 46 250 |
+| + |  |  |  |  | Nombre d'exemplaires | 0,59 |
+|  | - dont autres services et prestations de communication | 370 000 | 370 000 | 8 | publiés |  |
+| + |  |  |  |  | Nombre de sites Internet | 300 000 |
 | › Frais de communication, |  |  |  |  | Nombre d’impressions | 5 660 |
-| + | (sondages…) |  |  |  | Nombre de pièces | 1 164,82 |
+| › | (sondages…) |  |  |  | Nombre de pièces | 1 164,82 |
 | › documentation et relations | Production |  |  |  | Nombre d’abonnements/ d’ouvrages | 2 356,80 |
 |  | -dont publications (Revues de | 2 649 800 | 2 649 800 | 4 500 000 |  |  |
 | publiques | la défense) |  |  |  |  |  |

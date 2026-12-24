@@ -375,8 +375,8 @@ Tableau n° 4 :  crédits autorisés et exécutés en 2024 par action (CP, en M�
 | 05 - autres | 14,8 | 14,8 | 0 |
 | P 197 | 787,3 | 774,5 | - 12,9 |
 | 01 - régimes de retraite et de sécurité sociale des marins | 787,3 | 774,5 | - 12,9 |
-| + titre 3 - dépenses de fonctionnement | 13 | 13 | 0 |
-| + titre 6 - dépenses d'intervention | 774,3 | 761,5 | - 12,9 |
+| titre 3 - dépenses de fonctionnement | 13 | 13 | 0 |
+| titre 6 - dépenses d'intervention | 774,3 | 761,5 | - 12,9 |
 | P 195 | 1 075,7 | 1 083 | 7,3 |
 | 01 – régime de retraite des mines | 920,4 | 920,7 | 0,3 |
 | 02 - régime de la Seita | 129,4 | 135 | 5,5 |
@@ -386,7 +386,7 @@ Tableau n° 4 :  crédits autorisés et exécutés en 2024 par action (CP, en M�
 | 07 - versements liés à la liquidation de l'ORTF | 0,1 | 0,1 | 0 |
 | Total | 6 228,7 | 6 063,6 | - 165,1 |
 | titre 3 - dépenses de fonctionnement | 10,5 | 10,0 | - 0,5 |
-| + titre 6 - dépenses d'intervention | 6 239,2 | 6 073,6 | - 165,1 |
+| titre 6 - dépenses d'intervention | 6 239,2 | 6 073,6 | - 165,1 |
 <!-- /tableau -->
 
 Note : En raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Source : responsables de programme

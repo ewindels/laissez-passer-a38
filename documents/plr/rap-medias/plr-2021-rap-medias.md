@@ -2622,11 +2622,11 @@ P361 Transmission des savoirs et démocratisation de la culture :  "EAC Livre e
 | en M€ | Consommation |  |
 | Interventions financées sur crédits centraux | AE | CP |
 | › financement des achats de livres auprès des librairies par les bibliothèques | 7,00 | 7,00 |
-| + soutien aux investissements de modernisation en direction des librairies - crédits gérés par le CNL | 5,16 | 5,16 |
+| › soutien aux investissements de modernisation en direction des librairies - crédits gérés par le CNL | 5,16 | 5,16 |
 | Sous-total crédits centraux | 12,16 | 12,16 |
 | Interventions en DRAC |  |  |
 | › dispositif "Jeunes en librairie" | 1,93 | 1,93 |
-| + soutien aux investissements de modernisation en direction des librairies - crédits gérés par les DRAC | 2,39 | 2,39 |
+| › soutien aux investissements de modernisation en direction des librairies - crédits gérés par les DRAC | 2,39 | 2,39 |
 | Sous-total crédits déconcentrés | 4,33 | 4,33 |
 | Total P363 "relance filière livre" | 16,49 | 16,49 |
 | P119 Concours financiers aux collectivités territoriales et à leurs groupements : |  |  |

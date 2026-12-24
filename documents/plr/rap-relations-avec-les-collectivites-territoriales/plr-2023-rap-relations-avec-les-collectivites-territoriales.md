@@ -2286,11 +2286,11 @@ INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation hori
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2021 réalisation | 2022 réalisation | 2023 prévision PAP 2023 | 2023 prévision actualisée | 2023 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Péréquation horizontale |  |  |  |  |  |  |  |  |
-| communale (en % de la |  |  |  | 1,77 |  |  |  |  |
-| + somme des potentiels financiers agrégés) | % | so | Diminution |  | 1,76 | 1,75 | 1,75 | 1,68 |
+| communale (en % de la somme des potentiels financiers agrégés) | % |  |  | 1,77 |  |  |  |  |
+| + |  | so | Diminution |  | 1,76 | 1,75 | 1,75 | 1,68 |
 | Péréquation horizontale |  |  |  |  |  |  |  |  |
-| départementale (en % de la |  |  |  |  | 4,0 |  |  |  |
-| + somme des potentiels financiers) | % | so | Diminution | 3,91 |  | 4,3 | 4,3 | 4,1 |
+| départementale (en % de la somme des potentiels financiers) | % |  |  |  | 4,0 |  |  |  |
+| + |  | so | Diminution | 3,91 |  | 4,3 | 4,3 | 4,1 |
 | Péréquation horizontale régionale (en % de la somme des produits post taxe professionnelle des régions) | % | so | Hausse | 0,32 | 1,8 | 0,1 | 0,1 | 1,8 |
 <!-- /tableau -->
 
@@ -2343,10 +2343,10 @@ INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2021 réalisation | 2022 réalisation | 2023 prévision PAP 2023 | 2023 prévision actualisée | 2023 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communautés |  |  |  | 0,38 |  |  |  |  |
-| + d’agglomération | % | so | Augmentation |  | 0,39 | 0,39 | 0,39 | 0,40 |
-| Communautés de |  |  |  |  | 0,39 |  |  |  |
-| + communes à FPU | % | so | Augmentation | 0,39 |  | 0,40 | 0,40 | 0,40 |
+| Communautés d’agglomération | % |  |  | 0,38 |  |  |  |  |
+| + |  | so | Augmentation |  | 0,39 | 0,39 | 0,39 | 0,40 |
+| Communautés de communes à FPU | % |  |  |  | 0,39 |  |  |  |
+| + |  | so | Augmentation | 0,39 |  | 0,40 | 0,40 | 0,40 |
 | Communautés de communes à fiscalité additionnelle | % | so | Augmentation | 0,35 | 0,35 | 0,35 | 0,35 | 0,36 |
 | Communautés urbaines et métropoles | % | so | Augmentation | 0,465 | 0,46 | 0,47 | 0,47 | 0,46 |
 <!-- /tableau -->

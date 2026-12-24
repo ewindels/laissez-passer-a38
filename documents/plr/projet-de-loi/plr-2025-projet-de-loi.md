@@ -911,16 +911,16 @@ Le tableau ci-dessous détaille le passage des dépenses du budget général au 
 | (en M€) | Exécution 2025 |
 | --- | --- |
 | Dépenses du budget général (HFdC/AdP) | 570 872 |
-| + (-) Charge de la dette | -51 583 |
-| + (-) Amortissement de la dette de l'État liée à la covid-19 | 0 |
-| + (-) Contributions au CAS Pensions (T2 CAS) | -49 125 |
+| (-) Charge de la dette | -51 583 |
+| (-) Amortissement de la dette de l'État liée à la covid-19 | 0 |
+| (-) Contributions au CAS Pensions (T2 CAS) | -49 125 |
 | (-) Remboursements et dégrèvements | -141 364 |
 | Dépenses des ministères | 328 800 |
-| + (+) Taxes et recettes affectées | 20 659 |
-| + (+) Comptes spéciaux sous norme | 73 951 |
-| + (+) Budgets annexes sous norme | 2 099 |
+| (+) Taxes et recettes affectées | 20 659 |
+| (+) Comptes spéciaux sous norme | 73 951 |
+| (+) Budgets annexes sous norme | 2 099 |
 | (-) Retraitement des flux internes au budget de l'État | -6 324 |
-| + (+) Prélèvements sur recettes | 69 036 |
+| (+) Prélèvements sur recettes | 69 036 |
 | PÉRIMÈTRE DES DÉPENSES DE L'ÉTAT | 488 222 |
 <!-- /tableau -->
 

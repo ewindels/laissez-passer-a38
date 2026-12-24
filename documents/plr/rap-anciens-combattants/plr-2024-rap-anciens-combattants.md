@@ -1228,8 +1228,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (5)
 | + |  | 80 319 099 | 80 319 099 |  | 80 319 099 | 80 319 099 |
 | › 02.24 – PMI et allocations rattachées |  | 690 347 441 | 690 347 441 |  | 690 347 441 | 690 347 441 |
 | + |  | 719 893 487 | 719 893 487 |  | 719 893 487 | 719 893 487 |
-| › 02.25 – Institution nationale des invalides : |  | 14 435 227 | 14 435 227 |  | 23 595 227 | 23 595 227 |
-| + subventions |  | 32 478 714 | 32 478 714 |  | 20 967 909 | 20 967 909 |
+| › 02.25 – Institution nationale des invalides : subventions |  | 14 435 227 | 14 435 227 |  | 23 595 227 | 23 595 227 |
+| + |  | 32 478 714 | 32 478 714 |  | 20 967 909 | 20 967 909 |
 | 03 – Reconnaissance envers le monde combattant |  | 823 365 041 | 823 365 041 |  | 823 365 041 | 823 365 041 |
 | + |  | 836 788 851 | 836 788 851 |  | 836 788 851 | 836 788 851 |
 | › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de |  | 194 955 926 | 194 955 926 |  | 194 955 926 | 194 955 926 |

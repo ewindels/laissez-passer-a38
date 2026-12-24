@@ -257,9 +257,9 @@ S’agissant du déploiement opérationnel du plan, ce sont 364 appels à projet
 | Ventilation par objectifs et leviers FR30 en M€ au 31/12/25 | Ventilation par objectifs et leviers FR30 en M€ au 31/12/25 | Ventilation par objectifs et leviers FR30 en M€ au 31/12/25 | Engagements | Décaissements |
 | --- | --- | --- | --- | --- |
 | Objectifs | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 673 | 251 |
-| + | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 2 006 | 590 |
-| + | 3 | Décarboner notre industrie et la production d’intrants | 2 568 | 137 |
-| + | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 662 | 731 |
+|  | 2 | Faire de la France le leader de l’hydrogène décarboné et développer des technologies d’ENR à la pointe | 2 006 | 590 |
+|  | 3 | Décarboner notre industrie et la production d’intrants | 2 568 | 137 |
+|  | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 662 | 731 |
 |  | 5 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 3 857 | 1 514 |
 |  | 6 | Innover pour une alimentation saine, durable et traçable | 1 251 | 286 |
 |  | 7 | Produire en France au moins 20 bio-médicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 3 754 | 1 254 |
@@ -267,9 +267,9 @@ S’agissant du déploiement opérationnel du plan, ce sont 364 appels à projet
 |  | 9 | Prendre tout notre part à la nouvelle aventure spatiale | 1 338 | 529 |
 |  | 10 | Investir le champ des fonds marins | 233 | 77 |
 | Leviers | 1 | Sécuriser l’accès aux matières premières | 2 336 | 482 |
-| + | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 4 999 | 1 770 |
-| + | 3 | Développer les talents en construisant les formations de demain | 1 693 | 867 |
-| + | 4 | Souveraineté numérique | 2 303 | 1 005 |
+|  | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 4 999 | 1 770 |
+|  | 3 | Développer les talents en construisant les formations de demain | 1 693 | 867 |
+|  | 4 | Souveraineté numérique | 2 303 | 1 005 |
 |  | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance (yc Fonds propres et FII) | 7 420 | 2 848 |
 |  | 6 | Soutien à l’écosystème d’enseignement sup., de recherche et d’innovation (yc IDNC)* | 5 787 | 4 321 |
 |  | 7 | France 2030 régionalisé | 268 | 161 |

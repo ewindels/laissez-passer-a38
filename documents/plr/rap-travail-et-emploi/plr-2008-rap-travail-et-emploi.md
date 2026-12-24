@@ -1281,10 +1281,10 @@ les frais de gestion des dispositifs gérés par l’Unedic ;
 | En M€ | LFI 2008 | Crédits consommés |
 | --- | --- | --- |
 | allocations complémentaires | 0,17 | 0,143 |
-| + allocations temporaire d’attente | 1,41 | 0 |
-| + allocations des intermittents du spectacle | 0,029 | 0,214 |
+| allocations temporaire d’attente | 1,41 | 0 |
+| allocations des intermittents du spectacle | 0,029 | 0,214 |
 | Prime exceptionnelle de retour à l’Emploi | - | 0,004 |
-| + prime de retour à l’emploi, HORS ASS | 1,84 | 0 |
+| prime de retour à l’emploi, HORS ASS | 1,84 | 0 |
 | Total | 3,449 | 0,361 |
 <!-- /tableau -->
 
@@ -2260,10 +2260,10 @@ En 2008, le CNASEA a géré pour ce qui concerne la mission Travail et emploi : 
 | Aide au poste dans les entreprises adaptées | 230,25 | 230,25 |
 | 103 - Accompagnement des mutations économiques et développement de l’emploi | 150,21 | 150,23 |
 | › Remplacement d'un salarié en formation | 0,27 | 0,27 |
-| + remplacement d'un salarié en congé de maternité | 2,56 | 2,56 |
+| › remplacement d'un salarié en congé de maternité | 2,56 | 2,56 |
 | › Rémunération et fonctionnement des actions en faveur des jeunes à la charge de l'état -CIBC Mayotte | 2,3 | 2,32 |
 | › Rémunération des stagiaires accueillis dans les stages de formation qualifiants agréés par l’Etat | 141,99 | 141,99 |
-| + contrat de qualification adulte | 0,17 | 0,17 |
+| › contrat de qualification adulte | 0,17 | 0,17 |
 | › Aide pour l’emploi de salariés extras dans le Hôtels, Cafés, Restaurants | 0,16 | 0,16 |
 | › PIJ création dans les DOM | 5,32 | 5,32 |
 | Total pour la mission | 2453,85 | 2470,98 |
@@ -2780,20 +2780,20 @@ Dans un contexte de repli conjoncturel, l’accès et le maintien du plus grand 
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation et accompagnement | 4 860 210 | 507 493 001 | 512 353 211 | 601 323 211 |
-| + | des conséquences des mutations économiques sur l’emploi (libellé modifié) | 4 249 218 | 723 244 334 |  | 727 493 552 |
-|  | 01-01 Anticipation des mutations et gestion |  | 72 045 201 | 72 045 201 | 72 045 201 |
-| + | active des ressources humaines |  | 55 917 176 |  | 55 917 176 |
-|  | 01-02 Implication des branches et des | 4 860 210 | 435 447 800 | 440 308 010 | 529 278 010 |
-| + | entreprises dans la prévention du licenciement et le reclassement des salariés | 4 249 218 | 667 327 158 |  | 671 576 376 |
-| › 02 | Accès des actifs à la qualification | 170 824 191 | 3 247 905 517 | 3 418 729 708 | 3 418 729 708 |
-| + | (libellé modifié) | 149 765 757 | 3 265 302 555 |  | 3 415 068 312 |
-|  | 02-01 Développement de l’alternance à tous |  | 2 114 019 126 | 2 114 019 126 | 2 114 019 126 |
-| + | les âges | 1 525 | 2 056 515 906 |  | 2 056 517 431 |
-|  | 02-02 Réduction des inégalité dans l’accès à | 170 824 191 | 1 108 559 081 | 1 279 383 272 | 1 279 383 272 |
-| + | la formation et à la qualification | 147 749 041 | 1 200 127 227 |  | 1 347 876 268 |
-|  | 02-03 Reconnaissance des compétences |  | 25 327 310 | 25 327 310 | 25 327 310 |
-| + | acquises par les personnes | 2 015 191 | 8 659 422 |  | 10 674 613 |
+| 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi (libellé modifié) | 4 860 210 | 507 493 001 | 512 353 211 | 601 323 211 |
+| + |  | 4 249 218 | 723 244 334 |  | 727 493 552 |
+|  | 01-01 Anticipation des mutations et gestion active des ressources humaines |  | 72 045 201 | 72 045 201 | 72 045 201 |
+| + |  |  | 55 917 176 |  | 55 917 176 |
+|  | 01-02 Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | 4 860 210 | 435 447 800 | 440 308 010 | 529 278 010 |
+| + |  | 4 249 218 | 667 327 158 |  | 671 576 376 |
+| › 02 | Accès des actifs à la qualification (libellé modifié) | 170 824 191 | 3 247 905 517 | 3 418 729 708 | 3 418 729 708 |
+| + |  | 149 765 757 | 3 265 302 555 |  | 3 415 068 312 |
+|  | 02-01 Développement de l’alternance à tous les âges |  | 2 114 019 126 | 2 114 019 126 | 2 114 019 126 |
+| + |  | 1 525 | 2 056 515 906 |  | 2 056 517 431 |
+|  | 02-02 Réduction des inégalité dans l’accès à la formation et à la qualification | 170 824 191 | 1 108 559 081 | 1 279 383 272 | 1 279 383 272 |
+| + |  | 147 749 041 | 1 200 127 227 |  | 1 347 876 268 |
+|  | 02-03 Reconnaissance des compétences acquises par les personnes |  | 25 327 310 | 25 327 310 | 25 327 310 |
+| + |  | 2 015 191 | 8 659 422 |  | 10 674 613 |
 | › 03 | Développement de l’emploi (nouveau) | 35 860 145 | 988 029 328 | 1 023 889 473 | 1 023 889 473 |
 | › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (nouveau) | 10 450 000 | 882 640 000 | 893 090 000 | 893 090 000 |
 | › 03-02 | Promotion de l’activité (nouveau) | 25 410 145 | 105 389 328 | 130 799 473 | 130 799 473 |
@@ -2811,20 +2811,20 @@ Dans un contexte de repli conjoncturel, l’accès et le maintien du plus grand 
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Anticipation et accompagnement | 4 860 210 | 507 493 001 | 512 353 211 | 601 323 211 |
-| + | des conséquences des mutations économiques sur l’emploi (libellé modifié) | 4 251 349 | 706 987 035 |  | 711 238 384 |
-|  | 01-01 Anticipation des mutations et gestion |  | 72 045 201 | 72 045 201 | 72 045 201 |
-| + | active des ressources humaines |  | 49 889 963 |  | 49 889 963 |
-|  | 01-02 Implication des branches et des | 4 860 210 | 435 447 800 | 440 308 010 | 529 278 010 |
-| + | entreprises dans la prévention du licenciement et le reclassement des salariés | 4 251 349 | 657 097 072 |  | 661 348 421 |
-| › 02 | Accès des actifs à la qualification | 158 824 191 | 3 247 905 517 | 3 406 729 708 | 3 406 729 708 |
-| + | (libellé modifié) | 137 472 040 | 3 272 217 066 |  | 3 409 689 106 |
-|  | 02-01 Développement de l’alternance à tous |  | 2 114 019 126 | 2 114 019 126 | 2 114 019 126 |
-| + | les âges |  | 2 057 045 251 |  | 2 057 045 251 |
-|  | 02-02 Réduction des inégalité dans l’accès à | 158 824 191 | 1 108 559 081 | 1 267 383 272 | 1 267 383 272 |
-| + | la formation et à la qualification | 135 440 649 | 1 206 859 946 |  | 1 342 300 595 |
-|  | 02-03 Reconnaissance des compétences |  | 25 327 310 | 25 327 310 | 25 327 310 |
-| + | acquises par les personnes | 2 031 391 | 8 311 869 |  | 10 343 260 |
+| 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi (libellé modifié) | 4 860 210 | 507 493 001 | 512 353 211 | 601 323 211 |
+| + |  | 4 251 349 | 706 987 035 |  | 711 238 384 |
+|  | 01-01 Anticipation des mutations et gestion active des ressources humaines |  | 72 045 201 | 72 045 201 | 72 045 201 |
+| + |  |  | 49 889 963 |  | 49 889 963 |
+|  | 01-02 Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | 4 860 210 | 435 447 800 | 440 308 010 | 529 278 010 |
+| + |  | 4 251 349 | 657 097 072 |  | 661 348 421 |
+| › 02 | Accès des actifs à la qualification (libellé modifié) | 158 824 191 | 3 247 905 517 | 3 406 729 708 | 3 406 729 708 |
+| + |  | 137 472 040 | 3 272 217 066 |  | 3 409 689 106 |
+|  | 02-01 Développement de l’alternance à tous les âges |  | 2 114 019 126 | 2 114 019 126 | 2 114 019 126 |
+| + |  |  | 2 057 045 251 |  | 2 057 045 251 |
+|  | 02-02 Réduction des inégalité dans l’accès à la formation et à la qualification | 158 824 191 | 1 108 559 081 | 1 267 383 272 | 1 267 383 272 |
+| + |  | 135 440 649 | 1 206 859 946 |  | 1 342 300 595 |
+|  | 02-03 Reconnaissance des compétences acquises par les personnes |  | 25 327 310 | 25 327 310 | 25 327 310 |
+| + |  | 2 031 391 | 8 311 869 |  | 10 343 260 |
 | › 03 | Développement de l’emploi (nouveau) | 35 860 145 | 988 029 328 | 1 023 889 473 | 1 023 889 473 |
 | › 03-01 | Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d’emploi (nouveau) | 10 450 000 | 882 640 000 | 893 090 000 | 893 090 000 |
 | › 03-02 | Promotion de l’activité (nouveau) | 25 410 145 | 105 389 328 | 130 799 473 | 130 799 473 |

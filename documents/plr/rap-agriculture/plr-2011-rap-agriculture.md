@@ -3495,23 +3495,23 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | interventions communautaires |  |  | 750 000 |  | 750 000 |
 | + |  |  | 545 789 |  | 545 789 |
-| + programme 113 urbanisme paysages eau et biodiversité action gestion des milieux et | 0 | 0 | 0 | 0 | 0 |
+| programme 113 urbanisme paysages eau et biodiversité action gestion des milieux et | 0 | 0 | 0 | 0 | 0 |
 | + |  |  | 209 |  | 209 |
 | biodiversité |  |  |  |  |  |
 | programme 154 Economie et développement durable de l’agriculture, de la pêche et des | 84 179 | 37 840 | 133 287 | 8 685 | 263 991 |
 | + | 83 286 | 39 250 | 147 927 | 30 540 | 301 003 |
 | territoires |  |  |  |  |  |
-| + programme 177 Prévention de l’exclusion et insertion des personnes vulnérables action | 0 | 0 | 7 100 | 0 | 7 100 |
+| programme 177 Prévention de l’exclusion et insertion des personnes vulnérables action | 0 | 0 | 7 100 | 0 | 7 100 |
 |  | 0 | 0 | 10 853 | 0 | 10 853 |
 | aidealimentaire en faveur des plus démunis |  |  |  |  |  |
 | programme 206 sécurité et qualité sanitaires de l’alimentation service public de l’équarrissage |  |  | 82 000 |  | 82 000 |
 | + |  |  | 80 126 |  | 80 126 |
-| + programme 206 sécurité et qualité sanitaires de l’alimentation vaccination contre la fièvre | 0 | 0 | 0 | 0 | 0 |
+| programme 206 sécurité et qualité sanitaires de l’alimentation vaccination contre la fièvre | 0 | 0 | 0 | 0 | 0 |
 | + | 0 | 0 | 83 | 0 | 83 |
 | catarrhale ovine (FCO) |  |  |  |  |  |
 | programme 775 développement et transfert en agriculture | 0 | 0 | 8 230 | 0 | 8 230 |
 | + | 0 | 0 | 1 906 | 0 | 1 906 |
-| + programme 999 autres éco. et dével. durable de l’agriculture pêche et du territoire aide à la | 0 | 0 | 31 500 | 0 | 31 500 |
+| programme 999 autres éco. et dével. durable de l’agriculture pêche et du territoire aide à la | 0 | 0 | 31 500 | 0 | 31 500 |
 | + | 0 | 0 | 28 138 | 0 | 28 138 |
 | cessation activité laitière |  |  |  |  |  |
 | Total des crédits prévus | 84 179 | 37 840 | 1 012 117 | 8 685 | 1 142 821 |

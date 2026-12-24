@@ -17015,12 +17015,12 @@ Cette coopération s’exerce dans plusieurs dispositifs pilotés par la directi
 
 | Dispositifs | AE › LFI | AE › Consommation | CP › LFI | CP › Consommation |
 | --- | --- | --- | --- | --- |
-| Programme Extraplac de délimitation du plateau |  |  | 914 210 | 0 |
-| + continental | 1 300 000 | 0 |  |  |
+| Programme Extraplac de délimitation du plateau continental |  |  | 914 210 | 0 |
+| + | 1 300 000 | 0 |  |  |
 | Fondation énergie pour le monde (FONDEM) | 142 500 | 135 375 | 142 500 | 75 825 |
 | Forum international de l’énergie | 95 000 | 67 900 | 95 000 | 67 900 |
-| Observatoire des énergies renouvelables |  |  | 7 790 | 18 000 |
-| + (Observ’ER) | 7 790 | 18 000 |  |  |
+| Observatoire des énergies renouvelables (Observ’ER) |  |  | 7 790 | 18 000 |
+| + | 7 790 | 18 000 |  |  |
 | TOTAL | 1 545 290 | 221 275 | 1 159 500 | 161 725 |
 <!-- /tableau -->
 
@@ -18021,10 +18021,10 @@ Le bilan stratégique du programme 217 avec près des deux tiers des prévisions
 |  | , (libellé modifié) |  |  |  |  |  |  |  |
 | 24 | Personnels oeuvrant dans le domaine des transports aériens | 9 194 421 |  |  |  |  | 9 194 421 | 9 194 421 |
 | + |  | 5 784 064 |  |  |  |  | 5 784 064 |  |
-| 25 | Commission nationale du débat | 1 500 000 | 796 251 |  |  |  | 2 296 251 | 2 296 251 |
-| + | public | 1 204 498 | 530 570 |  |  |  | 1 735 068 |  |
-| 26 | Autorité de contrôle des | 940 000 | 497 058 |  |  |  | 1 437 058 | 1 437 058 |
-| + | nuisances aéroportuaires | 872 553 | 456 396 |  |  |  | 1 328 949 |  |
+| 25 | Commission nationale du débat public | 1 500 000 | 796 251 |  |  |  | 2 296 251 | 2 296 251 |
+| + |  | 1 204 498 | 530 570 |  |  |  | 1 735 068 |  |
+| 26 | Autorité de contrôle des nuisances aéroportuaires | 940 000 | 497 058 |  |  |  | 1 437 058 | 1 437 058 |
+| + |  | 872 553 | 456 396 |  |  |  | 1 328 949 |  |
 |  | (ACNUSA) (libellé modifié) |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 3 219 650 290 | 536 764 151 | 16 555 188 | 20 466 980 |  | 3 793 436 609 | 4 015 768 513 |
 | Ouvertures par voie de FDC et ADP |  | \+197 246 471 | \+9 262 474 |  |  |  | \+206 508 945 |  |
@@ -18096,10 +18096,10 @@ Le bilan stratégique du programme 217 avec près des deux tiers des prévisions
 |  | , (libellé modifié) |  |  |  |  |  |  |  |
 | 24 | Personnels oeuvrant dans le domaine des transports aériens | 9 194 421 |  |  |  |  | 9 194 421 | 9 194 421 |
 | + |  | 5 784 064 |  |  |  |  | 5 784 064 |  |
-| 25 | Commission nationale du débat | 1 500 000 | 796 251 |  |  |  | 2 296 251 | 2 296 251 |
-| + | public | 1 204 498 | 533 891 |  |  |  | 1 738 389 |  |
-| 26 | Autorité de contrôle des | 940 000 | 497 058 |  |  |  | 1 437 058 | 1 437 058 |
-| + | nuisances aéroportuaires | 872 553 | 485 962 |  |  |  | 1 358 515 |  |
+| 25 | Commission nationale du débat public | 1 500 000 | 796 251 |  |  |  | 2 296 251 | 2 296 251 |
+| + |  | 1 204 498 | 533 891 |  |  |  | 1 738 389 |  |
+| 26 | Autorité de contrôle des nuisances aéroportuaires | 940 000 | 497 058 |  |  |  | 1 437 058 | 1 437 058 |
+| + |  | 872 553 | 485 962 |  |  |  | 1 358 515 |  |
 |  | (ACNUSA) (libellé modifié) |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 3 219 650 290 | 324 197 185 | 18 533 500 | 19 378 430 |  | 3 581 759 405 | 3 804 091 309 |
 | Ouvertures par voie de FDC et ADP |  | \+197 246 471 | \+9 262 474 |  |  |  | \+206 508 945 |  |
@@ -18177,10 +18177,10 @@ Le bilan stratégique du programme 217 avec près des deux tiers des prévisions
 | + |  | 24 642 766 |  |  |  |  |  | 24 642 766 |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |  |
-| 25 | Commission nationale du débat | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
-| + | public | 1 270 357 | 828 291 |  |  |  |  | 2 098 648 |
-| 26 | Autorité de contrôle des | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
-| + | nuisances aéroportuaires | 685 514 | 367 278 |  |  |  |  | 1 052 792 |
+| 25 | Commission nationale du débat public | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
+| + |  | 1 270 357 | 828 291 |  |  |  |  | 2 098 648 |
+| 26 | Autorité de contrôle des nuisances aéroportuaires | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
+| + |  | 685 514 | 367 278 |  |  |  |  | 1 052 792 |
 |  | (ACNUSA) (libellé modifié) |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 3 283 458 296 | 569 948 777 | 3 801 909 | 19 497 453 |  | 3 876 706 435 | 3 892 983 435 |
 | Total des AE consommées |  | 3 332 141 599 | 519 006 304 | 11 019 722 | 19 703 037 | 1 029 |  | 3 881 745 790 |
@@ -18255,10 +18255,10 @@ Consommations sur le titre 1 : -125 901
 | + |  | 24 642 766 |  |  |  |  |  | 24 642 766 |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |  |
-| 25 | Commission nationale du débat | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
-| + | public | 1 270 357 | 837 309 |  |  |  |  | 2 107 666 |
-| 26 | Autorité de contrôle des | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
-| + | nuisances aéroportuaires | 685 514 | 321 648 |  |  |  |  | 1 007 162 |
+| 25 | Commission nationale du débat public | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
+| + |  | 1 270 357 | 837 309 |  |  |  |  | 2 107 666 |
+| 26 | Autorité de contrôle des nuisances aéroportuaires | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
+| + |  | 685 514 | 321 648 |  |  |  |  | 1 007 162 |
 |  | (ACNUSA) (libellé modifié) |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 3 283 458 296 | 563 867 343 | 6 827 792 | 18 720 032 |  | 3 872 873 463 | 3 889 150 463 |
 | Total des CP consommés |  | 3 332 141 599 | 540 100 344 | 24 630 050 | 19 193 835 | 912 |  | 3 916 066 764 |

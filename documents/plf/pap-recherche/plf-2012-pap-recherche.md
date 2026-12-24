@@ -1521,10 +1521,10 @@ Part des étudiants étrangers inscrits en Master et en Doctorat (non titulaires
 |  | unité | Périmètre | Réalisé 2006 | Réalisé 2007 | Réalisé 2008 | Réalisé 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | inscrits en 2ème cycle | % | nouveau champ | - | 13,5 | 14,1 | 14,7 |
-| + inscrits en 2ème cycle | % | ancien champ | 14,5 | 15,4 | 16,1 | 16,6 |
+| inscrits en 2ème cycle | % | ancien champ | 14,5 | 15,4 | 16,1 | 16,6 |
 | ... dont étudiants OCDE | % | nouveau champ | - | 2,6 | 2,7 | 2,8 |
 | ... dont étudiants OCDE | % | ancien champ | 2,9 | 2,9 | 3 | 3,1 |
-| + inscrits en 3ème cycle | % | - | 29,3 | 31,4 | 33,4 | 34,7 |
+| inscrits en 3ème cycle | % | - | 29,3 | 31,4 | 33,4 | 34,7 |
 | ... dont étudiants OCDE | % | - | 6,8 | 7 | 7,2 | 7,4 |
 <!-- /tableau -->
 
@@ -14469,12 +14469,12 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | (A1) RST sur les ressources, les milieux et leur biodiversité | 26 417 | 15 358 |  | 1 120 | 42 895 |
-| + (A2) RST sur les systèmes de production et de transformation associés | 39 204 | 17 012 |  | 1 663 | 57 879 |
-| + (A3) RST sur les systèmes socio-économiques associés | 8 127 | 4 036 |  | 343 | 12 506 |
-| + (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 6 813 | 3 690 |  | 291 | 10 794 |
+| (A2) RST sur les systèmes de production et de transformation associés | 39 204 | 17 012 |  | 1 663 | 57 879 |
+| (A3) RST sur les systèmes socio-économiques associés | 8 127 | 4 036 |  | 343 | 12 506 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 6 813 | 3 690 |  | 291 | 10 794 |
 | (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 20 304 | 10 205 |  | 858 | 31 367 |
-| + (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 495 | 1 763 |  | 275 | 8 533 |
-| + (A8) Moyens généraux et d’appui à la recherche | 22 895 | 19 318 |  | 2 450 | 44 663 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 495 | 1 763 |  | 275 | 8 533 |
+| (A8) Moyens généraux et d’appui à la recherche | 22 895 | 19 318 |  | 2 450 | 44 663 |
 | Total | 130 255 | 71 382 |  | 7 000 | 208 637 |
 <!-- /tableau -->
 

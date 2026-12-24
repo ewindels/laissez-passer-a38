@@ -10140,7 +10140,7 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | + | 8 572 | 870 |  | 1 345 | 10 787 |
 | Fonctions support | 2 129 | 1 360 |  | 403 | 3 892 |
 | + | 2 130 | 1 260 |  | 681 | 4 071 |
-| + recherche |  | 45 |  |  | 45 |
+| recherche |  | 45 |  |  | 45 |
 | + |  | 42 |  |  | 42 |
 | Total des crédits prévus | 10 699 | 2 335 |  | 1 055 | 14 089 |
 | Total des crédits consommés | 10 702 | 2 172 |  | 2 026 | 14 900 |

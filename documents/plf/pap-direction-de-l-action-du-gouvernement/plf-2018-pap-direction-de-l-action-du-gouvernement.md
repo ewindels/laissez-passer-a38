@@ -181,7 +181,7 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 | Construire l’État de l’âge numérique | 55 |
 | + | 55 |
 | › Crédits du secrétariat général pour la modernisation de l’action publique | 55 |
-| + (Modernisation des administrations) | 55 |
+| › (Modernisation des administrations) | 55 |
 | Total | 55 |
 | + | 55 |
 <!-- /tableau -->

@@ -4323,8 +4323,8 @@ Efficience des fonctions de soutien (sous-indicateur 8.1) La rationalisation de 
 |  | 04-02 Commandement et activités centralisées des forces aériennes |  | 4 211 000 |  |  |  | 4 211 000 | 4 952 000 |
 | + |  | 2 662 898 | 7 990 132 | 73 655 | 1 271 867 |  | 11 998 552 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-|  | 04-03 Activités des forces aériennes |  | 285 572 000 |  |  |  | 285 572 000 | 285 572 000 |
-| + | (nouveau) | 1 170 510 | 324 954 672 |  | 375 137 |  | 326 501 196 |  |
+|  | 04-03 Activités des forces aériennes (nouveau) |  | 285 572 000 |  |  |  | 285 572 000 | 285 572 000 |
+| + |  | 1 170 510 | 324 954 672 |  | 375 137 |  | 326 501 196 |  |
 |  | 04-04 Activités des forces aériennes stratégiques (nouveau) |  | 28 722 000 |  |  |  | 28 722 000 | 28 722 000 |
 | + |  | 226 918 | 33 102 092 |  |  |  | 33 329 010 |  |
 |  | 04-05 Ressources humaines des forces aériennes (nouveau) | 2 555 545 990 | 84 770 000 |  |  |  | 2 640 315 990 | 2 645 722 990 |
@@ -4408,8 +4408,8 @@ Consommations sur le titre 4 : 1 923
 |  | 04-02 Commandement et activités centralisées des forces aériennes |  | 4 211 000 |  |  |  | 4 211 000 | 4 952 000 |
 | + |  | 2 662 898 | 7 771 902 | 185 381 | 1 271 867 |  | 11 892 048 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-|  | 04-03 Activités des forces aériennes |  | 285 572 000 |  |  |  | 285 572 000 | 285 572 000 |
-| + | (nouveau) | 1 170 510 | 324 567 836 |  | 375 137 |  | 326 114 360 |  |
+|  | 04-03 Activités des forces aériennes (nouveau) |  | 285 572 000 |  |  |  | 285 572 000 | 285 572 000 |
+| + |  | 1 170 510 | 324 567 836 |  | 375 137 |  | 326 114 360 |  |
 |  | 04-04 Activités des forces aériennes stratégiques (nouveau) |  | 28 722 000 |  |  |  | 28 722 000 | 28 722 000 |
 | + |  | 226 918 | 33 095 803 |  |  |  | 33 322 721 |  |
 |  | 04-05 Ressources humaines des forces aériennes (nouveau) | 2 555 545 990 | 84 770 000 |  |  |  | 2 640 315 990 | 2 645 722 990 |
@@ -4491,7 +4491,7 @@ Consommations sur le titre 4 : 1 923
 |  | 02-28 Soutien des matériels tactiques | 120 092 837 | 325 571 880 | 2 790 000 |  |  | 448 454 717 | 449 872 457 |
 | + |  | 450 766 254 | 319 309 080 | 766 185 | 3 894 000 |  |  | 774 735 519 |
 |  | 02-30 Soutien des matériels aéronautiques | 10 633 813 | 262 400 080 |  |  |  | 273 033 893 | 274 505 916 |
-| + | - forces terrestres | 13 984 052 | 237 430 065 | 6 058 607 |  |  |  | 257 472 724 |
+|  | - forces terrestres | 13 984 052 | 237 430 065 | 6 058 607 |  |  |  | 257 472 724 |
 |  | 02-33 Soutien de l’homme | 0 | 285 897 482 | 25 051 000 |  |  | 310 948 482 | 311 569 912 |
 | + |  | 75 788 608 | 268 156 270 | 7 017 246 | 93 300 |  |  | 351 052 283 |
 |  | 02-34 Autres soutiens des forces terrestres | 21 405 358 | 11 887 473 | 79 922 000 | 6 503 000 |  | 119 717 831 | 128 227 073 |
@@ -4543,15 +4543,15 @@ Consommations sur le titre 4 : 1 923
 |  | 04-68 Activités des forces aériennes de défense et d’opérations aériennes | 64 850 305 | 11 584 000 |  |  |  | 76 434 305 | 76 434 305 |
 | + |  | 64 656 578 | 10 660 876 |  | 721 158 |  |  | 76 038 655 |
 |  | 04-69 Activités d’assistance et de sécurité | 53 522 123 | 200 000 |  |  |  | 53 722 123 | 53 722 123 |
-| + | - Gendarmerie de l’air | 48 956 620 | 216 907 |  |  |  |  | 49 173 527 |
+|  | - Gendarmerie de l’air | 48 956 620 | 216 907 |  |  |  |  | 49 173 527 |
 |  | 04-70 Soutien des matériels aéronautiques | 34 816 927 | 1 288 259 000 | 14 580 000 |  |  | 1 337 655 927 | 1 347 855 927 |
-| + | - forces aériennes | 37 526 580 | 910 069 908 | 51 806 829 |  |  |  | 999 403 317 |
+|  | - forces aériennes | 37 526 580 | 910 069 908 | 51 806 829 |  |  |  | 999 403 317 |
 |  | 04-73 Forces aériennes de soutien | 804 266 249 | 68 847 000 | 57 636 000 |  |  | 930 749 249 | 930 859 249 |
 | + |  | 913 356 799 | 94 068 188 | 26 804 544 |  |  |  | 1 034 229 531 |
 |  | 04-74 Soutien du réseau des bases des forces aériennes | 0 | 44 452 000 |  |  |  | 44 452 000 | 60 976 000 |
 | + |  | 120 298 | 58 271 199 | 65 026 |  |  |  | 58 456 523 |
-|  | 04-75 Service industriel aéronautique | 0 |  |  |  |  | 0 | 0 |
-| + | (SIAé) (personnel et fonctionnement) | -3 237 746 | 107 642 |  |  |  |  | -3 130 104 |
+|  | 04-75 Service industriel aéronautique (SIAé) (personnel et fonctionnement) | 0 |  |  |  |  | 0 | 0 |
+| + |  | -3 237 746 | 107 642 |  |  |  |  | -3 130 104 |
 |  | 04-76 Activités de préparation et de mise en service des capacités | 6 077 604 |  |  |  |  | 6 077 604 | 6 077 604 |
 | + |  | 13 706 544 | -33 |  |  |  |  | 13 706 511 |
 |  | opérationnelles des forces aériennes |  |  |  |  |  |  |  |
@@ -4567,12 +4567,12 @@ Consommations sur le titre 4 : 1 923
 | + |  | 19 265 969 | 61 686 606 | 1 221 187 |  |  |  | 82 173 762 |
 |  | 05-84 Service interarmées des munitions | 91 989 941 | 8 956 000 |  |  |  | 100 945 941 | 100 945 941 |
 | + |  | 82 216 457 | 7 583 693 | 2 070 388 |  |  |  | 91 870 538 |
-|  | 05-85 Service du commissariat aux | 341 481 689 | 27 590 333 | 12 300 667 |  |  | 381 372 689 | 381 372 689 |
-| + | armées | 265 286 313 | 30 449 883 | 5 962 102 |  |  |  | 301 698 298 |
-| › 06 | Surcoûts liés aux opérations | 310 000 000 | 270 000 000 |  | 50 000 000 |  | 630 000 000 | 685 800 000 |
-| + | extérieures | 315 417 833 | 344 495 912 | 553 782 | 68 727 727 |  |  | 729 195 254 |
-| › 07 | Surcoûts liés aux opérations | 360 000 |  |  |  |  | 360 000 | 360 000 |
-| + | intérieures | 6 216 487 |  |  |  |  |  | 6 216 487 |
+|  | 05-85 Service du commissariat aux armées | 341 481 689 | 27 590 333 | 12 300 667 |  |  | 381 372 689 | 381 372 689 |
+| + |  | 265 286 313 | 30 449 883 | 5 962 102 |  |  |  | 301 698 298 |
+| › 06 | Surcoûts liés aux opérations extérieures | 310 000 000 | 270 000 000 |  | 50 000 000 |  | 630 000 000 | 685 800 000 |
+| + |  | 315 417 833 | 344 495 912 | 553 782 | 68 727 727 |  |  | 729 195 254 |
+| › 07 | Surcoûts liés aux opérations intérieures | 360 000 |  |  |  |  | 360 000 | 360 000 |
+| + |  | 6 216 487 |  |  |  |  |  | 6 216 487 |
 | Total des AE prévues en LFI |  | 15 533 878 811 | 6 699 343 826 | 459 705 089 | 206 739 000 |  | 22 899 666 726 | 23 556 140 534 |
 | Total des AE consommées |  | 16 306 614 362 | 6 280 657 903 | 543 378 036 | 211 190 703 | 12 681 |  | 23 341 853 492 |
 <!-- /tableau -->
@@ -4626,7 +4626,7 @@ Consommations sur le titre 4 : 2 923
 |  | 02-28 Soutien des matériels tactiques | 120 092 837 | 365 501 880 | 3 630 000 |  |  | 489 224 717 | 490 642 457 |
 | + |  | 450 766 254 | 368 187 316 | -327 104 | 3 724 500 |  |  | 822 350 966 |
 |  | 02-30 Soutien des matériels aéronautiques | 10 633 813 | 226 923 202 |  |  |  | 237 557 015 | 239 029 038 |
-| + | - forces terrestres | 13 984 052 | 222 695 873 | 6 285 506 |  |  |  | 242 965 431 |
+|  | - forces terrestres | 13 984 052 | 222 695 873 | 6 285 506 |  |  |  | 242 965 431 |
 |  | 02-33 Soutien de l’homme | 0 | 285 897 482 | 25 051 000 |  |  | 310 948 482 | 311 569 912 |
 | + |  | 75 788 608 | 328 492 185 | 24 228 610 | 93 300 |  |  | 428 603 153 |
 |  | 02-34 Autres soutiens des forces terrestres | 21 405 358 | 11 887 473 | 82 132 000 | 6 503 000 |  | 121 927 831 | 130 437 073 |
@@ -4678,15 +4678,15 @@ Consommations sur le titre 4 : 2 923
 |  | 04-68 Activités des forces aériennes de défense et d’opérations aériennes | 64 850 305 | 11 584 000 |  |  |  | 76 434 305 | 76 434 305 |
 | + |  | 64 656 578 | 10 514 369 |  | 721 158 |  |  | 75 892 148 |
 |  | 04-69 Activités d’assistance et de sécurité | 53 522 123 | 200 000 |  |  |  | 53 722 123 | 53 722 123 |
-| + | - Gendarmerie de l’air | 48 956 620 | 213 172 |  |  |  |  | 49 169 792 |
+|  | - Gendarmerie de l’air | 48 956 620 | 213 172 |  |  |  |  | 49 169 792 |
 |  | 04-70 Soutien des matériels aéronautiques | 34 816 927 | 1 171 941 000 | 15 607 000 |  |  | 1 222 364 927 | 1 232 564 927 |
-| + | - forces aériennes | 37 526 580 | 1 103 414 603 | 36 368 265 |  |  |  | 1 177 309 448 |
+|  | - forces aériennes | 37 526 580 | 1 103 414 603 | 36 368 265 |  |  |  | 1 177 309 448 |
 |  | 04-73 Forces aériennes de soutien | 804 266 249 | 68 372 000 | 62 127 000 |  |  | 934 765 249 | 934 875 249 |
 | + |  | 913 356 799 | 111 876 927 | 34 575 066 |  |  |  | 1 059 808 792 |
 |  | 04-74 Soutien du réseau des bases des forces aériennes | 0 | 44 452 000 |  |  |  | 44 452 000 | 60 976 000 |
 | + |  | 120 298 | 62 370 827 | 51 644 |  |  |  | 62 542 769 |
-|  | 04-75 Service industriel aéronautique | 0 |  |  |  |  | 0 | 0 |
-| + | (SIAé) (personnel et fonctionnement) | -3 237 746 | 93 689 |  |  |  |  | -3 144 057 |
+|  | 04-75 Service industriel aéronautique (SIAé) (personnel et fonctionnement) | 0 |  |  |  |  | 0 | 0 |
+| + |  | -3 237 746 | 93 689 |  |  |  |  | -3 144 057 |
 |  | 04-76 Activités de préparation et de mise en service des capacités | 6 077 604 |  |  |  |  | 6 077 604 | 6 077 604 |
 | + |  | 13 706 544 | -33 |  |  |  |  | 13 706 511 |
 |  | opérationnelles des forces aériennes |  |  |  |  |  |  |  |
@@ -4702,12 +4702,12 @@ Consommations sur le titre 4 : 2 923
 | + |  | 19 265 969 | 47 266 829 | 3 510 096 |  |  |  | 70 042 894 |
 |  | 05-84 Service interarmées des munitions | 91 989 941 | 8 956 000 |  |  |  | 100 945 941 | 100 945 941 |
 | + |  | 82 216 457 | 3 522 304 | 107 177 |  |  |  | 85 845 938 |
-|  | 05-85 Service du commissariat aux | 341 481 689 | 27 590 333 | 12 300 667 |  |  | 381 372 689 | 381 372 689 |
-| + | armées | 265 286 313 | 22 562 487 | 1 758 865 |  |  |  | 289 607 665 |
-| › 06 | Surcoûts liés aux opérations | 310 000 000 | 270 000 000 |  | 50 000 000 |  | 630 000 000 | 685 800 000 |
-| + | extérieures | 315 417 833 | 341 932 621 | 729 327 | 68 727 727 |  |  | 726 807 508 |
-| › 07 | Surcoûts liés aux opérations | 360 000 |  |  |  |  | 360 000 | 360 000 |
-| + | intérieures | 6 216 487 |  |  |  |  |  | 6 216 487 |
+|  | 05-85 Service du commissariat aux armées | 341 481 689 | 27 590 333 | 12 300 667 |  |  | 381 372 689 | 381 372 689 |
+| + |  | 265 286 313 | 22 562 487 | 1 758 865 |  |  |  | 289 607 665 |
+| › 06 | Surcoûts liés aux opérations extérieures | 310 000 000 | 270 000 000 |  | 50 000 000 |  | 630 000 000 | 685 800 000 |
+| + |  | 315 417 833 | 341 932 621 | 729 327 | 68 727 727 |  |  | 726 807 508 |
+| › 07 | Surcoûts liés aux opérations intérieures | 360 000 |  |  |  |  | 360 000 | 360 000 |
+| + |  | 6 216 487 |  |  |  |  |  | 6 216 487 |
 | Total des CP prévus en LFI |  | 15 533 878 811 | 6 029 530 948 | 434 256 089 | 206 739 000 |  | 22 204 404 848 | 22 860 878 656 |
 | Total des CP consommés |  | 16 306 614 362 | 6 593 760 637 | 332 637 038 | 212 334 222 | 18 168 |  | 23 445 367 825 |
 <!-- /tableau -->
@@ -5003,8 +5003,8 @@ Autorisations d’engagement Crédits de paiement
 | › | 04-02 Commandement et activités centralisées des forces aériennes |  | 4 211 000 | 4 952 000 |  | 4 211 000 | 4 952 000 |
 | + |  | 2 662 898 | 9 335 654 | 11 998 552 | 2 662 898 | 9 229 150 | 11 892 048 |
 | › | (nouveau) |  |  |  |  |  |  |
-| › | 04-03 Activités des forces aériennes |  | 285 572 000 | 285 572 000 |  | 285 572 000 | 285 572 000 |
-| + | (nouveau) | 1 170 510 | 325 330 686 | 326 501 196 | 1 170 510 | 324 943 850 | 326 114 360 |
+| › | 04-03 Activités des forces aériennes (nouveau) |  | 285 572 000 | 285 572 000 |  | 285 572 000 | 285 572 000 |
+| + |  | 1 170 510 | 325 330 686 | 326 501 196 | 1 170 510 | 324 943 850 | 326 114 360 |
 | › | 04-04 Activités des forces aériennes stratégiques (nouveau) |  | 28 722 000 | 28 722 000 |  | 28 722 000 | 28 722 000 |
 | + |  | 226 918 | 33 102 092 | 33 329 010 | 226 918 | 33 095 803 | 33 322 721 |
 | › | 04-05 Ressources humaines des forces aériennes (nouveau) | 2 555 545 990 | 84 770 000 | 2 645 722 990 | 2 555 545 990 | 84 770 000 | 2 645 722 990 |
@@ -13035,17 +13035,17 @@ Les crédits de l'action sociale recouvrent principalement les dépenses suivant
 | › OB | Formation et instruction | 9 017 652 | 8 758 944 | -258 708 | 9 008 623 | 8 135 133 | -873 490 | 120 856 | Nombre de jours de formation | 67,3 |
 | › OB | Action sociale – Prestations interministérielles | 7 768 177 | 6 248 775 | -1 519 402 | 7 768 177 | 6 103 382 | -1 664 795 | 5 086 152 | Nombre de repas | 1,2 |
 | › OB | Action sociale – accompagnement RH en faveur du handicap | 100 638 | 531 319 | 430 681 | 100 638 | 775 740 | 675 102 | 259 | Nombre de bénéficiaires | 2 995 |
-|  | Action RH pour l'insertion |  |  |  |  |  |  | 253 | Nombre de jours de formation | 705,7 |
-| + OB | des personnes handicapées (*) |  | 202 335 | 202 335 |  | 178 543 | 178 543 |  |  |  |
+| OB | Action RH pour l'insertion des personnes handicapées (*) |  |  |  |  |  |  | 253 | Nombre de jours de formation | 705,7 |
+| + |  |  | 202 335 | 202 335 |  | 178 543 | 178 543 |  |  |  |
 |  | Prestations ministérielles Action sociale – | 68 839 119 | 68 362 211 | -476 908 | 68 754 134 | 67 352 164 | -1 401 970 |  | bâtie développée M2 de surface | 7,2 |
-|  | - dont soutien structures |  |  |  |  |  |  | 207 943 | Nombre de berceaux | 9448 |
-| + | (centres sociaux, MEACS, | 1 754 477 | 1 724 643 | -29 834 | 1 754 477 | 1 505 536 | -248 941 |  | ressortissant Nombre de | 7,58 |
-| + | etc.) |  |  |  |  |  |  |  | ressortissant Nombre de | 103,4 |
+|  | - dont soutien structures (centres sociaux, MEACS, etc.) |  |  |  |  |  |  | 207 943 | Nombre de berceaux | 9448 |
+| + |  | 1 754 477 | 1 724 643 | -29 834 | 1 754 477 | 1 505 536 | -248 941 |  | ressortissant Nombre de | 7,58 |
+| + |  |  |  |  |  |  |  |  | ressortissant Nombre de | 103,4 |
 |  | - dont garde d’enfants | 3 336 624 | 4 418 561 | 1 081 937 | 3 336 624 | 4 119 379 | 782 755 | 436 | d'association Nombre | 45 369 |
 | › OB | - dont autres actions sociales (ASCC à l’étranger) | 2 520 000 | 3 561 426 | 1 041 426 | 2 520 000 | 2 945 466 | 425 466 | 388 398 | bénéficiaires Nombre de | 55,7 |
 |  | - dont subvention IGeSA | 41 617 792 | 40 165 379 | -1 452 413 | 41 617 792 | 40 158 777 | -1 459 015 | 388 398 | d'opération Nombre | 103 950 |
 |  | - dont subventions associations | 1 212 484 | 1 179 584 | -32 900 | 1 212 484 | 1 179 584 | -32 900 | 26 | bénéficiaire Nombre de | 386,4 |
-| + | organismes de PSC - dont aide aux | 17 794 645 | 16 812 618 | - 982 027 | 17 709 660 | 16 839 472 | -870 188 | 302 287 |  |  |
+|  | organismes de PSC - dont aide aux | 17 794 645 | 16 812 618 | - 982 027 | 17 709 660 | 16 839 472 | -870 188 | 302 287 |  |  |
 |  | - dont construction de crèches | 103 097 | 0 | -103 097 | 103 097 | 103 950 | 853 | 1 |  |  |
 |  | - dont chèques sociaux | 500 000 | 500 000 | 0 | 500 000 | 500 000 | 0 | 1 294 |  |  |
 | › OB | Frais de gestion pour prestation administrative | 600 000 | 735 171 | 135 171 | 600 000 | 735 171 | 135 171 | NA | NA | NA |
@@ -15689,8 +15689,8 @@ S’agissant des intérêts moratoires, les résultats 2013 mettent en évidence
 |  | 09-75 Opérer en milieu hostile - Autres opérations et conduire des opérations |  | 158 565 781 | 368 719 701 |  | 527 285 482 | 527 585 482 |
 | + |  |  | 232 392 193 | 231 656 877 | 11 395 120 | 475 444 190 |  |
 |  | spéciales |  |  |  |  |  |  |
-|  | 09-76 Opérer en milieu hostile - CARACAL |  | 2 430 070 | 22 026 629 |  | 24 456 699 | 24 456 699 |
-| + | (libellé modifié) |  | 936 134 | 15 852 514 |  | 16 788 648 |  |
+|  | 09-76 Opérer en milieu hostile - CARACAL (libellé modifié) |  | 2 430 070 | 22 026 629 |  | 24 456 699 | 24 456 699 |
+| + |  |  | 936 134 | 15 852 514 |  | 16 788 648 |  |
 |  | 09-77 Opérer en milieu hostile - |  | 4 556 122 | 22 654 178 |  | 27 210 300 | 27 210 300 |
 |  | SCORPION |  | 1 944 960 | 14 744 844 |  | 16 689 804 |  |
 | › 09-87 | Opérer en milieu hostile - Armement individuel du fantassin (AIF) (nouveau) |  |  |  |  |  |  |
@@ -16005,8 +16005,8 @@ S’agissant des intérêts moratoires, les résultats 2013 mettent en évidence
 |  | 09-75 Opérer en milieu hostile - Autres opérations et conduire des opérations |  | 65 140 575 | 337 062 424 |  | 402 202 999 | 402 202 999 |
 | + |  |  | 222 208 792 | 228 156 862 | 14 608 800 |  | 464 974 454 |
 |  | spéciales |  |  |  |  |  |  |
-|  | 09-76 Opérer en milieu hostile - CARACAL |  | 6 213 480 | 25 436 520 |  | 31 650 000 | 31 650 000 |
-| + | (libellé modifié) |  | 310 217 | 7 649 755 |  |  | 7 959 972 |
+|  | 09-76 Opérer en milieu hostile - CARACAL (libellé modifié) |  | 6 213 480 | 25 436 520 |  | 31 650 000 | 31 650 000 |
+| + |  |  | 310 217 | 7 649 755 |  |  | 7 959 972 |
 |  | 09-77 Opérer en milieu hostile - |  |  | 26 903 247 |  | 26 903 247 | 26 903 247 |
 |  | SCORPION |  | 1 569 871 | 26 821 533 |  |  | 28 391 404 |
 | › 10 | Protection et sauvegarde |  | 26 755 798 | 401 479 321 |  | 428 235 119 | 428 235 119 |
