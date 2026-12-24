@@ -286,16 +286,12 @@ Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation 
 | + | PLF 2025 | 1 319 592 126 | \+9,21 % |  | 1 319 592 126 | \+9,21 % |  |
 | 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2024 | 8 000 000 |  |  | 8 000 000 |  |  |
 | + | PLF 2025 | 8 000 000 |  |  | 8 000 000 |  |  |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | LFI 2024 | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | LFI 2024 | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
 | + | PLF 2025 | 94 000 000 | -92,47 % |  | 94 000 000 | -92,47 % |  |
-| + Résilience (FRR) européenne au titre du volet « |  |  |  |  |  |  |  |
-| + Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |  |  |
 | 02 – Ségur investissement du PNRR | LFI 2024 | 906 900 000 |  |  | 906 900 000 |  |  |
 | + | PLF 2025 | 94 000 000 | -89,64 % |  | 94 000 000 | -89,64 % |  |
-| 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires | LFI 2024 | 342 000 000 |  |  | 342 000 000 |  |  |
+| 03 – Neutralisation des pertes de recettes de la branche Maladie au titre des fonctionnaires territoriaux suite à la bascule de taux Maladie/CNRACL | LFI 2024 | 342 000 000 |  |  | 342 000 000 |  |  |
 | + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| + territoriaux suite à la bascule de taux |  |  |  |  |  |  |  |
-| + Maladie/CNRACL |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 2 732 481 268 |  |  | 2 735 781 268 |  |  |
 | + | PLF 2025 | 1 651 091 790 | -39,58 % |  | 1 643 321 770 | -39,93 % |  |
 <!-- /tableau -->
@@ -332,10 +328,10 @@ Les prévisions (de 2023 à 2027) ont été réalisées par une incrémentation 
 | + | PLF 2025 | 1 327 592 126 | \+9,15 % |  | 1 327 592 126 | \+9,15 % |  |
 | + | Prévision indicative 2026 | 1 396 129 530 | \+5,16 % |  | 1 396 129 530 | \+5,16 % |  |
 | + | Prévision indicative 2027 | 1 493 023 987 | \+6,94 % |  | 1 493 023 987 | \+6,94 % |  |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | LFI 2024 | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | LFI 2024 | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
 | + | PLF 2025 | 94 000 000 | -92,47 % |  | 94 000 000 | -92,47 % |  |
-| + Résilience (FRR) européenne au titre du volet « | Prévision indicative 2026 | 519 400 000 | \+452,55 % |  | 519 400 000 | \+452,55 % |  |
-| + Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision indicative 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| + | Prévision indicative 2026 | 519 400 000 | \+452,55 % |  | 519 400 000 | \+452,55 % |  |
+| + | Prévision indicative 2027 |  | -100,00 % |  |  | -100,00 % |  |
 | Titre 3 – Dépenses de fonctionnement | LFI 2024 | 1 248 900 000 |  |  | 1 248 900 000 |  |  |
 | + | PLF 2025 | 94 000 000 | -92,47 % |  | 94 000 000 | -92,47 % |  |
 | + | Prévision indicative 2026 | 519 400 000 | \+452,55 % |  | 519 400 000 | \+452,55 % |  |

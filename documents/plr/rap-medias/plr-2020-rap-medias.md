@@ -4105,12 +4105,10 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres soutiens aux industries | Budget initial | 1 305 | 11 710 | 11 820 | 53 152 | 48 443 | 0 | 0 | 66 166 | 61 568 |
+| Autres soutiens aux industries cinématographiques et audiovisuelles | Budget initial | 1 305 | 11 710 | 11 820 | 53 152 | 48 443 | 0 | 0 | 66 166 | 61 568 |
 | + | Compte financier * | 1 245 | 28 696 | 28 446 | 106 037 | 95 303 | 0 | 0 | 135 978 | 124 993 |
-| + cinématographiques et audiovisuelles |  |  |  |  |  |  |  |  |  |  |
-| Distribution, diffusion et promotion du cinéma et | Budget initial | 6 531 | 2 426 | 2 515 | 174 291 | 176 398 | 49 163 | 49 163 | 232 411 | 234 607 |
+| Distribution, diffusion et promotion du cinéma et de l'audiovisuel | Budget initial | 6 531 | 2 426 | 2 515 | 174 291 | 176 398 | 49 163 | 49 163 | 232 411 | 234 607 |
 | + | Compte financier * | 6 231 | 1 755 | 1 747 | 184 397 | 185 874 | 33 274 | 33 078 | 225 657 | 226 930 |
-| + de l'audiovisuel |  |  |  |  |  |  |  |  |  |  |
 | Fonctions support | Budget initial | 13 606 | 12 107 | 13 033 | 0 | 0 | 5 925 | 7 260 | 31 639 | 33 899 |
 | + | Compte financier * | 12 642 | 9 636 | 9 392 | 0 | 0 | 6 458 | 6 844 | 28 736 | 28 877 |
 | Industries techniques et innovation | Budget initial | 906 | 0 | 0 | 23 522 | 22 366 | 0 | 57 | 24 427 | 23 329 |

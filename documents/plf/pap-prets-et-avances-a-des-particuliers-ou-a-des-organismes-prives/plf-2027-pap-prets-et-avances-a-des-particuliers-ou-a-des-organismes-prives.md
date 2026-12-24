@@ -245,12 +245,12 @@ Enfin, la mission retrace les avances remboursables et les prêts bonifiés dest
 | › 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - Charles-de-Gaulle | 2027 |  | 0 | 121 785 310 |  |
 | + | 2028 |  | 0 | 0 |  |
 | + | 2029 |  | 0 | 0 |  |
-| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le | 2027 |  | 0 | 0 | 0 |
+| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | 2027 |  | 0 | 0 | 0 |
 | + | 2028 |  | 0 | 0 | 0 |
-| + conflit en Ukraine | 2029 |  | 0 | 0 | 0 |
-| › 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | 2027 |  | 0 | 0 |  |
+| + | 2029 |  | 0 | 0 | 0 |
+| › 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | 2027 |  | 0 | 0 |  |
 | + | 2028 |  | 0 | 0 |  |
-| + Ukraine | 2029 |  | 0 | 0 |  |
+| + | 2029 |  | 0 | 0 |  |
 | Total | 2027 | 51 054 459 | 230 050 000 | 351 835 310 | -300 780 851 |
 | + | 2028 | 156 168 364 | 100 050 000 | 100 050 000 | \+56 118 364 |
 | + | 2029 | 79 894 696 | 100 050 000 | 100 050 000 | -20 155 304 |
@@ -310,16 +310,14 @@ Les recettes correspondent :
 | + | PLF 2027 | 100 000 000 | \+33,33 % |  | 100 000 000 | \+33,33 % |  |
 | 01 – Prêts pour le développement économique et social | LFI 2026 | 75 000 000 |  |  | 75 000 000 |  |  |
 | + | PLF 2027 | 100 000 000 | \+33,33 % |  | 100 000 000 | \+33,33 % |  |
-| 878 – Soutien à la filière nickel en Nouvelle | LFI 2026 | 290 000 000 |  |  | 290 000 000 |  |  |
-| + Calédonie | PLF 2027 | 130 000 000 | -55,17 % |  | 130 000 000 | -55,17 % |  |
-| 01 – Soutien à la filière nickel en Nouvelle- | LFI 2026 | 290 000 000 |  |  | 290 000 000 |  |  |
-| + Calédonie | PLF 2027 | 130 000 000 | -55,17 % |  | 130 000 000 | -55,17 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - | LFI 2026 |  |  |  | 150 000 000 |  |  |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | LFI 2026 | 290 000 000 |  |  | 290 000 000 |  |  |
+| + | PLF 2027 | 130 000 000 | -55,17 % |  | 130 000 000 | -55,17 % |  |
+| 01 – Soutien à la filière nickel en Nouvelle-Calédonie | LFI 2026 | 290 000 000 |  |  | 290 000 000 |  |  |
+| + | PLF 2027 | 130 000 000 | -55,17 % |  | 130 000 000 | -55,17 % |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - Charles-de-Gaulle | LFI 2026 |  |  |  | 150 000 000 |  |  |
 | + | PLF 2027 |  |  |  | 121 785 310 | -18,81 % |  |
-| + Charles-de-Gaulle |  |  |  |  |  |  |  |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2026 |  |  |  | 150 000 000 |  |  |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2026 |  |  |  | 150 000 000 |  |  |
 | + | PLF 2027 |  |  |  | 121 785 310 | -18,81 % |  |
-| + Charles de Gaulle |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 365 050 000 |  |  | 515 050 000 |  |  |
 | + | PLF 2027 | 230 050 000 | -36,98 % |  | 351 835 310 | -31,69 % |  |
 <!-- /tableau -->
@@ -348,15 +346,15 @@ Les recettes correspondent :
 | + | PLF 2027 | 100 000 000 | \+33,33 % |  | 100 000 000 | \+33,33 % |  |
 | + | Prévision indicative 2028 | 100 000 000 |  |  | 100 000 000 |  |  |
 | + | Prévision indicative 2029 | 100 000 000 |  |  | 100 000 000 |  |  |
-| 878 – Soutien à la filière nickel en Nouvelle | LFI 2026 | 290 000 000 |  |  | 290 000 000 |  |  |
-| + Calédonie | PLF 2027 | 130 000 000 | -55,17 % |  | 130 000 000 | -55,17 % |  |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | LFI 2026 | 290 000 000 |  |  | 290 000 000 |  |  |
+| + | PLF 2027 | 130 000 000 | -55,17 % |  | 130 000 000 | -55,17 % |  |
 | + | Prévision indicative 2028 |  | -100,00 % |  |  | -100,00 % |  |
 | Titre 7 – Dépenses d’opérations financières | LFI 2026 | 290 000 000 |  |  | 290 000 000 |  |  |
 | + | PLF 2027 | 130 000 000 | -55,17 % |  | 130 000 000 | -55,17 % |  |
 | + | Prévision indicative 2028 |  | -100,00 % |  |  | -100,00 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - | LFI 2026 |  |  |  | 150 000 000 |  |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris - Charles-de-Gaulle | LFI 2026 |  |  |  | 150 000 000 |  |  |
 | + | PLF 2027 |  |  |  | 121 785 310 | -18,81 % |  |
-| + Charles-de-Gaulle | Prévision indicative 2028 |  |  |  |  | -100,00 % |  |
+| + | Prévision indicative 2028 |  |  |  |  | -100,00 % |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2026 |  |  |  | 150 000 000 |  |  |
 | + | PLF 2027 |  |  |  | 121 785 310 | -18,81 % |  |
 | + | Prévision indicative 2028 |  |  |  |  | -100,00 % |  |

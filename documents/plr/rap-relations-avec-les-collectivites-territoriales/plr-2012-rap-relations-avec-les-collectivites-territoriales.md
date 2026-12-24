@@ -423,10 +423,10 @@ Sur les décisions de subventions DGE et DDR, les données ne sont pas disponibl
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux projets des communes | Prévision LFI 2012 |  | 685 051 757 | 685 051 757 | 685 051 757 |
-| + | et groupements de communes | Consommation 2012 | -138 827 | 636 361 550 | 636 222 723 |  |
-| 02 | Dotation générale de | Prévision LFI 2012 |  | 130 229 312 | 130 229 312 | 130 229 312 |
-| + | décentralisation | Consommation 2012 |  | 130 550 219 | 130 550 219 |  |
+| 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2012 |  | 685 051 757 | 685 051 757 | 685 051 757 |
+| + |  | Consommation 2012 | -138 827 | 636 361 550 | 636 222 723 |  |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2012 |  | 130 229 312 | 130 229 312 | 130 229 312 |
+| + |  | Consommation 2012 |  | 130 550 219 | 130 550 219 |  |
 | Total des AE prévues en LFI |  |  |  | 815 281 069 | 815 281 069 | 815 281 069 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 988 101 |  | \+1 988 101 |  |
@@ -441,10 +441,10 @@ Sur les décisions de subventions DGE et DDR, les données ne sont pas disponibl
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux projets des communes | Prévision LFI 2012 |  | 650 340 945 | 650 340 945 | 650 340 945 |
-| + | et groupements de communes | Consommation 2012 | -56 833 | 613 098 799 | 613 041 966 |  |
-| 02 | Dotation générale de | Prévision LFI 2012 |  | 130 229 312 | 130 229 312 | 130 229 312 |
-| + | décentralisation | Consommation 2012 |  | 130 404 321 | 130 404 321 |  |
+| 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2012 |  | 650 340 945 | 650 340 945 | 650 340 945 |
+| + |  | Consommation 2012 | -56 833 | 613 098 799 | 613 041 966 |  |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2012 |  | 130 229 312 | 130 229 312 | 130 229 312 |
+| + |  | Consommation 2012 |  | 130 404 321 | 130 404 321 |  |
 | Total des CP prévus en LFI |  |  |  | 780 570 257 | 780 570 257 | 780 570 257 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -8 643 364 |  | -8 643 364 |  |
@@ -464,10 +464,10 @@ Sur les décisions de subventions DGE et DDR, les données ne sont pas disponibl
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux projets des communes | Prévision LFI 2011 |  |  | 685 091 757 | 685 091 757 | 685 091 757 |
-| + | et groupements de communes | Consommation 2011 | -22 574 | -2 077 | 631 429 852 |  | 631 405 201 |
-| 02 | Dotation générale de | Prévision LFI 2011 |  |  | 130 164 507 | 130 164 507 | 130 164 507 |
-| + | décentralisation | Consommation 2011 |  |  | 130 232 555 |  | 130 232 555 |
+| 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2011 |  |  | 685 091 757 | 685 091 757 | 685 091 757 |
+| + |  | Consommation 2011 | -22 574 | -2 077 | 631 429 852 |  | 631 405 201 |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2011 |  |  | 130 164 507 | 130 164 507 | 130 164 507 |
+| + |  | Consommation 2011 |  |  | 130 232 555 |  | 130 232 555 |
 | Total des AE prévues en LFI |  |  |  |  | 815 256 264 | 815 256 264 | 815 256 264 |
 | Total des AE consommées |  |  | -22 574 | -2 077 | 761 662 407 |  | 761 637 756 |
 <!-- /tableau -->
@@ -479,10 +479,10 @@ Sur les décisions de subventions DGE et DDR, les données ne sont pas disponibl
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux projets des communes | Prévision LFI 2011 |  |  | 645 758 500 | 645 758 500 | 645 758 500 |
-| + | et groupements de communes | Consommation 2011 | 784 881 | -2 077 | 611 743 853 |  | 612 526 657 |
-| 02 | Dotation générale de | Prévision LFI 2011 |  |  | 130 164 507 | 130 164 507 | 130 164 507 |
-| + | décentralisation | Consommation 2011 |  |  | 130 407 599 |  | 130 407 599 |
+| 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2011 |  |  | 645 758 500 | 645 758 500 | 645 758 500 |
+| + |  | Consommation 2011 | 784 881 | -2 077 | 611 743 853 |  | 612 526 657 |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2011 |  |  | 130 164 507 | 130 164 507 | 130 164 507 |
+| + |  | Consommation 2011 |  |  | 130 407 599 |  | 130 407 599 |
 | Total des CP prévus en LFI |  |  |  |  | 775 923 007 | 775 923 007 | 775 923 007 |
 | Total des CP consommés |  |  | 784 881 | -2 077 | 742 151 452 |  | 742 934 256 |
 <!-- /tableau -->
@@ -597,10 +597,10 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux projets des | Prévision LFI |  | 685 051 757 | 685 051 757 |  | 650 340 945 | 650 340 945 |
-| + | communes et groupements de communes | Consommation |  | 636 222 723 | 636 222 723 |  | 613 041 966 | 613 041 966 |
-| 02 | Dotation générale de | Prévision LFI |  | 130 229 312 | 130 229 312 |  | 130 229 312 | 130 229 312 |
-| + | décentralisation | Consommation |  | 130 550 219 | 130 550 219 |  | 130 404 321 | 130 404 321 |
+| 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI |  | 685 051 757 | 685 051 757 |  | 650 340 945 | 650 340 945 |
+| + |  | Consommation |  | 636 222 723 | 636 222 723 |  | 613 041 966 | 613 041 966 |
+| 02 | Dotation générale de décentralisation | Prévision LFI |  | 130 229 312 | 130 229 312 |  | 130 229 312 | 130 229 312 |
+| + |  | Consommation |  | 130 550 219 | 130 550 219 |  | 130 404 321 | 130 404 321 |
 | Total des crédits prévus en LFI |  |  |  | 815 281 069 | 815 281 069 |  | 780 570 257 | 780 570 257 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+1 988 101 | \+1 988 101 | 0 | -8 643 364 | -8 643 364 |
 | Total des crédits ouverts |  |  | 0 | 817 269 170 | 817 269 170 | 0 | 771 926 893 | 771 926 893 |
@@ -901,10 +901,10 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Aides à l’équipement des | Prévision LFI 2012 | 224 455 969 | 224 455 969 |
-| + | départements | Consommation 2012 | 211 774 374 |  |
-| 02 | Dotation générale de | Prévision LFI 2012 | 268 403 378 | 268 403 378 |
-| + | décentralisation | Consommation 2012 | 268 890 551 |  |
+| 01 | Aides à l’équipement des départements | Prévision LFI 2012 | 224 455 969 | 224 455 969 |
+| + |  | Consommation 2012 | 211 774 374 |  |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2012 | 268 403 378 | 268 403 378 |
+| + |  | Consommation 2012 | 268 890 551 |  |
 | Total des AE prévues en LFI |  |  | 492 859 347 | 492 859 347 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -3 770 582 |  |
@@ -919,10 +919,10 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Aides à l’équipement des | Prévision LFI 2012 | 224 455 969 | 224 455 969 |
-| + | départements | Consommation 2012 | 211 775 201 |  |
-| 02 | Dotation générale de | Prévision LFI 2012 | 268 403 378 | 268 403 378 |
-| + | décentralisation | Consommation 2012 | 268 890 551 |  |
+| 01 | Aides à l’équipement des départements | Prévision LFI 2012 | 224 455 969 | 224 455 969 |
+| + |  | Consommation 2012 | 211 775 201 |  |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2012 | 268 403 378 | 268 403 378 |
+| + |  | Consommation 2012 | 268 890 551 |  |
 | Total des CP prévus en LFI |  |  | 492 859 347 | 492 859 347 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -7 731 252 |  |
@@ -942,10 +942,10 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides à l’équipement des | Prévision LFI 2011 |  | 224 455 969 | 224 455 969 | 224 455 969 |
-| + | départements | Consommation 2011 | 182 165 | 205 917 628 |  | 206 099 793 |
-| 02 | Dotation générale de | Prévision LFI 2011 |  | 267 250 246 | 267 250 246 | 267 250 246 |
-| + | décentralisation | Consommation 2011 |  | 267 690 613 |  | 267 690 613 |
+| 01 | Aides à l’équipement des départements | Prévision LFI 2011 |  | 224 455 969 | 224 455 969 | 224 455 969 |
+| + |  | Consommation 2011 | 182 165 | 205 917 628 |  | 206 099 793 |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2011 |  | 267 250 246 | 267 250 246 | 267 250 246 |
+| + |  | Consommation 2011 |  | 267 690 613 |  | 267 690 613 |
 | Total des AE prévues en LFI |  |  |  | 491 706 215 | 491 706 215 | 491 706 215 |
 | Total des AE consommées |  |  | 182 165 | 473 608 241 |  | 473 790 406 |
 <!-- /tableau -->
@@ -957,10 +957,10 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides à l’équipement des | Prévision LFI 2011 |  | 224 455 969 | 224 455 969 | 224 455 969 |
-| + | départements | Consommation 2011 | 182 165 | 205 308 072 |  | 205 490 237 |
-| 02 | Dotation générale de | Prévision LFI 2011 |  | 267 250 246 | 267 250 246 | 267 250 246 |
-| + | décentralisation | Consommation 2011 |  | 267 690 613 |  | 267 690 613 |
+| 01 | Aides à l’équipement des départements | Prévision LFI 2011 |  | 224 455 969 | 224 455 969 | 224 455 969 |
+| + |  | Consommation 2011 | 182 165 | 205 308 072 |  | 205 490 237 |
+| 02 | Dotation générale de décentralisation | Prévision LFI 2011 |  | 267 250 246 | 267 250 246 | 267 250 246 |
+| + |  | Consommation 2011 |  | 267 690 613 |  | 267 690 613 |
 | Total des CP prévus en LFI |  |  |  | 491 706 215 | 491 706 215 | 491 706 215 |
 | Total des CP consommés |  |  | 182 165 | 472 998 685 |  | 473 180 850 |
 <!-- /tableau -->
@@ -1046,10 +1046,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aides à l’équipement des | Prévision LFI |  | 224 455 969 | 224 455 969 |  | 224 455 969 | 224 455 969 |
-| + | départements | Consommation |  | 211 774 374 | 211 774 374 |  | 211 775 201 | 211 775 201 |
-| 02 | Dotation générale de | Prévision LFI |  | 268 403 378 | 268 403 378 |  | 268 403 378 | 268 403 378 |
-| + | décentralisation | Consommation |  | 268 890 551 | 268 890 551 |  | 268 890 551 | 268 890 551 |
+| 01 | Aides à l’équipement des départements | Prévision LFI |  | 224 455 969 | 224 455 969 |  | 224 455 969 | 224 455 969 |
+| + |  | Consommation |  | 211 774 374 | 211 774 374 |  | 211 775 201 | 211 775 201 |
+| 02 | Dotation générale de décentralisation | Prévision LFI |  | 268 403 378 | 268 403 378 |  | 268 403 378 | 268 403 378 |
+| + |  | Consommation |  | 268 890 551 | 268 890 551 |  | 268 890 551 | 268 890 551 |
 | Total des crédits prévus en LFI |  |  |  | 492 859 347 | 492 859 347 |  | 492 859 347 | 492 859 347 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -3 770 582 | -3 770 582 | 0 | -7 731 252 | -7 731 252 |
 | Total des crédits ouverts |  |  | 0 | 489 088 765 | 489 088 765 | 0 | 485 128 095 | 485 128 095 |
@@ -1932,9 +1932,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | Prévision LFI |  | 131 051 268 | 131 051 268 |  | 124 051 268 | 124 051 268 |
 | + |  | Consommation |  | 146 262 156 | 146 262 156 |  | 153 532 992 | 153 532 992 |
-| 02 | Administration des relations avec les collectivités | Prévision LFI |  | 1 858 000 | 1 933 000 |  | 1 858 000 | 1 933 000 |
+| 02 | Administration des relations avec les collectivités territoriales | Prévision LFI |  | 1 858 000 | 1 933 000 |  | 1 858 000 | 1 933 000 |
 | + |  | Consommation |  | 2 388 917 | 2 388 917 |  | 2 387 363 | 2 387 363 |
-| + | territoriales |  |  |  |  |  |  |  |
 | 03 | Dotation générale de décentralisation | Prévision LFI |  | 221 125 427 | 221 125 427 |  | 221 125 427 | 221 125 427 |
 | + |  | Consommation |  | 221 129 207 | 221 129 207 |  | 221 230 913 | 221 230 913 |
 | 04 | Dotations Outre-Mer | Prévision LFI |  | 152 020 817 | 152 020 817 |  | 152 020 817 | 152 020 817 |

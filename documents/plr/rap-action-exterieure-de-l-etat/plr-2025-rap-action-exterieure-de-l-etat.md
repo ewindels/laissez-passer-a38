@@ -1110,9 +1110,8 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 | + | Consommation 2025 | 138 334 685 | 70 066 716 |  | 5 056 720 |  | 213 458 121 |  |
 | 02 – Action européenne | Prévision LFI 2025 | 11 982 088 | 15 000 |  | 159 954 234 |  | 171 951 322 | 171 951 322 |
 | + | Consommation 2025 | 17 103 507 | 3 418 |  | 111 760 204 |  | 128 867 130 |  |
-| 03 – Dépenses de personnel concourant au programme | Prévision LFI 2025 | 90 302 258 |  |  |  |  | 90 302 258 | 90 302 258 |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2025 | 90 302 258 |  |  |  |  | 90 302 258 | 90 302 258 |
 | + | Consommation 2025 | 94 654 512 |  |  |  |  | 94 654 512 |  |
-| + "Diplomatie culturelle et d'influence" |  |  |  |  |  |  |  |  |
 | 04 – Contributions internationales | Prévision LFI 2025 |  |  |  | 644 256 440 |  | 644 256 440 | 644 256 440 |
 | + | Consommation 2025 |  |  |  | 622 352 721 |  | 622 352 721 |  |
 | 05 – Coopération de sécurité et de défense | Prévision LFI 2025 | 82 482 213 | 5 552 072 |  | 30 077 123 |  | 118 111 408 | 118 111 408 |
@@ -1121,15 +1120,12 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 | + | Consommation 2025 | 197 833 054 | 126 729 354 | 12 503 802 | 164 812 |  | 337 231 021 |  |
 | 07 – Réseau diplomatique | Prévision LFI 2025 | 477 732 191 | 206 514 983 | 73 907 044 |  |  | 758 154 218 | 763 154 218 |
 | + | Consommation 2025 | 375 048 362 | 223 542 459 | 55 765 507 | 867 064 | 552 415 | 655 775 807 |  |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2025 | 172 043 247 |  |  |  |  | 172 043 247 | 172 043 247 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2025 | 172 043 247 |  |  |  |  | 172 043 247 | 172 043 247 |
 | + | Consommation 2025 | 162 951 960 |  |  |  |  | 162 951 960 |  |
-| + "Solidarité à l'égard des pays en développement" |  |  |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action "Offre d'un service | Prévision LFI 2025 | 206 693 388 |  |  |  |  | 206 693 388 | 206 693 388 |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | Prévision LFI 2025 | 206 693 388 |  |  |  |  | 206 693 388 | 206 693 388 |
 | + | Consommation 2025 | 207 239 604 |  |  |  |  | 207 239 604 |  |
-| + public de qualité aux français à l'étranger" |  |  |  |  |  |  |  |  |
-| 10 – Personnel concourant à l'action "Instruction des | Prévision LFI 2025 | 64 408 720 |  |  |  |  | 64 408 720 | 64 408 720 |
+| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | Prévision LFI 2025 | 64 408 720 |  |  |  |  | 64 408 720 | 64 408 720 |
 | + | Consommation 2025 | 61 304 970 |  |  |  |  | 61 304 970 |  |
-| + demandes de visa" |  |  |  |  |  |  |  |  |
 | 11 – Conférence des Nations unies sur l'océan | Prévision LFI 2025 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  |  |  |  | 0 |  |
 | Total des AE prévues en LFI 1 339 439 190 379 684 977 86 950 873 839 294 550 0 |  |  |  |  |  |  | 2 645 369 590 | 2 650 629 590 |
@@ -1195,9 +1191,8 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 | + | Consommation 2024 | 73 031 680 | 45 618 553 | 56 636 | 5 746 832 |  |  | 124 453 701 |
 | 02 – Action européenne | Prévision LFI 2024 | 11 891 587 | 15 000 |  | 199 537 612 |  | 211 444 199 | 211 444 199 |
 | + | Consommation 2024 | 12 537 082 | 6 762 |  | 152 011 338 |  |  | 164 555 182 |
-| 03 – Dépenses de personnel concourant au programme | Prévision LFI 2024 | 84 794 416 |  |  |  |  | 84 794 416 | 84 794 416 |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2024 | 84 794 416 |  |  |  |  | 84 794 416 | 84 794 416 |
 | + | Consommation 2024 | 84 682 884 |  |  |  |  |  | 84 682 884 |
-| + "Diplomatie culturelle et d'influence" |  |  |  |  |  |  |  |  |
 | 04 – Contributions internationales | Prévision LFI 2024 |  |  |  | 728 878 952 |  | 728 878 952 | 728 878 952 |
 | + | Consommation 2024 |  |  |  | 671 144 975 |  |  | 671 144 975 |
 | 05 – Coopération de sécurité et de défense | Prévision LFI 2024 | 80 601 738 | 4 591 832 |  | 34 345 813 |  | 119 539 383 | 119 539 383 |
@@ -1206,15 +1201,12 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 | + | Consommation 2024 | 164 915 112 | 123 165 808 | 12 747 774 | 144 093 |  |  | 300 972 786 |
 | 07 – Réseau diplomatique | Prévision LFI 2024 | 467 959 453 | 217 119 411 | 105 813 080 |  |  | 790 891 944 | 795 941 944 |
 | + | Consommation 2024 | 462 735 419 | 222 180 476 | 81 926 013 | 277 780 | 172 042 |  | 767 291 730 |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2024 | 169 447 597 |  |  |  |  | 169 447 597 | 169 447 597 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2024 | 169 447 597 |  |  |  |  | 169 447 597 | 169 447 597 |
 | + | Consommation 2024 | 163 395 195 |  |  |  |  |  | 163 395 195 |
-| + "Solidarité à l'égard des pays en développement" |  |  |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action "Offre d'un service | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
-| + public de qualité aux français à l'étranger" |  |  |  |  |  |  |  |  |
-| 10 – Personnel concourant à l'action "Instruction des | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
-| + demandes de visa" |  |  |  |  |  |  |  |  |
 | 11 – Conférence des Nations unies sur l'océan | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
 | Total des AE prévues en LFI 1 043 469 779 383 835 155 124 153 080 968 365 394 0 |  |  |  |  |  |  | 2 519 823 408 | 2 525 128 203 |
@@ -1235,9 +1227,8 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 | + | Consommation 2024 | 73 031 680 | 34 843 352 | 39 108 | 5 746 832 |  |  | 113 660 972 |
 | 02 – Action européenne | Prévision LFI 2024 | 11 891 587 | 15 000 |  | 199 537 612 |  | 211 444 199 | 211 444 199 |
 | + | Consommation 2024 | 12 537 082 | 13 762 |  | 152 011 338 |  |  | 164 562 182 |
-| 03 – Dépenses de personnel concourant au programme | Prévision LFI 2024 | 84 794 416 |  |  |  |  | 84 794 416 | 84 794 416 |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2024 | 84 794 416 |  |  |  |  | 84 794 416 | 84 794 416 |
 | + | Consommation 2024 | 84 682 884 |  |  |  |  |  | 84 682 884 |
-| + "Diplomatie culturelle et d'influence" |  |  |  |  |  |  |  |  |
 | 04 – Contributions internationales | Prévision LFI 2024 |  |  |  | 728 878 952 |  | 728 878 952 | 728 878 952 |
 | + | Consommation 2024 |  |  |  | 670 894 975 |  |  | 670 894 975 |
 | 05 – Coopération de sécurité et de défense | Prévision LFI 2024 | 80 601 738 | 4 591 832 |  | 34 345 813 |  | 119 539 383 | 119 539 383 |
@@ -1246,15 +1237,12 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 | + | Consommation 2024 | 164 915 112 | 129 125 839 | 10 978 788 | 133 688 |  |  | 305 153 428 |
 | 07 – Réseau diplomatique | Prévision LFI 2024 | 467 959 453 | 217 119 411 | 94 275 244 |  |  | 779 354 108 | 784 404 108 |
 | + | Consommation 2024 | 462 735 419 | 221 836 972 | 74 910 157 | 277 780 | 172 042 |  | 759 932 370 |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2024 | 169 447 597 |  |  |  |  | 169 447 597 | 169 447 597 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2024 | 169 447 597 |  |  |  |  | 169 447 597 | 169 447 597 |
 | + | Consommation 2024 | 163 395 195 |  |  |  |  |  | 163 395 195 |
-| + "Solidarité à l'égard des pays en développement" |  |  |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action "Offre d'un service | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
-| + public de qualité aux français à l'étranger" |  |  |  |  |  |  |  |  |
-| 10 – Personnel concourant à l'action "Instruction des | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
+| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
-| + demandes de visa" |  |  |  |  |  |  |  |  |
 | 11 – Conférence des Nations unies sur l'océan | Prévision LFI 2024 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2024 |  |  |  |  |  |  | 0 |
 | Total des CP prévus en LFI 1 043 469 779 392 467 204 113 715 244 968 365 394 0 |  |  |  |  |  |  | 2 518 017 621 | 2 523 322 416 |
@@ -1479,20 +1467,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de l'action diplomatique |  | 81 799 787 52 887 594 138 334 685 75 123 436 |  | 134 837 381 213 458 121 | 81 799 787 52 887 594 138 334 685 85 762 899 |  | 134 837 381 224 097 584 |
 | 02 – Action européenne |  | 11 982 088 159 969 234 17 103 507 111 763 623 |  | 171 951 322 128 867 130 | 11 982 088 159 969 234 17 103 507 111 763 623 |  | 171 951 322 128 867 130 |
-| 03 – Dépenses de personnel concourant | Prévision LFI | 90 302 258 |  | 90 302 258 | 90 302 258 |  | 90 302 258 |
-| + au programme "Diplomatie culturelle et d'influence" | Consommation | 94 654 512 |  | 94 654 512 | 94 654 512 |  | 94 654 512 |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 90 302 258 |  | 90 302 258 | 90 302 258 |  | 90 302 258 |
+| + | Consommation | 94 654 512 |  | 94 654 512 | 94 654 512 |  | 94 654 512 |
 | 04 – Contributions internationales |  | 644 256 440 622 352 721 |  | 644 256 440 622 352 721 | 644 256 440 622 602 721 |  | 644 256 440 622 602 721 |
 | 05 – Coopération de sécurité et de défense |  | 82 482 213 35 629 195 69 403 866 32 708 911 |  | 118 111 408 102 112 777 | 82 482 213 35 629 195 69 403 866 34 613 833 |  | 118 111 408 104 017 699 |
 | 06 – Soutien |  | 151 995 298 132 765 910 197 833 054 139 397 967 |  | 284 871 208 337 231 021 | 151 995 298 141 111 850 197 833 054 147 364 767 |  | 293 217 148 345 197 820 |
 | 07 – Réseau diplomatique |  | 477 732 191 280 422 027 375 048 362 280 727 445 |  | 763 154 218 655 775 807 | 477 732 191 276 645 099 375 048 362 287 896 802 |  | 759 377 290 662 945 164 |
-| 08 – Dépenses de personnels concourant | Prévision LFI | 172 043 247 |  | 172 043 247 | 172 043 247 |  | 172 043 247 |
-| + au programme "Solidarité à l'égard des pays en développement" | Consommation | 162 951 960 |  | 162 951 960 | 162 951 960 |  | 162 951 960 |
-| 09 – Personnel concourant à l'action "Offre | Prévision LFI | 206 693 388 |  | 206 693 388 | 206 693 388 |  | 206 693 388 |
-| + d'un service public de qualité aux français à l'étranger" | Consommation | 207 239 604 |  | 207 239 604 | 207 239 604 |  | 207 239 604 |
-| 10 – Personnel concourant à l'action | Prévision LFI | 64 408 720 |  | 64 408 720 | 64 408 720 |  | 64 408 720 |
-| + "Instruction des demandes de visa" | Consommation | 61 304 970 |  | 61 304 970 | 61 304 970 |  | 61 304 970 |
-| 11 – Conférence des Nations unies sur | Prévision LFI |  |  | 0 |  |  | 0 |
-| + l'océan | Consommation |  |  | 0 |  |  | 0 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI | 172 043 247 |  | 172 043 247 | 172 043 247 |  | 172 043 247 |
+| + | Consommation | 162 951 960 |  | 162 951 960 | 162 951 960 |  | 162 951 960 |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | Prévision LFI | 206 693 388 |  | 206 693 388 | 206 693 388 |  | 206 693 388 |
+| + | Consommation | 207 239 604 |  | 207 239 604 | 207 239 604 |  | 207 239 604 |
+| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | Prévision LFI | 64 408 720 |  | 64 408 720 | 64 408 720 |  | 64 408 720 |
+| + | Consommation | 61 304 970 |  | 61 304 970 | 61 304 970 |  | 61 304 970 |
+| 11 – Conférence des Nations unies sur l'océan | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 1 339 439 190 1 305 930 400 |  | 2 645 369 590 | 1 339 439 190 1 310 499 412 |  | 2 649 938 602 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+2 581 949 +19 077 781 |  | \+21 659 730 | \+2 581 949 +8 199 160 |  | \+10 781 109 |
 | Total des crédits ouverts |  | 1 342 021 139 1 325 008 181 |  | 2 667 029 320 | 1 342 021 139 1 318 698 572 |  | 2 660 719 711 |

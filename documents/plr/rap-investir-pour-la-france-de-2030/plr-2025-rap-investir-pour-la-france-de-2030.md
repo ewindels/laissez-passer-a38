@@ -624,8 +624,7 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 | 07 – Territoires d'innovation pédagogique | Prévision LFI 2025 |  | 0 | 0 |
 | + | Consommation 2025 |  | 0 |  |
 | Total des AE prévues en LFI 0 |  |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
 | Total des AE ouvertes 0 |  |  | 0 |  |
 | Total des AE consommées 0 |  |  | 0 |  |
 <!-- /tableau -->
@@ -1477,8 +1476,7 @@ Un retour cumulé de 210 M€ a été déclaré à fin 2025 pour les actions « 
 | 05 – Accélération du développement des écosystèmes d'innovation performants | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  |  | 0 |  |
 | Total des AE prévues en LFI 0 0 0 |  |  |  |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  |  |  | 0 |  |
 | Total des AE consommées 0 0 0 |  |  |  |  | 0 |  |
 <!-- /tableau -->
@@ -1625,8 +1623,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Intégration des SATT, incubateurs et accélérateurs | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
-| 02 – Fonds national post-maturation | Prévision LFI |  |  | 0 |  | 100 000 000 | 100 000 000 |
-| + "Frontier venture" | Consommation |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| 02 – Fonds national post-maturation "Frontier venture" | Prévision LFI |  |  | 0 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  |  | 0 |  | 100 000 000 | 100 000 000 |
 | 03 – Démonstrateurs et territoires d'innovation de grande ambition | Prévision LFI |  |  | 0 |  | 100 000 000 | 100 000 000 |
 | + | Consommation |  |  | 0 |  | 90 000 000 | 90 000 000 |
 | 04 – Nouveaux écosystèmes d'innovation | Prévision LFI |  |  | 0 |  |  | 0 |
@@ -4406,12 +4404,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Financements de l'écosystème ESRI | Prévision LFI |  |  | 0 |  | 120 000 000 | 120 000 000 |
-| + et valorisation | Consommation |  | -145 000 000 | -145 000 000 |  | 298 400 000 | 298 400 000 |
-| 02 – Aides à l'innovation « bottom-up » | Prévision LFI |  |  | 0 |  | 463 634 101 | 463 634 101 |
-| + (subventions et prêts) | Consommation |  | 387 000 000 | 387 000 000 |  | 520 409 225 | 520 409 225 |
-| 03 – Aides à l’innovation « bottom-up » | Prévision LFI |  |  | 0 |  | 195 000 000 | 195 000 000 |
-| + (fonds propres) | Consommation |  |  | 0 |  |  | 0 |
+| 01 – Financements de l'écosystème ESRI et valorisation | Prévision LFI |  |  | 0 |  | 120 000 000 | 120 000 000 |
+| + | Consommation |  | -145 000 000 | -145 000 000 |  | 298 400 000 | 298 400 000 |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | Prévision LFI |  |  | 0 |  | 463 634 101 | 463 634 101 |
+| + | Consommation |  | 387 000 000 | 387 000 000 |  | 520 409 225 | 520 409 225 |
+| 03 – Aides à l’innovation « bottom-up » (fonds propres) | Prévision LFI |  |  | 0 |  | 195 000 000 | 195 000 000 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * |  | 0 | 0 | 0 | 0 | 778 634 101 | 778 634 101 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+242 000 000 | \+242 000 000 |  | \+40 175 124 | \+40 175 124 |
 | Total des crédits ouverts |  | 0 | 242 000 000 | 242 000 000 | 0 | 818 809 225 | 818 809 225 |

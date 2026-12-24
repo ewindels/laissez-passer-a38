@@ -298,14 +298,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2007 | 260 000 | 260 000 |
-| + | l’amélioration de l’habitat | Consommation 2007 | 69 644 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
+| + |  | Consommation 2007 | 69 644 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2007 | 560 000 | 560 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2007 | 701 300 |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2007 | 560 000 | 560 000 |
+| + |  | Consommation 2007 | 701 300 |  |
 | Totaux des AE prévues en LFI |  |  | 930 000 | 930 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Totaux des AE ouvertes |  |  | 930 000 |  |
 | Totaux des AE consommées |  |  | 770 944 |  |
 <!-- /tableau -->
@@ -318,14 +317,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2007 | 260 000 | 260 000 |
-| + | l’amélioration de l’habitat | Consommation 2007 | 74 047 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
+| + |  | Consommation 2007 | 74 047 |  |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2007 | 560 000 | 560 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2007 | 701 300 |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2007 | 560 000 | 560 000 |
+| + |  | Consommation 2007 | 701 300 |  |
 | Totaux des CP prévus en LFI |  |  | 930 000 | 930 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Totaux des CP ouverts |  |  | 930 000 |  |
 | Totaux des CP consommés |  |  | 775 347 |  |
 <!-- /tableau -->
@@ -342,13 +340,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de | Prévision LFI 2006 |  |  | 150 000 | 150 000 | 150 000 |
-| + | l’État pour l’acquisition de moyens de transport | Consommation 2006 |  |  | 26 109 |  | 26 109 |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2006 |  |  | 300 000 | 300 000 | 300 000 |
-| + | l’amélioration de l’habitat | Consommation 2006 | 2 668 | 1 067 | 118 501 |  | 122 236 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2006 |  |  | 150 000 | 150 000 | 150 000 |
+| + |  | Consommation 2006 |  |  | 26 109 |  | 26 109 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2006 |  |  | 300 000 | 300 000 | 300 000 |
+| + |  | Consommation 2006 | 2 668 | 1 067 | 118 501 |  | 122 236 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2006 |  |  | 500 000 | 500 000 | 500 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2006 |  |  | 501 100 |  | 501 100 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2006 |  |  | 500 000 | 500 000 | 500 000 |
+| + |  | Consommation 2006 |  |  | 501 100 |  | 501 100 |
 | 05 | Prêts pour le développement économique et social |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Totaux des AE prévues en LFI |  |  |  |  | 10 950 000 | 10 950 000 | 10 950 000 |
 | Totaux des AE consommées |  |  | 2 668 | 1 067 | 645 710 |  | 649 445 |
@@ -364,13 +362,13 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de | Prévision LFI 2006 |  |  | 150 000 | 150 000 | 150 000 |
-| + | l’État pour l’acquisition de moyens de transport | Consommation 2006 |  |  | 26 109 |  | 26 109 |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2006 |  |  | 300 000 | 300 000 | 300 000 |
-| + | l’amélioration de l’habitat | Consommation 2006 |  |  | 109 597 |  | 109 597 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2006 |  |  | 150 000 | 150 000 | 150 000 |
+| + |  | Consommation 2006 |  |  | 26 109 |  | 26 109 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2006 |  |  | 300 000 | 300 000 | 300 000 |
+| + |  | Consommation 2006 |  |  | 109 597 |  | 109 597 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2006 |  |  | 500 000 | 500 000 | 500 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2006 |  |  | 501 100 |  | 501 100 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2006 |  |  | 500 000 | 500 000 | 500 000 |
+| + |  | Consommation 2006 |  |  | 501 100 |  | 501 100 |
 | 05 | Prêts pour le développement économique et social |  |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
 | Totaux des CP prévus en LFI |  |  |  |  | 10 950 000 | 10 950 000 | 10 950 000 |
 | Totaux des CP consommés |  |  |  |  | 636 806 |  | 636 806 |
@@ -499,11 +497,11 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
-| 02 | Avances aux agents de l’État | Prévision LFI |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
-| + | pour l’amélioration de l’habitat | Consommation |  | 69 644 | 69 644 |  | 74 047 | 74 047 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI |  | 260 000 | 260 000 |  | 260 000 | 260 000 |
+| + |  | Consommation |  | 69 644 | 69 644 |  | 74 047 | 74 047 |
 | 03 | Avances aux associations participant à des tâches d’intérêt général |  |  |  |  |  |  |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI |  | 560 000 | 560 000 |  | 560 000 | 560 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation |  | 701 300 | 701 300 |  | 701 300 | 701 300 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI |  | 560 000 | 560 000 |  | 560 000 | 560 000 |
+| + |  | Consommation |  | 701 300 | 701 300 |  | 701 300 | 701 300 |
 | Totaux des crédits prévus en LFI |  |  |  | 930 000 | 930 000 |  | 930 000 | 930 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
 | Totaux des crédits ouverts |  |  |  | 930 000 | 930 000 |  | 930 000 | 930 000 |

@@ -347,8 +347,8 @@ En 2021, le montant de l’ensemble des cofinancements privés des bénéficiair
 | + | PLF 2025 |  |  |  | 778 634 101 | -52,88 % |  |
 | 01 – Financements de l'écosystème ESRI et valorisation | LFI 2024 |  |  |  | 220 000 000 |  |  |
 | + | PLF 2025 |  |  |  | 120 000 000 | -45,45 % |  |
-| 02 – Aides à l'innovation « bottom-up » | LFI 2024 |  |  |  | 727 500 000 |  |  |
-| + (subventions et prêts) | PLF 2025 |  |  |  | 463 634 101 | -36,27 % |  |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | LFI 2024 |  |  |  | 727 500 000 |  |  |
+| + | PLF 2025 |  |  |  | 463 634 101 | -36,27 % |  |
 | 03 – Aides à l’innovation « bottom-up » (fonds propres) | LFI 2024 |  |  |  | 705 000 000 |  |  |
 | + | PLF 2025 |  |  |  | 195 000 000 | -72,34 % |  |
 | Totaux | LFI 2024 |  |  |  | 7 701 710 000 |  |  |

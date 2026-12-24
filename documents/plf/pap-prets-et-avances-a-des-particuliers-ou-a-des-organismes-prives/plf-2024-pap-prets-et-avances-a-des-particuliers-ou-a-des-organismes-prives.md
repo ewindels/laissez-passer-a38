@@ -252,12 +252,12 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 | › 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 2024 |  | 300 000 000 | 367 200 000 |  |
 | + | 2025 |  | 0 | 219 500 000 |  |
 | + | 2026 |  | 0 | 150 728 119 |  |
-| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le | 2024 |  | 0 | 0 |  |
+| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | 2024 |  | 0 | 0 |  |
 | + | 2025 |  | 0 | 0 |  |
-| + conflit en Ukraine | 2026 |  | 0 | 0 |  |
-| › 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | 2024 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
+| › 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | 2024 |  | 0 | 0 |  |
 | + | 2025 |  | 0 | 0 |  |
-| + Ukraine | 2026 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
 | Total | 2024 | 94 665 809 | 375 050 000 | 453 250 000 | -358 584 191 |
 | + | 2025 | 113 585 855 | 75 050 000 | 294 550 000 | -180 964 145 |
 | + | 2026 | 105 683 774 | 75 050 000 | 225 778 119 | -120 094 345 |
@@ -324,14 +324,12 @@ Ainsi, afin de clarifier le suivi du remboursement de ce prêt, il paraît plus 
 | + | PLF 2024 | 75 000 000 |  |  | 75 000 000 |  |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2023 |  |  |  | 31 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 11 000 000 | -64,52 % |  |
-| 01 – Prêts octroyés dans le cadre du plan Nano | LFI 2023 |  |  |  | 31 000 000 |  |  |
-| + 2022 | PLF 2024 |  |  |  | 11 000 000 | -64,52 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
+| 01 – Prêts octroyés dans le cadre du plan Nano 2022 | LFI 2023 |  |  |  | 31 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 11 000 000 | -64,52 % |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
 | + | PLF 2024 | 300 000 000 | \+50,00 % |  | 367 200 000 | -5,46 % |  |
-| + Charles de Gaulle |  |  |  |  |  |  |  |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
 | + | PLF 2024 | 300 000 000 | \+50,00 % |  | 367 200 000 | -5,46 % |  |
-| + Charles de Gaulle |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 275 050 000 |  |  | 494 450 000 |  |  |
 | + | PLF 2024 | 375 050 000 | \+36,36 % |  | 453 250 000 | -8,33 % |  |
 <!-- /tableau -->
@@ -366,9 +364,9 @@ Ainsi, afin de clarifier le suivi du remboursement de ce prêt, il paraît plus 
 | › Titre 7 – Dépenses d’opérations financières | LFI 2023 |  |  |  | 31 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 11 000 000 | -64,52 % |  |
 | + | Prévision indicative 2025 |  |  |  |  | -100,00 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
 | + | PLF 2024 | 300 000 000 | \+50,00 % |  | 367 200 000 | -5,46 % |  |
-| + Charles de Gaulle | Prévision indicative 2025 |  | -100,00 % |  | 219 500 000 | -40,22 % |  |
+| + | Prévision indicative 2025 |  | -100,00 % |  | 219 500 000 | -40,22 % |  |
 | + | Prévision indicative 2026 |  |  |  | 150 728 119 | -31,33 % |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
 | + | PLF 2024 | 300 000 000 | \+50,00 % |  | 367 200 000 | -5,46 % |  |

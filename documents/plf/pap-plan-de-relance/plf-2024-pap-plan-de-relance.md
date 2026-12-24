@@ -290,9 +290,8 @@ A ce stade de mise en œuvre du plan de relance, l’évaluation ex post de la r
 | + | PLF 2024 |  |  |  | 27 400 000 | -89,62 % |  |
 | 03 – Plan de soutien à l'export | LFI 2023 |  |  |  | 8 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 8 000 000 |  |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation | LFI 2023 |  |  |  | 30 000 000 |  |  |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2023 |  |  |  | 30 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 20 585 600 | -31,38 % |  |
-| + des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | LFI 2023 |  |  |  | 42 000 000 | -100,00 % |  |
 | 06 – Commandes militaires | LFI 2023 |  |  |  | 36 500 000 |  |  |
 | + | PLF 2024 |  |  |  | 10 000 000 | -72,60 % |  |
@@ -2079,9 +2078,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
 | 03 – Plan de soutien à l'export | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
 | 06 – Commandes militaires | LFI 2023 | 0 | 0 | 0 | 0 | 0 |
@@ -2101,9 +2099,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 0 | 0 | 27 400 000 | 27 400 000 | 0 |
 | 03 – Plan de soutien à l'export | LFI 2023 | 0 | 0 | 8 000 000 | 8 000 000 | 0 |
 | + | PLF 2024 | 0 | 0 | 8 000 000 | 8 000 000 | 0 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | LFI 2023 | 30 000 000 | 0 | 0 | 30 000 000 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | LFI 2023 | 30 000 000 | 0 | 0 | 30 000 000 | 0 |
 | + | PLF 2024 | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 0 |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | LFI 2023 | 17 000 000 | 10 000 000 | 15 000 000 | 42 000 000 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
 | 06 – Commandes militaires | LFI 2023 | 0 | 36 500 000 | 0 | 36 500 000 | 0 |

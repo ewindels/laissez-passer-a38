@@ -329,9 +329,8 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 731 – Opérations en capital intéressant les participations financières de l'État | LFI 2023 | 10 531 000 000 |  |  | 10 531 000 000 |  |  |
 | + | PLF 2024 | 3 387 000 000 | -67,84 % |  | 3 387 000 000 | -67,84 % |  |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts | LFI 2023 | 10 331 000 000 |  |  | 10 331 000 000 |  |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | LFI 2023 | 10 331 000 000 |  |  | 10 331 000 000 |  |  |
 | + | PLF 2024 | 3 180 000 000 | -69,22 % |  | 3 180 000 000 | -69,22 % |  |
-| + assimilés |  |  |  |  |  |  |  |
 | 03 – Achats ou souscriptions de titres, parts ou droits de société | LFI 2023 | 126 000 000 |  |  | 126 000 000 |  |  |
 | + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
 | 04 – Autres investissements financiers de nature patrimoniale | LFI 2023 | 74 000 000 |  |  | 74 000 000 |  |  |

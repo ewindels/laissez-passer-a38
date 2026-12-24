@@ -248,9 +248,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
 | 01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
-| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
-| + sanitaire |  |  |  |  |  |
 | 01 – Soutenir les entreprises dans leur reprise d'activité | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
 <!-- /tableau -->

@@ -1406,9 +1406,8 @@ Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adap
 | + | Consommation 2024 |  |  |  |  |  | 0 |  |
 | 03 – Dépenses de personnel | Prévision LFI 2024 | 66 271 937 |  |  |  |  | 66 271 937 | 66 271 937 |
 | + | Consommation 2024 | 63 364 013 |  |  |  |  | 63 364 013 |  |
-| 04 – Convention Etat - Société anonyme de composition et | Prévision LFI 2024 |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2024 |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
 | + | Consommation 2024 |  | 27 698 276 |  |  |  | 27 698 276 |  |
-| + d'impression des journaux officiels |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 66 271 937 37 716 509 7 296 400 0 0 |  |  |  |  |  |  | 111 284 846 | 111 284 846 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations -1 451 937 -3 357 375 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -4 809 312 |  |
@@ -1429,9 +1428,8 @@ Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adap
 | + | Consommation 2024 |  |  |  |  |  | 0 |  |
 | 03 – Dépenses de personnel | Prévision LFI 2024 | 66 271 937 |  |  |  |  | 66 271 937 | 66 271 937 |
 | + | Consommation 2024 | 63 364 013 |  |  |  |  | 63 364 013 |  |
-| 04 – Convention Etat - Société anonyme de composition et | Prévision LFI 2024 |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2024 |  | 30 000 000 |  |  |  | 30 000 000 | 30 000 000 |
 | + | Consommation 2024 |  | 27 713 234 |  |  |  | 27 713 234 |  |
-| + d'impression des journaux officiels |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 66 271 937 37 706 509 3 480 000 0 0 |  |  |  |  |  |  | 107 458 446 | 107 458 446 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations -1 451 937 -2 357 375 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -3 809 312 |  |
@@ -1457,9 +1455,8 @@ Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adap
 | + | Consommation 2023 |  |  |  |  |  | 0 |
 | 03 – Dépenses de personnel | Prévision LFI 2023 | 65 315 475 |  |  |  | 65 315 475 | 65 315 475 |
 | + | Consommation 2023 | 63 507 851 |  |  |  |  | 63 507 851 |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
 | + | Consommation 2023 |  | 27 041 523 |  |  |  | 27 041 523 |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 65 315 475 38 192 556 3 287 000 0 |  |  |  |  |  | 106 795 031 | 106 795 031 |
 | Total des AE consommées 63 507 851 33 238 990 2 924 218 5 004 |  |  |  |  |  |  | 99 676 063 |
 <!-- /tableau -->
@@ -1477,9 +1474,8 @@ Outre le réaménagement de ces espaces pour les rendre plus qualitatifs et adap
 | + | Consommation 2023 |  |  |  |  |  | 0 |
 | 03 – Dépenses de personnel | Prévision LFI 2023 | 65 315 475 |  |  |  | 65 315 475 | 65 315 475 |
 | + | Consommation 2023 | 63 507 851 |  |  |  |  | 63 507 851 |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
 | + | Consommation 2023 |  | 27 026 523 |  |  |  | 27 026 523 |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 65 315 475 38 192 556 2 197 000 0 |  |  |  |  |  | 105 705 031 | 105 705 031 |
 | Total des CP consommés 63 507 851 33 566 068 2 454 413 5 004 |  |  |  |  |  |  | 99 533 336 |
 <!-- /tableau -->

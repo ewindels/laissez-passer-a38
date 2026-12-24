@@ -1471,8 +1471,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | › 04.06 – Garantie du risque exportateur |  |  | 30 000 000 | 30 000 000 | 30 000 000 |
 | 05 – Autres garanties |  |  | 500 000 | 500 000 | 500 000 |
 | Total des AE prévues en LFI |  |  | 104 090 000 | 104 090 000 | 104 090 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
 | Total des AE ouvertes |  | 104 090 000 |  | 104 090 000 |  |
 | Total des AE consommées |  | 18 154 957 | 26 476 444 | 44 631 401 |  |
 <!-- /tableau -->
@@ -1504,8 +1503,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | › 04.06 – Garantie du risque exportateur |  |  | 30 000 000 | 30 000 000 | 30 000 000 |
 | 05 – Autres garanties |  |  | 500 000 | 500 000 | 500 000 |
 | Total des CP prévus en LFI |  |  | 104 090 000 | 104 090 000 | 104 090 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
 | Total des CP ouverts |  | 104 090 000 |  | 104 090 000 |  |
 | Total des CP consommés |  | 18 154 957 | 26 476 444 | 44 631 401 |  |
 <!-- /tableau -->
@@ -1523,10 +1521,10 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |
-| 02 – Soutien au domaine social, | Prévision LFI 2017 | 21 900 000 | 21 900 000 |
-| + logement, santé | Consommation 2017 | 32 200 000 | 32 200 000 |
-| 03 – Financement des entreprises et | Prévision LFI 2017 | 4 000 000 | 4 000 000 |
-| + industrie | Consommation 2017 | 2 783 900 | 2 783 900 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2017 | 21 900 000 | 21 900 000 |
+| + | Consommation 2017 | 32 200 000 | 32 200 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2017 | 4 000 000 | 4 000 000 |
+| + | Consommation 2017 | 2 783 900 | 2 783 900 |
 | 04 – Développement international de l'économie française |  | 0 | 0 |
 | › 04.01 – Assurance-crédit |  | 0 | 0 |
 | › 04.02 – Assurance-prospection |  | 0 | 0 |
@@ -1550,10 +1548,10 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 – Agriculture et environnement |  | 1 000 000 | 1 000 000 |
-| 02 – Soutien au domaine social, | Prévision LFI 2017 | 21 900 000 | 21 900 000 |
-| + logement, santé | Consommation 2017 | 32 200 000 | 32 200 000 |
-| 03 – Financement des entreprises et | Prévision LFI 2017 | 4 000 000 | 4 000 000 |
-| + industrie | Consommation 2017 | 2 783 900 | 2 783 900 |
+| 02 – Soutien au domaine social, logement, santé | Prévision LFI 2017 | 21 900 000 | 21 900 000 |
+| + | Consommation 2017 | 32 200 000 | 32 200 000 |
+| 03 – Financement des entreprises et industrie | Prévision LFI 2017 | 4 000 000 | 4 000 000 |
+| + | Consommation 2017 | 2 783 900 | 2 783 900 |
 | 04 – Développement international de l'économie française |  | 0 | 0 |
 | › 04.01 – Assurance-crédit |  | 0 | 0 |
 | › 04.02 – Assurance-prospection |  | 0 | 0 |

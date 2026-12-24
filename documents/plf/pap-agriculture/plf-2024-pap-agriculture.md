@@ -365,13 +365,12 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitat
 | + | PLF 2024 | 222 877 724 | \+2,93 % | 556 031 | 228 978 050 | \+3,58 % | 556 031 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | LFI 2023 | 18 545 427 |  | 2 629 590 | 18 545 427 |  | 2 629 590 |
 | + | PLF 2024 | 18 830 499 | \+1,54 % | 2 288 318 | 18 830 499 | \+1,54 % | 2 288 318 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des | LFI 2023 | 343 271 152 |  | 1 839 135 | 343 475 388 |  | 1 839 135 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | LFI 2023 | 343 271 152 |  | 1 839 135 | 343 475 388 |  | 1 839 135 |
 | + | PLF 2024 | 349 453 781 | \+1,80 % | 2 569 624 | 349 658 017 | \+1,80 % | 2 569 624 |
-| + directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | LFI 2023 | 110 694 282 |  | 575 131 | 91 909 157 |  | 575 131 |
 | + | PLF 2024 | 126 051 781 | \+13,87 % | 573 146 | 99 946 334 | \+8,74 % | 573 146 |
-| 381 – Allègements du coût du travail en agriculture | LFI 2023 | 427 000 000 |  |  | 427 000 000 |  |  |
-| + (TODE-AG) | PLF 2024 | 423 000 000 | -0,94 % |  | 423 000 000 | -0,94 % |  |
+| 381 – Allègements du coût du travail en agriculture (TODE-AG) | LFI 2023 | 427 000 000 |  |  | 427 000 000 |  |  |
+| + | PLF 2024 | 423 000 000 | -0,94 % |  | 423 000 000 | -0,94 % |  |
 | 01 – Allègements de cotisations et contributions sociales | LFI 2023 | 427 000 000 |  |  | 427 000 000 |  |  |
 | + | PLF 2024 | 423 000 000 | -0,94 % |  | 423 000 000 | -0,94 % |  |
 | 382 – Soutien aux associations de protection animale et aux refuges | LFI 2023 | 1 000 000 |  |  | 1 000 000 |  |  |
@@ -455,8 +454,8 @@ Indicateur 1.1 : Concours publics à l'agriculture / Excédent brut d'exploitat
 | + | PLF 2024 | 450 000 | -23,73 % |  | 450 000 | -23,73 % |  |
 | + | Prévision indicative 2025 | 450 000 |  |  | 450 000 |  |  |
 | + | Prévision indicative 2026 | 450 000 |  |  | 450 000 |  |  |
-| › 381 – Allègements du coût du travail en agriculture | LFI 2023 | 427 000 000 |  |  | 427 000 000 |  |  |
-| + (TODE-AG) | PLF 2024 | 423 000 000 | -0,94 % |  | 423 000 000 | -0,94 % |  |
+| › 381 – Allègements du coût du travail en agriculture (TODE-AG) | LFI 2023 | 427 000 000 |  |  | 427 000 000 |  |  |
+| + | PLF 2024 | 423 000 000 | -0,94 % |  | 423 000 000 | -0,94 % |  |
 | + | Prévision indicative 2025 | 432 000 000 | \+2,13 % |  | 432 000 000 | \+2,13 % |  |
 | + | Prévision indicative 2026 | 440 000 000 | \+1,85 % |  | 440 000 000 | \+1,85 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2023 | 427 000 000 |  |  | 427 000 000 |  |  |
@@ -3978,22 +3977,20 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Santé, qualité et protection des végétaux | LFI 2023 | 0 | 10 055 087 | 0 | 24 226 156 | 0 | 34 281 243 | 2 824 000 |
 | + | PLF 2024 | 0 | 11 955 087 | 0 | 24 226 156 | 0 | 36 181 243 | 2 824 000 |
-| 02 – Lutte contre les maladies animales, protection et bien-être | LFI 2023 | 0 | 75 696 494 | 6 600 000 | 52 494 076 | 200 000 | 134 990 570 | 3 419 188 |
+| 02 – Lutte contre les maladies animales, protection et bien-être animal | LFI 2023 | 0 | 75 696 494 | 6 600 000 | 52 494 076 | 200 000 | 134 990 570 | 3 419 188 |
 | + | PLF 2024 | 0 | 75 786 494 | 6 600 000 | 45 387 125 | 200 000 | 127 973 619 | 3 419 188 |
-| + animal |  |  |  |  |  |  |  |  |
 | 03 – Sécurité sanitaire de l'alimentation | LFI 2023 | 0 | 14 123 736 | 0 | 9 198 899 | 0 | 23 322 635 | 2 000 000 |
 | + | PLF 2024 | 0 | 16 123 736 | 0 | 102 598 899 | 0 | 118 722 635 | 2 000 000 |
 | 04 – Actions transversales | LFI 2023 | 0 | 85 873 990 | 2 700 000 | 4 402 280 | 0 | 92 976 270 | 0 |
 | + | PLF 2024 | 0 | 89 606 277 | 7 000 000 | 4 402 280 | 0 | 101 008 557 | 0 |
 | 05 – Elimination des cadavres et des sous-produits animaux | LFI 2023 | 0 | 0 | 0 | 4 000 000 | 0 | 4 000 000 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 4 000 000 | 0 | 4 000 000 | 0 |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité | LFI 2023 | 361 164 725 | 897 853 | 0 | 0 | 0 | 362 062 578 | 0 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | LFI 2023 | 361 164 725 | 897 853 | 0 | 0 | 0 | 362 062 578 | 0 |
 | + | PLF 2024 | 390 422 289 | 897 853 | 0 | 0 | 0 | 391 320 142 | 0 |
-| + sanitaires de l'alimentation |  |  |  |  |  |  |  |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | LFI 2023 | 0 | 1 072 200 | 0 | 4 838 300 | 0 | 5 910 500 | 0 |
 | + | PLF 2024 | 0 | 1 072 200 | 0 | 4 838 300 | 0 | 5 910 500 | 0 |
-| 09 – Planification écologique - | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + Stratégie de réduction de l’utilisation des produits phytosanitaires | PLF 2024 | 0 | 0 | 0 | 250 000 000 | 0 | 250 000 000 | 0 |
+| 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 250 000 000 | 0 | 250 000 000 | 0 |
 | Totaux | LFI 2023 | 361 164 725 | 187 719 360 | 9 300 000 | 99 159 711 | 200 000 | 657 543 796 | 8 243 188 |
 | + | PLF 2024 | 390 422 289 | 195 441 647 | 13 600 000 | 435 452 760 | 200 000 | 1 035 116 696 | 8 243 188 |
 <!-- /tableau -->
@@ -4007,22 +4004,20 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Santé, qualité et protection des végétaux | LFI 2023 | 0 | 9 781 150 | 0 | 24 266 233 | 0 | 34 047 383 | 2 824 000 |
 | + | PLF 2024 | 0 | 10 681 150 | 0 | 24 266 233 | 0 | 34 947 383 | 2 824 000 |
-| 02 – Lutte contre les maladies animales, protection et bien-être | LFI 2023 | 0 | 75 407 049 | 6 200 000 | 50 111 103 | 1 130 000 | 132 848 152 | 3 419 188 |
+| 02 – Lutte contre les maladies animales, protection et bien-être animal | LFI 2023 | 0 | 75 407 049 | 6 200 000 | 50 111 103 | 1 130 000 | 132 848 152 | 3 419 188 |
 | + | PLF 2024 | 0 | 75 497 049 | 6 200 000 | 41 518 617 | 1 130 000 | 124 345 666 | 3 419 188 |
-| + animal |  |  |  |  |  |  |  |  |
 | 03 – Sécurité sanitaire de l'alimentation | LFI 2023 | 0 | 13 992 336 | 0 | 8 779 127 | 0 | 22 771 463 | 2 000 000 |
 | + | PLF 2024 | 0 | 15 992 336 | 0 | 77 179 127 | 0 | 93 171 463 | 2 000 000 |
 | 04 – Actions transversales | LFI 2023 | 0 | 85 873 990 | 2 700 000 | 4 402 280 | 0 | 92 976 270 | 0 |
 | + | PLF 2024 | 0 | 89 606 277 | 7 000 000 | 4 402 280 | 0 | 101 008 557 | 0 |
 | 05 – Elimination des cadavres et des sous-produits animaux | LFI 2023 | 0 | 0 | 0 | 4 000 000 | 0 | 4 000 000 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 4 000 000 | 0 | 4 000 000 | 0 |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité | LFI 2023 | 361 164 725 | 897 853 | 0 | 0 | 0 | 362 062 578 | 0 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | LFI 2023 | 361 164 725 | 897 853 | 0 | 0 | 0 | 362 062 578 | 0 |
 | + | PLF 2024 | 390 422 289 | 897 853 | 0 | 0 | 0 | 391 320 142 | 0 |
-| + sanitaires de l'alimentation |  |  |  |  |  |  |  |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | LFI 2023 | 0 | 1 297 200 | 0 | 4 613 300 | 0 | 5 910 500 | 0 |
 | + | PLF 2024 | 0 | 1 297 200 | 0 | 4 613 300 | 0 | 5 910 500 | 0 |
-| › 09 – Planification écologique - | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + Stratégie de réduction de l’utilisation des produits phytosanitaires | PLF 2024 | 0 | 0 | 0 | 150 000 000 | 0 | 150 000 000 | 0 |
+| › 09 – Planification écologique - Stratégie de réduction de l’utilisation des produits phytosanitaires | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2024 | 0 | 0 | 0 | 150 000 000 | 0 | 150 000 000 | 0 |
 | Totaux | LFI 2023 | 361 164 725 | 187 249 578 | 8 900 000 | 96 172 043 | 1 130 000 | 654 616 346 | 8 243 188 |
 | + | PLF 2024 | 390 422 289 | 193 971 865 | 13 200 000 | 305 979 557 | 1 130 000 | 904 703 711 | 8 243 188 |
 <!-- /tableau -->
@@ -6018,9 +6013,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 203 444 170 | 19 433 554 | 0 | 0 | 222 877 724 | 556 031 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | LFI 2023 | 14 993 763 | 3 551 664 | 0 | 0 | 18 545 427 | 2 629 590 |
 | + | PLF 2024 | 15 278 835 | 3 551 664 | 0 | 0 | 18 830 499 | 2 288 318 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la | LFI 2023 | 335 720 345 | 7 550 807 | 0 | 0 | 343 271 152 | 1 839 135 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | LFI 2023 | 335 720 345 | 7 550 807 | 0 | 0 | 343 271 152 | 1 839 135 |
 | + | PLF 2024 | 341 902 974 | 7 550 807 | 0 | 0 | 349 453 781 | 2 569 624 |
-| + forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | LFI 2023 | 44 705 143 | 21 344 925 | 44 054 214 | 590 000 | 110 694 282 | 575 131 |
 | + | PLF 2024 | 45 529 965 | 20 848 209 | 59 223 607 | 450 000 | 126 051 781 | 573 146 |
 | Totaux | LFI 2023 | 591 409 953 | 52 995 971 | 44 054 214 | 590 000 | 689 050 138 | 5 386 112 |
@@ -6038,9 +6032,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 203 444 170 | 25 533 880 | 0 | 0 | 228 978 050 | 556 031 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | LFI 2023 | 14 993 763 | 3 551 664 | 0 | 0 | 18 545 427 | 2 629 590 |
 | + | PLF 2024 | 15 278 835 | 3 551 664 | 0 | 0 | 18 830 499 | 2 288 318 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la | LFI 2023 | 335 720 345 | 7 755 043 | 0 | 0 | 343 475 388 | 1 839 135 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | LFI 2023 | 335 720 345 | 7 755 043 | 0 | 0 | 343 475 388 | 1 839 135 |
 | + | PLF 2024 | 341 902 974 | 7 755 043 | 0 | 0 | 349 658 017 | 2 569 624 |
-| + forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | LFI 2023 | 44 705 143 | 18 175 957 | 28 438 057 | 590 000 | 91 909 157 | 575 131 |
 | + | PLF 2024 | 45 529 965 | 21 487 200 | 32 479 169 | 450 000 | 99 946 334 | 573 146 |
 | Totaux | LFI 2023 | 591 409 953 | 54 561 650 | 28 438 057 | 590 000 | 674 999 660 | 5 386 112 |

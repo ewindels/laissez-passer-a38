@@ -2435,9 +2435,8 @@ L'absence de changements du cadre juridique au cours de l’exercice 2020 devrai
 | + | Consommation 2019 | 1 006 746 | 31 754 |  | 1 038 500 |  |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2019 |  |  | 97 948 651 | 97 948 651 | 108 050 752 |
 | + | Consommation 2019 | 584 741 |  | 110 051 294 | 110 636 034 |  |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2019 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2019 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
 | + | Consommation 2019 | 10 000 |  | 8 111 103 | 8 121 103 |  |
-| + migrants |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 239 491 182 |  | 169 119 632 | 408 610 814 | 442 502 875 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+12 826 815 |  | \+12 826 815 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -34 389 204 |  | -34 389 204 |  |
@@ -2460,9 +2459,8 @@ L'absence de changements du cadre juridique au cours de l’exercice 2020 devrai
 | + | Consommation 2019 | 977 335 | 31 755 |  | 1 009 091 |  |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2019 |  |  | 97 948 651 | 97 948 651 | 108 050 752 |
 | + | Consommation 2019 | 574 745 |  | 110 051 271 | 110 626 015 |  |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2019 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2019 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
 | + | Consommation 2019 |  |  | 8 111 100 | 8 111 100 |  |
-| + migrants |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 239 545 060 |  | 169 119 632 | 408 664 692 | 442 556 753 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+12 826 815 |  | \+12 826 815 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -34 195 049 |  | -34 195 049 |  |
@@ -2490,9 +2488,8 @@ L'absence de changements du cadre juridique au cours de l’exercice 2020 devrai
 | + | Consommation 2018 | 1 008 816 | 25 442 |  |  | 1 034 258 |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2018 |  |  | 43 160 100 | 43 160 100 | 74 688 396 |
 | + | Consommation 2018 | 484 765 |  | 57 356 579 |  | 57 841 344 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2018 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2018 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
 | + | Consommation 2018 |  |  | 7 881 459 |  | 7 881 459 |
-| + migrants |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 181 095 839 |  | 100 629 100 | 281 724 939 | 322 824 939 |
 | Total des AE consommées |  | 176 494 734 | 25 442 | 126 471 429 |  | 302 991 605 |
 <!-- /tableau -->
@@ -2512,9 +2509,8 @@ L'absence de changements du cadre juridique au cours de l’exercice 2020 devrai
 | + | Consommation 2018 | 993 714 | 25 441 |  |  | 1 019 155 |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2018 |  |  | 43 160 100 | 43 160 100 | 74 688 396 |
 | + | Consommation 2018 | 481 546 |  | 57 292 166 |  | 57 773 712 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2018 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2018 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
 | + | Consommation 2018 |  |  | 7 881 460 |  | 7 881 460 |
-| + migrants |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 181 056 384 |  | 100 629 100 | 281 685 484 | 322 785 484 |
 | Total des CP consommés |  | 176 572 334 | 25 441 | 126 445 960 |  | 303 043 735 |
 <!-- /tableau -->

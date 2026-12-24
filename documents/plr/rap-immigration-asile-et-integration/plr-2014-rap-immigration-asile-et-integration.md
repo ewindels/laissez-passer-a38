@@ -2174,9 +2174,8 @@ L’inversion de la proportion de propositions favorables résulte des nouvelles
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Actions nationales d'accueil des étrangers primo arrivants et de | Prévision LFI 2013 | 11 600 000 | 10 000 | 11 610 000 | 14 725 159 |
+| 11 – Actions nationales d'accueil des étrangers primo arrivants et de formation linguistique | Prévision LFI 2013 | 11 600 000 | 10 000 | 11 610 000 | 14 725 159 |
 | + | Consommation 2013 | 9 568 537 | 3 856 159 |  | 13 424 696 |
-| + formation linguistique |  |  |  |  |  |
 | 12 – Actions d'intégration des étrangers en situation régulière | Prévision LFI 2013 | 2 600 000 | 35 976 000 | 38 576 000 | 46 290 597 |
 | + | Consommation 2013 | 2 675 501 | 37 509 636 |  | 40 185 137 |
 | 14 – Naturalisation et accès à la nationalité | Prévision LFI 2013 | 1 136 500 |  | 1 136 500 | 1 136 500 |
@@ -2194,9 +2193,8 @@ L’inversion de la proportion de propositions favorables résulte des nouvelles
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 11 – Actions nationales d'accueil des étrangers primo arrivants et de | Prévision LFI 2013 | 11 600 000 | 10 000 | 11 610 000 | 14 725 159 |
+| 11 – Actions nationales d'accueil des étrangers primo arrivants et de formation linguistique | Prévision LFI 2013 | 11 600 000 | 10 000 | 11 610 000 | 14 725 159 |
 | + | Consommation 2013 | 9 568 537 | 3 856 159 |  | 13 424 696 |
-| + formation linguistique |  |  |  |  |  |
 | 12 – Actions d'intégration des étrangers en situation régulière | Prévision LFI 2013 | 2 600 000 | 35 976 000 | 38 576 000 | 46 290 597 |
 | + | Consommation 2013 | 2 632 767 | 37 509 636 |  | 40 142 403 |
 | 14 – Naturalisation et accès à la nationalité | Prévision LFI 2013 | 1 700 000 |  | 1 700 000 | 1 700 000 |

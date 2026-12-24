@@ -1219,9 +1219,8 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI 2007 |  | 218 507 000 | 218 507 000 | 218 507 000 |
 | + |  | Consommation 2007 |  | 227 800 000 | 227 800 000 |  |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
 | + |  | Consommation 2007 |  | 4 230 000 | 4 230 000 |  |
-| + | marchés étrangers |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI 2007 |  | 1 700 000 | 1 700 000 | 1 700 000 |
 | + |  | Consommation 2007 |  | 1 700 000 | 1 700 000 |  |
 | 04 | Fonction support | Prévision LFI 2007 | 11 316 000 |  | 11 316 000 | 11 316 000 |
@@ -1242,9 +1241,8 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI 2007 |  | 218 507 000 | 218 507 000 | 218 507 000 |
 | + |  | Consommation 2007 |  | 227 800 000 | 227 800 000 |  |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
 | + |  | Consommation 2007 |  | 4 230 000 | 4 230 000 |  |
-| + | marchés étrangers |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI 2007 |  | 1 700 000 | 1 700 000 | 1 700 000 |
 | + |  | Consommation 2007 |  | 1 700 000 | 1 700 000 |  |
 | 04 | Fonction support | Prévision LFI 2007 | 11 316 000 |  | 11 316 000 | 11 316 000 |
@@ -1270,9 +1268,8 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI 2006 |  | 215 329 000 | 215 329 000 | 215 329 000 |
 | + |  | Consommation 2006 |  | 205 800 000 |  | 205 800 000 |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2006 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI 2006 |  | 4 230 000 | 4 230 000 | 4 230 000 |
 | + |  | Consommation 2006 |  | 4 230 000 |  | 4 230 000 |
-| + | marchés étrangers |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI 2006 |  | 1 550 000 | 1 550 000 | 1 550 000 |
 | + |  | Consommation 2006 |  | 1 550 000 |  | 1 550 000 |
 | 04 | Fonction support | Prévision LFI 2006 | 10 661 000 |  | 10 661 000 | 10 661 000 |
@@ -1290,9 +1287,8 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI 2006 |  | 215 329 000 | 215 329 000 | 215 329 000 |
 | + |  | Consommation 2006 |  | 205 800 000 |  | 205 800 000 |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2006 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI 2006 |  | 4 230 000 | 4 230 000 | 4 230 000 |
 | + |  | Consommation 2006 |  | 4 230 000 |  | 4 230 000 |
-| + | marchés étrangers |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI 2006 |  | 1 550 000 | 1 550 000 | 1 550 000 |
 | + |  | Consommation 2006 |  | 1 550 000 |  | 1 550 000 |
 | 04 | Fonction support | Prévision LFI 2006 | 10 661 000 |  | 10 661 000 | 10 661 000 |
@@ -1584,9 +1580,8 @@ L’indicateur n° 1, qui rend compte du nombre de jours de tournages réalisés
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production et création audiovisuelles | Prévision LFI |  | 218 507 000 | 218 507 000 |  | 218 507 000 | 218 507 000 |
 | + |  | Consommation |  | 227 800 000 | 227 800 000 |  | 227 800 000 | 227 800 000 |
-| 02 | Promotion et vente de programmes audiovisuels en | Prévision LFI |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers | Prévision LFI |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
 | + |  | Consommation |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
-| + | France et sur les marchés étrangers |  |  |  |  |  |  |  |
 | 03 | Soutien aux industries techniques | Prévision LFI |  | 1 700 000 | 1 700 000 |  | 1 700 000 | 1 700 000 |
 | + |  | Consommation |  | 1 700 000 | 1 700 000 |  | 1 700 000 | 1 700 000 |
 | 04 | Fonction support | Prévision LFI |  | 11 316 000 | 11 316 000 |  | 11 316 000 | 11 316 000 |

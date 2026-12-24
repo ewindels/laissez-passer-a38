@@ -350,10 +350,10 @@ Conformément aux engagements du gouvernement, ces montants ont été versés au
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Péréquation des disparités de la taxe | Prévision LFI 2014 | 60 000 000 | 60 000 000 |
-| + d’apprentissage | Consommation 2014 | 200 000 000 | 200 000 000 |
-| 02 – Compensation au titre des | Prévision LFI 2014 | 430 773 990 | 430 773 990 |
-| + compétences transférées aux régions en matière d'apprentissage | Consommation 2014 | 230 000 003 | 230 000 003 |
+| 01 – Péréquation des disparités de la taxe d’apprentissage | Prévision LFI 2014 | 60 000 000 | 60 000 000 |
+| + | Consommation 2014 | 200 000 000 | 200 000 000 |
+| 02 – Compensation au titre des compétences transférées aux régions en matière d'apprentissage | Prévision LFI 2014 | 430 773 990 | 430 773 990 |
+| + | Consommation 2014 | 230 000 003 | 230 000 003 |
 | Total des AE prévues en LFI |  | 490 773 990 | 490 773 990 |
 | Total des AE consommées |  | 430 000 003 | 430 000 003 |
 <!-- /tableau -->
@@ -365,10 +365,10 @@ Conformément aux engagements du gouvernement, ces montants ont été versés au
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Péréquation des disparités de la taxe | Prévision LFI 2014 | 60 000 000 | 60 000 000 |
-| + d’apprentissage | Consommation 2014 | 200 000 000 | 200 000 000 |
-| 02 – Compensation au titre des | Prévision LFI 2014 | 430 773 990 | 430 773 990 |
-| + compétences transférées aux régions en matière d'apprentissage | Consommation 2014 | 230 000 003 | 230 000 003 |
+| 01 – Péréquation des disparités de la taxe d’apprentissage | Prévision LFI 2014 | 60 000 000 | 60 000 000 |
+| + | Consommation 2014 | 200 000 000 | 200 000 000 |
+| 02 – Compensation au titre des compétences transférées aux régions en matière d'apprentissage | Prévision LFI 2014 | 430 773 990 | 430 773 990 |
+| + | Consommation 2014 | 230 000 003 | 230 000 003 |
 | Total des CP prévus en LFI |  | 490 773 990 | 490 773 990 |
 | Total des CP consommés |  | 430 000 003 | 430 000 003 |
 <!-- /tableau -->

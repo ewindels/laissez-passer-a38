@@ -272,9 +272,8 @@ Ainsi, comme pour le PLF pour 2024, le financement en recettes de l’ensemble d
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 731 – Opérations en capital intéressant les participations financières de l'État | LFI 2024 | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
 | + | PLF 2025 | 4 415 500 000 | \+30,37 % |  | 4 415 500 000 | \+30,37 % |  |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts | LFI 2024 | 3 180 000 000 |  |  | 3 180 000 000 |  |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | LFI 2024 | 3 180 000 000 |  |  | 3 180 000 000 |  |  |
 | + | PLF 2025 | 4 313 500 000 | \+35,64 % |  | 4 313 500 000 | \+35,64 % |  |
-| + assimilés |  |  |  |  |  |  |  |
 | 04 – Autres investissements financiers de nature patrimoniale | LFI 2024 | 207 000 000 |  |  | 207 000 000 |  |  |
 | + | PLF 2025 | 102 000 000 | -50,72 % |  | 102 000 000 | -50,72 % |  |
 | 732 – Désendettement de l'État et d'établissements publics de l'État | LFI 2024 | 6 474 951 599 |  |  | 6 474 951 599 |  |  |

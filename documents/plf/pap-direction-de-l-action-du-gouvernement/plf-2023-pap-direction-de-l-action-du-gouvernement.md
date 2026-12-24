@@ -1387,9 +1387,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 14 406 655 | 5 659 825 | 0 | 3 514 219 | 0 | 23 580 699 | 100 000 |
 | 13 – Ordre de la Légion d'honneur | LFI 2022 | 0 | 25 500 000 | 0 | 0 | 2 449 089 | 27 949 089 | 0 |
 | + | PLF 2023 | 0 | 26 691 062 | 2 949 000 | 0 | 0 | 29 640 062 | 0 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | LFI 2022 | 2 109 162 | 2 966 813 | 0 | 11 475 475 | 0 | 16 551 450 | 20 000 000 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | LFI 2022 | 2 109 162 | 2 966 813 | 0 | 11 475 475 | 0 | 16 551 450 | 20 000 000 |
 | + | PLF 2023 | 2 164 754 | 3 348 013 | 0 | 11 375 475 | 0 | 16 888 242 | 35 000 000 |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | LFI 2022 | 16 733 840 | 27 886 572 | 0 | 0 | 0 | 44 620 412 | 300 000 |
 | + | PLF 2023 | 19 322 541 | 32 009 241 | 7 000 000 | 0 | 0 | 58 331 782 | 0 |
 | Totaux | LFI 2022 | 249 807 925 | 277 286 225 | 131 896 991 | 47 750 549 | 2 449 089 | 709 190 779 | 21 961 469 |
@@ -1415,9 +1414,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 14 406 655 | 5 659 825 | 0 | 3 514 219 | 0 | 23 580 699 | 100 000 |
 | 13 – Ordre de la Légion d'honneur | LFI 2022 | 0 | 25 500 000 | 0 | 0 | 2 449 089 | 27 949 089 | 0 |
 | + | PLF 2023 | 0 | 26 691 062 | 2 949 000 | 0 | 0 | 29 640 062 | 0 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | LFI 2022 | 2 109 162 | 2 966 813 | 0 | 11 475 475 | 0 | 16 551 450 | 20 000 000 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | LFI 2022 | 2 109 162 | 2 966 813 | 0 | 11 475 475 | 0 | 16 551 450 | 20 000 000 |
 | + | PLF 2023 | 2 164 754 | 3 348 013 | 0 | 11 375 475 | 0 | 16 888 242 | 35 000 000 |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | LFI 2022 | 16 733 840 | 28 310 572 | 0 | 0 | 0 | 45 044 412 | 300 000 |
 | + | PLF 2023 | 19 322 541 | 30 221 241 | 3 250 000 | 0 | 0 | 52 793 782 | 0 |
 | Totaux | LFI 2022 | 249 807 925 | 299 132 819 | 140 963 792 | 47 524 442 | 2 449 089 | 739 878 067 | 21 961 469 |
@@ -4621,9 +4619,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | LFI 2022 | 20 101 164 | 4 013 239 | 180 000 | 9 000 | 24 303 403 | 0 |
 | + | PLF 2023 | 22 141 234 | 4 102 239 | 190 000 | 10 000 | 26 443 473 | 0 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | LFI 2022 | 0 | 0 | 0 | 46 561 622 | 46 561 622 | 0 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | LFI 2022 | 0 | 0 | 0 | 46 561 622 | 46 561 622 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 48 832 709 | 48 832 709 | 0 |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | LFI 2022 | 4 220 023 | 820 765 | 0 | 0 | 5 040 788 | 0 |
 | + | PLF 2023 | 4 587 881 | 960 765 | 0 | 0 | 5 548 646 | 0 |
 | 06 – Autres autorités indépendantes | LFI 2022 | 2 811 010 | 1 076 887 | 0 | 70 000 | 3 957 897 | 0 |
@@ -4634,8 +4631,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 6 123 499 | 2 687 927 | 850 000 | 0 | 9 661 426 | 0 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2022 | 2 672 572 | 364 587 | 0 | 0 | 3 037 159 | 0 |
 | + | PLF 2023 | 2 706 409 | 404 587 | 0 | 0 | 3 110 996 | 0 |
-| 13 – Commission du secret de la | LFI 2022 | 492 128 | 109 664 | 0 | 0 | 601 792 | 0 |
-| + Défense nationale | PLF 2023 | 696 876 | 71 694 | 0 | 0 | 768 570 | 0 |
+| 13 – Commission du secret de la Défense nationale | LFI 2022 | 492 128 | 109 664 | 0 | 0 | 601 792 | 0 |
+| + | PLF 2023 | 696 876 | 71 694 | 0 | 0 | 768 570 | 0 |
 | Totaux | LFI 2022 | 53 761 644 | 15 832 430 | 820 000 | 46 640 622 | 117 054 696 | 0 |
 | + | PLF 2023 | 59 237 315 | 17 974 005 | 1 040 000 | 48 912 709 | 127 164 029 | 0 |
 <!-- /tableau -->
@@ -4649,9 +4646,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | LFI 2022 | 20 101 164 | 4 013 239 | 180 000 | 9 000 | 24 303 403 | 0 |
 | + | PLF 2023 | 22 141 234 | 4 102 239 | 190 000 | 10 000 | 26 443 473 | 0 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | LFI 2022 | 0 | 0 | 0 | 46 561 622 | 46 561 622 | 0 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | LFI 2022 | 0 | 0 | 0 | 46 561 622 | 46 561 622 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 48 832 709 | 48 832 709 | 0 |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | LFI 2022 | 4 220 023 | 1 220 765 | 0 | 0 | 5 440 788 | 0 |
 | + | PLF 2023 | 4 587 881 | 1 382 905 | 0 | 0 | 5 970 786 | 0 |
 | 06 – Autres autorités indépendantes | LFI 2022 | 2 811 010 | 1 076 887 | 0 | 70 000 | 3 957 897 | 0 |
@@ -4662,8 +4658,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 6 123 499 | 2 687 927 | 850 000 | 0 | 9 661 426 | 0 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2022 | 2 672 572 | 364 587 | 0 | 0 | 3 037 159 | 0 |
 | + | PLF 2023 | 2 706 409 | 404 587 | 0 | 0 | 3 110 996 | 0 |
-| 13 – Commission du secret de la | LFI 2022 | 492 128 | 109 664 | 0 | 0 | 601 792 | 0 |
-| + Défense nationale | PLF 2023 | 696 876 | 71 694 | 0 | 0 | 768 570 | 0 |
+| 13 – Commission du secret de la Défense nationale | LFI 2022 | 492 128 | 109 664 | 0 | 0 | 601 792 | 0 |
+| + | PLF 2023 | 696 876 | 71 694 | 0 | 0 | 768 570 | 0 |
 | Totaux | LFI 2022 | 53 761 644 | 16 292 240 | 820 000 | 46 640 622 | 117 514 506 | 0 |
 | + | PLF 2023 | 59 237 315 | 18 396 145 | 1 040 000 | 48 912 709 | 127 586 169 | 0 |
 <!-- /tableau -->

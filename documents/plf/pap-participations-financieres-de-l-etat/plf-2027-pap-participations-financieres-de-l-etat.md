@@ -321,9 +321,8 @@ Soit un montant total de ressources disponibles en recettes de 3 680,69 M€.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 731 – Opérations en capital intéressant les participations financières de l'État | LFI 2026 | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
 | + | PLF 2027 | 2 916 948 530 | -45,82 % |  | 2 916 948 530 | -45,82 % |  |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts | LFI 2026 | 4 127 952 655 |  |  | 4 127 952 655 |  |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | LFI 2026 | 4 127 952 655 |  |  | 4 127 952 655 |  |  |
 | + | PLF 2027 | 1 214 048 530 | -70,59 % |  | 1 214 048 530 | -70,59 % |  |
-| + assimilés |  |  |  |  |  |  |  |
 | 03 – Achats ou souscriptions de titres, parts ou droits de société | LFI 2026 | 510 000 000 |  |  | 510 000 000 |  |  |
 | + | PLF 2027 | 1 100 000 000 | \+115,69 % |  | 1 100 000 000 | \+115,69 % |  |
 | 04 – Autres investissements financiers de nature patrimoniale | LFI 2026 | 735 200 000 |  |  | 735 200 000 |  |  |
@@ -353,8 +352,8 @@ Soit un montant total de ressources disponibles en recettes de 3 680,69 M€.
 | + | PLF 2027 | 2 916 948 530 | -45,82 % |  | 2 916 948 530 | -45,82 % |  |
 | + | Prévision indicative 2028 | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
 | + | Prévision indicative 2029 | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
-| 732 – Désendettement de l'État et |  |  |  |  |  |  |  |
-| + d'établissements publics de l'État | PLF 2027 | 95 813 812 |  |  | 95 813 812 |  |  |
+| 732 – Désendettement de l'État et d'établissements publics de l'État |  |  |  |  |  |  |  |
+| + | PLF 2027 | 95 813 812 |  |  | 95 813 812 |  |  |
 | + | Prévision indicative 2028 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 7 – Dépenses d’opérations financières | PLF 2027 | 95 813 812 | -100,00 % |  | 95 813 812 | -100,00 % |  |
 | Totaux | LFI 2026 | 5 383 692 655 |  |  | 5 383 692 655 |  |  |

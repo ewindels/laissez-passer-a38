@@ -952,9 +952,8 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts locaux
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2011 | 6 458 000 000 |  | 6 458 000 000 | 6 458 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale | Prévision LFI 2011 | 6 458 000 000 |  | 6 458 000 000 | 6 458 000 000 |
 | + |  | Consommation 2011 | 6 122 455 566 | 620 908 653 | 6 743 364 219 |  |
-| + | territoriale |  |  |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2011 | 750 000 000 |  | 750 000 000 | 750 000 000 |
 | + |  | Consommation 2011 | 857 674 465 |  | 857 674 465 |  |
 | 03 | Taxe d’habitation | Prévision LFI 2011 | 3 400 000 000 |  | 3 400 000 000 | 3 400 000 000 |
@@ -980,9 +979,8 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts locaux
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2010 | 11 549 000 000 | 11 549 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale | Prévision LFI 2010 | 11 549 000 000 | 11 549 000 000 |
 | + |  | Consommation 2010 | 11 651 159 920 | 11 651 159 920 |
-| + | territoriale |  |  |  |
 | 02 | Taxes foncières | Prévision LFI 2010 | 611 300 000 | 611 300 000 |
 | + |  | Consommation 2010 | 678 072 382 | 678 072 382 |
 | 03 | Taxe d’habitation | Prévision LFI 2010 | 3 260 000 000 | 3 260 000 000 |
@@ -1134,9 +1132,8 @@ En 2011, le taux des réclamations contentieuses traitées dans le délai d'un m
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique | Prévision LFI |  | 6 458 000 000 | 6 458 000 000 |  | 6 458 000 000 | 6 458 000 000 |
+| 01 | Taxe professionnelle et contribution économique territoriale | Prévision LFI |  | 6 458 000 000 | 6 458 000 000 |  | 6 458 000 000 | 6 458 000 000 |
 | + |  | Consommation |  | 6 743 364 219 | 6 743 364 219 |  | 6 743 364 219 | 6 743 364 219 |
-| + | territoriale |  |  |  |  |  |  |  |
 | 02 | Taxes foncières | Prévision LFI |  | 750 000 000 | 750 000 000 |  | 750 000 000 | 750 000 000 |
 | + |  | Consommation |  | 857 674 465 | 857 674 465 |  | 857 674 465 | 857 674 465 |
 | 03 | Taxe d’habitation | Prévision LFI |  | 3 400 000 000 | 3 400 000 000 |  | 3 400 000 000 | 3 400 000 000 |

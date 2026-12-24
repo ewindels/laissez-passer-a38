@@ -174,9 +174,8 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 <!-- tableau id=p010-t239 pages=10-11 lignes="LFI 2024|PLF 2025" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2024 | 1 830 156 624 |  | 21 874 000 | 1 839 316 624 |  | 21 874 000 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2024 | 1 830 156 624 |  | 21 874 000 | 1 839 316 624 |  | 21 874 000 |
 | + | PLF 2025 | 1 816 528 043 | -0,74 % | 13 983 000 | 1 820 618 043 | -1,02 % | 13 983 000 |
-| + Nation |  |  |  |  |  |  |  |
 | 02 – PMI, droits et soutien aux invalides | LFI 2024 | 826 074 042 |  | 150 000 | 835 234 042 |  | 150 000 |
 | + | PLF 2025 | 806 484 405 | -2,37 % | 150 000 | 810 574 405 | -2,95 % | 150 000 |
 | › 02-21 – Droits dérivés liés à l'invalidité | LFI 2024 | 38 761 732 |  | 150 000 | 38 761 732 |  | 150 000 |
@@ -187,8 +186,8 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 | + | PLF 2025 | 80 799 643 | -0,06 % |  | 80 799 643 | -0,06 % |  |
 | › 02-24 – PMI et allocations rattachées | LFI 2024 | 690 347 441 |  |  | 690 347 441 |  |  |
 | + | PLF 2025 | 662 080 762 | -4,09 % |  | 662 080 762 | -4,09 % |  |
-| › 02-25 – Institution nationale des invalides : | LFI 2024 | 14 435 227 |  |  | 23 595 227 |  |  |
-| + subventions | PLF 2025 | 21 639 000 | \+49,90 % |  | 25 729 000 | \+9,04 % |  |
+| › 02-25 – Institution nationale des invalides : subventions | LFI 2024 | 14 435 227 |  |  | 23 595 227 |  |  |
+| + | PLF 2025 | 21 639 000 | \+49,90 % |  | 25 729 000 | \+9,04 % |  |
 | 03 – Reconnaissance envers le monde combattant | LFI 2024 | 823 365 041 |  |  | 823 365 041 |  |  |
 | + | PLF 2025 | 812 332 430 | -1,34 % |  | 812 332 430 | -1,34 % |  |
 | › 03-31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | LFI 2024 | 194 955 926 |  |  | 194 955 926 |  |  |
@@ -197,11 +196,10 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 | + | PLF 2025 | 360 000 |  |  | 360 000 |  |  |
 | › 03-33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2024 | 50 000 |  |  | 50 000 |  |  |
 | + | PLF 2025 | 50 000 |  |  | 50 000 |  |  |
-| › 03-34 – Action sociale en faveur du monde combattant : Office national des combattants | LFI 2024 | 29 000 000 |  |  | 29 000 000 |  |  |
+| › 03-34 – Action sociale en faveur du monde combattant : Office national des combattants (ONaC) | LFI 2024 | 29 000 000 |  |  | 29 000 000 |  |  |
 | + | PLF 2025 | 29 000 000 |  |  | 29 000 000 |  |  |
-| + (ONaC) |  |  |  |  |  |  |  |
-| › 03-35 – Office national des combattants (ONaC) : | LFI 2024 | 62 560 485 |  |  | 62 560 485 |  |  |
-| + subventions | PLF 2025 | 66 366 169 | \+6,08 % |  | 66 366 169 | \+6,08 % |  |
+| › 03-35 – Office national des combattants (ONaC) : subventions | LFI 2024 | 62 560 485 |  |  | 62 560 485 |  |  |
+| + | PLF 2025 | 66 366 169 | \+6,08 % |  | 66 366 169 | \+6,08 % |  |
 | › 03-38 – Allocation de reconnaissance du combattant | LFI 2024 | 536 438 630 |  |  | 536 438 630 |  |  |
 | + | PLF 2025 | 505 049 999 | -5,85 % |  | 505 049 999 | -5,85 % |  |
 | 07 – Actions en faveur des rapatriés | LFI 2024 | 112 202 301 |  |  | 112 202 301 |  |  |
@@ -214,12 +212,10 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 | + | PLF 2025 | 31 392 419 | -22,85 % | 73 000 | 31 392 419 | -22,85 % | 73 000 |
 | › 09-02 – Conseil national des communes compagnons de la libération - Subventions | LFI 2024 | 1 739 366 |  |  | 1 739 366 |  |  |
 | + | PLF 2025 | 1 739 366 |  |  | 1 739 366 |  |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de | LFI 2024 | 88 140 835 |  |  | 88 140 835 |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2024 | 88 140 835 |  |  | 88 140 835 |  |  |
 | + | PLF 2025 | 85 354 059 | -3,16 % |  | 85 354 059 | -3,16 % |  |
-| + barbarie pendant la seconde guerre mondiale |  |  |  |  |  |  |  |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des | LFI 2024 | 40 092 802 |  |  | 40 092 802 |  |  |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2024 | 40 092 802 |  |  | 40 092 802 |  |  |
 | + | PLF 2025 | 38 782 839 | -3,27 % |  | 38 782 839 | -3,27 % |  |
-| + législations antisémites en vigueur pendant l'Occupation |  |  |  |  |  |  |  |
 | 01-01 – Indemnisation des victimes de spoliations | LFI 2024 | 10 800 846 |  |  | 10 800 846 |  |  |
 | + | PLF 2025 | 11 223 071 | \+3,91 % |  | 11 223 071 | \+3,91 % |  |
 | 01-02 – Indemnisation des victimes d'actes antisémites | LFI 2024 | 29 291 956 |  |  | 29 291 956 |  |  |
@@ -241,9 +237,9 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 <!-- tableau id=p012-t169 pages=12 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2024 | 1 830 156 624 |  | 21 874 000 | 1 839 316 624 |  | 21 874 000 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2024 | 1 830 156 624 |  | 21 874 000 | 1 839 316 624 |  | 21 874 000 |
 | + | PLF 2025 | 1 816 528 043 | -0,74 % | 13 983 000 | 1 820 618 043 | -1,02 % | 13 983 000 |
-| + Nation | Prévision indicative 2026 | 1 690 666 652 | -6,93 % |  | 1 690 666 652 | -7,14 % |  |
+| + | Prévision indicative 2026 | 1 690 666 652 | -6,93 % |  | 1 690 666 652 | -7,14 % |  |
 | + | Prévision indicative 2027 | 1 505 762 447 | -10,94 % |  | 1 505 762 447 | -10,94 % |  |
 | › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 131 245 794 |  | 21 649 000 | 131 245 794 |  | 21 649 000 |
 | + | PLF 2025 | 139 871 428 | \+6,57 % | 13 760 000 | 139 871 428 | \+6,57 % | 13 760 000 |
@@ -257,9 +253,9 @@ Enfin, le PLF 2025 porte une politique de mémoire ambitieuse, qui permettra en 
 | + | PLF 2025 | 1 668 626 615 | -1,77 % | 223 000 | 1 668 626 615 | -1,77 % | 223 000 |
 | + | Prévision indicative 2026 | 1 567 425 182 | -6,06 % |  | 1 567 425 182 | -6,06 % |  |
 | + | Prévision indicative 2027 | 1 383 798 001 | -11,72 % |  | 1 383 798 001 | -11,72 % |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de | LFI 2024 | 88 140 835 |  |  | 88 140 835 |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2024 | 88 140 835 |  |  | 88 140 835 |  |  |
 | + | PLF 2025 | 85 354 059 | -3,16 % |  | 85 354 059 | -3,16 % |  |
-| + barbarie pendant la seconde guerre mondiale | Prévision indicative 2026 | 81 340 446 | -4,70 % |  | 81 340 446 | -4,70 % |  |
+| + | Prévision indicative 2026 | 81 340 446 | -4,70 % |  | 81 340 446 | -4,70 % |  |
 | + | Prévision indicative 2027 | 80 587 032 | -0,93 % |  | 80 587 032 | -0,93 % |  |
 | › Titre 2 – Dépenses de personnel | LFI 2024 | 1 467 031 |  |  | 1 467 031 |  |  |
 | + | PLF 2025 | 1 589 256 | \+8,33 % |  | 1 589 256 | \+8,33 % |  |
@@ -838,10 +834,10 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 0 | 360 000 | 360 000 | 0 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2024 | 0 | 0 | 50 000 | 50 000 | 0 |
 | + | PLF 2025 | 0 | 0 | 50 000 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : | LFI 2024 | 0 | 0 | 29 000 000 | 29 000 000 | 0 |
-| + Office national des combattants (ONaC) | PLF 2025 | 0 | 0 | 29 000 000 | 29 000 000 | 0 |
-| › 03.35 – Office national des combattants (ONaC) : | LFI 2024 | 62 560 485 | 0 | 0 | 62 560 485 | 0 |
-| + subventions | PLF 2025 | 65 716 169 | 650 000 | 0 | 66 366 169 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des combattants (ONaC) | LFI 2024 | 0 | 0 | 29 000 000 | 29 000 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 29 000 000 | 29 000 000 | 0 |
+| › 03.35 – Office national des combattants (ONaC) : subventions | LFI 2024 | 62 560 485 | 0 | 0 | 62 560 485 | 0 |
+| + | PLF 2025 | 65 716 169 | 650 000 | 0 | 66 366 169 | 0 |
 | › 03.38 – Allocation de reconnaissance du combattant | LFI 2024 | 0 | 0 | 536 438 630 | 536 438 630 | 0 |
 | + | PLF 2025 | 0 | 0 | 505 049 999 | 505 049 999 | 0 |
 | 07 – Actions en faveur des rapatriés | LFI 2024 | 0 | 0 | 112 202 301 | 112 202 301 | 0 |
@@ -888,10 +884,10 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 0 | 0 | 360 000 | 360 000 | 0 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2024 | 0 | 0 | 50 000 | 50 000 | 0 |
 | + | PLF 2025 | 0 | 0 | 50 000 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : | LFI 2024 | 0 | 0 | 29 000 000 | 29 000 000 | 0 |
-| + Office national des combattants (ONaC) | PLF 2025 | 0 | 0 | 29 000 000 | 29 000 000 | 0 |
-| › 03.35 – Office national des combattants (ONaC) : | LFI 2024 | 62 560 485 | 0 | 0 | 62 560 485 | 0 |
-| + subventions | PLF 2025 | 65 716 169 | 650 000 | 0 | 66 366 169 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des combattants (ONaC) | LFI 2024 | 0 | 0 | 29 000 000 | 29 000 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 29 000 000 | 29 000 000 | 0 |
+| › 03.35 – Office national des combattants (ONaC) : subventions | LFI 2024 | 62 560 485 | 0 | 0 | 62 560 485 | 0 |
+| + | PLF 2025 | 65 716 169 | 650 000 | 0 | 66 366 169 | 0 |
 | › 03.38 – Allocation de reconnaissance du combattant | LFI 2024 | 0 | 0 | 536 438 630 | 536 438 630 | 0 |
 | + | PLF 2025 | 0 | 0 | 505 049 999 | 505 049 999 | 0 |
 | 07 – Actions en faveur des rapatriés | LFI 2024 | 0 | 0 | 112 202 301 | 112 202 301 | 0 |

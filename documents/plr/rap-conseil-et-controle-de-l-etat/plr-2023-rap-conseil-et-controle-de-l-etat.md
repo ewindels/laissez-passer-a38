@@ -757,9 +757,8 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 | + | Consommation 2023 | 195 093 309 | 0 |  |  | 195 093 309 |  |
 | 04 – Fonction consultative | Prévision LFI 2023 | 16 760 013 |  |  |  | 16 760 013 | 16 760 013 |
 | + | Consommation 2023 | 15 616 965 |  |  |  | 15 616 965 |  |
-| 05 – Fonction études, expertise et services rendus aux administrations de | Prévision LFI 2023 | 12 708 723 |  |  |  | 12 708 723 | 12 708 723 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2023 | 12 708 723 |  |  |  | 12 708 723 | 12 708 723 |
 | + | Consommation 2023 | 12 592 601 |  |  |  | 12 592 601 |  |
-| + l'État et des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI 2023 | 48 123 806 | 153 214 845 | 52 014 850 |  | 253 353 501 | 253 530 634 |
 | + | Consommation 2023 | 46 864 849 | 103 787 578 | 11 580 152 | 1 750 | 162 234 330 |  |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2023 | 47 987 866 |  |  |  | 47 987 866 | 47 987 866 |
@@ -786,9 +785,8 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 | + | Consommation 2023 | 195 093 309 |  |  |  | 195 093 309 |  |
 | 04 – Fonction consultative | Prévision LFI 2023 | 16 760 013 |  |  |  | 16 760 013 | 16 760 013 |
 | + | Consommation 2023 | 15 616 965 |  |  |  | 15 616 965 |  |
-| 05 – Fonction études, expertise et services rendus aux administrations de | Prévision LFI 2023 | 12 708 723 |  |  |  | 12 708 723 | 12 708 723 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI 2023 | 12 708 723 |  |  |  | 12 708 723 | 12 708 723 |
 | + | Consommation 2023 | 12 592 601 |  |  |  | 12 592 601 |  |
-| + l'État et des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI 2023 | 48 123 806 | 81 905 762 | 36 456 473 |  | 166 486 041 | 166 663 174 |
 | + | Consommation 2023 | 46 864 849 | 73 149 753 | 27 338 779 | 1 750 | 147 355 131 |  |
 | 07 – Cour nationale du droit d'asile | Prévision LFI 2023 | 47 987 866 |  |  |  | 47 987 866 | 47 987 866 |
@@ -2898,9 +2896,8 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 | + | Consommation 2023 | 37 516 416 |  |  |  | 37 516 416 |  |
 | 25 – Information des citoyens | Prévision LFI 2023 | 8 169 233 |  |  |  | 8 169 233 | 8 169 233 |
 | + | Consommation 2023 | 7 503 283 |  |  |  | 7 503 283 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2023 | 5 270 958 |  |  |  | 5 270 958 | 5 270 958 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2023 | 5 270 958 |  |  |  | 5 270 958 | 5 270 958 |
 | + | Consommation 2023 | 4 840 828 |  |  |  | 4 840 828 |  |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2023 | 30 240 801 | 26 894 126 | 775 000 | 60 800 | 57 970 727 | 58 086 727 |
 | + | Consommation 2023 | 37 879 478 | 26 132 516 | 350 651 | 64 264 | 64 426 909 |  |
 | 28 – Gouvernance des Finances publiques | Prévision LFI 2023 | 1 320 333 |  |  |  | 1 320 333 | 1 320 333 |
@@ -2929,13 +2926,12 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 | + | Consommation 2023 | 37 516 416 |  |  |  | 37 516 416 |  |
 | 25 – Information des citoyens | Prévision LFI 2023 | 8 169 233 |  |  |  | 8 169 233 | 8 169 233 |
 | + | Consommation 2023 | 7 503 283 |  |  |  | 7 503 283 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2023 | 5 270 958 |  |  |  | 5 270 958 | 5 270 958 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2023 | 5 270 958 |  |  |  | 5 270 958 | 5 270 958 |
 | + | Consommation 2023 | 4 840 828 |  |  |  | 4 840 828 |  |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2023 | 30 240 801 | 26 939 636 | 700 000 | 60 800 | 57 941 237 | 58 057 237 |
 | + | Consommation 2023 | 37 879 478 | 27 472 268 | 1 400 582 | 68 264 | 66 820 592 |  |
-| 28 – Gouvernance des Finances | Prévision LFI 2023 | 1 320 333 |  |  |  | 1 320 333 | 1 320 333 |
-| + publiques | Consommation 2023 | 1 272 333 |  |  |  | 1 272 333 |  |
+| 28 – Gouvernance des Finances publiques | Prévision LFI 2023 | 1 320 333 |  |  |  | 1 320 333 | 1 320 333 |
+| + | Consommation 2023 | 1 272 333 |  |  |  | 1 272 333 |  |
 | Total des CP prévus en LFI 219 285 567 27 369 636 700 000 60 800 |  |  |  |  |  | 247 416 003 | 251 995 003 |
 | Ouvertures / annulations par FdC et AdP +158 368 +4 638 990 (hors titre 2) |  |  |  |  |  | \+4 797 358 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -261 731 (hors titre 2) |  |  | -261 731 |  |
@@ -2965,9 +2961,8 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 | + | Consommation 2022 | 36 521 467 | 55 |  |  |  | 36 521 522 |
 | 25 – Information des citoyens | Prévision LFI 2022 | 7 543 330 |  |  |  | 7 543 330 | 7 543 330 |
 | + | Consommation 2022 | 7 659 711 |  |  |  |  | 7 659 711 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2022 | 5 058 351 |  |  |  | 5 058 351 | 5 058 351 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2022 | 5 058 351 |  |  |  | 5 058 351 | 5 058 351 |
 | + | Consommation 2022 | 5 138 282 |  |  |  |  | 5 138 282 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2022 | 27 658 547 | 22 372 069 | 2 075 000 | 49 700 | 52 155 316 | 52 205 316 |
 | + | Consommation 2022 | 26 993 963 | 23 970 697 | 3 216 781 | 31 712 |  | 54 213 152 |
 | 28 – Gouvernance des Finances publiques | Prévision LFI 2022 |  |  |  |  | 0 | 0 |
@@ -2993,9 +2988,8 @@ En ce qui concerne les 5 arrêts consécutifs à des dossiers issus de la CDBF, 
 | + | Consommation 2022 | 36 521 467 | 55 |  |  |  | 36 521 522 |
 | 25 – Information des citoyens | Prévision LFI 2022 | 7 543 330 |  |  |  | 7 543 330 | 7 543 330 |
 | + | Consommation 2022 | 7 659 711 |  |  |  |  | 7 659 711 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2022 | 5 058 351 |  |  |  | 5 058 351 | 5 058 351 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2022 | 5 058 351 |  |  |  | 5 058 351 | 5 058 351 |
 | + | Consommation 2022 | 5 138 282 |  |  |  |  | 5 138 282 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2022 | 27 658 547 | 23 593 000 | 1 753 066 | 49 700 | 53 054 313 | 53 104 313 |
 | + | Consommation 2022 | 26 993 963 | 24 850 492 | 2 182 848 | 27 712 |  | 54 055 016 |
 | 28 – Gouvernance des Finances publiques | Prévision LFI 2022 |  |  |  |  | 0 | 0 |

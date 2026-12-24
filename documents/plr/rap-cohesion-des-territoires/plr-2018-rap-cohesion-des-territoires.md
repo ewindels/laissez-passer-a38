@@ -833,9 +833,8 @@ En tout état de cause, conformément aux dispositions prévues par la loi « EL
 | + | Consommation 2018 | 44 281 | 55 830 949 | 55 875 230 |  |
 | 12 – Hébergement et logement adapté | Prévision LFI 2018 |  | 1 894 189 982 | 1 894 189 982 | 1 894 189 982 |
 | + | Consommation 2018 | 5 142 201 | 2 003 585 380 | 2 008 727 581 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2018 | 188 657 | 8 870 000 | 9 058 657 | 9 058 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2018 | 188 657 | 8 870 000 | 9 058 657 | 9 058 657 |
 | + | Consommation 2018 | 2 332 908 | 8 278 101 | 10 611 009 |  |
-| + sociale |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 188 657 | 1 953 505 206 | 1 953 693 863 | 1 953 693 863 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+124 658 509 |  | \+124 658 509 |  |
@@ -854,9 +853,8 @@ En tout état de cause, conformément aux dispositions prévues par la loi « EL
 | + | Consommation 2018 | 39 521 | 55 824 767 | 55 864 288 |  |
 | 12 – Hébergement et logement adapté | Prévision LFI 2018 |  | 1 894 189 982 | 1 894 189 982 | 1 894 189 982 |
 | + | Consommation 2018 | 30 429 599 | 2 003 453 767 | 2 033 883 366 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2018 | 188 657 | 8 870 000 | 9 058 657 | 9 058 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2018 | 188 657 | 8 870 000 | 9 058 657 | 9 058 657 |
 | + | Consommation 2018 | 1 446 838 | 8 278 101 | 9 724 939 |  |
-| + sociale |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 188 657 | 1 953 505 206 | 1 953 693 863 | 1 953 693 863 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+156 247 428 |  | \+156 247 428 |  |
@@ -880,9 +878,8 @@ En tout état de cause, conformément aux dispositions prévues par la loi « EL
 | + | Consommation 2017 | 29 961 | 64 066 823 |  | 64 096 784 |
 | 12 – Hébergement et logement adapté | Prévision LFI 2017 |  | 1 669 285 619 | 1 669 285 619 | 1 669 285 619 |
 | + | Consommation 2017 | 117 637 916 | 1 879 352 694 |  | 1 996 990 610 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2017 | 188 657 | 10 144 000 | 10 332 657 | 10 332 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2017 | 188 657 | 10 144 000 | 10 332 657 | 10 332 657 |
 | + | Consommation 2017 | 1 155 887 | 8 782 177 |  | 9 938 064 |
-| + sociale |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 188 657 | 1 741 490 810 | 1 741 679 467 | 1 741 679 467 |
 | Total des AE consommées |  | 118 823 764 | 1 952 201 694 |  | 2 071 025 458 |
 <!-- /tableau -->
@@ -898,9 +895,8 @@ En tout état de cause, conformément aux dispositions prévues par la loi « EL
 | + | Consommation 2017 | 37 296 | 64 112 030 |  | 64 149 326 |
 | 12 – Hébergement et logement adapté | Prévision LFI 2017 |  | 1 669 285 619 | 1 669 285 619 | 1 669 285 619 |
 | + | Consommation 2017 | 9 049 028 | 1 879 798 472 |  | 1 888 847 500 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI 2017 | 188 657 | 10 144 000 | 10 332 657 | 10 332 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2017 | 188 657 | 10 144 000 | 10 332 657 | 10 332 657 |
 | + | Consommation 2017 | 1 242 696 | 8 800 133 |  | 10 042 829 |
-| + sociale |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 188 657 | 1 741 490 810 | 1 741 679 467 | 1 741 679 467 |
 | Total des CP consommés |  | 10 329 020 | 1 952 710 635 |  | 1 963 039 655 |
 <!-- /tableau -->
@@ -1053,9 +1049,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 | + | Consommation |  | 55 875 230 | 55 875 230 |  | 55 864 288 | 55 864 288 |
 | 12 – Hébergement et logement adapté | Prévision LFI |  | 1 894 189 982 | 1 894 189 982 |  | 1 894 189 982 | 1 894 189 982 |
 | + | Consommation |  | 2 008 727 581 | 2 008 727 581 |  | 2 033 883 366 | 2 033 883 366 |
-| 14 – Conduite et animation des politiques de l'hébergement et de | Prévision LFI |  | 9 058 657 | 9 058 657 |  | 9 058 657 | 9 058 657 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI |  | 9 058 657 | 9 058 657 |  | 9 058 657 | 9 058 657 |
 | + | Consommation |  | 10 611 009 | 10 611 009 |  | 9 724 939 | 9 724 939 |
-| + l'inclusion sociale |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 1 953 693 863 | 1 953 693 863 |  | 1 953 693 863 | 1 953 693 863 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+124 658 509 | \+124 658 509 | 0 | \+156 247 428 | \+156 247 428 |
 | Total des crédits ouverts |  | 0 | 2 078 352 372 | 2 078 352 372 | 0 | 2 109 941 291 | 2 109 941 291 |
@@ -1658,9 +1653,8 @@ La mise en place, au 1er octobre 2017, d’une réduction mensuelle de 5€ des 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2018 |  | 14 238 131 300 | 14 238 131 300 | 14 238 131 300 |
 | + | Consommation 2018 |  | 14 333 270 641 | 14 333 270 641 |  |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2018 |  | 8 268 700 | 8 268 700 | 8 268 700 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2018 |  | 8 268 700 | 8 268 700 | 8 268 700 |
 | + | Consommation 2018 | 30 000 | 7 773 227 | 7 803 227 |  |
-| + difficulté |  |  |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI 2018 |  | 9 800 000 | 9 800 000 | 9 800 000 |
 | + | Consommation 2018 |  | 5 136 132 | 5 136 132 |  |
 | Total des AE prévues en LFI |  |  | 14 256 200 000 | 14 256 200 000 | 14 256 200 000 |
@@ -1679,9 +1673,8 @@ La mise en place, au 1er octobre 2017, d’une réduction mensuelle de 5€ des 
 | --- | --- | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2018 |  | 14 238 131 300 | 14 238 131 300 | 14 238 131 300 |
 | + | Consommation 2018 |  | 14 333 270 641 | 14 333 270 641 |  |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2018 |  | 8 268 700 | 8 268 700 | 8 268 700 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2018 |  | 8 268 700 | 8 268 700 | 8 268 700 |
 | + | Consommation 2018 | 30 000 | 7 779 727 | 7 809 727 |  |
-| + difficulté |  |  |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI 2018 |  | 9 800 000 | 9 800 000 | 9 800 000 |
 | + | Consommation 2018 |  | 5 136 132 | 5 136 132 |  |
 | Total des CP prévus en LFI |  |  | 14 256 200 000 | 14 256 200 000 | 14 256 200 000 |
@@ -1705,9 +1698,8 @@ La mise en place, au 1er octobre 2017, d’une réduction mensuelle de 5€ des 
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2017 | 15 452 000 000 | 15 452 000 000 |
 | + | Consommation 2017 | 15 501 772 429 | 15 501 772 429 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2017 | 8 142 500 | 8 142 500 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2017 | 8 142 500 | 8 142 500 |
 | + | Consommation 2017 | 7 459 500 | 7 459 500 |
-| + difficulté |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI 2017 | 9 300 000 | 9 300 000 |
 | + | Consommation 2017 | 5 734 231 | 5 734 231 |
 | Total des AE prévues en LFI |  | 15 469 442 500 | 15 469 442 500 |
@@ -1723,9 +1715,8 @@ La mise en place, au 1er octobre 2017, d’une réduction mensuelle de 5€ des 
 | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI 2017 | 15 452 000 000 | 15 452 000 000 |
 | + | Consommation 2017 | 15 501 772 429 | 15 501 772 429 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI 2017 | 8 142 500 | 8 142 500 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2017 | 8 142 500 | 8 142 500 |
 | + | Consommation 2017 | 7 453 000 | 7 453 000 |
-| + difficulté |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI 2017 | 9 300 000 | 9 300 000 |
 | + | Consommation 2017 | 5 734 231 | 5 734 231 |
 | Total des CP prévus en LFI |  | 15 469 442 500 | 15 469 442 500 |
@@ -1845,9 +1836,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Aides personnelles | Prévision LFI |  | 14 238 131 300 | 14 238 131 300 |  | 14 238 131 300 | 14 238 131 300 |
 | + | Consommation |  | 14 333 270 641 | 14 333 270 641 |  | 14 333 270 641 | 14 333 270 641 |
-| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI |  | 8 268 700 | 8 268 700 |  | 8 268 700 | 8 268 700 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI |  | 8 268 700 | 8 268 700 |  | 8 268 700 | 8 268 700 |
 | + | Consommation |  | 7 803 227 | 7 803 227 |  | 7 809 727 | 7 809 727 |
-| + difficulté |  |  |  |  |  |  |  |
 | 03 – Sécurisation des risques locatifs | Prévision LFI |  | 9 800 000 | 9 800 000 |  | 9 800 000 | 9 800 000 |
 | + | Consommation |  | 5 136 132 | 5 136 132 |  | 5 136 132 | 5 136 132 |
 | Total des crédits prévus en LFI |  |  | 14 256 200 000 | 14 256 200 000 |  | 14 256 200 000 | 14 256 200 000 |
@@ -3057,9 +3047,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | + | Consommation |  | 3 922 176 | 3 922 176 |  | 3 922 176 | 3 922 176 |
 | 03 – Lutte contre l'habitat indigne | Prévision LFI |  | 7 200 000 | 7 225 000 |  | 7 200 000 | 7 225 000 |
 | + | Consommation |  | 9 895 334 | 9 895 334 |  | 4 850 277 | 4 850 277 |
-| 04 – Réglementation, politique technique et qualité de la | Prévision LFI |  | 162 995 000 | 162 995 000 |  | 163 875 000 | 163 875 000 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI |  | 162 995 000 | 162 995 000 |  | 163 875 000 | 163 875 000 |
 | + | Consommation |  | 149 962 414 | 149 962 414 |  | 150 224 296 | 150 224 296 |
-| + construction |  |  |  |  |  |  |  |
 | 05 – Soutien | Prévision LFI |  | 17 187 771 | 17 240 091 |  | 17 187 771 | 17 240 091 |
 | + | Consommation |  | 18 532 181 | 18 532 181 |  | 18 744 699 | 18 744 699 |
 | 07 – Urbanisme et aménagement | Prévision LFI |  | 64 980 000 | 64 990 000 |  | 64 100 000 | 64 110 000 |
@@ -6783,11 +6772,10 @@ Concernant la Martinique, sur les 504 prélèvements analysés dans le cadre du 
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2017 | 955 000 |  | 6 787 100 | 7 742 100 | 7 742 100 |
 | + | Consommation 2017 | 1 228 547 | 51 289 | 3 228 545 |  | 4 508 381 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2017 |  |  | 18 772 200 | 18 772 200 | 41 572 200 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2017 |  |  | 18 772 200 | 18 772 200 | 41 572 200 |
 | + | Consommation 2017 |  |  | 34 053 665 |  | 34 053 665 |
-| + Corse |  |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2017 |  |  | 1 354 700 | 1 354 700 | 1 354 700 |
-| + Poitevin - Poitou Charentes | Consommation 2017 |  |  | 1 240 232 |  | 1 240 232 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2017 |  |  | 1 354 700 | 1 354 700 | 1 354 700 |
+| + | Consommation 2017 |  |  | 1 240 232 |  | 1 240 232 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2017 | 798 565 |  | 1 233 435 | 2 032 000 | 2 032 000 |
 | + | Consommation 2017 | 994 725 | 53 652 | 2 485 558 |  | 3 533 935 |
 | Total des AE prévues en LFI |  | 1 753 565 |  | 28 147 435 | 29 901 000 | 52 701 000 |
@@ -6803,11 +6791,10 @@ Concernant la Martinique, sur les 504 prélèvements analysés dans le cadre du 
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2017 | 955 000 |  | 5 815 000 | 6 770 000 | 6 770 000 |
 | + | Consommation 2017 | 1 092 294 | 0 | 3 028 975 |  | 4 121 269 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2017 |  |  | 18 759 700 | 18 759 700 | 38 759 700 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2017 |  |  | 18 759 700 | 18 759 700 | 38 759 700 |
 | + | Consommation 2017 |  |  | 37 593 744 |  | 37 593 744 |
-| + Corse |  |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2017 |  |  | 1 740 600 | 1 740 600 | 1 740 600 |
-| + Poitevin - Poitou Charentes | Consommation 2017 |  |  | 1 601 352 |  | 1 601 352 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2017 |  |  | 1 740 600 | 1 740 600 | 1 740 600 |
+| + | Consommation 2017 |  |  | 1 601 352 |  | 1 601 352 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2017 | 797 265 |  | 1 233 435 | 2 030 700 | 2 030 700 |
 | + | Consommation 2017 | 1 130 175 | 53 652 | 2 623 217 |  | 3 807 044 |
 | Total des CP prévus en LFI |  | 1 752 265 |  | 27 548 735 | 29 301 000 | 49 301 000 |
@@ -6937,9 +6924,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI |  | 2 493 269 | 2 493 269 |  | 3 288 976 | 3 288 976 |
 | + | Consommation |  | 6 738 387 | 6 738 387 |  | 6 109 691 | 6 109 691 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI |  | 27 425 964 | 52 425 964 |  | 19 933 185 | 39 933 185 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 27 425 964 | 52 425 964 |  | 19 933 185 | 39 933 185 |
 | + | Consommation |  | 38 472 868 | 38 472 868 |  | 45 559 547 | 45 559 547 |
-| + Corse |  |  |  |  |  |  |  |
 | 06 – Plan gouvernemental sur le Marais |  |  | 997 308 | 997 308 |  | 1 594 655 | 1 594 655 |
 | Poitevin - Poitou Charentes |  |  | 913 992 | 913 992 |  | 1 717 093 | 1 717 093 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 1 994 616 | 1 994 616 |  | 1 993 319 | 1 993 319 |
@@ -8136,8 +8122,8 @@ A la date de rédaction de ce rapport, les données de 2018 relatives au NPNRU n
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et | Prévision LFI 2017 |  | 5 433 990 |  | 330 454 160 |  | 335 888 150 | 336 238 150 |
-| + Dispositifs spécifiques de la politique de la ville | Consommation 2017 |  | 450 226 |  | 286 115 479 |  |  | 286 565 705 |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2017 |  | 5 433 990 |  | 330 454 160 |  | 335 888 150 | 336 238 150 |
+| + | Consommation 2017 |  | 450 226 |  | 286 115 479 |  |  | 286 565 705 |
 | 02 – Revitalisation économique et emploi | Prévision LFI 2017 |  | 28 850 000 |  | 19 672 000 |  | 48 522 000 | 48 522 000 |
 | + | Consommation 2017 |  | 25 268 998 |  | 26 657 000 | 2 581 002 |  | 54 507 000 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2017 | 20 430 219 | 5 083 291 | 200 000 | 4 200 000 |  | 29 913 510 | 29 913 510 |
@@ -8154,8 +8140,8 @@ A la date de rédaction de ce rapport, les données de 2018 relatives au NPNRU n
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et | Prévision LFI 2017 |  | 5 433 990 |  | 330 454 160 |  | 335 888 150 | 336 238 150 |
-| + Dispositifs spécifiques de la politique de la ville | Consommation 2017 |  | 784 659 |  | 286 122 310 |  |  | 286 906 969 |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2017 |  | 5 433 990 |  | 330 454 160 |  | 335 888 150 | 336 238 150 |
+| + | Consommation 2017 |  | 784 659 |  | 286 122 310 |  |  | 286 906 969 |
 | 02 – Revitalisation économique et emploi | Prévision LFI 2017 |  | 28 850 000 |  | 19 672 000 |  | 48 522 000 | 48 522 000 |
 | + | Consommation 2017 |  | 25 268 998 |  | 26 657 000 | 2 581 002 |  | 54 507 000 |
 | 03 – Stratégie, ressources et évaluation | Prévision LFI 2017 | 20 430 219 | 5 083 291 | 200 000 | 4 200 000 |  | 29 913 510 | 29 913 510 |
@@ -9542,9 +9528,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | PIA |  |  | 867 | 511 |  |  |  |  | 867 | 511 |
 | Programme national de rénovation urbaine PNRU | Budget initial 2018 |  | 60 | 68 |  | 500 000 |  |  | 60 | 500 068 |
 | + | Compte de résultat 2018 (1) |  | 506 | 506 |  | 348 071 |  |  | 506 | 348 577 |
-| Programme national de requalification des quartiers anciens dégradés | Budget initial 2018 |  | 228 | 190 | 31 000 | 13 000 |  |  | 31 228 | 13 190 |
+| Programme national de requalification des quartiers anciens dégradés PNRQAD | Budget initial 2018 |  | 228 | 190 | 31 000 | 13 000 |  |  | 31 228 | 13 190 |
 | + | Compte de résultat 2018 (1) |  | 32 | 155 | 31 953 | 8 807 |  |  | 31 985 | 8 962 |
-| + PNRQAD |  |  |  |  |  |  |  |  |  |  |
 | SUPPORT | Budget initial 2018 | 11 220 | 8 134 | 8 775 |  |  | 1 212 | 1 248 | 20 566 | 21 243 |
 | + | Compte de résultat 2018 (1) |  | 6 845 | 7 319 |  |  | 1 201 | 842 | 8 046 | 8 161 |
 | Budget initial 2018 |  | 11 220 | 13 206 | 13 298 | 495 000 | 623 459 | 1 212 | 1 248 | 520 638 | 649 225 |

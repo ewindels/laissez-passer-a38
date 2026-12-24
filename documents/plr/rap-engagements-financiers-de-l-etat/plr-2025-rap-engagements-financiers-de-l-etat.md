@@ -1848,8 +1848,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  |  | 0 |  |  | 0 |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI |  | 22 000 000 | 22 000 000 |  | 22 000 000 | 22 000 000 |
 | + | Consommation |  | 4 809 894 | 4 809 894 |  | 4 809 894 | 4 809 894 |
-| › 04.07 – CAP Francexport et CAP | Prévision LFI |  |  | 0 |  |  | 0 |
-| + Francexport + | Consommation |  |  | 0 |  |  | 0 |
+| › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | › 04.08 – Stabilisation de taux | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 05 – Autres garanties | Prévision LFI |  | 173 749 034 | 173 749 034 |  | 173 749 034 | 173 749 034 |
@@ -2095,12 +2095,12 @@ ACTION 04 – Développement international de l'économie française
 | + | Réalisation |  | 1 159 871 | 1 159 871 |  | 1 159 871 | 1 159 871 |
 | › 04.04 – Garantie du risque économique | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
 | + | Réalisation |  |  | 0 |  |  | 0 |
-| › 04.05 – Garanties de taux d'intérêt | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
-| + Natixis | Réalisation |  |  | 0 |  |  | 0 |
+| › 04.05 – Garanties de taux d'intérêt Natixis | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 | › 04.06 – Garantie du risque exportateur | Prévision LFI y.c. FdC et AdP |  | 22 000 000 | 22 000 000 |  | 22 000 000 | 22 000 000 |
 | + | Réalisation |  | 4 809 894 | 4 809 894 |  | 4 809 894 | 4 809 894 |
-| › 04.07 – CAP Francexport et CAP | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
-| + Francexport + | Réalisation |  |  | 0 |  |  | 0 |
+| › 04.07 – CAP Francexport et CAP Francexport + | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
+| + | Réalisation |  |  | 0 |  |  | 0 |
 | › 04.08 – Stabilisation de taux | Prévision LFI y.c. FdC et AdP |  |  | 0 |  |  | 0 |
 | + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->

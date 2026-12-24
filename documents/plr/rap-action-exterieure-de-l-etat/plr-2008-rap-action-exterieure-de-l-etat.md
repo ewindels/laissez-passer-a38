@@ -3300,12 +3300,10 @@ La forte augmentation des effectifs d’élèves du réseau à la rentrée 2008 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI | 41 628 177 | 30 308 560 | 71 936 737 | 41 628 177 | 30 308 560 | 71 936 737 |
 | + |  | Consommation | 35 473 729 | 35 322 684 | 70 796 413 | 35 473 729 | 34 691 110 | 70 164 839 |
-| 02 | Langue et culture française, diversité linguistique et | Prévision LFI | 37 168 888 | 33 537 769 | 70 816 657 | 37 168 888 | 33 537 769 | 70 816 657 |
+| 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI | 37 168 888 | 33 537 769 | 70 816 657 | 37 168 888 | 33 537 769 | 70 816 657 |
 | + |  | Consommation | 37 489 633 | 26 005 533 | 63 495 166 | 37 489 633 | 25 615 015 | 63 104 648 |
-| + | culturelle |  |  |  |  |  |  |  |
-| 04 | Echanges scientifiques, techniques et universitaires | Prévision LFI | 13 731 182 | 41 730 291 | 55 861 473 | 13 731 182 | 41 730 291 | 55 861 473 |
+| 04 | Echanges scientifiques, techniques et universitaires (libellé modifié) | Prévision LFI | 13 731 182 | 41 730 291 | 55 861 473 | 13 731 182 | 41 730 291 | 55 861 473 |
 | + |  | Consommation | 13 800 372 | 39 305 026 | 53 105 398 | 13 800 372 | 38 768 440 | 52 568 812 |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
 | 05 | Service public d’enseignement à l’étranger | Prévision LFI |  | 287 874 500 | 287 874 500 |  | 287 874 500 | 287 874 500 |
 | + |  | Consommation |  | 288 647 727 | 288 647 727 |  | 288 412 564 | 288 412 564 |
 | Total des crédits prévus en LFI |  |  | 92 528 247 | 393 451 120 | 486 489 367 | 92 528 247 | 393 451 120 | 486 489 367 |
@@ -5236,11 +5234,11 @@ Le nombre de recours engagés contre les décisions de refus de visas continue d
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de | Prévision LFI | 156 542 671 | 36 210 000 | 192 902 671 | 156 542 671 | 36 210 000 | 192 902 671 |
-| + | qualité aux Français à l’étranger | Consommation | 148 619 428 | 104 726 287 | 253 345 715 | 148 619 428 | 106 636 127 | 255 255 555 |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI | 156 542 671 | 36 210 000 | 192 902 671 | 156 542 671 | 36 210 000 | 192 902 671 |
+| + |  | Consommation | 148 619 428 | 104 726 287 | 253 345 715 | 148 619 428 | 106 636 127 | 255 255 555 |
 | 02 | Accès des élèves français au réseau AEFE (nouveau) |  |  | 67 067 500 | 67 067 500 |  | 67 067 500 | 67 067 500 |
-| 03 | Instruction des demandes de | Prévision LFI | 34 115 679 | 16 846 764 | 50 962 443 | 34 115 679 | 16 846 764 | 50 962 443 |
-| + | visa | Consommation | 38 116 194 | 7 460 260 | 45 576 454 | 38 116 194 | 7 014 338 | 45 130 532 |
+| 03 | Instruction des demandes de visa | Prévision LFI | 34 115 679 | 16 846 764 | 50 962 443 | 34 115 679 | 16 846 764 | 50 962 443 |
+| + |  | Consommation | 38 116 194 | 7 460 260 | 45 576 454 | 38 116 194 | 7 014 338 | 45 130 532 |
 | Total des crédits prévus en LFI |  |  | 190 658 350 | 120 124 264 | 310 932 614 | 190 658 350 | 120 124 264 | 310 932 614 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -3 500 000 | -6 725 443 | -10 225 443 | -3 500 000 | -4 471 075 | -7 971 075 |
 | Total des crédits ouverts |  |  | 187 158 350 | 113 398 821 | 300 557 171 | 187 158 350 | 115 653 189 | 302 811 539 |

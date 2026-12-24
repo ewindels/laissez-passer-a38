@@ -596,8 +596,7 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des PIA 1 et
 | 07 – Territoires d'innovation pédagogique | Prévision LFI 2019 |  | 20 000 000 | 20 000 000 | 20 000 000 |
 | + | Consommation 2019 |  | 20 000 000 | 20 000 000 |  |
 | Total des CP prévus en LFI |  | 50 000 000 | 162 500 000 | 212 500 000 | 212 500 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
 | Total des CP ouverts |  | 212 500 000 |  | 212 500 000 |  |
 | Total des CP consommés |  | 50 000 000 | 162 500 000 | 212 500 000 |  |
 <!-- /tableau -->

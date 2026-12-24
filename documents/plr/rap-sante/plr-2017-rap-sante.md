@@ -689,14 +689,12 @@ Le dispositif mis en place sur les traductions des variations est également per
 | + | Consommation 2017 | 100 428 | 1 047 900 | 1 148 328 |  |
 | 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2017 | 46 227 546 | 10 412 502 | 56 640 048 | 56 640 048 |
 | + | Consommation 2017 | 42 598 357 | 16 759 518 | 59 357 875 |  |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2017 | 14 528 765 | 4 938 124 | 19 466 889 | 19 466 889 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation(libellé modifié) | Prévision LFI 2017 | 14 528 765 | 4 938 124 | 19 466 889 | 19 466 889 |
 | + | Consommation 2017 | 13 393 729 | 4 001 719 | 17 395 448 |  |
-| + l'alimentation(libellé modifié) |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire(libellé modifié) | Prévision LFI 2017 | 990 000 | 375 674 | 1 365 674 | 1 365 674 |
 | + | Consommation 2017 | 653 272 | 535 000 | 1 188 272 |  |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des | Prévision LFI 2017 | 126 582 887 | 3 791 002 | 130 373 889 | 130 373 889 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI 2017 | 126 582 887 | 3 791 002 | 130 373 889 | 130 373 889 |
 | + | Consommation 2017 | 122 761 459 | 3 879 677 | 126 641 136 |  |
-| + soins(libellé modifié) |  |  |  |  |  |
 | 18 – Projets régionaux de santé |  | 0 | 35 000 | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2017 | 658 804 | 34 668 000 | 35 326 804 | 53 326 804 |
 | + | Consommation 2017 | 957 828 | 58 387 511 | 59 345 339 |  |
@@ -723,14 +721,12 @@ Le dispositif mis en place sur les traductions des variations est également per
 | + | Consommation 2017 | 96 656 | 1 057 900 | 1 154 556 |  |
 | 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2017 | 46 227 546 | 10 412 502 | 56 640 048 | 56 640 048 |
 | + | Consommation 2017 | 42 531 886 | 11 455 018 | 53 986 904 |  |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2017 | 14 528 765 | 4 938 124 | 19 466 889 | 19 466 889 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation(libellé modifié) | Prévision LFI 2017 | 14 528 765 | 4 938 124 | 19 466 889 | 19 466 889 |
 | + | Consommation 2017 | 13 449 842 | 3 921 597 | 17 371 439 |  |
-| + l'alimentation(libellé modifié) |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire(libellé modifié) | Prévision LFI 2017 | 990 000 | 375 674 | 1 365 674 | 1 365 674 |
 | + | Consommation 2017 | 681 558 | 435 000 | 1 116 558 |  |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des | Prévision LFI 2017 | 126 682 887 | 3 691 002 | 130 373 889 | 130 373 889 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI 2017 | 126 682 887 | 3 691 002 | 130 373 889 | 130 373 889 |
 | + | Consommation 2017 | 122 749 566 | 3 929 677 | 126 679 243 |  |
-| + soins(libellé modifié) |  |  |  |  |  |
 | 18 – Projets régionaux de santé |  | 0 | 35 000 | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2017 | 658 804 | 35 968 000 | 36 626 804 | 54 626 804 |
 | + | Consommation 2017 | 935 581 | 59 741 959 | 60 677 540 |  |
@@ -761,14 +757,12 @@ Le dispositif mis en place sur les traductions des variations est également per
 | + | Consommation 2016 | 620 071 | 6 486 071 |  | 7 106 142 |
 | 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2016 | 46 996 658 | 5 124 528 | 52 121 186 | 52 121 186 |
 | + | Consommation 2016 | 32 922 278 | 5 390 920 |  | 38 313 198 |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2016 | 14 813 320 | 4 327 667 | 19 140 987 | 19 140 987 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation(libellé modifié) | Prévision LFI 2016 | 14 813 320 | 4 327 667 | 19 140 987 | 19 140 987 |
 | + | Consommation 2016 | 12 903 857 | 4 317 281 |  | 17 221 138 |
-| + l'alimentation(libellé modifié) |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire(libellé modifié) | Prévision LFI 2016 | 11 249 420 | 50 777 | 11 300 197 | 11 300 197 |
 | + | Consommation 2016 | 3 927 371 |  |  | 3 927 371 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des | Prévision LFI 2016 | 128 230 696 | 3 287 200 | 131 517 896 | 131 517 896 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI 2016 | 128 230 696 | 3 287 200 | 131 517 896 | 131 517 896 |
 | + | Consommation 2016 | 124 831 591 | 4 357 007 |  | 129 188 598 |
-| + soins(libellé modifié) |  |  |  |  |  |
 | 18 – Projets régionaux de santé | Prévision LFI 2016 |  | 124 543 886 | 124 543 886 | 142 543 886 |
 | + | Consommation 2016 |  | 132 880 372 |  | 132 880 372 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2016 | 1 280 094 | 33 162 000 | 34 442 094 | 34 442 094 |
@@ -795,14 +789,12 @@ Le dispositif mis en place sur les traductions des variations est également per
 | + | Consommation 2016 | 867 731 | 6 500 071 |  | 7 367 802 |
 | 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2016 | 46 996 658 | 5 124 528 | 52 121 186 | 52 121 186 |
 | + | Consommation 2016 | 33 060 073 | 5 513 920 |  | 38 573 993 |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2016 | 14 813 320 | 4 327 667 | 19 140 987 | 19 140 987 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation(libellé modifié) | Prévision LFI 2016 | 14 813 320 | 4 327 667 | 19 140 987 | 19 140 987 |
 | + | Consommation 2016 | 13 087 374 | 4 269 116 |  | 17 356 490 |
-| + l'alimentation(libellé modifié) |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire(libellé modifié) | Prévision LFI 2016 | 11 249 420 | 50 777 | 11 300 197 | 11 300 197 |
 | + | Consommation 2016 | 4 136 318 |  |  | 4 136 318 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des | Prévision LFI 2016 | 128 230 696 | 3 287 200 | 131 517 896 | 131 517 896 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI 2016 | 128 230 696 | 3 287 200 | 131 517 896 | 131 517 896 |
 | + | Consommation 2016 | 124 884 097 | 4 596 897 |  | 129 480 994 |
-| + soins(libellé modifié) |  |  |  |  |  |
 | 18 – Projets régionaux de santé | Prévision LFI 2016 |  | 124 543 886 | 124 543 886 | 142 543 886 |
 | + | Consommation 2016 |  | 132 880 372 |  | 132 880 372 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2016 | 1 280 094 | 34 462 000 | 35 742 094 | 35 742 094 |
@@ -974,17 +966,14 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 | + | Consommation |  | 176 310 269 | 176 310 269 |  | 175 891 020 | 175 891 020 |
 | 12 – Santé des populations(libellé modifié) | Prévision LFI |  | 1 817 015 | 1 817 015 |  | 1 817 015 | 1 817 015 |
 | + | Consommation |  | 1 148 328 | 1 148 328 |  | 1 154 556 | 1 154 556 |
-| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI |  | 56 640 048 | 56 640 048 |  | 56 640 048 | 56 640 048 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI |  | 56 640 048 | 56 640 048 |  | 56 640 048 | 56 640 048 |
 | + | Consommation |  | 59 357 875 | 59 357 875 |  | 53 986 904 | 53 986 904 |
-| + malades |  |  |  |  |  |  |  |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI |  | 19 466 889 | 19 466 889 |  | 19 466 889 | 19 466 889 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation(libellé modifié) | Prévision LFI |  | 19 466 889 | 19 466 889 |  | 19 466 889 | 19 466 889 |
 | + | Consommation |  | 17 395 448 | 17 395 448 |  | 17 371 439 | 17 371 439 |
-| + l'alimentation(libellé modifié) |  |  |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire(libellé modifié) | Prévision LFI |  | 1 365 674 | 1 365 674 |  | 1 365 674 | 1 365 674 |
 | + | Consommation |  | 1 188 272 | 1 188 272 |  | 1 116 558 | 1 116 558 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des | Prévision LFI |  | 130 373 889 | 130 373 889 |  | 130 373 889 | 130 373 889 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins(libellé modifié) | Prévision LFI |  | 130 373 889 | 130 373 889 |  | 130 373 889 | 130 373 889 |
 | + | Consommation |  | 126 641 136 | 126 641 136 |  | 126 679 243 | 126 679 243 |
-| + soins(libellé modifié) |  |  |  |  |  |  |  |
 | 18 – Projets régionaux de santé |  |  | 35 000 | 35 000 |  | 35 000 | 35 000 |
 | 19 – Modernisation de l'offre de soins | Prévision LFI |  | 35 326 804 | 53 326 804 |  | 36 626 804 | 54 626 804 |
 | + | Consommation |  | 59 345 339 | 59 345 339 |  | 60 677 540 | 60 677 540 |
@@ -2275,14 +2264,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consolider les liens de l'ANSM avec les | Budget initial 2017 | 5 625 | 505 | 505 | 1 681 | 2 724 |  |  | 7 811 | 8 854 |
-| + parties prenantes et améliorer leurs implications | Compte de résultat 2017 (1) | 4 620 | 388 | 756 | 1 268 | 1 906 |  |  | 6 276 | 7 282 |
-| Favoriser un accès rapide, encadré et | Budget initial 2017 | 29 123 | 349 | 349 |  |  |  |  | 29 472 | 29 472 |
-| + large à l'ensemble des produits de santé | Compte de résultat 2017 (1) | 30 332 | 343 | 329 |  |  |  |  | 30 675 | 30 661 |
-| Garantir un haut niveau de sécurité | Budget initial 2017 | 33 067 | 3 741 | 3 742 | 8 453 | 8 453 | 400 | 400 | 45 661 | 45 662 |
-| + sanitaire des produits de santé tout au long de leur cycle de vie | Compte de résultat 2017 (1) | 31 556 | 3 710 | 3 305 | 8 703 | 8 703 | 410 | 382 | 44 379 | 43 946 |
-| Renforcer l'efficience de l'ANSM et | Budget initial 2017 | 13 080 | 21 881 | 21 752 |  |  | 6 916 | 6 556 | 41 877 | 41 388 |
-| + poursuivre sa modernisation | Compte de résultat 2017 (1) | 13 058 | 19 990 | 18 957 |  |  | 6 067 | 6 790 | 39 115 | 38 805 |
+| Consolider les liens de l'ANSM avec les parties prenantes et améliorer leurs implications | Budget initial 2017 | 5 625 | 505 | 505 | 1 681 | 2 724 |  |  | 7 811 | 8 854 |
+| + | Compte de résultat 2017 (1) | 4 620 | 388 | 756 | 1 268 | 1 906 |  |  | 6 276 | 7 282 |
+| Favoriser un accès rapide, encadré et large à l'ensemble des produits de santé | Budget initial 2017 | 29 123 | 349 | 349 |  |  |  |  | 29 472 | 29 472 |
+| + | Compte de résultat 2017 (1) | 30 332 | 343 | 329 |  |  |  |  | 30 675 | 30 661 |
+| Garantir un haut niveau de sécurité sanitaire des produits de santé tout au long de leur cycle de vie | Budget initial 2017 | 33 067 | 3 741 | 3 742 | 8 453 | 8 453 | 400 | 400 | 45 661 | 45 662 |
+| + | Compte de résultat 2017 (1) | 31 556 | 3 710 | 3 305 | 8 703 | 8 703 | 410 | 382 | 44 379 | 43 946 |
+| Renforcer l'efficience de l'ANSM et poursuivre sa modernisation | Budget initial 2017 | 13 080 | 21 881 | 21 752 |  |  | 6 916 | 6 556 | 41 877 | 41 388 |
+| + | Compte de résultat 2017 (1) | 13 058 | 19 990 | 18 957 |  |  | 6 067 | 6 790 | 39 115 | 38 805 |
 | Budget initial 2017 |  | 80 895 | 26 476 | 26 348 | 10 134 | 11 177 | 7 316 | 6 956 | 124 821 | 125 376 |
 | Compte financier 2017 (1) |  | 79 566 | 24 431 | 23 347 | 9 971 | 10 609 | 6 477 | 7 172 | 120 445 | 120 694 |
 <!-- /tableau -->

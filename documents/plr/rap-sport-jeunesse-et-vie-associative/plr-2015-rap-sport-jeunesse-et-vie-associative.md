@@ -3304,12 +3304,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie | Prévision LFI |  | 17 714 274 | 17 714 274 |  | 17 714 274 | 17 714 274 |
-| + associative | Consommation |  | 14 591 256 | 14 591 256 |  | 14 460 743 | 14 460 743 |
-| 02 – Actions en faveur de la jeunesse et | Prévision LFI |  | 70 920 823 | 70 920 823 |  | 70 920 823 | 70 920 823 |
-| + de l'éducation populaire | Consommation |  | 74 268 710 | 74 268 710 |  | 75 179 729 | 75 179 729 |
-| 04 – Actions particulières en direction | Prévision LFI |  | 148 551 955 | 148 551 955 |  | 148 551 955 | 148 551 955 |
-| + de la jeunesse | Consommation |  | 176 272 205 | 176 272 205 |  | 175 797 730 | 175 797 730 |
+| 01 – Développement de la vie associative | Prévision LFI |  | 17 714 274 | 17 714 274 |  | 17 714 274 | 17 714 274 |
+| + | Consommation |  | 14 591 256 | 14 591 256 |  | 14 460 743 | 14 460 743 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI |  | 70 920 823 | 70 920 823 |  | 70 920 823 | 70 920 823 |
+| + | Consommation |  | 74 268 710 | 74 268 710 |  | 75 179 729 | 75 179 729 |
+| 04 – Actions particulières en direction de la jeunesse | Prévision LFI |  | 148 551 955 | 148 551 955 |  | 148 551 955 | 148 551 955 |
+| + | Consommation |  | 176 272 205 | 176 272 205 |  | 175 797 730 | 175 797 730 |
 | Total des crédits prévus en LFI |  |  | 237 187 052 | 237 187 052 |  | 237 187 052 | 237 187 052 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+33 082 761 | \+33 082 761 | 0 | \+35 147 600 | \+35 147 600 |
 | Total des crédits ouverts |  | 0 | 270 269 813 | 270 269 813 | 0 | 272 334 652 | 272 334 652 |

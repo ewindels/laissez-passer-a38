@@ -3946,27 +3946,23 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Anticipation et accompagnement des conséquences des mutations économiques | Prévision LFI |  | 440 088 059 | 440 088 059 |  | 399 169 371 | 399 169 371 |
+| 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI |  | 440 088 059 | 440 088 059 |  | 399 169 371 | 399 169 371 |
 | + | Consommation |  | 208 399 919 | 208 399 919 |  | 380 377 343 | 380 377 343 |
-| + sur l'emploi |  |  |  |  |  |  |  |
 | 01.01 – Développement de l’emploi en TPE- |  |  | 268 438 389 | 268 438 389 |  | 199 892 150 | 199 892 150 |
 | PME |  |  | 66 418 180 | 66 418 180 |  | 214 136 361 | 214 136 361 |
-| 01.02 – Implication des branches et des entreprises dans la prévention du | Prévision LFI |  | 171 649 670 | 171 649 670 |  | 199 277 221 | 199 277 221 |
+| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 171 649 670 | 171 649 670 |  | 199 277 221 | 199 277 221 |
 | + | Consommation |  | 141 981 739 | 141 981 739 |  | 166 240 981 | 166 240 981 |
-| + licenciement et le reclassement des salariés |  |  |  |  |  |  |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la | Prévision LFI |  | 1 653 854 111 | 1 653 854 111 |  | 1 023 462 602 | 1 023 462 602 |
 | + | Consommation |  | 1 901 323 678 | 1 901 323 678 |  | 1 258 086 021 | 1 258 086 021 |
 | reconnaissance des compétences |  |  |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
 | + | Consommation |  | 418 136 | 418 136 |  | 505 523 | 505 523 |
-| › 02.04 – Amélioration de l'accès à la qualification par le développement de | Prévision LFI |  | 1 652 854 111 | 1 652 854 111 |  | 1 022 462 602 | 1 022 462 602 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI |  | 1 652 854 111 | 1 652 854 111 |  | 1 022 462 602 | 1 022 462 602 |
 | + | Consommation |  | 1 900 905 542 | 1 900 905 542 |  | 1 257 580 499 | 1 257 580 499 |
-| + l'alternance et de la certification |  |  |  |  |  |  |  |
 | 03 – Développement de l'emploi | Prévision LFI |  | 3 444 081 658 | 3 444 081 658 |  | 3 423 789 258 | 3 423 789 258 |
 | + | Consommation |  | 3 760 858 108 | 3 760 858 108 |  | 3 761 568 920 | 3 761 568 920 |
-| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de | Prévision LFI |  | 2 866 613 855 | 2 866 613 855 |  | 2 866 613 855 | 2 866 613 855 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI |  | 2 866 613 855 | 2 866 613 855 |  | 2 866 613 855 | 2 866 613 855 |
 | + | Consommation |  | 3 086 904 852 | 3 086 904 852 |  | 3 086 904 852 | 3 086 904 852 |
-| + secteurs à forts potentiels d'emploi |  |  |  |  |  |  |  |
 | › 03.02 – Promotion de l'activité | Prévision LFI |  | 577 467 803 | 577 467 803 |  | 557 175 403 | 557 175 403 |
 | + | Consommation |  | 673 953 256 | 673 953 256 |  | 674 664 068 | 674 664 068 |
 | 04 – Plan d'investissement des compétences | Prévision LFI |  | 848 669 179 | 2 380 769 179 |  | 387 707 859 | 1 919 807 859 |
@@ -5404,9 +5400,9 @@ EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 | AFPA - Agence nationale pour la formation professionnelle des adultes | Réalisation 2018 |  | 7 367 | 0 | 0 | 0 | 0 |
 | + | Prévision 2019 | 0 | 6 629 | 0 | 0 | 0 | 0 |
 | + | Réalisation 2019 | 0 | 6 571 | 0 | 0 | 0 | 0 |
-| Centre INFFO - Centre pour le développement de l'information sur la | Réalisation 2018 |  | 78 | 0 | 0 | 0 | 0 |
+| Centre INFFO - Centre pour le développement de l'information sur la formation permanente | Réalisation 2018 |  | 78 | 0 | 0 | 0 | 0 |
 | + | Prévision 2019 | 0 | 79 | 0 | 0 | 0 | 0 |
-| + formation permanente | Réalisation 2019 | 0 | 76 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 76 | 0 | 0 | 0 | 0 |
 | France Compétences | Réalisation 2018 |  | 0 | 0 | 0 | 0 | 0 |
 | + | Prévision 2019 | 0 | 70 | 0 | 0 | 0 | 0 |
 | + | Réalisation 2019 | 0 | 59 | 0 | 0 | 0 | 0 |
@@ -7179,16 +7175,12 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 1 103 | 388 | 342 | 0 | 0 | 19 | 19 | 1 509 | 1 464 |
 | Fonctions support et frais généraux | Budget initial | 1 541 | 612 | 1 271 | 0 | 0 | 179 | 179 | 2 332 | 2 991 |
 | + | Compte financier * | 1 619 | 1 236 | 1 197 | 0 | 0 | 113 | 97 | 2 968 | 2 913 |
-| Fonds pour l'amélioration des | Budget initial | 0 | 0 | 0 | 2 100 | 2 100 | 0 | 0 | 2 100 | 2 100 |
+| Fonds pour l'amélioration des conditions de travail (FACT) | Budget initial | 0 | 0 | 0 | 2 100 | 2 100 | 0 | 0 | 2 100 | 2 100 |
 | + | Compte financier * | 0 | 0 | 0 | 2 095 | 1 830 | 0 | 0 | 2 095 | 1 830 |
-| + conditions de travail |  |  |  |  |  |  |  |  |  |  |
-| + (FACT) |  |  |  |  |  |  |  |  |  |  |
 | Intervention et capitalisation | Budget initial | 3 025 | 281 | 281 | 0 | 0 | 0 | 0 | 3 306 | 3 306 |
 | + | Compte financier * | 2 901 | 338 | 315 | 0 | 0 | 18 | 19 | 3 257 | 3 236 |
-| Réseau des associations régionales | Budget initial | 0 | 0 | 0 | 3 323 | 3 381 | 0 | 0 | 3 323 | 3 381 |
+| Réseau des associations régionales pour l'amélioration des conditions de travail (ARACT) | Budget initial | 0 | 0 | 0 | 3 323 | 3 381 | 0 | 0 | 3 323 | 3 381 |
 | + | Compte financier * | 0 | 0 | 0 | 3 171 | 3 231 | 0 | 0 | 3 171 | 3 231 |
-| + pour l'amélioration des conditions de travail |  |  |  |  |  |  |  |  |  |  |
-| + (ARACT) |  |  |  |  |  |  |  |  |  |  |
 | Total | Budget initial | 5 708 | 2 602 | 3 171 | 5 423 | 5 481 | 233 | 233 | 13 966 | 14 593 |
 | + | Compte financier * | 5 624 | 2 324 | 2 786 | 5 266 | 5 061 | 149 | 135 | 13 362 | 13 606 |
 
@@ -7647,8 +7639,8 @@ La DARES a engagé depuis le second semestre 2019 le développement et la valori
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 07 – Fonds social européen - | Prévision LFI 2019 |  |  |  |  |  |  | 9 300 000 |
-| + Assistance technique | Consommation 2019 | 2 175 932 | 8 058 566 | 136 071 |  |  | 10 370 569 |  |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI 2019 |  |  |  |  |  |  | 9 300 000 |
+| + | Consommation 2019 | 2 175 932 | 8 058 566 | 136 071 |  |  | 10 370 569 |  |
 | 08 – Fonctionnement des services | Prévision LFI 2019 |  | 5 404 315 |  | 194 389 |  | 5 598 704 | 5 598 704 |
 | + | Consommation 2019 |  | 17 354 312 | 91 321 |  | 3 760 143 | 21 205 776 |  |
 | 09 – Systèmes d'information | Prévision LFI 2019 |  | 16 948 951 |  |  |  | 16 948 951 | 16 948 951 |
@@ -7661,15 +7653,12 @@ La DARES a engagé depuis le second semestre 2019 le développement et la valori
 | + | Consommation 2019 |  | 5 713 594 |  | 569 064 |  | 6 282 658 |  |
 | 13 – Politique des ressources humaines | Prévision LFI 2019 |  | 28 814 585 |  |  |  | 28 814 585 | 28 814 585 |
 | + | Consommation 2019 | 3 352 | 26 748 556 |  | 370 000 |  | 27 121 908 |  |
-| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à | Prévision LFI 2019 | 72 085 906 |  |  |  |  | 72 085 906 | 72 085 906 |
+| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2019 | 72 085 906 |  |  |  |  | 72 085 906 | 72 085 906 |
 | + | Consommation 2019 | 69 827 030 |  |  |  |  | 69 827 030 |  |
-| + l'emploi |  |  |  |  |  |  |  |  |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement | Prévision LFI 2019 | 85 833 693 |  |  |  |  | 85 833 693 | 85 833 693 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2019 | 85 833 693 |  |  |  |  | 85 833 693 | 85 833 693 |
 | + | Consommation 2019 | 85 205 024 |  |  |  |  | 85 205 024 |  |
-| + des mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la | Prévision LFI 2019 | 333 271 905 |  |  |  |  | 333 271 905 | 333 271 905 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI 2019 | 333 271 905 |  |  |  |  | 333 271 905 | 333 271 905 |
 | + | Consommation 2019 | 328 843 538 |  |  |  |  | 328 843 538 |  |
-| + qualité de l'emploi et des relations du travail |  |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI 2019 | 21 752 975 |  |  |  |  | 21 752 975 | 21 752 975 |
 | + | Consommation 2019 | 20 494 570 |  |  |  |  | 20 494 570 |  |
 | 18 – Personnels transversaux et de soutien | Prévision LFI 2019 | 101 512 491 |  |  |  |  | 101 512 491 | 101 512 491 |
@@ -7691,8 +7680,8 @@ La DARES a engagé depuis le second semestre 2019 le développement et la valori
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 07 – Fonds social européen - | Prévision LFI 2019 |  |  |  |  |  |  | 9 300 000 |
-| + Assistance technique | Consommation 2019 | 2 175 932 | 10 363 836 | 114 057 |  |  | 12 653 825 |  |
+| 07 – Fonds social européen - Assistance technique | Prévision LFI 2019 |  |  |  |  |  |  | 9 300 000 |
+| + | Consommation 2019 | 2 175 932 | 10 363 836 | 114 057 |  |  | 12 653 825 |  |
 | 08 – Fonctionnement des services | Prévision LFI 2019 |  | 3 355 322 |  | 194 389 |  | 3 549 711 | 3 549 711 |
 | + | Consommation 2019 |  | 9 586 075 | 82 213 |  | 1 128 043 | 10 796 331 |  |
 | 09 – Systèmes d'information | Prévision LFI 2019 |  | 16 948 951 |  |  |  | 16 948 951 | 16 948 951 |
@@ -7705,15 +7694,12 @@ La DARES a engagé depuis le second semestre 2019 le développement et la valori
 | + | Consommation 2019 |  | 5 893 891 |  | 523 223 |  | 6 417 115 |  |
 | 13 – Politique des ressources humaines | Prévision LFI 2019 |  | 27 882 138 |  |  |  | 27 882 138 | 27 882 138 |
 | + | Consommation 2019 | 3 352 | 27 068 919 |  | 370 000 |  | 27 442 272 |  |
-| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à | Prévision LFI 2019 | 72 085 906 |  |  |  |  | 72 085 906 | 72 085 906 |
+| 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2019 | 72 085 906 |  |  |  |  | 72 085 906 | 72 085 906 |
 | + | Consommation 2019 | 69 827 030 |  |  |  |  | 69 827 030 |  |
-| + l'emploi |  |  |  |  |  |  |  |  |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement | Prévision LFI 2019 | 85 833 693 |  |  |  |  | 85 833 693 | 85 833 693 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2019 | 85 833 693 |  |  |  |  | 85 833 693 | 85 833 693 |
 | + | Consommation 2019 | 85 205 024 |  |  |  |  | 85 205 024 |  |
-| + des mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la | Prévision LFI 2019 | 333 271 905 |  |  |  |  | 333 271 905 | 333 271 905 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI 2019 | 333 271 905 |  |  |  |  | 333 271 905 | 333 271 905 |
 | + | Consommation 2019 | 328 843 538 |  |  |  |  | 328 843 538 |  |
-| + qualité de l'emploi et des relations du travail |  |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI 2019 | 21 752 975 |  |  |  |  | 21 752 975 | 21 752 975 |
 | + | Consommation 2019 | 20 494 570 |  |  |  |  | 20 494 570 |  |
 | 18 – Personnels transversaux et de soutien | Prévision LFI 2019 | 101 512 491 |  |  |  |  | 101 512 491 | 101 512 491 |
@@ -7753,12 +7739,10 @@ La DARES a engagé depuis le second semestre 2019 le développement et la valori
 | + | Consommation 2018 | 2 234 | 27 458 730 |  | 771 525 |  | 28 232 489 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2018 | 73 828 330 |  |  |  | 73 828 330 | 73 828 330 |
 | + | Consommation 2018 | 71 826 142 |  |  |  |  | 71 826 142 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI 2018 | 82 474 545 |  |  |  | 82 474 545 | 82 474 545 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2018 | 82 474 545 |  |  |  | 82 474 545 | 82 474 545 |
 | + | Consommation 2018 | 84 908 504 |  |  |  |  | 84 908 504 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de | Prévision LFI 2018 | 344 075 450 |  |  |  | 344 075 450 | 344 075 450 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI 2018 | 344 075 450 |  |  |  | 344 075 450 | 344 075 450 |
 | + | Consommation 2018 | 328 524 039 | 5 000 |  |  |  | 328 529 039 |
-| + l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI 2018 | 22 329 745 |  |  |  | 22 329 745 | 22 329 745 |
 | + | Consommation 2018 | 20 392 280 |  |  |  |  | 20 392 280 |
 | 18 – Personnels transversaux et de soutien | Prévision LFI 2018 | 99 737 761 |  |  |  | 99 737 761 | 99 737 761 |
@@ -7793,12 +7777,10 @@ La DARES a engagé depuis le second semestre 2019 le développement et la valori
 | + | Consommation 2018 | 2 234 | 27 735 793 |  | 771 525 |  | 28 509 552 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2018 | 73 828 330 |  |  |  | 73 828 330 | 73 828 330 |
 | + | Consommation 2018 | 71 826 142 |  |  |  |  | 71 826 142 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI 2018 | 82 474 545 |  |  |  | 82 474 545 | 82 474 545 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2018 | 82 474 545 |  |  |  | 82 474 545 | 82 474 545 |
 | + | Consommation 2018 | 84 908 504 |  |  |  |  | 84 908 504 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de | Prévision LFI 2018 | 344 075 450 |  |  |  | 344 075 450 | 344 075 450 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI 2018 | 344 075 450 |  |  |  | 344 075 450 | 344 075 450 |
 | + | Consommation 2018 | 328 524 039 | 5 000 |  |  |  | 328 529 039 |
-| + l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI 2018 | 22 329 745 |  |  |  | 22 329 745 | 22 329 745 |
 | + | Consommation 2018 | 20 392 280 |  |  |  |  | 20 392 280 |
 | 18 – Personnels transversaux et de soutien | Prévision LFI 2018 | 99 737 761 |  |  |  | 99 737 761 | 99 737 761 |
@@ -7988,12 +7970,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 3 352 | 27 118 556 | 27 121 908 | 3 352 | 27 438 919 | 27 442 272 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI | 72 085 906 |  | 72 085 906 | 72 085 906 |  | 72 085 906 |
 | + | Consommation | 69 827 030 |  | 69 827 030 | 69 827 030 |  | 69 827 030 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI | 85 833 693 |  | 85 833 693 | 85 833 693 |  | 85 833 693 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI | 85 833 693 |  | 85 833 693 | 85 833 693 |  | 85 833 693 |
 | + | Consommation | 85 205 024 |  | 85 205 024 | 85 205 024 |  | 85 205 024 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de | Prévision LFI | 333 271 905 |  | 333 271 905 | 333 271 905 |  | 333 271 905 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI | 333 271 905 |  | 333 271 905 | 333 271 905 |  | 333 271 905 |
 | + | Consommation | 328 843 538 |  | 328 843 538 | 328 843 538 |  | 328 843 538 |
-| + l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI | 21 752 975 |  | 21 752 975 | 21 752 975 |  | 21 752 975 |
 | + | Consommation | 20 494 570 |  | 20 494 570 | 20 494 570 |  | 20 494 570 |
 | 18 – Personnels transversaux et de soutien | Prévision LFI | 101 512 491 |  | 101 512 491 | 101 512 491 |  | 101 512 491 |

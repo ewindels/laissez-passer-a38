@@ -322,8 +322,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | -30 695 087 | -162 187 | 130 823 522 | 94 791 080 |
 | 03 – Plan de soutien à l'export | Prévision LFI y.c. FdC et AdP | 0 | 0 | 8 000 000 | 0 |
 | + | Consommation | -9 611 | -4 312 943 | 6 429 761 | 3 027 634 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises | Prévision LFI y.c. FdC et AdP | 0 | 0 | 20 585 600 | 0 |
-| + – modernisation des administrations régaliennes | Consommation | -178 933 680 | -48 315 700 | 147 026 281 | 43 157 735 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI y.c. FdC et AdP | 0 | 0 | 20 585 600 | 0 |
+| + | Consommation | -178 933 680 | -48 315 700 | 147 026 281 | 43 157 735 |
 | 05 – Culture | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 190 485 | -5 765 800 | 29 964 420 | 18 759 560 |
 | 06 – Commandes militaires | Prévision LFI y.c. FdC et AdP | 0 | 0 | 10 000 000 | 0 |
@@ -2236,9 +2236,8 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 | + | Consommation 2025 |  |  | -162 187 | -162 187 |  |
 | 03 – Plan de soutien à l'export | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 |  | -153 | -4 312 790 | -4 312 943 |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | -2 580 303 | -864 242 | -44 871 155 | -48 315 700 |  |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 14 591 | -15 235 | -5 765 156 | -5 765 800 |  |
 | 06 – Commandes militaires | Prévision LFI 2025 |  |  |  | 0 | 0 |
@@ -2263,9 +2262,8 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 | + | Consommation 2025 |  |  | 94 791 080 | 94 791 080 |  |
 | 03 – Plan de soutien à l'export | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 |  |  | 3 027 634 | 3 027 634 |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 16 964 317 | 8 868 810 | 17 324 607 | 43 157 735 |  |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2025 |  |  |  | 0 | 0 |
 | + | Consommation 2025 | 57 824 | 6 162 110 | 12 539 627 | 18 759 560 |  |
 | 06 – Commandes militaires | Prévision LFI 2025 |  |  |  | 0 | 0 |
@@ -2295,9 +2293,8 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 | + | Consommation 2024 | 4 913 |  | -30 700 000 |  | -30 695 087 |
 | 03 – Plan de soutien à l'export | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 | -9 611 |  |  |  | -9 611 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 | 14 254 680 | 13 312 125 | -206 500 485 |  | -178 933 680 |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 | 69 198 | 338 644 | -217 356 |  | 190 485 |
 | 06 – Commandes militaires | Prévision LFI 2024 |  |  |  | 0 | 0 |
@@ -2319,9 +2316,8 @@ La feuille de route de la France est composée de 33 mesures avec un budget de 1
 | + | Consommation 2024 | 4 913 | 511 684 | 130 306 925 |  | 130 823 522 |
 | 03 – Plan de soutien à l'export | Prévision LFI 2024 |  |  | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation 2024 | 1 087 643 | 9 303 | 5 332 816 |  | 6 429 761 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2024 | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 20 585 600 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2024 | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 20 585 600 |
 | + | Consommation 2024 | 29 889 416 | 16 485 004 | 100 651 862 |  | 147 026 281 |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 | 571 602 | 10 939 711 | 18 453 107 |  | 29 964 420 |
 | 06 – Commandes militaires | Prévision LFI 2024 |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
@@ -2415,9 +2411,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | -162 187 | -162 187 |  | 94 791 080 | 94 791 080 |
 | 03 – Plan de soutien à l'export | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | -4 312 943 | -4 312 943 |  | 3 027 634 | 3 027 634 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | Prévision LFI |  |  | 0 |  |  | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | -48 315 700 | -48 315 700 |  | 43 157 735 | 43 157 735 |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | -5 765 800 | -5 765 800 |  | 18 759 560 | 18 759 560 |
 | 06 – Commandes militaires | Prévision LFI |  |  | 0 |  |  | 0 |

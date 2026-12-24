@@ -4384,8 +4384,8 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 | + | Consommation 2021 |  | 8 138 925 | 63 338 715 | 71 477 639 |  |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2021 |  | 416 928 726 |  | 416 928 726 | 416 928 726 |
 | + | Consommation 2021 |  | 423 350 920 | 595 600 | 423 946 520 |  |
-| 06 – Dépenses de personnel concourant au programme | Prévision LFI 2021 | 73 044 639 |  |  | 73 044 639 | 73 044 639 |
-| + "Diplomatie culturelle et d'influence" | Consommation 2021 | 66 826 878 |  |  | 66 826 878 |  |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2021 | 73 044 639 |  |  | 73 044 639 | 73 044 639 |
+| + | Consommation 2021 | 66 826 878 |  |  | 66 826 878 |  |
 | 07 – Diplomatie économique et développement du tourisme | Prévision LFI 2021 |  | 28 259 020 | 2 020 000 | 30 279 020 | 30 279 020 |
 | + | Consommation 2021 |  | 27 628 984 | 5 988 922 | 33 617 906 |  |
 | Total des AE prévues en LFI |  | 73 044 639 | 519 299 296 | 123 114 358 | 715 458 293 | 717 458 293 |
@@ -4412,8 +4412,8 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 | + | Consommation 2021 |  | 8 138 925 | 63 343 481 | 71 482 406 |  |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2021 |  | 416 928 726 |  | 416 928 726 | 416 928 726 |
 | + | Consommation 2021 |  | 423 350 920 | 595 600 | 423 946 520 |  |
-| 06 – Dépenses de personnel concourant au programme | Prévision LFI 2021 | 73 044 639 |  |  | 73 044 639 | 73 044 639 |
-| + "Diplomatie culturelle et d'influence" | Consommation 2021 | 66 826 878 |  |  | 66 826 878 |  |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2021 | 73 044 639 |  |  | 73 044 639 | 73 044 639 |
+| + | Consommation 2021 | 66 826 878 |  |  | 66 826 878 |  |
 | 07 – Diplomatie économique et développement du tourisme | Prévision LFI 2021 |  | 28 259 020 | 2 020 000 | 30 279 020 | 30 279 020 |
 | + | Consommation 2021 |  | 27 628 984 | 5 988 922 | 33 617 906 |  |
 | Total des CP prévus en LFI |  | 73 044 639 | 519 299 296 | 123 114 358 | 715 458 293 | 717 458 293 |
@@ -4445,9 +4445,8 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 | + | Consommation 2020 |  | 8 318 526 | 67 815 833 |  |  | 76 134 358 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2020 |  | 408 606 841 |  |  | 408 606 841 | 408 606 841 |
 | + | Consommation 2020 |  | 454 566 225 |  |  |  | 454 566 225 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2020 | 74 926 548 |  |  |  | 74 926 548 | 74 926 548 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2020 | 74 926 548 |  |  |  | 74 926 548 | 74 926 548 |
 | + | Consommation 2020 | 69 411 678 |  |  |  |  | 69 411 678 |
-| + d'influence" |  |  |  |  |  |  |  |
 | 07 – Diplomatie économique et développement du tourisme | Prévision LFI 2020 |  | 30 891 020 | 3 270 000 |  | 34 161 020 | 34 161 020 |
 | + | Consommation 2020 |  | 34 710 129 | 7 192 343 |  |  | 41 902 472 |
 | Total des AE prévues en LFI 74 926 548 515 880 905 126 136 358 0 |  |  |  |  |  | 716 943 811 | 718 943 811 |
@@ -4469,12 +4468,12 @@ Atout France a su faire preuve de résilience malgré ces difficultés et la par
 | + | Consommation 2020 |  |  | 1 540 650 |  |  | 1 540 650 |
 | 04 – Enseignement supérieur et recherche | Prévision LFI 2020 |  | 8 704 351 | 84 827 810 |  | 93 532 161 | 93 532 161 |
 | + | Consommation 2020 |  | 8 318 526 | 67 815 476 |  |  | 76 134 002 |
-| 05 – Agence pour l'enseignement | Prévision LFI 2020 |  | 408 606 841 |  |  | 408 606 841 | 408 606 841 |
-| + français à l'étranger | Consommation 2020 |  | 454 566 225 |  |  |  | 454 566 225 |
-| 06 – Dépenses de personnel concourant | Prévision LFI 2020 | 74 926 548 |  |  |  | 74 926 548 | 74 926 548 |
-| + au programme "Diplomatie culturelle et d'influence" | Consommation 2020 | 69 411 678 |  |  |  |  | 69 411 678 |
-| 07 – Diplomatie économique et | Prévision LFI 2020 |  | 30 891 020 | 3 270 000 |  | 34 161 020 | 34 161 020 |
-| + développement du tourisme | Consommation 2020 |  | 34 710 129 | 7 192 343 |  |  | 41 902 472 |
+| 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2020 |  | 408 606 841 |  |  | 408 606 841 | 408 606 841 |
+| + | Consommation 2020 |  | 454 566 225 |  |  |  | 454 566 225 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2020 | 74 926 548 |  |  |  | 74 926 548 | 74 926 548 |
+| + | Consommation 2020 | 69 411 678 |  |  |  |  | 69 411 678 |
+| 07 – Diplomatie économique et développement du tourisme | Prévision LFI 2020 |  | 30 891 020 | 3 270 000 |  | 34 161 020 | 34 161 020 |
+| + | Consommation 2020 |  | 34 710 129 | 7 192 343 |  |  | 41 902 472 |
 | Total des CP prévus en LFI 74 926 548 515 880 905 126 136 358 0 |  |  |  |  |  | 716 943 811 | 718 943 811 |
 | Total des CP consommés 69 462 453 569 719 694 118 421 038 0 |  |  |  |  |  |  | 757 603 185 |
 <!-- /tableau -->
@@ -4656,9 +4655,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 71 477 639 | 71 477 639 |  | 71 482 406 | 71 482 406 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI |  | 416 928 726 | 416 928 726 |  | 416 928 726 | 416 928 726 |
 | + | Consommation |  | 423 946 520 | 423 946 520 |  | 423 946 520 | 423 946 520 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI | 73 044 639 |  | 73 044 639 | 73 044 639 |  | 73 044 639 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 73 044 639 |  | 73 044 639 | 73 044 639 |  | 73 044 639 |
 | + | Consommation | 66 826 878 |  | 66 826 878 | 66 826 878 |  | 66 826 878 |
-| + d'influence" |  |  |  |  |  |  |  |
 | 07 – Diplomatie économique et développement du tourisme | Prévision LFI |  | 30 279 020 | 30 279 020 |  | 30 279 020 | 30 279 020 |
 | + | Consommation |  | 33 617 906 | 33 617 906 |  | 33 617 906 | 33 617 906 |
 | Total des crédits prévus en LFI * |  | 73 044 639 | 642 413 654 | 715 458 293 | 73 044 639 | 642 413 654 | 715 458 293 |
@@ -7228,19 +7226,16 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueil des étudiants et des chercheurs | Budget initial | 803 | 1 444 | 1 444 | 0 | 0 | 19 | 19 | 2 266 | 2 266 |
+| Accueil des étudiants et des chercheurs étrangers | Budget initial | 803 | 1 444 | 1 444 | 0 | 0 | 19 | 19 | 2 266 | 2 266 |
 | + | Compte financier * | 737 | 1 102 | 999 | 0 | 0 | 12 | 18 | 1 851 | 1 754 |
-| + étrangers |  |  |  |  |  |  |  |  |  |  |
-| Gestion des programmes de | Budget initial | 5 624 | 235 | 235 | 0 | 0 | 590 | 840 | 6 449 | 6 699 |
+| Gestion des programmes de mobilité internationale | Budget initial | 5 624 | 235 | 235 | 0 | 0 | 590 | 840 | 6 449 | 6 699 |
 | + | Compte financier * | 5 297 | 525 | 775 | 0 | 0 | 277 | 470 | 6 099 | 6 542 |
-| + mobilité internationale |  |  |  |  |  |  |  |  |  |  |
 | Relations extérieures et institutionnelles | Budget initial | 1 222 | 1 988 | 2 084 | 0 | 0 | 8 | 8 | 3 217 | 3 314 |
 | + | Compte financier * | 1 121 | 1 032 | 1 088 | 0 | 0 | 47 | 47 | 2 200 | 2 256 |
 | Supports | Budget initial | 4 965 | 2 763 | 2 970 | 0 | 0 | 347 | 433 | 8 075 | 8 368 |
 | + | Compte financier * | 5 403 | 4 755 | 4 466 | 0 | 0 | 264 | 187 | 10 422 | 10 056 |
-| Valorisation et promotion à l'étranger | Budget initial | 1 923 | 1 891 | 1 918 | 0 | 0 | 55 | 70 | 3 868 | 3 910 |
+| Valorisation et promotion à l'étranger du système d'enseignement supérieur | Budget initial | 1 923 | 1 891 | 1 918 | 0 | 0 | 55 | 70 | 3 868 | 3 910 |
 | + | Compte financier * | 1 371 | 1 109 | 1 145 | 0 | 0 | 13 | 42 | 2 493 | 2 558 |
-| + du système d'enseignement supérieur |  |  |  |  |  |  |  |  |  |  |
 | Total | Budget initial | 14 536 | 8 321 | 8 651 | 0 | 0 | 1 019 | 1 370 | 23 875 | 24 557 |
 | + | Compte financier * | 13 929 | 8 524 | 8 474 | 0 | 0 | 612 | 764 | 23 065 | 23 167 |
 

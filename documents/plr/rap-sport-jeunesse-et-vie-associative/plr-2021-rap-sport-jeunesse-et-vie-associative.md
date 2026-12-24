@@ -1204,14 +1204,14 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | Prévision LFI 2021 | 36 964 165 | 6 969 742 |  | 45 003 686 |  | 88 937 593 | 88 937 593 |
-| + plus grand nombre | Consommation 2021 | 41 489 184 | 10 721 999 | -5 807 | 165 276 106 |  | 217 481 483 |  |
-| 02 – Développement du sport de | Prévision LFI 2021 | 57 620 518 | 38 565 258 |  | 175 832 492 | 1 200 000 | 273 218 268 | 273 218 268 |
-| + haut niveau | Consommation 2021 | 50 972 427 | 39 273 675 | -106 369 | 388 368 247 | 1 500 000 | 480 007 980 |  |
-| 03 – Prévention par le sport et | Prévision LFI 2021 | 5 671 474 | 805 169 |  | 19 447 918 |  | 25 924 561 | 25 924 561 |
-| + protection des sportifs | Consommation 2021 | 7 112 432 | 2 238 040 |  | 17 907 842 |  | 27 258 314 |  |
-| 04 – Promotion des métiers du | Prévision LFI 2021 | 20 796 148 | 21 111 970 |  | 3 141 953 |  | 45 050 071 | 45 050 071 |
-| + sport | Consommation 2021 | 18 966 484 | 18 257 482 |  | 3 085 416 |  | 40 309 382 |  |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2021 | 36 964 165 | 6 969 742 |  | 45 003 686 |  | 88 937 593 | 88 937 593 |
+| + | Consommation 2021 | 41 489 184 | 10 721 999 | -5 807 | 165 276 106 |  | 217 481 483 |  |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2021 | 57 620 518 | 38 565 258 |  | 175 832 492 | 1 200 000 | 273 218 268 | 273 218 268 |
+| + | Consommation 2021 | 50 972 427 | 39 273 675 | -106 369 | 388 368 247 | 1 500 000 | 480 007 980 |  |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2021 | 5 671 474 | 805 169 |  | 19 447 918 |  | 25 924 561 | 25 924 561 |
+| + | Consommation 2021 | 7 112 432 | 2 238 040 |  | 17 907 842 |  | 27 258 314 |  |
+| 04 – Promotion des métiers du sport | Prévision LFI 2021 | 20 796 148 | 21 111 970 |  | 3 141 953 |  | 45 050 071 | 45 050 071 |
+| + | Consommation 2021 | 18 966 484 | 18 257 482 |  | 3 085 416 |  | 40 309 382 |  |
 | Total des AE prévues en LFI |  | 121 052 305 | 67 452 139 | 0 | 243 426 049 | 1 200 000 | 433 130 493 | 433 130 493 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations -415 400 +358 222 133 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+357 806 733 |  |
@@ -1226,14 +1226,14 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | Prévision LFI 2021 | 36 964 165 | 6 969 742 |  | 45 003 686 |  | 88 937 593 | 88 937 593 |
-| + plus grand nombre | Consommation 2021 | 41 489 184 | 10 667 246 | -5 807 | 145 996 396 |  | 198 147 019 |  |
-| 02 – Développement du sport de | Prévision LFI 2021 | 57 620 518 | 38 565 258 | 1 929 192 | 172 207 861 | 2 000 000 | 272 322 829 | 272 322 829 |
-| + haut niveau | Consommation 2021 | 50 972 427 | 39 065 433 | 1 929 192 | 327 077 281 | 1 600 000 | 420 644 332 |  |
-| 03 – Prévention par le sport et | Prévision LFI 2021 | 5 671 474 | 805 169 |  | 19 447 918 |  | 25 924 561 | 25 924 561 |
-| + protection des sportifs | Consommation 2021 | 7 112 432 | 2 172 257 |  | 17 588 376 |  | 26 873 064 |  |
-| 04 – Promotion des métiers du | Prévision LFI 2021 | 20 796 148 | 21 111 970 |  | 3 141 953 |  | 45 050 071 | 45 050 071 |
-| + sport | Consommation 2021 | 18 966 484 | 18 366 940 |  | 2 803 916 |  | 40 137 340 |  |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2021 | 36 964 165 | 6 969 742 |  | 45 003 686 |  | 88 937 593 | 88 937 593 |
+| + | Consommation 2021 | 41 489 184 | 10 667 246 | -5 807 | 145 996 396 |  | 198 147 019 |  |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2021 | 57 620 518 | 38 565 258 | 1 929 192 | 172 207 861 | 2 000 000 | 272 322 829 | 272 322 829 |
+| + | Consommation 2021 | 50 972 427 | 39 065 433 | 1 929 192 | 327 077 281 | 1 600 000 | 420 644 332 |  |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2021 | 5 671 474 | 805 169 |  | 19 447 918 |  | 25 924 561 | 25 924 561 |
+| + | Consommation 2021 | 7 112 432 | 2 172 257 |  | 17 588 376 |  | 26 873 064 |  |
+| 04 – Promotion des métiers du sport | Prévision LFI 2021 | 20 796 148 | 21 111 970 |  | 3 141 953 |  | 45 050 071 | 45 050 071 |
+| + | Consommation 2021 | 18 966 484 | 18 366 940 |  | 2 803 916 |  | 40 137 340 |  |
 | Total des CP prévus en LFI |  | 121 052 305 | 67 452 139 | 1 929 192 | 239 801 418 | 2 000 000 | 432 235 054 | 432 235 054 |
 | Ouvertures / annulations -59 041 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | -59 041 |  |
 | Ouvertures / annulations -415 400 +358 222 133 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+357 806 733 |  |
@@ -1253,14 +1253,14 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | Prévision LFI 2020 | 36 898 415 | 5 709 031 |  | 48 174 906 |  | 90 782 352 | 90 782 352 |
-| + plus grand nombre | Consommation 2020 | 37 451 732 | 8 076 263 | -15 976 | 60 777 552 |  |  | 106 289 571 |
-| 02 – Développement du sport de | Prévision LFI 2020 | 57 522 953 | 36 326 303 | 500 000 | 177 422 401 | 2 200 000 | 273 971 657 | 273 971 657 |
-| + haut niveau | Consommation 2020 | 58 360 783 | 33 912 573 | 199 519 | 158 008 848 | 390 000 |  | 250 871 723 |
-| 03 – Prévention par le sport et | Prévision LFI 2020 | 5 660 870 | 512 480 |  | 14 437 878 |  | 20 611 228 | 20 611 228 |
-| + protection des sportifs | Consommation 2020 | 5 751 462 | 778 665 |  | 14 467 013 |  |  | 20 997 140 |
-| 04 – Promotion des métiers du | Prévision LFI 2020 | 20 757 969 | 21 427 931 |  | 3 141 953 |  | 45 327 853 | 45 327 853 |
-| + sport | Consommation 2020 | 21 068 255 | 19 255 736 |  | 3 272 537 |  |  | 43 596 528 |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2020 | 36 898 415 | 5 709 031 |  | 48 174 906 |  | 90 782 352 | 90 782 352 |
+| + | Consommation 2020 | 37 451 732 | 8 076 263 | -15 976 | 60 777 552 |  |  | 106 289 571 |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2020 | 57 522 953 | 36 326 303 | 500 000 | 177 422 401 | 2 200 000 | 273 971 657 | 273 971 657 |
+| + | Consommation 2020 | 58 360 783 | 33 912 573 | 199 519 | 158 008 848 | 390 000 |  | 250 871 723 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2020 | 5 660 870 | 512 480 |  | 14 437 878 |  | 20 611 228 | 20 611 228 |
+| + | Consommation 2020 | 5 751 462 | 778 665 |  | 14 467 013 |  |  | 20 997 140 |
+| 04 – Promotion des métiers du sport | Prévision LFI 2020 | 20 757 969 | 21 427 931 |  | 3 141 953 |  | 45 327 853 | 45 327 853 |
+| + | Consommation 2020 | 21 068 255 | 19 255 736 |  | 3 272 537 |  |  | 43 596 528 |
 | Total des AE prévues en LFI 120 840 207 63 975 745 500 000 243 177 138 2 200 000 |  |  |  |  |  |  | 430 693 090 | 430 693 090 |
 | Total des AE consommées 122 632 232 62 023 238 183 543 236 525 950 390 000 |  |  |  |  |  |  |  | 421 754 962 |
 <!-- /tableau -->
@@ -1272,14 +1272,14 @@ S'agissant de la proportion de diplômés du champ animation, un peu plus de 3 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | Prévision LFI 2020 | 36 898 415 | 5 709 031 |  | 48 174 906 |  | 90 782 352 | 90 782 352 |
-| + plus grand nombre | Consommation 2020 | 37 451 732 | 8 435 423 | 61 025 | 60 805 412 |  |  | 106 753 591 |
-| 02 – Développement du sport de | Prévision LFI 2020 | 57 522 953 | 36 326 303 | 2 344 945 | 173 614 901 | 1 200 000 | 271 009 102 | 271 009 102 |
-| + haut niveau | Consommation 2020 | 58 360 783 | 34 061 820 | 2 044 463 | 160 400 338 | 290 000 |  | 255 157 404 |
-| 03 – Prévention par le sport et | Prévision LFI 2020 | 5 660 870 | 512 480 |  | 14 437 878 |  | 20 611 228 | 20 611 228 |
-| + protection des sportifs | Consommation 2020 | 5 751 462 | 784 256 |  | 14 406 653 |  |  | 20 942 371 |
-| 04 – Promotion des métiers du | Prévision LFI 2020 | 20 757 969 | 21 427 931 |  | 3 141 953 |  | 45 327 853 | 45 327 853 |
-| + sport | Consommation 2020 | 21 068 255 | 19 098 818 |  | 3 243 177 |  |  | 43 410 250 |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2020 | 36 898 415 | 5 709 031 |  | 48 174 906 |  | 90 782 352 | 90 782 352 |
+| + | Consommation 2020 | 37 451 732 | 8 435 423 | 61 025 | 60 805 412 |  |  | 106 753 591 |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2020 | 57 522 953 | 36 326 303 | 2 344 945 | 173 614 901 | 1 200 000 | 271 009 102 | 271 009 102 |
+| + | Consommation 2020 | 58 360 783 | 34 061 820 | 2 044 463 | 160 400 338 | 290 000 |  | 255 157 404 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2020 | 5 660 870 | 512 480 |  | 14 437 878 |  | 20 611 228 | 20 611 228 |
+| + | Consommation 2020 | 5 751 462 | 784 256 |  | 14 406 653 |  |  | 20 942 371 |
+| 04 – Promotion des métiers du sport | Prévision LFI 2020 | 20 757 969 | 21 427 931 |  | 3 141 953 |  | 45 327 853 | 45 327 853 |
+| + | Consommation 2020 | 21 068 255 | 19 098 818 |  | 3 243 177 |  |  | 43 410 250 |
 | Total des CP prévus en LFI 120 840 207 63 975 745 2 344 945 239 369 638 1 200 000 |  |  |  |  |  |  | 427 730 535 | 427 730 535 |
 | Total des CP consommés 122 632 232 62 380 317 2 105 488 238 855 579 290 000 |  |  |  |  |  |  |  | 426 263 616 |
 <!-- /tableau -->
@@ -3147,22 +3147,18 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 5 589 | 4 030 | 3 773 | 0 | 0 | 499 | 325 | 10 118 | 9 687 |
 | Concourt à des programmes de recherche | Budget initial | 3 990 | 4 111 | 4 111 | 0 | 0 | 733 | 733 | 8 833 | 8 833 |
 | + | Compte financier * | 4 323 | 4 127 | 3 283 | 0 | 0 | 977 | 869 | 9 427 | 8 474 |
-| Favorise la mise en commun de ressources et d'activités au sein | Budget initial | 232 | 168 | 160 | 0 | 0 | 0 | 0 | 400 | 392 |
+| Favorise la mise en commun de ressources et d'activités au sein d'un réseau national | Budget initial | 232 | 168 | 160 | 0 | 0 | 0 | 0 | 400 | 392 |
 | + | Compte financier * | 223 | 96 | 83 | 0 | 0 | 0 | 0 | 319 | 306 |
-| + d'un réseau national |  |  |  |  |  |  |  |  |  |  |
 | Fonction support | Budget initial | 2 106 | 3 269 | 3 312 | 0 | 0 | 101 | 101 | 5 476 | 5 519 |
 | + | Compte financier * | 2 097 | 3 518 | 3 309 | 0 | 0 | 207 | 223 | 5 822 | 5 629 |
 | Fonction support - management | Budget initial | 1 867 | 380 | 380 | 0 | 0 | 0 | 0 | 2 246 | 2 246 |
 | + | Compte financier * | 1 767 | 557 | 498 | 0 | 0 | 0 | 0 | 2 325 | 2 265 |
-| Mène des actions en matière de relations internationales et de | Budget initial | 254 | 275 | 276 | 0 | 0 | 0 | 0 | 529 | 530 |
+| Mène des actions en matière de relations internationales et de coopération | Budget initial | 254 | 275 | 276 | 0 | 0 | 0 | 0 | 529 | 530 |
 | + | Compte financier * | 286 | 105 | 67 | 0 | 0 | 0 | 0 | 392 | 353 |
-| + coopération |  |  |  |  |  |  |  |  |  |  |
-| Participe aux actions de formation initiale et continue des acteurs du | Budget initial | 2 766 | 517 | 528 | 0 | 0 | 0 | 0 | 3 282 | 3 293 |
+| Participe aux actions de formation initiale et continue des acteurs du développement du sport | Budget initial | 2 766 | 517 | 528 | 0 | 0 | 0 | 0 | 3 282 | 3 293 |
 | + | Compte financier * | 2 550 | 473 | 466 | 0 | 0 | 12 | 0 | 3 035 | 3 016 |
-| + développement du sport |  |  |  |  |  |  |  |  |  |  |
-| Produit et diffuse des connaissances et valorise ses | Budget initial | 706 | 83 | 83 | 0 | 0 | 0 | 0 | 789 | 789 |
+| Produit et diffuse des connaissances et valorise ses ressources documentaires | Budget initial | 706 | 83 | 83 | 0 | 0 | 0 | 0 | 789 | 789 |
 | + | Compte financier * | 564 | 84 | 77 | 0 | 0 | 249 | 9 | 897 | 649 |
-| + ressources documentaires |  |  |  |  |  |  |  |  |  |  |
 | Total | Budget initial | 19 602 | 13 959 | 14 299 | 0 | 0 | 1 138 | 1 138 | 34 699 | 35 039 |
 | + | Compte financier * | 19 613 | 13 979 | 12 633 | 0 | 0 | 1 947 | 1 492 | 35 538 | 33 738 |
 
@@ -3381,9 +3377,8 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 23 | 637 | 404 | 0 | 0 | 168 | 1 039 | 828 | 1 466 |
 | Activités commerciales | Budget initial | 0 | 28 | 28 | 0 | 0 | 0 | 0 | 28 | 28 |
 | + | Compte financier * | 0 | 24 | 28 | 0 | 0 | 0 | 0 | 24 | 28 |
-| Conservation, activités scientifiques et mise en | Budget initial | 0 | 150 | 150 | 0 | 0 | 80 | 80 | 230 | 230 |
+| Conservation, activités scientifiques et mise en valeur du patrimoine | Budget initial | 0 | 150 | 150 | 0 | 0 | 80 | 80 | 230 | 230 |
 | + | Compte financier * | 19 | 104 | 147 | 0 | 0 | 84 | 77 | 207 | 243 |
-| + valeur du patrimoine |  |  |  |  |  |  |  |  |  |  |
 | Support | Budget initial | 1 288 | 440 | 1 185 | 0 | 0 | 50 | 50 | 1 779 | 2 523 |
 | + | Compte financier * | 1 164 | 441 | 1 154 | 0 | 0 | 214 | 228 | 1 819 | 2 546 |
 | Total | Budget initial | 1 288 | 1 201 | 1 990 | 0 | 0 | 130 | 476 | 2 619 | 3 754 |
@@ -5433,11 +5428,11 @@ Concernant le cluster des médias, le juge des référés avait ordonné, en avr
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Société de livraison des ouvrages olympiques et 8 000 000 312 000 000 paralympiques 8 000 000 -10 168 866 -51 890 001 |  |  |  |  | 320 000 000 | 320 000 000 -54 058 867 |
-| 02 – Comité d'organisation des jeux olympiques et | Prévision LFI 2020 |  |  |  | 0 | 0 |
-| + paralympiques | Consommation 2020 |  |  |  |  | 0 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
 | 04 – Héritage des jeux olympiques et paralympiques 1 700 000 |  |  |  |  | 1 700 000 | 1 700 000 0 |
-| 05 – Autres dépenses liées aux Jeux olympiques et | Prévision LFI 2020 |  |  |  | 0 | 0 |
-| + paralympiques | Consommation 2020 |  |  |  |  | 0 |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
 | Total des AE prévues en LFI 8 000 000 0 313 700 000 |  |  |  |  | 321 700 000 | 321 700 000 |
 | Total des AE consommées 8 000 000 -10 168 866 -51 890 001 |  |  |  |  |  | -54 058 867 |
 <!-- /tableau -->
@@ -5522,14 +5517,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages | Prévision LFI |  | 340 256 758 | 340 256 758 |  | 225 606 758 | 225 606 758 |
-| + olympiques et paralympiques | Consommation |  | 714 134 129 | 714 134 129 |  | 226 944 129 | 226 944 129 |
-| 02 – Comité d'organisation des jeux | Prévision LFI |  |  | 0 |  |  | 0 |
-| + olympiques et paralympiques | Consommation |  |  | 0 |  |  | 0 |
-| 04 – Héritage des jeux olympiques et | Prévision LFI |  | 11 100 000 | 11 100 000 |  | 5 140 000 | 5 140 000 |
-| + paralympiques | Consommation |  | 12 800 000 | 12 800 000 |  | 5 140 000 | 5 140 000 |
-| 05 – Autres dépenses liées aux Jeux | Prévision LFI |  | 3 343 242 | 3 343 242 |  | 3 343 242 | 3 343 242 |
-| + olympiques et paralympiques | Consommation |  | 3 524 738 | 3 524 738 |  | 3 524 738 | 3 524 738 |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI |  | 340 256 758 | 340 256 758 |  | 225 606 758 | 225 606 758 |
+| + | Consommation |  | 714 134 129 | 714 134 129 |  | 226 944 129 | 226 944 129 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 04 – Héritage des jeux olympiques et paralympiques | Prévision LFI |  | 11 100 000 | 11 100 000 |  | 5 140 000 | 5 140 000 |
+| + | Consommation |  | 12 800 000 | 12 800 000 |  | 5 140 000 | 5 140 000 |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | Prévision LFI |  | 3 343 242 | 3 343 242 |  | 3 343 242 | 3 343 242 |
+| + | Consommation |  | 3 524 738 | 3 524 738 |  | 3 524 738 | 3 524 738 |
 | Total des crédits prévus en LFI * |  | 0 | 354 700 000 | 354 700 000 | 0 | 234 090 000 | 234 090 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+375 758 867 | \+375 758 867 |  | \+1 518 867 | \+1 518 867 |
 | Total des crédits ouverts |  | 0 | 730 458 867 | 730 458 867 | 0 | 235 608 867 | 235 608 867 |
@@ -5866,9 +5861,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SOLIDEO - Société de livraison des équipements olympiques et | Réalisation 2020 | 0 | 82 | 0 | 0 | 0 | 0 |
+| SOLIDEO - Société de livraison des équipements olympiques et paralympiques | Réalisation 2020 | 0 | 82 | 0 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 128 | 0 | 0 | 0 | 0 |
-| + paralympiques | Réalisation 2021 | 0 | 107 | 14 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 107 | 14 | 0 | 0 | 0 |
 | Total | Réalisation 2020 | 0 | 82 | 0 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 128 | 0 | 0 | 0 | 0 |
 | + | Réalisation 2021 | 0 | 107 | 14 | 0 | 0 | 0 |

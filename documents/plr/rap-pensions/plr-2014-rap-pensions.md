@@ -909,9 +909,8 @@ En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % e
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires | Prévision LFI 2014 | 42 050 700 000 | 400 000 |  | 42 051 100 000 | 42 051 100 000 |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2014 | 42 050 700 000 | 400 000 |  | 42 051 100 000 | 42 051 100 000 |
 | + | Consommation 2014 | 42 038 843 009 | 34 775 | 3 500 | 42 038 881 284 |  |
-| + de retraite |  |  |  |  |  |  |
 | 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2014 | 10 119 300 000 | 100 000 |  | 10 119 400 000 | 10 119 400 000 |
 | + | Consommation 2014 | 9 964 456 350 | 70 389 | -12 067 | 9 964 514 672 |  |
 | 03 – Allocations temporaires d'invalidité | Prévision LFI 2014 | 144 000 000 |  |  | 144 000 000 | 144 000 000 |
@@ -930,9 +929,8 @@ En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % e
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires | Prévision LFI 2014 | 42 050 700 000 | 400 000 |  | 42 051 100 000 | 42 051 100 000 |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2014 | 42 050 700 000 | 400 000 |  | 42 051 100 000 | 42 051 100 000 |
 | + | Consommation 2014 | 42 038 843 009 | 34 775 | 3 500 | 42 038 881 284 |  |
-| + de retraite |  |  |  |  |  |  |
 | 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2014 | 10 119 300 000 | 100 000 |  | 10 119 400 000 | 10 119 400 000 |
 | + | Consommation 2014 | 9 964 456 350 | 70 389 | -12 067 | 9 964 514 672 |  |
 | 03 – Allocations temporaires d'invalidité | Prévision LFI 2014 | 144 000 000 |  |  | 144 000 000 | 144 000 000 |
@@ -956,9 +954,8 @@ En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % e
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires | Prévision LFI 2013 | 41 634 600 000 | 400 000 |  | 41 635 000 000 | 41 635 000 000 |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2013 | 41 634 600 000 | 400 000 |  | 41 635 000 000 | 41 635 000 000 |
 | + | Consommation 2013 | 41 274 858 403 | 67 920 | 1 114 |  | 41 274 927 437 |
-| + de retraite |  |  |  |  |  |  |
 | 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2013 | 10 019 900 000 | 100 000 |  | 10 020 000 000 | 10 020 000 000 |
 | + | Consommation 2013 | 9 917 332 914 | 89 154 |  |  | 9 917 422 068 |
 | 03 – Allocations temporaires d'invalidité | Prévision LFI 2013 | 144 000 000 |  |  | 144 000 000 | 144 000 000 |
@@ -974,9 +971,8 @@ En 2014, la part des agents concernés par la décote est de 14 %, contre 16 % e
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires | Prévision LFI 2013 | 41 634 600 000 | 400 000 |  | 41 635 000 000 | 41 635 000 000 |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2013 | 41 634 600 000 | 400 000 |  | 41 635 000 000 | 41 635 000 000 |
 | + | Consommation 2013 | 41 274 858 403 | 67 920 | 1 114 |  | 41 274 927 437 |
-| + de retraite |  |  |  |  |  |  |
 | 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2013 | 10 019 900 000 | 100 000 |  | 10 020 000 000 | 10 020 000 000 |
 | + | Consommation 2013 | 9 917 332 914 | 89 154 |  |  | 9 917 422 068 |
 | 03 – Allocations temporaires d'invalidité | Prévision LFI 2013 | 144 000 000 |  |  | 144 000 000 | 144 000 000 |
@@ -1047,12 +1043,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du | Prévision LFI | 42 050 700 000 | 400 000 | 42 051 100 000 | 42 050 700 000 | 400 000 | 42 051 100 000 |
-| + code des pensions civiles et militaires de retraite | Consommation | 42 038 843 009 | 38 275 | 42 038 881 284 | 42 038 843 009 | 38 275 | 42 038 881 284 |
-| 02 – Militaires relevant du code des | Prévision LFI | 10 119 300 000 | 100 000 | 10 119 400 000 | 10 119 300 000 | 100 000 | 10 119 400 000 |
-| + pensions civiles et militaires de retraite | Consommation | 9 964 456 350 | 58 322 | 9 964 514 672 | 9 964 456 350 | 58 322 | 9 964 514 672 |
-| 03 – Allocations temporaires | Prévision LFI | 144 000 000 | 0 | 144 000 000 | 144 000 000 | 0 | 144 000 000 |
-| + d'invalidité | Consommation | 143 208 981 | 12 045 | 143 221 026 | 143 208 981 | 12 045 | 143 221 026 |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 42 050 700 000 | 400 000 | 42 051 100 000 | 42 050 700 000 | 400 000 | 42 051 100 000 |
+| + | Consommation | 42 038 843 009 | 38 275 | 42 038 881 284 | 42 038 843 009 | 38 275 | 42 038 881 284 |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 10 119 300 000 | 100 000 | 10 119 400 000 | 10 119 300 000 | 100 000 | 10 119 400 000 |
+| + | Consommation | 9 964 456 350 | 58 322 | 9 964 514 672 | 9 964 456 350 | 58 322 | 9 964 514 672 |
+| 03 – Allocations temporaires d'invalidité | Prévision LFI | 144 000 000 | 0 | 144 000 000 | 144 000 000 | 0 | 144 000 000 |
+| + | Consommation | 143 208 981 | 12 045 | 143 221 026 | 143 208 981 | 12 045 | 143 221 026 |
 | Total des crédits prévus en LFI |  | 52 314 000 000 | 500 000 | 52 314 500 000 | 52 314 000 000 | 500 000 | 52 314 500 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | \+705 918 769 | \+500 000 | \+706 418 769 | \+705 918 769 | \+500 000 | \+706 418 769 |
 | Total des crédits ouverts |  | 53 019 918 769 | 1 000 000 | 53 020 918 769 | 53 019 918 769 | 1 000 000 | 53 020 918 769 |
@@ -1580,9 +1576,8 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 | + | Consommation 2014 | 429 374 | 9 691 | 439 065 |  |
 | 04 – Gestion du régime | Prévision LFI 2014 |  | 8 200 000 | 8 200 000 | 8 200 000 |
 | + | Consommation 2014 |  | 7 999 435 | 7 999 435 |  |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2014 | 58 200 000 | 700 000 | 58 900 000 | 58 900 000 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2014 | 58 200 000 | 700 000 | 58 900 000 | 58 900 000 |
 | + | Consommation 2014 | 56 724 130 | 690 583 | 57 414 713 |  |
-| + militaires (RATOCEM) |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 1 896 300 000 | 8 900 000 | 1 905 200 000 | 1 905 200 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+39 499 999 | \+499 999 | \+39 999 998 |  |
@@ -1603,9 +1598,8 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 | + | Consommation 2014 | 429 374 | 9 691 | 439 065 |  |
 | 04 – Gestion du régime | Prévision LFI 2014 |  | 8 200 000 | 8 200 000 | 8 200 000 |
 | + | Consommation 2014 |  | 7 999 435 | 7 999 435 |  |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2014 | 58 200 000 | 700 000 | 58 900 000 | 58 900 000 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2014 | 58 200 000 | 700 000 | 58 900 000 | 58 900 000 |
 | + | Consommation 2014 | 56 724 130 | 690 583 | 57 414 713 |  |
-| + militaires (RATOCEM) |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 1 896 300 000 | 8 900 000 | 1 905 200 000 | 1 905 200 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+39 499 998 | \+499 999 | \+39 999 997 |  |
@@ -1631,9 +1625,8 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 | + | Consommation 2013 | 1 049 358 | 10 158 |  | 1 059 516 |
 | 04 – Gestion du régime | Prévision LFI 2013 |  | 8 108 384 | 8 108 384 | 8 108 384 |
 | + | Consommation 2013 |  | 8 220 431 |  | 8 220 431 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2013 | 60 278 000 | 722 000 | 61 000 000 | 61 000 000 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2013 | 60 278 000 | 722 000 | 61 000 000 | 61 000 000 |
 | + | Consommation 2013 | 55 667 430 | 732 516 |  | 56 399 946 |
-| + militaires (RATOCEM) |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 1 906 399 148 | 8 830 384 | 1 915 229 532 | 1 915 229 532 |
 | Total des AE consommées |  | 1 889 531 938 | 8 963 105 |  | 1 898 495 043 |
 <!-- /tableau -->
@@ -1651,9 +1644,8 @@ Le montant des prestations servies en 2014 s’élève à 1 842,8 M€, soit 0,3
 | + | Consommation 2013 | 1 049 358 | 10 158 |  | 1 059 516 |
 | 04 – Gestion du régime | Prévision LFI 2013 |  | 8 108 384 | 8 108 384 | 8 108 384 |
 | + | Consommation 2013 |  | 8 220 431 |  | 8 220 431 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2013 | 60 278 000 | 722 000 | 61 000 000 | 61 000 000 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2013 | 60 278 000 | 722 000 | 61 000 000 | 61 000 000 |
 | + | Consommation 2013 | 55 667 430 | 732 516 |  | 56 399 946 |
-| + militaires (RATOCEM) |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 1 906 399 148 | 8 830 384 | 1 915 229 532 | 1 915 229 532 |
 | Total des CP consommés |  | 1 889 531 938 | 8 963 105 |  | 1 898 495 043 |
 <!-- /tableau -->
@@ -1724,9 +1716,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 429 374 | 9 691 | 439 065 | 429 374 | 9 691 | 439 065 |
 | 04 – Gestion du régime | Prévision LFI |  | 8 200 000 | 8 200 000 |  | 8 200 000 | 8 200 000 |
 | + | Consommation |  | 7 999 435 | 7 999 435 |  | 7 999 435 | 7 999 435 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI | 58 200 000 | 700 000 | 58 900 000 | 58 200 000 | 700 000 | 58 900 000 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI | 58 200 000 | 700 000 | 58 900 000 | 58 200 000 | 700 000 | 58 900 000 |
 | + | Consommation | 56 724 130 | 690 583 | 57 414 713 | 56 724 130 | 690 583 | 57 414 713 |
-| + militaires (RATOCEM) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  | 1 896 300 000 | 8 900 000 | 1 905 200 000 | 1 896 300 000 | 8 900 000 | 1 905 200 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | \+39 499 999 | \+499 999 | \+39 999 998 | \+39 499 998 | \+499 999 | \+39 999 997 |
 | Total des crédits ouverts |  | 1 935 799 999 | 9 399 999 | 1 945 199 998 | 1 935 799 998 | 9 399 999 | 1 945 199 997 |
@@ -2004,9 +1995,8 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 | + | Consommation 2014 |  |  | 16 427 173 | 16 427 173 |  |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2014 |  |  | 59 782 | 59 782 | 59 782 |
 | + | Consommation 2014 |  | 7 631 | 62 697 | 70 328 |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive | Prévision LFI 2014 |  |  | 13 174 753 | 13 174 753 | 13 174 753 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI 2014 |  |  | 13 174 753 | 13 174 753 | 13 174 753 |
 | + | Consommation 2014 |  | 345 317 | 12 283 368 | 12 628 685 |  |
-| + victimes d'accident |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | Prévision LFI 2014 |  |  | 460 000 | 460 000 | 460 000 |
 | + | Consommation 2014 |  | 16 120 | 341 646 | 357 766 |  |
 | Total des AE prévues en LFI |  | 15 900 000 |  | 2 264 628 035 | 2 280 528 035 | 2 280 528 035 |
@@ -2036,9 +2026,8 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 | + | Consommation 2014 |  |  | 16 412 360 | 16 412 360 |  |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2014 |  |  | 59 782 | 59 782 | 59 782 |
 | + | Consommation 2014 |  | 7 631 | 62 697 | 70 328 |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive | Prévision LFI 2014 |  |  | 13 174 753 | 13 174 753 | 13 174 753 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI 2014 |  |  | 13 174 753 | 13 174 753 | 13 174 753 |
 | + | Consommation 2014 |  | 345 317 | 12 283 368 | 12 628 685 |  |
-| + victimes d'accident |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | Prévision LFI 2014 |  |  | 460 000 | 460 000 | 460 000 |
 | + | Consommation 2014 |  | 16 120 | 341 646 | 357 766 |  |
 | Total des CP prévus en LFI |  | 15 900 000 |  | 2 264 628 035 | 2 280 528 035 | 2 280 528 035 |
@@ -2070,9 +2059,8 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 | + | Consommation 2013 |  |  | 16 539 953 |  | 16 539 953 |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2013 |  |  | 60 622 | 60 622 | 60 622 |
 | + | Consommation 2013 |  | 7 542 | 62 877 |  | 70 419 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive | Prévision LFI 2013 |  |  | 12 893 000 | 12 893 000 | 12 893 000 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI 2013 |  |  | 12 893 000 | 12 893 000 | 12 893 000 |
 | + | Consommation 2013 |  | 337 198 | 12 408 504 |  | 12 745 702 |
-| + victimes d'accident |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | Prévision LFI 2013 |  |  | 520 000 | 520 000 | 520 000 |
 | + | Consommation 2013 |  | 16 334 | 388 531 |  | 404 865 |
 | Total des AE prévues en LFI |  | 16 700 000 |  | 2 374 737 122 | 2 391 437 122 | 2 391 437 122 |
@@ -2096,9 +2084,8 @@ En 2014, les dépenses du programme ont été inférieures de 56,8 M€ à la LF
 | + | Consommation 2013 |  |  | 16 542 247 |  | 16 542 247 |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2013 |  |  | 60 622 | 60 622 | 60 622 |
 | + | Consommation 2013 |  | 7 542 | 62 877 |  | 70 419 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive | Prévision LFI 2013 |  |  | 12 893 000 | 12 893 000 | 12 893 000 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI 2013 |  |  | 12 893 000 | 12 893 000 | 12 893 000 |
 | + | Consommation 2013 |  | 337 198 | 12 408 504 |  | 12 745 702 |
-| + victimes d'accident |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | Prévision LFI 2013 |  |  | 520 000 | 520 000 | 520 000 |
 | + | Consommation 2013 |  | 16 334 | 388 531 |  | 404 865 |
 | Total des CP prévus en LFI |  | 16 700 000 |  | 2 374 737 122 | 2 391 437 122 | 2 391 437 122 |
@@ -2176,9 +2163,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 16 427 173 | 16 427 173 |  | 16 412 360 | 16 412 360 |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI |  | 59 782 | 59 782 |  | 59 782 | 59 782 |
 | + | Consommation |  | 70 328 | 70 328 |  | 70 328 | 70 328 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI |  | 13 174 753 | 13 174 753 |  | 13 174 753 | 13 174 753 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI |  | 13 174 753 | 13 174 753 |  | 13 174 753 | 13 174 753 |
 | + | Consommation |  | 12 628 685 | 12 628 685 |  | 12 628 685 | 12 628 685 |
-| + passive victimes d'accident |  |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | Prévision LFI |  | 460 000 | 460 000 |  | 460 000 | 460 000 |
 | + | Consommation |  | 357 766 | 357 766 |  | 357 766 | 357 766 |
 | Total des crédits prévus en LFI |  | 15 900 000 | 2 264 628 035 | 2 280 528 035 | 15 900 000 | 2 264 628 035 | 2 280 528 035 |

@@ -4156,9 +4156,8 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 | + | Consommation 2024 |  | 8 153 597 |  | 80 330 610 | 88 484 207 |  |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2024 |  | 454 928 726 |  |  | 454 928 726 | 454 928 726 |
 | + | Consommation 2024 |  | 445 549 840 |  |  | 445 549 840 |  |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2024 | 84 794 416 |  |  |  | 84 794 416 | 84 794 416 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2024 | 84 794 416 |  |  |  | 84 794 416 | 84 794 416 |
 | + | Consommation 2024 | 84 682 884 |  |  |  | 84 682 884 |  |
-| + d'influence" |  |  |  |  |  |  |  |
 | 07 – Diplomatie économique et attractivité | Prévision LFI 2024 |  |  |  | 10 420 083 | 10 420 083 | 10 420 083 |
 | + | Consommation 2024 |  | 388 508 |  | 15 041 921 | 15 430 429 |  |
 | Total des AE prévues en LFI 84 794 416 536 447 532 0 184 730 247 |  |  |  |  |  | 805 972 195 | 807 972 195 |
@@ -4185,9 +4184,8 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 | + | Consommation 2024 |  | 8 152 795 |  | 81 643 132 | 89 795 927 |  |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2024 |  | 454 928 726 |  |  | 454 928 726 | 454 928 726 |
 | + | Consommation 2024 |  | 445 549 840 |  |  | 445 549 840 |  |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2024 | 84 794 416 |  |  |  | 84 794 416 | 84 794 416 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2024 | 84 794 416 |  |  |  | 84 794 416 | 84 794 416 |
 | + | Consommation 2024 | 84 682 884 |  |  |  | 84 682 884 |  |
-| + d'influence" |  |  |  |  |  |  |  |
 | 07 – Diplomatie économique et attractivité | Prévision LFI 2024 |  |  |  | 10 420 083 | 10 420 083 | 10 420 083 |
 | + | Consommation 2024 |  | 1 989 080 |  | 15 046 234 | 17 035 314 |  |
 | Total des CP prévus en LFI 84 794 416 536 447 532 0 184 730 247 |  |  |  |  |  | 805 972 195 | 807 972 195 |
@@ -4219,9 +4217,8 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 | + | Consommation 2023 |  | 8 298 410 | 90 494 446 |  |  | 98 792 856 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2023 |  | 446 928 726 |  |  | 446 928 726 | 446 928 726 |
 | + | Consommation 2023 |  | 439 359 376 |  |  |  | 439 359 376 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2023 | 72 584 671 |  |  |  | 72 584 671 | 72 584 671 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2023 | 72 584 671 |  |  |  | 72 584 671 | 72 584 671 |
 | + | Consommation 2023 | 78 301 330 |  |  |  |  | 78 301 330 |
-| + d'influence" |  |  |  |  |  |  |  |
 | 07 – Diplomatie économique et attractivité | Prévision LFI 2023 |  |  | 11 985 607 |  | 11 985 607 | 11 985 607 |
 | + | Consommation 2023 |  | 2 581 941 | 9 408 507 |  |  | 11 990 447 |
 | Total des AE prévues en LFI 72 584 671 524 247 532 146 930 247 0 |  |  |  |  |  | 743 762 450 | 745 762 450 |
@@ -4245,10 +4242,10 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 | + | Consommation 2023 |  | 8 327 693 | 90 493 696 |  |  | 98 821 388 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2023 |  | 446 928 726 |  |  | 446 928 726 | 446 928 726 |
 | + | Consommation 2023 |  | 439 359 376 |  |  |  | 439 359 376 |
-| 06 – Dépenses de personnel concourant | Prévision LFI 2023 | 72 584 671 |  |  |  | 72 584 671 | 72 584 671 |
-| + au programme "Diplomatie culturelle et d'influence" | Consommation 2023 | 78 301 330 |  |  |  |  | 78 301 330 |
-| 07 – Diplomatie économique et | Prévision LFI 2023 |  |  | 11 985 607 |  | 11 985 607 | 11 985 607 |
-| + attractivité | Consommation 2023 |  | 981 370 | 9 404 193 |  |  | 10 385 563 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2023 | 72 584 671 |  |  |  | 72 584 671 | 72 584 671 |
+| + | Consommation 2023 | 78 301 330 |  |  |  |  | 78 301 330 |
+| 07 – Diplomatie économique et attractivité | Prévision LFI 2023 |  |  | 11 985 607 |  | 11 985 607 | 11 985 607 |
+| + | Consommation 2023 |  | 981 370 | 9 404 193 |  |  | 10 385 563 |
 | Total des CP prévus en LFI 72 584 671 524 247 532 146 930 247 0 |  |  |  |  |  | 743 762 450 | 745 762 450 |
 | Total des CP consommés 78 301 330 517 428 247 144 978 588 100 |  |  |  |  |  |  | 740 708 265 |
 <!-- /tableau -->
@@ -7653,12 +7650,12 @@ Ce succès a été confirmé durant l’année 2024 au cours de laquelle le taux
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de | Prévision LFI 2023 | 193 600 663 | 11 803 000 |  | 22 050 000 |  | 227 453 663 | 227 453 663 |
-| + qualité aux Français à l'étranger | Consommation 2023 | 187 776 636 | 10 568 342 | 1 212 329 | 19 680 582 | 1 420 |  | 219 239 309 |
-| 02 – Accès des élèves français au | Prévision LFI 2023 |  |  |  | 105 750 000 |  | 105 750 000 | 105 750 000 |
-| + réseau AEFE et à la langue française | Consommation 2023 |  |  |  | 105 750 000 |  |  | 105 750 000 |
-| 03 – Instruction des demandes de | Prévision LFI 2023 | 56 732 169 | 1 700 000 |  |  |  | 58 432 169 | 58 432 169 |
-| + visa | Consommation 2023 | 62 592 215 | 2 410 560 |  |  |  |  | 65 002 775 |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2023 | 193 600 663 | 11 803 000 |  | 22 050 000 |  | 227 453 663 | 227 453 663 |
+| + | Consommation 2023 | 187 776 636 | 10 568 342 | 1 212 329 | 19 680 582 | 1 420 |  | 219 239 309 |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | Prévision LFI 2023 |  |  |  | 105 750 000 |  | 105 750 000 | 105 750 000 |
+| + | Consommation 2023 |  |  |  | 105 750 000 |  |  | 105 750 000 |
+| 03 – Instruction des demandes de visa | Prévision LFI 2023 | 56 732 169 | 1 700 000 |  |  |  | 58 432 169 | 58 432 169 |
+| + | Consommation 2023 | 62 592 215 | 2 410 560 |  |  |  |  | 65 002 775 |
 | Total des AE prévues en LFI 250 332 832 13 503 000 0 127 800 000 0 |  |  |  |  |  |  | 391 635 832 | 391 635 832 |
 | Total des AE consommées 250 368 851 12 978 902 1 212 329 125 430 582 1 420 |  |  |  |  |  |  |  | 389 992 084 |
 <!-- /tableau -->
@@ -7670,12 +7667,12 @@ Ce succès a été confirmé durant l’année 2024 au cours de laquelle le taux
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de | Prévision LFI 2023 | 193 600 663 | 11 573 000 |  | 22 050 000 |  | 227 223 663 | 227 223 663 |
-| + qualité aux Français à l'étranger | Consommation 2023 | 187 776 636 | 11 338 106 | 1 461 659 | 19 570 170 | 1 420 |  | 220 147 990 |
-| 02 – Accès des élèves français au | Prévision LFI 2023 |  |  |  | 105 750 000 |  | 105 750 000 | 105 750 000 |
-| + réseau AEFE et à la langue française | Consommation 2023 |  |  |  | 105 750 000 |  |  | 105 750 000 |
-| 03 – Instruction des demandes de | Prévision LFI 2023 | 56 732 169 | 1 700 000 |  |  |  | 58 432 169 | 58 432 169 |
-| + visa | Consommation 2023 | 62 592 215 | 2 407 030 |  |  |  |  | 64 999 245 |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2023 | 193 600 663 | 11 573 000 |  | 22 050 000 |  | 227 223 663 | 227 223 663 |
+| + | Consommation 2023 | 187 776 636 | 11 338 106 | 1 461 659 | 19 570 170 | 1 420 |  | 220 147 990 |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | Prévision LFI 2023 |  |  |  | 105 750 000 |  | 105 750 000 | 105 750 000 |
+| + | Consommation 2023 |  |  |  | 105 750 000 |  |  | 105 750 000 |
+| 03 – Instruction des demandes de visa | Prévision LFI 2023 | 56 732 169 | 1 700 000 |  |  |  | 58 432 169 | 58 432 169 |
+| + | Consommation 2023 | 62 592 215 | 2 407 030 |  |  |  |  | 64 999 245 |
 | Total des CP prévus en LFI 250 332 832 13 273 000 0 127 800 000 0 |  |  |  |  |  |  | 391 405 832 | 391 405 832 |
 | Total des CP consommés 250 368 851 13 745 135 1 461 659 125 320 170 1 420 |  |  |  |  |  |  |  | 390 897 235 |
 <!-- /tableau -->

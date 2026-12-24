@@ -2149,22 +2149,18 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Observation et évaluation en santé | Budget initial | 1 298 | 79 | 79 | 850 | 6 179 | 10 | 10 | 2 237 | 7 565 |
+| 01- Observation et évaluation en santé publique | Budget initial | 1 298 | 79 | 79 | 850 | 6 179 | 10 | 10 | 2 237 | 7 565 |
 | + | Compte financier * | 1 321 | 41 | 86 | 1 120 | 6 351 | 0 | 0 | 2 483 | 7 759 |
-| + publique |  |  |  |  |  |  |  |  |  |  |
-| 02- | Budget initial | 2 050 | 975 | 1 103 | 5 401 | 4 670 | 0 | 0 | 8 425 | 7 823 |
-| + Prévention/Dépistage | Compte financier * | 1 957 | 505 | 636 | 3 744 | 3 277 | 192 | 91 | 6 398 | 5 960 |
-| 03- Organisation et qualité des soins 04- | Budget initial | 1 961 | 1 336 | 1 077 | 15 | 15 | 0 | 0 | 3 312 | 3 053 |
+| 02-Prévention/Dépistage | Budget initial | 2 050 | 975 | 1 103 | 5 401 | 4 670 | 0 | 0 | 8 425 | 7 823 |
+| + | Compte financier * | 1 957 | 505 | 636 | 3 744 | 3 277 | 192 | 91 | 6 398 | 5 960 |
+| 03- Organisation et qualité des soins 04-Innovations thérapeutiques | Budget initial | 1 961 | 1 336 | 1 077 | 15 | 15 | 0 | 0 | 3 312 | 3 053 |
 | + | Compte financier * | 1 827 | 420 | 683 | 366 | 249 | 58 | 58 | 2 670 | 2 817 |
-| + Innovations thérapeutiques |  |  |  |  |  |  |  |  |  |  |
 | 04-Innovations thérapeutiques | Budget initial | 912 | 254 | 163 | 4 580 | 5 491 | 0 | 0 | 5 746 | 6 566 |
 | + | Compte financier * | 976 | 10 | 161 | 4 553 | 4 907 | 0 | 7 | 5 539 | 6 052 |
-| 05- Recherche translationnelle et | Budget initial | 798 | 189 | 385 | 5 450 | 10 486 | 25 | 245 | 6 462 | 11 914 |
+| 05- Recherche translationnelle et clinique | Budget initial | 798 | 189 | 385 | 5 450 | 10 486 | 25 | 245 | 6 462 | 11 914 |
 | + | Compte financier * | 868 | 125 | 362 | 5 361 | 10 365 | 0 | 196 | 6 354 | 11 791 |
-| + clinique |  |  |  |  |  |  |  |  |  |  |
-| 06- Recherche en sciences humaines et | Budget initial | 521 | 381 | 395 | 11 572 | 7 987 | 0 | 0 | 12 474 | 8 903 |
+| 06- Recherche en sciences humaines et sociale, épidemiologie et santé publique | Budget initial | 521 | 381 | 395 | 11 572 | 7 987 | 0 | 0 | 12 474 | 8 903 |
 | + | Compte financier * | 529 | 179 | 183 | 8 251 | 6 422 | 0 | 0 | 8 959 | 7 134 |
-| + sociale, épidemiologie et santé publique |  |  |  |  |  |  |  |  |  |  |
 | 07- Recherche fondamentale et intégrée | Budget initial | 362 | 579 | 689 | 33 179 | 31 108 | 0 | 0 | 34 119 | 32 158 |
 | + | Compte financier * | 347 | 145 | 204 | 27 837 | 28 794 | 0 | 0 | 28 329 | 29 345 |
 | 08- Information des publics | Budget initial | 1 330 | 7 763 | 7 572 | 340 | 190 | 0 | 0 | 9 433 | 9 092 |

@@ -406,8 +406,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 249 738 812 | 139 635 187 | 249 652 133 | 139 622 176 |
 | 08 – Expertise, conseil et inspection | Prévision LFI y.c. FdC et AdP | 18 032 077 | 17 770 630 | 18 032 077 | 17 770 630 |
 | + | Consommation | 16 466 701 | 15 723 372 | 16 466 701 | 15 723 372 |
-| 13 – Régulation des communications électroniques et des postes | Prévision LFI y.c. FdC et AdP | 20 963 026 | 21 522 995 | 22 800 579 | 23 360 548 |
-| + (ARCEP) | Consommation | 19 958 527 | 19 394 544 | 21 948 801 | 21 262 187 |
+| 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI y.c. FdC et AdP | 20 963 026 | 21 522 995 | 22 800 579 | 23 360 548 |
+| + | Consommation | 19 958 527 | 19 394 544 | 21 948 801 | 21 262 187 |
 | 15 – Mise en œuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI y.c. FdC et AdP | 21 655 972 | 22 546 829 | 22 955 972 | 23 846 829 |
 | + | Consommation | 20 696 478 | 20 904 820 | 21 912 638 | 22 208 360 |
 | 22 – Contrats à impact social | Prévision LFI y.c. FdC et AdP | 30 000 | 0 | 34 377 | 0 |
@@ -440,9 +440,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 67 105 415 | 63 025 628 | 67 484 599 | 62 921 837 |
 | 04 – Économie sociale, solidaire et responsable | Prévision LFI y.c. FdC et AdP | 0 | 17 502 180 | 0 | 17 545 744 |
 | + | Consommation | 0 | 49 250 300 | 0 | 48 106 306 |
-| 367 – Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| 367 – Financement des opérations patrimoniales envisagées en 2021 sur le compte d'affectation spéciale « Participations financières de l'État » | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 1 000 000 000 | 0 | 1 000 000 000 |
-| + l'État » |  |  |  |  |  |
 | 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations patrimoniales prévues en 2021 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
 | + | Consommation | 0 | 1 000 000 000 | 0 | 1 000 000 000 |
 <!-- /tableau -->
@@ -832,27 +831,22 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | Prévision LFI 2021 |  | 44 230 000 |  | 195 368 592 | 3 900 000 | 243 498 592 | 243 498 592 |
+| 04 – Développement des postes, des télécommunications et du numérique | Prévision LFI 2021 |  | 44 230 000 |  | 195 368 592 | 3 900 000 | 243 498 592 | 243 498 592 |
 | + | Consommation 2021 |  | 42 756 657 |  | 173 877 232 | 3 732 313 | 220 366 202 |  |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | Prévision LFI 2021 |  | 140 205 113 |  | 10 000 |  | 140 215 113 | 140 215 113 |
+| 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI 2021 |  | 140 205 113 |  | 10 000 |  | 140 215 113 | 140 215 113 |
 | + | Consommation 2021 |  | 134 211 131 |  | 5 424 056 |  | 139 635 187 |  |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2021 | 17 681 221 | 89 409 |  |  |  | 17 770 630 | 17 770 630 |
 | + | Consommation 2021 | 15 723 372 |  |  |  |  | 15 723 372 |  |
-| 13 – Régulation des communications électroniques et | Prévision LFI 2021 | 16 263 621 | 5 097 374 | 150 000 |  | 12 000 | 21 522 995 | 21 522 995 |
+| 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2021 | 16 263 621 | 5 097 374 | 150 000 |  | 12 000 | 21 522 995 | 21 522 995 |
 | + | Consommation 2021 | 15 730 149 | 3 670 332 |  |  | -5 937 | 19 394 544 |  |
-| + des postes (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en œuvre du droit de la concurrence (Autorité de la | Prévision LFI 2021 | 18 446 829 | 3 900 000 | 200 000 |  |  | 22 546 829 | 22 546 829 |
+| 15 – Mise en œuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2021 | 18 446 829 | 3 900 000 | 200 000 |  |  | 22 546 829 | 22 546 829 |
 | + | Consommation 2021 | 17 070 396 | 3 372 282 | 462 142 |  |  | 20 904 820 |  |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 22 – Contrats à impact social | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  |  |  | 0 |  |
 | 23 – Industrie et services | Prévision LFI 2021 | 116 522 902 | 5 362 546 |  | 431 591 293 |  | 553 476 741 | 553 476 741 |
 | + | Consommation 2021 | 108 022 404 | 6 594 144 |  | 419 688 787 |  | 534 305 335 |  |
-| 24 – Régulation concurrentielle des marchés, protection économique | Prévision LFI 2021 | 220 247 472 | 9 846 476 |  | 5 285 369 |  | 235 379 317 | 235 379 317 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | Prévision LFI 2021 | 220 247 472 | 9 846 476 |  | 5 285 369 |  | 235 379 317 | 235 379 317 |
 | + | Consommation 2021 | 215 055 930 | 6 097 913 | 633 480 | 5 549 688 |  | 227 337 011 |  |
-| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
 | 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  | 2 880 |  | 11 843 804 |  | 11 846 684 |  |
 | Total des AE prévues en LFI |  | 389 162 045 | 208 730 918 | 350 000 | 632 255 254 | 3 912 000 | 1 234 410 217 | 1 234 410 217 |
@@ -869,12 +863,12 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, | Prévision LFI 2021 |  | 44 230 000 |  | 195 368 592 | 3 900 000 | 243 498 592 | 243 498 592 |
-| + des télécommunications et du numérique | Consommation 2021 |  | 43 053 050 |  | 168 721 381 | 3 732 313 | 215 506 744 |  |
-| 07 – Développement international | Prévision LFI 2021 |  | 140 205 113 |  | 10 000 |  | 140 215 113 | 140 215 113 |
-| + des entreprises et attractivité du territoire | Consommation 2021 |  | 134 198 120 |  | 5 424 056 |  | 139 622 176 |  |
-| 08 – Expertise, conseil et | Prévision LFI 2021 | 17 681 221 | 89 409 |  |  |  | 17 770 630 | 17 770 630 |
-| + inspection | Consommation 2021 | 15 723 372 |  |  |  |  | 15 723 372 |  |
+| 04 – Développement des postes, des télécommunications et du numérique | Prévision LFI 2021 |  | 44 230 000 |  | 195 368 592 | 3 900 000 | 243 498 592 | 243 498 592 |
+| + | Consommation 2021 |  | 43 053 050 |  | 168 721 381 | 3 732 313 | 215 506 744 |  |
+| 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI 2021 |  | 140 205 113 |  | 10 000 |  | 140 215 113 | 140 215 113 |
+| + | Consommation 2021 |  | 134 198 120 |  | 5 424 056 |  | 139 622 176 |  |
+| 08 – Expertise, conseil et inspection | Prévision LFI 2021 | 17 681 221 | 89 409 |  |  |  | 17 770 630 | 17 770 630 |
+| + | Consommation 2021 | 15 723 372 |  |  |  |  | 15 723 372 |  |
 | 13 – Régulation des 16 263 621 7 004 927 80 000 12 000 communications électroniques et 15 730 149 5 466 575 71 400 -5 937 des postes (ARCEP) |  |  |  |  |  |  | 23 360 548 21 262 187 | 23 360 548 |
 | 15 – Mise en œuvre du droit de la 18 446 829 5 200 000 200 000 concurrence (Autorité de la 17 070 396 4 676 680 461 284 concurrence) |  |  |  |  |  |  | 23 846 829 22 208 360 | 23 846 829 |
 | 22 – Contrats à impact social | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
@@ -901,28 +895,24 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | Prévision LFI 2020 |  | 46 926 280 |  | 120 013 801 |  | 166 940 081 | 166 940 081 |
+| 04 – Développement des postes, des télécommunications et du numérique | Prévision LFI 2020 |  | 46 926 280 |  | 120 013 801 |  | 166 940 081 | 166 940 081 |
 | + | Consommation 2020 |  | 42 718 128 |  | 134 878 112 |  |  | 177 596 240 |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | Prévision LFI 2020 |  | 143 145 113 |  | 10 000 |  | 143 155 113 | 143 155 113 |
+| 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI 2020 |  | 143 145 113 |  | 10 000 |  | 143 155 113 | 143 155 113 |
 | + | Consommation 2020 |  | 136 771 208 |  | 112 967 604 |  |  | 249 738 812 |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2020 | 17 992 668 | 39 409 |  |  |  | 18 032 077 | 18 032 077 |
 | + | Consommation 2020 | 16 466 701 |  |  |  |  |  | 16 466 701 |
-| 13 – Régulation des communications électroniques | Prévision LFI 2020 | 16 103 652 | 4 859 374 |  |  |  | 20 963 026 | 20 963 026 |
+| 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2020 | 16 103 652 | 4 859 374 |  |  |  | 20 963 026 | 20 963 026 |
 | + | Consommation 2020 | 15 607 609 | 4 246 647 | 95 040 |  | 9 231 |  | 19 958 527 |
-| + et des postes (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en œuvre du droit de la concurrence (Autorité de la | Prévision LFI 2020 | 17 755 972 | 3 600 000 | 300 000 |  |  | 21 655 972 | 21 655 972 |
+| 15 – Mise en œuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2020 | 17 755 972 | 3 600 000 | 300 000 |  |  | 21 655 972 | 21 655 972 |
 | + | Consommation 2020 | 16 924 401 | 3 578 721 | 193 356 |  |  |  | 20 696 478 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 22 – Contrats à impact social | Prévision LFI 2020 |  |  |  | 30 000 |  | 30 000 | 30 000 |
 | + | Consommation 2020 |  | 1 484 |  | 629 |  |  | 2 113 |
 | 23 – Industrie et services | Prévision LFI 2020 | 118 816 303 | 5 486 990 |  | 345 954 982 |  | 470 258 275 | 470 258 275 |
 | + | Consommation 2020 | 107 859 172 | 19 899 085 | 116 545 | 1 204 432 335 |  |  | 1 332 307 137 |
-| 24 – Régulation concurrentielle des | Prévision LFI 2020 | 212 850 875 | 6 604 372 |  | 6 335 369 |  | 225 790 616 | 225 790 616 |
-| + marchés, protection économique et sécurité du consommateur | Consommation 2020 | 217 611 450 | 5 130 084 | 601 097 | 7 695 960 |  |  | 231 038 591 |
-| 25 – Mesures exceptionnelles dans | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
-| + le cadre de la crise sanitaire | Consommation 2020 |  | 461 572 046 |  | 52 983 536 |  |  | 514 555 582 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | Prévision LFI 2020 | 212 850 875 | 6 604 372 |  | 6 335 369 |  | 225 790 616 | 225 790 616 |
+| + | Consommation 2020 | 217 611 450 | 5 130 084 | 601 097 | 7 695 960 |  |  | 231 038 591 |
+| 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  | 461 572 046 |  | 52 983 536 |  |  | 514 555 582 |
 | Total des AE prévues en LFI 383 519 470 210 661 538 300 000 472 344 152 0 |  |  |  |  |  |  | 1 066 825 160 | 1 066 825 160 |
 | Total des AE consommées 374 469 333 673 917 404 1 006 038 1 512 958 176 9 231 |  |  |  |  |  |  |  | 2 562 360 181 |
 <!-- /tableau -->
@@ -937,27 +927,22 @@ Concernant l’indicateur 3.2 Taux de mise en conformité des opérateurs suite 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | Prévision LFI 2020 |  | 46 926 280 |  | 120 013 801 |  | 166 940 081 | 166 940 081 |
+| 04 – Développement des postes, des télécommunications et du numérique | Prévision LFI 2020 |  | 46 926 280 |  | 120 013 801 |  | 166 940 081 | 166 940 081 |
 | + | Consommation 2020 |  | 41 360 824 |  | 127 778 315 |  |  | 169 139 139 |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | Prévision LFI 2020 |  | 143 145 113 |  | 10 000 |  | 143 155 113 | 143 155 113 |
+| 07 – Développement international des entreprises et attractivité du territoire | Prévision LFI 2020 |  | 143 145 113 |  | 10 000 |  | 143 155 113 | 143 155 113 |
 | + | Consommation 2020 |  | 136 684 529 |  | 112 967 604 |  |  | 249 652 133 |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2020 | 17 992 668 | 39 409 |  |  |  | 18 032 077 | 18 032 077 |
 | + | Consommation 2020 | 16 466 701 |  |  |  |  |  | 16 466 701 |
-| 13 – Régulation des communications électroniques et | Prévision LFI 2020 | 16 103 652 | 6 696 927 |  |  |  | 22 800 579 | 22 800 579 |
+| 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2020 | 16 103 652 | 6 696 927 |  |  |  | 22 800 579 | 22 800 579 |
 | + | Consommation 2020 | 15 607 609 | 6 224 959 | 107 002 |  | 9 231 |  | 21 948 801 |
-| + des postes (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en œuvre du droit de la concurrence (Autorité de la | Prévision LFI 2020 | 17 755 972 | 4 900 000 | 300 000 |  |  | 22 955 972 | 22 955 972 |
+| 15 – Mise en œuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2020 | 17 755 972 | 4 900 000 | 300 000 |  |  | 22 955 972 | 22 955 972 |
 | + | Consommation 2020 | 16 924 401 | 4 781 594 | 206 644 |  |  |  | 21 912 638 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 22 – Contrats à impact social | Prévision LFI 2020 |  |  |  | 34 377 |  | 34 377 | 34 377 |
 | + | Consommation 2020 |  | 1 484 |  | 2 898 |  |  | 4 382 |
 | 23 – Industrie et services | Prévision LFI 2020 | 118 816 303 | 6 400 227 |  | 354 716 133 |  | 479 932 663 | 479 932 663 |
 | + | Consommation 2020 | 107 859 172 | 10 686 973 | 352 001 | 606 400 287 |  |  | 725 298 432 |
-| 24 – Régulation concurrentielle des marchés, protection économique | Prévision LFI 2020 | 212 850 875 | 7 311 555 |  | 6 334 765 |  | 226 497 195 | 226 497 195 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | Prévision LFI 2020 | 212 850 875 | 7 311 555 |  | 6 334 765 |  | 226 497 195 | 226 497 195 |
 | + | Consommation 2020 | 217 611 450 | 4 875 692 | 572 107 | 7 693 015 |  |  | 230 752 263 |
-| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
 | 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | Prévision LFI 2020 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2020 |  | 394 783 061 |  | 32 936 438 |  |  | 427 719 499 |
 | Total des CP prévus en LFI 383 519 470 215 419 511 300 000 481 109 076 0 |  |  |  |  |  |  | 1 080 348 057 | 1 080 348 057 |
@@ -1261,16 +1246,14 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | Consommation | 15 723 372 |  | 15 723 372 | 15 723 372 |  | 15 723 372 |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI | 16 263 621 | 5 259 374 | 21 522 995 | 16 263 621 | 7 096 927 | 23 360 548 |
 | + | Consommation | 15 730 149 | 3 664 395 | 19 394 544 | 15 730 149 | 5 532 038 | 21 262 187 |
-| 15 – Mise en œuvre du droit de la concurrence (Autorité de la | Prévision LFI | 18 446 829 | 4 100 000 | 22 546 829 | 18 446 829 | 5 400 000 | 23 846 829 |
+| 15 – Mise en œuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI | 18 446 829 | 4 100 000 | 22 546 829 | 18 446 829 | 5 400 000 | 23 846 829 |
 | + | Consommation | 17 070 396 | 3 834 424 | 20 904 820 | 17 070 396 | 5 137 965 | 22 208 360 |
-| + concurrence) |  |  |  |  |  |  |  |
 | 22 – Contrats à impact social | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  |  | 0 |  |  | 0 |
 | 23 – Industrie et services | Prévision LFI | 116 522 902 | 436 953 839 | 553 476 741 | 116 522 902 | 442 073 839 | 558 596 741 |
 | + | Consommation | 108 022 404 | 426 282 931 | 534 305 335 | 108 022 404 | 432 648 971 | 540 671 375 |
-| 24 – Régulation concurrentielle des marchés, protection économique et | Prévision LFI | 220 247 472 | 15 131 845 | 235 379 317 | 220 247 472 | 15 205 897 | 235 453 369 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | Prévision LFI | 220 247 472 | 15 131 845 | 235 379 317 | 220 247 472 | 15 205 897 | 235 453 369 |
 | + | Consommation | 215 055 930 | 12 281 081 | 227 337 011 | 215 055 930 | 12 853 346 | 227 909 276 |
-| + sécurité du consommateur |  |  |  |  |  |  |  |
 | 25 – Mesures exceptionnelles dans le cadre de la crise sanitaire | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 11 846 684 | 11 846 684 |  | 25 400 922 | 25 400 922 |
 | Total des crédits prévus en LFI * |  | 389 162 045 | 845 248 172 | 1 234 410 217 | 389 162 045 | 853 579 777 | 1 242 741 822 |
@@ -2894,19 +2877,16 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1. Planification des fréquences, prospective | Budget initial | 2 894 | 5 380 | 5 380 | 0 | 0 | 0 | 0 | 8 274 | 8 274 |
+| 1. Planification des fréquences, prospective et négociation | Budget initial | 2 894 | 5 380 | 5 380 | 0 | 0 | 0 | 0 | 8 274 | 8 274 |
 | + | Compte financier * | 2 544 | 4 949 | 4 953 | 0 | 0 | 0 | 0 | 7 493 | 7 497 |
-| + et négociation |  |  |  |  |  |  |  |  |  |  |
-| 2. Gestion des fréquences et des | Budget initial | 4 600 | 823 | 823 | 0 | 0 | 755 | 755 | 6 178 | 6 178 |
+| 2. Gestion des fréquences et des bases de données | Budget initial | 4 600 | 823 | 823 | 0 | 0 | 755 | 755 | 6 178 | 6 178 |
 | + | Compte financier * | 4 304 | 782 | 739 | 0 | 0 | 443 | 741 | 5 529 | 5 784 |
-| + bases de données |  |  |  |  |  |  |  |  |  |  |
 | 3. Contrôle du spectre | Budget initial | 8 650 | 1 727 | 1 727 | 0 | 0 | 4 770 | 4 770 | 15 147 | 15 147 |
 | + | Compte financier * | 8 332 | 1 730 | 1 583 | 0 | 0 | 4 686 | 2 552 | 14 748 | 12 467 |
 | 4. Protection de la réception télévisuelle | Budget initial | 1 239 | 2 341 | 2 341 | 0 | 0 | 50 | 50 | 3 630 | 3 630 |
 | + | Compte financier * | 1 273 | 1 389 | 1 448 | 0 | 0 | 92 | 60 | 2 754 | 2 781 |
-| 5. Exposition du public aux champs | Budget initial | 1 110 | 6 215 | 6 215 | 0 | 0 | 465 | 465 | 7 790 | 7 790 |
+| 5. Exposition du public aux champs électromagnétiques | Budget initial | 1 110 | 6 215 | 6 215 | 0 | 0 | 465 | 465 | 7 790 | 7 790 |
 | + | Compte financier * | 1 019 | 7 048 | 4 411 | 0 | 0 | 114 | 702 | 8 181 | 6 132 |
-| + électromagnétiques |  |  |  |  |  |  |  |  |  |  |
 | 6. Support | Budget initial | 5 957 | 3 776 | 3 776 | 0 | 0 | 710 | 710 | 10 443 | 10 443 |
 | + | Compte financier * | 6 347 | 4 644 | 4 094 | 0 | 0 | 794 | 615 | 11 785 | 11 056 |
 | Total | Budget initial | 24 450 | 20 261 | 20 261 | 0 | 0 | 6 750 | 6 750 | 51 461 | 51 461 |
@@ -3173,9 +3153,8 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 Administrer les titres de propriété | Budget initial | 0 | 196 870 | 197 014 | 0 | 0 | 4 230 | 4 070 | 201 100 | 201 084 |
+| 1 Administrer les titres de propriété intellectuelle | Budget initial | 0 | 196 870 | 197 014 | 0 | 0 | 4 230 | 4 070 | 201 100 | 201 084 |
 | + | Compte financier * | 0 | 41 523 | 41 478 | 0 | 0 | 2 868 | 2 833 | 44 392 | 44 311 |
-| + intellectuelle |  |  |  |  |  |  |  |  |  |  |
 | 2 Gérer les relations avec les clients | Budget initial | 0 | 2 301 | 2 447 | 0 | 0 | 150 | 150 | 2 451 | 2 597 |
 | + | Compte financier * | 0 | 1 860 | 1 749 | 0 | 0 | 106 | 54 | 1 966 | 1 803 |
 | 3 Soutenir et appuyer la propriété intellectuelle | Budget initial | 0 | 4 505 | 4 405 | 0 | 0 | 230 | 230 | 4 735 | 4 635 |
@@ -5615,12 +5594,12 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en œuvre de la | Prévision LFI 2021 | 67 304 716 | 259 588 542 |  | 7 110 000 | 334 003 258 | 335 503 258 |
-| + politique économique et financière de la France dans le cadre national, international et européen | Consommation 2021 | 68 984 849 | 260 211 854 |  | 1 417 063 | 330 613 766 |  |
-| 02 – Développement international de | Prévision LFI 2021 | 60 295 090 | 5 192 500 |  |  | 65 487 590 | 65 487 590 |
-| + l'économie française | Consommation 2021 | 58 029 816 | 4 960 669 | 35 143 |  | 63 025 628 |  |
-| 04 – Économie sociale, solidaire et | Prévision LFI 2021 |  | 300 000 |  | 17 202 180 | 17 502 180 | 17 502 180 |
-| + responsable | Consommation 2021 |  | 1 005 934 |  | 48 244 367 | 49 250 300 |  |
+| 01 – Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2021 | 67 304 716 | 259 588 542 |  | 7 110 000 | 334 003 258 | 335 503 258 |
+| + | Consommation 2021 | 68 984 849 | 260 211 854 |  | 1 417 063 | 330 613 766 |  |
+| 02 – Développement international de l'économie française | Prévision LFI 2021 | 60 295 090 | 5 192 500 |  |  | 65 487 590 | 65 487 590 |
+| + | Consommation 2021 | 58 029 816 | 4 960 669 | 35 143 |  | 63 025 628 |  |
+| 04 – Économie sociale, solidaire et responsable | Prévision LFI 2021 |  | 300 000 |  | 17 202 180 | 17 502 180 | 17 502 180 |
+| + | Consommation 2021 |  | 1 005 934 |  | 48 244 367 | 49 250 300 |  |
 | Total des AE prévues en LFI |  | 127 599 806 | 265 081 042 | 0 | 24 312 180 | 416 993 028 | 418 493 028 |
 | Ouvertures / annulations par FdC et AdP +1 324 866 (hors titre 2) |  |  |  |  |  | \+1 324 866 |  |
 | Ouvertures / annulations +816 436 +43 568 368 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+44 384 804 |  |
@@ -5635,12 +5614,12 @@ La productivité a fortement progressé entre 2020 et 2021 (de 195 dossiers par 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en œuvre de la | Prévision LFI 2021 | 67 304 716 | 259 588 542 |  | 7 685 000 | 334 578 258 | 336 078 258 |
-| + politique économique et financière de la France dans le cadre national, international et européen | Consommation 2021 | 68 984 849 | 257 321 018 | 81 426 | 1 843 051 | 328 230 344 |  |
-| 02 – Développement international de | Prévision LFI 2021 | 60 295 090 | 5 192 500 |  |  | 65 487 590 | 65 487 590 |
-| + l'économie française | Consommation 2021 | 58 029 816 | 4 856 349 | 35 673 |  | 62 921 837 |  |
-| 04 – Économie sociale, solidaire et | Prévision LFI 2021 |  | 300 000 |  | 17 245 744 | 17 545 744 | 17 545 744 |
-| + responsable | Consommation 2021 |  | 673 544 |  | 47 432 761 | 48 106 306 |  |
+| 01 – Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2021 | 67 304 716 | 259 588 542 |  | 7 685 000 | 334 578 258 | 336 078 258 |
+| + | Consommation 2021 | 68 984 849 | 257 321 018 | 81 426 | 1 843 051 | 328 230 344 |  |
+| 02 – Développement international de l'économie française | Prévision LFI 2021 | 60 295 090 | 5 192 500 |  |  | 65 487 590 | 65 487 590 |
+| + | Consommation 2021 | 58 029 816 | 4 856 349 | 35 673 |  | 62 921 837 |  |
+| 04 – Économie sociale, solidaire et responsable | Prévision LFI 2021 |  | 300 000 |  | 17 245 744 | 17 545 744 | 17 545 744 |
+| + | Consommation 2021 |  | 673 544 |  | 47 432 761 | 48 106 306 |  |
 | Total des CP prévus en LFI |  | 127 599 806 | 265 081 042 | 0 | 24 930 744 | 417 611 592 | 419 111 592 |
 | Ouvertures / annulations par FdC et AdP +1 324 866 (hors titre 2) |  |  |  |  |  | \+1 324 866 |  |
 | Ouvertures / annulations +816 436 +34 366 998 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+35 183 434 |  |
@@ -5872,13 +5851,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en œuvre de la | Prévision LFI | 67 304 716 | 266 698 542 | 335 503 258 | 67 304 716 | 267 273 542 | 336 078 258 |
-| + politique économique et financière de la | Consommation | 68 984 849 | 261 628 917 | 330 613 766 | 68 984 849 | 259 245 495 | 328 230 344 |
-| + France dans le cadre national, international et européen |  |  |  |  |  |  |  |
-| 02 – Développement international de | Prévision LFI | 60 295 090 | 5 192 500 | 65 487 590 | 60 295 090 | 5 192 500 | 65 487 590 |
-| + l'économie française | Consommation | 58 029 816 | 4 995 813 | 63 025 628 | 58 029 816 | 4 892 021 | 62 921 837 |
-| 04 – Économie sociale, solidaire et | Prévision LFI |  | 17 502 180 | 17 502 180 |  | 17 545 744 | 17 545 744 |
-| + responsable | Consommation |  | 49 250 300 | 49 250 300 |  | 48 106 306 | 48 106 306 |
+| 01 – Définition et mise en œuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI | 67 304 716 | 266 698 542 | 335 503 258 | 67 304 716 | 267 273 542 | 336 078 258 |
+| + | Consommation | 68 984 849 | 261 628 917 | 330 613 766 | 68 984 849 | 259 245 495 | 328 230 344 |
+| 02 – Développement international de l'économie française | Prévision LFI | 60 295 090 | 5 192 500 | 65 487 590 | 60 295 090 | 5 192 500 | 65 487 590 |
+| + | Consommation | 58 029 816 | 4 995 813 | 63 025 628 | 58 029 816 | 4 892 021 | 62 921 837 |
+| 04 – Économie sociale, solidaire et responsable | Prévision LFI |  | 17 502 180 | 17 502 180 |  | 17 545 744 | 17 545 744 |
+| + | Consommation |  | 49 250 300 | 49 250 300 |  | 48 106 306 | 48 106 306 |
 | Total des crédits prévus en LFI * |  | 127 599 806 | 289 393 222 | 416 993 028 | 127 599 806 | 290 011 786 | 417 611 592 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+816 436 | \+44 893 234 | \+45 709 670 | \+816 436 | \+35 691 864 | \+36 508 300 |
 | Total des crédits ouverts |  | 128 416 242 | 334 286 456 | 462 702 698 | 128 416 242 | 325 703 650 | 454 119 892 |

@@ -908,18 +908,14 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 | + |  | Consommation 2012 | 26 432 005 | 1 194 450 | 27 626 455 |  |
 | 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2012 | 1 551 330 | 8 184 000 | 9 735 330 | 9 735 330 |
 | + |  | Consommation 2012 | 483 263 | 7 702 432 | 8 185 695 |  |
-| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2012 | 58 640 000 | 8 638 500 | 67 278 500 | 67 278 500 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2012 | 58 640 000 | 8 638 500 | 67 278 500 | 67 278 500 |
 | + |  | Consommation 2012 | 55 389 997 | 5 455 465 | 60 845 462 |  |
-| + | malades |  |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI 2012 | 16 393 400 | 5 247 500 | 21 640 900 | 21 640 900 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2012 | 16 393 400 | 5 247 500 | 21 640 900 | 21 640 900 |
 | + |  | Consommation 2012 | 13 867 001 | 5 084 973 | 18 951 974 |  |
-| + | l’alimentation |  |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2012 | 27 263 280 |  | 27 263 280 | 27 263 280 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2012 | 27 263 280 |  | 27 263 280 | 27 263 280 |
 | + |  | Consommation 2012 | 22 061 350 | 60 000 | 22 121 350 |  |
-| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI 2012 | 147 684 160 | 13 737 000 | 161 421 160 | 161 421 160 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2012 | 147 684 160 | 13 737 000 | 161 421 160 | 161 421 160 |
 | + |  | Consommation 2012 | 141 298 104 | 12 777 671 | 154 075 775 |  |
-| + | humain |  |  |  |  |  |
 | 18 | Projets régionaux de santé | Prévision LFI 2012 | 182 464 000 | 1 000 | 182 465 000 | 182 465 000 |
 | + |  | Consommation 2012 |  | 173 392 354 | 173 392 354 |  |
 | 19 | Modernisation de l’offre de soins | Prévision LFI 2012 | 10 853 520 | 142 950 100 | 153 803 620 | 153 803 620 |
@@ -947,18 +943,14 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 | + |  | Consommation 2012 | 26 525 798 | 1 189 450 | 27 715 248 |  |
 | 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2012 | 1 571 330 | 8 164 000 | 9 735 330 | 9 735 330 |
 | + |  | Consommation 2012 | 695 418 | 7 711 974 | 8 407 392 |  |
-| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2012 | 58 870 000 | 8 408 500 | 67 278 500 | 67 278 500 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2012 | 58 870 000 | 8 408 500 | 67 278 500 | 67 278 500 |
 | + |  | Consommation 2012 | 55 587 902 | 5 765 245 | 61 353 147 |  |
-| + | malades |  |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI 2012 | 16 393 400 | 5 247 500 | 21 640 900 | 21 640 900 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2012 | 16 393 400 | 5 247 500 | 21 640 900 | 21 640 900 |
 | + |  | Consommation 2012 | 13 688 659 | 5 022 973 | 18 711 632 |  |
-| + | l’alimentation |  |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2012 | 27 263 280 |  | 27 263 280 | 27 263 280 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2012 | 27 263 280 |  | 27 263 280 | 27 263 280 |
 | + |  | Consommation 2012 | 22 158 364 | 60 000 | 22 218 364 |  |
-| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI 2012 | 147 744 160 | 13 677 000 | 161 421 160 | 161 421 160 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2012 | 147 744 160 | 13 677 000 | 161 421 160 | 161 421 160 |
 | + |  | Consommation 2012 | 141 383 885 | 12 797 671 | 154 181 556 |  |
-| + | humain |  |  |  |  |  |
 | 18 | Projets régionaux de santé | Prévision LFI 2012 | 182 464 000 | 1 000 | 182 465 000 | 182 465 000 |
 | + |  | Consommation 2012 |  | 173 392 354 | 173 392 354 |  |
 | 19 | Modernisation de l’offre de soins | Prévision LFI 2012 | 10 853 520 | 142 950 100 | 153 803 620 | 153 803 620 |
@@ -988,18 +980,14 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 | + |  | Consommation 2011 | 26 408 216 |  | 1 401 743 |  | 27 809 959 |
 | 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2011 | 1 520 000 |  | 7 768 000 | 9 288 000 | 9 288 000 |
 | + |  | Consommation 2011 | 429 268 |  | 6 896 874 |  | 7 326 142 |
-| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2011 | 61 720 000 |  | 7 803 771 | 69 523 771 | 69 523 771 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2011 | 61 720 000 |  | 7 803 771 | 69 523 771 | 69 523 771 |
 | + |  | Consommation 2011 | 57 966 716 |  | 6 499 539 |  | 64 466 255 |
-| + | malades |  |  |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI 2011 | 18 350 000 |  | 1 240 000 | 19 590 000 | 19 590 000 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2011 | 18 350 000 |  | 1 240 000 | 19 590 000 | 19 590 000 |
 | + |  | Consommation 2011 | 15 314 045 |  | 2 662 004 |  | 17 976 049 |
-| + | l’alimentation |  |  |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
 | + |  | Consommation 2011 | 17 701 271 |  | 7 181 723 |  | 24 882 994 |
-| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI 2011 | 13 170 000 |  | 158 500 | 13 328 500 | 13 328 500 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2011 | 13 170 000 |  | 158 500 | 13 328 500 | 13 328 500 |
 | + |  | Consommation 2011 | 12 274 191 |  | 119 875 |  | 12 394 066 |
-| + | humain |  |  |  |  |  |  |
 | 18 | Projets régionaux de santé | Prévision LFI 2011 | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
 | + |  | Consommation 2011 | 182 235 443 |  |  |  | 182 235 443 |
 | 19 | Modernisation de l’offre de soins | Prévision LFI 2011 | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
@@ -1024,18 +1012,14 @@ Au regard des actions menées pour renforcer la formation des internes, rendre c
 | + |  | Consommation 2011 | 26 309 410 |  | 1 401 743 |  | 27 711 153 |
 | 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI 2011 | 1 330 000 |  | 7 958 000 | 9 288 000 | 9 288 000 |
 | + |  | Consommation 2011 | 714 372 |  | 7 660 747 |  | 8 375 119 |
-| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2011 | 61 590 000 |  | 7 970 360 | 69 560 360 | 69 560 360 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2011 | 61 590 000 |  | 7 970 360 | 69 560 360 | 69 560 360 |
 | + |  | Consommation 2011 | 58 029 770 |  | 6 978 799 |  | 65 008 569 |
-| + | malades |  |  |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI 2011 | 18 150 000 |  | 1 240 000 | 19 390 000 | 19 390 000 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI 2011 | 18 150 000 |  | 1 240 000 | 19 390 000 | 19 390 000 |
 | + |  | Consommation 2011 | 15 425 885 | 23 575 | 2 718 504 |  | 18 167 964 |
-| + | l’alimentation |  |  |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI 2011 | 21 200 000 |  | 100 000 | 21 300 000 | 21 300 000 |
 | + |  | Consommation 2011 | 18 590 917 |  | 7 181 723 |  | 25 772 640 |
-| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI 2011 | 13 270 000 |  | 158 500 | 13 428 500 | 13 428 500 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI 2011 | 13 270 000 |  | 158 500 | 13 428 500 | 13 428 500 |
 | + |  | Consommation 2011 | 12 780 992 |  | 139 875 |  | 12 920 867 |
-| + | humain |  |  |  |  |  |  |
 | 18 | Projets régionaux de santé | Prévision LFI 2011 | 189 359 000 |  |  | 189 359 000 | 189 359 000 |
 | + |  | Consommation 2011 | 182 235 443 |  |  |  | 182 235 443 |
 | 19 | Modernisation de l’offre de soins | Prévision LFI 2011 | 12 892 224 |  | 130 601 100 | 143 493 324 | 143 493 324 |
@@ -1250,21 +1234,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 | + |  | Consommation |  | 82 464 735 | 82 464 735 |  | 82 684 630 | 82 684 630 |
 | 12 | Accès à la santé et éducation à la santé | Prévision LFI |  | 30 720 700 | 30 720 700 |  | 30 720 700 | 30 720 700 |
 | + |  | Consommation |  | 27 626 455 | 27 626 455 |  | 27 715 248 | 27 715 248 |
-| 13 | Prévention des risques infectieux et des risques liés | Prévision LFI |  | 9 735 330 | 9 735 330 |  | 9 735 330 | 9 735 330 |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | Prévision LFI |  | 9 735 330 | 9 735 330 |  | 9 735 330 | 9 735 330 |
 | + |  | Consommation |  | 8 185 695 | 8 185 695 |  | 8 407 392 | 8 407 392 |
-| + | aux soins |  |  |  |  |  |  |  |
-| 14 | Prévention des maladies chroniques et qualité de vie des | Prévision LFI |  | 67 278 500 | 67 278 500 |  | 67 278 500 | 67 278 500 |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI |  | 67 278 500 | 67 278 500 |  | 67 278 500 | 67 278 500 |
 | + |  | Consommation |  | 60 845 462 | 60 845 462 |  | 61 353 147 | 61 353 147 |
-| + | malades |  |  |  |  |  |  |  |
-| 15 | Prévention des risques liés à l’environnement, au travail et à | Prévision LFI |  | 21 640 900 | 21 640 900 |  | 21 640 900 | 21 640 900 |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | Prévision LFI |  | 21 640 900 | 21 640 900 |  | 21 640 900 | 21 640 900 |
 | + |  | Consommation |  | 18 951 974 | 18 951 974 |  | 18 711 632 | 18 711 632 |
-| + | l’alimentation |  |  |  |  |  |  |  |
-| 16 | Réponse aux alertes et gestion des urgences, des situations | Prévision LFI |  | 27 263 280 | 27 263 280 |  | 27 263 280 | 27 263 280 |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | Prévision LFI |  | 27 263 280 | 27 263 280 |  | 27 263 280 | 27 263 280 |
 | + |  | Consommation |  | 22 121 350 | 22 121 350 |  | 22 218 364 | 22 218 364 |
-| + | exceptionnelles et des crises sanitaires |  |  |  |  |  |  |  |
-| 17 | Qualité, sécurité et gestion des produits de santé et du corps | Prévision LFI |  | 161 421 160 | 161 421 160 |  | 161 421 160 | 161 421 160 |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | Prévision LFI |  | 161 421 160 | 161 421 160 |  | 161 421 160 | 161 421 160 |
 | + |  | Consommation |  | 154 075 775 | 154 075 775 |  | 154 181 556 | 154 181 556 |
-| + | humain |  |  |  |  |  |  |  |
 | 18 | Projets régionaux de santé | Prévision LFI |  | 182 465 000 | 182 465 000 |  | 182 465 000 | 182 465 000 |
 | + |  | Consommation |  | 173 392 354 | 173 392 354 |  | 173 392 354 | 173 392 354 |
 | 19 | Modernisation de l’offre de soins | Prévision LFI |  | 153 803 620 | 153 803 620 |  | 153 803 620 | 153 803 620 |

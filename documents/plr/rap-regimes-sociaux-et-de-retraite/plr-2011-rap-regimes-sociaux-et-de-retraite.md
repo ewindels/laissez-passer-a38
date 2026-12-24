@@ -1754,9 +1754,8 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2010 | 971 600 000 | 971 600 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2010 | 971 600 000 | 971 600 000 |
 | + |  | Consommation 2010 | 1 017 900 000 | 1 017 900 000 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI 2010 | 132 380 000 | 132 380 000 |
 | + |  | Consommation 2010 | 128 262 000 | 128 262 000 |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2010 | 70 000 | 70 000 |
@@ -1776,9 +1775,8 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2010 | 971 600 000 | 971 600 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2010 | 971 600 000 | 971 600 000 |
 | + |  | Consommation 2010 | 1 017 900 000 | 1 017 900 000 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI 2010 | 132 380 000 | 132 380 000 |
 | + |  | Consommation 2010 | 128 262 000 | 128 262 000 |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI 2010 | 70 000 | 70 000 |
@@ -2035,9 +2033,8 @@ Pour le régime de retraite des Mines, les trop-versés correspondent le plus so
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 209 000 000 | 1 209 000 000 |  | 1 209 000 000 | 1 209 000 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 209 000 000 | 1 209 000 000 |  | 1 209 000 000 | 1 209 000 000 |
 | + |  | Consommation |  | 1 223 014 000 | 1 223 014 000 |  | 1 223 014 000 | 1 223 014 000 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI |  | 139 420 000 | 139 420 000 |  | 139 420 000 | 139 420 000 |
 | + |  | Consommation |  | 140 091 090 | 140 091 090 |  | 140 091 090 | 140 091 090 |
 | 03 | Caisse des retraites de l’Imprimerie nationale | Prévision LFI |  | 70 000 | 70 000 |  | 70 000 | 70 000 |

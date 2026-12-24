@@ -441,16 +441,14 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 5 720 814 | -11,46 % |  | 9 930 708 | -3,24 % |  |
 | 11 – Pilotage, soutien et communication | LFI 2026 | 365 786 311 |  |  | 388 334 253 |  |  |
 | + | PLF 2027 | 417 277 829 | \+14,08 % |  | 416 727 471 | \+7,31 % |  |
-| 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel | LFI 2026 | 739 616 307 |  |  | 739 616 307 |  |  |
+| 50 – Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | LFI 2026 | 739 616 307 |  |  | 739 616 307 |  |  |
 | + | PLF 2027 | 761 229 448 | \+2,92 % |  | 761 229 448 | \+2,92 % |  |
-| + travaillant pour le programme "Environnement et prospective de la politique de défense" |  |  |  |  |  |  |  |
 | 50-01 – Renseignement extérieur | LFI 2026 | 595 507 939 |  |  | 595 507 939 |  |  |
 | + | PLF 2027 | 610 751 296 | \+2,56 % |  | 610 751 296 | \+2,56 % |  |
 | 50-02 – Renseignement de sécurité et de défense | LFI 2026 | 144 108 368 |  |  | 144 108 368 |  |  |
 | + | PLF 2027 | 150 478 152 | \+4,42 % |  | 150 478 152 | \+4,42 % |  |
-| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement | LFI 2026 | 28 625 435 |  |  | 28 625 435 |  |  |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | LFI 2026 | 28 625 435 |  |  | 28 625 435 |  |  |
 | + | PLF 2027 | 28 942 082 | \+1,11 % |  | 28 942 082 | \+1,11 % |  |
-| + et prospective de la politique de défense" |  |  |  |  |  |  |  |
 | 51-01 – DGRIS / Administration centrale | LFI 2026 | 28 625 435 |  |  | 28 625 435 |  |  |
 | + | PLF 2027 | 28 942 082 | \+1,11 % |  | 28 942 082 | \+1,11 % |  |
 | 52 – Relations internationales | LFI 2026 | 74 897 855 |  |  | 74 897 855 |  |  |
@@ -475,8 +473,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 95 231 395 | \+10,66 % |  | 95 231 395 | \+10,66 % |  |
 | › 54-04 – EMA/Organismes interarmées /SC Appui-environnement | LFI 2026 | 135 680 837 |  |  | 135 680 837 |  |  |
 | + | PLF 2027 | 140 163 236 | \+3,30 % |  | 140 163 236 | \+3,30 % |  |
-| › 54-05 – EMA / Relations internationales militaires / | LFI 2026 | 170 896 648 |  |  | 170 896 648 |  |  |
-| + PPE | PLF 2027 | 182 333 520 | \+6,69 % |  | 182 333 520 | \+6,69 % |  |
+| › 54-05 – EMA / Relations internationales militaires / PPE | LFI 2026 | 170 896 648 |  |  | 170 896 648 |  |  |
+| + | PLF 2027 | 182 333 520 | \+6,69 % |  | 182 333 520 | \+6,69 % |  |
 | › 54-06 – Renseignement d'intérêt militaire | LFI 2026 | 179 270 979 |  |  | 179 270 979 |  |  |
 | + | PLF 2027 | 200 968 254 | \+12,10 % |  | 200 968 254 | \+12,10 % |  |
 | 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et | LFI 2026 | 8 222 359 732 |  |  | 8 222 359 732 |  |  |
@@ -507,9 +505,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 1 487 941 427 | -1,12 % |  | 1 487 941 427 | -1,12 % |  |
 | › 58-06 – Fonction santé | LFI 2026 | 1 037 212 541 |  |  | 1 037 212 541 |  |  |
 | + | PLF 2027 | 1 152 792 676 | \+11,14 % | 260 207 544 | 1 152 792 676 | \+11,14 % | 260 207 544 |
-| 59 – Surcoûts liés aux engagements opérationnels | LFI 2026 | 300 000 000 |  |  | 300 000 000 |  |  |
-| + - Personnel travaillant pour le programme | PLF 2027 | 300 000 000 |  |  | 300 000 000 |  |  |
-| + "Préparation et emploi des forces" |  |  |  |  |  |  |  |
+| 59 – Surcoûts liés aux engagements opérationnels - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 300 000 000 |  |  | 300 000 000 |  |  |
+| + | PLF 2027 | 300 000 000 |  |  | 300 000 000 |  |  |
 | 59-01 – Surcoûts liés aux opérations extérieures | LFI 2026 | 240 000 000 |  |  | 240 000 000 |  |  |
 | + | PLF 2027 | 140 000 000 | -41,67 % |  | 140 000 000 | -41,67 % |  |
 | 59-02 – Surcoûts liés aux opérations intérieures | LFI 2026 | 60 000 000 |  |  | 60 000 000 |  |  |
@@ -521,14 +518,12 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 294 478 077 | -6,87 % |  | 294 478 077 | -6,87 % |  |
 | 61-01 – Actions sociales et autres politiques des ressources humaines | LFI 2026 | 168 107 979 |  |  | 168 107 979 |  |  |
 | + | PLF 2027 | 161 923 887 | -3,68 % |  | 161 923 887 | -3,68 % |  |
-| 61-02 – Reconversion des personnels militaires - | LFI 2026 | 136 086 622 |  |  | 136 086 622 |  |  |
-| + Chômage | PLF 2027 | 120 486 097 | -11,46 % |  | 120 486 097 | -11,46 % |  |
-| 61-03 – Reconversion des personnels civils - | LFI 2026 | 12 003 537 |  |  | 12 003 537 |  |  |
-| + Chômage | PLF 2027 | 12 068 093 | \+0,54 % |  | 12 068 093 | \+0,54 % |  |
-| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la | LFI 2026 | 39 387 591 |  |  | 39 387 591 |  |  |
+| 61-02 – Reconversion des personnels militaires - Chômage | LFI 2026 | 136 086 622 |  |  | 136 086 622 |  |  |
+| + | PLF 2027 | 120 486 097 | -11,46 % |  | 120 486 097 | -11,46 % |  |
+| 61-03 – Reconversion des personnels civils - Chômage | LFI 2026 | 12 003 537 |  |  | 12 003 537 |  |  |
+| + | PLF 2027 | 12 068 093 | \+0,54 % |  | 12 068 093 | \+0,54 % |  |
+| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2026 | 39 387 591 |  |  | 39 387 591 |  |  |
 | + | PLF 2027 | 48 567 265 | \+23,31 % |  | 48 567 265 | \+23,31 % |  |
-| + défense - Personnel travaillant pour l'action |  |  |  |  |  |  |  |
-| + "Politique culturelle et éducative" |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | LFI 2026 | 38 454 950 |  |  | 38 454 950 |  |  |
 | + | PLF 2027 | 31 900 936 | -17,04 % |  | 31 900 936 | -17,04 % |  |
 | 63-01 – Restructurations Personnels civils | LFI 2026 | 11 920 319 |  |  | 11 920 319 |  |  |
@@ -543,35 +538,30 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 67 881 003 | \+4,34 % |  | 67 881 003 | \+4,34 % |  |
 | 64-08 – Personnel de Défense Mobilité | LFI 2026 | 49 681 567 |  |  | 49 681 567 |  |  |
 | + | PLF 2027 | 50 166 676 | \+0,98 % |  | 50 166 676 | \+0,98 % |  |
-| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance | LFI 2026 | 114 532 602 |  |  | 114 532 602 |  |  |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2026 | 114 532 602 |  |  | 114 532 602 |  |  |
 | + | PLF 2027 | 127 928 476 | \+11,70 % |  | 127 928 476 | \+11,70 % |  |
-| + et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | LFI 2026 | 37 755 406 |  |  | 37 755 406 |  |  |
 | + | PLF 2027 | 48 442 521 | \+28,31 % |  | 48 442 521 | \+28,31 % |  |
-| 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA | LFI 2026 | 12 590 941 |  |  | 12 590 941 |  |  |
+| 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2026 | 12 590 941 |  |  | 12 590 941 |  |  |
 | + | PLF 2027 | 22 329 096 | \+77,34 % |  | 22 329 096 | \+77,34 % |  |
-| + Mindef |  |  |  |  |  |  |  |
-| 66-05 – Pilotage, soutien et communication - | LFI 2026 | 1 296 948 |  |  | 1 296 948 |  |  |
-| + Elèves des classes préparatoires des lycées de la défense | PLF 2027 | 1 454 836 | \+12,17 % |  | 1 454 836 | \+12,17 % |  |
-| 66-06 – Pilotage, soutien et communication - | LFI 2026 | 23 867 517 |  |  | 23 867 517 |  |  |
-| + Secrétariat général de la défense et de la sécurité nationale | PLF 2027 | 24 658 589 | \+3,31 % |  | 24 658 589 | \+3,31 % |  |
-| 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des | LFI 2026 | 647 415 809 |  |  | 647 415 809 |  |  |
+| 66-05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2026 | 1 296 948 |  |  | 1 296 948 |  |  |
+| + | PLF 2027 | 1 454 836 | \+12,17 % |  | 1 454 836 | \+12,17 % |  |
+| 66-06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2026 | 23 867 517 |  |  | 23 867 517 |  |  |
+| + | PLF 2027 | 24 658 589 | \+3,31 % |  | 24 658 589 | \+3,31 % |  |
+| 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | LFI 2026 | 647 415 809 |  |  | 647 415 809 |  |  |
 | + | PLF 2027 | 612 969 511 | -5,32 % |  | 612 969 511 | -5,32 % |  |
-| + organismes rattachés / RH |  |  |  |  |  |  |  |
-| 67-01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des | LFI 2026 | 29 065 223 |  |  | 29 065 223 |  |  |
+| 67-01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2026 | 29 065 223 |  |  | 29 065 223 |  |  |
 | + | PLF 2027 | 38 701 222 | \+33,15 % |  | 38 701 222 | \+33,15 % |  |
-| + armées - sous-direction des cabinets |  |  |  |  |  |  |  |
 | 67-02 – Contrôle général des armées | LFI 2026 | 22 365 822 |  |  | 22 365 822 |  |  |
 | + | PLF 2027 | 27 785 385 | \+24,23 % |  | 27 785 385 | \+24,23 % |  |
 | 67-03 – Commissariat au Numérique de Défense | LFI 2026 | 545 046 764 |  |  | 545 046 764 |  |  |
 | + | PLF 2027 | 500 299 254 | -8,21 % |  | 500 299 254 | -8,21 % |  |
-| 67-04 – Délégation à l'Information et la | LFI 2026 | 11 592 487 |  |  | 11 592 487 |  |  |
-| + Communication de la Défense | PLF 2027 | 10 608 659 | -8,49 % |  | 10 608 659 | -8,49 % |  |
-| 67-05 – Gendarmerie de la Sureté de l'Armement | LFI 2026 | 5 698 885 |  |  | 5 698 885 |  |  |
-| + Nucléaire | PLF 2027 | 6 392 929 | \+12,18 % |  | 6 392 929 | \+12,18 % |  |
-| 67-06 – Contrôle Budgétaire et Comptable | LFI 2026 | 3 721 696 |  |  | 3 721 696 |  |  |
-| + Ministériel défense - Agence Comptable des | PLF 2027 | 4 266 994 | \+14,65 % |  | 4 266 994 | \+14,65 % |  |
-| + Services Industriels de l'Armement |  |  |  |  |  |  |  |
+| 67-04 – Délégation à l'Information et la Communication de la Défense | LFI 2026 | 11 592 487 |  |  | 11 592 487 |  |  |
+| + | PLF 2027 | 10 608 659 | -8,49 % |  | 10 608 659 | -8,49 % |  |
+| 67-05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2026 | 5 698 885 |  |  | 5 698 885 |  |  |
+| + | PLF 2027 | 6 392 929 | \+12,18 % |  | 6 392 929 | \+12,18 % |  |
+| 67-06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2026 | 3 721 696 |  |  | 3 721 696 |  |  |
+| + | PLF 2027 | 4 266 994 | \+14,65 % |  | 4 266 994 | \+14,65 % |  |
 | 67-07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2026 | 3 876 299 |  |  | 3 876 299 |  |  |
 | + | PLF 2027 | 3 992 667 | \+3,00 % |  | 3 992 667 | \+3,00 % |  |
 | 67-08 – Agence ministérielle de l'intelligence artificielle de Défense | LFI 2026 | 26 048 633 |  |  | 26 048 633 |  |  |
@@ -584,27 +574,24 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | 06-14 – Assurer la crédibilité technique de la dissuasion M51 | LFI 2026 | 177 225 078 |  |  | 821 297 157 |  |  |
 | + | PLF 2027 | 170 696 553 | -3,68 % |  | 822 368 946 | \+0,13 % |  |
 | 06-15 – Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation M51 | PLF 2027 |  |  |  | 7 662 959 |  |  |
-| 06-17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré | LFI 2026 | 3 092 755 944 |  |  | 236 363 253 |  |  |
+| 06-17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2026 | 3 092 755 944 |  |  | 236 363 253 |  |  |
 | + | PLF 2027 | 1 523 013 747 | -50,76 % |  | 293 184 408 | \+24,04 % |  |
-| + (ASMPA) |  |  |  |  |  |  |  |
 | 06-18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2026 | 767 639 151 |  |  | 737 099 111 |  |  |
 | + | PLF 2027 | 769 908 156 | \+0,30 % |  | 750 288 569 | \+1,79 % |  |
 | 06-19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2026 | 1 685 219 298 |  | 2 000 000 | 1 983 306 058 |  | 2 000 000 |
 | + | PLF 2027 | 1 784 426 917 | \+5,89 % |  | 2 180 409 200 | \+9,94 % |  |
-| 06-22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en œuvre des | LFI 2026 | 1 636 418 442 |  |  | 1 056 683 149 |  |  |
+| 06-22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en œuvre des forces - toutes opérations | LFI 2026 | 1 636 418 442 |  |  | 1 056 683 149 |  |  |
 | + | PLF 2027 | 1 405 959 250 | -14,08 % |  | 1 141 448 446 | \+8,02 % |  |
-| + forces - toutes opérations |  |  |  |  |  |  |  |
 | 06-23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2026 | 579 397 294 |  |  | 470 032 583 |  |  |
 | + | PLF 2027 | 326 472 771 | -43,65 % |  | 371 944 900 | -20,87 % |  |
 | 06-24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2026 | 93 500 000 |  |  | 810 740 241 |  |  |
 | + | PLF 2027 | 105 000 000 | \+12,30 % |  | 1 095 495 679 | \+35,12 % |  |
 | 07 – Commandement et maîtrise de l'information | LFI 2026 | 13 342 478 442 |  | 50 499 635 | 4 166 046 132 |  | 50 499 635 |
 | + | PLF 2027 | 2 947 021 149 | -77,91 % |  | 4 723 529 147 | \+13,38 % |  |
-| › 07-22 – Commander et conduire - Hébergement- | LFI 2026 | 100 000 000 |  |  | 10 356 890 |  |  |
-| + Cloud | PLF 2027 |  | -100,00 % |  | 57 064 722 | \+450,98 % |  |
-| › 07-24 – Commander et conduire - Système de commandement et de conduite des opérations | LFI 2026 | 394 415 734 |  |  | 331 162 383 |  |  |
+| › 07-22 – Commander et conduire - Hébergement-Cloud | LFI 2026 | 100 000 000 |  |  | 10 356 890 |  |  |
+| + | PLF 2027 |  | -100,00 % |  | 57 064 722 | \+450,98 % |  |
+| › 07-24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2026 | 394 415 734 |  |  | 331 162 383 |  |  |
 | + | PLF 2027 | 14 069 754 | -96,43 % |  | 463 904 980 | \+40,08 % |  |
-| + aériennes (SCCOA) |  |  |  |  |  |  |  |
 | › 07-25 – Commander et conduire - Système d'information TERRE | LFI 2026 | 87 236 800 |  |  | 43 716 480 |  |  |
 | + | PLF 2027 | 18 110 000 | -79,24 % |  | 58 755 202 | \+34,40 % |  |
 | › 07-27 – Commander et conduire - Géographie numérique | LFI 2026 | 125 510 000 |  |  | 85 903 566 |  |  |
@@ -627,8 +614,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 |  | -100,00 % |  | 200 569 638 | -21,13 % |  |
 | › 07-45 – Espace - Maîtrise de l'Espace | LFI 2026 | 2 072 000 000 |  |  | 58 658 176 |  |  |
 | + | PLF 2027 | 1 000 515 391 | -51,71 % |  | 155 218 373 | \+164,62 % |  |
-| › 07-46 – Espace - Commander et conduire - | LFI 2026 | 160 000 000 |  |  | 164 627 200 |  |  |
-| + OMEGA | PLF 2027 | 160 000 000 |  |  | 88 555 192 | -46,21 % |  |
+| › 07-46 – Espace - Commander et conduire - OMEGA | LFI 2026 | 160 000 000 |  |  | 164 627 200 |  |  |
+| + | PLF 2027 | 160 000 000 |  |  | 88 555 192 | -46,21 % |  |
 | › 07-50 – Communiquer - Transmission | LFI 2026 | 395 360 000 |  |  | 31 303 656 |  |  |
 | + | PLF 2027 |  | -100,00 % |  | 57 609 734 | \+84,04 % |  |
 | › 07-60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2026 |  |  |  | 38 633 154 |  |  |
@@ -684,8 +671,8 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 | 2 391 814 440 | \+302,11 % |  | 697 433 807 | \+46,34 % |  |
 | › 09-66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | LFI 2026 |  |  |  | 1 471 723 |  |  |
 | + | PLF 2027 |  |  |  |  | -100,00 % |  |
-| › 09-68 – Opérer en milieu hostile - Hélicoptère | LFI 2026 | 25 790 000 |  |  | 387 935 890 |  |  |
-| + TIGRE | PLF 2027 | 442 000 | -98,29 % |  | 335 409 591 | -13,54 % |  |
+| › 09-68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2026 | 25 790 000 |  |  | 387 935 890 |  |  |
+| + | PLF 2027 | 442 000 | -98,29 % |  | 335 409 591 | -13,54 % |  |
 | › 09-69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2026 |  |  |  | 30 601 679 |  |  |
 | + | PLF 2027 |  |  |  | 20 198 774 | -33,99 % |  |
 | › 09-71 – Opérer en milieu hostile - Evolution Exocet | LFI 2026 | 729 000 000 |  |  | 268 660 581 |  |  |
@@ -716,29 +703,22 @@ La maîtrise des risques du programme 146 passe par un contrôle systématique d
 | + | PLF 2027 |  |  |  | 362 295 559 | \+211,08 % |  |
 | 10 – Protection et sauvegarde | LFI 2026 | 6 347 163 066 |  |  | 2 041 751 727 |  |  |
 | + | PLF 2027 | 913 049 657 | -85,61 % |  | 2 893 423 585 | \+41,71 % |  |
-| › 10-74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2026 | 39 300 000 |  |  | 47 654 529 |  |  |
+| › 10-74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | LFI 2026 | 39 300 000 |  |  | 47 654 529 |  |  |
 | + | PLF 2027 | 31 133 802 | -20,78 % |  | 55 028 835 | \+15,47 % |  |
-| + SECOIA |  |  |  |  |  |  |  |
-| › 10-75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2026 |  |  |  | 174 709 014 |  |  |
+| › 10-75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | LFI 2026 |  |  |  | 174 709 014 |  |  |
 | + | PLF 2027 | 400 000 000 |  |  | 245 998 097 | \+40,80 % |  |
-| + Patrouilleur futur |  |  |  |  |  |  |  |
-| › 10-76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2026 | 2 210 000 000 |  |  | 243 296 420 |  |  |
+| › 10-76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | LFI 2026 | 2 210 000 000 |  |  | 243 296 420 |  |  |
 | + | PLF 2027 | 65 000 000 | -97,06 % |  | 565 574 204 | \+132,46 % |  |
-| + Missiles |  |  |  |  |  |  |  |
-| › 10-77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2026 | 240 000 |  |  | 240 114 454 |  |  |
+| › 10-77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | LFI 2026 | 240 000 |  |  | 240 114 454 |  |  |
 | + | PLF 2027 | 200 000 | -16,67 % |  | 229 816 123 | -4,29 % |  |
-| + AVSIMAR |  |  |  |  |  |  |  |
-| › 10-79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2026 | 663 120 000 |  |  | 104 045 982 |  |  |
+| › 10-79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2026 | 663 120 000 |  |  | 104 045 982 |  |  |
 | + | PLF 2027 | 51 000 000 | -92,31 % |  | 179 168 521 | \+72,20 % |  |
-| + Autres opérations |  |  |  |  |  |  |  |
 | › 10-82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2026 | 1 040 000 000 |  |  | 580 581 865 |  |  |
 | + | PLF 2027 |  | -100,00 % |  | 703 575 705 | \+21,18 % |  |
-| › 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection | LFI 2026 | 1 822 133 066 |  |  | 532 505 529 |  |  |
+| › 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2026 | 1 822 133 066 |  |  | 532 505 529 |  |  |
 | + | PLF 2027 | 260 715 855 | -85,69 % |  | 795 447 173 | \+49,38 % |  |
-| + de l'homme |  |  |  |  |  |  |  |
-| › 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2026 | 40 370 000 |  |  | 13 766 848 |  |  |
+| › 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | LFI 2026 | 40 370 000 |  |  | 13 766 848 |  |  |
 | + | PLF 2027 | 105 000 000 | \+160,09 % |  | 10 354 179 | -24,79 % |  |
-| + BALLASTIERES |  |  |  |  |  |  |  |
 | › 10-89 – Assurer la protection des forces et des sites - LAD | LFI 2026 | 532 000 000 |  |  | 105 077 086 |  |  |
 | + | PLF 2027 |  | -100,00 % |  | 108 460 748 | \+3,22 % |  |
 | 11 – Préparation et conduite des opérations d'armement | LFI 2026 | 392 927 314 |  |  | 348 331 303 |  |  |
@@ -8359,9 +8339,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 23 384 630 | 0 | 0 | 0 | 23 384 630 | 0 |
 | › 52.02 – DGRIS / Diplomatie de défense | LFI 2026 | 69 695 955 | 0 | 0 | 0 | 69 695 955 | 0 |
 | + | PLF 2027 | 90 936 628 | 0 | 0 | 0 | 90 936 628 | 0 |
-| 53 – Préparation et conduite des opérations d'armement - Personnel | LFI 2026 | 2 547 358 112 | 0 | 0 | 0 | 2 547 358 112 | 0 |
+| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme | LFI 2026 | 2 547 358 112 | 0 | 0 | 0 | 2 547 358 112 | 0 |
 | + | PLF 2027 | 2 478 665 841 | 0 | 0 | 0 | 2 478 665 841 | 0 |
-| + travaillant pour le programme |  |  |  |  |  |  |  |
 | "Équipement des forces " |  |  |  |  |  |  |  |
 | › 53.01 – Soutien aux opérations d'armement | LFI 2026 | 2 547 358 112 | 0 | 0 | 0 | 2 547 358 112 | 0 |
 | + | PLF 2027 | 2 478 665 841 | 0 | 0 | 0 | 2 478 665 841 | 0 |
@@ -8374,30 +8353,30 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 247 859 190 | 0 | 0 | 0 | 247 859 190 | 0 |
 | › 54.03 – Commandement de la cyberdéfense | LFI 2026 | 86 057 962 | 0 | 0 | 0 | 86 057 962 | 0 |
 | + | PLF 2027 | 95 231 395 | 0 | 0 | 0 | 95 231 395 | 0 |
-| › 54.04 – EMA/Organismes interarmées | LFI 2026 | 135 680 837 | 0 | 0 | 0 | 135 680 837 | 0 |
-| + /SC Appui-environnement | PLF 2027 | 140 163 236 | 0 | 0 | 0 | 140 163 236 | 0 |
+| › 54.04 – EMA/Organismes interarmées /SC Appui-environnement | LFI 2026 | 135 680 837 | 0 | 0 | 0 | 135 680 837 | 0 |
+| + | PLF 2027 | 140 163 236 | 0 | 0 | 0 | 140 163 236 | 0 |
 | › 54.05 – EMA / Relations internationales militaires / PPE | LFI 2026 | 170 896 648 | 0 | 0 | 0 | 170 896 648 | 0 |
 | + | PLF 2027 | 182 333 520 | 0 | 0 | 0 | 182 333 520 | 0 |
 | › 54.06 – Renseignement d'intérêt militaire | LFI 2026 | 179 270 979 | 0 | 0 | 0 | 179 270 979 | 0 |
 | + | PLF 2027 | 200 968 254 | 0 | 0 | 0 | 200 968 254 | 0 |
-| 55 – Préparation des forces terrestres - | LFI 2026 | 8 222 359 732 | 0 | 0 | 0 | 8 222 359 732 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2027 | 8 345 801 201 | 0 | 0 | 0 | 8 345 801 201 | 920 000 |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 8 222 359 732 | 0 | 0 | 0 | 8 222 359 732 | 0 |
+| + | PLF 2027 | 8 345 801 201 | 0 | 0 | 0 | 8 345 801 201 | 920 000 |
 | › 55.01 – Ressources humaines des forces terrestres | LFI 2026 | 8 222 359 732 | 0 | 0 | 0 | 8 222 359 732 | 0 |
 | + | PLF 2027 | 8 345 801 201 | 0 | 0 | 0 | 8 345 801 201 | 920 000 |
-| 56 – Préparation des forces navales - | LFI 2026 | 2 949 684 395 | 0 | 0 | 0 | 2 949 684 395 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2027 | 3 014 194 828 | 0 | 0 | 0 | 3 014 194 828 | 0 |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 949 684 395 | 0 | 0 | 0 | 2 949 684 395 | 0 |
+| + | PLF 2027 | 3 014 194 828 | 0 | 0 | 0 | 3 014 194 828 | 0 |
 | › 56.01 – Ressources humaines des forces navales | LFI 2026 | 2 949 684 395 | 0 | 0 | 0 | 2 949 684 395 | 0 |
 | + | PLF 2027 | 3 014 194 828 | 0 | 0 | 0 | 3 014 194 828 | 0 |
-| 57 – Préparation des forces aériennes- | LFI 2026 | 2 940 023 517 | 0 | 0 | 0 | 2 940 023 517 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2027 | 2 908 891 356 | 0 | 0 | 0 | 2 908 891 356 | 0 |
+| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 940 023 517 | 0 | 0 | 0 | 2 940 023 517 | 0 |
+| + | PLF 2027 | 2 908 891 356 | 0 | 0 | 0 | 2 908 891 356 | 0 |
 | › 57.01 – Ressources humaines des forces aériennes | LFI 2026 | 2 940 023 517 | 0 | 0 | 0 | 2 940 023 517 | 0 |
 | + | PLF 2027 | 2 908 891 356 | 0 | 0 | 0 | 2 908 891 356 | 0 |
-| 58 – Logistique et soutien interarmées - | LFI 2026 | 2 886 650 110 | 0 | 0 | 0 | 2 886 650 110 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2027 | 2 983 675 569 | 0 | 0 | 0 | 2 983 675 569 | 260 207 544 |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 886 650 110 | 0 | 0 | 0 | 2 886 650 110 | 0 |
+| + | PLF 2027 | 2 983 675 569 | 0 | 0 | 0 | 2 983 675 569 | 260 207 544 |
 | › 58.01 – Fonction pétrolière et énergies alternatives | LFI 2026 | 147 044 222 | 0 | 0 | 0 | 147 044 222 | 0 |
 | + | PLF 2027 | 168 637 502 | 0 | 0 | 0 | 168 637 502 | 0 |
-| › 58.02 – Logistique et soutien interarmées | LFI 2026 | 98 110 266 | 0 | 0 | 0 | 98 110 266 | 0 |
-| + / CICoS | PLF 2027 | 66 032 913 | 0 | 0 | 0 | 66 032 913 | 0 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | LFI 2026 | 98 110 266 | 0 | 0 | 0 | 98 110 266 | 0 |
+| + | PLF 2027 | 66 032 913 | 0 | 0 | 0 | 66 032 913 | 0 |
 | › 58.04 – Service interarmées des munitions | LFI 2026 | 99 422 065 | 0 | 0 | 0 | 99 422 065 | 0 |
 | + | PLF 2027 | 108 271 051 | 0 | 0 | 0 | 108 271 051 | 0 |
 | › 58.05 – Service du commissariat des armées | LFI 2026 | 1 504 861 016 | 0 | 0 | 0 | 1 504 861 016 | 0 |
@@ -8411,9 +8390,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 140 000 000 | 0 | 0 | 0 | 140 000 000 | 0 |
 | › 59.02 – Surcoûts liés aux opérations intérieures | LFI 2026 | 60 000 000 | 0 | 0 | 0 | 60 000 000 | 0 |
 | + | PLF 2027 | 60 000 000 | 0 | 0 | 0 | 60 000 000 | 0 |
-| › 59.03 – Surcoûts liés aux missions de réassurance de l'OTAN sur le Flanc- | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 59.03 – Surcoûts liés aux missions de réassurance de l'OTAN sur le Flanc-Est | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 100 000 000 | 0 | 0 | 0 | 100 000 000 | 0 |
-| + Est |  |  |  |  |  |  |  |
 | 60 – Politique immobilière - Personnel travaillant pour l'action "Politique | LFI 2026 | 507 498 362 | 0 | 0 | 0 | 507 498 362 | 0 |
 | + | PLF 2027 | 626 122 306 | 0 | 0 | 0 | 626 122 306 | 0 |
 | immobilière" |  |  |  |  |  |  |  |
@@ -8425,58 +8403,48 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 120 486 097 | 0 | 0 | 0 | 120 486 097 | 0 |
 | › 61.03 – Reconversion des personnels civils - Chômage | LFI 2026 | 12 003 537 | 0 | 0 | 0 | 12 003 537 | 0 |
 | + | PLF 2027 | 12 068 093 | 0 | 0 | 0 | 12 068 093 | 0 |
-| › 62 – Politique culturelle et éducative - gestion et communication des archives | LFI 2026 | 39 387 591 | 0 | 0 | 0 | 39 387 591 | 0 |
+| › 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2026 | 39 387 591 | 0 | 0 | 0 | 39 387 591 | 0 |
 | + | PLF 2027 | 48 567 265 | 0 | 0 | 0 | 48 567 265 | 0 |
-| + historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |
 | › 63 – Restructurations - RH | LFI 2026 | 38 454 950 | 0 | 0 | 0 | 38 454 950 | 0 |
 | + | PLF 2027 | 31 900 936 | 0 | 0 | 0 | 31 900 936 | 0 |
 | › 63.01 – Restructurations Personnels civils | LFI 2026 | 11 920 319 | 0 | 0 | 0 | 11 920 319 | 0 |
 | + | PLF 2027 | 11 158 502 | 0 | 0 | 0 | 11 158 502 | 0 |
 | › 63.02 – Restructurations Personnels militaires | LFI 2026 | 26 534 631 | 0 | 0 | 0 | 26 534 631 | 0 |
 | + | PLF 2027 | 20 742 434 | 0 | 0 | 0 | 20 742 434 | 0 |
-| › 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, | LFI 2026 | 413 611 373 | 0 | 0 | 0 | 413 611 373 | 0 |
+| › 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | LFI 2026 | 413 611 373 | 0 | 0 | 0 | 413 611 373 | 0 |
 | + | PLF 2027 | 417 549 317 | 0 | 0 | 0 | 417 549 317 | 0 |
-| + soutien " |  |  |  |  |  |  |  |
 | › 64.01 – Personnel du SGA employeur | LFI 2026 | 298 872 999 | 0 | 0 | 0 | 298 872 999 | 0 |
 | + | PLF 2027 | 299 501 638 | 0 | 0 | 0 | 299 501 638 | 0 |
 | › 64.07 – Personnel de l'action sociale | LFI 2026 | 65 056 807 | 0 | 0 | 0 | 65 056 807 | 0 |
 | + | PLF 2027 | 67 881 003 | 0 | 0 | 0 | 67 881 003 | 0 |
 | › 64.08 – Personnel de Défense Mobilité | LFI 2026 | 49 681 567 | 0 | 0 | 0 | 49 681 567 | 0 |
 | + | PLF 2027 | 50 166 676 | 0 | 0 | 0 | 50 166 676 | 0 |
-| › 65 – Journée défense et citoyenneté - | LFI 2026 | 114 532 602 | 0 | 0 | 0 | 114 532 602 | 0 |
-| + Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | PLF 2027 | 127 928 476 | 0 | 0 | 0 | 127 928 476 | 0 |
+| › 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2026 | 114 532 602 | 0 | 0 | 0 | 114 532 602 | 0 |
+| + | PLF 2027 | 127 928 476 | 0 | 0 | 0 | 127 928 476 | 0 |
 | › 66 – Rayonnement et contribution extérieure | LFI 2026 | 37 755 406 | 0 | 0 | 0 | 37 755 406 | 0 |
 | + | PLF 2027 | 48 442 521 | 0 | 0 | 0 | 48 442 521 | 0 |
-| › 66.02 – Pilotage, soutien et communication - effectifs sortants non | LFI 2026 | 12 590 941 | 0 | 0 | 0 | 12 590 941 | 0 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2026 | 12 590 941 | 0 | 0 | 0 | 12 590 941 | 0 |
 | + | PLF 2027 | 22 329 096 | 0 | 0 | 0 | 22 329 096 | 0 |
-| + remboursés sous PMEA Mindef |  |  |  |  |  |  |  |
-| › 66.05 – Pilotage, soutien et communication - Elèves des classes | LFI 2026 | 1 296 948 | 0 | 0 | 0 | 1 296 948 | 0 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2026 | 1 296 948 | 0 | 0 | 0 | 1 296 948 | 0 |
 | + | PLF 2027 | 1 454 836 | 0 | 0 | 0 | 1 454 836 | 0 |
-| + préparatoires des lycées de la défense |  |  |  |  |  |  |  |
-| › 66.06 – Pilotage, soutien et communication - Secrétariat général | LFI 2026 | 23 867 517 | 0 | 0 | 0 | 23 867 517 | 0 |
+| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2026 | 23 867 517 | 0 | 0 | 0 | 23 867 517 | 0 |
 | + | PLF 2027 | 24 658 589 | 0 | 0 | 0 | 24 658 589 | 0 |
-| + de la défense et de la sécurité nationale |  |  |  |  |  |  |  |
-| › 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets | LFI 2026 | 647 415 809 | 0 | 0 | 0 | 647 415 809 | 0 |
+| › 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | LFI 2026 | 647 415 809 | 0 | 0 | 0 | 647 415 809 | 0 |
 | + | PLF 2027 | 612 969 511 | 0 | 0 | 0 | 612 969 511 | 0 |
-| + et des organismes rattachés / RH |  |  |  |  |  |  |  |
-| › 67.01 – Cabinet du Ministre des armées - | LFI 2026 | 29 065 223 | 0 | 0 | 0 | 29 065 223 | 0 |
-| + Cabinet du ministre délégué auprès du | PLF 2027 | 38 701 222 | 0 | 0 | 0 | 38 701 222 | 0 |
-| + Ministre des armées - sous-direction des cabinets |  |  |  |  |  |  |  |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2026 | 29 065 223 | 0 | 0 | 0 | 29 065 223 | 0 |
+| + | PLF 2027 | 38 701 222 | 0 | 0 | 0 | 38 701 222 | 0 |
 | › 67.02 – Contrôle général des armées | LFI 2026 | 22 365 822 | 0 | 0 | 0 | 22 365 822 | 0 |
 | + | PLF 2027 | 27 785 385 | 0 | 0 | 0 | 27 785 385 | 0 |
-| › 67.03 – Commissariat au Numérique de | LFI 2026 | 545 046 764 | 0 | 0 | 0 | 545 046 764 | 0 |
-| + Défense | PLF 2027 | 500 299 254 | 0 | 0 | 0 | 500 299 254 | 0 |
-| › 67.04 – Délégation à l'Information et la | LFI 2026 | 11 592 487 | 0 | 0 | 0 | 11 592 487 | 0 |
-| + Communication de la Défense | PLF 2027 | 10 608 659 | 0 | 0 | 0 | 10 608 659 | 0 |
+| › 67.03 – Commissariat au Numérique de Défense | LFI 2026 | 545 046 764 | 0 | 0 | 0 | 545 046 764 | 0 |
+| + | PLF 2027 | 500 299 254 | 0 | 0 | 0 | 500 299 254 | 0 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | LFI 2026 | 11 592 487 | 0 | 0 | 0 | 11 592 487 | 0 |
+| + | PLF 2027 | 10 608 659 | 0 | 0 | 0 | 10 608 659 | 0 |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2026 | 5 698 885 | 0 | 0 | 0 | 5 698 885 | 0 |
 | + | PLF 2027 | 6 392 929 | 0 | 0 | 0 | 6 392 929 | 0 |
-| › 67.06 – Contrôle Budgétaire et | LFI 2026 | 3 721 696 | 0 | 0 | 0 | 3 721 696 | 0 |
-| + Comptable Ministériel défense - | PLF 2027 | 4 266 994 | 0 | 0 | 0 | 4 266 994 | 0 |
-| + Agence Comptable des Services |  |  |  |  |  |  |  |
-| + Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des | LFI 2026 | 3 876 299 | 0 | 0 | 0 | 3 876 299 | 0 |
-| + Installations, moyens et activités de la | PLF 2027 | 3 992 667 | 0 | 0 | 0 | 3 992 667 | 0 |
-| + Défense |  |  |  |  |  |  |  |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2026 | 3 721 696 | 0 | 0 | 0 | 3 721 696 | 0 |
+| + | PLF 2027 | 4 266 994 | 0 | 0 | 0 | 4 266 994 | 0 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2026 | 3 876 299 | 0 | 0 | 0 | 3 876 299 | 0 |
+| + | PLF 2027 | 3 992 667 | 0 | 0 | 0 | 3 992 667 | 0 |
 | › 67.08 – Agence ministérielle de l'intelligence artificielle de Défense | LFI 2026 | 26 048 633 | 0 | 0 | 0 | 26 048 633 | 0 |
 | + | PLF 2027 | 20 595 214 | 0 | 0 | 0 | 20 595 214 | 0 |
 | › 67.09 – Direction de l’expertise nucléaire de défense et de sécurité | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -8535,62 +8503,58 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 23 384 630 | 0 | 0 | 0 | 23 384 630 | 0 |
 | › 52.02 – DGRIS / Diplomatie de défense | LFI 2026 | 69 695 955 | 0 | 0 | 0 | 69 695 955 | 0 |
 | + | PLF 2027 | 90 936 628 | 0 | 0 | 0 | 90 936 628 | 0 |
-| 53 – Préparation et conduite des opérations d'armement - Personnel | LFI 2026 | 2 547 358 112 | 0 | 0 | 0 | 2 547 358 112 | 0 |
-| + travaillant pour le programme "Équipement des forces " | PLF 2027 | 2 478 665 841 | 0 | 0 | 0 | 2 478 665 841 | 0 |
+| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces " | LFI 2026 | 2 547 358 112 | 0 | 0 | 0 | 2 547 358 112 | 0 |
+| + | PLF 2027 | 2 478 665 841 | 0 | 0 | 0 | 2 478 665 841 | 0 |
 | › 53.01 – Soutien aux opérations d'armement | LFI 2026 | 2 547 358 112 | 0 | 0 | 0 | 2 547 358 112 | 0 |
 | + | PLF 2027 | 2 478 665 841 | 0 | 0 | 0 | 2 478 665 841 | 0 |
-| › 54 – Planification des moyens et conduite des opérations - Personnel travaillant | LFI 2026 | 1 027 158 207 | 0 | 0 | 0 | 1 027 158 207 | 0 |
+| › 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 1 027 158 207 | 0 | 0 | 0 | 1 027 158 207 | 0 |
 | + | PLF 2027 | 1 051 086 480 | 0 | 0 | 0 | 1 051 086 480 | 0 |
-| + pour le programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |
 | › 54.01 – Commandement des armées | LFI 2026 | 199 292 694 | 0 | 0 | 0 | 199 292 694 | 0 |
 | + | PLF 2027 | 184 530 885 | 0 | 0 | 0 | 184 530 885 | 0 |
 | › 54.02 – Organismes interarmées à vocation opérationnelle | LFI 2026 | 255 959 087 | 0 | 0 | 0 | 255 959 087 | 0 |
 | + | PLF 2027 | 247 859 190 | 0 | 0 | 0 | 247 859 190 | 0 |
 | › 54.03 – Commandement de la cyberdéfense | LFI 2026 | 86 057 962 | 0 | 0 | 0 | 86 057 962 | 0 |
 | + | PLF 2027 | 95 231 395 | 0 | 0 | 0 | 95 231 395 | 0 |
-| › 54.04 – EMA/Organismes interarmées | LFI 2026 | 135 680 837 | 0 | 0 | 0 | 135 680 837 | 0 |
-| + /SC Appui-environnement | PLF 2027 | 140 163 236 | 0 | 0 | 0 | 140 163 236 | 0 |
+| › 54.04 – EMA/Organismes interarmées /SC Appui-environnement | LFI 2026 | 135 680 837 | 0 | 0 | 0 | 135 680 837 | 0 |
+| + | PLF 2027 | 140 163 236 | 0 | 0 | 0 | 140 163 236 | 0 |
 | › 54.05 – EMA / Relations internationales militaires / PPE | LFI 2026 | 170 896 648 | 0 | 0 | 0 | 170 896 648 | 0 |
 | + | PLF 2027 | 182 333 520 | 0 | 0 | 0 | 182 333 520 | 0 |
 | › 54.06 – Renseignement d'intérêt militaire | LFI 2026 | 179 270 979 | 0 | 0 | 0 | 179 270 979 | 0 |
 | + | PLF 2027 | 200 968 254 | 0 | 0 | 0 | 200 968 254 | 0 |
-| › 55 – Préparation des forces terrestres - | LFI 2026 | 8 222 359 732 | 0 | 0 | 0 | 8 222 359 732 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2027 | 8 345 801 201 | 0 | 0 | 0 | 8 345 801 201 | 920 000 |
+| › 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 8 222 359 732 | 0 | 0 | 0 | 8 222 359 732 | 0 |
+| + | PLF 2027 | 8 345 801 201 | 0 | 0 | 0 | 8 345 801 201 | 920 000 |
 | › 55.01 – Ressources humaines des forces terrestres | LFI 2026 | 8 222 359 732 | 0 | 0 | 0 | 8 222 359 732 | 0 |
 | + | PLF 2027 | 8 345 801 201 | 0 | 0 | 0 | 8 345 801 201 | 920 000 |
-| › 56 – Préparation des forces navales - | LFI 2026 | 2 949 684 395 | 0 | 0 | 0 | 2 949 684 395 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2027 | 3 014 194 828 | 0 | 0 | 0 | 3 014 194 828 | 0 |
+| › 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 949 684 395 | 0 | 0 | 0 | 2 949 684 395 | 0 |
+| + | PLF 2027 | 3 014 194 828 | 0 | 0 | 0 | 3 014 194 828 | 0 |
 | › 56.01 – Ressources humaines des forces navales | LFI 2026 | 2 949 684 395 | 0 | 0 | 0 | 2 949 684 395 | 0 |
 | + | PLF 2027 | 3 014 194 828 | 0 | 0 | 0 | 3 014 194 828 | 0 |
-| › 57 – Préparation des forces aériennes- | LFI 2026 | 2 940 023 517 | 0 | 0 | 0 | 2 940 023 517 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2027 | 2 908 891 356 | 0 | 0 | 0 | 2 908 891 356 | 0 |
+| › 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 940 023 517 | 0 | 0 | 0 | 2 940 023 517 | 0 |
+| + | PLF 2027 | 2 908 891 356 | 0 | 0 | 0 | 2 908 891 356 | 0 |
 | › 57.01 – Ressources humaines des forces aériennes | LFI 2026 | 2 940 023 517 | 0 | 0 | 0 | 2 940 023 517 | 0 |
 | + | PLF 2027 | 2 908 891 356 | 0 | 0 | 0 | 2 908 891 356 | 0 |
-| › 58 – Logistique et soutien interarmées - | LFI 2026 | 2 886 650 110 | 0 | 0 | 0 | 2 886 650 110 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2027 | 2 983 675 569 | 0 | 0 | 0 | 2 983 675 569 | 260 207 544 |
+| › 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 2 886 650 110 | 0 | 0 | 0 | 2 886 650 110 | 0 |
+| + | PLF 2027 | 2 983 675 569 | 0 | 0 | 0 | 2 983 675 569 | 260 207 544 |
 | › 58.01 – Fonction pétrolière et énergies alternatives | LFI 2026 | 147 044 222 | 0 | 0 | 0 | 147 044 222 | 0 |
 | + | PLF 2027 | 168 637 502 | 0 | 0 | 0 | 168 637 502 | 0 |
-| › 58.02 – Logistique et soutien interarmées | LFI 2026 | 98 110 266 | 0 | 0 | 0 | 98 110 266 | 0 |
-| + / CICoS | PLF 2027 | 66 032 913 | 0 | 0 | 0 | 66 032 913 | 0 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | LFI 2026 | 98 110 266 | 0 | 0 | 0 | 98 110 266 | 0 |
+| + | PLF 2027 | 66 032 913 | 0 | 0 | 0 | 66 032 913 | 0 |
 | › 58.04 – Service interarmées des munitions | LFI 2026 | 99 422 065 | 0 | 0 | 0 | 99 422 065 | 0 |
 | + | PLF 2027 | 108 271 051 | 0 | 0 | 0 | 108 271 051 | 0 |
 | › 58.05 – Service du commissariat des armées | LFI 2026 | 1 504 861 016 | 0 | 0 | 0 | 1 504 861 016 | 0 |
 | + | PLF 2027 | 1 487 941 427 | 0 | 0 | 0 | 1 487 941 427 | 0 |
 | › 58.06 – Fonction santé | LFI 2026 | 1 037 212 541 | 0 | 0 | 0 | 1 037 212 541 | 0 |
 | + | PLF 2027 | 1 152 792 676 | 0 | 0 | 0 | 1 152 792 676 | 260 207 544 |
-| › 59 – Surcoûts liés aux engagements opérationnels - Personnel travaillant | LFI 2026 | 300 000 000 | 0 | 0 | 0 | 300 000 000 | 0 |
+| › 59 – Surcoûts liés aux engagements opérationnels - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2026 | 300 000 000 | 0 | 0 | 0 | 300 000 000 | 0 |
 | + | PLF 2027 | 300 000 000 | 0 | 0 | 0 | 300 000 000 | 0 |
-| + pour le programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |
 | › 59.01 – Surcoûts liés aux opérations extérieures | LFI 2026 | 240 000 000 | 0 | 0 | 0 | 240 000 000 | 0 |
 | + | PLF 2027 | 140 000 000 | 0 | 0 | 0 | 140 000 000 | 0 |
 | › 59.02 – Surcoûts liés aux opérations intérieures | LFI 2026 | 60 000 000 | 0 | 0 | 0 | 60 000 000 | 0 |
 | + | PLF 2027 | 60 000 000 | 0 | 0 | 0 | 60 000 000 | 0 |
-| › 59.03 – Surcoûts liés aux missions de réassurance de l'OTAN sur le Flanc- | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| › 59.03 – Surcoûts liés aux missions de réassurance de l'OTAN sur le Flanc-Est | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 100 000 000 | 0 | 0 | 0 | 100 000 000 | 0 |
-| + Est |  |  |  |  |  |  |  |
-| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique | LFI 2026 | 507 498 362 | 0 | 0 | 0 | 507 498 362 | 0 |
+| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | LFI 2026 | 507 498 362 | 0 | 0 | 0 | 507 498 362 | 0 |
 | + | PLF 2027 | 626 122 306 | 0 | 0 | 0 | 626 122 306 | 0 |
-| + immobilière" |  |  |  |  |  |  |  |
 | 61 – Action sociale, chômage et pensions | LFI 2026 | 316 198 138 | 0 | 0 | 0 | 316 198 138 | 0 |
 | + | PLF 2027 | 294 478 077 | 0 | 0 | 0 | 294 478 077 | 0 |
 | › 61.01 – Actions sociales et autres politiques des ressources humaines | LFI 2026 | 168 107 979 | 0 | 0 | 0 | 168 107 979 | 0 |
@@ -8599,9 +8563,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 120 486 097 | 0 | 0 | 0 | 120 486 097 | 0 |
 | › 61.03 – Reconversion des personnels civils - Chômage | LFI 2026 | 12 003 537 | 0 | 0 | 0 | 12 003 537 | 0 |
 | + | PLF 2027 | 12 068 093 | 0 | 0 | 0 | 12 068 093 | 0 |
-| 62 – Politique culturelle et éducative - gestion et communication des archives | LFI 2026 | 39 387 591 | 0 | 0 | 0 | 39 387 591 | 0 |
+| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2026 | 39 387 591 | 0 | 0 | 0 | 39 387 591 | 0 |
 | + | PLF 2027 | 48 567 265 | 0 | 0 | 0 | 48 567 265 | 0 |
-| + historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | LFI 2026 | 38 454 950 | 0 | 0 | 0 | 38 454 950 | 0 |
 | + | PLF 2027 | 31 900 936 | 0 | 0 | 0 | 31 900 936 | 0 |
 | › 63.01 – Restructurations Personnels civils | LFI 2026 | 11 920 319 | 0 | 0 | 0 | 11 920 319 | 0 |
@@ -8617,40 +8580,33 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 67 881 003 | 0 | 0 | 0 | 67 881 003 | 0 |
 | › 64.08 – Personnel de Défense Mobilité | LFI 2026 | 49 681 567 | 0 | 0 | 0 | 49 681 567 | 0 |
 | + | PLF 2027 | 50 166 676 | 0 | 0 | 0 | 50 166 676 | 0 |
-| 65 – Journée défense et citoyenneté - | LFI 2026 | 114 532 602 | 0 | 0 | 0 | 114 532 602 | 0 |
-| + Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | PLF 2027 | 127 928 476 | 0 | 0 | 0 | 127 928 476 | 0 |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2026 | 114 532 602 | 0 | 0 | 0 | 114 532 602 | 0 |
+| + | PLF 2027 | 127 928 476 | 0 | 0 | 0 | 127 928 476 | 0 |
 | 66 – Rayonnement et contribution extérieure | LFI 2026 | 37 755 406 | 0 | 0 | 0 | 37 755 406 | 0 |
 | + | PLF 2027 | 48 442 521 | 0 | 0 | 0 | 48 442 521 | 0 |
-| › 66.02 – Pilotage, soutien et communication - effectifs sortants non | LFI 2026 | 12 590 941 | 0 | 0 | 0 | 12 590 941 | 0 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2026 | 12 590 941 | 0 | 0 | 0 | 12 590 941 | 0 |
 | + | PLF 2027 | 22 329 096 | 0 | 0 | 0 | 22 329 096 | 0 |
-| + remboursés sous PMEA Mindef |  |  |  |  |  |  |  |
-| › 66.05 – Pilotage, soutien et communication - Elèves des classes | LFI 2026 | 1 296 948 | 0 | 0 | 0 | 1 296 948 | 0 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2026 | 1 296 948 | 0 | 0 | 0 | 1 296 948 | 0 |
 | + | PLF 2027 | 1 454 836 | 0 | 0 | 0 | 1 454 836 | 0 |
-| + préparatoires des lycées de la défense |  |  |  |  |  |  |  |
-| › 66.06 – Pilotage, soutien et communication - Secrétariat général | LFI 2026 | 23 867 517 | 0 | 0 | 0 | 23 867 517 | 0 |
+| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2026 | 23 867 517 | 0 | 0 | 0 | 23 867 517 | 0 |
 | + | PLF 2027 | 24 658 589 | 0 | 0 | 0 | 24 658 589 | 0 |
-| + de la défense et de la sécurité nationale |  |  |  |  |  |  |  |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets | LFI 2026 | 647 415 809 | 0 | 0 | 0 | 647 415 809 | 0 |
 | + | PLF 2027 | 612 969 511 | 0 | 0 | 0 | 612 969 511 | 0 |
 | et des organismes rattachés / RH |  |  |  |  |  |  |  |
-| › 67.01 – Cabinet du Ministre des armées - | LFI 2026 | 29 065 223 | 0 | 0 | 0 | 29 065 223 | 0 |
-| + Cabinet du ministre délégué auprès du | PLF 2027 | 38 701 222 | 0 | 0 | 0 | 38 701 222 | 0 |
-| + Ministre des armées - sous-direction des cabinets |  |  |  |  |  |  |  |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2026 | 29 065 223 | 0 | 0 | 0 | 29 065 223 | 0 |
+| + | PLF 2027 | 38 701 222 | 0 | 0 | 0 | 38 701 222 | 0 |
 | › 67.02 – Contrôle général des armées | LFI 2026 | 22 365 822 | 0 | 0 | 0 | 22 365 822 | 0 |
 | + | PLF 2027 | 27 785 385 | 0 | 0 | 0 | 27 785 385 | 0 |
-| › 67.03 – Commissariat au Numérique de | LFI 2026 | 545 046 764 | 0 | 0 | 0 | 545 046 764 | 0 |
-| + Défense | PLF 2027 | 500 299 254 | 0 | 0 | 0 | 500 299 254 | 0 |
-| › 67.04 – Délégation à l'Information et la | LFI 2026 | 11 592 487 | 0 | 0 | 0 | 11 592 487 | 0 |
-| + Communication de la Défense | PLF 2027 | 10 608 659 | 0 | 0 | 0 | 10 608 659 | 0 |
+| › 67.03 – Commissariat au Numérique de Défense | LFI 2026 | 545 046 764 | 0 | 0 | 0 | 545 046 764 | 0 |
+| + | PLF 2027 | 500 299 254 | 0 | 0 | 0 | 500 299 254 | 0 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | LFI 2026 | 11 592 487 | 0 | 0 | 0 | 11 592 487 | 0 |
+| + | PLF 2027 | 10 608 659 | 0 | 0 | 0 | 10 608 659 | 0 |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2026 | 5 698 885 | 0 | 0 | 0 | 5 698 885 | 0 |
 | + | PLF 2027 | 6 392 929 | 0 | 0 | 0 | 6 392 929 | 0 |
-| › 67.06 – Contrôle Budgétaire et | LFI 2026 | 3 721 696 | 0 | 0 | 0 | 3 721 696 | 0 |
-| + Comptable Ministériel défense - | PLF 2027 | 4 266 994 | 0 | 0 | 0 | 4 266 994 | 0 |
-| + Agence Comptable des Services |  |  |  |  |  |  |  |
-| + Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des | LFI 2026 | 3 876 299 | 0 | 0 | 0 | 3 876 299 | 0 |
-| + Installations, moyens et activités de la | PLF 2027 | 3 992 667 | 0 | 0 | 0 | 3 992 667 | 0 |
-| + Défense |  |  |  |  |  |  |  |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2026 | 3 721 696 | 0 | 0 | 0 | 3 721 696 | 0 |
+| + | PLF 2027 | 4 266 994 | 0 | 0 | 0 | 4 266 994 | 0 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2026 | 3 876 299 | 0 | 0 | 0 | 3 876 299 | 0 |
+| + | PLF 2027 | 3 992 667 | 0 | 0 | 0 | 3 992 667 | 0 |
 | › 67.08 – Agence ministérielle de l'intelligence artificielle de Défense | LFI 2026 | 26 048 633 | 0 | 0 | 0 | 26 048 633 | 0 |
 | + | PLF 2027 | 20 595 214 | 0 | 0 | 0 | 20 595 214 | 0 |
 | › 67.09 – Direction de l’expertise nucléaire de défense et de sécurité | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -12240,31 +12196,30 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 – Dissuasion | LFI 2026 | 1 131 644 535 | 6 739 827 568 | 160 683 104 | 8 032 155 207 | 2 000 000 |
 | + | PLF 2027 | 868 730 908 | 5 095 246 939 | 121 499 547 | 6 085 477 394 | 0 |
-| › 06.14 – Assurer la crédibilité technique de la dissuasion | LFI 2026 | 0 | 173 680 576 | 3 544 502 | 177 225 078 | 0 |
-| + M51 | PLF 2027 | 0 | 167 282 622 | 3 413 931 | 170 696 553 | 0 |
-| › 06.15 – Assurer la crédibilité technique de la dissuasion | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
-| + SNLE NG : adaptation M51 | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
+| › 06.14 – Assurer la crédibilité technique de la dissuasion M51 | LFI 2026 | 0 | 173 680 576 | 3 544 502 | 177 225 078 | 0 |
+| + | PLF 2027 | 0 | 167 282 622 | 3 413 931 | 170 696 553 | 0 |
+| › 06.15 – Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation M51 | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | › 06.17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2026 | 120 000 000 | 2 910 900 825 | 61 855 119 | 3 092 755 944 | 0 |
 | + | PLF 2027 | 56 780 000 | 1 435 773 472 | 30 460 275 | 1 523 013 747 | 0 |
-| › 06.18 – Assurer la crédibilité technique de la dissuasion | LFI 2026 | 0 | 752 286 368 | 15 352 783 | 767 639 151 | 0 |
-| + Simulation | PLF 2027 | 0 | 754 509 993 | 15 398 163 | 769 908 156 | 0 |
-| › 06.19 – Assurer la crédibilité technique de la dissuasion - | LFI 2026 | 148 677 157 | 1 502 797 755 | 33 744 386 | 1 685 219 298 | 2 000 000 |
-| + Autres opérations | PLF 2027 | 123 942 342 | 1 625 006 037 | 35 478 538 | 1 784 426 917 | 0 |
-| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion | LFI 2026 | 759 324 982 | 844 365 092 | 32 728 368 | 1 636 418 442 | 0 |
-| + - soutien et mise en œuvre des forces - toutes opérations | PLF 2027 | 622 722 209 | 755 117 856 | 28 119 185 | 1 405 959 250 | 0 |
+| › 06.18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2026 | 0 | 752 286 368 | 15 352 783 | 767 639 151 | 0 |
+| + | PLF 2027 | 0 | 754 509 993 | 15 398 163 | 769 908 156 | 0 |
+| › 06.19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2026 | 148 677 157 | 1 502 797 755 | 33 744 386 | 1 685 219 298 | 2 000 000 |
+| + | PLF 2027 | 123 942 342 | 1 625 006 037 | 35 478 538 | 1 784 426 917 | 0 |
+| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en œuvre des forces - toutes opérations | LFI 2026 | 759 324 982 | 844 365 092 | 32 728 368 | 1 636 418 442 | 0 |
+| + | PLF 2027 | 622 722 209 | 755 117 856 | 28 119 185 | 1 405 959 250 | 0 |
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2026 | 100 525 729 | 467 283 619 | 11 587 946 | 579 397 294 | 0 |
 | + | PLF 2027 | 61 786 357 | 258 156 959 | 6 529 455 | 326 472 771 | 0 |
-| › 06.24 – Assurer la crédibilité technique de la dissuasion – | LFI 2026 | 3 116 667 | 88 513 333 | 1 870 000 | 93 500 000 | 0 |
-| + SNLE 3G | PLF 2027 | 3 500 000 | 99 400 000 | 2 100 000 | 105 000 000 | 0 |
+| › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2026 | 3 116 667 | 88 513 333 | 1 870 000 | 93 500 000 | 0 |
+| + | PLF 2027 | 3 500 000 | 99 400 000 | 2 100 000 | 105 000 000 | 0 |
 | 07 – Commandement et maîtrise de l'information | LFI 2026 | 884 383 964 | 12 457 698 846 | 395 632 | 13 342 478 442 | 50 499 635 |
 | + | PLF 2027 | 297 123 932 | 2 649 478 250 | 418 967 | 2 947 021 149 | 0 |
 | 07.22 – Commander et conduire - Hébergement-Cloud | LFI 2026 | 0 | 100 000 000 | 0 | 100 000 000 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes | LFI 2026 | 0 | 394 415 734 | 0 | 394 415 734 | 0 |
+| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2026 | 0 | 394 415 734 | 0 | 394 415 734 | 0 |
 | + | PLF 2027 | 0 | 14 069 754 | 0 | 14 069 754 | 0 |
-| + (SCCOA) |  |  |  |  |  |  |
-| 07.25 – Commander et conduire - Système d'information | LFI 2026 | 0 | 87 236 800 | 0 | 87 236 800 | 0 |
-| + TERRE | PLF 2027 | 0 | 18 110 000 | 0 | 18 110 000 | 0 |
+| 07.25 – Commander et conduire - Système d'information TERRE | LFI 2026 | 0 | 87 236 800 | 0 | 87 236 800 | 0 |
+| + | PLF 2027 | 0 | 18 110 000 | 0 | 18 110 000 | 0 |
 | 07.27 – Commander et conduire - Géographie numérique | LFI 2026 | 0 | 125 510 000 | 0 | 125 510 000 | 0 |
 | + | PLF 2027 | 0 | 36 975 341 | 0 | 36 975 341 | 0 |
 | 07.28 – Commander et conduire - Autres opérations | LFI 2026 | 142 378 315 | 445 523 636 | 395 632 | 588 297 583 | 0 |
@@ -12289,26 +12244,26 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 3 200 000 | 156 800 000 | 0 | 160 000 000 | 0 |
 | 07.50 – Communiquer - Transmission | LFI 2026 | 0 | 395 360 000 | 0 | 395 360 000 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
-| + ALSR | PLF 2027 | 0 | 7 260 000 | 0 | 7 260 000 | 0 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 11 000 000 | 0 | 11 000 000 | 0 |
-| + CUGE | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 105 487 224 | 303 096 856 | 0 | 408 584 080 | 0 |
-| + Drones aériens | PLF 2027 | 36 703 942 | 91 258 764 | 0 | 127 962 706 | 0 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 1 267 661 | 0 | 1 267 661 | 0 |
-| + Hawkeye | PLF 2027 | 0 | 374 000 | 0 | 374 000 | 0 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 1 181 758 750 | 0 | 1 181 758 750 | 42 435 |
-| + ROEM | PLF 2027 | 0 | 123 969 481 | 0 | 123 969 481 | 0 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 1 668 000 000 | 0 | 1 668 000 000 | 0 |
-| + SDCA | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
+| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 7 260 000 | 0 | 7 260 000 | 0 |
+| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | LFI 2026 | 0 | 11 000 000 | 0 | 11 000 000 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
+| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | LFI 2026 | 105 487 224 | 303 096 856 | 0 | 408 584 080 | 0 |
+| + | PLF 2027 | 36 703 942 | 91 258 764 | 0 | 127 962 706 | 0 |
+| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | LFI 2026 | 0 | 1 267 661 | 0 | 1 267 661 | 0 |
+| + | PLF 2027 | 0 | 374 000 | 0 | 374 000 | 0 |
+| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | LFI 2026 | 0 | 1 181 758 750 | 0 | 1 181 758 750 | 42 435 |
+| + | PLF 2027 | 0 | 123 969 481 | 0 | 123 969 481 | 0 |
+| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | LFI 2026 | 0 | 1 668 000 000 | 0 | 1 668 000 000 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | 07.68 – Renseigner, surveiller, acquérir - Autres opérations | LFI 2026 | 0 | 70 570 000 | 0 | 70 570 000 | 38 607 200 |
 | + | PLF 2027 | 0 | 142 298 501 | 0 | 142 298 501 | 0 |
 | 07.69 – Communiquer - réseaux de théâtre | LFI 2026 | 6 000 000 | 194 000 000 | 0 | 200 000 000 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | 08 – Projection - mobilité - soutien | LFI 2026 | 157 732 594 | 720 116 777 | 7 614 022 | 885 463 393 | 0 |
 | + | PLF 2027 | 165 948 590 | 2 306 512 508 | 7 521 053 | 2 479 982 151 | 0 |
-| 08.42 – Projeter les forces - Avion de transport futur | LFI 2026 | 14 500 000 | 236 909 600 | 4 110 400 | 255 520 000 | 0 |
-| + (A400M) | PLF 2027 | 11 600 000 | 206 907 000 | 3 643 000 | 222 150 000 | 0 |
+| 08.42 – Projeter les forces - Avion de transport futur (A400M) | LFI 2026 | 14 500 000 | 236 909 600 | 4 110 400 | 255 520 000 | 0 |
+| + | PLF 2027 | 11 600 000 | 206 907 000 | 3 643 000 | 222 150 000 | 0 |
 | 08.43 – Projeter les forces - Autres opérations | LFI 2026 | 20 526 200 | 14 156 000 | 707 800 | 35 390 000 | 0 |
 | + | PLF 2027 | 28 726 800 | 29 544 000 | 1 189 200 | 59 460 000 | 0 |
 | 08.44 – Assurer la mobilité - VLTP | LFI 2026 | 0 | 4 332 627 | 0 | 4 332 627 | 0 |
@@ -12333,8 +12288,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | 09 – Engagement et combat | LFI 2026 | 1 794 541 875 | 16 257 295 630 | 46 643 400 | 18 098 480 905 | 0 |
 | + | PLF 2027 | 630 749 452 | 25 760 211 220 | 121 861 165 | 26 512 821 837 | 0 |
-| 09.56 – Frapper à distance - Missile de croisière naval | LFI 2026 | 205 000 000 | 285 000 000 | 10 000 000 | 500 000 000 | 0 |
-| + (MDCN) | PLF 2027 | 41 000 | 57 000 | 2 000 | 100 000 | 0 |
+| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | LFI 2026 | 205 000 000 | 285 000 000 | 10 000 000 | 500 000 000 | 0 |
+| + | PLF 2027 | 41 000 | 57 000 | 2 000 | 100 000 | 0 |
 | 09.59 – Frapper à distance - RAFALE | LFI 2026 | 0 | 3 584 720 000 | 0 | 3 584 720 000 | 0 |
 | + | PLF 2027 | 0 | 4 412 761 907 | 0 | 4 412 761 907 | 0 |
 | 09.61 – Frapper à distance - Autres opérations | LFI 2026 | 1 060 805 161 | 2 666 564 646 | 13 001 221 | 3 740 371 028 | 0 |
@@ -12347,12 +12302,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2026 | 25 023 700 | 750 500 | 15 800 | 25 790 000 | 0 |
 | + | PLF 2027 | 13 260 | 419 900 | 8 840 | 442 000 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
-| + (FTL) | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
+| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | 09.71 – Opérer en milieu hostile - Evolution Exocet | LFI 2026 | 208 890 000 | 505 530 000 | 14 580 000 | 729 000 000 | 0 |
 | + | PLF 2027 | 190 000 000 | 3 534 000 000 | 76 000 000 | 3 800 000 000 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
-| + (FREMM) | PLF 2027 | 0 | 14 300 000 | 0 | 14 300 000 | 0 |
+| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 14 300 000 | 0 | 14 300 000 | 0 |
 | 09.74 – Opérer en milieu hostile - SNA Barracuda | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 41 200 000 | 0 | 41 200 000 | 0 |
 | 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | LFI 2026 | 141 552 714 | 656 828 069 | 5 468 179 | 803 848 962 | 0 |
@@ -12371,8 +12326,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 1 922 700 000 | 0 | 1 922 700 000 | 0 |
 | 09.86 – Opérer en milieu hostile - ATL2 | LFI 2026 | 0 | 3 015 200 915 | 0 | 3 015 200 915 | 0 |
 | + | PLF 2027 | 0 | 1 577 300 000 | 0 | 1 577 300 000 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée | LFI 2026 | 26 382 300 | 519 647 700 | 2 200 000 | 548 230 000 | 0 |
-| + MMP | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
+| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | LFI 2026 | 26 382 300 | 519 647 700 | 2 200 000 | 548 230 000 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | 10 – Protection et sauvegarde | LFI 2026 | 1 541 050 173 | 4 707 516 232 | 98 596 661 | 6 347 163 066 | 0 |
@@ -12387,8 +12342,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 200 000 | 0 | 200 000 | 0 |
 | › 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2026 | 0 | 663 120 000 | 0 | 663 120 000 | 0 |
 | + | PLF 2027 | 0 | 51 000 000 | 0 | 51 000 000 | 0 |
-| › 10.82 – Assurer la protection des forces et des sites - | LFI 2026 | 426 400 000 | 592 800 000 | 20 800 000 | 1 040 000 000 | 0 |
-| + Famille de systèmes sol-air futurs (FSAF) | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2026 | 426 400 000 | 592 800 000 | 20 800 000 | 1 040 000 000 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2026 | 391 900 173 | 1 396 862 232 | 33 370 661 | 1 822 133 066 | 0 |
 | + | PLF 2027 | 214 433 363 | 44 000 176 | 2 282 316 | 260 715 855 | 0 |
 | › 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | LFI 2026 | 0 | 40 370 000 | 0 | 40 370 000 | 0 |
@@ -12427,31 +12382,30 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 – Dissuasion | LFI 2026 | 792 090 736 | 5 201 299 462 | 122 131 354 | 6 115 521 552 | 2 000 000 |
 | + | PLF 2027 | 809 163 840 | 5 720 456 012 | 133 183 255 | 6 662 803 107 | 0 |
-| › 06.14 – Assurer la crédibilité technique de la dissuasion | LFI 2026 | 64 694 649 | 740 176 566 | 16 425 942 | 821 297 157 | 0 |
-| + M51 | PLF 2027 | 65 826 631 | 740 094 936 | 16 447 379 | 822 368 946 | 0 |
-| › 06.15 – Assurer la crédibilité technique de la dissuasion | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
-| + SNLE NG : adaptation M51 | PLF 2027 | 0 | 7 509 700 | 153 259 | 7 662 959 | 0 |
+| › 06.14 – Assurer la crédibilité technique de la dissuasion M51 | LFI 2026 | 64 694 649 | 740 176 566 | 16 425 942 | 821 297 157 | 0 |
+| + | PLF 2027 | 65 826 631 | 740 094 936 | 16 447 379 | 822 368 946 | 0 |
+| › 06.15 – Assurer la crédibilité technique de la dissuasion SNLE NG : adaptation M51 | LFI 2026 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 7 509 700 | 153 259 | 7 662 959 | 0 |
 | › 06.17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2026 | 5 833 906 | 225 802 082 | 4 727 265 | 236 363 253 | 0 |
 | + | PLF 2027 | 7 870 114 | 279 450 606 | 5 863 688 | 293 184 408 | 0 |
-| › 06.18 – Assurer la crédibilité technique de la dissuasion | LFI 2026 | 0 | 722 357 129 | 14 741 982 | 737 099 111 | 0 |
-| + Simulation | PLF 2027 | 0 | 735 282 798 | 15 005 771 | 750 288 569 | 0 |
-| › 06.19 – Assurer la crédibilité technique de la dissuasion - | LFI 2026 | 136 313 019 | 1 807 505 991 | 39 487 048 | 1 983 306 058 | 2 000 000 |
-| + Autres opérations | PLF 2027 | 127 119 902 | 2 009 753 920 | 43 535 378 | 2 180 409 200 | 0 |
-| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion | LFI 2026 | 471 599 098 | 563 950 389 | 21 133 662 | 1 056 683 149 | 0 |
-| + - soutien et mise en œuvre des forces - toutes opérations | PLF 2027 | 497 480 701 | 621 138 776 | 22 828 969 | 1 141 448 446 | 0 |
+| › 06.18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2026 | 0 | 722 357 129 | 14 741 982 | 737 099 111 | 0 |
+| + | PLF 2027 | 0 | 735 282 798 | 15 005 771 | 750 288 569 | 0 |
+| › 06.19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2026 | 136 313 019 | 1 807 505 991 | 39 487 048 | 1 983 306 058 | 2 000 000 |
+| + | PLF 2027 | 127 119 902 | 2 009 753 920 | 43 535 378 | 2 180 409 200 | 0 |
+| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en œuvre des forces - toutes opérations | LFI 2026 | 471 599 098 | 563 950 389 | 21 133 662 | 1 056 683 149 | 0 |
+| + | PLF 2027 | 497 480 701 | 621 138 776 | 22 828 969 | 1 141 448 446 | 0 |
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2026 | 86 625 388 | 374 006 545 | 9 400 650 | 470 032 583 | 0 |
 | + | PLF 2027 | 74 349 969 | 290 156 034 | 7 438 897 | 371 944 900 | 0 |
-| › 06.24 – Assurer la crédibilité technique de la dissuasion – | LFI 2026 | 27 024 676 | 767 500 760 | 16 214 805 | 810 740 241 | 0 |
-| + SNLE 3G | PLF 2027 | 36 516 523 | 1 037 069 242 | 21 909 914 | 1 095 495 679 | 0 |
+| › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2026 | 27 024 676 | 767 500 760 | 16 214 805 | 810 740 241 | 0 |
+| + | PLF 2027 | 36 516 523 | 1 037 069 242 | 21 909 914 | 1 095 495 679 | 0 |
 | 07 – Commandement et maîtrise de l'information | LFI 2026 | 459 536 266 | 3 705 987 007 | 522 859 | 4 166 046 132 | 50 499 635 |
 | + | PLF 2027 | 414 525 916 | 4 308 673 358 | 329 873 | 4 723 529 147 | 0 |
 | › 07.22 – Commander et conduire - Hébergement-Cloud | LFI 2026 | 0 | 10 356 890 | 0 | 10 356 890 | 0 |
 | + | PLF 2027 | 0 | 57 064 722 | 0 | 57 064 722 | 0 |
-| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes | LFI 2026 | 0 | 331 162 383 | 0 | 331 162 383 | 0 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2026 | 0 | 331 162 383 | 0 | 331 162 383 | 0 |
 | + | PLF 2027 | 0 | 463 904 980 | 0 | 463 904 980 | 0 |
-| + (SCCOA) |  |  |  |  |  |  |
-| › 07.25 – Commander et conduire - Système d'information | LFI 2026 | 0 | 43 716 480 | 0 | 43 716 480 | 0 |
-| + TERRE | PLF 2027 | 0 | 58 755 202 | 0 | 58 755 202 | 0 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | LFI 2026 | 0 | 43 716 480 | 0 | 43 716 480 | 0 |
+| + | PLF 2027 | 0 | 58 755 202 | 0 | 58 755 202 | 0 |
 | › 07.27 – Commander et conduire - Géographie numérique | LFI 2026 | 0 | 85 903 566 | 0 | 85 903 566 | 0 |
 | + | PLF 2027 | 0 | 91 343 913 | 0 | 91 343 913 | 0 |
 | › 07.28 – Commander et conduire - Autres opérations | LFI 2026 | 54 875 143 | 162 778 375 | 522 859 | 218 176 377 | 0 |
@@ -12476,26 +12430,26 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 1 771 104 | 86 784 088 | 0 | 88 555 192 | 0 |
 | › 07.50 – Communiquer - Transmission | LFI 2026 | 0 | 31 303 656 | 0 | 31 303 656 | 0 |
 | + | PLF 2027 | 0 | 57 609 734 | 0 | 57 609 734 | 0 |
-| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 38 633 154 | 0 | 38 633 154 | 0 |
-| + ALSR | PLF 2027 | 0 | 33 449 383 | 0 | 33 449 383 | 0 |
-| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 94 902 337 | 0 | 94 902 337 | 0 |
-| + CUGE | PLF 2027 | 0 | 73 944 401 | 0 | 73 944 401 | 0 |
-| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 13 497 483 | 324 763 827 | 0 | 338 261 310 | 0 |
-| + Drones aériens | PLF 2027 | 20 613 850 | 363 735 118 | 0 | 384 348 968 | 0 |
-| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 31 468 336 | 179 524 692 | 0 | 210 993 028 | 0 |
-| + Hawkeye | PLF 2027 | 46 352 431 | 271 793 621 | 0 | 318 146 052 | 0 |
-| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 203 603 170 | 0 | 203 603 170 | 42 435 |
-| + ROEM | PLF 2027 | 0 | 187 611 373 | 0 | 187 611 373 | 0 |
-| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2026 | 0 | 277 377 260 | 0 | 277 377 260 | 0 |
-| + SDCA | PLF 2027 | 0 | 269 540 613 | 0 | 269 540 613 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2026 | 0 | 38 633 154 | 0 | 38 633 154 | 0 |
+| + | PLF 2027 | 0 | 33 449 383 | 0 | 33 449 383 | 0 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | LFI 2026 | 0 | 94 902 337 | 0 | 94 902 337 | 0 |
+| + | PLF 2027 | 0 | 73 944 401 | 0 | 73 944 401 | 0 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | LFI 2026 | 13 497 483 | 324 763 827 | 0 | 338 261 310 | 0 |
+| + | PLF 2027 | 20 613 850 | 363 735 118 | 0 | 384 348 968 | 0 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | LFI 2026 | 31 468 336 | 179 524 692 | 0 | 210 993 028 | 0 |
+| + | PLF 2027 | 46 352 431 | 271 793 621 | 0 | 318 146 052 | 0 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | LFI 2026 | 0 | 203 603 170 | 0 | 203 603 170 | 42 435 |
+| + | PLF 2027 | 0 | 187 611 373 | 0 | 187 611 373 | 0 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | LFI 2026 | 0 | 277 377 260 | 0 | 277 377 260 | 0 |
+| + | PLF 2027 | 0 | 269 540 613 | 0 | 269 540 613 | 0 |
 | › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | LFI 2026 | 0 | 11 274 718 | 0 | 11 274 718 | 38 607 200 |
 | + | PLF 2027 | 0 | 148 908 495 | 0 | 148 908 495 | 0 |
 | › 07.69 – Communiquer - réseaux de théâtre | LFI 2026 | 13 406 371 | 183 434 879 | 0 | 196 841 250 | 0 |
 | + | PLF 2027 | 14 007 431 | 232 249 922 | 0 | 246 257 353 | 0 |
 | 08 – Projection - mobilité - soutien | LFI 2026 | 193 220 443 | 2 551 947 653 | 31 371 172 | 2 776 539 268 | 0 |
 | + | PLF 2027 | 172 871 376 | 2 545 313 689 | 37 749 243 | 2 755 934 308 | 0 |
-| › 08.42 – Projeter les forces - Avion de transport futur | LFI 2026 | 11 145 014 | 713 256 132 | 13 999 389 | 738 400 535 | 0 |
-| + (A400M) | PLF 2027 | 8 138 343 | 1 044 155 082 | 20 902 657 | 1 073 196 082 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | LFI 2026 | 11 145 014 | 713 256 132 | 13 999 389 | 738 400 535 | 0 |
+| + | PLF 2027 | 8 138 343 | 1 044 155 082 | 20 902 657 | 1 073 196 082 | 0 |
 | › 08.43 – Projeter les forces - Autres opérations | LFI 2026 | 40 687 067 | 42 824 736 | 1 704 321 | 85 216 124 | 0 |
 | + | PLF 2027 | 28 850 614 | 31 871 735 | 1 239 231 | 61 961 580 | 0 |
 | › 08.44 – Assurer la mobilité - VLTP | LFI 2026 | 0 | 210 473 078 | 0 | 210 473 078 | 0 |
@@ -12520,8 +12474,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 100 866 160 | 0 | 100 866 160 | 0 |
 | 09 – Engagement et combat | LFI 2026 | 572 830 405 | 6 740 151 766 | 26 892 809 | 7 339 874 980 | 0 |
 | + | PLF 2027 | 892 328 878 | 8 479 301 919 | 34 420 401 | 9 406 051 198 | 0 |
-| 09.56 – Frapper à distance - Missile de croisière naval | LFI 2026 | 480 716 | 5 065 105 | 23 450 | 5 569 271 | 0 |
-| + (MDCN) | PLF 2027 | 23 758 187 | 33 029 672 | 1 158 936 | 57 946 795 | 0 |
+| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | LFI 2026 | 480 716 | 5 065 105 | 23 450 | 5 569 271 | 0 |
+| + | PLF 2027 | 23 758 187 | 33 029 672 | 1 158 936 | 57 946 795 | 0 |
 | 09.59 – Frapper à distance - RAFALE | LFI 2026 | 0 | 1 486 960 894 | 0 | 1 486 960 894 | 0 |
 | + | PLF 2027 | 0 | 1 841 772 664 | 0 | 1 841 772 664 | 0 |
 | 09.61 – Frapper à distance - Autres opérations | LFI 2026 | 167 977 223 | 507 023 768 | 4 810 237 | 679 811 228 | 0 |
@@ -12534,12 +12488,12 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 | 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2026 | 18 272 348 | 362 041 612 | 7 621 930 | 387 935 890 | 0 |
 | + | PLF 2027 | 10 062 288 | 318 639 112 | 6 708 191 | 335 409 591 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde | LFI 2026 | 0 | 30 601 679 | 0 | 30 601 679 | 0 |
-| + (FTL) | PLF 2027 | 0 | 20 198 774 | 0 | 20 198 774 | 0 |
+| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2026 | 0 | 30 601 679 | 0 | 30 601 679 | 0 |
+| + | PLF 2027 | 0 | 20 198 774 | 0 | 20 198 774 | 0 |
 | 09.71 – Opérer en milieu hostile - Evolution Exocet | LFI 2026 | 41 561 954 | 221 725 415 | 5 373 212 | 268 660 581 | 0 |
 | + | PLF 2027 | 59 569 513 | 278 385 490 | 6 897 040 | 344 852 043 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions | LFI 2026 | 0 | 5 119 821 | 0 | 5 119 821 | 0 |
-| + (FREMM) | PLF 2027 | 0 | 10 413 765 | 0 | 10 413 765 | 0 |
+| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | LFI 2026 | 0 | 5 119 821 | 0 | 5 119 821 | 0 |
+| + | PLF 2027 | 0 | 10 413 765 | 0 | 10 413 765 | 0 |
 | 09.74 – Opérer en milieu hostile - SNA Barracuda | LFI 2026 | 0 | 909 952 904 | 0 | 909 952 904 | 0 |
 | + | PLF 2027 | 0 | 1 107 846 961 | 0 | 1 107 846 961 | 0 |
 | 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | LFI 2026 | 177 261 708 | 359 096 568 | 4 947 585 | 541 305 861 | 0 |
@@ -12558,8 +12512,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 165 676 313 | 0 | 165 676 313 | 0 |
 | 09.86 – Opérer en milieu hostile - ATL2 | LFI 2026 | 0 | 90 136 579 | 0 | 90 136 579 | 0 |
 | + | PLF 2027 | 0 | 334 694 153 | 0 | 334 694 153 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée | LFI 2026 | 13 647 058 | 158 259 050 | 1 254 259 | 173 160 367 | 0 |
-| + MMP | PLF 2027 | 16 810 848 | 111 491 600 | 1 632 789 | 129 935 237 | 0 |
+| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | LFI 2026 | 13 647 058 | 158 259 050 | 1 254 259 | 173 160 367 | 0 |
+| + | PLF 2027 | 16 810 848 | 111 491 600 | 1 632 789 | 129 935 237 | 0 |
 | 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | LFI 2026 | 0 | 116 464 385 | 0 | 116 464 385 | 0 |
 | + | PLF 2027 | 0 | 362 295 559 | 0 | 362 295 559 | 0 |
 | 10 – Protection et sauvegarde | LFI 2026 | 481 829 237 | 1 535 229 965 | 24 692 525 | 2 041 751 727 | 0 |
@@ -12574,8 +12528,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 229 816 123 | 0 | 229 816 123 | 0 |
 | 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2026 | 0 | 104 045 982 | 0 | 104 045 982 | 0 |
 | + | PLF 2027 | 0 | 179 168 521 | 0 | 179 168 521 | 0 |
-| 10.82 – Assurer la protection des forces et des sites - | LFI 2026 | 238 126 501 | 330 843 726 | 11 611 638 | 580 581 865 | 0 |
-| + Famille de systèmes sol-air futurs (FSAF) | PLF 2027 | 288 466 040 | 401 038 151 | 14 071 514 | 703 575 705 | 0 |
+| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2026 | 238 126 501 | 330 843 726 | 11 611 638 | 580 581 865 | 0 |
+| + | PLF 2027 | 288 466 040 | 401 038 151 | 14 071 514 | 703 575 705 | 0 |
 | 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2026 | 137 190 281 | 389 066 131 | 6 249 117 | 532 505 529 | 0 |
 | + | PLF 2027 | 240 325 892 | 545 027 801 | 10 093 480 | 795 447 173 | 0 |
 | 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | LFI 2026 | 0 | 13 766 848 | 0 | 13 766 848 | 0 |

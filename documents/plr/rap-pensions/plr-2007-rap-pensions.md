@@ -532,12 +532,10 @@ Un nouvel indicateur de contexte a été créé dans le PAP 2008 afin de mesurer
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et | Prévision LFI 2007 | 33 396 779 949 | 0 | 33 396 779 949 | 33 396 779 949 |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2007 | 33 396 779 949 | 0 | 33 396 779 949 | 33 396 779 949 |
 | + |  | Consommation 2007 | 32 964 333 836 | 629 260 | 32 964 963 096 |  |
-| + | militaires de retraite |  |  |  |  |  |
-| 02 | Militaires relevant du code des pensions civiles et militaires de | Prévision LFI 2007 | 8 563 000 000 | 0 | 8 563 000 000 | 8 563 000 000 |
+| 02 | Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2007 | 8 563 000 000 | 0 | 8 563 000 000 | 8 563 000 000 |
 | + |  | Consommation 2007 | 8 696 749 583 | 24 539 | 8 696 774 122 |  |
-| + | retraite |  |  |  |  |  |
 | 03 | Allocations temporaires d’invalidité | Prévision LFI 2007 | 138 428 599 | 0 | 138 428 599 | 138 428 599 |
 | + |  | Consommation 2007 | 136 884 788 |  | 136 884 788 |  |
 | Totaux des AE prévues en LFI |  |  | 42 098 208 548 | 0 | 42 098 208 548 | 42 098 208 548 |
@@ -554,12 +552,10 @@ Un nouvel indicateur de contexte a été créé dans le PAP 2008 afin de mesurer
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et | Prévision LFI 2007 | 33 396 779 949 | 0 | 33 396 779 949 | 33 396 779 949 |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2007 | 33 396 779 949 | 0 | 33 396 779 949 | 33 396 779 949 |
 | + |  | Consommation 2007 | 32 964 333 836 | 629 260 | 32 964 963 096 |  |
-| + | militaires de retraite |  |  |  |  |  |
-| 02 | Militaires relevant du code des pensions civiles et militaires de | Prévision LFI 2007 | 8 563 000 000 | 0 | 8 563 000 000 | 8 563 000 000 |
+| 02 | Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2007 | 8 563 000 000 | 0 | 8 563 000 000 | 8 563 000 000 |
 | + |  | Consommation 2007 | 8 696 749 583 | 24 539 | 8 696 774 122 |  |
-| + | retraite |  |  |  |  |  |
 | 03 | Allocations temporaires d’invalidité | Prévision LFI 2007 | 138 428 599 | 0 | 138 428 599 | 138 428 599 |
 | + |  | Consommation 2007 | 136 884 788 |  | 136 884 788 |  |
 | Totaux des CP prévus en LFI |  |  | 42 098 208 548 | 0 | 42 098 208 548 | 42 098 208 548 |
@@ -581,12 +577,10 @@ Un nouvel indicateur de contexte a été créé dans le PAP 2008 afin de mesurer
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et | Prévision LFI 2006 | 29 616 200 000 |  | 2 508 100 000 | 32 124 300 000 | 32 124 300 000 |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2006 | 29 616 200 000 |  | 2 508 100 000 | 32 124 300 000 | 32 124 300 000 |
 | + |  | Consommation 2006 | 31 767 345 040 | 415 438 | 2 386 986 090 |  | 34 154 746 568 |
-| + | militaires de retraite |  |  |  |  |  |  |
-| 02 | Militaires relevant du code des pensions civiles et militaires de | Prévision LFI 2006 | 8 323 000 000 |  | 50 000 000 | 8 373 000 000 | 8 373 000 000 |
+| 02 | Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2006 | 8 323 000 000 |  | 50 000 000 | 8 373 000 000 | 8 373 000 000 |
 | + |  | Consommation 2006 | 9 008 450 465 | 71 722 | 141 150 001 |  | 9 149 672 188 |
-| + | retraite |  |  |  |  |  |  |
 | 03 | Allocations temporaires d’invalidité | Prévision LFI 2006 | 136 100 000 |  |  | 136 100 000 | 136 100 000 |
 | + |  | Consommation 2006 | 145 060 192 |  |  |  | 145 060 192 |
 | Totaux des AE prévues en LFI |  |  | 38 075 300 000 |  | 2 558 100 000 | 40 633 400 000 | 40 633 400 000 |
@@ -600,12 +594,10 @@ Un nouvel indicateur de contexte a été créé dans le PAP 2008 afin de mesurer
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et | Prévision LFI 2006 | 29 616 200 000 |  | 2 508 100 000 | 32 124 300 000 | 32 124 300 000 |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2006 | 29 616 200 000 |  | 2 508 100 000 | 32 124 300 000 | 32 124 300 000 |
 | + |  | Consommation 2006 | 31 767 345 040 | 415 438 | 2 386 986 090 |  | 34 154 746 568 |
-| + | militaires de retraite |  |  |  |  |  |  |
-| 02 | Militaires relevant du code des pensions civiles et militaires de | Prévision LFI 2006 | 8 323 000 000 |  | 50 000 000 | 8 373 000 000 | 8 373 000 000 |
+| 02 | Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2006 | 8 323 000 000 |  | 50 000 000 | 8 373 000 000 | 8 373 000 000 |
 | + |  | Consommation 2006 | 9 008 450 465 | 71 722 | 141 150 001 |  | 9 149 672 188 |
-| + | retraite |  |  |  |  |  |  |
 | 03 | Allocations temporaires d’invalidité | Prévision LFI 2006 | 136 100 000 |  |  | 136 100 000 | 136 100 000 |
 | + |  | Consommation 2006 | 145 060 192 |  |  |  | 145 060 192 |
 | Totaux des CP prévus en LFI |  |  | 38 075 300 000 |  | 2 558 100 000 | 40 633 400 000 | 40 633 400 000 |
@@ -909,12 +901,12 @@ Pour la troisième année consécutive, l'écart entre la prévision de dépense
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du | Prévision LFI | 33 396 779 949 | 0 | 33 396 779 949 | 33 396 779 949 | 0 | 33 396 779 949 |
-| + | code des pensions civiles et militaires de retraite | Consommation | 32 964 333 836 | 629 260 | 32 964 963 096 | 32 964 333 836 | 629 260 | 32 964 963 096 |
-| 02 | Militaires relevant du code des | Prévision LFI | 8 563 000 000 | 0 | 8 563 000 000 | 8 563 000 000 | 0 | 8 563 000 000 |
-| + | pensions civiles et militaires de retraite | Consommation | 8 696 749 583 | 24 539 | 8 696 774 122 | 8 696 749 583 | 24 539 | 8 696 774 122 |
-| 03 | Allocations temporaires | Prévision LFI | 138 428 599 | 0 | 138 428 599 | 138 428 599 | 0 | 138 428 599 |
-| + | d’invalidité | Consommation | 136 884 788 | 0 | 136 884 788 | 136 884 788 | 0 | 136 884 788 |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 33 396 779 949 | 0 | 33 396 779 949 | 33 396 779 949 | 0 | 33 396 779 949 |
+| + |  | Consommation | 32 964 333 836 | 629 260 | 32 964 963 096 | 32 964 333 836 | 629 260 | 32 964 963 096 |
+| 02 | Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 8 563 000 000 | 0 | 8 563 000 000 | 8 563 000 000 | 0 | 8 563 000 000 |
+| + |  | Consommation | 8 696 749 583 | 24 539 | 8 696 774 122 | 8 696 749 583 | 24 539 | 8 696 774 122 |
+| 03 | Allocations temporaires d’invalidité | Prévision LFI | 138 428 599 | 0 | 138 428 599 | 138 428 599 | 0 | 138 428 599 |
+| + |  | Consommation | 136 884 788 | 0 | 136 884 788 | 136 884 788 | 0 | 136 884 788 |
 | Totaux des crédits prévus en LFI |  |  | 42 098 208 548 | 0 | 42 098 208 548 | 42 098 208 548 | 0 | 42 098 208 548 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -285 316 417 | 0 | -285 316 417 | -285 316 417 | 0 | -285 316 417 |
 | Totaux des crédits ouverts |  |  | 41 812 892 131 | 0 | 41 812 892 131 | 41 812 892 131 | 0 | 41 812 892 131 |
@@ -1181,9 +1173,8 @@ En matière de gestion du régime, les indicateurs permettent de suivre la perfo
 | + |  | Consommation 2007 | 682 491 | 23 937 | 706 428 |  |
 | 04 | Gestion du régime | Prévision LFI 2007 |  | 8 600 000 | 8 600 000 | 8 600 000 |
 | + |  | Consommation 2007 |  | 9 092 074 | 9 092 074 |  |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2007 | 59 819 000 |  | 59 819 000 | 59 819 000 |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2007 | 59 819 000 |  | 59 819 000 | 59 819 000 |
 | + |  | Consommation 2007 | 58 341 667 |  | 58 341 667 |  |
-| + | militaires (RATOCEM) |  |  |  |  |  |
 | Totaux des AE prévues en LFI |  |  | 1 699 719 000 | 8 660 000 | 1 708 379 000 | 1 708 379 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+64 970 069 | \+222 045 | \+65 192 114 |  |
@@ -1205,9 +1196,8 @@ En matière de gestion du régime, les indicateurs permettent de suivre la perfo
 | + |  | Consommation 2007 | 682 491 | 23 937 | 706 428 |  |
 | 04 | Gestion du régime | Prévision LFI 2007 |  | 8 600 000 | 8 600 000 | 8 600 000 |
 | + |  | Consommation 2007 |  | 9 092 074 | 9 092 074 |  |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2007 | 59 819 000 |  | 59 819 000 | 59 819 000 |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2007 | 59 819 000 |  | 59 819 000 | 59 819 000 |
 | + |  | Consommation 2007 | 58 341 667 |  | 58 341 667 |  |
-| + | militaires (RATOCEM) |  |  |  |  |  |
 | Totaux des CP prévus en LFI |  |  | 1 699 719 000 | 8 660 000 | 1 708 379 000 | 1 708 379 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+64 970 069 | \+222 045 | \+65 192 114 |  |
@@ -1234,9 +1224,8 @@ En matière de gestion du régime, les indicateurs permettent de suivre la perfo
 | + |  | Consommation 2006 | 1 361 650 | 33 425 |  |  | 1 395 075 |
 | 04 | Gestion du régime | Prévision LFI 2006 |  | 8 200 000 |  | 8 200 000 | 8 200 000 |
 | + |  | Consommation 2006 |  | 8 944 529 |  |  | 8 944 529 |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2006 | 58 940 000 |  |  | 58 940 000 | 58 940 000 |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2006 | 58 940 000 |  |  | 58 940 000 | 58 940 000 |
 | + |  | Consommation 2006 | 57 237 801 |  |  |  | 57 237 801 |
-| + | militaires (RATOCEM) |  |  |  |  |  |  |
 | Totaux des AE prévues en LFI |  |  | 1 696 140 000 | 8 200 000 | 1 000 000 | 1 705 340 000 | 1 705 340 000 |
 | Totaux des AE consommées |  |  | 1 696 772 567 | 8 977 954 |  |  | 1 705 750 521 |
 <!-- /tableau -->
@@ -1255,9 +1244,8 @@ En matière de gestion du régime, les indicateurs permettent de suivre la perfo
 | + |  | Consommation 2006 | 1 361 650 | 33 425 |  |  | 1 395 075 |
 | 04 | Gestion du régime | Prévision LFI 2006 |  | 8 200 000 |  | 8 200 000 | 8 200 000 |
 | + |  | Consommation 2006 |  | 8 944 529 |  |  | 8 944 529 |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2006 | 58 940 000 |  |  | 58 940 000 | 58 940 000 |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2006 | 58 940 000 |  |  | 58 940 000 | 58 940 000 |
 | + |  | Consommation 2006 | 57 237 801 |  |  |  | 57 237 801 |
-| + | militaires (RATOCEM) |  |  |  |  |  |  |
 | Totaux des CP prévus en LFI |  |  | 1 696 140 000 | 8 200 000 | 1 000 000 | 1 705 340 000 | 1 705 340 000 |
 | Totaux des CP consommés |  |  | 1 696 772 567 | 8 977 954 |  |  | 1 705 750 521 |
 <!-- /tableau -->
@@ -1495,10 +1483,8 @@ L’année 2007 marque un taux de récupération des indus et trop versés en am
 | + |  | Consommation | 682 491 | 23 937 | 706 428 | 682 491 | 23 937 | 706 428 |
 | 04 | Gestion du régime | Prévision LFI |  | 8 600 000 | 8 600 000 |  | 8 600 000 | 8 600 000 |
 | + |  | Consommation |  | 9 092 074 | 9 092 074 |  | 9 092 074 | 9 092 074 |
-| 05 | Rentes accidents du travail des ouvriers civils des | Prévision LFI | 59 819 000 | 0 | 59 819 000 | 59 819 000 | 0 | 59 819 000 |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI | 59 819 000 | 0 | 59 819 000 | 59 819 000 | 0 | 59 819 000 |
 | + |  | Consommation | 58 341 667 | 0 | 58 341 667 | 58 341 667 | 0 | 58 341 667 |
-| + | établissements militaires |  |  |  |  |  |  |  |
-| + | (RATOCEM) |  |  |  |  |  |  |  |
 | Totaux des crédits prévus en LFI |  |  | 1 699 719 000 | 8 660 000 | 1 708 379 000 | 1 699 719 000 | 8 660 000 | 1 708 379 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+64 970 069 | \+222 045 | \+65 192 114 | \+64 970 069 | \+222 045 | \+65 192 114 |
 | Totaux des crédits ouverts |  |  | 1 764 689 069 | 8 882 045 | 1 773 571 114 | 1 764 689 069 | 8 882 045 | 1 773 571 114 |
@@ -1722,9 +1708,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 | + |  | Consommation 2007 |  | 6 263 552 | 119 791 080 | 126 054 632 |  |
 | 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2007 |  |  | 130 000 | 130 000 | 130 000 |
 | + |  | Consommation 2007 |  | 8 170 | 104 747 | 112 917 |  |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI 2007 |  |  | 11 818 000 | 11 818 000 | 11 818 000 |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident | Prévision LFI 2007 |  |  | 11 818 000 | 11 818 000 | 11 818 000 |
 | + |  | Consommation 2007 |  | 399 010 | 11 814 242 | 12 213 252 |  |
-| + | passive victimes d’accident |  |  |  |  |  |  |
 | 07 | Pensions de l’ORTF | Prévision LFI 2007 |  |  | 800 000 | 800 000 | 800 000 |
 | + |  | Consommation 2007 |  | 16 783 | 718 858 | 735 641 |  |
 | Totaux des AE prévues en LFI |  |  | 13 700 000 |  | 2 959 766 889 | 2 973 466 889 | 2 973 466 889 |
@@ -1754,9 +1739,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 | + |  | Consommation 2007 |  | 1 926 | 126 246 975 | 126 248 901 |  |
 | 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2007 |  |  | 130 000 | 130 000 | 130 000 |
 | + |  | Consommation 2007 |  | 8 170 | 104 747 | 112 917 |  |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI 2007 |  |  | 11 818 000 | 11 818 000 | 11 818 000 |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident | Prévision LFI 2007 |  |  | 11 818 000 | 11 818 000 | 11 818 000 |
 | + |  | Consommation 2007 |  | 282 744 | 11 814 242 | 12 096 986 |  |
-| + | passive victimes d’accident |  |  |  |  |  |  |
 | 07 | Pensions de l’ORTF | Prévision LFI 2007 |  |  | 800 000 | 800 000 | 800 000 |
 | + |  | Consommation 2007 |  | 16 783 | 701 021 | 717 804 |  |
 | Totaux des CP prévus en LFI |  |  | 13 700 000 |  | 2 959 766 889 | 2 973 466 889 | 2 973 466 889 |
@@ -1788,9 +1772,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 | + |  | Consommation 2006 |  | 15 595 490 | 118 919 988 |  | 134 515 478 |
 | 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2006 |  |  | 130 000 | 130 000 | 130 000 |
 | + |  | Consommation 2006 |  | 6 905 | 115 049 |  | 121 954 |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI 2006 |  |  | 11 854 921 | 11 854 921 | 11 854 921 |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident | Prévision LFI 2006 |  |  | 11 854 921 | 11 854 921 | 11 854 921 |
 | + |  | Consommation 2006 |  | 362 914 | 11 763 893 |  | 12 126 807 |
-| + | passive victimes d’accident |  |  |  |  |  |  |
 | 07 | Pensions de l’ORTF | Prévision LFI 2006 |  |  | 800 000 | 800 000 | 800 000 |
 | + |  | Consommation 2006 | 655 213 |  | 130 381 |  | 785 594 |
 | Totaux des AE prévues en LFI |  |  | 13 930 000 |  | 2 897 613 208 | 2 911 543 208 | 2 911 543 208 |
@@ -1814,9 +1797,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 | + |  | Consommation 2006 |  | 2 794 829 | 131 627 430 |  | 134 422 259 |
 | 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2006 |  |  | 130 000 | 130 000 | 130 000 |
 | + |  | Consommation 2006 |  | 6 905 | 115 049 |  | 121 954 |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI 2006 |  |  | 11 854 921 | 11 854 921 | 11 854 921 |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident | Prévision LFI 2006 |  |  | 11 854 921 | 11 854 921 | 11 854 921 |
 | + |  | Consommation 2006 |  | 362 914 | 11 763 893 |  | 12 126 807 |
-| + | passive victimes d’accident |  |  |  |  |  |  |
 | 07 | Pensions de l’ORTF | Prévision LFI 2006 |  |  | 800 000 | 800 000 | 800 000 |
 | + |  | Consommation 2006 | 655 213 | 14 836 | 130 381 |  | 800 430 |
 | Totaux des CP prévus en LFI |  |  | 13 930 000 |  | 2 897 613 208 | 2 911 543 208 | 2 911 543 208 |
@@ -2001,9 +1983,8 @@ ACTION n° 07 : Pensions de l’ORTF
 | + |  | Consommation |  | 126 054 632 | 126 054 632 |  | 126 248 901 | 126 248 901 |
 | 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI |  | 130 000 | 130 000 |  | 130 000 | 130 000 |
 | + |  | Consommation |  | 112 917 | 112 917 |  | 112 917 | 112 917 |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI |  | 11 818 000 | 11 818 000 |  | 11 818 000 | 11 818 000 |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident | Prévision LFI |  | 11 818 000 | 11 818 000 |  | 11 818 000 | 11 818 000 |
 | + |  | Consommation |  | 12 213 252 | 12 213 252 |  | 12 096 986 | 12 096 986 |
-| + | passive victimes d’accident |  |  |  |  |  |  |  |
 | 07 | Pensions de l’ORTF | Prévision LFI |  | 800 000 | 800 000 |  | 800 000 | 800 000 |
 | + |  | Consommation |  | 735 641 | 735 641 |  | 717 804 | 717 804 |
 | Totaux des crédits prévus en LFI |  |  | 13 700 000 | 2 959 766 889 | 2 973 466 889 | 13 700 000 | 2 959 766 889 | 2 973 466 889 |

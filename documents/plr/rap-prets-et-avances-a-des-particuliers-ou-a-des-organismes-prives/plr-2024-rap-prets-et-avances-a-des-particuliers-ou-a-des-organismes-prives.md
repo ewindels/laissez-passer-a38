@@ -161,12 +161,10 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 | + | Exécution |  | 500 000 000 | 353 308 867 | -353 308 867 |
 | 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | Prévision LFI |  | 300 000 000 | 367 200 000 |  |
 | + | Exécution |  | 500 000 000 | 353 308 867 |  |
-| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le | Prévision LFI |  | 0 | 0 |  |
+| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution | 23 514 313 | 3 400 000 | 3 400 000 | \+20 114 313 |
-| + conflit en Ukraine |  |  |  |  |  |
-| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | Prévision LFI |  | 0 | 0 |  |
+| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution |  | 3 400 000 | 3 400 000 |  |
-| + Ukraine |  |  |  |  |  |
 | Total et solde | Prévision LFI | 79 665 809 | 375 050 000 | 453 250 000 | -373 584 191 |
 | + | Exécution | 74 946 605 | 791 150 000 | 651 708 867 | -576 762 262 |
 | Solde cumulé du compte depuis sa création |  |  |  |  | -4 559 529 325 |

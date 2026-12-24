@@ -294,10 +294,8 @@ En France, l’espérance de vie s’allonge régulièrement. Ces années suppl�
 | + | PLF 2026 | 1 208 300 000 |  |  | 1 208 300 000 |  |  |
 | 03 – Fonds d'indemnisation des victimes de l'amiante | LFI 2025 | 8 000 000 |  |  | 8 000 000 |  |  |
 | + | PLF 2026 | 8 000 000 |  |  | 8 000 000 |  |  |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | LFI 2025 | 54 000 000 |  |  | 54 000 000 |  |  |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | LFI 2025 | 54 000 000 |  |  | 54 000 000 |  |  |
 | + | PLF 2026 | 242 000 000 | \+348,15 % |  | 242 000 000 | \+348,15 % |  |
-| + Résilience (FRR) européenne au titre du volet « |  |  |  |  |  |  |  |
-| + Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |  |  |
 | 02 – Ségur investissement du PNRR | LFI 2025 | 54 000 000 |  |  | 54 000 000 |  |  |
 | + | PLF 2026 | 242 000 000 | \+348,15 % |  | 242 000 000 | \+348,15 % |  |
 | Totaux | LFI 2025 | 1 489 799 664 |  |  | 1 482 029 644 |  |  |
@@ -336,10 +334,10 @@ En France, l’espérance de vie s’allonge régulièrement. Ces années suppl�
 | + | PLF 2026 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
 | + | Prévision indicative 2027 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
 | + | Prévision indicative 2028 | 1 216 300 000 |  |  | 1 216 300 000 |  |  |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la | LFI 2025 | 54 000 000 |  |  | 54 000 000 |  |  |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | LFI 2025 | 54 000 000 |  |  | 54 000 000 |  |  |
 | + | PLF 2026 | 242 000 000 | \+348,15 % |  | 242 000 000 | \+348,15 % |  |
-| + Résilience (FRR) européenne au titre du volet « | Prévision indicative 2027 | 242 000 000 |  |  | 242 000 000 |  |  |
-| + Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision indicative 2028 | 242 000 000 |  |  | 242 000 000 |  |  |
+| + | Prévision indicative 2027 | 242 000 000 |  |  | 242 000 000 |  |  |
+| + | Prévision indicative 2028 | 242 000 000 |  |  | 242 000 000 |  |  |
 | Titre 3 – Dépenses de fonctionnement | LFI 2025 | 54 000 000 |  |  | 54 000 000 |  |  |
 | + | PLF 2026 | 242 000 000 | \+348,15 % |  | 242 000 000 | \+348,15 % |  |
 | + | Prévision indicative 2027 | 242 000 000 |  |  | 242 000 000 |  |  |

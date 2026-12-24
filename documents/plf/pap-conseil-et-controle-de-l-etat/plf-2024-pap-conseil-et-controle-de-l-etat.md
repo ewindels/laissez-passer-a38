@@ -2675,9 +2675,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 40 967 633 | 0 | 0 | 0 | 40 967 633 | 0 |
 | 25 – Information des citoyens | LFI 2023 | 8 169 233 | 0 | 0 | 0 | 8 169 233 | 0 |
 | + | PLF 2024 | 8 629 199 | 0 | 0 | 0 | 8 629 199 | 0 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | LFI 2023 | 5 270 958 | 0 | 0 | 0 | 5 270 958 | 0 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | LFI 2023 | 5 270 958 | 0 | 0 | 0 | 5 270 958 | 0 |
 | + | PLF 2024 | 5 787 331 | 0 | 0 | 0 | 5 787 331 | 0 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | LFI 2023 | 30 240 801 | 26 894 126 | 775 000 | 60 800 | 57 970 727 | 116 000 |
 | + | PLF 2024 | 30 161 049 | 25 502 661 | 375 000 | 47 000 | 56 085 710 | 121 000 |
 | 28 – Gouvernance des Finances publiques | LFI 2023 | 1 320 333 | 0 | 0 | 0 | 1 320 333 | 0 |
@@ -2703,9 +2702,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 40 967 633 | 0 | 0 | 0 | 40 967 633 | 0 |
 | 25 – Information des citoyens | LFI 2023 | 8 169 233 | 0 | 0 | 0 | 8 169 233 | 0 |
 | + | PLF 2024 | 8 629 199 | 0 | 0 | 0 | 8 629 199 | 0 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | LFI 2023 | 5 270 958 | 0 | 0 | 0 | 5 270 958 | 0 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | LFI 2023 | 5 270 958 | 0 | 0 | 0 | 5 270 958 | 0 |
 | + | PLF 2024 | 5 787 331 | 0 | 0 | 0 | 5 787 331 | 0 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | LFI 2023 | 30 240 801 | 26 939 636 | 700 000 | 60 800 | 57 941 237 | 116 000 |
 | + | PLF 2024 | 30 161 049 | 26 269 939 | 375 000 | 47 000 | 56 852 988 | 121 000 |
 | 28 – Gouvernance des Finances publiques | LFI 2023 | 1 320 333 | 0 | 0 | 0 | 1 320 333 | 0 |

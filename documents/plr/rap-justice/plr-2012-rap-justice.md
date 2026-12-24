@@ -4509,9 +4509,8 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2012 | 1 336 312 551 | 141 400 000 | 2 210 541 521 | 6 958 479 |  | 3 695 212 551 | 3 696 112 551 |
 | + |  | Consommation 2012 | 1 401 486 003 | 124 298 366 | 1 031 411 259 | 245 629 |  | 2 557 441 257 |  |
-| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2012 | 366 706 695 | 295 940 000 |  | 72 003 500 |  | 734 650 195 | 734 950 195 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2012 | 366 706 695 | 295 940 000 |  | 72 003 500 |  | 734 650 195 | 734 950 195 |
 | + |  | Consommation 2012 | 302 329 534 | 294 825 366 | -198 731 457 | 63 919 952 | 2 199 | 462 345 594 |  |
-| + | justice |  |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI 2012 | 174 833 232 | 86 497 083 |  |  |  | 261 330 315 | 261 530 315 |
 | + |  | Consommation 2012 | 196 845 475 | 99 844 726 | 795 134 | 20 705 020 | 300 | 318 190 655 |  |
 | Total des AE prévues en LFI |  |  | 1 877 852 478 | 523 837 083 | 2 210 541 521 | 78 961 979 |  | 4 691 193 061 | 4 692 593 061 |
@@ -4530,9 +4529,8 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2012 | 1 336 312 551 | 141 400 000 | 336 485 469 | 14 518 479 |  | 1 828 716 499 | 1 829 616 499 |
 | + |  | Consommation 2012 | 1 401 486 003 | 142 181 227 | 248 838 208 | 8 317 151 |  | 1 800 822 589 |  |
-| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2012 | 366 706 695 | 485 192 997 |  | 72 003 500 |  | 923 903 192 | 924 203 192 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2012 | 366 706 695 | 485 192 997 |  | 72 003 500 |  | 923 903 192 | 924 203 192 |
 | + |  | Consommation 2012 | 302 329 534 | 488 120 792 | 2 630 490 | 66 347 648 | 296 | 859 428 760 |  |
-| + | justice |  |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI 2012 | 174 833 232 | 86 497 083 |  |  |  | 261 330 315 | 261 530 315 |
 | + |  | Consommation 2012 | 196 845 475 | 87 061 020 | 856 119 | 20 630 416 | 0 | 305 393 030 |  |
 | Total des CP prévus en LFI |  |  | 1 877 852 478 | 713 090 080 | 336 485 469 | 86 521 979 |  | 3 013 950 006 | 3 015 350 006 |
@@ -4556,9 +4554,8 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2011 | 1 273 061 959 | 95 076 609 | 872 843 261 | 9 756 739 |  | 2 250 738 568 | 2 251 638 568 |
 | + |  | Consommation 2011 | 1 337 817 479 | 169 003 194 | 340 524 143 | 2 266 552 |  |  | 1 849 611 368 |
-| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2011 | 358 764 882 | 222 900 000 |  | 71 201 500 |  | 652 866 382 | 653 166 382 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2011 | 358 764 882 | 222 900 000 |  | 71 201 500 |  | 652 866 382 | 653 166 382 |
 | + |  | Consommation 2011 | 295 527 680 | 227 902 545 | 210 973 337 | 89 797 594 | 328 |  | 824 201 484 |
-| + | justice |  |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI 2011 | 178 001 758 | 193 409 288 | 5 000 000 |  |  | 376 411 046 | 376 611 046 |
 | + |  | Consommation 2011 | 188 746 393 | 101 755 207 | 2 421 198 | 252 625 | 500 |  | 293 175 923 |
 | Total des AE prévues en LFI |  |  | 1 809 828 599 | 511 385 897 | 877 843 261 | 80 958 239 |  | 3 280 015 996 | 3 281 415 996 |
@@ -4574,9 +4571,8 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2011 | 1 273 061 959 | 95 076 609 | 262 082 511 | 16 156 739 |  | 1 646 377 818 | 1 647 277 818 |
 | + |  | Consommation 2011 | 1 337 817 479 | 95 579 591 | 199 178 696 | 2 511 285 |  |  | 1 635 087 051 |
-| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2011 | 358 764 882 | 389 800 000 |  | 71 201 500 |  | 819 766 382 | 820 066 382 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2011 | 358 764 882 | 389 800 000 |  | 71 201 500 |  | 819 766 382 | 820 066 382 |
 | + |  | Consommation 2011 | 295 527 680 | 482 568 395 | 8 744 009 | 88 404 074 | 328 |  | 875 244 486 |
-| + | justice |  |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI 2011 | 178 001 758 | 172 645 963 | 5 000 000 |  |  | 355 647 721 | 355 847 721 |
 | + |  | Consommation 2011 | 188 746 393 | 111 612 028 | 2 752 778 | 265 389 | 500 |  | 303 377 088 |
 | Total des CP prévus en LFI |  |  | 1 809 828 599 | 657 522 572 | 267 082 511 | 87 358 239 |  | 2 821 791 921 | 2 823 191 921 |
@@ -4780,12 +4776,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Garde et contrôle des personnes placées sous main | Prévision LFI | 1 336 312 551 | 2 358 900 000 | 3 696 112 551 | 1 336 312 551 | 492 403 948 | 1 829 616 499 |
+| 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI | 1 336 312 551 | 2 358 900 000 | 3 696 112 551 | 1 336 312 551 | 492 403 948 | 1 829 616 499 |
 | + |  | Consommation | 1 401 486 003 | 1 155 955 254 | 2 557 441 257 | 1 401 486 003 | 399 336 586 | 1 800 822 589 |
-| + | de justice |  |  |  |  |  |  |  |
-| 02 | Accueil et accompagnement des personnes placées sous main | Prévision LFI | 366 706 695 | 367 943 500 | 734 950 195 | 366 706 695 | 557 196 497 | 924 203 192 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI | 366 706 695 | 367 943 500 | 734 950 195 | 366 706 695 | 557 196 497 | 924 203 192 |
 | + |  | Consommation | 302 329 534 | 160 016 060 | 462 345 594 | 302 329 534 | 557 099 226 | 859 428 760 |
-| + | de justice |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI | 174 833 232 | 86 497 083 | 261 530 315 | 174 833 232 | 86 497 083 | 261 530 315 |
 | + |  | Consommation | 196 845 475 | 121 345 180 | 318 190 655 | 196 845 475 | 108 547 555 | 305 393 030 |
 | Total des crédits prévus en LFI |  |  | 1 877 852 478 | 2 813 340 583 | 4 692 593 061 | 1 877 852 478 | 1 136 097 528 | 3 015 350 006 |
@@ -6723,10 +6717,10 @@ Il faut également mentionner que cette coordination et cette collaboration avec
 | + |  | Consommation 2012 | 327 993 322 | 231 450 682 | 12 713 004 | 652 774 | 572 809 782 |  |
 | 03 | Soutien | Prévision LFI 2012 | 72 512 687 | 13 882 412 | 1 617 000 | 1 560 000 | 89 572 099 | 89 572 099 |
 | + |  | Consommation 2012 | 82 505 070 | 21 264 728 | 1 303 304 | 1 272 480 | 106 345 582 |  |
-| 04 | Formation (Ecole nationale de | Prévision LFI 2012 | 23 330 044 | 8 024 700 | 6 825 |  | 31 361 569 | 31 361 569 |
-| + | Protection judiciaire de la jeunesse) | Consommation 2012 | 20 105 634 | 9 889 817 | 42 003 | 15 515 | 30 052 969 |  |
-| 05 | Aide à la décision des magistrats : | Prévision LFI 2012 |  | 68 740 000 |  |  | 68 740 000 | 68 740 000 |
-| + | mineurs délinquants et mineurs en danger | Consommation 2012 |  | 62 297 494 |  |  | 62 297 494 |  |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI 2012 | 23 330 044 | 8 024 700 | 6 825 |  | 31 361 569 | 31 361 569 |
+| + |  | Consommation 2012 | 20 105 634 | 9 889 817 | 42 003 | 15 515 | 30 052 969 |  |
+| 05 | Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | Prévision LFI 2012 |  | 68 740 000 |  |  | 68 740 000 | 68 740 000 |
+| + |  | Consommation 2012 |  | 62 297 494 |  |  | 62 297 494 |  |
 | Total des AE prévues en LFI |  |  | 432 946 409 | 312 831 135 | 43 113 636 | 3 160 000 | 792 051 180 | 792 051 180 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+395 439 |  |  | \+395 439 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+553 200 | \+4 438 440 |  |  | \+4 991 640 |  |
@@ -6745,10 +6739,10 @@ Il faut également mentionner que cette coordination et cette collaboration avec
 | + |  | Consommation 2012 | 327 993 322 | 223 125 628 | 9 327 508 | 659 135 | 561 105 593 |  |
 | 03 | Soutien | Prévision LFI 2012 | 72 512 687 | 13 882 412 | 1 617 000 | 1 560 000 | 89 572 099 | 89 572 099 |
 | + |  | Consommation 2012 | 82 505 070 | 19 756 405 | 1 182 790 | 1 136 169 | 104 580 434 |  |
-| 04 | Formation (Ecole nationale de | Prévision LFI 2012 | 23 330 044 | 8 024 700 | 6 825 |  | 31 361 569 | 31 361 569 |
-| + | Protection judiciaire de la jeunesse) | Consommation 2012 | 20 105 634 | 7 849 613 | 40 453 | 15 515 | 28 011 215 |  |
-| 05 | Aide à la décision des magistrats : | Prévision LFI 2012 |  | 68 740 000 |  |  | 68 740 000 | 68 740 000 |
-| + | mineurs délinquants et mineurs en danger | Consommation 2012 |  | 60 854 323 |  |  | 60 854 323 |  |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI 2012 | 23 330 044 | 8 024 700 | 6 825 |  | 31 361 569 | 31 361 569 |
+| + |  | Consommation 2012 | 20 105 634 | 7 849 613 | 40 453 | 15 515 | 28 011 215 |  |
+| 05 | Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | Prévision LFI 2012 |  | 68 740 000 |  |  | 68 740 000 | 68 740 000 |
+| + |  | Consommation 2012 |  | 60 854 323 |  |  | 60 854 323 |  |
 | Total des CP prévus en LFI |  |  | 432 946 409 | 312 831 135 | 23 113 636 | 3 160 000 | 772 051 180 | 772 051 180 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+395 439 |  |  | \+395 439 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+553 200 | -11 244 727 |  |  | -10 691 527 |  |
@@ -6772,10 +6766,10 @@ Il faut également mentionner que cette coordination et cette collaboration avec
 | + |  | Consommation 2011 | 322 469 190 | 221 984 244 | 9 217 111 | 772 075 |  | 554 442 642 |
 | 03 | Soutien | Prévision LFI 2011 | 78 599 175 | 16 292 202 | 1 650 000 | 1 600 000 | 98 141 377 | 98 141 377 |
 | + |  | Consommation 2011 | 84 652 615 | 20 822 110 | 1 381 288 | 1 378 253 |  | 108 234 266 |
-| 04 | Formation (Ecole nationale de | Prévision LFI 2011 | 25 791 585 | 7 993 000 | 7 000 |  | 33 791 585 | 33 791 585 |
-| + | Protection judiciaire de la jeunesse) | Consommation 2011 | 22 992 945 | 8 752 890 | 190 293 | 15 000 |  | 31 951 128 |
-| 05 | Aide à la décision des magistrats : | Prévision LFI 2011 |  | 64 183 266 |  |  | 64 183 266 | 64 183 266 |
-| + | mineurs délinquants et mineurs en danger | Consommation 2011 |  | 68 938 776 |  |  |  | 68 938 776 |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI 2011 | 25 791 585 | 7 993 000 | 7 000 |  | 33 791 585 | 33 791 585 |
+| + |  | Consommation 2011 | 22 992 945 | 8 752 890 | 190 293 | 15 000 |  | 31 951 128 |
+| 05 | Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | Prévision LFI 2011 |  | 64 183 266 |  |  | 64 183 266 | 64 183 266 |
+| + |  | Consommation 2011 |  | 68 938 776 |  |  |  | 68 938 776 |
 | Total des AE prévues en LFI |  |  | 428 198 453 | 312 636 517 | 13 632 017 | 3 200 000 | 757 666 987 | 757 666 987 |
 | Total des AE consommées |  |  | 430 114 750 | 320 498 020 | 10 788 692 | 2 165 328 |  | 763 566 812 |
 <!-- /tableau -->
@@ -6793,10 +6787,10 @@ Consommations sur le titre 4 : 22
 | + |  | Consommation 2011 | 322 469 190 | 221 807 676 | 8 729 827 | 762 462 |  | 553 769 177 |
 | 03 | Soutien | Prévision LFI 2011 | 78 599 175 | 16 267 666 | 1 650 000 | 1 600 000 | 98 116 841 | 98 116 841 |
 | + |  | Consommation 2011 | 84 652 615 | 21 588 674 | 2 222 417 | 1 423 048 |  | 109 886 754 |
-| 04 | Formation (Ecole nationale de | Prévision LFI 2011 | 25 791 585 | 7 993 000 | 7 000 |  | 33 791 585 | 33 791 585 |
-| + | Protection judiciaire de la jeunesse) | Consommation 2011 | 22 992 945 | 8 417 907 | 190 293 | 15 000 |  | 31 616 145 |
-| 05 | Aide à la décision des magistrats : | Prévision LFI 2011 |  | 64 183 266 |  |  | 64 183 266 | 64 183 266 |
-| + | mineurs délinquants et mineurs en danger | Consommation 2011 |  | 68 829 098 |  |  |  | 68 829 098 |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI 2011 | 25 791 585 | 7 993 000 | 7 000 |  | 33 791 585 | 33 791 585 |
+| + |  | Consommation 2011 | 22 992 945 | 8 417 907 | 190 293 | 15 000 |  | 31 616 145 |
+| 05 | Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | Prévision LFI 2011 |  | 64 183 266 |  |  | 64 183 266 | 64 183 266 |
+| + |  | Consommation 2011 |  | 68 829 098 |  |  |  | 68 829 098 |
 | Total des CP prévus en LFI |  |  | 428 198 453 | 312 611 981 | 13 632 017 | 3 200 000 | 757 642 451 | 757 642 451 |
 | Total des CP consommés |  |  | 430 114 750 | 320 643 355 | 11 142 537 | 2 200 510 |  | 764 101 174 |
 <!-- /tableau -->
@@ -6990,16 +6984,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre des décisions judiciaires : mineurs | Prévision LFI | 337 103 678 | 265 273 834 | 602 377 512 | 337 103 678 | 245 273 834 | 582 377 512 |
+| 01 | Mise en oeuvre des décisions judiciaires : mineurs délinquants | Prévision LFI | 337 103 678 | 265 273 834 | 602 377 512 | 337 103 678 | 245 273 834 | 582 377 512 |
 | + |  | Consommation | 327 993 322 | 244 816 460 | 572 809 782 | 327 993 322 | 233 112 271 | 561 105 593 |
-| + | délinquants |  |  |  |  |  |  |  |
 | 03 | Soutien | Prévision LFI | 72 512 687 | 17 059 412 | 89 572 099 | 72 512 687 | 17 059 412 | 89 572 099 |
 | + |  | Consommation | 82 505 070 | 23 840 512 | 106 345 582 | 82 505 070 | 22 075 364 | 104 580 434 |
-| 04 | Formation (Ecole nationale de | Prévision LFI | 23 330 044 | 8 031 525 | 31 361 569 | 23 330 044 | 8 031 525 | 31 361 569 |
-| + | Protection judiciaire de la jeunesse) | Consommation | 20 105 634 | 9 947 335 | 30 052 969 | 20 105 634 | 7 905 581 | 28 011 215 |
-| 05 | Aide à la décision des magistrats : mineurs | Prévision LFI |  | 68 740 000 | 68 740 000 |  | 68 740 000 | 68 740 000 |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI | 23 330 044 | 8 031 525 | 31 361 569 | 23 330 044 | 8 031 525 | 31 361 569 |
+| + |  | Consommation | 20 105 634 | 9 947 335 | 30 052 969 | 20 105 634 | 7 905 581 | 28 011 215 |
+| 05 | Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | Prévision LFI |  | 68 740 000 | 68 740 000 |  | 68 740 000 | 68 740 000 |
 | + |  | Consommation |  | 62 297 494 | 62 297 494 |  | 60 854 323 | 60 854 323 |
-| + | délinquants et mineurs en danger |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 432 946 409 | 359 104 771 | 792 051 180 | 432 946 409 | 339 104 771 | 772 051 180 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+553 200 | \+4 833 879 | \+5 387 079 | \+553 200 | -10 849 288 | -10 296 088 |
 | Total des crédits ouverts |  |  | 433 499 609 | 363 938 650 | 797 438 259 | 433 499 609 | 328 255 483 | 761 755 092 |
@@ -8838,9 +8830,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | Prévision LFI |  | 384 335 000 | 384 335 000 |  | 336 300 000 | 336 300 000 |
 | + |  | Consommation |  | 292 918 908 | 292 918 908 |  | 292 907 627 | 292 907 627 |
-| 02 | Développement de l’accès au droit et du réseau judiciaire de | Prévision LFI |  | 5 955 500 | 5 955 500 |  | 5 955 500 | 5 955 500 |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | Prévision LFI |  | 5 955 500 | 5 955 500 |  | 5 955 500 | 5 955 500 |
 | + |  | Consommation |  | 5 171 757 | 5 171 757 |  | 5 207 822 | 5 207 822 |
-| + | proximité |  |  |  |  |  |  |  |
 | 03 | Aide aux victimes | Prévision LFI |  | 10 212 504 | 10 212 504 |  | 10 212 504 | 10 212 504 |
 | + |  | Consommation |  | 10 173 973 | 10 173 973 |  | 10 178 973 | 10 178 973 |
 | 04 | Médiation familiale et espaces de rencontre | Prévision LFI |  | 2 442 000 | 2 442 000 |  | 2 442 000 | 2 442 000 |

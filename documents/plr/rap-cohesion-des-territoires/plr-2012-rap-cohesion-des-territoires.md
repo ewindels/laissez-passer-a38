@@ -647,9 +647,8 @@ Indicateur 1.6 « Part des ménages hébergés grâce à l’ALT1 (Allocation lo
 | + |  | Consommation 2012 | 7 329 802 | 1 161 160 783 | 1 168 490 585 |  |
 | 13 | Aide alimentaire | Prévision LFI 2012 |  | 22 884 200 | 22 884 200 | 22 884 200 |
 | + |  | Consommation 2012 | 319 000 | 22 282 495 | 22 601 495 |  |
-| 14 | Conduite et animation des politiques de l’hébergement et de | Prévision LFI 2012 | 599 810 | 14 684 987 | 15 284 797 | 15 284 797 |
+| 14 | Conduite et animation des politiques de l’hébergement et de l’inclusion sociale | Prévision LFI 2012 | 599 810 | 14 684 987 | 15 284 797 | 15 284 797 |
 | + |  | Consommation 2012 | 1 802 062 | 16 379 866 | 18 181 928 |  |
-| + | l’inclusion sociale |  |  |  |  |  |
 | 15 | Rapatriés | Prévision LFI 2012 |  | 14 100 000 | 14 100 000 | 14 100 000 |
 | + |  | Consommation 2012 | 121 318 | 21 479 359 | 21 600 677 |  |
 | Total des AE prévues en LFI |  |  | 599 810 | 1 205 653 737 | 1 206 253 547 | 1 206 253 547 |
@@ -672,9 +671,8 @@ Indicateur 1.6 « Part des ménages hébergés grâce à l’ALT1 (Allocation lo
 | + |  | Consommation 2012 | 7 416 619 | 1 162 478 263 | 1 169 894 882 |  |
 | 13 | Aide alimentaire | Prévision LFI 2012 |  | 22 884 200 | 22 884 200 | 22 884 200 |
 | + |  | Consommation 2012 | 365 614 | 22 282 495 | 22 648 109 |  |
-| 14 | Conduite et animation des politiques de l’hébergement et de | Prévision LFI 2012 | 599 810 | 14 684 987 | 15 284 797 | 15 284 797 |
+| 14 | Conduite et animation des politiques de l’hébergement et de l’inclusion sociale | Prévision LFI 2012 | 599 810 | 14 684 987 | 15 284 797 | 15 284 797 |
 | + |  | Consommation 2012 | 1 659 460 | 16 436 066 | 18 095 526 |  |
-| + | l’inclusion sociale |  |  |  |  |  |
 | 15 | Rapatriés | Prévision LFI 2012 |  | 14 100 000 | 14 100 000 | 14 100 000 |
 | + |  | Consommation 2012 | 124 863 | 21 697 677 | 21 822 540 |  |
 | Total des CP prévus en LFI |  |  | 599 810 | 1 205 653 737 | 1 206 253 547 | 1 206 253 547 |
@@ -702,9 +700,8 @@ Indicateur 1.6 « Part des ménages hébergés grâce à l’ALT1 (Allocation lo
 | + |  | Consommation 2011 | 56 280 883 | 1 070 035 755 |  | 1 126 316 638 |
 | 13 | Aide alimentaire | Prévision LFI 2011 |  | 22 493 000 | 22 493 000 | 22 493 000 |
 | + |  | Consommation 2011 | 578 845 | 25 113 960 |  | 25 692 805 |
-| 14 | Conduite et animation des politiques de l’hébergement et de | Prévision LFI 2011 | 939 810 | 15 005 487 | 15 945 297 | 15 945 297 |
+| 14 | Conduite et animation des politiques de l’hébergement et de l’inclusion sociale | Prévision LFI 2011 | 939 810 | 15 005 487 | 15 945 297 | 15 945 297 |
 | + |  | Consommation 2011 | 908 513 | 16 053 315 |  | 16 961 828 |
-| + | l’inclusion sociale |  |  |  |  |  |
 | 15 | Rapatriés | Prévision LFI 2011 |  | 14 300 000 | 14 300 000 | 14 300 000 |
 | + |  | Consommation 2011 | 121 585 | 21 385 122 |  | 21 506 707 |
 | Total des AE prévues en LFI |  |  | 939 810 | 1 203 226 987 | 1 204 166 797 | 1 204 166 797 |
@@ -724,9 +721,8 @@ Indicateur 1.6 « Part des ménages hébergés grâce à l’ALT1 (Allocation lo
 | + |  | Consommation 2011 | 56 194 066 | 1 068 658 787 |  | 1 124 852 853 |
 | 13 | Aide alimentaire | Prévision LFI 2011 |  | 22 493 000 | 22 493 000 | 22 493 000 |
 | + |  | Consommation 2011 | 606 949 | 25 612 820 |  | 26 219 769 |
-| 14 | Conduite et animation des politiques de l’hébergement et de | Prévision LFI 2011 | 939 810 | 15 005 487 | 15 945 297 | 15 945 297 |
+| 14 | Conduite et animation des politiques de l’hébergement et de l’inclusion sociale | Prévision LFI 2011 | 939 810 | 15 005 487 | 15 945 297 | 15 945 297 |
 | + |  | Consommation 2011 | 1 077 880 | 16 434 869 |  | 17 512 749 |
-| + | l’inclusion sociale |  |  |  |  |  |
 | 15 | Rapatriés | Prévision LFI 2011 |  | 14 300 000 | 14 300 000 | 14 300 000 |
 | + |  | Consommation 2011 | 104 063 | 21 460 565 |  | 21 564 628 |
 | Total des CP prévus en LFI |  |  | 939 810 | 1 203 226 987 | 1 204 166 797 | 1 204 166 797 |
@@ -990,9 +986,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (10)
 | + |  | Consommation |  | 1 168 490 585 | 1 168 490 585 |  | 1 169 894 882 | 1 169 894 882 |
 | 13 | Aide alimentaire | Prévision LFI |  | 22 884 200 | 22 884 200 |  | 22 884 200 | 22 884 200 |
 | + |  | Consommation |  | 22 601 495 | 22 601 495 |  | 22 648 109 | 22 648 109 |
-| 14 | Conduite et animation des politiques de l’hébergement et | Prévision LFI |  | 15 284 797 | 15 284 797 |  | 15 284 797 | 15 284 797 |
+| 14 | Conduite et animation des politiques de l’hébergement et de l’inclusion sociale | Prévision LFI |  | 15 284 797 | 15 284 797 |  | 15 284 797 | 15 284 797 |
 | + |  | Consommation |  | 18 181 928 | 18 181 928 |  | 18 095 526 | 18 095 526 |
-| + | de l’inclusion sociale |  |  |  |  |  |  |  |
 | 15 | Rapatriés | Prévision LFI |  | 14 100 000 | 14 100 000 |  | 14 100 000 | 14 100 000 |
 | + |  | Consommation |  | 21 600 677 | 21 600 677 |  | 21 822 540 | 21 822 540 |
 | Total des crédits prévus en LFI |  |  |  | 1 206 253 547 | 1 206 253 547 |  | 1 206 253 547 | 1 206 253 547 |
@@ -2135,9 +2130,8 @@ L’appréciation sur la qualité des consultations est excellente : la compéte
 | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2012 | 5 470 030 000 | 5 470 030 000 |
 | + |  | Consommation 2012 | 5 734 000 000 |  |
-| 02 | Information relative au logement et accompagnement des publics en | Prévision LFI 2012 | 8 177 727 | 8 177 727 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2012 | 8 177 727 | 8 177 727 |
 | + |  | Consommation 2012 | 7 714 643 |  |
-| + | difficulté |  |  |  |
 | 03 | Garantie des risques locatifs | Prévision LFI 2012 | 12 000 000 | 12 000 000 |
 | + |  | Consommation 2012 | 7 930 408 |  |
 | Total des AE prévues en LFI |  |  | 5 490 207 727 | 5 490 207 727 |
@@ -2156,9 +2150,8 @@ L’appréciation sur la qualité des consultations est excellente : la compéte
 | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2012 | 5 470 030 000 | 5 470 030 000 |
 | + |  | Consommation 2012 | 5 734 000 000 |  |
-| 02 | Information relative au logement et accompagnement des publics en | Prévision LFI 2012 | 8 177 727 | 8 177 727 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2012 | 8 177 727 | 8 177 727 |
 | + |  | Consommation 2012 | 7 714 643 |  |
-| + | difficulté |  |  |  |
 | 03 | Garantie des risques locatifs | Prévision LFI 2012 | 12 000 000 | 12 000 000 |
 | + |  | Consommation 2012 | 7 930 408 |  |
 | Total des CP prévus en LFI |  |  | 5 490 207 727 | 5 490 207 727 |
@@ -2182,9 +2175,8 @@ L’appréciation sur la qualité des consultations est excellente : la compéte
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2011 |  | 5 277 007 000 | 5 277 007 000 | 5 277 007 000 |
 | + |  | Consommation 2011 |  | 5 535 417 729 |  | 5 535 417 729 |
-| 02 | Information relative au logement et accompagnement des publics en | Prévision LFI 2011 | 0 | 8 382 585 | 8 382 585 | 8 382 585 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2011 | 0 | 8 382 585 | 8 382 585 | 8 382 585 |
 | + |  | Consommation 2011 |  | 7 979 705 |  | 7 979 705 |
-| + | difficulté |  |  |  |  |  |
 | 03 | Garantie des risques locatifs |  |  | 16 000 000 | 16 000 000 | 16 000 000 |
 | Total des AE prévues en LFI |  |  | 0 | 5 301 389 585 | 5 301 389 585 | 5 301 389 585 |
 | Total des AE consommées |  |  |  | 5 543 397 434 |  | 5 543 397 434 |
@@ -2199,9 +2191,8 @@ L’appréciation sur la qualité des consultations est excellente : la compéte
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2011 |  | 5 277 007 000 | 5 277 007 000 | 5 277 007 000 |
 | + |  | Consommation 2011 |  | 5 535 417 729 |  | 5 535 417 729 |
-| 02 | Information relative au logement et accompagnement des publics en | Prévision LFI 2011 | 0 | 8 382 585 | 8 382 585 | 8 382 585 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2011 | 0 | 8 382 585 | 8 382 585 | 8 382 585 |
 | + |  | Consommation 2011 |  | 8 534 659 |  | 8 534 659 |
-| + | difficulté |  |  |  |  |  |
 | 03 | Garantie des risques locatifs |  |  | 16 000 000 | 16 000 000 | 16 000 000 |
 | Total des CP prévus en LFI |  |  | 0 | 5 301 389 585 | 5 301 389 585 | 5 301 389 585 |
 | Total des CP consommés |  |  |  | 5 543 952 388 |  | 5 543 952 388 |
@@ -2336,9 +2327,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI |  | 5 470 030 000 | 5 470 030 000 |  | 5 470 030 000 | 5 470 030 000 |
 | + |  | Consommation |  | 5 734 000 000 | 5 734 000 000 |  | 5 734 000 000 | 5 734 000 000 |
-| 02 | Information relative au logement et accompagnement des publics | Prévision LFI |  | 8 177 727 | 8 177 727 |  | 8 177 727 | 8 177 727 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté | Prévision LFI |  | 8 177 727 | 8 177 727 |  | 8 177 727 | 8 177 727 |
 | + |  | Consommation |  | 7 714 643 | 7 714 643 |  | 7 714 643 | 7 714 643 |
-| + | en difficulté |  |  |  |  |  |  |  |
 | 03 | Garantie des risques locatifs | Prévision LFI |  | 12 000 000 | 12 000 000 |  | 12 000 000 | 12 000 000 |
 | + |  | Consommation |  | 7 930 408 | 7 930 408 |  | 7 930 408 | 7 930 408 |
 | Total des crédits prévus en LFI |  |  |  | 5 490 207 727 | 5 490 207 727 |  | 5 490 207 727 | 5 490 207 727 |
@@ -3058,9 +3048,8 @@ Cependant, cette tendance baissière devrait continuer à être observée dans l
 | 02 | Soutien à l’accession à la propriété | Prévision LFI 2012 | 4 500 000 |  | 1 500 |  | 4 501 500 | 4 501 500 |
 | + |  | Consommation 2012 | 4 230 000 |  | -330 726 |  | 3 899 274 |  |
 | 03 | Lutte contre l’habitat indigne |  | 1 705 500 |  | 3 946 644 | 1 003 | 5 653 171 |  |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2012 | 15 000 000 |  | 6 910 298 |  | 21 910 298 | 21 910 298 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2012 | 15 000 000 |  | 6 910 298 |  | 21 910 298 | 21 910 298 |
 | + |  | Consommation 2012 | 27 602 764 | 35 880 | 1 085 427 |  | 28 724 071 |  |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2012 | 10 801 868 |  | 19 720 |  | 10 821 588 | 13 951 588 |
 | + |  | Consommation 2012 | 9 196 146 | 1 800 653 | 3 198 996 |  | 14 195 795 |  |
 | Total des AE prévues en LFI |  |  | 34 201 868 |  | 461 934 218 |  | 496 136 086 | 499 266 086 |
@@ -3084,9 +3073,8 @@ Consommations sur le titre 1 : 24
 | 02 | Soutien à l’accession à la propriété | Prévision LFI 2012 | 4 500 000 |  | 1 500 |  | 4 501 500 | 4 501 500 |
 | + |  | Consommation 2012 | 4 230 000 |  | 1 205 701 |  | 5 435 701 |  |
 | 03 | Lutte contre l’habitat indigne |  | 1 620 702 |  | 3 477 029 | 1 003 | 5 098 734 |  |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2012 | 15 000 000 |  | 6 910 298 |  | 21 910 298 | 21 910 298 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2012 | 15 000 000 |  | 6 910 298 |  | 21 910 298 | 21 910 298 |
 | + |  | Consommation 2012 | 17 882 272 | 35 880 | 2 205 975 |  | 20 124 127 |  |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2012 | 10 801 868 |  | 19 720 |  | 10 821 588 | 13 951 588 |
 | + |  | Consommation 2012 | 8 457 464 | 1 871 257 | 3 104 407 |  | 13 433 128 |  |
 | Total des CP prévus en LFI |  |  | 34 201 868 |  | 325 647 718 |  | 359 849 586 | 502 979 586 |
@@ -3114,9 +3102,8 @@ Consommations sur le titre 1 : 24
 | + |  | Consommation 2011 | -34 909 972 | 240 385 | -21 147 054 |  |  | -55 816 641 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2011 |  |  |  |  |  | 10 000 000 |
 | + |  | Consommation 2011 | 276 186 | 13 145 | -3 347 757 | 1 430 |  | -3 056 996 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2011 | 10 000 000 |  | 6 820 984 |  | 16 820 984 | 16 820 984 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2011 | 10 000 000 |  | 6 820 984 |  | 16 820 984 | 16 820 984 |
 | + |  | Consommation 2011 | 15 151 013 |  | 1 709 532 |  |  | 16 860 545 |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2011 | 11 879 016 |  |  |  | 11 879 016 | 15 009 016 |
 | + |  | Consommation 2011 | 11 715 827 | 2 320 224 | 4 559 363 |  |  | 18 595 414 |
 | Total des AE prévues en LFI |  |  | 30 579 016 |  | 511 393 238 |  | 541 972 254 | 555 102 254 |
@@ -3136,9 +3123,8 @@ Consommations sur le titre 1 : 24
 | + |  | Consommation 2011 | 4 428 524 | 240 385 | 9 345 665 |  |  | 14 014 574 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2011 |  |  |  |  |  | 10 000 000 |
 | + |  | Consommation 2011 | 1 244 528 | 13 145 | 3 818 846 | 1 430 |  | 5 077 957 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2011 | 10 000 000 |  | 6 820 984 |  | 16 820 984 | 16 820 984 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2011 | 10 000 000 |  | 6 820 984 |  | 16 820 984 | 16 820 984 |
 | + |  | Consommation 2011 | 14 095 149 |  | 2 347 852 |  |  | 16 443 001 |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2011 | 11 879 016 |  |  |  | 11 879 016 | 15 009 016 |
 | + |  | Consommation 2011 | 16 357 194 | 1 719 391 | 3 599 799 |  |  | 21 676 384 |
 | Total des CP prévus en LFI |  |  | 30 579 016 |  | 471 386 966 |  | 501 965 982 | 595 095 982 |
@@ -3565,9 +3551,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 | 02 | Soutien à l’accession à la propriété | Prévision LFI |  | 4 501 500 | 4 501 500 |  | 4 501 500 | 4 501 500 |
 | + |  | Consommation |  | 3 899 274 | 3 899 274 |  | 5 435 701 | 5 435 701 |
 | 03 | Lutte contre l’habitat indigne |  |  | 5 653 171 | 5 653 171 |  | 5 098 734 | 5 098 734 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de | Prévision LFI |  | 21 910 298 | 21 910 298 |  | 21 910 298 | 21 910 298 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI |  | 21 910 298 | 21 910 298 |  | 21 910 298 | 21 910 298 |
 | + |  | Consommation |  | 28 724 071 | 28 724 071 |  | 20 124 127 | 20 124 127 |
-| + | la construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI |  | 10 821 588 | 13 951 588 |  | 10 821 588 | 13 951 588 |
 | + |  | Consommation |  | 14 195 795 | 14 195 795 |  | 13 433 128 | 13 433 128 |
 | Total des crédits prévus en LFI |  |  |  | 496 136 086 | 499 266 086 |  | 359 849 586 | 502 979 586 |
@@ -4931,8 +4916,8 @@ La baisse légère de l’indicateur « Nombre de plus-cd engagés par rapport a
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Actions territorialisées et | Prévision LFI 2012 | 0 | 355 179 943 | 355 179 943 | 355 179 943 |
-| + | Dispositifs spécifiques de la politique de la ville | Consommation 2012 |  | 328 682 062 | 328 682 062 |  |
+| 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2012 | 0 | 355 179 943 | 355 179 943 | 355 179 943 |
+| + |  | Consommation 2012 |  | 328 682 062 | 328 682 062 |  |
 | 02 | Revitalisation économique et emploi | Prévision LFI 2012 | 23 700 000 | 121 149 502 | 144 849 502 | 144 849 502 |
 | + |  | Consommation 2012 | 23 772 466 | 117 886 666 | 141 659 132 |  |
 | 03 | Stratégie, ressources et évaluation | Prévision LFI 2012 | 12 635 277 | 9 760 000 | 22 395 277 | 22 395 277 |
@@ -4955,8 +4940,8 @@ La baisse légère de l’indicateur « Nombre de plus-cd engagés par rapport a
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Actions territorialisées et | Prévision LFI 2012 | 0 | 354 979 943 | 354 979 943 | 354 979 943 |
-| + | Dispositifs spécifiques de la politique de la ville | Consommation 2012 |  | 329 070 829 | 329 070 829 |  |
+| 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2012 | 0 | 354 979 943 | 354 979 943 | 354 979 943 |
+| + |  | Consommation 2012 |  | 329 070 829 | 329 070 829 |  |
 | 02 | Revitalisation économique et emploi | Prévision LFI 2012 | 23 700 000 | 121 149 502 | 144 849 502 | 144 849 502 |
 | + |  | Consommation 2012 | 23 772 466 | 117 886 666 | 141 659 132 |  |
 | 03 | Stratégie, ressources et évaluation | Prévision LFI 2012 | 12 637 387 | 9 900 000 | 22 537 387 | 22 537 387 |
@@ -4984,8 +4969,8 @@ La baisse légère de l’indicateur « Nombre de plus-cd engagés par rapport a
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Actions territorialisées et | Prévision LFI 2011 |  | 366 379 400 | 366 379 400 | 366 379 400 |
-| + | Dispositifs spécifiques de la politique de la ville | Consommation 2011 | 9 994 | 358 901 103 |  | 358 911 097 |
+| 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2011 |  | 366 379 400 | 366 379 400 | 366 379 400 |
+| + |  | Consommation 2011 | 9 994 | 358 901 103 |  | 358 911 097 |
 | 02 | Revitalisation économique et emploi | Prévision LFI 2011 | 24 400 000 | 197 759 500 | 222 159 500 | 222 159 500 |
 | + |  | Consommation 2011 | 23 694 840 | 151 732 632 |  | 175 427 472 |
 | 03 | Stratégie, ressources et évaluation | Prévision LFI 2011 | 13 700 000 | 9 901 500 | 23 601 500 | 23 601 500 |
@@ -5005,8 +4990,8 @@ La baisse légère de l’indicateur « Nombre de plus-cd engagés par rapport a
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Actions territorialisées et | Prévision LFI 2011 |  | 365 879 400 | 365 879 400 | 365 879 400 |
-| + | Dispositifs spécifiques de la politique de la ville | Consommation 2011 | 9 994 | 358 220 718 |  | 358 230 712 |
+| 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2011 |  | 365 879 400 | 365 879 400 | 365 879 400 |
+| + |  | Consommation 2011 | 9 994 | 358 220 718 |  | 358 230 712 |
 | 02 | Revitalisation économique et emploi | Prévision LFI 2011 | 24 400 000 | 197 759 500 | 222 159 500 | 222 159 500 |
 | + |  | Consommation 2011 | 23 694 840 | 151 732 632 |  | 175 427 472 |
 | 03 | Stratégie, ressources et évaluation | Prévision LFI 2011 | 13 700 000 | 9 301 500 | 23 001 500 | 23 001 500 |
@@ -5252,8 +5237,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Actions territorialisées et | Prévision LFI |  | 355 179 943 | 355 179 943 |  | 354 979 943 | 354 979 943 |
-| + | Dispositifs spécifiques de la politique de la ville | Consommation |  | 328 682 062 | 328 682 062 |  | 329 070 829 | 329 070 829 |
+| 01 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI |  | 355 179 943 | 355 179 943 |  | 354 979 943 | 354 979 943 |
+| + |  | Consommation |  | 328 682 062 | 328 682 062 |  | 329 070 829 | 329 070 829 |
 | 02 | Revitalisation économique et emploi | Prévision LFI |  | 144 849 502 | 144 849 502 |  | 144 849 502 | 144 849 502 |
 | + |  | Consommation |  | 141 659 132 | 141 659 132 |  | 141 659 132 | 141 659 132 |
 | 03 | Stratégie, ressources et évaluation | Prévision LFI |  | 22 395 277 | 22 395 277 |  | 22 537 387 | 22 537 387 |
@@ -6291,9 +6276,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | + | Consommation | 7 612 | 12 860 |  | 108 | 20 580 |
 | PNRQAD | Prévision |  |  | 1 500 |  | 1 500 |
 | + | Consommation |  |  | 501 |  | 501 |
-| PNRU | Prévision |  |  | 1 350 000 |  | 1 350 000 |
+| PNRU PNRU - Plan de relance | Prévision |  |  | 1 350 000 |  | 1 350 000 |
 | + | Consommation |  |  | 1 164 655 |  | 1 164 655 |
-| + PNRU - Plan de relance |  |  |  |  |  |  |
 | Total des crédits prévus |  | 7 997 | 15 823 | 1 352 895 | 367 | 1 377 082 |
 | Total des crédits consommés |  | 7 612 | 12 860 | 1 168 039 | 108 | 1 188 619 |
 <!-- /tableau -->

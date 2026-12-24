@@ -980,9 +980,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2025 | 287 065 574 | -0,09 % |  | 287 065 574 | -0,09 % |  |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2024 | 362 536 366 |  |  | 362 536 366 |  |  |
 | + | PLF 2025 | 341 482 249 | -5,81 % |  | 341 482 249 | -5,81 % |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de | LFI 2024 | 113 153 342 |  |  | 113 153 342 |  |  |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2024 | 113 153 342 |  |  | 113 153 342 |  |  |
 | + | PLF 2025 | 118 686 597 | \+4,89 % |  | 118 686 597 | \+4,89 % |  |
-| + l'information et de la communication |  |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2024 | 615 890 209 |  |  | 615 890 209 |  |  |
 | + | PLF 2025 | 656 121 876 | \+6,53 % |  | 656 121 876 | \+6,53 % |  |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2024 | 273 423 036 |  |  | 273 423 036 |  |  |
@@ -1007,9 +1006,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2025 | 16 223 403 |  |  | 16 223 403 |  |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2024 | 1 551 198 |  |  | 1 551 198 |  |  |
 | + | PLF 2025 | 1 551 198 |  |  | 1 551 198 |  |  |
-| 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et | LFI 2024 | 1 551 198 |  |  | 1 551 198 |  |  |
+| 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2024 | 1 551 198 |  |  | 1 551 198 |  |  |
 | + | PLF 2025 | 1 551 198 |  |  | 1 551 198 |  |  |
-| + du travail (ANSES) |  |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2024 | 70 000 000 |  |  | 129 900 000 |  |  |
 | + | PLF 2025 | 65 000 000 | -7,14 % |  | 54 589 738 | -57,98 % |  |
 | 14-01 – Recherches en amont | LFI 2024 | 59 500 000 |  |  | 110 415 000 |  |  |
@@ -1038,8 +1036,8 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 | + | PLF 2025 | 107 396 | -11,26 % |  | 107 396 | -98,99 % |  |
 | 191 – Recherche duale (civile et militaire) | LFI 2024 | 150 019 167 |  |  | 150 019 167 |  |  |
 | + | PLF 2025 | 150 019 167 |  |  | 150 019 167 |  |  |
-| 01 – Recherche duale en lutte contre la menace | LFI 2024 | 12 000 000 |  |  | 12 000 000 |  |  |
-| + NRBC-E | PLF 2025 | 12 000 000 |  |  | 12 000 000 |  |  |
+| 01 – Recherche duale en lutte contre la menace NRBC-E | LFI 2024 | 12 000 000 |  |  | 12 000 000 |  |  |
+| + | PLF 2025 | 12 000 000 |  |  | 12 000 000 |  |  |
 | 03 – Recherche duale dans le domaine aérospatial | LFI 2024 | 127 701 136 |  |  | 127 701 136 |  |  |
 | + | PLF 2025 | 127 701 136 |  |  | 127 701 136 |  |  |
 | 04 – Autres recherches et développements technologiques duaux | LFI 2024 | 10 318 031 |  |  | 10 318 031 |  |  |
@@ -6435,28 +6433,22 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 40 000 000 | 0 | 1 429 700 000 | 0 | 1 469 700 000 | 0 |
 | 11 – Recherches interdisciplinaires et transversales | LFI 2024 | 82 765 740 | 0 | 0 | 0 | 82 765 740 | 0 |
 | + | PLF 2025 | 83 838 180 | 0 | 0 | 0 | 83 838 180 | 0 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des | LFI 2024 | 171 520 900 | 0 | 0 | 0 | 171 520 900 | 0 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | LFI 2024 | 171 520 900 | 0 | 0 | 0 | 171 520 900 | 0 |
 | + | PLF 2025 | 175 295 920 | 0 | 0 | 0 | 175 295 920 | 0 |
-| + technologies |  |  |  |  |  |  |  |
 | 13 – Grandes infrastructures de recherche | LFI 2024 | 241 780 000 | 120 000 000 | 15 925 000 | 0 | 377 705 000 | 0 |
 | + | PLF 2025 | 241 780 000 | 120 000 000 | 15 925 000 | 0 | 377 705 000 | 0 |
 | 14 – Moyens généraux et d'appui à la recherche | LFI 2024 | 1 140 064 180 | 0 | 0 | 0 | 1 140 064 180 | 0 |
 | + | PLF 2025 | 1 152 840 920 | 0 | 0 | 0 | 1 152 840 920 | 0 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie | LFI 2024 | 1 253 622 000 | 0 | 111 093 106 | 0 | 1 364 715 106 | 0 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | LFI 2024 | 1 253 622 000 | 0 | 111 093 106 | 0 | 1 364 715 106 | 0 |
 | + | PLF 2025 | 1 254 055 900 | 0 | 113 920 127 | 0 | 1 367 976 027 | 0 |
-| + et de la santé |  |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | LFI 2024 | 1 102 940 400 | 0 | 626 000 | 0 | 1 103 566 400 | 0 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | LFI 2024 | 1 102 940 400 | 0 | 626 000 | 0 | 1 103 566 400 | 0 |
 | + | PLF 2025 | 1 122 648 520 | 0 | 626 000 | 0 | 1 123 274 520 | 0 |
-| + techniques de l'information |  |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | LFI 2024 | 420 550 400 | 0 | 479 006 926 | 0 | 899 557 326 | 0 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | LFI 2024 | 420 550 400 | 0 | 479 006 926 | 0 | 899 557 326 | 0 |
 | + | PLF 2025 | 425 696 720 | 0 | 471 782 039 | 0 | 897 478 759 | 0 |
-| + l'énergie |  |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | LFI 2024 | 1 169 058 160 | 0 | 69 389 968 | 0 | 1 238 448 128 | 0 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | LFI 2024 | 1 169 058 160 | 0 | 69 389 968 | 0 | 1 238 448 128 | 0 |
 | + | PLF 2025 | 1 190 405 840 | 0 | 73 787 834 | 0 | 1 264 193 674 | 0 |
-| + l'environnement |  |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines | LFI 2024 | 449 760 220 | 0 | 1 221 000 | 0 | 450 981 220 | 0 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | LFI 2024 | 449 760 220 | 0 | 1 221 000 | 0 | 450 981 220 | 0 |
 | + | PLF 2025 | 454 693 000 | 0 | 1 221 000 | 0 | 455 914 000 | 0 |
-| + et sciences sociales |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 6 284 875 395 | 176 172 903 | 2 181 651 207 | 0 | 8 642 699 505 | 0 |
 | + | PLF 2025 | 6 277 592 322 | 180 895 701 | 2 242 617 289 | 0 | 8 701 105 312 | 0 |
 <!-- /tableau -->
@@ -6474,28 +6466,22 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 40 000 000 | 0 | 1 046 000 000 | 0 | 1 086 000 000 | 0 |
 | 11 – Recherches interdisciplinaires et transversales | LFI 2024 | 82 765 740 | 0 | 0 | 0 | 82 765 740 | 0 |
 | + | PLF 2025 | 83 838 180 | 0 | 0 | 0 | 83 838 180 | 0 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des | LFI 2024 | 171 520 900 | 0 | 0 | 0 | 171 520 900 | 0 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | LFI 2024 | 171 520 900 | 0 | 0 | 0 | 171 520 900 | 0 |
 | + | PLF 2025 | 175 295 920 | 0 | 0 | 0 | 175 295 920 | 0 |
-| + technologies |  |  |  |  |  |  |  |
 | 13 – Grandes infrastructures de recherche | LFI 2024 | 241 780 000 | 40 000 000 | 15 925 000 | 20 000 000 | 317 705 000 | 0 |
 | + | PLF 2025 | 241 780 000 | 80 000 000 | 15 925 000 | 0 | 337 705 000 | 0 |
 | 14 – Moyens généraux et d'appui à la recherche | LFI 2024 | 1 140 064 180 | 0 | 0 | 0 | 1 140 064 180 | 0 |
 | + | PLF 2025 | 1 152 840 920 | 0 | 0 | 0 | 1 152 840 920 | 0 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie | LFI 2024 | 1 253 622 000 | 0 | 111 093 106 | 0 | 1 364 715 106 | 0 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | LFI 2024 | 1 253 622 000 | 0 | 111 093 106 | 0 | 1 364 715 106 | 0 |
 | + | PLF 2025 | 1 254 055 900 | 0 | 113 920 127 | 0 | 1 367 976 027 | 0 |
-| + et de la santé |  |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | LFI 2024 | 1 102 940 400 | 0 | 626 000 | 0 | 1 103 566 400 | 0 |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | LFI 2024 | 1 102 940 400 | 0 | 626 000 | 0 | 1 103 566 400 | 0 |
 | + | PLF 2025 | 1 122 648 520 | 0 | 626 000 | 0 | 1 123 274 520 | 0 |
-| + techniques de l'information |  |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | LFI 2024 | 420 550 400 | 0 | 479 006 926 | 0 | 899 557 326 | 0 |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | LFI 2024 | 420 550 400 | 0 | 479 006 926 | 0 | 899 557 326 | 0 |
 | + | PLF 2025 | 425 696 720 | 0 | 471 782 039 | 0 | 897 478 759 | 0 |
-| + l'énergie |  |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | LFI 2024 | 1 169 058 160 | 0 | 69 389 968 | 0 | 1 238 448 128 | 0 |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | LFI 2024 | 1 169 058 160 | 0 | 69 389 968 | 0 | 1 238 448 128 | 0 |
 | + | PLF 2025 | 1 190 405 840 | 0 | 73 787 834 | 0 | 1 264 193 674 | 0 |
-| + l'environnement |  |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines | LFI 2024 | 449 760 220 | 0 | 1 221 000 | 0 | 450 981 220 | 0 |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | LFI 2024 | 449 760 220 | 0 | 1 221 000 | 0 | 450 981 220 | 0 |
 | + | PLF 2025 | 454 693 000 | 0 | 1 221 000 | 0 | 455 914 000 | 0 |
-| + et sciences sociales |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 6 280 204 475 | 79 755 881 | 1 821 441 278 | 20 000 000 | 8 201 401 634 | 0 |
 | + | PLF 2025 | 6 277 012 319 | 124 140 518 | 1 858 654 604 | 0 | 8 259 807 441 | 0 |
 <!-- /tableau -->
@@ -9564,9 +9550,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 52 643 413 | 9 824 762 | 224 597 399 | 287 065 574 | 0 |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2024 | 115 304 150 | 35 570 417 | 211 661 799 | 362 536 366 | 0 |
 | + | PLF 2025 | 129 967 883 | 26 905 119 | 184 609 247 | 341 482 249 | 0 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | LFI 2024 | 37 834 174 | 0 | 75 319 168 | 113 153 342 | 0 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2024 | 37 834 174 | 0 | 75 319 168 | 113 153 342 | 0 |
 | + | PLF 2025 | 22 897 744 | 0 | 95 788 853 | 118 686 597 | 0 |
-| + communication |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2024 | 134 636 997 | 0 | 481 253 212 | 615 890 209 | 0 |
 | + | PLF 2025 | 180 185 989 | 0 | 475 935 887 | 656 121 876 | 0 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2024 | 234 696 608 | 0 | 38 726 428 | 273 423 036 | 0 |
@@ -9590,9 +9575,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 52 643 413 | 9 824 762 | 224 597 399 | 287 065 574 | 0 |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2024 | 115 304 150 | 35 570 417 | 211 661 799 | 362 536 366 | 0 |
 | + | PLF 2025 | 129 967 883 | 26 905 119 | 184 609 247 | 341 482 249 | 0 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | LFI 2024 | 37 834 174 | 0 | 75 319 168 | 113 153 342 | 0 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2024 | 37 834 174 | 0 | 75 319 168 | 113 153 342 | 0 |
 | + | PLF 2025 | 22 897 744 | 0 | 95 788 853 | 118 686 597 | 0 |
-| + communication |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2024 | 134 636 997 | 0 | 481 253 212 | 615 890 209 | 0 |
 | + | PLF 2025 | 180 185 989 | 0 | 475 935 887 | 656 121 876 | 0 |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2024 | 234 696 608 | 0 | 38 726 428 | 273 423 036 | 0 |
@@ -10577,8 +10561,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
 | › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2024 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
 | + | PLF 2025 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | LFI 2024 | 182 615 668 | 0 | 0 | 182 615 668 | 0 |
-| + (IRSN) | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | LFI 2024 | 182 615 668 | 0 | 0 | 182 615 668 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2024 | 85 310 044 | 0 | 16 223 403 | 101 533 447 | 0 |
 | + | PLF 2025 | 84 839 237 | 0 | 16 223 403 | 101 062 640 | 0 |
 | › 12.01 – Université Gustave Eiffel | LFI 2024 | 85 310 044 | 0 | 0 | 85 310 044 | 0 |
@@ -10587,27 +10571,26 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
 | + | PLF 2025 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
 | + | PLF 2025 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| + (ANSES) |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2024 | 0 | 59 500 000 | 10 500 000 | 70 000 000 | 0 |
 | + | PLF 2025 | 0 | 48 481 481 | 16 518 519 | 65 000 000 | 0 |
 | › 14.01 – Recherches en amont | LFI 2024 | 0 | 59 500 000 | 0 | 59 500 000 | 0 |
 | + | PLF 2025 | 0 | 48 481 481 | 0 | 48 481 481 | 0 |
 | › 14.03 – Equipementier | LFI 2024 | 0 | 0 | 10 500 000 | 10 500 000 | 0 |
 | + | PLF 2025 | 0 | 0 | 16 518 519 | 16 518 519 | 0 |
-| 15 – Charges nucléaires de long terme des installations du | LFI 2024 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
-| + CEA | PLF 2025 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| 15 – Charges nucléaires de long terme des installations du CEA | LFI 2024 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| + | PLF 2025 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2024 | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
 | + | PLF 2025 | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | LFI 2024 | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
 | + | PLF 2025 | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2024 | 188 216 691 | 0 | 0 | 188 216 691 | 0 |
 | + | PLF 2025 | 185 290 752 | 0 | 0 | 185 290 752 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | LFI 2024 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| + (CEA) | PLF 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | LFI 2024 | 127 216 691 | 0 | 0 | 127 216 691 | 0 |
-| + (IFPEN) | PLF 2025 | 124 290 752 | 0 | 0 | 124 290 752 | 0 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2024 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| + | PLF 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2024 | 127 216 691 | 0 | 0 | 127 216 691 | 0 |
+| + | PLF 2025 | 124 290 752 | 0 | 0 | 124 290 752 | 0 |
 | Totaux | LFI 2024 | 1 802 359 816 | 59 500 000 | 26 723 403 | 1 888 583 219 | 0 |
 | + | PLF 2025 | 1 557 381 996 | 48 481 481 | 32 741 922 | 1 638 605 399 | 0 |
 <!-- /tableau -->
@@ -10626,8 +10609,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
 | › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2024 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
 | + | PLF 2025 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | LFI 2024 | 182 615 668 | 0 | 0 | 182 615 668 | 0 |
-| + (IRSN) | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | LFI 2024 | 182 615 668 | 0 | 0 | 182 615 668 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2024 | 85 310 044 | 0 | 16 223 403 | 101 533 447 | 0 |
 | + | PLF 2025 | 84 839 237 | 0 | 16 223 403 | 101 062 640 | 0 |
 | › 12.01 – Université Gustave Eiffel | LFI 2024 | 85 310 044 | 0 | 0 | 85 310 044 | 0 |
@@ -10636,27 +10619,26 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
 | + | PLF 2025 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
 | + | PLF 2025 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| + (ANSES) |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2024 | 0 | 110 415 000 | 19 485 000 | 129 900 000 | 0 |
 | + | PLF 2025 | 0 | 35 426 227 | 19 163 511 | 54 589 738 | 0 |
 | › 14.01 – Recherches en amont | LFI 2024 | 0 | 110 415 000 | 0 | 110 415 000 | 0 |
 | + | PLF 2025 | 0 | 35 426 227 | 0 | 35 426 227 | 0 |
 | › 14.03 – Equipementier | LFI 2024 | 0 | 0 | 19 485 000 | 19 485 000 | 0 |
 | + | PLF 2025 | 0 | 0 | 19 163 511 | 19 163 511 | 0 |
-| 15 – Charges nucléaires de long terme des installations du | LFI 2024 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
-| + CEA | PLF 2025 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| 15 – Charges nucléaires de long terme des installations du CEA | LFI 2024 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| + | PLF 2025 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2024 | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
 | + | PLF 2025 | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | LFI 2024 | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
 | + | PLF 2025 | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2024 | 188 216 691 | 0 | 0 | 188 216 691 | 0 |
 | + | PLF 2025 | 185 290 752 | 0 | 0 | 185 290 752 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | LFI 2024 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| + (CEA) | PLF 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | LFI 2024 | 127 216 691 | 0 | 0 | 127 216 691 | 0 |
-| + (IFPEN) | PLF 2025 | 124 290 752 | 0 | 0 | 124 290 752 | 0 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2024 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| + | PLF 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2024 | 127 216 691 | 0 | 0 | 127 216 691 | 0 |
+| + | PLF 2025 | 124 290 752 | 0 | 0 | 124 290 752 | 0 |
 | Totaux | LFI 2024 | 1 802 359 816 | 110 415 000 | 35 708 403 | 1 948 483 219 | 0 |
 | + | PLF 2025 | 1 557 381 996 | 35 426 227 | 35 386 914 | 1 628 195 137 | 0 |
 <!-- /tableau -->

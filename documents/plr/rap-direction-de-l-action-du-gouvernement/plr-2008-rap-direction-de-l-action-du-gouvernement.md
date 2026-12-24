@@ -140,8 +140,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 71 886 818 | 69 310 332 | 71 063 134 | 76 108 536 |
 | › 11 Stratégie et prospective | Prévision LFI y.c. FDC et ADP | 26 239 849 | 30 034 372 | 26 239 849 | 30 034 372 |
 | + | Consommation | 23 601 365 | 27 619 948 | 23 111 013 | 24 939 668 |
-| › 12 Haute autorité de lutte contre les discriminations et pour l’égalité | Prévision LFI y.c. FDC et ADP | 11 600 000 | 11 532 288 | 11 600 000 | 11 532 288 |
-| + (nouveau) | Consommation | 12 325 052 | 8 185 914 | 11 647 949 | 8 449 527 |
+| › 12 Haute autorité de lutte contre les discriminations et pour l’égalité (nouveau) | Prévision LFI y.c. FDC et ADP | 11 600 000 | 11 532 288 | 11 600 000 | 11 532 288 |
+| + | Consommation | 12 325 052 | 8 185 914 | 11 647 949 | 8 449 527 |
 | › 13 Ordre de la Légion d’honneur (nouveau) | Prévision LFI y.c. FDC et ADP | 23 777 000 | 22 628 037 | 23 777 000 | 22 428 037 |
 | + | Consommation | 24 290 341 | 22 197 150 | 24 290 341 | 22 197 150 |
 | › 14 Ordre de la Libération (nouveau) | Prévision LFI y.c. FDC et ADP | 810 670 | 909 277 | 810 670 | 909 277 |
@@ -312,11 +312,10 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 | + |  | Consommation 2008 | 31 416 408 | 35 105 873 | 2 788 051 |  |  | 69 310 332 |  |
 | 11 | Stratégie et prospective | Prévision LFI 2008 | 14 150 000 | 10 194 150 |  | 5 590 222 |  | 29 934 372 | 30 034 372 |
 | + |  | Consommation 2008 | 13 667 533 | 8 292 386 | 74 598 | 5 585 431 |  | 27 619 948 |  |
-| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité | Prévision LFI 2008 | 5 200 000 | 6 332 288 |  |  |  | 11 532 288 | 11 532 288 |
+| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité (nouveau) | Prévision LFI 2008 | 5 200 000 | 6 332 288 |  |  |  | 11 532 288 | 11 532 288 |
 | + |  | Consommation 2008 | 1 984 787 | 5 586 598 | 44 279 | 570 000 | 250 | 8 185 914 |  |
-| + | (nouveau) |  |  |  |  |  |  |  |  |
-| 13 | Ordre de la Légion d’honneur | Prévision LFI 2008 |  | 22 628 037 |  |  |  | 22 628 037 | 22 628 037 |
-| + | (nouveau) | Consommation 2008 |  | 22 197 150 |  |  |  | 22 197 150 |  |
+| 13 | Ordre de la Légion d’honneur (nouveau) | Prévision LFI 2008 |  | 22 628 037 |  |  |  | 22 628 037 | 22 628 037 |
+| + |  | Consommation 2008 |  | 22 197 150 |  |  |  | 22 197 150 |  |
 | 14 | Ordre de la Libération (nouveau) | Prévision LFI 2008 |  | 909 277 |  |  |  | 909 277 | 909 277 |
 | + |  | Consommation 2008 |  | 903 739 |  |  |  | 903 739 |  |
 | Total des AE prévues en LFI |  |  | 165 754 875 | 186 974 972 | 64 950 976 | 19 594 481 |  | 437 275 304 | 438 105 304 |
@@ -355,11 +354,10 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 | 10 | Soutien |  | 32 157 778 31 416 408 | 38 403 987 40 633 866 | 7 170 899 4 058 262 |  |  | 77 732 664 76 108 536 | 77 772 664 |
 | 11 | Stratégie et prospective | Prévision LFI 2008 | 14 150 000 | 10 194 150 |  | 5 590 222 |  | 29 934 372 | 30 034 372 |
 | + |  | Consommation 2008 | 13 667 533 | 5 938 078 | 74 598 | 5 259 459 |  | 24 939 668 |  |
-| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité | Prévision LFI 2008 | 5 200 000 | 6 332 288 |  |  |  | 11 532 288 | 11 532 288 |
+| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité (nouveau) | Prévision LFI 2008 | 5 200 000 | 6 332 288 |  |  |  | 11 532 288 | 11 532 288 |
 | + |  | Consommation 2008 | 1 984 787 | 5 567 434 | 44 279 | 852 777 | 250 | 8 449 527 |  |
-| + | (nouveau) |  |  |  |  |  |  |  |  |
-| 13 | Ordre de la Légion d’honneur | Prévision LFI 2008 |  | 22 428 037 |  |  |  | 22 428 037 | 22 428 037 |
-| + | (nouveau) | Consommation 2008 |  | 22 197 150 |  |  |  | 22 197 150 |  |
+| 13 | Ordre de la Légion d’honneur (nouveau) | Prévision LFI 2008 |  | 22 428 037 |  |  |  | 22 428 037 | 22 428 037 |
+| + |  | Consommation 2008 |  | 22 197 150 |  |  |  | 22 197 150 |  |
 | 14 | Ordre de la Libération (nouveau) | Prévision LFI 2008 |  | 909 277 |  |  |  | 909 277 | 909 277 |
 | + |  | Consommation 2008 |  | 903 739 |  |  |  | 903 739 |  |
 | Total des CP prévus en LFI |  |  | 165 754 875 | 187 590 758 | 41 075 190 | 19 594 481 |  | 414 015 304 | 414 845 304 |
@@ -401,11 +399,10 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 | + |  | Consommation 2007 | 30 716 094 | 38 847 730 | 2 322 994 |  |  | 71 886 818 |
 | 11 | Stratégie et prospective | Prévision LFI 2007 | 13 600 000 | 6 773 470 |  | 5 766 379 | 26 139 849 | 26 239 849 |
 | + |  | Consommation 2007 | 12 225 982 | 5 851 943 | 211 714 | 5 311 726 |  | 23 601 365 |
-| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité | Prévision LFI 2007 | 6 200 000 | 5 400 000 |  |  | 11 600 000 | 11 600 000 |
+| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité (nouveau) | Prévision LFI 2007 | 6 200 000 | 5 400 000 |  |  | 11 600 000 | 11 600 000 |
 | + |  | Consommation 2007 | 4 489 952 | 6 144 265 | 10 618 | 1 680 217 |  | 12 325 052 |
-| + | (nouveau) |  |  |  |  |  |  |  |
-| 13 | Ordre de la Légion d’honneur | Prévision LFI 2007 |  | 23 777 000 |  |  | 23 777 000 | 23 777 000 |
-| + | (nouveau) | Consommation 2007 |  | 24 290 341 |  |  |  | 24 290 341 |
+| 13 | Ordre de la Légion d’honneur (nouveau) | Prévision LFI 2007 |  | 23 777 000 |  |  | 23 777 000 | 23 777 000 |
+| + |  | Consommation 2007 |  | 24 290 341 |  |  |  | 24 290 341 |
 | 14 | Ordre de la Libération (nouveau) | Prévision LFI 2007 |  | 810 670 |  |  | 810 670 | 810 670 |
 | + |  | Consommation 2007 |  | 802 858 |  |  |  | 802 858 |
 | Total des AE prévues en LFI |  |  | 166 133 071 | 171 895 094 | 61 104 312 | 18 689 373 | 417 821 850 | 418 065 070 |
@@ -442,11 +439,10 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 | + |  | Consommation 2007 | 30 716 094 | 36 253 852 | 4 093 188 |  |  | 71 063 134 |
 | 11 | Stratégie et prospective | Prévision LFI 2007 | 13 600 000 | 6 773 470 |  | 5 766 379 | 26 139 849 | 26 239 849 |
 | + |  | Consommation 2007 | 12 225 982 | 5 321 699 | 239 832 | 5 323 500 |  | 23 111 013 |
-| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité | Prévision LFI 2007 | 6 200 000 | 5 400 000 |  |  | 11 600 000 | 11 600 000 |
+| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité (nouveau) | Prévision LFI 2007 | 6 200 000 | 5 400 000 |  |  | 11 600 000 | 11 600 000 |
 | + |  | Consommation 2007 | 4 489 952 | 5 854 850 | 10 618 | 1 292 529 |  | 11 647 949 |
-| + | (nouveau) |  |  |  |  |  |  |  |
-| 13 | Ordre de la Légion d’honneur | Prévision LFI 2007 |  | 23 777 000 |  |  | 23 777 000 | 23 777 000 |
-| + | (nouveau) | Consommation 2007 |  | 24 290 341 |  |  |  | 24 290 341 |
+| 13 | Ordre de la Légion d’honneur (nouveau) | Prévision LFI 2007 |  | 23 777 000 |  |  | 23 777 000 | 23 777 000 |
+| + |  | Consommation 2007 |  | 24 290 341 |  |  |  | 24 290 341 |
 | 14 | Ordre de la Libération (nouveau) | Prévision LFI 2007 |  | 810 670 |  |  | 810 670 | 810 670 |
 | + |  | Consommation 2007 |  | 802 858 |  |  |  | 802 858 |
 | Total des CP prévus en LFI |  |  | 166 133 071 | 171 265 183 | 36 312 312 | 18 689 373 | 392 399 939 | 392 643 159 |
@@ -1029,11 +1025,10 @@ La fiabilisation de la méthode de comptabilisation des dossiers par la mise en 
 | + |  | Consommation | 31 416 408 | 37 893 924 | 69 310 332 | 31 416 408 | 44 692 128 | 76 108 536 |
 | 11 | Stratégie et prospective | Prévision LFI | 14 150 000 | 15 784 372 | 30 034 372 | 14 150 000 | 15 784 372 | 30 034 372 |
 | + |  | Consommation | 13 667 533 | 13 952 415 | 27 619 948 | 13 667 533 | 11 272 135 | 24 939 668 |
-| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité | Prévision LFI | 5 200 000 | 6 332 288 | 11 532 288 | 5 200 000 | 6 332 288 | 11 532 288 |
+| 12 | Haute autorité de lutte contre les discriminations et pour l’égalité (nouveau) | Prévision LFI | 5 200 000 | 6 332 288 | 11 532 288 | 5 200 000 | 6 332 288 | 11 532 288 |
 | + |  | Consommation | 1 984 787 | 6 201 127 | 8 185 914 | 1 984 787 | 6 464 740 | 8 449 527 |
-| + | (nouveau) |  |  |  |  |  |  |  |
-| 13 | Ordre de la Légion d’honneur | Prévision LFI |  | 22 628 037 | 22 628 037 |  | 22 428 037 | 22 428 037 |
-| + | (nouveau) | Consommation |  | 22 197 150 | 22 197 150 |  | 22 197 150 | 22 197 150 |
+| 13 | Ordre de la Légion d’honneur (nouveau) | Prévision LFI |  | 22 628 037 | 22 628 037 |  | 22 428 037 | 22 428 037 |
+| + |  | Consommation |  | 22 197 150 | 22 197 150 |  | 22 197 150 | 22 197 150 |
 | 14 | Ordre de la Libération (nouveau) | Prévision LFI |  | 909 277 | 909 277 |  | 909 277 | 909 277 |
 | + |  | Consommation |  | 903 739 | 903 739 |  | 903 739 | 903 739 |
 | Total des crédits prévus en LFI |  |  | 165 754 875 | 271 520 429 | 438 105 304 | 165 754 875 | 248 260 429 | 414 845 304 |
@@ -3089,13 +3084,12 @@ En résumé, la création du programme 306, dont l’existence se limitera aux l
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Activités obligatoires et | Prévision LFI 2008 | 88 340 653 |  |  | 88 340 653 | 88 340 653 |
-| + | traditionnelles de la Présidence | Consommation 2008 | 25 369 676 | 104 317 | 88 446 | 25 562 439 |  |
-| + | (nouveau) |  |  |  |  |  |  |
-| 02 | Manifestations correspondant à | Prévision LFI 2008 | 81 388 984 |  |  | 81 388 984 | 81 388 984 |
-| + | l’initiative propre de la Présidence française (nouveau) | Consommation 2008 | 99 760 593 | 16 956 | 7 791 706 | 107 569 255 |  |
-| 03 | Activités interministérielles ("Biens | Prévision LFI 2008 | 18 859 241 |  |  | 18 859 241 | 18 859 241 |
-| + | collectifs") (nouveau) | Consommation 2008 | 20 307 592 | 41 090 | 477 366 | 20 826 048 |  |
+| 01 | Activités obligatoires et traditionnelles de la Présidence (nouveau) | Prévision LFI 2008 | 88 340 653 |  |  | 88 340 653 | 88 340 653 |
+| + |  | Consommation 2008 | 25 369 676 | 104 317 | 88 446 | 25 562 439 |  |
+| 02 | Manifestations correspondant à l’initiative propre de la Présidence française (nouveau) | Prévision LFI 2008 | 81 388 984 |  |  | 81 388 984 | 81 388 984 |
+| + |  | Consommation 2008 | 99 760 593 | 16 956 | 7 791 706 | 107 569 255 |  |
+| 03 | Activités interministérielles ("Biens collectifs") (nouveau) | Prévision LFI 2008 | 18 859 241 |  |  | 18 859 241 | 18 859 241 |
+| + |  | Consommation 2008 | 20 307 592 | 41 090 | 477 366 | 20 826 048 |  |
 | Total des AE prévues en LFI |  |  | 188 588 878 |  |  | 188 588 878 | 188 588 878 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -1 761 343 |  |  | -1 761 343 |  |
@@ -3110,13 +3104,12 @@ En résumé, la création du programme 306, dont l’existence se limitera aux l
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Activités obligatoires et | Prévision LFI 2008 | 55 410 653 |  |  | 55 410 653 | 55 410 653 |
-| + | traditionnelles de la Présidence | Consommation 2008 | 22 325 135 | 71 520 | 88 446 | 22 485 101 |  |
-| + | (nouveau) |  |  |  |  |  |  |
-| 02 | Manifestations correspondant à | Prévision LFI 2008 | 51 348 984 |  |  | 51 348 984 | 51 348 984 |
-| + | l’initiative propre de la Présidence française (nouveau) | Consommation 2008 | 64 883 664 | 0 | 6 091 918 | 70 975 582 |  |
-| 03 | Activités interministérielles ("Biens | Prévision LFI 2008 | 11 829 241 |  |  | 11 829 241 | 11 829 241 |
-| + | collectifs") (nouveau) | Consommation 2008 | 16 540 567 | 29 923 | 477 366 | 17 047 856 |  |
+| 01 | Activités obligatoires et traditionnelles de la Présidence (nouveau) | Prévision LFI 2008 | 55 410 653 |  |  | 55 410 653 | 55 410 653 |
+| + |  | Consommation 2008 | 22 325 135 | 71 520 | 88 446 | 22 485 101 |  |
+| 02 | Manifestations correspondant à l’initiative propre de la Présidence française (nouveau) | Prévision LFI 2008 | 51 348 984 |  |  | 51 348 984 | 51 348 984 |
+| + |  | Consommation 2008 | 64 883 664 | 0 | 6 091 918 | 70 975 582 |  |
+| 03 | Activités interministérielles ("Biens collectifs") (nouveau) | Prévision LFI 2008 | 11 829 241 |  |  | 11 829 241 | 11 829 241 |
+| + |  | Consommation 2008 | 16 540 567 | 29 923 | 477 366 | 17 047 856 |  |
 | Total des CP prévus en LFI |  |  | 118 588 878 |  |  | 118 588 878 | 118 588 878 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -1 212 524 |  |  | -1 212 524 |  |
@@ -3280,14 +3273,12 @@ Le programme 306, en tant que programme de soutien créé pour la coordination d
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Activités obligatoires et | Prévision LFI |  | 88 340 653 | 88 340 653 |  | 55 410 653 | 55 410 653 |
-| + | traditionnelles de la Présidence | Consommation |  | 25 562 439 | 25 562 439 |  | 22 485 101 | 22 485 101 |
-| + | (nouveau) |  |  |  |  |  |  |  |
-| 02 | Manifestations correspondant à | Prévision LFI |  | 81 388 984 | 81 388 984 |  | 51 348 984 | 51 348 984 |
-| + | l’initiative propre de la | Consommation |  | 107 569 255 | 107 569 255 |  | 70 975 582 | 70 975 582 |
-| + | Présidence française (nouveau) |  |  |  |  |  |  |  |
-| 03 | Activités interministérielles | Prévision LFI |  | 18 859 241 | 18 859 241 |  | 11 829 241 | 11 829 241 |
-| + | ("Biens collectifs") (nouveau) | Consommation |  | 20 826 048 | 20 826 048 |  | 17 047 856 | 17 047 856 |
+| 01 | Activités obligatoires et traditionnelles de la Présidence (nouveau) | Prévision LFI |  | 88 340 653 | 88 340 653 |  | 55 410 653 | 55 410 653 |
+| + |  | Consommation |  | 25 562 439 | 25 562 439 |  | 22 485 101 | 22 485 101 |
+| 02 | Manifestations correspondant à l’initiative propre de la Présidence française (nouveau) | Prévision LFI |  | 81 388 984 | 81 388 984 |  | 51 348 984 | 51 348 984 |
+| + |  | Consommation |  | 107 569 255 | 107 569 255 |  | 70 975 582 | 70 975 582 |
+| 03 | Activités interministérielles ("Biens collectifs") (nouveau) | Prévision LFI |  | 18 859 241 | 18 859 241 |  | 11 829 241 | 11 829 241 |
+| + |  | Consommation |  | 20 826 048 | 20 826 048 |  | 17 047 856 | 17 047 856 |
 | Total des crédits prévus en LFI |  |  |  | 188 588 878 | 188 588 878 |  | 118 588 878 | 118 588 878 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | -1 761 343 | -1 761 343 |  | -1 212 524 | -1 212 524 |
 | Total des crédits ouverts |  |  |  | 186 827 535 | 186 827 535 |  | 117 376 354 | 117 376 354 |

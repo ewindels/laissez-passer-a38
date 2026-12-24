@@ -183,9 +183,8 @@ La part des départements disposant d’un stock de crédits supérieur à deux 
 | --- | --- | --- | --- | --- | --- |
 | 793 - Électrification rurale | Prévision LFI |  | 362 300 000 | 362 300 000 |  |
 | + | Exécution |  | 363 094 300 | 366 314 232 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | Prévision LFI |  | 3 000 000 | 3 000 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision LFI |  | 3 000 000 | 3 000 000 |  |
 | + | Exécution |  | 5 213 103 | 8 249 899 |  |
-| + de production de proximité dans les zones non interconnectées |  |  |  |  |  |
 | Total et solde | Prévision LFI | 377 000 000 | 365 300 000 | 365 300 000 | \+11 700 000 |
 | + | Exécution | 377 000 000 | 368 307 403 | 374 564 130 | \+2 435 870 |
 | Solde cumulé du compte depuis sa création |  |  |  |  | \+511 156 185 |
@@ -282,9 +281,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 35 538 786 | 37 654 372 | 12 501 800 | 14 401 965 |
 | 11 – Sécurisation de fils nus | Prévision LFI y.c. FdC et AdP | 95 000 000 | 90 000 000 | 95 000 000 | 90 000 000 |
 | + | Consommation | 86 310 704 | 80 871 108 | 81 558 963 | 90 925 064 |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de | Prévision LFI y.c. FdC et AdP | 3 000 000 | 3 000 000 | 3 000 000 | 3 000 000 |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision LFI y.c. FdC et AdP | 3 000 000 | 3 000 000 | 3 000 000 | 3 000 000 |
 | + | Consommation | 6 328 689 | 5 213 103 | 5 916 566 | 8 249 899 |
-| + proximité dans les zones non interconnectées |  |  |  |  |  |
 | 02 – Sites isolés | Prévision LFI y.c. FdC et AdP | 500 000 | 300 000 | 500 000 | 300 000 |
 | + | Consommation | 290 863 | 308 834 | 271 433 | 366 051 |
 | 03 – Installations de proximité en zone non interconnectée | Prévision LFI y.c. FdC et AdP | 500 000 | 500 000 | 500 000 | 500 000 |

@@ -3897,9 +3897,8 @@ Enfin, le niveau des subventions spécifiques sous convention accordées par l�
 | + | Consommation 2017 |  | 8 723 406 | 82 105 442 |  |  | 90 828 848 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2017 |  | 396 674 393 |  |  | 396 674 393 | 396 674 393 |
 | + | Consommation 2017 |  | 354 476 372 | 1 325 376 |  |  | 355 801 748 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2017 | 75 575 658 |  |  |  | 75 575 658 | 75 575 658 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2017 | 75 575 658 |  |  |  | 75 575 658 | 75 575 658 |
 | + | Consommation 2017 | 74 271 381 |  |  |  |  | 74 271 381 |
-| + d'influence" |  |  |  |  |  |  |  |
 | 07 – Diplomatie économique et développement du tourisme | Prévision LFI 2017 |  | 33 091 020 |  |  | 33 091 020 | 33 091 020 |
 | + | Consommation 2017 |  | 31 128 982 | 134 879 | 100 000 |  | 31 363 861 |
 | Total des AE prévues en LFI |  | 75 575 658 | 510 561 189 | 129 295 211 |  | 715 432 058 | 715 432 058 |
@@ -3923,9 +3922,8 @@ Enfin, le niveau des subventions spécifiques sous convention accordées par l�
 | + | Consommation 2017 |  | 8 741 036 | 82 108 365 |  |  | 90 849 401 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2017 |  | 396 674 393 |  |  | 396 674 393 | 396 674 393 |
 | + | Consommation 2017 |  | 354 476 372 | 1 325 376 |  |  | 355 801 748 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2017 | 75 575 658 |  |  |  | 75 575 658 | 75 575 658 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2017 | 75 575 658 |  |  |  | 75 575 658 | 75 575 658 |
 | + | Consommation 2017 | 74 271 381 |  |  |  |  | 74 271 381 |
-| + d'influence" |  |  |  |  |  |  |  |
 | 07 – Diplomatie économique et développement du tourisme | Prévision LFI 2017 |  | 33 091 020 |  |  | 33 091 020 | 33 091 020 |
 | + | Consommation 2017 |  | 31 128 982 | 5 134 878 | 100 000 |  | 36 363 860 |
 | Total des CP prévus en LFI |  | 75 575 658 | 510 561 189 | 129 295 211 |  | 715 432 058 | 715 432 058 |
@@ -4098,9 +4096,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 82 526 118 | 82 526 118 |  | 82 620 357 | 82 620 357 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI |  | 398 706 841 | 398 706 841 |  | 398 706 841 | 398 706 841 |
 | + | Consommation |  | 395 849 345 | 395 849 345 |  | 395 849 345 | 395 849 345 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle | Prévision LFI | 73 470 171 | 0 | 73 470 171 | 73 470 171 | 0 | 73 470 171 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 73 470 171 | 0 | 73 470 171 | 73 470 171 | 0 | 73 470 171 |
 | + | Consommation | 71 696 298 | 0 | 71 696 298 | 71 696 298 | 0 | 71 696 298 |
-| + et d'influence" |  |  |  |  |  |  |  |
 | 07 – Diplomatie économique et développement du tourisme | Prévision LFI |  | 34 191 020 | 34 191 020 |  | 34 191 020 | 34 191 020 |
 | + | Consommation |  | 39 299 312 | 39 299 312 |  | 39 299 313 | 39 299 313 |
 | Total des crédits prévus en LFI |  | 73 470 171 | 644 990 923 | 720 461 094 | 73 470 171 | 644 990 923 | 720 461 094 |

@@ -2557,27 +2557,22 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2016 (1) | 171 | 866 | 717 |  |  | 0 | 0 | 1 037 | 888 |
 | D - Activités annexes - gestion des appels à projet recherche | Budget initial 2016 | 313 | 463 | 463 |  |  |  |  | 776 | 776 |
 | + | Compte de résultat 2016 (1) | 296 | 227 | 188 |  |  |  |  | 523 | 484 |
-| E - Activités annexes - organisation commerciale des espaces pour | Budget initial 2016 | 549 | 741 | 741 |  |  | 258 | 258 | 1 548 | 1 548 |
+| E - Activités annexes - organisation commerciale des espaces pour l'extérieur | Budget initial 2016 | 549 | 741 | 741 |  |  | 258 | 258 | 1 548 | 1 548 |
 | + | Compte de résultat 2016 (1) | 102 | 124 | 102 |  |  |  |  | 226 | 204 |
-| + l'extérieur |  |  |  |  |  |  |  |  |  |  |
 | F - Activités annexes - soins pour le patient extérieur | Budget initial 2016 | 187 | 117 | 117 |  |  | 31 | 31 | 335 | 335 |
 | + | Compte de résultat 2016 (1) | 326 | 76 | 63 |  |  | 5 | 5 | 407 | 394 |
 | G - Assurer la formation et la préparation du sportif de haut niveau | Budget initial 2016 | 7 745 | 1 790 | 1 790 |  |  | 475 | 475 | 10 010 | 10 010 |
 | + | Compte de résultat 2016 (1) | 3 694 | 2 387 | 1 976 |  |  | 623 | 555 | 6 704 | 6 225 |
 | H - Concours à des programmes de recherche | Budget initial 2016 | 2 680 | 316 | 316 |  |  | 297 | 297 | 3 293 | 3 293 |
 | + | Compte de résultat 2016 (1) | 49 | 357 | 296 |  |  | 509 | 453 | 915 | 798 |
-| I - Favoriser la mise en commun de ressources et d'activités au sein d'un | Budget initial 2016 | 297 | 217 | 217 |  |  |  |  | 514 | 514 |
+| I - Favoriser la mise en commun de ressources et d'activités au sein d'un réseau national | Budget initial 2016 | 297 | 217 | 217 |  |  |  |  | 514 | 514 |
 | + | Compte de résultat 2016 (1) | 195 | 207 | 172 |  |  |  |  | 402 | 367 |
-| + réseau national |  |  |  |  |  |  |  |  |  |  |
-| J - Mener des actions en matière de relations internationales et de | Budget initial 2016 | 228 | 396 | 396 |  |  |  |  | 624 | 624 |
+| J - Mener des actions en matière de relations internationales et de coopération | Budget initial 2016 | 228 | 396 | 396 |  |  |  |  | 624 | 624 |
 | + | Compte de résultat 2016 (1) | 190 | 165 | 137 |  |  |  |  | 355 | 327 |
-| + coopération |  |  |  |  |  |  |  |  |  |  |
-| K - Participer aux formations initiales et continues des acteurs du développement | Budget initial 2016 | 637 | 281 | 281 |  |  |  |  | 918 | 918 |
+| K - Participer aux formations initiales et continues des acteurs du développement du sport | Budget initial 2016 | 637 | 281 | 281 |  |  |  |  | 918 | 918 |
 | + | Compte de résultat 2016 (1) | 543 | 559 | 463 |  |  |  |  | 1 102 | 1 006 |
-| + du sport |  |  |  |  |  |  |  |  |  |  |
-| L - Produire et diffuser des connaissances et valoriser ses | Budget initial 2016 | 1 778 | 244 | 244 |  |  | 311 | 311 | 2 333 | 2 333 |
+| L - Produire et diffuser des connaissances et valoriser ses ressources documentaires | Budget initial 2016 | 1 778 | 244 | 244 |  |  | 311 | 311 | 2 333 | 2 333 |
 | + | Compte de résultat 2016 (1) | 403 | 430 | 356 |  |  |  |  | 833 | 759 |
-| + ressources documentaires |  |  |  |  |  |  |  |  |  |  |
 | M - Fonctions support | Budget initial 2016 | 3 320 | 6 566 | 5 650 |  |  | 5 356 | 3 490 | 15 242 | 12 460 |
 | + | Compte de résultat 2016 (1) | 11 732 | 3 992 | 3 304 |  |  | 2 955 | 2 634 | 18 679 | 17 670 |
 | N - Fonctions support management | Budget initial 2016 | 284 | 482 | 482 |  |  | 13 | 13 | 779 | 779 |
@@ -3410,12 +3405,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie | Prévision LFI |  | 26 099 964 | 26 099 964 |  | 26 099 964 | 26 099 964 |
-| + associative | Consommation |  | 23 566 204 | 23 566 204 |  | 24 018 694 | 24 018 694 |
-| 02 – Actions en faveur de la jeunesse et | Prévision LFI |  | 71 476 330 | 71 476 330 |  | 71 476 330 | 71 476 330 |
-| + de l'éducation populaire | Consommation |  | 79 732 877 | 79 732 877 |  | 79 719 326 | 79 719 326 |
-| 04 – Développement du service | Prévision LFI |  | 294 633 368 | 294 633 368 |  | 294 633 368 | 294 633 368 |
-| + civique(libellé modifié) | Consommation |  | 329 830 793 | 329 830 793 |  | 329 822 121 | 329 822 121 |
+| 01 – Développement de la vie associative | Prévision LFI |  | 26 099 964 | 26 099 964 |  | 26 099 964 | 26 099 964 |
+| + | Consommation |  | 23 566 204 | 23 566 204 |  | 24 018 694 | 24 018 694 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI |  | 71 476 330 | 71 476 330 |  | 71 476 330 | 71 476 330 |
+| + | Consommation |  | 79 732 877 | 79 732 877 |  | 79 719 326 | 79 719 326 |
+| 04 – Développement du service civique(libellé modifié) | Prévision LFI |  | 294 633 368 | 294 633 368 |  | 294 633 368 | 294 633 368 |
+| + | Consommation |  | 329 830 793 | 329 830 793 |  | 329 822 121 | 329 822 121 |
 | Total des crédits prévus en LFI |  |  | 392 209 662 | 392 209 662 |  | 392 209 662 | 392 209 662 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+44 187 833 | \+44 187 833 | 0 | \+44 954 799 | \+44 954 799 |
 | Total des crédits ouverts |  | 0 | 436 397 495 | 436 397 495 | 0 | 437 164 461 | 437 164 461 |

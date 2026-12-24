@@ -205,8 +205,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 119 139 683 | 110 723 328 | 127 442 183 | 120 053 226 |
 | › 02 Politique de mémoire | Prévision LFI y.c. FDC et ADP | 9 836 932 | 11 892 367 | 10 229 590 | 11 822 367 |
 | + | Consommation | 10 935 656 | 12 661 986 | 10 942 880 | 12 603 045 |
-| 169 Reconnaissance et réparation en faveur du monde combattant | Prévision LFI y.c. FDC et ADP | 3 178 528 585 | 3 070 194 138 | 3 178 528 585 | 3 070 194 138 |
-| + (libellé modifié) | Consommation | 3 175 645 311 | 3 016 543 460 | 3 175 761 340 | 3 016 527 582 |
+| 169 Reconnaissance et réparation en faveur du monde combattant (libellé modifié) | Prévision LFI y.c. FDC et ADP | 3 178 528 585 | 3 070 194 138 | 3 178 528 585 | 3 070 194 138 |
+| + | Consommation | 3 175 645 311 | 3 016 543 460 | 3 175 761 340 | 3 016 527 582 |
 | › 01 Administration de la dette viagère | Prévision LFI y.c. FDC et ADP | 2 586 972 598 | 2 502 250 000 | 2 586 972 598 | 2 502 250 000 |
 | + | Consommation | 2 579 400 000 | 2 489 573 913 | 2 579 400 000 | 2 489 573 913 |
 | › 02 Gestion des droits liés aux pensions militaires d’invalidité | Prévision LFI y.c. FDC et ADP | 213 930 319 | 198 672 848 | 213 930 319 | 198 672 848 |
@@ -220,9 +220,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation |  | 38 018 |  | 38 018 |
 | 158 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 96 512 091 | 115 650 084 | 96 960 109 | 114 966 063 |
 | + | Consommation | 108 758 879 | 106 059 607 | 109 053 022 | 106 218 062 |
-| › 01 Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant | Prévision LFI y.c. FDC et ADP | 51 794 237 | 64 239 139 | 52 242 255 | 63 555 118 |
+| › 01 Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI y.c. FDC et ADP | 51 794 237 | 64 239 139 | 52 242 255 | 63 555 118 |
 | + | Consommation | 50 882 943 | 54 521 478 | 51 177 086 | 54 679 933 |
-| + l’Occupation |  |  |  |  |  |
 | › 02 Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 44 717 854 | 51 410 945 | 44 717 854 | 51 410 945 |
 | + | Consommation | 57 875 936 | 51 538 129 | 57 875 936 | 51 538 129 |
 <!-- /tableau -->
@@ -247,8 +246,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | -24 585 | 43 455 | 0 | 28 766 |
 | Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 3 342 300 | 6 977 841 | 3 542 300 | 6 907 841 |
 | + | Consommation | 7 768 606 | 9 935 878 | 7 874 420 | 9 800 154 |
-| 169 / Reconnaissance et réparation en faveur du monde combattant | Prévision LFI y.c. FDC et ADP | 3 178 528 585 | 3 070 194 138 | 3 178 528 585 | 3 070 194 138 |
-| + (libellé modifié) | Consommation | 3 175 645 311 | 3 016 543 460 | 3 175 761 340 | 3 016 527 582 |
+| 169 / Reconnaissance et réparation en faveur du monde combattant (libellé modifié) | Prévision LFI y.c. FDC et ADP | 3 178 528 585 | 3 070 194 138 | 3 178 528 585 | 3 070 194 138 |
+| + | Consommation | 3 175 645 311 | 3 016 543 460 | 3 175 761 340 | 3 016 527 582 |
 | Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 30 305 248 | 12 345 468 | 30 305 248 | 12 345 468 |
 | + | Consommation | 31 253 367 | 12 496 440 | 31 253 367 | 12 496 440 |
 | Autres dépenses : | Prévision LFI y.c. FDC et ADP | 3 148 223 337 | 3 057 848 670 | 3 148 223 337 | 3 057 848 670 |
@@ -374,8 +373,8 @@ Après une phase d’expérimentation, ce projet, dont les résultats sont encor
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Journée défense et citoyenneté | Prévision LFI 2011 | 100 975 983 | 14 443 694 | 102 000 | 45 000 | 115 566 677 | 115 568 677 |
-| + | (libellé modifié) | Consommation 2011 | 99 520 953 | 11 127 479 | 44 096 | 30 800 | 110 723 328 |  |
+| 01 | Journée défense et citoyenneté (libellé modifié) | Prévision LFI 2011 | 100 975 983 | 14 443 694 | 102 000 | 45 000 | 115 566 677 | 115 568 677 |
+| + |  | Consommation 2011 | 99 520 953 | 11 127 479 | 44 096 | 30 800 | 110 723 328 |  |
 | 02 | Politique de mémoire | Prévision LFI 2011 | 720 312 | 2 376 000 | 1 757 214 | 6 932 841 | 11 786 367 | 11 892 367 |
 | + |  | Consommation 2011 | 679 895 | 2 077 654 | -641 | 9 905 078 | 12 661 986 |  |
 | Total des AE prévues en LFI |  |  | 101 696 295 | 16 819 694 | 1 859 214 | 6 977 841 | 127 353 044 | 127 461 044 |
@@ -392,8 +391,8 @@ Après une phase d’expérimentation, ce projet, dont les résultats sont encor
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Journée défense et citoyenneté | Prévision LFI 2011 | 100 975 983 | 21 435 672 | 102 000 | 45 000 | 122 558 655 | 122 560 655 |
-| + | (libellé modifié) | Consommation 2011 | 99 520 953 | 20 472 401 | 28 766 | 31 106 | 120 053 226 |  |
+| 01 | Journée défense et citoyenneté (libellé modifié) | Prévision LFI 2011 | 100 975 983 | 21 435 672 | 102 000 | 45 000 | 122 558 655 | 122 560 655 |
+| + |  | Consommation 2011 | 99 520 953 | 20 472 401 | 28 766 | 31 106 | 120 053 226 |  |
 | 02 | Politique de mémoire | Prévision LFI 2011 | 720 312 | 2 376 000 | 1 757 214 | 6 862 841 | 11 716 367 | 11 822 367 |
 | + |  | Consommation 2011 | 679 895 | 2 154 102 | 0 | 9 769 048 | 12 603 045 |  |
 | Total des CP prévus en LFI |  |  | 101 696 295 | 23 811 672 | 1 859 214 | 6 907 841 | 134 275 022 | 134 383 022 |
@@ -415,8 +414,8 @@ Après une phase d’expérimentation, ce projet, dont les résultats sont encor
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Journée défense et citoyenneté | Prévision LFI 2010 | 119 676 401 | 20 625 685 | 34 693 | 45 000 | 140 381 779 | 140 383 779 |
-| + | (libellé modifié) | Consommation 2010 | 106 672 729 | 12 434 965 | -15 000 | 46 989 |  | 119 139 683 |
+| 01 | Journée défense et citoyenneté (libellé modifié) | Prévision LFI 2010 | 119 676 401 | 20 625 685 | 34 693 | 45 000 | 140 381 779 | 140 383 779 |
+| + |  | Consommation 2010 | 106 672 729 | 12 434 965 | -15 000 | 46 989 |  | 119 139 683 |
 | 02 | Politique de mémoire | Prévision LFI 2010 | 720 312 | 2 481 000 | 3 216 820 | 3 297 300 | 9 715 432 | 9 836 932 |
 | + |  | Consommation 2010 |  | 3 223 624 | -9 585 | 7 721 617 |  | 10 935 656 |
 | Total des AE prévues en LFI |  |  | 120 396 713 | 23 106 685 | 3 251 513 | 3 342 300 | 150 097 211 | 150 220 711 |
@@ -430,8 +429,8 @@ Après une phase d’expérimentation, ce projet, dont les résultats sont encor
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Journée défense et citoyenneté | Prévision LFI 2010 | 119 676 401 | 25 576 445 | 34 693 | 45 000 | 145 332 539 | 145 334 539 |
-| + | (libellé modifié) | Consommation 2010 | 106 672 729 | 20 722 771 | 0 | 46 683 |  | 127 442 183 |
+| 01 | Journée défense et citoyenneté (libellé modifié) | Prévision LFI 2010 | 119 676 401 | 25 576 445 | 34 693 | 45 000 | 145 332 539 | 145 334 539 |
+| + |  | Consommation 2010 | 106 672 729 | 20 722 771 | 0 | 46 683 |  | 127 442 183 |
 | 02 | Politique de mémoire | Prévision LFI 2010 | 720 312 | 2 527 239 | 3 363 239 | 3 497 300 | 10 108 090 | 10 229 590 |
 | + |  | Consommation 2010 |  | 3 115 143 | 0 | 7 827 737 |  | 10 942 880 |
 | Total des CP prévus en LFI |  |  | 120 396 713 | 28 103 684 | 3 397 932 | 3 542 300 | 155 440 629 | 155 564 129 |
@@ -709,8 +708,8 @@ L'objectif est atteint. La JDC constitue la mission principale de la DSN dont l'
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Journée défense et citoyenneté | Prévision LFI | 100 975 983 | 14 590 694 | 115 568 677 | 100 975 983 | 21 582 672 | 122 560 655 |
-| + | (libellé modifié) | Consommation | 99 520 953 | 11 202 375 | 110 723 328 | 99 520 953 | 20 532 273 | 120 053 226 |
+| 01 | Journée défense et citoyenneté (libellé modifié) | Prévision LFI | 100 975 983 | 14 590 694 | 115 568 677 | 100 975 983 | 21 582 672 | 122 560 655 |
+| + |  | Consommation | 99 520 953 | 11 202 375 | 110 723 328 | 99 520 953 | 20 532 273 | 120 053 226 |
 | 02 | Politique de mémoire | Prévision LFI | 720 312 | 11 066 055 | 11 892 367 | 720 312 | 10 996 055 | 11 822 367 |
 | + |  | Consommation | 679 895 | 11 982 091 | 12 661 986 | 679 895 | 11 923 150 | 12 603 045 |
 | Total des crédits prévus en LFI |  |  | 101 696 295 | 25 656 749 | 127 461 044 | 101 696 295 | 32 578 727 | 134 383 022 |
@@ -4264,10 +4263,10 @@ du 13 juillet 2000) ;
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la | Prévision LFI 2011 | 2 001 165 | 1 290 653 | 60 947 321 | 64 239 139 | 64 239 139 |
-| + | déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation 2011 | 1 567 674 | 153 804 | 52 800 000 | 54 521 478 |  |
-| 02 | Indemnisation des victimes d’actes | Prévision LFI 2011 |  |  | 51 410 945 | 51 410 945 | 51 410 945 |
-| + | de barbarie durant la seconde guerre mondiale | Consommation 2011 | 105 064 | 23 065 | 51 410 000 | 51 538 129 |  |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2011 | 2 001 165 | 1 290 653 | 60 947 321 | 64 239 139 | 64 239 139 |
+| + |  | Consommation 2011 | 1 567 674 | 153 804 | 52 800 000 | 54 521 478 |  |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2011 |  |  | 51 410 945 | 51 410 945 | 51 410 945 |
+| + |  | Consommation 2011 | 105 064 | 23 065 | 51 410 000 | 51 538 129 |  |
 | Total des AE prévues en LFI |  |  | 2 001 165 | 1 290 653 | 112 358 266 | 115 650 084 | 115 650 084 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | -8 214 096 |  | -8 214 096 |  |
@@ -4282,10 +4281,10 @@ du 13 juillet 2000) ;
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la | Prévision LFI 2011 | 2 001 165 | 606 632 | 60 947 321 | 63 555 118 | 63 555 118 |
-| + | déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation 2011 | 1 567 674 | 312 259 | 52 800 000 | 54 679 933 |  |
-| 02 | Indemnisation des victimes d’actes | Prévision LFI 2011 |  |  | 51 410 945 | 51 410 945 | 51 410 945 |
-| + | de barbarie durant la seconde guerre mondiale | Consommation 2011 | 105 064 | 23 065 | 51 410 000 | 51 538 129 |  |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2011 | 2 001 165 | 606 632 | 60 947 321 | 63 555 118 | 63 555 118 |
+| + |  | Consommation 2011 | 1 567 674 | 312 259 | 52 800 000 | 54 679 933 |  |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2011 |  |  | 51 410 945 | 51 410 945 | 51 410 945 |
+| + |  | Consommation 2011 | 105 064 | 23 065 | 51 410 000 | 51 538 129 |  |
 | Total des CP prévus en LFI |  |  | 2 001 165 | 606 632 | 112 358 266 | 114 966 063 | 114 966 063 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | -8 164 898 |  | -8 164 898 |  |
@@ -4305,10 +4304,10 @@ du 13 juillet 2000) ;
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la | Prévision LFI 2010 | 2 050 000 | 300 000 | 49 444 237 | 51 794 237 | 51 794 237 |
-| + | déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation 2010 | 1 803 212 | 306 198 | 48 773 533 |  | 50 882 943 |
-| 02 | Indemnisation des victimes d’actes | Prévision LFI 2010 |  |  | 44 717 854 | 44 717 854 | 44 717 854 |
-| + | de barbarie durant la seconde guerre mondiale | Consommation 2010 |  |  | 57 875 936 |  | 57 875 936 |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2010 | 2 050 000 | 300 000 | 49 444 237 | 51 794 237 | 51 794 237 |
+| + |  | Consommation 2010 | 1 803 212 | 306 198 | 48 773 533 |  | 50 882 943 |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2010 |  |  | 44 717 854 | 44 717 854 | 44 717 854 |
+| + |  | Consommation 2010 |  |  | 57 875 936 |  | 57 875 936 |
 | Total des AE prévues en LFI |  |  | 2 050 000 | 300 000 | 94 162 091 | 96 512 091 | 96 512 091 |
 | Total des AE consommées |  |  | 1 803 212 | 306 198 | 106 649 469 |  | 108 758 879 |
 <!-- /tableau -->
@@ -4320,10 +4319,10 @@ du 13 juillet 2000) ;
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de la | Prévision LFI 2010 | 2 050 000 | 600 000 | 49 592 255 | 52 242 255 | 52 242 255 |
-| + | déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation 2010 | 1 803 212 | 600 341 | 48 773 533 |  | 51 177 086 |
-| 02 | Indemnisation des victimes d’actes | Prévision LFI 2010 |  |  | 44 717 854 | 44 717 854 | 44 717 854 |
-| + | de barbarie durant la seconde guerre mondiale | Consommation 2010 |  |  | 57 875 936 |  | 57 875 936 |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2010 | 2 050 000 | 600 000 | 49 592 255 | 52 242 255 | 52 242 255 |
+| + |  | Consommation 2010 | 1 803 212 | 600 341 | 48 773 533 |  | 51 177 086 |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI 2010 |  |  | 44 717 854 | 44 717 854 | 44 717 854 |
+| + |  | Consommation 2010 |  |  | 57 875 936 |  | 57 875 936 |
 | Total des CP prévus en LFI |  |  | 2 050 000 | 600 000 | 94 310 109 | 96 960 109 | 96 960 109 |
 | Total des CP consommés |  |  | 1 803 212 | 600 341 | 106 649 469 |  | 109 053 022 |
 <!-- /tableau -->
@@ -4518,10 +4517,10 @@ La mise en paiement est confiée, aux termes du décret, à l’Office national 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Indemnisation des orphelins de | Prévision LFI | 2 001 165 | 62 237 974 | 64 239 139 | 2 001 165 | 61 553 953 | 63 555 118 |
-| + | la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Consommation | 1 567 674 | 52 953 804 | 54 521 478 | 1 567 674 | 53 112 259 | 54 679 933 |
-| 02 | Indemnisation des victimes | Prévision LFI |  | 51 410 945 | 51 410 945 |  | 51 410 945 | 51 410 945 |
-| + | d’actes de barbarie durant la seconde guerre mondiale | Consommation | 105 064 | 51 433 065 | 51 538 129 | 105 064 | 51 433 065 | 51 538 129 |
+| 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI | 2 001 165 | 62 237 974 | 64 239 139 | 2 001 165 | 61 553 953 | 63 555 118 |
+| + |  | Consommation | 1 567 674 | 52 953 804 | 54 521 478 | 1 567 674 | 53 112 259 | 54 679 933 |
+| 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | Prévision LFI |  | 51 410 945 | 51 410 945 |  | 51 410 945 | 51 410 945 |
+| + |  | Consommation | 105 064 | 51 433 065 | 51 538 129 | 105 064 | 51 433 065 | 51 538 129 |
 | Total des crédits prévus en LFI |  |  | 2 001 165 | 113 648 919 | 115 650 084 | 2 001 165 | 112 964 898 | 114 966 063 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -8 214 096 | -8 214 096 | 0 | -8 164 898 | -8 164 898 |
 | Total des crédits ouverts |  |  | 2 001 165 | 105 434 823 | 107 435 988 | 2 001 165 | 104 800 000 | 106 801 165 |

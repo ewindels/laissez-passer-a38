@@ -732,9 +732,8 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 | + | PLF 2023 | 38 342 866 | -3,67 % |  | 38 342 866 | -3,67 % |  |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | LFI 2022 | 43 000 |  |  | 43 000 |  |  |
 | + | PLF 2023 | 27 137 | -36,89 % |  | 27 137 | -36,89 % |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes | LFI 2022 | 11 900 000 |  |  | 11 900 000 |  |  |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | LFI 2022 | 11 900 000 |  |  | 11 900 000 |  |  |
 | + | PLF 2023 | 11 808 348 | -0,77 % |  | 11 808 348 | -0,77 % |  |
-| + d'accident |  |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | LFI 2022 | 90 000 |  |  | 90 000 |  |  |
 | + | PLF 2023 | 77 400 | -14,00 % |  | 77 400 | -14,00 % |  |
 | Totaux | LFI 2022 | 61 104 461 975 |  |  | 61 104 461 975 |  |  |

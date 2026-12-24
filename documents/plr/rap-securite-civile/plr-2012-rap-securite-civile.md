@@ -731,12 +731,10 @@ La capacité opérationnelle (CAP OPS) des moyens nationaux dépasse la cible fi
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts | Prévision LFI 2012 | 10 059 506 | 43 827 339 | 40 000 | 53 926 845 | 53 926 845 |
+| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts (libellé modifié) | Prévision LFI 2012 | 10 059 506 | 43 827 339 | 40 000 | 53 926 845 | 53 926 845 |
 | + |  | Consommation 2012 | 10 774 475 | 52 537 790 |  | 63 312 265 |  |
-| + | (libellé modifié) |  |  |  |  |  |  |
-| 02 | Interventions spécialisées des moyens nationaux terrestres | Prévision LFI 2012 | 77 954 750 | 7 484 024 | 2 795 000 | 88 233 774 | 88 233 774 |
+| 02 | Interventions spécialisées des moyens nationaux terrestres (libellé modifié) | Prévision LFI 2012 | 77 954 750 | 7 484 024 | 2 795 000 | 88 233 774 | 88 233 774 |
 | + |  | Consommation 2012 | 79 660 716 | 11 006 016 | 3 297 834 | 93 964 566 |  |
-| + | (libellé modifié) |  |  |  |  |  |  |
 | 03 | Secours à personne par hélicoptère en milieux difficiles (libellé modifié) | Prévision LFI 2012 | 25 687 293 | 31 518 247 | 70 000 | 57 275 540 | 57 497 540 |
 | + |  | Consommation 2012 | 26 793 815 | 29 781 943 | 2 405 980 | 58 981 738 |  |
 | 04 | Neutralisation des engins explosifs | Prévision LFI 2012 | 27 692 952 | 3 233 344 | 7 331 000 | 38 257 296 | 38 757 296 |
@@ -757,12 +755,10 @@ La capacité opérationnelle (CAP OPS) des moyens nationaux dépasse la cible fi
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts | Prévision LFI 2012 | 10 059 506 | 43 827 339 | 40 000 | 53 926 845 | 53 926 845 |
+| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts (libellé modifié) | Prévision LFI 2012 | 10 059 506 | 43 827 339 | 40 000 | 53 926 845 | 53 926 845 |
 | + |  | Consommation 2012 | 10 774 475 | 47 390 057 |  | 58 164 532 |  |
-| + | (libellé modifié) |  |  |  |  |  |  |
-| 02 | Interventions spécialisées des moyens nationaux terrestres | Prévision LFI 2012 | 77 954 750 | 7 484 024 | 4 995 000 | 90 433 774 | 90 433 774 |
+| 02 | Interventions spécialisées des moyens nationaux terrestres (libellé modifié) | Prévision LFI 2012 | 77 954 750 | 7 484 024 | 4 995 000 | 90 433 774 | 90 433 774 |
 | + |  | Consommation 2012 | 79 660 716 | 10 286 257 | 3 027 966 | 92 974 939 |  |
-| + | (libellé modifié) |  |  |  |  |  |  |
 | 03 | Secours à personne par hélicoptère en milieux difficiles (libellé modifié) | Prévision LFI 2012 | 25 687 293 | 31 518 247 | 2 920 000 | 60 125 540 | 60 347 540 |
 | + |  | Consommation 2012 | 26 793 815 | 31 279 364 | 8 273 070 | 66 346 249 |  |
 | 04 | Neutralisation des engins explosifs | Prévision LFI 2012 | 27 692 952 | 3 233 344 | 7 300 000 | 38 226 296 | 38 726 296 |
@@ -788,12 +784,10 @@ La capacité opérationnelle (CAP OPS) des moyens nationaux dépasse la cible fi
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts | Prévision LFI 2011 | 39 675 876 | 48 037 266 | 5 476 100 | 93 189 242 | 93 189 242 |
+| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts (libellé modifié) | Prévision LFI 2011 | 39 675 876 | 48 037 266 | 5 476 100 | 93 189 242 | 93 189 242 |
 | + |  | Consommation 2011 | 10 857 493 | 50 117 174 | 2 495 439 |  | 63 470 106 |
-| + | (libellé modifié) |  |  |  |  |  |  |
-| 02 | Interventions spécialisées des moyens nationaux terrestres | Prévision LFI 2011 | 49 147 829 | 4 592 969 | 2 029 498 | 55 770 296 | 55 770 296 |
+| 02 | Interventions spécialisées des moyens nationaux terrestres (libellé modifié) | Prévision LFI 2011 | 49 147 829 | 4 592 969 | 2 029 498 | 55 770 296 | 55 770 296 |
 | + |  | Consommation 2011 | 75 238 199 | 9 386 593 | 3 375 492 |  | 88 000 284 |
-| + | (libellé modifié) |  |  |  |  |  |  |
 | 03 | Secours à personne par hélicoptère en milieux difficiles (libellé modifié) | Prévision LFI 2011 | 23 208 958 | 31 139 432 | 2 942 035 | 57 290 425 | 58 562 425 |
 | + |  | Consommation 2011 | 26 292 453 | 33 164 561 | 10 380 482 |  | 69 837 496 |
 | 04 | Neutralisation des engins explosifs | Prévision LFI 2011 | 26 142 783 | 3 321 029 | 6 028 367 | 35 492 179 | 35 492 179 |
@@ -811,12 +805,10 @@ La capacité opérationnelle (CAP OPS) des moyens nationaux dépasse la cible fi
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts | Prévision LFI 2011 | 39 675 876 | 48 037 266 | 2 676 100 | 90 389 242 | 90 389 242 |
+| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts (libellé modifié) | Prévision LFI 2011 | 39 675 876 | 48 037 266 | 2 676 100 | 90 389 242 | 90 389 242 |
 | + |  | Consommation 2011 | 10 857 493 | 47 611 072 | 2 511 797 |  | 60 980 362 |
-| + | (libellé modifié) |  |  |  |  |  |  |
-| 02 | Interventions spécialisées des moyens nationaux terrestres | Prévision LFI 2011 | 49 147 829 | 4 592 969 | 2 857 773 | 56 598 571 | 56 598 571 |
+| 02 | Interventions spécialisées des moyens nationaux terrestres (libellé modifié) | Prévision LFI 2011 | 49 147 829 | 4 592 969 | 2 857 773 | 56 598 571 | 56 598 571 |
 | + |  | Consommation 2011 | 75 238 199 | 8 986 568 | 1 784 786 |  | 86 009 553 |
-| + | (libellé modifié) |  |  |  |  |  |  |
 | 03 | Secours à personne par hélicoptère en milieux difficiles (libellé modifié) | Prévision LFI 2011 | 23 208 958 | 31 139 432 | 9 848 499 | 64 196 889 | 65 468 889 |
 | + |  | Consommation 2011 | 26 292 453 | 19 382 646 | 4 567 669 |  | 50 242 768 |
 | 04 | Neutralisation des engins explosifs | Prévision LFI 2011 | 26 142 783 | 3 321 029 | 6 319 296 | 35 783 108 | 35 783 108 |
@@ -1024,18 +1016,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’Etat à la lutte | Prévision LFI | 10 059 506 | 43 867 339 | 53 926 845 | 10 059 506 | 43 867 339 | 53 926 845 |
-| + | aérienne contre les feux de forêts (libellé modifié) | Consommation | 10 774 475 | 52 537 790 | 63 312 265 | 10 774 475 | 47 390 057 | 58 164 532 |
-| 02 | Interventions spécialisées des | Prévision LFI | 77 954 750 | 10 279 024 | 88 233 774 | 77 954 750 | 12 479 024 | 90 433 774 |
-| + | moyens nationaux terrestres | Consommation | 79 660 716 | 14 303 850 | 93 964 566 | 79 660 716 | 13 314 223 | 92 974 939 |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Secours à personne par | Prévision LFI | 25 687 293 | 31 588 247 | 57 497 540 | 25 687 293 | 34 438 247 | 60 347 540 |
-| + | hélicoptère en milieux difficiles | Consommation | 26 793 815 | 32 187 923 | 58 981 738 | 26 793 815 | 39 552 434 | 66 346 249 |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 04 | Neutralisation des engins | Prévision LFI | 27 692 952 | 10 564 344 | 38 757 296 | 27 692 952 | 10 533 344 | 38 726 296 |
-| + | explosifs | Consommation | 27 695 036 | 7 192 595 | 34 887 631 | 27 695 036 | 7 764 304 | 35 459 340 |
-| 05 | Pilotage de la politique de | Prévision LFI | 17 994 522 | 0 | 17 994 522 | 17 994 522 | 0 | 17 994 522 |
-| + | sécurité civile | Consommation | 16 929 830 | 881 | 16 930 711 | 16 929 830 | 485 | 16 930 315 |
+| 01 | Participation de l’Etat à la lutte aérienne contre les feux de forêts (libellé modifié) | Prévision LFI | 10 059 506 | 43 867 339 | 53 926 845 | 10 059 506 | 43 867 339 | 53 926 845 |
+| + |  | Consommation | 10 774 475 | 52 537 790 | 63 312 265 | 10 774 475 | 47 390 057 | 58 164 532 |
+| 02 | Interventions spécialisées des moyens nationaux terrestres (libellé modifié) | Prévision LFI | 77 954 750 | 10 279 024 | 88 233 774 | 77 954 750 | 12 479 024 | 90 433 774 |
+| + |  | Consommation | 79 660 716 | 14 303 850 | 93 964 566 | 79 660 716 | 13 314 223 | 92 974 939 |
+| 03 | Secours à personne par hélicoptère en milieux difficiles (libellé modifié) | Prévision LFI | 25 687 293 | 31 588 247 | 57 497 540 | 25 687 293 | 34 438 247 | 60 347 540 |
+| + |  | Consommation | 26 793 815 | 32 187 923 | 58 981 738 | 26 793 815 | 39 552 434 | 66 346 249 |
+| 04 | Neutralisation des engins explosifs | Prévision LFI | 27 692 952 | 10 564 344 | 38 757 296 | 27 692 952 | 10 533 344 | 38 726 296 |
+| + |  | Consommation | 27 695 036 | 7 192 595 | 34 887 631 | 27 695 036 | 7 764 304 | 35 459 340 |
+| 05 | Pilotage de la politique de sécurité civile | Prévision LFI | 17 994 522 | 0 | 17 994 522 | 17 994 522 | 0 | 17 994 522 |
+| + |  | Consommation | 16 929 830 | 881 | 16 930 711 | 16 929 830 | 485 | 16 930 315 |
 | Total des crédits prévus en LFI |  |  | 159 389 023 | 96 298 954 | 256 409 977 | 159 389 023 | 101 317 954 | 261 428 977 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+2 483 516 | \+27 849 217 | \+30 332 733 | \+2 483 516 | \+13 278 750 | \+15 762 266 |
 | Total des crédits ouverts |  |  | 161 872 539 | 124 148 171 | 286 020 710 | 161 872 539 | 114 596 704 | 276 469 243 |
@@ -2587,12 +2577,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préparation et gestion des | Prévision LFI | 0 | 8 510 495 | 8 510 495 | 0 | 15 855 495 | 15 855 495 |
-| + | crises | Consommation |  | -11 627 651 | -11 627 651 |  | 11 512 554 | 11 512 554 |
-| 02 | Coordination des acteurs de la | Prévision LFI | 0 | 130 305 518 | 143 805 518 | 0 | 146 032 657 | 159 532 657 |
-| + | sécurité civile | Consommation |  | 135 773 827 | 135 773 827 |  | 149 429 668 | 149 429 668 |
-| 03 | Soutien à la politique de | Prévision LFI | 0 | 14 240 139 | 14 340 139 | 0 | 14 240 139 | 14 340 139 |
-| + | sécurité civile | Consommation |  | 15 187 233 | 15 187 233 |  | 13 706 676 | 13 706 676 |
+| 01 | Préparation et gestion des crises | Prévision LFI | 0 | 8 510 495 | 8 510 495 | 0 | 15 855 495 | 15 855 495 |
+| + |  | Consommation |  | -11 627 651 | -11 627 651 |  | 11 512 554 | 11 512 554 |
+| 02 | Coordination des acteurs de la sécurité civile | Prévision LFI | 0 | 130 305 518 | 143 805 518 | 0 | 146 032 657 | 159 532 657 |
+| + |  | Consommation |  | 135 773 827 | 135 773 827 |  | 149 429 668 | 149 429 668 |
+| 03 | Soutien à la politique de sécurité civile | Prévision LFI | 0 | 14 240 139 | 14 340 139 | 0 | 14 240 139 | 14 340 139 |
+| + |  | Consommation |  | 15 187 233 | 15 187 233 |  | 13 706 676 | 13 706 676 |
 | Total des crédits prévus en LFI |  |  | 0 | 153 056 152 | 166 656 152 | 0 | 176 128 291 | 189 728 291 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+35 897 603 | \+35 897 603 | 0 | -980 331 | -980 331 |
 | Total des crédits ouverts |  |  | 0 | 188 953 755 | 188 953 755 | 0 | 175 147 960 | 175 147 960 |

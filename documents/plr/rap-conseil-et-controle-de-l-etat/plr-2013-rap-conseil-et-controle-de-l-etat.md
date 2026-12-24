@@ -742,13 +742,12 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 | + |  | Consommation 2013 | 26 295 342 | 116 408 |  |  | 26 411 750 |  |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI 2013 | 48 850 671 |  |  |  | 48 850 671 | 48 850 671 |
 | + |  | Consommation 2013 | 47 486 164 | 46 183 |  |  | 47 532 347 |  |
-| 03 | Fonction juridictionnelle : | Prévision LFI 2013 | 143 930 564 |  |  |  | 143 930 564 | 143 930 564 |
-| + | Tribunaux administratifs | Consommation 2013 | 142 775 425 | 114 633 |  |  | 142 890 058 |  |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI 2013 | 143 930 564 |  |  |  | 143 930 564 | 143 930 564 |
+| + |  | Consommation 2013 | 142 775 425 | 114 633 |  |  | 142 890 058 |  |
 | 04 | Fonction consultative | Prévision LFI 2013 | 10 713 296 |  |  |  | 10 713 296 | 10 713 296 |
 | + |  | Consommation 2013 | 11 069 693 |  |  |  | 11 069 693 |  |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI 2013 | 15 914 568 |  |  |  | 15 914 568 | 15 914 568 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI 2013 | 15 914 568 |  |  |  | 15 914 568 | 15 914 568 |
 | + |  | Consommation 2013 | 14 637 752 |  |  |  | 14 637 752 |  |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI 2013 | 37 565 409 | 80 580 000 | 12 000 000 | 390 000 | 130 535 409 | 130 885 409 |
 | + |  | Consommation 2013 | 37 264 163 | 82 488 604 | 3 852 168 | 50 000 | 123 654 935 |  |
 | 07 | Cour nationale du droit d’asile | Prévision LFI 2013 | 21 593 148 |  |  |  | 21 593 148 | 21 593 148 |
@@ -774,13 +773,12 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 | + |  | Consommation 2013 | 26 295 342 | 116 408 |  |  | 26 411 750 |  |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI 2013 | 48 850 671 |  |  |  | 48 850 671 | 48 850 671 |
 | + |  | Consommation 2013 | 47 486 164 | 45 798 |  |  | 47 531 962 |  |
-| 03 | Fonction juridictionnelle : | Prévision LFI 2013 | 143 930 564 |  |  |  | 143 930 564 | 143 930 564 |
-| + | Tribunaux administratifs | Consommation 2013 | 142 775 425 | 113 958 |  |  | 142 889 383 |  |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI 2013 | 143 930 564 |  |  |  | 143 930 564 | 143 930 564 |
+| + |  | Consommation 2013 | 142 775 425 | 113 958 |  |  | 142 889 383 |  |
 | 04 | Fonction consultative | Prévision LFI 2013 | 10 713 296 |  |  |  | 10 713 296 | 10 713 296 |
 | + |  | Consommation 2013 | 11 069 693 |  |  |  | 11 069 693 |  |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI 2013 | 15 914 568 |  |  |  | 15 914 568 | 15 914 568 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI 2013 | 15 914 568 |  |  |  | 15 914 568 | 15 914 568 |
 | + |  | Consommation 2013 | 14 637 752 |  |  |  | 14 637 752 |  |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI 2013 | 37 565 409 | 54 880 000 | 10 500 000 | 390 000 | 103 335 409 | 103 685 409 |
 | + |  | Consommation 2013 | 37 264 163 | 58 673 628 | 6 682 061 | 50 000 | 102 669 852 |  |
 | 07 | Cour nationale du droit d’asile | Prévision LFI 2013 | 21 593 148 |  |  |  | 21 593 148 | 21 593 148 |
@@ -808,13 +806,12 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 | + |  | Consommation 2012 | 25 509 603 | 219 817 |  |  |  | 25 729 420 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI 2012 | 46 550 142 | 5 700 084 |  |  | 52 250 226 | 52 250 226 |
 | + |  | Consommation 2012 | 46 044 697 | 4 969 842 |  |  |  | 51 014 539 |
-| 03 | Fonction juridictionnelle : | Prévision LFI 2012 | 134 135 636 | 15 046 842 | 6 117 806 |  | 155 300 284 | 155 300 284 |
-| + | Tribunaux administratifs | Consommation 2012 | 138 503 376 | 562 541 | 25 210 |  |  | 139 091 127 |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI 2012 | 134 135 636 | 15 046 842 | 6 117 806 |  | 155 300 284 | 155 300 284 |
+| + |  | Consommation 2012 | 138 503 376 | 562 541 | 25 210 |  |  | 139 091 127 |
 | 04 | Fonction consultative | Prévision LFI 2012 | 10 356 712 |  |  |  | 10 356 712 | 10 356 712 |
 | + |  | Consommation 2012 | 10 741 806 |  |  |  |  | 10 741 806 |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI 2012 | 14 870 266 |  |  |  | 14 870 266 | 14 870 266 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI 2012 | 14 870 266 |  |  |  | 14 870 266 | 14 870 266 |
 | + |  | Consommation 2012 | 14 198 689 |  |  |  |  | 14 198 689 |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI 2012 | 35 101 878 | 26 408 396 | 3 100 000 | 300 000 | 64 910 274 | 65 160 274 |
 | + |  | Consommation 2012 | 36 151 497 | 46 317 109 | 6 453 313 |  |  | 88 921 919 |
 | 07 | Cour nationale du droit d’asile | Prévision LFI 2012 | 19 386 502 | 2 843 718 |  |  | 22 230 220 | 22 230 220 |
@@ -834,13 +831,12 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 | + |  | Consommation 2012 | 25 509 603 | 219 446 |  |  |  | 25 729 049 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI 2012 | 46 550 142 | 5 464 595 |  |  | 52 014 737 | 52 014 737 |
 | + |  | Consommation 2012 | 46 044 697 | 4 969 842 |  |  |  | 51 014 539 |
-| 03 | Fonction juridictionnelle : | Prévision LFI 2012 | 134 135 636 | 15 720 808 | 2 718 106 |  | 152 574 550 | 152 574 550 |
-| + | Tribunaux administratifs | Consommation 2012 | 138 503 376 | 542 655 | 25 210 |  |  | 139 071 241 |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI 2012 | 134 135 636 | 15 720 808 | 2 718 106 |  | 152 574 550 | 152 574 550 |
+| + |  | Consommation 2012 | 138 503 376 | 542 655 | 25 210 |  |  | 139 071 241 |
 | 04 | Fonction consultative | Prévision LFI 2012 | 10 356 712 |  |  |  | 10 356 712 | 10 356 712 |
 | + |  | Consommation 2012 | 10 741 806 |  |  |  |  | 10 741 806 |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI 2012 | 14 870 266 |  |  |  | 14 870 266 | 14 870 266 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI 2012 | 14 870 266 |  |  |  | 14 870 266 | 14 870 266 |
 | + |  | Consommation 2012 | 14 198 689 |  |  |  |  | 14 198 689 |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI 2012 | 35 101 878 | 23 690 603 | 10 272 435 | 300 000 | 69 364 916 | 69 614 916 |
 | + |  | Consommation 2012 | 36 151 497 | 59 398 105 | 10 083 575 |  |  | 105 633 177 |
 | 07 | Cour nationale du droit d’asile | Prévision LFI 2012 | 19 386 502 | 5 827 089 |  |  | 25 213 591 | 25 213 591 |
@@ -1037,17 +1033,16 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonction juridictionnelle : | Prévision LFI | 25 256 739 | 0 | 25 279 606 | 25 256 739 | 0 | 25 279 606 |
-| + | Conseil d’État | Consommation | 26 295 342 | 116 408 | 26 411 750 | 26 295 342 | 116 408 | 26 411 750 |
+| 01 | Fonction juridictionnelle : Conseil d’État | Prévision LFI | 25 256 739 | 0 | 25 279 606 | 25 256 739 | 0 | 25 279 606 |
+| + |  | Consommation | 26 295 342 | 116 408 | 26 411 750 | 26 295 342 | 116 408 | 26 411 750 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI | 48 850 671 | 0 | 48 850 671 | 48 850 671 | 0 | 48 850 671 |
 | + |  | Consommation | 47 486 164 | 46 183 | 47 532 347 | 47 486 164 | 45 798 | 47 531 962 |
-| 03 | Fonction juridictionnelle : | Prévision LFI | 143 930 564 | 0 | 143 930 564 | 143 930 564 | 0 | 143 930 564 |
-| + | Tribunaux administratifs | Consommation | 142 775 425 | 114 633 | 142 890 058 | 142 775 425 | 113 958 | 142 889 383 |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI | 143 930 564 | 0 | 143 930 564 | 143 930 564 | 0 | 143 930 564 |
+| + |  | Consommation | 142 775 425 | 114 633 | 142 890 058 | 142 775 425 | 113 958 | 142 889 383 |
 | 04 | Fonction consultative | Prévision LFI | 10 713 296 | 0 | 10 713 296 | 10 713 296 | 0 | 10 713 296 |
 | + |  | Consommation | 11 069 693 | 0 | 11 069 693 | 11 069 693 | 0 | 11 069 693 |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI | 15 914 568 | 0 | 15 914 568 | 15 914 568 | 0 | 15 914 568 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI | 15 914 568 | 0 | 15 914 568 | 15 914 568 | 0 | 15 914 568 |
 | + |  | Consommation | 14 637 752 | 0 | 14 637 752 | 14 637 752 | 0 | 14 637 752 |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI | 37 565 409 | 92 970 000 | 130 885 409 | 37 565 409 | 65 770 000 | 103 685 409 |
 | + |  | Consommation | 37 264 163 | 86 390 772 | 123 654 935 | 37 264 163 | 65 405 689 | 102 669 852 |
 | 07 | Cour nationale du droit d’asile | Prévision LFI | 21 593 148 | 0 | 21 593 148 | 21 593 148 | 0 | 21 593 148 |
@@ -3151,19 +3146,18 @@ Au dénominateur, ne sont comptabilisés que les effectifs inclus dans le plafon
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 21 | Examen des comptes publics | Prévision LFI 2013 | 36 696 144 | 1 400 000 |  |  | 38 096 144 | 39 419 138 |
-| + | (nouveau) | Consommation 2013 | 36 176 287 | 1 788 594 |  |  | 37 964 881 |  |
-| 22 | Contrôle des finances publiques | Prévision LFI 2013 | 15 587 261 |  |  | 0 | 15 587 261 | 15 587 261 |
-| + | (nouveau) | Consommation 2013 | 14 403 455 |  |  |  | 14 403 455 |  |
-| 23 | Contrôle des gestions publiques | Prévision LFI 2013 | 58 778 046 |  |  |  | 58 778 046 | 58 778 046 |
-| + | (nouveau) | Consommation 2013 | 54 451 220 |  |  |  | 54 451 220 |  |
+| 21 | Examen des comptes publics (nouveau) | Prévision LFI 2013 | 36 696 144 | 1 400 000 |  |  | 38 096 144 | 39 419 138 |
+| + |  | Consommation 2013 | 36 176 287 | 1 788 594 |  |  | 37 964 881 |  |
+| 22 | Contrôle des finances publiques (nouveau) | Prévision LFI 2013 | 15 587 261 |  |  | 0 | 15 587 261 | 15 587 261 |
+| + |  | Consommation 2013 | 14 403 455 |  |  |  | 14 403 455 |  |
+| 23 | Contrôle des gestions publiques (nouveau) | Prévision LFI 2013 | 58 778 046 |  |  |  | 58 778 046 | 58 778 046 |
+| + |  | Consommation 2013 | 54 451 220 |  |  |  | 54 451 220 |  |
 | 24 | Evaluation des politiques publiques (nouveau) | Prévision LFI 2013 | 34 092 509 |  |  |  | 34 092 509 | 34 092 509 |
 | + |  | Consommation 2013 | 31 476 820 |  |  |  | 31 476 820 |  |
 | 25 | Information des citoyens (nouveau) | Prévision LFI 2013 | 6 968 040 |  |  |  | 6 968 040 | 6 968 040 |
 | + |  | Consommation 2013 | 6 709 903 |  |  |  | 6 709 903 |  |
-| 26 | Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2013 | 4 720 245 |  |  |  | 4 720 245 | 4 720 245 |
+| 26 | Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics (nouveau) | Prévision LFI 2013 | 4 720 245 |  |  |  | 4 720 245 | 4 720 245 |
 | + |  | Consommation 2013 | 4 303 472 |  |  |  | 4 303 472 |  |
-| + | gestionnaires publics (nouveau) |  |  |  |  |  |  |  |
 | 27 | Pilotage et soutien des juridictions financières (nouveau) | Prévision LFI 2013 | 32 516 585 | 27 644 344 | 506 000 | 50 000 | 60 716 929 | 60 776 929 |
 | + |  | Consommation 2013 | 28 192 765 | 25 539 170 | 2 192 305 | 43 232 | 55 967 472 |  |
 | Total des AE prévues en LFI |  |  | 189 358 830 | 29 044 344 | 506 000 | 50 000 | 218 959 174 | 220 342 168 |
@@ -3183,19 +3177,18 @@ Au dénominateur, ne sont comptabilisés que les effectifs inclus dans le plafon
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 21 | Examen des comptes publics | Prévision LFI 2013 | 36 696 144 | 1 400 000 |  |  | 38 096 144 | 39 419 138 |
-| + | (nouveau) | Consommation 2013 | 36 176 287 | 1 479 357 |  |  | 37 655 644 |  |
-| 22 | Contrôle des finances publiques | Prévision LFI 2013 | 15 587 261 |  |  | 0 | 15 587 261 | 15 587 261 |
-| + | (nouveau) | Consommation 2013 | 14 403 455 |  |  |  | 14 403 455 |  |
-| 23 | Contrôle des gestions publiques | Prévision LFI 2013 | 58 778 046 |  |  |  | 58 778 046 | 58 778 046 |
-| + | (nouveau) | Consommation 2013 | 54 451 220 |  |  |  | 54 451 220 |  |
+| 21 | Examen des comptes publics (nouveau) | Prévision LFI 2013 | 36 696 144 | 1 400 000 |  |  | 38 096 144 | 39 419 138 |
+| + |  | Consommation 2013 | 36 176 287 | 1 479 357 |  |  | 37 655 644 |  |
+| 22 | Contrôle des finances publiques (nouveau) | Prévision LFI 2013 | 15 587 261 |  |  | 0 | 15 587 261 | 15 587 261 |
+| + |  | Consommation 2013 | 14 403 455 |  |  |  | 14 403 455 |  |
+| 23 | Contrôle des gestions publiques (nouveau) | Prévision LFI 2013 | 58 778 046 |  |  |  | 58 778 046 | 58 778 046 |
+| + |  | Consommation 2013 | 54 451 220 |  |  |  | 54 451 220 |  |
 | 24 | Evaluation des politiques publiques (nouveau) | Prévision LFI 2013 | 34 092 509 |  |  |  | 34 092 509 | 34 092 509 |
 | + |  | Consommation 2013 | 31 476 820 |  |  |  | 31 476 820 |  |
 | 25 | Information des citoyens (nouveau) | Prévision LFI 2013 | 6 968 040 |  |  |  | 6 968 040 | 6 968 040 |
 | + |  | Consommation 2013 | 6 709 903 |  |  |  | 6 709 903 |  |
-| 26 | Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2013 | 4 720 245 |  |  |  | 4 720 245 | 4 720 245 |
+| 26 | Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics (nouveau) | Prévision LFI 2013 | 4 720 245 |  |  |  | 4 720 245 | 4 720 245 |
 | + |  | Consommation 2013 | 4 303 472 |  |  |  | 4 303 472 |  |
-| + | gestionnaires publics (nouveau) |  |  |  |  |  |  |  |
 | 27 | Pilotage et soutien des juridictions financières (nouveau) | Prévision LFI 2013 | 32 516 585 | 26 694 254 | 810 586 | 50 000 | 60 071 425 | 60 131 425 |
 | + |  | Consommation 2013 | 28 192 765 | 26 754 206 | 2 063 942 | 43 232 | 57 054 145 |  |
 | Total des CP prévus en LFI |  |  | 189 358 830 | 28 094 254 | 810 586 | 50 000 | 218 313 670 | 219 696 664 |
@@ -3219,9 +3212,8 @@ Au dénominateur, ne sont comptabilisés que les effectifs inclus dans le plafon
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2012 | 44 129 786 | 1 400 000 |  |  | 45 529 786 | 45 529 786 |
 | + |  | Consommation 2012 | 46 540 708 | 308 703 |  |  |  | 46 849 411 |
-| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la | Prévision LFI 2012 | 105 693 532 |  |  | 0 | 105 693 532 | 105 693 532 |
+| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | Prévision LFI 2012 | 105 693 532 |  |  | 0 | 105 693 532 | 105 693 532 |
 | + |  | Consommation 2012 | 93 137 092 |  |  |  |  | 93 137 092 |
-| + | gestion publique |  |  |  |  |  |  |  |
 | 03 | Conseil et expertise | Prévision LFI 2012 | 10 427 292 |  |  |  | 10 427 292 | 10 949 292 |
 | + |  | Consommation 2012 | 10 563 442 | 493 536 |  |  |  | 11 056 978 |
 | 04 | Soutien aux activités des juridictions financières | Prévision LFI 2012 | 24 951 018 | 26 059 281 | 455 000 | 340 000 | 51 805 299 | 51 865 299 |
@@ -3239,9 +3231,8 @@ Au dénominateur, ne sont comptabilisés que les effectifs inclus dans le plafon
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2012 | 44 129 786 | 1 400 000 |  |  | 45 529 786 | 45 529 786 |
 | + |  | Consommation 2012 | 46 540 708 | 786 986 |  |  |  | 47 327 694 |
-| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la | Prévision LFI 2012 | 105 693 532 |  |  | 0 | 105 693 532 | 105 693 532 |
+| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | Prévision LFI 2012 | 105 693 532 |  |  | 0 | 105 693 532 | 105 693 532 |
 | + |  | Consommation 2012 | 93 137 092 |  |  |  |  | 93 137 092 |
-| + | gestion publique |  |  |  |  |  |  |  |
 | 03 | Conseil et expertise | Prévision LFI 2012 | 10 427 292 |  |  |  | 10 427 292 | 10 949 292 |
 | + |  | Consommation 2012 | 10 563 442 | 501 775 |  |  |  | 11 065 217 |
 | 04 | Soutien aux activités des juridictions financières | Prévision LFI 2012 | 24 951 018 | 26 144 240 | 780 600 | 340 000 | 52 215 858 | 52 275 858 |
@@ -3426,21 +3417,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 21 | Examen des comptes publics | Prévision LFI | 36 696 144 | 1 400 000 | 39 419 138 | 36 696 144 | 1 400 000 | 39 419 138 |
-| + | (nouveau) | Consommation | 36 176 287 | 1 788 594 | 37 964 881 | 36 176 287 | 1 479 357 | 37 655 644 |
-| 22 | Contrôle des finances publiques | Prévision LFI | 15 587 261 | 0 | 15 587 261 | 15 587 261 | 0 | 15 587 261 |
-| + | (nouveau) | Consommation | 14 403 455 | 0 | 14 403 455 | 14 403 455 | 0 | 14 403 455 |
-| 23 | Contrôle des gestions publiques | Prévision LFI | 58 778 046 | 0 | 58 778 046 | 58 778 046 | 0 | 58 778 046 |
-| + | (nouveau) | Consommation | 54 451 220 | 0 | 54 451 220 | 54 451 220 | 0 | 54 451 220 |
-| 24 | Evaluation des politiques | Prévision LFI | 34 092 509 | 0 | 34 092 509 | 34 092 509 | 0 | 34 092 509 |
-| + | publiques (nouveau) | Consommation | 31 476 820 | 0 | 31 476 820 | 31 476 820 | 0 | 31 476 820 |
-| 25 | Information des citoyens | Prévision LFI | 6 968 040 | 0 | 6 968 040 | 6 968 040 | 0 | 6 968 040 |
-| + | (nouveau) | Consommation | 6 709 903 | 0 | 6 709 903 | 6 709 903 | 0 | 6 709 903 |
-| 26 | Mise en jeu de la responsabilité | Prévision LFI | 4 720 245 | 0 | 4 720 245 | 4 720 245 | 0 | 4 720 245 |
-| + | des comptables publics et des gestionnaires publics (nouveau) | Consommation | 4 303 472 | 0 | 4 303 472 | 4 303 472 | 0 | 4 303 472 |
-| 27 | Pilotage et soutien des | Prévision LFI | 32 516 585 | 28 200 344 | 60 776 929 | 32 516 585 | 27 554 840 | 60 131 425 |
-| + | juridictions financières | Consommation | 28 192 765 | 27 774 707 | 55 967 472 | 28 192 765 | 28 861 380 | 57 054 145 |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 21 | Examen des comptes publics (nouveau) | Prévision LFI | 36 696 144 | 1 400 000 | 39 419 138 | 36 696 144 | 1 400 000 | 39 419 138 |
+| + |  | Consommation | 36 176 287 | 1 788 594 | 37 964 881 | 36 176 287 | 1 479 357 | 37 655 644 |
+| 22 | Contrôle des finances publiques (nouveau) | Prévision LFI | 15 587 261 | 0 | 15 587 261 | 15 587 261 | 0 | 15 587 261 |
+| + |  | Consommation | 14 403 455 | 0 | 14 403 455 | 14 403 455 | 0 | 14 403 455 |
+| 23 | Contrôle des gestions publiques (nouveau) | Prévision LFI | 58 778 046 | 0 | 58 778 046 | 58 778 046 | 0 | 58 778 046 |
+| + |  | Consommation | 54 451 220 | 0 | 54 451 220 | 54 451 220 | 0 | 54 451 220 |
+| 24 | Evaluation des politiques publiques (nouveau) | Prévision LFI | 34 092 509 | 0 | 34 092 509 | 34 092 509 | 0 | 34 092 509 |
+| + |  | Consommation | 31 476 820 | 0 | 31 476 820 | 31 476 820 | 0 | 31 476 820 |
+| 25 | Information des citoyens (nouveau) | Prévision LFI | 6 968 040 | 0 | 6 968 040 | 6 968 040 | 0 | 6 968 040 |
+| + |  | Consommation | 6 709 903 | 0 | 6 709 903 | 6 709 903 | 0 | 6 709 903 |
+| 26 | Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics (nouveau) | Prévision LFI | 4 720 245 | 0 | 4 720 245 | 4 720 245 | 0 | 4 720 245 |
+| + |  | Consommation | 4 303 472 | 0 | 4 303 472 | 4 303 472 | 0 | 4 303 472 |
+| 27 | Pilotage et soutien des juridictions financières (nouveau) | Prévision LFI | 32 516 585 | 28 200 344 | 60 776 929 | 32 516 585 | 27 554 840 | 60 131 425 |
+| + |  | Consommation | 28 192 765 | 27 774 707 | 55 967 472 | 28 192 765 | 28 861 380 | 57 054 145 |
 | Total des crédits prévus en LFI |  |  | 189 358 830 | 29 600 344 | 220 342 168 | 189 358 830 | 28 954 840 | 219 696 664 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -9 832 625 | \+5 634 691 | -4 197 934 | -9 832 625 | \+6 588 516 | -3 244 109 |
 | Total des crédits ouverts |  |  | 179 526 205 | 35 235 035 | 214 761 240 | 179 526 205 | 35 543 356 | 215 069 561 |

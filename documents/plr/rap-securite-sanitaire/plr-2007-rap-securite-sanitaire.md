@@ -317,12 +317,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2007 | 57 595 617 |  | 5 686 021 | 63 281 638 | 63 281 638 |
 | + |  | Consommation 2007 | 58 435 452 |  | 4 501 785 | 62 937 237 |  |
-| 02 | Gestion des urgences, des situations exceptionnelles et des | Prévision LFI 2007 | 9 099 188 |  | 3 200 000 | 12 299 188 | 12 299 188 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des crises | Prévision LFI 2007 | 9 099 188 |  | 3 200 000 | 12 299 188 | 12 299 188 |
 | + |  | Consommation 2007 | 72 093 338 | 56 194 | 177 768 434 | 249 917 966 |  |
-| + | crises |  |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI 2007 | 14 994 554 |  | 3 223 656 | 18 218 210 | 23 718 210 |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | Prévision LFI 2007 | 14 994 554 |  | 3 223 656 | 18 218 210 | 23 718 210 |
 | + |  | Consommation 2007 | 16 695 831 | 228 845 | 4 316 028 | 21 240 704 |  |
-| + | décisions et autres dispositifs |  |  |  |  |  |  |
 | 04 | Information et formation | Prévision LFI 2007 | 10 492 582 |  | 275 954 | 10 768 536 | 10 768 536 |
 | + |  | Consommation 2007 | 6 717 641 |  | 1 107 588 | 7 825 229 |  |
 | Totaux des AE prévues en LFI |  |  | 92 181 941 |  | 12 385 631 | 104 567 572 | 110 067 572 |
@@ -341,12 +339,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2007 | 57 595 617 |  | 5 686 021 | 63 281 638 | 63 281 638 |
 | + |  | Consommation 2007 | 57 297 839 | 1 158 | 4 945 285 | 62 244 282 |  |
-| 02 | Gestion des urgences, des situations exceptionnelles et des | Prévision LFI 2007 | 9 099 188 |  | 3 200 000 | 12 299 188 | 12 299 188 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des crises | Prévision LFI 2007 | 9 099 188 |  | 3 200 000 | 12 299 188 | 12 299 188 |
 | + |  | Consommation 2007 | 243 565 553 | 117 395 | 116 656 876 | 360 339 824 |  |
-| + | crises |  |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI 2007 | 14 994 554 |  | 3 223 656 | 18 218 210 | 23 718 210 |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | Prévision LFI 2007 | 14 994 554 |  | 3 223 656 | 18 218 210 | 23 718 210 |
 | + |  | Consommation 2007 | 16 447 009 | 305 544 | 4 423 743 | 21 176 296 |  |
-| + | décisions et autres dispositifs |  |  |  |  |  |  |
 | 04 | Information et formation | Prévision LFI 2007 | 10 492 582 |  | 275 954 | 10 768 536 | 10 768 536 |
 | + |  | Consommation 2007 | 12 923 412 |  | 2 601 452 | 15 524 864 |  |
 | Totaux des CP prévus en LFI |  |  | 92 181 941 |  | 12 385 631 | 104 567 572 | 110 067 572 |
@@ -370,12 +366,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2006 | 48 427 299 |  | 3 122 382 | 51 549 681 | 51 549 681 |
 | + |  | Consommation 2006 | 48 984 389 |  | 6 464 805 |  | 55 449 194 |
-| 02 | Gestion des urgences, des situations exceptionnelles et des | Prévision LFI 2006 | 6 557 408 |  | 1 411 005 | 7 968 413 | 185 629 413 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des crises | Prévision LFI 2006 | 6 557 408 |  | 1 411 005 | 7 968 413 | 185 629 413 |
 | + |  | Consommation 2006 | 422 840 948 | 1 851 968 | 5 603 785 |  | 430 296 701 |
-| + | crises |  |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI 2006 | 21 080 281 |  | 11 073 929 | 32 154 210 | 37 654 210 |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | Prévision LFI 2006 | 21 080 281 |  | 11 073 929 | 32 154 210 | 37 654 210 |
 | + |  | Consommation 2006 | 24 984 329 | 287 070 | 9 766 446 |  | 35 037 845 |
-| + | décisions et autres dispositifs |  |  |  |  |  |  |
 | 04 | Information et formation | Prévision LFI 2006 | 9 790 434 |  | 2 049 182 | 11 839 616 | 11 839 616 |
 | + |  | Consommation 2006 | 25 934 630 |  | 5 987 234 |  | 31 921 864 |
 | Totaux des AE prévues en LFI |  |  | 85 855 422 |  | 17 656 498 | 103 511 920 | 286 672 920 |
@@ -391,12 +385,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | Prévision LFI 2006 | 48 399 295 |  | 3 076 845 | 51 476 140 | 51 476 140 |
 | + |  | Consommation 2006 | 48 866 713 | 1 544 | 3 769 071 |  | 52 637 328 |
-| 02 | Gestion des urgences, des situations exceptionnelles et des | Prévision LFI 2006 | 6 495 957 |  | 1 383 339 | 7 879 296 | 185 540 296 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des crises | Prévision LFI 2006 | 6 495 957 |  | 1 383 339 | 7 879 296 | 185 540 296 |
 | + |  | Consommation 2006 | 217 872 904 | 2 783 042 | 4 455 383 |  | 225 111 329 |
-| + | crises |  |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI 2006 | 21 005 385 |  | 10 945 257 | 31 950 642 | 37 450 642 |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | Prévision LFI 2006 | 21 005 385 |  | 10 945 257 | 31 950 642 | 37 450 642 |
 | + |  | Consommation 2006 | 24 068 271 | 447 696 | 9 631 445 |  | 34 147 412 |
-| + | décisions et autres dispositifs |  |  |  |  |  |  |
 | 04 | Information et formation | Prévision LFI 2006 | 9 773 748 |  | 2 009 002 | 11 782 750 | 11 782 750 |
 | + |  | Consommation 2006 | 14 727 043 |  | 4 377 889 |  | 19 104 932 |
 | Totaux des CP prévus en LFI |  |  | 85 674 385 |  | 17 414 443 | 103 088 828 | 286 249 828 |
@@ -821,12 +813,10 @@ L’objectif évolue favorablement mais l’amélioration constatée sur les deu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Veille, surveillance, expertise et alerte | Prévision LFI |  | 63 281 638 | 63 281 638 |  | 63 281 638 | 63 281 638 |
 | + |  | Consommation |  | 62 937 237 | 62 937 237 |  | 62 244 282 | 62 244 282 |
-| 02 | Gestion des urgences, des situations exceptionnelles et | Prévision LFI |  | 12 299 188 | 12 299 188 |  | 12 299 188 | 12 299 188 |
+| 02 | Gestion des urgences, des situations exceptionnelles et des crises | Prévision LFI |  | 12 299 188 | 12 299 188 |  | 12 299 188 | 12 299 188 |
 | + |  | Consommation |  | 249 917 966 | 249 917 966 |  | 360 339 824 | 360 339 824 |
-| + | des crises |  |  |  |  |  |  |  |
-| 03 | Production et mise en oeuvre de règles, de recommandations, de | Prévision LFI |  | 18 218 210 | 23 718 210 |  | 18 218 210 | 23 718 210 |
+| 03 | Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs | Prévision LFI |  | 18 218 210 | 23 718 210 |  | 18 218 210 | 23 718 210 |
 | + |  | Consommation |  | 21 240 704 | 21 240 704 |  | 21 176 296 | 21 176 296 |
-| + | décisions et autres dispositifs |  |  |  |  |  |  |  |
 | 04 | Information et formation | Prévision LFI |  | 10 768 536 | 10 768 536 |  | 10 768 536 | 10 768 536 |
 | + |  | Consommation |  | 7 825 229 | 7 825 229 |  | 15 524 864 | 15 524 864 |
 | Totaux des crédits prévus en LFI |  |  |  | 104 567 572 | 110 067 572 |  | 104 567 572 | 110 067 572 |
@@ -1937,18 +1927,18 @@ Les objectifs fixés par le projet annuel de performance 2007 ont globalement é
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques | Prévision LFI 2007 |  | 13 785 516 | 611 715 | 1 000 000 | 15 397 231 | 16 001 231 |
-| + | inhérents à la production végétale | Consommation 2007 |  | 6 458 847 | 2 659 338 | 12 128 138 | 21 246 323 |  |
-| 02 | Lutte contre les maladies animales | Prévision LFI 2007 |  | 79 061 199 |  | 20 750 670 | 99 811 869 | 130 363 789 |
-| + | et protection des animaux | Consommation 2007 |  | 98 285 739 | 276 322 | 35 717 705 | 134 279 766 |  |
-| 03 | Prévention et gestion des risques | Prévision LFI 2007 |  | 16 472 798 |  | 10 250 000 | 26 722 798 | 27 093 333 |
-| + | sanitaires liés aux denrées alimentaires | Consommation 2007 |  | 9 642 746 |  | 2 661 968 | 12 304 714 |  |
-| 04 | Acquisition et mobilisation des | Prévision LFI 2007 |  | 50 817 032 |  |  | 50 817 032 | 50 817 032 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation 2007 |  | 47 808 495 |  | 4 863 137 | 52 671 632 |  |
-| 05 | Elimination des farines et des | Prévision LFI 2007 |  |  |  | 48 614 909 | 48 614 909 | 48 614 909 |
-| + | coproduits animaux | Consommation 2007 |  |  |  | 46 550 000 | 46 550 000 |  |
-| 06 | Mise en oeuvre de la politique de | Prévision LFI 2007 | 239 849 784 | 18 413 074 | 942 534 |  | 259 205 392 | 259 247 392 |
-| + | sécurité et de qualité sanitaires de l’alimentation | Consommation 2007 | 233 834 588 | 16 238 457 | 1 386 224 | 288 922 | 251 748 191 |  |
+| 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2007 |  | 13 785 516 | 611 715 | 1 000 000 | 15 397 231 | 16 001 231 |
+| + |  | Consommation 2007 |  | 6 458 847 | 2 659 338 | 12 128 138 | 21 246 323 |  |
+| 02 | Lutte contre les maladies animales et protection des animaux | Prévision LFI 2007 |  | 79 061 199 |  | 20 750 670 | 99 811 869 | 130 363 789 |
+| + |  | Consommation 2007 |  | 98 285 739 | 276 322 | 35 717 705 | 134 279 766 |  |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2007 |  | 16 472 798 |  | 10 250 000 | 26 722 798 | 27 093 333 |
+| + |  | Consommation 2007 |  | 9 642 746 |  | 2 661 968 | 12 304 714 |  |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI 2007 |  | 50 817 032 |  |  | 50 817 032 | 50 817 032 |
+| + |  | Consommation 2007 |  | 47 808 495 |  | 4 863 137 | 52 671 632 |  |
+| 05 | Elimination des farines et des coproduits animaux | Prévision LFI 2007 |  |  |  | 48 614 909 | 48 614 909 | 48 614 909 |
+| + |  | Consommation 2007 |  |  |  | 46 550 000 | 46 550 000 |  |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI 2007 | 239 849 784 | 18 413 074 | 942 534 |  | 259 205 392 | 259 247 392 |
+| + |  | Consommation 2007 | 233 834 588 | 16 238 457 | 1 386 224 | 288 922 | 251 748 191 |  |
 | 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |  |
 | Totaux des AE prévues en LFI |  |  | 239 849 784 | 178 549 619 | 1 554 249 | 80 615 579 | 500 569 231 | 532 137 686 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+31 393 842 |  | \+31 393 842 |  |
@@ -1967,18 +1957,18 @@ Les objectifs fixés par le projet annuel de performance 2007 ont globalement é
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des risques | Prévision LFI 2007 |  | 14 077 162 | 894 869 | 1 000 000 | 15 972 031 | 16 576 031 |
-| + | inhérents à la production végétale | Consommation 2007 |  | 5 787 751 | 945 704 | 11 788 650 | 18 522 105 |  |
-| 02 | Lutte contre les maladies animales | Prévision LFI 2007 |  | 87 465 143 |  | 20 778 139 | 108 243 282 | 138 795 202 |
-| + | et protection des animaux | Consommation 2007 |  | 114 303 944 | 363 326 | 31 702 699 | 146 369 969 |  |
-| 03 | Prévention et gestion des risques | Prévision LFI 2007 |  | 16 508 293 |  | 10 250 000 | 26 758 293 | 27 128 828 |
-| + | sanitaires liés aux denrées alimentaires | Consommation 2007 |  | 8 523 655 |  | 4 187 244 | 12 710 899 |  |
-| 04 | Acquisition et mobilisation des | Prévision LFI 2007 |  | 50 884 531 |  |  | 50 884 531 | 50 884 531 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation 2007 |  | 45 504 078 |  | 4 685 108 | 50 189 186 |  |
-| 05 | Elimination des farines et des | Prévision LFI 2007 |  |  |  | 94 848 794 | 94 848 794 | 94 848 794 |
-| + | coproduits animaux | Consommation 2007 |  |  |  | 90 699 635 | 90 699 635 |  |
-| 06 | Mise en oeuvre de la politique de | Prévision LFI 2007 | 239 849 784 | 16 046 673 | 894 113 |  | 256 790 570 | 256 832 570 |
-| + | sécurité et de qualité sanitaires de l’alimentation | Consommation 2007 | 233 834 588 | 15 763 009 | 1 886 899 | 6 600 | 251 491 096 |  |
+| 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2007 |  | 14 077 162 | 894 869 | 1 000 000 | 15 972 031 | 16 576 031 |
+| + |  | Consommation 2007 |  | 5 787 751 | 945 704 | 11 788 650 | 18 522 105 |  |
+| 02 | Lutte contre les maladies animales et protection des animaux | Prévision LFI 2007 |  | 87 465 143 |  | 20 778 139 | 108 243 282 | 138 795 202 |
+| + |  | Consommation 2007 |  | 114 303 944 | 363 326 | 31 702 699 | 146 369 969 |  |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2007 |  | 16 508 293 |  | 10 250 000 | 26 758 293 | 27 128 828 |
+| + |  | Consommation 2007 |  | 8 523 655 |  | 4 187 244 | 12 710 899 |  |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI 2007 |  | 50 884 531 |  |  | 50 884 531 | 50 884 531 |
+| + |  | Consommation 2007 |  | 45 504 078 |  | 4 685 108 | 50 189 186 |  |
+| 05 | Elimination des farines et des coproduits animaux | Prévision LFI 2007 |  |  |  | 94 848 794 | 94 848 794 | 94 848 794 |
+| + |  | Consommation 2007 |  |  |  | 90 699 635 | 90 699 635 |  |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI 2007 | 239 849 784 | 16 046 673 | 894 113 |  | 256 790 570 | 256 832 570 |
+| + |  | Consommation 2007 | 233 834 588 | 15 763 009 | 1 886 899 | 6 600 | 251 491 096 |  |
 | 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |  |
 | Totaux des CP prévus en LFI |  |  | 239 849 784 | 184 981 802 | 1 788 982 | 126 876 933 | 553 497 501 | 585 065 956 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+31 393 842 |  | \+31 393 842 |  |
@@ -2463,18 +2453,18 @@ L’accréditation globale des services est programmée en 2009. La démarche qu
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et gestion des | Prévision LFI |  | 15 397 231 | 16 001 231 |  | 15 972 031 | 16 576 031 |
-| + | risques inhérents à la production végétale | Consommation |  | 21 246 323 | 21 246 323 |  | 18 522 105 | 18 522 105 |
-| 02 | Lutte contre les maladies | Prévision LFI |  | 99 811 869 | 130 363 789 |  | 108 243 282 | 138 795 202 |
-| + | animales et protection des animaux | Consommation |  | 134 279 766 | 134 279 766 |  | 146 369 969 | 146 369 969 |
-| 03 | Prévention et gestion des | Prévision LFI |  | 26 722 798 | 27 093 333 |  | 26 758 293 | 27 128 828 |
-| + | risques sanitaires liés aux denrées alimentaires | Consommation |  | 12 304 714 | 12 304 714 |  | 12 710 899 | 12 710 899 |
-| 04 | Acquisition et mobilisation des | Prévision LFI |  | 50 817 032 | 50 817 032 |  | 50 884 531 | 50 884 531 |
-| + | moyens scientifiques et techniques pour maîtriser les risques sanitaires | Consommation |  | 52 671 632 | 52 671 632 |  | 50 189 186 | 50 189 186 |
-| 05 | Elimination des farines et des | Prévision LFI |  | 48 614 909 | 48 614 909 |  | 94 848 794 | 94 848 794 |
-| + | coproduits animaux | Consommation |  | 46 550 000 | 46 550 000 |  | 90 699 635 | 90 699 635 |
-| 06 | Mise en oeuvre de la politique | Prévision LFI | 239 849 784 | 19 355 608 | 259 247 392 | 239 849 784 | 16 940 786 | 256 832 570 |
-| + | de sécurité et de qualité sanitaires de l’alimentation | Consommation | 233 834 588 | 17 913 603 | 251 748 191 | 233 834 588 | 17 656 508 | 251 491 096 |
+| 01 | Prévention et gestion des risques inhérents à la production végétale | Prévision LFI |  | 15 397 231 | 16 001 231 |  | 15 972 031 | 16 576 031 |
+| + |  | Consommation |  | 21 246 323 | 21 246 323 |  | 18 522 105 | 18 522 105 |
+| 02 | Lutte contre les maladies animales et protection des animaux | Prévision LFI |  | 99 811 869 | 130 363 789 |  | 108 243 282 | 138 795 202 |
+| + |  | Consommation |  | 134 279 766 | 134 279 766 |  | 146 369 969 | 146 369 969 |
+| 03 | Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI |  | 26 722 798 | 27 093 333 |  | 26 758 293 | 27 128 828 |
+| + |  | Consommation |  | 12 304 714 | 12 304 714 |  | 12 710 899 | 12 710 899 |
+| 04 | Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires | Prévision LFI |  | 50 817 032 | 50 817 032 |  | 50 884 531 | 50 884 531 |
+| + |  | Consommation |  | 52 671 632 | 52 671 632 |  | 50 189 186 | 50 189 186 |
+| 05 | Elimination des farines et des coproduits animaux | Prévision LFI |  | 48 614 909 | 48 614 909 |  | 94 848 794 | 94 848 794 |
+| + |  | Consommation |  | 46 550 000 | 46 550 000 |  | 90 699 635 | 90 699 635 |
+| 06 | Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | Prévision LFI | 239 849 784 | 19 355 608 | 259 247 392 | 239 849 784 | 16 940 786 | 256 832 570 |
+| + |  | Consommation | 233 834 588 | 17 913 603 | 251 748 191 | 233 834 588 | 17 656 508 | 251 491 096 |
 | 07 | Mise en oeuvre des politiques pour le compte du ministère de l’environnement et du développement durable |  |  |  |  |  |  |  |
 | Totaux des crédits prévus en LFI |  |  | 239 849 784 | 260 719 447 | 532 137 686 | 239 849 784 | 313 647 717 | 585 065 956 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -4 422 921 | \+65 332 989 | \+60 910 068 | -4 422 921 | \+68 258 930 | \+63 836 009 |

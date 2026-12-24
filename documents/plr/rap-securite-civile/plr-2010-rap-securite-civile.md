@@ -362,9 +362,8 @@ Le nombre de personnes secourues par les hélicoptères de la sécurité civile 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI 2010 | 40 601 579 | 48 946 403 | 1 427 700 |  | 90 975 682 | 90 993 339 |
 | + |  | Consommation 2010 | 39 589 840 | 49 545 872 | 457 626 |  | 89 593 338 |  |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | Prévision LFI 2010 | 48 336 541 | 4 757 298 | 4 194 319 |  | 57 288 158 | 57 305 815 |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | Prévision LFI 2010 | 48 336 541 | 4 757 298 | 4 194 319 |  | 57 288 158 | 57 305 815 |
 | + |  | Consommation 2010 | 46 735 875 | 4 623 447 | 4 868 574 |  | 56 227 896 |  |
-| + | technologiques |  |  |  |  |  |  |  |
 | 03 | Secours à personne par hélicoptère | Prévision LFI 2010 | 23 106 767 | 30 313 475 | 19 178 926 |  | 72 599 168 | 74 180 891 |
 | + |  | Consommation 2010 | 26 183 730 | 7 853 286 | 1 582 652 |  | 35 619 668 |  |
 | 04 | Neutralisation des engins explosifs | Prévision LFI 2010 | 25 618 452 | 3 490 312 | 6 079 055 |  | 35 187 819 | 35 205 476 |
@@ -387,9 +386,8 @@ Le nombre de personnes secourues par les hélicoptères de la sécurité civile 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI 2010 | 40 601 579 | 49 026 241 | 1 427 700 |  | 91 055 520 | 91 073 177 |
 | + |  | Consommation 2010 | 39 589 840 | 44 008 801 | 519 326 |  | 84 117 967 |  |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | Prévision LFI 2010 | 48 336 541 | 4 774 742 | 3 618 614 |  | 56 729 897 | 56 747 554 |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | Prévision LFI 2010 | 48 336 541 | 4 774 742 | 3 618 614 |  | 56 729 897 | 56 747 554 |
 | + |  | Consommation 2010 | 46 735 875 | 4 437 946 | 5 587 742 |  | 56 761 563 |  |
-| + | technologiques |  |  |  |  |  |  |  |
 | 03 | Secours à personne par hélicoptère | Prévision LFI 2010 | 23 106 767 | 30 504 082 | 11 654 094 |  | 65 264 943 | 66 846 666 |
 | + |  | Consommation 2010 | 26 183 730 | 7 733 483 | 1 636 940 |  | 35 554 153 |  |
 | 04 | Neutralisation des engins explosifs | Prévision LFI 2010 | 25 618 452 | 3 507 416 | 5 736 592 |  | 34 862 460 | 34 880 117 |
@@ -417,9 +415,8 @@ Le nombre de personnes secourues par les hélicoptères de la sécurité civile 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI 2009 | 51 958 191 | 48 226 926 | 3 264 600 | 103 449 717 | 103 449 717 |
 | + |  | Consommation 2009 | 50 217 626 | 45 135 394 | 275 457 |  | 95 628 477 |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | Prévision LFI 2009 | 26 651 690 | 3 015 804 | 1 806 400 | 31 473 894 | 31 684 702 |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | Prévision LFI 2009 | 26 651 690 | 3 015 804 | 1 806 400 | 31 473 894 | 31 684 702 |
 | + |  | Consommation 2009 | 26 690 593 | 3 757 517 | 5 282 192 |  | 35 730 302 |
-| + | technologiques |  |  |  |  |  |  |
 | 03 | Secours à personne par hélicoptère | Prévision LFI 2009 | 24 477 432 | 29 134 113 | 39 469 480 | 93 081 025 | 93 245 121 |
 | + |  | Consommation 2009 | 24 824 952 | 28 078 524 | 24 418 331 |  | 77 321 807 |
 | 04 | Neutralisation des engins explosifs | Prévision LFI 2009 | 24 336 782 | 3 534 300 | 5 199 000 | 33 070 082 | 33 140 351 |
@@ -437,9 +434,8 @@ Le nombre de personnes secourues par les hélicoptères de la sécurité civile 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI 2009 | 51 958 191 | 49 726 926 | 6 098 200 | 107 783 317 | 107 783 317 |
 | + |  | Consommation 2009 | 50 217 626 | 54 173 863 | 2 204 770 |  | 106 596 259 |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | Prévision LFI 2009 | 26 651 690 | 3 015 804 | 3 028 800 | 32 696 294 | 32 907 102 |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | Prévision LFI 2009 | 26 651 690 | 3 015 804 | 3 028 800 | 32 696 294 | 32 907 102 |
 | + |  | Consommation 2009 | 26 690 593 | 3 904 938 | 5 785 843 |  | 36 381 374 |
-| + | technologiques |  |  |  |  |  |  |
 | 03 | Secours à personne par hélicoptère | Prévision LFI 2009 | 24 477 432 | 29 204 113 | 12 956 000 | 66 637 545 | 66 801 641 |
 | + |  | Consommation 2009 | 24 824 952 | 20 772 794 | 12 234 872 |  | 57 832 618 |
 | 04 | Neutralisation des engins explosifs | Prévision LFI 2009 | 24 336 782 | 3 534 300 | 6 055 000 | 33 926 082 | 33 996 351 |
@@ -968,16 +964,16 @@ Le délai moyen de satisfaction des demandes d’intervention sur engins de guer
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’État à la lutte | Prévision LFI | 40 601 579 | 50 374 103 | 90 993 339 | 40 601 579 | 50 453 941 | 91 073 177 |
-| + | contre les feux de forêts | Consommation | 39 589 840 | 50 003 498 | 89 593 338 | 39 589 840 | 44 528 127 | 84 117 967 |
-| 02 | Interventions spécialisées sur | Prévision LFI | 48 336 541 | 8 951 617 | 57 305 815 | 48 336 541 | 8 393 356 | 56 747 554 |
-| + | les autres catastrophes naturelles et technologiques | Consommation | 46 735 875 | 9 492 021 | 56 227 896 | 46 735 875 | 10 025 688 | 56 761 563 |
-| 03 | Secours à personne par | Prévision LFI | 23 106 767 | 49 492 401 | 74 180 891 | 23 106 767 | 42 158 176 | 66 846 666 |
-| + | hélicoptère | Consommation | 26 183 730 | 9 435 938 | 35 619 668 | 26 183 730 | 9 370 423 | 35 554 153 |
-| 04 | Neutralisation des engins | Prévision LFI | 25 618 452 | 9 569 367 | 35 205 476 | 25 618 452 | 9 244 008 | 34 880 117 |
-| + | explosifs | Consommation | 26 246 704 | 11 385 356 | 37 632 060 | 26 246 704 | 11 244 917 | 37 491 621 |
-| 05 | Pilotage de la politique de | Prévision LFI | 16 895 127 | 0 | 17 108 785 | 16 895 127 | 0 | 17 108 785 |
-| + | sécurité civile (nouveau) | Consommation | 15 908 920 | 0 | 15 908 920 | 15 908 920 | 0 | 15 908 920 |
+| 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI | 40 601 579 | 50 374 103 | 90 993 339 | 40 601 579 | 50 453 941 | 91 073 177 |
+| + |  | Consommation | 39 589 840 | 50 003 498 | 89 593 338 | 39 589 840 | 44 528 127 | 84 117 967 |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et technologiques | Prévision LFI | 48 336 541 | 8 951 617 | 57 305 815 | 48 336 541 | 8 393 356 | 56 747 554 |
+| + |  | Consommation | 46 735 875 | 9 492 021 | 56 227 896 | 46 735 875 | 10 025 688 | 56 761 563 |
+| 03 | Secours à personne par hélicoptère | Prévision LFI | 23 106 767 | 49 492 401 | 74 180 891 | 23 106 767 | 42 158 176 | 66 846 666 |
+| + |  | Consommation | 26 183 730 | 9 435 938 | 35 619 668 | 26 183 730 | 9 370 423 | 35 554 153 |
+| 04 | Neutralisation des engins explosifs | Prévision LFI | 25 618 452 | 9 569 367 | 35 205 476 | 25 618 452 | 9 244 008 | 34 880 117 |
+| + |  | Consommation | 26 246 704 | 11 385 356 | 37 632 060 | 26 246 704 | 11 244 917 | 37 491 621 |
+| 05 | Pilotage de la politique de sécurité civile (nouveau) | Prévision LFI | 16 895 127 | 0 | 17 108 785 | 16 895 127 | 0 | 17 108 785 |
+| + |  | Consommation | 15 908 920 | 0 | 15 908 920 | 15 908 920 | 0 | 15 908 920 |
 | Total des crédits prévus en LFI |  |  | 154 558 466 | 118 387 488 | 274 794 306 | 154 558 466 | 110 249 481 | 266 656 299 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+184 601 | -835 902 | -651 301 | \+184 601 | -13 516 281 | -13 331 680 |
 | Total des crédits ouverts |  |  | 154 743 067 | 117 551 586 | 272 294 653 | 154 743 067 | 96 733 200 | 251 476 267 |
@@ -2597,12 +2593,12 @@ Le projet ANTARES répond au décret n°2006-106 du 3 février 2006 relatif à l
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préparation et gestion des | Prévision LFI | 90 000 000 | 9 835 495 | 104 605 495 | 90 000 000 | 11 940 495 | 106 710 495 |
-| + | crises | Consommation | 24 443 269 | 48 033 754 | 72 477 023 | 24 443 269 | 54 052 023 | 78 495 292 |
-| 02 | Coordination des acteurs de la | Prévision LFI |  | 62 245 076 | 62 245 076 |  | 75 326 771 | 75 326 771 |
-| + | sécurité civile | Consommation |  | 134 522 292 | 134 522 292 |  | 140 091 433 | 140 091 433 |
-| 03 | Soutien à la politique de | Prévision LFI |  | 13 693 269 | 13 707 820 |  | 13 893 269 | 13 907 820 |
-| + | sécurité civile | Consommation |  | 11 472 218 | 11 472 218 |  | 13 005 919 | 13 005 919 |
+| 01 | Préparation et gestion des crises | Prévision LFI | 90 000 000 | 9 835 495 | 104 605 495 | 90 000 000 | 11 940 495 | 106 710 495 |
+| + |  | Consommation | 24 443 269 | 48 033 754 | 72 477 023 | 24 443 269 | 54 052 023 | 78 495 292 |
+| 02 | Coordination des acteurs de la sécurité civile | Prévision LFI |  | 62 245 076 | 62 245 076 |  | 75 326 771 | 75 326 771 |
+| + |  | Consommation |  | 134 522 292 | 134 522 292 |  | 140 091 433 | 140 091 433 |
+| 03 | Soutien à la politique de sécurité civile | Prévision LFI |  | 13 693 269 | 13 707 820 |  | 13 893 269 | 13 907 820 |
+| + |  | Consommation |  | 11 472 218 | 11 472 218 |  | 13 005 919 | 13 005 919 |
 | Total des crédits prévus en LFI |  |  | 90 000 000 | 85 773 840 | 180 558 391 | 90 000 000 | 101 160 535 | 195 945 086 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -19 000 000 | \+77 797 264 | \+58 797 264 | -19 000 000 | \+72 044 922 | \+53 044 922 |
 | Total des crédits ouverts |  |  | 71 000 000 | 163 571 104 | 234 571 104 | 71 000 000 | 173 205 457 | 244 205 457 |

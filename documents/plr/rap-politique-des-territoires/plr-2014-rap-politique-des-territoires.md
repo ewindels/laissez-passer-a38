@@ -2470,9 +2470,8 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2014 | 1 410 000 |  | 5 931 830 | 7 341 830 | 7 341 830 |
 | + | Consommation 2014 | 1 130 712 | 19 621 | 6 494 943 | 7 645 276 |  |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2014 |  |  | 22 052 920 | 22 052 920 | 52 052 920 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2014 |  |  | 22 052 920 | 22 052 920 | 52 052 920 |
 | + | Consommation 2014 | -3 947 | -50 563 | 17 742 195 | 17 687 685 |  |
-| + Corse |  |  |  |  |  |  |
 | 06 – Plan gouvernemental sur le Marais |  |  |  | 4 741 363 | 4 741 363 | 4 741 363 |
 | Poitevin - Poitou Charentes |  | 59 497 | 50 716 | 4 091 053 | 4 201 266 |  |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2014 | 1 914 112 |  | 778 070 | 2 692 182 | 2 692 182 |
@@ -2493,9 +2492,8 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2014 | 1 410 000 |  | 5 782 220 | 7 192 220 | 7 192 220 |
 | + | Consommation 2014 | 1 112 352 | 19 621 | 8 373 164 | 9 505 137 |  |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2014 |  |  | 23 053 056 | 23 053 056 | 48 053 056 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2014 |  |  | 23 053 056 | 23 053 056 | 48 053 056 |
 | + | Consommation 2014 | 0 | 0 | 39 009 940 | 39 009 940 |  |
-| + Corse |  |  |  |  |  |  |
 | 06 – Plan gouvernemental sur le Marais |  |  |  | 5 091 130 | 5 091 130 | 5 091 130 |
 | Poitevin - Poitou Charentes |  | 348 534 | 50 716 | 3 614 228 | 4 013 478 |  |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2014 | 1 914 112 |  | 778 757 | 2 692 869 | 2 692 869 |
@@ -2521,11 +2519,10 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2013 | 1 485 000 | 15 000 | 9 863 017 | 11 363 017 | 11 363 017 |
 | + | Consommation 2013 | 1 100 401 | 35 880 | -8 185 |  | 1 128 096 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2013 |  |  | 22 157 256 | 22 157 256 | 52 157 256 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2013 |  |  | 22 157 256 | 22 157 256 | 52 157 256 |
 | + | Consommation 2013 | 0 |  | 48 356 987 |  | 48 356 987 |
-| + Corse |  |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2013 |  |  | 4 763 795 | 4 763 795 | 4 763 795 |
-| + Poitevin - Poitou Charentes | Consommation 2013 | 2 283 | 50 563 | 3 682 518 |  | 3 735 364 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2013 |  |  | 4 763 795 | 4 763 795 | 4 763 795 |
+| + | Consommation 2013 | 2 283 | 50 563 | 3 682 518 |  | 3 735 364 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2013 | 1 388 390 |  | 1 520 115 | 2 908 505 | 2 908 505 |
 | + | Consommation 2013 | 2 490 967 |  | 341 685 |  | 2 832 652 |
 | Total des AE prévues en LFI |  | 2 873 390 | 15 000 | 38 304 183 | 41 192 573 | 71 192 573 |
@@ -2541,11 +2538,10 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2013 | 1 485 000 | 15 000 | 8 405 202 | 9 905 202 | 9 905 202 |
 | + | Consommation 2013 | 1 184 368 | 35 880 | 4 688 575 |  | 5 908 823 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2013 |  |  | 23 156 007 | 23 156 007 | 48 156 007 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2013 |  |  | 23 156 007 | 23 156 007 | 48 156 007 |
 | + | Consommation 2013 | 10 705 |  | 45 245 834 |  | 45 256 539 |
-| + Corse |  |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2013 |  |  | 5 113 866 | 5 113 866 | 5 113 866 |
-| + Poitevin - Poitou Charentes | Consommation 2013 | 554 661 | 0 | 4 102 645 |  | 4 657 306 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2013 |  |  | 5 113 866 | 5 113 866 | 5 113 866 |
+| + | Consommation 2013 | 554 661 | 0 | 4 102 645 |  | 4 657 306 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2013 | 1 388 387 |  | 1 520 089 | 2 908 476 | 2 908 476 |
 | + | Consommation 2013 | 1 879 124 |  | 480 788 |  | 2 359 912 |
 | Total des CP prévus en LFI |  | 2 873 387 | 15 000 | 38 195 164 | 41 083 551 | 66 083 551 |
@@ -2650,9 +2646,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI |  | 7 341 830 | 7 341 830 |  | 7 192 220 | 7 192 220 |
 | + | Consommation |  | 7 645 276 | 7 645 276 |  | 9 505 137 | 9 505 137 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI |  | 22 052 920 | 52 052 920 |  | 23 053 056 | 48 053 056 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 22 052 920 | 52 052 920 |  | 23 053 056 | 48 053 056 |
 | + | Consommation |  | 17 687 685 | 17 687 685 |  | 39 009 940 | 39 009 940 |
-| + Corse |  |  |  |  |  |  |  |
 | 06 – Plan gouvernemental sur le Marais |  |  | 4 741 363 | 4 741 363 |  | 5 091 130 | 5 091 130 |
 | Poitevin - Poitou Charentes |  |  | 4 201 266 | 4 201 266 |  | 4 013 478 | 4 013 478 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 692 182 | 2 692 182 |  | 2 692 869 | 2 692 869 |

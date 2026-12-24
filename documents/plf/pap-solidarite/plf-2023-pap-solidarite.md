@@ -347,9 +347,8 @@ Indicateur 2.1 : Coût moyen des mesures de protection exercées par les servic
 | + | PLF 2023 | 315 657 700 | \+26,68 % |  | 315 657 700 | \+26,68 % |  |
 | 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | LFI 2022 | 2 111 988 |  |  | 2 111 988 |  |  |
 | + | PLF 2023 | 948 834 | -55,07 % |  | 948 834 | -55,07 % |  |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des | LFI 2022 | 327 600 000 |  |  | 327 600 000 |  |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | LFI 2022 | 327 600 000 |  |  | 327 600 000 |  |  |
 | + | PLF 2023 | 252 000 000 | -23,08 % |  | 252 000 000 | -23,08 % |  |
-| + Jeunes |  |  |  |  |  |  |  |
 | 21 – Allocations et dépenses d'aide sociale | LFI 2022 | 34 000 000 |  |  | 34 000 000 |  |  |
 | + | PLF 2023 | 36 000 000 | \+5,88 % |  | 36 000 000 | \+5,88 % |  |
 | 157 – Handicap et dépendance | LFI 2022 | 13 237 188 020 |  |  | 13 238 484 470 |  |  |
@@ -4307,9 +4306,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 263 643 812 | 0 | 0 | 0 | 263 643 812 | 2 600 000 |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | LFI 2022 | 12 987 312 | 0 | 0 | 0 | 12 987 312 | 0 |
 | + | PLF 2023 | 14 051 355 | 0 | 0 | 0 | 14 051 355 | 0 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | LFI 2022 | 52 436 103 | 0 | 0 | 0 | 52 436 103 | 0 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | LFI 2022 | 52 436 103 | 0 | 0 | 0 | 52 436 103 | 0 |
 | + | PLF 2023 | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | LFI 2022 | 82 236 573 | 0 | 0 | 0 | 82 236 573 | 0 |
 | + | PLF 2023 | 82 866 339 | 0 | 0 | 0 | 82 866 339 | 0 |
 | 23 – Politique des ressources humaines | LFI 2022 | 0 | 26 353 030 | 0 | 0 | 26 353 030 | 280 000 |
@@ -4348,9 +4346,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 263 643 812 | 0 | 0 | 0 | 263 643 812 | 2 600 000 |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | LFI 2022 | 12 987 312 | 0 | 0 | 0 | 12 987 312 | 0 |
 | + | PLF 2023 | 14 051 355 | 0 | 0 | 0 | 14 051 355 | 0 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | LFI 2022 | 52 436 103 | 0 | 0 | 0 | 52 436 103 | 0 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | LFI 2022 | 52 436 103 | 0 | 0 | 0 | 52 436 103 | 0 |
 | + | PLF 2023 | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | LFI 2022 | 82 236 573 | 0 | 0 | 0 | 82 236 573 | 0 |
 | + | PLF 2023 | 82 866 339 | 0 | 0 | 0 | 82 866 339 | 0 |
 | 23 – Politique des ressources humaines | LFI 2022 | 0 | 26 394 572 | 0 | 0 | 26 394 572 | 280 000 |

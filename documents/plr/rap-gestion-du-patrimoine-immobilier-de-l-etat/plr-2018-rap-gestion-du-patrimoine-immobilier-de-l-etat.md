@@ -869,14 +869,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et | Prévision LFI |  | 364 630 641 | 364 630 641 |  | 421 700 000 | 421 700 000 |
-| + cessions | Consommation |  | 213 324 960 | 213 324 960 |  | 319 895 254 | 319 895 254 |
-| 12 – Contrôles réglementaires, audits, | Prévision LFI |  | 24 000 000 | 24 000 000 |  | 24 000 000 | 24 000 000 |
-| + expertises et diagnostics | Consommation |  | 21 894 332 | 21 894 332 |  | 21 975 777 | 21 975 777 |
-| 13 – Maintenance à la charge du | Prévision LFI |  | 48 000 000 | 48 000 000 |  | 48 000 000 | 48 000 000 |
-| + propriétaire | Consommation |  | 46 945 879 | 46 945 879 |  | 43 001 618 | 43 001 618 |
-| 14 – Gros entretien, réhabilitation, mise | Prévision LFI |  | 88 000 000 | 88 000 000 |  | 88 000 000 | 88 000 000 |
-| + en conformité et remise en état | Consommation |  | 80 385 533 | 80 385 533 |  | 95 754 310 | 95 754 310 |
+| 11 – Opérations structurantes et cessions | Prévision LFI |  | 364 630 641 | 364 630 641 |  | 421 700 000 | 421 700 000 |
+| + | Consommation |  | 213 324 960 | 213 324 960 |  | 319 895 254 | 319 895 254 |
+| 12 – Contrôles réglementaires, audits, expertises et diagnostics | Prévision LFI |  | 24 000 000 | 24 000 000 |  | 24 000 000 | 24 000 000 |
+| + | Consommation |  | 21 894 332 | 21 894 332 |  | 21 975 777 | 21 975 777 |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI |  | 48 000 000 | 48 000 000 |  | 48 000 000 | 48 000 000 |
+| + | Consommation |  | 46 945 879 | 46 945 879 |  | 43 001 618 | 43 001 618 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI |  | 88 000 000 | 88 000 000 |  | 88 000 000 | 88 000 000 |
+| + | Consommation |  | 80 385 533 | 80 385 533 |  | 95 754 310 | 95 754 310 |
 | Total des crédits prévus en LFI |  |  | 524 630 641 | 524 630 641 |  | 581 700 000 | 581 700 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+437 285 829 | \+437 285 829 | 0 | \+749 270 322 | \+749 270 322 |
 | Total des crédits ouverts |  | 0 | 961 916 470 | 961 916 470 | 0 | 1 330 970 322 | 1 330 970 322 |

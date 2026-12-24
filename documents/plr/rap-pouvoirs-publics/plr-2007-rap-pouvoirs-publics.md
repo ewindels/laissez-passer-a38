@@ -118,8 +118,8 @@ L'ensemble des dépenses de la dotation du Sénat a été techniquement imputé 
 | + | Consommation | 945 900 | 746 680 | 677 363 | 694 004 |
 | › 01 Cour de justice de la République | Prévision LFI y.c. FDC et ADP | 945 900 | 886 680 | 945 900 | 886 680 |
 | + | Consommation | 945 900 | 746 680 | 677 363 | 694 004 |
-| 542 Indemnités des représentants français au Parlement européen | Prévision LFI y.c. FDC et ADP |  | 8 022 500 |  | 8 022 500 |
-| + (nouveau) | Consommation |  | 8 022 500 |  | 8 022 500 |
+| 542 Indemnités des représentants français au Parlement européen (nouveau) | Prévision LFI y.c. FDC et ADP |  | 8 022 500 |  | 8 022 500 |
+| + | Consommation |  | 8 022 500 |  | 8 022 500 |
 | › 01 Indemnités des représentants français au Parlement européen (nouveau) | Prévision LFI y.c. FDC et ADP |  | 8 022 500 |  | 8 022 500 |
 | + | Consommation |  | 8 022 500 |  | 8 022 500 |
 <!-- /tableau -->

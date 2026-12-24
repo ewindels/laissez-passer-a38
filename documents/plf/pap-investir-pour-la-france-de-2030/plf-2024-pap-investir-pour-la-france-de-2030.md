@@ -380,8 +380,8 @@ Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu
 | + | PLF 2024 |  | -100,00 % |  | 1 652 500 000 | -26,00 % |  |
 | › 01 – Financements de l'écosystème ESRI et valorisation | LFI 2023 |  |  |  | 205 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 220 000 000 | \+7,32 % |  |
-| › 02 – Aides à l'innovation « bottom-up » | LFI 2023 | 262 500 000 |  |  | 528 128 199 |  |  |
-| + (subventions et prêts) | PLF 2024 |  | -100,00 % |  | 727 500 000 | \+37,75 % |  |
+| › 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | LFI 2023 | 262 500 000 |  |  | 528 128 199 |  |  |
+| + | PLF 2024 |  | -100,00 % |  | 727 500 000 | \+37,75 % |  |
 | › 03 – Aides à l’innovation « bottom-up » (fonds propres) | LFI 2023 |  |  |  | 1 500 000 000 |  |  |
 | + | PLF 2024 |  |  |  | 705 000 000 | -53,00 % |  |
 | Totaux | LFI 2023 | 262 500 000 |  |  | 6 087 628 199 |  |  |

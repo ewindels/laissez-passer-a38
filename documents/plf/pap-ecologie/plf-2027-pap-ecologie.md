@@ -539,9 +539,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 347 701 058 | -2,26 % | 249 740 | 365 127 760 | -1,63 % | 999 740 |
 | 159 – Expertise, information géographique et météorologie | LFI 2026 | 668 201 542 |  | 30 000 | 668 201 542 |  | 30 000 |
 | + | PLF 2027 | 641 851 542 | -3,94 % |  | 641 851 542 | -3,94 % |  |
-| 10 – Gouvernance, évaluation, études et prospective en matière de développement | LFI 2026 | 18 362 178 |  | 30 000 | 18 362 178 |  | 30 000 |
+| 10 – Gouvernance, évaluation, études et prospective en matière de développement durable | LFI 2026 | 18 362 178 |  | 30 000 | 18 362 178 |  | 30 000 |
 | + | PLF 2027 | 18 012 178 | -1,91 % |  | 18 012 178 | -1,91 % |  |
-| + durable |  |  |  |  |  |  |  |
 | 11 – Études et expertise en matière de développement durable | LFI 2026 | 185 639 642 |  |  | 185 639 642 |  |  |
 | + | PLF 2027 | 185 639 642 |  |  | 185 639 642 |  |  |
 | 12 – Information géographique et cartographique | LFI 2026 | 100 130 062 |  |  | 100 130 062 |  |  |
@@ -556,9 +555,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 60 531 227 | -0,49 % |  | 62 469 438 | -0,48 % |  |
 | 10 – Prévention des risques naturels et hydrauliques | LFI 2026 | 65 161 090 |  | 320 000 | 37 799 037 |  | 650 000 |
 | + | PLF 2027 | 44 111 090 | -32,30 % |  | 44 149 037 | \+16,80 % |  |
-| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur | LFI 2026 | 57 389 976 |  |  | 42 389 976 |  |  |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | LFI 2026 | 57 389 976 |  |  | 42 389 976 |  |  |
 | + | PLF 2027 | 50 269 976 | -12,41 % |  | 50 269 976 | \+18,59 % |  |
-| + les sites |  |  |  |  |  |  |  |
 | 12 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | LFI 2026 | 2 045 745 601 |  |  | 1 033 385 325 |  |  |
 | + | PLF 2027 | 1 715 645 601 | -16,14 % |  | 1 136 139 642 | \+9,94 % |  |
 | 13 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2026 | 38 770 918 |  |  | 38 770 918 |  |  |
@@ -612,9 +610,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 95 550 110 | -34,84 % |  | 95 550 110 | -34,69 % |  |
 | 13-01 – Soutien aux effacements | LFI 2026 | 146 632 978 |  |  | 146 294 861 |  |  |
 | + | PLF 2027 | 95 550 110 | -34,84 % |  | 95 550 110 | -34,69 % |  |
-| 14 – Dispositions sociales pour les consommateurs en situation de précarité | LFI 2026 | 36 318 282 |  |  | 36 234 537 |  |  |
+| 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | LFI 2026 | 36 318 282 |  |  | 36 234 537 |  |  |
 | + | PLF 2027 | 38 288 412 | \+5,42 % |  | 38 288 412 | \+5,67 % |  |
-| + énergétique |  |  |  |  |  |  |  |
 | 14-01 – Compensation des versements au fond de solidarité logement | LFI 2026 | 30 817 400 |  |  | 30 733 655 |  |  |
 | + | PLF 2027 | 31 265 291 | \+1,45 % |  | 31 265 291 | \+1,73 % |  |
 | 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2026 | 2 167 994 |  |  | 2 167 994 |  |  |
@@ -634,9 +631,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 1 200 000 000 | \+144,90 % |  | 2 000 000 | -39,39 % |  |
 | 18-01 – Soutien hydrogène | LFI 2026 | 490 000 000 |  |  | 3 300 000 |  |  |
 | + | PLF 2027 | 1 200 000 000 | \+144,90 % |  | 2 000 000 | -39,39 % |  |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | LFI 2026 | 3 147 975 022 |  | 16 500 000 | 3 199 291 630 |  | 16 500 000 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2026 | 3 147 975 022 |  | 16 500 000 | 3 199 291 630 |  | 16 500 000 |
 | + | PLF 2027 | 3 142 628 296 | -0,17 % | 16 000 000 | 3 198 232 258 | -0,03 % | 16 000 000 |
-| + durables |  |  |  |  |  |  |  |
 | 07 – Pilotage, support, audit et évaluations | LFI 2026 | 863 972 940 |  | 1 500 000 | 915 289 548 |  | 1 500 000 |
 | + | PLF 2027 | 863 373 344 | -0,07 % | 1 500 000 | 918 977 306 | \+0,40 % | 1 500 000 |
 | 08 – Personnels œuvrant pour les politiques de transport | LFI 2026 | 612 864 744 |  |  | 612 864 744 |  |  |
@@ -645,9 +641,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 243 040 236 | \+5,00 % |  | 243 040 236 | \+5,00 % |  |
 | 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2026 | 272 609 051 |  |  | 272 609 051 |  |  |
 | + | PLF 2027 | 270 271 889 | -0,86 % |  | 270 271 889 | -0,86 % |  |
-| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et | LFI 2026 | 689 822 415 |  |  | 689 822 415 |  |  |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2026 | 689 822 415 |  |  | 689 822 415 |  |  |
 | + | PLF 2027 | 681 080 850 | -1,27 % |  | 681 080 850 | -1,27 % |  |
-| + aménagement de l'habitat |  |  |  |  |  |  |  |
 | 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2026 | 292 547 431 |  |  | 292 547 431 |  |  |
 | + | PLF 2027 | 293 210 763 | \+0,23 % |  | 293 210 763 | \+0,23 % |  |
 | 22 – Personnels transférés aux collectivités territoriales | LFI 2026 | 24 738 676 |  | 8 000 000 | 24 738 676 |  | 8 000 000 |
@@ -660,9 +655,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 2 090 945 | \+1,27 % |  | 2 090 945 | \+1,27 % |  |
 | 27 – Commission de régulation de l'énergie (CRE) | LFI 2026 | 25 247 551 |  |  | 25 247 551 |  |  |
 | + | PLF 2027 | 25 619 553 | \+1,47 % |  | 25 619 553 | \+1,47 % |  |
-| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques | LFI 2026 | 52 816 119 |  |  | 52 816 119 |  |  |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2026 | 52 816 119 |  |  | 52 816 119 |  |  |
 | + | PLF 2027 | 52 421 500 | -0,75 % |  | 52 421 500 | -0,75 % |  |
-| + de transition écologique |  |  |  |  |  |  |  |
 | 380 – Fonds d'accélération de la transition écologique dans les territoires | LFI 2026 | 837 487 500 |  |  | 1 069 932 447 |  |  |
 | + | PLF 2027 | 984 600 000 | \+17,57 % |  | 981 383 852 | -8,28 % |  |
 | 01 – Performance environnementale | LFI 2026 | 221 003 646 |  |  | 547 504 053 |  |  |
@@ -675,8 +669,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 337 015 633 | -1,73 % | 23 449 829 | 343 625 159 | -1,13 % | 23 449 829 |
 | 01 – Personnels de l’Autorité de Sûreté nucléaire et de Radioprotection | LFI 2026 | 228 831 827 |  |  | 228 831 827 |  |  |
 | + | PLF 2027 | 231 088 826 | \+0,99 % |  | 231 088 826 | \+0,99 % |  |
-| 02 – Action de l'Autorité de Sûreté nucléaire et de | LFI 2026 | 114 126 807 |  | 21 881 560 | 118 736 333 |  | 21 881 560 |
-| + Radioprotection | PLF 2027 | 104 356 807 | -8,56 % | 23 449 829 | 110 966 333 | -6,54 % | 23 449 829 |
+| 02 – Action de l'Autorité de Sûreté nucléaire et de Radioprotection | LFI 2026 | 114 126 807 |  | 21 881 560 | 118 736 333 |  | 21 881 560 |
+| + | PLF 2027 | 104 356 807 | -8,56 % | 23 449 829 | 110 966 333 | -6,54 % | 23 449 829 |
 | 03 – Action gouvernementale en matière de sûreté nucléaire et de radioprotection | PLF 2027 | 1 570 000 |  |  | 1 570 000 |  |  |
 | 386 – Forêt | PLF 2027 | 417 043 794 |  |  | 405 131 982 |  |  |
 | 01 – Gestion durable de la forêt et développement de la filière bois | PLF 2027 | 417 043 794 |  |  | 405 131 982 |  |  |
@@ -810,9 +804,9 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2027 | 10 689 607 515 | \+5,94 % |  | 9 491 607 515 | -0,96 % |  |
 | + | Prévision indicative 2028 | 10 881 247 085 | \+1,79 % |  | 10 882 247 085 | \+14,65 % |  |
 | + | Prévision indicative 2029 | 11 033 267 919 | \+1,40 % |  | 11 088 267 920 | \+1,89 % |  |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | LFI 2026 | 3 147 975 022 |  | 16 500 000 | 3 199 291 630 |  | 16 500 000 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2026 | 3 147 975 022 |  | 16 500 000 | 3 199 291 630 |  | 16 500 000 |
 | + | PLF 2027 | 3 142 628 296 | -0,17 % | 16 000 000 | 3 198 232 258 | -0,03 % | 16 000 000 |
-| + durables | Prévision indicative 2028 | 3 135 967 800 | -0,21 % | 16 000 000 | 3 214 016 963 | \+0,49 % | 16 000 000 |
+| + | Prévision indicative 2028 | 3 135 967 800 | -0,21 % | 16 000 000 | 3 214 016 963 | \+0,49 % | 16 000 000 |
 | + | Prévision indicative 2029 | 3 144 976 541 | \+0,29 % | 16 000 000 | 3 195 127 149 | -0,59 % | 16 000 000 |
 | Titre 2 – Dépenses de personnel | LFI 2026 | 2 916 787 954 |  | 8 000 000 | 2 916 787 954 |  | 8 000 000 |
 | + | PLF 2027 | 2 908 197 728 | -0,29 % | 7 500 000 | 2 908 197 728 | -0,29 % | 7 500 000 |
@@ -7007,18 +7001,16 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 – Gouvernance, évaluation, études et prospective en matière de | LFI 2026 | 12 295 532 | 0 | 6 066 646 | 0 | 18 362 178 | 30 000 |
+| 10 – Gouvernance, évaluation, études et prospective en matière de développement durable | LFI 2026 | 12 295 532 | 0 | 6 066 646 | 0 | 18 362 178 | 30 000 |
 | + | PLF 2027 | 12 061 168 | 0 | 5 951 010 | 0 | 18 012 178 | 0 |
-| + développement durable |  |  |  |  |  |  |  |
 | 11 – Études et expertise en matière de développement durable | LFI 2026 | 185 639 642 | 0 | 0 | 0 | 185 639 642 | 0 |
 | + | PLF 2027 | 185 639 642 | 0 | 0 | 0 | 185 639 642 | 0 |
 | 12 – Information géographique et cartographique | LFI 2026 | 100 130 062 | 0 | 0 | 0 | 100 130 062 | 0 |
 | + | PLF 2027 | 102 130 062 | 0 | 0 | 0 | 102 130 062 | 0 |
 | 13 – Météorologie | LFI 2026 | 266 509 888 | 0 | 0 | 0 | 266 509 888 | 0 |
 | + | PLF 2027 | 238 509 888 | 0 | 0 | 0 | 238 509 888 | 0 |
-| 15 – Recherche dans le domaine des transports, de la construction et de | LFI 2026 | 82 793 688 | 14 766 084 | 0 | 0 | 97 559 772 | 0 |
+| 15 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2026 | 82 793 688 | 14 766 084 | 0 | 0 | 97 559 772 | 0 |
 | + | PLF 2027 | 83 793 688 | 0 | 0 | 13 766 084 | 97 559 772 | 0 |
-| + l'aménagement |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 647 368 812 | 14 766 084 | 6 066 646 | 0 | 668 201 542 | 30 000 |
 | + | PLF 2027 | 622 134 448 | 0 | 5 951 010 | 13 766 084 | 641 851 542 | 0 |
 <!-- /tableau -->
@@ -7030,18 +7022,16 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 – Gouvernance, évaluation, études et prospective en matière de | LFI 2026 | 12 295 532 | 0 | 6 066 646 | 0 | 18 362 178 | 30 000 |
+| 10 – Gouvernance, évaluation, études et prospective en matière de développement durable | LFI 2026 | 12 295 532 | 0 | 6 066 646 | 0 | 18 362 178 | 30 000 |
 | + | PLF 2027 | 12 061 168 | 0 | 5 951 010 | 0 | 18 012 178 | 0 |
-| + développement durable |  |  |  |  |  |  |  |
 | 11 – Études et expertise en matière de développement durable | LFI 2026 | 185 639 642 | 0 | 0 | 0 | 185 639 642 | 0 |
 | + | PLF 2027 | 185 639 642 | 0 | 0 | 0 | 185 639 642 | 0 |
 | 12 – Information géographique et cartographique | LFI 2026 | 100 130 062 | 0 | 0 | 0 | 100 130 062 | 0 |
 | + | PLF 2027 | 102 130 062 | 0 | 0 | 0 | 102 130 062 | 0 |
 | 13 – Météorologie | LFI 2026 | 266 509 888 | 0 | 0 | 0 | 266 509 888 | 0 |
 | + | PLF 2027 | 238 509 888 | 0 | 0 | 0 | 238 509 888 | 0 |
-| 15 – Recherche dans le domaine des transports, de la construction et de | LFI 2026 | 82 793 688 | 14 766 084 | 0 | 0 | 97 559 772 | 0 |
+| 15 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2026 | 82 793 688 | 14 766 084 | 0 | 0 | 97 559 772 | 0 |
 | + | PLF 2027 | 83 793 688 | 0 | 0 | 13 766 084 | 97 559 772 | 0 |
-| + l'aménagement |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 647 368 812 | 14 766 084 | 6 066 646 | 0 | 668 201 542 | 30 000 |
 | + | PLF 2027 | 622 134 448 | 0 | 5 951 010 | 13 766 084 | 641 851 542 | 0 |
 <!-- /tableau -->
@@ -12677,14 +12667,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 193 128 169 | 19 323 395 | 12 148 917 | 638 772 863 | 863 373 344 | 1 500 000 |
 | 08 – Personnels œuvrant pour les politiques de transport | LFI 2026 | 0 | 0 | 0 | 612 864 744 | 612 864 744 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 606 494 621 | 606 494 621 | 0 |
-| 11 – Personnels œuvrant pour les politiques du programme "Affaires | LFI 2026 | 0 | 0 | 0 | 231 471 500 | 231 471 500 | 0 |
+| 11 – Personnels œuvrant pour les politiques du programme "Affaires maritimes" | LFI 2026 | 0 | 0 | 0 | 231 471 500 | 231 471 500 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 243 040 236 | 243 040 236 | 0 |
-| + maritimes" |  |  |  |  |  |  |  |
 | 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2026 | 0 | 0 | 0 | 272 609 051 | 272 609 051 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 270 271 889 | 270 271 889 | 0 |
-| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, | LFI 2026 | 0 | 0 | 0 | 689 822 415 | 689 822 415 | 0 |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2026 | 0 | 0 | 0 | 689 822 415 | 689 822 415 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 681 080 850 | 681 080 850 | 0 |
-| + territoires et aménagement de l'habitat |  |  |  |  |  |  |  |
 | 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2026 | 0 | 0 | 0 | 292 547 431 | 292 547 431 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 293 210 763 | 293 210 763 | 0 |
 | 22 – Personnels transférés aux collectivités territoriales | LFI 2026 | 0 | 0 | 0 | 24 738 676 | 24 738 676 | 8 000 000 |
@@ -12697,9 +12685,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 509 158 | 0 | 0 | 1 581 787 | 2 090 945 | 0 |
 | 27 – Commission de régulation de l'énergie (CRE) | LFI 2026 | 8 140 000 | 0 | 130 000 | 16 977 551 | 25 247 551 | 0 |
 | + | PLF 2027 | 8 226 780 | 0 | 130 000 | 17 262 773 | 25 619 553 | 0 |
-| 28 – Personnels œuvrant dans le domaine de la stratégie et de la | LFI 2026 | 0 | 0 | 0 | 52 816 119 | 52 816 119 | 0 |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2026 | 0 | 0 | 0 | 52 816 119 | 52 816 119 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 52 421 500 | 52 421 500 | 0 |
-| + connaissance des politiques de transition écologique |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 195 626 151 | 23 290 000 | 12 270 917 | 2 916 787 954 | 3 147 975 022 | 16 500 000 |
 | + | PLF 2027 | 202 828 256 | 19 323 395 | 12 278 917 | 2 908 197 728 | 3 142 628 296 | 16 000 000 |
 <!-- /tableau -->
@@ -12718,14 +12705,12 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 215 295 358 | 52 760 168 | 12 148 917 | 638 772 863 | 918 977 306 | 1 500 000 |
 | 08 – Personnels œuvrant pour les politiques de transport | LFI 2026 | 0 | 0 | 0 | 612 864 744 | 612 864 744 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 606 494 621 | 606 494 621 | 0 |
-| 11 – Personnels œuvrant pour les politiques du programme "Affaires | LFI 2026 | 0 | 0 | 0 | 231 471 500 | 231 471 500 | 0 |
+| 11 – Personnels œuvrant pour les politiques du programme "Affaires maritimes" | LFI 2026 | 0 | 0 | 0 | 231 471 500 | 231 471 500 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 243 040 236 | 243 040 236 | 0 |
-| + maritimes" |  |  |  |  |  |  |  |
 | 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2026 | 0 | 0 | 0 | 272 609 051 | 272 609 051 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 270 271 889 | 270 271 889 | 0 |
-| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, | LFI 2026 | 0 | 0 | 0 | 689 822 415 | 689 822 415 | 0 |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2026 | 0 | 0 | 0 | 689 822 415 | 689 822 415 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 681 080 850 | 681 080 850 | 0 |
-| + territoires et aménagement de l'habitat |  |  |  |  |  |  |  |
 | 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2026 | 0 | 0 | 0 | 292 547 431 | 292 547 431 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 293 210 763 | 293 210 763 | 0 |
 | 22 – Personnels transférés aux collectivités territoriales | LFI 2026 | 0 | 0 | 0 | 24 738 676 | 24 738 676 | 8 000 000 |
@@ -12738,9 +12723,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 509 158 | 0 | 0 | 1 581 787 | 2 090 945 | 0 |
 | 27 – Commission de régulation de l'énergie (CRE) | LFI 2026 | 8 140 000 | 0 | 130 000 | 16 977 551 | 25 247 551 | 0 |
 | + | PLF 2027 | 8 226 780 | 0 | 130 000 | 17 262 773 | 25 619 553 | 0 |
-| 28 – Personnels œuvrant dans le domaine de la stratégie et de la | LFI 2026 | 0 | 0 | 0 | 52 816 119 | 52 816 119 | 0 |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2026 | 0 | 0 | 0 | 52 816 119 | 52 816 119 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 52 421 500 | 52 421 500 | 0 |
-| + connaissance des politiques de transition écologique |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 230 978 891 | 39 253 868 | 12 270 917 | 2 916 787 954 | 3 199 291 630 | 16 500 000 |
 | + | PLF 2027 | 224 995 445 | 52 760 168 | 12 278 917 | 2 908 197 728 | 3 198 232 258 | 16 000 000 |
 <!-- /tableau -->
@@ -15155,9 +15139,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 231 088 826 | 231 088 826 | 0 |
 | 02 – Action de l'Autorité de Sûreté nucléaire et de Radioprotection | LFI 2026 | 93 826 807 | 18 750 000 | 1 550 000 | 0 | 114 126 807 | 21 881 560 |
 | + | PLF 2027 | 90 482 807 | 12 409 000 | 1 465 000 | 0 | 104 356 807 | 23 449 829 |
-| 03 – Action gouvernementale en matière de sûreté nucléaire et de | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 03 – Action gouvernementale en matière de sûreté nucléaire et de radioprotection | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 50 000 | 0 | 1 520 000 | 0 | 1 570 000 | 0 |
-| + radioprotection |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 93 826 807 | 18 750 000 | 1 550 000 | 228 831 827 | 342 958 634 | 21 881 560 |
 | + | PLF 2027 | 90 532 807 | 12 409 000 | 2 985 000 | 231 088 826 | 337 015 633 | 23 449 829 |
 <!-- /tableau -->
@@ -15173,9 +15156,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 0 | 0 | 0 | 231 088 826 | 231 088 826 | 0 |
 | 02 – Action de l'Autorité de Sûreté nucléaire et de Radioprotection | LFI 2026 | 99 436 333 | 17 750 000 | 1 550 000 | 0 | 118 736 333 | 21 881 560 |
 | + | PLF 2027 | 93 708 333 | 15 793 000 | 1 465 000 | 0 | 110 966 333 | 23 449 829 |
-| 03 – Action gouvernementale en matière de sûreté nucléaire et de | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 03 – Action gouvernementale en matière de sûreté nucléaire et de radioprotection | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 50 000 | 0 | 1 520 000 | 0 | 1 570 000 | 0 |
-| + radioprotection |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 99 436 333 | 17 750 000 | 1 550 000 | 228 831 827 | 347 568 160 | 21 881 560 |
 | + | PLF 2027 | 93 758 333 | 15 793 000 | 2 985 000 | 231 088 826 | 343 625 159 | 23 449 829 |
 <!-- /tableau -->

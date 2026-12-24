@@ -279,18 +279,16 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 4 200 000 | 1 570 000 | 3 200 000 | 1 570 000 |
 | 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI y.c. FDC et ADP | 286 819 125 | 286 499 722 | 286 819 125 | 286 499 722 |
 | + | Consommation | 291 952 269 | 292 025 849 | 292 036 798 | 292 054 678 |
-| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI y.c. FDC et ADP | 4 156 000 | 3 872 430 | 4 156 000 | 3 872 430 |
+| 08 – Qualité de l'alimentation et offre alimentaire Prévision LFI y.c. FDC et ADP Consommation | Prévision LFI y.c. FDC et ADP | 4 156 000 | 3 872 430 | 4 156 000 | 3 872 430 |
 | + | Consommation | 4 239 531 | 4 368 416 | 3 882 550 | 4 065 093 |
-| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
 | 215 – Conduite et pilotage des politiques de l'agriculture | Prévision LFI y.c. FDC et ADP | 729 080 295 | 721 939 482 | 739 680 295 | 730 345 896 |
 | + | Consommation | 761 482 064 | 712 748 727 | 733 080 180 | 720 400 593 |
 | 01 – Moyens de l'administration centrale | Prévision LFI y.c. FDC et ADP | 205 238 645 | 204 574 967 | 211 679 045 | 210 201 303 |
 | + | Consommation | 237 569 408 | 199 204 917 | 206 354 161 | 205 120 736 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI y.c. FDC et ADP | 20 463 211 | 20 420 433 | 20 463 211 | 20 420 433 |
 | + | Consommation | 19 154 587 | 16 860 661 | 18 843 157 | 17 415 035 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et | Prévision LFI y.c. FDC et ADP | 435 969 461 | 426 046 287 | 435 969 461 | 426 046 287 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI y.c. FDC et ADP | 435 969 461 | 426 046 287 | 435 969 461 | 426 046 287 |
 | + | Consommation | 435 386 408 | 425 145 374 | 435 217 729 | 425 203 930 |
-| + directions départementales des territoires (et de la mer) |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI y.c. FDC et ADP | 67 408 978 | 70 897 795 | 71 568 578 | 73 677 873 |
 | + | Consommation | 69 371 661 | 71 537 775 | 72 665 133 | 72 660 892 |
 <!-- /tableau -->
@@ -815,16 +813,16 @@ La répartition, entre les deux piliers, de la SCSP de l’ASP est estimée à 7
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Adaptation des filières à l'évolution | Prévision LFI 2015 | 150 000 |  | 176 450 630 |  | 176 600 630 | 176 600 630 |
-| + des marchés | Consommation 2015 | 15 787 650 |  | 195 517 452 |  | 211 305 102 |  |
-| 12 – Gestion des crises et des aléas de la | Prévision LFI 2015 | 0 |  | 27 448 166 |  | 27 448 166 | 27 448 166 |
-| + production | Consommation 2015 | 0 |  | 101 745 931 | 26 874 419 | 128 620 350 |  |
-| 13 – Appui au renouvellement et à la | Prévision LFI 2015 |  |  | 140 576 000 |  | 140 576 000 | 140 576 000 |
-| + modernisation des exploitations agricoles | Consommation 2015 | 142 469 |  | 143 418 951 | 10 000 | 143 571 420 |  |
-| 14 – Gestion équilibrée et durable des | Prévision LFI 2015 | 40 000 | 260 000 | 983 642 524 |  | 983 942 524 | 983 942 524 |
-| + territoires | Consommation 2015 | 10 838 462 | 62 581 | 1 019 956 498 |  | 1 030 857 541 |  |
-| 15 – Moyens de mise en oeuvre des | Prévision LFI 2015 | 268 374 702 |  | 305 480 | 13 581 785 | 282 261 967 | 282 261 967 |
-| + politiques publiques et gestion des interventions | Consommation 2015 | 1 074 731 115 |  | 10 000 | 12 495 242 | 1 087 236 357 |  |
+| 11 – Adaptation des filières à l'évolution des marchés | Prévision LFI 2015 | 150 000 |  | 176 450 630 |  | 176 600 630 | 176 600 630 |
+| + | Consommation 2015 | 15 787 650 |  | 195 517 452 |  | 211 305 102 |  |
+| 12 – Gestion des crises et des aléas de la production | Prévision LFI 2015 | 0 |  | 27 448 166 |  | 27 448 166 | 27 448 166 |
+| + | Consommation 2015 | 0 |  | 101 745 931 | 26 874 419 | 128 620 350 |  |
+| 13 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2015 |  |  | 140 576 000 |  | 140 576 000 | 140 576 000 |
+| + | Consommation 2015 | 142 469 |  | 143 418 951 | 10 000 | 143 571 420 |  |
+| 14 – Gestion équilibrée et durable des territoires | Prévision LFI 2015 | 40 000 | 260 000 | 983 642 524 |  | 983 942 524 | 983 942 524 |
+| + | Consommation 2015 | 10 838 462 | 62 581 | 1 019 956 498 |  | 1 030 857 541 |  |
+| 15 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI 2015 | 268 374 702 |  | 305 480 | 13 581 785 | 282 261 967 | 282 261 967 |
+| + | Consommation 2015 | 1 074 731 115 |  | 10 000 | 12 495 242 | 1 087 236 357 |  |
 | Total des AE prévues en LFI |  | 268 564 702 | 260 000 | 1 328 422 800 | 13 581 785 | 1 610 829 287 | 1 610 829 287 |
 | Ouvertures par voie de FDC et ADP |  | \+362 472 |  |  |  | \+362 472 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+992 549 136 |  |  |  | \+992 549 136 |  |
@@ -839,16 +837,16 @@ La répartition, entre les deux piliers, de la SCSP de l’ASP est estimée à 7
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Adaptation des filières à l'évolution | Prévision LFI 2015 | 150 000 |  | 178 697 874 |  | 178 847 874 | 178 847 874 |
-| + des marchés | Consommation 2015 | 30 672 910 |  | 284 430 366 |  | 315 103 276 |  |
-| 12 – Gestion des crises et des aléas de la | Prévision LFI 2015 | 0 |  | 27 448 166 |  | 27 448 166 | 27 448 166 |
-| + production | Consommation 2015 | 11 244 |  | 54 908 750 | 26 874 419 | 81 794 413 |  |
-| 13 – Appui au renouvellement et à la | Prévision LFI 2015 |  |  | 168 118 300 |  | 168 118 300 | 168 118 300 |
-| + modernisation des exploitations agricoles | Consommation 2015 | 303 692 |  | 213 924 003 | 5 000 | 214 232 695 |  |
-| 14 – Gestion équilibrée et durable des | Prévision LFI 2015 | 40 000 | 260 000 | 755 077 524 |  | 755 377 524 | 755 377 524 |
-| + territoires | Consommation 2015 | 8 035 583 | 18 600 | 810 283 803 |  | 818 337 986 |  |
-| 15 – Moyens de mise en oeuvre des | Prévision LFI 2015 | 268 374 702 |  | 305 480 | 13 581 785 | 282 261 967 | 282 261 967 |
-| + politiques publiques et gestion des interventions | Consommation 2015 | 1 074 731 115 |  | 10 000 | 12 495 242 | 1 087 236 357 |  |
+| 11 – Adaptation des filières à l'évolution des marchés | Prévision LFI 2015 | 150 000 |  | 178 697 874 |  | 178 847 874 | 178 847 874 |
+| + | Consommation 2015 | 30 672 910 |  | 284 430 366 |  | 315 103 276 |  |
+| 12 – Gestion des crises et des aléas de la production | Prévision LFI 2015 | 0 |  | 27 448 166 |  | 27 448 166 | 27 448 166 |
+| + | Consommation 2015 | 11 244 |  | 54 908 750 | 26 874 419 | 81 794 413 |  |
+| 13 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2015 |  |  | 168 118 300 |  | 168 118 300 | 168 118 300 |
+| + | Consommation 2015 | 303 692 |  | 213 924 003 | 5 000 | 214 232 695 |  |
+| 14 – Gestion équilibrée et durable des territoires | Prévision LFI 2015 | 40 000 | 260 000 | 755 077 524 |  | 755 377 524 | 755 377 524 |
+| + | Consommation 2015 | 8 035 583 | 18 600 | 810 283 803 |  | 818 337 986 |  |
+| 15 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI 2015 | 268 374 702 |  | 305 480 | 13 581 785 | 282 261 967 | 282 261 967 |
+| + | Consommation 2015 | 1 074 731 115 |  | 10 000 | 12 495 242 | 1 087 236 357 |  |
 | Total des CP prévus en LFI |  | 268 564 702 | 260 000 | 1 129 647 344 | 13 581 785 | 1 412 053 831 | 1 412 053 831 |
 | Ouvertures par voie de FDC et ADP |  | \+362 472 |  |  |  | \+362 472 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+1 117 366 775 |  |  |  | \+1 117 366 775 |  |
@@ -868,16 +866,16 @@ La répartition, entre les deux piliers, de la SCSP de l’ASP est estimée à 7
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Adaptation des filières à l'évolution | Prévision LFI 2014 | 200 000 |  | 236 199 008 |  | 236 399 008 | 236 399 008 |
-| + des marchés | Consommation 2014 | 24 223 970 |  | 347 561 759 |  |  | 371 785 729 |
-| 12 – Gestion des crises et des aléas de la | Prévision LFI 2014 |  |  | 28 548 666 |  | 28 548 666 | 28 548 666 |
-| + production | Consommation 2014 | 56 220 |  | 11 346 522 | 19 240 000 |  | 30 642 742 |
-| 13 – Appui au renouvellement et à la | Prévision LFI 2014 |  |  | 133 060 128 |  | 133 060 128 | 133 060 128 |
-| + modernisation des exploitations agricoles | Consommation 2014 | 303 692 |  | 119 489 274 |  |  | 119 792 966 |
-| 14 – Gestion équilibrée et durable des | Prévision LFI 2014 | 650 000 | 500 000 | 799 136 662 |  | 800 286 662 | 800 286 662 |
-| + territoires | Consommation 2014 | 765 401 | 16 797 | 708 009 358 |  |  | 708 791 556 |
-| 15 – Moyens de mise en oeuvre des | Prévision LFI 2014 | 253 519 881 |  |  |  | 253 519 881 | 253 519 881 |
-| + politiques publiques et gestion des interventions | Consommation 2014 | 677 390 530 |  | -31 217 |  |  | 677 359 313 |
+| 11 – Adaptation des filières à l'évolution des marchés | Prévision LFI 2014 | 200 000 |  | 236 199 008 |  | 236 399 008 | 236 399 008 |
+| + | Consommation 2014 | 24 223 970 |  | 347 561 759 |  |  | 371 785 729 |
+| 12 – Gestion des crises et des aléas de la production | Prévision LFI 2014 |  |  | 28 548 666 |  | 28 548 666 | 28 548 666 |
+| + | Consommation 2014 | 56 220 |  | 11 346 522 | 19 240 000 |  | 30 642 742 |
+| 13 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2014 |  |  | 133 060 128 |  | 133 060 128 | 133 060 128 |
+| + | Consommation 2014 | 303 692 |  | 119 489 274 |  |  | 119 792 966 |
+| 14 – Gestion équilibrée et durable des territoires | Prévision LFI 2014 | 650 000 | 500 000 | 799 136 662 |  | 800 286 662 | 800 286 662 |
+| + | Consommation 2014 | 765 401 | 16 797 | 708 009 358 |  |  | 708 791 556 |
+| 15 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI 2014 | 253 519 881 |  |  |  | 253 519 881 | 253 519 881 |
+| + | Consommation 2014 | 677 390 530 |  | -31 217 |  |  | 677 359 313 |
 | Total des AE prévues en LFI |  | 254 369 881 | 500 000 | 1 196 944 464 |  | 1 451 814 345 | 1 451 814 345 |
 | Total des AE consommées |  | 702 739 813 | 16 797 | 1 186 375 696 | 19 240 000 |  | 1 908 372 306 |
 <!-- /tableau -->
@@ -889,16 +887,16 @@ La répartition, entre les deux piliers, de la SCSP de l’ASP est estimée à 7
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Adaptation des filières à l'évolution | Prévision LFI 2014 | 200 000 |  | 298 229 246 |  | 298 429 246 | 298 429 246 |
-| + des marchés | Consommation 2014 | 4 651 895 |  | 422 702 911 |  |  | 427 354 806 |
-| 12 – Gestion des crises et des aléas de la | Prévision LFI 2014 |  |  | 28 540 399 |  | 28 540 399 | 28 540 399 |
-| + production | Consommation 2014 | 44 976 |  | 3 126 125 | 19 240 000 |  | 22 411 101 |
-| 13 – Appui au renouvellement et à la | Prévision LFI 2014 |  |  | 225 799 701 |  | 225 799 701 | 225 799 701 |
-| + modernisation des exploitations agricoles | Consommation 2014 | 0 |  | 199 352 470 |  |  | 199 352 470 |
-| 14 – Gestion équilibrée et durable des | Prévision LFI 2014 | 650 000 | 500 000 | 818 511 998 |  | 819 661 998 | 819 661 998 |
-| + territoires | Consommation 2014 | 846 360 | 16 797 | 745 916 022 |  |  | 746 779 179 |
-| 15 – Moyens de mise en oeuvre des | Prévision LFI 2014 | 253 519 881 |  |  |  | 253 519 881 | 253 519 881 |
-| + politiques publiques et gestion des interventions | Consommation 2014 | 677 390 530 |  | 10 000 |  |  | 677 400 530 |
+| 11 – Adaptation des filières à l'évolution des marchés | Prévision LFI 2014 | 200 000 |  | 298 229 246 |  | 298 429 246 | 298 429 246 |
+| + | Consommation 2014 | 4 651 895 |  | 422 702 911 |  |  | 427 354 806 |
+| 12 – Gestion des crises et des aléas de la production | Prévision LFI 2014 |  |  | 28 540 399 |  | 28 540 399 | 28 540 399 |
+| + | Consommation 2014 | 44 976 |  | 3 126 125 | 19 240 000 |  | 22 411 101 |
+| 13 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI 2014 |  |  | 225 799 701 |  | 225 799 701 | 225 799 701 |
+| + | Consommation 2014 | 0 |  | 199 352 470 |  |  | 199 352 470 |
+| 14 – Gestion équilibrée et durable des territoires | Prévision LFI 2014 | 650 000 | 500 000 | 818 511 998 |  | 819 661 998 | 819 661 998 |
+| + | Consommation 2014 | 846 360 | 16 797 | 745 916 022 |  |  | 746 779 179 |
+| 15 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI 2014 | 253 519 881 |  |  |  | 253 519 881 | 253 519 881 |
+| + | Consommation 2014 | 677 390 530 |  | 10 000 |  |  | 677 400 530 |
 | Total des CP prévus en LFI |  | 254 369 881 | 500 000 | 1 371 081 344 |  | 1 625 951 225 | 1 625 951 225 |
 | Total des CP consommés |  | 682 933 761 | 16 797 | 1 371 107 528 | 19 240 000 |  | 2 073 298 086 |
 <!-- /tableau -->
@@ -1096,16 +1094,16 @@ ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lors
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Adaptation des filières à l'évolution | Prévision LFI |  | 176 600 630 | 176 600 630 |  | 178 847 874 | 178 847 874 |
-| + des marchés | Consommation |  | 211 305 102 | 211 305 102 |  | 315 103 276 | 315 103 276 |
-| 12 – Gestion des crises et des aléas de | Prévision LFI |  | 27 448 166 | 27 448 166 |  | 27 448 166 | 27 448 166 |
-| + la production | Consommation |  | 128 620 350 | 128 620 350 |  | 81 794 413 | 81 794 413 |
-| 13 – Appui au renouvellement et à la | Prévision LFI |  | 140 576 000 | 140 576 000 |  | 168 118 300 | 168 118 300 |
-| + modernisation des exploitations agricoles | Consommation |  | 143 571 420 | 143 571 420 |  | 214 232 695 | 214 232 695 |
-| 14 – Gestion équilibrée et durable des | Prévision LFI |  | 983 942 524 | 983 942 524 |  | 755 377 524 | 755 377 524 |
-| + territoires | Consommation |  | 1 030 857 541 | 1 030 857 541 |  | 818 337 986 | 818 337 986 |
-| 15 – Moyens de mise en oeuvre des | Prévision LFI |  | 282 261 967 | 282 261 967 |  | 282 261 967 | 282 261 967 |
-| + politiques publiques et gestion des interventions | Consommation |  | 1 087 236 357 | 1 087 236 357 |  | 1 087 236 357 | 1 087 236 357 |
+| 11 – Adaptation des filières à l'évolution des marchés | Prévision LFI |  | 176 600 630 | 176 600 630 |  | 178 847 874 | 178 847 874 |
+| + | Consommation |  | 211 305 102 | 211 305 102 |  | 315 103 276 | 315 103 276 |
+| 12 – Gestion des crises et des aléas de la production | Prévision LFI |  | 27 448 166 | 27 448 166 |  | 27 448 166 | 27 448 166 |
+| + | Consommation |  | 128 620 350 | 128 620 350 |  | 81 794 413 | 81 794 413 |
+| 13 – Appui au renouvellement et à la modernisation des exploitations agricoles | Prévision LFI |  | 140 576 000 | 140 576 000 |  | 168 118 300 | 168 118 300 |
+| + | Consommation |  | 143 571 420 | 143 571 420 |  | 214 232 695 | 214 232 695 |
+| 14 – Gestion équilibrée et durable des territoires | Prévision LFI |  | 983 942 524 | 983 942 524 |  | 755 377 524 | 755 377 524 |
+| + | Consommation |  | 1 030 857 541 | 1 030 857 541 |  | 818 337 986 | 818 337 986 |
+| 15 – Moyens de mise en oeuvre des politiques publiques et gestion des interventions | Prévision LFI |  | 282 261 967 | 282 261 967 |  | 282 261 967 | 282 261 967 |
+| + | Consommation |  | 1 087 236 357 | 1 087 236 357 |  | 1 087 236 357 | 1 087 236 357 |
 | Total des crédits prévus en LFI |  |  | 1 610 829 287 | 1 610 829 287 |  | 1 412 053 831 | 1 412 053 831 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+992 911 608 | \+992 911 608 | 0 | \+1 117 729 247 | \+1 117 729 247 |
 | Total des crédits ouverts |  | 0 | 2 603 740 895 | 2 603 740 895 | 0 | 2 529 783 078 | 2 529 783 078 |
@@ -3316,12 +3314,12 @@ Par ailleurs, le contrat d’objectifs et de performance (COP) du centre nationa
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Gestion des forêts publiques et | Prévision LFI 2015 | 194 700 245 | 9 461 271 | 14 101 032 | 218 262 548 | 218 262 548 |
-| + protection de la forêt | Consommation 2015 | 201 224 469 | 3 362 901 | 9 319 337 | 213 906 707 |  |
-| 12 – Développement économique de la | Prévision LFI 2015 |  |  | 49 887 594 | 49 887 594 | 49 887 594 |
-| + filière et gestion durable | Consommation 2015 | 1 308 746 | 4 156 | 45 684 645 | 46 997 547 |  |
-| 13 – Fonds stratégique de la forêt et du | Prévision LFI 2015 |  |  | 10 667 234 | 10 667 234 | 10 667 234 |
-| + bois | Consommation 2015 | 563 504 |  | 7 306 055 | 7 869 559 |  |
+| 11 – Gestion des forêts publiques et protection de la forêt | Prévision LFI 2015 | 194 700 245 | 9 461 271 | 14 101 032 | 218 262 548 | 218 262 548 |
+| + | Consommation 2015 | 201 224 469 | 3 362 901 | 9 319 337 | 213 906 707 |  |
+| 12 – Développement économique de la filière et gestion durable | Prévision LFI 2015 |  |  | 49 887 594 | 49 887 594 | 49 887 594 |
+| + | Consommation 2015 | 1 308 746 | 4 156 | 45 684 645 | 46 997 547 |  |
+| 13 – Fonds stratégique de la forêt et du bois | Prévision LFI 2015 |  |  | 10 667 234 | 10 667 234 | 10 667 234 |
+| + | Consommation 2015 | 563 504 |  | 7 306 055 | 7 869 559 |  |
 | Total des AE prévues en LFI |  | 194 700 245 | 9 461 271 | 74 655 860 | 278 817 376 | 278 817 376 |
 | Ouvertures par voie de FDC et ADP |  | \+8 348 |  |  | \+8 348 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -7 720 182 |  |  | -7 720 182 |  |
@@ -3336,12 +3334,12 @@ Par ailleurs, le contrat d’objectifs et de performance (COP) du centre nationa
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Gestion des forêts publiques et | Prévision LFI 2015 | 194 700 245 | 10 461 271 | 17 104 690 | 222 266 206 | 222 266 206 |
-| + protection de la forêt | Consommation 2015 | 199 493 559 | 3 290 304 | 7 505 564 | 210 289 427 |  |
-| 12 – Développement économique de la | Prévision LFI 2015 |  |  | 52 092 549 | 52 092 549 | 52 092 549 |
-| + filière et gestion durable | Consommation 2015 | 632 214 | 578 640 | 38 632 704 | 39 843 558 |  |
-| 13 – Fonds stratégique de la forêt et du | Prévision LFI 2015 |  |  | 17 823 190 | 17 823 190 | 17 823 190 |
-| + bois | Consommation 2015 | 217 028 |  | 2 260 525 | 2 477 553 |  |
+| 11 – Gestion des forêts publiques et protection de la forêt | Prévision LFI 2015 | 194 700 245 | 10 461 271 | 17 104 690 | 222 266 206 | 222 266 206 |
+| + | Consommation 2015 | 199 493 559 | 3 290 304 | 7 505 564 | 210 289 427 |  |
+| 12 – Développement économique de la filière et gestion durable | Prévision LFI 2015 |  |  | 52 092 549 | 52 092 549 | 52 092 549 |
+| + | Consommation 2015 | 632 214 | 578 640 | 38 632 704 | 39 843 558 |  |
+| 13 – Fonds stratégique de la forêt et du bois | Prévision LFI 2015 |  |  | 17 823 190 | 17 823 190 | 17 823 190 |
+| + | Consommation 2015 | 217 028 |  | 2 260 525 | 2 477 553 |  |
 | Total des CP prévus en LFI |  | 194 700 245 | 10 461 271 | 87 020 429 | 292 181 945 | 292 181 945 |
 | Ouvertures par voie de FDC et ADP |  | \+8 348 |  |  | \+8 348 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -38 382 190 |  |  | -38 382 190 |  |
@@ -3361,12 +3359,12 @@ Par ailleurs, le contrat d’objectifs et de performance (COP) du centre nationa
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Gestion des forêts publiques et | Prévision LFI 2014 | 216 254 982 | 8 425 355 | 15 381 448 | 240 061 785 | 240 061 785 |
-| + protection de la forêt | Consommation 2014 | 216 141 599 | 2 913 796 | 11 851 447 |  | 230 906 842 |
-| 12 – Développement économique de la | Prévision LFI 2014 | 16 050 000 |  | 50 400 332 | 66 450 332 | 66 450 332 |
-| + filière et gestion durable | Consommation 2014 | 15 340 147 | 1 165 399 | 47 990 542 |  | 64 496 088 |
-| 13 – Fonds stratégique de la forêt et du | Prévision LFI 2014 |  |  | 10 667 234 | 10 667 234 | 28 667 234 |
-| + bois | Consommation 2014 | -50 823 |  | 10 785 685 |  | 10 734 862 |
+| 11 – Gestion des forêts publiques et protection de la forêt | Prévision LFI 2014 | 216 254 982 | 8 425 355 | 15 381 448 | 240 061 785 | 240 061 785 |
+| + | Consommation 2014 | 216 141 599 | 2 913 796 | 11 851 447 |  | 230 906 842 |
+| 12 – Développement économique de la filière et gestion durable | Prévision LFI 2014 | 16 050 000 |  | 50 400 332 | 66 450 332 | 66 450 332 |
+| + | Consommation 2014 | 15 340 147 | 1 165 399 | 47 990 542 |  | 64 496 088 |
+| 13 – Fonds stratégique de la forêt et du bois | Prévision LFI 2014 |  |  | 10 667 234 | 10 667 234 | 28 667 234 |
+| + | Consommation 2014 | -50 823 |  | 10 785 685 |  | 10 734 862 |
 | Total des AE prévues en LFI |  | 232 304 982 | 8 425 355 | 76 449 014 | 317 179 351 | 335 179 351 |
 | Total des AE consommées |  | 231 430 923 | 4 079 195 | 70 627 674 |  | 306 137 792 |
 <!-- /tableau -->
@@ -3378,12 +3376,12 @@ Par ailleurs, le contrat d’objectifs et de performance (COP) du centre nationa
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Gestion des forêts publiques et | Prévision LFI 2014 | 216 254 982 | 8 425 355 | 19 385 106 | 244 065 443 | 244 065 443 |
-| + protection de la forêt | Consommation 2014 | 214 484 173 | 1 830 636 | 11 355 518 |  | 227 670 327 |
-| 12 – Développement économique de la | Prévision LFI 2014 | 16 050 000 |  | 52 605 287 | 68 655 287 | 68 655 287 |
-| + filière et gestion durable | Consommation 2014 | 15 476 561 | 87 312 | 42 319 498 |  | 57 883 371 |
-| 13 – Fonds stratégique de la forêt et du | Prévision LFI 2014 |  |  | 21 823 190 | 21 823 190 | 39 823 190 |
-| + bois | Consommation 2014 | 41 601 |  | 12 291 120 |  | 12 332 721 |
+| 11 – Gestion des forêts publiques et protection de la forêt | Prévision LFI 2014 | 216 254 982 | 8 425 355 | 19 385 106 | 244 065 443 | 244 065 443 |
+| + | Consommation 2014 | 214 484 173 | 1 830 636 | 11 355 518 |  | 227 670 327 |
+| 12 – Développement économique de la filière et gestion durable | Prévision LFI 2014 | 16 050 000 |  | 52 605 287 | 68 655 287 | 68 655 287 |
+| + | Consommation 2014 | 15 476 561 | 87 312 | 42 319 498 |  | 57 883 371 |
+| 13 – Fonds stratégique de la forêt et du bois | Prévision LFI 2014 |  |  | 21 823 190 | 21 823 190 | 39 823 190 |
+| + | Consommation 2014 | 41 601 |  | 12 291 120 |  | 12 332 721 |
 | Total des CP prévus en LFI |  | 232 304 982 | 8 425 355 | 93 813 583 | 334 543 920 | 352 543 920 |
 | Total des CP consommés |  | 230 002 335 | 1 917 948 | 65 966 136 |  | 297 886 419 |
 <!-- /tableau -->
@@ -3579,12 +3577,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Gestion des forêts publiques et | Prévision LFI |  | 218 262 548 | 218 262 548 |  | 222 266 206 | 222 266 206 |
-| + protection de la forêt | Consommation |  | 213 906 707 | 213 906 707 |  | 210 289 427 | 210 289 427 |
-| 12 – Développement économique de la | Prévision LFI |  | 49 887 594 | 49 887 594 |  | 52 092 549 | 52 092 549 |
-| + filière et gestion durable | Consommation |  | 46 997 547 | 46 997 547 |  | 39 843 558 | 39 843 558 |
-| 13 – Fonds stratégique de la forêt et du | Prévision LFI |  | 10 667 234 | 10 667 234 |  | 17 823 190 | 17 823 190 |
-| + bois | Consommation |  | 7 869 559 | 7 869 559 |  | 2 477 553 | 2 477 553 |
+| 11 – Gestion des forêts publiques et protection de la forêt | Prévision LFI |  | 218 262 548 | 218 262 548 |  | 222 266 206 | 222 266 206 |
+| + | Consommation |  | 213 906 707 | 213 906 707 |  | 210 289 427 | 210 289 427 |
+| 12 – Développement économique de la filière et gestion durable | Prévision LFI |  | 49 887 594 | 49 887 594 |  | 52 092 549 | 52 092 549 |
+| + | Consommation |  | 46 997 547 | 46 997 547 |  | 39 843 558 | 39 843 558 |
+| 13 – Fonds stratégique de la forêt et du bois | Prévision LFI |  | 10 667 234 | 10 667 234 |  | 17 823 190 | 17 823 190 |
+| + | Consommation |  | 7 869 559 | 7 869 559 |  | 2 477 553 | 2 477 553 |
 | Total des crédits prévus en LFI |  |  | 278 817 376 | 278 817 376 |  | 292 181 945 | 292 181 945 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -7 711 834 | -7 711 834 | 0 | -38 373 842 | -38 373 842 |
 | Total des crédits ouverts |  | 0 | 271 105 542 | 271 105 542 | 0 | 253 808 103 | 253 808 103 |
@@ -4766,20 +4764,20 @@ Le coût moyen d’une inspection a connu une hausse d’un peu plus de 5 % entr
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques | Prévision LFI 2015 |  | 3 135 000 |  | 17 434 515 |  | 20 569 515 | 20 669 515 |
-| + inhérents à la production végétale | Consommation 2015 |  | 7 067 227 | 228 718 | 13 724 494 |  | 21 020 439 |  |
-| 02 – Lutte contre les maladies animales | Prévision LFI 2015 |  | 46 346 715 |  | 46 649 286 |  | 92 996 001 | 102 606 001 |
-| + et protection des animaux | Consommation 2015 |  | 83 184 011 | 181 785 | 23 521 302 |  | 106 887 098 |  |
-| 03 – Prévention et gestion des risques | Prévision LFI 2015 |  | 9 023 320 |  | 6 405 019 |  | 15 428 339 | 16 528 339 |
-| + sanitaires liés aux denrées alimentaires | Consommation 2015 |  | 9 248 996 | 11 844 | 7 716 550 |  | 16 977 390 |  |
-| 04 – Actions transversales(libellé | Prévision LFI 2015 |  | 70 584 930 |  | 2 542 440 | 1 500 000 | 74 627 370 | 74 627 370 |
-| + modifié) | Consommation 2015 |  | 63 536 695 | 55 034 | 1 558 905 |  | 65 150 634 |  |
-| 05 – Elimination des cadavres et des | Prévision LFI 2015 |  |  |  | 2 125 892 |  | 2 125 892 | 2 125 892 |
-| + sous-produits animaux(libellé modifié) | Consommation 2015 |  | 1 570 000 |  |  |  | 1 570 000 |  |
-| 06 – Mise en oeuvre de la politique de | Prévision LFI 2015 | 285 515 637 | 915 585 |  | 68 500 |  | 286 499 722 | 286 499 722 |
-| + sécurité et de qualité sanitaires de l'alimentation | Consommation 2015 | 291 201 268 | 816 984 |  | 7 597 |  | 292 025 849 |  |
-| 08 – Qualité de l'alimentation et offre | Prévision LFI 2015 |  | 900 000 |  | 2 972 430 |  | 3 872 430 | 3 872 430 |
-| + alimentaire | Consommation 2015 |  | 738 453 |  | 3 629 963 |  | 4 368 416 |  |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2015 |  | 3 135 000 |  | 17 434 515 |  | 20 569 515 | 20 669 515 |
+| + | Consommation 2015 |  | 7 067 227 | 228 718 | 13 724 494 |  | 21 020 439 |  |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI 2015 |  | 46 346 715 |  | 46 649 286 |  | 92 996 001 | 102 606 001 |
+| + | Consommation 2015 |  | 83 184 011 | 181 785 | 23 521 302 |  | 106 887 098 |  |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2015 |  | 9 023 320 |  | 6 405 019 |  | 15 428 339 | 16 528 339 |
+| + | Consommation 2015 |  | 9 248 996 | 11 844 | 7 716 550 |  | 16 977 390 |  |
+| 04 – Actions transversales(libellé modifié) | Prévision LFI 2015 |  | 70 584 930 |  | 2 542 440 | 1 500 000 | 74 627 370 | 74 627 370 |
+| + | Consommation 2015 |  | 63 536 695 | 55 034 | 1 558 905 |  | 65 150 634 |  |
+| 05 – Elimination des cadavres et des sous-produits animaux(libellé modifié) | Prévision LFI 2015 |  |  |  | 2 125 892 |  | 2 125 892 | 2 125 892 |
+| + | Consommation 2015 |  | 1 570 000 |  |  |  | 1 570 000 |  |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI 2015 | 285 515 637 | 915 585 |  | 68 500 |  | 286 499 722 | 286 499 722 |
+| + | Consommation 2015 | 291 201 268 | 816 984 |  | 7 597 |  | 292 025 849 |  |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2015 |  | 900 000 |  | 2 972 430 |  | 3 872 430 | 3 872 430 |
+| + | Consommation 2015 |  | 738 453 |  | 3 629 963 |  | 4 368 416 |  |
 | Total des AE prévues en LFI |  | 285 515 637 | 130 905 550 |  | 78 198 082 | 1 500 000 | 496 119 269 | 506 929 269 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+9 584 440 |  |  |  | \+9 584 440 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+6 518 955 | \+7 991 448 |  |  |  | \+14 510 403 |  |
@@ -4797,20 +4795,20 @@ Le coût moyen d’une inspection a connu une hausse d’un peu plus de 5 % entr
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques | Prévision LFI 2015 |  | 3 135 000 |  | 17 434 515 |  | 20 569 515 | 20 669 515 |
-| + inhérents à la production végétale | Consommation 2015 |  | 5 123 858 | 217 179 | 13 765 038 |  | 19 106 075 |  |
-| 02 – Lutte contre les maladies animales | Prévision LFI 2015 |  | 46 346 715 |  | 44 649 286 |  | 90 996 001 | 100 606 001 |
-| + et protection des animaux | Consommation 2015 |  | 81 761 767 | 200 495 | 23 477 766 |  | 105 440 028 |  |
-| 03 – Prévention et gestion des risques | Prévision LFI 2015 |  | 9 023 320 |  | 6 405 019 |  | 15 428 339 | 16 528 339 |
-| + sanitaires liés aux denrées alimentaires | Consommation 2015 |  | 9 268 044 | 29 843 | 8 589 436 |  | 17 887 323 |  |
-| 04 – Actions transversales(libellé | Prévision LFI 2015 |  | 69 713 930 |  | 2 792 440 | 1 500 000 | 74 006 370 | 74 006 370 |
-| + modifié) | Consommation 2015 |  | 63 938 628 | 55 034 | 2 050 846 |  | 66 044 508 |  |
-| 05 – Elimination des cadavres et des | Prévision LFI 2015 |  |  |  | 3 425 892 |  | 3 425 892 | 3 425 892 |
-| + sous-produits animaux(libellé modifié) | Consommation 2015 |  | 1 570 000 |  |  |  | 1 570 000 |  |
-| 06 – Mise en oeuvre de la politique de | Prévision LFI 2015 | 285 515 637 | 915 585 |  | 68 500 |  | 286 499 722 | 286 499 722 |
-| + sécurité et de qualité sanitaires de l'alimentation | Consommation 2015 | 291 201 268 | 833 858 |  | 19 552 |  | 292 054 678 |  |
-| 08 – Qualité de l'alimentation et offre | Prévision LFI 2015 |  | 900 000 |  | 2 972 430 |  | 3 872 430 | 3 872 430 |
-| + alimentaire | Consommation 2015 |  | 803 867 |  | 3 261 226 |  | 4 065 093 |  |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2015 |  | 3 135 000 |  | 17 434 515 |  | 20 569 515 | 20 669 515 |
+| + | Consommation 2015 |  | 5 123 858 | 217 179 | 13 765 038 |  | 19 106 075 |  |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI 2015 |  | 46 346 715 |  | 44 649 286 |  | 90 996 001 | 100 606 001 |
+| + | Consommation 2015 |  | 81 761 767 | 200 495 | 23 477 766 |  | 105 440 028 |  |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2015 |  | 9 023 320 |  | 6 405 019 |  | 15 428 339 | 16 528 339 |
+| + | Consommation 2015 |  | 9 268 044 | 29 843 | 8 589 436 |  | 17 887 323 |  |
+| 04 – Actions transversales(libellé modifié) | Prévision LFI 2015 |  | 69 713 930 |  | 2 792 440 | 1 500 000 | 74 006 370 | 74 006 370 |
+| + | Consommation 2015 |  | 63 938 628 | 55 034 | 2 050 846 |  | 66 044 508 |  |
+| 05 – Elimination des cadavres et des sous-produits animaux(libellé modifié) | Prévision LFI 2015 |  |  |  | 3 425 892 |  | 3 425 892 | 3 425 892 |
+| + | Consommation 2015 |  | 1 570 000 |  |  |  | 1 570 000 |  |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI 2015 | 285 515 637 | 915 585 |  | 68 500 |  | 286 499 722 | 286 499 722 |
+| + | Consommation 2015 | 291 201 268 | 833 858 |  | 19 552 |  | 292 054 678 |  |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2015 |  | 900 000 |  | 2 972 430 |  | 3 872 430 | 3 872 430 |
+| + | Consommation 2015 |  | 803 867 |  | 3 261 226 |  | 4 065 093 |  |
 | Total des CP prévus en LFI |  | 285 515 637 | 130 034 550 |  | 77 748 082 | 1 500 000 | 494 798 269 | 505 608 269 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+9 584 440 |  |  |  | \+9 584 440 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+6 518 955 | \+8 963 243 |  |  |  | \+15 482 198 |  |
@@ -4830,20 +4828,20 @@ Le coût moyen d’une inspection a connu une hausse d’un peu plus de 5 % entr
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques | Prévision LFI 2014 |  | 5 636 454 |  | 17 175 755 |  | 22 812 209 | 22 912 209 |
-| + inhérents à la production végétale | Consommation 2014 |  | 3 220 977 | 83 299 | 17 607 734 |  |  | 20 912 010 |
-| 02 – Lutte contre les maladies animales | Prévision LFI 2014 |  | 69 792 509 |  | 30 003 766 |  | 99 796 275 | 112 916 275 |
-| + et protection des animaux | Consommation 2014 |  | 73 556 353 | 188 538 | 28 200 492 |  |  | 101 945 383 |
-| 03 – Prévention et gestion des risques | Prévision LFI 2014 |  | 9 808 726 |  | 5 330 162 |  | 15 138 888 | 16 033 811 |
-| + sanitaires liés aux denrées alimentaires | Consommation 2014 |  | 9 936 895 | 99 552 | 5 663 521 |  |  | 15 699 968 |
-| 04 – Actions transversales(libellé | Prévision LFI 2014 |  | 67 448 530 |  | 3 271 128 | 1 500 000 | 72 219 658 | 72 219 658 |
-| + modifié) | Consommation 2014 |  | 72 010 312 |  | 4 987 271 |  |  | 76 997 583 |
-| 05 – Elimination des cadavres et des | Prévision LFI 2014 |  |  |  | 2 200 000 |  | 2 200 000 | 2 200 000 |
-| + sous-produits animaux(libellé modifié) | Consommation 2014 |  |  |  | 4 200 000 |  |  | 4 200 000 |
-| 06 – Mise en oeuvre de la politique de | Prévision LFI 2014 | 286 154 401 | 664 724 |  |  |  | 286 819 125 | 286 819 125 |
-| + sécurité et de qualité sanitaires de l'alimentation | Consommation 2014 | 291 101 282 | 830 938 |  | 20 049 |  |  | 291 952 269 |
-| 08 – Qualité de l'alimentation et offre | Prévision LFI 2014 |  | 903 000 |  | 3 253 000 |  | 4 156 000 | 4 156 000 |
-| + alimentaire | Consommation 2014 |  | 943 348 |  | 3 296 183 |  |  | 4 239 531 |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2014 |  | 5 636 454 |  | 17 175 755 |  | 22 812 209 | 22 912 209 |
+| + | Consommation 2014 |  | 3 220 977 | 83 299 | 17 607 734 |  |  | 20 912 010 |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI 2014 |  | 69 792 509 |  | 30 003 766 |  | 99 796 275 | 112 916 275 |
+| + | Consommation 2014 |  | 73 556 353 | 188 538 | 28 200 492 |  |  | 101 945 383 |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2014 |  | 9 808 726 |  | 5 330 162 |  | 15 138 888 | 16 033 811 |
+| + | Consommation 2014 |  | 9 936 895 | 99 552 | 5 663 521 |  |  | 15 699 968 |
+| 04 – Actions transversales(libellé modifié) | Prévision LFI 2014 |  | 67 448 530 |  | 3 271 128 | 1 500 000 | 72 219 658 | 72 219 658 |
+| + | Consommation 2014 |  | 72 010 312 |  | 4 987 271 |  |  | 76 997 583 |
+| 05 – Elimination des cadavres et des sous-produits animaux(libellé modifié) | Prévision LFI 2014 |  |  |  | 2 200 000 |  | 2 200 000 | 2 200 000 |
+| + | Consommation 2014 |  |  |  | 4 200 000 |  |  | 4 200 000 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI 2014 | 286 154 401 | 664 724 |  |  |  | 286 819 125 | 286 819 125 |
+| + | Consommation 2014 | 291 101 282 | 830 938 |  | 20 049 |  |  | 291 952 269 |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2014 |  | 903 000 |  | 3 253 000 |  | 4 156 000 | 4 156 000 |
+| + | Consommation 2014 |  | 943 348 |  | 3 296 183 |  |  | 4 239 531 |
 | Total des AE prévues en LFI |  | 286 154 401 | 154 253 943 |  | 61 233 811 | 1 500 000 | 503 142 155 | 517 257 078 |
 | Total des AE consommées |  | 291 101 282 | 160 498 823 | 371 389 | 63 975 250 |  |  | 515 946 744 |
 <!-- /tableau -->
@@ -4855,20 +4853,20 @@ Le coût moyen d’une inspection a connu une hausse d’un peu plus de 5 % entr
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques | Prévision LFI 2014 |  | 5 636 454 |  | 17 175 755 |  | 22 812 209 | 22 912 209 |
-| + inhérents à la production végétale | Consommation 2014 |  | 3 429 633 | 82 705 | 16 743 611 |  |  | 20 255 949 |
-| 02 – Lutte contre les maladies animales | Prévision LFI 2014 |  | 68 677 509 |  | 30 003 766 |  | 98 681 275 | 111 801 275 |
-| + et protection des animaux | Consommation 2014 |  | 73 191 957 | 169 509 | 27 131 756 |  |  | 100 493 222 |
-| 03 – Prévention et gestion des risques | Prévision LFI 2014 |  | 9 808 726 |  | 5 330 162 |  | 15 138 888 | 16 033 811 |
-| + sanitaires liés aux denrées alimentaires | Consommation 2014 |  | 9 822 245 | 81 553 | 5 342 693 |  |  | 15 246 491 |
-| 04 – Actions transversales(libellé | Prévision LFI 2014 |  | 67 263 530 |  | 3 571 128 | 1 500 000 | 72 334 658 | 72 334 658 |
-| + modifié) | Consommation 2014 |  | 71 906 345 |  | 5 011 480 |  |  | 76 917 825 |
-| 05 – Elimination des cadavres et des | Prévision LFI 2014 |  |  |  | 3 200 000 |  | 3 200 000 | 3 200 000 |
-| + sous-produits animaux(libellé modifié) | Consommation 2014 |  |  |  | 3 200 000 |  |  | 3 200 000 |
-| 06 – Mise en oeuvre de la politique de | Prévision LFI 2014 | 286 154 401 | 664 724 |  |  |  | 286 819 125 | 286 819 125 |
-| + sécurité et de qualité sanitaires de l'alimentation | Consommation 2014 | 291 101 282 | 927 547 |  | 7 969 |  |  | 292 036 798 |
-| 08 – Qualité de l'alimentation et offre | Prévision LFI 2014 |  | 903 000 |  | 3 253 000 |  | 4 156 000 | 4 156 000 |
-| + alimentaire | Consommation 2014 |  | 823 678 |  | 3 058 872 |  |  | 3 882 550 |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2014 |  | 5 636 454 |  | 17 175 755 |  | 22 812 209 | 22 912 209 |
+| + | Consommation 2014 |  | 3 429 633 | 82 705 | 16 743 611 |  |  | 20 255 949 |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI 2014 |  | 68 677 509 |  | 30 003 766 |  | 98 681 275 | 111 801 275 |
+| + | Consommation 2014 |  | 73 191 957 | 169 509 | 27 131 756 |  |  | 100 493 222 |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2014 |  | 9 808 726 |  | 5 330 162 |  | 15 138 888 | 16 033 811 |
+| + | Consommation 2014 |  | 9 822 245 | 81 553 | 5 342 693 |  |  | 15 246 491 |
+| 04 – Actions transversales(libellé modifié) | Prévision LFI 2014 |  | 67 263 530 |  | 3 571 128 | 1 500 000 | 72 334 658 | 72 334 658 |
+| + | Consommation 2014 |  | 71 906 345 |  | 5 011 480 |  |  | 76 917 825 |
+| 05 – Elimination des cadavres et des sous-produits animaux(libellé modifié) | Prévision LFI 2014 |  |  |  | 3 200 000 |  | 3 200 000 | 3 200 000 |
+| + | Consommation 2014 |  |  |  | 3 200 000 |  |  | 3 200 000 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI 2014 | 286 154 401 | 664 724 |  |  |  | 286 819 125 | 286 819 125 |
+| + | Consommation 2014 | 291 101 282 | 927 547 |  | 7 969 |  |  | 292 036 798 |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2014 |  | 903 000 |  | 3 253 000 |  | 4 156 000 | 4 156 000 |
+| + | Consommation 2014 |  | 823 678 |  | 3 058 872 |  |  | 3 882 550 |
 | Total des CP prévus en LFI |  | 286 154 401 | 152 953 943 |  | 62 533 811 | 1 500 000 | 503 142 155 | 517 257 078 |
 | Total des CP consommés |  | 291 101 282 | 160 101 405 | 333 767 | 60 496 381 |  |  | 512 032 835 |
 <!-- /tableau -->
@@ -5078,16 +5076,14 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation |  | 21 020 439 | 21 020 439 |  | 19 106 075 | 19 106 075 |
 | 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI |  | 92 996 001 | 102 606 001 |  | 90 996 001 | 100 606 001 |
 | + | Consommation |  | 106 887 098 | 106 887 098 |  | 105 440 028 | 105 440 028 |
-| 03 – Prévention et gestion des risques sanitaires liés aux denrées | Prévision LFI |  | 15 428 339 | 16 528 339 |  | 15 428 339 | 16 528 339 |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI |  | 15 428 339 | 16 528 339 |  | 15 428 339 | 16 528 339 |
 | + | Consommation |  | 16 977 390 | 16 977 390 |  | 17 887 323 | 17 887 323 |
-| + alimentaires |  |  |  |  |  |  |  |
 | 04 – Actions transversales(libellé modifié) | Prévision LFI |  | 74 627 370 | 74 627 370 |  | 74 006 370 | 74 006 370 |
 | + | Consommation |  | 65 150 634 | 65 150 634 |  | 66 044 508 | 66 044 508 |
 | 05 – Elimination des cadavres et des sous-produits animaux(libellé modifié) | Prévision LFI |  | 2 125 892 | 2 125 892 |  | 3 425 892 | 3 425 892 |
 | + | Consommation |  | 1 570 000 | 1 570 000 |  | 1 570 000 | 1 570 000 |
-| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de | Prévision LFI | 285 515 637 | 984 085 | 286 499 722 | 285 515 637 | 984 085 | 286 499 722 |
+| 06 – Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI | 285 515 637 | 984 085 | 286 499 722 | 285 515 637 | 984 085 | 286 499 722 |
 | + | Consommation | 291 201 268 | 824 581 | 292 025 849 | 291 201 268 | 853 410 | 292 054 678 |
-| + l'alimentation |  |  |  |  |  |  |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI |  | 3 872 430 | 3 872 430 |  | 3 872 430 | 3 872 430 |
 | + | Consommation |  | 4 368 416 | 4 368 416 |  | 4 065 093 | 4 065 093 |
 | Total des crédits prévus en LFI |  | 285 515 637 | 210 603 632 | 506 929 269 | 285 515 637 | 209 282 632 | 505 608 269 |
@@ -7334,9 +7330,8 @@ En conséquence, aucun dépassement de délais n’est constaté pour l’année
 | + | Consommation 2015 | 167 458 414 | 30 139 657 | 69 797 | 1 537 049 | 199 204 917 |  |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI 2015 | 14 650 000 | 3 305 680 | 584 753 |  | 18 540 433 | 20 420 433 |
 | + | Consommation 2015 | 12 427 157 | 4 308 691 |  | 124 813 | 16 860 661 |  |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, | Prévision LFI 2015 | 402 672 555 | 18 704 234 | 519 498 |  | 421 896 287 | 426 046 287 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI 2015 | 402 672 555 | 18 704 234 | 519 498 |  | 421 896 287 | 426 046 287 |
 | + | Consommation 2015 | 401 745 153 | 22 227 350 | 1 106 265 | 66 606 | 425 145 374 |  |
-| + de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI 2015 | 41 943 644 | 23 423 268 | 4 708 941 | 526 915 | 70 602 768 | 70 897 795 |
 | + | Consommation 2015 | 46 726 310 | 21 597 625 | 2 679 840 | 534 000 | 71 537 775 |  |
 | Total des AE prévues en LFI |  | 630 798 298 | 76 363 908 | 5 902 904 | 2 133 427 | 715 198 537 | 721 939 482 |
@@ -7357,9 +7352,8 @@ En conséquence, aucun dépassement de délais n’est constaté pour l’année
 | + | Consommation 2015 | 167 458 414 | 36 021 618 | 103 655 | 1 537 049 | 205 120 736 |  |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI 2015 | 14 650 000 | 3 305 680 | 584 753 |  | 18 540 433 | 20 420 433 |
 | + | Consommation 2015 | 12 427 157 | 4 052 231 |  | 935 647 | 17 415 035 |  |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, | Prévision LFI 2015 | 402 672 555 | 18 704 234 | 519 498 |  | 421 896 287 | 426 046 287 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI 2015 | 402 672 555 | 18 704 234 | 519 498 |  | 421 896 287 | 426 046 287 |
 | + | Consommation 2015 | 401 745 153 | 22 253 211 | 1 134 970 | 70 596 | 425 203 930 |  |
-| + de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI 2015 | 41 943 644 | 23 171 773 | 7 740 514 | 526 915 | 73 382 846 | 73 677 873 |
 | + | Consommation 2015 | 46 726 310 | 22 438 219 | 2 962 363 | 534 000 | 72 660 892 |  |
 | Total des CP prévus en LFI |  | 630 798 298 | 81 722 102 | 8 934 477 | 2 150 074 | 723 604 951 | 730 345 896 |
@@ -7385,9 +7379,8 @@ En conséquence, aucun dépassement de délais n’est constaté pour l’année
 | + | Consommation 2014 | 168 597 397 | 67 582 856 | 96 660 | 1 292 495 |  | 237 569 408 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI 2014 | 14 650 000 | 3 833 211 | 100 000 |  | 18 583 211 | 20 463 211 |
 | + | Consommation 2014 | 13 687 660 | 4 131 655 | -6 425 | 1 341 697 |  | 19 154 587 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la | Prévision LFI 2014 | 411 074 399 | 18 536 062 | 800 000 |  | 430 410 461 | 435 969 461 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI 2014 | 411 074 399 | 18 536 062 | 800 000 |  | 430 410 461 | 435 969 461 |
 | + | Consommation 2014 | 412 480 084 | 21 912 239 | 920 935 | 73 150 |  | 435 386 408 |
-| + forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI 2014 | 41 943 644 | 20 079 307 | 4 590 000 | 501 000 | 67 113 951 | 67 408 978 |
 | + | Consommation 2014 | 46 581 139 | 18 587 915 | 3 686 374 | 516 233 |  | 69 371 661 |
 | Total des AE prévues en LFI |  | 639 200 142 | 73 984 208 | 5 565 000 | 2 181 000 | 720 930 350 | 729 080 295 |
@@ -7405,9 +7398,8 @@ En conséquence, aucun dépassement de délais n’est constaté pour l’année
 | + | Consommation 2014 | 168 597 397 | 36 383 227 | 81 042 | 1 292 495 |  | 206 354 161 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI 2014 | 14 650 000 | 3 833 211 | 100 000 |  | 18 583 211 | 20 463 211 |
 | + | Consommation 2014 | 13 687 660 | 4 067 470 | 0 | 1 088 027 |  | 18 843 157 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la | Prévision LFI 2014 | 411 074 399 | 18 536 062 | 800 000 |  | 430 410 461 | 435 969 461 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI 2014 | 411 074 399 | 18 536 062 | 800 000 |  | 430 410 461 | 435 969 461 |
 | + | Consommation 2014 | 412 480 084 | 21 765 070 | 899 425 | 73 150 |  | 435 217 729 |
-| + forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI 2014 | 41 943 644 | 19 785 344 | 9 043 563 | 501 000 | 71 273 551 | 71 568 578 |
 | + | Consommation 2014 | 46 581 139 | 18 978 342 | 6 589 419 | 516 233 |  | 72 665 133 |
 | Total des CP prévus en LFI |  | 639 200 142 | 80 130 645 | 10 018 563 | 2 181 000 | 731 530 350 | 739 680 295 |
@@ -7616,12 +7608,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Moyens de l'administration centrale | Prévision LFI | 171 532 099 | 32 626 950 | 204 574 967 | 171 532 099 | 38 253 286 | 210 201 303 |
 | + | Consommation | 167 458 414 | 31 746 503 | 199 204 917 | 167 458 414 | 37 662 322 | 205 120 736 |
-| 02 – Évaluation de l'impact des politiques publiques et information | Prévision LFI | 14 650 000 | 3 890 433 | 20 420 433 | 14 650 000 | 3 890 433 | 20 420 433 |
+| 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI | 14 650 000 | 3 890 433 | 20 420 433 | 14 650 000 | 3 890 433 | 20 420 433 |
 | + | Consommation | 12 427 157 | 4 433 504 | 16 860 661 | 12 427 157 | 4 987 878 | 17 415 035 |
-| + économique |  |  |  |  |  |  |  |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de | Prévision LFI | 402 672 555 | 19 223 732 | 426 046 287 | 402 672 555 | 19 223 732 | 426 046 287 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI | 402 672 555 | 19 223 732 | 426 046 287 | 402 672 555 | 19 223 732 | 426 046 287 |
 | + | Consommation | 401 745 153 | 23 400 221 | 425 145 374 | 401 745 153 | 23 458 777 | 425 203 930 |
-| + la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI | 41 943 644 | 28 659 124 | 70 897 795 | 41 943 644 | 31 439 202 | 73 677 873 |
 | + | Consommation | 46 726 310 | 24 811 465 | 71 537 775 | 46 726 310 | 25 934 582 | 72 660 892 |
 | Total des crédits prévus en LFI |  | 630 798 298 | 84 400 239 | 721 939 482 | 630 798 298 | 92 806 653 | 730 345 896 |

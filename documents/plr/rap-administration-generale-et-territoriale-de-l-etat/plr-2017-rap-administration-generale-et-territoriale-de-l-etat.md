@@ -1060,9 +1060,8 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2016 | 159 021 214 |  |  |  | 159 021 214 | 159 021 214 |
 | + | Consommation 2016 | 203 148 520 |  |  |  |  | 203 148 520 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance | Prévision LFI 2016 | 640 923 779 | 10 020 178 |  |  | 650 943 957 | 695 943 957 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2016 | 640 923 779 | 10 020 178 |  |  | 650 943 957 | 695 943 957 |
 | + | Consommation 2016 | 646 584 619 | 20 957 639 |  | 24 864 721 |  | 692 406 979 |
-| + des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2016 | 138 806 486 |  |  |  | 138 806 486 | 138 806 486 |
 | + | Consommation 2016 | 169 617 334 | 3 018 |  |  |  | 169 620 352 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2016 | 476 033 173 | 8 661 442 | 3 071 200 |  | 487 765 815 | 490 223 315 |
@@ -1082,9 +1081,8 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2016 | 159 021 214 |  |  |  | 159 021 214 | 159 021 214 |
 | + | Consommation 2016 | 203 148 520 |  |  |  |  | 203 148 520 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance | Prévision LFI 2016 | 640 923 779 | 10 020 178 |  |  | 650 943 957 | 695 943 957 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2016 | 640 923 779 | 10 020 178 |  |  | 650 943 957 | 695 943 957 |
 | + | Consommation 2016 | 646 584 619 | 21 055 922 |  | 24 864 721 |  | 692 505 262 |
-| + des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2016 | 138 806 486 |  |  |  | 138 806 486 | 138 806 486 |
 | + | Consommation 2016 | 169 617 334 | 3 018 |  |  |  | 169 620 352 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2016 | 476 033 173 | 8 521 708 | 3 071 200 |  | 487 626 081 | 490 083 581 |
@@ -1300,9 +1298,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI | 165 478 918 | 0 | 165 478 918 | 165 478 918 | 0 | 165 478 918 |
 | + | Consommation | 174 022 192 | 350 838 | 174 373 030 | 174 022 192 | 350 838 | 174 373 030 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | Prévision LFI | 676 811 189 | 10 020 178 | 729 011 367 | 676 811 189 | 10 020 178 | 729 011 367 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI | 676 811 189 | 10 020 178 | 729 011 367 | 676 811 189 | 10 020 178 | 729 011 367 |
 | + | Consommation | 685 008 271 | 56 842 380 | 741 850 651 | 685 008 271 | 57 393 629 | 742 401 900 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI | 150 016 970 | 0 | 150 016 970 | 150 016 970 | 0 | 150 016 970 |
 | + | Consommation | 161 548 680 | 2 791 | 161 551 471 | 161 548 680 | 2 791 | 161 551 471 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI | 511 271 389 | 12 082 655 | 525 119 044 | 511 271 389 | 11 830 518 | 524 866 907 |
@@ -2818,9 +2815,8 @@ La diminution de l’indemnité forfaitaire ainsi que l’augmentation des tarif
 | + | Consommation 2016 |  |  |  | 63 019 805 |  | 63 019 805 |
 | 02 – Organisation des élections | Prévision LFI 2016 | 22 232 000 | 774 213 |  |  | 23 006 213 | 23 006 213 |
 | + | Consommation 2016 | 10 279 958 | 88 117 335 | 0 | 17 384 606 |  | 115 781 899 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2016 | 3 400 000 | 1 345 049 |  |  | 4 745 049 | 4 745 049 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2016 | 3 400 000 | 1 345 049 |  |  | 4 745 049 | 4 745 049 |
 | + | Consommation 2016 | 3 099 241 | 1 206 114 | 29 510 |  |  | 4 334 865 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI 2016 |  |  | 660 000 | 2 197 937 | 2 857 937 | 2 857 937 |
 | + | Consommation 2016 |  | 454 214 | 347 463 | 1 845 945 |  | 2 647 622 |
 | 05 – Vie associative | Prévision LFI 2016 |  | 55 000 |  | 33 800 | 88 800 | 88 800 |
@@ -2840,9 +2836,8 @@ La diminution de l’indemnité forfaitaire ainsi que l’augmentation des tarif
 | + | Consommation 2016 |  |  |  | 63 019 805 |  | 63 019 805 |
 | 02 – Organisation des élections | Prévision LFI 2016 | 22 232 000 | 0 |  |  | 22 232 000 | 22 232 000 |
 | + | Consommation 2016 | 10 279 958 | 132 181 928 | 931 581 | 17 659 411 |  | 161 052 878 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2016 | 3 400 000 | 2 500 000 |  |  | 5 900 000 | 5 900 000 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2016 | 3 400 000 | 2 500 000 |  |  | 5 900 000 | 5 900 000 |
 | + | Consommation 2016 | 3 099 241 | 2 252 184 | 29 510 |  |  | 5 380 935 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI 2016 |  |  | 199 262 | 2 197 937 | 2 397 199 | 2 397 199 |
 | + | Consommation 2016 |  | 460 420 | 337 253 | 2 495 845 |  | 3 293 518 |
 | 05 – Vie associative | Prévision LFI 2016 |  | 55 000 |  | 33 800 | 88 800 | 88 800 |
@@ -2964,9 +2959,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 63 172 806 | 63 172 806 |  | 63 172 806 | 63 172 806 |
 | 02 – Organisation des élections | Prévision LFI | 40 935 100 | 351 623 040 | 392 558 140 | 40 935 100 | 350 233 040 | 391 168 140 |
 | + | Consommation | 19 418 481 | 286 540 097 | 305 958 578 | 19 418 481 | 278 372 306 | 297 790 787 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI | 4 250 000 | 5 400 000 | 9 650 000 | 4 250 000 | 2 800 000 | 7 050 000 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI | 4 250 000 | 5 400 000 | 9 650 000 | 4 250 000 | 2 800 000 | 7 050 000 |
 | + | Consommation | 3 488 117 | 4 380 088 | 7 868 205 | 3 488 117 | 2 469 379 | 5 957 496 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI |  | 3 051 537 | 3 051 537 |  | 3 051 537 | 3 051 537 |
 | + | Consommation |  | 3 924 306 | 3 924 306 |  | 3 811 075 | 3 811 075 |
 | 05 – Vie associative | Prévision LFI |  | 132 000 | 132 000 |  | 132 000 | 132 000 |
@@ -4367,9 +4361,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 36 460 683 | 0 | 36 460 683 | 36 460 683 | 0 | 36 460 683 |
 | 09 – Sécurité et éducation routières | Prévision LFI | 124 788 854 | 0 | 124 788 854 | 124 788 854 | 0 | 124 788 854 |
 | + | Consommation | 90 709 435 | 1 043 | 90 710 478 | 90 709 435 | 1 043 | 90 710 478 |
-| 10 – Fonds interministériel de prévention de la | Prévision LFI |  | 110 415 501 | 110 415 501 |  | 100 415 501 | 100 415 501 |
+| 10 – Fonds interministériel de prévention de la délinquance(nouveau) | Prévision LFI |  | 110 415 501 | 110 415 501 |  | 100 415 501 | 100 415 501 |
 | + | Consommation |  | 83 339 308 | 83 339 308 |  | 72 914 752 | 72 914 752 |
-| + délinquance(nouveau) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  | 483 543 945 | 435 615 993 | 928 632 918 | 483 543 945 | 462 127 927 | 955 144 852 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -37 308 573 | \+63 869 854 | \+26 561 281 | -37 308 573 | \+50 696 507 | \+13 387 934 |
 | Total des crédits ouverts |  | 446 235 372 | 499 485 847 | 945 721 219 | 446 235 372 | 512 824 434 | 959 059 806 |

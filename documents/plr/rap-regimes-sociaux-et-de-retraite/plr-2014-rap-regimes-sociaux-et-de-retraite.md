@@ -1141,10 +1141,10 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité | Prévision LFI 2013 | 10 692 000 | 823 148 000 | 833 840 000 | 833 840 000 |
-| + sociale des marins(libellé modifié) | Consommation 2013 | 10 692 000 | 823 148 000 |  | 833 840 000 |
-| 03 – Action sanitaire et sociale des | Prévision LFI 2013 | 1 090 000 | 5 070 000 | 6 160 000 | 6 160 000 |
-| + marins | Consommation 2013 | 1 090 000 | 5 070 000 |  | 6 160 000 |
+| 01 – Régimes de retraite et de sécurité sociale des marins(libellé modifié) | Prévision LFI 2013 | 10 692 000 | 823 148 000 | 833 840 000 | 833 840 000 |
+| + | Consommation 2013 | 10 692 000 | 823 148 000 |  | 833 840 000 |
+| 03 – Action sanitaire et sociale des marins | Prévision LFI 2013 | 1 090 000 | 5 070 000 | 6 160 000 | 6 160 000 |
+| + | Consommation 2013 | 1 090 000 | 5 070 000 |  | 6 160 000 |
 | Total des AE prévues en LFI |  | 11 782 000 | 828 218 000 | 840 000 000 | 840 000 000 |
 | Total des AE consommées |  | 11 782 000 | 828 218 000 |  | 840 000 000 |
 <!-- /tableau -->
@@ -1156,10 +1156,10 @@ Indicateur 1.3 : Taux de recouvrement global Le taux de recouvrement 2014 à 3 m
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Régimes de retraite et de sécurité | Prévision LFI 2013 | 10 692 000 | 823 148 000 | 833 840 000 | 833 840 000 |
-| + sociale des marins(libellé modifié) | Consommation 2013 | 10 692 000 | 823 148 000 |  | 833 840 000 |
-| 03 – Action sanitaire et sociale des | Prévision LFI 2013 | 1 090 000 | 5 070 000 | 6 160 000 | 6 160 000 |
-| + marins | Consommation 2013 | 1 090 000 | 5 070 000 |  | 6 160 000 |
+| 01 – Régimes de retraite et de sécurité sociale des marins(libellé modifié) | Prévision LFI 2013 | 10 692 000 | 823 148 000 | 833 840 000 | 833 840 000 |
+| + | Consommation 2013 | 10 692 000 | 823 148 000 |  | 833 840 000 |
+| 03 – Action sanitaire et sociale des marins | Prévision LFI 2013 | 1 090 000 | 5 070 000 | 6 160 000 | 6 160 000 |
+| + | Consommation 2013 | 1 090 000 | 5 070 000 |  | 6 160 000 |
 | Total des CP prévus en LFI |  | 11 782 000 | 828 218 000 | 840 000 000 | 840 000 000 |
 | Total des CP consommés |  | 11 782 000 | 828 218 000 |  | 840 000 000 |
 <!-- /tableau -->
@@ -1793,9 +1793,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2014 | 1 384 849 057 | 1 384 849 057 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2014 | 1 384 849 057 | 1 384 849 057 |
 | + | Consommation 2014 | 1 385 838 598 |  |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2014 | 168 017 175 | 168 017 175 |
 | + | Consommation 2014 | 167 663 634 |  |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 26 000 | 26 000 |
@@ -1806,8 +1805,7 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |
 | Total des AE prévues en LFI |  | 1 556 752 232 | 1 556 752 232 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des AE ouvertes |  | 1 556 752 232 |  |
 | Total des AE consommées |  | 1 556 752 232 |  |
 <!-- /tableau -->
@@ -1822,9 +1820,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2014 | 1 384 849 057 | 1 384 849 057 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2014 | 1 384 849 057 | 1 384 849 057 |
 | + | Consommation 2014 | 1 385 838 598 |  |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2014 | 168 017 175 | 168 017 175 |
 | + | Consommation 2014 | 167 663 634 |  |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 26 000 | 26 000 |
@@ -1835,8 +1832,7 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 | 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |
 | Total des CP prévus en LFI |  | 1 556 752 232 | 1 556 752 232 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des CP ouverts |  | 1 556 752 232 |  |
 | Total des CP consommés |  | 1 556 752 232 |  |
 <!-- /tableau -->
@@ -1853,9 +1849,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2013 | 1 348 927 830 | 1 348 927 830 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2013 | 1 348 927 830 | 1 348 927 830 |
 | + | Consommation 2013 | 1 328 482 400 | 1 328 482 400 |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2013 | 165 510 000 | 165 510 000 |
 | + | Consommation 2013 | 165 510 000 | 165 510 000 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 70 000 | 70 000 |
@@ -1875,9 +1870,8 @@ Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2013 | 1 348 927 830 | 1 348 927 830 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI 2013 | 1 348 927 830 | 1 348 927 830 |
 | + | Consommation 2013 | 1 328 482 400 | 1 328 482 400 |
-| + nationale de sécurité sociale dans les mines |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI 2013 | 165 510 000 | 165 510 000 |
 | + | Consommation 2013 | 165 510 000 | 165 510 000 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  | 70 000 | 70 000 |
@@ -1923,9 +1917,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 384 849 057 | 1 384 849 057 |  | 1 384 849 057 | 1 384 849 057 |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 384 849 057 | 1 384 849 057 |  | 1 384 849 057 | 1 384 849 057 |
 | + | Consommation |  | 1 385 838 598 | 1 385 838 598 |  | 1 385 838 598 | 1 385 838 598 |
-| + nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | Prévision LFI |  | 168 017 175 | 168 017 175 |  | 168 017 175 | 168 017 175 |
 | + | Consommation |  | 167 663 634 | 167 663 634 |  | 167 663 634 | 167 663 634 |
 | 03 – Caisse des retraites de l'Imprimerie nationale |  |  | 26 000 | 26 000 |  | 26 000 | 26 000 |

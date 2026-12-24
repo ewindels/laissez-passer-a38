@@ -317,10 +317,10 @@ L’année 2007 a vu la confirmation de la montée en puissance du programme nat
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 03 | Programme national de rénovation | Prévision LFI 2007 | 397 576 610 | 397 576 610 |
-| + | urbaine (nouveau) | Consommation 2007 | 380 115 419 |  |
-| 04 | Grands projets de ville - opérations | Prévision LFI 2007 | 15 000 | 15 000 |
-| + | de renouvellement urbain (nouveau) | Consommation 2007 | 467 159 |  |
+| 03 | Programme national de rénovation urbaine (nouveau) | Prévision LFI 2007 | 397 576 610 | 397 576 610 |
+| + |  | Consommation 2007 | 380 115 419 |  |
+| 04 | Grands projets de ville - opérations de renouvellement urbain (nouveau) | Prévision LFI 2007 | 15 000 | 15 000 |
+| + |  | Consommation 2007 | 467 159 |  |
 | Totaux des AE prévues en LFI |  |  | 397 591 610 | 397 591 610 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -17 310 584 |  |
@@ -335,10 +335,10 @@ L’année 2007 a vu la confirmation de la montée en puissance du programme nat
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 03 | Programme national de rénovation | Prévision LFI 2007 | 353 576 610 | 353 576 610 |
-| + | urbaine (nouveau) | Consommation 2007 | 100 619 867 |  |
-| 04 | Grands projets de ville - opérations | Prévision LFI 2007 | 30 015 000 | 30 015 000 |
-| + | de renouvellement urbain (nouveau) | Consommation 2007 | 44 221 381 |  |
+| 03 | Programme national de rénovation urbaine (nouveau) | Prévision LFI 2007 | 353 576 610 | 353 576 610 |
+| + |  | Consommation 2007 | 100 619 867 |  |
+| 04 | Grands projets de ville - opérations de renouvellement urbain (nouveau) | Prévision LFI 2007 | 30 015 000 | 30 015 000 |
+| + |  | Consommation 2007 | 44 221 381 |  |
 | Totaux des CP prévus en LFI |  |  | 383 591 610 | 383 591 610 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -237 431 849 |  |
@@ -358,10 +358,10 @@ L’année 2007 a vu la confirmation de la montée en puissance du programme nat
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Logements participant à la | Prévision LFI 2006 | 213 500 000 | 213 500 000 |
-| + | rénovation urbaine | Consommation 2006 | 255 500 000 | 255 500 000 |
-| 02 | Aménagement des quartiers | Prévision LFI 2006 | 91 544 500 | 91 544 500 |
-| + | participant à la rénovation urbaine | Consommation 2006 | 109 644 034 | 109 644 034 |
+| 01 | Logements participant à la rénovation urbaine | Prévision LFI 2006 | 213 500 000 | 213 500 000 |
+| + |  | Consommation 2006 | 255 500 000 | 255 500 000 |
+| 02 | Aménagement des quartiers participant à la rénovation urbaine | Prévision LFI 2006 | 91 544 500 | 91 544 500 |
+| + |  | Consommation 2006 | 109 644 034 | 109 644 034 |
 | Totaux des AE prévues en LFI |  |  | 305 044 500 | 305 044 500 |
 | Totaux des AE consommées |  |  | 365 144 034 | 365 144 034 |
 <!-- /tableau -->
@@ -373,10 +373,10 @@ L’année 2007 a vu la confirmation de la montée en puissance du programme nat
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Logements participant à la | Prévision LFI 2006 | 133 000 000 | 133 000 000 |
-| + | rénovation urbaine | Consommation 2006 | 123 942 898 | 123 942 898 |
-| 02 | Aménagement des quartiers | Prévision LFI 2006 | 100 044 500 | 100 044 500 |
-| + | participant à la rénovation urbaine | Consommation 2006 | 88 985 454 | 88 985 454 |
+| 01 | Logements participant à la rénovation urbaine | Prévision LFI 2006 | 133 000 000 | 133 000 000 |
+| + |  | Consommation 2006 | 123 942 898 | 123 942 898 |
+| 02 | Aménagement des quartiers participant à la rénovation urbaine | Prévision LFI 2006 | 100 044 500 | 100 044 500 |
+| + |  | Consommation 2006 | 88 985 454 | 88 985 454 |
 | Totaux des CP prévus en LFI |  |  | 233 044 500 | 233 044 500 |
 | Totaux des CP consommés |  |  | 212 928 352 | 212 928 352 |
 <!-- /tableau -->
@@ -669,10 +669,10 @@ L’évolution du coût moyen des démolitions et des réhabilitations dans le c
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 | Programme national de | Prévision LFI |  | 397 576 610 | 397 576 610 |  | 353 576 610 | 353 576 610 |
-| + | rénovation urbaine (nouveau) | Consommation |  | 380 115 419 | 380 115 419 |  | 100 619 867 | 100 619 867 |
-| 04 | Grands projets de ville - | Prévision LFI |  | 15 000 | 15 000 |  | 30 015 000 | 30 015 000 |
-| + | opérations de renouvellement urbain (nouveau) | Consommation |  | 467 159 | 467 159 |  | 44 221 381 | 44 221 381 |
+| 03 | Programme national de rénovation urbaine (nouveau) | Prévision LFI |  | 397 576 610 | 397 576 610 |  | 353 576 610 | 353 576 610 |
+| + |  | Consommation |  | 380 115 419 | 380 115 419 |  | 100 619 867 | 100 619 867 |
+| 04 | Grands projets de ville - opérations de renouvellement urbain (nouveau) | Prévision LFI |  | 15 000 | 15 000 |  | 30 015 000 | 30 015 000 |
+| + |  | Consommation |  | 467 159 | 467 159 |  | 44 221 381 | 44 221 381 |
 | Totaux des crédits prévus en LFI |  |  |  | 397 591 610 | 397 591 610 |  | 383 591 610 | 383 591 610 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -17 310 584 | -17 310 584 | 0 | -237 431 849 | -237 431 849 |
 | Totaux des crédits ouverts |  |  | 0 | 380 281 026 | 380 281 026 | 0 | 146 159 761 | 146 159 761 |
@@ -1677,12 +1677,12 @@ Pour la première année de mise en place des CUCS et de l’ACSE, les indicateu
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et développement | Prévision LFI |  | 348 581 385 | 348 581 385 |  | 378 981 385 | 378 981 385 |
-| + | social | Consommation |  | 308 543 244 | 308 543 244 |  | 349 259 570 | 349 259 570 |
-| 02 | Revitalisation économique et | Prévision LFI |  | 359 130 000 | 359 130 000 |  | 366 730 000 | 366 730 000 |
-| + | emploi | Consommation |  | 321 762 772 | 321 762 772 |  | 326 414 890 | 326 414 890 |
-| 03 | Stratégie, ressources et | Prévision LFI |  | 43 508 000 | 43 508 000 |  | 44 508 000 | 44 508 000 |
-| + | évaluation | Consommation |  | 40 537 351 | 40 537 351 |  | 41 828 835 | 41 828 835 |
+| 01 | Prévention et développement social | Prévision LFI |  | 348 581 385 | 348 581 385 |  | 378 981 385 | 378 981 385 |
+| + |  | Consommation |  | 308 543 244 | 308 543 244 |  | 349 259 570 | 349 259 570 |
+| 02 | Revitalisation économique et emploi | Prévision LFI |  | 359 130 000 | 359 130 000 |  | 366 730 000 | 366 730 000 |
+| + |  | Consommation |  | 321 762 772 | 321 762 772 |  | 326 414 890 | 326 414 890 |
+| 03 | Stratégie, ressources et évaluation | Prévision LFI |  | 43 508 000 | 43 508 000 |  | 44 508 000 | 44 508 000 |
+| + |  | Consommation |  | 40 537 351 | 40 537 351 |  | 41 828 835 | 41 828 835 |
 | Totaux des crédits prévus en LFI |  |  |  | 751 219 385 | 751 219 385 |  | 790 219 385 | 790 219 385 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -46 269 499 | -46 269 499 | 0 | -29 453 638 | -29 453 638 |
 | Totaux des crédits ouverts |  |  | 0 | 704 949 886 | 704 949 886 | 0 | 760 765 747 | 760 765 747 |
@@ -3188,9 +3188,8 @@ Les premiers éléments de bilan sur 2007, montrent que les EPCI délégataires 
 | + |  | Consommation 2007 |  | 3 806 160 |  | 3 538 468 | 7 344 628 |  |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2007 |  |  |  | 25 857 170 | 25 857 170 | 25 857 170 |
 | + |  | Consommation 2007 |  | 2 555 067 |  | 21 390 874 | 23 945 941 |  |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2007 |  | 99 450 |  | 7 259 898 | 7 359 348 | 7 359 348 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2007 |  | 99 450 |  | 7 259 898 | 7 359 348 | 7 359 348 |
 | + |  | Consommation 2007 |  | 754 364 | 12 044 | 7 772 535 | 8 538 943 |  |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2007 | 149 447 000 | 8 179 816 |  |  | 157 626 816 | 157 776 816 |
 | + |  | Consommation 2007 |  | 6 462 208 | 539 084 | 1 011 237 | 8 012 529 |  |
 | Totaux des AE prévues en LFI |  |  | 149 447 000 | 18 781 254 |  | 1 035 259 888 | 1 203 488 142 | 1 203 638 142 |
@@ -3213,9 +3212,8 @@ Les premiers éléments de bilan sur 2007, montrent que les EPCI délégataires 
 | + |  | Consommation 2007 |  | 3 793 260 |  | 5 628 924 | 9 422 184 |  |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2007 |  |  |  | 22 849 554 | 22 849 554 | 22 849 554 |
 | + |  | Consommation 2007 |  | 299 073 |  | 13 404 335 | 13 703 408 |  |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2007 |  | 99 346 |  | 7 252 249 | 7 351 595 | 7 351 595 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2007 |  | 99 346 |  | 7 252 249 | 7 351 595 | 7 351 595 |
 | + |  | Consommation 2007 |  | 2 164 021 |  | 5 382 567 | 7 546 588 |  |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2007 | 149 447 000 | 8 171 199 |  |  | 157 618 199 | 157 844 199 |
 | + |  | Consommation 2007 |  | 9 474 641 |  | 1 250 538 | 10 725 179 |  |
 | Totaux des CP prévus en LFI |  |  | 149 447 000 | 18 761 471 |  | 861 979 671 | 1 030 188 142 | 1 030 414 142 |
@@ -3243,9 +3241,8 @@ Les premiers éléments de bilan sur 2007, montrent que les EPCI délégataires 
 | + |  | Consommation 2006 |  | 6 210 819 |  | 38 677 156 |  | 44 887 975 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2006 |  |  |  | 20 000 000 | 20 000 000 | 20 000 000 |
 | + |  | Consommation 2006 |  | 631 187 | 7 513 | 17 908 481 |  | 18 547 181 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2006 |  | 100 000 |  | 6 500 000 | 6 600 000 | 6 600 000 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2006 |  | 100 000 |  | 6 500 000 | 6 600 000 | 6 600 000 |
 | + |  | Consommation 2006 |  | 898 191 | 54 038 | 8 558 399 |  | 9 510 628 |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2006 | 148 164 200 | 8 740 000 |  |  | 156 904 200 | 157 130 200 |
 | + |  | Consommation 2006 |  | 4 524 822 | 1 041 562 | 2 139 919 |  | 7 706 303 |
 | Totaux des AE prévues en LFI |  |  | 148 164 200 | 14 540 000 |  | 1 032 243 395 | 1 194 947 595 | 1 195 173 595 |
@@ -3265,9 +3262,8 @@ Les premiers éléments de bilan sur 2007, montrent que les EPCI délégataires 
 | + |  | Consommation 2006 |  | 3 817 620 |  | 111 441 945 |  | 115 259 565 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2006 |  |  |  | 18 000 000 | 18 000 000 | 18 000 000 |
 | + |  | Consommation 2006 |  | 99 601 |  | 14 412 215 |  | 14 511 816 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2006 |  | 100 000 |  | 5 800 000 | 5 900 000 | 5 900 000 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2006 |  | 100 000 |  | 5 800 000 | 5 900 000 | 5 900 000 |
 | + |  | Consommation 2006 |  | 2 257 587 |  | 2 898 902 |  | 5 156 489 |
-| + | construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2006 | 148 164 200 | 8 325 000 |  |  | 156 489 200 | 156 791 200 |
 | + |  | Consommation 2006 |  | 6 589 471 |  | 2 434 082 |  | 9 023 553 |
 | Totaux des CP prévus en LFI |  |  | 148 164 200 | 14 125 000 |  | 1 047 543 395 | 1 209 832 595 | 1 210 134 595 |
@@ -4050,9 +4046,8 @@ Commentaires techniques : La DGUHC disposera en principe, des résultats 2007 ve
 | + |  | Consommation |  | 7 344 628 | 7 344 628 |  | 9 422 184 | 9 422 184 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI |  | 25 857 170 | 25 857 170 |  | 22 849 554 | 22 849 554 |
 | + |  | Consommation |  | 23 945 941 | 23 945 941 |  | 13 703 408 | 13 703 408 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de | Prévision LFI |  | 7 359 348 | 7 359 348 |  | 7 351 595 | 7 351 595 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI |  | 7 359 348 | 7 359 348 |  | 7 351 595 | 7 351 595 |
 | + |  | Consommation |  | 8 538 943 | 8 538 943 |  | 7 546 588 | 7 546 588 |
-| + | la construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI | 149 447 000 | 8 179 816 | 157 776 816 | 149 447 000 | 8 171 199 | 157 844 199 |
 | + |  | Consommation |  | 8 012 529 | 8 012 529 |  | 10 725 179 | 10 725 179 |
 | Totaux des crédits prévus en LFI |  |  | 149 447 000 | 1 054 041 142 | 1 203 638 142 | 149 447 000 | 880 741 142 | 1 030 414 142 |

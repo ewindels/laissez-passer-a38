@@ -1170,14 +1170,10 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
 | --- | --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | LFI 2024 | 1 500 000 |  | 1 500 000 |  |
+| 2 - Dépenses de personnel LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | LFI 2024 | 1 500 000 |  | 1 500 000 |  |
 | + | PLF 2025 | 1 500 000 |  | 1 500 000 |  |
 | + | Prévision indicative 2026 | 1 500 000 |  | 1 500 000 |  |
 | + | Prévision indicative 2027 | 1 500 000 |  | 1 500 000 |  |
-| + LFI 2024 |  |  |  |  |  |
-| + PLF 2025 |  |  |  |  |  |
-| + Prévision indicative 2026 |  |  |  |  |  |
-| + Prévision indicative 2027 |  |  |  |  |  |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 71 975 531 |  | 83 447 993 |  |
 | + | PLF 2025 | 52 054 754 |  | 56 246 860 |  |
 | + | Prévision indicative 2026 | 45 339 414 |  | 40 276 138 |  |
@@ -1925,14 +1921,10 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
 | --- | --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | LFI 2024 | 290 000 |  | 290 000 |  |
+| 2 - Dépenses de personnel LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | LFI 2024 | 290 000 |  | 290 000 |  |
 | + | PLF 2025 | 290 000 |  | 290 000 |  |
 | + | Prévision indicative 2026 | 290 000 |  | 290 000 |  |
 | + | Prévision indicative 2027 | 290 000 |  | 290 000 |  |
-| + LFI 2024 |  |  |  |  |  |
-| + PLF 2025 |  |  |  |  |  |
-| + Prévision indicative 2026 |  |  |  |  |  |
-| + Prévision indicative 2027 |  |  |  |  |  |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 200 947 274 | 6 000 000 | 201 224 111 | 6 000 000 |
 | + | PLF 2025 | 217 263 442 | 6 000 000 | 217 450 279 | 6 000 000 |
 | + | Prévision indicative 2026 | 220 458 443 | 6 000 000 | 220 649 917 | 6 000 000 |

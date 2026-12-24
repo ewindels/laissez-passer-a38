@@ -383,8 +383,8 @@ Cet indicateur ne sera plus représentatif dans les années à venir du mode de 
 | + | PLF 2023 | 262 500 000 | -95,63 % |  | 2 233 128 199 | \+57,73 % |  |
 | 01 – Financements de l'écosystème ESRI et valorisation | LFI 2022 | 2 000 000 000 |  |  | 245 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 205 000 000 | -16,33 % |  |
-| 02 – Aides à l'innovation « bottom-up » | LFI 2022 | 1 011 000 000 |  |  | 570 821 863 |  |  |
-| + (subventions et prêts) | PLF 2023 | 262 500 000 | -74,04 % |  | 528 128 199 | -7,48 % |  |
+| 02 – Aides à l'innovation « bottom-up » (subventions et prêts) | LFI 2022 | 1 011 000 000 |  |  | 570 821 863 |  |  |
+| + | PLF 2023 | 262 500 000 | -74,04 % |  | 528 128 199 | -7,48 % |  |
 | 03 – Aides à l’innovation « bottom-up » (fonds propres) | LFI 2022 | 3 000 000 000 |  |  | 600 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 1 500 000 000 | \+150,00 % |  |
 | Totaux | LFI 2022 | 34 009 300 000 |  |  | 7 003 621 863 |  |  |

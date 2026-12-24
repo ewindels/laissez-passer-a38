@@ -370,9 +370,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 53 914 985 | 52 546 747 | 53 630 782 | 52 940 719 |
 | 03 – Information démographique et sociale | Prévision LFI y.c. FDC et ADP | 71 166 782 | 68 765 987 | 71 644 653 | 69 029 837 |
 | + | Consommation | 65 783 963 | 68 601 650 | 65 710 293 | 68 530 223 |
-| 05 – Soutien | Prévision LFI y.c. FDC et ADP | 137 056 724 | 144 557 620 | 131 913 146 | 142 671 705 |
+| 05 – Soutien Prévision LFI y.c. FDC et ADP Consommation | Prévision LFI y.c. FDC et ADP | 137 056 724 | 144 557 620 | 131 913 146 | 142 671 705 |
 | + | Consommation | 146 412 439 | 146 011 785 | 145 926 218 | 143 288 879 |
-| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
 | 06 – Action régionale | Prévision LFI y.c. FDC et ADP | 56 587 059 | 55 549 630 | 56 637 191 | 55 578 993 |
 | + | Consommation | 54 265 156 | 54 055 885 | 54 233 014 | 54 081 905 |
 | 305 – Stratégie économique et fiscale | Prévision LFI y.c. FDC et ADP | 493 159 322 | 463 885 992 | 493 159 322 | 463 885 992 |
@@ -1044,21 +1043,18 @@ Ces bons résultats attestent de la qualité du ciblage de la politique de promo
 | + | Consommation 2015 | 32 824 321 | 5 796 748 |  | 32 067 056 |  | 70 688 125 |  |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2015 | 89 782 226 | 6 374 317 |  | 53 788 842 |  | 149 945 385 | 149 945 385 |
 | + | Consommation 2015 | 90 977 856 | 4 791 120 |  | 46 005 032 | 100 000 000 | 241 774 008 |  |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2015 |  | 32 266 801 |  | 140 257 465 |  | 172 524 266 | 172 524 266 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2015 |  | 32 266 801 |  | 140 257 465 |  | 172 524 266 | 172 524 266 |
 | + | Consommation 2015 |  | 39 005 590 |  | 138 724 426 |  | 177 730 016 |  |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | Prévision LFI 2015 |  | 108 770 209 |  |  |  | 108 770 209 | 108 770 209 |
+| 07 – Développement international des entreprises et attractivité du territoire(libellé modifié) | Prévision LFI 2015 |  | 108 770 209 |  |  |  | 108 770 209 | 108 770 209 |
 | + | Consommation 2015 |  | 105 366 282 |  | 626 485 |  | 105 992 767 |  |
-| + territoire(libellé modifié) |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2015 | 18 930 127 |  |  |  |  | 18 930 127 | 18 930 127 |
 | + | Consommation 2015 | 17 296 449 | 36 036 |  |  |  | 17 332 485 |  |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2015 | 16 180 347 | 6 169 534 |  |  |  | 22 349 881 | 22 349 881 |
 | + | Consommation 2015 | 15 577 868 | 6 098 701 | 67 411 |  |  | 21 743 980 |  |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI 2015 | 12 445 689 | 6 243 181 |  |  |  | 18 688 870 | 18 688 870 |
 | + | Consommation 2015 | 11 864 051 | 5 439 699 |  | 79 602 |  | 17 383 352 |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2015 | 15 819 484 | 4 187 263 |  |  |  | 20 006 747 | 20 006 747 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2015 | 15 819 484 | 4 187 263 |  |  |  | 20 006 747 | 20 006 747 |
 | + | Consommation 2015 | 15 167 148 | 3 545 183 | 688 158 |  |  | 19 400 489 |  |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2015 | 71 433 272 | 2 400 523 |  |  |  | 73 833 795 | 73 833 795 |
 | + | Consommation 2015 | 72 066 715 | 1 848 688 | 10 488 |  |  | 73 925 891 |  |
 | 17 – Protection économique du consommateur | Prévision LFI 2015 | 109 171 606 | 3 668 726 |  | 9 496 423 |  | 122 336 755 | 122 336 755 |
@@ -1090,21 +1086,18 @@ Ces bons résultats attestent de la qualité du ciblage de la politique de promo
 | + | Consommation 2015 | 32 824 321 | 5 182 142 |  | 32 257 605 |  | 70 264 068 |  |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2015 | 89 782 226 | 6 374 438 |  | 69 862 398 |  | 166 019 062 | 166 019 062 |
 | + | Consommation 2015 | 90 977 856 | 5 552 165 |  | 64 686 008 | 100 000 000 | 261 216 029 |  |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2015 |  | 32 266 801 |  | 140 257 465 |  | 172 524 266 | 172 524 266 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2015 |  | 32 266 801 |  | 140 257 465 |  | 172 524 266 | 172 524 266 |
 | + | Consommation 2015 |  | 38 988 433 |  | 138 763 426 |  | 177 751 859 |  |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | Prévision LFI 2015 |  | 108 770 209 |  |  |  | 108 770 209 | 108 770 209 |
+| 07 – Développement international des entreprises et attractivité du territoire(libellé modifié) | Prévision LFI 2015 |  | 108 770 209 |  |  |  | 108 770 209 | 108 770 209 |
 | + | Consommation 2015 |  | 105 366 280 |  | 915 157 |  | 106 281 437 |  |
-| + territoire(libellé modifié) |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2015 | 18 930 127 |  |  |  |  | 18 930 127 | 18 930 127 |
 | + | Consommation 2015 | 17 296 449 | 36 036 |  |  |  | 17 332 485 |  |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2015 | 16 180 347 | 6 169 534 |  |  |  | 22 349 881 | 22 349 881 |
 | + | Consommation 2015 | 15 577 868 | 5 632 460 | 32 256 |  |  | 21 242 584 |  |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI 2015 | 12 445 689 | 6 243 181 |  |  |  | 18 688 870 | 18 688 870 |
 | + | Consommation 2015 | 11 864 051 | 5 274 026 |  | 79 602 |  | 17 217 679 |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2015 | 15 819 484 | 4 187 263 |  |  |  | 20 006 747 | 20 006 747 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2015 | 15 819 484 | 4 187 263 |  |  |  | 20 006 747 | 20 006 747 |
 | + | Consommation 2015 | 15 167 148 | 3 521 347 | 445 426 |  |  | 19 133 921 |  |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2015 | 71 433 272 | 2 400 523 |  |  |  | 73 833 795 | 73 833 795 |
 | + | Consommation 2015 | 72 066 715 | 1 895 849 | 0 |  |  | 73 962 564 |  |
 | 17 – Protection économique du consommateur | Prévision LFI 2015 | 109 171 606 | 3 668 726 |  | 9 496 423 |  | 122 336 755 | 122 336 755 |
@@ -1138,22 +1131,19 @@ Ces bons résultats attestent de la qualité du ciblage de la politique de promo
 | + | Consommation 2014 | 29 198 305 | 1 424 019 |  | 59 916 757 |  |  | 90 539 081 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2014 | 96 491 436 | 18 297 862 |  | 70 065 298 |  | 184 854 596 | 184 854 596 |
 | + | Consommation 2014 | 94 409 526 | 16 457 907 |  | 683 754 014 | -629 350 320 |  | 165 271 127 |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
 | + | Consommation 2014 |  | 31 875 808 |  | 110 266 472 |  |  | 142 142 280 |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
 | 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés |  |  | 103 |  |  |  |  | 103 |
-| 07 – Développement international des entreprises et attractivité du | Prévision LFI 2014 |  | 97 093 000 |  | 17 000 |  | 97 110 000 | 97 110 000 |
+| 07 – Développement international des entreprises et attractivité du territoire(libellé modifié) | Prévision LFI 2014 |  | 97 093 000 |  | 17 000 |  | 97 110 000 | 97 110 000 |
 | + | Consommation 2014 |  | 91 541 059 |  | 2 088 250 |  |  | 93 629 309 |
-| + territoire(libellé modifié) |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2014 | 18 630 865 |  |  |  |  | 18 630 865 | 18 630 865 |
 | + | Consommation 2014 | 17 379 645 | 52 959 |  |  |  |  | 17 432 604 |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2014 | 16 229 725 | 6 564 328 |  |  |  | 22 794 053 | 22 794 053 |
 | + | Consommation 2014 | 15 511 654 | 5 984 406 | 28 920 |  |  |  | 21 524 980 |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI 2014 | 12 243 644 | 6 642 688 |  |  |  | 18 886 332 | 18 886 332 |
 | + | Consommation 2014 | 11 847 175 | 5 098 741 |  | 44 642 |  |  | 16 990 558 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2014 | 16 246 241 | 4 455 209 |  |  |  | 20 701 450 | 20 701 450 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2014 | 16 246 241 | 4 455 209 |  |  |  | 20 701 450 | 20 701 450 |
 | + | Consommation 2014 | 15 091 460 | 3 815 845 | 371 556 |  |  |  | 19 278 861 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2014 | 69 390 536 | 2 634 930 |  |  |  | 72 025 466 | 72 025 466 |
 | + | Consommation 2014 | 72 564 296 | 2 294 921 |  |  |  |  | 74 859 217 |
 | 17 – Protection économique du consommateur | Prévision LFI 2014 | 105 868 760 | 4 070 545 |  | 11 984 818 |  | 121 924 123 | 121 924 123 |
@@ -1182,22 +1172,19 @@ Ces bons résultats attestent de la qualité du ciblage de la politique de promo
 | + | Consommation 2014 | 29 198 305 | 1 080 441 |  | 59 601 476 |  |  | 89 880 222 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI 2014 | 96 491 436 | 18 298 010 |  | 79 765 298 |  | 194 554 744 | 194 554 744 |
 | + | Consommation 2014 | 94 409 526 | 17 333 811 |  | 832 080 092 | -629 350 320 |  | 314 473 109 |
-| 04 – Développement des télécommunications, des postes et | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI 2014 |  | 33 772 172 |  | 160 784 149 |  | 194 556 321 | 194 556 321 |
 | + | Consommation 2014 |  | 31 875 808 |  | 110 298 012 |  |  | 142 173 820 |
-| + de la société de l'information |  |  |  |  |  |  |  |  |
 | 05 – Fonds de soutien aux collectivités territoriales ayant contracté des produits structurés |  |  | 103 |  |  |  |  | 103 |
-| 07 – Développement international des entreprises et attractivité du | Prévision LFI 2014 |  | 97 093 000 |  | 17 000 |  | 97 110 000 | 97 110 000 |
+| 07 – Développement international des entreprises et attractivité du territoire(libellé modifié) | Prévision LFI 2014 |  | 97 093 000 |  | 17 000 |  | 97 110 000 | 97 110 000 |
 | + | Consommation 2014 |  | 91 541 059 |  | 1 392 000 |  |  | 92 933 059 |
-| + territoire(libellé modifié) |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI 2014 | 18 630 865 |  |  |  |  | 18 630 865 | 18 630 865 |
 | + | Consommation 2014 | 17 379 645 | 52 959 |  |  |  |  | 17 432 604 |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2014 | 16 229 725 | 6 564 328 |  |  |  | 22 794 053 | 22 794 053 |
 | + | Consommation 2014 | 15 511 654 | 6 288 294 | 35 400 |  |  |  | 21 835 348 |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI 2014 | 12 243 644 | 6 642 688 |  |  |  | 18 886 332 | 18 886 332 |
 | + | Consommation 2014 | 11 847 175 | 4 994 122 |  | 44 642 |  |  | 16 885 939 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI 2014 | 16 246 241 | 4 455 209 |  |  |  | 20 701 450 | 20 701 450 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI 2014 | 16 246 241 | 4 455 209 |  |  |  | 20 701 450 | 20 701 450 |
 | + | Consommation 2014 | 15 091 460 | 3 964 630 | 371 556 |  |  |  | 19 427 646 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI 2014 | 69 390 536 | 2 632 581 |  |  |  | 72 023 117 | 72 023 117 |
 | + | Consommation 2014 | 72 564 296 | 2 221 489 |  |  |  |  | 74 785 785 |
 | 17 – Protection économique du consommateur | Prévision LFI 2014 | 105 868 760 | 4 070 545 |  | 10 621 742 |  | 120 561 047 | 120 561 047 |
@@ -1513,21 +1500,18 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
 | + | Consommation | 32 824 321 | 37 863 804 | 70 688 125 | 32 824 321 | 37 439 747 | 70 264 068 |
 | 03 – Actions en faveur des entreprises industrielles | Prévision LFI | 89 782 226 | 60 163 159 | 149 945 385 | 89 782 226 | 76 236 836 | 166 019 062 |
 | + | Consommation | 90 977 856 | 150 796 152 | 241 774 008 | 90 977 856 | 170 238 173 | 261 216 029 |
-| 04 – Développement des télécommunications, des postes et de | Prévision LFI |  | 172 524 266 | 172 524 266 |  | 172 524 266 | 172 524 266 |
+| 04 – Développement des télécommunications, des postes et de la société de l'information | Prévision LFI |  | 172 524 266 | 172 524 266 |  | 172 524 266 | 172 524 266 |
 | + | Consommation |  | 177 730 016 | 177 730 016 |  | 177 751 859 | 177 751 859 |
-| + la société de l'information |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | Prévision LFI |  | 108 770 209 | 108 770 209 |  | 108 770 209 | 108 770 209 |
+| 07 – Développement international des entreprises et attractivité du territoire(libellé modifié) | Prévision LFI |  | 108 770 209 | 108 770 209 |  | 108 770 209 | 108 770 209 |
 | + | Consommation |  | 105 992 767 | 105 992 767 |  | 106 281 437 | 106 281 437 |
-| + territoire(libellé modifié) |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | Prévision LFI | 18 930 127 | 0 | 18 930 127 | 18 930 127 | 0 | 18 930 127 |
 | + | Consommation | 17 296 449 | 36 036 | 17 332 485 | 17 296 449 | 36 036 | 17 332 485 |
 | 13 – Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI | 16 180 347 | 6 169 534 | 22 349 881 | 16 180 347 | 6 169 534 | 22 349 881 |
 | + | Consommation | 15 577 868 | 6 166 112 | 21 743 980 | 15 577 868 | 5 664 716 | 21 242 584 |
 | 14 – Régulation et contrôle des marchés de l'énergie (CRE) | Prévision LFI | 12 445 689 | 6 243 181 | 18 688 870 | 12 445 689 | 6 243 181 | 18 688 870 |
 | + | Consommation | 11 864 051 | 5 519 301 | 17 383 352 | 11 864 051 | 5 353 628 | 17 217 679 |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | Prévision LFI | 15 819 484 | 4 187 263 | 20 006 747 | 15 819 484 | 4 187 263 | 20 006 747 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | Prévision LFI | 15 819 484 | 4 187 263 | 20 006 747 | 15 819 484 | 4 187 263 | 20 006 747 |
 | + | Consommation | 15 167 148 | 4 233 341 | 19 400 489 | 15 167 148 | 3 966 773 | 19 133 921 |
-| + concurrence) |  |  |  |  |  |  |  |
 | 16 – Régulation concurrentielle des marchés | Prévision LFI | 71 433 272 | 2 400 523 | 73 833 795 | 71 433 272 | 2 400 523 | 73 833 795 |
 | + | Consommation | 72 066 715 | 1 859 176 | 73 925 891 | 72 066 715 | 1 895 849 | 73 962 564 |
 | 17 – Protection économique du consommateur | Prévision LFI | 109 171 606 | 13 165 149 | 122 336 755 | 109 171 606 | 13 165 149 | 122 336 755 |
@@ -5852,9 +5836,8 @@ Pour l’indicateur 4.3 Cet indicateur s’est dégradé en 2015. En effet, il m
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2015 | 63 709 844 | 297 935 291 |  | 1 300 000 |  | 362 945 135 | 364 445 135 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2015 | 63 709 844 | 297 935 291 |  | 1 300 000 |  | 362 945 135 | 364 445 135 |
 | + | Consommation 2015 | 63 126 234 | 291 193 745 |  | 1 169 218 |  | 355 489 197 |  |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2015 | 68 840 213 | 13 448 491 | 1 300 000 |  |  | 83 588 704 | 83 658 704 |
 | + | Consommation 2015 | 70 164 541 | 13 788 617 | 228 594 |  | 1 494 | 84 183 246 |  |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2015 | 15 782 153 |  |  |  |  | 15 782 153 | 15 782 153 |
@@ -5873,9 +5856,8 @@ Pour l’indicateur 4.3 Cet indicateur s’est dégradé en 2015. En effet, il m
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2015 | 63 709 844 | 297 935 291 |  | 1 300 000 |  | 362 945 135 | 364 445 135 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2015 | 63 709 844 | 297 935 291 |  | 1 300 000 |  | 362 945 135 | 364 445 135 |
 | + | Consommation 2015 | 63 126 234 | 290 862 434 |  | 899 218 |  | 354 887 886 |  |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2015 | 68 840 213 | 13 448 491 | 1 300 000 |  |  | 83 588 704 | 83 658 704 |
 | + | Consommation 2015 | 70 164 541 | 13 832 195 | 266 905 |  | 1 494 | 84 265 135 |  |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2015 | 15 782 153 |  |  |  |  | 15 782 153 | 15 782 153 |
@@ -5899,9 +5881,8 @@ Pour l’indicateur 4.3 Cet indicateur s’est dégradé en 2015. En effet, il m
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2014 | 61 640 841 | 321 053 330 |  | 1 300 000 |  | 383 994 171 | 385 494 171 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2014 | 61 640 841 | 321 053 330 |  | 1 300 000 |  | 383 994 171 | 385 494 171 |
 | + | Consommation 2014 | 59 516 235 | 309 223 165 |  | 1 200 218 |  |  | 369 939 618 |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2014 | 74 939 172 | 15 423 682 | 1 500 000 |  |  | 91 862 854 | 91 932 854 |
 | + | Consommation 2014 | 71 979 334 | 13 280 818 | 493 902 |  | 3 267 |  | 85 757 321 |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2014 | 15 732 297 |  |  |  |  | 15 732 297 | 15 732 297 |
@@ -5917,9 +5898,8 @@ Pour l’indicateur 4.3 Cet indicateur s’est dégradé en 2015. En effet, il m
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière | Prévision LFI 2014 | 61 640 841 | 321 053 330 |  | 1 300 000 |  | 383 994 171 | 385 494 171 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI 2014 | 61 640 841 | 321 053 330 |  | 1 300 000 |  | 383 994 171 | 385 494 171 |
 | + | Consommation 2014 | 59 516 235 | 309 005 196 |  | 1 200 218 |  |  | 369 721 649 |
-| + de la France dans le cadre national, international et européen |  |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI 2014 | 74 939 172 | 15 423 682 | 1 500 000 |  |  | 91 862 854 | 91 932 854 |
 | + | Consommation 2014 | 71 979 334 | 13 176 983 | 464 997 |  | 3 267 |  | 85 624 581 |
 | 03 – Elaboration de la législation fiscale | Prévision LFI 2014 | 15 732 297 |  |  |  |  | 15 732 297 | 15 732 297 |
@@ -6148,9 +6128,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de | Prévision LFI | 63 709 844 | 299 235 291 | 364 445 135 | 63 709 844 | 299 235 291 | 364 445 135 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | Prévision LFI | 63 709 844 | 299 235 291 | 364 445 135 | 63 709 844 | 299 235 291 | 364 445 135 |
 | + | Consommation | 63 126 234 | 292 362 963 | 355 489 197 | 63 126 234 | 291 761 652 | 354 887 886 |
-| + la France dans le cadre national, international et européen |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | Prévision LFI | 68 840 213 | 14 748 491 | 83 658 704 | 68 840 213 | 14 748 491 | 83 658 704 |
 | + | Consommation | 70 164 541 | 14 018 705 | 84 183 246 | 70 164 541 | 14 100 594 | 84 265 135 |
 | 03 – Elaboration de la législation fiscale | Prévision LFI | 15 782 153 | 0 | 15 782 153 | 15 782 153 | 0 | 15 782 153 |

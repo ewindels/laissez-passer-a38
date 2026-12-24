@@ -642,8 +642,8 @@ Le bénéfice des aides indirectes reste moins concentré sur la presse quotidie
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Relations financières avec l’AFP | Prévision LFI 2013 | 119 621 014 | 0 |  | 119 621 014 | 119 621 014 |
-| + | (libellé modifié) | Consommation 2013 | 119 621 003 |  |  | 119 621 003 |  |
+| 01 | Relations financières avec l’AFP (libellé modifié) | Prévision LFI 2013 | 119 621 014 | 0 |  | 119 621 014 | 119 621 014 |
+| + |  | Consommation 2013 | 119 621 003 |  |  | 119 621 003 |  |
 | 02 | Aides à la presse | Prévision LFI 2013 |  | 394 780 620 |  | 394 780 620 | 394 780 620 |
 | + |  | Consommation 2013 | 212 098 | 388 762 269 | 1 466 364 | 390 440 731 |  |
 | Total des AE prévues en LFI |  |  | 119 621 014 | 394 780 620 |  | 514 401 634 | 514 401 634 |
@@ -660,8 +660,8 @@ Le bénéfice des aides indirectes reste moins concentré sur la presse quotidie
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Relations financières avec l’AFP | Prévision LFI 2013 | 119 621 014 | 0 |  | 119 621 014 | 119 621 014 |
-| + | (libellé modifié) | Consommation 2013 | 119 621 003 |  |  | 119 621 003 |  |
+| 01 | Relations financières avec l’AFP (libellé modifié) | Prévision LFI 2013 | 119 621 014 | 0 |  | 119 621 014 | 119 621 014 |
+| + |  | Consommation 2013 | 119 621 003 |  |  | 119 621 003 |  |
 | 02 | Aides à la presse | Prévision LFI 2013 |  | 394 780 620 |  | 394 780 620 | 394 780 620 |
 | + |  | Consommation 2013 | 205 915 | 392 169 840 | 971 768 | 393 347 523 |  |
 | Total des CP prévus en LFI |  |  | 119 621 014 | 394 780 620 |  | 514 401 634 | 514 401 634 |
@@ -683,8 +683,8 @@ Le bénéfice des aides indirectes reste moins concentré sur la presse quotidie
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Relations financières avec l’AFP | Prévision LFI 2012 | 117 505 908 |  |  | 117 505 908 | 117 505 908 |
-| + | (libellé modifié) | Consommation 2012 | 117 902 768 |  |  |  | 117 902 768 |
+| 01 | Relations financières avec l’AFP (libellé modifié) | Prévision LFI 2012 | 117 505 908 |  |  | 117 505 908 | 117 505 908 |
+| + |  | Consommation 2012 | 117 902 768 |  |  |  | 117 902 768 |
 | 02 | Aides à la presse | Prévision LFI 2012 |  | 268 314 134 |  | 268 314 134 | 268 314 134 |
 | + |  | Consommation 2012 | 77 662 | 256 715 366 | 189 409 |  | 256 982 437 |
 | Total des AE prévues en LFI |  |  | 117 505 908 | 268 314 134 |  | 385 820 042 | 385 820 042 |
@@ -698,8 +698,8 @@ Le bénéfice des aides indirectes reste moins concentré sur la presse quotidie
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Relations financières avec l’AFP | Prévision LFI 2012 | 117 505 908 |  |  | 117 505 908 | 117 505 908 |
-| + | (libellé modifié) | Consommation 2012 | 117 902 769 |  |  |  | 117 902 769 |
+| 01 | Relations financières avec l’AFP (libellé modifié) | Prévision LFI 2012 | 117 505 908 |  |  | 117 505 908 | 117 505 908 |
+| + |  | Consommation 2012 | 117 902 769 |  |  |  | 117 902 769 |
 | 02 | Aides à la presse | Prévision LFI 2012 |  | 272 814 134 |  | 272 814 134 | 272 814 134 |
 | + |  | Consommation 2012 | 326 430 | 266 515 284 | 171 967 |  | 267 013 681 |
 | Total des CP prévus en LFI |  |  | 117 505 908 | 272 814 134 |  | 390 320 042 | 390 320 042 |
@@ -848,8 +848,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Relations financières avec l’AFP | Prévision LFI |  | 119 621 014 | 119 621 014 |  | 119 621 014 | 119 621 014 |
-| + | (libellé modifié) | Consommation |  | 119 621 003 | 119 621 003 |  | 119 621 003 | 119 621 003 |
+| 01 | Relations financières avec l’AFP (libellé modifié) | Prévision LFI |  | 119 621 014 | 119 621 014 |  | 119 621 014 | 119 621 014 |
+| + |  | Consommation |  | 119 621 003 | 119 621 003 |  | 119 621 003 | 119 621 003 |
 | 02 | Aides à la presse | Prévision LFI |  | 394 780 620 | 394 780 620 |  | 394 780 620 | 394 780 620 |
 | + |  | Consommation |  | 390 440 731 | 390 440 731 |  | 393 347 523 | 393 347 523 |
 | Total des crédits prévus en LFI |  |  |  | 514 401 634 | 514 401 634 |  | 514 401 634 | 514 401 634 |

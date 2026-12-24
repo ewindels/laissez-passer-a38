@@ -276,14 +276,12 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Péréquation des disparités de la | Prévision LFI 2013 | 200 000 000 | 200 000 000 |
-| + | taxe d’apprentissage | Consommation 2013 | 200 000 000 |  |
-| 02 | Compensation au titre des | Prévision LFI 2013 | 250 000 000 | 250 000 000 |
-| + | compétences transférées aux régions en matière d’apprentissage | Consommation 2013 | 250 000 000 |  |
-| + | (nouveau) |  |  |  |
+| 01 | Péréquation des disparités de la taxe d’apprentissage | Prévision LFI 2013 | 200 000 000 | 200 000 000 |
+| + |  | Consommation 2013 | 200 000 000 |  |
+| 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage (nouveau) | Prévision LFI 2013 | 250 000 000 | 250 000 000 |
+| + |  | Consommation 2013 | 250 000 000 |  |
 | Total des AE prévues en LFI |  |  | 450 000 000 | 450 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Total des AE ouvertes |  |  | 450 000 000 |  |
 | Total des AE consommées |  |  | 450 000 000 |  |
 <!-- /tableau -->
@@ -295,14 +293,12 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Péréquation des disparités de la | Prévision LFI 2013 | 200 000 000 | 200 000 000 |
-| + | taxe d’apprentissage | Consommation 2013 | 200 000 000 |  |
-| 02 | Compensation au titre des | Prévision LFI 2013 | 250 000 000 | 250 000 000 |
-| + | compétences transférées aux régions en matière d’apprentissage | Consommation 2013 | 250 000 000 |  |
-| + | (nouveau) |  |  |  |
+| 01 | Péréquation des disparités de la taxe d’apprentissage | Prévision LFI 2013 | 200 000 000 | 200 000 000 |
+| + |  | Consommation 2013 | 200 000 000 |  |
+| 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage (nouveau) | Prévision LFI 2013 | 250 000 000 | 250 000 000 |
+| + |  | Consommation 2013 | 250 000 000 |  |
 | Total des CP prévus en LFI |  |  | 450 000 000 | 450 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Total des CP ouverts |  |  | 450 000 000 |  |
 | Total des CP consommés |  |  | 450 000 000 |  |
 <!-- /tableau -->
@@ -391,10 +387,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Péréquation des disparités de la | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| + | taxe d’apprentissage | Consommation |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| 02 | Compensation au titre des | Prévision LFI |  | 250 000 000 | 250 000 000 |  | 250 000 000 | 250 000 000 |
-| + | compétences transférées aux régions en matière d’apprentissage (nouveau) | Consommation |  | 250 000 000 | 250 000 000 |  | 250 000 000 | 250 000 000 |
+| 01 | Péréquation des disparités de la taxe d’apprentissage | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + |  | Consommation |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage (nouveau) | Prévision LFI |  | 250 000 000 | 250 000 000 |  | 250 000 000 | 250 000 000 |
+| + |  | Consommation |  | 250 000 000 | 250 000 000 |  | 250 000 000 | 250 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 450 000 000 | 450 000 000 |  | 450 000 000 | 450 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  |  | 450 000 000 | 450 000 000 |  | 450 000 000 | 450 000 000 |
@@ -749,10 +745,10 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Contrats d’objectifs et de moyens | Prévision LFI 2013 | 353 000 000 | 353 000 000 |
-| + | pour le développement et la modernisation de l’apprentissage | Consommation 2013 | 353 597 056 |  |
-| 02 | Modernisation de l’apprentissage | Prévision LFI 2013 | 5 000 000 | 5 000 000 |
-| + | dans les CFA à recrutement national | Consommation 2013 | 980 153 |  |
+| 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | Prévision LFI 2013 | 353 000 000 | 353 000 000 |
+| + |  | Consommation 2013 | 353 597 056 |  |
+| 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | Prévision LFI 2013 | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2013 | 980 153 |  |
 | Total des AE prévues en LFI |  |  | 358 000 000 | 358 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+125 120 121 |  |
@@ -767,10 +763,10 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 01 | Contrats d’objectifs et de moyens | Prévision LFI 2013 | 353 000 000 | 353 000 000 |
-| + | pour le développement et la modernisation de l’apprentissage | Consommation 2013 | 353 597 056 |  |
-| 02 | Modernisation de l’apprentissage | Prévision LFI 2013 | 5 000 000 | 5 000 000 |
-| + | dans les CFA à recrutement national | Consommation 2013 | 2 050 153 |  |
+| 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | Prévision LFI 2013 | 353 000 000 | 353 000 000 |
+| + |  | Consommation 2013 | 353 597 056 |  |
+| 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | Prévision LFI 2013 | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2013 | 2 050 153 |  |
 | Total des CP prévus en LFI |  |  | 358 000 000 | 358 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+127 539 321 |  |
@@ -790,10 +786,10 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Contrats d’objectifs et de moyens | Prévision LFI 2012 | 355 000 000 | 355 000 000 |
-| + | pour le développement et la modernisation de l’apprentissage | Consommation 2012 | 345 311 179 | 345 311 179 |
-| 02 | Modernisation de l’apprentissage | Prévision LFI 2012 | 5 000 000 | 5 000 000 |
-| + | dans les CFA à recrutement national | Consommation 2012 | 2 885 700 | 2 885 700 |
+| 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | Prévision LFI 2012 | 355 000 000 | 355 000 000 |
+| + |  | Consommation 2012 | 345 311 179 | 345 311 179 |
+| 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | Prévision LFI 2012 | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2012 | 2 885 700 | 2 885 700 |
 | Total des AE prévues en LFI |  |  | 360 000 000 | 360 000 000 |
 | Total des AE consommées |  |  | 348 196 879 | 348 196 879 |
 <!-- /tableau -->
@@ -805,10 +801,10 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Contrats d’objectifs et de moyens | Prévision LFI 2012 | 355 000 000 | 355 000 000 |
-| + | pour le développement et la modernisation de l’apprentissage | Consommation 2012 | 351 811 179 | 351 811 179 |
-| 02 | Modernisation de l’apprentissage | Prévision LFI 2012 | 5 000 000 | 5 000 000 |
-| + | dans les CFA à recrutement national | Consommation 2012 | 1 466 500 | 1 466 500 |
+| 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | Prévision LFI 2012 | 355 000 000 | 355 000 000 |
+| + |  | Consommation 2012 | 351 811 179 | 351 811 179 |
+| 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | Prévision LFI 2012 | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2012 | 1 466 500 | 1 466 500 |
 | Total des CP prévus en LFI |  |  | 360 000 000 | 360 000 000 |
 | Total des CP consommés |  |  | 353 277 679 | 353 277 679 |
 <!-- /tableau -->
@@ -871,10 +867,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Contrats d’objectifs et de | Prévision LFI |  | 353 000 000 | 353 000 000 |  | 353 000 000 | 353 000 000 |
-| + | moyens pour le développement et la modernisation de l’apprentissage | Consommation |  | 353 597 056 | 353 597 056 |  | 353 597 056 | 353 597 056 |
-| 02 | Modernisation de | Prévision LFI |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-| + | l’apprentissage dans les CFA à recrutement national | Consommation |  | 980 153 | 980 153 |  | 2 050 153 | 2 050 153 |
+| 01 | Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage | Prévision LFI |  | 353 000 000 | 353 000 000 |  | 353 000 000 | 353 000 000 |
+| + |  | Consommation |  | 353 597 056 | 353 597 056 |  | 353 597 056 | 353 597 056 |
+| 02 | Modernisation de l’apprentissage dans les CFA à recrutement national | Prévision LFI |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + |  | Consommation |  | 980 153 | 980 153 |  | 2 050 153 | 2 050 153 |
 | Total des crédits prévus en LFI |  |  |  | 358 000 000 | 358 000 000 |  | 358 000 000 | 358 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+125 120 121 | \+125 120 121 | 0 | \+127 539 321 | \+127 539 321 |
 | Total des crédits ouverts |  |  | 0 | 483 120 121 | 483 120 121 | 0 | 485 539 321 | 485 539 321 |
@@ -1199,10 +1195,10 @@ Cet indicateur permet de mesurer la part des entreprises de plus de 250 salarié
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide de l’État aux entreprises ayant | Prévision LFI 2012 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + | un stock d’alternants dépassant le quota de 4 % | Consommation 2012 |  | 3 343 000 |  | 3 343 000 |
-| 02 | Actions nationales de | Prévision LFI 2012 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-| + | communication et de promotion de l’apprentissage | Consommation 2012 | 1 016 446 | 5 432 000 |  | 6 448 446 |
+| 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % | Prévision LFI 2012 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2012 |  | 3 343 000 |  | 3 343 000 |
+| 02 | Actions nationales de communication et de promotion de l’apprentissage | Prévision LFI 2012 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2012 | 1 016 446 | 5 432 000 |  | 6 448 446 |
 | Total des AE prévues en LFI |  |  | 5 000 000 | 10 000 000 | 15 000 000 | 15 000 000 |
 | Total des AE consommées |  |  | 1 016 446 | 8 775 000 |  | 9 791 446 |
 <!-- /tableau -->
@@ -1214,10 +1210,10 @@ Cet indicateur permet de mesurer la part des entreprises de plus de 250 salarié
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Aide de l’État aux entreprises ayant | Prévision LFI 2012 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + | un stock d’alternants dépassant le quota de 4 % | Consommation 2012 |  | 3 343 000 |  | 3 343 000 |
-| 02 | Actions nationales de | Prévision LFI 2012 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-| + | communication et de promotion de l’apprentissage | Consommation 2012 | 1 137 622 | 2 340 000 |  | 3 477 622 |
+| 01 | Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 % | Prévision LFI 2012 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  | Consommation 2012 |  | 3 343 000 |  | 3 343 000 |
+| 02 | Actions nationales de communication et de promotion de l’apprentissage | Prévision LFI 2012 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2012 | 1 137 622 | 2 340 000 |  | 3 477 622 |
 | Total des CP prévus en LFI |  |  | 5 000 000 | 10 000 000 | 15 000 000 | 15 000 000 |
 | Total des CP consommés |  |  | 1 137 622 | 5 683 000 |  | 6 820 622 |
 <!-- /tableau -->

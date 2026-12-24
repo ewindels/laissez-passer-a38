@@ -210,12 +210,12 @@ La mission « Avances aux collectivités territoriales » retrace :
 | + | 2025 |  | 6 000 000 | 6 000 000 |  |
 | Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 122 764 344 612 122 764 344 612 122 764 344 612 | 124 824 461 557 124 824 461 557 124 824 461 557 | 124 824 461 557 124 824 461 557 124 824 461 557 | -2 060 116 945 -2 060 116 945 -2 060 116 945 |
 | 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  |  | 124 824 461 557 124 824 461 557 124 824 461 557 124 824 461 557 124 824 461 557 124 824 461 557 |  |  |
-| Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de | 2023 |  | 0 | 0 |  |
+| Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 | 2023 |  | 0 | 0 |  |
 | + | 2024 |  | 0 | 0 |  |
-| + l’épidémie de covid-19 | 2025 |  | 0 | 0 |  |
-| 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de | 2023 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 | 2023 |  | 0 | 0 |  |
 | + | 2024 |  | 0 | 0 |  |
-| + l'épidémie de covid-19 | 2025 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
 | Total | 2023 | 122 764 344 612 | 124 830 461 557 | 124 830 461 557 | -2 066 116 945 |
 | + | 2024 | 122 764 344 612 | 124 830 461 557 | 124 830 461 557 | -2 066 116 945 |
 | + | 2025 | 122 764 344 612 | 124 830 461 557 | 124 830 461 557 | -2 066 116 945 |
@@ -273,21 +273,16 @@ Depuis 2021, la nomenclature des recettes du programme 833 est modifiée. Elle s
 | + | PLF 2023 | 6 000 000 |  |  | 6 000 000 |  |  |
 | 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | LFI 2022 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | PLF 2023 | 6 000 000 |  |  | 6 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2022 | 114 871 485 112 |  |  | 114 871 485 112 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2022 | 114 871 485 112 |  |  | 114 871 485 112 |  |  |
 | + | PLF 2023 | 124 824 461 557 | \+8,66 % |  | 124 824 461 557 | \+8,66 % |  |
-| + communes, établissements et divers organismes |  |  |  |  |  |  |  |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2022 | 107 902 773 016 |  |  | 107 902 773 016 |  |  |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2022 | 107 902 773 016 |  |  | 107 902 773 016 |  |  |
 | + | PLF 2023 | 118 206 667 516 | \+9,55 % |  | 118 206 667 516 | \+9,55 % |  |
-| + communes, établissements et divers organismes |  |  |  |  |  |  |  |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les | LFI 2022 | 5 404 000 000 |  |  | 5 404 000 000 |  |  |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | LFI 2022 | 5 404 000 000 |  |  | 5 404 000 000 |  |  |
 | + | PLF 2023 | 5 102 000 000 | -5,59 % |  | 5 102 000 000 | -5,59 % |  |
-| + produits énergétiques |  |  |  |  |  |  |  |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés | LFI 2022 | 974 423 770 |  |  | 974 423 770 |  |  |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2022 | 974 423 770 |  |  | 974 423 770 |  |  |
 | + | PLF 2023 | 994 928 428 | \+2,10 % |  | 994 928 428 | \+2,10 % |  |
-| + bâties |  |  |  |  |  |  |  |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises | LFI 2022 | 590 288 326 |  |  | 590 288 326 |  |  |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) | LFI 2022 | 590 288 326 |  |  | 590 288 326 |  |  |
 | + | PLF 2023 | 520 865 613 | -11,76 % |  | 520 865 613 | -11,76 % |  |
-| + (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 114 877 485 112 |  |  | 114 877 485 112 |  |  |
 | + | PLF 2023 | 124 830 461 557 | \+8,66 % |  | 124 830 461 557 | \+8,66 % |  |
 <!-- /tableau -->
@@ -308,9 +303,9 @@ Depuis 2021, la nomenclature des recettes du programme 833 est modifiée. Elle s
 | + | PLF 2023 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | Prévision indicative 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | Prévision indicative 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2022 | 114 871 485 112 |  |  | 114 871 485 112 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2022 | 114 871 485 112 |  |  | 114 871 485 112 |  |  |
 | + | PLF 2023 | 124 824 461 557 | \+8,66 % |  | 124 824 461 557 | \+8,66 % |  |
-| + communes, établissements et divers organismes | Prévision indicative 2024 | 124 824 461 557 |  |  | 124 824 461 557 |  |  |
+| + | Prévision indicative 2024 | 124 824 461 557 |  |  | 124 824 461 557 |  |  |
 | + | Prévision indicative 2025 | 124 824 461 557 |  |  | 124 824 461 557 |  |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 114 871 485 112 |  |  | 114 871 485 112 |  |  |
 | + | PLF 2023 | 124 824 461 557 | \+8,66 % |  | 124 824 461 557 | \+8,66 % |  |
@@ -754,9 +749,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 5 102 000 000 | 0 |
 | 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2022 | 974 423 770 | 0 |
 | + | PLF 2023 | 994 928 428 | 0 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | LFI 2022 | 590 288 326 | 0 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) | LFI 2022 | 590 288 326 | 0 |
 | + | PLF 2023 | 520 865 613 | 0 |
-| + consommation sur les produits énergétiques (TICPE) |  |  |  |
 | Totaux | LFI 2022 | 114 871 485 112 | 0 |
 | + | PLF 2023 | 124 824 461 557 | 0 |
 <!-- /tableau -->
@@ -774,9 +768,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 5 102 000 000 | 0 |
 | 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2022 | 974 423 770 | 0 |
 | + | PLF 2023 | 994 928 428 | 0 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | LFI 2022 | 590 288 326 | 0 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) | LFI 2022 | 590 288 326 | 0 |
 | + | PLF 2023 | 520 865 613 | 0 |
-| + consommation sur les produits énergétiques (TICPE) |  |  |  |
 | Totaux | LFI 2022 | 114 871 485 112 | 0 |
 | + | PLF 2023 | 124 824 461 557 | 0 |
 <!-- /tableau -->

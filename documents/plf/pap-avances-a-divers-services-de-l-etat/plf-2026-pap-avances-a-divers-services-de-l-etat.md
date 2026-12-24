@@ -277,27 +277,27 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p011-t239 pages=11 lignes=2026|2027|2028 -->
 | Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la | 2026 |  | 9 000 000 000 | 9 000 000 000 |  |
+| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | 2026 |  | 9 000 000 000 | 9 000 000 000 |  |
 | + | 2027 |  | 9 000 000 000 | 9 000 000 000 |  |
-| + politique agricole commune | 2028 |  | 9 000 000 000 | 9 000 000 000 |  |
+| + | 2028 |  | 9 000 000 000 | 9 000 000 000 |  |
 | 823 - Avances à des organismes distincts de l'État et gérant des services publics | 2026 |  | 210 000 000 | 210 000 000 |  |
 | + | 2027 |  | 210 000 000 | 210 000 000 |  |
 | + | 2028 |  | 210 000 000 | 210 000 000 |  |
 | 824 - Prêts et avances à des services de l'État | 2026 |  | 30 000 000 | 30 000 000 |  |
 | + | 2027 |  | 50 000 000 | 50 000 000 |  |
 | + | 2028 |  | 50 000 000 | 50 000 000 |  |
-| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | 2026 |  | 15 000 000 | 15 000 000 |  |
+| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | 2026 |  | 15 000 000 | 15 000 000 |  |
 | + | 2027 |  | 15 000 000 | 15 000 000 |  |
-| + infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | 2028 |  | 15 000 000 | 15 000 000 |  |
+| + | 2028 |  | 15 000 000 | 15 000 000 |  |
 | 826 - Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
 | + | 2028 |  | 0 | 0 |  |
 | 827 - Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
 | + | 2028 |  | 0 | 0 |  |
-| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la | 2026 |  | 0 | 0 |  |
+| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 | 2026 |  | 0 | 0 |  |
 | + | 2027 |  | 0 | 0 |  |
-| + covid-19 | 2028 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
 | 830 - Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 2026 |  | 40 000 000 | 40 000 000 |  |
 | + | 2027 |  | 40 000 000 | 40 000 000 |  |
 | + | 2028 |  | 10 000 000 | 10 000 000 |  |
@@ -461,24 +461,20 @@ Le montant total de remboursement par FranceAgriMer attendu en 2028 s’élève 
 <!-- tableau id=p016-t292 pages=16 lignes="LFI 2025|PLF 2026" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | LFI 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | PLF 2026 | 9 000 000 000 | -10,00 % |  | 9 000 000 000 | -10,00 % |  |
-| + communautaires de la politique agricole commune |  |  |  |  |  |  |  |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole | LFI 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | PLF 2026 | 9 000 000 000 | -10,00 % |  | 9 000 000 000 | -10,00 % |  |
-| + commune |  |  |  |  |  |  |  |
 | 823 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2025 | 260 000 000 |  |  | 260 000 000 |  |  |
 | + | PLF 2026 | 210 000 000 | -19,23 % |  | 210 000 000 | -19,23 % |  |
 | 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2025 | 260 000 000 |  |  | 260 000 000 |  |  |
 | + | PLF 2026 | 210 000 000 | -19,23 % |  | 210 000 000 | -19,23 % |  |
 | 824 – Prêts et avances à des services de l'État | LFI 2025 | 73 164 171 |  |  | 73 164 171 |  |  |
 | + | PLF 2026 | 30 000 000 | -59,00 % |  | 30 000 000 | -59,00 % |  |
-| 01 – Prêts et avances au budget annexe « | LFI 2025 | 73 164 171 |  |  | 73 164 171 |  |  |
-| + Contrôle et exploitation aériens » | PLF 2026 | 30 000 000 | -59,00 % |  | 30 000 000 | -59,00 % |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | LFI 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | LFI 2025 | 73 164 171 |  |  | 73 164 171 |  |  |
+| + | PLF 2026 | 30 000 000 | -59,00 % |  | 30 000 000 | -59,00 % |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | LFI 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | PLF 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
-| + iatrogènes et des infections nosocomiales |  |  |  |  |  |  |  |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |  |  |
 | 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | PLF 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
 | 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | LFI 2025 | 70 000 000 |  |  | 70 000 000 |  |  |
@@ -497,9 +493,9 @@ Le montant total de remboursement par FranceAgriMer attendu en 2028 s’élève 
 <!-- tableau id=p017-t169 pages=17 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | LFI 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | PLF 2026 | 9 000 000 000 | -10,00 % |  | 9 000 000 000 | -10,00 % |  |
-| + communautaires de la politique agricole commune | Prévision indicative 2027 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
+| + | Prévision indicative 2027 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
 | + | Prévision indicative 2028 | 9 000 000 000 |  |  | 9 000 000 000 |  |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | PLF 2026 | 9 000 000 000 | -10,00 % |  | 9 000 000 000 | -10,00 % |  |
@@ -521,10 +517,10 @@ Le montant total de remboursement par FranceAgriMer attendu en 2028 s’élève 
 | + | PLF 2026 | 30 000 000 | -59,00 % |  | 30 000 000 | -59,00 % |  |
 | + | Prévision indicative 2027 | 50 000 000 | \+66,67 % |  | 50 000 000 | \+66,67 % |  |
 | + | Prévision indicative 2028 | 50 000 000 |  |  | 50 000 000 |  |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | LFI 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | LFI 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | PLF 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
-| + iatrogènes et des infections nosocomiales | Prévision indicative 2027 | 15 000 000 |  |  | 15 000 000 |  |  |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision indicative 2028 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2027 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2028 | 15 000 000 |  |  | 15 000 000 |  |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | PLF 2026 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | Prévision indicative 2027 | 15 000 000 |  |  | 15 000 000 |  |  |

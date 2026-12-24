@@ -377,10 +377,10 @@ Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 02 – Avances aux agents de l'État pour | Prévision LFI 2013 | 30 000 | 30 000 |
-| + l'amélioration de l'habitat | Consommation 2013 | 12 487 | 12 487 |
-| 04 – Avances aux agents de l'État à | Prévision LFI 2013 | 300 000 | 300 000 |
-| + l'étranger pour la prise en location d'un logement | Consommation 2013 | 312 808 | 312 808 |
+| 02 – Avances aux agents de l'État pour l'amélioration de l'habitat | Prévision LFI 2013 | 30 000 | 30 000 |
+| + | Consommation 2013 | 12 487 | 12 487 |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2013 | 300 000 | 300 000 |
+| + | Consommation 2013 | 312 808 | 312 808 |
 | Total des AE prévues en LFI |  | 330 000 | 330 000 |
 | Total des AE consommées |  | 325 295 | 325 295 |
 <!-- /tableau -->
@@ -392,10 +392,10 @@ Pour l’année 2014, le délai de traitement s’élève à 1,47 jours contre 2
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 02 – Avances aux agents de l'État pour | Prévision LFI 2013 | 30 000 | 30 000 |
-| + l'amélioration de l'habitat | Consommation 2013 | 16 329 | 16 329 |
-| 04 – Avances aux agents de l'État à | Prévision LFI 2013 | 300 000 | 300 000 |
-| + l'étranger pour la prise en location d'un logement | Consommation 2013 | 312 808 | 312 808 |
+| 02 – Avances aux agents de l'État pour l'amélioration de l'habitat | Prévision LFI 2013 | 30 000 | 30 000 |
+| + | Consommation 2013 | 16 329 | 16 329 |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | Prévision LFI 2013 | 300 000 | 300 000 |
+| + | Consommation 2013 | 312 808 | 312 808 |
 | Total des CP prévus en LFI |  | 330 000 | 330 000 |
 | Total des CP consommés |  | 329 137 | 329 137 |
 <!-- /tableau -->
@@ -1438,12 +1438,10 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 | + | Consommation 2014 | 300 000 000 |  |
 | 04 – Prêts aux usages et technologies du numérique(nouveau) | Prévision LFI 2014 | 50 000 000 | 50 000 000 |
 | + | Consommation 2014 | 50 000 000 |  |
-| 05 – Prêts aux projets territoriaux intégrés pour la transition | Prévision LFI 2014 | 40 000 000 | 40 000 000 |
+| 05 – Prêts aux projets territoriaux intégrés pour la transition énergétique(nouveau) | Prévision LFI 2014 | 40 000 000 | 40 000 000 |
 | + | Consommation 2014 | 40 000 000 |  |
-| + énergétique(nouveau) |  |  |  |
 | Total des AE prévues en LFI |  | 1 000 000 000 | 1 000 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des AE ouvertes |  | 1 000 000 000 |  |
 | Total des AE consommées |  | 1 000 000 000 |  |
 <!-- /tableau -->
@@ -1463,12 +1461,10 @@ L’évaluation des projets adossés au programme s’inscrit dans le long terme
 | + | Consommation 2014 | 300 000 000 |  |
 | 04 – Prêts aux usages et technologies du numérique(nouveau) | Prévision LFI 2014 | 50 000 000 | 50 000 000 |
 | + | Consommation 2014 | 50 000 000 |  |
-| 05 – Prêts aux projets territoriaux intégrés pour la transition | Prévision LFI 2014 | 40 000 000 | 40 000 000 |
+| 05 – Prêts aux projets territoriaux intégrés pour la transition énergétique(nouveau) | Prévision LFI 2014 | 40 000 000 | 40 000 000 |
 | + | Consommation 2014 | 40 000 000 |  |
-| + énergétique(nouveau) |  |  |  |
 | Total des CP prévus en LFI |  | 1 000 000 000 | 1 000 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des CP ouverts |  | 1 000 000 000 |  |
 | Total des CP consommés |  | 1 000 000 000 |  |
 <!-- /tableau -->
@@ -1515,9 +1511,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | + | Consommation |  | 300 000 000 | 300 000 000 |  | 300 000 000 | 300 000 000 |
 | 04 – Prêts aux usages et technologies du numérique(nouveau) | Prévision LFI |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
 | + | Consommation |  | 50 000 000 | 50 000 000 |  | 50 000 000 | 50 000 000 |
-| 05 – Prêts aux projets territoriaux intégrés pour la transition | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
+| 05 – Prêts aux projets territoriaux intégrés pour la transition énergétique(nouveau) | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
 | + | Consommation |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
-| + énergétique(nouveau) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |

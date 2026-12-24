@@ -916,9 +916,8 @@ Cet objectif procédait de la volonté de mettre en œuvre un plan d’action vi
 | + |  | Consommation |  | 52 633 694 | 52 633 694 |  | 52 602 983 | 52 602 983 |
 | 02 | Actions en faveur des plus vulnérables | Prévision LFI |  | 1 006 504 500 | 1 006 504 500 |  | 1 006 504 500 | 1 006 504 500 |
 | + |  | Consommation |  | 1 166 817 168 | 1 166 817 168 |  | 1 166 703 156 | 1 166 703 156 |
-| 03 | Conduite et animation de la politique de lutte contre | Prévision LFI |  | 25 218 750 | 25 218 750 |  | 25 218 750 | 25 218 750 |
+| 03 | Conduite et animation de la politique de lutte contre l’exclusion | Prévision LFI |  | 25 218 750 | 25 218 750 |  | 25 218 750 | 25 218 750 |
 | + |  | Consommation |  | 26 791 491 | 26 791 491 |  | 26 424 856 | 26 424 856 |
-| + | l’exclusion |  |  |  |  |  |  |  |
 | 04 | Rapatriés | Prévision LFI |  | 20 000 000 | 20 000 000 |  | 20 000 000 | 20 000 000 |
 | + |  | Consommation |  | 38 588 482 | 38 588 482 |  | 39 420 978 | 39 420 978 |
 | Total des crédits prévus en LFI |  |  |  | 1 101 738 750 | 1 101 738 750 |  | 1 101 738 750 | 1 101 738 750 |
@@ -1622,9 +1621,8 @@ L’accent est mis par le réseau des ADIL sur l’information en direction des 
 | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2010 | 5 361 009 000 | 5 361 009 000 |
 | + |  | Consommation 2010 | 5 552 700 000 |  |
-| 02 | Information relative au logement et accompagnement des publics en | Prévision LFI 2010 | 8 785 300 | 8 785 300 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté (libellé modifié) | Prévision LFI 2010 | 8 785 300 | 8 785 300 |
 | + |  | Consommation 2010 | 8 832 780 |  |
-| + | difficulté (libellé modifié) |  |  |  |
 | Total des AE prévues en LFI |  |  | 5 369 794 300 | 5 369 794 300 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+191 749 329 |  |
@@ -1641,9 +1639,8 @@ L’accent est mis par le réseau des ADIL sur l’information en direction des 
 | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2010 | 5 361 009 000 | 5 361 009 000 |
 | + |  | Consommation 2010 | 5 552 700 000 |  |
-| 02 | Information relative au logement et accompagnement des publics en | Prévision LFI 2010 | 8 785 300 | 8 785 300 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté (libellé modifié) | Prévision LFI 2010 | 8 785 300 | 8 785 300 |
 | + |  | Consommation 2010 | 8 277 826 |  |
-| + | difficulté (libellé modifié) |  |  |  |
 | Total des CP prévus en LFI |  |  | 5 369 794 300 | 5 369 794 300 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+191 749 329 |  |
@@ -1665,9 +1662,8 @@ L’accent est mis par le réseau des ADIL sur l’information en direction des 
 | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2009 | 4 937 010 000 | 4 937 010 000 |
 | + |  | Consommation 2009 | 5 495 704 450 | 5 495 704 450 |
-| 02 | Information relative au logement et accompagnement des publics en | Prévision LFI 2009 | 8 362 500 | 8 362 500 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté (libellé modifié) | Prévision LFI 2009 | 8 362 500 | 8 362 500 |
 | + |  | Consommation 2009 | 8 356 174 | 8 356 174 |
-| + | difficulté (libellé modifié) |  |  |  |
 | Total des AE prévues en LFI |  |  | 4 945 372 500 | 4 945 372 500 |
 | Total des AE consommées |  |  | 5 504 060 624 | 5 504 060 624 |
 <!-- /tableau -->
@@ -1681,9 +1677,8 @@ L’accent est mis par le réseau des ADIL sur l’information en direction des 
 | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI 2009 | 4 937 010 000 | 4 937 010 000 |
 | + |  | Consommation 2009 | 5 495 704 450 | 5 495 704 450 |
-| 02 | Information relative au logement et accompagnement des publics en | Prévision LFI 2009 | 8 362 500 | 8 362 500 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté (libellé modifié) | Prévision LFI 2009 | 8 362 500 | 8 362 500 |
 | + |  | Consommation 2009 | 8 356 174 | 8 356 174 |
-| + | difficulté (libellé modifié) |  |  |  |
 | Total des CP prévus en LFI |  |  | 4 945 372 500 | 4 945 372 500 |
 | Total des CP consommés |  |  | 5 504 060 624 | 5 504 060 624 |
 <!-- /tableau -->
@@ -1959,9 +1954,8 @@ L’appréciation sur la qualité des consultations est excellente, la compéten
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides personnelles | Prévision LFI |  | 5 361 009 000 | 5 361 009 000 |  | 5 361 009 000 | 5 361 009 000 |
 | + |  | Consommation |  | 5 552 700 000 | 5 552 700 000 |  | 5 552 700 000 | 5 552 700 000 |
-| 02 | Information relative au logement et accompagnement des publics | Prévision LFI |  | 8 785 300 | 8 785 300 |  | 8 785 300 | 8 785 300 |
+| 02 | Information relative au logement et accompagnement des publics en difficulté (libellé modifié) | Prévision LFI |  | 8 785 300 | 8 785 300 |  | 8 785 300 | 8 785 300 |
 | + |  | Consommation |  | 8 832 780 | 8 832 780 |  | 8 277 826 | 8 277 826 |
-| + | en difficulté (libellé modifié) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  |  | 5 369 794 300 | 5 369 794 300 |  | 5 369 794 300 | 5 369 794 300 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+191 749 329 | \+191 749 329 | 0 | \+191 749 329 | \+191 749 329 |
 | Total des crédits ouverts |  |  | 0 | 5 561 543 629 | 5 561 543 629 | 0 | 5 561 543 629 | 5 561 543 629 |
@@ -2321,9 +2315,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2010 | 5 600 810 |  | 20 082 357 | 25 683 167 |  |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2010 |  |  | 0 | 0 | 0 |
 | + |  | Consommation 2010 | 1 752 408 |  | -1 146 119 | 606 289 |  |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2010 | 700 000 |  | 7 000 000 | 7 700 000 | 7 700 000 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2010 | 700 000 |  | 7 000 000 | 7 700 000 | 7 700 000 |
 | + |  | Consommation 2010 | 11 069 550 |  | 2 181 476 | 13 251 026 |  |
-| + | construction |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2010 | 12 910 000 |  |  | 12 910 000 | 13 040 000 |
 | + |  | Consommation 2010 | 17 249 604 | 54 875 | 2 139 145 | 19 443 624 |  |
 | Total des AE prévues en LFI |  |  | 22 525 300 |  | 488 290 953 | 510 816 253 | 510 946 253 |
@@ -2346,9 +2339,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2010 | 5 600 810 |  | 17 823 944 | 23 424 754 |  |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2010 |  |  | 0 | 0 | 0 |
 | + |  | Consommation 2010 | 1 593 390 |  | 4 535 706 | 6 129 096 |  |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2010 | 700 000 |  | 7 000 000 | 7 700 000 | 7 700 000 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2010 | 700 000 |  | 7 000 000 | 7 700 000 | 7 700 000 |
 | + |  | Consommation 2010 | 11 051 997 |  | 3 095 120 | 14 147 117 |  |
-| + | construction |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2010 | 12 910 000 |  |  | 12 910 000 | 13 040 000 |
 | + |  | Consommation 2010 | 13 816 179 | 75 348 | 4 509 765 | 18 401 292 |  |
 | Total des CP prévus en LFI |  |  | 22 525 300 |  | 607 109 720 | 629 635 020 | 629 765 020 |
@@ -2376,9 +2368,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 | 4 356 094 |  | 8 431 270 |  | 12 787 364 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2009 |  |  | 0 | 0 | 0 |
 | + |  | Consommation 2009 | 1 945 888 |  | 1 799 698 |  | 3 745 586 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2009 | 700 000 |  | 8 031 459 | 8 731 459 | 8 731 459 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2009 | 700 000 |  | 8 031 459 | 8 731 459 | 8 731 459 |
 | + |  | Consommation 2009 | 8 935 098 |  | 175 093 |  | 9 110 191 |
-| + | construction |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2009 | 12 147 179 |  |  | 12 147 179 | 12 277 179 |
 | + |  | Consommation 2009 | 12 192 866 | -28 959 | 2 602 021 |  | 14 765 928 |
 | Total des AE prévues en LFI |  |  | 23 474 719 |  | 584 108 702 | 607 583 421 | 607 713 421 |
@@ -2398,9 +2389,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 | 4 307 094 |  | 4 201 173 |  | 8 508 267 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI 2009 |  |  | 0 | 0 | 0 |
 | + |  | Consommation 2009 | 1 165 397 |  | 9 408 251 |  | 10 573 648 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de la | Prévision LFI 2009 | 700 000 |  | 8 032 061 | 8 732 061 | 8 732 061 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI 2009 | 700 000 |  | 8 032 061 | 8 732 061 | 8 732 061 |
 | + |  | Consommation 2009 | 4 773 879 |  | 4 679 793 |  | 9 453 672 |
-| + | construction |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI 2009 | 12 148 101 |  |  | 12 148 101 | 12 278 101 |
 | + |  | Consommation 2009 | 9 456 378 | 2 105 | 3 936 446 |  | 13 394 929 |
 | Total des CP prévus en LFI |  |  | 23 476 448 |  | 590 986 973 | 614 463 421 | 614 593 421 |
@@ -3173,9 +3163,8 @@ La consommation énergétique globale des logements, corrigée des variations cl
 | + |  | Consommation |  | 25 683 167 | 25 683 167 |  | 23 424 754 | 23 424 754 |
 | 03 | Lutte contre l’habitat indigne | Prévision LFI |  | 0 | 0 |  | 0 | 0 |
 | + |  | Consommation |  | 606 289 | 606 289 |  | 6 129 096 | 6 129 096 |
-| 04 | Réglementation de l’habitat, politique technique et qualité de | Prévision LFI |  | 7 700 000 | 7 700 000 |  | 7 700 000 | 7 700 000 |
+| 04 | Réglementation de l’habitat, politique technique et qualité de la construction | Prévision LFI |  | 7 700 000 | 7 700 000 |  | 7 700 000 | 7 700 000 |
 | + |  | Consommation |  | 13 251 026 | 13 251 026 |  | 14 147 117 | 14 147 117 |
-| + | la construction |  |  |  |  |  |  |  |
 | 05 | Soutien | Prévision LFI |  | 12 910 000 | 13 040 000 |  | 12 910 000 | 13 040 000 |
 | + |  | Consommation |  | 19 443 624 | 19 443 624 |  | 18 401 292 | 18 401 292 |
 | Total des crédits prévus en LFI |  |  |  | 510 816 253 | 510 946 253 |  | 629 635 020 | 629 765 020 |
@@ -5036,14 +5025,14 @@ Le conseil d’administration de l’agence nationale pour la rénovation urbain
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention et développement | Prévision LFI |  | 330 278 419 | 330 278 419 |  | 335 778 419 | 335 778 419 |
-| + | social | Consommation |  | 318 382 466 | 318 382 466 |  | 325 346 412 | 325 346 412 |
-| 02 | Revitalisation économique et | Prévision LFI |  | 310 578 582 | 310 578 582 |  | 310 578 582 | 310 578 582 |
-| + | emploi | Consommation |  | 249 973 818 | 249 973 818 |  | 250 625 974 | 250 625 974 |
-| 03 | Stratégie, ressources et | Prévision LFI |  | 42 935 878 | 42 935 878 |  | 42 935 878 | 42 935 878 |
-| + | évaluation | Consommation |  | 39 863 906 | 39 863 906 |  | 39 468 865 | 39 468 865 |
-| 04 | Rénovation urbaine et | Prévision LFI |  | 32 847 518 | 32 847 518 |  | 15 556 016 | 15 556 016 |
-| + | amélioration du cadre de vie | Consommation |  | 32 876 208 | 32 876 208 |  | 16 695 092 | 16 695 092 |
+| 01 | Prévention et développement social | Prévision LFI |  | 330 278 419 | 330 278 419 |  | 335 778 419 | 335 778 419 |
+| + |  | Consommation |  | 318 382 466 | 318 382 466 |  | 325 346 412 | 325 346 412 |
+| 02 | Revitalisation économique et emploi | Prévision LFI |  | 310 578 582 | 310 578 582 |  | 310 578 582 | 310 578 582 |
+| + |  | Consommation |  | 249 973 818 | 249 973 818 |  | 250 625 974 | 250 625 974 |
+| 03 | Stratégie, ressources et évaluation | Prévision LFI |  | 42 935 878 | 42 935 878 |  | 42 935 878 | 42 935 878 |
+| + |  | Consommation |  | 39 863 906 | 39 863 906 |  | 39 468 865 | 39 468 865 |
+| 04 | Rénovation urbaine et amélioration du cadre de vie | Prévision LFI |  | 32 847 518 | 32 847 518 |  | 15 556 016 | 15 556 016 |
+| + |  | Consommation |  | 32 876 208 | 32 876 208 |  | 16 695 092 | 16 695 092 |
 | Total des crédits prévus en LFI |  |  |  | 716 640 397 | 716 640 397 |  | 704 848 895 | 704 848 895 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -73 165 016 | -73 165 016 | 0 | -64 352 366 | -64 352 366 |
 | Total des crédits ouverts |  |  | 0 | 643 475 381 | 643 475 381 | 0 | 640 496 529 | 640 496 529 |

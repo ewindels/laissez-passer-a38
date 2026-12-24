@@ -267,10 +267,10 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail | Prévision LFI 2008 |  |  |  | 856 727 353 | 856 727 353 | 856 727 353 |
-| + | (libellé modifié) | Consommation 2008 |  |  |  | 1 074 009 000 | 1 074 009 000 |  |
-| 02 | Aide à l’insertion et à la | Prévision LFI 2008 | 83 572 000 | 27 375 540 | 4 940 758 | 18 210 888 | 134 099 186 | 143 549 186 |
-| + | qualification professionnelle (libellé modifié) | Consommation 2008 | 83 553 070 | 35 860 399 | 5 973 332 | 23 509 283 | 148 896 084 |  |
+| 01 | Abaissement du coût du travail (libellé modifié) | Prévision LFI 2008 |  |  |  | 856 727 353 | 856 727 353 | 856 727 353 |
+| + |  | Consommation 2008 |  |  |  | 1 074 009 000 | 1 074 009 000 |  |
+| 02 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | Prévision LFI 2008 | 83 572 000 | 27 375 540 | 4 940 758 | 18 210 888 | 134 099 186 | 143 549 186 |
+| + |  | Consommation 2008 | 83 553 070 | 35 860 399 | 5 973 332 | 23 509 283 | 148 896 084 |  |
 | Total des AE prévues en LFI |  |  | 83 572 000 | 27 375 540 | 4 940 758 | 874 938 241 | 990 826 539 | 1 000 276 539 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+6 579 632 |  |  | \+6 579 632 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+231 169 139 |  |  | \+231 169 139 |  |
@@ -285,10 +285,10 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail | Prévision LFI 2008 |  |  |  | 856 804 638 | 856 804 638 | 856 804 638 |
-| + | (libellé modifié) | Consommation 2008 |  |  |  | 1 074 031 668 | 1 074 031 668 |  |
-| 02 | Aide à l’insertion et à la | Prévision LFI 2008 | 83 572 000 | 27 378 009 | 7 905 927 | 22 125 965 | 140 981 901 | 150 431 901 |
-| + | qualification professionnelle (libellé modifié) | Consommation 2008 | 83 553 070 | 37 572 510 | 5 798 172 | 33 532 835 | 160 456 587 |  |
+| 01 | Abaissement du coût du travail (libellé modifié) | Prévision LFI 2008 |  |  |  | 856 804 638 | 856 804 638 | 856 804 638 |
+| + |  | Consommation 2008 |  |  |  | 1 074 031 668 | 1 074 031 668 |  |
+| 02 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | Prévision LFI 2008 | 83 572 000 | 27 378 009 | 7 905 927 | 22 125 965 | 140 981 901 | 150 431 901 |
+| + |  | Consommation 2008 | 83 553 070 | 37 572 510 | 5 798 172 | 33 532 835 | 160 456 587 |  |
 | Total des CP prévus en LFI |  |  | 83 572 000 | 27 378 009 | 7 905 927 | 878 930 603 | 997 786 539 | 1 007 236 539 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+6 579 632 |  |  | \+6 579 632 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+232 274 839 |  |  | \+232 274 839 |  |
@@ -308,10 +308,10 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail | Prévision LFI 2007 |  |  |  | 841 208 518 | 841 208 518 | 841 208 518 |
-| + | (libellé modifié) | Consommation 2007 |  | 121 690 |  | 800 083 910 |  | 800 205 600 |
-| 02 | Aide à l’insertion et à la | Prévision LFI 2007 | 85 890 000 | 28 063 789 | 6 000 000 | 194 338 211 | 314 292 000 | 318 132 000 |
-| + | qualification professionnelle (libellé modifié) | Consommation 2007 | 84 174 968 | 44 551 689 | 8 043 083 | 292 216 805 |  | 428 986 545 |
+| 01 | Abaissement du coût du travail (libellé modifié) | Prévision LFI 2007 |  |  |  | 841 208 518 | 841 208 518 | 841 208 518 |
+| + |  | Consommation 2007 |  | 121 690 |  | 800 083 910 |  | 800 205 600 |
+| 02 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | Prévision LFI 2007 | 85 890 000 | 28 063 789 | 6 000 000 | 194 338 211 | 314 292 000 | 318 132 000 |
+| + |  | Consommation 2007 | 84 174 968 | 44 551 689 | 8 043 083 | 292 216 805 |  | 428 986 545 |
 | Total des AE prévues en LFI |  |  | 85 890 000 | 28 063 789 | 6 000 000 | 1 035 546 729 | 1 155 500 518 | 1 159 340 518 |
 | Total des AE consommées |  |  | 84 174 968 | 44 673 379 | 8 043 083 | 1 092 300 715 |  | 1 229 192 145 |
 <!-- /tableau -->
@@ -323,10 +323,10 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail | Prévision LFI 2007 |  |  |  | 834 928 518 | 834 928 518 | 834 928 518 |
-| + | (libellé modifié) | Consommation 2007 |  | 109 521 |  | 792 971 903 |  | 793 081 424 |
-| 02 | Aide à l’insertion et à la | Prévision LFI 2007 | 85 890 000 | 28 063 789 | 8 110 000 | 194 338 211 | 316 402 000 | 320 242 000 |
-| + | qualification professionnelle (libellé modifié) | Consommation 2007 | 84 174 968 | 39 438 437 | 8 418 285 | 184 157 738 |  | 316 189 428 |
+| 01 | Abaissement du coût du travail (libellé modifié) | Prévision LFI 2007 |  |  |  | 834 928 518 | 834 928 518 | 834 928 518 |
+| + |  | Consommation 2007 |  | 109 521 |  | 792 971 903 |  | 793 081 424 |
+| 02 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | Prévision LFI 2007 | 85 890 000 | 28 063 789 | 8 110 000 | 194 338 211 | 316 402 000 | 320 242 000 |
+| + |  | Consommation 2007 | 84 174 968 | 39 438 437 | 8 418 285 | 184 157 738 |  | 316 189 428 |
 | Total des CP prévus en LFI |  |  | 85 890 000 | 28 063 789 | 8 110 000 | 1 029 266 729 | 1 151 330 518 | 1 155 170 518 |
 | Total des CP consommés |  |  | 84 174 968 | 39 547 958 | 8 418 285 | 977 129 641 |  | 1 109 270 852 |
 <!-- /tableau -->
@@ -667,11 +667,10 @@ Cette maîtrise du taux d’attrition est la conséquence de l’amélioration :
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Abaissement du coût du travail | Prévision LFI |  | 856 727 353 | 856 727 353 |  | 856 804 638 | 856 804 638 |
-| + | (libellé modifié) | Consommation |  | 1 074 009 000 | 1 074 009 000 |  | 1 074 031 668 | 1 074 031 668 |
-| 02 | Aide à l’insertion et à la | Prévision LFI | 83 572 000 | 50 527 186 | 143 549 186 | 83 572 000 | 57 409 901 | 150 431 901 |
-| + | qualification professionnelle | Consommation | 83 553 070 | 65 343 014 | 148 896 084 | 83 553 070 | 76 903 517 | 160 456 587 |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
+| 01 | Abaissement du coût du travail (libellé modifié) | Prévision LFI |  | 856 727 353 | 856 727 353 |  | 856 804 638 | 856 804 638 |
+| + |  | Consommation |  | 1 074 009 000 | 1 074 009 000 |  | 1 074 031 668 | 1 074 031 668 |
+| 02 | Aide à l’insertion et à la qualification professionnelle (libellé modifié) | Prévision LFI | 83 572 000 | 50 527 186 | 143 549 186 | 83 572 000 | 57 409 901 | 150 431 901 |
+| + |  | Consommation | 83 553 070 | 65 343 014 | 148 896 084 | 83 553 070 | 76 903 517 | 160 456 587 |
 | Total des crédits prévus en LFI |  |  | 83 572 000 | 907 254 539 | 1 000 276 539 | 83 572 000 | 914 214 539 | 1 007 236 539 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+237 748 771 | \+237 748 771 | 0 | \+238 854 471 | \+238 854 471 |
 | Total des crédits ouverts |  |  | 83 572 000 | 1 145 003 310 | 1 228 575 310 | 83 572 000 | 1 153 069 010 | 1 236 641 010 |
@@ -2189,11 +2188,10 @@ A l’exception de FAME, les aides déléguées concernent des événements surv
 | + |  | Consommation |  | 33 501 341 | 33 501 341 |  | 34 194 778 | 34 194 778 |
 | 05 | Culture, jeunesse et sports | Prévision LFI |  | 3 002 000 | 3 002 000 |  | 3 002 000 | 3 002 000 |
 | + |  | Consommation |  | 3 402 718 | 3 402 718 |  | 3 417 059 | 3 417 059 |
-| 06 | Collectivités territoriales | Prévision LFI |  | 297 161 055 | 297 161 055 |  | 316 611 055 | 316 611 055 |
-| + | (nouveau) | Consommation |  | 341 348 984 | 341 348 984 |  | 303 377 608 | 303 377 608 |
-| 07 | Insertion économique et coopération régionales | Prévision LFI |  | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
+| 06 | Collectivités territoriales (nouveau) | Prévision LFI |  | 297 161 055 | 297 161 055 |  | 316 611 055 | 316 611 055 |
+| + |  | Consommation |  | 341 348 984 | 341 348 984 |  | 303 377 608 | 303 377 608 |
+| 07 | Insertion économique et coopération régionales (nouveau) | Prévision LFI |  | 3 000 000 | 3 000 000 |  | 3 000 000 | 3 000 000 |
 | + |  | Consommation |  | 2 787 185 | 2 787 185 |  | 2 492 965 | 2 492 965 |
-| + | (nouveau) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  |  | 762 625 173 | 762 775 173 |  | 722 075 173 | 722 225 173 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+17 470 534 | \+17 470 534 | 0 | \+42 537 703 | \+42 537 703 |
 | Total des crédits ouverts |  |  | 0 | 780 095 707 | 780 095 707 | 0 | 764 612 876 | 764 612 876 |

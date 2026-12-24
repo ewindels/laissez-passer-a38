@@ -531,21 +531,20 @@ Le niveau 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Nouveaux cursus à | Prévision LFI 2017 |  | 250 000 000 |  | 250 000 000 | 250 000 000 |
-| + l'université(nouveau) | Consommation 2017 |  | 250 000 000 |  | 250 000 000 |  |
-| 02 – Programmes prioritaires de | Prévision LFI 2017 |  | 400 000 000 |  | 400 000 000 | 400 000 000 |
-| + recherche(nouveau) | Consommation 2017 |  | 400 000 000 |  | 400 000 000 |  |
-| 03 – Équipements structurants de | Prévision LFI 2017 |  | 350 000 000 |  | 350 000 000 | 350 000 000 |
-| + recherche(nouveau) | Consommation 2017 |  | 200 000 000 | 150 000 000 | 350 000 000 |  |
-| 04 – Soutien des grandes universités de | Prévision LFI 2017 |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
-| + recherche(nouveau) | Consommation 2017 |  |  | 700 000 000 | 700 000 000 |  |
-| 05 – Constitution d'écoles universitaires de | Prévision LFI 2017 |  | 300 000 000 |  | 300 000 000 | 300 000 000 |
-| + recherche(nouveau) | Consommation 2017 |  | 300 000 000 |  | 300 000 000 |  |
+| 01 – Nouveaux cursus à l'université(nouveau) | Prévision LFI 2017 |  | 250 000 000 |  | 250 000 000 | 250 000 000 |
+| + | Consommation 2017 |  | 250 000 000 |  | 250 000 000 |  |
+| 02 – Programmes prioritaires de recherche(nouveau) | Prévision LFI 2017 |  | 400 000 000 |  | 400 000 000 | 400 000 000 |
+| + | Consommation 2017 |  | 400 000 000 |  | 400 000 000 |  |
+| 03 – Équipements structurants de recherche(nouveau) | Prévision LFI 2017 |  | 350 000 000 |  | 350 000 000 | 350 000 000 |
+| + | Consommation 2017 |  | 200 000 000 | 150 000 000 | 350 000 000 |  |
+| 04 – Soutien des grandes universités de recherche(nouveau) | Prévision LFI 2017 |  | 700 000 000 |  | 700 000 000 | 700 000 000 |
+| + | Consommation 2017 |  |  | 700 000 000 | 700 000 000 |  |
+| 05 – Constitution d'écoles universitaires de recherche(nouveau) | Prévision LFI 2017 |  | 300 000 000 |  | 300 000 000 | 300 000 000 |
+| + | Consommation 2017 |  | 300 000 000 |  | 300 000 000 |  |
 | 06 – Créations expérimentales de sociétés universitaires et scientifiques(nouveau) |  | 400 000 000 |  |  | 400 000 000 | 400 000 000 |
 | 07 – Territoires d'innovation pédagogique(nouveau) |  |  | 500 000 000 |  | 500 000 000 | 500 000 000 |
 | Total des AE prévues en LFI |  | 400 000 000 | 2 500 000 000 |  | 2 900 000 000 | 2 900 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des AE ouvertes |  | 2 900 000 000 |  |  | 2 900 000 000 |  |
 | Total des AE consommées |  |  | 1 150 000 000 | 850 000 000 | 2 000 000 000 |  |
 <!-- /tableau -->
@@ -560,21 +559,20 @@ Le niveau 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rapporté 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Nouveaux cursus à | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
-| + l'université(nouveau) | Consommation 2017 |  | 0 |  | 0 |  |
-| 02 – Programmes prioritaires de | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
-| + recherche(nouveau) | Consommation 2017 |  | 0 |  | 0 |  |
-| 03 – Équipements structurants de | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
-| + recherche(nouveau) | Consommation 2017 |  | 0 | 0 | 0 |  |
-| 04 – Soutien des grandes universités de | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
-| + recherche(nouveau) | Consommation 2017 |  |  | 0 | 0 |  |
-| 05 – Constitution d'écoles universitaires de | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
-| + recherche(nouveau) | Consommation 2017 |  | 0 |  | 0 |  |
+| 01 – Nouveaux cursus à l'université(nouveau) | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
+| + | Consommation 2017 |  | 0 |  | 0 |  |
+| 02 – Programmes prioritaires de recherche(nouveau) | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
+| + | Consommation 2017 |  | 0 |  | 0 |  |
+| 03 – Équipements structurants de recherche(nouveau) | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
+| + | Consommation 2017 |  | 0 | 0 | 0 |  |
+| 04 – Soutien des grandes universités de recherche(nouveau) | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
+| + | Consommation 2017 |  |  | 0 | 0 |  |
+| 05 – Constitution d'écoles universitaires de recherche(nouveau) | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
+| + | Consommation 2017 |  | 0 |  | 0 |  |
 | 06 – Créations expérimentales de sociétés universitaires et scientifiques(nouveau) |  | 0 |  |  | 0 | 0 |
 | 07 – Territoires d'innovation pédagogique(nouveau) |  |  | 0 |  | 0 | 0 |
 | Total des CP prévus en LFI |  | 0 | 0 |  | 0 | 0 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des CP ouverts |  | 0 |  |  | 0 |  |
 | Total des CP consommés |  |  | 0 | 0 | 0 |  |
 <!-- /tableau -->
@@ -616,16 +614,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Nouveaux cursus à | Prévision LFI |  | 250 000 000 | 250 000 000 |  | 0 | 0 |
-| + l'université(nouveau) | Consommation |  | 250 000 000 | 250 000 000 |  | 0 | 0 |
-| 02 – Programmes prioritaires de | Prévision LFI |  | 400 000 000 | 400 000 000 |  | 0 | 0 |
-| + recherche(nouveau) | Consommation |  | 400 000 000 | 400 000 000 |  | 0 | 0 |
-| 03 – Équipements structurants de | Prévision LFI |  | 350 000 000 | 350 000 000 |  | 0 | 0 |
-| + recherche(nouveau) | Consommation |  | 350 000 000 | 350 000 000 |  | 0 | 0 |
-| 04 – Soutien des grandes universités de | Prévision LFI |  | 700 000 000 | 700 000 000 |  | 0 | 0 |
-| + recherche(nouveau) | Consommation |  | 700 000 000 | 700 000 000 |  | 0 | 0 |
-| 05 – Constitution d'écoles universitaires | Prévision LFI |  | 300 000 000 | 300 000 000 |  | 0 | 0 |
-| + de recherche(nouveau) | Consommation |  | 300 000 000 | 300 000 000 |  | 0 | 0 |
+| 01 – Nouveaux cursus à l'université(nouveau) | Prévision LFI |  | 250 000 000 | 250 000 000 |  | 0 | 0 |
+| + | Consommation |  | 250 000 000 | 250 000 000 |  | 0 | 0 |
+| 02 – Programmes prioritaires de recherche(nouveau) | Prévision LFI |  | 400 000 000 | 400 000 000 |  | 0 | 0 |
+| + | Consommation |  | 400 000 000 | 400 000 000 |  | 0 | 0 |
+| 03 – Équipements structurants de recherche(nouveau) | Prévision LFI |  | 350 000 000 | 350 000 000 |  | 0 | 0 |
+| + | Consommation |  | 350 000 000 | 350 000 000 |  | 0 | 0 |
+| 04 – Soutien des grandes universités de recherche(nouveau) | Prévision LFI |  | 700 000 000 | 700 000 000 |  | 0 | 0 |
+| + | Consommation |  | 700 000 000 | 700 000 000 |  | 0 | 0 |
+| 05 – Constitution d'écoles universitaires de recherche(nouveau) | Prévision LFI |  | 300 000 000 | 300 000 000 |  | 0 | 0 |
+| + | Consommation |  | 300 000 000 | 300 000 000 |  | 0 | 0 |
 | 06 – Créations expérimentales de sociétés universitaires et scientifiques(nouveau) |  |  | 400 000 000 | 400 000 000 |  | 0 | 0 |
 | 07 – Territoires d'innovation pédagogique(nouveau) |  |  | 500 000 000 | 500 000 000 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 2 900 000 000 | 2 900 000 000 |  | 0 | 0 |
@@ -1188,15 +1186,14 @@ Pour information, en 2014, ce ratio était de 7 %.
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Intégration des SATT, incubateurs et accélérateurs(nouveau) |  | 100 000 000 | 50 000 000 |  | 150 000 000 | 150 000 000 |
 | 02 – Fonds national post-maturation "Frontier venture"(nouveau) |  | 500 000 000 |  |  | 500 000 000 | 500 000 000 |
-| 03 – Démonstrateurs et territoires | Prévision LFI 2017 | 700 000 000 | 600 000 000 | 200 000 000 | 1 500 000 000 | 1 500 000 000 |
-| + d'innovation de grande ambition(nouveau) | Consommation 2017 |  | 200 000 000 | 300 000 000 | 500 000 000 |  |
-| 04 – Nouveaux écosystèmes | Prévision LFI 2017 |  | 230 000 000 |  | 230 000 000 | 230 000 000 |
-| + d'innovation(nouveau) | Consommation 2017 |  | 230 000 000 |  | 230 000 000 |  |
-| 05 – Accélération du développement des | Prévision LFI 2017 |  | 570 000 000 | 50 000 000 | 620 000 000 | 620 000 000 |
-| + écosystèmes d'innovation performants(nouveau) | Consommation 2017 |  | 100 000 000 | 50 000 000 | 150 000 000 |  |
+| 03 – Démonstrateurs et territoires d'innovation de grande ambition(nouveau) | Prévision LFI 2017 | 700 000 000 | 600 000 000 | 200 000 000 | 1 500 000 000 | 1 500 000 000 |
+| + | Consommation 2017 |  | 200 000 000 | 300 000 000 | 500 000 000 |  |
+| 04 – Nouveaux écosystèmes d'innovation(nouveau) | Prévision LFI 2017 |  | 230 000 000 |  | 230 000 000 | 230 000 000 |
+| + | Consommation 2017 |  | 230 000 000 |  | 230 000 000 |  |
+| 05 – Accélération du développement des écosystèmes d'innovation performants(nouveau) | Prévision LFI 2017 |  | 570 000 000 | 50 000 000 | 620 000 000 | 620 000 000 |
+| + | Consommation 2017 |  | 100 000 000 | 50 000 000 | 150 000 000 |  |
 | Total des AE prévues en LFI |  | 1 300 000 000 | 1 450 000 000 | 250 000 000 | 3 000 000 000 | 3 000 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des AE ouvertes |  | 3 000 000 000 |  |  | 3 000 000 000 |  |
 | Total des AE consommées |  |  | 530 000 000 | 350 000 000 | 880 000 000 |  |
 <!-- /tableau -->
@@ -1210,15 +1207,14 @@ Pour information, en 2014, ce ratio était de 7 %.
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Intégration des SATT, incubateurs et accélérateurs(nouveau) |  | 0 | 0 |  | 0 | 0 |
 | 02 – Fonds national post-maturation "Frontier venture"(nouveau) |  | 0 |  |  | 0 | 0 |
-| 03 – Démonstrateurs et territoires | Prévision LFI 2017 | 0 | 0 | 0 | 0 | 0 |
-| + d'innovation de grande ambition(nouveau) | Consommation 2017 |  | 0 | 0 | 0 |  |
-| 04 – Nouveaux écosystèmes | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
-| + d'innovation(nouveau) | Consommation 2017 |  | 0 |  | 0 |  |
-| 05 – Accélération du développement des | Prévision LFI 2017 |  | 0 | 0 | 0 | 0 |
-| + écosystèmes d'innovation performants(nouveau) | Consommation 2017 |  | 0 | 0 | 0 |  |
+| 03 – Démonstrateurs et territoires d'innovation de grande ambition(nouveau) | Prévision LFI 2017 | 0 | 0 | 0 | 0 | 0 |
+| + | Consommation 2017 |  | 0 | 0 | 0 |  |
+| 04 – Nouveaux écosystèmes d'innovation(nouveau) | Prévision LFI 2017 |  | 0 |  | 0 | 0 |
+| + | Consommation 2017 |  | 0 |  | 0 |  |
+| 05 – Accélération du développement des écosystèmes d'innovation performants(nouveau) | Prévision LFI 2017 |  | 0 | 0 | 0 | 0 |
+| + | Consommation 2017 |  | 0 | 0 | 0 |  |
 | Total des CP prévus en LFI |  | 0 | 0 | 0 | 0 | 0 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des CP ouverts |  | 0 |  |  | 0 |  |
 | Total des CP consommés |  |  | 0 | 0 | 0 |  |
 <!-- /tableau -->
@@ -1264,12 +1260,12 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Intégration des SATT, incubateurs et accélérateurs(nouveau) |  |  | 150 000 000 | 150 000 000 |  | 0 | 0 |
 | 02 – Fonds national post-maturation "Frontier venture"(nouveau) |  |  | 500 000 000 | 500 000 000 |  | 0 | 0 |
-| 03 – Démonstrateurs et territoires | Prévision LFI |  | 1 500 000 000 | 1 500 000 000 |  | 0 | 0 |
-| + d'innovation de grande ambition(nouveau) | Consommation |  | 500 000 000 | 500 000 000 |  | 0 | 0 |
-| 04 – Nouveaux écosystèmes | Prévision LFI |  | 230 000 000 | 230 000 000 |  | 0 | 0 |
-| + d'innovation(nouveau) | Consommation |  | 230 000 000 | 230 000 000 |  | 0 | 0 |
-| 05 – Accélération du développement des | Prévision LFI |  | 620 000 000 | 620 000 000 |  | 0 | 0 |
-| + écosystèmes d'innovation performants(nouveau) | Consommation |  | 150 000 000 | 150 000 000 |  | 0 | 0 |
+| 03 – Démonstrateurs et territoires d'innovation de grande ambition(nouveau) | Prévision LFI |  | 1 500 000 000 | 1 500 000 000 |  | 0 | 0 |
+| + | Consommation |  | 500 000 000 | 500 000 000 |  | 0 | 0 |
+| 04 – Nouveaux écosystèmes d'innovation(nouveau) | Prévision LFI |  | 230 000 000 | 230 000 000 |  | 0 | 0 |
+| + | Consommation |  | 230 000 000 | 230 000 000 |  | 0 | 0 |
+| 05 – Accélération du développement des écosystèmes d'innovation performants(nouveau) | Prévision LFI |  | 620 000 000 | 620 000 000 |  | 0 | 0 |
+| + | Consommation |  | 150 000 000 | 150 000 000 |  | 0 | 0 |
 | Total des crédits prévus en LFI |  |  | 3 000 000 000 | 3 000 000 000 |  | 0 | 0 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  | 3 000 000 000 | 3 000 000 000 |  | 0 | 0 |
@@ -1878,8 +1874,7 @@ Source des données : SISE et SOeS (ministère chargé de l'écologie)
 | 08 – Fonds de fonds "Multicap Croissance" n° 2(nouveau) |  | 400 000 000 |  |  | 400 000 000 | 400 000 000 |
 | 09 – Grands défis(nouveau) |  | 700 000 000 |  |  | 700 000 000 | 700 000 000 |
 | Total des AE prévues en LFI |  | 2 300 000 000 | 1 100 000 000 | 700 000 000 | 4 100 000 000 | 4 100 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des AE ouvertes |  | 4 100 000 000 |  |  | 4 100 000 000 |  |
 | Total des AE consommées |  | 500 000 000 | 800 000 000 | 900 000 000 | 2 200 000 000 |  |
 <!-- /tableau -->
@@ -1909,8 +1904,7 @@ Source des données : SISE et SOeS (ministère chargé de l'écologie)
 | 08 – Fonds de fonds "Multicap Croissance" n° 2(nouveau) |  | 0 |  |  | 0 | 0 |
 | 09 – Grands défis(nouveau) |  | 0 |  |  | 0 | 0 |
 | Total des CP prévus en LFI |  | 0 | 0 | 0 | 0 | 0 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des CP ouverts |  | 0 |  |  | 0 |  |
 | Total des CP consommés |  | 0 | 0 | 0 | 0 |  |
 <!-- /tableau -->

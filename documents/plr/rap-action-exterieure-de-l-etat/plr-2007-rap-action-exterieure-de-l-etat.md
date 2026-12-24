@@ -375,8 +375,8 @@ France.
 | + |  | Consommation 2007 | 65 334 339 | 39 478 546 | 1 | 4 055 946 | 108 868 832 |  |
 | 02 | Action européenne | Prévision LFI 2007 | 4 024 642 | 1 296 846 |  | 59 465 624 | 64 787 112 | 64 787 112 |
 | + |  | Consommation 2007 | 4 213 596 | 202 898 |  | 62 017 079 | 66 433 573 |  |
-| 04 | Contributions internationales | Prévision LFI 2007 |  |  |  | 541 545 154 | 541 545 154 | 541 545 154 |
-| + | (libellé modifié) | Consommation 2007 |  |  |  | 670 982 214 | 670 982 214 |  |
+| 04 | Contributions internationales (libellé modifié) | Prévision LFI 2007 |  |  |  | 541 545 154 | 541 545 154 | 541 545 154 |
+| + |  | Consommation 2007 |  |  |  | 670 982 214 | 670 982 214 |  |
 | 05 | Coopération militaire et de défense | Prévision LFI 2007 | 57 116 689 | 6 037 154 |  | 44 845 742 | 107 999 585 | 108 999 585 |
 | + |  | Consommation 2007 | 54 985 331 | 7 097 101 | 42 838 | 42 825 088 | 104 950 358 |  |
 | 06 | Soutien | Prévision LFI 2007 | 92 708 408 | 213 302 271 | 205 721 384 |  | 511 732 063 | 521 210 563 |
@@ -401,8 +401,8 @@ France.
 | + |  | Consommation 2007 | 65 334 339 | 34 703 355 |  | 4 115 657 | 104 153 351 |  |
 | 02 | Action européenne | Prévision LFI 2007 | 4 024 642 | 1 296 846 |  | 48 442 624 | 53 764 112 | 53 764 112 |
 | + |  | Consommation 2007 | 4 213 596 | 150 882 |  | 50 447 160 | 54 811 638 |  |
-| 04 | Contributions internationales | Prévision LFI 2007 |  |  |  | 541 545 154 | 541 545 154 | 541 545 154 |
-| + | (libellé modifié) | Consommation 2007 |  |  |  | 670 831 753 | 670 831 753 |  |
+| 04 | Contributions internationales (libellé modifié) | Prévision LFI 2007 |  |  |  | 541 545 154 | 541 545 154 | 541 545 154 |
+| + |  | Consommation 2007 |  |  |  | 670 831 753 | 670 831 753 |  |
 | 05 | Coopération militaire et de défense | Prévision LFI 2007 | 57 116 689 | 6 037 154 |  | 42 942 409 | 106 096 252 | 107 096 252 |
 | + |  | Consommation 2007 | 54 985 331 | 5 993 312 | 42 838 | 42 405 002 | 103 426 483 |  |
 | 06 | Soutien | Prévision LFI 2007 | 92 708 408 | 122 792 092 | 11 987 686 |  | 227 488 186 | 236 966 686 |
@@ -434,8 +434,8 @@ France.
 | + |  | Consommation 2006 | 12 053 166 | 11 308 545 | 106 769 | 49 390 461 |  | 72 858 941 |
 | 03 | Régulation de la mondialisation | Prévision LFI 2006 |  |  |  | 259 814 803 | 259 814 803 | 259 814 803 |
 | + |  | Consommation 2006 |  |  |  | 270 602 951 |  | 270 602 951 |
-| 04 | Contributions internationales | Prévision LFI 2006 |  |  |  | 226 293 928 | 226 293 928 | 226 293 928 |
-| + | (libellé modifié) | Consommation 2006 |  |  |  | 351 016 761 |  | 351 016 761 |
+| 04 | Contributions internationales (libellé modifié) | Prévision LFI 2006 |  |  |  | 226 293 928 | 226 293 928 | 226 293 928 |
+| + |  | Consommation 2006 |  |  |  | 351 016 761 |  | 351 016 761 |
 | 05 | Coopération militaire et de défense | Prévision LFI 2006 | 62 515 722 | 225 000 |  | 50 575 000 | 113 315 722 | 114 880 722 |
 | + |  | Consommation 2006 | 57 987 921 | 7 085 940 |  | 41 858 518 |  | 106 932 379 |
 | 06 | Soutien | Prévision LFI 2006 | 213 624 532 | 124 447 839 | 32 893 638 |  | 370 966 009 | 379 558 509 |
@@ -457,8 +457,8 @@ France.
 | + |  | Consommation 2006 | 12 053 166 | 11 304 696 | 113 446 | 49 020 951 |  | 72 492 259 |
 | 03 | Régulation de la mondialisation | Prévision LFI 2006 |  |  |  | 259 814 803 | 259 814 803 | 259 814 803 |
 | + |  | Consommation 2006 |  |  |  | 270 609 305 |  | 270 609 305 |
-| 04 | Contributions internationales | Prévision LFI 2006 |  |  |  | 226 293 928 | 226 293 928 | 226 293 928 |
-| + | (libellé modifié) | Consommation 2006 |  |  |  | 351 016 761 |  | 351 016 761 |
+| 04 | Contributions internationales (libellé modifié) | Prévision LFI 2006 |  |  |  | 226 293 928 | 226 293 928 | 226 293 928 |
+| + |  | Consommation 2006 |  |  |  | 351 016 761 |  | 351 016 761 |
 | 05 | Coopération militaire et de défense | Prévision LFI 2006 | 62 515 722 | 225 000 |  | 49 775 000 | 112 515 722 | 114 080 722 |
 | + |  | Consommation 2006 | 57 987 921 | 6 864 342 |  | 40 968 664 |  | 105 820 927 |
 | 06 | Soutien | Prévision LFI 2006 | 213 624 532 | 104 602 342 | 12 893 638 |  | 331 120 512 | 339 713 012 |
@@ -1126,8 +1126,8 @@ L’amélioration de la qualité, et de l’efficacité  et de l'efficience de l
 | + |  | Consommation | 65 334 339 | 43 534 493 | 108 868 832 | 65 334 339 | 38 819 012 | 104 153 351 |
 | 02 | Action européenne | Prévision LFI | 4 024 642 | 60 762 470 | 64 787 112 | 4 024 642 | 49 739 470 | 53 764 112 |
 | + |  | Consommation | 4 213 596 | 62 219 977 | 66 433 573 | 4 213 596 | 50 598 042 | 54 811 638 |
-| 04 | Contributions internationales | Prévision LFI |  | 541 545 154 | 541 545 154 |  | 541 545 154 | 541 545 154 |
-| + | (libellé modifié) | Consommation |  | 670 982 214 | 670 982 214 |  | 670 831 753 | 670 831 753 |
+| 04 | Contributions internationales (libellé modifié) | Prévision LFI |  | 541 545 154 | 541 545 154 |  | 541 545 154 | 541 545 154 |
+| + |  | Consommation |  | 670 982 214 | 670 982 214 |  | 670 831 753 | 670 831 753 |
 | 05 | Coopération militaire et de défense | Prévision LFI | 57 116 689 | 50 882 896 | 108 999 585 | 57 116 689 | 48 979 563 | 107 096 252 |
 | + |  | Consommation | 54 985 331 | 49 965 027 | 104 950 358 | 54 985 331 | 48 441 152 | 103 426 483 |
 | 06 | Soutien | Prévision LFI | 92 708 408 | 419 023 655 | 521 210 563 | 92 708 408 | 134 779 778 | 236 966 686 |
@@ -2757,9 +2757,8 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 | + |  | Consommation 2007 | 24 859 283 | 3 177 264 | 145 000 | -1 327 | 28 180 220 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI 2007 | 50 933 797 | 26 237 129 |  | 33 322 336 | 110 493 262 | 110 603 262 |
 | + |  | Consommation 2007 | 47 953 992 | 29 266 766 |  | 26 009 496 | 103 230 254 |  |
-| 04 | Renforcement des échanges scientifiques, techniques et | Prévision LFI 2007 | 19 601 345 | 1 963 086 |  | 41 507 139 | 63 071 570 | 65 111 570 |
+| 04 | Renforcement des échanges scientifiques, techniques et universitaires | Prévision LFI 2007 | 19 601 345 | 1 963 086 |  | 41 507 139 | 63 071 570 | 65 111 570 |
 | + |  | Consommation 2007 | 18 425 903 | 3 215 347 |  | 41 213 900 | 62 855 150 |  |
-| + | universitaires |  |  |  |  |  |  |  |
 | 05 | Service public d’enseignement à l’étranger | Prévision LFI 2007 |  | 281 395 633 |  | 2 040 000 | 283 435 633 | 283 435 633 |
 | + |  | Consommation 2007 |  | 281 611 669 |  |  | 281 611 669 |  |
 | Totaux des AE prévues en LFI |  |  | 89 906 805 | 312 339 796 |  | 76 869 475 | 479 116 076 | 481 266 076 |
@@ -2780,9 +2779,8 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 | + |  | Consommation 2007 | 24 859 283 | 2 960 260 | 145 000 |  | 27 964 543 |  |
 | 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI 2007 | 50 933 797 | 26 237 129 |  | 33 322 336 | 110 493 262 | 110 603 262 |
 | + |  | Consommation 2007 | 47 953 992 | 29 125 933 |  | 26 882 041 | 103 961 966 |  |
-| 04 | Renforcement des échanges scientifiques, techniques et | Prévision LFI 2007 | 19 601 345 | 1 963 086 |  | 41 507 139 | 63 071 570 | 65 111 570 |
+| 04 | Renforcement des échanges scientifiques, techniques et universitaires | Prévision LFI 2007 | 19 601 345 | 1 963 086 |  | 41 507 139 | 63 071 570 | 65 111 570 |
 | + |  | Consommation 2007 | 18 425 903 | 3 166 973 |  | 40 939 754 | 62 532 630 |  |
-| + | universitaires |  |  |  |  |  |  |  |
 | 05 | Service public d’enseignement à l’étranger | Prévision LFI 2007 |  | 281 395 633 |  | 2 040 000 | 283 435 633 | 283 435 633 |
 | + |  | Consommation 2007 |  | 281 611 669 |  |  | 281 611 669 |  |
 | Totaux des CP prévus en LFI |  |  | 89 906 805 | 312 339 796 |  | 76 869 475 | 479 116 076 | 481 266 076 |
@@ -2808,9 +2806,8 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 | + |  | Consommation 2006 | 24 268 233 | 4 941 731 | 450 | 29 757 160 |  | 58 967 574 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI 2006 | 52 998 455 | 26 709 000 | 1 030 000 | 30 427 600 | 111 165 055 | 111 275 455 |
 | + |  | Consommation 2006 | 48 308 355 | 31 722 585 |  | 20 980 116 |  | 101 011 056 |
-| 04 | Renforcement des échanges scientifiques, techniques et | Prévision LFI 2006 | 19 790 232 | 1 976 000 |  | 41 506 000 | 63 272 232 | 65 312 232 |
+| 04 | Renforcement des échanges scientifiques, techniques et universitaires | Prévision LFI 2006 | 19 790 232 | 1 976 000 |  | 41 506 000 | 63 272 232 | 65 312 232 |
 | + |  | Consommation 2006 | 18 007 578 | 2 517 306 |  | 13 740 470 |  | 34 265 354 |
-| + | universitaires |  |  |  |  |  |  |  |
 | 05 | Service public d’enseignement à l’étranger | Prévision LFI 2006 |  | 324 300 000 |  |  | 324 300 000 | 324 300 000 |
 | + |  | Consommation 2006 |  | 316 750 110 |  |  |  | 316 750 110 |
 | Totaux des AE prévues en LFI |  |  | 89 062 728 | 355 657 000 | 1 030 000 | 72 933 600 | 518 683 328 | 520 833 728 |
@@ -2828,9 +2825,8 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 | + |  | Consommation 2006 | 24 268 233 | 4 696 088 |  | 29 750 633 |  | 58 714 954 |
 | 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI 2006 | 52 998 455 | 26 709 000 | 0 | 30 427 600 | 110 135 055 | 110 245 455 |
 | + |  | Consommation 2006 | 48 308 355 | 31 683 141 |  | 19 523 539 |  | 99 515 035 |
-| 04 | Renforcement des échanges scientifiques, techniques et | Prévision LFI 2006 | 19 790 232 | 1 976 000 |  | 41 506 000 | 63 272 232 | 65 312 232 |
+| 04 | Renforcement des échanges scientifiques, techniques et universitaires | Prévision LFI 2006 | 19 790 232 | 1 976 000 |  | 41 506 000 | 63 272 232 | 65 312 232 |
 | + |  | Consommation 2006 | 18 007 578 | 2 516 418 |  | 13 385 266 |  | 33 909 262 |
-| + | universitaires |  |  |  |  |  |  |  |
 | 05 | Service public d’enseignement à l’étranger | Prévision LFI 2006 |  | 324 300 000 |  |  | 324 300 000 | 324 300 000 |
 | + |  | Consommation 2006 |  | 316 750 110 |  |  |  | 316 750 110 |
 | Totaux des CP prévus en LFI |  |  | 89 062 728 | 355 657 000 | 0 | 72 933 600 | 517 653 328 | 519 803 728 |
@@ -3317,9 +3313,7 @@ Le nombre d’élèves scolarisés dans les établissements d’enseignement fra
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  | \+3 811 858 | -4 405 985 |  |  | -594 127 |  | \+3 811 | 858 | -3 633 335 | \+178 523 |
 | Totaux des crédits ouverts |  |  |  |  | 93 718 663 | 384 803 286 |  |  | 478 521 949 |  | 93 718 | 663 | 385 575 936 | 479 294 599 |
 | Totaux des crédits consommés |  |  |  |  | 91 239 178 | 384 638 115 |  |  | 475 877 293 |  | 91 239 | 178 | 384 831 630 | 476 070 808 |
-| Crédits consommés - crédits ouverts |  | Prévision LFI |  |  | -2 479 485 | -165 171 |  |  | -2 644 656 |  | -2 479 | 485 | -744 306 | -3 223 791 |
-| + (*) hors FDC et ADP pour les montants de la | LFI |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| + DÉPENSES DE PERSONNEL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Crédits consommés - crédits ouverts (*) hors FDC et ADP pour les montants de la DÉPENSES DE PERSONNEL | LFI | Prévision LFI |  |  | -2 479 485 | -165 171 |  |  | -2 644 656 |  | -2 479 | 485 | -744 306 | -3 223 791 |
 | + |  | Consommation |  |  |  | Emplois exprimés en |  |  | ETPT |  |  |  |  | Dépenses |
 | › Catégorie d’emplois |  | Prévision LFI |  |  |  | Réalisation |  | LFI | Transferts |  | Réalisation |  | Écart à la LFI 2007 | Réalisation |
 | + |  | Consommation |  |  |  | 2006 | 2007 de gestion |  |  |  | 2007 |  | (après transferts) | 2007 |
@@ -4989,12 +4983,12 @@ La demande d'asile a augmenté en 2007 du fait de mesures gouvernementales. L'an
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de | Prévision LFI | 138 666 394 | 83 325 603 | 222 171 997 | 138 666 394 | 83 325 603 | 222 171 997 |
-| + | qualité aux Français à l’étranger | Consommation | 138 862 414 | 100 647 132 | 239 509 546 | 138 862 414 | 97 807 517 | 236 669 931 |
-| 03 | Instruction des demandes de | Prévision LFI | 47 068 981 | 15 895 347 | 62 964 328 | 47 068 981 | 15 895 347 | 62 964 328 |
-| + | visa | Consommation | 46 911 221 | 2 587 801 | 49 499 022 | 46 911 221 | 2 591 065 | 49 502 286 |
-| 04 | Garantie de l’exercice du droit | Prévision LFI | 3 734 479 | 45 458 767 | 49 193 246 | 3 734 479 | 45 458 767 | 49 193 246 |
-| + | d’asile | Consommation | 3 535 775 | 41 955 165 | 45 490 940 | 3 535 775 | 41 955 165 | 45 490 940 |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI | 138 666 394 | 83 325 603 | 222 171 997 | 138 666 394 | 83 325 603 | 222 171 997 |
+| + |  | Consommation | 138 862 414 | 100 647 132 | 239 509 546 | 138 862 414 | 97 807 517 | 236 669 931 |
+| 03 | Instruction des demandes de visa | Prévision LFI | 47 068 981 | 15 895 347 | 62 964 328 | 47 068 981 | 15 895 347 | 62 964 328 |
+| + |  | Consommation | 46 911 221 | 2 587 801 | 49 499 022 | 46 911 221 | 2 591 065 | 49 502 286 |
+| 04 | Garantie de l’exercice du droit d’asile | Prévision LFI | 3 734 479 | 45 458 767 | 49 193 246 | 3 734 479 | 45 458 767 | 49 193 246 |
+| + |  | Consommation | 3 535 775 | 41 955 165 | 45 490 940 | 3 535 775 | 41 955 165 | 45 490 940 |
 | Totaux des crédits prévus en LFI |  |  | 189 469 854 | 144 679 717 | 334 329 571 | 189 469 854 | 144 679 717 | 334 329 571 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+1 053 911 | \+1 406 005 | \+2 459 916 | \+1 053 911 | \+3 629 488 | \+4 683 399 |
 | Totaux des crédits ouverts |  |  | 190 523 765 | 146 085 722 | 336 609 487 | 190 523 765 | 148 309 205 | 338 832 970 |

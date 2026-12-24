@@ -3598,9 +3598,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | LFI 2025 | 2 684 656 939 | 371 879 762 | 515 503 309 | 0 | 3 572 040 010 | 1 215 600 |
 | + | PLF 2026 | 2 917 681 918 | 367 379 761 | 679 000 000 | 0 | 3 964 061 679 | 937 350 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | LFI 2025 | 366 586 104 | 483 144 871 | 0 | 15 022 630 | 864 753 605 | 0 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | LFI 2025 | 366 586 104 | 483 144 871 | 0 | 15 022 630 | 864 753 605 | 0 |
 | + | PLF 2026 | 367 592 454 | 411 130 173 | 0 | 15 022 630 | 793 745 257 | 0 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | LFI 2025 | 291 420 251 | 146 372 436 | 0 | 0 | 437 792 687 | 400 000 |
 | + | PLF 2026 | 291 994 618 | 152 214 936 | 0 | 0 | 444 209 554 | 400 000 |
 | Totaux | LFI 2025 | 3 342 663 294 | 1 001 397 069 | 515 503 309 | 15 022 630 | 4 874 586 302 | 1 615 600 |
@@ -3616,9 +3615,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | LFI 2025 | 2 684 656 939 | 353 100 679 | 682 439 585 | 0 | 3 720 197 203 | 1 215 600 |
 | + | PLF 2026 | 2 917 681 918 | 356 500 678 | 625 000 000 | 0 | 3 899 182 596 | 937 350 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | LFI 2025 | 366 586 104 | 787 787 874 | 0 | 15 022 630 | 1 169 396 608 | 0 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | LFI 2025 | 366 586 104 | 787 787 874 | 0 | 15 022 630 | 1 169 396 608 | 0 |
 | + | PLF 2026 | 367 592 454 | 822 901 387 | 0 | 15 022 630 | 1 205 516 471 | 0 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | LFI 2025 | 291 420 251 | 146 372 436 | 0 | 0 | 437 792 687 | 400 000 |
 | + | PLF 2026 | 291 994 618 | 152 214 936 | 0 | 0 | 444 209 554 | 400 000 |
 | Totaux | LFI 2025 | 3 342 663 294 | 1 287 260 989 | 682 439 585 | 15 022 630 | 5 327 386 498 | 1 615 600 |

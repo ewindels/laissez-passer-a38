@@ -184,9 +184,8 @@ La quatrième section comporte une unique action : « Avances remboursables et p
 | + | Exécution |  | 0 | 352 159 146 |  |
 | Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution | 19 748 052 | 22 088 000 | 22 088 000 | -2 339 948 |
-| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | Prévision LFI |  | 0 | 0 |  |
+| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en Ukraine | Prévision LFI |  | 0 | 0 |  |
 | + | Exécution |  | 22 088 000 | 22 088 000 |  |
-| + Ukraine |  |  |  |  |  |
 | Total et solde | Prévision LFI | 480 582 967 | 275 050 000 | 494 450 000 | -13 867 033 |
 | + | Exécution | 524 760 724 | 165 808 000 | 496 967 146 | \+27 793 578 |
 | Solde cumulé du compte depuis sa création |  |  |  |  | -3 964 203 300 |
@@ -862,10 +861,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| + économique et social | Consommation |  | 143 050 000 | 143 050 000 |  | 91 050 000 | 91 050 000 |
-| 02 – Prêts participatifs pour le | Prévision LFI |  |  | 0 |  |  | 0 |
-| + développement économique et social | Consommation |  | 620 000 | 620 000 |  | 620 000 | 620 000 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| + | Consommation |  | 143 050 000 | 143 050 000 |  | 91 050 000 | 91 050 000 |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 620 000 | 620 000 |  | 620 000 | 620 000 |
 | Total des crédits prévus en LFI * |  | 0 | 75 000 000 | 75 000 000 | 0 | 75 000 000 | 75 000 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+476 033 552 | \+476 033 552 |  | \+483 133 552 | \+483 133 552 |
 | Total des crédits ouverts |  | 0 | 551 033 552 | 551 033 552 | 0 | 558 133 552 | 558 133 552 |

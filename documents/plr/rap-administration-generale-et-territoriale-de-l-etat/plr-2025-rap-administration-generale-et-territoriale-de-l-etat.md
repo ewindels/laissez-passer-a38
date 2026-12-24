@@ -1510,18 +1510,18 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 1 Dotations des pouvoirs publics | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la sécurité | Prévision LFI 2025 |  | 197 679 479 |  |  |  | 197 679 479 | 197 679 479 |
-| + des personnes et des biens | Consommation 2025 |  | 194 257 326 | 109 |  |  | 194 257 435 |  |
-| 02 – Réglementation générale, | Prévision LFI 2025 |  | 468 150 637 | 3 795 509 |  |  | 471 946 146 | 502 446 146 |
-| + garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2025 |  | 467 245 568 | 2 067 901 | 3 312 817 | 29 229 727 | 501 856 012 |  |
-| 03 – Contrôle de légalité et conseil | Prévision LFI 2025 |  | 146 187 527 |  |  |  | 146 187 527 | 146 187 527 |
-| + aux collectivités territoriales | Consommation 2025 |  | 142 976 242 | 460 |  |  | 142 976 702 |  |
-| 04 – Pilotage territorial des | Prévision LFI 2025 |  | 802 921 292 |  |  |  | 802 921 292 | 802 921 292 |
-| + politiques gouvernementales | Consommation 2025 |  | 797 843 300 | 173 514 | 60 310 |  | 798 077 124 |  |
-| 05 – Fonctionnement courant de | Prévision LFI 2025 |  | 460 533 836 | 211 033 301 | 23 783 218 |  | 695 350 355 | 707 490 355 |
-| + l'administration territoriale | Consommation 2025 | 4 | 450 314 151 | 202 758 831 | 23 357 271 | 529 733 | 676 959 988 |  |
-| 06 – Dépenses immobilières de | Prévision LFI 2025 |  |  | 337 148 123 | 87 798 891 |  | 424 947 014 | 425 347 014 |
-| + l'administration territoriale | Consommation 2025 |  |  | 332 199 997 | 35 145 228 | 55 178 | 367 400 403 |  |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2025 |  | 197 679 479 |  |  |  | 197 679 479 | 197 679 479 |
+| + | Consommation 2025 |  | 194 257 326 | 109 |  |  | 194 257 435 |  |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2025 |  | 468 150 637 | 3 795 509 |  |  | 471 946 146 | 502 446 146 |
+| + | Consommation 2025 |  | 467 245 568 | 2 067 901 | 3 312 817 | 29 229 727 | 501 856 012 |  |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2025 |  | 146 187 527 |  |  |  | 146 187 527 | 146 187 527 |
+| + | Consommation 2025 |  | 142 976 242 | 460 |  |  | 142 976 702 |  |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2025 |  | 802 921 292 |  |  |  | 802 921 292 | 802 921 292 |
+| + | Consommation 2025 |  | 797 843 300 | 173 514 | 60 310 |  | 798 077 124 |  |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI 2025 |  | 460 533 836 | 211 033 301 | 23 783 218 |  | 695 350 355 | 707 490 355 |
+| + | Consommation 2025 | 4 | 450 314 151 | 202 758 831 | 23 357 271 | 529 733 | 676 959 988 |  |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI 2025 |  |  | 337 148 123 | 87 798 891 |  | 424 947 014 | 425 347 014 |
+| + | Consommation 2025 |  |  | 332 199 997 | 35 145 228 | 55 178 | 367 400 403 |  |
 | Total des AE prévues en LFI 0 2 075 472 771 551 976 933 111 582 109 0 |  |  |  |  |  |  | 2 739 031 813 | 2 782 071 813 |
 | Ouvertures / annulations +242 243 +46 884 689 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+47 126 933 |  |
 | Ouvertures / annulations +378 985 -21 187 246 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -20 808 261 |  |
@@ -1536,18 +1536,18 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 1 Dotations des pouvoirs publics | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la sécurité | Prévision LFI 2025 |  | 197 679 479 |  |  |  | 197 679 479 | 197 679 479 |
-| + des personnes et des biens | Consommation 2025 |  | 194 257 326 | 45 558 |  |  | 194 302 884 |  |
-| 02 – Réglementation générale, | Prévision LFI 2025 |  | 468 150 637 | 3 795 509 |  |  | 471 946 146 | 502 446 146 |
-| + garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2025 |  | 467 245 568 | 2 293 294 | 3 059 803 | 29 229 727 | 501 828 392 |  |
-| 03 – Contrôle de légalité et conseil | Prévision LFI 2025 |  | 146 187 527 |  |  |  | 146 187 527 | 146 187 527 |
-| + aux collectivités territoriales | Consommation 2025 |  | 142 976 242 | 460 |  |  | 142 976 702 |  |
-| 04 – Pilotage territorial des | Prévision LFI 2025 |  | 802 921 292 |  |  |  | 802 921 292 | 802 921 292 |
-| + politiques gouvernementales | Consommation 2025 |  | 797 843 300 | 143 870 | 60 310 |  | 798 047 480 |  |
-| 05 – Fonctionnement courant de | Prévision LFI 2025 |  | 460 533 836 | 202 026 398 | 22 245 318 |  | 684 805 552 | 696 945 552 |
-| + l'administration territoriale | Consommation 2025 | 4 | 450 314 151 | 210 599 200 | 23 085 135 | 513 241 | 684 511 730 |  |
-| 06 – Dépenses immobilières de | Prévision LFI 2025 |  |  | 290 146 076 | 64 772 233 |  | 354 918 309 | 355 318 309 |
-| + l'administration territoriale | Consommation 2025 |  |  | 289 688 483 | 31 301 373 | 87 683 | 321 077 539 |  |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2025 |  | 197 679 479 |  |  |  | 197 679 479 | 197 679 479 |
+| + | Consommation 2025 |  | 194 257 326 | 45 558 |  |  | 194 302 884 |  |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2025 |  | 468 150 637 | 3 795 509 |  |  | 471 946 146 | 502 446 146 |
+| + | Consommation 2025 |  | 467 245 568 | 2 293 294 | 3 059 803 | 29 229 727 | 501 828 392 |  |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2025 |  | 146 187 527 |  |  |  | 146 187 527 | 146 187 527 |
+| + | Consommation 2025 |  | 142 976 242 | 460 |  |  | 142 976 702 |  |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2025 |  | 802 921 292 |  |  |  | 802 921 292 | 802 921 292 |
+| + | Consommation 2025 |  | 797 843 300 | 143 870 | 60 310 |  | 798 047 480 |  |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI 2025 |  | 460 533 836 | 202 026 398 | 22 245 318 |  | 684 805 552 | 696 945 552 |
+| + | Consommation 2025 | 4 | 450 314 151 | 210 599 200 | 23 085 135 | 513 241 | 684 511 730 |  |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI 2025 |  |  | 290 146 076 | 64 772 233 |  | 354 918 309 | 355 318 309 |
+| + | Consommation 2025 |  |  | 289 688 483 | 31 301 373 | 87 683 | 321 077 539 |  |
 | Total des CP prévus en LFI 0 2 075 472 771 495 967 983 87 017 551 0 |  |  |  |  |  |  | 2 658 458 305 | 2 701 498 305 |
 | Ouvertures / annulations +242 243 +46 891 385 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+47 133 629 |  |
 | Ouvertures / annulations +378 985 -34 939 712 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -34 560 727 |  |
@@ -1567,18 +1567,18 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la sécurité | Prévision LFI 2024 | 187 828 776 |  |  |  |  | 187 828 776 | 187 828 776 |
-| + des personnes et des biens | Consommation 2024 | 191 464 915 | 387 |  |  |  |  | 191 465 302 |
-| 02 – Réglementation générale, | Prévision LFI 2024 | 457 582 313 | 3 795 509 |  |  |  | 461 377 822 | 487 877 822 |
-| + garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2024 | 458 637 236 | 2 121 629 | 0 | 25 057 838 |  |  | 485 816 703 |
-| 03 – Contrôle de légalité et conseil | Prévision LFI 2024 | 143 356 257 |  |  |  |  | 143 356 257 | 143 356 257 |
-| + aux collectivités territoriales | Consommation 2024 | 139 872 310 |  |  |  |  |  | 139 872 310 |
-| 04 – Pilotage territorial des | Prévision LFI 2024 | 794 188 284 |  |  |  |  | 794 188 284 | 794 188 284 |
-| + politiques gouvernementales | Consommation 2024 | 793 480 561 | 54 213 | 30 928 |  |  |  | 793 565 702 |
-| 05 – Fonctionnement courant de | Prévision LFI 2024 | 450 632 253 | 218 758 065 | 22 610 819 |  |  | 692 001 137 | 704 141 137 |
-| + l'administration territoriale | Consommation 2024 | 441 311 492 | 204 229 961 | 13 014 994 | 1 551 970 | 6 |  | 660 108 423 |
-| 06 – Dépenses immobilières de | Prévision LFI 2024 |  | 288 867 800 | 65 623 058 |  |  | 354 490 858 | 354 890 858 |
-| + l'administration territoriale | Consommation 2024 |  | 253 738 126 | 20 773 388 | 265 732 | -4 |  | 274 777 241 |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2024 | 187 828 776 |  |  |  |  | 187 828 776 | 187 828 776 |
+| + | Consommation 2024 | 191 464 915 | 387 |  |  |  |  | 191 465 302 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2024 | 457 582 313 | 3 795 509 |  |  |  | 461 377 822 | 487 877 822 |
+| + | Consommation 2024 | 458 637 236 | 2 121 629 | 0 | 25 057 838 |  |  | 485 816 703 |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2024 | 143 356 257 |  |  |  |  | 143 356 257 | 143 356 257 |
+| + | Consommation 2024 | 139 872 310 |  |  |  |  |  | 139 872 310 |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2024 | 794 188 284 |  |  |  |  | 794 188 284 | 794 188 284 |
+| + | Consommation 2024 | 793 480 561 | 54 213 | 30 928 |  |  |  | 793 565 702 |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI 2024 | 450 632 253 | 218 758 065 | 22 610 819 |  |  | 692 001 137 | 704 141 137 |
+| + | Consommation 2024 | 441 311 492 | 204 229 961 | 13 014 994 | 1 551 970 | 6 |  | 660 108 423 |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI 2024 |  | 288 867 800 | 65 623 058 |  |  | 354 490 858 | 354 890 858 |
+| + | Consommation 2024 |  | 253 738 126 | 20 773 388 | 265 732 | -4 |  | 274 777 241 |
 | Total des AE prévues en LFI 2 033 587 883 511 421 374 88 233 877 0 0 |  |  |  |  |  |  | 2 633 243 134 | 2 672 283 134 |
 | Total des AE consommées 2 024 766 514 460 144 316 33 819 310 26 875 540 2 |  |  |  |  |  |  |  | 2 545 605 681 |
 <!-- /tableau -->
@@ -1590,18 +1590,18 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la sécurité | Prévision LFI 2024 | 187 828 776 |  |  |  |  | 187 828 776 | 187 828 776 |
-| + des personnes et des biens | Consommation 2024 | 191 464 915 | 375 |  |  |  |  | 191 465 290 |
-| 02 – Réglementation générale, | Prévision LFI 2024 | 457 582 313 | 3 795 509 |  |  |  | 461 377 822 | 487 877 822 |
-| + garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2024 | 458 637 236 | 2 568 072 | 29 000 | 25 057 838 |  |  | 486 292 146 |
-| 03 – Contrôle de légalité et conseil | Prévision LFI 2024 | 143 356 257 |  |  |  |  | 143 356 257 | 143 356 257 |
-| + aux collectivités territoriales | Consommation 2024 | 139 872 310 |  |  |  |  |  | 139 872 310 |
-| 04 – Pilotage territorial des | Prévision LFI 2024 | 794 188 284 |  |  |  |  | 794 188 284 | 794 188 284 |
-| + politiques gouvernementales | Consommation 2024 | 793 480 561 | 121 534 | 30 928 |  |  |  | 793 633 023 |
-| 05 – Fonctionnement courant de | Prévision LFI 2024 | 450 632 253 | 209 953 674 | 22 490 085 |  |  | 683 076 012 | 695 216 012 |
-| + l'administration territoriale | Consommation 2024 | 441 311 492 | 208 147 080 | 13 506 203 | 1 544 858 | 138 |  | 664 509 771 |
-| 06 – Dépenses immobilières de | Prévision LFI 2024 |  | 266 346 076 | 46 996 399 |  |  | 313 342 475 | 313 742 475 |
-| + l'administration territoriale | Consommation 2024 |  | 285 239 281 | 32 839 488 | 125 730 |  |  | 318 204 499 |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2024 | 187 828 776 |  |  |  |  | 187 828 776 | 187 828 776 |
+| + | Consommation 2024 | 191 464 915 | 375 |  |  |  |  | 191 465 290 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2024 | 457 582 313 | 3 795 509 |  |  |  | 461 377 822 | 487 877 822 |
+| + | Consommation 2024 | 458 637 236 | 2 568 072 | 29 000 | 25 057 838 |  |  | 486 292 146 |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2024 | 143 356 257 |  |  |  |  | 143 356 257 | 143 356 257 |
+| + | Consommation 2024 | 139 872 310 |  |  |  |  |  | 139 872 310 |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2024 | 794 188 284 |  |  |  |  | 794 188 284 | 794 188 284 |
+| + | Consommation 2024 | 793 480 561 | 121 534 | 30 928 |  |  |  | 793 633 023 |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI 2024 | 450 632 253 | 209 953 674 | 22 490 085 |  |  | 683 076 012 | 695 216 012 |
+| + | Consommation 2024 | 441 311 492 | 208 147 080 | 13 506 203 | 1 544 858 | 138 |  | 664 509 771 |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI 2024 |  | 266 346 076 | 46 996 399 |  |  | 313 342 475 | 313 742 475 |
+| + | Consommation 2024 |  | 285 239 281 | 32 839 488 | 125 730 |  |  | 318 204 499 |
 | Total des CP prévus en LFI 2 033 587 883 480 095 259 69 486 484 0 0 |  |  |  |  |  |  | 2 583 169 626 | 2 622 209 626 |
 | Total des CP consommés 2 024 766 514 496 076 342 46 405 619 26 728 426 138 |  |  |  |  |  |  |  | 2 593 977 039 |
 <!-- /tableau -->
@@ -1815,18 +1815,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la sécurité des | Prévision LFI | 197 679 479 |  | 197 679 479 | 197 679 479 |  | 197 679 479 |
-| + personnes et des biens | Consommation | 194 257 326 | 109 | 194 257 435 | 194 257 326 | 45 558 | 194 302 884 |
-| 02 – Réglementation générale, garantie de | Prévision LFI | 468 150 637 | 3 795 509 | 502 446 146 | 468 150 637 | 3 795 509 | 502 446 146 |
-| + l'identité et de la nationalité et délivrance des titres | Consommation | 467 245 568 | 34 610 444 | 501 856 012 | 467 245 568 | 34 582 824 | 501 828 392 |
-| 03 – Contrôle de légalité et conseil aux | Prévision LFI | 146 187 527 |  | 146 187 527 | 146 187 527 |  | 146 187 527 |
-| + collectivités territoriales | Consommation | 142 976 242 | 460 | 142 976 702 | 142 976 242 | 460 | 142 976 702 |
-| 04 – Pilotage territorial des politiques | Prévision LFI | 802 921 292 |  | 802 921 292 | 802 921 292 |  | 802 921 292 |
-| + gouvernementales | Consommation | 797 843 300 | 233 824 | 798 077 124 | 797 843 300 | 204 180 | 798 047 480 |
-| 05 – Fonctionnement courant de | Prévision LFI | 460 533 836 | 234 816 519 | 707 490 355 | 460 533 836 | 224 271 716 | 696 945 552 |
-| + l'administration territoriale | Consommation | 450 314 151 | 226 645 838 | 676 959 988 | 450 314 151 | 234 197 579 | 684 511 730 |
-| 06 – Dépenses immobilières de | Prévision LFI |  | 424 947 014 | 425 347 014 |  | 354 918 309 | 355 318 309 |
-| + l'administration territoriale | Consommation |  | 367 400 403 | 367 400 403 |  | 321 077 539 | 321 077 539 |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI | 197 679 479 |  | 197 679 479 | 197 679 479 |  | 197 679 479 |
+| + | Consommation | 194 257 326 | 109 | 194 257 435 | 194 257 326 | 45 558 | 194 302 884 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI | 468 150 637 | 3 795 509 | 502 446 146 | 468 150 637 | 3 795 509 | 502 446 146 |
+| + | Consommation | 467 245 568 | 34 610 444 | 501 856 012 | 467 245 568 | 34 582 824 | 501 828 392 |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI | 146 187 527 |  | 146 187 527 | 146 187 527 |  | 146 187 527 |
+| + | Consommation | 142 976 242 | 460 | 142 976 702 | 142 976 242 | 460 | 142 976 702 |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI | 802 921 292 |  | 802 921 292 | 802 921 292 |  | 802 921 292 |
+| + | Consommation | 797 843 300 | 233 824 | 798 077 124 | 797 843 300 | 204 180 | 798 047 480 |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI | 460 533 836 | 234 816 519 | 707 490 355 | 460 533 836 | 224 271 716 | 696 945 552 |
+| + | Consommation | 450 314 151 | 226 645 838 | 676 959 988 | 450 314 151 | 234 197 579 | 684 511 730 |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI |  | 424 947 014 | 425 347 014 |  | 354 918 309 | 355 318 309 |
+| + | Consommation |  | 367 400 403 | 367 400 403 |  | 321 077 539 | 321 077 539 |
 | Total des crédits prévus en LFI * |  | 2 075 472 771 | 663 559 042 | 2 739 031 813 | 2 075 472 771 | 582 985 534 | 2 658 458 305 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+621 228 | \+25 697 443 | \+26 318 671 | \+621 228 | \+11 951 673 | \+12 572 902 |
 | Total des crédits ouverts |  | 2 076 093 999 | 689 256 485 | 2 765 350 484 | 2 076 093 999 | 594 937 207 | 2 671 031 207 |
@@ -3971,9 +3971,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 | + | Consommation 2025 |  |  |  | 64 210 439 | 64 210 439 |  |
 | 02 – Organisation des élections | Prévision LFI 2025 | 223 172 | 21 637 586 |  | 450 000 | 22 310 758 | 22 310 758 |
 | + | Consommation 2025 | 1 820 457 | 35 597 740 | 2 667 884 | 937 670 | 41 023 750 |  |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2025 | 5 120 000 | 2 221 298 |  |  | 7 341 298 | 7 341 298 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2025 | 5 120 000 | 2 221 298 |  |  | 7 341 298 | 7 341 298 |
 | + | Consommation 2025 | 4 887 209 | 2 096 835 | -78 513 |  | 6 905 531 |  |
-| + politiques |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 5 343 172 23 858 884 0 69 120 672 |  |  |  |  |  | 98 322 728 | 98 322 728 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations +1 728 251 +18 249 080 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+19 977 331 |  |
@@ -3992,9 +3991,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 | + | Consommation 2025 |  |  |  | 64 203 439 | 64 203 439 |  |
 | 02 – Organisation des élections | Prévision LFI 2025 | 223 172 | 22 381 958 |  | 450 000 | 23 055 130 | 23 055 130 |
 | + | Consommation 2025 | 1 820 457 | 30 922 844 | 2 893 474 | 966 108 | 36 602 883 |  |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2025 | 5 120 000 | 3 396 618 |  |  | 8 516 618 | 8 516 618 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2025 | 5 120 000 | 3 396 618 |  |  | 8 516 618 | 8 516 618 |
 | + | Consommation 2025 | 4 887 209 | 3 175 325 | 170 224 |  | 8 232 758 |  |
-| + politiques |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 5 343 172 25 778 576 0 69 120 672 |  |  |  |  |  | 100 242 420 | 100 242 420 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations +1 728 251 +20 236 598 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+21 964 849 |  |
@@ -4018,9 +4016,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 | + | Consommation 2024 |  |  |  | 66 240 520 |  | 66 240 520 |
 | 02 – Organisation des élections | Prévision LFI 2024 | 18 524 604 | 154 883 372 |  | 8 385 000 | 181 792 976 | 181 792 976 |
 | + | Consommation 2024 | 20 174 403 | 237 719 200 | 4 039 325 | 23 499 097 |  | 285 432 025 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2024 | 5 320 000 | 1 750 336 | 191 268 |  | 7 261 604 | 7 261 604 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2024 | 5 320 000 | 1 750 336 | 191 268 |  | 7 261 604 | 7 261 604 |
 | + | Consommation 2024 | 4 648 795 | 1 537 399 | 172 518 |  |  | 6 358 712 |
-| + politiques |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 23 844 604 156 633 708 191 268 77 055 672 |  |  |  |  |  | 257 725 252 | 257 725 252 |
 | Total des AE consommées 24 823 198 239 256 599 4 211 844 89 739 617 |  |  |  |  |  |  | 358 031 258 |
 <!-- /tableau -->
@@ -4036,9 +4033,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 | + | Consommation 2024 |  |  |  | 66 328 469 |  | 66 328 469 |
 | 02 – Organisation des élections | Prévision LFI 2024 | 18 524 604 | 153 315 518 |  | 8 385 000 | 180 225 122 | 180 225 122 |
 | + | Consommation 2024 | 20 174 403 | 233 632 896 | 3 926 734 | 23 531 323 |  | 281 265 356 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2024 | 5 320 000 | 3 094 778 | 311 177 |  | 8 725 955 | 8 725 955 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2024 | 5 320 000 | 3 094 778 | 311 177 |  | 8 725 955 | 8 725 955 |
 | + | Consommation 2024 | 4 648 795 | 2 736 136 | 147 126 |  |  | 7 532 056 |
-| + politiques |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 23 844 604 156 410 296 311 177 77 055 672 |  |  |  |  |  | 257 621 749 | 257 621 749 |
 | Total des CP consommés 24 823 198 236 369 032 4 073 860 89 859 792 |  |  |  |  |  |  | 355 125 882 |
 <!-- /tableau -->
@@ -4175,9 +4171,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 64 210 439 | 64 210 439 |  | 64 203 439 | 64 203 439 |
 | 02 – Organisation des élections | Prévision LFI | 223 172 | 22 087 586 | 22 310 758 | 223 172 | 22 831 958 | 23 055 130 |
 | + | Consommation | 1 820 457 | 39 203 293 | 41 023 750 | 1 820 457 | 34 782 426 | 36 602 883 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI | 5 120 000 | 2 221 298 | 7 341 298 | 5 120 000 | 3 396 618 | 8 516 618 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI | 5 120 000 | 2 221 298 | 7 341 298 | 5 120 000 | 3 396 618 | 8 516 618 |
 | + | Consommation | 4 887 209 | 2 018 322 | 6 905 531 | 4 887 209 | 3 345 549 | 8 232 758 |
-| + politiques |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 5 343 172 | 92 979 556 | 98 322 728 | 5 343 172 | 94 899 248 | 100 242 420 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+1 728 251 | \+18 249 080 | \+19 977 331 | \+1 728 251 | \+20 236 598 | \+21 964 849 |
 | Total des crédits ouverts |  | 7 071 423 | 111 228 636 | 118 300 059 | 7 071 423 | 115 135 846 | 122 207 269 |
@@ -5169,9 +5164,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 | + | Consommation 2025 | 138 029 513 |  |  |  |  | 138 029 513 |  |
 | 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2025 |  | 350 080 |  | 62 062 810 |  | 62 412 890 | 62 412 890 |
 | + | Consommation 2025 |  | 109 457 |  | 44 082 330 |  | 44 191 786 |  |
-| 11 – Equipements de vidéo-protection et de surveillance | Prévision LFI 2025 |  |  |  | 31 956 059 |  | 31 956 059 | 31 956 059 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | Prévision LFI 2025 |  |  |  | 31 956 059 |  | 31 956 059 | 31 956 059 |
 | + | Consommation 2025 |  |  |  | 22 525 838 |  | 22 525 838 |  |
-| + électronique du ministère de l'intérieur, des collectivités et des acteurs privés |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 877 309 025 572 602 987 312 842 964 96 128 717 0 |  |  |  |  |  |  | 1 858 883 693 | 1 877 753 109 |
 | Ouvertures / annulations +1 631 992 +19 159 404 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+20 791 396 |  |
 | Ouvertures / annulations +568 711 +100 147 116 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+100 715 827 |  |
@@ -5204,9 +5198,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 | + | Consommation 2025 | 138 029 513 |  |  |  |  | 138 029 513 |  |
 | 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2025 |  | 350 080 |  | 62 062 810 |  | 62 412 890 | 62 412 890 |
 | + | Consommation 2025 |  | 159 201 |  | 48 341 218 |  | 48 500 419 |  |
-| 11 – Equipements de vidéo-protection et de surveillance | Prévision LFI 2025 |  |  |  | 31 956 059 |  | 31 956 059 | 31 956 059 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | Prévision LFI 2025 |  |  |  | 31 956 059 |  | 31 956 059 | 31 956 059 |
 | + | Consommation 2025 |  |  |  | 22 573 537 |  | 22 573 537 |  |
-| + électronique du ministère de l'intérieur, des collectivités et des acteurs privés |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 877 309 025 523 028 974 692 758 823 96 128 717 0 |  |  |  |  |  |  | 2 189 225 539 | 2 208 094 955 |
 | Ouvertures / annulations +1 631 992 +21 271 413 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+22 903 405 |  |
 | Ouvertures / annulations +568 711 -155 156 557 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -154 587 846 |  |
@@ -5244,8 +5237,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 | + | Consommation 2024 | 134 008 930 |  |  |  |  |  | 134 008 930 |
 | 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2024 |  | 270 000 |  | 62 162 810 |  | 62 432 810 | 62 432 810 |
 | + | Consommation 2024 |  | 187 797 |  | 46 159 228 |  |  | 46 347 025 |
-| 11 – Equipements de vidéo- | Prévision LFI 2024 |  |  |  | 24 966 969 |  | 24 966 969 | 24 966 969 |
-| + protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | Consommation 2024 |  |  |  | 2 474 967 |  |  | 2 474 967 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | Prévision LFI 2024 |  |  |  | 24 966 969 |  | 24 966 969 | 24 966 969 |
+| + | Consommation 2024 |  |  |  | 2 474 967 |  |  | 2 474 967 |
 | Total des AE prévues en LFI 861 202 618 503 502 656 1 250 688 608 89 239 627 0 |  |  |  |  |  |  | 2 704 633 509 | 2 717 483 052 |
 | Total des AE consommées 833 965 407 564 516 069 941 157 375 52 540 948 1 300 000 |  |  |  |  |  |  |  | 2 393 479 799 |
 <!-- /tableau -->
@@ -5278,9 +5271,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 | + | Consommation 2024 | 134 008 930 |  |  |  |  |  | 134 008 930 |
 | 10 – Fonds interministériel de prévention de la délinquance | Prévision LFI 2024 |  | 270 000 |  | 62 162 810 |  | 62 432 810 | 62 432 810 |
 | + | Consommation 2024 |  | 303 569 |  | 45 976 424 |  |  | 46 279 993 |
-| 11 – Equipements de vidéo-protection et de surveillance | Prévision LFI 2024 |  |  |  | 24 966 969 |  | 24 966 969 | 24 966 969 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | Prévision LFI 2024 |  |  |  | 24 966 969 |  | 24 966 969 | 24 966 969 |
 | + | Consommation 2024 |  |  |  | 16 465 040 |  |  | 16 465 040 |
-| + électronique du ministère de l'intérieur, des collectivités et des acteurs privés |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 861 202 618 538 720 509 327 165 469 89 239 627 0 |  |  |  |  |  |  | 1 816 328 223 | 1 829 177 766 |
 | Total des CP consommés 833 965 407 599 660 526 213 034 642 66 242 149 0 |  |  |  |  |  |  |  | 1 712 902 724 |
 <!-- /tableau -->

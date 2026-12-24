@@ -220,9 +220,8 @@ Cet indicateur correspond à la moyenne du coût unitaire de primo-liquidation d
 | + | PLF 2024 | 787 337 160 | -1,83 % |  | 787 337 160 | -1,83 % |  |
 | 195 – Régimes de retraite des mines, de la SEITA et divers | LFI 2023 | 1 056 304 524 |  |  | 1 056 304 524 |  |  |
 | + | PLF 2024 | 1 075 655 467 | \+1,83 % |  | 1 075 655 467 | \+1,83 % |  |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale | LFI 2023 | 925 032 362 |  |  | 925 032 362 |  |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | LFI 2023 | 925 032 362 |  |  | 925 032 362 |  |  |
 | + | PLF 2024 | 920 407 980 | -0,50 % |  | 920 407 980 | -0,50 % |  |
-| + dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | LFI 2023 | 130 421 498 |  |  | 130 421 498 |  |  |
 | + | PLF 2024 | 129 449 070 | -0,75 % |  | 129 449 070 | -0,75 % |  |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2023 | 769 784 |  |  | 769 784 |  |  |

@@ -558,12 +558,12 @@ Le dispositif d’incitation à la performance, suspendu sur la période 2016-20
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des services nationaux de transport | Prévision LFI 2019 |  | 197 000 000 | 197 000 000 | 197 000 000 |
-| + conventionnés | Consommation 2019 |  | 172 900 000 | 172 900 000 |  |
-| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services | Prévision LFI 2019 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + nationaux de transport conventionnés | Consommation 2019 | 1 182 966 |  | 1 182 966 |  |
-| 03 – Contributions versées aux régions au titre de l’exploitation des services | Prévision LFI 2019 |  | 88 200 000 | 88 200 000 | 88 200 000 |
-| + nationaux de transports antérieurement conventionnés | Consommation 2019 |  | 88 200 000 | 88 200 000 |  |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2019 |  | 197 000 000 | 197 000 000 | 197 000 000 |
+| + | Consommation 2019 |  | 172 900 000 | 172 900 000 |  |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI 2019 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2019 | 1 182 966 |  | 1 182 966 |  |
+| 03 – Contributions versées aux régions au titre de l’exploitation des services nationaux de transports antérieurement conventionnés | Prévision LFI 2019 |  | 88 200 000 | 88 200 000 | 88 200 000 |
+| + | Consommation 2019 |  | 88 200 000 | 88 200 000 |  |
 | Total des AE prévues en LFI |  | 1 000 000 | 285 200 000 | 286 200 000 | 286 200 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | -23 700 000 |  | -23 700 000 |  |
@@ -578,12 +578,12 @@ Le dispositif d’incitation à la performance, suspendu sur la période 2016-20
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des services nationaux de transport | Prévision LFI 2019 |  | 197 000 000 | 197 000 000 | 197 000 000 |
-| + conventionnés | Consommation 2019 |  | 176 866 036 | 176 866 036 |  |
-| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services | Prévision LFI 2019 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + nationaux de transport conventionnés | Consommation 2019 | 756 031 |  | 756 031 |  |
-| 03 – Contributions versées aux régions au titre de l’exploitation des services | Prévision LFI 2019 |  | 88 200 000 | 88 200 000 | 88 200 000 |
-| + nationaux de transports antérieurement conventionnés | Consommation 2019 |  | 88 200 000 | 88 200 000 |  |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2019 |  | 197 000 000 | 197 000 000 | 197 000 000 |
+| + | Consommation 2019 |  | 176 866 036 | 176 866 036 |  |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI 2019 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation 2019 | 756 031 |  | 756 031 |  |
+| 03 – Contributions versées aux régions au titre de l’exploitation des services nationaux de transports antérieurement conventionnés | Prévision LFI 2019 |  | 88 200 000 | 88 200 000 | 88 200 000 |
+| + | Consommation 2019 |  | 88 200 000 | 88 200 000 |  |
 | Total des CP prévus en LFI |  | 1 000 000 | 285 200 000 | 286 200 000 | 286 200 000 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  | -15 150 000 |  | -15 150 000 |  |
@@ -603,10 +603,10 @@ Le dispositif d’incitation à la performance, suspendu sur la période 2016-20
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des services nationaux de transport | Prévision LFI 2018 |  | 300 400 000 | 300 400 000 | 300 400 000 |
-| + conventionnés | Consommation 2018 |  | 576 100 000 |  | 576 100 000 |
-| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services | Prévision LFI 2018 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + nationaux de transport conventionnés | Consommation 2018 | 304 527 |  |  | 304 527 |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2018 |  | 300 400 000 | 300 400 000 | 300 400 000 |
+| + | Consommation 2018 |  | 576 100 000 |  | 576 100 000 |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI 2018 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + | Consommation 2018 | 304 527 |  |  | 304 527 |
 | 03 – Contributions versées aux régions au titre de l’exploitation des services nationaux de transports antérieurement conventionnés |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 1 500 000 | 300 400 000 | 301 900 000 | 301 900 000 |
 | Total des AE consommées |  | 304 527 | 576 100 000 |  | 576 404 527 |
@@ -619,10 +619,10 @@ Le dispositif d’incitation à la performance, suspendu sur la période 2016-20
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des services nationaux de transport | Prévision LFI 2018 |  | 300 400 000 | 300 400 000 | 300 400 000 |
-| + conventionnés | Consommation 2018 |  | 545 250 000 |  | 545 250 000 |
-| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services | Prévision LFI 2018 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| + nationaux de transport conventionnés | Consommation 2018 | 132 823 |  |  | 132 823 |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI 2018 |  | 300 400 000 | 300 400 000 | 300 400 000 |
+| + | Consommation 2018 |  | 545 250 000 |  | 545 250 000 |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI 2018 | 1 500 000 |  | 1 500 000 | 1 500 000 |
+| + | Consommation 2018 | 132 823 |  |  | 132 823 |
 | 03 – Contributions versées aux régions au titre de l’exploitation des services nationaux de transports antérieurement conventionnés |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 1 500 000 | 300 400 000 | 301 900 000 | 301 900 000 |
 | Total des CP consommés |  | 132 823 | 545 250 000 |  | 545 382 823 |
@@ -700,12 +700,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Contribution à l’exploitation des services | Prévision LFI |  | 197 000 000 | 197 000 000 |  | 197 000 000 | 197 000 000 |
-| + nationaux de transport conventionnés | Consommation |  | 172 900 000 | 172 900 000 |  | 176 866 036 | 176 866 036 |
-| 02 – Frais d'enquêtes, d'études et de conseil | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + relatifs à l'exploitation des services nationaux de transport conventionnés | Consommation |  | 1 182 966 | 1 182 966 |  | 756 031 | 756 031 |
-| 03 – Contributions versées aux régions au | Prévision LFI |  | 88 200 000 | 88 200 000 |  | 88 200 000 | 88 200 000 |
-| + titre de l’exploitation des services nationaux de transports antérieurement conventionnés | Consommation |  | 88 200 000 | 88 200 000 |  | 88 200 000 | 88 200 000 |
+| 01 – Contribution à l’exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 197 000 000 | 197 000 000 |  | 197 000 000 | 197 000 000 |
+| + | Consommation |  | 172 900 000 | 172 900 000 |  | 176 866 036 | 176 866 036 |
+| 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation |  | 1 182 966 | 1 182 966 |  | 756 031 | 756 031 |
+| 03 – Contributions versées aux régions au titre de l’exploitation des services nationaux de transports antérieurement conventionnés | Prévision LFI |  | 88 200 000 | 88 200 000 |  | 88 200 000 | 88 200 000 |
+| + | Consommation |  | 88 200 000 | 88 200 000 |  | 88 200 000 | 88 200 000 |
 | Total des crédits prévus en LFI * |  |  | 286 200 000 | 286 200 000 |  | 286 200 000 | 286 200 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | -23 700 000 | -23 700 000 |  | -15 150 000 | -15 150 000 |
 | Total des crédits ouverts |  |  | 262 500 000 | 262 500 000 |  | 271 050 000 | 271 050 000 |

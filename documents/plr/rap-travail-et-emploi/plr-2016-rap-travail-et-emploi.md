@@ -390,9 +390,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 | + | Consommation | 31 357 482 | 30 792 726 | 32 929 997 | 30 251 135 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI y.c. FDC et ADP | 97 308 296 | 96 704 249 | 97 308 296 | 96 704 249 |
 | + | Consommation | 96 525 719 | 76 922 784 | 96 525 719 | 76 922 784 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI y.c. FDC et ADP | 93 295 278 | 96 236 358 | 93 295 278 | 96 236 358 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi Prévision LFI y.c. FDC et ADP Consommation | Prévision LFI y.c. FDC et ADP | 93 295 278 | 96 236 358 | 93 295 278 | 96 236 358 |
 | + | Consommation | 95 848 169 | 76 797 995 | 95 848 169 | 76 797 995 |
-| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
 | 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI y.c. FDC et ADP | 288 201 820 | 289 616 540 | 288 201 820 | 289 616 540 |
 | + | Consommation | 287 586 451 | 324 975 813 | 287 586 451 | 324 975 813 |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI y.c. FDC et ADP | 21 778 813 | 21 258 213 | 21 778 813 | 21 258 213 |
@@ -1147,18 +1146,18 @@ Le taux de retour à l’emploi durable des travailleurs handicapés suivis par 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Amélioration de l’efficacité du | Prévision LFI 2016 | 1 508 885 000 | 1 811 908 575 | 3 320 793 575 | 3 320 793 575 |
-| + service public de l’emploi | Consommation 2016 | 1 480 679 349 | 1 788 118 913 | 3 268 798 262 |  |
-| › 01.01 – Indemnisation des demandeurs | Prévision LFI 2016 | 1 885 000 | 1 786 578 529 | 1 788 463 529 | 1 788 463 529 |
-| + d'emploi | Consommation 2016 | 2 960 049 | 1 774 513 568 | 1 777 473 617 |  |
-| › 01.02 – Coordination du service public de | Prévision LFI 2016 | 1 507 000 000 | 25 330 046 | 1 532 330 046 | 1 532 330 046 |
-| + l'emploi | Consommation 2016 | 1 477 719 300 | 13 605 345 | 1 491 324 645 |  |
-| 02 – Amélioration des dispositifs en | Prévision LFI 2016 | 99 467 264 | 3 858 349 731 | 3 957 816 995 | 3 957 816 995 |
-| + faveur de l’emploi des personnes les plus éloignées du marché du travail | Consommation 2016 | 96 728 090 | 5 527 382 368 | 5 624 110 458 |  |
-| › 02.01 – Insertion dans l'emploi au moyen | Prévision LFI 2016 | 48 500 000 | 2 149 770 698 | 2 198 270 698 | 2 198 270 698 |
-| + de contrats aidés | Consommation 2016 | 62 514 499 | 3 884 144 311 | 3 946 658 810 |  |
-| › 02.02 – Accompagnement des publics les | Prévision LFI 2016 | 50 967 264 | 1 708 579 033 | 1 759 546 297 | 1 759 546 297 |
-| + plus en difficultés | Consommation 2016 | 34 213 591 | 1 643 238 057 | 1 677 451 648 |  |
+| 01 – Amélioration de l’efficacité du service public de l’emploi | Prévision LFI 2016 | 1 508 885 000 | 1 811 908 575 | 3 320 793 575 | 3 320 793 575 |
+| + | Consommation 2016 | 1 480 679 349 | 1 788 118 913 | 3 268 798 262 |  |
+| › 01.01 – Indemnisation des demandeurs d'emploi | Prévision LFI 2016 | 1 885 000 | 1 786 578 529 | 1 788 463 529 | 1 788 463 529 |
+| + | Consommation 2016 | 2 960 049 | 1 774 513 568 | 1 777 473 617 |  |
+| › 01.02 – Coordination du service public de l'emploi | Prévision LFI 2016 | 1 507 000 000 | 25 330 046 | 1 532 330 046 | 1 532 330 046 |
+| + | Consommation 2016 | 1 477 719 300 | 13 605 345 | 1 491 324 645 |  |
+| 02 – Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2016 | 99 467 264 | 3 858 349 731 | 3 957 816 995 | 3 957 816 995 |
+| + | Consommation 2016 | 96 728 090 | 5 527 382 368 | 5 624 110 458 |  |
+| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés | Prévision LFI 2016 | 48 500 000 | 2 149 770 698 | 2 198 270 698 | 2 198 270 698 |
+| + | Consommation 2016 | 62 514 499 | 3 884 144 311 | 3 946 658 810 |  |
+| › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2016 | 50 967 264 | 1 708 579 033 | 1 759 546 297 | 1 759 546 297 |
+| + | Consommation 2016 | 34 213 591 | 1 643 238 057 | 1 677 451 648 |  |
 | Total des AE prévues en LFI |  | 1 608 352 264 | 5 670 258 306 | 7 278 610 570 | 7 278 610 570 |
 | Ouvertures par voie de FDC et ADP |  | \+25 078 850 |  | \+25 078 850 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+1 643 023 607 |  | \+1 643 023 607 |  |
@@ -1173,18 +1172,18 @@ Le taux de retour à l’emploi durable des travailleurs handicapés suivis par 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Amélioration de l’efficacité du | Prévision LFI 2016 | 1 508 885 000 | 1 811 908 575 | 3 320 793 575 | 3 320 793 575 |
-| + service public de l’emploi | Consommation 2016 | 1 480 679 349 | 1 793 349 423 | 3 274 028 772 |  |
-| › 01.01 – Indemnisation des demandeurs | Prévision LFI 2016 | 1 885 000 | 1 786 578 529 | 1 788 463 529 | 1 788 463 529 |
-| + d'emploi | Consommation 2016 | 2 960 049 | 1 774 513 568 | 1 777 473 617 |  |
-| › 01.02 – Coordination du service public de | Prévision LFI 2016 | 1 507 000 000 | 25 330 046 | 1 532 330 046 | 1 532 330 046 |
-| + l'emploi | Consommation 2016 | 1 477 719 300 | 18 835 855 | 1 496 555 155 |  |
-| 02 – Amélioration des dispositifs en | Prévision LFI 2016 | 100 867 264 | 4 113 992 137 | 4 214 859 401 | 4 214 859 401 |
-| + faveur de l’emploi des personnes les plus éloignées du marché du travail | Consommation 2016 | 118 235 984 | 4 940 020 490 | 5 058 256 474 |  |
-| › 02.01 – Insertion dans l'emploi au moyen | Prévision LFI 2016 | 48 500 000 | 2 432 014 224 | 2 480 514 224 | 2 480 514 224 |
-| + de contrats aidés | Consommation 2016 | 62 519 499 | 3 317 825 351 | 3 380 344 850 |  |
-| › 02.02 – Accompagnement des publics les | Prévision LFI 2016 | 52 367 264 | 1 681 977 913 | 1 734 345 177 | 1 734 345 177 |
-| + plus en difficultés | Consommation 2016 | 55 716 485 | 1 622 195 139 | 1 677 911 624 |  |
+| 01 – Amélioration de l’efficacité du service public de l’emploi | Prévision LFI 2016 | 1 508 885 000 | 1 811 908 575 | 3 320 793 575 | 3 320 793 575 |
+| + | Consommation 2016 | 1 480 679 349 | 1 793 349 423 | 3 274 028 772 |  |
+| › 01.01 – Indemnisation des demandeurs d'emploi | Prévision LFI 2016 | 1 885 000 | 1 786 578 529 | 1 788 463 529 | 1 788 463 529 |
+| + | Consommation 2016 | 2 960 049 | 1 774 513 568 | 1 777 473 617 |  |
+| › 01.02 – Coordination du service public de l'emploi | Prévision LFI 2016 | 1 507 000 000 | 25 330 046 | 1 532 330 046 | 1 532 330 046 |
+| + | Consommation 2016 | 1 477 719 300 | 18 835 855 | 1 496 555 155 |  |
+| 02 – Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2016 | 100 867 264 | 4 113 992 137 | 4 214 859 401 | 4 214 859 401 |
+| + | Consommation 2016 | 118 235 984 | 4 940 020 490 | 5 058 256 474 |  |
+| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés | Prévision LFI 2016 | 48 500 000 | 2 432 014 224 | 2 480 514 224 | 2 480 514 224 |
+| + | Consommation 2016 | 62 519 499 | 3 317 825 351 | 3 380 344 850 |  |
+| › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2016 | 52 367 264 | 1 681 977 913 | 1 734 345 177 | 1 734 345 177 |
+| + | Consommation 2016 | 55 716 485 | 1 622 195 139 | 1 677 911 624 |  |
 | Total des CP prévus en LFI |  | 1 609 752 264 | 5 925 900 712 | 7 535 652 976 | 7 535 652 976 |
 | Ouvertures par voie de FDC et ADP |  | \+25 078 850 |  | \+25 078 850 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+778 315 022 |  | \+778 315 022 |  |
@@ -1204,18 +1203,18 @@ Le taux de retour à l’emploi durable des travailleurs handicapés suivis par 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Amélioration de l’efficacité du | Prévision LFI 2015 | 1 521 387 810 | 1 900 998 220 | 3 422 386 030 | 3 422 386 030 |
-| + service public de l’emploi | Consommation 2015 | 1 508 968 430 | 2 101 142 170 |  | 3 610 110 600 |
-| › 01.01 – Indemnisation des demandeurs | Prévision LFI 2015 | 2 387 810 | 1 874 983 220 | 1 877 371 030 | 1 877 371 030 |
-| + d'emploi | Consommation 2015 | 1 968 430 | 2 082 147 528 |  | 2 084 115 958 |
-| › 01.02 – Coordination du service public de | Prévision LFI 2015 | 1 519 000 000 | 26 015 000 | 1 545 015 000 | 1 545 015 000 |
-| + l'emploi | Consommation 2015 | 1 507 000 000 | 18 994 642 |  | 1 525 994 642 |
-| 02 – Amélioration des dispositifs en | Prévision LFI 2015 | 88 514 302 | 4 429 856 286 | 4 518 370 588 | 4 518 370 588 |
-| + faveur de l’emploi des personnes les plus éloignées du marché du travail | Consommation 2015 | 92 304 778 | 5 387 150 396 |  | 5 479 455 174 |
-| › 02.01 – Insertion dans l'emploi au moyen | Prévision LFI 2015 | 43 358 102 | 3 396 373 921 | 3 439 732 023 | 3 439 732 023 |
-| + de contrats aidés | Consommation 2015 | 44 544 224 | 3 819 695 361 |  | 3 864 239 585 |
-| › 02.02 – Accompagnement des publics les | Prévision LFI 2015 | 45 156 200 | 1 033 482 365 | 1 078 638 565 | 1 078 638 565 |
-| + plus en difficultés | Consommation 2015 | 47 760 554 | 1 567 455 035 |  | 1 615 215 589 |
+| 01 – Amélioration de l’efficacité du service public de l’emploi | Prévision LFI 2015 | 1 521 387 810 | 1 900 998 220 | 3 422 386 030 | 3 422 386 030 |
+| + | Consommation 2015 | 1 508 968 430 | 2 101 142 170 |  | 3 610 110 600 |
+| › 01.01 – Indemnisation des demandeurs d'emploi | Prévision LFI 2015 | 2 387 810 | 1 874 983 220 | 1 877 371 030 | 1 877 371 030 |
+| + | Consommation 2015 | 1 968 430 | 2 082 147 528 |  | 2 084 115 958 |
+| › 01.02 – Coordination du service public de l'emploi | Prévision LFI 2015 | 1 519 000 000 | 26 015 000 | 1 545 015 000 | 1 545 015 000 |
+| + | Consommation 2015 | 1 507 000 000 | 18 994 642 |  | 1 525 994 642 |
+| 02 – Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2015 | 88 514 302 | 4 429 856 286 | 4 518 370 588 | 4 518 370 588 |
+| + | Consommation 2015 | 92 304 778 | 5 387 150 396 |  | 5 479 455 174 |
+| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés | Prévision LFI 2015 | 43 358 102 | 3 396 373 921 | 3 439 732 023 | 3 439 732 023 |
+| + | Consommation 2015 | 44 544 224 | 3 819 695 361 |  | 3 864 239 585 |
+| › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2015 | 45 156 200 | 1 033 482 365 | 1 078 638 565 | 1 078 638 565 |
+| + | Consommation 2015 | 47 760 554 | 1 567 455 035 |  | 1 615 215 589 |
 | Total des AE prévues en LFI |  | 1 609 902 112 | 6 330 854 506 | 7 940 756 618 | 7 940 756 618 |
 | Total des AE consommées |  | 1 601 273 208 | 7 488 292 566 |  | 9 089 565 774 |
 <!-- /tableau -->
@@ -1227,18 +1226,18 @@ Le taux de retour à l’emploi durable des travailleurs handicapés suivis par 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Amélioration de l’efficacité du | Prévision LFI 2015 | 1 521 387 810 | 1 900 998 220 | 3 422 386 030 | 3 422 386 030 |
-| + service public de l’emploi | Consommation 2015 | 1 508 968 430 | 2 104 960 640 |  | 3 613 929 070 |
-| › 01.01 – Indemnisation des demandeurs | Prévision LFI 2015 | 2 387 810 | 1 874 983 220 | 1 877 371 030 | 1 877 371 030 |
-| + d'emploi | Consommation 2015 | 1 968 430 | 2 082 147 528 |  | 2 084 115 958 |
-| › 01.02 – Coordination du service public de | Prévision LFI 2015 | 1 519 000 000 | 26 015 000 | 1 545 015 000 | 1 545 015 000 |
-| + l'emploi | Consommation 2015 | 1 507 000 000 | 22 813 112 |  | 1 529 813 112 |
-| 02 – Amélioration des dispositifs en | Prévision LFI 2015 | 95 914 302 | 4 121 553 428 | 4 217 467 730 | 4 217 467 730 |
-| + faveur de l’emploi des personnes les plus éloignées du marché du travail | Consommation 2015 | 108 658 358 | 4 757 831 746 |  | 4 866 490 104 |
-| › 02.01 – Insertion dans l'emploi au moyen | Prévision LFI 2015 | 43 358 102 | 3 103 133 723 | 3 146 491 825 | 3 146 491 825 |
-| + de contrats aidés | Consommation 2015 | 44 539 224 | 3 215 648 476 |  | 3 260 187 700 |
-| › 02.02 – Accompagnement des publics les | Prévision LFI 2015 | 52 556 200 | 1 018 419 705 | 1 070 975 905 | 1 070 975 905 |
-| + plus en difficultés | Consommation 2015 | 64 119 134 | 1 542 183 270 |  | 1 606 302 404 |
+| 01 – Amélioration de l’efficacité du service public de l’emploi | Prévision LFI 2015 | 1 521 387 810 | 1 900 998 220 | 3 422 386 030 | 3 422 386 030 |
+| + | Consommation 2015 | 1 508 968 430 | 2 104 960 640 |  | 3 613 929 070 |
+| › 01.01 – Indemnisation des demandeurs d'emploi | Prévision LFI 2015 | 2 387 810 | 1 874 983 220 | 1 877 371 030 | 1 877 371 030 |
+| + | Consommation 2015 | 1 968 430 | 2 082 147 528 |  | 2 084 115 958 |
+| › 01.02 – Coordination du service public de l'emploi | Prévision LFI 2015 | 1 519 000 000 | 26 015 000 | 1 545 015 000 | 1 545 015 000 |
+| + | Consommation 2015 | 1 507 000 000 | 22 813 112 |  | 1 529 813 112 |
+| 02 – Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI 2015 | 95 914 302 | 4 121 553 428 | 4 217 467 730 | 4 217 467 730 |
+| + | Consommation 2015 | 108 658 358 | 4 757 831 746 |  | 4 866 490 104 |
+| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés | Prévision LFI 2015 | 43 358 102 | 3 103 133 723 | 3 146 491 825 | 3 146 491 825 |
+| + | Consommation 2015 | 44 539 224 | 3 215 648 476 |  | 3 260 187 700 |
+| › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI 2015 | 52 556 200 | 1 018 419 705 | 1 070 975 905 | 1 070 975 905 |
+| + | Consommation 2015 | 64 119 134 | 1 542 183 270 |  | 1 606 302 404 |
 | Total des CP prévus en LFI |  | 1 617 302 112 | 6 022 551 648 | 7 639 853 760 | 7 639 853 760 |
 | Total des CP consommés |  | 1 617 626 788 | 6 862 792 386 |  | 8 480 419 174 |
 <!-- /tableau -->
@@ -1400,18 +1399,18 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Amélioration de l’efficacité du | Prévision LFI |  | 3 320 793 575 | 3 320 793 575 |  | 3 320 793 575 | 3 320 793 575 |
-| + service public de l’emploi | Consommation |  | 3 268 798 262 | 3 268 798 262 |  | 3 274 028 772 | 3 274 028 772 |
-| › 01.01 – Indemnisation des demandeurs | Prévision LFI |  | 1 788 463 529 | 1 788 463 529 |  | 1 788 463 529 | 1 788 463 529 |
-| + d'emploi | Consommation |  | 1 777 473 617 | 1 777 473 617 |  | 1 777 473 617 | 1 777 473 617 |
-| › 01.02 – Coordination du service public de | Prévision LFI |  | 1 532 330 046 | 1 532 330 046 |  | 1 532 330 046 | 1 532 330 046 |
-| + l'emploi | Consommation |  | 1 491 324 645 | 1 491 324 645 |  | 1 496 555 155 | 1 496 555 155 |
-| 02 – Amélioration des dispositifs en | Prévision LFI |  | 3 957 816 995 | 3 957 816 995 |  | 4 214 859 401 | 4 214 859 401 |
-| + faveur de l’emploi des personnes les plus éloignées du marché du travail | Consommation |  | 5 624 110 458 | 5 624 110 458 |  | 5 058 256 474 | 5 058 256 474 |
-| › 02.01 – Insertion dans l'emploi au moyen | Prévision LFI |  | 2 198 270 698 | 2 198 270 698 |  | 2 480 514 224 | 2 480 514 224 |
-| + de contrats aidés | Consommation |  | 3 946 658 810 | 3 946 658 810 |  | 3 380 344 850 | 3 380 344 850 |
-| › 02.02 – Accompagnement des publics les | Prévision LFI |  | 1 759 546 297 | 1 759 546 297 |  | 1 734 345 177 | 1 734 345 177 |
-| + plus en difficultés | Consommation |  | 1 677 451 648 | 1 677 451 648 |  | 1 677 911 624 | 1 677 911 624 |
+| 01 – Amélioration de l’efficacité du service public de l’emploi | Prévision LFI |  | 3 320 793 575 | 3 320 793 575 |  | 3 320 793 575 | 3 320 793 575 |
+| + | Consommation |  | 3 268 798 262 | 3 268 798 262 |  | 3 274 028 772 | 3 274 028 772 |
+| › 01.01 – Indemnisation des demandeurs d'emploi | Prévision LFI |  | 1 788 463 529 | 1 788 463 529 |  | 1 788 463 529 | 1 788 463 529 |
+| + | Consommation |  | 1 777 473 617 | 1 777 473 617 |  | 1 777 473 617 | 1 777 473 617 |
+| › 01.02 – Coordination du service public de l'emploi | Prévision LFI |  | 1 532 330 046 | 1 532 330 046 |  | 1 532 330 046 | 1 532 330 046 |
+| + | Consommation |  | 1 491 324 645 | 1 491 324 645 |  | 1 496 555 155 | 1 496 555 155 |
+| 02 – Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | Prévision LFI |  | 3 957 816 995 | 3 957 816 995 |  | 4 214 859 401 | 4 214 859 401 |
+| + | Consommation |  | 5 624 110 458 | 5 624 110 458 |  | 5 058 256 474 | 5 058 256 474 |
+| › 02.01 – Insertion dans l'emploi au moyen de contrats aidés | Prévision LFI |  | 2 198 270 698 | 2 198 270 698 |  | 2 480 514 224 | 2 480 514 224 |
+| + | Consommation |  | 3 946 658 810 | 3 946 658 810 |  | 3 380 344 850 | 3 380 344 850 |
+| › 02.02 – Accompagnement des publics les plus en difficultés | Prévision LFI |  | 1 759 546 297 | 1 759 546 297 |  | 1 734 345 177 | 1 734 345 177 |
+| + | Consommation |  | 1 677 451 648 | 1 677 451 648 |  | 1 677 911 624 | 1 677 911 624 |
 | Total des crédits prévus en LFI |  |  | 7 278 610 570 | 7 278 610 570 |  | 7 535 652 976 | 7 535 652 976 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+1 668 102 457 | \+1 668 102 457 | 0 | \+803 393 872 | \+803 393 872 |
 | Total des crédits ouverts |  | 0 | 8 946 713 027 | 8 946 713 027 | 0 | 8 339 046 848 | 8 339 046 848 |
@@ -3664,27 +3663,23 @@ Le taux de pérennité, certes en baisse, demeure supérieur au taux de pérenni
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI 2016 | 9 193 000 | 811 358 649 |  | 820 551 649 | 820 551 649 |
+| 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2016 | 9 193 000 | 811 358 649 |  | 820 551 649 | 820 551 649 |
 | + | Consommation 2016 | 4 088 498 | 3 332 861 970 | -20 000 000 | 3 316 950 468 |  |
-| + économiques sur l'emploi |  |  |  |  |  |  |
 | 01.01 – Développement de l’emploi en TPE- |  | 9 000 000 | 114 365 204 |  | 123 365 204 | 123 365 204 |
 | PME(libellé modifié) |  | 3 351 114 | 3 041 582 123 | -20 000 000 | 3 024 933 237 |  |
-| 01.02 – Implication des branches et des entreprises dans la prévention du | Prévision LFI 2016 | 193 000 | 696 993 445 |  | 697 186 445 | 697 186 445 |
+| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2016 | 193 000 | 696 993 445 |  | 697 186 445 | 697 186 445 |
 | + | Consommation 2016 | 737 384 | 291 279 847 |  | 292 017 231 |  |
-| + licenciement et le reclassement des salariés |  |  |  |  |  |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des | Prévision LFI 2016 | 8 637 400 | 1 719 149 188 |  | 1 727 786 588 | 1 727 786 588 |
 | + | Consommation 2016 | 5 888 233 | 2 703 754 571 |  | 2 709 642 804 |  |
 | qualifications et la reconnaissance des compétences |  |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2016 |  | 2 922 209 |  | 2 922 209 | 2 922 209 |
 | + | Consommation 2016 | 12 000 | 985 961 |  | 997 961 |  |
-| › 02.04 – Amélioration de l'accès à la qualification par le développement de | Prévision LFI 2016 | 8 637 400 | 1 716 226 979 |  | 1 724 864 379 | 1 724 864 379 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2016 | 8 637 400 | 1 716 226 979 |  | 1 724 864 379 | 1 724 864 379 |
 | + | Consommation 2016 | 5 876 233 | 2 702 768 610 |  | 2 708 644 843 |  |
-| + l'alternance et de la certification |  |  |  |  |  |  |
 | 03 – Développement de l'emploi | Prévision LFI 2016 |  | 908 367 050 |  | 908 367 050 | 908 367 050 |
 | + | Consommation 2016 | 1 271 485 | 1 061 464 176 |  | 1 062 735 661 |  |
-| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de | Prévision LFI 2016 |  | 842 383 813 |  | 842 383 813 | 842 383 813 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2016 |  | 842 383 813 |  | 842 383 813 | 842 383 813 |
 | + | Consommation 2016 |  | 988 004 657 |  | 988 004 657 |  |
-| + secteurs à forts potentiels d'emploi |  |  |  |  |  |  |
 | › 03.02 – Promotion de l'activité | Prévision LFI 2016 |  | 65 983 237 |  | 65 983 237 | 65 983 237 |
 | + | Consommation 2016 | 1 271 485 | 73 459 519 |  | 74 731 004 |  |
 | Total des AE prévues en LFI |  | 17 830 400 | 3 438 874 887 |  | 3 456 705 287 | 3 456 705 287 |
@@ -3704,27 +3699,23 @@ Le taux de pérennité, certes en baisse, demeure supérieur au taux de pérenni
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI 2016 | 9 193 000 | 753 636 377 |  | 762 829 377 | 762 829 377 |
+| 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI 2016 | 9 193 000 | 753 636 377 |  | 762 829 377 | 762 829 377 |
 | + | Consommation 2016 | 5 893 848 | 871 467 458 | -20 000 000 | 857 361 306 |  |
-| + économiques sur l'emploi |  |  |  |  |  |  |
 | 01.01 – Développement de l’emploi en TPE- |  | 9 000 000 | 132 302 756 |  | 141 302 756 | 141 302 756 |
 | PME(libellé modifié) |  | 5 200 841 | 582 151 823 | -20 000 000 | 567 352 664 |  |
-| 01.02 – Implication des branches et des entreprises dans la prévention du | Prévision LFI 2016 | 193 000 | 621 333 621 |  | 621 526 621 | 621 526 621 |
+| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2016 | 193 000 | 621 333 621 |  | 621 526 621 | 621 526 621 |
 | + | Consommation 2016 | 693 007 | 289 315 635 |  | 290 008 642 |  |
-| + licenciement et le reclassement des salariés |  |  |  |  |  |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des | Prévision LFI 2016 | 8 637 400 | 1 632 989 403 |  | 1 641 626 803 | 1 641 626 803 |
 | + | Consommation 2016 | 7 551 815 | 1 971 327 169 |  | 1 978 878 984 |  |
 | qualifications et la reconnaissance des compétences |  |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2016 |  | 2 922 209 |  | 2 922 209 | 2 922 209 |
 | + | Consommation 2016 | 8 760 | 1 048 038 |  | 1 056 798 |  |
-| › 02.04 – Amélioration de l'accès à la qualification par le développement de | Prévision LFI 2016 | 8 637 400 | 1 630 067 194 |  | 1 638 704 594 | 1 638 704 594 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2016 | 8 637 400 | 1 630 067 194 |  | 1 638 704 594 | 1 638 704 594 |
 | + | Consommation 2016 | 7 543 055 | 1 970 279 131 |  | 1 977 822 186 |  |
-| + l'alternance et de la certification |  |  |  |  |  |  |
 | 03 – Développement de l'emploi | Prévision LFI 2016 |  | 905 108 333 |  | 905 108 333 | 905 108 333 |
 | + | Consommation 2016 | 1 552 613 | 1 054 269 832 |  | 1 055 822 445 |  |
-| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de | Prévision LFI 2016 |  | 842 383 813 |  | 842 383 813 | 842 383 813 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2016 |  | 842 383 813 |  | 842 383 813 | 842 383 813 |
 | + | Consommation 2016 |  | 987 959 635 |  | 987 959 635 |  |
-| + secteurs à forts potentiels d'emploi |  |  |  |  |  |  |
 | › 03.02 – Promotion de l'activité | Prévision LFI 2016 |  | 62 724 520 |  | 62 724 520 | 62 724 520 |
 | + | Consommation 2016 | 1 552 613 | 66 310 197 |  | 67 862 810 |  |
 | Total des CP prévus en LFI |  | 17 830 400 | 3 291 734 113 |  | 3 309 564 513 | 3 309 564 513 |
@@ -3749,24 +3740,21 @@ Le taux de pérennité, certes en baisse, demeure supérieur au taux de pérenni
 | 01 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI 2015 | 11 617 600 | 777 006 060 |  | 788 623 660 | 788 623 660 |
 | + | Consommation 2015 | 7 328 027 | 660 726 775 |  |  | 668 054 802 |
 | économiques sur l'emploi |  |  |  |  |  |  |
-| › 01.01 – Développement de l’emploi en | Prévision LFI 2015 | 11 334 600 | 460 311 000 |  | 471 645 600 | 471 645 600 |
-| + TPE-PME(libellé modifié) | Consommation 2015 | 6 173 485 | 39 589 239 |  |  | 45 762 724 |
-| › 01.02 – Implication des branches et des entreprises dans la prévention du | Prévision LFI 2015 | 283 000 | 316 695 060 |  | 316 978 060 | 316 978 060 |
+| › 01.01 – Développement de l’emploi en TPE-PME(libellé modifié) | Prévision LFI 2015 | 11 334 600 | 460 311 000 |  | 471 645 600 | 471 645 600 |
+| + | Consommation 2015 | 6 173 485 | 39 589 239 |  |  | 45 762 724 |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2015 | 283 000 | 316 695 060 |  | 316 978 060 | 316 978 060 |
 | + | Consommation 2015 | 1 154 542 | 621 137 536 |  |  | 622 292 078 |
-| + licenciement et le reclassement des salariés |  |  |  |  |  |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des | Prévision LFI 2015 | 8 637 400 | 1 518 190 492 |  | 1 526 827 892 | 1 526 827 892 |
 | + | Consommation 2015 | 7 934 865 | 1 420 718 770 | 457 373 |  | 1 429 111 008 |
 | qualifications et la reconnaissance des compétences |  |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2015 |  | 2 907 909 |  | 2 907 909 | 2 907 909 |
 | + | Consommation 2015 | 18 347 | 833 906 |  |  | 852 253 |
-| › 02.04 – Amélioration de l'accès à la qualification par le développement de | Prévision LFI 2015 | 8 637 400 | 1 515 282 583 |  | 1 523 919 983 | 1 523 919 983 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2015 | 8 637 400 | 1 515 282 583 |  | 1 523 919 983 | 1 523 919 983 |
 | + | Consommation 2015 | 7 916 518 | 1 419 884 864 | 457 373 |  | 1 428 258 755 |
-| + l'alternance et de la certification |  |  |  |  |  |  |
 | 03 – Développement de l'emploi | Prévision LFI 2015 |  | 795 653 913 |  | 795 653 913 | 795 653 913 |
 | + | Consommation 2015 | 1 719 449 | 727 172 675 |  |  | 728 892 124 |
-| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires | Prévision LFI 2015 |  | 632 587 692 |  | 632 587 692 | 632 587 692 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2015 |  | 632 587 692 |  | 632 587 692 | 632 587 692 |
 | + | Consommation 2015 | 104 | 614 365 441 |  |  | 614 365 545 |
-| + et de secteurs à forts potentiels d'emploi |  |  |  |  |  |  |
 | › 03.02 – Promotion de l'activité | Prévision LFI 2015 |  | 163 066 221 |  | 163 066 221 | 163 066 221 |
 | + | Consommation 2015 | 1 719 345 | 112 807 234 |  |  | 114 526 579 |
 | Total des AE prévues en LFI |  | 20 255 000 | 3 090 850 465 |  | 3 111 105 465 | 3 111 105 465 |
@@ -3786,24 +3774,21 @@ Le taux de pérennité, certes en baisse, demeure supérieur au taux de pérenni
 | 01 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI 2015 | 11 617 600 | 545 306 060 |  | 556 923 660 | 556 923 660 |
 | + | Consommation 2015 | 8 089 714 | 608 017 599 |  |  | 616 107 313 |
 | économiques sur l'emploi |  |  |  |  |  |  |
-| › 01.01 – Développement de l’emploi en | Prévision LFI 2015 | 11 334 600 | 228 611 000 |  | 239 945 600 | 239 945 600 |
-| + TPE-PME(libellé modifié) | Consommation 2015 | 7 539 476 | 66 184 807 |  |  | 73 724 283 |
-| › 01.02 – Implication des branches et des entreprises dans la prévention du | Prévision LFI 2015 | 283 000 | 316 695 060 |  | 316 978 060 | 316 978 060 |
+| › 01.01 – Développement de l’emploi en TPE-PME(libellé modifié) | Prévision LFI 2015 | 11 334 600 | 228 611 000 |  | 239 945 600 | 239 945 600 |
+| + | Consommation 2015 | 7 539 476 | 66 184 807 |  |  | 73 724 283 |
+| › 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI 2015 | 283 000 | 316 695 060 |  | 316 978 060 | 316 978 060 |
 | + | Consommation 2015 | 550 238 | 541 832 792 |  |  | 542 383 030 |
-| + licenciement et le reclassement des salariés |  |  |  |  |  |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des | Prévision LFI 2015 | 8 637 400 | 1 518 190 493 |  | 1 526 827 893 | 1 526 827 893 |
 | + | Consommation 2015 | 18 979 760 | 1 492 558 561 | 457 373 |  | 1 511 995 694 |
 | qualifications et la reconnaissance des compétences |  |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI 2015 |  | 2 907 909 |  | 2 907 909 | 2 907 909 |
 | + | Consommation 2015 | 30 957 | 1 431 411 |  |  | 1 462 368 |
-| › 02.04 – Amélioration de l'accès à la qualification par le développement de | Prévision LFI 2015 | 8 637 400 | 1 515 282 584 |  | 1 523 919 984 | 1 523 919 984 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI 2015 | 8 637 400 | 1 515 282 584 |  | 1 523 919 984 | 1 523 919 984 |
 | + | Consommation 2015 | 18 948 803 | 1 491 127 150 | 457 373 |  | 1 510 533 326 |
-| + l'alternance et de la certification |  |  |  |  |  |  |
 | 03 – Développement de l'emploi | Prévision LFI 2015 |  | 792 158 499 |  | 792 158 499 | 792 158 499 |
 | + | Consommation 2015 | 1 401 876 | 683 449 591 |  |  | 684 851 467 |
-| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires | Prévision LFI 2015 |  | 632 587 692 |  | 632 587 692 | 632 587 692 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI 2015 |  | 632 587 692 |  | 632 587 692 | 632 587 692 |
 | + | Consommation 2015 | 104 | 614 415 273 |  |  | 614 415 377 |
-| + et de secteurs à forts potentiels d'emploi |  |  |  |  |  |  |
 | › 03.02 – Promotion de l'activité | Prévision LFI 2015 |  | 159 570 807 |  | 159 570 807 | 159 570 807 |
 | + | Consommation 2015 | 1 401 772 | 69 034 318 |  |  | 70 436 090 |
 | Total des CP prévus en LFI |  | 20 255 000 | 2 855 655 052 |  | 2 875 910 052 | 2 875 910 052 |
@@ -4006,27 +3991,23 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Anticipation et accompagnement des conséquences des mutations | Prévision LFI |  | 820 551 649 | 820 551 649 |  | 762 829 377 | 762 829 377 |
+| 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi | Prévision LFI |  | 820 551 649 | 820 551 649 |  | 762 829 377 | 762 829 377 |
 | + | Consommation |  | 3 316 950 468 | 3 316 950 468 |  | 857 361 306 | 857 361 306 |
-| + économiques sur l'emploi |  |  |  |  |  |  |  |
 | 01.01 – Développement de l’emploi en |  |  | 123 365 204 | 123 365 204 |  | 141 302 756 | 141 302 756 |
 | TPE-PME(libellé modifié) |  |  | 3 024 933 237 | 3 024 933 237 |  | 567 352 664 | 567 352 664 |
-| 01.02 – Implication des branches et des entreprises dans la prévention du | Prévision LFI |  | 697 186 445 | 697 186 445 |  | 621 526 621 | 621 526 621 |
+| 01.02 – Implication des branches et des entreprises dans la prévention du licenciement et le reclassement des salariés | Prévision LFI |  | 697 186 445 | 697 186 445 |  | 621 526 621 | 621 526 621 |
 | + | Consommation |  | 292 017 231 | 292 017 231 |  | 290 008 642 | 290 008 642 |
-| + licenciement et le reclassement des salariés |  |  |  |  |  |  |  |
 | 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des | Prévision LFI |  | 1 727 786 588 | 1 727 786 588 |  | 1 641 626 803 | 1 641 626 803 |
 | + | Consommation |  | 2 709 642 804 | 2 709 642 804 |  | 1 978 878 984 | 1 978 878 984 |
 | qualifications et la reconnaissance des compétences |  |  |  |  |  |  |  |
 | › 02.03 – Reconnaissance des compétences acquises par les personnes | Prévision LFI |  | 2 922 209 | 2 922 209 |  | 2 922 209 | 2 922 209 |
 | + | Consommation |  | 997 961 | 997 961 |  | 1 056 798 | 1 056 798 |
-| › 02.04 – Amélioration de l'accès à la qualification par le développement de | Prévision LFI |  | 1 724 864 379 | 1 724 864 379 |  | 1 638 704 594 | 1 638 704 594 |
+| › 02.04 – Amélioration de l'accès à la qualification par le développement de l'alternance et de la certification | Prévision LFI |  | 1 724 864 379 | 1 724 864 379 |  | 1 638 704 594 | 1 638 704 594 |
 | + | Consommation |  | 2 708 644 843 | 2 708 644 843 |  | 1 977 822 186 | 1 977 822 186 |
-| + l'alternance et de la certification |  |  |  |  |  |  |  |
 | 03 – Développement de l'emploi | Prévision LFI |  | 908 367 050 | 908 367 050 |  | 905 108 333 | 905 108 333 |
 | + | Consommation |  | 1 062 735 661 | 1 062 735 661 |  | 1 055 822 445 | 1 055 822 445 |
-| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires | Prévision LFI |  | 842 383 813 | 842 383 813 |  | 842 383 813 | 842 383 813 |
+| › 03.01 – Baisse du coût du travail pour faciliter le développement de territoires et de secteurs à forts potentiels d'emploi | Prévision LFI |  | 842 383 813 | 842 383 813 |  | 842 383 813 | 842 383 813 |
 | + | Consommation |  | 988 004 657 | 988 004 657 |  | 987 959 635 | 987 959 635 |
-| + et de secteurs à forts potentiels d'emploi |  |  |  |  |  |  |  |
 | › 03.02 – Promotion de l'activité | Prévision LFI |  | 65 983 237 | 65 983 237 |  | 62 724 520 | 62 724 520 |
 | + | Consommation |  | 74 731 004 | 74 731 004 |  | 67 862 810 | 67 862 810 |
 | Total des crédits prévus en LFI |  |  | 3 456 705 287 | 3 456 705 287 |  | 3 309 564 513 | 3 309 564 513 |
@@ -7366,9 +7347,8 @@ L’indicateur 3.2 indique une augmentation significative des retombées média 
 | + | Consommation 2016 | 4 271 | 30 775 155 |  | 13 300 | 30 792 726 |  |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2016 | 96 704 249 |  |  |  | 96 704 249 | 96 704 249 |
 | + | Consommation 2016 | 76 922 784 |  |  |  | 76 922 784 |  |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et | Prévision LFI 2016 | 96 236 358 |  |  |  | 96 236 358 | 96 236 358 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2016 | 96 236 358 |  |  |  | 96 236 358 | 96 236 358 |
 | + | Consommation 2016 | 76 797 995 |  |  |  | 76 797 995 |  |
-| + développement de l'emploi |  |  |  |  |  |  |  |
 | 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI 2016 | 289 616 540 |  |  |  | 289 616 540 | 289 616 540 |
 | + | Consommation 2016 | 324 975 813 |  |  |  | 324 975 813 |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI 2016 | 21 258 213 |  |  |  | 21 258 213 | 21 258 213 |
@@ -7408,9 +7388,8 @@ L’indicateur 3.2 indique une augmentation significative des retombées média 
 | + | Consommation 2016 | 4 271 | 30 233 564 |  | 13 300 | 30 251 135 |  |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2016 | 96 704 249 |  |  |  | 96 704 249 | 96 704 249 |
 | + | Consommation 2016 | 76 922 784 |  |  |  | 76 922 784 |  |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et | Prévision LFI 2016 | 96 236 358 |  |  |  | 96 236 358 | 96 236 358 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2016 | 96 236 358 |  |  |  | 96 236 358 | 96 236 358 |
 | + | Consommation 2016 | 76 797 995 |  |  |  | 76 797 995 |  |
-| + développement de l'emploi |  |  |  |  |  |  |  |
 | 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI 2016 | 289 616 540 |  |  |  | 289 616 540 | 289 616 540 |
 | + | Consommation 2016 | 324 975 813 |  |  |  | 324 975 813 |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI 2016 | 21 258 213 |  |  |  | 21 258 213 | 21 258 213 |
@@ -7452,12 +7431,10 @@ L’indicateur 3.2 indique une augmentation significative des retombées média 
 | + | Consommation 2015 | 22 909 | 31 319 453 | 15 120 |  |  | 31 357 482 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2015 | 97 308 296 |  |  |  | 97 308 296 | 97 308 296 |
 | + | Consommation 2015 | 96 525 589 | 130 |  |  |  | 96 525 719 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI 2015 | 93 295 278 |  |  |  | 93 295 278 | 93 295 278 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2015 | 93 295 278 |  |  |  | 93 295 278 | 93 295 278 |
 | + | Consommation 2015 | 95 848 169 |  |  |  |  | 95 848 169 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de | Prévision LFI 2015 | 288 201 820 |  |  |  | 288 201 820 | 288 201 820 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI 2015 | 288 201 820 |  |  |  | 288 201 820 | 288 201 820 |
 | + | Consommation 2015 | 287 586 451 |  |  |  |  | 287 586 451 |
-| + l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI 2015 | 21 778 813 |  |  |  | 21 778 813 | 21 778 813 |
 | + | Consommation 2015 | 20 814 756 |  |  |  |  | 20 814 756 |
 | 18 – Personnels transversaux et de soutien | Prévision LFI 2015 | 127 906 553 |  |  |  | 127 906 553 | 127 906 553 |
@@ -7492,12 +7469,10 @@ L’indicateur 3.2 indique une augmentation significative des retombées média 
 | + | Consommation 2015 | 22 909 | 32 891 968 | 15 120 |  |  | 32 929 997 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI 2015 | 97 308 296 |  |  |  | 97 308 296 | 97 308 296 |
 | + | Consommation 2015 | 96 525 589 | 130 |  |  |  | 96 525 719 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI 2015 | 93 295 278 |  |  |  | 93 295 278 | 93 295 278 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI 2015 | 93 295 278 |  |  |  | 93 295 278 | 93 295 278 |
 | + | Consommation 2015 | 95 848 169 |  |  |  |  | 95 848 169 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de | Prévision LFI 2015 | 288 201 820 |  |  |  | 288 201 820 | 288 201 820 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI 2015 | 288 201 820 |  |  |  | 288 201 820 | 288 201 820 |
 | + | Consommation 2015 | 287 586 451 |  |  |  |  | 287 586 451 |
-| + l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI 2015 | 21 778 813 |  |  |  | 21 778 813 | 21 778 813 |
 | + | Consommation 2015 | 20 814 756 |  |  |  |  | 20 814 756 |
 | 18 – Personnels transversaux et de soutien | Prévision LFI 2015 | 127 906 553 |  |  |  | 127 906 553 | 127 906 553 |
@@ -7728,12 +7703,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 4 271 | 30 788 455 | 30 792 726 | 4 271 | 30 246 864 | 30 251 135 |
 | 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi | Prévision LFI | 96 704 249 | 0 | 96 704 249 | 96 704 249 | 0 | 96 704 249 |
 | + | Consommation | 76 922 784 | 0 | 76 922 784 | 76 922 784 | 0 | 76 922 784 |
-| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des | Prévision LFI | 96 236 358 | 0 | 96 236 358 | 96 236 358 | 0 | 96 236 358 |
+| 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi | Prévision LFI | 96 236 358 | 0 | 96 236 358 | 96 236 358 | 0 | 96 236 358 |
 | + | Consommation | 76 797 995 | 0 | 76 797 995 | 76 797 995 | 0 | 76 797 995 |
-| + mutations économiques et développement de l'emploi |  |  |  |  |  |  |  |
-| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité | Prévision LFI | 289 616 540 | 0 | 289 616 540 | 289 616 540 | 0 | 289 616 540 |
+| 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail | Prévision LFI | 289 616 540 | 0 | 289 616 540 | 289 616 540 | 0 | 289 616 540 |
 | + | Consommation | 324 975 813 | 0 | 324 975 813 | 324 975 813 | 0 | 324 975 813 |
-| + de l'emploi et des relations du travail |  |  |  |  |  |  |  |
 | 17 – Personnels de statistiques, études et recherche | Prévision LFI | 21 258 213 | 0 | 21 258 213 | 21 258 213 | 0 | 21 258 213 |
 | + | Consommation | 21 115 493 | 0 | 21 115 493 | 21 115 493 | 0 | 21 115 493 |
 | 18 – Personnels transversaux et de soutien | Prévision LFI | 121 539 962 | 0 | 121 539 962 | 121 539 962 | 0 | 121 539 962 |

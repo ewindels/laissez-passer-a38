@@ -985,9 +985,8 @@ La maturité des démarches qualité se révèle dans l’autonomisation croissa
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2015 | 162 381 999 |  |  |  |  | 162 381 999 | 162 381 999 |
 | + | Consommation 2015 | 200 444 479 |  | 0 |  |  | 200 444 479 |  |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | Prévision LFI 2015 | 629 382 325 | 10 370 178 |  |  |  | 639 752 503 | 685 752 503 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2015 | 629 382 325 | 10 370 178 |  |  |  | 639 752 503 | 685 752 503 |
 | + | Consommation 2015 | 643 290 016 | 19 832 991 | 0 | 31 523 672 |  | 694 646 679 |  |
-| + délivrance des titres |  |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2015 | 149 171 822 |  |  |  |  | 149 171 822 | 149 171 822 |
 | + | Consommation 2015 | 167 346 296 | 3 993 | 0 |  |  | 167 350 289 |  |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2015 | 526 885 747 | 10 625 506 | 3 071 200 |  |  | 540 582 453 | 550 366 328 |
@@ -1010,9 +1009,8 @@ La maturité des démarches qualité se révèle dans l’autonomisation croissa
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2015 | 162 381 999 |  |  |  |  | 162 381 999 | 162 381 999 |
 | + | Consommation 2015 | 200 444 479 |  | -482 |  |  | 200 443 997 |  |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | Prévision LFI 2015 | 629 382 325 | 10 370 178 |  |  |  | 639 752 503 | 685 752 503 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2015 | 629 382 325 | 10 370 178 |  |  |  | 639 752 503 | 685 752 503 |
 | + | Consommation 2015 | 643 290 016 | 22 020 335 | 126 176 | 31 523 672 |  | 696 960 199 |  |
-| + délivrance des titres |  |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2015 | 149 171 822 |  |  |  |  | 149 171 822 | 149 171 822 |
 | + | Consommation 2015 | 167 346 296 | 3 993 | -191 |  |  | 167 350 098 |  |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2015 | 526 885 747 | 10 625 506 | 3 071 200 |  |  | 540 582 453 | 550 366 328 |
@@ -1040,9 +1038,8 @@ La maturité des démarches qualité se révèle dans l’autonomisation croissa
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2014 | 174 105 039 |  |  |  |  | 174 105 039 | 174 105 039 |
 | + | Consommation 2014 | 185 423 425 |  |  |  |  |  | 185 423 425 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | Prévision LFI 2014 | 625 014 898 | 11 657 732 |  |  |  | 636 672 630 | 682 672 630 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2014 | 625 014 898 | 11 657 732 |  |  |  | 636 672 630 | 682 672 630 |
 | + | Consommation 2014 | 646 872 993 | 23 826 905 | 164 259 | 20 277 693 |  |  | 691 141 850 |
-| + délivrance des titres |  |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2014 | 157 907 728 |  |  |  |  | 157 907 728 | 158 407 728 |
 | + | Consommation 2014 | 156 926 012 | 8 672 |  |  |  |  | 156 934 684 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2014 | 514 418 630 | 12 675 313 | 3 571 200 |  |  | 530 665 143 | 550 243 643 |
@@ -1064,9 +1061,8 @@ Consommations sur le titre 4 : 25
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2014 | 174 105 039 |  |  |  |  | 174 105 039 | 174 105 039 |
 | + | Consommation 2014 | 185 423 425 |  |  |  |  |  | 185 423 425 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | Prévision LFI 2014 | 625 014 898 | 11 657 732 |  |  |  | 636 672 630 | 682 672 630 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2014 | 625 014 898 | 11 657 732 |  |  |  | 636 672 630 | 682 672 630 |
 | + | Consommation 2014 | 646 872 993 | 23 455 883 | 89 417 | 20 277 693 |  |  | 690 695 986 |
-| + délivrance des titres |  |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2014 | 157 907 728 |  |  |  |  | 157 907 728 | 158 407 728 |
 | + | Consommation 2014 | 156 926 012 | 8 672 |  |  |  |  | 156 934 684 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2014 | 514 418 630 | 12 675 313 | 3 571 200 |  |  | 530 665 143 | 550 243 643 |
@@ -1289,9 +1285,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI | 162 381 999 | 0 | 162 381 999 | 162 381 999 | 0 | 162 381 999 |
 | + | Consommation | 200 444 479 | 0 | 200 444 479 | 200 444 479 | -482 | 200 443 997 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | Prévision LFI | 629 382 325 | 10 370 178 | 685 752 503 | 629 382 325 | 10 370 178 | 685 752 503 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI | 629 382 325 | 10 370 178 | 685 752 503 | 629 382 325 | 10 370 178 | 685 752 503 |
 | + | Consommation | 643 290 016 | 51 356 663 | 694 646 679 | 643 290 016 | 53 670 183 | 696 960 199 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI | 149 171 822 | 0 | 149 171 822 | 149 171 822 | 0 | 149 171 822 |
 | + | Consommation | 167 346 296 | 3 993 | 167 350 289 | 167 346 296 | 3 802 | 167 350 098 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI | 526 885 747 | 13 696 706 | 550 366 328 | 526 885 747 | 13 696 706 | 550 366 328 |
@@ -2771,9 +2766,8 @@ Comme l’année précédente, les comptes des partis politiques ont été publi
 | + | Consommation 2014 |  |  |  | 63 095 220 |  | 63 095 220 |
 | 02 – Organisation des élections | Prévision LFI 2014 | 25 538 000 | 190 396 342 |  | 20 630 000 | 236 564 342 | 236 564 342 |
 | + | Consommation 2014 | 12 851 405 | 178 848 390 | 274 111 | 18 501 369 |  | 210 475 275 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2014 | 4 008 081 | 887 491 |  |  | 4 895 572 | 4 895 572 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2014 | 4 008 081 | 887 491 |  |  | 4 895 572 | 4 895 572 |
 | + | Consommation 2014 | 3 281 490 | 880 634 |  |  |  | 4 162 124 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI 2014 |  | 0 | 660 000 | 1 454 700 | 2 114 700 | 2 114 700 |
 | + | Consommation 2014 |  | 228 522 | 483 694 | 1 403 543 |  | 2 115 759 |
 | 05 – Vie associative | Prévision LFI 2014 |  | 44 167 | 35 000 |  | 79 167 | 79 167 |
@@ -2793,9 +2787,8 @@ Comme l’année précédente, les comptes des partis politiques ont été publi
 | + | Consommation 2014 |  |  |  | 63 095 220 |  | 63 095 220 |
 | 02 – Organisation des élections | Prévision LFI 2014 | 25 538 000 | 189 882 130 |  | 20 630 000 | 236 050 130 | 236 050 130 |
 | + | Consommation 2014 | 12 851 405 | 176 650 620 | 17 643 | 18 501 219 |  | 208 020 887 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2014 | 4 008 081 | 2 042 442 |  |  | 6 050 523 | 6 050 523 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2014 | 4 008 081 | 2 042 442 |  |  | 6 050 523 | 6 050 523 |
 | + | Consommation 2014 | 3 281 490 | 2 028 965 |  |  |  | 5 310 455 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI 2014 |  | 0 | 660 000 | 1 454 700 | 2 114 700 | 2 114 700 |
 | + | Consommation 2014 |  | 210 649 | 401 455 | 1 403 543 |  | 2 015 647 |
 | 05 – Vie associative | Prévision LFI 2014 |  | 44 167 | 35 000 |  | 79 167 | 79 167 |
@@ -2912,9 +2905,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 63 094 728 | 63 094 728 |  | 63 094 728 | 63 094 728 |
 | 02 – Organisation des élections | Prévision LFI | 38 188 000 | 323 731 262 | 361 919 262 | 38 188 000 | 323 335 262 | 361 523 262 |
 | + | Consommation | 5 883 430 | 230 841 534 | 236 724 964 | 5 883 430 | 189 591 754 | 195 475 184 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI | 4 244 700 | 1 345 049 | 5 589 749 | 4 244 700 | 2 500 000 | 6 744 700 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI | 4 244 700 | 1 345 049 | 5 589 749 | 4 244 700 | 2 500 000 | 6 744 700 |
 | + | Consommation | 4 146 231 | 1 342 951 | 5 489 182 | 4 146 231 | 2 512 053 | 6 658 284 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI |  | 2 081 287 | 2 081 287 |  | 2 081 287 | 2 081 287 |
 | + | Consommation |  | 3 307 243 | 3 307 243 |  | 2 387 041 | 2 387 041 |
 | 05 – Vie associative | Prévision LFI |  | 128 000 | 128 000 |  | 128 000 | 128 000 |

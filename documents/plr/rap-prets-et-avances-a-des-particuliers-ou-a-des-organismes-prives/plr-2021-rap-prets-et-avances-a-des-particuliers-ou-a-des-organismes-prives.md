@@ -905,10 +905,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prêts pour le développement | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| + économique et social | Consommation |  | 392 400 000 | 392 400 000 |  | 332 000 000 | 332 000 000 |
-| 02 – Prêts participatifs pour le | Prévision LFI |  |  | 0 |  |  | 0 |
-| + développement économique et social | Consommation |  | 18 708 448 | 18 708 448 |  | 18 708 448 | 18 708 448 |
+| 01 – Prêts pour le développement économique et social | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| + | Consommation |  | 392 400 000 | 392 400 000 |  | 332 000 000 | 332 000 000 |
+| 02 – Prêts participatifs pour le développement économique et social | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 18 708 448 | 18 708 448 |  | 18 708 448 | 18 708 448 |
 | Total des crédits prévus en LFI * |  | 0 | 75 000 000 | 75 000 000 | 0 | 75 000 000 | 75 000 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+1 194 328 500 | \+1 194 328 500 |  | \+1 291 628 500 | \+1 291 628 500 |
 | Total des crédits ouverts |  | 0 | 1 269 328 500 | 1 269 328 500 | 0 | 1 366 628 500 | 1 366 628 500 |

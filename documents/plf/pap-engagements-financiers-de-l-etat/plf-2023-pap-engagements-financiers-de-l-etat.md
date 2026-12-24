@@ -250,8 +250,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P
 <!-- tableau id=p010-t250 pages=10 lignes="LFI 2022|PLF 2023" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État | LFI 2022 | 38 656 000 000 |  |  | 38 656 000 000 |  |  |
-| + (crédits évaluatifs) | PLF 2023 | 50 825 000 000 | \+31,48 % |  | 50 825 000 000 | \+31,48 % |  |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | LFI 2022 | 38 656 000 000 |  |  | 38 656 000 000 |  |  |
+| + | PLF 2023 | 50 825 000 000 | \+31,48 % |  | 50 825 000 000 | \+31,48 % |  |
 | 01 – Dette | LFI 2022 | 37 447 000 000 |  |  | 37 447 000 000 |  |  |
 | + | PLF 2023 | 49 957 000 000 | \+33,41 % |  | 49 957 000 000 | \+33,41 % |  |
 | 03 – Trésorerie | LFI 2022 | 1 209 000 000 |  |  | 1 209 000 000 |  |  |
@@ -304,8 +304,8 @@ Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P
 <!-- tableau id=p011-t250 pages=11-12 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État | LFI 2022 | 38 656 000 000 |  |  | 38 656 000 000 |  |  |
-| + (crédits évaluatifs) | PLF 2023 | 50 825 000 000 | \+31,48 % |  | 50 825 000 000 | \+31,48 % |  |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | LFI 2022 | 38 656 000 000 |  |  | 38 656 000 000 |  |  |
+| + | PLF 2023 | 50 825 000 000 | \+31,48 % |  | 50 825 000 000 | \+31,48 % |  |
 | + | Prévision indicative 2024 | 47 756 000 000 | -6,04 % |  | 47 756 000 000 | -6,04 % |  |
 | + | Prévision indicative 2025 | 51 243 000 000 | \+7,30 % |  | 51 243 000 000 | \+7,30 % |  |
 | › Titre 4 – Charges de la dette de l’État | LFI 2022 | 38 656 000 000 |  |  | 38 656 000 000 |  |  |

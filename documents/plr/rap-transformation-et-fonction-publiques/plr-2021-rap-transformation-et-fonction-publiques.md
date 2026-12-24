@@ -2535,10 +2535,10 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up | Prévision LFI 2021 |  | 7 300 000 |  | 7 300 000 | 11 300 000 |
-| + d'État | Consommation 2021 |  | 11 981 517 | 785 000 | 12 766 517 |  |
-| 02 – Soutien au recrutement de profils rares dédiés à | Prévision LFI 2021 | 3 000 000 | 300 000 |  | 3 300 000 | 3 300 000 |
-| + l'innovation numérique | Consommation 2021 |  | 263 706 |  | 263 706 |  |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2021 |  | 7 300 000 |  | 7 300 000 | 11 300 000 |
+| + | Consommation 2021 |  | 11 981 517 | 785 000 | 12 766 517 |  |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2021 | 3 000 000 | 300 000 |  | 3 300 000 | 3 300 000 |
+| + | Consommation 2021 |  | 263 706 |  | 263 706 |  |
 | Total des AE prévues en LFI |  | 3 000 000 | 7 600 000 | 0 | 10 600 000 | 14 600 000 |
 | Ouvertures / annulations par FdC et AdP +5 681 580 (hors titre 2) |  |  |  |  | \+5 681 580 |  |
 | Ouvertures / annulations hors FdC et AdP -2 959 659 +2 228 578 (hors titre 2) |  |  |  |  | -731 081 |  |
@@ -2553,10 +2553,10 @@ Par ailleurs, 20 intrapreneurs ont reçu en 2021 une certification permettant de
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du financement des start-up | Prévision LFI 2021 |  | 7 300 000 |  | 7 300 000 | 11 300 000 |
-| + d'État | Consommation 2021 |  | 13 754 808 | 700 000 | 14 454 808 |  |
-| 02 – Soutien au recrutement de profils rares dédiés à | Prévision LFI 2021 | 3 000 000 | 300 000 |  | 3 300 000 | 3 300 000 |
-| + l'innovation numérique | Consommation 2021 |  | 263 706 |  | 263 706 |  |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI 2021 |  | 7 300 000 |  | 7 300 000 | 11 300 000 |
+| + | Consommation 2021 |  | 13 754 808 | 700 000 | 14 454 808 |  |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI 2021 | 3 000 000 | 300 000 |  | 3 300 000 | 3 300 000 |
+| + | Consommation 2021 |  | 263 706 |  | 263 706 |  |
 | Total des CP prévus en LFI |  | 3 000 000 | 7 600 000 | 0 | 10 600 000 | 14 600 000 |
 | Ouvertures / annulations par FdC et AdP +5 681 580 (hors titre 2) |  |  |  |  | \+5 681 580 |  |
 | Ouvertures / annulations hors FdC et AdP -2 959 659 +4 923 454 (hors titre 2) |  |  |  |  | \+1 963 795 |  |
@@ -2727,10 +2727,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonds pour l'accélération du | Prévision LFI |  | 7 300 000 | 11 300 000 |  | 7 300 000 | 11 300 000 |
-| + financement des start-up d'État | Consommation |  | 12 766 517 | 12 766 517 |  | 14 454 808 | 14 454 808 |
-| 02 – Soutien au recrutement de profils | Prévision LFI | 3 000 000 | 300 000 | 3 300 000 | 3 000 000 | 300 000 | 3 300 000 |
-| + rares dédiés à l'innovation numérique | Consommation |  | 263 706 | 263 706 |  | 263 706 | 263 706 |
+| 01 – Fonds pour l'accélération du financement des start-up d'État | Prévision LFI |  | 7 300 000 | 11 300 000 |  | 7 300 000 | 11 300 000 |
+| + | Consommation |  | 12 766 517 | 12 766 517 |  | 14 454 808 | 14 454 808 |
+| 02 – Soutien au recrutement de profils rares dédiés à l'innovation numérique | Prévision LFI | 3 000 000 | 300 000 | 3 300 000 | 3 000 000 | 300 000 | 3 300 000 |
+| + | Consommation |  | 263 706 | 263 706 |  | 263 706 | 263 706 |
 | Total des crédits prévus en LFI * |  | 3 000 000 | 7 600 000 | 10 600 000 | 3 000 000 | 7 600 000 | 10 600 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -2 959 659 | \+7 910 158 | \+4 950 499 | -2 959 659 | \+10 605 034 | \+7 645 375 |
 | Total des crédits ouverts |  | 40 341 | 15 510 158 | 15 550 499 | 40 341 | 18 205 034 | 18 245 375 |
@@ -4548,17 +4548,14 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 1 180 | 626 | 678 | 0 | 0 | 0 | 0 | 1 806 | 1 858 |
 | Formations continues | Budget initial | 2 801 | 1 249 | 1 309 | 0 | 0 | 0 | 0 | 4 050 | 4 110 |
 | + | Compte financier * | 2 712 | 1 190 | 1 135 | 0 | 0 | 0 | 0 | 3 902 | 3 847 |
-| Formations des élèves de l'ENA en formation | Budget initial | 10 969 | 1 509 | 1 381 | 0 | 0 | 5 | 5 | 12 483 | 12 355 |
+| Formations des élèves de l'ENA en formation initiale | Budget initial | 10 969 | 1 509 | 1 381 | 0 | 0 | 5 | 5 | 12 483 | 12 355 |
 | + | Compte financier * | 10 995 | 1 211 | 1 208 | 0 | 0 | 3 | 3 | 12 208 | 12 205 |
-| + initiale |  |  |  |  |  |  |  |  |  |  |
-| Préparation aux concours de | Budget initial | 7 254 | 732 | 848 | 0 | 0 | 10 | 10 | 7 995 | 8 111 |
+| Préparation aux concours de l'encadrement supérieur | Budget initial | 7 254 | 732 | 848 | 0 | 0 | 10 | 10 | 7 995 | 8 111 |
 | + | Compte financier * | 6 991 | 1 051 | 867 | 0 | 0 | 19 | 19 | 8 062 | 7 877 |
-| + l'encadrement supérieur |  |  |  |  |  |  |  |  |  |  |
 | Recherche et publications | Budget initial | 713 | 149 | 154 | 0 | 0 | 0 | 0 | 862 | 867 |
 | + | Compte financier * | 630 | 73 | 78 | 0 | 0 | 0 | 0 | 703 | 708 |
-| Recrutement des élèves de l'ENA (3 | Budget initial | 776 | 357 | 292 | 0 | 0 | 0 | 0 | 1 133 | 1 068 |
+| Recrutement des élèves de l'ENA (3 concours) | Budget initial | 776 | 357 | 292 | 0 | 0 | 0 | 0 | 1 133 | 1 068 |
 | + | Compte financier * | 818 | 365 | 358 | 0 | 0 | 0 | 0 | 1 184 | 1 177 |
-| + concours) |  |  |  |  |  |  |  |  |  |  |
 | Support | Budget initial | 6 100 | 3 572 | 3 309 | 0 | 0 | 980 | 885 | 10 652 | 10 293 |
 | + | Compte financier * | 5 138 | 3 374 | 3 161 | 0 | 0 | 926 | 642 | 9 437 | 8 940 |
 | Total | Budget initial | 29 763 | 8 078 | 7 816 | 0 | 0 | 995 | 900 | 38 836 | 38 479 |

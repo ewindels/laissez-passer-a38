@@ -299,8 +299,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 1 569 475 | 10 934 216 | 764 987 | 10 496 151 |
 | 02 Fonction juridique | Prévision LFI y.c. FDC et ADP | 2 600 000 | 3 900 000 | 2 600 000 | 3 900 000 |
 | + | Consommation | 6 396 988 | 5 543 320 | 6 275 905 | 5 599 589 |
-| 03 Politique et programmation de l’immobilier et des moyens généraux | Prévision LFI y.c. FDC et ADP | 405 827 707 | 379 887 583 | 404 327 707 | 364 281 268 |
-| + (libellé modifié) | Consommation | 374 681 432 | 417 053 502 | 341 082 089 | 399 293 779 |
+| 03 Politique et programmation de l’immobilier et des moyens généraux (libellé modifié) | Prévision LFI y.c. FDC et ADP | 405 827 707 | 379 887 583 | 404 327 707 | 364 281 268 |
+| + | Consommation | 374 681 432 | 417 053 502 | 341 082 089 | 399 293 779 |
 | 04 Politique et gestion des systèmes d’information et des réseaux informatiques (libellé modifié) | Prévision LFI y.c. FDC et ADP | 10 300 000 | 26 013 000 | 10 300 000 | 28 210 000 |
 | + | Consommation | 18 515 569 | 22 887 607 | 11 198 513 | 26 789 221 |
 | 05 Politique des ressources humaines et formation (libellé modifié) | Prévision LFI y.c. FDC et ADP | 118 166 000 | 155 104 585 | 113 406 000 | 155 204 585 |
@@ -330,8 +330,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | 19 Personnels relevant du programme "transmission des savoirs et démocratisation de la culture" de la mission "culture" |  | 9 910 855 | 9 506 693 | 9 910 855 | 9 506 693 |
 | 20 Personnels relevant du programme "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" |  | 2 469 645 | 2 506 433 | 2 469 645 | 2 506 433 |
 | 21 Personnels relevant du programme "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" |  | 1 378 233 | 1 233 469 | 1 378 233 | 1 233 469 |
-| 22 Personnels des services transférés aux collectivités territoriales | Prévision LFI y.c. FDC et ADP |  | 1 132 237 084 |  | 1 132 237 084 |
-| + (nouveau) | Consommation |  | 950 581 059 |  | 950 581 059 |
+| 22 Personnels des services transférés aux collectivités territoriales (nouveau) | Prévision LFI y.c. FDC et ADP |  | 1 132 237 084 |  | 1 132 237 084 |
+| + | Consommation |  | 950 581 059 |  | 950 581 059 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -2884,15 +2884,12 @@ C’est au travers d’un contrat de ce type signé pour la période 2005/2008 q
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires | Prévision LFI 2006 |  | 153 090 707 |  | 2 156 254 000 | 2 309 344 707 | 2 620 404 707 |
 | + |  | Consommation 2006 |  | 19 382 037 | 7 139 138 | 2 282 366 640 |  | 2 308 887 815 |
-| 02 | Régulation, contrôle, sécurité et sûreté des services de transports | Prévision LFI 2006 |  | 3 867 000 | 3 108 000 | 138 090 000 | 145 065 000 | 149 805 000 |
+| 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres | Prévision LFI 2006 |  | 3 867 000 | 3 108 000 | 138 090 000 | 145 065 000 | 149 805 000 |
 | + |  | Consommation 2006 |  | 9 801 233 | 1 580 539 | 198 036 357 |  | 209 418 129 |
-| + | terrestres |  |  |  |  |  |  |  |
-| 03 | Infrastructures fluviales et portuaires et aménagement du | Prévision LFI 2006 |  | 66 411 208 | 6 000 000 | 56 558 792 | 128 970 000 | 206 910 000 |
+| 03 | Infrastructures fluviales et portuaires et aménagement du littoral | Prévision LFI 2006 |  | 66 411 208 | 6 000 000 | 56 558 792 | 128 970 000 | 206 910 000 |
 | + |  | Consommation 2006 |  | 17 351 906 | 37 818 704 | 187 426 231 |  | 242 596 841 |
-| + | littoral |  |  |  |  |  |  |  |
-| 04 | Régulation et contrôle dans les domaines des transports fluviaux | Prévision LFI 2006 |  | 1 885 000 | 600 000 | 8 272 000 | 10 757 000 | 11 757 000 |
+| 04 | Régulation et contrôle dans les domaines des transports fluviaux et maritimes | Prévision LFI 2006 |  | 1 885 000 | 600 000 | 8 272 000 | 10 757 000 | 11 757 000 |
 | + |  | Consommation 2006 |  | 1 370 317 | 636 772 | 10 168 117 |  | 12 175 206 |
-| + | et maritimes |  |  |  |  |  |  |  |
 | 05 | Inspection du travail des transports | Prévision LFI 2006 |  | 45 000 |  |  | 45 000 | 45 000 |
 | + |  | Consommation 2006 |  | 17 513 |  |  |  | 17 513 |
 | 06 | Soutien au programme | Prévision LFI 2006 | 25 454 000 | 9 110 000 |  |  | 34 564 000 | 35 164 000 |
@@ -2910,15 +2907,12 @@ C’est au travers d’un contrat de ce type signé pour la période 2005/2008 q
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires | Prévision LFI 2006 |  | 153 090 707 |  | 2 229 604 000 | 2 382 694 707 | 2 622 394 707 |
 | + |  | Consommation 2006 |  | 43 256 196 | 1 447 524 | 2 072 661 486 |  | 2 117 365 206 |
-| 02 | Régulation, contrôle, sécurité et sûreté des services de transports | Prévision LFI 2006 |  | 3 347 000 | 2 953 000 | 135 985 000 | 142 285 000 | 147 025 000 |
+| 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres | Prévision LFI 2006 |  | 3 347 000 | 2 953 000 | 135 985 000 | 142 285 000 | 147 025 000 |
 | + |  | Consommation 2006 |  | 8 704 934 | 2 199 385 | 139 822 320 |  | 150 726 639 |
-| + | terrestres |  |  |  |  |  |  |  |
-| 03 | Infrastructures fluviales et portuaires et aménagement du | Prévision LFI 2006 |  | 66 411 208 | 5 530 000 | 56 558 792 | 128 500 000 | 264 339 000 |
+| 03 | Infrastructures fluviales et portuaires et aménagement du littoral | Prévision LFI 2006 |  | 66 411 208 | 5 530 000 | 56 558 792 | 128 500 000 | 264 339 000 |
 | + |  | Consommation 2006 |  | 20 228 291 | 71 133 129 | 148 816 178 |  | 240 177 598 |
-| + | littoral |  |  |  |  |  |  |  |
-| 04 | Régulation et contrôle dans les domaines des transports fluviaux | Prévision LFI 2006 |  | 1 660 000 | 430 000 | 7 272 000 | 9 362 000 | 10 362 000 |
+| 04 | Régulation et contrôle dans les domaines des transports fluviaux et maritimes | Prévision LFI 2006 |  | 1 660 000 | 430 000 | 7 272 000 | 9 362 000 | 10 362 000 |
 | + |  | Consommation 2006 |  | 980 966 | 334 041 | 7 009 737 |  | 8 324 744 |
-| + | et maritimes |  |  |  |  |  |  |  |
 | 05 | Inspection du travail des transports | Prévision LFI 2006 |  | 45 000 |  |  | 45 000 | 45 000 |
 | + |  | Consommation 2006 |  | 10 528 |  |  |  | 10 528 |
 | 06 | Soutien au programme | Prévision LFI 2006 | 25 454 000 | 9 110 000 |  |  | 34 564 000 | 35 164 000 |
@@ -3556,15 +3550,12 @@ Les écarts négatifs enregistrés par rapport aux prévisions portent sur les t
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures de transports collectifs et ferroviaires | Prévision LFI |  | 2 081 164 525 | 2 515 364 525 |  | 2 081 677 132 | 2 510 877 132 |
 | + |  | Consommation |  | 2 179 826 811 | 2 179 826 811 |  | 2 139 025 874 | 2 139 025 874 |
-| 02 | Régulation, contrôle, sécurité et sûreté des services de | Prévision LFI |  | 120 730 908 | 120 730 908 |  | 117 925 417 | 119 925 417 |
+| 02 | Régulation, contrôle, sécurité et sûreté des services de transports terrestres | Prévision LFI |  | 120 730 908 | 120 730 908 |  | 117 925 417 | 119 925 417 |
 | + |  | Consommation |  | 139 612 749 | 139 612 749 |  | 143 791 827 | 143 791 827 |
-| + | transports terrestres |  |  |  |  |  |  |  |
-| 03 | Infrastructures fluviales et portuaires et aménagement du | Prévision LFI |  | 124 483 695 | 194 413 695 |  | 131 129 280 | 215 838 280 |
+| 03 | Infrastructures fluviales et portuaires et aménagement du littoral | Prévision LFI |  | 124 483 695 | 194 413 695 |  | 131 129 280 | 215 838 280 |
 | + |  | Consommation |  | 151 867 162 | 151 867 162 |  | 191 089 216 | 191 089 216 |
-| + | littoral |  |  |  |  |  |  |  |
-| 04 | Régulation et contrôle dans les domaines des transports | Prévision LFI |  | 10 806 536 | 10 806 536 |  | 9 768 706 | 9 768 706 |
+| 04 | Régulation et contrôle dans les domaines des transports fluviaux et maritimes | Prévision LFI |  | 10 806 536 | 10 806 536 |  | 9 768 706 | 9 768 706 |
 | + |  | Consommation |  | 5 768 578 | 5 768 578 |  | 8 936 152 | 8 936 152 |
-| + | fluviaux et maritimes |  |  |  |  |  |  |  |
 | 05 | Inspection du travail des transports |  |  | 65 760 | 65 760 |  | 11 092 | 11 092 |
 | 06 | Soutien au programme | Prévision LFI | 26 613 994 | 9 838 445 | 39 112 439 | 26 613 994 | 9 088 641 | 38 362 635 |
 | + |  | Consommation | 24 243 853 | 7 698 581 | 31 942 434 | 24 243 853 | 7 483 309 | 31 727 162 |
@@ -6751,9 +6742,8 @@ En 2007, le taux de clôture des enquêtes dans le délai prescrit de douze mois
 | + |  | Consommation | 4 718 113 | 70 797 987 | 75 516 100 | 4 718 113 | 57 278 694 | 61 996 807 |
 | 04 | Enquêtes de sécurité aérienne | Prévision LFI | 8 998 550 | 3 778 727 | 12 777 277 | 8 998 550 | 3 775 069 | 12 773 619 |
 | + |  | Consommation | 8 428 514 | 4 707 580 | 13 136 094 | 8 428 514 | 4 285 289 | 12 713 803 |
-| 05 | Autorité de contrôle des nuisances sonores | Prévision LFI | 735 780 | 330 000 | 1 065 780 | 735 780 | 330 000 | 1 065 780 |
+| 05 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | Prévision LFI | 735 780 | 330 000 | 1 065 780 | 735 780 | 330 000 | 1 065 780 |
 | + |  | Consommation | 833 280 | 428 504 | 1 261 784 | 833 280 | 281 996 | 1 115 276 |
-| + | aéroportuaires (ACNUSA) |  |  |  |  |  |  |  |
 | Totaux des crédits prévus en LFI |  |  | 59 433 992 | 129 669 387 | 189 853 379 | 59 433 992 | 110 589 387 | 170 773 379 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+200 000 | \+16 282 373 | \+16 482 373 | \+200 000 | \+11 651 033 | \+11 851 033 |
 | Totaux des crédits ouverts |  |  | 59 633 992 | 145 951 760 | 205 585 752 | 59 633 992 | 122 240 420 | 181 874 412 |
@@ -7493,10 +7483,10 @@ Les objectifs fixés au programme météorologie ont été à nouveau atteints e
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Observation et prévision | Prévision LFI 2007 | 146 604 468 | 146 604 468 |
-| + | météorologiques | Consommation 2007 | 146 522 286 |  |
-| 02 | Recherche dans le domaine | Prévision LFI 2007 | 18 591 735 | 18 591 735 |
-| + | météorologique | Consommation 2007 | 18 581 313 |  |
+| 01 | Observation et prévision météorologiques | Prévision LFI 2007 | 146 604 468 | 146 604 468 |
+| + |  | Consommation 2007 | 146 522 286 |  |
+| 02 | Recherche dans le domaine météorologique | Prévision LFI 2007 | 18 591 735 | 18 591 735 |
+| + |  | Consommation 2007 | 18 581 313 |  |
 | Totaux des AE prévues en LFI |  |  | 165 196 203 | 165 196 203 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -91 895 |  |
@@ -7511,10 +7501,10 @@ Les objectifs fixés au programme météorologie ont été à nouveau atteints e
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Observation et prévision | Prévision LFI 2007 | 146 604 468 | 146 604 468 |
-| + | météorologiques | Consommation 2007 | 146 522 286 |  |
-| 02 | Recherche dans le domaine | Prévision LFI 2007 | 18 591 735 | 18 591 735 |
-| + | météorologique | Consommation 2007 | 18 581 313 |  |
+| 01 | Observation et prévision météorologiques | Prévision LFI 2007 | 146 604 468 | 146 604 468 |
+| + |  | Consommation 2007 | 146 522 286 |  |
+| 02 | Recherche dans le domaine météorologique | Prévision LFI 2007 | 18 591 735 | 18 591 735 |
+| + |  | Consommation 2007 | 18 581 313 |  |
 | Totaux des CP prévus en LFI |  |  | 165 196 203 | 165 196 203 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -92 604 |  |
@@ -7534,10 +7524,10 @@ Les objectifs fixés au programme météorologie ont été à nouveau atteints e
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Observation et prévision | Prévision LFI 2006 | 137 610 947 | 137 610 947 |
-| + | météorologiques | Consommation 2006 | 137 297 400 | 137 297 400 |
-| 02 | Recherche dans le domaine | Prévision LFI 2006 | 17 772 580 | 17 772 580 |
-| + | météorologique | Consommation 2006 | 17 779 451 | 17 779 451 |
+| 01 | Observation et prévision météorologiques | Prévision LFI 2006 | 137 610 947 | 137 610 947 |
+| + |  | Consommation 2006 | 137 297 400 | 137 297 400 |
+| 02 | Recherche dans le domaine météorologique | Prévision LFI 2006 | 17 772 580 | 17 772 580 |
+| + |  | Consommation 2006 | 17 779 451 | 17 779 451 |
 | Totaux des AE prévues en LFI |  |  | 155 383 527 | 155 383 527 |
 | Totaux des AE consommées |  |  | 155 076 851 | 155 076 851 |
 <!-- /tableau -->
@@ -7549,10 +7539,10 @@ Les objectifs fixés au programme météorologie ont été à nouveau atteints e
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Observation et prévision | Prévision LFI 2006 | 137 610 947 | 137 610 947 |
-| + | météorologiques | Consommation 2006 | 137 297 400 | 137 297 400 |
-| 02 | Recherche dans le domaine | Prévision LFI 2006 | 17 772 580 | 17 772 580 |
-| + | météorologique | Consommation 2006 | 17 779 451 | 17 779 451 |
+| 01 | Observation et prévision météorologiques | Prévision LFI 2006 | 137 610 947 | 137 610 947 |
+| + |  | Consommation 2006 | 137 297 400 | 137 297 400 |
+| 02 | Recherche dans le domaine météorologique | Prévision LFI 2006 | 17 772 580 | 17 772 580 |
+| + |  | Consommation 2006 | 17 779 451 | 17 779 451 |
 | Totaux des CP prévus en LFI |  |  | 155 383 527 | 155 383 527 |
 | Totaux des CP consommés |  |  | 155 076 851 | 155 076 851 |
 <!-- /tableau -->
@@ -7910,10 +7900,10 @@ L’année 2007 a été particulièrement importante pour Météo-France sur le 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Observation et prévision | Prévision LFI |  | 146 604 468 | 146 604 468 |  | 146 604 468 | 146 604 468 |
-| + | météorologiques | Consommation |  | 146 522 286 | 146 522 286 |  | 146 522 286 | 146 522 286 |
-| 02 | Recherche dans le domaine | Prévision LFI |  | 18 591 735 | 18 591 735 |  | 18 591 735 | 18 591 735 |
-| + | météorologique | Consommation |  | 18 581 313 | 18 581 313 |  | 18 581 313 | 18 581 313 |
+| 01 | Observation et prévision météorologiques | Prévision LFI |  | 146 604 468 | 146 604 468 |  | 146 604 468 | 146 604 468 |
+| + |  | Consommation |  | 146 522 286 | 146 522 286 |  | 146 522 286 | 146 522 286 |
+| 02 | Recherche dans le domaine météorologique | Prévision LFI |  | 18 591 735 | 18 591 735 |  | 18 591 735 | 18 591 735 |
+| + |  | Consommation |  | 18 581 313 | 18 581 313 |  | 18 581 313 | 18 581 313 |
 | Totaux des crédits prévus en LFI |  |  |  | 165 196 203 | 165 196 203 |  | 165 196 203 | 165 196 203 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | -91 895 | -91 895 |  | -92 604 | -92 604 |
 | Totaux des crédits ouverts |  |  |  | 165 104 308 | 165 104 308 |  | 165 103 599 | 165 103 599 |

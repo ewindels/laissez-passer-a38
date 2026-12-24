@@ -213,8 +213,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p011-t226 pages=11-12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 | Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
 | --- | --- | --- | --- | --- | --- |
-| 177 Prévention de l’exclusion et insertion des personnes vulnérables | Prévision LFI y.c. FDC et ADP | 1 022 240 386 | 1 059 313 077 | 1 022 208 601 | 1 056 533 077 |
-| + (libellé modifié) | Consommation | 1 378 154 535 | 1 486 140 372 | 1 377 422 040 | 1 476 525 332 |
+| 177 Prévention de l’exclusion et insertion des personnes vulnérables (libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 022 240 386 | 1 059 313 077 | 1 022 208 601 | 1 056 533 077 |
+| + | Consommation | 1 378 154 535 | 1 486 140 372 | 1 377 422 040 | 1 476 525 332 |
 | › 01 Prévention de l’exclusion | Prévision LFI y.c. FDC et ADP | 60 025 174 | 60 237 474 | 60 025 174 | 60 237 474 |
 | + | Consommation | 70 148 131 | 64 694 533 | 63 621 522 | 64 218 593 |
 | › 02 Actions en faveur des plus vulnérables | Prévision LFI y.c. FDC et ADP | 752 348 158 | 788 825 175 | 752 096 373 | 788 825 175 |
@@ -304,8 +304,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p013-t226 pages=13-14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 | Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
 | --- | --- | --- | --- | --- | --- |
-| 177 / Prévention de l’exclusion et insertion des personnes vulnérables | Prévision LFI y.c. FDC et ADP | 1 022 240 386 | 1 059 313 077 | 1 022 208 601 | 1 056 533 077 |
-| + (libellé modifié) | Consommation | 1 378 154 535 | 1 486 140 372 | 1 377 422 040 | 1 476 525 332 |
+| 177 / Prévention de l’exclusion et insertion des personnes vulnérables (libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 022 240 386 | 1 059 313 077 | 1 022 208 601 | 1 056 533 077 |
+| + | Consommation | 1 378 154 535 | 1 486 140 372 | 1 377 422 040 | 1 476 525 332 |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 2 649 963 | 2 641 620 | 2 649 963 | 2 641 620 |
 | + | Consommation | 5 217 830 | 4 741 513 | 2 427 662 | 2 271 550 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 019 590 423 | 1 056 671 457 | 1 019 558 638 | 1 053 891 457 |
@@ -528,9 +528,8 @@ intervenant auprès des publics défavorisés, incluant des indicateurs d’éva
 | + |  | Consommation 2007 | 1 920 922 | 27 001 141 | 28 922 063 |  |
 | 04 | Rapatriés | Prévision LFI 2007 |  | 171 005 500 | 171 005 500 | 171 005 500 |
 | + |  | Consommation 2007 | 73 031 | 170 496 839 | 170 569 870 |  |
-| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de | Prévision LFI 2007 | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
+| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale | Prévision LFI 2007 | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
 | + |  | Consommation 2007 | 529 369 | 10 602 013 | 11 131 382 |  |
-| + | l’économie sociale |  |  |  |  |  |
 | Totaux des AE prévues en LFI |  |  | 2 641 620 | 1 056 671 457 | 1 059 313 077 | 1 059 313 077 |
 | Ouvertures par voie de FDC et ADP |  |  | \+2 572 418 |  | \+2 572 418 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+424 663 826 |  | \+424 663 826 |  |
@@ -553,9 +552,8 @@ intervenant auprès des publics défavorisés, incluant des indicateurs d’éva
 | + |  | Consommation 2007 | 1 805 773 | 26 909 526 | 28 715 299 |  |
 | 04 | Rapatriés | Prévision LFI 2007 |  | 168 005 500 | 168 005 500 | 168 005 500 |
 | + |  | Consommation 2007 |  | 167 644 668 | 167 644 668 |  |
-| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de | Prévision LFI 2007 | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
+| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale | Prévision LFI 2007 | 960 000 | 10 092 500 | 11 052 500 | 11 052 500 |
 | + |  | Consommation 2007 | 465 777 | 8 840 364 | 9 306 141 |  |
-| + | l’économie sociale |  |  |  |  |  |
 | Totaux des CP prévus en LFI |  |  | 2 641 620 | 1 053 891 457 | 1 056 533 077 | 1 056 533 077 |
 | Ouvertures par voie de FDC et ADP |  |  | \+2 572 418 |  | \+2 572 418 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+428 030 591 |  | \+428 030 591 |  |
@@ -583,9 +581,8 @@ intervenant auprès des publics défavorisés, incluant des indicateurs d’éva
 | + |  | Consommation 2006 | 1 706 071 | 27 039 727 |  | 28 745 798 |
 | 04 | Rapatriés | Prévision LFI 2006 |  | 176 863 288 | 176 863 288 | 176 863 288 |
 | + |  | Consommation 2006 | 192 491 | 175 947 725 |  | 176 140 216 |
-| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de | Prévision LFI 2006 | 989 000 | 1 970 000 | 2 959 000 | 2 959 000 |
+| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale | Prévision LFI 2006 | 989 000 | 1 970 000 | 2 959 000 | 2 959 000 |
 | + |  | Consommation 2006 | 924 264 | 3 096 584 |  | 4 020 848 |
-| + | l’économie sociale |  |  |  |  |  |
 | Totaux des AE prévues en LFI |  |  | 2 649 963 | 1 007 390 423 | 1 010 040 386 | 1 022 240 386 |
 | Totaux des AE consommées |  |  | 5 217 830 | 1 372 936 705 |  | 1 378 154 535 |
 <!-- /tableau -->
@@ -605,9 +602,8 @@ intervenant auprès des publics défavorisés, incluant des indicateurs d’éva
 | + |  | Consommation 2006 | 1 737 518 | 27 722 162 |  | 29 459 680 |
 | 04 | Rapatriés | Prévision LFI 2006 |  | 176 863 288 | 176 863 288 | 176 863 288 |
 | + |  | Consommation 2006 |  | 175 579 565 |  | 175 579 565 |
-| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de | Prévision LFI 2006 | 989 000 | 1 970 000 | 2 959 000 | 2 959 000 |
+| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale | Prévision LFI 2006 | 989 000 | 1 970 000 | 2 959 000 | 2 959 000 |
 | + |  | Consommation 2006 | 690 144 | 3 184 340 |  | 3 874 484 |
-| + | l’économie sociale |  |  |  |  |  |
 | Totaux des CP prévus en LFI |  |  | 2 649 963 | 1 007 358 638 | 1 010 008 601 | 1 022 208 601 |
 | Totaux des CP consommés |  |  | 2 427 662 | 1 374 994 378 |  | 1 377 422 040 |
 <!-- /tableau -->
@@ -1381,14 +1377,12 @@ L’absence d’enquête de satisfaction (cf. commentaire ci-avant) prive cette 
 | + |  | Consommation |  | 64 694 533 | 64 694 533 |  | 64 218 593 | 64 218 593 |
 | 02 | Actions en faveur des plus vulnérables | Prévision LFI |  | 788 825 175 | 788 825 175 |  | 788 825 175 | 788 825 175 |
 | + |  | Consommation |  | 1 210 822 524 | 1 210 822 524 |  | 1 206 640 631 | 1 206 640 631 |
-| 03 | Conduite et animation de la politique de lutte contre | Prévision LFI |  | 28 192 428 | 28 192 428 |  | 28 412 428 | 28 412 428 |
+| 03 | Conduite et animation de la politique de lutte contre l’exclusion | Prévision LFI |  | 28 192 428 | 28 192 428 |  | 28 412 428 | 28 412 428 |
 | + |  | Consommation |  | 28 922 063 | 28 922 063 |  | 28 715 299 | 28 715 299 |
-| + | l’exclusion |  |  |  |  |  |  |  |
 | 04 | Rapatriés | Prévision LFI |  | 171 005 500 | 171 005 500 |  | 168 005 500 | 168 005 500 |
 | + |  | Consommation |  | 170 569 870 | 170 569 870 |  | 167 644 668 | 167 644 668 |
-| 05 | Actions en faveur de l’innovation, de | Prévision LFI |  | 11 052 500 | 11 052 500 |  | 11 052 500 | 11 052 500 |
+| 05 | Actions en faveur de l’innovation, de l’expérimentation sociale et de l’économie sociale | Prévision LFI |  | 11 052 500 | 11 052 500 |  | 11 052 500 | 11 052 500 |
 | + |  | Consommation |  | 11 131 382 | 11 131 382 |  | 9 306 141 | 9 306 141 |
-| + | l’expérimentation sociale et de l’économie sociale |  |  |  |  |  |  |  |
 | Totaux des crédits prévus en LFI |  |  |  | 1 059 313 077 | 1 059 313 077 |  | 1 056 533 077 | 1 056 533 077 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+427 236 244 | \+427 236 244 | 0 | \+430 603 009 | \+430 603 009 |
 | Totaux des crédits ouverts |  |  | 0 | 1 486 549 321 | 1 486 549 321 | 0 | 1 487 136 086 | 1 487 136 086 |
@@ -3440,12 +3434,12 @@ La Loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) du 22 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2007 |  | 25 879 005 | 25 879 005 | 25 879 005 |
-| + | dans leur rôle de parents | Consommation 2007 | 79 994 | 26 186 928 | 26 266 922 |  |
-| 02 | Soutien en faveur des familles | Prévision LFI 2007 |  | 909 464 110 | 909 464 110 | 909 464 110 |
-| + | monoparentales | Consommation 2007 |  | 1 090 314 504 | 1 090 314 504 |  |
-| 03 | Protection des enfants et des | Prévision LFI 2007 | 6 198 000 | 203 910 295 | 210 108 295 | 210 108 295 |
-| + | familles | Consommation 2007 | 2 341 889 | 225 329 970 | 227 671 859 |  |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2007 |  | 25 879 005 | 25 879 005 | 25 879 005 |
+| + |  | Consommation 2007 | 79 994 | 26 186 928 | 26 266 922 |  |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2007 |  | 909 464 110 | 909 464 110 | 909 464 110 |
+| + |  | Consommation 2007 |  | 1 090 314 504 | 1 090 314 504 |  |
+| 03 | Protection des enfants et des familles | Prévision LFI 2007 | 6 198 000 | 203 910 295 | 210 108 295 | 210 108 295 |
+| + |  | Consommation 2007 | 2 341 889 | 225 329 970 | 227 671 859 |  |
 | Totaux des AE prévues en LFI |  |  | 6 198 000 | 1 139 253 410 | 1 145 451 410 | 1 145 451 410 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+199 539 053 |  | \+199 539 053 |  |
@@ -3460,12 +3454,12 @@ La Loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) du 22 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2007 |  | 25 879 005 | 25 879 005 | 25 879 005 |
-| + | dans leur rôle de parents | Consommation 2007 |  | 26 277 577 | 26 277 577 |  |
-| 02 | Soutien en faveur des familles | Prévision LFI 2007 |  | 909 464 110 | 909 464 110 | 909 464 110 |
-| + | monoparentales | Consommation 2007 |  | 1 090 314 504 | 1 090 314 504 |  |
-| 03 | Protection des enfants et des | Prévision LFI 2007 | 6 198 000 | 203 910 295 | 210 108 295 | 210 108 295 |
-| + | familles | Consommation 2007 | 2 086 884 | 225 760 687 | 227 847 571 |  |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2007 |  | 25 879 005 | 25 879 005 | 25 879 005 |
+| + |  | Consommation 2007 |  | 26 277 577 | 26 277 577 |  |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2007 |  | 909 464 110 | 909 464 110 | 909 464 110 |
+| + |  | Consommation 2007 |  | 1 090 314 504 | 1 090 314 504 |  |
+| 03 | Protection des enfants et des familles | Prévision LFI 2007 | 6 198 000 | 203 910 295 | 210 108 295 | 210 108 295 |
+| + |  | Consommation 2007 | 2 086 884 | 225 760 687 | 227 847 571 |  |
 | Totaux des CP prévus en LFI |  |  | 6 198 000 | 1 139 253 410 | 1 145 451 410 | 1 145 451 410 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+201 131 506 |  | \+201 131 506 |  |
@@ -3485,12 +3479,12 @@ La Loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) du 22 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2006 |  | 17 806 289 | 17 806 289 | 17 806 289 |
-| + | dans leur rôle de parents | Consommation 2006 | 37 380 | 25 174 574 |  | 25 211 954 |
-| 02 | Soutien en faveur des familles | Prévision LFI 2006 |  | 875 000 000 | 875 000 000 | 875 000 000 |
-| + | monoparentales | Consommation 2006 |  | 874 175 766 |  | 874 175 766 |
-| 03 | Protection des enfants et des | Prévision LFI 2006 | 5 930 000 | 199 083 129 | 205 013 129 | 205 013 129 |
-| + | familles | Consommation 2006 | 2 659 155 | 244 743 141 |  | 247 402 296 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2006 |  | 17 806 289 | 17 806 289 | 17 806 289 |
+| + |  | Consommation 2006 | 37 380 | 25 174 574 |  | 25 211 954 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2006 |  | 875 000 000 | 875 000 000 | 875 000 000 |
+| + |  | Consommation 2006 |  | 874 175 766 |  | 874 175 766 |
+| 03 | Protection des enfants et des familles | Prévision LFI 2006 | 5 930 000 | 199 083 129 | 205 013 129 | 205 013 129 |
+| + |  | Consommation 2006 | 2 659 155 | 244 743 141 |  | 247 402 296 |
 | Totaux des AE prévues en LFI |  |  | 5 930 000 | 1 091 889 418 | 1 097 819 418 | 1 097 819 418 |
 | Totaux des AE consommées |  |  | 2 696 535 | 1 144 093 481 |  | 1 146 790 016 |
 <!-- /tableau -->
@@ -3502,12 +3496,12 @@ La Loi en faveur du travail, de l’emploi et du pouvoir d’achat (TEPA) du 22 
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI 2006 |  | 17 806 289 | 17 806 289 | 17 806 289 |
-| + | dans leur rôle de parents | Consommation 2006 |  | 21 155 694 |  | 21 155 694 |
-| 02 | Soutien en faveur des familles | Prévision LFI 2006 |  | 875 000 000 | 875 000 000 | 875 000 000 |
-| + | monoparentales | Consommation 2006 |  | 874 175 766 |  | 874 175 766 |
-| 03 | Protection des enfants et des | Prévision LFI 2006 | 5 930 000 | 199 083 129 | 205 013 129 | 205 013 129 |
-| + | familles | Consommation 2006 | 2 251 715 | 248 363 949 |  | 250 615 664 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI 2006 |  | 17 806 289 | 17 806 289 | 17 806 289 |
+| + |  | Consommation 2006 |  | 21 155 694 |  | 21 155 694 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI 2006 |  | 875 000 000 | 875 000 000 | 875 000 000 |
+| + |  | Consommation 2006 |  | 874 175 766 |  | 874 175 766 |
+| 03 | Protection des enfants et des familles | Prévision LFI 2006 | 5 930 000 | 199 083 129 | 205 013 129 | 205 013 129 |
+| + |  | Consommation 2006 | 2 251 715 | 248 363 949 |  | 250 615 664 |
 | Totaux des CP prévus en LFI |  |  | 5 930 000 | 1 091 889 418 | 1 097 819 418 | 1 097 819 418 |
 | Totaux des CP consommés |  |  | 2 251 715 | 1 143 695 409 |  | 1 145 947 124 |
 <!-- /tableau -->
@@ -4007,12 +4001,12 @@ Le taux de sortie des mesures de tutelle et curatelle est légèrement inférieu
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accompagnement des familles | Prévision LFI |  | 25 879 005 | 25 879 005 |  | 25 879 005 | 25 879 005 |
-| + | dans leur rôle de parents | Consommation |  | 26 266 922 | 26 266 922 |  | 26 277 577 | 26 277 577 |
-| 02 | Soutien en faveur des familles | Prévision LFI |  | 909 464 110 | 909 464 110 |  | 909 464 110 | 909 464 110 |
-| + | monoparentales | Consommation |  | 1 090 314 504 | 1 090 314 504 |  | 1 090 314 504 | 1 090 314 504 |
-| 03 | Protection des enfants et des | Prévision LFI |  | 210 108 295 | 210 108 295 |  | 210 108 295 | 210 108 295 |
-| + | familles | Consommation |  | 227 671 859 | 227 671 859 |  | 227 847 571 | 227 847 571 |
+| 01 | Accompagnement des familles dans leur rôle de parents | Prévision LFI |  | 25 879 005 | 25 879 005 |  | 25 879 005 | 25 879 005 |
+| + |  | Consommation |  | 26 266 922 | 26 266 922 |  | 26 277 577 | 26 277 577 |
+| 02 | Soutien en faveur des familles monoparentales | Prévision LFI |  | 909 464 110 | 909 464 110 |  | 909 464 110 | 909 464 110 |
+| + |  | Consommation |  | 1 090 314 504 | 1 090 314 504 |  | 1 090 314 504 | 1 090 314 504 |
+| 03 | Protection des enfants et des familles | Prévision LFI |  | 210 108 295 | 210 108 295 |  | 210 108 295 | 210 108 295 |
+| + |  | Consommation |  | 227 671 859 | 227 671 859 |  | 227 847 571 | 227 847 571 |
 | Totaux des crédits prévus en LFI |  |  |  | 1 145 451 410 | 1 145 451 410 |  | 1 145 451 410 | 1 145 451 410 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+199 539 053 | \+199 539 053 | 0 | \+201 131 506 | \+201 131 506 |
 | Totaux des crédits ouverts |  |  | 0 | 1 344 990 463 | 1 344 990 463 | 0 | 1 346 582 916 | 1 346 582 916 |
@@ -4530,9 +4524,8 @@ Le financement des dépenses d’allocations aux adultes handicapés (AAH) a né
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2007 |  |  | 14 667 770 | 14 667 770 | 14 667 770 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2007 |  |  | 14 667 770 | 14 667 770 | 14 667 770 |
 | + |  | Consommation 2007 | 359 449 |  | 19 652 574 | 20 012 023 |  |
-| + | handicapées |  |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2007 |  |  | 2 272 300 000 | 2 272 300 000 | 2 272 300 000 |
 | + |  | Consommation 2007 | 3 374 810 |  | 2 278 009 146 | 2 281 383 956 |  |
 | 03 | Ressources d’existence | Prévision LFI 2007 | 300 000 000 |  | 5 304 013 767 | 5 604 013 767 | 5 604 013 767 |
@@ -4557,9 +4550,8 @@ Le financement des dépenses d’allocations aux adultes handicapés (AAH) a né
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2007 |  |  | 14 667 770 | 14 667 770 | 14 667 770 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2007 |  |  | 14 667 770 | 14 667 770 | 14 667 770 |
 | + |  | Consommation 2007 |  |  | 19 953 606 | 19 953 606 |  |
-| + | handicapées |  |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2007 |  |  | 2 272 300 000 | 2 272 300 000 | 2 272 300 000 |
 | + |  | Consommation 2007 | 1 095 000 |  | 2 294 013 312 | 2 295 108 312 |  |
 | 03 | Ressources d’existence | Prévision LFI 2007 | 300 000 000 |  | 5 304 013 767 | 5 604 013 767 | 5 604 013 767 |
@@ -4589,9 +4581,8 @@ Le financement des dépenses d’allocations aux adultes handicapés (AAH) a né
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2006 |  |  | 9 780 542 | 9 780 542 | 9 780 542 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2006 |  |  | 9 780 542 | 9 780 542 | 9 780 542 |
 | + |  | Consommation 2006 | 387 401 |  | 37 418 305 |  | 37 805 706 |
-| + | handicapées |  |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2006 |  |  | 2 229 570 000 | 2 229 570 000 | 2 229 570 000 |
 | + |  | Consommation 2006 | 5 488 648 |  | 2 156 957 043 |  | 2 162 445 691 |
 | 03 | Ressources d’existence | Prévision LFI 2006 | 304 622 694 |  | 5 186 872 459 | 5 491 495 153 | 5 491 495 153 |
@@ -4613,9 +4604,8 @@ Le financement des dépenses d’allocations aux adultes handicapés (AAH) a né
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI 2006 |  |  | 9 282 250 | 9 282 250 | 9 282 250 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI 2006 |  |  | 9 282 250 | 9 282 250 | 9 282 250 |
 | + |  | Consommation 2006 |  |  | 31 600 652 |  | 31 600 652 |
-| + | handicapées |  |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI 2006 |  |  | 2 229 570 000 | 2 229 570 000 | 2 229 570 000 |
 | + |  | Consommation 2006 |  |  | 2 153 601 248 |  | 2 153 601 248 |
 | 03 | Ressources d’existence | Prévision LFI 2006 | 304 622 694 |  | 5 186 872 459 | 5 491 495 153 | 5 491 495 153 |
@@ -5222,9 +5212,8 @@ En 2007 on constate un taux sur les données disponibles à 74%, donc supérieur
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Évaluation et orientation personnalisée des personnes | Prévision LFI |  | 14 667 770 | 14 667 770 |  | 14 667 770 | 14 667 770 |
+| 01 | Évaluation et orientation personnalisée des personnes handicapées | Prévision LFI |  | 14 667 770 | 14 667 770 |  | 14 667 770 | 14 667 770 |
 | + |  | Consommation |  | 20 012 023 | 20 012 023 |  | 19 953 606 | 19 953 606 |
-| + | handicapées |  |  |  |  |  |  |  |
 | 02 | Incitation à l’activité professionnelle | Prévision LFI |  | 2 272 300 000 | 2 272 300 000 |  | 2 272 300 000 | 2 272 300 000 |
 | + |  | Consommation |  | 2 281 383 956 | 2 281 383 956 |  | 2 295 108 312 | 2 295 108 312 |
 | 03 | Ressources d’existence | Prévision LFI |  | 5 604 013 767 | 5 604 013 767 |  | 5 604 013 767 | 5 604 013 767 |
@@ -6844,9 +6833,8 @@ L’activité interministérielle du Service a également porté sur le renouvel
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités et à la prise de | Prévision LFI 2007 |  |  | 881 164 | 881 164 | 881 164 |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision | Prévision LFI 2007 |  |  | 881 164 | 881 164 | 881 164 |
 | + |  | Consommation 2007 |  |  | 550 847 | 550 847 |  |
-| + | décision |  |  |  |  |  |  |
 | 02 | Égalité professionnelle | Prévision LFI 2007 |  |  | 5 604 494 | 5 604 494 | 5 944 494 |
 | + |  | Consommation 2007 |  |  | 6 043 645 | 6 043 645 |  |
 | 03 | Égalité en droit et en dignité | Prévision LFI 2007 |  |  | 11 149 679 | 11 149 679 | 11 169 679 |
@@ -6869,9 +6857,8 @@ L’activité interministérielle du Service a également porté sur le renouvel
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités et à la prise de | Prévision LFI 2007 |  |  | 881 164 | 881 164 | 881 164 |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision | Prévision LFI 2007 |  |  | 881 164 | 881 164 | 881 164 |
 | + |  | Consommation 2007 |  |  | 539 913 | 539 913 |  |
-| + | décision |  |  |  |  |  |  |
 | 02 | Égalité professionnelle | Prévision LFI 2007 |  |  | 5 604 494 | 5 604 494 | 5 944 494 |
 | + |  | Consommation 2007 |  |  | 5 888 594 | 5 888 594 |  |
 | 03 | Égalité en droit et en dignité | Prévision LFI 2007 |  |  | 11 149 679 | 11 149 679 | 11 169 679 |
@@ -6899,9 +6886,8 @@ L’activité interministérielle du Service a également porté sur le renouvel
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités et à la prise de | Prévision LFI 2006 |  |  |  | 884 164 | 884 164 | 884 164 |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision | Prévision LFI 2006 |  |  |  | 884 164 | 884 164 | 884 164 |
 | + |  | Consommation 2006 |  | 8 598 |  | 638 590 |  | 647 188 |
-| + | décision |  |  |  |  |  |  |  |
 | 02 | Égalité professionnelle | Prévision LFI 2006 |  |  |  | 5 001 794 | 5 001 794 | 5 081 615 |
 | + |  | Consommation 2006 |  | 17 341 |  | 5 150 374 |  | 5 167 715 |
 | 03 | Égalité en droit et en dignité | Prévision LFI 2006 |  |  |  | 10 986 721 | 10 986 721 | 11 155 939 |
@@ -6921,9 +6907,8 @@ L’activité interministérielle du Service a également porté sur le renouvel
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités et à la prise de | Prévision LFI 2006 |  |  |  | 884 164 | 884 164 | 884 164 |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision | Prévision LFI 2006 |  |  |  | 884 164 | 884 164 | 884 164 |
 | + |  | Consommation 2006 |  |  |  | 640 175 |  | 640 175 |
-| + | décision |  |  |  |  |  |  |  |
 | 02 | Égalité professionnelle | Prévision LFI 2006 |  |  |  | 5 001 794 | 5 001 794 | 5 081 615 |
 | + |  | Consommation 2006 |  |  |  | 5 161 871 |  | 5 161 871 |
 | 03 | Égalité en droit et en dignité | Prévision LFI 2006 |  |  |  | 10 986 721 | 10 986 721 | 11 155 939 |
@@ -7320,9 +7305,8 @@ La difficulté à atteindre le taux prévu pour le service d'écoute de la FNSF 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Accès des femmes aux responsabilités et à la prise de | Prévision LFI |  | 881 164 | 881 164 |  | 881 164 | 881 164 |
+| 01 | Accès des femmes aux responsabilités et à la prise de décision | Prévision LFI |  | 881 164 | 881 164 |  | 881 164 | 881 164 |
 | + |  | Consommation |  | 550 847 | 550 847 |  | 539 913 | 539 913 |
-| + | décision |  |  |  |  |  |  |  |
 | 02 | Égalité professionnelle | Prévision LFI |  | 5 604 494 | 5 944 494 |  | 5 604 494 | 5 944 494 |
 | + |  | Consommation |  | 6 043 645 | 6 043 645 |  | 5 888 594 | 5 888 594 |
 | 03 | Égalité en droit et en dignité | Prévision LFI |  | 11 149 679 | 11 169 679 |  | 11 149 679 | 11 169 679 |

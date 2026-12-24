@@ -2639,9 +2639,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 43 300 796 | 0 | 0 | 0 | 43 300 796 | 0 |
 | 25 – Information des citoyens | LFI 2025 | 9 062 731 | 0 | 0 | 0 | 9 062 731 | 0 |
 | + | PLF 2026 | 9 223 695 | 0 | 0 | 0 | 9 223 695 | 0 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | LFI 2025 | 6 076 714 | 0 | 0 | 0 | 6 076 714 | 0 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | LFI 2025 | 6 076 714 | 0 | 0 | 0 | 6 076 714 | 0 |
 | + | PLF 2026 | 6 194 835 | 0 | 0 | 0 | 6 194 835 | 0 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | LFI 2025 | 27 815 325 | 28 677 543 | 375 000 | 73 900 | 56 941 768 | 50 000 |
 | + | PLF 2026 | 30 856 620 | 21 378 072 | 375 000 | 73 900 | 52 683 592 | 50 000 |
 | 28 – Gouvernance des Finances publiques | LFI 2025 | 1 501 017 | 0 | 0 | 0 | 1 501 017 | 0 |
@@ -2667,9 +2666,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 43 300 796 | 0 | 0 | 0 | 43 300 796 | 0 |
 | 25 – Information des citoyens | LFI 2025 | 9 062 731 | 0 | 0 | 0 | 9 062 731 | 0 |
 | + | PLF 2026 | 9 223 695 | 0 | 0 | 0 | 9 223 695 | 0 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | LFI 2025 | 6 076 714 | 0 | 0 | 0 | 6 076 714 | 0 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | LFI 2025 | 6 076 714 | 0 | 0 | 0 | 6 076 714 | 0 |
 | + | PLF 2026 | 6 194 835 | 0 | 0 | 0 | 6 194 835 | 0 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | LFI 2025 | 27 815 325 | 23 920 868 | 375 000 | 73 900 | 52 185 093 | 50 000 |
 | + | PLF 2026 | 30 856 620 | 24 020 868 | 375 000 | 73 900 | 55 326 388 | 50 000 |
 | 28 – Gouvernance des Finances publiques | LFI 2025 | 1 501 017 | 0 | 0 | 0 | 1 501 017 | 0 |

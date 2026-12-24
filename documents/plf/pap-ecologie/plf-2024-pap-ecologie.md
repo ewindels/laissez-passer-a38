@@ -696,9 +696,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 558 232 897 | \+116,72 % | 5 972 700 | 493 041 834 | \+90,58 % | 5 972 700 |
 | 159 – Expertise, information géographique et météorologie | LFI 2023 | 499 754 720 |  | 69 427 | 499 754 720 |  | 69 427 |
 | + | PLF 2024 | 516 429 593 | \+3,34 % | 40 000 | 516 429 593 | \+3,34 % | 40 000 |
-| 10 – Gouvernance, évaluation, études et prospective en matière de développement | LFI 2023 | 17 703 180 |  | 69 427 | 17 703 180 |  | 69 427 |
+| 10 – Gouvernance, évaluation, études et prospective en matière de développement durable | LFI 2023 | 17 703 180 |  | 69 427 | 17 703 180 |  | 69 427 |
 | + | PLF 2024 | 18 958 266 | \+7,09 % | 40 000 | 18 958 266 | \+7,09 % | 40 000 |
-| + durable |  |  |  |  |  |  |  |
 | 11 – Etudes et expertise en matière de développement durable | LFI 2023 | 194 065 764 |  |  | 194 065 764 |  |  |
 | + | PLF 2024 | 197 919 252 | \+1,99 % |  | 197 919 252 | \+1,99 % |  |
 | 12 – Information géographique et cartographique | LFI 2023 | 88 914 556 |  |  | 88 914 556 |  |  |
@@ -713,9 +712,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 70 290 056 | \+5,03 % | 39 000 | 74 990 056 | \+4,70 % | 39 000 |
 | 10 – Prévention des risques naturels et hydrauliques | LFI 2023 | 37 499 037 |  | 1 468 000 | 37 499 037 |  | 2 828 370 |
 | + | PLF 2024 | 37 799 037 | \+0,80 % | 440 000 | 37 799 037 | \+0,80 % | 1 549 600 |
-| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur | LFI 2023 | 41 252 108 |  |  | 41 252 108 |  |  |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | LFI 2023 | 41 252 108 |  |  | 41 252 108 |  |  |
 | + | PLF 2024 | 42 068 275 | \+1,98 % |  | 42 068 275 | \+1,98 % |  |
-| + les sites |  |  |  |  |  |  |  |
 | 12 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | LFI 2023 | 700 000 000 |  |  | 700 000 000 |  |  |
 | + | PLF 2024 | 879 000 000 | \+25,57 % |  | 879 000 000 | \+25,57 % |  |
 | 13 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2023 | 30 066 117 |  |  | 30 066 117 |  |  |
@@ -776,9 +774,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 300 000 000 | -96,68 % |  | 300 000 000 | -96,68 % |  |
 | 18 – Soutien hydrogène | PLF 2024 | 680 000 000 |  |  | 25 000 000 |  |  |
 | › 18-01 – Soutien hydrogène | PLF 2024 | 680 000 000 |  |  | 25 000 000 |  |  |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | LFI 2023 | 2 978 265 740 |  | 11 530 000 | 2 995 412 869 |  | 11 530 000 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2023 | 2 978 265 740 |  | 11 530 000 | 2 995 412 869 |  | 11 530 000 |
 | + | PLF 2024 | 3 107 950 160 | \+4,35 % | 17 600 000 | 3 100 067 951 | \+3,49 % | 17 600 000 |
-| + durables |  |  |  |  |  |  |  |
 | 07 – Pilotage, support, audit et évaluations | LFI 2023 | 828 694 885 |  | 980 000 | 843 281 344 |  | 980 000 |
 | + | PLF 2024 | 904 560 457 | \+9,15 % | 1 100 000 | 894 117 578 | \+6,03 % | 1 100 000 |
 | 08 – Personnels œuvrant pour les politiques de transport | LFI 2023 | 589 028 029 |  |  | 589 028 029 |  |  |
@@ -787,9 +784,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 222 714 416 | \+8,86 % |  | 222 714 416 | \+8,86 % |  |
 | 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2023 | 264 595 249 |  |  | 264 595 249 |  |  |
 | + | PLF 2024 | 266 205 446 | \+0,61 % |  | 266 205 446 | \+0,61 % |  |
-| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et | LFI 2023 | 671 574 822 |  |  | 671 574 822 |  |  |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2023 | 671 574 822 |  |  | 671 574 822 |  |  |
 | + | PLF 2024 | 677 073 578 | \+0,82 % |  | 677 073 578 | \+0,82 % |  |
-| + aménagement de l'habitat |  |  |  |  |  |  |  |
 | 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2023 | 265 898 066 |  |  | 265 898 066 |  |  |
 | + | PLF 2024 | 279 606 389 | \+5,16 % |  | 279 606 389 | \+5,16 % |  |
 | 22 – Personnels transférés aux collectivités territoriales | LFI 2023 | 10 321 500 |  | 9 050 000 | 10 321 500 |  | 9 050 000 |
@@ -802,9 +798,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 2 010 886 | 0,00 % |  | 2 010 886 | 0,00 % |  |
 | 27 – Commission de régulation de l'énergie (CRE) | LFI 2023 | 20 074 021 |  |  | 22 634 691 |  |  |
 | + | PLF 2024 | 21 596 096 | \+7,58 % |  | 24 156 766 | \+6,72 % |  |
-| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques | LFI 2023 | 51 703 398 |  |  | 51 703 398 |  |  |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2023 | 51 703 398 |  |  | 51 703 398 |  |  |
 | + | PLF 2024 | 53 485 173 | \+3,45 % |  | 53 485 173 | \+3,45 % |  |
-| + de transition écologique |  |  |  |  |  |  |  |
 | 380 – Fonds d'accélération de la transition écologique dans les territoires | LFI 2023 | 2 000 000 000 |  |  | 500 000 000 |  |  |
 | + | PLF 2024 | 2 500 000 000 | \+25,00 % |  | 1 125 000 000 | \+125,00 % |  |
 | 01 – Performance environnementale | LFI 2023 | 681 666 667 |  |  | 170 416 667 |  |  |
@@ -929,9 +924,9 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 | + | PLF 2024 | 6 155 000 000 | -70,69 % |  | 5 500 000 000 | -73,81 % |  |
 | + | Prévision indicative 2025 | 10 878 609 841 | \+76,74 % |  | 9 812 609 841 | \+78,41 % |  |
 | + | Prévision indicative 2026 | 11 133 609 841 | \+2,34 % |  | 9 890 609 841 | \+0,79 % |  |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | LFI 2023 | 2 978 265 740 |  | 11 530 000 | 2 995 412 869 |  | 11 530 000 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2023 | 2 978 265 740 |  | 11 530 000 | 2 995 412 869 |  | 11 530 000 |
 | + | PLF 2024 | 3 107 950 160 | \+4,35 % | 17 600 000 | 3 100 067 951 | \+3,49 % | 17 600 000 |
-| + durables | Prévision indicative 2025 | 3 122 811 070 | \+0,48 % | 14 600 000 | 3 164 282 887 | \+2,07 % | 14 600 000 |
+| + | Prévision indicative 2025 | 3 122 811 070 | \+0,48 % | 14 600 000 | 3 164 282 887 | \+2,07 % | 14 600 000 |
 | + | Prévision indicative 2026 | 3 108 890 932 | -0,45 % | 14 600 000 | 3 184 783 771 | \+0,65 % | 14 600 000 |
 | Titre 2 – Dépenses de personnel | LFI 2023 | 2 758 093 000 |  | 9 050 000 | 2 758 093 000 |  | 9 050 000 |
 | + | PLF 2024 | 2 835 517 595 | \+2,81 % | 9 000 000 | 2 835 517 595 | \+2,81 % | 9 000 000 |
@@ -10329,9 +10324,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 57 036 316 | 11 753 740 | 100 000 | 1 400 000 | 70 290 056 | 39 000 |
 | 10 – Prévention des risques naturels et hydrauliques | LFI 2023 | 0 | 25 449 037 | 4 020 000 | 8 030 000 | 37 499 037 | 1 468 000 |
 | + | PLF 2024 | 0 | 25 749 037 | 4 020 000 | 8 030 000 | 37 799 037 | 440 000 |
-| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et | LFI 2023 | 0 | 38 886 074 | 866 034 | 1 500 000 | 41 252 108 | 0 |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | LFI 2023 | 0 | 38 886 074 | 866 034 | 1 500 000 | 41 252 108 | 0 |
 | + | PLF 2024 | 0 | 39 702 241 | 866 034 | 1 500 000 | 42 068 275 | 0 |
-| + expropriations sur les sites |  |  |  |  |  |  |  |
 | 12 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | LFI 2023 | 0 | 700 000 000 | 0 | 0 | 700 000 000 | 0 |
 | + | PLF 2024 | 0 | 879 000 000 | 0 | 0 | 879 000 000 | 0 |
 | 13 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2023 | 0 | 30 066 117 | 0 | 0 | 30 066 117 | 0 |
@@ -10355,9 +10349,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 57 036 316 | 16 453 740 | 100 000 | 1 400 000 | 74 990 056 | 39 000 |
 | 10 – Prévention des risques naturels et hydrauliques | LFI 2023 | 0 | 25 449 037 | 4 020 000 | 8 030 000 | 37 499 037 | 2 828 370 |
 | + | PLF 2024 | 0 | 25 749 037 | 4 020 000 | 8 030 000 | 37 799 037 | 1 549 600 |
-| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et | LFI 2023 | 0 | 38 886 074 | 866 034 | 1 500 000 | 41 252 108 | 0 |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | LFI 2023 | 0 | 38 886 074 | 866 034 | 1 500 000 | 41 252 108 | 0 |
 | + | PLF 2024 | 0 | 39 702 241 | 866 034 | 1 500 000 | 42 068 275 | 0 |
-| + expropriations sur les sites |  |  |  |  |  |  |  |
 | 12 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | LFI 2023 | 0 | 700 000 000 | 0 | 0 | 700 000 000 | 0 |
 | + | PLF 2024 | 0 | 879 000 000 | 0 | 0 | 879 000 000 | 0 |
 | 13 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2023 | 0 | 30 066 117 | 0 | 0 | 30 066 117 | 0 |
@@ -16318,14 +16311,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 638 569 744 | 183 173 154 | 75 319 023 | 7 498 536 | 904 560 457 | 1 100 000 |
 | 08 – Personnels œuvrant pour les politiques de transport | LFI 2023 | 589 028 029 | 0 | 0 | 0 | 589 028 029 | 0 |
 | + | PLF 2024 | 591 826 782 | 0 | 0 | 0 | 591 826 782 | 0 |
-| 11 – Personnels oeuvrant pour les politiques du programme "Affaires | LFI 2023 | 204 591 360 | 0 | 0 | 0 | 204 591 360 | 0 |
+| 11 – Personnels oeuvrant pour les politiques du programme "Affaires maritimes" | LFI 2023 | 204 591 360 | 0 | 0 | 0 | 204 591 360 | 0 |
 | + | PLF 2024 | 222 714 416 | 0 | 0 | 0 | 222 714 416 | 0 |
-| + maritimes" |  |  |  |  |  |  |  |
 | 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2023 | 264 595 249 | 0 | 0 | 0 | 264 595 249 | 0 |
 | + | PLF 2024 | 266 205 446 | 0 | 0 | 0 | 266 205 446 | 0 |
-| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, | LFI 2023 | 671 574 822 | 0 | 0 | 0 | 671 574 822 | 0 |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2023 | 671 574 822 | 0 | 0 | 0 | 671 574 822 | 0 |
 | + | PLF 2024 | 677 073 578 | 0 | 0 | 0 | 677 073 578 | 0 |
-| + territoires et aménagement de l'habitat |  |  |  |  |  |  |  |
 | 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2023 | 265 898 066 | 0 | 0 | 0 | 265 898 066 | 0 |
 | + | PLF 2024 | 279 606 389 | 0 | 0 | 0 | 279 606 389 | 0 |
 | 22 – Personnels transférés aux collectivités territoriales | LFI 2023 | 10 321 500 | 0 | 0 | 0 | 10 321 500 | 9 050 000 |
@@ -16338,9 +16329,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 1 501 728 | 509 158 | 0 | 0 | 2 010 886 | 0 |
 | 27 – Commission de régulation de l'énergie (CRE) | LFI 2023 | 15 905 476 | 4 168 545 | 0 | 0 | 20 074 021 | 0 |
 | + | PLF 2024 | 16 627 551 | 4 968 545 | 0 | 0 | 21 596 096 | 0 |
-| 28 – Personnels œuvrant dans le domaine de la stratégie et de la | LFI 2023 | 51 703 398 | 0 | 0 | 0 | 51 703 398 | 0 |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2023 | 51 703 398 | 0 | 0 | 0 | 51 703 398 | 0 |
 | + | PLF 2024 | 53 485 173 | 0 | 0 | 0 | 53 485 173 | 0 |
-| + connaissance des politiques de transition écologique |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 2 758 093 000 | 208 531 979 | 3 830 000 | 7 810 761 | 2 978 265 740 | 11 530 000 |
 | + | PLF 2024 | 2 835 517 595 | 189 615 006 | 75 319 023 | 7 498 536 | 3 107 950 160 | 17 600 000 |
 <!-- /tableau -->
@@ -16355,30 +16345,30 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 07 – Pilotage, support, audit et | LFI 2023 | 614 163 997 | 179 500 732 | 41 805 854 | 7 810 761 | 843 281 344 | 980 000 |
-| + évaluations | PLF 2024 | 638 569 744 | 195 548 627 | 52 500 671 | 7 498 536 | 894 117 578 | 1 100 000 |
-| 08 – Personnels œuvrant pour les | LFI 2023 | 589 028 029 | 0 | 0 | 0 | 589 028 029 | 0 |
-| + politiques de transport | PLF 2024 | 591 826 782 | 0 | 0 | 0 | 591 826 782 | 0 |
-| 11 – Personnels oeuvrant pour les | LFI 2023 | 204 591 360 | 0 | 0 | 0 | 204 591 360 | 0 |
-| + politiques du programme "Affaires maritimes" | PLF 2024 | 222 714 416 | 0 | 0 | 0 | 222 714 416 | 0 |
-| 13 – Personnels œuvrant pour la | LFI 2023 | 264 595 249 | 0 | 0 | 0 | 264 595 249 | 0 |
-| + politique de l'eau et de la biodiversité | PLF 2024 | 266 205 446 | 0 | 0 | 0 | 266 205 446 | 0 |
-| 15 – Personnels œuvrant pour les | LFI 2023 | 671 574 822 | 0 | 0 | 0 | 671 574 822 | 0 |
-| + politiques du programme Urbanisme, territoires et aménagement de l'habitat | PLF 2024 | 677 073 578 | 0 | 0 | 0 | 677 073 578 | 0 |
-| 16 – Personnels œuvrant pour la | LFI 2023 | 265 898 066 | 0 | 0 | 0 | 265 898 066 | 0 |
-| + politique de la prévention des risques | PLF 2024 | 279 606 389 | 0 | 0 | 0 | 279 606 389 | 0 |
-| 22 – Personnels transférés aux | LFI 2023 | 10 321 500 | 0 | 0 | 0 | 10 321 500 | 9 050 000 |
-| + collectivités territoriales | PLF 2024 | 14 560 191 | 0 | 0 | 0 | 14 560 191 | 9 000 000 |
-| 23 – Personnels œuvrant pour les | LFI 2023 | 65 706 954 | 0 | 0 | 0 | 65 706 954 | 0 |
-| + politiques de l'énergie et du climat | PLF 2024 | 70 243 597 | 0 | 0 | 0 | 70 243 597 | 0 |
-| 25 – Commission nationale du débat | LFI 2023 | 3 102 422 | 964 149 | 0 | 0 | 4 066 571 | 1 500 000 |
-| + public | PLF 2024 | 3 103 000 | 964 149 | 0 | 0 | 4 067 149 | 7 500 000 |
-| 26 – Autorité de contrôle des nuisances | LFI 2023 | 1 501 727 | 509 158 | 0 | 0 | 2 010 885 | 0 |
-| + aéroportuaires (ACNUSA) | PLF 2024 | 1 501 728 | 509 158 | 0 | 0 | 2 010 886 | 0 |
-| 27 – Commission de régulation de | LFI 2023 | 15 905 476 | 6 729 215 | 0 | 0 | 22 634 691 | 0 |
-| + l'énergie (CRE) | PLF 2024 | 16 627 551 | 7 529 215 | 0 | 0 | 24 156 766 | 0 |
-| 28 – Personnels œuvrant dans le | LFI 2023 | 51 703 398 | 0 | 0 | 0 | 51 703 398 | 0 |
-| + domaine de la stratégie et de la connaissance des politiques de transition écologique | PLF 2024 | 53 485 173 | 0 | 0 | 0 | 53 485 173 | 0 |
+| 07 – Pilotage, support, audit et évaluations | LFI 2023 | 614 163 997 | 179 500 732 | 41 805 854 | 7 810 761 | 843 281 344 | 980 000 |
+| + | PLF 2024 | 638 569 744 | 195 548 627 | 52 500 671 | 7 498 536 | 894 117 578 | 1 100 000 |
+| 08 – Personnels œuvrant pour les politiques de transport | LFI 2023 | 589 028 029 | 0 | 0 | 0 | 589 028 029 | 0 |
+| + | PLF 2024 | 591 826 782 | 0 | 0 | 0 | 591 826 782 | 0 |
+| 11 – Personnels oeuvrant pour les politiques du programme "Affaires maritimes" | LFI 2023 | 204 591 360 | 0 | 0 | 0 | 204 591 360 | 0 |
+| + | PLF 2024 | 222 714 416 | 0 | 0 | 0 | 222 714 416 | 0 |
+| 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2023 | 264 595 249 | 0 | 0 | 0 | 264 595 249 | 0 |
+| + | PLF 2024 | 266 205 446 | 0 | 0 | 0 | 266 205 446 | 0 |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2023 | 671 574 822 | 0 | 0 | 0 | 671 574 822 | 0 |
+| + | PLF 2024 | 677 073 578 | 0 | 0 | 0 | 677 073 578 | 0 |
+| 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2023 | 265 898 066 | 0 | 0 | 0 | 265 898 066 | 0 |
+| + | PLF 2024 | 279 606 389 | 0 | 0 | 0 | 279 606 389 | 0 |
+| 22 – Personnels transférés aux collectivités territoriales | LFI 2023 | 10 321 500 | 0 | 0 | 0 | 10 321 500 | 9 050 000 |
+| + | PLF 2024 | 14 560 191 | 0 | 0 | 0 | 14 560 191 | 9 000 000 |
+| 23 – Personnels œuvrant pour les politiques de l'énergie et du climat | LFI 2023 | 65 706 954 | 0 | 0 | 0 | 65 706 954 | 0 |
+| + | PLF 2024 | 70 243 597 | 0 | 0 | 0 | 70 243 597 | 0 |
+| 25 – Commission nationale du débat public | LFI 2023 | 3 102 422 | 964 149 | 0 | 0 | 4 066 571 | 1 500 000 |
+| + | PLF 2024 | 3 103 000 | 964 149 | 0 | 0 | 4 067 149 | 7 500 000 |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | LFI 2023 | 1 501 727 | 509 158 | 0 | 0 | 2 010 885 | 0 |
+| + | PLF 2024 | 1 501 728 | 509 158 | 0 | 0 | 2 010 886 | 0 |
+| 27 – Commission de régulation de l'énergie (CRE) | LFI 2023 | 15 905 476 | 6 729 215 | 0 | 0 | 22 634 691 | 0 |
+| + | PLF 2024 | 16 627 551 | 7 529 215 | 0 | 0 | 24 156 766 | 0 |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2023 | 51 703 398 | 0 | 0 | 0 | 51 703 398 | 0 |
+| + | PLF 2024 | 53 485 173 | 0 | 0 | 0 | 53 485 173 | 0 |
 | Totaux | PLF 2024 | 2 758 093 000 | 187 703 254 | 41 805 854 | 7 810 761 | 2995412869 | 11530000 |
 <!-- /tableau -->
 

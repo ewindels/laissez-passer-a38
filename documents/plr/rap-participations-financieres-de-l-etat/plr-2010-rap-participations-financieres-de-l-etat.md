@@ -880,13 +880,13 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Augmentations de capital, | Prévision LFI |  | 890 000 000 | 890 000 000 |  | 890 000 000 | 890 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés | Consommation |  | 6 242 792 234 | 6 242 792 234 |  | 6 242 792 234 | 6 242 792 234 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI |  | 890 000 000 | 890 000 000 |  | 890 000 000 | 890 000 000 |
+| + |  | Consommation |  | 6 242 792 234 | 6 242 792 234 |  | 6 242 792 234 | 6 242 792 234 |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  | 60 265 332 | 60 265 332 |  | 60 265 332 | 60 265 332 |
-| 04 | Autres investissements | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| + | financiers de nature patrimoniale | Consommation |  | 407 300 000 | 407 300 000 |  | 407 300 000 | 407 300 000 |
-| 05 | Prestations de services : | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Consommation |  | 5 | 5 |  | 5 | 5 |
+| 04 | Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + |  | Consommation |  | 407 300 000 | 407 300 000 |  | 407 300 000 | 407 300 000 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | Consommation |  | 5 | 5 |  | 5 | 5 |
 | Total des crédits prévus en LFI |  |  |  | 1 000 000 000 | 1 000 000 000 |  | 1 000 000 000 | 1 000 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+7 599 240 139 | \+7 599 240 139 | 0 | \+7 599 240 139 | \+7 599 240 139 |
 | Total des crédits ouverts |  |  | 0 | 8 599 240 139 | 8 599 240 139 | 0 | 8 599 240 139 | 8 599 240 139 |
