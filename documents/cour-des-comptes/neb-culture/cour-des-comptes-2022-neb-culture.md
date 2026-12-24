@@ -18,7 +18,15 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 28
+  tableau: p028-t138
+  cellule:
+  - Culture
+  - CP › Crédits disponibles 2021
+  imprime: 3 884
+  correct: 3 848
+  motif: chiffres intervertis
 ---
 
 <!-- p. 1 -->

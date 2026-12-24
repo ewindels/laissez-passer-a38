@@ -18,7 +18,17 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- feuille: DF 110261
+  tableau: p006-t034
+  imprime: Borne inférieure de RFR (en k€)
+  correct: Borne inférieure de RFR (en €)
+  motif: unité erronée
+- feuille: DF 110261
+  tableau: p006-t034
+  imprime: Borne supérieure de RFR (en k€)
+  correct: Borne supérieure de RFR (en €)
+  motif: unité erronée
 ---
 
 # Top 8 Dfi IR

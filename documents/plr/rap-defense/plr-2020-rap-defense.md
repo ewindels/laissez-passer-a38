@@ -18,7 +18,15 @@ source:
 reutilisation:
   regime: information-publique
   licence: etalab-2.0
-errata: []
+errata:
+- page: 181
+  tableau: p181-t240
+  cellule:
+  - Total
+  - AE › Écart utilisation/ prévision › (5) = (3) + (4) - (1) - (2)
+  imprime: 2 264 284 297
+  correct: '- 2 264 284 297'
+  motif: signe absent
 ---
 
 <!-- p. 1 -->
