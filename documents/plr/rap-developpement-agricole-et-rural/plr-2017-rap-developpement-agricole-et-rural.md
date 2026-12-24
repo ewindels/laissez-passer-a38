@@ -1,0 +1,1176 @@
+---
+id: plr-2017-rap-developpement-agricole-et-rural
+titre: 'Rapport annuel de performances : compte d''affectation spéciale Développement agricole et rural'
+sous_titre: Annexe au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l'année 2017
+emetteur: gouvernement
+millesime: 2017
+serie: plr-rap-developpement-agricole-et-rural
+type: annexe-budgetaire
+date_publication: null
+langue: fr
+source:
+  page_publication: https://www.budget.gouv.fr/documents-budgetaires/lois-projets-lois-documents-annexes-annee/exercice-2017/projet-loi-reglement-rap-2017-cas
+  url: https://www.budget.gouv.fr/sites/performance_publique/files/farandole/ressources/2017/rap/pdf/RAP2017_CAS_Developpement_agricole_rural.pdf
+  recupere_le: '2026-12-15'
+  sha256: adbb4c2eb969dc2b12d403c0b479657c8b930c861e98e74e5fb1a1860596a1ed
+  octets: 276527
+  pages: 41
+reutilisation:
+  regime: information-publique
+  licence: etalab-2.0
+errata: []
+---
+
+<!-- p. 1 -->
+<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
+
+# 2017
+
+### COMPTE D'AFFECTATION SPÉCIALE
+
+### MISSION MINISTÉRIELLE
+
+### RAPPORTS ANNUELS DE PERFORMANCES
+
+### ANNEXE AU PROJET DE LOI DE RÈGLEMENT
+
+### DU BUDGET ET D’APPROBATION DES COMPTES POUR
+
+# DÉVELOPPEMENT AGRICOLE ET RURAL
+
+<!-- p. 3 -->
+
+## NOTE EXPLICATIVE
+
+La présente annexe au projet de loi de règlement est prévue aux 4° et 5° de l’article 54 de la loi organique relative aux lois de finances du 1er août 2001 (LOLF). Conformément aux dispositions de la LOLF, cette annexe présente et explique les réalisations effectives concernant l’ensemble des moyens inscrits à un compte d’affectation spéciale.
+
+Elle comporte :
+
+– les rapports annuels de performances (RAP) des programmes associés au compte ; ces RAP rendent compte de l’exécution des engagements pris dans les projets annuels de performances (PAP) ayant accompagné la loi de finances pour 2017 ; – le développement et la justification des recettes constatées pour le compte.
+
+### Pour chacun des programmes du compte, la présente annexe :
+
+### Récapitule les crédits consommés (y compris les fonds de concours et les attributions de produits) en 2017 en les analysant par programme, action, titre et catégorie
+
+### Présente la consommation effective des crédits ouverts sur le programme, ainsi que les dépenses fiscales
+
+associées Les crédits consommés (autorisations d’engagement [AE] et crédits de paiement [CP]) sont détaillés selon la nomenclature par destination (programmes et actions) et par nature (titres et catégories) ; les fonds de concours (FDC) et les attributions de produits (ADP) réalisés en 2017 sont précisés.
+
+### Intègre le rapport annuel de performances (RAP) qui comporte les éléments suivants :
+
+– le bilan stratégique du programme ; – les objectifs et indicateurs de performances : résultats attendus et obtenus, et analyse des résultats ; – le tableau de suivi des CP associés aux AE ; – la justification au premier euro (JPE) des mouvements de crédits et dépenses constatés.
+
+Sauf indication contraire, les montants de crédits figurant dans les tableaux du présent document sont exprimés en euros.
+
+L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.budget.gouv.fr
+
+<!-- p. 5 -->
+
+## TABLE DES MATIÈRES
+
+### Compte d'affectation spéciale
+
+<!-- sommaire -->
+- DÉVELOPPEMENT AGRICOLE ET RURAL — p. 7
+- Présentation du compte — p. 8
+- Équilibre du compte et recettes — p. 9
+- Récapitulation des crédits — p. 10
+- Programme 775 DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE — p. 13
+- Bilan stratégique du rapport annuel de performances — p. 14
+- Objectifs et indicateurs de performance — p. 16
+- Présentation des crédits et des dépenses fiscales — p. 17
+- Justification au premier euro — p. 20
+- Programme 776 RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE — p. 25
+- Bilan stratégique du rapport annuel de performances — p. 26
+- Objectifs et indicateurs de performance — p. 29
+- Présentation des crédits et des dépenses fiscales — p. 31
+- Justification au premier euro — p. 34
+<!-- /sommaire -->
+
+<!-- p. 7 -->
+<!-- entete-page: MISSION -->
+
+# Développement agricole et rural
+
+### COMPTE D'AFFECTATION SPÉCIALE
+
+### DÉVELOPPEMENT AGRICOLE ET RURAL
+
+<!-- p. 8 -->
+<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLR 2017 -->
+
+## PRÉSENTATION DU COMPTE
+
+Ce compte d’affectation spéciale retrace :
+
+- en recettes : une fraction, égale à 100 %, du produit de la taxe sur le chiffre d’affaires des exploitants agricoles prévue à l’article 302 bis MB du code général des impôts ;
+
+- en dépenses : les opérations relatives au développement agricole et rural.
+
+<!-- p. 9 -->
+<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Développement agricole et rural Mission 9 -->
+
+## ÉQUILIBRE DU COMPTE ET RECETTES
+
+### ÉQUILIBRE DU COMPTE
+
+<!-- tableau id=p009-t243 pages=9 -->
+| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- |
+| Développement et transfert en agriculture |  | 70 553 250 | 70 553 250 |  |
+| + |  | 64 778 074 | 60 984 348 |  |
+| Recherche appliquée et innovation en agriculture |  | 76 946 750 | 76 946 750 |  |
+| + |  | 66 890 972 | 67 965 437 |  |
+| Total | 147 500 000 | 147 500 000 | 147 500 000 | 0 |
+| + | 133 420 393 | 131 669 046 | 128 949 785 | \+4 470 608 |
+| Solde cumulé du compte depuis sa création |  |  |  | \+62 312 049 |
+<!-- /tableau -->
+
+(+ : excédent ;   - : charge)
+
+### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
+
+<!-- tableau id=p009-t534 pages=9 -->
+| Ligne | LFI | Exécution | Écart à la prévision |
+| --- | --- | --- | --- |
+| 01 – Taxe sur le chiffre d'affaires des exploitations agricoles | 147 500 000 | 132 153 142 | -15 346 858 |
+| 03 – Recettes diverses ou accidentelles | 0 | 1 267 251 | \+1 267 251 |
+| Total | 147 500 000 | 133 420 393 | -14 079 607 |
+<!-- /tableau -->
+
+<!-- p. 10 -->
+<!-- entete-page: 10 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
+
+## RÉCAPITULATION DES CRÉDITS
+
+### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
+
+<!-- tableau id=p010-t256 pages=10 -->
+| Programme Crédits | Autorisations d’engagement | Crédits de paiement |
+| --- | --- | --- |
+| 775 – Développement et transfert en agriculture |  |  |
+| › Prévision | 75 874 118 | 81 112 301 |
+| ›› Crédits de LFI (hors FDC et ADP) | 70 553 250 | 70 553 250 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) | 5 320 868 | 10 559 051 |
+| › Exécution | 64 778 074 | 60 984 348 |
+| 776 – Recherche appliquée et innovation en agriculture |  |  |
+| › Prévision | 78 003 264 | 116 878 349 |
+| ›› Crédits de LFI (hors FDC et ADP) | 76 946 750 | 76 946 750 |
+| ›› Ouvertures / annulations prévues (y.c. FDC et ADP) | 1 056 514 | 39 931 599 |
+| › Exécution | 66 890 972 | 67 965 437 |
+| Total Prévision | 153 877 382 | 197 990 650 |
+| Total Exécution | 131 669 046 | 128 949 785 |
+<!-- /tableau -->
+
+### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+
+<!-- tableau id=p010-t572 pages=10 -->
+| Programme / Action | Autorisations d’engagement › Exécution 2016 | Autorisations d’engagement › Exécution 2017 | Crédits de paiement › Exécution 2016 | Crédits de paiement › Exécution 2017 |
+| --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | 57 231 234 | 64 778 074 | 62 389 500 | 60 984 348 |
+| › 01 – Développement et transfert | 57 198 720 | 64 748 358 | 62 354 129 | 60 950 992 |
+| › 02 – Fonction support | 32 514 | 29 716 | 35 371 | 33 356 |
+| 776 – Recherche appliquée et innovation en agriculture | 68 814 606 | 66 890 972 | 66 817 558 | 67 965 437 |
+| › 01 – Recherche appliquée et innovation | 68 720 005 | 66 787 071 | 66 651 766 | 67 826 369 |
+| › 02 – Fonction support | 94 601 | 103 901 | 165 792 | 139 068 |
+<!-- /tableau -->
+
+<!-- p. 11 -->
+<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 11 -->
+
+### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+
+<!-- tableau id=p011-t243 pages=11 -->
+| Programme / Titre | Autorisations d’engagement › Exécution 2016 | Autorisations d’engagement › Exécution 2017 | Crédits de paiement › Exécution 2016 | Crédits de paiement › Exécution 2017 |
+| --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | 57 231 234 | 64 778 074 | 62 389 500 | 60 984 348 |
+| › Titre 3 – Dépenses de fonctionnement | 8 244 | 5 706 | 5 244 | 8 706 |
+| › Titre 6 – Dépenses d’intervention | 57 222 990 | 64 772 368 | 62 384 256 | 60 975 642 |
+| 776 – Recherche appliquée et innovation en agriculture | 68 814 606 | 66 890 972 | 66 817 558 | 67 965 437 |
+| › Titre 3 – Dépenses de fonctionnement | 3 185 996 | 3 795 245 | 2 624 989 | 3 522 502 |
+| › Titre 6 – Dépenses d’intervention | 65 628 610 | 63 095 727 | 64 192 569 | 64 442 935 |
+<!-- /tableau -->
+
+<!-- p. 13 -->
+<!-- entete-page: PROGRAMME 775 -->
+
+# Développement et transfert en agriculture
+
+### PROGRAMME 775
+
+### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
+
+<!-- tableau id=p013-t331 pages=13 -->
+DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE
+
+|  |  |
+| --- | --- |
+| Bilan stratégique du rapport annuel de performances | 14 |
+| Objectifs et indicateurs de performance | 16 |
+| Présentation des crédits et des dépenses fiscales | 17 |
+| Justification au premier euro | 20 |
+<!-- /tableau -->
+
+<!-- p. 14 -->
+<!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
+
+## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
+
+Catherine GESLAIN-LANÉELLE Directrice générale de la performance économique et environnementale des entreprises Responsable du programme n° 775 : Développement et transfert en agriculture
+
+Le présent programme est la traduction financière du soutien aux actions de développement agricole et rural, prévu à l’article L. 820-1 du code rural et de la pêche maritime. Conduites par les structures chargées du conseil aux agriculteurs, ces actions visent à assurer la diffusion, auprès des agriculteurs, des progrès techniques et des innovations, notamment ceux développés par les Instituts et centres techniques agricoles.
+
+Le ministère de l’agriculture et de l'alimentation mène en ce sens une politique d’orientation et de soutien des structures chargées du conseil et de l’appui technique aux agriculteurs : les instituts et centres techniques agricoles (soutenus par le programme 776), les chambres d’agriculture, les coopératives agricoles (Coop de France), les organismes chargés de la sélection génétique des animaux d’élevage et certains organismes nationaux à vocation agricole et rurale (ONVAR) soutenus par le programme 775.
+
+Le programme 775 est défini en cohérence avec les objectifs du Programme national de développement agricole et rural (PNDAR) financé par le compte d’affectation spéciale développement agricole et rural (CASDAR). Pour la période 2014-2020, le ministère a redéfini le PNDAR et ses orientations dans la circulaire CAB/C2013-0003 du 20 juin 2013. La priorité essentielle du PNDAR 2014-2020 est de « conforter le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire » en s’inscrivant dans le cadre du « Projet agro-écologique pour la France ».
+
+Ainsi, afin de préserver la diversité de notre agriculture et sa capacité à produire, l’objectif est de conjuguer la recherche de la performance économique et de la performance environnementale, non seulement pour intégrer la dimension environnementale et sanitaire à la production agricole, mais aussi pour réinscrire l’écologie au cœur de l’agronomie et des systèmes de production (agro-écologie, services écosystémiques, systèmes à écologie positive) et également pour valoriser les apports de l’agriculture à l’environnement (aménités positives). Ainsi, la prise en compte des enjeux liés au développement durable est essentielle pour la viabilité économique à moyen et long terme des exploitations agricoles, notamment la préservation de l’environnement et l’insertion de l’agriculture dans les territoires.
+
+Pour la programmation 2014-2020, l’objectif stratégique poursuivi par le programme 775 consiste ainsi à « orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire (c’est à dire vers l’agro-écologie) ». Pour atteindre cet objectif, deux thématiques prioritaires ont été identifiées :
+
+- Conception et conduite de systèmes de production diversifiés et économiquement viables dans tous les territoires, basés sur les principes de l’agro-écologie en valorisant l’approche systémique ;
+
+- Anticipation et adaptation aux dynamiques globales de changement.
+
+A cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie » et « anticipation et adaptation aux dynamiques globales de changement » du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 ».
+
+<!-- p. 15 -->
+<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Développement et transfert en agriculture Programme n° 775 15 -->
+
+Il faut noter :
+
+- qu'à partir de 2016, des appels à projets régionaux en faveur de l’animation des groupements d’intérêt économique et environnemental (GIEE) ont été introduits dans le programme 775. Ces appels à projets ont été mis en œuvre par les DRAAF conformément à l'instruction technique DGPE/SDPE/2016-100 du 10/02/2016 en déclinant un guide national d’aide à la rédaction des appels à projets élaboré par la DGPE. Un arrêté ministériel du 29 août 2016 a permis la délégation à l'Agence de services et de paiement (ASP) de 2 millions d'euros de crédits du programme 775 pour le financement de ces projets d'appui à l'animation des GIEE sélectionnés par les DRAAF. En 2017, cet appel à projets d'animation des GIEE a été reconduit et doté de 1,9 million d'euros ;
+
+- en 2017, a été d’introduit dans le programme 775 un nouvel appel à projets intitulé « Animation régionale des partenariats pour l'innovation et le développement agricole ».
+
+### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire
+
+INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
+
+<!-- p. 16 -->
+<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
+
+## OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+### OBJECTIF N° 1
+
+### Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire
+
+<!-- tableau id=p016-t251 pages=16 -->
+Orienter les structures chargées du conseil aux agriculteurs vers le développement et la diffusion de systèmes de production innovants et performants à la fois du point de vue économique, environnemental et sanitaire
+
+|  |
+| --- |
+| INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 |
+| (du point de vue du citoyen) |
+<!-- /tableau -->
+
+<!-- tableau id=p016-t368 pages=16 -->
+|  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Pourcentage d'ETP consacrés aux thématiques prioritaires du PNDAR par les organismes bénéficiaires du programme 775 | % | 67,4 | 66,8 | 66,4 | 69,2 | 69,6 (provisoire) | 55 |
+<!-- /tableau -->
+
+Commentaires techniques
+
+Mode de calcul : Le numérateur tient compte du nombre d’ETP consacrés par les organismes bénéficiaires du programme 775 aux deux thématiques prioritaires suivantes du PNDAR : « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie », « anticipation et adaptation aux dynamiques globales de changement ». Le dénominateur comptabilise le nombre total d’ETP consacrés à la mise en œuvre des programmes de développement agricole et rural par les organismes bénéficiaires du programme 775.
+
+Sources des données : Direction générale de la performance économique et environnementale des entreprises  (DGPE) – Ministère de l’agriculture et de l'alimentation. Les données sont issues du logiciel DARWIN dans lequel les organismes exécutant des programmes pluriannuels cofinancés par le programme 775 inscrivent annuellement les informations concernant leurs programmes prévisionnels et réalisés. Les chambres d’agriculture, l’APCA, Coop de France et les ONVAR renseignent le logiciel DARWIN depuis 2009 sous le contrôle de la DGPE. Les données enregistrées sur la base de données DARWIN permettent au service de calculer le ratio correspondant à l’indicateur.
+
+### ANALYSE DES RÉSULTATS
+
+La prévision 2017 de l'indicateur a été affinée par les nouvelles données communiquées par les organismes bénéficiaires du CASDAR. Les réalisations 2017 ne seront transmises par les même organismes qu'après le 31 mai 2018.
+
+L’objectif d’affecter plus de 60 % des effectifs financés par le programme 775 à des actions en faveur de l’agro-écologie traduit la volonté du ministre de l’agriculture et de l'alimentation de mobiliser les moyens du programme au service du projet agro-écologique pour la France.
+
+Rappel : la cible 2015 de l'indicateur fixée à plus de 50 % a été atteinte et dépassée. Une nouvelle cible supérieure à 55 % définie pour 2017 a également été atteinte, et réévaluée à plus de 60 % dans le PAP 2018 en raison de la bonne prise en compte de l'agro-écologie par les organismes bénéficiaires du CASDAR.
+
+<!-- p. 17 -->
+<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 17 -->
+
+## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
+
+### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
+
+### 2017 / AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p017-t255 pages=17 -->
+2017 / AUTORISATIONS D’ENGAGEMENT
+
+| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Développement et transfert |  | 70 453 250 | 70 453 250 | 70 453 250 |
+| + |  | 64 748 358 | 64 748 358 |  |
+| 02 – Fonction support | 100 000 |  | 100 000 | 100 000 |
+| + | 5 706 | 24 010 | 29 716 |  |
+| Total des AE prévues en LFI | 100 000 | 70 453 250 | 70 553 250 | 70 553 250 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) | \+5 320 868 |  | \+5 320 868 |  |
+| Total des AE ouvertes | 75 874 118 |  | 75 874 118 |  |
+| Total des AE consommées | 5 706 | 64 772 368 | 64 778 074 |  |
+<!-- /tableau -->
+
+### 2017 / CRÉDITS DE PAIEMENT
+
+<!-- tableau id=p017-t459 pages=17 -->
+2017 / CRÉDITS DE PAIEMENT
+
+| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Développement et transfert |  | 70 453 250 | 70 453 250 | 70 453 250 |
+| + |  | 60 950 992 | 60 950 992 |  |
+| 02 – Fonction support | 100 000 |  | 100 000 | 100 000 |
+| + | 8 706 | 24 650 | 33 356 |  |
+| Total des CP prévus en LFI | 100 000 | 70 453 250 | 70 553 250 | 70 553 250 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) | \+10 559 051 |  | \+10 559 051 |  |
+| Total des CP ouverts | 81 112 301 |  | 81 112 301 |  |
+| Total des CP consommés | 8 706 | 60 975 642 | 60 984 348 |  |
+<!-- /tableau -->
+
+<!-- p. 18 -->
+<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
+
+### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
+
+### 2016 / AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p018-t255 pages=18 -->
+2016 / AUTORISATIONS D’ENGAGEMENT
+
+| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 – Développement et transfert |  | 70 453 250 | 70 453 250 | 70 453 250 |
+| + |  | 57 198 720 |  | 57 198 720 |
+| 02 – Fonction support | 100 000 |  | 100 000 | 100 000 |
+| + | 8 244 | 24 270 |  | 32 514 |
+| Total des AE prévues en LFI | 100 000 | 70 453 250 | 70 553 250 | 70 553 250 |
+| Total des AE consommées | 8 244 | 57 222 990 |  | 57 231 234 |
+<!-- /tableau -->
+
+### 2016 / CRÉDITS DE PAIEMENT
+
+<!-- tableau id=p018-t421 pages=18 -->
+2016 / CRÉDITS DE PAIEMENT
+
+| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 – Développement et transfert |  | 70 453 250 | 70 453 250 | 70 453 250 |
+| + |  | 62 354 129 |  | 62 354 129 |
+| 02 – Fonction support | 100 000 |  | 100 000 | 100 000 |
+| + | 5 244 | 30 127 |  | 35 371 |
+| Total des CP prévus en LFI | 100 000 | 70 453 250 | 70 553 250 | 70 553 250 |
+| Total des CP consommés | 5 244 | 62 384 256 |  | 62 389 500 |
+<!-- /tableau -->
+
+<!-- p. 19 -->
+<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 19 -->
+
+### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+
+<!-- tableau id=p019-t237 pages=19 -->
+PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| itre 3 – Dépenses de fonctionnement | 8 244 | 100 000 | 5 706 | 5 244 | 100 000 | 8 706 |
+| + épenses de fonctionnement autres que celles e personnel | 5 244 | 100 000 | 5 706 | 5 244 | 100 000 | 5 706 |
+| + ubventions pour charges de service public | 3 000 |  | 0 | 0 |  | 3 000 |
+| + itre 6 – Dépenses d’intervention | 57 222 990 | 70 453 250 | 64 772 368 | 62 384 256 | 70 453 250 | 60 975 642 |
+| ransferts aux entreprises | -205 639 |  | 0 | 2 011 495 |  | 34 794 |
+| + ransferts aux autres collectivités | 57 428 629 | 70 453 250 | 64 772 368 | 60 372 761 | 70 453 250 | 60 940 848 |
+| Total hors FDC et ADP |  | 70 553 250 |  |  | 70 553 250 |  |
+| uvertures et annulations (*) |  | \+5 320 868 |  |  | \+10 559 051 |  |
+| + otal (*) | 57 231 234 | 75 874 118 | 64 778 074 | 62 389 500 | 81 112 301 | 60 984 348 |
+<!-- /tableau -->
+
+(*) y.c. FDC et ADP
+
+### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
+
+### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+
+<!-- tableau id=p019-t600 pages=19 -->
+ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+
+| Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 27/03/2017 |  | 5 320 868 |  | 10 559 051 | 0 | 0 | 0 | 0 |
+<!-- /tableau -->
+
+### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+
+<!-- tableau id=p019-t709 pages=19 -->
+TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+
+|  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total général |  | 5 320 868 |  | 10 559 051 | 0 | 0 | 0 | 0 |
+<!-- /tableau -->
+
+<!-- p. 20 -->
+<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
+
+## JUSTIFICATION AU PREMIER EURO
+
+### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+
+<!-- tableau id=p020-t224 pages=20 -->
+ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement et transfert |  | 70 453 250 | 70 453 250 |  | 70 453 250 | 70 453 250 |
+| + |  | 64 748 358 | 64 748 358 |  | 60 950 992 | 60 950 992 |
+| 02 – Fonction support |  | 100 000 | 100 000 |  | 100 000 | 100 000 |
+| + |  | 29 716 | 29 716 |  | 33 356 | 33 356 |
+| Total des crédits prévus en LFI |  | 70 553 250 | 70 553 250 |  | 70 553 250 | 70 553 250 |
+| Ouvertures / annulations y.c. FDC et ADP | 0 | \+5 320 868 | \+5 320 868 | 0 | \+10 559 051 | \+10 559 051 |
+| Total des crédits ouverts | 0 | 75 874 118 | 75 874 118 | 0 | 81 112 301 | 81 112 301 |
+| Total des crédits consommés |  | 64 778 074 | 64 778 074 |  | 60 984 348 | 60 984 348 |
+| Crédits ouverts - crédits consommés | 0 | \+11 096 044 | \+11 096 044 | 0 | \+20 127 953 | \+20 127 953 |
+<!-- /tableau -->
+
+(*) hors FDC et ADP pour les montants de la LFI
+
+### PASSAGE DU PLF À LA LFI
+
+<!-- tableau id=p020-t456 pages=20 -->
+PASSAGE DU PLF À LA LFI
+
+|  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| PLF |  | 70 553 250 | 70 553 250 |  | 70 553 250 | 70 553 250 |
+| Amendements |  | 0 | 0 |  | 0 | 0 |
+| LFI |  | 70 553 250 | 70 553 250 |  | 70 553 250 | 70 553 250 |
+<!-- /tableau -->
+
+### SUBVENTIONS AUX OPÉRATEURS
+
+<!-- tableau id=p020-t632 pages=20 unite="(en milliers d’euros)" -->
+SUBVENTIONS AUX OPÉRATEURS
+
+| Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| FranceAgriMer (P149) | 15 500 | 15 500 | 15 705 | 12 809 |
+| › Transferts | 15 500 | 15 500 | 15 705 | 12 809 |
+<!-- /tableau -->
+
+L’imputation de 3 000 € de CP parmi les « subventions pour charges de service public » de l’action 02 (« Fonction support ») constitue une erreur d’imputation. Ce montant, qui a financé une étude réalisée par AgroParisTech, relève de crédits d’intervention de cette même action.
+
+<!-- p. 21 -->
+<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 21 -->
+
+### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+
+<!-- tableau id=p021-t161 pages=21 -->
+SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2017 (*) (E1) | 75 874 118 | CP ouverts en 2017 (*) (P1) | 81 112 301 |
+| AE engagées en 2017 (E2) | 64 778 074 | Total des CP consommés en 2017 (P2) | 60 984 348 |
+|  |  | dont CP consommés en 2017 sur engagements antérieurs à 2017 (P3) = (P2) – (P4) | 7 409 344 |
+| AE affectées non engagées au 31/12/2017 (E3) AE non affectées non engagées au 31/12/2017 (E4) = (E1) – (E2) – (E3) | 11 096 044 | dont CP consommés en 2017 sur engagements 2017 (P4) | 53 575 004 |
+<!-- /tableau -->
+
+<!-- tableau id=p021-t403 pages=21 -->
+RESTES À PAYER
+
+|  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Engagements ≤ 2016 non couverts par des paiements au 31/12/2016 brut (R1) | 9 522 559 |  |  |  |  |  |  |  |  |
+| Travaux de fin de gestion postérieurs au RAP 2016 (R2) | -1 |  |  |  |  |  |  |  |  |
+|  |  | Engagements ≤ 2016 non couverts par des paiements au 31/12/ 2016 net (R3) = (R1) + (R2) | 9 522 558 | CP consommés en 2017 sur engagements antérieurs à 2017 (P3) = (P2) – (P4) | 7 409 344 | Engagements ≤ 2016 non couverts par des paiements au 31/12/2017 (R4) = (R3) – (P3) | 2 113 214 |  |  |
+|  |  | AE engagées en 2017 (E2) | 64 778 074 | CP consommés en 2017 sur engagements 2017 (P4) | 53 575 004 | Engagements 2017 non couverts par des paiements au 31/12/2017 (R5) = (E2) – (P4) | 11 203 070 |  |  |
+|  |  |  |  |  |  | Engagements non couverts par des paiements au 31/12/ 2017 (R6) = (R4) + (R5) | 13 316 284 |  |  |
+|  |  |  |  |  |  |  |  | Estimation des CP 2018 sur engagements non couverts au 31/12/2017 (P5) | 1 472 830 |
+|  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2018 pour couvrir les engagements non couverts au 31/12/2017 (P6) = (R6) – (P5) | 11 843 454 |
+<!-- /tableau -->
+
+– =
+
+– =
+
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+
+<!-- p. 22 -->
+<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
+
+### JUSTIFICATION PAR ACTION
+
+### ACTION N° 01 Développement et transfert
+
+<!-- tableau id=p022-t220 pages=22 -->
+ACTION N° 01 Développement et transfert
+
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 70 453 250 | 70 453 250 |  | 64 748 358 | 64 748 358 |
+| Crédits de paiement |  | 70 453 250 | 70 453 250 |  | 60 950 992 | 60 950 992 |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES D’INTERVENTION
+
+<!-- tableau id=p022-t375 pages=22 -->
+DÉPENSES D’INTERVENTION
+
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Transferts aux entreprises |  | 0 |  | 34 794 |
+| Transferts aux autres collectivités | 70 453 250 | 64 748 358 | 70 453 250 | 60 916 198 |
+<!-- /tableau -->
+
+Les quatre principales aides du CASDAR en 2017 sont les suivantes :
+
+1) 38 342 190 € attribués aux programmes des chambres d’agriculture contribuent aux thématiques prioritaires du PNDAR 2014-2020 pour :
+
+- 12,1 % à la thématique « Anticipation et adaptation aux dynamiques globales de changement » ;
+
+- 53,6 % à la thématique « Conception et conduite de systèmes de production diversifiés basés sur les principes de l’agro-écologie » ;
+
+- 12,1 % à la thématique « Qualité et valorisation des produits » ;
+
+- 18 % à la thématique « Renouvellement des générations et des formes d’exercice de l’activité agricole » ;
+
+- 4,2 % à la gouvernance des programmes.
+
+2) 7 597 568 € attribués au programme de génétique animale 2017 contribuent pour :
+
+- 52,7 % à la thématique « Anticipation et adaptation aux changements » ;
+
+- 16 % à la thématique « Conception de systèmes de production basés sur l’agro-écologie » ;
+
+- 23 % à la thématique « Qualité et valorisation des produits » ;
+
+- 8 % à la thématique « Renouvellement des générations » ;
+
+- 0,3 % à la gouvernance du programme.
+
+3) 5 227 900 € attribués aux programmes des ONVAR hors Coop de France contribuent pour :
+
+- 16,2 % à la thématique « Anticipation et adaptation aux changements » ;
+
+- 35 % à la thématique « Conception de systèmes de production basés sur l’agro-écologie » ;
+
+- 7,4 % à la thématique « Qualité et valorisation des produits » ;
+
+- 36,5 % à la thématique « Renouvellement des générations » ;
+
+- 4,9 % à la gouvernance du programme.
+
+<!-- p. 23 -->
+<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 23 -->
+
+4) 2 118 500 € d’aides 2017 du CASDAR attribués au programme de Coop de France contribuent pour :
+
+- 12,5 % à la thématique « Anticipation et adaptation aux changements » ;
+
+- 38,5 % à la thématique « Conception de systèmes de production basés sur l’agro-écologie » ;
+
+- 8,6 % à la thématique « Qualité et valorisation des produits » ;
+
+- 36 % à la thématique « Renouvellement des générations » ;
+
+- 4,4 % à la gouvernance du programme.
+
+### ACTION N° 02 Fonction support
+
+<!-- tableau id=p023-t258 pages=23 -->
+ACTION N° 02 Fonction support
+
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 100 000 | 100 000 |  | 29 716 | 29 716 |
+| Crédits de paiement |  | 100 000 | 100 000 |  | 33 356 | 33 356 |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES DE FONCTIONNEMENT
+
+<!-- tableau id=p023-t414 pages=23 -->
+DÉPENSES DE FONCTIONNEMENT
+
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Dépenses de fonctionnement autres que celles de personnel | 100 000 | 5 706 | 100 000 | 5 706 |
+| Subventions pour charges de service public |  | 0 |  | 3 000 |
+<!-- /tableau -->
+
+Les 5 706 € d'AE=CP exécutés indiqués comme relevant des « dépenses de fonctionnement autres que celles de personnel » et les 3 000 € de CP exécutés indiqués comme relevant des « subventions pour charges de service public » relèvent en réalité des dépenses d'intervention de l'action 02 « Fonction support » ; il s'agit, dans les deux cas, d'une erreur d'imputation.
+
+### DÉPENSES D’INTERVENTION
+
+<!-- tableau id=p023-t584 pages=23 -->
+DÉPENSES D’INTERVENTION
+
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Transferts aux autres collectivités |  | 24 010 |  | 24 650 |
+<!-- /tableau -->
+
+### Fonction support
+
+Les engagements effectués en 2017 sur la fonction support du programme 775 s’élèvent à 29 716 €, à comparer aux 100 000 € programmés en début d'année.
+
+L’écart entre la programmation et les engagements réalisés s’explique en grande partie par une étude portant sur « Les conditions de déploiement d'un accompagnement  stratégique vers une agriculture agro-écologique à bas niveau d'intrants », initialement budgétisée sur la fonction support du programme 775, qui a finalement été retenue dans le cadre d'un appel d'offres lancé fin 2016 par le Comité d'étude et de prospective (CEP) du Ministère et financée sur les crédits du CEP pour un montant de 65 000 € sur le programme.
+
+<!-- p. 24 -->
+<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
+
+La fonction support du programme 775 couvre :
+
+- les frais de fonctionnement des structures gestionnaires du programme 775 comprenant les frais de logistique inhérents à la gestion et à la mise en œuvre des programmes de développement agricole et rural des chambres d’agriculture, des massifs montagneux, de l’APCA, de Coop de France et des ONVAR : organisation de réunions techniques et de comités scientifiques, frais de déplacements des personnels DGPE, frais de participation d'experts, membres de conseils scientifiques, organisation des conseils scientifiques ;
+
+(N.B. Aucune rémunération de personnel de l’administration  gestionnaire du programme (DGPE) n’est financée par le programme 775).
+
+- les frais d'organisation de séminaires dans le champ du développement agricole et rural permettant une transversalité entre programmes et une évolution des programmes vers les priorités ministérielles ;
+
+- les frais de formations ou d’études dans le champ du développement agricole et rural permettant une amélioration des programmes ;
+
+- les frais relatifs à des actions de communication ;
+
+- le financement d'une étude relative au projet de transition agro-écologique réalisée par AgroParisTech.
+
+<!-- p. 25 -->
+<!-- entete-page: PROGRAMME 776 -->
+
+# Recherche appliquée et innovation en agriculture
+
+### PROGRAMME 776
+
+### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
+
+<!-- tableau id=p025-t331 pages=25 -->
+RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE
+
+|  |  |
+| --- | --- |
+| Bilan stratégique du rapport annuel de performances | 26 |
+| Objectifs et indicateurs de performance | 29 |
+| Présentation des crédits et des dépenses fiscales | 31 |
+| Justification au premier euro | 34 |
+<!-- /tableau -->
+
+<!-- p. 26 -->
+<!-- entete-page: 26 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
+
+## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
+
+Philippe VINÇON Directeur général de l'enseignement et de la recherche Responsable du programme n° 776 : Recherche appliquée et innovation en agriculture
+
+Afin de préserver la diversité de l’agriculture et sa capacité à produire, l’objectif suivi par le ministère de l’agriculture et de l’alimentation est la recherche de la multi-performance, c'est-à-dire non seulement intégrer la dimension environnementale et sanitaire à la production agricole, mais également valoriser les apports de l’agriculture à l’environnement en y intégrant la performance sociale. Pour pouvoir anticiper l’avenir, le ministère peut s’appuyer sur un réseau d’organismes de recherche et d’instituts techniques agricoles.
+
+La contribution du programme « Recherche appliquée et innovation en agriculture » à cet objectif est de soutenir la mise en œuvre d'actions de recherche appliquée, d'études et d'expérimentations (principalement par les instituts techniques), ainsi que de détecter les innovations de terrain, de permettre leur analyse et de faciliter leur diffusion. Ses orientations scientifiques et techniques déclinent les priorités du programme national de développement agricole et rural (PNDAR) pour la période 2014-2020 et concourent à la mise en œuvre du projet agro-écologique pour la France. Trois orientations stratégiques sont fixées :
+
+- augmenter l’autonomie et améliorer la compétitivité des agriculteurs et des exploitations françaises par la réduction de l’usage des intrants de synthèse ou ayant un impact sur la santé publique ou l’environnement, tout en maintenant des niveaux de production rémunérateurs. La conquête de l’autonomie passe aussi par la construction d’une position plus forte, individuelle et surtout collective, dans la chaîne de valeur ;
+
+- promouvoir la diversité des modèles agricoles et des systèmes de production : la diversité au sein des parcelles, au sein des combinaisons entre l’animal et le végétal, au sein des exploitations et des territoires en vue de renforcer leur résilience et de minimiser les risques économiques et environnementaux ;
+
+- améliorer les capacités d’anticipation et de pilotage stratégique des agriculteurs et des acteurs des territoires.
+
+De manière transversale à ces orientations, le ministère cherche à développer des partenariats et des synergies entre les instituts techniques agricoles, les chambres d’agriculture, les organismes de développement agricole et rural, la recherche publique, les établissements d’enseignement supérieur et technique agricole, les instituts techniques agro-industriels et les professionnels, pour une diffusion rapide et large des résultats obtenus afin de faciliter les évolutions socio-économiques auxquelles l’agriculture française doit faire face.
+
+En 2017, le programme a financé des actions de recherche à travers trois volets :
+
+- pour 57 % des dépenses, les programmes pluriannuels mis en œuvre par les instituts techniques agricoles et coordonnés par l’association de coordination technique agricole (ACTA). Ce mode de financement concerne les projets de recherche à moyen et long terme qui répondent aux orientations, objectifs opérationnels et actions thématiques prioritaires du PNDAR 2014-2020. Le ministre chargé de l’agriculture approuve chaque année les opérations prévues par les instituts techniques agricoles et l’ACTA dans ce cadre ;
+
+- pour 8 % des dépenses, des actions thématiques transversales (ATT), nouvelle modalité prévue par le PNDAR 2014-2020, visant à mieux coordonner les travaux conduits pour certaines thématiques prioritaires d’intérêt commun, et mise en œuvre pour la première fois en 2015. En 2017, trois ATT ont été conduites :
+
+- une ATT dont l’ACTA est chef de file et qui comporte cinq volets : « biodiversité et biocontrôle », « économie circulaire », « mise au point et évaluation de systèmes de production performants et respectueux de l’environnement (SYPPRE) », « élevage demain », et « lever les verrous techniques en agriculture biologique » ;
+
+- une ATT dont l’Institut de l’élevage est chef de file, qui s’intitule « réseaux d’élevage et acquisition de référence en élevage ». Cette action a été mise en œuvre en 2016 en vue de regrouper les activités d’acquisition de références en élevage et leur financement auparavant dispersés entre les programmes annuels de l'institut de l'élevage (Idele), de l'IFIP-lnstitut français du porc , de l'institut technique des filières avicole, cunicole et piscicole (ITAVI) et le programme « expérimentation- réseaux et outils » de FranceAgriMer (FAM). Cette ATT a pour objectif une meilleure coordination et rationalisation des actions et de leur financement ;
+
+<!-- p. 27 -->
+<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture RAPPORT ANNUEL DE PERFORMANCES Programme n° 776 27 -->
+
+- une ATT « lutte contre le dépérissement du vignoble » a été mise en œuvre pour la première fois en 2017. Elle correspond à la partie « Recherche et développement » du plan national de lutte contre le dépérissement du vignoble coordonné par le Conseil national des interprofessions des vins à appellation d’origine et à indication géographique (CNIV) et l’État. Elle a pour objectif de renforcer l’unicité du pilotage des actions financées par le CASDAR et portant sur cette thématique (actions du programme annuel de l’Institut Français de la vigne et du vin et appel à propositions spécifique) sous l’égide d’un conseil scientifique dédié.
+
+- Pour 35 % des dépenses, les appels à projets publiés annuellement et portant sur des thématiques de recherche définies par le ministre chargé de l’agriculture, en tenant compte des besoins des filières professionnelles et des attentes de la société. Ces appels à projets sont largement ouverts : peuvent notamment y répondre les organismes de recherche, les instituts techniques, les établissements d’enseignement agricole, les chambres d’agriculture, les bureaux d’études, etc. Les opérations financées sont choisies après évaluation par un jury spécifique ou un conseil scientifique.
+
+En 2017, cinq appels à projets ont ainsi été financés :
+
+\1. « Innovation et partenariat » : l’objectif de cet appel à projets est de favoriser l'innovation concourant à la mise en œuvre du projet agro-écologique pour la France. Les travaux conduits dans le cadre de cet appel à projets doivent apporter des résultats ou des outils rapidement transférables vers le développement et la production agricole.
+
+\2. « Recherche technologique pour la compétitivité et la durabilité des filières, de la production à la transformation » : cet appel à projets est orienté vers les questions technologiques (capteurs, outils d’aide à la décision, mesures, etc.) et ouvert au partenariat avec les instituts techniques agro-industriels.
+
+\3. « Semences et sélection végétale » : cet appel à projets vise à rapprocher le domaine de la recherche des professionnels du secteur des semences et de la sélection végétale, pour fournir ensuite aux entreprises et aux exploitations agricoles un accès rapide aux produits de la recherche.
+
+\4. « Expérimentations » : cet appel à projets mis en œuvre par FranceAgriMer vise à renforcer l’efficacité économique des filières tout en contribuant à la mise en place d’une politique de développement durable. Il comprend des actions d’expérimentations conduites principalement dans les secteurs de la production laitière, de l’élevage, de la viticulture, de l’horticulture, des fruits et légumes et des oléoprotéagineux. Il comprend une partie nationale par filière et une partie régionalisée.
+
+\5. « lutte contre le dépérissement du vignoble » : cet appel à propositions vise à lutter contre les différents facteurs qui interviennent dans le dépérissement du vignoble. Il est intégré à l’ATT « lutte contre le dépérissement du vignoble ».
+
+La conduite du programme est assurée dans le cadre de la commission technique spécialisée du conseil supérieur d'orientation et de coordination de l'économie agricole et alimentaire. Les échanges contribuent notamment à arrêter les orientations pour les programmes annuels et pour les thématiques des appels à projets. Les travaux d’évaluation font l’objet d’une présentation devant cette commission.
+
+Les contrôles et les évaluations sont réalisés sur la base de plans d’échantillonnage arrêtés annuellement. Les contrôles existent sous deux formes complémentaires : des contrôles dits « sur pièce et sur place », effectués par la direction générale de l’enseignement supérieur et de la recherche avant solde, examinant à la fois les comptes et l’effectivité des actions ; et des contrôles effectués par le conseil général de l’alimentation, de l’agriculture et des espaces ruraux (CGAAER) après solde des projets.
+
+Les évaluations sont conduites par le CGAAER et par des consultants extérieurs. Elles peuvent porter sur des projets ou des programmes pluriannuels, sur les projets d’un organisme, ou de manière transversale sur une thématique financée par le programme. Ces évaluations se matérialisent par des rapports qui sont rendus publics, notamment sur le site internet du ministère.
+
+<!-- p. 28 -->
+<!-- entete-page: 28 Recherche appliquée et innovation en agriculture Programme n° 776 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
+
+### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+### OBJECTIF 1 Renforcer l’orientation des appels à projets et des programmes pluriannuels sur les priorités des politiques publiques portées par le ministère chargé de l’agriculture
+
+### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
+
+<!-- p. 29 -->
+<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 29 -->
+
+## OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+<!-- tableau id=p029-t127 pages=29 -->
+OBJECTIFS ET INDICATEURS DE PERFORMANCE
+
+|  |
+| --- |
+| OBJECTIF N° 1 Renforcer l’orientation des appels à projets et des programmes pluriannuels sur les priorités des politiques publiques portées par le ministère chargé de l’agriculture |
+| INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative |
+| (du point de vue du citoyen) |
+<!-- /tableau -->
+
+<!-- tableau id=p029-t320 pages=29 -->
+|  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Programmes pluriannuels : part des financements portant principalement sur des problématiques de développement durable pour la compétitivité de l'agriculture | % | 89,9 | 92,3 | 90,0 | 90 | 93,3 | 85,0 |
+| Appel à projets : part des financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT) | % | 61,0 | 73,6 | 57,0 | 57 | 72,54 | 57,0 |
+<!-- /tableau -->
+
+Commentaires techniques
+
+Source des données : Sous-indicateur sur les programmes pluriannuels : base de données de suivi du CASDAR. Sous-indicateur sur les appels à projets : Direction générale de l’enseignement et de la recherche (DGER). Mode de calcul : Sous-indicateur sur les programmes pluriannuels : le pourcentage exprimé rapporte le montant des financements accordés chaque année aux actions dont la thématique porte principalement sur des problématiques de développement durable au montant total annuel versé aux programmes pluriannuels. Les thématiques auxquelles appartient chaque action sont enregistrées dans l’outil de suivi du CASDAR, et répertoriées selon les thématiques prévues dans le contrat d’objectifs établi entre le ministère de l’agriculture, de l’agroalimentaire et de la forêt et le réseau des instituts techniques agricoles. Sous-indicateur sur les appels à projets : le pourcentage exprimé rapporte le montant des financements de projets impliquant une UMT ou un RMT au montant total des financements des appels à projets.
+
+### ANALYSE DES RÉSULTATS
+
+La priorité est donnée à la qualité des projets, plutôt qu’à leur volume, dans les différents volets mis en œuvre.
+
+Pour les travaux financés par les appels à projets, l’amélioration de la qualité est recherchée prioritairement en encourageant le travail partenarial. A cette fin, le ministère de l’agriculture et de l’alimentation a créé deux outils dans le cadre de la loi n° 2006-11 d’orientation agricole du 5 janvier 2006 : les unités mixtes technologiques (UMT) et les réseaux mixtes technologiques (RMT) :
+
+- l'UMT est située dans un lieu unique (à l’instar des unités mixtes de recherche – UMR) et regroupe des compétences et des moyens provenant d’organismes de recherche et d’instituts techniques. D’une durée de trois à cinq ans et concrétisée par une convention décrivant les moyens affectés à l’unité par chaque partenaire, l’UMT permet la co-construction ou la mise en œuvre partagée de projets complexes et/ou transverses, et constitue une étape supérieure d’intégration par rapport à un simple projet ou à une installation technique ;
+
+- le RMT est porté par un organisme de développement (chambre d'agriculture, institut ou centre technique, autre organisme national) et implique au minimum cinq organismes parmi lesquels figurent nécessairement des partenaires de la recherche et de la formation. Il a pour objet un thème transversal, et doit inciter ses membres à mutualiser leur expertise et leurs compétences afin de répondre à des questions d'intérêt commun. D’une durée de trois à cinq ans, son programme de travail, réactualisé régulièrement, doit notamment définir les outils à élaborer (bases de données, observatoires, outils d'aide à l'expertise ou à la décision, etc.) et les modalités de construction collective pour les projets de recherche, les programmes de formation, les actions de diffusion et de transfert.
+
+<!-- p. 30 -->
+<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
+
+Les RMT « nouvelle génération » ont été agréés pour la période 2014-2018 lors d’un appel à projets lancé en 2013. Ces RMT réactivent leur travail collaboratif sur les questions touchant aux modalités de soutien des projets « Innovation et partenariat ». Le nombre de projets « Innovation et partenariat » associant des RMT est stable (9 sur 11 en 2017 contre 11 sur 14 en 2016). En ce qui concerne l’appel à projets « Recherche technologique », la proportion associant une UM ou un RMT se maintient même si le nombre diminue (7 sur 11 en 2017 contre 13 sur 19 en 2016). La part des financements correspondant aux priorités retenues pour l’évolution qualitative, suivie par le premier sous-indicateur, est dans la cible, avec un niveau qui atteint maintenant  72,5 %.
+
+Le second sous-indicateur concerne les programmes pluriannuels, instruments au service du projet agro-écologique pour la France, de l’ambition « Produisons autrement » et plus généralement du développement durable.
+
+Pour la période 2014-2020, ils ont notamment pour ambition de contribuer aux objectifs stratégiques suivants :
+
+- augmenter l’autonomie et améliorer la compétitivité de l’agriculture française grâce à l’agro-écologie ;
+
+- promouvoir la diversité des modèles agricoles et des systèmes de production ;
+
+- améliorer la capacité d’anticipation et de pilotage stratégique des agriculteurs et des acteurs des territoires ruraux.
+
+L’axe principal retenu pour l’évolution qualitative de la recherche appliquée consiste à encourager la transition agro-écologique des exploitations agricoles. Le sous-indicateur mesure la part des crédits alloués à ces priorités et atteint 93,3 %.
+
+<!-- p. 31 -->
+<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 31 -->
+
+## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
+
+### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
+
+### 2017 / AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p031-t255 pages=31 -->
+2017 / AUTORISATIONS D’ENGAGEMENT
+
+| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation |  | 76 546 750 | 76 546 750 | 76 546 750 |
+| + | 3 703 513 | 63 083 558 | 66 787 071 |  |
+| 02 – Fonction support | 400 000 |  | 400 000 | 400 000 |
+| + | 91 732 | 12 169 | 103 901 |  |
+| Total des AE prévues en LFI | 400 000 | 76 546 750 | 76 946 750 | 76 946 750 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) | \+1 056 514 |  | \+1 056 514 |  |
+| Total des AE ouvertes | 78 003 264 |  | 78 003 264 |  |
+| Total des AE consommées | 3 795 245 | 63 095 727 | 66 890 972 |  |
+<!-- /tableau -->
+
+### 2017 / CRÉDITS DE PAIEMENT
+
+<!-- tableau id=p031-t459 pages=31 -->
+2017 / CRÉDITS DE PAIEMENT
+
+| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation |  | 76 546 750 | 76 546 750 | 76 546 750 |
+| + | 3 404 330 | 64 422 039 | 67 826 369 |  |
+| 02 – Fonction support | 400 000 |  | 400 000 | 400 000 |
+| + | 118 172 | 20 896 | 139 068 |  |
+| Total des CP prévus en LFI | 400 000 | 76 546 750 | 76 946 750 | 76 946 750 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) | \+39 931 599 |  | \+39 931 599 |  |
+| Total des CP ouverts | 116 878 349 |  | 116 878 349 |  |
+| Total des CP consommés | 3 522 502 | 64 442 935 | 67 965 437 |  |
+<!-- /tableau -->
+
+<!-- p. 32 -->
+<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
+
+### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
+
+### 2016 / AUTORISATIONS D’ENGAGEMENT
+
+<!-- tableau id=p032-t255 pages=32 -->
+2016 / AUTORISATIONS D’ENGAGEMENT
+
+| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation |  | 76 546 750 | 76 546 750 | 76 546 750 |
+| + | 3 118 926 | 65 601 079 |  | 68 720 005 |
+| 02 – Fonction support | 400 000 |  | 400 000 | 400 000 |
+| + | 67 070 | 27 531 |  | 94 601 |
+| Total des AE prévues en LFI | 400 000 | 76 546 750 | 76 946 750 | 76 946 750 |
+| Total des AE consommées | 3 185 996 | 65 628 610 |  | 68 814 606 |
+<!-- /tableau -->
+
+### 2016 / CRÉDITS DE PAIEMENT
+
+<!-- tableau id=p032-t421 pages=32 -->
+2016 / CRÉDITS DE PAIEMENT
+
+| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation |  | 76 546 750 | 76 546 750 | 76 546 750 |
+| + | 2 483 465 | 64 168 301 |  | 66 651 766 |
+| 02 – Fonction support | 400 000 |  | 400 000 | 400 000 |
+| + | 141 524 | 24 268 |  | 165 792 |
+| Total des CP prévus en LFI | 400 000 | 76 546 750 | 76 946 750 | 76 946 750 |
+| Total des CP consommés | 2 624 989 | 64 192 569 |  | 66 817 558 |
+<!-- /tableau -->
+
+<!-- p. 33 -->
+<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 33 -->
+
+### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+
+<!-- tableau id=p033-t237 pages=33 -->
+PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
+| --- | --- | --- | --- | --- | --- | --- |
+| itre 3 – Dépenses de fonctionnement | 3 185 996 | 400 000 | 3 795 245 | 2 624 989 | 400 000 | 3 522 502 |
+| + épenses de fonctionnement autres que celles e personnel | 67 070 | 400 000 | 56 730 | 141 524 | 400 000 | 93 671 |
+| + ubventions pour charges de service public | 3 118 926 |  | 3 738 515 | 2 483 465 |  | 3 428 831 |
+| + itre 6 – Dépenses d’intervention | 65 628 610 | 76 546 750 | 63 095 727 | 64 192 569 | 76 546 750 | 64 442 935 |
+| ransferts aux entreprises | 4 897 839 |  | -682 201 | 4 806 105 |  | 488 396 |
+| + ransferts aux collectivités territoriales | 80 000 |  | 127 000 | 64 000 |  | 103 000 |
+| + ransferts aux autres collectivités | 60 650 771 | 76 546 750 | 63 650 928 | 59 322 464 | 76 546 750 | 63 851 539 |
+| Total hors FDC et ADP |  | 76 946 750 |  |  | 76 946 750 |  |
+| uvertures et annulations (*) |  | \+1 056 514 |  |  | \+39 931 599 |  |
+| + otal (*) | 68 814 606 | 78 003 264 | 66 890 972 | 66 817 558 | 116 878 349 | 67 965 437 |
+<!-- /tableau -->
+
+(*) y.c. FDC et ADP
+
+### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
+
+### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+
+<!-- tableau id=p033-t613 pages=33 -->
+ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+
+| Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 27/03/2017 |  | 1 056 514 |  | 39 931 599 | 0 | 0 | 0 | 0 |
+<!-- /tableau -->
+
+### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+
+<!-- tableau id=p033-t721 pages=33 -->
+TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+
+|  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total général |  | 1 056 514 |  | 39 931 599 | 0 | 0 | 0 | 0 |
+<!-- /tableau -->
+
+<!-- p. 34 -->
+<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
+
+## JUSTIFICATION AU PREMIER EURO
+
+### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+
+<!-- tableau id=p034-t224 pages=34 -->
+ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+
+| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Recherche appliquée et innovation |  | 76 546 750 | 76 546 750 |  | 76 546 750 | 76 546 750 |
+| + |  | 66 787 071 | 66 787 071 |  | 67 826 369 | 67 826 369 |
+| 02 – Fonction support |  | 400 000 | 400 000 |  | 400 000 | 400 000 |
+| + |  | 103 901 | 103 901 |  | 139 068 | 139 068 |
+| Total des crédits prévus en LFI |  | 76 946 750 | 76 946 750 |  | 76 946 750 | 76 946 750 |
+| Ouvertures / annulations y.c. FDC et ADP | 0 | \+1 056 514 | \+1 056 514 | 0 | \+39 931 599 | \+39 931 599 |
+| Total des crédits ouverts | 0 | 78 003 264 | 78 003 264 | 0 | 116 878 349 | 116 878 349 |
+| Total des crédits consommés |  | 66 890 972 | 66 890 972 |  | 67 965 437 | 67 965 437 |
+| Crédits ouverts - crédits consommés | 0 | \+11 112 292 | \+11 112 292 | 0 | \+48 912 912 | \+48 912 912 |
+<!-- /tableau -->
+
+(*) hors FDC et ADP pour les montants de la LFI
+
+### PASSAGE DU PLF À LA LFI
+
+<!-- tableau id=p034-t469 pages=34 -->
+PASSAGE DU PLF À LA LFI
+
+|  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| PLF |  | 76 946 750 | 76 946 750 |  | 76 946 750 | 76 946 750 |
+| Amendements |  | 0 | 0 |  | 0 | 0 |
+| LFI |  | 76 946 750 | 76 946 750 |  | 76 946 750 | 76 946 750 |
+<!-- /tableau -->
+
+La LFI 2017 prévoyait des crédits à hauteur de 147 500 000 € pour le CAS DAR dont 76 946 750 € en AE et en CP au titre du programme 776 (montant plafond).
+
+La recette effective du CAS DAR sur l’année 2017s'élève à 133 340 392 € , soit une sous-exécution de 14 159 608 € par rapport aux prévisions inscrites en LFI 2017.
+
+<!-- p. 35 -->
+<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 35 -->
+
+### SUBVENTIONS AUX OPÉRATEURS
+
+<!-- tableau id=p035-t165 pages=35 unite="(en milliers d’euros)" -->
+SUBVENTIONS AUX OPÉRATEURS
+
+| Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
+| --- | --- | --- | --- | --- |
+| Associations de coordination technique agricole et des industries agroalimentaires (P142) | 6 000 | 6 000 | 6 065 | 6 226 |
+| › Subventions pour charges de service public |  |  | 3 429 | 3 263 |
+| › Transferts | 6 000 | 6 000 | 2 636 | 2 963 |
+| FranceAgriMer (P149) | 13 153 | 13 153 | 11 579 | 11 079 |
+| › Transferts | 13 153 | 13 153 | 11 579 | 11 079 |
+| INRA - Institut national de la recherche agronomique (P172) |  |  | 586 | 482 |
+| › Subventions pour charges de service public |  |  | 310 | 166 |
+| › Transferts |  |  | 276 | 316 |
+| Total des subventions pour charges de service public | 0 | 0 | 3 739 | 3 429 |
+| Total des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| Total des transferts | 19 153 | 19 153 | 14 491 | 14 358 |
+| Total général | 19 153 | 19 153 | 18 230 | 17 787 |
+<!-- /tableau -->
+
+<!-- p. 36 -->
+<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
+
+### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+
+<!-- tableau id=p036-t161 pages=36 -->
+SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+
+|  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
+| --- | --- | --- | --- |
+| AE ouvertes en 2017 (*) (E1) | 78 003 264 | CP ouverts en 2017 (*) (P1) | 116 878 349 |
+| AE engagées en 2017 (E2) | 66 890 972 | Total des CP consommés en 2017 (P2) | 67 965 437 |
+|  |  | dont CP consommés en 2017 sur engagements antérieurs à 2017 (P3) = (P2) – (P4) | 15 137 586 |
+| AE affectées non engagées au 31/12/2017 (E3) AE non affectées non engagées au 31/12/2017 (E4) = (E1) – (E2) – (E3) | 11 112 292 | dont CP consommés en 2017 sur engagements 2017 (P4) | 52 827 851 |
+<!-- /tableau -->
+
+<!-- tableau id=p036-t403 pages=36 -->
+RESTES À PAYER
+
+|  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Engagements ≤ 2016 non couverts par des paiements au 31/12/2016 brut (R1) | 46 387 508 |  |  |  |  |  |  |  |  |
+| Travaux de fin de gestion postérieurs au RAP 2016 (R2) | -2 |  |  |  |  |  |  |  |  |
+|  |  | Engagements ≤ 2016 non couverts par des paiements au 31/12/ 2016 net (R3) = (R1) + (R2) | 46 387 506 | CP consommés en 2017 sur engagements antérieurs à 2017 (P3) = (P2) – (P4) | 15 137 586 | Engagements ≤ 2016 non couverts par des paiements au 31/12/2017 (R4) = (R3) – (P3) | 31 249 920 |  |  |
+|  |  | AE engagées en 2017 (E2) | 66 890 972 | CP consommés en 2017 sur engagements 2017 (P4) | 52 827 851 | Engagements 2017 non couverts par des paiements au 31/12/2017 (R5) = (E2) – (P4) | 14 063 121 |  |  |
+|  |  |  |  |  |  | Engagements non couverts par des paiements au 31/12/ 2017 (R6) = (R4) + (R5) | 45 313 041 |  |  |
+|  |  |  |  |  |  |  |  | Estimation des CP 2018 sur engagements non couverts au 31/12/2017 (P5) | 17 572 858 |
+|  |  |  |  |  |  |  |  | Estimation du montant maximal des CP nécessaires après 2018 pour couvrir les engagements non couverts au 31/12/2017 (P6) = (R6) – (P5) | 27 740 183 |
+<!-- /tableau -->
+
+– =
+
+– =
+
+NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
+
+(*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
+
+<!-- p. 37 -->
+<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 37 -->
+
+### ANALYSE DES RÉSULTATS
+
+Le programme 776 finance à la fois des programmes annuels de développement agricole et rural des instituts techniques, des actions d’accompagnement, qui se déroulent sur 2 ans, et des projets de recherche, d’innovation et de partenariats sélectionnés dans le cadre d’appels à projets, qui se déroulent sur 4 à 5 ans.
+
+Pour mémoire, un écart persiste en 2017 entre la dotation disponible en crédits de paiement et celle des autorisations d’engagement. Suite à la cessation d’activité de l’Agence de développement agricole et rural (Adar), 6,6 M€ ont été transférés au CASDAR en 2006 sans les CP associés.
+
+<!-- p. 38 -->
+<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
+
+### JUSTIFICATION PAR ACTION
+
+### ACTION N° 01 Recherche appliquée et innovation
+
+<!-- tableau id=p038-t220 pages=38 -->
+ACTION N° 01 Recherche appliquée et innovation
+
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 76 546 750 | 76 546 750 |  | 66 787 071 | 66 787 071 |
+| Crédits de paiement |  | 76 546 750 | 76 546 750 |  | 67 826 369 | 67 826 369 |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES DE FONCTIONNEMENT
+
+<!-- tableau id=p038-t375 pages=38 -->
+DÉPENSES DE FONCTIONNEMENT
+
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Subventions pour charges de service public |  | 3 703 513 |  | 3 404 330 |
+<!-- /tableau -->
+
+Ces dépenses concernent des versements à des opérateurs. Elles sont analysées dans la partie dépenses d'intervention de l’action 01 « Recherche appliquée et innovation ».
+
+### DÉPENSES D’INTERVENTION
+
+<!-- tableau id=p038-t522 pages=38 -->
+DÉPENSES D’INTERVENTION
+
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Transferts aux entreprises |  | -682 201 |  | 488 396 |
+| Transferts aux collectivités territoriales |  | 120 000 |  | 96 000 |
+| Transferts aux autres collectivités | 76 546 750 | 63 645 759 | 76 546 750 | 63 837 643 |
+<!-- /tableau -->
+
+La programmation de la loi de finances 2017 a été effectuée, sur la même base que celle de 2016 (147,5 M€, dont 76,55 M€ pour le programme 776). Le CAS étant alimenté par taxe sur le chiffre d’affaires des exploitations agricoles de l’année N-1, et les dépenses d’un CAS ne pouvant excéder les recettes, la programmation budgétaire réelle n’est effectuée que lorsque l’INSEE publie sa prévision du chiffre d’affaires de l’agriculture de l’année écoulée, soit au mois de décembre 2016. Elle est révisée en cours d’année en fonction de la rentrée réelle de la recette et de l’affectation des reports. Ainsi, en 2017, la programmation du CAS DAR a été établie à 134,1 M€ en AE dont 69,03 M€ pour le programme 776.
+
+<!-- p. 39 -->
+<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
+
+Les engagements et paiements se répartissent comme suit : 1 ) programmes pluriannuels de recherche et de développement agricole et rural des instituts techniques qualifiés, actions thématiques transversales et actions d’accompagnement, mis en œuvre dans le cadre du contrat d’objectifs 2014-2020 signé entre le Ministère de l’agriculture et de l’alimentation (MAA) et l’Association de coordination technique agricole (ACTA)  : 44,24 M€ en AE et 46,71 M€ en CP pour l'exercice 2017 :
+
+- programmes pluriannuels et annuels de développement agricole et rural : 37,20 M€ en AE
+
+Ce mode de financement concerne les projets de recherche à moyen et long terme développés par les instituts techniques agricoles, coordonnés par l’ACTA, dont la qualification accordée par le ministère est revue tous les cinq ans. Le ministre chargé de l’agriculture approuve chaque année les opérations prévues par les instituts techniques agricoles et l’ACTA dans le cadre de leurs programmes pluriannuels. Il fixe le montant maximum de subventions accordées pour leur financement.
+
+- actions thématiques transversales (ATT) : 5,29 M€ en AE
+
+Il s’agit d’une mesure prévue dans le programme national de développement agricole et rural (PNDAR) 2014-2020 et le contrat d’objectifs de l’ACTA 2014-2020, dont l’objet est de mieux coordonner les travaux conduits sur certaines thématiques prioritaires d’intérêt commun. Un premier groupe de 5 ATT a été mis en place depuis 2015 au sein du réseau des instituts techniques agricoles :
+
+- Biodiversité et biocontrôle en partenariat avec l’Institut technique du végétal (ARVALIS), l’institut technique de l’horticulture (ASTREDHOR), l’institut français des productions cidricoles (IFPC), l’institut français de la vigne et du vin (IFV) et l’institut technique de l’agriculture biologique (ITAB) ;
+
+- Économie circulaire en partenariat avec ASTREDHOR, l’institut français du porc (IFIP), IFV, l’institut de l’élevage (IDELE), l’institut technique des filières avicole, cunicole et piscicole (ITAVI) et l’institut technique de la betterave (ITB) ;
+
+- SYPRE - mise au point et évaluation de systèmes de production performants et respectueux de l’environnement en partenariat avec l’institut technique des oléoprotéagineux et du chanvre (Terre Inovia), ARVALIS et ITB ;
+
+- Elevage demain en partenariat avec IFIP, IDELE, ITAVI ;
+
+- Agriculture biologique - lever les verrous techniques - en partenariat avec ARVALIS, ASTREDHOR, Terre Inovia, l’institut technique des plants de pommes de terre (FN3PT), IFIP, IFPC, IFV, IDELE, ITAB, ITAVI et l’institut technique des plantes aromatiques, médicinales et à parfum (ITEIPMAI).
+
+Ces ATT sont conduites en mode projet. Le rôle de chef de file est assuré par l’ACTA. Le financement de ce groupe d’ATT (2,23 M€ en AE) est réalisé par redéploiement du financement des programmes annuels des instituts techniques concernés.
+
+Une sixième ATT a été mise en place en 2016 pour mieux coordonner les réseaux d’élevage et l’acquisition de référence. Le rôle de chef de file est assuré par l’IDELE. L’IFIP et l’ITAVI en sont les partenaires. Les Chambres d’agriculture sont associées au pilotage et directement impliquées dans la plupart des actions. Le financement de cette ATT est réalisé par redéploiement du financement des programmes annuels des instituts techniques concernés et par le redéploiement d’une partie du programme « expérimentations » de FranceAgriMer (FAM).
+
+Une septième ATT « lutte contre le dépérissement du vignoble » a été mise en œuvre en 2017. Elle correspond à la partie « Recherche et développement » du plan national de lutte contre le dépérissement du vignoble coordonné par le Conseil national des interprofessions des vins à appellation d’origine et à indication géographique (CNIV) et l’État. Elle a pour objectif de renforcer l’unicité du pilotage des actions financées par le CAS DAR et portant sur cette thématique. Financée en 2017 à hauteur d’1,5 M€ par le CAS DAR par redéploiement de crédits alloués au programme annuel de l’IFV (0,60 M€) et au programme « expérimentations » de FAM sur la filière viticole (0,90 M€, cf  ci-après), cette ATT a pris la forme d’un appel à propositions mis en œuvre par FranceAgriMer et conduit sous l’expertise d’un comité scientifique qui a également expertisé l’action conduite par l’IFV. Le secrétariat du comité scientifique a été assuré par la DGER .
+
+<!-- p. 40 -->
+<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
+
+- actions d’accompagnement portant sur des thématiques d’actualité et innovantes : 1,75 M€ en AE
+
+En 2017, elles ont concerné :
+
+- la mise en œuvre par l’ACTA et l’APCA d’une plate-forme informatique de mise à disposition des données et résultats issus des projets financés par le CAS DAR ;
+
+- un complément au programme annuel du CTIFL ;
+
+- un projet d’ASTREDHOR portant sur la recherche de variétés de buis tolérantes à la cylindrocladiose ;
+
+- un projet d’UNILET portant sur les rotations des légumes de plein champ ;
+
+- la mise en œuvre par l’ACTA de l’animation du réseau national sur le Sol.
+
+### 2 ) appels à projets : 22,58 M€ en AE et 21,15 M€ en CP
+
+L’objectif retenu pour la conduite des appels à projets est de travailler à l’amélioration régulière de la qualité des projets présentés et des travaux conduits ensuite pour leur mise en œuvre. L’un des facteurs importants pour l’amélioration de la qualité scientifique et technique de la recherche et pour le renforcement de sa capacité d’innovation au service d’une filière est la mise en commun de moyens et des savoirs, notamment en favorisant le travail au sein d’unités mixtes technologiques (UMT) ou de réseaux mixtes technologiques (RMT). Les établissements d’enseignement technique agricole peuvent participer à ces projets dans le cadre de leur mission « Développement, expérimentation et innovation ».
+
+En 2017, cinq appels à projets ont été financés :
+
+- « innovation et partenariat » : il vise à mobiliser les acteurs du développement agricole et rural sur des projets de recherche appliquée et d’innovation, dont l’objet est la production de résultats opérationnels sous une forme facilement communicable aux agriculteurs ;
+
+- « recherche technologique pour la compétitivité et la durabilité des filières, de la production à la commercialisation » : il constitue une évolution de l’appel à projets « recherche finalisée » en ce qui concerne d’une part les thématiques, du fait d’une orientation plus marquée sur les questions technologiques (capteurs, outils d’aide à la décision, mesures…) et d’autre part, une ouverture au partenariat avec les instituts techniques agro-industriels afin de favoriser le décloisonnement des activités de recherche des instituts techniques agricoles et des instituts techniques agro-industriels. Une nouvelle modalité de projet a été introduite dans cet appel à projets (modalité B, dite « découverte », dans laquelle les projets se déroulent sur 18 mois ; cette modalité complète la modalité générale de projets A, dite « innovation », se déroulant sur 3 ans et demi) pour favoriser le développement de projets en recherche exploratoire et d’innovation de rupture ;
+
+- « semences et sélection végétale » : il vise à rapprocher, dans le domaine des semences et de la sélection végétale, la recherche publique et des professionnels du secteur des semences, pour fournir aux entreprises et aux exploitations agricoles un accès rapide aux produits de la recherche en matière d’amélioration variétale ;
+
+- le programme « expérimentations » mis en œuvre par FranceAgriMer (FAM) : 8,70 M€ en AE pour 2017 et 2,90 M€ pour 2018.
+
+- Ce programme vise à renforcer l’efficacité économique des filières tout en contribuant à la mise en place d’une politique de développement durable. Il comprend des actions d’expérimentations conduites principalement dans les secteurs de la production laitière, de l’élevage, de la viticulture, de l’horticulture, des fruits et légumes et des oléoprotéagineux. Il est mis en œuvre depuis 2016 entièrement sous forme d’appels à projets par filière conduits au niveau national et d’un appel à projets régionalisé. Le financement est assuré dans le cadre d’une convention financière entre le MAA et FAM.
+
+- Jusqu’en 2017, les projets lauréats de l’appel à projets «expérimentations» de FAM étaient financés annuellement, même si la plupart présentait un programme pluriannuel. A partir de 2018, les projets sélectionnés dans le cadre de l’appel à projets «expérimentations» de FAM bénéficieront d’un financement pluriannuel de 3 ans, à l’instar de ce qui se pratique dans les autres appels à projets financés par le CAS DAR. Ainsi 40 projets dans leur première ou leur seconde année ont été financés en 2017. Afin de gérer la transition et de n’avoir à partir de 2018 que des projets financés sur l’intégralité de leur durée, une procédure simplifiée a été établie en 2017 à cet effet. Elle a donné lieu à une dotation de 2,90 M€ fin 2017 ;
+
+- « lutte contre le dépérissement du vignoble » : cet appel à propositions vise à lutter contre les différents facteurs qui interviennent dans le dépérissement du vignoble. Il est financé en 2017 à hauteur de 0,90 M€ par le CAS DAR par redéploiement de crédits alloués au programme « expérimentations »de FAM sur la filière viticole. Un comité scientifique spécifique, dont le secrétariat est assuré par la DGER, a été mis en place pour expertiser les projets déposés dans le cadre de cet appel à propositions.
+
+<!-- p. 41 -->
+<!-- entete-page: PLR 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 41 -->
+
+### ACTION N° 02 Fonction support
+
+<!-- tableau id=p041-t175 pages=41 -->
+ACTION N° 02 Fonction support
+
+| (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Autorisations d’engagement |  | 400 000 | 400 000 |  | 103 901 | 103 901 |
+| Crédits de paiement |  | 400 000 | 400 000 |  | 139 068 | 139 068 |
+<!-- /tableau -->
+
+### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+
+### DÉPENSES DE FONCTIONNEMENT
+
+<!-- tableau id=p041-t331 pages=41 -->
+DÉPENSES DE FONCTIONNEMENT
+
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Dépenses de fonctionnement autres que celles de personnel | 400 000 | 56 730 | 400 000 | 93 671 |
+| Subventions pour charges de service public |  | 35 002 |  | 24 501 |
+<!-- /tableau -->
+
+Les crédits de fonctionnement du programme couvrent :
+
+- les frais engagés pour les travaux de contrôle de l'utilisation des crédits, réalisés par la DGER ou par le Conseil général de l'agriculture, de l'alimentation et des espaces ruraux (CGAAER). A ce titre, la fonction support du programme 776 assure la prise en charge de l’ensemble des frais occasionnés par les contrôles réalisés par le CGAAER sur les actions des deux programmes du CAS DAR ;
+
+- les frais engagés pour l’évaluation des programmes et projets financés, y compris ceux afférents au programme 775, dans un souci de cohérence ;
+
+- les frais de logistique inhérents à la gestion et à la mise en œuvre des programmes de développement agricole et rural des instituts et des appels à projets : organisation de réunions techniques et de séminaires, frais de déplacements des personnels DGER, frais de participation d'experts, membres de commissions et de jurys d'appels à projets ;
+
+- les frais d'organisation de séminaires techniques dans le champ du développement agricole et rural ;
+
+- les frais de développement et de maintenance du logiciel DARWIN de gestion des programmes pluriannuels de développement agricole et rural relevant des deux programmes de la mission « développement agricole et rural ».
+
+L’écart entre prévision et exécution des crédits relatifs à la fonction support s'explique principalement par une consommation prudente de ces crédits dans un contexte de forte réduction de la programmation prévisionnelle en début d’année, d’absence de coût d’adaptation du logiciel DARWIN et d’absence de prestations d’évaluation externe. La différence entre AE et CP s’explique principalement par le versement à des cabinets d’étude en début d’année de la dernière tranche d’une prestation concernant l’étude à mi-parcours du PNDAR.
+
+### DÉPENSES D’INTERVENTION
+
+<!-- tableau id=p041-t700 pages=41 -->
+DÉPENSES D’INTERVENTION
+
+| Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
+| --- | --- | --- | --- | --- |
+| Transferts aux collectivités territoriales |  | 7 000 |  | 7 000 |
+| Transferts aux autres collectivités |  | 5 169 |  | 13 896 |
+<!-- /tableau -->
+
+Ces dépenses concernent en réalité les dépenses de fonctionnement de l’action 02 « Fonction support » ; il s'agit d'une erreur d'imputation.
