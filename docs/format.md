@@ -18,20 +18,68 @@
 ## 2. Le dépôt
 
 ```
-documents/<collection>/<doc-id>.md   un fichier par document
-referentiels/                        correspondances écrites à la main (unités, nomenclatures, renommages)
-docs/format.md                       cette spécification
-outils/format.py                     le lecteur strict, sans autre dépendance que PyYAML
-outils/verifier.py                   lance le lecteur sur les fichiers modifiés (CI)
-README.md  CONTRIBUTING.md  LICENCE
+documents/<fonds>/<série ou année>/<id>.md   un fichier par document
+referentiels/                                correspondances écrites à la main (unités, nomenclatures, émetteurs)
+docs/format.md                               cette spécification
+outils/format.py                             le lecteur strict, sans autre dépendance que PyYAML
+outils/verifier.py                           la vérification de la CI
+README.md  CONTRIBUTING.md  LICENSE  LICENCE-DOCUMENTS.md
 ```
 
-- `doc-id` et `collection` ne changent jamais : un lien ou une série cite `doc-id#id-du-tableau`.
-- Les sources (PDF, tableurs) ne sont pas dans le dépôt. L'en-tête de chaque document donne leur URL
-  officielle et leur SHA-256 ; une copie publique en lecture seule, citée par le README, sert à relire une
-  modification quand l'URL officielle ne répond plus.
-- Les séries ne sont pas versionnées dans le dépôt : elles se calculent depuis le Markdown et se publient en
-  versions (releases).
+Les sources (PDF, tableurs) ne sont pas dans le dépôt : l'en-tête de chaque document donne leur adresse
+officielle et leur SHA-256. Les séries ne sont pas versionnées dans le dépôt : elles se calculent depuis les
+documents et se publient en versions (*releases*).
+
+Trois choses sont séparées : ce qu'est un document (son `id`), où on le range (son dossier), et ce qui le relie
+aux autres (`serie`, `relations`).
+
+### 2.1 L'identifiant
+
+L'`id` nomme un document pour toujours. Il ne change jamais, même quand le document change de dossier ou que son
+émetteur change de nom, et il n'est jamais repris par un autre. On cite un document par son `id`, un tableau par
+`id#id-du-tableau` (`plf-2025-pap-defense#p012-t243`).
+
+Il s'écrit `<préfixe>-<année>-<objet>`, en minuscules, chiffres et tirets :
+
+| Partie | Règle | Exemples |
+| --- | --- | --- |
+| préfixe | Le nom sous lequel le document est connu : son émetteur, ou la procédure pour un texte budgétaire ou législatif. Le nom en vigueur à la publication. | `cour-des-comptes`, `insee`, `plf`, `plfss`, `lfi` |
+| année | Le millésime (`millesime`) : l'année dont le document porte le nom (le PLF *pour* 2025), sinon son année de publication. | `2025` |
+| objet | Quelques mots qui distinguent le document des autres du même préfixe et de la même année. Une partie d'un document reprend l'objet du tout et y ajoute la sienne. | `pap-defense`, `pinel`, `pinel-synthese`, `r276-t2` |
+
+L'`id` est aussi le nom du fichier. Il est unique dans tout le corpus. Les identifiants officiels (ELI, NOR,
+numéro d'un rapport parlementaire…) ne le remplacent pas : ils s'écrivent à côté, dans `identifiants`.
+
+### 2.2 Le rangement
+
+Un document est rangé en `documents/<fonds>/<série ou année>/<id>.md` :
+
+- le **fonds** est le premier niveau : un émetteur (`cour-des-comptes`, `insee`) ou une procédure (`plf`, `plr`,
+  `plfss`) ;
+- le second niveau est le dossier de sa **série** s'il en a une (`plf/pap-defense/`), sinon son **année**
+  (`cour-des-comptes/2024/`) ;
+- un dossier de série ne tient qu'une série, et une série n'a qu'un dossier ; un dossier d'année ne tient que des
+  documents sans série de ce millésime.
+
+Le rangement sert à parcourir le corpus. Aucun outil n'en tire de sens : un dossier peut se renommer, un fonds se
+réorganiser, sans changer un `id` ni casser une citation.
+
+### 2.3 Les séries et les relations
+
+Une **série** est la suite des éditions d'un même document, une par millésime (le PAP Défense, le rapport annuel
+de la Cour sur la Sécurité sociale). Le document le dit dans `serie` ; ses éditions précédente et suivante sont les
+documents de la même série aux millésimes voisins. Une série n'a qu'une édition par millésime : deux documents de
+la même année (le PLFSS et le PLACSS d'une même année) font deux séries.
+
+Le nom d'une série suit les règles d'un `id`, sans année : `plf-pap-defense`, `cour-des-comptes-ralfss`. Il ne
+change pas non plus.
+
+Les autres liens s'écrivent dans `relations`, vers l'`id` d'un autre document :
+
+| Relation | Sens |
+| --- | --- |
+| `partie-de` | Le document est une partie d'un autre : tome, annexe, synthèse, cahier, rapport particulier. |
+| `remplace` | Le document remplace un autre, publié à part (lettre rectificative, nouvelle version). Un fichier que l'éditeur remplace sous le même titre reste le même document : seul `source.sha256` change. |
 
 ## 3. Le fichier
 
@@ -42,11 +90,11 @@ Le fichier commence par un en-tête YAML entre deux lignes `---`.
 ```yaml
 ---
 id: plr-2018-rap-defense
-collection: plr/rap-defense
 titre: "Rapport annuel de performances : mission Défense"
 sous_titre: "Annexe au projet de loi relative aux résultats de la gestion […] de l'année 2018"
 emetteur: gouvernement
 millesime: 2018
+serie: plr-rap-defense
 type: annexe-budgetaire
 date_publication: null
 langue: fr
@@ -59,21 +107,25 @@ source:
   pages: 495
 reutilisation:
   regime: information-publique
-  licence: licence-ouverte-2.0
+  licence: etalab-2.0
 errata: []
 ---
 ```
 
 | Clé | Règle |
 | --- | --- |
-| `id`, `collection`, `titre` | Obligatoires. `id` est le nom du fichier sans `.md` ; `collection` est son dossier. |
-| `sous_titre`, `emetteur`, `millesime`, `type`, `date_publication`, `langue` | Facultatives. |
-| `source` | Obligatoire, avec `sha256` au moins : la source exacte qu'on a lue. `url` (le fichier) et `page_publication` (la page où il se télécharge) s'écrivent dès qu'on les connaît ; une source sans URL connue (514 documents du corpus actuel) se signale en *issue*. |
-| `reutilisation` | Le régime et la licence de la source. |
+| `id`, `titre`, `millesime` | Obligatoires (section 2.1). |
+| `source` | Obligatoire, avec `sha256` au moins : la source exacte qu'on a lue. `url` (le fichier) et `page_publication` (la page où il se télécharge) s'écrivent dès qu'on les connaît ; une source sans adresse connue se signale en *issue*. |
+| `serie` | Le nom de sa série, s'il en a une (section 2.3). |
+| `relations` | Ses liens vers d'autres documents : une liste de `partie-de: <id>` ou `remplace: <id>` (section 2.3). |
+| `identifiants` | Ses identifiants officiels, s'il en a : `eli`, `nor` (textes officiels), `ecli` (décisions de justice), `an`, `senat` (numéro d'un document parlementaire), `doi`. |
+| `sous_titre`, `emetteur`, `type`, `date_publication`, `langue` | Facultatives. `langue` en code BCP 47 (`fr`), les dates en ISO 8601. |
+| `reutilisation` | Le régime de réutilisation et la licence de la source, en identifiant SPDX (`etalab-2.0`, `ODbL-1.0`, `CC-BY-4.0`). |
 | `errata` | Facultative : les erreurs de la source (section 3.2). |
 
-Toute autre clé est refusée. L'édition précédente ou suivante se déduit de `collection` et `millesime` : elle
-ne s'écrit pas.
+Toute autre clé est refusée. Les clés suivent le vocabulaire Dublin Core, en français : `titre` (*title*),
+`emetteur` (*publisher*), `date_publication` (*issued*), `langue` (*language*), `source` (*source*),
+`reutilisation.licence` (*license*), `relations` (*relation*), `identifiants` (*identifier*).
 
 ### 3.2 Les errata
 
@@ -175,7 +227,7 @@ guillemet).
 - Une cellule d'en-tête qui coiffe toutes les colonnes n'est pas un en-tête : c'est la légende.
 - Un tableau sans en-tête imprimé a une rangée d'en-tête vide.
 - Ce que l'en-tête imprime sur le sens des lignes d'une rangée (« Prévision LFI / Consommation » des PAP et RAP)
-  reste où il est imprimé, en-tête ou rangée de texte : les lecteurs de la collection le lisent là.
+  reste où il est imprimé, en-tête ou rangée de texte : les outils qui lisent ces tableaux le lisent là.
 
 ### 5.5 Les rangées
 
@@ -227,14 +279,21 @@ La CI vérifie qu'un `id` est unique dans son fichier. Qu'un `id` retiré ne rev
 
 ## 8. Ce que fait la CI
 
-- **Elle refuse** un fichier que `lire` refuse. `lire` lève `ErreurFormat` avec le numéro de la ligne, entre
-  autres pour : un en-tête YAML mal formé, une clé inconnue ou une clé obligatoire absente ; un erratum
-  incomplet ; une grille hors d'une région ; une région non fermée ; un attribut inconnu ; un `id` absent ou
-  employé deux fois ; `pages` mal formé, ou `pages` et `feuille` ensemble ; une rangée qui n'a pas le nombre
-  de cellules de l'en-tête ; une rangée de séparation mal formée ; un niveau qui saute ; un `+` sans rangée
-  au-dessus ; un commentaire inconnu.
-- **Elle ne dérive rien** dans le dépôt. Les dérivations (valeurs, codes, totaux, rôles des rangées, noms des
-  tableaux, séries) sont celles des outils qui lisent le corpus.
+`outils/verifier.py` refuse une *pull request* qui laisse une erreur. Il lit en entier les documents qu'elle
+change (tous, si elle change le lecteur), et les en-têtes de tout le corpus.
+
+- **Dans un document**, `lire` lève `ErreurFormat` avec le numéro de la ligne, entre autres pour : un en-tête
+  YAML mal formé, une clé inconnue ou une clé obligatoire absente, un `id` ou une `serie` mal formés, une
+  relation ou un identifiant inconnus, un erratum incomplet ; une grille hors d'une région, une région non
+  fermée, un attribut inconnu, un `id` de tableau absent ou employé deux fois, `pages` mal formé ou avec
+  `feuille` ; une rangée qui n'a pas le nombre de cellules de l'en-tête, une rangée de séparation mal formée,
+  un niveau qui saute, un `+` sans rangée au-dessus ; un commentaire inconnu.
+- **Dans le corpus** : un fichier qui ne porte pas le nom de son `id` ou n'est pas rangé selon la section 2.2 ;
+  un `id` employé deux fois ; une série dans plusieurs dossiers, ou un dossier qui mêle plusieurs séries ; deux
+  éditions d'une série au même millésime ; une relation vers un `id` qui n'existe pas.
+
+La CI ne dérive rien dans le dépôt. Les dérivations (valeurs, codes, totaux, rôles des rangées, noms des
+tableaux, éditions voisines, séries) sont celles des outils qui lisent le corpus.
 
 ## 9. L'import et les nettoyages
 

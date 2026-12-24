@@ -327,9 +327,12 @@ def _lire_tableau(attrs, contenu, n0):
     }
 
 
-CLES = {"id", "collection", "titre", "sous_titre", "emetteur", "millesime", "type", "date_publication",
-        "langue", "source", "reutilisation", "errata"}
-OBLIGATOIRES = ("id", "collection", "titre", "source")
+CLES = {"id", "titre", "sous_titre", "emetteur", "millesime", "serie", "type", "date_publication", "langue",
+        "identifiants", "relations", "source", "reutilisation", "errata"}
+OBLIGATOIRES = ("id", "titre", "millesime", "source")
+IDENTIFIANTS = {"eli", "ecli", "nor", "doi", "an", "senat"}
+RELATIONS = {"partie-de", "remplace"}
+SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")  # un identifiant de document ou de série
 CLES_ERRATUM = {"page", "feuille", "tableau", "cellule", "imprime", "correct", "motif"}
 
 
@@ -351,6 +354,23 @@ def _entete(lignes):
         raise ErreurFormat(2, f"clé d'en-tête inconnue : {', '.join(sorted(map(str, inconnues)))}")
     if manquantes := [k for k in OBLIGATOIRES if not meta.get(k)]:
         raise ErreurFormat(2, f"clé d'en-tête obligatoire absente : {', '.join(manquantes)}")
+    if not isinstance(meta["id"], str) or not SLUG.match(meta["id"]):
+        raise ErreurFormat(2, "id : minuscules, chiffres et tirets (cour-des-comptes-2024-pinel)")
+    if type(meta["millesime"]) is not int:
+        raise ErreurFormat(2, "millesime : une année")
+    if "serie" in meta and not (isinstance(meta["serie"], str) and SLUG.match(meta["serie"])):
+        raise ErreurFormat(2, "serie : minuscules, chiffres et tirets (plf-pap-defense)")
+    ids = meta.get("identifiants") or {}
+    if not isinstance(ids, dict) or set(ids) - IDENTIFIANTS or not all(isinstance(v, str) for v in ids.values()):
+        raise ErreurFormat(2, f"identifiants : des textes, parmi {', '.join(sorted(IDENTIFIANTS))}")
+    rel = meta.get("relations") or []
+    if not isinstance(rel, list) or not all(
+        isinstance(r, dict) and len(r) == 1 and set(r) <= RELATIONS
+        and isinstance(next(iter(r.values())), str) and SLUG.match(next(iter(r.values())))
+        and next(iter(r.values())) != meta["id"]
+        for r in rel
+    ):
+        raise ErreurFormat(2, f"relations : une liste de « {' | '.join(sorted(RELATIONS))}: id d'un autre document »")
     src = meta["source"]
     if not isinstance(src, dict) or not src.get("sha256"):
         raise ErreurFormat(2, "source : sha256 au moins")
@@ -366,6 +386,12 @@ def _entete(lignes):
                 + ([] if er.get("page") is not None or er.get("feuille") else ["page ou feuille"]):
             raise ErreurFormat(2, f"erratum {k} : {', '.join(manquantes)} manquant")
     return meta, fin + 1
+
+
+def lire_entete(texte):
+    """L'en-tête seul, vérifié comme par `lire` : de quoi indexer le corpus sans lire les corps."""
+    lignes = texte.split("\n")
+    return _entete(lignes)[0]
 
 
 def lire(texte):
