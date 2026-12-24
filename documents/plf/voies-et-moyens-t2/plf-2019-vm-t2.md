@@ -10435,7 +10435,7 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 ###### 070204 Dégrèvement de taxe d'habitation en cas de décès du fait d'actes de terrorisme,de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l'ordre de la Nation
 
 <!-- tableau id=p180-t567 pages=180 unite="millions d'euros" -->
-|  |  |
+| 2017 | 2019 |
 | --- | --- |
 | ε | nc |
 <!-- /tableau -->
