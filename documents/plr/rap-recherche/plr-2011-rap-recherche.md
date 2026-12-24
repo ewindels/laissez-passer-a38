@@ -6946,10 +6946,10 @@ Recettes
 |  | Contrats de recherche hors ANR | 3 602 | 0 | 3 602 |
 |  | Prestation de formation continue | 39 881 | 0 | 39 881 |
 |  | Taxe d'appentissage | 5 827 | 0 | 5 827 |
-|  | Autres Prestations (Etudes et travaux, ventes de produits et |  | 0 |  |
-| + | services) | 16 605 |  | 16 605 |
-|  | Divers (Toutes les autres ressources donnant lieu à |  | 35 |  |
-| + | encaissement…) | 3 960 |  | 3 995 |
+|  | Autres Prestations (Etudes et travaux, ventes de produits et services) |  | 0 |  |
+| + |  | 16 605 |  | 16 605 |
+|  | Divers (Toutes les autres ressources donnant lieu à encaissement…) |  | 35 |  |
+| + |  | 3 960 |  | 3 995 |
 | Ressources propres |  | 78 827 | 35 | 78 862 |
 | TOTAL des recettes donnant lieu à encaissement |  | 213 412 | 7 273 | 220 685 |
 |  | Recettes non encaissables entrant dans le calcul de la CAF/IAF | 8 121 | 0 | 8 121 |
@@ -13498,15 +13498,15 @@ Le passage du PLF à la LFI se décompose de la manière suivante :
 | Numéro et intitulé du programme Identification de l’amendement | Autorisations d’engagement › PLF 2011 | Autorisations d’engagement › Écart PLF-LFI Amendements | Autorisations d’engagement › LFI 2011 |  |
 | --- | --- | --- | --- | --- |
 | 172 Recherches scientifiques et technologiques pluridisciplinaires | 5 132 326 835 | -7 719 706 |  | 5 124 607 129 |
-| + re lecture - Nouvelle Assemblée nationale – 1 délibération II-29 |  | -4 144 706 |  |  |
-| + re lecture - Nouvelle Assemblée nationale – 1 délibération II-29 |  | \+10 000 |  |  |
-| + re lecture – 1 re délibération II-276 Sénat - 1 |  | -3 600 000 |  |  |
+| re lecture - Nouvelle Assemblée nationale – 1 délibération II-29 |  | -4 144 706 |  |  |
+| re lecture - Nouvelle Assemblée nationale – 1 délibération II-29 |  | \+10 000 |  |  |
+| re lecture – 1 re délibération II-276 Sénat - 1 |  | -3 600 000 |  |  |
 | re lecture - Nouvelle délibération B-18 Sénat – 1 | \+15 000 Crédits de paiement |  |  |  |
 | Numéro et intitulé du programme Identification de l’amendement | PLF 2011 | Écart PLF-LFI Amendements | LFI 2011 |  |
 | 172 Recherches scientifiques et technologiques pluridisciplinaires | 5 132 326 835 | -8 101 607 |  | 5 124 225 228 |
-| + re lecture - Nouvelle Assemblée nationale – 1 délibération II-29 |  | -4 526 607 |  |  |
-| + re lecture - Nouvelle Assemblée nationale – 1 délibération II-29 |  | \+10 000 |  |  |
-| + re lecture – 1 re délibération II-276 Sénat - 1 |  | -3 600 000 |  |  |
+| re lecture - Nouvelle Assemblée nationale – 1 délibération II-29 |  | -4 526 607 |  |  |
+| re lecture - Nouvelle Assemblée nationale – 1 délibération II-29 |  | \+10 000 |  |  |
+| re lecture – 1 re délibération II-276 Sénat - 1 |  | -3 600 000 |  |  |
 | re lecture - Nouvelle délibération B-18 Sénat – 1 |  | \+15 000 |  |  |
 <!-- /tableau -->
 
@@ -18647,18 +18647,18 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
-| (A1) RST sur les ressources, les milieux et leur | 26 417 | 15 358 |  | 1 120 | 42 895 |
-| + biodiversité | 26 982 | 17 889 |  | 830 | 45 701 |
-| + (A2) RST sur les systèmes de production et de | 39 204 | 17 012 |  | 1 663 | 57 879 |
-| + transformation associés | 38 830 | 18 834 |  | 1 086 | 58 750 |
-| (A3) RST sur les systèmes socio-économiques | 8 127 | 4 036 |  | 343 | 12 506 |
-| + associés | 7 828 | 5 629 |  | 87 | 13 544 |
-| + (A4) RST sur l’alimentation, ses produits et leurs | 6 813 | 3 690 |  | 291 | 10 794 |
-| + effets sur le bien-être | 7 434 | 4 039 |  | 406 | 11 879 |
-| (A5) RST pour la sécurité alimentaire, sanitaire, | 20 304 | 10 205 |  | 858 | 31 367 |
-| + environnementale | 21 065 | 11 961 |  | 1 471 | 34 497 |
-| + (A6) Diffusion, valorisation et transfert des | 6 495 | 1 763 |  | 275 | 8 533 |
-| + connaissances et des technologies | 6 141 | 2 212 |  | 146 | 8 499 |
+| (A1) RST sur les ressources, les milieux et leur biodiversité | 26 417 | 15 358 |  | 1 120 | 42 895 |
+| + | 26 982 | 17 889 |  | 830 | 45 701 |
+| (A2) RST sur les systèmes de production et de transformation associés | 39 204 | 17 012 |  | 1 663 | 57 879 |
+| + | 38 830 | 18 834 |  | 1 086 | 58 750 |
+| (A3) RST sur les systèmes socio-économiques associés | 8 127 | 4 036 |  | 343 | 12 506 |
+| + | 7 828 | 5 629 |  | 87 | 13 544 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 6 813 | 3 690 |  | 291 | 10 794 |
+| + | 7 434 | 4 039 |  | 406 | 11 879 |
+| (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 20 304 | 10 205 |  | 858 | 31 367 |
+| + | 21 065 | 11 961 |  | 1 471 | 34 497 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 495 | 1 763 |  | 275 | 8 533 |
+| + | 6 141 | 2 212 |  | 146 | 8 499 |
 | (A8) Moyens généraux et d’appui à la recherche | 22 895 | 19 318 |  | 2 450 | 44 663 |
 | + | 22 889 | 22 519 |  | 11 030 | 56 438 |
 | Total des crédits prévus | 130 255 | 71 382 |  | 7 000 | 208 637 |
@@ -21058,8 +21058,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 |  | 10-01 Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | 507 939 171 |  |  | 507 939 171 | 507 939 171 |
 | + |  | 497 099 512 | 200 000 |  | 497 299 512 |  |
 |  | (libellé modifié) |  |  |  |  |  |
-|  | 10-02 IFP Energies nouvelles (IFPEN) | 152 112 959 |  |  | 152 112 959 | 152 112 959 |
-| + | (libellé modifié) | 149 173 786 |  |  | 149 173 786 |  |
+|  | 10-02 IFP Energies nouvelles (IFPEN) (libellé modifié) | 152 112 959 |  |  | 152 112 959 | 152 112 959 |
+| + |  | 149 173 786 |  |  | 149 173 786 |  |
 |  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des | 0 | 1 494 233 |  | 1 494 233 | 1 494 233 |
 | + |  | 870 300 | 470 423 |  | 1 340 723 |  |
 |  | sources |  |  |  |  |  |
@@ -21091,8 +21091,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 995 832 | 4 995 832 | 4 995 832 |
 | + |  |  |  | 4 717 951 | 4 717 951 |  |
 |  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 584 964 | 2 273 974 |  | 2 858 938 | 2 858 938 |
-| + | (PREDIT) | 943 616 | 1 270 436 |  | 2 214 052 |  |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 584 964 | 2 273 974 |  | 2 858 938 | 2 858 938 |
+| + |  | 943 616 | 1 270 436 |  | 2 214 052 |  |
 |  | 13-05 Construction (PREBAT, C2D2, | 324 038 | 1 048 653 |  | 1 372 691 | 1 372 691 |
 |  | RGCU) | 22 207 | 1 004 428 |  | 1 026 635 |  |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 732 000 | 1 945 836 |  | 2 677 836 | 2 689 836 |
@@ -21145,8 +21145,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 |  | 10-01 Commissariat à l’énergie atomique et aux énergies alternatives (CEA) | 507 901 229 |  |  | 507 901 229 | 507 901 229 |
 | + |  | 497 099 512 | 200 000 |  | 497 299 512 |  |
 |  | (libellé modifié) |  |  |  |  |  |
-|  | 10-02 IFP Energies nouvelles (IFPEN) | 152 101 597 |  |  | 152 101 597 | 152 101 597 |
-| + | (libellé modifié) | 149 173 786 |  |  | 149 173 786 |  |
+|  | 10-02 IFP Energies nouvelles (IFPEN) (libellé modifié) | 152 101 597 |  |  | 152 101 597 | 152 101 597 |
+| + |  | 149 173 786 |  |  | 149 173 786 |  |
 |  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des | 0 | 1 494 121 |  | 1 494 121 | 1 494 121 |
 | + |  | 870 300 | 470 423 |  | 1 340 723 |  |
 |  | sources |  |  |  |  |  |
@@ -21178,8 +21178,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 995 464 | 4 995 464 | 4 995 464 |
 | + |  |  |  | 4 717 951 | 4 717 951 |  |
 |  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 987 961 | 3 222 704 |  | 4 210 665 | 4 210 665 |
-| + | (PREDIT) | 1 693 496 | 3 153 078 |  | 4 846 574 |  |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 987 961 | 3 222 704 |  | 4 210 665 | 4 210 665 |
+| + |  | 1 693 496 | 3 153 078 |  | 4 846 574 |  |
 |  | 13-05 Construction (PREBAT, C2D2, | 451 186 | 1 388 826 |  | 1 840 012 | 1 840 012 |
 |  | RGCU) | 99 186 | 1 166 131 |  | 1 265 317 |  |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 900 000 | 3 179 323 |  | 4 079 323 | 4 091 323 |
@@ -22007,40 +22007,40 @@ Les remboursements globaux par l'industrie aéronautique s'élèvent à 256 M€
 
 | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de |  | 661 546 363 | 661 546 363 |  | 661 496 947 | 661 496 947 |
-| + | l’énergie |  | 647 814 021 | 647 814 021 |  | 647 814 021 | 647 814 021 |
-|  | 10-01 Commissariat à l’énergie atomique |  | 507 939 171 | 507 939 171 |  | 507 901 229 | 507 901 229 |
-| + | et aux énergies alternatives (CEA) |  | 497 299 512 | 497 299 512 |  | 497 299 512 | 497 299 512 |
+| 10 | Recherche dans le domaine de l’énergie |  | 661 546 363 | 661 546 363 |  | 661 496 947 | 661 496 947 |
+| + |  |  | 647 814 021 | 647 814 021 |  | 647 814 021 | 647 814 021 |
+|  | 10-01 Commissariat à l’énergie atomique et aux énergies alternatives (CEA) |  | 507 939 171 | 507 939 171 |  | 507 901 229 | 507 901 229 |
+| + |  |  | 497 299 512 | 497 299 512 |  | 497 299 512 | 497 299 512 |
 |  | (libellé modifié) |  |  |  |  |  |  |
-|  | 10-02 IFP Energies nouvelles (IFPEN) |  | 152 112 959 | 152 112 959 |  | 152 101 597 | 152 101 597 |
-| + | (libellé modifié) |  | 149 173 786 | 149 173 786 |  | 149 173 786 | 149 173 786 |
-|  | 10-03 Gestion des matières et déchets |  | 1 494 233 | 1 494 233 |  | 1 494 121 | 1 494 121 |
-| + | radioactifs : CNE - reprise des sources |  | 1 340 723 | 1 340 723 |  | 1 340 723 | 1 340 723 |
-| › 11 | Recherche dans le domaine des |  | 221 515 365 | 221 515 365 |  | 221 498 869 | 221 498 869 |
-| + | risques |  | 218 823 399 | 218 823 399 |  | 218 823 399 | 218 823 399 |
-|  | 11-01 Institut national de l’environnement |  | 8 293 087 | 8 293 087 |  | 8 292 470 | 8 292 470 |
-| + | industriel et des risques (INERIS) |  | 8 033 362 | 8 033 362 |  | 8 033 362 | 8 033 362 |
-|  | 11-02 Institut de radioprotection et de |  | 213 222 278 | 213 222 278 |  | 213 206 399 | 213 206 399 |
-| + | sûreté nucléaire (IRSN) |  | 210 790 037 | 210 790 037 |  | 210 790 037 | 210 790 037 |
-| › 12 | Recherche dans le domaine des |  | 112 776 002 | 112 776 002 |  | 112 767 604 | 112 767 604 |
-| + | transports, de la construction et de l’aménagement |  | 111 535 388 | 111 535 388 |  | 111 535 388 | 111 535 388 |
+|  | 10-02 IFP Energies nouvelles (IFPEN) (libellé modifié) |  | 152 112 959 | 152 112 959 |  | 152 101 597 | 152 101 597 |
+| + |  |  | 149 173 786 | 149 173 786 |  | 149 173 786 | 149 173 786 |
+|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des sources |  | 1 494 233 | 1 494 233 |  | 1 494 121 | 1 494 121 |
+| + |  |  | 1 340 723 | 1 340 723 |  | 1 340 723 | 1 340 723 |
+| › 11 | Recherche dans le domaine des risques |  | 221 515 365 | 221 515 365 |  | 221 498 869 | 221 498 869 |
+| + |  |  | 218 823 399 | 218 823 399 |  | 218 823 399 | 218 823 399 |
+|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) |  | 8 293 087 | 8 293 087 |  | 8 292 470 | 8 292 470 |
+| + |  |  | 8 033 362 | 8 033 362 |  | 8 033 362 | 8 033 362 |
+|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) |  | 213 222 278 | 213 222 278 |  | 213 206 399 | 213 206 399 |
+| + |  |  | 210 790 037 | 210 790 037 |  | 210 790 037 | 210 790 037 |
+| › 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement |  | 112 776 002 | 112 776 002 |  | 112 767 604 | 112 767 604 |
+| + |  |  | 111 535 388 | 111 535 388 |  | 111 535 388 | 111 535 388 |
 | › 12-01 | Laboratoire central des ponts et chaussées (LCPC) fusionné avec l’Institut national de recherche sur les transports et leur sécurité (INRETS) (cf. décret n°2010-1702 du 30 décembre 2010) (libellé modifié) |  | 45 761 857 | 45 761 857 |  | 45 758 449 | 45 758 449 |
-|  | 12-02 Institut français des sciences et |  | 44 033 300 | 44 033 300 |  | 44 030 021 | 44 030 021 |
-| + | technologies des transports, de l’aménagement et des réseaux |  | 88 919 619 | 88 919 619 |  | 88 919 619 | 88 919 619 |
+|  | 12-02 Institut français des sciences et technologies des transports, de l’aménagement et des réseaux |  | 44 033 300 | 44 033 300 |  | 44 030 021 | 44 030 021 |
+| + |  |  | 88 919 619 | 88 919 619 |  | 88 919 619 | 88 919 619 |
 |  | (IFSTTAR) (libellé modifié) |  |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du |  | 22 980 845 | 22 980 845 |  | 22 979 134 | 22 979 134 |
-| + | bâtiment (CSTB) |  | 22 615 769 | 22 615 769 |  | 22 615 769 | 22 615 769 |
-| › 13 | Recherche partenariale dans le |  | 52 355 539 | 52 367 539 |  | 58 347 020 | 58 359 020 |
-| + | développement et l’aménagement durable |  | 45 954 466 | 45 954 466 |  | 57 592 272 | 57 592 272 |
-|  | 13-01 Agence nationale chargée de la |  | 1 598 668 | 1 598 668 |  | 1 598 549 | 1 598 549 |
-| + | sécurité sanitaire de l’alimentation, de l’environnement et du travail |  | 1 551 530 | 1 551 530 |  | 1 551 530 | 1 551 530 |
+|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) |  | 22 980 845 | 22 980 845 |  | 22 979 134 | 22 979 134 |
+| + |  |  | 22 615 769 | 22 615 769 |  | 22 615 769 | 22 615 769 |
+| › 13 | Recherche partenariale dans le développement et l’aménagement durable |  | 52 355 539 | 52 367 539 |  | 58 347 020 | 58 359 020 |
+| + |  |  | 45 954 466 | 45 954 466 |  | 57 592 272 | 57 592 272 |
+|  | 13-01 Agence nationale chargée de la sécurité sanitaire de l’alimentation, de l’environnement et du travail |  | 1 598 668 | 1 598 668 |  | 1 598 549 | 1 598 549 |
+| + |  |  | 1 551 530 | 1 551 530 |  | 1 551 530 | 1 551 530 |
 |  | (ANSES) (libellé modifié) |  |  |  |  |  |  |
-|  | 13-02 Agence de l’environnement et de |  | 33 771 851 | 33 771 851 |  | 33 769 336 | 33 769 336 |
-| + | la maîtrise de l’énergie (ADEME) |  | 27 860 630 | 27 860 630 |  | 32 055 452 | 32 055 452 |
-|  | 13-03 Réseau de recherche sur les |  | 4 995 832 | 4 995 832 |  | 4 995 464 | 4 995 464 |
-| + | technologies pétrolières et gazières (RTPG) |  | 4 717 951 | 4 717 951 |  | 4 717 951 | 4 717 951 |
-|  | 13-04 Recherche en matière de transport |  | 2 858 938 | 2 858 938 |  | 4 210 665 | 4 210 665 |
-| + | (PREDIT) |  | 2 214 052 | 2 214 052 |  | 4 846 574 | 4 846 574 |
+|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  | 33 771 851 | 33 771 851 |  | 33 769 336 | 33 769 336 |
+| + |  |  | 27 860 630 | 27 860 630 |  | 32 055 452 | 32 055 452 |
+|  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  | 4 995 832 | 4 995 832 |  | 4 995 464 | 4 995 464 |
+| + |  |  | 4 717 951 | 4 717 951 |  | 4 717 951 | 4 717 951 |
+|  | 13-04 Recherche en matière de transport (PREDIT) |  | 2 858 938 | 2 858 938 |  | 4 210 665 | 4 210 665 |
+| + |  |  | 2 214 052 | 2 214 052 |  | 4 846 574 | 4 846 574 |
 |  | 13-05 Construction (PREBAT, C2D2, |  | 1 372 691 | 1 372 691 |  | 1 840 012 | 1 840 012 |
 |  | RGCU) |  | 1 026 635 | 1 026 635 |  | 1 265 317 | 1 265 317 |
 |  | 13-06 Urbanisme et territoire (PUCA, |  | 2 677 836 | 2 689 836 |  | 4 079 323 | 4 091 323 |

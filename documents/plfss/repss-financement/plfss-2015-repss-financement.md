@@ -1446,16 +1446,16 @@ Enfin, l’amélioration de la recouvrabilité  a contribué pour 0,1 point à l
 <!-- tableau id=p040-t054 pages=40 -->
 | En point de pourcentage | 2010 | 2011 | 2012 | 2013 (p) |
 | --- | --- | --- | --- | --- |
-| effet masse salariale | 1,9 | 3,6 | 2,2 | 1,2 |
-| + effet champ (a) | 0,1 | 0,1 | 0,0 | 0,0 |
-| + effet plafond (b) | -0,1 | -0,1 | 0,1 | 0,0 |
-| + effet décalage (c) | -0,3 | -0,2 | 0,2 | 0,0 |
+| effet masse salariale effet champ (a) effet plafond (b) effet décalage (c) | 1,9 | 3,6 | 2,2 | 1,2 |
+| + | 0,1 | 0,1 | 0,0 | 0,0 |
+| + | -0,1 | -0,1 | 0,1 | 0,0 |
+| + | -0,3 | -0,2 | 0,2 | 0,0 |
 | effet exonérations | 0,1 | 0,7 | 0,2 | 0,8 |
-| + effet mesures nouvelles | 0,0 | 0,5 | 0,4 | 1,5 |
-| + effet transfert recouvrement Unedic | 0,4 | 13,9 | 1,4 | 0,0 |
-| + effet assiette CSG (d) | 0,0 | 0,0 | 0,2 | 0,0 |
+| effet mesures nouvelles | 0,0 | 0,5 | 0,4 | 1,5 |
+| effet transfert recouvrement Unedic | 0,4 | 13,9 | 1,4 | 0,0 |
+| effet assiette CSG (d) | 0,0 | 0,0 | 0,2 | 0,0 |
 | effet recouvrabilité | 0,4 | 0,1 | 0,0 | 0,1 |
-| + effets divers + défaut de bouclage | -0,1 | 0,2 | -0,1 | 0,2 |
+| effets divers + défaut de bouclage | -0,1 | 0,2 | -0,1 | 0,2 |
 | Évolution des encaissements en Urssaf du secteur privé (en %) | 2,3 | 18,9 | 4,6 | 3,9 |
 <!-- /tableau -->
 
@@ -2832,9 +2832,9 @@ Résultats :
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dette | en Md€ | 134,6 | 134,6 | 202,3 | 209,0 | 216,7 | 226,7 |  |
-| + transférée à la CADES | en pts de PIB | 7,1 | 6,7 | 9,8 | 10,0 | 10,3 | 10,6 |  |
-| Montant de la dette | en Md€ | 91,8 | 86,7 | 142,8 | 137,5 | 132,7 | 130,0 |  |
-| + portée restant à amortir en fin d'année | en pts de PIB | 4,8 | 4,3 | 6,9 | 6,6 | 6,3 | 6,1 | Extinction |
+| transférée à la CADES | en pts de PIB | 7,1 | 6,7 | 9,8 | 10,0 | 10,3 | 10,6 |  |
+| Montant de la dette portée restant à amortir en fin d'année | en Md€ en pts de PIB | 91,8 | 86,7 | 142,8 | 137,5 | 132,7 | 130,0 |  |
+| + |  | 4,8 | 4,3 | 6,9 | 6,6 | 6,3 | 6,1 | Extinction |
 <!-- /tableau -->
 
 (p) : montants prévisionnels. Source : CADES

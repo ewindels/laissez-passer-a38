@@ -435,9 +435,9 @@ Tableau n° 4 : Mouvements de fongibilité asymétrique
 |  |  |  | Financement des prestations effectuées par Pôle |
 | 214 s/total MEN | Soutien | 1 532 014 | emploi dans le cadre de la gestion des dossiers d'allocation d'aide au retour à l'emploi (ARE) |
 | + |  | 12 260 984 |  |
-| 143 | Enseignement technique agricole | 20 132 764 | Paiement des heures de suppléance, d'heures supplémentaires et d'heures d'enseignement dispensées par les personnels mentionnés à l'article R.813-7 du CRPM |
+| 143 s/total MAA | Enseignement technique agricole | 20 132 764 | Paiement des heures de suppléance, d'heures supplémentaires et d'heures d'enseignement dispensées par les personnels mentionnés à l'article R.813-7 du CRPM |
 | + |  | 544 300 | Financement des contrats d'AESH non transformés en CDI (nombre d'AESH CDIsé moins élevé que prévu) |
-| + s/total MAA |  | 20 677 064 |  |
+| + |  | 20 677 064 |  |
 | Total mission |  | 32 938 048 |  |
 
 Source : MENJ et MAA
@@ -516,7 +516,7 @@ Tableau n° 6 : Évolution des dépenses en AE/CP
 | 230 | Vie de l'élève | 5 412,26 | 5 680,67 | 5,0% | 5 418,34 | 5 637,75 | 4,0% |
 | 139 | Enseignement privé | 7 552,82 | 7 600,54 | 0,6% | 7 564,27 | 7 626,72 | 0,8% |
 | 214 | Soutien | 2 427,31 | 2 306,55 | -5,0% | 2 327,31 | 2 319,37 | -0,3% |
-| + s/total ministère de l'éducation nationale |  | 70 180,42 | 71 323,58 | 1,6% | 70 227,34 | 71 336,47 | 1,6% |
+| s/total ministère de l'éducation nationale |  | 70 180,42 | 71 323,58 | 1,6% | 70 227,34 | 71 336,47 | 1,6% |
 | 143 | Enseignement agricole | 1 448,35 | 1 466,84 | 1,3% | 1 430,18 | 1 433,28 | 0,2% |
 | Total mission |  | 71 628,77 | 72 790,41 | 1,6% | 71 657,52 | 72 769,75 | 1,6% |
 | Programmes |  | Crédits de paiement (CP) en M€ |  |  |  |  |  |
@@ -526,7 +526,7 @@ Tableau n° 6 : Évolution des dépenses en AE/CP
 | › 230 | Vie de l'élève | 5 412,26 | 5 680,67 | 5,0% | 5 418,03 | 5 638,93 | 4,1% |
 | › 139 | Enseignement privé | 7 552,82 | 7 600,54 | 0,6% | 7 564,52 | 7 626,73 | 0,8% |
 | › 214 | Soutien | 2 356,83 | 2 275,93 | -3,4% | 2 331,14 | 2 263,94 | -2,9% |
-| + s/total ministère de l'éducation nationale |  | 70 109,94 | 71 292,96 | 1,7% | 70 231,42 | 71 282,99 | 1,5% |
+| › s/total ministère de l'éducation nationale |  | 70 109,94 | 71 292,96 | 1,7% | 70 231,42 | 71 282,99 | 1,5% |
 | › 143 | Enseignement agricole | 1 448,35 | 1 466,84 | 1,3% | 1 429,68 | 1 432,65 | 0,2% |
 | Total mission |  | 71 558,29 | 72 759,79 | 1,7% | 71 661,10 | 72 715,64 | 1,5% |
 

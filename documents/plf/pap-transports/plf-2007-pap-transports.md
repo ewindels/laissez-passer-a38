@@ -593,11 +593,11 @@ INDICATEUR 1.3 : Satisfaction des usagers
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | note relative à l’état physique du réseau non concédé (hors autoroutes) | Note/10 |  |  | 7,30 | 7,10 | 7,30 | 7,50 |
-| + note relative à l’état physique du réseau autoroutier non concédé | Note/10 |  |  | 8,55 | 8,35 | 8,55 | 8,60 |
-| + note relative à l’état physique du réseau concédé | Note/10 |  |  | 9,10 | 9,10 | 9,10 | 9,15 |
-| + note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) | Note/10 |  |  | 6,80 | 6,45 | 6,80 | 7,00 |
+| note relative à l’état physique du réseau autoroutier non concédé | Note/10 |  |  | 8,55 | 8,35 | 8,55 | 8,60 |
+| note relative à l’état physique du réseau concédé | Note/10 |  |  | 9,10 | 9,10 | 9,10 | 9,15 |
+| note relative aux services à l’usager sur le réseau non concédé (hors autoroutes) | Note/10 |  |  | 6,80 | 6,45 | 6,80 | 7,00 |
 | note relative aux services à l’usager sur le réseau autoroutier non concédé | Note/10 |  |  | 7,80 | 7,65 | 7,80 | 7,85 |
-| + note relative aux services à l’usager sur le réseau concédé | Note/10 |  |  | 8,60 | 8,45 | 9,00 | 9,05 |
+| note relative aux services à l’usager sur le réseau concédé | Note/10 |  |  | 8,60 | 8,45 | 9,00 | 9,05 |
 <!-- /tableau -->
 
 Précisions méthodologiques : Le libellé complet de cet indicateur est «Satisfaction des usagers à l’égard de l’état général du réseau routier national concédé et non concédé et des services offerts». Sources des données : Enquête annuelle confiée au CREDOC Explication sur la construction de l’indicateur : Cet indicateur est établi annuellement à l’aide d’une enquête confiée au CREDOC et réalisée auprès d’un échantillon d’usagers représentatif. Cette enquête permet de caractériser le degré de satisfaction des usagers en ce qui concerne l’état physique du réseau et le niveau de service offert. On distingue le réseau des autoroutes concédées, le réseau des autoroutes non concédées et celui des grandes routes nationales. La question posée est la suivante : «le réseau répond-il, globalement, à vos attentes en matière d’état physique (entretien des chaussées, propreté de la route et de ses accotements) et en matière de services (aires de repos et de services, conditions de circulation en hiver)?». Cette dernière partie de la question est à mettre en rapport avec la forte attente de services manifestés par les usagers du réseau non concédé. Les notes globales par réseau relatives à l’état physique et aux services aux usagers sont obtenues en faisant la moyenne des notes obtenues aux sous-questions thématiques. Les valeurs 2005, 2006 et 2007 sont dans les faits relatives à l’ancien périmètre du réseau routier national, car la perception du changement de domanialité par les usagers demandera un certain délai. La cible 2010 a été élaborée en faisant l’hypothèse de ce changement de perception. Champs : Réseau non concédé et concédé. OBJECTIF n° 2 : Moderniser efficacement le réseau routier national en maîtrisant les dépenses (du point de vue du citoyen, de l’usager et du contribuable)
@@ -1797,11 +1797,11 @@ DÉPENSES DE FONCTIONNEMENT
 | --- | --- | --- |
 | Enregistrement des données de la route | 2 | 0,6 |
 | Apprentissage anticipé de la conduite + récupération de points | Une dizaine | 0,4 |
-| + signalisation | 5 | 0,40 |
-| + projets européens | 3 projets | 0,80 |
-| + l’information routière | 1 | 0,25 |
+| signalisation | 5 | 0,40 |
+| projets européens | 3 projets | 0,80 |
+| l’information routière | 1 | 0,25 |
 | gestion de trafic | 4 à 5 | 0,40 |
-| + total |  | 2,85 |
+| total |  | 2,85 |
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -2019,11 +2019,11 @@ Les crédits présentés pour l’action tiennent compte de la décentralisation
 |  | Nombre total d'équipements | Coût unitaire fonctionnement maintenance en euros | Total coûts fonctionnement maintenance |
 | --- | --- | --- | --- |
 | station de comptage SIREDO hors convention nationale | 2.742 | 586 | 1.606.812 |
-| + caméras de surveillance vidéo | 863 | 1.171 | 1.010.573 |
-| + panneau à message variable de grand gabarit | 303 | 3.706 | 1.122.918 |
-| + panneau à message variable de direction | 143 | 1.171 | 167.453 |
+| caméras de surveillance vidéo | 863 | 1.171 | 1.010.573 |
+| panneau à message variable de grand gabarit | 303 | 3.706 | 1.122.918 |
+| panneau à message variable de direction | 143 | 1.171 | 167.453 |
 | panneau à message variable d’affectation de voie | 810 | 293 | 237.330 |
-| + équipement de régulation d’accès | 8 | 488 | 3.904 |
+| équipement de régulation d’accès | 8 | 488 | 3.904 |
 | Informatique, assistance maintenance et contrôles réglementaires des équipements, transmission et télécommunications, entretien des locaux | Forfait |  | 4.865.977 |
 | + | Total |  | 9.014.967 |
 <!-- /tableau -->
@@ -2037,13 +2037,13 @@ Pour le reste du réseau routier national
 |  | Nombre total d'équipements | Coût unitaire fonctionnement maintenance en euro | Total coûts fonctionnement maintenance |
 | --- | --- | --- | --- |
 | station de comptage SIREDO hors convention nationale | 473 | 508,88 | 240.700 |
-| + station de comptage SIREDO sous convention nationale | 929 | 496,10 | 460.877 |
-| + station de comptage autres | 450 | 169,40 | 76.230 |
-| + caméras de surveillance vidéo | 752 | 1.017,43 | 765.107 |
+| station de comptage SIREDO sous convention nationale | 929 | 496,10 | 460.877 |
+| station de comptage autres | 450 | 169,40 | 76.230 |
+| caméras de surveillance vidéo | 752 | 1.017,43 | 765.107 |
 | panneau à message variable de grand gabarit | 421 | 3.222,04 | 1.356.479 |
-| + panneau à message variable de direction | 157 | 1.017,43 | 159.737 |
-| + panneau à message variable d’affectation de voie | 698 | 254,28 | 177.487 |
-| + équipement de régulation d’accès | 100 | 424,02 | 42.402 |
+| panneau à message variable de direction | 157 | 1.017,43 | 159.737 |
+| panneau à message variable d’affectation de voie | 698 | 254,28 | 177.487 |
+| équipement de régulation d’accès | 100 | 424,02 | 42.402 |
 | carrefour à feux | 474 | 2.543,76 | 1.205.742 |
 | Câbles d'exploitation utilisés pour les transmissions | Forfait |  | 950.000 |
 |  | Total |  | 5.434.762 |

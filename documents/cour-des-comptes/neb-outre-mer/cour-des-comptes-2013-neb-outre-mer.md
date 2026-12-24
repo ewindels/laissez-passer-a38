@@ -457,7 +457,7 @@ d’intervention (en M€)
 | › | CPER et Contrats de développement | 155,6 |
 | › | Interventions non contractuelles | 21,8 |
 | › | AFD | 25,3 |
-| + | autres dépenses | 65,2 |
+| › | autres dépenses | 65,2 |
 |  | Total | 501,6 |
 | Dotations réglementées |  |  |
 | › | DGDE | 154,8 |
@@ -471,8 +471,8 @@ d’intervention (en M€)
 | › Dépenses de guichet | Compensation des exonérations | 1 208,2 |
 |  | Total | 1 098,7 |
 | › Dépenses discrétionnaires | Aide à l'insertion et à l'emploi dans les COM Passeport mobilité formation | 9,2 |
-| + | professionnelle | 14,6 |
-| + | autres dépenses | 9,5 |
+| › | professionnelle | 14,6 |
+| › | autres dépenses | 9,5 |
 |  | Total | 33,3 |
 | Total P 138 |  | 1 241 |
 <!-- /tableau -->

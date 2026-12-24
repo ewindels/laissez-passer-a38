@@ -5738,11 +5738,11 @@ Nombre d’enfants associés à des actions d’éducation artistique et culture
 |  | 2004 | 2005 |
 | --- | --- | --- |
 | ateliers | 32 873 | 30 345 |
-| + classes culturelles | 8 354 | 8 785 |
-| + classes à option | 8 725 | 19 540 |
-| + classes à PAC | 15 435 | 16 115 |
+| classes culturelles | 8 354 | 8 785 |
+| classes à option | 8 725 | 19 540 |
+| classes à PAC | 15 435 | 16 115 |
 | écoles, collèges et lycées au cinéma; CEL; archi au collège; adoptez un jardin | 717 162 | 910 712 |
-| + total | 782 549 | 985 497 |
+| total | 782 549 | 985 497 |
 | montant des opérations en direction des scolaires |  | 10 385 000 € |
 | montant moyen par enfant consacré à l'éducation artistique et culturelle dans le temps scolaire |  | 10,5 € |
 <!-- /tableau -->

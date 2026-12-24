@@ -328,14 +328,14 @@ Objet : Ce compte d’affectation spéciale est composé de trois sections :
 | Section / Programme | Ministre intéressé | Recettes | Crédits Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Section 1. Industries cinématographiques |  | 263 761 000 | 263 761 000 | 0 |
-| Industries cinématographiques | Ministre de la culture et de la |  | 263 761 000 |  |
-| + | communication |  | 263 761 000 |  |
+| Industries cinématographiques | Ministre de la culture et de la communication |  | 263 761 000 |  |
+| + |  |  | 263 761 000 |  |
 | Section 2. Industries audiovisuelles |  | 231 770 000 | 231 770 000 | 0 |
-| Industries audiovisuelles | Ministre de la culture et de la |  | 231 770 000 |  |
-| + | communication |  | 231 770 000 |  |
+| Industries audiovisuelles | Ministre de la culture et de la communication |  | 231 770 000 |  |
+| + |  |  | 231 770 000 |  |
 | Section 3. Soutien à l’expression radiophonique locale |  | 23 750 000 | 23 750 000 | 0 |
-| Soutien à l’expression radiophonique locale | Ministre de la culture et de la |  | 23 750 000 |  |
-| + | communication |  | 23 750 000 |  |
+| Soutien à l’expression radiophonique locale | Ministre de la culture et de la communication |  | 23 750 000 |  |
+| + |  |  | 23 750 000 |  |
 | Totaux des autorisations d’engagement |  |  | 519 281 000 |  |
 | Totaux |  | 519 281 000 | 519 281 000 | 0 |
 <!-- /tableau -->
@@ -350,14 +350,14 @@ Objet : Ce compte d’affectation spéciale est composé de trois sections :
 | Section / Programme | Ministre intéressé | Recettes constatées | Crédits consommés Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Section 1. Industries cinématographiques |  | 265 510 197 | 261 733 000 | \+3 777 197 |
-| Industries cinématographiques | Ministre de la culture et de la |  | 261 733 000 |  |
-| + | communication |  | 261 733 000 |  |
+| Industries cinématographiques | Ministre de la culture et de la communication |  | 261 733 000 |  |
+| + |  |  | 261 733 000 |  |
 | Section 2. Industries audiovisuelles |  | 230 152 048 | 222 241 000 | \+7 911 048 |
-| Industries audiovisuelles | Ministre de la culture et de la |  | 222 241 000 |  |
-| + | communication |  | 222 241 000 |  |
+| Industries audiovisuelles | Ministre de la culture et de la communication |  | 222 241 000 |  |
+| + |  |  | 222 241 000 |  |
 | Section 3. Soutien à l’expression radiophonique locale |  | 25 432 478 | 25 936 985 | -504 507 |
-| Soutien à l’expression radiophonique locale | Ministre de la culture et de la |  | 25 951 996 |  |
-| + | communication |  | 25 936 985 |  |
+| Soutien à l’expression radiophonique locale | Ministre de la culture et de la communication |  | 25 951 996 |  |
+| + |  |  | 25 936 985 |  |
 | Totaux des autorisations d’engagement |  |  | 509 925 996 |  |
 | Totaux |  | 521 094 723 | 509 910 985 | \+11 183 738 |
 <!-- /tableau -->
@@ -2588,10 +2588,10 @@ Objet : Ce compte d’affectation spéciale retrace :
 
 | Programme | Ministre intéressé | Recettes | Crédits Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
-| Radars | Ministre des transports, de l’équipement, |  | 131 000 000 |  |
-| + | du tourisme et de la mer |  | 131 000 000 |  |
-| Fichier national du permis de conduire | Ministre des transports, de l’équipement, |  | 9 000 000 |  |
-| + | du tourisme et de la mer |  | 9 000 000 |  |
+| Radars | Ministre des transports, de l’équipement, du tourisme et de la mer |  | 131 000 000 |  |
+| + |  |  | 131 000 000 |  |
+| Fichier national du permis de conduire | Ministre des transports, de l’équipement, du tourisme et de la mer |  | 9 000 000 |  |
+| + |  |  | 9 000 000 |  |
 | Totaux des autorisations d’engagement |  |  | 140 000 000 |  |
 | Totaux |  | 140 000 000 | 140 000 000 | 0 |
 <!-- /tableau -->
@@ -2605,10 +2605,10 @@ Objet : Ce compte d’affectation spéciale retrace :
 
 | Programme | Ministre intéressé | Recettes constatées | Crédits consommés Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
-| Radars | Ministre des transports, de l’équipement, |  | 128 840 520 |  |
-| + | du tourisme et de la mer |  | 79 787 940 |  |
-| Fichier national du permis de conduire | Ministre des transports, de l’équipement, |  | 7 142 342 |  |
-| + | du tourisme et de la mer |  | 4 196 433 |  |
+| Radars | Ministre des transports, de l’équipement, du tourisme et de la mer |  | 128 840 520 |  |
+| + |  |  | 79 787 940 |  |
+| Fichier national du permis de conduire | Ministre des transports, de l’équipement, du tourisme et de la mer |  | 7 142 342 |  |
+| + |  |  | 4 196 433 |  |
 | Totaux des autorisations d’engagement |  |  | 135 982 862 |  |
 | Totaux |  | 140 000 000 | 83 984 373 | \+56 015 627 |
 <!-- /tableau -->
@@ -6027,14 +6027,14 @@ Objet : Ce compte d’affectation spéciale, prévu par l’article 21 de la loi
 | Section / Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Section 1. Pensions civiles et militaires de retraite et allocations temporaires d’invalidité |  | 41 633 400 000 | 40 633 400 000 | \+1 000 000 000 |
-| Pensions civiles et militaires de retraite et | Ministre de l’économie, des finances et de |  | 40 633 400 000 |  |
-| + allocations temporaires d’invalidité | l’industrie |  | 40 633 400 000 |  |
+| Pensions civiles et militaires de retraite et allocations temporaires d’invalidité | Ministre de l’économie, des finances et de l’industrie |  | 40 633 400 000 |  |
+| + |  |  | 40 633 400 000 |  |
 | Section 2. Ouvriers des établissements industriels de l’État |  | 1 705 340 000 | 1 705 340 000 | 0 |
-| Ouvriers des établissements industriels de | Ministre de l’économie, des finances et de |  | 1 705 340 000 |  |
-| + l’État | l’industrie |  | 1 705 340 000 |  |
+| Ouvriers des établissements industriels de l’État | Ministre de l’économie, des finances et de l’industrie |  | 1 705 340 000 |  |
+| + |  |  | 1 705 340 000 |  |
 | Section 3. Pensions militaires d’invalidité et des victimes de guerre et autres pensions |  | 2 911 543 208 | 2 911 543 208 | 0 |
-| Pensions militaires d’invalidité et des | Ministre de l’économie, des finances et de |  | 2 911 543 208 |  |
-| + victimes de guerre et autres pensions | l’industrie |  | 2 911 543 208 |  |
+| Pensions militaires d’invalidité et des victimes de guerre et autres pensions | Ministre de l’économie, des finances et de l’industrie |  | 2 911 543 208 |  |
+| + |  |  | 2 911 543 208 |  |
 | Totaux des autorisations d’engagement |  |  | 45 250 283 208 |  |
 | Totaux |  | 46 250 283 208 | 45 250 283 208 | \+1 000 000 000 |
 <!-- /tableau -->
@@ -6049,14 +6049,14 @@ Objet : Ce compte d’affectation spéciale, prévu par l’article 21 de la loi
 | Section / Programme | Ministre intéressé | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Section 1. Pensions civiles et militaires de retraite et allocations temporaires d’invalidité |  | 44 602 606 005 | 43 449 478 948 | \+1 153 127 057 |
-| Pensions civiles et militaires de retraite et | Ministre de l’économie, des finances et de |  | 43 449 478 948 |  |
-| + allocations temporaires d’invalidité | l’industrie |  | 43 449 478 948 |  |
+| Pensions civiles et militaires de retraite et allocations temporaires d’invalidité | Ministre de l’économie, des finances et de l’industrie |  | 43 449 478 948 |  |
+| + |  |  | 43 449 478 948 |  |
 | Section 2. Ouvriers des établissements industriels de l’État |  | 1 770 944 805 | 1 705 750 521 | \+65 194 284 |
-| Ouvriers des établissements industriels de | Ministre de l’économie, des finances et de |  | 1 705 750 521 |  |
-| + l’État | l’industrie |  | 1 705 750 521 |  |
+| Ouvriers des établissements industriels de l’État | Ministre de l’économie, des finances et de l’industrie |  | 1 705 750 521 |  |
+| + |  |  | 1 705 750 521 |  |
 | Section 3. Pensions militaires d’invalidité et des victimes de guerre et autres pensions |  | 3 122 018 739 | 3 109 560 566 | \+12 458 173 |
-| Pensions militaires d’invalidité et des | Ministre de l’économie, des finances et de |  | 3 109 638 949 |  |
-| + victimes de guerre et autres pensions | l’industrie |  | 3 109 560 566 |  |
+| Pensions militaires d’invalidité et des victimes de guerre et autres pensions | Ministre de l’économie, des finances et de l’industrie |  | 3 109 638 949 |  |
+| + |  |  | 3 109 560 566 |  |
 | Totaux des autorisations d’engagement |  |  | 48 264 868 418 |  |
 | Totaux |  | 49 495 569 549 | 48 264 790 035 | \+1 230 779 514 |
 <!-- /tableau -->
@@ -10796,11 +10796,11 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 | Section / Programme | Ministre intéressé | Recettes | Crédits Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Section 1. Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer |  | 3 000 000 | 6 800 000 | -3 800 000 |
-| Avances aux collectivités et | Ministre de l’économie, des finances et de |  | 6 800 000 |  |
-| + établissements publics, territoires, établissements et États d’outre-mer | l’industrie |  | 6 800 000 |  |
+| Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer | Ministre de l’économie, des finances et de l’industrie |  | 6 800 000 |  |
+| + |  |  | 6 800 000 |  |
 | Section 2. Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 75 050 000 000 | 75 050 000 000 | 0 |
-| Avances sur le montant des impositions | Ministre de l’économie, des finances et de |  | 75 050 000 000 |  |
-| + revenant aux régions, départements, communes, établissements et divers organismes | l’industrie |  | 75 050 000 000 |  |
+| Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Ministre de l’économie, des finances et de l’industrie |  | 75 050 000 000 |  |
+| + |  |  | 75 050 000 000 |  |
 | Totaux des autorisations d’engagement |  |  | 75 056 800 000 |  |
 | Totaux |  | 75 053 000 000 | 75 056 800 000 | -3 800 000 |
 <!-- /tableau -->
@@ -10815,11 +10815,11 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 | Section / Programme | Ministre intéressé | Recettes constatées | Crédits consommés Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Section 1. Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer |  |  | 45 735 | -45 735 |
-| Avances aux collectivités et | Ministre de l’économie, des finances et de |  | 45 735 |  |
-| + établissements publics, territoires, établissements et États d’outre-mer | l’industrie |  | 45 735 |  |
+| Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer | Ministre de l’économie, des finances et de l’industrie |  | 45 735 |  |
+| + |  |  | 45 735 |  |
 | Section 2. Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 74 208 319 645 | 73 672 375 882 | \+535 943 763 |
-| Avances sur le montant des impositions | Ministre de l’économie, des finances et de |  | 73 807 079 707 |  |
-| + revenant aux régions, départements, communes, établissements et divers organismes | l’industrie |  | 73 672 375 882 |  |
+| Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Ministre de l’économie, des finances et de l’industrie |  | 73 807 079 707 |  |
+| + |  |  | 73 672 375 882 |  |
 | Totaux des autorisations d’engagement |  |  | 73 807 125 442 |  |
 | Totaux |  | 74 208 319 645 | 73 672 421 617 | \+535 898 028 |
 <!-- /tableau -->
@@ -11818,11 +11818,11 @@ Objet : Ce compte de concours financiers est composé de trois sections :
 | Prêts à des États étrangers, de la | Ministre de l’économie, des finances et de |  | 300 000 000 |  |
 | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | l’industrie |  | 150 000 000 |  |
 | Section 2. Prêts à des États étrangers pour consolidation de dettes envers la France |  | 459 190 000 | 314 060 000 | \+145 130 000 |
-| Prêts à des États étrangers pour | Ministre de l’économie, des finances et de |  | 314 060 000 |  |
-| + consolidation de dettes envers la France | l’industrie |  | 314 060 000 |  |
+| Prêts à des États étrangers pour consolidation de dettes envers la France | Ministre de l’économie, des finances et de l’industrie |  | 314 060 000 |  |
+| + |  |  | 314 060 000 |  |
 | Section 3. Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 53 700 000 | 103 200 000 | -49 500 000 |
-| Prêts à l’Agence française de | Ministre de l’économie, des finances et de |  | 474 600 000 |  |
-| + développement en vue de favoriser le développement économique et social dans des États étrangers | l’industrie |  | 103 200 000 |  |
+| Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Ministre de l’économie, des finances et de l’industrie |  | 474 600 000 |  |
+| + |  |  | 103 200 000 |  |
 | Totaux des autorisations d’engagement |  |  | 1 088 660 000 |  |
 | Totaux |  | 939 890 000 | 567 260 000 | \+372 630 000 |
 <!-- /tableau -->
@@ -11840,11 +11840,11 @@ Objet : Ce compte de concours financiers est composé de trois sections :
 | Prêts à des États étrangers, de la | Ministre de l’économie, des finances et de |  | 539 808 110 |  |
 | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | l’industrie |  | 65 467 237 |  |
 | Section 2. Prêts à des États étrangers pour consolidation de dettes envers la France |  | 521 656 768 | 89 301 561 | \+432 355 207 |
-| Prêts à des États étrangers pour | Ministre de l’économie, des finances et de |  | 89 301 561 |  |
-| + consolidation de dettes envers la France | l’industrie |  | 89 301 561 |  |
+| Prêts à des États étrangers pour consolidation de dettes envers la France | Ministre de l’économie, des finances et de l’industrie |  | 89 301 561 |  |
+| + |  |  | 89 301 561 |  |
 | Section 3. Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 53 718 357 | 103 200 000 | -49 481 643 |
-| Prêts à l’Agence française de | Ministre de l’économie, des finances et de |  | 103 200 000 |  |
-| + développement en vue de favoriser le développement économique et social dans des États étrangers | l’industrie |  | 103 200 000 |  |
+| Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Ministre de l’économie, des finances et de l’industrie |  | 103 200 000 |  |
+| + |  |  | 103 200 000 |  |
 | Totaux des autorisations d’engagement |  |  | 732 309 671 |  |
 | Totaux |  | 1 055 140 556 | 257 968 798 | \+797 171 758 |
 <!-- /tableau -->

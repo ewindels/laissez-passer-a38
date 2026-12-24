@@ -69,17 +69,17 @@ ___
 | I. LA LOI PACTE DE 2019 A SIMPLIFIÉ LE SYSTÈME D’ÉPARGNE RETRAITE EN FRANCE, DÉSORMAIS ORGANISÉ AUTOUR D’UN PLAN D’ÉPARGNE RETRAITE DONT LE CADRE FISCAL ET SOCIAL DEMEURE COMPLEXE | 10 |
 | A. LE PLAN D’ÉPARGNE RETRAITE, ENVELOPPE COMMUNE À TROIS DISPOSITIFS, CONNAÎT UN DÉVELOPPEMENT DYNAMIQUE ................. | 10 |
 | 1. La réforme de 2019 a été conçue pour répondre à la grande hétérogénéité et au manque de lisibilité pour l’épargnant qui caractérisaient l’épargne retraite .......... | 10 |
-| + a. La complexité du paysage de l’épargne retraite préexistant à la loi PACTE .......... | 10 |
-| + b. L’architecture simplifiée issue de la loi PACTE ................................................... | 14 |
-| + c. Le maintien justifié de deux produits d’épargne retraite hors du champ du PER ... | 28 |
+| a. La complexité du paysage de l’épargne retraite préexistant à la loi PACTE .......... | 10 |
+| b. L’architecture simplifiée issue de la loi PACTE ................................................... | 14 |
+| c. Le maintien justifié de deux produits d’épargne retraite hors du champ du PER ... | 28 |
 | d. Le cas particulier des contrats « article 39 » ......................................................... | 30 |
 | 2. L’épargne retraite connaît une tendance de développement dynamique, mais reste relativement modeste en France ............................................................................. | 32 |
 | a. Les produits d’épargne retraite sont dynamiques, portés majoritairement par les transferts d’encours préexistants, mais aussi par les souscriptions nouvelles de |  |
 | PER .................................................................................................................... | 32 |
-| + b. La diffusion de l’épargne retraite en France est limitée, en comparaison des pratiques internationales et au regard des objectifs qu’elle poursuit ..................... | 39 |
+| b. La diffusion de l’épargne retraite en France est limitée, en comparaison des pratiques internationales et au regard des objectifs qu’elle poursuit ..................... | 39 |
 | 3. Les produits d’épargne retraite sont inégalement répartis dans la population et cohabitent avec d’autres produits d’épargne mobilisés en vue de la retraite ......... | 46 |
-| + a. Les adhérents à un produit d’épargne retraite sont en moyenne plus âgés et plus aisés que le reste des Français ............................................................................. | 46 |
-| + b. L’épargne retraite n’est pas le principal produit mobilisé par les Français aux fins de préparation de la retraite ................................................................................. | 51 |
+| a. Les adhérents à un produit d’épargne retraite sont en moyenne plus âgés et plus aisés que le reste des Français ............................................................................. | 46 |
+| b. L’épargne retraite n’est pas le principal produit mobilisé par les Français aux fins de préparation de la retraite ................................................................................. | 51 |
 <!-- /tableau -->
 
 <!-- p. 4 -->

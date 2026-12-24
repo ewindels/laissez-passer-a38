@@ -7233,11 +7233,11 @@ SUBVENTIONS AUX OPÉRATEURS
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à 'étranger (P185) | 125 500 | 125 500 | 89 460 | 89 460 |
-| + ransferts | 125 500 | 125 500 | 89 460 | 89 460 |
-| + otal des subventions pour charges de service public | 0 | 0 | 0 | 0 |
-| + otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| ransferts | 125 500 | 125 500 | 89 460 | 89 460 |
+| otal des subventions pour charges de service public | 0 | 0 | 0 | 0 |
+| otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | › otal des transferts | 125 500 | 125 500 | 89 460 | 89 460 |
-| + otal général | 125 500 | 125 500 | 89 460 | 89 460 |
+| › otal général | 125 500 | 125 500 | 89 460 | 89 460 |
 <!-- /tableau -->
 
 <!-- p. 189 -->

@@ -4524,13 +4524,13 @@ TRANSFERTS EN CRÉDITS
 | Extension du périmètre du SGAMM Ile-de-France à la DRIEETS | ► 354 | -392 682 | -170 012 | -562 694 |  |  | -562 694 | -562 694 |
 | Transfert de délégués syndicaux Jeunesse et Sport | ► 219 | -157 699 | -70 339 | -228 038 |  |  | -228 038 | -228 038 |
 | SCN Parcoursup - Transfert d'ETPT à partir du Ministère des solidarités et de la santé | ► 150 | -57 079 | -26 240 | -83 319 |  |  | -83 319 | -83 319 |
-| + contribution MSS Messagerie MEL | ► 217 |  |  |  | -207 827 | -207 827 | -207 827 | -207 827 |
-| + contribution MSS Webconférence JITSI | ► 217 |  |  |  | -8 372 | -8 372 | -8 372 | -8 372 |
-| + contribution MSS Solution CASPER de gestion du temps et son hébergement | ► 216 |  |  |  | -14 790 | -14 790 | -14 790 | -14 790 |
+| contribution MSS Messagerie MEL | ► 217 |  |  |  | -207 827 | -207 827 | -207 827 | -207 827 |
+| contribution MSS Webconférence JITSI | ► 217 |  |  |  | -8 372 | -8 372 | -8 372 | -8 372 |
+| contribution MSS Solution CASPER de gestion du temps et son hébergement | ► 216 |  |  |  | -14 790 | -14 790 | -14 790 | -14 790 |
 | contribution MSS OCS GLPI | ► 216 |  |  |  | -28 220 | -28 220 | -28 220 | -28 220 |
-| + liens RIE des ex-UT | ► 216 |  |  |  | -680 000 | -680 000 | -680 000 | -680 000 |
-| + liens RIE CREPS | ► 214 |  |  |  | -240 000 | -240 000 | -240 000 | -240 000 |
-| + liens RIE DRJSCS | ► 214 |  |  |  | -240 000 | -240 000 | -240 000 | -240 000 |
+| liens RIE des ex-UT | ► 216 |  |  |  | -680 000 | -680 000 | -680 000 | -680 000 |
+| liens RIE CREPS | ► 214 |  |  |  | -240 000 | -240 000 | -240 000 | -240 000 |
+| liens RIE DRJSCS | ► 214 |  |  |  | -240 000 | -240 000 | -240 000 | -240 000 |
 | Complément transfert JS - Soutien aux SIDSIC | ► 214 | -146 242 | -60 865 | -207 107 |  |  | -207 107 | -207 107 |
 | Complément transfert JS - applicatif informatique | ► 214 |  |  |  | -2 282 100 | -2 282 100 | -2 282 100 | -2 282 100 |
 | Formation initiale des corps de la filière jeunesse et sports | ► 214 |  |  |  | -500 000 | -500 000 | -500 000 | -500 000 |

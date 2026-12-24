@@ -201,11 +201,11 @@ Tableau n° 1 : Exécution 2017 en AE sur la mission ETL
 | reports | 0,12 | 0 | 14 921,97 | 0 | 138 944,85 | 138 944,85 |
 | dont crédits budgétaires |  | 0 | 711,21 |  | 711,21 | 711,21 |
 | dont fonds de concours |  | 0 | 14 210,757 |  | 14 210,75 | 14 210,75 |
-| + virements |  | 0 | 0 |  |  |  |
-| + transferts |  | 0 | 5,75 | - 780 741,06 | -780 735,31 | 5,75 |
-| + décrets d'avance | 187 039, 26 | 0 | 0 |  | 187 039,26 | 187 039,26 |
+| virements |  | 0 | 0 |  |  |  |
+| transferts |  | 0 | 5,75 | - 780 741,06 | -780 735,31 | 5,75 |
+| décrets d'avance | 187 039, 26 | 0 | 0 |  | 187 039,26 | 187 039,26 |
 | répartition dép. accidentelles |  | 0 |  |  |  |  |
-| + annulations |  | 0 | - 184 873,80 |  | -184 873,80 | - 184 873,80 |
+| annulations |  | 0 | - 184 873,80 |  | -184 873,80 | - 184 873,80 |
 | Fonds de concours et attributions de produits | 360,59 |  | 366 363,018 |  | 366 723,60 | 366 723,60 |
 | Total des crédits disponibles | 2 142 727,97 | 15 515 019,16 | 595 173,95 | 0 | 18 252 921,08 | 18 252 921,08 |
 | Crédits consommés | 2 071 025,46 | 15 514 966,169 | 567 413,7010 | 0 | 18 153 405,32 | 18 153 405,32 |
@@ -230,11 +230,11 @@ Tableau n° 2 : Exécution 2017 en CP sur la mission ETL
 | reports | 0,04 | 0 | 131 498,84 | 0 | 255 521,72 | 255 521,72 |
 | dont crédits budgétaires |  | 0 | 6 235,21 |  | 6 235,21 | 6 235,21 |
 | dont fonds de concours |  | 0 | 125 263,63 |  | 125 263,63 | 125 263,63 |
-| + virements |  | 0 | 0 |  |  |  |
-| + transferts |  | 0 | 5,75 | - 780 741,06 | -780 735,31 | 5,75 |
-| + décrets d'avance | 185 000,00 | 0 | 0 |  | 185 000,00 | 185 000,00 |
+| virements |  | 0 | 0 |  |  |  |
+| transferts |  | 0 | 5,75 | - 780 741,06 | -780 735,31 | 5,75 |
+| décrets d'avance | 185 000,00 | 0 | 0 |  | 185 000,00 | 185 000,00 |
 | répartition dép. accidentelles |  | 0 | 0 |  |  |  |
-| + annulations |  | 0 | -130 493,08 |  | - 130 493,08 | - 130 493,08 |
+| annulations |  | 0 | -130 493,08 |  | - 130 493,08 | - 130 493,08 |
 | Fonds de concours et attributions de produits | 360,59 |  | 366 363,01 |  | 366 723,60 | 366 723,60 |
 | Total des crédits disponibles | 2 059 261,68 | 15 515 019,16 | 720 53,54 | 0 | 18 294 812,38 | 18 294 812,38 |
 | Crédits consommés | 1 963 039,65 | 15 514 959,66 | 611 331,5311 | 0 | 18 089 330,84 | 18 089 330,84 |
@@ -1019,18 +1019,18 @@ Tableau n° 6 : Présentation des dépenses d’intervention du programme 135
 | Dépenses discrétionnaires | 522,41 |
 | Gens du voyage (aires d'accueil) | 3,07 |
 | FNAP | 84,17 |
-| + aides à la pierre consommées | 390,32 |
-| + financement SNE numéro unique | 1,45 |
-| + aménagement (action 7) | 37,1 |
+| aides à la pierre consommées | 390,32 |
+| financement SNE numéro unique | 1,45 |
+| aménagement (action 7) | 37,1 |
 | études et observatoires du logement | 4,35 |
 | Autres dépenses action 5 soutien | 1,95 |
-| + dépenses de guichet | 17,46 |
-| + maires bâtisseurs | 17,46 |
-| + financement du FART | 0 |
+| dépenses de guichet | 17,46 |
+| maires bâtisseurs | 17,46 |
+| financement du FART | 0 |
 | dépenses règlementées | 2,76 |
-| + lutte contre le plomb | 1,24 |
-| + travaux d'office - lutte contre l'insalubrité - | 1,52 |
-| + total des dépenses de titre 6 | 542,63 |
+| lutte contre le plomb | 1,24 |
+| travaux d'office - lutte contre l'insalubrité - total des dépenses de titre 6 | 1,52 |
+| + | 542,63 |
 <!-- /tableau -->
 
 Source : Cour des comptes, retraitement à partir des données Chorus.

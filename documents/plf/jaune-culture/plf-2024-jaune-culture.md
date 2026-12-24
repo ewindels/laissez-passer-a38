@@ -4433,13 +4433,13 @@ Chapitre 2. Les dépenses fiscales
 | 320131 |  |  | Réduction d'impôt des entreprises pour souscription au capital des sociétés de presse | ε |  | ε |  | ε |  |
 | › 730233 |  |  | Taux de 10 % applicable aux abonnements souscrits pour recevoir des services de télévision | 175 |  | 160 |  | 175 |  |
 | › 730305 |  |  | Taux de 2,10 % applicable aux publications de presse | 70 |  | 60 |  | 60 |  |
-| + | 334 - Livre et industries culturelles |  |  | 470 |  | 540 |  | 595 |  |
-| + | 320128 |  | Crédit d'impôt phonographique |  | 20 |  | 27 |  | 27 |
+| › | 334 - Livre et industries culturelles |  |  | 470 |  | 540 |  | 595 |  |
+| › | 320128 |  | Crédit d'impôt phonographique |  | 20 |  | 27 |  | 27 |
 | › 320144 |  | Crédit d'impôt pour dépenses de création audiovisuelle et cinématographique, redevances versées aux organismes de gestion collective et rémunérations versées directement aux auteurs |  | 5 |  | 5 |  | - |  |
 | › 320148 |  |  | Crédit d'impôt pour dépenses d'édition d'œuvres musicales | - |  | 1 |  | 6 |  |
-| + | CENTRE NATIONAL DU CINEMA ET DE L'IMAGE ANIMEE |  |  | 445 |  | 507 |  | 562 |  |
-| + | 110244 |  | SOFICA (réduction personnes physiques) |  | 34 |  | 35 |  | 35 |
-| + | 320121 |  | Crédit d'impôt cinéma |  | 139 |  | 109 |  | 132 |
+| › | CENTRE NATIONAL DU CINEMA ET DE L'IMAGE ANIMEE |  |  | 445 |  | 507 |  | 562 |  |
+| › | 110244 |  | SOFICA (réduction personnes physiques) |  | 34 |  | 35 |  | 35 |
+| › | 320121 |  | Crédit d'impôt cinéma |  | 139 |  | 109 |  | 132 |
 |  | 320129 |  | Crédit d'impôt audiovisuel |  | 164 |  | 170 |  | 190 |
 |  | 320140 | Crédit d'impôt international |  |  | 108 |  | 193 |  | 205 |
 |  | 320135 | Crédit d'impôt jeux vidéos (1) |  |  |  |  |  |  |  |

@@ -2218,8 +2218,8 @@ Avertissement Le présent tableau retrace les concours de l’État aux collecti
 | En millions d'euros ; en autorisations d'engagement (AE) › Prélèvement sur les recettes de l'État au titre de la dotation globale de | LFI 2016 | Crédits ouverts 2016 | Exécution 2016 | Éléments d’explication sur le taux d’exécution des concours › Sur-exécution de 83 M€ recouvre : - 46 M€ liés aux DGF insuffisantes pour supporter la baisse de DGF et d’autres minorations, prélevées par ailleurs sur la fiscalité |
 | --- | --- | --- | --- | --- |
 | fonctionnement | 33 222 | 33 222 | 33 305 | directe locale - 37 M€ liés aux régularisations de DGF, principalement de la DGF des EPCI, versées sur un autre compte comptable, hors norme de dépense |
-| Prélèvement sur les recettes de l'État au titre de la dotation spéciale |  |  | 13 | Diminution du nombre d’instituteurs en activité a été plus rapide que prévue |
-| + pour le logement des instituteurs | 17 | 17 |  |  |
+| Prélèvement sur les recettes de l'État au titre de la dotation spéciale pour le logement des instituteurs |  |  | 13 | Diminution du nombre d’instituteurs en activité a été plus rapide que prévue |
+| + | 17 | 17 |  |  |
 | Dotation de compensation des pertes de base de la taxe |  |  |  | Sur-exécution du fait de l’augmentation des |
 | professionnelle et de redevance des mines des communes et de leurs groupements | 74 | 74 | 62 | fermetures de sociétés et par des évolutions géographiques ou fiscales des structures d’entreprises |
 | Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) | 6 047 | 6 047 | 5 216 | Sous-exécution du fait de la baisse de l’investissement local en 2014 et 2015 |
@@ -2227,8 +2227,8 @@ Avertissement Le présent tableau retrace les concours de l’État aux collecti
 | Dotation pour transferts de compensations d'exonérations de fiscalité directe locale | 629 | 629 | 629 |  |
 | Prélèvement sur les recettes de l'État au titre de la Dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) | 163 | 163 | 163 |  |
 | Dotation élu local | 65 | 65 | 65 |  |
-| Prélèvement sur les recettes de l'État au profit de la collectivité |  |  | 44 | Montant exécuté est fonction de la TICPE collectée en Corse |
-| + territoriale de Corse et des départements de Corse | 41 | 41 |  |  |
+| Prélèvement sur les recettes de l'État au profit de la collectivité territoriale de Corse et des départements de Corse |  |  | 44 | Montant exécuté est fonction de la TICPE collectée en Corse |
+| + | 41 | 41 |  |  |
 | Fonds de mobilisation départementale pour l'insertion | 500 | 500 | 500 |  |
 | Dotation départementale d'équipement des collèges | 326 | 326 | 326 |  |
 | Dotation régionale d'équipement scolaire | 661 | 661 | 661 |  |

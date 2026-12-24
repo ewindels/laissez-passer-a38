@@ -1117,12 +1117,12 @@ Pour la compétence 3 « compétences sociales et civiques », on se reposera à
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 82,9 (± 3.2) | 86 (± 4,2) | 86 | 86 | 87 | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 82,3 (± 4.2) | 83,5 (± 5,2) | 85 | 85 | 86 | 87 |
-| + compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 84,7 (± 3.3) | 77,6 (± 4,6) | 86 | 86 | 87 | 88 |
-| + compétence 4 : "brevet informatique et internet école" | % | 83,9 (± 8,0) | 90,5 (± 5,3) | 88 | 89 | 89 | 90 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 82,3 (± 4.2) | 83,5 (± 5,2) | 85 | 85 | 86 | 87 |
+| compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 84,7 (± 3.3) | 77,6 (± 4,6) | 86 | 86 | 87 | 88 |
+| compétence 4 : "brevet informatique et internet école" | % | 83,9 (± 8,0) | 90,5 (± 5,3) | 88 | 89 | 89 | 90 |
 | compétence 5 : "culture humaniste" | % | 75,4 (± 4.7) | 81,8 (± 5,8) | 80 | 81 | 81 | 82 |
-| + compétence 6 : "compétences sociales et civiques" | % | 90,5 (± 3.2) | 91,6 (± 5,3) | 93 | 93 | 94 | 95 |
-| + compétence 7 : "autonomie et initiative" | % | 88,5 (± 3.4) | 89,6 (± 3,9) | 90 | 90 | 91 | 92 |
+| compétence 6 : "compétences sociales et civiques" | % | 90,5 (± 3.2) | 91,6 (± 5,3) | 93 | 93 | 94 | 95 |
+| compétence 7 : "autonomie et initiative" | % | 88,5 (± 3.4) | 89,6 (± 3,9) | 90 | 90 | 91 | 92 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -8390,12 +8390,12 @@ Mode de calcul : Les évaluations des élèves de CE1, passées en mai, permette
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 82,9 (± 3,2) | 86 (± 4,2) | 86 | 86 | 87 | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 82,3 (± 4,2) | 83,5 (± 5,2) | 85 | 85 | 86 | 87 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 84,7 (± 3,3) | 77,6 (± 4,6) | 86 | 86 | 87 | 88 |
-| + compétence 4 : "Brevet informatique et internet école" | % | 83,9 (± 8,0) | 90,5 (± 5,3) | 88 | 89 | 89 | 90 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 82,3 (± 4,2) | 83,5 (± 5,2) | 85 | 85 | 86 | 87 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 84,7 (± 3,3) | 77,6 (± 4,6) | 86 | 86 | 87 | 88 |
+| compétence 4 : "Brevet informatique et internet école" | % | 83,9 (± 8,0) | 90,5 (± 5,3) | 88 | 89 | 89 | 90 |
 | compétence 5 : "culture humaniste" | % | 75,4 (± 4,7) | 81,8 (± 5,8) | 80 | 81 | 81 | 82 |
-| + compétence 6 : "compétences sociales et civiques" | % | 90,5 (± 3,2) | 91,6 (± 5,3) | 93 | 93 | 94 | 95 |
-| + compétence 7 : "autonomie et initiative" | % | 88,5 (± 3,4) | 89,6 (± 3,9) | 90 | 90 | 91 | 92 |
+| compétence 6 : "compétences sociales et civiques" | % | 90,5 (± 3,2) | 91,6 (± 5,3) | 93 | 93 | 94 | 95 |
+| compétence 7 : "autonomie et initiative" | % | 88,5 (± 3,4) | 89,6 (± 3,9) | 90 | 90 | 91 | 92 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -8500,12 +8500,12 @@ Parmi les 13 retenus, les indicateurs 2.1, 2.4, 2.8, 2.2 et 2.6 mettent en évid
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 84,5 (± 2,6) | 86,7 (± 3,3) | 86 | 86 | 87 | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 97 | 96,5 | 98 | 98 | 98,5 | 99 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 78,5 (± 3,2) | 78,9 (± 3,8) | 82 | 82 | 82,5 | 83 |
-| + compétence 4 : "Brevet informatique et internet collège" | % | 99,1 | 99 | 99,3 | 99,3 | 99,4 | 99,5 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 97 | 96,5 | 98 | 98 | 98,5 | 99 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 78,5 (± 3,2) | 78,9 (± 3,8) | 82 | 82 | 82,5 | 83 |
+| compétence 4 : "Brevet informatique et internet collège" | % | 99,1 | 99 | 99,3 | 99,3 | 99,4 | 99,5 |
 | compétence 5 : "culture humaniste" | % | 75,1 (± 3,7) | 77 (± 4,5) | 77 | 77 | 78 | 79 |
-| + compétence 6 : "compétences sociales et civiques" | % | 87,4 (± 2,3) | 88,2 (± 3) | 89 | 89 | 90 | 91 |
-| + compétence 7 : "autonomie et initiative" du socle commun | % | 82,9 (± 2,8) | 84,9 (± 3,4) | 85 | 85 | 86 | 87 |
+| compétence 6 : "compétences sociales et civiques" | % | 87,4 (± 2,3) | 88,2 (± 3) | 89 | 89 | 90 | 91 |
+| compétence 7 : "autonomie et initiative" du socle commun | % | 82,9 (± 2,8) | 84,9 (± 3,4) | 85 | 85 | 86 | 87 |
 <!-- /tableau -->
 
 Précisions méthodologiques

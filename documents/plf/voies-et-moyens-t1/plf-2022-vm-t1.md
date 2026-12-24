@@ -273,22 +273,22 @@ En 2022, ces mesures concernent notamment :
 | 3 Impôt brut sur les sociétés |  | 62 985 |  |  |  |  |  |  |
 | + | 65 621 |  | 65 592 | -804 | 1 034 | -37 |  | 65 784 |
 | + |  | 57 207 |  |  |  |  |  |  |
-| 3bis Contribution sociale nette sur les bénéfices des |  | 1 360 |  |  |  |  |  |  |
+| 3bis Contribution sociale nette sur les bénéfices des sociétés |  | 1 360 |  |  |  |  |  |  |
 | + | 1 369 |  | 1 184 | 201 |  |  |  | 1 385 |
-| + sociétés |  | 1 356 |  |  |  |  |  |  |
+| + |  | 1 356 |  |  |  |  |  |  |
 | 3ter Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés |  | 60 142 | 371 | -71 |  |  |  | 300 |
 | 4 Autres impôts directs et taxes assimilées |  | 24 887 |  |  |  |  |  |  |
 | + | 18 475 |  | 27 535 | -698 | -2 952 |  | 50 | 23 934 |
 | + |  | 24 527 |  |  |  |  |  |  |
-| 5 Taxe intérieure de consommation sur les produits |  | 19 194 |  |  |  |  |  |  |
+| 5 Taxe intérieure de consommation sur les produits énergétiques |  | 19 194 |  |  |  |  |  |  |
 | + | 9 054 |  | 19 385 | 407 | 332 |  | 234 | 20 357 |
-| + énergétiques |  | 19 101 |  |  |  |  |  |  |
+| + |  | 19 101 |  |  |  |  |  |  |
 | 6 Taxe sur la valeur ajoutée |  | 145 493 |  |  |  |  |  |  |
 | + | 176 570 |  | 155 748 | 8 056 | -211 |  | 192 | 163 785 |
 | + |  | 149 464 |  |  |  |  |  |  |
-| 7 Enregistrement, timbre, autres contributions et taxes |  | 37 445 |  |  |  |  |  |  |
+| 7 Enregistrement, timbre, autres contributions et taxes indirectes |  | 37 445 |  |  |  |  |  |  |
 | + | 35 203 |  | 40 037 | 1 663 | 23 |  | 59 | 41 782 |
-| + indirectes |  | 38 369 |  |  |  |  |  |  |
+| + |  | 38 369 |  |  |  |  |  |  |
 | B Remboursements et dégrèvements |  | 129 334 |  |  |  |  |  |  |
 | + | 151 021 |  | 130 649 | -1 918 | 805 | 1 072 |  | 130 608 |
 | + |  | 129 339 |  |  |  |  |  |  |
@@ -314,19 +314,19 @@ En 2022, ces mesures concernent notamment :
 | E Prélèvements sur les recettes de l'État |  | 70 600 |  |  |  |  |  |  |
 | + | 65 703 |  | 70 141 | -528 | 3 | -4 |  | 69 612 |
 | + |  | 69 869 |  |  |  |  |  |  |
-| › 1 Prélèvements sur les recettes de l'État au profit des |  | 43 400 |  |  |  |  |  |  |
+| › 1 Prélèvements sur les recettes de l'État au profit des collectivités territoriales |  | 43 400 |  |  |  |  |  |  |
 | + | 42 012 |  | 43 656 | -447 | 3 |  |  | 43 212 |
-| + collectivités territoriales |  | 43 448 |  |  |  |  |  |  |
-| › 2 Prélèvement sur les recettes de l'État au profit de l'Union |  | 27 200 |  |  |  |  |  |  |
+| + |  | 43 448 |  |  |  |  |  |  |
+| › 2 Prélèvement sur les recettes de l'État au profit de l'Union européenne |  | 27 200 |  |  |  |  |  |  |
 | + | 23 691 |  | 26 485 | -81 |  | -4 |  | 26 400 |
-| + européenne |  | 26 421 |  |  |  |  |  |  |
+| + |  | 26 421 |  |  |  |  |  |  |
 | Recettes totales nettes des prélèvements (C+D- |  | 212 579 |  |  |  |  |  |  |
 | + | 204 933 |  | 230 660 | 13 975 | -2 686 | -1 193 | 577 | 241 333 |
 | E) |  | 215 589 |  |  |  |  |  |  |
 | F Fonds de concours et attributions de produits |  | 5 674 |  | 6 281 |  |  |  | 6 281 |
-| Recettes nettes totales du budget général y |  | 218 252 |  |  |  |  |  |  |
+| Recettes nettes totales du budget général y compris fonds de concours (C+D+E+F) |  | 218 252 |  |  |  |  |  |  |
 | + | 204 933 |  | 230 660 | 20 256 | -2 686 | -1 193 | 577 | 247 614 |
-| + compris fonds de concours (C+D+E+F) |  | 221 263 |  |  |  |  |  |  |
+| + |  | 221 263 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 La variation en LFR des remboursements et dégrèvements est présentée et votée au programme.
@@ -623,10 +623,10 @@ L’évolution spontanée de l’impôt est évaluée à + 8,5 % du fait notam
 <!-- tableau id=p024-t215 pages=24 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres impôts directs perçus par voie | 2 904 677 | 2 944 000 | 2 502 000 | -79 809 |  |  | 40 809 | 2 463 000 |
-| + d'émission de rôles * |  | 2 294 500 |  |  |  |  |  |  |
-| › 1201 Autres impôts directs perçus par voie | 2 904 677 | 2 944 000 | 2 502 000 | -79 809 |  |  | 40 809 | 2 463 000 |
-| + d'émission de rôles |  | 2 294 500 |  |  |  |  |  |  |
+| Autres impôts directs perçus par voie d'émission de rôles * | 2 904 677 | 2 944 000 | 2 502 000 | -79 809 |  |  | 40 809 | 2 463 000 |
+| + |  | 2 294 500 |  |  |  |  |  |  |
+| › 1201 Autres impôts directs perçus par voie d'émission de rôles | 2 904 677 | 2 944 000 | 2 502 000 | -79 809 |  |  | 40 809 | 2 463 000 |
+| + |  | 2 294 500 |  |  |  |  |  |  |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
@@ -904,10 +904,10 @@ En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md�
 <!-- tableau id=p033-t215 pages=33 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contribution sociale nette sur les bénéfices | 1 170 997 | 1 148 735 | 950 806 | 262 673 |  |  |  | 1 213 479 |
-| + des sociétés * |  | 1 144 511 |  |  |  |  |  |  |
-| 1302 Contribution sociale sur les bénéfices des | 1 369 009 | 1 360 424 | 1 183 753 | 200 791 |  |  |  | 1 384 544 |
-| + sociétés |  | 1 356 200 |  |  |  |  |  |  |
+| Contribution sociale nette sur les bénéfices des sociétés * | 1 170 997 | 1 148 735 | 950 806 | 262 673 |  |  |  | 1 213 479 |
+| + |  | 1 144 511 |  |  |  |  |  |  |
+| 1302 Contribution sociale sur les bénéfices des sociétés | 1 369 009 | 1 360 424 | 1 183 753 | 200 791 |  |  |  | 1 384 544 |
+| + |  | 1 356 200 |  |  |  |  |  |  |
 | Remboursements et dégrèvements contribution sociale sur les bénéfices des sociétés | 198 012 | 211 689 | 232 947 | -61 882 |  |  |  | 171 066 |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
@@ -941,10 +941,10 @@ La prévision s’établit à 1 385 M€ en 2022, en hausse par rapport à la p
 <!-- tableau id=p034-t215 pages=34 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contribution de la Caisse des dépôts et |  | 60 300 | 371 000 | -71 000 |  |  |  | 300 000 |
-| + consignations représentative de l'impôt sur les sociétés * |  | 142 000 |  |  |  |  |  |  |
-| › 1303 Contribution de la Caisse des dépôts et consignations |  | 60 300 | 371 000 | -71 000 |  |  |  | 300 000 |
-| + représentative de l'impôt sur les sociétés |  | 142 000 |  |  |  |  |  |  |
+| Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés * |  | 60 300 | 371 000 | -71 000 |  |  |  | 300 000 |
+| + |  | 142 000 |  |  |  |  |  |  |
+| › 1303 Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés |  | 60 300 | 371 000 | -71 000 |  |  |  | 300 000 |
+| + |  | 142 000 |  |  |  |  |  |  |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
@@ -1449,10 +1449,10 @@ La prévision s’établit à 885 M€ pour 2022, soit un niveau relativement s
 <!-- tableau id=p046-t215 pages=46 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taxe intérieure de consommation sur | 6 864 226 | 17 075 858 | 17 460 984 | 343 463 | 327 269 |  | 234 000 | 18 365 716 |
-| + les produits énergétiques * |  | 16 982 867 |  |  |  |  |  |  |
-| 1501 Taxe intérieure de consommation sur les | 9 054 478 | 19 194 042 | 19 384 646 | 406 788 | 331 656 |  | 234 000 | 20 357 089 |
-| + produits énergétiques |  | 19 101 051 |  |  |  |  |  |  |
+| Taxe intérieure de consommation sur les produits énergétiques * | 6 864 226 | 17 075 858 | 17 460 984 | 343 463 | 327 269 |  | 234 000 | 18 365 716 |
+| + |  | 16 982 867 |  |  |  |  |  |  |
+| 1501 Taxe intérieure de consommation sur les produits énergétiques | 9 054 478 | 19 194 042 | 19 384 646 | 406 788 | 331 656 |  | 234 000 | 20 357 089 |
+| + |  | 19 101 051 |  |  |  |  |  |  |
 | Remboursement et dégrèvement de taxe intérieure sur les produits énergétiques | 2 190 251 | 2 118 184 | 1 923 662 | 63 324 | 4 387 |  |  | 1 991 374 |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
@@ -2478,7 +2478,7 @@ La prévision s’établit à 979 M€ en 2022, en hausse de +180 M€ par rap
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et |  | 122 442 905 |  |  |  |  |  |  |
 | 200 dégrèvements d'impôts | 128 092 512 |  | 122 878 124 | -1 416 200 | 1 448 017 | 1 072 000 |  | 123 981 941 |
-| + d'État (crédits évaluatifs) |  | 122 244 830 |  |  |  |  |  |  |
+| d'État (crédits évaluatifs) |  | 122 244 830 |  |  |  |  |  |  |
 | Remboursements et 11 restitutions liés à la mécanique de l'impôt | 85 077 508 | 84 893 458 | 85 164 034 | 687 499 |  |  |  | 85 851 533 |
 | 01 Impôts sur les sociétés | 13 400 938 | 16 377 452 | 14 805 574 | -2 327 508 |  |  |  | 12 478 066 |
 | 02 Taxe sur la valeur ajoutée | 59 960 465 | 57 611 770 | 60 515 513 | 2 960 388 |  |  |  | 63 475 901 |
@@ -2508,7 +2508,7 @@ La prévision s’établit à 979 M€ en 2022, en hausse de +180 M€ par rap
 | ›› Prélèvement à la source (PAS) : 09 dégrèvements et restitutions | 261 164 | 259 400 | 200 000 |  |  |  |  | 200 000 |
 | ›› Remboursements et |  | 6 890 786 |  |  |  |  |  |  |
 | › 201 dégrèvements d'impôts | 22 928 799 |  | 7 771 000 | -502 000 | -643 000 |  |  | 6 626 000 |
-| + locaux (crédits évaluatifs) |  | 7 094 000 |  |  |  |  |  |  |
+| › locaux (crédits évaluatifs) |  | 7 094 000 |  |  |  |  |  |  |
 | › Taxe professionnelle et contribution économique territoriale et autres impôts 01 économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 6 117 848 | 3 960 786 | 4 756 000 | -503 000 | -643 000 |  |  | 3 610 000 |
 | › Taxe professionnelle et contribution économique territoriale et autres 01 impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 6 117 848 | 3 960 786 | 4 756 000 | -503 000 | -643 000 |  |  | 3 610 000 |
 | › 02 Taxes foncières | 1 884 012 | 1 668 000 | 1 792 000 |  |  |  |  | 1 792 000 |
@@ -2773,12 +2773,12 @@ Admission en non valeur d'impôts locaux (201-04-01)
 | 3 Produits de la vente de biens et services |  | 1 983 647 |  |  |  |  |  |  |
 | + | 1 710 508 |  | 2 708 688 | -9 385 |  |  |  | 2 699 303 |
 | + |  | 2 130 688 |  |  |  |  |  |  |
-| 4 Remboursements et intérêts des prêts, |  | 862 410 |  |  |  |  |  |  |
+| 4 Remboursements et intérêts des prêts, avances et autres immobilisations financières |  | 862 410 |  |  |  |  |  |  |
 | + | 361 970 |  | 938 529 | -525 517 |  |  |  | 413 012 |
-| + avances et autres immobilisations financières |  | 847 429 |  |  |  |  |  |  |
-| 5 Amendes, sanctions, pénalités et frais de |  | 1 729 818 |  |  |  |  |  |  |
+| + |  | 847 429 |  |  |  |  |  |  |
+| 5 Amendes, sanctions, pénalités et frais de poursuites |  | 1 729 818 |  |  |  |  |  |  |
 | + | 5 030 494 |  | 2 813 204 | -561 450 |  |  |  | 2 251 755 |
-| + poursuites |  | 2 265 888 |  |  |  |  |  |  |
+| + |  | 2 265 888 |  |  |  |  |  |  |
 | 6 Divers |  | 14 474 129 |  |  |  |  |  |  |
 | + | 1 682 675 |  | 10 336 187 | -1 004 134 |  |  |  | 9 332 052 |
 | + |  | 15 941 961 |  |  |  |  |  |  |
@@ -3367,20 +3367,20 @@ Le PLF pour 2022 prévoit un montant à 962 M€. Cette prévision tient compte
 <!-- tableau id=p098-t215 pages=98 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Remboursements et intérêts des prêts, avances | 361 970 | 862 410 | 938 529 | -525 517 |  |  |  | 413 012 |
-| + et autres immobilisations financières * |  | 847 429 |  |  |  |  |  |  |
+| Remboursements et intérêts des prêts, avances et autres immobilisations financières * | 361 970 | 862 410 | 938 529 | -525 517 |  |  |  | 413 012 |
+| + |  | 847 429 |  |  |  |  |  |  |
 | › 2401 Intérêts des prêts à des banques et à des États | 83 473 | 523 086 | 462 000 | -410 400 |  |  |  | 51 600 |
-| + étrangers |  | 492 900 |  |  |  |  |  |  |
+| › étrangers |  | 492 900 |  |  |  |  |  |  |
 | › 2402 Intérêts des prêts du fonds de développement économique et social | 24 820 | 2 884 | 2 884 | 1 067 |  |  |  | 3 951 |
-| › 2403 Intérêts des avances à divers services de l'État ou | 9 896 | 17 288 | 19 000 | 1 691 |  |  |  | 20 691 |
-| + organismes gérant des services publics |  | 19 000 |  |  |  |  |  |  |
+| › 2403 Intérêts des avances à divers services de l'État ou organismes gérant des services publics | 9 896 | 17 288 | 19 000 | 1 691 |  |  |  | 20 691 |
+| + |  | 19 000 |  |  |  |  |  |  |
 | › 2409 Intérêts des autres prêts et avances | 83 652 | 31 500 | 153 000 | -127 000 |  |  |  | 26 000 |
-| › 2411 Avances remboursables sous conditions consenties | 111 312 | 92 000 | 108 693 | -693 |  |  |  | 108 000 |
-| + à l'aviation civile |  | 108 693 |  |  |  |  |  |  |
+| › 2411 Avances remboursables sous conditions consenties à l'aviation civile | 111 312 | 92 000 | 108 693 | -693 |  |  |  | 108 000 |
+| + |  | 108 693 |  |  |  |  |  |  |
 | › 2412 Autres avances remboursables sous conditions |  | 137 | 137 |  |  |  |  | 137 |
 | › 2413 Reversement au titre des créances garanties par l'État | 6 433 | 13 315 | 13 315 | -1 182 |  |  |  | 12 132 |
-| › 2499 Autres remboursements d'avances, de prêts et | 42 384 | 182 200 | 179 500 | 11 000 |  |  |  | 190 500 |
-| + d'autres créances immobilisées |  | 179 000 |  |  |  |  |  |  |
+| › 2499 Autres remboursements d'avances, de prêts et d'autres créances immobilisées | 42 384 | 182 200 | 179 500 | 11 000 |  |  |  | 190 500 |
+| + |  | 179 000 |  |  |  |  |  |  |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
@@ -3608,17 +3608,17 @@ Le PLF pour 2022 prévoit un montant de 191 M€ en raison des retours financie
 <!-- tableau id=p104-t201 pages=104 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Amendes, sanctions, pénalités et frais de | 5 030 494 | 1 729 818 | 2 813 204 | -561 450 |  |  |  | 2 251 755 |
-| + poursuites * |  | 2 265 888 |  |  |  |  |  |  |
-| › 2501 Produits des amendes de la police de la | 387 696 | 651 524 | 522 000 | 91 523 |  |  |  | 613 523 |
-| + circulation et du stationnement routiers |  | 522 000 |  |  |  |  |  |  |
-| › 2502 Produits des amendes prononcées par les | 1 789 496 | 400 000 | 1 408 334 | -508 334 |  |  |  | 900 000 |
-| + autorités de la concurrence |  | 846 750 |  |  |  |  |  |  |
-| › 2503 Produits des amendes prononcées par les | 73 376 | 89 756 | 190 733 | -140 733 |  |  |  | 50 000 |
-| + autres autorités administratives indépendantes |  | 175 000 |  |  |  |  |  |  |
+| Amendes, sanctions, pénalités et frais de poursuites * | 5 030 494 | 1 729 818 | 2 813 204 | -561 450 |  |  |  | 2 251 755 |
+| + |  | 2 265 888 |  |  |  |  |  |  |
+| › 2501 Produits des amendes de la police de la circulation et du stationnement routiers | 387 696 | 651 524 | 522 000 | 91 523 |  |  |  | 613 523 |
+| + |  | 522 000 |  |  |  |  |  |  |
+| › 2502 Produits des amendes prononcées par les autorités de la concurrence | 1 789 496 | 400 000 | 1 408 334 | -508 334 |  |  |  | 900 000 |
+| + |  | 846 750 |  |  |  |  |  |  |
+| › 2503 Produits des amendes prononcées par les autres autorités administratives indépendantes | 73 376 | 89 756 | 190 733 | -140 733 |  |  |  | 50 000 |
+| + |  | 175 000 |  |  |  |  |  |  |
 | › 2504 Recouvrements poursuivis à l'initiative de l'agence judiciaire de l'État | 12 739 | 14 853 | 14 853 | -1 825 |  |  |  | 13 028 |
-| › 2505 Produit des autres amendes et condamnations | 2 745 616 | 548 000 | 651 600 |  |  |  |  | 651 600 |
-| + pécuniaires |  | 681 600 |  |  |  |  |  |  |
+| › 2505 Produit des autres amendes et condamnations pécuniaires | 2 745 616 | 548 000 | 651 600 |  |  |  |  | 651 600 |
+| + |  | 681 600 |  |  |  |  |  |  |
 | › 2510 Frais de poursuite | 11 456 | 12 078 | 12 078 | -1 048 |  |  |  | 11 030 |
 | › 2511 Frais de justice et d'instance | 7 930 | 10 032 | 10 032 | 87 |  |  |  | 10 119 |
 | › 2512 Intérêts moratoires | -8 | 4 | 4 | 53 |  |  |  | 57 |
@@ -4515,13 +4515,13 @@ Le PLF pour 2022 prévoit un montant de 395 M€, moyenne observée ces derniè
 <!-- tableau id=p126-t215 pages=126-127 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prélèvements sur les recettes de l'État au | 42 011 790 | 43 400 026 | 43 656 131 | -447 456 | 2 975 |  |  | 43 211 650 |
-| + profit des collectivités territoriales * |  | 43 447 826 |  |  |  |  |  |  |
+| Prélèvements sur les recettes de l'État au profit des collectivités territoriales * | 42 011 790 | 43 400 026 | 43 656 131 | -447 456 | 2 975 |  |  | 43 211 650 |
+| + |  | 43 447 826 |  |  |  |  |  |  |
 | › 3101 Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement | 26 843 301 | 26 758 368 | 26 758 368 | -2 000 | 29 659 |  |  | 26 786 027 |
 | › 3103 Prélèvement sur les recettes de l'État au titre de la dotation spéciale pour le logement des instituteurs | 6 839 | 6 694 | 6 694 | -956 |  |  |  | 5 738 |
 | › 3104 Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements | 26 505 | 50 000 | 50 000 |  |  |  |  | 50 000 |
-| › 3106 Prélèvement sur les recettes de l'État au profit | 6 405 993 | 6 546 000 | 6 546 000 | -46 000 |  |  |  | 6 500 000 |
-| + du Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) |  | 6 568 000 |  |  |  |  |  |  |
+| › 3106 Prélèvement sur les recettes de l'État au profit du Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) | 6 405 993 | 6 546 000 | 6 546 000 | -46 000 |  |  |  | 6 500 000 |
+| + |  | 6 568 000 |  |  |  |  |  |  |
 | › 3107 Prélèvement sur les recettes de l'État au titre de la compensation d'exonérations relatives à la fiscalité locale | 2 496 948 | 539 633 | 563 120 | 17 513 |  |  |  | 580 633 |
 | › 3108 Dotation élu local | 100 668 | 101 006 | 101 006 |  |  |  |  | 101 006 |
 | › 3109 Prélèvement sur les recettes de l'État au profit de la collectivité de Corse | 51 697 | 62 897 | 54 914 | 2 557 |  |  |  | 57 471 |
@@ -4541,10 +4541,10 @@ Le PLF pour 2022 prévoit un montant de 395 M€, moyenne observée ces derniè
 | › 3137 Prélèvement sur les recettes de l'État au profit des régions au titre de la neutralisation financière de la réforme de l'apprentissage | 122 559 | 122 559 | 122 559 |  |  |  |  | 122 559 |
 | › 3138 Prélèvement sur les recettes de l'État au profit de la Polynésie française | 90 552 | 90 552 | 90 552 |  |  |  |  | 90 552 |
 | › 3141 Soutien exceptionnel de l’État au profit des collectivités du bloc communal confrontées à des pertes de recettes fiscales et domaniales du fait de la crise sanitaire | 549 369 | 510 000 | 573 000 | -473 000 |  |  |  | 100 000 |
-| › 3142 Soutien exceptionnel de l’État au profit des | 40 125 |  |  |  |  |  |  |  |
-| + régions d’outre-mer confrontées à des pertes de recettes d’octroi de mer et de taxe spéciale de consommation du fait de la crise sanitaire |  | 20 000 |  |  |  |  |  |  |
-| › 3143 Soutien exceptionnel de l'État au profit de la |  |  | 4 400 | -4 400 |  |  |  |  |
-| + collectivité territoriale de Corse confrontée à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  | 4 400 |  |  |  |  |  |  |
+| › 3142 Soutien exceptionnel de l’État au profit des régions d’outre-mer confrontées à des pertes de recettes d’octroi de mer et de taxe spéciale de consommation du fait de la crise sanitaire | 40 125 |  |  |  |  |  |  |  |
+| + |  | 20 000 |  |  |  |  |  |  |
+| › 3143 Soutien exceptionnel de l'État au profit de la collectivité territoriale de Corse confrontée à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  |  | 4 400 | -4 400 |  |  |  |  |
+| + |  | 4 400 |  |  |  |  |  |  |
 | › 3144 Soutien exceptionnel de l'État au profit de St- | 1 369 |  |  |  |  |  |  |  |
 | › Pierre-et-Miquelon, Saint-Martin, Saint-Barthélémy et |  | 1 400 |  |  |  |  |  |  |
 | › Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  |  |  |  |  |  |  |  |
@@ -4936,10 +4936,10 @@ Ce PSR, évalué à 10 M€ en 2021, n’est pas reconduit en 2022.
 <!-- tableau id=p140-t215 pages=140 unite="(en milliers d'euros)" -->
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prélèvement sur les recettes de l'État au | 23 691 255 | 27 200 000 | 26 485 000 | -80 667 |  | -4 333 |  | 26 400 000 |
-| + profit de l'Union européenne * |  | 26 421 000 |  |  |  |  |  |  |
-| › 3201 Prélèvement sur les recettes de l'État au | 23 691 255 | 27 200 000 | 26 485 000 | -80 667 |  | -4 333 |  | 26 400 000 |
-| + profit du budget de l'Union européenne |  | 26 421 000 |  |  |  |  |  |  |
+| Prélèvement sur les recettes de l'État au profit de l'Union européenne * | 23 691 255 | 27 200 000 | 26 485 000 | -80 667 |  | -4 333 |  | 26 400 000 |
+| + |  | 26 421 000 |  |  |  |  |  |  |
+| › 3201 Prélèvement sur les recettes de l'État au profit du budget de l'Union européenne | 23 691 255 | 27 200 000 | 26 485 000 | -80 667 |  | -4 333 |  | 26 400 000 |
+| + |  | 26 421 000 |  |  |  |  |  |  |
 
 * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->

@@ -3061,11 +3061,11 @@ Dénominateur : bacheliers professionnels de l’académie de scolarisation ses
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | 27 | 24,7 | 29 | 24,9 | 30 |
-| + b) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 15 | 14,1 | Sans objet | 14,8 | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 39 | 35,7 | 43 | 35,7 | 43 |
-| + d) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 30 | 27,7 | Sans objet | 27,9 | Sans objet |
+| b) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 15 | 14,1 | Sans objet | 14,8 | Sans objet |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 39 | 35,7 | 43 | 35,7 | 43 |
+| d) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 30 | 27,7 | Sans objet | 27,9 | Sans objet |
 | e) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 56 | 52,9 | 58,5 | 52,8 | 60 |
-| + f) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 49 | 47,2 | Sans objet | 46,6 | Sans objet |
+| f) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 49 | 47,2 | Sans objet | 46,6 | Sans objet |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -7650,11 +7650,11 @@ Dénominateur : bacheliers professionnels de l’académie de scolarisation ses
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Cible | 2022 Réalisation | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | 27 | 24,7 | 29 | 24,9 | 30 |
-| + b) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 15 | 14,1 | Sans objet | 14,8 | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 39 | 35,7 | 43 | 35,7 | 43 |
-| + d) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 30 | 27,7 | Sans objet | 27,9 | Sans objet |
+| b) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 15 | 14,1 | Sans objet | 14,8 | Sans objet |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 39 | 35,7 | 43 | 35,7 | 43 |
+| d) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 30 | 27,7 | Sans objet | 27,9 | Sans objet |
 | e) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 56 | 52,6 | 58,5 | 52,8 | 60 |
-| + f) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 49 | 47,2 | Sans objet | 46,6 | Sans objet |
+| f) Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 49 | 47,2 | Sans objet | 46,6 | Sans objet |
 <!-- /tableau -->
 
 Commentaires techniques

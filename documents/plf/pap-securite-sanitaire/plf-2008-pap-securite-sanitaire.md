@@ -2676,11 +2676,11 @@ Pour assurer la sécurité des aliments, l’Union Européenne a exigé des Etat
 | Recherche de résidus de substances indésirables dans les aliments pour animaux | 577 500 | 577 500 |
 | Recherche de résidus de substances interdites ou médicamenteuses chez l’animal et dans ses produits : |  |  |
 | › animaux de boucherie | 6 300 000 | 6 300 000 |
-| + volailles | 1 150 000 | 1 150 000 |
-| + autres espèces (lapins, gibiers, poissons d’élevage) | 280 000 | 280 000 |
-| + autres produits animaux (lait, œufs, miel) | 485 000 | 485 000 |
+| › volailles | 1 150 000 | 1 150 000 |
+| › autres espèces (lapins, gibiers, poissons d’élevage) | 280 000 | 280 000 |
+| › autres produits animaux (lait, œufs, miel) | 485 000 | 485 000 |
 | › plan antibiorésistance | 70 000 | 70 000 |
-| + autres frais (prélèvements, envoi) | 414 250 | 414 250 |
+| › autres frais (prélèvements, envoi) | 414 250 | 414 250 |
 <!-- /tableau -->
 
 ## DÉPENSES D’INVESTISSEMENT

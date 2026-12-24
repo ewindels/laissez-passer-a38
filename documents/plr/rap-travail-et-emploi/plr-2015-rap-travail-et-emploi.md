@@ -2508,13 +2508,13 @@ Cette subvention a permis d’assurer la gestion de dispositifs représentant un
 |  | LFI 2015 AE | LFI 2015 CP | Exécution 2015 AE | Exécution 2015 CP |
 | --- | --- | --- | --- | --- |
 | 102 | 4 022,00 | 3 732,45 | 5 005,55 | 4 402,04 |
-| + action 2 | 4 022,00 | 3 732,45 | 5 005,55 | 4 402,04 |
-| + sous-action 1 | 3 360,64 | 3 067,40 | 3 816,48 | 3 212,75 |
+| action 2 | 4 022,00 | 3 732,45 | 5 005,55 | 4 402,04 |
+| sous-action 1 | 3 360,64 | 3 067,40 | 3 816,48 | 3 212,75 |
 | › Contrats d'accès à l'emploi DOM | 12,73 | 12,73 | 0,00 | 0,00 |
 | › CUI marchand | 332,01 | 206,92 | 336,84 | 178,67 |
 | › CUI non marchand | 1 634,27 | 1 577,73 | 1 974,28 | 1 714,45 |
 | › Emplois d'avenir | 1 381,64 | 1 270,03 | 1 505,37 | 1 319,63 |
-| + sous-action 2 | 661,36 | 665,05 | 1 189,07 | 1 189,29 |
+| › sous-action 2 | 661,36 | 665,05 | 1 189,07 | 1 189,29 |
 | › Aides au poste des entreprises adaptées | 310,52 | 310,52 | 294,40 | 294,40 |
 | › Allocation CIVIS | 40,00 | 40,00 | 37,38 | 37,38 |
 | › Associations intermédiaires | 26,40 | 26,40 | 27,40 | 27,40 |
@@ -2523,16 +2523,16 @@ Cette subvention a permis d’assurer la gestion de dispositifs représentant un
 | › Fonds départemental pour l'insertion (FDI) | 20,84 | 20,84 | 22,56 | 22,78 |
 | › Garantie jeunes - volet allocation | 70,38 | 74,07 | 54,18 | 54,18 |
 | 103 | 158,31 | 154,82 | 255,33 | 212,18 |
-| + action 1 | 101,00 | 101,00 | 177,91 | 177,93 |
-| + sous-action 2 | 101,00 | 101,00 | 177,91 | 177,93 |
+| action 1 | 101,00 | 101,00 | 177,91 | 177,93 |
+| sous-action 2 | 101,00 | 101,00 | 177,91 | 177,93 |
 | › Activité partielle | 101,00 | 101,00 | 177,91 | 177,93 |
-| + action 2 | 28,78 | 28,78 | 15,10 | 15,10 |
-| + sous-action 2 | 28,78 | 28,78 | 15,10 | 15,10 |
+| › action 2 | 28,78 | 28,78 | 15,10 | 15,10 |
+| › sous-action 2 | 28,78 | 28,78 | 15,10 | 15,10 |
 | › Aide TPE-Jeunes apprentis | - | - | 1,75 | 1,75 |
 | › Rémunération des stagiaires - publics fragiles | 17,27 | 17,27 | 0,68 | 0,68 |
 | › Rémunérations des stagiaires - actions qualifiantes | 11,52 | 11,52 | 12,67 | 12,67 |
-| + action 3 | 28,53 | 25,04 | 62,32 | 19,14 |
-| + sous-action 2 | 28,53 | 25,04 | 62,32 | 19,14 |
+| › action 3 | 28,53 | 25,04 | 62,32 | 19,14 |
+| › sous-action 2 | 28,53 | 25,04 | 62,32 | 19,14 |
 | › Aide TPE-Embauche 1er salarié | - | - | 0,36 | 0,36 |
 | › Dispositifs PIJ - création d'entreprise outre-mer | 1,43 | 1,43 | 0,02 | 0,04 |
 | › NACRE | 27,11 | 23,61 | 61,94 | 18,74 |

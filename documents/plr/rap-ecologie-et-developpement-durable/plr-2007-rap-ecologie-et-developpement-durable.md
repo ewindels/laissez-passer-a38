@@ -986,17 +986,17 @@ AE
 |  | PREVISION › LFI | REALISATION › Consommation réelle après rectification des erreurs d'imputation |
 | --- | --- | --- |
 | action 1 | 61 048 927 | 53 623 866 |
-| + action 2 | 11 027 453 | 12 327 013 |
-| + action 3 | 49 164 189 | 41 342 465 |
-| + action 4 | 7 627 021 | 8 016 037 |
+| action 2 | 11 027 453 | 12 327 013 |
+| action 3 | 49 164 189 | 41 342 465 |
+| action 4 | 7 627 021 | 8 016 037 |
 | action 5 | 10 877 288 | 10 516 544 |
 | TOTAL | 139 744 878 CP | 125 825 925 |
 |  | PREVISION | REALISATION |
 |  | LFI y compris FDC | Consommation réelle après rectification des erreurs d'imputation |
 | action 1 | 63 048 927 | 54 527 967 |
-| + action 2 | 29 357 453 | 19 365 975 |
-| + action 3 | 70 415 824 | 53 207 639 |
-| + action 4 | 7 279 521 | 6 812 442 |
+| action 2 | 29 357 453 | 19 365 975 |
+| action 3 | 70 415 824 | 53 207 639 |
+| action 4 | 7 279 521 | 6 812 442 |
 | action 5 | 9 343 353 | 10 918 118 |
 | TOTAL | 179 445 078 | 144 832 141 |
 <!-- /tableau -->

@@ -1136,13 +1136,13 @@ Effectifs et activité des services
 | exercice | nombre de bénéficiaires | dépense estimée 2006 |
 | --- | --- | --- |
 | plan 1997 | 0 | 0 |
-| + plan 1998 | 1 | 14 545 |
-| + plan 1999 | 2 | 59 613 |
-| + plan 2000 | 2 | 53 905 |
+| plan 1998 | 1 | 14 545 |
+| plan 1999 | 2 | 59 613 |
+| plan 2000 | 2 | 53 905 |
 | plan 2001 | 0 | 0 |
-| + plan 2002 | 19 | 421 638 |
-| + plan 2003 | 2 | 29 203 |
-| + total | 26 | 578 904 |
+| plan 2002 | 19 | 421 638 |
+| plan 2003 | 2 | 29 203 |
+| total | 26 | 578 904 |
 <!-- /tableau -->
 
 2/ CATS (cessation anticipée de travail)

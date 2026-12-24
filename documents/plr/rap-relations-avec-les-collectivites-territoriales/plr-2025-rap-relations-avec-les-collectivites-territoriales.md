@@ -2521,10 +2521,10 @@ INDICATEUR 2.1 : Volumes financiers consacrés à la péréquation verticale au 
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2025 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Péréquation verticale communale (en % |  |  |  |  |  |  |  | 41,8 |
-| + de la somme de la DGF des communes et des EPCI) | % | so | Progression | 38,7 | 40,1 | 42,1 | 41,8 |  |
-| Péréquation verticale départementale |  |  |  |  | 18,8 |  |  |  |
-| + (en % de la somme de la DGF des départements) | % | so | Progression | 18,7 |  | 18,9 | 18,9 | 18,9 |
+| Péréquation verticale communale (en % de la somme de la DGF des communes et des EPCI) | % |  |  |  |  |  |  | 41,8 |
+| + |  | so | Progression | 38,7 | 40,1 | 42,1 | 41,8 |  |
+| Péréquation verticale départementale (en % de la somme de la DGF des départements) | % |  |  |  | 18,8 |  |  |  |
+| + |  | so | Progression | 18,7 |  | 18,9 | 18,9 | 18,9 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -2572,10 +2572,10 @@ INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation hori
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2025 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Péréquation horizontale communale (en % |  |  |  | 1,68 |  |  |  |  |
-| + de la somme des potentiels financiers agrégés) | % | so | Diminution |  | 1,56 | 1,46 | 1,50 | 1 ,50 |
-| Péréquation horizontale départementale |  |  |  |  | 4,0 |  |  |  |
-| + (en % de la somme des potentiels financiers) % |  | so | Diminution | 4,1 |  | 3,9 | 3,23 | 3,23 |
+| Péréquation horizontale communale (en % de la somme des potentiels financiers agrégés) | % |  |  | 1,68 |  |  |  |  |
+| + |  | so | Diminution |  | 1,56 | 1,46 | 1,50 | 1 ,50 |
+| Péréquation horizontale départementale (en % de la somme des potentiels financiers) % |  |  |  |  | 4,0 |  |  |  |
+| + |  | so | Diminution | 4,1 |  | 3,9 | 3,23 | 3,23 |
 | Péréquation horizontale régionale (en % de la somme des produits post taxe professionnelle des régions) | % | so | Diminution | 1,82 | 1,80 | 1,80 | 1,74 | 1,74 |
 <!-- /tableau -->
 
@@ -2623,12 +2623,12 @@ INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2023 réalisation | 2024 réalisation | 2025 prévision PAP 2025 | 2025 prévision actualisée | 2025 réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Communautés d’agglomération | % | so | Augmentation | 0,396 | 0,396 | 0,400 | 0,399 | 0,399 |
-| Communautés |  |  |  | 0,398 | 0,398 |  | 0,402 |  |
-| + de communes à | % | so | Augmentation |  |  | 0,406 |  | 0,402 |
+| Communautés de communes à | % |  |  | 0,398 | 0,398 |  | 0,402 |  |
+| + |  | so | Augmentation |  |  | 0,406 |  | 0,402 |
 | FPU |  |  |  |  |  |  |  |  |
 | Communautés |  |  |  |  |  |  |  |  |
-| de communes à |  |  |  |  |  | 0,355 |  |  |
-| + fiscalité additionnelle | % | so | Augmentation | 0,359 | 0,349 |  | 0,351 | 0,351 |
+| de communes à fiscalité additionnelle | % |  |  |  |  | 0,355 |  |  |
+| + |  | so | Augmentation | 0,359 | 0,349 |  | 0,351 | 0,351 |
 | Communautés urbaines et métropoles | % | so | Augmentation | 0,458 | 0,453 | 0,458 | 0,452 | 0,452 |
 <!-- /tableau -->
 

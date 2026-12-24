@@ -12736,16 +12736,16 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | (1) Département "Non thématique et SHS" |  |  | 325 900 |  | 325 900 |
 | + |  |  | 313 200 |  | 313 200 |
-| + (2) Département "Biologie-Santé" (BS) |  |  | 65 400 |  | 65 400 |
+| (2) Département "Biologie-Santé" (BS) |  |  | 65 400 |  | 65 400 |
 | + |  |  | 73 600 |  | 73 600 |
 | (3) Département "Ecosystèmes et développement durable" (EDD) |  |  | 45 975 |  | 45 975 |
 | + |  |  | 37 600 |  | 37 600 |
-| + (4) Département "Energie durable et environnement" (EDE) |  |  | 81 000 |  | 81 000 |
+| (4) Département "Energie durable et environnement" (EDE) |  |  | 81 000 |  | 81 000 |
 | + |  |  | 76 600 |  | 76 600 |
 | (5) Département "Science et technologie de l’information et de la communication" (STIC) |  |  | 97 500 |  | 97 500 |
 | + |  |  | 94 274 |  | 94 274 |
-| + (6) Département "Ingénierie, procédés et sécurité" |  |  | 30 000 |  | 30 000 |
-| + (IPS) |  |  | 34 400 |  | 34 400 |
+| (6) Département "Ingénierie, procédés et sécurité" |  |  | 30 000 |  | 30 000 |
+| (IPS) |  |  | 34 400 |  | 34 400 |
 | (7) Département "Partenariats et compétitivité" |  |  | 160 940 |  | 160 940 |
 | + |  |  | 177 200 |  | 177 200 |
 | Total des crédits prévus |  |  | 806 715 |  | 806 715 |
@@ -13256,27 +13256,27 @@ DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 | --- | --- | --- | --- | --- | --- |
 | (01) Energie | 347 067 | 215 917 |  | 134 425 | 697 409 |
 | + | 339 159 | 161 454 |  | 151 387 | 652 000 |
-| + (02) Technologies pour l’information et la santé | 216 112 | 148 944 |  | 64 751 | 429 807 |
+| (02) Technologies pour l’information et la santé | 216 112 | 148 944 |  | 64 751 | 429 807 |
 | + | 217 832 | 139 646 |  | 84 222 | 441 700 |
 | (03) programme NRBC et lutte contre le terrorisme | 5 295 | 5 172 |  | 593 | 11 060 |
 | + | 4 532 | 5 037 |  | 1 831 | 11 400 |
-| + (04) Très grands équipements d’accueil | 16 757 | 88 534 |  | 5 942 | 111 233 |
+| (04) Très grands équipements d’accueil | 16 757 | 88 534 |  | 5 942 | 111 233 |
 | + | 17 329 | 85 086 |  | 8 585 | 111 000 |
 | (05) Enseignement | 26 411 | 4 670 |  | 767 | 31 848 |
 | + | 26 302 | 3 901 |  | 297 | 30 500 |
-| + (06) Plan de relance: programme "Nanno-Innov" |  |  |  | 37 898 | 37 898 |
+| (06) Plan de relance: programme "Nanno-Innov" |  |  |  | 37 898 | 37 898 |
 | + |  | 7 848 |  | 27 252 | 35 100 |
 | (07) Programme défense exécutés au civil | 10 685 | -11 710 |  | 479 | -546 |
 | + | 11 625 | -13 516 |  | 1 691 | -200 |
-| + (08) Projet ITER |  |  | 61 900 |  | 61 900 |
+| (08) Projet ITER |  |  | 61 900 |  | 61 900 |
 | + |  |  | 45 200 |  | 45 200 |
 | (09) Soutien général : patrimoine | 22 728 | 71 296 |  | 20 824 | 114 848 |
 | + | 21 593 | 86 674 |  | 14 833 | 123 100 |
-| + (10) Soutien général : frais de structure | 251 034 | 114 082 |  | 1 775 | 366 891 |
+| (10) Soutien général : frais de structure | 251 034 | 114 082 |  | 1 775 | 366 891 |
 | + | 251 175 | 105 258 |  | 6 667 | 363 100 |
 | (11) Soutien général : comptes centraux | 19 066 | 72 906 |  | -923 | 91 049 |
 | + | 21 664 | 37 061 |  | -425 | 58 300 |
-| + (12) Démantèlement - Assainissement | 60 345 | 511 389 |  | 61 569 | 633 303 |
+| (12) Démantèlement - Assainissement | 60 345 | 511 389 |  | 61 569 | 633 303 |
 | + | 62 589 | 475 251 |  | 57 060 | 594 900 |
 | Total des crédits prévus | 975 500 | 1 221 200 | 61 900 | 328 100 | 2 586 700 |
 | Total des crédits consommés | 973 800 | 1 093 700 | 45 200 | 353 400 | 2 466 100 |
@@ -18357,19 +18357,19 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | (1) Accès à l’espace : lanceurs | 55 793 | 169 611 | 303 075 | 147 810 | 676 289 |
 | + | 56 854 | 160 895 | 297 004 | 168 676 | 683 429 |
-| + (2) Utilisation de l’espace : grand public | 7 993 | 6 275 | 70 485 | 31 176 | 115 929 |
+| (2) Utilisation de l’espace : grand public | 7 993 | 6 275 | 70 485 | 31 176 | 115 929 |
 | + | 8 727 | 5 070 | 78 050 | 27 762 | 119 609 |
 | (3) Utilisation de l’espace : Terre, environnement, climat | 21 121 | 8 156 | 96 211 | 85 192 | 210 680 |
 | + | 18 920 | 7 048 | 104 072 | 78 670 | 208 710 |
-| + (4) Utilisation de l’espace : sciences spatiales | 67 035 | 28 763 | 190 655 | 89 558 | 376 011 |
+| (4) Utilisation de l’espace : sciences spatiales | 67 035 | 28 763 | 190 655 | 89 558 | 376 011 |
 | + | 70 806 | 26 314 | 178 679 | 72 017 | 347 816 |
 | (5) Utilisation de l’espace : sécurité et défense | 23 216 | 11 901 | 535 | 259 494 | 295 146 |
 | + | 22 301 | 10 060 | 2 665 | 214 947 | 249 973 |
-| + (6) Ressources mutualisées | 15 403 | 72 271 |  | 25 476 | 113 150 |
+| (6) Ressources mutualisées | 15 403 | 72 271 |  | 25 476 | 113 150 |
 | + | 16 369 | 70 629 |  | 32 342 | 119 340 |
 | (7) Directions centrales | 26 734 | 30 306 | 24 039 | 2 376 | 83 455 |
 | + | 29 072 | 33 181 | 24 530 | 1 964 | 88 747 |
-| + (8) TVA rémanente |  | 23 753 |  | 47 767 | 71 520 |
+| (8) TVA rémanente |  | 23 753 |  | 47 767 | 71 520 |
 | + |  | 21 495 |  | 47 719 | 69 214 |
 | Total des crédits prévus | 217 295 | 351 036 | 685 000 | 688 849 | 1 942 180 |
 | Total des crédits consommés | 223 049 | 334 692 | 685 000 | 644 097 | 1 886 838 |
@@ -18907,52 +18907,52 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de | 664 344 743 |  | 1 489 155 |  | 665 833 898 | 665 833 898 |
-| + | l’énergie (nouveau) | 654 162 707 | -10 134 524 | -7 236 857 | -4 411 252 | 632 380 074 |  |
+| 10 | Recherche dans le domaine de l’énergie (nouveau) | 664 344 743 |  | 1 489 155 |  | 665 833 898 | 665 833 898 |
+| + |  | 654 162 707 | -10 134 524 | -7 236 857 | -4 411 252 | 632 380 074 |  |
 |  | 10-01 Commissariat à l’énergie atomique | 491 675 925 |  |  |  | 491 675 925 | 491 675 925 |
-| + | (CEA) (nouveau) | 484 246 085 | -10 134 524 | -7 711 999 | -4 411 252 | 461 988 310 |  |
-|  | 10-02 Institut français du pétrole (IFP) | 172 668 818 |  |  |  | 172 668 818 | 172 668 818 |
-| + | (nouveau) | 169 027 544 |  |  |  | 169 027 544 |  |
-|  | 10-03 Gestion des matières et déchets |  |  | 1 489 155 |  | 1 489 155 | 1 489 155 |
-| + | radioactifs : CNE - reprise des sources (nouveau) | 889 078 |  | 475 142 |  | 1 364 220 |  |
-| › 11 | Recherche dans le domaine des | 251 328 277 |  |  |  | 251 328 277 | 251 328 277 |
-| + | risques (nouveau) | 251 923 516 |  |  |  | 251 923 516 |  |
-|  | 11-01 Institut national de l’environnement | 8 305 803 |  |  |  | 8 305 803 | 8 305 803 |
-| + | industriel et des risques (INERIS) | 8 161 000 |  |  |  | 8 161 000 |  |
+|  | (CEA) (nouveau) | 484 246 085 | -10 134 524 | -7 711 999 | -4 411 252 | 461 988 310 |  |
+|  | 10-02 Institut français du pétrole (IFP) (nouveau) | 172 668 818 |  |  |  | 172 668 818 | 172 668 818 |
+| + |  | 169 027 544 |  |  |  | 169 027 544 |  |
+|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des sources (nouveau) |  |  | 1 489 155 |  | 1 489 155 | 1 489 155 |
+| + |  | 889 078 |  | 475 142 |  | 1 364 220 |  |
+| › 11 | Recherche dans le domaine des risques (nouveau) | 251 328 277 |  |  |  | 251 328 277 | 251 328 277 |
+| + |  | 251 923 516 |  |  |  | 251 923 516 |  |
+|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) | 8 305 803 |  |  |  | 8 305 803 | 8 305 803 |
+| + |  | 8 161 000 |  |  |  | 8 161 000 |  |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 11-02 Institut de radioprotection et de sûreté | 243 022 474 |  |  |  | 243 022 474 | 243 022 474 |
-| + | nucléaire (IRSN) (nouveau) | 243 762 516 |  |  |  | 243 762 516 |  |
-| › 12 | Recherche dans le domaine des | 88 862 866 |  | 23 895 980 |  | 112 758 846 | 112 758 846 |
-| + | transports, de la construction et de l’aménagement (nouveau) | 89 684 893 |  | 22 873 307 |  | 112 558 200 |  |
-|  | 12-01 Laboratoire central des ponts et | 44 883 143 |  |  |  | 44 883 143 | 44 883 143 |
-| + | chaussées (LCPC) (nouveau) | 45 826 659 |  |  |  | 45 826 659 |  |
-|  | 12-02 Institut national de recherche sur les | 43 979 723 |  |  |  | 43 979 723 | 43 979 723 |
-| + | transports et leur sécurité (INRETS) | 43 858 234 |  |  |  | 43 858 234 |  |
+|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) (nouveau) | 243 022 474 |  |  |  | 243 022 474 | 243 022 474 |
+| + |  | 243 762 516 |  |  |  | 243 762 516 |  |
+| › 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement (nouveau) | 88 862 866 |  | 23 895 980 |  | 112 758 846 | 112 758 846 |
+| + |  | 89 684 893 |  | 22 873 307 |  | 112 558 200 |  |
+|  | 12-01 Laboratoire central des ponts et chaussées (LCPC) (nouveau) | 44 883 143 |  |  |  | 44 883 143 | 44 883 143 |
+| + |  | 45 826 659 |  |  |  | 45 826 659 |  |
+|  | 12-02 Institut national de recherche sur les transports et leur sécurité (INRETS) | 43 979 723 |  |  |  | 43 979 723 | 43 979 723 |
+| + |  | 43 858 234 |  |  |  | 43 858 234 |  |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du |  |  | 23 895 980 |  | 23 895 980 | 23 895 980 |
-| + | bâtiment (CSTB) (nouveau) |  |  | 22 873 307 |  | 22 873 307 |  |
-| › 13 | Recherche partenariale dans le | 40 933 915 |  | 21 731 710 | 4 963 851 | 67 629 476 | 67 629 476 |
-| + | développement et l’aménagement durable (nouveau) | 40 867 309 | -134 186 | 18 750 955 | 4 884 772 | 64 361 258 |  |
-|  | 13-01 Agence française de sécurité sanitaire | 1 580 658 |  |  |  | 1 580 658 | 1 580 658 |
-| + | environnementale et du travail | 1 523 370 |  | 15 244 |  | 1 538 614 |  |
+|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) (nouveau) |  |  | 23 895 980 |  | 23 895 980 | 23 895 980 |
+| + |  |  |  | 22 873 307 |  | 22 873 307 |  |
+| › 13 | Recherche partenariale dans le développement et l’aménagement durable (nouveau) | 40 933 915 |  | 21 731 710 | 4 963 851 | 67 629 476 | 67 629 476 |
+| + |  | 40 867 309 | -134 186 | 18 750 955 | 4 884 772 | 64 361 258 |  |
+|  | 13-01 Agence française de sécurité sanitaire environnementale et du travail | 1 580 658 |  |  |  | 1 580 658 | 1 580 658 |
+| + |  | 1 523 370 |  | 15 244 |  | 1 538 614 |  |
 |  | (AFFSSET) (nouveau) |  |  |  |  |  |  |
-|  | 13-02 Agence de l’environnement et de la | 33 793 744 |  |  |  | 33 793 744 | 33 793 744 |
-| + | maîtrise de l’énergie (ADEME) | 31 739 056 |  |  |  | 31 739 056 |  |
+|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 33 793 744 |  |  |  | 33 793 744 | 33 793 744 |
+| + |  | 31 739 056 |  |  |  | 31 739 056 |  |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 13-03 Réseau de recherche sur les |  |  |  | 4 963 851 | 4 963 851 | 4 963 851 |
-| + | technologies pétrolières et gazières |  |  |  | 4 884 772 | 4 884 772 |  |
+|  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  |  | 4 963 851 | 4 963 851 | 4 963 851 |
+| + |  |  |  |  | 4 884 772 | 4 884 772 |  |
 |  | (RTPG) (nouveau) |  |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 2 283 372 |  | 4 666 020 |  | 6 949 392 | 6 949 392 |
-| + | (PREDIT) (nouveau) | 3 397 053 |  | 1 911 976 |  | 5 301 437 |  |
+|  | 13-04 Recherche en matière de transport (PREDIT) (nouveau) | 2 283 372 |  | 4 666 020 |  | 6 949 392 | 6 949 392 |
+| + |  | 3 397 053 |  | 1 911 976 |  | 5 301 437 |  |
 |  | 13-05 Construction (PREBAT, C2D2, | 595 662 |  | 2 481 926 |  | 3 077 588 | 3 077 588 |
 |  | RGCU) (nouveau) | 262 043 | -186 032 | 2 254 952 |  | 2 330 963 |  |
-|  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 1 588 432 |  | 4 755 336 |  | 6 343 768 | 6 343 768 |
-| + | (nouveau) | 2 086 903 |  | 8 418 896 |  | 10 505 799 |  |
-|  | 13-07 Changement global (GMES, | 198 554 |  | 3 772 528 |  | 3 971 082 | 3 971 082 |
-| + | adaptation au changement climatique) | 168 475 |  | 5 755 539 |  | 5 924 014 |  |
+|  | 13-06 Urbanisme et territoire (PUCA, MUTS) (nouveau) | 1 588 432 |  | 4 755 336 |  | 6 343 768 | 6 343 768 |
+| + |  | 2 086 903 |  | 8 418 896 |  | 10 505 799 |  |
+|  | 13-07 Changement global (GMES, adaptation au changement climatique) | 198 554 |  | 3 772 528 |  | 3 971 082 | 3 971 082 |
+| + |  | 168 475 |  | 5 755 539 |  | 5 924 014 |  |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 13-08 Risque, santé, environnement | 198 554 |  | 4 467 466 |  | 4 666 020 | 4 666 020 |
-| + | (nouveau) | 257 513 |  | 3 941 114 |  | 4 198 627 |  |
+|  | 13-08 Risque, santé, environnement (nouveau) | 198 554 |  | 4 467 466 |  | 4 666 020 | 4 666 020 |
+| + |  | 257 513 |  | 3 941 114 |  | 4 198 627 |  |
 |  | 13-09 Biodiversité (nouveau) | 99 277 |  | 1 092 048 |  | 1 191 325 | 1 191 325 |
 | + |  | 673 952 |  | 7 183 363 |  | 7 857 315 |  |
 |  | 13-10 Innovation et prospective dans le domaine du développement et de | 595 662 |  | 496 386 |  | 1 092 048 | 1 092 048 |
@@ -18994,52 +18994,52 @@ Consommations sur le titre 1 : -7592
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de | 665 397 670 |  | 1 491 516 |  | 666 889 186 | 666 889 186 |
-| + | l’énergie (nouveau) | 654 162 707 | 0 | 475 142 | 0 | 654 637 849 |  |
+| 10 | Recherche dans le domaine de l’énergie (nouveau) | 665 397 670 |  | 1 491 516 |  | 666 889 186 | 666 889 186 |
+| + |  | 654 162 707 | 0 | 475 142 | 0 | 654 637 849 |  |
 |  | 10-01 Commissariat à l’énergie atomique | 492 455 188 |  |  |  | 492 455 188 | 492 455 188 |
-| + | (CEA) (nouveau) | 484 246 085 | 0 | 0 | 0 | 484 246 085 |  |
-|  | 10-02 Institut français du pétrole (IFP) | 172 942 482 |  |  |  | 172 942 482 | 172 942 482 |
-| + | (nouveau) | 169 027 544 |  |  |  | 169 027 544 |  |
-|  | 10-03 Gestion des matières et déchets |  |  | 1 491 516 |  | 1 491 516 | 1 491 516 |
-| + | radioactifs : CNE - reprise des sources (nouveau) | 889 078 |  | 475 142 |  | 1 364 220 |  |
-| › 11 | Recherche dans le domaine des | 251 726 610 |  |  |  | 251 726 610 | 251 726 610 |
-| + | risques (nouveau) | 252 380 866 |  |  |  | 252 380 866 |  |
-|  | 11-01 Institut national de l’environnement | 8 318 967 |  |  |  | 8 318 967 | 8 318 967 |
-| + | industriel et des risques (INERIS) | 8 618 350 |  |  |  | 8 618 350 |  |
+|  | (CEA) (nouveau) | 484 246 085 | 0 | 0 | 0 | 484 246 085 |  |
+|  | 10-02 Institut français du pétrole (IFP) (nouveau) | 172 942 482 |  |  |  | 172 942 482 | 172 942 482 |
+| + |  | 169 027 544 |  |  |  | 169 027 544 |  |
+|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des sources (nouveau) |  |  | 1 491 516 |  | 1 491 516 | 1 491 516 |
+| + |  | 889 078 |  | 475 142 |  | 1 364 220 |  |
+| › 11 | Recherche dans le domaine des risques (nouveau) | 251 726 610 |  |  |  | 251 726 610 | 251 726 610 |
+| + |  | 252 380 866 |  |  |  | 252 380 866 |  |
+|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) | 8 318 967 |  |  |  | 8 318 967 | 8 318 967 |
+| + |  | 8 618 350 |  |  |  | 8 618 350 |  |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 11-02 Institut de radioprotection et de sûreté | 243 407 643 |  |  |  | 243 407 643 | 243 407 643 |
-| + | nucléaire (IRSN) (nouveau) | 243 762 516 |  |  |  | 243 762 516 |  |
-| › 12 | Recherche dans le domaine des | 89 003 708 |  | 23 933 853 |  | 112 937 561 | 112 937 561 |
-| + | transports, de la construction et de l’aménagement (nouveau) | 89 684 893 |  | 22 873 307 |  | 112 558 200 |  |
-|  | 12-01 Laboratoire central des ponts et | 44 954 281 |  |  |  | 44 954 281 | 44 954 281 |
-| + | chaussées (LCPC) (nouveau) | 45 826 659 |  |  |  | 45 826 659 |  |
-|  | 12-02 Institut national de recherche sur les | 44 049 427 |  |  |  | 44 049 427 | 44 049 427 |
-| + | transports et leur sécurité (INRETS) | 43 858 234 |  |  |  | 43 858 234 |  |
+|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) (nouveau) | 243 407 643 |  |  |  | 243 407 643 | 243 407 643 |
+| + |  | 243 762 516 |  |  |  | 243 762 516 |  |
+| › 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement (nouveau) | 89 003 708 |  | 23 933 853 |  | 112 937 561 | 112 937 561 |
+| + |  | 89 684 893 |  | 22 873 307 |  | 112 558 200 |  |
+|  | 12-01 Laboratoire central des ponts et chaussées (LCPC) (nouveau) | 44 954 281 |  |  |  | 44 954 281 | 44 954 281 |
+| + |  | 45 826 659 |  |  |  | 45 826 659 |  |
+|  | 12-02 Institut national de recherche sur les transports et leur sécurité (INRETS) | 44 049 427 |  |  |  | 44 049 427 | 44 049 427 |
+| + |  | 43 858 234 |  |  |  | 43 858 234 |  |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du |  |  | 23 933 853 |  | 23 933 853 | 23 933 853 |
-| + | bâtiment (CSTB) (nouveau) |  |  | 22 873 307 |  | 22 873 307 |  |
-| › 13 | Recherche partenariale dans le | 40 998 792 |  | 21 020 392 | 4 971 719 | 66 990 903 | 66 990 903 |
-| + | développement et l’aménagement durable (nouveau) | 38 848 194 | 59 946 | 15 413 687 | 7 498 939 | 61 820 766 |  |
-|  | 13-01 Agence française de sécurité sanitaire | 1 583 163 |  |  |  | 1 583 163 | 1 583 163 |
-| + | environnementale et du travail | 1 538 615 |  | 0 |  | 1 538 615 |  |
+|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) (nouveau) |  |  | 23 933 853 |  | 23 933 853 | 23 933 853 |
+| + |  |  |  | 22 873 307 |  | 22 873 307 |  |
+| › 13 | Recherche partenariale dans le développement et l’aménagement durable (nouveau) | 40 998 792 |  | 21 020 392 | 4 971 719 | 66 990 903 | 66 990 903 |
+| + |  | 38 848 194 | 59 946 | 15 413 687 | 7 498 939 | 61 820 766 |  |
+|  | 13-01 Agence française de sécurité sanitaire environnementale et du travail | 1 583 163 |  |  |  | 1 583 163 | 1 583 163 |
+| + |  | 1 538 615 |  | 0 |  | 1 538 615 |  |
 |  | (AFFSSET) (nouveau) |  |  |  |  |  |  |
-|  | 13-02 Agence de l’environnement et de la | 33 847 304 |  |  |  | 33 847 304 | 33 847 304 |
-| + | maîtrise de l’énergie (ADEME) | 31 739 056 |  |  |  | 31 739 056 |  |
+|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 33 847 304 |  |  |  | 33 847 304 | 33 847 304 |
+| + |  | 31 739 056 |  |  |  | 31 739 056 |  |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 13-03 Réseau de recherche sur les |  |  |  | 4 971 719 | 4 971 719 | 4 971 719 |
-| + | technologies pétrolières et gazières |  |  |  | 7 498 939 | 7 498 939 |  |
+|  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  |  | 4 971 719 | 4 971 719 | 4 971 719 |
+| + |  |  |  |  | 7 498 939 | 7 498 939 |  |
 |  | (RTPG) (nouveau) |  |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 2 286 991 |  | 4 673 416 |  | 6 960 407 | 6 960 407 |
-| + | (PREDIT) (nouveau) | 1 870 797 |  | 3 843 712 |  | 5 714 509 |  |
+|  | 13-04 Recherche en matière de transport (PREDIT) (nouveau) | 2 286 991 |  | 4 673 416 |  | 6 960 407 | 6 960 407 |
+| + |  | 1 870 797 |  | 3 843 712 |  | 5 714 509 |  |
 |  | 13-05 Construction (PREBAT, C2D2, | 596 606 |  | 2 485 860 |  | 3 082 466 | 3 082 466 |
 |  | RGCU) (nouveau) | 218 489 | 0 | 1 863 275 |  | 2 081 764 |  |
-|  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 1 590 950 |  | 4 762 872 |  | 6 353 822 | 6 353 822 |
-| + | (nouveau) | 1 899 232 |  | 3 925 387 |  | 5 824 619 |  |
-|  | 13-07 Changement global (GMES, | 198 869 |  | 3 032 748 |  | 3 231 617 | 3 231 617 |
-| + | adaptation au changement climatique) | 46 671 |  | 1 282 326 |  | 1 328 997 |  |
+|  | 13-06 Urbanisme et territoire (PUCA, MUTS) (nouveau) | 1 590 950 |  | 4 762 872 |  | 6 353 822 | 6 353 822 |
+| + |  | 1 899 232 |  | 3 925 387 |  | 5 824 619 |  |
+|  | 13-07 Changement global (GMES, adaptation au changement climatique) | 198 869 |  | 3 032 748 |  | 3 231 617 | 3 231 617 |
+| + |  | 46 671 |  | 1 282 326 |  | 1 328 997 |  |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 13-08 Risque, santé, environnement | 198 869 |  | 4 474 546 |  | 4 673 415 | 4 673 415 |
-| + | (nouveau) | 111 814 |  | 1 708 217 |  | 1 820 031 |  |
+|  | 13-08 Risque, santé, environnement (nouveau) | 198 869 |  | 4 474 546 |  | 4 673 415 | 4 673 415 |
+| + |  | 111 814 |  | 1 708 217 |  | 1 820 031 |  |
 |  | 13-09 Biodiversité (nouveau) | 99 434 |  | 1 093 778 |  | 1 193 212 | 1 193 212 |
 | + |  | 172 958 |  | 1 643 804 |  | 1 816 762 |  |
 |  | 13-10 Innovation et prospective dans le domaine du développement et de | 596 606 |  | 497 172 |  | 1 093 778 | 1 093 778 |
@@ -19789,50 +19789,50 @@ Cet indicateur illustre le succès global des programmes soutenus par des avance
 
 | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 10 | Recherche dans le domaine de |  | 665 833 898 | 665 833 898 |  | 666 889 186 | 666 889 186 |
-| + | l’énergie (nouveau) |  | 632 380 074 | 632 380 074 |  | 654 637 849 | 654 637 849 |
+| 10 | Recherche dans le domaine de l’énergie (nouveau) |  | 665 833 898 | 665 833 898 |  | 666 889 186 | 666 889 186 |
+| + |  |  | 632 380 074 | 632 380 074 |  | 654 637 849 | 654 637 849 |
 |  | 10-01 Commissariat à l’énergie atomique |  | 491 675 925 | 491 675 925 |  | 492 455 188 | 492 455 188 |
-| + | (CEA) (nouveau) |  | 461 988 310 | 461 988 310 |  | 484 246 085 | 484 246 085 |
-|  | 10-02 Institut français du pétrole (IFP) |  | 172 668 818 | 172 668 818 |  | 172 942 482 | 172 942 482 |
-| + | (nouveau) |  | 169 027 544 | 169 027 544 |  | 169 027 544 | 169 027 544 |
-|  | 10-03 Gestion des matières et déchets |  | 1 489 155 | 1 489 155 |  | 1 491 516 | 1 491 516 |
-| + | radioactifs : CNE - reprise des sources (nouveau) |  | 1 364 220 | 1 364 220 |  | 1 364 220 | 1 364 220 |
-| › 11 | Recherche dans le domaine des |  | 251 328 277 | 251 328 277 |  | 251 726 610 | 251 726 610 |
-| + | risques (nouveau) |  | 251 923 516 | 251 923 516 |  | 252 380 866 | 252 380 866 |
-|  | 11-01 Institut national de l’environnement |  | 8 305 803 | 8 305 803 |  | 8 318 967 | 8 318 967 |
-| + | industriel et des risques (INERIS) |  | 8 161 000 | 8 161 000 |  | 8 618 350 | 8 618 350 |
+|  | (CEA) (nouveau) |  | 461 988 310 | 461 988 310 |  | 484 246 085 | 484 246 085 |
+|  | 10-02 Institut français du pétrole (IFP) (nouveau) |  | 172 668 818 | 172 668 818 |  | 172 942 482 | 172 942 482 |
+| + |  |  | 169 027 544 | 169 027 544 |  | 169 027 544 | 169 027 544 |
+|  | 10-03 Gestion des matières et déchets radioactifs : CNE - reprise des sources (nouveau) |  | 1 489 155 | 1 489 155 |  | 1 491 516 | 1 491 516 |
+| + |  |  | 1 364 220 | 1 364 220 |  | 1 364 220 | 1 364 220 |
+| › 11 | Recherche dans le domaine des risques (nouveau) |  | 251 328 277 | 251 328 277 |  | 251 726 610 | 251 726 610 |
+| + |  |  | 251 923 516 | 251 923 516 |  | 252 380 866 | 252 380 866 |
+|  | 11-01 Institut national de l’environnement industriel et des risques (INERIS) |  | 8 305 803 | 8 305 803 |  | 8 318 967 | 8 318 967 |
+| + |  |  | 8 161 000 | 8 161 000 |  | 8 618 350 | 8 618 350 |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 11-02 Institut de radioprotection et de |  | 243 022 474 | 243 022 474 |  | 243 407 643 | 243 407 643 |
-| + | sûreté nucléaire (IRSN) (nouveau) |  | 243 762 516 | 243 762 516 |  | 243 762 516 | 243 762 516 |
-| › 12 | Recherche dans le domaine des |  | 112 758 846 | 112 758 846 |  | 112 937 561 | 112 937 561 |
-| + | transports, de la construction et de l’aménagement (nouveau) |  | 112 558 200 | 112 558 200 |  | 112 558 200 | 112 558 200 |
-|  | 12-01 Laboratoire central des ponts et |  | 44 883 143 | 44 883 143 |  | 44 954 281 | 44 954 281 |
-| + | chaussées (LCPC) (nouveau) |  | 45 826 659 | 45 826 659 |  | 45 826 659 | 45 826 659 |
-|  | 12-02 Institut national de recherche sur |  | 43 979 723 | 43 979 723 |  | 44 049 427 | 44 049 427 |
-| + | les transports et leur sécurité |  | 43 858 234 | 43 858 234 |  | 43 858 234 | 43 858 234 |
+|  | 11-02 Institut de radioprotection et de sûreté nucléaire (IRSN) (nouveau) |  | 243 022 474 | 243 022 474 |  | 243 407 643 | 243 407 643 |
+| + |  |  | 243 762 516 | 243 762 516 |  | 243 762 516 | 243 762 516 |
+| › 12 | Recherche dans le domaine des transports, de la construction et de l’aménagement (nouveau) |  | 112 758 846 | 112 758 846 |  | 112 937 561 | 112 937 561 |
+| + |  |  | 112 558 200 | 112 558 200 |  | 112 558 200 | 112 558 200 |
+|  | 12-01 Laboratoire central des ponts et chaussées (LCPC) (nouveau) |  | 44 883 143 | 44 883 143 |  | 44 954 281 | 44 954 281 |
+| + |  |  | 45 826 659 | 45 826 659 |  | 45 826 659 | 45 826 659 |
+|  | 12-02 Institut national de recherche sur les transports et leur sécurité |  | 43 979 723 | 43 979 723 |  | 44 049 427 | 44 049 427 |
+| + |  |  | 43 858 234 | 43 858 234 |  | 43 858 234 | 43 858 234 |
 |  | (INRETS) (nouveau) |  |  |  |  |  |  |
-|  | 12-03 Centre scientifique et technique du |  | 23 895 980 | 23 895 980 |  | 23 933 853 | 23 933 853 |
-| + | bâtiment (CSTB) (nouveau) |  | 22 873 307 | 22 873 307 |  | 22 873 307 | 22 873 307 |
-| › 13 | Recherche partenariale dans le |  | 67 629 476 | 67 629 476 |  | 66 990 903 | 66 990 903 |
-| + | développement et l’aménagement durable |  | 64 361 258 | 64 361 258 |  | 61 820 766 | 61 820 766 |
+|  | 12-03 Centre scientifique et technique du bâtiment (CSTB) (nouveau) |  | 23 895 980 | 23 895 980 |  | 23 933 853 | 23 933 853 |
+| + |  |  | 22 873 307 | 22 873 307 |  | 22 873 307 | 22 873 307 |
+| › 13 | Recherche partenariale dans le développement et l’aménagement durable |  | 67 629 476 | 67 629 476 |  | 66 990 903 | 66 990 903 |
+| + |  |  | 64 361 258 | 64 361 258 |  | 61 820 766 | 61 820 766 |
 | › | (nouveau) |  |  |  |  |  |  |
-|  | 13-01 Agence française de sécurité |  | 1 580 658 | 1 580 658 |  | 1 583 163 | 1 583 163 |
-| + | sanitaire environnementale et du travail (AFFSSET) (nouveau) |  | 1 538 614 | 1 538 614 |  | 1 538 615 | 1 538 615 |
-|  | 13-02 Agence de l’environnement et de |  | 33 793 744 | 33 793 744 |  | 33 847 304 | 33 847 304 |
-| + | la maîtrise de l’énergie (ADEME) |  | 31 739 056 | 31 739 056 |  | 31 739 056 | 31 739 056 |
+|  | 13-01 Agence française de sécurité sanitaire environnementale et du travail (AFFSSET) (nouveau) |  | 1 580 658 | 1 580 658 |  | 1 583 163 | 1 583 163 |
+| + |  |  | 1 538 614 | 1 538 614 |  | 1 538 615 | 1 538 615 |
+|  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  | 33 793 744 | 33 793 744 |  | 33 847 304 | 33 847 304 |
+| + |  |  | 31 739 056 | 31 739 056 |  | 31 739 056 | 31 739 056 |
 |  | (nouveau) |  |  |  |  |  |  |
-|  | 13-03 Réseau de recherche sur les |  | 4 963 851 | 4 963 851 |  | 4 971 719 | 4 971 719 |
-| + | technologies pétrolières et gazières (RTPG) (nouveau) |  | 4 884 772 | 4 884 772 |  | 7 498 939 | 7 498 939 |
-|  | 13-04 Recherche en matière de transport |  | 6 949 392 | 6 949 392 |  | 6 960 407 | 6 960 407 |
-| + | (PREDIT) (nouveau) |  | 5 301 437 | 5 301 437 |  | 5 714 509 | 5 714 509 |
+|  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières (RTPG) (nouveau) |  | 4 963 851 | 4 963 851 |  | 4 971 719 | 4 971 719 |
+| + |  |  | 4 884 772 | 4 884 772 |  | 7 498 939 | 7 498 939 |
+|  | 13-04 Recherche en matière de transport (PREDIT) (nouveau) |  | 6 949 392 | 6 949 392 |  | 6 960 407 | 6 960 407 |
+| + |  |  | 5 301 437 | 5 301 437 |  | 5 714 509 | 5 714 509 |
 |  | 13-05 Construction (PREBAT, C2D2, |  | 3 077 588 | 3 077 588 |  | 3 082 466 | 3 082 466 |
 |  | RGCU) (nouveau) |  | 2 330 963 | 2 330 963 |  | 2 081 764 | 2 081 764 |
 |  | 13-06 Urbanisme et territoire (PUCA, |  | 6 343 768 | 6 343 768 |  | 6 353 822 | 6 353 822 |
 |  | MUTS) (nouveau) |  | 10 505 799 | 10 505 799 |  | 5 824 619 | 5 824 619 |
-|  | 13-07 Changement global (GMES, |  | 3 971 082 | 3 971 082 |  | 3 231 617 | 3 231 617 |
-| + | adaptation au changement climatique) (nouveau) |  | 5 924 014 | 5 924 014 |  | 1 328 997 | 1 328 997 |
-|  | 13-08 Risque, santé, environnement |  | 4 666 020 | 4 666 020 |  | 4 673 415 | 4 673 415 |
-| + | (nouveau) |  | 4 198 627 | 4 198 627 |  | 1 820 031 | 1 820 031 |
+|  | 13-07 Changement global (GMES, adaptation au changement climatique) (nouveau) |  | 3 971 082 | 3 971 082 |  | 3 231 617 | 3 231 617 |
+| + |  |  | 5 924 014 | 5 924 014 |  | 1 328 997 | 1 328 997 |
+|  | 13-08 Risque, santé, environnement (nouveau) |  | 4 666 020 | 4 666 020 |  | 4 673 415 | 4 673 415 |
+| + |  |  | 4 198 627 | 4 198 627 |  | 1 820 031 | 1 820 031 |
 |  | 13-09 Biodiversité (nouveau) |  | 1 191 325 | 1 191 325 |  | 1 193 212 | 1 193 212 |
 | + |  |  | 7 857 315 | 7 857 315 |  | 1 816 762 | 1 816 762 |
 |  | 13-10 Innovation et prospective dans le domaine du développement et de |  | 1 092 048 | 1 092 048 |  | 1 093 778 | 1 093 778 |
@@ -20887,7 +20887,7 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | accroître la fiabilité et la durabilité des systèmes de transport | 7 407 | 905 |  | 1 456 | 9 768 |
 | + | 8 638 | 1 281 |  | 656 | 10 575 |
-| + accroître la sécurité des personnes | 11 795 | 1 760 |  | 1 355 | 14 910 |
+| accroître la sécurité des personnes | 11 795 | 1 760 |  | 1 355 | 14 910 |
 | + | 12 903 | 2 185 |  | 1 962 | 17 050 |
 | optimiser l’usage des réseaux de transport | 6 618 | 905 |  | 982 | 8 505 |
 | + | 6 793 | 1 141 |  | 506 | 8 440 |

@@ -982,14 +982,14 @@ SUBVENTIONS AUX OPÉRATEURS
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | OFII - Office français de l'immigration et de l'intégration P104) |  |  | 710 | 710 |
-| + ransferts |  |  | 710 | 710 |
+| ransferts |  |  | 710 | 710 |
 | OFPRA - Office français de protection des réfugiés et patrides (P303) | 46 000 | 46 000 | 47 855 | 47 855 |
 | › Subventions pour charges de service public | 46 000 | 46 000 | 46 909 | 46 909 |
-| + ransferts |  |  | 946 | 946 |
-| + otal des subventions pour charges de service public | 46 000 | 46 000 | 46 909 | 46 909 |
-| + otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| › ransferts |  |  | 946 | 946 |
+| › otal des subventions pour charges de service public | 46 000 | 46 000 | 46 909 | 46 909 |
+| › otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | › otal des transferts |  |  | 1 656 | 1 656 |
-| + otal général | 46 000 | 46 000 | 48 565 | 48 565 |
+| › otal général | 46 000 | 46 000 | 48 565 | 48 565 |
 <!-- /tableau -->
 
 <!-- p. 34 -->

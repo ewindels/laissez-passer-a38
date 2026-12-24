@@ -1053,11 +1053,11 @@ Ces crédits, qui représentent environ 0,33 % de la mission « Sécurités » e
 |  | AE | 13,3 |  | - 5,4 | - 23,3 % | 0,0 |
 | 01 – Observation, prospective, réglementation |  |  | 7,9 |  |  |  |
 |  | CP | 13,3 |  | - 5,4 | - 23,7 % | 0,0 |
-| + et soutien au programme |  |  | 7,9 |  |  |  |
+| et soutien au programme |  |  | 7,9 |  |  |  |
 |  | AE | 67,2 |  | - 16,9 | - 40,4 % | 0,0 |
 | 02 – Démarches interministérielles et |  |  | 50,3 |  |  |  |
 |  | CP | 66,6 |  | - 16,9 | - 40,4 % | 0,0 |
-| + communication |  |  | 49,7 |  |  |  |
+| communication |  |  | 49,7 |  |  |  |
 |  | AE | 29,9 | 26,5 | - 3,5 | - 25,2 % | 0,0 |
 | › 03 – Éducation routière | CP | 29,0 | 25,6 | - 3,5 | - 25,4 % | 0,0 |
 |  | AE | 110,4 | 84,6 | - 25,8 | - 23,3 % | 0,0 |

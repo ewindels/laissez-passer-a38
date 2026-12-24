@@ -1061,16 +1061,16 @@ La dépense fiscale correspondante pour l’État est très difficilement chiffr
 |  |  | LFI 2021 › T2 HT2 | LFI 2021 › T2 HT2 | Total |
 | --- | --- | --- | --- | --- |
 | Programme 219 |  | 121 052 305 | 311 182 749 | 432 235 054 |
-| + action 01 | Promotion du sport pour le plus grand nombre | 36 964 166 | 51 973 429 | 88 937 595 |
-| + action 02 | Développement du sport de haut niveau | 57 620 518 | 214 702 310 | 272 322 828 |
-| + action 03 | Prévention par le sport et protection des sportifs | 5 671 474 | 20 253 087 | 25 924 561 |
+| action 01 | Promotion du sport pour le plus grand nombre | 36 964 166 | 51 973 429 | 88 937 595 |
+| action 02 | Développement du sport de haut niveau | 57 620 518 | 214 702 310 | 272 322 828 |
+| action 03 | Prévention par le sport et protection des sportifs | 5 671 474 | 20 253 087 | 25 924 561 |
 | action 04 | Promotion des métiers du sport | 20 796 147 | 24 253 923 | 45 050 070 |
 | Programme 350 |  | - | 234 090 000 | 234 090 000 |
-| + action 01 | SOLIDEO | - | 225 606 758 | 225 606 758 |
+| action 01 | SOLIDEO | - | 225 606 758 | 225 606 758 |
 | action 02 | COJOP | - |  | - |
 | action 03 | Haute performance des JOP | - |  | - |
 | action 04 | Héritage des JOP | - | 5 140 000 | 5 140 000 |
-| + action 05 | Autres dépenses liées aux JOP |  | 3 343 242 | 3 343 242 |
+| action 05 | Autres dépenses liées aux JOP |  | 3 343 242 | 3 343 242 |
 | Total |  | 121 052 305 | 545 272 749 | 666 325 054 |
 <!-- /tableau -->
 
@@ -1078,16 +1078,16 @@ La dépense fiscale correspondante pour l’État est très difficilement chiffr
 |  |  | PLF 2022 › T2 HT2 | PLF 2022 › T2 HT2 | Total |
 | --- | --- | --- | --- | --- |
 | Programme 219 |  | 119 713 700 | 427 900 663 | 547 614 363 |
-| + action 01 | Promotion du sport pour le plus grand nombre | 37 111 247 | 153 348 934 | 190 460 181 |
-| + action 02 | Développement du sport de haut niveau | 55 068 302 | 226 922 292 | 281 990 594 |
-| + action 03 | Prévention par le sport et protection des sportifs | 5 985 684 | 23 388 087 | 29 373 771 |
+| action 01 | Promotion du sport pour le plus grand nombre | 37 111 247 | 153 348 934 | 190 460 181 |
+| action 02 | Développement du sport de haut niveau | 55 068 302 | 226 922 292 | 281 990 594 |
+| action 03 | Prévention par le sport et protection des sportifs | 5 985 684 | 23 388 087 | 29 373 771 |
 | action 04 | Promotion des métiers du sport | 21 548 467 | 24 241 350 | 45 789 817 |
 | Programme 350 |  | - | 295 653 000 | 295 653 000 |
-| + action 01 | SOLIDEO | - | 262 893 000 | 262 893 000 |
-| + action 02 | COJOP | - | 25 000 000 | 25 000 000 |
+| action 01 | SOLIDEO | - | 262 893 000 | 262 893 000 |
+| action 02 | COJOP | - | 25 000 000 | 25 000 000 |
 | action 03 | Haute performance des JOP | - |  |  |
 | action 04 | Héritage des JOP | - | 7 660 000 | 7 660 000 |
-| + action 05 | Autres dépenses liées aux JOP |  | 100 000 | 100 000 |
+| action 05 | Autres dépenses liées aux JOP |  | 100 000 | 100 000 |
 | Total |  | 119 713 700 | 723 553 663 | 843 267 363 |
 <!-- /tableau -->
 

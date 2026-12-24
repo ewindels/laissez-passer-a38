@@ -239,8 +239,8 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 | + |  |  | 8 643 305 | 8 643 305 |  |
 |  | 03-04 Contribution sur les revenus locatifs - |  | 32 000 000 | 32 000 000 | 32 000 000 |
 |  | Impôts sur les sociétés |  | 10 663 499 | 10 663 499 |  |
-|  | 03-05 Contribution sociale sur les bénéfices |  | 155 000 000 | 155 000 000 | 155 000 000 |
-| + | (nouveau) |  | 683 144 | 683 144 |  |
+|  | 03-05 Contribution sociale sur les bénéfices (nouveau) |  | 155 000 000 | 155 000 000 | 155 000 000 |
+| + |  |  | 683 144 | 683 144 |  |
 | › 04 | Taxe sur la valeur ajoutée |  | 44 400 000 000 | 44 400 000 000 | 44 400 000 000 |
 | + |  |  | 48 258 389 982 | 48 258 389 982 |  |
 |  | 04-01 Taxe sur la valeur ajoutée - Direction générale des impôts |  | 43 938 000 000 | 43 938 000 000 | 43 938 000 000 |
@@ -650,8 +650,8 @@ Les réalisations des indicateurs de performance du programme " Remboursements e
 | 05-18 | Remboursement de la taxe intérieure sur les produits pétroliers aux exploitants agricole - fioul |  | 163 160 585 | 163 160 585 |  | 163 160 585 | 163 160 585 |
 | 05-20 | Remboursement de la taxe intérieure sur les produits pétroliers sur la consommation de gaz naturel destiné aux exploitants agricoles |  | 1 427 089 | 1 427 089 |  | 1 427 089 | 1 427 089 |
 | 05-21 | Contributions indirectes, impositions assimilées et droits de garanties |  | 1 417 384 | 1 417 384 |  | 1 417 384 | 1 417 384 |
-|  | 05-22 Droits divers - Direction générale |  | 1 202 000 000 | 1 202 000 000 |  | 1 202 000 000 | 1 202 000 000 |
-| + | des douanes et droits indirects |  | 719 562 839 | 719 562 839 |  | 719 562 839 | 719 562 839 |
+|  | 05-22 Droits divers - Direction générale des douanes et droits indirects |  | 1 202 000 000 | 1 202 000 000 |  | 1 202 000 000 | 1 202 000 000 |
+| + |  |  | 719 562 839 | 719 562 839 |  | 719 562 839 | 719 562 839 |
 <!-- /tableau -->
 
 <!-- p. 26 -->

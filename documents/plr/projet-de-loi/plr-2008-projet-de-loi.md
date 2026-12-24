@@ -915,7 +915,7 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 | + |  |  | 1 |  | 151 803 | - 5 058 | 146 745 |
 | 156 | - 156 | 2 727 | 1 |  | 445 180 | - 13 624 | 431 556 |
 | 165 | - 165 | 3 186 |  |  | 373 445 | - 3 172 | 370 273 |
-| + » |  |  |  |  | - 91 073 |  | - 91 073 |
+| » |  |  |  |  | - 91 073 |  | - 91 073 |
 | 165 | - 165 | 3 186 |  |  | 282 372 | - 3 172 | 279 200 |
 | + |  | 16 | 1 |  | 1 924 59 300 92 358 - 87 - 59 | - 3 - 5 290 - 5 | 1 921 54 010 92 353 - 87 - 59 |
 | + |  |  | 1 |  | 151 512 | - 5 295 | 146 217 |
@@ -1220,21 +1220,21 @@ Les fonds de concours, estimés à 3,4 milliards € en LFI, restent globalement
 <!-- tableau id=p040-t206 pages=40 -->
 | Ministère | Rattachements 2007 | Rattachements 2008 | Écart | Commentaires |
 | --- | --- | --- | --- | --- |
-| Affaires étrangères et |  |  | -10,6 | Budgétisation en 2008 d'une attribution de produits relative au logement des agents logés à l'étranger au logement des agents logés à l'étranger |
-| + européennes | 14,9 | 4,3 |  |  |
-| Culture et |  |  | -61,9 | Baisse Nationa des versements du Centre des Monuments Nationaux |
-| + communication | 110,1 | 48,3 |  |  |
+| Affaires étrangères et européennes |  |  | -10,6 | Budgétisation en 2008 d'une attribution de produits relative au logement des agents logés à l'étranger au logement des agents logés à l'étranger |
+| + | 14,9 | 4,3 |  |  |
+| Culture et communication |  |  | -61,9 | Baisse Nationa des versements du Centre des Monuments Nationaux |
+| + | 110,1 | 48,3 |  |  |
 | Agriculture et pêche | 41,7 | 60,2 | 18,6 | Hausse des versements du FEOGA (+16 M€) pour la lutte contre les maladies des animaux |
 | Éducation nationale | 3,2 | 4,9 | 1,7 |  |
 | Budget, comptes publics et fonction publique | 10,2 | 35,2 | 25,0 | Participation du FIPHFP (4 M€) |
 | Intérieur, outre-mer et collectivités territoriales | 50,0 | 82,4 | 32,5 | FEDER (+4 M€) ; participations à des travaux d'équipement (+9,5 M€) ; aide d'urgence aux victimes de catastrophes (+4 M€) ; Versement du CNES (3,8 M€) |
 | Justice | 5,9 | 2,3 | -3,7 | Baisse des versements du FIPHFP |
-| Services du Premier |  |  | 16,6 | Participation d'investissem de l'AFITF au plan exceptionnel d'investissements en faveur de la Corse (+14 M€) |
-| + ministre | 43,8 | 60,4 |  |  |
+| Services du Premier ministre |  |  | 16,6 | Participation d'investissem de l'AFITF au plan exceptionnel d'investissements en faveur de la Corse (+14 M€) |
+| + | 43,8 | 60,4 |  |  |
 | Énergie, écologie, développement durable et aménagement des territoires | 2 179,5 | 1 937,0 | -242,5 | Baisse des versements de l'AFITF, des collectivités territoriales au titre des prestations des DDE (personnels transférés aux collectivités) ; versement exceptionnel en 2007 en faveur des opérations de prévention des risques naturels |
 | Logement et ville | 2,7 | 2,5 | -0,1 |  |
-| Santé, jeunesse et |  |  | 7,4 | Augmentation de l'attribution de produits bénéficiant à la MILDT (+6 M€) MILDT (+6 M€) |
-| + sports | 7,0 | 14,3 |  |  |
+| Santé, jeunesse et sports |  |  | 7,4 | Augmentation de l'attribution de produits bénéficiant à la MILDT (+6 M€) MILDT (+6 M€) |
+| + | 7,0 | 14,3 |  |  |
 | Travail, relations sociales, famille et solidarité | 34,1 | 41,3 | 7,2 | Augmentation des versements du FSE (+7 M€) |
 | Enseignement supérieur et recherche | 66,8 | 69,4 | 2,7 |  |
 | Économie, industrie et |  |  |  | Baisse du fonds de concours en provenance de l'Union |

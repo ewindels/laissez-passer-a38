@@ -562,11 +562,11 @@ La délinquance de voie publique regroupe des infractions diverses (en particuli
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution du nombre de crimes et délits constatés en délinquance de voie publique en zone Police | % | -3,7 | -3,88 | -2 à -3 | -2 à -3 | -5 | -10% de 2007 à 2009 |
-| Nombre de crimes et délits constatés en | nombre | 1 366 781 | 1 313 766 | - | entre 1 | entre 1 | moins de |
-| + délinquance de voie publique en zone |  |  |  |  | 248 078 et | 210 635 et | 1 160 000 |
+| Nombre de crimes et délits constatés en délinquance de voie publique en zone | nombre | 1 366 781 | 1 313 766 | - | entre 1 | entre 1 | moins de |
+| + |  |  |  |  | 248 078 et | 210 635 et | 1 160 000 |
 | Police |  |  |  |  | 1 287 491 | 1 261 741 |  |
-| Taux de délinquance de voie publique | ‰ | 43,38 | 41,74 |  | Entre 40,5 et | Entre 38,5 et | en baisse |
-| + (pour 1000 habitants) |  |  |  |  | 40,9 | 38,9 |  |
+| Taux de délinquance de voie publique (pour 1000 habitants) | ‰ | 43,38 | 41,74 |  | Entre 40,5 et | Entre 38,5 et | en baisse |
+| + |  |  |  |  | 40,9 | 38,9 |  |
 <!-- /tableau -->
 
 Sources des données : Les données sont collectées auprès des circonscriptions et directions départementales de la sécurité publique (DDSP), puis agrégées par la direction centrale de la sécurité publique (DCSP) avant transmission à la direction centrale de la police judiciaire qui les agrège à son tour avec les données des autres directions (PAF, DCCRS et PP). Les données sont issues de la base STIC-FCE 4001 (ensemble des index) et plusieurs acteurs concourent au résultat global (police, gendarmerie, justice,…) Pour l'indicateur "taux de délinquance de voie publique (1000 habitants)" : les données sur les populations proviennent des enquêtes de recensement de la population menées par l'INSEE. OBJECTIF n° 3 : Réduire le nombre d’Accidents/Tués/Blessés (ATB)
@@ -581,11 +581,11 @@ La Police Nationale est un des acteurs de la politique de sécurité routière. 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | évolution du nombre d’accidents | % | \+1,55 | -1,3 | -1 à -3 | -1 à -3 | -1 à -3 | en baisse |
-| + nombre d’accidents | Nombre | 59 939 | 58 765 | - |  | en baisse | en baisse |
-| + évolution du nombre de tués | % | -0,41 | -11,8 | -2 à -5 | -2 à -5 | -2 à -5 | en baisse |
-| + nombre de tués | Nombre | 1 441 | 1 292 | - |  | en baisse | en baisse |
+| nombre d’accidents | Nombre | 59 939 | 58 765 | - |  | en baisse | en baisse |
+| évolution du nombre de tués | % | -0,41 | -11,8 | -2 à -5 | -2 à -5 | -2 à -5 | en baisse |
+| nombre de tués | Nombre | 1 441 | 1 292 | - |  | en baisse | en baisse |
 | évolution du nombre de blessés | % | \+3,49 | -6,77 | -1 à -4 | -1 à -4 | -1 à -3 | en baisse |
-| + nombre de blessés | Nombre | 74 855 | 72 870 | - |  | en baisse | en baisse |
+| nombre de blessés | Nombre | 74 855 | 72 870 | - |  | en baisse | en baisse |
 <!-- /tableau -->
 
 <!-- p. 27 -->

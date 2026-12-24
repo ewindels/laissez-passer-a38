@@ -215,11 +215,11 @@ La mission "Avances aux collectivités territoriales" retrace :
 | Avances aux collectivités et établissements publics, et à la Nouvelle- |  | 6 000 000 |  |  |
 | Calédonie |  | 6 000 000 |  |  |
 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 111 596 663 550 | 111 513 358 752 |  | \+83 304 798 |
-| Avances sur le montant des impositions revenant aux régions, |  | 111 513 358 752 |  |  |
-| + départements, communes, établissements et divers organismes |  | 111 513 358 752 |  |  |
+| Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 111 513 358 752 |  |  |
+| + |  | 111 513 358 752 |  |  |
 | Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 | 0 | 700 000 000 |  | -700 000 000 |
-| Avances remboursables de droits de mutation à titre onéreux destinées à |  | 700 000 000 |  |  |
-| + soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 |  | 700 000 000 |  |  |
+| Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 |  | 700 000 000 |  |  |
+| + |  | 700 000 000 |  |  |
 | Total | 111 596 663 550 | 112 219 358 752 |  | -622 695 202 |
 |  |  |  | (+ : excédent ; - : charge) |  |
 <!-- /tableau -->

@@ -183,17 +183,17 @@ Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (articl
 | Section / Programme | Recettes | Crédits › Autorisations d’engagement Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 280 988 134 | 461 558 150 | -180 570 016 |
-| Prêts du Trésor à des États étrangers en vue de faciliter la vente de |  | 1 000 000 000 |  |
-| + biens et de services concourant au développement du commerce extérieur de la France |  | 461 558 150 |  |
+| Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France |  | 1 000 000 000 |  |
+| + |  | 461 558 150 |  |
 | Prêts à des États étrangers pour consolidation de dettes envers la France | 216 255 909 | 554 744 526 | -338 488 617 |
 | Prêts à des États étrangers pour consolidation de dettes envers la |  | 554 744 526 |  |
 | France |  | 554 744 526 |  |
 | Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 974 500 000 | 258 000 000 | \+716 500 000 |
-| Prêts à l'Agence française de développement en vue de favoriser le |  | 0 |  |
-| + développement économique et social dans des États étrangers |  | 258 000 000 |  |
+| Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 0 |  |
+| + |  | 258 000 000 |  |
 | › Prêts aux États membres de la zone euro | 447 085 013 | 0 | \+447 085 013 |
-| Prêts aux États membres de l'Union européenne dont la monnaie est |  | 0 |  |
-| + l'euro |  | 0 |  |
+| Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  | 0 |  |
+| + |  | 0 |  |
 | Total | 1 918 829 056 | 1 274 302 676 | \+644 526 380 |
 |  |  |  | (+ : excédent ; - : charge) |
 <!-- /tableau -->

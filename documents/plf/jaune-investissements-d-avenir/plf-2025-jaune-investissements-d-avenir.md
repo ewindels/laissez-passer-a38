@@ -478,9 +478,9 @@ Au 30 juin 2024, ce sont plus de 250 appels à projets ou appels à manifestatio
 | Enveloppes au 31 Engagements au 30 Ventilation par objectifs et leviers FR30 en M€ décembre 2023 juin 2024 | Enveloppes au 31 Engagements au 30 Ventilation par objectifs et leviers FR30 en M€ décembre 2023 juin 2024 | Enveloppes au 31 Engagements au 30 Ventilation par objectifs et leviers FR30 en M€ décembre 2023 juin 2024 | Enveloppes au 31 Engagements au 30 Ventilation par objectifs et leviers FR30 en M€ décembre 2023 juin 2024 | Enveloppes au 31 Engagements au 30 Ventilation par objectifs et leviers FR30 en M€ décembre 2023 juin 2024 |
 | --- | --- | --- | --- | --- |
 | Objectifs | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 900 | 626 |
-| + | 2 | Faire de la France le leader de l'hydrogène décarboné et développer des technologies d’ENR à la pointe | 2 893 | 1 371 |
-| + | 3 | Décarboner notre industrie et la production d'intrants | 4 493 | 1 424 |
-| + | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 600 | 814 |
+|  | 2 | Faire de la France le leader de l'hydrogène décarboné et développer des technologies d’ENR à la pointe | 2 893 | 1 371 |
+|  | 3 | Décarboner notre industrie et la production d'intrants | 4 493 | 1 424 |
+|  | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 600 | 814 |
 |  | 5 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 4 816 | 3 408 |
 |  | 6 | Innover pour une alimentation saine, durable et traçable | 1 822 | 804 |
 |  | 7 | Produire en France au moins 20 bio-médicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 4 907 | 2 774 |
@@ -489,7 +489,7 @@ Au 30 juin 2024, ce sont plus de 250 appels à projets ou appels à manifestatio
 |  | 10 | Investir le champ des fonds marins | 273 | 106 |
 | Leviers | 1 2 | Sécuriser l'accès aux matières premières | 2 988 | 1 968 |
 | + |  | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 5 215 | 4 778 |
-| + | 3 4 | Développer les talents en construisant les formations de demain | 1 939 | 1 269 |
+|  | 3 4 | Développer les talents en construisant les formations de demain | 1 939 | 1 269 |
 | + |  | Souveraineté numérique | 2 770 | 1 479 |
 |  | 5 6 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance (yc Fonds propres et FII) | 8 733 | 6 063 |
 |  |  | Soutien à l'écosystème d'enseignement sup., de recherche et d'innovation (yc IDNC)* | 6 089 | 4 339 |
@@ -1694,17 +1694,17 @@ Frais de gestion des opérateurs -France 2030
 | Instruction | 10 175 800 | 13 616 300 | 7 775 100 | 10 185 100 | 19 885 000 | 18 143 700 | 7 064 400 | 11 692 800 | 499 800 |
 | Forfait notification | - |  | - | 48 000 | - |  |  |  |  |
 | Suivi des projets | 2 750 000 | 6 090 600 | 8 543 300 | 12 260 700 | 2 228 903 | 4 382 632 | 655 893 | 1 165 017 | 1 848 800 |
-| Forfait jury/comité experts | 261 393 | 303 079 | 303 000 | 248 400 | 628 026 | 1 334 788 | 1 393 188 | 2 040 877 |  |
-| + expertise externe | - | 234 086 | 165 000 | 69 000 | 1 454 200 | 918 500 |  |  |  |
+| Forfait jury/comité experts expertise externe | 261 393 | 303 079 | 303 000 | 248 400 | 628 026 | 1 334 788 | 1 393 188 | 2 040 877 |  |
+| + | - | 234 086 | 165 000 | 69 000 | 1 454 200 | 918 500 |  |  |  |
 | Animation externe | 58 414 | 66 076 | - |  | - |  |  | 40 749 |  |
-| Communication externe | - | 14 687 | - | 203 361 | - |  |  |  |  |
-| + expertise exceptionnelle | - |  | 74 528 | 69 552 | - |  |  |  |  |
-| + développement informatique | - |  | - |  | - |  |  | 88 038 |  |
-| + frais de contentieux | - |  | 6 289 |  | - |  |  |  |  |
-| Forfait opérateur associé | - |  | - | 293 400 | - |  |  |  |  |
-| + reporting | 1 793 600 | 948 966 | 1 543 100 | 1 647 328 | 4 400 000 | 2 200 001 | 4 153 867 | 2 076 934 |  |
+| Communication externe expertise exceptionnelle | - | 14 687 | - | 203 361 | - |  |  |  |  |
+| + | - |  | 74 528 | 69 552 | - |  |  |  |  |
+| développement informatique | - |  | - |  | - |  |  | 88 038 |  |
+| frais de contentieux | - |  | 6 289 |  | - |  |  |  |  |
+| Forfait opérateur associé reporting | - |  | - | 293 400 | - |  |  |  |  |
+| + | 1 793 600 | 948 966 | 1 543 100 | 1 647 328 | 4 400 000 | 2 200 001 | 4 153 867 | 2 076 934 |  |
 | Commission de gestion ADEME Invest | - |  | 360 350 | 466 344 | - |  |  |  |  |
-| + total | 26 930 707 | 29 712 294 | 22 028 667 | 27 993 285 | 36 188 129 | 31 713 720 | 14 350 759 | 18 745 061 | 4 541 480 |
+| total | 26 930 707 | 29 712 294 | 22 028 667 | 27 993 285 | 36 188 129 | 31 713 720 | 14 350 759 | 18 745 061 | 4 541 480 |
 
 *La  convention financière de l'ADEME couvre les frais de gestion de tous  les PIA et France 2030
 
@@ -5227,10 +5227,10 @@ Mission « Travail et Emploi »
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 330 "Investissement dans la formation en alternance" | total (M€) | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 | 435 | 420 | 415 | 415 | 415 |
-| + "Modernisation de l’appareil de formation en alternance" et "Création ou consolidation de solution d’hébergements" | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 | 435 | 420 | 415 | 415 | 415 |
+| "Modernisation de l’appareil de formation en alternance" et "Création ou consolidation de solution d’hébergements" | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 | 440 | 435 | 420 | 415 | 415 | 415 |
 | PIA 2 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | LFI 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | Programme 412 "Formation et mutations économiques" | total (M€) | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 | 116 | 116 | 103 | 103 | 103 |
-| + "Partenariats territoriaux pour l’emploi et la formation " | CDC | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 | 116 | 116 | 103 | 103 | 103 |
+| "Partenariats territoriaux pour l’emploi et la formation " | CDC | - | - | - | - | 150 | 126 | 126 | 116 | 116 | 116 | 116 | 116 | 103 | 103 | 103 |
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 566 | 556 | 556 | 556 | 551 | 536 | 518 | 518 | 518 |
 <!-- /tableau -->
 

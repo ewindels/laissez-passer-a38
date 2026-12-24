@@ -227,12 +227,12 @@ COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
 | --- | --- | --- | --- | --- | --- |
 | Comptes d'affectation spéciale |  |  |  |  |  |
 | › solde | -200 | 0 | -200 | 1 538 | 1 738 |
-| + dépenses | 60 570 | 1 070 | 61 640 | 55 472 | -6 168 |
-| + recettes | 60 370 | 1 070 | 61 440 | 57 010 | -4 430 |
+| › dépenses | 60 570 | 1 070 | 61 640 | 55 472 | -6 168 |
+| › recettes | 60 370 | 1 070 | 61 440 | 57 010 | -4 430 |
 | Comptes de concours financiers |  |  |  |  |  |
 | › solde | -3 250 | -343 | -3 593 | -2 440 | 1 153 |
-| + dépenses | 105 044 | 1 608 | 106 652 | 102 458 | -4 194 |
-| + recettes | 101 794 | 1 265 | 103 059 | 100 018 | -3 041 |
+| › dépenses | 105 044 | 1 608 | 106 652 | 102 458 | -4 194 |
+| › recettes | 101 794 | 1 265 | 103 059 | 100 018 | -3 041 |
 | Comptes de commerce |  |  |  |  |  |
 | › solde | -32 | 343 | 311 | 217 | -94 |
 | › Comptes d'opérations monétaires (hors |  |  |  |  |  |
@@ -1517,10 +1517,10 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 | ›› | - Épargne | 696 968 388,44 |  |  | 41 714 085,56 |
 | ›› | - Majoration de rentes | 194 722 957,00 |  |  |  |
 | ›› Enseignement scolaire |  | 61 855 502 591,75 |  |  | 19 105 142,25 |
-| ›› | - Enseignement scolaire public du |  |  |  | 4 385 493,69 |
-| + | premier degré | 18 083 627 916,31 |  |  |  |
-| ›› | - Enseignement scolaire public du |  |  |  | 2 487 340,98 |
-| + | second degré | 29 340 516 734,02 |  |  |  |
+| ›› | - Enseignement scolaire public du premier degré |  |  |  | 4 385 493,69 |
+| + |  | 18 083 627 916,31 |  |  |  |
+| ›› | - Enseignement scolaire public du second degré |  |  |  | 2 487 340,98 |
+| + |  | 29 340 516 734,02 |  |  |  |
 | ›› | - Vie de l'élève | 3 924 304 404,92 |  |  | 433 323,08 |
 | › | - Enseignement privé du premier et du second degrés | 7 035 166 531,12 |  |  | 1 202 746,88 |
 | › | - Soutien de la politique de l'éducation nationale | 2 140 656 671,59 |  |  | 8 971 990,41 |

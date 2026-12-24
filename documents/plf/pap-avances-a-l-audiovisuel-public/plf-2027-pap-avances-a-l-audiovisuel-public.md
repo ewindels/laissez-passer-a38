@@ -2136,28 +2136,28 @@ Indicateur de suivi 2-2-1 : suivi des audiences broadcast (radio / TV) par zone 
 | Afrique |  |  |  |  |  |  |  |  |  |  |
 | francophone / | millions / |  |  |  |  | 34,1 | 33,1 | 32,3 | stable | stable |
 | Océan Indien | semaines | 26,2 | 27,8 | 28,1 | 27,6 |  |  |  |  |  |
-| Afrique non francophone | millions / |  |  |  |  | 12,7 |  |  | Stable | stable |
-| + | semaines | 8,9 | 11,3 | 11,4 | 12,4 |  | 13,6 | 13,9 |  |  |
-| Afrique du Nord et Moyen-Orient | millions / |  |  |  |  | 22,4 |  |  |  |  |
-| + | semaines | 23,9 | 26,6 | 23,4 | 21 |  | 20,9 | 18,3 | stable | stable |
-| + | millions / |  |  |  |  | 8,5 |  |  |  |  |
+| Afrique non francophone | millions / semaines |  |  |  |  | 12,7 |  |  | Stable | stable |
+| + |  | 8,9 | 11,3 | 11,4 | 12,4 |  | 13,6 | 13,9 |  |  |
+| Afrique du Nord et Moyen-Orient | millions / semaines |  |  |  |  | 22,4 |  |  |  |  |
+| + |  | 23,9 | 26,6 | 23,4 | 21 |  | 20,9 | 18,3 | stable | stable |
+|  | millions / |  |  |  |  | 8,5 |  |  |  |  |
 | Europe | semaines | 6,4 | 7,5 | 9,3 | 10 |  | 8,3 | 9,8 | stable | stable |
 | Autres zones |  |  |  |  |  |  |  |  |  |  |
 | mesurées (Asie, Amérique latine, |  |  |  |  |  | 21,6 |  |  |  |  |
 | Canada principalement) | millions / semaines | 21,6 | 25,3 | 25,7 | 30,7 |  | 25,6 | 34,2 | stable | stable |
-| + | millions / |  |  |  |  | 60,8 |  |  |  |  |
+|  | millions / |  |  |  |  | 60,8 |  |  |  |  |
 | RFI | semaines | 46,5 | 58,1 | 61,4 | 59,5 |  | 72,2 | 70,8 | stable | stable |
 | Afrique francophone | millions / semaines | 28,2 | 29 ,8 | 33,6 | 32,8 | 32,8 | 33,1 | 32,6 | stable | stable |
 | Afrique non francophone | millions / semaines | 11,2 | 11,0 | 11,0 | 5,8 | 6,5 | 6,9 | 7,1 | stable | stable |
 | Europe | millions / semaines | 1,5 | 1,3 | 1,5 | 2,4 | 2,2 | 2,2 | 2,3 | stable | stable |
-| + | millions / |  |  |  |  | 2,6 | 1,5 | 0,4** | stable | stable |
+|  | millions / |  |  |  |  | 2,6 | 1,5 | 0,4** | stable | stable |
 | Maghreb | semaines | 0,9 | 2,0 | 2,3 | 1,8 |  |  |  |  |  |
-| + | millions / semaines |  |  |  |  | 0,1 | 0 | 0 | Stable | stable |
+|  | millions / semaines |  |  |  |  | 0,1 | 0 | 0 | Stable | stable |
 | Asie |  | 1,4 | 1 | 0,1 | 0,1 |  |  |  |  |  |
 | Amérique latine / Caraïbes | millions / semaines | 3,4 | 13,0 | 13,0 | 16,6 | 16,6 | 28,4 | 28,4 | stable | stable |
 | MCD | millions / semaines | 9,8 | 9,3 | 10,4 | 9,2 | 7,6 | 5,5 | 4,5 | stable | stable |
 | Moyen-Orient | millions / semaines | 7 | 5,4 | 6,3 | 5,9 | 4,4 | 3,4 | 3,2 | stable | stable |
-| + | millions / |  |  |  |  | 3,2* | 2,2 | 1,3* | stable | stable |
+|  | millions / |  |  |  |  | 3,2* | 2,2 | 1,3* | stable | stable |
 | Maghreb-Afrique | semaines | 2,6 | 3,8 | 4,0 | 3,3* |  |  |  |  |  |
 <!-- /tableau -->
 

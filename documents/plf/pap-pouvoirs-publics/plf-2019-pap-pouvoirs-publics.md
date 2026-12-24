@@ -187,8 +187,8 @@ Présentation du budget 2019
 | DEPENSES | BUDGET 2018 › AE | CP | BUDGET 2019 › AE | CP | Part dans le budget › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1-Personnels | 69 100 000 | 69 100 000 | 71 500 000 | 71 500 000 | 67,19 % | 66,96 % |
-| + mis à disposition | 56 700 000 | 56 700 000 | 58 205 621 | 58 205 621 |  |  |
-| + contractuels | 12 400 000 | 12 400 000 | 13 294 379 | 13 294 379 |  |  |
+| mis à disposition | 56 700 000 | 56 700 000 | 58 205 621 | 58 205 621 |  |  |
+| contractuels | 12 400 000 | 12 400 000 | 13 294 379 | 13 294 379 |  |  |
 | 2- Fonctionnement | 15 000 000 | 15 000 000 | 14 853 500 | 15 534 500 | 13,96 % | 14,55 % |
 | Action présidentielle | 3 055 000 | 3 055 000 | 2 620 000 | 2 620 000 |  |  |
 | › Activité diplomatique | 1 305 000 | 1 305 000 | 700 000 | 700 000 |  |  |
@@ -201,9 +201,9 @@ Présentation du budget 2019
 | › Sécurité | 230 000 | 230 000 | 600 000 | 714 500 |  |  |
 | › Action sociale | 802 000 | 802 000 | 800 000 | 800 000 |  |  |
 | 3- Déplacements présidentiels | 14 300 000 | 14 300 000 | 15 000 000 | 15 050 000 | 14,10 % | 14,09 % |
-| + déplacements diplomatiques | 5 436 000 | 5 436 000 | 5 900 000 | 5 900 000 |  |  |
-| + déplacements hors action diplomatique | 2 935 000 | 2 935 000 | 1 900 000 | 1 950 000 |  |  |
-| + avions ETEC | 5 929 000 | 5 929 000 | 7 200 000 | 7 200 000 |  |  |
+| déplacements diplomatiques | 5 436 000 | 5 436 000 | 5 900 000 | 5 900 000 |  |  |
+| déplacements hors action diplomatique | 2 935 000 | 2 935 000 | 1 900 000 | 1 950 000 |  |  |
+| avions ETEC | 5 929 000 | 5 929 000 | 7 200 000 | 7 200 000 |  |  |
 | 4- Investissement | 5 800 000 | 5 910 000 | 5 065 500 | 4 695 500 | 4,76 % | 4,40 % |
 | TOTAL | 104 200 000 | 104 310 000 | 106 419 000 | 106 780 000 | 100,00 % | 100,00 % |
 <!-- /tableau -->
@@ -215,13 +215,13 @@ Présentation du budget 2019
 | --- | --- | --- |
 | Dotation loi de finances | 103 000 000 | 103 000 000 |
 | Produits propres | 1 200 000 | 1 280 000 |
-| + recettes du restaurant | 610 000 | 610 000 |
-| + produits locatifs | 170 000 | 170 000 |
-| + participations des parents aux frais de la crèche | 70 000 | 70 000 |
+| recettes du restaurant | 610 000 | 610 000 |
+| produits locatifs | 170 000 | 170 000 |
+| participations des parents aux frais de la crèche | 70 000 | 70 000 |
 | vente de produits | 70 000 | 0 |
-| + redevances, concessions | 0 | 150 000 |
-| + remboursement de plateaux repas | 30 000 | 50 000 |
-| + ventes de véhicules | 30 000 | 30 000 |
+| redevances, concessions | 0 | 150 000 |
+| remboursement de plateaux repas | 30 000 | 50 000 |
+| ventes de véhicules | 30 000 | 30 000 |
 | autres produits | 220 000 | 200 000 |
 | Prélèvement sur les disponibilités |  | 2 500 000 |
 | TOTAL | 104 200 000 | 106 780 000 |

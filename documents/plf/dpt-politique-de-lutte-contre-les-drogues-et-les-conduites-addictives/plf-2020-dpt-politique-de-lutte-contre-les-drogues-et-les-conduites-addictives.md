@@ -423,12 +423,12 @@ Unité 2017 Réalisation
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 81,6 | 84 | 82 | 84 | 85 | 84 |
-| + b) élèves se déclarant handicapés | % | 61,9 | 72 | 62 | 72 | 75 | 65 |
+| b) élèves se déclarant handicapés | % | 61,9 | 72 | 62 | 72 | 75 | 65 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 17,8 | 13 | 18 | 13 | 16 | 19 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 20,5 | 21 | 20 | 21 | 20 | 19 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 26,9 | 14 | 26 | 14 | 12 | 25 |
-| + b) élèves se déclarant handicapés | % | 40,6 | 35 | 35 | 35 | 30 | 30 |
+| b) élèves se déclarant handicapés | % | 40,6 | 35 | 35 | 35 | 30 | 30 |
 <!-- /tableau -->
 
 Précisions méthodologiques

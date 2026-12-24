@@ -7906,11 +7906,11 @@ Moins de 3 ans
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3 ans |  | 33 |  | 2 |  | 7 | 2 | 44 |
-| + de 3 ans à moins de 6 ans |  |  | 12 |  |  |  |  | 12 |
+| de 3 ans à moins de 6 ans |  |  | 12 |  |  |  |  | 12 |
 | 6 ans |  |  |  | 23 |  | 3 |  | 26 |
-| + de 6 ans à moins de 9 ans |  |  |  |  | 2 |  |  | 2 |
+| de 6 ans à moins de 9 ans |  |  |  |  | 2 |  |  | 2 |
 | 9 ans |  |  |  |  |  | 16 |  | 16 |
-| + au-delà de 9 ans |  |  |  |  |  |  | 8 | 8 |
+| au-delà de 9 ans |  |  |  |  |  |  | 8 | 8 |
 | Total | 9 | 33 | 12 | 25 | 2 | 27 | 10 | 118 |
 <!-- /tableau -->
 

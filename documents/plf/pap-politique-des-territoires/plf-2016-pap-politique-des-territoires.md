@@ -2734,10 +2734,10 @@ L’indicateur 1.1 renseigne la densité d’établissements (pour 1 000 habitan
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les territoires entrepreneurs (a) | nombre étab./1000h | 46,8 | 50,2 | Sans objet | 54,5 | 61 | 66 |
 | dont commerces de détail (a') | nombre étab./1000h | 6,2 | 6,7 | Sans objet | 7,4 | 8,7 | 10 |
-| + toutes catégories confondues dans les unités urbaines ayant un territoire entrepreneurs (b) | nombre étab./1000h | 76,2 | 79,5 | Sans objet | 82,5 | 86 | 89 |
+| toutes catégories confondues dans les unités urbaines ayant un territoire entrepreneurs (b) | nombre étab./1000h | 76,2 | 79,5 | Sans objet | 82,5 | 86 | 89 |
 | dont commerces de détail (b') | nombre étab./1000h | 9,8 | 10,1 | Sans objet | 10,4 | 10,7 | 11 |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -29,4 | -29,3 | -18 | -28 | -25 | -23 |
-| + écart commerces dans les territoires entrepreneurs et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -3,6 | -3,4 | -1 | -3 | -2 | -1 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -29,4 | -29,3 | -18 | -28 | -25 | -23 |
+| écart commerces dans les territoires entrepreneurs et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -3,6 | -3,4 | -1 | -3 | -2 | -1 |
 <!-- /tableau -->
 
 <!-- p. 96 -->

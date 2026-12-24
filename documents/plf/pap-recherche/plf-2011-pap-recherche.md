@@ -1393,10 +1393,10 @@ I-Part des étudiants étrangers inscrits en Master et en Doctorat (non titulair
 |  | unité | Périmètre | Réalisé 2006 | Réalisé 2007 | Réalisé 2008 | Réalisé 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | inscrits en 2ème cycle | % | nouveau champ | - | 13,5 | 14,1 | 14,7 |
-| + inscrits en 2ème cycle | % | ancien champ | 14,5 | 15,4 | 16,1 | 16,6 |
+| inscrits en 2ème cycle | % | ancien champ | 14,5 | 15,4 | 16,1 | 16,6 |
 | ... dont étudiants OCDE | % | nouveau champ | - | 2,6 | 2,7 | 2,8 |
 | ... dont étudiants OCDE | % | ancien champ | 2,9 | 2,9 | 3 | 3,1 |
-| + inscrits en 3ème cycle | % | - | 29,3 | 31,4 | 33,4 | 34,7 |
+| inscrits en 3ème cycle | % | - | 29,3 | 31,4 | 33,4 | 34,7 |
 | ... dont étudiants OCDE | % | - | 6,8 | 7 | 7,2 | 7,4 |
 <!-- /tableau -->
 
@@ -1406,10 +1406,10 @@ II-Part des étudiants étrangers inscrits en Master et en Doctorat (non titulai
 |  | périodicité de mesure | Périmètre | Effectifs numérateur | de référence 2007 dénominateur | Effectifs numérateur | de référence 2008 dénominateur | Effectifs numérateur | de référence 2009 dénominateur |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | inscrits en 2ème cycle | Annuelle | nouveau champ | 74 670 | 553 863 | 77 152 | 547 208 | 80 541 | 546 240 |
-| + inscrits en 2ème cycle | Annuelle | ancien champ | 74 231 | 480 669 | 76 745 | 478 098 | 80 126 | 482 975 |
+| inscrits en 2ème cycle | Annuelle | ancien champ | 74 231 | 480 669 | 76 745 | 478 098 | 80 126 | 482 975 |
 | ... dont étudiants OCDE | Annuelle | nouveau champ | 14 400 | 553 863 | 14 756 | 547 208 | 15 167 | 546 240 |
 | ... dont étudiants OCDE | Annuelle | ancien champ | 14 086 | 480 669 | 14 470 | 478 098 | 14 881 | 482 975 |
-| + inscrits en 3ème cycle | Annuelle |  | 22 617 | 71 937 | 23 418 | 70 048 | 24 017 | 69 117 |
+| inscrits en 3ème cycle | Annuelle |  | 22 617 | 71 937 | 23 418 | 70 048 | 24 017 | 69 117 |
 | ... dont étudiants OCDE | Annuelle |  | 5 068 | 71 937 | 5 075 | 70 048 | 5 145 | 69 117 |
 <!-- /tableau -->
 
@@ -11558,15 +11558,15 @@ L’ANR assurera la gestion des fonds suivants :
 | Valorisation – Instituts Carnot | 0,50 | 0,50 | 0,00 |
 | Laboratoires d’excellence | 1,00 | 0,90 | 0,10 |
 | Instituts hospitalo universitaires | 0,85 | 0,68 | 0,17 |
-| + total | 15,35 | 13,48 | 1,87 |
+| total | 15,35 | 13,48 | 1,87 |
 | Programme « Projets thématiques d’excellence » |  |  |  |
 | Equipements d’excellence | 1,00 | 0,60 | 0,40 |
 | Santé et biotechnologie | 1,55 | 1,10 | 0,45 |
-| + total | 2,55 | 1,70 | 0,85 |
+| total | 2,55 | 1,70 | 0,85 |
 | Programme « Instituts thématiques d'excellence en matière d'énergies décarbonnées » |  |  |  |
 | Instituts d'excellence | 1,00 | 0,75 | 0,25 |
-| + total | 1,00 | 0,75 | 0,25 |
-| + total pour l'ensemble des programmes | 18,90 | 15,93 | 2,97 |
+| total | 1,00 | 0,75 | 0,25 |
+| total pour l'ensemble des programmes | 18,90 | 15,93 | 2,97 |
 <!-- /tableau -->
 
 Les objectifs poursuivis par chaque action et les modalités de gestion des crédits et sont détaillés dans des conventions Etat-ANR publiées au Journal officiel. ANRS - AGENCE NATIONALE DE RECHERCHES SUR LE SIDA
@@ -14306,12 +14306,12 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | (A1) RST sur les ressources, les milieux et leur biodiversité | 27 432 | 16 048 |  | 2 355 | 45 835 |
-| + (A2) RST sur les systèmes de production et de transformation associés | 35 803 | 20 946 |  | 3 075 | 59 824 |
-| + (A3) RST sur les systèmes socio-économiques associés | 8 500 | 4 973 |  | 730 | 14 203 |
-| + (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 7 598 | 4 446 |  | 653 | 12 697 |
+| (A2) RST sur les systèmes de production et de transformation associés | 35 803 | 20 946 |  | 3 075 | 59 824 |
+| (A3) RST sur les systèmes socio-économiques associés | 8 500 | 4 973 |  | 730 | 14 203 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 7 598 | 4 446 |  | 653 | 12 697 |
 | (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 18 417 | 10 774 |  | 1 582 | 30 773 |
-| + (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 7 685 | 4 496 |  | 660 | 12 841 |
-| + (A8) Moyens généraux et d’appui à la recherche | 22 648 | 13 250 |  | 1 945 | 37 843 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 7 685 | 4 496 |  | 660 | 12 841 |
+| (A8) Moyens généraux et d’appui à la recherche | 22 648 | 13 250 |  | 1 945 | 37 843 |
 | Total | 128 083 | 74 933 |  | 11 000 | 214 016 |
 <!-- /tableau -->
 

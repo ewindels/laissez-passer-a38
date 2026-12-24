@@ -306,12 +306,12 @@ Ces surfaces ventilées par types de bâtiments sont les suivantes :
 | Superficie bâtiments inventoriés (État, opérateurs et/ou établissements publics nationaux) par type de biens | 31-déc-17 | 31-déc-18 | 31-déc-19 | 31-déc-20 |
 | --- | --- | --- | --- | --- |
 | bureaux | 23 858 990 | 22 210 733 | 22 365 416 | 22 543 680 |
-| + logements | 16 173 076 | 15 984 589 | 17 500 243 | 17 874 424 |
-| + bâtiment d’enseignement | 21 432 372 | 20 912 723 | 19 804 830 | 19 784 315 |
-| + local d’activité | 29 571 911 | 29 299 300 | 28 893 011 | 29 690 099 |
+| logements | 16 173 076 | 15 984 589 | 17 500 243 | 17 874 424 |
+| bâtiment d’enseignement | 21 432 372 | 20 912 723 | 19 804 830 | 19 784 315 |
+| local d’activité | 29 571 911 | 29 299 300 | 28 893 011 | 29 690 099 |
 | bâtiment culturel | 2 927 997 | 2 916 259 | 2 939 449 | 3 684 150 |
-| + culte et monument | 1 300 189 | 1 259 188 | 1 264 833 | 383 346 * |
-| + infrastructure | 3 811 381 | 4 029 154 | 4 027 794 | 353 497 * |
+| culte et monument | 1 300 189 | 1 259 188 | 1 264 833 | 383 346 * |
+| infrastructure | 3 811 381 | 4 029 154 | 4 027 794 | 353 497 * |
 | Total en m² bâtis SUB | 99 075 916 | 96 611 946 | 96 795 576 | 94 313 511 |
 
 *Travaux liés à l’évolution normative des mesurages au regard des règles de gestion (infrastructures portuaires, plateformes aéronautiques, monuments et mémoriaux). Exclusion des biens atypiques qui n’ont pas vocation à être mesurés en m² SUB (2,4 M m² SUB concernés).

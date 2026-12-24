@@ -6302,22 +6302,22 @@ Tableau des autorisations d’engagement et des crédits de paiement (crédits b
 | --- | --- | --- | --- |
 |  | activités et entraînement des forces | 12 080 747 | 11 843 870 |
 |  | systèmes d’information et de commandement | - | - |
-| + | soutien santé et ravitaillement | 118 855 656 | 118 518 707 |
+|  | soutien santé et ravitaillement | 118 855 656 | 118 518 707 |
 | AOP |  |  |  |
 | › | soutien santé-fonctionnement et activité | 88 304 384 | 87 423 769 |
-| + | alimentation | 4 471 591 | 4 383 913 |
-| + | déplacement et transports | 6 772 127 | 6 645 280 |
+| › | alimentation | 4 471 591 | 4 383 913 |
+| › | déplacement et transports | 6 772 127 | 6 645 280 |
 | TOTAL AOP |  | 230 484 505 | 228 815 539 |
 |  | communication et relations publiques | 1 506 465 | 1 484 382 |
-| + | fonctionnement courant | 11 481 225 | 11 369 052 |
-| + | prestations intellectuelles | 2 315 424 | 2 285 417 |
-| + | soutien courant des structures | 24 411 241 | 27 552 920 |
+|  | fonctionnement courant | 11 481 225 | 11 369 052 |
+|  | prestations intellectuelles | 2 315 424 | 2 285 417 |
+|  | soutien courant des structures | 24 411 241 | 27 552 920 |
 |  | soutien des matériels communs | 61 167 | 59 968 |
 | FAS |  |  |  |
 | › | soutien des ressources humaines | 1 872 230 | 1 835 520 |
 | › | location de logements familiaux | - | - |
-| + | énergies : gaz et électricité | - | 12 677 570 |
-| + | mobilité des personnels | 2 715 076 | 2 666 440 |
+| › | énergies : gaz et électricité | - | 12 677 570 |
+| › | mobilité des personnels | 2 715 076 | 2 666 440 |
 | › | subventions et transferts | 323 024 | 316 690 |
 | TOTAL FAS |  | 44 685 852 | 60 247 959 |
 | TOTAL Agrégat fonctionnement |  | 275 170 357 | 289 063 498 |
@@ -6346,13 +6346,13 @@ Pour mémoire, les ressources extrabudgétaires attendues (173,3 M€), en compl
 | AOP | activités et entraînement des forces | - |
 | › | systèmes d’information et de commandement | - |
 |  | soutien santé et ravitaillement | 101 671 268 |
-| + | soutien santé-fonctionnement et activité | 43 392 997 |
+|  | soutien santé-fonctionnement et activité | 43 392 997 |
 |  | alimentation | - |
 |  | déplacement et transports | - |
 | › FAS | communication et relations publiques | 380 218 |
-| + | fonctionnement courant | 9 859 464 |
-| + | prestations intellectuelles | 785 064 |
-| + | soutien courant des structures | 17 136 859 |
+| › | fonctionnement courant | 9 859 464 |
+| › | prestations intellectuelles | 785 064 |
+| › | soutien courant des structures | 17 136 859 |
 | › | soutien des matériels communs | - |
 | › | soutien des ressources humaines | - |
 | › | location de logements familiaux | - |
@@ -13944,10 +13944,10 @@ Le lancement de l’incrément 3 a pu être anticipé fin 2024.
 
 | Opérations | C/L | Avant 2026 | 2026 | 2027 | Après 2027 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
-| Nouveaux kits de numérisation | Commandes | 1342 |  |  |  | 1342 |
-| + (niveaux 4 à 7) | Livraisons | 1342 |  |  |  | 1342 |
-| Nouveaux kits de numérisation | Commandes | 5712 |  |  |  | 5712 |
-| + (hors dalle) | Livraisons | 5152 | 106 |  | 454 | 5712 |
+| Nouveaux kits de numérisation (niveaux 4 à 7) | Commandes Livraisons | 1342 |  |  |  | 1342 |
+| + |  | 1342 |  |  |  | 1342 |
+| Nouveaux kits de numérisation (hors dalle) | Commandes Livraisons | 5712 |  |  |  | 5712 |
+| + |  | 5152 | 106 |  | 454 | 5712 |
 | Rétrofit des | Commandes | 110 | 740 |  |  | 850 |
 | Serveurs de com |  |  |  |  |  |  |
 | › SICS (CIE) | Livraisons |  | 110 | 740 |  | 850 |

@@ -1143,8 +1143,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 | › combattants (ONAC) |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions |  | 60 209 293 | 60 209 293 |  | 60 209 293 | 60 209 293 |
 | + |  | 59 108 011 | 59 108 011 |  | 59 108 011 | 59 108 011 |
-| › 03.36 – Institution nationale des invalides : |  | 13 705 000 | 13 705 000 |  | 20 445 000 | 20 445 000 |
-| + subventions |  | 13 705 000 | 13 705 000 |  | 23 015 000 | 23 015 000 |
+| › 03.36 – Institution nationale des invalides : subventions |  | 13 705 000 | 13 705 000 |  | 20 445 000 | 20 445 000 |
+| + |  | 13 705 000 | 13 705 000 |  | 23 015 000 | 23 015 000 |
 | › 03.37 – Conseil national des communes compagnons de la libération - |  | 1 739 366 | 1 739 366 |  | 1 739 366 | 1 739 366 |
 | + |  | 1 739 366 | 1 739 366 |  | 1 739 366 | 1 739 366 |
 | › Subventions |  |  |  |  |  |  |
@@ -2056,9 +2056,9 @@ Autorisations d’engagement et crédits de paiement (en €)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | -1 | -2 | -3 | (4) =(3) - (1) - (2) | -1 | -2 | -3 | (4) = (3) - (1) - (2) |  |  |  |
 |  | Subventions |  |  |  |  |  |  |  |  | 1 | Opérateur de l’État | 13 705 000 |
-| + OB | de fonctionnement | 13 705 000 | 0 | 13 705 000 | 0 | 13 705 000 | 0 | 13 705 000 | 0 |  |  |  |
+| OB | de fonctionnement | 13 705 000 | 0 | 13 705 000 | 0 | 13 705 000 | 0 | 13 705 000 | 0 |  |  |  |
 |  | Subventions |  |  |  |  |  |  |  |  | 1 | Opérateur de l’État | 9 310 000 |
-| + OB | d’investis-sement | 0 | 0 | 0 | 0 | 6 740 000 | 0 | 9 310 000 | 2 570 000 |  |  |  |
+| OB | d’investis-sement | 0 | 0 | 0 | 0 | 6 740 000 | 0 | 9 310 000 | 2 570 000 |  |  |  |
 | Total |  | 13 705 000 | 0 | 13 705 000 | 0 | 20 445 000 | 0 | 23 015 000 | 2 570 000 |  |  |  |
 <!-- /tableau -->
 
@@ -2420,8 +2420,8 @@ Autorisations d’engagement et crédits de paiement (en €)
 | Niv. | Description | AE › LFI | AE › Prévision FDC/ADP du PAP | AE › Engage-ments hors TF | AE › Écart Utilisation / Prévisions | CP › LFI | CP › Prévision FDC/ADP du PAP | CP › Consom-mation | CP › Écart Consom-mation / Prévisions | Volume | Unité d’œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | -1 | -2 | -3 | (4) =(3) - (1) - (2) | -1 | -2 | -3 | (4) = (3) - (1) -(2) |  |  |  |
-|  | Opérations « lieux |  |  |  |  |  |  |  |  | 230 000 | Nb sépul-tures | 7 |
-| + OB | de mémoire » | 2 150 000 | 0 | 1 697 325 | -452 675 | 2 150 000 | 0 | 1 712 117 | -437 883 |  |  |  |
+| OB | Opérations « lieux de mémoire » |  |  |  |  |  |  |  |  | 230 000 | Nb sépul-tures | 7 |
+| + |  | 2 150 000 | 0 | 1 697 325 | -452 675 | 2 150 000 | 0 | 1 712 117 | -437 883 |  |  |  |
 |  | réalisés par l’État |  |  |  |  |  |  |  |  |  |  |  |
 | › OB | Subventions et transferts | 11 471 689 | 133 473 | 10 397 678 | -1 207 484 | 11 471 689 | 133 473 | 10 397 678 | -1 207 484 | 850 000 | Nb sépul-tures |  |
 | + |  |  |  |  |  |  |  |  |  |  |  | 12 |

@@ -446,14 +446,14 @@ Les dépenses d’hébergement et de logement portées par le programme 177, qui
 | --- | --- | --- | --- |
 | Dépenses de guichet |  |  |  |
 | subvention de l'Etat au FNAL (P109) | 5 535,40 | 5 734,00 | 5 144,00 |
-| + hébergement et logement adapté (P177) | 1124,7 | 1 290,88 | 1 388,28 |
-| + exonérations de cotisations en ZFU/ZRU (P147) | 151,7 | 117,8 | 109,22 |
-| + autres dépenses | 69,9 | 73,4 | 9,43 |
+| hébergement et logement adapté (P177) | 1124,7 | 1 290,88 | 1 388,28 |
+| exonérations de cotisations en ZFU/ZRU (P147) | 151,7 | 117,8 | 109,22 |
+| autres dépenses | 69,9 | 73,4 | 9,43 |
 | Total dépenses de guichet | 6 881,70 | 7 216,08 | 6 650,94 |
 | Dépense discrétionnaires |  |  |  |
 | › aides à la pierre (P135) | 524 | 324,2 | 489,59 |
-| + dispositifs politique de la ville (P147) | 381 | 357,7 | 322,84 |
-| + autres dépenses discrétionnaires | 74,1 | 83,5 | 86,89 |
+| › dispositifs politique de la ville (P147) | 381 | 357,7 | 322,84 |
+| › autres dépenses discrétionnaires | 74,1 | 83,5 | 86,89 |
 | Total dépenses discrétionnaires | 979,1 | 765,4 | 899,32 |
 | Total dépenses d'intervention | 7 860,80 | 7 981,48 | 7 550,26 |
 <!-- /tableau -->

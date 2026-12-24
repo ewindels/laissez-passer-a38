@@ -754,13 +754,13 @@ Source : MAEDI, DG Trésor, Chorus présentation Cour.
 | --- | --- |
 | Exécution 2014 | 197,89 |
 | CAS | 21,33 |
-| + hors CAS | 176,55 |
+| hors CAS | 176,55 |
 | Exécution 2015 | 200,82 |
 | CAS | 20,91 |
-| + hors CAS | 179,89 |
+| hors CAS | 179,89 |
 | Ecart | 2,91 |
 | CAS | -0,42 |
-| + hors CAS | 3,33 |
+| hors CAS | 3,33 |
 <!-- /tableau -->
 
 Source : MAEDI.

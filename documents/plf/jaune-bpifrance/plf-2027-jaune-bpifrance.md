@@ -1038,12 +1038,12 @@ Du point de vue de la comptabilité budgétaire côté Etat, la chronique histor
 <!-- tableau id=p035-t064 pages=35 -->
 |  |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
-| P423 – Accélération de la modernisation des | AE | 7 | 0 | 0 | -90 | -152 |
-| + entreprises | CP | 983 | 411 | 92,5 | 105 | 36 |
-| P424 – Financement des | AE | 3 500 | 13 375 | 4 190 | 0 | 155 |
-| + investissements stratégiques | CP | 845 | 2 595 | 1 870 | 2 497 | 1 569 |
-| P425 – Financement des | AE | 2 425 | 2 220 | 1 363 | 0 | 242 |
-| + écosystèmes de l’innovation | CP | 440 | 1171 | 1 523 | 993 | 520 |
+| P423 – Accélération de la modernisation des entreprises | AE CP | 7 | 0 | 0 | -90 | -152 |
+| + |  | 983 | 411 | 92,5 | 105 | 36 |
+| P424 – Financement des investissements stratégiques | AE CP | 3 500 | 13 375 | 4 190 | 0 | 155 |
+| + |  | 845 | 2 595 | 1 870 | 2 497 | 1 569 |
+| P425 – Financement des écosystèmes de l’innovation | AE CP | 2 425 | 2 220 | 1 363 | 0 | 242 |
+| + |  | 440 | 1171 | 1 523 | 993 | 520 |
 <!-- /tableau -->
 
 Source : RAP de la mission « Investir pour la France de 2030 »
@@ -1224,17 +1224,16 @@ Historique de la consommation d’AE et de CP sur ces programmes au titre de ces
 | Consommation de crédits budgétaires (M€) | Dispositif |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P192 – Recherche et enseignement | FUI | AE | 0 | 0.4 | 0 | 0 | 0 |
-| + supérieur |  | CP | 0 | 33.6 | 0 | 0 | 0 |
+| supérieur |  | CP | 0 | 33.6 | 0 | 0 | 0 |
 | P231 – Vie étudiante | Prêts étudiants | AE CP | 0 0 | 0 0 | 4 6.5 | 3.9 3.9 | 4,6 4,6 |
-| P149 – Agriculture, alimentation, forêt, | RDTEA | AE | Sans objet | Sans objet | Sans objet | Sans objet | 25,9 |
-| + affaires rurales |  | CP |  |  |  |  | 25,9 |
+| P149 – Agriculture, alimentation, forêt, affaires rurales | RDTEA | AE | Sans objet | Sans objet | Sans objet | Sans objet | 25,9 |
+| + |  | CP |  |  |  |  | 25,9 |
 | P362 – Ecologie et | Plan de relance et reprise de projets | AE | 1 517,1 | 2132,2 | 0 | 0 | 0 |
 | P363 – Compétitivité | de Natixis | CP | 992,6 | 783,1 | 426,3 | 507,4 | 326,9 |
-| P134 – Développement des entreprises | Mission French | AE | 0 | 0 | 0 | 4,9 | -1,33 |
-| + et régulations | Tech | CP | 0 | 0 | 0 | 6,3 | 2,1 |
+| P134 – Développement des entreprises et régulations | Mission French Tech | AE | 0 | 0 | 0 | 4,9 | -1,33 |
+| + |  | CP | 0 | 0 | 0 | 6,3 | 2,1 |
 | P103/P364 – Accompagnement des | Fonds de cohésion | AE | 35,7 | 28,8 | 23 | 6,2 | 17,5 |
-| mutations économiques et | sociale |  |  |  |  |  |  |
-| + développement de l’emploi |  | CP | 35,7 | 28,8 | 21,85 | 14,9 | 18 |
+| mutations économiques et développement de l’emploi | sociale | CP | 35,7 | 28,8 | 21,85 | 14,9 | 18 |
 <!-- /tableau -->
 
 Source : RAP du programme P192 – Recherche et enseignement supérieur. RAP du programme P362 – Ecologie. RAP du programme P363 – Compétitivité. RAP du programme P134 – Développement des entreprises et régulations. RAP du programme P103 – Accompagnement des mutations économiques et développement de l’emploi. Direction du budget.
@@ -2076,15 +2075,15 @@ France 2030 (unités et K€)
 | investissements stratégiques | réacteurs modulaires (SMR) d’ici 2035, et soutenir l’innovation de rupture dans la filière | réacteurs nucléaires innovants |  |  |  | 495 353 | 159 399 | 31 935 |
 | Financement des investissements stratégiques | Objectif 1 - Favoriser l’émergence d’une offre française de petits réacteurs modulaires (SMR) d’ici 2035, et soutenir l’innovation de rupture dans la filière | SN Déchets Nucléaires |  |  |  | 71 222 | 33 060 | 9 534 |
 |  |  | Faire de la France le leader |  |  |  |  |  |  |
-| Financement des | Objectif 2 - devenir le leader de | de l'hydrogène décarboné et développer des |  |  |  | 1 490 |  |  |
+| Financement des investissements stratégiques | Objectif 2 - devenir le leader de | de l'hydrogène décarboné et développer des |  |  |  | 1 490 |  |  |
 | + | l’hydrogène vert et des énergies |  | 4 | 4 | 510 226 |  | 430 641 | 124 787 |
-| + investissements stratégiques | renouvelables | technologies d’ENR à la pointe |  |  |  | 434 |  |  |
+| + | renouvelables | technologies d’ENR à la pointe |  |  |  | 434 |  |  |
 | Financement des investissements stratégiques | Objectif 2 - devenir le leader de l’hydrogène vert et des énergies renouvelables | SA Systèmes énergétiques et Énergies renouvelables |  |  |  | 10 362 | 2 590 |  |
 | Financement des | Objectif 4 - Produire près de 2 | Produire autant de véhicules zéro émission, |  |  |  |  |  |  |
 | investissements stratégiques | millions de véhicules électriques et hybrides | en Frence en 2030 que de véhicules thermiques à la fin des années 2010 | 10 | 30 | 36 704 | 910 209 | 414 524 | 124 091 |
-| Financement des | Objectif 4 - Produire près de 2 |  |  |  |  | 2 012 |  |  |
+| Financement des investissements stratégiques investissements stratégiques | Objectif 4 - Produire près de 2 |  |  |  |  | 2 012 |  |  |
 | + | millions de véhicules électriques et | SA Batteries | 2 | 2 | 68 099 |  | 684 956 | 274 310 |
-| + investissements stratégiques investissements stratégiques | hybrides hybrides |  |  |  |  | 234 |  |  |
+| + | hybrides hybrides |  |  |  |  | 234 |  |  |
 | Financement des investissements stratégiques | Objectif 5 - Produire en France, d’ici 2030, le premier avion bas-carbone | Concevoir un avion bas carbone pour 2035 | 1 | 3 | 3 321 | 71 979 | 33 785 | 15 170 |
 | Financement des | Objectif 6 - Investir dans une | Engager la troisième révolution agricole et |  |  |  |  |  |  |
 | investissements stratégiques | alimentation saine, durable et traçable | construire les chaînes alimentaires de demain en France en 2030 | 5 | 5 | 13 106 | 310 032 | 93 467 | 35 028 |
@@ -2588,13 +2587,13 @@ Aides pour le levier startups innovantes bottom up (en unité et K€)
 | Concours Innovation i-Nov | Concours d’innovation i-Nov n°13 |  |  |  | 23 422 | 8 353 | 4 834 |
 | Concours Innovation i-Nov i-DEMO | Concours d’innovation i-Nov n°14 | 19 | 19 | 20 471 | 20 471 | 4 454 | 4 454 |
 |  | CORAM 2021 |  |  |  | 91 424 | 65 525 | 9 802 |
-| + i-DEMO i-DEMO | CORIFER 2021 |  |  |  | 43 518 | 25 819 | 3 630 |
+| i-DEMO i-DEMO | CORIFER 2021 |  |  |  | 43 518 | 25 819 | 3 630 |
 |  | CORIMER 2022 |  |  |  | 36 824 | 19 158 | 2 668 |
-| + i-DEMO i-DEMO | i-Démo - soutien aux projets structurants de R&D |  |  |  | 209 894 | 117 399 | 30 105 |
+| i-DEMO i-DEMO | i-Démo - soutien aux projets structurants de R&D |  |  |  | 209 894 | 117 399 | 30 105 |
 | + | i-Démo 2022 | 2 | 5 | 19 895 | 250 732 | 110 542 | 70 233 |
-| + i-DEMO i-DEMO | i-Démo 2023 | 20 | 41 | 76 635 | 197 358 | 48 428 | 31 423 |
+| i-DEMO i-DEMO | i-Démo 2023 | 20 | 41 | 76 635 | 197 358 | 48 428 | 31 423 |
 |  | i-Démo 2024 | 3 | 3 | 9 018 | 9 018 | 869 | 869 |
-| + i-DEMO | i-Démo Europe |  |  |  | 8 849 | 3 301 | 751 |
+| i-DEMO | i-Démo Europe |  |  |  | 8 849 | 3 301 | 751 |
 | Première usine | 1ère usine | 16 | 16 | 113 811 | 422 623 | 119 564 | 51 131 |
 | Sociétés de Recherche sous Contrat | Sociétés de recherche sous contrat 2023-2026 |  |  |  | 7 538 | 4 324 | 1 458 |
 | Total |  |  |  |  | 1 627 |  | 271 |

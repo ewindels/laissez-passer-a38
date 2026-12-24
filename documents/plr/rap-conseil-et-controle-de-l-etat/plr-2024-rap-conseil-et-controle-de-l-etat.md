@@ -4110,13 +4110,13 @@ Dépenses logistiques : 3,31 M€
 | en M€ | CP |
 | --- | --- |
 | coût de maintenance et de renouvellement du parc automobile | 0,68 |
-| + frais de changement de résidence | 0,21 |
-| + accueil physique et téléphonique | 0,49 |
-| + achat ou location de mobilier | 0,27 |
+| frais de changement de résidence | 0,21 |
+| accueil physique et téléphonique | 0,49 |
+| achat ou location de mobilier | 0,27 |
 | fournitures de bureau et achat de papier | 0,21 |
-| + frais d’affranchissement et de courrier | 0,19 |
-| + acquisition et maintenance de matériels techniques (dont visioconférence, sonorisation, vidéos) | 0,18 |
-| + frais de logistiques et entretien divers | 1,08 |
+| frais d’affranchissement et de courrier | 0,19 |
+| acquisition et maintenance de matériels techniques (dont visioconférence, sonorisation, vidéos) | 0,18 |
+| frais de logistiques et entretien divers | 1,08 |
 | Total | 3,31 |
 <!-- /tableau -->
 

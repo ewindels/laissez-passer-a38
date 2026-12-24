@@ -2307,25 +2307,25 @@ La différence entre les montants du tableau ci-dessus et le détail présenté 
 | Centre de crise | 1,60 | 1,60 | 2,90 | 2,01 |
 | dont dépenses exécutées sur l'action 7 |  |  | 0,40 | 0,40 |
 | Cabinets | 7,35 | 7,35 | 8,00 | 7,78 |
-| + déplacements ministériels | 4,93 | 4,93 | 5,17 | 4,96 |
-| + frais à l'Hôtel du ministre liés à des voyages officiels en France | 0,00 | 0,00 | 0,20 | 0,20 |
-| + dépenses de fonctionnement à hôtel ministre | 2,42 | 2,42 | 2,42 | 2,41 |
+| déplacements ministériels | 4,93 | 4,93 | 5,17 | 4,96 |
+| frais à l'Hôtel du ministre liés à des voyages officiels en France | 0,00 | 0,00 | 0,20 | 0,20 |
+| dépenses de fonctionnement à hôtel ministre | 2,42 | 2,42 | 2,42 | 2,41 |
 | dépenses des cabinets à l'extérieur de l'Hôtel du ministre | 0,00 | 0,00 | 0,21 | 0,21 |
 | Protocole | 29,93 | 29,51 | 25,57 | 25,12 |
-| + visites de chefs d'Etat | 2,33 | 1,91 | 1,41 | 1,41 |
-| + accueil de personnalités (Aéroports de Paris) | 1,49 | 1,49 | 1,41 | 1,23 |
-| + frais liés aux déplacements à l'étranger du Premier ministre | 1,67 | 1,67 | 0,52 | 0,83 |
+| visites de chefs d'Etat | 2,33 | 1,91 | 1,41 | 1,41 |
+| accueil de personnalités (Aéroports de Paris) | 1,49 | 1,49 | 1,41 | 1,23 |
+| frais liés aux déplacements à l'étranger du Premier ministre | 1,67 | 1,67 | 0,52 | 0,83 |
 | conférences et sommets internationaux | 22,83 | 22,83 | 19,27 | 18,99 |
-| + interprétation et traductions | 0,89 | 0,89 | 0,82 | 0,81 |
-| + missions liées à des voyages officiels | 0,72 | 0,72 | 1,41 | 1,13 |
-| + voyages du Premier ministre à l'étranger exécutés sur l'action 7 | 0,00 | 0,00 | 1,07 | 1,07 |
+| interprétation et traductions | 0,89 | 0,89 | 0,82 | 0,81 |
+| missions liées à des voyages officiels | 0,72 | 0,72 | 1,41 | 1,13 |
+| voyages du Premier ministre à l'étranger exécutés sur l'action 7 | 0,00 | 0,00 | 1,07 | 1,07 |
 | crédits transférés au Centre de conférence pour la Conférence des ambassadeurs |  |  | -0,35 | -0,35 |
 | Communication | 3,74 | 3,74 | 5,19 | 3,69 |
-| + acquisition d'ouvrages, de documentation, d'abonnements | 1,60 | 1,60 | 3,15 | 1,68 |
-| + publications de promotion de la France à l'étranger | 0,95 | 0,95 | 0,59 | 0,54 |
-| + autres actions de communication (internet…) | 0,55 | 0,55 | 0,76 | 0,76 |
+| acquisition d'ouvrages, de documentation, d'abonnements | 1,60 | 1,60 | 3,15 | 1,68 |
+| publications de promotion de la France à l'étranger | 0,95 | 0,95 | 0,59 | 0,54 |
+| autres actions de communication (internet…) | 0,55 | 0,55 | 0,76 | 0,76 |
 | invitations de journalistes étrangers | 0,64 | 0,64 | 0,63 | 0,63 |
-| + communication du secrétaire d'Etat aux affaires européennes budgétée sur l'action 2 et exécutée sur l'action 1 |  |  | 0,04 | 0,07 |
+| communication du secrétaire d'Etat aux affaires européennes budgétée sur l'action 2 et exécutée sur l'action 1 |  |  | 0,04 | 0,07 |
 | Total | 42,62 | 42,20 | 41,70 | 38,67 |
 | Total exécuté sur l'action 1 | 42,62 | 42,20 | 40,23 | 37,20 |
 <!-- /tableau -->
@@ -2401,11 +2401,11 @@ Les crédits d’intervention destinés au cabinet du ministre représentaient 1
 |  | LFI 2009 | LFI 2009 | Exécution 2009 | Exécution 2009 |
 | --- | --- | --- | --- | --- |
 | Cabinets | 2,63 | 2,63 | 2,04 | 2,04 |
-| + subventions cabinet du Ministre | 1,02 | 1,02 | 0,96 | 0,96 |
-| + interventions de la Direction de la prospective | 0,49 | 0,49 | 0,42 | 0,42 |
+| subventions cabinet du Ministre | 1,02 | 1,02 | 0,96 | 0,96 |
+| interventions de la Direction de la prospective | 0,49 | 0,49 | 0,42 | 0,42 |
 | Programme d'invitation des personnalités d'avenir | 1,11 | 1,11 | 0,65 | 0,65 |
 | Communication | 0,36 | 0,36 | 0,35 | 0,35 |
-| + subventions associations presse diplomatique | 0,36 | 0,36 | 0,35 | 0,35 |
+| subventions associations presse diplomatique | 0,36 | 0,36 | 0,35 | 0,35 |
 | TOTAL | 2,99 | 2,99 | 2,38 | 2,38 |
 | subvention parlementaire et Centre d'information sur les institutions européennes budgété sur l'action 2 et exécuté sur l'action 1 |  |  | 0,36 | 0,36 |
 <!-- /tableau -->
@@ -2695,7 +2695,7 @@ FONCTIONNEMENT COURANT DES SERVICES D’ADMINISTRATION CENTRALE
 |  | 5,7 | 5,8 | 6,47 | 6,47 |
 | fonctionnement des services nantais fonctionnement du centre de conférences internationales | 1,4 | 1,5 | 2,1 | 2,1 |
 | + | 1,1 | 0,8 | 1,4 | 1,4 |
-| + fonctionnement CNEMA et CAP frais de représentation des services | 0,1 | 0,1 | 0,1 | 0,1 |
+| fonctionnement CNEMA et CAP frais de représentation des services | 0,1 | 0,1 | 0,1 | 0,1 |
 | + | 0,6 | 0,6 | 0,6 | 0,6 |
 | dont crédits consommés sur l'action 1 frais de justice |  |  | 0,5 | 0,5 |
 | + | 0,9 | 0,9 | 0,7 | 0,7 |
@@ -2787,15 +2787,15 @@ IMMOBILIER
 |  | LFI 2009 › AE | LFI 2009 › CP | Exécution 2009 › AE | Exécution 2009 › CP |
 | --- | --- | --- | --- | --- |
 | entretien et maintenance Nantes | 0,6 | 0,6 | 0,8 | 0,6 |
-| + entretien et maintenance Paris | 3,0 | 3,0 | 12,2 | 3,9 |
-| + locations, charges, impôts Nantes | 0,3 | 0,3 | 3,5 | 0,2 |
-| + locations, charges, impôts Paris | 3,1 | 3,1 | 0,2 | 3,5 |
+| entretien et maintenance Paris | 3,0 | 3,0 | 12,2 | 3,9 |
+| locations, charges, impôts Nantes | 0,3 | 0,3 | 3,5 | 0,2 |
+| locations, charges, impôts Paris | 3,1 | 3,1 | 0,2 | 3,5 |
 | énergie Nantes | 0,6 | 0,6 | 0,6 | 0,6 |
-| + énergie Paris | 2,1 | 2,1 | 2,7 | 2,5 |
-| + décoration et patrimoine | 0,5 | 0,5 | 2,1 | 1,4 |
-| + loyers budgétaires Paris | 17,9 | 17,9 | 18,3 | 18,3 |
+| énergie Paris | 2,1 | 2,1 | 2,7 | 2,5 |
+| décoration et patrimoine | 0,5 | 0,5 | 2,1 | 1,4 |
+| loyers budgétaires Paris | 17,9 | 17,9 | 18,3 | 18,3 |
 | loyers budgétaires Nantes | 2,8 | 2,8 | 2,8 | 2,8 |
-| + total | 30,8 | 30,8 | 43,2 | 33,7 |
+| total | 30,8 | 30,8 | 43,2 | 33,7 |
 <!-- /tableau -->
 
 La LFI 2009 prévoyait 30,8 M€ en AE=CP pour 2009. La consommation constatée est supérieure de 3 M€. Ce décalage provient : -du dégel de l’amendement gouvernemental à hauteur de 2 M€, -des reports de crédits de 2008 sur 2009, -de l’exécution sur l’action 6 d’un loyer budgétaire prévu sur l’action 7. L’écart de 9 M€ constaté entre les AE inscrites en LFI pour l’entretien et la maintenance et l’exécution est dû à l’engagement du marché multiservice en septembre 2009. Le marché concerne des prestations de service exécutées sur les différents sites parisiens. Ses prestations s'étendent à plusieurs domaines : sécurité, entretien, nettoyage des sites, déménagement, gestion des déchets, gestion des agents d’accueil. La maintenance des locaux nantais n’est pas comprise dans ce contrat et nécessite donc le maintien d’un marché distinct. Le décalage en CP est compensé par le dégel de l’amendement gouvernemental. Le dépassement affiché par les dépenses d’énergie s’explique principalement par l’occupation simultanée pendant un trimestre de plusieurs sites (Convention, La Pérouse et rue Monsieur) et par la surconsommation liée aux travaux. Des crédits de titre 3 ont également été affectés au lancement du marché « outil de suivi des fluides » qui a été notifié en octobre 2009. Le montant du marché s’élève à 0,1 M€. L'exécution des loyers budgétaires est supérieure à la prévision car le loyer de la représentation permanente française auprès de l'OCDE, budgété sur l'action 7, a été imputé sur l'action 6. SECURITE
@@ -2805,7 +2805,7 @@ La LFI 2009 prévoyait 30,8 M€ en AE=CP pour 2009. La consommation constatée 
 | --- | --- | --- | --- | --- |
 | sécurité passive centrale sécurité passive des postes | 3,2 | 3,6 | 2,2 | 2,1 |
 | + | 4 | 4,6 | 9,6 | 5,4 |
-| + sécurité passive des postes exécutée sur l'action 7 |  |  | 1,6 | 1,6 |
+| sécurité passive des postes exécutée sur l'action 7 |  |  | 1,6 | 1,6 |
 | Total sécurité passive | 7,2 | 8,2 | 13,4 | 9,2 |
 | Missions de renfort | 3,8 | 3,8 | 5,2 | 4,5 |
 | Frais de déménagement des gendarmes | 3,3 | 3,3 | 2,8 | 2,8 |
@@ -2843,9 +2843,9 @@ Dépenses d’informatique
 |  | LFI 2009 › AE | LFI 2009 › CP | Exécution 2009 › AE | Exécution 2009 › CP |
 | --- | --- | --- | --- | --- |
 | exploitation (salle des machines informatiques) | 1,2 | 2 | 0,8 | 1,6 |
-| + matériels et infrastructures de communication projets applicatifs (développement de logiciels et leur maintenance) | 5,6 | 15,8 | 22,4 | 20,1 |
+| matériels et infrastructures de communication projets applicatifs (développement de logiciels et leur maintenance) | 5,6 | 15,8 | 22,4 | 20,1 |
 | + | 8,4 | 8,1 | 8,3 | 7,8 |
-| + pilotage crédits informatiques consommés sur l'action 7 | 0,3 | 0,3 | 0,2 | 0,2 |
+| pilotage crédits informatiques consommés sur l'action 7 | 0,3 | 0,3 | 0,2 | 0,2 |
 |  |  |  | 3,4 | 3,4 |
 | Total T3 Total exécuté sur l'action 6 | 15,6 | 26,2 | 35 | 33,1 |
 | + | 31,6 |  |  | 29,7 |
@@ -2955,20 +2955,20 @@ La différence entre les montants du tableaux ci-dessus et le détail présenté
 |  | LFI 2009 › AE | LFI 2009 › CP | Exécution 2009 › AE | Exécution 2009 › CP |
 | --- | --- | --- | --- | --- |
 | Fonctionnement des ambassades | 69,81 | 69,81 | 74,99 | 74,99 |
-| + fonctionnement courant (dont charges et énergie) | 44,46 | 44,46 | 46,92 | 46,92 |
+| fonctionnement courant (dont charges et énergie) | 44,46 | 44,46 | 46,92 | 46,92 |
 | RP OCDE et UNESCO (frais de représentation) | 0,10 | 0,10 | 0,08 | 0,08 |
-| + frais de représentation | 10,70 | 10,70 | 9,83 | 9,83 |
-| + voyages et missions statutaires | 10,75 | 10,75 | 10,12 | 10,12 |
-| + petits matériels | 1,50 | 1,50 | 5,20 | 5,20 |
+| frais de représentation | 10,70 | 10,70 | 9,83 | 9,83 |
+| voyages et missions statutaires | 10,75 | 10,75 | 10,12 | 10,12 |
+| petits matériels | 1,50 | 1,50 | 5,20 | 5,20 |
 | consommables informatiques | 1,20 | 1,20 | 1,57 | 1,57 |
-| + formation linguistique | 0,40 | 0,40 | 0,52 | 0,52 |
-| + achats en France et maison de Rio | 0,70 | 0,70 | 0,75 | 0,75 |
+| formation linguistique | 0,40 | 0,40 | 0,52 | 0,52 |
+| achats en France et maison de Rio | 0,70 | 0,70 | 0,75 | 0,75 |
 | Immobilier à l'étranger | 29,60 | 29,60 | 33,50 | 33,50 |
-| + entretien, maintenance à l'étranger | 4,83 | 4,83 | 8,60 | 8,60 |
-| + locations à l'étranger | 19,50 | 19,50 | 20,00 | 20,00 |
-| + loyers budgétaires à l'étranger | 5,27 | 5,27 | 4,90 | 4,90 |
+| entretien, maintenance à l'étranger | 4,83 | 4,83 | 8,60 | 8,60 |
+| locations à l'étranger | 19,50 | 19,50 | 20,00 | 20,00 |
+| loyers budgétaires à l'étranger | 5,27 | 5,27 | 4,90 | 4,90 |
 | Changements de résidence | 24,00 | 24,00 | 20,61 | 20,09 |
-| + voyages et ICR | 24,00 | 24,00 | 20,61 | 20,09 |
+| voyages et ICR | 24,00 | 24,00 | 20,61 | 20,09 |
 | Informatique | 0,00 | 0,00 | 3,24 | 3,42 |
 | Total | 123,41 | 123,41 | 129,10 | 128,57 |
 <!-- /tableau -->
@@ -3003,9 +3003,9 @@ DÉPENSES D’INVESTISSEMENT
 |  | LFI 2009 › AE | LFI 2009 › CP | Exécution 2009 › AE | Exécution 2009 › CP |
 | --- | --- | --- | --- | --- |
 | Fonctionnement des ambassades | 3,10 | 3,10 | 3,05 | 3,05 |
-| + véhicules et gros matériel | 3,10 | 3,10 | 3,05 | 3,05 |
+| véhicules et gros matériel | 3,10 | 3,10 | 3,05 | 3,05 |
 | Immobilier à l'étranger | 6,41 | 6,41 | 1,47 | 2,94 |
-| + entretien lourd à l'étranger | 6,41 | 6,41 | 1,47 | 2,94 |
+| entretien lourd à l'étranger | 6,41 | 6,41 | 1,47 | 2,94 |
 | Total | 9,51 | 9,51 | 4,52 | 5,99 |
 <!-- /tableau -->
 
@@ -5133,11 +5133,11 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- | --- |
 | programme 151 |  |  |  | 81 820 |  | 81 820 |
 | + |  |  |  | 86 098 |  | 86 098 |
-| + programme 185 EGD | 84 877 |  | 168 696 |  | 36 516 | 290 089 |
+| programme 185 EGD | 84 877 |  | 168 696 |  | 36 516 | 290 089 |
 | + | 85 374 |  | 147 201 |  | 16 682 | 249 257 |
 | programme 185 hors EGD | 513 019 |  | 28 422 |  | 50 483 | 591 924 |
 | + | 509 973 |  | 28 593 |  | 34 172 | 572 738 |
-| + programme 209 |  |  | 3 434 |  |  | 3 434 |
+| programme 209 |  |  | 3 434 |  |  | 3 434 |
 | + |  |  | 3 434 |  |  | 3 434 |
 | Total des crédits prévus | 597 896 |  | 200 552 | 81 820 | 86 999 | 967 267 |
 | Total des crédits consommés | 595 347 |  | 179 228 | 86 098 | 50 854 | 911 527 |

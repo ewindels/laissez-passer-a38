@@ -955,10 +955,10 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  |  |  |  | 39 231 | 39 231 |
-| + aménagement des grilles des personnels de droit privé | 51 | personnels administrati fs non cadres |  | 01-2013 | 01 | 39 231 | 39 231 |
+| aménagement des grilles des personnels de droit privé | 51 | personnels administrati fs non cadres |  | 01-2013 | 01 | 39 231 | 39 231 |
 | Mesures indemnitaires |  |  |  |  |  | 90 875 | 90 875 |
-| + extension de la PFR aux agents de catégorie C et ajustements des régimes indemnitaires | 32 | C |  | 01-2013 | 01 | 18 824 | 18 824 |
-| + dispositif d’intéressement des personnels de droit public | 171 | A+,A,B,C et contractuel s de droit public |  | 01-2013 | 01 | 72 051 | 72 051 |
+| extension de la PFR aux agents de catégorie C et ajustements des régimes indemnitaires | 32 | C |  | 01-2013 | 01 | 18 824 | 18 824 |
+| dispositif d’intéressement des personnels de droit public | 171 | A+,A,B,C et contractuel s de droit public |  | 01-2013 | 01 | 72 051 | 72 051 |
 | Total |  |  |  |  |  | 130 106 | 130 106 |
 <!-- /tableau -->
 

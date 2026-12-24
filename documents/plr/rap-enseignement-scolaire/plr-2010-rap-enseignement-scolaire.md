@@ -1023,12 +1023,12 @@ Source : MEN – DGESCO – DEPP Champ : Enseignement public, France métropolit
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % |  | 82,9 (± 3,2) | 85 | 85 | 86 (± 4,2) | 87 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 82,3 (± 4,2) | 84 | 84 | 83,5 (± 5,2) | 85 |
-| + compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % |  | 84,7 (± 3,3) | 87 | 85 | 77,6 (± 4,6) | 89 |
-| + compétence 4 : "B2i école" | % |  | 83,9 (± 8,0) | 86 | 86 | 90,5 (± 5,3) | 88 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 82,3 (± 4,2) | 84 | 84 | 83,5 (± 5,2) | 85 |
+| compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % |  | 84,7 (± 3,3) | 87 | 85 | 77,6 (± 4,6) | 89 |
+| compétence 4 : "B2i école" | % |  | 83,9 (± 8,0) | 86 | 86 | 90,5 (± 5,3) | 88 |
 | compétence 5 : "culture humaniste" | % |  | 75,4 (± 4.7) | 77 | 79 | 81,8 (± 5,8) | 79 |
-| + compétence 6 : "compétences sociales et civiques" | % |  | 90,5 (± 3,2) | 92 | 92 | 91,6 (± 5,3) | 94 |
-| + compétence 7 : "autonomie et initiative" | % |  | 88,5 (± 3,4) | 89 | 89 | 89,6 (± 3,9) | 91 |
+| compétence 6 : "compétences sociales et civiques" | % |  | 90,5 (± 3,2) | 92 | 92 | 91,6 (± 5,3) | 94 |
+| compétence 7 : "autonomie et initiative" | % |  | 88,5 (± 3,4) | 89 | 89 | 89,6 (± 3,9) | 91 |
 | le socle commun | % |  |  |  |  |  | - |
 <!-- /tableau -->
 
@@ -3005,12 +3005,12 @@ Source : MEN – DEPP Champ : Enseignement public, France métropolitaine + DOM 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | la compétence 1 : "maîtrise de la langue française" | % |  | 84,5 (± 2,6) | 85 | 85 | 86,7 (± 3,3) | 86 |
-| + la compétence 2 : "pratique d’une langue vivante étrangère" (niveau A2) | % | 88 | 89,9 | 90 | 90 | 89,8 | 90 |
-| + la compétence 3 : "mathématiques et culture scientifique" | % |  | 78,5 (± 3,2) | 81 | 81 | 78,9 (± 3,8) | 82 |
-| + la compétence 4: "B2i collège" | % | 94,9 | 95,9 | 96 | 96,5 | 95,9 | 97 |
+| la compétence 2 : "pratique d’une langue vivante étrangère" (niveau A2) | % | 88 | 89,9 | 90 | 90 | 89,8 | 90 |
+| la compétence 3 : "mathématiques et culture scientifique" | % |  | 78,5 (± 3,2) | 81 | 81 | 78,9 (± 3,8) | 82 |
+| la compétence 4: "B2i collège" | % | 94,9 | 95,9 | 96 | 96,5 | 95,9 | 97 |
 | la compétence 5 : "culture humaniste" | % |  | 75,1 (± 3,7) | 76 | 76 | 77 (± 4,5) | 78 |
-| + la compétence 6 : "compétences sociales et civiques" | % |  | 87,4 (± 2,3) | 88 | 88 | 88,2 (± 3) | 89 |
-| + la compétence 7 : "autonomie et initiative" | % |  | 82,9 (± 2,8) | 84 | 84 | 84,9 (± 3,4) | 86 |
+| la compétence 6 : "compétences sociales et civiques" | % |  | 87,4 (± 2,3) | 88 | 88 | 88,2 (± 3) | 89 |
+| la compétence 7 : "autonomie et initiative" | % |  | 82,9 (± 2,8) | 84 | 84 | 84,9 (± 3,4) | 86 |
 | le socle commun | % |  |  |  |  |  | - |
 <!-- /tableau -->
 
@@ -7034,12 +7034,12 @@ La ligne « le palier 1 du socle commun » a été supprimée au PAP 2011.
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % |  | 82,9 (± 3,2) | 85 | 85 | 86 (± 4,2) | 87 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 82,3 (± 4,2) | 84 | 84 | 83,5 (± 5,2) | 85 |
-| + compétence 3 : "mathématiques et culture scientifique" | % |  | 84,7 (± 3,3) | 87 | 85 | 77,6 (± 4,6) | 89 |
-| + compétence 4 : "B2i école" | % |  | 83,9 (± 8,0) | 86 | 86 | 90,5 (± 5,3) | 88 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % |  | 82,3 (± 4,2) | 84 | 84 | 83,5 (± 5,2) | 85 |
+| compétence 3 : "mathématiques et culture scientifique" | % |  | 84,7 (± 3,3) | 87 | 85 | 77,6 (± 4,6) | 89 |
+| compétence 4 : "B2i école" | % |  | 83,9 (± 8,0) | 86 | 86 | 90,5 (± 5,3) | 88 |
 | compétence 5 : "culture humaniste" | % |  | 75,4 (± 4,7) | 77 | 79 | 81,8 (± 5,8) | 79 |
-| + compétence 6 : "compétences sociales et civiques" | % |  | 90,5 (± 3,2) | 92 | 92 | 91,6 (± 5,3) | 94 |
-| + compétence 7 : "autonomie et initiative" | % |  | 88,5 (± 3,4) | 89 | 89 | 89,6 (± 3,9) | 91 |
+| compétence 6 : "compétences sociales et civiques" | % |  | 90,5 (± 3,2) | 92 | 92 | 91,6 (± 5,3) | 94 |
+| compétence 7 : "autonomie et initiative" | % |  | 88,5 (± 3,4) | 89 | 89 | 89,6 (± 3,9) | 91 |
 | le socle commun | % |  |  |  |  |  | - |
 <!-- /tableau -->
 
@@ -7145,12 +7145,12 @@ Il convient de préciser que l’indicateur 1.3 sera supprimé lorsque l’indic
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % |  | 84,5 (± 2,6) | 85 | 85 | 86,7 (± 3,3) | 86 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 95,5 | 97 | 97 | 97,5 | 96,5 | 98 |
-| + compétence 3 : "mathématiques et culture scientifique" | % |  | 78,5 (± 3,2) | 81 | 81 | 78,9 (± 3,8) | 82 |
-| + compétence 4 : "B2i collège" | % | 98,7 | 99,1 | 99 | 99,2 | 99 | 99 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 95,5 | 97 | 97 | 97,5 | 96,5 | 98 |
+| compétence 3 : "mathématiques et culture scientifique" | % |  | 78,5 (± 3,2) | 81 | 81 | 78,9 (± 3,8) | 82 |
+| compétence 4 : "B2i collège" | % | 98,7 | 99,1 | 99 | 99,2 | 99 | 99 |
 | compétence 5 : "culture humaniste" | % |  | 75,1 (± 3,7) | 76 | 76 | 77 (± 4,5) | 78 |
-| + compétence 6 : "compétences sociales et civiques" | % |  | 87,4 (± 2,3) | 88 | 88 | 88,2 (± 3) | 89 |
-| + compétence 7 : "autonomie et initiative" du socle commun | % |  | 82,9 (± 2,8) | 84 | 84 | 84,9 (± 3,4) | 86 |
+| compétence 6 : "compétences sociales et civiques" | % |  | 87,4 (± 2,3) | 88 | 88 | 88,2 (± 3) | 89 |
+| compétence 7 : "autonomie et initiative" du socle commun | % |  | 82,9 (± 2,8) | 84 | 84 | 84,9 (± 3,4) | 86 |
 | le socle commun | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
@@ -9210,17 +9210,17 @@ Mode de calcul : Pour le premier degré : enquête auprès des inspections acad�
 | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | euro | 1,7 | 1,7 | - |  | 1,7 |
-| + euro | 3,4 | 3,1 | 2,5 | 2,9 | 3,2 |
-| + euro | 6,6 | 4,5 | - |  | 4,1 |
-| + euro | 17,3 | 19,4 | - |  | 16,1 |
+| euro | 3,4 | 3,1 | 2,5 | 2,9 | 3,2 |
+| euro | 6,6 | 4,5 | - |  | 4,1 |
+| euro | 17,3 | 19,4 | - |  | 16,1 |
 | euro | 26,3 | 27,6 | 25 | 27 | 26,4 |
-| + euro | 38,1 | 40,5 | - |  | 40,0 |
-| + euro | 49,4 | 45,5 | - |  | 71,9 |
-| + euro | 59,6 | 57,8 | 85 | 81 | 83,1 |
+| euro | 38,1 | 40,5 | - |  | 40,0 |
+| euro | 49,4 | 45,5 | - |  | 71,9 |
+| euro | 59,6 | 57,8 | 85 | 81 | 83,1 |
 | euro | 74,5 | 84,1 | - |  | 95,9 |
-| + euro | 105,4 | 110,7 | - |  | 102,9 |
-| + euro | 131,5 | 136,2 | 127 | 135 | 134,5 |
-| + euro | 176,3 | 172 | - |  | 166,8 |
+| euro | 105,4 | 110,7 | - |  | 102,9 |
+| euro | 131,5 | 136,2 | 127 | 135 | 134,5 |
+| euro | 176,3 | 172 | - |  | 166,8 |
 | euro | - |  | - |  | - |
 | euro | 171,5 | 156,9 | 160 | 160 | 167,1 |
 | euro | - |  | - |  | - |

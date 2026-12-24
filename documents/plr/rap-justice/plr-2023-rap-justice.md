@@ -7344,10 +7344,10 @@ MESURES CATÉGORIELLES
 | Revalorisation contractuels corps communs |  | A,B,C | Tous corps communs | 01-2023 | 12 | 211 001 | 211 001 |
 | Alignement IFSE Ile de France sur AC corps spécifiques |  | A | tous corps spécifiques | 01-2023 | 12 | 507 200 | 507 200 |
 | Réexamen quadriennal IFSE corps spécifiques |  | A | Tous corps spécifiques | 01-2023 | 12 | 390 365 | 390 365 |
-| + revalorisation des forfaits de changements de grade |  | A | tous corps spécifiques | 01-2023 | 12 | 1 013 600 | 1 013 600 |
+| revalorisation des forfaits de changements de grade |  | A | tous corps spécifiques | 01-2023 | 12 | 1 013 600 | 1 013 600 |
 | CIA corps communs |  | A, B, C | tous corps communs | 01-2023 | 12 | 258 265 | 258 265 |
 | Plan de requalification de C en B |  | C | AA | 01-2023 | 12 | 12 545 | 12 545 |
-| + revalorisation IFSE CADEC (2ème marche filière sociale) |  | A | CADEC | 05-2023 | 8 | 272 908 | 409 362 |
+| revalorisation IFSE CADEC (2ème marche filière sociale) |  | A | CADEC | 05-2023 | 8 | 272 908 | 409 362 |
 | Revalorisation IFSE Éducateurs et CSE (2ème marche filière sociale) |  | A | Éducateurs, CSE | 05-2023 | 8 | 2 070 147 | 3 105 221 |
 | IFSE vie du dispositif revalorisation quadriennale corps communs |  | A, B, C | tous corps communs | 01-2023 | 12 | 97 232 | 97 232 |
 | IFSE Mayotte et Guyane corps communs |  | A, B, C | tous corps communs | 01-2023 | 12 | 91 353 | 91 353 |
@@ -8601,19 +8601,19 @@ La décomposition des ouvertures et des annulations, fonds de concours inclus, e
 | AE | AE | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ouvertures | rattachement d’un fonds de concours |  |  | 24 359 |  | 24 359 |
-| + | report général |  |  | 132 155 |  | 132 155 |
-| + | total des ouvertures |  |  | 156 514 |  | 156 514 |
-| + Annulations | loi de finances de fin de gestion | 3 219 197 | 880 072 | 2 671 034 | 823 279 | 7 593 582 |
+|  | report général |  |  | 132 155 |  | 132 155 |
+|  | total des ouvertures |  |  | 156 514 |  | 156 514 |
+| Annulations | loi de finances de fin de gestion | 3 219 197 | 880 072 | 2 671 034 | 823 279 | 7 593 582 |
 | › | transfert à un autre programme |  | 2 388 100 |  |  | 2 388 100 |
-| + | total des annulations | 3 219 197 | 3 268 172 | 2 671 034 | 823 279 | 9 981 682 |
+| › | total des annulations | 3 219 197 | 3 268 172 | 2 671 034 | 823 279 | 9 981 682 |
 | Solde |  | -3 219 197 | -3 268 172 | -2 514 520 | -823 279 | -9 825 168 |
 | CP |  | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
 | › Ouvertures | rattachement d’un fonds de concours |  |  | 24 359 |  | 24 359 |
-| + | report général | 4 109 |  |  |  | 4 109 |
-| + | total des ouvertures | 4 109 |  | 24 359 |  | 28 468 |
-| + Annulations | loi de finances de fin de gestion | 3 219 197 | 880 072 | 2 671 034 | 823 279 | 7 593 582 |
+| › | report général | 4 109 |  |  |  | 4 109 |
+| › | total des ouvertures | 4 109 |  | 24 359 |  | 28 468 |
+| › Annulations | loi de finances de fin de gestion | 3 219 197 | 880 072 | 2 671 034 | 823 279 | 7 593 582 |
 | ›› | transfert à un autre programme |  | 2 388 100 |  |  | 2 388 100 |
-| + | total des annulations | 3 219 197 | 3 268 172 | 2 671 034 | 823 279 | 9 981 682 |
+| ›› | total des annulations | 3 219 197 | 3 268 172 | 2 671 034 | 823 279 | 9 981 682 |
 | ›› Solde |  | -3 215 088 | -3 268 172 | -2 646 675 | -823 279 | -9 953 214 |
 <!-- /tableau -->
 
@@ -11860,9 +11860,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et | 0 | 53 | 0 | 0 | 0 | 0 |
+| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | 0 | 53 | 0 | 0 | 0 | 0 |
 | + | 0 | 69 | 0 | 0 | 0 | 0 |
-| + confisqués | 0 | 63 | 0 | 0 | 0 | 0 |
+| + | 0 | 63 | 0 | 0 | 0 | 0 |
 | APIJ - Agence publique pour l'immobilier de la Justice | 0 | 141 | 3 | 0 | 3 | 0 |
 | + | 0 | 164 | 5 | 0 | 5 | 0 |
 | + | 0 | 149 | 4 | 0 | 4 | 0 |

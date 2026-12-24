@@ -1171,11 +1171,11 @@ MISSION CULTURE 57
 |  |  |  |  |  | dont : |  |  |  | 0,00 |
 | dont : |  |  |  | 0,00 |  |  |  |  |  |
 | + |  |  |  |  | reports | 26,23 | 6,26 | 7,16 | 39,66 |
-| + reports | 86,43 | 7,76 | 19,31 | 113,50 |  |  |  |  |  |
+| reports | 86,43 | 7,76 | 19,31 | 113,50 |  |  |  |  |  |
 | + |  |  |  |  | virements | 10,77 | 7,41 | -18,17 | 0,02 |
 | virements transferts | 9,89 | 7,28 | -17,16 | 0,02 |  |  |  |  |  |
 | + | -0,73 | 0,22 | -2,15 | -2,66 | transferts | -0,83 | 0,22 | -2,15 | -2,76 |
-| + décrets d’avances répartition dépenses accidentelles | 11,09 | 10,00 | 0,00 | 21,09 | décrets d’avances | 11,22 | 10,00 | 0,00 | 21,22 |
+| décrets d’avances répartition dépenses accidentelles | 11,09 | 10,00 | 0,00 | 21,09 | décrets d’avances | 11,22 | 10,00 | 0,00 | 21,22 |
 | + | 0,00 |  | 0,00 | 0,00 | répartition dépenses accidentelles | 0,00 |  | 0,00 | 0,00 |
 | Annulations | -0,51 |  | -2,31 | -2,82 | Annulations | -0,21 |  | -2,31 | -2,52 |
 | Fonds de concours et att. produits | 10,66 | 0,26 | 6,59 | 17,52 | Fonds de concours et att. produits | 20,69 | 0,26 | 6,59 | 27,54 |
@@ -1226,15 +1226,15 @@ MISSION CULTURE 59
 | AE (en M€) | Titre 2 › Mise en réserve › initiale | Titre 2 › Mise en réserve › complémentaire | Titre 2 › Mise en réserve › % LFI | Titre 2 › Annulations | Autres titres › LFI 2014 | Autres titres › Mise en réserve › initiale | Autres titres › Mise en réserve › complémentaire | Autres titres › Mise en réserve › % LFI | Autres titres › Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | programme n°175 | 0 | 0 | 0 | 0 | 761,08 | 42,80 | 0 | 5,62% | 32,50 |
-| + programme n°131 |  |  |  |  | 726,52 | 36,95 | 0 | 5,09% | 0 |
-| + programme n°224 | 3,29 | 0 | 0,5% | -1,0 | 430,03 | 23,98 | 0 | 7% | 0 |
+| programme n°131 |  |  |  |  | 726,52 | 36,95 | 0 | 5,09% | 0 |
+| programme n°224 | 3,29 | 0 | 0,5% | -1,0 | 430,03 | 23,98 | 0 | 7% | 0 |
 | Mission | 3,29 |  |  |  |  |  |  |  |  |
 | CP (en M€) | Titre 2 |  |  |  | Autres titres |  |  |  |  |
 |  | Mise en réserve |  |  | Annulations | LFI 2014 | Mise en réserve |  |  | Annulations |
 |  | initiale | complémentaire | % LFI |  |  | initiale | complémentaire | % LFI |  |
 | › programme n°175 | 0 | 0 | 0 | 0 | 746,56 | 41,78 | 0 | 5,60% | 32,50 |
-| + programme n°131 |  |  |  |  | 747,20 | 38,40 | 0 | 5,14% | 0 |
-| + programme n°224 | 3,29 | 0 | 0,5 | -1,0 | 438,17 | 24,55 | 0 | 7% | 0 |
+| › programme n°131 |  |  |  |  | 747,20 | 38,40 | 0 | 5,14% | 0 |
+| › programme n°224 | 3,29 | 0 | 0,5 | -1,0 | 438,17 | 24,55 | 0 | 7% | 0 |
 | Mission |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 

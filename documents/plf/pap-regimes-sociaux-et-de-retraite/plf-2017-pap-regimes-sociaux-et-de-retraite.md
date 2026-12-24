@@ -1653,24 +1653,24 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | PRESENTATION SOMMAIRE DU BUDGET INITIAL 2016 ET DU PROJET DE BUDGET 2017 (A TITRE INDICATIF) DE L’ENIMENK€ | budget initial 2016 | projet de budget 2017 |
 | --- | --- | --- |
 | DEPENSES DE PENSIONS ET PRESTATIONS | 1 629 870 | 1 645 316 |
-| + prestations légales vieillesse | 1 059 349 | 1 040 160 |
-| + prestations d'incapacité permanente | 57 972 | 55 658 |
-| + prestations maladie-maternité-accident du travail-maladies professionnelles et prestations diverses | 381 400 | 396 303 |
+| prestations légales vieillesse | 1 059 349 | 1 040 160 |
+| prestations d'incapacité permanente | 57 972 | 55 658 |
+| prestations maladie-maternité-accident du travail-maladies professionnelles et prestations diverses | 381 400 | 396 303 |
 | action sanitaire et sociale | 7 788 | 7 646 |
-| + participations, contributions et régularisations sur opérations techniques (admissions en non valeur, annulation d'opération sur exercice antérieur, participation et contribution à des f | 52 200 | 47 800 |
-| + onds nationaux ) charges exceptionnelles techniques | 700 | 450 |
-| + provisions pour prestations | 38 790 | 63 215 |
+| participations, contributions et régularisations sur opérations techniques (admissions en non valeur, annulation d'opération sur exercice antérieur, participation et contribution à des f onds nationaux ) charges exceptionnelles techniques | 52 200 | 47 800 |
+| + | 700 | 450 |
+| provisions pour prestations | 38 790 | 63 215 |
 | dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) | 31 671 | 34 084 |
 | RECETTES | 1 629 870 | 1 645 316 |
-| + cotisations et contributions | 154 500 | 155 000 |
-| + compensations inter-régimes-transferts-CSG-FSV-autres | 208 900 | 196 620 |
-| + prise en charge des éxonérations et impôts et taxes (tabacs) | 65 000 | 68 000 |
+| cotisations et contributions | 154 500 | 155 000 |
+| compensations inter-régimes-transferts-CSG-FSV-autres | 208 900 | 196 620 |
+| prise en charge des éxonérations et impôts et taxes (tabacs) | 65 000 | 68 000 |
 | autres produits | 3 450 | 5 400 |
-| + produits exceptionnels | 400 | 350 |
-| + reprises sur amortissements et provisions | 39 400 | 64 150 |
-| + subvention Etat (programme 197) | 824 838 | 828 191 |
+| produits exceptionnels | 400 | 350 |
+| reprises sur amortissements et provisions | 39 400 | 64 150 |
+| subvention Etat (programme 197) | 824 838 | 828 191 |
 | contribution régime général (CNAMTS) | 312 630 | 327 605 |
-| + prélèvement sur réserves | 20 752 | 0 |
+| prélèvement sur réserves | 20 752 | 0 |
 | RESULTAT | 0 | 0 |
 <!-- /tableau -->
 
@@ -1681,20 +1681,20 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | PRESENTATION SOMMAIRE DU BUDGET INITIAL 2016 ET DU PROJET DE BUDGET 2017 (A TITRE INDICATIF) DE LA BRANCHE VIEILLESSE L’ENIMENK€ | budget initial 2016 | projet de budget 2017 |
 | --- | --- | --- |
 | DEPENSES DE PENSIONS ET PRESTATIONS | 1 091 791 | 1 073 810 |
-| + prestations légales vieillesse | 1 059 349 | 1 040 160 |
-| + action sanitaire et sociale | 5 002 | 4 860 |
-| + participations, contributions et régularisations sur opérations techniques | 7 400 | 3 000 |
+| prestations légales vieillesse | 1 059 349 | 1 040 160 |
+| action sanitaire et sociale | 5 002 | 4 860 |
+| participations, contributions et régularisations sur opérations techniques | 7 400 | 3 000 |
 | charges exceptionnelles techniques | 200 | 200 |
-| + provisions pour prestations | 9 990 | 14 700 |
-| + dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) | 9 850 | 10 890 |
+| provisions pour prestations | 9 990 | 14 700 |
+| dépenses de fonctionnement courant (personnel, fonctionnement, informatique, charges exceptionnelles, amortissements et provisions) | 9 850 | 10 890 |
 | RECETTES | 1 091 790 | 1 073 811 |
-| + cotisations et contributions | 113 000 | 113 000 |
-| + compensations inter-régimes-transferts-CSG-FSV-autres | 81 100 | 76 070 |
-| + prise en charge des éxonérations et impôts et taxes (tabacs) | 38 000 | 39 000 |
+| cotisations et contributions | 113 000 | 113 000 |
+| compensations inter-régimes-transferts-CSG-FSV-autres | 81 100 | 76 070 |
+| prise en charge des éxonérations et impôts et taxes (tabacs) | 38 000 | 39 000 |
 | autres produits | 450 | 2 200 |
-| + produits exceptionnels | 250 | 250 |
-| + reprises sur amortissements et provisions | 13 400 | 15 100 |
-| + subvention Etat (programme 197) | 824 838 | 828 191 |
+| produits exceptionnels | 250 | 250 |
+| reprises sur amortissements et provisions | 13 400 | 15 100 |
+| subvention Etat (programme 197) | 824 838 | 828 191 |
 | prélèvement sur réserves | 20 752 | 0 |
 <!-- /tableau -->
 
@@ -1908,10 +1908,10 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l’action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite | 1 215 715 400 |  |
-| + de la caisse autonome nationale de sécurité sociale dans les mines 02 – Régime de retraite de la SEITA | 157 537 690 |  |
-| 03 – Caisse des retraites de l’Imprimerie nationale 04 – Caisse des retraites des régies | 2 242 216 |  |
-| + ferroviaires d’outre-mer 07 – Versements liés à la liquidation de l’ORTF 09 – Contributions exceptionnelles au compte d’affectation spéciale “Pensions” | 250 000 |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines 02 – Régime de retraite de la SEITA | 1 215 715 400 |  |
+| + | 157 537 690 |  |
+| 03 – Caisse des retraites de l’Imprimerie nationale 04 – Caisse des retraites des régies ferroviaires d’outre-mer 07 – Versements liés à la liquidation de l’ORTF 09 – Contributions exceptionnelles au compte d’affectation spéciale “Pensions” | 2 242 216 |  |
+| + | 250 000 |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |
 | Total | 1 375 745 306 |  |
 <!-- /tableau -->
@@ -1923,10 +1923,10 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l’action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite | 1 215 715 400 |  |
-| + de la caisse autonome nationale de sécurité sociale dans les mines 02 – Régime de retraite de la SEITA | 157 537 690 |  |
-| 03 – Caisse des retraites de l’Imprimerie nationale 04 – Caisse des retraites des régies | 2 242 216 |  |
-| + ferroviaires d’outre-mer 07 – Versements liés à la liquidation de l’ORTF 09 – Contributions exceptionnelles au compte d’affectation spéciale “Pensions” | 250 000 |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines 02 – Régime de retraite de la SEITA | 1 215 715 400 |  |
+| + | 157 537 690 |  |
+| 03 – Caisse des retraites de l’Imprimerie nationale 04 – Caisse des retraites des régies ferroviaires d’outre-mer 07 – Versements liés à la liquidation de l’ORTF 09 – Contributions exceptionnelles au compte d’affectation spéciale “Pensions” | 2 242 216 |  |
+| + | 250 000 |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |
 | Total | 1 375 745 306 |  |
 <!-- /tableau -->
@@ -1943,11 +1943,11 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l’action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite | 1 293 463 659 |  |
-| + de la caisse autonome nationale de sécurité sociale dans les mines 02 – Régime de retraite de la SEITA | 160 620 000 |  |
-| 03 – Caisse des retraites de l’Imprimerie | 0 |  |
-| + nationale 04 – Caisse des retraites des régies | 2 422 230 |  |
-| + ferroviaires d’outre-mer 07 – Versements liés à la liquidation de l’ORTF 09 – Contributions exceptionnelles au compte d’affectation spéciale “Pensions” | 280 000 |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines 02 – Régime de retraite de la SEITA | 1 293 463 659 |  |
+| + | 160 620 000 |  |
+| 03 – Caisse des retraites de l’Imprimerie nationale 04 – Caisse des retraites des régies ferroviaires d’outre-mer 07 – Versements liés à la liquidation de l’ORTF 09 – Contributions exceptionnelles au compte d’affectation spéciale “Pensions” | 0 |  |
+| + | 2 422 230 |  |
+| + | 280 000 |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |
 | Total | 1 456 785 889 |  |
 <!-- /tableau -->
@@ -1959,11 +1959,11 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 | Numéro et intitulé de l’action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite | 1 293 463 659 |  |
-| + de la caisse autonome nationale de sécurité sociale dans les mines 02 – Régime de retraite de la SEITA | 160 620 000 |  |
-| 03 – Caisse des retraites de l’Imprimerie | 0 |  |
-| + nationale 04 – Caisse des retraites des régies | 2 422 230 |  |
-| + ferroviaires d’outre-mer 07 – Versements liés à la liquidation de l’ORTF 09 – Contributions exceptionnelles au compte d’affectation spéciale “Pensions” | 280 000 |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines 02 – Régime de retraite de la SEITA | 1 293 463 659 |  |
+| + | 160 620 000 |  |
+| 03 – Caisse des retraites de l’Imprimerie nationale 04 – Caisse des retraites des régies ferroviaires d’outre-mer 07 – Versements liés à la liquidation de l’ORTF 09 – Contributions exceptionnelles au compte d’affectation spéciale “Pensions” | 0 |  |
+| + | 2 422 230 |  |
+| + | 280 000 |  |
 | 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |
 | Total | 1 456 785 889 |  |
 <!-- /tableau -->

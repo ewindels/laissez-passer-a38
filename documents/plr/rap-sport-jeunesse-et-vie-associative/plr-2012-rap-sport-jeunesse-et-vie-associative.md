@@ -4045,12 +4045,12 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Communication pour la promotion du service civique | 197 | 2 460 |  |  | 2 657 |
-| + contrôle et évaluation du service civique | 20 | 543 |  |  | 563 |
-| + développement quantitatif et qualitatif de l’offre des missions de SC | 447 | 131 |  |  | 578 |
+| contrôle et évaluation du service civique | 20 | 543 |  |  | 563 |
+| développement quantitatif et qualitatif de l’offre des missions de SC | 447 | 131 |  |  | 578 |
 | Fonctions support | 244 | 1 290 |  |  | 1 534 |
-| + indemnisation des volontaires et des structures d’accueil | 85 |  | 107 310 |  | 107 395 |
-| + pilotage stratégique | 332 |  |  |  | 332 |
-| + pour mémoire : prévision | 1 427 | 3 454 | 99 476 |  | 104 357 |
+| indemnisation des volontaires et des structures d’accueil | 85 |  | 107 310 |  | 107 395 |
+| pilotage stratégique | 332 |  |  |  | 332 |
+| pour mémoire : prévision | 1 427 | 3 454 | 99 476 |  | 104 357 |
 | Total des crédits prévus | 1 427 | 3 454 | 99 476 |  | 104 357 |
 | Total des crédits consommés | 1 325 | 4 424 | 107 310 |  | 113 059 |
 <!-- /tableau -->
@@ -4174,7 +4174,7 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Méditerranéennes II ) |  |  |  |  |  |
 | Subvention UE - Programme européen Jeunesse en action (PEJA) | 730 | 128 | 10 371 |  | 11 229 |
 | + | 692 | 273 | 11 771 |  | 12 736 |
-| + suvbvention UE - contribution au fonctionnement général |  | 80 |  |  | 80 |
+| suvbvention UE - contribution au fonctionnement général |  | 80 |  |  | 80 |
 | + |  | 80 |  |  | 80 |
 | Total des crédits prévus | 3 596 | 497 | 11 059 | 26 | 15 178 |
 | Total des crédits consommés | 3 244 | 635 | 12 351 | 37 | 16 267 |

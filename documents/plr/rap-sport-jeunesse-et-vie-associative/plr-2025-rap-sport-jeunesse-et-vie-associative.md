@@ -5402,9 +5402,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| SOLIDEO - Société de livraison des équipements olympiques et | 0 | 115 | 3 | 0 | 0 | 0 |
+| SOLIDEO - Société de livraison des équipements olympiques et paralympiques | 0 | 115 | 3 | 0 | 0 | 0 |
 | + | 0 | 33 | 2 | 0 | 0 | 0 |
-| + paralympiques | 0 | 48 | 1 | 0 | 0 | 0 |
+| + | 0 | 48 | 1 | 0 | 0 | 0 |
 | Total | 0 | 115 | 3 | 0 | 0 | 0 |
 | + | 0 | 33 | 2 | 0 | 0 | 0 |
 | + | 0 | 48 | 1 | 0 | 0 | 0 |
@@ -5743,11 +5743,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation › 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | Autorisations d'engagement › Titre 2 * Dépenses de personnel › 20 000 000 19 105 400 | Autorisations d'engagement › Autres titres * › 20 000 000 19 105 400 | Autorisations d'engagement › Total y.c. FdC et AdP › 20 000 000 19 105 400 | Crédits de paiement › Titre 2 * Dépenses de personnel › 9 200 000 8 899 400 | Crédits de paiement › Autres titres * › 9 200 000 8 899 400 | Crédits de paiement › Total y.c. FdC et AdP › 9 200 000 8 899 400 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 02 – Comité d'organisation des Jeux |  |  | 0 |  |  | 0 |
-| + olympiques et paralympiques Alpes |  |  | 0 |  |  | 0 |
+| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes |  |  | 0 |  |  | 0 |
+| + |  |  | 0 |  |  | 0 |
 | 2030 |  |  |  |  |  |  |
-| › 03 – Autres dépenses liées aux Jeux |  |  | 0 |  |  | 0 |
-| + olympiques et paralympiques 2030 |  |  | 0 |  |  | 0 |
+| › 03 – Autres dépenses liées aux Jeux olympiques et paralympiques 2030 |  |  | 0 |  |  | 0 |
+| + |  |  | 0 |  |  | 0 |
 | Total des crédits prévus en LFI * | 0 20 000 000 |  | 20 000 000 | 0 9 200 000 |  | 9 200 000 |
 | Ouvertures / annulations y.c. FdC et AdP | \+600 000 |  | \+600 000 | \+600 000 |  | \+600 000 |
 | Total des crédits ouverts | 0 20 600 000 |  | 20 600 000 | 0 9 800 000 |  | 9 800 000 |

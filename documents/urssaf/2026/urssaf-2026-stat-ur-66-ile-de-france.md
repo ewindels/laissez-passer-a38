@@ -83,16 +83,16 @@ Source : Urssaf, Dares (effectifs intérimaires)
 <!-- tableau id=p001-t602 pages=1 -->
 |  |  | En Niveau › 2026 T2 | Glissement trimestriel › 2025 T4 | Glissement trimestriel › 2026 T1 | Glissement trimestriel › 2026 T2 | Glissement annuel › 2026 T2 |
 | --- | --- | --- | --- | --- | --- | --- |
-|  | Masse salariale | 62 088 | \+ 0,5 % | \+ 0,5 % | \+ 0,2 % | \+ 1,4 % |
-| + Île-de-France | (en millions d'€uros) | 62 319 | \+ 0,9 % | \+ 0,2 % | \+ 0,2 % | \+ 1,6 % |
+| Île-de-France | Masse salariale (en millions d'€uros) | 62 088 | \+ 0,5 % | \+ 0,5 % | \+ 0,2 % | \+ 1,4 % |
+| + |  | 62 319 | \+ 0,9 % | \+ 0,2 % | \+ 0,2 % | \+ 1,6 % |
 |  | Emploi (en milliers) | 5 203 | - 0,15 % | \+ 0,1 % | - 0,05 % | - 0,1 % |
 |  | Salaire moyen par tête | 3 978 | \+ 0,8 % | \+ 0,4 % | \+ 0,1 % | \+ 1,6 % |
-| + | mensuel (en €uros) | 3 993 | \+ 1,3 % | \+ 0,1 % | \+ 0,2 % | \+ 1,7 % |
-|  | Masse salariale | 187 427 | \+ 0,3 % | \+ 0,5 % | \+ 0,3 % | \+ 1,4 % |
-| + France entière | (en millions d'€uros) | 188 119 | \+ 0,96 % | - 0,16 % | \+ 0,4 % | \+ 1,4 % |
+|  | mensuel (en €uros) | 3 993 | \+ 1,3 % | \+ 0,1 % | \+ 0,2 % | \+ 1,7 % |
+| France entière | Masse salariale (en millions d'€uros) | 187 427 | \+ 0,3 % | \+ 0,5 % | \+ 0,3 % | \+ 1,4 % |
+| + |  | 188 119 | \+ 0,96 % | - 0,16 % | \+ 0,4 % | \+ 1,4 % |
 |  | Emploi (en milliers) | 20 229 | - 0,1 % | \+ 0,0 % | - 0,07 % | - 0,3 % |
 |  | Salaire mensuel moyen | 3 088 | \+ 0,6 % | \+ 0,4 % | \+ 0,3 % | \+ 1,7 % |
-| + | par tête (en €uros) | 3 099 | \+ 1,3 % | - 0,2 % | \+ 0,4 % | \+ 1,7 % |
+|  | par tête (en €uros) | 3 099 | \+ 1,3 % | - 0,2 % | \+ 0,4 % | \+ 1,7 % |
 <!-- /tableau -->
 
 Sur un an, la région francilienne perd plus de 6 000 postes (- 0,1 %).

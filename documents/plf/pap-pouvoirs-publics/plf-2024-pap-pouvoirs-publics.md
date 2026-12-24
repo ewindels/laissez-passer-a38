@@ -281,12 +281,12 @@ Présentation du budget 2024
 | --- | --- | --- |
 | Dotation loi de finances | 110 459 700 | 122 563 852* |
 | Produits propres | 1 600 000 | 2 546 000 |
-| + recettes de la restauration | 590 000 | 390 000 |
-| + produits locatifs | 198 000 | 266 000 |
-| + participations des parents aux frais de la crèche | 70 000 | 77 000 |
+| recettes de la restauration | 590 000 | 390 000 |
+| produits locatifs | 198 000 | 266 000 |
+| participations des parents aux frais de la crèche | 70 000 | 77 000 |
 | redevances, concessions | 330 000 | 244 000 |
-| + ventes de véhicules | 32 000 | 30 000 |
-| + autres produits | 380 000 | 1 539 000 |
+| ventes de véhicules | 32 000 | 30 000 |
+| autres produits | 380 000 | 1 539 000 |
 | Sous-total recettes | 112 059 700 | 125 109 852 |
 | Prélèvement sur les disponibilités | 2 368 894 | - |
 | TOTAL | 114 428 594 | 125 109 852 |

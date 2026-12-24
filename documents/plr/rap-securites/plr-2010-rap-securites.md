@@ -1720,20 +1720,20 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée › en vigueur de › la mesure | Coût 2010 | Coût en › année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  |  |  |  | 21 760 000 | 21 760 000 |
-| + | modification grille corps d’encadrement et d’application |  | 104 146 |  | 01 | 15 790 000 | 15 790 000 |
-| + | modification de grille corps de commandement |  | 10 535 |  | 01 | 4 920 000 | 4 920 000 |
-| + | nouveaux emplois fonctionnels |  | 10 535 |  | 01 | 90 000 | 90 000 |
+|  | modification grille corps d’encadrement et d’application |  | 104 146 |  | 01 | 15 790 000 | 15 790 000 |
+|  | modification de grille corps de commandement |  | 10 535 |  | 01 | 4 920 000 | 4 920 000 |
+|  | nouveaux emplois fonctionnels |  | 10 535 |  | 01 | 90 000 | 90 000 |
 |  | repyramidage corps de conception et de direction |  | 1 730 |  | 01 | 600 000 | 600 000 |
-| + | mesures indiciaires corps de conception et de direction |  | 1 730 |  | 01 | 290 000 | 290 000 |
-| + | application nouvelle grille B pour administratifs, techniques et scientifiques | 18 145 |  | 01 |  | 70 000 | 70 000 |
+|  | mesures indiciaires corps de conception et de direction |  | 1 730 |  | 01 | 290 000 | 290 000 |
+|  | application nouvelle grille B pour administratifs, techniques et scientifiques | 18 145 |  | 01 |  | 70 000 | 70 000 |
 |  | Mesures indemnitaires |  |  |  |  | 57 550 000 | 74 380 000 |
-| + | revalorisation ISSP |  | 104 146 |  | 07 | 16 830 000 | 33 660 000 |
-| + | revalorisation allocation de maitrise |  | 104 146 |  | 01 | 22 620 000 | 22 620 000 |
-| + | revalorisation indemnité compensatoire IdF |  | 104 146 |  | 01 | 1 980 000 | 1 980 000 |
+|  | revalorisation ISSP |  | 104 146 |  | 07 | 16 830 000 | 33 660 000 |
+|  | revalorisation allocation de maitrise |  | 104 146 |  | 01 | 22 620 000 | 22 620 000 |
+|  | revalorisation indemnité compensatoire IdF |  | 104 146 |  | 01 | 1 980 000 | 1 980 000 |
 |  | fidélisation IdF |  | 104 146 |  | 01 | 5 600 000 | 5 600 000 |
-| + | revalorisation prime de commandement |  | 10 535 |  | 01 | 2 920 000 | 2 920 000 |
-| + | contractualisation postes difficiles |  | 10 535 |  | 01 | 200 000 | 200 000 |
-| + | mise en place de l’indemnité de responsabilité et de performance pour le corps de conception et de direction | 1 730 |  | 01 |  | 3 300 000 | 3 300 000 |
+|  | revalorisation prime de commandement |  | 10 535 |  | 01 | 2 920 000 | 2 920 000 |
+|  | contractualisation postes difficiles |  | 10 535 |  | 01 | 200 000 | 200 000 |
+|  | mise en place de l’indemnité de responsabilité et de performance pour le corps de conception et de direction | 1 730 |  | 01 |  | 3 300 000 | 3 300 000 |
 |  | revalorisation TMO personnels administratifs, techniques et scientifiques | 18 145 |  | 01 |  | 4 100 000 | 4 100 000 |
 |  | Transformations d’emploi (plans de requalification) |  |  |  |  | 4 350 000 | 4 350 000 |
 | › | Repyramidage corps d’encadrement et d’application |  | 10 146 |  | 01 | 4 350 000 | 4 350 000 |

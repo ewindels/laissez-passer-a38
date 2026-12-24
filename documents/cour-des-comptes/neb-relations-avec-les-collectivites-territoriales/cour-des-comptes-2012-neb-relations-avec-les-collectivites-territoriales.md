@@ -175,14 +175,14 @@ Tableau de synthèse des crédits ouverts et de leur consommation (en M€)
 | Mouvements de crédits | 1,91 | 1,28 | 21,11 | 6,55 | 2,77 | 2,77 | 62,04 | 63,58 | 87,83 | 74,18 |
 | › Reports | 3,11 | 23,28 | 26,31 | 14,75 | 2,77 | 2,77 | 43,09 | 29,10 | 75,28 | 69,90 |
 | › Transferts | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | -0,70 | 0,00 | -0,70 | 0,00 |
-| + ouverture |  |  |  |  |  |  |  |  | 0,00 | 0,00 |
-| + annulations |  |  |  |  |  |  | 0,70 |  | 0,70 | 0,00 |
+| › ouverture |  |  |  |  |  |  |  |  | 0,00 | 0,00 |
+| › annulations |  |  |  |  |  |  | 0,70 |  | 0,70 | 0,00 |
 | › Virements | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + ouverture |  |  |  |  |  |  |  |  | 0,00 | 0,00 |
-| + annulations |  |  |  |  |  |  |  |  | 0,00 | 0,00 |
+| › ouverture |  |  |  |  |  |  |  |  | 0,00 | 0,00 |
+| › annulations |  |  |  |  |  |  |  |  | 0,00 | 0,00 |
 | › Décrets d'avances : | -1,20 | -22,00 | -5,20 | -8,20 | 0,00 | 0,00 | 19,65 | 34,45 | 13,25 | 4,25 |
-| + ouvertures décret d'avances |  |  |  |  |  |  | 19,65 | 34,45 | 19,65 | 34,45 |
-| + annulations décret d'avances | 1,20 | 22,00 | 5,20 | 8,20 |  |  |  |  | 6,40 | 30,20 |
+| › ouvertures décret d'avances |  |  |  |  |  |  | 19,65 | 34,45 | 19,65 | 34,45 |
+| › annulations décret d'avances | 1,20 | 22,00 | 5,20 | 8,20 |  |  |  |  | 6,40 | 30,20 |
 | › Annulation |  |  |  |  |  |  |  |  | 0,00 | 0,00 |
 | › Fonds de concours |  |  |  |  |  |  |  | 0,03 | 0,00 | 0,03 |
 | Total des crédits ouverts | 817,27 | 771,93 | 489,09 | 485,13 | 909,13 | 909,13 | 589,35 | 583,29 | 2 804,84 | 2 749,48 |

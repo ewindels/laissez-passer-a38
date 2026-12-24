@@ -4340,10 +4340,10 @@ L’enjeu est de revitaliser les zones urbaines sensibles en y restaurant une vi
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 30,3 | 40,2 |  | - | - | - |
 | dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h | 7,1 | 12,9 |  | - | - | - |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 58,8 | 57,4 |  | - | - | - |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 58,8 | 57,4 |  | - | - | - |
 | dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h | 16,7 | 21,9 |  | - | - | - |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -28,5 | -17,1 | -25,5 | -18 | -16 | 0 |
-| + écart commerces et services (a’-b’) | nombre étab./1000h | -9,6 | -9,1 | -8,5 | -9 | -7 | 0 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -28,5 | -17,1 | -25,5 | -18 | -16 | 0 |
+| écart commerces et services (a’-b’) | nombre étab./1000h | -9,6 | -9,1 | -8,5 | -9 | -7 | 0 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -4394,13 +4394,13 @@ Instauré dans le cadre du plan de cohésion sociale et de la loi de programmati
 | % | 4,2 | 3,7 |  | - | - |
 | % | 4,1 | 3,7 |  | - | - |
 | % | 2,1 | 1,6 |  | - | - |
-| + points | 0,2 | 0 | 0,2 | 0 | 0 |
-| + points | 2 | 2,1 | 1,5 | 1,5 | 1,5 |
+| points | 0,2 | 0 | 0,2 | 0 | 0 |
+| points | 2 | 2,1 | 1,5 | 1,5 | 1,5 |
 | % | 70,3 | 71,6 |  | - | - |
 | % | 70,8 | 71,9 |  | - | - |
 | % | 83,4 | 84 |  | - | - |
-| + points | -0,5 | -0,3 | -0,5 | -0,2 | 0 |
-| + points | -12,6 | -12,1 | -10 | -12 | -10 |
+| points | -0,5 | -0,3 | -0,5 | -0,2 | 0 |
+| points | -12,6 | -12,1 | -10 | -12 | -10 |
 <!-- /tableau -->
 
 2011 Cible

@@ -794,11 +794,11 @@ Annexe n°3 : Analyse des écarts (2012-2013) entre exécution et prévisions en
 | GVT |  |  |  |  |  |
 | inflation total pensions | 0,4% | \+18,0 | -0,5% |  | -32,0 |
 |  | -1,3% | -69,0 | -0,9% |  | -50,0 |
-| + charges de gestion61 |  |  |  |  | \+14 |
+| charges de gestion61 |  |  |  |  | \+14 |
 | Déterminants des recettes |  |  |  |  |  |
 | nombre de cotisants assiette (salaire moyen et taux employeur) | N/A | N/A | \+0,7% |  | \+20,9 |
 |  | N/A | N/A | \+1,5% |  | \+30,9 |
-| + total cotisations produits exceptionnels | -2,0% | -40 | \+2,3% |  | \+46,0 |
+| total cotisations produits exceptionnels | -2,0% | -40 | \+2,3% |  | \+46,0 |
 | Subvention Etat |  |  |  |  |  |
 | › | -1,6% | -52,0 | -2,1% |  | -72,4 |
 <!-- /tableau -->
@@ -931,27 +931,27 @@ Annexe n°762 : Résultats de la performance de la mission (2011-2013)
 | --- | --- | --- | --- | --- | --- |
 | P 198 - CFA |  |  |  |  |  |
 | taux d'embauches sur départs en CFA | 85 | 87,12 | 70 | 85 | 85 |
-| + taux d'embauches jeunes | 30 | 30,2 | 32,5 | 30 | 30 |
+| taux d'embauches jeunes | 30 | 30,2 | 32,5 | 30 | 30 |
 | P 198 - SNCF |  |  |  |  |  |
 | ratio de dépense de gestion/prestations (c€/€) | 0,41 | 0,39 | 0,4 | <0,41 | 0,43 |
-| + coût unitaire d'une primo-liquidation (€) | 331 | 334 | 335 | <314 | 314 |
-| + taux de recouvrement des indus | 97 | 97,2 | 97 | >97 | 97 |
+| coût unitaire d'une primo-liquidation (€) | 331 | 334 | 335 | <314 | 314 |
+| taux de recouvrement des indus | 97 | 97,2 | 97 | >97 | 97 |
 | P 198 - RATP |  |  |  |  |  |
 | ratio de dépense de gestion/prestations (c€/€) | 0,77 | 0,64 | 0,59 | <0,64 | 0,73 |
-| + coût unitaire d'une primo-liquidation (€) | 372 | 364 | 372 | <372 | 372 |
-| + taux de recouvrement des indus | 94 | 86,36 | 100 | >96 | 96 |
+| coût unitaire d'une primo-liquidation (€) | 372 | 364 | 372 | <372 | 372 |
+| taux de recouvrement des indus | 94 | 86,36 | 100 | >96 | 96 |
 | P 197 - ENIM |  |  |  |  |  |
 | ratio de dépense de gestion/prestations (c€/€) | 0,85 | 0,82 | 0,92 | 0,84 | 0,99 |
-| + coût unitaire d'une primo-liquidation (€) | 919 | 851 | 831 | 955 | 823 |
-| + taux de recouvrement des indus | 92 | 97 | 98 | 94 | 98 |
+| coût unitaire d'une primo-liquidation (€) | 919 | 851 | 831 | 955 | 823 |
+| taux de recouvrement des indus | 92 | 97 | 98 | 94 | 98 |
 | P 195 - CANSSM |  |  |  |  |  |
 | ratio de rémunération de la gestion/prestations (c€/€) | 1,29 | 1,3 | 1,26 | 1,29 | 1,25 |
-| + coût unitaire d'une primo-liquidation (€) | 187 | 170 | 171 | 195 | 173 |
-| + taux de recouvrement des indus | 95 | 95 | 100 | 95 | 97 |
+| coût unitaire d'une primo-liquidation (€) | 187 | 170 | 171 | 195 | 173 |
+| taux de recouvrement des indus | 95 | 95 | 100 | 95 | 97 |
 | P 195 - SEITA |  |  |  |  |  |
 | ratio de rémunération de la gestion/prestations (c€/€) | 0,23 | 0,22 | 0,21 | 0,23 | 0,23 |
-| + coût unitaire d'une primo-liquidation (€) | 320 | 318 | 324 | 326 | 330 |
-| + taux de recouvrement des indus | 95 | 93 | 90,5 | 95 | 95 |
+| coût unitaire d'une primo-liquidation (€) | 320 | 318 | 324 | 326 | 330 |
+| taux de recouvrement des indus | 95 | 93 | 90,5 | 95 | 95 |
 <!-- /tableau -->
 
 Sources : LR 2011, LR 2012, DGITM, DAM, DB

@@ -4501,13 +4501,13 @@ DEPENSES PAR DESTINATION
 | + | 0 | 70 115 | 404 878 | 0 | 0 | 9 974 | 24 294 | 80 090 | 429 173 |
 | maintenance industrielle |  |  |  |  |  |  |  |  |  |
 | Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | 0 0 | 20 278 52 713 24 435 47 949 |  | 0 0 0 0 |  | 531 429 615 557 520 423 641 634 |  | 551 707 668 270 544 858 689 583 |  |
-| Olympiades / Orly | 0 | 6 345 | 57 974 | 0 | 0 | 26 240 | 244 582 | 32 585 | 302 556 |
-| + (Ligne 14 Sud) | 0 | 2 489 | 47 927 | 0 | 0 | 37 795 | 250 672 | 40 284 | 298 598 |
+| Olympiades / Orly (Ligne 14 Sud) | 0 | 6 345 | 57 974 | 0 | 0 | 26 240 | 244 582 | 32 585 | 302 556 |
+| + | 0 | 2 489 | 47 927 | 0 | 0 | 37 795 | 250 672 | 40 284 | 298 598 |
 | Orly / Versailles (Ligne | 0 | 26 895 | 27 833 | 0 | 0 | 263 559 | 664 385 | 290 454 | 692 218 |
 | 18) | 0 | 26 852 | 21 159 | 0 | 0 | 255 715 | 599 825 | 282 567 | 620 983 |
 | Pont de Sèvres / Noisy-Champs (Ligne 15 sud) & Pont de Sèvres / Saint-Denis Pleyel (Ligne 15 ouest) & Saint-Denis Pleyel / Champigny (Ligne 15 est) | 0 0 | 134 475 115 264 96 145 59 932 |  | 0 0 0 0 |  | 3 887 389 1 782 408 3 532 923 1 716 936 |  | 4 021 864 1 897 672 3 629 067 1 776 868 |  |
-| Versailles/Nanterre | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + (Ligne 18 nord) | 0 | 350 | 146 | 0 | 0 | 0 | 0 | 350 | 146 |
+| Versailles/Nanterre (Ligne 18 nord) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | 0 | 350 | 146 | 0 | 0 | 0 | 0 | 350 | 146 |
 | Total | 141 347 | 826 485 | 1 329 082 | 763 324 | 356 751 | 5 013 111 | 3 839 486 | 6 744 267 | 5 666 666 |
 | + | 136 978 | 689 921 | 1 063 221 | 387 700 | 70 531 | 4 631 435 | 3 633 554 | 5 846 034 | 4 904 284 |
 
@@ -11838,9 +11838,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | IGN - Institut national de l'information géographique et forestière | 0 | 1 415 | 48 | 0 | 13 | 0 |
 | + | 0 | 1 422 | 63 | 5 | 17 | 0 |
 | + | 0 | 1 402 | 42 | 1 | 15 | 0 |
-| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la | 1 | 2 435 | 99 | 0 | 30 | 0 |
+| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | 1 | 2 435 | 99 | 0 | 30 | 0 |
 | + | 0 | 2 520 | 122 | 0 | 30 | 0 |
-| + mobilité et l'aménagement | 1 | 2 473 | 114 | 0 | 37 | 0 |
+| + | 1 | 2 473 | 114 | 0 | 37 | 0 |
 | Total | 1 | 6 374 | 196 | 0 | 52 | 0 |
 | + | 0 | 6 574 | 285 | 5 | 67 | 0 |
 | + | 1 | 6 440 | 215 | 1 | 68 | 0 |
@@ -15801,8 +15801,8 @@ DEPENSES PAR DESTINATION
 | 04-Stratégie, politique scientifique et | 0 | 1 634 | 1 602 | 0 | 0 | 50 | 25 | 1 684 | 1 627 |
 | + | 0 | 2 029 | 1 640 | 0 | 0 | 202 | 0 | 2 231 | 1 640 |
 | communication |  |  |  |  |  |  |  |  |  |
-| 05-Support : | 0 | 18 028 | 15 799 | 0 | 0 | 2 624 | 2 591 | 20 652 | 18 390 |
-| + informatique, moyens généraux; RH, | 0 | 16 697 | 14 653 | 0 | 0 | 1 622 | 3 056 | 18 319 | 17 709 |
+| 05-Support : informatique, moyens généraux; RH, | 0 | 18 028 | 15 799 | 0 | 0 | 2 624 | 2 591 | 20 652 | 18 390 |
+| + | 0 | 16 697 | 14 653 | 0 | 0 | 1 622 | 3 056 | 18 319 | 17 709 |
 | Financier |  |  |  |  |  |  |  |  |  |
 | 06-Dépenses de personnel | 47 600 | 0 | 0 | 0 | 0 | 0 | 0 | 47 600 | 47 600 |
 | + | 46 009 | 0 | 0 | 0 | 0 | 0 | 0 | 46 009 | 46 009 |
@@ -18892,8 +18892,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + |  | 2 135 803 903 | 2 135 803 903 |  | 2 135 803 903 | 2 135 803 903 |
 | › 11.01 – Soutien à la transition énergétique dans les ZNI |  | 1 054 139 679 | 1 054 139 679 |  | 1 054 139 679 | 1 054 139 679 |
 | + |  | 1 045 375 288 | 1 045 375 288 |  | 1 045 375 288 | 1 045 375 288 |
-| › 11.02 – Mécanismes de solidarité avec les |  | 1 182 300 000 | 1 182 300 000 |  | 1 182 300 000 | 1 182 300 000 |
-| + ZNI |  | 1 090 428 615 | 1 090 428 615 |  | 1 090 428 615 | 1 090 428 615 |
+| › 11.02 – Mécanismes de solidarité avec les ZNI |  | 1 182 300 000 | 1 182 300 000 |  | 1 182 300 000 | 1 182 300 000 |
+| + |  | 1 090 428 615 | 1 090 428 615 |  | 1 090 428 615 | 1 090 428 615 |
 | 12 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  | 80 463 808 | 80 463 808 |  | 80 463 808 | 80 463 808 |
 | + |  | 259 963 407 | 259 963 407 |  | 259 963 407 | 259 963 407 |
 | › 12.01 – Soutien à la cogénération au gaz naturel et autres moyens thermiques |  | 80 463 808 | 80 463 808 |  | 80 463 808 | 80 463 808 |

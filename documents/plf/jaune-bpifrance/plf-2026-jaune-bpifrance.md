@@ -1239,14 +1239,14 @@ Du point de vue de la comptabilité budgétaire côté Etat, la chronique histor
 <!-- tableau id=p050-t566 pages=50 -->
 | Consommation de crédits budgétaires (M€) | Consommation de crédits budgétaires (M€) |  |  | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | P422 – Valorisation de |  | AE |  | 0 |  | 0 |  | 0 |  | 0 |
-| + | la recherche |  | CP | 20 |  |  | 200 | 0 |  | 0 |  |
-|  | P423 – Accélération de |  | AE |  | 7 |  | 0 |  | 0 |  | -90 |
-| + | la modernisation des entreprises | CP |  | 983 |  | 411 |  | 92,5 |  | 105 |  |
-|  | P424 – Financement des |  | AE |  | 3 500 |  | 13 375 |  | 4 190 |  | 0 |
-| + | investissements stratégiques | CP |  | 845 |  | 2 595 |  | 1 870 |  | 2 497 |  |
-|  | P425 – Financement des |  | AE |  | 2 425 |  | 2 220 |  | 1 363 |  | 0 |
-| + | écosystèmes de l’innovation | CP |  | 440 |  | 1171 |  | 1 523 |  | 1 607 |  |
+|  | P422 – Valorisation de la recherche |  | AE |  | 0 |  | 0 |  | 0 |  | 0 |
+| + |  |  | CP | 20 |  |  | 200 | 0 |  | 0 |  |
+|  | P423 – Accélération de la modernisation des entreprises |  | AE |  | 7 |  | 0 |  | 0 |  | -90 |
+| + |  | CP |  | 983 |  | 411 |  | 92,5 |  | 105 |  |
+|  | P424 – Financement des investissements stratégiques |  | AE |  | 3 500 |  | 13 375 |  | 4 190 |  | 0 |
+| + |  | CP |  | 845 |  | 2 595 |  | 1 870 |  | 2 497 |  |
+|  | P425 – Financement des écosystèmes de l’innovation |  | AE |  | 2 425 |  | 2 220 |  | 1 363 |  | 0 |
+| + |  | CP |  | 440 |  | 1171 |  | 1 523 |  | 1 607 |  |
 <!-- /tableau -->
 
 <!-- p. 51 -->

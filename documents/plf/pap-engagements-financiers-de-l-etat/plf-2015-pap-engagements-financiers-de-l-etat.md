@@ -673,13 +673,13 @@ Depuis le projet de loi de finances pour 2014, le tableau de financement est pr�
 | montants en milliards d’euros | Exécution 2012 | Exécution 2013 | 2014 LFI | 2014 LFR (1) | 2014 révisé | 2015 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
 | Besoin de financement | 187,0 | 185,5 | 176,4 | 178,3 | 182,3 | 196,6 |
-| › Amortissement de titres d’État à moyen et long terme | 97,9 | 106,7 | 103,8 | 103,8 | 103,8 | 119,5 |
-| + valeur nominale | 95,3 | 103,8 | 103,8 | 103,8 | 103,8 | 117,1 |
-| + suppléments d’indexation dus | 2,7 | 2,8 | – | – | – | 2,4 |
+| › Amortissement de titres d’État à moyen et long terme valeur nominale suppléments d’indexation dus | 97,9 | 106,7 | 103,8 | 103,8 | 103,8 | 119,5 |
+| + | 95,3 | 103,8 | 103,8 | 103,8 | 103,8 | 117,1 |
+| + | 2,7 | 2,8 | – | – | – | 2,4 |
 | › Amortissement des autres dettes (dettes reprises, etc.) | 1,3 | 6,1 | 0,2 | 0,2 | 0,2 | 0,1 |
-| › Déficit à financer | 87,2 | 74,9 | 70,6 | 71,9 | 75,0 | 75,7 |
-| + déficit budgétaire | 87,2 | 74,9 | 82,6 | 83,9 | 87,0 | 75,7 |
-| + dotations budgétaires au titre des investissements d’avenir | – | – | -12,0 | -12,0 | -12,0 | – |
+| › Déficit à financer déficit budgétaire dotations budgétaires au titre des investissements d’avenir | 87,2 | 74,9 | 70,6 | 71,9 | 75,0 | 75,7 |
+| + | 87,2 | 74,9 | 82,6 | 83,9 | 87,0 | 75,7 |
+| + | – | – | -12,0 | -12,0 | -12,0 | – |
 | › Autres besoins de trésorerie * | \+0,6 | -2,2 | \+1,8 | \+2,4 | \+3,3 | \+1,3 |
 | Ressources de financement | 187,0 | 185,5 | 176,4 | 178,3 | 182,3 | 196,6 |
 | › Émissions de titres d’État à moyen et long terme, nettes des rachats | 178,0 | 168,8 | 173,0 | 173,0 | 173,0 | 188,0 |

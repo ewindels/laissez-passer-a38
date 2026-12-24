@@ -2394,11 +2394,11 @@ MESURES CATEGORIELLES
 | Relèvement du CIA interministériel des préfets |  | A+ | Hauts-fonctionnaires | 01-2025 | 12 | 562 587 | 562 587 |
 | Réforme HF indemnitaire - autorités préfectorales |  | A+ | Hauts-fonctionnaires | 01-2025 | 12 | 839 666 | 839 666 |
 | Réforme HF indemnitaire - emplois DATE |  | A+ | Hauts-fonctionnaires | 01-2025 | 12 | 4 279 749 | 4 279 749 |
-| + mesure "Rencontres de l'ATE" - revalorisation de l'IFSE personnels accueil |  | B, C | Personnels administratifs | 10-2025 | 3 | 300 000 | 1 200 000 |
+| mesure "Rencontres de l'ATE" - revalorisation de l'IFSE personnels accueil |  | B, C | Personnels administratifs | 10-2025 | 3 | 300 000 | 1 200 000 |
 | ITM montants arrêtés 2024 | 6 | A, B, C | Personnels administratifs, techniques, SIC, service social / CDI | 01-2025 | 12 | 350 596 | 350 596 |
 | ITM 2025/206/2027 | 11 | A, B, C | Personnels administratifs, techniques, SIC, service social / CDI | 01-2025 | 12 | 400 000 | 400 000 |
-| + mesure "Rencontres de l'ATE" - revalorisation IFSE et CIA des assistants sociaux | 155 | A | Assistants des services sociaux | 01-2025 | 12 | 91 004 | 91 004 |
-| + mesure "Rencontres de l'ATE" - revalorisation astreintes - gestion de crise | 2 215 | A, B, C | Tous corps administratifs, techniques et spécialisés | 12-2025 | 1 | 53 979 | 647 748 |
+| mesure "Rencontres de l'ATE" - revalorisation IFSE et CIA des assistants sociaux | 155 | A | Assistants des services sociaux | 01-2025 | 12 | 91 004 | 91 004 |
+| mesure "Rencontres de l'ATE" - revalorisation astreintes - gestion de crise | 2 215 | A, B, C | Tous corps administratifs, techniques et spécialisés | 12-2025 | 1 | 53 979 | 647 748 |
 | Total |  |  |  |  |  | 6 980 592 | 8 563 623 |
 <!-- /tableau -->
 

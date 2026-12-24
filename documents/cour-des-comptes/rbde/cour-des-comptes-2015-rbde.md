@@ -2621,12 +2621,12 @@ Tableau n° 30 : principales opérations méconnaissant la charte de budgétisat
 | Typologie des « facilités » | Montants (en M€) | Nombre |
 | --- | --- | --- |
 | i) Affectations de recettes : opérateurs | 1 263 | 3 |
-| + ii) Affectations de recettes : fonds sans personnalité morale et autres ODAC | 248 | 4 |
-| + iii) Affectations de recettes : compte spécial | 22 | 1 |
-| + a) Sous-total affectations de recettes (=i+ii+iii) | 1 533 | 8 |
+| ii) Affectations de recettes : fonds sans personnalité morale et autres ODAC | 248 | 4 |
+| iii) Affectations de recettes : compte spécial | 22 | 1 |
+| a) Sous-total affectations de recettes (=i+ii+iii) | 1 533 | 8 |
 | b) Mesures de périmètre non prises en compte | 1 170 | 6 |
-| + c) Irrégularités (fonds de concours, rétablissements de crédits, comptes spéciaux, affectations sans texte) | 293 | 7 |
-| + d) Total général (=a+b+c) | 2 996 | 21 |
+| c) Irrégularités (fonds de concours, rétablissements de crédits, comptes spéciaux, affectations sans texte) | 293 | 7 |
+| d) Total général (=a+b+c) | 2 996 | 21 |
 <!-- /tableau -->
 
 Source : Cour des comptes

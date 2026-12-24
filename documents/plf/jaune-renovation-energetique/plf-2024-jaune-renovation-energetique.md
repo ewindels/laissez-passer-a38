@@ -1304,13 +1304,13 @@ Estimations des économies annuelles d’énergie pour les logements financés s
 | Plan de relance | nombre de logements | 37 037 | 11 508 |  |
 | › | MWh(ep)/an | 542 567 | 205 865 |  |
 | › | MWh(ep)/an.lgt | 14,65 | 17,89 |  |
-| + MassiRéno | nombre de logements | 2 219 |  |  |
+| › MassiRéno | nombre de logements | 2 219 |  |  |
 | › | MWh(ep)/an | 32 924 |  |  |
 | › | MWh(ep)/an.lgt | 14,84 |  |  |
-| + Palulos 2023 (prévision) | nombre de logements (objectif) |  |  | 36 377 |
+| › Palulos 2023 (prévision) | nombre de logements (objectif) |  |  | 36 377 |
 | › | MWh(ep)/an |  |  | 560 569 |
 | › | MWh(ep)/an.lgt |  |  | 15,41 |
-| + Dispositif seconde vie (prévision) | nombre de logements (objectif) |  |  | 900 |
+| › Dispositif seconde vie (prévision) | nombre de logements (objectif) |  |  | 900 |
 | › | MWh(ep)/an |  |  | 17 185 |
 | › | MWh(ep)/an.lgt |  |  | 19,10 |
 <!-- /tableau -->

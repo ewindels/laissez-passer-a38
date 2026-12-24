@@ -2373,9 +2373,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | EPV - Établissement public du musée et du domaine national de Versailles | 0 | 893 | 38 | 0 | 27 | 0 |
 | + | 0 | 951 | 0 | 0 | 0 | 0 |
 | + | 0 | 898 | 40 | 26 | 0 | 0 |
-| EPRNDP - Établissement public chargé de la conservation et de la restauration de la | 0 | 0 | 0 | 0 | 0 | 0 |
+| EPRNDP - Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | 1 | 39 | 0 | 0 | 0 | 0 |
-| + cathédrale Notre-Dame de Paris | 1 | 30 | 0 | 0 | 0 | 0 |
+| + | 1 | 30 | 0 | 0 | 0 | 0 |
 | Établissement public du château de | 136 | 6 | 0 | 0 | 0 | 0 |
 | › Fontainebleau | 136 | 6 | 0 | 0 | 0 | 0 |
 | + | 136 | 6 | 0 | 0 | 0 | 0 |
@@ -18815,11 +18815,11 @@ DÉPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres charges | 0 | 22 | 22 | 0 | 0 | 0 | 0 | 22 | 22 |
 | + | 0 | 25 | 25 | 0 | 0 | 0 | 0 | 25 | 25 |
-| + bâtiments et domaines | 0 | 4 322 | 1 749 | 0 | 0 | 0 | 0 | 4 322 | 1 749 |
+| bâtiments et domaines | 0 | 4 322 | 1 749 | 0 | 0 | 0 | 0 | 4 322 | 1 749 |
 | + | 0 | 4 259 | 1 668 | 0 | 0 | 0 | 0 | 4 259 | 1 668 |
 | fonctionnement | 224 | 1 356 | 1 486 | 0 | 0 | 41 | 130 | 1 620 | 1 840 |
 | + | 139 | 1 088 | 944 | 0 | 0 | 25 | 127 | 1 253 | 1 210 |
-| + masse salariale | 8 936 | 0 | 0 | 0 | 0 | 0 | 0 | 8 936 | 8 936 |
+| masse salariale | 8 936 | 0 | 0 | 0 | 0 | 0 | 0 | 8 936 | 8 936 |
 | + | 8 773 | 0 | 0 | 0 | 0 | 0 | 0 | 8 773 | 8 773 |
 | Total | 9 160 | 5 700 | 3 257 | 0 | 0 | 41 | 130 | 14 900 | 12 547 |
 | + | 8 913 | 5 372 | 2 637 | 0 | 0 | 25 | 127 | 14 310 | 11 677 |

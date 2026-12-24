@@ -2631,14 +2631,14 @@ OBJECTIF N° 2 Mieux répartir les logements sociaux au sein des agglomérations
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.1.1 - Pourcentage de logements locatifs sociaux financés dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches |  | 65 |  | >=100 | >=100 | 85,3 | >=100 |
-| + a) Communes ayant entre 0 et 5 % de logements locatifs sociaux | % | 65 | 89 | >=100 | nd | 28 | >=100 |
-| + b) Communes ayant entre 5 et 10 % de logements locatifs sociaux | % | 107 | 104 | >=100 | nd | 52 | >=100 |
-| + c) Communes ayant entre 10 et 15 % de logements locatifs sociaux | % | 158 | 158 | >=100 | nd | 82 | >=100 |
+| a) Communes ayant entre 0 et 5 % de logements locatifs sociaux | % | 65 | 89 | >=100 | nd | 28 | >=100 |
+| b) Communes ayant entre 5 et 10 % de logements locatifs sociaux | % | 107 | 104 | >=100 | nd | 52 | >=100 |
+| c) Communes ayant entre 10 et 15 % de logements locatifs sociaux | % | 158 | 158 | >=100 | nd | 82 | >=100 |
 | d) Communes ayant entre 15 et 20 % de logements locatifs sociaux | % | 487 | 556 | >=100 | nd | 139 | >=100 |
-| + e) Communes ayant entre 20 et 25 % de logements locatifs sociaux | % | nd | nd | >=100 | nd | 183 | >=100 |
+| e) Communes ayant entre 20 et 25 % de logements locatifs sociaux | % | nd | nd | >=100 | nd | 183 | >=100 |
 | 2.1.2 - Taux de logements locatifs sociaux des communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi SRU), selon le taux légal (20% ou 25%) applicable | % | s.o. | s.o. | s. o. | s.o. | s.o. | s. o. |
 | a) Communes soumises au taux de 20 % | % | 14 | 13,9 | 13,6 | nd | 12,8 | 14,2 |
-| + b) Communes soumises au taux de 25 % | % | nd | nd | 16,4 | nd | 16 | 17,2 |
+| b) Communes soumises au taux de 25 % | % | nd | nd | 16,4 | nd | 16 | 17,2 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -5081,10 +5081,10 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 42,6 | 44,0 | Sans objet | Sans objet | Non disponible | Sans objet |
 | dont commerces de détail (a') | nombre étab./1000h | 5,8 | 5,8 | Sans objet | Sans objet | Non disponible | Sans objet |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 74,0 | 76,1 | Sans objet | Sans objet | Non disponible | Sans objet |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 74,0 | 76,1 | Sans objet | Sans objet | Non disponible | Sans objet |
 | dont commerces de détail (b') | nombre étab./1000h | 9,6 | 9,8 | Sans objet | Sans objet | Non disponible | Sans objet |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -31,4 | -32,1 | -20 | - | Non disponible | -18 |
-| + écart commerces dans les ZFU et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -3,8 | -4,0 | -1,5 | - | Non disponible | -1 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -31,4 | -32,1 | -20 | - | Non disponible | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a'-b') | nombre étab./1000h | -3,8 | -4,0 | -1,5 | - | Non disponible | -1 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -6239,10 +6239,10 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ACSE - Agence nationale pour la |  | 113 |  |  |  | 70 |  |  |  | 35 |  |  |
-| + cohésion sociale et l'égalité des chances |  | 113 |  |  |  | 121 |  |  |  | 70 |  |  |
-| ANRU - Agence nationale pour la |  | 83 | 5 |  |  | 81 | 4 |  |  | 79 | 7 |  |
-| + rénovation urbaine |  | 85 |  |  |  | 82 | 5 |  |  | 84 | 8 |  |
+| ACSE - Agence nationale pour la cohésion sociale et l'égalité des chances |  | 113 |  |  |  | 70 |  |  |  | 35 |  |  |
+| + |  | 113 |  |  |  | 121 |  |  |  | 70 |  |  |
+| ANRU - Agence nationale pour la rénovation urbaine |  | 83 | 5 |  |  | 81 | 4 |  |  | 79 | 7 |  |
+| + |  | 85 |  |  |  | 82 | 5 |  |  | 84 | 8 |  |
 | Total ETP |  | 196 | 5 |  |  | 151 | 4 |  |  | 114 | 7 |  |
 | Total ETPT |  | 198 |  |  |  | 203 | 5 |  |  | 154 | 8 |  |
 <!-- /tableau -->

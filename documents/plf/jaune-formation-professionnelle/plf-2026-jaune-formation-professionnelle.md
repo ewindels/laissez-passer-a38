@@ -1328,23 +1328,23 @@ en millions d'euros
 | Autres ressources | 82 | 16 | 32 |  |
 | TOTAL RESSOURCES | 15 010 | 12 922 | 13 067 | 13 651 |
 | (Régions) Investisement des CFA | 180 | 180 | 180 | 180 |
-| + (Régions) Fonctionnement des CFA | 138 | 138 | 88 | 88 |
-| + (CNFPT) Apprentissage | 11 | 13 | 10 | 5 |
-| + (AKTO) St Pierre et Miquelon | 0,3 | 0,3 | 0 | 0 |
+| (Régions) Fonctionnement des CFA | 138 | 138 | 88 | 88 |
+| (CNFPT) Apprentissage | 11 | 13 | 10 | 5 |
+| (AKTO) St Pierre et Miquelon | 0,3 | 0,3 | 0 | 0 |
 | (AFDAS) Intermittents du spectacle | 57 | 61 | 62 | 64 |
-| + (CCCA BTP / CONSTRUCTYS) Cotisation BTP | 72 | 75 | 78 | 79 |
-| + (FAF Non-salariés) | 337 | 335 | 360 | 337 |
-| + (AT-PRO) C2P-FIPU |  |  | 26 | 45 |
+| (CCCA BTP / CONSTRUCTYS) Cotisation BTP | 72 | 75 | 78 | 79 |
+| (FAF Non-salariés) | 337 | 335 | 360 | 337 |
+| (AT-PRO) C2P-FIPU |  |  | 26 | 45 |
 | (Etat) PIC demandeurs d'emploi | 1 684 | 800 | 800 | 800 |
-| + (OPCO) Plan de développement des compétences <50 | 566 | 554 | 550 | 550 |
+| (OPCO) Plan de développement des compétences <50 | 566 | 554 | 550 | 550 |
 | dont versements tardifs sur reprise excédents | 14 |  |  |  |
-| + (AT-PRO) Projet de transition professionnelle | 537 | 612 | 435 | 435 |
+| (AT-PRO) Projet de transition professionnelle | 537 | 612 | 435 | 435 |
 | dont versements tardifs / reprise excédents | 28 | 111 |  |  |
-| + (CDC) Compte personnel de formation | 2 086 | 1 839 | 1 898 | 1 950 |
-| + (Opérateurs CEP) Conseil en évolution professionnelle | 68 | 73 | 91 | 110 |
-| + (ASP) Permis de conduire | 37 | 38 | 38 | 38 |
+| (CDC) Compte personnel de formation | 2 086 | 1 839 | 1 898 | 1 950 |
+| (Opérateurs CEP) Conseil en évolution professionnelle | 68 | 73 | 91 | 110 |
+| (ASP) Permis de conduire | 37 | 38 | 38 | 38 |
 | (OPCO) Actions alternance | 3 689 | 3 627 | 3 600 | 3 600 |
-| + (OPCO) Péréquation alternance | 6 063 | 6 290 | 5 445 | 5 776 |
+| (OPCO) Péréquation alternance | 6 063 | 6 290 | 5 445 | 5 776 |
 | Fonctionnement/Investissements France compétences | 20 | 21 | 21 | 25 |
 | Charges financières | 9 | 9 | 6 | 35 |
 | Charges exceptionnelles | - 0 | 2 |  |  |
@@ -4294,13 +4294,13 @@ RÉPARTITION DE L’ACTIVITÉ DE FORMATION DU CNFPT PAR CATÉGORIES STATUTAIRES 
 | + | 285 870 | 327 922 | 248 921 | 334 193 | 363 987 | 416 192 |  |
 | + |  |  |  |  |  |  | 030 |
 | Formation initiale | 89 980 | 85 266 | 58 311 | 74 589 | 94 899 | 97 845 | 69 574 |
-| Formation continue de professionnalisation et de |  |  |  | 1 141 |  | 1 745 | 1 764 |
+| Formation continue de professionnalisation et de perfectionnement |  |  |  | 1 141 |  | 1 745 | 1 764 |
 | + | 1 526 426 | 1 791 376 | 736 504 |  | 1 415 737 |  |  |
-| + perfectionnement |  |  |  | 642 |  | 172 | 603 |
+| + |  |  |  | 642 |  | 172 | 603 |
 | Formation continue obligatoire | 35 956 | 35 696 | 13 052 | 33 343 | 41 940 | 42 410 | 40 998 |
-| Préparation aux concours et |  |  |  |  |  |  | 231 |
+| Préparation aux concours et examens |  |  |  |  |  |  | 231 |
 | + | 267 632 | 293 988 | 208 284 | 236 620 | 207 442 | 254 974 |  |
-| + examens |  |  |  |  |  |  | 944 |
+| + |  |  |  |  |  |  | 944 |
 | TOTAL | 2 205 865 | 2 534 249 | 1 265 072 | 1 820 388 | 2 124 005 | 2 556 593 | 2 514 140 |
 <!-- /tableau -->
 
@@ -5209,10 +5209,10 @@ Elles assurent également un accompagnement vers la formation initiale et concou
 | Jeunes accueillis pour la première fois | 395 000 | 421 000 | 393 000 | 434 000 | 388 000 | 412 000 | 418 000 |
 | dont femmes (en %) | 48 | 47 | 47 | 47 | 47 | 47 | 46 |
 | dont mineurs (en %) | 20 | 21 | 18 | 20 | 24 | 25 | 25 |
-| Jeunes en contact | 1 238 | 1 226 | 1 240 | 1 281 | 1 230 | 1 200 000 | 1 198 000 |
-| + avec le réseau (2) | 000 | 000 | 000 | 000 | 000 |  |  |
-| dont jeunes reçus | 1 053 | 1 058 | 1 078 | 1 131 000 | 1 076 | 1 057 000 | 1 069 000 |
-| + en entretien (3) | 000 | 000 | 000 |  | 676 |  |  |
+| Jeunes en contact avec le réseau (2) | 1 238 | 1 226 | 1 240 | 1 281 | 1 230 | 1 200 000 | 1 198 000 |
+| + | 000 | 000 | 000 | 000 | 000 |  |  |
+| dont jeunes reçus en entretien (3) | 1 053 | 1 058 | 1 078 | 1 131 000 | 1 076 | 1 057 000 | 1 069 000 |
+| + | 000 | 000 | 000 |  | 676 |  |  |
 <!-- /tableau -->
 
 (en augmentation de 1,6% par rapport à 2023). Parmi eux, 85,3% n’étaient ni en emploi, ni étude, ni en formation (« NEET64 »). Parmi ces jeunes NEET :

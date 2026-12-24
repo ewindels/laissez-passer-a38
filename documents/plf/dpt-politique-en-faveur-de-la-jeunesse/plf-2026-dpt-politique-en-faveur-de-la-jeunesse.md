@@ -5291,10 +5291,10 @@ Les crédits sont imputés sur les actions 1 et 2 du programme 131 Création. 43
 |  | Action 1 |  |  |  |  |  |  |
 | en administration centrale |  | 26 028 358 | 26 028 358 | 28 594 541 | 28 594 541 | 29 506 298 | 29 506 298 |
 | (institutions+ lieux de création +festivals) |  |  |  |  |  |  |  |
-| + dans les services déconcentrés (labels et réseaux +lieux non label |  | 308 237 839 | 308 237 839 | 311 004 707 | 311 004 707 | 325 250 950 | 325 250 950 |
+| dans les services déconcentrés (labels et réseaux +lieux non label |  | 308 237 839 | 308 237 839 | 311 004 707 | 311 004 707 | 325 250 950 | 325 250 950 |
 | \+festivals) |  |  |  |  |  |  |  |
 | Action 2 - arts visuels |  | 31 370 457 | 31 370 457 | 31 835 772 | 31 835 772 | 31 259 962 | 31 259 962 |
-| + en administration centrale |  | 12 257 950 | 12 257 950 | 12 363 705 | 12 363 705 | 12 363 705 | 12 363 705 |
+| en administration centrale |  | 12 257 950 | 12 257 950 | 12 363 705 | 12 363 705 | 12 363 705 | 12 363 705 |
 | (lieux de création et |  |  |  |  |  |  |  |
 |  | Action 2 |  |  |  |  |  |  |
 | diffusion) |  |  |  |  |  |  |  |

@@ -2034,11 +2034,11 @@ Les crédits sont destinés à couvrir le remboursement des indemnités de stage
 |  | Nombre stagiaires | coût moyen par stage | coût total |
 | --- | --- | --- | --- |
 | stages extrahospitaliers hors IMG et ambulatoire | 502 | 35 218 x 6/12 | 8 839 718 |
-| + rémunération des internes de médecine générale en stage | 3 511 | 35 218 x 6/12 | 61 825 199 |
-| + rémunération des IMG en stage libéral de pédiatrie et/ou gynécologie | 342 | 32 218 x 6/12 | 5 509 278 |
-| + rémunération des internes (hors MG) en stage extra-hospi (péd,gyneco) | 60 | 38324 x 6/12 | 1 149 720 |
+| rémunération des internes de médecine générale en stage | 3 511 | 35 218 x 6/12 | 61 825 199 |
+| rémunération des IMG en stage libéral de pédiatrie et/ou gynécologie | 342 | 32 218 x 6/12 | 5 509 278 |
+| rémunération des internes (hors MG) en stage extra-hospi (péd,gyneco) | 60 | 38324 x 6/12 | 1 149 720 |
 | rémunération des internes ou résidents en 6ème semestre (SASPAS) | 1 499 | 35 487 x 6/12 | 26 597 506 |
-| + rémunération des stagiaires de 2ème cycle | 6 872 | 3660 x 1,5/12 | 3 143 940 |
+| rémunération des stagiaires de 2ème cycle | 6 872 | 3660 x 1,5/12 | 3 143 940 |
 | Total indemnités stagiaires 2014 |  |  | 107 065 361 |
 <!-- /tableau -->
 

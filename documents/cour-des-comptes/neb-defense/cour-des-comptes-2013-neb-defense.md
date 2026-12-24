@@ -561,13 +561,13 @@ Tableau n° 10 : Hypothèses de construction du prix du baril de pétrole
 |  |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Cours du pétrole (en $ par baril de Brent) | prévision | 60 | 80 | 100,0 | 119,5 |
-| + | exécution | 75-90 | 110 | 111,4 | 108,5 |
+|  | exécution | 75-90 | 110 | 111,4 | 108,5 |
 | › | différence | 33 % | 38 % | 11 % | -10% |
-| + Taux de change (en $ pour 1 €) | prévision | 1,4 | 1,35 | 1,4 | 1,32 |
+| › Taux de change (en $ pour 1 €) | prévision | 1,4 | 1,35 | 1,4 | 1,32 |
 | › | exécution | 1,25-1,40 | 1,39 | 1,28 | 1,33 |
 | › | différence | - 7 % | 3 % | - 9 % | 1% |
-| + Prix d’un baril (en € par baril) | prévision | 42,9 | 59,3 | 71,4 | 90,5 |
-| + | exécution | 61,5 | 79,1 | 87,1 | 81,7 |
+| › Prix d’un baril (en € par baril) | prévision | 42,9 | 59,3 | 71,4 | 90,5 |
+| › | exécution | 61,5 | 79,1 | 87,1 | 81,7 |
 | › | différence | 44 % | 34 % | 22 % | -10 % |
 <!-- /tableau -->
 
@@ -956,18 +956,18 @@ Tableau n° 23 : Mouvements réglementaires intervenus en cours d’exercice
 | En M€ d'AE | En M€ d'AE | P144 | P146 | P178 | P212 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
 | Virements | ouverture | 6,1 | 0,7 | 1,0 | 1,3 | 9,1 |
-| + | annulations | -0,3 | -0,7 | -7,4 | -0,7 | -9,1 |
+|  | annulations | -0,3 | -0,7 | -7,4 | -0,7 | -9,1 |
 | Transferts | ouverture | 62,4 | 5,1 | 13,3 | 1,8 | 82,6 |
-| + | annulations | -70,0 |  | -2,9 | -1,7 | -74,6 |
+|  | annulations | -70,0 |  | -2,9 | -1,7 | -74,6 |
 | Total |  | -1,8 | 5,1 | 4,0 | 0,7 | 8 |
 |  | % de la LFI | -0,1% | 0,1% | 0,0% | 0,0% | 0,0% |
 | Reports |  | 50,4 | 10 834,5 | 1 521,6 | 264,4 | 12 670,9 |
 |  | % de la LFI | 3% | 108% | 7% | 8% | 33% |
 | En M€ de CP |  | P144 | P146 | P178 | P212 | Mission |
 | Virements | ouverture | 3,4 | 0,7 | 1,0 | 27,3 | 32,5 |
-| + | annulations | -0,3 | -0,7 | -30,8 | -0,7 | -32,5 |
+|  | annulations | -0,3 | -0,7 | -30,8 | -0,7 | -32,5 |
 | Transferts | ouverture | 66,4 | 11,2 | 14,8 | 1,8 | 94,2 |
-| + | annulations | -56,0 | 0 | -2,9 | -1,7 | -60,6 |
+|  | annulations | -56,0 | 0 | -2,9 | -1,7 | -60,6 |
 | Total |  | 13,5 | 11,2 | -17,9 | 26,7 | 33,6 |
 |  | % de la LFI | 0,7% | 0,1% | -0,1% | 0,9% | 0,1% |
 | Reports |  | 1,4 | 29,2 | 31,4 | 7,3 | 69,4 |

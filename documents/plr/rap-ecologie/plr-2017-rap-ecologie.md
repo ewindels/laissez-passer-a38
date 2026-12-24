@@ -16340,15 +16340,15 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres dépenses |  |  |  | 502 | 502 |  |  | 502 | 502 |
 | + |  |  |  | 2 044 | 2 046 |  |  | 2 044 | 2 046 |
-| + gestion des actifs | 0 | 0 | 0 | 11 540 | 11 540 | 0 | 0 | 11 540 | 11 540 |
+| gestion des actifs | 0 | 0 | 0 | 11 540 | 11 540 | 0 | 0 | 11 540 | 11 540 |
 | + |  |  |  | 10 440 | 9 639 |  |  | 10 440 | 9 639 |
 | pilotage des activités | 11 657 | 2 600 | 2 600 | 0 | 0 | 738 | 1 203 | 14 995 | 15 460 |
 | + | 11 409 | 2 600 | 2 526 |  |  | 405 | 663 | 14 414 | 14 598 |
-| + prestation chauffage espèces |  |  |  | 85 202 | 85 202 |  |  | 85 202 | 85 202 |
+| prestation chauffage espèces |  |  |  | 85 202 | 85 202 |  |  | 85 202 | 85 202 |
 | + |  |  |  | 75 128 | 75 451 |  |  | 75 128 | 75 451 |
 | prestation logement espèces |  |  |  | 88 781 | 88 781 |  |  | 88 781 | 88 781 |
 | + |  |  |  | 81 593 | 81 939 |  |  | 81 593 | 81 939 |
-| + prestation logement nature |  |  |  | 133 281 | 133 281 |  |  | 133 281 | 133 281 |
+| prestation logement nature |  |  |  | 133 281 | 133 281 |  |  | 133 281 | 133 281 |
 | + |  |  |  | 133 948 | 130 881 |  |  | 133 948 | 130 881 |
 | prestations de préretraite |  |  |  | 64 607 | 64 607 |  |  | 64 607 | 64 607 |
 | + |  |  |  | 63 750 | 61 824 |  |  | 63 750 | 61 824 |
@@ -16543,7 +16543,7 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | 185 |  | 114 |  |  |  |  | 185 | 299 |
 | Fonctions support | 0 |  | 0 |  | 0 |  | 16 | 0 | 16 |
 | + |  |  |  |  |  |  | 16 |  | 16 |
-| + nventaires et connexes (CPO) - part DGPR | 80 |  | 50 |  | 0 |  | 0 | 80 | 130 |
+| nventaires et connexes (CPO) - part DGPR | 80 |  | 50 |  | 0 |  | 0 | 80 | 130 |
 | Budget initial 2017 | 1 992 |  | 1 279 |  | 0 |  | 16 | 1 992 | 3 287 |
 | Compte financier 2017 (1) | 1 960 |  | 1 311 |  |  |  | 16 | 1 960 | 3 287 |
 <!-- /tableau -->

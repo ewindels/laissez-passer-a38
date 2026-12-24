@@ -13566,12 +13566,11 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 | --- | --- | --- | --- | --- | --- | --- |
 | POINCARE : | Commandes | 1 |  |  |  | 1 |
 | architecture de sécurité |  |  |  |  |  |  |
-| + et routage | Livraisons |  |  |  | 1 | 1 |
+| et routage | Livraisons |  |  |  | 1 | 1 |
 | SOCRATE : rénovation du réseau résilient | Commandes | 1 |  |  |  | 1 |
 | › | Livraisons |  |  |  | 1 | 1 |
 | SYMPHONIE : | Commandes | 1 |  |  |  | 1 |
-| modernisation de la |  |  |  |  |  |  |
-| + téléphonie d’usage général * | Livraisons |  |  |  | 1 | 1 |
+| modernisation de la téléphonie d’usage général * | Livraisons |  |  |  | 1 | 1 |
 | ICARE : téléphonie inter-sites du contrôle aérien | Commandes | 1 |  |  |  | 1 |
 | › | Livraisons |  |  |  | 1 | 1 |
 <!-- /tableau -->

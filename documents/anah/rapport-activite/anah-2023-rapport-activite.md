@@ -1344,14 +1344,14 @@ TABLEAU 3 Aides aux travaux en copropriété par typologie de copropriétés aid
 <!-- tableau id=p060-t468 pages=60 -->
 |  |  | Nombre de logements aidés | Montant des aides en M€ | Aide moyenne par logement en M€ |
 | --- | --- | --- | --- | --- |
-| Copropriétés | 2023 | 23 301 | 186,8 | 8 017 |
-| + en difficulté* | 2022 | 16 321 | 11 9,1 | 7 301 |
-| Copropriétés | 2023 | 11 757 | 90,5 | 7 696 |
-| + fragiles** | 2022 | 12 346 | 83,4 | 6 757 |
-| Copropriétés | 2023 | 15 649 | 68,4 | 4 373 |
-| + de droit commun** | 2022 | 10 840 | 39,6 | 3 658 |
+| Copropriétés en difficulté* | 2023 | 23 301 | 186,8 | 8 017 |
+| + | 2022 | 16 321 | 11 9,1 | 7 301 |
+| Copropriétés fragiles** | 2023 | 11 757 | 90,5 | 7 696 |
+| + | 2022 | 12 346 | 83,4 | 6 757 |
+| Copropriétés de droit commun** | 2023 | 15 649 | 68,4 | 4 373 |
+| + | 2022 | 10 840 | 39,6 | 3 658 |
 | Copropriétés de droit commun | 2023 | 852 | 0,06 | 72 |
-| + pour l’accessibilité | 2022 | 499 | 0,1 | 189 |
+| pour l’accessibilité | 2022 | 499 | 0,1 | 189 |
 
 * Concernent des travaux uniquement liés à la rénovation énergétique ** Concernent des travaux liés au redressement de la copropriété qui peuvent inclure des travaux de rénovation énergétique et d’accessibilité.
 <!-- /tableau -->
@@ -1773,8 +1773,8 @@ Nombre de logements aidés
 | + | 2022 | 1 179 | 3 924 | 5 103 | 23 % | 77 % |
 | Syndicats de copropriétaires | 2023 | 30 055 | 21 504 | 51 559 | 58 % | 42 % |
 | + | 2022 | 25 332 | 14 674 | 40 006 | 63 % | 37 % |
-| Communes | 2023 | 94 | 5 | 99 | 95 % | 5 % |
-| + (travaux d’office) | 2022 | 64 | 568 | 632 | 10 % | 90 % |
+| Communes (travaux d’office) | 2023 | 94 | 5 | 99 | 95 % | 5 % |
+| + | 2022 | 64 | 568 | 632 | 10 % | 90 % |
 | + | 2023 | 50 421 | 68 243 | 118 664 | 42 % | 58 % |
 | TOTAL |  |  |  |  |  |  |
 |  | 2022 | 47 770 | 65 116 | 112 886 | 42 % | 58 % |

@@ -247,12 +247,12 @@ En %
 |  | Assistance aux personnes handicapées | 9,4 | 9,7 | 4,0 | 4,0 | 10,0 | 11,7 | 0,0 | 0,0 | 9,1 | 10,0 |
 | Services aux personnes |  |  |  |  |  |  |  |  |  |  |  |
 | › âgées et handicapées | des personnes âgées ou handicapées Accompagnement et transport | 6,9 | 7,2 | 13,9 | 14,7 | 4,1 | 4,4 | 0,0 | 0,0 | 6,2 | 6,5 |
-| + | des personnes âgées ou handicapées ** Autres activités à destination | 0,2 | 0,1 | 0,2 | 0,5 | 0,4 | 0,4 | 0,3 | 0,2 | 0,2 | 0,3 |
+| › | des personnes âgées ou handicapées ** Autres activités à destination | 0,2 | 0,1 | 0,2 | 0,5 | 0,4 | 0,4 | 0,3 | 0,2 | 0,2 | 0,3 |
 | › | Ensemble | 68,3 | 70,3 | 65,5 | 67,6 | 44,9 | 48,7 | 0,3 | 0,3 | 57,3 | 59,6 |
 | › | Entretien de la maison | 22,3 | 21,4 | 26,8 | 24,5 | 30,4 | 27,8 | 40,1 | 39,4 | 26,3 | 24,7 |
 | › | Petit jardinage et bricolage | 1,9 | 1,5 | 0,3 | 0,3 | 10,1 | 11,0 | 27,1 | 29,1 | 5,6 | 5,9 |
 | ›› Vie quotidienne | Préparation de repas/Commissions | 1,4 | 1,2 | 4,4 | 4,6 | 1,2 | 1,1 | 1,1 | 1,4 | 1,5 | 1,4 |
-| + | à la vie quotidienne ** Autres activités liées | 4,1 | 3,9 | 2,5 | 2,5 | 2,0 | 2,3 | 2,7 | 2,8 | 3,1 | 3,1 |
+| ›› | à la vie quotidienne ** Autres activités liées | 4,1 | 3,9 | 2,5 | 2,5 | 2,0 | 2,3 | 2,7 | 2,8 | 3,1 | 3,1 |
 | › | Ensemble | 29,6 | 28,1 | 34,0 | 31,9 | 43,5 | 42,1 | 71,0 | 72,7 | 36,4 | 35,2 |
 | ›› Garde d'enfant et accompagnement | Garde d'enfants et accompagnement | 1,7 | 1,3 | 0,0 | 0,0 | 10,4 | 8,1 | 4,2 | 4,1 | 5,2 | 4,2 |
 | ››› | Ensemble | 1,7 | 1,3 | 0,0 | 0,0 | 10,4 | 8,1 | 4,2 | 4,1 | 5,2 | 4,2 |

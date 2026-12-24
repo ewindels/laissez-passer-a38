@@ -2445,10 +2445,10 @@ Finalité : La prévalence du diabète traité par antidiabétiques oraux et/ou 
 | ≥ 3 dosages | 29,9 | (36,1) (56,2) | 36,2 | 36,8 | 38,0 | (46,1) (69,3) | 4,1 |  |
 | ≥ 2 dosages | 52,5 |  | 60,6 | 61,7 | 64,6 |  | 3,5 | 80% des diabétiques devraient bénéficier des recomman-dations de bonnes pratiques. |
 | Contrôle lipidique |  |  |  |  |  |  |  |  |
-| ≥ 1 dosage de cholestérolémie |  |  |  | 68,1 | 70,8 |  | 2,2 |  |
-| + (ou bilan lipidique) | 62,2 | (69,4) | 67,2 |  |  | (75,2) |  |  |
-| ≥ 1 dosage de triglycéridémie |  |  |  | 68,4 | 71,1 |  | 2,3 |  |
-| + (ou bilan lipidique) | 62,0 | (69,1) | 67,4 |  |  | (75,5) |  |  |
+| ≥ 1 dosage de cholestérolémie (ou bilan lipidique) |  |  |  | 68,1 | 70,8 |  | 2,2 |  |
+| + | 62,2 | (69,4) | 67,2 |  |  | (75,2) |  |  |
+| ≥ 1 dosage de triglycéridémie (ou bilan lipidique) |  |  |  | 68,4 | 71,1 |  | 2,3 |  |
+| + | 62,0 | (69,1) | 67,4 |  |  | (75,5) |  |  |
 | Dépistage des complications |  |  |  |  |  |  |  |  |
 | ≥ 1 dosage de créatinémie | 71,3 | (77,6) (31,7) (44,9) | 75,0 | 76,8 | 79,7 | (82,0) (35,8) (41,9) | 1,9 |  |
 | ≥ 1 recherche d’albuminurie | 17,7 |  | 24,7 | 25,6 | 26,0 |  | 6,6 |  |
@@ -2953,16 +2953,16 @@ Finalité : cet indicateur s’intéresse à la consommation d’antibiotiques d
 |  | Centres hospitaliers/syndicats interhospitaliers : |  |  |  |  |
 | Public |  |  |  |  |  |
 | › | à prédominance MCO* | 644 | 619 | 622 | 613 |
-| + | à prédominance SSR* | 186 | 189 | 209 | 182 |
-| + | autre | 659 | 686 | 870 | 664 |
+| › | à prédominance SSR* | 186 | 189 | 209 | 182 |
+| › | autre | 659 | 686 | 870 | 664 |
 | › | Autres établissements publics | 1012 | 1112 | 1081 | 909 |
 | ›› Privé à but non lucratif | Centres de lutte contre le cancer | 522 | 572 | 537 | 576 |
 | › | Établissements privés à but non lucratif : à prédominance MCO* | 614 | 641 | 627 | 591 |
-| + | à prédominance SSR * | 156 | 197 | 204 | 197 |
-| + | autre | 411 | 393 | 362 | 604 |
+| › | à prédominance SSR * | 156 | 197 | 204 | 197 |
+| › | autre | 411 | 393 | 362 | 604 |
 | ›› Privé à but lucratif | Établissements privés à but lucratif : à prédominance MCO* | 541 | 521 | 543 | 523 |
-| + | à prédominance SSR | 129 | 169 | 141 | 164 |
-| + | autre | 393 | 365 | 379 | 371 |
+| ›› | à prédominance SSR | 129 | 169 | 141 | 164 |
+| ›› | autre | 393 | 365 | 379 | 371 |
 <!-- /tableau -->
 
 Source : DREES. * : les établissements à prédominance MCO ou SSR sont des établissements pour lesquels 80% des lits et places au moins sont réservés à leur activité en MCO ou SSR. Les consommations d’antibiotiques dans les établissements de santé sont globalement stables, sauf pour les CHU où la consommation est à la hausse en 2010. L’accord cadre national relatif au bon usage des antibiotiques dans les établissements de santé, conclu le 26 janvier 2006, fixe pour objectif global national en volume d’évolution de la consommation d’antibiotiques dans les établissements de santé, une diminution de 10% sur 3 ans. Cependant, il n’est pas certain que la mise en place d’une politique active de bon usage au sein d’un établissement fasse baisser le nombre de doses définies journalières (DDJ) de manière conséquente plusieurs années de suite ; c’est pourquoi l’objectif n’est pas tant la réduction de la consommation en elle-même, mais plutôt l’amélioration du bon usage des antibiotiques dans les établissements. Le recueil DREES médicaments : la DREES a mis en place en 2005 un recueil d’information sur l’achat et la consommation de médicaments dans les établissements de santé sur l’année 2004. Les informations, outre le numéro FINESS, sont recueillies pour chaque médicament : prix d’achat moyen sur l’année du médicament, dernier prix d’achat, quantité achetée et rétrocédée par l’établissement ainsi que celle délivrée aux unités de soins. Ce recueil d’information, qui n’est pas obligatoire, ne concernait que les centres hospitaliers universitaires et régionaux (CHU et CHR) et les centres de lutte contre le cancer (CLCC) en 2005. En 2006 et 2007, ce recueil a été étendu à l’ensemble des établissements publics et privés réalisant des soins de court séjour en médecine, chirurgie et obstétrique (MCO), soit environ 1300 établissements. A partir de 2008 (pour les données 2007), les établissements ayant une activité principale de psychiatrie ou de soins de suite et réadaptation (SSR) ont également été interrogés. La montée en charge progressive du recueil et l’extension du champ des établissements interrogés avant 2008 ne permettent pas d’analyser les consommations d’antibiotiques dans les établissements de santé pour les années 2004 à 2006. Construction de l’indicateur : l’indicateur rapporte le nombre de doses définies journalières (DDJ) d’antibiotiques consommé par l’établissement divisé par le nombre de journées d’hospitalisation sur cet établissement multiplié par 1000. L’indicateur représente donc pour chaque type d’établissement (CHU, CLCC…) la consommation moyenne de médicaments pour 1000 journées d’hospitalisation pour les établissements de la catégorie correspondante. La DDJ est une unité de mesure utilisée pour les comparaisons entre différentes populations et définie par l’Organisation Mondiale de la Santé (OMS) : elle permet d’agréger l’ensemble des consommations d’antibiotiques. Il s’agit d’une posologie de référence déterminée par des experts internationaux pour représenter la posologie usuelle pour un adulte de 70 kg dans l’indication principale d’un principe actif. C’est cet indicateur qui a été retenu par le programme européen de surveillance de la consommation des antibiotiques (ESAC). Ce nombre de doses définies journalières (DDJ) d’antibiotiques a été ici obtenu en divisant, pour chaque antibiotique délivré aux unités de soin, la quantité totale en gramme consommée sur l’année (à partir du nombre d'unités de conditionnement dispensées ou Unité Commune de Dispensation, l’UCD) par la valeur de la DDJ. Ces DDJ sont ensuite sommées par grand type d’établissements (CHU, CLCC…). Cette année, contrairement aux années précédentes, il a été décidé d’utiliser le fichier des DDJ de 20115, complété par celui de 2010 lorsque la DDJ n’existait pas en 2011, puis de 2008 quand elle n’existait pas en 2010. Ceci explique une partie des différences par rapport aux chiffres publiés les années passées. Le nombre de journées d’hospitalisation complète sur l’année est obtenu à partir de la SAE de l’année concernée. Il regroupe l’ensemble des services de soins : court séjour en médecine, chirurgie, obstétrique, soin de suite et de réadaptation. Précisions méthodologiques : une année donnée, la catégorie de rattachement d’un établissement est calculée à partir des données d’activité de l’établissement dans la SAE de la même année. Cette méthode implique donc qu’un établissement peut changer de catégorie d’établissements entre deux années, ce qui induit une volatilité du champ d’étude d’une année sur l’autre. De plus, cet indicateur découle de l’utilisation de deux enquêtes différentes, toutes deux soumises au phénomène de non réponse. L’indicateur n’est donc calculé que sur les établissements ayant répondu au recueil et ayant renseigné leur activité dans la SAE pour l’année considérée. Les variations de l’indicateur peuvent donc être liées en partie à la volatilité du champ des établissements servant au calcul des indicateurs précédents, et pas seulement à une modification de la consommation d’antibiotiques au sein des établissements de santé.

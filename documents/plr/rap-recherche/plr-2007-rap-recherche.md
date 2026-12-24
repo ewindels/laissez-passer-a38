@@ -1720,13 +1720,13 @@ Source des données : DGES Commentaires techniques : Les données 2007 ne sont p
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Communications et prêts : Nombre de documents | Nombre | 18 456 191 | 17 700 000 | 21 000 000 |  | 19 800 000 | 22 000 000 |
-| + taux de réponses | % | 98 | 98 | 98 |  | 98 | 100 |
+| taux de réponses | % | 98 | 98 | 98 |  | 98 | 100 |
 | Bases de données Nombre de documents téléchargés | Nombre | 6 536 202 | 13 966 442 | 12 000 000 | 18 000 000 | 16 500 000 | 15 000 000 |
-| + taux de réponses | % | 54 | 61,5 | 80 | 75 | 75,5 | 90 |
+| taux de réponses | % | 54 | 61,5 | 80 | 75 | 75,5 | 90 |
 | Périodiques électroniques Nombre de documents téléchargés | Nombre | 13 077 851 | 14 833 366 | 22 000 000 | 16 000 000 | 20 300 000 | 30 000 000 |
-| + taux de réponses | % | 63,5 | 79,6 | 80 | 80 | 72 | 90 |
+| taux de réponses | % | 63,5 | 79,6 | 80 | 80 | 72 | 90 |
 | Consultation du site Web (internet) Nombre de documents téléchargés | Nombre | 15 370 574 |  | 25 000 000 |  |  | 32 000 000 |
-| + taux de réponses | % | 21 |  | 80 |  |  | 90 |
+| taux de réponses | % | 21 |  | 80 |  |  | 90 |
 <!-- /tableau -->
 
 Source des données : DGES Commentaires techniques : Les données 2007 ne sont pas définitives. Elles résultent d’une enquête spécifique lancée dans le cadre du RAP et dont les questions ont été extraites de l’enquête statistique annuelle des bibliothèques universitaires (ESGBU) qui elle-même ne se clôt qu’à la fin du mois de mai. Les chiffres présentés constituent des projections sur la base des réponses fournies par 60% des établissements concernés. Seule l’enquête ESGBU permettra de stabiliser les données. ANALYSE DES RÉSULTATS
@@ -5373,9 +5373,9 @@ Commentaires techniques : Source des données : DEPP Indicateur en cours de cons
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | Nombre | 364 419 | 373 443 | - |  | 401 177 | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 81,4 | 83,12 | 86 | 85 | 91,4 | 90 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 81,4 | 83,12 | 86 | 85 | 91,4 | 90 |
 | Nombre | Nombre | 405 857 | 414 427 | - |  | 418 859 | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 90,7 | 92,2 | 94 | 93 | 95,4 | 96 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 90,7 | 92,2 | 94 | 93 | 95,4 | 96 |
 <!-- /tableau -->
 
 Commentaires techniques : Source des données : CNOUS-DGES ANALYSE DES RÉSULTATS
@@ -6455,14 +6455,14 @@ européenne
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |  |
-| › 01 | Pilotage et animation du | 383 000 | 1 994 000 |  | 12 349 000 | 14 726 000 | 14 726 000 |
-| + | programme et de la mission | 183 689 | 1 801 067 | 87 168 | 12 937 450 |  | 15 009 374 |
-| ›› 02 | Actions incitatives et soutien à |  | 6 400 000 |  | 10 178 000 | 16 578 000 | 16 578 000 |
-| + | l’innovation |  | 6 197 849 | 331 855 | 6 722 723 |  | 13 252 427 |
-| ›› 03 | Dispositifs d’aide à la formation à | 273 871 825 | 23 170 528 |  | 46 303 433 | 343 345 786 | 343 345 786 |
-| + | et par la recherche (libellé modifié) | 277 009 345 | -10 221 132 |  | 77 028 980 |  | 343 817 193 |
-| ›› 04 | Renforcement des liens entre |  | 450 058 |  | 1 883 949 | 2 334 007 | 2 334 007 |
-| + | science et société (libellé modifié) |  | 182 333 |  | 7 721 307 |  | 7 903 640 |
+| › 01 | Pilotage et animation du programme et de la mission | 383 000 | 1 994 000 |  | 12 349 000 | 14 726 000 | 14 726 000 |
+| + |  | 183 689 | 1 801 067 | 87 168 | 12 937 450 |  | 15 009 374 |
+| ›› 02 | Actions incitatives et soutien à l’innovation |  | 6 400 000 |  | 10 178 000 | 16 578 000 | 16 578 000 |
+| + |  |  | 6 197 849 | 331 855 | 6 722 723 |  | 13 252 427 |
+| ›› 03 | Dispositifs d’aide à la formation à et par la recherche (libellé modifié) | 273 871 825 | 23 170 528 |  | 46 303 433 | 343 345 786 | 343 345 786 |
+| + |  | 277 009 345 | -10 221 132 |  | 77 028 980 |  | 343 817 193 |
+| ›› 04 | Renforcement des liens entre science et société (libellé modifié) |  | 450 058 |  | 1 883 949 | 2 334 007 | 2 334 007 |
+| + |  |  | 182 333 |  | 7 721 307 |  | 7 903 640 |
 | ›› 05 | Recherches scientifiques et |  |  |  |  |  |  |
 | › | technologiques en sciences de la vie, biotechnologies et santé |  | 936 123 444 |  | 82 254 661 |  | 1 018 378 105 |
 | ›› 06 | Recherches scientifiques et |  |  |  |  |  |  |
@@ -6499,14 +6499,14 @@ européenne
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |  |  |  |  |
 | Consommation 2006 |  |  |  |  |  |  |  |
-| › 01 | Pilotage et animation du | 383 000 | 1 994 000 |  | 12 349 000 | 14 726 000 | 14 726 000 |
-| + | programme et de la mission | 183 689 | 1 737 761 |  | 11 864 184 |  | 13 785 634 |
-| ›› 02 | Actions incitatives et soutien à |  | 6 400 000 |  | 10 360 500 | 16 760 500 | 16 760 500 |
-| + | l’innovation |  | 6 080 000 |  | 7 629 053 |  | 13 709 053 |
-| ›› 03 | Dispositifs d’aide à la formation à | 273 871 825 | 23 170 528 |  | 46 303 433 | 343 345 786 | 343 345 786 |
-| + | et par la recherche (libellé modifié) | 277 009 345 |  |  | 68 682 525 |  | 345 691 870 |
-| ›› 04 | Renforcement des liens entre |  | 450 058 |  | 1 883 949 | 2 334 007 | 2 334 007 |
-| + | science et société (libellé modifié) |  | 128 467 |  | 8 837 146 |  | 8 965 613 |
+| › 01 | Pilotage et animation du programme et de la mission | 383 000 | 1 994 000 |  | 12 349 000 | 14 726 000 | 14 726 000 |
+| + |  | 183 689 | 1 737 761 |  | 11 864 184 |  | 13 785 634 |
+| ›› 02 | Actions incitatives et soutien à l’innovation |  | 6 400 000 |  | 10 360 500 | 16 760 500 | 16 760 500 |
+| + |  |  | 6 080 000 |  | 7 629 053 |  | 13 709 053 |
+| ›› 03 | Dispositifs d’aide à la formation à et par la recherche (libellé modifié) | 273 871 825 | 23 170 528 |  | 46 303 433 | 343 345 786 | 343 345 786 |
+| + |  | 277 009 345 |  |  | 68 682 525 |  | 345 691 870 |
+| ›› 04 | Renforcement des liens entre science et société (libellé modifié) |  | 450 058 |  | 1 883 949 | 2 334 007 | 2 334 007 |
+| + |  |  | 128 467 |  | 8 837 146 |  | 8 965 613 |
 | ›› 05 | Recherches scientifiques et |  |  |  |  |  |  |
 | › | technologiques en sciences de la vie, biotechnologies et santé |  | 955 931 444 |  | 82 254 661 |  | 1 038 186 105 |
 | ›› 06 | Recherches scientifiques et |  |  |  |  |  |  |
@@ -14761,12 +14761,12 @@ L’action 1 du programme est présentée en coûts complets. Le tableau ci-dess
 | Action 1 | Rappel de la subvention publique dans le PLF 2007 › Dépenses (M€) | Subvention publique au budget primitif du CEA › Emplois* | Subvention publique au budget primitif du CEA › Dépenses (M€) | Exécution de la subvention publique dans l’arrêté des comptes du CEA › Emplois* | Exécution de la subvention publique dans l’arrêté des comptes du CEA › Dépenses (M€) |
 | --- | --- | --- | --- | --- | --- |
 | Total | 438,6 | 5 206 | 431,6 | 5 246 | 408,3** |
-| Recherche sur les déchets | 90,2 |  |  |  |  |
-| + nucléaires |  | 1199 | 78,2 | 1 150 | 75,0 |
+| Recherche sur les déchets nucléaires | 90,2 |  |  |  |  |
+| + |  | 1199 | 78,2 | 1 150 | 75,0 |
 | Systèmes nucléaires du futur | 55,1 | 814 | 63,2 | 816 | 58,8 |
 | Optimisation du nucléaire industriel | 119,1 | 1983 | 125,6 | 2 022 | 121,9 |
-| Démantèlement / | 174,2 |  |  |  |  |
-| + assainissement nucléaire |  | 1210 | 164,6 | 1 258 | 152,6 |
+| Démantèlement / assainissement nucléaire | 174,2 |  |  |  |  |
+| + |  | 1210 | 164,6 | 1 258 | 152,6 |
 
 * emplois en coûts complets prenant en compte les effectifs de recherche et ceux de support dédiés à la réalisation du programme.
 
@@ -17160,11 +17160,11 @@ OBJECTIF n° 1 : Développer les recherches partenariales dans le domaine des tr
 | (du point de vue du contribuable) | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | effet de levier des crédits incitatifs | ratio | 1,26 | 1,29 | 1,63 | 0,68 | 1,02 | 1,70 |
-| + effet de levier des crédits incitatifs sur les ratio 0,60 0,60 0,71 0,37 partenaires économiques INDICATEUR 1.2 : Part des contrats de recherche sur les recettes totales des organismes. |  |  |  |  |  | 0,35 | 0,80 |
+| effet de levier des crédits incitatifs sur les ratio 0,60 0,60 0,71 0,37 partenaires économiques INDICATEUR 1.2 : Part des contrats de recherche sur les recettes totales des organismes. |  |  |  |  |  | 0,35 | 0,80 |
 | (du point de vue du contribuable) | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
-| + part des contrats de recherche sur les recettes totales des organismes | % | 10,73 | 10,50 | 12 | 11,41 | 12,23 | 15 |
+| part des contrats de recherche sur les recettes totales des organismes | % | 10,73 | 10,50 | 12 | 11,41 | 12,23 | 15 |
 | part des contrats des partenaires économiques dans les recettes totales des organismes | % | 2,66 | 2,94 | 3 | 2,68 | 1,65 | 4 |
-| + part des contrats européens dans les recettes totales des organismes | % | 3,48 | 3,06 | 3 | 3,05 | 2,65 | 4 |
+| part des contrats européens dans les recettes totales des organismes | % | 3,48 | 3,06 | 3 | 3,05 | 2,65 | 4 |
 <!-- /tableau -->
 
 ###### ANALYSE DES RÉSULTATS

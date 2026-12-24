@@ -1428,8 +1428,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | ›› | - Gestion fiscale et financière de l'État et du secteur public local |  | 8 377 861 212,33 |  | 0,13 |  | 1 615 737,10 |
 | ›› | - Stratégie des finances publiques et modernisation de l'Etat |  | 285 575 261,32 |  |  |  | 636 234,68 |
 | ›› | - Conduite et pilotage des politiques économique et financière |  | 865 238 568,84 |  |  |  | 2 564 379,28 |
-| ›› | - Facilitation et sécurisation des |  | 1 586 038 274,08 |  |  |  |  |
-| + | échanges |  |  |  |  |  | 1 802 833,11 |
+| ›› | - Facilitation et sécurisation des échanges |  | 1 586 038 274,08 |  |  |  |  |
+| + |  |  |  |  |  |  | 1 802 833,11 |
 | ›› | - Entretien des bâtiments de l'État |  | 189 016 600,71 |  |  |  | 0,71 |
 | ›› | - Fonction publique |  | 220 959 895,60 |  |  |  | 62 084,06 |
 | ›› Immigration, asile et intégration |  |  | 734 200 394,19 |  |  |  | 174 171,08 |
@@ -1479,7 +1479,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 | › | Solidarité, insertion et égalité des chances | 12 782 532 249,12 |  |  |  | 2 024 462,54 |  |
 | ›› | - Lutte contre la pauvreté : revenu de |  |  |  |  |  |  |
 | › | solidarité active et expérimentations |  |  |  |  |  | 25 254,91 |
-| + | sociales |  | 238 846 923,09 |  |  |  |  |
+| › | sociales |  | 238 846 923,09 |  |  |  |  |
 | ›› | - Actions en faveur des familles vulnérables |  | 235 674 332,86 |  |  |  | 24 652,14 |
 | ›› | - Handicap et dépendance |  | 10 807 481 629,85 |  |  |  | 15 188,28 |
 | ›› | - Égalité entre les hommes et les femmes |  | 19 724 842,85 |  |  |  | 0,71 |

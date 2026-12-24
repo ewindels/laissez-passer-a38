@@ -1550,19 +1550,19 @@ Elles s’élèvent pour 2023 à 1 846,8 M€ en autorisations d’engagement 
 | Effectifs moyens (1) | 280 510 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 17,30 |
-| + (B) Allocation équivalent retraite (AER)= (1)*(2)*(3) | 68 812,15 |
+| (B) Allocation équivalent retraite (AER)= (1)*(2)*(3) | 68 812,15 |
 | Effectifs moyens (1) | 5 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 35,40 |
-| + (C) Allocation de solidarité spécifique formation (ASS-F)= (1)*(2)*(3) | 27 379 319,35 |
+| (C) Allocation de solidarité spécifique formation (ASS-F)= (1)*(2)*(3) | 27 379 319,35 |
 | Effectifs moyens (1) | 4 336 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 17,30 |
-| + (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) = (1)*(2)*(3) | 41 864 936,11 |
+| (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE) = (1)*(2)*(3) | 41 864 936,11 |
 | Effectifs moyens (1) | 6 337 |
 | Durée / jours (2) | 365,00 |
 | Coût unitaire moyen (3) | 18,10 |
-| + (E) Allocation fonds intermittents = (a)+(b) | 6 230 356,87 |
+| (E) Allocation fonds intermittents = (a)+(b) | 6 230 356,87 |
 | APS (a) = (1)*(2)*(3) | 6 001 059,62 |
 | Effectifs moyens (1) | 343 |
 | Durée / jours (2) | 365,00 |

@@ -615,11 +615,11 @@ indicateur de la mission
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | (...) titulaire de BTS |  | nd | 90,9 |  | nd | nd | nd |
-| + (...) titulaire de DUT |  | 91 | nd |  | nd | 90 | 92 |
-| + (...) titulaire de Licence professionnelle |  | 92 | nd |  | nd | 92 | 93 |
-| + (...) titulaire de Master |  | 91 | nd |  | nd | 91 | 92 |
+| (...) titulaire de DUT |  | 91 | nd |  | nd | 90 | 92 |
+| (...) titulaire de Licence professionnelle |  | 92 | nd |  | nd | 92 | 93 |
+| (...) titulaire de Master |  | 91 | nd |  | nd | 91 | 92 |
 | dont sur emploi permanent |  | 74 | nd |  | nd | 76 | 77 |
-| + (...) titulaire du doctorat | % | 91 | sans objet | sans objet | sans objet | ns | ns |
+| (...) titulaire du doctorat | % | 91 | sans objet | sans objet | sans objet | ns | ns |
 | dont sur emploi permanent |  |  |  |  | sans objet | ns | ns |
 <!-- /tableau -->
 
@@ -13929,12 +13929,12 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | (A1) RST sur les ressources, les milieux et leur biodiversité | 31 832 | 16 369 |  | 730 | 48 931 |
-| + (A2) RST sur les systèmes de production et de transformation associés | 39 630 | 17 297 |  | 909 | 57 836 |
-| + (A3) RST sur les systèmes socio-économiques associés | 7 713 | 3 322 |  | 177 | 11 212 |
-| + (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 869 | 2 698 |  | 135 | 8 702 |
+| (A2) RST sur les systèmes de production et de transformation associés | 39 630 | 17 297 |  | 909 | 57 836 |
+| (A3) RST sur les systèmes socio-économiques associés | 7 713 | 3 322 |  | 177 | 11 212 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 869 | 2 698 |  | 135 | 8 702 |
 | (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 17 418 | 11 953 |  | 1 100 | 30 471 |
-| + (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 480 | 1 701 |  | 499 | 8 680 |
-| + (A8) Moyens généraux et d’appui à la recherche | 21 394 | 16 877 |  | 2 450 | 40 721 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 480 | 1 701 |  | 499 | 8 680 |
+| (A8) Moyens généraux et d’appui à la recherche | 21 394 | 16 877 |  | 2 450 | 40 721 |
 | Total | 130 336 | 70 217 |  | 6 000 | 206 553 |
 <!-- /tableau -->
 

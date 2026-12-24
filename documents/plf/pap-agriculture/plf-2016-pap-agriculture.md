@@ -2083,12 +2083,12 @@ dépréciations d’actifs.
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | autres destinations |  | 7 888 |  | 1 317 | 9 205 |
-| + déplacement |  | 972 |  |  | 972 |
-| + ecophyto |  | 3 175 |  |  | 3 175 |
-| + expadon |  | 430 |  | 1 200 | 1 630 |
+| déplacement |  | 972 |  |  | 972 |
+| ecophyto |  | 3 175 |  |  | 3 175 |
+| expadon |  | 430 |  | 1 200 | 1 630 |
 | informatique |  | 3 669 |  | 7 433 | 11 102 |
-| + interventions |  |  | 628 858 |  | 628 858 |
-| + locaux |  | 18 854 |  |  | 18 854 |
+| interventions |  |  | 628 858 |  | 628 858 |
+| locaux |  | 18 854 |  |  | 18 854 |
 | Personnel | 83 309 |  |  |  | 83 309 |
 | Total | 83 309 | 34 988 | 628 858 | 9 950 | 757 105 |
 <!-- /tableau -->

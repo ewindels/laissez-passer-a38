@@ -5590,10 +5590,10 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 | --- | --- | --- |
 | (Effectifs physiques ou ETP) |  | 8 804 |
 | Effectifs gérants | 261,88 | 2,97% |
-| + administrant et gérant | 161,21 | 1,83% |
+| administrant et gérant | 161,21 | 1,83% |
 | Organisant la formation RH 1 | 10,00 | 0,11 % |
-| + consacrés aux conditions de travail | 32,10 | 0,36% |
-| + consacrés au pilotage et à la politique des compétences | 58,57 | 0,67% |
+| consacrés aux conditions de travail | 32,10 | 0,36% |
+| consacrés au pilotage et à la politique des compétences | 58,57 | 0,67% |
 <!-- /tableau -->
 
 Les ETP dédiés à la gestion des ressources humaines ont été identifiés pour 2011 et répartis selon les différents items des « effectifs gérants » en fonction des informations communiquées par les directions interrégionales et directions territoriales.

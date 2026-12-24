@@ -853,11 +853,11 @@ INDICATEUR 1.5 : Proportion d’élèves apprenant l’allemand
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’élèves apprenant l’allemand % INDICATEUR 1.6 : Taux de redoublement |  | 10,62 | 9,5 | 12,1 | 10 | 8,8 | 13,6 |
 | (du point de vue de l’usager) | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
-| + en CP | % |  |  | 3,5 |  | 3,7 | 1,75 |
-| + en CE1 | % |  |  | 4,5 |  | 4,1 | 2,25 |
+| en CP | % |  |  | 3,5 |  | 3,7 | 1,75 |
+| en CE1 | % |  |  | 4,5 |  | 4,1 | 2,25 |
 | en CE2 | % |  |  | 1,5 |  | 1,8 | 1 |
-| + en CM1 | % |  |  | 1,5 |  | 1,2 | 1 |
-| + en CM2 | % |  |  | 1,7 |  | 1,6 * | 1,5 |
+| en CM1 | % |  |  | 1,5 |  | 1,2 | 1 |
+| en CM2 | % |  |  | 1,7 |  | 1,6 * | 1,5 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -4686,12 +4686,12 @@ INDICATEUR 4.1 : Proportion d’élèves handicapés bénéficiant d’un accomp
 | (du point de vue du citoyen) | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a : accompagnement individuel (AVSi) | % | 18,2 | 21,5 | - |  | 25 | - |
-| + b : accompagnement collectif (AVSco) | % | 22,5 | 24,1 | - |  | 25,2 | - |
+| b : accompagnement collectif (AVSco) | % | 22,5 | 24,1 | - |  | 25,2 | - |
 | Ensemble % 40,7 45,6 41 45 50,2 42 INDICATEUR 4.2 : Proportion de personnels d’assistance sociale en EP rapportée au pourcentage d’élèves en EP |  |  |  |  |  |  |  |
 | (du point de vue du contribuable) | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | ratio a / b |  | 2,8 | 2,8 | 2,4 | 2,8 | 2,7 | > 2,5 |
-| + a. Pourcentage d’assistantes sociales en EP | % | 40,3 | 39,9 | - |  | 39,1 | - |
-| + b. Pourcentage d’élèves en EP | % | 14,3 | 14,1 | - |  | 14,5 | - |
+| a. Pourcentage d’assistantes sociales en EP | % | 40,3 | 39,9 | - |  | 39,1 | - |
+| b. Pourcentage d’élèves en EP | % | 14,3 | 14,1 | - |  | 14,5 | - |
 <!-- /tableau -->
 
 <!-- p. 129 -->
@@ -6210,15 +6210,15 @@ Commentaires techniques
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | en 6ème | % | 7,5 | 5,6 | 5,5 |  | 5,2 | <4 |
-| + en 5ème | % | 3,3 | 2,9 | 2 |  | 2,6 | <1 |
-| + en 4ème | % | 6,7 | 6 | 4,9 |  | 5,6 | <3 |
-| + en 3ème | % | 5,5 | 5,2 | 5 |  | 4,9 | <4 |
+| en 5ème | % | 3,3 | 2,9 | 2 |  | 2,6 | <1 |
+| en 4ème | % | 6,7 | 6 | 4,9 |  | 5,6 | <3 |
+| en 3ème | % | 5,5 | 5,2 | 5 |  | 4,9 | <4 |
 | en 2nde générale et technologique % 11,6 11,1 INDICATEUR 2.12 : Proportion d’élèves apprenant l’allemand |  |  |  | 9,6 |  | 10,4 | <8 |
 | (du point de vue du citoyen) | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | Total | % | 14,9 | 15,2 | 17 |  | 15,2 | 18,5 |
 | en collège | % | 13,9 | 14,5 | - |  | 14,7 | - |
-| + en LEGT | % | 22,4 | 22 | - |  | 21,8 | - |
-| + en LP | % | 3,4 | 3,3 | - |  | 3,2 | - |
+| en LEGT | % | 22,4 | 22 | - |  | 21,8 | - |
+| en LP | % | 3,4 | 3,3 | - |  | 3,2 | - |
 <!-- /tableau -->
 
 ### ANALYSE DES RÉSULTATS
@@ -7760,20 +7760,20 @@ Pour le second degré : Le nombre de postes non pourvus est fourni début septem
 | --- | --- | --- | --- | --- | --- |
 | euro | - |  | - |  |  |
 | euro |  |  | - |  | 1,7 |
-| + euro | 2,5 | 2,8 | 2,4 | 2,4 | 3,4 |
-| + euro |  |  | - |  | 6,6 |
+| euro | 2,5 | 2,8 | 2,4 | 2,4 | 3,4 |
+| euro |  |  | - |  | 6,6 |
 | euro | - |  | - |  |  |
 | euro | 19,8 | 20,4 | 19,5 |  | 17,3 |
-| + euro | 27,8 | 27,4 | 26 | 26 | 26,3 |
-| + euro | 37,8 | 36,7 | 32,5 |  | 38,1 |
+| euro | 27,8 | 27,4 | 26 | 26 | 26,3 |
+| euro | 37,8 | 36,7 | 32,5 |  | 38,1 |
 | euro | - |  | - |  |  |
 | euro | 46,1 | 47,6 | 46 |  | 49,4 |
-| + euro | 58,4 | 57,5 | 57 | 59,5 | 59,6 |
-| + euro | 69,2 | 69 | 64 |  | 74,5 |
+| euro | 58,4 | 57,5 | 57 | 59,5 | 59,6 |
+| euro | 69,2 | 69 | 64 |  | 74,5 |
 | euro | - |  | - |  |  |
 | euro | 102,7 | 104,2 | 102 |  | 105,4 |
-| + euro | 126,9 | 142,9 | 120 | 133 | 131,5 |
-| + euro | 150,0 | 176,4 | 140 |  | 176,3 |
+| euro | 126,9 | 142,9 | 120 | 133 | 131,5 |
+| euro | 150,0 | 176,4 | 140 |  | 176,3 |
 | euro | - |  | - |  |  |
 | euro |  |  | - |  |  |
 | euro | 163,0 | 157 | 150 | 155 | 171,5 |
@@ -7983,27 +7983,27 @@ Commentaires techniques
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | nombre et | 3 418 | 2 662 | 1 800 | 1 800 | 1 789 | <1 000 <0,26 |
 |  | % | 0,89 | 0,70 | 0,47 | 0,47 | 0,47 |  |
-| + Lettres | nombre et | 565,97 | 546,84 |  |  | 355,28 | - |
+| Lettres | nombre et | 565,97 | 546,84 |  |  | 355,28 | - |
 |  | % | 1,40 | 1,36 |  |  | 0,89 |  |
-| + Anglais | nombre et % | 34,69 | 51,80 |  |  | 24,81 | - |
+| Anglais | nombre et % | 34,69 | 51,80 |  |  | 24,81 | - |
 | + |  | 0,12 | 0,18 |  |  | 0,08 |  |
-| + Allemand | nombre et % | 309,13 | 196,43 |  |  | 102,05 | - |
+| Allemand | nombre et % | 309,13 | 196,43 |  |  | 102,05 | - |
 |  |  | 4,20 | 2,73 |  |  | 1,46 |  |
 | › Espagnol | nombre et | 46,02 | 54,57 |  |  | 79,01 | - |
 |  | % | 0,39 | 0,46 |  |  | 0,66 |  |
-| + Philosophie | nombre et | 115,31 | 77,94 |  |  | 39,61 | - |
+| Philosophie | nombre et | 115,31 | 77,94 |  |  | 39,61 | - |
 |  | % | 3,04 | 2,06 |  |  | 1,06 |  |
-| + Physique et électricité appliquée | nombre et | 64,05 | 43,56 |  |  | 38,75 | - |
+| Physique et électricité appliquée | nombre et | 64,05 | 43,56 |  |  | 38,75 | - |
 |  | % | 2,86 | 1,97 |  |  | 1,82 |  |
-| + Génie mécanique | nombre et | 179,65 | 192,21 |  |  | 193,04 | - |
+| Génie mécanique | nombre et | 179,65 | 192,21 |  |  | 193,04 | - |
 |  | % | 2,76 | 3,05 |  |  | 3,22 |  |
-| + Génie électrique | nombre et % | 182,88 | 153,32 |  |  | 140,17 | - |
+| Génie électrique | nombre et % | 182,88 | 153,32 |  |  | 140,17 | - |
 | + |  | 13,06 | 11,17 |  |  | 10,65 |  |
-| + Electrotechnique | nombre et % | 64,04 | 50,12 |  |  | 76,30 | - |
+| Electrotechnique | nombre et % | 64,04 | 50,12 |  |  | 76,30 | - |
 |  |  | 2,92 | 2,32 |  |  | 3,64 |  |
 | › Education physique et sportive | nombre et | 502,60 | 300,54 |  |  | 121,23 | - |
 |  | % | 1,70 | 1,02 |  |  | 0,41 |  |
-| + Autre enseignement général et technique | nombre et | 712,88 | 548,64 |  |  | 416,51 | - |
+| Autre enseignement général et technique | nombre et | 712,88 | 548,64 |  |  | 416,51 | - |
 |  | % | 0,46 | 0,36 |  |  | 0,29 |  |
 | Enseignement professionnel |  |  |  |  |  |  | - |
 <!-- /tableau -->
@@ -8016,11 +8016,11 @@ Commentaires techniques
 | --- | --- | --- | --- | --- | --- |
 | nombre et % | 110,91 | 46,64 |  |  | 20,31 |
 | + | 2,50 | 1,04 |  |  | 0,45 |
-| + nombre et % | 71,23 | 49,81 |  |  | 25,18 |
+| nombre et % | 71,23 | 49,81 |  |  | 25,18 |
 | + | 1,80 | 1,27 |  |  | 0,65 |
 | nombre et % | 318,64 | 251,82 |  |  | 156,61 |
 | + | 0,55 | 0,43 |  |  | 0,27 |
-| + nombre et % | 30,87 | 31,34 |  |  | 0 |
+| nombre et % | 30,87 | 31,34 |  |  | 0 |
 | + | 0,16 | 0,18 |  |  |  |
 | nombre et | 109,92 | 65,91 |  |  | 0 |
 | % | 0,97 | 0,58 |  |  |  |

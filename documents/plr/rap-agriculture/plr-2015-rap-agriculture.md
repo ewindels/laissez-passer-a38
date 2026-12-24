@@ -1176,16 +1176,16 @@ SUBVENTIONS AUX OPÉRATEURS
 | ASP - Agence de services et de paiement (P154) | 880 525 | 675 669 | 117 284 | 117 284 |
 | Subventions pour charges de service public | 106 512 | 106 512 | 104 789 | 104 789 |
 | Dotations en fonds propres | 13 582 | 13 582 | 12 495 | 12 495 |
-| + ransferts | 760 431 | 555 575 |  |  |
-| + ranceAgriMer (P154) | 123 435 | 123 435 | 249 279 | 271 929 |
+| ransferts | 760 431 | 555 575 |  |  |
+| ranceAgriMer (P154) | 123 435 | 123 435 | 249 279 | 271 929 |
 | Subventions pour charges de service public | 96 445 | 96 445 | 108 391 | 108 391 |
-| + ransferts | 26 990 | 26 990 | 140 888 | 163 538 |
+| ransferts | 26 990 | 26 990 | 140 888 | 163 538 |
 | GIP - BIO - Agence française pour le développement et a promotion de l'agriculture biologique (P154) | 5 251 | 5 251 | 5 461 | 5 461 |
 | Subventions pour charges de service public | 1 251 | 1 251 | 1 461 | 1 461 |
-| + ransferts | 4 000 | 4 000 | 4 000 | 4 000 |
+| ransferts | 4 000 | 4 000 | 4 000 | 4 000 |
 | FCE - Institut français du cheval et de l'équitation P154) | 48 146 | 48 146 | 46 418 | 46 418 |
 | Subventions pour charges de service public | 43 022 | 43 022 | 41 781 | 41 781 |
-| + ransferts | 5 124 | 5 124 | 4 637 | 4 637 |
+| ransferts | 5 124 | 5 124 | 4 637 | 4 637 |
 | INAO - Institut national de l'origine et de la qualité (P154) | 16 667 | 16 667 | 16 306 | 16 306 |
 | Subventions pour charges de service public | 16 667 | 16 667 | 16 306 | 16 306 |
 | ODEADOM - Office de développement de l'économie agricole d'Outre-mer (P154) | 45 578 | 45 578 | 39 146 | 55 166 |
@@ -2591,16 +2591,16 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- |
 | autres destinations |  | 7 888 |  | 1 317 | 9 205 |
 | + |  | 10 888 |  | 687 | 11 575 |
-| + déplacement ecophyto |  | 972 |  |  | 972 |
+| déplacement ecophyto |  | 972 |  |  | 972 |
 | + |  | 3 175 |  |  | 3 175 |
 |  |  | 1 612 |  |  | 1 612 |
 | expadon |  | 430 |  | 1 200 | 1 630 |
 | + |  |  |  | 348 | 348 |
-| + informatique |  | 3 669 |  | 7 433 | 11 102 |
+| informatique |  | 3 669 |  | 7 433 | 11 102 |
 | + |  | 2 907 |  | 4 762 | 7 669 |
 | interventions |  |  | 628 858 |  | 628 858 |
 | + |  |  | 646 829 |  | 646 829 |
-| + locaux |  | 18 854 |  |  | 18 854 |
+| locaux |  | 18 854 |  |  | 18 854 |
 | + |  | 18 530 |  |  | 18 530 |
 | Personnel | 83 309 |  |  |  | 83 309 |
 | + | 85 142 | 576 |  |  | 85 718 |
@@ -3655,19 +3655,19 @@ SUBVENTIONS AUX OPÉRATEURS
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P154) | 51 972 | 62 337 | 47 431 | 30 026 |
-| + ransferts | 51 972 | 62 337 | 47 431 | 30 026 |
+| ransferts | 51 972 | 62 337 | 47 431 | 30 026 |
 | CELRL - Conservatoire de l'espace littoral et des ivages lacustres (P113) |  |  | 29 | 29 |
-| + ransferts |  |  | 29 | 29 |
+| ransferts |  |  | 29 | 29 |
 | CNPF - Centre national de la propriété forestière (P149) | 0 | 0 | 732 | 378 |
-| + ubventions pour charges de service public | 0 | 0 | 732 | 378 |
+| ubventions pour charges de service public | 0 | 0 | 732 | 378 |
 | › Dotations en fonds propres |  |  | 0 | 0 |
-| + ransferts |  |  | 0 | 0 |
+| › ransferts |  |  | 0 | 0 |
 | ONF - Office national des forêts (P149) | 194 306 | 194 306 | 193 361 | 193 361 |
-| + ubventions pour charges de service public | 194 306 | 194 306 | 193 361 | 193 361 |
-| + otal des subventions pour charges de service public | 194 306 | 194 306 | 194 093 | 193 739 |
-| + otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| ubventions pour charges de service public | 194 306 | 194 306 | 193 361 | 193 361 |
+| otal des subventions pour charges de service public | 194 306 | 194 306 | 194 093 | 193 739 |
+| otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | otal des transferts | 51 972 | 62 337 | 47 460 | 30 055 |
-| + otal général | 246 278 | 256 643 | 241 553 | 223 794 |
+| otal général | 246 278 | 256 643 | 241 553 | 223 794 |
 <!-- /tableau -->
 
 <!-- p. 104 -->
@@ -5479,25 +5479,25 @@ Le reste de l’action sociale du programme 206 « Sécurité et qualité sanita
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANSéS - Agence nationale de sécurité sanitaire, de 'alimentation, de l'environnement et du travail (P206) | 62 995 | 62 995 | 58 543 | 58 501 |
-| + ubventions pour charges de service public | 62 995 | 62 995 | 58 543 | 58 501 |
+| ubventions pour charges de service public | 62 995 | 62 995 | 58 543 | 58 501 |
 | ASP - Agence de services et de paiement (P154) | 0 | 0 | 0 | 0 |
-| + ransferts | 0 | 0 | 0 | 0 |
+| ransferts | 0 | 0 | 0 | 0 |
 | CIRAD - Centre de coopération internationale en echerche agronomique pour le développement (P172) | 600 | 600 | 590 | 583 |
-| + ransferts | 600 | 600 | 590 | 583 |
+| ransferts | 600 | 600 | 590 | 583 |
 | CNPF - Centre national de la propriété forestière (P149) | 320 | 340 | 336 | 136 |
-| + ubventions pour charges de service public |  |  | 336 | 136 |
+| ubventions pour charges de service public |  |  | 336 | 136 |
 | Dotations en fonds propres |  |  | 0 | 0 |
-| + ransferts | 320 | 340 | 0 | 0 |
-| + ranceAgriMer (P154) | 4 400 | 5 700 | 1 976 | 1 735 |
-| + ubventions pour charges de service public |  |  | 1 976 | 1 735 |
+| ransferts | 320 | 340 | 0 | 0 |
+| ranceAgriMer (P154) | 4 400 | 5 700 | 1 976 | 1 735 |
+| ubventions pour charges de service public |  |  | 1 976 | 1 735 |
 | Dotations en fonds propres | 1 500 | 1 500 |  |  |
-| + ransferts | 2 900 | 4 200 |  |  |
+| ransferts | 2 900 | 4 200 |  |  |
 | FCE - Institut français du cheval et de l'équitation P154) |  |  | 86 | 66 |
-| + ubventions pour charges de service public |  |  | 86 | 66 |
+| ubventions pour charges de service public |  |  | 86 | 66 |
 | FREMER - Institut français de recherche pour 'exploitation de la mer (P172) | 3 000 | 3 000 | 3 172 | 3 172 |
-| + ransferts | 3 000 | 3 000 | 3 172 | 3 172 |
+| ransferts | 3 000 | 3 000 | 3 172 | 3 172 |
 | NFOMA - Institut national de formation des personnels u ministère de l'agriculture (P215) |  |  | 20 | 12 |
-| + ubventions pour charges de service public |  |  | 20 | 12 |
+| ubventions pour charges de service public |  |  | 20 | 12 |
 | ONCFS - Office national de la chasse et de la faune sauvage (P113) | 1 000 | 1 000 | 0 | 0 |
 | › Transferts | 1 000 | 1 000 | 0 | 0 |
 | ONF - Office national des forêts (P149) | 280 | 280 |  | 111 |
@@ -8108,18 +8108,18 @@ SIRENA
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | SP - Agence de services et de paiement (P154) | 0 | 0 | 0 | 0 |
-| + ransferts | 0 | 0 | 0 | 0 |
+| ransferts | 0 | 0 | 0 | 0 |
 | NPF - Centre national de la propriété forestière (P149) |  |  | 30 | 30 |
-| + ubventions pour charges de service public |  |  | 30 | 30 |
-| + coles d'enseignement supérieur agricole et vétérinaire P142) | 1 053 | 1 053 | 1 025 | 1 025 |
-| + ubventions pour charges de service public |  |  | 126 | 56 |
+| ubventions pour charges de service public coles d'enseignement supérieur agricole et vétérinaire P142) |  |  | 30 | 30 |
+| + | 1 053 | 1 053 | 1 025 | 1 025 |
+| ubventions pour charges de service public |  |  | 126 | 56 |
 | ransferts | 1 053 | 1 053 | 899 | 969 |
 | FOMA - Institut national de formation des personnels u ministère de l'agriculture (P215) | 0 | 0 | 0 | 0 |
-| + ubventions pour charges de service public | 0 | 0 | 0 | 0 |
-| + otal des subventions pour charges de service public | 0 | 0 | 156 | 86 |
-| + otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
+| ubventions pour charges de service public | 0 | 0 | 0 | 0 |
+| otal des subventions pour charges de service public | 0 | 0 | 156 | 86 |
+| otal des dotations en fonds propres | 0 | 0 | 0 | 0 |
 | otal des transferts | 1 053 | 1 053 | 899 | 969 |
-| + otal général | 1 053 | 1 053 | 1 055 | 1 055 |
+| otal général | 1 053 | 1 053 | 1 055 | 1 055 |
 <!-- /tableau -->
 
 <!-- p. 206 -->

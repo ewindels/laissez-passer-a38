@@ -1281,9 +1281,9 @@ Compte tenu des erreurs d'imputation constatées au cours de la gestion 2007, le
 |  |  |  |  |  |  |  | Nombre de personnes | 25,27 |
 |  | Télécommunications et transmissions |  |  |  |  | 2 824 | Nombre de personnes | 263,50 |
 | + |  | 787 627 | 804 755 | 744 117 | - 60 638 |  | Nombre de personnes | 465,39 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 133,51 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 2 824 |  |  |
-| + | consommables et de | 1 366 857 | 1 459 066 | 1 314 271 | - 144 795 |  |  |  |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 133,51 |
+| + |  |  |  |  |  | 2 824 |  |  |
+| + |  | 1 366 857 | 1 459 066 | 1 314 271 | - 144 795 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations |  |  |  |  | 2 824 |  |  |
 | + |  | 400 135 | 461 479 | 377 053 | - 84 426 |  |  |  |
@@ -1359,7 +1359,7 @@ Energie : écart constaté exécution/LFI : - 23 % Ce poste regroupe les dépens
 | + |  |  |  |  |  | 29 | Nombre de personnes | 30,32 |
 |  | - dont location machines à affranchir | 64 400 | 0 | 33 337 | \+ 33 337 |  | Nombre d’organismes | 210,46 |
 |  | - dont réparation et maintenance de |  |  |  |  | 41 |  |  |
-| + matériels |  | 140 000 | 64 553 | 275 827 | \+ 211 274 |  |  |  |
+| matériels |  | 140 000 | 64 553 | 275 827 | \+ 211 274 |  |  |  |
 | + |  |  |  |  |  | 2 824 |  |  |
 |  | - dont achat de matériels (sauf mobilier) | 140 000 | 152 397 | 85 610 | - 66 787 |  |  |  |
 | + |  |  |  |  |  | 41 |  |  |
@@ -1975,16 +1975,16 @@ Le service historique de la défense (SHD), créé en janvier 2005 par regroupem
 |  | Formation et instruction | 86 115 | 86 115 | 62 034 | - 24 081 | 475 | Nombre de |  |
 | Entretien du personnel |  |  |  |  |  | 100 | personnes | 130,6 |
 |  | Habillement | 9 500 | 9 500 | 8 281 | - 1 219 |  | formées |  |
-|  | Autres dépenses liées à |  |  |  |  | 475 | Nombre de personnes | 82,81 |
-| + | l’entretien du personnel | 7 000 | 7 000 | 193 | - 6 807 |  | Nombre de personnes | 0,41 |
-|  | Télécommunications et |  |  |  |  | 475 | Nombre de personnes | 86,40 |
-| + | transmissions | 19 200 | 19 200 | 41 040 | \+ 21 840 |  | Nombre de personnes | 850,24 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 150,13 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 475 |  |  |
-| + | consommables et de | 341 127 | 341 127 | 403 866 | \+ 62 739 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  | 475 | Nombre de personnes | 82,81 |
+| + |  | 7 000 | 7 000 | 193 | - 6 807 |  | Nombre de personnes | 0,41 |
+|  | Télécommunications et transmissions |  |  |  |  | 475 | Nombre de personnes | 86,40 |
+| + |  | 19 200 | 19 200 | 41 040 | \+ 21 840 |  | Nombre de personnes | 850,24 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 150,13 |
+| + |  |  |  |  |  | 475 |  |  |
+| + |  | 341 127 | 341 127 | 403 866 | \+ 62 739 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 475 |  |  |
-| + | formation et prestations de service | 16 967 | 16 967 | 71 311 | \+ 54 344 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 475 |  |  |
+| + |  | 16 967 | 16 967 | 71 311 | \+ 54 344 |  |  |  |
 | › Déplacements et transports | Compensatrice SNCF | 8 266 | 8 266 | 9 057 | \+ 791 | 16 | Nombre de personnes | 566,06 |
 | › | Transport et déplacement du personnel | 121 706 | 121 706 | 100 457 | - 21 249 | 475 | Nombre de personnes | 211,49 |
 | Total |  | 609 881 | 609 881 | 696 239 | \+ 86 358 |  |  |  |
@@ -2023,9 +2023,9 @@ Les crédits liés à la structure représentent pour le SHD le poids financier 
 | Catégorie de Sous-catégorie de coûts coûts | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres dépenses de Carburants carburants | 0 | 0 | 428 | \+ 428 | ND | Volume (en m³) | ND |
-| Transport de matériel Déplacements et transports Achat, location et | 0 | 0 | 49 742 | \+ 49 742 | 12 | Nombre de matériels | 4 145 |
+| Transport de matériel Déplacements et transports Achat, location et entretien des matériels de transport | 0 | 0 | 49 742 | \+ 49 742 | 12 | Nombre de matériels | 4 145 |
 | + |  |  |  |  | 3 | Nombre de matériels | 2 370 |
-| + entretien des matériels de transport | 0 | 0 | 7 109 | \+ 7 109 |  |  |  |
+| + | 0 | 0 | 7 109 | \+ 7 109 |  |  |  |
 | Frais de communication, documentation et relations publiques - dont frais de représentation - dont opérations de conversion rétrospective de fichiers - dont opérations de numérisation d’archives - dont opérations de restauration d’archives - dont opérations de restauration d’emblèmes - dont acquisition de documentation ou archives - dont impressions (revue historique des armées) - dont impressions (publications) - dont frais postaux - dont autres frais de communication | 1 039 686 43 862 110 000 225 000 210 000 150 000 91 738 61 000 56 700 17 094 74 292 | 1 039 686 43 862 110 000 225 000 210 000 150 000 91 738 61 000 56 700 17 094 74 292 | 850 157 47 937 29 068 154 443 98 951 125 656 160 884 35 396 50 287 28 411 119 126 | - 189 529 + 4 075 - 80 932 - 70 557 - 111 049 - 24 344 + 69 146 - 25 604 - 6 413 + 11 317 + 44 834 | 20 ND ND ND 10 3 4 24 53 606 ND | Nombre d’opérations | 2 397 |
 |  |  |  |  |  |  | Nombre |  |
 |  |  |  |  |  |  | d’opérations de rétro-conversion | ND |
@@ -2358,22 +2358,22 @@ Les crédits de cette action couvrent les besoins de fonctionnement et d’équi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Formation et instruction | 173 614 | 173 614 | 162 097 | - 11 518 |  | Nombre de |  |
 |  | - dont formation personnel DICoD | 45 000 | 45 000 | 38 251 | - 6 750 | 14 | personnes | 2 732 |
-|  | - dont formations |  |  |  |  | 6 | formées |  |
-| + Entretien du | externalisées | 128 614 | 128 614 | 123 846 | - 4 768 |  | Nombre de lots de marché | 20 641 |
+| Entretien du | - dont formations externalisées |  |  |  |  | 6 | formées |  |
+| + |  | 128 614 | 128 614 | 123 846 | - 4 768 |  | Nombre de lots de marché | 20 641 |
 | personnel |  |  |  |  |  |  | Nombre de |  |
 |  | Habillement | 0 | 0 | 1 032 | \+ 1 032 | 10 | personnes | 103,20 |
-|  | Autres dépenses liées à |  |  |  |  | 210 | équipées |  |
-| + | l’entretien du personnel | 23 081 | 23 081 | 7 182 | - 15 899 |  | Nombre de personnes | 34,2 |
-|  | Télécommunications et |  |  |  |  | 210 | Nombre de personnes | 152 |
-| + | transmissions | 48 210 | 48 210 | 31 938 | - 16 272 |  | Nombre de personnes | 799,52 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 446,41 |
-| + | matériel informatique, de |  |  |  |  | 210 | Nombre de personnes | 255 |
-| + | consommables et de | 300 000 | 300 000 | 167 900 | - 132 100 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  | 210 | équipées |  |
+| + |  | 23 081 | 23 081 | 7 182 | - 15 899 |  | Nombre de personnes | 34,2 |
+|  | Télécommunications et transmissions |  |  |  |  | 210 | Nombre de personnes | 152 |
+| + |  | 48 210 | 48 210 | 31 938 | - 16 272 |  | Nombre de personnes | 799,52 |
+|  | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 446,41 |
+| + |  |  |  |  |  | 210 | Nombre de personnes | 255 |
+| + |  | 300 000 | 300 000 | 167 900 | - 132 100 |  |  |  |
 | Télématique, informatique, | fournitures générales |  |  |  |  |  |  |  |
-| › bureautique | Entretien, maintenance, |  |  |  |  | 210 |  |  |
-| + | formation et prestations de service | 39 738 | 39 738 | 93 747 | \+ 54 009 |  |  |  |
-|  | Transport et |  |  |  |  | 210 |  |  |
-| + | déplacement du personnel | 74 100 | 74 100 | 53 633 | - 20 467 |  |  |  |
+| › bureautique | Entretien, maintenance, formation et prestations de service |  |  |  |  | 210 |  |  |
+| + |  | 39 738 | 39 738 | 93 747 | \+ 54 009 |  |  |  |
+|  | Transport et déplacement du personnel |  |  |  |  | 210 |  |  |
+| + |  | 74 100 | 74 100 | 53 633 | - 20 467 |  |  |  |
 | Total |  | 658 743 | 658 743 | 517 529 | - 141 214 |  |  |  |
 <!-- /tableau -->
 
@@ -2418,9 +2418,9 @@ Entretien, maintenance, formation et prestations de service : Ces dépenses avai
 
 | Catégorie de coûts | Sous-catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Déplacements et transports | Achat, location et entretien |  |  |  |  | 4 | Nombre de véhicules véhicules | 221,25 |
-| + | des matériels de transport | 0 | 0 | 885 | \+ 885 |  |  |  |
-| + relations publiques | Frais de communication, documentation et | 8 467 830 | 8 467 830 | 8 111 911 | - 355 919 |  | Nombre de marchés liés à l'activité multimédia Nombre d'opérations de communication d'envergure Nombre de marchés de sondage de sondage Nombre de bons de commandes de document à imprimer Nombre d'exempl d'exemplaires Nombre de factures relatives à la production Nombre d'exempl d'exemplaires Nombre d'exemplaires envoyés | 122 695 81 440 69 107 4 673 0,36 20 592 12,30 0,30 |
+| Déplacements et transports | Achat, location et entretien des matériels de transport |  |  |  |  | 4 | Nombre de véhicules véhicules | 221,25 |
+| + |  | 0 | 0 | 885 | \+ 885 |  |  |  |
+| relations publiques | Frais de communication, documentation et | 8 467 830 | 8 467 830 | 8 111 911 | - 355 919 |  | Nombre de marchés liés à l'activité multimédia Nombre d'opérations de communication d'envergure Nombre de marchés de sondage de sondage Nombre de bons de commandes de document à imprimer Nombre d'exempl d'exemplaires Nombre de factures relatives à la production Nombre d'exempl d'exemplaires Nombre d'exemplaires envoyés | 122 695 81 440 69 107 4 673 0,36 20 592 12,30 0,30 |
 | - dont activité Média |  | 1 346 079 | 1 346 079 | 1 226 952 | - 119 127 | 10 |  |  |
 |  | - dont opérations de communication | 200 000 | 200 000 | 488 643 | \+ 288 643 | 6 |  |  |
 | + |  |  |  |  |  | 7 |  |  |
@@ -4383,11 +4383,11 @@ TRANSFERT AUX MENAGES (CATÉGORIE 61)
 
 | Type | de prestation | PLF | Prévision LFI | Consommation | Écart consommation/ LFI | Volume | Unité d'œuvre | Coût unitaire (en CP) (moyenne mensuelle) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | allocation de |  |  |  |  |  | bénéficiaires Nombre de | 1 688 |
-| + | préparation à la retraite | 5 805 000 | 5 805 000 | 1 742 047 | -4 062 953 | 86 | bénéficiaires Nombre de | 920 |
+|  | allocation de préparation à la retraite |  |  |  |  |  | bénéficiaires Nombre de | 1 688 |
+| + |  | 5 805 000 | 5 805 000 | 1 742 047 | -4 062 953 | 86 | bénéficiaires Nombre de | 920 |
 | Interventions |  |  |  |  |  |  |  |  |
-| › | allocation | 2 860 000 | 2 860 000 | 905 635 | -1 954 365 |  |  |  |
-| + | différentielle |  |  |  |  | 82 |  |  |
+| › | allocation différentielle | 2 860 000 | 2 860 000 | 905 635 | -1 954 365 |  |  |  |
+| + |  |  |  |  |  | 82 |  |  |
 | Total |  | 8 665 000 | 8 665 000 | 2 647 682 | -6 017 318 |  |  |  |
 <!-- /tableau -->
 
@@ -4695,18 +4695,18 @@ Compte tenu des erreurs d'imputation comptable constatées au cours de la gestio
 |  | Formation et instruction | 58 212 | 58 212 | 44 506 | -13 706 | 441 | Nombre de |  |
 | Entretien du personnel |  |  |  |  |  | 206 | journées de | 100,92 |
 |  | Habillement | NC | NC | 56 047 | \+56 047 |  | formation |  |
-|  | Autres dépenses liées à |  |  |  |  | 221 | Nombre de personnes | 272,07 |
-| + | l’entretien du personnel | 2 185 | 2 185 | 2 580 | \+395 |  | Nombre de personnes | 11,67 |
-|  | Télécommunications et |  |  |  |  | 221 | Nombre de personnes | 173,60 |
-| + | transmissions | 50 949 | 50 949 | 38 367 | -12 582 |  | Nombre de personnes | 234,84 |
-|  | Achat et location de |  |  |  |  |  | Nombre de personnes | 47,93 |
-| + Télématique, informatique, | matériel informatique, de |  |  |  |  | 221 |  |  |
-| + | consommables et de | 82 245 | 82 245 | 51 899 | -30 346 |  |  |  |
+|  | Autres dépenses liées à l’entretien du personnel |  |  |  |  | 221 | Nombre de personnes | 272,07 |
+| + |  | 2 185 | 2 185 | 2 580 | \+395 |  | Nombre de personnes | 11,67 |
+|  | Télécommunications et transmissions |  |  |  |  | 221 | Nombre de personnes | 173,60 |
+| + |  | 50 949 | 50 949 | 38 367 | -12 582 |  | Nombre de personnes | 234,84 |
+| Télématique, informatique, | Achat et location de matériel informatique, de consommables et de |  |  |  |  |  | Nombre de personnes | 47,93 |
+| + |  |  |  |  |  | 221 |  |  |
+| + |  | 82 245 | 82 245 | 51 899 | -30 346 |  |  |  |
 | bureautique | fournitures générales |  |  |  |  |  |  |  |
-|  | Entretien, maintenance, |  |  |  |  | 221 |  |  |
-| + | formation et prestations de service | 12 737 | 12 737 | 10 594 | -2 143 |  |  |  |
-| › Déplacements et transports | Transport et déplacement |  |  |  |  | 221 | Nombre de personnes | 690,59 |
-| + | du personnel | 81 245 | 81 245 | 152 620 | \+71 375 |  |  |  |
+|  | Entretien, maintenance, formation et prestations de service |  |  |  |  | 221 |  |  |
+| + |  | 12 737 | 12 737 | 10 594 | -2 143 |  |  |  |
+| › Déplacements et transports | Transport et déplacement du personnel |  |  |  |  | 221 | Nombre de personnes | 690,59 |
+| + |  | 81 245 | 81 245 | 152 620 | \+71 375 |  |  |  |
 | Total |  | 287 573 | 287 573 | 356 613 | \+69 040 |  |  |  |
 <!-- /tableau -->
 
@@ -4935,17 +4935,17 @@ Coûts liés aux infrastructures - Loyers : La diminution de la dépense de loye
 | Catégorie de coûts | Sous-catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart Consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Carburants | Autres dépenses de carburant | 115 425 | 115 425 | 127 202 | \+11 777 | 200 | Volume (m³) | 636,01 |
-|  | Achat, location et |  |  |  |  |  | Nombre de véhicules | 1 020,58 |
-| + | entretien des matériels |  |  | 83 688 | \+26 723 |  |  |  |
+|  | Achat, location et entretien des matériels |  |  |  |  |  | Nombre de véhicules | 1 020,58 |
+| + |  |  |  | 83 688 | \+26 723 |  |  |  |
 | Déplacements et transports |  |  |  |  |  | 82 |  |  |
-| + | de transport | 56 965 | 56 965 |  |  |  |  |  |
+|  | de transport | 56 965 | 56 965 |  |  |  |  |  |
 |  | Transport de matériels |  |  | 4 161 | \+4 161 |  |  |  |
-| Frais de communication, | Dont Frais postaux | NC | NC | 639 651 |  | 782 953 | Nombre de plis | 0,82 |
+| Frais de communication, documentation | Dont Frais postaux | NC | NC | 639 651 |  | 782 953 | Nombre de plis | 0,82 |
 | + |  |  |  |  |  |  | Nombre Nombre d'impressions d'événements | 0,03 |
-| + documentation |  |  |  |  |  | 4 602 029 |  |  |
+| + |  |  |  |  |  | 4 602 029 |  |  |
 |  | Dont Impressions | NC | NC | 148 921 |  |  |  |  |
 | et relations |  |  |  |  |  |  |  |  |
-| + publiques | total | 610 105 | 610 105 | 788 571 | \+178 466 |  |  |  |
+| publiques | total | 610 105 | 610 105 | 788 571 | \+178 466 |  |  |  |
 | Achat, location et entretien des matériels |  | 278 166 | 278 166 | 245 779 | -32 387 | 1974 | Nombre de matériels | 124,5 |
 | Total |  | 1 060 661 | 1 060 661 | 1 249 402 | \+188 741 |  |  |  |
 <!-- /tableau -->
@@ -5003,9 +5003,9 @@ Ces dépenses concernent des achats de matériel informatique générés par la 
 | Catégorie de coûts | Sous-catégorie de coûts | PLF | Prévision LFI | Consommation | Ecart Consommation/ LFI | Volume | Unité d’œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Déplacements | Achat des matériels de | Crédits | Crédits |  |  |  | Nombre de matériels | 14 893 |
-| + et transports | transport | inscrits en titre 3 | inscrits en titre 3 | 14 893 | \+14 893 | 1 |  |  |
+| et transports | transport | inscrits en titre 3 | inscrits en titre 3 | 14 893 | \+14 893 | 1 |  |  |
 | Achat, location |  | Crédits | Crédits |  |  |  | Nombre de matériels | 534,51 |
-| + des matériels et entretien | Achat des matériels | inscrits en titre 3 | inscrits en titre 3 | 53 451 | \+53 451 | 100 |  |  |
+| des matériels et entretien | Achat des matériels | inscrits en titre 3 | inscrits en titre 3 | 53 451 | \+53 451 | 100 |  |  |
 | Total |  |  |  | 68 344 | \+ 68 344 |  |  |  |
 <!-- /tableau -->
 

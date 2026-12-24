@@ -3441,7 +3441,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 |  | 02-28 Soutien des matériels tactiques | 308 681 233 | 416 418 189 | 10 000 000 |  |  | 735 099 422 | 739 099 422 |
 | + |  | 217 378 477 | 415 279 788 | 19 527 663 | 0 |  | 652 185 928 |  |
 |  | 02-30 Soutien des matériels aéronautiques | 2 856 492 | 244 620 000 |  |  |  | 247 476 492 | 253 276 492 |
-| + | - forces terrestres | 4 879 236 | 252 280 196 | 24 209 586 |  |  | 281 369 018 |  |
+|  | - forces terrestres | 4 879 236 | 252 280 196 | 24 209 586 |  |  | 281 369 018 |  |
 |  | 02-33 Soutien de l’homme | 366 188 606 | 253 077 206 | 37 626 000 |  |  | 656 891 812 | 660 891 812 |
 | + |  | 274 216 123 | 255 456 569 | 36 013 880 |  |  | 565 686 572 |  |
 |  | 02-34 Autres soutiens des forces terrestres | 121 960 543 | 22 572 978 | 95 000 000 | 974 262 |  | 240 507 783 | 240 507 783 |
@@ -3494,7 +3494,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 148 952 692 | 65 597 188 |  |  |  | 214 549 880 |  |
 |  | humaines - forces aériennes |  |  |  |  |  |  |  |
 |  | 04-70 Soutien des matériels aéronautiques | 28 703 953 | 975 778 587 | 3 993 300 |  |  | 1 008 475 840 | 1 009 024 278 |
-| + | - forces aériennes | 35 749 949 | 1 003 939 908 | 108 034 957 |  |  | 1 147 724 814 |  |
+|  | - forces aériennes | 35 749 949 | 1 003 939 908 | 108 034 957 |  |  | 1 147 724 814 |  |
 |  | 04-72 Soutien non aéronautique - forces aériennes | 303 552 328 | 82 719 368 | 53 603 003 |  |  | 439 874 699 | 439 874 699 |
 | + |  | 302 281 569 | 62 576 644 | 78 682 226 |  |  | 443 540 439 |  |
 |  | 04-74 Soutien du réseau des bases des forces aériennes | 926 505 425 | 202 250 437 |  |  |  | 1 128 755 862 | 1 136 755 862 |
@@ -3512,8 +3512,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 101 482 426 | 26 974 566 | 4 989 402 |  |  | 133 446 394 |  |
 | › 06 | Surcoûts liés aux opérations extérieures | 310 000 000 | 142 000 000 |  |  |  | 452 000 000 | 452 000 000 |
 | + |  | 370 547 409 | 203 086 170 | 20 589 | 106 968 724 |  | 680 622 892 |  |
-| › 07 | Surcoûts liés aux opérations | 360 000 |  |  |  |  | 360 000 | 360 000 |
-| + | intérieures | 300 963 |  |  |  |  | 300 963 |  |
+| › 07 | Surcoûts liés aux opérations intérieures | 360 000 |  |  |  |  | 360 000 | 360 000 |
+| + |  | 300 963 |  |  |  |  | 300 963 |  |
 | Total des AE prévues en LFI |  | 15 242 481 280 | 5 358 711 609 | 367 316 517 | 104 320 754 |  | 21 072 830 160 | 21 582 473 162 |
 | Ouvertures par voie de FDC et ADP |  | \+295 504 427 | \+294 465 587 |  |  |  | \+589 970 014 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+37 942 368 | \+1 003 961 063 |  |  |  | \+1 041 903 431 |  |
@@ -3570,7 +3570,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 |  | 02-28 Soutien des matériels tactiques | 308 681 233 | 364 538 189 | 39 500 000 |  |  | 712 719 422 | 716 719 422 |
 | + |  | 217 378 477 | 367 426 933 | 26 247 733 | 15 538 572 |  | 626 591 715 |  |
 |  | 02-30 Soutien des matériels aéronautiques | 2 856 492 | 237 430 000 |  |  |  | 240 286 492 | 246 086 492 |
-| + | - forces terrestres | 4 879 236 | 192 921 628 | 8 474 310 |  |  | 206 275 174 |  |
+|  | - forces terrestres | 4 879 236 | 192 921 628 | 8 474 310 |  |  | 206 275 174 |  |
 |  | 02-33 Soutien de l’homme | 366 188 606 | 255 386 547 | 35 900 000 |  |  | 657 475 153 | 661 475 153 |
 | + |  | 274 216 123 | 245 951 367 | 32 288 760 |  |  | 552 456 250 |  |
 |  | 02-34 Autres soutiens des forces terrestres | 121 960 543 | 20 842 978 | 114 160 000 | 974 262 |  | 257 937 783 | 257 937 783 |
@@ -3623,7 +3623,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 148 952 692 | 64 546 432 |  |  |  | 213 499 124 |  |
 |  | humaines - forces aériennes |  |  |  |  |  |  |  |
 |  | 04-70 Soutien des matériels aéronautiques | 28 703 953 | 1 045 774 143 | 19 221 606 |  |  | 1 093 699 702 | 1 094 248 140 |
-| + | - forces aériennes | 35 749 949 | 1 236 977 552 | 19 462 321 |  |  | 1 292 189 822 |  |
+|  | - forces aériennes | 35 749 949 | 1 236 977 552 | 19 462 321 |  |  | 1 292 189 822 |  |
 |  | 04-72 Soutien non aéronautique - forces aériennes | 303 552 328 | 90 459 818 | 66 413 817 |  |  | 460 425 963 | 460 425 963 |
 | + |  | 302 281 569 | 68 012 821 | 50 629 971 |  |  | 420 924 361 |  |
 |  | 04-74 Soutien du réseau des bases des forces aériennes | 926 505 425 | 196 250 437 | 3 317 908 |  |  | 1 126 073 770 | 1 134 073 770 |
@@ -3641,8 +3641,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 101 482 426 | 37 198 781 | 4 227 152 |  |  | 142 908 359 |  |
 | › 06 | Surcoûts liés aux opérations extérieures | 310 000 000 | 150 000 000 |  |  |  | 460 000 000 | 460 000 000 |
 | + |  | 370 547 409 | 211 380 392 | 0 | 106 961 871 |  | 688 889 672 |  |
-| › 07 | Surcoûts liés aux opérations | 360 000 |  |  |  |  | 360 000 | 360 000 |
-| + | intérieures | 300 963 |  |  |  |  | 300 963 |  |
+| › 07 | Surcoûts liés aux opérations intérieures | 360 000 |  |  |  |  | 360 000 | 360 000 |
+| + |  | 300 963 |  |  |  |  | 300 963 |  |
 | Total des CP prévus en LFI |  | 15 242 481 280 | 5 482 873 334 | 520 297 649 | 104 460 460 |  | 21 350 112 723 | 21 859 755 725 |
 | Ouvertures par voie de FDC et ADP |  | \+295 504 427 | \+301 565 588 |  |  |  | \+597 070 015 |  |
 | Ouvertures/annulations (hors FDC et ADP) |  | \+37 942 368 | \+456 652 309 |  |  |  | \+494 594 677 |  |
@@ -3701,7 +3701,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 |  | 02-28 Soutien des matériels tactiques | 304 763 636 | 314 537 241 | 38 500 000 |  |  | 657 800 877 | 671 900 877 |
 | + |  | 226 089 495 | 268 652 583 | 170 997 834 |  |  |  | 665 739 912 |
 |  | 02-30 Soutien des matériels aéronautiques | 2 820 158 | 261 000 000 |  |  |  | 263 820 158 | 268 586 658 |
-| + | - forces terrestres | 4 342 555 | 71 172 092 | 206 567 419 |  |  |  | 282 082 066 |
+|  | - forces terrestres | 4 342 555 | 71 172 092 | 206 567 419 |  |  |  | 282 082 066 |
 |  | 02-33 Soutien de l’homme | 361 544 503 | 259 130 742 | 30 600 000 |  |  | 651 275 245 | 651 275 245 |
 | + |  | 277 626 430 | 250 883 522 | 33 570 112 |  |  |  | 562 080 064 |
 |  | 02-34 Autres soutiens des forces terrestres | 120 410 157 | 35 956 088 | 120 670 000 | 375 000 |  | 277 411 245 | 277 411 245 |
@@ -3754,7 +3754,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 178 412 049 | 29 134 930 |  |  |  |  | 207 546 979 |
 |  | humaines - forces aériennes |  |  |  |  |  |  |  |
 |  | 04-70 Soutien des matériels aéronautiques | 28 588 933 | 949 658 828 | 16 270 000 |  |  | 994 517 761 | 999 142 761 |
-| + | - forces aériennes | 32 096 133 | 298 633 214 | 782 077 461 |  |  |  | 1 112 806 808 |
+|  | - forces aériennes | 32 096 133 | 298 633 214 | 782 077 461 |  |  |  | 1 112 806 808 |
 |  | 04-72 Soutien non aéronautique - forces aériennes | 315 679 650 | 108 363 446 | 56 510 000 |  |  | 480 553 096 | 480 553 096 |
 | + |  | 323 470 493 | 72 967 287 | 59 872 996 |  |  |  | 456 310 776 |
 |  | 04-74 Soutien du réseau des bases des forces aériennes | 854 379 120 | 184 576 189 | 1 530 000 |  |  | 1 040 485 309 | 1 043 610 309 |
@@ -3770,8 +3770,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 120 504 870 | 42 085 067 | 7 098 907 |  |  |  | 169 688 844 |
 | › 06 | Surcoûts liés aux opérations extérieures | 210 000 000 | 150 000 000 |  |  |  | 360 000 000 | 360 000 000 |
 | + |  | 343 029 108 | 199 907 841 | 335 459 | 1 997 815 |  |  | 545 270 223 |
-| › 07 | Surcoûts liés aux opérations | 90 000 |  |  |  |  | 90 000 | 90 000 |
-| + | intérieures |  | 1 522 440 |  |  |  |  | 1 522 440 |
+| › 07 | Surcoûts liés aux opérations intérieures | 90 000 |  |  |  |  | 90 000 | 90 000 |
+| + |  |  | 1 522 440 |  |  |  |  | 1 522 440 |
 | Total des AE prévues en LFI |  | 14 930 397 524 | 5 378 310 704 | 429 409 114 | 113 887 595 |  | 20 852 004 937 | 21 367 553 437 |
 | Total des AE consommées |  | 15 466 279 356 | 4 210 895 383 | 2 201 869 168 | 167 272 043 | 3 150 000 |  | 22 049 465 950 |
 <!-- /tableau -->
@@ -3825,7 +3825,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 |  | 02-28 Soutien des matériels tactiques | 304 763 636 | 398 192 904 | 8 370 000 |  |  | 711 326 540 | 725 426 540 |
 | + |  | 226 089 495 | 409 965 881 | 4 801 403 | 16 151 356 |  |  | 657 008 135 |
 |  | 02-30 Soutien des matériels aéronautiques | 2 820 158 | 198 335 340 |  |  |  | 201 155 498 | 205 921 998 |
-| + | - forces terrestres | 4 342 555 | 62 566 920 | 5 001 724 |  |  |  | 71 911 199 |
+|  | - forces terrestres | 4 342 555 | 62 566 920 | 5 001 724 |  |  |  | 71 911 199 |
 |  | 02-33 Soutien de l’homme | 361 544 503 | 232 872 201 | 32 200 000 |  |  | 626 616 704 | 626 616 704 |
 | + |  | 277 626 430 | 206 957 167 | 22 174 305 |  |  |  | 506 757 902 |
 |  | 02-34 Autres soutiens des forces terrestres | 120 410 157 | 32 376 088 | 126 110 000 | 375 000 |  | 279 271 245 | 279 271 245 |
@@ -3878,7 +3878,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 178 412 049 | 29 083 272 |  |  |  |  | 207 495 321 |
 |  | humaines - forces aériennes |  |  |  |  |  |  |  |
 |  | 04-70 Soutien des matériels aéronautiques | 28 588 933 | 1 088 651 833 | 17 100 000 |  |  | 1 134 340 766 | 1 138 965 766 |
-| + | - forces aériennes | 32 096 133 | 1 516 436 538 | 22 845 334 |  |  |  | 1 571 378 005 |
+|  | - forces aériennes | 32 096 133 | 1 516 436 538 | 22 845 334 |  |  |  | 1 571 378 005 |
 |  | 04-72 Soutien non aéronautique - forces aériennes | 315 679 650 | 98 025 331 | 57 240 000 |  |  | 470 944 981 | 470 944 981 |
 | + |  | 323 470 493 | 85 123 105 | 40 141 466 |  |  |  | 448 735 064 |
 |  | 04-74 Soutien du réseau des bases des forces aériennes | 854 379 120 | 180 604 321 | 3 480 000 |  |  | 1 038 463 441 | 1 041 588 441 |
@@ -3894,8 +3894,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | 120 504 870 | 26 846 980 | 1 838 836 |  |  |  | 149 190 686 |
 | › 06 | Surcoûts liés aux opérations extérieures | 210 000 000 | 150 000 000 |  |  |  | 360 000 000 | 360 000 000 |
 | + |  | 343 029 108 | 165 854 262 | 214 000 | 1 997 792 |  |  | 511 095 162 |
-| › 07 | Surcoûts liés aux opérations | 90 000 |  |  |  |  | 90 000 | 90 000 |
-| + | intérieures |  | 1 282 632 |  |  |  |  | 1 282 632 |
+| › 07 | Surcoûts liés aux opérations intérieures | 90 000 |  |  |  |  | 90 000 | 90 000 |
+| + |  |  | 1 282 632 |  |  |  |  | 1 282 632 |
 | Total des CP prévus en LFI |  | 14 930 397 524 | 5 506 609 082 | 469 836 569 | 113 887 595 |  | 21 020 730 770 | 21 536 279 270 |
 | Total des CP consommés |  | 15 466 279 356 | 5 770 455 424 | 476 329 210 | 187 461 417 | 3 150 000 |  | 21 903 675 407 |
 <!-- /tableau -->
@@ -6636,9 +6636,9 @@ Crédits liés à la structure
 |  | Energie | 93 559 529 | 110 713 884 | \+ 17 154 355 |  |  |  |
 | Coûts liés aux infrastructures |  |  |  |  | 312 |  |  |
 |  | Loyers | 0 | 910 899 | \+ 910 899 | 500 000 |  |  |
-|  | Entretien, maintenance |  |  |  | 20 249 |  |  |
+|  | Entretien, maintenance et travaux immobiliers |  |  |  | 20 249 |  |  |
 | + |  | 104 684 304 | 107 637 867 | \+ 2 953 563 |  |  |  |
-| + | et travaux immobiliers |  |  |  | 312 |  |  |
+| + |  |  |  |  | 312 |  |  |
 | Total |  | 212 094 610 | 229 285 208 | \+ 17 190 598 |  |  |  |
 <!-- /tableau -->
 
@@ -8606,8 +8606,8 @@ Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | LFI CP | Consommation CP | Ecart consommation/ LFI | Volume | Unité d’œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-|  | Alimentation des | 70 091 |  |  |  | repas servis Nombre de | 2,79 |
-| + | personnels militaires |  | 61 370 | - 8 721 | 22 000 | Nombre de personnes formées | 617,82 |
+|  | Alimentation des personnels militaires | 70 091 |  |  |  | repas servis Nombre de | 2,79 |
+| + |  |  | 61 370 | - 8 721 | 22 000 | Nombre de personnes formées | 617,82 |
 |  | ayants droit |  |  |  |  | Nombre de personnes | ND |
 | › Entretien du personnel | Formation et instruction | 2 859 905 | 594 344 | - 2 265 561 | 962 | Nombre de personnes | 8,02 |
 |  | Habillement | 0 | 141 238 | \+ 141 238 | ND |  |  |
@@ -12828,11 +12828,11 @@ Autres crédits de fonctionnement
 | › | - dont reconversion | 12 507 880 | 15 472 272 | 2 964 392 | 21 000 | Nombre de personnes formées | 736,77 |
 | › | - dont MIRVOG | 1 700 000 | 575 116 | - 1 124 884 | 90 | Nombre de personnes formées | 6 390,18 |
 | › | - dont formation et instruction - personnel civil : | 11 543 792 | 11 377 458 | - 166 334 | ND | Nombre de journées de formation | ND |
-| + | formation continue | 7 872 362 | 7 798 173 | - 74 189 | 121 071 | Nombre de journées de formation | 64,41 |
-| + | formation d'adaptation à l'emploi | 2 317 226 | 2 533 107 | 215 881 | 105 855 | Nombre de journées de formation | 23,93 |
-| + | préparation aux concours et examens | 746 858 | 615 834 | - 131 024 | 12 004 | Nombre de journées de formation | 51,30 |
+| › | formation continue | 7 872 362 | 7 798 173 | - 74 189 | 121 071 | Nombre de journées de formation | 64,41 |
+| › | formation d'adaptation à l'emploi | 2 317 226 | 2 533 107 | 215 881 | 105 855 | Nombre de journées de formation | 23,93 |
+| › | préparation aux concours et examens | 746 858 | 615 834 | - 131 024 | 12 004 | Nombre de journées de formation | 51,30 |
 | › | apprentissage | 354 846 | 208 310 | - 146 536 | 28 812 | Nombre de journées de formation | 7,23 |
-| + | restructuration | 120 000 | 61 556 | - 58 444 | 1 721 | Nombre de journées de formation | 35,77 |
+| › | restructuration | 120 000 | 61 556 | - 58 444 | 1 721 | Nombre de journées de formation | 35,77 |
 | › | PACTE junior | 132 500 | 160 478 | 27 978 | 3 022 | Nombre de journées de formation | 53,10 |
 | › | Autres dépenses liées à l’entretien du personnel | 100 000 | 53 176 | - 46 824 | 34 | Nombre de personnes | 1 564,00 |
 | › | Financement du CFMD | 490 000 | 356 367 | - 133 633 | 1 531 | Nombre de journées formation | 232,79 |
@@ -13449,15 +13449,15 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 |  | 07-34 Communiquer - Poste radio VHF |  | 5 500 000 |  |  |  | 5 500 000 | 5 500 000 |
 |  | 4ème génération (PR4G-VS4-IP) |  | 4 550 000 | 14 500 957 |  |  | 19 050 957 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-|  | 07-35 Communiquer - Autres opérations |  | 155 153 570 | 88 529 738 |  |  | 243 683 308 | 251 600 308 |
-| + | (nouveau) |  | 107 850 596 | 133 349 481 | 27 000 | 370 000 | 241 597 077 |  |
+|  | 07-35 Communiquer - Autres opérations (nouveau) |  | 155 153 570 | 88 529 738 |  |  | 243 683 308 | 251 600 308 |
+| + |  |  | 107 850 596 | 133 349 481 | 27 000 | 370 000 | 241 597 077 |  |
 |  | 07-38 Renseigner, surveiller, acquérir et reconnaître - HELIOS II (nouveau) |  |  | 713 965 |  |  | 713 965 | 713 965 |
 | + |  |  | 0 | 4 432 187 |  |  | 4 432 187 |  |
 |  | 07-39 Renseigner, surveiller, acquérir et reconnaître - Autres opérations |  | 14 000 000 | 219 723 274 |  |  | 233 723 274 | 233 723 274 |
 | + |  |  | 25 565 334 | 269 220 219 | 26 962 |  | 294 812 515 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-| › 08 | Projection - mobilité - soutien |  | 6 500 000 | 794 080 000 |  |  | 800 580 000 | 800 580 000 |
-| + | (nouveau) |  | -851 353 760 | 2 052 121 126 | 200 000 |  | 1 200 967 366 |  |
+| › 08 | Projection - mobilité - soutien (nouveau) |  | 6 500 000 | 794 080 000 |  |  | 800 580 000 | 800 580 000 |
+| + |  |  | -851 353 760 | 2 052 121 126 | 200 000 |  | 1 200 967 366 |  |
 |  | 08-42 Projeter les forces - Avion de transport futur (A400M) (nouveau) |  |  | 3 000 000 |  |  | 3 000 000 | 3 000 000 |
 | + |  |  | 0 | 463 463 003 | 0 |  | 463 463 003 |  |
 | › 08-43 | Projeter les forces - Autres opérations (nouveau) |  | 1 206 200 | 293 658 365 |  |  | 294 864 565 |  |
@@ -13480,8 +13480,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  |  | 0 | -22 351 951 |  |  | -22 351 951 |  |
 |  | 09-58 Frapper à distance - Armement air-sol modulaire (AASM) (nouveau) |  |  | 31 972 500 |  |  | 31 972 500 | 31 972 500 |
 | + |  |  | -18 518 321 | 5 946 779 |  |  | -12 571 542 |  |
-|  | 09-59 Frapper à distance - RAFALE |  |  | 845 558 625 |  |  | 845 558 625 | 845 558 625 |
-| + | (nouveau) |  | 21 803 811 | 1 120 711 403 |  |  | 1 142 515 214 |  |
+|  | 09-59 Frapper à distance - RAFALE (nouveau) |  |  | 845 558 625 |  |  | 845 558 625 | 845 558 625 |
+| + |  |  | 21 803 811 | 1 120 711 403 |  |  | 1 142 515 214 |  |
 | › 09-60 | Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) (nouveau) |  | 1 203 | 583 648 |  |  | 584 851 |  |
 |  | 09-61 Frapper à distance - Autres opérations (nouveau) |  | 1 900 000 | 160 956 310 |  |  | 162 856 310 | 177 456 310 |
 | + |  |  | 60 427 224 | 197 582 005 | 25 493 775 |  | 283 503 004 |  |
@@ -13510,8 +13510,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 |  | 09-75 Opérer en milieu hostile - Autres opérations et conduire des |  |  | 193 971 300 |  |  | 193 971 300 | 194 271 300 |
 | + |  |  | 58 340 176 | 308 228 535 | 5 000 000 |  | 371 568 711 |  |
 |  | opérations spéciales (nouveau) |  |  |  |  |  |  |  |
-| › 10 | Protection et sauvegarde |  |  | 297 680 291 |  |  | 297 680 291 | 299 710 291 |
-| + | (nouveau) |  | -347 054 267 | 674 470 239 | 2 287 773 |  | 329 703 745 |  |
+| › 10 | Protection et sauvegarde (nouveau) |  |  | 297 680 291 |  |  | 297 680 291 | 299 710 291 |
+| + |  |  | -347 054 267 | 674 470 239 | 2 287 773 |  | 329 703 745 |  |
 |  | 10-78 Assurer la sûreté des approches - |  |  | 22 800 000 |  |  | 22 800 000 | 24 830 000 |
 |  | Missile d’interception de combat et d’autodéfense (MICA) (nouveau) |  | 0 | 18 422 770 |  |  | 18 422 770 |  |
 |  | 10-79 Assurer la sûreté des approches - |  |  | 144 060 291 |  |  | 144 060 291 | 144 060 291 |
@@ -13539,14 +13539,14 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | 769 278 606 | 168 084 592 | 62 985 | 1 455 546 |  | 938 881 729 |  |
 |  | 11-90 Investissements pour les opérations d’armement (nouveau) |  | 13 500 000 | 113 131 215 |  |  | 126 631 215 | 129 631 215 |
 | + |  |  | 9 661 765 | 124 188 075 |  |  | 133 849 840 |  |
-|  | 11-91 Soutien DGA autres programmes | 1 972 831 |  |  |  |  | 1 972 831 | 1 972 831 |
-| + | (nouveau) | 1 290 706 |  |  |  |  | 1 290 706 |  |
-|  | 11-93 Soutien - Expérimentation Terre | 48 259 312 | 3 913 735 |  |  |  | 52 173 047 | 52 173 047 |
-| + | (nouveau) | 47 400 647 | 4 105 552 |  |  |  | 51 506 199 |  |
-|  | 11-94 Soutien - Expérimentation Marine | 15 955 985 | 751 851 |  |  |  | 16 707 836 | 16 707 836 |
-| + | (nouveau) | 15 871 426 | 151 992 |  |  |  | 16 023 418 |  |
-|  | 11-95 Soutien - Expérimentation Air | 58 749 003 | 971 518 |  |  |  | 59 720 521 | 59 720 521 |
-| + | (nouveau) | 55 615 085 | -5 366 |  |  |  | 55 609 719 |  |
+|  | 11-91 Soutien DGA autres programmes (nouveau) | 1 972 831 |  |  |  |  | 1 972 831 | 1 972 831 |
+| + |  | 1 290 706 |  |  |  |  | 1 290 706 |  |
+|  | 11-93 Soutien - Expérimentation Terre (nouveau) | 48 259 312 | 3 913 735 |  |  |  | 52 173 047 | 52 173 047 |
+| + |  | 47 400 647 | 4 105 552 |  |  |  | 51 506 199 |  |
+|  | 11-94 Soutien - Expérimentation Marine (nouveau) | 15 955 985 | 751 851 |  |  |  | 16 707 836 | 16 707 836 |
+| + |  | 15 871 426 | 151 992 |  |  |  | 16 023 418 |  |
+|  | 11-95 Soutien - Expérimentation Air (nouveau) | 58 749 003 | 971 518 |  |  |  | 59 720 521 | 59 720 521 |
+| + |  | 55 615 085 | -5 366 |  |  |  | 55 609 719 |  |
 | › 12 | Parts étrangères et programmes civils (nouveau) |  |  |  |  |  |  | 1 575 000 |
 | + |  |  | 27 249 426 | 52 914 912 |  |  | 80 164 338 |  |
 | › 12-96 | Parts étrangères (nouveau) |  | 27 249 426 | 1 017 471 |  |  | 28 266 897 | 1 575 000 |
@@ -13614,10 +13614,10 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 |  | (DNG 3D) (nouveau) |  |  |  |  |  |  |  |
 |  | 07-28 Commander et conduire - Autres opérations (nouveau) |  | 472 868 | 165 522 909 |  |  | 165 995 777 | 166 029 777 |
 | + |  |  | 24 868 218 | 180 481 317 |  |  | 205 349 535 |  |
-|  | 07-31 Communiquer - SOCRATE |  |  | 18 126 396 |  |  | 18 126 396 | 18 126 396 |
-| + | (nouveau) |  | 229 753 | 16 251 074 |  |  | 16 480 827 |  |
-|  | 07-32 Communiquer - SYRACUSE III |  |  | 185 831 555 |  |  | 185 831 555 | 185 831 555 |
-| + | (nouveau) |  | 6 789 624 | 102 879 049 |  |  | 109 668 673 |  |
+|  | 07-31 Communiquer - SOCRATE (nouveau) |  |  | 18 126 396 |  |  | 18 126 396 | 18 126 396 |
+| + |  |  | 229 753 | 16 251 074 |  |  | 16 480 827 |  |
+|  | 07-32 Communiquer - SYRACUSE III (nouveau) |  |  | 185 831 555 |  |  | 185 831 555 | 185 831 555 |
+| + |  |  | 6 789 624 | 102 879 049 |  |  | 109 668 673 |  |
 |  | 07-33 Communiquer - Moyen d’élongation pour les communications HF |  |  | 24 044 521 |  |  | 24 044 521 | 24 044 521 |
 | + |  |  | 91 892 | 24 355 208 |  |  | 24 447 100 |  |
 |  | interarmées et OTAN en réseau |  |  |  |  |  |  |  |
@@ -13625,15 +13625,15 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 |  | 07-34 Communiquer - Poste radio VHF |  | 591 085 | 41 664 977 |  |  | 42 256 062 | 42 256 062 |
 |  | 4ème génération (PR4G-VS4-IP) |  | 6 408 117 | 30 545 942 |  |  | 36 954 059 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-|  | 07-35 Communiquer - Autres opérations |  | 136 192 214 | 140 329 115 |  |  | 276 521 329 | 284 438 329 |
-| + | (nouveau) |  | 167 997 791 | 146 890 583 | 27 000 | 370 000 | 315 285 374 |  |
+|  | 07-35 Communiquer - Autres opérations (nouveau) |  | 136 192 214 | 140 329 115 |  |  | 276 521 329 | 284 438 329 |
+| + |  |  | 167 997 791 | 146 890 583 | 27 000 | 370 000 | 315 285 374 |  |
 |  | 07-38 Renseigner, surveiller, acquérir et reconnaître - HELIOS II (nouveau) |  |  | 31 930 349 |  |  | 31 930 349 | 31 930 349 |
 | + |  |  | 54 686 | 20 343 062 |  |  | 20 397 748 |  |
 |  | 07-39 Renseigner, surveiller, acquérir et reconnaître - Autres opérations |  | 29 244 127 | 203 265 968 |  |  | 232 510 095 | 232 510 095 |
 | + |  |  | 41 434 349 | 155 966 245 | 26 962 |  | 197 427 556 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
-| › 08 | Projection - mobilité - soutien |  | 39 642 061 | 842 079 641 |  |  | 881 721 702 | 881 721 702 |
-| + | (nouveau) |  | 42 011 026 | 838 830 922 | 4 357 349 |  | 885 199 297 |  |
+| › 08 | Projection - mobilité - soutien (nouveau) |  | 39 642 061 | 842 079 641 |  |  | 881 721 702 | 881 721 702 |
+| + |  |  | 42 011 026 | 838 830 922 | 4 357 349 |  | 885 199 297 |  |
 |  | 08-42 Projeter les forces - Avion de transport futur (A400M) (nouveau) |  |  | 461 460 000 |  |  | 461 460 000 | 461 460 000 |
 | + |  |  | 737 779 | 462 555 700 | 1 831 699 |  | 465 125 178 |  |
 |  | 08-43 Projeter les forces - Autres opérations (nouveau) |  | 24 843 000 | 41 052 570 |  |  | 65 895 570 | 65 895 570 |
@@ -13657,8 +13657,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  |  | 28 247 877 | 3 067 227 |  |  | 31 315 104 |  |
 |  | 09-58 Frapper à distance - Armement air-sol modulaire (AASM) (nouveau) |  |  | 31 352 324 |  |  | 31 352 324 | 31 352 324 |
 | + |  |  | 23 887 598 | 6 102 849 |  |  | 29 990 447 |  |
-|  | 09-59 Frapper à distance - RAFALE |  |  | 1 294 974 138 |  |  | 1 294 974 138 | 1 294 974 138 |
-| + | (nouveau) |  | 190 486 902 | 1 251 081 066 |  |  | 1 441 567 968 |  |
+|  | 09-59 Frapper à distance - RAFALE (nouveau) |  |  | 1 294 974 138 |  |  | 1 294 974 138 | 1 294 974 138 |
+| + |  |  | 190 486 902 | 1 251 081 066 |  |  | 1 441 567 968 |  |
 |  | 09-60 Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) |  |  | 53 606 800 |  |  | 53 606 800 | 53 606 800 |
 | + |  |  | 13 192 | 17 281 496 |  |  | 17 294 688 |  |
 |  | (nouveau) |  |  |  |  |  |  |  |
@@ -13690,8 +13690,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 |  | 09-75 Opérer en milieu hostile - Autres opérations et conduire des |  |  | 366 753 800 |  |  | 366 753 800 | 367 053 800 |
 | + |  |  | 79 452 658 | 327 928 986 | 5 000 000 |  | 412 381 644 |  |
 |  | opérations spéciales (nouveau) |  |  |  |  |  |  |  |
-| › 10 | Protection et sauvegarde |  |  | 723 876 461 |  |  | 723 876 461 | 725 906 461 |
-| + | (nouveau) |  | 121 209 790 | 565 464 502 | 2 287 773 |  | 688 962 065 |  |
+| › 10 | Protection et sauvegarde (nouveau) |  |  | 723 876 461 |  |  | 723 876 461 | 725 906 461 |
+| + |  |  | 121 209 790 | 565 464 502 | 2 287 773 |  | 688 962 065 |  |
 |  | 10-78 Assurer la sûreté des approches - |  |  | 86 536 140 |  |  | 86 536 140 | 88 566 140 |
 |  | Missile d’interception de combat et d’autodéfense (MICA) (nouveau) |  | 14 350 457 | 82 134 170 |  |  | 96 484 627 |  |
 |  | 10-79 Assurer la sûreté des approches - |  |  | 125 015 420 |  |  | 125 015 420 | 125 015 420 |
@@ -13719,14 +13719,14 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | 769 278 606 | 199 030 253 | 2 490 412 | 1 455 546 |  | 972 254 817 |  |
 |  | 11-90 Investissements pour les opérations d’armement (nouveau) |  | 14 410 000 | 169 551 440 |  |  | 183 961 440 | 186 961 440 |
 | + |  |  | 89 162 102 | 44 445 636 |  |  | 133 607 738 |  |
-|  | 11-91 Soutien DGA autres programmes | 1 972 831 |  |  |  |  | 1 972 831 | 1 972 831 |
-| + | (nouveau) | 1 290 706 |  |  |  |  | 1 290 706 |  |
-|  | 11-93 Soutien - Expérimentation Terre | 48 259 312 | 4 027 735 |  |  |  | 52 287 047 | 52 287 047 |
-| + | (nouveau) | 47 400 647 | 3 910 104 |  |  |  | 51 310 751 |  |
-|  | 11-94 Soutien - Expérimentation Marine | 15 955 985 | 772 851 |  |  |  | 16 728 836 | 16 728 836 |
-| + | (nouveau) | 15 871 426 | 116 570 |  |  |  | 15 987 996 |  |
-|  | 11-95 Soutien - Expérimentation Air | 58 749 003 | 999 518 |  |  |  | 59 748 521 | 59 748 521 |
-| + | (nouveau) | 55 615 085 | 56 691 |  |  |  | 55 671 776 |  |
+|  | 11-91 Soutien DGA autres programmes (nouveau) | 1 972 831 |  |  |  |  | 1 972 831 | 1 972 831 |
+| + |  | 1 290 706 |  |  |  |  | 1 290 706 |  |
+|  | 11-93 Soutien - Expérimentation Terre (nouveau) | 48 259 312 | 4 027 735 |  |  |  | 52 287 047 | 52 287 047 |
+| + |  | 47 400 647 | 3 910 104 |  |  |  | 51 310 751 |  |
+|  | 11-94 Soutien - Expérimentation Marine (nouveau) | 15 955 985 | 772 851 |  |  |  | 16 728 836 | 16 728 836 |
+| + |  | 15 871 426 | 116 570 |  |  |  | 15 987 996 |  |
+|  | 11-95 Soutien - Expérimentation Air (nouveau) | 58 749 003 | 999 518 |  |  |  | 59 748 521 | 59 748 521 |
+| + |  | 55 615 085 | 56 691 |  |  |  | 55 671 776 |  |
 | › 12 | Parts étrangères et programmes civils (nouveau) |  |  |  |  |  |  | 1 575 000 |
 | + |  |  | 4 188 924 | 12 429 680 |  |  | 16 618 604 |  |
 | › 12-96 | Parts étrangères (nouveau) |  | 829 653 | 2 240 564 |  |  | 3 070 217 | 1 575 000 |
@@ -13881,10 +13881,10 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | › | (DNG 3D) (nouveau) |  |  |  |  |  |  |  |
 | › | 07-28 Commander et conduire - Autres opérations (nouveau) |  | 11 755 120 | 102 795 120 |  |  | 114 550 240 | 114 550 240 |
 | + |  |  | 5 218 256 | 60 920 636 |  |  |  | 66 138 892 |
-| › | 07-31 Communiquer - SOCRATE |  |  | 14 732 000 |  |  | 14 732 000 | 14 732 000 |
-| + | (nouveau) |  |  | 8 953 305 |  |  |  | 8 953 305 |
-| › | 07-32 Communiquer - SYRACUSE III |  |  | 236 453 440 |  |  | 236 453 440 | 242 153 440 |
-| + | (nouveau) |  |  | 112 167 138 |  |  |  | 112 167 138 |
+| › | 07-31 Communiquer - SOCRATE (nouveau) |  |  | 14 732 000 |  |  | 14 732 000 | 14 732 000 |
+| + |  |  |  | 8 953 305 |  |  |  | 8 953 305 |
+| › | 07-32 Communiquer - SYRACUSE III (nouveau) |  |  | 236 453 440 |  |  | 236 453 440 | 242 153 440 |
+| + |  |  |  | 112 167 138 |  |  |  | 112 167 138 |
 | › | 07-33 Communiquer - Moyen d’élongation pour les communications HF |  |  | 14 142 720 |  |  | 14 142 720 | 14 142 720 |
 | + |  |  |  | -2 074 497 |  |  |  | -2 074 497 |
 | › | interarmées et OTAN en réseau |  |  |  |  |  |  |  |
@@ -13892,15 +13892,15 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | › | 07-34 Communiquer - Poste radio VHF |  | 14 437 360 | 67 604 640 |  |  | 82 042 000 | 82 042 000 |
 | › | 4ème génération (PR4G-VS4-IP) |  | 2 400 000 | 59 970 766 |  |  |  | 62 370 766 |
 | › | (nouveau) |  |  |  |  |  |  |  |
-| › | 07-35 Communiquer - Autres opérations |  | 131 780 240 | 198 056 720 |  |  | 329 836 960 | 329 836 960 |
-| + | (nouveau) |  | 132 933 159 | 118 243 883 | 12 000 | 430 000 |  | 251 619 042 |
+| › | 07-35 Communiquer - Autres opérations (nouveau) |  | 131 780 240 | 198 056 720 |  |  | 329 836 960 | 329 836 960 |
+| + |  |  | 132 933 159 | 118 243 883 | 12 000 | 430 000 |  | 251 619 042 |
 | › | 07-38 Renseigner, surveiller, acquérir et reconnaître - HELIOS II (nouveau) |  |  | 77 835 520 |  |  | 77 835 520 | 77 835 520 |
 | + |  |  |  | 38 855 369 |  |  |  | 38 855 369 |
 | › | 07-39 Renseigner, surveiller, acquérir et reconnaître - Autres opérations |  | 44 830 160 | 286 551 360 |  |  | 331 381 520 | 331 381 520 |
 | + |  |  | 22 644 000 | 105 134 880 | 112 225 |  |  | 127 891 105 |
 | › | (nouveau) |  |  |  |  |  |  |  |
-| ›› 08 | Projection - mobilité - soutien |  | 231 831 280 | 825 995 680 |  |  | 1 057 826 960 | 1 058 826 960 |
-| + | (nouveau) |  | -6 816 281 | 649 062 427 | 20 284 230 |  |  | 662 530 376 |
+| ›› 08 | Projection - mobilité - soutien (nouveau) |  | 231 831 280 | 825 995 680 |  |  | 1 057 826 960 | 1 058 826 960 |
+| + |  |  | -6 816 281 | 649 062 427 | 20 284 230 |  |  | 662 530 376 |
 | › | 08-42 Projeter les forces - Avion de transport futur (A400M) (nouveau) |  |  | 110 000 000 |  |  | 110 000 000 | 110 000 000 |
 | + |  |  |  | -6 047 516 | 10 000 000 |  |  | 3 952 484 |
 | › | 08-43 Projeter les forces - Autres opérations (nouveau) |  |  | 59 124 800 |  |  | 59 124 800 | 59 124 800 |
@@ -13921,8 +13921,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  |  |  | 52 259 066 |  |  |  | 52 259 066 |
 | › | 09-58 Frapper à distance - Armement air-sol modulaire (AASM) (nouveau) |  |  | 6 197 600 |  |  | 6 197 600 | 6 197 600 |
 | + |  |  |  | 5 765 302 |  |  |  | 5 765 302 |
-| › | 09-59 Frapper à distance - RAFALE |  |  | 254 695 680 |  |  | 254 695 680 | 254 695 680 |
-| + | (nouveau) |  | 2 917 728 | 551 684 072 |  |  |  | 554 601 800 |
+| › | 09-59 Frapper à distance - RAFALE (nouveau) |  |  | 254 695 680 |  |  | 254 695 680 | 254 695 680 |
+| + |  |  | 2 917 728 | 551 684 072 |  |  |  | 554 601 800 |
 | › | 09-60 Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) |  |  | 1 463 040 |  |  | 1 463 040 | 1 463 040 |
 | + |  |  |  | 30 733 |  |  |  | 30 733 |
 | › | (nouveau) |  |  |  |  |  |  |  |
@@ -13951,8 +13951,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | › | 09-75 Opérer en milieu hostile - Autres opérations et conduire des |  |  | 527 935 920 |  |  | 527 935 920 | 528 935 920 |
 | + |  |  | 12 654 136 | 383 058 441 |  |  |  | 395 712 577 |
 | › | opérations spéciales (nouveau) |  |  |  |  |  |  |  |
-| ›› 10 | Protection et sauvegarde |  |  | 567 275 980 |  |  | 567 275 980 | 569 005 980 |
-| + | (nouveau) |  | 11 429 966 | 526 699 232 | 2 476 474 |  |  | 540 605 672 |
+| ›› 10 | Protection et sauvegarde (nouveau) |  |  | 567 275 980 |  |  | 567 275 980 | 569 005 980 |
+| + |  |  | 11 429 966 | 526 699 232 | 2 476 474 |  |  | 540 605 672 |
 | › | 10-78 Assurer la sûreté des approches - |  |  | 31 892 240 |  |  | 31 892 240 | 33 622 240 |
 | › | Missile d’interception de combat et d’autodéfense (MICA) (nouveau) |  |  | 40 155 682 |  |  |  | 40 155 682 |
 | › | 10-79 Assurer la sûreté des approches - |  |  | 83 808 080 |  |  | 83 808 080 | 83 808 080 |
@@ -13980,14 +13980,14 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | 772 493 890 | 253 610 349 | 7 245 899 | 1 435 325 |  |  | 1 034 785 463 |
 | › | 11-90 Investissements pour les opérations d’armement (nouveau) |  | 15 240 000 | 165 856 400 |  |  | 181 096 400 | 186 054 275 |
 | + |  |  | 2 110 640 | 137 614 226 |  |  |  | 139 724 866 |
-| › | 11-91 Soutien DGA autres programmes | 1 918 415 |  |  |  |  | 1 918 415 | 1 918 415 |
-| + | (nouveau) | 748 246 |  |  |  |  |  | 748 246 |
-| › | 11-93 Soutien - Expérimentation Terre | 49 654 920 | 4 767 735 |  |  |  | 54 422 655 | 54 422 655 |
-| + | (nouveau) | 46 639 504 | 4 070 092 |  |  |  |  | 50 709 596 |
-| › | 11-94 Soutien - Expérimentation Marine | 15 153 008 | 616 851 |  |  |  | 15 769 859 | 15 769 859 |
-| + | (nouveau) | 15 035 510 | 116 377 | 100 000 |  |  |  | 15 251 887 |
-| › | 11-95 Soutien - Expérimentation Air | 56 183 359 | 1 370 518 |  |  |  | 57 553 877 | 57 553 877 |
-| + | (nouveau) | 55 437 871 | 1 435 088 |  |  |  |  | 56 872 959 |
+| › | 11-91 Soutien DGA autres programmes (nouveau) | 1 918 415 |  |  |  |  | 1 918 415 | 1 918 415 |
+| + |  | 748 246 |  |  |  |  |  | 748 246 |
+| › | 11-93 Soutien - Expérimentation Terre (nouveau) | 49 654 920 | 4 767 735 |  |  |  | 54 422 655 | 54 422 655 |
+| + |  | 46 639 504 | 4 070 092 |  |  |  |  | 50 709 596 |
+| › | 11-94 Soutien - Expérimentation Marine (nouveau) | 15 153 008 | 616 851 |  |  |  | 15 769 859 | 15 769 859 |
+| + |  | 15 035 510 | 116 377 | 100 000 |  |  |  | 15 251 887 |
+| › | 11-95 Soutien - Expérimentation Air (nouveau) | 56 183 359 | 1 370 518 |  |  |  | 57 553 877 | 57 553 877 |
+| + |  | 55 437 871 | 1 435 088 |  |  |  |  | 56 872 959 |
 | ›› 12 | Parts étrangères et programmes civils (nouveau) |  |  |  |  |  |  | 6 254 325 |
 | + |  |  | 22 929 495 | 1 784 254 |  |  |  | 24 713 749 |
 | › | 12-96 Parts étrangères (nouveau) |  |  |  |  |  |  | 6 254 325 |
@@ -14138,10 +14138,10 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | › | (DNG 3D) (nouveau) |  |  |  |  |  |  |  |
 | › | 07-28 Commander et conduire - Autres opérations (nouveau) |  | 11 500 000 | 132 830 000 |  |  | 144 330 000 | 144 330 000 |
 | + |  |  | 27 084 359 | 114 701 519 |  |  |  | 141 785 878 |
-| › | 07-31 Communiquer - SOCRATE |  |  | 40 540 000 |  |  | 40 540 000 | 40 540 000 |
-| + | (nouveau) |  | 129 743 | 31 433 000 |  |  |  | 31 562 743 |
-| › | 07-32 Communiquer - SYRACUSE III |  |  | 208 960 000 |  |  | 208 960 000 | 214 660 000 |
-| + | (nouveau) |  | 221 316 420 | 49 082 151 |  |  |  | 270 398 571 |
+| › | 07-31 Communiquer - SOCRATE (nouveau) |  |  | 40 540 000 |  |  | 40 540 000 | 40 540 000 |
+| + |  |  | 129 743 | 31 433 000 |  |  |  | 31 562 743 |
+| › | 07-32 Communiquer - SYRACUSE III (nouveau) |  |  | 208 960 000 |  |  | 208 960 000 | 214 660 000 |
+| + |  |  | 221 316 420 | 49 082 151 |  |  |  | 270 398 571 |
 | › | 07-33 Communiquer - Moyen d’élongation pour les communications HF |  |  | 33 490 000 |  |  | 33 490 000 | 33 490 000 |
 | + |  |  | 21 106 | 8 155 893 |  |  |  | 8 176 999 |
 | › | interarmées et OTAN en réseau |  |  |  |  |  |  |  |
@@ -14149,15 +14149,15 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | › | 07-34 Communiquer - Poste radio VHF |  | 1 700 000 | 37 070 000 |  |  | 38 770 000 | 38 770 000 |
 | › | 4ème génération (PR4G-VS4-IP) |  | 1 826 012 | 30 399 239 |  |  |  | 32 225 251 |
 | › | (nouveau) |  |  |  |  |  |  |  |
-| › | 07-35 Communiquer - Autres opérations |  | 120 490 000 | 202 930 000 |  |  | 323 420 000 | 323 420 000 |
-| + | (nouveau) |  | 139 135 802 | 221 668 708 | 12 000 | 430 000 |  | 361 246 510 |
+| › | 07-35 Communiquer - Autres opérations (nouveau) |  | 120 490 000 | 202 930 000 |  |  | 323 420 000 | 323 420 000 |
+| + |  |  | 139 135 802 | 221 668 708 | 12 000 | 430 000 |  | 361 246 510 |
 | › | 07-38 Renseigner, surveiller, acquérir et reconnaître - HELIOS II (nouveau) |  |  | 73 910 000 |  |  | 73 910 000 | 73 910 000 |
 | + |  |  | 287 091 | 31 677 238 |  |  |  | 31 964 329 |
 | › | 07-39 Renseigner, surveiller, acquérir et reconnaître - Autres opérations |  | 33 080 000 | 199 390 000 |  |  | 232 470 000 | 232 470 000 |
 | + |  |  | 54 030 389 | 197 019 009 | 112 225 |  |  | 251 161 623 |
 | › | (nouveau) |  |  |  |  |  |  |  |
-| ›› 08 | Projection - mobilité - soutien |  | 167 910 000 | 696 920 000 |  |  | 864 830 000 | 865 830 000 |
-| + | (nouveau) |  | 19 699 354 | 586 569 976 | 3 950 159 |  |  | 610 219 489 |
+| ›› 08 | Projection - mobilité - soutien (nouveau) |  | 167 910 000 | 696 920 000 |  |  | 864 830 000 | 865 830 000 |
+| + |  |  | 19 699 354 | 586 569 976 | 3 950 159 |  |  | 610 219 489 |
 | › | 08-42 Projeter les forces - Avion de transport futur (A400M) (nouveau) |  |  | 389 280 000 |  |  | 389 280 000 | 389 280 000 |
 | + |  |  | 13 156 | 367 819 775 | 1 557 260 |  |  | 369 390 191 |
 | › | 08-43 Projeter les forces - Autres opérations (nouveau) |  | 25 980 000 | 18 270 000 |  |  | 44 250 000 | 44 250 000 |
@@ -14177,8 +14177,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  |  | 47 652 046 | 2 309 365 |  |  |  | 49 961 411 |
 | › | 09-58 Frapper à distance - Armement air-sol modulaire (AASM) (nouveau) |  |  | 46 780 000 |  |  | 46 780 000 | 46 780 000 |
 | + |  |  | 20 103 519 | 9 433 501 |  |  |  | 29 537 020 |
-| › | 09-59 Frapper à distance - RAFALE |  |  | 1 630 314 931 |  |  | 1 630 314 931 | 1 630 314 931 |
-| + | (nouveau) |  | 216 082 497 | 1 407 182 043 |  |  |  | 1 623 264 540 |
+| › | 09-59 Frapper à distance - RAFALE (nouveau) |  |  | 1 630 314 931 |  |  | 1 630 314 931 | 1 630 314 931 |
+| + |  |  | 216 082 497 | 1 407 182 043 |  |  |  | 1 623 264 540 |
 | › | 09-60 Frapper à distance - Automoteur à roues de 155mm/52 cal. (CAESAR) |  |  | 35 890 000 |  |  | 35 890 000 | 35 890 000 |
 | + |  |  | 190 767 | 42 206 091 |  |  |  | 42 396 858 |
 | › | (nouveau) |  |  |  |  |  |  |  |
@@ -14206,8 +14206,8 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | › | 09-75 Opérer en milieu hostile - Autres opérations et conduire des |  | 310 000 | 569 450 256 |  |  | 569 760 256 | 570 760 256 |
 | + |  |  | 78 263 052 | 398 828 726 |  |  |  | 477 091 778 |
 | › | opérations spéciales (nouveau) |  |  |  |  |  |  |  |
-| ›› 10 | Protection et sauvegarde |  |  | 774 520 000 |  |  | 774 520 000 | 776 250 000 |
-| + | (nouveau) |  | 269 998 573 | 473 806 462 | 2 522 828 |  |  | 746 327 863 |
+| ›› 10 | Protection et sauvegarde (nouveau) |  |  | 774 520 000 |  |  | 774 520 000 | 776 250 000 |
+| + |  |  | 269 998 573 | 473 806 462 | 2 522 828 |  |  | 746 327 863 |
 | › | 10-78 Assurer la sûreté des approches - |  |  | 138 120 000 |  |  | 138 120 000 | 139 850 000 |
 | › | Missile d’interception de combat et d’autodéfense (MICA) (nouveau) |  | 138 735 202 | 67 847 |  |  |  | 138 803 049 |
 | › | 10-79 Assurer la sûreté des approches - |  |  | 135 590 000 |  |  | 135 590 000 | 135 590 000 |
@@ -14235,14 +14235,14 @@ OBJECTIF 2 Concourir à la préservation au niveau national, et/ou européen dan
 | + |  | 772 493 890 | 178 632 793 | 1 236 270 | 1 435 325 |  |  | 953 798 278 |
 | › | 11-90 Investissements pour les opérations d’armement (nouveau) |  | 15 000 000 | 141 000 000 |  |  | 156 000 000 | 160 957 875 |
 | + |  |  | 95 912 331 | 51 656 202 |  |  |  | 147 568 533 |
-| › | 11-91 Soutien DGA autres programmes | 1 918 415 |  |  |  |  | 1 918 415 | 1 918 415 |
-| + | (nouveau) | 748 246 |  |  |  |  |  | 748 246 |
-| › | 11-93 Soutien - Expérimentation Terre | 49 654 920 | 4 517 735 |  |  |  | 54 172 655 | 54 172 655 |
-| + | (nouveau) | 46 639 504 | 3 859 858 |  |  |  |  | 50 499 362 |
-| › | 11-94 Soutien - Expérimentation Marine | 15 153 008 | 616 851 |  |  |  | 15 769 859 | 15 769 859 |
-| + | (nouveau) | 15 035 510 | 107 414 |  |  |  |  | 15 142 924 |
-| › | 11-95 Soutien - Expérimentation Air | 56 183 359 | 1 120 518 |  |  |  | 57 303 877 | 57 303 877 |
-| + | (nouveau) | 55 437 871 | 1 230 391 |  |  |  |  | 56 668 262 |
+| › | 11-91 Soutien DGA autres programmes (nouveau) | 1 918 415 |  |  |  |  | 1 918 415 | 1 918 415 |
+| + |  | 748 246 |  |  |  |  |  | 748 246 |
+| › | 11-93 Soutien - Expérimentation Terre (nouveau) | 49 654 920 | 4 517 735 |  |  |  | 54 172 655 | 54 172 655 |
+| + |  | 46 639 504 | 3 859 858 |  |  |  |  | 50 499 362 |
+| › | 11-94 Soutien - Expérimentation Marine (nouveau) | 15 153 008 | 616 851 |  |  |  | 15 769 859 | 15 769 859 |
+| + |  | 15 035 510 | 107 414 |  |  |  |  | 15 142 924 |
+| › | 11-95 Soutien - Expérimentation Air (nouveau) | 56 183 359 | 1 120 518 |  |  |  | 57 303 877 | 57 303 877 |
+| + |  | 55 437 871 | 1 230 391 |  |  |  |  | 56 668 262 |
 | ›› 12 | Parts étrangères et programmes civils (nouveau) |  |  |  |  |  |  | 6 254 325 |
 | + |  |  | 68 476 551 | 533 263 |  |  |  | 69 009 814 |
 | › | 12-96 Parts étrangères (nouveau) |  |  |  |  |  |  | 6 254 325 |
@@ -14782,96 +14782,96 @@ Les indicateurs présentent pour l'essentiel des niveaux très satisfaisants. Le
 | + |  |  | 69 162 657 | 69 162 657 |  | 84 338 691 | 84 338 691 |
 |  | des opérations aériennes |  |  |  |  |  |  |
 |  | (SCCOA) (nouveau) |  |  |  |  |  |  |
-|  | 07-25 Commander et conduire - OE SIC |  | 82 953 744 | 82 953 744 |  | 135 543 209 | 135 543 209 |
-| + | TERRE et programmes rattachés |  | 104 192 680 | 104 192 680 |  | 150 268 997 | 150 268 997 |
+|  | 07-25 Commander et conduire - OE SIC TERRE et programmes rattachés |  | 82 953 744 | 82 953 744 |  | 135 543 209 | 135 543 209 |
+| + |  |  | 104 192 680 | 104 192 680 |  | 150 268 997 | 150 268 997 |
 |  | (nouveau) |  |  |  |  |  |  |
 |  | 07-26 Commander et conduire - Système d’information du 21ème siècle (SIC |  | 521 752 | 521 752 |  | 24 510 890 | 24 510 890 |
 | + |  |  | 12 432 671 | 12 432 671 |  | 14 624 432 | 14 624 432 |
 |  | 21) (nouveau) |  |  |  |  |  |  |
-|  | 07-27 Commander et conduire - |  |  |  |  | 29 847 100 | 29 847 100 |
-| + | Données numériques géographiques et 3D (DNG 3D) |  | 19 256 970 | 19 256 970 |  | 18 665 786 | 18 665 786 |
+|  | 07-27 Commander et conduire - Données numériques géographiques et 3D (DNG 3D) |  |  |  |  | 29 847 100 | 29 847 100 |
+| + |  |  | 19 256 970 | 19 256 970 |  | 18 665 786 | 18 665 786 |
 |  | (nouveau) |  |  |  |  |  |  |
 |  | 07-28 Commander et conduire - Autres opérations (nouveau) |  | 69 294 443 | 69 328 443 |  | 165 995 777 | 166 029 777 |
 | + |  |  | 119 967 866 | 119 967 866 |  | 205 349 535 | 205 349 535 |
-|  | 07-31 Communiquer - SOCRATE |  |  |  |  | 18 126 396 | 18 126 396 |
-| + | (nouveau) |  | -1 281 456 | -1 281 456 |  | 16 480 827 | 16 480 827 |
-|  | 07-32 Communiquer - SYRACUSE III |  |  |  |  | 185 831 555 | 185 831 555 |
-| + | (nouveau) |  | 53 854 814 | 53 854 814 |  | 109 668 673 | 109 668 673 |
+|  | 07-31 Communiquer - SOCRATE (nouveau) |  |  |  |  | 18 126 396 | 18 126 396 |
+| + |  |  | -1 281 456 | -1 281 456 |  | 16 480 827 | 16 480 827 |
+|  | 07-32 Communiquer - SYRACUSE III (nouveau) |  |  |  |  | 185 831 555 | 185 831 555 |
+| + |  |  | 53 854 814 | 53 854 814 |  | 109 668 673 | 109 668 673 |
 | 07-33 | Communiquer - Moyen d’élongation pour les communications HF interarmées et OTAN en réseau (MELCHIOR) (nouveau) |  | 11 200 000 66 261 360 | 11 200 000 66 261 360 |  | 24 044 521 24 447 100 | 24 044 521 24 447 100 |
 | › | 07-34 Communiquer - Poste radio VHF |  | 5 500 000 | 5 500 000 |  | 42 256 062 | 42 256 062 |
-| + | 4ème génération (PR4G-VS4-IP) |  | 19 050 957 | 19 050 957 |  | 36 954 059 | 36 954 059 |
+| › | 4ème génération (PR4G-VS4-IP) |  | 19 050 957 | 19 050 957 |  | 36 954 059 | 36 954 059 |
 | › | (nouveau) |  |  |  |  |  |  |
-| › | 07-35 Communiquer - Autres opérations |  | 243 683 308 | 251 600 308 |  | 276 521 329 | 284 438 329 |
-| + | (nouveau) |  | 241 597 077 | 241 597 077 |  | 315 285 374 | 315 285 374 |
-| › | 07-38 Renseigner, surveiller, acquérir et |  | 713 965 | 713 965 |  | 31 930 349 | 31 930 349 |
-| + | reconnaître - HELIOS II (nouveau) |  | 4 432 187 | 4 432 187 |  | 20 397 748 | 20 397 748 |
-| › | 07-39 Renseigner, surveiller, acquérir et |  | 233 723 274 | 233 723 274 |  | 232 510 095 | 232 510 095 |
-| + | reconnaître - Autres opérations |  | 294 812 515 | 294 812 515 |  | 197 427 556 | 197 427 556 |
+| › | 07-35 Communiquer - Autres opérations (nouveau) |  | 243 683 308 | 251 600 308 |  | 276 521 329 | 284 438 329 |
+| + |  |  | 241 597 077 | 241 597 077 |  | 315 285 374 | 315 285 374 |
+| › | 07-38 Renseigner, surveiller, acquérir et reconnaître - HELIOS II (nouveau) |  | 713 965 | 713 965 |  | 31 930 349 | 31 930 349 |
+| + |  |  | 4 432 187 | 4 432 187 |  | 20 397 748 | 20 397 748 |
+| › | 07-39 Renseigner, surveiller, acquérir et reconnaître - Autres opérations |  | 233 723 274 | 233 723 274 |  | 232 510 095 | 232 510 095 |
+| + |  |  | 294 812 515 | 294 812 515 |  | 197 427 556 | 197 427 556 |
 | › | (nouveau) |  |  |  |  |  |  |
-| › 08 | Projection - mobilité - soutien |  | 800 580 000 | 800 580 000 |  | 881 721 702 | 881 721 702 |
-| + | (nouveau) |  | 1 200 967 366 | 1 200 967 366 |  | 885 199 297 | 885 199 297 |
-| ›› | 08-42 Projeter les forces - Avion de |  | 3 000 000 | 3 000 000 |  | 461 460 000 | 461 460 000 |
-| + | transport futur (A400M) (nouveau) |  | 463 463 003 | 463 463 003 |  | 465 125 178 | 465 125 178 |
-| ›› | 08-43 Projeter les forces - Autres |  |  |  |  | 65 895 570 | 65 895 570 |
-| + | opérations (nouveau) |  | 294 864 565 | 294 864 565 |  | 115 893 905 | 115 893 905 |
-| ›› | 08-46 Assurer la mobilité - Rénovation |  | 19 880 000 | 19 880 000 |  | 24 650 844 | 24 650 844 |
-| + | Cougar (nouveau) |  | 23 196 673 | 23 196 673 |  | 13 274 446 | 13 274 446 |
-| ›› | 08-47 Assurer la mobilité - Hélicoptère |  | 616 700 000 | 616 700 000 |  | 190 946 000 | 190 946 000 |
-| + | NH 90 (nouveau) |  | 645 826 373 | 645 826 373 |  | 160 443 332 | 160 443 332 |
-| ›› | 08-48 Assurer la mobilité - Autres |  | 40 000 000 | 40 000 000 |  | 100 599 061 | 100 599 061 |
-| + | opérations (nouveau) |  | 69 477 850 | 69 477 850 |  | 104 513 415 | 104 513 415 |
-| ›› | 08-51 Maintenir le potentiel ami et autre - |  | 110 000 000 | 110 000 000 |  | 1 600 000 | 1 600 000 |
-| + | Porteur polyvalent terrestre (PPT) |  | 13 872 428 | 13 872 428 |  | 0 | 0 |
+| › 08 | Projection - mobilité - soutien (nouveau) |  | 800 580 000 | 800 580 000 |  | 881 721 702 | 881 721 702 |
+| + |  |  | 1 200 967 366 | 1 200 967 366 |  | 885 199 297 | 885 199 297 |
+| ›› | 08-42 Projeter les forces - Avion de transport futur (A400M) (nouveau) |  | 3 000 000 | 3 000 000 |  | 461 460 000 | 461 460 000 |
+| + |  |  | 463 463 003 | 463 463 003 |  | 465 125 178 | 465 125 178 |
+| ›› | 08-43 Projeter les forces - Autres opérations (nouveau) |  |  |  |  | 65 895 570 | 65 895 570 |
+| + |  |  | 294 864 565 | 294 864 565 |  | 115 893 905 | 115 893 905 |
+| ›› | 08-46 Assurer la mobilité - Rénovation Cougar (nouveau) |  | 19 880 000 | 19 880 000 |  | 24 650 844 | 24 650 844 |
+| + |  |  | 23 196 673 | 23 196 673 |  | 13 274 446 | 13 274 446 |
+| ›› | 08-47 Assurer la mobilité - Hélicoptère NH 90 (nouveau) |  | 616 700 000 | 616 700 000 |  | 190 946 000 | 190 946 000 |
+| + |  |  | 645 826 373 | 645 826 373 |  | 160 443 332 | 160 443 332 |
+| ›› | 08-48 Assurer la mobilité - Autres opérations (nouveau) |  | 40 000 000 | 40 000 000 |  | 100 599 061 | 100 599 061 |
+| + |  |  | 69 477 850 | 69 477 850 |  | 104 513 415 | 104 513 415 |
+| ›› | 08-51 Maintenir le potentiel ami et autre - Porteur polyvalent terrestre (PPT) |  | 110 000 000 | 110 000 000 |  | 1 600 000 | 1 600 000 |
+| + |  |  | 13 872 428 | 13 872 428 |  | 0 | 0 |
 | ›› | (nouveau) |  |  |  |  |  |  |
-| ›› | 08-53 Maintenir le potentiel ami et autre - |  | 11 000 000 | 11 000 000 |  | 36 570 227 | 36 570 227 |
-| + | Autres opérations (nouveau) |  | -309 733 526 | -309 733 526 |  | 25 949 021 | 25 949 021 |
-| › 09 | Engagement et combat |  | 5 167 381 235 | 5 223 521 235 |  | 3 415 151 719 | 3 471 291 719 |
-| + | (nouveau) |  | 4 992 809 067 | 4 992 809 067 |  | 3 555 978 133 | 3 555 978 133 |
-| ›› | 09-56 Frapper à distance - Missile de |  | 11 400 000 | 11 400 000 |  | 80 318 720 | 80 318 720 |
-| + | croisière naval (MDCN) (nouveau) |  | 3 612 423 | 3 612 423 |  | 79 388 512 | 79 388 512 |
-| ›› | 09-57 Frapper à distance - Deuxième |  | 3 000 000 000 | 3 000 000 000 |  | 90 000 000 | 90 000 000 |
-| + | porte-avions(PA2) (nouveau) |  | -22 351 951 | -22 351 951 |  | 31 315 104 | 31 315 104 |
-| ›› | 09-58 Frapper à distance - Armement air- |  | 31 972 500 | 31 972 500 |  | 31 352 324 | 31 352 324 |
-| + | sol modulaire (AASM) (nouveau) |  | -12 571 542 | -12 571 542 |  | 29 990 447 | 29 990 447 |
-| ›› | 09-59 Frapper à distance - RAFALE |  | 845 558 625 | 845 558 625 |  | 1 294 974 138 | 1 294 974 138 |
-| + | (nouveau) |  | 1 142 515 214 | 1 142 515 214 |  | 1 441 567 968 | 1 441 567 968 |
-| ›› | 09-60 Frapper à distance - Automoteur à |  |  |  |  | 53 606 800 | 53 606 800 |
-| + | roues de 155mm/52 cal. |  | 584 851 | 584 851 |  | 17 294 688 | 17 294 688 |
+| ›› | 08-53 Maintenir le potentiel ami et autre - Autres opérations (nouveau) |  | 11 000 000 | 11 000 000 |  | 36 570 227 | 36 570 227 |
+| + |  |  | -309 733 526 | -309 733 526 |  | 25 949 021 | 25 949 021 |
+| › 09 | Engagement et combat (nouveau) |  | 5 167 381 235 | 5 223 521 235 |  | 3 415 151 719 | 3 471 291 719 |
+| + |  |  | 4 992 809 067 | 4 992 809 067 |  | 3 555 978 133 | 3 555 978 133 |
+| ›› | 09-56 Frapper à distance - Missile de croisière naval (MDCN) (nouveau) |  | 11 400 000 | 11 400 000 |  | 80 318 720 | 80 318 720 |
+| + |  |  | 3 612 423 | 3 612 423 |  | 79 388 512 | 79 388 512 |
+| ›› | 09-57 Frapper à distance - Deuxième porte-avions(PA2) (nouveau) |  | 3 000 000 000 | 3 000 000 000 |  | 90 000 000 | 90 000 000 |
+| + |  |  | -22 351 951 | -22 351 951 |  | 31 315 104 | 31 315 104 |
+| ›› | 09-58 Frapper à distance - Armement air-sol modulaire (AASM) (nouveau) |  | 31 972 500 | 31 972 500 |  | 31 352 324 | 31 352 324 |
+| + |  |  | -12 571 542 | -12 571 542 |  | 29 990 447 | 29 990 447 |
+| ›› | 09-59 Frapper à distance - RAFALE (nouveau) |  | 845 558 625 | 845 558 625 |  | 1 294 974 138 | 1 294 974 138 |
+| + |  |  | 1 142 515 214 | 1 142 515 214 |  | 1 441 567 968 | 1 441 567 968 |
+| ›› | 09-60 Frapper à distance - Automoteur à roues de 155mm/52 cal. |  |  |  |  | 53 606 800 | 53 606 800 |
+| + |  |  | 584 851 | 584 851 |  | 17 294 688 | 17 294 688 |
 | ›› | (CAESAR) (nouveau) |  |  |  |  |  |  |
-| ›› | 09-61 Frapper à distance - Autres |  | 162 856 310 | 177 456 310 |  | 292 296 302 | 306 896 302 |
-| + | opérations (nouveau) |  | 283 503 004 | 283 503 004 |  | 211 995 475 | 211 995 475 |
-| ›› | 09-65 Opérer en milieu hostile - |  | 47 620 000 | 47 620 000 |  | 83 696 800 | 83 696 800 |
-| + | Fantassin à équipement et liaisons intégrés (FELIN) (nouveau) |  | 188 410 330 | 188 410 330 |  | 47 892 082 | 47 892 082 |
-| ›› | 09-66 Opérer en milieu hostile - Véhicule |  | 330 420 000 | 330 420 000 |  | 263 433 200 | 263 433 200 |
-| + | blindé de combat d’infanterie |  | 394 641 952 | 394 641 952 |  | 228 643 792 | 228 643 792 |
+| ›› | 09-61 Frapper à distance - Autres opérations (nouveau) |  | 162 856 310 | 177 456 310 |  | 292 296 302 | 306 896 302 |
+| + |  |  | 283 503 004 | 283 503 004 |  | 211 995 475 | 211 995 475 |
+| ›› | 09-65 Opérer en milieu hostile - Fantassin à équipement et liaisons intégrés (FELIN) (nouveau) |  | 47 620 000 | 47 620 000 |  | 83 696 800 | 83 696 800 |
+| + |  |  | 188 410 330 | 188 410 330 |  | 47 892 082 | 47 892 082 |
+| ›› | 09-66 Opérer en milieu hostile - Véhicule blindé de combat d’infanterie |  | 330 420 000 | 330 420 000 |  | 263 433 200 | 263 433 200 |
+| + |  |  | 394 641 952 | 394 641 952 |  | 228 643 792 | 228 643 792 |
 | ›› | (VBCI) (nouveau) |  |  |  |  |  |  |
-| ›› | 09-67 Opérer en milieu hostile - |  | 24 440 000 | 24 440 000 |  | 45 435 200 | 45 435 200 |
-| + | Rénovation AMX 10 RC (nouveau) |  | -433 867 000 | -433 867 000 |  | 39 803 411 | 39 803 411 |
-| ›› | 09-68 Opérer en milieu hostile - |  | 59 036 500 | 100 276 500 |  | 230 202 000 | 271 442 000 |
-| + | Hélicoptère HAP/HAD TIGRE |  | 1 388 684 575 | 1 388 684 575 |  | 286 859 748 | 286 859 748 |
+| ›› | 09-67 Opérer en milieu hostile - Rénovation AMX 10 RC (nouveau) |  | 24 440 000 | 24 440 000 |  | 45 435 200 | 45 435 200 |
+| + |  |  | -433 867 000 | -433 867 000 |  | 39 803 411 | 39 803 411 |
+| ›› | 09-68 Opérer en milieu hostile - Hélicoptère HAP/HAD TIGRE |  | 59 036 500 | 100 276 500 |  | 230 202 000 | 271 442 000 |
+| + |  |  | 1 388 684 575 | 1 388 684 575 |  | 286 859 748 | 286 859 748 |
 | ›› | (nouveau) |  |  |  |  |  |  |
-| ›› | 09-69 Opérer en milieu hostile - Future |  | 127 110 000 | 127 110 000 |  | 14 850 000 | 14 850 000 |
-| + | torpille lourde (FTL) (nouveau) |  | 137 479 090 | 137 479 090 |  | 10 389 952 | 10 389 952 |
-| ›› | 09-70 Opérer en milieu hostile - Torpille |  | 5 400 000 | 5 400 000 |  | 33 800 155 | 33 800 155 |
-| + | MU 90 (nouveau) |  | 4 556 068 | 4 556 068 |  | 26 022 164 | 26 022 164 |
-| ›› | 09-71 Opérer en milieu hostile - Evolution |  | 21 000 000 | 21 000 000 |  | 10 566 740 | 10 566 740 |
-| + | Exocet (nouveau) |  | 61 570 900 | 61 570 900 |  | 10 412 714 | 10 412 714 |
+| ›› | 09-69 Opérer en milieu hostile - Future torpille lourde (FTL) (nouveau) |  | 127 110 000 | 127 110 000 |  | 14 850 000 | 14 850 000 |
+| + |  |  | 137 479 090 | 137 479 090 |  | 10 389 952 | 10 389 952 |
+| ›› | 09-70 Opérer en milieu hostile - Torpille MU 90 (nouveau) |  | 5 400 000 | 5 400 000 |  | 33 800 155 | 33 800 155 |
+| + |  |  | 4 556 068 | 4 556 068 |  | 26 022 164 | 26 022 164 |
+| ›› | 09-71 Opérer en milieu hostile - Evolution Exocet (nouveau) |  | 21 000 000 | 21 000 000 |  | 10 566 740 | 10 566 740 |
+| + |  |  | 61 570 900 | 61 570 900 |  | 10 412 714 | 10 412 714 |
 | ›› | 09-72 Opérer en milieu hostile - Véhicule haute mobilité (VHM) (nouveau) |  |  |  |  | 11 330 000 | 11 330 000 |
 | + |  |  | 357 000 | 357 000 |  | 0 | 0 |
 | ›› | 09-73 Opérer en milieu hostile - Frégates multi-missions (FREMM) |  | 53 040 000 | 53 040 000 |  | 182 166 842 | 182 166 842 |
 | + |  |  | 40 308 846 | 40 308 846 |  | 388 443 044 | 388 443 044 |
 | ›› | (nouveau) |  |  |  |  |  |  |
-| ›› | 09-74 Opérer en milieu hostile - SNA |  | 253 556 000 | 253 556 000 |  | 330 368 698 | 330 368 698 |
-| + | Barracuda (nouveau) |  | 1 443 806 596 | 1 443 806 596 |  | 293 577 388 | 293 577 388 |
+| ›› | 09-74 Opérer en milieu hostile - SNA Barracuda (nouveau) |  | 253 556 000 | 253 556 000 |  | 330 368 698 | 330 368 698 |
+| + |  |  | 1 443 806 596 | 1 443 806 596 |  | 293 577 388 | 293 577 388 |
 | ›› | 09-75 Opérer en milieu hostile - Autres opérations et conduire des |  | 193 971 300 | 194 271 300 |  | 366 753 800 | 367 053 800 |
 | + |  |  | 371 568 711 | 371 568 711 |  | 412 381 644 | 412 381 644 |
 | ›› | opérations spéciales (nouveau) |  |  |  |  |  |  |
-| › 10 | Protection et sauvegarde |  | 297 680 291 | 299 710 291 |  | 723 876 461 | 725 906 461 |
-| + | (nouveau) |  | 329 703 745 | 329 703 745 |  | 688 962 065 | 688 962 065 |
-| ›› | 10-78 Assurer la sûreté des approches - |  | 22 800 000 | 24 830 000 |  | 86 536 140 | 88 566 140 |
-| + | Missile d’interception de combat et d’autodéfense (MICA) (nouveau) |  | 18 422 770 | 18 422 770 |  | 96 484 627 | 96 484 627 |
-| ›› | 10-79 Assurer la sûreté des approches - |  | 144 060 291 | 144 060 291 |  | 125 015 420 | 125 015 420 |
-| + | Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens (nouveau) |  | -674 439 090 | -674 439 090 |  | 115 917 044 | 115 917 044 |
+| › 10 | Protection et sauvegarde (nouveau) |  | 297 680 291 | 299 710 291 |  | 723 876 461 | 725 906 461 |
+| + |  |  | 329 703 745 | 329 703 745 |  | 688 962 065 | 688 962 065 |
+| ›› | 10-78 Assurer la sûreté des approches - Missile d’interception de combat et d’autodéfense (MICA) (nouveau) |  | 22 800 000 | 24 830 000 |  | 86 536 140 | 88 566 140 |
+| + |  |  | 18 422 770 | 18 422 770 |  | 96 484 627 | 96 484 627 |
+| ›› | 10-79 Assurer la sûreté des approches - Autres opérations et assurer la sécurité de l’Etat, de la nation et des citoyens (nouveau) |  | 144 060 291 | 144 060 291 |  | 125 015 420 | 125 015 420 |
+| + |  |  | -674 439 090 | -674 439 090 |  | 115 917 044 | 115 917 044 |
 | ›› | 10-82 Assurer la protection des forces et des sites - Famille de systèmes |  | 33 300 000 | 33 300 000 |  | 247 650 000 | 247 650 000 |
 | + |  |  | 833 209 384 | 833 209 384 |  | 301 234 860 | 301 234 860 |
 | ›› | sol-air futurs (FSAF) (nouveau) |  |  |  |  |  |  |
@@ -14896,14 +14896,14 @@ Les indicateurs présentent pour l'essentiel des niveaux très satisfaisants. Le
 | + |  | 769 278 606 | 169 603 123 | 938 881 729 | 769 278 606 | 202 976 211 | 972 254 817 |
 | ›› | 11-90 Investissements pour les opérations d’armement (nouveau) |  | 126 631 215 | 129 631 215 |  | 183 961 440 | 186 961 440 |
 | + |  |  | 133 849 840 | 133 849 840 |  | 133 607 738 | 133 607 738 |
-| ›› | 11-91 Soutien DGA autres programmes | 1 972 831 | 0 | 1 972 831 | 1 972 831 | 0 | 1 972 831 |
-| + | (nouveau) | 1 290 706 | 0 | 1 290 706 | 1 290 706 | 0 | 1 290 706 |
-| ›› | 11-93 Soutien - Expérimentation Terre | 48 259 312 | 3 913 735 | 52 173 047 | 48 259 312 | 4 027 735 | 52 287 047 |
-| + | (nouveau) | 47 400 647 | 4 105 552 | 51 506 199 | 47 400 647 | 3 910 104 | 51 310 751 |
-| ›› | 11-94 Soutien - Expérimentation Marine | 15 955 985 | 751 851 | 16 707 836 | 15 955 985 | 772 851 | 16 728 836 |
-| + | (nouveau) | 15 871 426 | 151 992 | 16 023 418 | 15 871 426 | 116 570 | 15 987 996 |
-| ›› | 11-95 Soutien - Expérimentation Air | 58 749 003 | 971 518 | 59 720 521 | 58 749 003 | 999 518 | 59 748 521 |
-| + | (nouveau) | 55 615 085 | -5 366 | 55 609 719 | 55 615 085 | 56 691 | 55 671 776 |
+| ›› | 11-91 Soutien DGA autres programmes (nouveau) | 1 972 831 | 0 | 1 972 831 | 1 972 831 | 0 | 1 972 831 |
+| + |  | 1 290 706 | 0 | 1 290 706 | 1 290 706 | 0 | 1 290 706 |
+| ›› | 11-93 Soutien - Expérimentation Terre (nouveau) | 48 259 312 | 3 913 735 | 52 173 047 | 48 259 312 | 4 027 735 | 52 287 047 |
+| + |  | 47 400 647 | 4 105 552 | 51 506 199 | 47 400 647 | 3 910 104 | 51 310 751 |
+| ›› | 11-94 Soutien - Expérimentation Marine (nouveau) | 15 955 985 | 751 851 | 16 707 836 | 15 955 985 | 772 851 | 16 728 836 |
+| + |  | 15 871 426 | 151 992 | 16 023 418 | 15 871 426 | 116 570 | 15 987 996 |
+| ›› | 11-95 Soutien - Expérimentation Air (nouveau) | 58 749 003 | 971 518 | 59 720 521 | 58 749 003 | 999 518 | 59 748 521 |
+| + |  | 55 615 085 | -5 366 | 55 609 719 | 55 615 085 | 56 691 | 55 671 776 |
 | › 12 | Parts étrangères et programmes civils (nouveau) |  |  | 1 575 000 |  |  | 1 575 000 |
 | + |  |  | 80 164 338 | 80 164 338 |  | 16 618 604 | 16 618 604 |
 | › | 12-96 Parts étrangères (nouveau) |  |  | 1 575 000 |  |  | 1 575 000 |
@@ -16813,13 +16813,13 @@ Maîtrise d'œuvre industrielle assurée par THALES avec DCNS et CAP GEMINI en s
 | Opération | Années |  | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | Après 2008 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Commandes | PLF |  |  |  | 1 | 8 | 10 | 20 |  | 39 |
-| + | sites à terre | PLR |  |  |  | 1 | 8 |  | 15 | 21 | 45 |
+|  | sites à terre | PLR |  |  |  | 1 | 8 |  | 15 | 21 | 45 |
 |  | Livraisons | PLF |  |  |  |  | 1 | 4 | 24 | 10 | 39 |
-| + | sites à terre | PLR |  |  |  |  | 1 | 4 | 6 | 34 | 45 |
-| › SIC 21 | Commandes sites | PLF |  |  |  | 1 | 6 | 5 | 44 |  | 56 |
-| + | embarqués | PLR |  |  |  | 1 | 6 |  | 27 | 20 | 54 |
-|  | Livraisons sites | PLF |  |  |  |  |  | 1 | 20 | 35 | 56 |
-| + | embarqués | PLR |  |  |  |  |  | 1 | 5 | 48 | 54 |
+|  | sites à terre | PLR |  |  |  |  | 1 | 4 | 6 | 34 | 45 |
+| › SIC 21 | Commandes sites embarqués | PLF |  |  |  | 1 | 6 | 5 | 44 |  | 56 |
+| + |  | PLR |  |  |  | 1 | 6 |  | 27 | 20 | 54 |
+|  | Livraisons sites embarqués | PLF |  |  |  |  |  | 1 | 20 | 35 | 56 |
+| + |  | PLR |  |  |  |  |  | 1 | 5 | 48 | 54 |
 <!-- /tableau -->
 
 Une partie des commandes 2008 du déploiement SIC 21 a été repoussée afin de prendre en compte l’ajustement de cible évoqué au § 1.2. Le report des livraisons est la conséquence du report des commandes. V – ASPECTS FINANCIERS
@@ -22167,12 +22167,12 @@ Action 11 Sous-action 89
 | › | Formation et instruction | 3 000 000 | 7 602 713 | 4 602 713 | 12 800 | Nombre de personnes formées | 594,00 |
 | › | Habillement | 400 000 | 642 704 | 242 704 | 2 500 | Nombre de personnes | 257,10 |
 | › | Autres dépenses liées à l’entretien du personnel | 40 000 | 92 784 | 52 784 | 2 500 | Nombre de personnes | 37,11 |
-|  | Télécommunications et | 2 500 000 |  |  |  | Nombre de personnes | 536,26 |
-| + | transmissions |  | 6 901 774 | 4 401 774 | 12 870 | Nombre de personnes | 682,57 |
+|  | Télécommunications et transmissions | 2 500 000 |  |  |  | Nombre de personnes | 536,26 |
+| + |  |  | 6 901 774 | 4 401 774 | 12 870 | Nombre de personnes | 682,57 |
 |  | Achat et location de matériel informatique, |  |  |  |  | Nombre de personnes | 1 327,05 |
 | Télématique, |  |  |  |  |  |  |  |
-| › | de consommables et |  | 8 784 703 | 4 784 703 | 12 870 |  |  |
-| + informatique, | de fournitures | 4 000 000 |  |  |  |  |  |
+| › informatique, | de consommables et de fournitures |  | 8 784 703 | 4 784 703 | 12 870 |  |  |
+| + |  | 4 000 000 |  |  |  |  |  |
 | › bureautique | générales |  |  |  |  |  |  |
 | › | Entretien, maintenance, formation et prestations de service | 8 500 000 | 17 079 176 | 8 579 176 | 12 870 |  |  |
 | ›› Déplacements et transports | Compensatrice SNCF | 1 200 000 | 1 278 761 | 78 761 | 2 200 | Nombre de personnes | 581,25 |

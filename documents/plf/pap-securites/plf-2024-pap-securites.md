@@ -1765,12 +1765,12 @@ TRANSFERTS EN CRÉDITS
 | Rétrocession des crédits numériques PN | 216 ► |  |  |  | \+142 267 249 | \+136 687 180 | \+142 267 249 | \+136 687 180 |
 | Partage du bail Gouverneur entre le SGAMI Est et la DZPAF | 216 ► |  |  |  | \+125 641 | \+703 185 | \+125 641 | \+703 185 |
 | Transfert dans le cadre de la relocalisation de l'Agence nationale des données de voyage (ANDV) | 212 ► | \+139 635 | \+95 523 | \+235 158 | \+7 200 | \+7 200 | \+242 358 | \+242 358 |
-| + participation de la gendarmerie au développement de l'activité de l'atelier central automobile | 152 ► | \+263 941 | \+122 252 | \+386 193 | \+16 492 | \+16 492 | \+402 685 | \+402 685 |
-| + création ANFSI | 152 ► | \+8 968 756 | \+3 483 111 | \+12 451 867 | \+240 768 | \+240 768 | \+12 692 635 | \+12 692 635 |
+| participation de la gendarmerie au développement de l'activité de l'atelier central automobile | 152 ► | \+263 941 | \+122 252 | \+386 193 | \+16 492 | \+16 492 | \+402 685 | \+402 685 |
+| création ANFSI | 152 ► | \+8 968 756 | \+3 483 111 | \+12 451 867 | \+240 768 | \+240 768 | \+12 692 635 | \+12 692 635 |
 | Transferts sortants |  | -4 450 708 | -842 433 | -5 293 141 | -1 607 500 | -1 607 500 | -6 900 641 | -6 900 641 |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | ► 129 | -261 220 | -112 714 | -373 934 |  |  | -373 934 | -373 934 |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | ► 129 | -261 220 | -112 714 | -373 934 |  |  | -373 934 | -373 934 |
 | Contribution de la PN à la création de la mission talents numérique | ► 216 | -120 192 | -50 330 | -170 522 |  |  | -170 522 | -170 522 |
-| + procédure pénale numérique et plainte en ligne | ► 152 |  |  |  | -1 500 000 | -1 500 000 | -1 500 000 | -1 500 000 |
+| procédure pénale numérique et plainte en ligne | ► 152 |  |  |  | -1 500 000 | -1 500 000 | -1 500 000 | -1 500 000 |
 | Intégration des effectifs SIC de la Direction Territoriale de la Police Nationale de Guyane | ► 354 | -441 181 | -216 531 | -657 712 |  |  | -657 712 | -657 712 |
 | Contribution de la PN au titre de la cellule méthodes et synthèse (DEPAFI) | ► 216 | -60 096 | -25 166 | -85 262 |  |  | -85 262 | -85 262 |
 | Contribution PN pour l'agence des communications mobiles opérationnelles de sécurité et de secours | ► 216 | -3 568 019 | -437 692 | -4 005 711 | -107 500 | -107 500 | -4 113 211 | -4 113 211 |
@@ -1788,10 +1788,10 @@ TRANSFERTS EN ETPT
 | --- | --- | --- | --- |
 | Transferts entrants |  | \+167,00 |  |
 | Transfert dans le cadre de la relocalisation de l'Agence nationale des données de voyage (ANDV) | 212 ► | \+3,00 |  |
-| + participation de la gendarmerie au développement de l'activité de l'atelier central automobile | 152 ► | \+7,00 |  |
-| + création ANFSI | 152 ► | \+157,00 |  |
+| participation de la gendarmerie au développement de l'activité de l'atelier central automobile | 152 ► | \+7,00 |  |
+| création ANFSI | 152 ► | \+157,00 |  |
 | Transferts sortants |  | -59,00 |  |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | ► 129 | -5,00 |  |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | ► 129 | -5,00 |  |
 | Contribution de la PN à la création de la mission talents numérique | ► 216 | -2,00 |  |
 | Intégration des effectifs SIC de la Direction Territoriale de la Police Nationale de Guyane | ► 354 | -8,00 |  |
 | Contribution de la PN au titre de la cellule méthodes et synthèse (DEPAFI) | ► 216 | -1,00 |  |
@@ -4698,13 +4698,13 @@ TRANSFERTS EN CRÉDITS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  |  |  |  | \+73 244 182 | \+61 616 941 | \+73 244 182 | \+61 616 941 |
 | Rétrocession des crédits numériques GN | 216 ► |  |  |  | \+71 744 182 | \+60 116 941 | \+71 744 182 | \+60 116 941 |
-| + procédure pénale numérique et plainte en ligne | 176 ► |  |  |  | \+1 500 000 | \+1 500 000 | \+1 500 000 | \+1 500 000 |
+| procédure pénale numérique et plainte en ligne | 176 ► |  |  |  | \+1 500 000 | \+1 500 000 | \+1 500 000 | \+1 500 000 |
 | Transferts sortants |  | -10 660 788 | -4 291 439 | -14 952 227 | -257 260 | -257 260 | -15 209 487 | -15 209 487 |
 | Contribution de la GN au titre de la cellule méthodes de synthèse DEPAFI | ► 216 | -62 176 | -26 690 | -88 866 |  |  | -88 866 | -88 866 |
 | Contribution de la GN à l'ACMOSS | ► 216 | -1 239 991 | -598 642 | -1 838 633 |  |  | -1 838 633 | -1 838 633 |
-| + participation de la gendarmerie au développement de l'activité de l'atelier central automobile | ► 176 | -263 941 | -122 252 | -386 193 | -16 492 | -16 492 | -402 685 | -402 685 |
-| + création ANFSI | ► 176 | -8 968 756 | -3 483 111 | -12 451 867 | -240 768 | -240 768 | -12 692 635 | -12 692 635 |
-| + service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | ► 129 | -125 924 | -60 744 | -186 668 |  |  | -186 668 | -186 668 |
+| participation de la gendarmerie au développement de l'activité de l'atelier central automobile | ► 176 | -263 941 | -122 252 | -386 193 | -16 492 | -16 492 | -402 685 | -402 685 |
+| création ANFSI | ► 176 | -8 968 756 | -3 483 111 | -12 451 867 | -240 768 | -240 768 | -12 692 635 | -12 692 635 |
+| service à compétence nationale chargé de la lutte contre les manipulations de l'information VIGINUM | ► 129 | -125 924 | -60 744 | -186 668 |  |  | -186 668 | -186 668 |
 <!-- /tableau -->
 
 ##### TRANSFERTS EN ETPT

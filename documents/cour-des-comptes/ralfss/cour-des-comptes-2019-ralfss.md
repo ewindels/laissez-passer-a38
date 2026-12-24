@@ -1181,9 +1181,9 @@ Tableau n° 9 : évolution de la dette sociale (2015-2019, en Md€)
 |  | 2015 | 2016 | 2017 | 2018 | 2019 (p) |
 | --- | --- | --- | --- | --- | --- |
 | (1) Situation nette négative de la CADES | 126,7 | 135,8 | 120,8 | 105,4 | 89,3 |
-| + (2) Cumul à l’ACOSS des déficits maladie, vieillesse, famille et FSV non repris par la CADES | 29,7 | 15,4 | 21,6 | 23,5 | 30,0 |
+| (2) Cumul à l’ACOSS des déficits maladie, vieillesse, famille et FSV non repris par la CADES | 29,7 | 15,4 | 21,6 | 23,5 | 30,0 |
 | Endettement financier net de l’ACOSS (p.m.) | 31,2 | 20,9 | 27,2 | 21,5 |  |
-| + (1)+(2) Dette sociale totale en fin d’année* | 156,4 | 151,2 | 142,4 | 128,9 | 119,3 |
+| (1)+(2) Dette sociale totale en fin d’année* | 156,4 | 151,2 | 142,4 | 128,9 | 119,3 |
 
 * Hors déficits maintenus au régime de retraite des exploitants agricoles (3,7 Md€) et au régime des mines (0,6 Md€). Note : l’écart en 2018 entre le cumul des déficits non repris par la CADES et l’endettement net de l’ACOSS (soit 2 Md€) s’explique par le solde des dettes et créances vis-à-vis des autres régimes (-2,8 Md€), le solde de trésorerie de la branche AT-MP (+2,4 Md€) et le décalage temporel entre trésorerie et droits constatés pour les autres branches (+2,4 Md€). Source : Cour des comptes d’après les données des rapports de la CCSS et du PLFSS 2020.
 <!-- /tableau -->

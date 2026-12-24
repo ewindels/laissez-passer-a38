@@ -7376,13 +7376,13 @@ Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudian
 | DEFENSE |  |  |  |
 | Secteur public | 11 155 |  | 11 155 |
 | ECOLES D'INGENIEURS | 8 228 |  | 8 228 |
-| + écoles de la DGA | 7 163 | - | 7 163 |
+| écoles de la DGA | 7 163 | - | 7 163 |
 | École spéciale militaire de Saint-Cyr | 487 | - | 487 |
 | École de l'air de Salon de Provence | 300 | - | 300 |
 | École navale | 226 | - | 226 |
 | École nationale supérieure des ingénieurs de l'infrastructure militaire | 52 | - | 52 |
 | AUTRES ECOLES | 1 666 |  | 1 666 |
-| + écoles du service de santé (Lyon, Bordeaux et Val -de Grâce) | 1 201 | - | 1 201 |
+| écoles du service de santé (Lyon, Bordeaux et Val -de Grâce) | 1 201 | - | 1 201 |
 | École de guerre | 335 | - | 335 |
 | Centre des hautes études militaires | 49 | - | 49 |
 | École du commissariat des armées | 81 | - | 81 |
@@ -7423,7 +7423,7 @@ Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudian
 | École nationale de voile et des sports nautiques (ex École nationale de voile) | 84 |  | 84 |
 | École nationale d'équitation intégrée à l’Institut Français du Cheval et de l’Équitation | 110 |  | 110 |
 | École nationale des sports de montagne (comprenant l’École nationale du ski et de l’alpinisme : ENSA et le Centre national de ski nordique de fond de Prémanon) | 5 357 |  | 5 357 |
-| + centres de ressource, d’expertise, de performances et du sport (ex centres régionaux d’éducation populaire et du sport). | 7 233 |  | 7 233 |
+| centres de ressource, d’expertise, de performances et du sport (ex centres régionaux d’éducation populaire et du sport). | 7 233 |  | 7 233 |
 | Secteur privé |  |  |  |
 | Total | 12 877 |  | 12 877 |
 | TRANSITION ECOLOGIQUE ET SOLIDAIRE |  |  |  |
@@ -7468,9 +7468,9 @@ Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudian
 | Formations d'ingénieurs (y compris les formations universitaires et les classes préparatoires intégrées) | 95 928 | 49 590 | 145 518 |
 | ENS | 7 198 |  | 7 198 |
 | Secteur privé |  | 164 712 | 164 712 |
-| + établissements "libres" |  | 34 360 | 34 360 |
-| + écoles d'ingénieurs |  | 27 027 | 27 027 |
-| + écoles de gestion, de communication et autres écoles techniques |  | 53 735 | 53 735 |
+| établissements "libres" |  | 34 360 | 34 360 |
+| écoles d'ingénieurs |  | 27 027 | 27 027 |
+| écoles de gestion, de communication et autres écoles techniques |  | 53 735 | 53 735 |
 | Total | 1 775 569 | 164 712 | 1 940 281 |
 | TOTAL GENERAL | 2 137 492 | 255 388 | 2 392 880 |
 <!-- /tableau -->

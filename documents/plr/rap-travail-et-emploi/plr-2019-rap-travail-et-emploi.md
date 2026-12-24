@@ -228,13 +228,13 @@ CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 | Initiative 11 : Former et accompagner vers l’emploi 1 million de chômeurs faiblement qualifiés | 586 | 674 |
 | + | 579 | 681 |
 | Plan d'investissement dans les compétences - P102 | 586 | 674 |
-| + (Édifier une société de compétences) | 579 | 681 |
+| (Édifier une société de compétences) | 579 | 681 |
 | Initiative 12 : Former et accompagner vers l’emploi 1 million de jeunes décrocheurs | 860 | 2 300 |
 | + | 400 | 1 642 |
 | Plan d'investissement dans les compétences - P103 | 849 | 2 283 |
-| + (Édifier une société de compétences) | 388 | 1 635 |
+| (Édifier une société de compétences) | 388 | 1 635 |
 | Plan d'investissement dans les compétences - P155 | 12 | 17 |
-| + (Édifier une société de compétences) | 12 | 7 |
+| (Édifier une société de compétences) | 12 | 7 |
 | Total | 1 447 | 2 974 |
 | + | 979 | 2 323 |
 <!-- /tableau -->

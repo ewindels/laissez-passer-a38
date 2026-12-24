@@ -692,11 +692,11 @@ INDICATEUR 4.1 : Répartition des équipements sportifs sur le territoire : nomb
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | nombre |  | 24 |  | 22 | 15 |
-| + nombre |  | 26 |  | 24 | 30 |
-| + nombre |  | 28 |  | 26 | 24 |
-| + nombre |  | 25 |  | 23 | 19 |
+| nombre |  | 26 |  | 24 | 30 |
+| nombre |  | 28 |  | 26 | 24 |
+| nombre |  | 25 |  | 23 | 19 |
 | nombre |  | 42 |  | 40 | 39 |
-| + nombre |  | 47 |  | 44 | 36 |
+| nombre |  | 47 |  | 44 | 36 |
 <!-- /tableau -->
 
 2008 Cible PAP 2006

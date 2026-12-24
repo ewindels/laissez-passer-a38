@@ -3408,11 +3408,11 @@ Actions mutualisées financées dans le cadre de de l’AAP « Accélération de
 | Nom de l’action | Chef de file | Montant financier accordé (M€) |
 | --- | --- | --- |
 | « Mike » | Ouest Valorisation | 3,55 |
-| + « X plorer » | AxLR | 3,42 |
-| + « Booster BD » | Toulo use | 4,00 |
-| + « Communication » | Transf Tech ert | 0,30 |
+| « X plorer » | AxLR | 3,42 |
+| « Booster BD » | Toulo use | 4,00 |
+| « Communication » | Transf Tech ert | 0,30 |
 | « Efficience opérationnelle » | Sud-Est | 3,81 |
-| + « -Action Quart Nord Est » | Sayens | 2,40 |
+| « -Action Quart Nord Est » | Sayens | 2,40 |
 | TOTAL |  | 17,48 |
 <!-- /tableau -->
 

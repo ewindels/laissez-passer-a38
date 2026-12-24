@@ -2267,8 +2267,8 @@ Tableau n° 27 : suivi des enveloppes de France 2030 (en M€)
 |  |  |  |  |  | CDC | 75 |  |  | 75 |  |  |  |  |
 | › 3 |  | Aides à l'innovation « bottom-up » |  |  | Divers |  | 1 900 |  | 1 900 | 3 000 |  |  |  |
 | + |  |  |  |  | BPI |  | 1 100 |  | 1 100 |  |  |  |  |
-| + | Total |  |  |  |  | 4 060 | 6 000 |  | 9 959 |  | 9 959 |  | 245% |
-| + | Total |  |  |  |  | 16 560 | 33 998 |  | 50 367 |  | 50 367 |  | 304% |
+| › | Total |  |  |  |  | 4 060 | 6 000 |  | 9 959 |  | 9 959 |  | 245% |
+| › | Total |  |  |  |  | 16 560 | 33 998 |  | 50 367 |  | 50 367 |  | 304% |
 |  | Dotations non consommables |  |  |  |  | 3 000 |  |  |  |  |  |  |  |
 |  | Fonds pour l’innovation et l’industrie |  |  |  |  | 479 |  |  |  |  |  |  |  |
 <!-- /tableau -->
@@ -2340,18 +2340,18 @@ Annexe n° 9. enveloppes prévisionnelles et exécution par objectifs et par lev
 |  | 3 | Décarboner notre industrie et la production d'intrants | 5 530 | 2 |
 |  | 4 | Produire en France, à l’horizon 2030, le premier avion bas-carbone | 1 200 | 300 |
 | Objectifs | 5 | Produire en France, à l’horizon 2030, près de 2 millions de véhicules électriques et hybrides | 3 470 | 466 |
-| + | 6 | Innover pour une alimentation saine, durable et traçable | 2 697 | 108 |
-| + | 7 | Produire en France au moins 20 bio-médicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 5 660 | 828 |
-| + | 8 | Placer la France à nouveau en tête de la production des contenus culturels et créatifs | 878 | 34 |
+|  | 6 | Innover pour une alimentation saine, durable et traçable | 2 697 | 108 |
+|  | 7 | Produire en France au moins 20 bio-médicaments, notamment contre les cancers, les maladies chroniques et développer et produire des dispositifs médicaux innovants | 5 660 | 828 |
+|  | 8 | Placer la France à nouveau en tête de la production des contenus culturels et créatifs | 878 | 34 |
 |  | 9 | Prendre tout notre part à la nouvelle aventure spatiale | 1 550 | 71 |
 |  | 10 | Investir le champ des fonds marins | 350 | 17 |
 |  | 1 | Sécuriser l'accès aux matières premières | 2 785 | 213 |
 |  | 2 | Sécuriser l’accès aux composants stratégiques, notamment électronique, robotique et machines intelligentes | 6 250 | 533 |
 |  | 3 | Souveraineté numérique | 2 555 | 596 |
 | Leviers | 4 | Développer les talents en construisant les formations de demain | 3 040 | 567 |
-| + | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance | 10 250 | 3 099 |
-| + | 6 | Soutien à l'écosystème d'enseignement sup., de recherche et d'innovation | 5 700 | 1 996 |
-| + | 7 | France 2030 régionalisé | 500 | 347 |
+|  | 5 | Capital-Innovation de rupture, start-ups industrielles et accélération de la croissance | 10 250 | 3 099 |
+|  | 6 | Soutien à l'écosystème d'enseignement sup., de recherche et d'innovation | 5 700 | 1 996 |
+|  | 7 | France 2030 régionalisé | 500 | 347 |
 | Total |  |  | 57 000 | 9 601 |
 <!-- /tableau -->
 

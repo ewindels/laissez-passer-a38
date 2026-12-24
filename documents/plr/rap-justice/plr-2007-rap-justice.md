@@ -4100,11 +4100,11 @@ Commentaires techniques : La cible de cet indicateur est désormais atteinte. Il
 | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | jours | 23 | 17 | 12 | 15 | 17 |
-| + jours | 19 | 20 | 12 | 17 | 17 |
-| + jours | 17 | 16 | 12 | 14 | 13 |
-| + jours | 24 | 23 | 12 | 19 | 21 |
+| jours | 19 | 20 | 12 | 17 | 17 |
+| jours | 17 | 16 | 12 | 14 | 13 |
+| jours | 24 | 23 | 12 | 19 | 21 |
 | jours | 1 | 1 | 1 | 1 | 1 |
-| + jours | 1 | 1 | 1 | 1 | 1 |
+| jours | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 2007 Cible PAP 2007
@@ -7301,14 +7301,14 @@ Les éléments ci-dessous ne concernent que l’administration centrale. Les eff
 |  | Prévu › Nombre | Prévu › Coût moyen | Réalisé › Nombre | Réalisé › Coût moyen |
 | --- | --- | --- | --- | --- |
 | SORTIES | 129 |  | 167 |  |
-| + magistrats de l’ordre judiciaire | 32 | 77 268 | 35 | 78 867 |
-| + personnels d’encadrement | 53 | 56 818 | 76 | 71 989 |
+| magistrats de l’ordre judiciaire | 32 | 77 268 | 35 | 78 867 |
+| personnels d’encadrement | 53 | 56 818 | 76 | 71 989 |
 | B métiers du greffe, de l’insertion et de l’éducatif | 3 | 31 066 | 9 | 35 464 |
 | B administratifs et techniques | 17 | 44 756 | 8 | 40 672 |
 | C administratifs et techniques | 24 | 24 376 | 39 | 24 906 |
 | ENTREES | 148 |  | 221 |  |
-| + magistrats de l’ordre judiciaire | 32 | 71 682 | 54 | 72 018 |
-| + personnels d’encadrement | 58 | 58 587 | 78 | 58 707 |
+| magistrats de l’ordre judiciaire | 32 | 71 682 | 54 | 72 018 |
+| personnels d’encadrement | 58 | 58 587 | 78 | 58 707 |
 | B métiers du greffe, de l’insertion et de l’éducatif | 5 | 24 433 | 11 | 39 751 |
 | B administratifs et techniques | 19 | 31 521 | 16 | 28 592 |
 | C administratifs et techniques | 34 | 23 897 | 62 | 24 088 |

@@ -3092,16 +3092,16 @@ Tableau 1 ● Évolution des prestations de soins de ville y compris Covid
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 71 907 | 80 494 | 97 052 | 102 045 | 5,1% | 2,9% | 4,8% | 100,0% | 5,1 |
 | Honoraires médicaux et dentaires | 18 831 | 21 257 | 24 180 | 25 079 | 3,7% | 3,1% | 3,3% | 24,6% | 0,9 |
-| + dt Généralistes | 5 265 | 5 694 | 5 783 | 6 084 | 5,2% | 2,0% | 0,4% | 6,0% | 0,3 |
-| + dt Spécialistes | 10 164 | 11 683 | 13 645 | 14 388 | 5,4% | 3,5% | 4,0% | 14,1% | 0,8 |
-| + dt Sages-femmes | 229 | 319 | 427 | 492 | 15,2% | 8,7% | 7,6% | 0,5% | 0,1 |
+| dt Généralistes | 5 265 | 5 694 | 5 783 | 6 084 | 5,2% | 2,0% | 0,4% | 6,0% | 0,3 |
+| dt Spécialistes | 10 164 | 11 683 | 13 645 | 14 388 | 5,4% | 3,5% | 4,0% | 14,1% | 0,8 |
+| dt Sages-femmes | 229 | 319 | 427 | 492 | 15,2% | 8,7% | 7,6% | 0,5% | 0,1 |
 | dt Dentistes | 3 173 | 3 560 | 4 324 | 4 115 | -4,8% | 2,9% | 5,0% | 4,0% | -0,2 |
 | Honoraires paramédicaux | 9 575 | 11 267 | 13 247 | 14 055 | 6,1% | 4,2% | 4,1% | 13,8% | 0,8 |
-| + dt Infirmiers | 5 570 | 6 624 | 7 808 | 8 252 | 5,7% | 4,4% | 4,2% | 8,1% | 0,5 |
-| + dt Kinésithérapeutes | 3 327 | 3 798 | 4 393 | 4 666 | 6,2% | 3,4% | 3,7% | 4,6% | 0,3 |
-| + dt Orthophonistes | 608 | 717 | 803 | 854 | 6,4% | 4,2% | 2,9% | 0,8% | 0,1 |
+| dt Infirmiers | 5 570 | 6 624 | 7 808 | 8 252 | 5,7% | 4,4% | 4,2% | 8,1% | 0,5 |
+| dt Kinésithérapeutes | 3 327 | 3 798 | 4 393 | 4 666 | 6,2% | 3,4% | 3,7% | 4,6% | 0,3 |
+| dt Orthophonistes | 608 | 717 | 803 | 854 | 6,4% | 4,2% | 2,9% | 0,8% | 0,1 |
 | dt Orthoptistes | 70 | 129 | 225 | 248 | 10,5% | 16,5% | 15,0% | 0,2% | 0,0 |
-| + dt Psychologues | 0 | 0 | 18 | 35 | 92,6% |  | 1152,7% | 0,0% | 0,0 |
+| dt Psychologues | 0 | 0 | 18 | 35 | 92,6% |  | 1152,7% | 0,0% | 0,0 |
 | Laboratoires | 3 226 | 3 408 | 3 639 | 3 567 | -2,0% | 1,4% | 1,7% | 3,5% | -0,1 |
 | Transports de malades | 3 668 | 4 077 | 5 285 | 5 562 | 5,2% | 2,7% | 6,7% | 5,5% | 0,3 |
 | Produits de santé bruts | 26 560 | 28 615 | 35 341 | 37 258 | 5,4% | 1,9% | 5,4% | 36,5% | 2,0 |
@@ -4753,13 +4753,13 @@ Tableau 4 : l’ONDAM rectifié entre 2019 et 2023
 | --- | --- | --- | --- | --- | --- |
 | ONDAM initial | 200,4 | 205,6 | 225,4 | 236,9 | 244,1 |
 | Crise | 0,0 | 12,6 | 16,0 | 12,0 | 0,9 |
-| + dt Rectif. crise |  | 18,0 | 11,7 | 7,1 | -0,1 |
-| + dt Rectif taxe OC dt Rectif baisse |  | -1,0 |  |  |  |
-| + d’activité crise |  | -4,4 |  |  |  |
+| dt Rectif. crise |  | 18,0 | 11,7 | 7,1 | -0,1 |
+| dt Rectif taxe OC dt Rectif baisse |  | -1,0 |  |  |  |
+| d’activité crise |  | -4,4 |  |  |  |
 | Ségur de la santé | 0,0 | 1,4 | 9,3 | 12,7 | 13,4 |
-| + dt Rectif. Ségur |  | 1,4 | 0,0 | 0,1 | 0,0 |
+| dt Rectif. Ségur |  | 1,4 | 0,0 | 0,1 | 0,0 |
 | Inflation exceptionnelle | 0,0 |  |  | 2,3 | 6,9 |
-| + dt Rectif. Inflation |  |  |  | 2,3 | 2,3 |
+| dt Rectif. Inflation |  |  |  | 2,3 | 2,3 |
 | Rectification hors EE dt Rectif. mesures | 0,0 | -0,7 | 1,7 | 0,7 | 1,4 |
 | › Braun |  |  |  | 0,7 | 0,6 |
 | Total ONDAM rectifié | 200,4 | 218,9 | 238,8 | 247,0 | 247,6 |
@@ -6393,12 +6393,12 @@ Tableau 1 ● Droits ouverts et durées d’attribution en 2022
 | › AVPF | 0,04 | 0% |  |  |
 | Orientations professionnnelle, scolaire et en ESMS | 5,9 | 46% |  |  |
 | Orientations scolaire, en établissement et service enfants | 0,58 | 5% |  |  |
-| + autre accompagnement scolaire (1) | 0,39 | 3% |  |  |
-| + orientation professionnnelle, en établissement et service | 2,00 | 16% |  |  |
+| autre accompagnement scolaire (1) | 0,39 | 3% |  |  |
+| orientation professionnnelle, en établissement et service | 2,00 | 16% |  |  |
 | RQTH | 2,62 | 21% | 1 à 10ans / à vie | 55% |
-| + autre accompagnement professionnel (2) | 0,27 | 2% |  |  |
+| autre accompagnement professionnel (2) | 0,27 | 2% |  |  |
 | Accompagnement social | 4,2 | 33% |  |  |
-| + carte de mobilité inclusion - CMI - invalidité | 1,27 | 10% | 1 à 20ans / à vie | 69% |
+| carte de mobilité inclusion - CMI - invalidité | 1,27 | 10% | 1 à 20ans / à vie | 69% |
 | CMI priorité | 1,26 | 10% | 1 à 20ans / à vie | 53% |
 | CMI stationnement | 1,66 | 13% | 1 à 20ans / à vie | 63% |
 | Total | 12,7 | 100% |  |  |
@@ -10989,17 +10989,17 @@ Tableau 1 ● Prestations servies et population couverte par les régimes compl�
 | Régime | Prestations servies | Population couverte | Poids dans les prestations en 2023 | Résultat comptable en 2023 (en Md€) |
 | --- | --- | --- | --- | --- |
 | AGIRC-ARRCO | pensions de retraite | Salariés du secteur privé | 85,4% | 6,1 |
-| + | pensions de retraite | Professions libérales | 4,1% | 1,3 |
+|  | pensions de retraite | Professions libérales | 4,1% | 1,3 |
 | CNAVPL complémentaires | pensions d'invalidité et prestations décès | Professions libérales à l'exclusion des notaires | 0,4% | 0,07 |
-| + | pensions de retraite | Professionnels de santé conventionnés | 1,4% | 0,1 |
+|  | pensions de retraite | Professionnels de santé conventionnés | 1,4% | 0,1 |
 | Caisse nationale déléguée à la sécurité sociale des travailleurs indépendants - complémentaire | pensions de retraite | Travailleurs indépendants | 2,3% | 0,7 |
-| + | pensions d'invalidité et prestations décès |  | 0,3% | 0,1 |
+|  | pensions d'invalidité et prestations décès |  | 0,3% | 0,1 |
 | IRCANTEC | pensions de retraite | Agents contractuels de droit public | 3,7% | 1,3 |
 | Régime aditionnel de la fonction publique (RAFP) | pensions de retraite | Fonctionnaires | 0,4% | 0,0 |
 | CRPNPAC | pensions de retraite | Personnel navigant de l'aéronautique civile | 0,8% | 0,0 |
 | Exploitants agricoles | pensions de retraite | Exploitants agricoles | 1,0% | 0,02 |
 | CNBF | pensions de retraite | Avocats | 0,3% | 0,2 |
-| + | pensions d'invalidité et prestations décès |  | 0,02% | 0,0 |
+|  | pensions d'invalidité et prestations décès |  | 0,02% | 0,0 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6A

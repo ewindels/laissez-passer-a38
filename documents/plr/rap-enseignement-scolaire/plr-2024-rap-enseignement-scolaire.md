@@ -3077,9 +3077,9 @@ Le renforcement de l’accompagnement vers une orientation choisie et la mise en
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | 24,9 | 30.7 | 32 | 31,6 | amélioration | 33 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 14,8 | 18.3 | Sans objet | 19 | donnée non renseignée | Sans objet |
-| + b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 35,7 | 43.6 | 44 | 46,9 | cible atteinte | 45 |
+| b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 35,7 | 43.6 | 44 | 46,9 | cible atteinte | 45 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 27,9 | 34 | Sans objet | 35,9 | donnée non renseignée | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 52,8 | 59.6 | 61 | 62,1 | cible atteinte | 62 |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 52,8 | 59.6 | 61 | 62,1 | cible atteinte | 62 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 46,6 | 55.2 | Sans objet | 56,7 | donnée non renseignée | Sans objet |
 <!-- /tableau -->
 
@@ -7849,9 +7849,9 @@ Alors que dans l’enseignement public, la proportion d’élèves de familles a
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | 24,9 | 30,7 | 32 | 31,6 | amélioration | 34 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 14,8 | 18,3 | Sans objet | 19 | donnée non retenue | Sans objet |
-| + b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 35,7 | 43,6 | 44 | 46,9 | cible atteinte | 45 |
+| b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 35,7 | 43,6 | 44 | 46,9 | cible atteinte | 45 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 27,9 | 34 | Sans objet | 35,9 | donnée non retenue | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 52,8 | 59,6 | 61 | 62,1 | cible atteinte | 62 |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 52,8 | 59,6 | 61 | 62,1 | cible atteinte | 62 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 46,6 | 55,2 | Sans objet | 56,7 | donnée non retenue | Sans objet |
 <!-- /tableau -->
 
@@ -12040,11 +12040,11 @@ a/ Aides sociales relevant du titre 2 : 30 507 150 et CP
 | Type de prestation | Nature de l’aide | Nombre de bénéficiaires* | Montant en € |
 | --- | --- | --- | --- |
 | Prestations interministérielles | enfants handicapés | 9 090 | 17 384 083 |
-| + | séjours enfants | 4 019 | 174 089 |
-| + | aides au logement | 927 | 624 280 |
-| Prestations ministérielles – actions sociales d’initiative académique | environnement professionnel privé et | 2 450 | 841 243 |
-| + (ASIA) | aide à l’enfance et aux études | 7 698 | 2 915 755 |
-| + | vacances, culture et loisirs | 6 996 | 552 839 |
+|  | séjours enfants | 4 019 | 174 089 |
+|  | aides au logement | 927 | 624 280 |
+| Prestations ministérielles – actions sociales d’initiative académique (ASIA) | environnement professionnel privé et aide à l’enfance et aux études | 2 450 | 841 243 |
+| + |  | 7 698 | 2 915 755 |
+|  | vacances, culture et loisirs | 6 996 | 552 839 |
 | Secours |  | 8 035 | 8 014 861 |
 | Total |  | 39 215 | 30 507 150 |
 

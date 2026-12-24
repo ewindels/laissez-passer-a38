@@ -528,7 +528,7 @@ Le volume des ETP consacrés à cette activité en cour d’appel représente 3,
 | --- | --- | --- | --- | --- | --- | --- |
 | Actions 01 – Traitement et jugement des contentieux | 184 219 | 184 092 | 196 885 | 196 885 | 213 893 |  |
 | + |  |  |  |  |  | 214 482 121 |
-| + civils | 760 | 517 | 566 | 566 | 746 |  |
+| civils | 760 | 517 | 566 | 566 | 746 |  |
 | Action 02 – Conduite de la politique pénale et jugement des affaires pénales | 61 145 204 | 60 754 421 | 64 362 558 | 64 362 558 | 68 922 936 | 70 618 613 |
 | Total | 245 364 | 244 846 | 261 248 | 261 248 | 282 816 | 285 100 |
 | + | 964 | 938 | 124 | 124 | 682 | 734 |
@@ -752,9 +752,9 @@ Parmi ces différentes actions, il convient de distinguer celles qui concourent 
 | Action 03 - Enseignement au collège | 9 318 550 | 9 318 550 | 9 081 383 | 9 081 383 | 9 672 374 | 9 672 374 |
 | Action 04 - Enseignement général technologique en lycée | 6 293 485 | 6 293 485 | 5 476 161 | 5 476 161 | 5 832 534 | 5 832 534 |
 | Action 05 - Enseignement professionnel sous statut scolaire | 2 606 984 | 2 606 984 | 3 313 902 | 3 313 902 | 3 529 561 | 3 529 561 |
-| Action 07 - Dispositifs spécifiques de |  |  | 189 108 | 189 108 | 201 415 | 201 415 |
+| Action 07 - Dispositifs spécifiques de scolarisation |  |  | 189 108 | 189 108 | 201 415 | 201 415 |
 | + | 191 287 901 | 191 287 901 |  |  |  |  |
-| + scolarisation |  |  | 825 | 825 | 488 | 488 |
+| + |  |  | 825 | 825 | 488 | 488 |
 | Action 08 - Actions sociales en faveur des élèves | 82 556 206 | 82 576 127 | 86 567 911 | 86 567 911 | 81 239 322 | 81 239 322 |
 | Total | 298 323 | 298 343 | 300 602 | 300 602 | 309 202 | 309 202 |
 | + | 362 | 283 | 561 | 561 | 736 | 736 |
@@ -771,9 +771,9 @@ Dépenses relatives aux mineurs vulnérables :
 | Action 03 - Enseignement au collège | 4 659 275 | 4 659 275 | 4 540 692 | 4 540 692 | 4 836 187 | 4 836 187 |
 | Action 04 - Enseignement général technologique en lycée | 3 146 743 | 3 146 743 | 2 738 080 | 2 738 080 | 2 916 267 | 2 916 267 |
 | Action 05 - Enseignement professionnel sous statut scolaire | 1 303 492 | 1 303 492 | 1 656 951 | 1 656 951 | 1 764 780 | 1 764 780 |
-| Action 07 - Dispositifs spécifiques de |  |  | 189 108 | 189 108 | 201 415 | 201 415 |
+| Action 07 - Dispositifs spécifiques de scolarisation |  |  | 189 108 | 189 108 | 201 415 | 201 415 |
 | + | 191 287 901 | 191 287 901 |  |  |  |  |
-| + scolarisation |  |  | 825 | 825 | 488 | 488 |
+| + |  |  | 825 | 825 | 488 | 488 |
 | Total | 203 527 | 203 527 | 201 571 | 201 571 | 214 689 | 214 689 |
 | + | 528 | 528 | 737 | 737 | 451 | 451 |
 <!-- /tableau -->
@@ -1388,7 +1388,7 @@ Dépenses relatives à la politique de l'enfance :
 | Action 2 - Coopération bilatérale | 2 544 636 | 2 509 808 | 3 875 598 | 3 875 598 | 1 484 958 | 1 484 958 |
 | Action 5 - Coopération |  | 137 982 | 106 526 | 124 122 |  |  |
 | + | 54 933 506 |  |  | 122 694 | 77 000 000 | 98 791 951 |
-| + multilatérale |  | 791 | 000 |  |  |  |
+| multilatérale |  | 791 | 000 |  |  |  |
 | Total |  | 140 492 |  | 127 998 |  | 100 276 |
 | + | 57 478 142 |  | 599 110 401 598 | 292 | 78 484 958 |  |
 | + |  |  |  |  |  | 909 |

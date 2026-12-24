@@ -737,17 +737,17 @@ Tableau 3  Effectifs de retraités de droit direct d’un régime de base, selo
 | --- | --- | --- | --- | --- | --- | --- |
 | Tous retraités de droit direct | 9 130 | 100 | 8 070 | 100 | 17 200 | 100 |
 | Retraités de droit direct d’un régime de base, dont : | 9 080 | 99,4 | 7 980 | 98,9 | 17 050 | 99,2 |
-| + régime général à titre principal1,2 | 6 600 | 72,3 | 5 460 | 67,8 | 12 060 | 70,2 |
-| + autre régime de salarié à titre principal1 | 2 000 | 21,9 | 1 980 | 24,5 | 3 970 | 23,1 |
+| régime général à titre principal1,2 | 6 600 | 72,3 | 5 460 | 67,8 | 12 060 | 70,2 |
+| autre régime de salarié à titre principal1 | 2 000 | 21,9 | 1 980 | 24,5 | 3 970 | 23,1 |
 | FPE civils | 890 | 9,8 | 660 | 8,2 | 1 560 | 9,0 |
 | FPE militaires | 30 | 0,3 | 320 | 3,9 | 350 | 2,0 |
 | MSA salariés | 200 | 2,2 | 290 | 3,6 | 490 | 2,8 |
 | CNRACL | 770 | 8,4 | 330 | 4,1 | 1100 | 6,4 |
 | Régimes spéciaux3 | 110 | 1,2 | 380 | 4,7 | 480 | 2,8 |
-| + autre régime de non-salariés à titre principal1 | 410 | 4,5 | 420 | 5,3 | 840 | 4,9 |
+| autre régime de non-salariés à titre principal1 | 410 | 4,5 | 420 | 5,3 | 840 | 4,9 |
 | MSA non-salariés | 340 | 3,7 | 300 | 3,8 | 650 | 3,8 |
 | Professions libérales | 70 | 0,8 | 120 | 1,5 | 190 | 1,1 |
-| + aucun régime principal4 | 70 | 0,7 | 110 | 1,3 | 180 | 1,0 |
+| aucun régime principal4 | 70 | 0,7 | 110 | 1,3 | 180 | 1,0 |
 | Monopensionnés d’un régime de base | 6 940 | 76,0 | 5 750 | 71,3 | 12 690 | 73,8 |
 | Polypensionnés d’au moins deux régimes de base | 2 140 | 23,4 | 2 220 | 27,5 | 4 360 | 25,3 |
 | Autres retraités de droit direct5 | 50 | 0,6 | 90 | 1,1 | 140 | 0,8 |
@@ -2138,17 +2138,17 @@ En euros
 | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble des retraités de droit direct | 1 310 | 2 090 | 1 670 | 1 680 | 2 280 | 2 000 |
 | Retraités de droit direct d’un régime de base dont : | 1 310 | 2 100 | 1 670 | 1 680 | 2 280 | 2 000 |
-| + régime général à titre principal1,2 | 1 140 | 2 030 | 1 530 | 1 560 | 2 240 | 1 920 |
-| + autre régime de salarié à titre principal2 | 1 950 | 2 370 | 2 160 | 2 160 | 2 550 | 2 370 |
+| régime général à titre principal1,2 | 1 140 | 2 030 | 1 530 | 1 560 | 2 240 | 1 920 |
+| autre régime de salarié à titre principal2 | 1 950 | 2 370 | 2 160 | 2 160 | 2 550 | 2 370 |
 | FPE civils | 2 260 | 2 680 | 2 440 | 2 450 | 2 810 | 2 610 |
 | FPE militaires | 1 510 | 2 220 | 2 160 | 2 240 | 2 790 | 2 770 |
 | CNRACL | 1 680 | 1 940 | 1 760 | 1 850 | 1 980 | 1 900 |
 | MSA salariés | 1 360 | 1 840 | 1 650 | 1 780 | 2 090 | 1 980 |
 | Régimes spéciaux3 | 2 220 | 2 680 | 2 580 | 2 630 | 2 840 | 2 800 |
-| + autre régime de non-salarié à titre principal2 | 990 | 1 640 | 1 320 | 1 070 | 1 560 | 1 330 |
+| autre régime de non-salarié à titre principal2 | 990 | 1 640 | 1 320 | 1 070 | 1 560 | 1 330 |
 | MSA non-salariés | 770 | 1 060 | 910 | 860 | 1 100 | 980 |
 | Professions libérales | 2 060 | 3 140 | 2 740 | 2 430 | 3 560 | 3 120 |
-| + aucun régime principal4 | 1 540 | 2 410 | 2 070 | 1 770 | 2 590 | 2 300 |
+| aucun régime principal4 | 1 540 | 2 410 | 2 070 | 1 770 | 2 590 | 2 300 |
 | Monopensionnés d’un régime de base | 1 240 | 2 060 | 1 610 | 1 660 | 2 280 | 1 990 |
 | Polypensionnés de régimes de base | 1 520 | 2 190 | 1 860 | 1 720 | 2 270 | 2 020 |
 <!-- /tableau -->
@@ -5031,9 +5031,9 @@ En %
 | › Salariés du secteur privé + Professions libérales | 2,7 | 3,6 | 3,1 |
 | › Autres situations de polyaffiliation | 3,2 | 5,3 | 4,2 |
 | › Ensemble, dont : | 48,5 | 58,5 | 53,3 |
-| + polyaffiliés à au moins deux régimes alignés | 25,7 | 38,4 | 31,8 |
+| › polyaffiliés à au moins deux régimes alignés | 25,7 | 38,4 | 31,8 |
 | › dont polyaffiliés uniquement à des régimes alignés | 18,7 | 27,5 | 23,0 |
-| + polyaffiliés à un ou aucun régime aligné (non concernés par la Lura) | 22,8 | 20,1 | 21,5 |
+| › polyaffiliés à un ou aucun régime aligné (non concernés par la Lura) | 22,8 | 20,1 | 21,5 |
 | › Affiliés au régime général au cours de leur carrière | 98,5 | 96,2 | 97,4 |
 | Total | 100 | 100 | 100 |
 <!-- /tableau -->
@@ -8221,15 +8221,15 @@ Tableau 1   Âge de départ à la retraite : souhaits et situation réelle des
 | --- | --- | --- | --- | --- | --- |
 | Retraités partis (en %) : |  |  |  |  |  |
 | › dès que possible | 77 | 73 | 74 | 72 | 73 |
-| + plus tard | 23 | 27 | 26 | 28 | 27 |
+| › plus tard | 23 | 27 | 26 | 28 | 27 |
 | Retraités partis (en %) : |  |  |  |  |  |
 | › à l’âge souhaité | 65 | 60 | 65 | 61 | 65 |
-| + plus tôt | 22 | 19 | 17 | 18 | 17 |
-| + plus tard | 13 | 21 | 18 | 21 | 18 |
+| › plus tôt | 22 | 19 | 17 | 18 | 17 |
+| › plus tard | 13 | 21 | 18 | 21 | 18 |
 | Retraités ayant cessé de travailler1 (en %) : |  |  |  |  |  |
 | › par décision | nd | nd | 71 | 70 | 72 |
-| + par contrainte | nd | nd | 22 | 25 | 21 |
-| + les deux, ou ne sait pas | nd | nd | 7 | 5 | 7 |
+| › par contrainte | nd | nd | 22 | 25 | 21 |
+| › les deux, ou ne sait pas | nd | nd | 7 | 5 | 7 |
 <!-- /tableau -->
 
 nd : non disponible. 1. Entre les enquêtes 2017 et 2021, la formulation de la question a été modifiée. En 2017, pour répondre à la question « D’une manière générale, diriez-vous de votre fin d’activité qu’il s’agit plutôt d’une décision de votre part ou plutôt d’une contrainte ? », la personne devait choisir parmi les modalités « Vous avez décidé de cesser de travailler » ou « Vous avez été contraint de cesser de travailler ». En 2021, pour répondre à la question « Quand vous avez arrêté de travailler, était-ce plutôt une décision de votre part ou plutôt une contrainte ? », elles devaient choisir parmi les modalités « Plutôt une décision » ou « Plutôt une contrainte ». Les personnes considérant que cela relevait autant d’une décision que d’une contrainte étaient classées en « Ne sait pas ». Champ > Nouveaux retraités du régime général, des régimes de la fonction publique (et de la CPRPF pour l’enquête 2021) résidant en France. Sources > DREES, CNAV, SRE, CDC, CPRPF, Agirc-Arrco, COR, DSS, enquêtes Motivations de départ à la retraite 2010, 2014, 2017 et 2021.
@@ -9249,11 +9249,11 @@ En %
 | --- | --- | --- | --- | --- | --- | --- |
 | Temps complet | 19,2 | 70,0 | 35,6 | 91,4 | 28,6 | 80,5 |
 | Temps partiel, dont : | 80,8 | 30,0 | 64,4 | 8,6 | 71,4 | 19,5 |
-| + plus de 80 % | 1,6 | 3,4 | 2,3 | 0,7 | 2,0 | 2,1 |
+| plus de 80 % | 1,6 | 3,4 | 2,3 | 0,7 | 2,0 | 2,1 |
 | 80 % | 5,1 | 5,9 | 3,8 | 1,7 | 4,3 | 3,9 |
-| + entre 50 % et moins de 80 % | 10,5 | 7,9 | 11,2 | 2,5 | 10,9 | 5,2 |
+| entre 50 % et moins de 80 % | 10,5 | 7,9 | 11,2 | 2,5 | 10,9 | 5,2 |
 | 50 % | 13,1 | 5,4 | 14,2 | 1,9 | 13,7 | 3,7 |
-| + moins d’un mi-temps | 50,5 | 7,4 | 32,8 | 1,8 | 40,4 | 4,6 |
+| moins d’un mi-temps | 50,5 | 7,4 | 32,8 | 1,8 | 40,4 | 4,6 |
 | Total | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
 <!-- /tableau -->
 
@@ -10417,16 +10417,16 @@ Tableau 4  Carrière des retraités de droit direct allocataires du minimum vie
 | --- | --- | --- | --- | --- | --- | --- |
 | Part des retraités (en %) : |  |  |  |  |  |  |
 | › partis pour inaptitude ou invalidité1 | 60 | 59 | 59 | 16 | 11 | 14 |
-| + partis à l’âge d’annulation de la décote ou après1 | 30 | 34 | 32 | 29 | 17 | 24 |
-| + ayant une pension au minimum contributif | 81 | 75 | 78 | 45 | 23 | 35 |
-| + monopensionnés | 83 | 70 | 77 | 71 | 58 | 65 |
+| › partis à l’âge d’annulation de la décote ou après1 | 30 | 34 | 32 | 29 | 17 | 24 |
+| › ayant une pension au minimum contributif | 81 | 75 | 78 | 45 | 23 | 35 |
+| › monopensionnés | 83 | 70 | 77 | 71 | 58 | 65 |
 | › ayant effectué une carrière complète2 | 10 | 10 | 10 | 54 | 80 | 66 |
-| + ayant validé moins de 80 trimestres (20 années) | 41 | 38 | 40 | 16 | 4 | 10 |
-| + ayant validé plus de 160 trimestres (40 années) | 11 | 10 | 11 | 54 | 79 | 65 |
-| + ayant comme régime principal le régime général | 90 | 84 | 87 | 71 | 62 | 67 |
+| › ayant validé moins de 80 trimestres (20 années) | 41 | 38 | 40 | 16 | 4 | 10 |
+| › ayant validé plus de 160 trimestres (40 années) | 11 | 10 | 11 | 54 | 79 | 65 |
+| › ayant comme régime principal le régime général | 90 | 84 | 87 | 71 | 62 | 67 |
 | › ayant comme régime principal la fonction publique ou un régime spécial3 | < 1 | < 1 | < 1 | 20 | 22 | 21 |
-| + ayant comme régime principal le régime des salariés agricoles | 2 | 6 | 4 | 2 | 3 | 2 |
-| + ayant comme régime principal un régime de non-salariés4 | 5 | 4 | 4 | 5 | 6 | 6 |
+| › ayant comme régime principal le régime des salariés agricoles | 2 | 6 | 4 | 2 | 3 | 2 |
+| › ayant comme régime principal un régime de non-salariés4 | 5 | 4 | 4 | 5 | 6 | 6 |
 | › Durée d’assurance moyenne tous régimes (en trimestres) | 95 | 96 | 96 | 142 | 162 | 151 |
 | › Montant brut mensuel de l’avantage principal de droit direct (y compris éventuelle majoration pour trois enfants ou plus) fin 2020 (en euros) | 410 | 510 | 450 | 1 210 | 2 010 | 1 580 |
 | › Montant brut mensuel de la pension totale hors minimum vieillesse fin 2020 (en euros) | 500 | 520 | 510 | 1 480 | 2 050 | 1 740 |
@@ -12176,12 +12176,12 @@ Tableau 1  Montant annuel moyen épargné sur un PER d’entreprise collectif o
 |  | Part de salariés couverts par un PER collectif ou par un Perco en 2022 (en %) | Part de salariés épargnant sur un PER collectif ou sur un Perco en 2022 (en %) | Montant moyen par salarié épargnant en 2022 (en euros) |
 | --- | --- | --- | --- |
 | Industrie, dont : | 46 | 15 | 2 120 |
-| + fabrication d’autres produits industriels | 34 | 11 | 2 130 |
+| fabrication d’autres produits industriels | 34 | 11 | 2 130 |
 | Construction | 32 | 7 | 1 210 |
 | Services, dont : | 27 | 7 | 1 900 |
-| + commerce, réparation d’automobiles et de motocycles | 33 | 9 | 1 490 |
-| + activités financières et d’assurance | 69 | 23 | 2 710 |
-| + activités spécialisées, scientifiques et techniques et activités de services administratifs et de soutien | 24 | 8 | 2 220 |
+| commerce, réparation d’automobiles et de motocycles | 33 | 9 | 1 490 |
+| activités financières et d’assurance | 69 | 23 | 2 710 |
+| activités spécialisées, scientifiques et techniques et activités de services administratifs et de soutien | 24 | 8 | 2 220 |
 | Ensemble des entreprises (10 salariés ou plus) | 31 | 9 | 1 930 |
 <!-- /tableau -->
 
@@ -12305,10 +12305,10 @@ Les écarts entre l’enquête Retraite supplémentaire de la DREES et l’enqu�
 | Contrats à prestations définies Contrats à cotisations définies DREES - Enquête DREES - Enquête Dares - Dares - Retraite Retraite Enquête Pipa Enquête Pipa supplémentaire supplémentaire | Contrats à prestations définies Contrats à cotisations définies DREES - Enquête DREES - Enquête Dares - Dares - Retraite Retraite Enquête Pipa Enquête Pipa supplémentaire supplémentaire | Contrats à prestations définies Contrats à cotisations définies DREES - Enquête DREES - Enquête Dares - Dares - Retraite Retraite Enquête Pipa Enquête Pipa supplémentaire supplémentaire | Contrats à prestations définies Contrats à cotisations définies DREES - Enquête DREES - Enquête Dares - Dares - Retraite Retraite Enquête Pipa Enquête Pipa supplémentaire supplémentaire |
 | --- | --- | --- | --- |
 | nd | 530 | nd | 2 990 |
-| + nd | 170 | 6 160 | nd |
-| + nd | nd | 2 370 | 1 440 |
+| nd nd | 170 nd | 6 160 | nd |
+| + |  | 2 370 | 1 440 |
 | 1 830 | 420 | 3 490 | 2 200 |
-| + nd | nd | 1 470 | 1 530 |
+| nd | nd | 1 470 | 1 530 |
 <!-- /tableau -->
 
 Nombre de salariés dans les entreprises proposant un contrat (en milliers)

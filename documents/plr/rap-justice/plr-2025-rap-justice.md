@@ -8786,22 +8786,22 @@ La décomposition des ouvertures et des annulations, fonds de concours inclus, e
 | AE | AE | Action 01 | Action 02 | Action 03 | Action 04 | Action 05 | Action 06 | Total des actions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | rattachement d’un fonds de concours |  |  | 18 889 |  |  |  | 18 889 |
-| + | report de fonds de concours |  |  | 5 470 |  |  |  | 5 470 |
+|  | report de fonds de concours |  |  | 5 470 |  |  |  | 5 470 |
 | Ouvertures |  |  |  |  |  |  |  |  |
 | › | transfert d’un autre programme |  |  | 949 564 |  |  |  | 949 564 |
-| + | total des ouvertures | 0 | 0 | 973 923 | 0 | 0 | 0 | 973 923 |
-| + Annulations | décret d’annulation du 25 avril 2025 | 11 584 473 | 796 778 | 2 987 987 | 834 073 |  |  | 16 203 311 |
-| + | transfert à un autre programme |  | 1 981 075 | 18 700 |  |  |  | 1 999 775 |
+| › | total des ouvertures | 0 | 0 | 973 923 | 0 | 0 | 0 | 973 923 |
+| › Annulations | décret d’annulation du 25 avril 2025 | 11 584 473 | 796 778 | 2 987 987 | 834 073 |  |  | 16 203 311 |
+| › | transfert à un autre programme |  | 1 981 075 | 18 700 |  |  |  | 1 999 775 |
 | › | total des annulations | 11 584 473 | 2 777 853 | 3 980 610 | 834 073 | 0 | 0 | 19 177 009 |
 | Solde |  | -3 083 920 | -2 864 843 | -2 627 909 | -832 302 | 0 | 0 | -18 203 086 |
 | CP |  | Action 01 | Action 02 | Action 03 | Action 04 | Action 05 | Action 06 | Total des actions |
 | › | rattachement d’un fonds de concours |  |  | 18 889 |  |  |  | 18 889 |
-| + | report de fonds de concours |  |  | 5 470 |  |  |  | 5 470 |
+| › | report de fonds de concours |  |  | 5 470 |  |  |  | 5 470 |
 | Ouvertures |  |  |  |  |  |  |  |  |
 | › | transfert d’un autre programme |  |  | 949 564 |  |  |  | 949 564 |
-| + | total des ouvertures | 0 | 0 | 973 923 | 0 | 0 | 0 | 973 923 |
-| + Annulations | décret d’annulation du 25 avril 2025 | 11 584 473 | 796 778 | 2 987 987 | 834 073 |  |  | 16 203 311 |
-| + | transfert à un autre programme |  | 1 981 075 | 18 700 |  |  |  | 1 999 775 |
+| › | total des ouvertures | 0 | 0 | 973 923 | 0 | 0 | 0 | 973 923 |
+| › Annulations | décret d’annulation du 25 avril 2025 | 11 584 473 | 796 778 | 2 987 987 | 834 073 |  |  | 16 203 311 |
+| › | transfert à un autre programme |  | 1 981 075 | 18 700 |  |  |  | 1 999 775 |
 | › | total des annulations | 11 584 473 | 2 777 853 | 3 980 610 | 834 073 | 0 | 0 | 19 177 009 |
 | Solde |  | -11 584 473 | -2 777 853 | -3 006 687 | -834 073 | 0 | 0 | -18 203 086 |
 <!-- /tableau -->
@@ -12564,9 +12564,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| AGRASC - Agence de gestion et de | 0 | 67 | 0 | 0 | 0 | 0 |
-| + recouvrement des avoirs saisis et | 0 | 69 | 0 | 0 | 0 | 0 |
-| + confisqués | 0 | 67 | 0 | 0 | 0 | 0 |
+| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | 0 | 67 | 0 | 0 | 0 | 0 |
+| + | 0 | 69 | 0 | 0 | 0 | 0 |
+| + | 0 | 67 | 0 | 0 | 0 | 0 |
 | APIJ - Agence publique pour l'immobilier de la Justice | 0 | 161 | 5 | 0 | 5 | 0 |
 | + | 0 | 164 | 5 | 0 | 5 | 0 |
 | + | 0 | 160 | 5 | 0 | 5 | 0 |

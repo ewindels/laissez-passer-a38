@@ -2090,33 +2090,33 @@ Indicateur de suivi 2-2-1 : suivi des audiences broadcast (radio / TV) par zone 
 | France 24 | semaines | 87,1 | 98,5 | 97,8 | 101,7 |  |  |  |  |  |
 | Afrique francophone / | millions / |  |  |  |  | 34,1 | Stable | ND | ND | ND |
 | Océan Indien | semaines | 26,2 | 27,8 | 28,1 | 27,6 |  |  |  |  |  |
-| Afrique non francophone | millions / |  |  |  |  | 12,7 | Stable | ND | ND | ND |
-| + | semaines | 8,9 | 11,3 | 11,4 | 12,4 |  |  |  |  |  |
-| Afrique du Nord et Moyen-Orient | millions / |  |  |  |  | 22,4 | Stable | ND | ND | ND |
-| + | semaines | 23,9 | 26,6 | 23,4 | 21 |  |  |  |  |  |
-| + | millions / |  |  |  |  | 8,5 | Stable | ND | ND | ND |
+| Afrique non francophone | millions / semaines |  |  |  |  | 12,7 | Stable | ND | ND | ND |
+| + |  | 8,9 | 11,3 | 11,4 | 12,4 |  |  |  |  |  |
+| Afrique du Nord et Moyen-Orient | millions / semaines |  |  |  |  | 22,4 | Stable | ND | ND | ND |
+| + |  | 23,9 | 26,6 | 23,4 | 21 |  |  |  |  |  |
+|  | millions / |  |  |  |  | 8,5 | Stable | ND | ND | ND |
 | Europe | semaines | 6,4 | 7,5 | 9,3 | 10 |  |  |  |  |  |
 | Autres zones |  |  |  |  |  |  | Stable | ND | ND | ND |
 | mesurées (Asie, Amérique latine, |  |  |  |  |  | 21,6 |  |  |  |  |
 | Canada principalement) | millions / semaines | 21,6 | 25,3 | 25,7 | 30,7 |  |  |  |  |  |
-| + | millions / |  |  |  |  | 60,8 | Stable | ND | ND | ND |
+|  | millions / |  |  |  |  | 60,8 | Stable | ND | ND | ND |
 | RFI | semaines | 46,5 | 58,1 | 61,4 | 59,5 |  |  |  |  |  |
-| + | millions / |  |  |  |  | 32,8 |  |  |  |  |
+|  | millions / |  |  |  |  | 32,8 |  |  |  |  |
 | Afrique |  |  |  |  |  |  |  | ND | ND | ND |
 | francophone | semaines | 28,2 | 29 ,8 | 33,6 | 32,8 |  | Stable |  |  |  |
-| Afrique non francophone | millions / |  |  |  |  | 6,5 | Stable | ND | ND | ND |
-| + | semaines | 11,2 | 11,0 | 11,0 | 5,8 |  |  |  |  |  |
-| + | millions / |  |  |  |  | 2,2 | Stable | ND | ND | ND |
+| Afrique non francophone | millions / semaines |  |  |  |  | 6,5 | Stable | ND | ND | ND |
+| + |  | 11,2 | 11,0 | 11,0 | 5,8 |  |  |  |  |  |
+|  | millions / |  |  |  |  | 2,2 | Stable | ND | ND | ND |
 | Europe | semaines | 1,5 | 1,3 | 1,5 | 2,4 |  |  |  |  |  |
-| + | millions / |  |  |  |  | 2,6 | Stable | ND | ND | ND |
+|  | millions / |  |  |  |  | 2,6 | Stable | ND | ND | ND |
 | Maghreb | semaines | 0,9 | 2,0 | 2,3 | 1,8 |  |  |  |  |  |
-| + | millions / |  |  |  |  | 0,1 | Stable | ND | ND | ND |
+|  | millions / |  |  |  |  | 0,1 | Stable | ND | ND | ND |
 | Asie | semaines | 1,4 | 1 | 0,1 | 0,1 |  |  |  |  |  |
 | Amérique latine / | millions / |  |  |  |  | 16,6 | Stable | ND | ND | ND |
 | Caraïbes | semaines | 3,4 | 13,0 | 13,0 | 16,6 |  |  |  |  |  |
-| + | millions / |  |  |  |  | 7,6 | Stable | ND | ND | ND |
+|  | millions / |  |  |  |  | 7,6 | Stable | ND | ND | ND |
 | MCD | semaines | 9,8 | 9,3 | 10,4 | 9,2 |  |  |  |  |  |
-| + | millions / |  |  |  |  | 4,4 | Stable | ND | ND | ND |
+|  | millions / |  |  |  |  | 4,4 | Stable | ND | ND | ND |
 | › Moyen-Orient | semaines | 7 | 5,4 | 6,3 | 5,9 |  |  |  |  |  |
 | › | millions / |  |  |  |  | 3,2* |  | ND | ND | ND |
 | › Maghreb-Afrique | semaines | 2,6 | 3,8 | 4,0 | 3,3* |  | Stable |  |  |  |
@@ -2222,10 +2222,10 @@ Indicateur de suivi 3-1-1 : Nombre d’ETP permanents et non permanents
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | France Médias |  |  |  |  |  |  | 1797 |  | Non déterminé | Non déterminé | Non déterminé |
 | Monde |  | 1766 | 1778 | 1757 | 1723 | 1758 | 1783 |  | Non déterminé |  |  |  |
-|  | dont |  |  |  |  |  |  | 1391 |  | Non déterminé | Non déterminé | Non déterminé |
-| + | permanents | 1346 | 1369 | 1373 | 1364 | 1375 | 1396 |  | Non déterminé |  |  |  |
-|  | dont non |  |  |  |  |  |  | 406 |  | Non déterminé | Non déterminé | Non déterminé |
-| + | permanents | 420 | 409 | 384 | 359 | 383 | 387 |  | Non déterminé |  |  |  |
+|  | dont permanents |  |  |  |  |  |  | 1391 |  | Non déterminé | Non déterminé | Non déterminé |
+| + |  | 1346 | 1369 | 1373 | 1364 | 1375 | 1396 |  | Non déterminé |  |  |  |
+|  | dont non permanents |  |  |  |  |  |  | 406 |  | Non déterminé | Non déterminé | Non déterminé |
+| + |  | 420 | 409 | 384 | 359 | 383 | 387 |  | Non déterminé |  |  |  |
 <!-- /tableau -->
 
 Précisions méthodologiques  :

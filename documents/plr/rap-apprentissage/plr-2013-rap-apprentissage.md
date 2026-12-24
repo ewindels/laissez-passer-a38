@@ -635,12 +635,12 @@ Les crédits prévus en LFI 2013, s’élevaient à 250M€ en autorisations d�
 | POITOU CHARENTES | 4 673 829 | 4 673 829 | 9 347 658 |
 | PACA | 9 191 666 | 9 191 666 | 18 383 332 |
 | RHONE ALPES | 11 372 763 | 11 372 763 | 22 745 526 |
-| + total métropole | 122 687 338 | 122 687 338 | 245 374 676 |
+| total métropole | 122 687 338 | 122 687 338 | 245 374 676 |
 | GUADELOUPE | 443 386 | 443 386 | 886 772 |
 | GUYANE | 90 111 | 90 111 | 180 221 |
 | MARTINIQUE | 545 100 | 545 100 | 1 090 200 |
 | REUNION | 1 234 066 | 1 234 066 | 2 468 131 |
-| + total DOM | 2 312 662 | 2 312 662 | 4 625 324 |
+| total DOM | 2 312 662 | 2 312 662 | 4 625 324 |
 | MAYOTTE | 0 |  | 0 |
 | TOTAL France | 125 000 000 | 125 000 000 | 250 000 000 |
 <!-- /tableau -->

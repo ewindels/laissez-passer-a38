@@ -681,15 +681,15 @@ En millions d’euros (M€)
 |  |  |  | Montant des › dépenses en › 2014 |  | Montant des › dépenses en › 2015 |  | Structure › 2015 › (en %) |  | Évolution › 2015 / 2014 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes |  |  | 2 297 |  | 2 352 |  | 30,6 |  | 2,4 |
-| + Dont : | apprentissage |  | 1 207 |  | 1 224 |  | 16,0 |  | 1,4 |
+| Dont : | apprentissage |  | 1 207 |  | 1 224 |  | 16,0 |  | 1,4 |
 | + | professionnalisation |  | 1 085 |  | 1 124 |  | 14,6 |  | 3,6 |
 |  | Écoles de la 2e chance (E2C) |  | 5 |  | 4 |  | 0,0 |  | -21,1 |
 | › Pour les actifs occupés du secteur privé |  |  | 4 873 |  | 4 448 |  | 57,9 |  | -8,7 |
-| + Dont : | dépenses des Opca |  | 4 824 |  | 4 399 |  | 57,3 |  | -8,8 |
+| › Dont : | dépenses des Opca |  | 4 824 |  | 4 399 |  | 57,3 |  | -8,8 |
 |  | dont : compte personnel de formation (CPF) |  | 0 |  | 267 |  | 3,5 |  |  |
 | + | autres |  | 49 |  | 49 |  | 0,6 |  | -0,7 |
 | › Pour les personnes en recherche d’emploi |  |  | 772 |  | 820 |  | 10,7 |  | 6,1 |
-| + Dont : | dépenses des Opca au titre du plan de formation et pour la formation des bénéficiaires de CSP / POE * | 434 |  | 381 |  | 5,0 |  | -12,0 |  |
+| › Dont : | dépenses des Opca au titre du plan de formation et pour la formation des bénéficiaires de CSP / POE * | 434 |  | 381 |  | 5,0 |  | -12,0 |  |
 | + | dépenses des Opacif pour le CIF - CDD |  | 225 |  | 207 |  | 2,7 |  | -7,9 |
 | + | dépenses du FPSPP |  | 113 |  | 230 |  | 3,0 |  | 102,6 |
 |  | dont : rémunération de fin de formation (R2F) |  | 113 |  | 109 |  | 1,4 |  | -3,6 |
@@ -735,16 +735,16 @@ Tableau 3. Dépense des conseils régionaux par public bénéficiaire
 | Dont : | apprentissage stages de formation |  | 1 736 |  | 1 634 | 34,4 | -5,9 |
 | + |  |  | 934 |  | 990 | 20,8 | 6,0 |
 |  | dont : coûts pédagogiques |  | 628 |  | 663 | 14,0 | 5,7 |
-| + rémunération des stagiaires |  |  | 307 |  | 327 | 6,9 | 6,7 |
+| rémunération des stagiaires |  |  | 307 |  | 327 | 6,9 | 6,7 |
 | Pour les personnes en recherche d’emploi |  |  | 1 213 |  | 1 453 | 30,6 | 19,8 |
 | Dont : | stages de formation |  | 1 059 |  | 1 296 | 27,3 | 22,4 |
 |  | dont : coûts pédagogiques rémunération des stagiaires |  | 703 |  | 866 | 18,2 | 23,1 |
 | + |  |  | 356 |  | 430 | 9,0 | 21,0 |
-| + | formations sanitaires et sociales (hors | 154 |  | 157 |  |  |  |
+|  | formations sanitaires et sociales (hors | 154 |  | 157 |  |  |  |
 | + |  |  |  |  |  | 3,3 | 1,9 |
 |  | formation initiale) |  |  |  |  |  |  |
 | Pour les actifs occupés du secteur privé |  |  | 406 |  | 376 | 7,9 | -7,4 |
-| + | stages de formation (y compris | 406 |  | 376 |  |  |  |
+|  | stages de formation (y compris | 406 |  | 376 |  |  |  |
 | Dont : |  |  |  |  |  | 7,9 | -7,4 |
 |  | formations sanitaires et sociales), autres |  |  |  |  |  |  |
 | Investissement |  |  | 211 |  | 194 | 4,1 | -8,0 |
@@ -782,7 +782,7 @@ Tableau 4. Dépense de l’État par public bénéficiaire
 | En millions d’euros (M€) |  | Montant des › dépenses en › 2014 | Montant des › dépenses en › 2014 | En millions d’euros (M€) › Montant des › dépenses en › 2015 | En millions d’euros (M€) › Montant des › dépenses en › 2015 | En millions d’euros (M€) › Structure › 2015 › (en %) | En millions d’euros (M€) › Structure › 2015 › (en %) | En millions d’euros (M€) › Évolution › 2015 / 2014 › (en %) | En millions d’euros (M€) › Évolution › 2015 / 2014 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes |  |  | 2 162 |  | 2 170 |  | 38,3 |  | 0,3 |
-| + Dont : | apprentissage |  | 2 095 |  | 2 103 |  | 37,1 |  | 0,4 |
+| Dont : | apprentissage |  | 2 095 |  | 2 103 |  | 37,1 |  | 0,4 |
 |  | Ecoles de la 2ème chance, EPIDe, contrats d'accompagnement formation, contrats de professionnalisation | 67 |  | 67 |  | 1,2 |  | 0,8 |  |
 | › Pour les personnes en recherche d'emploi |  |  | 557 |  | 352 |  | 6,2 |  | -36,8 |
 | + | programmes Compétences clés, actions ciblées à destination | 62 |  | 14 |  | 0,2 |  | -77,4 |  |
@@ -2576,23 +2576,23 @@ En %
 | Agriculture, sylviculture, pêche | 3,5 | 3,4 | -2,7 |
 | Industrie | 22,1 | 22,4 | 2,5 |
 | Dont : industries extractives, énergie, eau, gestion des déchets et dépollution | 1,5 | 1,4 | -1,7 |
-| + fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,6 | 10,9 | 3,4 |
-| + fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,8 | 1,8 | 4,3 |
-| + fabrication de matériels de transport | 2,2 | 2,3 | 3,5 |
+| fabrication de denrées alimentaires, de boissons et de produits à base de tabac | 10,6 | 10,9 | 3,4 |
+| fabrication d'équipements électriques, électroniques, informatiques ; fabrication de machines | 1,8 | 1,8 | 4,3 |
+| fabrication de matériels de transport | 2,2 | 2,3 | 3,5 |
 | métallurgie & fabrication des pièces métalliques sauf machines | 1,7 | 1,7 | -0,1 |
-| + fabrication d'autres produits industriels | 4,3 | 4,3 | 1,5 |
+| fabrication d'autres produits industriels | 4,3 | 4,3 | 1,5 |
 | Construction | 15,9 | 15,7 | 0,0 |
 | Tertiaire | 58,4 | 58,4 | 1,2 |
 | Dont : commerce, réparation d'automobiles et de motocycles | 20,1 | 20,3 | 2,3 |
-| + transport et entreposage | 2,8 | 2,9 | 6,3 |
-| + hébergement et restauration | 12,0 | 11,2 | -5,0 |
-| + information et communication | 2,5 | 2,6 | 3,6 |
+| transport et entreposage | 2,8 | 2,9 | 6,3 |
+| hébergement et restauration | 12,0 | 11,2 | -5,0 |
+| information et communication | 2,5 | 2,6 | 3,6 |
 | activités financières et d'assurance | 3,2 | 3,3 | 4,3 |
-| + activités immobilières | 0,6 | 0,7 | 18,1 |
-| + soutien aux entreprises | 8,0 | 8,3 | 4,1 |
-| + enseignement, santé humaine et action sociale, admin. publique | 1,7 | 1,8 | 5,0 |
+| activités immobilières | 0,6 | 0,7 | 18,1 |
+| soutien aux entreprises | 8,0 | 8,3 | 4,1 |
+| enseignement, santé humaine et action sociale, admin. publique | 1,7 | 1,8 | 5,0 |
 | coiffure, soins de beauté | 5,7 | 5,4 | -3,5 |
-| + autres activités de services | 1,8 | 1,9 | 6,2 |
+| autres activités de services | 1,8 | 1,9 | 6,2 |
 | Taille de l'entreprise |  |  |  |
 | › De 0 à 4 salariés | 38,0 | 36,8 | -2,1 |
 | › De 5 à 9 salariés | 17,8 | 17,8 | 1,6 |

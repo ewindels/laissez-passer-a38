@@ -1116,14 +1116,14 @@ POINTS D’ATTENTION PAR PROGRAMME
 | en M€ | Programme 104 | Programme 104 | Programme 303 | Programme 303 | Total mission | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rattachements en cours de gestion | 52,68 | 52,68 | 20,34 | 20,34 | 73,02 | 73,02 |
-| + dt fonds britanniques |  |  |  |  | 0,00 | 0,00 |
-| + dt fonds européens (FAMI, FSI) | 52,68 | 52,68 | 19,57 | 19,57 | 72,25 | 72,25 |
-| + dt REM |  |  | 0,77 | 0,77 | 0,77 | 0,77 |
+| dt fonds britanniques |  |  |  |  | 0,00 | 0,00 |
+| dt fonds européens (FAMI, FSI) | 52,68 | 52,68 | 19,57 | 19,57 | 72,25 | 72,25 |
+| dt REM |  |  | 0,77 | 0,77 | 0,77 | 0,77 |
 | Consommations | 57,87 | 57,60 | 3,79 | 6,37 | 61,65 | 63,97 |
-| + dt fonds britanniques |  |  | 1,17 | 1,17 | 1,17 | 1,17 |
-| + dt fonds européens (FAMI, FSI) | 57,87 | 57,60 | 2,56 | 5,12 | 60,43 | 62,72 |
+| dt fonds britanniques |  |  | 1,17 | 1,17 | 1,17 | 1,17 |
+| dt fonds européens (FAMI, FSI) | 57,87 | 57,60 | 2,56 | 5,12 | 60,43 | 62,72 |
 | Crédits nationaux |  |  | 0,06 | 0,08 | 0,06 | 0,08 |
-| + reports sur 2023 | 12,37 | 12,4 | 54,92 | 59,2 | 67,30 | 71,6 |
+| reports sur 2023 | 12,37 | 12,4 | 54,92 | 59,2 | 67,30 | 71,6 |
 <!-- /tableau -->
 
 Source : Cour des comptes à partir des réponses DGEF
@@ -1229,11 +1229,11 @@ Tableau n° 11 : financement apporté à l’Ofii par le budget de l’État (en
 | Programme 104 |  |  |  |  |  |
 | SCSP | 174,90 | 222,79 | 245,83 | 221,70 | 252,32 |
 | Transfert | 21,15 | 18,00 | 19,50 | 27,80 | 19,00 |
-| + subvention pour charges d'ivt |  |  | 0,00 | 0,00 | 10,00 |
+| subvention pour charges d'ivt |  |  | 0,00 | 0,00 | 10,00 |
 | Programme 303 |  |  |  |  |  |
 | SCSP (frais de gestion ADA) | 6,02 | 5,17 | 6,00 | 6,27 | 6,00 |
 | Transfert (ADA) | 493,96 | 388,59 | 466,96 | 488,66 | 314,65 |
-| + autres transferts* |  |  |  | 0,47 |  |
+| autres transferts* |  |  |  | 0,47 |  |
 | Total | 696,02 | 634,58 | 472,96 | 744,90 | 601,97 |
 <!-- /tableau -->
 

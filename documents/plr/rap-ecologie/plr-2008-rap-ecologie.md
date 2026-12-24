@@ -13133,7 +13133,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | + | 8 840 | 5 241 | 9 640 | 2 979 | 26 700 |
 | Programme 174 | 14 860 | 6 759 | 9 325 | 456 | 31 400 |
 | + | 0 | 0 | 0 | 0 | 0 |
-| + programme 181 | 7 504 | 2 294 | 0 | 202 | 10 000 |
+| programme 181 | 7 504 | 2 294 | 0 | 202 | 10 000 |
 | + | 0 | 0 | 0 | 0 | 0 |
 | Programme 188 | 0 | 1 016 | 4 274 | 26 | 5 316 |
 | + | 0 | 0 | 0 | 0 | 0 |
@@ -16217,17 +16217,17 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | › | "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | 52 947 |  |  |  | 52 947 |  |
 | ›› 21 | Personnels relevant du programme |  |  |  |  |  |  |
 | › | "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" | 1 208 999 |  |  |  | 1 208 999 |  |
-| ›› 22 | Personnels transférés aux | 265 168 827 |  |  |  | 265 168 827 | 306 868 827 |
-| + | collectivités territoriales (libellé modifié) | 276 548 519 |  |  |  | 276 548 519 |  |
-| ›› 23 | Personnels oeuvrant pour les | 17 950 547 |  |  |  | 17 950 547 | 17 950 547 |
-| + | politiques des programmes | 16 242 473 |  |  |  | 16 242 473 |  |
+| ›› 22 | Personnels transférés aux collectivités territoriales (libellé modifié) | 265 168 827 |  |  |  | 265 168 827 | 306 868 827 |
+| + |  | 276 548 519 |  |  |  | 276 548 519 |  |
+| ›› 23 | Personnels oeuvrant pour les politiques des programmes | 17 950 547 |  |  |  | 17 950 547 | 17 950 547 |
+| + |  | 16 242 473 |  |  |  | 16 242 473 |  |
 | ›› | "énergie et matières premières" et |  |  |  |  |  |  |
 | ›› | "recherches dans le domaine de l’énergie" (nouveau) |  |  |  |  |  |  |
-| ›› 24 | Personnels oeuvrant pour les | 105 345 851 |  |  |  | 105 345 851 | 105 345 851 |
-| + | politiques du programme | 108 200 507 |  |  |  | 108 200 507 |  |
+| ›› 24 | Personnels oeuvrant pour les politiques du programme | 105 345 851 |  |  |  | 105 345 851 | 105 345 851 |
+| + |  | 108 200 507 |  |  |  | 108 200 507 |  |
 | ›› | "transports aériens" (nouveau) |  |  |  |  |  |  |
-| ›› 25 | Commission nationale du débat | 1 163 791 | 796 251 |  |  | 1 960 042 | 1 960 042 |
-| + | public (nouveau) | 675 888 | 227 211 |  |  | 903 099 |  |
+| ›› 25 | Commission nationale du débat public (nouveau) | 1 163 791 | 796 251 |  |  | 1 960 042 | 1 960 042 |
+| + |  | 675 888 | 227 211 |  |  | 903 099 |  |
 | Total des AE prévues en LFI |  | 3 363 254 864 | 472 130 052 | 22 969 828 | 9 755 185 | 3 868 109 929 | 3 976 833 929 |
 | Ouvertures par voie de FDC et ADP |  | \+21 626 633 |  | \+61 875 764 |  | \+83 502 397 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -53 369 715 |  | \+3 579 266 |  | -49 790 449 |  |
@@ -16307,17 +16307,17 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | › | "soutien de la politique de l’éducation nationale" de la mission "enseignement scolaire" | 52 947 |  |  |  | 52 947 |  |
 | ›› 21 | Personnels relevant du programme |  |  |  |  |  |  |
 | › | "Conduite et soutien des politiques sanitaires et sociales" de la mission "solidarité et intégration" | 1 208 999 |  |  |  | 1 208 999 |  |
-| ›› 22 | Personnels transférés aux | 265 168 827 |  |  |  | 265 168 827 | 306 868 827 |
-| + | collectivités territoriales (libellé modifié) | 276 548 519 |  |  |  | 276 548 519 |  |
-| ›› 23 | Personnels oeuvrant pour les | 17 950 547 |  |  |  | 17 950 547 | 17 950 547 |
-| + | politiques des programmes | 16 242 473 |  |  |  | 16 242 473 |  |
+| ›› 22 | Personnels transférés aux collectivités territoriales (libellé modifié) | 265 168 827 |  |  |  | 265 168 827 | 306 868 827 |
+| + |  | 276 548 519 |  |  |  | 276 548 519 |  |
+| ›› 23 | Personnels oeuvrant pour les politiques des programmes | 17 950 547 |  |  |  | 17 950 547 | 17 950 547 |
+| + |  | 16 242 473 |  |  |  | 16 242 473 |  |
 | ›› | "énergie et matières premières" et |  |  |  |  |  |  |
 | ›› | "recherches dans le domaine de l’énergie" (nouveau) |  |  |  |  |  |  |
-| ›› 24 | Personnels oeuvrant pour les | 105 345 851 |  |  |  | 105 345 851 | 105 345 851 |
-| + | politiques du programme | 108 200 507 |  |  |  | 108 200 507 |  |
+| ›› 24 | Personnels oeuvrant pour les politiques du programme | 105 345 851 |  |  |  | 105 345 851 | 105 345 851 |
+| + |  | 108 200 507 |  |  |  | 108 200 507 |  |
 | ›› | "transports aériens" (nouveau) |  |  |  |  |  |  |
-| ›› 25 | Commission nationale du débat | 1 163 791 | 796 251 |  |  | 1 960 042 | 1 960 042 |
-| + | public (nouveau) | 675 888 | 227 211 |  |  | 903 099 |  |
+| ›› 25 | Commission nationale du débat public (nouveau) | 1 163 791 | 796 251 |  |  | 1 960 042 | 1 960 042 |
+| + |  | 675 888 | 227 211 |  |  | 903 099 |  |
 | Total des CP prévus en LFI |  | 3 363 254 864 | 456 349 633 | 25 039 828 | 8 165 604 | 3 852 809 929 | 3 961 533 929 |
 | Ouvertures par voie de FDC et ADP |  | \+21 626 633 |  | \+61 875 764 |  | \+83 502 397 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -53 369 715 |  | -38 134 409 |  | -91 504 124 |  |
@@ -16397,17 +16397,17 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | ›› | programme "soutien de la politiquedel’éducationnationale" de la mission "enseignement scolaire" | 2 506 433 |  |  |  |  |  | 2 506 433 |
 | ›› 21 | Personnels relevant du |  |  |  |  |  |  |  |
 | › | programme "Conduite et soutien despolitiquessanitaireset sociales" de la mission "solidarité et intégration" | 1 233 469 |  |  |  |  |  | 1 233 469 |
-| ›› 22 | Personnels transférés aux | 1 082 637 084 |  |  |  |  | 1 082 637 084 | 1 132 237 084 |
-| + | collectivités territoriales (libellé modifié) | 950 581 059 |  |  |  |  |  | 950 581 059 |
-| ›› 23 | Personnels oeuvrant pour les | 17 604 986 |  |  |  |  | 17 604 986 | 17 604 986 |
-| + | politiques des programmes | 16 121 629 |  |  |  |  |  | 16 121 629 |
+| ›› 22 | Personnels transférés aux collectivités territoriales (libellé modifié) | 1 082 637 084 |  |  |  |  | 1 082 637 084 | 1 132 237 084 |
+| + |  | 950 581 059 |  |  |  |  |  | 950 581 059 |
+| ›› 23 | Personnels oeuvrant pour les politiques des programmes | 17 604 986 |  |  |  |  | 17 604 986 | 17 604 986 |
+| + |  | 16 121 629 |  |  |  |  |  | 16 121 629 |
 | ›› | "énergieetmatièrespremières"et |  |  |  |  |  |  |  |
 | ›› | "recherches dans le domaine de l’énergie" (nouveau) |  |  |  |  |  |  |  |
-| ›› 24 | Personnels oeuvrant pour les | 58 698 212 |  |  |  |  | 58 698 212 | 58 698 212 |
-| + | politiques du programme | 106 634 566 |  |  |  |  |  | 106 634 566 |
+| ›› 24 | Personnels oeuvrant pour les politiques du programme | 58 698 212 |  |  |  |  | 58 698 212 | 58 698 212 |
+| + |  | 106 634 566 |  |  |  |  |  | 106 634 566 |
 | ›› | "transports aériens" (nouveau) |  |  |  |  |  |  |  |
-| ›› 25 | Commission nationale du débat | 1 134 057 | 796 252 |  |  |  | 1 930 309 | 1 930 309 |
-| + | public (nouveau) | 692 755 | 453 517 |  |  |  |  | 1 146 272 |
+| ›› 25 | Commission nationale du débat public (nouveau) | 1 134 057 | 796 252 |  |  |  | 1 930 309 | 1 930 309 |
+| + |  | 692 755 | 453 517 |  |  |  |  | 1 146 272 |
 | Total des AE prévues en LFI |  | 4 033 342 268 | 497 425 757 | 24 629 416 | 7 028 724 |  | 4 562 426 165 | 4 713 329 165 |
 | Total des AE consommées |  | 3 992 745 440 | 451 957 059 | 42 899 794 | 94 819 826 |  |  | 4 582 422 119 |
 <!-- /tableau -->
@@ -16482,17 +16482,17 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | ›› | programme "soutien de la politiquedel’éducationnationale" de la mission "enseignement scolaire" | 2 506 433 |  |  |  |  |  | 2 506 433 |
 | ›› 21 | Personnels relevant du |  |  |  |  |  |  |  |
 | › | programme "Conduite et soutien despolitiquessanitaireset sociales" de la mission "solidarité et intégration" | 1 233 469 |  |  |  |  |  | 1 233 469 |
-| ›› 22 | Personnels transférés aux | 1 082 637 084 |  |  |  |  | 1 082 637 084 | 1 132 237 084 |
-| + | collectivités territoriales (libellé modifié) | 950 581 059 |  |  |  |  |  | 950 581 059 |
-| ›› 23 | Personnels oeuvrant pour les | 17 604 986 |  |  |  |  | 17 604 986 | 17 604 986 |
-| + | politiques des programmes | 16 121 629 |  |  |  |  |  | 16 121 629 |
+| ›› 22 | Personnels transférés aux collectivités territoriales (libellé modifié) | 1 082 637 084 |  |  |  |  | 1 082 637 084 | 1 132 237 084 |
+| + |  | 950 581 059 |  |  |  |  |  | 950 581 059 |
+| ›› 23 | Personnels oeuvrant pour les politiques des programmes | 17 604 986 |  |  |  |  | 17 604 986 | 17 604 986 |
+| + |  | 16 121 629 |  |  |  |  |  | 16 121 629 |
 | ›› | "énergieetmatièrespremières"et |  |  |  |  |  |  |  |
 | ›› | "recherches dans le domaine de l’énergie" (nouveau) |  |  |  |  |  |  |  |
-| ›› 24 | Personnels oeuvrant pour les | 58 698 212 |  |  |  |  | 58 698 212 | 58 698 212 |
-| + | politiques du programme | 106 634 566 |  |  |  |  |  | 106 634 566 |
+| ›› 24 | Personnels oeuvrant pour les politiques du programme | 58 698 212 |  |  |  |  | 58 698 212 | 58 698 212 |
+| + |  | 106 634 566 |  |  |  |  |  | 106 634 566 |
 | ›› | "transports aériens" (nouveau) |  |  |  |  |  |  |  |
-| ›› 25 | Commission nationale du débat | 1 134 057 | 796 252 |  |  |  | 1 930 309 | 1 930 309 |
-| + | public (nouveau) | 692 755 | 478 810 |  |  |  |  | 1 171 565 |
+| ›› 25 | Commission nationale du débat public (nouveau) | 1 134 057 | 796 252 |  |  |  | 1 930 309 | 1 930 309 |
+| + |  | 692 755 | 478 810 |  |  |  |  | 1 171 565 |
 | Total des CP prévus en LFI |  | 4 033 342 268 | 443 313 695 | 25 981 932 | 7 328 975 |  | 4 509 966 870 | 4 660 869 870 |
 | Total des CP consommés |  | 3 992 745 440 | 430 833 727 | 46 231 929 | 96 517 977 | 752 467 |  | 4 567 081 540 |
 <!-- /tableau -->
@@ -17258,10 +17258,10 @@ Commentaires des résultats de l’indicateur 4.1 : L'indicateur ne porte que su
 
 | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation |
 | --- | --- | --- | --- | --- | --- |
-| €/surface utile (m2) | 161,13 | 147 | 170 | 174 | 137,76 |
-| + (indice) | 107,36 | 114,3 | 113 | 115,8 | 117,5 |
-| €/surface utile (m2) | 55,00 | 55 | 58,00 | 58 | 58 |
-| + (indice) | 107,36 | 114,3 | 113 | 115,8 | 117,5 |
+| €/surface utile (m2) (indice) | 161,13 | 147 | 170 | 174 | 137,76 |
+| + | 107,36 | 114,3 | 113 | 115,8 | 117,5 |
+| €/surface utile (m2) (indice) | 55,00 | 55 | 58,00 | 58 | 58 |
+| + | 107,36 | 114,3 | 113 | 115,8 | 117,5 |
 <!-- /tableau -->
 
 2011 Cible PAP 2008

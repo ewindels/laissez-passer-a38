@@ -1874,30 +1874,30 @@ Montants des corrections comptables intervenues en 2012 et intégrées à la pr�
 | › TICPE |  |  |
 | › TVA | 1 600 | 1 657 |
 | › ANV de TVA | 1 100 | 1 226 |
-| + décharges de TVA | 500 | 431 |
-| + autres recettes fiscales | 750 | 777 |
+| › décharges de TVA | 500 | 431 |
+| › autres recettes fiscales | 750 | 777 |
 | › ANV d'IS | 285 | 244 |
-| + décharges d'IS | 365 | 438 |
-| + décharges de successions, donations… | 100 | 95 |
+| › décharges d'IS | 365 | 438 |
+| › décharges de successions, donations… | 100 | 95 |
 | Total des recettes brutes | 2 350 | 2 434 |
 | Remboursements et dégrèvements |  |  |
 | › Impôts sur le revenu |  |  |
 | › Impôt sur les sociétés | 365 | 438 |
-| + décharges d'IS | 365 | 438 |
+| › décharges d'IS | 365 | 438 |
 | › TICPE |  |  |
 | › TVA | 500 | 431 |
-| + décharges de TVA | 500 | 431 |
+| › décharges de TVA | 500 | 431 |
 | › Autres recettes fiscales | 1 485 | 1 565 |
 | › ANV de TVA | 1 100 | 1 226 |
 | › ANV d'IS | 285 | 244 |
-| + décharges de successions, donations… | 100 | 95 |
+| › décharges de successions, donations… | 100 | 95 |
 | Total des R et D | 2 350 | 2 434 |
 | Recettes fiscales nettes |  |  |
 | › Impôts sur le revenu | 0 | 0 |
 | › Impôt sur les sociétés | -365 | -438 |
 | › TICPE | 0 | 0 |
 | › TVA | 1 100 | 1 226 |
-| + autres recettes fiscales | -735 | -788 |
+| › autres recettes fiscales | -735 | -788 |
 | Recettes fiscales nettes | 0 | 0 |
 <!-- /tableau -->
 

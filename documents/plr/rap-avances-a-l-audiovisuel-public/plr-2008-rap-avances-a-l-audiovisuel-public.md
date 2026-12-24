@@ -1561,10 +1561,10 @@ COMPTE DE RÉSULTAT PROVISOIRE D’ARTE FRANCE :
 | › T | Impôts, taxes et versements assimilés |  |  | 12 855 494 | 13 035 256 |
 |  | Salaires et traitements |  |  | 13 436 968 | 13 527 983 |
 |  | Charges sociales |  |  | 5 753 811 | 5 633 652 |
-| + I | sur programmes |  |  | 90 949 113 | 85 678 737 |
+| I | sur programmes |  |  | 90 949 113 | 85 678 737 |
 |  | Dotations d'exploitation sur immobilisations |  |  | 1 506 820 | 1 617 939 |
-| + | sur actif circulant |  |  | 859 457 | 41 025 |
-| + O | pour risques et charges |  |  | 769 095 | 71 360 |
+|  | sur actif circulant |  |  | 859 457 | 41 025 |
+| O | pour risques et charges |  |  | 769 095 | 71 360 |
 |  | Cotisations GEIE |  |  | 49 998 774 | 50 128 579 |
 |  | Autres charges de gestion courante |  |  | 9 153 913 | 8 552 041 |
 | › N | TOTAL DES CHARGES D'EXPLOITATION |  |  | 316 870 860 | 299 509 510 |

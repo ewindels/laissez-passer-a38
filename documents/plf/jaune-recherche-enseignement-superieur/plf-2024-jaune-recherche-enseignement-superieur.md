@@ -3128,11 +3128,11 @@ L’évaluation de ces propositions par l’État a permis le financement d’ac
 | Nom de l’action | Chef de file | Montant financier accordé (M€) |
 | --- | --- | --- |
 | « X plorer » | AxLR | 3,42 |
-| + « Booster BD » | Toulouse Tech Transfert | 4,00 |
-| + « Communication » |  | 0,30 |
-| + « Mike » | Ouest Valorisation | 3,55 |
+| « Booster BD » | Toulouse Tech Transfert | 4,00 |
+| « Communication » |  | 0,30 |
+| « Mike » | Ouest Valorisation | 3,55 |
 | « Efficience opérationnelle » | Sud-Est | 3,81 |
-| + « Groupement d’intérêt territorial entre les SATT Conectus, Nord et Sayens » | Sayens | 2,40 |
+| « Groupement d’intérêt territorial entre les SATT Conectus, Nord et Sayens » | Sayens | 2,40 |
 | TOTAL |  | 17,48 |
 <!-- /tableau -->
 

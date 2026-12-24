@@ -2467,8 +2467,8 @@ Annexe n° 6 : les mouvements de fongibilité asymétrique, en milliers d'euros
 | + | 30 000 | Rémunération des AED |
 | 230 - Vie de l'élève | 209,6 | Financement de la rémunération des personnels mis à disposition des MDPH par les académies de Créteil, Tours et Rennes |
 | Sous-total MEN | 47 466,3 |  |
-| 143 - | 22 300 | Subvention dite de « l’article 44 » pour contribuer au financement des établissements d’enseignement privés du temps plein (mouvement opéré en 2 fois : 15 M€ en juin et 7,3 M€ en décembre 2025) |
-| + Enseignement technique agricole | 6 800 | Remboursement aux établissements d’enseignement durant l’année 2025 de la prise en charge des AESH recrutés en CDD |
+| 143 - Enseignement technique agricole | 22 300 | Subvention dite de « l’article 44 » pour contribuer au financement des établissements d’enseignement privés du temps plein (mouvement opéré en 2 fois : 15 M€ en juin et 7,3 M€ en décembre 2025) |
+| + | 6 800 | Remboursement aux établissements d’enseignement durant l’année 2025 de la prise en charge des AESH recrutés en CDD |
 | + | 4 000 | Subventions aux établissements privés sous contrat relevant du rythme approprié |
 | Sous-total MAASA | 33 100 |  |
 | Total mission | 80 566,3 |  |
@@ -2491,7 +2491,7 @@ Annexe n° 7 : la gestion des crédits mis en réserve, en milliers d'euros
 | P 230 | 5 478,4 | 27,4 |  | -24,0 |  | 3,4 | 2 632,0 | 70,2 | 37,0 |  | -107,2 |  |
 | P 139 | 8 010,9 | 40,1 |  | -40,1 |  | 0,0 | 907,4 | 15,2 | 1,6 |  | -16,8 |  |
 | P 214 | 2 145,5 | 10,7 |  | -7,9 |  | 2,9 | 841,7 | 41,1 | 25,0 |  | -66,2 |  |
-| + s/total MEN | 82 046,0 | 410,2 |  | -290,1 |  | 120,1 | 4 893,0 | 154,0 | 105,3 |  | -259,3 |  |
+| s/total MEN | 82 046,0 | 410,2 |  | -290,1 |  | 120,1 | 4 893,0 | 154,0 | 105,3 |  | -259,3 |  |
 | P 143 | 1 172,4 | 5,9 |  | 5,9 |  | 0 | 542,4 | 14,1 | 0,0 | -9,6 | -4,5 |  |
 | Total MIES | 83 218,4 | 416,1 |  | -296,0 |  | 126,0 | 5 435,4 | 168,0 | 105,3 | -9,6 | -263,8 |  |
 | CP | Titre 2 |  |  |  |  |  | Autres titres |  |  |  |  |  |
@@ -2501,7 +2501,7 @@ Annexe n° 7 : la gestion des crédits mis en réserve, en milliers d'euros
 | P 230 | 5 478,4 | 27,4 |  | -24,0 |  | 3,4 | 2 642,0 | 70,8 | 47,2 |  | -118,0 |  |
 | P 139 | 8 010,9 | 40,1 |  | -40,1 |  | 0,0 | 907,4 | 15,2 | 0,5 |  | -15,6 |  |
 | P 214 | 2 145,5 | 10,7 |  | -7,9 |  | 2,9 | 822,6 | 40,1 | 11,9 |  | -51,9 |  |
-| + s/total MEN | 82 046,0 | 410,2 |  | -290,1 |  | 120,1 | 4 883,8 | 153,4 | 72,6 |  | -226,0 |  |
+| s/total MEN | 82 046,0 | 410,2 |  | -290,1 |  | 120,1 | 4 883,8 | 153,4 | 72,6 |  | -226,0 |  |
 | P 143 | 1 172,4 | 5,9 |  | 5,9 |  | 0 | 539,8 | 13,5 | 0,0 | -13,5 | 0,0 |  |
 | Total MIES | 83 218,4 | 416,1 |  | -296,0 |  | 126,0 | 5 423,6 | 166,9 | 72,6 | -13,5 | -226,0 |  |
 <!-- /tableau -->

@@ -4482,7 +4482,7 @@ Figure 1 : Effectifs en formation et nombre de jours de formation par ministère
 | Formation interministériell e | 1 700 | 98 100 | - | 79 700 | 199 800 | - | 81 400 | 297 900 | - |
 | Ensemble, hors |  | 3 322 |  |  | 2 282 |  |  |  |  |
 | Éducation | 462 600 |  | 5,4 | 1 360 000 |  | 3,7 | 1 822 500 | 5 604 800 | 9,1 |
-| + nationale |  | 300 |  |  | 500 |  |  |  |  |
+| nationale |  | 300 |  |  | 500 |  |  |  |  |
 | Ensemble, y compris Éducation nationale (1) | 586 200 | 3 502 200 | 2,1 | 2 535 600 | 4 061 500 | 2,4 | 3 121 900 | 7 563 600 | 4,5 |
 | Évolution 2022/2021(3) | 6% | 0% | -1% | 17% | 18% | 16% | 15% | 8% | 7% |
 <!-- /tableau -->
@@ -5678,10 +5678,10 @@ Parmi les 412 000 jeunes accueillis pour la première fois par les missions loca
 | Jeunes accueillis pour la première fois | 395 000 | 421 000 | 393 000 | 434 000 | 388 000 | 412 000 |
 | dont femmes (en %) | 48 | 47 | 47 | 47 | 46 | 47 |
 | dont mineurs (en %) | 20 | 21 | 18 | 20 | 24 | 25 |
-| Jeunes en contact | 1 238 | 1 226 | 1 240 | 1 281 | 1 230 | 1 200 |
-| + avec le réseau (2) | 000 | 000 | 000 | 000 | 000 | 000 |
-| dont jeunes reçus en | 1 053 | 1 058 | 1 078 | 1 131 | 1 076 | 1 057 |
-| + entretien (3) | 000 | 000 | 000 | 000 | 676 | 000 |
+| Jeunes en contact avec le réseau (2) | 1 238 | 1 226 | 1 240 | 1 281 | 1 230 | 1 200 |
+| + | 000 | 000 | 000 | 000 | 000 | 000 |
+| dont jeunes reçus en entretien (3) | 1 053 | 1 058 | 1 078 | 1 131 | 1 076 | 1 057 |
+| + | 000 | 000 | 000 | 000 | 676 | 000 |
 <!-- /tableau -->
 
 Champ : Jeunes ayant un contact (entretien individuel, information collective, atelier, visite…) avec le réseau des missions locales

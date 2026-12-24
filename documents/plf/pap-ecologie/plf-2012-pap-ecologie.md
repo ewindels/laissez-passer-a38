@@ -13282,9 +13282,9 @@ Par ailleurs, un avenant aux quatre conventions  entre l’État et l’ADEME a 
 | actions | Prévision de consommation en 2011 › AE | Prévision de consommation en 2011 › CP | Prévision de consommation en 2012 › AE | Prévision de consommation en 2012 › CP |
 | --- | --- | --- | --- | --- |
 | véhicules du futur | 65 000 | 11 500 | 478 000 | 113 000 |
-| + énergies renouvelables et décarbonées et chimie verte | 164 000 | 18 500 | 606 000 | 239 000 |
+| énergies renouvelables et décarbonées et chimie verte | 164 000 | 18 500 | 606 000 | 239 000 |
 | Économie circulaire | 14 000 | 0 | 96 000 | 34 500 |
-| + réseaux électriques intelligents | 50 000 | 6 000 | 140 000 | 72 500 |
+| réseaux électriques intelligents | 50 000 | 6 000 | 140 000 | 72 500 |
 | TOTAL | 293 000 | 36 000 | 1 320 000 | 459 000 |
 <!-- /tableau -->
 

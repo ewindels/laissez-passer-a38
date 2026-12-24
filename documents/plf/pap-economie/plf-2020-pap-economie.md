@@ -998,12 +998,12 @@ TRANSFERTS EN CRÉDITS
 | Gouvernance des pôles de compétitivité | 149 ► |  |  |  | \+597 500 | \+597 500 | \+597 500 | \+597 500 |
 | Rattachement des crédits de communication du pôle French Tech | 218 ► |  |  |  | \+80 000 | \+80 000 | \+80 000 | \+80 000 |
 | Transfert de la masse salariale de 12 agents d'Atout France mis à disposition par la DGE | 185 ► | \+1 500 000 |  | \+1 500 000 |  |  | \+1 500 000 | \+1 500 000 |
-| + modernisation de la distribution de la presse HT2 | 308 ► | \+110 000 |  | \+110 000 | \+115 000 | \+115 000 | \+225 000 | \+225 000 |
+| modernisation de la distribution de la presse HT2 | 308 ► | \+110 000 |  | \+110 000 | \+115 000 | \+115 000 | \+225 000 | \+225 000 |
 | Transferts sortants |  | -4 045 402 | -1 152 276 | -5 197 678 | -5 840 301 | -5 840 301 | -11 037 979 | -11 037 979 |
 | Création de l'ANCT - transferts des personnels de l'agence du numérique (hors French tech) | ► 112 | -1 812 427 | - 162 877 | -1 975 304 |  |  | -1 975 304 | -1 975 304 |
 | Création de l'ANCT - SCSP et ETP de l'EPARECA | ► 112 |  |  |  | -5 837 301 | -5 837 301 | -5 837 301 | -5 837 301 |
 | Déconcentration de la décision de classement des stations de tourisme aux préfectures de département | ► 354 | -65 570 | -30 337 | -95 907 | -3 000 | -3 000 | -98 907 | -98 907 |
-| + transfert du bureau des personnels de la poste | ► 218 | - 291 463 | - 122 979 | - 414 442 |  |  | - 414 442 | - 414 442 |
+| transfert du bureau des personnels de la poste | ► 218 | - 291 463 | - 122 979 | - 414 442 |  |  | - 414 442 | - 414 442 |
 | DLF | ► 305 | - 274 735 | -92 472 | - 367 207 |  |  | - 367 207 | - 367 207 |
 | Transferts SG communs | ► 354 | -1 601 207 | - 743 611 | -2 344 818 |  |  | -2 344 818 | -2 344 818 |
 <!-- /tableau -->
@@ -1309,11 +1309,11 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures statutaires | 0 |  |  |  |  | 1 203 679 | 1 203 679 |
-| + mise en œuvre du protocole PPCR (AC) | 80 | A et B | attaché et secrétaire administratif | 01-2020 | 12 | 31 528 | 31 528 |
-| + mise en œuvre du protocole PPCR (CGET) | 0 |  |  | 01-2020 | 12 | 15 791 | 15 791 |
-| + mise en œuvre du protocole PPCR (DGCCRF) | 1 898 | A | inspecteur | 01-2020 | 12 | 908 362 | 908 362 |
+| mise en œuvre du protocole PPCR (AC) | 80 | A et B | attaché et secrétaire administratif | 01-2020 | 12 | 31 528 | 31 528 |
+| mise en œuvre du protocole PPCR (CGET) | 0 |  |  | 01-2020 | 12 | 15 791 | 15 791 |
+| mise en œuvre du protocole PPCR (DGCCRF) | 1 898 | A | inspecteur | 01-2020 | 12 | 908 362 | 908 362 |
 | mise en œuvre du protocole PPCR (DGCCRF) | 100 | B | contrôleur | 01-2020 | 12 | 5 915 | 5 915 |
-| + mise en œuvre du protocole PPCR (DGE) | 0 |  |  | 01-2020 | 12 | 242 083 | 242 083 |
+| mise en œuvre du protocole PPCR (DGE) | 0 |  |  | 01-2020 | 12 | 242 083 | 242 083 |
 | Total |  |  |  |  |  | 1 203 679 | 1 203 679 |
 <!-- /tableau -->
 

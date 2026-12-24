@@ -3014,12 +3014,12 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Effets extension année pleine mesures 2007 |  |  | -64 425 | -64 425 |
 | Mesures statutaires |  |  | 186 965 | 191 378 |
 | Grilles de rémunération des agents de droit local | 410 | 01 | 27 640 | 27 640 |
-| + reclassement des indemnités de résidence | 2 155 | 01 | 128 340 | 128 340 |
-| + ratio promus/promouvables | 393 | 06 | 4 413 | 8 826 |
+| reclassement des indemnités de résidence | 2 155 | 01 | 128 340 | 128 340 |
+| ratio promus/promouvables | 393 | 06 | 4 413 | 8 826 |
 | Fusion SEAP1 et SAEP2 |  | 01 | 26 572 | 26 572 |
 | Mesures indemnitaires |  |  | 125 690 | 125 690 |
 | Dispositif de fin d’activité | 1 | 01 | 39 540 | 39 540 |
-| + majoration non pérenne de primes | 240 | 12 | 86 150 | 86 150 |
+| majoration non pérenne de primes | 240 | 12 | 86 150 | 86 150 |
 | Total | 3 199 |  | 248 230 | 252 643 |
 <!-- /tableau -->
 

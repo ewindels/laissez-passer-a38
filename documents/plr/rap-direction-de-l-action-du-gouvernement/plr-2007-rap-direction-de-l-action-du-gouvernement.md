@@ -3296,13 +3296,13 @@ Exécution 2007
 | Destination | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- | --- |
 | destination n°1 : formation initiale | 12 177 522 | 1 689 630 |  | 13 867 152 |
-| + destination n°2 : formation continue | 2 450 491 | 899 011 |  | 3 349 502 |
-| + destination n°3 : soutien | 2 502 024 | 2 055 139 | 1 451 417 | 6 008 580 |
-| + destination n°4 : autres (coopération internationale, recherche et publications, aide à la préparation des concours administratifs) | 8 625 203 | 4 851 092 |  | 13 476 295 |
+| destination n°2 : formation continue | 2 450 491 | 899 011 |  | 3 349 502 |
+| destination n°3 : soutien | 2 502 024 | 2 055 139 | 1 451 417 | 6 008 580 |
+| destination n°4 : autres (coopération internationale, recherche et publications, aide à la préparation des concours administratifs) | 8 625 203 | 4 851 092 |  | 13 476 295 |
 | Dont coopération administrative internationale | 2 055 608 | 4 021 897 |  | 6 077 505 |
 | Dont recherche et publications | 355 239 | 202 289 |  | 557 528 |
 | Dont aide à la préparation aux concours administratifs | 6 214 356 | 626 906 |  | 6 841 262 |
-| + destination n°5 : centre des études européennes de Strasbourg | 1 571 824 | 1 810 028 |  | 3 381 851 |
+| destination n°5 : centre des études européennes de Strasbourg | 1 571 824 | 1 810 028 |  | 3 381 851 |
 | Totaux | 27 327 064 | 11 304 900 | 1 451 417 | 40 083 381 |
 <!-- /tableau -->
 

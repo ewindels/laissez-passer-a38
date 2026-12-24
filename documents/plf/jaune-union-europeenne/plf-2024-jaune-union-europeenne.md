@@ -1298,7 +1298,7 @@ La contribution de la France au budget de l’UE de 2010 à 2024
 | ››› (a) | Ressources propres traditionnelles* |  | 1 837 | 2 062 | 1 979 | 1 887 |  | 1 916 | 2 137 | 2 026 |  |
 | › |  | Droits de douane | 1 796 | 2 013 | 1 925 | 1 832 |  | 1 935 | 2 096 | 1 984 |  |
 | › |  | Cotisation sucre et isoglucose | 41 | 49 | 53 | 54 | - | 19 | 41 | 41 |  |
-| + (b) | nouveau périmètre (2010 - …) |  | 17 598 | 18 231 | 19 052 | 22 456 |  | 20 347 | 19 702 | 18 988 |  |
+| › (b) | nouveau périmètre (2010 - …) |  | 17 598 | 18 231 | 19 052 | 22 456 |  | 20 347 | 19 702 | 18 988 |  |
 | › |  | Ressource TVA | 3 278 | 3 883 | 3 877 | 4 041 |  | 4 368 | 4 527 | 4 720 |  |
 | › |  | dont correction britannique | 898 | 966 | 1 000 | 1 204 |  | 1 427 | 1 494 | 1 806 |  |
 | › |  | Ressource RNB | 14 317 | 14 341 | 15 168 | 16 620 |  | 15 977 | 15 172 | 14 176 |  |
@@ -1316,7 +1316,7 @@ La contribution de la France au budget de l’UE de 2010 à 2024
 | ›› Exécution | (détail) |  |  |  |  |  |  |  |  |  |  |
 | ››› (a) | Ressources propres traditionnelles* |  | 2 179 | 2 090 | 2 218 | 2 066 |  | 2 235 | 2 280 | 2 908 | 3 112 |
 | › |  | Droits de douane Cotisation sucre et isoglucose | 2 179 - | 2 090 - | 2 218 - | 2 066 - |  | 2 123 | 2 280 |  |  |
-| + (b) | nouveau périmètre (2010 - …) |  | 16 380 | 20 645 | 21 025 | 23 691 |  | 26 368 | 24 230 | 24 994 | 21 610 |
+| › (b) | nouveau périmètre (2010 - …) |  | 16 380 | 20 645 | 21 025 | 23 691 |  | 26 368 | 24 230 | 24 994 | 21 610 |
 | › |  | Ressource TVA | 4 421 | 4 518 | 4 649 | 4 683 |  | 3 457 | 3 619 | 3 585 | 3 585 |
 | › |  | dont correction britannique puis rabais (à partir de 2021) | 1 318 | 1 303 | 1 294 | 1 553 |  | - | - | - | - |
 | › |  | Ressource RNB | 11 818 | 16 056 | 16 360 | 19 006 |  | 21 664 | 19 304 | 21 557 | 21 557 |
@@ -4135,12 +4135,12 @@ Ventilation des plafonds annuels de la rubrique 2 de 2021 à 2027 (en M€ coura
 | › Soutien à la communauté chypriote turcque | 26 | 27 | 27 | 28 | 28 | 29 | 29 | 193 | - | 193 | - |
 | Relance et Résilience | 885 | 1 268 | 1 864 | 3 047 | 3 667 | 4 750 | 5 916 | 21 396 | 725 880 | 750 578 | 3 302 |
 | › Facilité de relance et résilience | 116 | 119 | 121 | 123 | 126 | 128 | 130 | 864 | - | 864 | - |
-| + en plus, crédits NGEU GRANTS (montants annuels indicatifs) | 11 607 | 118 391 | 103 508 | - | - | - | - | - | 337 969 | 337 969 | - |
-| + en plus, crédits NGEU LOAN (montants annuels indicatifs) | 191 017 | 194 838 | - | - | - | - | - | - | 385 855 | 385 855 | - |
+| › en plus, crédits NGEU GRANTS (montants annuels indicatifs) | 11 607 | 118 391 | 103 508 | - | - | - | - | - | 337 969 | 337 969 | - |
+| › en plus, crédits NGEU LOAN (montants annuels indicatifs) | 191 017 | 194 838 | - | - | - | - | - | - | 385 855 | 385 855 | - |
 | › Protection de l'euro contre la contrefaçon | 0,8 | 0,9 | 0,9 | 0,9 | 0,9 | 0,9 | 0,9 | 6 | - | 6 | - |
 | › Financement et remboursement - Next Generation EU | 111 | 460 | 1 036 | 2073 | 2 675 | 3 738 | 4 884 | 14 976 | - | 14 976 | - |
 | › Mécanisme européen de protection civile (rescEU) | 90 | 95 | 102 | 237 | 242 | 246 | 251 | 1 263 | - | 1 263 | - |
-| + en plus, crédits NGEU | 686 | 679 | 692 | - | - | - | - | - | 2 056 | 2 056 | - |
+| › en plus, crédits NGEU | 686 | 679 | 692 | - | - | - | - | - | 2 056 | 2 056 | - |
 | › EU4Health | 327 | 336 | 343 | 349 | 356 | 363 | 371 | 2 446 | - | 5 748 | 3 302 |
 | › Agences décentralisées | 228 | 246 | 250 | 251 | 256 | 260 | 265 | 1 756 | - | 1 756 | - |
 | › Autres | 11 | 12 | 12 | 12 | 12 | 13 | 13 | 84 | - | 84 | - |

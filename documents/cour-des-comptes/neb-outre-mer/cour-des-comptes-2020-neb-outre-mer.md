@@ -517,9 +517,9 @@ Tableau n° 7 :  Reconstitution de la ressource hors fonds de concours et attrib
 | + | 0 |  |  |  |  |  |  |  |
 | FdC et AdP | 0,00 | 0,00 | 17,50 | 0,00 | 35,80 | 53,30 | 11,00 | -42,30 |
 | Programme 123 |  |  |  |  |  |  |  |  |
-| › Hors FdC | 624,9 |  |  |  |  |  |  |  |
+| › Hors FdC et AdP | 624,9 |  |  |  |  |  |  |  |
 | + |  | -75,00 | 59,10 | -8,70 | 0,00 | 600,30 | 603,00 | 2,70 |
-| + et AdP | 0 |  |  |  |  |  |  |  |
+| + | 0 |  |  |  |  |  |  |  |
 | › FdC et AdP | 0,00 | 0,00 | 16,50 | 0,00 | 5,30 | 21,80 | 0,90 | -20,90 |
 <!-- /tableau -->
 

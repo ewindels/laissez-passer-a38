@@ -4330,7 +4330,7 @@ Ventilation des financements Politique d’aménagement de l’État en 2024
 | EPA Paris Saclay | 3 000 000 | 3 050 000 |
 | EPA Sénart | 0 | 500 276 |
 | Grand Paris Aménagement | 3 093 731 | 2 998 954 |
-| + sous-total IDF | 13 679 165 | 18 941 866 |
+| sous-total IDF | 13 679 165 | 18 941 866 |
 | EPA Alzette Belval | 604 286 | 604 286 |
 | EPA Bordeaux Euratlantique | 3 276 250 | 3 276 250 |
 | EPA Euroméditerranée | 4 642 336 | 4 642 336 |
@@ -4338,7 +4338,7 @@ Ventilation des financements Politique d’aménagement de l’État en 2024
 | EPA Saint-Étienne | 6 670 000 | 6 670 000 |
 | EPFA Guyane | 3 326 787 | 3 326 787 |
 | EPFA Mayotte | 3 000 000 | 3 000 000 |
-| + sous-total hors IDF | 22 972 659 | 22 972 659 |
+| sous-total hors IDF | 22 972 659 | 22 972 659 |
 | Soutien aux PPA | 11 783 680 | 6 527 994 |
 | › PPA Argenteuil | - | 533 317 |
 | › PPA Cahors | - | 10 000 |

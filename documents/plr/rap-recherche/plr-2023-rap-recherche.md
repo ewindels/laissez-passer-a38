@@ -5438,14 +5438,14 @@ DÉPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation | 3 116 592 | 220 726 | 214 033 | 0 | 0 | 75 236 | 76 939 | 3 412 554 | 3 407 564 |
-| + initiale et continue de niveau Licence | 3 522 699 | 175 419 | 170 899 | 0 | 0 | 67 142 | 70 226 | 3 765 260 | 3 763 824 |
-| D102 - Formation | 1 432 952 | 210 392 | 196 217 | 0 | 0 | 48 579 | 49 938 | 1 691 923 | 1 679 107 |
-| + initiale et continue de niveau Master | 1 487 633 | 175 856 | 170 307 | 0 | 0 | 43 247 | 47 947 | 1 706 736 | 1 705 887 |
-| D103 - Formation | 178 777 | 27 700 | 26 786 | 0 | 0 | 2 096 | 1 932 | 208 574 | 207 495 |
-| + initiale et continue de niveau Doctorat | 208 375 | 24 846 | 22 581 | 0 | 0 | 3 014 | 2 397 | 236 236 | 233 353 |
-| D105 - Bibliothèque et | 243 852 | 114 275 | 110 713 | 0 | 0 | 6 455 | 6 316 | 364 582 | 360 881 |
-| + documentation | 279 608 | 116 065 | 117 398 | 0 | 0 | 5 824 | 7 686 | 401 497 | 404 693 |
+| D101 - Formation initiale et continue de niveau Licence | 3 116 592 | 220 726 | 214 033 | 0 | 0 | 75 236 | 76 939 | 3 412 554 | 3 407 564 |
+| + | 3 522 699 | 175 419 | 170 899 | 0 | 0 | 67 142 | 70 226 | 3 765 260 | 3 763 824 |
+| D102 - Formation initiale et continue de niveau Master | 1 432 952 | 210 392 | 196 217 | 0 | 0 | 48 579 | 49 938 | 1 691 923 | 1 679 107 |
+| + | 1 487 633 | 175 856 | 170 307 | 0 | 0 | 43 247 | 47 947 | 1 706 736 | 1 705 887 |
+| D103 - Formation initiale et continue de niveau Doctorat | 178 777 | 27 700 | 26 786 | 0 | 0 | 2 096 | 1 932 | 208 574 | 207 495 |
+| + | 208 375 | 24 846 | 22 581 | 0 | 0 | 3 014 | 2 397 | 236 236 | 233 353 |
+| D105 - Bibliothèque et documentation | 243 852 | 114 275 | 110 713 | 0 | 0 | 6 455 | 6 316 | 364 582 | 360 881 |
+| + | 279 608 | 116 065 | 117 398 | 0 | 0 | 5 824 | 7 686 | 401 497 | 404 693 |
 | D106 - Recherche universitaire en | 791 192 | 217 679 | 201 238 | 0 | 0 | 80 682 | 80 482 | 1 089 552 | 1 072 912 |
 | + | 934 479 | 189 074 | 184 463 | 0 | 0 | 79 034 | 84 268 | 1 202 588 | 1 203 210 |
 | sciences de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
@@ -5833,17 +5833,17 @@ DÉPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 101 Formation initiale | 29 979 | 4 216 | 4 242 | 0 | 0 | 962 | 962 | 35 158 | 35 183 |
-| + et continue de niveau | 3 484 | 663 | 689 | 0 | 0 | 72 | 85 | 4 218 | 4 257 |
+| 101 Formation initiale et continue de niveau | 29 979 | 4 216 | 4 242 | 0 | 0 | 962 | 962 | 35 158 | 35 183 |
+| + | 3 484 | 663 | 689 | 0 | 0 | 72 | 85 | 4 218 | 4 257 |
 | Licence |  |  |  |  |  |  |  |  |  |
-| 102 Formation initiale | 357 556 | 65 921 | 65 322 | 0 | 0 | 15 821 | 16 958 | 439 297 | 439 836 |
-| + et continue de niveau | 387 551 | 55 648 | 57 931 | 0 | 0 | 14 017 | 14 653 | 457 215 | 460 135 |
+| 102 Formation initiale et continue de niveau | 357 556 | 65 921 | 65 322 | 0 | 0 | 15 821 | 16 958 | 439 297 | 439 836 |
+| + | 387 551 | 55 648 | 57 931 | 0 | 0 | 14 017 | 14 653 | 457 215 | 460 135 |
 | Master |  |  |  |  |  |  |  |  |  |
-| 103 Formation initiale | 12 671 | 1 896 | 1 942 | 0 | 0 | 591 | 687 | 15 158 | 15 299 |
-| + et continue de niveau | 13 146 | 1 398 | 1 483 | 0 | 0 | 518 | 622 | 15 061 | 15 251 |
+| 103 Formation initiale et continue de niveau | 12 671 | 1 896 | 1 942 | 0 | 0 | 591 | 687 | 15 158 | 15 299 |
+| + | 13 146 | 1 398 | 1 483 | 0 | 0 | 518 | 622 | 15 061 | 15 251 |
 | Doctorat |  |  |  |  |  |  |  |  |  |
-| 105 Bibliothèque et | 9 928 | 6 167 | 6 390 | 0 | 0 | 118 | 176 | 16 213 | 16 494 |
-| + documentation | 9 403 | 4 377 | 4 713 | 0 | 0 | 51 | 103 | 13 831 | 14 219 |
+| 105 Bibliothèque et documentation | 9 928 | 6 167 | 6 390 | 0 | 0 | 118 | 176 | 16 213 | 16 494 |
+| + | 9 403 | 4 377 | 4 713 | 0 | 0 | 51 | 103 | 13 831 | 14 219 |
 | 106 Recherche universitaire en science | 40 980 | 5 668 | 6 145 | 0 | 0 | 2 639 | 2 482 | 49 287 | 49 606 |
 | + | 51 299 | 9 555 | 8 650 | 0 | 0 | 8 558 | 8 306 | 69 412 | 68 255 |
 | de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
@@ -6269,14 +6269,14 @@ DÉPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| D101 - Formation | 86 409 | 11 305 | 11 292 | 0 | 0 | 621 | 621 | 98 335 | 98 322 |
-| + initiale et continue de niveau Licence | 84 687 | 12 656 | 12 227 | 0 | 0 | 1 172 | 1 185 | 98 515 | 98 098 |
-| D102 - Formation | 264 241 | 26 710 | 25 681 | 0 | 0 | 1 882 | 1 697 | 292 833 | 291 620 |
-| + initiale et continue de niveau Master | 270 950 | 25 637 | 25 160 | 0 | 0 | 1 446 | 1 808 | 298 033 | 297 917 |
-| D103 - Formation | 33 453 | 41 611 | 42 204 | 0 | 0 | 217 | 217 | 75 281 | 75 875 |
-| + initiale et continue de niveau Doctorat | 35 543 | 47 128 | 35 464 | 0 | 0 | 107 | 111 | 82 778 | 71 118 |
-| D105 - Bibliothèque et | 32 828 | 15 381 | 14 614 | 0 | 0 | 1 908 | 1 908 | 50 117 | 49 350 |
-| + documentation | 34 223 | 13 487 | 13 616 | 0 | 0 | 1 278 | 1 233 | 48 988 | 49 071 |
+| D101 - Formation initiale et continue de niveau Licence | 86 409 | 11 305 | 11 292 | 0 | 0 | 621 | 621 | 98 335 | 98 322 |
+| + | 84 687 | 12 656 | 12 227 | 0 | 0 | 1 172 | 1 185 | 98 515 | 98 098 |
+| D102 - Formation initiale et continue de niveau Master | 264 241 | 26 710 | 25 681 | 0 | 0 | 1 882 | 1 697 | 292 833 | 291 620 |
+| + | 270 950 | 25 637 | 25 160 | 0 | 0 | 1 446 | 1 808 | 298 033 | 297 917 |
+| D103 - Formation initiale et continue de niveau Doctorat | 33 453 | 41 611 | 42 204 | 0 | 0 | 217 | 217 | 75 281 | 75 875 |
+| + | 35 543 | 47 128 | 35 464 | 0 | 0 | 107 | 111 | 82 778 | 71 118 |
+| D105 - Bibliothèque et documentation | 32 828 | 15 381 | 14 614 | 0 | 0 | 1 908 | 1 908 | 50 117 | 49 350 |
+| + | 34 223 | 13 487 | 13 616 | 0 | 0 | 1 278 | 1 233 | 48 988 | 49 071 |
 | D106 - Recherche universitaire en | 24 572 | 8 420 | 8 451 | 0 | 0 | 1 611 | 2 521 | 34 602 | 35 543 |
 | + | 23 557 | 7 534 | 7 357 | 0 | 0 | 1 436 | 3 236 | 32 526 | 34 150 |
 | sciences de la vie, biotechnologie et santé |  |  |  |  |  |  |  |  |  |
@@ -11552,7 +11552,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | 1 | 11 876 | 3 674 | 43 | 998 | 0 |
 | CIRAD - Centre de coopération internationale en recherche agronomique | 0 | 1 694 | 137 | 48 | 0 | 1 |
 | + | 0 | 1 779 | 106 | 0 | 0 | 4 |
-| + pour le développement | 0 | 1 718 | 117 | 0 | 12 | 1 |
+| pour le développement | 0 | 1 718 | 117 | 0 | 12 | 1 |
 | CNRS - Centre national de la recherche scientifique | 0 | 24 552 | 9 425 | 0 | 0 | 0 |
 | + | 0 | 28 270 | 9 505 | 0 | 0 | 0 |
 | + | 0 | 24 438 | 9 851 | 0 | 0 | 0 |
@@ -11568,9 +11568,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | INED - Institut national d'études démographiques | 0 | 187 | 53 | 0 | 2 | 2 |
 | + | 0 | 208 | 60 | 0 | 2 | 2 |
 | + | 0 | 189 | 49 | 0 | 3 | 2 |
-| INRAE - Institut national pour la recherche en agriculture, alimentation et | 0 | 8 481 | 2 045 | 0 | 0 | 0 |
+| INRAE - Institut national pour la recherche en agriculture, alimentation et environnement | 0 | 8 481 | 2 045 | 0 | 0 | 0 |
 | + | 0 | 10 875 | 1 905 | 0 | 0 | 0 |
-| + environnement | 0 | 8 464 | 2 132 | 0 | 0 | 14 |
+| + | 0 | 8 464 | 2 132 | 0 | 0 | 14 |
 | INRIA - Institut national de recherche en informatique et en automatique | 0 | 1 554 | 1 090 | 0 | 0 | 39 |
 | + | 0 | 1 793 | 2 230 | 0 | 0 | 55 |
 | + | 0 | 1 686 | 1 134 | 35 | 0 | 102 |

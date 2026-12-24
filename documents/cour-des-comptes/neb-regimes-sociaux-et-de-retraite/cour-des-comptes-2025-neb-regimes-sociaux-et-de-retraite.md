@@ -474,8 +474,8 @@ Tableau n° 6 : crédits autorisés et exécutés en 2025, par action (en M€)
 | 05 – autres | 12,7 | 12,8 | 0,1 |
 | Programme 197 | 772,1 | 799,1 | 27,0 |
 | 01 - régime de retraite et de sécurité sociale des marins | 772,1 | 799,1 | 27,0 |
-| + titre 3 - dépenses de fonctionnement | 12,9 | 12,9 | 0,0 |
-| + titre 6 - dépenses d'intervention | 759,2 | 786,2 | 27,0 |
+| titre 3 - dépenses de fonctionnement | 12,9 | 12,9 | 0,0 |
+| titre 6 - dépenses d'intervention | 759,2 | 786,2 | 27,0 |
 | Programme 195 | 1 086,8 | 1 091,3 | 4,5 |
 | 01 - régime de retraite des mines | 859,3 | 881,7 | 22,4 |
 | 02 - régime de retraite de la SEITA | 128,0 | 132,8 | 4,8 |
@@ -486,7 +486,7 @@ Tableau n° 6 : crédits autorisés et exécutés en 2025, par action (en M€)
 | 08 - Régime d'allocation viagère des gérants de débit de tabac | 71,4 | 48,0 | - 23,4 |
 | Total | 5 991,8 | 6 070,8 | 79,0 |
 | titre 3 - dépenses de fonctionnement | 12,9 | 12,9 | 0,0 |
-| + titre 6 - dépenses d'intervention | 5 978,8 | 6 057,8 | 79,0 |
+| titre 6 - dépenses d'intervention | 5 978,8 | 6 057,8 | 79,0 |
 <!-- /tableau -->
 
 Source : responsables de programme

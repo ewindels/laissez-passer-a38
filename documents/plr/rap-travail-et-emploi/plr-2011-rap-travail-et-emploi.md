@@ -2745,12 +2745,12 @@ En 2011, l’ASP a géré pour ce qui concerne la mission « Travail et emploi �
 | ›› P103 |  | 137 952 702 | 138 162 555 |
 | ›› Actions en faveur du reclassement des salariés |  | 64 906 786 | 64 906 786 |
 | › | Activité partielle | 64 906 786 | 64 906 786 |
-| ›› Dispositifs spécifiques outre-mer | Dispositifs PIJ - | 3 547 454 | 3 757 307 |
-| + | création d'entreprise | 3 547 454 | 3 757 307 |
-| + Promotion de l'activité | outre-mer | 17 456 992 | 17 456 992 |
+| ›› Dispositifs spécifiques outre-mer | Dispositifs PIJ - création d'entreprise | 3 547 454 | 3 757 307 |
+| + |  | 3 547 454 | 3 757 307 |
+| ›› Promotion de l'activité | outre-mer | 17 456 992 | 17 456 992 |
 | › | NACRE | 17 456 992 | 17 456 992 |
-| ›› Rémunération des stagiaires | Rémunération des | 52 041 470 | 52 041 470 |
-| + | stagiaires – publics | 50 030 205 | 50 030 205 |
+| ›› Rémunération des stagiaires | Rémunération des stagiaires – publics | 52 041 470 | 52 041 470 |
+| + |  | 50 030 205 | 50 030 205 |
 | ›› fragiles |  |  |  |
 | › | Rémunération des |  |  |
 | › | stagiaires – actions | 2 011 265 | 2 011 265 |

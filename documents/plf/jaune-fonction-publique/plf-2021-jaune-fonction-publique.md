@@ -2864,14 +2864,14 @@ Figure V 2.3‑2 : Statut et versant de la fonction publique d’appartenan
 | --- | --- | --- | --- | --- | --- |
 | Retraités de droit direct du régime salarié de l'Ircantec : | 230 069 | 100,0 | 84 248 | 88 097 | 37 613 |
 | - dont pensionnés encore en poste dans la fonction publique moins d'un an avant leur date de liquidation (2) : | 23 839 | 10,4 | 7 442 | 12 405 | 3 992 |
-| + contractuels | 20 753 | 9,0 | 7 433 | 11 078 | 2 242 |
-| + fonctionnaires à temps non complet (3) | 1 279 | 0,6 | 0 | 1 279 | 0 |
-| + fonctionnaires sans droit à pension (4) | 45 | 0,0 | 9 | 30 | 6 |
+| contractuels | 20 753 | 9,0 | 7 433 | 11 078 | 2 242 |
+| fonctionnaires à temps non complet (3) | 1 279 | 0,6 | 0 | 1 279 | 0 |
+| fonctionnaires sans droit à pension (4) | 45 | 0,0 | 9 | 30 | 6 |
 | médecins (hospitaliers ou hors établissement hospitalier) | 1 762 | 0,8 | 0 | 18 | 1 744 |
 | - dont pensionnés ayant cotisé à l'Ircantec en tant qu'agent de la fonction publique mais plus en poste moins d'un an avant leur date de liquidation : | 186 119 | 80,9 | 76 806 | 75 692 | 33 621 |
-| + contractuels ou fonctionnaires à temps non complet (3) | 169 752 | 73,8 | 69 873 | 73 174 | 26 705 |
-| + fonctionnaires sans droit à pension (4) | 12 597 | 5,5 | 6 786 | 2 241 | 3 570 |
-| + médecins (hospitaliers ou hors établissement hospitalier) | 3 770 | 1,6 | 147 | 277 | 3 346 |
+| contractuels ou fonctionnaires à temps non complet (3) | 169 752 | 73,8 | 69 873 | 73 174 | 26 705 |
+| fonctionnaires sans droit à pension (4) | 12 597 | 5,5 | 6 786 | 2 241 | 3 570 |
+| médecins (hospitaliers ou hors établissement hospitalier) | 3 770 | 1,6 | 147 | 277 | 3 346 |
 | - dont pensionnés n'ayant jamais cotisé à l'Ircantec en tant qu'agent de la fonction publique (5) | 19 958 | 8,7 | - | - | - |
 | - Indéterminés | 153 | 0,1 | - | - | - |
 <!-- /tableau -->
@@ -8541,7 +8541,7 @@ Figure 1.1‑4 : Évolution des effectifs salariés (y compris bénéficiaires
 | + |  |  |  |  |  |  |  | % | -2,1 |
 | 5 | droit public soumises au droit | 4 |  |  |  |  |  |  |  |
 | + |  |  | hors APU (marchand) | nombre | 0,1 | nombre | -3,8 | nombre | 5,0 |
-| + | commercial |  |  | % | 0,6 | % | -1,9 | % | 5,8 |
+|  | commercial |  |  | % | 0,6 | % | -1,9 | % | 5,8 |
 | 6 | Personnes physiques, sociétés commerciales | 1,2,3,5,6 (hors 32) | APU (non marchand) hors APU (marchand) |  |  | nombre % | -18,0 -6,2 | nombre | 0,0 |
 | + |  |  |  |  |  |  |  | % | 3,7 |
 | + |  |  |  |  |  |  |  | nombre | 378,6 |
@@ -8549,7 +8549,7 @@ Figure 1.1‑4 : Évolution des effectifs salariés (y compris bénéficiaires
 |  | Organismes privés spécialisés |  | APU (non marchand) |  |  |  |  | nombre | 4,3 |
 | + |  |  |  |  |  |  |  | % | 0,8 |
 | 7 |  | 8,9 |  |  |  |  |  |  |  |
-| + | et groupements de droit privé |  | hors APU (marchand) |  |  |  |  | nombre | -25,6 |
+|  | et groupements de droit privé |  | hors APU (marchand) |  |  |  |  | nombre | -25,6 |
 | + |  |  |  |  |  |  |  | % | -1,8 |
 |  | Ensemble |  | APU (non marchand) | nombre | -8,5 | nombre | 0,5 | nombre | 3,3 |
 | + |  |  |  | % | -0,2 | % | 1,1 | % | 0,5 |
@@ -10726,19 +10726,19 @@ Lecture : Au ministère de l’Europe et des Affaires étrangères, pour la pa
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Total 2017 | parmi les contractuels (en %) | 60,6 35,5 50,6 60,2 73,2 53,4 35,7 58,1 48,5 59,1 56,0 64,5 49,8 | 64,1 | 67,3 |
-| + | parmi les fonctionnaires (en %) | 59,2 50,2 54,7 56,3 71,3 54,5 36,2 55,3 51,5 65,7 60,3 71,1 42,4 | 62,4 | 53,1 |
-| + Total 2018 | parmi les contractuels (en %) | 59,1 38,2 51,5 59,3 75,6 55,4 33,7 58,0 48,4 59,0 56,5 63,4 50,2 | 65,9 | 69,2 |
-| + | parmi les fonctionnaires (en %) | 59,6 49,8 55,0 55,9 71,6 53,9 36,2 54,9 50,5 65,5 60,5 70,8 42,7 | 62,4 | 52,9 |
+|  | parmi les fonctionnaires (en %) | 59,2 50,2 54,7 56,3 71,3 54,5 36,2 55,3 51,5 65,7 60,3 71,1 42,4 | 62,4 | 53,1 |
+| Total 2018 | parmi les contractuels (en %) | 59,1 38,2 51,5 59,3 75,6 55,4 33,7 58,0 48,4 59,0 56,5 63,4 50,2 | 65,9 | 69,2 |
+|  | parmi les fonctionnaires (en %) | 59,6 49,8 55,0 55,9 71,6 53,9 36,2 54,9 50,5 65,5 60,5 70,8 42,7 | 62,4 | 52,9 |
 | › Catégorie indéterminée | parmi les contractuels (en %) | 69,3 39,3 63,4 50,3 68,7 60,5 57,7 62,6 61,3 ns ns ns 55,4 | 61,5 | 61,5 |
-| + | parmi les fonctionnaires (en %) | ns ns ns 56,3 35,0 50,0 ns ns ns ns ns ns ns | 45,8 | 45,8 |
-| + Catégorie C | parmi les contractuels (en %) | 58,1 43,2 ns 73,6 92,3 ns 33,6 57,5 32,0 75,6 70,6 81,7 46,7 | 81,4 | 81,4 |
-| + | parmi les fonctionnaires (en %) | 84,4 61,1 53,9 59,7 83,7 66,5 71,5 39,3 66,0 84,5 84,4 84,6 49,5 | 61,5 | 61,5 |
+| › | parmi les fonctionnaires (en %) | ns ns ns 56,3 35,0 50,0 ns ns ns ns ns ns ns | 45,8 | 45,8 |
+| › Catégorie C | parmi les contractuels (en %) | 58,1 43,2 ns 73,6 92,3 ns 33,6 57,5 32,0 75,6 70,6 81,7 46,7 | 81,4 | 81,4 |
+| › | parmi les fonctionnaires (en %) | 84,4 61,1 53,9 59,7 83,7 66,5 71,5 39,3 66,0 84,5 84,4 84,6 49,5 | 61,5 | 61,5 |
 | › Catégorie B | parmi les contractuels (en %) | 42,9 23,4 ns 48,3 77,7 ns 10,8 60,7 65,9 78,0 77,3 81,0 61,2 | 42,7 | 40,6 |
-| + | parmi les fonctionnaires (en %) | 62,3 43,1 61,7 58,9 80,6 47,6 26,3 75,7 47,5 76,7 77,8 75,8 44,5 | 45,8 | 45,6 |
-| + dont A+ | parmi les contractuels (en %) | ns ns . ns ns . . 40,2 . . . . ns | 40,8 | 41,0 |
-| + | parmi les fonctionnaires (en %) | 49,6 27,4 49,9 26,4 38,3 28,2 28,9 67,2 37,6 45,0 45,5 43,7 33,8 | 46,3 | 47,5 |
+| › | parmi les fonctionnaires (en %) | 62,3 43,1 61,7 58,9 80,6 47,6 26,3 75,7 47,5 76,7 77,8 75,8 44,5 | 45,8 | 45,6 |
+| › dont A+ | parmi les contractuels (en %) | ns ns . ns ns . . 40,2 . . . . ns | 40,8 | 41,0 |
+| › | parmi les fonctionnaires (en %) | 49,6 27,4 49,9 26,4 38,3 28,2 28,9 67,2 37,6 45,0 45,5 43,7 33,8 | 46,3 | 47,5 |
 | › Catégorie A | parmi les contractuels (en %) | 59,3 39,9 44,9 44,2 56,1 44,9 24,9 53,3 42,2 51,7 48,6 56,9 48,4 | 52,0 | 44,9 |
-| + | parmi les fonctionnaires (en %) | 53,3 33,7 52,5 49,0 70,9 38,4 39,1 67,3 44,4 52,5 46,4 60,4 36,0 | 67,5 | 54,8 |
+| › | parmi les fonctionnaires (en %) | 53,3 33,7 52,5 49,0 70,9 38,4 39,1 67,3 44,4 52,5 46,4 60,4 36,0 | 67,5 | 54,8 |
 |  |  | Agriculture et Alimen‑ tation Armées Culture Ministères économiques et financiers Éducation nationale, Enseignement supérieur, (1) Recherche et Innovation Europe et Affaires (2) étrangères Intérieur et Outre‑mer Justice Services du Premier ministre Ministères sociaux Solidarité et Santé Travail, Emploi et Dialogue social Transition écologique et solidaire, Logement et Habitat durable et Cohésion des territoires | Total | Total hors enseignants |
 <!-- /tableau -->
 
@@ -15870,7 +15870,7 @@ Champ : Pour la FPE : pensions civiles et militaires de retraite, y compris sold
 | + | Fonction publique territoriale | pour invalidité | 5 663 | 186 |  | 57,0 | 99,5 | 84,5 | 2,9 | 146,6 |
 | › |  | pour motifs familiaux | 2 669 | 59 |  | 61,7 | 99,7 | 119,3 | 11,2 | 182,3 |
 | + |  | pour (2) ancienneté | 35 251 | 2 502 |  | 62,1 | 97,9 | 112,4 | 4,2 | 174,3 |
-| + SRE (fonction publique de l'État) | (1) Pensions militaires | pour invalidité | 2 451 | - |  | 28,5 | 100,0 | 30,0 | 9,6 | 39,8 |
+| › SRE (fonction publique de l'État) | (1) Pensions militaires | pour invalidité | 2 451 | - |  | 28,5 | 100,0 | 30,0 | 9,6 | 39,8 |
 | + |  | pour (2) ancienneté | 10 617 | - |  | 48,3 | 97,8 | 110,2 | 38,0 | 148,4 |
 | ›› | Pensions civiles hors La Poste et Orange | pour invalidité | 2 698 | - |  | 57,3 | 100,0 | 113,4 | 5,4 | 137,1 |
 | + |  | pour motifs (3) familiaux | 2 697 | - |  | 61,0 | 99,4 | 129,3 | 14,3 | 173,0 |
@@ -15917,7 +15917,7 @@ au report d’activité, qui a pour effet de diminuer la charge de pension et d�
 | + | Fonction publique territoriale | pour invalidité |  | - | - | - | - | 3,6 | 131,6 | 8,9 | 0,3 |  | 42,1 | 2,3 | 388 | 67,0 | 102,4 | 25,2 |  | 989 |
 | › |  | pour motifs familiaux |  | 9,3 | -193,5 | 13,1 | -0,6 | 31,3 | 188,6 | 11,9 | 1,9 |  | 61,1 | 15,2 | 477 | 22,9 | 159,0 | 92,7 |  | 1 568 |
 | + |  | pour (2) ancienneté |  | 9,1 | -107,7 | 12,4 | -4,2 | 23,3 | 155,2 | 10,2 | 15,3 |  | 53,3 | 15,4 | 468 | 23,1 | 131,1 | 22,0 |  | 1 316 |
-| + SRE (fonction publique de l'État) | (1) Pensions militaires | pour invalidité |  | - | - | - | - | - | - | - | - |  | 47,6 | 13,2 | 497 | 84,2 | 248,8 | 0,8 |  | 394 |
+| › SRE (fonction publique de l'État) | (1) Pensions militaires | pour invalidité |  | - | - | - | - | - | - | - | - |  | 47,6 | 13,2 | 497 | 84,2 | 248,8 | 0,8 |  | 394 |
 | + |  | pour (2) ancienneté |  | 12,6 | -84,4 | 8,0 | -1,4 | - | - | - | - |  | 66,0 | 47,6 | 557 | 5,0 | 300,9 | 14,3 |  | 1 799 |
 | ›› | Pensions civiles hors La Poste et Orange | pour invalidité |  | - | - | - | - | 7,1 | 172,9 | 9,3 | 0,4 |  | 58,1 | 9,1 | 619 | 19,6 | 181,0 | 15,9 |  | 1 664 |
 | + |  | pour motifs (3) familiaux |  | 17,2 | -281,8 | 15,1 | -1,6 | 31,0 | 415,4 | 16,5 | 4,2 |  | 69,1 | 34,4 | 678 | 4,3 | 247,1 | 89,4 |  | 2 392 |
@@ -16017,15 +16017,15 @@ Figure 5.1‑4 (suite) : Effectifs et principales caractéristiques, suivant l
 | CNRACL (fonction publique territoriale et hospitalière) sédentaire (3) Catégorie |  | 13,2 | -118 | 10,6 | -1,1 | 26,2 | 164,8 | 8,6 | 3,1 |  | 52,2 | 18,5 | 507 | 18,9 | 112,7 | 20,8 |  | 1432,2 |
 | Carrières longues |  | - | - | - | - | 18,0 | 176,5 | 10,6 | 5,8 |  | 58,0 | 19,0 | 468 | 22,5 | 151,5 | 18,9 |  | 1397,0 |
 | Fonction publique territoriale : départs pour ancienneté (2) Catégorie active (4) |  | 9,5 | -114 | 8,0 | -0,3 | 10,6 | 166,2 | 9,1 | 0,5 |  | 67,1 | 34,9 | 520 | 11,2 | 208,9 | 28,6 |  | 1755,1 |
-| + sédentaire (3) Catégorie |  | 17,2 | -107 | 12,8 | -3,8 | 30,0 | 143,3 | 10,0 | 8,9 |  | 47,3 | 9,7 | 462 | 25,0 | 103,9 | 24,0 |  | 1186,4 |
-| + officiers Officiers Gendarmerie |  | 6,1 | -204,9 | 7,6 | -0,1 | - | - | - | - |  | 77,7 | 87,2 | 887 | 0,0 | 405 | 32,0 |  | 3379 |
-| Pensions militaires : Non |  | 6,5 | -60,8 | 8,0 | -0,1 | - | - | - | - |  | 72,2 | 66,6 | 610 | 0,9 | 259 | 18,9 |  | 2147 |
-| + tous motifs de départ (1) officiers Officiers Terre, Mer et Air |  | 16,4 | -200,2 | 10,4 | -0,5 | - | - | - | - |  | 70,6 | 68,5 | 813 | 0,6 | 425 | 34,2 |  | 2929 |
+| sédentaire (3) Catégorie |  | 17,2 | -107 | 12,8 | -3,8 | 30,0 | 143,3 | 10,0 | 8,9 |  | 47,3 | 9,7 | 462 | 25,0 | 103,9 | 24,0 |  | 1186,4 |
+| officiers Officiers Gendarmerie |  | 6,1 | -204,9 | 7,6 | -0,1 | - | - | - | - |  | 77,7 | 87,2 | 887 | 0,0 | 405 | 32,0 |  | 3379 |
+| Pensions militaires : Non tous motifs de départ (1) officiers Officiers Terre, Mer et Air |  | 6,5 | -60,8 | 8,0 | -0,1 | - | - | - | - |  | 72,2 | 66,6 | 610 | 0,9 | 259 | 18,9 |  | 2147 |
+| + |  | 16,4 | -200,2 | 10,4 | -0,5 | - | - | - | - |  | 70,6 | 68,5 | 813 | 0,6 | 425 | 34,2 |  | 2929 |
 | Non |  | 10,7 | -60,7 | 7,5 | -0,7 | - | - | - | - |  | 60,6 | 31,1 | 460 | 29,0 | 208 | 5,5 |  | 1079 |
 | SRE (fonction publique de l'État) Carrières longues |  | - | - | - | - | - | - | - | - |  | 68,2 | 31,3 | 588 | 7,0 | 224 | 12,8 |  | 1868 |
 | Départ à 50 ans |  | 7,9 | -192,6 | 8,4 | -0,4 | 5,0 | 324,4 | 10,8 | 0,5 |  | 71,5 | 45,1 | 717 | 0,1 | 279 | 25,9 |  | 2492 |
 | Pensions civiles hors La Poste et Orange : départs pour ancienneté Catégorie active (4) Départ à 55 ans |  | 31,8 | -206,4 | 9,5 | -4,7 | 15,3 | 257,4 | 9,9 | 2,8 |  | 69,6 | 33,2 | 730 | 1,8 | 259 | 16,3 |  | 2422 |
-| + sédentaire (3) Catégorie |  | 16,4 | -179,4 | 10,9 | -8,5 | 52,6 | 248,6 | 10,0 | 37,7 |  | 67,8 | 27,5 | 707 | 4,7 | 267 | 18,4 |  | 2298 |
+| sédentaire (3) Catégorie |  | 16,4 | -179,4 | 10,9 | -8,5 | 52,6 | 248,6 | 10,0 | 37,7 |  | 67,8 | 27,5 | 707 | 4,7 | 267 | 18,4 |  | 2298 |
 |  | Décote et surcote (5) | Part des pensions avec décote (en %) | Perte mensuelle moyenne liée à la décote (en euros) | Taux moyen de décote (en %) | Coût induit par la décote (en millions d'euros) (6) | Part des pensions avec surcote (en %) | Bénéfice mensuel moyen lié à la surcote (en euros) | Taux moyen de surcote (en %) | Coût induit par la surcote (en millions d'euros) (6) | Taux de liquidation | Taux moyen de liquidation (en %) (10) | Part des pensions au taux plein (en %) (7) | Indice moyen à la liquidation (10) | Part des pensions au minimum garanti (en %) | pension pour enfant au montant principal de la Supplément apporté par la majoration de pension (en euros) (8) | Part des pensions bénéficiant de cette majoration (en %) | Pension mensuelle moyenne | Avantage principal et accessoires (en euros) (9) |
 <!-- /tableau -->
 
@@ -19286,13 +19286,13 @@ Figure 6.3‑4 : Salaires nets mensuels moyens par catégorie socioprofessionn
 | adres dont cadres hors enseignants ofessions intermédiaires mployés, ouvriers | 3 000 3 398 2 247 1 937 | 3 398 3 770 2 484 2 265 | 3 183 3 588 2 315 2 095 | 0,3 -1,1 -0,2 1,7 | 0,2 -0,6 0,3 1,0 | 0,2 -0,9 -0,1 1,5 |
 | PT | 1 885 | 2 074 | 1 963 | 0,9 | 1,0 | 1,0 |
 | adres ofessions intermédiaires mployés, ouvriers | 3 184 2 256 1 648 | 3 635 2 369 1 840 | 3 381 2 294 1 730 | 0,7 0,2 0,9 | 0,4 0,2 1,2 | 0,5 0,2 1,0 |
-| + ôpitaux publics | 2 236 | 2 842 | 2 373 | 0,8 | 1,3 | 0,9 |
+| ôpitaux publics | 2 236 | 2 842 | 2 373 | 0,8 | 1,3 | 0,9 |
 | adres médecins et pharmaciens cadres administratifs et de direction (hors médecins et pharmaciens) ofessions intermédiaires P.I. soignantes et sociales P.I. administratives et techniques mployés, ouvriers dont : agents de service et employés administratifs ouvriers | 4 400 4 578 3 477 2 339 2 374 2 069 1 758 1 768 1 625 | 5 736 6 026 4 224 2 415 2 430 2 356 1 779 1 821 1 736 | 5 000 5 229 3 811 2 351 2 382 2 141 1 763 1 775 1 700 | 1,8 1,8 2,1 0,3 0,3 0,0 0,4 0,5 -0,1 | 1,7 1,8 1,5 0,5 0,6 0,2 0,7 1,2 0,1 | 1,6 1,6 1,7 0,3 0,4 0,1 0,5 0,6 0,1 |
 | ablissements médico-sociaux | 1 833 | 1 980 | 1 858 | 0,6 | 0,9 | 0,6 |
 | adres ofessions intermédiaires mployés, ouvriers | 3 495 2 167 1 690 | 4 563 2 184 1 693 | 3 836 2 171 1 691 | 2,5 0,1 0,6 | 1,3 0,4 0,9 | 1,7 0,2 0,6 |
 | PH | 2 181 | 2 756 | 2 308 | 0,8 | 1,2 | 0,8 |
 | adres ofessions intermédiaires mployés, ouvriers | 4 355 2 328 1 744 | 5 702 2 396 1 767 | 4 953 2 339 1 749 | 1,9 0,3 0,5 | 1,7 0,5 0,7 | 1,6 0,3 0,5 |
-| + ecteur privé (en 2017) | 2 069 | 2 488 | 2 314 | nd | nd | nd |
+| ecteur privé (en 2017) | 2 069 | 2 488 | 2 314 | nd | nd | nd |
 | adres ofessions intermédiaires mployés, ouvriers | 3 574 2 145 1 609 | 4 392 2 450 1 771 | 4 103 2 311 1 703 | nd nd nd | nd nd nd | nd nd nd |
 <!-- /tableau -->
 
@@ -21736,15 +21736,15 @@ Figure 8.1‑6 : Part des agents exposés à des contraintes de rythme ou d�
 | Au moins trois contraintes de rythme (1) | 20,7 | 27,7 | 25,4 | 42,5 | 26,9 | 37,4 | 34,9 |
 | Avoir un rythme imposé par … |  |  |  |  |  |  |  |
 | › le déplacement automatique d'un produit ou d'une pièce | 1,8 | 2,3 | 3,1 | 4,1 | 2,7 | 8,9 | 7,5 |
-| + la cadence automatique d'une machine | 1,4 | 2,2 | 3,4 | 2,9 | 2,4 | 8,6 | 7,1 |
-| + d'autres contraintes techniques | 9,3 | 11,4 | 11,9 | 16,6 | 11,7 | 18,8 | 17,1 |
-| + la dépendance immédiate vis‑à‑vis du travail d'un ou plu‑ sieurs collègues | 21,2 | 27,5 | 26,3 | 41,9 | 27,3 | 29,2 | 28,8 |
+| › la cadence automatique d'une machine | 1,4 | 2,2 | 3,4 | 2,9 | 2,4 | 8,6 | 7,1 |
+| › d'autres contraintes techniques | 9,3 | 11,4 | 11,9 | 16,6 | 11,7 | 18,8 | 17,1 |
+| › la dépendance immédiate vis‑à‑vis du travail d'un ou plu‑ sieurs collègues | 21,2 | 27,5 | 26,3 | 41,9 | 27,3 | 29,2 | 28,8 |
 | › des normes de production ou des délais à respecter en une journée au plus | 30,2 | 37,8 | 35,8 | 49,3 | 36,2 | 51,4 | 47,8 |
 | › dont : en une heure | 17,0 | 21,1 | 19,4 | 34,2 | 21,5 | 30,7 | 28,5 |
-| + une demande extérieure | 65,9 | 70,8 | 59,1 | 78,6 | 66,2 | 70,2 | 69,2 |
+| › une demande extérieure | 65,9 | 70,8 | 59,1 | 78,6 | 66,2 | 70,2 | 69,2 |
 | › dont : obligeant une réponse immédiate | 51,1 | 56,8 | 48,2 | 72,1 | 54,5 | 58,2 | 57,3 |
-| + les contrôles ou surveillances permanents exercés par la hiérarchie | 23,7 | 27,6 | 24,8 | 33,9 | 26,2 | 32,0 | 30,6 |
-| + un contrôle ou suivi automatisé | 33,3 | 35,4 | 24,1 | 41,6 | 31,8 | 36,2 | 35,2 |
+| › les contrôles ou surveillances permanents exercés par la hiérarchie | 23,7 | 27,6 | 24,8 | 33,9 | 26,2 | 32,0 | 30,6 |
+| › un contrôle ou suivi automatisé | 33,3 | 35,4 | 24,1 | 41,6 | 31,8 | 36,2 | 35,2 |
 | › Ne pas pouvoir interrompre momentanément le travail quand on le souhaite | 44,7 | 25,3 | 30,4 | 43,7 | 39,4 | 27,6 | 30,4 |
 | › Devoir toujours ou souvent se dépêcher pour faire son travail | 40,0 | 37,3 | 32,0 | 59,2 | 41,2 | 46,0 | 44,9 |
 | › Devoir fréquemment interrompre une tâche pour une autre non prévue | 62,3 | 68,8 | 65,0 | 78,6 | 66,7 | 64,6 | 65,1 |
@@ -22257,16 +22257,16 @@ Figure 8.5‑3 : Nombre d’accidents du travail (AT) notifiés ayant fait l
 | griculture et Alimentation | 37 117 | 42 51 | 40 48 |
 | inistères économiques et financiers (1) | 91* 590 | 89* 620 | 0 nd |
 | onseil d'État (1) | 100 20 | 100 5 | 100 17 |
-| + ulture (1) | 63 221 | 78 249 | 82 275 |
+| ulture (1) | 63 221 | 78 249 | 82 275 |
 | irections départementales interministérielles (1) | 100 257 | 100 273 | 96 260 |
-| + rmées (2) | 95 649 | 95 667 | 93 645 |
-| + ansition écologique et solidaire, Logement Habitat durable et Cohésion des territoires hors Aviation civile (1) (3) | 96 507 | 97 811 | 100 827 |
+| rmées (2) | 95 649 | 95 667 | 93 645 |
+| ansition écologique et solidaire, Logement Habitat durable et Cohésion des territoires hors Aviation civile (1) (3) | 96 507 | 97 811 | 100 827 |
 | ansition écologique et solidaire, Logement Habitat durable et Cohésion des territoires Aviation civile | 75 45 | 100 29 | 100 24 |
 | ducation nationale (4) | 0 nd | 0 nd | 0 nd |
 | nseignement supérieur, Recherche innovation | 76 1 368 | 77 873 | 87 1 613 |
-| + térieur – gendarmerie | 100 100 | 0 nd | 0 nd |
+| térieur – gendarmerie | 100 100 | 0 nd | 0 nd |
 | térieur – police | 100* 5 088 | 0 nd | 100* 6 254 |
-| + térieur – secrétariat général | 100 100 | 100 85 | 68 213 |
+| térieur – secrétariat général | 100 100 | 100 85 | 68 213 |
 | stice (1) | 85 1 806 | 50 1 828 | 100 1 633 |
 | ervices du Premier ministre (1) | 100 46 | 100 52 | 0 nd |
 | inistères sociaux (1) | 0 nd | 0 nd | 0 nd |

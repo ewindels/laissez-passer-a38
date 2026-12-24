@@ -1117,22 +1117,22 @@ d’impact décisif présumé et investissements en logements induits
 | Bénéficiaires |  |  |  |  |  |  |
 | A - Bénéficiaires du PTZ |  | 17 260 | 114 979 | 121 419 | 57 917 | 19 421 |
 | B – Part des bénéficiaires pour lesquels le PTZ | Borne basse | 16,52 | 13,05 | 12,81 | 14,47 | 13,68 |
-| + a un effet présumé décisif (en %) | Borne haute | 17,54 | 16,10 | 17,34 | 19,43 | 19,01 |
+| a un effet présumé décisif (en %) | Borne haute | 17,54 | 16,10 | 17,34 | 19,43 | 19,01 |
 | C - Bénéficiaires pour lesquels le PTZ a un effet | Borne basse | 2 852 | 15 001 | 15 549 | 8 382 | 2 656 |
-| + présumé décisif (A x B, en nombre) | Borne haute | 3 027 | 18 509 | 21 056 | 11 253 | 3 693 |
+| présumé décisif (A x B, en nombre) | Borne haute | 3 027 | 18 509 | 21 056 | 11 253 | 3 693 |
 | Coût pour l’État |  |  |  |  |  |  |
 | D - Coût pour l’État de tous les PTZ (montant du crédit d’impôt versé sur cinq ans, en M€) |  | 286 | 1 506 | 1 924 | 1 025 | 299 |
 | E – Part du crédit d’impôt total provenant de | Borne basse | 18,96 | 16,31 | 15,87 | 14,85 | 14,31 |
 | PTZ à impact présumé décisif (en %) | Borne haute | 19,60 | 18,18 | 18,81 | 21,17 | 21,19 |
 | F - Coût pour l’État des PTZ à impact présumé | Borne basse | 54 | 246 | 305 | 152 | 43 |
-| + décisif (D x E, en M€) | Borne haute | 56 | 274 | 362 | 217 | 63 |
+| décisif (D x E, en M€) | Borne haute | 56 | 274 | 362 | 217 | 63 |
 | G - Coût pour l’État par logement dont l'acquisition est présumée déclenchée (D / C, | Borne basse | 100 | 100 | 124 | 122 | 113 |
-| + en k€) | Borne haute | 95 | 81 | 91 | 91 | 81 |
+| en k€) | Borne haute | 95 | 81 | 91 | 91 | 81 |
 | Logements |  |  |  |  |  |  |
-| H - Coût moyen pour les acquéreurs des | Borne basse | 194 | 194 | 192 | 202 | 202 |
-| + logements présumé déclenchés (en k€) | Borne haute | 196 | 202 | 204 | 222 | 223 |
+| H - Coût moyen pour les acquéreurs des logements présumé déclenchés (en k€) | Borne basse Borne haute | 194 | 194 | 192 | 202 | 202 |
+| + |  | 196 | 202 | 204 | 222 | 223 |
 | I – Coût total pour les ménages des acquisitions pour lesquelles le PTZ est | Borne basse | 552 | 2 911 | 2 982 | 1 693 | 536 |
-| + présumé avoir été décisif (H x C, en M€) | Borne haute | 594 | 3 747 | 4 287 | 2 500 | 824 |
+| présumé avoir été décisif (H x C, en M€) | Borne haute | 594 | 3 747 | 4 287 | 2 500 | 824 |
 <!-- /tableau -->
 
 Source : données SGFGAS, calculs mission. (*) Hors neuf en zones B2 et C pour 2018 et 2019 (**) Borne basse de l'indicateur d'impact décisif – pourcentage calculé sur le périmètre permettant le calcul de cet indicateur

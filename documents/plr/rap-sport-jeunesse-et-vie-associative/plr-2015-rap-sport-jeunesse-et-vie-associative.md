@@ -3399,11 +3399,11 @@ SUBVENTIONS AUX OPÉRATEURS
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASC - Agence du Service Civique (P163) | 148 402 | 148 402 | 173 890 | 173 890 |
-| + ubventions pour charges de service public | 148 402 | 148 402 | 173 890 | 173 890 |
+| ubventions pour charges de service public | 148 402 | 148 402 | 173 890 | 173 890 |
 | NJEP - Institut national de la jeunesse et de l'éducation opulaire (P163) | 3 291 | 3 291 | 1 291 | 1 291 |
-| + ubventions pour charges de service public | 3 291 | 3 291 | 1 291 | 1 291 |
-| + otal des subventions pour charges de service public | 151 693 | 151 693 | 175 181 | 175 181 |
-| + otal des dotations en fonds propres otal des transferts | 0 | 0 | 0 | 0 |
+| ubventions pour charges de service public | 3 291 | 3 291 | 1 291 | 1 291 |
+| otal des subventions pour charges de service public | 151 693 | 151 693 | 175 181 | 175 181 |
+| otal des dotations en fonds propres otal des transferts | 0 | 0 | 0 | 0 |
 | otal général | 151 693 | 151 693 | 175 181 | 175 181 |
 <!-- /tableau -->
 
@@ -3902,7 +3902,7 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- |
 | Communication pour la promotion du service civique | 223 | 3 974 |  |  | 4 197 |
 | + | 174 | 3 295 | 6 | 0 | 3 475 |
-| + contrôle et évaluation du service civique | 275 | 751 |  |  | 1 026 |
+| contrôle et évaluation du service civique | 275 | 751 |  |  | 1 026 |
 | + | 286 | 214 | 0 | 0 | 500 |
 | Développement quantitatif et qualitatif de l'offre des missions de SC | 771 | 572 |  |  | 1 343 |
 | + | 388 | 303 | 6 | 0 | 697 |

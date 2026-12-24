@@ -1787,9 +1787,9 @@ ayant préparé un baccalauréat professionnel (régression de deuxième étape)
 | Effet d’une hausse d’un point de suivre une formation par l’apprentissage | Effet d’une hausse d’un point de suivre une formation par l’apprentissage | À 6 mois | À 12 mois | À 18 mois |
 | --- | --- | --- | --- | --- |
 | Instrument de la distance | Emploi | -0,28 | -0,05 | 0,00 |
-| + au lieu d’inscription | Emploi en CDI | 0,00 | 0,11 | 0,08 |
+| au lieu d’inscription | Emploi en CDI | 0,00 | 0,11 | 0,08 |
 | Instrument de la distance | Emploi | -0,25 | -0,04 | -0,07 |
-| + au lieu de formation | Emploi en CDI | -0,01 | 0,08 | 0,04 |
+| au lieu de formation | Emploi en CDI | -0,01 | 0,08 | 0,04 |
 <!-- /tableau -->
 
 *** significatif au seuil de 1 %, ** 5 %, * 10 %. N = 60 543.

@@ -1160,10 +1160,10 @@ Tableau 2  Répartition des consultations mémoire selon le statut de l’étab
 |  | Établissements publics | dont CHR | dont CH | Établissements privés à but non lucratif | Établissements privés à but lucratif | Ensemble des établissements |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’entités ayant une consultation mémoire, dont : | 453 | 77 | 345 | 48 | 30 | 531 |
-| + consultation mémoire labellisée1 | 381 | 70 | 292 | 39 | 14 | 434 |
+| consultation mémoire labellisée1 | 381 | 70 | 292 | 39 | 14 | 434 |
 | File active, dont : | 241 781 | 99 664 | 130 648 | 18 400 | 17 495 | 277 676 |
-| + nouveaux patients | 115 580 | 43 948 | 66 263 | 9 310 | 6 555 | 131 445 |
-| + patients de consultation labellisée1 | 189 632 | 60 830 | 123 579 | 16 416 | 7 414 | 213 462 |
+| nouveaux patients | 115 580 | 43 948 | 66 263 | 9 310 | 6 555 | 131 445 |
+| patients de consultation labellisée1 | 189 632 | 60 830 | 123 579 | 16 416 | 7 414 | 213 462 |
 | Groupe de parole destiné aux aidants | 192 | 36 | 142 | 16 | 8 | 216 |
 <!-- /tableau -->
 
@@ -2102,12 +2102,12 @@ Tableau 3  Activité des établissements de santé pour 100 habitants en 2023
 
 |  |  | Guadeloupe | Martinique | Guyane | La Réunion | Mayotte | France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Séjours | MCO1 | 12,9 | 11,6 | 12,3 | 13,5 | 8,2 | 13,5 |
-| + d’hospitalisation | Psychiatrie2 | 0,6 | 0,5 | 0,3 | 0,7 | 0,1 | 0,8 |
-| + complète | SMR3 | 1,7 | 1,6 | 0,3 | 0,7 | 0,1 | 1,3 |
-| Journées | MCO | 12,8 | 9,7 | 5,4 | 11,5 | 2,0 | 14,8 |
-| + d’hospitalisation | Psychiatrie | 3,1 | 5,2 | 1,1 | 4,5 | 0,0 | 6,0 |
-| + partielle | SMR | 10,6 | 3,2 | 11,4 | 21,4 | 0,0 | 7,8 |
+| Séjours d’hospitalisation complète | MCO1 | 12,9 | 11,6 | 12,3 | 13,5 | 8,2 | 13,5 |
+| + | Psychiatrie2 | 0,6 | 0,5 | 0,3 | 0,7 | 0,1 | 0,8 |
+| + | SMR3 | 1,7 | 1,6 | 0,3 | 0,7 | 0,1 | 1,3 |
+| Journées d’hospitalisation partielle | MCO | 12,8 | 9,7 | 5,4 | 11,5 | 2,0 | 14,8 |
+| + | Psychiatrie | 3,1 | 5,2 | 1,1 | 4,5 | 0,0 | 6,0 |
+| + | SMR | 10,6 | 3,2 | 11,4 | 21,4 | 0,0 | 7,8 |
 <!-- /tableau -->
 
 MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médicaux et de réadaptation. 1. Y compris les bébés mort-nés, non compris les nouveau-nés restés auprès de leur mère. 2. Disciplines de psychiatrie générale, infanto-juvénile et pénitentiaire. Les séjours d’hospitalisation complète décomptés dans ce tableau sont les séjours d’hospitalisation à plein temps : les autres formes de prises en charge à temps complet (accueil familial thérapeutique, appartement thérapeutique…) ne sont pas comptabilisées. 3. Y compris les maisons d’enfants à caractère sanitaire (MECS) temporaires. Note > L’activité comptabilisée est celle des établissements situés sur ces aires. Les hospitalisations des habitants des DROM effectuées en France métropolitaine apparaissent dans la colonne France métropolitaine. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Sources > ATIH, PMSI-MCO et PMSI-SMR 2023, traitements DREES ; DREES, SAE 2023, traitements DREES, pour la psychiatrie ; Insee, estimation de la population au 1er janvier 2023.
@@ -2332,14 +2332,14 @@ Tableau 2  Nombre de séjours par discipline d’équipement selon le statut de
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hospitalisation de plus d’un jour |  |  |  |  |  |  |  |  |
 | › Séjours classés en médecine, dont : | 4 579 | 0,1 | 512 | 4,5 | 883 | 1,6 | 5 975 | 0,7 |
-| + séjours de techniques peu invasives | 396 | 2,9 | 80 | 8,6 | 278 | 6,5 | 754 | 4,8 |
+| › séjours de techniques peu invasives | 396 | 2,9 | 80 | 8,6 | 278 | 6,5 | 754 | 4,8 |
 | › Séjours classés en chirurgie | 1 199 | 2,6 | 225 | 5,5 | 980 | 3,3 | 2 404 | 3,2 |
 | › Séjours classés en obstétrique | 624 | -4,9 | 61 | -3,7 | 139 | -11,4 | 824 | -6,0 |
 | Total | 6 403 | 0,0 | 799 | 4,1 | 2 002 | 1,4 | 9 203 | 0,7 |
 | Nouveau-nés restés auprès de leur mère (classés en médecine) | 420 | -6,4 | 48 | -4,4 | 105 | -11,9 | 573 | -7,3 |
 | Hospitalisation de moins d’un jour |  |  |  |  |  |  |  |  |
 | › Séjours classés en médecine, dont : | 2 890 | 7,2 | 648 | 9,3 | 2 368 | 3,9 | 5 906 | 6,1 |
-| + séjours de techniques peu invasives | 801 | 9,1 | 336 | 10,6 | 1 869 | 6,6 | 3 006 | 7,7 |
+| › séjours de techniques peu invasives | 801 | 9,1 | 336 | 10,6 | 1 869 | 6,6 | 3 006 | 7,7 |
 | › Séjours classés en chirurgie | 952 | 12,0 | 377 | 14,0 | 2 459 | 13,8 | 3 788 | 13,3 |
 | › Séjours classés en obstétrique | 234 | 1,3 | 12 | 0,2 | 27 | -4,0 | 274 | 0,7 |
 | Total | 4 075 | 7,9 | 1 038 | 10,9 | 4 854 | 8,6 | 9 967 | 8,6 |
@@ -5378,15 +5378,15 @@ En milliards d’euros
 | Total du budget principal – somme des comptes de produits de classe 7 | 74,4 | 79,6 | 85,1 | 88,7 | 93,7 |
 | Total du budget principal selon la nomenclature de l’EPRD, dont : | 77,6 | 83,4 | 88,9 | 93,1 | 99,4 |
 | titre 1 : produits versés par l’Assurance maladie | 58,3 | 64,5 | 68,9 | 71,8 | 75,9 |
-| + titre 2 : produits à la charge des patients, organismes complémentaires, État | 5,5 | 4,9 | 5,2 | 5,6 | 5,8 |
-| + titre 3 : autres produits | 13,7 | 14,0 | 14,8 | 15,7 | 17,7 |
+| titre 2 : produits à la charge des patients, organismes complémentaires, État | 5,5 | 4,9 | 5,2 | 5,6 | 5,8 |
+| titre 3 : autres produits | 13,7 | 14,0 | 14,8 | 15,7 | 17,7 |
 | Charges |  |  |  |  |  |
 | Total du budget principal – somme des comptes de charges de classe 6 | 75,1 | 79,8 | 85,4 | 89,7 | 95,6 |
 | Total du budget principal selon la nomenclature de l’EPRD, dont : | 78,2 | 83,6 | 89,3 | 94,1 | 101,3 |
 | titre 1 : charges de personnel | 47,6 | 51,3 | 54,9 | 57,9 | 60,8 |
-| + titre 2 : charges à caractère médical | 16,0 | 17,1 | 18,8 | 19,9 | 21,0 |
-| + titre 3 : charges à caractère hôtelier et général | 7,8 | 8,1 | 8,5 | 9,0 | 12,0 |
-| + titre 4 : charges d’amortissement, de provisions financières et exceptionnelles | 6,9 | 7,2 | 7,1 | 7,3 | 7,5 |
+| titre 2 : charges à caractère médical | 16,0 | 17,1 | 18,8 | 19,9 | 21,0 |
+| titre 3 : charges à caractère hôtelier et général | 7,8 | 8,1 | 8,5 | 9,0 | 12,0 |
+| titre 4 : charges d’amortissement, de provisions financières et exceptionnelles | 6,9 | 7,2 | 7,1 | 7,3 | 7,5 |
 <!-- /tableau -->
 
 EPRD : état prévisionnel des recettes et des dépenses. Champ > France (incluant Saint-Martin et Saint-Barthélemy), hors SSA. Sources > DGFiP, traitements DREES.
@@ -5959,27 +5959,27 @@ Tableau 1  Compte de résultat des cliniques privées depuis 2018
 | Chiffre d’affaires (en % des recettes) | 93,3 | 94,1 | 89,8 | 89,7 | 89,0 | 90,5 |
 | Dépenses (en % des recettes) | -97,2 | -97,0 | -95,9 | -94,8 | -95,6 | -96,8 |
 | Achats et charges de gestion courante (en % des recettes), dont : | -45,1 | -45,9 | -45,3 | -44,9 | -45,5 | -47,1 |
-| + achats consommés | -18,2 | -18,4 | -18,1 | -18,6 | -18,7 | -19,9 |
-| + autres achats et charges externes | -26,9 | -27,5 | -27,2 | -26,3 | -26,7 | -27,3 |
+| achats consommés | -18,2 | -18,4 | -18,1 | -18,6 | -18,7 | -19,9 |
+| autres achats et charges externes | -26,9 | -27,5 | -27,2 | -26,3 | -26,7 | -27,3 |
 | Frais de personnel (en % des recettes), dont : | -40,0 | -39,6 | -39,7 | -39,4 | -39,3 | -39,2 |
-| + salaires bruts | -28,9 | -28,9 | -29,0 | -28,3 | -28,1 | -28,1 |
-| + cotisations sociales | -11,1 | -10,8 | -10,6 | -11,1 | -11,1 | -11,0 |
+| salaires bruts | -28,9 | -28,9 | -29,0 | -28,3 | -28,1 | -28,1 |
+| cotisations sociales | -11,1 | -10,8 | -10,6 | -11,1 | -11,1 | -11,0 |
 | Fiscalité liée à l’exploitation (en % des recettes), dont : | -4,0 | -3,6 | 0,3 | 0,9 | 1,0 | -0,2 |
-| + impôts, taxes et versements assimilés | -5,2 | -4,9 | -4,9 | -4,6 | -4,5 | -4,3 |
-| + subventions d’exploitation | 1,2 | 1,3 | 5,2 | 5,5 | 5,5 | 4,0 |
+| impôts, taxes et versements assimilés | -5,2 | -4,9 | -4,9 | -4,6 | -4,5 | -4,3 |
+| subventions d’exploitation | 1,2 | 1,3 | 5,2 | 5,5 | 5,5 | 4,0 |
 | Excédent brut d’exploitation (en % des recettes) | 4,5 | 5,1 | 5,3 | 6,4 | 5,2 | 3,9 |
 | Résultat courant de fonctionnement (en % des recettes) | 4,5 | 5,0 | 5,2 | 6,3 | 5,1 | 3,9 |
 | Autres opérations d’exploitation (en % des recettes) | 2,1 | 1,9 | 2,5 | 2,4 | 2,7 | 2,5 |
 | Dotations nettes aux amortissements (en % des recettes) | -3,9 | -3,9 | -3,9 | -3,7 | -3,8 | -3,9 |
 | Résultat d’exploitation (en % des recettes), dont : | 2,7 | 3,2 | 3,9 | 5,1 | 4,1 | 2,6 |
-| + produits d’exploitation | 97,4 | 98,0 | 98,1 | 98,2 | 97,9 | 97,5 |
-| + charges d’exploitation | -94,7 | -94,8 | -94,2 | -93,1 | -93,8 | -95,0 |
+| produits d’exploitation | 97,4 | 98,0 | 98,1 | 98,2 | 97,9 | 97,5 |
+| charges d’exploitation | -94,7 | -94,8 | -94,2 | -93,1 | -93,8 | -95,0 |
 | Résultat financier (en % des recettes), dont : | 0,3 | 0,2 | 0,2 | 0,1 | 0,2 | 0,3 |
-| + produits financiers | 0,8 | 0,8 | 0,6 | 0,4 | 0,6 | 1,2 |
-| + charges financières | -0,5 | -0,6 | -0,4 | -0,3 | -0,4 | -0,8 |
+| produits financiers | 0,8 | 0,8 | 0,6 | 0,4 | 0,6 | 1,2 |
+| charges financières | -0,5 | -0,6 | -0,4 | -0,3 | -0,4 | -0,8 |
 | Résultat exceptionnel (en % des recettes), dont : | -0,2 | -0,4 | -0,1 | 0,0 | 0,2 | 0,3 |
-| + produits exceptionnels | 1,8 | 1,2 | 1,3 | 1,4 | 1,5 | 1,3 |
-| + charges exceptionnelles | -2,0 | -1,6 | -1,4 | -1,4 | -1,4 | -1,0 |
+| produits exceptionnels | 1,8 | 1,2 | 1,3 | 1,4 | 1,5 | 1,3 |
+| charges exceptionnelles | -2,0 | -1,6 | -1,4 | -1,4 | -1,4 | -1,0 |
 | Participation des salariés (en % des recettes) | -0,3 | -0,4 | -0,4 | -0,6 | -0,4 | -0,4 |
 | Impôts sur les bénéfices (en % des recettes) | -0,6 | -1,0 | -1,1 | -1,2 | -1,1 | -0,9 |
 | Résultat net (en % des recettes) | 1,9 | 1,6 | 2,6 | 3,4 | 3,0 | 1,8 |

@@ -6437,23 +6437,22 @@ en €
 | Milieux et espaces marins | CEDRE et plan POLMAR | Lutte contre les pollutions plastiques en mer | 18 | 300 000 |
 | › | Récifs coralliens | Protection des récifs coralliens et écosystèmes marins | 37 | 300 000 |
 | › | Plan d’action espèces marines | Protection des cétacés et des tortues | 43 | 300 000 |
-| + sous-total |  |  |  | 900 000 |
+| › sous-total |  |  |  | 900 000 |
 | › Eau | Domaine public fluvial non navigable | Continuité des cours d’eaux | 39 | 300 000 |
 | › | Préservation des zones humides et des milieux aquatiques | Restauration de zones humides en outre-mer et valorisation des usages agricoles en zones humides | 5 | 300 000 |
-| + sous-total |  |  |  | 600 000 |
+| › sous-total |  |  |  | 600 000 |
 |  | Réserves naturelles nationales | Création de réserves naturelles nationales | 35 | 500 000 |
 | › |  | Stratégie de création des aires protégées | 35 | 500 000 |
 | › Trames verte et bleue et espaces | Trames verte et | Restauration des continuités écologiques | 39 | 1 000 000 |
-| › protégés | bleue et schémas |  |  |  |
-| + | de cohérence écologique | Nature en ville : opérations innovantes | 1 et 2 | 500 000 |
+| › protégés | bleue et schémas de cohérence écologique | Nature en ville : opérations innovantes | 1 et 2 | 500 000 |
 |  | Parcs nationaux | Création du parc national des feuillus en plaine | 36 | 2 500 000 |
-| + sous-total |  |  |  | 5 000 000 |
+| sous-total |  |  |  | 5 000 000 |
 | › Connaissance et préservation de la biodiversité | Acquisition des connaissances | Connaissance en matière de biodiversité terrestre | 51 | 300 000 |
 | › |  | Gestion adaptative des espèces chassables | 44 | 200 000 |
 | › | Mobilisation des actions en faveur de la biodiversité | Campagnes de communication en faveur de la biodiversité | 77 à 81 | 2 000 000 |
 | › | Lutte contre les espèces exotiques envahissantes | Actions de préventions contre les espèces exotiques envahissantes | 45 | 500 000 |
 | › | Plans d’actions espèces terrestres | Mise en place de plans nationaux d’action en Outre-Mer | 42 | 500 000 |
-| + sous-total total |  |  |  | 3 500 000 |
+| › sous-total total |  |  |  | 3 500 000 |
 | + |  |  |  | 10 000 000 |
 <!-- /tableau -->
 
@@ -15679,13 +15678,13 @@ ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
-| Restauration collective |  | 7 206 516 |  | 7 206 516 |
-| + ogement, prêt immobilier |  | 100 000 |  | 100 000 |
-| + amille dont arbre de Noël, entre de vacances, colonies |  | 1 800 000 |  | 1 800 000 |
+| Restauration collective ogement, prêt immobilier |  | 7 206 516 |  | 7 206 516 |
+| + |  | 100 000 |  | 100 000 |
+| amille dont arbre de Noël, entre de vacances, colonies |  | 1 800 000 |  | 1 800 000 |
 | Œuvres sociales, prêts ociaux, secours et soutien de oute nature (juridique, mutuelle, etc,) |  | 5 206 000 |  | 5 206 000 |
 | Santé (soins et prévention) |  | 2 453 570 |  | 2 453 570 |
 | Autres |  | 970 000 |  | 970 000 |
-| + otal |  | 17 736 086 |  | 17 736 086 |
+| otal |  | 17 736 086 |  | 17 736 086 |
 <!-- /tableau -->
 
 Il est à noter que les dépenses d’action sociale mentionnées ci-dessus sont relatives aux emplois relevant du ministère de la transition écologique et solidaire (MTES) et du ministère de la cohésion des territoires et des relations avec les collectivités territoriales (MCTRCT).

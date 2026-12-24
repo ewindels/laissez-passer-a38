@@ -2378,11 +2378,11 @@ Proportion d’assurés ayant validé des trimestres l’année même ou l’ann
 | Année de validation au titre | Hommes › 2007 | Hommes › 2008 | Hommes › 2009 | Hommes › 2010 | Femmes › 2007 | Femmes › 2008 | Femmes › 2009 | Femmes › 2010 | Ensemble › 2007 | Ensemble › 2008 | Ensemble › 2009 | Ensemble › 2010 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | de salaires | 33,6 | 36,5 | 31,8 | 36,9 | 24,3 | 25,8 | 25,0 | 29,0 | 29,1 | 31,3 | 28,2 | 32,8 | Accrois-sement |
-| + d’un autre régime | 17,1 | 17,1 | 15,9 | 16,6 | 13,1 | 13,2 | 12,3 | 12,9 | 15,2 | 15,2 | 14,0 | 14,6 |  |
-| + du chômage | 18,2 | 15,5 | 17,0 | 15,9 | 16,9 | 14,6 | 14,5 | 13,7 | 17,6 | 15,0 | 15,7 | 14,7 |  |
-| + de l’invalidité | 5,8 | 6,1 | 7,4 | 6,5 | 5,6 | 5,8 | 6,2 | 5,7 | 5,7 | 5,9 | 6,7 | 6,1 |  |
+| d’un autre régime | 17,1 | 17,1 | 15,9 | 16,6 | 13,1 | 13,2 | 12,3 | 12,9 | 15,2 | 15,2 | 14,0 | 14,6 |  |
+| du chômage | 18,2 | 15,5 | 17,0 | 15,9 | 16,9 | 14,6 | 14,5 | 13,7 | 17,6 | 15,0 | 15,7 | 14,7 |  |
+| de l’invalidité | 5,8 | 6,1 | 7,4 | 6,5 | 5,6 | 5,8 | 6,2 | 5,7 | 5,7 | 5,9 | 6,7 | 6,1 |  |
 | de la maladie aucun | 1,1 | 1,1 | 1,2 | 1,0 | 1,0 | 1,0 | 1,0 | 0,9 | 1,0 | 1,1 | 1,1 | 1,0 |  |
-| + trimestre validé | 24,3 | 23,9 | 26,8 | 23,2 | 39,2 | 39,6 | 41,1 | 37,8 | 31,4 | 31,5 | 34,3 | 30,8 |  |
+| trimestre validé | 24,3 | 23,9 | 26,8 | 23,2 | 39,2 | 39,6 | 41,1 | 37,8 | 31,4 | 31,5 | 34,3 | 30,8 |  |
 | Ensemble | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |  |
 <!-- /tableau -->
 
@@ -2460,11 +2460,11 @@ Finalité : l’indicateur proposé suit le nombre de demandeurs d’emploi inde
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Demandeurs d’emploi et dispensés de |  |  |  |  |  |  |  |  |  |  |
 | recherche d’emploi indemnisés de 55 ans et plus* | 554,8 | 561,6 | 565,0 | 530,2 | 495,0 | 461,5 | 465,4 | 455,7 | n.d. |  |
-| + chômage Régime d’assurance | 412,0 | 414,8 | 411,0 | 352,2 | 312,7 | 288,1 | 302,9 | 308,9 | n.d. |  |
-| + nationale Régime de solidarité | 142,8 | 146,8 | 154,0 | 178,0 | 182,3 | 173,5 | 162,5 | 146,8 | n.d. | Réduction |
+| chômage Régime d’assurance | 412,0 | 414,8 | 411,0 | 352,2 | 312,7 | 288,1 | 302,9 | 308,9 | n.d. |  |
+| nationale Régime de solidarité | 142,8 | 146,8 | 154,0 | 178,0 | 182,3 | 173,5 | 162,5 | 146,8 | n.d. | Réduction |
 | dont dispensés de recherche d’emploi | 401,1 | 407,0 | 411,3 | 399,0 | 371,8 | 315,6 | 268,6 | 208,4 | 161,7 |  |
-| + chômage Régime d’assurance | 272,5 | 274,6 | 271,1 | 235,4 | 201,0 | 159,2 | 135,5 | 103,6 | 86,6 |  |
-| + nationale Régime de solidarité | 128,5 | 132,4 | 140,2 | 163,6 | 170,9 | 156,4 | 133,2 | 104,8 | 75,1 |  |
+| chômage Régime d’assurance | 272,5 | 274,6 | 271,1 | 235,4 | 201,0 | 159,2 | 135,5 | 103,6 | 86,6 |  |
+| nationale Régime de solidarité | 128,5 | 132,4 | 140,2 | 163,6 | 170,9 | 156,4 | 133,2 | 104,8 | 75,1 |  |
 
 * en milliers, au 31 décembre Source : Pôle emploi - Unedic, fichier national des ASSEDIC (FNA), statistiques avec recul ; sauf * : donnée provisoires estimée sur un champ restreint (cf. précisions méthodologiques). Champ : France métropolitaine.
 <!-- /tableau -->

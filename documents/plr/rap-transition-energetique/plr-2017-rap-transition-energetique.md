@@ -909,10 +909,10 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | itre 6 – Dépenses d’intervention | 357 226 631 | 1 303 000 000 | 1 343 494 882 | 357 226 631 | 1 303 000 000 | 1 343 494 882 |
-| + ransferts aux entreprises | 357 226 631 | 1 303 000 000 | 1 343 494 882 | 357 226 631 | 1 303 000 000 | 1 343 494 882 |
+| ransferts aux entreprises | 357 226 631 | 1 303 000 000 | 1 343 494 882 | 357 226 631 | 1 303 000 000 | 1 343 494 882 |
 | Total hors FDC et ADP |  | 1 303 000 000 |  |  | 1 303 000 000 |  |
 | uvertures et annulations (*) |  | \+41 367 893 |  |  | \+41 367 893 |  |
-| + otal (*) | 357 226 631 | 1 344 367 893 | 1 343 494 882 | 357 226 631 | 1 344 367 893 | 1 343 494 882 |
+| otal (*) | 357 226 631 | 1 344 367 893 | 1 343 494 882 | 357 226 631 | 1 344 367 893 | 1 343 494 882 |
 <!-- /tableau -->
 
 (*) y.c. FDC et ADP

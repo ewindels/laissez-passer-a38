@@ -284,7 +284,7 @@ Aujourd’hui, l’État ne finance plus par crédits budgétaires que les seule
 | Aide à domicile employée par une association ou une entreprise auprès d'une personne fragile | 1 124 | 1 105 |  | 1 228 |  |
 | ** |  |  |  |  |  |
 | ACCRE | 644 |  | 794 |  | 410 |
-| + prise en charge d’une fraction des cotisations vieillesse des artistes-auteurs | 0 |  | 18 |  | 18 |
+| prise en charge d’une fraction des cotisations vieillesse des artistes-auteurs | 0 |  | 18 |  | 18 |
 | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 866 | 824 |  | 849 |  |
 | Déduction forfaitaire service à la personne | 410 |  | 406 |  | 410 |
 | Exonération travailleurs occasionnels demandeurs d'emploi * | 135 |  | 117 |  | 127 |
@@ -310,7 +310,7 @@ Aujourd’hui, l’État ne finance plus par crédits budgétaires que les seule
 | Déduction forfaitaire service à la personne dans les DOM (3,50€ par heure) | 20 |  | 20 |  | 20 |
 | Zones de restructuration de la défense (ZRD) | 2 |  | 2 |  | 1 |
 | PLAN D'URGENCE FACE A LA CRISE SANITAIRE |  | 5 192 |  | 0 |  |
-| + exonérations et aide au paiement |  |  | 5 192 |  | 0 |
+| exonérations et aide au paiement |  |  | 5 192 |  | 0 |
 | Exonérations de cotisations sociales compensées | 6 247 |  | 11 529 |  | 6 271 |
 
 * Depuis 2019, la compensation du dispositif TO-DE dispositif est assurée conjointement par des crédits budgétaires et par l’affectation d’un montant de TVA, ce dernier n’est pas pris en compte dans ce tableau. ** Seule une partie de ces exonérations concerne les régimes obligatoires de base de sécurité sociale (ROBSS), le périmètre est ainsi plus large que celui du même tableau publié dans les annexe 5 et 6 du PLFSS. Le dispositif contrat d’apprentissage a également bénéficié d’un financement sous forme de recette de TVA en 2019 (77 M€) non pris en compte dans ce tableau. *** ces versements n'apparaissent pas dans le tableau des annexes 5 et 6 du PLFSS. Ils sont agrégés à d’autres exonérations (respectivement à Exonération de cotisations AF pour les entreprises maritimes et Entreprises en outre-mer). **** L’exonération Ateliers chantiers d'insertion – ACI a bénéficié d’un financement sous forme de recette de TVA en 2019 (7 M€) non pris en compte dans ce tableau.

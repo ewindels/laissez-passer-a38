@@ -746,13 +746,13 @@ La répartition des dépenses par type d’équipement est la suivante :
 | Dépenses de maintien en condition opérationnelle (titre 3) (en €) | AE | CP |
 | --- | --- | --- |
 | radars fixes | 26 455 789 | 25 688 901 |
-| + radars fixes discriminants | 2 242 454 | 2 731 337 |
-| + radars mobiles et mobiles-mobiles (dont véhicules) | 6 870 358 | 6 497 280 |
-| + radars de franchissement de feux rouges | 4 042 891 | 3 103 610 |
+| radars fixes discriminants | 2 242 454 | 2 731 337 |
+| radars mobiles et mobiles-mobiles (dont véhicules) | 6 870 358 | 6 497 280 |
+| radars de franchissement de feux rouges | 4 042 891 | 3 103 610 |
 | radars de franchissement de passages à niveau | 560 215 | 434 345 |
-| + radars « vitesse moyenne » | 4 339 160 | 2 359 360 |
-| + radars pédagogiques | 2 846 802 | 3 146 974 |
-| + abonnement-consommation téléphoniques | 3 433 067 | 3 395 320 |
+| radars « vitesse moyenne » | 4 339 160 | 2 359 360 |
+| radars pédagogiques | 2 846 802 | 3 146 974 |
+| abonnement-consommation téléphoniques | 3 433 067 | 3 395 320 |
 <!-- /tableau -->
 
 \2. Déploiement des nouveaux dispositifs de contrôle : 1,2 M€ en AE et 2,8 M€ en CP Le poste « déploiement de nouveaux dispositifs » permet le financement :
@@ -769,12 +769,12 @@ La répartition des dépenses par type d’équipement est la suivante :
 | Dépenses de déploiement des nouveaux dispositifs (titre 3) (en €) | AE | CP |
 | --- | --- | --- |
 | radars fixes | 7 186 | 510 472 |
-| + radars fixes discriminants | 5 404 | 500 350 |
-| + radars mobiles et mobiles-mobiles (dont véhicules) | 71 273 | 59 860 |
-| + radars « vitesse moyenne » | 507 477 | 838 700 |
+| radars fixes discriminants | 5 404 | 500 350 |
+| radars mobiles et mobiles-mobiles (dont véhicules) | 71 273 | 59 860 |
+| radars « vitesse moyenne » | 507 477 | 838 700 |
 | radars « passages à niveau » | 58 216 | 100 873 |
-| + radars pédagogiques |  | 464 070 |
-| + déploiement - téléphonie | 584 405 | 291 469 |
+| radars pédagogiques |  | 464 070 |
+| déploiement - téléphonie | 584 405 | 291 469 |
 <!-- /tableau -->
 
 ### 3. Pilotage : 30,2 M€ en AE et 20,8 M€ en CP
@@ -804,13 +804,13 @@ La prévision au titre du pilotage avait été fixée à 20,7 M€ en AE=CP sur 
 | Dépenses de pilotage (titre 3) (en €) | AE | CP |
 | --- | --- | --- |
 | radars fixes | 18 214 376 | 11 425 289 |
-| + radars fixes discriminants | 3 707 271 | 2 166 906 |
-| + radars mobiles et mobiles-mobiles | 592 732 | 340 386 |
-| + radars feux rouges | 2 272 236 | 2 509 635 |
+| radars fixes discriminants | 3 707 271 | 2 166 906 |
+| radars mobiles et mobiles-mobiles | 592 732 | 340 386 |
+| radars feux rouges | 2 272 236 | 2 509 635 |
 | radars passages à niveau | 419 440 | 353 216 |
-| + radars de contrôle de vitesse moyenne | 963 390 | 606 829 |
-| + radars pédagogiques | 345 775 | 800 698 |
-| + pilotage téléphonie | 1 718 752 | 851 686 |
+| radars de contrôle de vitesse moyenne | 963 390 | 606 829 |
+| radars pédagogiques | 345 775 | 800 698 |
+| pilotage téléphonie | 1 718 752 | 851 686 |
 <!-- /tableau -->
 
 À ces dépenses s’ajoutent celles relatives à l’assistance à maîtrise d’ouvrage au profit de la délégation à la sécurité et à la circulation routières (DSCR) pour un montant global de 1,9 M€ en AE et 1,8 M€ en CP.

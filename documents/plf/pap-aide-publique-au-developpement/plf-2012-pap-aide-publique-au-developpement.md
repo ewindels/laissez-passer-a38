@@ -611,11 +611,11 @@ Source de données : DG Trésor/Banques multilatérales de développement. Le ca
 | Institution | Année | Afrique subsaharienne › Montant en M€ | Afrique subsaharienne › % | Pays les moins avancés › Montant en M€ | Pays les moins avancés › % |
 | --- | --- | --- | --- | --- | --- |
 | Agence internationale de développement | 2009 | 4 195,50 | 57,81% | 3 582,50 | 49,36% |
-| + (Banque mondiale) | 2010 | 3 803,30 | 57,69% | 3 813,90 | 57,85% |
+| (Banque mondiale) | 2010 | 3 803,30 | 57,69% | 3 813,90 | 57,85% |
 | Fonds africain de développement | 2009 | 1 064,97 | 100,00% | 797,58 | 74,89% |
-| + (Banque africaine de développement) | 2010 | 1 085,66 | 100,00% | 825,85 | 76,07% |
-| Fonds asiatique de développement | 2009 |  | - | 870,48 | 53,09% |
-| + (Banque asiatique de développement) | 2010 |  | - | 897,00 | 49,39% |
+| (Banque africaine de développement) | 2010 | 1 085,66 | 100,00% | 825,85 | 76,07% |
+| Fonds asiatique de développement (Banque asiatique de développement) | 2009 |  | - | 870,48 | 53,09% |
+| + | 2010 |  | - | 897,00 | 49,39% |
 | Fonds des opérations spéciales et Facilités de financement intermédiaire (Banque interaméricaine de développement) | 2009 |  | - | 87,61 | 61,12% |
 | + | 2010 |  | - | 189,51 | 69,41% |
 | Fonds international de développement agricole | 2009 | 161,22 | 54,35% | 207,83 | 70,06% |

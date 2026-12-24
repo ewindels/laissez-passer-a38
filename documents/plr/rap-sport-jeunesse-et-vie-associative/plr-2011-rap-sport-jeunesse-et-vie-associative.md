@@ -3935,7 +3935,7 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 | Méditerranéennes II ) |  |  |  |  |  |
 | Subvention UE - Programme européen Jeunesse en action (PEJA) | 721 | 90 | 9 009 | 0 | 9 820 |
 | + | 688 | 90 | 8 563 | 0 | 9 341 |
-| + suvbvention UE - contribution au fonctionnement général | 0 | 75 | 0 | 0 | 75 |
+| suvbvention UE - contribution au fonctionnement général | 0 | 75 | 0 | 0 | 75 |
 | + | 24 | 148 | 0 | 0 | 172 |
 | Total des crédits prévus | 3 598 | 587 | 9 666 | 29 | 13 880 |
 | Total des crédits consommés | 3 232 | 660 | 9 531 | 28 | 13 451 |

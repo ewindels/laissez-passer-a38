@@ -207,11 +207,11 @@ Tableau n° 2 :  reconstitution du chiffrage des dépenses fiscales pour 2022 et
 | en M€ | 2022 | 2023 |
 | --- | --- | --- |
 | (1) Total des dépenses fiscales PLF 2023 (ancienne convention) | 94 230 | 89 078 |
-| + (2) dont TVA | 20 504 | 21 356 |
-| + (3) réévaluation TVA nouvelle convention | 10 557 | 9 954 |
-| + (4) révision chiffrage TVA (évolution spontanée, mesures nouvelles, changements de méthode) | -237 | -271 |
+| (2) dont TVA | 20 504 | 21 356 |
+| (3) réévaluation TVA nouvelle convention | 10 557 | 9 954 |
+| (4) révision chiffrage TVA (évolution spontanée, mesures nouvelles, changements de méthode) | -237 | -271 |
 | (5) Total des dépenses fiscales PLF 2024 (nouvelle convention) | 85 616 | 81 344 |
-| + (6) = (5) + (2) - (3) + ((2) – (3)) / (3) * (4) Total des dépenses fiscales PLF 2024 ancienne convention | 95 340 | 92 436 |
+| (6) = (5) + (2) - (3) + ((2) – (3)) / (3) * (4) Total des dépenses fiscales PLF 2024 ancienne convention | 95 340 | 92 436 |
 <!-- /tableau -->
 
 Source : PLF 2024, retraitements Cour des comptes
@@ -342,11 +342,11 @@ Tableau n° 6 :  le chiffrage du coût des dépenses fiscales d’un PLF à l’
 | En Md€ | 2018 | 2019 | 2020 | 2021 | 2022 (anc. conv. TVA) | 2023 (anc. conv. TVA) | 2022 (nvl. conv. TVA) | 2023 (nvl. conv. TVA) | 2024 (nvl. conv. TVA) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | chiffrage PLF N | 99,8 | 98,2 | 90,0 | 85,9 | 91,4 | 89,1 | n.c | 77,7 | 78,7 |
-| + révision PLF N+1 | \+0,4 | \+1,2 | -0,9 | \+4,4 | \+2,8 | \+3,4 | n.c | \+3,7 | n.c |
-| + chiffrage PLF N+1 | 100,2 | 99,4 | 89,1 | 90,3 | 94,2 | 92,4 | 84,3 | 81,3 | n.c |
-| + révision PLF N+2 par rapport à PLF N+1 | -1,2 | \+0,5 | \+ 3,6 | -0,7 | \+1,1 | n.c. | \+1,3 | n.c | n.c |
+| révision PLF N+1 | \+0,4 | \+1,2 | -0,9 | \+4,4 | \+2,8 | \+3,4 | n.c | \+3,7 | n.c |
+| chiffrage PLF N+1 | 100,2 | 99,4 | 89,1 | 90,3 | 94,2 | 92,4 | 84,3 | 81,3 | n.c |
+| révision PLF N+2 par rapport à PLF N+1 | -1,2 | \+0,5 | \+ 3,6 | -0,7 | \+1,1 | n.c. | \+1,3 | n.c | n.c |
 | écart total d’estimation par rapport au PLF N | -0,8 | \+1,7 | \+2,7 | \+3,7 | \+3,9 | n.c. | n.c | n.c | n.c |
-| + chiffrage final | 99,0 | 99,9 | 92,7 | 89,6 | 95,3 | n.c. | 85,6 | n.c | n.c |
+| chiffrage final | 99,0 | 99,9 | 92,7 | 89,6 | 95,3 | n.c. | 85,6 | n.c | n.c |
 <!-- /tableau -->
 
 Source : PLF pour 2018, 2019, 2020, 2021, 2022, 2023 et 2024, retraitement Cour des comptes

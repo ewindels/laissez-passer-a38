@@ -4947,12 +4947,12 @@ Les crédits d’intervention déconcentrés en fonctionnement sont consacrés a
 | Structures non labellisées de création et de diffusion pluridisciplinaires | 3 710 554 | 48 | 5 500 | 850 000 | 103 725 |
 | Total aides aux lieux hors réseaux et labels | 33 198 967 | 355 | 2 000 | 1 795 000 | 109 102 |
 | Equipes conventionnées théâtres et domaines connexes | 21 798 092 | 322 | 40 000 | 4 456 528 | 227 410 |
-| + ensembles musicaux et vocaux conventionnés | 8 723 325 | 80 | 10 000 | 1 082 000 | 106 042 |
-| + compagnies chorégraphiques conventionnées | 3 612 236 | 47 | 18 000 | 561 200 | 79 898 |
+| ensembles musicaux et vocaux conventionnés | 8 723 325 | 80 | 10 000 | 1 082 000 | 106 042 |
+| compagnies chorégraphiques conventionnées | 3 612 236 | 47 | 18 000 | 561 200 | 79 898 |
 | Total aides aux équipes conventionnées | 34 133 652 | 449 | 10 000 | 4 456 528 | 137 784 |
 | équipes théâtre et domaines connexes non conventionnées | 5 917 800 | 322 | 12 667 | 774 877 | 104 972 |
-| + ensembles musicaux et vocaux non conventionnés | 3 239 361 | 218 | 13 000 | 425 000 | 83 682 |
-| + compagnies chorégraphiques non conventionnées | 4 053 768 | 212 | 9 190 | 578 589 | 91 572 |
+| ensembles musicaux et vocaux non conventionnés | 3 239 361 | 218 | 13 000 | 425 000 | 83 682 |
+| compagnies chorégraphiques non conventionnées | 4 053 768 | 212 | 9 190 | 578 589 | 91 572 |
 | Total aides aux équipes non conventionnées | 13 210 929 | 752 | 9 190 | 774 877 | 93 409 |
 | Soutien aux festivals de théâtre et domaines connexes | 1 595 772 | 62 | 75 000 | 967 200 | 176 550 |
 | Soutien aux festivals musicaux | 4 069 984 | 106 | 1 500 | 399 000 | 49 064 |
@@ -5032,17 +5032,17 @@ Action 01 - Crédits centraux (hors opérateurs) et crédits déconcentrés – 
 |  | <10% | <20% | <30% | <40% | <50% | <60% | <70% | <80% | <90% | <100% | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | moins de 5 k€ | 11 | 10 | 1 | 2 | 3 | 4 | 1 |  | 1 | 19 | 52 |
-| + entre 5 et 10 k€ | 28 | 23 | 31 | 25 | 18 | 16 | 6 | 7 | 1 | 99 | 254 |
-| + entre 10 et 15 k€ | 18 | 21 | 31 | 17 | 13 | 10 | 5 | 6 | 1 | 63 | 185 |
-| + entre 15 et 20 k€ | 12 | 28 | 18 | 19 | 9 | 11 | 14 | 4 | 1 | 39 | 155 |
+| entre 5 et 10 k€ | 28 | 23 | 31 | 25 | 18 | 16 | 6 | 7 | 1 | 99 | 254 |
+| entre 10 et 15 k€ | 18 | 21 | 31 | 17 | 13 | 10 | 5 | 6 | 1 | 63 | 185 |
+| entre 15 et 20 k€ | 12 | 28 | 18 | 19 | 9 | 11 | 14 | 4 | 1 | 39 | 155 |
 | entre 20 et 30 k€ | 12 | 24 | 30 | 17 | 21 | 13 | 16 | 8 | 2 | 85 | 228 |
-| + entre 30 et 40 € | 18 | 16 | 19 | 10 | 12 | 8 | 3 | 6 | 3 | 36 | 131 |
-| + entre 40 et 80 k€ | 42 | 32 | 49 | 50 | 51 | 48 | 40 | 16 | 19 | 122 | 469 |
-| + entre 80 et 100 k€ | 6 | 21 | 18 | 15 | 11 | 13 | 9 | 7 | 0 | 22 | 122 |
+| entre 30 et 40 € | 18 | 16 | 19 | 10 | 12 | 8 | 3 | 6 | 3 | 36 | 131 |
+| entre 40 et 80 k€ | 42 | 32 | 49 | 50 | 51 | 48 | 40 | 16 | 19 | 122 | 469 |
+| entre 80 et 100 k€ | 6 | 21 | 18 | 15 | 11 | 13 | 9 | 7 | 0 | 22 | 122 |
 | entre 100 et 300 k€ | 21 | 36 | 39 | 36 | 17 | 21 | 18 | 11 | 2 | 50 | 251 |
-| + entre 300 et 600 k€ | 4 | 4 | 23 | 19 | 14 | 13 | 2 | 1 | 1 | 17 | 98 |
-| + entre 600 et 1 000 k€ | 0 | 3 | 10 | 11 | 10 | 4 | 5 | 1 | 1 | 5 | 50 |
-| + plus de 1 000 k€ | 1 | 7 | 9 | 15 | 15 | 9 | 6 | 4 | 0 | 5 | 71 |
+| entre 300 et 600 k€ | 4 | 4 | 23 | 19 | 14 | 13 | 2 | 1 | 1 | 17 | 98 |
+| entre 600 et 1 000 k€ | 0 | 3 | 10 | 11 | 10 | 4 | 5 | 1 | 1 | 5 | 50 |
+| plus de 1 000 k€ | 1 | 7 | 9 | 15 | 15 | 9 | 6 | 4 | 0 | 5 | 71 |
 | Total | 173 | 225 | 278 | 236 | 194 | 170 | 125 | 71 | 32 | 562 | 2066 |
 <!-- /tableau -->
 
@@ -7675,20 +7675,20 @@ DEPENSES DE FONCTIONNEMENT Subventions pour charges de service public (catégori
 | dont titularisation des enseignants des ENSA | 5 000 000 |
 | Institut national du patrimoine | 5 940 816 |
 | École du Louvre | 1 866 022 |
-| + sous-total architecture et patrimoine | 55 864 446 |
+| sous-total architecture et patrimoine | 55 864 446 |
 | École nationale supérieure des beaux-arts | 7 053 769 |
 | École nationale supérieure des arts décoratifs | 10 977 040 |
 | École nationale supérieure de création industrielle | 3 605 651 |
 | Écoles d'art en région | 8 794 470 |
 | Académie de France à Rome | 4 755 660 |
-| + sous-total arts plastiques | 35 186 590 |
+| sous-total arts plastiques | 35 186 590 |
 | Conservatoire national supérieur d'art dramatique | 3 370 679 |
 | Conservatoire national supérieur de musique de Paris | 24 737 374 |
 | Conservatoire national supérieur de musique de Lyon | 12 460 886 |
 | Centre national du cirque | 3 174 251 |
-| + sous-total spectacle vivant | 43 743 192 |
-| + mise en œuvre de la loi n° 2012-347 du 12 mars 2012 | 3 203 363 |
-| + projets de communautés d'universités et d'établissements | 800 000 |
+| sous-total spectacle vivant | 43 743 192 |
+| mise en œuvre de la loi n° 2012-347 du 12 mars 2012 | 3 203 363 |
+| projets de communautés d'universités et d'établissements | 800 000 |
 | TOTAL | 138 797 590 |
 <!-- /tableau -->
 
@@ -7856,18 +7856,18 @@ Les dotations en fonds propres des établissements d’enseignement supérieur c
 | dont titularisation des enseignants des ENSA |  |
 | Institut national du patrimoine | 98 010 |
 | Ecole du Louvre | 245 025 |
-| + sous-total architecture et patrimoine | 2 843 035 |
+| sous-total architecture et patrimoine | 2 843 035 |
 | Ecole nationale supérieure des beaux-arts | 392 040 |
 | Ecole nationale supérieure des arts décoratifs | 268 458 |
 | Ecole nationale supérieure de création industrielle | 271 488 |
 | Écoles d'art en région | 2 532 064 |
 | Académie de France à Rome | 427 781 |
-| + sous-total arts plastiques | 3 891 831 |
+| sous-total arts plastiques | 3 891 831 |
 | Conservatoire national supérieur d'art dramatique | 98 010 |
 | Conservatoire national supérieur de musique de Paris | 196 021 |
 | Conservatoire national supérieur de musique de Lyon | 535 075 |
 | Centre national du cirque | 68 607 |
-| + sous-total spectacle vivant | 897 713 |
+| sous-total spectacle vivant | 897 713 |
 | TOTAL | 7 632 579 |
 <!-- /tableau -->
 
@@ -8229,14 +8229,14 @@ DEPENSE DE FONCTIONNEMENT Dépenses de fonctionnement : 66,5 M€ en AE et 66,3 
 | --- | --- | --- | --- | --- | --- | --- |
 | 1) dépenses et charges immobilières | 4,95 | 4,95 | 1,19 | 1,19 | 6,14 | 6,14 |
 | 2) Affaires générales | 6,19 | 6,19 | 10,4 | 10,2 | 16,59 | 16,39 |
-| + a) logistique | 5,3 | 5,3 | 10,4 | 10,2 | 15,7 | 15,5 |
-| + b) affaires juridiques | 0,65 | 0,65 | 0 | 0 | 0,65 | 0,65 |
-| + c) documentation | 0,24 | 0,24 | 0 | 0 | 0,24 | 0,24 |
+| a) logistique | 5,3 | 5,3 | 10,4 | 10,2 | 15,7 | 15,5 |
+| b) affaires juridiques | 0,65 | 0,65 | 0 | 0 | 0,65 | 0,65 |
+| c) documentation | 0,24 | 0,24 | 0 | 0 | 0,24 | 0,24 |
 | 3) Formation | 2,96 | 2,96 | 0,5 | 0,5 | 3,46 | 3,46 |
 | 4) action sociale et prévention | 5,11 | 5,11 | 0 | 0 | 5,11 | 5,11 |
 |  |  |  | En gestion | En gestion | En gestion | En gestion |
 | a) action sociale et prévention | 3,81 | 3,81 | depuis les crédits centraux | depuis les crédits centraux | depuis les crédits centraux | depuis les crédits centraux |
-| + b) FIPHFP | 1,3 | 1,3 | 0 | 0 | 1,3 | 1,3 |
+| b) FIPHFP | 1,3 | 1,3 | 0 | 0 | 1,3 | 1,3 |
 | 5) Informatique | 9,7 | 9,7 | 2,7 | 2,7 | 12,4 | 12,4 |
 | 6) Communication | 2,9 | 2,9 | 0,15 | 0,15 | 3,05 | 3,05 |
 | 7) Etudes | 0,99 | 0,99 | 0,05 | 0,05 | 1,04 | 1,04 |

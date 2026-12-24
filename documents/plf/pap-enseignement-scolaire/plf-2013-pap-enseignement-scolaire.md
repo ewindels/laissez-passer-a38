@@ -252,12 +252,12 @@ Indicateur 140-1.2 : Proportion d’élèves maîtrisant en fin de CM2 les comp�
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 140) | Unité | Prévision 2013 |
 | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 80,5 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 64 |
-| + compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 74 |
-| + compétence 4 : "brevet informatique et internet école" | % | 91 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 64 |
+| compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 74 |
+| compétence 4 : "brevet informatique et internet école" | % | 91 |
 | compétence 5 : "culture humaniste" | % | 82 |
-| + compétence 6 : "compétences sociales et civiques" | % | 94,5 |
-| + compétence 7 : "autonomie et initiative" | % | 91,5 |
+| compétence 6 : "compétences sociales et civiques" | % | 94,5 |
+| compétence 7 : "autonomie et initiative" | % | 91,5 |
 <!-- /tableau -->
 
 #### Indicateur 139-1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les compétences du socle commun (palier 2)
@@ -268,12 +268,12 @@ Indicateur 139-1.2 : Proportion d’élèves maîtrisant, en fin de CM2, les com
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 139) | Unité | Prévision 2013 |
 | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 86 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 64 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 75 |
-| + compétence 4 : "Brevet informatique et internet école" | % | 91 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 64 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 75 |
+| compétence 4 : "Brevet informatique et internet école" | % | 91 |
 | compétence 5 : "culture humaniste" | % | 82 |
-| + compétence 6 : "compétences sociales et civiques" | % | 94,5 |
-| + compétence 7 : "autonomie et initiative" | % | 91,5 |
+| compétence 6 : "compétences sociales et civiques" | % | 94,5 |
+| compétence 7 : "autonomie et initiative" | % | 91,5 |
 <!-- /tableau -->
 
 #### OBJECTIF : Conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants
@@ -659,12 +659,12 @@ indicateur de la mission
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 86 (± 4,2) | 78,7 (± 2,9) | 87 | 79,5 | 80,5 | 82 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 83,5 (± 5,2) | 78,3 (± 5,4) | 86 | 63 | 64 | 66 |
-| + compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 77,6 (± 4,6) | 70,8 (± 3,1) | 87 | 72,5 | 74 | 76 |
-| + compétence 4 : "brevet informatique et internet école" | % | 90,5 (± 5,3) | 93,6 (± 3,1) | 89 | 90 | 91 | 92 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 83,5 (± 5,2) | 78,3 (± 5,4) | 86 | 63 | 64 | 66 |
+| compétence 3 : "principaux éléments de mathématiques et culture scientifique et technologique" | % | 77,6 (± 4,6) | 70,8 (± 3,1) | 87 | 72,5 | 74 | 76 |
+| compétence 4 : "brevet informatique et internet école" | % | 90,5 (± 5,3) | 93,6 (± 3,1) | 89 | 90 | 91 | 92 |
 | compétence 5 : "culture humaniste" | % | 81,8 (± 5,8) | 87,5 (± 3,5) | 81 | 81 | 82 | 83 |
-| + compétence 6 : "compétences sociales et civiques" | % | 91,6 (± 5,3) | 93,8 (± 2,1) | 94 | 94 | 94,5 | 95 |
-| + compétence 7 : "autonomie et initiative" | % | 89,6 (± 3,9) | 90,5 (± 2,6) | 91 | 91 | 91,5 | 93 |
+| compétence 6 : "compétences sociales et civiques" | % | 91,6 (± 5,3) | 93,8 (± 2,1) | 94 | 94 | 94,5 | 95 |
+| compétence 7 : "autonomie et initiative" | % | 89,6 (± 3,9) | 90,5 (± 2,6) | 91 | 91 | 91,5 | 93 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -5117,12 +5117,12 @@ Les sous-indicateurs permettent de mesurer les taux de couverture des notificati
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a : élèves ne se déclarant pas porteurs de handicap | % | 83,6 | 83,6 | 85 | 85 | 85 | 86 |
-| + b : élèves se déclarant handicapés | % | 69,6 | 69,6 | 85 | 71 | 71 | 72 |
+| b : élèves se déclarant handicapés | % | 69,6 | 69,6 | 85 | 71 | 71 | 72 |
 | Proportion d’élèves déclarant aimer beaucoup leur collège | % | 16,3 | 16,3 | 20 | 17 | 17 | 18 |
 | Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 21,5 | 21,5 | 20 | 20 | 20 | 18 |
 | Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a : élèves ne se déclarant pas porteurs de handicap | % | 30,9 | 30,9 | 25 | 28 | 28 | 25 |
-| + b : élèves se déclarant handicapés | % | 52,2 | 52,2 | 25 | 45 | 45 | 40 |
+| b : élèves se déclarant handicapés | % | 52,2 | 52,2 | 25 | 45 | 45 | 40 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -6579,12 +6579,12 @@ indicateur de la mission
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 86 (± 4,2) | 84,3 (± 3,8) | 87 | 85 | 86 | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 83,5 (± 5,2) | 78,3 (± 5,9) | 86 | 63 | 64 | 66 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 77,6 (± 4,6) | 72,6 (± 3,9) | 87 | 74 | 75 | 78 |
-| + compétence 4 : "Brevet informatique et internet école" | % | 90,5 (± 5,3) | 93,6 (± 3,1) | 89 | 90 | 91 | 92 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 83,5 (± 5,2) | 78,3 (± 5,9) | 86 | 63 | 64 | 66 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 77,6 (± 4,6) | 72,6 (± 3,9) | 87 | 74 | 75 | 78 |
+| compétence 4 : "Brevet informatique et internet école" | % | 90,5 (± 5,3) | 93,6 (± 3,1) | 89 | 90 | 91 | 92 |
 | compétence 5 : "culture humaniste" | % | 81,8 (± 5,8) | 87,5 (± 3,5) | 81 | 81 | 82 | 83 |
-| + compétence 6 : "compétences sociales et civiques" | % | 91,6 (± 5,3) | 93,8 (± 2,1) | 94 | 94 | 94,5 | 95 |
-| + compétence 7 : "autonomie et initiative" | % | 89,6 (± 3,9) | 90,5 (± 2,6) | 91 | 91 | 91,5 | 93 |
+| compétence 6 : "compétences sociales et civiques" | % | 91,6 (± 5,3) | 93,8 (± 2,1) | 94 | 94 | 94,5 | 95 |
+| compétence 7 : "autonomie et initiative" | % | 89,6 (± 3,9) | 90,5 (± 2,6) | 91 | 91 | 91,5 | 93 |
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -6676,12 +6676,12 @@ Sur le premier point, l’augmentation du pourcentage de lycéens dans les séri
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 86,7 (± 3,3) | 88,9 (± 2,9) | 87 | 90 | 91 | 93 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 96,5 | n.d | 98,5 | 56 | 58 | 60 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 78,9 (± 3,8) | n.d | 82,5 | 80 | 81 | 83 |
-| + compétence 4 : "Brevet informatique et internet collège" | % | 99 | 98,5 | 99,4 | 99,5 | 99,5 | 99,5 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 96,5 | n.d | 98,5 | 56 | 58 | 60 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 78,9 (± 3,8) | n.d | 82,5 | 80 | 81 | 83 |
+| compétence 4 : "Brevet informatique et internet collège" | % | 99 | 98,5 | 99,4 | 99,5 | 99,5 | 99,5 |
 | compétence 5 : "culture humaniste" | % | 77 (± 4,5) | n.d | 78 | 58 | 59 | 61 |
-| + compétence 6 : "compétences sociales et civiques" | % | 88,2 (± 3) | n.d | 90 | 90 | 91 | 94 |
-| + compétence 7 : "autonomie et initiative" du socle commun | % | 84,9 (± 3,4) | n.d | 86 | 86 | 87 | 90 |
+| compétence 6 : "compétences sociales et civiques" | % | 88,2 (± 3) | n.d | 90 | 90 | 91 | 94 |
+| compétence 7 : "autonomie et initiative" du socle commun | % | 84,9 (± 3,4) | n.d | 86 | 86 | 87 | 90 |
 <!-- /tableau -->
 
 Précisions méthodologiques

@@ -789,13 +789,13 @@ INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone P
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | nombre | 59 024 | 59 939 |  | [entre 58 140 et 59 639] | 59 158 |
-| + nombre | 57 648 | 58 327 |  |  | 57 129 |
-| + nombre | 1 376 | 1 612 |  |  | 2 029 |
-| + nombre | 1 447 | 1 441 |  | [entre 1 369 et 1 426] | 1 271 |
+| nombre | 57 648 | 58 327 |  |  | 57 129 |
+| nombre | 1 376 | 1 612 |  |  | 2 029 |
+| nombre | 1 447 | 1 441 |  | [entre 1 369 et 1 426] | 1 271 |
 | nombre | 1 396 | 1 398 |  |  | 1 223 |
-| + nombre | 51 | 43 |  |  | 48 |
-| + nombre | 72 328 | 74 855 |  | [entre 72 983 et 74 480] | 69 787 |
-| + nombre | 70 587 | 72 570 |  |  | 67 307 |
+| nombre | 51 | 43 |  |  | 48 |
+| nombre | 72 328 | 74 855 |  | [entre 72 983 et 74 480] | 69 787 |
+| nombre | 70 587 | 72 570 |  |  | 67 307 |
 | nombre | 1 741 | 2 285 |  |  | 2 480 |
 | % | -2,10 | 1,55 | [-0,5 à - 3,00%] |  | -1,30 |
 | % | -2,69 | 1,18 |  |  | -2,05 |

@@ -372,11 +372,11 @@ Tableau n° 5 :  le chiffrage du coût des dépenses fiscales d’un PLF à l’
 | En Md€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | chiffrage PLF N | 99,8 | 98,2 | 90,0 | 85,9 | 91,4 | 89,1 |
-| + révision PLF N+1 | \+0,4 | \+1,2 | -0,9 | \+4,4 | \+2,8 | n.c |
-| + chiffrage PLF N+1 | 100,2 | 99,4 | 89,1 | 90,3 | 94,2 | n.c. |
-| + révision PLF N+2 par rapport à PLF N+1 | -1,2 | \+0,5 | \+ 3,6 | -0,7 | n.c. | n.c. |
+| révision PLF N+1 | \+0,4 | \+1,2 | -0,9 | \+4,4 | \+2,8 | n.c |
+| chiffrage PLF N+1 | 100,2 | 99,4 | 89,1 | 90,3 | 94,2 | n.c. |
+| révision PLF N+2 par rapport à PLF N+1 | -1,2 | \+0,5 | \+ 3,6 | -0,7 | n.c. | n.c. |
 | écart total d’estimation par rapport au PLF N | -0,8 | \+1,7 | \+2,7 | \+3,7 | n.c. | n.c. |
-| + chiffrage final | 99,0 | 99,9 | 92,7 | 89,6 | n.c. | n.c. |
+| chiffrage final | 99,0 | 99,9 | 92,7 | 89,6 | n.c. | n.c. |
 <!-- /tableau -->
 
 Source : PLF pour 2018, 2019, 2020, 2021, 2022 et 2023

@@ -2312,27 +2312,27 @@ Les montants de fiscalité transférée exécutés confirment également cette t
 
 | Evolution de la fiscalité transférée en exécution | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Droit départemental d'enregistrement et taxe de publicité foncière Fiscalité transférée au titre (Départements - Hors DMTO-RTP) de l'acte I de la | 6 832 | 7 367 | 8 645 | 9 321 | 10 853 | 11 321 | 12 488 | 12 211 | 15 194 |
-| + décentralisation Cartes grises - (régions - décentralisation acte I) | 2 042 | 2 077 | 2 086 | 2 187 | 2 245 | 2 280 | 2 263 | 2 049 | 2 153 |
+| Droit départemental d'enregistrement et taxe de publicité foncière Fiscalité transférée au titre (Départements - Hors DMTO-RTP) de l'acte I de la décentralisation Cartes grises - (régions - décentralisation acte I) | 6 832 | 7 367 | 8 645 | 9 321 | 10 853 | 11 321 | 12 488 | 12 211 | 15 194 |
+| + | 2 042 | 2 077 | 2 086 | 2 187 | 2 245 | 2 280 | 2 263 | 2 049 | 2 153 |
 | TICPE - RMI/RSA (départements) | 5 853 | 5 908 | 5 861 | 5 861 | 5 861 | 5 869 | 5 781 | 5 377 | 5 377 |
 | TICPE - Acte II hors RSA (loi LRL de 2004 et compensation de la suppression de la "vignette") Fiscalité transférée au titre | 6 347 | 6 385 | 6 644 | 6 835 | 6 845 | 6 963 | 7 027 | 7 002 | 7 210 |
-| + de l'acte II de la dont TICPE - régions décentralisation | 3 202 | 3 233 | 3 452 | 3 466 | 3 469 | 3 500 | 3 508 | 3 469 | 3 501 |
+| de l'acte II de la dont TICPE - régions décentralisation | 3 202 | 3 233 | 3 452 | 3 466 | 3 469 | 3 500 | 3 508 | 3 469 | 3 501 |
 | dont TICPE - départements | 654 | 659 | 664 | 671 | 676 | 667 | 666 | 575 | 648 |
 | dont TSCA - départements (article 52) | 2 492 | 2 493 | 2 529 | 2 698 | 2 699 | 2 796 | 2 853 | 2 958 | 3 061 |
 | TSCA - article 77 (départements - réforme de la fiscalité directe locale) | 3 184 | 3 198 | 3 285 | 3 283 | 3 279 | 3 387 | 3 500 | 3 699 | 3 880 |
 | Fiscalité transférée au titre TASCOM (communes - réforme de la fiscalité directe locale) | 708 | 718 | 737 | 748 | 945 | 770 | 805 | 800 | 789 |
-| + de la réforme de la fiscalité Droit départemental d'enregistrement et taxe de publicité foncière (DMTO-directe locale RTP) | 429 | 463 | 543 | 586 | 682 | 712 | 785 | 767 | 955 |
+| de la réforme de la fiscalité Droit départemental d'enregistrement et taxe de publicité foncière (DMTO-directe locale RTP) | 429 | 463 | 543 | 586 | 682 | 712 | 785 | 767 | 955 |
 | Rebasage des taux de frais de gestion (TH, TFPB, TFPNB) | 2 196 | 2 260 | 2 361 | 2 445 | 2 505 | 2 583 | 2 653 | 2 706 | 2 130 |
 | TSCA - article 53 (départements - SDIS) | 987 | 987 | 1 003 | 1 055 | 1 086 | 1 130 | 1 158 | 1 211 | 1 238 |
 | Fiscalité transférée au titre du pacte de confiance et de responsabilité pour les départements |  | 841 | 866 | 900 | 932 | 958 | 994 | 1 015 | 1 031 |
-| TSCA - article 11-II (Marseille - BMP) Fiscalité transférée à des | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
-| + titres divers TICPE - Mayotte (départementalisation) | 9 | 20 | 17 | 67 | 78 | 42 | 26 | 26 | 26 |
+| TSCA - article 11-II (Marseille - BMP) Fiscalité transférée à des titres divers TICPE - Mayotte (départementalisation) | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 | 10 |
+| + | 9 | 20 | 17 | 67 | 78 | 42 | 26 | 26 | 26 |
 | TICPE - Maptam et Notre |  |  |  | 21 | 53 | 58 | 61 | 66 | 64 |
 | TICPE attribuée à la Collectivité européenne d'Alsace (CEA) |  |  |  |  |  |  |  |  | 16 |
 | TICPE - prime d'apprentissage |  | 139 | 279 | 239 | 237 | 233 | 232 |  |  |
 | TICPE - réforme du financement de l'apprentissage |  |  | 146 | 152 | 154 | 157 | 161 | 157 | 157 |
 | Fiscalité transférée au titre Frais de gestion affectés aux régions - réforme de la formation la réforme de professionnelle (pacte de confiance et de responsabilité) |  | 601 | 616 | 636 | 655 | 669 | 680 | 704 | 413 |
-| + l'apprentissage et de la TICPE - réforme de la formation professionnelle formation professionnelle |  | 300 | 300 | 300 | 301 | 300 | 302 | 301 | 301 |
+| l'apprentissage et de la TICPE - réforme de la formation professionnelle formation professionnelle |  | 300 | 300 | 300 | 301 | 300 | 302 | 301 | 301 |
 | TICPE - DRONISEP |  |  |  |  |  |  |  |  | 8 |
 | TICPE - TPE Jeunes apprentis |  |  |  | 95 | 97 | 97 | 100 |  |  |
 | Total Fiscalité transférée | 28 597 | 31 273 | 33 400 | 34 743 | 36 818 | 37 538 | 39 026 | 38 101 | 40 952 |

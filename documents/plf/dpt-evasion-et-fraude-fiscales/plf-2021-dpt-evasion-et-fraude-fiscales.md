@@ -1628,7 +1628,7 @@ A. Résultats du contrôle fiscal
 | › IV. | Droits d'enregistrement3 | 21 | 1 363 | 1 382 | 1 339 | 1 904 | 1 581 | 1 494 | 1 232 | 940 | 1 112 | 18,3% |
 | › V. | Impôts divers 4 | 22 | 238 | 314 | 384 | 579 | 698 | 753 | 541 | 506 | 384 | -21,4% |
 | › VI. | Impôt de solidarité sur la fortune 5 et 6 | 23 | 252 | 279 | 358 | 1 163 | 967 | 574 | 584 | 480 | 531 | 10,6% |
-| + c) | Pénalités appliquées (tous impôts) |  | 463 | 532 | 587 | 1 056 | 1 303 | 1 397 | 908 | 946 | 660 | -30,2% |
+| › c) | Pénalités appliquées (tous impôts) |  | 463 | 532 | 587 | 1 056 | 1 303 | 1 397 | 908 | 946 | 660 | -30,2% |
 | › | Récapitulation des résultats du contrôle sur |  | 5131 | 5292 | 5 821 | 7 357 | 7 456 | 7 300 | 6 271 | 5 690 | 5 576 | -2,0% |
 | + | pièces (droits simples lignes 18 à 23) | 24 |  |  |  |  |  |  |  |  |  |  |
 | › Récapitulation des résultats du contrôle sur place et sur pièces (droits simples lignes 16 + 24) : |  | 25 | 13 480 | 14 369 | 14 286 | 15 334 | 16 121 | 15 292 | 13 981 | 12 916 | 11 450 | -11,4% |

@@ -2099,12 +2099,12 @@ Les services soutenus par la direction des services administratifs et financiers
 |  | AE 2012 | CP 2012 |
 | --- | --- | --- |
 | fournitures de bureau | 255 000 | 255 000 |
-| + autres fournitures | 230 000 | 230 000 |
-| + travaux d'impression | 140 000 | 140 000 |
-| + copieurs | 180 000 | 180 000 |
+| autres fournitures | 230 000 | 230 000 |
+| travaux d'impression | 140 000 | 140 000 |
+| copieurs | 180 000 | 180 000 |
 | frais de correspondance | 240 000 | 240 000 |
-| + abonnement et documentation | 680 000 | 680 000 |
-| + autres prestations de service | 743 477 | 714 458 |
+| abonnement et documentation | 680 000 | 680 000 |
+| autres prestations de service | 743 477 | 714 458 |
 | TOTAL | 2 468 477 | 2 439 458 |
 <!-- /tableau -->
 
@@ -2132,11 +2132,11 @@ La DSAF assure l’entretien de quatorze immeubles (dont dix immeubles domaniaux
 |  | AE 2012 | CP 2012 |
 | --- | --- | --- |
 | agencements, installations, maintenance des bâtiments | 380 000 | 380 000 |
-| + entretien immobilier | 1 200 000 | 1 200 000 |
-| + énergie, eau | 1 110 000 | 1 110 000 |
-| + nettoyage des locaux | 1 350 000 | 1 350 000 |
+| entretien immobilier | 1 200 000 | 1 200 000 |
+| énergie, eau | 1 110 000 | 1 110 000 |
+| nettoyage des locaux | 1 350 000 | 1 350 000 |
 | gardiennage | 1 000 000 | 1 000 000 |
-| + entretien parcs et jardins | 250 000 | 250 000 |
+| entretien parcs et jardins | 250 000 | 250 000 |
 | TOTAL | 5 290 000 | 5 290 000 |
 <!-- /tableau -->
 
@@ -2182,15 +2182,15 @@ Les crédits alloués aux dépenses informatiques et de télécommunications s'�
 |  | AE 2012 | CP 2012 |
 | --- | --- | --- |
 | abonnements en ligne et informations dématérialisées | 300 000 | 300 000 |
-| + téléphonie (abonnements et communications) | 850 000 | 850 000 |
-| + téléphonie (infrastructures et matériels téléphoniques) | 647 500 | 647 500 |
-| + consommables informatiques et maintenance des logiciels | 150 000 | 150 000 |
+| téléphonie (abonnements et communications) | 850 000 | 850 000 |
+| téléphonie (infrastructures et matériels téléphoniques) | 647 500 | 647 500 |
+| consommables informatiques et maintenance des logiciels | 150 000 | 150 000 |
 | projets informatiques | 1 730 000 | 1 991 820 |
-| + coûts des réseaux informatiques | 1 305 290 | 1 325 290 |
-| + matériels informatiques, logiciels bureautiques et maintenance | 350 000 | 350 000 |
-| + coûts d’hébergement externe (sites Internet et messagerie) | 397 000 | 397 000 |
+| coûts des réseaux informatiques | 1 305 290 | 1 325 290 |
+| matériels informatiques, logiciels bureautiques et maintenance | 350 000 | 350 000 |
+| coûts d’hébergement externe (sites Internet et messagerie) | 397 000 | 397 000 |
 | coûts des moyens d’impression | 450 000 | 450 000 |
-| + diverses prestations intellectuelles | 891 130 | 709 683 |
+| diverses prestations intellectuelles | 891 130 | 709 683 |
 | TOTAL | 7 070 920 | 7 171 293 |
 <!-- /tableau -->
 

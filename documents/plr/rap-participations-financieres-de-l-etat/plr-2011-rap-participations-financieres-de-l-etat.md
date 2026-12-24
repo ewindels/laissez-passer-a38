@@ -417,14 +417,14 @@ INDICATEUR 1.5 Distribution de dividendes
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 890 000 000 | 890 000 000 | 890 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 6 242 792 234 |  | 6 242 792 234 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 890 000 000 | 890 000 000 | 890 000 000 |
+| + |  |  | 6 242 792 234 |  | 6 242 792 234 |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 60 265 332 |  | 60 265 332 |
-| 04 | Autres investissements financiers |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + | de nature patrimoniale |  | 407 300 000 |  | 407 300 000 |
-| 05 | Prestations de services : | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 5 |  |  | 5 |
+| 04 | Autres investissements financiers de nature patrimoniale |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  |  | 407 300 000 |  | 407 300 000 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | 5 |  |  | 5 |
 | Total des AE prévues en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
 | Total des AE consommées |  | 5 | 6 710 357 566 |  | 6 710 357 571 |
 <!-- /tableau -->
@@ -438,14 +438,14 @@ INDICATEUR 1.5 Distribution de dividendes
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |
-| 01 | Augmentations de capital, |  | 890 000 000 | 890 000 000 | 890 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 6 242 792 234 |  | 6 242 792 234 |
+| 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 890 000 000 | 890 000 000 | 890 000 000 |
+| + |  |  | 6 242 792 234 |  | 6 242 792 234 |
 | 03 | Achats ou souscriptions de titres, |  |  |  |  |
 |  | parts ou droits de société |  | 60 265 332 |  | 60 265 332 |
-| 04 | Autres investissements financiers |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + | de nature patrimoniale |  | 407 300 000 |  | 407 300 000 |
-| 05 | Prestations de services : | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 5 |  |  | 5 |
+| 04 | Autres investissements financiers de nature patrimoniale |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + |  |  | 407 300 000 |  | 407 300 000 |
+| 05 | Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + |  | 5 |  |  | 5 |
 | Total des CP prévus en LFI |  | 100 000 000 | 900 000 000 | 1 000 000 000 | 1 000 000 000 |
 | Total des CP consommés |  | 5 | 6 710 357 566 |  | 6 710 357 571 |
 <!-- /tableau -->

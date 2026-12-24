@@ -1427,9 +1427,9 @@ Précisions méthodologiques : Mode de calcul : nombre d’entrées / nombre de 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bases de données Nombre de documents téléchargés | Nombre | 13 966 442 | 16 677 157 | 20 000 000 | 18 000 000 | 20 000 000 | 25 000 000 |
-| + taux de réponses | % | 61,5 | 76 | 80 | 80 | 85 | 90 |
+| taux de réponses | % | 61,5 | 76 | 80 | 80 | 85 | 90 |
 | Périodiques électroniques Nombre de documents téléchargés | Nombre | 14 833 366 | 15 822 155 | 18 000 000 | 18 000 000 | 20 000 0000 | 25 000 000 |
-| + taux de réponses | % | 79,6 | 88 | 85 | 85 | 88 | 90 |
+| taux de réponses | % | 79,6 | 88 | 85 | 85 | 88 | 90 |
 <!-- /tableau -->
 
 Précisions méthodologiques : Enquête statistique générale sur les bibliothèques universitaires, effectuée par voie électronique auprès des universités et autres établissements d’enseignement supérieur. Les réalisations 2006 sont différentes par rapport au RAP 2006 dans la mesure où les données provisoires ont été consolidées pour le PAP 2008. Source des données : DGES. Commentaire : L’augmentation régulière du nombre de documents et d’articles de périodiques téléchargés s’explique par plusieurs facteurs :
@@ -4842,9 +4842,9 @@ Précisions méthodologiques : Indicateur en cours de construction. Date de livr
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | Nombre | 373 443 | 401 177 |  |  |  | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 83,12 | 91,4 | 85 | 92 | 93 | 93 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 83,12 | 91,4 | 85 | 92 | 93 | 93 |
 | Nombre | Nombre | 414 427 | 418 859 |  |  |  | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 92,2 | 95,4 | 93 | 96 | 96,5 | 98 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 92,2 | 95,4 | 93 | 96 | 96,5 | 98 |
 <!-- /tableau -->
 
 Précisions méthodologiques : Le taux de paiement des bourses prend en compte les boursiers sur critères sociaux (BCS), hors les boursiers à taux 0. Source des données : CNOUS. Commentaires : La réalisation 2007 a nettement dépassé la prévision 2007, notamment pour le taux de paiement au 30 novembre 2007. Cette forte progression est due à la mobilisation des CROUS qui a permis de répondre à l’engagement de la ministre de l’enseignement supérieur et de la recherche d’assurer un premier paiement des bourses rapide afin de faciliter la rentrée des étudiants. En conséquence, les cibles 2008 et 2009 ont été revues à la hausse dans la mesure où les prévisions 2008 sont déjà dépassées en 2007. Seule, la cible de 2012 du taux de paiement au 30 décembre fixé à 98% a été maintenue : il est difficilement concevable de l’améliorer en raison notamment d’un inévitable reliquat de dossiers incomplets et tardifs qui ne peuvent être mis en paiement avant la date de clôture des opérations de liquidation.

@@ -15427,15 +15427,15 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | --- | --- | --- | --- | --- | --- |
 | (A1) RST sur les ressources, les milieux et leur biodiversité | 32 374 | 17 974 |  | 1 027 | 51 375 |
 | + | 32 657 | 14 915 |  | 523 | 48 095 |
-| + (A2) RST sur les systèmes de production et de transformation associés | 39 686 | 19 780 |  | 1 261 | 60 727 |
+| (A2) RST sur les systèmes de production et de transformation associés | 39 686 | 19 780 |  | 1 261 | 60 727 |
 | + | 38 207 | 16 963 |  | 838 | 56 008 |
 | (A3) RST sur les systèmes socio-économiques associés | 8 457 | 5 091 |  | 270 | 13 818 |
 | + | 8 619 | 4 776 |  | 56 | 13 451 |
-| + (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 779 | 3 085 |  | 184 | 9 048 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 779 | 3 085 |  | 184 | 9 048 |
 | + | 5 262 | 2 256 |  | 467 | 7 985 |
 | (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 18 164 | 10 592 |  | 578 | 29 334 |
 | + | 17 651 | 11 154 |  | 636 | 29 441 |
-| + (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 5 978 | 2 293 |  | 190 | 8 461 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 5 978 | 2 293 |  | 190 | 8 461 |
 | + | 6 154 | 1 987 |  | 123 | 8 264 |
 | (A8) Moyens généraux et d’appui à la recherche | 21 019 | 11 782 |  | 2 310 | 35 111 |
 | + | 21 016 | 15 310 |  | 3 999 | 40 325 |
@@ -18176,8 +18176,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 |  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 28 300 000 |  |  | 28 300 000 | 28 300 000 |
 | + |  | 9 765 122 |  |  | 9 765 122 |  |
 | › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 356 859 | 1 903 248 |  | 2 260 107 | 2 260 107 |
-| + | (PREDIT) | 1 293 539 | 1 066 209 |  | 2 359 748 |  |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 356 859 | 1 903 248 |  | 2 260 107 | 2 260 107 |
+| + |  | 1 293 539 | 1 066 209 |  | 2 359 748 |  |
 |  | 13-05 Construction (PREBAT, C2D2, | 171 333 | 913 774 |  | 1 085 107 | 1 085 107 |
 |  | RGCU) | -103 241 | 749 674 |  | 646 433 |  |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 300 672 | 1 603 584 |  | 1 904 256 | 1 904 256 |
@@ -18258,8 +18258,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 |  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) | 28 300 000 |  |  | 28 300 000 | 28 300 000 |
 | + |  | 10 911 377 |  |  | 10 911 377 |  |
 | › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 760 517 | 2 222 030 |  | 2 982 547 | 2 982 547 |
-| + | (PREDIT) | 1 906 778 | 1 898 344 |  | 3 805 122 |  |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 760 517 | 2 222 030 |  | 2 982 547 | 2 982 547 |
+| + |  | 1 906 778 | 1 898 344 |  | 3 805 122 |  |
 |  | 13-05 Construction (PREBAT, C2D2, | 200 767 | 1 086 092 |  | 1 286 859 | 1 286 859 |
 |  | RGCU) | 141 634 | 1 540 381 |  | 1 682 015 |  |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 362 163 | 2 033 672 |  | 2 395 835 | 2 395 835 |
@@ -18343,8 +18343,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 193 886 | 4 193 886 | 4 193 886 |
 | + |  |  |  | 2 251 237 |  | 2 251 237 |
 |  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 577 647 | 2 310 658 |  | 2 888 305 | 2 888 305 |
-| + | (PREDIT) | 1 127 161 | 2 026 179 |  |  | 3 153 340 |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 577 647 | 2 310 658 |  | 2 888 305 | 2 888 305 |
+| + |  | 1 127 161 | 2 026 179 |  |  | 3 153 340 |
 |  | 13-05 Construction (PREBAT, C2D2, | 351 667 | 1 406 704 |  | 1 758 371 | 1 758 371 |
 |  | RGCU) | 438 091 | 946 955 |  |  | 1 385 046 |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 534 702 | 2 138 868 |  | 2 673 570 | 2 673 570 |
@@ -18421,8 +18421,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 193 886 | 4 193 886 | 4 193 886 |
 | + |  |  |  | 2 251 237 |  | 2 251 237 |
 |  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 793 212 | 3 075 448 |  | 3 868 660 | 3 868 660 |
-| + | (PREDIT) | 1 391 145 | 3 077 946 |  |  | 4 469 091 |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 793 212 | 3 075 448 |  | 3 868 660 | 3 868 660 |
+| + |  | 1 391 145 | 3 077 946 |  |  | 4 469 091 |
 |  | 13-05 Construction (PREBAT, C2D2, | 435 905 | 1 553 600 |  | 1 989 505 | 1 989 505 |
 |  | RGCU) | 117 907 | 1 164 167 |  |  | 1 282 074 |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 854 725 | 2 439 170 |  | 3 293 895 | 3 293 895 |
@@ -18634,8 +18634,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 |  | 13-02 Agence de l’environnement et de la maîtrise de l’énergie (ADEME) |  | 28 300 000 | 28 300 000 |  | 28 300 000 | 28 300 000 |
 | + |  |  | 9 765 122 | 9 765 122 |  | 10 911 377 | 10 911 377 |
 | › 13-03 | Réseau de recherche sur les technologies pétrolières et gazières (RTPG) |  |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport |  | 2 260 107 | 2 260 107 |  | 2 982 547 | 2 982 547 |
-| + | (PREDIT) |  | 2 359 748 | 2 359 748 |  | 3 805 122 | 3 805 122 |
+|  | 13-04 Recherche en matière de transport (PREDIT) |  | 2 260 107 | 2 260 107 |  | 2 982 547 | 2 982 547 |
+| + |  |  | 2 359 748 | 2 359 748 |  | 3 805 122 | 3 805 122 |
 |  | 13-05 Construction (PREBAT, C2D2, |  | 1 085 107 | 1 085 107 |  | 1 286 859 | 1 286 859 |
 |  | RGCU) |  | 646 433 | 646 433 |  | 1 682 015 | 1 682 015 |
 |  | 13-06 Urbanisme et territoire (PUCA, |  | 1 904 256 | 1 904 256 |  | 2 395 835 | 2 395 835 |
@@ -19313,12 +19313,12 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 | opérateur / programme chef de file | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
-| ADEME - Agence de |  | 955 | 228 | 2 |  | 952 | 287 | 23 |  | 952 | 203 | 0 |
-| + l’environnement et de la maîtrise de l’énergie / 181 Prévention des risques |  | 943 | 232 | 2 |  | 957 | 284 | 23 |  | 952 | 212 | 1 |
+| ADEME - Agence de l’environnement et de la maîtrise de l’énergie / 181 Prévention des risques |  | 955 | 228 | 2 |  | 952 | 287 | 23 |  | 952 | 203 | 0 |
+| + |  | 943 | 232 | 2 |  | 957 | 284 | 23 |  | 952 | 212 | 1 |
 | ANSéS - Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail / 206 Sécurité et qualité sanitaires de l’alimentation |  | 1 279 | 56 |  |  | 1 262 | 70 |  |  | 1 261 | 33 |  |
 | CEA - Commissariat à l’énergie atomique et aux énergies alternatives / 172 Recherches scientifiques et technologiques pluridisciplinaires |  | 11 519 | 1 984 |  |  | 11 631 | 1 706 |  |  | 11 449 | 2 042 |  |
-| INERIS - Institut national de |  | 578 | 39 | 13 |  | 572 | 88 |  |  | 572 | 44 | 12 |
-| + l’environnement industriel et des risques / 181 Prévention des risques |  | 578 | 39 | 13 |  | 572 | 47 | 13 |  | 575 | 48 | 13 |
+| INERIS - Institut national de l’environnement industriel et des risques / 181 Prévention des risques |  | 578 | 39 | 13 |  | 572 | 88 |  |  | 572 | 44 | 12 |
+| + |  | 578 | 39 | 13 |  | 572 | 47 | 13 |  | 575 | 48 | 13 |
 | Total ETP |  | 14 331 | 2 307 | 15 |  | 14 417 | 2 151 | 23 |  | 14 234 | 2 322 | 12 |
 | Total ETPT |  | 1 521 | 271 | 15 |  | 1 529 | 331 | 36 |  | 1 527 | 260 | 14 |
 <!-- /tableau -->

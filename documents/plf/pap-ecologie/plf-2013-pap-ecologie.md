@@ -11633,9 +11633,9 @@ En tant qu’opérateur intermédiaire (en milliers d’euros)
 | actions | Prévision de consommation en 2012 › AE | Prévision de consommation en 2012 › CP | Prévision de consommation en 2013 › AE | Prévision de consommation en 2013 › CP |
 | --- | --- | --- | --- | --- |
 | véhicules du futur | 641 000 | 180 950 | 240 000 | 200 000 |
-| + énergies renouvelables et décarbonées et chimie verte | 832 000 | 202 900 | 285 000 | 254 000 |
+| énergies renouvelables et décarbonées et chimie verte | 832 000 | 202 900 | 285 000 | 254 000 |
 | Économie circulaire | 114 000 | 22 800 | 80 000 | 39 600 |
-| + réseaux électriques intelligents | 117 000 | 33 400 | 50 000 | 40 850 |
+| réseaux électriques intelligents | 117 000 | 33 400 | 50 000 | 40 850 |
 | TOTAL | 1 704 000 | 440 050 | 655 000 | 534 450 |
 <!-- /tableau -->
 

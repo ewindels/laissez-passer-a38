@@ -14293,12 +14293,12 @@ La liste suivante correspond à l'onglet "Références juridiques" du support d�
 | Article 20 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 | 210327 |
 | Article 26 de la loi n°2020-1721 du 29 décembre 2020 de finances pour 2021 | 220106 |
 | Article 32-II-A, C-3° de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 | 830204 |
-| + article 32-II-A,C de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 | 800229 |
+| article 32-II-A,C de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 | 800229 |
 | Article 41 septies de la loi n° 2004-639 du 2 juillet 2004 relative à l'octroi de mer | 710108 |
 | II article 28 de la loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 | 150209 |
 | Non codifié | 210331 |
-| + non codifiée | 210328 |
-| + non codifiée | 090202 |
-| + non codifiée | 210329 |
+| non codifiée | 210328 |
+| non codifiée | 090202 |
+| non codifiée | 210329 |
 | non codifiée | 210330 |
 <!-- /tableau -->

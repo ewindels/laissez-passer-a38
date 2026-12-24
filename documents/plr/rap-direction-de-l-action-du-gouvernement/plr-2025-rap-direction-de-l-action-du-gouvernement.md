@@ -6312,8 +6312,8 @@ Alors que la loi accorde un délai de deux mois, le délai moyen réel de transm
 | + | 6 358 233 | 3 319 840 |  | 4 267 |  |  | 9 682 339 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | 3 035 601 | 484 587 |  |  |  | 3 520 188 | 3 520 188 |
 | + | 2 848 545 | 407 582 |  |  |  |  | 3 256 126 |
-| 13 – Commission du secret de la | 582 265 | 71 694 |  |  |  | 653 959 | 653 959 |
-| + Défense nationale | 596 126 | 51 278 |  |  |  |  | 647 404 |
+| 13 – Commission du secret de la Défense nationale | 582 265 | 71 694 |  |  |  | 653 959 | 653 959 |
+| + | 596 126 | 51 278 |  |  |  |  | 647 404 |
 | Total des CP prévus en LFI | 63 729 867 | 20 308 899 | 340 000 | 51 024 100 |  | 135 402 866 | 135 402 866 |
 | Total des CP consommés 61 468 826 18 094 439 0 51 413 163 |  |  |  |  |  |  | 130 976 427 |
 <!-- /tableau -->

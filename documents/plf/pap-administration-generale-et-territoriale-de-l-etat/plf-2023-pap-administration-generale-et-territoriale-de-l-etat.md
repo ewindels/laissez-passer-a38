@@ -4382,8 +4382,8 @@ TRANSFERTS EN CRÉDITS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  | \+887 954 | \+549 975 | \+1 437 929 | \+33 982 | \+33 982 | \+1 471 911 | \+1 471 911 |
 | DAEI | 152 ► | \+617 512 | \+414 396 | \+1 031 908 |  |  | \+1 031 908 | \+1 031 908 |
-| + "Sac à dos" d'action sociale | 124 ► |  |  |  | \+5 850 | \+5 850 | \+5 850 | \+5 850 |
-| + "Sac à dos" d'action sociale | 155 ► |  |  |  | \+25 632 | \+25 632 | \+25 632 | \+25 632 |
+| "Sac à dos" d'action sociale | 124 ► |  |  |  | \+5 850 | \+5 850 | \+5 850 | \+5 850 |
+| "Sac à dos" d'action sociale | 155 ► |  |  |  | \+25 632 | \+25 632 | \+25 632 | \+25 632 |
 | Transfert formateurs FITP (programme de demétropolisation) | 354 ► | \+239 216 | \+120 855 | \+360 071 |  |  | \+360 071 | \+360 071 |
 | Emploi conducteur cabinet SG | 176 ► | \+31 226 | \+14 724 | \+45 950 | \+2 500 | \+2 500 | \+48 450 | \+48 450 |
 | Transferts sortants |  | -5 271 505 | -1 886 237 | -7 157 742 | -179 000 | -179 000 | -7 336 742 | -7 336 742 |
@@ -4391,7 +4391,7 @@ TRANSFERTS EN CRÉDITS
 | Transfert Délégation Sécurité Routière expé Grand Est | ► 354 | -2 560 000 | -960 000 | -3 520 000 |  |  | -3 520 000 | -3 520 000 |
 | MOA Exploc | ► 177 |  |  |  | -174 000 | -174 000 | -174 000 | -174 000 |
 | Transfert d'activité du MCSIC de Reims vers ECLPN | ► 176 | -62 452 | -29 448 | -91 900 | -5 000 | -5 000 | -96 900 | -96 900 |
-| + transfert des effectifs du Conseil supérieur de l’administration territoriale de l’État (CSATE). | ► 354 | -2 466 500 | -879 489 | -3 345 989 |  |  | -3 345 989 | -3 345 989 |
+| transfert des effectifs du Conseil supérieur de l’administration territoriale de l’État (CSATE). | ► 354 | -2 466 500 | -879 489 | -3 345 989 |  |  | -3 345 989 | -3 345 989 |
 | MOA Exploc ETP | ► 217 | -69 200 |  | -69 200 |  |  | -69 200 | -69 200 |
 <!-- /tableau -->
 

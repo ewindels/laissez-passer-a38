@@ -653,11 +653,11 @@ Les opérations les moins avancées en procédure (pas d’arrêté de déclarat
 | › Morne- | 972 | MVT |  |  |  |  |  |  |
 | › Calebasse |  |  | 0,0 |  |  | 1,2 (2) | 1,2 | 0,3 |
 | Saint-Germain | 33 |  |  |  |  |  |  |  |
-| + du-Puch |  | MVT | 0,6 |  | 0,3 (2) |  | 0,3 | 0,0 |
+| du-Puch |  | MVT | 0,6 |  | 0,3 (2) |  | 0,3 | 0,0 |
 | Saint-Joseph | 974 | MVT | 0,0 |  | 2,2 (2) |  | 2,2 | 0,5 |
 | Sillingy | 74 | MVT | 0,0 |  |  |  | 0,0 | 0,4 |
 | Xynthia | 17 |  |  |  |  |  |  |  |
-| + (Charente-Maritime) |  | Sub. M | 0,0 |  |  | 0,2 (1) | 0,2 | 0,1 |
+| (Charente-Maritime) |  | Sub. M | 0,0 |  |  | 0,2 (1) | 0,2 | 0,1 |
 | Xynthia (Vendée) | 85 | Sub. M | 0,2 |  |  | 0,2 (1) | 0,2 | 0,1 |
 | TOTAUX |  |  | 4,4 | 0 | 5,9 | 2,1 | 8,0 | 8,0 |
 | TOTAL GENERAL |  |  |  | 13,3 dont 0,9 pour des dossiers DUP |  |  |  |  |

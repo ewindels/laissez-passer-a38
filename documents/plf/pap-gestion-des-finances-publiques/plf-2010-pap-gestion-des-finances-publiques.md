@@ -8854,41 +8854,41 @@ Le tableau figurant ci-dessous a pour objet de compléter la présentation des c
 | Postes de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Crédits de titre 3 | 145 676 870 | 145 446 670 |
-| Dont dépenses de fonctionnement liées à l’agent | 15 500 000 | 15 500 000 |
-| + changement de résidence et congés | 3 000 000 | 3 000 000 |
-| + mobilier de bureau, fournitures non spécifiques et | 3 000 000 | 3 000 000 |
-| + restauration versements aux œuvres sociales | 9 500 000 | 9 500 000 |
-| Dont dépenses liées aux missions | 71 730 200 | 71 500 000 |
-| + affranchissement | 3 100 000 | 3 100 000 |
-| + frais de déplacement | 16 200 000 | 16 200 000 |
-| + téléphonie | 3 900 000 | 3 900 000 |
-| impression et reprographie | 1 200 000 | 1 200 000 |
-| + informatique et bureautique | 14 500 000 | 14 500 000 |
-| + parc automobile | 7 000 000 | 7 000 000 |
-| + parc aérien | 9 300 000 | 9 300 000 |
-| parc naval | 5 100 000 | 5 100 000 |
-| + formation | 1 200 000 | 1 200 000 |
-| + uniforme et armement | 1 650 000 | 1 650 000 |
-| + moyens de détection | 1 300 000 | 1 300 000 |
+| Dont dépenses de fonctionnement liées à l’agent changement de résidence et congés mobilier de bureau, fournitures non spécifiques et restauration versements aux œuvres sociales | 15 500 000 | 15 500 000 |
+| + | 3 000 000 | 3 000 000 |
+| + | 3 000 000 | 3 000 000 |
+| + | 9 500 000 | 9 500 000 |
+| Dont dépenses liées aux missions affranchissement frais de déplacement téléphonie | 71 730 200 | 71 500 000 |
+| + | 3 100 000 | 3 100 000 |
+| + | 16 200 000 | 16 200 000 |
+| + | 3 900 000 | 3 900 000 |
+| impression et reprographie informatique et bureautique parc automobile | 1 200 000 | 1 200 000 |
+| + | 14 500 000 | 14 500 000 |
+| + | 7 000 000 | 7 000 000 |
+| parc aérien | 9 300 000 | 9 300 000 |
+| parc naval formation uniforme et armement moyens de détection | 5 100 000 | 5 100 000 |
+| + | 1 200 000 | 1 200 000 |
+| + | 1 650 000 | 1 650 000 |
+| + | 1 300 000 | 1 300 000 |
 | matériels et prestations de service spécifiques | 7 280 200 | 7 050 000 |
-| Dont dépenses liées à la logistique de base et à l’immobilier | 58 446 670 | 58 446 670 |
-| + loyers budgétaires | 18 866 900 | 18 866 900 |
-| + loyers et charges locative | 23 279 770 | 23 279 770 |
-| + fluides | 5 200 000 | 5 200 000 |
+| Dont dépenses liées à la logistique de base et à l’immobilier loyers budgétaires | 58 446 670 | 58 446 670 |
+| + | 18 866 900 | 18 866 900 |
+| loyers et charges locative fluides | 23 279 770 | 23 279 770 |
+| + | 5 200 000 | 5 200 000 |
 | entretien courant | 6 550 000 | 6 550 000 |
 | Nettoyage des locaux | 4 550 000 | 4 550 000 |
 | Crédits de titre 5 | 49 182 035 | 45 042 235 |
-| + parc automobile | 2 200 000 | 2 200 000 |
-| + parc naval | 5 000 000 | 4 603 000 |
-| + moyens de détection et armement | 2 300 000 | 3 860 000 |
-| parc aérien | 26 750 000 | 15 750 000 |
-| + immobilier : construction |  | 2 487 600 |
-| + immobilier : rénovation et entretien | 4 422 035 | 4 422 035 |
-| + immobilier : accompagnement des restructurations de | 1 600 000 | 1 600 000 |
+| parc automobile | 2 200 000 | 2 200 000 |
+| parc naval moyens de détection et armement | 5 000 000 | 4 603 000 |
+| + | 2 300 000 | 3 860 000 |
+| parc aérien immobilier : construction | 26 750 000 | 15 750 000 |
+| + |  | 2 487 600 |
+| immobilier : rénovation et entretien | 4 422 035 | 4 422 035 |
+| immobilier : accompagnement des restructurations de | 1 600 000 | 1 600 000 |
 | services informatique | 6 910 000 | 10 119 600 |
 | Crédits de titre 6 | 328 000 000 | 328 000 000 |
-| + secours financier | 19 000 000 | 19 000 000 |
-| + dispositifs d’aide au profit des buralistes | 309 000 000 | 309 000 000 |
+| secours financier dispositifs d’aide au profit des buralistes | 19 000 000 | 19 000 000 |
+| + | 309 000 000 | 309 000 000 |
 <!-- /tableau -->
 
 ##### Rattachements de crédits au titre des fonds de concours et d’attributions de produits

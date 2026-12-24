@@ -525,20 +525,20 @@ Tableau 7 : Évolution mensuelle des affaires introduites devant les CPH (fond/r
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018est* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | janvier | 21 575 | 16 157 | 17 042 | 14 453 | 14 896 | 16 412 | 14 818 | 12 531 | 9 514 | 8 598 |
-| + février | 18 406 | 17 881 | 17 990 | 15 307 | 15 634 | 16 209 | 17 372 | 15 290 | 10 271 | 9 747 |
-| + mars | 20 633 | 22 180 | 20 833 | 15 972 | 16 723 | 17 951 | 17 497 | 15 731 | 12 458 | 11 191 |
-| + avril | 21 083 | 19 316 | 17 145 | 15 062 | 20 236 | 17 020 | 16 476 | 14 285 | 9 652 | 10 456 |
+| février | 18 406 | 17 881 | 17 990 | 15 307 | 15 634 | 16 209 | 17 372 | 15 290 | 10 271 | 9 747 |
+| mars | 20 633 | 22 180 | 20 833 | 15 972 | 16 723 | 17 951 | 17 497 | 15 731 | 12 458 | 11 191 |
+| avril | 21 083 | 19 316 | 17 145 | 15 062 | 20 236 | 17 020 | 16 476 | 14 285 | 9 652 | 10 456 |
 | mai | 16 729 | 16 847 | 18 547 | 13 727 | 21 816 | 14 860 | 15 458 | 14 773 | 10 701 | 9 500 |
-| + juin | 19 897 | 19 008 | 17 339 | 16 052 | 29 067 | 15 735 | 18 668 | 16 074 | 10 977 | 10 356 |
-| + juillet | 20 300 | 19 627 | 16 618 | 16 119 | 18 932 | 17 066 | 17 736 | 18 645 | 11 631 | 11 520 |
-| + août | 11 458 | 12 898 | 11 967 | 10 499 | 9 416 | 9 215 | 8 814 | 5 686 | 7 354 | 6 294 |
+| juin | 19 897 | 19 008 | 17 339 | 16 052 | 29 067 | 15 735 | 18 668 | 16 074 | 10 977 | 10 356 |
+| juillet | 20 300 | 19 627 | 16 618 | 16 119 | 18 932 | 17 066 | 17 736 | 18 645 | 11 631 | 11 520 |
+| août | 11 458 | 12 898 | 11 967 | 10 499 | 9 416 | 9 215 | 8 814 | 5 686 | 7 354 | 6 294 |
 | septembre | 19 369 | 18 011 | 23 818 | 13 508 | 13 567 | 15 042 | 13 516 | 7 910 | 14 293 | 13 389 |
-| + octobre | 19 963 | 17 980 | 14 053 | 16 576 | 16 616 | 18 590 | 15 077 | 9 633 | 10 287 | 9 705 |
-| + novembre | 19 431 | 17 806 | 14 397 | 14 115 | 13 978 | 14 114 | 14 446 | 9 346 | 10 143 | 9 535 |
-| + décembre | 20 057 | 19 950 | 15 547 | 14 324 | 15 158 | 17 069 | 15 114 | 11 005 | 10 106 | 9 510 |
+| octobre | 19 963 | 17 980 | 14 053 | 16 576 | 16 616 | 18 590 | 15 077 | 9 633 | 10 287 | 9 705 |
+| novembre | 19 431 | 17 806 | 14 397 | 14 115 | 13 978 | 14 114 | 14 446 | 9 346 | 10 143 | 9 535 |
+| décembre | 20 057 | 19 950 | 15 547 | 14 324 | 15 158 | 17 069 | 15 114 | 11 005 | 10 106 | 9 510 |
 | Total | 228 901 | 217 661 | 205 296 | 175 714 | 206 039 | 189 283 | 184 992 | 150 909 | 127 387 | 119 801 |
 | moyenne janvier juillet | 19 803 | 18 717 | 17 931 | 15 242 | 19 615 | 16 465 | 16 861 | 15 333 | 10 743 | 10 195 |
-| + moyenne août décembre | 18 056 | 17 329 | 15 956 | 13 804 | 13 747 | 14 806 | 13 393 | 8 716 | 10 437 | 9 687 |
+| moyenne août décembre | 18 056 | 17 329 | 15 956 | 13 804 | 13 747 | 14 806 | 13 393 | 8 716 | 10 437 | 9 687 |
 <!-- /tableau -->
 
 Source : Ministère de la Justice-SG-SDSE / Exploitation DACS-PEJC - Champ : France entière 2018 : les 4 derniers mois de l’année 2018 (en italique) ont été estimés en appliquant aux 4 derniers mois de l’année 2017, l’évolution constatée entre les 8 premiers mois de l’année 2017 et 2018.  Le rebond des saisines observé sur l’année 2013 (206 039 demandes contre 176 000 en 2012), survient au cours de la période avril/juin, avec une concentration dans certains conseils. Cette saisonnalité est cohérente avec la situation, précédemment évoquée, de l’expiration au 19 juin 2013 du délai pour agir en réparation du préjudice d’anxiété lié à l’amiante.  De même, la baisse des entrées en 2016 est concomitante à l’entrée en vigueur au 1er août 2016 du décret du 20 mai 2016 réformant la procédure prud’homale. Ce texte a modifié l’article R.1452-2 du code du travail, en accroissant le formalisme de la requête. Celle-ci devait « à peine de nullité », comporter « les mentions prescrites à l'article 58 du code de procédure civile », et « être accompagnée des pièces que le demandeur souhaite invoquer à l'appui de ses prétentions ». Un formulaire de saisine de 10 pages a été mis en circulation lors de l’entrée en vigueur du décret (requête Cerfa n°15586), rappelant ces obligations, et notamment celle de procéder à une « tentative de résolution amiable du litige », à peine de nullité. Même si l’usage du formulaire n’est pas obligatoire, et si son incomplétude n’est pas un motif de refus du dépôt de la requête, il semble qu’il ait eu un effet dissuasif. Cette tendance ne s’est pas inversée avec la simplification introduite en février 2017 (la requête n° 15586*03 ne comporte plus que 7 pages), ni avec la suppression, par le décret n°2017-1008 du 10 mai 2017, de la sanction de nullité pour absence de diligences entreprises en vue de parvenir à une résolution amiable du litige.  L’analyse mensuelle permet aussi de constater l’absence d’effet d’autres réformes, à la hausse comme à la baisse.
@@ -639,20 +639,20 @@ Tableau 10 : Évolution 2004-2014 et 2017 des 209 CPH répartis par quartile sel
 
 |  |  | 1er quartile Q1 | 2ème quartile Q2 | 3ème quartile Q3 | 4ème quartile Q4 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2004 | Ensemble des affaires nouvelles | 54 903 | 52 612 | 51 439 | 48 816 | 207 770 |
-| + | en % | 26,4 | 25,3 | 24,8 | 23,5 | 100,0 |
+| 2004 | Ensemble des affaires nouvelles en % | 54 903 | 52 612 | 51 439 | 48 816 | 207 770 |
+| + |  | 26,4 | 25,3 | 24,8 | 23,5 | 100,0 |
 |  | Ensemble des CPH | 8 | 26 | 52 | 123 | 209 |
-| + | en % | 3,8 | 12,4 | 24,9 | 58,9 | 100,0 |
+|  | en % | 3,8 | 12,4 | 24,9 | 58,9 | 100,0 |
 |  | Nombre moyen d'affaires nouvelles | 6 863 | 2 024 | 989 | 397 | 994 |
-| 2014 | Ensemble des affaires nouvelles | 46 319 | 47 807 | 47 221 | 47 301 | 188 648 |
-| + | en % | 24,6 | 25,3 | 25,0 | 25,1 | 100,0 |
+| 2014 | Ensemble des affaires nouvelles en % | 46 319 | 47 807 | 47 221 | 47 301 | 188 648 |
+| + |  | 24,6 | 25,3 | 25,0 | 25,1 | 100,0 |
 |  | Ensemble des CPH* | 6 | 23 | 48 | 132 | 209 |
-| + | en % | 2,9 | 11,0 | 23,0 | 63,2 | 100,0 |
+|  | en % | 2,9 | 11,0 | 23,0 | 63,2 | 100,0 |
 |  | Nombre moyen d'affaires nouvelles | 7 720 | 2 079 | 984 | 358 | 903 |
-| 2017 | Ensemble des affaires nouvelles | 30 602 | 32 434 | 31 913 | 31 761 | 126 710 |
-| + | en % | 24,2 | 25,6 | 25,2 | 25,1 | 100,0 |
+| 2017 | Ensemble des affaires nouvelles en % | 30 602 | 32 434 | 31 913 | 31 761 | 126 710 |
+| + |  | 24,2 | 25,6 | 25,2 | 25,1 | 100,0 |
 |  | Ensemble des CPH* | 5 | 21 | 47 | 136 | 209 |
-| + | en % | 2,4 | 10,0 | 22,5 | 65,1 | 100,0 |
+|  | en % | 2,4 | 10,0 | 22,5 | 65,1 | 100,0 |
 |  | Nombre moyen d'affaires nouvelles | 6 120 | 1 544 | 679 | 234 | 606 |
 <!-- /tableau -->
 
@@ -878,14 +878,14 @@ régression logistique
 | sexe (ref=femmes) | odd-ratio* › sexe (ref=femmes) | écarts de confiance › sexe (ref=femmes) |
 | --- | --- | --- |
 | femme | 1 |  |
-| + homme âge (ref = "moins de 30 ans") | 1,48 | [1,46-1,50] |
-| + moins de 30 ans | 1 |  |
+| homme âge (ref = "moins de 30 ans") | 1,48 | [1,46-1,50] |
+| moins de 30 ans | 1 |  |
 | 30 ans à 40 ans | 1,72 | [1,69-1,78] |
 | 40 ans à 50 ans | 2,35 | [2,30-2,40] |
 | 50 ans à 60 ans | 2,12 | [2,08-2,17] |
 | 60 ans à 65 ans catégorie socio-professionnelle (ref="autres") | 2,58 | [2,49-2,68] |
-| + autres catérgories | 1 |  |
-| + cadres | 3,10 | [3,04-3,16] |
+| autres catérgories | 1 |  |
+| cadres | 3,10 | [3,04-3,16] |
 <!-- /tableau -->
 
 Sources : Ministère de la Justice-SG-SDSE / Exploitation DACS-PEJC et Ministère du travail-DARES *Odd-ratio : rapport de probabilités « former un recours devant les CPH »/ « ne pas former de recours devant les CPH » par rapport à la situation de référence notée « Ref » Lecture : un homme licencié pour motif personnel ou économique a 1,5 fois plus de chance qu’une femme licenciée de contester le motif de la rupture de son contrat devant les juridictions prud’homales On constate que c’est la catégorie socio-professionnelle qui est associée le plus fortement au risque de recours : un cadre licencié présente un risque de recours 3,1 fois supérieur à celui d’un non-cadre. L’âge arrive en second, avec un risque de recours qui augmente avec la tranche d’âge. Ainsi, les salariés licenciés de 60 à 65 ans, présentent un risque 2,6 fois plus important que celui des moins de 30 ans. Enfin, les hommes ont une probabilité 1,5 fois plus importante que celle des femmes de dénoncer le motif de leur rupture. Pour conclure, on retiendra que si la propension à agir en contestation du motif de la rupture diminue depuis 2015, deux catégories de salariés licenciés sont toutefois moins concernés par ce mouvement : les salariés les plus âgés et les cadres, les deux classes se recoupant pour partie. Se dégage ainsi un profil de recourants situés dans la partie haute de la hiérarchie des salaires, que l’ampleur du préjudice financier causé par le licenciement, comme la limitation des perspectives professionnelles, peuvent inciter à agir.
@@ -1161,17 +1161,17 @@ Tableau 21 : Structure des affaires fond terminées et durée de traitement en m
 |  | 2004 › % d'affaires | 2004 › durée moyenne | 2009 › % d'affaires | 2009 › durée moyenne | 2014 › % d'affaires | 2014 › durée moyenne | 2016 › % d'affaires | 2016 › durée moyenne | 2017 › % d'affaires | 2017 › durée moyenne | 2018est › % d'affaires | 2018est › durée moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bureau de conciliation | 15,6 | 1,8 | 15,1 | 2,5 | 10,0 | 2,9 | 8,1 | 2,9 | 9,1 | 3,9 | 9,7 | 3,4 |
-| + sans départage | 15,6 | 1,8 | 15,1 | 2,5 | 10,0 | 2,8 | 8,1 | 2,9 | 9,1 | 3,9 | 9,7 | 3,4 |
-| + avec départage* | inf à 0,1 | 4,1 i | nf à 0,1 | 4,0 i | nf à 0,1 | 7,3 i | nf à 0,1 | 11,6 i | nf à 0,1 | 7,3 | inf à 0,1 | 6,3 |
+| sans départage | 15,6 | 1,8 | 15,1 | 2,5 | 10,0 | 2,8 | 8,1 | 2,9 | 9,1 | 3,9 | 9,7 | 3,4 |
+| avec départage* | inf à 0,1 | 4,1 i | nf à 0,1 | 4,0 i | nf à 0,1 | 7,3 i | nf à 0,1 | 11,6 i | nf à 0,1 | 7,3 | inf à 0,1 | 6,3 |
 | Bureau de conciliation et bureau de jugement | 66,6 | 14,7 | 65,7 | 15,7 | 65,7 | 18,2 | 66,0 | 20,0 | 62,3 | 20,8 | 61,8 | 20,3 |
-| + sans départage | 58,9 | 13,6 | 57,3 | 14,2 | 58,0 | 16,5 | 58,3 | 18,4 | 54,1 | 18,6 | 52,7 | 17,8 |
-| + avec départage | 7,7 | 22,8 | 8,4 | 25,8 | 7,7 | 31,0 | 7,7 | 32,7 | 8,2 | 35,1 | 9,2 | 34,6 |
+| sans départage | 58,9 | 13,6 | 57,3 | 14,2 | 58,0 | 16,5 | 58,3 | 18,4 | 54,1 | 18,6 | 52,7 | 17,8 |
+| avec départage | 7,7 | 22,8 | 8,4 | 25,8 | 7,7 | 31,0 | 7,7 | 32,7 | 8,2 | 35,1 | 9,2 | 34,6 |
 | Saisine directe du bureau de jugement | 17,8 | 10,2 | 19,2 | 11,2 | 24,4 | 13,7 | 25,9 | 13,2 | 28,6 | 14,1 | 28,4 | 13,7 |
-| + sans départage | 16,1 | 9,2 | 16,8 | 9,9 | 20,5 | 11,8 | 23,3 | 12,2 | 25,1 | 12,6 | 24,7 | 12,1 |
-| + avec départage | 1,7 | 19,6 | 2,5 | 19,7 | 3,8 | 23,7 | 2,6 | 22,7 | 3,5 | 24,9 | 3,7 | 24,4 |
+| sans départage | 16,1 | 9,2 | 16,8 | 9,9 | 20,5 | 11,8 | 23,3 | 12,2 | 25,1 | 12,6 | 24,7 | 12,1 |
+| avec départage | 1,7 | 19,6 | 2,5 | 19,7 | 3,8 | 23,7 | 2,6 | 22,7 | 3,5 | 24,9 | 3,7 | 24,4 |
 | Ensemble des affaires | 100,0 | 11,9 | 100,0 | 12,8 | 100,0 | 15,6 | 100,0 | 16,9 | 100,0 | 17,3 | 100,0 | 16,8 |
-| + sans départage | 90,3 | 10,8 | 89,1 | 11,4 | 88,5 | 13,9 | 89,7 | 15,4 | 88,3 | 15,4 | 87,1 | 14,6 |
-| + avec départage | 9,7 | 22,2 | 10,9 | 24,5 | 11,5 | 28,6 | 10,3 | 30,2 | 11,7 | 32,0 | 12,9 | 31,7 |
+| sans départage | 90,3 | 10,8 | 89,1 | 11,4 | 88,5 | 13,9 | 89,7 | 15,4 | 88,3 | 15,4 | 87,1 | 14,6 |
+| avec départage | 9,7 | 22,2 | 10,9 | 24,5 | 11,5 | 28,6 | 10,3 | 30,2 | 11,7 | 32,0 | 12,9 | 31,7 |
 
 * : données non significatives (effectifs annuels inférieurs à 10) Source : Ministère de la Justice-SG-SDSE / Exploitation DACS-PEJC - Champ : France entière 2018 : Structures établies à partir des 8 premiers mois de l’année 2018- cf. note sous Tableau 1.
 <!-- /tableau -->
@@ -1354,23 +1354,23 @@ d’affaires reçues au fond
 |  |  | 1er quartile Q1 | 2ème quartile Q2 | 3ème quartile Q3 | 4ème quartile Q4 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2004 | Appels venant des CPH | 14 538 | 12 091 | 12 051 | 10 091 | 48 771 |
-| + | en % | 29,8 | 24,8 | 24,7 | 20,7 | 100,0 |
+|  | en % | 29,8 | 24,8 | 24,7 | 20,7 | 100,0 |
 |  | Nombre de cour d'appel | 2 | 4 | 10 | 17 | 33 |
-| + | en % | 6,1 | 12,1 | 30,3 | 51,5 | 100,0 |
+|  | en % | 6,1 | 12,1 | 30,3 | 51,5 | 100,0 |
 |  | Ensemble des appels | 58 518 | 42 364 | 56 121 | 46 245 | 203 248 |
 |  | Part des appels venant des CPH | 24,8 | 28,5 | 21,5 | 21,8 | 24,0 |
 |  | Nombre moyen d'appels venant des CPH | 7 269 | 3 023 | 1 205 | 594 | 1 478 |
 | 2014 | Appels venant des CPH | 19 284 | 11 131 | 14 402 | 14 262 | 59 079 |
-| + | en % | 32,6 | 18,8 | 24,4 | 24,1 | 100,0 |
+|  | en % | 32,6 | 18,8 | 24,4 | 24,1 | 100,0 |
 |  | Nombre de cour d'appel | 2 | 3 | 8 | 20 | 33 |
-| + | en % | 6,1 | 9,1 | 24,2 | 60,6 | 100,0 |
+|  | en % | 6,1 | 9,1 | 24,2 | 60,6 | 100,0 |
 |  | Ensemble des appels | 63 064 | 36 622 | 55 682 | 63 486 | 218 854 |
 |  | Part des appels venant des CPH | 30,6 | 30,4 | 25,9 | 22,5 | 27,0 |
 |  | Nombre moyen d'appels venant des CPH | 9 642 | 3 710 | 1 800 | 713 | 1 790 |
 | 2017 | Appels venant des CPH | 17 764 | 10 766 | 12 088 | 12 537 | 53 155 |
-| + | en % | 33,4 | 20,3 | 22,7 | 23,6 | 100,0 |
+|  | en % | 33,4 | 20,3 | 22,7 | 23,6 | 100,0 |
 |  | Nombre de cour d'appel | 2 | 3 | 8 | 20 | 33 |
-| + | en % | 6,1 | 9,1 | 24,2 | 60,6 | 100,0 |
+|  | en % | 6,1 | 9,1 | 24,2 | 60,6 | 100,0 |
 |  | Ensemble des appels | 59 021 | 34 898 | 49 965 | 57 918 | 201 802 |
 |  | Part des appels venant des CPH | 30,1 | 30,8 | 24,2 | 21,6 | 26,3 |
 |  | Nombre moyen d'appels venant des CPH | 8 882 | 3 589 | 1 511 | 627 | 1 611 |

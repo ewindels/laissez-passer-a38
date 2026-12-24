@@ -1649,14 +1649,14 @@ Résultats L’indice de fréquence des accidents du travail (pour 1 000 salari�
 | Secteurs d’activité | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice moyen* national des secteurs d'activité NAF AZ, BE, FZ = (1) | 46,1 | 45,9 | 43,9 | 42,3 | 41,8 | 41,3 | 40,7 | 40,2 | 40,1 |  |
-| + (AZ) Industrie | 37,8 | 37,8 | 35,4 | 33,7 | 32,8 | 32,3 | 32,0 | 31,3 | 31,9 |  |
-| + (BE) Construction | 70,4 | 70,6 | 66,4 | 62,8 | 61,7 | 60,1 | 58,2 | 56,6 | 55,3 |  |
-| + (FZ) Commerce, transports, hébergement-restauration | 43,6 | 43,2 | 42,1 | 41,2 | 41,2 | 41,2 | 40,8 | 40,6 | 40,3 |  |
+| (AZ) Industrie | 37,8 | 37,8 | 35,4 | 33,7 | 32,8 | 32,3 | 32,0 | 31,3 | 31,9 |  |
+| (BE) Construction | 70,4 | 70,6 | 66,4 | 62,8 | 61,7 | 60,1 | 58,2 | 56,6 | 55,3 |  |
+| (FZ) Commerce, transports, hébergement-restauration | 43,6 | 43,2 | 42,1 | 41,2 | 41,2 | 41,2 | 40,8 | 40,6 | 40,3 |  |
 | Indice moyen* national des accidents du travail = (2) | 35,6 | 35,8 | 34,7 | 33,5 | 33,7 | 33,6 | 33,5 | 33,4 | 34,3 | Diminution |
 | Surreprésentation** par rapport à la moyenne des accidents de travail dans les trois secteurs les plus à risque = (1) / (2) | 1,29 | 1,28 | 1,26 | 1,26 | 1,24 | 1,23 | 1,21 | 1,20 | 1,17 |  |
-| + (AZ) Industrie | 1,06 | 1,05 | 1,02 | 1,01 | 0,97 | 0,96 | 0,95 | 0,94 | 0,93 |  |
-| + (BE) Construction | 1,98 | 1,97 | 1,91 | 1,88 | 1,83 | 1,79 | 1,74 | 1,70 | 1,61 |  |
-| + (FZ) Commerce, transports, hébergement-restauration | 1,22 | 1,21 | 1,21 | 1,23 | 1,22 | 1,23 | 1,22 | 1,22 | 1,18 |  |
+| (AZ) Industrie | 1,06 | 1,05 | 1,02 | 1,01 | 0,97 | 0,96 | 0,95 | 0,94 | 0,93 |  |
+| (BE) Construction | 1,98 | 1,97 | 1,91 | 1,88 | 1,83 | 1,79 | 1,74 | 1,70 | 1,61 |  |
+| (FZ) Commerce, transports, hébergement-restauration | 1,22 | 1,21 | 1,21 | 1,23 | 1,22 | 1,23 | 1,22 | 1,22 | 1,18 |  |
 <!-- /tableau -->
 
 Source : CNAM - statistiques nationales AT-MP, données SNTRP / données de 2010 à 2018. ** Indice de fréquence pour 1 000 salariés. ** Lecture : un ratio égal à 1,17 signifie une surreprésentation de 17 % de la fréquence des accidents du travail (par salarié du régime général) dans ces trois secteurs par rapport à la moyenne globale de l’ensemble des secteurs.

@@ -17496,15 +17496,15 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | --- | --- | --- | --- | --- | --- |
 | (A1) RST sur les ressources, les milieux et leur biodiversité | 31 832 | 16 369 |  | 730 | 48 931 |
 | + | 32 708 | 17 709 |  | 737 | 51 154 |
-| + (A2) RST sur les systèmes de production et de transformation associés | 39 630 | 17 297 |  | 909 | 57 836 |
+| (A2) RST sur les systèmes de production et de transformation associés | 39 630 | 17 297 |  | 909 | 57 836 |
 | + | 39 269 | 19 460 |  | 945 | 59 674 |
 | (A3) RST sur les systèmes socio-économiques associés | 7 713 | 3 322 |  | 177 | 11 212 |
 | + | 8 203 | 3 467 |  | 71 | 11 741 |
-| + (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 869 | 2 698 |  | 135 | 8 702 |
+| (A4) RST sur l’alimentation, ses produits et leurs effets sur le bien-être | 5 869 | 2 698 |  | 135 | 8 702 |
 | + | 5 616 | 3 197 |  | 137 | 8 950 |
 | (A5) RST pour la sécurité alimentaire, sanitaire, environnementale | 17 418 | 11 953 |  | 1 100 | 30 471 |
 | + | 17 953 | 11 558 |  | 708 | 30 219 |
-| + (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 480 | 1 701 |  | 499 | 8 680 |
+| (A6) Diffusion, valorisation et transfert des connaissances et des technologies | 6 480 | 1 701 |  | 499 | 8 680 |
 | + | 6 002 | 2 118 |  | 131 | 8 251 |
 | (A8) Moyens généraux et d’appui à la recherche | 21 394 | 16 877 |  | 2 450 | 40 721 |
 | + | 20 458 | 24 176 |  | 9 777 | 54 411 |
@@ -20490,8 +20490,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 193 886 | 4 193 886 | 4 193 886 |
 | + |  |  |  | 2 251 237 | 2 251 237 |  |
 |  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 577 647 | 2 310 658 |  | 2 888 305 | 2 888 305 |
-| + | (PREDIT) | 1 127 161 | 2 026 179 |  | 3 153 340 |  |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 577 647 | 2 310 658 |  | 2 888 305 | 2 888 305 |
+| + |  | 1 127 161 | 2 026 179 |  | 3 153 340 |  |
 |  | 13-05 Construction (PREBAT, C2D2, | 351 667 | 1 406 704 |  | 1 758 371 | 1 758 371 |
 |  | RGCU) | 438 091 | 946 955 |  | 1 385 046 |  |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 534 702 | 2 138 868 |  | 2 673 570 | 2 673 570 |
@@ -20573,8 +20573,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 193 886 | 4 193 886 | 4 193 886 |
 | + |  |  |  | 2 251 237 | 2 251 237 |  |
 |  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 793 212 | 3 075 448 |  | 3 868 660 | 3 868 660 |
-| + | (PREDIT) | 1 391 145 | 3 077 946 |  | 4 469 091 |  |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 793 212 | 3 075 448 |  | 3 868 660 | 3 868 660 |
+| + |  | 1 391 145 | 3 077 946 |  | 4 469 091 |  |
 |  | 13-05 Construction (PREBAT, C2D2, | 435 905 | 1 553 600 |  | 1 989 505 | 1 989 505 |
 |  | RGCU) | 117 907 | 1 164 167 |  | 1 282 074 |  |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 854 725 | 2 439 170 |  | 3 293 895 | 3 293 895 |
@@ -20657,8 +20657,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 995 832 | 4 995 832 | 4 995 832 |
 | + |  |  |  | 4 717 951 |  | 4 717 951 |
 |  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 584 964 | 2 273 974 |  | 2 858 938 | 2 858 938 |
-| + | (PREDIT) | 943 616 | 1 270 436 |  |  | 2 214 052 |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 584 964 | 2 273 974 |  | 2 858 938 | 2 858 938 |
+| + |  | 943 616 | 1 270 436 |  |  | 2 214 052 |
 |  | 13-05 Construction (PREBAT, C2D2, | 324 038 | 1 048 653 |  | 1 372 691 | 1 372 691 |
 |  | RGCU) | 22 207 | 1 004 428 |  |  | 1 026 635 |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 732 000 | 1 945 836 |  | 2 677 836 | 2 689 836 |
@@ -20736,8 +20736,8 @@ Ces indicateurs illustrent le succès global des programmes soutenus par des ava
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et gazières |  |  | 4 995 464 | 4 995 464 | 4 995 464 |
 | + |  |  |  | 4 717 951 |  | 4 717 951 |
 |  | (RTPG) |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport | 987 961 | 3 222 704 |  | 4 210 665 | 4 210 665 |
-| + | (PREDIT) | 1 693 496 | 3 153 078 |  |  | 4 846 574 |
+|  | 13-04 Recherche en matière de transport (PREDIT) | 987 961 | 3 222 704 |  | 4 210 665 | 4 210 665 |
+| + |  | 1 693 496 | 3 153 078 |  |  | 4 846 574 |
 |  | 13-05 Construction (PREBAT, C2D2, | 451 186 | 1 388 826 |  | 1 840 012 | 1 840 012 |
 |  | RGCU) | 99 186 | 1 166 131 |  |  | 1 265 317 |
 |  | 13-06 Urbanisme et territoire (PUCA, MUTS) | 900 000 | 3 179 323 |  | 4 079 323 | 4 091 323 |
@@ -20977,8 +20977,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 |  | 13-03 Réseau de recherche sur les technologies pétrolières et |  | 4 193 886 | 4 193 886 |  | 4 193 886 | 4 193 886 |
 | + |  |  | 2 251 237 | 2 251 237 |  | 2 251 237 | 2 251 237 |
 |  | gazières (RTPG) |  |  |  |  |  |  |
-|  | 13-04 Recherche en matière de transport |  | 2 888 305 | 2 888 305 |  | 3 868 660 | 3 868 660 |
-| + | (PREDIT) |  | 3 153 340 | 3 153 340 |  | 4 469 091 | 4 469 091 |
+|  | 13-04 Recherche en matière de transport (PREDIT) |  | 2 888 305 | 2 888 305 |  | 3 868 660 | 3 868 660 |
+| + |  |  | 3 153 340 | 3 153 340 |  | 4 469 091 | 4 469 091 |
 |  | 13-05 Construction (PREBAT, C2D2, |  | 1 758 371 | 1 758 371 |  | 1 989 505 | 1 989 505 |
 |  | RGCU) |  | 1 385 046 | 1 385 046 |  | 1 282 074 | 1 282 074 |
 |  | 13-06 Urbanisme et territoire (PUCA, |  | 2 673 570 | 2 673 570 |  | 3 293 895 | 3 293 895 |
@@ -23527,10 +23527,10 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 | --- | --- | --- |
 | (Effectifs physiques ou ETP) |  | 1 373 |
 | Effectifs gérants | 32,2 | 2,3 % |
-| + administrant et gérant | 21,1 | 1,5 % |
+| administrant et gérant | 21,1 | 1,5 % |
 | Organisant la formation | 2,8 | 0,2 % |
-| + consacrés aux conditions de travail | 2,8 | 0,2 % |
-| + consacrés au pilotage et à la politique des compétences | 5,5 | 0,4 % |
+| consacrés aux conditions de travail | 2,8 | 0,2 % |
+| consacrés au pilotage et à la politique des compétences | 5,5 | 0,4 % |
 <!-- /tableau -->
 
 <!-- tableau id=p557-t284 pages=557 -->

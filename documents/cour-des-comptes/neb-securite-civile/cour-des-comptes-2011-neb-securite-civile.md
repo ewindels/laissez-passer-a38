@@ -1073,15 +1073,14 @@ MISSION SECURITE CIVILE 12
 |  | Pensions, prestations rattachées et |  |  |  |  |  |  |  |
 | *** Le Total 2011 | indemnités aux victimes d'accidents | 11 303 046 | 11 156 675 | 12 327 631 | 12 500 000 | 12 389 716 | 9,6% | -0,9% |
 | recouvre l'ensemble | (RISP) |  |  |  |  |  |  |  |
-| + des dépenses relevant du titre 6, | FAI * | 35 126 991 | 21 452 715 | 14 600 000 | 18 785 226 | 12 632 819 | -64,0% | -32,8% |
+| des dépenses relevant du titre 6, | FAI * | 35 126 991 | 21 452 715 | 14 600 000 | 18 785 226 | 12 632 819 | -64,0% | -32,8% |
 |  | Subvention BSPP | 70 070 218 | 72 260 744 | 73 200 000 | 75 200 000 | 77 215 768 | 10,2% | 2,7% |
-| + indépendamment des erreurs d'imputation | Subvention SIPC | 2 371 811 | 2 401 462 | 2 400 000 | 2 500 000 | 647 405 | -72,7% | -74,1% |
-| + (ENSOSP) et dépense (BSPP). Ceci d'annulation de | Subvention associations de sécurité civile | 334 000 | 320 000 | 300 000 | 244 000 | 212 000 | -36,5% | -13,1% |
+| indépendamment des erreurs d'imputation | Subvention SIPC | 2 371 811 | 2 401 462 | 2 400 000 | 2 500 000 | 647 405 | -72,7% | -74,1% |
+| (ENSOSP) et dépense (BSPP). Ceci d'annulation de | Subvention associations de sécurité civile | 334 000 | 320 000 | 300 000 | 244 000 | 212 000 | -36,5% | -13,1% |
 |  | Subvention ENSOSP | 0 | 0 | 0 | 0 | 4 285 999 |  |  |
-| + explique ainsi la différence avec le | Grippe A | 0 | 0 | 2 000 000 | 12 500 000 | 78 733 |  | -99,4% |
+| explique ainsi la différence avec le | Grippe A | 0 | 0 | 2 000 000 | 12 500 000 | 78 733 |  | -99,4% |
 |  | CRATANEM | 0 | 0 | 1 227 500 | 1 200 000 | 1 615 889 |  | 34,7% |
-| montant constaté en |  |  |  |  |  |  |  |  |
-| + exécution : 99,89 M€ | Subvention nation aux démineurs de la SC reconnaissance de la | 25 000 | 25 000 | 25 000 | 25 000 | 20 000 | -20,0% | -20,0% |
+| montant constaté en exécution : 99,89 M€ | Subvention nation aux démineurs de la SC reconnaissance de la | 25 000 | 25 000 | 25 000 | 25 000 | 20 000 | -20,0% | -20,0% |
 |  | Subvention marins pompiers de Marseille) BMPM (Bataillon des | 0 | 0 | 0 | 5 000 000 | 0 |  | -100,0% |
 |  | Total mission Sécurité civile Evolution | 123 023 648 annuelle | 114 555 863 -6,9% | 113 079 649 -1,3% | 145 991 151 29,1% | 113 118 550 -22,5% | -8,1% | -22,5% |
 <!-- /tableau -->

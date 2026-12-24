@@ -3617,13 +3617,13 @@ Les gains (+) ou les coûts (-) attendus pour l’État et les autres affectatai
 | Taxe sur les contrats d'échange sur défaut d'un État | État | 0,002 | 2016 |
 | Droit fixe dû par les opérateurs de jeux ou de paris en ligne | État | -0,7 | 2012 |
 | Contribution additionnelle à l'imposition forfaitaire sur les entreprises de réseaux (IFER) applicable aux stations radioélectriques - Fraction État | État | -3,55 | 2017 |
-| + | sous-total État | -7,528 |  |
+|  | sous-total État | -7,528 |  |
 | Taxe annuelle due sur les résidences mobiles terrestres | Collectivités territoriales et | nc |  |
 | › | EPCI |  | - |
 | › | sous-total collectivités | nc |  |
 | › Taxe portant sur les farines, semoules et gruaux de blé tendre livrés ou mis en œuvre en vue de la consommation humaine | CCMSA | -64 | 2016 |
 | › Prélèvement sur les numéros surtaxés pour les jeux et concours radiodiffusés et télévisés | CNAF | -3 | 2016 |
-| + | sous-total sécurité sociale | -67 |  |
+| › | sous-total sécurité sociale | -67 |  |
 | › Contribution additionnelle à l'imposition forfaitaire sur les entreprises de réseaux (IFER) applicable aux stations radioélectriques | ANSéS, Agence nationale des fréquences | -4,85 | 2017 |
 | › Taxe sur l’édition des ouvrages de librairie | Centre national du livre | -4 | 2016 |
 | › Taxe sur les appareils de reproduction | Centre national du livre | -25 | 2016 |
@@ -3632,7 +3632,7 @@ Les gains (+) ou les coûts (-) attendus pour l’État et les autres affectatai
 | › Taxe sur les produits de la pêche maritime instituée au profit de l’établissement national des produits de l’agriculture et de la mer | FranceAgriMer | -4 | 2016 |
 | › Droit d’immatriculation des opérateurs et agences de voyages | ATOUT France | -0,2 | 2016 |
 | › Taxe affectée à la chambre nationale de la batellerie artisanale | Chambre nationale de la batellerie artisanale | -1,2 | 2016 |
-| + | sous-total autres administrations publiques | -56,55 |  |
+| › | sous-total autres administrations publiques | -56,55 |  |
 | Total |  | -131,07 |  |
 <!-- /tableau -->
 
@@ -21061,11 +21061,11 @@ Les modifications envisagées n’entraînent pas d’évolution des modalités 
 | Substances : | Taux (en euros par kg) |
 | --- | --- |
 | substances relevant du 1° du II | 9,0 |
-| + substances relevant du 2° du II | 5,1 |
-| + substances relevant du 3° du II | 3,0 |
-| + substances relevant du 4° du II | 0,9 |
+| substances relevant du 2° du II | 5,1 |
+| substances relevant du 3° du II | 3,0 |
+| substances relevant du 4° du II | 0,9 |
 | substances relevant du 5° du II | 5,0 |
-| + substances relevant du 6° du II | 2,5 |
+| substances relevant du 6° du II | 2,5 |
 <!-- /tableau -->
 
 (14) « Lorsqu’une substance relève de plusieurs catégories mentionnées aux 1° à 4° du II, le taux de redevance appliqué est le plus élevé parmi les catégories dont elle relève.

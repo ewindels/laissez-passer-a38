@@ -3338,10 +3338,10 @@ EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION15
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2 011 | 2 012 | 2 013 | 2 014 | 2 015 | 2 016 | 2 017 | 2 018 |
 | Programme 330 "Investissement dans la formation en alternance" | total (M€) | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 |
-| + "Modernisation de l’appareil de formation en alternance" et "Création ou consolidation de solution d’hébergements" | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 |
+| "Modernisation de l’appareil de formation en alternance" et "Création ou consolidation de solution d’hébergements" | CDC | 500 | 500 | 500 | 450 | 450 | 450 | 440 | 440 | 440 |
 | PIA 2 - programme et action | Opérateur | LFR 2010 | 2 011 | 2 012 | 2 013 | LFI 2014 | 2 015 | 2 016 | 2 017 | 2 017 |
 | Programme 412 "Formation et mutations économiques" | total (M€) | - | - | - | - | 150 | 126 | 116 | 116 | 116 |
-| + "Partenariats territoriaux pour l’emploi et la formation " | CDC | - | - | - | - | 150 | 126 | 116 | 116 | 116 |
+| "Partenariats territoriaux pour l’emploi et la formation " | CDC | - | - | - | - | 150 | 126 | 116 | 116 | 116 |
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 556 | 556 | 556 |
 <!-- /tableau -->
 
@@ -3849,14 +3849,14 @@ Par ailleurs, des indicateurs de performance de l’opérateur ont été défini
 
 | Indicateur de performance | Valeur mesurée au 31/12/2017 | Valeur mesurée au 30/06/2018 | Valeur cible |
 | --- | --- | --- | --- |
-| Délai moyen entre le dépôt d’un dossier et sa |  | 3,5 |  |
-| + présentation en COPIL de sélection (sur 12 mois glissant) – (IA_204) | 1,7 |  | 3 |
+| Délai moyen entre le dépôt d’un dossier et sa présentation en COPIL de sélection (sur 12 mois glissant) – (IA_204) |  | 3,5 |  |
+| + | 1,7 |  | 3 |
 | Délai moyen de contractualisation – (IA_207) | 2,9 | 3,0 | 3 |
 | Taux d’abandon / arrêt des projets à 1 an – (IA_208) | 0,7 % | 0,9% | <= 5% |
 | Taux d’abandon / arrêt des projets à 2 ans – (IA_209) | 3,3% % | 3,8% | <= 15% |
 | Taux d’abandon / arrêt des projets à 3 ans – (IA_210) | 5,6% | 6,7% | <=25% |
-| Délai moyen de versement (avance à notification) – |  | 2,7 |  |
-| + (IA_212) | 2,8 |  | Pas de cible fixée |
+| Délai moyen de versement (avance à notification) – (IA_212) |  | 2,7 |  |
+| + | 2,8 |  | Pas de cible fixée |
 <!-- /tableau -->
 
 (IA_204) : Moyenne des délais de chaque projet entre la date d’accusé de réception de dépôt des dossiers validés comme complets par l’ADEME et la date de présentation au Comité de Pilotage de Sélection. Ce calcul de délais s’effectue sur 12 mois glissants. Sur les 12 derniers mois (juillet 2017 à juin 2018), aucun projet IPME (avec des délais d’instruction plus court) n’a terminé son instruction. En tenant compte de quelques projets à 6 mois d’instruction, instruction plus longue en accord avec les demandes des comités de gouvernance, la moyenne au 30/06/18 est plus élevée que la période précédente.

@@ -529,20 +529,20 @@ Tableau n° 7 :  Dépenses de fonctionnement de l’ENIM depuis 2013
 | --- | --- | --- | --- | --- | --- |
 | Plafond d'ETP |  |  |  |  |  |
 | objectif de la COG | 410 | 390 | 370 | -5,1% |  |
-| + exécution | 395 | 374 | 364 | -2,7% | -1,6% |
+| exécution | 395 | 374 | 364 | -2,7% | -1,6% |
 | Dépenses de fonctionnement |  |  |  |  |  |
 | Dépenses de personnel (dont MAD) |  |  |  |  |  |
 | › objectif de la COG | 25,80 | 25,10 | 24,24 | -3,4% |  |
-| + exécution | 22,34 | 21,85 | 22,12 | 1,2% | -8,8% |
+| › exécution | 22,34 | 21,85 | 22,12 | 1,2% | -8,8% |
 | Dépenses informatiques |  |  |  |  |  |
 | › objectif de la COG | 4,73 | 3,78 | 2,93 | -22,5% |  |
-| + exécution | 3,72 | 2,83 | 2,68 | -5,2% | -8,5% |
+| › exécution | 3,72 | 2,83 | 2,68 | -5,2% | -8,5% |
 | Autres dépenses de fonctionnement |  |  |  |  |  |
 | › objectif de la COG | 3,56 | 3,33 | 3,24 | -2,7% |  |
-| + exécution | 3,69 | 3,27 | 3,23 | -1,2% | -0,3% |
+| › exécution | 3,69 | 3,27 | 3,23 | -1,2% | -0,3% |
 | Total dépenses de fonctionnement |  |  |  |  |  |
 | objectif de la COG | 34,09 | 32,21 | 30,41 | -5,6% |  |
-| + exécution | 29,74 | 27,94 | 28,03 | 0,3% | -7,8% |
+| exécution | 29,74 | 27,94 | 28,03 | 0,3% | -7,8% |
 <!-- /tableau -->
 
 Source : direction des affaires maritimes

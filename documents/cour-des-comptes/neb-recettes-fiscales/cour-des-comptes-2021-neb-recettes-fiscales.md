@@ -1701,13 +1701,13 @@ Tableau n° 23 :  décomposition de l’évolution de la TICPE
 | (a) TICPE brute totale Transferts aux collectivités (b) territoriales Transfert CAS "Transition ( c) énergétique" (d) Transfert à l'AFIFT Transfert Ile-de -France ( e) Mobilités (g) TICPE brute État dont rattachement à 2021 d'une recette 2020 sur (f) compte d'attente Rattachement à 2022 d'une recette 2021 sur compte d'attente (h) R&D de TICPE dont impact de la (i) trimestrialisation (j) dont autres | (a) TICPE brute totale Transferts aux collectivités (b) territoriales Transfert CAS "Transition ( c) énergétique" (d) Transfert à l'AFIFT Transfert Ile-de -France ( e) Mobilités (g) TICPE brute État dont rattachement à 2021 d'une recette 2020 sur (f) compte d'attente Rattachement à 2022 d'une recette 2021 sur compte d'attente (h) R&D de TICPE dont impact de la (i) trimestrialisation (j) dont autres | Exécution › 2020 › 28,6 32,3 13% 11,2 10,9 6,8 0,0 1,6 1,3 0,0 0,0 9,1 20,2 0,0 0,4 0,2 2,2 1,9 0,3 0,0 1,9 1,9 | 28,6 32,3 13% 11,2 10,9 6,8 0,0 1,6 1,3 0,0 0,0 9,1 20,2 0,0 0,4 0,2 2,2 1,9 0,3 0,0 1,9 1,9 | Exécution › 2021 › 28,6 32,3 13% 11,2 10,9 6,8 0,0 1,6 1,3 0,0 0,0 9,1 20,2 0,0 0,4 0,2 2,2 1,9 0,3 0,0 1,9 1,9 | évolution › 28,6 32,3 13% 11,2 10,9 6,8 0,0 1,6 1,3 0,0 0,0 9,1 20,2 0,0 0,4 0,2 2,2 1,9 0,3 0,0 1,9 1,9 |
 | --- | --- | --- | --- | --- | --- |
 | (l) | TICPE brute totale hors effets transitoires (a)-(f)-(j) | 29,1 | 32,0 |  | 10 % |
-| + (l’) | TICPE brute État hors effets transitoires hors MN | 9,8 | 11,1 |  | 14 % |
+| (l’) | TICPE brute État hors effets transitoires hors MN | 9,8 | 11,1 |  | 14 % |
 |  | (g)-(f)-(j) |  |  |  |  |
-| + (k) TICPE nette totale (a)-(h) |  | 26,4 |  | 30,4 | 15 % |
+| (k) TICPE nette totale (a)-(h) |  | 26,4 |  | 30,4 | 15 % |
 | (l'’) | TICPE nette totale hors effets transitoires (k)- | 27,1 | 30,1 |  | 11 % |
 |  | (f)-(j) |  |  |  |  |
-| + (m) | TICPE nette État (g)-(h) TICPE nette État hors mesures nouvelles et de transferts* | 6,9 |  | 18,3 | 166 % |
-| + (n) |  | 6,9 |  | 9,4 | 38 % |
+| (m) | TICPE nette État (g)-(h) TICPE nette État hors mesures nouvelles et de transferts* | 6,9 |  | 18,3 | 166 % |
+| (n) |  | 6,9 |  | 9,4 | 38 % |
 | (o ) | TICPE nette État hors mesures et hors effets transitoires (n)-(f)+(i) | 7,6 | 9,2 |  | 21 % |
 
 * l'évolution de la TICPE nette État hors mesures nouvelles et de transferts

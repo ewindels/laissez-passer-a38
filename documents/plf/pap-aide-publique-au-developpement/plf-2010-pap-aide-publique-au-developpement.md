@@ -621,11 +621,11 @@ Le calcul de l’indicateur intègre les dons et comptabilise les prêts accord�
 | Institution | Année | Afrique subsaharienne › Montant en M€ | Afrique subsaharienne › % | Pays les moins avancés › Montant en M€ | Pays les moins avancés › % |
 | --- | --- | --- | --- | --- | --- |
 | Agence internationale de développement | 2007 | 2 591,8 | 46,65% | 2 503,6 | 45,06% |
-| + (Banque mondiale) | 2008 | 2 795,0 | 51,69% | 2 888,8 | 53,42% |
+| (Banque mondiale) | 2008 | 2 795,0 | 51,69% | 2 888,8 | 53,42% |
 | Fonds africain de développement | 2007* | 1 005,66 | 100,00% | 643,92 | 64,00% |
-| + (Banque africaine de développement) | 2008 | 978,79 | 100,00% | 806,48 | 82,40% |
-| Fonds asiatique de développement | 2007 |  | - | 555,16 | 43,40% |
-| + (Banque asiatique de développement) | 2008 |  | - | 628,84 | 49,92% |
+| (Banque africaine de développement) | 2008 | 978,79 | 100,00% | 806,48 | 82,40% |
+| Fonds asiatique de développement (Banque asiatique de développement) | 2007 |  | - | 555,16 | 43,40% |
+| + | 2008 |  | - | 628,84 | 49,92% |
 | Fonds des opérations spéciales et Facilités de financement intermédiaire (Banque interaméricaine de développement) | 2007 |  | - | 37,30 | 39,80% |
 | + | 2008 |  | - | 34,67 | 51,49% |
 | Fonds international de développement agricole | 2007* | 128,26 | 50,60% | 131,21 | 51,70% |

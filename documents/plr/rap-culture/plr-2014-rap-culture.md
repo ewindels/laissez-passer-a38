@@ -2789,16 +2789,16 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CAPA - Cité de l'architecture et du |  | 133 | 4 | 4 |  | 133 | 4 | 4 |  | 133 | 6 | 3 |
-| + patrimoine |  |  |  |  |  |  |  |  |  | 133 | 6 | 3 |
-| CMN - Centre des monuments |  | 911 | 7 | 7 |  | 925 | 30 | 30 |  | 941 | 15 |  |
-| + nationaux |  |  |  |  |  |  |  |  |  | 941 | 15 |  |
-| CNAC-GP - Centre national d'art et |  | 1 020 | 0 |  |  | 1 038 | 18 | 13 |  | 1 014 | 15 | 12 |
-| + de culture - Georges Pompidou |  |  |  |  |  |  |  |  |  | 1 014 | 15 | 12 |
-| EPMQB - Etablissement public du |  | 252 |  |  |  | 254 |  |  |  | 252 |  |  |
-| + musée du quai Branly |  |  |  |  |  |  |  |  |  | 252 |  |  |
-| EPV - Etablissement public du |  | 308 |  |  |  | 308 |  |  |  | 306 | 67 | 16 |
-| + musée et du domaine national de Versailles |  | 308 | 58 | 8 |  | 308 | 64 | 18 |  | 306 | 67 | 16 |
+| CAPA - Cité de l'architecture et du patrimoine |  | 133 | 4 | 4 |  | 133 | 4 | 4 |  | 133 | 6 | 3 |
+| + |  |  |  |  |  |  |  |  |  | 133 | 6 | 3 |
+| CMN - Centre des monuments nationaux |  | 911 | 7 | 7 |  | 925 | 30 | 30 |  | 941 | 15 |  |
+| + |  |  |  |  |  |  |  |  |  | 941 | 15 |  |
+| CNAC-GP - Centre national d'art et de culture - Georges Pompidou |  | 1 020 | 0 |  |  | 1 038 | 18 | 13 |  | 1 014 | 15 | 12 |
+| + |  |  |  |  |  |  |  |  |  | 1 014 | 15 | 12 |
+| EPMQB - Etablissement public du musée du quai Branly |  | 252 |  |  |  | 254 |  |  |  | 252 |  |  |
+| + |  |  |  |  |  |  |  |  |  | 252 |  |  |
+| EPV - Etablissement public du musée et du domaine national de Versailles |  | 308 |  |  |  | 308 |  |  |  | 306 | 67 | 16 |
+| + |  | 308 | 58 | 8 |  | 308 | 64 | 18 |  | 306 | 67 | 16 |
 | Etablissement public du château de |  | 4 |  |  |  | 4 | 6 | 6 |  | 4 | 1 | 1 |
 | Fontainebleau |  |  |  |  |  |  |  |  |  | 4 | 1 | 1 |
 | Etablissement public du domaine de |  | 115 | 3 | 2 |  | 114 | 4 |  |  | 111 | 16 | 16 |
@@ -10108,12 +10108,12 @@ Le montant des bourses en 2014 s’élève donc à 31,4 M€ soit une consommati
 | --- | --- | --- | --- |
 | BCS (yc aide au mérite) | 28 407 649 | 28 450 095 | 28 450 095 |
 | FNAU | 500 000 | 499 574 | 499 574 |
-| + bourses de mobilité ENSA | 1 300 000 | 1 304 785 | 1 304 785 |
+| bourses de mobilité ENSA | 1 300 000 | 1 304 785 | 1 304 785 |
 | AES, AFR et BCS INP | 404 432 | 440 865 | 418 539 |
 | Aides spécifiques pour les déplacements des étudiants d'Outre mer | 160 000 | 84 670 | 88 330 |
-| + bourses inscrites en catégorie 61 | 30 772 081 | 30 779 989 | 30 761 323 |
+| bourses inscrites en catégorie 61 | 30 772 081 | 30 779 989 | 30 761 323 |
 | Assistance aux étudiants en situation de handicap |  | 81 977 | 81 977 |
-| + frais de gestion CNOUS | 597 314 | 535 015 | 535 015 |
+| frais de gestion CNOUS | 597 314 | 535 015 | 535 015 |
 | TOTAL | 31 369 395 | 31 396 980 | 31 378 314 |
 <!-- /tableau -->
 
@@ -10159,12 +10159,12 @@ Après retraitements, la consommation se lit de la manière suivante :
 | En M€ | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
 | bourses | - | - | 81 977 | 81 977 |
-| + opérations T5 | - | - | - | 3 272 908 |
-| + cat 62 fonctionnement |  |  | 182 806 | 182 806 |
-| + cat 63 fonctionnement | 12 800 000 | 12 800 000 | 7 138 143 | 7 138 143 |
+| opérations T5 | - | - | - | 3 272 908 |
+| cat 62 fonctionnement |  |  | 182 806 | 182 806 |
+| cat 63 fonctionnement | 12 800 000 | 12 800 000 | 7 138 143 | 7 138 143 |
 | cat 63 investissement | 7 700 000 | 5 500 000 | 466 749 | 899 527 |
-| + cat 64 fonctionnement | 30 860 000 | 30 860 000 | 33 337 713 | 33 344 133 |
-| + cat 64 investissement | - | - | 769 898 | 640 886 |
+| cat 64 fonctionnement | 30 860 000 | 30 860 000 | 33 337 713 | 33 344 133 |
+| cat 64 investissement | - | - | 769 898 | 640 886 |
 | TOTAL | 51 360 000 | 49 160 000 | 41 977 286 | 45 560 379 |
 <!-- /tableau -->
 

@@ -172,25 +172,25 @@ INDICATEUR 2.1 : Évolution de l’indice de Gini mesurant l’effet de la pér�
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2024 réalisation | 2025 réalisation | 2026 prévision PAP 2026 | 2026 prévision actualisée | 2027 prévision | 2028 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de Gini |  |  |  |  |  |  |  |  |  |
-| des |  |  |  | 0,148634 |  |  |  |  |  |
-| + communes avant péréquation | Nombre | so |  |  | 0,145307 |  | 0,144845 |  |  |
+| des communes avant péréquation | Nombre |  |  | 0,148634 |  |  |  |  |  |
+| + |  | so |  |  | 0,145307 |  | 0,144845 |  |  |
 | Indice de Gini des communes après péréquation verticale | Nombre | so |  | 0,137648 | 0,134245 |  | 0,133382 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Diminution | -7,4 % | -7,6 % | -7,6 % | -7,9 % | -8,2 % | -8,5 % |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
 | › des EPCI |  |  |  | 0,169102 |  |  |  |  |  |
-| + avant péréquation | Nombre | so |  |  | 0,161230 |  | 0,157248 |  |  |
+| › avant péréquation | Nombre | so |  |  | 0,161230 |  | 0,157248 |  |  |
 | › Indice de Gini des EPCI après péréquation verticale | Nombre | so |  | 0,160510 | 0,152106 |  | 0,147281 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Diminution | -5,1 % | -5,7 % | -5,7 % | -6,3 % | -6,9 % | -7,2 % |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
-| › des |  |  |  | 0,060105 | 0,055628 |  |  |  |  |
-| + départements avant péréquation | Nombre | so |  |  |  |  | 0,055936 |  |  |
+| › des départements avant péréquation | Nombre |  |  | 0,060105 | 0,055628 |  |  |  |  |
+| + |  | so |  |  |  |  | 0,055936 |  |  |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
-| › des |  |  |  | 0,047811 |  |  |  |  |  |
-| + départements après péréquation verticale | Nombre | so |  |  | 0,043470 |  | 0,040581 |  |  |
+| › des départements après péréquation verticale | Nombre |  |  | 0,047811 |  |  |  |  |  |
+| + |  | so |  |  | 0,043470 |  | 0,040581 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Hausse | -20,5 % | -21,9 % | -21,9 % | -27,5 % | -21,9 % | -21,9 % |
 | › Indice de Gini des |  |  |  |  |  |  |  |  |  |
 | › départements |  |  |  | 0,027869 | 0,026367 |  |  |  |  |
-| + après péréquation verticale et horizontale | Nombre | so |  |  |  |  | 0,021390 |  |  |
+| › après péréquation verticale et horizontale | Nombre | so |  |  |  |  | 0,021390 |  |  |
 | Efficacité de la péréquation verticale et horizontale (évolution de l’indice de Gini) | Pourcentage |  | Stabilisation | -41,7 % | -39,3 % | -40 % | -47,3 % | -47,3 % | -47,3 % |
 <!-- /tableau -->
 
@@ -1662,25 +1662,25 @@ INDICATEUR 2.2 : Évolution de l’indice de Gini mesurant l’effet de la pér�
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2024 réalisation | 2025 réalisation | 2026 prévision PAP 2026 | 2026 prévision actualisée | 2027 prévision | 2028 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice de Gini |  |  |  |  |  |  |  |  |  |
-| des |  |  |  | 0,148634 |  |  |  |  |  |
-| + communes avant péréquation | Nombre | so |  |  | 0,145307 |  | 0,144845 |  |  |
+| des communes avant péréquation | Nombre |  |  | 0,148634 |  |  |  |  |  |
+| + |  | so |  |  | 0,145307 |  | 0,144845 |  |  |
 | Indice de Gini des communes après péréquation verticale | Nombre | so |  | 0,137648 | 0,134245 |  | 0,133382 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Diminution | -7,4 % | -7,6 % | -7,6 % | -7,9 % | -8,2 % | -8,5 % |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
 | › des EPCI |  |  |  | 0,169102 |  |  |  |  |  |
-| + avant péréquation | Nombre | so |  |  | 0,161230 |  | 0,157248 |  |  |
+| › avant péréquation | Nombre | so |  |  | 0,161230 |  | 0,157248 |  |  |
 | › Indice de Gini des EPCI après péréquation verticale | Nombre | so |  | 0,160510 | 0,152106 |  | 0,147281 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Diminution | -5,1 % | -5,7 % | -5,7 % | -6,3 % | -6,9 % | -7,2 % |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
-| › des |  |  |  | 0,060105 | 0,055628 |  |  |  |  |
-| + départements avant péréquation | Nombre | so |  |  |  |  | 0,055936 |  |  |
+| › des départements avant péréquation | Nombre |  |  | 0,060105 | 0,055628 |  |  |  |  |
+| + |  | so |  |  |  |  | 0,055936 |  |  |
 | › Indice de Gini |  |  |  |  |  |  |  |  |  |
-| › des |  |  |  | 0,047811 |  |  |  |  |  |
-| + départements après péréquation verticale | Nombre | so |  |  | 0,043470 |  | 0,040581 |  |  |
+| › des départements après péréquation verticale | Nombre |  |  | 0,047811 |  |  |  |  |  |
+| + |  | so |  |  | 0,043470 |  | 0,040581 |  |  |
 | Efficacité de la péréquation verticale (évolution de l’indice de Gini) | Pourcentag e | % | Hausse | -20,5 % | -21,9 % | -21,9 % | -27,5 % | -21,9 % | -21,9 % |
 | › Indice de Gini des |  |  |  |  |  |  |  |  |  |
 | › départements |  |  |  | 0,027869 | 0,026367 |  |  |  |  |
-| + après péréquation verticale et horizontale | Nombre | so |  |  |  |  | 0,021390 |  |  |
+| › après péréquation verticale et horizontale | Nombre | so |  |  |  |  | 0,021390 |  |  |
 | Efficacité de la péréquation verticale et horizontale (évolution de l’indice de Gini) | Pourcentage |  | Stabilisation | -41,7 % | -39,3 % | -40 % | -47,3 % | -47,3 % | -47,3 % |
 <!-- /tableau -->
 
@@ -1765,15 +1765,15 @@ INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de
 <!-- tableau id=p070-t127 pages=70 -->
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2024 réalisation | 2025 réalisation | 2026 prévision PAP 2026 | 2026 prévision actualisée | 2027 prévision | 2028 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Communautés |  |  |  |  |  |  | 0,402 |  |  |
-| + d’agglomération | % | so | Augmentation | 0,396 | 0,399 | 0,400 |  | 0,404 | 0,406 |
-| Communautés de |  |  |  |  |  | 0,404 | 0,407 |  |  |
-| + communes à FPU | % | so | Augmentation | 0,398 | 0,402 |  |  | 0,410 | 0,413 |
+| Communautés d’agglomération | % |  |  |  |  |  | 0,402 |  |  |
+| + |  | so | Augmentation | 0,396 | 0,399 | 0,400 |  | 0,404 | 0,406 |
+| Communautés de communes à FPU | % |  |  |  |  | 0,404 | 0,407 |  |  |
+| + |  | so | Augmentation | 0,398 | 0,402 |  |  | 0,410 | 0,413 |
 | Communautés de |  |  |  |  |  |  |  |  |  |
-| communes à |  |  |  |  |  |  | 0,354 |  |  |
-| + fiscalité additionnelle | % | so | Augmentation | 0,349 | 0,351 | 0,353 |  | 0,356 | 0,358 |
-| Communautés |  |  |  |  |  |  | 0,453 |  |  |
-| + urbaines et métropoles | % | so | Augmentation | 0,453 | 0,452 | 0,453 |  | 0,454 | 0,455 |
+| communes à fiscalité additionnelle | % |  |  |  |  |  | 0,354 |  |  |
+| + |  | so | Augmentation | 0,349 | 0,351 | 0,353 |  | 0,356 | 0,358 |
+| Communautés urbaines et métropoles | % |  |  |  |  |  | 0,453 |  |  |
+| + |  | so | Augmentation | 0,453 | 0,452 | 0,453 |  | 0,454 | 0,455 |
 <!-- /tableau -->
 
 Précisions méthodologiques

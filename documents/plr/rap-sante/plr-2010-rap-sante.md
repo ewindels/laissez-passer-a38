@@ -426,20 +426,20 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé | 87 602 652 |  | 8 943 649 | 96 546 301 | 96 546 301 |
-| + | publique | 78 820 785 |  | 10 844 954 | 89 665 739 |  |
-| 12 | Accès à la santé et éducation à la | 47 335 344 |  | 1 278 192 | 48 613 536 | 48 613 536 |
-| + | santé | 33 367 618 |  | 2 095 357 | 35 462 975 |  |
-| 13 | Prévention des risques infectieux | 91 163 659 |  | 10 083 616 | 101 247 275 | 101 247 275 |
-| + | et des risques liés aux soins | 1 120 146 |  | 10 799 474 | 11 919 620 |  |
-| 14 | Prévention des maladies | 103 115 470 |  | 10 751 356 | 113 866 826 | 113 866 826 |
-| + | chroniques et qualité de vie des malades | 41 417 344 |  | 12 435 598 | 53 852 942 |  |
-| 15 | Prévention des risques liés à | 33 435 494 |  | 1 715 958 | 35 151 452 | 37 651 452 |
-| + | l’environnement, au travail et à l’alimentation | 17 044 854 | -1 | 4 616 314 | 21 661 167 |  |
-| 16 | Réponse aux alertes et gestion des | 49 595 744 |  |  | 49 595 744 | 49 595 744 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires | -4 233 824 | 0 | -29 676 768 | -33 910 592 |  |
-| 17 | Qualité, sécurité et gestion des | 23 787 164 |  | 104 013 | 23 891 177 | 23 891 177 |
-| + | produits de santé et du corps humain | 22 728 515 |  | 86 461 | 22 814 976 |  |
+| 11 | Pilotage de la politique de santé publique | 87 602 652 |  | 8 943 649 | 96 546 301 | 96 546 301 |
+| + |  | 78 820 785 |  | 10 844 954 | 89 665 739 |  |
+| 12 | Accès à la santé et éducation à la santé | 47 335 344 |  | 1 278 192 | 48 613 536 | 48 613 536 |
+| + |  | 33 367 618 |  | 2 095 357 | 35 462 975 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | 91 163 659 |  | 10 083 616 | 101 247 275 | 101 247 275 |
+| + |  | 1 120 146 |  | 10 799 474 | 11 919 620 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | 103 115 470 |  | 10 751 356 | 113 866 826 | 113 866 826 |
+| + |  | 41 417 344 |  | 12 435 598 | 53 852 942 |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | 33 435 494 |  | 1 715 958 | 35 151 452 | 37 651 452 |
+| + |  | 17 044 854 | -1 | 4 616 314 | 21 661 167 |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | 49 595 744 |  |  | 49 595 744 | 49 595 744 |
+| + |  | -4 233 824 | 0 | -29 676 768 | -33 910 592 |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | 23 787 164 |  | 104 013 | 23 891 177 | 23 891 177 |
+| + |  | 22 728 515 |  | 86 461 | 22 814 976 |  |
 | 18 | Politique territoriale de santé |  |  |  |  |  |
 | › | (nouveau) | 34 573 685 |  | 143 367 321 | 177 941 006 |  |
 | Total des AE prévues en LFI |  | 436 035 527 |  | 32 876 784 | 468 912 311 | 471 412 311 |
@@ -461,20 +461,20 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |
-| 11 | Pilotage de la politique de santé | 88 115 482 |  | 8 393 374 | 96 508 856 | 96 508 856 |
-| + | publique | 80 364 412 |  | 11 083 882 | 91 448 294 |  |
-| 12 | Accès à la santé et éducation à la | 47 505 309 |  | 1 280 468 | 48 785 777 | 48 785 777 |
-| + | santé | 33 558 581 |  | 2 095 357 | 35 653 938 |  |
-| 13 | Prévention des risques infectieux | 91 884 872 |  | 10 578 775 | 102 463 647 | 102 463 647 |
-| + | et des risques liés aux soins | 1 335 058 |  | 11 706 805 | 13 041 863 |  |
-| 14 | Prévention des maladies | 103 799 927 |  | 11 505 480 | 115 305 407 | 115 305 407 |
-| + | chroniques et qualité de vie des malades | 41 186 791 |  | 13 142 873 | 54 329 664 |  |
-| 15 | Prévention des risques liés à | 34 378 840 |  | 1 868 111 | 36 246 951 | 38 746 951 |
-| + | l’environnement, au travail et à l’alimentation | 17 137 152 | 0 | 4 864 171 | 22 001 323 |  |
-| 16 | Réponse aux alertes et gestion des | 65 585 859 |  |  | 65 585 859 | 65 585 859 |
-| + | urgences, des situations exceptionnelles et des crises sanitaires | 1 242 812 | 2 100 | -29 659 285 | -28 414 373 |  |
-| 17 | Qualité, sécurité et gestion des | 23 993 155 |  | 104 121 | 24 097 276 | 24 097 276 |
-| + | produits de santé et du corps humain | 23 284 295 |  | 89 000 | 23 373 295 |  |
+| 11 | Pilotage de la politique de santé publique | 88 115 482 |  | 8 393 374 | 96 508 856 | 96 508 856 |
+| + |  | 80 364 412 |  | 11 083 882 | 91 448 294 |  |
+| 12 | Accès à la santé et éducation à la santé | 47 505 309 |  | 1 280 468 | 48 785 777 | 48 785 777 |
+| + |  | 33 558 581 |  | 2 095 357 | 35 653 938 |  |
+| 13 | Prévention des risques infectieux et des risques liés aux soins | 91 884 872 |  | 10 578 775 | 102 463 647 | 102 463 647 |
+| + |  | 1 335 058 |  | 11 706 805 | 13 041 863 |  |
+| 14 | Prévention des maladies chroniques et qualité de vie des malades | 103 799 927 |  | 11 505 480 | 115 305 407 | 115 305 407 |
+| + |  | 41 186 791 |  | 13 142 873 | 54 329 664 |  |
+| 15 | Prévention des risques liés à l’environnement, au travail et à l’alimentation | 34 378 840 |  | 1 868 111 | 36 246 951 | 38 746 951 |
+| + |  | 17 137 152 | 0 | 4 864 171 | 22 001 323 |  |
+| 16 | Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires | 65 585 859 |  |  | 65 585 859 | 65 585 859 |
+| + |  | 1 242 812 | 2 100 | -29 659 285 | -28 414 373 |  |
+| 17 | Qualité, sécurité et gestion des produits de santé et du corps humain | 23 993 155 |  | 104 121 | 24 097 276 | 24 097 276 |
+| + |  | 23 284 295 |  | 89 000 | 23 373 295 |  |
 | 18 | Politique territoriale de santé |  |  |  |  |  |
 | › | (nouveau) | 34 573 685 |  | 143 367 321 | 177 941 006 |  |
 | Total des CP prévus en LFI |  | 455 263 444 |  | 33 730 329 | 488 993 773 | 491 493 773 |

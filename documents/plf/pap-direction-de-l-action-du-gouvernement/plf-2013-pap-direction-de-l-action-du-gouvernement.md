@@ -2128,12 +2128,12 @@ Les services soutenus dans leur fonctionnement par la direction des services adm
 |  | AE 2013 | CP 2013 |
 | --- | --- | --- |
 | fournitures de bureau | 254 000 | 254 000 |
-| + autres fournitures | 230 000 | 230 000 |
-| + travaux d'impression | 130 000 | 130 000 |
-| + copieurs | 135 000 | 135 000 |
+| autres fournitures | 230 000 | 230 000 |
+| travaux d'impression | 130 000 | 130 000 |
+| copieurs | 135 000 | 135 000 |
 | frais de correspondance | 230 000 | 230 000 |
-| + abonnement et documentation | 680 000 | 680 000 |
-| + autres prestations de service | 613 320 | 612 839 |
+| abonnement et documentation | 680 000 | 680 000 |
+| autres prestations de service | 613 320 | 612 839 |
 | TOTAL | 2 272 320 | 2 271 839 |
 <!-- /tableau -->
 
@@ -2158,11 +2158,11 @@ La DSAF assure l’entretien de seize immeubles (dont dix immeubles domaniaux). 
 |  | AE 2013 | CP 2013 |
 | --- | --- | --- |
 | agencements, installations, maintenance des bâtiments | 380 000 | 380 000 |
-| + entretien immobilier | 1 400 000 | 1 257 000 |
-| + énergie, eau | 1 100 000 | 1 100 000 |
-| + nettoyage des locaux | 800 000 | 800 000 |
+| entretien immobilier | 1 400 000 | 1 257 000 |
+| énergie, eau | 1 100 000 | 1 100 000 |
+| nettoyage des locaux | 800 000 | 800 000 |
 | gardiennage | 1 000 000 | 1 000 000 |
-| + entretien parcs et jardins | 0 | 250 000 |
+| entretien parcs et jardins | 0 | 250 000 |
 | TOTAL | 4 680 000 | 4 787 000 |
 <!-- /tableau -->
 
@@ -2212,16 +2212,16 @@ Dépenses informatiques et de télécommunications : 7 585 773 € en AE et  6 5
 |  | AE 2013 | CP 2013 |
 | --- | --- | --- |
 | abonnements en ligne et informations dématérialisées | 250 000 | 225 000 |
-| + téléphonie (abonnements et communications) | 1 320 000 | 1 220 000 |
-| + téléphonie (infrastructures et matériels téléphoniques) | 390 000 | 550 000 |
-| + consommables informatiques et maintenance des logiciels | 150 000 | 150 000 |
+| téléphonie (abonnements et communications) | 1 320 000 | 1 220 000 |
+| téléphonie (infrastructures et matériels téléphoniques) | 390 000 | 550 000 |
+| consommables informatiques et maintenance des logiciels | 150 000 | 150 000 |
 | projets informatiques | 1 205 773 | 1 298 017 |
-| + conduite du changement (SI DSAF) | 400 000 | 200 000 |
-| + coûts des réseaux informatiques | 1 190 000 | 715 000 |
-| + matériels informatiques, logiciels bureautiques et maintenance | 400 000 | 275 000 |
+| conduite du changement (SI DSAF) | 400 000 | 200 000 |
+| coûts des réseaux informatiques | 1 190 000 | 715 000 |
+| matériels informatiques, logiciels bureautiques et maintenance | 400 000 | 275 000 |
 | coûts d’hébergement externe (sites Internet et messagerie) | 390 000 | 350 000 |
-| + coûts des moyens d’impression | 100 000 | 450 000 |
-| + diverses prestations intellectuelles | 1 790 000 | 1 095 000 |
+| coûts des moyens d’impression | 100 000 | 450 000 |
+| diverses prestations intellectuelles | 1 790 000 | 1 095 000 |
 | TOTAL | 7 585 773 | 6 528 017 |
 <!-- /tableau -->
 

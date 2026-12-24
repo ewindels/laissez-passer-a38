@@ -5249,13 +5249,13 @@ Action 1 - spectacle vivant Action 1 598 046 955 598 046 955 624 295 029 624 295
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Opérateurs |  | 265 070 882 | 265 070 882 | 275 127 942 | 275 127 942 | 278 127 942 | 278 127 942 |
-| + en administration centrale |  | 27 866 210 | 27 866 210 | 28 128 932 | 28 128 932 | 29 479 774 | 29 479 774 |
+| en administration centrale |  | 27 866 210 | 27 866 210 | 28 128 932 | 28 128 932 | 29 479 774 | 29 479 774 |
 | (hors Caisses de retraite)+crédits déconcentrés (hors équipes) |  |  |  |  |  |  |  |
-| + dans les services déconcentrés |  | 305 109 863 | 305 109 863 | 321 038 155 | 321 038 155 | 322 804 849 | 322 804 849 |
+| dans les services déconcentrés |  | 305 109 863 | 305 109 863 | 321 038 155 | 321 038 155 | 322 804 849 | 322 804 849 |
 | Action 2 - arts visuels |  | 66 244 118 | 66 244 118 | 73 237 144 | 73 237 144 | 76 237 144 | 76 237 144 |
-| + en administration centrale |  | 47 232 379 | 47 232 379 | 53 765 077 | 53 765 077 | 56 765 077 | 56 765 077 |
+| en administration centrale |  | 47 232 379 | 47 232 379 | 53 765 077 | 53 765 077 | 56 765 077 | 56 765 077 |
 | (hors CNAP) | Action 2 |  |  |  |  |  |  |
-| + pour les Frac et CAC |  | 19 011 739 | 19 011 739 | 19 472 067 | 19 472 067 | 19 472 067 | 19 472 067 |
+| pour les Frac et CAC |  | 19 011 739 | 19 011 739 | 19 472 067 | 19 472 067 | 19 472 067 | 19 472 067 |
 | Total des crédits d’intervention en fonctionnement (hors action 6 ,hors équipe et CNAP) | action 1&2 | 664 291 073 | 664 291 073 | 697 532 173 | 697 532 173 | 706 649 709 | 706 649 709 |
 <!-- /tableau -->
 

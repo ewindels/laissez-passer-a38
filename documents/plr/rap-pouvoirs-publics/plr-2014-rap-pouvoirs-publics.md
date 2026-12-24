@@ -135,9 +135,9 @@ Les charges et les produits 2014 sont retracés dans le tableau ci-dessous. Comm
 | --- | --- | --- | --- | --- |
 | 1 Charges de personnel* | 67 516 363 | 67 611 943 | 67 610 000 | 66 326 122 |
 | 2 Déplacements | 14 330 095 | 14 745 867 | 16 000 000 | 14 516 153 |
-| + diplomatiques | 5 105 682 | 6 589 317 | 6 675 650 | 5 870 938 |
-| + hors diplomatiques | 2 500 834 | 1 595 608 | 2 237 635 | 2 010 038 |
-| + avions ETEC | 6 723 579 | 6 560 942 | 7 086 715 | 6 635 177 |
+| diplomatiques | 5 105 682 | 6 589 317 | 6 675 650 | 5 870 938 |
+| hors diplomatiques | 2 500 834 | 1 595 608 | 2 237 635 | 2 010 038 |
+| avions ETEC | 6 723 579 | 6 560 942 | 7 086 715 | 6 635 177 |
 | 3 Charges de fonctionnement courant | 17 659 385 | 14 712 060 | 14 325 200 | 13 750 126 |
 | 4 Équipements et travaux | 4 051 685 | 4 024 102 | 4 000 000 | 3 666 057 |
 | 5 Dotations aux amortissements et provisions | 2 063 376 | 4 331 764 | 3 600 000 | 5 438 132 |
@@ -149,9 +149,9 @@ Les charges et les produits 2014 sont retracés dans le tableau ci-dessous. Comm
 | Dont intérêts du compte de dépôt | 983 147 | 953 808 | 902 000 | 583 675 |
 | Dont recettes du restaurant | 606 353 | 592 023 | 606 000 | 580 864 |
 | 3 Produits exceptionnels | 5 756 994 | 5 000 486 | 1 800 000 | 4 885 880 |
-| + quote-part des subventions d'investissement virée au résultat | 4 030 394 | 2 831 764 | 1 750 000 | 3 580 732 |
-| + reprises sur provisions | 1 712 153 | 1 518 001 |  | 1 023 410 |
-| + autre produit exceptionnel | 14 447 | 650 721 | 50 000 | 281 738 |
+| quote-part des subventions d'investissement virée au résultat | 4 030 394 | 2 831 764 | 1 750 000 | 3 580 732 |
+| reprises sur provisions | 1 712 153 | 1 518 001 |  | 1 023 410 |
+| autre produit exceptionnel | 14 447 | 650 721 | 50 000 | 281 738 |
 | Total des recettes (hors produits calculés) | 105 299 390 | 104 632 817 | 103 785 200 | 102 297 822 |
 | TOTAL DES PRODUITS | 111 041 936 | 108 982 582 | 105 535 200 | 106 901 963 |
 

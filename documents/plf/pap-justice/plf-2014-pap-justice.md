@@ -4917,7 +4917,7 @@ Unité Volume Prix coût
 | Hébergement Jeunes Majeurs | journée | - | - | - | - |
 | Action éducative en milieu ouvert - Jeunes Majeurs | journée | - | - | - | - |
 | Mesures Judiciaires d'investigation Educatives (MJIE) | jeune | 24 495 | 2 684 | 65 744 523 | 65 744 523 |
-| + établissement public d'insertion de la défense frais de restructuration | - | - |  | 2 000 000 | 2 000 000 |
+| établissement public d'insertion de la défense frais de restructuration | - | - |  | 2 000 000 | 2 000 000 |
 | + |  |  |  | 3 248 131 | 3 248 131 |
 | Résorption de l'arriéré de paiement à l'égard des associations |  |  |  | 10 000 000 | 10 000 000 |
 | AE supplémentaires |  |  |  | 14 500 000 | - |

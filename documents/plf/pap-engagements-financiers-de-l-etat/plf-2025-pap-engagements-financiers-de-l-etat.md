@@ -793,9 +793,9 @@ Pour 2025. Le besoin de financement est principalement constitué d’un défici
 | --- | --- | --- | --- | --- |
 | Besoin de financement | 314,6 | 297,2 | 319,4 | 313,2 |
 | + |  | 155,3 | 155,1 | 174,8 |
-| Amortissement de titres d’État à moyen et long terme valeur nominale | 149,6 |  |  |  |
+| Amortissement de titres d’État à moyen et long terme valeur nominale suppléments d’indexation dus | 149,6 |  |  |  |
 | + | 144,5 | 151,1 | 151,1 | 172,7 |
-| + suppléments d’indexation dus | 5,1 |  |  |  |
+| + | 5,1 |  |  |  |
 | + |  | 4,2 | 4,0 | 2,1 |
 | Amortissement des autres dettes (dettes reprises, etc.) | 3,0 | 2,7 | 2,7 | 1,1 |
 | Déficit budgétaire | 173,0 | 146,9 | 166,6 | 142,1 |

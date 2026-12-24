@@ -413,9 +413,9 @@ Tableau n° 1 : formation du solde budgétaire 2021 (en M€)
 | Fonds de concours et att. De produits (e) | 11 968 | 5 674 | 5 674 | 5 674 | 5 674 | 7 960 |
 | Recettes nettes (f= a + b + c + d + e) (après PSR et y compris fonds de concours et attributions de produits) | 217 000 | 231 684 | 218 252 | 221 263 | 235 535 | 255 215 |
 | Dépenses brutes du budget général (g) | 540 699 | 510 478 | 519 943 | 568 894 | 566 189 | 557 119 |
-| Remboursements |  | - 126 | - 129 | - 129 | - 130 |  |
+| Remboursements et dégrèvements (h) |  | - 126 | - 129 | - 129 | - 130 |  |
 | + | - 151 021 |  |  |  |  | - 130 386 |
-| + et dégrèvements (h) |  | 122 | 334 | 339 | 749 |  |
+| + |  | 122 | 334 | 339 | 749 |  |
 | Dépenses nettes du budget général (i= g + h) (y compris fonds de concours et attributions de produits) | 389 678 | 384 356 | 390 610 | 439 556 | 435 440 | 426 732 |
 | Solde du budget général (j = f-i) | - 172 678 | - 152 672 | - 172 357 | - 218 292 | - 199 905 | - 171 518 |
 | Solde des budgets annexes (k) | 31 | - 43 | - 37 | - 37 | - 125 | - 16 |
@@ -877,12 +877,12 @@ Tableau n° 6 : estimation de l’incidence de la crise sanitaire sur le solde d
 | --- | --- | --- |
 | Dépenses du budget général (CP) | 49,7 | 44,7 |
 | dont : |  |  |
-| + mission Plan d'urgence face à la crise sanitaire | 41,8 | 34,4 |
-| + autres missions | 7,9 | 10,3* |
+| mission Plan d'urgence face à la crise sanitaire | 41,8 | 34,4 |
+| autres missions | 7,9 | 10,3* |
 | Recettes du BG | - 37,3 | nd |
 | dont : |  |  |
-| + recettes fiscales | - 32,3 | nd |
-| + recettes non fiscales | - 2,2 | nd |
+| recettes fiscales | - 32,3 | nd |
+| recettes non fiscales | - 2,2 | nd |
 | à déduire : PSR-UE et PSR-CT | 2,8 | 0,0 |
 | Solde du budget général | - 87,0 | - 44,7 |
 | Solde des budgets annexes | 0,0 | 0,0 |
@@ -912,13 +912,12 @@ Tableau n° 7 : incidence du plan de relance sur le solde budgétaire de l’Ét
 | Dépenses du budget général (CP) | 19,6 |
 | dont : mission Plan de relance | 15,1* |
 | Programme d'investissements d'avenir | 2,1 |
-| + autres missions du budget général et hors dépenses PIA | 2,4 |
+| autres missions du budget général et hors dépenses PIA | 2,4 |
 | Recettes du budget général | - 5,1 |
-| dont : |  |
-| + baisse des impôts de production | - 8,6 |
+| dont : baisse des impôts de production | - 8,6 |
 | (net de l’effet retour positif sur l’impôt sur les sociétés) |  |
 | versement de l’Union européenne | 5,1 |
-| + prélèvements sur recettes | - 0,2 |
+| prélèvements sur recettes | - 0,2 |
 | Solde du budget général | - 23,3 |
 | Solde des comptes spéciaux | - 0,3 |
 | Solde budgétaire de l’État | - 23,6 |
@@ -1241,13 +1240,13 @@ Tableau n° 10 : prévisions de dépenses du budget général (y compris fonds d
 | montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFI › montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFR 1 › montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) | LFR 2 › montants figurant dans les articles d’équilibre des lois de finances (prise en compte des seuls crédits ouverts) |
 | --- | --- | --- | --- |
 | dépenses nettes BG | 390,6 | 410,7 | 412,5 |
-| + solde du budget général | - 172,4 | - 189,4 | - 177,0 |
-| + solde des comptes spéciaux | - 0,9 | - 1,7 | - 4,1 |
-| + solde État prévisions figurant dans les exposés des motifs des projets de lois de finance | - 173,3 | - 191,2 | - 181,2 |
+| solde du budget général | - 172,4 | - 189,4 | - 177,0 |
+| solde des comptes spéciaux | - 0,9 | - 1,7 | - 4,1 |
+| solde État prévisions figurant dans les exposés des motifs des projets de lois de finance | - 173,3 | - 191,2 | - 181,2 |
 | dépenses nettes BG | 390,6 | 439,6 | 435,4 |
-| + solde du budget général | - 172,4 | - 218,3 | - 199,9 |
-| + solde des comptes spéciaux | - 0,9 | - 1,7 | - 5,1 |
-| + solde État | - 173,3 | - 220,1 | - 205,1 |
+| solde du budget général | - 172,4 | - 218,3 | - 199,9 |
+| solde des comptes spéciaux | - 0,9 | - 1,7 | - 5,1 |
+| solde État | - 173,3 | - 220,1 | - 205,1 |
 <!-- /tableau -->
 
 Source : lois de finances initiale et rectificatives 2021 – données directions du budget

@@ -755,20 +755,20 @@ Solde des comptes d’affectation spéciale (en M€)
 
 |  | Solde prévu en LFI | Solde en exécution |
 | --- | --- | --- |
-| Contrôle de la circulation et du stationnement | 0 |  |
-| + routiers |  | 617,15 |
+| Contrôle de la circulation et du stationnement routiers | 0 |  |
+| + |  | 617,15 |
 | Développement agricole et rural | 0 | 2,07 |
-| Engagements en faveur de la forêt dans le cadre | 0 |  |
-| + de la lutte contre le changement climatique |  | 0 |
+| Engagements en faveur de la forêt dans le cadre de la lutte contre le changement climatique | 0 |  |
+| + |  | 0 |
 | Gestion du patrimoine immobilier de l'Etat | 0 | 193,63 |
-| Gestion et valorisation des ressources tirées de | 0 |  |
-| + l'utilisation du spectre hertzien |  | 846,82 |
+| Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien | 0 |  |
+| + |  | 846,82 |
 | Participations financières de l'Etat | 0 | - 81,58 |
 | Pensions | - 200 | -241,23 |
-| Services nationaux de transport conventionnés de | 0 |  |
-| + voyageurs |  | 40,80 |
-| Financement national du développement et de la | 0 |  |
-| + modernisation de l'apprentissage |  | 160,23 |
+| Services nationaux de transport conventionnés de voyageurs | 0 |  |
+| + |  | 40,80 |
+| Financement national du développement et de la modernisation de l'apprentissage | 0 |  |
+| + |  | 160,23 |
 | Total | - 200 | 1 537,88 |
 <!-- /tableau -->
 
@@ -2743,10 +2743,10 @@ général au regard du budget triennal 2009-2011 (en Md€)
 | --- | --- | --- | --- |
 | Annuité du budget triennal 2009-2011 | 241,50 | 244,59 | 247,36 |
 | LFI | 241,50 | 244,14 | 247,13 |
-| + écart entre LFI et annuité | 0,00 | -0,45 | -0,24 |
+| écart entre LFI et annuité | 0,00 | -0,45 | -0,24 |
 | Exécution | 241,38 | 245,11 | 248,35 |
-| + écart entre exécution et annuité | -0,12 | 0,52 | 0,99 |
-| + écart entre exécution et annuité hors charge de la dette | 4,75 | 4,22 | 2,36 |
+| écart entre exécution et annuité | -0,12 | 0,52 | 0,99 |
+| écart entre exécution et annuité hors charge de la dette | 4,75 | 4,22 | 2,36 |
 <!-- /tableau -->
 
 Source : Cour des comptes (à partir des données de la direction du budget)
@@ -2820,10 +2820,10 @@ général au regard du budget triennal 2011-2013 (en Md€)
 | --- | --- | --- |
 | Annuité du budget triennal 2009-2011 | 249,03 | 253,23 |
 | LFI | 249,03 | 251,28 |
-| + écart entre LFI et annuité | 0,00 | -1,95 |
+| écart entre LFI et annuité | 0,00 | -1,95 |
 | Exécution | 250,26 |  |
-| + écart entre exécution et annuité | 1,23 |  |
-| + écart entre exécution et annuité hors charge de la dette | 0,36 |  |
+| écart entre exécution et annuité | 1,23 |  |
+| écart entre exécution et annuité hors charge de la dette | 0,36 |  |
 <!-- /tableau -->
 
 Source : Cour des comptes (à partir des données de la direction du budget)

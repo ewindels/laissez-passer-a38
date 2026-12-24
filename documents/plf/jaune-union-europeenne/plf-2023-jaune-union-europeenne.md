@@ -2331,7 +2331,7 @@ Le RAL de la rubrique 6 « L’Europe dans le monde » en 2021
 | Instrument européen relatif à la coopération internationale en matière de sûreté |  |
 | nucléaire | 128 |
 | (ICSN) |  |
-| + ide humanitaire (HUMA) | 1 084 |
+| ide humanitaire (HUMA) | 1 084 |
 | Politique étrangère et de sécurité commune (PESC) | 178 |
 | Pays et territoires d’outre-mer (PTOM) | 65 |
 | Autres actions | 0 |

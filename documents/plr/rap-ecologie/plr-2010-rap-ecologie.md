@@ -2146,7 +2146,7 @@ L’intégralité des ressources a été affectée et engagée. Le total des man
 | Bourgogne- Champagne- |  | toutes |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ardenne - Lorraine | Barrages réservoirs | voies régionales | 2,12 | 1,60 | 2,12 | 2,11 | 2,12 | 0,00 | 0,01 | 0,00 | 2,12 | 2,12 | 2,12 | A |
 | Bourgogne - Champagne-Ardenne - Lorraine | Tunnels |  | 1,55 | 1,20 | 1,55 | 1,03 | 1,08 | 0,00 | 0,52 | 0,59 | 1,55 | 1,55 | 1,66 | A |
-| + sous-total sécurité |  |  | 20,99 | 13,47 | 17,07 | 14,97 | 14,31 | 3,92 | 6,02 | 5,90 | 20,99 | 20,99 | 20,22 |  |
+| sous-total sécurité |  |  | 20,99 | 13,47 | 17,07 | 14,97 | 14,31 | 3,92 | 6,02 | 5,90 | 20,99 | 20,99 | 20,22 |  |
 | Ile de France | Reconstruction du barrage de Chatou | Seine Aval | 13,29 | 5,47 | 13,29 | 13,29 | 4,57 | 0,00 | 0,00 | 10,79 | 13,29 | 13,29 | 15,36 | A |
 | Picardie - Ile de France | Reconstruction des barrages de l'Oise | Oise | 13,50 | 6,26 | 13,50 | 13,50 | 5,50 | 0,00 | 0,00 | 8,26 | 13,50 | 13,50 | 13,76 | A |
 | Haute-Normandie | Construction de passes à poissons sur la Seine (Notre-dame de la garenne) | Seine Aval | 1,45 | 0,60 | 1,45 | 1,45 | 0,62 | 0,00 | 0,00 | 1,12 | 1,45 | 1,45 | 1,74 | A |
@@ -2161,9 +2161,9 @@ L’intégralité des ressources a été affectée et engagée. Le total des man
 | Alsace - Aquitaine - Auvergne - Bourgogne - | Restauration et | toutes |  |  |  |  |  |  |  |  |  |  |  |  |
 | Languedoc-Roussillon - Midi-Pyrénées | Modernisation des méthodes d'exploitation | voies régionales | 3,15 | 2,00 | 3,05 | 2,86 | 1,75 | 0,10 | 0,29 | 1,97 | 3,15 | 3,15 | 3,72 | A/R |
 |  | Instrumentation du | toutes |  |  |  |  |  |  |  |  |  |  |  |  |
-| national | réseau (gestion hydraulique) | voies rivières | 0,94 | 0,45 | 0,80 | 0,58 | 0,63 | 0,14 | 0,36 | 0,45 | 0,94 | 0,94 | 1,07 | A |
-| + national | Systèmes d'information (Matériel et investissements licences, SIG) |  | 2,22 | 1,25 | 1,33 | 1,30 | 1,22 | 0,89 | 0,92 | 0,92 | 2,22 | 2,22 | 2,15 | A/R |
-| + national | Engins d'exploitation (pontons, véhicules …) | toutes voies | 7,25 | 4,00 | 6,03 | 5,45 | 4,11 | 1,23 | 1,80 | 2,79 | 7,25 | 7,25 | 6,90 | A/R |
+| national national | réseau (gestion hydraulique) Systèmes d'information (Matériel et investissements licences, SIG) | voies rivières | 0,94 | 0,45 | 0,80 | 0,58 | 0,63 | 0,14 | 0,36 | 0,45 | 0,94 | 0,94 | 1,07 | A |
+| + |  |  | 2,22 | 1,25 | 1,33 | 1,30 | 1,22 | 0,89 | 0,92 | 0,92 | 2,22 | 2,22 | 2,15 | A/R |
+| national | Engins d'exploitation (pontons, véhicules …) | toutes voies | 7,25 | 4,00 | 6,03 | 5,45 | 4,11 | 1,23 | 1,80 | 2,79 | 7,25 | 7,25 | 6,90 | A/R |
 | Sous-total Interventions sur le réseau régional |  |  | 13,57 | 7,70 | 11,21 | 10,20 | 7,71 | 2,36 | 3,38 | 6,13 | 13,57 | 13,57 | 13,84 |  |
 | Total opérations d'aménagement fluvial |  |  | 100,00 | 50,00 | 92,32 | 77,07 | 50,00 | 7,68 | 22,93 | 50,00 | 100,00 | 100,00 | 100,00 |  |
 <!-- /tableau -->
@@ -9909,11 +9909,11 @@ SYNTHÉSE DES COÛTS UNITAIRES (Action 7)
 | --- | --- | --- | --- | --- |
 | réseau de surveillance DCE Grenelle changement climatique | 6 112 222 | nombre de stations de mesure | 1 900 | 3 217 |
 | + | 1 559 466 | nombre de bassins pilotes | 10 | 155 946 |
-| + indice biologique global milieux marins Grenelle entretien du DPF | 376 662 | nombre de stations | 4 130 | 91 |
+| indice biologique global milieux marins Grenelle entretien du DPF | 376 662 | nombre de stations | 4 130 | 91 |
 | + | 3 922 661 | linéaire du DPF en km | 7 589 | 517 |
 | Maintenance lourde du DPF animation des comités IFRECOR | 374 080 | 2/3 du linéaire du DPF en km | 5 059 | 74 |
 | + | 605 000 | nombre de comités locaux soutenus | 8 | 76 625 |
-| + soutien aux PNR soutien aux CREN | 2 557 039 | nombre de PNR | 46 | 55 588 |
+| soutien aux PNR soutien aux CREN | 2 557 039 | nombre de PNR | 46 | 55 588 |
 | + | 500 431 | nombre de CREN | 22 | 22 747 |
 | Soutien aux conservatoires botaniques | 3 962 192 | Nombre de sièges de CBN | 14 | 2 175 321 |
 | + |  | Nombre d’antennes ou de projets de CBN | 23 | 1 786 871 |
@@ -13503,10 +13503,10 @@ Autorisations d’engagement Crédits de paiement
 | --- | --- | --- | --- | --- |
 | Mise en œuvre directive inondations | 5 000 000 | 3 586 | 2 100 000 | 63 983 |
 | Connaissance, cartographie des inondations | 1 000 000 | 412 066 | 1 000 000 | 1 212 315 |
-| Activité du SCHAPI et des services de prévision des |  | 7 854 090 |  | 8 815 688 |
-| + crues (y/c hydrométrie) | 9 205 000 |  | 9 205 000 |  |
-| Etude juridique sur la responsabilité des digues de |  | 0 |  | 0 |
-| + protection | 50 000 |  | 50 000 |  |
+| Activité du SCHAPI et des services de prévision des crues (y/c hydrométrie) |  | 7 854 090 |  | 8 815 688 |
+| + | 9 205 000 |  | 9 205 000 |  |
+| Etude juridique sur la responsabilité des digues de protection |  | 0 |  | 0 |
+| + | 50 000 |  | 50 000 |  |
 | PLGN - Entretien des levées |  | 762 972 |  | 755 524 |
 | Plans Grands Fleuves - Entretien des ouvrages domaniaux |  | 475 028 |  | 1 312 219 |
 | PAPI - Pilotage et animation |  | 196 182 |  | 145 376 |
@@ -15824,10 +15824,10 @@ Les besoins de financement État de l’Agence en 2010 se sont élevés à 659 2
 | Prestations servies aux anciens mineurs de CDF | 240 018 | 600 171 144 |
 | Logement (espèces) | 69 119 | 87 398 666 |
 | Logement en nature pour retraités | 35 988 | 162 560 835 |
-| + s/ total prestations logement | 105 107 | 249 959 501 |
+| s/ total prestations logement | 105 107 | 249 959 501 |
 | Chauffage (espèces) | 111 417 | 103 606 412 |
 | Chauffage (nature) | 0 | 0 |
-| + s/ total prestations chauffage | 111 417 | 103 606 412 |
+| s/ total prestations chauffage | 111 417 | 103 606 412 |
 | Allocations de raccordement | 6 247 | 34 617 242 |
 | Service militaire service ouvrier (SMSO) | 3 229 | 833 994 |
 | Charges de retraite personnel muté à CDF Chimie | 327 | 1 055 908 |
@@ -15836,7 +15836,7 @@ Les besoins de financement État de l’Agence en 2010 se sont élevés à 659 2
 | Allocations de préraccordement | 3 405 | 33 416 186 |
 | 1ère partie indemnités pour mise à la retraite d'office ( IMRO 1) | 668 | 8 353 060 |
 | Indemnités spécifiques (IS) | 2 870 | 19 416 126 |
-| + chauffage & logement pour les personnels convertis | 77 | 237 505 |
+| chauffage & logement pour les personnels convertis | 77 | 237 505 |
 | 2ème partie indemnités pour mise à la retraite d'office ( IMRO 2) | 684 | 4 007 228 |
 | Congés charbonniers de fin de carrière (CCFC) | 1 962 | 86 056 151 |
 | Dispenses préalables d'Activité (DPA) | 237 | 10 720 226 |
@@ -15852,26 +15852,26 @@ Les besoins de financement État de l’Agence en 2010 se sont élevés à 659 2
 | Prêts anticipants les rachats |  | 14 874 |
 | Personnel CDF mis à disposition | 9 | 1 128 244 |
 | Pertes sur viagers (personnes décédées) |  | 1 673 231 |
-| + s/ total autres | 23 494 | 246 605 231 |
+| s/ total autres | 23 494 | 246 605 231 |
 | Prestations servies aux anciens mineurs des MDPA / SCPA | 18 897 | 31 996 642 |
-| + logement (nature retraités) | 655 | 3 057 129 |
-| + logement (espèces) | 7 104 | 9 598 381 |
-| + chauffage (espèces) | 8 121 | 10 108 551 |
+| logement (nature retraités) | 655 | 3 057 129 |
+| logement (espèces) | 7 104 | 9 598 381 |
+| chauffage (espèces) | 8 121 | 10 108 551 |
 | s/ total prestations logement et chauffage | 15 880 | 22 764 061 |
-| + allocations de raccordement & de préraccordement | 839 | 4 721 453 |
+| allocations de raccordement & de préraccordement | 839 | 4 721 453 |
 | SMSO | 864 | 196 221 |
-| + cotisations patronales | 839 | 2 734 364 |
+| cotisations patronales | 839 | 2 734 364 |
 | Divers (forfaits eau) | 160 | 88 033 |
 | Avic… |  | 675 339 |
 | Retraites complémantaires de la CRES | 315 | 817 171 |
-| + s/ total autres | 3 017 | 9 232 581 |
+| s/ total autres | 3 017 | 9 232 581 |
 | Prestations servies aux anciens mineurs des MINES FERMÉES | 39 089 | 19 645 299 |
-| + logement (nature retraités) | 505 | 368 216 |
-| + logement (espèces) | 16 781 | 15 310 484 |
-| + chauffage (espèces) | 21 794 | 3 913 834 |
+| logement (nature retraités) | 505 | 368 216 |
+| logement (espèces) | 16 781 | 15 310 484 |
+| chauffage (espèces) | 21 794 | 3 913 834 |
 | s/ total prestations logement et chauffage | 39 080 | 19 592 534 |
-| + loyers des anciens mineurs de Moyeuvre-Grande | 9 | 52 765 |
-| + s/ total autres | 9 | 52 765 |
+| loyers des anciens mineurs de Moyeuvre-Grande | 9 | 52 765 |
+| s/ total autres | 9 | 52 765 |
 | Prestations servies aux anciens mineurs d'AUTRES MINES | 3 207 | 3 391 154 |
 | › Charges de retraite anticipée des mines de fer | 1 209 | 866 581 |
 | › Plan social de Noailhac Saint-Salvy et de Salsigne | 84 | 590 961 |
@@ -16982,12 +16982,12 @@ Au titre de l’objectif n°3 « appliquer une politique des ressources humaines
 | 23 | Personnels oeuvrant pour les politiques des programmes | 48 495 586 |  |  |  |  | 48 495 586 | 48 495 586 |
 | + |  | 61 912 344 |  |  |  |  | 61 912 344 |  |
 |  | "énergieetaprès-mines" (libellé modifié) |  |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 35 017 568 |  |  |  |  | 35 017 568 | 35 017 568 |
-| + | domaine des transports aériens | 24 642 766 |  |  |  |  | 24 642 766 |  |
-| 25 | Commission nationale du débat | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
-| + | public | 1 270 357 | 828 291 |  |  |  | 2 098 648 |  |
-| 26 | Autorité de contrôle des | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
-| + | nuisances sonores aéroportuaires | 685 514 | 367 278 |  |  |  | 1 052 792 |  |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 35 017 568 |  |  |  |  | 35 017 568 | 35 017 568 |
+| + |  | 24 642 766 |  |  |  |  | 24 642 766 |  |
+| 25 | Commission nationale du débat public | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
+| + |  | 1 270 357 | 828 291 |  |  |  | 2 098 648 |  |
+| 26 | Autorité de contrôle des nuisances sonores aéroportuaires | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
+| + |  | 685 514 | 367 278 |  |  |  | 1 052 792 |  |
 |  | (ACNUSA) |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 3 283 458 296 | 569 948 777 | 3 801 909 | 19 497 453 |  | 3 876 706 435 | 3 892 983 435 |
 | Ouvertures par voie de FDC et ADP |  | \+48 809 108 | \+9 231 721 |  |  |  | \+58 040 829 |  |
@@ -17058,12 +17058,12 @@ Consommations sur le titre 1 : -125901
 | 23 | Personnels oeuvrant pour les politiques des programmes | 48 495 586 |  |  |  |  | 48 495 586 | 48 495 586 |
 | + |  | 61 912 344 |  |  |  |  | 61 912 344 |  |
 |  | "énergieetaprès-mines" (libellé modifié) |  |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 35 017 568 |  |  |  |  | 35 017 568 | 35 017 568 |
-| + | domaine des transports aériens | 24 642 766 |  |  |  |  | 24 642 766 |  |
-| 25 | Commission nationale du débat | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
-| + | public | 1 270 357 | 837 309 |  |  |  | 2 107 666 |  |
-| 26 | Autorité de contrôle des | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
-| + | nuisances sonores aéroportuaires | 685 514 | 321 648 |  |  |  | 1 007 162 |  |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 35 017 568 |  |  |  |  | 35 017 568 | 35 017 568 |
+| + |  | 24 642 766 |  |  |  |  | 24 642 766 |  |
+| 25 | Commission nationale du débat public | 1 151 076 | 796 251 |  |  |  | 1 947 327 | 1 947 327 |
+| + |  | 1 270 357 | 837 309 |  |  |  | 2 107 666 |  |
+| 26 | Autorité de contrôle des nuisances sonores aéroportuaires | 939 575 | 397 260 |  |  |  | 1 336 835 | 1 336 835 |
+| + |  | 685 514 | 321 648 |  |  |  | 1 007 162 |  |
 |  | (ACNUSA) |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 3 283 458 296 | 563 867 343 | 6 827 792 | 18 720 032 |  | 3 872 873 463 | 3 889 150 463 |
 | Ouvertures par voie de FDC et ADP |  | \+48 809 108 | \+9 231 721 |  |  |  | \+58 040 829 |  |
@@ -17135,15 +17135,15 @@ Consommations sur le titre 1 : 24
 | + |  | 113 288 161 |  |  |  |  | 113 288 161 |
 | Prévision LFI 2009 |  |  |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |  |  |
-| 23 | Personnels oeuvrant pour les | 42 157 568 |  |  |  | 42 157 568 | 42 157 568 |
-| + | politiques des programmes | 52 029 257 |  |  |  |  | 52 029 257 |
+| 23 | Personnels oeuvrant pour les politiques des programmes | 42 157 568 |  |  |  | 42 157 568 | 42 157 568 |
+| + |  | 52 029 257 |  |  |  |  | 52 029 257 |
 |  | "énergie et après-mines" (libellé modifié) |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 34 262 472 |  |  |  | 34 262 472 | 34 262 472 |
-| + | domaine des transports aériens | 29 509 100 |  |  |  |  | 29 509 100 |
-| 25 | Commission nationale du débat | 516 608 | 791 251 |  |  | 1 307 859 | 1 307 859 |
-| + | public | 958 163 | 477 860 |  | 5 000 |  | 1 441 023 |
-| 26 | Autorité de contrôle des nuisances | 755 581 | 380 184 |  |  | 1 135 765 | 1 135 765 |
-| + | sonores aéroportuaires (ACNUSA) | -10 880 | 330 302 |  |  |  | 319 422 |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 34 262 472 |  |  |  | 34 262 472 | 34 262 472 |
+| + |  | 29 509 100 |  |  |  |  | 29 509 100 |
+| 25 | Commission nationale du débat public | 516 608 | 791 251 |  |  | 1 307 859 | 1 307 859 |
+| + |  | 958 163 | 477 860 |  | 5 000 |  | 1 441 023 |
+| 26 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | 755 581 | 380 184 |  |  | 1 135 765 | 1 135 765 |
+| + |  | -10 880 | 330 302 |  |  |  | 319 422 |
 | Total des AE prévues en LFI |  | 3 329 457 111 | 526 632 492 | 11 973 641 | 8 080 285 | 3 876 143 529 | 3 897 504 529 |
 | Total des AE consommées |  | 3 302 708 811 | 509 195 829 | 32 378 929 | 18 688 000 |  | 3 862 971 569 |
 <!-- /tableau -->
@@ -17207,15 +17207,15 @@ Consommations sur le titre 1 : 24
 | + |  | 113 288 161 |  |  |  |  | 113 288 161 |
 | Prévision LFI 2009 |  |  |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |  |  |
-| 23 | Personnels oeuvrant pour les | 42 157 568 |  |  |  | 42 157 568 | 42 157 568 |
-| + | politiques des programmes | 52 029 257 |  |  |  |  | 52 029 257 |
+| 23 | Personnels oeuvrant pour les politiques des programmes | 42 157 568 |  |  |  | 42 157 568 | 42 157 568 |
+| + |  | 52 029 257 |  |  |  |  | 52 029 257 |
 |  | "énergie et après-mines" (libellé modifié) |  |  |  |  |  |  |
-| 24 | Personnels oeuvrant dans le | 34 262 472 |  |  |  | 34 262 472 | 34 262 472 |
-| + | domaine des transports aériens | 29 509 100 |  |  |  |  | 29 509 100 |
-| 25 | Commission nationale du débat | 516 608 | 791 251 |  |  | 1 307 859 | 1 307 859 |
-| + | public | 958 163 | 452 003 |  | 5 000 |  | 1 415 166 |
-| 26 | Autorité de contrôle des nuisances | 755 581 | 380 184 |  |  | 1 135 765 | 1 135 765 |
-| + | sonores aéroportuaires (ACNUSA) | -10 880 | 326 164 |  |  |  | 315 284 |
+| 24 | Personnels oeuvrant dans le domaine des transports aériens | 34 262 472 |  |  |  | 34 262 472 | 34 262 472 |
+| + |  | 29 509 100 |  |  |  |  | 29 509 100 |
+| 25 | Commission nationale du débat public | 516 608 | 791 251 |  |  | 1 307 859 | 1 307 859 |
+| + |  | 958 163 | 452 003 |  | 5 000 |  | 1 415 166 |
+| 26 | Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) | 755 581 | 380 184 |  |  | 1 135 765 | 1 135 765 |
+| + |  | -10 880 | 326 164 |  |  |  | 315 284 |
 | Total des CP prévus en LFI |  | 3 329 457 111 | 514 968 563 | 18 487 415 | 7 230 440 | 3 870 143 529 | 3 891 504 529 |
 | Total des CP consommés |  | 3 302 708 811 | 510 415 205 | 49 976 411 | 19 356 151 |  | 3 882 456 578 |
 <!-- /tableau -->

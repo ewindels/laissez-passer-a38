@@ -4178,8 +4178,8 @@ DÉPENSES PAR DESTINATION
 | + | 0 | 31 260 | 190 134 | 0 | 0 | 101 024 | 5 915 | 132 283 | 196 050 |
 | maintenance industrielle |  |  |  |  |  |  |  |  |  |
 | Noisy-Champs / Le Bourget RER / Saint-Denis Pleyel / Mairie de Saint-Ouen (Ligne 14 Nord, 16 et 17) | 0 0 | 71 591 67 078 59 107 43 273 |  | 0 0 0 0 |  | 406 875 1 085 850 283 029 851 722 |  | 478 466 1 152 928 342 136 894 995 |  |
-| Olympiades / Orly | 0 | 249 | 65 207 | 0 | 0 | 30 952 | 215 024 | 31 201 | 280 231 |
-| + (Ligne 14 Sud) | 0 | 1 623 | 54 564 | 0 | 0 | 57 960 | 264 756 | 59 583 | 319 320 |
+| Olympiades / Orly (Ligne 14 Sud) | 0 | 249 | 65 207 | 0 | 0 | 30 952 | 215 024 | 31 201 | 280 231 |
+| + | 0 | 1 623 | 54 564 | 0 | 0 | 57 960 | 264 756 | 59 583 | 319 320 |
 | Orly / Versailles (Ligne | 0 | 18 027 | 13 630 | 0 | 0 | 485 463 | 612 936 | 503 490 | 626 566 |
 | 18) | 0 | 18 552 | 11 914 | 0 | 0 | 457 192 | 563 378 | 475 744 | 575 292 |
 | Pont de Sèves / Noisy- | 0 | 140 253 | 120 434 | 0 | 0 | 7 489 097 | 1 636 982 | 7 629 350 | 1 757 416 |
@@ -8354,8 +8354,8 @@ DÉPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Charges de régularisation : | 0 | 25 131 | 25 131 | 0 | 0 | 0 | 0 | 25 131 | 25 131 |
-| + remboursement de redevances | 0 | 17 904 | 18 024 | 0 | 0 | 0 | 0 | 17 904 | 18 024 |
+| Charges de régularisation : remboursement de redevances | 0 | 25 131 | 25 131 | 0 | 0 | 0 | 0 | 25 131 | 25 131 |
+| + | 0 | 17 904 | 18 024 | 0 | 0 | 0 | 0 | 17 904 | 18 024 |
 | Contributions à l'OFB et à l'EPMP | 0 | 0 | 0 | 383 712 | 383 712 | 0 | 0 | 383 712 | 383 712 |
 | + | 0 | 0 | 0 | 383 702 | 383 702 | 0 | 0 | 383 702 | 383 702 |
 | Domaine 0 : Fonctions support | 130 007 | 33 577 | 34 456 | 0 | 0 | 25 639 | 23 737 | 189 224 | 188 200 |
@@ -11562,9 +11562,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | IGN - Institut national de l'information géographique et forestière | 0 | 1 437 | 48 | 2 | 12 | 0 |
 | + | 1 | 1 447 | 63 | 6 | 17 | 0 |
 | + | 0 | 1 415 | 48 | 0 | 13 | 5 |
-| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la | 1 | 2 456 | 79 | 0 | 24 | 0 |
+| CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement | 1 | 2 456 | 79 | 0 | 24 | 0 |
 | + | 0 | 2 495 | 120 | 0 | 22 | 0 |
-| + mobilité et l'aménagement | 1 | 2 435 | 99 | 0 | 30 | 0 |
+| + | 1 | 2 435 | 99 | 0 | 30 | 0 |
 | Total | 1 | 6 454 | 178 | 2 | 42 | 0 |
 | + | 1 | 6 556 | 283 | 6 | 59 | 0 |
 | + | 1 | 6 374 | 196 | 0 | 52 | 5 |
@@ -15088,8 +15088,8 @@ DÉPENSES PAR DESTINATION
 | + | 0 | 0 | 0 | 0 | 3 026 | 0 | 0 | 0 | 3 026 |
 | Projets financés par des partenaires | 2 500 | 21 332 | 19 930 | 42 926 | 24 645 | 5 343 | 4 229 | 72 101 | 51 304 |
 | + | 1 998 | 20 695 | 14 828 | 5 465 | 4 360 | 3 521 | 3 655 | 31 679 | 24 841 |
-| Relance : éco. | 0 | 981 | 2 314 | 11 517 | 109 495 | 0 | 0 | 12 498 | 111 809 |
-| + circulaire et déchets | 0 | 966 | 1 219 | 12 368 | 71 164 | 0 | 0 | 13 334 | 72 383 |
+| Relance : éco. circulaire et déchets | 0 | 981 | 2 314 | 11 517 | 109 495 | 0 | 0 | 12 498 | 111 809 |
+| + | 0 | 966 | 1 219 | 12 368 | 71 164 | 0 | 0 | 13 334 | 72 383 |
 | Relance : Mobilité | 0 | 831 | 335 | 63 375 | 12 675 | 0 | 0 | 64 206 | 13 010 |
 | + | 0 | 0 | 0 | 60 326 | 0 | 0 | 0 | 60 326 | 0 |
 | Relance : Rénovation énergétique et | 0 | 288 | 665 | 12 791 | 36 912 | 0 | 0 | 13 079 | 37 577 |
@@ -17189,7 +17189,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | 0 | 114 | 2 | 0 | 0 | 0 |
 | CITEPA - Centre interprofessionnel technique d'études de la pollution | 0 | 16 | 22 | 0 | 0 | 0 |
 | + | 0 | 16 | 23 | 0 | 0 | 0 |
-| + atmosphérique | 0 | 16 | 21 | 0 | 0 | 0 |
+| atmosphérique | 0 | 16 | 21 | 0 | 0 | 0 |
 | Total | 0 | 387 | 504 | 18 | 0 | 0 |
 | + | 0 | 399 | 544 | 22 | 0 | 0 |
 | + | 0 | 374 | 510 | 16 | 0 | 0 |

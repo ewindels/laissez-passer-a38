@@ -4843,10 +4843,10 @@ L’enjeu est de revitaliser les zones urbaines sensibles en y restaurant une vi
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 38,0 | 41,0 |  |  |  | - |
 | dont commerces de détail (a’) | nombre étab./1000h | 5,7 | 6,2 |  |  |  | - |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 62,3 | 69,0 |  |  |  | - |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 62,3 | 69,0 |  |  |  | - |
 | dont commerces de détail (b’) | nombre étab./1000h | 8,7 | 9,5 |  |  |  | - |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -24,3 | -28,0 | -20 | -25 | -22 | -18 |
-| + écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,0 | -3,3 |  | -2,5 | -1,8 | -1 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -24,3 | -28,0 | -20 | -25 | -22 | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,0 | -3,3 |  | -2,5 | -1,8 | -1 |
 <!-- /tableau -->
 
 Précisions méthodologiques

@@ -1990,10 +1990,10 @@ Autorisations d’engagement et crédits de paiement (en €)
 
 | Nivea Description u | AE › LFI › (1) | AE › Prévision FDC/AD P du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/AD P du PAP › (2) | CP › Consommatio n › (3) | CP › Ecart Consommatio n / Prévisions › (4) = (3) - (1) - (2) | Volum e | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| PMI, pensions |  |  |  |  |  |  |  |  |  | pensionnés Nb | 4 |
-| + d'ayant- | 850 859 |  |  |  | 850 859 |  |  |  | 178 | (effectif moyen) | 762 |
+| PMI, pensions d'ayant- |  |  |  |  |  |  |  |  |  | pensionnés Nb | 4 |
+| + | 850 859 |  |  |  | 850 859 |  |  |  | 178 | (effectif moyen) | 762 |
 | ACT |  |  | 856 650 569 | 5 790 701 |  |  | 856 650 569 | 5 790 701 |  |  |  |
-| + cause, allocations diverses | 868 |  |  |  | 868 |  |  |  | 862 |  |  |
+| cause, allocations diverses | 868 |  |  |  | 868 |  |  |  | 862 |  |  |
 | Total | 850 859 868 |  | 856 650 569 | 5 790 701 | 850 859 868 |  | 856 650 569 | 5 790 701 |  |  |  |
 <!-- /tableau -->
 
@@ -2183,9 +2183,9 @@ Autorisations d’engagement et crédits de paiement (en €)
 | › Présumés | 9 200 000 |  | 10 701 442 | 1 501 442 | 200 |  | 10 705 649 | 1 505 649 | NC |  |
 | › Imputables Au |  |  |  |  | 000 |  |  |  |  |  |
 | › Service - APIAS |  |  |  |  |  |  |  |  |  |  |
-| › Appareillage et accessoires des |  |  |  |  | 4 |  |  |  |  |  |
+| › Appareillage et accessoires des mutilés |  |  |  |  | 4 |  |  |  |  |  |
 | + | 4 500 000 | 150 000 | 5 115 473 | 465 473 | 500 | 150 000 | 5 115 473 | 465 473 | NC |  |
-| + mutilés |  |  |  |  | 000 |  |  |  |  |  |
+| + |  |  |  |  | 000 |  |  |  |  |  |
 | › Dépenses de gestion de la |  |  |  |  | 5 |  |  |  |  |  |
 | + | 5 100 000 |  | 4 364 937 | -735 063 | 100 |  | 4 364 937 | -735 063 | 1 | CNMSS |
 | › CNMSS |  |  |  |  | 000 |  |  |  |  |  |

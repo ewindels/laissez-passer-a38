@@ -5283,12 +5283,12 @@ Les différents types de comptes charges et provisions pris en compte pour le ca
 | Intitulé du compte, de la charge ou de la provision | Exécution coûts directs | Exécution Coût complets |
 | --- | --- | --- |
 | charges de fonctionnement sur les comptes 60, 61 et 62 | 37 026 827 | 0 |
-| + charges de subventions et transfert sur le compte 63 | 4 596 362 | 0 |
-| + charges de personnel sur le compte 64 | 370 398 580 | 0 |
-| + charges d’intervention sur le compte 65 | 17 290 000 | 0 |
+| charges de subventions et transfert sur le compte 63 | 4 596 362 | 0 |
+| charges de personnel sur le compte 64 | 370 398 580 | 0 |
+| charges d’intervention sur le compte 65 | 17 290 000 | 0 |
 | dotations aux amortissements et aux provisions (pour risques ou charges) et aux dépréciations sur le compte 68 | 3 865 979 | 0 |
-| + charges à payer de 2007 déduites de celles de 2006 | 2 139 637 | 0 |
-| + provisions pour charges, nettes des reprises | 14 322 481 | 0 |
+| charges à payer de 2007 déduites de celles de 2006 | 2 139 637 | 0 |
+| provisions pour charges, nettes des reprises | 14 322 481 | 0 |
 | Total | 449 639 866 | 0 |
 <!-- /tableau -->
 

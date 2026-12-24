@@ -5445,11 +5445,11 @@ Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux ple
 | Année de naissance | Année de naissance | Nombre de trimestres nécessaires | Nombre de trimestres nécessaires › pour la retraite à taux plein attribuée à › compter du 24/01/2014 |
 | --- | --- | --- | --- |
 | 1958 - 1959 - 1960 |  |  | 167 |
-| + | 1961 (du 01/01 au 31/08) |  | 168 |
+|  | 1961 (du 01/01 au 31/08) |  | 168 |
 | 1961 (du 01/09 au 31/12) |  |  | 169 |
-| + | 1962 |  | 169 |
+|  | 1962 |  | 169 |
 | 1963 |  |  | 170 |
-| + | 1964 |  | 171 |
+|  | 1964 |  | 171 |
 | A partir de 1965 |  |  | 172 |
 <!-- /tableau -->
 
@@ -5517,11 +5517,11 @@ Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux ple
 | Année de naissance | Année de naissance | Nombre de trimestres nécessaires › pour la retraite à taux plein attribuée à › compter du 24/01/2014 |
 | --- | --- | --- |
 | 1958 - 1959 - 1960 |  | 167 |
-| + | 1961 (du 01/01 au 31/08) | 168 |
+|  | 1961 (du 01/01 au 31/08) | 168 |
 | 1961 (du 01/09 au 31/12) |  | 169 |
-| + | 1962 | 169 |
+|  | 1962 | 169 |
 | 1963 |  | 170 |
-| + | 1964 | 171 |
+|  | 1964 | 171 |
 | A partir de 1965 |  | 172 |
 <!-- /tableau -->
 

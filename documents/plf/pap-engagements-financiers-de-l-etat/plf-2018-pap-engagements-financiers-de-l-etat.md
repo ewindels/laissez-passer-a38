@@ -723,11 +723,11 @@ Pour 2018. Le besoin de financement est principalement constitué d’un défici
 | --- | --- | --- | --- | --- | --- |
 | Besoin de financement | 189,1 | 194,1 | 185,4 | 191,7 | 203,3 |
 | › Amortissement de titres d’État à moyen et long terme | 116,4 | 124,9 | 115,2 | 115,2 | 120,1 |
-| + valeur nominale | 114,1 | 124,5 | 112,8 | 112,8 | 119,4 |
-| + suppléments d’indexation dus | 2,3 | 0,4 | 2,4 | 2,4 | 0,7 |
+| › valeur nominale | 114,1 | 124,5 | 112,8 | 112,8 | 119,4 |
+| › suppléments d’indexation dus | 2,3 | 0,4 | 2,4 | 2,4 | 0,7 |
 | › Amortissement des autres dettes (dettes reprises, etc.) | 0,1 | – | – | – | – |
 | › Déficit à financer | 70,5 | 69,1 | 69,3 | 76,5 | 82,9 |
-| + déficit budgétaire | 70,5 | 69,1 | 69,3 | 76,5 | 82,9 |
+| › déficit budgétaire | 70,5 | 69,1 | 69,3 | 76,5 | 82,9 |
 | › dotations budgétaires au titre des investissements d’avenir | – | – | – | – | – |
 | › Autres besoins de trésorerie * | \+2,0 | \+0,1 | \+0,9 | \+0,0 | \+0,3 |
 | Ressources de financement | 189,1 | 194,1 | 185,4 | 191,7 | 203,3 |

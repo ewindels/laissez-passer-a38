@@ -2245,9 +2245,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | EPV - Etablissement public du musée et du domaine national de Versailles | 0 | 939 | 62 | 31 | 0 | 0 |
 | + | 0 | 951 | 71 | 0 | 33 | 0 |
 | + | 0 | 948 | 78 | 0 | 35 | 0 |
-| EPRNDP - Etablissement public chargé de la conservation et de la restauration de la | 1 | 33 | 2 | 0 | 0 | 0 |
+| EPRNDP - Etablissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris | 1 | 33 | 2 | 0 | 0 | 0 |
 | + | 1 | 39 | 0 | 0 | 0 | 0 |
-| + cathédrale Notre-Dame de Paris | 1 | 34 | 3 | 0 | 0 | 0 |
+| + | 1 | 34 | 3 | 0 | 0 | 0 |
 | EPMSM - Etablissement public du Mont- | 0 | 11 | 9 | 0 | 1 | 0 |
 | › Saint-Michel | 0 | 4 | 2 | 0 | 0 | 7 |
 | + | 0 | 14 | 2 | 0 | 0 | 11 |
@@ -9565,8 +9565,8 @@ DÉPENSES PAR DESTINATION
 | numériques |  |  |  |  |  |  |  |  |  |
 | Éducation artistique et culturelle - Médiation | 9 043 | 5 281 | 5 291 | 0 | 0 | 26 | 26 | 14 350 | 14 360 |
 | + | 8 721 | 5 030 | 5 021 | 0 | 0 | 34 | 38 | 13 785 | 13 780 |
-| Fonctions support | 12 725 | 22 793 | 26 678 | 0 | 0 | 14 467 | 26 542 | 49 985 | 65 945 |
-| + (TOM) | 12 791 | 21 259 | 25 456 | 0 | 0 | 6 115 | 17 417 | 40 165 | 55 664 |
+| Fonctions support (TOM) | 12 725 | 22 793 | 26 678 | 0 | 0 | 14 467 | 26 542 | 49 985 | 65 945 |
+| + | 12 791 | 21 259 | 25 456 | 0 | 0 | 6 115 | 17 417 | 40 165 | 55 664 |
 | Musées et expositions temporaires | 5 118 | 2 221 | 2 160 | 0 | 0 | 415 | 340 | 7 754 | 7 618 |
 | + | 4 989 | 2 476 | 2 594 | 0 | 0 | 441 | 256 | 7 906 | 7 839 |
 | Valorisation culturelle et commerciale | 947 | 704 | 704 | 0 | 0 | 0 | 0 | 1 651 | 1 651 |
@@ -10098,7 +10098,7 @@ DÉPENSES PAR DESTINATION
 | Éducation artistique et culturelle - Médiation | 102 | 40 | 40 | 0 | 0 | 0 | 0 | 142 | 142 |
 | + | 108 | 61 | 59 | 0 | 0 | 0 | 0 | 169 | 167 |
 | Fonctions supports | 27 049 | 5 154 | 5 154 | 0 | 0 | 5 203 | 5 766 | 37 406 | 37 969 |
-| + (Théâtre en ordre de marche) | 27 246 | 5 223 | 4 749 | 0 | 0 | 8 226 | 4 866 | 40 695 | 36 862 |
+| (Théâtre en ordre de marche) | 27 246 | 5 223 | 4 749 | 0 | 0 | 8 226 | 4 866 | 40 695 | 36 862 |
 | Valorisation culturelle et commerciale | 570 | 465 | 465 | 0 | 0 | 0 | 0 | 1 035 | 1 035 |
 | + | 481 | 482 | 384 | 0 | 0 | 0 | 0 | 963 | 865 |
 | Total | 31 036 | 9 188 | 9 188 | 0 | 0 | 5 203 | 5 766 | 45 427 | 45 990 |
@@ -11240,7 +11240,7 @@ DÉPENSES PAR DESTINATION
 | Éducation artistique et culturelle - Médiation | 1 972 | 1 337 | 1 407 | 0 | 0 | 0 | 0 | 3 309 | 3 379 |
 | + | 1 858 | 1 524 | 1 446 | 0 | 0 | 0 | 0 | 3 382 | 3 304 |
 | Fonctions supports | 119 594 | 27 377 | 28 262 | 0 | 0 | 31 120 | 20 293 | 178 091 | 168 149 |
-| + (Théâtre en ordre de marche) | 116 451 | 24 187 | 29 003 | 0 | 0 | 8 945 | 12 418 | 149 583 | 157 872 |
+| (Théâtre en ordre de marche) | 116 451 | 24 187 | 29 003 | 0 | 0 | 8 945 | 12 418 | 149 583 | 157 872 |
 | Monuments historiques | 0 | 0 | 0 | 0 | 0 | 3 300 | 6 370 | 3 300 | 6 370 |
 | + | 0 | 0 | 0 | 0 | 0 | 4 491 | 6 521 | 4 491 | 6 521 |
 | Valorisation culturelle et commerciale | 3 | 7 478 | 7 659 | 0 | 0 | 0 | 0 | 7 481 | 7 662 |
@@ -11491,7 +11491,7 @@ DÉPENSES PAR DESTINATION
 | Éducation artistique et culturelle – Médiation | 188 | 267 | 267 | 0 | 0 | 0 | 0 | 455 | 455 |
 | + | 51 | 281 | 283 | 0 | 0 | 0 | 0 | 332 | 334 |
 | Fonctions supports | 9 025 | 3 640 | 3 317 | 0 | 0 | 5 214 | 16 399 | 17 879 | 28 741 |
-| + (Théâtre en ordre de marche) | 9 625 | 2 973 | 3 176 | 0 | 0 | 1 503 | 7 932 | 14 101 | 20 733 |
+| (Théâtre en ordre de marche) | 9 625 | 2 973 | 3 176 | 0 | 0 | 1 503 | 7 932 | 14 101 | 20 733 |
 | Valorisation culturelle et commerciale | 0 | 677 | 677 | 0 | 0 | 0 | 0 | 677 | 677 |
 | + | 19 | 527 | 568 | 0 | 0 | 0 | 0 | 547 | 587 |
 | Total | 10 053 | 7 673 | 7 349 | 0 | 0 | 5 214 | 16 399 | 22 939 | 33 801 |
@@ -18939,11 +18939,11 @@ DÉPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | autres charges | 0 | 22 | 22 | 0 | 0 | 0 | 0 | 22 | 22 |
 | + | 0 | 64 | 29 | 0 | 0 | 0 | 0 | 64 | 29 |
-| + bâtiments et domaines | 0 | 538 | 1 860 | 0 | 0 | 2 650 | 1 950 | 3 188 | 3 810 |
+| bâtiments et domaines | 0 | 538 | 1 860 | 0 | 0 | 2 650 | 1 950 | 3 188 | 3 810 |
 | + | 0 | 388 | 1 733 | 0 | 0 | 830 | 551 | 1 218 | 2 284 |
 | fonctionnement | 217 | 1 060 | 1 140 | 0 | 0 | 26 | 26 | 1 302 | 1 383 |
 | + | 234 | 1 014 | 1 086 | 0 | 0 | 117 | 114 | 1 365 | 1 434 |
-| + masse salariale | 10 241 | 0 | 0 | 0 | 0 | 0 | 0 | 10 241 | 10 241 |
+| masse salariale | 10 241 | 0 | 0 | 0 | 0 | 0 | 0 | 10 241 | 10 241 |
 | + | 9 659 | 0 | 0 | 0 | 0 | 0 | 0 | 9 659 | 9 659 |
 | Total | 10 458 | 1 619 | 3 022 | 0 | 0 | 2 676 | 1 976 | 14 752 | 15 455 |
 | + | 9 893 | 1 466 | 2 848 | 0 | 0 | 946 | 665 | 12 305 | 13 407 |

@@ -1921,7 +1921,7 @@ Tableau 4 ● Montant des principales mesures d’exonérations ciblées entre 2
 | Emplois d'avenir | 119 | 336 | \++ | 421 | 25,3 | 347 | -17,5 |
 | Contrat de sécurisation professionnelle | 89 | 86 | -3,9 | 87 | 0,9 | 88 | 1,5 |
 | Aide aux chômeurs créateurs repreneurs d'entreprise (dt cumul Auto-entr-ACCRE) | 252 | 257 | 1,9 | 235 | -8,6 | 160 | -31,8 |
-| + travailleurs indépendants (réduction de cotisations maladie) | 84 | 82 | -2,0 | 0 | -- | 0 |  |
+| travailleurs indépendants (réduction de cotisations maladie) | 84 | 82 | -2,0 | 0 | -- | 0 |  |
 | MESURES CIBLEES SUR CERTAINS SECTEURS ECONOMIQUES | 3 174 | 3 309 | 4,2 | 3 363 | 1,6 | 3 411 | 1,4 |
 | Dont mesures compensées | 1 272 | 1 353 | 6,3 | 1 250 | -7,6 | 1 262 | 0,9 |
 | Déductions sur les heures supplémentaires (entreprises de moins 20 salariés) Déduction forfaitaire service à la personne (0,75 € par heure) Déduction forfaitaire service à la personne (1,50 € par heure) Contrat vendanges Exonération travailleurs occasionnels demandeurs d'emploi Jeunes entreprises innovantes Jeunes entreprises universitaires Exonération en faveur des marins salariés Exonération de cotisations AF pour les entreprises maritimes Porteurs de presse Correspondants locaux de presse | 561 133 0 8 384 112 3 44 9 18 0,1 | 489 -12,8 169 26,6 0 27 ++ 450 17,1 147 31,0 1 --43 -1,3 9 -1,0 18 -2,3 0,1 ++ |  | 497 1,6 151 5,6 27 0 --354 -21,3 154 4,3 2 ++ 43 0,2 6 -34,8 16 -9,1 0,1 -16,7 |  | 500 0,7 151 0,4 27 0 365 3,0 147 -4,3 3 ++ 44 1,0 6 0,3 18 10,3 0,1 -14,3 |  |
@@ -3553,14 +3553,14 @@ Tableau 1 ● Évolution des prestations de soins de ville
 | Honoraires libéraux | 32 191 | 3,3% | 2,9% | 58,7% |
 | dont |  |  |  |  |
 | Honoraires privés | 17 538 | 2,9% | 2,1% | 23,0% |
-| + généralistes | 5 698 | 2,8% | 1,0% | 3,6% |
-| + spécialistes | 9 009 | 3,3% | 2,8% | 15,4% |
-| + sages-femmes | 194 | 11,9% | 10,8% | 1,3% |
+| généralistes | 5 698 | 2,8% | 1,0% | 3,6% |
+| spécialistes | 9 009 | 3,3% | 2,8% | 15,4% |
+| sages-femmes | 194 | 11,9% | 10,8% | 1,3% |
 | dentistes | 2 637 | 1,1% | 2,5% | 4,1% |
 | Honoraires paramédicaux | 8 481 | 5,2% | 4,9% | 25,6% |
-| + infirmiers | 4 854 | 5,9% | 6,1% | 18,3% |
-| + kinésithérapeutes | 3 007 | 4,3% | 2,6% | 4,9% |
-| + orthophonistes | 559 | 4,6% | 5,2% | 1,8% |
+| infirmiers | 4 854 | 5,9% | 6,1% | 18,3% |
+| kinésithérapeutes | 3 007 | 4,3% | 2,6% | 4,9% |
+| orthophonistes | 559 | 4,6% | 5,2% | 1,8% |
 | orthoptistes | 62 | 5,3% | 4,7% | 0,2% |
 | Laboratoires | 2 831 | -0,3% | -0,2% | -0,3% |
 | Transports de malades | 3 341 | 3,6% | 3,1% | 6,4% |
@@ -6850,14 +6850,14 @@ Tableau 1 ●  Cas-type : Impacts du CICE et des mesures du pacte de responsabil
 | Avant mesures Cotisations Coût du patronales travail | Avant mesures Cotisations Coût du patronales travail | Avant mesures Cotisations Coût du patronales travail | Avant mesures Cotisations Coût du patronales travail | CICE | Effets du pacte de responsabilité volet 1 volet 2 | Effets du pacte de responsabilité volet 1 volet 2 | Réduction des charges patronales (En €) (en %) | Réduction des charges patronales (En €) (en %) | Coût du travail après mesures |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2012 | 292 | 1704 | 0 | 0 | 0 | 0 | 0,0% | 1704 |
-| 1 SMIC | 2013 | 298 | 1729 | -57 | 0 | 0 | -57 | -3,3% | 1671 |
-| + | 2014 | 304 | 1749 | -87 | 0 | 0 | -87 | -5,0% | 1662 |
-| + | 2015 | 300 | 1758 | -87 | -60 | 0 | -148 | -8,4% | 1610 |
-| + | 2012 | 1319 | 4143 | 0 | 0 | 0 | 0 | 0,0% | 4143 |
+| 1 SMIC | 2013 2014 2015 | 298 | 1729 | -57 | 0 | 0 | -57 | -3,3% | 1671 |
+| + |  | 304 | 1749 | -87 | 0 | 0 | -87 | -5,0% | 1662 |
+| + |  | 300 | 1758 | -87 | -60 | 0 | -148 | -8,4% | 1610 |
+|  | 2012 | 1319 | 4143 | 0 | 0 | 0 | 0 | 0,0% | 4143 |
 |  | 2013 | 1340 | 4201 | -114 | 0 | 0 | -114 | -2,7% | 4087 |
-| 2 SMIC | 2014 | 1359 | 4250 | -173 | 0 | 0 | -173 | -4,1% | 4076 |
-| + | 2015 | 1358 | 4273 | -175 | 0 | 0 | -175 | -4,1% | 4098 |
-| + | 2016 | 1372 | 4312 | -176 | 0 | -53 | -229 | -5,3% | 4082 |
+| 2 SMIC | 2014 2015 2016 | 1359 | 4250 | -173 | 0 | 0 | -173 | -4,1% | 4076 |
+| + |  | 1358 | 4273 | -175 | 0 | 0 | -175 | -4,1% | 4098 |
+| + |  | 1372 | 4312 | -176 | 0 | -53 | -229 | -5,3% | 4082 |
 <!-- /tableau -->
 
 Source : DSS/SDEPF/6C
@@ -14320,10 +14320,10 @@ en millions d’euros
 | Cotisations sociales des actifs | 2 852 | 8,3 | 3 039 | 6,6 | 3 195 | 5,2 | 3 391 | 6,1 |
 | › Cotisations patronales tranche A (inf plafond SS) | 1 768 | 8,3 | 1 884 | 6,6 | 1 981 | 5,2 | 2 102 | 6,1 |
 | + | 1 238 | 8,3 | 1 319 | 6,6 | 1 387 | 5,2 | 1 472 | 6,1 |
-| + tranche B (1à 4 fois le plafond) | 530 | 8,3 | 565 | 6,5 | 594 | 5,2 | 631 | 6,1 |
+| › tranche B (1à 4 fois le plafond) | 530 | 8,3 | 565 | 6,5 | 594 | 5,2 | 631 | 6,1 |
 | › Cotisations salariales tranche A (inf plafond SS) | 1 084 | 8,3 | 1 155 | 6,6 | 1 214 | 5,2 | 1 288 | 6,1 |
 | + | 758 | 8,3 | 808 | 6,6 | 850 | 5,2 | 902 | 6,1 |
-| + tranche B (1à 4 fois le plafond) | 325 | 8,3 | 346 | 6,6 | 364 | 5,2 | 387 | 6,1 |
+| › tranche B (1à 4 fois le plafond) | 325 | 8,3 | 346 | 6,6 | 364 | 5,2 | 387 | 6,1 |
 | Majorations et pénalités | 1 | 14,3 | 1 | 3,4 | 1 | 0,0 | 1 |  |
 | Reprises nettes des provisions sur cotisations et pertes sur créances | 3 | -- | 5 | \++ | 4 | -28,1 | 4 | -0,3 |
 | Transferts nets* | 164 | 8,1 | 137 | -16,9 | 140 | 2,3 | 140 | -0,1 |
@@ -14745,10 +14745,10 @@ En millions d’euros
 | AUTRES CHARGES | 477 | 426 | -10,8 | 204 | -- | 206 | 1,2 |  |
 | Charges techniques nettes * | 75 | 84 | 11,0 | 84 | 0,2 | 84 | 0,2 |  |
 | Transferts entre organismes | 0 | 0 | -- | 0 | - | 0 | - |  |
-| Autres charges techniques | 6 | 7 | 16,6 | 7 | 2,0 | 7 | 2,0 |  |
-| + provisions pour charges techniques | 291 | 278 | -4,4 | 278 | 0,0 | 278 | 0,0 |  |
+| Autres charges techniques provisions pour charges techniques | 6 | 7 | 16,6 | 7 | 2,0 | 7 | 2,0 |  |
+| + | 291 | 278 | -4,4 | 278 | 0,0 | 278 | 0,0 |  |
 | -reprises sur provisions pour charges techniques | -204 | -202 | -1,4 | -202 | 0,0 | -202 | 0,0 |  |
-| + provision pour dépréciation des actifs circulants - RCT | 0 | 0 | - | 0 | - | 0 | - |  |
+| provision pour dépréciation des actifs circulants - RCT | 0 | 0 | - | 0 | - | 0 | - |  |
 | -reprises sur provisions pour dépréciation des actifs circulants - RCT | -17 | 0 | -- | 0 | - | 0 | - |  |
 | Charges financières | 100 | 124 | 24,0 | 0 | -- | 0 | - |  |
 | Dotations sur provisions | 24 | 28 | 16,7 | 0 | -- | 0 | - |  |
@@ -14760,8 +14760,8 @@ En millions d’euros
 | Cotisations sociales nettes | 3 049 | 3 171 | 4,0 | 3 225 | 1,7 | 3 300 | 2,3 |  |
 | Cotisations sociales non-salariés | 3 236 | 3 314 | 2,4 | 3 367 | 1,6 | 3 444 | 2,3 |  |
 | Cotisations conjoints collaborateurs | 13 | 13 | -2,3 | 13 | 0,0 | 13 | 0,0 |  |
-| Majorations et pénalités | 91 | 8 | -- | 8 | 1,2 | 8 | 2,1 |  |
-| + charges liées au recouvrement des cotisations | -291 | -164 | -43,9 | -162 | -0,8 | -166 | 2,1 |  |
+| Majorations et pénalités charges liées au recouvrement des cotisations | 91 | 8 | -- | 8 | 1,2 | 8 | 2,1 |  |
+| + | -291 | -164 | -43,9 | -162 | -0,8 | -166 | 2,1 |  |
 | Cotisations prises en charge par l’État Charges liées au recouvrement des autres produits | 10 -0,3 | 5 --28 -- |  | 2 --0 -- |  | 0 --0 - |  | gime |
 | AUTRES PRODUITS | 1 451 | 1 166 -19,6 |  | 503 -- |  | 520 3,4 |  |  |
 | Produits techniques Produits financiers Reprises sur provisions et transferts de charges Autres produits financiers Produits exceptionnels Produits de gestion courante | 14 758 126 631 572 107 | 14 -2,6 822 8,5 79 -37,2 743 17,6 230 --100 -6,3 |  | 14 0,0 490 -40,4 0 --490 -34,1 0 --0 -- |  | 14 0,0 507 3,5 0 - 507 3,5 0 - 0 - |  |  |

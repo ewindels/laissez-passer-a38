@@ -175,11 +175,11 @@ I  -  Les dépenses de l’exercice et la gestion des crédits
 | LFR | 98,8 | -6,9 | 0 | 0 | -25,2 | -25,1 | 73,6 | -32 |
 | Total des |  |  |  |  |  |  |  |  |
 | mouvements de crédits dont : | 14,9 | -6,1 | -2,8 | -3,3 | 74,7 | 16,1 | 86,8 | 6,7 |
-| + reports | 6,4 | 3,5 | 6,4 | 5,9 | 82,8 | 23,9 | 95,6 | 33,3 |
-| + virements | 0,3 | 0,3 | 0 |  | -0,2 | 0,1 | 0,1 | 0,4 |
-| + transferts | 0,1 | 0,1 | -1,6 | -1,6 | 7,1 | 7,1 | 5,6 | 5,6 |
+| reports | 6,4 | 3,5 | 6,4 | 5,9 | 82,8 | 23,9 | 95,6 | 33,3 |
+| virements | 0,3 | 0,3 | 0 |  | -0,2 | 0,1 | 0,1 | 0,4 |
+| transferts | 0,1 | 0,1 | -1,6 | -1,6 | 7,1 | 7,1 | 5,6 | 5,6 |
 | d’avances décrets répartition |  |  | -5,5 | -5,5 | 0 | 0 | -5,5 | -5,5 |
-| + dépenses accidentelles | 18,1 |  |  |  | 0 | 0 | 18,1 |  |
+| dépenses accidentelles | 18,1 |  |  |  | 0 | 0 | 18,1 |  |
 | Annulations | -10 | -10 | -2,1 | -2,1 | -15 | -15 | -27,1 | -27,1 |
 | FDC et ADP | 7,7 | 7,7 | 0 | 0 | 69,5 | 69,5 | 77,2 | 77,2 |
 | Total des crédits disponibles | 923 | 695 | 309,5 | 309,7 | 1846 | 1785,8 | 3078,5 | 2790,5 |

@@ -1169,11 +1169,11 @@ Entre 1980 et 2016, la DIE a été multipliée par cinq en euros courants, passa
 | --- | --- | --- | --- | --- | --- |
 | Dépense intérieure d’éducation (DIE)* |  |  |  |  |  |
 | aux prix courants (en milliards d’euros) | 25,7 | 94,5 | 129,1 | 130,4 | 132,4 |
-| + aux prix 2016 (en milliards d’euros) | 67,0 | 118,4 | 131,1 | 130,9 | 132,4 |
+| aux prix 2016 (en milliards d’euros) | 67,0 | 118,4 | 131,1 | 130,9 | 132,4 |
 | DIE*/PIB en % | 5,70% | 6,40% | 6,00% | 5,90% | 5,90% |
 | › Dépense moyenne par élève |  |  |  |  |  |
 | › aux prix courants (en €) | 1 810 | 6 250 | 8 370 | 8 410 | 8 480 |
-| + aux prix 2016 (en €) | 4 720 | 7 830 | 8 500 | 8 440 | 8 480 |
+| › aux prix 2016 (en €) | 4 720 | 7 830 | 8 500 | 8 440 | 8 480 |
 <!-- /tableau -->
 
 Source : réponse au questionnaire budgétaire

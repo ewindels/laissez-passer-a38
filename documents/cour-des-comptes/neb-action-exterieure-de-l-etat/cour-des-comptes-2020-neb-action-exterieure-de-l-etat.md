@@ -1696,19 +1696,19 @@ Exécution par action et sous-action en hors titre 2
 | fraude |  |  |  |  |  |  |  |  |
 | Programme 185 | 618,87 | 618,91 | 688,02 | 688,14 | 69,15 | 69,23 | 11,2% | 11,2% |
 | 01 Appui au réseau | 42,33 | 42,34 | 44,70 | 44,85 | 2,37 | 2,51 | 5,6% | 5,9% |
-| 02 Coopération culturelle | 71,70 | 71,73 | 69,18 | 69,15 | - | - | -3,5% | -3,6% |
-| + et promotion du Français |  |  |  |  | 2,52 | 2,58 |  |  |
-| › 02-01 Promotion du | 16,56 | 16,60 | 18,77 | 18,80 |  |  | 13,3% | 13,3% |
-| + Français |  |  |  |  | 2,21 | 2,20 |  |  |
+| 02 Coopération culturelle et promotion du Français | 71,70 | 71,73 | 69,18 | 69,15 | - | - | -3,5% | -3,6% |
+| + |  |  |  |  | 2,52 | 2,58 |  |  |
+| › 02-01 Promotion du Français | 16,56 | 16,60 | 18,77 | 18,80 |  |  | 13,3% | 13,3% |
+| + |  |  |  |  | 2,21 | 2,20 |  |  |
 | › 02-05 Coopération | 55,15 | 55,14 | 50,41 | 50,35 | - | - | -8,6% | -8,7% |
-| + culturelle |  |  |  |  | 4,74 | 4,79 |  |  |
-| 03 Objectifs et | 2,28 | 2,28 | 1,54 | 1,54 | - | - | - | - |
-| + développement durable |  |  |  |  | 0,74 | 0,74 | 32,5% | 32,5% |
-| 04 Enseignement | 81,47 | 81,47 | 76,13 | 76,13 | - | - | -6,6% | -6,6% |
-| + supérieur et recherche |  |  |  |  | 5,34 | 5,34 |  |  |
+| › culturelle |  |  |  |  | 4,74 | 4,79 |  |  |
+| 03 Objectifs et développement durable | 2,28 | 2,28 | 1,54 | 1,54 | - | - | - | - |
+| + |  |  |  |  | 0,74 | 0,74 | 32,5% | 32,5% |
+| 04 Enseignement supérieur et recherche | 81,47 | 81,47 | 76,13 | 76,13 | - | - | -6,6% | -6,6% |
+| + |  |  |  |  | 5,34 | 5,34 |  |  |
 | 05 AEFE | 381,34 | 381,34 | 454,57 | 454,57 | 73,23 | 73,23 | 19,2% | 19,2% |
-| 07 Diplomatie | 39,74 | 39,74 | 41,90 | 41,90 | 2,16 |  | 5,4% | 5,4% |
-| + économique et développement du tourisme |  |  |  |  |  | 2,16 |  |  |
+| 07 Diplomatie économique et développement du tourisme | 39,74 | 39,74 | 41,90 | 41,90 | 2,16 |  | 5,4% | 5,4% |
+| + |  |  |  |  |  | 2,16 |  |  |
 | Programme 347 | 16,62 | 16,61 |  |  |  |  |  |  |
 | 01 Préparation et organisation du Sommet du G7 | 15,84 | 15,87 |  |  |  |  |  |  |
 | › 01-01 Logistique sommet du G7 | 13,88 | 13,89 |  |  |  |  |  |  |

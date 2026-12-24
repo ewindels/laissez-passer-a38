@@ -228,7 +228,7 @@ CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 | Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | 260 | 320 |
 | + | 95 | 320 |
 | Rénovation thermique des logements (ANAH) (transition écologique et énergique) | 260 | 320 |
-| + ( Accélérer la transition écologique ) | 95 | 320 |
+| ( Accélérer la transition écologique ) | 95 | 320 |
 | Total | 260 | 320 |
 | + | 95 | 320 |
 <!-- /tableau -->
@@ -5783,15 +5783,15 @@ TRANSFERTS EN CRÉDITS
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts entrants |  |  |  |  | \+17 783 118 | \+9 032 244 | \+17 783 118 | \+9 032 244 |
-| + création action PITE Guyane | 123 ► |  |  |  | \+7 211 111 | \+2 668 111 | \+7 211 111 | \+2 668 111 |
-| + création action PITE Guyane | 112 ► |  |  |  | \+794 667 | \+294 027 | \+794 667 | \+294 027 |
-| + création action PITE Guyane | 131 ► |  |  |  | \+300 000 | \+111 000 | \+300 000 | \+111 000 |
+| création action PITE Guyane | 123 ► |  |  |  | \+7 211 111 | \+2 668 111 | \+7 211 111 | \+2 668 111 |
+| création action PITE Guyane | 112 ► |  |  |  | \+794 667 | \+294 027 | \+794 667 | \+294 027 |
+| création action PITE Guyane | 131 ► |  |  |  | \+300 000 | \+111 000 | \+300 000 | \+111 000 |
 | création action PITE Guyane | 224 ► |  |  |  | \+242 000 | \+89 540 | \+242 000 | \+89 540 |
-| + création action PITE Guyane | 113 ► |  |  |  | \+743 245 | \+743 245 | \+743 245 | \+743 245 |
-| + création action PITE Guyane | 150 ► |  |  |  | \+2 111 000 | \+633 300 | \+2 111 000 | \+633 300 |
-| + création action PITE Guyane | 172 ► |  |  |  | \+61 614 | \+61 614 | \+61 614 | \+61 614 |
+| création action PITE Guyane | 113 ► |  |  |  | \+743 245 | \+743 245 | \+743 245 | \+743 245 |
+| création action PITE Guyane | 150 ► |  |  |  | \+2 111 000 | \+633 300 | \+2 111 000 | \+633 300 |
+| création action PITE Guyane | 172 ► |  |  |  | \+61 614 | \+61 614 | \+61 614 | \+61 614 |
 | création action PITE Guyane | 103 ► |  |  |  | \+5 389 481 | \+2 861 407 | \+5 389 481 | \+2 861 407 |
-| + création action PITE : reconquête de la qualité des cours d'eau en Pays de la Loire | 149 ► |  |  |  | \+60 000 | \+700 000 | \+60 000 | \+700 000 |
+| création action PITE : reconquête de la qualité des cours d'eau en Pays de la Loire | 149 ► |  |  |  | \+60 000 | \+700 000 | \+60 000 | \+700 000 |
 | Pite Chlordécone | 204 ► |  |  |  | \+190 000 | \+190 000 | \+190 000 | \+190 000 |
 | Pite Chlordécone | 123 ► |  |  |  | \+200 000 | \+200 000 | \+200 000 | \+200 000 |
 | Pite Chlordécone | 149 ► |  |  |  | \+250 000 | \+250 000 | \+250 000 | \+250 000 |

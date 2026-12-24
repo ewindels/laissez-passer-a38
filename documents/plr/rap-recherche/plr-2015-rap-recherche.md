@@ -376,11 +376,11 @@ l'Union européenne (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux de participation des opérateurs de la | % | 7ème PCRD : | Total 7ème PCRD : 9,4 | H2020 : 9,5 | H2020 : 8,6 | H2020 : 9,7 | 10 |
-| + mission dans les projets financés par le |  | 9,5 |  |  |  |  |  |
+| Taux de participation des opérateurs de la mission dans les projets financés par le | % | 7ème PCRD : | Total 7ème PCRD : 9,4 | H2020 : 9,5 | H2020 : 8,6 | H2020 : 9,7 | 10 |
+| + |  | 9,5 |  |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
-| Taux de coordination des opérateurs de la | % | 7ème PCRD : | Total 7ème PCRD : 10,5 | H2020 : 10,7 | H2020 : 4,9 | H2020 : 11,7 | 11 |
-| + mission dans les projets financés par le |  | 10,7 |  |  |  |  |  |
+| Taux de coordination des opérateurs de la mission dans les projets financés par le | % | 7ème PCRD : | Total 7ème PCRD : 10,5 | H2020 : 10,7 | H2020 : 4,9 | H2020 : 11,7 | 11 |
+| + |  | 10,7 |  |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
@@ -4086,14 +4086,14 @@ VENTILATION DE LA DÉPENSE IMMOBILIÈRE
 |  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL › exécution 2015 › AE | TOTAL › exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | onstructions et 1er équipement CPER | 2,32 | 4,31 | 22,50 | 85,88 | -0,32 | 0,71 | 84,89 | 127,91 | 109,39 | 218,81 |
-| + pérations hors CPER hors PPP | 0,46 | 10,99 | 0,37 | 1,57 | 0,00 | 0,00 | 16,58 | 16,75 | 17,41 | 29,31 |
-| + artenariat public-privé (PPP) | 18,36 | 19,66 | 0,00 | 0,00 | 0,26 | 0,26 | 64,97 | 23,80 | 83,59 | 43,72 |
+| pérations hors CPER hors PPP | 0,46 | 10,99 | 0,37 | 1,57 | 0,00 | 0,00 | 16,58 | 16,75 | 17,41 | 29,31 |
+| artenariat public-privé (PPP) | 18,36 | 19,66 | 0,00 | 0,00 | 0,26 | 0,26 | 64,97 | 23,80 | 83,59 | 43,72 |
 | ONSTRUCTIONS / RESTRUCTURATIONS / er EQUIPEMENT | 21,14 | 34,96 | 22,87 | 87,45 | -0,06 | 0,97 | 166,44 | 168,46 | 210,39 | 291,84 |
 | ASSE SALARIALE RCE | 399,57 | 399,57 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 399,57 | 399,57 |
 | AINTENANCE ET LOGISTIQUE | 417,47 | 417,47 | 0,00 | 0,00 | 0,66 | 0,66 | 0,00 | 0,00 | 418,13 | 418,13 |
-| + ise en sécurité Jussieu et EPAURIF | 18,56 | 18,56 | 0,00 | 0,00 | 0,00 | 0,00 | 3,90 | 18,71 | 22,46 | 37,27 |
-| + ise en sécurité hors Jussieu | 27,78 | 27,78 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 27,78 | 27,78 |
-| + évolution du patrimoine | 21,94 | 21,94 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 21,94 | 21,94 |
+| ise en sécurité Jussieu et EPAURIF | 18,56 | 18,56 | 0,00 | 0,00 | 0,00 | 0,00 | 3,90 | 18,71 | 22,46 | 37,27 |
+| ise en sécurité hors Jussieu | 27,78 | 27,78 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 27,78 | 27,78 |
+| évolution du patrimoine | 21,94 | 21,94 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 21,94 | 21,94 |
 | ECURITE | 68,28 | 68,28 | 0,00 | 0,00 | 0,00 | 0,00 | 3,90 | 18,71 | 72,18 | 86,99 |
 | CTION IMMOBILIER | 906,46 | 920,28 | 22,87 | 87,45 | 0,60 | 1,63 | 170,34 | 187,17 | 1100,27 | 1196,53 |
 <!-- /tableau -->
@@ -7785,15 +7785,15 @@ Participer activement à la construction de l'Europe de la recherche
 <!-- tableau id=p213-t244 pages=213 -->
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux de participation des opérateurs du | % | 7ème PCRD : | Total 7ème PCRD : 2,9 | H2020 : 3,1 | H2020 : 2,1 | H2020 : 3,2 | 3,1 |
-| + programme dans les projets financés par le |  | 3,0 |  |  |  |  |  |
+| Taux de participation des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | Total 7ème PCRD : 2,9 | H2020 : 3,1 | H2020 : 2,1 | H2020 : 3,2 | 3,1 |
+| + |  | 3,0 |  |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
-| Taux de coordination des opérateurs du | % | 7ème PCRD : | Total 7ème PCRD : 5,6 | H2020 : 5,61 | H2020 : 2,3 | H2020 : 4,1 | 5,80 |
-| + programme dans les projets financés par le |  | 5,6 |  |  |  |  |  |
+| Taux de coordination des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | Total 7ème PCRD : 5,6 | H2020 : 5,61 | H2020 : 2,3 | H2020 : 4,1 | 5,80 |
+| + |  | 5,6 |  |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
 | Nombre de candidatures françaises | nombre | 7ème PCRD : 38 729 | Total 7ème PCRD : 38 729 | H2020 : n.d. | H2020 : 7 795 | H2020 : 15 563 | n.d. |
-| Taux de sélection des projets des équipes | % | 7ème PCRD : | Total 7ème PCRD : 23,3 | H2020 : 23,3 | H2020 : 17,5 | H2020 : 14,7 | 23,5 |
-| + françaises |  | 23,3 |  |  |  |  |  |
+| Taux de sélection des projets des équipes françaises | % | 7ème PCRD : | Total 7ème PCRD : 23,3 | H2020 : 23,3 | H2020 : 17,5 | H2020 : 14,7 | 23,5 |
+| + |  | 23,3 |  |  |  |  |  |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -10444,11 +10444,11 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- |
 | (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 6 517 | 1 482 |  | 124 | 8 123 |
 | + | 5 763 | 1 404 |  | 60 | 7 227 |
-| + (A14) Moyens généraux et d'appui à la recherche | 21 298 | 13 376 |  | 3 169 | 37 843 |
+| (A14) Moyens généraux et d'appui à la recherche | 21 298 | 13 376 |  | 3 169 | 37 843 |
 | + | 29 840 | 18 767 |  | 9 893 | 58 500 |
 | (A17) RST dans le domaine de l'énergie | 4 027 | 1 701 |  | 129 | 5 857 |
 | + | 3 959 | 1 422 |  | 146 | 5 527 |
-| + (A18) RST dans le domaine de l'environnement | 87 833 | 37 087 |  | 2 816 | 127 736 |
+| (A18) RST dans le domaine de l'environnement | 87 833 | 37 087 |  | 2 816 | 127 736 |
 | + | 71 555 | 32 502 |  | 2 755 | 106 812 |
 | (A19) RST en sciences humaines et sciences sociales | 8 575 | 3 621 |  | 275 | 12 471 |
 | + | 15 862 | 6 925 |  | 163 | 22 950 |
@@ -18805,11 +18805,11 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | EA - Commissariat à l'énergie atomique et aux nergies alternatives (P172) | 33 318 | 33 318 | 32 884 | 32 884 |
-| + ubventions pour charges de service public | 33 318 | 33 318 | 32 884 | 32 884 |
+| ubventions pour charges de service public | 33 318 | 33 318 | 32 884 | 32 884 |
 | NES - Centre national d'études spatiales (P193) | 158 757 | 158 757 | 150 851 | 150 851 |
-| + otations en fonds propres | 158 757 | 158 757 | 150 851 | 150 851 |
-| + otal des subventions pour charges de service public | 33 318 | 33 318 | 32 884 | 32 884 |
-| + otal des dotations en fonds propres otal des transferts | 158 757 | 158 757 | 150 851 | 150 851 |
+| otations en fonds propres | 158 757 | 158 757 | 150 851 | 150 851 |
+| otal des subventions pour charges de service public | 33 318 | 33 318 | 32 884 | 32 884 |
+| otal des dotations en fonds propres otal des transferts | 158 757 | 158 757 | 150 851 | 150 851 |
 | otal général | 192 075 | 192 075 | 183 735 | 183 735 |
 <!-- /tableau -->
 

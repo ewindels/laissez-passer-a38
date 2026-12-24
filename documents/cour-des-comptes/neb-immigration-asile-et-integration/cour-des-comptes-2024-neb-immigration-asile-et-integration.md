@@ -1211,12 +1211,12 @@ gestion des fonds de concours 2024 pour les programmes 104 et 303 (en M€)
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévisions de rattachement PAP | 179,4 | 179,4 | 104,9 | 104,9 | -74,5 | -74,5 |
 | Reports N-1 (ou reports "entrants") | 67,2 | 71,8 | 49,3 | 59,2 | -17,9 | -12,6 |
-| + dt fonds britanniques | 15,3 | 15,4 | 17,7 | 17,8 | 2,4 | 2,4 |
-| + dt fonds européens (Fami, FSI) | 50,2 | 54,3 | 28,8 | 38,2 | -21,4 | -16,1 |
-| + dt REM | 1,6 | 2,0 | 2,7 | 3,1 | 1,1 | 1,1 |
+| dt fonds britanniques | 15,3 | 15,4 | 17,7 | 17,8 | 2,4 | 2,4 |
+| dt fonds européens (Fami, FSI) | 50,2 | 54,3 | 28,8 | 38,2 | -21,4 | -16,1 |
+| dt REM | 1,6 | 2,0 | 2,7 | 3,1 | 1,1 | 1,1 |
 | dt autres | 0,07 | 0,07 | 0,1 | 0,1 |  |  |
 | Rattachements en cours de gestion | 59,6 | 59,6 | 51 | 51 | -8,6 | -8,6 |
-| + dt fonds britanniques | 4,5 | 4,5 | 0,2 | 0,2 | -4,3 | -4,3 |
+| dt fonds britanniques | 4,5 | 4,5 | 0,2 | 0,2 | -4,3 | -4,3 |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -1229,12 +1229,12 @@ LES POLITIQUES PUBLIQUES
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | dt fonds européens (Fami, FSI) | 53,4 | 53,4 | 46,5 | 46,5 | -6,9 | -6,9 |
-| + dt REM | 1,2 | 1,2 |  |  | -1,2 | -1,2 |
-| + dt autres | 0,5 | 0,5 | 4,3 | 4,3 | 3,8 | 3,8 |
+| dt REM | 1,2 | 1,2 |  |  | -1,2 | -1,2 |
+| dt autres | 0,5 | 0,5 | 4,3 | 4,3 | 3,8 | 3,8 |
 | Consommations | 77,6 | 72,2 | 52,5 | 46,0 | -25,1 | -26,2 |
-| + dt fonds britanniques | 2,1 | 2,1 |  | 0,03 | -2,1 | -2,07 |
-| + dt fonds européens (Fami, FSI) | 75,1 | 69,7 | 48,0 | 41,5 | -27,1 | -28,1 |
-| + dt REM | 0,04 | 0,04 | 0,1 | 0,09 | 0,06 | 0,05 |
+| dt fonds britanniques | 2,1 | 2,1 |  | 0,03 | -2,1 | -2,07 |
+| dt fonds européens (Fami, FSI) | 75,1 | 69,7 | 48,0 | 41,5 | -27,1 | -28,1 |
+| dt REM | 0,04 | 0,04 | 0,1 | 0,09 | 0,06 | 0,05 |
 | dt autres | 0,4 | 0,4 | 4,4 | 4,4 | 4 | 4 |
 | Reports vers N+1 (ou "reports sortants") | 49,3 | 59,2 | 47,8 | 64,2 | -1,5 | 5 |
 <!-- /tableau -->

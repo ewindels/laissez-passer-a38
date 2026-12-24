@@ -584,18 +584,18 @@ Tableau 4 : Financement de l’État vers les régimes spéciaux et vers d’aut
 | Régime | Caisse gestionnaire | Nombre de cotisants | Bénéficiaires Droits directs | Droits dérivés | Dépenses du régime (brut) | Financement Etat Subvention de l'Etat | Taxes affectées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | régime des agents de la SNCF | CPRP-SNCF | 112 621 | 165 097 | 66 718 | 5 400 | 3 245 | - |
-| + régime des agents de la RATP | CRP-RATP | 39 956 | 40 927 | 11 009 | 1 321 | 810 | - |
-| + salariés de la branche des Industries électriques et gazières (IEG) | CNIEG | 135 775 | 139 320 | 39 673 | 8 631 | - | 1 756 |
-| + régime des marins * | ENIM | 29 879 | 63 395 | 39 807 | 1 035 | 792 | - |
+| régime des agents de la RATP salariés de la branche des Industries électriques et gazières (IEG) régime des marins * | CRP-RATP CNIEG ENIM | 39 956 | 40 927 | 11 009 | 1 321 | 810 | - |
+| + |  | 135 775 | 139 320 | 39 673 | 8 631 | - | 1 756 |
+| + |  | 29 879 | 63 395 | 39 807 | 1 035 | 792 | - |
 | régime des employés des mines | CANSSM | 773 | 94 961 | 93 475 | 1 150 | 925 | 5 |
-| + régime des employés de la SEITA | APC-Humanis | 0 | 4 512 | 1 886 | 133 | 133 | - |
-| + régime des agents de l'Opéra national de Paris | CROPERA | 1 817 | 1 549 | 360 | 35 | 19 | - |
-| + régime des agents de la Comédie-Française | CR-CF | 347 | 335 | 110 | 7 | 4 | - |
+| régime des employés de la SEITA | APC-Humanis | 0 | 4 512 | 1 886 | 133 | 133 | - |
+| régime des agents de l'Opéra national de Paris | CROPERA | 1 817 | 1 549 | 360 | 35 | 19 | - |
+| régime des agents de la Comédie-Française | CR-CF | 347 | 335 | 110 | 7 | 4 | - |
 | régime des clercs et employés de notaires** | CRPCEN | 66 563 | 72 954 | 7 839 | 978 | - | 366 |
-| + régime des avocats*** | CNBF | 76 731 | 16 056 | 3 921 | 390 | - | 5 |
+| régime des avocats*** | CNBF | 76 731 | 16 056 | 3 921 | 390 | - | 5 |
 | Total |  | 464 462 |  |  | 19 080 | 5 927 | 2 132 |
 | régime de base des non-salariés agricoles | CCMSA | 429 423 | 1 082 513 | 91 984 | 7 085 | - | 2 612 |
-| + régime complémentaire obligatoire (RCO) des non-salariés agricoles | CCMSA | 428 988 | 615 154 | 28 737 | 1 201 | - | 588 |
+| régime complémentaire obligatoire (RCO) des non-salariés agricoles | CCMSA | 428 988 | 615 154 | 28 737 | 1 201 | - | 588 |
 | Total régime des non-salariés agricoles (base et complémentaire) | CCMSA |  |  |  | 8 287 | 0 | 3 200 |
 <!-- /tableau -->
 
@@ -5960,11 +5960,11 @@ Tableau 111 : Impact de l’élargissement de juillet 2012 du dispositif de « r
 | en Md€ courants | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE | 0,02 | -0,01 | -0,02 | -0,06 | -0,10 | -0,12 | -0,10 |
-| + dépense supplémentaire liée aux départs anticipés | 0,03 | 0,07 | 0,11 | 0,18 | 0,25 | 0,28 | 0,26 |
-| + impact en recette - relèvement du taux de cotisation | 0,05 | 0,06 | 0,09 | 0,12 | 0,15 | 0,16 | 0,16 |
+| dépense supplémentaire liée aux départs anticipés | 0,03 | 0,07 | 0,11 | 0,18 | 0,25 | 0,28 | 0,26 |
+| impact en recette - relèvement du taux de cotisation | 0,05 | 0,06 | 0,09 | 0,12 | 0,15 | 0,16 | 0,16 |
 | CNRACL | 0,01 | 0,03 | 0,02 | -0,02 | -0,03 | -0,08 | -0,10 |
-| + dépense supplémentaire liée aux départs anticipés | 0,01 | 0,06 | 0,12 | 0,22 | 0,28 | 0,34 | 0,36 |
-| + impact en recette - relèvement du taux de cotisation | 0,02 | 0,09 | 0,14 | 0,2 | 0,25 | 0,25 | 0,25 |
+| dépense supplémentaire liée aux départs anticipés | 0,01 | 0,06 | 0,12 | 0,22 | 0,28 | 0,34 | 0,36 |
+| impact en recette - relèvement du taux de cotisation | 0,02 | 0,09 | 0,14 | 0,2 | 0,25 | 0,25 | 0,25 |
 | Total 3 FP | 0,03 | 0,02 | 0,00 | -0,08 | -0,13 | -0,20 | -0,20 |
 <!-- /tableau -->
 

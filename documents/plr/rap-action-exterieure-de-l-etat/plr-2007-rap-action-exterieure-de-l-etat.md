@@ -874,17 +874,17 @@ Le monde est resté confronté en 2007 à des menaces toujours plus variées et 
 | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | tendance | 2 | 3 | 4 | 4 | 4 |
-| + tendance | 5 | 5 | 4 | 4 | 4 |
-| + tendance | 5 | 4 | 4 | 4 | 4 |
-| + tendance | 5 | 5 | 4 | 5 | 4 |
+| tendance | 5 | 5 | 4 | 4 | 4 |
+| tendance | 5 | 4 | 4 | 4 | 4 |
+| tendance | 5 | 5 | 4 | 5 | 4 |
 | tendance | 3 | 4 | 4 | 4 | 4 |
-| + tendance | 5 | 4 | 4 | 4 | 4 |
-| + tendance | 4 | 3 | 5 | 4 | 4 |
-| + tendance | 4 | 4 | 4 | 4 | 4 |
+| tendance | 5 | 4 | 4 | 4 | 4 |
+| tendance | 4 | 3 | 5 | 4 | 4 |
 | tendance | 4 | 4 | 4 | 4 | 4 |
-| + tendance | 4 | 4 | 4 | 4 | 4 |
-| + tendance | 4 | 4 | 4 | 4 | 4 |
-| + tendance | 4 | 4 | 4 | 4 | 4 |
+| tendance | 4 | 4 | 4 | 4 | 4 |
+| tendance | 4 | 4 | 4 | 4 | 4 |
+| tendance | 4 | 4 | 4 | 4 | 4 |
+| tendance | 4 | 4 | 4 | 4 | 4 |
 <!-- /tableau -->
 
 2008 Cible PAP 2007
@@ -974,13 +974,13 @@ Sous-indicateur 14 – « la lutte contre la prolifération des armes  classique
 | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | nombre | 6 | 6 | 6 | 6 | 6 |
-| + tendance | 4,2 | 4,3 | 4,3 | 4,3 | 4 |
-| + tendance | 3 | 5 | 5 | 4 | 4 |
-| + tendance | 3 | 3 | 4 | 4 | 4 |
+| tendance | 4,2 | 4,3 | 4,3 | 4,3 | 4 |
+| tendance | 3 | 5 | 5 | 4 | 4 |
+| tendance | 3 | 3 | 4 | 4 | 4 |
 | tendance | 5 | 5 | 5 | 5 | 5 |
-| + tendance | 4 | 3 | 4 | 3 | 3 |
-| + tendance | 5 | 5 | 4 | 4 | 4 |
-| + tendance | 5 | 5 | 4 | 4 | 4 |
+| tendance | 4 | 3 | 4 | 3 | 3 |
+| tendance | 5 | 5 | 4 | 4 | 4 |
+| tendance | 5 | 5 | 4 | 4 | 4 |
 <!-- /tableau -->
 
 2008 Cible PAP 2007
@@ -2410,7 +2410,7 @@ Les crédits alloués à l’achat de véhicules ont largement dépassé la pré
 | Achat de véhicules neufs | 1 781 595 | 3 795 464 |
 | Achat de matériels > 10 000 € achat de véhicules blindés |  | 210 728 |
 | + | 1 597 000 | 1 314 529 |
-| + maison de Rio | 403 000 | Exécuté en T3 |
+| maison de Rio | 403 000 | Exécuté en T3 |
 | Entretien et fonctionnement du parc auto | 3 003 368 | Exécuté en T3 |
 | + | 6 784 963 | 5 320 721 |
 <!-- /tableau -->

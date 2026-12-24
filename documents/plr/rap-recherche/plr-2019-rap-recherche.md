@@ -420,14 +420,14 @@ La gouvernance stratégique de ce volet Transports mobilités du GPI s’organis
 | % niveau Licence (tous domaines de formation) | Unité › % | 2017 Réalisation › Non déterminé | 2018 Réalisation › Non déterminé | 2019 Prévision PAP 2019 › Sans objet | 2019 Prévision actualisée › Sans objet | 2019 Réalisation › Non déterminé | 2020 Cible PAP 2019 › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | % niveau Master (tous domaines de formation) | % | 91 | 92 | 90 |  | Non déterminé | 92 |
-| + (...) dont insérés au niveau cadre ou profession intermédiaire | % | 86 | 90 | Sans objet | Sans objet | Non déterminé | Sans objet |
-| + (...) dont occupant un emploi durable | % | 75 | 77 | Sans objet | Sans objet | Non déterminé | Sans objet |
+| (...) dont insérés au niveau cadre ou profession intermédiaire | % | 86 | 90 | Sans objet | Sans objet | Non déterminé | Sans objet |
+| (...) dont occupant un emploi durable | % | 75 | 77 | Sans objet | Sans objet | Non déterminé | Sans objet |
 | % de niveau Master, domaine de formation lettres et sciences humaines | % | 87 | 88 | 86 |  | Non déterminé | 88 |
 | % de niveau Master, domaine de formation sciences et techniques | % | 92 | 92 | 90 |  | Non déterminé | 92 |
 | % de niveau Master, domaine de formation droit, économie et gestion | % | 93 | 94 | 92 |  | Non déterminé | 93 |
 | % niveau Doctorat (tous domaines de formation) | % | 91 | Sans objet | 90 | 91 | Non déterminé | 90 |
-| + (...) dont insérés au niveau cadre ou profession intermédiaire | % | 98 | Sans objet | Sans objet | 98 | Non déterminé | Sans objet |
-| + (...) dont occupant un emploi durable | % | 66 | Sans objet | Sans objet | 66 | Non déterminé | Sans objet |
+| (...) dont insérés au niveau cadre ou profession intermédiaire | % | 98 | Sans objet | Sans objet | 98 | Non déterminé | Sans objet |
+| (...) dont occupant un emploi durable | % | 66 | Sans objet | Sans objet | 66 | Non déterminé | Sans objet |
 | % de niveau Doctorat, domaine de formation lettres et sciences humaines | % | 89 | Sans objet | 90,4 | 90 | Non déterminé | 90,4 |
 | % de niveau Doctorat, domaine de formation sciences et techniques | % | 91 | Sans objet | 90,4 | 91 | Non déterminé | 90,1 |
 | % de niveau Doctorat, domaine de formation droit, économie et gestion | % | 91 | Sans objet | 93 | 91 | Non déterminé | 93 |
@@ -11155,9 +11155,9 @@ EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 | CEA - Commissariat à l'énergie atomique et aux énergies alternatives |  | 15 976 | 2 184 | 0 | 0 | 0 |
 | + | 0 | 16 149 | 2 156 | 0 | 0 | 0 |
 | + | 0 | 16 083 | 2 138 | 0 | 0 | 0 |
-| CIRAD - Centre de coopération internationale en recherche agronomique pour le |  | 1 648 | 71 | 0 | 0 | 6 |
+| CIRAD - Centre de coopération internationale en recherche agronomique pour le développement |  | 1 648 | 71 | 0 | 0 | 6 |
 | + | 0 | 1 779 | 65 | 0 | 0 | 0 |
-| + développement | 0 | 1 629 | 73 | 0 | 0 | 5 |
+| + | 0 | 1 629 | 73 | 0 | 0 | 5 |
 | CNRS - Centre national de la recherche scientifique |  | 24 775 | 7 602 | 0 | 0 | 0 |
 | + | 0 | 28 597 | 7 865 | 0 | 0 | 0 |
 | + | 0 | 24 791 | 7 755 | 0 | 0 | 0 |
@@ -11188,9 +11188,9 @@ EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 | IRD - Institut de recherche pour le développement |  | 1 809 | 134 | 0 | 0 | 0 |
 | + | 0 | 2 120 | 140 | 0 | 0 | 0 |
 | + | 0 | 1 813 | 150 | 0 | 0 | 0 |
-| IRSTEA - Institut national de recherche en sciences et technologies pour |  | 905 | 267 | 0 | 0 | 0 |
+| IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture |  | 905 | 267 | 0 | 0 | 0 |
 | + | 0 | 1 047 | 258 | 0 | 0 | 0 |
-| + l'environnement et l'agriculture | 0 | 910 | 245 | 0 | 0 | 0 |
+| + | 0 | 910 | 245 | 0 | 0 | 0 |
 | Total |  | 62 975 | 15 089 | 10 | 1 | 159 |
 | + | 0 | 70 510 | 15 462 | 0 | 0 | 38 |
 | + | 0 | 63 015 | 15 350 | 5 | 40 | 100 |
@@ -12357,11 +12357,11 @@ DÉPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- |
 | (A12) Diffusion, valorisation et transfert des connaissances et des technologies | 5 845 | 1 218 | 0 | 0 | 7 063 |
 | + | 6 296 | 1 750 | 0 | 64 | 8 110 |
-| + (A14) Moyens généraux et d'appui à la recherche | 29 402 | 18 150 | 0 | 11 328 | 58 880 |
+| (A14) Moyens généraux et d'appui à la recherche | 29 402 | 18 150 | 0 | 11 328 | 58 880 |
 | + | 27 805 | 17 199 | 0 | 6 836 | 51 840 |
 | (A17) RST dans le domaine de l'énergie | 3 928 | 1 432 | 0 | 60 | 5 420 |
 | + | 3 727 | 1 282 | 0 | 83 | 5 092 |
-| + (A18) RST dans le domaine de l'environnement | 75 576 | 30 570 | 0 | 1 003 | 107 149 |
+| (A18) RST dans le domaine de l'environnement | 75 576 | 30 570 | 0 | 1 003 | 107 149 |
 | + | 73 026 | 28 321 | 0 | 976 | 102 323 |
 | (A19) RST en sciences humaines et sciences sociales | 16 177 | 6 161 | 0 | 137 | 22 475 |
 | + | 16 407 | 6 204 | 0 | 80 | 22 691 |

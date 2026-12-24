@@ -6308,11 +6308,11 @@ IV. – COMPTES DE CONCOURS FINANCIERS
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | Prêts à des États étrangers | 387 619 846 |
-| + | la vente de biens et de services concourant au développement Section : Prêts à des États étrangers en vue de faciliter du commerce extérieur de la France | 289 516 099 |
+|  | la vente de biens et de services concourant au développement Section : Prêts à des États étrangers en vue de faciliter du commerce extérieur de la France | 289 516 099 |
 | 01 | Remboursement des prêts accordés à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France ........................................................ | 289 516 099 |
-| + | pour consolidation de dettes envers la France Section : Prêts à des États étrangers | 98 103 747 |
+|  | pour consolidation de dettes envers la France Section : Prêts à des États étrangers | 98 103 747 |
 | 02 | Remboursement de prêts du Trésor ......................................................... | 98 103 747 |
-| + | en vue de favoriser le développement économique et social Section : Prêts à l’Agence française de développement dans des États étrangers | 0 |
+|  | en vue de favoriser le développement économique et social Section : Prêts à l’Agence française de développement dans des États étrangers | 0 |
 | 03 | Remboursement de prêts octroyés par l’Agence française de développement ........................................................................................ | 0 |
 | › | Section : Prêts aux États membres de la zone euro | 0 |
 | 04 | Remboursement des prêts consentis aux États membres de l’Union européenne dont la monnaie est l’euro .................................................... | 0 |

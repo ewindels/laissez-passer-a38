@@ -235,12 +235,12 @@ La maîtrise des connaissances et compétences du socle commun à l’issue de l
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 84,3 (±3,8) | 87 (±3,2) | 86 | 86 | 87,4 (±1,9) | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 78,3 (±5,9) | 79,8 (±4,5) | 64 | s.o | 85,9 (±2,4) | 66 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 72,6 (±3,9) | 76,9 (±3,9) | 75 | 75 | 79,2 (±2,2) | 78 |
-| + compétence 4 : "Brevet informatique et internet école" | % | 93,6 (±3,1) | 95,3 (±2,1) | 91 | s.o | 87,1 (±6,3) | 92 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 78,3 (±5,9) | 79,8 (±4,5) | 64 | s.o | 85,9 (±2,4) | 66 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 72,6 (±3,9) | 76,9 (±3,9) | 75 | 75 | 79,2 (±2,2) | 78 |
+| compétence 4 : "Brevet informatique et internet école" | % | 93,6 (±3,1) | 95,3 (±2,1) | 91 | s.o | 87,1 (±6,3) | 92 |
 | compétence 5 : "culture humaniste" | % | 87,5 (±3,5) | 81,4 (±3,8) | 82 | s.o | 78,9 (±2,8) | 83 |
-| + compétence 6 : "compétences sociales et civiques" | % | 93,8 (±2,1) | 94,7 | 94,5 | s.o | 92,7 (±2,1) | 95 |
-| + compétence 7 : "autonomie et initiative" | % | 90,5 (±2,6) | 92,8 (±1,7) | 91,5 | s.o | 88,6 (±2,7) | 93 |
+| compétence 6 : "compétences sociales et civiques" | % | 93,8 (±2,1) | 94,7 | 94,5 | s.o | 92,7 (±2,1) | 95 |
+| compétence 7 : "autonomie et initiative" | % | 90,5 (±2,6) | 92,8 (±1,7) | 91,5 | s.o | 88,6 (±2,7) | 93 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -5380,12 +5380,12 @@ S’agissant de l’éducation à la santé et aux comportements responsables, l
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a : élèves ne se déclarant pas porteurs de handicap | % | 83,6 | 81,5 | 85 | 81,5 | n.d. | 86 |
-| + b : élèves se déclarant handicapés | % | 69,6 | 63,7 | 71 | 63,7 | n.d. | 72 |
+| b : élèves se déclarant handicapés | % | 69,6 | 63,7 | 71 | 63,7 | n.d. | 72 |
 | Proportion d’élèves déclarant aimer beaucoup leur collège | % | 16,3 | 15,3 | 17 | 15,3 | n.d. | 18 |
 | Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 21,5 | 15,3 | 20 | 15,3 | n.d. | 18 |
 | Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a : élèves ne se déclarant pas porteurs de handicap | % | 30,9 | 31,3 | 28 | 31,3 | n.d. | 25 |
-| + b : élèves se déclarant handicapés | % | 52,2 | 48,8 | 45 | 48,8 | n.d. | 40 |
+| b : élèves se déclarant handicapés | % | 52,2 | 48,8 | 45 | 48,8 | n.d. | 40 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -7131,12 +7131,12 @@ indicateur de la mission
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 84,3 (± 3,8) | 87 (± 3,2) | 86 | 86 | 87,4 (± 1,9) | 88 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 78,3 (± 5,9) | 79,8 (± 4,5) | 64 | s.o | 85,9 (± 2,4) | 66 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 72,6 (± 3,9) | 76,9 (± 3,9) | 75 | 75 | 79,2 (± 2,2) | 78 |
-| + compétence 4 : "Brevet informatique et internet école" | % | 93,6 (± 3,1) | 95,3 (± 2,1) | 91 | s.o | 87,1 (± 6,3) | 92 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 78,3 (± 5,9) | 79,8 (± 4,5) | 64 | s.o | 85,9 (± 2,4) | 66 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 72,6 (± 3,9) | 76,9 (± 3,9) | 75 | 75 | 79,2 (± 2,2) | 78 |
+| compétence 4 : "Brevet informatique et internet école" | % | 93,6 (± 3,1) | 95,3 (± 2,1) | 91 | s.o | 87,1 (± 6,3) | 92 |
 | compétence 5 : "culture humaniste" | % | 87,5 (± 3,5) | 81,4 (± 3,8) | 82 | s.o | 78,9 (± 2,8) | 83 |
-| + compétence 6 : "compétences sociales et civiques" | % | 93,8 (± 2,1) | 94,7 | 94,5 | s.o | 92,7 (± 2,1) | 95 |
-| + compétence 7 : "autonomie et initiative" | % | 90,5 (± 2,6) | 92,8 (± 1,7) | 91,5 | s.o | 88,6 (± 2,7) | 93 |
+| compétence 6 : "compétences sociales et civiques" | % | 93,8 (± 2,1) | 94,7 | 94,5 | s.o | 92,7 (± 2,1) | 95 |
+| compétence 7 : "autonomie et initiative" | % | 90,5 (± 2,6) | 92,8 (± 1,7) | 91,5 | s.o | 88,6 (± 2,7) | 93 |
 <!-- /tableau -->
 
 <!-- p. 201 -->
@@ -7238,12 +7238,12 @@ Les indicateurs 1.3 (proportion d’élèves en retard à l’entrée de la sixi
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | compétence 1 : "maîtrise de la langue française" | % | 88,9 (± 2,9) | 88,4 (± 2,6) | 91 | 88 | 87,9 (± 2,1) | 93 |
-| + compétence 2 : "pratique d’une langue vivante étrangère" | % | 98,2 | 42,9 (± 3,8) | 58 | s.o | 48,3 (± 5,1) | 60 |
-| + compétence 3 : "mathématiques et culture scientifique" | % | 99,4 | 86,6 (± 3,4) | 81 | 83 | 88,1 (± 2,1) | 83 |
-| + compétence 4 : "Brevet informatique et internet collège" | % | 98,5 | 96,5 | 99,5 | s.o | 99,2 | 99,5 |
+| compétence 2 : "pratique d’une langue vivante étrangère" | % | 98,2 | 42,9 (± 3,8) | 58 | s.o | 48,3 (± 5,1) | 60 |
+| compétence 3 : "mathématiques et culture scientifique" | % | 99,4 | 86,6 (± 3,4) | 81 | 83 | 88,1 (± 2,1) | 83 |
+| compétence 4 : "Brevet informatique et internet collège" | % | 98,5 | 96,5 | 99,5 | s.o | 99,2 | 99,5 |
 | compétence 5 : "culture humaniste" | % | 98,9 | 79,8 (± 5,1) | 59 | s.o | 79,5 (± 3) | 61 |
-| + compétence 6 : "compétences sociales et civiques" | % | 98,9 | 94,4 | 91 | s.o | 98,9 | 94 |
-| + compétence 7 : "autonomie et initiative" du socle commun | % | 98,6 | 94,9 | 87 | s.o | 99 | 90 |
+| compétence 6 : "compétences sociales et civiques" | % | 98,9 | 94,4 | 91 | s.o | 98,9 | 94 |
+| compétence 7 : "autonomie et initiative" du socle commun | % | 98,6 | 94,9 | 87 | s.o | 99 | 90 |
 <!-- /tableau -->
 
 Commentaires techniques

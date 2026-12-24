@@ -1066,11 +1066,11 @@ TRANSFERTS EN CRÉDITS
 | Commissariat aux communications électroniques de défense | 152 ► | \+128 250 | \+42 750 | \+171 000 |  |  | \+171 000 | \+171 000 |
 | Commissariat aux communications électroniques de défense | 176 ► | \+428 625 | \+142 875 | \+571 500 |  |  | \+571 500 | \+571 500 |
 | Transfert DGF Etude et métier pour CGE | 218 ► |  |  |  | \+50 000 | \+50 000 | \+50 000 | \+50 000 |
-| + contribution au financement du Commissariat aux communications électroniques de défense - CCED | 152 ► |  |  |  | \+1 543 300 | \+1 543 300 | \+1 543 300 | \+1 543 300 |
-| + contribution au financement du Commissariat aux communications électroniques de défense - CCED | 176 ► |  |  |  | \+5 166 700 | \+5 166 700 | \+5 166 700 | \+5 166 700 |
-| + contribution au financement du Commissariat aux communications électroniques de défense - CCED | 302 ► |  |  |  | \+2 240 000 | \+2 240 000 | \+2 240 000 | \+2 240 000 |
+| contribution au financement du Commissariat aux communications électroniques de défense - CCED | 152 ► |  |  |  | \+1 543 300 | \+1 543 300 | \+1 543 300 | \+1 543 300 |
+| contribution au financement du Commissariat aux communications électroniques de défense - CCED | 176 ► |  |  |  | \+5 166 700 | \+5 166 700 | \+5 166 700 | \+5 166 700 |
+| contribution au financement du Commissariat aux communications électroniques de défense - CCED | 302 ► |  |  |  | \+2 240 000 | \+2 240 000 | \+2 240 000 | \+2 240 000 |
 | Commissariat aux communications électroniques de défense | 310 ► | \+309 500 | \+103 000 | \+412 500 |  |  | \+412 500 | \+412 500 |
-| + contribution au financement du Commissariat aux communications électroniques de défense - CCED | 310 ► |  |  |  | \+3 730 000 | \+3 730 000 | \+3 730 000 | \+3 730 000 |
+| contribution au financement du Commissariat aux communications électroniques de défense - CCED | 310 ► |  |  |  | \+3 730 000 | \+3 730 000 | \+3 730 000 | \+3 730 000 |
 | FSPOEIE | 192 ► |  | \+268 814 | \+268 814 |  |  | \+268 814 | \+268 814 |
 | Transferts sortants |  | -337 389 | -137 296 | -474 685 |  | -43 564 | -474 685 | -518 249 |
 | Activité "médailles du tourisme" | ► 218 | -55 720 | -23 367 | -79 087 |  |  | -79 087 | -79 087 |
@@ -1094,11 +1094,11 @@ TRANSFERTS EN ETPT
 | Commissariat aux communications électroniques de défense | 152 ► | \+1 |  |
 | Commissariat aux communications électroniques de défense | 176 ► | \+5 |  |
 | Commissariat aux communications électroniques de défense | 310 ► | \+4 |  |
-| + transfert ETPT du Guichet Entreprises à l’INPI – échanges en cours sur le nombre d’ETPT à transférer | 134 ► |  | \+10 |
+| transfert ETPT du Guichet Entreprises à l’INPI – échanges en cours sur le nombre d’ETPT à transférer | 134 ► |  | \+10 |
 | Transferts sortants |  | -15 |  |
 | Activité "médailles du tourisme" | ► 218 | -1 |  |
 | Transferts des agents dans le cadre de la création des SGC en Outre-mer (DIECCTE - entreprises) | ► 354 | -3 |  |
-| + transfert ETPT du Guichet Entreprises à l’INPI – échanges en cours sur le nombre d’ETPT à transférer | ► 134 | -10 |  |
+| transfert ETPT du Guichet Entreprises à l’INPI – échanges en cours sur le nombre d’ETPT à transférer | ► 134 | -10 |  |
 | OTE Guyane - emplois DATE | ► 354 | -1 |  |
 <!-- /tableau -->
 
@@ -4277,9 +4277,9 @@ MODIFICATIONS DE MAQUETTE
 | --- | --- | --- | --- |
 | LFI 2020 en périmètre 2020 | \+401 080 259 | \+403 480 259 |  |
 | Entrée dans le périmètre du programme 305 | \+19 152 180 | \+19 152 180 |  |
-| + depuis 159 / Expertise, information géographique et météorologi | \+19 152 180 | \+19 152 180 | Vers action 04 Économie sociale, solildaire et responsable |
+| depuis 159 / Expertise, information géographique et météorologi | \+19 152 180 | \+19 152 180 | Vers action 04 Économie sociale, solildaire et responsable |
 | Sortie du périmètre du programme 305 | -17 905 040 | -17 905 040 |  |
-| + vers 156 / Gestion fiscale et financière de l'État et du secteur public local | -17 905 040 | -17 905 040 | T2 de la DLF vers action 10 p.156 |
+| vers 156 / Gestion fiscale et financière de l'État et du secteur public local | -17 905 040 | -17 905 040 | T2 de la DLF vers action 10 p.156 |
 | LFI 2020 en périmètre 2021 | \+402 327 399 | \+404 727 399 |  |
 <!-- /tableau -->
 

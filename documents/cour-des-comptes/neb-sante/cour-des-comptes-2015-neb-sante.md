@@ -48,8 +48,8 @@ COUR DES COMPTES
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montants en exécution hors |  |  |  | 1,50 |  |  |  |  |  |  |  |  |
 | + |  |  |  |  |  | 1,39 |  |  |  | 1,39 |  | 2015 |
-| PIA |  |  |  | 1,40 |  |  |  |  |  |  |  | 2014 |
-| + (en Md€) : | 0,4 % du budget |  |  | 1,30 | 1,28 |  |  | 1,25 |  |  |  |  |
+| PIA (en Md€) : |  |  |  | 1,40 |  |  |  |  |  |  |  | 2014 |
+| + | 0,4 % du budget |  |  | 1,30 | 1,28 |  |  | 1,25 |  |  |  |  |
 |  | général hors & D | R |  | 1,20 1,10 | AE |  |  |  | CP |  |  |  |
 | Passage de la LFI à l'exécution budgétaire (en | 1,40 1,20 |  |  | \+0,01 | -0,01 | -0,04 | \+0,09 |  |  |  |  |  |
 | + | 1,00 |  |  |  |  |  |  |  |  |  |  |  |
@@ -1059,24 +1059,24 @@ Tableau n° 22 : Evolution des dépenses d’intervention du programme
 | Dépenses de guichet | 0 | 0 | 0 |
 | Dépenses discrétionnaires conventions avec des établissements publics administratifs ou |  |  |  |
 | scientifiques | 620 529 | 578 000 |  |
-| + conventions avec associations | 132 000 | 140 234 |  |
+| conventions avec associations | 132 000 | 140 234 |  |
 | dont avec la fédération hospitalière de France | 70 000 | 140 234 |  |
-| + subventions à des associations (réserves parlementaires incluses) | 18 413 034 | 17 345 226 | 15 315 441 |
+| subventions à des associations (réserves parlementaires incluses) | 18 413 034 | 17 345 226 | 15 315 441 |
 | dont réserves parlementaires |  |  | 1 025 850 |
-| + dotations à la HAS | 4 768 000 | 11 011 200 | 0 |
-| + dotation à l'agence de santé de Wallis et Futuna | 25 970 000 | 28 970 000 | 56 837 835 |
-| + subventions à des EPA et EPSCP | 138 979 753 | 159 491 256 | 12 569 413 |
+| dotations à la HAS | 4 768 000 | 11 011 200 | 0 |
+| dotation à l'agence de santé de Wallis et Futuna | 25 970 000 | 28 970 000 | 56 837 835 |
+| subventions à des EPA et EPSCP | 138 979 753 | 159 491 256 | 12 569 413 |
 | dont ONIAM (frais de justice) | 4 700 000 | 1 500 000 | 5 252 312 |
 | dont comités de protection des personnes | 1 215 991 | 3 443 426 | 3 199 083 |
 | dont dotations aux ARS pour la formation médicale | 127 164 965 | 146 716 394 | 0 |
 | dont dotations à des agences sanitaires et des organismes scientifiques pour la réalisation d'études et de recherce | 5 898 797 | 7 282 850 | 3 158 018 |
-| + dotations à des GIP | 2 523 000 | 2 676 214 | 5 470 525 |
+| dotations à des GIP | 2 523 000 | 2 676 214 | 5 470 525 |
 | dont ASIP | 658 000 | 1 598 314 | 1 801 000 |
-| + dotations à des établissements hospitaliers (réalisation d'études et de recherche) | 1 230 628 | 1 116 846 | 1 715 500 |
+| dotations à des établissements hospitaliers (réalisation d'études et de recherche) | 1 230 628 | 1 116 846 | 1 715 500 |
 | dont réserves parlementaires |  |  | 209 000 |
-| + dotation au fonds d'intervention régionale | 138 084 274 | 122 286 758 | 123 346 897 |
+| dotation au fonds d'intervention régionale | 138 084 274 | 122 286 758 | 123 346 897 |
 | dont Fonds concours "emprunts toxiques" |  |  | 9 000 000 |
-| + autres dépenses | 891 387 | 834 826 | 857 512 |
+| autres dépenses | 891 387 | 834 826 | 857 512 |
 | dont organismes internationaux |  |  | 618 012 |
 | Total | 331 612 605 | 344 450 560 | 216 113 123 |
 | Total des dépenses d’intervention | 331 612 605 | 344 450 560 | 216 113 123 |

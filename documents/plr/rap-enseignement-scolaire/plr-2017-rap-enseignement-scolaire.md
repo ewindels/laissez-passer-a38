@@ -4595,12 +4595,12 @@ Les valeurs de réalisation de l'année 2017 (année scolaire 2016-2017) seront 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 80,3 | 81,6 | 82 | 81,6 | 81,6 | 84 |
-| + b) élèves se déclarant handicapés | % | 58,8 | 61,9 | 65 | 61,9 | 61,9 | 70 |
+| b) élèves se déclarant handicapés | % | 58,8 | 61,9 | 65 | 61,9 | 61,9 | 70 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 12.8 | 17,8 | 14 | 17,8 | 17,8 | 16,5 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 22,6 | 20,5 | 20 | 20,5 | 20,5 | 12 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  |  |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 27,2 | 26,9 | 25 | 26,9 | 26,9 | 25 |
-| + b) élèves se déclarant handicapés | % | 34,7 | 40,6 | 30 | 40,6 | 40,6 | 30 |
+| b) élèves se déclarant handicapés | % | 34,7 | 40,6 | 30 | 40,6 | 40,6 | 30 |
 <!-- /tableau -->
 
 <!-- p. 131 -->
@@ -10149,7 +10149,7 @@ En 2017, les dépenses totales d’action sociale de l’ensemble des personnels
 | --- | --- | --- |
 | enfants handicapés séjours enfants | 4 727 | 8 972 583 |
 | + | 5 454 | 1 341 523 |
-| + aides au logement environnement privé et professionnel | 1 792 | 1 647 430 |
+| aides au logement environnement privé et professionnel | 1 792 | 1 647 430 |
 | + | 3 605 | 1 215 274 |
 | aide à l'enfance et aux études vacances, culture et loisirs | 6 510 | 2 888 665 |
 | + | 9 903 | 1 100 505 |

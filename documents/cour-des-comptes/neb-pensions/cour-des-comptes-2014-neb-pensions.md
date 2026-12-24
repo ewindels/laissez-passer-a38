@@ -518,7 +518,7 @@ Tableau n°9 : Recettes du programme 741
 | dont Orange S.A. | 157 | 156 | 194 | 151 | -43 |
 | dont La Poste S.A. | 270 | 271 | 270 | 269 | -1 |
 | dont budgets annexes | 26 | 27 | 28 | 28 | 0 |
-| + contributions employeurs | 43 449 | 45 306 | 46 589 | 46 300 | -289 |
+| contributions employeurs | 43 449 | 45 306 | 46 589 | 46 300 | -289 |
 | dont civils (État) | 26 736 | 27 842 | 29 230 | 28 999 | -231 |
 | dont civils (établissements publics + collectivités locales) | 5 168 | 5 721 | 5 806 | 5 792 | -14 |
 | dont militaires (État) | 9 307 | 9 480 | 9 422 | 9 367 | -55 |
@@ -527,11 +527,11 @@ Tableau n°9 : Recettes du programme 741
 | dont La Poste S.A. | 1 192 | 1 207 | 1 098 | 1 098 | 0 |
 | dont budgets annexes | 212 | 222 | 228 | 230 | 2 |
 | ATI | 149 | 144 | 142 | 146 | 4 |
-| + validations de services | 110 | 92 | 110 | 69 | -41 |
-| + rachats d'études | 4 | 4 | 4 | 4 | 0 |
-| + compensations | 10 | 15 | 0 | 1 | 1 |
+| validations de services | 110 | 92 | 110 | 69 | -41 |
+| rachats d'études | 4 | 4 | 4 | 4 | 0 |
+| compensations | 10 | 15 | 0 | 1 | 1 |
 | FSV | 1 | 1 | 1 | 1 | 0 |
-| + indus | 8 | 12 | 20 | 23 | 3 |
+| indus | 8 | 12 | 20 | 23 | 3 |
 | CNRACL | 543 | 534 | 562,1 | 581 | 19 |
 | Autres | 350 | 6 | 0 | 3 | 3 |
 | Total recettes P.741 | 49 860 | 51 538 | 53 111 | 52 785 | -326 |

@@ -6599,9 +6599,9 @@ IMPACT DE LA HAUSSE DE TICPE SUR LES CARBURANTS POUR DEUX MÉNAGES-TYPES
 | Budget annuel de carburant en 2017 (en euros) | 1 016 | 907 |
 | TICPE acquittées en 2017 (en euros) | 443,4 | 429,46 |
 | TICPE acquittées en 2018 (en euros) | 494,51 | 450,71 |
-| + augmentation par rapport à 2017 | \+ 51,11 | \+ 21,25 |
+| augmentation par rapport à 2017 | \+ 51,11 | \+ 21,25 |
 | TICPE acquittées en 2022 (en euros) | 651,26 | 513,48 |
-| + augmentation en euros par rapport à 2017 | \+ 207,86 | \+ 84,02 |
+| augmentation en euros par rapport à 2017 | \+ 207,86 | \+ 84,02 |
 <!-- /tableau -->
 
 * Sur la base d’un prix TTC au 15 septembre 2017. Source : commission des finances.
@@ -16104,8 +16104,8 @@ STABILITÉ DU PLAFOND DE 60 TAXES AFFECTÉES
 | Article 232 du CGI | Agence nationale de l’habitat (ANAH) | 21 000 |
 | 1° de l’article L. 342-21 du code de la construction et de l’habitation | Agence nationale de contrôle du logement social | 6 450 |
 | 2° de l’article L. 342-21 du code de la construction et de l’habitation | Agence nationale de contrôle du logement social | 11 334 |
-| + b du III de l’article 158 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 | Agence nationale des fréquences | 2 850 |
-| + a du III de l’article 158 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 | Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) | 2 000 |
+| b du III de l’article 158 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 | Agence nationale des fréquences | 2 850 |
+| a du III de l’article 158 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 | Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) | 2 000 |
 | I de l’article L. 5141-8 du code de la santé publique | ANSES | 4 000 |
 | II de l’article L. 5141-8 du code de la santé publique | ANSES | 4 500 |
 | Article 130 de la loi n° 2006-1666 du 21 décembre 2006 de finances pour 2007 | ANSES | 15 000 |
@@ -16125,7 +16125,7 @@ STABILITÉ DU PLAFOND DE 60 TAXES AFFECTÉES
 | Article 1609 nonies G du CGI | Fonds national d’aide au logement | 45 000 |
 | Article 224 du code des douanes | Conservatoire de l’espace littoral et des rivages lacustres (CELRL) | 38 500 |
 | F de l’article 71 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003) | Centre d’étude et de recherche de l’industrie du béton (CERIB) ; Centre technique de matériaux naturels de construction (CTMNC) | 14 000 |
-| + a de l’article 1609 undecies du CGI b de l’article 1609 undecies du CGI | Centre national du livre (CNL) | 5 300 |
+| a de l’article 1609 undecies du CGI b de l’article 1609 undecies du CGI | Centre national du livre (CNL) | 5 300 |
 |  | CNL | 29 400 |
 | Article 76 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003) | Centre national de la chanson, des variétés et du jazz (CNV) | 50 000 |
 | Article 1604 du CGI | Chambres d’agriculture | 292 000 |

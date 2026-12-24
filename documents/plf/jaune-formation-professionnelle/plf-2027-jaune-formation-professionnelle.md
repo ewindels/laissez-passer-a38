@@ -687,25 +687,25 @@ en millions d'euros
 | Autres ressources | 82 | 16 | 32 | 16 |  |
 | TOTAL RESSOURCES | 15 010 | 12 922 | 13 065 | 12 663 | 12 724 |
 | (Régions) Investisement des CFA | 180 | 180 | 180 | 180 | 90 |
-| + (Régions) Fonctionnement des CFA | 138 | 138 | 88 | 88 | 44 |
-| + (CNFPT) Apprentissage | 11 | 13 | 10 | 5 | - |
-| + (AKTO) St Pierre et Miquelon | 0,3 | 0,3 | 0,4 | 0,4 | 0,4 |
+| (Régions) Fonctionnement des CFA | 138 | 138 | 88 | 88 | 44 |
+| (CNFPT) Apprentissage | 11 | 13 | 10 | 5 | - |
+| (AKTO) St Pierre et Miquelon | 0,3 | 0,3 | 0,4 | 0,4 | 0,4 |
 | (AFDAS) Intermittents du spectacle | 57 | 61 | 62 | 61 | 62 |
-| + (CCCA BTP / CONSTRUCTYS) Cotisation BTP | 72 | 75 | 78 | 80 | 83 |
-| + (FAF Non-salariés) | 337 | 335 | 360 | 341 | 349 |
-| + (AT-PRO) C2P-FIPU |  |  | 26 | 32 | 47 |
+| (CCCA BTP / CONSTRUCTYS) Cotisation BTP | 72 | 75 | 78 | 80 | 83 |
+| (FAF Non-salariés) | 337 | 335 | 360 | 341 | 349 |
+| (AT-PRO) C2P-FIPU |  |  | 26 | 32 | 47 |
 | (Etat) PIC demandeurs d'emploi | 1 684 | 800 | 800 | 800 | 527 |
-| + (OPCO) Plan de développement des compétences <50 | 566 | 554 | 550 | 550 | 521 |
+| (OPCO) Plan de développement des compétences <50 | 566 | 554 | 550 | 550 | 521 |
 | dont versements tardifs sur reprise excédents | 14 |  | - |  |  |
-| + (AT-PRO) Projet de transition professionnelle | 537 | 612 | 433 | 435 | 435 |
+| (AT-PRO) Projet de transition professionnelle | 537 | 612 | 433 | 435 | 435 |
 | dont versements tardifs / reprise excédents | 28 | 111 | - |  |  |
-| + (OPCO) Périodes de reconversion |  |  |  |  | 68 |
-| + (OPCO) Contributions conventionnelles de branche |  |  |  |  | 52 |
-| + (CDC) Compte personnel de formation | 2 086 | 1 839 | 1 898 | 1 815 | 1 359 |
+| (OPCO) Périodes de reconversion |  |  |  |  | 68 |
+| (OPCO) Contributions conventionnelles de branche |  |  |  |  | 52 |
+| (CDC) Compte personnel de formation | 2 086 | 1 839 | 1 898 | 1 815 | 1 359 |
 | (Opérateurs CEP) Conseil en évolution professionnelle | 68 | 73 | 91 | 92 | 100 |
-| + (ASP) Permis de conduire | 37 | 38 | 38 | 36 | 5 |
-| + (OPCO) Actions alternance | 3 689 | 3 627 | 3 600 | 3 600 | 3 600 |
-| + (OPCO) Péréquation alternance | 6 063 | 6 290 | 5 445 | 4 859 | 4 648 |
+| (ASP) Permis de conduire | 37 | 38 | 38 | 36 | 5 |
+| (OPCO) Actions alternance | 3 689 | 3 627 | 3 600 | 3 600 | 3 600 |
+| (OPCO) Péréquation alternance | 6 063 | 6 290 | 5 445 | 4 859 | 4 648 |
 | (OPCO) Compensation nouveau régime TVA |  |  |  |  | 160 |
 | Fonctionnement France compétences | 20 | 21 | 21 | 23 | 25 |
 | Charges financières | 9 | 9 | 6 | 16 | 30 |
@@ -3355,12 +3355,12 @@ Parmi le tertiaire « Autres », on trouve l'ensemble des activités financière
 | Secteur professionnel | Estimation du volume des contrats d'apprentissage débutés dans l'année › 2018 | Estimation du volume des contrats d'apprentissage débutés dans l'année › 2025 |
 | --- | --- | --- |
 | construction | 49 555 | 84 938 |
-| + commerce et réparation d’automobiles et de motocycles | 63 014 | 182 246 |
-| + industrie | 65 462 | 109 678 |
-| + hébergement-restauration | 30 284 | 79 166 |
+| commerce et réparation d’automobiles et de motocycles | 63 014 | 182 246 |
+| industrie | 65 462 | 109 678 |
+| hébergement-restauration | 30 284 | 79 166 |
 | agriculture, sylviculture et pêche | 10 706 | 18 142 |
-| + enseignement, santé humaine et action sociale, administration publique | 6 118 | 70 919 |
-| + autres, dont : | 80 756 | 279 554 |
+| enseignement, santé humaine et action sociale, administration publique | 6 118 | 70 919 |
+| autres, dont : | 80 756 | 279 554 |
 | - activités financières et d'assurance | 9 483 | 32 161 |
 | - activités scientifiques et techniques, services administratifs |  |  |
 | et de soutien | 27 836 | 111 327 |

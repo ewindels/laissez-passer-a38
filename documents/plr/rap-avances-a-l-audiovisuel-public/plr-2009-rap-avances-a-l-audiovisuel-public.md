@@ -1478,8 +1478,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 |  | Salaires et traitements |  |  | 13 578 036 | 13 436 968 |
 |  | Charges sociales |  |  | 5 902 186 | 5 753 811 |
 |  | Dotations d'exploitation sur programmes |  |  | 100 517 636 | 90 949 113 |
-| + | sur immobilisations |  |  | 1 470 410 | 1 506 820 |
-| + | sur actif circulant |  |  | 525 054 | 859 457 |
+|  | sur immobilisations |  |  | 1 470 410 | 1 506 820 |
+|  | sur actif circulant |  |  | 525 054 | 859 457 |
 | + |  | pour risques et charges | 1 201 655 |  | 769 095 |
 |  |  | Cotisations GEIE | 50 984 908 |  | 49 998 774 |
 |  |  | Autres charges de gestion courante | 10 369 761 |  | 9 153 913 |
@@ -3438,30 +3438,30 @@ Le passif détaillé
 | Devise : Euro | Devise : Euro | Au 31/12/2009 | Au 31/12/2008 | Variation |
 | --- | --- | --- | --- | --- |
 |  | w TOTAL DOTATIONS | 64 307 692 | 64 307 692 |  |
-| + | w DOTATION | 15 096 950 | 15 096 950 |  |
-| + | w COMPLEMENT DE DOTATION (ETAT) | 48 527 772 | 48 527 772 |  |
-| + CAPITAUX PROPRES | w COMPLEMENT DE DOTATION (Autres Organismes) | 682 969 | 682 969 |  |
+|  | w DOTATION | 15 096 950 | 15 096 950 |  |
+|  | w COMPLEMENT DE DOTATION (ETAT) | 48 527 772 | 48 527 772 |  |
+| CAPITAUX PROPRES | w COMPLEMENT DE DOTATION (Autres Organismes) | 682 969 | 682 969 |  |
 |  | w TOTAL APPORTS | 19 673 294 | 13 507 970 | 45,60% |
-| + | w RÉSERVES PLUS VALUES A LT | 1 894 348 | 1 894 348 |  |
-| + | w REPORT A NOUVEAU | -8 849 011 | -10 707 627 | 17,40% |
-| + | w RÉSULTAT DE L'EXERCICE | 1 219 873 | 1 858 616 | -34,40% |
+|  | w RÉSERVES PLUS VALUES A LT | 1 894 348 | 1 894 348 |  |
+|  | w REPORT A NOUVEAU | -8 849 011 | -10 707 627 | 17,40% |
+|  | w RÉSULTAT DE L'EXERCICE | 1 219 873 | 1 858 616 | -34,40% |
 |  | w SUBVENTIONS D'INVESTISSEMENT | 22 508 294 | 17 769 153 | 26,70% |
-| + | w PROVISIONS RÉGLEMENTÉES | 2 899 790 | 2 693 480 | 7,66% |
+|  | w PROVISIONS RÉGLEMENTÉES | 2 899 790 | 2 693 480 | 7,66% |
 |  | TOTAL I | 83 980 987 | 77 815 662 | 7,90% |
 | › PROV. RISQ | w PROVISIONS POUR RISQUES | 4 376 651 | 4 486 890 | -2,50% |
-| + | w PROVISIONS POUR CHARGES | 17 226 081 | 16 296 907 | 5,70% |
+| › | w PROVISIONS POUR CHARGES | 17 226 081 | 16 296 907 | 5,70% |
 |  | TOTAL II | 21 602 732 | 20 783 797 | 3,90% |
 |  | w DETTES FINANCIERES |  |  | - |
 |  | w EMPRUNTS ET DETTES AUPRÈS DES ÉTABLISSEMENTS FINANCIERS | 0 | 0 | - |
-| + | w EMPRUNTS ET DETTES FINANCIÈRES DIVERS (3) | 0 | 0 | - |
-| + | w AVANCES ET ACOMPTES REÇUS SUR COMMANDES EN-COURS | 0 | 0 | - |
+|  | w EMPRUNTS ET DETTES FINANCIÈRES DIVERS (3) | 0 | 0 | - |
+|  | w AVANCES ET ACOMPTES REÇUS SUR COMMANDES EN-COURS | 0 | 0 | - |
 | DETTES (1) | w DETTES D'EXPLOITATION |  |  |  |
 |  | w DETTES FOURNISSEURS ET COMPTES RATTACHES | 6 345 523 | 7 521 199 | -15,60% |
-| + | w DETTES FISCALES ET SOCIALES w DETTES DIVERSES | 13 559 439 | 13 866 955 | -2,20% |
-| + | w DETTES SUR IMMOBILISATIONS | 5 347 485 | 8 600 271 | -37,80% |
-| + | w AUTRES DETTES | 2 347 515 | 2 192 321 | 7,10% |
+|  | w DETTES FISCALES ET SOCIALES w DETTES DIVERSES | 13 559 439 | 13 866 955 | -2,20% |
+|  | w DETTES SUR IMMOBILISATIONS | 5 347 485 | 8 600 271 | -37,80% |
+|  | w AUTRES DETTES | 2 347 515 | 2 192 321 | 7,10% |
 |  | w FSER | 0 | 0 | - |
-| + RÉGUL | w PRODUITS CONSTATES D'AVANCE (1) | 1 567 249 | 999 836 | 56,80% |
+| RÉGUL | w PRODUITS CONSTATES D'AVANCE (1) | 1 567 249 | 999 836 | 56,80% |
 |  | TOTAL III | 29 167 210 | 33 180 582 | -12,10% |
 | w ÉCARTS DE CONVERSION ACTIF |  |  |  |  |
 |  | TOTAL GÉNÉRAL | 134 750 929 | 131 780 041 | 2,30% |

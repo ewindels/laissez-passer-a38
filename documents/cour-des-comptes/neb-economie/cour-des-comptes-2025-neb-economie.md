@@ -411,13 +411,13 @@ Tableau n° 3 :  principales évolutions des crédits adoptées par amendement a
 |  |  |  |  |  | Recensement de la |
 | n°II-848 n° II-970 |  | Gouvernement | 0,0 | 2 | population en Nouvelle-Calédonie (INSEE) |
 |  | Gouvernement |  | 15,0 | 15,0 | Missions d'aménagement du territoire de la Poste |
-| + n° II-849 n° II-1153 | Gouvernement |  | 10,0 | 10,0 | Économie sociale, solidaire et responsable |
+| n° II-849 n° II-1153 | Gouvernement |  | 10,0 | 10,0 | Économie sociale, solidaire et responsable |
 |  | Gouvernement |  | 1,2 | 1,2 | Renforcement des moyens de la DGCCRF |
-| + n° II-1152 n° II-310 | Gouvernement |  | 1,0 | 1,0 | Subvention à Atout France |
+| n° II-1152 n° II-310 | Gouvernement |  | 1,0 | 1,0 | Subvention à Atout France |
 |  | Sénat |  | 13,9 | 13,9 | Conseillers numériques « France Service » |
-| + n° II-308 n°II-313 | Sénat |  | 9,0 | 9,0 | Pôles de compétitivité |
+| n° II-308 n°II-313 | Sénat |  | 9,0 | 9,0 | Pôles de compétitivité |
 |  | Sénat |  | 1,3 | 1,3 | Patrimoine vivant |
-| + n° II-28 | Sénat |  | 37,5 |  | Financement de la fibre optique à Mayotte |
+| n° II-28 | Sénat |  | 37,5 |  | Financement de la fibre optique à Mayotte |
 |  |  |  |  |  | Mesure de redressement des |
 | n°II-2187 |  | Gouvernement | -26,6 | -26,6 | finances publiques (complément du II-820) |
 |  | Assemblée Nationale |  | 1 | 1 | French tech - Tremplin |

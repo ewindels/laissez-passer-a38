@@ -4766,10 +4766,10 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 41,2 | 42,6 |  |  | nd |  |
 | dont commerces de détail (a’) | nombre étab./1000h | 5,9 | 6,4 |  |  | nd |  |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 70,7 | 74,0 |  |  | nd |  |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 70,7 | 74,0 |  |  | nd |  |
 | dont commerces de détail (b’) | nombre étab./1000h | 9,4 | 9,6 |  |  | nd |  |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -29,5 | -31,4 | -20 | -25 | nd | -18 |
-| + écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,5 | 3,2 | -1,3 | -3 | nd | -1 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -29,5 | -31,4 | -20 | -25 | nd | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,5 | 3,2 | -1,3 | -3 | nd | -1 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -5650,10 +5650,10 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
-| ACSE - Agence nationale pour la |  | 116 |  |  |  | 115 |  |  |  | 113 |  |  |
-| + cohésion sociale et l’égalité des chances |  | 116 |  |  |  | 115 |  |  |  | 113 |  |  |
-| ANRU - Agence nationale pour la |  | 88 |  |  |  | 83 |  |  |  | 85 |  |  |
-| + rénovation urbaine |  | 88 |  |  |  | 83 |  |  |  | 85 |  |  |
+| ACSE - Agence nationale pour la cohésion sociale et l’égalité des chances |  | 116 |  |  |  | 115 |  |  |  | 113 |  |  |
+| + |  | 116 |  |  |  | 115 |  |  |  | 113 |  |  |
+| ANRU - Agence nationale pour la rénovation urbaine |  | 88 |  |  |  | 83 |  |  |  | 85 |  |  |
+| + |  | 88 |  |  |  | 83 |  |  |  | 85 |  |  |
 | Total ETP |  | 204 |  |  |  | 198 |  |  |  | 198 |  |  |
 | Total ETPT |  | 204 |  |  |  | 198 |  |  |  | 198 |  |  |
 <!-- /tableau -->

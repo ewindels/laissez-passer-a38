@@ -9247,8 +9247,8 @@ Pour traduire et mesurer efficacement, par les indicateurs, les résultats de l�
 | + |  | 21 408 765 | 513 776 |  |  |  | 21 922 541 |  |
 | 03 | Gestion centrale et organismes extérieurs (libellé modifié) | 255 164 532 | 170 730 134 | 480 000 |  |  | 426 374 666 | 428 015 866 |
 | + |  | 259 532 496 | 362 601 858 | 954 617 751 | 2 556 254 |  | 1 579 308 678 |  |
-| › | 03-01 Gestion centrale - programme | 211 634 327 | 170 209 634 | 480 000 |  |  | 382 323 961 | 383 965 161 |
-| + | "Soutien de la politique de la défense" | 216 246 599 | 362 245 590 | 954 617 751 | 2 556 254 |  | 1 535 666 513 |  |
+| › | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 211 634 327 | 170 209 634 | 480 000 |  |  | 382 323 961 | 383 965 161 |
+| + |  | 216 246 599 | 362 245 590 | 954 617 751 | 2 556 254 |  | 1 535 666 513 |  |
 | › | 03-02 Soutien - autres programmes | 10 799 941 |  |  |  |  | 10 799 941 | 10 799 941 |
 | + |  | 9 614 300 | 147 016 |  |  |  | 9 761 316 |  |
 | › | 03-03 Gestion du personnel civil des organismes extérieurs (nouveau) | 32 730 264 | 520 500 |  |  |  | 33 250 764 | 33 250 764 |
@@ -9319,8 +9319,8 @@ Consommations sur le titre 4 : 1 097
 | + |  | 21 408 765 | 503 010 |  |  |  | 21 911 775 |  |
 | 03 | Gestion centrale et organismes extérieurs (libellé modifié) | 255 164 532 | 228 077 726 | 1 513 496 | 2 712 160 |  | 487 467 914 | 489 109 114 |
 | + |  | 259 532 496 | 214 540 292 | 2 249 386 | 3 133 470 |  | 479 455 963 |  |
-| › | 03-01 Gestion centrale - programme | 211 634 327 | 227 557 226 | 1 513 496 | 2 712 160 |  | 443 417 209 | 445 058 409 |
-| + | "Soutien de la politique de la défense" | 216 246 599 | 214 260 560 | 2 249 386 | 3 133 470 |  | 435 890 334 |  |
+| › | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 211 634 327 | 227 557 226 | 1 513 496 | 2 712 160 |  | 443 417 209 | 445 058 409 |
+| + |  | 216 246 599 | 214 260 560 | 2 249 386 | 3 133 470 |  | 435 890 334 |  |
 | › | 03-02 Soutien - autres programmes | 10 799 941 |  |  |  |  | 10 799 941 | 10 799 941 |
 | + |  | 9 614 300 | 89 297 |  |  |  | 9 703 597 |  |
 | › | 03-03 Gestion du personnel civil des organismes extérieurs (nouveau) | 32 730 264 | 520 500 |  |  |  | 33 250 764 | 33 250 764 |
@@ -9395,8 +9395,8 @@ Consommations sur le titre 4 : 1 097
 | + |  | 21 580 129 | 1 159 664 |  |  |  |  | 22 739 793 |
 | › 03 | Gestion centrale et organismes extérieurs (libellé modifié) | 214 600 780 | 181 644 641 | 2 438 360 |  |  | 398 683 781 | 400 549 826 |
 | + |  | 224 114 441 | 179 496 811 | -8 257 707 | 2 206 359 |  |  | 395 121 990 |
-|  | 03-01 Gestion centrale - programme | 204 117 918 | 181 644 641 | 2 438 360 |  |  | 388 200 919 | 390 066 964 |
-| + | "Soutien de la politique de la défense" | 215 714 361 | 179 203 949 | -8 306 600 | 2 206 359 |  |  | 386 380 155 |
+|  | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 204 117 918 | 181 644 641 | 2 438 360 |  |  | 388 200 919 | 390 066 964 |
+| + |  | 215 714 361 | 179 203 949 | -8 306 600 | 2 206 359 |  |  | 386 380 155 |
 |  | 03-02 Soutien - autres programmes | 10 482 862 |  |  |  |  | 10 482 862 | 10 482 862 |
 | + |  | 8 400 080 | 292 862 | 48 893 |  |  |  | 8 741 835 |
 | › 04 | Politique immobilière | 252 517 765 | 329 076 357 | 670 545 974 | 205 379 |  | 1 252 345 475 | 1 252 895 475 |
@@ -10210,8 +10210,8 @@ A l'issue de l'année 2011, le ratio d'occupation calculé sur 21 emprises, majo
 | + |  | 21 408 765 | 513 776 | 21 922 541 | 21 408 765 | 503 010 | 21 911 775 |
 | 03 | Gestion centrale et organismes extérieurs (libellé modifié) | 255 164 532 | 171 210 134 | 428 015 866 | 255 164 532 | 232 303 382 | 489 109 114 |
 | + |  | 259 532 496 | 1 319 776 182 | 1 579 308 678 | 259 532 496 | 219 923 467 | 479 455 963 |
-| › | 03-01 Gestion centrale - programme | 211 634 327 | 170 689 634 | 383 965 161 | 211 634 327 | 231 782 882 | 445 058 409 |
-| + | "Soutien de la politique de la défense" | 216 246 599 | 1 319 419 914 | 1 535 666 513 | 216 246 599 | 219 643 735 | 435 890 334 |
+| › | 03-01 Gestion centrale - programme "Soutien de la politique de la défense" | 211 634 327 | 170 689 634 | 383 965 161 | 211 634 327 | 231 782 882 | 445 058 409 |
+| + |  | 216 246 599 | 1 319 419 914 | 1 535 666 513 | 216 246 599 | 219 643 735 | 435 890 334 |
 | › | 03-02 Soutien - autres programmes | 10 799 941 | 0 | 10 799 941 | 10 799 941 | 0 | 10 799 941 |
 | + |  | 9 614 300 | 147 016 | 9 761 316 | 9 614 300 | 89 297 | 9 703 597 |
 | › | 03-03 Gestion du personnel civil des organismes extérieurs (nouveau) | 32 730 264 | 520 500 | 33 250 764 | 32 730 264 | 520 500 | 33 250 764 |
@@ -15563,8 +15563,8 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | 16 049 229 | 850 195 |  |  | 16 899 424 |  |
 |  | 11-95 Soutien - Expérimentation Air | 51 640 541 | 960 000 |  |  | 52 600 541 | 52 600 541 |
 | + |  | 46 550 327 | 1 709 766 |  |  | 48 260 093 |  |
-| › 12 | Parts étrangères et programmes |  |  |  |  |  | 1 700 000 |
-| + | civils |  | -1 049 199 | -2 067 158 |  | -3 116 357 |  |
+| › 12 | Parts étrangères et programmes civils |  |  |  |  |  | 1 700 000 |
+| + |  |  | -1 049 199 | -2 067 158 |  | -3 116 357 |  |
 | › 12-96 | Parts étrangères |  | -1 148 558 | -15 175 |  | -1 163 733 |  |
 | › 12-97 | Programmes civils |  | 99 359 | -2 051 983 |  | -1 952 624 | 1 700 000 |
 | Total des AE prévues en LFI |  | 1 869 692 673 | 2 364 808 251 | 8 957 431 968 | 1 720 000 | 13 193 652 892 | 13 270 635 422 |
@@ -15733,8 +15733,8 @@ Parmi les commandes majeures en 2011 participant au maintien des compétences in
 | + |  | 16 049 229 | 866 599 |  |  | 16 915 828 |  |
 |  | 11-95 Soutien - Expérimentation Air | 51 640 541 | 960 000 |  |  | 52 600 541 | 52 600 541 |
 | + |  | 46 550 327 | 1 636 428 |  |  | 48 186 755 |  |
-| › 12 | Parts étrangères et programmes |  |  |  |  |  | 1 700 000 |
-| + | civils |  | 10 573 589 | 39 454 041 |  | 50 027 630 |  |
+| › 12 | Parts étrangères et programmes civils |  |  |  |  |  | 1 700 000 |
+| + |  |  | 10 573 589 | 39 454 041 |  | 50 027 630 |  |
 | › 12-96 | Parts étrangères |  | -871 838 | 60 461 |  | -811 377 |  |
 | › 12-97 | Programmes civils |  | 11 445 427 | 39 393 580 |  | 50 839 007 | 1 700 000 |
 | Total des CP prévus en LFI |  | 1 869 692 673 | 1 019 115 969 | 7 821 524 867 | 1 720 000 | 10 712 053 509 | 10 789 036 039 |
@@ -16752,8 +16752,8 @@ S’agissant des intérêts moratoires, les résultats 2011 montrent une amélio
 | › 07-34 | Communiquer - Poste radio VHF 4ème génération (PR4G-VS4-IP) |  | 327 281 | 327 281 |  | 2 050 162 | 2 050 162 |
 |  | 07-35 Communiquer - Autres opérations |  | 504 950 292 | 505 747 333 |  | 53 186 526 | 53 983 567 |
 | + |  |  | 322 925 721 | 322 925 721 |  | 253 997 544 | 253 997 544 |
-|  | 07-36 Communiquer - CONTACT |  | 32 870 000 | 32 870 000 |  |  |  |
-| + | (nouveau) |  | 20 443 724 | 20 443 724 |  | 1 392 995 | 1 392 995 |
+|  | 07-36 Communiquer - CONTACT (nouveau) |  | 32 870 000 | 32 870 000 |  |  |  |
+| + |  |  | 20 443 724 | 20 443 724 |  | 1 392 995 | 1 392 995 |
 |  | 07-38 Renseigner, surveiller, acquérir et reconnaître - HELIOS II |  | 7 100 000 | 7 100 000 |  | 4 288 475 | 4 288 475 |
 | + |  |  | 2 049 436 | 2 049 436 |  | 3 566 311 | 3 566 311 |
 |  | 07-39 Renseigner, surveiller, acquérir et reconnaître - Autres opérations |  | 522 638 528 | 522 638 528 |  | 149 313 022 | 149 313 022 |

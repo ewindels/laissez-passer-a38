@@ -5440,9 +5440,9 @@ Il est précisé que :
 | › IV. Droits d'enregistrement | 21 | 1 689 | 1560 | 1 267 | 1 298 | 1 363 | 1 382 | 1 339 | 1 904 | 1 581 | -16,9% |
 | › V. Impôts divers (5) 3 | 22 | 29 | 24 | 17 | 11 | 238 | 314 | 384 | 579 | 698 | 20,7% |
 | › VI. Impôt de solidarité sur la fortune 4 | 23 | 270 | 273 | 257 | 251 | 252 | 279 | 358 | 1 163 | 967 | -16,9% |
-| + c) Pénalités appliquées (tous impôts) |  | 474 | 450 | 441 | 443 | 463 | 532 | 587 | 1 056 | 1 303 | 23,4% |
-| › Récapitulation des résultats du contrôle sur |  | 5 921 | 5 620 | 4 774 | 5 159 | 5131 | 5292 | 5 821 | 7 357 | 7 456 | 1,3% |
-| + pièces (droits simples lignes 18 à 23) | 24 |  |  |  |  |  |  |  |  |  |  |
+| › c) Pénalités appliquées (tous impôts) |  | 474 | 450 | 441 | 443 | 463 | 532 | 587 | 1 056 | 1 303 | 23,4% |
+| › Récapitulation des résultats du contrôle sur pièces (droits simples lignes 18 à 23) |  | 5 921 | 5 620 | 4 774 | 5 159 | 5131 | 5292 | 5 821 | 7 357 | 7 456 | 1,3% |
+| + | 24 |  |  |  |  |  |  |  |  |  |  |
 | › Récapitulation des résultats du contrôle sur place et sur pièces (droits simples lignes 25 16 + 24): |  | 12 946 | 12 738 | 12 379 | 13 113 | 13 480 | 14 369 | 14 286 | 15 334 | 16 121 | 5,1% |
 | Total des droits et pénalités du contrôle sur 25 bis place et sur pièces |  | 16 913 | 15 633 | 15 150 | 16 002 | 16 409 | 18 136 | 18 000 | 19 300 | 21 194 | 9,8% |
 | Indice d'évolution en euros constants 26 |  | 108 | 106 | 103 | 109 | 112 | 120 | 119 | 124 | 125 |  |
@@ -5769,8 +5769,8 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2012-2013
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Prises en charge (en millions €) |  |  |  |  |  |  |
 | › 1. Émissions | 2 798 | 2 798 | 40 | 40 | 2 838 | 2 838 |
-| › 2. Majorations et frais |  |  |  |  |  | 223 |
-| + de poursuites | 222 | 222 | 1 | 1 | 223 |  |
+| › 2. Majorations et frais de poursuites |  |  |  |  |  | 223 |
+| + | 222 | 222 | 1 | 1 | 223 |  |
 | Total A | 3 020 | 3 020 | 41 | 41 | 3 061 | 3 061 |
 | B. Fraction des prises en charge dont le recouvrement est légalement suspendu : |  |  |  |  |  |  |
 | › • en % | 32,76 | 27,47 | 7,14 | 6,38 | 32,42 | 27,19 |
@@ -5778,8 +5778,8 @@ ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2012-2013
 | Total B | 989 | 830 | 3 | 3 | 932 | 833 |
 | C. Apurement (en millions €) : |  |  |  |  |  |  |
 | › • Paiements effectifs | 894 | 964 | 21 | 22 | 915 | 986 |
-| › • Dégrèvements et admissions |  |  |  |  |  | 575 |
-| + en non-valeur | 365 | 568 | 6 | 7 | 371 |  |
+| › • Dégrèvements et admissions en non-valeur |  |  |  |  |  | 575 |
+| + | 365 | 568 | 6 | 7 | 371 |  |
 | Total C | 1 259 | 1 532 | 27 | 29 | 1 286 | 1 561 |
 | D. Restes à recouvrer (en millions €) | 1 761 | 1 488 | 14 | 12 | 1 775 | 1 500 |
 | E. Taux de recouvrement brut (C/A) [%] | 41,70 | 50,72 | 67,78 | 71,45 | 42,05 | 51,00 |

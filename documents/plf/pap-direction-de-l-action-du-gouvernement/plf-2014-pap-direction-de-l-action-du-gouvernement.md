@@ -2226,12 +2226,12 @@ Les services soutenus dans leur fonctionnement par la direction des services adm
 |  | AE | CP |
 | --- | --- | --- |
 | fournitures de bureau | 212 000 | 212 000 |
-| + autres fournitures | 124 000 | 124 000 |
-| + travaux d'impression | 130 000 | 130 000 |
-| + copieurs | 135 000 | 135 000 |
+| autres fournitures | 124 000 | 124 000 |
+| travaux d'impression | 130 000 | 130 000 |
+| copieurs | 135 000 | 135 000 |
 | frais de correspondance | 232 000 | 232 000 |
-| + abonnements et documentation | 451 000 | 451 000 |
-| + autres prestations de service | 919 750 | 919 750 |
+| abonnements et documentation | 451 000 | 451 000 |
+| autres prestations de service | 919 750 | 919 750 |
 | TOTAL | 2 203 750 | 2 203 750 |
 <!-- /tableau -->
 
@@ -2259,11 +2259,11 @@ La DSAF assure l’entretien de seize immeubles (dont dix immeubles domaniaux). 
 |  | AE | CP |
 | --- | --- | --- |
 | agencements, installations, maintenance des bâtiments | 216 500 | 216 500 |
-| + entretien immobilier | 1 575 092 | 781 908 |
-| + énergie, eau | 1 049 858 | 1 039 273 |
-| + nettoyage des locaux | 60 000 | 667 973 |
+| entretien immobilier | 1 575 092 | 781 908 |
+| énergie, eau | 1 049 858 | 1 039 273 |
+| nettoyage des locaux | 60 000 | 667 973 |
 | gardiennage et accueil | 1 468 000 | 1 468 000 |
-| + entretien parcs et jardins - déchets | 422 500 | 422 500 |
+| entretien parcs et jardins - déchets | 422 500 | 422 500 |
 | TOTAL | 4 791 950 | 4 596 154 |
 <!-- /tableau -->
 
@@ -2307,16 +2307,16 @@ Les crédits alloués aux dépenses de fonctionnement informatiques et de télé
 |  | AE | CP |
 | --- | --- | --- |
 | abonnements en ligne et informations dématérialisées | 255 000 | 255 000 |
-| + téléphonie (abonnements et communications) | 1 350 000 | 1 300 000 |
-| + téléphonie (infrastructures et matériels téléphoniques) | 330 000 | 400 000 |
-| + consommables informatiques et maintenance des logiciels | 150 000 | 150 000 |
+| téléphonie (abonnements et communications) | 1 350 000 | 1 300 000 |
+| téléphonie (infrastructures et matériels téléphoniques) | 330 000 | 400 000 |
+| consommables informatiques et maintenance des logiciels | 150 000 | 150 000 |
 | projets informatiques | 1 270 000 | 1 150 000 |
-| + coûts des réseaux informatiques | 985 000 | 1 000 000 |
-| + matériels informatiques, logiciels bureautiques et maintenance | 300 000 | 250 000 |
-| + coûts d’hébergement externe (sites Internet et messagerie) | 50 000 | 50 000 |
+| coûts des réseaux informatiques | 985 000 | 1 000 000 |
+| matériels informatiques, logiciels bureautiques et maintenance | 300 000 | 250 000 |
+| coûts d’hébergement externe (sites Internet et messagerie) | 50 000 | 50 000 |
 | coûts de développement de sites web | 200 000 | 150 000 |
-| + coûts des moyens d’impression | 310 000 | 485 000 |
-| + diverses prestations intellectuelles | 1 500 000 | 1 300 000 |
+| coûts des moyens d’impression | 310 000 | 485 000 |
+| diverses prestations intellectuelles | 1 500 000 | 1 300 000 |
 | TOTAL | 6 700 000 | 6 490 000 |
 <!-- /tableau -->
 
@@ -2757,12 +2757,12 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 | CIFAD - Centre Interministériel de Formation Anti Drogue |  | 0 |  |  |  | 0 |  |  |  | 0 |  |  |
 | Conseil national des communes « |  | 14 |  |  |  | 14 |  |  |  | 14 |  |  |
 | Compagnon de la Libération » |  | 14 |  |  |  | 14 |  |  |  | 14 |  |  |
-| Grande Chancellerie de la Légion |  | 375 |  |  |  | 409 |  |  |  | 408 |  |  |
-| + d’Honneur |  | 375 |  |  |  | 409 |  |  |  | 408 |  |  |
-| IHEDN - Institut des hautes études |  | 103 |  |  |  | 104 |  |  |  | 98 |  |  |
-| + de Défense nationale |  | 103 |  |  |  | 104 |  |  |  | 100 |  |  |
-| INHES-J - Institut national des |  | 79 |  |  |  | 83 |  |  |  | 79 | 1 |  |
-| + hautes études de la sécurité et de la justice |  | 78 |  |  |  | 83 |  |  |  | 79 | 1 |  |
+| Grande Chancellerie de la Légion d’Honneur |  | 375 |  |  |  | 409 |  |  |  | 408 |  |  |
+| + |  | 375 |  |  |  | 409 |  |  |  | 408 |  |  |
+| IHEDN - Institut des hautes études de Défense nationale |  | 103 |  |  |  | 104 |  |  |  | 98 |  |  |
+| + |  | 103 |  |  |  | 104 |  |  |  | 100 |  |  |
+| INHES-J - Institut national des hautes études de la sécurité et de la justice |  | 79 |  |  |  | 83 |  |  |  | 79 | 1 |  |
+| + |  | 78 |  |  |  | 83 |  |  |  | 79 | 1 |  |
 | OFDT - Observatoire Français des |  | 30 | 1 |  |  | 30 | 1 |  |  | 29 | 2 |  |
 | Drogues et des Toxicomanies |  | 29 | 1 |  |  | 30 | 1 |  |  | 29 | 2 |  |
 | Total ETP |  | 601 | 1 |  |  | 640 | 1 |  |  | 628 | 3 |  |

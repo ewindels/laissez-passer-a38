@@ -1280,11 +1280,11 @@ Annexe n° 3 :  Comparaison entre la LFI 2016 et la LFI 2015
 | LFI 2015 › M€ | LFI 2015 › AE | LFI 2015 › CP | LPFP 2015-2017 › LFI 2016 › AE | LPFP 2015-2017 › LFI 2016 › CP | LPFP 2015-2017 › Annuité 2016 retraitée › AE | LPFP 2015-2017 › Annuité 2016 retraitée › CP | LPFP 2015-2017 › Annuité 2015 Retraitée › AE | LPFP 2015-2017 › Annuité 2015 Retraitée › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P104 | 58,01 | 58,57 | 95,61 | 95,46 | 61,81 | 61,17 | 61,9 | 62,5 |
-| + action 11 | 10,42 | 10,42 | 40,64 | 40,64 | 10,53 | 10,53 | 11,3 | 11,3 |
-| + action 12 | 30,95 | 30,95 | 24,51 | 24,51 | 24,93 | 24,93 | 25,1 | 25,1 |
-| + action 14 | 1,1 | 1,71 | 1,20 | 1,06 | 1,06 | 1,06 | 1,0 | 1,6 |
+| action 11 | 10,42 | 10,42 | 40,64 | 40,64 | 10,53 | 10,53 | 11,3 | 11,3 |
+| action 12 | 30,95 | 30,95 | 24,51 | 24,51 | 24,93 | 24,93 | 25,1 | 25,1 |
+| action 14 | 1,1 | 1,71 | 1,20 | 1,06 | 1,06 | 1,06 | 1,0 | 1,6 |
 | action 15 | 15,48 | 15,48 | 20,23 | 20,23 | 15,79 | 15,15 | 14,3 | 14,3 |
-| + action 16 | - | - | 8,99 | 8,99 | 9,50 | 9,50 | 10,1 | 10,1 |
+| action 16 | - | - | 8,99 | 8,99 | 9,50 | 9,50 | 10,1 | 10,1 |
 <!-- /tableau -->
 
 Source : Dépafi et DGEF, février 2017
@@ -1324,17 +1324,17 @@ Dépenses d'intervention par catégories
 | Total |  | 149 240 440 | 169 513 309 | 93 257 567 | 81 000 000 | 148 760 000 | 346 148 916 |
 | Dépenses discrétionnaires |  |  |  |  |  |  |  |
 | dépense 2 | Hébergement d'urgence national | 11 146 203 | 11 759 347 | 13 200 000 | 14 666 663 | 36 976 930 | 31 357 846 |
-| + dépense 3 | Hébergement d'urgence déconcentré | 138 848 423 | 130 123 057 | 122 800 000 | 124 289 927 | 74 523 070 | 107 801 504 |
-| + dépense 1 | Accompagnement social des demandeurs d'asile | 502 637 | 948 004 | 250 000 | 720 629 | 500 000 | 1 112 001 |
-| + dépense 2 | Accompagnement social des retenus | 6 232 090 | 5 868 283 | 4 390 980 | 4 575 839 | 4 600 000 | 4 608 240 |
+| dépense 3 | Hébergement d'urgence déconcentré | 138 848 423 | 130 123 057 | 122 800 000 | 124 289 927 | 74 523 070 | 107 801 504 |
+| dépense 1 | Accompagnement social des demandeurs d'asile | 502 637 | 948 004 | 250 000 | 720 629 | 500 000 | 1 112 001 |
+| dépense 2 | Accompagnement social des retenus | 6 232 090 | 5 868 283 | 4 390 980 | 4 575 839 | 4 600 000 | 4 608 240 |
 | dépense 3 | Accompagnement sanitaire des retenus | 7 185 798 | 7 483 439 | 7 800 000 | 7 589 944 | 7 800 000 | 7 572 538 |
-| + dépense 4 | Actions d'intégration des étrangers en situation réguli | è 21 826 690 | 19 707 314 | 21 175 478 | 18 965 321 | 24 508 000 | 21 992 133 |
-| + dépense 5 | Foyers de travailleurs migrants | 10 677 600 | 9 786 500 | 9 300 000 | 8 688 516 | 8 987 000 | 8 433 520 |
-| + dépense 6 | Aides et secours aux réfugiés | 4 035 931 | 4 114 683 | 4 194 582 | 4 065 315 | 4 270 500 | 4 617 909 |
+| dépense 4 | Actions d'intégration des étrangers en situation réguli | è 21 826 690 | 19 707 314 | 21 175 478 | 18 965 321 | 24 508 000 | 21 992 133 |
+| dépense 5 | Foyers de travailleurs migrants | 10 677 600 | 9 786 500 | 9 300 000 | 8 688 516 | 8 987 000 | 8 433 520 |
+| dépense 6 | Aides et secours aux réfugiés | 4 035 931 | 4 114 683 | 4 194 582 | 4 065 315 | 4 270 500 | 4 617 909 |
 | Total |  | 200 455 372 | 189 790 627 | 183 111 040 | 183 562 154 | 162 165 500 | 187 495 691 |
 | Dotations réglementées |  |  |  |  |  |  |  |
 | dépense 1 | CADA | 197 511 490 | 213 606 454 | 220 700 000 | 222 657 855 | 265 014 000 | 237 632 802 |
-| + dépense 2 | Centres provisoires d'hébergement | 11 699 431 | 11 279 738 | 11 680 128 | 11 365 213 | 15 955 400 | 14 409 224 |
+| dépense 2 | Centres provisoires d'hébergement | 11 699 431 | 11 279 738 | 11 680 128 | 11 365 213 | 15 955 400 | 14 409 224 |
 | Total |  | 209 210 921 | 224 886 192 | 232 380 128 | 234 023 068 | 280 969 400 | 252 042 026 |
 | Total dépenses intervention |  | 558 906 733 | 584 190 128 | 508 748 735 | 498 585 222 | 591 894 900 | 785 686 633 |
 <!-- /tableau -->

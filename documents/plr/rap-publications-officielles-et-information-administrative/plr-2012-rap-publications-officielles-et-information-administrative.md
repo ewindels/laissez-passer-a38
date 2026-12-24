@@ -1064,10 +1064,10 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2012 | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  |  |  |  | 62 274 | 62 274 |
-| + revalorisation et part variable des contractuels | 47 |  |  | 01-2012 | 12 | 62 274 | 62 274 |
+| revalorisation et part variable des contractuels | 47 |  |  | 01-2012 | 12 | 62 274 | 62 274 |
 | Mesures indemnitaires |  |  |  |  |  | 598 318 | 598 318 |
-| + indemnité de modernisation des métiers 3ème phase (décret n°2010-34 du 11 janvier 2010) | 173 | A B C et agents de droit public | tous corps | 01-2012 | 12 | 300 789 | 300 789 |
-| + prime de fonction et de résultat-part exceptionnelle de fin d’année | 91 | A et B | Tous corps | 01-2012 | 12 | 297 529 | 297 529 |
+| indemnité de modernisation des métiers 3ème phase (décret n°2010-34 du 11 janvier 2010) | 173 | A B C et agents de droit public | tous corps | 01-2012 | 12 | 300 789 | 300 789 |
+| prime de fonction et de résultat-part exceptionnelle de fin d’année | 91 | A et B | Tous corps | 01-2012 | 12 | 297 529 | 297 529 |
 | Total |  |  |  |  |  | 660 592 | 660 592 |
 <!-- /tableau -->
 
@@ -1986,10 +1986,10 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2012 | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  |  |  |  | 78 916 | 78 916 |
-| + revalorisation et part variable des contractuels | 76 |  |  | 01-2012 | 12 | 78 916 | 78 916 |
+| revalorisation et part variable des contractuels | 76 |  |  | 01-2012 | 12 | 78 916 | 78 916 |
 | Mesures indemnitaires |  |  |  |  |  | 418 668 | 418 668 |
-| + indemnité de modernisation des métiers 3ème phase (décret n°2010-34 du 11 janvier 2010) | 178 | A B C et agents contractuel s de droit public | tous corps | 01-2012 | 12 | 261 069 | 261 069 |
-| + prime de fonction et de résultat-part exceptionnelle de fin d’année | 47 | A et B | tous corps | 01-2012 | 12 | 157 599 | 157 599 |
+| indemnité de modernisation des métiers 3ème phase (décret n°2010-34 du 11 janvier 2010) | 178 | A B C et agents contractuel s de droit public | tous corps | 01-2012 | 12 | 261 069 | 261 069 |
+| prime de fonction et de résultat-part exceptionnelle de fin d’année | 47 | A et B | tous corps | 01-2012 | 12 | 157 599 | 157 599 |
 | Total |  |  |  |  |  | 497 584 | 497 584 |
 <!-- /tableau -->
 

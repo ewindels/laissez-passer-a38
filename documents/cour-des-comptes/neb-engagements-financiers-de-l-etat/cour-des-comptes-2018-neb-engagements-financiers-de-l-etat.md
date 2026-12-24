@@ -1263,10 +1263,10 @@ Annexe n° 4 :  Indicateurs de performance du programme 114 « Appels en garanti
 | Indicateur | Indicateur | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif n°1 : Assurer l’équilibre à moyen terme des procédures publiques d’assurance-crédit, notamment en maintenant une dispersion suffisante des catégories de risques garantis |  |  |  |  |  |  |  |  |
-| › | Indice moyen pondéré du portefeuille des | 2,83 | 2,71 | 3,04 | 3,43 | 2,87 | 2,76 |  |
-| + 1.1 | risques de l’assurance-crédit (stock) |  |  |  |  |  |  | 3,5 |
-| › | Indice moyen pondéré du portefeuille des |  |  |  |  |  | 2,52 | 3,9 |
-| + | risques de l’assurance-crédit (flux) | 2,58 | 3,68 | 3,84 | 3,91 | 3,45 |  |  |
+| › 1.1 | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (stock) | 2,83 | 2,71 | 3,04 | 3,43 | 2,87 | 2,76 |  |
+| + |  |  |  |  |  |  |  | 3,5 |
+| › | Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (flux) |  |  |  |  |  | 2,52 | 3,9 |
+| + |  | 2,58 | 3,68 | 3,84 | 3,91 | 3,45 |  |  |
 | Objectif n°2 : Satisfaire la demande des entreprises en couverture de risque de change, sous la contrainte de la gestion à l’équilibre de la procédure |  |  |  |  |  |  |  |  |
 | › 2.1 | Position nette réévaluée (M€) | 8,87 | 10,19 | 7,57 | 11,6 | 9,51 | 9,73 | >0 |
 | ›› 2.2 | Nombre d’entreprises bénéficiaires d’une garantie de change | 76 | 73 | 68 | 58 | 58 | 72 | 80 |
@@ -1277,19 +1277,19 @@ Annexe n° 4 :  Indicateurs de performance du programme 114 « Appels en garanti
 | Objectif n°4 : Répondre aux besoins des entreprises en garanties du risque exportateur, tout en respectant le principe de subsidiarité et en limitant l’exposition de l’État sur les moins bons risques |  |  |  |  |  |  |  |  |
 | › | Pourcentage des bons risques en nombre d’entreprises (cautions) | 2,38 | 2,15 | 1,82 | 1,79 | 1,32 | 1,16 | supprimé |
 | › | Pourcentage des bons risques en nombre d’entreprises (préfinancements) | 0 | 1 | 0,8 | 0 | 0 | 0 | supprimé |
-| ›› | Pourcentage des moins bons risques en |  |  |  |  |  |  | 18 |
-| + | nombre d’entreprises (cautions) | 9,31 | 15,74 | 22,46 | 24,71 | 27,47 | 27,93 |  |
-| ›› | Pourcentage des moins bons risques en |  |  |  |  |  |  | 20 |
-| + | nombre d’entreprises (préfinancements) | 14,17 | 25,71 | 24 | 19,39 | 24,79 | 31,21 |  |
+| ›› | Pourcentage des moins bons risques en nombre d’entreprises (cautions) |  |  |  |  |  |  | 18 |
+| + |  | 9,31 | 15,74 | 22,46 | 24,71 | 27,47 | 27,93 |  |
+| ›› | Pourcentage des moins bons risques en nombre d’entreprises (préfinancements) |  |  |  |  |  |  | 20 |
+| + |  | 14,17 | 25,71 | 24 | 19,39 | 24,79 | 31,21 |  |
 | 4.1 |  |  |  |  |  |  |  |  |
-| › | Pourcentage des bons risques en montant |  |  |  |  |  |  | 8 |
-| + | (cautions) | 10,5 | 8,25 | 15,54 | 7,27 | 6,93 | 8,6 |  |
-| › | Pourcentage des bons risques en montant |  |  |  |  |  |  | 0 |
-| + | (préfinancements) | 0 | 13,98 | 11,33 | 0 | 0 | 0 |  |
-| › | Pourcentage des moins bons risques en |  |  |  |  |  |  | 15 |
-| + | montant (cautions) | 10,53 | 11,84 | 14,04 | 16,40 | 16,89 | 19,3 |  |
-| › | Pourcentage des moins bons risques en |  |  |  |  |  |  | 13 |
-| + | montant (préfinancements) | 8,9 | 18,21 | 13,43 | 19,59 | 13,85 | 15,15 |  |
+| › | Pourcentage des bons risques en montant (cautions) |  |  |  |  |  |  | 8 |
+| + |  | 10,5 | 8,25 | 15,54 | 7,27 | 6,93 | 8,6 |  |
+| › | Pourcentage des bons risques en montant (préfinancements) |  |  |  |  |  |  | 0 |
+| + |  | 0 | 13,98 | 11,33 | 0 | 0 | 0 |  |
+| › | Pourcentage des moins bons risques en montant (cautions) |  |  |  |  |  |  | 15 |
+| + |  | 10,53 | 11,84 | 14,04 | 16,40 | 16,89 | 19,3 |  |
+| › | Pourcentage des moins bons risques en montant (préfinancements) |  |  |  |  |  |  | 13 |
+| + |  | 8,9 | 18,21 | 13,43 | 19,59 | 13,85 | 15,15 |  |
 <!-- /tableau -->
 
 (*) : Pour le R/I, changement de méthodologie à partir du 01/01/2017 (somme totale des reversements brutes sur somme totale des indemnités brutes des dossiers AP terminés pendant l’année).

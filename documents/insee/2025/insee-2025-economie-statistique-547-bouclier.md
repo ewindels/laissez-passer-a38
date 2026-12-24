@@ -1642,29 +1642,29 @@ Tableau A2‑2 – Calibration des paramètres d’ajustement
 | --- | --- |
 | Équations de prix |  |
 | › λ0 PY | 0,5 |
-| + λ1 PY | 0,7 |
-| + λ2 PY | 0,1 |
-| + λ3 PY | 0,2 |
+| › λ1 PY | 0,7 |
+| › λ2 PY | 0,1 |
+| › λ3 PY | 0,2 |
 | Équations de salaire |  |
 | › ρ1 W | 0 |
-| + ρ2 W | 1 |
-| + ρ3 W | 1 |
-| + ρ4 W | 0 |
+| › ρ2 W | 1 |
+| › ρ3 W | 1 |
+| › ρ4 W | 0 |
 | › ρ5 W | 0,6 |
 | Équations des facteurs de production |  |
 | › λ0 L | 0,5 |
-| + λ0 E | 0,9 |
-| + λ0 M | 0,9 |
-| + λ1 | 0,7 |
+| › λ0 E | 0,9 |
+| › λ0 M | 0,9 |
+| › λ1 | 0,7 |
 | › λ2 | 0,1 |
-| + λ3 | 0,3 |
+| › λ3 | 0,3 |
 | Équations d’investissement |  |
 | › θ2 I | 1 |
-| + θ3 IA | 0,5 |
-| + θ4 IA | 0,05 |
+| › θ3 IA | 0,5 |
+| › θ4 IA | 0,05 |
 | Équations de production |  |
 | › λ0 Ye | 0,7 |
-| + λTM | 0,5 |
+| › λTM | 0,5 |
 <!-- /tableau -->
 
 ➔

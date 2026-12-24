@@ -8564,10 +8564,10 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les territoires entrepreneurs (a) | Nombre étab./ 1000h | 59 | 60,4 | 62 |  | 64,1 | 64,8 |
 | dont commerces de détail (a') | Nombre étab./ 1000h | 7,7 | 7,6 | 8 |  | 8,0 | 9,8 |
-| + toutes catégories confondues dans les unités urbaines ayant un territoire entrepreneurs (b) | Nombre étab./ 1000h | 90 | 92,7 | 91 |  | 97,8 | 91,8 |
+| toutes catégories confondues dans les unités urbaines ayant un territoire entrepreneurs (b) | Nombre étab./ 1000h | 90 | 92,7 | 91 |  | 97,8 | 91,8 |
 | dont commerces de détail (b') | Nombre étab./ 1000h | 11 | 11 | 11 |  | 11,3 | 12,7 |
-| + écart toutes catégories confondues (a-b) | Nombre étab./ 1000h | -31 | -32,3 | -28 |  | -33,7 | -27 |
-| + écart commerces dans les territoires entrepreneurs et dans les unités urbaines correspondantes (a'-b') | Nombre étab./ 1000h | -3,3 | -3,4 | -3 |  | -3,3 | -2,9 |
+| écart toutes catégories confondues (a-b) | Nombre étab./ 1000h | -31 | -32,3 | -28 |  | -33,7 | -27 |
+| écart commerces dans les territoires entrepreneurs et dans les unités urbaines correspondantes (a'-b') | Nombre étab./ 1000h | -3,3 | -3,4 | -3 |  | -3,3 | -2,9 |
 <!-- /tableau -->
 
 Commentaires techniques

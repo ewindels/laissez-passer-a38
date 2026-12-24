@@ -5223,12 +5223,12 @@ Les données de l’année 2020 n'ont pas été collectées en raison de la cris
 | 2.2.1 - Proportion d’élèves déclarant un niveau élevé de satisfaction globale de vie (supérieur à 6 sur 10, échelle de Cantril) | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation › Non déterminé | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 84 | 84 | 85 | 85 | Non déterminé | 84 |
-| + b) élèves se déclarant handicapés | % | 72 | 72 | 75 | 80 | Non déterminé | 65 |
+| b) élèves se déclarant handicapés | % | 72 | 72 | 75 | 80 | Non déterminé | 65 |
 | 2.2.2 - Proportion d’élèves déclarant aimer beaucoup leur collège | % | 13 | 13 | 16 | 15 | Non déterminé | 19 |
 | 2.2.3 - Proportion d’élèves qui trouvent les exigences scolaires excessives | % | 21 | 21 | 20 | 20 | Non déterminé | 19 |
 | 2.2.4 - Proportion d’élèves déclarant avoir été brimé au collège au cours des deux derniers mois |  |  |  |  |  | Non déterminé |  |
 | a) élèves ne se déclarant pas porteurs de handicap | % | 14 | 14 | 12 | 12 | Non déterminé | 25 |
-| + b) élèves se déclarant handicapés | % | 35 | 35 | 30 | 30 | Non déterminé | 30 |
+| b) élèves se déclarant handicapés | % | 35 | 35 | 30 | 30 | Non déterminé | 30 |
 <!-- /tableau -->
 
 Commentaires techniques

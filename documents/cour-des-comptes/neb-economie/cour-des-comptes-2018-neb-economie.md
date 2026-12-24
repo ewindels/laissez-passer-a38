@@ -1198,11 +1198,11 @@ Tableau n° 15 :  Calcul de la compensation carbone en M€
 | Paramètres de calcul de la compensation | 2017 versée en 2018 |
 | --- | --- |
 | taux d'aide (%) | 0,8 |
-| + facteur d'émission CO2 régional (t/MWh) | 0,76 |
-| + prix quotas carbone (€/t) | 5,40 |
-| + référentiel d'efficacité de repli (%) | 0,8 |
+| facteur d'émission CO2 régional (t/MWh) | 0,76 |
+| prix quotas carbone (€/t) | 5,40 |
+| référentiel d'efficacité de repli (%) | 0,8 |
 | assiette théorique (MWh) | 37,6 |
-| + montant (M€) | 98,8 |
+| montant (M€) | 98,8 |
 <!-- /tableau -->
 
 Source : Direction du budget

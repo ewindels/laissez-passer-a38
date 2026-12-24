@@ -6337,8 +6337,8 @@ Une UEHC coûtera en moyenne 1,1 M€ en T2 et 0,2 M€ en HT2, soit 1,3 M€
 | --- | --- | --- | --- |
 | T2 | sous-total T2 | 76 968 589 | 86% |
 | › HT2 | dépenses éducatives | 4 694 100 | 5,2% |
-| + | fonctionnement des services | 1 964 986 | 2,2% |
-| + | télécommunication informatique | 168 398 | 0,2% |
+| › | fonctionnement des services | 1 964 986 | 2,2% |
+| › | télécommunication informatique | 168 398 | 0,2% |
 | › | Parc automobile | 847 205 | 0,9% |
 | › | Entretien courant occupant | 2 408 329 | 2,7% |
 | › | Fluides | 943 748 | 1,1% |
@@ -6346,7 +6346,7 @@ Une UEHC coûtera en moyenne 1,1 M€ en T2 et 0,2 M€ en HT2, soit 1,3 M€
 | › | Loyers et charges | 443 867 | 0,5% |
 | › | Gratifications aides et secours | 170 996 | 0,2% |
 | › | Formation | 4 097 | 0,0% |
-| + | sous-total HT2 | 12 668 552 | 14,1% |
+| › | sous-total HT2 | 12 668 552 | 14,1% |
 | TOTAL |  | 89 637 139 | 100,0% |
 
 * les prévisions de dépenses sur le hors titre 2 sont calculées avec un taux d’inflation de 0,77%.
@@ -9384,9 +9384,9 @@ TRANSFERTS EN ETPT
 | Réorganisation de la fonction communication au sein de la mission Justice | 166 ► | \+5,00 |  |
 | Réorganisation de la fonction communication au sein de la mission Justice | 182 ► | \+3,00 |  |
 | Réorganisation de la fonction communication au sein de la mission Justice | 107 ► | \+9,00 |  |
-| + transfert ETPT APIJ | 310 ► |  | \+1,00 |
+| transfert ETPT APIJ | 310 ► |  | \+1,00 |
 | Transferts sortants |  | -1,00 |  |
-| + transfert ETPT APIJ | ► 310 | -1,00 |  |
+| transfert ETPT APIJ | ► 310 | -1,00 |  |
 <!-- /tableau -->
 
 La mise en place d'une nouvelle organisation des fonctions communication au sein du ministère de la justice vise à renforcer la stratégie de communication ministérielle dans une logique de transversalité entre programmes, de cohérence et de visibilité du ministère.

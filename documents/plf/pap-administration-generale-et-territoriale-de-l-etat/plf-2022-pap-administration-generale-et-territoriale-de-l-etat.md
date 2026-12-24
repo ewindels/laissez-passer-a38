@@ -3993,11 +3993,11 @@ TRANSFERTS EN CRÉDITS
 | Sac à dos action sociale P215 - Réforme OTE secrétariats généraux communs | 215 ► |  |  |  | \+51 270 | \+51 270 | \+51 270 | \+51 270 |
 | Sac à dos action sociale P206 - Réforme OTE secrétariats généraux communs | 206 ► |  |  |  | \+37 022 | \+37 022 | \+37 022 | \+37 022 |
 | Restauration collective des agents provenant du MAA (P206) au sein des DDI | 206 ► |  |  |  | \+419 012 | \+419 012 | \+419 012 | \+419 012 |
-| + contribution MSS Solution CASPER de gestion du temps et son hébergement | 124 ► |  |  |  | \+14 790 | \+14 790 | \+14 790 | \+14 790 |
-| + contribution MSS OCS GLPI | 124 ► |  |  |  | \+28 220 | \+28 220 | \+28 220 | \+28 220 |
-| + liens RIE des ex-UT | 124 ► |  |  |  | \+680 000 | \+680 000 | \+680 000 | \+680 000 |
+| contribution MSS Solution CASPER de gestion du temps et son hébergement | 124 ► |  |  |  | \+14 790 | \+14 790 | \+14 790 | \+14 790 |
+| contribution MSS OCS GLPI | 124 ► |  |  |  | \+28 220 | \+28 220 | \+28 220 | \+28 220 |
+| liens RIE des ex-UT | 124 ► |  |  |  | \+680 000 | \+680 000 | \+680 000 | \+680 000 |
 | Transfert du Pôle interrégional d'appui au contrôle de légalité (Lyon) | 354 ► | \+1 104 000 | \+495 000 | \+1 599 000 |  |  | \+1 599 000 | \+1 599 000 |
-| + déploiement des Contrôles Sanctions Automatisés dans les zones à faible émissions | 217 ► | \+157 283 | \+52 538 | \+209 821 |  |  | \+209 821 | \+209 821 |
+| déploiement des Contrôles Sanctions Automatisés dans les zones à faible émissions | 217 ► | \+157 283 | \+52 538 | \+209 821 |  |  | \+209 821 | \+209 821 |
 | Comité interministériel de la laïcité | 129 ► | \+163 757 | \+53 856 | \+217 613 | \+77 000 | \+77 000 | \+294 613 | \+294 613 |
 | Transferts sortants |  | -230 213 | -22 875 | -253 088 | -498 300 | -498 300 | -751 388 | -751 388 |
 | Rétrotransfert des crédits pour l'acquisition des équipements radio numérique des moyens nationaux | ► 161 |  |  |  | -450 000 | -450 000 | -450 000 | -450 000 |

@@ -6526,10 +6526,10 @@ LFI : 35 255 850 € en AE=CP Dont crédits Etat : 18 299 227 € en AE=CP Dont 
 | --- | --- |
 | nombre de tests réalisés à l’équarrissage | 300 013 |
 | nombre de tests réalisés à l’abattoir 1 526 862 Tremblante ovine et caprine |  |
-| + nombre de tests de dépistage sur les ovins réalisés à l’abattoir | 9 496 |
-| + nombre de tests de dépistage sur les caprins réalisés à l’abattoir | 10 859 |
+| nombre de tests de dépistage sur les ovins réalisés à l’abattoir | 9 496 |
+| nombre de tests de dépistage sur les caprins réalisés à l’abattoir | 10 859 |
 | nombre de tests de dépistage sur les ovins réalisés à l’équarrissage | 47 124 |
-| + nombre de tests de dépistage sur les caprins réalisés à l’équarrissage | 42 327 |
+| nombre de tests de dépistage sur les caprins réalisés à l’équarrissage | 42 327 |
 <!-- /tableau -->
 
 <!-- p. 189 -->

@@ -4657,10 +4657,10 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 41,0 | 41,2 |  |  | nd | - |
 | dont commerces de détail (a’) | nombre étab./1000h | 6,2 | 5,9 |  |  | nd | - |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 69,0 | 70,7 |  |  | nd | - |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 69,0 | 70,7 |  |  | nd | - |
 | dont commerces de détail (b’) | nombre étab./1000h | 9,5 | 9,4 |  |  | nd | - |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -28,0 | -29,5 | -22 | -22 | nd | -18 |
-| + écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,3 | -3,5 | -1,8 | -1,5 | nd | -1 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -28,0 | -29,5 | -22 | -22 | nd | -18 |
+| écart commerces dans les ZFU et dans les unités urbaines correspondantes (a’-b’) | nombre étab./1000h | -3,3 | -3,5 | -1,8 | -1,5 | nd | -1 |
 <!-- /tableau -->
 
 Commentaires techniques
@@ -6165,21 +6165,21 @@ Les relations entre l'ANRU, le ministère de l'écologie, du développement dura
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PNRU ( incl PDR) | 12 150 000 |  |  |  |  |  |  |  |  | 11 650 653 | 38 697 |
 | Collèges dégradés | 19 000 |  |  |  |  |  |  |  |  | 0 | 0 |
-| PNRQAD | 150 000 |  |  |  |  |  |  |  |  | 141 567 | 8 433 |
-| + budget de fonctionnement | 288 000 |  |  |  |  |  |  |  |  |  |  |
+| PNRQAD budget de fonctionnement | 150 000 |  |  |  |  |  |  |  |  | 141 567 | 8 433 |
+| + | 288 000 |  |  |  |  |  |  |  |  |  |  |
 | Total | 12 607 000 |  |  |  |  |  |  |  |  | 11 792 220 | 47 130 |
 | Engagements |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | R 2004 | R 2005 | R 2006 | R 2007 | R 2008 | R 2009 | R 2010 | R 2011 | R 2012 | engagements cumulés fin 2012 |
 | › PNRU (dt PDR) |  | 344 147 | 796 949 | 646 233 | 1 109 570 | 961 303 | 2 103 508 | 1 409 379 | 1 165 163 | 993 531 | 9 529 783 |
 | › PNRQAD |  |  |  |  |  |  |  | 0 | 1 270 | 13 477 | 14 747 |
-| + collèges dégradés |  |  |  |  |  |  |  | 0 | 13 950 | -25 | 13 925 |
+| › collèges dégradés |  |  |  |  |  |  |  | 0 | 13 950 | -25 | 13 925 |
 | Total |  | 344 147 | 796 949 | 646 233 | 1 109 570 | 961 303 | 2 103 508 | 1 409 379 | 1 180 383 | 1 006 983 | 9 558 455 |
 | Paiements |  |  |  |  |  |  |  |  |  |  |  |
 |  |  | R 2004 | R 2005 | R 2006 | R 2007 | R 2008 | R 2009 | R 2010 | R2011 | R 2012 | Cumul fin 2012 |
 | › PNRU (dt PDR) |  | 9 207 | 99 185 | 228 000 | 405 339 | 618 886 | 995 588 | 1 175 757 | 1 102 100 | 1 053 621 | 5 687 683 |
 | › % paiement /eng |  |  |  |  |  |  |  |  |  |  | 59,7% |
 | › PNRQAD |  |  |  |  |  |  |  | 0 | 191 | 917 | 1 108 |
-| + collèges dégradés |  |  |  |  |  |  |  | 0 | 2 092 | 2 264 | 4 357 |
+| › collèges dégradés |  |  |  |  |  |  |  | 0 | 2 092 | 2 264 | 4 357 |
 | Total |  | 9 207 | 99 185 | 228 000 | 405 339 | 618 886 | 995 588 | 1 175 757 | 1 104 383 | 1 056 802 | 5 693 147 |
 <!-- /tableau -->
 
@@ -6189,13 +6189,13 @@ Les relations entre l'ANRU, le ministère de l'écologie, du développement dura
 |  | Internats d'excellence | R 2010 | R2011 | R 2012 | Cumul fin 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Ressources |  | 452 000 | 0 | 0 | 452 000 |
-| + engagements |  | 0 | 121 030 | 111 546 | 232 576 |
+| engagements |  | 0 | 121 030 | 111 546 | 232 576 |
 | dont action 1 |  |  | 119 920 | 68 208 | 188 128 |
 | dont action 2 |  |  | 1 110 | 43 337 | 44 447 |
 | Paiements |  | 0 | 40 071 | 75 051 | 115 122 |
 | dont action 1 |  |  | 39 846 | 72 452 | 112 298 |
 | dont action 2 |  |  | 225 | 2 598 | 2 823 |
-| + fonctionnement |  | 85 | 336 | 344 | 766 |
+| fonctionnement |  | 85 | 336 | 344 | 766 |
 | Total dépenses |  | 85 | 40 407 | 75 395 | 115 887 |
 | Les itnternats d'excellence font l'objet d'un budget annexe et d'une gestion de trésorerie séparée. |  |  |  |  |  |
 <!-- /tableau -->

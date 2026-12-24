@@ -165,8 +165,8 @@ CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 | --- | --- |
 | Accélérer la transition écologique | 184 |
 | + | 192 |
-| › Amélioration de la performance énergétique du parc immobilier de l’État | 184 |
-| + (transition écologique et énergétique) | 192 |
+| › Amélioration de la performance énergétique du parc immobilier de l’État (transition écologique et énergétique) | 184 |
+| + | 192 |
 | Total | 184 |
 | + | 192 |
 <!-- /tableau -->

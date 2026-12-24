@@ -465,10 +465,9 @@ b) Une érosion des assiettes de contributions et de cotisations
 | dont France Télécom | 169 | 165 | 162 | 159 | -3 | -2% |
 | dont La Poste | 291,2 | 280 | 265 | 272 | 7 | 3% |
 | dont budgets annexes |  |  | 27 | 25 | -2 | -8% |
-| + contributions | 40 119 | 39 976 | 41 761 | 41 473 | -288 | -1% |
+| contributions | 40 119 | 39 976 | 41 761 | 41 473 | -288 | -1% |
 | dont civils (État) | 25 438 | 25 347 | 26 073 | 25 859 | -214 | -1% |
-| dont civils |  |  |  |  |  |  |
-| + (établissements publics + | 4 072 | 4 126 | 4 816 | 4 726 | -90 | -2% |
+| dont civils (établissements publics + | 4 072 | 4 126 | 4 816 | 4 726 | -90 | -2% |
 | Collectivités locales) |  |  |  |  |  |  |
 | dont militaires (État) | 8 387 | 8 360 | 8 654 | 8 699 | 45 | 1% |
 | dont militaires (EP+CL) | 22 | 14 | 22 | 13 | -9 | -41% |
@@ -476,11 +475,11 @@ b) Une érosion des assiettes de contributions et de cotisations
 | dont La Poste | 1 410 | 1 344 | 1 235 | 1 246 | 11 | 1% |
 | dont budgets annexes |  |  | 220 | 200 | -20 | -9% |
 | ATI | 141 | 150 | 143 | 151 | 8 | 6% |
-| + validations de | 195 | 247 | 152 | 184 | 32 | 21% |
-| + rachats d'études | 5 | 6 | 5 | 6 | 1 | 23% |
-| + compensations | 204 | 260 | 119 | 180 | 61 | 52% |
+| validations de rachats d'études | 195 | 247 | 152 | 184 | 32 | 21% |
+| + | 5 | 6 | 5 | 6 | 1 | 23% |
+| compensations | 204 | 260 | 119 | 180 | 61 | 52% |
 | Soulte France | 635,8 | 636 | 243 | 243 | 0 | 0% |
-| + é é FSV | 1 | 1 | 1 | 1 | 0 | -4% |
+| é é FSV | 1 | 1 | 1 | 1 | 0 | -4% |
 | Indus | 13 | 17 | 13 | 16 | 3 | 22% |
 | Autres (dont | 434 | 438 | 627 | 858 | 231 | 37% |
 | Total recettes P.741 | 46 682 | 46 713 | 48 191 | 48 201 | 10 | 0% |

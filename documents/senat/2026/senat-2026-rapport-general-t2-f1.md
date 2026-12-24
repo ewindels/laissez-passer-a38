@@ -14060,11 +14060,11 @@ Ce montant de DGF, en LFI 2025, représente 60,6 % des PSR, 50,1 % du total des 
 | --- | --- | --- | --- | --- | --- |
 | Total des transferts financiers de l’État aux collectivités territoriales | 104,2 | 106,2 | 105,9 | 105,5 | 105,2 |
 | I - Concours de l’État en faveur des collectivités territoriales (hors crédits DGCL) | 52,1 | 53,1 | 55,4 | 54,8 | 54,4 |
-| + a) Prélèvements sur recettes de l’État | 43,4 | 43,2 | 45,6 | 45,1 | 45,2 |
+| a) Prélèvements sur recettes de l’État | 43,4 | 43,2 | 45,6 | 45,1 | 45,2 |
 | Dont Dotation globale de fonctionnement (DGF) | 26,8 | 26,8 | 26,9 | 27,2 | 27,4 |
-| + b) Mission "Relations avec les collectivités territoriales" (hors crédits DGCL) | 4,2 | 4,9 | 4,4 | 4,1 | 3,9 |
-| + c) Taxe sur la valeur ajoutée (TVA) transférée aux régions (ex-DGF) | 4,3 | 4,7 | 5,1 | 5,4 | 5,3 |
-| + d) Fonds de sauvegarde des départements (art 16 et 208 LFI 2020) | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 |
+| b) Mission "Relations avec les collectivités territoriales" (hors crédits DGCL) | 4,2 | 4,9 | 4,4 | 4,1 | 3,9 |
+| c) Taxe sur la valeur ajoutée (TVA) transférée aux régions (ex-DGF) | 4,3 | 4,7 | 5,1 | 5,4 | 5,3 |
+| d) Fonds de sauvegarde des départements (art 16 et 208 LFI 2020) | 0,3 | 0,3 | 0,3 | 0,3 | 0,3 |
 | II - Contreparties de dégrèvements et transferts financiers divers | 14,0 | 12,3 | 11,4 | 11,1 | 10,7 |
 | III - Fiscalité transférée (hors formation professionnelle et apprentissage) | 37,3 | 40,0 | 38,3 | 38,7 | 38,6 |
 | IV - Financement de la formation professionnelle et de l’apprentissage | 0,9 | 0,9 | 0,8 | 0,8 | 1,3 |

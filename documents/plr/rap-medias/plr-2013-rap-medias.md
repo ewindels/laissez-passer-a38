@@ -200,7 +200,7 @@ Indicateur 115-2.1 : Audience réelle
 | - Dakar (Sénégal) |  | 44 |
 | - Abidjan (Côte d’ivoire) |  | 74 |
 | - Kinshasa (RDC) |  | 43 |
-| + b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 7,8 |
+| b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 7,8 |
 | c) Maghreb - Moyen-Orient (TNS Sofres - Baromètre France 24 - Leaders d’opinion) | / 30 derniers jours | n.d. |
 | - Maroc |  | 52 |
 | - Algérie |  | (nd)* |
@@ -220,7 +220,7 @@ Indicateur 115-2.1 : Audience réelle
 | - Dakar (Sénégal) |  | 41,5 |
 | - Kinshasa (RDC) |  | 75,8 |
 | - Bamako (Mali) |  | 89,8 |
-| + b) Europe (EMS) | / 30 derniers jours | 8,1 |
+| b) Europe (EMS) | / 30 derniers jours | 8,1 |
 | c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours | n.d. |
 | - Algérie |  | 39,3 |
 <!-- /tableau -->

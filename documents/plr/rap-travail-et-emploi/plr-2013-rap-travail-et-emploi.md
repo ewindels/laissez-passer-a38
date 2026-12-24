@@ -3073,11 +3073,11 @@ Les employeurs de 10 salariés et plus ainsi que tous les prestataires de format
 | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | nombre | nd | nd | 17 000 | nd | nd |
-| + nombre | 74 000 | 60 000 | 50 000 | 50 000 | 50 000 (estimation) |
-| + nombre | 18 000 | 17 000 | 17 000 | 16 000 | 16 000 |
+| nombre | 74 000 | 60 000 | 50 000 | 50 000 | 50 000 (estimation) |
+| nombre | 18 000 | 17 000 | 17 000 | 16 000 | 16 000 |
 | nombre | nd | nd |  | nd | nd |
 | nombre | 196 000 | 550 000 | 700 000 | 500 000 | 900 000 (estimation) |
-| + nombre | 52 000 | 88 000 | 60 000 | 60 000 | 40 000 (estimation) |
+| nombre | 52 000 | 88 000 | 60 000 | 60 000 | 40 000 (estimation) |
 <!-- /tableau -->
 
 2015 Cible PAP 2013

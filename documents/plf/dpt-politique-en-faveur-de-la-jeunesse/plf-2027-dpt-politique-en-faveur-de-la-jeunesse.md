@@ -5045,14 +5045,14 @@ Compte tenu de l’amendement de début 2026 et des difficultés programmatiques
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 - spectacle vivant |  | 609 180 404 | 609 180 404 | NC | NC | NC | NC |
 | Opérateurs |  | 271 110 129 | 271 110 129 | NC | NC | NC | NC |
-| + en administration centrale (institutions+ |  | 24 887 388 | 24 887 388 | NC | NC | NC | NC |
+| en administration centrale (institutions+ |  | 24 887 388 | 24 887 388 | NC | NC | NC | NC |
 |  | Action 1 |  |  |  |  |  |  |
 | lieux de création |  |  |  |  |  |  |  |
 | \+festivals) |  |  |  |  |  |  |  |
 | dans les services déconcentrés (labels et réseaux +lieux non label |  | 313 182 887 | 313 182 887 | NC | NC | NC | NC |
 | \+festivals) |  |  |  |  |  |  |  |
 | Action 2 - arts visuels |  | 31 365 460 | 31 365 460 | NC | NC | NC | NC |
-| + en administration centrale (lieux de |  | 12 117 250 | 12 117 250 | NC | NC | NC | NC |
+| en administration centrale (lieux de |  | 12 117 250 | 12 117 250 | NC | NC | NC | NC |
 |  | Action 2 |  |  |  |  |  |  |
 | création et diffusion) |  |  |  |  |  |  |  |
 | pour les Frac et CAC |  | 19 248 210 | 19 248 210 | NC | NC | NC | NC |

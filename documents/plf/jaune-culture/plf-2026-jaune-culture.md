@@ -2804,10 +2804,10 @@ Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 | 185 – Diplomatie culturelle et d’influence | , 750,3 | , 752,4 | , 645,0 | , 644,4 | , 669,8 | , 669,8 |
 | › dont titre 2 | 84,7 | 84,7 |  |  |  |  |
 | › dont autres titres | 665,6 | 667,7 | 645,0 | 644,4 | 6698 | 6698 |
-| › Mission « Aide publique au | 137,6 | 136,4 | 45,7 | 45,0 |  |  |
-| + développement » |  |  |  |  | 31,0 | 32,5 |
-| › 209 – Solidarité à l’égard des pays en | 137,6 | 136,4 | 45,7 | 45,0 |  |  |
-| + développement |  |  |  |  | 31,0 | 32,5 |
+| › Mission « Aide publique au développement » | 137,6 | 136,4 | 45,7 | 45,0 |  |  |
+| + |  |  |  |  | 31,0 | 32,5 |
+| › 209 – Solidarité à l’égard des pays en développement | 137,6 | 136,4 | 45,7 | 45,0 |  |  |
+| + |  |  |  |  | 31,0 | 32,5 |
 | › dont titre 2 | 61,5 | 61,5 |  |  |  |  |
 | › dont autres titres | 76,1 | 74,9 | 45,7 | 45,0 | 31,0 | 32,5 |
 <!-- /tableau -->

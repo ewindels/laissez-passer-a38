@@ -3887,7 +3887,7 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 | --- | --- | --- | --- | --- | --- |
 | Communication pour la promotion du service civique | 206 | 2 494 |  |  | 2 700 |
 | + | 204 | 1 866 | 6 | 0 | 2 076 |
-| + contrôle et évaluation du service civique | 20 | 665 |  |  | 685 |
+| contrôle et évaluation du service civique | 20 | 665 |  |  | 685 |
 | + | 20 | 603 |  |  | 623 |
 | Développement quantitatif et qualitatif de l’offre des missions de SC | 495 | 531 |  |  | 1 026 |
 | + | 496 | 266 |  |  | 762 |
@@ -4001,27 +4001,27 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
-| A - observation évaluation (études et | 773 |  | 123 |  | 896 |
-| + interventions) | 666 |  | 118 |  | 784 |
-| B - mission valorisation diffusion (publications, | 319 |  | 189 |  | 508 |
-| + conférences…) expertise | 304 |  | 128 |  | 432 |
-| C - mission documentation (ouvrages et | 114 |  | 46 |  | 160 |
-| + ressources numériques) | 113 |  | 32 |  | 145 |
-| D - administration générale (gestion et direction de | 931 | 325 |  | 27 | 1 283 |
-| + l’établissement) | 941 | 355 | 13 | 18 | 1 327 |
-| Evaluation, expérimentations (Fonds | 38 | 5 | 22 |  | 65 |
-| + d’expérimentations pour la jeunesse FEJ) | 26 | 5 | 18 |  | 49 |
+| A - observation évaluation (études et interventions) | 773 |  | 123 |  | 896 |
+| + | 666 |  | 118 |  | 784 |
+| B - mission valorisation diffusion (publications, conférences…) expertise | 319 |  | 189 |  | 508 |
+| + | 304 |  | 128 |  | 432 |
+| C - mission documentation (ouvrages et ressources numériques) | 114 |  | 46 |  | 160 |
+| + | 113 |  | 32 |  | 145 |
+| D - administration générale (gestion et direction de l’établissement) | 931 | 325 |  | 27 | 1 283 |
+| + | 941 | 355 | 13 | 18 | 1 327 |
+| Evaluation, expérimentations (Fonds d’expérimentations pour la jeunesse FEJ) | 38 | 5 | 22 |  | 65 |
+| + | 26 | 5 | 18 |  | 49 |
 | Mise à disposition pour le PEJA | 414 |  |  |  | 414 |
-| Subvention UE - centre de ressources Euromed | 93 | 10 | 155 |  | 258 |
-| + programme SALTO (Support and Advanced | 71 | 10 | 173 |  | 254 |
+| Subvention UE - centre de ressources Euromed programme SALTO (Support and Advanced | 93 | 10 | 155 |  | 258 |
+| + | 71 | 10 | 173 |  | 254 |
 | Learning & Training Opportunities « Soutien et |  |  |  |  |  |
 | Opportunités de Formation et d’Apprentissage avancées » |  |  |  |  |  |
 | Subvention UE - Euromed Jeunesse | 75 | 35 | 243 |  | 353 |
 | IV programme Catsam (Centre d’Assistance | 63 | 35 | 126 |  | 224 |
 | Technique et Stratégique pour les Agences |  |  |  |  |  |
 | Méditerranéennes II ) |  |  |  |  |  |
-| Subvention UE - Programme européen Jeunesse | 1 260 | 130 | 14 354 |  | 15 744 |
-| + en action (PEJA) | 740 | 89 | 12 263 |  | 13 092 |
+| Subvention UE - Programme européen Jeunesse en action (PEJA) | 1 260 | 130 | 14 354 |  | 15 744 |
+| + | 740 | 89 | 12 263 |  | 13 092 |
 | suvbvention UE - contribution au fonctionnement général |  |  |  |  |  |
 | Total des crédits prévus | 3 603 | 505 | 15 132 | 27 | 19 267 |
 | Total des crédits consommés | 3 338 | 494 | 12 871 | 18 | 16 721 |

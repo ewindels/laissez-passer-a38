@@ -19904,10 +19904,10 @@ EXEC
 | P144 | Environnement et prospective de la politique de défense | ISAE - Institut supérieur de l'aéronautique et de l'espace | 34 062 000 | 34 062 000 | 8 450 000 | 2 900 000 | 0 |
 | P212 | Soutien de la politique de la défense | Musée de l'air et de l'espace | 5 071 000 | 5 071 000 | 4 234 000 | 4 234 000 | 0 |
 | P212 | Soutien de la politique de la défense | Musée de l'armée | 7 154 000 | 7 154 000 | 3 437 000 | 3 437 000 | 50 000 |
-| P212 | Soutien de la | Musée national de la marine | 5 925 000 | 5 925 000 | 60 907 00 | 8 483 000 | 0 |
-| + | politique de la défense |  |  |  | 0 |  |  |
+| P212 | Soutien de la politique de la défense | Musée national de la marine | 5 925 000 | 5 925 000 | 60 907 00 | 8 483 000 | 0 |
+| + |  |  |  |  | 0 |  |  |
 | P144 | Environnement | ONERA - Office national d'études et de recherches aérospatiales | 105 000 000 | 105 000 000 | 15 000 00 | 15 000 000 | 0 |
-| + | et prospective de la politique de défense |  |  |  | 0 |  |  |
+|  | et prospective de la politique de défense |  |  |  | 0 |  |  |
 | P212 | Soutien de la politique de la défense | SHOM - Service hydrographique et océanographique de la marine | 40 071 000 | 40 071 000 | 0 | 0 | 0 |
 | P144 | Environnement et prospective de la politique de défense | X - Ecole polytechnique | 85 948 000 | 85 948 000 | 0 | 0 | 0 |
 | P212 | Soutien de la politique de la défense | X - Ecole polytechnique | 0 | 0 | 2 400 000 | 2 400 000 | 0 |
@@ -20659,18 +20659,18 @@ EXEC
 | P191 | Recherche duale (civile et militaire) | CEA - Commissariat à l'énergie atomique et aux énergies alternatives | 27 318 000 | 26 130 000 | 0 | 0 | 0 |
 | P172 | Recherches scientifiques et technologiques pluridisciplinaire s | CIRAD - Centre de coopération internationale en recherche agronomique pour le développement | 125 446 000 | 125 446 000 | 2 600 000 | 2 600 000 |  |
 | P186 | Recherche culturelle et culture scientifique | CMN - Centre des monuments nationaux | 0 | 0 | 0 | 0 | 30 000 |
-| P191 | Recherche | CNES - Centre national d'études spatiales | 38 647 000 | 38 647 000 | 106 309 0 | 101 889 000 | 0 |
-| + | duale (civile et militaire) |  |  |  | 00 |  |  |
+| P191 | Recherche duale (civile et militaire) | CNES - Centre national d'études spatiales | 38 647 000 | 38 647 000 | 106 309 0 | 101 889 000 | 0 |
+| + |  |  |  |  | 00 |  |  |
 | P193 | Recherche spatiale | CNES - Centre national d'études spatiales | 552 142 000 | 552 142 000 |  |  |  |
 | P172 | Recherches scientifiques et technologiques pluridisciplinaire s | CNRS - Centre national de la recherche scientifique | 2 485 015 000 | 2 467 015 000 |  |  |  |
 | P186 | Recherche culturelle et culture scientifique | CNRS - Centre national de la recherche scientifique |  |  |  |  | 1 550 000 |
-| P150 | Formations | Communautés d'universités et établissements | 15 242 000 | 15 242 000 | 39 541 00 | 1 932 000 |  |
-| + | supérieures et recherche universitaire |  |  |  | 0 |  |  |
+| P150 | Formations supérieures et recherche universitaire | Communautés d'universités et établissements | 15 242 000 | 15 242 000 | 39 541 00 | 1 932 000 |  |
+| + |  |  |  |  | 0 |  |  |
 | P231 | Vie étudiante | Communautés d'universités et établissements | 245 000 | 245 000 |  |  |  |
 | P186 | Recherche culturelle et culture scientifique | Ecoles d'architecture - Ecoles nationales supérieures d'architecture | 830 000 | 830 000 | 0 | 0 | 0 |
 | P186 | Recherche culturelle et culture scientifique | Ecoles d'art en Région | 53 000 | 16 000 | 0 | 0 | 0 |
-| P142 | Enseignement | Ecoles d'enseignement supérieur agricole et vétérinaire | 37 697 000 | 37 697 000 | 15 214 00 | 14 437 000 | 4 702 000 |
-| + | supérieur et recherche agricoles |  |  |  | 0 |  |  |
+| P142 | Enseignement supérieur et recherche agricoles | Ecoles d'enseignement supérieur agricole et vétérinaire | 37 697 000 | 37 697 000 | 15 214 00 | 14 437 000 | 4 702 000 |
+| + |  |  |  |  | 0 |  |  |
 | P150 | Formations supérieures et recherche universitaire | Ecoles d'enseignement supérieur agricole et vétérinaire | 1 102 000 | 1 102 000 |  |  |  |
 <!-- /tableau -->
 

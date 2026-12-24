@@ -4379,13 +4379,13 @@ Les dépenses de fonctionnement courant se répartissent comme suit : Dépenses 
 | en M€ | CP |
 | --- | --- |
 | coût de maintenance et de renouvellement du parc automobile | 0,50 |
-| + frais de changement de résidence | 0,12 |
-| + accueil physique et téléphonique | 0,59 |
-| + achat ou location de mobilier | 0,12 |
+| frais de changement de résidence | 0,12 |
+| accueil physique et téléphonique | 0,59 |
+| achat ou location de mobilier | 0,12 |
 | fournitures de bureau et achat de papier | 0,18 |
-| + frais d’affranchissement et de courrier | 0,23 |
-| + acquisition et maintenance de matériels techniques (dont visioconférence, sonorisation, vidéos) | 0,09 |
-| + frais de logistiques et entretien divers | 0,95 |
+| frais d’affranchissement et de courrier | 0,23 |
+| acquisition et maintenance de matériels techniques (dont visioconférence, sonorisation, vidéos) | 0,09 |
+| frais de logistiques et entretien divers | 0,95 |
 | Total | 2,78 |
 <!-- /tableau -->
 

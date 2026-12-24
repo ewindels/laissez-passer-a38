@@ -4579,9 +4579,9 @@ La participation des lycéens des voies technologique et professionnelle aux Co
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | 27 | 24,7 | 29 | 30 | 32 | 34 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 15 | 14,1 | Sans objet | Sans objet | Sans objet | Sans objet |
-| + b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 39 | 35,7 | 43 | 43 | 44 | 45 |
+| b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 39 | 35,7 | 43 | 43 | 44 | 45 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 30 | 27,7 | Sans objet | Sans objet | Sans objet | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 56 | 52,9 | 58,5 | 60 | 61 | 62 |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 56 | 52,9 | 58,5 | 60 | 61 | 62 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 49 | 47,2 | Sans objet | Sans objet | Sans objet | Sans objet |
 <!-- /tableau -->
 
@@ -10367,9 +10367,9 @@ Concernant ce sous-indicateur, la réalisation 2021 met en évidence une diminut
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | a) Taux d'emploi 6 mois après la sortie de formation des élèves de CAP ayant obtenu le diplôme | % | 27 | 24,7 | 29 | 30 | 32 | 34 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de CAP n'ayant pas obtenu le diplôme | % | 15 | 14,1 | Sans objet | Sans objet | Sans objet | Sans objet |
-| + b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 39 | 35,7 | 43 | 43 | 44 | 45 |
+| b) Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel ayant obtenu le diplôme | % | 39 | 35,7 | 43 | 43 | 44 | 45 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de baccalauréat professionnel n'ayant pas obtenu le diplôme | % | 30 | 27,7 | Sans objet | Sans objet | Sans objet | Sans objet |
-| + c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 56 | 52,6 | 58,5 | 60 | 61 | 62 |
+| c) Taux d'emploi 6 mois après la sortie de formation des élèves de BTS ayant obtenu le diplôme | % | 56 | 52,6 | 58,5 | 60 | 61 | 62 |
 | Pour information : Taux d'emploi 6 mois après la sortie de formation des élèves de BTS n'ayant pas obtenu le diplôme | % | 49 | 47,2 | Sans objet | Sans objet | Sans objet | Sans objet |
 <!-- /tableau -->
 

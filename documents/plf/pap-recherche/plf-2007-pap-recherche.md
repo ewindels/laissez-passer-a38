@@ -4299,9 +4299,9 @@ INDICATEUR 1.4 : Taux de paiement des bourses sur critères sociaux pour les moi
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | Nombre | 370 659 |  | 364 419 |  | - | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 84,4 |  | 81,4 | 85 | 86 | 90 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 84,4 |  | 81,4 | 85 | 86 | 90 |
 | Nombre | Nombre | 402 127 |  | 405 857 |  | - | - |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 91,5 |  | 90,7 | 93 | 94 | 96 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 91,5 |  | 90,7 | 93 | 94 | 96 |
 <!-- /tableau -->
 
 NB : A partir de ce PLF, le taux de paiement des bourses prend en compte les boursiers sur critères sociaux (BCS), hors les boursiers à taux 0, et le nombre total de BCS est donné par l’enquête DEPP de mars de l’année N. Source des données : CNOUS, DEPP. OBJECTIF n°2 : Améliorer les conditions de vie et de travail des étudiants en optimisant les coûts (du point de vue de l’usager et du contribuable)

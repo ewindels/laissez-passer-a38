@@ -2118,12 +2118,12 @@ Les services soutenus dans leur fonctionnement par la Direction des services adm
 |  | AE | CP |
 | --- | --- | --- |
 | fournitures de bureau | 187 000 | 187 000 |
-| + autres fournitures | 65 000 | 65 000 |
-| + travaux d’impression | 115 000 | 115 000 |
-| + copieurs | 120 000 | 120 000 |
+| autres fournitures | 65 000 | 65 000 |
+| travaux d’impression | 115 000 | 115 000 |
+| copieurs | 120 000 | 120 000 |
 | frais de correspondance | 245 000 | 245 000 |
-| + abonnements et documentation | 497 108 | 474 119 |
-| + autres prestations de service | 813 000 | 793 000 |
+| abonnements et documentation | 497 108 | 474 119 |
+| autres prestations de service | 813 000 | 793 000 |
 | Total | 2 042 108 | 1 999 119 |
 <!-- /tableau -->
 
@@ -2146,11 +2146,11 @@ Dépenses immobilières et frais liés aux locaux : 4,4 M€ en AE et 4,5 M€ e
 |  | AE | CP |
 | --- | --- | --- |
 | agencements, installations, maintenance des bâtiments | 190 000 | 170 000 |
-| + entretien immobilier | 1 400 000 | 1 100 000 |
-| + énergie, eau | 1 000 000 | 1 000 000 |
-| + nettoyage des locaux | 30 000 | 600 000 |
+| entretien immobilier | 1 400 000 | 1 100 000 |
+| énergie, eau | 1 000 000 | 1 000 000 |
+| nettoyage des locaux | 30 000 | 600 000 |
 | gardiennage et accueil | 1 400 000 | 1 300 000 |
-| + entretien parcs et jardins - déchets | 375 000 | 355 000 |
+| entretien parcs et jardins - déchets | 375 000 | 355 000 |
 | Total | 4 395 000 | 4 525 000 |
 <!-- /tableau -->
 
@@ -2200,16 +2200,16 @@ AE et CP) ;
 |  | AE | CP |
 | --- | --- | --- |
 | abonnements en ligne et informations dématérialisées | 229 850 | 215 850 |
-| + téléphonie (abonnements et communications) | 945 000 | 905 000 |
-| + téléphonie (infrastructures et matériels téléphoniques | 270 000 | 200 000 |
-| + consommables informatiques et maintenance des logiciels | 30 000 | 30 000 |
+| téléphonie (abonnements et communications) | 945 000 | 905 000 |
+| téléphonie (infrastructures et matériels téléphoniques consommables informatiques et maintenance des logiciels | 270 000 | 200 000 |
+| + | 30 000 | 30 000 |
 | projets informatiques | 2 427 000 | 2 121 000 |
-| + coûts des réseaux informatiques | 579 880 | 689 880 |
-| + matériels informatiques, logiciels bureautiques et maintenance | 410 200 | 775 978 |
-| + coûts d’hébergement externe (sites Internet et messagerie) | 596 770 | 560 892 |
+| coûts des réseaux informatiques | 579 880 | 689 880 |
+| matériels informatiques, logiciels bureautiques et maintenance | 410 200 | 775 978 |
+| coûts d’hébergement externe (sites Internet et messagerie) | 596 770 | 560 892 |
 | coûts de développement de sites web | 46 300 | 46 400 |
-| + coûts des moyens d’impression | 450 000 | 500 000 |
-| + diverses prestations intellectuelles | 565 000 | 655 000 |
+| coûts des moyens d’impression | 450 000 | 500 000 |
+| diverses prestations intellectuelles | 565 000 | 655 000 |
 | Total | 6 550 000 | 6 700 000 |
 <!-- /tableau -->
 

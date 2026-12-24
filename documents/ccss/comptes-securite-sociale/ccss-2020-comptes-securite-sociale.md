@@ -3536,14 +3536,14 @@ Tableau 1 ● Évolution des prestations de soins de ville
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 83 143 | 2,7% | 86 573 | 4,1% | 100,0% | 100% | 4,1 |
 | Honoraires médicaux et dentaires | 22 905 | 2,6% | 21 892 | -5,3% | -10,8% | 27,9% | -1,5 |
-| + dt Généralistes | 5 729 | 0,8% | 5 433 | -5,2% | -21,3% | 8,3% | -0,4 |
-| + dt Spécialistes | 11 775 | 2,6% | 11 180 | -5,1% | -2,9% | 14,1% | -0,7 |
-| + dt Sages-femmes | 339 | 11,5% | 351 | 3,4% | 0,7% | 0,4% | 0,0 |
+| dt Généralistes | 5 729 | 0,8% | 5 433 | -5,2% | -21,3% | 8,3% | -0,4 |
+| dt Spécialistes | 11 775 | 2,6% | 11 180 | -5,1% | -2,9% | 14,1% | -0,7 |
+| dt Sages-femmes | 339 | 11,5% | 351 | 3,4% | 0,7% | 0,4% | 0,0 |
 | dt Dentistes | 3 640 | 2,9% | 3 391 | -6,8% | 4,5% | 3,9% | -0,3 |
 | Honoraires paramédicaux | 11 802 | 4,2% | 11 569 | -2,2% | 9,6% | 13,6% | -0,3 |
-| + dt Infirmiers | 7 079 | 4,5% | 7 490 | 5,8% | 17,6% | 8,0% | 0,5 |
-| + dt Kinésithérapeutes | 3 857 | 3,2% | 3 329 | -13,7% | -6,7% | 4,6% | -0,6 |
-| + dt Orthophonistes | 736 | 4,8% | 631 | -14,3% | -1,4% | 0,9% | -0,1 |
+| dt Infirmiers | 7 079 | 4,5% | 7 490 | 5,8% | 17,6% | 8,0% | 0,5 |
+| dt Kinésithérapeutes | 3 857 | 3,2% | 3 329 | -13,7% | -6,7% | 4,6% | -0,6 |
+| dt Orthophonistes | 736 | 4,8% | 631 | -14,3% | -1,4% | 0,9% | -0,1 |
 | dt Orthoptistes | 130 | 20,5% | 119 | -8,4% | 0,1% | 0,1% | 0,0 |
 | Laboratoires | 3 281 | 2,8% | 4 582 | 39,7% | 23,8% | 3,9% | 1,6 |
 | Transports de malades | 4 240 | -0,8% | 3 859 | -7,7% | -3,2% | 5,0% | -0,4 |
@@ -3962,10 +3962,10 @@ Détail du calcul de la revalorisation des pensions
 | --- | --- | --- | --- | --- | --- |
 | Prix hors tabac estimés pour l'année N |  |  |  |  |  |
 | › estimé en août N-1 / juillet N | 0,9 |  |  |  |  |
-| + estimé en décembre N-1 / novembre N | - | 1,6 | 0,9 | 0,2 | 0,6 |
+| › estimé en décembre N-1 / novembre N | - | 1,6 | 0,9 | 0,2 | 0,6 |
 | › Coefficient de revalorisation |  |  |  | 0,3% ou 1% | 0,4 |
-| + au 1er octobre | 0,3 | - |  |  |  |
-| + au 1er janvier |  | - | 0,3 |  |  |
+| › au 1er octobre | 0,3 | - |  |  |  |
+| › au 1er janvier |  | - | 0,3 |  |  |
 | › Revalorisation en moyenne annuelle | 0,2 | 0,6 | 0,3 | 0,7 | 0,4 |
 <!-- /tableau -->
 
@@ -4303,14 +4303,14 @@ Tableau 1 ● Evolution 2017-2020 des dépenses de gestion du régime général 
 |  | CNAM › 2017 |  |  | 2020 | évol. 18- | évol. 19- | CNAF |  |  | 2020 | évol. | évol. | CNAV |  |  | 2020 | évol. | évol. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | en millions d'euros |  | 2018 | 2019 | (p) | 19 | 20 | 2017 | 2018 | 2019 | (p) | 18-19 | 19-20 | 2017 | 2018 | 2019 | (p) | 18-19 | 19-20 |
-| + dépenses de personnel (périmètre courant) | 4044 | 4027 | 3890 | 4092 | -3,4% | 5,2% | 1519 1490 1450 1940 -2,7% 33,8% |  |  |  |  |  | 790 | 736 | 714 | 810 | -2,9% | 13,4% |
-| + dépenses de personnel (périmètre constant) | 4143 | 4123 | 3976 | 4092 | -3,6% | 2,9% | 1982 1938 1875 1940 -3,2% 3,4% |  |  |  |  |  | 899 | 842 | 809 | 810 | -3,9% | 0,1% |
-| + autres dépenses de fonctionnement (périmètre courant) | 975 | 935 | 888 | 936 | -5,1% | 5,4% | 316 | 303 | 305 | 376 | 0,8% | 23,2% | 192 | 201 | 206 | 271 | 2,4% | 31,8% |
+| dépenses de personnel (périmètre courant) | 4044 | 4027 | 3890 | 4092 | -3,4% | 5,2% | 1519 1490 1450 1940 -2,7% 33,8% |  |  |  |  |  | 790 | 736 | 714 | 810 | -2,9% | 13,4% |
+| dépenses de personnel (périmètre constant) | 4143 | 4123 | 3976 | 4092 | -3,6% | 2,9% | 1982 1938 1875 1940 -3,2% 3,4% |  |  |  |  |  | 899 | 842 | 809 | 810 | -3,9% | 0,1% |
+| autres dépenses de fonctionnement (périmètre courant) | 975 | 935 | 888 | 936 | -5,1% | 5,4% | 316 | 303 | 305 | 376 | 0,8% | 23,2% | 192 | 201 | 206 | 271 | 2,4% | 31,8% |
 | autres dépenses de fonctionnement (périmètre constant) | 1071 | 1023 | 974 | 936 | -4,8% | -3,9% | 382 | 363 | 366 | 376 | 0,8% | 2,8% | 298 | 297 | 300 | 271 | 1,1% | -9,6% |
 | SOUS TOTAL dépenses limitatives de fonctionnement (périmètre courant) | 5019 | 4962 | 4778 | 5028 | -3,7% | 5,2% | 1835 | 1792 | 1755 | 2316 | -2,1% | 32,0% | 982 | 937 | 920 | 1081 | -1,8% | 17,5% |
 | SOUS TOTAL dépenses limitatives de fonctionnement (périmètre constant) | 5215 | 5146 | 4950 | 5028 | -3,8% | 1,6% | 2364 | 2301 | 2241 | 2316 | -2,6% | 3,3% | 1197 | 1139 | 1109 | 1081 | -2,6% | -2,5% |
 | dépenses évaluatives (périmètre courant) | 534 | 616 | 595 | 588 | -3,4% | -1,2% | 161 | 152 | 187 | 200 | 22,9% | 7,0% | 97 | 108 | 109 | 119 | 1,1% | 8,8% |
-| + dépenses évaluatives (périmètre constant) | 551 | 632 | 610 | 588 | -3,5% | -3,6% | 205 | 174 | 208 | 200 | 19,8% | -4,0% | 115 | 125 | 125 | 119 | -0,1% | -5,2% |
+| dépenses évaluatives (périmètre constant) | 551 | 632 | 610 | 588 | -3,5% | -3,6% | 205 | 174 | 208 | 200 | 19,8% | -4,0% | 115 | 125 | 125 | 119 | -0,1% | -5,2% |
 | TOTAL dépenses BRUTES hors investissement (périmètre courant) | 5553 | 5578 | 5373 | 5616 | -3,7% | 4,5% | 1995 1944 1942 2516 -0,1% 29,6% |  |  |  |  |  | 1079 | 1044 | 1029 | 1199 | -1,5% | 16,6% |
 | TOTAL dépenses BRUTES hors investissement (périmètre constant) | 5766 | 5778 | 5560 | 5616 | -3,8% | 1,0% | 2569 | 2475 | 2449 | 2516 | -1,0% | 2,7% | 1313 | 1264 | 1234 | 1199 | -2,3% | -2,8% |
 | TOTAL dépenses NETTES hors investissement (périmètre courant) | 4971 | 4920 | 4656 | 5092 | -5,4% | 9,4% | 1758 | 1737 | 1723 | 2238 | -0,8% | 29,9% | 920 | 871 | 838 | 1053 | -3,7% | 25,6% |
@@ -4321,14 +4321,14 @@ Tableau 1 ● Evolution 2017-2020 des dépenses de gestion du régime général 
 |  | ACOSS › 2017 |  |  | 2020 | évol. 18- | évol. 19- | REGIME GENERAL |  | 2020 | évol. | évol. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | en millions d'euros |  | 2018 | 2019 | (p) | 19 | 20 | 2017 2018 | 2019 | (p) | 18-19 | 19-20 |
-| + dépenses de personnel (périmètre courant) | 902 | 851 | 844 | 1011 | -0,8% | 19,8% | 7255 7103 6898 7853 -2,9% 13,8% |  |  |  |  |
-| + dépenses de personnel (périmètre constant) | 1043 | 988 | 967 | 1011 | -2,1% | 4,6% | 8068 7891 7627 7853 -3,3% 3,0% |  |  |  |  |
-| + autres dépenses de fonctionnement (périmètre courant) | 266 | 260 | 259 | 368 | -0,3% | 42,0% | 1749 1699 1658 1951 -2,4% 17,7% |  |  |  |  |
+| dépenses de personnel (périmètre courant) | 902 | 851 | 844 | 1011 | -0,8% | 19,8% | 7255 7103 6898 7853 -2,9% 13,8% |  |  |  |  |
+| dépenses de personnel (périmètre constant) | 1043 | 988 | 967 | 1011 | -2,1% | 4,6% | 8068 7891 7627 7853 -3,3% 3,0% |  |  |  |  |
+| autres dépenses de fonctionnement (périmètre courant) | 266 | 260 | 259 | 368 | -0,3% | 42,0% | 1749 1699 1658 1951 -2,4% 17,7% |  |  |  |  |
 | autres dépenses de fonctionnement (périmètre constant) | 403 | 384 | 381 | 368 | -0,7% | -3,5% | 2154 2066 2021 1951 -2,2% -3,4% |  |  |  |  |
 | SOUS TOTAL dépenses limitatives de fonctionnement (périmètre courant) | 1168 | 1111 | 1103 | 1379 | -0,7% | 25,0% | 9004 8802 8556 9804 -2,8% 14,6% |  |  |  |  |
 | SOUS TOTAL dépenses limitatives de fonctionnement (périmètre constant) | 1446 | 1372 | 1348 | 1379 | -1,7% | 2,3% | 10222 9957 9648 9804 -3,1% 1,6% |  |  |  |  |
 | dépenses évaluatives (périmètre courant) | 236 | 222 | 217 | 213 | -2,3% | -1,7% | 1028 1098 1108 1120 0,9% 1,1% |  |  |  |  |
-| + dépenses évaluatives (périmètre constant) | 260 | 245 | 238 | 213 | -2,7% | -10,3% | 1132 1175 1181 1120 0,5% -5,2% |  |  |  |  |
+| dépenses évaluatives (périmètre constant) | 260 | 245 | 238 | 213 | -2,7% | -10,3% | 1132 1175 1181 1120 0,5% -5,2% |  |  |  |  |
 | TOTAL dépenses BRUTES hors investissement (périmètre courant) | 1404 | 1333 | 1320 | 1592 | -0,9% | 20,6% | 10032 9900 9664 10924 -2,4% 13,0% |  |  |  |  |
 | TOTAL dépenses BRUTES hors investissement (périmètre constant) | 1706 | 1616 | 1586 | 1592 | -1,9% | 0,4% | 11353 11133 10829 10924 -2,7% 0,9% |  |  |  |  |
 | TOTAL dépenses NETTES hors investissement (périmètre courant) | 990 | 903 | 833 | 1105 | -7,8% | 32,7% | 8638 8431 8050 9487 -4,5% 17,9% |  |  |  |  |

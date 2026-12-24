@@ -422,10 +422,10 @@ Tableau 6. Les dépenses d’intervention
 | --- | --- | --- | --- | --- |
 |  | Dépenses discrétionnaires | 29,24 | 31,17 | 27,99 |
 | 129 | Total dépenses | 29,24 | 31,17 |  |
-| + | d’intervention |  |  | 27,99 |
+|  | d’intervention |  |  | 27,99 |
 |  | Dépenses discrétionnaires | 0,1 | 0,07 | 0,04 |
 | 308 | Total dépenses | 0,1 | 0,07 |  |
-| + | d’intervention |  |  | 0,04 |
+|  | d’intervention |  |  | 0,04 |
 <!-- /tableau -->
 
 Source : DSAF

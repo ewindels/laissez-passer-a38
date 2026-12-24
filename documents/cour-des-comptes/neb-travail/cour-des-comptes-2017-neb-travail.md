@@ -259,14 +259,14 @@ Tableau n° 1 :  La programmation initiale (en M€)
 | CAS Pensions | 190,05 | -0,35 | 0,08 | 1,43 | 191,21 |
 | HT2 | 11 075,96 | 1 753,62 | -359,99 | 2 358,80 | 14 828,39 |
 | dont contrats aidés (y compris DOM) | 2 442,01 |  | -10,71 | -15,00 | 2 416,30 |
-| + insertion par l'activité économique | 815,57 | 177,00 | 3,85 | 2,05 | 998,47 |
-| + dispositifs travailleurs handicapés | 364,30 |  | 1,96 | 7,43 | 373,70 |
-| + garantie-jeune | 255,39 |  |  | 164,71 | 420,10 |
+| insertion par l'activité économique | 815,57 | 177,00 | 3,85 | 2,05 | 998,47 |
+| dispositifs travailleurs handicapés | 364,30 |  | 1,96 | 7,43 | 373,70 |
+| garantie-jeune | 255,39 |  |  | 164,71 | 420,10 |
 | subvention à Pôle emploi | 1 507,00 |  |  |  | 1 507,00 |
 | Fonds de solidarité | 1 601,25 | -205,00 | -63,25 |  | 1 333,00 |
-| + autres allocations | 187,21 |  | -37,71 |  | 149,50 |
-| + autres dispositifs du programme 102 | 362,91 |  | 3,20 | 44,88 | 411,00 |
-| + sous total 102 | 7 535,65 | -28,00 | -102,66 | 204,08 | 7 609,07 |
+| autres allocations | 187,21 |  | -37,71 |  | 149,50 |
+| autres dispositifs du programme 102 | 362,91 |  | 3,20 | 44,88 | 411,00 |
+| sous total 102 | 7 535,65 | -28,00 | -102,66 | 204,08 | 7 609,07 |
 | Prime embauche TPE-PME | 84,80 |  | -49,03 | 1 896,21 | 1 931,98 |
 | Contrat de génération | 159,34 |  | -43,12 |  | 116,22 |
 | Aide TPE jeunes apprentis | 221,84 |  | -86,00 |  | 135,84 |
@@ -282,9 +282,9 @@ Tableau n° 1 :  La programmation initiale (en M€)
 | Contrat de sécurisation professionnelle | 88,80 |  |  | -21,30 | 67,50 |
 | Exonérations ACCRE | 0,00 | 199,00 |  |  | 199,00 |
 | Autres dispositifs du programme 103 | 330,52 | -22,00 | -15,20 | -14,30 | 279,03 |
-| + sous total 103 | 3 309,57 | 1 816,00 | -244,77 | 2 155,81 | 7 036,61 |
-| + programme 111 | 91,84 |  | -12,56 | -0,77 | 78,51 |
-| + programme 155 (hors T2) | 138,91 | -34,38 |  | -0,32 | 104,21 |
+| sous total 103 | 3 309,57 | 1 816,00 | -244,77 | 2 155,81 | 7 036,61 |
+| programme 111 | 91,84 |  | -12,56 | -0,77 | 78,51 |
+| programme 155 (hors T2) | 138,91 | -34,38 |  | -0,32 | 104,21 |
 | Total mission | 11 701,32 | 1 752,44 | -359,71 | 2 363,73 | 15 457,77 |
 | Total mission hors CAS | 11 511,27 | 1 752,79 | -359,79 | 2 362,30 | 15 266,56 |
 <!-- /tableau -->

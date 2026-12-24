@@ -450,18 +450,18 @@ CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 | AE CP |  |  |
 | Initiative 1 : Diviser par deux le nombre de passoires thermiques occupées par des ménages modestes propriétaires ou locataires du parc social | 390 | 575 |
 | + | 390 | 455 |
-| Transformer le crédit d’impôt pour la transition énergétique en une prime immédiatement perceptible | 390 | 575 |
-| + (Accélérer la transition écologique) | 390 | 455 |
+| Transformer le crédit d’impôt pour la transition énergétique en une prime immédiatement perceptible (Accélérer la transition écologique) | 390 | 575 |
+| + | 390 | 455 |
 | Initiative 3 : Accompagner le remplacement de véhicules polluants | 405 | 405 |
 | + | 405 | 405 |
-| Accompagner le remplacement de véhicules polluants | 405 | 405 |
-| + (Accélérer la transition écologique) | 405 | 405 |
+| Accompagner le remplacement de véhicules polluants (Accélérer la transition écologique) | 405 | 405 |
+| + | 405 | 405 |
 | Initiative 5 : Moderniser les réseaux routiers et ferroviaires | 638 | 538 |
 | + | 638 | 538 |
-| Accélérer la rénovation du réseau ferré | 488 | 388 |
-| + (Accélérer la transition écologique) | 488 | 388 |
-| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) | 150 | 150 |
-| + (Accélérer la transition écologique) | 150 | 150 |
+| Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | 488 | 388 |
+| + | 488 | 388 |
+| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | 150 | 150 |
+| + | 150 | 150 |
 | Initiative 8 : Développer des modèles de rupture pour la ville de demain | 158 | 158 |
 | + | 158 | 158 |
 | Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) | 158 | 158 |
@@ -7864,14 +7864,14 @@ Les plafonds notifiés par la tutelle diffèrent de ceux indiqués en LFI pour 3
 | mouvements en gestion du responsable de programme | Agences de l'eau › ETP | Agences de l'eau › ETPT | OFB › ETP | OFB › ETPT | Parcs nationaux › ETP | Parcs nationaux › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
 | mises à disposition d'agents de l'OFB aux agences de l'eau | -3 | 2,9 | 3 | -2,9 | 0 | 0 |
-| + "prêt" d'un ETPT de l'OFB aux agences de l'eau dans le cadre de leur chantier de mutualisation | 0 | 1 | 0 | -1 | 0 | 0 |
-| + non prise en compte du mouvement entre l'ex-AFB et les parcs voté en LFI 2019 | 0 | 0 | 0 | 5 | 0 | -5 |
-| + mouvement en gestion 2018 de 2 ETPT de l'ex-AFB vers les parcs nationaux ultramarins | 0 | 0 | 0 | -2 | 0 | 2 |
+| "prêt" d'un ETPT de l'OFB aux agences de l'eau dans le cadre de leur chantier de mutualisation | 0 | 1 | 0 | -1 | 0 | 0 |
+| non prise en compte du mouvement entre l'ex-AFB et les parcs voté en LFI 2019 | 0 | 0 | 0 | 5 | 0 | -5 |
+| mouvement en gestion 2018 de 2 ETPT de l'ex-AFB vers les parcs nationaux ultramarins | 0 | 0 | 0 | -2 | 0 | 2 |
 | création du premier poste du service facturier en 2019 au sein du groupement comptable des parcs nationaux de l'ex-AFB | 0 | 0 | 0 | 1 | 0 | -1 |
 | Transfert en gestion (« mesure de périmètre ») des effectifs mis à disposition du GIP préfigurateur du 11e parc national jusqu’en 2019 par l’ex-AFB vers les parcs nationaux | 0 | 0 | -5 | -5 | 5 | 5 |
-| + total des mouvements | -3 | 3,9 | -2 | -4,9 | 5 | 1 |
-| + plafonds et schémas votés en LFI 2020 | -40 | 1 536 | 0 | 2 659 | 8 | 802 |
-| + plafonds et schémas notifiés en 2020 par le responsable de programme | -43 | 1 539,9 | -2 | 2 654,1 | 13 | 803 |
+| total des mouvements | -3 | 3,9 | -2 | -4,9 | 5 | 1 |
+| plafonds et schémas votés en LFI 2020 | -40 | 1 536 | 0 | 2 659 | 8 | 802 |
+| plafonds et schémas notifiés en 2020 par le responsable de programme | -43 | 1 539,9 | -2 | 2 654,1 | 13 | 803 |
 <!-- /tableau -->
 
 En réalisation 2020 les ETPT des opérateurs du programme 113 s’élèvent à 5 084 ETPT contre 5 146 ETPT en réalisation 2019, soit une diminution de 62 ETPT par rapport à 2019.

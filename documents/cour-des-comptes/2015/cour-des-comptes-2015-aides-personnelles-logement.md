@@ -657,10 +657,10 @@ Tableau n° 6 : montants moyens des prélèvements et prestations par unité de 
 | Prélèvements (*) |  | - 165 |  | - 333 |  |
 | Prestations |  |  | 5 985 |  | 4 332 |
 | dont : |  |  |  |  |  |
-| + allocations familiales |  |  | 881 |  | 737 |
-| + autres prestations familiales (**) |  |  | 1 044 |  | 839 |
+| allocations familiales |  |  | 881 |  | 737 |
+| autres prestations familiales (**) |  |  | 1 044 |  | 839 |
 | aides au logement |  |  | 1 831 |  | 1 350 |
-| + minima sociaux |  |  | 2 229 |  | 1 406 |
+| minima sociaux |  |  | 2 229 |  | 1 406 |
 | Revenu disponible (B) |  |  | 9 948 |  | 11 266 |
 | Taux de redistribution (B-A) / A |  |  | 141 % |  | 55 % |
 <!-- /tableau -->

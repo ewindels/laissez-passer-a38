@@ -10495,19 +10495,19 @@ Un recensement a identifié cent quatre-vingt-dix-neuf seuils ainsi répartis :
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | code du travail | 2 | 14 | 4 | 2 | 25 | 8 | 6 | 27 | 88 |
 | dont ordonnances du travail |  | 7 | 1 |  | 14 |  |  | 12 | 34 |
-| + code de commerce | 5 |  | 7 |  | 10 | 3 | 9 | 5 | 39 |
-| + code général des impôts et loi de finances | 6 | 4 | 1 |  | 4 |  | 16 | 1 | 32 |
-| + code de la sécurité sociale | 2 | 3 | 6 | 1 | 4 | 1 | 2 |  | 19 |
+| code de commerce | 5 |  | 7 |  | 10 | 3 | 9 | 5 | 39 |
+| code général des impôts et loi de finances | 6 | 4 | 1 |  | 4 |  | 16 | 1 | 32 |
+| code de la sécurité sociale | 2 | 3 | 6 | 1 | 4 | 1 | 2 |  | 19 |
 | code monétaire et financier | 4 |  |  |  | 2 |  | 2 | 1 | 9 |
-| + code des transports |  |  |  |  | 1 | 1 | 1 |  | 3 |
-| + code de l'environnement |  |  | 2 |  |  |  |  |  | 2 |
-| + code du tourisme |  |  |  |  | 2 |  |  |  | 2 |
+| code des transports |  |  |  |  | 1 | 1 | 1 |  | 3 |
+| code de l'environnement |  |  | 2 |  |  |  |  |  | 2 |
+| code du tourisme |  |  |  |  | 2 |  |  |  | 2 |
 | code général des collectivités territoriales |  | 1 |  |  |  |  |  |  | 1 |
-| + législation relative à l'artisanat | 1 |  |  |  |  |  |  |  | 1 |
-| + code de la construction et de l'habitat |  |  | 1 |  |  |  |  |  | 1 |
-| + législation relative aux lanceurs d'alerte |  |  |  |  | 1 |  |  |  | 1 |
+| législation relative à l'artisanat | 1 |  |  |  |  |  |  |  | 1 |
+| code de la construction et de l'habitat |  |  | 1 |  |  |  |  |  | 1 |
+| législation relative aux lanceurs d'alerte |  |  |  |  | 1 |  |  |  | 1 |
 | code rural et de la pêche |  |  | 1 |  |  |  |  |  | 1 |
-| + totaux | 20 | 22 | 22 | 3 | 49 | 13 | 36 | 34 | 199 |
+| totaux | 20 | 22 | 22 | 3 | 49 | 13 | 36 | 34 | 199 |
 <!-- /tableau -->
 
 1: Notamment: "au moins un salarié", "deux salariés au plus", "trois salariés au plus", "dix salariés au plus", "au moins dix salariés" 2: "moins de onze salariés", "inférieur ou égal à onze salariés", "au moins onze salariés" 3: "moins de vingt salariés", "vingt salariés au plus", "au moins salariés", "plus de vingt salariés" 4: "au moins de vingt-cinq salariés", "plus de vingt-cinq salariés", "au moins trente-cinq salariés" 5: "moins de cinquante salariés", "inférieur ou égal à cinquante salariés", "au moins cinquante salariés", "plus de cinquante salariés" 6: Notamment: "au moins cent salariés", "moins de cent cinquante salariés", "au moins cent cinquante salariés", "au moins deux cent salariés" 7: Notamment:  "moins de deux cent cinquante salariés", "inférieur ou égal à deux cent cinquante salariés", "au moins deux cent cinquante salariés" 8: Notamment: "au moins trois cent salariés", "au moins cinq cent salariés",  "au moins mille salariés", "au moins cinq mille salariés"

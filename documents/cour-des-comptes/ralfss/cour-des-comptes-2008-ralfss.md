@@ -741,23 +741,23 @@ En M€
 | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES NETTES | 143 442 | 149 049 | 149 729 | 5 607 | 3,9 | -680 |
 | Prestations | 123 094 | 128 130 | 128 427 | 5 036 | 4,1 | -297 |
-| + prestations légales | 121 048 | 126 471 | 126 381 | 5 424 | 4,5 | 90 |
-| + prestations extra-légales | 427 | 380 | 417 | -46 | -10,9 | -37 |
-| + autres prestations | 656 | 708 | 699 | 52 | 7,9 | 9 |
+| prestations légales | 121 048 | 126 471 | 126 381 | 5 424 | 4,5 | 90 |
+| prestations extra-légales | 427 | 380 | 417 | -46 | -10,9 | -37 |
+| autres prestations | 656 | 708 | 699 | 52 | 7,9 | 9 |
 | dotations nettes aux provisions | 924 | 529 | 895 | -395 | -42,8 | -366 |
-| + pertes sur créances irrécouvrables | 39 | 42 | 35 | 2 | 5,5 | 6 |
+| pertes sur créances irrécouvrables | 39 | 42 | 35 | 2 | 5,5 | 6 |
 | Transferts entre organismes | 13 832 | 14 096 | 14 227 | 264 | 1,9 | -131 |
 | Charges financières | 130 | 255 | 258 | 125 | 96,1 | -3 |
 | Charges nettes de gestion courante | 4 956 | 4 984 | 5 075 | 28 | 0,6 | -91 |
 | Autres charges | 1 431 | 1 585 | 1 743 | 154 | 10,8 | -158 |
 | PRODUITS NETS | 137 506 | 144 420 | 143 527 | 6 914 | 5,0 | 894 |
 | Cotisations effectives | 62 331 | 64 606 | 64 347 | 2 274 | 3,6 | 259 |
-| + cotisations sociales des actifs | 62 261 | 64 437 | 64 119 | 2 176 | 3,5 | 319 |
-| + cotisations des inactifs | 503 | 524 | 513 | 21 | 4,2 | 11 |
-| + autres cotisations sociales | 161 | 199 | 222 | 39 | 24,0 | -23 |
+| cotisations sociales des actifs | 62 261 | 64 437 | 64 119 | 2 176 | 3,5 | 319 |
+| cotisations des inactifs | 503 | 524 | 513 | 21 | 4,2 | 11 |
+| autres cotisations sociales | 161 | 199 | 222 | 39 | 24,0 | -23 |
 | majorations et pénalités | 192 | 191 | 195 | -2 | -0,8 | -4 |
-| + reprises nettes de provisions | -22 | 1 | 26 | 23 | -105,7 | -25 |
-| + pertes sur créances irrécouvrables | -763 | -746 | -727 | 17 | -2,2 | -19 |
+| reprises nettes de provisions | -22 | 1 | 26 | 23 | -105,7 | -25 |
+| pertes sur créances irrécouvrables | -763 | -746 | -727 | 17 | -2,2 | -19 |
 | Cotisations prises en charge par l’Etat | 1 365 | 1 611 | 1 609 | 246 | 18,0 | 2 |
 | Cotisations prises en charge par la sécurité sociale | 200 | 160 | 240 | -39 | -19,7 | -80 |
 | CSG | 47 139 | 49 793 | 48 959 | 2 654 | 5,6 | 834 |
@@ -819,9 +819,9 @@ En M€
 | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES NETTES | 84 850 | 90 302 | 89 984 | 5 452 | 6,4 | 318 |
 | Prestations | 77 850 | 82 613 | 82 647 | 4 763 | 6,1 | -34 |
-| + prestations légales | 77 543 | 82 298 | 82 315 | 4 755 | 6,1 | -17 |
-| + prestations extra-légales | 281 | 286 | 304 | 5 | 1,8 | -18 |
-| + dotations nettes aux provisions | 22 | 25 | 25 | 3 | 13,2 | 1 |
+| prestations légales | 77 543 | 82 298 | 82 315 | 4 755 | 6,1 | -17 |
+| prestations extra-légales | 281 | 286 | 304 | 5 | 1,8 | -18 |
+| dotations nettes aux provisions | 22 | 25 | 25 | 3 | 13,2 | 1 |
 | pertes sur créances irrécouvrables | 3 | 4 | 4 | 1 | 19,5 | 0 |
 | Transferts entre organismes | 5 800 | 5 956 | 5 897 | 157 | 2,7 | 59 |
 | Charges financières | 257 | 492 | 473 | 235 | 91,7 | 18 |
@@ -829,11 +829,11 @@ En M€
 | Autres charges | 43 | 303 | 44 | 260 | 597,9 | 259 |
 | PRODUITS NETS | 82 995 | 85 730 | 85 400 | 2 735 | 3,3 | 330 |
 | Cotisations effectives | 58 020 | 60 200 | 59 584 | 2 180 | 3,8 | 616 |
-| + cotisations sociales des actifs | 57 677 | 59 827 | 59 233 | 2 149 | 3,7 | 594 |
-| + autres cotisations sociales | 523 | 614 | 568 | 90 | 17,3 | 46 |
-| + majorations et pénalités | 190 | 188 | 193 | -2 | -1,0 | -5 |
+| cotisations sociales des actifs | 57 677 | 59 827 | 59 233 | 2 149 | 3,7 | 594 |
+| autres cotisations sociales | 523 | 614 | 568 | 90 | 17,3 | 46 |
+| majorations et pénalités | 190 | 188 | 193 | -2 | -1,0 | -5 |
 | reprises nettes de provisions | 106 | 34 | 20 | -72 | -67,9 | 14 |
-| + pertes sur créances irrécouvrables | -477 | -463 | -430 | 14 | -3,0 | -33 |
+| pertes sur créances irrécouvrables | -477 | -463 | -430 | 14 | -3,0 | -33 |
 | Cotisations prises en charge par l’Etat | 1 110 | 1 290 | 1 281 | 181 | 16,3 | 9 |
 | ITAF | 6 144 | 7 296 | 7 450 | 1 152 | 18,7 | -154 |
 | Contributions publiques | 131 | 139 | 131 | 9 | 6,6 | 8 |
@@ -877,20 +877,20 @@ En M€
 | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES NETTES | 53 391 | 54 461 | 54 761 | 1 070 | 2,0 | -301 |
 | Prestations | 40 977 | 42 231 | 42 291 | 1 254 | 3,1 | -60 |
-| + prestations légales | 37 463 | 38 574 | 38 542 | 1 111 | 3,0 | 32 |
-| + prestations extra-légales | 3 337 | 3 495 | 3 632 | 158 | 4,7 | -136 |
-| + autres prestations | 0 | 0 | 30 | 0 | -50,6 | -30 |
+| prestations légales | 37 463 | 38 574 | 38 542 | 1 111 | 3,0 | 32 |
+| prestations extra-légales | 3 337 | 3 495 | 3 632 | 158 | 4,7 | -136 |
+| autres prestations | 0 | 0 | 30 | 0 | -50,6 | -30 |
 | dotations nettes aux provisions | 75 | 59 | -18 | -16 | -20,9 | 77 |
-| + pertes sur créances irrécouvrables | 102 | 103 | 104 | 1 | 1,2 | -2 |
+| pertes sur créances irrécouvrables | 102 | 103 | 104 | 1 | 1,2 | -2 |
 | Transferts entre organismes | 6 819 | 6 815 | 7 061 | -4 | -0,1 | -246 |
 | Charges financières | 2 | 8 | 2 | 7 | 368,9 | 7 |
 | Charges nettes de gestion courante | 1 585 | 1 589 | 1 627 | 4 | 0,2 | -38 |
 | Autres charges | 4 009 | 3 817 | 3 781 | -192 | -4,8 | 36 |
 | PRODUITS NETS | 52 500 | 54 617 | 54 263 | 2 116 | 4,0 | 354 |
 | Cotisations effectives | 30 128 | 31 090 | 31 063 | 962 | 3,2 | 27 |
-| + cotisations sociales des actifs | 30 340 | 31 274 | 31 269 | 933 | 3,1 | 4 |
-| + majorations et pénalités | 109 | 110 | 112 | 1 | 0,7 | -1 |
-| + reprises nettes de provisions | 9 | 51 | 0 | 42 | 440,5 | 51 |
+| cotisations sociales des actifs | 30 340 | 31 274 | 31 269 | 933 | 3,1 | 4 |
+| majorations et pénalités | 109 | 110 | 112 | 1 | 0,7 | -1 |
+| reprises nettes de provisions | 9 | 51 | 0 | 42 | 440,5 | 51 |
 | pertes sur créances irrécouvrables | -331 | -345 | -318 | -14 | 4,1 | -27 |
 | Cotisations prises en charge par l’Etat | 581 | 707 | 659 | 127 | 21,8 | 48 |
 | Cotisations prises en charge par la sécurité sociale | 262 | 257 | 275 | -6 | -2,1 | -19 |
@@ -922,11 +922,11 @@ En M€
 |  | Réalisations › Tableau d’équilibre 2006 | Réalisations › Tableau d’équilibre 2007 | Prévision 2007 rectifiée | Variation 2006/2007 › en valeur | Variation 2006/2007 › en % | Ecart réalisation/ prévision |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prestations légales | 37 463 | 38 574 | 38 542 | 1 111 | 3,0 | 32 |
-| + allocations en faveur de la famille | 15 922 | 16 196 | 16 183 | 274 | 1,7 | 12 |
-| + allocations et aides pour la garde des jeunes enfants | 10 441 | 10 911 | 10 965 | 471 | 4,5 | -54 |
-| + allocation de rentrée scolaire | 1 390 | 1 381 | 1 378 | -9 | -0,6 | 3 |
+| allocations en faveur de la famille | 15 922 | 16 196 | 16 183 | 274 | 1,7 | 12 |
+| allocations et aides pour la garde des jeunes enfants | 10 441 | 10 911 | 10 965 | 471 | 4,5 | -54 |
+| allocation de rentrée scolaire | 1 390 | 1 381 | 1 378 | -9 | -0,6 | 3 |
 | allocations de logement familial | 3 616 | 3 672 | 3 702 | 56 | 1,6 | -30 |
-| + allocation en faveur des handicapés | 5 798 | 6 113 | 6 000 | 315 | 5,4 | 113 |
+| allocation en faveur des handicapés | 5 798 | 6 113 | 6 000 | 315 | 5,4 | 113 |
 | Frais de tutelle et autres | 297 | 301 | 314 | 4 | 1,4 | -13 |
 <!-- /tableau -->
 
@@ -2075,12 +2075,12 @@ En M€
 |  | 2006 Comptes provisoires mars 2007 | 2006 Comptes définitifs mars 2008 | 2007 Comptes provisoires mars 2008 |
 | --- | --- | --- | --- |
 | Établissements publics | 52 268 | 52 251 | 53 978 |
-| + a- Établissements publics | 51 881 | 51 815 | 53 521 |
+| a- Établissements publics | 51 881 | 51 815 | 53 521 |
 | dont |  |  |  |
 | ODMCO | 31 514 | 31 468 | 32 120 |
 | MIGAC | 5 427 | 5 420 | 6 193 |
 | ODAM | 14 940 | 14 921 | 15 209 |
-| + b- autres frais d’établissements publics | 387 | 436 | 453 |
+| b- autres frais d’établissements publics | 387 | 436 | 453 |
 | Établissements privés | 10 964 | 10 901 | 11 105 |
 | FMESPP | 327 | 327 | 373 |
 | Total établissements de santé | 63 560 | 63 479 | 65 456 |

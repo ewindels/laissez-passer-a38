@@ -1724,17 +1724,17 @@ Tableau n° 9 : affectation des moyens ORE de 2018 à 2020 pour toutes les unive
 | Objectif de financement | Détail du financement | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
 |  | commission d'examen des vœux, directeur des études, accompagnement pédagogique | 5 831 661 | 11 142 044 | 11 142 044 |
-| + Indemnisation des personnels impliqués dans la mise en œuvre de la loi | reconnaissance de l'investissement pédagogique | 2 010 000 | 2 010 000 | 2 010 000 |
-| + | complément exceptionnel destiné aux personnels non-enseignants | 2 990 000 |  |  |
+| Indemnisation des personnels impliqués dans la mise en œuvre de la loi | reconnaissance de l'investissement pédagogique | 2 010 000 | 2 010 000 | 2 010 000 |
+|  | complément exceptionnel destiné aux personnels non-enseignants | 2 990 000 |  |  |
 |  | Sous-total | 10 631 661 | 13 152 044 | 13 152 044 |
 |  | création d'emplois d’enseignants pour encadrer les nouveaux étudiants* | 9 786 067 | 40 600 289 | 63 141 645 |
-| + Augmentation des capacités des filières en tension | création d'emplois d’enseignants pour encadrer les sur-inscrits** | 1 135 833 | 3 627 500 | 3 627 500 |
-| + | forfait sur-inscrits | 2 750 000 |  |  |
-| + | heures complémentaires | 5 687 161 | 1 629 243 | 4 887 729 |
+| Augmentation des capacités des filières en tension | création d'emplois d’enseignants pour encadrer les sur-inscrits** | 1 135 833 | 3 627 500 | 3 627 500 |
+|  | forfait sur-inscrits | 2 750 000 |  |  |
+|  | heures complémentaires | 5 687 161 | 1 629 243 | 4 887 729 |
 |  | dotation fonctionnement |  | 830 600 | 415 850 |
 |  | Sous-total | 19 359 052 | 46 687 632 | 72 072 724 |
 | › Dispositifs d’aide à la réussite (« oui si ») | création d'emplois d’enseignants pour encadrer les étudiants « oui si »* | 7 793 557 | 25 889 800 | 30 791 756 |
-| + Investissement*** | projets immobiliers ou numériques | 6 980 883 | 12 757 879 | 8 482 994 |
+| › Investissement*** | projets immobiliers ou numériques | 6 980 883 | 12 757 879 | 8 482 994 |
 | TOTAL |  | 44 965 163 | 98 486 655 | 124 499 519 |
 
 *en 2018-2019, 21 335 places en L1 ; en 2019-2020 : 795 en IUT, 5 531 places en L1, 9 678 en L2 et 650 en « Rebond » ** Sur-inscrits : le MESRI a donné des dotations supplémentaires aux universités franciliennes qui s’engageaient à accueillir plus d’étudiants que leurs capacités d’accueil ne le leur permettaient. Chaque université francilienne a reçu 250 000 € pour augmenter le taux d’appel des candidats de 10 % dans Parcoursup. *** total des investissements prévus jusqu'en 2022 : 35 914 321 € Source : Cour des comptes d’après les données du MESRI (ces données intègrent l’INALCO).
@@ -3559,11 +3559,11 @@ Tableau n° 29 : évolution entre 2017 et 2019 des paramétrages des matières p
 | SVT | 0,08 | 0,11 | 0,10 | 0,04 | 0,07 | 0,07 |
 | Sciences | 0,04 | 0,17 | 0,16 | 0,02 | 0,11 | 0,10 |
 | SES | 0,08 | 0,14 | 0,14 | 0,04 | 0,1 | 0,09 |
-| Mathématiques | 0,08 | 0,16 |  | 0,04 | 0,11 |  |
-| + de spécialité |  |  | 0,16 |  |  | 0,11 |
+| Mathématiques de spécialité | 0,08 | 0,16 |  | 0,04 | 0,11 |  |
+| + |  |  | 0,16 |  |  | 0,11 |
 | Économie-Droit | 0,07 | 0,10 | 0,10 | 0,05 | 0,07 | 0,07 |
 | Enseignement | 0,09 | 0,12 |  | 0,04 | 0,09 |  |
-| + technologique et professionnel |  |  | 0,12 |  |  | 0,09 |
+| technologique et professionnel |  |  | 0,12 |  |  | 0,09 |
 | Prévention- | 0,03 | 0,06 |  | 0,01 | 0,05 |  |
 | Santé- |  |  | 0,07 |  |  | 0,05 |
 | Environnement |  |  |  |  |  |  |

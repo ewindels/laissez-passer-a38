@@ -1435,9 +1435,9 @@ Déclinés par type de porteurs, le nombre de microcrédits s’établit comme s
 | Origine porteurs | Réunion | Martinique | Guadeloupe | Total |
 | --- | --- | --- | --- | --- |
 | RMI/RSA | 87 | 56 | 34 | 177 |
-| + allocation de retour à l'emploi | 79 | 24 | 23 | 126 |
+| allocation de retour à l'emploi | 79 | 24 | 23 | 126 |
 | Aucun | 127 | 50 | 18 | 195 |
-| + autres | 32 | 13 | 31 | 76 |
+| autres | 32 | 13 | 31 | 76 |
 | Total microcrédits | 325 | 143 | 106 | 574 |
 <!-- /tableau -->
 

@@ -354,11 +354,11 @@ L’indicateur proposé mesure la participation aux projets sélectionnés par l
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux de participation des opérateurs de la | % | 7ème PCRD : | Total 7ème PCRD : 9,4 | H2020 : 9,5 | H2020 : 8,6 | H2020 : 9,0 | 10 |
-| + mission dans les projets financés par le |  | 9,5 |  |  |  |  |  |
+| Taux de participation des opérateurs de la mission dans les projets financés par le | % | 7ème PCRD : | Total 7ème PCRD : 9,4 | H2020 : 9,5 | H2020 : 8,6 | H2020 : 9,0 | 10 |
+| + |  | 9,5 |  |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
-| Taux de coordination des opérateurs de la | % | 7ème PCRD : | Total 7ème PCRD : 10,5 | H2020 : 10,7 | H2020 : 4,9 | H2020 : 6,0 | 11 |
-| + mission dans les projets financés par le |  | 10,7 |  |  |  |  |  |
+| Taux de coordination des opérateurs de la mission dans les projets financés par le | % | 7ème PCRD : | Total 7ème PCRD : 10,5 | H2020 : 10,7 | H2020 : 4,9 | H2020 : 6,0 | 11 |
+| + |  | 10,7 |  |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
@@ -6244,15 +6244,15 @@ Le troisième indicateur (3.3) élargit l’observation au-delà des opérateurs
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Taux de participation des opérateurs du | % | 7ème PCRD : | Total 7ème PCRD : 2,9 | H2020 : 3,1 | H2020 : 2,1 | H2020 : 2,1 | 3,1 |
-| + programme dans les projets financés par le |  | 3,0 |  |  |  |  |  |
+| Taux de participation des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | Total 7ème PCRD : 2,9 | H2020 : 3,1 | H2020 : 2,1 | H2020 : 2,1 | 3,1 |
+| + |  | 3,0 |  |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
-| Taux de coordination des opérateurs du | % | 7ème PCRD : | Total 7ème PCRD : 5,6 | H2020 : 5,61 | H2020 : 2,3 | H2020 : 2,5 | 5,80 |
-| + programme dans les projets financés par le |  | 5,6 |  |  |  |  |  |
+| Taux de coordination des opérateurs du programme dans les projets financés par le | % | 7ème PCRD : | Total 7ème PCRD : 5,6 | H2020 : 5,61 | H2020 : 2,3 | H2020 : 2,5 | 5,80 |
+| + |  | 5,6 |  |  |  |  |  |
 | PCRD de l'Union européenne |  |  |  |  |  |  |  |
 | Nombre de candidatures françaises | nombre | 7ème PCRD : 38 729 | Total 7ème PCRD : 38 729 | H2020 : n.d. | H2020 : 7 795 | H2020 : 9 100 | n.d. |
-| Taux de sélection des projets des équipes | % | 7ème PCRD : | Total 7ème PCRD : 23,3 | H2020 : 23,3 | H2020 : 17,5 | H2020 : 20,0 | 23,5 |
-| + françaises |  | 23,3 |  |  |  |  |  |
+| Taux de sélection des projets des équipes françaises | % | 7ème PCRD : | Total 7ème PCRD : 23,3 | H2020 : 23,3 | H2020 : 17,5 | H2020 : 20,0 | 23,5 |
+| + |  | 23,3 |  |  |  |  |  |
 <!-- /tableau -->
 
 Précisions méthodologiques

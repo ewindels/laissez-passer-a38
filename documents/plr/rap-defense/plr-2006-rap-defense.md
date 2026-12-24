@@ -16862,10 +16862,10 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 |  | Programmes | PLF | Prévision LFI | Consommation | Ecart consommation/LFI |
 | --- | --- | --- | --- | --- | --- |
 | AE | aéronefs | 8,00 | 8,00 | 13,82 |  |
-| + | investissements | 114,60 | 119,24 | 128,41 |  |
+|  | investissements | 114,60 | 119,24 | 128,41 |  |
 | › | Total | 122,60 | 127,24 | 142,23 | 14,99 |
 | › CP | aéronefs | 8,00 | 8,00 | 3,63 |  |
-| + | investissements | 95,35 | 106,80 | 157,19 |  |
+| › | investissements | 95,35 | 106,80 | 157,19 |  |
 | › | Total | 113,35 | 114,80 | 160,82 | 46,02 |
 <!-- /tableau -->
 

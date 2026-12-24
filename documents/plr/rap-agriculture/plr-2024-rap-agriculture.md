@@ -2870,9 +2870,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | FranceAgriMer | 0 | 962 | 14 | 0 | 12 | 0 |
 | + | 0 | 965 | 19 | 0 | 15 | 0 |
 | + | 0 | 958 | 15 | 0 | 12 | 0 |
-| GIP - BIO - Agence française pour le développement et la promotion de | 0 | 19 | 3 | 0 | 2 | 0 |
+| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | 0 | 19 | 3 | 0 | 2 | 0 |
 | + | 0 | 20 | 4 | 0 | 2 | 0 |
-| + l'agriculture biologique | 0 | 20 | 4 | 0 | 1 | 0 |
+| + | 0 | 20 | 4 | 0 | 1 | 0 |
 | IFCE - Institut français du cheval et de l'équitation | 0 | 585 | 11 | 0 | 7 | 0 |
 | + | 0 | 603 | 33 | 0 | 19 | 0 |
 | + | 0 | 577 | 10 | 0 | 8 | 1 |
@@ -3811,10 +3811,10 @@ DEPENSES PAR DESTINATION
 | › des personnes - 304) |  |  |  |  |  |  |  |  |  |
 | › 21- Coopération internationale | 300 | 0 | 0 | 1 350 | 1 350 | 0 | 0 | 1 650 | 1 650 |
 | + | 143 | 0 | 0 | 475 | 410 | 0 | 0 | 618 | 553 |
-| › 22- Plan de relance | 0 | 167 | 240 | 1 000 | 138 375 | 0 | 0 | 1 167 | 138 615 |
-| + Agriculture | 0 | 238 | 230 | 255 | 43 562 | 0 | 0 | 493 | 43 792 |
-| › 23- Plan de relance | 0 | 5 | 56 | 0 | 47 639 | 0 | 0 | 5 | 47 695 |
-| + Pêche | 0 | 0 | 55 | 0 | 4 961 | 0 | 0 | 0 | 5 016 |
+| › 22- Plan de relance Agriculture | 0 | 167 | 240 | 1 000 | 138 375 | 0 | 0 | 1 167 | 138 615 |
+| + | 0 | 238 | 230 | 255 | 43 562 | 0 | 0 | 493 | 43 792 |
+| › 23- Plan de relance Pêche | 0 | 5 | 56 | 0 | 47 639 | 0 | 0 | 5 | 47 695 |
+| + | 0 | 0 | 55 | 0 | 4 961 | 0 | 0 | 0 | 5 016 |
 | › 24- BPI - France 2030 vague 2 | 0 | 168 | 293 | 0 | 0 | 0 | 0 | 168 | 293 |
 | + | 0 | 371 | 411 | 0 | 0 | 0 | 0 | 371 | 411 |
 | Total | 82 843 | 26 731 | 46 776 | 401 724 | 452 038 | 13 361 | 13 680 | 524 659 | 595 336 |
@@ -4299,30 +4299,30 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01- Accompagner | 0 | 21 | 20 | 0 | 0 | 0 | 0 | 21 | 20 |
-| + l'élaboration des politiques publiques dédiées à la filière équine et contrôler leur mise en oeuvre | 0 | 77 | 81 | 0 | 0 | 0 | 0 | 77 | 81 |
-| 02- Identifier et | 0 | 291 | 279 | 0 | 0 | 0 | 0 | 291 | 279 |
-| + valoriser les activités au service de la filière | 0 | 243 | 193 | 0 | 0 | 0 | 0 | 243 | 193 |
-| 03- Développer | 0 | 971 | 930 | 0 | 0 | 0 | 0 | 971 | 930 |
-| + l'attractivité des métiers et accompagner l'adaptation de l'offre de formation | 0 | 780 | 769 | 0 | 0 | 8 | 14 | 787 | 783 |
-| 04- Organiser la | 0 | 1 493 | 1 430 | 0 | 0 | 0 | 0 | 1 493 | 1 430 |
-| + production de connaissances et de ressources pour éclairer les décisions et répondre aux défis actuels et à venir | 0 | 1 402 | 1 414 | 0 | 0 | 13 | 77 | 1 415 | 1 491 |
-| 05- Contribuer aux | 0 | 426 | 408 | 0 | 0 | 0 | 0 | 426 | 408 |
-| + politiques de soutien des sports équestres | 0 | 466 | 586 | 0 | 0 | 0 | 0 | 466 | 586 |
-| 06- Sécuriser la | 0 | 4 790 | 4 725 | 0 | 0 | 4 200 | 4 200 | 8 990 | 8 925 |
-| + traçabilité sanitaire et zootechnique des équidés, en s'adaptant/intégrant les évolutions réglementaires, scientifiques et technologiques | 0 | 4 969 | 5 278 | 0 | 0 | 4 264 | 372 | 9 233 | 5 650 |
-| 07- Appui aux tutelles | 0 | 441 | 422 | 0 | 0 | 0 | 0 | 441 | 422 |
-| + dans l'application de la réglementation et la réalisation des contrôles | 0 | 347 | 339 | 0 | 0 | 84 | 367 | 431 | 707 |
-| 08- Engager | 0 | 915 | 876 | 0 | 0 | 0 | 0 | 915 | 876 |
-| + l'adaptation du Cadre noir aux attentes sociétales dans le cadre de la transformation de l'IFCE | 0 | 891 | 832 | 0 | 0 | 4 | 20 | 895 | 852 |
-| 09- Renforcer | 0 | 382 | 374 | 0 | 0 | 0 | 0 | 382 | 374 |
-| + l'efficience de la gestion de l'IFCE | 0 | 436 | 395 | 0 | 0 | 33 | 781 | 469 | 1 176 |
-| 10- Mettre en place une | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
-| + stratégie RH garantissant le maintien des compétences, l'accompagnement des agents au changement et l'amélioration de leurs conditions de travail | 0 | 9 | 8 | 0 | 0 | 0 | 0 | 9 | 8 |
-| 11- Coordonner les | 0 | 40 | 39 | 0 | 0 | 0 | 0 | 40 | 39 |
-| + actions de promotion de la filière équine française à l'international | 0 | 215 | 149 | 0 | 0 | 0 | 0 | 215 | 149 |
-| 12- Valoriser le | 0 | 190 | 182 | 0 | 0 | 0 | 0 | 190 | 182 |
-| + patrimoine équestre français / conserver et vitaliser les patrimoines et les savoir-faire équestres français | 0 | 77 | 67 | 0 | 0 | 0 | 0 | 77 | 67 |
+| 01- Accompagner l'élaboration des politiques publiques dédiées à la filière équine et contrôler leur mise en oeuvre | 0 | 21 | 20 | 0 | 0 | 0 | 0 | 21 | 20 |
+| + | 0 | 77 | 81 | 0 | 0 | 0 | 0 | 77 | 81 |
+| 02- Identifier et valoriser les activités au service de la filière | 0 | 291 | 279 | 0 | 0 | 0 | 0 | 291 | 279 |
+| + | 0 | 243 | 193 | 0 | 0 | 0 | 0 | 243 | 193 |
+| 03- Développer l'attractivité des métiers et accompagner l'adaptation de l'offre de formation | 0 | 971 | 930 | 0 | 0 | 0 | 0 | 971 | 930 |
+| + | 0 | 780 | 769 | 0 | 0 | 8 | 14 | 787 | 783 |
+| 04- Organiser la production de connaissances et de ressources pour éclairer les décisions et répondre aux défis actuels et à venir | 0 | 1 493 | 1 430 | 0 | 0 | 0 | 0 | 1 493 | 1 430 |
+| + | 0 | 1 402 | 1 414 | 0 | 0 | 13 | 77 | 1 415 | 1 491 |
+| 05- Contribuer aux politiques de soutien des sports équestres | 0 | 426 | 408 | 0 | 0 | 0 | 0 | 426 | 408 |
+| + | 0 | 466 | 586 | 0 | 0 | 0 | 0 | 466 | 586 |
+| 06- Sécuriser la traçabilité sanitaire et zootechnique des équidés, en s'adaptant/intégrant les évolutions réglementaires, scientifiques et technologiques | 0 | 4 790 | 4 725 | 0 | 0 | 4 200 | 4 200 | 8 990 | 8 925 |
+| + | 0 | 4 969 | 5 278 | 0 | 0 | 4 264 | 372 | 9 233 | 5 650 |
+| 07- Appui aux tutelles dans l'application de la réglementation et la réalisation des contrôles | 0 | 441 | 422 | 0 | 0 | 0 | 0 | 441 | 422 |
+| + | 0 | 347 | 339 | 0 | 0 | 84 | 367 | 431 | 707 |
+| 08- Engager l'adaptation du Cadre noir aux attentes sociétales dans le cadre de la transformation de l'IFCE | 0 | 915 | 876 | 0 | 0 | 0 | 0 | 915 | 876 |
+| + | 0 | 891 | 832 | 0 | 0 | 4 | 20 | 895 | 852 |
+| 09- Renforcer l'efficience de la gestion de l'IFCE | 0 | 382 | 374 | 0 | 0 | 0 | 0 | 382 | 374 |
+| + | 0 | 436 | 395 | 0 | 0 | 33 | 781 | 469 | 1 176 |
+| 10- Mettre en place une stratégie RH garantissant le maintien des compétences, l'accompagnement des agents au changement et l'amélioration de leurs conditions de travail | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
+| + | 0 | 9 | 8 | 0 | 0 | 0 | 0 | 9 | 8 |
+| 11- Coordonner les actions de promotion de la filière équine française à l'international | 0 | 40 | 39 | 0 | 0 | 0 | 0 | 40 | 39 |
+| + | 0 | 215 | 149 | 0 | 0 | 0 | 0 | 215 | 149 |
+| 12- Valoriser le patrimoine équestre français / conserver et vitaliser les patrimoines et les savoir-faire équestres français | 0 | 190 | 182 | 0 | 0 | 0 | 0 | 190 | 182 |
+| + | 0 | 77 | 67 | 0 | 0 | 0 | 0 | 77 | 67 |
 | 13- Achat et entretien des chevaux | 0 | 1 204 | 1 153 | 0 | 0 | 450 | 450 | 1 654 | 1 603 |
 | + | 0 | 1 220 | 1 212 | 0 | 0 | 480 | 480 | 1 700 | 1 692 |
 | 14- Immobilier | 0 | 2 744 | 2 628 | 0 | 0 | 8 784 | 3 662 | 11 528 | 6 290 |
@@ -7676,9 +7676,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de | 0 | 1 323 | 87 | 16 | 16 | 0 |
+| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | 0 | 1 323 | 87 | 16 | 16 | 0 |
 | + | 0 | 1 340 | 87 | 0 | 11 | 0 |
-| + l'environnement et du travail | 0 | 1 340 | 111 | 0 | 21 | 0 |
+| + | 0 | 1 340 | 111 | 0 | 21 | 0 |
 | Total | 0 | 1 323 | 87 | 16 | 16 | 0 |
 | + | 0 | 1 340 | 87 | 0 | 11 | 0 |
 | + | 0 | 1 340 | 111 | 0 | 21 | 0 |

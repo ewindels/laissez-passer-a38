@@ -1214,16 +1214,14 @@ TABLEAU DES AUTORISATION D'ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à fin 2020 | Engagements › Eng 2021 | Paiements › 2021 | Paiements › 2022 | Paiements › 2023 | Paiements › > 2023 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Activités | PLF | 0,13 | 13,60 | 13,60 | 0,13 | 0,00 | 0,00 | 13,73 |
-| OS | opérationnelles |  |  |  |  |  |  |  |  |
-| + | (AOP) | PLR | 0,12 | 6,51 | 6,42 | 0,21 | 0,00 | 0,00 | 6,63 |
+| OS | opérationnelles (AOP) | PLR | 0,12 | 6,51 | 6,42 | 0,21 | 0,00 | 0,00 | 6,63 |
 |  | Dissuasion | PLF | 341,77 | 199,50 | 194,50 | 186,07 | 89,07 | 71,62 | 541,27 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | (DIS) | PLR | 367,67 | 199,10 | 206,89 | 153,31 | 109,47 | 97,11 | 566,77 |
 | › OS | Fonctionnemen t et activités spécifiques (FAS) | PLF | 22,87 | 383,82 | 384,18 | 20,47 | 2,04 | 0,00 | 406,69 |
 | › |  | PLR | 31,86 | 401,30 | 404,73 | 18,78 | 8,62 | 1,03 | 433,16 |
 | › | Prospective et | PLF | 1195,36 | 1010,12 | 742,53 | 794,32 | 374,67 | 334,79 | 2246,32 |
-| › OS | préparation de |  |  |  |  |  |  |  |  |
-| + | l'avenir (PPA) | PLR | 1140,89 | 1234,81 | 704,34 | 738,92 | 465,59 | 466,85 | 2375,70 |
+| › OS | préparation de l'avenir (PPA) | PLR | 1140,89 | 1234,81 | 704,34 | 738,92 | 465,59 | 466,85 | 2375,70 |
 | › | Renseignemen | PLF | 292,34 | 1257,58 | 353,69 | 447,98 | 173,08 | 575,18 | 1549,92 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | t (RENS) | PLR | 296,95 | 615,94 | 415,16 | 245,06 | 155,57 | 97,09 | 912,88 |
@@ -2269,11 +2267,9 @@ ENGAGEMENTS ET ÉCHÉANCIERS DE PAIEMENT (EN M€)
 | OS | Dissuasion (DIS) | PLF | 341,77 | 199,50 | 194,50 | 186,07 | 89,07 | 71,62 | 541,27 |
 | › |  | PLR | 367,67 | 199,10 | 206,89 | 153,31 | 109,47 | 97,11 | 566,77 |
 |  | Fonctionnement et | PLF | 0,36 | 301,66 | 302,02 | 0,00 | 0,00 | 0,00 | 302,02 |
-| OS | activités spécifiques |  |  |  |  |  |  |  |  |
-| + | (FAS) | PLR | 1,80 | 318,69 | 320,49 | 0,00 | 0,00 | 0,00 | 320,49 |
+| OS | activités spécifiques (FAS) | PLR | 1,80 | 318,69 | 320,49 | 0,00 | 0,00 | 0,00 | 320,49 |
 |  | Prospective et | PLF | 1194,29 | 1009,12 | 741,13 | 794,02 | 374,31 | 334,79 | 2244,25 |
-| OS | préparation de |  |  |  |  |  |  |  |  |
-| + | l'avenir (PPA) | PLR | 1140,15 | 1234,35 | 703,86 | 738,68 | 465,20 | 466,77 | 2374,51 |
+| OS | préparation de l'avenir (PPA) | PLR | 1140,15 | 1234,35 | 703,86 | 738,68 | 465,20 | 466,77 | 2374,51 |
 | Ecarts (PLR-PLF) |  |  | 26,79 | -241,86 | 6,42 | 88,10 | -111,28 | -157,47 | -174,22 |
 <!-- /tableau -->
 
@@ -7188,17 +7184,14 @@ ECHEANCIER DES PAIEMENTS
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à fin 2020 | Engagements › Eng 2021 | Paiements › 2021 | Paiements › 2022 | Paiements › 2023 | Paiements › >2023 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Activités | PLF | 28,59 | 191,24 | 188,48 | 31,23 | 0,13 | 0,00 | 219,84 |
-| OS | opérationnelles |  |  |  |  |  |  |  |  |
-| + | (AOP) | PLR | 34,05 | 196,21 | 198,28 | 23,67 | 5,99 | 2,32 | 230,27 |
+| OS | opérationnelles (AOP) | PLR | 34,05 | 196,21 | 198,28 | 23,67 | 5,99 | 2,32 | 230,27 |
 |  | Equipements | PLF | 329,03 | 236,62 | 217,68 | 192,80 | 90,73 | 64,44 | 565,65 |
-| OS | d'accompagnement |  |  |  |  |  |  |  |  |
-| + | (EAC) | PLR | 290,74 | 161,08 | 227,37 | 156,23 | 36,80 | 31,42 | 451,81 |
+| OS | d'accompagnement (EAC) | PLR | 290,74 | 161,08 | 227,37 | 156,23 | 36,80 | 31,42 | 451,81 |
 |  | Entretien | PLF | 2618,72 | 1423,25 | 946,32 | 1180,98 | 965,05 | 949,61 | 4041,97 |
-| OS | programmé du |  |  |  |  |  |  |  |  |
-| + | matériel (EPM) | PLR | 2721,17 | 2204,66 | 1257,17 | 1057,31 | 707,33 | 1904,03 | 4925,83 |
+| OS | programmé du matériel (EPM) | PLR | 2721,17 | 2204,66 | 1257,17 | 1057,31 | 707,33 | 1904,03 | 4925,83 |
 |  | Fonctionnement et | PLF | 102,14 | 126,79 | 123,58 | 33,21 | 4,38 | 67,76 | 228,93 |
 | OS | activités |  |  |  |  |  |  |  |  |
-| + | spécifiques (FAS) | PLR | 109,77 | 130,84 | 130,66 | 29,63 | 16,13 | 64,19 | 240,61 |
+|  | spécifiques (FAS) | PLR | 109,77 | 130,84 | 130,66 | 29,63 | 16,13 | 64,19 | 240,61 |
 |  | Infrastructures de | PLF | 106,81 | 107,35 | 95,59 | 79,74 | 21,67 | 17,16 | 214,16 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | Défense (NFRA) | PLR | 124,28 | 92,20 | 90,06 | 77,62 | 29,83 | 18,95 | 216,47 |
@@ -7748,14 +7741,12 @@ ECHEANCIER DES PAIEMENTS
 | › OS | Dissuasion | DIS | PLF | 1103,27 | 805,64 | 508,44 | 505,77 | 459,14 | 435,57 | 1908,91 |
 | › |  | DIS | PLR | 1155,97 | 367,51 | 489,38 | 430,43 | 302,03 | 301,65 | 1523,48 |
 | › | Equipements | EAC | PLF | 245,95 | 255,64 | 206,42 | 116,62 | 78,38 | 100,18 | 501,60 |
-| › OS | d'accompagneme |  |  |  |  |  |  |  |  |  |
-| + | nt | EAC | PLR | 250,09 | 215,38 | 194,98 | 132,38 | 43,15 | 94,96 | 465,47 |
+| › OS | d'accompagneme nt | EAC | PLR | 250,09 | 215,38 | 194,98 | 132,38 | 43,15 | 94,96 | 465,47 |
 | › | Entretien | EPM | PLF | 5413,51 | 2314,91 | 1507,18 | 1200,35 | 1217,07 | 3803,82 | 7728,42 |
-| › OS | programmé du |  |  |  |  |  |  |  |  |  |
-| + | matériel | EPM | PLR | 4530,08 | 3348,69 | 1728,05 | 1331,63 | 962,20 | 3856,89 | 7878,77 |
+| › OS | programmé du matériel | EPM | PLR | 4530,08 | 3348,69 | 1728,05 | 1331,63 | 962,20 | 3856,89 | 7878,77 |
 | › | Fonctionnement | FAS | PLF | 10,16 | 106,00 | 104,61 | 10,72 | 0,37 | 0,46 | 116,16 |
 | › OS | et activités |  |  |  |  |  |  |  |  |  |
-| + | spécifiques | FAS | PLR | 10,94 | 125,81 | 101,12 | 35,51 | 0,12 | 0,00 | 136,75 |
+| › | spécifiques | FAS | PLR | 10,94 | 125,81 | 101,12 | 35,51 | 0,12 | 0,00 | 136,75 |
 | › OS | Infrastructures de Défense | INFR A | PLF | 167,72 | 126,72 | 77,77 | 127,36 | 63,97 | 25,76 | 294,86 |
 | › |  | INFR A | PLR | 168,76 | 126,57 | 70,30 | 105,25 | 81,49 | 38,30 | 295,33 |
 | Total écarts |  |  |  | 1037,03 | -682,19 | -184,51 | -40,43 | 464,66 | 115,55 | 355,27 |
@@ -24521,7 +24512,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Première livraison de la version laser |  | décembre 2012 |  |  | décembre | 2012 |  |  |
 | + | Lancement du stade d’élaboration |  | décembre 2015 |  |  | décembre | 2015 |  |  |
-| + RMV SCALP EG | Lancement du stade de réalisation |  | décembre 2016 |  |  | décembre | 2016 |  |  |
+| RMV SCALP EG | Lancement du stade de réalisation |  | décembre 2016 |  |  | décembre | 2016 |  |  |
 | › CAESAR | Livraison du dernier des 33 CAESAR complémentaires |  |  | 2025 |  | 2027 |  | 20 mois |  |
 | ›› Justification des écarts : le nouveau calendrier emps de développement et d’approvisionnements longs. |  | prend en compte le marché notifié en |  |  |  |  |  | décembre 202 |  |
 | 4.2 - Echéancier commandes-livraisons |  |  |  |  |  |  |  |  |  |
@@ -27161,17 +27152,17 @@ ACTION 10 – Protection et sauvegarde
 | 10 – Protection et sauvegarde 10.74 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - SECOIA 10.75 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Patrouilleur futur 10.76 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Missiles 10.77 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - AVSIMAR | 1 512 940 423 604 423 912 1 070 396 33 917 918 777 200 000 422 411 395 2 169 226 |  | 1 512 940 423 604 423 912 0 1 070 396 0 33 917 918 777 200 000 422 411 395 0 2 169 226 | 521 210 371 463 200 853 28 016 675 21 521 720 39 457 922 51 262 619 112 253 481 93 163 496 50 192 514 49 197 497 |  | 521 210 371 463 200 853 28 016 675 21 521 720 39 457 922 51 262 619 112 253 481 93 163 496 50 192 514 49 197 497 |
 | Action / Sous-action | Titre 2 | Autres titres | Total | Titre 2 | Autres titres 43 313 573 40 138 624 163 995 167 138 351 280 82 467 614 67 143 690 1 513 425 2 421 929 | Total 43 313 573 40 138 624 0 0 163 995 167 138 351 280 82 467 614 67 143 690 1 513 425 2 421 929 |
 | › Prévision LFI y.c. FdC et AdP Réalisation |  |  |  |  |  |  |
-| › 10.79 – Assurer la sûreté des |  | 79 106 840 | 79 106 840 |  |  |  |
-| + approches, la sécurité de l'État, de la nation et des citoyens - Autres opérations |  | 25 197 908 | 25 197 908 |  |  |  |
-| › 10.80 – Assurer la sûreté des |  |  | 0 |  |  |  |
-| + approches, la sécurité de l'État, de la nation et des citoyens – Alerte |  |  | 0 |  |  |  |
+| › 10.79 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens - Autres opérations |  | 79 106 840 | 79 106 840 |  |  |  |
+| + |  | 25 197 908 | 25 197 908 |  |  |  |
+| › 10.80 – Assurer la sûreté des approches, la sécurité de l'État, de la nation et des citoyens – Alerte |  |  | 0 |  |  |  |
+| + |  |  | 0 |  |  |  |
 | › Avancée |  |  |  |  |  |  |
-| › 10.82 – Assurer la protection des forces |  | 546 363 806 | 546 363 806 |  |  |  |
-| + et des sites - Famille de systèmes sol-air futurs (FSAF) |  | 34 905 368 | 34 905 368 |  |  |  |
-| › 10.86 – Assurer la protection des forces |  | 107 029 777 | 107 029 777 |  |  |  |
-| + et des sites - Autres opérations et assurer la protection de l'homme |  | 85 026 421 | 85 026 421 |  |  |  |
-| › 10.87 – Assurer la protection de |  | 3 240 000 | 3 240 000 |  |  |  |
-| + l'homme - e-SAN |  | -274 721 | -274 721 |  |  |  |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) |  | 546 363 806 | 546 363 806 |  |  |  |
+| + |  | 34 905 368 | 34 905 368 |  |  |  |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme |  | 107 029 777 | 107 029 777 |  |  |  |
+| + |  | 85 026 421 | 85 026 421 |  |  |  |
+| › 10.87 – Assurer la protection de l'homme - e-SAN |  | 3 240 000 | 3 240 000 |  |  |  |
+| + |  | -274 721 | -274 721 |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 591 -->
@@ -28396,19 +28387,19 @@ ECHÉANCIERS DE PAIEMENTS (EN M€)
 
 | Niveau | CODE | PLF/PLR | Engagements › RàP à fin 2020 | Engagements › Eng 2021 | Paiements › 2021 | Paiements › 2022 | Paiements › 2023 | Paiements › >2023 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activités opérationnelles | AOP | PLF | 19,96 | 15,74 | 14,68 | 10,23 | 1,60 | 9,18 | 35,70 |
-| + (AOP) |  | PLR | 21,49 | 16,28 | 16,60 | 8,59 | 6,92 | 5,66 | 37,77 |
-| Dépenses hors dotation | DHDB | PLF | 8,48 | 10,01 | 10,01 | 5,09 | 0,00 | 3,39 | 18,49 |
-| + budgétaires |  | PLR | 6,16 | 9,82 | 7,72 | 4,69 | 2,49 | 1,08 | 15,98 |
+| Activités opérationnelles (AOP) | AOP | PLF | 19,96 | 15,74 | 14,68 | 10,23 | 1,60 | 9,18 | 35,70 |
+| + |  | PLR | 21,49 | 16,28 | 16,60 | 8,59 | 6,92 | 5,66 | 37,77 |
+| Dépenses hors dotation budgétaires | DHDB | PLF | 8,48 | 10,01 | 10,01 | 5,09 | 0,00 | 3,39 | 18,49 |
+| + |  | PLR | 6,16 | 9,82 | 7,72 | 4,69 | 2,49 | 1,08 | 15,98 |
 | (DHDB) |  |  |  |  |  |  |  |  |  |
-| Environnement programmes des | EPA | PLF | 151,66 | 132,71 | 118,60 | 78,28 | 46,67 | 40,82 | 284,37 |
-| + d'armement |  | PLR | 167,64 | 195,87 | 144,21 | 88,11 | 50,32 | 80,88 | 363,51 |
+| Environnement programmes des d'armement | EPA | PLF | 151,66 | 132,71 | 118,60 | 78,28 | 46,67 | 40,82 | 284,37 |
+| + |  | PLR | 167,64 | 195,87 | 144,21 | 88,11 | 50,32 | 80,88 | 363,51 |
 | (EPA) |  |  |  |  |  |  |  |  |  |
-| Fonctionnement et activités | FAS | PLF | 78,18 | 101,85 | 97,76 | 52,17 | 9,82 | 20,28 | 180,03 |
-| + spécifiques |  | PLR | 96,52 | 96,07 | 92,05 | 40,26 | 11,33 | 48,95 | 192,59 |
+| Fonctionnement et activités spécifiques | FAS | PLF | 78,18 | 101,85 | 97,76 | 52,17 | 9,82 | 20,28 | 180,03 |
+| + |  | PLR | 96,52 | 96,07 | 92,05 | 40,26 | 11,33 | 48,95 | 192,59 |
 | (FAS) |  |  |  |  |  |  |  |  |  |
-| Infrastructure de défense | INFRA | PLF | 17,22 | 11,97 | 12,32 | 7,38 | 2,73 | 6,76 | 29,19 |
-| + (INFRA) |  | PLR | 10,03 | 12,53 | 6,68 | 4,56 | 2,61 | 8,71 | 22,55 |
+| Infrastructure de défense (INFRA) | INFRA | PLF | 17,22 | 11,97 | 12,32 | 7,38 | 2,73 | 6,76 | 29,19 |
+| + |  | PLR | 10,03 | 12,53 | 6,68 | 4,56 | 2,61 | 8,71 | 22,55 |
 <!-- /tableau -->
 
 <!-- p. 625 -->

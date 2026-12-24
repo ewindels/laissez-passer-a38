@@ -379,7 +379,7 @@ jusqu’au plafond de la sécurité sociale et 1,87 % au-delà avec une limite �
 | › Régimes spéciaux des agents des collectivités locales (CNRACL) | 37,65 (3) |  |  | 11,1 |  |  |
 | › Fonds spécial des ouvriers des |  |  |  |  |  |  |
 | › établissements industriels de l'Etat |  | 35,01 |  |  |  |  |
-| + (FSPOEIE) |  |  |  | 11,1 |  |  |
+| › (FSPOEIE) |  |  |  | 11,1 |  |  |
 | › Régime spécial des agents de la SNCF (CPRP SNCF) | T1 provisionnel : 23,63 T2 : 13,99 (4) |  |  | 9,33 |  |  |
 | › Régime spécial des agents de la RATP (CRP |  | 18,84 |  |  |  |  |
 | › RATP) |  |  |  | 12,95 |  |  |
@@ -392,8 +392,8 @@ jusqu’au plafond de la sécurité sociale et 1,87 % au-delà avec une limite �
 | (personnel et anciens députés) |  |  |  | nd |  |  |
 | › Régime de retraite de l'Opéra national de |  | 9,35 |  |  |  |  |
 | › Paris (CROP) |  |  |  | 9,48 |  |  |
-| › Régime de retraite de la Comédie française |  | 9,35 |  |  |  |  |
-| + (CRCF) |  |  |  | 9,48 |  |  |
+| › Régime de retraite de la Comédie française (CRCF) |  | 9,35 |  |  |  |  |
+| + |  |  |  | 9,48 |  |  |
 | › Régime des cultes d'Alsace Moselle |  | nd |  | nd |  |  |
 | › Régime d'assurance vieillesse du Port autonome de Strasbourg | subvention d’équilibre |  |  | 9,23 |  |  |
 | Total Tous régimes de base |  |  |  |  |  |  |

@@ -3525,7 +3525,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total Dons hors annulation | 696 | 650 | 646 | 662 | 721 | 721 |
 |  | de dette (a) Dont subvention (b) | 273 | 237 | 212 | 232 | 305 | 305 |
-| + | nets | 246 | 218 | 154 | 340 | 321 | 233 |
+|  | nets | 246 | 218 | 154 | 340 | 321 | 233 |
 | › Aide bilatérale | Prêts bruts | 356 | 337 | 265 | 442 | 430 | 430 |
 |  | Annulations de dette et refinancements | 4 | 116 | 2 | 2 | 1 | 1 |
 |  | APD bilatérale totale nette | 946 | 982 | 802 | 1004 | 1043 | 955 |
@@ -3534,7 +3534,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 | APD (bi et multi imputée)/APD totale- % 24 % 26 % 22 % 35% ND Autres PRF : APD nette en millions d'euros 2014 2015 2016 2017 2018* |  |  |  |  |  |  | ND 2018** |
 |  | Total 20 9 7 10 3 Dons hors annulation de |  |  |  |  |  | 3 |
 |  | dette (a) Dont subvention (b) 2 3 1 2 1 |  |  |  |  |  | 1 |
-| + | nets 73 59 36 25 0 |  |  |  |  |  | 0 |
+|  | nets 73 59 36 25 0 |  |  |  |  |  | 0 |
 | › Aide bilatérale | Prêts bruts 96 84 72 61 0 |  |  |  |  |  | 0 |
 |  | Annulations de dette et refinancements 0 0 0 0 0 |  |  |  |  |  | 0 |
 |  | APD bilatérale totale nette 94 69 44 34 3 |  |  |  |  |  | 3 |
@@ -3543,7 +3543,7 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 | APD PMA/APD totale- % 2 % 2 % 2 % 3% ND PRITI : APD nette en millions d'euros 2014 2015 2016 2017 2018* |  |  |  |  |  |  | ND 2018** |
 |  | Total Dons hors annulation de | 771 | 702 | 738 | 760 | 958 | 958 |
 |  | dette (a) Dont subvention (b) | 85 | 66 | 51 | 62 | 124 | 124 |
-| + | nets | 467 | 131 | 511 | 813 | 1084 | 798 |
+|  | nets | 467 | 131 | 511 | 813 | 1084 | 798 |
 | › Aide bilatérale | Prêts bruts | 1 113 | 840 | 1 295 | 1687 | 1970 | 1970 |
 |  | Annulations de dette et refinancements | 16 | 9 | 4 | 1 | -54 | -54 |
 |  | APD bilatérale totale nette | 1 255 | 842 | 1 244 | 1574 | 1988 | 1702 |

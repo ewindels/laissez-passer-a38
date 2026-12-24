@@ -369,8 +369,8 @@ Tableau n° 3 :  Crédits autorisés et exécutés par action (AE=CP, en M€)
 | dont CFA | 94,7 | 95,3 | 0,6 |
 | P197 | 824,3 | 824,3 | 0,0 |
 | 01 - régime de retraite et de sécurité sociale des marins | 824,3 | 824,3 | 0,0 |
-| + titre 3 - dépenses de fonctionnement | 11,1 | 11,1 | 0,0 |
-| + titre 6 - dépenses d'intervention | 813,2 | 813,2 | 0,0 |
+| titre 3 - dépenses de fonctionnement | 11,1 | 11,1 | 0,0 |
+| titre 6 - dépenses d'intervention | 813,2 | 813,2 | 0,0 |
 | P195 | 1 388,0 | 1 376,8 | -11,2 |
 | 01 - versement au fonds de retraites de la CANSSM | 1 177,4 | 1 167,9 | -9,5 |
 | 02 - régime de la SEITA | 153,3 | 152,0 | -1,3 |
@@ -379,7 +379,7 @@ Tableau n° 3 :  Crédits autorisés et exécutés par action (AE=CP, en M€)
 | 11 - régime de retraite complémentaire des exploitants agricoles | 55 | 55 | 0 |
 | Total | 6 332,1 | 6 447,9 | 115,8 |
 | titre 3 - dépenses de fonctionnement | 11,1 | 11,1 | 0,0 |
-| + titre 6 - dépenses d'intervention | 6 321,0 | 6 436,8 | 115,8 |
+| titre 6 - dépenses d'intervention | 6 321,0 | 6 436,8 | 115,8 |
 <!-- /tableau -->
 
 Note : crédits hors reports 2017 Source : DAM, DB, DGTIM
@@ -680,16 +680,16 @@ Tableau n° 11 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€ c
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois |  |  |  |  |  |  |  |
 | objectif de la COG | 410 | 390 | 370 | 344 | 332 | 319 | 307 |
-| + exécution | 395 | 374 | 364 | 344 | 326 | 314 |  |
+| exécution | 395 | 374 | 364 | 344 | 326 | 314 |  |
 | Dépenses de personnel |  |  |  |  |  |  |  |
 | objectif de la COG | 25,8 | 25,1 | 24,24 | 21,72 | 21,77 | 21,04 | 20,5 |
-| + exécution | 22,46 | 21,85 | 22,22 | 21,54 | 20,87 | 19,9 |  |
+| exécution | 22,46 | 21,85 | 22,22 | 21,54 | 20,87 | 19,9 |  |
 | Dépenses informatiques |  |  |  |  |  |  |  |
 | objectif de la COG | 4,73 | 3,78 | 2,93 | 2,89 | 3,35 | 3,33 | 3,52 |
-| + exécution | 3,72 | 2,83 | 2,64 | 2,4 | 3,02 | 3,8 |  |
+| exécution | 3,72 | 2,83 | 2,64 | 2,4 | 3,02 | 3,8 |  |
 | Autres dépenses de fonctionnement |  |  |  |  |  |  |  |
 | objectif de la COG | 3,56 | 3,33 | 3,24 | 3,48 | 3,28 | 3,03 | 2,95 |
-| + exécution | 3,69 | 3,27 | 3,22 | 3,2 | 2,97 | 2,9 |  |
+| exécution | 3,69 | 3,27 | 3,22 | 3,2 | 2,97 | 2,9 |  |
 | Total dépenses de fonctionnement |  |  |  |  |  |  |  |
 | Objectif de la COG | 34,09 | 32,21 | 30,41 | 28,09 | 28,4 | 27,4 | 26,97 |
 | Exécution | 29,87 | 27,95 | 28,08 | 27,05 | 26,86 | 27,1 |  |

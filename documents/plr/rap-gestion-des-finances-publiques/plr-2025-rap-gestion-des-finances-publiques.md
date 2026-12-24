@@ -6636,8 +6636,8 @@ Le nombre de cas d’usages menés dans le cadre du programme « valorisation de
 
 | Numéro et intitulé de l'action › ou de la sous-action › PrévisionLFI2024 › Consommation 2024 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de | 554 060 406 | 21 138 488 | 12 563 332 |  | 587 762 226 | 587 952 226 |
-| + personnes et de marchandises et lutte contre la grande fraude douanière. | 551 188 530 | 28 332 036 | 7 441 619 |  |  | 586 962 186 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | 554 060 406 | 21 138 488 | 12 563 332 |  | 587 762 226 | 587 952 226 |
+| + | 551 188 530 | 28 332 036 | 7 441 619 |  |  | 586 962 186 |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et | 122 001 709 | 29 936 767 | 14 564 629 |  | 166 503 105 | 174 490 029 |
 | + | 121 369 334 | 34 511 348 | 304 708 |  |  | 156 185 390 |
 | européen |  |  |  |  |  |  |

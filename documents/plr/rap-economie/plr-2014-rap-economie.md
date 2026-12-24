@@ -5420,10 +5420,10 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effets extension année pleine mesures 2013 ou années précédentes |  |  |  |  |  | 216 000 | 2 592 000 |
-| + décontingentement du 8ème échelon des C |  | C | adjoint administratif | 02-2013 | 1 | 216 000 | 2 592 000 |
+| décontingentement du 8ème échelon des C |  | C | adjoint administratif | 02-2013 | 1 | 216 000 | 2 592 000 |
 | Mesures statutaires |  |  |  |  |  | 550 000 | 825 000 |
-| + reclassement indiciaire des agents de catégorie C | 1 099 | C | adjoint administratif | 07-2014 | 6 | 275 000 | 550 000 |
-| + mesures spécifiques agents catégories C et B |  | C et B |  | 01-2014 | 12 | 275 000 | 275 000 |
+| reclassement indiciaire des agents de catégorie C | 1 099 | C | adjoint administratif | 07-2014 | 6 | 275 000 | 550 000 |
+| mesures spécifiques agents catégories C et B |  | C et B |  | 01-2014 | 12 | 275 000 | 275 000 |
 | Total |  |  |  |  |  | 766 000 | 3 417 000 |
 <!-- /tableau -->
 

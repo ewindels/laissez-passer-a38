@@ -1042,13 +1042,13 @@ Tableau n° 14 : Facteurs d’évolution de la masse salariale hors CAS pensions
 | (en M€) | P 129 | P 308 | Total |
 | --- | --- | --- | --- |
 | socle exécution 2019 hors CAS Pensions * | 184,69 | 39,30 | 223,99 |
-| + impact des mesures de transfert et de périmètre | 2,79 | -0,11 | 2,68 |
-| + impact du schéma d’emplois | 4,34 | 1,25 | 5,59 |
-| + mesures générales | 0,50 | 0,09 | 0,58 |
+| impact des mesures de transfert et de périmètre | 2,79 | -0,11 | 2,68 |
+| impact du schéma d’emplois | 4,34 | 1,25 | 5,59 |
+| mesures générales | 0,50 | 0,09 | 0,58 |
 | mesures catégorielles | 1,59 | 0,33 | 1,92 |
 | GVT négatif (effet noria) | -0,33 | -0,12 | -0,45 |
 | GVT positif (mesures individuelles) | 2,26 | 0,58 | 2,84 |
-| + mesures diverses | -10,74 | -0,08 | -10,82 |
+| mesures diverses | -10,74 | -0,08 | -10,82 |
 | Exécution 2020 | 185,09 | 41,23 | 226,32 |
 <!-- /tableau -->
 

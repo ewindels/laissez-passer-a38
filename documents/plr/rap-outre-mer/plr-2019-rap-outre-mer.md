@@ -3274,8 +3274,8 @@ Le résultat du retraitement de ces données, tant en imputation qu’en montant
 | + |  | 63 | Transferts aux collectivités territoriales | 110 000 000 | 65 000 000 | 77 989 621 | 47 265 448 | 85 955 005 | 47 265 448 |
 | + |  | 64 | Transferts aux autres collectivités | 0 | 0 | -14 299 |  | 0 |  |
 | Total 0123-08 |  |  |  | 110 000 000 | 65 000 000 | 78 546 139 | 47 265 448 | 85 955 005 | 47 265 448 |
-| › | Appui à l'accès | 62 | Transferts aux entreprises | 15 000 000 | 12 000 000 | 0 | 67 695 | 0 | 0 |
-| + 9 | aux financements bancaires |  | Transferts aux collectivités territoriales | 24 346 328 | 20 432 206 | 56 500 000 | 37 776 074 | 56 500 000 | 37 843 769 |
+| › 9 | Appui à l'accès aux financements bancaires | 62 | Transferts aux entreprises | 15 000 000 | 12 000 000 | 0 | 67 695 | 0 | 0 |
+| + |  |  | Transferts aux collectivités territoriales | 24 346 328 | 20 432 206 | 56 500 000 | 37 776 074 | 56 500 000 | 37 843 769 |
 | + |  | 63 |  |  |  |  |  |  |  |
 | Total 0123-09 |  |  |  | 39 346 328 | 32 432 206 | 56 500 000 | 37 843 769 | 56 500 000 | 37 843 769 |
 | Total général |  |  |  | 880 583 381 | 791 633 472 | 782 026 976 | 707 146 707 | 866 908 198 | 707 146 706 |

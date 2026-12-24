@@ -387,7 +387,7 @@ L’action 135-04, « Réglementation, politique technique et qualité de la con
 | Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 55 | 151 |
 | + | 55 | 161 |
 | Amélioration de la performance énergétique du parc immobilier de l’État | 55 | 151 |
-| + (Accélérer la transition écologique) | 55 | 161 |
+| (Accélérer la transition écologique) | 55 | 161 |
 | Total | 55 | 151 |
 | + | 55 | 161 |
 <!-- /tableau -->
@@ -504,12 +504,12 @@ L’action 119-01, « Soutien aux projets des communes et groupements de commune
 | + | 75 | 638 |
 | Accélérer la rénovation du réseau ferré (Accélérer la transition écologique) | 0 | 488 |
 | + | 0 | 488 |
-| Soutenir la rénovation du réseau routier et des voies navigables | 75 | 150 |
-| + (Transition écologique et solidaire) (Accélérer la transition écologique) | 75 | 150 |
+| Soutenir la rénovation du réseau routier et des voies navigables (Transition écologique et solidaire) (Accélérer la transition écologique) | 75 | 150 |
+| + | 75 | 150 |
 | Initiative 8 : Développer des modèles de rupture pour la ville de demain | 79 | 158 |
 | + | 79 | 158 |
-| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie | 79 | 158 |
-| + (Ademe) (Transition écologique et solidaire) (Accélérer la transition écologique) | 79 | 158 |
+| Actions de l'Agence de l'environnement et de la maîtrise de l'énergie (Ademe) (Transition écologique et solidaire) (Accélérer la transition écologique) | 79 | 158 |
+| + | 79 | 158 |
 | Total | 698 | 1 591 |
 | + | 698 | 1 591 |
 <!-- /tableau -->
@@ -859,7 +859,7 @@ La répartition des enveloppes du PIA 3 au sein des différentes initiatives du 
 | Initiative 18 : Soutenir les filières stratégiques | 18 | 135 |
 | + | 36 | 110 |
 | Recherche et développement dans le domaine de l'aéronautique | 18 | 135 |
-| + (Ancrer la compétitivité sur l’innovation) | 36 | 110 |
+| (Ancrer la compétitivité sur l’innovation) | 36 | 110 |
 | Total | 18 | 135 |
 | + | 36 | 110 |
 <!-- /tableau -->
@@ -1308,8 +1308,8 @@ Depuis 2019, le programme de transformation de la chaîne de soutien s’inscrit
 | --- | --- | --- |
 | Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 6 | 13 |
 | + | 4 | 13 |
-| Crédits de la direction interministérielle de la transformation publique | 6 | 13 |
-| + (DITP) (Construire l’État de l’âge numérique) | 4 | 13 |
+| Crédits de la direction interministérielle de la transformation publique (DITP) (Construire l’État de l’âge numérique) | 6 | 13 |
+| + | 4 | 13 |
 | Total | 6 | 13 |
 | + | 4 | 13 |
 <!-- /tableau -->

@@ -3032,7 +3032,7 @@ indicateur de la mission
 | - Dakar (Sénégal) |  | 42 | 45 | stabilité | 47 | stabilité | stabilité |
 | - Abidjan (Côte d’ivoire) |  | 72 | 72 | stabilité | 83 | stabilité | stabilité |
 | - Kinshasa (RDC) |  | 37 | 41 | stabilité | 42 | stabilité | stabilité |
-| + b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 6,5 | 6,9 | stabilité | 7,6 | stabilité | stabilité |
+| b) Europe (Synovate - EMS - Top 20% des foyers) | / 30 derniers jours | 6,5 | 6,9 | stabilité | 7,6 | stabilité | stabilité |
 | c) Maghreb - Moyen-Orient (TNS Sofres - Baromètre France 24 - Leaders d’opinion) | / 30 derniers jours |  |  |  |  |  |  |
 | - Maroc |  | 44 | 74 | stabilité | 74 | stabilité | stabilité |
 | - Algérie |  | 54 | 76 | stabilité | 76 | stabilité | stabilité |
@@ -3052,7 +3052,7 @@ indicateur de la mission
 | - Dakar (Sénégal) |  | 57 | 42,2 | stabilité | stabilité | stabilité | stabilité |
 | - Kinshasa (RDC) |  | 83 | 75,9 | stabilité | stabilité | stabilité | stabilité |
 | - Bamako (Mali) |  | 85 | 88,9 | stabilité | stabilité | stabilité | stabilité |
-| + b) Europe (EMS) | / 30 derniers jours | 10,6 | 9,3 | stabilité | stabilité | stabilité | stabilité |
+| b) Europe (EMS) | / 30 derniers jours | 10,6 | 9,3 | stabilité | stabilité | stabilité | stabilité |
 | c) Maghreb, Moyen-Orient (IMMAR) | / 7 derniers jours |  |  |  |  |  |  |
 | - Algérie |  | 10,3 | 51,5 | stabilité | hausse | hausse | stabilité |
 <!-- /tableau -->

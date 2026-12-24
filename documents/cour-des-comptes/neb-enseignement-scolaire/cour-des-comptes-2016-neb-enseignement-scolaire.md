@@ -309,9 +309,9 @@ Tableau n° 4 :  Mise en réserve des crédits pour 2016
 | AE Programme | AE Programme | Titre 2 › Crédits | Titre 2 › Mise en réserve initiale (hors reports) | Titre 2 › Levée de la réserve | Titre 2 › Annulations de crédits | Autres titres › Crédits | Autres titres › Mise en réserve initiale (hors reports) | Autres titres › Surgel des reports +autres | Autres titres › Levée de la réserve | Autres titres › Annulations de crédits* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 20 155,11 | 100,78 | 100,78 | 0,00 | 38,23 | 3,04 | 1,37 | 0,00 | 4,41 |
-| + n°141 | 2nd degré public | 31 015,93 | 155,08 | 155,08 | 0,00 | 257,14 | 20,57 | 0,55 | 1,00 | 20,11 |
-| + n°230 | Vie de l'élève | 1 978,43 | 9,89 | 9,89 | 0,00 | 2 835,68 | 92,53 | 0,25 | 92,77 | 0,0000 |
-| + n°139 | Enseignement privé | 6 432,56 | 32,16 | 32,16 | 0,00 | 770,79 | 13,83 | 0,21 | 13,15 | 0,89 |
+| n°141 | 2nd degré public | 31 015,93 | 155,08 | 155,08 | 0,00 | 257,14 | 20,57 | 0,55 | 1,00 | 20,11 |
+| n°230 | Vie de l'élève | 1 978,43 | 9,89 | 9,89 | 0,00 | 2 835,68 | 92,53 | 0,25 | 92,77 | 0,0000 |
+| n°139 | Enseignement privé | 6 432,56 | 32,16 | 32,16 | 0,00 | 770,79 | 13,83 | 0,21 | 13,15 | 0,89 |
 | n°214 | Soutien | 1 470,71 | 7,35 | 7,35 | 0,00 | 671,11 | 45,36 | 8,82 | 35,49 | 18,69 |
 | S/total ministère de l'éducation nationale |  | 61 052,75 | 305,26 | 305,26 | 0,00 | 4 572,96 | 175,31 | 11,19 | 142,41 | 44,09 |
 | n°143 | Enseignement technique agricole | 908,29 | 4,54 | 0,56 | 3,98 | 476,23 | 35,39 | 0,00 | 35,39 | 0,00 |
@@ -319,9 +319,9 @@ Tableau n° 4 :  Mise en réserve des crédits pour 2016
 | CP Programme |  | Titre 2 |  |  |  | Autres titres |  |  |  |  |
 |  |  | Crédits | Mise en réserve initiale (hors reports) | Levée de la réserve | Annulations de crédits | Crédits | Mise en réserve initiale (hors reports) | Surgel des reports +autres | Levée de la réserve | Annulations de crédits |
 | › n°140 | 1er degré public | 20 155,11 | 100,78 | 100,78 | 0,00 | 38,23 | 3,04 | 1,81 | 0,00 | 4,85 |
-| + n°141 | 2nd degré public | 31 015,93 | 155,08 | 155,08 | 0,00 | 257,14 | 20,57 | 0,77 | 8,80 | 12,54 |
-| + n°230 | Vie de l'élève | 1 978,43 | 9,89 | 9,89 | 0,00 | 2 851,16 | 93,76 | 0,49 | 94,25 | 0,0000 |
-| + n°139 | Enseignement privé | 6 432,56 | 32,16 | 32,16 | 0,00 | 770,79 | 13,83 | 0,21 | 13,15 | 0,89 |
+| › n°141 | 2nd degré public | 31 015,93 | 155,08 | 155,08 | 0,00 | 257,14 | 20,57 | 0,77 | 8,80 | 12,54 |
+| › n°230 | Vie de l'élève | 1 978,43 | 9,89 | 9,89 | 0,00 | 2 851,16 | 93,76 | 0,49 | 94,25 | 0,0000 |
+| › n°139 | Enseignement privé | 6 432,56 | 32,16 | 32,16 | 0,00 | 770,79 | 13,83 | 0,21 | 13,15 | 0,89 |
 | › n°214 | Soutien | 1 470,71 | 7,35 | 7,35 | 0,00 | 714,92 | 48,86 | 22,04 | 37,22 | 33,68 |
 | S/total ministère de l'éducation nationale |  | 61 052,75 | 305,26 | 305,26 | 0,00 | 4 632,24 | 180,06 | 25,32 | 153,42 | 51,96 |
 | n°143 | Enseignement technique agricole | 908,29 | 4,54 | 0,56 | 3,98 | 476,23 | 35,39 | 0,13 | 35,52 | 0,00 |
@@ -451,7 +451,7 @@ Tableau n° 5 : Mouvements de fongibilité asymétrique 2016
 | --- | --- | --- | --- |
 |  | 1er | 3 251 101 | primaires en application de la loi n°2008-790 du 20 août 2008 Financement de la rémunération d'un enseignant détaché auprès de la fondation pour l'éducation à la science |
 | n°140 | degré |  |  |
-| + | public | 75 000 |  |
+|  | public | 75 000 |  |
 | › n°141 | 2nd degré public | 146 000 | Financement de la rémunération de deux enseignants détachés auprès de la fondation pour l'éducation à la science |
 | + |  | 488 787 | Financement de 7,1 ETP de l'ANRU dans le cadre du PIA |
 | + |  | 862 213 | Financement de dix enseignants détachés auprès de l'Institut de France |
@@ -883,10 +883,10 @@ Tableau n° 13 : Bilan des créations d’emplois et de la réalisation des sch�
 | --- | --- | --- | --- | --- | --- |
 | Schéma d'emplois prévisionnels | 4 326 | 9 076 | 8 804 | 9 421 | 10 711 |
 | dont AED |  |  |  |  | 2 150 |
-| + hors AED |  |  |  |  | 8 561 |
+| hors AED |  |  |  |  | 8 561 |
 | Réalisation du schéma d'emplois | 4 068 | 5 159 | 8 720 | 9 606 | 9 071 |
 | dont AED |  |  |  |  | 1 325 |
-| + hors AED |  |  |  |  | 7 746 |
+| hors AED |  |  |  |  | 7 746 |
 | Créations d'emplois entre la LFR-2 2012 et la LFI 2016 |  |  |  |  | 42 338 |
 | Reste à créer sur 2017 |  |  |  |  | 11 662 |
 | Réalisation du schéma d'emplois entre 2012 et 2016 |  |  |  |  | 36 624 |
@@ -1043,11 +1043,11 @@ Tableau n° 19 :  Les différentes composantes de l’évolution de la masse sal
 | --- | --- | --- |
 |  | 41 949,0 | 647,8 |
 | GVT positif (mesures individuelles) | 668,4 | 12,4 |
-| + schéma d’emploi mesures générales | 247,5 | 3,8 |
+| schéma d’emploi mesures générales | 247,5 | 3,8 |
 | + | 176,1 | 2,4 |
-| + mesures catégorielles | 160,8 | 1,0 |
+| mesures catégorielles | 160,8 | 1,0 |
 | GVT négatif (effet noria) | -382,8 | -6,6 |
-| + mesures diverses | -58,3 | 2,6 |
+| mesures diverses | -58,3 | 2,6 |
 | Exécution 2016 | 42 760,8 | 663,5 |
 <!-- /tableau -->
 
@@ -1455,7 +1455,7 @@ Annexe n° 1 : Mouvements administratifs en gestion
 | --- | --- | --- | --- | --- | --- |
 | Décret n°2016-732 du 2 juin 2016 | avance | annulation de crédits mis en réserve pour financement de dépenses urgentes du minisère du travail, du ministère des affaires sociales et du ministère de l'agriculture | 214 |  | -10 000 000 |
 | + |  |  | 143 |  | -3 900 000 |
-| + Décret n°2016-674 du 25 mai 2016 | transfert | transfert en provenance du programme 148 - Fonction publique de la mission Gestion des finances publiques et des ressources humaines pour le financement de l'apprentissage dans la fonction publique | 143 | 17 665 | 26 667 |
+| Décret n°2016-674 du 25 mai 2016 | transfert | transfert en provenance du programme 148 - Fonction publique de la mission Gestion des finances publiques et des ressources humaines pour le financement de l'apprentissage dans la fonction publique | 143 | 17 665 | 26 667 |
 | + |  |  | 140 | 228 153 | 1 116 667 |
 | › |  |  | 141 | 501 867 | 991 667 |
 | › |  |  | 214 | 2 366 647 | 5 185 670 |
@@ -1463,13 +1463,13 @@ Annexe n° 1 : Mouvements administratifs en gestion
 | + |  |  | 139 |  | -40 000 |
 | ›› Décret n°2016- |  | transfert 1 ETPT à destination du programme |  |  |  |
 | ›› 1100 du 11 août 2016 | transfert | 333 Moyens mutualisés des administrations déconcentrées pour la direction des achats de l'État | 214 | -82 500 |  |
-| ›› Décret n°2016- |  | transfert au profit du programme 334 Livre et |  |  |  |
-| + 1298 du 30 septembre 2016 | transfert | industries culturelles pour l'acheminement des manuels scolaires outre-mer suite à la réforme des programmes | 141 |  | -330 000 |
-| + Décret n°2016-1300 du 3 octobre 2016 | avance | annulation de crédits mis en réserve pour financement de dépenses urgentes du minisère du travail, du ministère des affaires sociales et du ministère de la justice | 140 |  | -3 700 000 |
+| ›› Décret n°2016-1298 du 30 septembre 2016 | transfert | transfert au profit du programme 334 Livre et |  |  |  |
+| + |  | industries culturelles pour l'acheminement des manuels scolaires outre-mer suite à la réforme des programmes | 141 |  | -330 000 |
+| ›› Décret n°2016-1300 du 3 octobre 2016 | avance | annulation de crédits mis en réserve pour financement de dépenses urgentes du minisère du travail, du ministère des affaires sociales et du ministère de la justice | 140 |  | -3 700 000 |
 | › |  |  | 141 |  | -7 300 000 |
 | › |  |  | 214 |  | -10 000 000 |
 | ›› Décret n°2016-1379 du 12 octobre 2016 | transfert | transfert d'un ETP au profit de la direction des achats de l'État | 214 | -41 818 |  |
-| + Décret n°2016-1543 du 16 novembre 2016 | virement | financement de l'aide à la recherche du premier emploi | 230 |  | 20 000 000 |
+| ›› Décret n°2016-1543 du 16 novembre 2016 | virement | financement de l'aide à la recherche du premier emploi | 230 |  | 20 000 000 |
 | + |  |  | 141 |  | -8 800 000 |
 | + |  | ouverture de crédits en vue d'assurer les | 139 | 65 000 000 | -889 071 |
 | ›› Décret n°2016-1652 du 2 décembre 2016 | avance | rémunérations de décembre, la mise en place des mesure du plan jeunesse, annulation de crédits de hors titre 2 destinées à financer des dépenses urgentes de différents ministères | 140 | 281 297 053 | -1 149 261 |
@@ -1484,9 +1484,9 @@ Annexe n° 1 : Mouvements administratifs en gestion
 | ›› Décret n°2016-1666 du 5 décembre 2016 | virement | redéploiement des crédits de personnel dans le cadre des travaux de fin de gestion | 140 | -26 000 000 |  |
 | + |  |  | 230 | 12 000 000 |  |
 | + |  |  | 141 | 14 000 000 |  |
-| + Décret n°2016-1668 du 5 décembre 2016 | virement | redéploiement des crédits de personnel dans le cadre des travaux de fin de gestion | 143 | -6 200 000 |  |
-| ›› Décret n°2017-160 du 9 février 2017 | annulation | erreur de comptablisation sur fonds de concours | 214 |  | -100 446 |
-| + Loi de finances rectificative n°2016-1918 du 29 décembre 2016 |  | rétablissement de crédits et ouverture de crédits dabe cadre de redéploiements liés au PIA pour financer l'action "Innovation numérique pour l'excellence éducative | 140 |  | 6 000 |
+| ›› Décret n°2016-1668 du 5 décembre 2016 | virement | redéploiement des crédits de personnel dans le cadre des travaux de fin de gestion | 143 | -6 200 000 |  |
+| ›› Décret n°2017-160 du 9 février 2017 Loi de finances rectificative n°2016-1918 du 29 décembre 2016 | annulation | erreur de comptablisation sur fonds de concours | 214 |  | -100 446 |
+| + |  | rétablissement de crédits et ouverture de crédits dabe cadre de redéploiements liés au PIA pour financer l'action "Innovation numérique pour l'excellence éducative | 140 |  | 6 000 |
 | + |  |  | 141 |  | 11 700 |
 | + |  |  | 214 |  | 56 500 000 |
 |  |  |  | 230 | -400 |  |

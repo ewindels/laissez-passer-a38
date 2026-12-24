@@ -731,13 +731,13 @@ commerce extérieur » de la trésorerie de la Coface fait disparaître les disp
 | montants en milliards d’euros | Exécution 2014 | Exécution 2015 | 2016 LFI | 2016 révisé | 2017 PLF |
 | --- | --- | --- | --- | --- | --- |
 | Besoin de financement | 179,1 | 189,1 | 198,5 | 197,4 | 192,0 |
-| Amortissement de titres d’État à moyen et long terme | 103,8 | 116,4 | 125,0 | 124,9 | 121,8 |
-| + valeur nominale | 103,8 | 114,1 | 124,5 | 124,5 | 119,3 |
-| + suppléments d’indexation dus | – | 2,3 | 0,5 | 0,4 | 2,5 |
+| Amortissement de titres d’État à moyen et long terme valeur nominale suppléments d’indexation dus | 103,8 | 116,4 | 125,0 | 124,9 | 121,8 |
+| + | 103,8 | 114,1 | 124,5 | 124,5 | 119,3 |
+| + | – | 2,3 | 0,5 | 0,4 | 2,5 |
 | Amortissement des autres dettes (dettes reprises, etc.) | 0,2 | 0,1 | – | – | – |
-| Déficit à financer | 73,6 | 70,5 | 72,3 | 69,9 | 69,3 |
-| + déficit budgétaire | 85,6 | 70,5 | 72,3 | 69,9 | 69,3 |
-| + dotations budgétaires au titre des investissements d’avenir | -12,0 | – | – | – | – |
+| Déficit à financer déficit budgétaire dotations budgétaires au titre des investissements d’avenir | 73,6 | 70,5 | 72,3 | 69,9 | 69,3 |
+| + | 85,6 | 70,5 | 72,3 | 69,9 | 69,3 |
+| + | -12,0 | – | – | – | – |
 | Autres besoins de trésorerie * | \+1,5 | \+2,0 | \+1,2 | \+2,6 | \+0,9 |
 | Ressources de financement | 179,1 | 189,1 | 198,5 | 197,4 | 192,0 |
 | Émissions de titres à moyen et long terme, nettes des rachats | 172,0 | 187,0 | 187,0 | 187,0 | 185,0 |

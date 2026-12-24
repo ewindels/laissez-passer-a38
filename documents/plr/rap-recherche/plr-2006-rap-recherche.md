@@ -4609,9 +4609,9 @@ INDICATEUR 1.4 : Taux de paiement des bourses pour les mois de novembre et de d�
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | Nombre | 370 659 | 364 419 |  |  | 373 443 |  |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 84,4 | 81,4 | 90 | 85 | 83,12 | 95 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/11 | % | 84,4 | 81,4 | 90 | 85 | 83,12 | 95 |
 | Nombre | Nombre | 402 127 | 405 857 |  |  | 414 427 |  |
-| + pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 91,5 | 90,7 | 95 | 93 | 92,2 | 98 |
+| pourcentage d’étudiants ayant reçu le 1er versement de leur bourse avant le 30/12 | % | 91,5 | 90,7 | 95 | 93 | 92,2 | 98 |
 <!-- /tableau -->
 
 Commentaires techniques : Source des données : CNOUS - DGES La cible 2010 a été revue à la baisse dans le PAP 2007 :

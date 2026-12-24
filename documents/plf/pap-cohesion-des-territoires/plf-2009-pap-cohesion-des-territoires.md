@@ -1811,10 +1811,10 @@ L’enjeu est de revitaliser les zones urbaines sensibles en y restaurant une vi
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 30,3 | 30,3 | - |  |  | - |
 | dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h | 7,6 | 7,1 | - |  |  | - |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 56,8 | 58,8 | - |  |  | - |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 56,8 | 58,8 | - |  |  | - |
 | dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h | 16,4 | 16,7 | - |  |  | - |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -26,5 | -28,5 | -16 | -27 | -25,5 | 0 |
-| + écart commerces et services (a’-b’) | nombre étab./1000h | -8,8 | -9,6 | -6 | -9 | -8,5 | 0 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -26,5 | -28,5 | -16 | -27 | -25,5 | 0 |
+| écart commerces et services (a’-b’) | nombre étab./1000h | -8,8 | -9,6 | -6 | -9 | -8,5 | 0 |
 <!-- /tableau -->
 
 Précisions méthodologiques :
@@ -1859,13 +1859,13 @@ Instauré dans le cadre du plan de cohésion sociale et de la loi de programmati
 | % | 5,5 | 4,2 |  |  |  |
 | % | 4,9 | 4,1 |  |  |  |
 | % | 2,5 | 2,1 |  |  |  |
-| + points | 0,6 | 0,2 | 1,2 | 0,2 | 0,2 |
-| + points | 2,4 | 2 | 2,0 | 1,8 | 1,5 |
+| points | 0,6 | 0,2 | 1,2 | 0,2 | 0,2 |
+| points | 2,4 | 2 | 2,0 | 1,8 | 1,5 |
 | % | 64,2 | 70,3 |  |  |  |
 | % | 66,7 | 70,8 |  |  |  |
 | % | 80,4 | 83,4 |  |  |  |
-| + points | -2,5 | -0,5 | -3,0 | -0,5 | -0,5 |
-| + points | -13,7 | -12,6 | -9 | -11 | -10 |
+| points | -2,5 | -0,5 | -3,0 | -0,5 | -0,5 |
+| points | -13,7 | -12,6 | -9 | -11 | -10 |
 <!-- /tableau -->
 
 2011 Cible
@@ -2189,11 +2189,11 @@ Précisions méthodologiques : indicateur nouveau. Sources des données : systè
 | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | points | 105,4 | 110,5 |  |  |  |
-| + points | 1,6 | 0,2 |  | 0 | 0 |
-| + points | 101,0 | 100,6 |  |  |  |
-| + points | -6,0 | -9,6 |  | 0 | 0 |
+| points | 1,6 | 0,2 |  | 0 | 0 |
+| points | 101,0 | 100,6 |  |  |  |
+| points | -6,0 | -9,6 |  | 0 | 0 |
 | points | 100,5 | 106,3 |  |  |  |
-| + points | -6,5 | -3,9 |  | 0 | 0 |
+| points | -6,5 | -3,9 |  | 0 | 0 |
 <!-- /tableau -->
 
 2013 Cible

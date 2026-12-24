@@ -257,8 +257,8 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | Dispositifs en faveur des TH | 400,04 |  |  |  |  | 7,43 |  | 407,47 |
 | Mesures "jeunes" | 806,21 | -41,63 |  |  |  | 65,84 |  | 830,41 |
 | Opérateurs Etat et SPE | 1 480,19 |  |  | 4,90 |  | -136,79 |  | 1 348,30 |
-| Dispositifs en extinction | 0,18 |  |  | -0,18 |  |  |  | 0,00 |
-| + sous total 102 | 6 440,15 | -201,20 |  | 18,74 |  | 54,83 |  | 6 312,51 |
+| Dispositifs en extinction sous total 102 | 0,18 |  |  | -0,18 |  |  |  | 0,00 |
+| + | 6 440,15 | -201,20 |  | 18,74 |  | 54,83 |  | 6 312,51 |
 | Actions en faveur de la formation | 509,22 | -2,86 |  | -7,11 |  |  |  | 499,25 |
 | Actions en faveur du reclassement des salariés | 139,40 | -49,50 |  | 2,38 |  |  |  | 92,28 |
 | Alternance | 420,16 | 329,50 |  | -79,49 |  |  |  | 670,17 |
@@ -270,9 +270,9 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | CPER | 34,55 |  |  | -0,33 |  |  |  | 34,22 |
 | Promotion de l'activité | 19,70 |  |  | 4,30 |  |  |  | 24,00 |
 | Dispositifs en extinction/décentralisés |  |  |  |  |  |  |  | 0,00 |
-| + sous total 103 | 5 234,13 | 276,81 |  | 565,54 |  | -171,49 |  | 5 904,99 |
-| + programme 111 | 87,99 |  |  | 11,10 |  |  |  | 99,09 |
-| + programme 155 (hors titre 2) | 74,19 | -4,89 |  | -0,24 |  |  |  | 69,06 |
+| sous total 103 | 5 234,13 | 276,81 |  | 565,54 |  | -171,49 |  | 5 904,99 |
+| programme 111 | 87,99 |  |  | 11,10 |  |  |  | 99,09 |
+| programme 155 (hors titre 2) | 74,19 | -4,89 |  | -0,24 |  |  |  | 69,06 |
 | Total mission | 12 450,92 | 70,72 |  | 579,54 |  | -116,66 |  | 12 984,52 |
 | Total mission hors CAS | 12 267,98 | 70,72 |  | 585,62 |  | -116,66 |  | 12 807,66 |
 <!-- /tableau -->
@@ -978,19 +978,19 @@ Tableau n° 4 : Évolution 2012-2020 des contrats aidés
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | PEC (2018) |  |  |  |  |  |  |  |
 | CUI-CAE (hors SIAE) | 288 008 | 300 102 | 226 515 | 128 056 | 80 239 | 100 000 | 74 526 |
-| + durée moyenne du contrat | 10,1 | 10,1 | 10,3 | 11,0 | 10,8 | 11,0 | 10,3 |
+| durée moyenne du contrat | 10,1 | 10,1 | 10,3 | 11,0 | 10,8 | 11,0 | 10,3 |
 | taux moyen de prise en charge du SMIC | 75,6% | 76,0% | 72,0% | 51,3% | 51,0% | 46,4% | 50,3% |
-| + durée hebdomadaire en heures | 23,4 | 23,7 | 20,8 | 20,1 | 20,8 | 20,2 | 20,6 |
+| durée hebdomadaire en heures | 23,4 | 23,7 | 20,8 | 20,1 | 20,8 | 20,2 | 20,6 |
 | part des contrats financés par les conseils départementaux | 11,6% | 10,1% | 10,8% | 10,7% | 14,8% | 15,0% | 13,9% |
 | CUI-CIE | 91 520 | 80 323 | 28 301 | 2 530 | 2 683 | 0 | 3 199 |
-| + durée moyenne du contrat | 8,3 | 7,8 | 8,5 | 9,3 | 8,5 |  | 9,1 |
+| durée moyenne du contrat | 8,3 | 7,8 | 8,5 | 9,3 | 8,5 |  | 9,1 |
 | taux moyen de prise en charge du SMIC | 34,3% | 36,6% | 35,5% | 28,4% | 20,0% |  | 42,8% |
-| + durée hebdomadaire en heures | 32,6 | 32,7 | 32,5 | 31,4 | 31,2 |  | 30,1 |
+| durée hebdomadaire en heures | 32,6 | 32,7 | 32,5 | 31,4 | 31,2 |  | 30,1 |
 | part des contrats financés par les conseils départementaux | 6,0% | 6,9% | 13,2% | 7,8% | 37,7% |  | 0,0% |
 | Emplois d’avenir | 82 084 | 75 891 | 36 561 | 686 | 70 | 0 | 8 |
-| + durée moyenne du contrat | 17,1 | 14,7 | 17,8 | 17,4 | 7,1 |  | 5,8 |
+| durée moyenne du contrat | 17,1 | 14,7 | 17,8 | 17,4 | 7,1 |  | 5,8 |
 | taux moyen de prise en charge du SMIC | 53,3% | 66,6% | 68,9% | 72,2% | 73,0% |  | 75,0% |
-| + durée hebdomadaire en heures | 33,8 | 33,6 | 33,6 | 33,1 | 34,1 |  | 35,0 |
+| durée hebdomadaire en heures | 33,8 | 33,6 | 33,6 | 33,1 | 34,1 |  | 35,0 |
 | Total | 461 612 | 456 316 | 291 377 | 131 272 | 82 992 | 100 000 | 77 733 |
 <!-- /tableau -->
 

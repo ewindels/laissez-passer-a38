@@ -2426,9 +2426,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | EPV - Établissement public du musée et du domaine national de Versailles | 0 | 948 | 94 | 0 | 36 | 0 |
 | + | 0 | 951 | 81 | 0 | 42 | 0 |
 | + | 0 | 944 | 57 | 0 | 35 | 0 |
-| EPRNDP - Établissement public chargé de la conservation et de la restauration de la | 1 | 34 | 3 | 0 | 0 | 0 |
+| EPRNDP - Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris | 1 | 34 | 3 | 0 | 0 | 0 |
 | + | 1 | 32 | 3 | 0 | 0 | 0 |
-| + cathédrale Notre-Dame de Paris | 1 | 30 | 2 | 0 | 0 | 0 |
+| + | 1 | 30 | 2 | 0 | 0 | 0 |
 | EPMSM - Établissement public du Mont- | 0 | 16 | 3 | 3 | 0 | 0 |
 | Saint-Michel | 0 | 16 | 3 | 0 | 0 | 0 |
 | + | 0 | 16 | 2 | 2 | 0 | 15 |
@@ -10210,8 +10210,8 @@ DEPENSES PAR DESTINATION
 | numériques |  |  |  |  |  |  |  |  |  |
 | Éducation artistique et culturelle - Médiation | 9 099 | 4 637 | 4 888 | 0 | 0 | 26 | 26 | 13 762 | 14 013 |
 | + | 8 659 | 4 342 | 4 744 | 0 | 0 | 18 | 18 | 13 019 | 13 421 |
-| Fonctions support | 13 210 | 19 522 | 23 695 | 0 | 0 | 5 433 | 20 833 | 38 165 | 57 738 |
-| + (TOM) | 12 941 | 19 393 | 23 252 | 0 | 0 | 5 758 | 18 581 | 38 092 | 54 774 |
+| Fonctions support (TOM) | 13 210 | 19 522 | 23 695 | 0 | 0 | 5 433 | 20 833 | 38 165 | 57 738 |
+| + | 12 941 | 19 393 | 23 252 | 0 | 0 | 5 758 | 18 581 | 38 092 | 54 774 |
 | Musées et expositions temporaires | 5 108 | 2 196 | 2 384 | 0 | 0 | 356 | 989 | 7 660 | 8 481 |
 | + | 5 151 | 2 636 | 3 047 | 0 | 0 | 411 | 1 098 | 8 198 | 9 295 |
 | Valorisation culturelle et commerciale | 1 055 | 892 | 892 | 0 | 0 | 0 | 0 | 1 947 | 1 947 |
@@ -10748,7 +10748,7 @@ DEPENSES PAR DESTINATION
 | Éducation artistique et culturelle - Médiation | 111 | 100 | 100 | 0 | 0 | 0 | 0 | 211 | 211 |
 | + | 127 | 102 | 115 | 0 | 0 | 0 | 0 | 230 | 242 |
 | Fonctions supports | 28 550 | 5 615 | 5 615 | 0 | 0 | 12 429 | 14 303 | 46 594 | 48 468 |
-| + (Théâtre en ordre de marche) | 28 660 | 7 537 | 6 202 | 0 | 0 | 16 373 | 7 104 | 52 570 | 41 966 |
+| (Théâtre en ordre de marche) | 28 660 | 7 537 | 6 202 | 0 | 0 | 16 373 | 7 104 | 52 570 | 41 966 |
 | Valorisation culturelle et commerciale | 582 | 580 | 580 | 0 | 0 | 0 | 0 | 1 162 | 1 162 |
 | + | 690 | 588 | 540 | 0 | 0 | 0 | 0 | 1 278 | 1 230 |
 | Total | 32 825 | 9 714 | 9 714 | 0 | 0 | 12 893 | 14 766 | 55 432 | 57 305 |
@@ -11669,7 +11669,7 @@ DEPENSES PAR DESTINATION
 | Éducation artistique et culturelle - Médiation | 4 566 | 2 848 | 2 804 | 0 | 0 | 0 | 0 | 7 415 | 7 371 |
 | + | 4 124 | 2 210 | 2 019 | 0 | 0 | 20 | 18 | 6 354 | 6 161 |
 | Fonctions supports | 126 217 | 34 521 | 30 660 | 0 | 0 | 43 304 | 36 873 | 204 042 | 193 750 |
-| + (Théâtre en ordre de marche) | 127 762 | 36 036 | 32 301 | 0 | 0 | 14 897 | 28 671 | 178 696 | 188 734 |
+| (Théâtre en ordre de marche) | 127 762 | 36 036 | 32 301 | 0 | 0 | 14 897 | 28 671 | 178 696 | 188 734 |
 | Monuments historiques | 0 | 0 | 0 | 0 | 0 | 10 870 | 7 240 | 10 870 | 7 240 |
 | + | 0 | 0 | 0 | 0 | 0 | 15 736 | 7 262 | 15 736 | 7 262 |
 | Valorisation culturelle et commerciale | 178 | 9 767 | 9 644 | 0 | 0 | 0 | 0 | 9 944 | 9 822 |
@@ -11936,7 +11936,7 @@ DEPENSES PAR DESTINATION
 | Éducation artistique et culturelle – Médiation | 346 | 321 | 321 | 0 | 0 | 0 | 0 | 667 | 667 |
 | + | 109 | 312 | 314 | 0 | 0 | 0 | 0 | 421 | 423 |
 | Fonctions supports | 9 861 | 2 737 | 2 777 | 0 | 0 | 2 774 | 23 055 | 15 371 | 35 692 |
-| + (Théâtre en ordre de marche) | 9 432 | 3 641 | 3 312 | 0 | 0 | 8 134 | 10 085 | 21 208 | 22 830 |
+| (Théâtre en ordre de marche) | 9 432 | 3 641 | 3 312 | 0 | 0 | 8 134 | 10 085 | 21 208 | 22 830 |
 | Valorisation culturelle et commerciale | 0 | 354 | 354 | 0 | 0 | 0 | 0 | 354 | 354 |
 | + | 46 | 666 | 548 | 0 | 0 | 0 | 0 | 712 | 594 |
 | Total | 11 756 | 7 412 | 7 452 | 0 | 0 | 2 774 | 23 055 | 21 942 | 42 263 |
@@ -17335,8 +17335,8 @@ DEPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement, services | 3 794 | 497 | 501 | 253 | 253 | 60 | 60 | 4 604 | 4 608 |
-| + communs et pédagogiques | 3 640 | 382 | 430 | 99 | 99 | 12 | 61 | 4 133 | 4 230 |
+| Enseignement, services communs et pédagogiques | 3 794 | 497 | 501 | 253 | 253 | 60 | 60 | 4 604 | 4 608 |
+| + | 3 640 | 382 | 430 | 99 | 99 | 12 | 61 | 4 133 | 4 230 |
 | Fonctions supports | 1 550 | 1 388 | 1 075 | 0 | 0 | 371 | 431 | 3 309 | 3 056 |
 | + | 1 662 | 766 | 1 238 | 0 | 0 | 74 | 198 | 2 503 | 3 098 |
 | Recherche | 350 | 266 | 292 | 0 | 0 | 0 | 0 | 616 | 642 |

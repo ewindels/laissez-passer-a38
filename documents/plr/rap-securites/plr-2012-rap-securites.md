@@ -1558,17 +1558,17 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Effets extension année pleine mesures 2011 ou années précédentes |  |  |  |  |  | 900 000 | 1 800 000 |
 | › Indemnité de sujétions spéciales - parité PN GN (indemnitaire) | 10 092 | A | corps de commandement | 07-2011 | 6 | 900 000 | 1 800 000 |
 | Mesures statutaires |  |  |  |  |  | 41 850 000 | 41 850 000 |
-| + repyramidage du corps d’encadrement et d’application (statutaire) | 101 655 | B | corps d’encadrement et d’application | 01-2012 | 12 | 3 350 000 | 3 350 000 |
-| + modification de la grille du corps d’encadrement et d’application (statutaire) | 101 655 | B | corps d’encadrement et d’application | 01-2012 | 12 | 30 700 000 | 30 700 000 |
-| + modification de la grille du corps de commandement | 10 092 | A | corps de commandement | 01-2012 | 12 | 5 300 000 | 5 300 000 |
+| repyramidage du corps d’encadrement et d’application (statutaire) | 101 655 | B | corps d’encadrement et d’application | 01-2012 | 12 | 3 350 000 | 3 350 000 |
+| modification de la grille du corps d’encadrement et d’application (statutaire) | 101 655 | B | corps d’encadrement et d’application | 01-2012 | 12 | 30 700 000 | 30 700 000 |
+| modification de la grille du corps de commandement | 10 092 | A | corps de commandement | 01-2012 | 12 | 5 300 000 | 5 300 000 |
 | nouveaux emplois fonctionnels (statutaire) | 10 092 | A | corps de commandement | 01-2012 | 12 | 200 000 | 200 000 |
-| + repyramidage du corps de conception et de direction (statutaire) | 1 716 | A | corps de conception et de direction | 01-2012 | 12 | 600 000 | 600 000 |
-| + repyramidage des corps des personnels administratifs et techniques | 15 391 | A-B-C | Personnels administratifs et techniques | 01-2012 | 12 | 1 500 000 | 1 500 000 |
+| repyramidage du corps de conception et de direction (statutaire) | 1 716 | A | corps de conception et de direction | 01-2012 | 12 | 600 000 | 600 000 |
+| repyramidage des corps des personnels administratifs et techniques | 15 391 | A-B-C | Personnels administratifs et techniques | 01-2012 | 12 | 1 500 000 | 1 500 000 |
 | Application nouvelle grille B pour les corps administratifs et techniques (statutaire) | 2 075 | B | agents de catégorie B administratifs et techniques | 01-2012 | 12 | 200 000 | 200 000 |
 | Mesures indemnitaires |  |  |  |  |  | 15 100 000 | 17 000 000 |
-| + fidélisation "Ile de France" (indemnitaire) | 101 655 | B | Corps d’encadrement et d’application | 01-2012 | 12 | 6 000 000 | 6 000 000 |
-| + revalorisation de l’allocation de service et de l’indemnité de responsabilité et de performance pour le corps de conception et de direction (indemnitaire) | 1 716 | A | corps de conception et de direction | 01-2012 | 12 | 1 400 000 | 1 400 000 |
-| + revalorisations indemnitaires dont prime de fonctions et de résultats | 12 417 | A-B-C | Personnels administratifs | 01-2012 | 12 | 2 300 000 | 2 300 000 |
+| fidélisation "Ile de France" (indemnitaire) | 101 655 | B | Corps d’encadrement et d’application | 01-2012 | 12 | 6 000 000 | 6 000 000 |
+| revalorisation de l’allocation de service et de l’indemnité de responsabilité et de performance pour le corps de conception et de direction (indemnitaire) | 1 716 | A | corps de conception et de direction | 01-2012 | 12 | 1 400 000 | 1 400 000 |
+| revalorisations indemnitaires dont prime de fonctions et de résultats | 12 417 | A-B-C | Personnels administratifs | 01-2012 | 12 | 2 300 000 | 2 300 000 |
 | Indemnité de sujétion spéciale police - parité PN GN (indemnitaire) | 10 092 | A | corps de commandement | 01-2012 | 12 | 3 500 000 | 3 500 000 |
 | Indemnité de sujétion spéciale police - parité PN GN (indemnitaire) | 10 092 | A | corps de commandement | 07-2012 | 6 | 1 900 000 | 3 800 000 |
 | Total |  |  |  |  |  | 57 850 000 | 60 650 000 |

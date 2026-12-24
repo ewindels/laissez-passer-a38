@@ -2313,7 +2313,7 @@ Les crédits de fonctionnement de cette action couvrent les besoins des postes p
 |  | Télécommunications et transmissions | 421 030 | 421 030 | 320 | Nombre de personnes | 1 315,72 |
 | Télématique, |  |  |  |  | Nombre de personnes | 791,84 |
 |  | Achat et location de matériel |  |  |  | Nombre de personnes | 44,50 |
-| + informatique, | informatique, de consommables | 419 673 | 419 673 | 530 |  |  |
+| informatique, | informatique, de consommables | 419 673 | 419 673 | 530 |  |  |
 | bureautique | et de fournitures générales |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations de service | 23 583 | 23 583 | 530 |  |  |
 | › Déplacements et transports | Transport et déplacement du personnel | 1 082 601 | 1 082 601 | 298 | Nombre de personnes | 3 632,89 |
@@ -11671,12 +11671,12 @@ Les dépenses liées à la structure concernent l'entretien courant des 8 CIR, q
 |  | - dont reconversion | 13 732 880 | 12 507 880 | 14 040 | Nombre de personnes formées | 6 800 |
 |  | - dont MIRVOG | 1 700 000 | 1 700 000 | 250 | Nombre de journées de formation | 52 |
 |  | - dont formation et instruction - personnel civil : | 12 143 792 | 11 543 792 | 230 000 | Nombre de journées de formation | 50 |
-| + | formation continue | 8 372 362 | 7 872 362 | 156 442 | Nombre de journées de formation | 48 |
-| + | formation d'adaptation à l'emploi | 2 317 226 | 2 317 226 | 48 357 | Nombre de journées de formation | 51 |
+|  | formation continue | 8 372 362 | 7 872 362 | 156 442 | Nombre de journées de formation | 48 |
+|  | formation d'adaptation à l'emploi | 2 317 226 | 2 317 226 | 48 357 | Nombre de journées de formation | 51 |
 | › Entretien du personnel |  |  |  |  | Nombre de journées de formation | 52 |
-| + | préparation aux concours et examens | 746 858 | 746 858 | 14 555 | Nombre de journées de formation | 52 |
-| + | apprentissage | 354 846 | 354 846 | 6 824 | Nombre de journées de formation | 30 |
-| + | restructuration | 120 000 | 120 000 | 2 308 | Nombre de personnes | 833 |
+| › | préparation aux concours et examens | 746 858 | 746 858 | 14 555 | Nombre de journées de formation | 52 |
+| › | apprentissage | 354 846 | 354 846 | 6 824 | Nombre de journées de formation | 30 |
+| › | restructuration | 120 000 | 120 000 | 2 308 | Nombre de personnes | 833 |
 |  | PACTE junior | 232 500 | 132 500 | 4 471 | Nombre de personnes | 306 |
 |  | Autres dépenses liées à l’entretien du personnel | 100 000 | 100 000 | 120 |  |  |
 |  | Financement du CFMD | 490 000 | 490 000 | 1 600 |  |  |
@@ -13558,15 +13558,15 @@ Prévisions de crédits PLF 2008 (M€)
 | Catégories de coûts / attributs | Catégories de coûts / attributs | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | développement |  | 1 237,29 |  | 1 237,29 |  | 2 500,37 |  | 2 500,37 |
-| + | fabrication |  | 6 606,43 |  | 6 606,43 | 29,14 | 5 455,30 |  | 5 484,44 |
+|  | fabrication |  | 6 606,43 |  | 6 606,43 | 29,14 | 5 455,30 |  | 5 484,44 |
 | › | Etudes prospectives de défense |  | 61,96 |  | 61,96 |  | 61,25 |  | 61,25 |
-| + | entretien programmé des matériels | 424,73 | 7,81 |  | 432,53 | 545,41 | 2,39 |  | 547,80 |
-| + | munitions | 1,90 | 303,71 |  | 305,61 | 63,89 | 412,44 |  | 476,33 |
-| + | infrastructure |  | 234,26 |  | 234,26 |  | 351,50 |  | 351,50 |
+| › | entretien programmé des matériels | 424,73 | 7,81 |  | 432,53 | 545,41 | 2,39 |  | 547,80 |
+| › | munitions | 1,90 | 303,71 |  | 305,61 | 63,89 | 412,44 |  | 476,33 |
+| › | infrastructure |  | 234,26 |  | 234,26 |  | 351,50 |  | 351,50 |
 | Sous-total LPM |  | 426,63 | 8 451,46 | 0,00 | 8 878,09 | 638,44 | 8 783,25 | 0,00 | 9 421,69 |
 | › HLPM | homme | 32,94 |  |  | 32,94 | 32,51 |  |  | 32,51 |
-| + | structure | 30,89 |  |  | 30,89 | 53,92 |  |  | 53,92 |
-| + | activités | 18,86 |  |  | 18,86 | 18,95 |  |  | 18,95 |
+| › | structure | 30,89 |  |  | 30,89 | 53,92 |  |  | 53,92 |
+| › | activités | 18,86 |  |  | 18,86 | 18,95 |  |  | 18,95 |
 | › | SEF (*) | 0,70 |  | 1,50 | 2,20 | 0,70 |  | 1,50 | 2,20 |
 | Sous-total HLPM |  | 83,39 | 0,00 | 1,50 | 84,89 | 106,08 | 0,00 | 1,50 | 107,58 |
 | Total programme 146 |  | 510,02 | 8 451,46 | 1,50 | 8 962,98 | 744,52 | 8 783,25 | 1,50 | 9 529,27 |
@@ -20275,13 +20275,13 @@ Prévisions de crédits PLF 2008 (M€)
 | Catégories de coûts / attributs | Catégories de coûts / attributs | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM | développement |  | 2,00 |  | 2,00 |  | 2,88 |  | 2,88 |
-| + | entretien programmé des matériels | 13,50 |  |  | 13,50 | 14,41 |  |  | 14,41 |
-| + | infrastructure |  | 111,13 |  | 111,13 |  | 166,67 |  | 166,67 |
+|  | entretien programmé des matériels | 13,50 |  |  | 13,50 | 14,41 |  |  | 14,41 |
+|  | infrastructure |  | 111,13 |  | 111,13 |  | 166,67 |  | 166,67 |
 | Sous-total LPM |  | 13,50 | 113,13 | 0,00 | 126,63 | 14,41 | 169,55 | 0,00 | 183,96 |
 | HLPM | homme | 32,94 |  |  | 32,94 | 32,51 |  |  | 32,51 |
-| + | structure | 30,89 |  |  | 30,89 | 53,92 |  |  | 53,92 |
-| + | activités | 18,86 |  |  | 18,86 | 18,95 |  |  | 18,95 |
-| + | SEF (*) | 0,70 |  | 1,50 | 2,20 | 0,70 |  | 1,50 | 2,20 |
+|  | structure | 30,89 |  |  | 30,89 | 53,92 |  |  | 53,92 |
+|  | activités | 18,86 |  |  | 18,86 | 18,95 |  |  | 18,95 |
+|  | SEF (*) | 0,70 |  | 1,50 | 2,20 | 0,70 |  | 1,50 | 2,20 |
 | Sous-total HLPM |  | 83,39 | 0,00 | 1,50 | 84,89 | 106,08 | 0,00 | 1,50 | 107,58 |
 | Total action | 11 | 96,89 | 113,13 | 1,50 | 211,52 | 120,49 | 169,55 | 1,50 | 291,54 |
 <!-- /tableau -->
@@ -20350,7 +20350,7 @@ Pour 2008, la part des dépenses de fonctionnement autres que celles de personne
 |  | Télécommunications et transmissions | 2 500 000 | 2 500 000 | 15 000 | Nombre de personnes | 167 |
 | Télématique, |  |  |  |  | Nombre de personnes | 267 |
 |  | Achat et location de matériel |  |  |  | Nombre de personnes | 567 |
-| + informatique, | informatique, de consommables | 4 000 000 | 4 000 000 | 15 000 |  |  |
+| informatique, | informatique, de consommables | 4 000 000 | 4 000 000 | 15 000 |  |  |
 | bureautique | et de fournitures générales |  |  |  |  |  |
 |  | Entretien, maintenance, formation et prestations de service | 9 000 000 | 8 500 000 | 15 000 |  |  |
 |  | Compensatrice SNCF | 1 200 000 | 1 200 000 | 2 200 | Nombre de personnes | 545 |
@@ -20692,10 +20692,10 @@ Les ressources budgétaires consacrées par la base d'aéronautique navale de Hy
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2008 › AE | CP | Volume | Unité d'œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Entretien du | Autres dépenses liées à |  |  | 203 | Nombre de personnes | 246,31 |
-| + personnel | l’entretien du personnel | 50 000 | 50 000 |  |  |  |
+| Entretien du personnel | Autres dépenses liées à l’entretien du personnel |  |  | 203 | Nombre de personnes | 246,31 |
+| + |  | 50 000 | 50 000 |  |  |  |
 | Déplacements | Transport et déplacement du |  |  | 203 | Nombre de personnes | 591,13 |
-| + et transports | personnel | 120 000 | 120 000 |  |  |  |
+| et transports | personnel | 120 000 | 120 000 |  |  |  |
 | Total |  | 170 000 | 170 000 |  |  |  |
 <!-- /tableau -->
 
@@ -20769,12 +20769,12 @@ Les principales expérimentations programmées pour 2008 concernent :
 | --- | --- | --- | --- | --- | --- | --- |
 | Entretien du personnel |  |  |  | 896 | Nombre de personnes | 48,31 |
 |  | Formation et instruction | 43 283 | 43 283 |  |  |  |
-|  | Télécommunications et |  |  | 896 | Nombre de personnes | 1,73 |
-| + Télématique, informatique, bureautique | transmissions | 1 552 | 1 552 |  | Nombre de personnes | 116,93 |
+| Télématique, informatique, bureautique | Télécommunications et transmissions |  |  | 896 | Nombre de personnes | 1,73 |
+| + |  | 1 552 | 1 552 |  | Nombre de personnes | 116,93 |
 |  | Achat et location de matériel |  |  | 896 |  |  |
-| + | informatique, de consommables et de fournitures générales | 104 773 | 104 773 |  |  |  |
-| › Déplacements et transports | Transport et déplacement du |  |  | 896 | Nombre de personnes | 738,46 |
-| + | personnel | 661 661 | 661 661 |  |  |  |
+|  | informatique, de consommables et de fournitures générales | 104 773 | 104 773 |  |  |  |
+| › Déplacements et transports | Transport et déplacement du personnel |  |  | 896 | Nombre de personnes | 738,46 |
+| + |  | 661 661 | 661 661 |  |  |  |
 | Total |  | 811 269 | 811 269 |  |  |  |
 <!-- /tableau -->
 

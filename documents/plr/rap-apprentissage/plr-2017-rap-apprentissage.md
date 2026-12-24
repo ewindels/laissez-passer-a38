@@ -668,11 +668,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | itre 6 – Dépenses d’intervention | 106 417 258 | 179 689 222 | 241 455 651 | 106 417 258 | 179 689 222 | 241 484 105 |
-| + ransferts aux entreprises | 326 258 |  | 1 681 046 | 326 258 |  | 1 681 046 |
-| + ransferts aux collectivités territoriales | 106 091 000 | 179 689 222 | 239 774 605 | 106 091 000 | 179 689 222 | 239 803 059 |
+| ransferts aux entreprises | 326 258 |  | 1 681 046 | 326 258 |  | 1 681 046 |
+| ransferts aux collectivités territoriales | 106 091 000 | 179 689 222 | 239 774 605 | 106 091 000 | 179 689 222 | 239 803 059 |
 | Total hors FDC et ADP |  | 179 689 222 |  |  | 179 689 222 |  |
 | uvertures et annulations (*) |  | \+62 151 768 |  |  | \+64 519 980 |  |
-| + otal (*) | 106 417 258 | 241 840 990 | 241 455 651 | 106 417 258 | 244 209 202 | 241 484 105 |
+| otal (*) | 106 417 258 | 241 840 990 | 241 455 651 | 106 417 258 | 244 209 202 | 241 484 105 |
 <!-- /tableau -->
 
 (*) y.c. FDC et ADP

@@ -2715,12 +2715,12 @@ En 2010, l’ASP a géré pour ce qui concerne la mission « Travail et emploi �
 | Programme / Action / Dispositif | Programme / Action / Dispositif | Exécution 2010 (versement Etat à l'ASP) Crédits d’intervention › AE (M€) | Exécution 2010 (versement Etat à l'ASP) Crédits d’intervention › CP (M€) | Répartition des ETPT gérés | nombre de traitements flux ou dossiers en stock pour dispositifs en extinction prévus en 2010 initialement | nombre de flux réalisés en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 102 - Accès et retour à l'emploi | 3960,35 | 3962,36 | 468 | 685 500 | 843 860 |
-| + emploi jeunes (CEJ) |  | 3,68 | 3,68 | 0 | 1 800 | 120 |
+| emploi jeunes (CEJ) |  | 3,68 | 3,68 | 0 | 1 800 | 120 |
 | Contrats emplois consolidés (CEC) |  | 0,00 | 0,00 | 0 |  |  |
 | Contrats d'accompagnement dans l'emploi (CAE) |  | 785,78 | 785,78 | 38 |  | 13 254 |
 | Contrats initiative emploi (CIE) |  | 95,76 | 95,76 | 14 |  | 4 798 |
-|  | Contrats d'avenir: aide dégressive aux | 173,30 | 173,30 | 21 |  |  |
-| + | employeurs (CAV) |  |  |  |  | 5 547 |
+|  | Contrats d'avenir: aide dégressive aux employeurs (CAV) | 173,30 | 173,30 | 21 |  |  |
+| + |  |  |  |  |  | 5 547 |
 | Activation minoration CIRMA-CAV |  | 16,08 | 16,08 | 4 |  | 1 470 |
 | CUI non marchand |  | 1878,65 | 1878,65 | 167 | 360 000 | 369 161 |
 | CUI marchand |  | 440,31 | 440,31 | 62 | 50 000 | 113 005 |
@@ -2733,22 +2733,22 @@ En 2010, l’ASP a géré pour ce qui concerne la mission « Travail et emploi �
 | Contrats d’accès à l’emploi dans les DOM |  | 9,53 | 10,43 | 3 | nc | 3 163 |
 | Contrats emploi-solidarité (CES) dans les DOM (Mayotte) |  | 4,13 | 4,88 | 2 | 500 | 2 238 |
 | Contrats emploi-consolidé (CEC) dans les DOM (Mayotte) |  | 1,77 | 1,78 | 0 | 500 | 171 |
-|  | Contrats accompagnement DOM (transfert |  |  |  | 16 | 29 046 |
-| + | ministère Outre-Mer) | 0,84 | 1,03 | 1,03 |  |  |
+|  | Contrats accompagnement DOM (transfert ministère Outre-Mer) |  |  |  | 16 | 29 046 |
+| + |  | 0,84 | 1,03 | 1,03 |  |  |
 | Contrats emploi-jeune dans les DOM |  | 0,00 | 0,00 | 0,00 | 0 |  |
 | APR valorisation données statistiques et contrôle qualité pour dispositifs 102 |  | 0,10 | 0,10 | 0 |  |  |
 | + |  |  |  | 8 |  |  |
 |  | 103 - Accompagnement des mutations économiques et développement de l’emploi | 157,35 | 158,21 | 64 | 34 030 | 84 110 |
 | › RSF |  | 0,04 | 0,04 | 0 |  |  |
 | › RSCMA |  | 0,00 | 0,00 | 0 |  |  |
-| › | Rémunération et protection sociale des stagiaires |  |  | 38 | 33 000 | 66 099 |
-| + | (agréments nationaux) | 114,43 | 114,43 |  |  |  |
-| › | Aide à l’emploi dans le secteur HCR – soutien |  |  | 0 |  |  |
-| + | petites entreprises (extras) | 0,04 | 0,04 |  |  |  |
+| › | Rémunération et protection sociale des stagiaires (agréments nationaux) |  |  | 38 | 33 000 | 66 099 |
+| + |  | 114,43 | 114,43 |  |  |  |
+| › | Aide à l’emploi dans le secteur HCR – soutien petites entreprises (extras) |  |  | 0 |  |  |
+| + |  | 0,04 | 0,04 |  |  |  |
 | › PIJ création dans les DOM |  | 3,92 | 4,78 | 1 | 1 030 | 832 |
-| › NACRE objectif cadre (organisme de formation qualifiante |  | 13,95 | 13,95 | 25 | nc | 17 179 |
+| › NACRE objectif cadre (organisme de formation qualifiante valorisation données statistiques et contrôle qualité pour dispositifs 103 |  | 13,95 | 13,95 | 25 | nc | 17 179 |
 | + |  | 24,96 | 24,96 | 0 |  |  |
-| + valorisation données statistiques et contrôle qualité pour dispositifs 103 |  |  |  | 0 |  |  |
+| + |  |  |  | 0 |  |  |
 | Total pour la mission |  | 4 117,70 | 4 120,57 | 532 | 719 530 | 927 970 |
 <!-- /tableau -->
 

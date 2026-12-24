@@ -994,10 +994,10 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  | 236 703 | 236 703 |
-| + aménagement des grilles des personnels administratifs de droit privé | 102 | 01 | 236 703 | 236 703 |
+| aménagement des grilles des personnels administratifs de droit privé | 102 | 01 | 236 703 | 236 703 |
 | Mesures indemnitaires |  |  | 440 606 | 440 606 |
-| + harmonisation des rémunérations | 169 | 01 | 199 425 | 199 425 |
-| + dispositif d’intéressement des fonctionnaires | 120 | 01 | 241 181 | 241 181 |
+| harmonisation des rémunérations | 169 | 01 | 199 425 | 199 425 |
+| dispositif d’intéressement des fonctionnaires | 120 | 01 | 241 181 | 241 181 |
 | Total |  |  | 677 309 | 677 309 |
 <!-- /tableau -->
 
@@ -1753,10 +1753,10 @@ MESURES CATÉGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 | Mesures statutaires |  |  | 413 297 | 413 297 |
-| + aménagement des grilles des personnels administratifs de droit privé | 156 | 01 | 413 297 | 413 297 |
+| aménagement des grilles des personnels administratifs de droit privé | 156 | 01 | 413 297 | 413 297 |
 | Mesures indemnitaires |  |  | 479 394 | 479 394 |
-| + harmonisation des rémunérations | 184 | 01 | 220 575 | 220 575 |
-| + dispositif d’intéressement des fonctionnaires | 113 | 01 | 258 819 | 258 819 |
+| harmonisation des rémunérations | 184 | 01 | 220 575 | 220 575 |
+| dispositif d’intéressement des fonctionnaires | 113 | 01 | 258 819 | 258 819 |
 | Total |  |  | 892 691 | 892 691 |
 <!-- /tableau -->
 

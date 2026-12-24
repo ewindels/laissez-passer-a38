@@ -1969,10 +1969,10 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | itre 6 – Dépenses d’intervention | 637 279 391 | 664 790 165 | 670 310 751 | 637 593 006 | 664 790 165 | 669 552 455 |
-| + ransferts aux collectivités territoriales | 637 279 391 | 664 790 165 | 670 310 751 | 637 593 006 | 664 790 165 | 669 552 455 |
+| ransferts aux collectivités territoriales | 637 279 391 | 664 790 165 | 670 310 751 | 637 593 006 | 664 790 165 | 669 552 455 |
 | Total hors FDC et ADP |  | 664 790 165 |  |  | 664 790 165 |  |
 | uvertures et annulations (*) |  | \+609 945 321 |  |  | \+608 779 601 |  |
-| + otal (*) | 637 279 391 | 1 274 735 486 | 670 310 751 | 637 593 006 | 1 273 569 766 | 669 552 455 |
+| otal (*) | 637 279 391 | 1 274 735 486 | 670 310 751 | 637 593 006 | 1 273 569 766 | 669 552 455 |
 <!-- /tableau -->
 
 (*) y.c. FDC et ADP

@@ -1495,10 +1495,10 @@ OBJECTIF n° 1 : Renforcer la mixité fonctionnelle des territoires urbains prio
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | toutes catégories confondues dans les ZFU (a) | nombre étab./1000h | 38,3 | 39,5 | 45,5 |  |  | sans objet |
 | dont commerces de détail et services aux particuliers (a’) | nombre étab./1000h | 8,2 | 9,1 | 10,8 |  |  | sans objet |
-| + toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 60,6 | 60,5 | 61,5 |  |  | sans objet |
+| toutes catégories confondues dans les unités urbaines ayant une ZFU (b) | nombre étab./1000h | 60,6 | 60,5 | 61,5 |  |  | sans objet |
 | dont commerces de détail et services aux particuliers (b’) | nombre étab./1000h | 17,3 | 17,2 | 17,3 |  |  | sans objet |
-| + écart toutes catégories confondues (a-b) | nombre étab./1000h | -22,3 | -21 | -16 |  |  | 0 |
-| + écart commerces et services (a’-b’) | nombre étab./1000h | -9,1 | -8,1 | -6,5 |  |  | 0 |
+| écart toutes catégories confondues (a-b) | nombre étab./1000h | -22,3 | -21 | -16 |  |  | 0 |
+| écart commerces et services (a’-b’) | nombre étab./1000h | -9,1 | -8,1 | -6,5 |  |  | 0 |
 <!-- /tableau -->
 
 Commentaires techniques : Cet indicateur, issu d’exploitations spécifiques du fichier SIRENE géré par l’INSEE, sera disponible en réalisation 2007 pour le PAP 2009. Son champ pourra alors être élargi aux trois générations de ZFU alors qu’il est dans le tableau ci-dessus restreint aux ZFU de 1ère génération de France métropolitaine (38 ZFU de génération 1997). Précisions méthodologiques : Champ : sont dénombrés les établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU de France métropolitaine. Les commerces  et services aux particuliers correspondent aux établissements exerçant une activité de commerce de détail et réparation (code J3 de la nomenclature économique de synthèse) et de services aux particuliers (code P de la nomenclature économique de synthèse). Explications sur la construction de l’indicateur :
@@ -1560,13 +1560,13 @@ Selon les dernières données disponibles, relatives à l’année 2006, la prog
 | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation |
 | --- | --- | --- | --- | --- | --- |
 | % | 2,9 | 2,5 | - |  |  |
-| + points | 2,5 | 0,6 | 1,9 | 1,2 |  |
-| + points | 2,9 | 2,4 | 2,5 | 2,2 |  |
+| points | 2,5 | 0,6 | 1,9 | 1,2 |  |
+| points | 2,9 | 2,4 | 2,5 | 2,2 |  |
 | % | 60,4 | 64,2 | - |  |  |
 | % | 68,3 | 66,7 | - |  |  |
 | % | 80,9 | 80,4 | - |  |  |
-| + points | -7,9 | -2,5 | -5,4 | -3 |  |
-| + points | -12,6 | -13,7 | -9 | -11 |  |
+| points | -7,9 | -2,5 | -5,4 | -3 |  |
+| points | -12,6 | -13,7 | -9 | -11 |  |
 <!-- /tableau -->
 
 2009 Cible PAP 2007

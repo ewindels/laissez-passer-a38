@@ -269,9 +269,9 @@ Tableau n° 3 : Mise en réserve de crédits pour 2018 (en M€)
 | AE Programme | AE Programme | Titre 2 › Crédits | Titre 2 › Réserve initiale (a) | Titre 2 › Surgels (b) | Titre 2 › Dégels ( c ) | Titre 2 › Annulations de crédits gelés (d) | Titre 2 › Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) | Autres titres › Crédits | Autres titres › Réserve initiale (a) | Autres titres › Surgels (b) | Autres titres › Dégels ( c ) | Autres titres › Annulations de crédits gelés (d) | Autres titres › Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | n°140 | 1er degré public | 21 995,82 | 110,0 |  | 110,0 |  | - | 40,54 | 1,2 | 1,2 |  | 2,4 | - |
-| + n°141 | 2nd degré public | 32 618,38 | 163,1 |  | 163,1 |  | - | 133,28 | 4,0 | 1,8 |  | 5,8 | - |
-| + n°230 | Vie de l'élève | 2 502,83 | 12,5 |  | 12,5 |  | - | 2 909,44 | 42,5 |  | 26,0 | 16,6 | - |
-| + n°139 | Enseignement privé | 6 758,86 | 33,8 |  | 33,8 |  | - | 793,96 | 7,2 |  | 2,0 | 5,2 | - |
+| n°141 | 2nd degré public | 32 618,38 | 163,1 |  | 163,1 |  | - | 133,28 | 4,0 | 1,8 |  | 5,8 | - |
+| n°230 | Vie de l'élève | 2 502,83 | 12,5 |  | 12,5 |  | - | 2 909,44 | 42,5 |  | 26,0 | 16,6 | - |
+| n°139 | Enseignement privé | 6 758,86 | 33,8 |  | 33,8 |  | - | 793,96 | 7,2 |  | 2,0 | 5,2 | - |
 | n°214 | Soutien | 1 617,56 | 8,1 |  | 8,1 |  | - | 809,75 | 21,3 | 2,1 | 0,0 | 23,4 | - |
 | S/total ministère de l'éducation nationale |  | 65 493,44 | 327,5 | - | 327,5 | - | - | 4 686,97 | 76,3 | 5,1 | 28,0 | 53,4 | - |
 | n°143 | Enseignement technique agricole | 951,49 | 4,8 | - | - | 2,1 | 2,7 | 496,85 | 13,8 | - | 9,6 | 4,3 | - |
@@ -279,9 +279,9 @@ Tableau n° 3 : Mise en réserve de crédits pour 2018 (en M€)
 | CP Programme |  | Titre 2 |  |  |  |  |  | Autres titres |  |  |  |  |  |
 |  |  | Crédits | Réserve initiale (a) | Surgels (b) | Dégels ( c ) | Annulations de crédits gelés (d) | Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) | Crédits | Réserve initiale (a) | Surgels (b) | Dégels ( c ) | Annulations de crédits gelés (d) | Réserve en fin de gestion ( e ) = (a) + (b) - ( c ) - (d) |
 | › n°140 | 1er degré public | 21 995,82 | 110,0 |  | 110,0 |  | - | 40,54 | 1,2 | 1,2 |  | 2,4 | - |
-| + n°141 | 2nd degré public | 32 618,38 | 163,1 |  | 163,1 |  | - | 133,28 | 4,0 | 1,8 |  | 5,8 | - |
-| + n°230 | Vie de l'élève | 2 502,83 | 12,5 |  | 12,5 |  | - | 2 909,44 | 42,5 |  | 26,0 | 16,6 | - |
-| + n°139 | Enseignement privé | 6 758,86 | 33,8 |  | 33,8 |  | - | 793,96 | 7,2 |  | 2,0 | 5,2 | - |
+| › n°141 | 2nd degré public | 32 618,38 | 163,1 |  | 163,1 |  | - | 133,28 | 4,0 | 1,8 |  | 5,8 | - |
+| › n°230 | Vie de l'élève | 2 502,83 | 12,5 |  | 12,5 |  | - | 2 909,44 | 42,5 |  | 26,0 | 16,6 | - |
+| › n°139 | Enseignement privé | 6 758,86 | 33,8 |  | 33,8 |  | - | 793,96 | 7,2 |  | 2,0 | 5,2 | - |
 | › n°214 | Soutien | 1 617,56 | 8,1 |  | 8,1 |  | - | 739,27 | 19,2 | 2,1 | 0,0 | 21,3 | - |
 | S/total ministère de l'éducation nationale |  | 65 493,44 | 327,5 | - | 327,5 | - | - | 4 616,50 | 74,2 | 5,1 | 28,0 | 51,3 | - |
 | n°143 | Enseignement technique agricole | 951,49 | 4,8 | - | - | 2,1 | 2,7 | 496,85 | 13,8 | - | 9,1 | 4,7 | - |
@@ -477,7 +477,7 @@ Tableau n° 6 : Évolution des dépenses en AE/CP
 | 230 | Vie de l'élève | 5 074,04 | 5 412,26 | 6,7% | 5 169,09 | 5 418,34 | 4,8% |
 | 139 | Enseignement privé | 7 434,72 | 7 552,82 | 1,6% | 7 477,41 | 7 564,27 | 1,2% |
 | 214 | Soutien | 2 178,79 | 2 427,31 | 11,4% | 2 228,98 | 2 327,31 | 4,4% |
-| + s/total ministère de l'éducation nationale |  | 68 654,19 | 70 180,42 | 2,2% | 68 886,10 | 70 227,34 | 1,9% |
+| s/total ministère de l'éducation nationale |  | 68 654,19 | 70 180,42 | 2,2% | 68 886,10 | 70 227,34 | 1,9% |
 | 143 | Enseignement agricole | 1 417,67 | 1 448,35 | 2,2% | 1 396,41 | 1 430,18 | 2,4% |
 | Total mission |  | 70 071,86 | 71 628,77 | 2,2% | 70 282,50 | 71 657,52 | 2,0% |
 | Programmes |  | Crédits de paiement (CP) en M€ |  |  |  |  |  |
@@ -487,7 +487,7 @@ Tableau n° 6 : Évolution des dépenses en AE/CP
 | › 230 | Vie de l'élève | 4 996,91 | 5 412,26 | 8,3% | 5 167,56 | 5 418,03 | 4,8% |
 | › 139 | Enseignement privé | 7 434,72 | 7 552,82 | 1,6% | 7 477,15 | 7 564,52 | 1,2% |
 | › 214 | Soutien | 2 195,82 | 2 356,83 | 7,3% | 2 277,61 | 2 331,14 | 2,4% |
-| + s/total ministère de l'éducation nationale |  | 68 594,09 | 70 109,94 | 2,2% | 68 932,39 | 70 231,42 | 1,9% |
+| › s/total ministère de l'éducation nationale |  | 68 594,09 | 70 109,94 | 2,2% | 68 932,39 | 70 231,42 | 1,9% |
 | › 143 | Enseignement agricole | 1 417,67 | 1 448,35 | 2,2% | 1 396,40 | 1 429,68 | 2,4% |
 | Total mission |  | 70 011,76 | 71 558,29 | 2,2% | 70 328,78 | 71 661,10 | 1,9% |
 

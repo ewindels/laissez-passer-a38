@@ -2312,11 +2312,9 @@ ENGAGEMENTS ET ÉCHÉANCIERS DE PAIEMENT (EN M€)
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à fin 2022 | Engagements › Eng 2023 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › > 2025 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Activités | PLF | 0,05 | 1,42 | 1,42 | 0,05 | 0,00 | 0,00 | 1,47 |
-| OS | opérationnelles |  |  |  |  |  |  |  |  |
-| + | (AOP) | PLR | 0,05 | 1,72 | 1,77 | 0,00 | 0,00 | 0,00 | 1,77 |
+| OS | opérationnelles (AOP) | PLR | 0,05 | 1,72 | 1,77 | 0,00 | 0,00 | 0,00 | 1,77 |
 |  | Fonctionnement et | PLF | 0,39 | 38,34 | 38,34 | 0,39 | 0,00 | 0,00 | 38,73 |
-| OS | activités spécifiques |  |  |  |  |  |  |  |  |
-| + | (FAS) | PLR | 0,90 | 36,63 | 35,97 | 1,15 | 0,41 | 0,00 | 37,54 |
+| OS | activités spécifiques (FAS) | PLR | 0,90 | 36,63 | 35,97 | 1,15 | 0,41 | 0,00 | 37,54 |
 |  | Prospective et préparation de | PLF | 0,81 | 1,30 | 1,30 | 0,64 | 0,17 | 0,00 | 2,11 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | l’avenir (PPA) | PLR | 0,89 | 0,30 | 0,48 | 0,63 | 0,07 | 0,00 | 1,19 |
@@ -3443,10 +3441,10 @@ DÉPENSES PAR DESTINATION
 
 | Destination Budget initial › Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1. Activités conduites | 126 376 | 29 270 | 24 233 | 0 | 0 | 43 704 | 37 411 | 199 350 | 188 020 |
-| + par les unités de recherche | 122 835 | 23 258 | 20 861 | 0 | 0 | 31 255 | 26 724 | 177 348 | 170 420 |
-| 2. Actions communes | 30 085 | 14 910 | 15 981 | 50 | 50 | 2 409 | 2 959 | 47 454 | 49 075 |
-| + pour les activités de recherche | 30 065 | 15 094 | 15 068 | 15 | 15 | 3 923 | 2 410 | 49 097 | 47 557 |
+| 1. Activités conduites par les unités de recherche | 126 376 | 29 270 | 24 233 | 0 | 0 | 43 704 | 37 411 | 199 350 | 188 020 |
+| + | 122 835 | 23 258 | 20 861 | 0 | 0 | 31 255 | 26 724 | 177 348 | 170 420 |
+| 2. Actions communes pour les activités de recherche | 30 085 | 14 910 | 15 981 | 50 | 50 | 2 409 | 2 959 | 47 454 | 49 075 |
+| + | 30 065 | 15 094 | 15 068 | 15 | 15 | 3 923 | 2 410 | 49 097 | 47 557 |
 | 3. Fonctions support transverses | 30 154 | 34 624 | 38 027 | 0 | 0 | 72 212 | 26 696 | 136 990 | 94 877 |
 | + | 30 878 | 29 511 | 30 912 | 0 | 0 | 12 999 | 13 803 | 73 388 | 75 592 |
 | Total | 186 615 | 78 804 | 78 241 | 50 | 50 | 118 325 | 67 066 | 383 794 | 331 972 |
@@ -5462,16 +5460,14 @@ AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€)
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | Eng restant à payer à fin 2022 | Eng 2023 | 2 023 | 2 024 | 2 025 | >2025 | Total |
 |  | Activités | PLF | 501 648 800 | 1 630 338 841 | 1 599 765 477 | 308 962 927 | 59 037 586 | 164 221 651 | 2 131 987 641 |
-| OS | opérationnelles |  |  |  |  |  |  |  |  |
-| + | (AOP) | PLR | 494 292 635 | 2 232 945 152 | 2 100 081 573 | 371 651 818 | 74 825 032 | 180 679 364 | 2 727 237 787 |
+| OS | opérationnelles (AOP) | PLR | 494 292 635 | 2 232 945 152 | 2 100 081 573 | 371 651 818 | 74 825 032 | 180 679 364 | 2 727 237 787 |
 | › OS | Dissuasion (DIS) | PLF | 2 441 713 538 | 580 360 000 | 750 500 000 | 682 933 073 | 559 406 279 | 1 029 234 186 | 3 022 073 538 |
 | › |  | PLR | 1 792 646 315 | 1 965 590 386 | 776 621 302 | 708 004 394 | 600 882 445 | 1 672 728 560 | 3 758 236 701 |
 |  | Équipements | PLF | 1 163 106 550 | 1 453 405 963 | 1 296 397 021 | 769 575 740 | 321 595 657 | 228 944 095 | 2 616 512 513 |
 | OS | d’accompagnemen |  |  |  |  |  |  |  |  |
-| + | t (EAC) | PLR | 1 399 792 669 | 1 793 115 476 | 1 398 480 837 | 1 069 029 114 | 392 949 438 | 332 448 757 | 3 192 908 145 |
+|  | t (EAC) | PLR | 1 399 792 669 | 1 793 115 476 | 1 398 480 837 | 1 069 029 114 | 392 949 438 | 332 448 757 | 3 192 908 145 |
 |  | Entretien | PLF | 25 890 618 004 | 4 609 052 070 | 5 389 308 146 | 5 012 436 270 | 4 030 844 892 | 16 067 080 766 | 30 499 670 074 |
-| OS | programmé du |  |  |  |  |  |  |  |  |
-| + | matériel (EPM) | PLR | 23 165 634 237 | 6 076 484 644 | 5 407 877 934 | 7 100 800 389 | 3 825 410 014 | 12 908 030 544 | 29 242 118 881 |
+| OS | programmé du matériel (EPM) | PLR | 23 165 634 237 | 6 076 484 644 | 5 407 877 934 | 7 100 800 389 | 3 825 410 014 | 12 908 030 544 | 29 242 118 881 |
 |  | Entretien programmé du | PLF | 305 446 335 | 335 302 496 | 357 000 881 | 184 552 488 | 62 017 789 | 37 177 673 | 640 748 831 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | personnel (EPP) | PLR | 326 420 175 | 461 442 267 | 387 358 378 | 295 672 599 | 10 976 179 | 93 855 286 | 787 862 442 |
@@ -6516,15 +6512,13 @@ INFRA
 | Nivea u | Description | Code | PLF/ PLR | Engagements › Eng restant à payer à fin 2022 | Engagements › Eng 2023 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › >2025 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Activités | Activités opérationnelles | PLF | 33,39 | 208,35 | 205,51 | 24,06 | 9,48 | 2,69 | 241,74 |
-| OS | opérationnelles |  |  |  |  |  |  |  |  |  |
-| + | (AOP) |  | PLR | 40,08 | 345,61 | 318,04 | 57,85 | 0,39 | 9,41 | 385,70 |
+| OS | opérationnelles (AOP) |  | PLR | 40,08 | 345,61 | 318,04 | 57,85 | 0,39 | 9,41 | 385,70 |
 | › OS | Équipements d’accompagnemen t (EAC) | EAC | PLF | 262,26 | 238,56 | 255,74 | 154,92 | 86,73 | 3,43 | 500,82 |
 | › |  |  | PLR | 444,99 | 582,11 | 395,48 | 359,25 | 154,67 | 117,70 | 1 027,10 |
 | › OS | Entretien programmé du matériel (EPM) | EPM | PLF | 4 783,51 | 1 099,05 | 1 299,45 | 1 285,60 | 631,00 | 2 666,52 | 5 882,57 |
 | › |  |  | PLR | 4 269,79 | 1 636,54 | 1 382,65 | 1 660,13 | 644,85 | 2 218,70 | 5 906,33 |
 |  | Fonctionnement et | Fonctionnement et activités spécifiques | PLF | 112,25 | 132,26 | 129,13 | 52,40 | 13,71 | 49,26 | 244,50 |
-| OS | activités |  |  |  |  |  |  |  |  |  |
-| + | spécifiques (FAS) |  | PLR | 115,24 | 158,67 | 151,23 | 58,27 | 5,89 | 58,52 | 273,91 |
+| OS | activités spécifiques (FAS) |  | PLR | 115,24 | 158,67 | 151,23 | 58,27 | 5,89 | 58,52 | 273,91 |
 |  | Infrastructures de | Infra : Infrastructures de défense | PLF | 95,76 | 216,71 | 96,71 | 130,79 | 57,96 | 27,01 | 312,48 |
 | OS |  |  |  |  |  |  |  |  |  |  |
 | › | Défense (INFRA) |  | PLR | 82,11 | 182,65 | 69,00 | 106,45 | 58,77 | 30,53 | 264,76 |
@@ -6908,19 +6902,17 @@ INFRA
 | Niveau | Description | PLF/PLR | Engagements › Eng restant à payer à fin 2022 | Engagements › Eng 2023 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › >2025 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Activités | PLF | 190,37 | 288,91 | 258,33 | 37,16 | 35,27 | 148,53 | 479,28 |
-| OS | opérationnelles |  |  |  |  |  |  |  |  |
-| + | (AOP) | PLR | 171,52 | 429,82 | 379,78 | 81,75 | 30,96 | 108,85 | 601,34 |
+| OS | opérationnelles (AOP) | PLR | 171,52 | 429,82 | 379,78 | 81,75 | 30,96 | 108,85 | 601,34 |
 | › OS | Dissuasion (DIS) | PLF | 1306,09 | 523,85 | 607,70 | 543,98 | 441,37 | 236,89 | 1829,94 |
 | › |  | PLR | 944,92 | 950,34 | 625,67 | 498,49 | 395,38 | 375,72 | 1895,26 |
 |  | Équipements d’accompagnemen | PLF | 296,36 | 307,23 | 230,03 | 182,61 | 93,06 | 97,89 | 603,59 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | t (EAC) | PLR | 322,81 | 359,21 | 215,69 | 156,40 | 101,27 | 208,66 | 682,02 |
 | › | Entretien | PLF | 7892,75 | 1346,61 | 1865,13 | 1577,34 | 1430,22 | 4366,67 | 9239,36 |
-| › OS | programmé du |  |  |  |  |  |  |  |  |
-| + | matériel (EPM) | PLR | 8122,83 | 1619,44 | 1838,28 | 1797,10 | 1243,35 | 4863,54 | 9742,27 |
+| › OS | programmé du matériel (EPM) | PLR | 8122,83 | 1619,44 | 1838,28 | 1797,10 | 1243,35 | 4863,54 | 9742,27 |
 | › | Fonctionnement et | PLF | 37,36 | 106,72 | 106,72 | 37,36 | 0,00 | 0,00 | 144,08 |
 | › OS | activités |  |  |  |  |  |  |  |  |
-| + | spécifiques (FAS) | PLR | 22,32 | 101,54 | 105,18 | 17,62 | 0,14 | 0,92 | 123,85 |
+| › | spécifiques (FAS) | PLR | 22,32 | 101,54 | 105,18 | 17,62 | 0,14 | 0,92 | 123,85 |
 | › | Infrastructures de | PLF | 217,06 | 302,98 | 152,06 | 146,37 | 140,57 | 81,04 | 520,04 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | Défense (INFRA) | PLR | 189,26 | 234,79 | 141,37 | 147,63 | 77,48 | 57,56 | 424,05 |
@@ -9543,8 +9535,8 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | 533 915 201 |  |  |  |  | 533 915 201 |  |  |
 | › 50.02 – Renseignement de sécurité et de défense | 138 610 320 |  |  |  |  | 138 610 320 |  | 138 610 320 |
 | + | 135 294 520 |  |  |  |  | 135 294 520 |  |  |
-| 51 – Prospective de défense - | 27 120 250 |  |  |  |  | 27 120 250 |  | 27 120 250 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 26 220 745 |  |  |  |  | 26 220 745 |  |  |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 27 120 250 |  |  |  |  | 27 120 250 |  | 27 120 250 |
+| + | 26 220 745 |  |  |  |  | 26 220 745 |  |  |
 | › 51.01 – DGRIS / Administration centrale | 27 120 250 |  |  |  |  | 27 120 250 |  | 27 120 250 |
 | + | 26 220 745 |  |  |  |  | 26 220 745 |  |  |
 | 52 – Relations internationales | 73 869 496 |  |  |  |  | 73 869 496 |  | 73 869 496 |
@@ -9617,13 +9609,13 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | 58.06 – Fonction santé | 950 755 933 |  |  |  |  | 950 755 933 |  | 1 213 971 829 |
 | + | 1 240 609 861 |  |  |  |  | 1 240 609 861 |  |  |
 | 59 – Surcoûts liés aux opérations | 350 000 000 |  |  |  |  | 350 000 000 |  | 350 000 000 |
-| + - Personnel travaillant pour le programme "Préparation et emploi des forces" | 271 007 460 |  |  |  |  | 271 007 460 |  |  |
+| - Personnel travaillant pour le programme "Préparation et emploi des forces" | 271 007 460 |  |  |  |  | 271 007 460 |  |  |
 | › 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 |  |  |  |  | 250 000 000 |  | 250 000 000 |
 | + | 201 095 127 |  |  |  |  | 201 095 127 |  |  |
 | › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 |  |  |  |  | 100 000 000 |  | 100 000 000 |
 | + | 69 912 333 |  |  |  |  | 69 912 333 |  |  |
-| 60 – Politique immobilière - | 501 682 637 |  |  |  |  | 501 682 637 |  | 501 682 637 |
-| + Personnel travaillant pour l'action "Politique immobilière" | 484 090 545 |  |  |  |  | 484 090 545 |  |  |
+| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 501 682 637 |  |  |  |  | 501 682 637 |  | 501 682 637 |
+| + | 484 090 545 |  |  |  |  | 484 090 545 |  |  |
 | 61 – Action sociale, chômage et pensions | 293 130 356 |  |  |  |  | 293 130 356 |  | 293 130 356 |
 | + | 289 980 198 |  |  |  |  | 289 980 198 |  |  |
 | › 61.01 – Actions sociales et autres politiques des ressources | 162 022 178 |  |  |  |  | 162 022 178 |  | 162 022 178 |
@@ -9640,10 +9632,10 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | 52 044 355 |  |  |  |  | 52 044 355 |  | 52 044 355 |
 | + | 32 854 611 |  |  |  |  | 32 854 611 |  |  |
-| › 63.01 – Restructurations | 29 025 884 |  |  |  |  | 29 025 884 |  | 29 025 884 |
-| + Personnels civils | 12 922 490 |  |  |  |  | 12 922 490 |  |  |
-| › 63.02 – Restructurations | 23 018 471 |  |  |  |  | 23 018 471 |  | 23 018 471 |
-| + Personnels militaires | 19 932 122 |  |  |  |  | 19 932 122 |  |  |
+| › 63.01 – Restructurations Personnels civils | 29 025 884 |  |  |  |  | 29 025 884 |  | 29 025 884 |
+| + | 12 922 490 |  |  |  |  | 12 922 490 |  |  |
+| › 63.02 – Restructurations Personnels militaires | 23 018 471 |  |  |  |  | 23 018 471 |  | 23 018 471 |
+| + | 19 932 122 |  |  |  |  | 19 932 122 |  |  |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | 392 896 700 |  |  |  |  | 392 896 700 |  | 392 896 700 |
 | + | 401 602 300 |  |  |  |  | 401 602 300 |  |  |
 | Pilotage, soutien " |  |  |  |  |  |  |  |  |
@@ -9663,37 +9655,37 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | 2 026 614 |  |  |  |  | 2 026 614 |  |  |
 | sortants remboursés sous |  |  |  |  |  |  |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
-| 66.02 – Pilotage, soutien et | 15 773 228 |  |  |  |  | 15 773 228 | 15 773 228 |  |
-| + communication - effectifs sortants non remboursés sous | 24 582 438 |  |  |  |  | 24 582 438 |  |  |
+| 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous | 15 773 228 |  |  |  |  | 15 773 228 | 15 773 228 |  |
+| + | 24 582 438 |  |  |  |  | 24 582 438 |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
-| 66.03 – Pilotage, soutien et |  |  |  |  |  | 0 | 0 |  |
-| + communication - effectifs sortants remboursés hors | 56 437 312 |  |  |  |  | 56 437 312 |  |  |
+| 66.03 – Pilotage, soutien et communication - effectifs sortants remboursés hors |  |  |  |  |  | 0 | 0 |  |
+| + | 56 437 312 |  |  |  |  | 56 437 312 |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
-| 66.04 – Pilotage, soutien et |  |  |  |  |  | 0 | 0 |  |
-| + communication - Présidence de la République | -769 520 |  |  |  |  | -769 520 |  |  |
-| 66.05 – Pilotage, soutien et | 1 398 223 |  |  |  |  | 1 398 223 | 1 398 223 |  |
-| + communication - Elèves des classes préparatoires des lycées de la défense | 1 877 722 |  |  |  |  | 1 877 722 |  |  |
-| 66.06 – Pilotage, soutien et | 26 324 072 |  |  |  |  | 26 324 072 | 26 324 072 |  |
-| + communication - Secrétariat général de la défense et de la sécurité nationale | 18 903 671 |  |  |  |  | 18 903 671 |  |  |
-| 67 – Pilotage, soutien et | 88 905 288 |  |  |  |  | 88 905 288 | 88 905 288 |  |
-| + communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 85 086 462 |  |  |  |  | 85 086 462 |  |  |
-| 67.01 – Cabinet du Ministre des | 33 226 164 |  |  |  |  | 33 226 164 | 33 226 164 |  |
-| + armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 32 439 303 |  |  |  |  | 32 439 303 |  |  |
-| 67.02 – Contrôle général des | 22 308 730 |  |  |  |  | 22 308 730 | 22 308 730 |  |
-| + armées | 23 304 682 |  |  |  |  | 23 304 682 |  |  |
-| 67.03 – Direction Générale du | 7 910 463 |  |  |  |  | 7 910 463 | 7 910 463 |  |
-| + Numérique | 5 998 011 |  |  |  |  | 5 998 011 |  |  |
-| 67.04 – Délégation à l'Information | 11 224 491 |  |  |  |  | 11 224 491 | 11 224 491 |  |
-| + et la Communication de la | 9 149 451 |  |  |  |  | 9 149 451 |  |  |
+| 66.04 – Pilotage, soutien et communication - Présidence de la République |  |  |  |  |  | 0 | 0 |  |
+| + | -769 520 |  |  |  |  | -769 520 |  |  |
+| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 398 223 |  |  |  |  | 1 398 223 | 1 398 223 |  |
+| + | 1 877 722 |  |  |  |  | 1 877 722 |  |  |
+| 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 26 324 072 |  |  |  |  | 26 324 072 | 26 324 072 |  |
+| + | 18 903 671 |  |  |  |  | 18 903 671 |  |  |
+| 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 88 905 288 |  |  |  |  | 88 905 288 | 88 905 288 |  |
+| + | 85 086 462 |  |  |  |  | 85 086 462 |  |  |
+| 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 33 226 164 |  |  |  |  | 33 226 164 | 33 226 164 |  |
+| + | 32 439 303 |  |  |  |  | 32 439 303 |  |  |
+| 67.02 – Contrôle général des armées | 22 308 730 |  |  |  |  | 22 308 730 | 22 308 730 |  |
+| + | 23 304 682 |  |  |  |  | 23 304 682 |  |  |
+| 67.03 – Direction Générale du Numérique | 7 910 463 |  |  |  |  | 7 910 463 | 7 910 463 |  |
+| + | 5 998 011 |  |  |  |  | 5 998 011 |  |  |
+| 67.04 – Délégation à l'Information et la Communication de la | 11 224 491 |  |  |  |  | 11 224 491 | 11 224 491 |  |
+| + | 9 149 451 |  |  |  |  | 9 149 451 |  |  |
 | Défense |  |  |  |  |  |  |  |  |
-| 67.05 – Gendarmerie de la Sureté | 5 445 127 |  |  |  |  | 5 445 127 | 5 445 127 |  |
-| + de l'Armement Nucléaire | 5 506 666 |  |  |  |  | 5 506 666 |  |  |
-| 67.06 – Contrôle Budgétaire et | 4 995 117 |  |  |  |  | 4 995 117 | 4 995 117 |  |
-| + Comptable Ministériel défense - | 5 382 864 |  |  |  |  | 5 382 864 |  |  |
+| 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 445 127 |  |  |  |  | 5 445 127 | 5 445 127 |  |
+| + | 5 506 666 |  |  |  |  | 5 506 666 |  |  |
+| 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - | 4 995 117 |  |  |  |  | 4 995 117 | 4 995 117 |  |
+| + | 5 382 864 |  |  |  |  | 5 382 864 |  |  |
 | Agence Comptable des |  |  |  |  |  |  |  |  |
 | Services Industriels de l'Armement |  |  |  |  |  |  |  |  |
-| 67.07 – Direction de la Protection | 3 795 196 |  |  |  |  | 3 795 196 | 3 795 196 |  |
-| + des Installations, moyens et activités de la Défense | 3 305 484 |  |  |  |  | 3 305 484 |  |  |
+| 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 3 795 196 |  |  |  |  | 3 795 196 | 3 795 196 |  |
+| + | 3 305 484 |  |  |  |  | 3 305 484 |  |  |
 | Total des AE prévues en LFI 22 416 354 127 774 728 568 732 305 759 17 848 673 0 |  |  |  |  |  | 23 941 237 127 | 24 226 873 023 |  |
 | Ouvertures / annulations +270 985 263 +30 330 313 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+301 315 575 |  |  |
 | Ouvertures / annulations +67 936 -34 066 009 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -33 998 073 |  |  |
@@ -9744,8 +9736,8 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | 533 915 201 |  |  |  |  | 533 915 201 |  |  |
 | › 50.02 – Renseignement de sécurité et de défense | 138 610 320 |  |  |  |  | 138 610 320 |  | 138 610 320 |
 | + | 135 294 520 |  |  |  |  | 135 294 520 |  |  |
-| 51 – Prospective de défense - | 27 120 250 |  |  |  |  | 27 120 250 |  | 27 120 250 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 26 220 745 |  |  |  |  | 26 220 745 |  |  |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 27 120 250 |  |  |  |  | 27 120 250 |  | 27 120 250 |
+| + | 26 220 745 |  |  |  |  | 26 220 745 |  |  |
 | › 51.01 – DGRIS / Administration centrale | 27 120 250 |  |  |  |  | 27 120 250 |  | 27 120 250 |
 | + | 26 220 745 |  |  |  |  | 26 220 745 |  |  |
 | 52 – Relations internationales | 73 869 496 |  |  |  |  | 73 869 496 |  | 73 869 496 |
@@ -9812,14 +9804,14 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | 1 464 513 316 |  |  |  |  | 1 464 513 316 |  |  |
 | 58.06 – Fonction santé | 950 755 933 |  |  |  |  | 950 755 933 | 1 213 971 829 |  |
 | + | 1 240 609 861 |  |  |  |  | 1 240 609 861 |  |  |
-| 59 – Surcoûts liés aux opérations - | 350 000 000 |  |  |  |  | 350 000 000 |  | 350 000 000 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 271 007 460 |  |  |  |  | 271 007 460 |  |  |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 350 000 000 |  |  |  |  | 350 000 000 |  | 350 000 000 |
+| + | 271 007 460 |  |  |  |  | 271 007 460 |  |  |
 | › 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 |  |  |  |  | 250 000 000 |  | 250 000 000 |
 | + | 201 095 127 |  |  |  |  | 201 095 127 |  |  |
 | › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 |  |  |  |  | 100 000 000 |  | 100 000 000 |
 | + | 69 912 333 |  |  |  |  | 69 912 333 |  |  |
-| 60 – Politique immobilière - | 501 682 637 |  |  |  |  | 501 682 637 |  | 501 682 637 |
-| + Personnel travaillant pour l'action "Politique immobilière" | 484 090 545 |  |  |  |  | 484 090 545 |  |  |
+| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 501 682 637 |  |  |  |  | 501 682 637 |  | 501 682 637 |
+| + | 484 090 545 |  |  |  |  | 484 090 545 |  |  |
 | 61 – Action sociale, chômage et pensions | 293 130 356 |  |  |  |  | 293 130 356 |  | 293 130 356 |
 | + | 289 980 198 |  |  |  |  | 289 980 198 |  |  |
 | › 61.01 – Actions sociales et autres politiques des ressources | 162 022 178 |  |  |  |  | 162 022 178 |  | 162 022 178 |
@@ -9836,10 +9828,10 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | 52 044 355 |  |  |  |  | 52 044 355 |  | 52 044 355 |
 | + | 32 854 611 |  |  |  |  | 32 854 611 |  |  |
-| › 63.01 – Restructurations | 29 025 884 |  |  |  |  | 29 025 884 |  | 29 025 884 |
-| + Personnels civils | 12 922 490 |  |  |  |  | 12 922 490 |  |  |
-| › 63.02 – Restructurations | 23 018 471 |  |  |  |  | 23 018 471 |  | 23 018 471 |
-| + Personnels militaires | 19 932 122 |  |  |  |  | 19 932 122 |  |  |
+| › 63.01 – Restructurations Personnels civils | 29 025 884 |  |  |  |  | 29 025 884 |  | 29 025 884 |
+| + | 12 922 490 |  |  |  |  | 12 922 490 |  |  |
+| › 63.02 – Restructurations Personnels militaires | 23 018 471 |  |  |  |  | 23 018 471 |  | 23 018 471 |
+| + | 19 932 122 |  |  |  |  | 19 932 122 |  |  |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | 392 896 700 |  |  |  |  | 392 896 700 |  | 392 896 700 |
 | + | 401 602 300 |  |  |  |  | 401 602 300 |  |  |
 | Pilotage, soutien " |  |  |  |  |  |  |  |  |
@@ -9867,31 +9859,31 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | 56 437 312 |  |  |  |  | 56 437 312 |  |  |
 | sortants remboursés hors |  |  |  |  |  |  |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
-| 66.04 – Pilotage, soutien et |  |  |  |  |  | 0 | 0 |  |
-| + communication - Présidence de la République | -769 520 |  |  |  |  | -769 520 |  |  |
-| 66.05 – Pilotage, soutien et | 1 398 223 |  |  |  |  | 1 398 223 | 1 398 223 |  |
-| + communication - Elèves des classes préparatoires des lycées de la défense | 1 877 722 |  |  |  |  | 1 877 722 |  |  |
-| 66.06 – Pilotage, soutien et | 26 324 072 |  |  |  |  | 26 324 072 | 26 324 072 |  |
-| + communication - Secrétariat général de la défense et de la sécurité nationale | 18 903 671 |  |  |  |  | 18 903 671 |  |  |
-| 67 – Pilotage, soutien et | 88 905 288 |  |  |  |  | 88 905 288 | 88 905 288 |  |
-| + communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 85 086 462 |  |  |  |  | 85 086 462 |  |  |
-| 67.01 – Cabinet du Ministre des | 33 226 164 |  |  |  |  | 33 226 164 | 33 226 164 |  |
-| + armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 32 439 303 |  |  |  |  | 32 439 303 |  |  |
-| 67.02 – Contrôle général des | 22 308 730 |  |  |  |  | 22 308 730 | 22 308 730 |  |
-| + armées | 23 304 682 |  |  |  |  | 23 304 682 |  |  |
-| 67.03 – Direction Générale du | 7 910 463 |  |  |  |  | 7 910 463 | 7 910 463 |  |
-| + Numérique | 5 998 011 |  |  |  |  | 5 998 011 |  |  |
-| 67.04 – Délégation à l'Information | 11 224 491 |  |  |  |  | 11 224 491 | 11 224 491 |  |
-| + et la Communication de la | 9 149 451 |  |  |  |  | 9 149 451 |  |  |
+| 66.04 – Pilotage, soutien et communication - Présidence de la République |  |  |  |  |  | 0 | 0 |  |
+| + | -769 520 |  |  |  |  | -769 520 |  |  |
+| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 398 223 |  |  |  |  | 1 398 223 | 1 398 223 |  |
+| + | 1 877 722 |  |  |  |  | 1 877 722 |  |  |
+| 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 26 324 072 |  |  |  |  | 26 324 072 | 26 324 072 |  |
+| + | 18 903 671 |  |  |  |  | 18 903 671 |  |  |
+| 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 88 905 288 |  |  |  |  | 88 905 288 | 88 905 288 |  |
+| + | 85 086 462 |  |  |  |  | 85 086 462 |  |  |
+| 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 33 226 164 |  |  |  |  | 33 226 164 | 33 226 164 |  |
+| + | 32 439 303 |  |  |  |  | 32 439 303 |  |  |
+| 67.02 – Contrôle général des armées | 22 308 730 |  |  |  |  | 22 308 730 | 22 308 730 |  |
+| + | 23 304 682 |  |  |  |  | 23 304 682 |  |  |
+| 67.03 – Direction Générale du Numérique | 7 910 463 |  |  |  |  | 7 910 463 | 7 910 463 |  |
+| + | 5 998 011 |  |  |  |  | 5 998 011 |  |  |
+| 67.04 – Délégation à l'Information et la Communication de la | 11 224 491 |  |  |  |  | 11 224 491 | 11 224 491 |  |
+| + | 9 149 451 |  |  |  |  | 9 149 451 |  |  |
 | Défense |  |  |  |  |  |  |  |  |
-| 67.05 – Gendarmerie de la Sureté | 5 445 127 |  |  |  |  | 5 445 127 | 5 445 127 |  |
-| + de l'Armement Nucléaire | 5 506 666 |  |  |  |  | 5 506 666 |  |  |
-| 67.06 – Contrôle Budgétaire et | 4 995 117 |  |  |  |  | 4 995 117 | 4 995 117 |  |
-| + Comptable Ministériel défense - | 5 382 864 |  |  |  |  | 5 382 864 |  |  |
+| 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 445 127 |  |  |  |  | 5 445 127 | 5 445 127 |  |
+| + | 5 506 666 |  |  |  |  | 5 506 666 |  |  |
+| 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - | 4 995 117 |  |  |  |  | 4 995 117 | 4 995 117 |  |
+| + | 5 382 864 |  |  |  |  | 5 382 864 |  |  |
 | Agence Comptable des |  |  |  |  |  |  |  |  |
 | Services Industriels de l'Armement |  |  |  |  |  |  |  |  |
-| 67.07 – Direction de la Protection | 3 795 196 |  |  |  |  | 3 795 196 | 3 795 196 |  |
-| + des Installations, moyens et activités de la Défense | 3 305 484 |  |  |  |  | 3 305 484 |  |  |
+| 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 3 795 196 |  |  |  |  | 3 795 196 | 3 795 196 |  |
+| + | 3 305 484 |  |  |  |  | 3 305 484 |  |  |
 | Total des CP prévus en LFI 22 416 354 127 766 300 367 576 519 282 17 537 958 0 |  |  |  |  |  | 23 776 711 734 | 24 062 347 630 |  |
 | Ouvertures / annulations +270 985 263 +30 330 313 (hors titre 2) par FdC et AdP |  |  |  |  |  | \+301 315 575 |  |  |
 | Ouvertures / annulations +67 936 +59 486 685 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+59 554 621 |  |  |
@@ -9944,8 +9936,8 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | 492 458 753 |  |  |  |  |  |  | 492 458 753 |
 | › 50.02 – Renseignement de sécurité et de défense | 131 989 031 |  |  |  |  |  | 131 989 031 | 131 989 031 |
 | + | 127 528 573 |  |  |  |  |  |  | 127 528 573 |
-| 51 – Prospective de défense - | 25 246 328 |  |  |  |  |  | 25 246 328 | 25 246 328 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 990 029 |  |  |  |  |  |  | 25 990 029 |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 246 328 |  |  |  |  |  | 25 246 328 | 25 246 328 |
+| + | 25 990 029 |  |  |  |  |  |  | 25 990 029 |
 | › 51.01 – DGRIS / Administration centrale | 25 246 328 |  |  |  |  |  | 25 246 328 | 25 246 328 |
 | + | 25 990 029 |  |  |  |  |  |  | 25 990 029 |
 | 52 – Relations internationales | 70 924 379 |  |  |  |  |  | 70 924 379 | 70 924 379 |
@@ -10016,13 +10008,13 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | 58.06 – Fonction santé | 914 785 831 |  |  |  |  | 914 785 831 |  | 1 186 058 785 |
 | + | 1 189 923 368 |  |  |  |  |  |  | 1 189 923 368 |
 | 59 – Surcoûts liés aux opérations | 350 000 000 |  |  |  |  |  | 350 000 000 | 350 000 000 |
-| + - Personnel travaillant pour le programme "Préparation et emploi des forces" | 323 731 935 |  |  |  |  |  |  | 323 731 935 |
+| - Personnel travaillant pour le programme "Préparation et emploi des forces" | 323 731 935 |  |  |  |  |  |  | 323 731 935 |
 | › 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 |  |  |  |  |  | 250 000 000 | 250 000 000 |
 | + | 255 880 990 |  |  |  |  |  |  | 255 880 990 |
 | › 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 |  |  |  |  |  | 100 000 000 | 100 000 000 |
 | + | 67 850 944 |  |  |  |  |  |  | 67 850 944 |
-| 60 – Politique immobilière - | 487 816 346 |  |  |  |  |  | 487 816 346 | 487 816 346 |
-| + Personnel travaillant pour l'action "Politique immobilière" | 469 628 820 |  |  |  |  |  |  | 469 628 820 |
+| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 487 816 346 |  |  |  |  |  | 487 816 346 | 487 816 346 |
+| + | 469 628 820 |  |  |  |  |  |  | 469 628 820 |
 | 61 – Action sociale, chômage et pensions | 298 821 452 |  |  |  |  |  | 298 821 452 | 298 821 452 |
 | + | 282 712 340 |  |  |  |  |  |  | 282 712 340 |
 | › 61.01 – Actions sociales et autres politiques des ressources | 156 042 618 |  |  |  |  |  | 156 042 618 | 156 042 618 |
@@ -10039,10 +10031,10 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | 52 544 445 |  |  |  |  |  | 52 544 445 | 52 544 445 |
 | + | 39 920 616 |  |  |  |  |  |  | 39 920 616 |
-| › 63.01 – Restructurations | 27 140 099 |  |  |  |  |  | 27 140 099 | 27 140 099 |
-| + Personnels civils | 13 908 475 |  |  |  |  |  |  | 13 908 475 |
-| › 63.02 – Restructurations | 25 404 346 |  |  |  |  |  | 25 404 346 | 25 404 346 |
-| + Personnels militaires | 26 012 141 |  |  |  |  |  |  | 26 012 141 |
+| › 63.01 – Restructurations Personnels civils | 27 140 099 |  |  |  |  |  | 27 140 099 | 27 140 099 |
+| + | 13 908 475 |  |  |  |  |  |  | 13 908 475 |
+| › 63.02 – Restructurations Personnels militaires | 25 404 346 |  |  |  |  |  | 25 404 346 | 25 404 346 |
+| + | 26 012 141 |  |  |  |  |  |  | 26 012 141 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | 391 743 719 |  |  |  |  |  | 391 743 719 | 391 743 719 |
 | + | 389 909 124 |  |  |  |  |  |  | 389 909 124 |
 | Pilotage, soutien " |  |  |  |  |  |  |  |  |
@@ -10070,31 +10062,31 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | 92 522 507 |  |  |  |  |  |  | 92 522 507 |
 | sortants remboursés hors |  |  |  |  |  |  |  |  |
 | PMEA Mindef |  |  |  |  |  |  |  |  |
-| 66.04 – Pilotage, soutien et |  |  |  |  |  | 0 |  | 0 |
-| + communication - Présidence de la République | -904 669 |  |  |  |  |  |  | -904 669 |
-| 66.05 – Pilotage, soutien et | 1 395 045 |  |  |  |  | 1 395 045 |  | 1 395 045 |
-| + communication - Elèves des classes préparatoires des lycées de la défense | 1 569 023 |  |  |  |  |  |  | 1 569 023 |
-| 66.06 – Pilotage, soutien et | 25 083 382 |  |  |  |  | 25 083 382 |  | 25 083 382 |
-| + communication - Secrétariat général de la défense et de la sécurité nationale | 13 180 948 |  |  |  |  |  |  | 13 180 948 |
-| 67 – Pilotage, soutien et | 85 554 678 |  |  |  |  | 85 554 678 |  | 85 554 678 |
-| + communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 83 757 145 |  |  |  |  |  |  | 83 757 145 |
-| 67.01 – Cabinet du Ministre des | 31 310 161 |  |  |  |  | 31 310 161 |  | 31 310 161 |
-| + armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 31 882 272 |  |  |  |  |  |  | 31 882 272 |
-| 67.02 – Contrôle général des | 21 826 723 |  |  |  |  | 21 826 723 |  | 21 826 723 |
-| + armées | 22 975 126 |  |  |  |  |  |  | 22 975 126 |
-| 67.03 – Direction Générale du | 8 002 589 |  |  |  |  | 8 002 589 |  | 8 002 589 |
-| + Numérique | 5 693 336 |  |  |  |  |  |  | 5 693 336 |
-| 67.04 – Délégation à l'Information | 10 970 196 |  |  |  |  | 10 970 196 |  | 10 970 196 |
-| + et la Communication de la | 9 173 594 |  |  |  |  |  |  | 9 173 594 |
+| 66.04 – Pilotage, soutien et communication - Présidence de la République |  |  |  |  |  | 0 |  | 0 |
+| + | -904 669 |  |  |  |  |  |  | -904 669 |
+| 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | 1 395 045 |  |  |  |  | 1 395 045 |  | 1 395 045 |
+| + | 1 569 023 |  |  |  |  |  |  | 1 569 023 |
+| 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | 25 083 382 |  |  |  |  | 25 083 382 |  | 25 083 382 |
+| + | 13 180 948 |  |  |  |  |  |  | 13 180 948 |
+| 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | 85 554 678 |  |  |  |  | 85 554 678 |  | 85 554 678 |
+| + | 83 757 145 |  |  |  |  |  |  | 83 757 145 |
+| 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | 31 310 161 |  |  |  |  | 31 310 161 |  | 31 310 161 |
+| + | 31 882 272 |  |  |  |  |  |  | 31 882 272 |
+| 67.02 – Contrôle général des armées | 21 826 723 |  |  |  |  | 21 826 723 |  | 21 826 723 |
+| + | 22 975 126 |  |  |  |  |  |  | 22 975 126 |
+| 67.03 – Direction Générale du Numérique | 8 002 589 |  |  |  |  | 8 002 589 |  | 8 002 589 |
+| + | 5 693 336 |  |  |  |  |  |  | 5 693 336 |
+| 67.04 – Délégation à l'Information et la Communication de la | 10 970 196 |  |  |  |  | 10 970 196 |  | 10 970 196 |
+| + | 9 173 594 |  |  |  |  |  |  | 9 173 594 |
 | Défense |  |  |  |  |  |  |  |  |
-| 67.05 – Gendarmerie de la Sureté | 5 170 791 |  |  |  |  | 5 170 791 |  | 5 170 791 |
-| + de l'Armement Nucléaire | 5 299 090 |  |  |  |  |  |  | 5 299 090 |
-| 67.06 – Contrôle Budgétaire et | 5 440 945 |  |  |  |  | 5 440 945 |  | 5 440 945 |
-| + Comptable Ministériel défense - | 5 560 063 |  |  |  |  |  |  | 5 560 063 |
+| 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 170 791 |  |  |  |  | 5 170 791 |  | 5 170 791 |
+| + | 5 299 090 |  |  |  |  |  |  | 5 299 090 |
+| 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - | 5 440 945 |  |  |  |  | 5 440 945 |  | 5 440 945 |
+| + | 5 560 063 |  |  |  |  |  |  | 5 560 063 |
 | Agence Comptable des |  |  |  |  |  |  |  |  |
 | Services Industriels de l'Armement |  |  |  |  |  |  |  |  |
-| 67.07 – Direction de la Protection | 2 833 273 |  |  |  |  | 2 833 273 |  | 2 833 273 |
-| + des Installations, moyens et activités de la Défense | 3 173 664 |  |  |  |  |  |  | 3 173 664 |
+| 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 833 273 |  |  |  |  | 2 833 273 |  | 2 833 273 |
+| + | 3 173 664 |  |  |  |  |  |  | 3 173 664 |
 | Total des AE prévues en LFI 21 222 499 951 768 741 840 3 425 304 546 14 478 616 28 175 428 |  |  |  |  |  | 25 459 200 381 |  | 25 751 853 002 |
 | Total des AE consommées 21 542 252 039 3 634 521 775 511 625 383 21 659 569 18 612 305 |  |  |  |  |  |  |  | 25 728 671 071 |
 <!-- /tableau -->
@@ -10135,8 +10127,8 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" |  |  |  |  |  |  |  |  |
 | 50.01 – Renseignement extérieur 498 635 038 492 458 753 |  |  |  |  |  | 498 635 038 |  | 498 635 038 492 458 753 |
 | 50.02 – Renseignement de 131 989 031 sécurité et de défense 127 528 573 |  |  |  |  |  | 131 989 031 |  | 131 989 031 127 528 573 |
-| 51 – Prospective de défense - | 25 246 328 |  |  |  |  | 25 246 328 |  | 25 246 328 |
-| + Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 990 029 |  |  |  |  |  |  | 25 990 029 |
+| 51 – Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense" | 25 246 328 |  |  |  |  | 25 246 328 |  | 25 246 328 |
+| + | 25 990 029 |  |  |  |  |  |  | 25 990 029 |
 | 51.01 – DGRIS / Administration 25 246 328 centrale 25 990 029 |  |  |  |  |  | 25 246 328 |  | 25 246 328 25 990 029 |
 | 52 – Relations internationales | 70 924 379 |  |  |  |  | 70 924 379 |  | 70 924 379 |
 | + | 90 612 277 |  |  |  |  |  |  | 90 612 277 |
@@ -10191,14 +10183,14 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | + | 1 454 071 490 |  |  |  |  |  |  | 1 454 071 490 |
 | 58.06 – Fonction santé | 914 785 831 |  |  |  |  | 914 785 831 |  | 1 186 058 785 |
 | + | 1 189 923 368 |  |  |  |  |  |  | 1 189 923 368 |
-| 59 – Surcoûts liés aux opérations - | 350 000 000 |  |  |  |  | 350 000 000 |  | 350 000 000 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | 323 731 935 |  |  |  |  |  |  | 323 731 935 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | 350 000 000 |  |  |  |  | 350 000 000 |  | 350 000 000 |
+| + | 323 731 935 |  |  |  |  |  |  | 323 731 935 |
 | 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 |  |  |  |  | 250 000 000 |  | 250 000 000 |
 | + | 255 880 990 |  |  |  |  |  |  | 255 880 990 |
 | 59.02 – Surcoûts liés aux opérations intérieures | 100 000 000 |  |  |  |  | 100 000 000 |  | 100 000 000 |
 | + | 67 850 944 |  |  |  |  |  |  | 67 850 944 |
-| 60 – Politique immobilière - | 487 816 346 |  |  |  |  | 487 816 346 |  | 487 816 346 |
-| + Personnel travaillant pour l'action "Politique immobilière" | 469 628 820 |  |  |  |  |  |  | 469 628 820 |
+| 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | 487 816 346 |  |  |  |  | 487 816 346 |  | 487 816 346 |
+| + | 469 628 820 |  |  |  |  |  |  | 469 628 820 |
 | 61 – Action sociale, chômage et pensions | 298 821 452 |  |  |  |  | 298 821 452 |  | 298 821 452 |
 | + | 282 712 340 |  |  |  |  |  |  | 282 712 340 |
 | 61.01 – Actions sociales et autres politiques des ressources | 156 042 618 |  |  |  |  | 156 042 618 |  | 156 042 618 |
@@ -10215,10 +10207,10 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | 52 544 445 |  |  |  |  |  | 52 544 445 | 52 544 445 |
 | + | 39 920 616 |  |  |  |  |  |  | 39 920 616 |
-| › 63.01 – Restructurations | 27 140 099 |  |  |  |  |  | 27 140 099 | 27 140 099 |
-| + Personnels civils | 13 908 475 |  |  |  |  |  |  | 13 908 475 |
-| › 63.02 – Restructurations | 25 404 346 |  |  |  |  |  | 25 404 346 | 25 404 346 |
-| + Personnels militaires | 26 012 141 |  |  |  |  |  |  | 26 012 141 |
+| › 63.01 – Restructurations Personnels civils | 27 140 099 |  |  |  |  |  | 27 140 099 | 27 140 099 |
+| + | 13 908 475 |  |  |  |  |  |  | 13 908 475 |
+| › 63.02 – Restructurations Personnels militaires | 25 404 346 |  |  |  |  |  | 25 404 346 | 25 404 346 |
+| + | 26 012 141 |  |  |  |  |  |  | 26 012 141 |
 | 64 – Pilotage, soutien - Personnel travaillant pour l'action " | 391 743 719 |  |  |  |  |  | 391 743 719 | 391 743 719 |
 | + | 389 909 124 |  |  |  |  |  |  | 389 909 124 |
 | Pilotage, soutien " |  |  |  |  |  |  |  |  |
@@ -10263,19 +10255,19 @@ En 2023, les économies nettes (avec prise en compte des pertes achat) s’étab
 | › délégué auprès du Ministre des armées - sous-direction des cabinets |  |  |  |  |  |  |  |  |
 | › 67.02 – Contrôle général des armées | 21 826 723 |  |  |  |  |  | 21 826 723 | 21 826 723 |
 | + | 22 975 126 |  |  |  |  |  |  | 22 975 126 |
-| › 67.03 – Direction Générale du | 8 002 589 |  |  |  |  | 8 002 589 |  | 8 002 589 |
-| + Numérique | 5 693 336 |  |  |  |  |  |  | 5 693 336 |
-| › 67.04 – Délégation à l'Information | 10 970 196 |  |  |  |  | 10 970 196 |  | 10 970 196 |
-| + et la Communication de la | 9 173 594 |  |  |  |  |  |  | 9 173 594 |
+| › 67.03 – Direction Générale du Numérique | 8 002 589 |  |  |  |  | 8 002 589 |  | 8 002 589 |
+| + | 5 693 336 |  |  |  |  |  |  | 5 693 336 |
+| › 67.04 – Délégation à l'Information et la Communication de la | 10 970 196 |  |  |  |  | 10 970 196 |  | 10 970 196 |
+| + | 9 173 594 |  |  |  |  |  |  | 9 173 594 |
 | › Défense |  |  |  |  |  |  |  |  |
-| › 67.05 – Gendarmerie de la Sureté | 5 170 791 |  |  |  |  | 5 170 791 |  | 5 170 791 |
-| + de l'Armement Nucléaire | 5 299 090 |  |  |  |  |  |  | 5 299 090 |
-| › 67.06 – Contrôle Budgétaire et | 5 440 945 |  |  |  |  | 5 440 945 |  | 5 440 945 |
-| + Comptable Ministériel défense - | 5 560 063 |  |  |  |  |  |  | 5 560 063 |
+| › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 170 791 |  |  |  |  | 5 170 791 |  | 5 170 791 |
+| + | 5 299 090 |  |  |  |  |  |  | 5 299 090 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - | 5 440 945 |  |  |  |  | 5 440 945 |  | 5 440 945 |
+| + | 5 560 063 |  |  |  |  |  |  | 5 560 063 |
 | › Agence Comptable des |  |  |  |  |  |  |  |  |
 | › Services Industriels de l'Armement |  |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection | 2 833 273 |  |  |  |  | 2 833 273 |  | 2 833 273 |
-| + des Installations, moyens et activités de la Défense | 3 173 664 |  |  |  |  |  |  | 3 173 664 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | 2 833 273 |  |  |  |  | 2 833 273 |  | 2 833 273 |
+| + | 3 173 664 |  |  |  |  |  |  | 3 173 664 |
 | Total des CP prévus en LFI 21 222 499 951 728 276 850 490 035 602 14 377 939 24 344 582 |  |  |  |  |  | 22 479 534 924 |  | 22 772 187 545 |
 | Total des CP consommés 21 542 252 039 881 525 164 326 312 711 14 017 083 27 103 182 |  |  |  |  |  |  |  | 22 791 210 178 |
 <!-- /tableau -->
@@ -10574,40 +10566,40 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | › 54.03 – Organismes interarmées à vocation prospective et maîtrise des |  |  | 0 |  |  | 0 |
 | + | 581 581 |  | 581 581 | 581 581 |  | 581 581 |
 | › armements |  |  |  |  |  |  |
-| › 54.04 – EMA/Organismes interarmées /SC | 140 206 785 |  | 140 206 785 | 140 206 785 |  | 140 206 785 |
-| + Performance | 117 622 684 |  | 117 622 684 | 117 622 684 |  | 117 622 684 |
+| › 54.04 – EMA/Organismes interarmées /SC Performance | 140 206 785 |  | 140 206 785 | 140 206 785 |  | 140 206 785 |
+| + | 117 622 684 |  | 117 622 684 | 117 622 684 |  | 117 622 684 |
 | › 54.05 – EMA / Relations internationales militaires / PPE | 154 015 026 |  | 154 015 026 | 154 015 026 |  | 154 015 026 |
 | + | 150 745 528 |  | 150 745 528 | 150 745 528 |  | 150 745 528 |
 | › 54.06 – Renseignement d'intérêt militaire | 187 539 973 |  | 187 539 973 | 187 539 973 |  | 187 539 973 |
 | + | 160 263 638 |  | 160 263 638 | 160 263 638 |  | 160 263 638 |
 | › 54.07 – Systèmes d'information et de communication | 545 297 077 |  | 545 297 077 | 545 297 077 |  | 545 297 077 |
 | + | 499 458 329 |  | 499 458 329 | 499 458 329 |  | 499 458 329 |
-| 55 – Préparation des forces terrestres - | 7 805 231 022 |  | 7 806 151 022 | 7 805 231 022 |  | 7 806 151 022 |
-| + Personnel travaillant pour le programme | 7 756 971 277 |  | 7 756 971 277 | 7 756 971 277 |  | 7 756 971 277 |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme | 7 805 231 022 |  | 7 806 151 022 | 7 805 231 022 |  | 7 806 151 022 |
+| + | 7 756 971 277 |  | 7 756 971 277 | 7 756 971 277 |  | 7 756 971 277 |
 | "Préparation et emploi des forces" |  |  |  |  |  |  |
 | › 55.01 – Ressources humaines des forces terrestres | 7 805 231 022 |  | 7 806 151 022 | 7 805 231 022 |  | 7 806 151 022 |
 | + | 7 756 971 277 |  | 7 756 971 277 | 7 756 971 277 |  | 7 756 971 277 |
-| 56 – Préparation des forces navales - | 2 733 984 398 |  | 2 733 984 398 | 2 733 984 398 |  | 2 733 984 398 |
-| + Personnel travaillant pour le programme | 2 735 585 412 |  | 2 735 585 412 | 2 735 585 412 |  | 2 735 585 412 |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme | 2 733 984 398 |  | 2 733 984 398 | 2 733 984 398 |  | 2 733 984 398 |
+| + | 2 735 585 412 |  | 2 735 585 412 | 2 735 585 412 |  | 2 735 585 412 |
 | "Préparation et emploi des forces" |  |  |  |  |  |  |
 | › 56.01 – Ressources humaines des forces navales | 2 733 984 398 |  | 2 733 984 398 | 2 733 984 398 |  | 2 733 984 398 |
 | + | 2 744 362 129 |  | 2 744 362 129 | 2 744 362 129 |  | 2 744 362 129 |
 | › 56.02 – Rémunérations des ouvriers de l'Etat de la DCNS |  |  | 0 |  |  | 0 |
 | + | -8 776 717 |  | -8 776 717 | -8 776 717 |  | -8 776 717 |
-| 57 – Préparation des forces aériennes- | 2 720 662 680 |  | 2 720 662 680 | 2 720 662 680 |  | 2 720 662 680 |
-| + Personnel travaillant pour le programme | 2 653 069 156 |  | 2 653 069 156 | 2 653 069 156 |  | 2 653 069 156 |
+| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme | 2 720 662 680 |  | 2 720 662 680 | 2 720 662 680 |  | 2 720 662 680 |
+| + | 2 653 069 156 |  | 2 653 069 156 | 2 653 069 156 |  | 2 653 069 156 |
 | "Préparation et emploi des forces" |  |  |  |  |  |  |
 | › 57.01 – Ressources humaines des forces aériennes | 2 720 662 680 |  | 2 720 662 680 | 2 720 662 680 |  | 2 720 662 680 |
 | + | 2 655 230 198 |  | 2 655 230 198 | 2 655 230 198 |  | 2 655 230 198 |
 | › 57.02 – Service industriel aéronautique(SIAé) |  |  | 0 |  |  | 0 |
 | + | -2 161 042 |  | -2 161 042 | -2 161 042 |  | -2 161 042 |
-| 58 – Logistique et soutien interarmées - | 2 795 364 490 |  | 3 058 580 386 | 2 795 364 490 |  | 3 058 580 386 |
-| + Personnel travaillant pour le programme | 3 002 030 502 |  | 3 002 030 502 | 3 002 030 502 |  | 3 002 030 502 |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme | 2 795 364 490 |  | 3 058 580 386 | 2 795 364 490 |  | 3 058 580 386 |
+| + | 3 002 030 502 |  | 3 002 030 502 | 3 002 030 502 |  | 3 002 030 502 |
 | "Préparation et emploi des forces" |  |  |  |  |  |  |
 | 58.01 – Fonction pétrolière | 141 976 652 |  | 141 976 652 | 141 976 652 |  | 141 976 652 |
 | + | 139 370 691 |  | 139 370 691 | 139 370 691 |  | 139 370 691 |
-| 58.02 – Logistique et soutien interarmées / | 97 706 703 |  | 97 706 703 | 97 706 703 |  | 97 706 703 |
-| + CICoS | 65 024 233 |  | 65 024 233 | 65 024 233 |  | 65 024 233 |
+| 58.02 – Logistique et soutien interarmées / CICoS | 97 706 703 |  | 97 706 703 | 97 706 703 |  | 97 706 703 |
+| + | 65 024 233 |  | 65 024 233 | 65 024 233 |  | 65 024 233 |
 | 58.03 – Soutiens complémentaires |  |  | 0 |  |  | 0 |
 | + | 1 399 276 |  | 1 399 276 | 1 399 276 |  | 1 399 276 |
 | 58.04 – Service interarmées des munitions | 96 718 079 |  | 96 718 079 | 96 718 079 |  | 96 718 079 |
@@ -10616,8 +10608,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | 1 464 513 316 |  | 1 464 513 316 | 1 464 513 316 |  | 1 464 513 316 |
 | 58.06 – Fonction santé | 950 755 933 |  | 1 213 971 829 | 950 755 933 |  | 1 213 971 829 |
 | + | 1 240 609 861 |  | 1 240 609 861 | 1 240 609 861 |  | 1 240 609 861 |
-| 59 – Surcoûts liés aux opérations - | 350 000 000 |  | 350 000 000 | 350 000 000 |  | 350 000 000 |
-| + Personnel travaillant pour le programme | 271 007 460 |  | 271 007 460 | 271 007 460 |  | 271 007 460 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme | 350 000 000 |  | 350 000 000 | 350 000 000 |  | 350 000 000 |
+| + | 271 007 460 |  | 271 007 460 | 271 007 460 |  | 271 007 460 |
 | "Préparation et emploi des forces" |  |  |  |  |  |  |
 | 59.01 – Surcoûts liés aux opérations extérieures | 250 000 000 |  | 250 000 000 | 250 000 000 |  | 250 000 000 |
 | + | 201 095 127 |  | 201 095 127 | 201 095 127 |  | 201 095 127 |
@@ -10652,8 +10644,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | 63 724 281 |  | 63 724 281 | 63 724 281 |  | 63 724 281 |
 | 64.08 – Personnel de l'agence de reconversion de la Défense | 49 070 493 |  | 49 070 493 | 49 070 493 |  | 49 070 493 |
 | + | 46 847 719 |  | 46 847 719 | 46 847 719 |  | 46 847 719 |
-| 65 – Journée défense et citoyenneté - | 118 791 578 |  | 118 791 578 | 118 791 578 |  | 118 791 578 |
-| + Personnel travaillant pour le programme | 116 400 807 |  | 116 400 807 | 116 400 807 |  | 116 400 807 |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme | 118 791 578 |  | 118 791 578 | 118 791 578 |  | 118 791 578 |
+| + | 116 400 807 |  | 116 400 807 | 116 400 807 |  | 116 400 807 |
 | "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | 43 495 523 |  | 43 495 523 | 43 495 523 |  | 43 495 523 |
 | + | 103 058 237 |  | 103 058 237 | 103 058 237 |  | 103 058 237 |
@@ -10678,21 +10670,21 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et | 88 905 288 |  | 88 905 288 | 88 905 288 |  | 88 905 288 |
 | + | 85 086 462 |  | 85 086 462 | 85 086 462 |  | 85 086 462 |
 | des organismes rattachés / RH |  |  |  |  |  |  |
-| › 67.01 – Cabinet du Ministre des armées - | 33 226 164 |  | 33 226 164 | 33 226 164 |  | 33 226 164 |
-| + Cabinet du ministre délégué auprès du | 32 439 303 |  | 32 439 303 | 32 439 303 |  | 32 439 303 |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du | 33 226 164 |  | 33 226 164 | 33 226 164 |  | 33 226 164 |
+| + | 32 439 303 |  | 32 439 303 | 32 439 303 |  | 32 439 303 |
 | › Ministre des armées - sous-direction des cabinets |  |  |  |  |  |  |
 | › 67.02 – Contrôle général des armées | 22 308 730 |  | 22 308 730 | 22 308 730 |  | 22 308 730 |
 | + | 23 304 682 |  | 23 304 682 | 23 304 682 |  | 23 304 682 |
 | › 67.03 – Direction Générale du Numérique | 7 910 463 |  | 7 910 463 | 7 910 463 |  | 7 910 463 |
 | + | 5 998 011 |  | 5 998 011 | 5 998 011 |  | 5 998 011 |
-| › 67.04 – Délégation à l'Information et la | 11 224 491 |  | 11 224 491 | 11 224 491 |  | 11 224 491 |
-| + Communication de la Défense | 9 149 451 |  | 9 149 451 | 9 149 451 |  | 9 149 451 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | 11 224 491 |  | 11 224 491 | 11 224 491 |  | 11 224 491 |
+| + | 9 149 451 |  | 9 149 451 | 9 149 451 |  | 9 149 451 |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | 5 445 127 |  | 5 445 127 | 5 445 127 |  | 5 445 127 |
 | + | 5 506 666 |  | 5 506 666 | 5 506 666 |  | 5 506 666 |
-| › 67.06 – Contrôle Budgétaire et Comptable | 4 995 117 |  | 4 995 117 | 4 995 117 |  | 4 995 117 |
-| + Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 5 382 864 |  | 5 382 864 | 5 382 864 |  | 5 382 864 |
-| › 67.07 – Direction de la Protection des | 3 795 196 |  | 3 795 196 | 3 795 196 |  | 3 795 196 |
-| + Installations, moyens et activités de la | 3 305 484 |  | 3 305 484 | 3 305 484 |  | 3 305 484 |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | 4 995 117 |  | 4 995 117 | 4 995 117 |  | 4 995 117 |
+| + | 5 382 864 |  | 5 382 864 | 5 382 864 |  | 5 382 864 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la | 3 795 196 |  | 3 795 196 | 3 795 196 |  | 3 795 196 |
+| + | 3 305 484 |  | 3 305 484 | 3 305 484 |  | 3 305 484 |
 | › Défense |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * | 22 416 354 127 1 524 883 000 |  | 23 941 237 127 | 22 416 354 127 1 360 357 607 |  | 23 776 711 734 |
 | Ouvertures / annulations y.c. FdC et AdP | \+271 053 199 -3 735 696 |  | \+267 317 503 | \+271 053 199 +89 816 998 |  | \+360 870 196 |
@@ -13826,9 +13818,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| ECPAD - Etablissement de communication et de production audiovisuelle de la | 0 | 244 | 3 | 0 | 3 | 0 |
+| ECPAD - Etablissement de communication et de production audiovisuelle de la défense | 0 | 244 | 3 | 0 | 3 | 0 |
 | + | 0 | 257 | 3 | 0 | 3 | 0 |
-| + défense | 0 | 243 | 5 | 0 | 5 | 0 |
+| + | 0 | 243 | 5 | 0 | 5 | 0 |
 | Musée de l'air et de l'espace | 0 | 98 | 0 | 0 | 0 | 0 |
 | + | 0 | 100 | 7 | 5 | 0 | 0 |
 | + | 0 | 99 | 4 | 0 | 4 | 0 |
@@ -16582,22 +16574,20 @@ AUTORISATIONS D’ENGAGEMENTS SUR TRANCHE FONCTIONNELLE (EN M€)
 | Niveau | Description | PLF/PL R | Engagements › Eng restant à payer à fin 2022 | Engagements › Eng 2023 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › > 2025 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Activités | PLF | 23,11 | 15,20 | 15,88 | 15,50 | 6,03 | 0,90 | 38,31 |
-| OS | opérationnelles |  |  |  |  |  |  |  |  |
-| + | (AOP) | PLR | 13,15 | 18,42 | 18,91 | 12,54 | 0,02 | 0,09 | 31,57 |
+| OS | opérationnelles (AOP) | PLR | 13,15 | 18,42 | 18,91 | 12,54 | 0,02 | 0,09 | 31,57 |
 |  | Autres opérations | PLF | 3 126,51 | 1 691,40 | 1 503,34 | 1 456,27 | 740,27 | 1 118,03 | 4 817,91 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | d’armement (AOA) | PLR | 2 923,64 | 1 611,67 | 1 506,44 | 1 468,24 | 724,03 | 836,60 | 4 535,31 |
 | › | Dépenses hors | PLF | 4,49 | 10,11 | 10,11 | 4,49 | 0,00 | 0,00 | 14,60 |
 | › OS | dotation budgétaire |  |  |  |  |  |  |  |  |
-| + | (DHDB) | PLR | 143,78 | 17,96 | 100,10 | 35,04 | 10,52 | 16,07 | 161,74 |
+| › | (DHDB) | PLR | 143,78 | 17,96 | 100,10 | 35,04 | 10,52 | 16,07 | 161,74 |
 | › OS | Dissuasion (DIS) | PLF | 9 773,04 | 4 489,69 | 4 647,20 | 3 599,65 | 2 385,84 | 3 630,04 | 14 262,72 |
 | › |  | PLR | 9 684,97 | 4 864,28 | 4 601,96 | 3 723,16 | 2 692,63 | 3 531,50 | 14 549,24 |
 | › | Environnement des programmes | PLF | 231,05 | 187,91 | 161,88 | 109,16 | 75,52 | 72,40 | 418,96 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | d’armement (EPA) | PLR | 236,69 | 159,83 | 172,02 | 118,55 | 48,60 | 57,34 | 396,51 |
 | › | Fonctionnement et | PLF | 124,58 | 79,36 | 113,82 | 64,15 | 21,17 | 4,81 | 203,94 |
-| › OS | activités spécifiques |  |  |  |  |  |  |  |  |
-| + | (FAS) | PLR | 205,68 | 217,65 | 315,32 | 84,36 | 18,55 | 5,10 | 423,33 |
+| › OS | activités spécifiques (FAS) | PLR | 205,68 | 217,65 | 315,32 | 84,36 | 18,55 | 5,10 | 423,33 |
 | › | Programmes à effet | PLF | 39 012,21 | 14 192,33 | 9 785,64 | 9 669,42 | 8 453,01 | 25 296,46 | 53 204,54 |
 | OS |  |  |  |  |  |  |  |  |  |
 | › | majeur (PEM) | PLR | 38 911,86 | 13 157,39 | 9 023,23 | 10 960,77 | 6 729,82 | 25 355,43 | 52 069,25 |
@@ -25586,17 +25576,17 @@ ACTION 10 – Protection et sauvegarde
 | Action / Sous-action | Titre 2 | Autres titres | Total | Titre 2 | Autres titres | Total |
 | Prévision LFI y.c. FdC et AdP |  |  |  |  |  |  |
 | › Réalisation |  |  |  |  |  |  |
-| › 10.82 – Assurer la protection des forces |  | 930 400 000 | 930 400 000 |  | 174 230 805 | 174 230 805 |
-| + et des sites - Famille de systèmes sol-air futurs (FSAF) |  | 72 614 838 | 72 614 838 |  | 195 075 135 | 195 075 135 |
-| › 10.86 – Assurer la protection des forces |  | 354 345 000 | 354 345 000 |  | 166 876 395 | 166 876 395 |
-| + et des sites - Autres opérations et assurer la protection de l'homme |  | 1 087 838 836 | 1 087 838 836 |  | 198 844 252 | 198 844 252 |
-| › 10.87 – Assurer la protection de |  | 500 000 | 500 000 |  | 2 594 160 | 2 594 160 |
-| + l'homme - e-SAN |  | 5 574 856 | 5 574 856 |  | 4 143 107 | 4 143 107 |
-| › 10.88 – Assurer la sûreté des |  | 5 000 000 | 5 000 000 |  | 1 758 997 | 1 758 997 |
-| + approches, la sécurité de l'Etat, de la nation et des citoyens - |  | 112 651 | 112 651 |  | 281 796 | 281 796 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) |  | 930 400 000 | 930 400 000 |  | 174 230 805 | 174 230 805 |
+| + |  | 72 614 838 | 72 614 838 |  | 195 075 135 | 195 075 135 |
+| › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme |  | 354 345 000 | 354 345 000 |  | 166 876 395 | 166 876 395 |
+| + |  | 1 087 838 836 | 1 087 838 836 |  | 198 844 252 | 198 844 252 |
+| › 10.87 – Assurer la protection de l'homme - e-SAN |  | 500 000 | 500 000 |  | 2 594 160 | 2 594 160 |
+| + |  | 5 574 856 | 5 574 856 |  | 4 143 107 | 4 143 107 |
+| › 10.88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - |  | 5 000 000 | 5 000 000 |  | 1 758 997 | 1 758 997 |
+| + |  | 112 651 | 112 651 |  | 281 796 | 281 796 |
 | › BALLASTIERES |  |  |  |  |  |  |
-| › 10.89 – Assurer la protection des forces |  |  | 0 |  | 25 062 909 | 25 062 909 |
-| + et des sites - LAD |  | 11 451 771 | 11 451 771 |  | 31 095 851 | 31 095 851 |
+| › 10.89 – Assurer la protection des forces et des sites - LAD |  |  | 0 |  | 25 062 909 | 25 062 909 |
+| + |  | 11 451 771 | 11 451 771 |  | 31 095 851 | 31 095 851 |
 <!-- /tableau -->
 
 <!-- p. 575 -->

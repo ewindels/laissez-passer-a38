@@ -223,17 +223,17 @@ CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 | Initiative 2 : Réduire l’empreinte énergétique des bâtiments publics | 80 | 166 |
 | + | 168 | 35 |
 | Rénovation des cités administratives et autres sites domaniaux multi-occupants | 80 | 166 |
-| + (Accélérer la transition écologique) | 168 | 35 |
+| (Accélérer la transition écologique) | 168 | 35 |
 | Initiative 20 : Créer un fonds pour la transformation publique | 200 | 152 |
 | + | 206 | 72 |
 | Fonds pour la transformation de l'action publique | 200 | 152 |
-| + (Construire l’État de l’âge numérique) | 206 | 72 |
+| (Construire l’État de l’âge numérique) | 206 | 72 |
 | Initiative 22 : Renforcer les dispositifs d’accompagnement des réformes | 59 | 10 |
 | + | 61 | 6 |
 | Fonds d'accompagnement interministériel RH | 50 | 0 |
-| + (Construire l’État de l’âge numérique) | 50 | 0 |
+| (Construire l’État de l’âge numérique) | 50 | 0 |
 | Fonds pour l'accélération du financement des startups d'État | 9 | 10 |
-| + (Construire l’État de l’âge numérique) | 11 | 6 |
+| (Construire l’État de l’âge numérique) | 11 | 6 |
 | Total | 339 | 327 |
 | + | 435 | 113 |
 <!-- /tableau -->

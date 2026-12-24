@@ -1564,10 +1564,10 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 | › | Impôts, taxes et versements assimilés |  |  | 16 071 161 | 15 730 667 |
 | ›› I | Salaires et traitements |  |  | 15 415 225 | 16 033 482 |
 | › | Charges sociales |  |  | 7 030 180 | 7 234 593 |
-| + O | sur programmes |  |  | 128 179 878 | 122 309 175 |
-| + | sur immobilisations |  |  | 3 080 990 | 3 224 004 |
+| › O | sur programmes |  |  | 128 179 878 | 122 309 175 |
+| › | sur immobilisations |  |  | 3 080 990 | 3 224 004 |
 | › | Dotations d'exploitation sur actif circulant |  |  | 2 064 817 | 66 797 |
-| + N | pour risques et charges |  |  | 2 111 941 | 101 200 |
+| › N | pour risques et charges |  |  | 2 111 941 | 101 200 |
 | › | Cotisations GEIE |  |  | 62 509 753 | 64 827 760 |
 | › | Autres charges de gestion courante |  |  | 9 325 011 | 9 023 843 |
 |  | TOTAL DES CHARGES D'EXPLOITATION |  |  | 415 816 314 | 409 890 874 |
@@ -2665,12 +2665,12 @@ Indicateur de suivi 2-1-1 : Evolution de la notoriété de France 24 et RFI
 | Dirigeants) | % | 100 | 100 | 100 |  | 99 |
 | Notoriété totale – Grand public | Unité | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 |
 | France 24 |  |  |  |  |  |  |
-| Afrique francophone (TNS-Sofres – Africascope – cible 15 |  |  |  |  | 89 |  |
-| + ans et +) | % | 77 | 81 | 87 |  | 83 |
+| Afrique francophone (TNS-Sofres – Africascope – cible 15 ans et +) | % |  |  |  | 89 |  |
+| + |  | 77 | 81 | 87 |  | 83 |
 | Maghreb (Kantar TNS – Maghreboscope – cible 15 ans et +) | % | 70 | 61 | 65 | 58 | 60 |
 | RFI |  |  |  |  |  |  |
-| Afrique francophone (TNS-Sofres – Africascope – cible 15 |  |  |  |  | 96 |  |
-| + ans et +) | % | 94 | 95 | 94 |  | 90 |
+| Afrique francophone (TNS-Sofres – Africascope – cible 15 ans et +) | % |  |  |  | 96 |  |
+| + |  | 94 | 95 | 94 |  | 90 |
 <!-- /tableau -->
 
 <!-- p. 83 -->

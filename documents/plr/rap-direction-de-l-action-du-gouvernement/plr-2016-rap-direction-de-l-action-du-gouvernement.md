@@ -8230,12 +8230,12 @@ Durées et engagements des baux pluriannuels portés par le programme 333 au 31/
 | En nombre de baux (1) | En nombre de baux (1) | Durées des baux › Moins de 3 ans | Durées des baux › 3 ans | Durées des baux › de 3 ans à moins de 6 ans | Durées des baux › 6 ans | Durées des baux › de 6 ans à moins de 9 ans | Durées des baux › 9 ans | Durées des baux › au-delà de 9 ans | Durées des baux › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ux | Moins de 3 ans | 13 |  |  |  |  | 1 |  | 14 |
-| + es ba | 3 ans |  | 56 |  | 2 |  | 7 | 2 | 67 |
-| + nts d | de 3 ans à moins de 6 ans |  |  | 16 |  |  |  |  | 16 |
-| + eme | 6 ans |  |  |  | 26 |  | 3 |  | 29 |
+| es ba | 3 ans |  | 56 |  | 2 |  | 7 | 2 | 67 |
+| nts d | de 3 ans à moins de 6 ans |  |  | 16 |  |  |  |  | 16 |
+| eme | 6 ans |  |  |  | 26 |  | 3 |  | 29 |
 | ngag | de 6 ans à moins de 9 ans |  |  |  |  | 2 |  |  | 2 |
-| + des e | 9 ans |  |  |  |  |  | 29 |  | 29 |
-| + rées | au-delà de 9 ans |  |  |  |  |  |  | 8 | 8 |
+| des e | 9 ans |  |  |  |  |  | 29 |  | 29 |
+| rées | au-delà de 9 ans |  |  |  |  |  |  | 8 | 8 |
 | Du | Total | 13 | 56 | 16 | 28 | 2 | 40 | 10 | 165 |
 <!-- /tableau -->
 

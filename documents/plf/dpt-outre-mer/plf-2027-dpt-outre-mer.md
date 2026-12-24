@@ -5743,12 +5743,12 @@ Tableau B – Compléments de rémunération 2025 dans les COM par missions et p
 | Mission | Programm e | Libellé programme | Nouvelle-Calédonie | Polynésie | Saint-Pierre-et-Miquelon | Wallis-et-Futuna | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l’État | 105 | Action de la France en Europe et dans le monde | 180 276 | 50 526 |  |  | 230 801 |
-| Administration | 216 | Conduite et pilotage des politiques de l’intérieur |  |  | 17 378 |  | 17 378 |
-| + générale et |  | Administration territoriale de l’État | 4 535 517 | 4 627 853 | 982 877 | 3 059 670 | 13 205 918 |
-| + territoriale de l’État | 354 |  |  |  |  |  |  |
-| Agriculture, | 206 | Sécurité et qualité sanitaires de l’alimentation |  |  | 154 466 | 304 974 | 459 441 |
-| + alimentation, forêt et |  | Conduite et pilotage des politiques de l’agriculture | 285 334 | 31 915 | 123 083 | 305 516 | 745 848 |
-| + affaires rurales | 215 |  |  |  |  |  |  |
+| Administration générale et territoriale de l’État | 216 | Conduite et pilotage des politiques de l’intérieur |  |  | 17 378 |  | 17 378 |
+| + |  | Administration territoriale de l’État | 4 535 517 | 4 627 853 | 982 877 | 3 059 670 | 13 205 918 |
+| + | 354 |  |  |  |  |  |  |
+| Agriculture, alimentation, forêt et affaires rurales | 206 | Sécurité et qualité sanitaires de l’alimentation |  |  | 154 466 | 304 974 | 459 441 |
+| + |  | Conduite et pilotage des politiques de l’agriculture | 285 334 | 31 915 | 123 083 | 305 516 | 745 848 |
+| + | 215 |  |  |  |  |  |  |
 | Conseil et contrôle de l’État | 164 | Cour des comptes et autres juridictions financières | 510 398 | 505 208 |  |  | 1 015 606 |
 | + | 165 | Conseil d’État et autres juridictions administratives | 322 915 | 247 966 | 10 589 |  | 581 471 |
 | Culture | 224 | Soutien aux politiques du ministère de la culture | 102 609 | 75 972 | 29 253 |  | 207 834 |

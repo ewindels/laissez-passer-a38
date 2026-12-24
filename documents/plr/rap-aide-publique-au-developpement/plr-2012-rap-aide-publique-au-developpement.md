@@ -3683,7 +3683,7 @@ Pays Objet AE engagées CP consommés
 | Fouilles au Monastère de St Hilarion à Gaza lutte contre la crise acridienne | 30 000 |
 | + | 450 000 |
 | Audit transport aérien (EgisAvia) | 130 000 |
-| + aviation civile (ASECNA) | 219 315 |
+| aviation civile (ASECNA) | 219 315 |
 | Aide alimentaire FUH | 1 000 000 |
 | 2e Appui à l'Autorité palestinienne (Minefi) | 10 000 000 |
 | Gouvernance financière douanes et fourniture équipements et d'une ETI douanes | 400 000 |

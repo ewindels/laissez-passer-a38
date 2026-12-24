@@ -1534,15 +1534,15 @@ Tableau n° 18 :  Recours aux organismes payeurs pour les dispositifs de guichet
 | --- | --- | --- | --- | --- |
 | ASP (pour une partie du FONPEPS) | 19,6 | 25,0 | 405 368 | 1,6 % |
 | GIP Cafés-Culture | 0,5 | 17,6 | nc |  |
-| ASTP (pour Fonds de soutien au théâtre privé |  | 23,6 | 112 524* | 0,48 % |
+| ASTP (pour Fonds de soutien au théâtre privé et FUSV+ relance du théâtre privé) |  | 23,6 | 112 524* | 0,48 % |
 | + | 33,6 |  |  |  |
-| + et FUSV+ relance du théâtre privé) |  | \+ 10 |  |  |
+| + |  | \+ 10 |  |  |
 | GUSO (guichet unique du spectacle occasionnel) | - | 10,0 | 280 000 | 2,8 % |
 | IFCIC (fonds patrimoine et à l’architecture P175 en 2020 + plan de relance 2021 ) | 5,0 | 14 | nc |  |
 | CNOUS (programme P 361) | 29 | 36,3 | 658 647 | 1,81 % |
 | Groupe Audiens FUSSAT +AGEDATI dont plan |  | 12 |  |  |
 | + | 12,8 |  | nc |  |
-| + de relance pour le soutien aux intermittents |  | \+ 7,6 |  |  |
+| de relance pour le soutien aux intermittents |  | \+ 7,6 |  |  |
 | CNAP, FRACs etc. soutien aux artistes visuels dans le cadre du plan de relance |  | 6 |  |  |
 | Total | 100,5 | 162,1 |  |  |
 <!-- /tableau -->

@@ -747,17 +747,17 @@ Au 31 décembre 2017en millions d’euros
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Annecy-le-vieux | 74 | MVT | 0 |  | 1 (3) |  | 1 | 1 |
 | Gard | 30 | I | 2,8 |  | 1 (2) | 0,2 (2) | 1,2 | 2 |
-| Le Bourg- | 38 | MVT/I |  |  |  |  |  |  |
-| + d’Oisans |  |  | 0 |  | 0,2 (3) |  | 0,2 |  |
+| Le Bourg-d’Oisans | 38 | MVT/I |  |  |  |  |  |  |
+| + |  |  | 0 |  | 0,2 (3) |  | 0,2 |  |
 | Millau | 12 | MVT | 0 |  | 1 (3) |  | 1 | 0,6 |
 | Pointis-de- | 31 | MVT |  |  |  |  |  |  |
 | Rivière |  |  | 0 |  | 0,4 (3) |  | 0,4 | 0,4 |
 | Soleil-Levant | 972 | MVT | 0 |  |  | 0,2 (2) | 0,2 |  |
 | › Xynthia | 17 |  |  |  |  |  |  |  |
-| + (Charente- |  | Sub. M | 0 |  | 0,5 (2) | 0,5 (2) | 1 | 1 |
+| › (Charente- |  | Sub. M | 0 |  | 0,5 (2) | 0,5 (2) | 1 | 1 |
 | Maritime) |  |  |  |  |  |  |  |  |
 | › Xynthia | 85 |  |  |  |  |  |  |  |
-| + (Vendée) |  | Sub. M | 0,2 | 0,5 (2) | 0,5 (2) |  | 1 | 1 |
+| › (Vendée) |  | Sub. M | 0,2 | 0,5 (2) | 0,5 (2) |  | 1 | 1 |
 | TOTAUX |  |  | 3 | 0,5 | 4,6 | 0,9 | 6 | 6 |
 | TOTAL GENERAL |  |  |  | 15 dont 3,4 pour des dossiers DUP |  |  |  |  |
 <!-- /tableau -->

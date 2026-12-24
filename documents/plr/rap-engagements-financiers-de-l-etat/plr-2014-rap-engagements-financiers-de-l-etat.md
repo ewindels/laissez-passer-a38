@@ -663,16 +663,16 @@ OBJECTIF N° 7 Obtenir un niveau de contrôle des risques de qualité constante 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidents ou infractions au cahier interne de procédures | Nombre d'occurrences | 2 | 0 | 0 | 1 | 1 | 0 |
-| Notation externe du contrôle interne : Système | Note entre 1 et | 2 | 2 | 1 | 1 | 2 | 1 |
-| + de contrôle des opérations et des procédures internes | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de contrôle des opérations et des procédures internes | Note entre 1 et | 2 | 2 | 1 | 1 | 2 | 1 |
+| + | 4 |  |  |  |  |  |  |
 | Notation externe du contrôle interne : | Note entre 1 et | 1 | 1 | 1 | 1 | 1 | 1 |
 | Organisation comptable et traitement de l’information | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système | Note entre 1 et | 1 | 1 | 1 | 1 | 1 | 1 |
-| + de mesure des risques et des résultats | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système | Note entre 1 et | 1 | 1 | 1 | 1 | 1 | 1 |
-| + de surveillance et de maîtrise des risques | 4 |  |  |  |  |  |  |
-| Notation externe du contrôle interne : Système | Note entre 1 et | 1 | 1 | 1 | 1 | 1 | 1 |
-| + de documentation et d’information | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de mesure des risques et des résultats | Note entre 1 et | 1 | 1 | 1 | 1 | 1 | 1 |
+| + | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de surveillance et de maîtrise des risques | Note entre 1 et | 1 | 1 | 1 | 1 | 1 | 1 |
+| + | 4 |  |  |  |  |  |  |
+| Notation externe du contrôle interne : Système de documentation et d’information | Note entre 1 et | 1 | 1 | 1 | 1 | 1 | 1 |
+| + | 4 |  |  |  |  |  |  |
 <!-- /tableau -->
 
 Commentaires techniques

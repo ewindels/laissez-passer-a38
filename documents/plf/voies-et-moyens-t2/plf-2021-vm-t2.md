@@ -841,8 +841,7 @@ Cette revue conduit à décomposer les dépenses fiscales suivantes auparavant c
 | Avant revue | Libellé dépense fiscale TICPE | Après revue | Libellés après revue |
 | --- | --- | --- | --- |
 |  | Exonération de taxe intérieure de consommation pour les | 800118 | Exonération pour divers gaz (gaz de houille, gaz à l’eau, gaz pauvre et gaz similaires) |
-| 800118 | produits suivants à usage de combustible : gaz de houille, |  |  |
-| + | gaz à l'eau, gaz pauvre et gaz similaires, biogaz | 830101 | Exonération de l'usage combustible du biogaz |
+| 800118 | produits suivants à usage de combustible : gaz de houille, gaz à l'eau, gaz pauvre et gaz similaires, biogaz | 830101 | Exonération de l'usage combustible du biogaz |
 | › 800210 | Tarif réduit de taxe intérieure de consommation pour les produits énergétiques utilisés dans les installations grandes consommatrices d'énergie et soumises au régime des quotas d'émission de gaz à effet de serre du dispositif ETS | 800210 | Tarif réduit pour les produits énergétiques utilisés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS |
 | + |  | 830201 | Tarif réduit pour le gaz naturel et le méthane utilisés dans les installations grandes consommatrices d'énergie et soumises au régime des quotas d'émission de gaz à effet de serre du dispositif ETS |
 | + |  | 840201 | Tarif réduit pour les charbons utilisés dans les installations grandes consommatrices d'énergie et soumises au régime des quotas d'émission de gaz à effet de serre du dispositif ETS |

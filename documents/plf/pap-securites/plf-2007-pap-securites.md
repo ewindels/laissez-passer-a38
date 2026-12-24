@@ -607,11 +607,11 @@ INDICATEUR 3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone P
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | évolution du nombre d’accidents | % | -2,10 | -1,45 | \+ 1,55 | -0,5 à -3 | -1 à -3 | en baisse |
-| + nombre d’accidents | Nombre | 59 024 | 58 168 | 59 939 | Entre 58 140 et 59 639 | - | en baisse |
-| + évolution du nombre de tués | % | -5,78 | -6,25 | -0,41 | -1 à -4 | -2 à -5 | en baisse |
-| + nombre de tués | Nombre | 1 447 | 1 357 | 1 441 | Entre 1 369 et 1 426 | - | en baisse |
+| nombre d’accidents | Nombre | 59 024 | 58 168 | 59 939 | Entre 58 140 et 59 639 | - | en baisse |
+| évolution du nombre de tués | % | -5,78 | -6,25 | -0,41 | -1 à -4 | -2 à -5 | en baisse |
+| nombre de tués | Nombre | 1 447 | 1 357 | 1 441 | Entre 1 369 et 1 426 | - | en baisse |
 | évolution du nombre de blessés | % | -2,99 | -1 | \+ 3,49 | -0,5 à -2,5 | -1 à -4 | en baisse |
-| + nombre de blessés | Nombre | 72 328 | 71 605 | 74 855 | Entre 72 983 et 74 480 | - | en baisse |
+| nombre de blessés | Nombre | 72 328 | 71 605 | 74 855 | Entre 72 983 et 74 480 | - | en baisse |
 <!-- /tableau -->
 
 Précisions méthodologiques : Le décompte des ATB (Accidents /Tués /Blessés) est fourni par  les services d'ordre et collationné par l'observatoire national interministériel de sécurité routière (ONISR) Le nombre de tués de l'année 2004 a été affecté d’un coefficient multiplicateur de  1,069 ( 1447 tués en 2004 au lieu de 1354) pour prendre en compte les tués à 30 jours et non seulement à 6 jours (la comptabilisation à 30 jours, à l’instar des autres pays européens, est entrée en vigueur le 1er janvier 2005). Source des données : Tout accident corporel de la circulation routière doit faire l'objet d'un BAAC ( bulletin d'analyse d'accident corporel de circulation), rempli par le service de police compétent géographiquement. Les BAAC sont centralisés par les services de police et sont ensuite envoyés à l'ONISR. Le fichier national des accidents corporels de la circulation routière est constitué et gérée par l'ONISR. OBJECTIF n°4 : Optimiser l’emploi des forces mobiles (du point de vue du contribuable)

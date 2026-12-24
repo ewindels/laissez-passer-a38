@@ -193,11 +193,11 @@ Tableau n° 1 : Programmation et exécution des crédits en 2014 - Autorisations
 | Total des mouvements de crédits | 2,28 | 2,88 | 7,22 | 1,29 | 0,00 | 0,00 | 9,51 | 4,17 |
 | dont : |  |  |  |  |  |  |  |  |
 | reports | 3,28 | 3,88 | 7,22 | 1,29 | 0,00 | 0,00 | 10,51 | 5,17 |
-| + virements | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + transferts | -1,00 | -1,00 | 0,00 | 0,00 | 0,00 | 0,00 | -1,00 | -1,00 |
-| + décrets d’avances | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| virements | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| transferts | -1,00 | -1,00 | 0,00 | 0,00 | 0,00 | 0,00 | -1,00 | -1,00 |
+| décrets d’avances | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | dépenses accidentelles | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| + réallocation d’AE :CP Mise à disposition et | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
+| réallocation d’AE :CP Mise à disposition et | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Fonds de concours et att. produits |  |  | 19,52 | 22,02 | 0,00 | 0,00 | 19,52 | 22,02 |
 | Total des crédits disponibles | 211,87 | 212,47 | 241,71 | 244,23 | 84,00 | 84,00 | 537,58 | 540,70 |
 | Crédits consommés | 210,77 | 209,32 | 236,92 | 241,61 | 84,00 | 84,00 | 531,69 | 534,93 |

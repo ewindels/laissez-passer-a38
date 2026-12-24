@@ -7487,19 +7487,19 @@ MESURES CATEGORIELLES
 | Revalorisation ddes forfaits changements de grade (reliquat DIR SUD) |  | toutes catégories spécifiques | tous corps spécifiques | 12-2023 | 11 | 135 000 | 147 273 |
 | Revalorisation IFSE des DS et DF |  | A | DS et DF | 12-2023 | 11 | 802 560 | 875 520 |
 | Réforme encadrement supérieur - création statut d'emploi de direction Ministère Justice - partie indemnitaire |  | A | tous corps de A | 12-2023 | 11 | 369 524 | 403 117 |
-| + revalorisation IFSE éducateurs et CSE (2ème marche filière sociale) |  | A | éducateurs et CSE | 05-2023 | 4 | 1 035 073 | 3 105 219 |
+| revalorisation IFSE éducateurs et CSE (2ème marche filière sociale) |  | A | éducateurs et CSE | 05-2023 | 4 | 1 035 073 | 3 105 219 |
 | Mesures statutaires |  |  |  |  |  | 3 196 301 | 3 196 301 |
 | Mesure Rendez-vous salarial 2023 + 5 points d'indice |  | toutes catégories | tous corps | 01-2024 | 12 | 3 176 866 | 3 176 866 |
-| + plan de requalification des C en B |  | C | AA | 01-2024 | 12 | 19 435 | 19 435 |
+| plan de requalification des C en B |  | C | AA | 01-2024 | 12 | 19 435 | 19 435 |
 | Mesures indemnitaires |  |  |  |  |  | 1 398 139 | 1 489 904 |
 | Plan de requalification de C en B |  | C | AA | 01-2024 | 12 | 24 705 | 24 705 |
 | IFSE Mayotte et Guyane - corps communs |  | A, B et C | tous corps communs | 01-2024 | 12 | 91 353 | 91 353 |
 | IFSE - vie du dispositif - forfait mobilité - corps communs |  | A, B et C | tous les corps communs | 05-2024 | 8 | 36 534 | 54 801 |
 | Harmonisation / revalorisation RIFSEEP |  | A, B et C | tous corps communs | 01-2024 | 12 | 235 899 | 235 899 |
-| + revalorisation des contractuels corps communs |  | A, B et C | tous corps communs | 01-2024 | 12 | 211 001 | 211 001 |
+| revalorisation des contractuels corps communs |  | A, B et C | tous corps communs | 01-2024 | 12 | 211 001 | 211 001 |
 | IFSE - vie du dispositif - revalorisation quadriennale - corps communs |  | A, B et C | tous corps communs | 05-2024 | 8 | 146 995 | 220 493 |
 | IFSE Mayotte et Guyane - Corps spécifiques |  | A, B et C | tous corps spécifiques | 01-2024 | 12 | 96 300 | 96 300 |
-| + revalorisation indemnitaire Magistrats |  | A | Magistrats | 01-2024 | 12 | 141 793 | 141 793 |
+| revalorisation indemnitaire Magistrats |  | A | Magistrats | 01-2024 | 12 | 141 793 | 141 793 |
 | IFSE - Réexamen quadriennal corps spécifiques |  | A | tous corps spécifiques | 01-2024 | 12 | 180 000 | 180 000 |
 | IFSE - C corps communs |  | C | Corps communs | 01-2024 | 12 | 233 559 | 233 559 |
 | Total |  |  |  |  |  | 8 965 352 | 13 073 855 |
@@ -8789,22 +8789,22 @@ La décomposition des ouvertures et des annulations, fonds de concours inclus, e
 | AE | AE | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | rattachement d’un fonds de concours |  |  | 24 359 |  | 24 359 |
-| + | report général |  | 120 000 | 154 534 |  | 274 534 |
+|  | report général |  | 120 000 | 154 534 |  | 274 534 |
 | Ouvertures |  |  |  |  |  |  |
 | › | transfert d’un autre programme |  |  | 164 000 |  | 164 000 |
-| + | total des ouvertures |  | 120 000 | 342 893 |  | 462 893 |
-| + Annulations | loi de finances de fin de gestion | 3 031 328 | 883 768 | 2 557 645 | 832 302 | 7 305 043 |
-| + | transfert à un autre programme |  | 1 981 075 | 70 264 |  | 2 051 339 |
+| › | total des ouvertures |  | 120 000 | 342 893 |  | 462 893 |
+| › Annulations | loi de finances de fin de gestion | 3 031 328 | 883 768 | 2 557 645 | 832 302 | 7 305 043 |
+| › | transfert à un autre programme |  | 1 981 075 | 70 264 |  | 2 051 339 |
 | › | total des annulations | 3 031 328 | 2 864 843 | 2 627 909 | 832 302 | 9 356 382 |
 | Solde |  | -3 031 328 | -2 744 843 | -2 285 016 | -832 302 | -8 893 489 |
 | CP |  | Action 01 | Action 02 | Action 03 | Action 04 | Total des actions |
 | › | rattachement d’un fonds de concours |  |  | 24 359 |  | 24 359 |
-| + | report général | 486 |  |  |  | 486 |
+| › | report général | 486 |  |  |  | 486 |
 | Ouvertures |  |  |  |  |  |  |
 | › | transfert d’un autre programme |  |  | 164 000 |  | 164 000 |
-| + | total des ouvertures | 486 |  | 188 359 |  | 188 845 |
-| + Annulations | loi de finances de fin de gestion | 3 083 920 | 883 768 | 2 557 645 | 832 302 | 7 357 635 |
-| + | transfert à un autre programme |  | 1 981 075 | 70 264 |  | 2 051 339 |
+| › | total des ouvertures | 486 |  | 188 359 |  | 188 845 |
+| › Annulations | loi de finances de fin de gestion | 3 083 920 | 883 768 | 2 557 645 | 832 302 | 7 357 635 |
+| › | transfert à un autre programme |  | 1 981 075 | 70 264 |  | 2 051 339 |
 | › | total des annulations | 3 083 920 | 2 864 843 | 2 627 909 | 832 302 | 9 408 974 |
 | Solde |  | -3 083 434 | -2 864 843 | -2 439 550 | -832 302 | -9 220 129 |
 <!-- /tableau -->
@@ -10916,14 +10916,14 @@ MESURES CATEGORIELLES
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2024 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effets extension année pleine |  |  |  |  |  | 1 857 751 | 2 498 082 |
-| + revalorisation de la grille indiciaire des B et C |  | B et C | tous corps | 07-2023 | 6 | 28 222 | 56 444 |
-| + majoration IFSE Mayotte et Guyane |  | A, B et C | tous corps | 07-2023 | 6 | 3 399 | 6 798 |
-| + revalorisation indemnitaire des magistrats |  | A+ | Magistrats | 10-2023 | 9 | 1 826 130 | 2 434 840 |
+| revalorisation de la grille indiciaire des B et C |  | B et C | tous corps | 07-2023 | 6 | 28 222 | 56 444 |
+| majoration IFSE Mayotte et Guyane |  | A, B et C | tous corps | 07-2023 | 6 | 3 399 | 6 798 |
+| revalorisation indemnitaire des magistrats |  | A+ | Magistrats | 10-2023 | 9 | 1 826 130 | 2 434 840 |
 | Mesures statutaires |  |  |  |  |  | 1 500 880 | 2 174 189 |
 | Revalorisation rémunération des agents contractuels dont métiers en tension du numérique |  | A | ANT | 08-2024 | 5 | 480 935 | 1 154 244 |
 | Plan de requalification des C en B - indiciaire |  | C | C | 01-2024 | 12 | 6 620 | 6 620 |
 | 5 points d'IM |  | A, B, C | AAE, SA, AA | 01-2024 | 12 | 896 305 | 896 305 |
-| + revalorisation des médecins |  | A | ANT | 01-2024 | 12 | 98 182 | 98 182 |
+| revalorisation des médecins |  | A | ANT | 01-2024 | 12 | 98 182 | 98 182 |
 | Encadrement supérieur |  | A+ | Administrateurs de l'Etat | 01-2024 | 12 | 18 838 | 18 838 |
 | Mesures indemnitaires |  |  |  |  |  | 869 265 | 869 265 |
 | Harmonisation/Revalorisation RIFSEEP |  | A,B,C | AAE,SA,AA | 01-2024 | 12 | 604 308 | 604 308 |
@@ -12547,9 +12547,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
-| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et | 0 | 63 | 0 | 0 | 0 | 0 |
+| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | 0 | 63 | 0 | 0 | 0 | 0 |
 | + | 0 | 69 | 0 | 0 | 0 | 0 |
-| + confisqués | 0 | 67 | 0 | 0 | 0 | 0 |
+| + | 0 | 67 | 0 | 0 | 0 | 0 |
 | APIJ - Agence publique pour l'immobilier de la Justice | 0 | 149 | 4 | 0 | 4 | 0 |
 | + | 0 | 164 | 5 | 0 | 5 | 0 |
 | + | 0 | 161 | 5 | 0 | 5 | 0 |

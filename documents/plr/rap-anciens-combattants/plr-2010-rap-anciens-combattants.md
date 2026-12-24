@@ -1869,8 +1869,8 @@ A mesure des fermetures, l’activité « pensions militaires d’invalidité »
 |  | anciens combattants et victimes de guerre (ONACVG) |  |  |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 52 986 395 |  |  | 52 986 395 | 52 986 395 |
 | + |  |  | 53 829 073 |  |  | 53 829 073 |  |
-|  | 03-36 Institution nationale des invalides : |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
-| + | subventions |  | 14 446 458 |  |  | 14 446 458 |  |
+|  | 03-36 Institution nationale des invalides : subventions |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
+| + |  |  | 14 446 458 |  |  | 14 446 458 |  |
 | › 04 | Entretien des lieux de mémoire | 2 060 312 | 2 045 000 |  | 9 000 | 4 114 312 | 4 148 812 |
 | + |  | 995 474 | 2 307 512 |  | 9 220 | 3 312 206 |  |
 | › 05 | Soutien | 29 052 654 | 2 726 794 |  |  | 31 779 448 | 31 787 948 |
@@ -1937,8 +1937,8 @@ A mesure des fermetures, l’activité « pensions militaires d’invalidité »
 |  | anciens combattants et victimes de guerre (ONACVG) |  |  |  |  |  |  |
 |  | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 52 986 395 |  |  | 52 986 395 | 52 986 395 |
 | + |  |  | 53 829 073 |  |  | 53 829 073 |  |
-|  | 03-36 Institution nationale des invalides : |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
-| + | subventions |  | 14 446 458 |  |  | 14 446 458 |  |
+|  | 03-36 Institution nationale des invalides : subventions |  | 14 223 525 |  |  | 14 223 525 | 14 223 525 |
+| + |  |  | 14 446 458 |  |  | 14 446 458 |  |
 | › 04 | Entretien des lieux de mémoire | 2 060 312 | 2 045 000 |  | 9 000 | 4 114 312 | 4 148 812 |
 | + |  | 995 474 | 2 307 488 |  | 9 220 | 3 312 182 |  |
 | › 05 | Soutien | 29 052 654 | 2 726 794 |  |  | 31 779 448 | 31 787 948 |
@@ -2606,8 +2606,8 @@ D’autre part, l’institution s’inscrit comme établissement d’aval des h�
 | › | anciens combattants et victimes de guerre (ONACVG) |  |  |  |  |  |  |
 | › | 03-35 Office national des anciens combattants (ONAC) : subventions |  | 52 986 395 | 52 986 395 |  | 52 986 395 | 52 986 395 |
 | + |  |  | 53 829 073 | 53 829 073 |  | 53 829 073 | 53 829 073 |
-| › | 03-36 Institution nationale des invalides : |  | 14 223 525 | 14 223 525 |  | 14 223 525 | 14 223 525 |
-| + | subventions |  | 14 446 458 | 14 446 458 |  | 14 446 458 | 14 446 458 |
+| › | 03-36 Institution nationale des invalides : subventions |  | 14 223 525 | 14 223 525 |  | 14 223 525 | 14 223 525 |
+| + |  |  | 14 446 458 | 14 446 458 |  | 14 446 458 | 14 446 458 |
 | ›› 04 | Entretien des lieux de mémoire | 2 060 312 | 2 054 000 | 4 148 812 | 2 060 312 | 2 054 000 | 4 148 812 |
 | + |  | 995 474 | 2 316 732 | 3 312 206 | 995 474 | 2 316 708 | 3 312 182 |
 | ›› 05 | Soutien | 29 052 654 | 2 726 794 | 31 787 948 | 29 052 654 | 2 726 794 | 31 787 948 |

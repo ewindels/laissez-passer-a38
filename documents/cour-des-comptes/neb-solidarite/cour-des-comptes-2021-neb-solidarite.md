@@ -1851,17 +1851,17 @@ Les estimations CNAF sont calculées hors frais de gestion, les crédits budgét
 | --- | --- | --- |
 | estimation CNAF juin 2020 | 11 188 | 11 571 |
 | PLF 2021 (y compris mesure nouvelle AAH-2 Mayotte) | 11 090 |  |
-| + écart PLF 2021/estimation CNAF juin 2020 | -98 |  |
-| + estimation CNAF octobre 2020 | 11 315 | 11 561 |
+| écart PLF 2021/estimation CNAF juin 2020 | -98 |  |
+| estimation CNAF octobre 2020 | 11 315 | 11 561 |
 | Amendement | 130 |  |
 | LFI 2021 | 11 220 |  |
-| + écart LFI 2021/estimation CNAF oct 2020 | -95 |  |
-| + estimation CNAF mai 2021 | 11 334 | 11 663 |
-| + estimation CNAF octobre 2021 | 11 288 | 11 648 |
+| écart LFI 2021/estimation CNAF oct 2020 | -95 |  |
+| estimation CNAF mai 2021 | 11 334 | 11 663 |
+| estimation CNAF octobre 2021 | 11 288 | 11 648 |
 | ouverture LFR 2021 | 173 |  |
-| + crédits disponibles (LFI + LFR 2021) | 11 393 |  |
-| + écart crédits disponibles /estimation CNAF oct 2021 | 105 |  |
-| + exécution 2021 | 11 400 |  |
+| crédits disponibles (LFI + LFR 2021) | 11 393 |  |
+| écart crédits disponibles /estimation CNAF oct 2021 | 105 |  |
+| exécution 2021 | 11 400 |  |
 | écart estimation CNAF octobre 2021 / exécution 2021 | -6 |  |
 | PLF 2022 |  | 11 783 |
 | LFI 2022 |  | 11 783 |

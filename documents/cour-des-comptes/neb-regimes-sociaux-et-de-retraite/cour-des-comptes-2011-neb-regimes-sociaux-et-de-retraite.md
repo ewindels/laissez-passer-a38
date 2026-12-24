@@ -427,10 +427,10 @@ Explications des écarts à l'exécution du budget triennal 2009-2011
 | hors contribution au CAS Pensions | Contribution à l'écart entre prévision et exécution en dépenses (CP) › en M€ | Contribution à l'écart entre prévision et exécution en dépenses (CP) › en % |
 | --- | --- | --- |
 | rythme de suppression de la compensation spécifique | 0,60 | 132,5 % |
-| + moindres produits de cessions immobilières de la caisse des mines compensés par une augmentation de la subvention de l'Etat | 0,21 | 46,4 % |
+| moindres produits de cessions immobilières de la caisse des mines compensés par une augmentation de la subvention de l'Etat | 0,21 | 46,4 % |
 | Ecart de l'inflation aux prévisions initiales | -0,36 | -78,4 % |
 | Evolution des ratios démographiques | -0,08 | -17,3 % |
-| + autres dépenses | 0,08 | 16,8 % |
+| autres dépenses | 0,08 | 16,8 % |
 | Ecart cumulé 2009-2011 | 0,45 | 100,0 % |
 <!-- /tableau -->
 

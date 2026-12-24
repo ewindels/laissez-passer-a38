@@ -481,11 +481,11 @@ Tableau n° 6 : Mouvements de crédits sur le CAS Pensions19
 | LFR | 0,00 | 0,00 | 0,00 | 0,00 |
 | Total des |  |  |  |  |
 | mouvements de crédits dont : | 807,51 | 62,87 | 67,49 | 937,88 |
-| + reports | 867,51 | 2,87 | 67,49 | 937,88 |
-| + virements | 0,00 | 0,00 | 0,00 | 0,00 |
-| + transferts | 0,00 | 0,00 | 0,00 | 0,00 |
+| reports | 867,51 | 2,87 | 67,49 | 937,88 |
+| virements | 0,00 | 0,00 | 0,00 | 0,00 |
+| transferts | 0,00 | 0,00 | 0,00 | 0,00 |
 | décrets d’avances | - 60,00 | 60,00 | 0,00 | 0,00 |
-| + répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 | 0,00 |
+| répartition dépenses accidentelles | 0,00 | 0,00 | 0,00 | 0,00 |
 | Annulations | 0,00 | 0,00 | 0,00 | 0,00 |
 | Fonds de concours et attribution de produits | 0,00 | 0,00 | 0,00 | 0,00 |
 | Total des crédits disponibles | 51 161,51 | 1 890,39 | 2 522,23 | 55574,14 |
@@ -656,20 +656,19 @@ Tableau n° 9 : Les recettes du programme 741
 | dont France Télécom | 159 | 174 | 157 | - 17 |
 | dont La Poste | 272 | 269 | 270 | 1 |
 | dont budgets annexes | 25 | 28 | 26 | -2 |
-| + contributions employeurs | 41 473 | 43 450 | 43 457 | 7 |
+| contributions employeurs | 41 473 | 43 450 | 43 457 | 7 |
 | dont civils (État) | 25 859 | 26 920 | 26 747 | - 173 |
-| dont civils (établissements |  |  |  |  |
-| + publics + Collectivités locales) | 4 726 | 5 245 | 5 168 | - 77 |
+| dont civils (établissements publics + Collectivités locales) | 4 726 | 5 245 | 5 168 | - 77 |
 | dont militaires (État) | 8 699 | 9 164 | 9 307 | 143 |
 | dont militaires (EP+CL) | 13 | 15 | 13 | - 2 |
 | dont France Télécom | 728 | 697 | 821 | 124 |
 | dont La Poste | 1 246 | 1 178 | 1 192 | 14 |
 | dont budgets annexes | 200 | 231 | 212 | - 19 |
 | ATI | 151 | 143 | 149 | 6 |
-| + validations de services | 184 | 174 | 105 | - 69 |
-| + rachats d'études | 6 | 5 | 4 | -1 |
+| validations de services | 184 | 174 | 105 | - 69 |
+| rachats d'études | 6 | 5 | 4 | -1 |
 | Compensations | 180 | 14 | 10 | -4 |
-| + soulte France Télécom | 243 | 0 | 0 | 0 |
+| soulte France Télécom | 243 | 0 | 0 | 0 |
 | FSV | 1 | 1 | 1 | 0 |
 | Indus | 16 | 15 | 6 | -9 |
 | CNRACL | 641 | 639 | 543 | -96 |
