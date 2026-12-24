@@ -1,0 +1,26 @@
+name: Vérifier
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Tests du lecteur
+        run: python -m unittest discover -s tests
+      - name: Documents modifiés (pull request)
+        if: github.event_name == 'pull_request'
+        run: python -m outils.verifier --depuis origin/${{ github.base_ref }}
+      - name: Tout le corpus (main)
+        if: github.event_name == 'push'
+        run: python -m outils.verifier --tout

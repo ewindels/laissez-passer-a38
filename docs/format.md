@@ -1,0 +1,299 @@
+# Le corpus en Markdown — format v1
+
+*Version 1, 24 décembre 2026. Un fichier Markdown par document, qui fait foi. Le lecteur strict est
+`outils/format.py`. L'annexe dit comment ce format a été éprouvé.*
+
+## 1. Principe
+
+- **Un document = un fichier `.md`, et il fait foi.** On ne revient jamais au PDF pour le reconstruire : le
+  document entre une fois (l'import), puis s'améliore par des modifications du fichier, relues.
+- **Le fichier dit ce que dit la source, pas comment la page était dessinée.** Toute modification doit pouvoir
+  se vérifier en ouvrant la source à la bonne page, sans rien d'autre.
+- **La mise en page se normalise, le texte imprimé ne change pas.** On retire colonnes vides, en-têtes répétés,
+  coupures entre pages. Une erreur de la source va dans `errata` (section 3.2), pas dans le texte.
+- **Un seul lecteur**, `lire`, sert à la CI pour refuser un fichier et à tous les outils pour le lire. Un
+  fichier qu'il refuse n'entre pas.
+- **Tout le reste est dérivé** (HTML, JSON, Parquet, séries), par des outils qui ne lisent que le Markdown.
+
+## 2. Le dépôt
+
+```
+documents/<collection>/<doc-id>.md   un fichier par document
+referentiels/                        correspondances écrites à la main (unités, nomenclatures, renommages)
+docs/format.md                       cette spécification
+outils/format.py                     le lecteur strict, sans autre dépendance que PyYAML
+outils/verifier.py                   lance le lecteur sur les fichiers modifiés (CI)
+README.md  CONTRIBUTING.md  LICENCE
+```
+
+- `doc-id` et `collection` ne changent jamais : un lien ou une série cite `doc-id#id-du-tableau`.
+- Les sources (PDF, tableurs) ne sont pas dans le dépôt. L'en-tête de chaque document donne leur URL
+  officielle et leur SHA-256 ; une copie publique en lecture seule, citée par le README, sert à relire une
+  modification quand l'URL officielle ne répond plus.
+- Les séries ne sont pas versionnées dans le dépôt : elles se calculent depuis le Markdown et se publient en
+  versions (releases).
+
+## 3. Le fichier
+
+### 3.1 L'en-tête
+
+Le fichier commence par un en-tête YAML entre deux lignes `---`.
+
+```yaml
+---
+id: plr-2018-rap-defense
+collection: plr/rap-defense
+titre: "Rapport annuel de performances : mission Défense"
+sous_titre: "Annexe au projet de loi relative aux résultats de la gestion […] de l'année 2018"
+emetteur: gouvernement
+millesime: 2018
+type: annexe-budgetaire
+date_publication: null
+langue: fr
+source:
+  page_publication: https://www.budget.gouv.fr/documents-budgetaires/…
+  url: https://www.budget.gouv.fr/sites/performance_publique/files/…/RAP2018_BG_Defense.pdf
+  recupere_le: 2026-12-04
+  sha256: e48f58d1d3eef1021aab4d59dcd9d5be658f4f93ec1aac6799db1ca84a438698
+  octets: 4450452
+  pages: 495
+reutilisation:
+  regime: information-publique
+  licence: licence-ouverte-2.0
+errata: []
+---
+```
+
+| Clé | Règle |
+| --- | --- |
+| `id`, `collection`, `titre` | Obligatoires. `id` est le nom du fichier sans `.md` ; `collection` est son dossier. |
+| `sous_titre`, `emetteur`, `millesime`, `type`, `date_publication`, `langue` | Facultatives. |
+| `source` | Obligatoire, avec `sha256` au moins : la source exacte qu'on a lue. `url` (le fichier) et `page_publication` (la page où il se télécharge) s'écrivent dès qu'on les connaît ; une source sans URL connue (514 documents du corpus actuel) se signale en *issue*. |
+| `reutilisation` | Le régime et la licence de la source. |
+| `errata` | Facultative : les erreurs de la source (section 3.2). |
+
+Toute autre clé est refusée. L'édition précédente ou suivante se déduit de `collection` et `millesime` : elle
+ne s'écrit pas.
+
+### 3.2 Les errata
+
+Une erreur **sûre** de la source (coquille évidente, total qui ne fait pas la somme de ses termes, numéro
+d'article faux) ne se corrige pas dans le texte : elle s'écrit ici. Le texte reste tel qu'imprimé ; une
+édition corrigée s'obtient en appliquant les errata.
+
+```yaml
+errata:
+  - page: 12
+    imprime: "dépences"
+    correct: "dépenses"
+    motif: coquille
+  - page: 31
+    tableau: p031-t244
+    cellule: [Total, "CP › 2024"]
+    imprime: "1 245"
+    correct: "1 254"
+    motif: total incohérent
+```
+
+- `page` (ou `feuille` pour un tableur), `imprime`, `correct` et `motif` sont obligatoires.
+- `tableau` et `cellule` (libellé de la rangée, chemin de la colonne) situent une erreur dans un tableau.
+- Une erreur douteuse ne va pas ici : elle s'ouvre en *issue*.
+
+## 4. Le flux
+
+Les blocs se séparent par une ligne vide. Dans l'ordre du document :
+
+| Bloc | Écriture | Règle |
+| --- | --- | --- |
+| Page | `<!-- p. 12 -->` | Avant le premier bloc de chaque page. Numéro de page du PDF. |
+| Titre courant, pied de page | `<!-- entete-page: Programme 178 -->`, `<!-- pied-page: … -->` | Juste après le marqueur de page. Hors du texte, mais gardé : il porte un contexte (mission, programme de la page). Pas de `--` dans le texte. |
+| Titre | `## Texte` | De `#` à `######`. Le niveau est relatif : seul l'ordre des niveaux compte. Une source qui a plus de six niveaux de titre fond les niveaux en trop dans le sixième (section 9). |
+| Paragraphe | lignes de texte | Les lignes d'un paragraphe se suivent sans ligne vide. Une ligne qui commencerait comme un autre bloc (`#`, `- `, `\|`, `<!--`, `[^`, `1. `, `> `, `\`) s'échappe par `\`. |
+| Liste | `- texte` | Un élément par ligne. |
+| Note | `[^3]: texte` | Le numéro imprimé. |
+| Champs (fiche) | région `<!-- champs -->` … `<!-- /champs -->` | Une ligne par champ : `- **Libellé :** valeur`. |
+| Sommaire | région `<!-- sommaire -->` … `<!-- /sommaire -->` | `- Titre — p. 12`, deux espaces de retrait par niveau. |
+| Tableau | région `<!-- tableau … -->` … `<!-- /tableau -->` | Section 5. |
+
+Tout autre commentaire HTML est refusé. La provenance d'un passage est sa page et le titre sous lequel il est ;
+un paragraphe n'a pas d'identifiant.
+
+## 5. Les tableaux
+
+### 5.1 Exemple
+
+```markdown
+<!-- p. 12 -->
+<!-- entete-page: PLR 2018 Programme 144 -->
+
+##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+
+<!-- tableau id=p012-t243 pages=12-13 unite="(en euros)" -->
+| Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › 2017 | Autorisations d'engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
+| --- | --- | --- | --- | --- |
+| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
+| 144 – Environnement et prospective de la politique de défense | 1 531 865 350 | 1 443 246 886 | 1 336 042 806 | 1 395 781 759 |
+| + | 1 429 203 446 | 1 435 018 485 | 1 370 203 609 | 1 394 974 330 |
+| › 03 – Recherche et exploitation du renseignement intéressant la sécurité de la | 324 157 024 | 320 457 661 | 257 457 024 | 309 698 117 |
+| + France | 329 538 819 | 375 403 432 | 322 697 040 | 364 985 663 |
+| Total | 11 352 120 900 | … | … | … |
+
+(*) Hors fonds de concours.
+<!-- /tableau -->
+```
+
+### 5.2 La région
+
+- Elle s'ouvre par `<!-- tableau attributs -->` et se ferme par `<!-- /tableau -->`. Tout ce qui est entre les
+  deux appartient au tableau.
+- **Avant la grille** : la légende, un ou plusieurs paragraphes imprimés au-dessus du tableau (le dernier est la
+  légende proprement dite). Sans légende dans la région, le titre juste au-dessus en tient lieu, s'il est sur la
+  même page.
+- **La grille** : une seule, sans ligne vide.
+- **Après la grille** : les notes du tableau, un paragraphe chacune.
+
+### 5.3 Les attributs
+
+| Attribut | Valeur |
+| --- | --- |
+| `id` | Obligatoire, unique dans le document, stable (section 7). |
+| `pages` | `12` ou `12-13` : les pages du PDF où le tableau est imprimé. |
+| `feuille`, `plage` | Pour un tableur, à la place de `pages` : le nom de l'onglet et la plage (`A3:H469`). |
+| `unite` | L'unité telle qu'imprimée (« (en millions d'euros) »). Le code d'unité (« M€ ») vient de `referentiels/`. |
+| `titre` | Un titre que le tableau imprime dans son propre cadre, quand ce n'est ni une légende ni un en-tête. |
+
+Tout autre attribut est refusé. Une valeur s'écrit entre guillemets dès qu'elle a une espace (`&quot;` pour un
+guillemet).
+
+### 5.4 L'en-tête
+
+- **Une seule rangée d'en-tête**, puis la rangée `| --- | --- |` (une par colonne, `:` d'alignement admis).
+- Un en-tête sur plusieurs niveaux s'écrit en **chemin** : `Autorisations d'engagement › 2018`, du plus général
+  au plus précis, séparés par ` › `. Les cellules fusionnées sont les préfixes communs : rien ne se perd.
+- Le libellé d'une colonne est son chemin entier. Un libellé imprimé au-dessus de deux colonnes est dans le
+  chemin des deux.
+- Une cellule d'en-tête qui coiffe toutes les colonnes n'est pas un en-tête : c'est la légende.
+- Un tableau sans en-tête imprimé a une rangée d'en-tête vide.
+- Ce que l'en-tête imprime sur le sens des lignes d'une rangée (« Prévision LFI / Consommation » des PAP et RAP)
+  reste où il est imprimé, en-tête ou rangée de texte : les lecteurs de la collection le lisent là.
+
+### 5.5 Les rangées
+
+- **Une ligne imprimée = une rangée Markdown.** Chaque ligne garde son texte, même quand un libellé continue sur
+  la ligne suivante : la jonction est dérivée, pas écrite.
+- **Niveau** : un `›` par niveau sous le premier, en tête de la première cellule, suivi d'une espace
+  (`› 03 – …`, `›› 03-31 – …`). Un niveau ne saute pas : une rangée est au plus un niveau sous celle du dessus.
+  C'est ce que la source dit par le retrait, le gras ou le code.
+- **Ligne suivante d'une même rangée** : `+` en tête de la première cellule, suivi d'une espace s'il y a du
+  texte (`+ France`). C'est la forme des PAP et RAP qui impriment deux lignes de montants par action.
+- Le libellé d'une rangée est ce que ses cellules de texte impriment (code et intitulé, même en deux colonnes) ;
+  ses parents sont ceux que donnent les `›`.
+- Une rangée sans montant n'est un groupe que si la rangée suivante est un niveau sous elle.
+- Le rôle (total, sous-total, « dont »), le code (« 03 », « P144 ») et le fait qu'une rangée somme ses enfants
+  ne s'écrivent pas : ils se dérivent du libellé et des montants.
+
+### 5.6 Les cellules
+
+- Le texte **tel qu'imprimé** : `1 234,5`, `(12 000)`, `–`, `n.d.`, `ε`, `1 000 (a)`, `12 %`. Le nombre se lit
+  par un seul lecteur, partagé par tous les outils.
+- Une cellule tient un seul montant. Deux montants lus comme un seul nombre se séparent.
+- Échappements : `\|` pour une barre, `\\` pour une barre oblique inverse, `\›` ou `\+` pour un libellé qui
+  commencerait par ces signes, `<br>` pour un retour à la ligne dans la cellule.
+- Toutes les rangées ont le nombre de cellules de l'en-tête.
+
+## 6. Les tableurs
+
+Un classeur est un document, donc un fichier.
+
+- Chaque onglet commence par un titre à son nom, au plus haut niveau du document, suivi de ses régions de
+  tableau.
+- Une région porte `feuille` et `plage` au lieu de `pages`. Il n'y a pas de marqueur de page.
+- Une cellule porte la valeur enregistrée dans le classeur, pas son affichage arrondi.
+- Les rangées et colonnes masquées ne sont pas écrites.
+
+## 7. Les identifiants de tableau
+
+L'`id` d'un tableau est un nom, pas une position. Celui que donne l'import (`p004-t251` : page 4, à 251 points du
+haut de la page) est figé une fois écrit.
+
+| Modification | `id` |
+| --- | --- |
+| Un tableau manqué est ajouté | Un `id` neuf, de la même forme. Aucun autre ne change. |
+| Un faux tableau est retiré (un encadré pris pour un tableau) | Son `id` disparaît et n'est jamais repris. |
+| Un tableau est coupé en deux | Le premier garde l'`id`, le second en reçoit un neuf. |
+| Deux tableaux sont réunis (un tableau coupé entre deux pages) | Le tableau réuni garde le premier `id` ; le second disparaît. |
+
+La CI vérifie qu'un `id` est unique dans son fichier. Qu'un `id` retiré ne revienne pas relève de la relecture.
+
+## 8. Ce que fait la CI
+
+- **Elle refuse** un fichier que `lire` refuse. `lire` lève `ErreurFormat` avec le numéro de la ligne, entre
+  autres pour : un en-tête YAML mal formé, une clé inconnue ou une clé obligatoire absente ; un erratum
+  incomplet ; une grille hors d'une région ; une région non fermée ; un attribut inconnu ; un `id` absent ou
+  employé deux fois ; `pages` mal formé, ou `pages` et `feuille` ensemble ; une rangée qui n'a pas le nombre
+  de cellules de l'en-tête ; une rangée de séparation mal formée ; un niveau qui saute ; un `+` sans rangée
+  au-dessus ; un commentaire inconnu.
+- **Elle ne dérive rien** dans le dépôt. Les dérivations (valeurs, codes, totaux, rôles des rangées, noms des
+  tableaux, séries) sont celles des outils qui lisent le corpus.
+
+## 9. L'import et les nettoyages
+
+L'import (le parseur de l'atelier, lancé une fois par document) écrit le premier état du fichier, proposé en
+*pull request*. Il applique ces règles, qui changent la mise en page sans changer le texte :
+
+- un tableau coupé entre plusieurs pages est réuni, ses en-têtes répétés retirés ;
+- une cellule d'en-tête qui coiffe toutes les colonnes devient la légende ;
+- le niveau de chaque rangée vient de la structure qu'il a lue (retrait, gras, codes, totaux) ;
+- les niveaux de titre se classent dans l'ordre, et ceux au-delà du sixième se fondent dans le sixième
+  (475 documents du corpus actuel). Seul le nom dérivé d'un tableau (le chemin des titres au-dessus de lui) en
+  est raccourci ;
+- les titres courants des pages intérieures d'un tableau sur plusieurs pages ne sont pas gardés ; le marqueur
+  de la dernière page se réécrit après la région, avec ses titres courants.
+
+Une amélioration qui touche beaucoup de documents (colonnes vides, encadrés pris pour des tableaux) est un
+script qui lit et réécrit le Markdown, lancé une fois et proposé en *pull request* : jamais une règle rejouée sur
+les sources.
+
+## 10. Ce que le format ne garde pas
+
+| Perdu | Conséquence |
+| --- | --- |
+| Positions sur la page, retrait, gras | La structure ne se devine plus de la géométrie : les niveaux `›` et les lignes `+` la disent. |
+| Identifiants des paragraphes | Un renvoi se fait à la page et au titre. |
+| Défauts d'extraction attachés aux cellules | Le fichier se corrige : une cellule = un montant. |
+| Plus de six niveaux de titre | Les niveaux en trop se fondent dans le sixième. |
+
+## Annexe : comment le format a été éprouvé
+
+Avant d'arrêter la v1, la sortie de l'ancien parseur (3 738 documents) a été convertie dans ce format, relue par
+le lecteur strict, puis passée par les mêmes dérivations qu'avant (valeurs, totaux, rangées, noms, schémas de
+famille, enregistrements), sans aucune géométrie. Les séries ont été recalculées des deux côtés et comparées
+point par point.
+
+Sur les 26 documents repères (5 274 tableaux, 15,1 Mo de Markdown) :
+
+| Mesure | Résultat |
+| --- | --- |
+| Documents lus sans erreur | 26 / 26 |
+| Texte des cellules | identique pour les 5 274 tableaux |
+| Étiquetages de famille identiques | 474 / 481 |
+| Série `credits-budgetaires` | 4 884 / 4 884 points identiques |
+| Série `emplois` | 612 / 612 points identiques |
+| Série `indicateurs-performance` | 3 387 / 3 412 points identiques, 25 absents (deux tableaux à en-tête coiffant) |
+| Série `chroniques` | 870 / 1 181 points identiques ; les autres sont rapprochés de la série des dépenses fiscales, absente ici |
+| Série `depenses-fiscales` | 0 / 3 548 : ses enregistrements se lisent aujourd'hui de la géométrie des fiches. Leur texte est dans le Markdown (100 % des intitulés, chiffrages et champs) ; il manque le code qui les relit. |
+
+Sur tout le corpus (3 738 documents, 446 692 tableaux, 1,55 Go de Markdown ; séries non recalculées), tous les
+documents se lisent sans erreur, et 83 911 étiquetages de famille sur 84 801 sont identiques (98,95 %). Les 890
+autres :
+
+| Cause | Étiquetages | Effet |
+| --- | --- | --- |
+| Action ou sous-action codée sans montant : la lecture actuelle en faisait un groupe sans enfant, le Markdown une action | 714 (crédits) | Amélioration ; sans effet sur la série dans les repères. |
+| En-tête qui coiffe plusieurs colonnes : le libellé de colonne devient le chemin entier | 110 lus autrement, 12 perdus | Mêlé. Les schémas doivent lire les chemins. |
+| Objectif d'un indicateur : le titre d'objectif manque à l'extraction | 42 | Mêlé : sur un échantillon, 2 mieux, 1 pire. À corriger dans le Markdown. |
+| Divers | 12 | À relire un par un. |
+
+Une première version de l'import remontait la fin d'un libellé sur la première ligne de sa rangée : elle fondait
+des rangées distinctes (« numérateur » / « dénominateur ») et faisait 408 étiquetages différents de plus. D'où la
+règle de la section 5.5.

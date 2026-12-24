@@ -1,0 +1,118 @@
+"""Le contrat du document (docs/format.md) : ce que le lecteur strict relit, ce qu'il refuse."""
+
+import unittest
+
+from outils import format as fmt
+
+META = {"id": "x", "collection": "c", "titre": "Titre : « deux points »", "source": {"sha256": "ab"},
+        "errata": [{"page": 12, "imprime": "dépences", "correct": "dépenses", "motif": "coquille"}]}
+ENTETE = "---\nid: x\ncollection: c\ntitre: T\nsource:\n  sha256: ab\n"
+
+TABLEAU = {
+    "id": "p012-t243",
+    "pages": [12, 13],
+    "unite": "(en euros)",
+    "chemins": [["Action"], ["AE", "2017"], ["AE", "2018 | révisé"]],
+    "lignes": [
+        ["144 – Environnement", "1 531", "1 443"],
+        ["", "1 429", "1 435"],
+        ["03 – Renseignement", "(324)", "–"],
+        ["+ signe", "n.d.", "12\n%"],
+    ],
+    "notes": ["(*) Hors fonds de concours."],
+}
+
+
+def document(md_tableau):
+    return fmt.ecrire_document(
+        META,
+        [
+            {
+                "type": "page",
+                "page": 12,
+                "hors_flux": [("entete-page", "Programme 144")],
+            },
+            {"type": "titre", "niveau": 2, "texte": "Crédits"},
+            {"type": "tableau", "md": md_tableau},
+        ],
+    )
+
+
+class TestFormatMarkdown(unittest.TestCase):
+    def test_aller_retour(self):
+        md = fmt.ecrire_tableau(
+            TABLEAU,
+            legende="Récapitulation",
+            niveaux=[(1, False), (1, True), (2, False), (2, False)],
+        )
+        meta, blocs = fmt.lire(document(md))
+        self.assertEqual(meta, META)
+        self.assertEqual(
+            [b["type"] for b in blocs],
+            ["entete-page", "titre", "paragraphe", "tableau", "paragraphe"],
+        )
+        t = blocs[3]["tableau"]
+        self.assertEqual(t["pages"], [12, 13])
+        self.assertEqual(t["unite"], "(en euros)")
+        self.assertEqual(t["chemins"], TABLEAU["chemins"])
+        self.assertEqual(t["lignes"], TABLEAU["lignes"])
+        self.assertEqual(
+            [r["chemin"] for r in t["rangees"]],
+            [
+                ["144 – Environnement"],
+                ["144 – Environnement"],
+                ["144 – Environnement", "03 – Renseignement"],
+                ["144 – Environnement", "+ signe"],
+            ],
+        )
+        self.assertEqual([r.get("ligne") for r in t["rangees"]], [1, 2, None, None])
+        self.assertEqual(blocs[2]["legende_de"], "p012-t243")
+        self.assertEqual(blocs[4]["note_de"], "p012-t243")
+
+    def refus(self, md, morceau, entete=ENTETE + "---\n"):
+        with self.assertRaises(fmt.ErreurFormat) as e:
+            fmt.lire(entete + md)
+        self.assertIn(morceau, str(e.exception))
+
+    def test_refus(self):
+        grille = "| A | B |\n| --- | --- |\n"
+        self.refus(grille, "région")
+        self.refus(
+            "<!-- tableau id=t1 -->\n" + grille + "| 1 |\n<!-- /tableau -->",
+            "1 cellules au lieu de 2",
+        )
+        self.refus(
+            "<!-- tableau id=t1 -->\n"
+            + grille
+            + "| a | 1 |\n| ›› b | 2 |\n<!-- /tableau -->",
+            "niveau 3",
+        )
+        self.refus(
+            "<!-- tableau id=t1 -->\n" + grille + "| + | 1 |\n<!-- /tableau -->",
+            "« + »",
+        )
+        self.refus(
+            "<!-- tableau id=t1 forme=x -->\n" + grille + "<!-- /tableau -->",
+            "attribut inconnu",
+        )
+        self.refus("<!-- tableau pages=1 -->\n" + grille + "<!-- /tableau -->", "un id")
+        self.refus("<!-- tableau id=t1 -->\n" + grille, "non fermée")
+        self.refus(
+            "<!-- tableau id=t1 -->\n| A |\n| -- |\n<!-- /tableau -->", "sépare l'en-tête"
+        )
+        self.refus("<!-- autre -->", "commentaire inconnu")
+        self.refus(
+            "<!-- tableau id=t1 pages=1 feuille=A -->\n" + grille + "<!-- /tableau -->", "pas les deux"
+        )
+        self.refus("", "en-tête YAML", entete="")
+        self.refus("", "clé d'en-tête inconnue : forme", entete=ENTETE + "forme: x\n---\n")
+        self.refus("", "obligatoire absente : collection", entete="---\nid: x\ntitre: T\nsource: {sha256: ab}\n---\n")
+        self.refus("", "sha256", entete="---\nid: x\ncollection: c\ntitre: T\nsource: {url: u}\n---\n")
+        self.refus(
+            "", "erratum 1 : motif manquant",
+            entete=ENTETE + "errata:\n  - {page: 3, imprime: a, correct: b}\n---\n",
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()
