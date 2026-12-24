@@ -342,29 +342,25 @@ Soit un montant total de ressources disponibles en recettes de 3 680,69 M€.
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p018-t169 pages=18 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
-| + | 2 916 948 530 | -45,82 % |  | 2 916 948 530 | -45,82 % |  |
-| + | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
-| + | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
-| + | 2 916 948 530 | -45,82 % |  | 2 916 948 530 | -45,82 % |  |
-| + | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
-| + | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
-| 732 – Désendettement de l'État et |  |  |  |  |  |  |
-| › d'établissements publics de l'État | 95 813 812 |  |  | 95 813 812 |  |  |
-| › |  | -100,00 % |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 95 813 812 | -100,00 % |  | 95 813 812 | -100,00 % |  |
-| Totaux | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
-| + | 3 012 762 342 | -44,04 % |  | 3 012 762 342 | -44,04 % |  |
-| + | 2 916 948 530 | -3,18 % |  | 2 916 948 530 | -3,18 % |  |
-| + | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
+<!-- tableau id=p018-t169 pages=18 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | LFI 2026 | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
+| + | PLF 2027 | 2 916 948 530 | -45,82 % |  | 2 916 948 530 | -45,82 % |  |
+| + | Prévision indicative 2028 | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
+| + | Prévision indicative 2029 | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
+| + | PLF 2027 | 2 916 948 530 | -45,82 % |  | 2 916 948 530 | -45,82 % |  |
+| + | Prévision indicative 2028 | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
+| + | Prévision indicative 2029 | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
+| 732 – Désendettement de l'État et |  |  |  |  |  |  |  |
+| + d'établissements publics de l'État | PLF 2027 | 95 813 812 |  |  | 95 813 812 |  |  |
+| + | Prévision indicative 2028 |  | -100,00 % |  |  | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | PLF 2027 | 95 813 812 | -100,00 % |  | 95 813 812 | -100,00 % |  |
+| Totaux | LFI 2026 | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
+| + | PLF 2027 | 3 012 762 342 | -44,04 % |  | 3 012 762 342 | -44,04 % |  |
+| + | Prévision indicative 2028 | 2 916 948 530 | -3,18 % |  | 2 916 948 530 | -3,18 % |  |
+| + | Prévision indicative 2029 | 2 916 948 530 |  |  | 2 916 948 530 |  |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->

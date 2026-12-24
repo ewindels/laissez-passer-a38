@@ -301,53 +301,53 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de l
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 751 – Structures et dispositifs de sécurité routière | 339 950 000 |  |  | 339 950 000 |  |  |
-| + | 339 640 000 | -0,09 % |  | 339 640 000 | -0,09 % |  |
-| + | 339 640 000 |  |  | 339 640 000 |  |  |
-| + | 339 640 000 |  |  | 339 640 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 265 200 000 |  |  | 265 200 000 |  |  |
-| + | 264 890 000 | -0,12 % |  | 264 890 000 | -0,12 % |  |
-| + | 264 890 000 |  |  | 264 890 000 |  |  |
-| + | 264 890 000 |  |  | 264 890 000 |  |  |
-| › Titre 5 – Dépenses d’investissement | 74 750 000 |  |  | 74 750 000 |  |  |
-| + | 74 750 000 |  |  | 74 750 000 |  |  |
-| + | 74 750 000 |  |  | 74 750 000 |  |  |
-| + | 74 750 000 |  |  | 74 750 000 |  |  |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000 |  |  | 26 200 000 |  |  |
-| + | 26 200 000 |  |  | 26 200 000 |  |  |
-| + | 26 200 000 |  |  | 26 200 000 |  |  |
-| + | 26 200 000 |  |  | 26 200 000 |  |  |
-| Titre 3 – Dépenses de fonctionnement | 25 200 000 |  |  | 25 200 000 |  |  |
-| + | 25 200 000 |  |  | 25 200 000 |  |  |
-| + | 25 200 000 |  |  | 25 200 000 |  |  |
-| + | 25 200 000 |  |  | 25 200 000 |  |  |
-| Titre 5 – Dépenses d’investissement | 1 000 000 |  |  | 1 000 000 |  |  |
-| + | 1 000 000 |  |  | 1 000 000 |  |  |
-| + | 1 000 000 |  |  | 1 000 000 |  |  |
-| Titre 7 – Dépenses d’opérations financières | 1 000 000 | -100,00 % |  | 1 000 000 | -100,00 % |  |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | 656 441 463 |  |  | 656 441 463 |  |  |
-| + | 666 844 266 | \+1,58 % |  | 666 844 266 | \+1,58 % |  |
-| + commun, de la sécurité et de la circulation routières | 666 844 266 |  |  | 666 844 266 |  |  |
-| + | 666 844 266 |  |  | 666 844 266 |  |  |
-| › Titre 6 – Dépenses d’intervention | 656 441 463 |  |  | 656 441 463 |  |  |
-| + | 666 844 266 | \+1,58 % |  | 666 844 266 | \+1,58 % |  |
-| + | 666 844 266 |  |  | 666 844 266 |  |  |
-| + | 666 844 266 |  |  | 666 844 266 |  |  |
-| 755 – Désendettement de l'État | 618 165 071 |  |  | 618 165 071 |  |  |
-| + | 627 390 199 | \+1,49 % |  | 627 390 199 | \+1,49 % |  |
-| + | 627 390 199 |  |  | 627 390 199 |  |  |
-| + | 627 390 199 |  |  | 627 390 199 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 618 165 071 |  |  | 618 165 071 |  |  |
-| + | 627 390 199 | \+1,49 % |  | 627 390 199 | \+1,49 % |  |
-| + | 627 390 199 |  |  | 627 390 199 |  |  |
-| + | 627 390 199 |  |  | 627 390 199 |  |  |
-| Totaux | 1 640 756 534 |  |  | 1 640 756 534 |  |  |
-| + | 1 660 074 465 | \+1,18 % |  | 1 660 074 465 | \+1,18 % |  |
-| + | 1 660 074 465 |  |  | 1 660 074 465 |  |  |
-| + | 1 660 074 465 |  |  | 1 660 074 465 |  |  |
+<!-- tableau id=p013-t250 pages=13 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 751 – Structures et dispositifs de sécurité routière | LFI 2023 | 339 950 000 |  |  | 339 950 000 |  |  |
+| + | PLF 2024 | 339 640 000 | -0,09 % |  | 339 640 000 | -0,09 % |  |
+| + | Prévision indicative 2025 | 339 640 000 |  |  | 339 640 000 |  |  |
+| + | Prévision indicative 2026 | 339 640 000 |  |  | 339 640 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 265 200 000 |  |  | 265 200 000 |  |  |
+| + | PLF 2024 | 264 890 000 | -0,12 % |  | 264 890 000 | -0,12 % |  |
+| + | Prévision indicative 2025 | 264 890 000 |  |  | 264 890 000 |  |  |
+| + | Prévision indicative 2026 | 264 890 000 |  |  | 264 890 000 |  |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2023 | 74 750 000 |  |  | 74 750 000 |  |  |
+| + | PLF 2024 | 74 750 000 |  |  | 74 750 000 |  |  |
+| + | Prévision indicative 2025 | 74 750 000 |  |  | 74 750 000 |  |  |
+| + | Prévision indicative 2026 | 74 750 000 |  |  | 74 750 000 |  |  |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | LFI 2023 | 26 200 000 |  |  | 26 200 000 |  |  |
+| + | PLF 2024 | 26 200 000 |  |  | 26 200 000 |  |  |
+| + | Prévision indicative 2025 | 26 200 000 |  |  | 26 200 000 |  |  |
+| + | Prévision indicative 2026 | 26 200 000 |  |  | 26 200 000 |  |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2023 | 25 200 000 |  |  | 25 200 000 |  |  |
+| + | PLF 2024 | 25 200 000 |  |  | 25 200 000 |  |  |
+| + | Prévision indicative 2025 | 25 200 000 |  |  | 25 200 000 |  |  |
+| + | Prévision indicative 2026 | 25 200 000 |  |  | 25 200 000 |  |  |
+| Titre 5 – Dépenses d’investissement | PLF 2024 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | Prévision indicative 2025 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | Prévision indicative 2026 | 1 000 000 |  |  | 1 000 000 |  |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2023 | 1 000 000 | -100,00 % |  | 1 000 000 | -100,00 % |  |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en | LFI 2023 | 656 441 463 |  |  | 656 441 463 |  |  |
+| + | PLF 2024 | 666 844 266 | \+1,58 % |  | 666 844 266 | \+1,58 % |  |
+| + commun, de la sécurité et de la circulation routières | Prévision indicative 2025 | 666 844 266 |  |  | 666 844 266 |  |  |
+| + | Prévision indicative 2026 | 666 844 266 |  |  | 666 844 266 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 656 441 463 |  |  | 656 441 463 |  |  |
+| + | PLF 2024 | 666 844 266 | \+1,58 % |  | 666 844 266 | \+1,58 % |  |
+| + | Prévision indicative 2025 | 666 844 266 |  |  | 666 844 266 |  |  |
+| + | Prévision indicative 2026 | 666 844 266 |  |  | 666 844 266 |  |  |
+| 755 – Désendettement de l'État | LFI 2023 | 618 165 071 |  |  | 618 165 071 |  |  |
+| + | PLF 2024 | 627 390 199 | \+1,49 % |  | 627 390 199 | \+1,49 % |  |
+| + | Prévision indicative 2025 | 627 390 199 |  |  | 627 390 199 |  |  |
+| + | Prévision indicative 2026 | 627 390 199 |  |  | 627 390 199 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 618 165 071 |  |  | 618 165 071 |  |  |
+| + | PLF 2024 | 627 390 199 | \+1,49 % |  | 627 390 199 | \+1,49 % |  |
+| + | Prévision indicative 2025 | 627 390 199 |  |  | 627 390 199 |  |  |
+| + | Prévision indicative 2026 | 627 390 199 |  |  | 627 390 199 |  |  |
+| Totaux | LFI 2023 | 1 640 756 534 |  |  | 1 640 756 534 |  |  |
+| + | PLF 2024 | 1 660 074 465 | \+1,18 % |  | 1 660 074 465 | \+1,18 % |  |
+| + | Prévision indicative 2025 | 1 660 074 465 |  |  | 1 660 074 465 |  |  |
+| + | Prévision indicative 2026 | 1 660 074 465 |  |  | 1 660 074 465 |  |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -1346,23 +1346,23 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p043-t227 pages=43 -->
+<!-- tableau id=p043-t227 pages=43 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 25 200 000 |  | 25 200 000 |  |
-| + | 25 200 000 |  | 25 200 000 |  |
-| + | 25 200 000 |  | 25 200 000 |  |
-| + | 25 200 000 |  | 25 200 000 |  |
-| 5 - Dépenses d’investissement | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| + | 1 000 000 |  | 1 000 000 |  |
-| 7 - Dépenses d’opérations financières | 1 000 000 |  | 1 000 000 |  |
-| Totaux | 26 200 000 |  | 26 200 000 |  |
-| + | 26 200 000 |  | 26 200 000 |  |
-| + | 26 200 000 |  | 26 200 000 |  |
-| + | 26 200 000 |  | 26 200 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 25 200 000 |  | 25 200 000 |  |
+| + | PLF 2024 | 25 200 000 |  | 25 200 000 |  |
+| + | Prévision indicative 2025 | 25 200 000 |  | 25 200 000 |  |
+| + | Prévision indicative 2026 | 25 200 000 |  | 25 200 000 |  |
+| 5 - Dépenses d’investissement | PLF 2024 | 1 000 000 |  | 1 000 000 |  |
+| + | Prévision indicative 2025 | 1 000 000 |  | 1 000 000 |  |
+| + | Prévision indicative 2026 | 1 000 000 |  | 1 000 000 |  |
+| 7 - Dépenses d’opérations financières | LFI 2023 | 1 000 000 |  | 1 000 000 |  |
+| Totaux | LFI 2023 | 26 200 000 |  | 26 200 000 |  |
+| + | PLF 2024 | 26 200 000 |  | 26 200 000 |  |
+| + | Prévision indicative 2025 | 26 200 000 |  | 26 200 000 |  |
+| + | Prévision indicative 2026 | 26 200 000 |  | 26 200 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024

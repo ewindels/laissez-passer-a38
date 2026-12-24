@@ -263,45 +263,45 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p011-t346 pages=11 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | 1 832 613 254 |  | 30 451 345 | 1 839 320 397 |  | 30 451 345 |
-| + | 1 826 156 624 | -0,35 % | 21 874 000 | 1 835 316 624 | -0,22 % | 21 874 000 |
-| › Nation | 1 729 437 840 | -5,30 % |  | 1 733 527 840 | -5,55 % |  |
-| + | 1 574 223 214 | -8,97 % |  | 1 574 223 214 | -9,19 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 111 324 874 |  | 30 237 536 | 111 292 017 |  | 30 237 536 |
-| + | 131 245 794 | \+17,89 % | 21 649 000 | 131 245 794 | \+17,93 % | 21 649 000 |
-| + | 105 030 851 | -19,97 % |  | 105 030 851 | -19,97 % |  |
-| + | 105 312 195 | \+0,27 % |  | 105 312 195 | \+0,27 % |  |
-| › Titre 5 – Dépenses d’investissement |  |  |  | 6 740 000 |  |  |
-| + | 220 000 |  |  | 9 380 000 | \+39,17 % |  |
-| + |  | -100,00 % |  | 4 090 000 | -56,40 % |  |
-| › |  |  |  |  | -100,00 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 721 288 380 |  | 213 809 | 1 721 288 380 |  | 213 809 |
-| + | 1 694 690 830 | -1,55 % | 225 000 | 1 694 690 830 | -1,55 % | 225 000 |
-| + | 1 624 406 989 | -4,15 % |  | 1 624 406 989 | -4,15 % |  |
-| + | 1 468 911 019 | -9,57 % |  | 1 468 911 019 | -9,57 % |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | 91 551 101 |  |  | 91 551 101 |  |  |
-| + | 88 140 835 | -3,72 % |  | 88 140 835 | -3,72 % |  |
-| + seconde guerre mondiale | 86 484 699 | -1,88 % |  | 86 484 699 | -1,88 % |  |
-| + | 83 737 055 | -3,18 % |  | 83 737 055 | -3,18 % |  |
-| › Titre 2 – Dépenses de personnel | 1 441 930 |  |  | 1 441 930 |  |  |
-| + | 1 467 031 | \+1,74 % |  | 1 467 031 | \+1,74 % |  |
-| + | 1 543 635 | \+5,22 % |  | 1 543 635 | \+5,22 % |  |
-| + | 1 569 585 | \+1,68 % |  | 1 569 585 | \+1,68 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 482 210 |  |  | 482 210 |  |  |
-| + | 474 078 | -1,69 % |  | 474 078 | -1,69 % |  |
-| + | 469 273 | -1,01 % |  | 469 273 | -1,01 % |  |
-| + | 464 561 | -1,00 % |  | 464 561 | -1,00 % |  |
-| › Titre 6 – Dépenses d’intervention | 89 626 961 |  |  | 89 626 961 |  |  |
-| + | 86 199 726 | -3,82 % |  | 86 199 726 | -3,82 % |  |
-| + | 84 471 791 | -2,00 % |  | 84 471 791 | -2,00 % |  |
-| + | 81 702 909 | -3,28 % |  | 81 702 909 | -3,28 % |  |
-| Totaux | 1 924 164 355 |  | 30 451 345 | 1 930 871 498 |  | 30 451 345 |
-| + | 1 914 297 459 | -0,51 % | 21 874 000 | 1 923 457 459 | -0,38 % | 21 874 000 |
-| + | 1 815 922 539 | -5,14 % |  | 1 820 012 539 | -5,38 % |  |
-| + | 1 657 960 269 | -8,70 % |  | 1 657 960 269 | -8,90 % |  |
+<!-- tableau id=p011-t346 pages=11 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2023 | 1 832 613 254 |  | 30 451 345 | 1 839 320 397 |  | 30 451 345 |
+| + | PLF 2024 | 1 826 156 624 | -0,35 % | 21 874 000 | 1 835 316 624 | -0,22 % | 21 874 000 |
+| + Nation | Prévision indicative 2025 | 1 729 437 840 | -5,30 % |  | 1 733 527 840 | -5,55 % |  |
+| + | Prévision indicative 2026 | 1 574 223 214 | -8,97 % |  | 1 574 223 214 | -9,19 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 111 324 874 |  | 30 237 536 | 111 292 017 |  | 30 237 536 |
+| + | PLF 2024 | 131 245 794 | \+17,89 % | 21 649 000 | 131 245 794 | \+17,93 % | 21 649 000 |
+| + | Prévision indicative 2025 | 105 030 851 | -19,97 % |  | 105 030 851 | -19,97 % |  |
+| + | Prévision indicative 2026 | 105 312 195 | \+0,27 % |  | 105 312 195 | \+0,27 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2023 |  |  |  | 6 740 000 |  |  |
+| + | PLF 2024 | 220 000 |  |  | 9 380 000 | \+39,17 % |  |
+| + | Prévision indicative 2025 |  | -100,00 % |  | 4 090 000 | -56,40 % |  |
+| + | Prévision indicative 2026 |  |  |  |  | -100,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 1 721 288 380 |  | 213 809 | 1 721 288 380 |  | 213 809 |
+| + | PLF 2024 | 1 694 690 830 | -1,55 % | 225 000 | 1 694 690 830 | -1,55 % | 225 000 |
+| + | Prévision indicative 2025 | 1 624 406 989 | -4,15 % |  | 1 624 406 989 | -4,15 % |  |
+| + | Prévision indicative 2026 | 1 468 911 019 | -9,57 % |  | 1 468 911 019 | -9,57 % |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | LFI 2023 | 91 551 101 |  |  | 91 551 101 |  |  |
+| + | PLF 2024 | 88 140 835 | -3,72 % |  | 88 140 835 | -3,72 % |  |
+| + seconde guerre mondiale | Prévision indicative 2025 | 86 484 699 | -1,88 % |  | 86 484 699 | -1,88 % |  |
+| + | Prévision indicative 2026 | 83 737 055 | -3,18 % |  | 83 737 055 | -3,18 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2023 | 1 441 930 |  |  | 1 441 930 |  |  |
+| + | PLF 2024 | 1 467 031 | \+1,74 % |  | 1 467 031 | \+1,74 % |  |
+| + | Prévision indicative 2025 | 1 543 635 | \+5,22 % |  | 1 543 635 | \+5,22 % |  |
+| + | Prévision indicative 2026 | 1 569 585 | \+1,68 % |  | 1 569 585 | \+1,68 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2023 | 482 210 |  |  | 482 210 |  |  |
+| + | PLF 2024 | 474 078 | -1,69 % |  | 474 078 | -1,69 % |  |
+| + | Prévision indicative 2025 | 469 273 | -1,01 % |  | 469 273 | -1,01 % |  |
+| + | Prévision indicative 2026 | 464 561 | -1,00 % |  | 464 561 | -1,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2023 | 89 626 961 |  |  | 89 626 961 |  |  |
+| + | PLF 2024 | 86 199 726 | -3,82 % |  | 86 199 726 | -3,82 % |  |
+| + | Prévision indicative 2025 | 84 471 791 | -2,00 % |  | 84 471 791 | -2,00 % |  |
+| + | Prévision indicative 2026 | 81 702 909 | -3,28 % |  | 81 702 909 | -3,28 % |  |
+| Totaux | LFI 2023 | 1 924 164 355 |  | 30 451 345 | 1 930 871 498 |  | 30 451 345 |
+| + | PLF 2024 | 1 914 297 459 | -0,51 % | 21 874 000 | 1 923 457 459 | -0,38 % | 21 874 000 |
+| + | Prévision indicative 2025 | 1 815 922 539 | -5,14 % |  | 1 820 012 539 | -5,38 % |  |
+| + | Prévision indicative 2026 | 1 657 960 269 | -8,70 % |  | 1 657 960 269 | -8,90 % |  |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -944,26 +944,26 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p028-t227 pages=28 -->
+<!-- tableau id=p028-t227 pages=28 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 111 324 874 | 30 237 536 | 111 292 017 | 30 237 536 |
-| + | 131 245 794 | 21 649 000 | 131 245 794 | 21 649 000 |
-| + | 105 030 851 |  | 105 030 851 |  |
-| + | 105 312 195 |  | 105 312 195 |  |
-| 5 - Dépenses d’investissement |  |  | 6 740 000 |  |
-| + | 220 000 |  | 9 380 000 |  |
-| + |  |  | 4 090 000 |  |
-| 6 - Dépenses d’intervention | 1 721 288 380 | 213 809 | 1 721 288 380 | 213 809 |
-| + | 1 694 690 830 | 225 000 | 1 694 690 830 | 225 000 |
-| + | 1 624 406 989 |  | 1 624 406 989 |  |
-| + | 1 468 911 019 |  | 1 468 911 019 |  |
-| Totaux | 1 832 613 254 | 30 451 345 | 1 839 320 397 | 30 451 345 |
-| + | 1 826 156 624 | 21 874 000 | 1 835 316 624 | 21 874 000 |
-| + | 1 729 437 840 |  | 1 733 527 840 |  |
-| + | 1 574 223 214 |  | 1 574 223 214 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2023 | 111 324 874 | 30 237 536 | 111 292 017 | 30 237 536 |
+| + | PLF 2024 | 131 245 794 | 21 649 000 | 131 245 794 | 21 649 000 |
+| + | Prévision indicative 2025 | 105 030 851 |  | 105 030 851 |  |
+| + | Prévision indicative 2026 | 105 312 195 |  | 105 312 195 |  |
+| 5 - Dépenses d’investissement | LFI 2023 |  |  | 6 740 000 |  |
+| + | PLF 2024 | 220 000 |  | 9 380 000 |  |
+| + | Prévision indicative 2025 |  |  | 4 090 000 |  |
+| 6 - Dépenses d’intervention | LFI 2023 | 1 721 288 380 | 213 809 | 1 721 288 380 | 213 809 |
+| + | PLF 2024 | 1 694 690 830 | 225 000 | 1 694 690 830 | 225 000 |
+| + | Prévision indicative 2025 | 1 624 406 989 |  | 1 624 406 989 |  |
+| + | Prévision indicative 2026 | 1 468 911 019 |  | 1 468 911 019 |  |
+| Totaux | LFI 2023 | 1 832 613 254 | 30 451 345 | 1 839 320 397 | 30 451 345 |
+| + | PLF 2024 | 1 826 156 624 | 21 874 000 | 1 835 316 624 | 21 874 000 |
+| + | Prévision indicative 2025 | 1 729 437 840 |  | 1 733 527 840 |  |
+| + | Prévision indicative 2026 | 1 574 223 214 |  | 1 574 223 214 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024

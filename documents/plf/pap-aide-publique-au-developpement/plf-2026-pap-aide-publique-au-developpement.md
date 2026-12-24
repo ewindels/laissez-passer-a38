@@ -237,61 +237,60 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p011-t169 pages=11 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| 110 – Aide économique et financière au développement | 2 461 229 419 |  |  | 1 512 674 817 |  |  |
-| + | 1 352 435 000 | -45,05 % |  | 1 289 107 524 | -14,78 % |  |
-| + | 733 700 000 | -45,75 % |  | 1 175 319 919 | -8,83 % |  |
-| + | 1 407 100 000 | \+91,78 % |  | 1 021 094 888 | -13,12 % |  |
-| Titre 3 – Dépenses de fonctionnement | 8 930 000 |  |  | 8 930 000 |  |  |
-| + | 8 430 000 | -5,60 % |  | 8 430 000 | -5,60 % |  |
-| + | 8 430 000 |  |  | 8 430 000 |  |  |
-| + | 8 430 000 |  |  | 8 430 000 |  |  |
-| Titre 6 – Dépenses d’intervention | 1 280 299 419 |  |  | 884 716 323 |  |  |
-| + | 1 054 305 000 | -17,65 % |  | 890 897 412 | \+0,70 % |  |
-| + | 705 270 000 | -33,11 % |  | 882 297 071 | -0,97 % |  |
-| + | 598 670 000 | -15,11 % |  | 666 092 038 | -24,50 % |  |
-| Titre 7 – Dépenses d’opérations financières | 1 172 000 000 289 700 000 20 000 000 800 000 000 | -75,28 % -93,10 % +3 900,00 % |  | 619 028 494 389 780 112 284 592 848 346 572 850 | -37,03 % -26,99 % +21,78 % |  |
-| 365 – Renforcement des fonds propres de l'Agence française de développement | 145 000 000 |  |  | 145 000 000 |  |  |
-| + | 100 000 000 | -31,03 % |  | 100 000 000 | -31,03 % |  |
-| + | 100 000 000 |  |  | 100 000 000 |  |  |
-| + | 90 000 000 | -10,00 % |  | 90 000 000 | -10,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 145 000 000 |  |  | 145 000 000 |  |  |
-| + | 100 000 000 | -31,03 % |  | 100 000 000 | -31,03 % |  |
-| + | 100 000 000 |  |  | 100 000 000 |  |  |
-| + | 90 000 000 | -10,00 % |  | 90 000 000 | -10,00 % |  |
-| 209 – Solidarité à l'égard des pays en développement | 1 748 068 051 |  |  | 1 976 928 976 |  |  |
-| + | 1 129 960 856 | -35,36 % |  | 1 541 928 976 | -22,00 % |  |
-| + | 1 036 778 666 | -8,25 % |  | 1 410 291 462 | -8,54 % |  |
-| + | 1 007 070 439 | -2,87 % |  | 1 302 129 521 | -7,67 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 3 550 000 |  |  | 9 800 000 |  |  |
-| + | 3 496 972 | -1,49 % |  | 11 107 659 | \+13,34 % |  |
-| + | 550 000 | -84,27 % |  | 7 443 323 | -32,99 % |  |
-| + | 550 000 |  |  | 7 443 323 |  |  |
-| › Titre 6 – Dépenses d’intervention | 1 744 518 051 |  |  | 1 967 128 976 |  |  |
-| + | 1 126 463 884 | -35,43 % |  | 1 530 821 317 | -22,18 % |  |
-| + | 1 036 228 666 | -8,01 % |  | 1 402 848 139 | -8,36 % |  |
-| + | 1 006 520 439 | -2,87 % |  | 1 294 686 198 | -7,71 % |  |
-| 370 – Restitution des « biens mal acquis » | 32 000 000 |  |  |  |  |  |
-|  |  | -100,00 % |  |  |  |  |
-| › Titre 6 – Dépenses d’intervention | 32 000 000 | -100,00 % |  |  |  |  |
-| 384 – Fonds de solidarité pour le développement | 738 000 000 |  |  | 738 000 000 |  |  |
-| + | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
-| + | 231 648 274 | -87,44 % |  | 738 000 000 |  |  |
-| + | 602 615 430 | \+160,14 % |  | 738 000 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 738 000 000 |  |  | 738 000 000 |  |  |
-| + | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
-| + | 231 648 274 | -87,44 % |  | 738 000 000 |  |  |
-| + | 602 615 430 | \+160,14 % |  | 738 000 000 |  |  |
-| Totaux | 5 124 297 470 |  |  | 4 372 603 793 |  |  |
-| + | 4 426 081 560 | -13,63 % |  | 3 669 036 500 | -16,09 % |  |
-| + | 2 102 126 940 | -52,51 % |  | 3 423 611 381 | -6,69 % |  |
-| + | 3 106 785 869 | \+47,79 % |  | 3 151 224 409 | -7,96 % |  |
+<!-- tableau id=p011-t169 pages=11 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | LFI 2025 | 2 461 229 419 |  |  | 1 512 674 817 |  |  |
+| + | PLF 2026 | 1 352 435 000 | -45,05 % |  | 1 289 107 524 | -14,78 % |  |
+| + | Prévision indicative 2027 | 733 700 000 | -45,75 % |  | 1 175 319 919 | -8,83 % |  |
+| + | Prévision indicative 2028 | 1 407 100 000 | \+91,78 % |  | 1 021 094 888 | -13,12 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2025 | 8 930 000 |  |  | 8 930 000 |  |  |
+| + | PLF 2026 | 8 430 000 | -5,60 % |  | 8 430 000 | -5,60 % |  |
+| + | Prévision indicative 2027 | 8 430 000 |  |  | 8 430 000 |  |  |
+| + | Prévision indicative 2028 | 8 430 000 |  |  | 8 430 000 |  |  |
+| Titre 6 – Dépenses d’intervention | LFI 2025 | 1 280 299 419 |  |  | 884 716 323 |  |  |
+| + | PLF 2026 | 1 054 305 000 | -17,65 % |  | 890 897 412 | \+0,70 % |  |
+| + | Prévision indicative 2027 | 705 270 000 | -33,11 % |  | 882 297 071 | -0,97 % |  |
+| + | Prévision indicative 2028 | 598 670 000 | -15,11 % |  | 666 092 038 | -24,50 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2025 | 1 172 000 000 |  |  | 619 028 494 |  |  |
+| + | PLF 2026 | 289 700 000 | -75,28 % |  | 389 780 112 | -37,03 % |  |
+| + | Prévision indicative 2027 | 20 000 000 | -93,10 % |  | 284 592 848 | -26,99 % |  |
+| + | Prévision indicative 2028 | 800 000 000 | \+3 900,00 % |  | 346 572 850 | \+21,78 % |  |
+| 365 – Renforcement des fonds propres de l'Agence française de développement | LFI 2025 | 145 000 000 |  |  | 145 000 000 |  |  |
+| + | PLF 2026 | 100 000 000 | -31,03 % |  | 100 000 000 | -31,03 % |  |
+| + | Prévision indicative 2027 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2028 | 90 000 000 | -10,00 % |  | 90 000 000 | -10,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2025 | 145 000 000 |  |  | 145 000 000 |  |  |
+| + | PLF 2026 | 100 000 000 | -31,03 % |  | 100 000 000 | -31,03 % |  |
+| + | Prévision indicative 2027 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2028 | 90 000 000 | -10,00 % |  | 90 000 000 | -10,00 % |  |
+| 209 – Solidarité à l'égard des pays en développement | LFI 2025 | 1 748 068 051 |  |  | 1 976 928 976 |  |  |
+| + | PLF 2026 | 1 129 960 856 | -35,36 % |  | 1 541 928 976 | -22,00 % |  |
+| + | Prévision indicative 2027 | 1 036 778 666 | -8,25 % |  | 1 410 291 462 | -8,54 % |  |
+| + | Prévision indicative 2028 | 1 007 070 439 | -2,87 % |  | 1 302 129 521 | -7,67 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 3 550 000 |  |  | 9 800 000 |  |  |
+| + | PLF 2026 | 3 496 972 | -1,49 % |  | 11 107 659 | \+13,34 % |  |
+| + | Prévision indicative 2027 | 550 000 | -84,27 % |  | 7 443 323 | -32,99 % |  |
+| + | Prévision indicative 2028 | 550 000 |  |  | 7 443 323 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 1 744 518 051 |  |  | 1 967 128 976 |  |  |
+| + | PLF 2026 | 1 126 463 884 | -35,43 % |  | 1 530 821 317 | -22,18 % |  |
+| + | Prévision indicative 2027 | 1 036 228 666 | -8,01 % |  | 1 402 848 139 | -8,36 % |  |
+| + | Prévision indicative 2028 | 1 006 520 439 | -2,87 % |  | 1 294 686 198 | -7,71 % |  |
+| 370 – Restitution des « biens mal acquis » | LFI 2025 | 32 000 000 |  |  |  |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 32 000 000 | -100,00 % |  |  |  |  |
+| 384 – Fonds de solidarité pour le développement | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
+| + | PLF 2026 | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
+| + | Prévision indicative 2027 | 231 648 274 | -87,44 % |  | 738 000 000 |  |  |
+| + | Prévision indicative 2028 | 602 615 430 | \+160,14 % |  | 738 000 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 738 000 000 |  |  | 738 000 000 |  |  |
+| + | PLF 2026 | 1 843 685 704 | \+149,82 % |  | 738 000 000 |  |  |
+| + | Prévision indicative 2027 | 231 648 274 | -87,44 % |  | 738 000 000 |  |  |
+| + | Prévision indicative 2028 | 602 615 430 | \+160,14 % |  | 738 000 000 |  |  |
+| Totaux | LFI 2025 | 5 124 297 470 |  |  | 4 372 603 793 |  |  |
+| + | PLF 2026 | 4 426 081 560 | -13,63 % |  | 3 669 036 500 | -16,09 % |  |
+| + | Prévision indicative 2027 | 2 102 126 940 | -52,51 % |  | 3 423 611 381 | -6,69 % |  |
+| + | Prévision indicative 2028 | 3 106 785 869 | \+47,79 % |  | 3 151 224 409 | -7,96 % |  |
 <!-- /tableau -->
 
 <!-- p. 12 -->

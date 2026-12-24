@@ -434,67 +434,67 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p017-t250 pages=17-18 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 841 – France Télévisions | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
-| + | 2 523 106 868 | \+3,81 % |  | 2 523 106 868 | \+3,81 % |  |
-| + | 2 573 181 006 | \+1,98 % |  | 2 573 181 006 | \+1,98 % |  |
-| + | 2 609 665 464 | \+1,42 % |  | 2 609 665 464 | \+1,42 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
-| + | 2 523 106 868 | \+3,81 % |  | 2 523 106 868 | \+3,81 % |  |
-| + | 2 573 181 006 | \+1,98 % |  | 2 573 181 006 | \+1,98 % |  |
-| + | 2 609 665 464 | \+1,42 % |  | 2 609 665 464 | \+1,42 % |  |
-| 842 – ARTE France | 303 464 377 |  |  | 303 464 377 |  |  |
-| + | 293 602 353 | -3,25 % |  | 293 602 353 | -3,25 % |  |
-| + | 304 065 979 | \+3,56 % |  | 304 065 979 | \+3,56 % |  |
-| + | 313 500 381 | \+3,10 % |  | 313 500 381 | \+3,10 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 303 464 377 |  |  | 303 464 377 |  |  |
-| + | 293 602 353 | -3,25 % |  | 293 602 353 | -3,25 % |  |
-| + | 304 065 979 | \+3,56 % |  | 304 065 979 | \+3,56 % |  |
-| + | 313 500 381 | \+3,10 % |  | 313 500 381 | \+3,10 % |  |
-| 843 – Radio France | 623 406 038 |  |  | 623 406 038 |  |  |
-| + | 652 954 400 | \+4,74 % |  | 652 954 400 | \+4,74 % |  |
-| + | 661 023 568 | \+1,24 % |  | 661 023 568 | \+1,24 % |  |
-| + | 676 716 778 | \+2,37 % |  | 676 716 778 | \+2,37 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 623 406 038 |  |  | 623 406 038 |  |  |
-| + | 652 954 400 | \+4,74 % |  | 652 954 400 | \+4,74 % |  |
-| + | 661 023 568 | \+1,24 % |  | 661 023 568 | \+1,24 % |  |
-| + | 676 716 778 | \+2,37 % |  | 676 716 778 | \+2,37 % |  |
-| 844 – France Médias Monde | 284 734 306 |  |  | 284 734 306 |  |  |
-| + | 299 202 200 | \+5,08 % |  | 299 202 200 | \+5,08 % |  |
-| + | 306 844 244 | \+2,55 % |  | 306 844 244 | \+2,55 % |  |
-| + | 312 607 240 | \+1,88 % |  | 312 607 240 | \+1,88 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 284 734 306 |  |  | 284 734 306 |  |  |
-| + | 299 202 200 | \+5,08 % |  | 299 202 200 | \+5,08 % |  |
-| + | 306 844 244 | \+2,55 % |  | 306 844 244 | \+2,55 % |  |
-| + | 312 607 240 | \+1,88 % |  | 312 607 240 | \+1,88 % |  |
-| 845 – Institut national de l'audiovisuel | 93 629 039 |  |  | 93 629 039 |  |  |
-| + | 103 913 354 | \+10,98 % |  | 103 913 354 | \+10,98 % |  |
-| + | 106 884 621 | \+2,86 % |  | 106 884 621 | \+2,86 % |  |
-| + | 111 998 344 | \+4,78 % |  | 111 998 344 | \+4,78 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 93 629 039 |  |  | 93 629 039 |  |  |
-| + | 103 913 354 | \+10,98 % |  | 103 913 354 | \+10,98 % |  |
-| + | 106 884 621 | \+2,86 % |  | 106 884 621 | \+2,86 % |  |
-| + | 111 998 344 | \+4,78 % |  | 111 998 344 | \+4,78 % |  |
-| 847 – TV5 Monde | 79 966 333 |  |  | 79 966 333 |  |  |
-| + | 83 449 220 | \+4,36 % |  | 83 449 220 | \+4,36 % |  |
-| + | 84 690 204 | \+1,49 % |  | 84 690 204 | \+1,49 % |  |
-| + | 85 996 628 | \+1,54 % |  | 85 996 628 | \+1,54 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 79 966 333 |  |  | 79 966 333 |  |  |
-| + | 83 449 220 | \+4,36 % |  | 83 449 220 | \+4,36 % |  |
-| + | 84 690 204 | \+1,49 % |  | 84 690 204 | \+1,49 % |  |
-| + | 85 996 628 | \+1,54 % |  | 85 996 628 | \+1,54 % |  |
-| 848 – Programme de transformation | 69 000 000 |  |  | 69 000 000 |  |  |
-| + | 74 000 000 | \+7,25 % |  | 74 000 000 | \+7,25 % |  |
-| + | 57 000 000 | -22,97 % |  | 57 000 000 | -22,97 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 69 000 000 |  |  | 69 000 000 |  |  |
-| + | 74 000 000 | \+7,25 % |  | 74 000 000 | \+7,25 % |  |
-| + | 57 000 000 | -22,97 % |  | 57 000 000 | -22,97 % |  |
-| Totaux | 3 815 713 610 |  |  | 3 815 713 610 |  |  |
-| + | 4 025 228 395 | \+5,49 % |  | 4 025 228 395 | \+5,49 % |  |
-| + | 4 110 689 622 | \+2,12 % |  | 4 110 689 622 | \+2,12 % |  |
-| + | 4 167 484 835 | \+1,38 % |  | 4 167 484 835 | \+1,38 % |  |
+<!-- tableau id=p017-t250 pages=17-18 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 841 – France Télévisions | LFI 2023 | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
+| + | PLF 2024 | 2 523 106 868 | \+3,81 % |  | 2 523 106 868 | \+3,81 % |  |
+| + | Prévision indicative 2025 | 2 573 181 006 | \+1,98 % |  | 2 573 181 006 | \+1,98 % |  |
+| + | Prévision indicative 2026 | 2 609 665 464 | \+1,42 % |  | 2 609 665 464 | \+1,42 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
+| + | PLF 2024 | 2 523 106 868 | \+3,81 % |  | 2 523 106 868 | \+3,81 % |  |
+| + | Prévision indicative 2025 | 2 573 181 006 | \+1,98 % |  | 2 573 181 006 | \+1,98 % |  |
+| + | Prévision indicative 2026 | 2 609 665 464 | \+1,42 % |  | 2 609 665 464 | \+1,42 % |  |
+| 842 – ARTE France | LFI 2023 | 303 464 377 |  |  | 303 464 377 |  |  |
+| + | PLF 2024 | 293 602 353 | -3,25 % |  | 293 602 353 | -3,25 % |  |
+| + | Prévision indicative 2025 | 304 065 979 | \+3,56 % |  | 304 065 979 | \+3,56 % |  |
+| + | Prévision indicative 2026 | 313 500 381 | \+3,10 % |  | 313 500 381 | \+3,10 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 303 464 377 |  |  | 303 464 377 |  |  |
+| + | PLF 2024 | 293 602 353 | -3,25 % |  | 293 602 353 | -3,25 % |  |
+| + | Prévision indicative 2025 | 304 065 979 | \+3,56 % |  | 304 065 979 | \+3,56 % |  |
+| + | Prévision indicative 2026 | 313 500 381 | \+3,10 % |  | 313 500 381 | \+3,10 % |  |
+| 843 – Radio France | LFI 2023 | 623 406 038 |  |  | 623 406 038 |  |  |
+| + | PLF 2024 | 652 954 400 | \+4,74 % |  | 652 954 400 | \+4,74 % |  |
+| + | Prévision indicative 2025 | 661 023 568 | \+1,24 % |  | 661 023 568 | \+1,24 % |  |
+| + | Prévision indicative 2026 | 676 716 778 | \+2,37 % |  | 676 716 778 | \+2,37 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 623 406 038 |  |  | 623 406 038 |  |  |
+| + | PLF 2024 | 652 954 400 | \+4,74 % |  | 652 954 400 | \+4,74 % |  |
+| + | Prévision indicative 2025 | 661 023 568 | \+1,24 % |  | 661 023 568 | \+1,24 % |  |
+| + | Prévision indicative 2026 | 676 716 778 | \+2,37 % |  | 676 716 778 | \+2,37 % |  |
+| 844 – France Médias Monde | LFI 2023 | 284 734 306 |  |  | 284 734 306 |  |  |
+| + | PLF 2024 | 299 202 200 | \+5,08 % |  | 299 202 200 | \+5,08 % |  |
+| + | Prévision indicative 2025 | 306 844 244 | \+2,55 % |  | 306 844 244 | \+2,55 % |  |
+| + | Prévision indicative 2026 | 312 607 240 | \+1,88 % |  | 312 607 240 | \+1,88 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 284 734 306 |  |  | 284 734 306 |  |  |
+| + | PLF 2024 | 299 202 200 | \+5,08 % |  | 299 202 200 | \+5,08 % |  |
+| + | Prévision indicative 2025 | 306 844 244 | \+2,55 % |  | 306 844 244 | \+2,55 % |  |
+| + | Prévision indicative 2026 | 312 607 240 | \+1,88 % |  | 312 607 240 | \+1,88 % |  |
+| 845 – Institut national de l'audiovisuel | LFI 2023 | 93 629 039 |  |  | 93 629 039 |  |  |
+| + | PLF 2024 | 103 913 354 | \+10,98 % |  | 103 913 354 | \+10,98 % |  |
+| + | Prévision indicative 2025 | 106 884 621 | \+2,86 % |  | 106 884 621 | \+2,86 % |  |
+| + | Prévision indicative 2026 | 111 998 344 | \+4,78 % |  | 111 998 344 | \+4,78 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 93 629 039 |  |  | 93 629 039 |  |  |
+| + | PLF 2024 | 103 913 354 | \+10,98 % |  | 103 913 354 | \+10,98 % |  |
+| + | Prévision indicative 2025 | 106 884 621 | \+2,86 % |  | 106 884 621 | \+2,86 % |  |
+| + | Prévision indicative 2026 | 111 998 344 | \+4,78 % |  | 111 998 344 | \+4,78 % |  |
+| 847 – TV5 Monde | LFI 2023 | 79 966 333 |  |  | 79 966 333 |  |  |
+| + | PLF 2024 | 83 449 220 | \+4,36 % |  | 83 449 220 | \+4,36 % |  |
+| + | Prévision indicative 2025 | 84 690 204 | \+1,49 % |  | 84 690 204 | \+1,49 % |  |
+| + | Prévision indicative 2026 | 85 996 628 | \+1,54 % |  | 85 996 628 | \+1,54 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 79 966 333 |  |  | 79 966 333 |  |  |
+| + | PLF 2024 | 83 449 220 | \+4,36 % |  | 83 449 220 | \+4,36 % |  |
+| + | Prévision indicative 2025 | 84 690 204 | \+1,49 % |  | 84 690 204 | \+1,49 % |  |
+| + | Prévision indicative 2026 | 85 996 628 | \+1,54 % |  | 85 996 628 | \+1,54 % |  |
+| 848 – Programme de transformation | PLF 2024 | 69 000 000 |  |  | 69 000 000 |  |  |
+| + | Prévision indicative 2025 | 74 000 000 | \+7,25 % |  | 74 000 000 | \+7,25 % |  |
+| + | Prévision indicative 2026 | 57 000 000 | -22,97 % |  | 57 000 000 | -22,97 % |  |
+| › Titre 7 – Dépenses d’opérations financières | PLF 2024 | 69 000 000 |  |  | 69 000 000 |  |  |
+| + | Prévision indicative 2025 | 74 000 000 | \+7,25 % |  | 74 000 000 | \+7,25 % |  |
+| + | Prévision indicative 2026 | 57 000 000 | -22,97 % |  | 57 000 000 | -22,97 % |  |
+| Totaux | LFI 2023 | 3 815 713 610 |  |  | 3 815 713 610 |  |  |
+| + | PLF 2024 | 4 025 228 395 | \+5,49 % |  | 4 025 228 395 | \+5,49 % |  |
+| + | Prévision indicative 2025 | 4 110 689 622 | \+2,12 % |  | 4 110 689 622 | \+2,12 % |  |
+| + | Prévision indicative 2026 | 4 167 484 835 | \+1,38 % |  | 4 167 484 835 | \+1,38 % |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -4401,17 +4401,17 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p136-t227 pages=136 -->
+<!-- tableau id=p136-t227 pages=136 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 69 000 000 |  | 69 000 000 |  |
-| + | 74 000 000 |  | 74 000 000 |  |
-| + | 57 000 000 |  | 57 000 000 |  |
-| Totaux | 69 000 000 |  | 69 000 000 |  |
-| + | 74 000 000 |  | 74 000 000 |  |
-| + | 57 000 000 |  | 57 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | PLF 2024 | 69 000 000 |  | 69 000 000 |  |
+| + | Prévision indicative 2025 | 74 000 000 |  | 74 000 000 |  |
+| + | Prévision indicative 2026 | 57 000 000 |  | 57 000 000 |  |
+| Totaux | PLF 2024 | 69 000 000 |  | 69 000 000 |  |
+| + | Prévision indicative 2025 | 74 000 000 |  | 74 000 000 |  |
+| + | Prévision indicative 2026 | 57 000 000 |  | 57 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024

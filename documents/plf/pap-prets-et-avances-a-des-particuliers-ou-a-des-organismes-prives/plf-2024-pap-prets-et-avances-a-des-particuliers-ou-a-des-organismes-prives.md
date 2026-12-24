@@ -225,42 +225,42 @@ Enfin, la mission retrace les avances remboursables et des prêts bonifiés dest
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t250 pages=11 -->
-| Section / Programme 2024 2025 2026 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts et avances pour le logement des agents de l'État | 30 765 | 50 000 | 50 000 | -19 235 |
-| + |  | 50 000 | 50 000 | -50 000 |
-| + |  | 50 000 | 50 000 | -50 000 |
-| 861 - Prêts et avances pour le logement des agents de l'État |  | 50 000 | 50 000 |  |
-| + |  | 50 000 | 50 000 |  |
-| + |  | 50 000 | 50 000 |  |
-| Section : Prêts pour le développement économique et social | 94 635 044 | 75 000 000 | 86 000 000 | \+8 635 044 |
-| + | 113 585 855 | 75 000 000 | 75 000 000 | \+38 585 855 |
-| + | 105 683 774 | 75 000 000 | 75 000 000 | \+30 683 774 |
-| 862 - Prêts pour le développement économique et social |  | 75 000 000 | 75 000 000 |  |
-| + |  | 75 000 000 | 75 000 000 |  |
-| + |  | 75 000 000 | 75 000 000 |  |
-| 876 - Prêts octroyés dans le cadre des programmes des investissements d'avenir |  | 0 | 11 000 000 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 878 - Soutien à la filière nickel en Nouvelle Calédonie |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 300 000 000 | 367 200 000 | -367 200 000 |
-| + |  | 0 | 219 500 000 | -219 500 000 |
-| + |  | 0 | 150 728 119 | -150 728 119 |
-| 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle |  | 300 000 000 | 367 200 000 |  |
-| + |  | 0 | 219 500 000 |  |
-| + |  | 0 | 150 728 119 |  |
-| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + conflit en Ukraine |  | 0 | 0 |  |
-| 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| › Ukraine |  | 0 | 0 |  |
-| Total | 94 665 809 | 375 050 000 | 453 250 000 | -358 584 191 |
-| + | 113 585 855 | 75 050 000 | 294 550 000 | -180 964 145 |
-| + | 105 683 774 | 75 050 000 | 225 778 119 | -120 094 345 |
+<!-- tableau id=p011-t250 pages=11 lignes=2024|2025|2026 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l'État | 2024 | 30 765 | 50 000 | 50 000 | -19 235 |
+| + | 2025 |  | 50 000 | 50 000 | -50 000 |
+| + | 2026 |  | 50 000 | 50 000 | -50 000 |
+| › 861 - Prêts et avances pour le logement des agents de l'État | 2024 |  | 50 000 | 50 000 |  |
+| + | 2025 |  | 50 000 | 50 000 |  |
+| + | 2026 |  | 50 000 | 50 000 |  |
+| Section : Prêts pour le développement économique et social | 2024 | 94 635 044 | 75 000 000 | 86 000 000 | \+8 635 044 |
+| + | 2025 | 113 585 855 | 75 000 000 | 75 000 000 | \+38 585 855 |
+| + | 2026 | 105 683 774 | 75 000 000 | 75 000 000 | \+30 683 774 |
+| › 862 - Prêts pour le développement économique et social | 2024 |  | 75 000 000 | 75 000 000 |  |
+| + | 2025 |  | 75 000 000 | 75 000 000 |  |
+| + | 2026 |  | 75 000 000 | 75 000 000 |  |
+| › 876 - Prêts octroyés dans le cadre des programmes des investissements d'avenir | 2024 |  | 0 | 11 000 000 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
+| › 878 - Soutien à la filière nickel en Nouvelle Calédonie | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + | 2026 |  | 0 | 0 |  |
+| Section : Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 2024 |  | 300 000 000 | 367 200 000 | -367 200 000 |
+| + | 2025 |  | 0 | 219 500 000 | -219 500 000 |
+| + | 2026 |  | 0 | 150 728 119 | -150 728 119 |
+| › 869 - Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | 2024 |  | 300 000 000 | 367 200 000 |  |
+| + | 2025 |  | 0 | 219 500 000 |  |
+| + | 2026 |  | 0 | 150 728 119 |  |
+| Section : Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + conflit en Ukraine | 2026 |  | 0 | 0 |  |
+| › 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la covid-19 ou par le conflit en | 2024 |  | 0 | 0 |  |
+| + | 2025 |  | 0 | 0 |  |
+| + Ukraine | 2026 |  | 0 | 0 |  |
+| Total | 2024 | 94 665 809 | 375 050 000 | 453 250 000 | -358 584 191 |
+| + | 2025 | 113 585 855 | 75 050 000 | 294 550 000 | -180 964 145 |
+| + | 2026 | 105 683 774 | 75 050 000 | 225 778 119 | -120 094 345 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -341,43 +341,43 @@ Ainsi, afin de clarifier le suivi du remboursement de ce prêt, il paraît plus 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| 862 – Prêts pour le développement économique et social | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| + | 75 000 000 |  |  | 75 000 000 |  |  |
-| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir |  |  |  | 31 000 000 |  |  |
-| + |  |  |  | 11 000 000 | -64,52 % |  |
-|  |  |  |  |  | -100,00 % |  |
-| › Titre 7 – Dépenses d’opérations financières |  |  |  | 31 000 000 |  |  |
-| + |  |  |  | 11 000 000 | -64,52 % |  |
-| › |  |  |  |  | -100,00 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | 200 000 000 |  |  | 388 400 000 |  |  |
-| + | 300 000 000 | \+50,00 % |  | 367 200 000 | -5,46 % |  |
-| › Charles de Gaulle |  | -100,00 % |  | 219 500 000 | -40,22 % |  |
-| + |  |  |  | 150 728 119 | -31,33 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 200 000 000 |  |  | 388 400 000 |  |  |
-| + | 300 000 000 | \+50,00 % |  | 367 200 000 | -5,46 % |  |
-| + |  | -100,00 % |  | 219 500 000 | -40,22 % |  |
-| + |  |  |  | 150 728 119 | -31,33 % |  |
-| Totaux | 275 050 000 |  |  | 494 450 000 |  |  |
-| + | 375 050 000 | \+36,36 % |  | 453 250 000 | -8,33 % |  |
-| + | 75 050 000 | -79,99 % |  | 294 550 000 | -35,01 % |  |
-| + | 75 050 000 |  |  | 225 778 119 | -23,35 % |  |
+<!-- tableau id=p015-t250 pages=15 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | LFI 2023 | 50 000 |  |  | 50 000 |  |  |
+| + | PLF 2024 | 50 000 |  |  | 50 000 |  |  |
+| + | Prévision indicative 2025 | 50 000 |  |  | 50 000 |  |  |
+| + | Prévision indicative 2026 | 50 000 |  |  | 50 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 50 000 |  |  | 50 000 |  |  |
+| + | PLF 2024 | 50 000 |  |  | 50 000 |  |  |
+| + | Prévision indicative 2025 | 50 000 |  |  | 50 000 |  |  |
+| + | Prévision indicative 2026 | 50 000 |  |  | 50 000 |  |  |
+| 862 – Prêts pour le développement économique et social | LFI 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | PLF 2024 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | Prévision indicative 2025 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | Prévision indicative 2026 | 75 000 000 |  |  | 75 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | PLF 2024 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | Prévision indicative 2025 | 75 000 000 |  |  | 75 000 000 |  |  |
+| + | Prévision indicative 2026 | 75 000 000 |  |  | 75 000 000 |  |  |
+| 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2023 |  |  |  | 31 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 11 000 000 | -64,52 % |  |
+| + | Prévision indicative 2025 |  |  |  |  | -100,00 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 |  |  |  | 31 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 11 000 000 | -64,52 % |  |
+| + | Prévision indicative 2025 |  |  |  |  | -100,00 % |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
+| + | PLF 2024 | 300 000 000 | \+50,00 % |  | 367 200 000 | -5,46 % |  |
+| + Charles de Gaulle | Prévision indicative 2025 |  | -100,00 % |  | 219 500 000 | -40,22 % |  |
+| + | Prévision indicative 2026 |  |  |  | 150 728 119 | -31,33 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 200 000 000 |  |  | 388 400 000 |  |  |
+| + | PLF 2024 | 300 000 000 | \+50,00 % |  | 367 200 000 | -5,46 % |  |
+| + | Prévision indicative 2025 |  | -100,00 % |  | 219 500 000 | -40,22 % |  |
+| + | Prévision indicative 2026 |  |  |  | 150 728 119 | -31,33 % |  |
+| Totaux | LFI 2023 | 275 050 000 |  |  | 494 450 000 |  |  |
+| + | PLF 2024 | 375 050 000 | \+36,36 % |  | 453 250 000 | -8,33 % |  |
+| + | Prévision indicative 2025 | 75 050 000 | -79,99 % |  | 294 550 000 | -35,01 % |  |
+| + | Prévision indicative 2026 | 75 050 000 |  |  | 225 778 119 | -23,35 % |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->

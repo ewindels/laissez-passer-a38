@@ -199,39 +199,36 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t239 pages=11 -->
-| Section / Programme | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 2027 |  |  |  |  |
-| 2028 |  |  |  |  |
-| 2029 |  |  |  |  |
-| › Section : Avances aux collectivités et établissements publics, et aux collectivités régies par les articles 74 et 76 de la |  | 206 000 000 | 206 000 000 | -206 000 000 |
-| + |  | 206 000 000 | 206 000 000 | -206 000 000 |
-| ›› Constitution |  | 206 000 000 | 206 000 000 | -206 000 000 |
-| › 832 - Avances aux collectivités et établissements publics, à la |  | 206 000 000 | 206 000 000 |  |
-| › Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution |  | 206 000 000 | 206 000 000 |  |
-| + |  | 206 000 000 | 206 000 000 |  |
-| › Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 139 746 960 194 | 140 226 061 986 | 140 226 061 986 | -479 101 792 |
-| + | 139 746 960 194 | 140 226 061 986 | 140 226 061 986 | -479 101 792 |
-| + divers organismes | 139 746 960 194 | 140 226 061 986 | 140 226 061 986 | -479 101 792 |
-| › 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et |  | 140 226 061 986 | 140 226 061 986 |  |
-| + |  | 140 226 061 986 | 140 226 061 986 |  |
-| + divers organismes |  | 140 226 061 986 | 140 226 061 986 |  |
-| › Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres |  | 0 | 0 | 0 |
-| + |  | 0 | 0 | 0 |
-| + collectivités affectés par les conséquences économiques de l’épidémie de covid-19 |  | 0 | 0 | 0 |
-| › 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + collectivités affectés par les conséquences économiques de l'épidémie de covid-19 |  | 0 | 0 |  |
-| › Section : Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers | 6 849 482 508 | 7 050 256 234 | 7 050 256 234 | -200 773 726 |
-| + | 6 849 482 508 | 7 050 256 234 | 7 050 256 234 | -200 773 726 |
-| + organismes | 6 849 482 508 | 7 050 256 234 | 7 050 256 234 | -200 773 726 |
-| › 835 - Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers |  | 7 050 256 234 | 7 050 256 234 |  |
-| + |  | 7 050 256 234 | 7 050 256 234 |  |
-| + organismes |  | 7 050 256 234 | 7 050 256 234 |  |
-| Total | 146 596 442 702 | 147 482 318 220 | 147 482 318 220 | -885 875 518 |
-| + | 146 596 442 702 | 147 482 318 220 | 147 482 318 220 | -885 875 518 |
-| + | 146 596 442 702 | 147 482 318 220 | 147 482 318 220 | -885 875 518 |
+<!-- tableau id=p011-t239 pages=11 lignes=2027|2028|2029 -->
+| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Avances aux collectivités et établissements publics, et aux collectivités régies par les articles 74 et 76 de la | 2027 |  | 206 000 000 | 206 000 000 | -206 000 000 |
+| + | 2028 |  | 206 000 000 | 206 000 000 | -206 000 000 |
+| + Constitution | 2029 |  | 206 000 000 | 206 000 000 | -206 000 000 |
+| › 832 - Avances aux collectivités et établissements publics, à la | 2027 |  | 206 000 000 | 206 000 000 |  |
+| + Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | 2028 |  | 206 000 000 | 206 000 000 |  |
+| + | 2029 |  | 206 000 000 | 206 000 000 |  |
+| Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2027 | 139 746 960 194 | 140 226 061 986 | 140 226 061 986 | -479 101 792 |
+| + | 2028 | 139 746 960 194 | 140 226 061 986 | 140 226 061 986 | -479 101 792 |
+| + divers organismes | 2029 | 139 746 960 194 | 140 226 061 986 | 140 226 061 986 | -479 101 792 |
+| › 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2027 |  | 140 226 061 986 | 140 226 061 986 |  |
+| + | 2028 |  | 140 226 061 986 | 140 226 061 986 |  |
+| + divers organismes | 2029 |  | 140 226 061 986 | 140 226 061 986 |  |
+| Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres | 2027 |  | 0 | 0 | 0 |
+| + | 2028 |  | 0 | 0 | 0 |
+| + collectivités affectés par les conséquences économiques de l’épidémie de covid-19 | 2029 |  | 0 | 0 | 0 |
+| › 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres | 2027 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| + collectivités affectés par les conséquences économiques de l'épidémie de covid-19 | 2029 |  | 0 | 0 |  |
+| Section : Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers | 2027 | 6 849 482 508 | 7 050 256 234 | 7 050 256 234 | -200 773 726 |
+| + | 2028 | 6 849 482 508 | 7 050 256 234 | 7 050 256 234 | -200 773 726 |
+| + organismes | 2029 | 6 849 482 508 | 7 050 256 234 | 7 050 256 234 | -200 773 726 |
+| › 835 - Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers | 2027 |  | 7 050 256 234 | 7 050 256 234 |  |
+| + | 2028 |  | 7 050 256 234 | 7 050 256 234 |  |
+| + organismes | 2029 |  | 7 050 256 234 | 7 050 256 234 |  |
+| Total | 2027 | 146 596 442 702 | 147 482 318 220 | 147 482 318 220 | -885 875 518 |
+| + | 2028 | 146 596 442 702 | 147 482 318 220 | 147 482 318 220 | -885 875 518 |
+| + | 2029 | 146 596 442 702 | 147 482 318 220 | 147 482 318 220 | -885 875 518 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -327,33 +324,35 @@ Ainsi, en 2027 le solde du compte s’élèverait à -886 M€, en dégradation 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p015-t169 pages=15 -->
-| Programme / Titre LFI 2026 PLF 2027 Prévision indicative 2028 Prévision indicative 2029 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| + collectivités régies par l’article 74 de la | 206 000 000 |  |  | 206 000 000 |  |  |
-| Constitution | 206 000 000 |  |  | 206 000 000 |  |  |
-| Titre 7 – Dépenses d’opérations financières | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| + | 206 000 000 |  |  | 206 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | 135 695 446 995 |  |  | 135 695 446 995 |  |  |
-| + | 140 226 061 986 | \+3,34 % |  | 140 226 061 986 | \+3,34 % |  |
-| + communes, établissements et divers organismes | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
-| + | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 135 695 446 995 |  |  | 135 695 446 995 |  |  |
-| + | 140 226 061 986 | \+3,34 % |  | 140 226 061 986 | \+3,34 % |  |
-| + | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
-| + | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
-| 835 – Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers organismes | 7 050 256 234 7 050 256 234 7 050 256 234 |  |  | 7 050 256 234 7 050 256 234 7 050 256 234 |  |  |
-| Titre 7 – Dépenses d’opérations financières | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
-| + | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
-| + | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
-| Totaux | 135 901 446 995 |  |  | 135 901 446 995 |  |  |
-| + | 147 482 318 220 | \+8,52 % |  | 147 482 318 220 | \+8,52 % |  |
-| + | 147 482 318 220 |  |  | 147 482 318 220 |  |  |
-| + | 147 482 318 220 |  |  | 147 482 318 220 |  |  |
+<!-- tableau id=p015-t169 pages=15 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | LFI 2026 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | PLF 2027 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + collectivités régies par l’article 74 de la | Prévision indicative 2028 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + Constitution | Prévision indicative 2029 | 206 000 000 |  |  | 206 000 000 |  |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2026 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | PLF 2027 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | Prévision indicative 2028 | 206 000 000 |  |  | 206 000 000 |  |  |
+| + | Prévision indicative 2029 | 206 000 000 |  |  | 206 000 000 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2026 | 135 695 446 995 |  |  | 135 695 446 995 |  |  |
+| + | PLF 2027 | 140 226 061 986 | \+3,34 % |  | 140 226 061 986 | \+3,34 % |  |
+| + communes, établissements et divers organismes | Prévision indicative 2028 | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
+| + | Prévision indicative 2029 | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2026 | 135 695 446 995 |  |  | 135 695 446 995 |  |  |
+| + | PLF 2027 | 140 226 061 986 | \+3,34 % |  | 140 226 061 986 | \+3,34 % |  |
+| + | Prévision indicative 2028 | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
+| + | Prévision indicative 2029 | 140 226 061 986 |  |  | 140 226 061 986 |  |  |
+| 835 – Avances sur le montant des produits d’accise sur les énergies revenant aux régions, départements et divers organismes | PLF 2027 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| + | Prévision indicative 2028 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| + | Prévision indicative 2029 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| Titre 7 – Dépenses d’opérations financières | PLF 2027 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| + | Prévision indicative 2028 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| + | Prévision indicative 2029 | 7 050 256 234 |  |  | 7 050 256 234 |  |  |
+| Totaux | LFI 2026 | 135 901 446 995 |  |  | 135 901 446 995 |  |  |
+| + | PLF 2027 | 147 482 318 220 | \+8,52 % |  | 147 482 318 220 | \+8,52 % |  |
+| + | Prévision indicative 2028 | 147 482 318 220 |  |  | 147 482 318 220 |  |  |
+| + | Prévision indicative 2029 | 147 482 318 220 |  |  | 147 482 318 220 |  |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -1238,21 +1237,17 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p054-t236 pages=54 -->
+<!-- tableau id=p054-t236 pages=54 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 7 050 256 234 |  | 7 050 256 234 |  |
-| + | 7 050 256 234 |  | 7 050 256 234 |  |
-| + | 7 050 256 234 |  | 7 050 256 234 |  |
-| Totaux | 7 050 256 234 |  | 7 050 256 234 |  |
-| + | 7 050 256 234 |  | 7 050 256 234 |  |
-| + | 7 050 256 234 |  | 7 050 256 234 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | PLF 2027 | 7 050 256 234 |  | 7 050 256 234 |  |
+| + | Prévision indicative 2028 | 7 050 256 234 |  | 7 050 256 234 |  |
+| + | Prévision indicative 2029 | 7 050 256 234 |  | 7 050 256 234 |  |
+| Totaux | PLF 2027 | 7 050 256 234 |  | 7 050 256 234 |  |
+| + | Prévision indicative 2028 | 7 050 256 234 |  | 7 050 256 234 |  |
+| + | Prévision indicative 2029 | 7 050 256 234 |  | 7 050 256 234 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
