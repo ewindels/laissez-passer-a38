@@ -116,6 +116,7 @@ class TestFormatMarkdown(unittest.TestCase):
         self.refus(termes.replace("A|B", "A") + "| a | A | 1 |\n<!-- /tableau -->", "deux termes")
         self.refus(termes + "| a | C | 1 |\n<!-- /tableau -->", "aucune colonne")
         self.refus(termes + "| a | A | 1 |\n| + |  | 2 |\n<!-- /tableau -->", "a son terme")
+        fmt.lire(ENTETE + "---\n" + termes + "| a | A | 1 |\n| + | B | 2 |\n| Total | | 3 |\n<!-- /tableau -->")
         self.refus(termes + "| a | B | 1 |\n| + | A | 2 |\n<!-- /tableau -->", "hors d'ordre")
         self.refus("<!-- tableau pages=1 -->\n" + grille + "<!-- /tableau -->", "un id")
         self.refus("<!-- tableau id=t1 -->\n" + grille, "non fermée")

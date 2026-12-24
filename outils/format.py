@@ -259,8 +259,10 @@ def _termes(attrs, chemins, lignes, rangees, grille):
     vus = None
     for (n, _), r, rg in zip(grille, lignes, rangees):
         terme = r[colonne] or None
-        if terme is None and any(r[colonne + 1 :]):
-            raise ErreurFormat(n, "une ligne qui a des montants a son terme (attribut lignes)")
+        if terme is None and any(r[colonne + 1 :]) and ("tete" in rg or "ligne" in rg):
+            raise ErreurFormat(
+                n, "une ligne qui a des montants a son terme, dans une rangée de plusieurs lignes (attribut lignes)"
+            )
         if "tete" not in rg:
             vus = -1
         if terme is not None:

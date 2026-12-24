@@ -246,8 +246,10 @@ guillemet).
   première colonne, après celle des libellés, dont l'en-tête est vide et dont chaque cellule est vide ou un des
   termes. Ainsi, chaque ligne dit son sens par elle-même, comme une cellule fusionnée de l'en-tête se répète
   dans le chemin de chaque colonne.
-  - Une ligne qui a des montants a son terme. Une ligne dont la source laisse les montants en blanc garde le
-    sien.
+  - Dans une rangée de plusieurs lignes, une ligne qui a des montants a son terme. Une ligne dont la source
+    laisse les montants en blanc garde le sien.
+  - Une rangée d'une seule ligne peut n'avoir aucun terme : son libellé dit seul ce qu'elle mesure (« Total des
+    AE consommées »), ou l'import n'a pas su laquelle des lignes la source imprimait.
   - Une ligne qui ne porte que la suite d'un libellé est un `+` sans terme et sans montant.
   - Dans une rangée, les termes suivent l'ordre de `lignes`, chacun une fois au plus. Une rangée a moins de
     lignes que de termes quand la source n'imprime pas les autres : le terme écrit dit laquelle est là.
@@ -317,7 +319,8 @@ change (tous, si elle change le lecteur), et les en-têtes de tout le corpus.
   fermée, un attribut inconnu, un `id` de tableau absent ou employé deux fois, `pages` mal formé ou avec
   `feuille` ; une rangée qui n'a pas le nombre de cellules de l'en-tête, une rangée de séparation mal formée,
   un niveau qui saute, un `+` sans rangée au-dessus ; avec `lignes`, moins de deux termes ou un terme répété,
-  aucune colonne des termes, une ligne à montants sans terme, des termes hors d'ordre ou répétés dans une
+  aucune colonne des termes, une ligne à montants sans terme dans une rangée de plusieurs lignes, des termes
+  hors d'ordre ou répétés dans une
   rangée ; un commentaire inconnu ; un caractère de contrôle (sauf la
   tabulation), qui n'est que du bruit d'extraction.
 - **Dans le corpus** : un fichier qui ne porte pas le nom de son `id` ou n'est pas rangé selon la section 2.2 ;
