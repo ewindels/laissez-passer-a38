@@ -1,0 +1,2 @@
+# Le corpus est en UTF-8, fins de ligne \n, sur toutes les machines.
+*.md text eol=lf
