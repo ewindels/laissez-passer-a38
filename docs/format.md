@@ -44,7 +44,7 @@ Il s'écrit `<préfixe>-<année>-<objet>`, en minuscules, chiffres et tirets :
 | Partie | Règle | Exemples |
 | --- | --- | --- |
 | préfixe | Le nom sous lequel le document est connu : son émetteur, ou la procédure pour un texte budgétaire ou législatif. Le nom en vigueur à la publication. | `cour-des-comptes`, `insee`, `plf`, `plfss`, `lfi` |
-| année | Le millésime (`millesime`) : l'année dont le document porte le nom (le PLF *pour* 2025), sinon son année de publication. | `2025` |
+| année | Le millésime (`millesime`) : l'année dont le document porte le nom (le PLF *pour* 2025, le CPF *en* 2024), sinon son année de publication. C'est la première partie de quatre chiffres de l'`id`. | `2025` |
 | objet | Quelques mots qui distinguent le document des autres du même préfixe et de la même année. Une partie d'un document reprend l'objet du tout et y ajoute la sienne. | `pap-defense`, `pinel`, `pinel-synthese`, `r276-t2` |
 
 L'`id` est aussi le nom du fichier. Il est unique dans tout le corpus. Les identifiants officiels (ELI, NOR,
@@ -283,11 +283,13 @@ La CI vérifie qu'un `id` est unique dans son fichier. Qu'un `id` retiré ne rev
 change (tous, si elle change le lecteur), et les en-têtes de tout le corpus.
 
 - **Dans un document**, `lire` lève `ErreurFormat` avec le numéro de la ligne, entre autres pour : un en-tête
-  YAML mal formé, une clé inconnue ou une clé obligatoire absente, un `id` ou une `serie` mal formés, une
+  YAML mal formé, une clé inconnue ou une clé obligatoire absente, un `id` ou une `serie` mal formés, un `id` dont
+  l'année n'est pas le millésime, une
   relation ou un identifiant inconnus, un erratum incomplet ; une grille hors d'une région, une région non
   fermée, un attribut inconnu, un `id` de tableau absent ou employé deux fois, `pages` mal formé ou avec
   `feuille` ; une rangée qui n'a pas le nombre de cellules de l'en-tête, une rangée de séparation mal formée,
-  un niveau qui saute, un `+` sans rangée au-dessus ; un commentaire inconnu.
+  un niveau qui saute, un `+` sans rangée au-dessus ; un commentaire inconnu ; un caractère de contrôle (sauf la
+  tabulation), qui n'est que du bruit d'extraction.
 - **Dans le corpus** : un fichier qui ne porte pas le nom de son `id` ou n'est pas rangé selon la section 2.2 ;
   un `id` employé deux fois ; une série dans plusieurs dossiers, ou un dossier qui mêle plusieurs séries ; deux
   éditions d'une série au même millésime ; une relation vers un `id` qui n'existe pas.

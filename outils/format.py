@@ -371,6 +371,9 @@ def _entete(lignes):
         raise ErreurFormat(2, "id : minuscules, chiffres et tirets (cour-des-comptes-2024-pinel)")
     if type(meta["millesime"]) is not int:
         raise ErreurFormat(2, "millesime : une année")
+    annee = next((p for p in meta["id"].split("-") if len(p) == 4 and p.isdigit()), None)
+    if annee != str(meta["millesime"]):
+        raise ErreurFormat(2, f"id : son année ({annee or 'aucune'}) est le millésime ({meta['millesime']})")
     if "serie" in meta and not (isinstance(meta["serie"], str) and SLUG.match(meta["serie"])):
         raise ErreurFormat(2, "serie : minuscules, chiffres et tirets (plf-pap-defense)")
     ids = meta.get("identifiants") or {}
