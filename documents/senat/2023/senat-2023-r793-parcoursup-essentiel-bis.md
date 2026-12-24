@@ -8,7 +8,7 @@ type: synthese-parlementaire
 date_publication: null
 langue: fr
 relations:
-- partie-de: senat-2023-r793-parcoursup-essentiel
+- partie-de: senat-2023-r793-parcoursup
 source:
   sha256: 5dfc46c5d33e56bde7f14e3d908873f6a71bf7a62c9e89e6a3125b39232c803b
   octets: 593603
